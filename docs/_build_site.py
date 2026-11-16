@@ -124,7 +124,7 @@ def page_dates(slug, s):
 DATEISH = re.compile(r'^(?:solved(?: in part)?|resolved|attempted|posted|read(?: in part)?|published|first published|updated)?'
                      r'\s*(?:\d{1,2}\s+)?(?:' + '|'.join(MONTHS) + r'|Sept?)?\s*\d{4}$', re.I)
 
-SHARED_PAGES = ('index', 'findings', 'contributors', 'contribute')      # pages of the ledger as a whole, not of one write-up
+SHARED_PAGES = ('index', 'findings', 'contributors', 'contribute', 'corrections')      # pages of the ledger as a whole, not of one write-up
 SHARED_AUTHOR = 'Daniel Bourdeau, Brice Dudout, George Lasry and contributors'
 def shared_author(slug):
     return SHARED_AUTHOR if slug in SHARED_PAGES else 'Daniel Bourdeau'
@@ -1498,7 +1498,8 @@ if __name__ == '__main__':
     import _films_page as FI            # films.html and the home page's poster shelf (25 Nov 2026)
     print('films:', FI.build_html(VERSION))
     import _corrections_page as CO      # corrections.html (16 Nov 2026)
-    print('corrections:', CO.build_html(VERSION), 'entries')
+    print('corrections:', CO.build_html(VERSION, folder_page=FOLDER_PAGE, profiles=PROFILES,
+                                        contrib=CONTRIB, author=shared_author('corrections')), 'curated entries')
     import _contributors_page as CP
     (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
     done =[process(p) for p in sorted(HERE.glob('*.html'))]
