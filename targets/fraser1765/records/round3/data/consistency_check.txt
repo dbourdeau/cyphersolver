@@ -1,0 +1,156 @@
+{
+ "word_slots": 144,
+ "testable": 118,
+ "strict": 81,
+ "score": 0.7966101694915254,
+ "strict_score": 0.8641975308641975,
+ "ctl_mean": 0.041449152542372955,
+ "ctl_p99": 0.15254237288135594,
+ "ctl_max": 0.19491525423728814,
+ "ctl_ge_score": 0
+}
+p29_L01 --   A=[L/Q]ymvp              B=[x/a]ymvp              -> 
+p29_L01 OK S A=bpnmnic                B=bpnmnic                -> writing
+p29_L01 OK   A=[M/m]onk               B=[M/m]onk               -> this
+p29_L01 OK   A=[U/W]vmmvp             B=[U/W][v/o]mmvp         -> letter
+p29_L01 OK S A=N                      B=N                      -> i
+p29_L01 --   A=xnkrqmgo[v/o]x         B=xnkrgm[g/q]ovx         -> 
+p29_L02 OK S A=qi                     B=qi                     -> an
+p29_L02 OK S A=nixnqi                 B=nixnqi                 -> indian
+p29_L02 OK S A=hyy                    B=hyy                    -> off
+p29_L02 OK S A=bnmo                   B=bnmo                   -> with
+p29_L02 NO S A=nn,                    B=nn,                    -> ii
+p29_L02 OK S A=wlm                    B=wlm                    -> but
+p29_L02 OK S A=bqk                    B=bqk                    -> was
+p29_L02 NO   A=k[k/h]h[v/o]           B=kkh[v/o]               -> ssoe
+p29_L02 NO   A=nighpt                 B=ni[g/y][h/k]pt         -> incorm
+p29_L03 NO S A=:vx                    B=:vx                    -> ed
+p29_L03 OK S A=moqm                   B=moqm                   -> that
+p29_L03 OK   A=movp[v/o]              B=mo[v/o]p[v/o]          -> there
+p29_L03 OK   A=bvp[v/o]               B=bvp[v/o]               -> were
+p29_L03 OK S A=hmovpk                 B=hmovpk                 -> others
+p29_L03 --   A=bqnmni[o/v]            B=bqnmni[e/o]            -> 
+p29_L03 OK S A=mh                     B=mh                     -> to
+p29_L03 OK   A=mq[s/a][v/o]           B=mq[s/r][v/o]           -> take
+p29_L04 OK   A=n[m/n]                 B=nm                     -> it
+p29_L04 OK   A=ypht                   B=y[p/k]h[t/f]           -> from
+p29_L04 NO   A=o[h/k]t                B=o[h/n]t                -> hom
+p29_L04 OK S A=N                      B=N                      -> i
+p29_L04 OK   A=ulg[s/o]nuf            B=ulg[s/o]nuf            -> luckily
+p29_L04 OK S A=oqx                    B=oqx                    -> had
+p29_L04 NO S A=nlkm                   B=nlkm                   -> iust
+p29_L04 --   A=mn[l/t][o/v]           B=mn[l/t][v/o]           -> 
+p29_L05 OK S A=mh                     B=mh                     -> to
+p29_L05 --   A=hvgh[e/c]p             B=pvgh[e/c]p             -> 
+p29_L05 OK S A=nm                     B=nm                     -> it
+p29_L05 OK   A=wvyhp[v/o]             B=wvyhpv                 -> before
+p29_L05 NO   A=[a/x]m                 B=[a/x]m                 -> qt
+p29_L05 OK   A=yvuu                   B=y[v/o]uu               -> fell
+p29_L05 OK S A=ni                     B=ni                     -> in
+p29_L05 OK S A=mh                     B=mh                     -> to
+p29_L05 --   A=mo[v/u]np              B=[M/m]o[u/v]np          -> 
+p29_L06 OK   A=oqix[k/h]              B=oqixk                  -> hands
+p29_L07 --   A=[M/N]ob                B=Nob                    -> 
+p29_L07 --   A=Kql[m/an]hlk,          B=Kql[a/x]nhlk,          -> 
+p29_L07 OK S A=Khlk                   B=Khlk                   -> sous
+p29_L07 OK S A=hy                     B=hy                     -> of
+p29_L07 OK S A=km:                    B=km:                    -> st
+p29_L07 --   A=Nhk[v/o][x/a][o/v]     B=Nh[v/o]x[o/v]          -> 
+p29_L08 OK S A=qix                    B=qix                    -> and
+p29_L08 --   A=[r/v]qp[a/x]m          B=rqpm                   -> 
+p29_L08 OK S A=hy                     B=hy                     -> of
+p29_L08 --   A=kvevpqu                B=[h/k]v[e/c]vpqu        -> 
+p29_L08 OK S A=hmovp                  B=hmovp                  -> other
+p29_L08 OK S A=Iqmnhik                B=Iqmnhik                -> nations
+p29_L09 OK S A=gqtv                   B=gqtv                   -> came
+p29_L09 OK   A=ovp[v/o],              B=ovp[v/o],              -> here
+p29_L09 --   A={b[?][?][?]}           B={bnmn}                 -> 
+p29_L09 OK S A=qix                    B=qix                    -> and
+p29_L09 OK S A=qymvp                  B=qymvp                  -> after
+p29_L09 NO   A=c[u/v]mmnic            B=c[u/v]mmnic            -> gltting
+p29_L09 OK   A=xpli[s/v],             B=xpli[s/r],             -> drunk
+p29_L10 OK   A=mhh[r/s]               B=mhh[r/s]               -> toop
+p29_L10 OK   A=quw                    B=qu[w/u]                -> alb
+p29_L10 --   A=[t/f]f                 B=[f/t]f                 -> 
+p29_L10 OK S A=tvi                    B=tvi                    -> men
+p29_L10 NO S A=rpikhivpk,             B=rpikhivpk,             -> prnsoners
+p29_L10 OK S A=N                      B=N                      -> i
+p29_L10 OK S A=vkgqrvx                B=vkgqrvx                -> escaped
+p29_L10 NO   A=f[f/t]kvuy             B=f[f/l]k[v/o]uy         -> yyself
+p29_L11 OK S A=wlm                    B=wlm                    -> but
+p29_L11 OK S A=ovqp                   B=ovqp                   -> hear
+p29_L11 OK S A=nic                    B=nic                    -> ing
+p29_L11 OK S A=moqm                   B=moqm                   -> that
+p29_L11 OK   A=mov[f/p]               B=movf                   -> they
+p29_L11 --   A=bvp[v/o]               B=b[o/v]pv               -> 
+p29_L11 OK S A=chnic                  B=chnic                  -> going
+p29_L11 OK S A=mh                     B=mh                     -> to
+p29_L11 OK S A=rlm                    B=rlm                    -> put
+p29_L12 OK S A=movt                   B=movt                   -> them
+p29_L12 OK S A=mh                     B=mh                     -> to
+p29_L12 OK   A=[x/a]vqmo              B=[x/a]vqmo              -> death
+p29_L12 OK S A=N.                     B=N.                     -> i
+p29_L12 OK   A=cq[e/c]v               B=cq[e/c]v               -> gave
+p29_L12 NO   A=tf[o/s]vuy             B=tf[o/s]vuy             -> myhelf
+p29_L12 OK S A=lr                     B=lr                     -> up
+p29_L12 OK S A=mh                     B=mh                     -> to
+p29_L12 OK S A=movt                   B=movt                   -> them
+p29_L12 --   A=[m/in]h                B=imh                    -> 
+p29_L13 NO   A=[k/h]qp[w/v]           B=[k/h]qp[w/v]           -> sarb
+p29_L13 OK S A=mov                    B=mov                    -> the
+p29_L13 NO S A=yamv                   B=yamv                   -> fqte
+p29_L13 NO S A=oy                     B=oy                     -> hf
+p29_L13 --   A=tfrhhp                 B=-                      -> 
+p29_L13 --   A=-                      B=tf                     -> 
+p29_L13 --   A=-                      B=rhhp                   -> 
+p29_L13 OK S A=tvi                    B=tvi                    -> men
+p29_L13 OK S A=hp                     B=hp                     -> or
+p29_L13 NO   A=viav[g/q]ehlp          B=vi[a/x]v[g/q]ehlp      -> enqecvour
+p29_L14 OK S A=mh                     B=mh                     -> to
+p29_L14 NO S A=kq                     B=kq                     -> sa
+p29_L14 NO S A=mnkyf                  B=mnkyf                  -> tisfy
+p29_L14 OK S A=movt.                  B=movt.                  -> them
+p29_L14 --   A=[W/U]f                 B=[U/W]f                 -> 
+p29_L14 OK S A=monk                   B=monk                   -> this
+p29_L14 OK S A=kmvr                   B=kmvr                   -> step
+p29_L14 OK S A=n                      B=n                      -> i
+p29_L14 OK   A=ulg[s/o]nuf            B=ulg[s/o]nuf            -> luckily
+p29_L15 OK   A=rpvkvpev[x/a]          B=rpvkvpev[x/a]          -> preserved
+p29_L15 OK S A=movnp                  B=movnp                  -> their
+p29_L15 --   A=u                      B=-                      -> 
+p29_L15 --   A=n[e/c]vk,              B=-                      -> 
+p29_L15 --   A=-                      B=un[e/c]v[k/h],         -> 
+p29_L15 OK S A=qix                    B=qix                    -> and
+p29_L15 --   A=[M/W]phlcom            B=[W/U]phlcom            -> 
+p29_L15 OK S A=movt                   B=movt                   -> them
+p29_L15 OK S A=mh                     B=mh                     -> to
+p29_L16 OK S A=q                      B=q                      -> a
+p29_L16 NO   A=xnk[x/a]hknmnhi        B=xnkxhknmnhi            -> disdosition
+p29_L16 OK S A=yhp                    B=yhp                    -> for
+p29_L16 --   A=Kvq[q/g]v              B=Kv[q/g][g/q]v          -> 
+p29_L16 OK   A=mov[f/p]               B=movf                   -> they
+p29_L16 OK S A=bqnm                   B=bqnm                   -> wait
+p29_L16 OK   A=[m/n]h                 B=mh                     -> to
+p30_L00 OK S A=ovqp                   B=ovqp                   -> hear
+p30_L00 OK S A=hy                     B=hy                     -> of
+p30_L00 NO S A=tp:                    B=tp:                    -> mr
+p30_L00 --   A=[G/L/Q]phcqi           B=[L/Q]phcqi             -> 
+p30_L00 OK   A=[q/g]ppne[q/g]u        B=qppnequ                -> arrival
+p30_L00 OK S A=qm                     B=qm                     -> at
+p30_L00 --   A=m[a/o]v                B=mov                    -> 
+p30_L00 NO   A=hql                    B=[h/n]ql                -> oau
+p30_L01 NO   A=:wqq[c/e]v-            B=:wqqcv-                -> baage
+p30_L01 OK S A=qix                    B=qix                    -> and
+p30_L01 OK S A=ch                     B=ch                     -> go
+p30_L01 NO   A=qym[o/v]pbqp[x/a]k     B=qymopbqp[x/a]k         -> afthrwards
+p30_L01 OK S A=mh                     B=mh                     -> to
+p30_L01 OK   A=mo[v/w]                B=mov                    -> the
+p30_L01 --   A=[Q/L/P]vixv            B=[P/Q]vixv              -> 
+p30_L02 NO S A=ehlk,                  B=ehlk,                  -> vous
+p30_L02 OK S A=bnmo                   B=bnmo                   -> with
+p30_L02 OK S A=mov                    B=mov                    -> the
+p30_L02 OK S A=pvkm                   B=pvkm                   -> rest
+p30_L02 NO S A=Nch                    B=Nch                    -> igo
+p30_L02 OK S A=quhic                  B=quhic                  -> along
+p30_L02 OK S A=bnmo                   B=bnmo                   -> with
+p30_L03 OK S A=movt                   B=movt                   -> them
