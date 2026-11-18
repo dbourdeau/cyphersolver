@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "santa-cruz-c50-d213",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.213 (PARES 12877198), images 32-38",
    "date": "6 December 1630",
    "year": 1630,
@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "PARES images",
     "image_quality": "good",
-    "notes": "Transcribed in full, 7 pages."
+    "notes": "Transcribed in full, 7 pages. Corrected 18 Nov 2026 after a blind check of sign shapes by one reviewer: 11 changes (QX -> X at two line starts, an omitted O, X ir -> Xir, tor -> for, xar -> xor, fri -> fir, J -> J_ (underlined J, a code sign) x3, J -> J2 (a different hooked sign, value unknown)); 8 were tested blind, 3 (two J_ and the J2) were seen on the image but not tested blind. List and sources in NOTES.md."
    }
   },
   {
@@ -114,7 +114,7 @@
   ],
   "attack": "known plaintext",
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28",
+  "last_date": "2026-11-18",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
@@ -175,10 +175,19 @@
    "kind": "verification",
    "what": "Decrypt audit, repair: the 141 flagged words were verified one by one against decryption.txt and the key files; 122 [x] marks in 119 words added to reading.md (codes with no key row, homophone values not in the key files, letters and words supplied), no letter changed; 16 words follow the second values now in key_K6A_additions.tsv and are not marked; dropped or reordered letters have no mark. v2_score hole rate of reading.md 0.023 before, 0.115 after.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "control",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Decrypt audit follow-up (PR #710): the 141 unmarked departures sorted (63 values in the EM table of K6A but not in key_K6A.tsv, 5 values not attested, 9 possible misreadings of a sign, 64 reader's choices); blind sign-shape check by one reviewer (10 signs + 2 controls); 11 transcription corrections; 26 EM values added as key_K6A_additions_EM.tsv; every word the key files do not give marked; recount 92.0%, under the 95% bar.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key rebuilt from contemporary cipher/decipherment pairs of the same correspondence, validated on a held-out pair, then applied to an undeciphered letter.",
@@ -186,9 +195,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.992,
+  "fraction_read": 0.92,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule: 1,162 of 1,171 words read from the sense (1,112 certain, 28 probable, 22 restored); 9 unresolved.",
+  "fraction_read_source": "Figure of record, measured on the repository files of this pull request (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv): 1,078 of 1,172 cipher words read by the sure-words rule (unmarked or probable {x}); 1,057 (90.2%) if probable words are also counted as holes. Every word the key files do not give is marked. Earlier figures: 99.2% (28 Oct 2026, Daniel's rule before the audit), 86.9% on the marked copy of the decrypt audit (PR #710). research/reading_audit/v2_score.py gives 0.927 (hole rate 0.073) because it also counts the 69 plain-text words and counts capitalised restorations as read; see NOTES.md.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -205,8 +214,19 @@
   ],
   "gaps": [
    {
-    "item": "nine unresolved words (codes 29, 28, lor, nat, dol x2, dul, mur, fri); date of the Vilani dispatch",
-    "blocker": "open-codes"
+    "item": "five unresolved code groups: ‹29› (in the date of the Vilani dispatch), ‹lor› ‹nat›, ‹mur›, ‹28›",
+    "blocker": "open-codes",
+    "detail": "never seen in a contemporary pair of key A"
+   },
+   {
+    "item": "group 104 inside \"[mira a despedir]\" and the J2 sign of 32/5 (\"[despachos]\" restored)",
+    "blocker": "open-codes",
+    "detail": "104 = desp- rests on a 0.224 EM share; J2 occurs in no pair"
+   },
+   {
+    "item": "reader's choices that stay marked (expanded abbreviations, supplied letters and words) and values not attested in the pairs (com[i]sario x4, [ninguna] x4)",
+    "blocker": "needs-physical-access",
+    "detail": "only the plain-text draft, if it survives at Simancas (AGS Estado, Milán, 1630), could check them"
    }
   ],
   "texts": [
@@ -218,14 +238,15 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
+    "state": "read in part",
     "summary": "October 1630: before besieged Casale, the French and Spanish armies are about to fight when a young papal envoy, Giulio Mazarini, rides between the lines and wrests an agreement. On 6 December Philip IV answers his governor of Milan, the Marquis of Santa Cruz, in cipher: he approves the agreement, which “restored the reputation” of a discredited Emperor, wants a peace concluded before March, orders a secret inquiry into the army’s unreadiness, insists that Casale and Mantua stay guarded by the Emperor and that the Milanese be fortified — “and above all do not spend a single real badly”.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Sonnet 5.5 (write-up review)",
-     "date": "2026-10-30",
-     "note": "reading.md and translation.md read as sentences: five long chancery paragraphs (Vilani's arrival and the Casale agreement of Mazarini; seek a better peace but conclude by March; the answer to the Duke of Savoy and the inquiry into the army; fortify the Milanese and spend nothing badly). The nine unresolved words (29, 28, lor, nat, dol x2, dul, mur, fri) leave every sentence parseable; 28 probable and 22 restored words are marked and justified in NOTES."
-    }
+     "by": "Claude Opus 5.5 (re-read after the 18 Nov 2026 corrections)",
+     "date": "2026-11-18",
+     "note": "reading.md read as sentences after the corrections: the five chancery paragraphs still parse; the marks now cover every word the key files do not give (94 marked words: reader's choices, values not attested in the pairs, restored and unresolved groups; and 21 probable words). Changes of sense: \"cuando el ejército francés\" (tel = quando), \"de [ninguna] manera\" x3 (the underlined L, as in \"sin L contemplación\"), \"conforme a la cual\" and \"en lo cual\" (dol), \"de {cualquier} contravención\" (dul), \"lo que se os dize\" (fir), \"la [ciudad] y castillo de Casal\"."
+    },
+    "read_share": 0.927
    },
    {
     "doc": "santa-cruz-c50-d167",
@@ -239,13 +260,21 @@
   ],
   "key_file": [
    "key_K6A.tsv",
-   "key_K6A_additions.tsv"
+   "key_K6A_additions.tsv",
+   "key_K6A_additions_EM.tsv"
   ],
   "provenance": "contributed",
   "validation": {
    "date": "2026-10-28",
    "verdict": "pass",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key K6A frozen, then scored on D.167 against its contemporary decipherment: 0.752 of words, 0.857 of characters, against p99 0.257 / 0.591 for 200 permuted-value control keys; criterion (0.75 / 0.85) met narrowly. Earlier K5 checks: D.163 0.842, D.175 0.871, D.31 0.705 (words)."
+   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key K6A frozen, then scored on D.167 against its contemporary decipherment: 0.752 of words, 0.857 of characters, against p99 0.257 / 0.591 for 200 permuted-value control keys; criterion (0.75 / 0.85) met narrowly. Earlier K5 checks: D.163 0.842, D.175 0.871, D.31 0.705 (words). The pass is narrow (0.752 against 0.75); the blind check of 18 Nov 2026 tests sign shapes and does not re-test the key."
+  },
+  "human_check": {
+   "date": "2026-11-18",
+   "by": "Brice Dudout",
+   "passage": "D.213 (images 32-36): 10 sign shapes and 2 controls chosen before any answer (selection rule in NOTES.md): 33/8, 35/21, 32/15, 34/3, 36/1, 36/19, 36/21, 33/1, 33/21, 32/10",
+   "result": "corrected",
+   "note": "Blind choice of the sign shape on the PARES images among shapes cut from the same letter, no value, gloss or reading shown; the sheet was prepared by AI agents, the choices are his alone. Controls 2/2; 10 of 10 shapes as proposed; 8 transcription corrections tested blind, 3 more seen on the image but not tested blind (32/15 J_, 32/16 J_, 32/5 J2). Declared fault: one reference sample of question q08 (32/5) showed a different sign; the answer holds for the other sample. One reviewer only. The check confirms sign shapes, not the key. Sheet and answers are not in the repository."
   }
  }
 }

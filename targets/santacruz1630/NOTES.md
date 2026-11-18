@@ -1,6 +1,6 @@
 # Philip IV to the Marquis of Santa Cruz, governor of Milan, Madrid, 6 December 1630 (catalogue 725)
 
-Status: read (Brice Dudout, 28 Oct 2026; Daniel's rule: 1,162 of 1,171 words read from the sense, 99.2%; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted).
+Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 92.0% of the cipher words by the sure-words rule, measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for
 https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630 (not yet online: GitHub account suspended at the time of writing).
@@ -31,18 +31,18 @@ the royal cipher “A” of Philip IV’s letters to Santa Cruz (1629–1632), a
 
 ## Reading
 
-First published reading, to our knowledge; the original letter is marked “sin descifrar” and we know of no contemporary decipherment and no edition; a plain-text draft may survive at Simancas, not consulted (see the caveats). Rule applied: Daniel Bourdeau’s, 95% of the words read from the sense. Enciphered part: 1,171 words. Certain: 1,112 (95.0%). Probable {x}: 28 (2.4%). Restored from the sense [x]: 22 (1.9%). Unresolved ‹…›: 9 (0.8%). Words read from the sense: 1,162 / 1,171, 99.2%. Key validation on a held-out letter: 0.752 of the words, 0.857 of the characters (threshold 0.75 / 0.85, met narrowly).
+The figures of this section are those of 28 Oct 2026, before the decrypt audit; the recount of 18 Nov 2026 is in the last section. First published reading, to our knowledge; the original letter is marked “sin descifrar” and we know of no contemporary decipherment and no edition; a plain-text draft may survive at Simancas, not consulted (see the caveats). Rule applied: Daniel Bourdeau’s, 95% of the words read from the sense. Enciphered part: 1,171 words. Certain: 1,112 (95.0%). Probable {x}: 28 (2.4%). Restored from the sense [x]: 22 (1.9%). Unresolved ‹…›: 9 (0.8%). Words read from the sense: 1,162 / 1,171, 99.2%. Key validation on a held-out letter: 0.752 of the words, 0.857 of the characters (threshold 0.75 / 0.85, met narrowly).
 
 Counts follow Daniel's rule (CONTRIBUTING.md): certain 1,112; probable {x} 28; restored from the sense [x] 22;
 unresolved ‹…› 9. "Certain" means every syllable or code of the word has an attested value in the pairs; the choice
 between homophones that the key does not separate well is made by the shape of the word. The mechanical decoding with
 K6A (`decryption.txt`) leaves 56 of 2545 groups without a value.
 
-Files: `transcription.txt`, `decryption.txt`, `reading.md` (Spanish), `translation.md` (English), `key_K6A.tsv`, `validation/`.
+Files: `transcription.txt`, `decryption.txt`, `reading.md` (Spanish), `translation.md` (English), `key_K6A.tsv`, `key_K6A_additions_EM.tsv` (18 Nov 2026), `validation/`.
 
 ## Justification of the probable and restored words
 
-- **{francés} ×2, {franceses} ×6.** Code 155, eight times. It occurs in no letter of Philip IV deciphered at the time, but the Infanta Isabella Clara Eugenia’s cipher letter to Santa Cruz (14 February 1631, same key) and its contemporary decipherment render it “franceses” (“que los franceses”). The context requires it everywhere: the army trying to relieve the citadel of Casale, the places held from the Duke of Savoy.
+- **{francés} ×2, {franceses} ×6** (unmarked since 18 Nov 2026: 155 = franceses is in `key_K6A_additions_EM.tsv`). Code 155, eight times. It occurs in no letter of Philip IV deciphered at the time, but the Infanta Isabella Clara Eugenia’s cipher letter to Santa Cruz (14 February 1631, same key) and its contemporary decipherment render it “franceses” (“que los franceses”). The context requires it everywhere: the army trying to relieve the citadel of Casale, the places held from the Duke of Savoy.
 - **{Alemania} ×2.** Code 152, never seen in a pair. “encaminen las tropas a …”, “esta gente que hubiere de pasar a …”: the imperial troops are going home; no other name fits. “Alemania” is written fel (attested) elsewhere in the letter: the clerk had two forms.
 - **{veinte}, {veintinueve}, o{ctub}re.** Date of the dispatch brought by Senator Vilani. The figures are hard-to-read literal numbers (the middle group ‹29› remains unresolved); the month is certain from the context (the Casale agreement dates from 26 October 1630). The PARES record speaks of the “suceso de 26 de octubre”: the exact date of Santa Cruz’s letters remains uncertain.
 - **{gran} (cuidado).** Homophone attested only once in the pairs; “con gran cuidado y deseo” is a chancery formula.
@@ -52,12 +52,12 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md` (Spanish), `translati
 - **{demostración}.** Code seen once; “obliga a una gran demostración” (an exemplary sanction) follows the report of the army’s shortcomings and precedes the order to investigate.
 - **{ambas}.** Syllables with rare homophones; “que ambas plazas y la de Mantua” repeats “en ambas plazas”, written earlier with certain values.
 - **{esos}, {pueda}, {conveniente}.** Homophones attested only once; “dentro de todos esos estados y feudos imperiales”, “que se pueda ver en los efectos”, “porque es conveniente que vos y el duque de Feria”: only one grammatical reading.
-- **[despachos], [halló], [villa], [cuenta], [cuidado], [esto], [muchas], [se], [la], [y] ×3, pudiere[is].** Words left out by the clerk (no cipher group at that point) or abbreviated; restored from the construction: “hacer los despachos para la paz”, “la resistencia que allá halló en el mío”, “la villa y castillo de Casal” (against “la ciudadela”), “dio cuenta”, “poniendo en ello tal cuidado”, “asentado esto”, “de muchas maneras”, etc.
+- **[despachos], [halló], [villa], [cuenta], [cuidado], [esto], [muchas], [se], [la], [y] ×3, pudiere[is].** Words left out by the clerk (no cipher group at that point) or abbreviated; restored from the construction: “hacer los despachos para la paz”, “la resistencia que allá halló en el mío”, “la ciudad y castillo de Casal” (now read from the underlined J, see the last section), “dio cuenta”, “poniendo en ello tal cuidado”, “asentado esto”, “de muchas maneras”, etc.
 - **[gran] ×2.** Left out in “mirar con [gran] atención” and “es [cosa] de [gran] peso”; the same formula occurs elsewhere in the letter (“con gran secreto”, “con gran rigor”).
 - **[cosa], [de hacer], re[novar la].** “es cosa de gran peso”, “la guerra que se ha de hacer”, “que no nos deje a renovar la guerra”: groups missing or truncated in the cipher; the sense is imposed.
 - **[de Saboya].** Code 115 means “duque [de Saboya]” in the pair D.193↔D.194 (19 June 1630); here “Respondo al duque … a las cartas que me ha escrito”.
 - **[concluido], [paz], [seguridad].** Word codes never seen in a pair (R02, N, bor), replaced by the only word the sentence admits: “como si no se hubiere concluido”, “ganar en la paz”, “mirar por la seguridad de ese Estado”. We count them as restored, not as read.
-- **‹…› unresolved.** Nine words: ‹29› (in the date), ‹lor› ‹nat› (“dio cuenta aquí … el senador Vilani”), ‹dol› ×2, ‹dul› (the Infanta uses it for “quando” and “assi”, neither fits here), ‹mur›, ‹fri›, ‹28›. We propose nothing.
+- **‹…› unresolved.** Nine words on 28 Oct 2026: ‹29› (in the date), ‹lor› ‹nat› (“dio cuenta aquí … el senador Vilani”), ‹dol› ×2, ‹dul›, ‹mur›, ‹fri›, ‹28›. Since 18 Nov 2026 dol = qual and dul = qualquier (EM table) and fri is fir = di (blind check); five remain, for which we propose nothing.
 
 ## Caveats
 
@@ -153,3 +153,75 @@ answered on 18 Nov 2026 (sheet S: 2 controls of 2, 9 target signs counted after 
 reading whose key test is this weak. To restore the key condition would need the frozen working file with a hash that
 verifies, and a new key test, its bar written first and not lower than what failed before, on a pair not yet opened.
 Nothing else in this folder (class, read share, reading) was changed here.
+## Decrypt audit follow-up and blind check, 18 Nov 2026
+
+The decrypt audit (PR #710, Daniel Bourdeau) found 141 words of `reading.md` that departed from the key without a mark. This section records how they were sorted, what a blind check of the sign shapes showed, and the recount. All figures below are measured on our copy of the files in this folder.
+
+**Sorting of the 141 departures.** Each word was aligned letter by letter with its groups and put in one class:
+
+| class | words | what it is |
+|---|---|---|
+| value in the EM table of K6A, not in `key_K6A.tsv` | 63 (47, plus 16 with fer = do or X = t) | a gap in the key file, not in the reading: Cas[a]l ×7 (P = casa), q = b or d ×10, 104 = despacho, fru, plo, tan, xol, 165, gli, 205… |
+| value not attested in the pairs | 5 | com[i]sario ×4 (C = comi), [ninguna] (the underlined L) |
+| sign possibly misread in the transcription | 9 | underlined J ×2, QX at a line start ×2, X ir, for, tor, xar |
+| reader's choice | 64 | expanded abbreviations ([minist]r[o]s, ma[jestad], asimi[smo]…), supplied letters and words, omitted letters, changed words |
+
+Three reader's choices went against a key value that fits, and are corrected: "[andando]" → "cuando" (tel = quando), "[por]" → "de" (tre = de), "de [necesidad]" ×3 → "de [ninguna] manera" (the same underlined L as in "sin [ninguna] contemplación").
+
+**Blind check (one reviewer).** Brice Dudout chose, on the PARES images, the shape of 10 signs among two or three shapes cut from the same letter, with "none / other shape", "illegible" and "not a sign" as further answers. No value, gloss, reading or place was shown. The sheet was prepared by AI agents; the choices are his alone. Sheet and answers are kept outside the repository.
+
+Selection rule, fixed before any answer: (1) one sign for each kind of doubt on which a word departing from the key depends, where another shape would give the word as read (underlined J, QX at a line start ×2, X ir, for, tor, xar); (2) a rare code sign on which several words depend (the underlined L, 4 words); (3) an unresolved group whose shape might be that of a known token (fri), and a sign visible on the image but not transcribed (after QX in 33/8). Two controls with a known answer (fan and the underlined P) in clear places. Order of questions and options drawn at random, positions of the proposed shape balanced.
+
+Result: controls 2/2; 10 of 10 shapes as proposed. Declared fault: in question q08 (underlined J, 32/10), one of the two reference samples (32/5) was a different sign, a hooked underlined I; the answer holds for the other sample, which is the target shape. That sign of 32/5 is now transcribed J2. The check confirms sign shapes; it does not test the key.
+
+**Eleven transcription corrections** (`transcription.txt`; image/line):
+
+| place | change | source |
+|---|---|---|
+| 33/8 | O inserted after QX (ejem-p-lo) | blind check q01 |
+| 35/21 | QX → X at the line start (des-t-reza) | blind check q02 |
+| 32/15 | QX → X at the line start (en-t-regar) | blind check q09 |
+| 34/3 | X ir → Xir, one sign (e-nbi-a, envía) | blind check q11 |
+| 36/1 | tor → for ("y don Juan") | blind check q10 |
+| 36/19 | xar → xor | blind check q06 |
+| 36/21 | fri → fir = di ("lo que se os dize") | blind check q05 |
+| 32/10 | J → J_ (underlined J, a code sign) | blind check q08 |
+| 32/15 | J → J_ | seen on the image, not tested blind (it was a reference sample of q08) |
+| 32/16 | J → J_ | seen on the image, not tested blind |
+| 32/5 | J → J2 (different sign, value unknown) | seen on the image, not tested blind (the faulty sample of q08) |
+
+Three of the eleven corrections were seen on the image but not tested blind. `decryption.txt` is regenerated from the corrected transcription with `key_K6A.tsv`, unchanged (40 lines change).
+
+**Key additions.** `key_K6A_additions_EM.tsv` holds 26 values that the EM alignment of K6A learnt on the pairs but that `key_K6A.tsv` drops (the file keeps one value per token, the commonest, and drops codes aligned fewer than twice), each with its posterior share in the EM table, and 4 further values the reading uses, the same as the decrypt audit proposes (X = t, fer = do, 155 = franceses, hon = Piamonte). The posterior share is a share, not a count: several values rest on small shares (C = comu 0.040, 72 = ra 0.044, QX = n 0.065, pen = cep 0.075), and the words that use them could be counted as probable instead. `key_K6A.tsv` is frozen and unchanged.
+
+**Reading.** In `reading.md` every word that the key files (`key_K6A.tsv`, `key_K6A_additions_EM.tsv`) do not give for the groups as transcribed is marked. Besides the three corrections above: "conforme a la cual" and "en lo cual" (dol = qual, EM), "de {cualquier} contravención" (dul = qualquier, an ambiguous EM value, so probable; the supplied [la] and [y] removed), "lo que se os dize" (fir), "la [ciudad] y castillo de Casal" (the underlined J is the code of ciudad(ela); it was "[villa]"). The translation follows these changes.
+
+**Count.** On the cipher words of `reading.md` (body after "## Reading", plain-text italics excluded):
+
+| copy | words | sure (unmarked) | sure-words rule (unmarked or probable {x}) |
+|---|---|---|---|
+| reading.md of 28 Oct 2026 | 1,171 | 1,109 (94.7%) | 1,137 (97.1%) |
+| marked copy of the decrypt audit (#710) | 1,171 | 990 (84.5%) | 1,018 (86.9%) |
+| corrected copy, `key_K6A.tsv` only | 1,172 | 1,009 (86.1%) | 1,030 (87.9%) |
+| **this folder: corrected copy, both key files** | 1,172 | 1,057 (90.2%) | **1,078 (92.0%)** |
+
+The figure of record is the last one: 92.0% by the sure-words rule, measured on the files of this folder (`fraction_read` 0.92). It is under the 95% bar however it is counted, so the class is "read in part". The 87.9% quoted on #710 is the sure-words rule on the corrected copy without the EM additions; 1,009 words is the sure-only count of that copy (86.1%).
+
+The gap to `research/reading_audit/v2_score.py` (0.885 on the #710 marked copy, 0.927 on this `reading.md`, kept as `read_share`) comes from what it counts: it adds the 69 plain-text words of the title and date, which are all read, to the denominator; it counts a capitalised restoration as read; it counts one hole per word inside a bracket of several words; and, when a file has no "## Reading" header, it also scores the conventions paragraph (this `reading.md` now has the header).
+
+**Limits.** The blind check had one reviewer. Three of the eleven corrections were seen on the image but not tested blind. The held-out test of the key passed only narrowly (0.752 of words, 0.857 of characters, against 0.75 / 0.85), and the blind check does not re-test it.
+
+## Remaining gaps
+
+- Five unresolved code groups: ‹29› (in the date of the Vilani dispatch), ‹lor› ‹nat› ("dio cuenta aquí … el senador Vilani"), ‹mur›, ‹28> - blocker: open-codes; never seen in a contemporary pair of key A.
+- Group 104 inside "[mira a despedir]" and the J2 sign of 32/5 (where "[despachos]" is restored) - blocker: open-codes; the EM value of 104 (desp-) rests on a 0.224 share, and J2 occurs in no pair.
+- Reader's choices that stay marked (expanded abbreviations, supplied letters and words) and values not attested in the pairs (com[i]sario ×4, [ninguna] ×4) - blocker: needs-physical-access; only the plain-text draft, if it survives at Simancas (AGS Estado, Milán, 1630, not described item by item), could check them.
+
+## Escalation
+
+- [x] siblings: the 9 PARES units of catalogue 725-727 (Santa Cruz C.50-51) inventoried; about 30 contemporary decipherments opened, 14 of them used as pairs, plus D.163, D.175, D.31/32 and the held-out D.167/168.
+- [x] clear-pages: the letter is marked "sin descifrar" and its unit holds no decipherment; the plain passages (title, date) are read.
+- [x] known-keys: the three keys of the fonds (A 1629-1632, B 1632, C 1635) compared; the letter is in key A.
+- [x] print: web search for an edition (28 Oct 2026), none found; the Simancas draft is possible but not consulted.
+- [x] key-rebuild: K6A learnt by EM on the pairs; the EM values that `key_K6A.tsv` drops added as `key_K6A_additions_EM.tsv` (18 Nov 2026).
+- [x] retry: every unread group retried with the EM table and the blind check (18 Nov 2026): dol, dul and fri resolved; five groups, 104 and J2 remain.
