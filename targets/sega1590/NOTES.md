@@ -52,3 +52,7 @@ From the counts already in these notes, over the enciphered words only: 26 Nov 1
 probable and 2 unresolved words (<canonizatorio>, <c>) as holes; 16 Jan 1591 **46 of 52 (88.5%)**, the 6 probable words
 as holes. Both letters and the target go **read -> read in part** (was 134 of 136, 98.5%). The key is Meister's
 published key no. 65; the probable words are the reader's. No image re-read. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
+
+## contributed Francia 32 transcriptions
+
+[Prabal Gupta?s Francia 32 files](francia32/README.md) ([PR #823](https://github.com/dbourdeau/cyphersolver/pull/823)) contain the sign rows, the literal output and the two checks against contemporary decipherments. R5612 and R5616 ff. 71r?71v supply alternate transcriptions of the two letters read here. R5614, R5616 ff. 61v?63v, R5617 and R5621 are supplementary mechanical decodes. They need readings in sentences and have no measured word share. R5618 and R5620 remain undecoded under key 65 and belong with catalogue 881. The percentage for this target covers its two original readings.
