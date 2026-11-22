@@ -7,6 +7,11 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='tsas187240', label='Cambridge Geniza pen trial', year='undated', y=0, place='Cairo Geniza', st='stuck', stt='glyph passage unread',
+         title='A Cairo Geniza pen trial with unread signs (Cambridge T-S AS 187.240)',
+         blurb='A dotted alphabet and a quotation from Psalm 45 identify two Hebrew exercises. The separate glyph passage repeats, but a proposed alphabet reading fails on the next row.',
+         quote='My tongue is the pen of a skilled scribe &middot; Psalm 45:2',
+         rights='Cambridge University Library, Taylor-Schechter Collection. Manuscript images linked at source.'),
     dict(slug='tsk2423', label='Cairo Genizah recipe book', year='probably 11th c.', y=1050, place='Cairo Genizah', st='partial', stt='partly deciphered',
          title='Two fragments of a Cairo Genizah cipher recipe book',
          blurb='A repeated word on the Cambridge strip and a provisional incense list on the reverse of the New York strip. Both carry a heading for ophthalmia.',
@@ -3955,3 +3960,5 @@ IMAGES['sfondrati1583'] = None
 IMAGES['ornelas1914'] = None
 
 IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2208', 'U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog')
+
+IMAGES['tsas187240'] = None
