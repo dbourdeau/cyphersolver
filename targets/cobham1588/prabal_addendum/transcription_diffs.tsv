@@ -1,0 +1,55 @@
+# Complete list of every difference between Brice Dudout's untouched dudout/frozen/R849*_chiffre.tsv
+# and Prabal Gupta's scan-checked rows (prabal_addendum/rows_R849*.tsv), verified directly on the 7,200 px scans.
+# Brice Dudout's files in dudout/frozen/ are NOT modified.
+# Diff categories:
+#   label_remap          = relabelling May/June upright hooked-stem rho (written Y in dudout/frozen/) to M (m),
+#                          or R8496 Gamma (written r in dudout/frozen/) to T (e), pending @bdudout's confirmation on #921.
+#   hesitation_resolved  = selecting one of Brice Dudout's own {a|b} alternatives on the scan (or removing a redundant dot in W = dot+stroke).
+#   dudout_addendum      = correction already declared by Brice Dudout in dudout/frozen/PREREG-B.addendum-B1-R8495-corr.md.
+#   glyph_diff           = visual glyph reading that differs from dudout/frozen/ on the 7,200 px scan.
+# Places deliberately KEPT UNCHANGED from dudout/frozen/ (explaining earlier discrepancies flagged on #921):
+#   - R8490 C05d (A h 7 Y): Y is tilted gamma (r), distinct from upright rho (M) in C05c right beside it -> stays Y (ther).
+#   - R8492 E09a (B 7 A I R): 4th sign on scan is inverted-T I, not W -> stays B 7 A I R (earlier "be two" withdrawn).
+#   - R8492 E18c ({Y|h} 7 + O -> M 7 + O): last three signs on scan are genuinely 7 + O (mebd), not made;
+#     only {Y|h} -> M is remapped (directly explaining why Brice's row gave "promisismebd").
+#   - R8492 E21a (7 N I {Y|h} . T -> 7 N I M . T): final dot + T kept as written (enim.e, not altered to I A).
+#   - R8495 R08 (monaey), R09a (7 A h R A), R10 (tocutid, en, enoient), R11 (w.reng, preisT), R14 (stnliy): kept faithful to ink.
+#   - R8496 C01 (Westmurlaid I for n), C02 (withon, France, servas), C05 (tretter Y=r, earlier "treason" withdrawn),
+#     C06 (wauco final R), C07 (nto missing I), C08 (final {P|Y}), C10 (flace metathesis, evr missing e): all kept faithful to ink.
+record	id	folio_line	diff_kind	dudout_frozen_chiffre	scan_checked_chiffre	explanation
+R8490	C05	80r l19	label_remap	7 | A R | D 7 Y N O E | A h 7 Y | A u V A I | A R | A h 7 A | A c V M 7 A	7 | A R | D 7 M N O E | A h 7 Y | A u V A I | A R | A h 7 A | A c V M 7 A	C05c pos 3 is upright hooked-stem rho (M=m, dem[a]nde), visually distinct from tilted gamma (Y=r, ther) in C05d immediately following; pending @bdudout Q1.
+R8492	E01	88r l2	label_remap	8 V {Q|Z} {G|K} w R N | K v L L A {Y|h} c V X h	8 V {Q|Z} {G|K} w R N | K v L L A M c V X h	E01b pos 6 is upright hooked-stem rho (M=m; Brice note: rho non barre). Both words remain unresolved (K open).
+R8492	E04	88r l3	hesitation_resolved	h {Q|Z} u E N	h Q u E N	Resolves Brice's {Q|Z} to his first choice Q (a) -> haven.
+R8492	E08	88r l4	glyph_diff	Q G V 7 A | L 7 N A | + R N | X {c|R} N A h L T	Q G V 7 A | L 7 N A | + R N | M R N A h L T	E08d pos 1 on scan is upright hooked-stem rho (M=m), not X; pos 2 is R (o); final sign stays T (Gamma=e -> monthle, not changed to X).
+R8492	E09	88r l5	hesitation_resolved	B 7 A I R | I A Q {L|P} I | U N A A Q V u I N G c A A {h|L|P} 7 | {S|h} K	B 7 A I R | I A Q L I | U N A A Q V u I N G c A A {h|L|P} 7 | {S|h} K	Resolves {L|P} in Italian to Brice's first choice L; E09a (B 7 A I R) and E09e-f ({h|L|P} 7 | {S|h} K) kept unchanged.
+R8492	E10	88r l5	label_remap	I A N 7 {Y|h} I O | U N A R N I d	I A N 7 M I O | U N A R N I d	E10a pos 5 is upright hooked-stem rho (M=m; Brice note: rho non barre); pos 4 stays 7 (is nemid = is n[a]mid).
+R8492	E14	88r l7	glyph_diff	L I | u | 7 V T d N | · | A h E A R N | ·	O 7 L I u 7 V | T d N | · | A h E A R N | ·	Two glyphs before L I u 7 V (read as clear "or" in pass 1, noted "passe 2 : peut-etre O R chiffres" by Brice) are cipher O 7 (de), joining L I u 7 V as deliver; T d N stays open.
+R8492	E15	88r l8	hesitation_resolved	O I u 7 V A R N | X d · I · V Z | A R L D {R|T} 7 V A	O I u 7 V A R N | X d · I · V Z | A R L D T 7 V A	E15c pos 5 is right-angled Gamma (T=e) -> soldeers (sold[i]ers).
+R8492	E17	88r l9	label_remap+glyph_diff	N u {Y|h} B {R|T} V d N	N u M B T V | d F	Pos 3 is upright hooked-stem rho (M=m, already C in cle_R8492_derivee); pos 5 is Gamma (T=e); final sign is two-stem F (f, noted by Brice in cle_R8492_derivee) -> number of.
+R8492	E18	88r l10	label_remap+glyph_diff	L {7|I} V G {R|T} | L V d {Y|h} I A I A {Y|h} 7 + O	L Q V G T | L V d M I A I A | M 7 + O	E18a pos 2 read as curved reversed-c Q (a) and pos 5 as Gamma (T=e) -> large; both {Y|h} in E18b-c are upright hooked-stem rho (M=m) -> promisis | mebd (7 + O kept unchanged from Brice's row, explaining "promisismebd").
+R8492	E20	88r l12	hesitation_resolved	I N A {R|T} L L I G E N A	I N A T L L I G E N A	Pos 4 is right-angled Gamma (T=e, already B in cle_R8492_derivee) -> intelligens.
+R8492	E21	88r l13	label_remap	7 N I {Y|h} · T | 15 | 7 I N O I {E|I} A | A V 7 N d {E|I} A {L|8} R V A I O	7 N I M · T | 15 | 7 I N O I {E|I} A | A V 7 N d {E|I} A {L|8} R V A I O	E21a pos 4 is upright hooked-stem rho (M=m); final dot + T kept unchanged (enim.e).
+R8492	E22	88r l13	label_remap	X V 7 A E V | {Y|h} A A A 7 I	X V 7 A E V | M A A A 7 I	E22b pos 1 is upright hooked-stem rho (M=m); passage stays unresolved.
+R8492	E24	88r l14	hesitation_resolved	I N | F V v N 8 {I|E}	I N | F V v N 8 E	Final glyph is L-shaped E (e) -> france.
+R8492	E25	88r l14	glyph_diff	{U|c} P I A u V	U L I A u V	Pos 1 is U (a); pos 2 read as crossed-circle phi (L=l) rather than P (p) -> a lisur (a leisure).
+R8492	E29	88r l21	hesitation_resolved	W · I N A {R|T} V	W I N A T V	Dot after W is part of W (dot+stroke); pos 5 is Gamma (T=e, already B in cle_R8492_derivee) -> winter.
+R8495	R01	92r l12	label_remap	I 7 Y I A | L I G {L|h} Y 7 N	I 7 M I A | L I G h M 7 N	Both Y glyphs are upright hooked-stem rho (M=m); {L|h} resolved to h -> iemis lighmen (proper name kept open).
+R8495	R02	92r l12	glyph_diff	v 8 B W v V O | I R N | A R N	7 D W v V O | I R N | A R N	Explains "acbward" vs "Edward": Brice read 7 signs v 8 B W v V O (acbward); scan reading takes pos 1 as rounded 7 (e), pos 2 as vertical infinity D (d), and merges B W into single dot+stroke W (w) -> 6 signs 7 D W v V O (edward) before untouched I R N | A R N (ionson).
+R8495	R04	92r l13	glyph_diff	7 n | B V + O G 7 A	7 n | B V I O G 7 A	Pos 3 of B V + O G 7 A is descending-stem inverted-T I (i), matching R13 B V I O G I A (already suggested by Brice in R8495_cle_derivee) -> bridges; 7 n kept unchanged.
+R8495	R05	92r l13	glyph_diff	8 h c V X	8 h c V G	Final glyph at right margin read as barred X (G=g), joining R06 T O (ed) across line break -> charged.
+R8495	R06	92r l14	glyph_diff	T O A n P N L 7 X A | L + F A T N U N A	T O | A n U N L 7 X A | L I F A T N U N A	In Stanleys, pos 5 (Brice's P) is U/c (a) crossed by the long-s descender of "imprisoned" from l13 above (noted by Brice); in liftenant, pos 2 (+) is descending-stem I (i).
+R8495	R07	92r l14	glyph_diff	L 7 A n · E B V A	L 7 A n E V A	Extended horizontal foot of L-shaped E (e) split by Brice into . E B; single E gives letters.
+R8495	R08	92r l15	label_remap	R N Y | d N v 7 | {+|X} L c A n	R N | M d N v 7 X | L c A n	Pos 3 is upright hooked-stem rho (M=m) and {+|X} is X (y) -> on monaey last (missing d in mon[d]ay kept faithful to ink).
+R8495	R09	92r l16	label_remap+glyph_diff	7 A h R A | N 7 V | D + A Y u {+|X} O E	7 A h R A | N 7 V | D I A M u X O E	R09a (7 A h R A) kept unchanged (unresolved); in R09c, + is descending-stem I (i), Y is upright hooked-stem rho (M=m), {+|X} is X (y) -> dismuyde (Dixmude).
+R8495	R10	92r l17	dudout_addendum	A h 7 V E A R 8 | u A + O | 7 N | 7 N d I 7 N A R F N E · Y L R V A	A h 7 V E | A R 8 u A + O | 7 N | 7 N d I 7 N A | R F | N E W L R V A	Applies Brice's own declared correction (. Y -> W, newport) from dudout/frozen/PREREG-B.addendum-B1-R8495-corr.md; all other signs (tocutid, en, enoient) kept unchanged.
+R8495	R11	92r l18	glyph_diff	F d V W · V T N G R F | u | 7 V A I A n d A h 7 7 | L V 7 + n T	F d V | W · V T N G | R F | u 7 V A I A | n d | A h 7 7 | L V 7 I n T	In R11e, + is descending-stem I (i); W . V T N G (w.reng) and final T in preis[t] kept unchanged from Brice's row.
+R8495	R14	92r l21	glyph_diff	d O A n N L I {+|X}	A n N L I X	Initial d O is clear secretary-hand "to" after "com"; {+|X} is X (y) -> stnliy (missing a in St[a]nliy kept faithful to ink).
+R8495	R15	92r l21	glyph_diff	I V · E A h N R B P 7	I V · E A h | N R B L 7	In noble, pos 4 read as crossed-circle phi (L=l) rather than P; I V . E A h kept unchanged.
+R8495	R16	92r l22	label_remap	Y T N	M T N	Pos 1 is upright hooked-stem rho (M=m) -> men.
+R8496	C01	96v l1	label_remap+hesitation_resolved	A h 7 r V L L E R F W 7 A A Y u V L {Q|7} I O | L U A A T D | B | X	A h 7 | T V L L E | R F | W 7 A A M u V L Q I O | L U A A T D | B | X	r (defined as Gamma = T possible in Brice's R8496 header) -> T (e, erlle); Y -> M (rho=m); {Q|7} -> Q (a); pos 10 I in Westmurlaid kept unchanged (Westmurla[n]d).
+R8496	C04	96v l3	hesitation_resolved	A {Q|7} V u {Q|7} N A | I S R N | L V 7 X A A	A 7 V u Q N A | I S R N | L V 7 X A A	Resolves Brice's two {Q|7} hesitations in servant to 7 (e) and Q (a); Ihon and preyst unchanged.
+R8496	C06	96v l4	label_remap+hesitation_resolved	R F | L E A A E V A | F c V A h r L {Q|7} O I W {U|v} u 8 R	R F | L E A A E V A | F c V | A h T | L Q O I | W U u 8 R	r (Gamma) -> T (e) gives for the before ladi; {Q|7} -> Q, {U|v} -> U; final R in wauco kept unchanged (Wauc[e]).
+R8496	C07	96v l8	hesitation_resolved	W V I A A T N | N A R {7|T} N G L {Q|7} N O	W V I A A T N | N A R | T N G L Q N O	Resolves {7|T} -> T (e) and {Q|7} -> Q (a) in England; missing initial I in N A R ([i]nto) kept unchanged.
+R8496	C08	96v l9	label_remap+hesitation_resolved	{8|P} V {Q|7} F A I A V r A {7|T} V {P|Y}	8 V Q F A I | A V T A 7 V {P|Y}	Resolves {8|P} -> 8, {Q|7} -> Q, r (Gamma) -> T (e), {7|T} -> 7 -> crafti treter[?]; final {P|Y} kept unchanged.
+R8496	C10	96v l10	hesitation_resolved	F L {Q|7} 8 E A R {7|T} u V	F L Q 8 E | A R | 7 u V	Resolves {Q|7} -> Q (a) and {7|T} -> 7 (e); flace (metathesis for false) and evr (ev[e]r) kept faithful to ink.
+R8496	C11	96v l12	hesitation_resolved	{8|P} {Q|7} L A c N | B | {Q|7} V V {I|W} N r X	8 Q L A c N | B {Q|7} V V {I|W} N r X	Resolves {8|P} -> 8 and {Q|7} -> Q in captan; surname B[arrin...?] kept unresolved.

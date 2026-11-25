@@ -1,0 +1,50 @@
+# Word-by-word contemporary interlinear gloss witnesses from DECODE R8488 (BL Harley MS 287 f. 75r, Ostend, 9 April 1588) and DECODE R8493 (BL Harley MS 287 f. 89r, 1588).
+# Verified directly on the 7,200 px scans (no image published here; cite DECODE R8488 and DECODE R8493).
+# Sign notation follows targets/cobham1588/dudout/frozen/R8489_f78r_entrainement.tsv and targets/cobham1588/signs.tsv:
+#   T = Gamma (right-angled hook, e); 7 = e; M = propto / upright hooked-stem rho (m); Y = gamma (r, y);
+#   L = phi (crossed circle, l or p); P = vartheta (loop with long sweeping tail, p);
+#   U = cup (a); c = o/a; + = b; 8 = c; D = infinity (d); F = barred H (f); G = barred X (g);
+#   h = thorn (h); I = inverted T (i); w = omega (k); N = double-barred cross (n); Z = 2-shape (o);
+#   V = r; A = caret (s, t); u = two dots or colon (u, v); W = dot and stroke (w); X = x/gamma-like stroke.
+# Additional clear-text corroboration on DECODE R8496 (BL Harley MS 287 f. 96v, lower-left postscript under Cobham's signature, line 4):
+#   "w^t hym comyth one roper" (plain English secretary hand, matching cipher C03 V c L 7 V = roper on f. 96v l. 3).
+group	record	folio_line	sign_row	gloss	attested_value	note
+T_is_e	R8493	89r l5	T N A 7 N D	entend	T=e	initial Gamma stands directly under e; 7 stands under the second e in the same word
+T_is_e	R8493	89r l6	L V Z 8 7 T D	proceed	T=e, L=p	sixth sign Gamma stands under the second e (7 T = ee); compare l11 proceid (L V Z 8 7 I D)
+T_is_e	R8493	89r l9	L V T A 7 N D	Pretend	T=e, L=p	third sign Gamma stands under the first e; 7 stands under the second e in the same word
+T_is_e	R8493	89r l13	+ T	be	T=e	Gamma stands under e (compare l1 - 7 and l14 + 7 for be)
+T_is_e	R8493	89r l13	h 7 T V	heer	T=e	third sign Gamma stands under the second e (7 T = ee), immediately following be (+ T)
+M_vs_Y	R8488	75r l18	8 Z N A V Y	contrye	Y=y	gamma stands under final y (contrast with M = m below)
+M_vs_Y	R8488	75r l18	G Y 7 U A	great	Y=r	gamma stands under r
+M_vs_Y	R8488	75r l20	F Y Z M	from	Y=r, M=m	both gamma (r) and propto (m) co-occur in the same four-letter word
+M_vs_Y	R8488	75r l21	Z u Y	our	Y=r	gamma stands under r
+M_vs_Y	R8488	75r l22	+ Y	by	Y=y	gamma stands under y
+M_vs_Y	R8488	75r l22	A h 7 Y	they	Y=y	gamma stands under y
+M_vs_Y	R8488	75r l22	M U D 7	made	M=m	propto stands under m
+M_vs_Y	R8488	75r l22	M 7 U N 7 A	meanes	M=m	propto stands under m
+M_vs_Y	R8488	75r l24	P 7 V F Z Y M 7	performe	Y=r, M=m, P=p	gamma (r) and propto (m) stand adjacent in the same word
+M_vs_Y	R8488	75r l27	8 Z M I N G	coming	M=m	propto stands under m
+M_vs_Y	R8488	75r l29	M 7 N	men	M=m	propto stands under m (compare R8495 R16 hooked-stem rho + Gamma + N = men)
+M_vs_Y	R8493	89r l1	M U Y	may	M=m, Y=y	hooked-stem rho/propto (m) and gamma (y) co-occur in the same word
+M_vs_Y	R8493	89r l4	A h 7 M	them	M=m	propto stands under m (contrast with they = A h 7 Y two words later on the same line)
+M_vs_Y	R8493	89r l4	A h 7 Y	they	Y=y	gamma stands under y (directly contrasting with them = A h 7 M on the same line)
+M_vs_Y	R8493	89r l9	V 7 M Z u 7	remove	M=m	propto stands under m
+M_vs_Y	R8493	89r l10	F V Z M	from	M=m	occurs twice on l10 showing both the upright hooked-stem rho form and horizontal propto for m
+M_vs_Y	R8493	89r l13	M Y	my	M=m, Y=y	propto (m) and gamma (y) stand side by side as two distinct glyphs
+M_vs_Y	R8493	89r l15	V 7 M Z u 7	remove	M=m	propto stands under m
+L_is_lp	R8488	75r l21	u P Z N	upon	P=p	sweeping-tail vartheta for p; compare arrival (U V V I u U L) and willing (W I L L I N G) with crossed-circle phi for l on the same line
+L_is_lp	R8488	75r l23	P Z P 7 A	popes	P=p	sweeping-tail vartheta for p, next to legat (L 7 G U A) with crossed-circle phi for l
+L_is_lp	R8488	75r l28	P V 7 L U A 7 A	prelates	P=p, L=l	both vartheta (p) and crossed-circle phi (l) in the same word (matching targets/harley287/key.tsv long-stem vs short-stem phi)
+L_is_lp	R8493	89r l1	L I A L 7	litle	L=l	crossed-circle phi stands under l twice
+L_is_lp	R8493	89r l2	h Z L 7 D	hoped	L=p	crossed-circle phi with longer descending stem stands under p
+L_is_lp	R8493	89r l4	L L U Y	play	L=p, L=l	two crossed-circle phi signs stand side by side for p and l (first stem slightly longer)
+L_is_lp	R8493	89r l4	u L Z N	upon	L=p	crossed-circle phi with long stem stands under p
+L_is_lp	R8493	89r l6	Z N L Y	only	L=l	crossed-circle phi stands under l
+L_is_lp	R8493	89r l7	A c L F A Y	salfty	L=l	crossed-circle phi stands under l
+L_is_lp	R8493	89r l8	7 X 8 7 L A I Z N A	exceptions	L=p	crossed-circle phi stands under p (note: second sign is x-like caret/X under x)
+L_is_lp	R8493	89r l12	L L U 8 7	place	L=p, L=l	two crossed-circle phi signs stand side by side for p and l
+L_is_lp	R8493	89r l12	h Z L 7	hope	L=p	crossed-circle phi stands under p
+L_is_lp	R8493	89r l13	L Z V D	lord	L=l	crossed-circle phi stands under l
+L_is_lp	R8493	89r l13	W I L L Z + Y	willowby	L=l	crossed-circle phi stands under ll
+L_is_lp	R8493	89r l14	L 7 U u 7	leave	L=l	crossed-circle phi stands under l
+L_is_lp	R8493	89r l15	A h U L	shal	L=l	crossed-circle phi stands under l
