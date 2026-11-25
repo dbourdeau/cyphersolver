@@ -142,6 +142,41 @@
     "from": "Constantinople",
     "to": "Stockholm"
    }
+  },
+  {
+   "id": "rel5_p114r_p120r",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (image series R0003582), images 114R to 118R and 120L to 120R (folios 13 to 16, excluding 119L to 119R)",
+   "date": "Relation No. 5, Pera in Constantinople, 1/12 April 1739 (reporting late November to 19/30 December 1738; received 28 September 1739)",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik Höpken and Edvard Carlson, Constantinople -> the King of Sweden",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 11,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary Stockholm chancery Swedish interlinear decipherment exists on the earlier-arriving duplicate copy ('Douppelt', Relation No. 6, received 25 June 1739) in the same volume R0003582 on images 029R to 035R. Images 114R to 120R themselves carry no gloss and were transcribed and decoded blind to images 029R to 033R and 035L to 035R."
+   },
+   "length": {
+    "tokens": 1610,
+    "unit": "code groups",
+    "measured": true,
+    "file": "prabal_addendum/transcription.txt",
+    "distinct": 241
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images, full size (lbiiif.riksarkivet.se, R0003582)",
+    "image_quality": "good",
+    "notes": "1,610 four-digit cipher groups across 11 unglossed pages (p114R to p118R, p120L to p120R), contributed by Prabal Gupta (Issue #924). Supralinear Swedish vowel diacritics (ring for a-ring, two strokes or single cursive stroke for umlaut a/o) are stripped in prabal_addendum/transcription.txt and catalogued group-by-group in prabal_addendum/diacritics.tsv (110 marked groups)."
+   },
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   }
   }
  ],
  "system": {
@@ -201,7 +236,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-03",
-  "last_date": "2026-11-03"
+  "last_date": "2026-11-24"
  },
  "solution": [
   {
@@ -302,6 +337,33 @@
    "technique": [
     "EM alignment"
    ]
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "transcription",
+   "what": "Prabal Gupta (Issue #924) transcribed Swedish interlinear glosses from R0003582 images 18, 34, and 50 (Relation No. 6, 1/12 April 1739) and 11 unglossed pages (p114R to p118R, p120L to p120R; 1,610 four-digit groups), building a separate Swedish Code-1 key extension (157 swedish_gloss + 50 bare_inferred in prabal_addendum/key_swedish.tsv) beside WAINUT's key.tsv. Committed together in prabal-rje/branicki-1757 (commit b647718bcd3a8b373ccdddecad6a2e6afee02811, 2026-11-23 22:19:06 -0500); no pre-bare-page freeze claimed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "solver",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Reproducible mechanical decode of the 11 unglossed pages (prabal_addendum/scripts/decode.py): strict Tier-1 key (243 groups = 157 swedish_gloss + 86 WAINUT, excluding bare_inferred 1462 and 1601) decodes 1,509/1,610 groups (93.7%: 1,431 swedish_gloss + 78 WAINUT); Tier 1+2 (293 groups) decodes 1,604/1,610 (99.6%), leaving 6 single-occurrence tokens unvalued (1113, 1475, 1195, 1492, 1186, 1726).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "what": "Archival duplicate check, diacritic audit, conflict reconciliation, and automated alignment check (prabal_addendum/check.md, prabal_addendum/scripts/verify_reading.py): established that all 11 unglossed pages (Relation No. 5, first fair copy, received 28 Sept. 1739) duplicate the glossed duplicate copy (Relation No. 6, received 25 June 1739) on R0003582 images 029R to 035R (events of Nov.-Dec. 1738, not Dec. 1739); catalogued 110 supralinear Swedish vowel diacritics (diacritics.tsv); reconciled all 6 conflicts against WAINUT's confirmed values (1220, 1352, 1624, 1742, 1462, 1601); verified all 1,610 groups letter-by-letter against strict Tier-1 (478/643 sure Tier-1 cipher words = 74.3%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "literature search",
+   "what": "Five English and Swedish web searches for a printed edition or transcription of Hopken and Carlson's Relation No. 5/6 (1/12 April 1739, Riksarkivet SE/RA/2119/2119.1/I/9/21, R0003582); only their 1768/2007 travel accounts and secondary historiography (Malmstrom, SBL, Gorur 2021 citation, Kuneralp's Villeneuve edition) were found, no printed edition of these despatches.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -319,12 +381,19 @@
     "label": "bare postscript, image 263",
     "method": "key recovered based on adjacent plaintext",
     "extent": "none"
+   },
+   {
+    "label": "11 unglossed pages of Relation No. 5 (1/12 April 1739), images 114R to 118R and 120L to 120R",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "none",
+    "basis": "Separate Swedish gloss key extension (157 swedish_gloss + 50 bare_inferred in prabal_addendum/key_swedish.tsv) beside WAINUT's key.tsv: strict Tier-1 (243 groups) decodes 1,509/1,610 groups (93.7%: 1,431 swedish_gloss + 78 WAINUT) and yields 478/643 sure Tier-1 cipher words (74.3%) by prabal_addendum/scripts/verify_reading.py. All 11 pages duplicate the glossed copy on R0003582 images 029R to 035R and remain filed decoded, not read pending maintainer review."
    }
   ],
   "first_break": false,
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "fraction_read": 0.03,
   "fraction_read_method": "estimated",
@@ -354,6 +423,20 @@
     "role": "verification",
     "note": "one independent AI reader, blind on the 164 groups of 260; no human palaeographer",
     "date": "2026-11-03"
+   },
+   {
+    "who": "prabal",
+    "role": "key corrected",
+    "note": "Swedish Code-1 gloss key extension from R0003582 images 18, 34, 50 (157 swedish_gloss + 50 bare_inferred in prabal_addendum/key_swedish.tsv), supralinear diacritic analysis, and reconciliation of six conflicts with WAINUT's confirmed values (Issue #924)",
+    "date": "2026-11-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/924"
+   },
+   {
+    "who": "prabal",
+    "role": "transcription",
+    "note": "Swedish gloss runs of R0003582 images 18, 34, 50 (725 groups) and 11 unglossed pages p114R to p118R, p120L to p120R (1,610 groups) with 110 diacritic marks (Issue #924)",
+    "date": "2026-11-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/924"
    }
   ],
   "texts": [
@@ -424,9 +507,28 @@
     "state": "decoded, not read",
     "summary": "No contemporary decipherment. Decoded with the final key: fragments only ('Drogueman', 'Grand Vizir', '-fensive'); 15 of 55 groups are not in the key.",
     "note": "Decoded, not read. The language is unsettled: the clear Swedish word 'angående' stands in the postscript, so the French-syllable fragments carry little weight."
+   },
+   {
+    "doc": "rel5_p114r_p120r",
+    "label": "Relation No. 5 (1/12 April 1739, first fair copy): 11 unglossed pages (images 114R to 118R, 120L to 120R)",
+    "transcription": "prabal_addendum/transcription.txt",
+    "decryption": [
+     "prabal_addendum/decryption_frozen.txt",
+     "prabal_addendum/decryption_expanded.txt"
+    ],
+    "reading": "prabal_addendum/reading_sv.md",
+    "translation": "prabal_addendum/reading_en.md",
+    "language": "sv",
+    "clear_markup": "{}",
+    "state": "decoded, not read",
+    "summary": "Höpken and Carlson report late November to 19/30 December 1738 events in Constantinople: following Count Bonneval's exile, the Grand Vizier releases a captain's family; Ottoman insiders warn of the Grand Vizier's temperament during Ramadan while conferences conclude with the French Ambassador and troop levies continue; on 19/30 December the Porte's Dragoman visits at dawn and the envoys warn that further delay risks being taken by the King of Sweden for coldness.",
+    "note": "Filed decoded, not read pending maintainer review (no self-authored reading_review). Strict Tier-1 key (243 groups = 157 swedish_gloss + 86 WAINUT, excluding bare_inferred 1462 and 1601) decodes 1,509/1,610 groups (93.7%: 1,431 swedish_gloss + 78 WAINUT) and yields 478/643 sure Tier-1 cipher words (74.3%) by prabal_addendum/scripts/verify_reading.py; Tier 1+2 (293 groups) decodes 1,604/1,610 groups (99.6%). All 11 pages duplicate the glossed copy on R0003582 images 029R to 035R (see prabal_addendum/check.md)."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "prabal_addendum/key_swedish.tsv"
+  ],
   "gaps": [
    {
     "item": "Postscript 263",
