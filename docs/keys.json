@@ -5628,6 +5628,22 @@
    "by": "cyphersolver",
    "year": null,
    "note": "22 invented signs for the Hebrew letters, read from the scribe's own unlabelled alphabet rows and the frequent short words; variant signs for tav, resh, het and tsade; dots for the Arabic letters without a Hebrew equivalent. A. Elbaum had mapped the signs first (unpublished)."
+  },
+  {
+   "id": "k-vocbatavia-a",
+   "label": "VOC Batavia number cipher, system A (KEY_v2), 1623-1643: rebuilt from the 1634 glosses",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with AI agents (Claude)",
+   "year": 1634,
+   "note": "Homophonic numbers 1 to about 74; 47 values from the glossed cipher words of the 20 Feb 1634 letter (NA 1.04.02 inv. 1108) and 13 set from the 1623 context, agreeing with the 1623 margin decipherment. Frozen 25 Nov 2026 and applied unchanged to the 1640 postscript (9/11) and the 1643 letter (59/86 groups); 0 of 5,000 shuffles (targets/vocbatavia/key/KEY_v2.tsv)."
+  },
+  {
+   "id": "k-vocbatavia-b",
+   "label": "VOC Batavia mixed letter cipher, system B (KEY_B_v1), 1640-1643: values from contemporary glosses",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with AI agents (Claude)",
+   "year": 1643,
+   "note": "Letters and numbers each standing for a plain letter, for names, places and goods; Roman numerals XXI and IV as code words. Built only from the interlinear glosses of 1640 and 1643; no held-out test passed (LC_KEY_v1 5/13 on the 1640 letter words) (targets/vocbatavia/key/KEY_B_v1.tsv)."
   }
  ],
  "links": [
@@ -9158,6 +9174,18 @@
    "target": "tsnsj479",
    "how": "rebuilt from",
    "note": "recovered from the folio's alphabet rows and frequent words, confirmed by Burda verses 1-2"
+  },
+  {
+   "key": "k-vocbatavia-a",
+   "target": "vocbatavia",
+   "how": "rebuilt from",
+   "note": "rebuilt from the 1634 glosses and the 1623 context; deciphers 53 of 54 cipher words of 1623 and the system-A words of 1640 and 1643"
+  },
+  {
+   "key": "k-vocbatavia-b",
+   "target": "vocbatavia",
+   "how": "partial",
+   "note": "gloss values only; the B words count as holes"
   }
  ],
  "sources": [
@@ -10698,6 +10726,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-tsnsj479"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vocbatavia-a"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vocbatavia-b"
   }
  ],
  "unlinked": {
