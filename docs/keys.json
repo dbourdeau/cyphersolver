@@ -5628,6 +5628,14 @@
    "by": "cyphersolver",
    "year": null,
    "note": "22 invented signs for the Hebrew letters, read from the scribe's own unlabelled alphabet rows and the frequent short words; variant signs for tav, resh, het and tsade; dots for the Arabic letters without a Hebrew equivalent. A. Elbaum had mapped the signs first (unpublished)."
+  },
+  {
+   "id": "k-fenian1885",
+   "label": "Fenian letter No. II number alphabet, 1885: one shifted alphabet over 60-85 (A = 77, J = 60)",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with AI agents (Claude)",
+   "year": 1885,
+   "note": "Two-digit numbers for letters, letter n written 60 + (n + 16) mod 26. Recovered from the ciphertext with the crib IRISH WORLD (x-y-x repeat); checked on WOLFE TONE, CANADA, RUS-A and OUR NAT-E L-D; 0 of 5,000 random keys and shuffles reach it (targets/fenian1885letter2/key/KEY.tsv)."
   }
  ],
  "links": [
@@ -9158,6 +9166,12 @@
    "target": "tsnsj479",
    "how": "rebuilt from",
    "note": "recovered from the folio's alphabet rows and frequent words, confirmed by Burda verses 1-2"
+  },
+  {
+   "key": "k-fenian1885",
+   "target": "fenian1885letter2",
+   "how": "rebuilt from",
+   "note": "recovered from the ciphertext alone; gives the letters of 67 of 71 pairs"
   }
  ],
  "sources": [
@@ -10698,6 +10712,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-tsnsj479"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-fenian1885"
   }
  ],
  "unlinked": {
