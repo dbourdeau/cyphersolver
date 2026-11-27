@@ -1,9 +1,8 @@
 # fenian1885letter2: Fenian letter "No. II", London, 24 June 1885 (number code for names and key words)
 
-Status: read in part (write-up left to the maintainers). Filed as a pull request on 26 Nov 2026 AEST (25 Nov UTC) at Malcolm McBratney's direction, with the
+Status: read in part (written up 30 Nov 2026: docs/fenian1885letter2.html). Filed as a pull request on 26 Nov 2026 AEST (25 Nov UTC) at Malcolm McBratney's direction, with the
 open items below stated rather than closed. Work by Claude sessions (claude-opus-5-5) in hunts40 G3/B2, 25-26 Nov 2026.
-No person has checked the transcription, the key or the reading yet (AI-checked only). The site write-up was added to
-the pull request on 27 Nov 2026.
+No person has checked the transcription, the key or the reading yet (AI-checked only). The target was landed linearly on 28 Nov 2026 (Malcolm McBratney agreed); the site write-up was made by the maintainers.
 The checks were done with AI tools and no person checked each record by hand.
 
 ## Source
