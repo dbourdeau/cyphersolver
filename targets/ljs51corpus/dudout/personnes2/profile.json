@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "target": "ljs51corpus",
+ "title": "Penn LJS 51: people named in the compiler's headings, second pass (partial profile, contribution only)",
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "targets/ljs51corpus/identity_ibn_durayhim.md (Daniel Bourdeau) and PR #1050 (first pass)",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": ["images", "cleartext context"],
+  "attack": "none",
+  "human_role": "Brice Dudout chose the task and set the rules (criterion fixed and hashed before the searches); an AI agent searched the OpenITI texts and wrote up.",
+  "models": ["claude-opus-5-5"],
+  "first_date": "2026-11-28",
+  "last_date": "2026-11-29"
+ },
+ "outcome": {
+  "credits": [
+   {"who": "dudout", "role": "identification", "note": "LJS 51 headings, second pass: Ibn Murajil's Alexandria post dated 760/761 (Dhayl al-Ibar)", "date": "2026-11-29"}
+  ]
+ }
+}
