@@ -175,26 +175,40 @@
       }
     ],
     "texts": [
-      {
-        "doc": "T1",
-        "label": "T1, 18 Feb 1737",
-        "transcription": "transcription.txt",
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "language": "fr",
-        "state": "read in part",
-        "summary": "108 of 255 cipher words sure."
+     {
+      "doc": "T1",
+      "label": "T1, 18 Feb 1737",
+      "transcription": "transcription.txt",
+      "decryption": "decryption.txt",
+      "reading": "reading.md",
+      "language": "fr",
+      "state": "read in part",
+      "summary": "108 of 255 cipher words sure.",
+      "reading_review": {
+       "grade": "B",
+       "by": "OpenAI Codex (AI text review)",
+       "date": "2026-11-28",
+       "note": "Read the 0060 opening alongside T1 in reading.md. The Porte, king, commerce and navigation are identifiable across lines, with broken syntax between them. Clear text supplies the explicit warning about French trade. Retain 108/255 sure. Reviewed repository texts only; no manuscript image check."
       },
-      {
-        "doc": "T2",
-        "label": "T2, 2 Apr 1737",
-        "transcription": "transcription.txt",
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "language": "fr",
-        "state": "read in part",
-        "summary": "355 of 841 cipher words sure."
-      }
+      "translation": "translation_T1_en.md"
+     },
+     {
+      "doc": "T2",
+      "label": "T2, 2 Apr 1737",
+      "transcription": "transcription.txt",
+      "decryption": "decryption.txt",
+      "reading": "reading.md",
+      "language": "fr",
+      "state": "read in part",
+      "summary": "355 of 841 cipher words sure.",
+      "reading_review": {
+       "grade": "B",
+       "by": "OpenAI Codex (AI text review)",
+       "date": "2026-11-28",
+       "note": "The February dispatch is recalled in clear. T2 recovers phrases about a conference, consuls, the maritime powers and Naples. Intervening subjects and clauses are frequently lost. Retain 355/841 sure and the failed 0.661 key test. Reviewed repository texts only; no manuscript image check."
+      },
+      "translation": "translation_T2_en.md"
+     }
     ]
   }
 }
