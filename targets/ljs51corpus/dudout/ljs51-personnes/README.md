@@ -8,10 +8,8 @@ people as "not identified (not checked)". Nothing in Daniel's files is changed.
 - Each heading was re-read on the Penn IIIF images (2343 px = OPenn, public domain; "University of Pennsylvania, LJS 51,
   OPenn") at 1-2.5x, and the readings were frozen (SHA-256 `ffa417d7…6a2b`, 2026-11-28T14:23:35Z) before any biographical
   search, so that a candidate could not steer the reading. The frozen file is committed here as `NOMS.md`. Frozen SHA-256 (full):
-  `ffa417d72ee883c5ebb43d131897d3a4c87da7216b3ac98f606333a56d0d6a2b`. One change was made for the repository, and only
-  one: line 4 named a folder on our local disk where the image crops are kept; it now reads «[dossier local des crops]».
-  The committed file hashes to `b5f32bdadeb9ef13f29a840142b19d315595861aaaccf364c360f475f1c62c49`; all other lines (the
-  readings) are byte-identical to the frozen file, which we can send privately so the frozen hash can be checked.
+  `ffa417d72ee883c5ebb43d131897d3a4c87da7216b3ac98f606333a56d0d6a2b`; the committed
+  file is byte-identical, so `sha256sum NOMS.md` checks the freeze directly.
 - Criterion fixed in advance: **certain** = at least 3 independent matching elements (ism, laqab, father/grandfather, nisba,
   office, place, date) and none against; **probable** = 2; **not found** = fewer, or homonyms not separated. A modern
   summary alone counts as **probable** until the printed pages are seen.
