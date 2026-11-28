@@ -11,12 +11,12 @@ For each result written by measure.py (a JSON file with "tool": "cyphersolver-ho
   * the recorded manifest commit exists and holds that same manifest;
   * the order is shown: the manifest commit is an ancestor of, and not the same as, the commit that added the result;
     or, when the manifest commit is no longer in history (a squashed pull request), an issue comment carrying the
-    manifest hash was posted before the result commit (checked with --online; reported, not failed, without it).
+    manifest hash was posted before the result commit (checked with --online; unverified without it).
   An RFC 3161 reply recorded by measure.py also shows the order when its time is before the result commit.
 A manifest named by a PROTOCOL*.json with no result yet is listed as pending. Results written before this convention
 (no "tool" field), and the separate `timestamps/` stamp folders, are not checked here; their order rests on the
 contributor's record and the stamps they carry, and their pages say so.
-Prints "result: valid" when nothing fails.
+Prints "result: valid" only when all checked results are verified.
 """
 import glob
 import hashlib
@@ -49,10 +49,10 @@ def issue_comment_ok(url, digest, before):
     c = json.loads(out.stdout)
     if digest not in (c.get('body') or ''):
         return False, 'the issue comment does not carry the manifest hash'
-    if c.get('created_at', '9999') > before:
-        return False, f"the issue comment ({c.get('created_at')}) is later than the result commit ({before})"
-    if c.get('updated_at') and c['updated_at'] != c['created_at']:
-        return True, f"issue comment of {c['created_at']} carries the hash (edited {c['updated_at']}: check the edit history)"
+    if c.get('created_at', '9999') >= before:
+        return False, f"the issue comment ({c.get('created_at')}) does not predate the result commit ({before})"
+    if c.get('updated_at', c['created_at']) >= before:
+        return None, f"the comment was edited at or after the result ({before}); its earlier digest is unverified"
     return True, f"issue comment of {c['created_at']} carries the hash"
 
 
@@ -64,7 +64,7 @@ def check_result(root, path, online):
     if R.get('dry_run'):
         problems.append('dry run: not evidence')
     if not os.path.isfile(manifest):
-        return problems + [f"manifest {R.get('manifest')} missing"], notes
+        return problems + [f"manifest {R.get('manifest')} missing"], notes, True
     if freeze.sha256(manifest) != R.get('manifest_sha256'):
         problems.append('the manifest changed after the measurement')
     if not freeze.verify(manifest, quiet=True):
@@ -72,11 +72,11 @@ def check_result(root, path, online):
     G = R.get('git') or {}
     mc = G.get('manifest_commit')
     if not mc:
-        return problems + ['no manifest commit recorded'], notes
+        return problems + ['no manifest commit recorded'], notes, True
     rc = gitstate.adding_commit(root, path)
     if not rc:
         notes.append('result not committed yet: commit and push it')
-        return problems, notes
+        return problems, notes, False
     rtime = gitstate.commit_time(root, rc)
     failed = []   # why each proof of order that was tried did not hold; any one proof that holds is enough
 
@@ -89,7 +89,7 @@ def check_result(root, path, online):
         elif gitstate.is_ancestor(root, mc, rc):
             notes.append(f'order shown by git: manifest {mc[:10]} before result {rc[:10]}'
                          + ('' if G.get('manifest_commit_on_remote') else ' (not recorded as pushed when measured)'))
-            return problems, notes
+            return problems, notes, True
         else:
             failed.append(f'manifest commit {mc[:10]} is not an ancestor of the result commit {rc[:10]}')
     else:
@@ -111,21 +111,24 @@ def check_result(root, path, online):
         else:
             notes.append(f'order shown by RFC 3161 token: manifest stamped {info[1]}, result committed {rtime} '
                          '(TSA certificate chain not verified here)')
-            return problems, notes
+            return problems, notes, True
 
     issue = G.get('issue_comment')
     if issue and online:
         ok, msg = issue_comment_ok(issue, R.get('manifest_sha256', ''), iso_utc(rtime))
         if ok:
             notes.append('order shown by ' + msg)
-            return problems, notes
+            return problems, notes, True
+        if ok is None:
+            notes.append(msg)
+            return problems, notes, False
         failed.append(msg)
     elif issue or (tsr and info is None):
         notes.extend(f'not shown: {x}' for x in failed)
         notes.append('order not checked offline: ' + (f'run with --online for {issue}' if issue else 'install openssl'))
-        return problems, notes
+        return problems, notes, False
     problems.append('order not shown: ' + '; '.join(failed))
-    return problems, notes
+    return problems, notes, True
 
 
 def main(argv):
@@ -135,7 +138,7 @@ def main(argv):
     root = os.path.abspath(roots[0]) if roots else freeze.repo_root(HERE)
     tdir = os.path.join(root, 'targets')
     folders = [os.path.join(tdir, n) for n in names] if names else sorted(glob.glob(os.path.join(tdir, '*')))
-    bad = checked = 0
+    bad = checked = unverified = 0
     for folder in folders:
         results, used = [], set()
         for p in sorted(glob.glob(os.path.join(folder, '**', '*.json'), recursive=True)):
@@ -160,20 +163,28 @@ def main(argv):
                 pending.append(m)
         for p in results:
             checked += 1
-            problems, notes = check_result(root, p, online)
-            print(f"{'FAIL' if problems else 'ok  '} {gitstate.rel(root, p)}")
+            problems, notes, verified = check_result(root, p, online)
+            status = "FAIL" if problems else ("ok" if verified else "unverified")
+            print(f"{status} {gitstate.rel(root, p)}")
             for x in problems:
                 print('     FAIL', x)
             for x in notes:
                 print('     ', x)
             bad += bool(problems)
+            unverified += int(not verified and not problems)
         for m in pending:
             print(f'pend {gitstate.rel(root, m)}: frozen, not measured yet'
                   + ('' if freeze.verify(m, quiet=True) else ' (FAIL: a frozen file changed)'))
             bad += not freeze.verify(m, quiet=True)
     print(f'{checked} result(s) checked.')
-    print('result: ' + ('valid' if not bad else f'{bad} problem(s)'))
-    return 1 if bad else 0
+    if bad:
+        print(f'result: {bad} problem(s)')
+        return 1
+    if unverified:
+        print(f'result: unverified ({unverified} result(s))')
+        return 2
+    print('result: valid')
+    return 0
 
 
 if __name__ == '__main__':

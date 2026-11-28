@@ -44,7 +44,9 @@ def repo_root(start):
 
 def _inside(path, folder):
     try:
-        return os.path.commonpath([os.path.abspath(path), os.path.abspath(folder)]) == os.path.abspath(folder)
+        root = os.path.normcase(os.path.abspath(folder))
+        candidate = os.path.normcase(os.path.abspath(path))
+        return os.path.commonpath([candidate, root]) == root
     except ValueError:  # another drive on Windows
         return False
 
