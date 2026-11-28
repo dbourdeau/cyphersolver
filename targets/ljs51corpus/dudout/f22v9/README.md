@@ -2,7 +2,7 @@
 
 Contribution by dudout (Brice Dudout, with Claude). Images: University of Pennsylvania, LJS 51, OPenn (Penn IIIF, 2343 px; f. 22v = canvas 50, f. 23r = canvas 51).
 
-**Result: capped (not validated).** The frozen criterion was missed, but there is a clear signal above the controls in the primary test. No key is claimed.
+**Both directions failed the frozen criterion.** The frozen criterion was missed, but there is a clear signal above the controls in the primary test. No key is claimed.
 
 ## Prior work
 
@@ -26,7 +26,7 @@ Contribution by dudout (Brice Dudout, with Claude). Images: University of Pennsy
 
 The primary decode of signs 41-81 is `انبﻻمارا?ال?اامل?ب?وال?ومعندو?ولذالك?دنذر`. The compiler's text is `لبنيﻻخبارالشاملشوقوالصومعندوصولذلكقدنذر`.
 
-In the primary test the score beats all 200 controls by more than 0.30, so the plaintext is the right text and the cipher is essentially a substitution. However, 40 training signs do not reach the 0.85 threshold. The PREREG declared this power limit in advance: on synthetic data of the same size, a true key reached 0.85 in only 3 of 10 trials.
+In the primary test the score beats all 200 controls by more than 0.30, showing that the map learned on one half predicts the other better than the shuffled controls. However, 40 training signs do not reach the 0.85 threshold. The PREREG declared this power limit in advance: on synthetic data of the same size, a true key reached 0.85 in only 3 of 10 trials.
 
 ## Exploratory observations after the measurement (whole text, NOT validated)
 
