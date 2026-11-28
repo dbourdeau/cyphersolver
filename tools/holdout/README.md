@@ -39,7 +39,7 @@ All files of one test live in `targets/<target>/verification/`, with a version n
 
 `python tools/holdout/check.py [target ...]` checks every result: not a dry run, frozen files unchanged, the manifest
 commit holds the manifest, and the order shown by git ancestry, by the RFC 3161 time, or (with `--online`) by the issue
-comment. It prints `result: valid`. `python tools/holdout/test_holdout.py` runs the tests in a throwaway repository.
+comment. It prints `result: valid` after verification. Exit 2 means chronology remains unverified, including a registry comment last edited at or after the result commit. Exit 1 indicates a failed check. `python tools/holdout/test_holdout.py` runs the tests in a throwaway repository.
 
 ## Choosing the metric
 

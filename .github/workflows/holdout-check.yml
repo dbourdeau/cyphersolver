@@ -7,18 +7,14 @@ on:
   pull_request:
     paths:
       - 'tools/holdout/**'
-      - 'targets/**/PROTOCOL*.json'
-      - 'targets/**/RESULT*.json'
-      - 'targets/**/MANIFEST*.sha256'
-      - 'targets/**/*.tsr'
+      - 'targets/**'
+      - '.github/workflows/holdout-check.yml'
   push:
     branches: [main]
     paths:
       - 'tools/holdout/**'
-      - 'targets/**/PROTOCOL*.json'
-      - 'targets/**/RESULT*.json'
-      - 'targets/**/MANIFEST*.sha256'
-      - 'targets/**/*.tsr'
+      - 'targets/**'
+      - '.github/workflows/holdout-check.yml'
 
 permissions:
   contents: read

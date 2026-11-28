@@ -233,6 +233,17 @@ class HoldoutTests(unittest.TestCase):
         self.assertEqual(out.returncode, 0, out.stdout)
         self.assertIn('order shown by RFC 3161 token', out.stdout)
 
+    def test_registry_comment_must_predate_result_in_its_current_form(self):
+        import check
+        from unittest.mock import patch
+        url = 'https://github.com/example/project/issues/1#issuecomment-7'
+        for edit, expected in [('2026-11-01', True), ('2026-11-02', None), ('2026-11-03', None)]:
+            comment = dict(body='digest', created_at='2026-10-31', updated_at=edit)
+            with patch.object(check.subprocess, 'run') as api:
+                api.return_value.returncode = 0
+                api.return_value.stdout = json.dumps(comment)
+                self.assertIs(check.issue_comment_ok(url, 'digest', '2026-11-02')[0], expected)
+
     def test_crlf_gives_same_hash(self):
         sys.path.insert(0, HERE)
         import freeze
