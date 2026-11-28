@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "target": "ljs51corpus",
+ "title": "Penn LJS 51: shared sign alphabets within one correspondent's ciphers (frozen permutation test on Daniel Bourdeau's key files)",
+ "credits": [
+  {
+   "who": "dudout",
+   "role": "analysis"
+  }
+ ],
+ "conditions": {
+  "inputs": [
+   "key files and shape descriptions (targets/ljs51corpus/keys_eye at ff183e6da8)",
+   "piece headings (targets/ljs51corpus/chains_all.json, technique_note)"
+  ],
+  "first_date": "2026-11-28",
+  "last_date": "2026-11-29",
+  "human_role": "Brice Dudout chose the task and set the rules (protocol frozen and its hash posted on issue #1023 before the single measurement, 2000 random subsets, seed 1010); AI agents built the test, measured and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-11-29",
+   "kind": "analysis",
+   "what": "Shape-to-letter agreement within al-Mutarjim's 9 keyed chains vs the rest of 182 chains, coarse tokens from Daniel's shape descriptions; manifest sha256 1bc20dc3cec7cd6d8fd41ae298b16c883f08886d8687ec0b98cfc3196b748e17; criterion p <= 0.01 and within-group mean >= 0.50.",
+   "result": "failed (no evidence): delta +0.024, within-group mean 0.074, p 0.060; no other correspondent group above chance"
+  }
+ ]
+}
