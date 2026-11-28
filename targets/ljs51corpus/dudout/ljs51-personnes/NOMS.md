@@ -1,7 +1,7 @@
 # LJS 51 — lecture des en-têtes nommant des personnes (ljs51-personnes)
 
 Relu le 28/11/2026 sur les JPEG IIIF Penn 2343 px (= OPenn, PDM 1.0 ; « University of Pennsylvania, LJS 51, OPenn »),
-agrandissements 1×–2,5× (crops dans [dossier local des crops]).
+agrandissements 1×–2,5× (crops dans /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/ljs51/crops/personnes/).
 Fait AVANT toute recherche biographique. Notation : [?] = douteux ; ‹…› = illisible ; « non pointé » = ductus seul.
 Les lectures de Daniel (chains_all.json, origin/main d8ac608093) sont rappelées entre parenthèses quand elles diffèrent.
 
