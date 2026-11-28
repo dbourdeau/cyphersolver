@@ -60,8 +60,8 @@ const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight ||
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x14110e);
-scene.fog = new THREE.Fog(0x14110e, 4.5, 10);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.05, 30);
+scene.fog = EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED ? 30 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
 
 scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, 0.85));
@@ -74,10 +74,15 @@ sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.01;
 scene.add(sun);
 const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.5, -1); scene.add(fill);
 
-const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
-  new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
-table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
-scene.add(table);
+if (EMBED) {
+  const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
+    new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
+  table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
+  scene.add(table);
+} else {
+  const { furnishLibrary } = await import('./library.js');
+  furnishLibrary(scene, renderer, maxAniso);
+}
 const book = new THREE.Group(); scene.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
@@ -721,7 +726,29 @@ controls.enableDamping = true; controls.dampingFactor = 0.08;
 controls.minDistance = 0.5; controls.maxDistance = 5.5;
 controls.maxPolarAngle = Math.PI * 0.49;
 if (EMBED) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
-function resetView() { camera.position.copy(HOME.pos); controls.target.copy(HOME.target); controls.update(); }
+let referenceView = !EMBED && params.get('view') === 'figure5';
+let wide = !EMBED && params.get('view') !== 'book';
+function resetView() {
+  const reference=wide && referenceView;
+  if(reference){const {w,h}=size();camera.setViewOffset(w,h,0,-h*37/756,w,h);}
+  else camera.clearViewOffset();
+  camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? 63 : 32;
+  controls.maxDistance = reference ? 26 : wide ? 9.1 : 5.5;
+  controls.maxPolarAngle = Math.PI * (wide ? .52 : .49);
+  camera.updateProjectionMatrix();
+  if(reference){
+    camera.position.set(7.1,3.75,3.2);controls.target.set(7.1,3.75,-20.4);
+  } else if (wide) {
+    camera.position.set(1.3,2.8,6.9);
+    controls.target.set(0,.85,0);
+  } else {
+    camera.position.copy(HOME.pos);
+    controls.target.copy(HOME.target);
+  }
+  controls.update();
+  $('libraryView').textContent = wide ? 'Read book' : 'Library view';
+}
+$('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
 if ($('reset')) $('reset').onclick = resetView;
 if ($('zin')) $('zin').onclick = () => { camera.position.lerp(controls.target, 0.2); };
 if ($('zout')) $('zout').onclick = () => { camera.position.sub(controls.target).multiplyScalar(1.25).add(controls.target); };

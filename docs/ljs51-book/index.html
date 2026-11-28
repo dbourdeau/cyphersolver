@@ -12,6 +12,8 @@
   canvas { display:block; touch-action:none; }
   header { position:fixed; top:14px; left:16px; right:16px; display:flex; justify-content:space-between;
     align-items:flex-start; gap:16px; pointer-events:none; }
+  header { padding:10px 13px; border-radius:6px; background:linear-gradient(90deg,rgba(19,16,13,.88),rgba(19,16,13,.64)); }
+  details { margin-top:4px; max-width:540px; } summary { cursor:pointer; }
   header .t { pointer-events:auto; }
   h1 { margin:0; font-size:17px; font-weight:600; letter-spacing:.01em; }
   .sub { color:var(--dim); font-size:12.5px; margin-top:2px; }
@@ -26,11 +28,11 @@
   button { font:inherit; font-size:13px; color:var(--ink); background:rgba(239,230,212,.07);
     border:1px solid var(--line); border-radius:8px; padding:6px 11px; cursor:pointer; white-space:nowrap; }
   button:hover { background:rgba(239,230,212,.14); } button:disabled { opacity:.35; cursor:default; }
-  input[type=range] { flex:1; accent-color:var(--accent); }
+  input[type=range] { min-width:24px; flex:1; accent-color:var(--accent); }
   #loading { position:fixed; inset:0; display:grid; place-items:center; color:var(--dim); pointer-events:none;
     transition:opacity .5s; }
   .ez { display:none; }
-  body.embed header { display:none; }
+  body.embed header, body.embed #libraryView { display:none; }
   body.embed .ez { display:inline-block; }
   body.embed #bar { bottom:10px; padding:8px 10px 10px; }
   @media (max-width:640px){ .help{display:none} #labels{font-size:12px} button{padding:6px 8px} }
@@ -45,6 +47,9 @@
     <h1>LJS 51 · Collection of alphabets and encoded correspondence</h1>
     <div class="sub">Arabic manuscript, read right to left · photographs:
       <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html" target="_blank" rel="noopener">University of Pennsylvania Libraries, OPenn</a> (public domain)</div>
+    <details class="sub"><summary>Damascus · About the setting</summary>
+      The Ẓāhirīya Library as photographed in Damascus in 1899. The glass-fronted cases, plinth and patterned niche wall follow Figure 5 on p. 111 of <i>The Damascus Fragments</i>. The photograph belongs to the Max Freiherr von Oppenheim-Stiftung, Cologne. The desk, side aisles, reverse-wall shelves and lighting extend beyond the photograph. Their arrangement and the material colors are interpretive. LJS 51 is placed here for viewing.
+      <a href="https://www.opendata.uni-halle.de/bitstream/1981185920/110586/1/BTS_140_Damascus_Fragments.pdf#page=113" target="_blank" rel="noopener">1899 photograph</a> · <a href="?open=4&amp;view=figure5">Match the camera angle</a></details>
   </div>
   <div class="help">Drag a page to turn it, or click it. Drag the background to orbit, scroll to zoom.
     Keys: ← forward, → back.</div>
@@ -58,7 +63,8 @@
     <button id="back" title="Turn the right page back (→ key)">Back →</button>
     <button id="zout" class="ez" title="Zoom out" aria-label="Zoom out">&minus;</button>
     <button id="zin" class="ez" title="Zoom in" aria-label="Zoom in">+</button>
-    <button id="reset" title="Reset the camera">View</button>
+    <button id="libraryView">Library view</button>
+    <button id="reset" title="Reset the camera">Reset</button>
   </div>
 </div>
 
