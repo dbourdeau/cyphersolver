@@ -1,0 +1,4 @@
+[Your] (telegram) of the [eighth] of June: [we authorize] buying [only] paper, [stop].
+Do not [fulfill] the remaining [purchase orders] [without] our [confirmation], stop.
+The entire [plan] [is being revised], the [requisitions] of V[S]NKh (Supreme Council of the National Economy) are being [significantly] [reduced], [Narkomzem's] (People's Commissariat of Agriculture's) [requisitions] [are being altered] [in] substance; the work [is being held up] by non-receipt [from] you of a report in the [sent] form, as well as the [numbers] of the [purchase orders] [not] yet [fulfilled], the amount of [placed] [orders] and the amount of [completed] [payments], stop.
+Until [receipt] of [all] this [we shall] not [be able] [to confirm] [purchase orders], except for [several] that are [completely] [clear] [for] us, concerning the [approval] [of which] we await a [resolution] of [S]TO (Council of Labor and Defense), stop.
