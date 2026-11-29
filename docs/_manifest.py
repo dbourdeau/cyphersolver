@@ -3917,3 +3917,13 @@ IMAGES['conde1651'] = None
 IMAGES['edmondes1594'] = ('edmondes1594_lead.jpg', 'P. 559 of the 1892 calendar: the opening of the letter, with the printed cipher letters and the person signs 55, the m-sign and the ho-sign', 'Historical Manuscripts Commission, Calendar of the Manuscripts of the Marquis of Salisbury, part IV (1892), p. 559, via the Internet Archive (item 11576077bsb)')
 IMAGES['humphreys1799'] = ('humphreys1799_lead.jpg', 'No. 188, 19 March 1799: the 56 code groups after &ldquo;This Gentleman&rdquo;', 'National Archives (NARA), RG 59, Despatches from U.S. Ministers to Spain, vol. 4, microfilm M31 roll 5, frame 0294, via the National Archives Catalog')
 IMAGES['butzbach1641'] = None
+
+# Individual LJS 51 cipher pages generated from the corpus transcriptions.
+from pathlib import Path
+import json
+
+with Path(__file__).with_name('_ljs51_writeups.json').open(encoding='utf-8') as source:
+    for entry in json.load(source):
+        entry['registered_outcome'] = (entry.pop('method'), entry.pop('extent'))
+        PAGES.append(entry)
+        IMAGES[entry['slug']] = None

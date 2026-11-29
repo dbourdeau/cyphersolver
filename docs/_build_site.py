@@ -164,7 +164,7 @@ from _manifest import PAGES, IMAGES
 try: BACKDROPS = json.loads((HERE / '_hero_backdrops.json').read_text(encoding='utf-8'))
 except FileNotFoundError: BACKDROPS = {}
 
-SURVEYS = ('solved', 'highlights', 'top25')
+SURVEYS = ('solved', 'highlights', 'top25', 'ljs51corpus')
 # Outcome method (George Lasry's categories, _methods.py): a page whose target has a profile with outcome.method
 # takes its badge, colour, seal and byline verb from the profile, so the hand-typed st/stt above only stand for
 # surveys, famous targets and pages without a classified profile.  p['method'] / p['extent'] drive the filters.
@@ -185,6 +185,8 @@ def attach_methods():
             p['parts'] = parts
             p['method'], p['extent'] = min(parts, key=lambda t: M.METHODS.index(t[1]))[1:]
             if any(e == 'partial' for _, _, e in parts): p['extent'] = 'partial'
+        elif p.get('registered_outcome'):
+            p['method'], p['extent'] = p['registered_outcome']
         elif p['slug'] in M.PAGE_METHOD:
             p['method'], p['extent'], _ = M.PAGE_METHOD[p['slug']]
         else:
@@ -631,7 +633,7 @@ def readme_notes():
         cells = [c.strip() for c in line.strip().strip('|').split('|')]
         if len(cells) < 4: continue
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
-        pages = re.findall(r'cyphersolver/([a-z0-9]+)\.html', where)
+        pages = re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
