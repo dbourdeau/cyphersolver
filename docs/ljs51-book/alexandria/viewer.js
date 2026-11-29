@@ -3,8 +3,8 @@ import { OrbitControls } from 'three/addons/OrbitControls.js';
 import { createFlyControls } from '../fly-controls.js';
 import { createBookRoom } from './book-room.js';
 
-export function showAlexandria(host, flyButton, resetButton, hints) {
-  const { scene, colliders } = createBookRoom();
+export function showAlexandria(host, flyButton, resetButton, hints, openDesk) {
+  const { scene, colliders, readingTables } = createBookRoom();
   const camera = new THREE.PerspectiveCamera(65, 1, .07, 80);
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
@@ -18,6 +18,24 @@ export function showAlexandria(host, flyButton, resetButton, hints) {
   controls.maxDistance = 2.5;
 
   const fly = createFlyControls({ camera, element: canvas, controls, button: flyButton, hints, onEnter() {} });
+  const picker = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let press;
+  canvas.addEventListener('pointerdown', event => {
+    if (!fly.active && event.isPrimary && event.button === 0) press = event;
+  });
+  canvas.addEventListener('pointercancel', () => { press = undefined; });
+  canvas.addEventListener('pointerup', event => {
+    const start = press;
+    press = undefined;
+    if (!start || start.pointerId !== event.pointerId || fly.active ||
+        Math.hypot(event.clientX - start.clientX, event.clientY - start.clientY) > 5) return;
+    const bounds = canvas.getBoundingClientRect();
+    pointer.set((event.clientX - bounds.left) / bounds.width * 2 - 1,
+      1 - (event.clientY - bounds.top) / bounds.height * 2);
+    picker.setFromCamera(pointer, camera);
+    if (readingTables.some(table => picker.ray.intersectsBox(table))) openDesk();
+  });
   const safePosition = new THREE.Vector3();
   const lower = new THREE.Vector3(-34.45, .35, -12.4);
   const upper = new THREE.Vector3(-21.55, 5.8, 12.4);

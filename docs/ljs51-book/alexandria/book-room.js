@@ -387,7 +387,11 @@ export function createBookRoom() {
   cupboard(-34.25,0,Math.PI/2,4.4,2.86,6);
   cupboard(-29.8,-12.27,0,3.4,2.52,5);cupboard(-24.8,-12.27,0,2.8,2.46,5);
   cupboard(-30,12.25,Math.PI,3.4,2.46,5);cupboard(-25,12.25,Math.PI,2.8,2.42,5);
-  table(-27.3,-5.8,0,3.2,1.4);table(-27.3,5.8,0,3.2,1.4);
+  const readingTables = [-5.8, 5.8].map(z => {
+    table(-27.3, z, 0, 3.2, 1.4);
+    return new THREE.Box3().setFromCenterAndSize(
+      new THREE.Vector3(-27.3, .88, z), new THREE.Vector3(3.2, .12, 1.4));
+  });
   stool(-27.2,-4.55);stool(-28.2,7.1);stool(-25.8,7.1,.2);
   mat(-28.0,.2,6.5,4.4);
   box('mosaic',-28.0,.036,.2,4.0,.018,3.9);
@@ -422,5 +426,5 @@ export function createBookRoom() {
     mesh.computeBoundingSphere();
     scene.add(mesh);
   }
-  return { scene, colliders };
+  return { scene, colliders, readingTables };
 }

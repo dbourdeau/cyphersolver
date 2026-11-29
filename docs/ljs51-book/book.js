@@ -13,7 +13,9 @@ import { OrbitControls } from 'three/addons/OrbitControls.js';
 
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
+const DESK = EMBED && params.has('desk');
 if (EMBED) document.body.classList.add('embed');
+if (DESK) document.body.classList.add('reading-desk');
 const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
 const cutMeshes = await (await fetch('leaf-meshes.json')).json();
 const spineImg = pages.pop();
@@ -112,7 +114,20 @@ if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
   displayScene.add(screen);
 }
 
-if (EMBED) {
+if (DESK) {
+  // The book's contact plane is the tabletop at y = 0.
+  const wood = new THREE.MeshStandardMaterial({ color: 0x62412a, roughness: .88 });
+  for (const [position, dimensions] of [
+    [[0, -.08, 0], [3.5, .16, 2.2]],
+    [[-1.53, -.84, -.88], [.16, 1.36, .16]], [[1.53, -.84, -.88], [.16, 1.36, .16]],
+    [[-1.53, -.84, .88], [.16, 1.36, .16]], [[1.53, -.84, .88], [.16, 1.36, .16]],
+  ]) {
+    const part = new THREE.Mesh(new THREE.BoxGeometry(...dimensions), wood);
+    part.position.fromArray(position);
+    part.receiveShadow = true;
+    scene.add(part);
+  }
+} else if (EMBED) {
   const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
     new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
   table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
@@ -814,9 +829,14 @@ function goTo(target) {
 const $ = id => document.getElementById(id);
 const slider = $('slider'); slider.max = N;
 const otherRooms = $('otherRooms');
+let reportedOpening;
 function updateUI() {
   const c = current;
   if (otherRooms) otherRooms.href = `rooms.html?open=${c}`;
+  if (DESK && window.parent !== window && reportedOpening !== c) {
+    reportedOpening = c;
+    window.parent.postMessage({ type: 'ljs51-opening', opening: c }, location.origin);
+  }
   $('lblL').textContent = c < N ? `left: ${leaves[c].front.label}` : '';
   $('lblR').textContent = c > 0 ? `right: ${leaves[c-1].back.label}` : '';
   $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;
@@ -892,7 +912,7 @@ const archivePoses = {
   figure21b: {position:[16.689785,5.129003,13.569407],forward:[-.102351,.113019,-.988307],up:[.044022,.993066,.109004],fov:46.173834}
 };
 let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
-let wide = !EMBED && params.get('view') !== 'book';
+let wide = (!EMBED || DESK) && params.get('view') !== 'book';
 let translationEnabled = false;
 function fitEnglishSpread() {
   const halfFov = Math.tan(camera.fov * Math.PI / 360);
@@ -920,6 +940,11 @@ function resetView() {
     camera.fov=pose.fov;camera.updateProjectionMatrix();
   } else if(reference){
     camera.position.set(7.1,3.75,3.2).add(roomOffset);controls.target.set(7.1,3.75,-20.4).add(roomOffset);
+  } else if (wide && DESK) {
+    const distance = Math.max(1, .88 / camera.aspect);
+    controls.maxDistance = Math.max(controls.maxDistance, 6 * distance);
+    camera.position.set(2.1, 2.5, 2.8).multiplyScalar(distance);
+    controls.target.set(0, -.4, 0);
   } else if (wide) {
     camera.position.set(1.3,2.8,6.9);
     controls.target.set(0,.85,0);
@@ -931,7 +956,7 @@ function resetView() {
   controls.update();
   if(wide && !reference)fly?.start();
   $('setting').hidden=!wide;
-  $('libraryView').textContent = wide ? 'Read book' : 'Library view';
+  $('libraryView').textContent = wide ? 'Read book' : DESK ? 'Table view' : 'Library view';
 }
 for(const button of document.querySelectorAll('[data-angle]')){
   button.onclick=()=>{
