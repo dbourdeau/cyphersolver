@@ -39,7 +39,7 @@ are being written up with George Lasry as a paper on how LLMs perform against hi
 | [Read after matching with key from external sources](#read-after-matching-with-key-from-external-sources) | 51 | 14 |
 | [Read with known key](#read-with-known-key) | 138 | 63 |
 | [Read from existing decipherment](#read-from-existing-decipherment) | 111 | 81 |
-| [Not solved](#not-solved) | 101 | &mdash; |
+| [Not solved](#not-solved) | 102 | &mdash; |
 | [Not applicable](#not-applicable) | 23 | &mdash; |
 | [In progress](#in-progress) | 11 | &mdash; |
 <!-- glance:end -->
