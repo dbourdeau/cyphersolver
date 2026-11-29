@@ -9,12 +9,12 @@ Accord en caracteres (difflib, plus longue des deux, lettres seules) avec le cla
 Hypothese H soutenue si (validees MOTS) - (validees CARACTERES) >= 2."""
 import sys, os, json, random, difflib, subprocess, hashlib, time
 from multiprocessing import Pool
-sys.path.insert(0, "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/scripts")
+sys.path.insert(0, "<WORKDIR>/ljs51-aveugle/scripts")
 from common import LETTERS, words
 from sigparse import read_sig
-B = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-22r1-61r3/"
-AV = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/"
-C = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/cyphersolver-pr/clone"
+B = "<WORKDIR>/ljs51-22r1-61r3/"
+AV = "<WORKDIR>/ljs51-aveugle/"
+C = "<WORKDIR>/cyphersolver-pr/clone"
 REF = "d8ac608093e1149f9456eaa2c99bb456ca0abc92"
 LM = AV + "modele/lm4_sp.bin"; LEX = B + "modele/lex.bin"
 RHO, LAM, R, IT, SEED, NW = "-5", "8", "20", "500000", 2811, 200

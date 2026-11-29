@@ -7,11 +7,11 @@ Regle (fixee avant tout resultat sur ces chaines) :
   Fuite : proportion des 12-grammes (lettres seules) du clair presents dans le corpus du modele 4-grammes
   OU dans le corpus du lexique ; une chaine > 5 % est remplacee par la suivante dans l'ordre."""
 import json, subprocess, sys, os
-sys.path.insert(0, "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/scripts")
+sys.path.insert(0, "<WORKDIR>/ljs51-aveugle/scripts")
 from common import words, strip_meta, CORPUS, TRAIN
-C = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/cyphersolver-pr/clone"
+C = "<WORKDIR>/cyphersolver-pr/clone"
 REF = "d8ac608093e1149f9456eaa2c99bb456ca0abc92"
-B = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-22r1-61r3/"
+B = "<WORKDIR>/ljs51-22r1-61r3/"
 OUT = B + "transcriptions/"
 os.makedirs(OUT, exist_ok=True)
 def show(p): return subprocess.run(["git","-C",C,"show",f"{REF}:{p}"],capture_output=True,text=True,check=True).stdout

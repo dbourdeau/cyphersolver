@@ -1,7 +1,7 @@
 """Lexique de mots (formes normalisees, comptes) tire de textes OpenITI deja recoltes (SPOF_2).
 Ibn Nubata (calibration) exclu. Ecrit lex.tsv (mot\tcompte), formes de 2 a 12 lettres."""
 import sys, os, collections
-sys.path.insert(0, "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/scripts")
+sys.path.insert(0, "<WORKDIR>/ljs51-aveugle/scripts")
 from common import words, strip_meta, CORPUS, CALIB
 FILES = sys.argv[2].split(',')
 out = sys.argv[1]
