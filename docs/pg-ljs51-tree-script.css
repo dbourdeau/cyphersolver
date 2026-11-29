@@ -1,1 +1,21 @@
 @import url("pg-ljs51corpus.css");
+
+.tree-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  width: min(76rem, calc(100vw - 2rem));
+  margin-inline: calc((100% - min(76rem, calc(100vw - 2rem))) / 2);
+  margin-block: 1.25rem 2rem;
+}
+
+.tree-comparison figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.tree-comparison img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
