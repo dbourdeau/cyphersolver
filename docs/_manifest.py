@@ -1637,6 +1637,10 @@ PAGES = [
     dict(slug='meza1901', footer_date='November 2026', label='Meza Salinas to Bernardo Reyes', year='12 October 1901', y=1901, place='Mexico', st='solved', stt='read',
          title='Meza Salinas to Bernardo Reyes', blurb='Meza Salinas warns Bernardo Reyes that the Flores Magón brothers plan to distribute a pamphlet.', quote='', rights='Archive images linked in Sources'),
     dict(slug='ornelas1914', label='Ornelas to González Garza', year='1914', y=1914, place='Ciudad Juárez', st='read', stt='read', title='Was Villa coming to Ciudad Juárez? (1914)', blurb='On 24 August 1914 General Tomás Ornelas asked Federico González Garza whether a newspaper rumour about Villa’s arrival was true. One defective cipher group interrupts the courtesy formula.', quote='23 of 24 cipher words', rights='Text edition. See the archival references in the sources.'),
+    dict(slug='kz2208', label='K.Z. 2208, 1914', year='1914', y=1914.8, place='Great Headquarters &rarr; German Admiralty Staff', st='solved', stt='key from adjacent plaintext',
+         title='Admiralty Staff telegram K.Z. 2208, 19 October 1914',
+         blurb='A forwarding draft gives the crib for Schieber I setting 376. A contemporary typewritten decipherment preserves all four paragraphs. The telegram covers the Firth of Forth, Dunkirk and Boulogne, the Baltic, and airship hangars at Namur.',
+         quote='Halte auch U-Boote in Ostsee f&uuml;r englisch.', rights='U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog'),
     dict(slug='carranza1915', label='Carranza telegrams 1915', year='1915', y=1915.4, place='Veracruz &rarr; generals and agents', st='partial', stt='key from the ciphertext',
          title='Carranza&rsquo;s coded telegrams from Veracruz, May and June 1915',
          blurb='Ten coded telegrams of Venustiano Carranza&rsquo;s headquarters to generals and buying agents, listed as open with no content on the CEHM cards: orders on ammunition, money and rifles, which the contributor places in the war against Villa. Six use number keys that run four times through the alphabet from varying start letters, four use swapped letter pairs; Prabal Gupta reports finding the keys from the ciphertext alone. The key family may already be in print.',
@@ -3943,3 +3947,5 @@ IMAGES['spinelli1512'] = None
 IMAGES['pandolfini1482'] = None
 IMAGES['sfondrati1583'] = None
 IMAGES['ornelas1914'] = None
+
+IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2208', 'U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog')
