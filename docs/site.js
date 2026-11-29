@@ -50,7 +50,7 @@ function renderTiles(el, items){
   let asked=false;
   const fill=()=>{ if(asked) return; asked=true;
     fetch('menu.json').then(r=>r.ok?r.json():Promise.reject()).then(m=>{
-      panel.insertAdjacentHTML('afterbegin',m.groups);
+      panel.querySelector('.foot').insertAdjacentHTML('beforebegin',m.groups);
       const here=location.href.split('#')[0];
       panel.querySelectorAll('.grp a').forEach(a=>{ if(a.href===here) a.setAttribute('aria-current','page'); });
       const all=panel.querySelector('.foot .all'); if(all) all.textContent=m.all;

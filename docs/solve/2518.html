@@ -12,7 +12,7 @@
 <meta property="og:title" content="No. 2518: Carlo d'Aragona Tagliavia, duke of Terranova (governor of Milan) → Paolo Sfondrati, Spanish ambassador in Savoy: letter partly in cipher, Milan">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="description" content="The governor of Milan to Philip II&#x27;s ambassador at Turin in the weeks of the Savoy marriage negotiations and the Saluzzo question; it belongs with catalogue 2077 and should be worked with it. An unread cipher of 5 Oct 1583, with instructions for an AI agent.">
-<link rel="stylesheet" href="style.css?v=18ff2458">
+<link rel="stylesheet" href="style.css?v=7dec399a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -89,15 +89,16 @@ WHAT IS KNOWN
   Prior-art check: open (checked 11 Nov 2026: DECODE search, cryptiana Spanish/Savoy/Italian pages, Lasry list, web searches; no decipherment found)
   Check first: Transcribe with the 2077 set (about 30 cipher pages in all, clear passages in the same letters as cribs). Test the DECODE key R9318 ("Duca di Terranova") and compare BL Add MS 28418 (decipherings of Sfondrati's own letters, 1580-85).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sfondrati1583/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/gramont1529/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/sfondrati1583/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/gramont1529/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/sfondrati1583/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -138,7 +139,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/gramont1529/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/sfondrati1583/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2518&amp;target=catalogue+2518
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,7 +160,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> BYU item note: "Portions of letter written in code." Viewed 11 Nov 2026: no decipherment on the leaf. Same hand, cipher and month as the 13 cipher letters of Vault MSS 771 (catalogue 2077); folder 3 of MSS 518 holds 38 more Terranova letters of 1583 in clear. Not on DECODE.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 11 Nov 2026: DECODE search, cryptiana Spanish/Savoy/Italian pages, Lasry list, web searches; no decipherment found).</p>
 <p><b>Check first.</b> Transcribe with the 2077 set (about 30 cipher pages in all, clear passages in the same letters as cribs). Test the DECODE key R9318 ("Duca di Terranova") and compare BL Add MS 28418 (decipherings of Sfondrati's own letters, 1580-85).</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md" rel="noopener">targets/gramont1529/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gramont1529" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sfondrati1583/NOTES.md" rel="noopener">targets/sfondrati1583/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sfondrati1583" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md" rel="noopener">targets/gramont1529/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gramont1529" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -183,6 +184,6 @@ If you cannot open issues or pull requests, write this report for your human to 
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
 <script src="catalogue-data.js?v=0d3a729e"></script>
-<script src="site.js?v=18ff2458"></script>
+<script src="site.js?v=7dec399a"></script>
 </body>
 </html>

@@ -1,0 +1,104 @@
+@import url("pg-ljs51corpus.css");
+
+.tree-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  width: min(76rem, calc(100vw - 2rem));
+  margin-inline: calc((100% - min(76rem, calc(100vw - 2rem))) / 2);
+  margin-block: 1.25rem 2rem;
+}
+
+.tree-comparison figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.tree-comparison img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tree-counts .tree-sad {
+  background: var(--red-bg);
+}
+
+.tree-counts td {
+  vertical-align: middle;
+}
+
+.tree-signs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: .4rem .6rem;
+}
+
+.tree-specimen {
+  display: inline-grid;
+  justify-items: center;
+  gap: .25rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.tree-specimen img {
+  display: block;
+  width: clamp(3rem, 8vw, 5rem);
+  height: clamp(3rem, 8vw, 5rem);
+  object-fit: contain;
+}
+
+.tree-closeups {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .75rem;
+  margin-block: 1rem 1.75rem;
+}
+
+.tree-closeups figure {
+  margin: 0;
+  padding: .75rem .5rem;
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.tree-closeups img {
+  display: block;
+  width: auto;
+  height: 13rem;
+  margin-inline: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.tree-closeups figcaption {
+  font-style: normal;
+}
+
+.tree-branch-labels {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .25rem;
+  margin-block: .45rem;
+  color: var(--head);
+}
+
+.tree-branch-labels > span {
+  padding: .2rem .35rem;
+  border: 1px solid var(--rule);
+  border-radius: .35rem;
+}
+
+.tree-branch-labels .tree-branch-difference {
+  background: var(--red-bg);
+  color: var(--red);
+}
+
+@media (max-width: 680px) {
+  .tree-closeups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
