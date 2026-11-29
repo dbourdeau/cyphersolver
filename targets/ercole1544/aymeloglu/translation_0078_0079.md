@@ -1,6 +1,6 @@
 # Translation of cc. 78r-79r, Ercole Gonzaga to Ferrante Gonzaga, Mantua, 4 May 1544
 
-Same blocks and the same holes as `reading_0078_0079.md`.
+Same blocks and the same holes as `reading_0078_0079.md`; probable words (`word*`) are not marked again here.
 
 EN[A01-A06]: When the master of the horse was sent to Casale it was thought that the French meant to advance and follow up the victory; and since the marquis del Vasto had kept back no more than two thousand foot, with whom he had to defend the State of Milan or Piedmont, this was plain: Casale stood in very great danger unless we took its defence on ourselves.
 
