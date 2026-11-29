@@ -48,7 +48,7 @@ def tdir(folder):
     """A target's folder: targets/<name>, or a nested research folder named from the root (research/gallica_sweep/x)."""
     return TARGETS / folder if (TARGETS / folder).is_dir() or not (ROOT / folder).is_dir() else ROOT / folder
 SITE = 'https://dbourdeau.github.io/cyphersolver/'
-SURVEYS = {'solved', 'highlights', 'top25'}
+SURVEYS = {'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
 TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections'}   # interactive and reference pages, not write-ups
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
@@ -71,16 +71,11 @@ def uncommented(s):
 
 
 def manifest():
-    """slug -> st for every PAGES entry, and the IMAGES keys, from _manifest.py (read as text)."""
-    # commented-out entries (unpublished pages) are not in the manifest
-    s = uncommented(read(HERE / '_manifest.py'))
-    pages = {m.group(1): m.group(2) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'.*?st='([a-z]+)'", s)}
-    im = re.search(r'^IMAGES = \{(.*)\}\s*$', s, re.M)
-    images = {}
-    if im:
-        for m in re.finditer(r"'([a-z0-9]+)': (\(|None)", im.group(1)): images[m.group(1)] = m.group(2) == '('
-    for m in re.finditer(r"^IMAGES\['([a-z0-9]+)'\] = (\(|None)", s, re.M): images[m.group(1)] = m.group(2) == '('
-    version = re.search(r"^VERSION = '([^']+)'", s, re.M)
+    """Return the published slugs and image declarations used by the site."""
+    from _manifest import PAGES, IMAGES
+    pages = {entry['slug']: entry['st'] for entry in PAGES}
+    images = {slug: image is not None for slug, image in IMAGES.items()}
+    version = re.search(r"^VERSION = '([^']+)'", read(HERE / '_manifest.py'), re.M)
     return pages, images, version.group(1) if version else ''
 
 def dates():
@@ -98,7 +93,7 @@ def readme_rows():
         if len(cells) < 4: continue
         where = cells[-1]
         rows.append(dict(section=sect, target=cells[0], where=where, line=line,
-                         slugs=set(re.findall(r'cyphersolver/([a-z0-9]+)\.html', where)),
+                         slugs=set(re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)),
                          dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
     return rows
 
@@ -303,15 +298,9 @@ def _toks(s):
     return set(re.findall(r'[a-z]{4,}|\d{4}', s))
 
 def manifest_titles():
-    """slug -> 'title label' of its PAGES entry (the text the page head must agree with)."""
-    s = uncommented(read(HERE / '_manifest.py'))
-    starts = [(m.start(), m.group(1)) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'", s)]
-    out = {}
-    for i, (a, slug) in enumerate(starts):
-        entry = s[a:starts[i + 1][0] if i + 1 < len(starts) else len(s)]
-        bits = [m.group(1) for m in re.finditer(r"\b(?:title|label)='((?:[^'\\]|\\.)*)'", entry[:2500])]
-        out[slug] = ' '.join(bits)
-    return out
+    """Return the title and label for every page in the published manifest."""
+    from _manifest import PAGES
+    return {entry['slug']: ' '.join((entry.get('title') or '', entry.get('label') or '')) for entry in PAGES}
 
 def page_heads():
     """slug -> (<title>, <h1>, page) of every docs/*.html page."""
@@ -440,15 +429,48 @@ def integrity_problems(slug, heads=None):
     if m: probs.append('damaged character entity near "' + re.sub(r'\s+', ' ', text[max(0, m.start() - 25):m.end() + 15]) + '"')
     return probs
 
+def reveal_problems(slug):
+    """A "watch it decipher" file whose words are not spaced: no word starts, no clear word dividers, and values that are
+    not whole words (cipher-reveal.js then prints the passage as one unbroken run; 26 Nov 2026)."""
+    f = HERE / 'reveal' / f'{slug}.json'
+    if not f.is_file(): return []
+    try: skip = json.loads(read(HERE / '_explore_skip.json') or '{}')
+    except ValueError: skip = {}
+    if slug in skip.get('reveal', {}): return []
+    try: d = json.loads(read(f) or '{}')
+    except ValueError: return []
+    toks = d.get('tokens') if isinstance(d, dict) else None
+    if not toks: return []
+    if any(t.get('w') for t in toks): return []
+    plain = [t for t in toks if t.get('cls') == 'plain' and t.get('p') is not None]
+    if sum(1 for t in plain if not str(t['p']).strip() or str(t['p']).strip() == '·') >= 3: return []
+    vals = [str(t.get('p') or '') for t in toks if t.get('cls') != 'null' and str(t.get('p') or '').strip()]
+    if vals and sum(len(v) for v in vals) / len(vals) >= 3.5: return []
+    return [f'reveal/{slug}.json has no word starts, so the letters run together: python docs/_reveal_words.py {slug} "<spaced reading>"']
+
+def summary_problems(slug, rows=None):
+    """A text summary left as the template ('..., <folder or document id>.'): say what the text is about."""
+    out = []
+    for f in _page_folders(slug, rows):
+        try: prof = json.loads(read(tdir(f) / 'profile.json') or '{}')
+        except ValueError: continue
+        for t in (prof.get('outcome') or {}).get('texts') or []:
+            sm, doc = str(t.get('summary') or '').strip().rstrip('.'), t.get('doc')
+            ids = doc if isinstance(doc, list) else [doc]
+            if any(i and sm.endswith(', ' + str(i)) for i in ids) or sm.endswith(', ' + f):
+                out.append(f'{f}: text summary is the template ("{sm[-40:]}"): say what the text is about')
+    return out
+
 def gate_violations():
     """The checks that must not get worse: {check: {slug: [problems]}}."""
     pages = manifest()[0]
     heads, titles = page_heads(), manifest_titles()
-    out = {'heads': {}, 'links': {}, 'integrity': {}}
+    out = {'heads': {}, 'links': {}, 'integrity': {}, 'reveal': {}, 'summary': {}}
     for s in sorted(pages):
         if s in SURVEYS or s not in heads: continue
         for check, fn in (('heads', lambda: head_problems(s, heads, titles)), ('links', lambda: link_problems(s, heads)),
-                          ('integrity', lambda: integrity_problems(s, heads))):
+                          ('integrity', lambda: integrity_problems(s, heads)), ('reveal', lambda: reveal_problems(s)),
+                          ('summary', lambda: summary_problems(s))):
             pr = fn()
             if pr: out[check][s] = pr
     return out
@@ -732,6 +754,8 @@ def check_slug(slug):
         item(prob is None, prob or 'every image names its source (data-credit) and the page shows a snip of the cipher')
     item((HERE / 'reveal' / f'{slug}.json').exists() or slug in skip.get('reveal', {}),
          f'a "watch it decipher" file docs/reveal/{slug}.json, or the reason there is none in docs/_explore_skip.json "reveal"')
+    for prob in reveal_problems(slug) + summary_problems(slug):
+        item(False, prob, warn=True)
     # the explore data (skill step 2a): nudges only, since many targets have no named key or no known route
     try: kw = json.loads(read(HERE / 'keys.json') or '{}')
     except ValueError: kw = {}
@@ -945,6 +969,15 @@ def audit(brief=False):
     for n, cs in stopped:
         print(f'   #{n} {str(entries[n].get("title", ""))[:50]}  <- ' + ', '.join(f'targets/{f}/ ({st})' for f, st, _ in cs))
     problems += len(stopped)
+    # an in-progress folder that names a catalogue number the claim rule misses leaves the entry showing Open while it
+    # is worked (catalogue 2393, George Lasry 25 Nov 2026). Listed only where the entry is open and nobody claims it.
+    missed = [(f, [i for i in ids if int(i) in entries and not entries[int(i)].get('outcome') and int(i) not in claims])
+              for f, ids in _claims.unclaimed()]
+    missed = [(f, ids) for f, ids in missed if ids]
+    print(f'K2. In-progress folders naming an open catalogue entry they do not claim: {len(missed)} (start a line with '
+          f'"Catalogue <n>." in the first 20 lines of NOTES.md if the folder works on it; otherwise ignore)')
+    for f, ids in missed:
+        print(f'   targets/{f}/  names #' + ', #'.join(ids))
     # 12. the catalogue vetting gate (_check_catalogue.py): entries from GATE_ID on need a complete vetting block
     import _check_catalogue
     fail, line = _check_catalogue.summary()
@@ -1123,7 +1156,7 @@ if __name__ == '__main__':
             sys.exit(gate(write_baseline='--write-baseline' in args))
         elif args[:1] == ['--reviewed'] and len(args) > 1:
             sys.exit(mark_reviewed(args[1:]))
-        elif len(args) == 1 and re.fullmatch(r'[a-z0-9]+', args[0]):
+        elif len(args) == 1 and re.fullmatch(r'[a-z0-9-]+', args[0]):
             sys.exit(0 if check_slug(args[0]) else 1)
         else:
             print(__doc__); sys.exit(2)

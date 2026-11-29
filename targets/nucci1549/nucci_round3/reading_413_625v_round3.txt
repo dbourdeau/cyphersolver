@@ -1,0 +1,26 @@
+# Mediceo del Principato 413 c. 625v, Medoro Nucci (Venice) to Cosimo I, letter of 9 Feb 1552 (Florentine style, = 1553), 8 figure lines at the top, bare (no decipherment filed).
+# Round-3 reading by Claude Opus 5.5, 28 Nov 2026 about 16:26-16:30 EST, from helper C's round-2 settled transcription (nucci/transcripts/S_413_625v.txt)
+# decoded with table_r3_frozen.json (decode_413_625v_round3.txt), after that table passed its held-out test on 395 c. 130v (S 0.773). Not checked by a person.
+# Convention: plain letters = straight from the key. [x] = letter I supply or change (a departure from the key). (?) = doubtful division or sense.
+# {?} = a dot-above sign not in the table. Word signs from the key: che (4^), per (lone 5, and the pair 4^ 5, settled in round 3).
+# Writer drops h ("anno" = hanno, "an" = han) and writes single for double consonants; kept as written, not counted as departures.
+L01 di poi molte di[s]pute che anno fato {?} u {?} {?} {?} per uole[r]
+L02 mandar uno loro segretario di costa a {?} t-
+L03 e [c]osi(?) d {?} u a p {?} an fato niente perche diceuano che {?} p ?
+L04 ndandc(?) per o che ? co e to d tuer ??? a a o ri {?} era
+L05 necesita mandar a e un{?=o?} de nod(?) per oino(?) {?} {?} e
+L06 [c]osi e rimasto la {?}osa i e(?) pendente per fino a
+L07 {?} udie(?) pe per per {?} {?} io trouo ne an poca uoglia d[i]
+L08 andarne ni[ss]uno
+# Changes from the round-2 reading: the three "che + per" groups (4^ 5) now read "per": L03 "perche diceuano", L06 "pendente per fino a", L07 "pe per per" (still not understood).
+#  7^ is no longer in the table (round 2 had it as o): L03 "d io" and L05 "uno" become "d {?}" and "un{?}". L04 "coeto" now has e from the new symbol 89 (no sense yet).
+# Departures from the key (all marked): di[s]pute (key: d i o t p u t e), uole[r] (key t), [c]osi twice (key gives "osi" after e), [c]osa (unknown sign 18^ read as c),
+#  d[i] (lone 8 not in table), ni[ss]uno (key r). L01 "uolet / mandar" read "uoler mandar".
+# Strict count (a word with any supplied or changed letter is a hole):
+#  words of 3+ letters straight from the key, letters only: 22 (poi molte anno fato | mandar uno loro segretario costa | fato niente diceuano | era | necesita mandar |
+#   rimasto pendente fino | trouo poca uoglia | andarne); plus word signs che x4, per x5 (one inside "perche").
+#  holes: 8 (di[s]pute uole[r] [c]osi [c]osi [c]osa un{?} d[i] ni[ss]uno), plus 3 unread stretches (L03 end to L04, L05 "de nod per oino", L07 "udie pe per per").
+#  unknown dot-above signs: 15 places (5^ x4, 7^ x3, 80^ x2, 14^, 81^, 9^, 2^, 82^, 18^, 34^).
+# Sense, with all doubts: after many disputes that they have had ... about wanting to send one of their secretaries "di costa" (from here, i.e. to Florence?) ...,
+#  and so(?) they have done nothing, because they said that ... it was necessary to send ... and so the matter has stayed pending, so that until ...
+#  I find little wish in anyone to go there. "They" is most likely the Venetian government; not settled.

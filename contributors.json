@@ -2,6 +2,16 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id.",
  "contributors": [
   {
+   "id": "allen",
+   "name": "Ashton Allen",
+   "kind": "person",
+   "url": "https://github.com/ashtonwallen",
+   "github": [
+    "ashtonwallen"
+   ],
+   "note": "Recovered and applied a partial key to two 1914 Pancho Villa telegrams."
+  },
+  {
    "id": "project",
    "name": "Daniel Bourdeau, with Claude",
    "kind": "project",
@@ -368,6 +378,25 @@
     "Halphen"
    ],
    "note": "Editor of Lettres inédites du roi Henri IV à monsieur de Béthune, ambassadeur de France à Rome, du 18 octobre au 24 décembre 1601 (Paris, 1889), printed from the originals in BnF fr. 3484."
+  },
+  {
+   "id": "parenti",
+   "name": "M. Parenti",
+   "kind": "historical",
+   "aliases": [
+    "Parenti"
+   ],
+   "note": "Editor of Lettere inedite di Fulvio Testi, Memorie di religione, di morale e di letteratura, ser. II, XIII (1842) and XV (1843)."
+  },
+  {
+   "id": "doglio",
+   "name": "Maria Luisa Doglio",
+   "kind": "historical",
+   "aliases": [
+    "Doglio",
+    "M. L. Doglio"
+   ],
+   "note": "Editor of Fulvio Testi, Lettere, 3 vols (Bari, Laterza 1967, Scrittori d'Italia 236-238)."
   },
   {
    "id": "meister",
@@ -1885,6 +1914,16 @@
    "note": "Le tombeau de Ramsès IX, MIFAO 15 (IFAO 1907)."
   },
   {
+   "id": "orakwue",
+   "name": "Chimdindu Denalex Orakwue",
+   "kind": "person",
+   "github": [
+    "ChimdinduDenalexOrakwue"
+   ],
+   "url": "https://github.com/ChimdinduDenalexOrakwue",
+   "note": "Identified the step-of-five numerical pattern behind Cistarelli's 1520 cipher, issue #843."
+  },
+  {
    "id": "pichponce",
    "name": "Eva Pich-Ponce",
    "kind": "person",
@@ -1952,6 +1991,184 @@
    "name": "Society of Antiquaries of London (archives)",
    "kind": "archive",
    "note": "Archivist pointed out THO/57/127 (letter in three ciphers to George Stubbs) on 23 Nov 2026; the images were read from the Society's online catalogue (notice: not to be reproduced without prior permission); cite « Society of Antiquaries of London, archives »."
+  },
+  {
+   "id": "annabeck",
+   "name": "Anna Beck",
+   "kind": "person"
+  },
+  {
+   "id": "panesar",
+   "name": "Sonny Panesar",
+   "kind": "person"
+  },
+  {
+   "id": "addis",
+   "name": "Mark Addis",
+   "kind": "person"
+  },
+  {
+   "id": "archondakis",
+   "name": "Panos Archondakis",
+   "kind": "person"
+  },
+  {
+   "id": "bankuti",
+   "name": "Imre Bánkúti",
+   "kind": "person",
+   "note": "Coeditor of the Munkács dispatches (2012)."
+  },
+  {
+   "id": "meszaros",
+   "name": "Kálmán Mészáros",
+   "kind": "person",
+   "note": "Coeditor of the Munkács dispatches (2012)."
+  },
+  {
+   "id": "hatfield",
+   "name": "Hatfield House Archives (Cecil Papers)",
+   "kind": "archive",
+   "url": "https://www.hatfield-house.co.uk/",
+   "aliases": [
+    "Hatfield House",
+    "Cecil Papers"
+   ],
+   "note": "Holds the Cecil Papers; supplied the shelfmarks CP 150/143 and CP 168/10 and a study copy of CP 150/143 in November 2026 (holbeck1551, issue #712). Images for private study only, not to be republished."
+  },
+  {
+   "id": "hhstaw",
+   "name": "Hessisches Hauptstaatsarchiv Wiesbaden",
+   "kind": "archive",
+   "url": "https://landesarchiv.hessen.de/",
+   "aliases": [
+    "HHStAW",
+    "Hessisches Hauptstaatsarchiv"
+   ],
+   "note": "Holds the Nassau family papers (Abt. 171, with the key book C 667); supplied on order, in November 2026, the 300 dpi scans of S 995 from which nassau1620 was transcribed and read."
+  },
+  {
+   "id": "hza",
+   "name": "Landesarchiv Baden-Württemberg, Hohenlohe-Zentralarchiv Neuenstein",
+   "kind": "archive",
+   "url": "https://www.landesarchiv-bw.de/hza",
+   "aliases": [
+    "HZA Neuenstein",
+    "HZA",
+    "Hohenlohe-Zentralarchiv"
+   ],
+   "note": "Holds the Rosenberg-Hatzfeldt papers (Ni 10); supplied on order, in November 2026 (Tgb.-Nr. 525/26, download LABW-6aeaff73efe93), the scans of Ni 10 Bd 242 (not digitised online) from which hatzfeldt1641 was transcribed and read; Bd 240 came with the same order and is not used there."
+  },
+  {
+   "id": "hsp",
+   "name": "Historical Society of Pennsylvania",
+   "kind": "archive",
+   "url": "https://hsp.org/",
+   "aliases": [
+    "HSP"
+   ],
+   "note": "Holds the Joel R. Poinsett Papers (Gilpin collection, not digitised); its staff sent study photographs of the 1811 despatches in November 2026, used for poinsett1813."
+  },
+  {
+    "id": "gemini4carbon",
+    "name": "tttzqw (with Gemini 4 Carbon)",
+    "kind": "person",
+    "github": [
+      "tttzqw"
+    ],
+    "url": "https://github.com/tttzqw",
+    "aliases": [
+      "Gemini 4 Carbon",
+      "tttzqw"
+    ],
+    "note": "Autonomous historical cipher solutions led by Gemini 4 Carbon (Google DeepMind) orchestrating Gemini 4 Neon and Hydrogen worker agents, with independent adversarial pre-PR verification via OpenAI Codex (gpt-6.2-astra); compute sponsored and pull requests filed by @tttzqw."
+  },
+  {
+   "id": "brianson",
+   "name": "Arnaud de Brianson",
+   "kind": "person",
+   "aliases": [
+    "Brianson",
+    "Gén. de Brianson"
+   ],
+   "note": "General; deciphered Condé's five cipher letters of 1651 (AD Dordogne 2 E 1841/18): summary in Bull. SHAP CX (1983), typescript decipherment and key deposited with the letters, papers at SHD (GR 1KT 211)."
+  },
+  {
+   "id": "schunck",
+   "name": "Catherine Schunck (SHAP)",
+   "kind": "person",
+   "note": "Société historique et archéologique du Périgord; volunteer photographs of AD Dordogne 2 E 1841/18 (Nov 2026, ar-589), credited with her agreement."
+  },
+  {
+   "id": "lasaar",
+   "name": "Landesarchiv Saarland",
+   "kind": "archive",
+   "aliases": [
+    "Landesarchiv Saarbrücken"
+   ],
+   "note": "State archive of the Saarland, Saarbrücken. Holds Bestand Nassau-Saarbrücken II, with the cipher correspondence of 1673-74 on the captivity of Count Gustav Adolf (Nr. 4683); it pointed out the file and supplied its images."
+  },
+  {
+   "id": "paczynska",
+   "name": "I. Paczyńska",
+   "kind": "person",
+   "aliases": [
+    "Paczyńska",
+    "I. Paczyńska"
+   ],
+   "note": "Editor of Grypsy z Konzentrationslager Auschwitz Józefa Cyrankiewicza i Stanisława Kłodzińskiego (Kraków, WUJ, 2013), which prints the clandestine messages decoded (auschwitz1944: p. 439)."
+  },
+  {
+   "id": "sadzikowska",
+   "name": "L. Sadzikowska",
+   "kind": "person",
+   "aliases": [
+    "Sadzikowska",
+    "L. Sadzikowska"
+   ],
+   "note": "Identität und Fremdheit (V&R unipress 2022, open access, DOI 10.14220/9783737015165); p. 120 and note 240 quote the 4 Sept 1944 gryps with the Paczyńska reference (auschwitz1944)."
+  },
+  {
+   "id": "auschwitzmuseum",
+   "name": "Auschwitz-Birkenau State Museum",
+   "kind": "archive",
+   "aliases": [
+    "Auschwitz-Birkenau State Museum"
+   ],
+   "note": "Holds the clandestine message of 4 Sept 1944 and publishes it on Google Arts & Culture (auschwitz1944)."
+  },
+  {
+   "id": "larragan",
+   "name": "Mikel García Larragan",
+   "kind": "person",
+   "url": "https://mikelgarcialarragan.blogspot.com/",
+   "aliases": [
+    "García Larragan",
+    "M. García Larragan"
+   ],
+   "note": "Author of El blog de García Larragan y Cía; published Spanish historical cipher reconstructions and readings, including Ferdinand II of Aragon's cipher letter of 9 June 1478 (AHPZ C_CRAR/000001/0024, post CCCLXXXIV, 16 July 2026)."
+  },
+  {
+   "id": "marcin-s",
+   "name": "Marcin Ś.",
+   "kind": "person",
+   "url": "https://github.com/nylonW",
+   "github": [
+    "nylonW"
+   ],
+   "note": "Recovered the alphabetical 12-157 letter+CV-syllabary key and full Polish-Latin reading of Józef Mniszech's 18 March 1714 letter (mniszech1714, DECODE R7524) using Gemini 4 Neon (Antigravity) and OpenAI Codex (gpt-6.2-astra)."
+  },
+  {
+   "id": "gideon-bohak",
+   "name": "Gideon Bohak",
+   "kind": "person",
+   "url": "https://albert.ias.edu/bitstreams/b463280e-28c4-4605-b811-75bfa57ddc38/download",
+   "note": "Published the cipher key and identified the ophthalmia heading and urgency formulas."
+  },
+  {
+   "id": "anom",
+   "name": "Archives nationales d'outre-mer (ANOM), Aix-en-Provence",
+   "kind": "archive",
+   "note": "Images of the colonial series (C8 A, C13 A, F3) via IREL; free reuse with the mention « Archives nationales d'outre-mer (France) » (decision 2018-1)."
   }
- ]
+]
 }

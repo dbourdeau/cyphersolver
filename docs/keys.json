@@ -5035,6 +5035,15 @@
    "note": "Recovered from the ciphertext alone on a transcription frozen before decoding; the rare letters were completed by reading. The sign P stands for both d and t, told apart from context (a blind shape test agrees with a second look on 82.8%). Three signs have no value. targets/rossi1537/key.tsv."
   },
   {
+   "id": "k-gonzaga1537",
+   "label": "Federico II Gonzaga 1537 letter-and-digraph alphabet (an i before or after a sign changes its letter; 43 signs plus 30 = che)",
+   "kind": "scholar's key",
+   "by": "the contributor credited as gemini4carbon (via tttzqw), with AI agents",
+   "year": 1537,
+   "found": 2026,
+   "note": "Recovered from the c. 13r-13v enclosure alone, using the clear Italian phrases written among the cipher and the shape of the ciphertext; no key sheet survives. 21 digraphs, 22 single signs and 30 = che; the name codes and two-digit codes have no value. targets/gonzaga1537/key_gonzaga1537.tsv."
+  },
+  {
    "id": "k-augustoni1612",
    "label": "Augustoni 1612 letter-like substitution (25 signs for 19 letters, inside a clear letter)",
    "kind": "scholar's key",
@@ -5224,6 +5233,15 @@
    "note": "Cipher = plain + 3, +1, +3, +3, +1, +3 ... over A-N, Ñ, O-Z, restarting at every word in the letter read here. Published by Narváez for the Wellington letter of the Félix Díaz fondo; named in clear in DCXXI.3.323.1 (\"haga uso de la 313\"). The key 103, which that letter says was dropped, was tried and gives no sense."
   },
   {
+   "id": "k-narvaez-argumedo",
+   "label": "Argumedo's two-digit letter table over the 27-letter Spanish alphabet, E=01 ... Z=23, A=34 ... D=37 (Narváez 2015)",
+   "kind": "scholar's key",
+   "by": "Roberto Narváez",
+   "year": 1921,
+   "found": 2015,
+   "note": "One two-digit number for each letter (E=01 ... N=10, Ñ=11, O=12 ... Z=23, A=34, B=35, C=36, D=37), used by Cristóbal Mateo Argumedo for names and key words inside letters in clear to Félix Díaz, Oct 1921 (CEHM-Carso DCXXI.3.244.1 and 3.250.2). Printed by Narváez, Documenta & Instrumenta 13 (2015), p. 122. Codes 24-33 do not occur in the two letters."
+  },
+  {
    "id": "k-clave-extra3",
    "label": "Clave Extra 3, two-figure groups of the Constitutionalist Army of the Northeast, 1914 (rebuilt from the pencil decipherment of LXVIII-1.14.1943.1)",
    "kind": "rebuilt here",
@@ -5304,6 +5322,14 @@
    "note": "Numbers for letters, syllables, words and names, no alphabetical order. Indexed from the interlinear decipherment of the cipher passages of SHD GR A1 3457 pieces 179-180 (LAC copy, reel C-12578); conflicting values kept; two numbers with unsettled digits kept out; 52 further values from the 1756-1759 letters in the same code kept apart (key/W_sibling_values.tsv). Not the key sheet of the time."
   },
   {
+   "id": "k-butzbach1641",
+   "label": "Number key strip, Landgraf Philipp of Hesse-Butzbach's papers (HStAD D 4 Nr. 76/6)",
+   "kind": "archive key",
+   "by": "unknown hand, in the same file as the cipher sheet",
+   "year": null,
+   "note": "a=11 ... z=34 in alphabetical order (24 letters), on a small strip on view 11; 38 = o and 39 = u are not on it and were deduced from the sheet."
+  },
+  {
    "id": "k-charlesv1554",
    "label": "Charles V's French cipher to Simon Renard, 1549-54, as re-derived from Besançon Ms 1582 f. 2",
    "kind": "rebuilt here",
@@ -5326,6 +5352,54 @@
    "by": "Brice Dudout, with an AI model, from the ciphertext alone",
    "year": 1808,
    "note": "Two to five figures a letter, u/v and i/j merged, a few 3-4 figure code words (8674 Persia). Annealed on two copies of one letter and frozen; two held-out tests. Not the page,word code of Jones's 1802 book."
+  },
+  {
+   "id": "k-gowna1920",
+   "label": "Gowna police telegram cipher key",
+   "kind": "rebuilt here",
+   "by": "Larry Beck",
+   "year": 1920,
+   "note": "Reciprocal table recovered from the damaged ciphertext using a dictionary and historically informed substitution design."
+  },
+  {
+   "id": "k-meza1901",
+   "label": "Meza Salinas to Bernardo Reyes cipher key",
+   "kind": "rebuilt here",
+   "by": "Anna Beck and Larry Beck",
+   "year": 1901,
+   "note": "Contributors report using the Spanish plain-text context of the same letter. A separate period decipherment attests three cipher slips."
+  },
+  {
+   "id": "k-piccolomini25054",
+   "label": "Piccolomini letter 25054 cipher key",
+   "kind": "rebuilt here",
+   "by": "Anna Beck and Larry Beck",
+   "year": null,
+   "note": "The number table draws on the period interlinear hints and Italian context. Its values were checked against a deciphered sibling."
+  },
+  {
+   "id": "k-dresdenj345",
+   "label": "Dresden cipher recipes cipher key",
+   "kind": "archive key",
+   "by": "Manuscript compiler",
+   "year": null,
+   "note": "The facing manuscript alphabet on f. 248v gives the sign values."
+  },
+  {
+   "id": "k-philadelphia10a132",
+   "label": "Latin conjuration in MS 10a 132 cipher key",
+   "kind": "rebuilt here",
+   "by": "Larry Beck, Mark Addis and Panos Archondakis",
+   "year": 1550,
+   "note": "A one-step Caesar shift over the 23-letter alphabet was identified from the ciphertext."
+  },
+  {
+   "id": "k-claver1497",
+   "label": "Juan Claver to the Catholic Monarchs cipher key",
+   "kind": "scholar's key",
+   "by": "Ivan Parisi",
+   "year": 1497,
+   "note": "Alberto Garvía García matched the symbols with Parisi’s published table for the Ferdinand–Escrivà correspondence."
   },
   {
    "id": "k-lorenzana1432",
@@ -5414,6 +5488,146 @@
    "by": "John Entick (dictionary); used by Arthur, William and Richard Henry Lee",
    "year": 1779,
    "note": "A printed dictionary used as a book code; the book was identified by Burnett (1917) and Tomokiyo, the London 1776 printing (Dilly) and the rule of counting headword entries fixed in targets/lee1779 (court = 108a9 fits 1776, not 1773). Internet Archive scan bim_eighteenth-century_the-new-spelling-diction_entick-john_1776."
+  },
+  {
+   "id": "k-szentivany1711",
+   "label": "Szent-Ivány’s May 20 alphabet",
+   "kind": "contemporary key",
+   "by": "Rákóczi chancery",
+   "year": 1711,
+   "note": "Values published from the chancery decipherment of document 24."
+  },
+  {
+   "id": "k-r619",
+   "label": "DECODE R619, Szent Ivany table",
+   "kind": "DECODE key record",
+   "by": "DECODE",
+   "year": null,
+   "note": "Table D2585 in the five-table record."
+  },
+  {
+   "id": "k-wolfenbuettel80",
+   "label": "Wolfenbüttel alchemical annotation alphabet",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver",
+   "year": null,
+   "note": "The strict substitution leaves four sign values provisional on f. 103v."
+  },
+  {
+   "id": "k-ferdinand1552",
+   "label": "Ferdinand I to Castaldo, 1552: symbol table of about 55 signs with numerals for doubled letters, nulls and code signs, rebuilt from the margin glosses",
+   "kind": "rebuilt here",
+   "by": "lccompany (GitHub contributor), extended here",
+   "year": 1552,
+   "note": "Built by EM alignment of machine labels with the contemporary gloss of ff. 9r-9v (G 275 inf.), frozen and tested on f. 10r; extended on 26 Nov 2026 from the three glossed letters (Nx, Mx, 4 dd, 12 tt, H6, Q1). targets/ferdinand1552/key.tsv."
+  },
+  {
+   "id": "k-ljs51f48r",
+   "label": "Sign alphabet of the riddle block on Penn LJS 51 f. 48r-48v",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "27 invented sign labels for 25 Arabic letters, recovered by blind annealing and checked against the clear copy of the riddle on f. 21r: 220 of 228 signs take the key. Correspondence of the volume about 1325-1360; the year of use is not known."
+  },
+  {
+   "id": "k-ljs51-47r",
+   "label": "Sign alphabet of al-Jawlani's riddle cipher, Penn LJS 51 ff. 20r-20v and 47r",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "By-eye key of the f. 47r block, rebuilt from the compiler's clear riddle on ff. 47r-47v; the same key reads ff. 20r-20v, the riddle's first five verses, which a misbound quire separated from f. 47r (one cipher, 336 signs). Same sign family as f. 48r, different key."
+  },
+  {
+   "id": "k-ljs51-trees",
+   "label": "Tree script (qalam mushajjar) of Penn LJS 51 f. 63v",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "Each tree is one letter: branches on the viewer's right count the abjad word (1 abjd ... 8), branches on the left the letter's place in it; 78 of 79 trees fit. Decoded from the couplet in the margin and the red letters; the same rule is in Ibn al-Durayhim's Miftah al-kunuz (Mrayati et al. 1987, p. 335)."
+  },
+  {
+   "id": "k-ljs51-tashifi",
+   "label": "Tashifi alphabet of Penn LJS 51 ff. 14v-16v",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "One sign for each undotted Arabic letter shape, 15 classes, as the compiler describes on f. 14v; rebuilt by aligning 778 signs with his two poems on ff. 16v-17v (722 of 756 aligned signs in their class)."
+  },
+  {
+   "id": "k-ljs51-57v",
+   "label": "Sign alphabet of the f. 57v verses, Penn LJS 51",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "23 invented shapes for 23 letters, one letter per shape, rebuilt from the compiler's plaintext; the red letter over each of the 80 signs agrees with the key in every place."
+  },
+  {
+   "id": "k-ljs51corpus",
+   "label": "By-eye sign alphabets of the keyed ciphers in Penn LJS 51",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "One alphabet per cipher, never shared, each rebuilt from the compiler's own plaintext after the cipher (keys.tsv, keys_eye/ in targets/ljs51corpus). The tree script, the tashifi alphabet, the f. 57v alphabet and the riddle cipher have nodes of their own."
+  },
+  {
+   "id": "k-brianson-conde1651",
+   "label": "Brianson's key to Condé's cipher of August-September 1651: numbers with a mark above (syllables, words, names) and a homophonic alphabet",
+   "kind": "scholar's key",
+   "by": "Gen. Arnaud de Brianson",
+   "year": 1651,
+   "found": 1983,
+   "note": "Syllable grid and key sheet left with his unpublished typescript decipherment in AD Dordogne, 2 E 1841/18; summary in BSHAP CX (1983). Transcribed and frozen here as K2 (targets/conde1651/key.tsv); not reproduced as an image."
+  },
+  {
+   "id": "k-cardona1478",
+   "label": "Cardona to John II of Aragon · 1478",
+   "year": 1478,
+   "kind": "rebuilt here",
+   "note": "The glosses leave parts of the Catalan unstated. Andrew Beling’s AI-assisted reconstruction took the lower lines, L10–L17, as its starting point. It paired recurring cipher signs with the glosses there and used the surrounding clear Catalan to constrain the values. The original plan had reversed the roles of the two passages. After the lead reader recognized Camarasa in the lower lines, a timestamped amendment assigned the upper nine lines to the test."
+  },
+  {
+   "id": "k-spinelli1512",
+   "label": "Spinelli to Pedro de Urrea · 1512",
+   "year": 1512,
+   "kind": "rebuilt here",
+   "note": "One letter helps read the other. Andrew Beling’s AI-assisted reconstruction used the interlinear glosses in letter B to assign values to the signs. The lead reader had already seen A’s glosses and briefly tried values there. Those values were discarded. After amending the plan, the team froze the key built from B and tested it against four glossed blocks in A."
+  },
+  {
+   "id": "k-pandolfini1482",
+   "label": "Pandolfini to Lorenzo de’ Medici · 1483",
+   "year": 1483,
+   "kind": "rebuilt here",
+   "note": "The March dispatch includes 18 passages in clear Italian. Gemini 4 Carbon and its worker agents, contributed through @tttzqw, used them alongside repetitions across both ciphertexts to recover the shared key. Some signs can represent two letters. Even when context suggests which one fits, the sign alone cannot settle it."
+  },
+  {
+   "id": "k-sfondrati1583",
+   "label": "Terranova to Paolo Sfondrati · 1583",
+   "year": 1583,
+   "kind": "rebuilt here",
+   "note": "The recovery began with selected passages in Vault MSS 771. A search seeded with one proposed letter value, followed by manual refinement, recovered a syllabary and signs for short words. Clear passages in the dispatches supplied context after the search. Gemini 4 Carbon and its worker agents contributed the work through @tttzqw."
+  },
+  {
+   "id": "k-ornelas1914",
+   "label": "Ornelas to González Garza · 1914",
+   "year": 1914,
+   "kind": "archive key",
+   "note": "The surviving typed card bears no heading, date or owner’s name. It was filed elsewhere in the same fonds. Andrew Beling’s AI-assisted study applied Daniel Jalkut’s transcription of the card unchanged. A separate transcription agreed on all 100 cells."
+  },
+  {
+   "id": "k-vb-schieber-i-376-kz2208",
+   "label": "Verkehrsbuch Schieber I setting 376, K.Z. 2208",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver",
+   "year": 1914,
+   "note": "Message slider positions recovered from the submarine crib in the adjacent forwarding draft and the published group 65873."
+  },
+  {
+   "id": "k-tsnsj479",
+   "label": "Isḥāq the Jew's sign alphabet for Judaeo-Arabic (T-S NS J479)",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "22 invented signs for the Hebrew letters, read from the scribe's own unlabelled alphabet rows and the frequent short words; variant signs for tav, resh, het and tsade; dots for the Arabic letters without a Hebrew equivalent. A. Elbaum had mapped the signs first (unpublished)."
   }
  ],
  "links": [
@@ -8526,6 +8740,12 @@
    "note": "annealed from the ciphertext of the frozen transcription and completed by reading; d and t share one sign"
   },
   {
+   "key": "k-gonzaga1537",
+   "target": "gonzaga1537",
+   "how": "rebuilt from",
+   "note": "recovered by the contributor from the clear phrases on c. 13r and the ciphertext; 22 code tokens open"
+  },
+  {
    "key": "k-augustoni1612",
    "target": "augustoni1612",
    "how": "rebuilt from",
@@ -8675,7 +8895,13 @@
    "how": "read unchanged",
    "note": "applied unchanged, restarting at every word; the letter names the key in clear"
   },
-    {
+  {
+   "key": "k-narvaez-argumedo",
+   "target": "argumedo1921",
+   "how": "read unchanged",
+   "note": "applied unchanged to the 25 runs Narváez did not print in 2015; on his 10 printed runs it gives 88 of 89 letters"
+  },
+  {
    "key": "k-clave-extra3",
    "target": "murguia1914",
    "how": "rebuilt from",
@@ -8724,6 +8950,12 @@
    "note": "indexed from the decipherment written between the lines of the same pages; the reading is that decipherment, not a decoding with the index"
   },
   {
+   "key": "k-butzbach1641",
+   "target": "butzbach1641",
+   "how": "adapted",
+   "note": "strip applied to the whole sheet (667 of 682 numbers in 11-34); two extra values, 38 and 39, deduced from the sheet"
+  },
+  {
    "key": "k-weber-we025",
    "target": "crawford1814",
    "how": "read unchanged",
@@ -8746,6 +8978,42 @@
    "target": "morier1808",
    "how": "rebuilt from",
    "note": "annealed from the ciphertext of IOR/L/PS/9/67/18 and /20 only, with no plaintext; the contemporary clear text in the margin of /19 was seen after the reading"
+  },
+  {
+   "key": "k-gowna1920",
+   "target": "gowna1920",
+   "how": "rebuilt from",
+   "note": "Reciprocal table recovered from the damaged ciphertext using a dictionary and historically informed substitution design."
+  },
+  {
+   "key": "k-meza1901",
+   "target": "meza1901",
+   "how": "rebuilt from",
+   "note": "Contributors report using the Spanish plain-text context of the same letter. A separate period decipherment attests three cipher slips."
+  },
+  {
+   "key": "k-piccolomini25054",
+   "target": "piccolomini25054",
+   "how": "rebuilt from",
+   "note": "The number table draws on the period interlinear hints and Italian context. Its values were checked against a deciphered sibling."
+  },
+  {
+   "key": "k-dresdenj345",
+   "target": "dresdenj345",
+   "how": "read unchanged",
+   "note": "The facing manuscript alphabet on f. 248v gives the sign values."
+  },
+  {
+   "key": "k-philadelphia10a132",
+   "target": "philadelphia10a132",
+   "how": "rebuilt from",
+   "note": "A one-step Caesar shift over the 23-letter alphabet was identified from the ciphertext."
+  },
+  {
+   "key": "k-claver1497",
+   "target": "claver1497",
+   "how": "read unchanged",
+   "note": "Alberto Garvía García matched the symbols with Parisi’s published table for the Ferdinand–Escrivà correspondence."
   },
   {
    "key": "k-lorenzana1432",
@@ -8788,6 +9056,108 @@
    "target": "dumas1777",
    "how": "read unchanged",
    "note": "the key gives the reading's letter for 4,480 of the 4,503 numbers of the principal copies (one of them c written for k); tested first against the decipherer's letters on a page chosen in advance, 129 of 134"
+  },
+  {
+   "key": "k-szentivany1711",
+   "target": "szentivany1711",
+   "how": "partial",
+   "note": "Letter and digraph assignments transfer across the four runs."
+  },
+  {
+   "key": "k-wolfenbuettel80",
+   "target": "wolfenbuettel80",
+   "how": "rebuilt from",
+   "note": "Recovered from the four-line German annotation and checked against other leaves."
+  },
+  {
+   "key": "k-ferdinand1552",
+   "target": "ferdinand1552",
+   "how": "rebuilt from",
+   "note": "rebuilt from the margin decipherments of the 13, 18 and 22 Oct letters; reads all four letters, the 15 Oct letter with no gloss of its own"
+  },
+  {
+   "key": "k-ljs51f48r",
+   "target": "ljs51f48r",
+   "how": "rebuilt from",
+   "note": "recovered from the block itself by annealing; all 228 signs have a value"
+  },
+  {
+   "key": "k-ljs51corpus",
+   "target": "ljs51corpus",
+   "how": "rebuilt from",
+   "note": "one key per cipher, from the compiler's plaintext after each; 63 ciphers keyed at the write-up"
+  },
+  {
+   "key": "k-ljs51-trees",
+   "target": "ljs51corpus",
+   "how": "rebuilt from",
+   "note": "decoded from the couplet written in the margin of f. 63v and the red letter over each tree"
+  },
+  {
+   "key": "k-ljs51-tashifi",
+   "target": "ljs51corpus",
+   "how": "rebuilt from",
+   "note": "aligned with the compiler's two poems on ff. 16v-17v"
+  },
+  {
+   "key": "k-ljs51-57v",
+   "target": "ljs51corpus",
+   "how": "rebuilt from",
+   "note": "from the compiler's plaintext on ff. 57v-58r, checked against the red letters"
+  },
+  {
+   "key": "k-ljs51-47r",
+   "target": "ljs51corpus",
+   "how": "rebuilt from",
+   "note": "from the clear riddle on ff. 47r-47v; reads ff. 20r-20v and 47r"
+  },
+  {
+   "key": "k-brianson-conde1651",
+   "target": "conde1651",
+   "how": "read unchanged",
+   "note": "frozen K2 passed its held-out test on P1370688 (0.869 against a best control of 0.293, after a '?' step declared after the run; 0.792 without it); 478 of 788 cipher words sure over the five letters"
+  },
+  {
+   "key": "k-cardona1478",
+   "target": "cardona1478",
+   "how": "rebuilt from",
+   "note": "67 of 103 cipher words"
+  },
+  {
+   "key": "k-spinelli1512",
+   "target": "spinelli1512",
+   "how": "rebuilt from",
+   "note": "62/83 and 70/81 cipher words"
+  },
+  {
+   "key": "k-pandolfini1482",
+   "target": "pandolfini1482",
+   "how": "rebuilt from",
+   "note": "213 of 441 cipher words"
+  },
+  {
+   "key": "k-sfondrati1583",
+   "target": "sfondrati1583",
+   "how": "rebuilt from",
+   "note": "1,400 of 1,964 cipher words"
+  },
+  {
+   "key": "k-ornelas1914",
+   "target": "ornelas1914",
+   "how": "read unchanged",
+   "note": "23 of 24 cipher words"
+  },
+  {
+   "key": "k-vb-schieber-i-376-kz2208",
+   "target": "kz2208",
+   "how": "rebuilt from",
+   "note": "Setting 376 gives 65873 from 67683. The Admiralty Staff decipherment supplies the full text."
+  },
+  {
+   "key": "k-tsnsj479",
+   "target": "tsnsj479",
+   "how": "rebuilt from",
+   "note": "recovered from the folio's alphabet rows and frequent words, confirmed by Burda verses 1-2"
   }
  ],
  "sources": [
@@ -10235,6 +10605,22 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-gowna1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-meza1901"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-piccolomini25054"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-philadelphia10a132"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-lorenzana1432"
   },
   {
@@ -10256,6 +10642,62 @@
   {
    "source": "s-tomokiyo",
    "key": "k-dumas1776"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wolfenbuettel80"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ferdinand1552"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs51f48r"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs51-47r"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs51-trees"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs51-tashifi"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs51-57v"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs51corpus"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cardona1478"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-spinelli1512"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-pandolfini1482"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sfondrati1583"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vb-schieber-i-376-kz2208"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-tsnsj479"
   }
  ],
  "unlinked": {
@@ -10356,9 +10798,15 @@
   "waldeck1744": "not deciphered: no key known; a two-part nomenclator not rebuildable from one letter",
   "esterhazy1744": "not deciphered: no key known; only 176 groups of a code of about 2,000 values are online",
   "urquhart": "No cipher key: a rule-based word puzzle, read by applying the stated rule (see the write-up).",
-  "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried."
+  "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried.",
+  "tsk2423": "The source is Bohak’s printed key for this booklet."
  },
  "tried": [
+  {
+   "key": "k-narvaez-argumedo",
+   "target": "duhart1921",
+   "note": "Narváez's Argumedo number table does not fit: the Duhart runs are letters, a swap of five letter pairs"
+  },
   {
    "key": "k-guiana1757",
    "target": "fiedmond1779",
@@ -11713,6 +12161,21 @@
    "key": "k-gabbrielli-111",
    "target": "acciaiuoli1513",
    "note": "checked for the open numbers 15, 26 and 47: a different cipher (20 Nov 2026)"
+  },
+  {
+   "key": "k-r619",
+   "target": "szentivany1711",
+   "note": "None of the 56 groups occurs in D2585."
+  },
+  {
+   "key": "k-r367",
+   "target": "ferdinand1552",
+   "note": "compared by hand: same family (numerals for doubled letters, Latin words as nulls) but other numbers and other values for shared shapes"
+  },
+  {
+   "key": "k-ljs51-47r",
+   "target": "ljs51f48r",
+   "note": "same sign shapes, but the 47r key does not read the 48r block"
   }
  ]
 }

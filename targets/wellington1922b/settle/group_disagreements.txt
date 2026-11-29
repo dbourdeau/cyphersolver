@@ -1,0 +1,19 @@
+L3 red: T1 0 signs, T2 0 signs, matched 0
+L3 nonred: T1 256 signs, T2 256 signs, matched 255
+  replace: T1 ['35'] (L3.11) | T2 ['55'] (L3.11)  after: 3 2 24
+L4 red: T1 0 signs, T2 0 signs, matched 0
+L4 nonred: T1 258 signs, T2 258 signs, matched 258
+L5 red: T1 215 signs, T2 215 signs, matched 204
+  replace: T1 ['N'] (L5.25) | T2 ['U'] (L5.26)  after: L D Y
+  delete: T1 ['K'] (L5.26) | T2 [] (L5.27)  after: T X R
+  insert: T1 [] (L5.26) | T2 ['E'] (L5.27)  after: R K N
+  replace: T1 ['X'] (L5.26) | T2 ['Y'] (L5.27)  after: N V J
+  replace: T1 ['Q'] (L5.27) | T2 ['O'] (L5.28)  after: H R V
+  replace: T1 ['K'] (L5.35) | T2 ['X'] (L5.36)  after: S J W
+  replace: T1 ['R'] (L5.40) | T2 ['P'] (L5.41)  after: E K C
+  replace: T1 ['N', 'G'] (L5.42) | T2 ['U', 'C'] (L5.43)  after: D U K
+  replace: T1 ['Q'] (L5.48) | T2 ['O'] (L5.49)  after: R U I
+  replace: T1 ['N'] (L5.51) | T2 ['H'] (L5.52)  after: C Q R
+  replace: T1 ['Q'] (L5.66) | T2 ['O'] (L5.68)  after: H R O
+L5 nonred: T1 570 signs, T2 569 signs, matched 569
+  delete: T1 ['?'] (L5.65) | T2 [] (L5.67)  after: 32 30 02

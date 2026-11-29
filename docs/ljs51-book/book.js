@@ -1,0 +1,1229 @@
+// LJS 51 in 3D: a page-turnable model of the codex built from the OPenn photographs.
+// An Arabic codex: the front cover has its spine on the right, unread leaves lie on the
+// left, and each leaf turns from left to right.
+//
+// The binding is modelled, not measured. The spine is a strip whose length is the thickness
+// of the book. Closed, it stands upright beside the text block; opened, it lies flat on the
+// table under the gutter. Every leaf is sewn to the spine at its own place along the strip,
+// so in an open book the leaves come out of the gutter and curve up to the top of their pile.
+// The boards hinge on the two ends of the strip.
+import * as THREE from 'three';
+import {createFlyControls} from './fly-controls.js';
+import { OrbitControls } from 'three/addons/OrbitControls.js';
+
+const params = new URLSearchParams(location.search);
+const EMBED = params.has('embed');
+if (EMBED) document.body.classList.add('embed');
+const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
+const cutMeshes = await (await fetch('leaf-meshes.json')).json();
+const spineImg = pages.pop();
+const N = pages.length / 2;                                // 112 leaves; 0 and N-1 are the boards
+const leaves = [];
+for (let k = 0; k < N; k++) leaves.push({ front: pages[2*k], back: pages[2*k+1] });
+
+// ---- dimensions (text-block height = 1) -------------------------------------------------
+const W = 124/180, H = 1;          // Penn's catalogue dimensions, in units of leaf height
+const BOARD_H = H;                 // the bound volume is 180 x 135 mm
+const BT = .020;                   // approximate board thickness from the end view at 9.95 s
+const PAGES_T = .108;              // thickness of the 110 paper leaves together
+const D = PAGES_T / (N - 2);
+const NU = 48;                     // segments across a leaf
+const WB = 135/180;                 // board width
+const isBoard = i => i === 0 || i === N - 1;
+const th = leaves.map((_, i) => isBoard(i) ? BT : D);
+const pre = [0]; for (let i = 0; i < N; i++) pre.push(pre[i] + th[i]);   // pre[i] = sum th[0..i-1]
+const TOTAL = pre[N];
+const hL = i => TOTAL - pre[i];    // top of leaf i in the left-hand pile
+const hR = i => pre[i + 1];        // top of leaf i in the right-hand pile
+const sewing = th.map((width,i) => (pre[i]+width/2)/TOTAL);
+// Penn's collation. Folded sheets in each gathering share a sewing station.
+// The degree of bunching is inferred; the endleaves keep their own positions.
+let gatheringStart = 3;
+for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
+  const centre = (pre[gatheringStart]+pre[gatheringStart+count])/(2*TOTAL);
+  for (let i=gatheringStart;i<gatheringStart+count;i++) sewing[i] += .42*(centre-sewing[i]);
+  gatheringStart += count;
+}
+const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front board)
+
+// ---- renderer ------------------------------------------------------------------------------
+const host = document.getElementById('book3d') || document.body;
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate = !EMBED;
+let redraw = true;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+host.prepend(renderer.domElement);
+const maxAniso = renderer.capabilities.getMaxAnisotropy();
+const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight || innerHeight });
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x14110e);
+scene.fog = EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED ? 30 : 115);
+const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
+
+scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
+sun.position.set(-1.2, 3.2, 1.6);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -1.7, right: 1.7, top: 1.7, bottom: -1.7, near: 0.5, far: 8 });
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.01;
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.5, -1); scene.add(fill);
+
+// Combine light reflected by the glass with the books seen through it in
+// linear radiance. Tone mapping a bright window before blending the pane
+// clips its highlight and makes even sunlit glass look uniformly gray.
+let roomBuffer, displayScene, displayCamera;
+let roomReady = Promise.resolve();
+const roomOffset = new THREE.Vector3();
+if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
+  const gl = renderer.getContext();
+  const samples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
+  roomBuffer = new THREE.WebGLRenderTarget(1, 1, {
+    type: THREE.HalfFloatType,
+    samples: Array.from(samples).filter(n => n <= 4)[0] || 0,
+    minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter
+  });
+  displayScene = new THREE.Scene();
+  displayCamera = new THREE.Camera();
+  const triangle = new THREE.BufferGeometry();
+  triangle.setAttribute('position', new THREE.Float32BufferAttribute([-1,-1,0, 3,-1,0, -1,3,0], 3));
+  const display = new THREE.ShaderMaterial({
+    depthTest: false, depthWrite: false,
+    uniforms: { radiance: { value: roomBuffer.texture } },
+    vertexShader: `varying vec2 screenUV;
+      void main(){screenUV=position.xy*.5+.5;gl_Position=vec4(position,1.);}`,
+    fragmentShader: `uniform sampler2D radiance; varying vec2 screenUV;
+      void main(){
+        gl_FragColor=texture2D(radiance,screenUV);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }`
+  });
+  const screen = new THREE.Mesh(triangle, display);
+  screen.frustumCulled = false;
+  displayScene.add(screen);
+}
+
+if (EMBED) {
+  const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
+    new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
+  table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
+  scene.add(table);
+} else {
+  const { furnishLibrary, libraryOffset } = await import('./library.js');
+  roomOffset.copy(libraryOffset);
+  roomReady = furnishLibrary(scene, renderer, maxAniso);
+}
+const book = new THREE.Group(); scene.add(book);
+
+// ---- textures ---------------------------------------------------------------------------------
+const loader = new THREE.TextureLoader();
+const texCache = new Map();
+let pageLoads = 0;
+let loading = document.getElementById('loading');
+function paperTexture(channel, color) {
+  const t = new THREE.DataTexture(new Uint8Array([...color, 255]), 1, 1);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.channel = channel;
+  t.needsUpdate = true;
+  return t;
+}
+const paperMaps = [0, 1, 2].map(channel => paperTexture(channel, [220, 198, 158]));
+const boardMap = paperTexture(0, [112, 82, 56]);
+const edgeMap = paperTexture(0, [155, 133, 104]);
+function queueTexture(path, mat, { leaf = null, channel = 0, mirror = false,
+    wrap = THREE.ClampToEdgeWrapping, fallback = paperMaps[channel] } = {}) {
+  mat.map = fallback;
+  mat.needsUpdate = true;
+  texCache.set(mat, { path, mat, leaf, channel, mirror, wrap, state: 'queued' });
+}
+function dropTexture(mat) {
+  texCache.get(mat)?.texture?.dispose();
+  texCache.delete(mat);
+  mat.map = null;
+}
+function texturePriority(entry) {
+  const L = entry.leaf;
+  if (L) {
+    const facing = L.t === 0 ? L.frontMat : L.backMat;
+    const closedCover = L.board && (current === 0 && L.i === 0 || current === N && L.i === N - 1);
+    if (moving(L) || (entry.mat === facing && (L.exposed || closedCover))) return 0;
+  }
+  if (!L) return 2;
+  const distance = Math.abs(L.i - current);
+  const ahead = turnDirection && (turnDirection > 0 ? L.i >= current : L.i < current);
+  return 3 + (ahead ? distance / 2 : distance);
+}
+function serviceTextures() {
+  const pending = [...texCache.values()]
+    .filter(entry => entry.state === 'queued' || entry.state === 'decoded');
+  pending.sort((a, b) => texturePriority(a) - texturePriority(b));
+  const turning = leaves.some(moving);
+  let uploads = 0;
+  for (const entry of pending) {
+    if (entry.state === 'decoded' && uploads < 2 &&
+        (!turning || texturePriority(entry) <= 5)) {
+      renderer.initTexture(entry.texture);
+      entry.mat.map = entry.texture;
+      entry.state = 'ready';
+      redraw = true;
+      uploads++;
+      if (loading && entry.leaf && texturePriority(entry) === 0) {
+        const overlay = loading;
+        overlay.style.opacity = 0;
+        setTimeout(() => overlay.remove(), 600);
+        loading = null;
+      }
+    } else if (entry.state === 'queued' && pageLoads < 4) {
+      entry.state = 'loading';
+      pageLoads++;
+      const finish = state => {
+        pageLoads--;
+        if (texCache.get(entry.mat) === entry) entry.state = state;
+      };
+      const t = loader.load(entry.path, async texture => {
+        try {
+          await texture.image.decode();
+          finish('decoded');
+        } catch {
+          finish('failed');
+        }
+      }, undefined, () => finish('failed'));
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.anisotropy = maxAniso;
+      t.channel = entry.channel;
+      t.wrapS = entry.wrap;
+      if (entry.mirror) { t.repeat.x = -1; t.offset.x = 1; }
+      entry.texture = t;
+    }
+  }
+}
+// Load new master crops after settling, and keep loaded ones on exposed or turning leaves.
+const details = new Map();
+let detailView = 'off', detailTarget = 'off', detailSince = 0;
+function updateDetails(now) {
+  const distance = camera.position.distanceTo(controls.target);
+  const close = distance < 1.9 ||
+    renderer.domElement.height / (2*Math.tan(camera.fov*Math.PI/360)*distance) > 1080;
+  const key = close && !leaves.some(moving) ? current : 'off';
+  for (const [id, entry] of details) {
+    const { leaf, mat, base, texture } = entry;
+    if (close && (leaf.exposed || moving(leaf)) && (key !== 'off' || mat.map === texture)) continue;
+    if (mat.map === texture) {
+      mat.map = base;
+      redraw = true;
+    }
+    texture.dispose();
+    details.delete(id);
+  }
+  if (key !== detailTarget) {
+    detailTarget = key;
+    detailSince = now;
+    detailView = 'off';
+  }
+  if (key === detailView || now - detailSince < 180) return;
+  const faces = [[leaves[current], false], [leaves[current - 1], true]]
+    .filter(([L]) => L && L.i >= 3 && L.i <= 108)
+    .map(([L, back]) => ({
+      leaf: L,
+      id: (back ? L.back : L.front).id,
+      mat: back ? L.backMat : L.frontMat,
+    }));
+  if (faces.some(({ mat }) => ['queued', 'loading', 'decoded'].includes(texCache.get(mat)?.state))) return;
+  detailView = key;
+  for (const { id, leaf, mat } of faces) {
+    if (details.has(id) || texCache.get(mat)?.state !== 'ready') continue;
+    const entry = { leaf, mat, base: mat.map };
+    const texture = loader.load(`detail/${id}.jpg`, async () => {
+      try { await texture.image.decode(); } catch { return; }
+      if (details.get(id) === entry && entry.mat.map === entry.base) {
+        entry.mat.map = texture;
+        redraw = true;
+      }
+    }, undefined, () => { if (details.get(id) === entry) { details.delete(id); texture.dispose(); } });
+    texture.colorSpace = entry.base.colorSpace;
+    texture.anisotropy = maxAniso; texture.channel = entry.base.channel;
+    texture.wrapS = entry.base.wrapS; texture.repeat.copy(entry.base.repeat); texture.offset.copy(entry.base.offset);
+    entry.texture = texture; details.set(id,entry);
+  }
+}
+
+// U follows physical leaf depth on every wall and rim, including during turns.
+function stackMaterial(right) {
+  const mat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, toneMapped: false });
+  queueTexture(`stack-${right ? 'right' : 'left'}.jpg`, mat, { mirror: right, fallback: edgeMap });
+  return mat;
+}
+const stackMats = [stackMaterial(false),stackMaterial(true)];
+const boardEdgeMat = new THREE.MeshStandardMaterial({ color: 0x4a3426, roughness: 0.8 });
+
+// ---- the spine ------------------------------------------------------------------------------------
+// f: share of the book's thickness lying on the right (moving leaves count in part).
+// open: 0 while the book is closed, 1 once it is opened past the boards.
+const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const SP = { f: 0, open: 0, right: false };
+function updateSpineState() {
+  let s = 0; for (const L of leaves) s += th[L.i] * L.t;
+  SP.f = s / TOTAL;
+  SP.right = SP.f > 0.5;
+  // fully flat by the time a board has turned (a board is BT / TOTAL = 8.9% of the thickness), so a
+  // leaf laid on the opened board never meets a board still tilted up at the hinge
+  SP.open = smooth(0, 0.8 * BT / TOTAL, Math.min(SP.f, 1 - SP.f));
+}
+const BULGE = 0.022;
+// outer surface of the spine at u (0 = front-board end, 1 = back-board end)
+function spinePoint(u, out = { x: 0, y: 0 }) {
+  const w = Math.sin(Math.PI * u), o = SP.open;
+  const cx = SP.right ? -BULGE * w : BULGE * w;
+  const cy = SP.right ? TOTAL * u : TOTAL * (1 - u);
+  const fx = (SP.f - u) * TOTAL, fy = 0;
+  out.x = cx + (fx - cx) * o; out.y = cy + (fy - cy) * o;
+  return out;
+}
+// where leaf i leaves the spine: one board thickness inside the outer surface
+function attach(i, out = { x: 0, y: 0 }) {
+  spinePoint(uOf(i), out);
+  const o = SP.open, ix = (SP.right ? 1 : -1) * (1 - o), iy = o, n = Math.hypot(ix, iy) || 1;
+  out.x += ix / n * BT * 0.9; out.y += iy / n * BT * 0.9;
+  return out;
+}
+
+// ---- how a leaf lies -----------------------------------------------------------------------------
+// A leaf is a strip of length W, its direction phi(s) at distance s from the spine.
+// At rest on a pile it climbs (or drops) from where it is sewn to the top of the pile over a
+// gutter length G, then lies flat: phi = PI - a*(1 - s/G)^2 on the left, a*(1 - s/G)^2 on the right.
+const climbCache = new Map();
+function climb(delta) {
+  const key = Math.round(delta * 1e5);
+  if (climbCache.has(key)) return climbCache.get(key);
+  const G = Math.min(0.46, Math.max(0.05, Math.abs(delta) * 2.6));
+  const rise = a => { let r = 0; for (let k = 0; k < 24; k++) { const u = (k + 0.5) / 24; r += Math.sin(a * (1 - u) * (1 - u)); } return r / 24 * G; };
+  let lo = -1.45, hi = 1.45;
+  for (let it = 0; it < 26; it++) { const m = (lo + hi) / 2; rise(m) < delta ? lo = m : hi = m; }
+  const r = { a: (lo + hi) / 2, G };
+  if (climbCache.size > 20000) climbCache.clear();
+  climbCache.set(key, r); return r;
+}
+const P0 = { x: 0, y: 0 };
+// fills xs/ys (NU+1 points) for leaf i at turn t; k bends the free edge (+: towards the left pile)
+function leafProfile(i, t, k, xs, ys, drop = 0, calibrated = true) {
+  const a0 = attach(i, P0), x0 = a0.x, y0 = a0.y;
+  const cl = climb(hL(i) - drop - y0), cr = climb(hR(i) - drop - y0);
+  const ds = W / NU;
+  let x = x0, y = y0; xs[0] = x; ys[0] = y;
+  for (let j = 1; j <= NU; j++) {
+    const s = (j - 0.5) * ds, sn = s / W;
+    const wl = Math.max(0, 1 - s / cl.G) ** 2, wr = Math.max(0, 1 - s / cr.G) ** 2;
+    const phi = Math.PI * (1 - t) + k * sn * sn - (1 - t) * cl.a * wl + t * cr.a * wr;
+    x += Math.cos(phi) * ds; y += Math.sin(phi) * ds;
+    xs[j] = x; ys[j] = y;
+  }
+  if (calibrated) {
+    const correction = (1-t)*fanFit[0]*((N-2-i)/(N-3)) + t*fanFit[1]*((i-1)/(N-3));
+    for (let j=1;j<=NU;j++) xs[j] += correction*smooth(0,1,j/NU);
+  }
+}
+
+const fanFit = [0,0];
+// At mid-height the exposed stacks occupy these fractions of a leaf width
+// in the paired master photographs at 1r, 41r, and 106v.
+function fitPiles() {
+  const opened = SP.f*TOTAL;
+  const cut = Math.max(1,Math.min(N-2,1+(opened-BT)/D));
+  const f = (cut-1)/(N-3);
+  const sample = (front,middle,later,rear) => f<.38
+    ? front+(middle-front)*f/.38 : f<.64 ? middle+(later-middle)*(f-.38)/.26 : later+(rear-later)*(f-.64)/.36;
+  for (const t of [0,1]) {
+    const bottom = t ? 1 : N-2;
+    const share = t ? f : 1-f;
+    if (share < .025) { fanFit[t]=0; continue; }
+    const i = Math.round(cut);
+    leafProfile(bottom,t,0,XS,YS,0,false);
+    const edge=XS[NU];
+    leafProfile(i,t,0,XS,YS,0,false);
+    const width = W*(t ? sample(0,.066,.112,.109) : sample(.064,.078,.052,0));
+    fanFit[t]=Math.max(-.04,Math.min(.04,((t ? -width : width)-(XS[NU]-edge))/share));
+  }
+}
+
+// ---- paper leaves -----------------------------------------------------------------------------------
+// Each damaged leaf has one physical mesh for turning, shadow casting and picking.
+function makeCutGeometry(cut) {
+  const g = new THREE.BufferGeometry(), frontUV = [], backUV = [];
+  for (const [x, y, bx, by] of cut.vertices) {
+    frontUV.push(x / 450, 1 - y / 650);
+    backUV.push(bx / 450, 1 - by / 650);
+  }
+  g.setIndex(cut.indices);
+  g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(cut.vertices.length * 3), 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(frontUV, 2));
+  if (cut.coveredUV) {
+    const photoUV = cut.coveredFace > 0 ? frontUV.slice() : backUV;
+    for (const [v, x, y] of cut.coveredUV) {
+      photoUV[2*v] = x / 450;
+      photoUV[2*v+1] = 1 - y / 650;
+    }
+    if (cut.coveredFace > 0) g.setAttribute('uv2', new THREE.Float32BufferAttribute(photoUV, 2));
+  }
+  g.setAttribute('uv1', new THREE.Float32BufferAttribute(backUV, 2));
+  return g;
+}
+function makeLeafGeometry() {
+  const g = new THREE.BufferGeometry();
+  const rows = 16, stride = rows+1, uv = [], idx = [];
+  const pos = new Float32Array((NU+1)*stride*3);
+  for (let i=0; i<=NU; i++) for (let j=0; j<=rows; j++) {
+    uv.push(1-i/NU, 1-j/rows);
+    if (i<NU && j<rows) {
+      const a=i*stride+j, b=a+stride;
+      idx.push(a,b,a+1,b,b+1,a+1);
+    }
+  }
+  const perimeter = [];
+  for (let i=0; i<=NU; i++) perimeter.push(i*stride);
+  for (let j=1; j<=rows; j++) perimeter.push(NU*stride+j);
+  for (let i=NU-1; i>=0; i--) perimeter.push(i*stride+rows);
+  for (let j=rows-1; j>0; j--) perimeter.push(j);
+  g.userData.borders = [perimeter];
+  g.setIndex(idx);
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  return g;
+}
+const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88, side,
+  polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: -1 });
+const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1);
+// Each visible sheet has a narrow fore-edge and head/tail, even where the
+// simplified pile stops. Join resting rows along the fan, and carry only
+// the thickness of the individual sheet when it lifts.
+function makeRim(L) {
+  const ends = [], headTail = [], uv = [], indices = [];
+  const faceUV = L.geo.attributes.uv;
+  const loops = L.cut?.borders ?? L.geo.userData.borders;
+  const depth = (N-2-L.i)/(N-3);
+  for (const loop of loops) for (let k = 0; k < loop.length; k++) {
+    const a = loop[k], b = loop[(k+1)%loop.length];
+    const alongHead = Math.abs(faceUV.getX(b)-faceUV.getX(a)) > Math.abs(faceUV.getY(b)-faceUV.getY(a));
+    const start = ends.length;
+    for (const v of [a,b]) {
+      const along = alongHead ? .15+.69*(1-faceUV.getX(v)) : faceUV.getY(v);
+      ends.push(v, v);
+      headTail.push(alongHead);
+      uv.push(depth, along, depth+1/(N-2), along);
+    }
+    indices.push(start,start+1,start+2,start+2,start+1,start+3);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(ends.length*3),3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv,2));
+  g.setIndex(indices);
+  const mesh = new THREE.Mesh(g, stackMats[0]);
+  mesh.receiveShadow = true;
+  mesh.userData.ends = ends;
+  mesh.userData.headTail = headTail;
+  return mesh;
+}
+
+const lowerX = new Float32Array(NU+1), lowerY = new Float32Array(NU+1);
+function shapeRim(L) {
+  const side = L.t < .5 ? 0 : 1;
+  L.rim.material = stackMats[side];
+  const below = L.i + (side ? -1 : 1);
+  const adjacent = leaves[below];
+  const join = !moving(L) && !adjacent.board && !moving(adjacent) && adjacent.t === side;
+  if (join) leafProfile(below, side, 0, lowerX, lowerY);
+  const g = L.rim.geometry, dst = g.attributes.position.array;
+  const src = L.geo.attributes.position.array, uv = L.geo.attributes.uv;
+  const ends = L.rim.userData.ends;
+  for (let k=0; k<ends.length; k+=2) {
+    const v=ends[k], column=(1-uv.getX(v))*NU;
+    const i=Math.min(NU-1,Math.floor(column)), f=column-i;
+    const x=src[3*v], y=src[3*v+1], z=src[3*v+2];
+    const dx=XS[i+1]-XS[i], dy=YS[i+1]-YS[i];
+    const normal=(side ? D : -D)/Math.hypot(dx,dy);
+    dst[k*3]=x; dst[k*3+1]=y; dst[k*3+2]=z;
+    // At the free edge the next sheet extends beyond this one. Leave that
+    // photographed sliver exposed; only the head and tail follow the fan.
+    dst[k*3+3]=join && L.rim.userData.headTail[k/2]
+      ? lowerX[i]+f*(lowerX[i+1]-lowerX[i]) : x+dy*normal;
+    dst[k*3+4]=join ? lowerY[i]+f*(lowerY[i+1]-lowerY[i]) : y-dx*normal;
+    dst[k*3+5]=z;
+  }
+  g.attributes.position.needsUpdate=true;
+  g.computeVertexNormals(); g.computeBoundingSphere();
+}
+
+// Low-frequency cockling is inferred, unlike the traced tears and creases.
+function paperUndulation(L) {
+  const uv = L.geo.attributes.uv, wave = new Float32Array(uv.count);
+  const phase = L.i * 2.39996;
+  for (let v=0; v<uv.count; v++) {
+    const x=1-uv.getX(v), z=1-uv.getY(v);
+    const broad = Math.sin(7.8*z + 2.5*x + phase + .8*Math.sin(3*x-phase));
+    const diagonal = Math.sin(5.4*x - 4.3*z + phase*.63);
+    const short = Math.sin(15*z + 3*x + phase*1.37);
+    wave[v] = x*x*(3-2*x) * (.57*broad + .29*diagonal + .14*short);
+  }
+  return wave;
+}
+
+function shapePaper(L) {
+  leafProfile(L.i, L.t, 0.75 * Math.sin(Math.PI * L.t) * L.dir, XS, YS);
+  const p = L.geo.attributes.position.array;
+  const uv = L.geo.attributes.uv.array;
+  const flight = Math.sin(Math.PI * L.t);
+  const free = L.exposed ? (moving(L) ? 1 : .045+.955*contact[L.t]) : .045;
+  const resting = (1-2*L.t) * free * (1-flight) * .0038;
+  const airborne = flight * .010;
+  function ripple(v) {
+    const x = 1-uv[2*v];
+    return resting * (x*x*(3-2*x) + L.wave[v]) + airborne * L.wave[v];
+  }
+  for (let v = 0; v < uv.length / 2; v++) {
+    const column = (1 - uv[2*v]) * NU;
+    const i = Math.min(NU - 1, Math.floor(column)), f = column - i;
+    const dx=XS[i+1]-XS[i], dy=YS[i+1]-YS[i];
+    const height=ripple(v)/Math.hypot(dx,dy);
+    p[3*v] = XS[i] + f*dx + height*dy;
+    p[3*v+1] = YS[i] + f*dy - height*dx;
+    p[3*v+2] = (.5 - uv[2*v+1]) * H;
+  }
+  const upward = L.t < .5 ? 1 : -1;
+  // The pile presses buried relief flat. On the exposed face a ridge
+  // can stand proud; the opposite face shows the corresponding hollow.
+  function freedom(sign) {
+    const resting = sign === upward ? free : .055;
+    return resting + (1 - resting) * flight;
+  }
+  function place(v, column, z, height) {
+    const i = Math.min(NU - 1, Math.floor(column)), f = column - i;
+    const dx = XS[i+1] - XS[i], dy = YS[i+1] - YS[i];
+    const normalScale = (height + ripple(v)) / Math.hypot(dx, dy);
+    p[3*v] = XS[i] + f * dx + dy * normalScale;
+    p[3*v+1] = YS[i] + f * dy - dx * normalScale;
+    p[3*v+2] = z;
+  }
+  if (L.cut?.creases) {
+    for (const [v, height] of L.cut.creases) {
+      place(v, (1 - uv[2*v]) * NU, p[3*v+2], height * H / 650 * freedom(Math.sign(height)));
+    }
+  }
+  if (L.cut?.flap) {
+    const [nx, ny] = L.cut.foldDirection;
+    for (const [v, signedDistance] of L.cut.flap) {
+      const sign = Math.sign(signedDistance), distance = Math.abs(signedDistance);
+      // Bend the first five scan pixels around the hinge, then rotate the
+      // rest as one flap. Arc length stays constant as the corner rises.
+      const angle = (.30 + .48 * flight) * freedom(sign);
+      const shoulder = Math.min(distance, 5), tail = distance - shoulder;
+      const turn = angle * shoulder / 5, radius = 5 / angle;
+      const shift = radius * Math.sin(turn) + tail * Math.cos(turn) - distance;
+      const height = radius * (1 - Math.cos(turn)) + tail * Math.sin(turn);
+      const u = uv[2*v] + nx * shift / 450;
+      const z = p[3*v+2] + ny * shift * H / 650;
+      place(v, Math.max(0, Math.min(NU, (1-u)*NU)), z, sign * height * H / 650);
+    }
+  }
+  L.geo.attributes.position.needsUpdate = true;
+  L.geo.computeVertexNormals(); L.geo.computeBoundingSphere();
+  shapeRim(L);
+}
+
+// ---- boards: rigid, hinged on the ends of the spine ---------------------------------------------------
+// Local frame: hinge at the origin, board towards -x, its "front" image on y = 0, "back" on y = -BT.
+// The front board's origin is its outer face (the cover); the back board's is its inner face.
+function makeBoard(L) {
+  const g = new THREE.Group(), bh = BOARD_H;
+  const box = new THREE.Mesh(new THREE.BoxGeometry(WB, BT * 0.96, bh), boardEdgeMat);
+  box.position.set(-WB / 2, -BT / 2, 0); box.castShadow = box.receiveShadow = true;
+  const topG = new THREE.PlaneGeometry(WB, bh); topG.rotateX(-Math.PI / 2);
+  const botG = new THREE.PlaneGeometry(WB, bh); botG.rotateZ(Math.PI); botG.rotateX(Math.PI / 2);
+  L.frontMat = new THREE.MeshStandardMaterial({ roughness: 0.8 });
+  L.backMat = new THREE.MeshStandardMaterial({ roughness: 0.85 });
+  const top = new THREE.Mesh(topG, L.frontMat), bot = new THREE.Mesh(botG, L.backMat);
+  top.position.set(-WB / 2, 0.0004, 0); bot.position.set(-WB / 2, -BT - 0.0004, 0);
+  top.receiveShadow = bot.receiveShadow = true;
+  g.add(box, top, bot);
+  L.pick = [box, top, bot];
+  for (const m of L.pick) m.userData.leaf = L;
+  return g;
+}
+const asinC = v => Math.asin(Math.max(-1, Math.min(1, v)));
+function shapeBoard(L) {
+  const front = L.i === 0;
+  const end = spinePoint(front ? 0 : 1, { x: 0, y: 0 });           // outer face at the spine end
+  // outer face height when resting on each side
+  const yLeft = front ? TOTAL : 0, yRight = front ? 0 : TOTAL;
+  const phiL = Math.PI - asinC((yLeft - end.y) / WB), phiR = asinC((yRight - end.y) / WB);
+  const phi = phiL + (phiR - phiL) * L.t, r = phi - Math.PI;
+  if (front) L.group.position.set(end.x, end.y, 0);
+  else L.group.position.set(end.x - BT * Math.sin(r), end.y + BT * Math.cos(r), 0);
+  L.group.rotation.z = r;
+}
+
+for (let i = 0; i < N; i++) {
+  const L = leaves[i];
+  Object.assign(L, { i, t: 0, dir: 1, anim: null, board: isBoard(i) });
+  if (L.board) {
+    L.group = makeBoard(L);
+    queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, fallback: boardMap });
+    queueTexture(`pages/${L.back.id}.jpg`, L.backMat, { leaf: L, fallback: boardMap });
+    L.shape = () => shapeBoard(L);
+  } else {
+    L.cut = cutMeshes[L.front.id];
+    L.geo = L.cut ? makeCutGeometry(L.cut) : makeLeafGeometry();
+    L.frontMat = pageMat(THREE.FrontSide); L.frontMat.shadowSide = THREE.DoubleSide;
+    L.backMat = pageMat(THREE.BackSide);
+    const f = new THREE.Mesh(L.geo, L.frontMat), b = new THREE.Mesh(L.geo, L.backMat);
+    f.castShadow = true; f.receiveShadow = b.receiveShadow = true;
+    f.userData.leaf = b.userData.leaf = L; L.pick = [f, b];
+    L.wave = paperUndulation(L);
+    L.rim = makeRim(L);
+    L.group = new THREE.Group(); L.group.add(f, b, L.rim); L.group.visible = false;
+    L.shape = () => shapePaper(L);
+  }
+  book.add(L.group);
+}
+function dress(L) {
+  if (L.dressed) return;
+  queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0 });
+  queueTexture(`pages/${L.back.id}.jpg`, L.backMat, {
+    leaf: L, channel: L.cut ? 1 : 0, mirror: true,
+    wrap: L.cut ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping,
+  });
+  L.dressed = true;
+}
+function undress(L) {
+  if (!L.dressed || L.board) return;
+  dropTexture(L.frontMat); dropTexture(L.backMat);
+  L.dressed = false;
+}
+
+// ---- the two piles of resting leaves, as solids shaped like the fan of leaves ---------------------
+// Built from the leaves themselves: rows are sampled leaves, each following its own curve, so
+// the lines on the head, tail and fore-edge bend with the pages. v counts leaves (one line each).
+const plainMat = new THREE.MeshStandardMaterial({ color: 0x807668, roughness: 0.95, side: THREE.DoubleSide });
+const ROWS = 20;
+const RX = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
+const RY = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
+const RV = new Float32Array(ROWS + 1);
+const pileIndices = new Map();
+function sizePileGeometry(g, rows) {
+  const counts = [2 * NU * rows, 2 * rows, 2 * NU];
+  const quads = counts[0] + counts[1] + counts[2];
+  if (!pileIndices.has(rows)) {
+    const index = new Uint16Array(quads * 6);
+    for (let q = 0; q < quads; q++) {
+      const v = q * 4, i = q * 6;
+      index[i] = v; index[i+1] = v+1; index[i+2] = v+2;
+      index[i+3] = v+1; index[i+4] = v+3; index[i+5] = v+2;
+    }
+    pileIndices.set(rows, index);
+  }
+  g.setIndex(new THREE.BufferAttribute(pileIndices.get(rows), 1));
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(quads * 12), 3).setUsage(THREE.DynamicDrawUsage));
+  g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(quads * 8), 2).setUsage(THREE.DynamicDrawUsage));
+  g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(quads * 12), 3).setUsage(THREE.DynamicDrawUsage));
+  let start = 0;
+  for (const [material, count] of counts.entries()) {
+    g.addGroup(start, count * 6, material);
+    start += count * 6;
+  }
+}
+function makePile(side) {
+  const m = new THREE.Mesh(new THREE.BufferGeometry(), [stackMats[side], stackMats[side], plainMat]);
+  m.castShadow = m.receiveShadow = true; book.add(m); return m;
+}
+const pileL = makePile(0), pileR = makePile(1);
+function setPile(m, top, bottom, t) {
+  if (top === null || (t === 0 ? top > bottom : top < bottom)) { m.visible = false; return; }
+  m.visible = true;
+  const n = Math.abs(bottom - top), rows = Math.max(1, Math.min(ROWS, n));
+  // row 0 = bottom leaf, row `rows` = top leaf (lowered so the drawn top leaf lies on it)
+  for (let r = 0; r <= rows; r++) {
+    const k = Math.round(n * r / rows), i = bottom + (top < bottom ? -k : k);
+    leafProfile(i, t, 0, RX[r], RY[r], D * 0.6 + (r === 0 ? D * 0.4 : 0));
+    // Anchor the texture to the physical leaves as the exposed pile shrinks.
+    RV[r] = (N - 2 - i) / (N - 3);
+  }
+  if (m.userData.rows !== rows) {
+    m.geometry.dispose();
+    m.geometry = new THREE.BufferGeometry();
+    sizePileGeometry(m.geometry, rows);
+    m.userData.rows = rows;
+  }
+  const g = m.geometry;
+  const pos = g.attributes.position.array, uv = g.attributes.uv.array;
+  const z0 = -(H - 0.006) / 2, z1 = -z0;
+  let p = 0, u = 0;
+  const vertex = (r, j, z, v, edge = true) => {
+    pos[p++] = RX[r][j]; pos[p++] = RY[r][j]; pos[p++] = z;
+    uv[u++] = edge ? RV[r] : 0; uv[u++] = v;
+  };
+  for (let r = 0; r < rows; r++) for (let j = 0; j < NU; j++) for (const z of [z0, z1]) {
+    // head and tail: lines along each leaf
+    const v0 = .15 + .69*j/NU, v1 = .15 + .69*(j+1)/NU;
+    vertex(r, j, z, v0); vertex(r, j+1, z, v1);
+    vertex(r+1, j, z, v0); vertex(r+1, j+1, z, v1);
+  }
+  for (let r = 0; r < rows; r++) for (const j of [0, NU]) {
+    // fore-edge (j = NU) and the sewn edge (j = 0)
+    vertex(r, j, z0, 1); vertex(r+1, j, z0, 1);
+    vertex(r, j, z1, 0); vertex(r+1, j, z1, 0);
+  }
+  for (const r of [0, rows]) for (let j = 0; j < NU; j++) {
+    vertex(r, j, z0, 0, false); vertex(r, j+1, z0, 0, false);
+    vertex(r, j, z1, 0, false); vertex(r, j+1, z1, 0, false);
+  }
+  g.attributes.position.needsUpdate = true;
+  g.attributes.uv.needsUpdate = true;
+  g.computeVertexNormals();
+  g.computeBoundingSphere();
+}
+
+// ---- spine strip -----------------------------------------------------------------------------------
+const NS = 32;
+const spineGeo = (() => {
+  const g = new THREE.BufferGeometry();
+  const pos = new Float32Array((NS + 1) * 2 * 3), uv = new Float32Array((NS + 1) * 2 * 2), idx = [];
+  for (let i = 0; i <= NS; i++) for (let j = 0; j < 2; j++) { const v = i*2 + j; uv[v*2] = i / NS; uv[v*2+1] = j === 0 ? 1 : 0; }
+  for (let i = 0; i < NS; i++) { const a = i*2, b = a + 2, c = a + 1, d = a + 3; idx.push(a, c, b, b, c, d); }
+  g.setIndex(idx);
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  return g;
+})();
+const spineMat = new THREE.MeshStandardMaterial({ roughness: 0.75, side: THREE.DoubleSide });
+queueTexture(`pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
+const spine = new THREE.Mesh(spineGeo, spineMat);
+spine.castShadow = true; spine.receiveShadow = true; book.add(spine);
+function shapeSpine() {
+  const p = spineGeo.attributes.position.array, z = BOARD_H / 2, q = { x: 0, y: 0 };
+  for (let i = 0; i <= NS; i++) {
+    spinePoint(i / NS, q);
+    for (let j = 0; j < 2; j++) { const v = (i*2 + j) * 3; p[v] = q.x; p[v+1] = Math.max(q.y, 0.0003); p[v+2] = j === 0 ? -z : z; }
+  }
+  spineGeo.attributes.position.needsUpdate = true;
+  spineGeo.computeVertexNormals(); spineGeo.computeBoundingSphere();
+}
+
+// ---- state -----------------------------------------------------------------------------------------
+const goal = L => L.anim ? L.anim.to : L.t;
+const moving = L => !!L.dragging || !!L.anim;
+const turnedCount = () => leaves.reduce((n, L) => n + (goal(L) > 0.5 ? 1 : 0), 0);
+let current = 0, lTop = null, rTop = null;
+let turnDirection = 0, refreshPending = false, jumpTimer = null;
+
+function refresh() {
+  current = turnedCount();
+  for (const L of leaves) if (!L.board) {
+    L.group.visible = moving(L);
+    L.exposed = moving(L);
+  }
+  // Keep the real leaves closest to the surface so their tears stay visible.
+  // The solid pile represents the deeper leaves, even in long runs of tears.
+  function reveal(t, start, step) {
+    let exposed = t === 0 ? goal(leaves[0]) === 1 : goal(leaves[N-1]) === 0;
+    let visible = 0;
+    for (let i = start; i > 0 && i < N-1; i += step) {
+      const L = leaves[i];
+      if (moving(L) || L.t !== t) continue;
+      L.group.visible = true;
+      L.exposed = exposed;
+      exposed = false;
+      if (!L.cut || ++visible === 4) return i;
+    }
+    return null;
+  }
+  lTop = reveal(0, 1, 1);
+  rTop = reveal(1, N-2, -1);
+  for (const L of leaves) {
+    if (L.board) continue;
+    const distance = L.i - current;
+    const ahead = distance * turnDirection > 0;
+    if (Math.abs(distance) <= (ahead ? 8 : 5) || L.group.visible) dress(L);
+    else if (Math.abs(distance) > 8) undress(L);
+  }
+  updateUI();
+}
+// A pile stays compressed while another leaf is still in contact with it.
+// Release its relief progressively rather than instantly on pointer-down.
+const contact = [1,1];
+function updateContact() {
+  contact.fill(1);
+  for (const L of leaves) if (moving(L)) {
+    for (const t of [0,1]) contact[t]=Math.min(contact[t],smooth(.008,.12,Math.abs(L.t-t)));
+  }
+}
+// everything that depends on the spine is reshaped together
+function reshapeAll() {
+  updateSpineState();
+  fitPiles();
+  updateContact();
+  for (const L of leaves) if (L.board || L.group.visible) L.shape();
+  setPile(pileL, lTop, N - 2, 0);
+  setPile(pileR, rTop, 1, 1);
+  shapeSpine();
+}
+
+const ease = x => x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
+function turn(L, to) {
+  L.dir = to > L.t ? 1 : -1;
+  turnDirection = L.dir;
+  const duration = L.board ? 1150 : 950;
+  L.anim = { from: L.t, to, start: performance.now(), dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
+  refreshPending = true;
+}
+function turnAdjacent(to) {
+  if (drag) return;
+  const L = to === 1 ? leaves.find(L => goal(L) === 0) : leaves.findLast(L => goal(L) === 1);
+  if (L) turn(L, to);
+}
+function forward() { clearInterval(jumpTimer); turnAdjacent(1); }
+function backward() { clearInterval(jumpTimer); turnAdjacent(0); }
+function setOpening(c) {
+  clearInterval(jumpTimer);
+  for (const L of leaves) { L.anim = null; L.t = L.i < c ? 1 : 0; }
+  refresh();
+  refreshPending = false;
+  dirty = true;
+}
+function goTo(target) {
+  clearInterval(jumpTimer);
+  const diff = target - turnedCount();
+  if (Math.abs(diff) > 10) {
+    turnDirection = Math.sign(diff);
+    setOpening(target - turnDirection * 2);
+  }
+  jumpTimer = setInterval(() => {
+    const c = turnedCount();
+    if (c === target) return clearInterval(jumpTimer);
+    turnAdjacent(c < target ? 1 : 0);
+  }, 110);
+}
+
+// ---- UI ------------------------------------------------------------------------------------------------
+const $ = id => document.getElementById(id);
+const slider = $('slider'); slider.max = N;
+function updateUI() {
+  const c = current;
+  $('lblL').textContent = c < N ? `left: ${leaves[c].front.label}` : '';
+  $('lblR').textContent = c > 0 ? `right: ${leaves[c-1].back.label}` : '';
+  $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;
+  if (document.activeElement !== slider) slider.value = c;
+  $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
+}
+$('fwd').onclick = forward; $('back').onclick = backward;
+slider.oninput = () => goTo(+slider.value);
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
+  else if (e.key === 'ArrowRight') { backward(); e.preventDefault(); }
+  else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
+  else if (e.key === 'End') { goTo(N); e.preventDefault(); }
+});
+
+// ---- pointer: drag a page to turn it, drag elsewhere to orbit -------------------------------------------
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05);
+let drag = null, dirty = true, fly = null;
+function setRay(e) {
+  const r = renderer.domElement.getBoundingClientRect();
+  ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+}
+const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? p.x - book.position.x : null; };
+const el = renderer.domElement;
+el.addEventListener('pointerdown', e => {
+  if (fly?.active || drag || e.button !== 0) return;
+  setRay(e);
+  const meshes = leaves.filter(L => L.group.visible && !L.anim).flatMap(L => L.pick);
+  const hit = ray.intersectObjects(meshes, false)[0];
+  if (!hit) return;
+  const L = hit.object.userData.leaf, x0 = worldX(e);
+  if (x0 === null) return;
+  const top = L.t === 0 ? leaves.find(l => goal(l) === 0) : [...leaves].reverse().find(l => goal(l) === 1);
+  if (top !== L) return;                                   // only the top leaf of a pile can be lifted
+  clearInterval(jumpTimer);
+  drag = { L, x0, t0: L.t, sx: e.clientX, sy: e.clientY, moved: false, id: e.pointerId };
+  L.dragging = true; refresh(); dirty = true;
+  el.setPointerCapture(e.pointerId);
+  e.stopImmediatePropagation();
+}, true);
+el.addEventListener('pointermove', e => {
+  if (!drag || e.pointerId !== drag.id) return;
+  if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 5) drag.moved = true;
+  const x = worldX(e); if (x === null) return;
+  const span = 2 * Math.max(Math.abs(drag.x0), 0.25);
+  const t = Math.min(1, Math.max(0, drag.t0 + (x - drag.x0) / span));
+  drag.L.dir = t >= drag.L.t ? 1 : -1; drag.L.t = t; dirty = true;
+  e.stopImmediatePropagation();
+}, true);
+function endDrag(e) {
+  if (!drag || e.pointerId !== drag.id) return;
+  const L = drag.L, to = drag.moved ? (L.t > 0.5 ? 1 : 0) : (drag.t0 > 0.5 ? 0 : 1);
+  if (!drag.moved) L.dir = to > L.t ? 1 : -1;
+  drag = null; L.dragging = false;
+  L.anim = { from: L.t, to, start: performance.now(), dur: 950 * Math.max(0.25, Math.abs(to - L.t)) };
+  refresh(); dirty = true;
+  e.stopImmediatePropagation();
+}
+el.addEventListener('pointerup', endDrag, true);
+el.addEventListener('pointercancel', endDrag, true);
+
+const controls = new OrbitControls(camera, el);
+controls.addEventListener('change', () => { redraw = true; });
+controls.enableDamping = true; controls.dampingFactor = 0.08;
+controls.minDistance = 0.5; controls.maxDistance = 5.5;
+controls.maxPolarAngle = Math.PI * 0.49;
+if (EMBED) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
+// Positions, directions and fields of view follow the three archival benchmark cameras.
+const archivePoses = {
+  saxon: {position:[31.585063,4.284184,-6.316863],forward:[-.167979,.104201,-.980268],up:[.027198,.994509,.101054],fov:50.035291},
+  figure21b: {position:[16.689785,5.129003,13.569407],forward:[-.102351,.113019,-.988307],up:[.044022,.993066,.109004],fov:46.173834}
+};
+let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
+let wide = !EMBED && params.get('view') !== 'book';
+let translationEnabled = false;
+function fitEnglishSpread() {
+  const halfFov = Math.tan(camera.fov * Math.PI / 360);
+  const distance = Math.max(WB * 1.10 / (halfFov * camera.aspect), H * 1.46 / (2 * halfFov));
+  const tilt = 25 * Math.PI / 180;
+  controls.maxDistance = Math.max(controls.maxDistance, distance);
+  camera.position.set(0, Math.cos(tilt) * distance, Math.sin(tilt) * distance).add(controls.target);
+}
+function resetView() {
+  fly?.stop();
+  const reference=wide && referenceView;
+  camera.up.set(reference ? -.00196 : 0, 1, 0).normalize();
+  if(reference==='figure5'){const {w,h}=size();camera.setViewOffset(w,h,-w*.63/1046,-h*37.17/756,w,h);}
+  else camera.clearViewOffset();
+  camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? 63 : 32;
+  controls.maxDistance = reference ? 26 : wide ? 9.1 : 5.5;
+  controls.maxPolarAngle = Math.PI * (wide ? .52 : .49);
+  camera.updateProjectionMatrix();
+  if(archivePoses[reference]){
+    const pose=archivePoses[reference];
+    camera.up.fromArray(pose.up).normalize();
+    camera.position.fromArray(pose.position).add(roomOffset);
+    controls.maxDistance=26;controls.maxPolarAngle=Math.PI;
+    controls.target.fromArray(pose.forward).multiplyScalar(12).add(camera.position);
+    camera.fov=pose.fov;camera.updateProjectionMatrix();
+  } else if(reference){
+    camera.position.set(7.1,3.75,3.2).add(roomOffset);controls.target.set(7.1,3.75,-20.4).add(roomOffset);
+  } else if (wide) {
+    camera.position.set(1.3,2.8,6.9);
+    controls.target.set(0,.85,0);
+  } else {
+    camera.position.copy(HOME.pos);
+    controls.target.copy(HOME.target);
+    if (translationEnabled) fitEnglishSpread();
+  }
+  controls.update();
+  if(wide && !reference)fly?.start();
+  $('setting').hidden=!wide;
+  $('libraryView').textContent = wide ? 'Read book' : 'Library view';
+}
+for(const button of document.querySelectorAll('[data-angle]')){
+  button.onclick=()=>{
+    referenceView=button.dataset.angle;wide=true;
+    resetView();
+  };
+}
+$('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
+if(!EMBED && $('fly')){
+  fly=createFlyControls({camera,element:el,controls,button:$('fly'),hints:$('flyHints'),
+    onEnter:()=>{
+      if(!wide){wide=true;referenceView=false;resetView();}
+      referenceView=false;camera.clearViewOffset();camera.fov=63;camera.updateProjectionMatrix();
+      $('libraryView').textContent='Read book';
+    }});
+}
+if ($('reset')) $('reset').onclick = resetView;
+if ($('zin')) $('zin').onclick = () => { if(fly?.active)fly.advance(1);else camera.position.lerp(controls.target, 0.2); };
+if ($('zout')) $('zout').onclick = () => { if(fly?.active)fly.advance(-1);else camera.position.sub(controls.target).multiplyScalar(1.25).add(controls.target); };
+
+function resize() {
+  const { w, h } = size();
+  camera.aspect = w / h; camera.updateProjectionMatrix(); renderer.setSize(w, h, false);
+  if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
+  renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
+  if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
+  redraw = true;
+}
+new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
+resize(); resetView();
+window.__b = { camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+
+// ---- English overlay -------------------------------------------------------------------------
+const translationToggle = $('translation-toggle');
+const translationNotice = $('translation-notice');
+const translationStatus = $('translation-status');
+const translationText = $('translation-text');
+const translationTextures = new Map();
+const inkMaterials = new Map();
+const TRANSLATION_LIMIT = 12;
+let translationPromise, translationData, translationFailed = false;
+let translatedSpread = -1;
+
+translationToggle.onclick = () => {
+  translationEnabled = !translationEnabled;
+  translationToggle.setAttribute('aria-pressed', String(translationEnabled));
+  translationNotice.hidden = translationText.hidden = !translationEnabled;
+  translationStatus.hidden = true;
+  redraw = true;
+  if (!translationEnabled) {
+    for (const uniforms of inkMaterials.values()) {
+      uniforms.show.value = false;
+      uniforms.map.value = null;
+    }
+    inkMaterials.clear();
+    return;
+  }
+  if (wide) {
+    wide = false;
+    referenceView = null;
+    resetView();
+  } else if (camera.position.distanceToSquared(HOME.pos) < 1e-6) {
+    fitEnglishSpread();
+  }
+  if (!translationPromise) {
+    translationFailed = false;
+    const url = new URL('translations.json', import.meta.url);
+    url.search = new URL(import.meta.url).search;
+    translationPromise = fetch(url).then(response => {
+      if (!response.ok) throw new Error('Unable to load translations');
+      return response.json();
+    }).then(data => {
+      translationData = data;
+      redraw = true;
+    }).catch(() => {
+      translationPromise = null;
+      translationFailed = true;
+      redraw = true;
+    });
+  }
+};
+
+function wrapTranslation(ctx, text, width) {
+  const lines = [];
+  for (const paragraph of text.split(/\n\s*\n|\s+\/\s+|\n(?=\s*(?:[-]\s|\d+[.]\s))/)) {
+    let line = '';
+    for (const word of paragraph.trim().split(/\s+/)) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > width) {
+        lines.push(line);
+        line = word;
+      } else line = next;
+    }
+    if (line) lines.push(line);
+  }
+  return lines;
+}
+
+function paintTranslation(entries) {
+  const canvas = document.createElement('canvas');
+  canvas.width = 900;
+  canvas.height = 1300;
+  const ctx = canvas.getContext('2d');
+  ctx.textBaseline = 'top';
+  for (const { text, status, regions } of entries) for (const { box, paper } of regions) {
+    const x = box[0] * canvas.width, y = box[1] * canvas.height;
+    const width = (box[2] - box[0]) * canvas.width, height = (box[3] - box[1]) * canvas.height;
+    if (width < 12 || height < 10) continue;
+    const padding = Math.min(13, height * .12, width * .055);
+    const start = Math.max(x + padding, canvas.width * .055);
+    const available = Math.min(x + width - padding, canvas.width * .945) - start;
+    if (available <= 0) continue;
+    const words = status ? `[${status}] ${text}` : text;
+    const leading = 1.12;
+    let minSize = 4, maxSize = 60;
+    while (minSize < maxSize) {
+      const size = Math.ceil((minSize + maxSize) / 2);
+      ctx.font = `${size}px Georgia, serif`;
+      const fits = wrapTranslation(ctx, words, available).length * size * leading <= height - padding * 2;
+      if (fits) minSize = size;
+      else maxSize = size - 1;
+    }
+    const fontSize = minSize;
+    ctx.font = `${fontSize}px Georgia, serif`;
+    const lines = wrapTranslation(ctx, words, available);
+    ctx.save();
+    const tone = paper.map(channel => Math.round(channel + (255 - channel) * .13)).join(', ');
+    ctx.fillStyle = `rgba(${tone}, .97)`;
+    ctx.shadowColor = `rgba(${tone}, .85)`;
+    ctx.shadowBlur = 8;
+    ctx.fillRect(x, y, width, height);
+    ctx.shadowBlur = 0;
+    ctx.beginPath();
+    ctx.rect(x, y, width, height);
+    ctx.clip();
+    ctx.fillStyle = ctx.strokeStyle = '#21150f';
+    ctx.lineWidth = fontSize * .045;
+    ctx.lineJoin = 'round';
+    lines.forEach((line, index) => {
+      const baseline = y + padding + index * fontSize * leading;
+      ctx.strokeText(line, start, baseline, available);
+      ctx.fillText(line, start, baseline, available);
+    });
+    ctx.restore();
+  }
+  const map = new THREE.CanvasTexture(canvas);
+  map.colorSpace = THREE.SRGBColorSpace;
+  return map;
+}
+
+// Sample English ink in the same transformed photo UVs as the manuscript scan.
+function translationShader(shader) {
+  const ink = this.userData.translationInk;
+  shader.uniforms.translationInkMap = ink.map;
+  shader.uniforms.showTranslationInk = ink.show;
+  shader.fragmentShader = shader.fragmentShader.replace('#include <map_pars_fragment>', `
+    #include <map_pars_fragment>
+    uniform sampler2D translationInkMap;
+    uniform bool showTranslationInk;
+  `).replace('#include <map_fragment>', `
+    #include <map_fragment>
+    #ifdef USE_MAP
+      if (showTranslationInk) {
+        vec4 ink = texture2D(translationInkMap, vMapUv);
+        // Keep some photographed grain in the paper, without lifting the dark English type.
+        float paper = smoothstep(0.10, 0.42, dot(ink.rgb, vec3(0.2126, 0.7152, 0.0722)));
+        vec3 surface = ink.rgb + paper * clamp(diffuseColor.rgb - ink.rgb, -0.027, 0.027);
+        diffuseColor.rgb = mix(diffuseColor.rgb, surface, ink.a);
+      }
+    #endif
+  `);
+}
+
+function bindTranslation(mat, map) {
+  if (!mat.userData.translationInk) {
+    mat.userData.translationInk = { map: { value: null }, show: { value: false } };
+    mat.onBeforeCompile = translationShader;
+    mat.needsUpdate = true;
+  }
+  const ink = mat.userData.translationInk;
+  if (ink.show.value && ink.map.value === map) return;
+  ink.map.value = map;
+  ink.show.value = true;
+  inkMaterials.set(mat, ink);
+  redraw = true;
+}
+
+function updateTranslations() {
+  const spread = [[leaves[current], false], [leaves[current - 1], true]];
+  const visible = [...spread];
+  for (let i = leaves.length - 1; i >= 0; i--) if (moving(leaves[i])) {
+    visible.push([leaves[i], false], [leaves[i], true]);
+  }
+  const needed = new Set();
+  const onPaper = new Set();
+  let uploads = 0;
+  for (const [leaf, back] of visible) {
+    if (!leaf || leaf.board || !leaf.group.visible || !translationData) continue;
+    const id = (back ? leaf.back : leaf.front).id;
+    const mat = back ? leaf.backMat : leaf.frontMat;
+    const entries = translationData[id];
+    if (!entries?.some(entry => entry.regions.length) || !mat.map ||
+        needed.has(id) || needed.size >= TRANSLATION_LIMIT) continue;
+    needed.add(id);
+    if (!translationTextures.has(id) && uploads < 2) {
+      translationTextures.set(id, paintTranslation(entries));
+      uploads++;
+    }
+    const map = translationTextures.get(id);
+    if (!map) continue;
+    translationTextures.delete(id);
+    translationTextures.set(id, map);
+    bindTranslation(mat, map);
+    onPaper.add(mat);
+  }
+  for (const [mat, ink] of inkMaterials) {
+    if (onPaper.has(mat)) continue;
+    ink.show.value = false;
+    ink.map.value = null;
+    inkMaterials.delete(mat);
+    redraw = true;
+  }
+  for (const [id, map] of translationTextures) {
+    if (translationTextures.size <= TRANSLATION_LIMIT) break;
+    if (needed.has(id)) continue;
+    map.dispose();
+    translationTextures.delete(id);
+  }
+  if (translationData && translatedSpread !== current) {
+    translatedSpread = current;
+    translationText.textContent = spread.flatMap(([leaf, back]) => {
+      const page = leaf && (back ? leaf.back : leaf.front);
+      return (translationData[page?.id] || []).map(({lines, status, text}) =>
+        [lines, status, text].filter(Boolean).join('. '));
+    }).join('\n\n');
+  }
+  let status = '';
+  if (translationFailed) status = 'English translations could not load.';
+  else if (!translationData) status = 'Loading English translations…';
+  else if (visible.length === 2 && !translationText.textContent) status = 'No English translation available for this spread.';
+  else if (visible.length === 2 && onPaper.size === 0 && needed.size === 0) status = 'No translation placement available for this spread.';
+  if (translationStatus.textContent !== status) translationStatus.textContent = status;
+  translationStatus.hidden = !status;
+}
+
+// opening to start at (?open=N: N leaves already turned)
+const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') || '0', 10) || 0));
+setOpening(OPEN);
+book.position.x = OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0;
+
+// ---- loop ---------------------------------------------------------------------------------------------
+let onScreen = true;
+new IntersectionObserver(es => {
+  onScreen = es[0].isIntersecting;
+  if (onScreen) redraw = true;
+}).observe(el);
+el.addEventListener('webglcontextrestored', () => { dirty = true; });
+function frame(now) {
+  requestAnimationFrame(frame);
+  if (!onScreen) return;
+  let settled = false;
+  for (const L of leaves) {
+    if (!L.anim || L.dragging) continue;
+    const a = L.anim, x = Math.max(0, Math.min(1, (now - a.start) / a.dur));
+    L.t = a.from + (a.to - a.from) * ease(x);
+    if (x >= 1) { L.t = a.to; L.anim = null; settled = true; }
+    dirty = true;
+  }
+  if (settled || refreshPending) {
+    refresh();
+    refreshPending = false;
+    dirty = true;
+  }
+  const c = drag ? turnedCount() : current;
+  const goalX = c === 0 ? W / 2 : c === N ? -W / 2 : 0;
+  const shift = goalX - book.position.x;
+  if (dirty || shift) {
+    if (dirty) reshapeAll();
+    book.position.x = Math.abs(shift) < .0001 ? goalX : book.position.x + shift * .08;
+    renderer.shadowMap.needsUpdate = true;
+    redraw = true;
+    dirty = false;
+  }
+  if(fly?.active)fly.update(now);else controls.update();
+  serviceTextures();
+  updateDetails(now);
+  if (translationEnabled) updateTranslations();
+  if (EMBED && !redraw) return;
+  redraw = false;
+  renderer.setRenderTarget(roomBuffer || null);
+  renderer.render(scene, camera);
+  if (roomBuffer) {
+    renderer.setRenderTarget(null);
+    renderer.render(displayScene, displayCamera);
+  }
+}
+requestAnimationFrame(frame);

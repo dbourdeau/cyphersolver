@@ -73,11 +73,12 @@ GENERATED = [
     r'<meta name="(?:date|last-modified)"[^>]*>', r'<link rel="(?:icon|apple-touch-icon)"[^>]*>',
     r'\n?<!-- bnx -->.*?<!-- /bnx -->', r' data-bnx="1"', r'<span class="fth">.*?</span><!-- /fth -->',
     r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?',
+    r'(?<=<span data-ib=")\w+">[\d,]+(?=</span>)',      # iceberg.html: the live counts (iceberg_counts)
     r'<!-- press:start -->.*?<!-- press:end -->\n?', r'<!-- help:start -->.*?<!-- help:end -->\n?', r'<!-- browse:start -->.*?<!-- browse:end -->\n?', r' data-mirror',
     r'<!-- lasry:start -->.*?<!-- lasry:end -->\n?',
     r'\n?<p class="outcome">.*?</p><!-- /outcome -->',
     r'\n?<p class="credits">.*?</p><!-- /credits -->', r'<!-- contrib:start -->.*?<!-- contrib:end -->\n?',
-    r'<link rel="stylesheet" href="pg-[a-z]+\.css[^"]*">\n?', r'\n?<p class="readjump">.*?</p><!-- /readjump -->',r'<!-- cite:start -->.*?<!-- cite:end -->\n?', r'<!-- social:start -->.*?<!-- social:end -->\n?',
+    r'<link rel="stylesheet" href="pg-[a-z0-9-]+\.css[^"]*">\n?', r'\n?<p class="readjump">.*?</p><!-- /readjump -->',r'<!-- cite:start -->.*?<!-- cite:end -->\n?', r'<!-- social:start -->.*?<!-- social:end -->\n?',
 ]
 
 def normalise(s):
@@ -123,7 +124,7 @@ def page_dates(slug, s):
 DATEISH = re.compile(r'^(?:solved(?: in part)?|resolved|attempted|posted|read(?: in part)?|published|first published|updated)?'
                      r'\s*(?:\d{1,2}\s+)?(?:' + '|'.join(MONTHS) + r'|Sept?)?\s*\d{4}$', re.I)
 
-SHARED_PAGES = ('index', 'findings', 'contributors', 'contribute')      # pages of the ledger as a whole, not of one write-up
+SHARED_PAGES = ('index', 'findings', 'contributors', 'contribute', 'corrections')      # pages of the ledger as a whole, not of one write-up
 SHARED_AUTHOR = 'Daniel Bourdeau, Brice Dudout, George Lasry and contributors'
 def shared_author(slug):
     return SHARED_AUTHOR if slug in SHARED_PAGES else 'Daniel Bourdeau'
@@ -153,7 +154,7 @@ def stamp_finding(li):
     iso = DATES['findings'].setdefault(key, TODAY)
     stamp = f'<time class="fdate" datetime="{iso}">{fmt_date(iso, short=True)}</time>'
     li = re.sub(r'<span class="fth">.*?</span><!-- /fth -->', '', li, flags=re.S)
-    slugs = [x for x in re.findall(r'href="([a-z0-9]+)\.html', li) if any(q['slug'] == x for q in PAGES)]
+    slugs = [x for x in re.findall(r'href="([a-z0-9-]+)\.html', li) if x in IMAGES or any(q['slug'] == x for q in PAGES)]
     th = mini_thumb(slugs[-1], 'fth') if slugs else ''
     if th: stamp = th + '<!-- /fth -->' + stamp
     return li.replace('<li>', '<li>' + stamp, 1)
@@ -163,7 +164,9 @@ from _manifest import PAGES, IMAGES
 try: BACKDROPS = json.loads((HERE / '_hero_backdrops.json').read_text(encoding='utf-8'))
 except FileNotFoundError: BACKDROPS = {}
 
-SURVEYS = ('solved', 'highlights', 'top25')
+SURVEYS = ('solved', 'highlights', 'top25', 'ljs51corpus')
+# Keep redirect aliases in PAGES for the ledger and link checks.
+LISTED_WRITEUPS = [p for p in PAGES if p['slug'] != 'ljs51-cipher-63v-1']
 # Outcome method (George Lasry's categories, _methods.py): a page whose target has a profile with outcome.method
 # takes its badge, colour, seal and byline verb from the profile, so the hand-typed st/stt above only stand for
 # surveys, famous targets and pages without a classified profile.  p['method'] / p['extent'] drive the filters.
@@ -184,6 +187,8 @@ def attach_methods():
             p['parts'] = parts
             p['method'], p['extent'] = min(parts, key=lambda t: M.METHODS.index(t[1]))[1:]
             if any(e == 'partial' for _, _, e in parts): p['extent'] = 'partial'
+        elif p.get('registered_outcome'):
+            p['method'], p['extent'] = p['registered_outcome']
         elif p['slug'] in M.PAGE_METHOD:
             p['method'], p['extent'], _ = M.PAGE_METHOD[p['slug']]
         else:
@@ -194,6 +199,7 @@ def attach_methods():
             if len(out.get('parts') or []) > 1:           # a split entry: each part has its own method (README Conventions)
                 p['parts'] = [(x['label'], x['method'], x['extent']) for x in out['parts']]
             p['frac'] = out.get('fraction_coherent') if isinstance(out.get('fraction_coherent'), (int, float)) else                         out.get('fraction_read') if isinstance(out.get('fraction_read'), (int, float)) else None
+            p['frac_unit'] = out.get('fraction_read_unit') if out.get('fraction_read_unit') in ('tokens', 'words') else 'tokens'
             p['frac_src'] = 'coherent' if isinstance(out.get('fraction_coherent'), (int, float)) else 'read'
         p['stt_hand'] = p['stt']
         p['st'] = M.status_class(p['method'], p['extent'])
@@ -212,6 +218,7 @@ def outcome_html(p):
         # the chip is a token, group or line measure (fraction_coherent / fraction_read), not the read share over
         # cipher words that decides the class (README Conventions, 16 Nov 2026): say what it measures
         ext += (f' ({shown}% of the cipher coherent by tokens or lines, not the word count)' if p.get('frac_src') == 'coherent'
+                else f' ({shown}% of cipher words sure, not the sign count)' if p.get('frac_unit') == 'words'
                 else f' ({shown}% of cipher tokens valued, not the word count)')
     if M.key_only(m, p['extent']): ext = 'none (key obtained, text not read)'   # George Lasry, 24 Oct 2026
     if p.get('parts') and len({x[1] for x in p['parts']}) > 1:      # several targets, several methods
@@ -455,7 +462,8 @@ GROUPS = [(M.KEY[m], M.LABEL[m][0].upper() + M.LABEL[m][1:], 'm-' + M.KEY[m], (l
 # the Explore menu: the pages that are not write-ups (slug, label, one line)
 EXPLORE_GROUPS = [
     ('Start here', [('highlights', 'Highlights', 'Twenty favourites: the funny, the historic, the ingenious, the hardest'),
-                    ('top25', 'Top 25 unsolved ciphers', 'Twenty-five ciphers with no accepted reading, ranked')]),
+                    ('top25', 'Top 25 unsolved ciphers', 'Twenty-five ciphers with no accepted reading, ranked'),
+                    ('iceberg', 'The cipher iceberg', 'From Caesar at the tip to the letters no one has read, in 3D')]),
     ('Maps and patterns', [('atlas', 'Atlas', 'Every letter drawn on the map, five centuries of it'),
                            ('key-evolution', 'How keys changed', 'Kinds of key, their signs and their size, 1400 to 1950'),
                            ('keys', 'Key web', 'Which key opened which letter')]),
@@ -482,15 +490,15 @@ def posted_at(slug):
 
 def write_menu():
     """menu.json: the two changing groups of the Write-ups menu, fetched by site.js."""
-    latest = sorted([p for p in PAGES if p['slug'] not in SURVEYS],
+    latest = sorted([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS],
                     key=lambda p: posted_at(p['slug']), reverse=True)[:NAV_LATEST]
     # each row: a coloured dot for the outcome, the label, the year; the method under it in plain text, not a pill
     lis = ''.join(f'<li><a href="{p["slug"]}.html"><i class="dot {p["st"]}" aria-hidden="true"></i>'
                   f'<b>{p["label"]}</b><span class="yr">{p["year"]}</span><span class="m">{p["stt"]}</span></a></li>' for p in latest)
     groups = ''.join(f'<li><a href="writeups.html#kind={key}"><i class="dot {cls}" aria-hidden="true"></i>'
-                     f'<b>{name}</b><b class="sh">{NAV_SHORT.get(key, name)}</b><span class="n">{n}</span></a></li>' for key, name, cls, pred in GROUPS if (n := sum(1 for p in PAGES if pred(p))))
+                     f'<b>{name}</b><b class="sh">{NAV_SHORT.get(key, name)}</b><span class="n">{n}</span></a></li>' for key, name, cls, pred in GROUPS if (n := sum(1 for p in LISTED_WRITEUPS if pred(p))))
     menu = dict(groups=f'<div class="grp latest"><h4>Latest</h4><ul>{lis}</ul></div><div class="grp outc"><h4>By outcome</h4><ul>{groups}</ul></div>',
-                all=f'All {len(PAGES)} write-ups, with filters \u2192')
+                all=f'All {len(LISTED_WRITEUPS)} write-ups, with filters \u2192')
     (HERE / 'menu.json').write_text(json.dumps(menu, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 def nav_html(current):
@@ -537,6 +545,22 @@ SEARCH_HTML = (
     '    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>\n'
     '    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>\n'
     '  </div>\n</div>')
+
+def site_navigation(s, slug):
+    nav = nav_html(slug)
+    s = re.sub(r'\n?<div class="search" id="search".*?</div>\n</div>', '', s, count=1, flags=re.S)
+    if '<!-- site:nav -->' in s:
+        return s.replace('<!-- site:nav -->', nav, 1)
+    return re.sub(r'<header class="nav">.*?</header>|<nav class="nav">.*?</nav>', lambda m: nav, s, count=1, flags=re.S)
+
+def build_library():
+    path = HERE / 'ljs51-book' / 'index.html'
+    s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
+    s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
+    assets = ('book.js', 'library.js', 'translations.json')
+    version = hashlib.sha1(b''.join(path.with_name(name).read_bytes().replace(b'\r\n', b'\n') for name in assets)).hexdigest()[:8]
+    s = re.sub(r'src="book\.js(?:\?v=[^"]*)?"', f'src="book.js?v={version}"', s)
+    path.write_text(s, encoding='utf-8')
 
 # ---------------------------------------------------------------------------
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.
@@ -611,7 +635,7 @@ def readme_notes():
         cells = [c.strip() for c in line.strip().strip('|').split('|')]
         if len(cells) < 4: continue
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
-        pages = re.findall(r'cyphersolver/([a-z0-9]+)\.html', where)
+        pages = re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
@@ -635,6 +659,12 @@ def readme_notes():
         print(f'  note: {slug}.html has no README row')
     return notes
 
+def iceberg_counts(s):
+    """iceberg.html: the write-up and open-catalogue counts in its last tier and closing line."""
+    import _catalogue_page as C
+    n = {'open': sum(1 for e in C.DATA['entries'] if C.is_open(e)), 'pages': sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS)}
+    return re.sub(r'<span data-ib="(\w+)">[\d,]+</span>', lambda m: f'<span data-ib="{m.group(1)}">{n[m.group(1)]:,}</span>' if m.group(1) in n else m.group(0), s)
+
 def readme_glance():
     """Rewrite the "At a glance" counts in ../README.md from its own Results tables and ../catalogue.json."""
     p = HERE.parent / 'README.md'
@@ -654,7 +684,7 @@ def readme_glance():
             counts[-1][2] += len(cells) > 3 and cells[3].startswith('complete')
     import _catalogue_page as C
     open_n = sum(1 for e in C.DATA['entries'] if C.is_open(e))
-    pages = sum(1 for p_ in PAGES if p_['slug'] not in SURVEYS)
+    pages = sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS)
     anchor = lambda h: re.sub(r'[^\w\- ]', '', h.lower()).replace(' ', '-')
     rows = '\n'.join(f'| [{s}](#{anchor(s)}) | {n} | {c if s not in ("Not solved", "Not applicable", "In progress") else "&mdash;"} |'
                      for s, n, c in counts)
@@ -672,7 +702,7 @@ def writeups_html():
     # text as well, so the title and blurb are not written twice (355 kB of the page before 14 Nov 2026)
     def q(*parts): return html.escape(plain(' '.join(parts)).lower(), quote=True)
     rows = []
-    for p in sorted(PAGES, key=lambda p: p['y']):
+    for p in sorted(LISTED_WRITEUPS, key=lambda p: p['y']):
         by = ' '.join(sorted({c['who'] for c in p.get('credits') or [] if c.get('who') in CONTRIB}))
         rows.append(f'<li data-kind="{kind_of(p)}" data-extent="{p.get("extent") or ""}" data-century="{century_of(p["y"])}" data-src="page" data-by="{by}" '
                     f'data-lang="{langs_of(p.get("folders") or [])}" '
@@ -739,7 +769,7 @@ def writeups_html():
 # glossary.html: the outcome methods (with a count of write-ups under each, linked into the filtered index) and the
 # cryptologic terms the write-ups use.  Generated from _methods.py, the same vocabulary the badges and checkers use.
 def glossary_html():
-    counts = {m: sum(1 for p in PAGES if p.get('method') == m) for m in M.METHODS}
+    counts = {m: sum(1 for p in LISTED_WRITEUPS if p.get('method') == m) for m in M.METHODS}
     meth = ''.join(
         f'<dt id="{M.KEY[m]}"><span class="st {M.status_class(m, "complete")}">{M.LABEL[m]}</span> {m[0].upper() + m[1:]}</dt>\n'
         f'<dd>{html.escape(M.DEFINE[m])} <a href="writeups.html#kind={M.KEY[m]}">{counts[m]} write-up{"s" if counts[m] != 1 else ""} &rarr;</a></dd>\n'
@@ -942,7 +972,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
     m, items = FINDINGS_LIST.search(s), findings_items(FINDINGS_PAGE.read_text(encoding='utf-8'))
     if not m or not items: return s
     head = ('<ul class="findings">\n' + '\n'.join(li.replace('<li>', '<li data-mirror>', 1) for li in items[:n]) + '\n</ul>\n'
-            f'<p class="allws"><a href="writeups.html">All {len(PAGES)} write-ups &rarr;</a></p>')
+            f'<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
 FEATURED = ['qaysarani1350', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # three of the project's, three contributed (Lasry, Dudout, Harumi-Matsuba); qaysarani1350 (oldest key recovered here) replaced lannoy1527 on 16 Nov 2026
@@ -973,7 +1003,7 @@ def press_html():
 def browse_html():
     """The routes from the home page into writeups.html: its own filters, each with what it would show."""
     from collections import Counter
-    shown = [p for p in PAGES if p['slug'] not in SURVEYS]
+    shown = [p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS]
     def col(title, rows):
         lis = ''.join(f'<li><a href="writeups.html#{k}={v}&amp;src=page">{l}<span class="n">{n}</span></a></li>' for k, v, l, n in rows if n)
         return f'<div class="br-col"><h3>{title}</h3><ul>{lis}</ul></div>'
@@ -985,13 +1015,13 @@ def browse_html():
             + col('By how the text was obtained', [('kind', k, l[0].upper() + l[1:], kinds[k]) for k, l in KINDS if k not in ('active', 'other', 'survey')])
             + col('By century', [('century', k, l, cents[k]) for k, l in CENTURIES if k != 'undated'])
             + col('By language', [('lang', l, l.capitalize(), langs[l]) for l in top])
-            + f'</div>\n<p class="allws"><a href="writeups.html">All {len(PAGES)} write-ups, with filters and search &rarr;</a> &middot; '
+            + f'</div>\n<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups, with filters and search &rarr;</a> &middot; '
               '<a href="atlas.html">the atlas</a> &middot; <a href="keys.html">the key web</a> &middot; <a href="glossary.html">what the methods mean</a></p>\n</section>\n<!-- browse:end -->')
 
 # The larger of them keep their rules in a sheet of their own, docs/pg-<slug>.css, linked after style.css on that page
 # alone (slug -> a hash of the file); the rest, and pg-solve, stay in style.css.
 PAGE_CSS = {f.stem[3:]: hashlib.sha1(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8] for f in sorted(HERE.glob('pg-*.css'))}
-PAGE_STYLED = {'archives', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen'}
+PAGE_STYLED = {'archives', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg'}
 SHARED_INLINE = ('.why', '.w-yes', '.w-no', '.w-lang', '.w-otp', '.w-short', '.w-fake', '.w-open', '.item', '.item h3', '.item .meta2', '.ct', '.callout', '.callout h3', '.tw')
 
 def credit_figures(s):
@@ -1114,10 +1144,7 @@ def process(path):
     page = next((p for p in PAGES if p['slug'] == slug), None)
     if page and '<section class="hero">' not in s:
         print(f'  note: {slug}.html has no hero section (kicker, title, byline); every write-up has one')
-    nav = nav_html(slug)
-    s = re.sub(r'\n?<div class="search" id="search".*?</div>\n</div>', '', s, count=1, flags=re.S)
-    if '<!-- site:nav -->' in s: s = s.replace('<!-- site:nav -->', nav, 1)
-    else: s = re.sub(r'<header class="nav">.*?</header>|<nav class="nav">.*?</nav>', lambda m: nav, s, count=1, flags=re.S)
+    s = site_navigation(s, slug)
     s = re.sub(r'(</div></header>)(\s*</div></header>)+', r'\1', s)      # stray closers left by an earlier build
     foot = footer_html(slug)
     if '<!-- site:footer -->' in s: s = s.replace('<!-- site:footer -->', foot, 1)
@@ -1245,20 +1272,22 @@ def process(path):
     # versions, anchor for "Top", script
     s = re.sub(r'<link rel="stylesheet" href="style.css[^"]*">', f'<link rel="stylesheet" href="style.css?v={VERSION}">', s)
     if 'href="style.css' not in s: s = s.replace('</head>', f'<link rel="stylesheet" href="style.css?v={VERSION}">\n</head>', 1)
-    s = re.sub(r'<link rel="stylesheet" href="pg-[a-z]+\.css[^"]*">\n?', '', s)
+    s = re.sub(r'<link rel="stylesheet" href="pg-[a-z0-9-]+\.css[^"]*">\n?', '', s)
     if slug in PAGE_CSS:
         s = s.replace(f'<link rel="stylesheet" href="style.css?v={VERSION}">', f'<link rel="stylesheet" href="style.css?v={VERSION}">\n<link rel="stylesheet" href="pg-{slug}.css?v={PAGE_CSS[slug]}">', 1)
     # the tab icon: a wax seal with a key (favicon.svg, PNG fallbacks rendered from it)
     s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '</head>', 1)
     # page scripts carry a hash of their own content, so an edit reaches browsers without a VERSION bump
-    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|catalogue-data)\.js(?:\?[^"]*)?"',
+    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|catalogue-data|iceberg)\.js(?:\?[^"]*)?"',
                lambda m: f'<script src="{m.group(1)}.js?v={hashlib.sha1((HERE / (m.group(1) + ".js")).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]}"', s)
     s = re.sub(r'<script src="site.js[^"]*"></script>\s*', '', s)
     s = s.replace('</body>', f'<script src="site.js?v={VERSION}"></script>\n</body>', 1)
     s = re.sub(r'<body(?![^>]*id=)', '<body id="top"', s, count=1)
     if slug in PAGE_STYLED and f'pg-{slug}' not in s.split('</head>')[-1][:200]:
         s = re.sub(r'<body([^>]*?)(?: class="([^"]*)")?>', lambda m: f'<body{m.group(1)} class="{(m.group(2) + " " if m.group(2) else "")}pg-{slug}">', s, count=1)
+    if slug == 'iceberg':
+        s = iceberg_counts(s)
     if slug == 'findings':
         s = list_findings(s)
     if slug == 'index':
@@ -1469,23 +1498,25 @@ if __name__ == '__main__':
     import _films_page as FI            # films.html and the home page's poster shelf (25 Nov 2026)
     print('films:', FI.build_html(VERSION))
     import _corrections_page as CO      # corrections.html (16 Nov 2026)
-    print('corrections:', CO.build_html(VERSION), 'entries')
+    print('corrections:', CO.build_html(VERSION, folder_page=FOLDER_PAGE, profiles=PROFILES,
+                                        contrib=CONTRIB, author=shared_author('corrections')), 'curated entries')
     import _contributors_page as CP
     (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
     done =[process(p) for p in sorted(HERE.glob('*.html'))]
+    build_library()
     C.build_solve_pages()                       # docs/solve/<id>.html take the nav and footer from the built catalogue.html
     print('further pages:', F.build_pages(PAGES))   # docs/further/<slug>.html, likewise from the built further.html
     save_dates(DATES)
     print('search index:', write_search_index(), 'entries')
     write_menu()
     import _feeds as FD
-    print('feed:', FD.write_feed([p for p in PAGES if p['slug'] not in SURVEYS], DATES['pages'], plain), 'entries; sitemap:', FD.write_sitemap(DATES['pages']), 'urls')
+    print('feed:', FD.write_feed([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], DATES['pages'], plain), 'entries; sitemap:', FD.write_sitemap(DATES['pages']), 'urls')
     readme_glance()
     # pages.json: label, year and outcome of every write-up, for the atlas and the key web
     meta = [dict(slug=p['slug'], label=plain(p['label']), title=plain(p['title']), y=p['y'], st=p['st'], stt=plain(p['stt']),
                  **({'m': M.KEY[p['method']]} if p.get('method') in M.KEY else {}),
                  **({'people': [{k: q[k] for k in ('role', 'name', 'img')} for q in PORTRAITS[p['slug']]]} if PORTRAITS.get(p['slug']) else {}))
-            for p in PAGES if p['slug'] not in SURVEYS]
+            for p in PAGES if p['slug'] not in SURVEYS or p['slug'] == 'ljs51corpus']
     (HERE / 'pages.json').write_text(json.dumps(meta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     sys.path.insert(0, str(HERE.parent / 'tools')); import atlas_places    # atlas letters from profile routes/places
     print('atlas: %d letters from profiles (%d new places)' % atlas_places.sync({m['slug']: m for m in meta}))

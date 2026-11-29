@@ -42,7 +42,12 @@ not from memory. The slug is the folder name unless a page already exists under 
   used, who pointed to a source, who solved it before, who sent a solution, correction or check. The build prints
   them on the page as the hero's credits line and adds them up on `contributors.html` and the front page's top
   contributors; nothing on the page is typed by hand. A result sent in by someone else gets `outcome.provenance`
-  `contributed` (or `mixed`) and a `solution` credit with the PR, issue or email as `source`.
+  `contributed` (or `mixed`) and a `solution` credit with the PR, issue or email as `source`. When the folder comes
+  from someone's lead (its documents are in their lead row, shelfmark and folios, and the lead is older than the
+  folder; citing the number or only the shelfmark makes no difference), the person writing the folder adds the
+  finder's `new cipher` credit with the lead or entry number in `note` (one `new cipher with solution` credit if the
+  finder also read it), unless those documents were already in DECODE, the catalogue, a lead or a target, or
+  deciphered in print or on Cryptiana, before the lead (issue #969).
 - **Full texts (George Lasry, 22 Oct 2026).** A reading (classed "read" or "read in part", or "already solved" with a
   reading method such as read from existing decipherment or read with known key) shows the complete
   transcription and the complete decryption of every document it covers, and the key when the project or a
@@ -99,6 +104,13 @@ go back to the reading whenever a step turns something up:
 - `key-rebuild`: extend the key from what already reads, by constrained or swap annealing, seeded EM, alphabetical
   bracketing of the nomenclator, or LM context (Dandini, Balbases, Kauderbach, nunzio1718).
 - `retry`: run every unread group and doubtful reading again with the extended key, and regrade them.
+
+A key recovered from the ciphertext is tested on held-out text by `tools/holdout/` (README Conventions, "Held-out
+tests are frozen and published before they are measured"): freeze, publish the freeze, measure once, commit the result,
+and `python tools/holdout/check.py <folder>` prints `result: valid`. The page states the score, best control and
+verdict, and says how the order was shown (git, RFC 3161, issue comment) or that it rests on the contributor's record
+for a test made before 27 Nov 2026. A key extended after its test (`key-rebuild`) is not covered by that test: test it
+on a new passage or say so.
 
 Then record the result in the folder's `NOTES.md`, which the checker parses:
 
