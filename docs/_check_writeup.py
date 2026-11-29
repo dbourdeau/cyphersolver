@@ -74,12 +74,12 @@ def manifest():
     """slug -> st for every PAGES entry, and the IMAGES keys, from _manifest.py (read as text)."""
     # commented-out entries (unpublished pages) are not in the manifest
     s = uncommented(read(HERE / '_manifest.py'))
-    pages = {m.group(1): m.group(2) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'.*?st='([a-z]+)'", s)}
+    pages = {m.group(1): m.group(2) for m in re.finditer(r"dict\(slug='([a-z0-9-]+)'.*?st='([a-z]+)'", s)}
     im = re.search(r'^IMAGES = \{(.*)\}\s*$', s, re.M)
     images = {}
     if im:
-        for m in re.finditer(r"'([a-z0-9]+)': (\(|None)", im.group(1)): images[m.group(1)] = m.group(2) == '('
-    for m in re.finditer(r"^IMAGES\['([a-z0-9]+)'\] = (\(|None)", s, re.M): images[m.group(1)] = m.group(2) == '('
+        for m in re.finditer(r"'([a-z0-9-]+)': (\(|None)", im.group(1)): images[m.group(1)] = m.group(2) == '('
+    for m in re.finditer(r"^IMAGES\['([a-z0-9-]+)'\] = (\(|None)", s, re.M): images[m.group(1)] = m.group(2) == '('
     version = re.search(r"^VERSION = '([^']+)'", s, re.M)
     return pages, images, version.group(1) if version else ''
 
@@ -98,7 +98,7 @@ def readme_rows():
         if len(cells) < 4: continue
         where = cells[-1]
         rows.append(dict(section=sect, target=cells[0], where=where, line=line,
-                         slugs=set(re.findall(r'cyphersolver/([a-z0-9]+)\.html', where)),
+                         slugs=set(re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)),
                          dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
     return rows
 
@@ -305,7 +305,7 @@ def _toks(s):
 def manifest_titles():
     """slug -> 'title label' of its PAGES entry (the text the page head must agree with)."""
     s = uncommented(read(HERE / '_manifest.py'))
-    starts = [(m.start(), m.group(1)) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'", s)]
+    starts = [(m.start(), m.group(1)) for m in re.finditer(r"dict\(slug='([a-z0-9-]+)'", s)]
     out = {}
     for i, (a, slug) in enumerate(starts):
         entry = s[a:starts[i + 1][0] if i + 1 < len(starts) else len(s)]
@@ -1167,7 +1167,7 @@ if __name__ == '__main__':
             sys.exit(gate(write_baseline='--write-baseline' in args))
         elif args[:1] == ['--reviewed'] and len(args) > 1:
             sys.exit(mark_reviewed(args[1:]))
-        elif len(args) == 1 and re.fullmatch(r'[a-z0-9]+', args[0]):
+        elif len(args) == 1 and re.fullmatch(r'[a-z0-9-]+', args[0]):
             sys.exit(0 if check_slug(args[0]) else 1)
         else:
             print(__doc__); sys.exit(2)
