@@ -61,6 +61,10 @@ tree script and the red letters over the trees all give four other words (`keys_
 
 ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
 
-My member is big, and the little one says to me: "Pierce my insides with it, and be a hero." / I cried, "This is not
-allowed!", and he said to me, "With me it is allowed"; so I had him, by way of imitation (taqlid). (confidence medium
-for the first verse, low for the point of تقليدا; metre kamil, not re-scanned)
+My member is big, and the little one says to me, “Pierce my insides with it and be a hero.” / I cried, “This isn’t
+permitted.” He told me, “As far as I’m concerned, it is.” So I had sex with him, taking his word for it.
+
+The referent of *al-ṣaghīr* (“the little one”) is implicit. The rendering of *taqlīdan* is tentative. Al-Jurjānī’s
+*Taʿrīfāt* defines *taqlīd* as following another’s word or deed without examining the proof. The repeated *yajūz*
+suggests a joke about doing something on the strength of the other person’s ruling. The earlier rendering was “by way
+of imitation.”

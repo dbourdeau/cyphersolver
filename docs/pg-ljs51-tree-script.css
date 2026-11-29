@@ -24,6 +24,32 @@
   background: var(--red-bg);
 }
 
+.tree-counts td {
+  vertical-align: middle;
+}
+
+.tree-signs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: .4rem .6rem;
+}
+
+.tree-specimen {
+  display: inline-grid;
+  justify-items: center;
+  gap: .25rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.tree-specimen img {
+  display: block;
+  width: clamp(3rem, 8vw, 5rem);
+  height: clamp(3rem, 8vw, 5rem);
+  object-fit: contain;
+}
+
 .tree-closeups {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
