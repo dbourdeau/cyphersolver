@@ -154,7 +154,7 @@ def stamp_finding(li):
     iso = DATES['findings'].setdefault(key, TODAY)
     stamp = f'<time class="fdate" datetime="{iso}">{fmt_date(iso, short=True)}</time>'
     li = re.sub(r'<span class="fth">.*?</span><!-- /fth -->', '', li, flags=re.S)
-    slugs = [x for x in re.findall(r'href="([a-z0-9]+)\.html', li) if any(q['slug'] == x for q in PAGES)]
+    slugs = [x for x in re.findall(r'href="([a-z0-9-]+)\.html', li) if x in IMAGES or any(q['slug'] == x for q in PAGES)]
     th = mini_thumb(slugs[-1], 'fth') if slugs else ''
     if th: stamp = th + '<!-- /fth -->' + stamp
     return li.replace('<li>', '<li>' + stamp, 1)
@@ -505,8 +505,10 @@ def nav_html(current):
     on = ' class="active"' if not in_explore and (current in ('writeups', 'ljs51-tree-script') or any(p['slug'] == current for p in PAGES)) else ''
     # Latest and By outcome change with every new write-up, so they live in menu.json (site.js fills them in) and a new
     # write-up no longer rewrites every page; without JavaScript the menu still has these links
-    panel = (f'<div class="foot"><a class="all" href="writeups.html"{cur("writeups")}>All write-ups, with filters &rarr;</a>'
-             f'<a href="ljs51-tree-script.html"{cur("ljs51-tree-script")}>The tree script in Penn LJS 51</a>'
+    panel = ('<div class="grp wp-companion"><h4>Companion write-up</h4><ul><li>'
+             f'<a href="ljs51-tree-script.html"{cur("ljs51-tree-script")}><b>The tree script in Penn LJS 51</b></a>'
+             '</li></ul></div>'
+             f'<div class="foot"><a class="all" href="writeups.html"{cur("writeups")}>All write-ups, with filters &rarr;</a>'
              f'<a href="findings.html"{cur("findings")}>All findings, newest first</a>'
              f'<a href="writeups.html#src=notes">Results only in the notes</a></div>')
     explore = (''.join(f'<div class="grp"><h4>{head}</h4><ul>' + ''.join(

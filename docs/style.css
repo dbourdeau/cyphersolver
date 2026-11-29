@@ -565,6 +565,7 @@ ul.findings b{color:var(--head)}
 
 /* ---------------------------------------------------------------- write-ups menu (compact) and index page */
 .nav .panel.wp{width:min(640px,calc(100vw - 2rem));grid-template-columns:1.35fr 1fr}
+.nav .panel.wp .wp-companion{grid-column:1/-1}
 .nav .panel .foot{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:.7rem;margin-top:.1rem;display:flex;justify-content:space-between;gap:.6rem 1.2rem;flex-wrap:wrap;font-size:var(--fs-ui)}
 .nav .panel .foot a{border:0;color:var(--gold2)}
 .nav .panel.ex{width:min(640px,calc(100vw - 2rem));grid-template-columns:1fr 1fr;gap:.9rem 1.2rem}
