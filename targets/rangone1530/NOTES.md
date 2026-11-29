@@ -128,10 +128,10 @@ Writer's slips set against the key are listed in its output. Result: A 134/149 (
 overall 245/264 = **92.8%**. Not 95%: A6's 12 signs are the block.
 
 ## Remaining gaps
-- A1 "instantia [y S] de ven[i]re" and A2 "loro [y] le mie" (3 signs) - blocker: too-short; y occurs twice (same sign, checked at full resolution), "me" fits A1, no letter fits A2; S occurs once
-- A6 "la [xo]icon puorano" (12 signs) - blocker: too-short; xo occurs once, the X is not the cursive c of A2, no corpus match for any value
+- A1 "instantia [y p] de ven[i]re" and A2 "loro [y] le mie" (3 signs) - blocker: too-short; y occurs twice, a sign of its own (plate 29 Nov: neither r, cursive x, q nor U), no letter fits A2; the blotted star of A1 is the ✳ p (plate 29 Nov), so "me" falls and "?p" is no word
+- A6 "la [xo]ison puorano" (12 signs) - blocker: too-short; xo occurs once, a sign of its own (plate 29 Nov); the straight X is the N (s) (plate 29 Nov); no corpus word "?ison" for any value
 - B3 "de [a]en" (3 signs) - blocker: too-short; sign a occurs once, "ben" and "Gen(ova)" both fit
-- B4 "il f[?] da" (1 sign) - blocker: too-short; sign with a back-loop, occurs once, not the f of A4
+- B4 "il [u] da" (1 sign) - blocker: too-short; the sign is the c (u) of B3 "ruina" (plate 29 Nov), not the f of A4; "il u da" is no Italian
 
 ## Escalation
 - [x] siblings: B (fr. 3082 f. 42) found via Clair. 330 f. 206 and read; four other Rangone letters of 1529-30 and the Joachin cipher of 1529 checked, not this cipher
@@ -162,3 +162,32 @@ cipher stretch, so the clear sentences quoted around it were left out:
 The target stays read in part. The sign count of `measure.py` (245/264, 92.8%) is a different unit and is unchanged.
 Remaining gaps and Escalation are unchanged: the holes are the runs of once-occurring signs listed there and the
 supplied letters (ruina[r], rovi[n]are, ven[i]re, [s]ignore), which the cipher does not have or writes with another sign.
+
+## Blind shape check by a human (29 Nov 2026)
+
+Blind shape check by a human (Brice Dudout), plate rangone1530-2911, 3/3 controls. Gallica natives only (fr. 3070
+view 127, fr. 3082 view 65; "Source gallica.bnf.fr / BnF"); DECODE images not used; no image committed. Seven doubtful
+signs and three hidden controls (8, N, φ), each boxed on its line with options shown only as shapes from sure examples
+of the same hand, no value or word shown. The selection rule, its options and the integration criteria were written and
+hashed before the vignettes: `REGLE-SELECTION.md` sha256
+`6aeea7fc6a7e4518b2da57060d58e266faa36d754fa864869cb6529971551b02`; one dated amendment moved badly placed boxes
+before any answer. Answers sha256 `36298c438713645efdc8a28de3061e1304cc5d3dc6cd912059c4263c47987c6e`. The reader is
+not independent of the project; he saw only shapes, never the words.
+
+Controls 3/3, so the conclusive answers are applied, by the key as it stands (key.json not edited):
+
+- A1 blotted star (`S`): the ✳ `A` (p). Transcription `S` -> `A`. "instantia [y S] de" was "[a m]e" (grade I,
+  conjecture); it is now "[y p] de": no Italian word (the corpus has no "?p"); left unresolved.
+- A6 straight X: the `N` (s). Transcription `x` -> `N`. "la [xo]icon puorano" becomes "la [xo]ison puorano"; no corpus
+  word "?ison" for any value; left unresolved.
+- B4 sign after ξ: the `c` of B3 "ruina" (u), not the tailed f of A4. Transcription `e` -> `c`. "il f[?] da" becomes
+  "il [u] da"; "il u da" is no Italian word sequence, so the sign stays unread (`u` added to measure.py's NOT, as
+  `f` was).
+- Not conclusive, nothing applied: the two `y` (A1, A2) and `xo` (A6) were both answered "none / another shape": signs
+  of their own, kept as their own tokens with no value. B3 `a` ("de [a]en"): "none / another" with a remark; open.
+
+Recount (`measure.py`): no word gained. The unread signs stay 19 (A1 2, A2 1, A6 12, B3 3, B4 1), 245/264 = 92.8%
+as before. (A local fetch of the it-cinquecento corpora gives 236/264 before and after, because "satisfato" has 2
+hits there; the difference is the corpus copy, not this change.) The plate removes two wrong readings (the "me"
+conjecture and the f of B4) and fixes three sign identities; the holes stay where they were.
+
