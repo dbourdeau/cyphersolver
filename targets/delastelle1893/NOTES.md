@@ -102,6 +102,21 @@ that both rounds use the same alphabet, so they only permute digits.
     translation of sentence 1 is given. There is no hit for scarab, Poe, assertion or « semble donner ».
   - 1894 volume (ark:/12148/bpt6k5409250b): « scarabée » occurs only in a word puzzle.
   - So no solution of sentence 2 is printed in 1893-1894. This rests on OCR only, and 1895-1896 are not checked.
+- *Les Tablettes du chercheur* 1893, page images seen on 29 Nov 2026. Gallica's text and manifest pages answered
+  403 (Cloudflare) to a script, so we stopped there. The images came through the BnF IIIF API (openapi.bnf.fr):
+  pp. 81, 116, 130-135, 140, 147.
+  - The serial differs from the brochure: other examples, and alphabets « conjugués ». It ends on p. 135 « en guise
+    d'adieu ».
+  - We did not find the exercise pages or any solution in these pages.
+  - **Delastelle's own method.** On pp. 132-134 (« Problèmes néo-cryptographiques ») he shows how to find a key that
+    turns a given word into another by « égalant les composantes des lettres ». He treats two key rounds too, and
+    names the incompatibility when two letters are forced onto the same components. That is the principle of our
+    constraint attack (step 3 above); he did not apply it to his own challenge. Credit for the idea is his.
+
+## Other exercises (`exercises.md`)
+
+All eight « Traduire, sachant que… » exercises now read with Delastelle's printed keys. Exercise 8 needs one printed
+sign removed (declared emendation).
 
 ## Credits
 
@@ -113,6 +128,6 @@ Bibliothèque Sainte-Geneviève via the Internet Archive (public domain). Contex
 - No person has checked the transcription of the two sentences against the page image (`images/p56_sentence*.jpg`).
 - *Les Tablettes du chercheur* 1895-1896 have not been searched for a reader's solution. 1893-1894 were checked by OCR
   only.
-- Exercise 8 (p. 56) decodes only « Ce que nous réserve »: our reading of « décimez les nombres » may be wrong. Not
-  needed for the challenge.
-- Exercises 3-5 (two-digit alphabets) were not attempted.
+- Exercise 8 reads only after removing one printed sign (`exercises.md`); this emendation is ours.
+- *Les Tablettes du chercheur* 1893: the pages carrying the exercises were not found among the pages we could open
+  (see Prior work), so we cannot say whether the Tablettes printed solutions to them.
