@@ -1,10 +1,12 @@
 # R7524 — English Translation (Józef Mniszech to Jakub Dunin, Dukla, 18 March 1714)
 
-Having arranged across all the dietines (*sejmiks*)—through the agents (*subiecta*) of Pan Krakowski [Adam Mikołaj Sieniawski, Castellan of Kraków and Grand Hetman of the Crown]—adjournments (*limity*) and resolutions there for gentry musters (*popisy szlachty*), under the pretext of a council (*praetextu consilii*) against Saxon exactions (*od saskich aggrawacyi*), so that from these upcoming congresses of all voivodeships generally (*generaliter*), by unanimous vote (*unanimi voto*), envoys should be sent to Pan Krakowski *that he may come to the aid of the oppressed homeland and defend the Commonwealth bearing arms*.
+The agents (*subiecta*) of Pan Krakowski [Adam Mikołaj Sieniawski, Castellan of Kraków and Grand Hetman of the Crown] arranged adjournments (*limity*) and resolutions for gentry musters (*popisy szlachty*) across all the dietines (*sejmiks*) under the pretext of a council against Saxon exactions. Their aim was for the upcoming assemblies of all the voivodeships to vote unanimously to send envoys to Pan Krakowski, *that he may come to the aid of the oppressed homeland and defend the Commonwealth bearing arms*.
 
 To what end (*quo fine*) Pan Krakowski is doing this, one [or: he] could not guess, yet it is more than certain (*iest plus quam certum*) that this originated from the cabinet of his Privy Council (*Consilii privati*).
 
 Correspondence has also grown frequent with the Voivode of Kyiv [Józef Potocki], and it is even said that marriage negotiations (*connubialia*) between the only daughter [Maria Zofia Sieniawska] and the only son [Stanisław Potocki] are underway (*tractantur*).
+
+In the clause about sending envoys, the Polish reading supplies the missing *a* in the cipher’s *wysłno*.
 
 ---
 

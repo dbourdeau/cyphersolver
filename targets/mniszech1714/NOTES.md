@@ -1,6 +1,6 @@
 # Józef Mniszech to Jakub Dunin, Dukla, 18 March 1714 (DECODE R7524)
 
-Status: **read** — 232 of 232 cipher figures deciphered (77/77 distinct signs, 53/53 cipher words, 0 holes); ciphertext-only key recovery of a non-homophonic, strictly alphabetical two-part numerical table (`12–39` single letters, `42–157` CV syllables with separate plain `L` and slashed `Ł`).
+Status: **read**. The key maps all 232 cipher figures and 77 distinct signs. The reading covers **52 of 53 cipher words (98.1%)** without supplying letters. One word, `wysł{+a}no`, contains a supplied letter. The key was recovered from ciphertext alone and forms a non-homophonic, strictly alphabetical two-part numerical table (`12–39` single letters, `42–157` syllables with separate plain `L` and slashed `Ł`).
 
 Split on 14 Oct 2026 from `potocka1714` under the one-key rule (George Lasry, 14 Oct 2026). Until then this letter was
 filed with Barbara Potocka's nine letters to the same recipient; it uses another cipher. Potocka's letters, read with the
@@ -12,9 +12,9 @@ Work dates: 2026-09-23, 2026-10-05, 2026-10-14, 2026-11-29. Catalogue item 280, 
 ## The document
 
 Archiwum Narodowe w Krakowie, Archiwum Sanguszków, ASang_teka_290/6; DECODE R7524
-(https://de-crypt.org/decrypt-web/RecordsView/7524), metadata in `R7524.json`. Three images,
-`IMG_R7524_I33989_P1/P2/P3.jpg`, git-ignored, in the main checkout's `targets/potocka1714/` (shared source folder, not
-moved). Sender on DECODE: "Mniszech J[ózef] - m[arszałek] w[ielki] k[oronny]", Grand Marshal of the Crown; receiver
+(https://de-crypt.org/decrypt-web/RecordsView/7524), metadata in `R7524.json`. The record lists three images
+(`IMG_R7524_I33989_P1/P2/P3.jpg`) available through a signed-in DECODE session. Sender on DECODE:
+"Mniszech J[ózef] - m[arszałek] w[ielki] k[oronny]", Grand Marshal of the Crown; receiver
 "Dunin Jakub - regent koronny". The heading on P1 reads *18 marty 1714, w Dukli*; DECODE has 16 March 1714 and
 cleartext language Polish. The letter opens with eight lines of clear Polish, then
 alternates cipher words with clear Polish and Latin ones (*spraktykowawszy*, *praetextu consilii*, *congressow*,
@@ -30,16 +30,16 @@ alternates cipher words with clear Polish and Latin ones (*spraktykowawszy*, *pr
   repeated words 22.118.82.36.31.81(.17.68) x3, 36.31.157.31.33.81.15.20 x2 (once with a prefixed 110), 144.76.144 x2.
   The clear word first filed as *[Starosty horodly]* is *spraktykowawszy*.
 - **Discrepancy resolved (29 Nov 2026):** The flat files read `30` at figures 46 and 201 where `r7524-words.txt` reads `36`.
-  On P1, figure 46 (`110.109.127.36` = `po.pi.so.w`, *popisow*) was already confirmed as `36` on 14 Oct 2026. The recovered key now settles figure 201 (`81.77.36.31.81.25` = `ki.io.w.s.ki.m`, *kiiowskim*), confirming `r7524-words.txt`'s `36 = w` over `30 = r` (*kiiorskim*).
+  On P1, figure 46 (`110.109.127.36` = `po.pi.so.w`, *popisow*) was confirmed as `36` on 14 Oct 2026. The P3 scan also confirms `36` at figure 201 (`81.77.36.31.81.25` = `ki.io.w.s.ki.m`, *kiiowskim*).
 
 ## Transcription doubts
 
-The 29 Nov 2026 solution worked from the existing `r7524-words.txt` transcription without direct access to the login-gated DECODE images (`IMG_R7524_I33989_P1/P3`). All 232 figures decode cleanly, with the following minor points flagged for optional image verification by a reviewer with DECODE access:
+The contributor worked from `r7524-words.txt`. On 29 Nov 2026 OpenAI Codex independently compared all three passages with enlarged DECODE images P1 and P3. [PR #1081 scan review](https://github.com/dbourdeau/cyphersolver/pull/1081#issuecomment-7258933699)
 
-- `36` (figure 201, L13, `81.77.36.31.81.25`) - read: `w` (`kiiowskim`); checked: decode, transcription (`r7524-words.txt` vs flat file `30`); `36 = w` yields *kiiowskim* (Voivode of Kyiv), whereas `30 = r` is ungrammatical.
-- `24` (L06, `146.31.24.104`) - read: `ł` (`wysł{+a}no`, *wysłano*); checked: decode, transcription; Mniszech either omitted `12` (`a`) or wrote single-letter `24 = ł` where syllabic `90 = ła` was expected.
-- `46` (L04, `12.133.153.46`) - read: `by` (`atozeby`, *a to żeby*); checked: decode, transcription; `46 = by` is 4 steps above `42 = bi` (observed 3× in *subiecta*, *zgabinetuiego*, *connubiali*), leaving a 1-slot spacing anomaly in row `B` (either `40=ż` with `be/bi` transposed in `41–46`, a 7-slot `B` row, or `46` misread for `45` on the scan).
-- Inter-word gaps in `12.19.19.118 141.52.21` (`aggra wacyi`, L04), `144.76.144 56` (`woiewo do`, L12, phonetic nasal *woiewodą*), and `50.26.105.42.12.87 12` (`connubiali a`, L14, *connubialia*) - read: word-internal splits; checked: decode, transcription; conversely, prepositions/particles are fused to following words (`powszystkich`, `atozeby`, `ztych`, `vtsuccurrat`, `zgabinetuiego`, `zagensciłysie`, `zpanem`, `podobnoet`, `ziedynakiem`), matching clear `[niemogl]`.
+- `36` (figure 201, L13, `81.77.36.31.81.25`) - read: `w` (*kiiowskim*, Voivode of Kyiv). Checked: image (P3), decode, transcription (`r7524-words.txt` and the older flat file, which gives `30`).
+- `24` (L06–L07, `146.31.24.104`) - read: `ł` in `wysłno`. Checked: image (P1), decode, transcription. P1 ends the line after `146.31.24` and resumes with `=104`. The reading supplies the missing vowel as `wysł{+a}no` and counts one hole.
+- `46` (L04, `12.133.153.46`) - read: `by` (*a to żeby*). Checked: image (P1), decode, transcription. The scan confirms `46`. The spacing in the B row between `42 = bi` and `46 = by` remains unexplained.
+- Word division in L04, L12 and L14 - read: *aggrawacyi*, *woiewodą*, and *connubialia*. Checked: image (P1 and P3), decode, transcription. P1 has a double point after `118` in *aggrawacyi*. P3 has wider spacing before `56` in *woiewodą* and before the last `12` in *connubialia*. The reading joins these groups and separates fused prepositions and particles where appropriate.
 
 ## Cipher structure and recovered key
 
@@ -82,7 +82,7 @@ No decipherment found in print or online (checked 23 Sept 2026 and 29 Nov 2026 a
 
 ## Remaining gaps
 
-- none: all 232 cipher figures (77/77 distinct signs, 53/53 cipher words) of R7524 are read and verified; only the four minor image-check notes in `## Transcription doubts` (`24` in `wysłno`, `46` in `atozeby`, `36` at fig. 201, and word-internal spaces) remain open for an optional check against the private DECODE scans.
+- One supplied letter in `wysł{+a}no` (P1, L06–L07). The reading covers 52 of 53 cipher words (98.1%). The key maps all 232 figures.
 
 ## Escalation
 

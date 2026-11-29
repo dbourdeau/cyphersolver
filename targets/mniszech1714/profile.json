@@ -223,9 +223,9 @@
   ],
   "class": "read",
   "key": "recovered",
-  "fraction_read": 1.0,
+  "fraction_read": 0.9811320754716981,
   "fraction_read_method": "measured",
-  "fraction_read_source": "targets/mniszech1714/r7524-words.txt + key_r7524.tsv verified by decrypt_r7524.py: 232/232 cipher figures (53/53 cipher words, 0 holes).",
+  "fraction_read_source": "52 of 53 transcribed cipher words (98.1%) read without supplying letters. P1 confirms wysłno, read as wysł{+a}no (one hole). decrypt_r7524.py verifies that the key maps all 232 cipher figures.",
   "provenance": "mixed",
   "credits": [
    {
@@ -252,19 +252,21 @@
     "reading": "reading_r7524.md",
     "translation": "translation_r7524.md",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.9811320754716981,
+    "cipher_words": 53,
+    "holes": 1,
     "clear_markup": "⟨⟩",
     "reading_review": {
      "grade": "A",
-     "by": "Marcin Ś. (native Polish speaker, assisted by Gemini 4 Neon and GPT-6.2-astra)",
-     "reader_kind": "person assisted by model",
-     "independent": false,
+     "by": "OpenAI Codex",
+     "reader_kind": "model",
+     "independent": true,
      "date": "2026-11-29",
-     "note": "Three complete, idiomatic 1714 Polish-Latin macaronic sentences with 0 holes across all 232 figures / 53 cipher words (one minor scribal vowel slip wysłno for wysłano). The automated _check_reading.py score is low solely because language='pl' tests the Polish-Latin macaronic text and 1714 orthography (seymikach, woiewodztw, aggrawacyi, vchwały, kiiowskim, zagensciłysie, iedynaczki) against a small modern-biased Polish word list without Latin fallback."
+     "note": "Compared all three Polish–Latin passages with the English translation and DECODE scans P1 and P3 in a separate review. Confirmed 36 at figure 201, 46 in a to żeby, and 146.31.24 followed by =104 across the line break in wysłno. The supplied a is one hole (52/53 cipher words read)."
     },
     "summary": "Grand Marshal Józef Mniszech warns Crown Regent Jakub Dunin that agents of Pan Krakowski (Grand Hetman Adam Mikołaj Sieniawski) are engineering dietine adjournments and gentry musters against Saxon exactions so all voivodeships will unanimously invite Sieniawski to take up arms, that the scheme originated in his Privy Council, and that correspondence and secret marriage talks (connubialia) have intensified with the Voivode of Kyiv (Józef Potocki) concerning Sieniawski's only daughter (Maria Zofia, b. 1699) and Potocki's only son (Stanisław, b. 1698)."
    }
   ],
-  "notes": "Complete ciphertext-only decipherment of R7524 (232/232 figures, 77/77 non-homophonic signs, 0 alphabetical order inversions). Also settles the figure-201 discrepancy as 36='w' (kiiowskim). The alphabetical 12-157 syllabary table can be tested directly on any additional Mniszech cipher letters found in Sanguszko archive unit 29/637/0/1.3/9477."
+  "notes": "Ciphertext-only recovery of the key for all 232 figures (77/77 non-homophonic signs, 0 alphabetical order inversions). The reading covers 52 of 53 cipher words without supplying letters. The P3 scan confirms 36='w' at figure 201 (kiiowskim). The alphabetical 12-157 syllabary table can be tested directly on any additional Mniszech cipher letters found in Sanguszko archive unit 29/637/0/1.3/9477."
  }
 }
