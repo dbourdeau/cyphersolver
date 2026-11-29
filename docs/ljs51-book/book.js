@@ -8,14 +8,14 @@
 // so in an open book the leaves come out of the gutter and curve up to the top of their pile.
 // The boards hinge on the two ends of the strip.
 import * as THREE from 'three';
+import {createFlyControls} from './fly-controls.js';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
 
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
-const moduleUrl = new URL(import.meta.url);
-const assets = new URL('./', moduleUrl);
-const pages = await (await fetch(new URL('pages.json', assets))).json();   // 225 images; the last is the spine
-const cutMeshes = await (await fetch(new URL('leaf-meshes.json', assets))).json();
+if (EMBED) document.body.classList.add('embed');
+const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
+const cutMeshes = await (await fetch('leaf-meshes.json')).json();
 const spineImg = pages.pop();
 const N = pages.length / 2;                                // 112 leaves; 0 and N-1 are the boards
 const leaves = [];
@@ -47,7 +47,7 @@ for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
 const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front board)
 
 // ---- renderer ------------------------------------------------------------------------------
-const host = document.getElementById('book3d');
+const host = document.getElementById('book3d') || document.body;
 const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
@@ -75,19 +75,55 @@ sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.01;
 scene.add(sun);
 const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.5, -1); scene.add(fill);
 
+// Combine light reflected by the glass with the books seen through it in
+// linear radiance. Tone mapping a bright window before blending the pane
+// clips its highlight and makes even sunlit glass look uniformly gray.
+let roomBuffer, displayScene, displayCamera;
+let roomReady = Promise.resolve();
+const roomOffset = new THREE.Vector3();
+if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
+  const gl = renderer.getContext();
+  const samples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
+  roomBuffer = new THREE.WebGLRenderTarget(1, 1, {
+    type: THREE.HalfFloatType,
+    samples: Array.from(samples).filter(n => n <= 4)[0] || 0,
+    minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter
+  });
+  displayScene = new THREE.Scene();
+  displayCamera = new THREE.Camera();
+  const triangle = new THREE.BufferGeometry();
+  triangle.setAttribute('position', new THREE.Float32BufferAttribute([-1,-1,0, 3,-1,0, -1,3,0], 3));
+  const display = new THREE.ShaderMaterial({
+    depthTest: false, depthWrite: false,
+    uniforms: { radiance: { value: roomBuffer.texture } },
+    vertexShader: `varying vec2 screenUV;
+      void main(){screenUV=position.xy*.5+.5;gl_Position=vec4(position,1.);}`,
+    fragmentShader: `uniform sampler2D radiance; varying vec2 screenUV;
+      void main(){
+        gl_FragColor=texture2D(radiance,screenUV);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }`
+  });
+  const screen = new THREE.Mesh(triangle, display);
+  screen.frustumCulled = false;
+  displayScene.add(screen);
+}
+
 if (EMBED) {
   const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
     new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
   table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
   scene.add(table);
 } else {
-  const { furnishLibrary } = await import('./library.js' + moduleUrl.search);
-  furnishLibrary(scene, renderer, maxAniso);
+  const { furnishLibrary, libraryOffset } = await import('./library.js');
+  roomOffset.copy(libraryOffset);
+  roomReady = furnishLibrary(scene, renderer, maxAniso);
 }
 const book = new THREE.Group(); scene.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
-const loader = new THREE.TextureLoader().setPath(assets.href);
+const loader = new THREE.TextureLoader();
 const texCache = new Map();
 let onFirst = () => { const l = document.getElementById('loading'); if (l) { l.style.opacity = 0; setTimeout(() => l.remove(), 600); } onFirst = () => {}; };
 function tex(id, mirrored) {
@@ -669,7 +705,6 @@ function updateUI() {
 $('fwd').onclick = forward; $('back').onclick = backward;
 slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
-  if (e.defaultPrevented || e.target.closest?.('#book-site')) return;
   if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
   else if (e.key === 'ArrowRight') { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
@@ -679,7 +714,7 @@ addEventListener('keydown', e => {
 // ---- pointer: drag a page to turn it, drag elsewhere to orbit -------------------------------------------
 const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
 const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05);
-let drag = null, dirty = true;
+let drag = null, dirty = true, fly = null;
 function setRay(e) {
   const r = renderer.domElement.getBoundingClientRect();
   ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
@@ -688,6 +723,7 @@ function setRay(e) {
 const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? p.x - book.position.x : null; };
 const el = renderer.domElement;
 el.addEventListener('pointerdown', e => {
+  if(fly?.active)return;
   if (e.button !== 0) return;
   setRay(e);
   const meshes = leaves.filter(L => L.group.visible && !L.anim).flatMap(L => L.pick);
@@ -728,18 +764,32 @@ controls.enableDamping = true; controls.dampingFactor = 0.08;
 controls.minDistance = 0.5; controls.maxDistance = 5.5;
 controls.maxPolarAngle = Math.PI * 0.49;
 if (EMBED) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
-let referenceView = !EMBED && params.get('view') === 'figure5';
+// Positions, directions and fields of view follow the three archival benchmark cameras.
+const archivePoses = {
+  saxon: {position:[31.585063,4.284184,-6.316863],forward:[-.167979,.104201,-.980268],up:[.027198,.994509,.101054],fov:50.035291},
+  figure21b: {position:[16.689785,5.129003,13.569407],forward:[-.102351,.113019,-.988307],up:[.044022,.993066,.109004],fov:46.173834}
+};
+let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
 let wide = !EMBED && params.get('view') !== 'book';
 function resetView() {
+  fly?.stop();
   const reference=wide && referenceView;
-  if(reference){const {w,h}=size();camera.setViewOffset(w,h,0,-h*37/756,w,h);}
+  camera.up.set(reference ? -.00196 : 0, 1, 0).normalize();
+  if(reference==='figure5'){const {w,h}=size();camera.setViewOffset(w,h,-w*.63/1046,-h*37.17/756,w,h);}
   else camera.clearViewOffset();
   camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? 63 : 32;
   controls.maxDistance = reference ? 26 : wide ? 9.1 : 5.5;
   controls.maxPolarAngle = Math.PI * (wide ? .52 : .49);
   camera.updateProjectionMatrix();
-  if(reference){
-    camera.position.set(7.1,3.75,3.2);controls.target.set(7.1,3.75,-20.4);
+  if(archivePoses[reference]){
+    const pose=archivePoses[reference];
+    camera.up.fromArray(pose.up).normalize();
+    camera.position.fromArray(pose.position).add(roomOffset);
+    controls.maxDistance=26;controls.maxPolarAngle=Math.PI;
+    controls.target.fromArray(pose.forward).multiplyScalar(12).add(camera.position);
+    camera.fov=pose.fov;camera.updateProjectionMatrix();
+  } else if(reference){
+    camera.position.set(7.1,3.75,3.2).add(roomOffset);controls.target.set(7.1,3.75,-20.4).add(roomOffset);
   } else if (wide) {
     camera.position.set(1.3,2.8,6.9);
     controls.target.set(0,.85,0);
@@ -748,22 +798,39 @@ function resetView() {
     controls.target.copy(HOME.target);
   }
   controls.update();
+  if(wide && !reference)fly?.start();
+  $('setting').hidden=!wide;
   $('libraryView').textContent = wide ? 'Read book' : 'Library view';
 }
+for(const button of document.querySelectorAll('[data-angle]')){
+  button.onclick=()=>{
+    referenceView=button.dataset.angle;wide=true;
+    resetView();
+  };
+}
 $('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
+if(!EMBED && $('fly')){
+  fly=createFlyControls({camera,element:el,controls,button:$('fly'),hints:$('flyHints'),
+    onEnter:()=>{
+      if(!wide){wide=true;referenceView=false;resetView();}
+      referenceView=false;camera.clearViewOffset();camera.fov=63;camera.updateProjectionMatrix();
+      $('libraryView').textContent='Read book';
+    }});
+}
 if ($('reset')) $('reset').onclick = resetView;
-if ($('zin')) $('zin').onclick = () => { camera.position.lerp(controls.target, 0.2); };
-if ($('zout')) $('zout').onclick = () => { camera.position.sub(controls.target).multiplyScalar(1.25).add(controls.target); };
+if ($('zin')) $('zin').onclick = () => { if(fly?.active)fly.advance(1);else camera.position.lerp(controls.target, 0.2); };
+if ($('zout')) $('zout').onclick = () => { if(fly?.active)fly.advance(-1);else camera.position.sub(controls.target).multiplyScalar(1.25).add(controls.target); };
 
 function resize() {
   const { w, h } = size();
   camera.aspect = w / h; camera.updateProjectionMatrix(); renderer.setSize(w, h, false);
+  if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
 }
-new ResizeObserver(resize).observe(host);
+new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { camera, controls, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+window.__b = { camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
 
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') || '0', 10) || 0));
@@ -788,8 +855,13 @@ function frame(now) {
   if (dirty) { reshapeAll(); dirty = false; }
   const c = turnedCount(), goalX = c === 0 ? W / 2 : c === N ? -W / 2 : 0;
   book.position.x += (goalX - book.position.x) * 0.08;
-  controls.update();
+  if(fly?.active)fly.update(now);else controls.update();
   updateDetails();
+  renderer.setRenderTarget(roomBuffer || null);
   renderer.render(scene, camera);
+  if (roomBuffer) {
+    renderer.setRenderTarget(null);
+    renderer.render(displayScene, displayCamera);
+  }
 }
 requestAnimationFrame(frame);
