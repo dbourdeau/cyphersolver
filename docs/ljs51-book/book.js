@@ -152,19 +152,24 @@ function dropTexture(mat) {
 }
 function texturePriority(entry) {
   const L = entry.leaf;
-  if (!L) return 1;
-  if (L.exposed || moving(L)) return 0;
-  if (L.board) return current === 0 || current === N ? 0 : 2;
-  if (L.group.visible) return 2;
-  return 3 + Math.min(Math.abs(L.i - current), Math.abs(L.i - (requestedOpening ?? current)));
+  if (L) {
+    const facing = L.t === 0 ? L.frontMat : L.backMat;
+    const closedCover = L.board && (current === 0 && L.i === 0 || current === N && L.i === N - 1);
+    if (moving(L) || (entry.mat === facing && (L.exposed || closedCover))) return 0;
+  }
+  if (turnFaces.has(entry.mat)) return 1;
+  if (!L) return 2;
+  return 3 + Math.abs(L.i - current);
 }
 function serviceTextures() {
   const pending = [...texCache.values()]
     .filter(entry => entry.state === 'queued' || entry.state === 'decoded');
   pending.sort((a, b) => texturePriority(a) - texturePriority(b));
+  const turning = leaves.some(moving);
   let uploads = 0;
   for (const entry of pending) {
-    if (entry.state === 'decoded' && uploads < 2) {
+    if (entry.state === 'decoded' && uploads < (turning ? 1 : 2) &&
+        (!turning || texturePriority(entry) <= 1)) {
       renderer.initTexture(entry.texture);
       entry.mat.map = entry.texture;
       entry.state = 'ready';
@@ -200,7 +205,7 @@ function serviceTextures() {
     }
   }
 }
-// Load master crops only after a spread settles at reading distance.
+// Load new master crops after settling, and keep loaded ones on exposed or turning leaves.
 const details = new Map();
 let detailView = 'off', detailTarget = 'off', detailSince = 0;
 function updateDetails(now) {
@@ -208,31 +213,34 @@ function updateDetails(now) {
   const close = distance < 1.9 ||
     renderer.domElement.height / (2*Math.tan(camera.fov*Math.PI/360)*distance) > 1080;
   const key = close && requestedOpening === null && !leaves.some(moving) ? current : 'off';
+  for (const [id, entry] of details) {
+    const { leaf, mat, base, texture } = entry;
+    if (close && (leaf.exposed || moving(leaf)) && (key !== 'off' || mat.map === texture)) continue;
+    if (mat.map === texture) {
+      mat.map = base;
+      redraw = true;
+    }
+    texture.dispose();
+    details.delete(id);
+  }
   if (key !== detailTarget) {
     detailTarget = key;
     detailSince = now;
     detailView = 'off';
-    for (const entry of details.values()) {
-      if (entry.mat.map === entry.texture) {
-        entry.mat.map = entry.base;
-        redraw = true;
-      }
-      entry.texture.dispose();
-    }
-    details.clear();
   }
   if (key === detailView || now - detailSince < 180) return;
   const faces = [[leaves[current], false], [leaves[current - 1], true]]
     .filter(([L]) => L && L.i >= 3 && L.i <= 108)
     .map(([L, back]) => ({
+      leaf: L,
       id: (back ? L.back : L.front).id,
       mat: back ? L.backMat : L.frontMat,
     }));
   if (faces.some(({ mat }) => ['queued', 'loading', 'decoded'].includes(texCache.get(mat)?.state))) return;
   detailView = key;
-  for (const { id, mat } of faces) {
-    if (texCache.get(mat)?.state !== 'ready') continue;
-    const entry = { mat, base: mat.map };
+  for (const { id, leaf, mat } of faces) {
+    if (details.has(id) || texCache.get(mat)?.state !== 'ready') continue;
+    const entry = { leaf, mat, base: mat.map };
     const texture = loader.load(`detail/${id}.jpg`, async () => {
       try { await texture.image.decode(); } catch { return; }
       if (details.get(id) === entry && entry.mat.map === entry.base) {
@@ -711,7 +719,36 @@ const goal = L => L.anim ? L.anim.to : L.t;
 const moving = L => !!L.dragging || !!L.anim;
 const turnedCount = () => leaves.reduce((n, L) => n + (goal(L) > 0.5 ? 1 : 0), 0);
 let current = 0, lTop = null, rTop = null;
-let requestedOpening = null, scrubOpening = null, nextTurn = 0;
+let requestedOpening = null, lastNavigationInput = 0, nextTurn = 0;
+let allowOpeningJump = false;
+let turnFaces = new Set();
+
+function releaseDistantLeaf(L) {
+  if (!L.board && !L.group.visible && Math.abs(L.i - current) > 8 &&
+      !turnFaces.has(L.frontMat) && !turnFaces.has(L.backMat)) undress(L);
+}
+
+// Keep the current spread in view until the destination and both faces of the turning leaf are ready.
+function prepareOpening(opening, turning = null) {
+  const previous = turnFaces;
+  turnFaces = new Set();
+  const nextLeft = opening === null ? null : leaves[opening];
+  const nextRight = opening === null ? null : leaves[opening - 1];
+  for (const [leaf, back] of [[nextLeft, false], [nextRight, true], [turning, false], [turning, true]]) {
+    if (!leaf) continue;
+    if (!leaf.board) dress(leaf);
+    turnFaces.add(back ? leaf.backMat : leaf.frontMat);
+  }
+  for (const mat of previous) if (!turnFaces.has(mat)) {
+    const leaf = texCache.get(mat)?.leaf;
+    if (leaf) releaseDistantLeaf(leaf);
+  }
+  for (const mat of turnFaces) {
+    const state = texCache.get(mat).state;
+    if (state !== 'ready' && state !== 'failed') return false;
+  }
+  return true;
+}
 
 function refresh() {
   current = turnedCount();
@@ -739,7 +776,7 @@ function refresh() {
   for (const L of leaves) {
     if (L.board) continue;
     if (Math.abs(L.i - current) <= 3 || L.group.visible) dress(L);
-    else if (Math.abs(L.i - current) > 8) undress(L);
+    else releaseDistantLeaf(L);
   }
   updateUI();
 }
@@ -764,56 +801,49 @@ function reshapeAll() {
 }
 
 const ease = x => x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
-const RAPID_TURN_MS = 400;
-function turn(L, to, now, rapid) {
+function turn(L, to, now) {
   L.dir = to > L.t ? 1 : -1;
-  const duration = L.board ? 1150 : rapid ? RAPID_TURN_MS : 950;
+  const duration = L.board ? 1150 : 950;
   L.anim = { from: L.t, to, start: now, dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
 }
-function forward() { goTo((requestedOpening ?? scrubOpening ?? current) + 1); }
-function backward() { goTo((requestedOpening ?? scrubOpening ?? current) - 1); }
+function forward() { goTo((requestedOpening ?? current) + 1, false); }
+function backward() { goTo((requestedOpening ?? current) - 1, false); }
 function setOpening(c) {
-  requestedOpening = scrubOpening = null;
+  requestedOpening = null;
   nextTurn = 0;
   for (const L of leaves) { L.anim = null; L.t = L.i < c ? 1 : 0; }
-  refresh(); dirty = true;
+  refresh();
+  prepareOpening(null);
+  dirty = true;
 }
-function goTo(target) {
-  scrubOpening = null;
+function goTo(target, allowJump = true) {
   requestedOpening = Math.max(0, Math.min(N, target));
+  allowOpeningJump = allowJump;
+  lastNavigationInput = performance.now();
 }
 function advanceOpening(now) {
-  if (drag) return false;
-  if (scrubOpening !== null) {
-    if (scrubOpening !== current || leaves.some(moving)) setOpening(scrubOpening);
-    scrubOpening = null;
-    return false;
-  }
-  if (requestedOpening === null) return false;
+  if (drag || requestedOpening === null) return false;
   const target = requestedOpening;
-  if (Math.abs(target - current) > 10) {
-    setOpening(target - Math.sign(target - current) * 2);
+  const active = leaves.filter(moving);
+  if (allowOpeningJump && Math.abs(target - current) > 10) {
+    const nearby = target - Math.sign(target - current) * 2;
+    if (!prepareOpening(nearby) || active.length || now - lastNavigationInput < 100) return false;
+    setOpening(nearby);
     requestedOpening = target;
   }
   if (current === target) {
     requestedOpening = null;
+    prepareOpening(null);
     return false;
   }
-  const L = leaves[target > current ? current : current - 1];
-  const active = leaves.filter(moving);
-  if (active.some(page => page.board && page !== L) ||
-      (!L.anim && (now < nextTurn || active.length >= 3 || (L.board && active.length)))) return false;
   const to = target > current ? 1 : 0;
-  const rapid = active.length > 0 || Math.abs(target - current) > 1;
-  if (rapid && !L.board) for (const page of active) {
-    const a = page.anim;
-    // Keep the first slow turn ahead of the faster leaves that follow it.
-    if (page === L || a.to !== to || a.dur <= RAPID_TURN_MS) continue;
-    a.start = now - (now - a.start) * RAPID_TURN_MS / a.dur;
-    a.dur = RAPID_TURN_MS;
-  }
-  turn(L, to, now, rapid);
-  nextTurn = now + 130;
+  const L = leaves[to ? current : current - 1];
+  if (!prepareOpening(current + (to ? 1 : -1), L)) return false;
+  // Stagger full-length turns and let a reversal wait for the active leaf to settle.
+  if (now < nextTurn || active.length >= 2 ||
+      active.some(page => page.board || page.anim.to !== to) || (L.board && active.length)) return false;
+  turn(L, to, now);
+  nextTurn = now + 350;
   return true;
 }
 
@@ -829,10 +859,7 @@ function updateUI() {
   $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
-slider.oninput = () => {
-  requestedOpening = null;
-  scrubOpening = +slider.value;
-};
+slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
   if (e.target === slider) return;
   if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
@@ -862,7 +889,14 @@ el.addEventListener('pointerdown', e => {
   if (x0 === null) return;
   const top = L.t === 0 ? leaves.find(l => goal(l) === 0) : [...leaves].reverse().find(l => goal(l) === 1);
   if (top !== L) return;                                   // only the top leaf of a pile can be lifted
-  requestedOpening = scrubOpening = null;
+  const destination = current + (L.t === 0 ? 1 : -1);
+  if (!prepareOpening(destination, L)) {
+    goTo(destination);
+    e.stopImmediatePropagation();
+    return;
+  }
+  requestedOpening = null;
+  prepareOpening(null);
   drag = { L, x0, t0: L.t, sx: e.clientX, sy: e.clientY, moved: false, id: e.pointerId };
   L.dragging = true; refresh(); dirty = true;
   el.setPointerCapture(e.pointerId);
