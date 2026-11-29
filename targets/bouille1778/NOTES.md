@@ -52,3 +52,5 @@ The target goes **read -> read in part** because no. 238 is under the bar. The r
 words, 95.4%) is not split by letter, and its 458 differs from the 417 counted here (the reading's unit is not stated);
 on either count no. 238 alone is under 95%. One reviewer, counted by a script and checked by eye; no image re-read.
 `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
+
+The cipher-word recount in the profile counts elisions as two words. The Partyet recount counts an elision as one word.
