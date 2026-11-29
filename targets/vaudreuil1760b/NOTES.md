@@ -16,13 +16,13 @@ targets/vaudreuil1760).
 
 ## Test (protocol hashed before any computation: PREREG_fr.md, SHA-256 45352c61...)
 - Key: the 1757 Vaudreuil table (ANOM C11E 10, LAC e001295274), unchanged. In the repository it is
-  `targets/vaudreuil1759a/dudout/key.tsv` (SHA-256 fc77f13b...). The hash 7b5aecb2... in PREREG_fr.md is that of our
+  `targets/vaudreuil1760/cat1388/dudout/key.tsv` (SHA-256 fc77f13b...). The hash 7b5aecb2... in PREREG_fr.md is that of our
   local file KEY_v2.tsv: the same 700 numbers and values, with French column names and without the English header
-  lines. Rerun: `python3 measure.py ../vaudreuil1759a/dudout/key.tsv cipher_ff115.txt gloss_ff115.txt`.
+  lines. Rerun: `python3 measure.py ../vaudreuil1760/cat1388/dudout/key.tsv cipher_ff115.txt gloss_ff115.txt`.
 - Portion: ff.115r-v, 561 groups (cipher_ff115.txt) vs the gloss (gloss_ff115.txt), both hashed before the run.
 - **Result: 0.9739 characters; best of 200 shuffled tables 0.2221 (mean 0.142) → pass.** The scorer counts 294/318 words (92.5%) with its own tokenisation.
 - Dates: the table was validated on the glossed letter of 8 May 1759 (ANOM C11A 104 ff.79-83, LAC transcript;
-  `targets/vaudreuil1759a/dudout/validation.txt`), which is the "8/5/1759" of PREREG_fr.md; the earliest letter read
+  `targets/vaudreuil1760/cat1388/dudout/validation.txt`), which is the "8/5/1759" of PREREG_fr.md; the earliest letter read
   with it is cat. 1388, dated "A Montréal le 8 avril 1759" in clear on the page. So the same table served from at
   least 8 Apr 1759 to 29 Aug 1760.
 
