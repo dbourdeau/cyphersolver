@@ -164,6 +164,14 @@ def details(cipher):
 
 def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, translation, location):
     label = escape(entry["label"])
+    if identifier == "63v.1":
+        destination = "ljs51-tree-script.html#letter-sign-cipher"
+        return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{label}</title>
+<meta http-equiv="refresh" content="0; url={destination}"></head>
+<body><main><p>The letter-sign encipherment is covered in the folio 63v write-up.
+<a href="{destination}">Read the letter-sign cipher</a>.</p></main></body></html>
+"""
     selector = identifier.replace("+", "")
     scan_links = " · ".join(
         f'<a href="ljs51-book/detail/0084_{image:04d}.jpg">Manuscript image {image:04d}</a>'
@@ -177,8 +185,6 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         if len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
     related = ""
-    if identifier == "63v.1":
-        related = '<p>The same couplet also appears in <a href="ljs51-tree-script.html">tree script</a> on this folio.</p>'
     if identifier in CATALOGUE:
         related += f'<p><a href="solve/{CATALOGUE[identifier]}.html">Open catalogue entry {CATALOGUE[identifier]}</a></p>'
     key_link = ""
