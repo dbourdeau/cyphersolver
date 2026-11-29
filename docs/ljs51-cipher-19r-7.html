@@ -4,20 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Penn LJS 51, cipher 19r.7</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=7dec399a">
+<meta name="date" content="2026-11-29">
+<meta name="last-modified" content="2026-11-29">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/ljs51-cipher-19r-7.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/ljs51-cipher-19r-7.html">
+<meta property="og:title" content="Penn LJS 51, cipher 19r.7">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- social:end -->
 </head>
 <body id="top" class="nojs">
-<!-- site:nav -->
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
 <section class="hero">
 <p class="kicker">Penn LJS 51 · Cipher 19r.7</p>
 <h1>Penn LJS 51, cipher 19r.7</h1>
 <p class="sub">The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source.</p>
+<div class="seal solved" aria-hidden="true"><span class="long">existing decipherment</span></div>
 </section>
 <main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#manuscript-and-ciphertext">Manuscript and ciphertext</a><a href="#reading">Reading</a><a href="#source-records">Source records</a></nav>
 <p><a href="ljs51corpus.html#individual-ciphers">Penn LJS 51 casebook and cipher index</a></p>
-<h2>Manuscript and ciphertext</h2>
+<h2 id="manuscript-and-ciphertext">Manuscript and ciphertext</h2>
 <p>University of Pennsylvania, Kislak Center, LJS 51. <a href="ljs51-book/detail/0084_0042.jpg">Manuscript image 0042</a> · <a href="ljs51-book/detail/0084_0043.jpg">Manuscript image 0043</a></p>
-<dl><dt>Where</dt><dd>f. 19r l.7-13 (image 0042); f. 19v l.1-7 (image 0043)</dd><dt>Signs</dt><dd>145 (by-eye record keys_eye/19r.7.json)</dd><dt>Signs per line in the by-eye record</dt><dd>19r07: 11, 19r08: 10, 19r09: 11, 19r10: 10, 19r11: 10, 19r12: 10, 19r13: 10, 19v01: 11, 19v02: 10, 19v03: 11, 19v04: 12, 19v05: 9, 19v06: 9, 19v07: 11</dd><dt>Word groups in the by-eye record</dt><dd>35</dd><dt>Sign inventory (19r.7)</dt><dd>invented geometric signs: crossed X-man, hourglass/diamond over bars, ring and C-hook, H-like double bar, small numerals-like 3/5/7; dotted stem dividers (2-3 per line, 6 on one line)</dd></dl><h3>Signs in reading order</h3><pre>19r07: d X E8 X E8 | S5 Vh T T | W4 Sl
+<dl><dt>Where</dt><dd>f. 19r l.7-13 (image 0042); f. 19v l.1-7 (image 0043)</dd><dt>Signs</dt><dd>145 (by-eye record keys_eye/19r.7.json)</dd><dt>Signs per line in the by-eye record</dt><dd>19r07: 11, 19r08: 10, 19r09: 11, 19r10: 10, 19r11: 10, 19r12: 10, 19r13: 10, 19v01: 11, 19v02: 10, 19v03: 11, 19v04: 12, 19v05: 9, 19v06: 9, 19v07: 11</dd><dt>Word groups in the by-eye record</dt><dd>35</dd><dt>Sign inventory (19r.7)</dt><dd>invented geometric signs: crossed X-man, hourglass/diamond over bars, ring and C-hook, H-like double bar, small numerals-like 3/5/7; dotted stem dividers (2-3 per line, 6 on one line)</dd></dl><h3>Signs in reading order</h3><pre translate="no">19r07: d X E8 X E8 | S5 Vh T T | W4 Sl
 19r08: Hg | Et Etd Et | Sl Et | Pf X Ul Et |
 19r09: Lam Dm Pf T | X Ul Hg Et | Pf Sl Et
 19r10: Sl Et | Ul Kf Et | Y4 Ar H | Et S3
@@ -31,18 +76,35 @@
 19v05: Dm | Et Dm H Vh Hg | T Sl Et |
 19v06: S5 X Kf Ul | Et Dm Kf Ar Hg |
 19v07: Et Kf Ts Et Y4 E8 | Ul Sl Et Sl Et |</pre>
-<h2>Reading</h2>
-<h3>Full transcription</h3><blockquote lang="ar" dir="rtl">حبيبي وجهه قمر اذا ما تبدا خلته بدرا تماما دعا نصف اسمه لي ثم ابدا الي بنصفه الثاني ملاما ومد شددت ثانيه بحذف لرابعه نفا عني المناما واكسبني قبيل الفجر هما وبعد العصر اعطاني ذماما</blockquote><p>(as enciphered, from the by-eye key in keys_eye/19r.7.json; written copy 19v l.9-12 (l.8 is the compiler&#x27;s fa-halaltuhu line); answered in full)</p>
+<h2 id="reading">Reading</h2>
+<h3>Full transcription</h3><blockquote lang="ar" dir="rtl" translate="no">حبيبي وجهه قمر اذا ما تبدا خلته بدرا تماما دعا نصف اسمه لي ثم ابدا الي بنصفه الثاني ملاما ومد شددت ثانيه بحذف لرابعه نفا عني المناما واكسبني قبيل الفجر هما وبعد العصر اعطاني ذماما</blockquote><p>(as enciphered, from the by-eye key in keys_eye/19r.7.json; written copy 19v l.9-12 (l.8 is the compiler&#x27;s fa-halaltuhu line); answered in full)</p>
 
-<h2>Source records</h2>
+<h2 id="source-records">Source records</h2>
 <p>The corpus transcriptions were made with AI assistance. The source records give the evidence and uncertainties for this cipher.</p>
 <ul>
 <li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0006_0053.md#19r.7">Cipher transcription</a></li>
 <li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0006_0053.md#19r.7">Arabic transcription and textual evidence</a></li>
 <li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/19r.7.json">Sign-by-sign key record or inventory</a></li>
 </ul>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Daniel Bourdeau, “Penn LJS 51, cipher 19r.7”, Cyphersolver, posted 29 November 2026, repository commit 6a8eb1b1f3, https://cyphersolver.com/ljs51-cipher-19r-7.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Penn LJS 51, cipher 19r.7”, Cyphersolver, posted 29 November 2026, repository commit 6a8eb1b1f3, https://cyphersolver.com/ljs51-cipher-19r-7.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-ljs51-cipher-19r-7,
+  author = {Daniel Bourdeau},
+  title = {Penn LJS 51, cipher 19r.7},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 29 November 2026, repository commit 6a8eb1b1f3},
+  url = {https://cyphersolver.com/ljs51-cipher-19r-7.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
 </main>
-<!-- site:footer -->
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Manuscript images: University of Pennsylvania Libraries, LJS 51, via OPenn</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="ljs51-cipher-18r-11.html" rel="prev">&larr; Penn LJS 51, cipher 18r.11 c. 1330–61</a><a href="ljs51-cipher-20r-8-47r-1.html" rel="next">Penn LJS 51, cipher 20r.8+47r.1 c. 1330–61 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+ljs51-cipher-19r-7&amp;page=https%3A%2F%2Fcyphersolver.com%2Fljs51-cipher-19r-7.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
 <script src="site.js" defer></script>
+<script src="site.js?v=7dec399a"></script>
 </body>
 </html>
