@@ -466,10 +466,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "where": "Checked 2-3 Nov 2026 by web searches (Ercole to Ferrante, Murphy, Furlotti, Solmi, Capasso): no edition or decipherment of these letters found. Luzio (1922) describes the copialettere as scattered. Not opened: Murphy, Ruling Peacefully; the Furlotti and Solmi works; Ercole's copialettere at Mantua, which may hold clear minutes. Whether these letters are printed is unknown. Catalogue 1554: three web searches on 2-3 Nov 2026 found no edition or decipherment; no book was opened. 25 Nov 2026 (Aymeloglu): Ercole's confidential register, Biblioteca Apostolica Vaticana, Barb. lat. 5792, has the letter of cc. 174-175 in clear (ff. 5v-8v, 9 January 1544), a contemporary copy and not a decipherment of the Modena sheet; Segre's edition of a register of 1535-36 (Miscellanea di storia italiana XVI, 1913) was opened and has neither letter. No printed edition of either letter found (aymeloglu/vatican-register.md).",
-   "found": "not found",
-   "used": false
+   "exists": "in archive",
+   "where": "Checked 2-3 Nov 2026 by web searches (Ercole to Ferrante, Murphy, Furlotti, Solmi, Capasso): no edition or decipherment of these letters found. Luzio (1922) describes the copialettere as scattered. Not opened: Murphy, Ruling Peacefully; the Furlotti and Solmi works; Ercole's copialettere at Mantua, which may hold clear minutes. Whether these letters are printed is unknown. Catalogue 1554: three web searches on 2-3 Nov 2026 found no edition or decipherment; no book was opened. 25 Nov 2026 (Aymeloglu): Ercole's confidential register, Biblioteca Apostolica Vaticana, Barb. lat. 5792, has the letter of cc. 174-175 in clear (ff. 5v-8v, 9 January 1544), a contemporary copy and not a decipherment of the Modena sheet; Segre's edition of a register of 1535-36 (Miscellanea di storia italiana XVI, 1913) was opened and has neither letter. No printed edition of either letter found (aymeloglu/vatican-register.md). Used (Aymeloglu, 25 Nov 2026): the register gave the values of seven codes (15 mm, 95 pace, 96 guerra, L^6 Re d'Inghilterra, L^22 Stato di Milano, L^54 Granvela; L^30 marchese del Vasto inferred from the May parallels), the date of cc. 174-175, and guided the rereads of both letters after the collation; the words on those codes are counted as probable, not sure. The key's letter table and the shape transcription were made before the register was found.",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
    "images",
@@ -616,6 +616,54 @@
    "kind": "verification",
    "what": "Decrypt audit (research/decrypt_audit): 425 of 2,725 words flagged in eleven texts. Cause found in the audit script, not the records: the line labels (L01, D05 ...) were read as signs in the transcriptions and as letters in the decryptions, which gives one false departure per line; the degree mark of the readings' editorial repairs is not known to the audit. Own check: key.tsv by the rule of scripts/decode.py reproduces the eleven main decryption files line for line except decryption_0103r.txt L11 ([SUA MAESTA] against the now doubtful [?SUA MAESTA]); in the two readings no word outside a degree mark or brackets has a letter the signs do not give. dudout/decryption_0114r_dudout.txt not compared. No file of the key, transcriptions, decryptions or readings changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "sibling key",
+   "what": "Aymeloglu (aymeloglu/): letter table and codes rebuilt independently of WAINUT from cc. 96, 102-105 and 106-110 with their contemporary decipherments (reciprocal half-alphabet swap, figure groups for doubled letters, nulls, word and name codes); aymeloglu/key.tsv gives the source of each value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "transcription",
+   "what": "Aymeloglu: three shape transcriptions of cc. 78r-79r and 174r-175v from line strips, without decoding (AI agents); the first two agree on 93-95% of paired signs, the third settles them and was frozen by SHA-256 before the key was applied (aymeloglu/frozen/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "reading",
+   "what": "Aymeloglu: an AI editor settled each page against the image, changing signs to listed look-alikes where the word needed it; 558 of 7,892 signs depart from the frozen reading, 69 of them marked as supplied (aymeloglu/departures.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "what": "Aymeloglu: blind crop readings by two AI readers with no text: 31 names and numbers, the six ge places (read h, so supplied), and the docket of cc. 78-79 (4 May 1544).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "literature search",
+   "what": "Aymeloglu with OpenAI Codex: Ercole's confidential register, Biblioteca Apostolica Vaticana, Barb. lat. 5792, ff. 5v-8v, has the letter of cc. 174-175 in clear, Mantua, 9 January 1544, with the end missing from the Modena leaf; related letters of 4-5 May for cc. 78-79 (aymeloglu/vatican-register.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "reading",
+   "what": "Aymeloglu with OpenAI Codex: both letters collated with the register and reread; codes 15, 95, 96, L^6, L^22, L^54 valued from it, L^30 inferred.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "what": "Aymeloglu: blind crop sets 3 and 4 on 16 rereads of the May letter and 38 of the January letter, with 7 and 9 controls, crop key committed before the readers reported; 20 words not confirmed moved to supplied or doubtful.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "reading",
+   "what": "Aymeloglu: recount after Daniel Bourdeau's review of PR #979. A word holding any edit of the frozen reading other than a supplied sign, or a code valued from the register, counts as probable: May letter 601 of 779 sure (77.2%), 130 probable; January letter 1,001 of 1,340 sure (74.7%), 276 probable. Both read in part.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -671,7 +719,7 @@
     "who": "aymeloglu",
     "role": "solution",
     "date": "2026-11-25",
-    "note": "catalogue 1556: fuller reading of both letters (aymeloglu/). Second transcription, edition, reading and translation with Claude (Anthropic); register copy found, collated and readings revised with OpenAI Codex. January letter 1,277 of 1,340 word units read (95.3%), May letter 731 of 779 (93.8%)."
+    "note": "catalogue 1556: fuller reading of both letters (aymeloglu/). Second transcription, edition, reading and translation with Claude (Anthropic); register copy found, collated and readings revised with OpenAI Codex. Recounted 29 Nov 2026: January letter 1,001 of 1,340 word units sure (74.7%), 276 probable; May letter 601 of 779 sure (77.2%), 130 probable."
    },
    {
     "who": "aymeloglu",
@@ -802,9 +850,9 @@
     "translation": "aymeloglu/translation_0078_0079.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.938,
+    "read_share": 0.772,
     "summary": "Ercole defends the orders given to the master of the horse for Casale: with the marchese del Vasto too weak to help, they let the French have passage and victuals. He will not lose his nephew's states if he can help it and protests his duty as a vassal. From Mirandola, messer Dominichino reports that the count and Piero Strozzi have six thousand men and wait for the king's commission, and that two strangers have come from Pisa and Livorno, which points to Tuscany.",
-    "note": "A second transcription and reading, made without WAINUT's files. 731 of 779 word units are read with nothing supplied or doubtful (93.8%); 29 have a supplied letter, 11 a doubtful sign or an inferred code, 8 are unread. Ten readings that a blind reading of the signs did not confirm are among the supplied. No reading_review: that is the reviewer's."
+    "note": "A second transcription and reading, made without WAINUT's files. 601 of 779 word units are sure (77.2%); 130 more are probable, marked `word*`: they hold a sign an AI editor or reread changed from the frozen shape reading to a look-alike or otherwise (aymeloglu/departures.tsv), or a code valued from the register. 29 have a supplied letter, 11 a doubtful sign or an inferred code, 8 are unread. With the probable words 731 (93.8%). Ten readings that a blind reading of the signs did not confirm are among the supplied. Word division in the decryption is editorial. No reading_review: that is the reviewer's."
    },
    {
     "doc": [
@@ -820,9 +868,9 @@
     "contemporary": "aymeloglu/vatican-register.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.953,
+    "read_share": 0.747,
     "summary": "Ercole's reports on the Pope's dealings with France have been ill received by the Emperor's ministers, and he asks Ferrante whether his informant is being duped. The informant relays the Pope's protest to the Emperor over his alliance with the Lutherans and the king of England, the Emperor's short answer, Farnese's wasted mission, the Pope's leaning to the French king and his double dealing with the Emperor. Ercole then asks help for cardinal Salviati, whose revenues in the State of Milan are to be sequestered, thanks Granvelle and Ferrante, and passes on the count of Mirandola's answer. The leaf breaks off; the register has the rest.",
-    "note": "A second transcription and reading of all four pages, made without WAINUT's files, then collated with the register copy in Barb. lat. 5792. 1,277 of 1,340 word units are read with nothing supplied or doubtful (95.3%, four over the bar; seven of them are codes valued from the register); 42 have a supplied letter, 11 a doubtful sign, 10 are unread. Ten rereads that a blind reading of the signs did not confirm are among the supplied. Entered as read in part until a reviewer has read it. No reading_review: that is the reviewer's."
+    "note": "A second transcription and reading of all four pages, made without WAINUT's files, then collated with the register copy in Barb. lat. 5792. 1,001 of 1,340 word units are sure (74.7%); 276 more are probable, marked `word*`: they hold a sign an AI editor or reread changed from the frozen shape reading (aymeloglu/departures.tsv), or a code valued from the register (95, 96, L^6, L^22, L^54, 15). 42 have a supplied letter, 11 a doubtful sign, 10 are unread. With the probable words 1,277 (95.3%). Ten rereads that a blind reading of the signs did not confirm are among the supplied. Word division in the decryption is editorial. No reading_review: that is the reviewer's."
    },
    {
     "doc": "ercole-c103",
