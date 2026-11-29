@@ -1513,7 +1513,7 @@ if __name__ == '__main__':
     meta = [dict(slug=p['slug'], label=plain(p['label']), title=plain(p['title']), y=p['y'], st=p['st'], stt=plain(p['stt']),
                  **({'m': M.KEY[p['method']]} if p.get('method') in M.KEY else {}),
                  **({'people': [{k: q[k] for k in ('role', 'name', 'img')} for q in PORTRAITS[p['slug']]]} if PORTRAITS.get(p['slug']) else {}))
-            for p in PAGES if p['slug'] not in SURVEYS]
+            for p in PAGES if p['slug'] not in SURVEYS or p['slug'] == 'ljs51corpus']
     (HERE / 'pages.json').write_text(json.dumps(meta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     sys.path.insert(0, str(HERE.parent / 'tools')); import atlas_places    # atlas letters from profile routes/places
     print('atlas: %d letters from profiles (%d new places)' % atlas_places.sync({m['slug']: m for m in meta}))
