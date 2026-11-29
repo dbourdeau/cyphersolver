@@ -60,14 +60,14 @@
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">An unsigned Polish letter written wholly in 23 composite sign groups was broken from its ciphertext alone and reads as news of Swedish war preparations and advice on guarding the sea side.</p>
 <p class="meta">Brice Dudout &middot; posted <time datetime="2026-10-30">30 October 2026</time> &middot; updated <time datetime="2026-11-24">24 November 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (94% of cipher tokens valued, not the word count)</p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#dudout">Brice Dudout</a> (solution)</p><!-- /credits -->
-<div class="seal solved" aria-hidden="true"><span class="long">ciphertext-only</span></div>
+<div class="seal partial" aria-hidden="true"><span class="long">ciphertext-only</span></div>
 </section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letter">The letter</a><a href="#cipher">The cipher</a><a href="#method">How the key was found</a><a href="#reading">The reading</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (94% of cipher tokens valued, not the word count)</span></p>
 <dl>
   <dt>The letter</dt><dd>An unsigned letter in Polish, dated &ldquo;Ultima Julij A&deg; 1662&rdquo; in clear at the head, two pages, to a lord addressed as &ldquo;MM Pan&rdquo;. The writer is in a region &ldquo;towards the sea&rdquo; where the Elector of Brandenburg is expected.</dd>
   <dt>Where</dt><dd>Krak&oacute;w, Archiwum Narodowe, Archiwum Sanguszk&oacute;w, teka 134/8; DECODE R7513. Catalogue no. 443 here.</dd>
@@ -121,8 +121,9 @@ You yourself, [&hellip; my Lord,] take care of your health, and do not believe e
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
-<h3>Anonymous letter, 31 July 1662, front and reverse</h3>
+<h3>Anonymous letter, 31 July 1662, front and reverse <span class="st partial">read in part</span></h3>
 <p>News from Riga and Hamburg that the Swedes are arming and have ordered prayers and a fast for the third time, a sure sign of war; advice not to leave the side towards the sea bare, since it is far from Lwów to Gdańsk; the Elector will surely come in August.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (94% here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/asang1662/transcription.txt">transcription.txt</a></p><pre translate="no"># Kraków, Archiwum Narodowe, Archiwum Sanguszków, teka 134/8: anonymous letter, &quot;Ultima Julij A° 1662&quot; (31 July 1662).
 # DECODE R7513 (https://de-crypt.org/decrypt-web/RecordsView/7513); images not included (DECODE terms).
 # One composite sign group = one code letter A-W (see signs.md). &quot;.&quot; and &quot;,&quot; = the cipher&#x27;s own punctuation; &quot;?&quot; = group under an ink blot.
@@ -307,13 +308,13 @@ You yourself, [… my Lord,] take care of your health, and do not believe every 
 <p class="muted">Folder: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/asang1662">targets/asang1662/</a> (notes, transcription, signs, key, decryption, reading and translation, as contributed by Brice Dudout).</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Brice Dudout, “Anonymous letter in the Sanguszko archive, 31 July 1662”, Cyphersolver, posted 30 October 2026, updated 24 November 2026, repository commit b9a5e7fd7c, https://cyphersolver.com/asang1662.html.</p>
-<p class="citebtns"><button type="button" data-copy="Brice Dudout, “Anonymous letter in the Sanguszko archive, 31 July 1662”, Cyphersolver, posted 30 October 2026, updated 24 November 2026, repository commit b9a5e7fd7c, https://cyphersolver.com/asang1662.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-asang1662,
+<p class="citetext">Brice Dudout, “Anonymous letter in the Sanguszko archive, 31 July 1662”, Cyphersolver, posted 30 October 2026, updated 24 November 2026, repository commit a3a84a8eda, https://cyphersolver.com/asang1662.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout, “Anonymous letter in the Sanguszko archive, 31 July 1662”, Cyphersolver, posted 30 October 2026, updated 24 November 2026, repository commit a3a84a8eda, https://cyphersolver.com/asang1662.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-asang1662,
   author = {Brice Dudout},
   title = {Anonymous letter in the Sanguszko archive, 31 July 1662},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 30 October 2026, updated 24 November 2026, repository commit b9a5e7fd7c},
+  note = {posted 30 October 2026, updated 24 November 2026, repository commit a3a84a8eda},
   url = {https://cyphersolver.com/asang1662.html}
 }">Copy BibTeX</button></p>
 </details>
