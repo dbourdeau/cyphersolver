@@ -298,15 +298,9 @@ def _toks(s):
     return set(re.findall(r'[a-z]{4,}|\d{4}', s))
 
 def manifest_titles():
-    """slug -> 'title label' of its PAGES entry (the text the page head must agree with)."""
-    s = uncommented(read(HERE / '_manifest.py'))
-    starts = [(m.start(), m.group(1)) for m in re.finditer(r"dict\(slug='([a-z0-9-]+)'", s)]
-    out = {}
-    for i, (a, slug) in enumerate(starts):
-        entry = s[a:starts[i + 1][0] if i + 1 < len(starts) else len(s)]
-        bits = [m.group(1) for m in re.finditer(r"\b(?:title|label)='((?:[^'\\]|\\.)*)'", entry[:2500])]
-        out[slug] = ' '.join(bits)
-    return out
+    """Return the title and label for every page in the published manifest."""
+    from _manifest import PAGES
+    return {entry['slug']: ' '.join((entry.get('title') or '', entry.get('label') or '')) for entry in PAGES}
 
 def page_heads():
     """slug -> (<title>, <h1>, page) of every docs/*.html page."""
