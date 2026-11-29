@@ -22,7 +22,7 @@
     "by": "llm from images",
     "source": "Penn IIIF, 2343 px",
     "image_quality": "good",
-    "notes": "Cups split (plain / toothed); two missed signs added (90 signs)"
+    "notes": "Cups split (plain / toothed), counted 2 of 3 after the blind human check (plate 112); two missed signs added (90 signs)"
    }
   },
   {
@@ -52,6 +52,16 @@
     "plaintext matching"
    ],
    "what": "Shape re-reading at 3x of the sign classes listed as breaking in keys_eye/REPORT.md (Bourdeau). Two plate readings: reader A Claude Opus 5.5 (not blind), reader B Claude Opus blind (images only); only concordant changes counted. Consistency over repeated shapes, 8 chains: 461/479 (96.2%) -> 471/477 (98.7%); 24v.6 88.2% -> 97.3%, 33r.4 96.3% -> 97.6%, 101r.2 95.4% -> 100%, 103v.2 96.0% -> 98.0%; 81r.5/59r.2/88v.10 unchanged; 92r.10 group read كئيب (variant). No held-out portion: descriptive, not a validation.",
+   "result": "partial",
+   "by": "dudout"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "observation",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Blind shape check by a human (Brice Dudout, plate 112): 10 target questions + 3 hidden controls (3/3), rule and expected answers hashed before the vignettes. 2-of-3 rule (reader A, reader B, Brice), at least one blind vote. Confirms the three lam-alif forms (24v.6), the hourglass and the ت-triangle (33r.4), the ه/ح split (101r.2); restores the toothed cup = ي in فجي and الحاجري (33r.4, with hesitation); keeps Daniel's reading of the third sign of 103v.2 l.6. Consistency over repeated shapes, 8 chains: 471/477 (98.7%) -> 473/477 (99.2%); 33r.4 97.6% -> 100%. Descriptive, not a validation.",
    "result": "partial",
    "by": "dudout"
   }
