@@ -1,6 +1,6 @@
 # 容密 (Rongmi), 14 numeric telegrams of June-July 1916 (Huang Xing's circle, Tokyo <-> Shanghai), JACAR
 
-Status: read (Brice Dudout, Wenmi, published 19 Oct 2026; 14 telegrams, 1306 cipher groups: 1198 certain, 55 probable, 48 unresolved, 6 illegible; 95.9% read as sense).
+Status: read in part (Brice Dudout, Wenmi, published 19 Oct 2026). The strict count is 1,198 of 1,306 cipher groups (91.7%), with 6 of 14 telegrams below the reading threshold.
 
 Contributed by Brice Dudout (Wenmi, https://bdudout.github.io/wenmi/ ; repository https://github.com/bdudout/wenmi, CC BY 4.0), with Claude Opus 5.5 agents. Published on the Wenmi site: https://bdudout.github.io/wenmi/en/rongmi.html (key, telegrams,
 translations), with the article https://bdudout.github.io/wenmi/en/juin1916.html and the method page
