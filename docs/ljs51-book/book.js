@@ -12,9 +12,10 @@ import { OrbitControls } from 'three/addons/OrbitControls.js';
 
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
-if (EMBED) document.body.classList.add('embed');
-const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
-const cutMeshes = await (await fetch('leaf-meshes.json')).json();
+const moduleUrl = new URL(import.meta.url);
+const assets = new URL('./', moduleUrl);
+const pages = await (await fetch(new URL('pages.json', assets))).json();   // 225 images; the last is the spine
+const cutMeshes = await (await fetch(new URL('leaf-meshes.json', assets))).json();
 const spineImg = pages.pop();
 const N = pages.length / 2;                                // 112 leaves; 0 and N-1 are the boards
 const leaves = [];
@@ -46,7 +47,7 @@ for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
 const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front board)
 
 // ---- renderer ------------------------------------------------------------------------------
-const host = document.getElementById('book3d') || document.body;
+const host = document.getElementById('book3d');
 const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
@@ -80,13 +81,13 @@ if (EMBED) {
   table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
   scene.add(table);
 } else {
-  const { furnishLibrary } = await import('./library.js');
+  const { furnishLibrary } = await import('./library.js' + moduleUrl.search);
   furnishLibrary(scene, renderer, maxAniso);
 }
 const book = new THREE.Group(); scene.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
-const loader = new THREE.TextureLoader();
+const loader = new THREE.TextureLoader().setPath(assets.href);
 const texCache = new Map();
 let onFirst = () => { const l = document.getElementById('loading'); if (l) { l.style.opacity = 0; setTimeout(() => l.remove(), 600); } onFirst = () => {}; };
 function tex(id, mirrored) {
@@ -668,6 +669,7 @@ function updateUI() {
 $('fwd').onclick = forward; $('back').onclick = backward;
 slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
+  if (e.defaultPrevented || e.target.closest?.('#book-site')) return;
   if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
   else if (e.key === 'ArrowRight') { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
@@ -759,7 +761,7 @@ function resize() {
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
 }
-new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
+new ResizeObserver(resize).observe(host);
 resize(); resetView();
 window.__b = { camera, controls, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
 

@@ -12,9 +12,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   scene.position.set(7.1,-4.15,-20.4);
   world.add(scene);
   const manager=new THREE.LoadingManager();
-  const loader=new THREE.TextureLoader(manager);
+  const loader=new THREE.TextureLoader(manager).setPath(new URL('./zahiriyya/', import.meta.url).href);
   function texture(file) {
-    const map = loader.load('zahiriyya/' + file + '.jpg');
+    const map = loader.load(file + '.jpg');
     map.colorSpace = THREE.SRGBColorSpace;
     map.anisotropy = anisotropy;
     return map;

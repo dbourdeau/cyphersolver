@@ -542,6 +542,22 @@ SEARCH_HTML = (
     '    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>\n'
     '  </div>\n</div>')
 
+def site_navigation(s, slug):
+    nav = nav_html(slug)
+    s = re.sub(r'\n?<div class="search" id="search".*?</div>\n</div>', '', s, count=1, flags=re.S)
+    if '<!-- site:nav -->' in s:
+        return s.replace('<!-- site:nav -->', nav, 1)
+    return re.sub(r'<header class="nav">.*?</header>|<nav class="nav">.*?</nav>', lambda m: nav, s, count=1, flags=re.S)
+
+def build_library():
+    path = HERE / 'ljs51-book' / 'index.html'
+    s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
+    s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
+    scripts = (path.with_name(name).read_bytes().replace(b'\r\n', b'\n') for name in ('book.js', 'library.js'))
+    version = hashlib.sha1(b''.join(scripts)).hexdigest()[:8]
+    s = re.sub(r'src="ljs51-book/book\.js(?:\?v=[^"]*)?"', f'src="ljs51-book/book.js?v={version}"', s)
+    path.write_text(s, encoding='utf-8')
+
 # ---------------------------------------------------------------------------
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.
 # The second list is read from ../README.md, whose Results tables are the ledger every session keeps: a row whose
@@ -1124,10 +1140,7 @@ def process(path):
     page = next((p for p in PAGES if p['slug'] == slug), None)
     if page and '<section class="hero">' not in s:
         print(f'  note: {slug}.html has no hero section (kicker, title, byline); every write-up has one')
-    nav = nav_html(slug)
-    s = re.sub(r'\n?<div class="search" id="search".*?</div>\n</div>', '', s, count=1, flags=re.S)
-    if '<!-- site:nav -->' in s: s = s.replace('<!-- site:nav -->', nav, 1)
-    else: s = re.sub(r'<header class="nav">.*?</header>|<nav class="nav">.*?</nav>', lambda m: nav, s, count=1, flags=re.S)
+    s = site_navigation(s, slug)
     s = re.sub(r'(</div></header>)(\s*</div></header>)+', r'\1', s)      # stray closers left by an earlier build
     foot = footer_html(slug)
     if '<!-- site:footer -->' in s: s = s.replace('<!-- site:footer -->', foot, 1)
@@ -1485,6 +1498,7 @@ if __name__ == '__main__':
     import _contributors_page as CP
     (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
     done =[process(p) for p in sorted(HERE.glob('*.html'))]
+    build_library()
     C.build_solve_pages()                       # docs/solve/<id>.html take the nav and footer from the built catalogue.html
     print('further pages:', F.build_pages(PAGES))   # docs/further/<slug>.html, likewise from the built further.html
     save_dates(DATES)

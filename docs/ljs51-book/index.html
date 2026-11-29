@@ -3,53 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
 <title>LJS 51 in 3D: Collection of alphabets and encoded correspondence</title>
+<link rel="stylesheet" href="style.css?v=18ff2458">
+<script>
+  document.documentElement.classList.add('js');
+  if (new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');
+</script>
 <style>
-  :root { --ink:#efe6d4; --dim:#a99f8c; --panel:rgba(20,17,14,.78); --line:rgba(239,230,212,.16); --accent:#d9a65a; }
-  * { box-sizing:border-box; }
-  html,body { margin:0; height:100%; background:#14110e; color:var(--ink);
-    font:14px/1.4 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; overflow:hidden; }
-  canvas { display:block; touch-action:none; }
-  header { position:fixed; top:14px; left:16px; right:16px; display:flex; justify-content:space-between;
-    align-items:flex-start; gap:16px; pointer-events:none; }
-  header { padding:10px 13px; border-radius:6px; background:linear-gradient(90deg,rgba(19,16,13,.88),rgba(19,16,13,.64)); }
-  details { margin-top:4px; max-width:540px; } summary { cursor:pointer; }
-  header .t { pointer-events:auto; }
-  h1 { margin:0; font-size:17px; font-weight:600; letter-spacing:.01em; }
-  .sub { color:var(--dim); font-size:12.5px; margin-top:2px; }
-  .sub a { color:var(--dim); }
-  .help { color:var(--dim); font-size:12px; text-align:right; pointer-events:auto; max-width:300px; }
-  #bar { position:fixed; left:50%; bottom:16px; transform:translateX(-50%); width:min(760px,calc(100% - 24px));
-    background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 14px 12px;
+  html,body { height:100%; overflow:hidden; }
+  body { display:flex; flex-direction:column; }
+  #book-site { flex:none; }
+  #book-viewer { --book-ink:#efe6d4; --book-dim:#a99f8c; --book-line:rgba(239,230,212,.16);
+    position:relative; flex:1; min-height:0; width:100%; max-width:none; margin:0; padding:0;
+    background:#14110e; color:var(--book-ink); color-scheme:dark;
+    font:14px/1.4 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; }
+  #book3d { position:absolute; inset:0; }
+  #book3d canvas { display:block; touch-action:none; }
+  .book-heading { position:absolute; top:14px; left:16px; right:16px; display:flex; justify-content:space-between;
+    align-items:flex-start; gap:16px; pointer-events:none; padding:10px 13px; border-radius:6px;
+    background:linear-gradient(90deg,rgba(19,16,13,.88),rgba(19,16,13,.64)); }
+  .book-heading details { margin-top:4px; max-width:540px; }
+  .book-heading summary { cursor:pointer; }
+  .book-heading .t { pointer-events:auto; }
+  .book-heading h1 { margin:0; font-family:inherit; font-size:17px; font-weight:600;
+    line-height:1.4; letter-spacing:.01em; color:var(--book-ink); }
+  .book-heading .sub { color:var(--book-dim); font-size:12.5px; margin-top:2px; }
+  .book-heading .sub a { color:var(--book-dim); }
+  .book-heading .help { color:var(--book-dim); font-size:12px; text-align:right; pointer-events:auto; max-width:300px; }
+  #bar { position:absolute; left:50%; bottom:16px; transform:translateX(-50%); width:min(760px,calc(100% - 24px));
+    background:rgba(20,17,14,.78); border:1px solid var(--book-line); border-radius:12px; padding:10px 14px 12px;
     backdrop-filter:blur(8px); }
   #labels { display:flex; justify-content:space-between; font-size:13px; margin-bottom:8px; min-height:18px; }
-  #labels span { color:var(--ink); } #labels em { color:var(--dim); font-style:normal; }
-  .row { display:flex; align-items:center; gap:10px; }
-  button { font:inherit; font-size:13px; color:var(--ink); background:rgba(239,230,212,.07);
-    border:1px solid var(--line); border-radius:8px; padding:6px 11px; cursor:pointer; white-space:nowrap; }
-  button:hover { background:rgba(239,230,212,.14); } button:disabled { opacity:.35; cursor:default; }
-  input[type=range] { min-width:24px; flex:1; accent-color:var(--accent); }
-  #loading { position:fixed; inset:0; display:grid; place-items:center; color:var(--dim); pointer-events:none;
+  #labels span { color:var(--book-ink); } #labels em { color:var(--book-dim); font-style:normal; }
+  #bar .row { display:flex; align-items:center; gap:10px; }
+  #bar button { font:inherit; font-size:13px; letter-spacing:normal; margin:0; color:var(--book-ink);
+    background:rgba(239,230,212,.07); border:1px solid var(--book-line); border-radius:8px;
+    padding:6px 11px; cursor:pointer; white-space:nowrap; }
+  #bar button:hover { background:rgba(239,230,212,.14); transform:none; box-shadow:none; }
+  #bar button:disabled { opacity:.35; cursor:default; }
+  #slider { min-width:24px; flex:1; accent-color:#d9a65a; }
+  #loading { position:absolute; inset:0; display:grid; place-items:center; color:var(--book-dim); pointer-events:none;
     transition:opacity .5s; }
-  .ez { display:none; }
-  body.embed header, body.embed #libraryView { display:none; }
-  body.embed .ez { display:inline-block; }
-  body.embed #bar { bottom:10px; padding:8px 10px 10px; }
-  @media (max-width:640px){ .help{display:none} #labels{font-size:12px} button{padding:6px 8px} }
+  #bar .ez { display:none; }
+  .embed #book-site, .embed .book-heading, .embed #libraryView { display:none; }
+  .embed #bar .ez { display:inline-block; }
+  .embed #bar { bottom:10px; padding:8px 10px 10px; }
+  @media (max-width:900px){ #book-site .nav.open .links { max-height:calc(100dvh - 5rem); overflow-y:auto; } }
+  @media (max-width:640px){ .book-heading .help{display:none} #labels{font-size:12px} #bar button{padding:6px 8px} }
 </style>
 <script type="importmap">
-{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/" } }
+{ "imports": { "three": "./ljs51-book/vendor/three.module.min.js", "three/addons/": "./ljs51-book/vendor/" } }
 </script>
 </head>
 <body>
-<header>
+<div id="book-site">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary>Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+</div>
+<main id="book-viewer">
+<div id="book3d"></div>
+<header class="book-heading">
   <div class="t">
     <h1>LJS 51 · Collection of alphabets and encoded correspondence</h1>
     <div class="sub">Arabic manuscript, read right to left · photographs:
       <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html" target="_blank" rel="noopener">University of Pennsylvania Libraries, OPenn</a> (public domain)</div>
     <details class="sub"><summary>Damascus · About the setting</summary>
       The Ẓāhirīya Library as photographed in Damascus in 1899. The glass-fronted cases, plinth and patterned niche wall follow Figure 5 on p. 111 of <i>The Damascus Fragments</i>. The photograph belongs to the Max Freiherr von Oppenheim-Stiftung, Cologne. The desk, side aisles, reverse-wall shelves and lighting extend beyond the photograph. Their arrangement and the material colors are interpretive. LJS 51 is placed here for viewing.
-      <a href="https://www.opendata.uni-halle.de/bitstream/1981185920/110586/1/BTS_140_Damascus_Fragments.pdf#page=113" target="_blank" rel="noopener">1899 photograph</a> · <a href="?open=4&amp;view=figure5">Match the camera angle</a></details>
+      <a href="https://www.opendata.uni-halle.de/bitstream/1981185920/110586/1/BTS_140_Damascus_Fragments.pdf#page=113" target="_blank" rel="noopener">1899 photograph</a> · <a href="ljs51-book/index.html?open=4&amp;view=figure5">Match the camera angle</a></details>
   </div>
   <div class="help">Drag a page to turn it, or click it. Drag the background to orbit, scroll to zoom.
     Keys: ← forward, → back.</div>
@@ -67,7 +114,11 @@
     <button id="reset" title="Reset the camera">Reset</button>
   </div>
 </div>
-
-<script type="module" src="book.js"></script>
+</main>
+<script>
+  if (document.documentElement.classList.contains('embed')) document.getElementById('book-site').remove();
+</script>
+<script src="site.js?v=18ff2458"></script>
+<script type="module" src="ljs51-book/book.js?v=60bcd3c1"></script>
 </body>
 </html>
