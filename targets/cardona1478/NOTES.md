@@ -80,12 +80,12 @@ and does not change it.
 
 ## Remaining gaps
 
-- L01-L04: turmentat (the two readers differ on one sign), castelvi, tran?o (one sign illegible), sab, acor..n,
+- blocker: no-key-material; L01-L04: turmentat (the two readers differ on one sign), castelvi, tran?o (one sign illegible), sab, acor..n,
   sat, torgar, e, alguns: signs with no value in the tested key (fbar, qbar, 8, pdd, dl, o) and one illegible sign.
-- L06-L08: son, offici, gran, carrec, pagat, camarasa (an extra hatched sign), florins: signs b, b6, 2, 7 and mx
+- blocker: no-key-material; L06-L08: son, offici, gran, carrec, pagat, camarasa (an extra hatched sign), florins: signs b, b6, 2, 7 and mx
   give values that do not fit here; perhaps signs the readers merged.
-- L10 and L15: the first sign of the line (tloop) has no value; L15 ends in three unread signs.
-- "Camarasa" decodes "camarata" each time: sign s is t everywhere else (dit, iusticia, reportaria).
+- blocker: no-key-material; L10 and L15: the first sign of the line (tloop) has no value; L15 ends in three unread signs.
+- blocker: no-key-material; "Camarasa" decodes "camarata" each time: sign s is t everywhere else (dit, iusticia, reportaria).
 
 ## Values proposed after the test (not covered by it)
 
@@ -94,11 +94,21 @@ agree, but they were set after the measurement and need a new passage to be test
 
 ## Transcription doubts
 
+- L02 #5 and L03 #31–32: read: uncertain; checked: image and independent transcription in the two reader logs, decode in reading_words.tsv. The sign underlying the hole has no tested value.
+- L07–L17 dipping marks, the hatched L08 #5 and L15 tail: read: probable or open; checked: image, independent transcription and decode as documented by the two readers and the cold check. The alternative readings remain in the sign notes.
+
 The readers' own notes are in `transcription/reader1_NOTES.md` and `reader2_NOTES.md`. Main points: the dipping
 starts of L07, L10, L11, L12, L14, L15 and L17; L02 #5 illegible; L08 #5 a hatched m; L03 #31-32 and L15 #32-34;
 b/b6 and 7/7bar may be one sign each; L12 u against v in the same run elsewhere.
 
 ## Escalation
+
+- [x] siblings: no second letter using this key was found in C_CRAR/000001.
+- [x] clear-pages: the recto carries the glosses and the verso the address and docket.
+- [x] known-keys: the comparable 0024 letter uses a different system, as documented below.
+- [x] print: the prior-work search and the distinction from the published 0024 reading are recorded below.
+- [x] key-rebuild: five additional values proposed after the test are listed above.
+- [x] retry: the cold check traced supplied letters and disputed signs back to the decode and revised the word ledger.
 
 The values after the test, and the holes in L01-L08, would be settled by a better image or by another letter of
 Cardona's in the same cipher (none found in C_CRAR/000001).

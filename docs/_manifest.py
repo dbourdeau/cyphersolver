@@ -69,11 +69,13 @@ PAGES = [
          blurb='Seven undated cipher letters in the Sforza archive in Milan, written from Sarzana about messer Ludovico, Tomasino and Corsica. A homophonic key of about 35 signs was recovered here from one letter alone and read the other six unchanged; the letters read as Italian sentences with a few open words (0.897 measured).',
          quote='&ldquo;meser Ludovico e Tomasino sono in molte diferentie&rdquo;',
          rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, via DECODE (images not republished)'),
+    dict(slug='cardona1478', label='Cardona to John II of Aragon', year='1478', y=1478, place='Trapani', st='partial', stt='read in part', title='A glossed accusation in Cardona’s letter (1478)', blurb='Cardona tells the king about an interrogation, discusses Don Gismundo’s poverty and invokes the king’s justice.', quote='67 of 103 cipher words', rights='Text edition. See the archival references in the sources.'),
     dict(slug='mazzinghi1478', label='Mazzinghi to the Medici 1479', year='1478&ndash;79', y=1478.8, place='Rome &rarr; Florence', st='partial', stt='read in part',
          title='Giovanni Mazzinghi and an unsigned writer to the Medici, Rome, January 1478 (1479)',
          blurb='Two bare cipher letters from Rome to the Medici in the winter after the Pazzi conspiracy, the first of them warning of a bull annulling the Church&rsquo;s privileges and of a plot named by two Pistoiese. The key was fitted on the contemporary decipherment of a sibling letter and checked by an independent ciphertext-only break: 76.1% of 1,647 signs read, the key partial.',
          quote='&ldquo;aiutatevi l&rsquo;occhio, ch&eacute; ogni cosa fanno per la vostra fine&rdquo;',
          rights='Letters: Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXXIX 142 and CXXXVII 252; key and reading by Daniel Bourdeau with Claude agents'),
+    dict(slug='pandolfini1482', label='Pandolfini to Lorenzo de’ Medici', year='1483', y=1483, place='Rome', st='partial', stt='read in part', title='Keeping negotiations open from Rome (1483)', blurb='Pierfilippo Pandolfini advises Lorenzo de’ Medici to keep talks alive while pressing for publication of a papal bull. Two dispatches preserve the argument in different degrees of detail.', quote='213 of 441 cipher words', rights='Text edition. See the archival references in the sources.'),
     dict(slug='buda1490', label='Maffeo to Bak&oacute;cz 1490', year='1490', y=1490.91, place='Milan &rarr; Buda', st='partial', stt='read in part',
          title='Maffeo da Treviglio to Tam&aacute;s Bak&oacute;cz, 30 November 1490',
          blurb='A four-page Latin cipher letter on the Sforza marriage alliance with the new king of Hungary, with the dowry raised from 150,000 to 200,000 ducats. Harrison Bornstein recovered the key from the clear minute kept in Milan and read 561 of 624 words (89.9%), under the 95% bar.',
@@ -81,6 +83,7 @@ PAGES = [
          rights='Letter: Hungarian National Archives, DL 46150, via Hungaricana; reading by Harrison Bornstein (PR #199)'),
     dict(slug='claver1497', footer_date='November 2026', label='Juan Claver to the Catholic Monarchs', year='19 June 1497', y=1497, place='Milan', st='solved', stt='read',
          title='Juan Claver to the Catholic Monarchs', blurb='Claver relays reports of troops leaving Burgundy after the archduke sought French support.', quote='', rights='Archive images linked in Sources'),
+    dict(slug='spinelli1512', label='Spinelli to Pedro de Urrea', year='1512', y=1512, place='Venice', st='partial', stt='read in part', title='News from Venice after Ravenna (1512)', blurb='In two letters dated the same day, Giovanni Battista Spinelli reports on the Venetian council, dealings with the pope and the military losses after Ravenna.', quote='62/83 and 70/81 cipher words', rights='Text edition. See the archival references in the sources.'),
     dict(slug='adrian1520', label='Adrian of Utrecht to Charles V 1520', year='1520', y=1520.69, place='Valladolid &rarr; Charles V', st='solved', stt='key from external plaintext',
          title='Adrian of Utrecht to Charles V, 9 September 1520',
          blurb='Six cipher lines in the regent of Castile&rsquo;s letter during the Comuneros revolt, printed in 1897 without them as not translatable. Brice Dudout rebuilt the Cardinal&rsquo;s dotted trigraph code from his other letters, validated it on a fresh pair (0.882 of characters), and read the paragraph: 43 of 46 words.',
@@ -116,6 +119,7 @@ PAGES = [
          blurb='Ferdinand I&rsquo;s resident at the Porte, Giovanni Maria Malvezzi, sent Vienna an enciphered Latin copy of three letters of Henry II to Suleiman, among them the credence for the sieur d&rsquo;Huyson, with his own Italian notes (HHStA T&uuml;rkei I 7-2-18). Brice Dudout deciphered it with Malvezzi&rsquo;s alphabet from DECODE R367/R386, calibrated on a sibling copy against its decipherment of the time and tested blind on a letter of 1550: about 97.5% of some 1,550 word groups. Henry asks the Sultan to have the Swiss included in the truce with Charles V and Ferdinand, warns against the Cr&eacute;py articles slipped into the Emperor&rsquo;s ratification, and asks for the Ottoman fleet.',
          quote='&ldquo;tunc michi scripsit literas lusorias et ridicolas&rdquo;',
          rights='&Ouml;sterreichisches Staatsarchiv, HHStA StAbt T&uuml;rkei I 7-2-18; no image reproduced'),
+    dict(slug='sfondrati1583', label='Terranova to Paolo Sfondrati', year='1583', y=1583, place='Milan', st='partial', stt='read in part', title='What Milan told its ambassador in Savoy (1583)', blurb='The governor of Milan sent Paolo Sfondrati news and instructions about Turin, Asti and negotiations involving French noblemen. An October companion letter tests how far the cipher key travels.', quote='1,400 of 1,964 cipher words', rights='Text edition. See the archival references in the sources.'),
     dict(slug='dresdenj345', label='Dresden cipher recipes', year='1596–1700 (manuscript catalogue)', y=1650, place='Dresden manuscript', st='partial', stt='read in part',
          title='Dresden cipher recipes', blurb='Two German recipes, a cure for leprosy and a way of writing in the sun, in a symbol alphabet that the manuscript copies on the facing leaf.', quote='', rights='Archive images linked in Sources', footer_date='November 2026'),
     dict(slug='philadelphia10a132', label='Latin conjuration in MS 10a 132', year='c. 1550', y=1550, place='Philadelphia manuscript', st='partial', stt='read in part',
@@ -1632,6 +1636,7 @@ PAGES = [
          rights='Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21, I/9/26, I/9/27, I/9/28, I/9/29 (R0003582, R0003635, R0003636, R0003637, R0003653), via Riksarkivet IIIF; despatch and key by the project, the 1741 pages, the Khan&rsquo;s letter and Lit. B by WAINUT'),
     dict(slug='meza1901', footer_date='November 2026', label='Meza Salinas to Bernardo Reyes', year='12 October 1901', y=1901, place='Mexico', st='solved', stt='read',
          title='Meza Salinas to Bernardo Reyes', blurb='Meza Salinas warns Bernardo Reyes that the Flores Magón brothers plan to distribute a pamphlet.', quote='', rights='Archive images linked in Sources'),
+    dict(slug='ornelas1914', label='Ornelas to González Garza', year='1914', y=1914, place='Ciudad Juárez', st='read', stt='read', title='Was Villa coming to Ciudad Juárez? (1914)', blurb='On 24 August 1914 General Tomás Ornelas asked Federico González Garza whether a newspaper rumour about Villa’s arrival was true. One defective cipher group interrupts the courtesy formula.', quote='23 of 24 cipher words', rights='Text edition. See the archival references in the sources.'),
     dict(slug='carranza1915', label='Carranza telegrams 1915', year='1915', y=1915.4, place='Veracruz &rarr; generals and agents', st='partial', stt='key from the ciphertext',
          title='Carranza&rsquo;s coded telegrams from Veracruz, May and June 1915',
          blurb='Ten coded telegrams of Venustiano Carranza&rsquo;s headquarters to generals and buying agents, listed as open with no content on the CEHM cards: orders on ammunition, money and rifles, which the contributor places in the war against Villa. Six use number keys that run four times through the alphabet from varying start letters, four use swapped letter pairs; Prabal Gupta reports finding the keys from the ciphertext alone. The key family may already be in print.',
@@ -3933,3 +3938,8 @@ with Path(__file__).with_name('_ljs51_writeups.json').open(encoding='utf-8') as 
         IMAGES[entry['slug']] = None
 
 IMAGES['tsk2423'] = ('tsk2423_inscription.png', 'Two lines of Judeo-Arabic beside the diagram on the reverse, rotated for reading', 'Jewish Theological Seminary, ENA 3211.2, verso')
+IMAGES['cardona1478'] = None
+IMAGES['spinelli1512'] = None
+IMAGES['pandolfini1482'] = None
+IMAGES['sfondrati1583'] = None
+IMAGES['ornelas1914'] = None

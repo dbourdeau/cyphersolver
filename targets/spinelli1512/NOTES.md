@@ -86,11 +86,11 @@ and does not change it.
 
 ## Remaining gaps
 
-- Sign o gives c in letter B (con, campo) but b is wanted in letter A (dubito, dubitando, delibera): perhaps two
+- blocker: no-key-material; Sign o gives c in letter B (con, campo) but b is wanted in letter A (dubito, dubitando, delibera): perhaps two
   shapes the readers merged. 3 holes.
-- Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortato), Nplus (code for "papa"), q in
+- blocker: open-codes; Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortato), Nplus (code for "papa"), q in
   B1.01; and lam/lamf (s or t) in tutto.
-- A2.04-05 "la S. ad dare", A2.07 milia (sign under an ink blot), A2.09 "le spagnoli", A2.10 "la S.",
+- blocker: illegible; A2.04-05 "la S. ad dare", A2.07 milia (sign under an ink blot), A2.09 "le spagnoli", A2.10 "la S.",
   B3.02-04 "al ... del stato ... la restituire": decode garbled over a few signs.
 
 ## Values proposed after the test (not covered by it)
@@ -99,8 +99,22 @@ hbar = s, fbar = r, Nplus = (lo) papa, o = b in letter A. They need a new passag
 
 ## Transcription doubts
 
+- A2.07, B3.01 blots and B3.03 opening: read: unresolved; checked: image, independent transcription in the two reader logs and the resulting decode. The Milan clause remains fragmentary.
+- Bars on q/p/d and the pf following clear text: read: uncertain; checked: image, independent transcription and decode in the two reader notes and reconciled word ledger.
+
 In `transcription/reader1_NOTES.md` and `reader2_NOTES.md`: about 30 q/p/d bars that may belong to interlinear
 words; the start of B3.03; A2.07 and B3.01 blots; pf (et) after clear text may be the clear abbreviation.
+
+## Escalation
+
+- [x] siblings: both letters dated 16 April were transcribed and compared.
+- [x] clear-pages: the interlinear glosses in both letters and the text in clear are recorded in glosses.md.
+- [n/a] known-keys: catalogue 1074 and 1075 describe further ciphertexts in RAH A-14. Neither supplies a sign-to-value table to apply. Comparing their signs remains a separate archival question.
+- [x] print: the catalogue and the recorded name-and-date search found no prior reading.
+- [x] key-rebuild: the proposals for hbar, fbar, Nplus and o are listed separately from the tested key.
+- [x] retry: the cold check recounted both letters and retained the disputed shapes as holes.
+
+The two Royal Academy of History Urrea letters (1074 and 1075) have yet to be compared.
 
 ## Prior work
 

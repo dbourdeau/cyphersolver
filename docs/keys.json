@@ -5577,6 +5577,41 @@
    "year": 1651,
    "found": 1983,
    "note": "Syllable grid and key sheet left with his unpublished typescript decipherment in AD Dordogne, 2 E 1841/18; summary in BSHAP CX (1983). Transcribed and frozen here as K2 (targets/conde1651/key.tsv); not reproduced as an image."
+  },
+  {
+   "id": "k-cardona1478",
+   "label": "Cardona to John II of Aragon · 1478",
+   "year": 1478,
+   "kind": "rebuilt here",
+   "note": "The glosses leave parts of the Catalan unstated. Andrew Beling’s AI-assisted reconstruction took the lower lines, L10–L17, as its starting point. It paired recurring cipher signs with the glosses there and used the surrounding clear Catalan to constrain the values. The original plan had reversed the roles of the two passages. After the lead reader recognized Camarasa in the lower lines, a timestamped amendment assigned the upper nine lines to the test."
+  },
+  {
+   "id": "k-spinelli1512",
+   "label": "Spinelli to Pedro de Urrea · 1512",
+   "year": 1512,
+   "kind": "rebuilt here",
+   "note": "One letter helps read the other. Andrew Beling’s AI-assisted reconstruction used the interlinear glosses in letter B to assign values to the signs. The lead reader had already seen A’s glosses and briefly tried values there. Those values were discarded. After amending the plan, the team froze the key built from B and tested it against four glossed blocks in A."
+  },
+  {
+   "id": "k-pandolfini1482",
+   "label": "Pandolfini to Lorenzo de’ Medici · 1483",
+   "year": 1483,
+   "kind": "rebuilt here",
+   "note": "The March dispatch includes 18 passages in clear Italian. Gemini 4 Carbon and its worker agents, contributed through @tttzqw, used them alongside repetitions across both ciphertexts to recover the shared key. Some signs can represent two letters. Even when context suggests which one fits, the sign alone cannot settle it."
+  },
+  {
+   "id": "k-sfondrati1583",
+   "label": "Terranova to Paolo Sfondrati · 1583",
+   "year": 1583,
+   "kind": "rebuilt here",
+   "note": "The recovery began with selected passages in Vault MSS 771. A search seeded with one proposed letter value, followed by manual refinement, recovered a syllabary and signs for short words. Clear passages in the dispatches supplied context after the search. Gemini 4 Carbon and its worker agents contributed the work through @tttzqw."
+  },
+  {
+   "id": "k-ornelas1914",
+   "label": "Ornelas to González Garza · 1914",
+   "year": 1914,
+   "kind": "archive key",
+   "note": "The surviving typed card bears no heading, date or owner’s name. It was filed elsewhere in the same fonds. Andrew Beling’s AI-assisted study applied Daniel Jalkut’s transcription of the card unchanged. A separate transcription agreed on all 100 cells."
   }
  ],
  "links": [
@@ -9065,6 +9100,36 @@
    "target": "conde1651",
    "how": "read unchanged",
    "note": "frozen K2 passed its held-out test on P1370688 (0.869 against a best control of 0.293, after a '?' step declared after the run; 0.792 without it); 478 of 788 cipher words sure over the five letters"
+  },
+  {
+   "key": "k-cardona1478",
+   "target": "cardona1478",
+   "how": "rebuilt from",
+   "note": "67 of 103 cipher words"
+  },
+  {
+   "key": "k-spinelli1512",
+   "target": "spinelli1512",
+   "how": "rebuilt from",
+   "note": "62/83 and 70/81 cipher words"
+  },
+  {
+   "key": "k-pandolfini1482",
+   "target": "pandolfini1482",
+   "how": "rebuilt from",
+   "note": "213 of 441 cipher words"
+  },
+  {
+   "key": "k-sfondrati1583",
+   "target": "sfondrati1583",
+   "how": "rebuilt from",
+   "note": "1,400 of 1,964 cipher words"
+  },
+  {
+   "key": "k-ornelas1914",
+   "target": "ornelas1914",
+   "how": "read unchanged",
+   "note": "23 of 24 cipher words"
   }
  ],
  "sources": [
@@ -10581,6 +10646,22 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ljs51corpus"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cardona1478"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-spinelli1512"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-pandolfini1482"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sfondrati1583"
   }
  ],
  "unlinked": {
