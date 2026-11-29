@@ -65,7 +65,7 @@ scene.fog = EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 5
 const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED ? 30 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
 
-scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, 0.85));
+scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
 const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
 sun.position.set(-1.2, 3.2, 1.6);
 sun.castShadow = true;

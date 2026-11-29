@@ -95,7 +95,7 @@ export function carveIslandCrest(cabinet, length, depth, walnut, glass, panes) {
     [[[.82,.18],[1.10,.52],[1.03,1.10],[.88,1.50],[.94,1.92],[1.36,2.38]],.115,.16],
     [[[.18,.58],[.32,1.09],[.37,1.68],[.53,2.05],[.78,2.32],[.86,2.86]],.114,.17]
   ]) {
-    const geometry=leafRidge(points,width,rise);
+    const geometry=leafRidge(points,width*.82,rise*.76);
     for(const face of [0,Math.PI])for(const sign of (points[0][0]===0?[1]:[-1,1])){
       const ridge=mesh(geometry);ridge.rotation.y=face;ridge.scale.x=sign;crown.add(ridge);
     }
@@ -116,6 +116,21 @@ export function carveIslandCrest(cabinet, length, depth, walnut, glass, panes) {
   scroll.bezierCurveTo(1.57,.30,1.50,.19,1.35,.17);
   scroll.lineTo(1.58,.015);scroll.closePath();
   const volute=stock(scroll,.24,.028);
+  // Weber shows a pointed centre finial between the two pierced sprays.
+  const finialShape=new THREE.Shape();
+  finialShape.moveTo(-.94,0);
+  finialShape.quadraticCurveTo(-.72,.38,-.56,.91);
+  finialShape.quadraticCurveTo(-.26,1.79,0,2.31);
+  finialShape.quadraticCurveTo(.26,1.79,.56,.91);
+  finialShape.quadraticCurveTo(.72,.38,.94,0);
+  finialShape.closePath();
+  const finialCut=new THREE.Path();
+  finialCut.moveTo(-.33,.32);
+  finialCut.quadraticCurveTo(-.28,.86,0,1.56);
+  finialCut.quadraticCurveTo(.28,.86,.33,.32);
+  finialCut.closePath();
+  finialShape.holes.push(finialCut);
+  const finial=stock(finialShape,.27,.032);
   const vine = new THREE.Shape();
   vine.moveTo(0,.015);
   vine.bezierCurveTo(.82,.04,1.04,.41,1.63,.51);
@@ -136,7 +151,7 @@ export function carveIslandCrest(cabinet, length, depth, walnut, glass, panes) {
     const rail = mesh(new THREE.BoxGeometry(span-(end ? .73 : .09),.24,.39));
     rail.position.y=.11;side.add(rail);
     for(const sign of [-1,1]){
-      const carving=crown.clone();carving.scale.y=.86;carving.position.set(sign*span*.253,.205,0);
+      const carving=crown.clone();carving.scale.set(.81,.90,1);carving.position.set(sign*span*.253,.205,0);
       side.add(carving);
       for(const [root,reach] of [[.011,.248],[.258,.217]]){
         const stem=trail.clone();stem.scale.x=sign*reach*span/3.64;
@@ -147,7 +162,7 @@ export function carveIslandCrest(cabinet, length, depth, walnut, glass, panes) {
         link.position.set(sign*span*fraction,.20,0);side.add(link);
       }
     }
-    const spear=crown.clone();spear.scale.set(.48,.43,.86);spear.position.y=.205;side.add(spear);
+    const spear=finial.clone();spear.position.y=.205;side.add(spear);
   }
   // Reuse the cut boards and carved ridges across the full cornice.
   // Keep the reflection on the batch object so each instance transform
@@ -174,9 +189,9 @@ export function carveIslandCrest(cabinet, length, depth, walnut, glass, panes) {
   // rail in Weber 635. Its contents cannot be resolved. Fit the glazed
   // opening, stepped frame and retaining blocks to its observed rectangle.
   const panel = new THREE.Group();
-  const panelWidth = 11.15, panelHeight = 5.40;
-  panel.position.set(-length+panelWidth/2+.28,baseY+.17,-1.32);
-  panel.rotation.x=.09;
+  const panelWidth = 11.75, panelHeight = 6.20;
+  panel.position.set(-length+panelWidth/2+.28,baseY+.17,-.64);
+  panel.rotation.x=-.19;
   cabinet.add(panel);
   function timberMember(parent,x,y,z,w,h,d) {
     const member=mesh(new THREE.BoxGeometry(w,h,d));member.position.set(x,y,z);
@@ -187,9 +202,14 @@ export function carveIslandCrest(cabinet, length, depth, walnut, glass, panes) {
     timberMember(panel,0,(panelHeight-.21)/2*(1+edge)+.105,0,panelWidth-.42,.21,.26);
     timberMember(panel,edge*(panelWidth-.50)/2,panelHeight/2,.106,.076,panelHeight-.42,.10);
     timberMember(panel,0,panelHeight/2+edge*(panelHeight-.50)/2,.106,panelWidth-.57,.076,.10);
-    const foot=new THREE.Group();foot.position.set(panel.position.x+edge*(panelWidth/2-.22),baseY,-1.30);
+    const foot=new THREE.Group();
+    foot.position.set(panel.position.x+edge*(panelWidth/2-.22),baseY,panel.position.z+.02);
     cabinet.add(foot);
     timberMember(foot,0,.12,-.16,.51,.26,.92);
+    const joint=new THREE.Vector3(0,2.1,-.38), heel=new THREE.Vector3(0,.17,-1.60);
+    const midpoint=heel.clone().lerp(joint,.5);
+    const brace=timberMember(foot,midpoint.x,midpoint.y,midpoint.z,.17,joint.distanceTo(heel),.19);
+    brace.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),joint.sub(heel).normalize());
   }
   const backing=new THREE.MeshStandardMaterial({color:0x897f6f,roughness:.94});
   const inset=mesh(new THREE.BoxGeometry(panelWidth-.43,panelHeight-.43,.055),backing);

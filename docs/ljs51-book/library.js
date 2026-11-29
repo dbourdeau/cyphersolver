@@ -33,14 +33,19 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const edge = new THREE.MeshStandardMaterial({color:0x80664f,roughness:.74});
   const probeType=renderer.extensions.has('EXT_color_buffer_float')?THREE.HalfFloatType:THREE.UnsignedByteType;
   const reflection=new THREE.WebGLCubeRenderTarget(256,{type:probeType,generateMipmaps:true,minFilter:THREE.LinearMipmapLinearFilter});
+  // Rectify the striped window against the sill and the start of the
+  // curved hood in Saxon. The survey supplies the depth and lower sill.
+  const eastWindowSpring=19.10,eastWindowRise=7.38,eastWindowOuterRise=9.28;
+  const eastWindowSill=1.46,eastWindowHeight=eastWindowSpring-eastWindowSill;
+  const eastWindowMid=(eastWindowSill+eastWindowSpring)/2;
   const glass=new THREE.ShaderMaterial({
     transparent:true,depthWrite:false,
-    uniforms:{roomReflection:{value:reflection.texture}, scatterGain:{value:.64}, absorption:{value:.022}, normalReflection:{value:.044}, roomInverse:{value:new THREE.Matrix4()},
+    uniforms:{roomReflection:{value:reflection.texture}, scatterGain:{value:.64}, windowReflection:{value:1}, absorption:{value:.022}, normalReflection:{value:.044}, roomInverse:{value:new THREE.Matrix4()},
       daylightPosition:{value:new THREE.Vector3()}, endDaylight:{value:new THREE.Vector3()}, roomBasis:{value:new THREE.Matrix3()}, probeCenter:{value:new THREE.Vector3()}},
     vertexShader:`varying vec3 sight; varying vec3 normalWorld; varying vec2 paneUV;
       void main(){vec4 p=modelMatrix*vec4(position,1.); sight=p.xyz-cameraPosition;paneUV=uv;
       normalWorld=normalize(mat3(modelMatrix)*normal);gl_Position=projectionMatrix*viewMatrix*p;}`,
-    fragmentShader:`uniform samplerCube roomReflection;uniform float scatterGain;uniform float absorption;uniform float normalReflection;uniform mat4 roomInverse;uniform mat3 roomBasis;
+    fragmentShader:`uniform samplerCube roomReflection;uniform float scatterGain;uniform float windowReflection;uniform float absorption;uniform float normalReflection;uniform mat4 roomInverse;uniform mat3 roomBasis;
       uniform vec3 probeCenter;uniform vec3 daylightPosition;uniform vec3 endDaylight;varying vec2 paneUV;varying vec3 sight;varying vec3 normalWorld;
       void main(){vec3 v=normalize(sight),n=normalize(normalWorld);
       float incidence=max(.12,abs(dot(v,n)));
@@ -55,7 +60,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
       vec3 farPlane=mix(vec3(-15.56,0.,-1.),vec3(44.65,79.744,64.05),step(vec3(0.),ray));
       if(ray.z>.0001){
         vec3 wallHit=point+ray*(55.35-point.z)/ray.z;
-        bool withinWindow=(abs(wallHit.x+1.)<6. || abs(wallHit.x-29.2)<6.)
+        bool withinWindow=(abs(wallHit.x+1.)<8. || abs(wallHit.x-29.2)<8.)
                           && wallHit.y>1.46 && wallHit.y<17.35;
         if(!withinWindow)farPlane.z=55.35;
       }
@@ -71,7 +76,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
         vec3 hit=point+windowDistance*ray;
         float opening=max(1.-smoothstep(6.00,6.12,abs(hit.z-8.91)),
                           1.-smoothstep(6.00,6.12,abs(hit.z-40.306)));
-        opening*=smoothstep(1.48,1.58,hit.y)*(1.-smoothstep(17.20,17.32,hit.y));
+        opening*=smoothstep(1.48,1.58,hit.y)*(1.-smoothstep(${eastWindowSpring-.12},${eastWindowSpring},hit.y));
         light=mix(light,vec3(4.1,3.9,3.4),opening);
       }
       if(ray.z>.0001){
@@ -91,7 +96,8 @@ export function furnishLibrary(world, renderer, anisotropy) {
         float entry=max(nearHit.x,max(nearHit.y,nearHit.z));
         float leave=min(farHit.x,min(farHit.y,farHit.z));
         if(entry>.35 && entry<leave && entry<windowDistance)opening=0.;
-        light=mix(light,vec3(19.2,18.6,16.88),opening);
+        vec3 sashLight=vec3(19.2,18.6,16.88)*max(1.,windowReflection);
+        light=mix(light,sashLight,opening*min(1.,windowReflection));
         // The panes spread reflected daylight beyond the sharp image of
         // the sash. Integrate a soft rectangular lobe over its opening.
         vec2 blur=vec2(.19,.13)*max(windowDistance,1.);
@@ -100,8 +106,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
         vec2 offset=vec2(dx,abs(hit.y-9.4));
         vec2 coverage=1./(1.+exp(clamp((offset-extent)/blur,-15.,15.)))
                      -1./(1.+exp(clamp((offset+extent)/blur,-15.,15.)));
+        // Control the broad halo separately from the bright image of the sash.
         if(!(entry>.35 && entry<leave && entry<windowDistance))
-          light+=vec3(24.,23.28,21.6)*coverage.x*coverage.y*max(0.,ray.z);
+          light+=17.*min(1.,windowReflection)*vec3(1.,.97,.9)*coverage.x*coverage.y*max(0.,ray.z);
       }
       vec2 border=min(paneUV,1.-paneUV);
       float rim=1.-smoothstep(.01,.15,min(border.x,border.y));
@@ -118,16 +125,36 @@ export function furnishLibrary(world, renderer, anisotropy) {
       #include <colorspace_fragment>
       }`
   });
+  const longSideGlass=glass.clone();
+  longSideGlass.uniforms.roomReflection.value=reflection.texture;
+  longSideGlass.uniforms.scatterGain.value=.83;
+  longSideGlass.uniforms.windowReflection.value=1.14;
   const nicheReflection=new THREE.WebGLCubeRenderTarget(256,{type:probeType,generateMipmaps:true,minFilter:THREE.LinearMipmapLinearFilter});
   const nicheGlass=glass.clone();
   nicheGlass.uniforms.roomReflection.value=nicheReflection.texture;
+  // The recessed panes show much weaker sash reflections than the island
+  // in both photographs where the two cabinets are visible side by side.
+  nicheGlass.uniforms.windowReflection.value=.28;
+  nicheGlass.uniforms.normalReflection.value=.027;
   nicheGlass.uniforms.scatterGain.value=.36;
   const otherNicheReflection=new THREE.WebGLCubeRenderTarget(128,{type:probeType,generateMipmaps:true,minFilter:THREE.LinearMipmapLinearFilter});
   const otherNicheGlass=nicheGlass.clone();
   otherNicheGlass.uniforms.roomReflection.value=otherNicheReflection.texture;
+  // The second cupboard sits closer to the striped window and carries
+  // stronger glare in the Saxon photograph.
+  otherNicheGlass.uniforms.windowReflection.value=glass.uniforms.windowReflection.value;
+  otherNicheGlass.uniforms.normalReflection.value=glass.uniforms.normalReflection.value;
   const endReflection=reflection.clone();
   const endGlass=glass.clone();
   endGlass.uniforms.roomReflection.value=endReflection.texture;
+  // Broad end lights show a stronger window reflection than the long side.
+  endGlass.uniforms.windowReflection.value=.88;
+  const rightEndGlass=endGlass.clone();
+  rightEndGlass.uniforms.roomReflection.value=endReflection.texture;
+  // The paired end doors have different surface wear. The Saxon door
+  // transmits more of the book detail through its darker panes.
+  rightEndGlass.uniforms.scatterGain.value=.17;
+  rightEndGlass.uniforms.absorption.value=.036;
   const boxGeo = new THREE.BoxGeometry();
   function box(parent,mat,x,y,z,w,h,d) {
     const mesh=new THREE.Mesh(boxGeo,mat);
@@ -142,6 +169,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // The two dark upholstered chair backs have timber arms and a rolled crest.
   for(const [x,angle] of [[7.63,-.15],[10.27,.25]]){
     const chair=mount(rear,x,1.17,angle);
+    chair.scale.set(1.07,1.18,1.03);
     box(chair,wood,0,1.80,1.07,2.41,.27,2.04);
     box(chair,upholsteryMat,0,2.00,1.03,2.34,.32,2.00);
     for(const side of [-1,1]){
@@ -154,9 +182,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
     const back=new THREE.Shape();
     back.moveTo(-1.04,2.19);back.lineTo(-1.13,4.30);
     back.bezierCurveTo(-.95,4.65,.98,4.67,1.13,4.35);back.lineTo(1.04,2.19);back.closePath();
-    const pad=new THREE.Mesh(new THREE.ExtrudeGeometry(back,{depth:.18,bevelEnabled:true,bevelThickness:.05,bevelSize:.06,bevelSegments:2}),upholsteryMat);
+    const pad=new THREE.Mesh(new THREE.ExtrudeGeometry(back,{depth:.28,bevelEnabled:true,bevelThickness:.09,bevelSize:.09,bevelSegments:4}),upholsteryMat);
     chair.add(pad);
-    for(const dx of [-.65,-.30,.03,.36,.69])box(chair,wood,dx,3.37,.183,.033,1.90,.035);
+    for(const dx of [-.72,-.48,-.24,0,.24,.48,.72])box(chair,wood,dx,3.36,.285,.026,1.91,.026);
   }
   // Side rooms are outside the photograph. Carry the long cabinet's joinery
   // and the rear wall's marble and mosaic courses around the enclosure.
@@ -174,32 +202,34 @@ export function furnishLibrary(world, renderer, anisotropy) {
   for(let i=0;i<folds.count;i++){
     const x=folds.getX(i),y=folds.getY(i);
     const sag=(2.405-y)/4.81;
-    folds.setXYZ(i,x+.07*sag*Math.sin(x*3.1),y+sag*(.24*x+.12*x*x),
-      .09*Math.sin(x*7.3+.58*sag)+.042*Math.sin(x*13.2-1.9*sag)+.21*sag*sag);
+    folds.setXYZ(i,x+sag*(.19+.09*Math.sin(x*3.1)),y+sag*(.43*x+.095*x*x),
+      .13*Math.sin(x*7.3+.70*sag)+.052*Math.sin(x*13.2-1.9*sag)+.34*sag*sag);
   }
   hanging.computeVertexNormals();
   const curtain=new THREE.Mesh(hanging,new THREE.MeshStandardMaterial({map:mineral,color:0x696258,roughness:.99,side:THREE.DoubleSide}));
-  curtain.position.set(8.98,9.42,-.66);rear.add(curtain);
-  box(rear,wood,8.98,11.98,-.66,3.26,.16,.22);
+  curtain.position.set(9.18,9.53,-.61);rear.add(curtain);
+  box(rear,wood,9.18,12.03,-.61,3.26,.16,.22);
   box(passage,marble,1.65,6.74,-1.66,2.52,.65,.4);
+  box(passage,marble,1.65,7.08,-1.56,2.66,.14,.64);
   box(passage,marble,.71,3.46,-1.66,.58,6.57,.4);
   const pale=new THREE.MeshStandardMaterial({map:mineral,color:0xd2bd9c,roughness:.83});
   const basalt=new THREE.MeshStandardMaterial({map:mineral,color:0x574c42,roughness:.82});
   // The two inner spring points in the Saxon plate back-project to
   // z=21.83 and 27.59 in the wall plane, with mean height 12.1.
   const windowDatum=24.18-32.5;
-  const mihrabCenter=24.71-32.5, mihrabRadius=2.88, spring=12.10, hoodRise=3.30;
+  const mihrabCenter=24.71-32.5, mihrabRadius=2.88, spring=12.10, hoodRise=3.60;
   // Native plan distances from the niche axis to each flanking bay are
   // 77.5 and 76.5 px. Anchor the left bay to its Saxon jamb and transfer
   // that measured ratio to the other side of the corrected niche axis.
   const leftBayCenter=windowDatum-15.27;
-  const rightBayCenter=mihrabCenter+(mihrabCenter-leftBayCenter)*76.5/77.5;
+  // The far jamb is partly visible next to the niche in the Saxon view.
+  const rightBayCenter=mihrabCenter+(mihrabCenter-leftBayCenter)*76.5/77.5+.72;
   const doorCenter=7.83, doorWidth=6.90, doorHeight=13.65;
   function eastSolidSpans(left,right,y){
     const gaps=[];
     for(const [cx,rx,base,ry,bottom] of [[mihrabCenter,mihrabRadius,spring,hoodRise,0],
-        [leftBayCenter,5.65*1.065,17.32,8.56,1.46],
-        [rightBayCenter,5.65*1.065,17.32,8.56,1.46]]){
+        [leftBayCenter,5.65*1.065,eastWindowSpring,eastWindowRise,eastWindowSill],
+        [rightBayCenter,5.65*1.065,eastWindowSpring,eastWindowRise,eastWindowSill]]){
       if(y<bottom || y>=base+ry)continue;
       const half=rx*(y<=base?1:Math.sqrt(1-((y-base)/ry)**2));
       gaps.push([cx-half-.03,cx+half+.03]);
@@ -212,11 +242,17 @@ export function furnishLibrary(world, renderer, anisotropy) {
     if(cursor<right)spans.push([cursor,right]);
     return spans.filter(([lo,hi])=>hi>lo && hi>left && lo<right);
   }
+  const southWindowCenters=[-1,29.2],southWindowDepth=8.7;
+  const sashHalf=6,roomHalf=8;
+  function southPierSpans(wallCenter,width){
+    const [right,left]=southWindowCenters.map(center=>wallCenter-center);
+    return [[-width/2,left-roomHalf],[left+roomHalf,right-roomHalf],[right+roomHalf,width/2]];
+  }
   const shellWall=(x,z,angle,width,hasMihrab=false,hasDoor=false,hasWindows=false)=>{
     const g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=angle;rear.add(g);
     const cutCenter=hasDoor?doorCenter:mihrabCenter, half=hasDoor?doorWidth/2:mihrabRadius;
     const cutHeight=hasWindows?17.35:hasDoor?doorHeight:16.4;
-    const spans=hasWindows ? [[-width/2,x-35.2],[x-23.2,x-5],[x+7,width/2]] : hasMihrab || hasDoor ?
+    const spans=hasWindows ? southPierSpans(x,width) : hasMihrab || hasDoor ?
       [[-width/2,cutCenter-half],[cutCenter+half,width/2]] :
       [[-width/2,width/2]];
     if(hasMihrab){
@@ -226,8 +262,8 @@ export function furnishLibrary(world, renderer, anisotropy) {
       wall.moveTo(-width/2,0);wall.lineTo(width/2,0);
       wall.lineTo(width/2,29);wall.lineTo(-width/2,29);wall.closePath();
       for(const [cx,rx,base,ry,bottom] of [[mihrabCenter,mihrabRadius,spring,hoodRise,0],
-          [leftBayCenter,5.65*1.065,17.32,8.56,1.46],
-          [rightBayCenter,5.65*1.065,17.32,8.56,1.46]]){
+          [leftBayCenter,5.65*1.065,eastWindowSpring,eastWindowRise,eastWindowSill],
+          [rightBayCenter,5.65*1.065,eastWindowSpring,eastWindowRise,eastWindowSill]]){
         const hole=new THREE.Path();hole.moveTo(cx-rx,bottom);hole.lineTo(cx+rx,bottom);
         hole.lineTo(cx+rx,base);
         for(let i=1;i<=64;i++){const a=i*Math.PI/64;hole.lineTo(cx+rx*Math.cos(a),base+ry*Math.sin(a));}
@@ -239,13 +275,23 @@ export function furnishLibrary(world, renderer, anisotropy) {
       for(const [lo,hi] of spans)box(g,pale,(lo+hi)/2,14.5,-.42,hi-lo,29,.8);
     }
     if(hasWindows){
-      for(const center of [x+1,x-29.2]){
-        box(g,pale,center,(29+cutHeight)/2,-.42,12,29-cutHeight,.8);
-        box(g,marble,center,.73,-.42,12,1.46,.8);
-        for(const side of [-1,1])
-          box(g,marble,center+side*6.1,9.4,-4.35,.24,15.9,8.7);
-        box(g,pale,center,17.48,-4.35,12.4,.26,8.7);
-        box(g,marble,center,.73,-4.35,12.4,.24,8.7);
+      for(const windowX of southWindowCenters){
+        const center=x-windowX;
+        // Keep the registered sash width at the back. The masonry splays
+        // into the room to admit light and match the window sightline.
+        const sillOutline=new THREE.Shape([
+          new THREE.Vector2(-roomHalf,0),new THREE.Vector2(roomHalf,0),
+          new THREE.Vector2(sashHalf,southWindowDepth),new THREE.Vector2(-sashHalf,southWindowDepth)
+        ]);
+        for(const [base,height,material] of [[0,1.46,marble],[17.35,11.65,pale]]){
+          const stone=new THREE.Mesh(new THREE.ExtrudeGeometry(sillOutline,{depth:height,bevelEnabled:false}),material);
+          stone.rotation.x=-Math.PI/2;stone.position.set(center,base,-.02);g.add(stone);
+        }
+        const length=Math.hypot(southWindowDepth,roomHalf-sashHalf);
+        for(const side of [-1,1]){
+          const jamb=box(g,marble,center+side*(roomHalf+sashHalf)/2,9.405,-southWindowDepth/2,.25,15.89,length);
+          jamb.rotation.y=side*Math.atan2(roomHalf-sashHalf,southWindowDepth);
+        }
       }
     }
     if(hasDoor)box(g,pale,cutCenter,(29+cutHeight)/2,-.42,2*half,29-cutHeight,.8);
@@ -384,6 +430,8 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // bounded by narrow stripes. Its position is measured on the floor.
   const aisleRugMaterial=new THREE.MeshStandardMaterial({color:0x786b58,roughness:1});
   agedSurface(aisleRugMaterial,.55,6);
+  const aisleRugLeft=25.65, aisleRugRight=36.15;
+  const aisleRugWidth=aisleRugRight-aisleRugLeft;
   const rugFinish=aisleRugMaterial.onBeforeCompile;
   aisleRugMaterial.onBeforeCompile=(shader,engine)=>{
     rugFinish(shader,engine);
@@ -394,37 +442,38 @@ export function furnishLibrary(world, renderer, anisotropy) {
       #include <color_fragment>
       // Survey coordinates on the floor. The Saxon view shows two narrow
       // lengths with a transverse join before the large lozenge register.
-      vec2 floorPoint=vec2(25.65+12.25*weaveUV.x,47.-43.*weaveUV.y);
-      float seam=30.68+.055*sin(floorPoint.y*.60);
+      vec2 floorPoint=vec2(${aisleRugLeft}+${aisleRugWidth.toFixed(2)}*weaveUV.x,47.-43.*weaveUV.y);
+      float seam=30.65+.68*(1.-smoothstep(8.,21.,floorPoint.y))+.055*sin(floorPoint.y*.60);
       bool rightLength=floorPoint.x>seam;
-      float lo=rightLength?seam:25.65, hi=rightLength?37.90:seam;
+      float lo=rightLength?seam:${aisleRugLeft}, hi=rightLength?${aisleRugRight}:seam;
       float crosswise=(floorPoint.x-lo)/(hi-lo);
       float edge=min(floorPoint.x-lo,hi-floorPoint.x);
-      float join=23.35+.075*sin(floorPoint.x*1.7);
-      vec2 block=floor(vec2(crosswise*22.,(floorPoint.y-join)*4.55));
+      float join=23.66-.11*(floorPoint.x-30.44)+.075*sin(floorPoint.x*1.7);
+      vec2 block=floor(vec2(crosswise*14.,(floorPoint.y-join)*2.95));
       float checker=mod(block.x+block.y,2.);
-      float dx=abs((block.x+.5)/22.-.5)*2.;
-      float dy=abs(fract((block.y+.5)/22.)-.5)*2.;
-      float outline=1.-smoothstep(.12,.26,abs(dx+dy-.92));
-      float broad=.16*checker+outline*mix(.30,.81,checker);
+      float dx=abs((block.x+.5)/14.-.5)*2.;
+      float dy=abs(fract((block.y+.5)/19.)-.5)*2.;
+      float outline=1.-smoothstep(.09,.21,abs(dx+dy-.92));
+      float broad=.14*checker+outline*mix(.25,.72,checker);
       float channel=fract((join-floorPoint.y)*.53);
       float stripe=1.-smoothstep(.030,.075,min(channel,1.-channel));
       float fleck=step(.42,fract((block.x+floor(block.y/3.))*.37))*checker;
-      float narrow=.23+.51*stripe+.28*fleck*smoothstep(.2,.35,channel);
+      float narrow=.18+.57*stripe+.28*fleck*smoothstep(.2,.35,channel);
       float pattern=mix(narrow,broad,smoothstep(-.12,.12,floorPoint.y-join));
       float selvedge=.62*(1.-smoothstep(.035,.12,abs(edge-.13)));
       float crossing=1.-smoothstep(.06,.19,abs(floorPoint.y-join));
       float ornament=max(selvedge,max(pattern,crossing*.85));
-      vec3 fiber=mix(vec3(.30,.245,.20),vec3(.96,.87,.72),ornament);
+      vec3 darkFiber=rightLength?vec3(.24,.19,.15):vec3(.20,.16,.13);
+      vec3 fiber=mix(darkFiber,vec3(.84,.76,.63),ornament);
       float thread=1.+.04*sin(floorPoint.x*220.)*sin(floorPoint.y*180.);
       float wear=.95+.05*sin(floorPoint.x*1.2+sin(floorPoint.y*.8));
       diffuseColor.rgb=fiber*thread*wear;
       `);
   };
-  aisleRugMaterial.customProgramCacheKey=()=> 'aisle-two-lengths-v3';
-  const aisleRug=new THREE.Mesh(new THREE.PlaneGeometry(12.25,43),aisleRugMaterial);
+  aisleRugMaterial.customProgramCacheKey=()=> 'aisle-two-lengths-v7';
+  const aisleRug=new THREE.Mesh(new THREE.PlaneGeometry(aisleRugWidth,43),aisleRugMaterial);
   aisleRug.rotation.x=-Math.PI/2;
-  aisleRug.position.set(31.775,.038,25.5);
+  aisleRug.position.set((aisleRugLeft+aisleRugRight)/2,.038,25.5);
   aisleRug.receiveShadow=true;rear.add(aisleRug);
   // Group the thousands of stationary boards, volumes and hardware by
   // material, so orbiting the library does not add a draw call per book.
@@ -436,7 +485,8 @@ export function furnishLibrary(world, renderer, anisotropy) {
   polished.color.setRGB(.652,.933,1.291);
   polished.roughness=.59;
   polished.emissive.setHex(0x343431);
-  const footMat=polished.clone();footMat.color.multiplyScalar(.52);
+  const footMat=polished.clone();footMat.color.multiplyScalar(.65);
+  footMat.roughness=.69;
   // The base posts have broad flat faces, with a narrow chamfer at
   // each corner that catches the light under the projecting sill.
   const shaftOutline=new THREE.Shape(), corner=.10, radius=.50;
@@ -576,7 +626,10 @@ export function furnishLibrary(world, renderer, anisotropy) {
         const foot=mount(g,x+(island && i>0?-.35:0),island?.045:-.12);
         const pillar=new THREE.Mesh(shaft,footMat);
         pillar.position.y=island?.57:.31;pillar.scale.set(1,island?.89:1,island?1.13:1.24);foot.add(pillar);
-        for(const [y,h,w] of [[.14,.17,1.13],[.27,.09,1.04],[3.31,.20,1.06],[3.43,.08,1.13]])
+        const collars=island
+          ? [[.055,.11,1.35],[.17,.11,1.24],[.28,.09,1.14],[3.22,.13,1.13],[3.35,.11,1.25],[3.44,.07,1.33]]
+          : [[.14,.17,1.13],[.27,.09,1.04],[3.31,.20,1.06],[3.43,.08,1.13]];
+        for(const [y,h,w] of collars)
           part(foot,polished,0xb2a89a,0,island && y<1?y+.26:y,0,w,h,w*1.23);
       }
       if(!island || (i>0 && i<bays)) rail(x,11.62,-depth/2,.22,15.25,depth);
@@ -617,7 +670,8 @@ export function furnishLibrary(world, renderer, anisotropy) {
           if(y===split)rail(center,y+.079,.068,clearWidth+.04,.034,.092,0xf3e9d4);
         }
         for(const [bottom,top] of [[lo+.18,split-.11],[split+.11,hi-.18]]){
-          const pane=box(g,island && endDoor?endGlass:glass,center,(bottom+top)/2,-.085,clearWidth+.05,top-bottom,.018);
+          const glazing=island?(endDoor?(observedContents?rightEndGlass:endGlass):longSideGlass):glass;
+          const pane=box(g,glazing,center,(bottom+top)/2,-.085,clearWidth+.05,top-bottom,.018);
           panes.push(pane);
         }
         for(const hinge of [lo+.52,hi-.52])part(g,brass,0xb49a77,x-w/2+.13,hinge,.114,.076,.23,.04);
@@ -753,8 +807,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
     geo.setIndex(indices);geo.computeVertexNormals();
     cabinet.add(new THREE.Mesh(geo,sillWood));
   }
-  islandMoulding([[.015,1.04,.46],[.19,1.04,.60],[.245,1.02,.81],[.31,.96,.92]]);
-  islandMoulding([[3.34,.50,.66],[3.40,.52,.67],[3.43,.66,.78],[3.50,.70,.82],
+  islandMoulding([[.015,1.04,.40],[.105,1.04,.48],[.144,1.085,.67],
+    [.187,1.085,.85],[.220,1.025,.56],[.263,1.02,.74],[.335,.96,.92]]);
+  islandMoulding([[3.34,.50,.57],[3.40,.52,.59],[3.43,.66,.73],[3.50,.70,.82],
     [3.54,.80,1.05],[3.60,.83,1.04],[3.64,.78,.80],[3.68,.75,1.0],
     [3.78,.68,1.12],[3.88,.64,1.06],[3.94,.68,1.10],[4.00,.68,1.0],
     [4.04,.56,.89],[4.10,.55,1.08],[4.14,.46,1.02]]);
@@ -799,52 +854,73 @@ export function furnishLibrary(world, renderer, anisotropy) {
   caseEnd(mount(cabinet,0,0,Math.PI/2),true);
   caseFace(mount(cabinet,0,-islandDepth,Math.PI),0,21.7,3,2.93,false,true);
   caseEnd(mount(cabinet,-21.7,-islandDepth,-Math.PI/2),false);
-  box(cabinet,timber,-10.85,19.32,-islandDepth/2,21.85,.22,islandDepth+.1);
+  // The upper cornice continues behind the crest rails on every face.
+  islandMoulding([[19.17,.19,.78],[19.21,.24,.91],[19.26,.30,1.04],
+    [19.31,.30,1.05],[19.35,.32,.93],[19.39,.26,.86],[19.43,.21,.93]]);
   carveIslandCrest(cabinet,21.7,islandDepth,grain,glass,panes);
-  for(const x of [-16.6,23.1])caseFace(mount(west,x,2.35),-8.5,17,3,2.18);
+  // Leave room for the projecting cornices at the masonry corners.
+  for(const x of [-13.6,20.8])caseFace(mount(west,x,2.35),-8.5,17,3,2.18);
   // Figure 21B looks through the western window past this unrecorded
-  // cabinet. Keep its projecting cornice inside the solid pier and
-  // clear the photographed sightline to the far end of the island.
-  caseFace(mount(south,-2.25,1.98),-6.05,12.10,2,1.83);
-  caseFace(mount(rear,-17,2.35),-7.8,15.6,2,2.18);
+  // cabinet. The case projects past the wall plane, so leave clearance
+  // for oblique sightlines from the window as well as for the reveal.
+  caseFace(mount(south,-1.255,1.98),-4.60,9.20,2,1.83);
+  caseFace(mount(rear,-11,2.35),-4.1,8.2,1,2.18);
   // Between the second striped bay and the window is a narrow glazed
   // cabinet. Its end and a sliver of its long side are visible in the Saxon view.
-  const glazedReturn=mount(rear,34.77,6.04);
-  // The visible end butts against the pier. Its narrow glazed side runs
-  // back to the first wall step. Build the low closed plinth on the floor.
-  const endWidth=3.40,returnDepth=5.28,baseHeight=3.58;
+  const glazedReturn=mount(rear,34.58,6.04);
+  // Fit the cabinet and its projecting trim between the two wall returns.
+  const endWidth=3.40,returnDepth=3.39,baseHeight=3.58;
   const returnWood=polished.clone();
   returnWood.roughness=.75;
-  returnWood.emissive.setHex(0x57534a);
-  const joinery=(x,y,z,w,h,d,tone=0xa58d77)=>
+  returnWood.emissive.setHex(0x625b50);
+  const joinery=(x,y,z,w,h,d,tone=0xb29a82)=>
     part(glazedReturn,returnWood,tone,x,y,z,w,h,d);
   currentCase=glazedReturn;glazedCases.add(glazedReturn);
   joinery(0,baseHeight/2,-returnDepth/2,endWidth,baseHeight,returnDepth);
+  // The panels below the glass sit inside a continuous frame with
+  // lighter, worn edges at the bottom and around the door leaves.
+  const plinthPanel=returnWood.clone();
+  plinthPanel.emissive.setHex(0x746c61);
   for(const sign of [-1,1]){
-    joinery(sign*.76,baseHeight/2,.032,1.29,3.16,.05,0x8e8274);
+    part(glazedReturn,plinthPanel,0xb1a79a,sign*.76,baseHeight/2,.032,1.22,2.91,.05);
+    for(const y of [.30,baseHeight-.30])
+      joinery(sign*.76,y,.088,1.34,.10,.12,0xc8bdab);
+    for(const x of [sign*.76-.649,sign*.76+.649])
+      joinery(x,baseHeight/2,.085,.077,3.01,.115,0xbcb09f);
     for(const z of [-.12,-returnDepth+.12])
       joinery(sign*(endWidth/2-.10),9.78,z,.20,12.4,.22);
   }
+  joinery(0,baseHeight/2,.071,.14,3.28,.11,0xa79887);
   joinery(0,9.77,-returnDepth+.06,endWidth,12.38,.12,0x6d5c50);
   joinery(endWidth/2-.06,9.77,-returnDepth/2,.12,12.38,returnDepth);
   for(const [y,h,lip] of [[.12,.24,.04],[3.60,.19,.12],[15.92,.20,.12],[16.12,.17,.20]])
     joinery(0,y,-returnDepth/2,endWidth+lip,h,returnDepth+lip);
-  for(const y of [3.75,6.76,9.73,12.81]){
+  const returnShelves=[
+    [3.75,[[.40,.26,.53,.37],[.29,.43,.51,.33,.34]]],
+    [6.76,[[.46,.31,.26],[.34,.42,.29,.38,.30,.39]]],
+    [9.73,[[.33,.38,.38,.41],[.47,.32,.36,.49,.34]]],
+    [12.81,[[.42,.28,.47,.40],[.27,.34,.51,.31,.36,.33]]]
+  ];
+  for(const [y,piles] of returnShelves){
     joinery(0,y,-returnDepth/2,endWidth-.16,.11,returnDepth-.16);
-    for(let pile=0;pile<2;pile++)for(let volume=0;volume<6;volume++){
-      const phase=pile*3.1+volume*1.78+y;
-      const w=1.23+.13*Math.sin(phase),x=(pile-.5)*1.45+.055*Math.sin(2*phase);
-      const base=y+.06+volume*.39,z=-.97-.07*Math.cos(phase);
-      part(glazedReturn,pageEdge,volume%3===0?0xbcb09a:0xc8bcab,x,base+.19,z,w,.34,1.4,.018*Math.sin(phase));
-      part(glazedReturn,leather,0x66584c,x,base+.37,z,w+.035,.04,1.44,.018*Math.sin(phase));
+    for(const [pile,thicknesses] of piles.entries()){
+      let base=y+.06;
+      for(const [volume,height] of thicknesses.entries()){
+        const phase=pile*3.1+volume*1.78+y;
+        const w=1.24+.17*Math.sin(phase),x=(pile-.5)*1.45+.09*Math.sin(2*phase);
+        const z=-1.04-.12*Math.cos(phase),tilt=.027*Math.sin(phase);
+        part(glazedReturn,pageEdge,volume%3===0?0x887c6a:0xa49884,x,base+height/2,z,w,height-.055,1.4,tilt);
+        part(glazedReturn,leather,0x62564b,x,base+height-.022,z,w+.045,.044,1.44,tilt);
+        base+=height;
+      }
     }
   }
   const latch=new THREE.Mesh(new THREE.TorusGeometry(.23,.028,8,20),brass);
   latch.position.set(-endWidth/2-.18,8.96,-.64);
   latch.rotation.y=-Math.PI/2;glazedReturn.add(latch);
   for(const y of [3.77,6.77,9.75,12.82,15.79]){
-    joinery(0,y,.02,endWidth,.14,.16);
-    joinery(-endWidth/2,y,-returnDepth/2,.16,.14,returnDepth);
+    joinery(0,y,.02,endWidth,.14,.16,0xc5b8a5);
+    joinery(-endWidth/2,y,-returnDepth/2,.16,.14,returnDepth,0xb7aa99);
   }
   // The end door and the long return both have framed lights. The rail
   // visible in the Saxon plate belongs to the door, ahead of the shelves.
@@ -874,8 +950,8 @@ export function furnishLibrary(world, renderer, anisotropy) {
     joinery(0,y,-returnDepth/2,endWidth+over,h,returnDepth+over,0xb8a997);
   for(let i=0;i<11;i++)
     joinery((i-5)*.29,16.81,.135,.11,.29,.10,0xc1af9a);
-  for(let i=0;i<17;i++)
-    joinery(-endWidth/2-.13,16.81,-.30-i*.285,.10,.29,.11,0xc1af9a);
+  for(let z=-.30;z>-returnDepth+.20;z-=.285)
+    joinery(-endWidth/2-.13,16.81,z,.10,.29,.11,0xc1af9a);
   currentCase=null;
   // Build the striped voussoirs and recessed lunette as separately lit solids.
   function relief(parent,shape,mat,z,depth) {
@@ -904,7 +980,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
     relief(archAssembly,voussoir,j%2?archDark:archLight,-.58,.87);
   }
   const enlarge=(sx,sy)=>archCurve(outerJoints.map(([x,y])=>[.34+(x-.34)*sx,16.85+(y-16.85)*sy]));
-  const outerBead=enlarge(1.014,1.025),outerBand=enlarge(1.12,1.134);
+  const outerBead=enlarge(1.014,1.025),outerBand=enlarge(1.12,1.25);
   const archRim=new THREE.MeshStandardMaterial({map:mineral,color:0xc0b5a6,roughness:.76});
   agedSurface(archRim,1.18,3.0);
   relief(archAssembly,ringSegment(outerCurve,outerBead,0,1,98),archLight,-.60,.93);
@@ -1008,6 +1084,30 @@ export function furnishLibrary(world, renderer, anisotropy) {
   }
   stockWallCupboard(inset,false);
   stockWallCupboard(otherInset,true);
+  // The Saxon plate shows loose folios stepping down from the second
+  // cupboard toward the aisle. Keep the piles beside the pier so the
+  // route past the cabinet stays open.
+  const looseFolioPaper=new THREE.MeshStandardMaterial({map:pageEdge.map,color:0xb0a592,roughness:.95});
+  const looseFolioCover=new THREE.MeshStandardMaterial({color:0x443a30,roughness:.9});
+  const loosePiles=[
+    [28.78,1.78,-.14,[.38,.32,.49,.26,.19,.34,.33]],
+    [30.52,3.92,.08,[.36,.43,.31,.34,.21]],
+    [29.61,6.65,-.38,[.34,.22,.29]],
+    [30.94,6.97,.45,[.25]]
+  ];
+  for(const [x,z,angle,thicknesses] of loosePiles){
+    const stack=mount(rear,x,z,angle);
+    let base=.03;
+    thicknesses.forEach((height,i)=>{
+      const width=2.42-i*.075+.20*Math.sin(i*2.2),depth=1.62+.25*Math.cos(i*2.3);
+      const leaf=mount(stack,.21*Math.sin(i*2),.11*Math.cos(i*1.4),.18*Math.sin(i*1.9));
+      box(leaf,looseFolioPaper,0,base+height/2,0,width,height-.08,depth);
+      for(const y of [base+.025,base+height-.025])
+        box(leaf,looseFolioCover,0,y,0,width+.12,.05,depth+.11);
+      box(leaf,looseFolioCover,0,base+height/2,-depth/2,width,height,.075);
+      base+=height;
+    });
+  }
   // The divan follows the shallow hollow between the raised end cushions.
   const cushionMat=new THREE.MeshStandardMaterial({color:0x948779,roughness:.98});
   agedSurface(cushionMat,1.16,3.4);
@@ -1078,9 +1178,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   agedSurface(carvedWalnut,1.14,2.78);
   // The upper border has a row of small rings and a lower band of paired
   // volutes. These dimensions are in the wall plane of the 1899 photograph.
-  const friezeBed=new THREE.MeshStandardMaterial({color:0xbdb4a6,roughness:.9});
-  const scrollStone=new THREE.MeshStandardMaterial({color:0x938c78,roughness:.83});
-  agedSurface(friezeBed,1.05,2.8);agedSurface(scrollStone,1.13,3.6);
+  const friezeBed=new THREE.MeshStandardMaterial({color:0xa39a8b,roughness:.93});
+  const scrollStone=new THREE.MeshStandardMaterial({color:0x918878,roughness:.90});
+  agedSurface(friezeBed,1.42,2.8);agedSurface(scrollStone,1.38,3.6);
   const volute=new THREE.Shape();
   volute.moveTo(0,0);volute.bezierCurveTo(-.62,.22,-1.09,-.30,-1.76,-.10);
   volute.bezierCurveTo(-2.69,.19,-3.08,1.02,-2.82,2.01);
@@ -1123,9 +1223,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
     if(!upperOnly)for(const [y,h,mat] of [[15.8,.24,basalt],[16.1,.19,pale],
       [18.5,.25,marble],[21.7,.18,basalt],[22.1,.28,pale]])
       if(parent===south && y<17.35){
-        for(const [lo,hi] of [[-width/2,offset+south.position.x-35.2],
-          [offset+south.position.x-23.2,offset+south.position.x-5],
-          [offset+south.position.x+7,width/2]])
+        for(const [lo,hi] of southPierSpans(offset+south.position.x,width))
           box(parent,mat,(lo+hi)/2,y,.04,hi-lo,h,.18);
       }else if(parent===east){
         for(const [lo,hi] of eastSolidSpans(offset-width/2,offset+width/2,y-h/2))
@@ -1169,7 +1267,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   wallCourse(rear,72.65,8.325,true);
   // Saxon interior: the corner face steps towards the aisle twice. The
   // projection is estimated; each top edge registers against the photograph.
-  const upperStone=new THREE.MeshStandardMaterial({map:mineral,color:0xb8ae9f,roughness:.88});
+  const upperStone=new THREE.MeshStandardMaterial({map:mineral,color:0x8e877c,roughness:.88});
   agedSurface(upperStone,.54,1.36);
   // Plan illustration 1 steps from the cupboard face (drawing x=447)
   // to the window pier (x=430). At the registered scale that is 3.35
@@ -1286,13 +1384,16 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const greenMarble=new THREE.MeshStandardMaterial({map:mineral,color:0x565f53,roughness:.61});
   const darkMarble=new THREE.MeshStandardMaterial({map:mineral,color:0x57483e,roughness:.55});
   const interior=marble.clone();interior.side=THREE.DoubleSide;
+  interior.color.multiplyScalar(.48);
   const arc=(rx,ry,base=0)=>new THREE.EllipseCurve(0,base,rx,ry,0,Math.PI,false,0);
   const marbleFace=new THREE.Shape();
   marbleFace.moveTo(-8.9,0);marbleFace.lineTo(-8.9,22.9);marbleFace.lineTo(8.9,22.9);
   marbleFace.lineTo(8.9,0);marbleFace.lineTo(mihrabRadius,0);
   for(const p of arc(mihrabRadius,hoodRise,spring).getPoints(64))marbleFace.lineTo(p.x,p.y);
   marbleFace.lineTo(-mihrabRadius,0);marbleFace.closePath();
-  relief(mihrab,marbleFace,marble,-.39,.48);
+  const surroundMarble=marble.clone();
+  surroundMarble.color.multiplyScalar(.90);
+  relief(mihrab,marbleFace,surroundMarble,-.39,.48);
   // Dark spandrels fill the rectangular surround above the pale outer
   // archivolt. The fine interlace is inferred from its visible spacing.
   const spandrelStone=new THREE.MeshStandardMaterial({color:0x81786a,roughness:.83});
@@ -1312,18 +1413,21 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const spandrel=new THREE.Shape();
   spandrel.moveTo(8.63,spring);spandrel.lineTo(8.63,22.58);
   spandrel.lineTo(-8.63,22.58);spandrel.lineTo(-8.63,spring);
-  for(const p of arc(8.24,8.84,spring).getPoints(96).reverse())spandrel.lineTo(p.x,p.y);
+  const outerArchStretch=1.08;
+  for(const p of arc(8.24,8.84*outerArchStretch,spring).getPoints(96).reverse())spandrel.lineTo(p.x,p.y);
   spandrel.closePath();relief(mihrab,spandrel,spandrelStone,.106,.022);
   // The right-hand red strokes bound an inlaid surround on this plane.
-  // Their upper and lower edges back-project to heights 23.05 and 21.82.
+  // Raise the lower edge enough to clear the outer archivolt crown.
   // Returning the band in the same shallow face preserves the flush corner.
   const designBorder=new THREE.Shape();
   const borderOutline=[[-9.52,0],[-9.52,23.05],[9.52,23.05],[9.52,0],
-    [8.88,0],[8.88,21.82],[-8.88,21.82],[-8.88,0]];
+    [8.88,0],[8.88,22.25],[-8.88,22.25],[-8.88,0]];
   borderOutline.forEach(([x,y],i)=>designBorder[i?'lineTo':'moveTo'](x,y));
-  designBorder.closePath();relief(mihrab,designBorder,marble,.132,.025);
-  box(mihrab,darkMarble,0,21.84,.153,17.80,.075,.018);
-  for(const side of [-1,1])box(mihrab,darkMarble,side*8.90,10.92,.153,.075,21.84,.018);
+  const frameMarble=marble.clone();
+  frameMarble.color.multiplyScalar(.75);
+  designBorder.closePath();relief(mihrab,designBorder,frameMarble,.132,.025);
+  box(mihrab,darkMarble,0,22.27,.153,17.80,.075,.018);
+  for(const side of [-1,1])box(mihrab,darkMarble,side*8.90,11.135,.153,.075,22.27,.018);
   // Continue the upper field from the pier across the striped window
   // and over the marble surround in the plane of the adjoining wall.
   // Continue the Saxon finish around the chamber at architectural scale.
@@ -1352,7 +1456,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
         }
         for(let i=0;i<=96;i++){
           const angle=Math.PI*i/96,x=center+7.14*Math.cos(angle);
-          const y=Math.max(bottom,17.32+10.33*Math.sin(angle));
+          const y=Math.max(bottom,eastWindowSpring+eastWindowOuterRise*Math.sin(angle));
           if(Math.abs(x-mihrabCenter)>9.52)field.lineTo(x,y);
         }
       }
@@ -1373,6 +1477,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
     const [ax,az]=outline[i], [bx,bz]=outline[(i+1)%outline.length];
     const span=Math.hypot(bx-ax,bz-az);
     const face=mount(rear,(ax+bx)/2,(az+bz)/2,Math.atan2(bz-az,ax-bx));
+    fieldRect(face,-span/2,span/2,16.86,17.05,archRim,.024);
+    fieldRect(face,-span/2,span/2,17.05,17.53,spandrelStone,.020);
+    fieldRect(face,-span/2,span/2,17.53,17.75,archLight,.030);
     fieldRect(face,-span/2,span/2,30.85,30.94,basalt,.015);
     fieldRect(face,-span/2,span/2,30.94,31.31,spandrelStone,.015);
     fieldRect(face,-span/2,span/2,31.31,31.39,marble,.015);
@@ -1380,7 +1487,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   }
   // The window wall has a visible expanse of stonework between its bays.
   // Run the inset marble courses to the jambs and the corners.
-  for(const [lo,hi] of [[-30.105,-20.655],[-8.655,9.545],[21.545,30.105]]){
+  for(const [lo,hi] of southPierSpans(south.position.x,60.21)){
     for(const [y,h,material] of [[2.7,.18,marble],[8.8,.27,basalt],[9.2,.37,marble],[17,.31,basalt]]){
       fieldRect(south,lo,hi,y-h/2,y+h/2,material,.18);
     }
@@ -1423,7 +1530,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   hoodInlay.setAttribute('position',new THREE.Float32BufferAttribute(hoodPoints,3));
   hoodInlay.setAttribute('normal',new THREE.Float32BufferAttribute(hoodNormals,3));
   hoodInlay.setIndex(mihrabInlay.hood.indices);
-  const insetStone=new THREE.MeshStandardMaterial({color:0xbcb5a5,side:THREE.DoubleSide,roughness:.8});
+  const insetStone=new THREE.MeshStandardMaterial({color:0x898275,side:THREE.DoubleSide,roughness:.84});
   mihrab.add(new THREE.Mesh(hoodInlay,insetStone));
   // The upright panels and miniature arches return around the recess.
   // In the face-on survey the dark lancets alternate with pale panels.
@@ -1431,6 +1538,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const facing=(theta,y,lip)=>[(mihrabRadius-lip)*Math.cos(theta),y,.10-(depth-lip)*Math.sin(theta)];
   recessStrip(mihrab,a=>facing(a,9.38,.020),a=>facing(a,10.95,.020),panelStone);
   const shellStone=archLight.clone();shellStone.side=THREE.DoubleSide;
+  shellStone.color.multiplyScalar(.58);
   const centers=5, pitch=Math.PI/centers;
   for(let i=0;i<centers;i++){
     const axis=(i+.5)*pitch;
@@ -1453,10 +1561,21 @@ export function furnishLibrary(world, renderer, anisotropy) {
     const band=(a,height)=>[(mihrabRadius-.047)*Math.cos(a),height,.106-(depth-.057)*Math.sin(a)];
     recessStrip(mihrab,a=>band(a,y),a=>band(a,y+h),panelStone);
   }
-  for(const [rx,ry,band,mat] of [[mihrabRadius,hoodRise,.35,pale],[7.85,8.45,.18,darkMarble],[8.06,8.66,.16,pale]]){
-    const shape=ringSegment(arc(rx,ry,spring),arc(rx+band,ry+band,spring),0,1,64);
+  for(const [rx,ry,band,mat,stretch] of [[mihrabRadius,hoodRise,.35,pale,1],
+      [7.85,8.45,.18,darkMarble,outerArchStretch],[8.06,8.66,.16,pale,outerArchStretch]]){
+    const shape=ringSegment(arc(rx,ry*stretch,spring),arc(rx+band,(ry+band)*stretch,spring),0,1,64);
     relief(mihrab,shape,mat,.092,.09);
   }
+  // Saxon and the Academy photograph show a lobed dark border just
+  // outside the inner archivolt. Carve its contour around the opening.
+  const hoodBorder=new THREE.Shape(arc(3.18,hoodRise+.30,spring).getPoints(128));
+  for(let i=128;i>=0;i--){
+    const angle=Math.PI*i/128;
+    const lobe=.14+.25*Math.abs(Math.sin(13*angle));
+    hoodBorder.lineTo((3.23+lobe)*Math.cos(angle),spring+(hoodRise+.35+lobe)*Math.sin(angle));
+  }
+  hoodBorder.closePath();
+  relief(mihrab,hoodBorder,darkMarble,.128,.012);
   function inlaidMarble(rings){
     const paths=rings.map(([outline,...holes])=>{
       const points=loop=>loop.map(([x,y])=>new THREE.Vector2(x,y));
@@ -1465,37 +1584,68 @@ export function furnishLibrary(world, renderer, anisotropy) {
     });
     return new THREE.ExtrudeGeometry(paths,{depth:.024,bevelEnabled:false});
   }
-  const fan=inlaidMarble(mihrabInlay.fan);
-  const flankBands=[[inlaidMarble(mihrabFlank.green),greenMarble],[inlaidMarble(mihrabFlank.brown),darkMarble]];
+  // Raise the outer crown while preserving the inner archivolt and the
+  // spring line of the inlay. Close to the inner edge the rise falls away.
+  const fan=inlaidMarble(mihrabInlay.fan.map(polygon=>polygon.map(ring=>ring.map(([x,y])=>{
+    const inner=Math.hypot(x/3.24,y/3.68);
+    const stretch=1+(outerArchStretch-1)*THREE.MathUtils.smoothstep(inner,1,2.27);
+    return [x,y*stretch];
+  }))));
+  const flankGreen=greenMarble.clone(), flankBrown=darkMarble.clone();
+  flankGreen.color.multiplyScalar(1.36);
+  flankBrown.color.multiplyScalar(1.36);
+  const shaftStone=new THREE.MeshStandardMaterial({map:mineral,color:0x62615a,roughness:.74});
+  const capitalStone=new THREE.MeshStandardMaterial({map:mineral,color:0x918065,roughness:.83});
+  agedSurface(shaftStone,1.2,2.8);
+  agedSurface(capitalStone,.96,3.6);
+  const inscriptionStone=new THREE.MeshStandardMaterial({color:0x75654f,roughness:.93});
+  // Survey illustration 18 resolves different strokes on the two lintels.
+  // Mount the rectified contours in wall coordinates to preserve their direction.
+  for(const [index,contours] of mihrabInlay.inscriptions.entries()){
+    const lettering=new THREE.Mesh(inlaidMarble(contours),inscriptionStone);
+    lettering.position.set(index===0?-6.24:6.24,11.5,.249);
+    lettering.scale.z=.22;
+    mihrab.add(lettering);
+  }
   for(const sign of [-1,1]){
     const half=mount(mihrab,0,.10);half.scale.x=sign;
     const foliage=new THREE.Mesh(fan,greenMarble);foliage.position.y=spring;half.add(foliage);
     // Survey plate 18 records both registers, their connecting bands and
     // the stone foot as one composition on each side of the niche.
-    for(const [geometry,material] of flankBands){
-      const design=new THREE.Mesh(geometry,material);
-      design.position.set(6.24,.52,.018);half.add(design);
+    const flank=sign<0?mihrabFlank.left:mihrabFlank.right;
+    for(const [contours,material] of [[flank.green,flankGreen],[flank.brown,flankBrown]]){
+      const design=new THREE.Mesh(inlaidMarble(contours),material);
+      design.position.set(sign*6.24,.52,.118);mihrab.add(design);
     }
-    for(const y of [1.65,6.39,6.69,10.99])
-      box(half,greenMarble,6.24,y,.028,4.54,.18,.023);
     box(half,darkMarble,6.24,11.5,.004,4.82,1.1,.18);
     box(half,marble,6.24,11.5,.098,4.48,.82,.10);
-    const pillar=new THREE.Mesh(new THREE.CylinderGeometry(.36,.45,10.72,24),greenMarble);
+    const pillar=new THREE.Mesh(new THREE.CylinderGeometry(.36,.45,10.72,24),shaftStone);
     pillar.position.set(3.48,5.9,.26);half.add(pillar);
-    for(const [y,r1,r2,h] of [[.30,.65,.70,.60],[11.51,.59,.40,.64],[11.96,.72,.58,.29]])
-      {const m=new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,10),marble);m.position.set(3.48,y,.26);half.add(m);}
+    for(const [y,r1,r2,h,material] of [[.30,.65,.70,.60,marble],[11.25,.43,.39,.16,shaftStone],
+        [11.56,.59,.41,.53,capitalStone],[11.94,.70,.59,.24,capitalStone]]){
+      const m=new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,12),material);
+      m.position.set(3.48,y,.26);half.add(m);
+    }
+    // Low leaves spread across the flared faces beneath the square abacus.
+    for(let i=0;i<8;i++){
+      const angle=i*Math.PI/4;
+      const leaf=new THREE.Mesh(new THREE.SphereGeometry(1,10,8),capitalStone);
+      leaf.scale.set(.105,.26,.055);
+      leaf.position.set(3.48+.50*Math.sin(angle),11.62,.26+.50*Math.cos(angle));
+      leaf.rotation.set(.24,angle,0,'YXZ');half.add(leaf);
+    }
+    box(half,capitalStone,3.48,12.07,.26,1.25,.13,1.03);
     box(half,darkMarble,6.24,.35,.08,4.95,.60,.32);
   }
   // Both octagonal stands show a projecting top, a rosette on each face
   // and a pointed opening between the feet. Continue the visible joinery
   // around the far faces; the photograph does not resolve the tiny tesserae.
-  // Walnut supplies its own color. Lift its cooler channels so the figure
-  // in the veneer stays visible under the marble wall's grazing light.
+  // The archive shows dark walnut underneath the pale shell inlay.
   const standWood=new THREE.MeshStandardMaterial({map:grain,roughness:.66});
-  standWood.color.setRGB(1.16,1.76,2.31);
+  standWood.color.setRGB(.76,1.10,1.44);
   standWood.name='Globe stand walnut';
   const standRim=new THREE.MeshStandardMaterial({map:grain,roughness:.56});
-  standRim.color.setRGB(1.03,1.49,1.85);
+  standRim.color.setRGB(.83,1.19,1.47);
   standRim.name='Globe stand polished rim';
   const shellInlay=new THREE.MeshStandardMaterial({color:0xd8d2bc,roughness:.56});
   const boneLine=new THREE.MeshStandardMaterial({color:0x998f7f,roughness:.72});
@@ -1505,16 +1655,30 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // reprojected to spherical UVs. The Damascus globe makers are unknown.
   const globeMap=texture('globe-1887');
   globeMap.wrapS=THREE.RepeatWrapping;
-  const globeFinish=new THREE.MeshStandardMaterial({map:globeMap,roughness:.78});
+  // Light reflected from the sill reaches the shaded paper beneath the
+  // horizon rings. Keep the map visible in that soft bounce.
+  const globeFinish=new THREE.MeshStandardMaterial({
+    map:globeMap,color:0xeae6dd,roughness:.86,
+    emissiveMap:globeMap,emissive:0xffffff,emissiveIntensity:.085
+  });
   const facets=8, halfAngle=Math.PI/facets,caseRadius=1.51;
   const faceWidth=2*caseRadius*Math.sin(halfAngle), apothem=caseRadius*Math.cos(halfAngle);
   const apron=new THREE.Shape(),halfFace=faceWidth/2;
   apron.moveTo(-halfFace,0);apron.lineTo(-halfFace,3.31);
-  apron.lineTo(halfFace,3.31);apron.lineTo(halfFace,0);apron.lineTo(.35,0);
-  apron.lineTo(.35,.29);apron.bezierCurveTo(.35,.47,.17,.59,0,.77);
-  apron.bezierCurveTo(-.17,.59,-.35,.47,-.35,.29);apron.lineTo(-.35,0);apron.closePath();
+  apron.lineTo(halfFace,3.31);apron.lineTo(halfFace,0);apron.lineTo(.37,0);
+  apron.lineTo(.37,.32);apron.bezierCurveTo(.37,.50,.20,.64,0,.85);
+  apron.bezierCurveTo(-.20,.64,-.37,.50,-.37,.32);apron.lineTo(-.37,0);apron.closePath();
   const apronGeo=new THREE.ExtrudeGeometry(apron,{depth:.077,bevelEnabled:false});
   const lightShapes=[],outlineShapes=[];
+  const archInlay=new THREE.Shape();
+  archInlay.moveTo(-.397,.10);archInlay.lineTo(-.397,.32);
+  archInlay.bezierCurveTo(-.397,.53,-.20,.68,0,.89);
+  archInlay.bezierCurveTo(.20,.68,.397,.53,.397,.32);
+  archInlay.lineTo(.397,.10);archInlay.lineTo(.42,.10);archInlay.lineTo(.42,.32);
+  archInlay.bezierCurveTo(.42,.55,.22,.70,0,.92);
+  archInlay.bezierCurveTo(-.22,.70,-.42,.55,-.42,.32);
+  archInlay.lineTo(-.42,.10);archInlay.closePath();
+  outlineShapes.push(archInlay);
   function lozenge(shapes,x,y,w,h){
     shapes.push(new THREE.Shape([[x,y+h/2],[x+w/2,y],[x,y-h/2],[x-w/2,y]].map(p=>new THREE.Vector2(...p))));
   }
@@ -1527,12 +1691,18 @@ export function furnishLibrary(world, renderer, anisotropy) {
     }
     ring.holes.push(hole);shapes.push(ring);
   }
-  border(outlineShapes,0,1.93,.42,.46,.025,8);
-  border(outlineShapes,0,1.93,.34,.36,.016,8);
+  border(outlineShapes,0,1.93,.44,.48,.040,8);
+  border(outlineShapes,0,1.93,.34,.36,.028,8);
   lozenge(lightShapes,0,1.93,.128,.158);
   for(let i=0;i<8;i++){
     const a=Math.PI*i/4;
     lozenge(lightShapes,.393*Math.cos(a),1.93+.424*Math.sin(a),.114,.136);
+    const x=Math.cos(a),y=Math.sin(a);
+    const petal=new THREE.Shape();
+    petal.moveTo(.10*x,1.93+.10*y);
+    petal.quadraticCurveTo(.23*x-.085*y,1.93+.23*y+.085*x,.31*x,1.93+.31*y);
+    petal.quadraticCurveTo(.23*x+.085*y,1.93+.23*y-.085*x,.10*x,1.93+.10*y);
+    petal.closePath();outlineShapes.push(petal);
   }
   for(const y of [1.03,1.19,2.61,2.77]){
     for(let i=-2;i<=2;i++){
@@ -1556,16 +1726,32 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const molding=[[disk(1.58,1.51,.12),3.27,standWood],[disk(1.62,1.58,.085),3.37,standRim],
     [disk(1.70,1.62,.095),3.46,standWood],[disk(1.70,1.70,.045),3.525,standRim]];
   const hoopGeo=new THREE.TorusGeometry(1.015,.031,8,96);
+  const standShadowGeometry=new THREE.PlaneGeometry(4.4,4.4);
+  standShadowGeometry.rotateX(-Math.PI/2);
+  const standShadow=new THREE.ShaderMaterial({
+    transparent:true,depthWrite:false,
+    vertexShader:`varying vec2 floorUV;
+      void main(){floorUV=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+    fragmentShader:`varying vec2 floorUV;
+      void main(){float r=length((floorUV-.5)*2.);
+      gl_FragColor=vec4(.035,.025,.018,.54*(1.-smoothstep(.38,.98,r)));}`
+  });
   // The archive camera constrains the centers and relative scale of the
   // two spheres. Their meridian mounts sit on dark turned stems.
   // The two stem axes straddle the prayer niche at equal offsets. A
   // common setback keeps the octagonal cases aligned in the front view.
-  for(const [side,scale,azimuth,spin] of [[-1,.985,.21,1.05],[1,1.036,-.23,3.68]]){
+  for(const [side,scale,azimuth,spin,caseHeight,centerHeight] of [
+    [-1,.985,.21,1.05,.925,5.81],[1,1.036,-.23,3.68,.88,5.36]
+  ]){
     const x=side*2.627,z=2.435;
     const stand=mount(mihrab,x,z);stand.scale.setScalar(scale);
+    const contact=new THREE.Mesh(standShadowGeometry,standShadow);
+    contact.position.set(0,.044,.15);stand.add(contact);
+    const casework=new THREE.Group();
+    casework.scale.y=caseHeight;stand.add(casework);
     for(const [geometry,y,material] of molding){
       const moldingMesh=new THREE.Mesh(geometry,material);
-      moldingMesh.position.y=y;stand.add(moldingMesh);
+      moldingMesh.position.y=y;casework.add(moldingMesh);
     }
     // Orient the caps to the same eight vertices as the shell below.
     const faces=[[apronGeo,standWood,-.077],[lineMotifs,boneLine,.002],[paleMotifs,shellInlay,.006]];
@@ -1576,10 +1762,12 @@ export function furnishLibrary(world, renderer, anisotropy) {
         matrix.setPosition((apothem+offset)*Math.sin(a),0,(apothem+offset)*Math.cos(a));
         panels.setMatrixAt(i,matrix);
       }
-      stand.add(panels);
+      casework.add(panels);
     }
-    const stem=new THREE.Mesh(stemGeo,mountMetal);stem.position.y=3.55;stand.add(stem);
-    const centerHeight=5.57;
+    const stem=new THREE.Mesh(stemGeo,mountMetal);
+    stem.position.y=3.55*caseHeight;
+    stem.scale.y=(centerHeight-1.01-stem.position.y)/1.02;
+    stand.add(stem);
     const mountHoop=mount(stand,0,0,azimuth+.70);mountHoop.position.y=centerHeight;
     const polarAxis=new THREE.Group();polarAxis.rotation.z=.27;mountHoop.add(polarAxis);
     const globe=new THREE.Mesh(globeGeo,globeFinish);globe.rotation.y=spin;polarAxis.add(globe);
@@ -1653,25 +1841,33 @@ export function furnishLibrary(world, renderer, anisotropy) {
       diffuseColor.rgb*=mix(.97,1.12-.42*ink*ink,resolved);`);
   };
   const seatLeather=new THREE.MeshStandardMaterial({color:0x594b3c,roughness:.88});
+  const cushionScale=1.25;
   function windowSeat(bay,side){
-    const seat=mount(east,bay-side*.95,.39-2.65);
-    seat.scale.x=side*1.065;
-    softPad(seat,6.20,.14,5.15,8.55,.24,2.24,cushionSeam,2);
-    softPad(seat,6.20,.35,5.15,8.61,.33,2.30,ticking,5);
-    for(const x of [4.07,8.33]){
-      const pillow=softPad(seat,x,.90,4.20,4.17,.34,1.01,ticking,x);
+    const widthScale=side*1.065;
+    const seat=mount(east,bay-side*.95+6.20*widthScale,.39-2.65+5.15);
+    seat.scale.set(widthScale*cushionScale,cushionScale,cushionScale);
+    softPad(seat,0,.14,0,8.55,.24,2.24,cushionSeam,2);
+    softPad(seat,0,.35,0,8.61,.33,2.30,ticking,5);
+    for(const x of [-2.13,2.13]){
+      const pillow=softPad(seat,x,.90,-.95,4.17,.34,1.01,ticking,x+6.20);
       pillow.rotation.x=1.19;
-      pillow.rotation.z=.025*Math.cos(x);
+      pillow.rotation.z=.025*Math.cos(x+6.20);
     }
-    const arm=softPad(seat,2.03,.89,5.15,2.15,.38,.98,cushionMat,1);
+    const arm=softPad(seat,-4.17,.89,0,2.15,.38,.98,cushionMat,1);
     arm.rotation.order='YXZ';arm.rotation.y=Math.PI/2;arm.rotation.x=1.17;
     return seat;
   }
   const readingSeat=windowSeat(leftBayCenter,1);
+  // The photographed front seam sits closer to the runner than the sill.
+  readingSeat.position.x+=.80;
+  readingSeat.position.z+=2.95;
+  readingSeat.scale.x*=1.08;
   windowSeat(rightBayCenter,-1);
   // The light page edges of two small closed books cross the seat seam.
   const seatPaper=new THREE.MeshStandardMaterial({color:0xc6bba5,roughness:1});
-  const pile=mount(readingSeat,6.12,5.17,.19);
+  const pile=mount(readingSeat,-.08,.02,.19);
+  pile.scale.setScalar(1/cushionScale);
+  pile.position.y=.55*(1-1/cushionScale);
   for(const [y,width,offset,angle] of [[.55,1.77,0,0],[.77,1.62,-.09,-.20]]){
     const book=mount(pile,offset,0,angle);
     box(book,seatPaper,0,y+.092,0,width,.15,1.16);
@@ -1682,23 +1878,37 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // 6.7 model units is approximately 1.1 m at the registered drawing scale.
   const windowRevealDepth=6.7;
   const sashLight=new THREE.MeshBasicMaterial({color:0xf4e9d4});
-  box(sill,sashLight,0,9.40,-windowRevealDepth,11.28,15.83,.10);
+  box(sill,sashLight,0,eastWindowMid,-windowRevealDepth,11.28,eastWindowHeight-.03,.10);
   for(const sign of [-1,1]){
-    box(sill,marble,sign*5.70,9.40,-windowRevealDepth/2,.22,15.84,windowRevealDepth);
-    box(sill,wood,sign*5.68,9.40,-windowRevealDepth+.09,.12,15.94,.17);
+    box(sill,marble,sign*5.70,eastWindowMid,-windowRevealDepth/2,.22,eastWindowHeight,windowRevealDepth);
+    box(sill,wood,sign*5.68,eastWindowMid,-windowRevealDepth+.09,.12,eastWindowHeight+.10,.17);
   }
-  for(const y of [1.46,17.32])box(sill,wood,0,y,-windowRevealDepth+.09,11.49,.12,.17);
+  for(const y of [eastWindowSill,eastWindowSpring])box(sill,wood,0,y,-windowRevealDepth+.09,11.49,.12,.17);
   // Deep stone sill and lintel returns meet the recessed frame, rather
   // than leaving a floating luminous rectangle behind the facade.
   box(sill,marble,0,.73,-windowRevealDepth/2,12.2,1.46,windowRevealDepth);
-  for(const sign of [-1,1])box(sill,marble,sign*5.88,9.67,.20,.54,17.71,.76);
-  for(const x of [-4.45,-2.94,-1.48,0,1.48,2.94,4.45])box(sill,wood,x,1.72,.32,.08,1.11,.09);
-  box(sill,wood,0,2.26,.32,11.59,.12,.13);
+  for(const sign of [-1,1])box(sill,marble,sign*5.88,(eastWindowSpring+2.02)/2,.20,.54,eastWindowSpring-.02,.76);
+  const railIron=new THREE.MeshStandardMaterial({color:0x8e897b,roughness:.82,metalness:.18});
+  for(const x of [-5.10,-3.65,-2.20,-.73,.73,2.20,3.65,5.10])
+    box(sill,railIron,x,1.83,.32,.075,1.29,.083);
+  box(sill,railIron,0,2.47,.32,11.59,.10,.105);
   // The historic window head is a concave stone hood, not a gold panel.
   // A half ellipsoid supplies a continuous intrados and real side reveals.
   const windowStone=new THREE.MeshStandardMaterial({map:mineral,color:0x918d7c,roughness:.88,side:THREE.DoubleSide});
+  // The inset stone receives less diffuse light where the hood curves
+  // behind the jamb. Evaluate the falloff in recess coordinates.
+  windowStone.onBeforeCompile=shader=>{
+    shader.vertexShader='varying vec3 hoodPoint;\n'+shader.vertexShader.replace(
+      '#include <begin_vertex>','#include <begin_vertex>\nhoodPoint=position;');
+    shader.fragmentShader='varying vec3 hoodPoint;\n'+shader.fragmentShader.replace(
+      '#include <aomap_fragment>',`#include <aomap_fragment>
+        float recess=1.-.31*smoothstep(.25,5.9,-hoodPoint.z);
+        float jamb=1.-.20*smoothstep(.45,5.3,hoodPoint.x);
+        reflectedLight.indirectDiffuse*=recess*jamb;
+        reflectedLight.directDiffuse*=mix(1.,recess*jamb,.47);`);
+  };
   const windowVault=(latitude,angle)=>[5.65*Math.cos(angle)*Math.cos(latitude),
-    17.32+8.56*Math.sin(latitude),.11-windowRevealDepth*Math.sin(angle)*Math.cos(latitude)];
+    eastWindowSpring+eastWindowRise*Math.sin(latitude),.11-windowRevealDepth*Math.sin(angle)*Math.cos(latitude)];
   const hoodVertices=[],hoodUV=[],hoodIndices=[];
   for(let j=0;j<=24;j++)for(let i=0;i<=64;i++){
     hoodVertices.push(...windowVault(j*Math.PI/48,i*Math.PI/64));
@@ -1713,9 +1923,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // Fill the spandrels at the spring line between the half-dome's curved
   // footprint and the rectangular window frame behind it.
   recessStrip(sill,angle=>windowVault(0,angle),
-    angle=>[5.65*Math.cos(angle),17.32,-windowRevealDepth-.05],windowStone);
+    angle=>[5.65*Math.cos(angle),eastWindowSpring,-windowRevealDepth-.05],windowStone);
   for(let i=0;i<17;i++){
-    const stone=ringSegment(arc(5.65,8.56,17.32),arc(6.70,10.32,17.32),i/17,(i+1)/17,5);
+    const stone=ringSegment(arc(5.65,eastWindowRise,eastWindowSpring),arc(6.70,eastWindowOuterRise,eastWindowSpring),i/17,(i+1)/17,5);
     relief(sill,stone,i%2?archDark:archLight,.12,.50);
   }
   // The bright glazing uses an unlit material. Supply the diffuse daylight
@@ -1776,9 +1986,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // Their positions are carried into the same survey axes as the mihrab.
   const windowLight=new THREE.MeshBasicMaterial({color:new THREE.Color(4.8,4.65,4.22)});
   windowLight.color.setRGB(4.8,4.65,4.22);
-  for(const surveyX of [-1,29.2]){
+  for(const surveyX of southWindowCenters){
     const x=south.position.x-surveyX;
-    const windowRecess=mount(south,x,-8.7);
+    const windowRecess=mount(south,x,-southWindowDepth);
     part(windowRecess,marble,0xd4c9b7,0,9.43,.18,12.88,16.84,.54);
     part(windowRecess,timber,0xc2ab93,0,9.43,.51,12.26,16.22,.25);
     part(windowRecess,windowLight,0xffffff,0,9.43,.68,12.0,15.84,.065);
@@ -1950,9 +2160,13 @@ export function furnishLibrary(world, renderer, anisotropy) {
       probe.update(renderer,world);
     }
     capture(cabinet,new THREE.Vector3(-10,11,2),reflection,glass);
-    for(const name of ['roomInverse','roomBasis','probeCenter','daylightPosition','endDaylight'])
+    for(const name of ['roomInverse','roomBasis','probeCenter','daylightPosition','endDaylight']){
       returnGlass.uniforms[name].value.copy(glass.uniforms[name].value);
+      longSideGlass.uniforms[name].value.copy(glass.uniforms[name].value);
+    }
     capture(cabinet,new THREE.Vector3(1.1,10,-islandDepth/4),endReflection,endGlass);
+    for(const name of ['roomInverse','roomBasis','probeCenter','daylightPosition','endDaylight'])
+      rightEndGlass.uniforms[name].value.copy(endGlass.uniforms[name].value);
     capture(inset,new THREE.Vector3(0,9,.8),nicheReflection,nicheGlass);
     capture(otherInset,new THREE.Vector3(0,9,.8),otherNicheReflection,otherNicheGlass);
     // The varnished stiles pick up the same broad window reflections as the
