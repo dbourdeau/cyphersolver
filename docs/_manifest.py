@@ -7,6 +7,10 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='tsk2423', label='Cairo Genizah recipe book', year='probably 11th c.', y=1050, place='Cairo Genizah', st='partial', stt='partly deciphered',
+         title='Two fragments of a Cairo Genizah cipher recipe book',
+         blurb='A repeated word on the Cambridge strip and a provisional incense list on the reverse of the New York strip. Both carry a heading for ophthalmia.',
+         quote='&ldquo;quickly, quickly&rdquo;', rights='Jewish Theological Seminary, ENA 3211.2'),
     dict(slug='oslo365', label='Michigan–Oslo papyrus', year='2nd century CE', y=150, place='Egypt', st='stuck', stt='open investigation',
          title='Five line endings on the Michigan–Oslo papyrus', blurb='A name in the Isis spell on the front fits two tentative letters on the back. A third would have to be beta where the editor reads tau.', quote='', rights='Letter alignment from GEMF 8'),
     dict(slug='jerash749', label='Jerash silver scroll', year='Before 749 CE', y=749, place='Jerash, Jordan', st='stuck', stt='open investigation',
@@ -3927,3 +3931,5 @@ with Path(__file__).with_name('_ljs51_writeups.json').open(encoding='utf-8') as 
         entry['registered_outcome'] = (entry.pop('method'), entry.pop('extent'))
         PAGES.append(entry)
         IMAGES[entry['slug']] = None
+
+IMAGES['tsk2423'] = ('tsk2423_inscription.png', 'Two lines of Judeo-Arabic beside the diagram on the reverse, rotated for reading', 'Jewish Theological Seminary, ENA 3211.2, verso')

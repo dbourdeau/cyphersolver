@@ -131,6 +131,9 @@ but are not "solved" in the sense of the title.
 
 ## 2. Partly read (key recovered in part, long stretches read)
 
+[Cairo Genizah recipe book (T-S K24.23 and ENA 3211.2)](https://dbourdeau.github.io/cyphersolver/tsk2423.html). Partial reading with Bohak’s published key. The continuous recipe remains open.
+
+
 | # | Target | Date | Read | State | What broke it | Where the AI did the work* |
 |---|---|---|---|---|---|---|
 | 404 | **Latin conjuration in MS 10a 132**, College of Physicians of Philadelphia, MS 10a 132, ff. 75r, 76r–v (catalogue 2130) | c. 1550 | 21 Nov 2026 | A shift back by one position in the manuscript’s 23-letter alphabet gives the literal output. A new replay reproduced all 39 submitted lines, including the cancelled opening. Clear numerals are kept outside the cipher count. | Contributed by Larry Beck, Mark Addis and Panos Archondakis; source alignment checked at integration. |
