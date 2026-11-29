@@ -558,7 +558,7 @@ def build_library():
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
     scripts = (path.with_name(name).read_bytes().replace(b'\r\n', b'\n') for name in ('book.js', 'library.js'))
     version = hashlib.sha1(b''.join(scripts)).hexdigest()[:8]
-    s = re.sub(r'src="ljs51-book/book\.js(?:\?v=[^"]*)?"', f'src="ljs51-book/book.js?v={version}"', s)
+    s = re.sub(r'src="book\.js(?:\?v=[^"]*)?"', f'src="book.js?v={version}"', s)
     path.write_text(s, encoding='utf-8')
 
 # ---------------------------------------------------------------------------
