@@ -1,8 +1,8 @@
-Status: fuller reading of catalogue 1556 (Andrew Aymeloglu, 25 Nov 2026). cc. 174r-175v, now dated Mantua, 9 January 1544: 1,277 of 1,340 word units read with nothing supplied or doubtful (95.3%). cc. 78r-79r, 4 May 1544: 731 of 779 (93.8%), read in part.
+Status: fuller reading of catalogue 1556 (Andrew Aymeloglu, 25 Nov 2026; recounted 29 Nov 2026 after Daniel Bourdeau's review). Both letters read in part. cc. 174r-175v, now dated Mantua, 9 January 1544: 1,001 of 1,340 word units sure (74.7%), 276 more probable. cc. 78r-79r, 4 May 1544: 601 of 779 sure (77.2%), 130 more probable.
 
 # ercole1544 / aymeloglu: second transcription, register copy and fuller reading of cc. 78r-79r and 174r-175v
 
-Andrew Aymeloglu, with Claude (Anthropic) and OpenAI Codex, 24-25 Nov 2026. Nothing in WAINUT's or Brice Dudout's files is changed.
+Andrew Aymeloglu, with Claude (Anthropic) and OpenAI Codex, 24-25 Nov 2026; recount 29 Nov 2026 (Claude). Nothing in WAINUT's or Brice Dudout's files is changed.
 
 ## How this relates to WAINUT's work
 
@@ -28,9 +28,10 @@ Brice Dudout's blind shape plate (PR #975) settles signs at places we also read:
 |---|---|
 | `transcription_0078_0079.txt`, `transcription_0174_0175.txt` | the edited transcription, WAINUT's line labels |
 | `frozen/` | the shape transcription each page was frozen at before any decoding (third reader, with the first two readers' alternatives) |
-| `departures.tsv` | every supplied sign (`x!`), doubtful sign (`{a/b}`) and unread sign, with the frozen reading at that place |
+| `departures.tsv` | every edit of the frozen reading (558): line, sign, class, edited and frozen signs, the word it falls in and how that word is counted |
+| `open_signs.tsv` | the signs left in doubt (`{a/b}`) or unread (`?`), with the frozen reading at that place |
 | `key.tsv` | the key, one value a line, with source and confidence |
-| `decryption_*.txt` | the key applied to the transcription, line by line, unedited |
+| `decryption_*.txt` | the key applied to the transcription, line by line, unedited; the word division is editorial |
 | `reading_*.md`, `translation_*.md` | Italian sentences and English, same blocks and holes |
 | `vatican-register.md` | the register copy, the parallels and the printed sources checked |
 | `blind/` | the blind readers' rows and the keys to the crops (no images) |
@@ -40,7 +41,7 @@ The scripts, the first two readers' transcriptions, the page notes and the check
 ## Method
 
 1. Three readers transcribed each page by shape from line strips, without decoding. The third reading was frozen by SHA-256 before the key was applied.
-2. An editor settled each page against the image. A sign may be changed to a listed look-alike (c/e, d/y, a/n, g/z, h for a long s joined to the next letter, and so on) when the word needs it and the shape allows it. A change the shape does not allow is marked `x!` and shows as a bracketed letter. Every departure from the frozen reading is counted: 558 of 7,892 signs (7.1%), 69 of them supplied.
+2. An editor settled each page against the image. A sign may be changed to a listed look-alike (c/e, d/y, a/n, g/z, h for a long s joined to the next letter, and so on) when the word needs it and the shape allows it. A change the shape does not allow is marked `x!` and shows as a bracketed letter. Every departure from the frozen reading is counted and listed in `departures.tsv`: 558 of 7,892 signs (7.1%), 69 of them supplied. The other 489 are 329 changes to a listed look-alike (c/e 71, d/y 68, a/n 60, h against f n or f r 35, e/d 20, g/z 17 and smaller classes), 44 reader's doubts settled for the first reading, 43 regroupings, 13 signs added, 11 dropped and 49 single-sign changes outside the classes. The words they fall in are probable, below.
 3. The register copy was then collated and both letters reread (Codex).
 4. Blind checks, below. Readings that failed them were moved to supplied or doubtful.
 
@@ -48,14 +49,14 @@ The scripts, the first two readers' transcriptions, the page notes and the check
 
 A word unit is a word of the decryption; a code counts once even when it stands for a title of several words.
 
-| | Read as written | With a supplied letter | Doubtful sign or inferred code | Unread | Total |
-|---|---:|---:|---:|---:|---:|
-| cc. 78r-79r, 4 May | 731 (93.84%) | 29 | 11 | 8 | 779 |
-| cc. 174r-175v, 9 January | 1,277 (95.30%) | 42 | 11 | 10 | 1,340 |
+| | Sure | Probable | With a supplied letter | Doubtful sign or inferred code | Unread | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| cc. 78r-79r, 4 May | 601 (77.15%) | 130 | 29 | 11 | 8 | 779 |
+| cc. 174r-175v, 9 January | 1,001 (74.70%) | 276 | 42 | 11 | 10 | 1,340 |
 
-Only the first column counts as read. The January letter is over the 95% bar on this count by four words (it needs 1,273); the May letter is not. Words that survive only in the register add nothing to either count.
+Only the first column counts as read, so both letters are read in part. A word is probable (`word*` in the reading) when it holds a sign that differs from the frozen shape reading, other than a supplied one: a change to a look-alike, a reader's doubt settled, a regrouping, a sign added or dropped. Those choices were made by AI agents, the editor and Codex's rereads, and the blind readers are AI agents too, so a blind confirmation does not make a word sure. A word is also probable when it holds a code valued from the register: 15 (mm), 95, 96, L^6, L^22, L^54 (two words in May, eight in January). L^30 is the seventh register value; its words were already counted as inferred. By cause, a word may have several: in May c/e 23, regrouped 19, h against f n or f r 16, d/y 15, a/n 15, reader's doubt 13; in January d/y 45, c/e 44, a/n 41, regrouped 30, other 27, reader's doubt 22. `check_readme.py -v` in the edition repository prints the full list.
 
-What the register does add to the January count: seven word units are codes whose value comes from it (95, 96 three times, L^6, L^22, L^54). Without them the letter stands at 1,270, under the 1,273 it needs. So the January letter is over the bar only with code values taken from the register, and the reviewer should weigh that.
+Counted as read, the probable words would give 731 of 779 (93.8%) and 1,277 of 1,340 (95.3%), the figures first submitted. What would move them to sure is a blind check of the shapes by a person, under the rule of 25 Nov 2026. Words that survive only in the register add nothing to either count.
 
 ## Blind checks
 
@@ -63,8 +64,8 @@ Readers had unlabelled crops and a description of the sign shapes, and no text. 
 
 - **Names and numbers** (31 crops): both readers gave the edition's signs for 23, one of the two for 6, neither for 2.
 - **The *ge* group** (*genti*, *diligentia*): both readers read a single h in six of six places. These are supplied, *[g]enti*.
-- **Sixteen places in the May letter reread after the register was found**, with seven controls; key and scoring rule committed before the readers reported. Both readers gave the new signs in two places and the old signs in three; they split on the rest. Ten words were moved to supplied or doubtful: *co[n]*, *i[l]*, *[s]i*, *[s]emo*, *obgli[g]ati*, *co[s]e*, *Pi[s]a*, *[L]iuorno*, *[s]a*, and the name code at B08. That took the May letter from 741 to 731, under the bar. The readers were not consistent on the controls either (two of seven matched sign for sign), so a split is weak evidence both ways.
-- **Thirty-eight places in the January letter reread after the register was found**, with nine controls, key committed first; single swaps inside one look-alike pair were left out. Six of nine controls matched sign for sign. Both readers gave the new signs in six places and the old signs in four. Eleven readings were not confirmed on the changed signs and ten words were moved to supplied or doubtful: *[?non]* (D07), *[?Fernese]*, *ne [s]e*, *s[i]a*, *a[cc]enna*, *p[er]*, *ue[n]uta*, *pre[g]aua*, *s[a]ppeuo*, *[la]*, *ta[n]to*. That took the January letter from 1,287 to 1,277.
+- **Sixteen places in the May letter reread after the register was found**, with seven controls; key and scoring rule committed before the readers reported. Both readers gave the new signs in two places and the old signs in three; they split on the rest. Ten words were moved to supplied or doubtful: *co[n]*, *i[l]*, *[s]i*, *[s]emo*, *obgli[g]ati*, *co[s]e*, *Pi[s]a*, *[L]iuorno*, *[s]a*, and the name code at B08. That took the May letter from 741 to 731 (before the recount). The readers were not consistent on the controls either (two of seven matched sign for sign), so a split is weak evidence both ways.
+- **Thirty-eight places in the January letter reread after the register was found**, with nine controls, key committed first; single swaps inside one look-alike pair were left out. Six of nine controls matched sign for sign. Both readers gave the new signs in six places and the old signs in four. Eleven readings were not confirmed on the changed signs and ten words were moved to supplied or doubtful: *[?non]* (D07), *[?Fernese]*, *ne [s]e*, *s[i]a*, *a[cc]enna*, *p[er]*, *ue[n]uta*, *pre[g]aua*, *s[a]ppeuo*, *[la]*, *ta[n]to*. That took the January letter from 1,287 to 1,277 (before the recount).
 - **D07, *non* or *ben*.** Both blind readers saw 55 (*ben*) and not 53 (*non*) in *[?non] m'ho sapputo imaginar la ragion*. The register has the negative (*né io mai ho saputo imaginarmi la ragion*), and the sentence needs it; WAINUT's transcription can be compared at this place.
 - **Figure groups or letters.** The pairs read as 95, 96, 61 and 64 were given by one reader as digits and by the other as letters (z s, z b, b i, b q). The shape allows both; the choice rests on the sense and, for 95 and 96, on the register.
 - **A second edit of c. 174r** from a checkout with no edition in it agreed on 321 of 328 words.
