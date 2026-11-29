@@ -813,8 +813,10 @@ function goTo(target) {
 // ---- UI ------------------------------------------------------------------------------------------------
 const $ = id => document.getElementById(id);
 const slider = $('slider'); slider.max = N;
+const otherRooms = $('otherRooms');
 function updateUI() {
   const c = current;
+  if (otherRooms) otherRooms.href = `rooms.html?open=${c}`;
   $('lblL').textContent = c < N ? `left: ${leaves[c].front.label}` : '';
   $('lblR').textContent = c > 0 ? `right: ${leaves[c-1].back.label}` : '';
   $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;

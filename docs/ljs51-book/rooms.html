@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading rooms · Cyphersolver</title>
+  <style>
+    :root { color-scheme: dark; color: #efe6d4; background: #14110e; font: 16px/1.45 Georgia, serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { min-height: 100dvh; display: grid; grid-template-rows: auto auto 1fr; }
+    header, nav { padding: 12px clamp(14px, 3vw, 32px); }
+    header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 20px; flex-wrap: wrap; }
+    h1 { font-size: 1.5rem; margin: 0; }
+    p { margin: 0; }
+    a { color: #ead2a8; text-underline-offset: .18em; }
+    nav { display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid #594b38; }
+    nav a, button { border: 1px solid #77654b; border-radius: 6px; padding: 5px 10px; }
+    nav a { text-decoration: none; }
+    nav a[aria-current="page"], button[aria-pressed="true"] { background: #ead2a8; color: #241b11; }
+    button { font: inherit; cursor: pointer; color: inherit; background: #2b2119; }
+    section { display: grid; grid-template-rows: minmax(19rem, 1fr) auto; }
+    [hidden] { display: none !important; }
+    #model, #alexandriaView { width: 100%; height: 100%; border: 0; display: block; }
+    #alexandriaView { position: relative; overflow: hidden; background: #241b11; }
+    canvas { position: absolute; inset: 0; display: block; touch-action: none; }
+    #roomStatus { position: relative; padding: 16px; }
+    .room-footer { display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; padding: 12px clamp(14px, 3vw, 32px); }
+    .room-footer p:first-child { flex: 1 1 26rem; }
+  </style>
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/" } }
+  </script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Reading rooms</h1>
+    <a id="returnToBook" href="index.html?view=book">Return to LJS 51</a>
+  </header>
+  <nav aria-label="Choose a reading room">
+    <a id="damascusLink" href="index.html">Ẓāhirīya Library</a>
+    <a id="mogilaLink" href="?room=mogila" aria-current="page">Mogiła Abbey</a>
+    <a id="alexandriaLink" href="?room=alexandria">Library of Alexandria</a>
+  </nav>
+  <section id="mogilaRoom" aria-label="Mogiła Abbey Gothic Library">
+    <div id="mogilaView"></div>
+    <div class="room-footer">
+      <p>Historic library interior in Kraków, Poland. 3D model by Paweł Szelest for Virtual Museums of Małopolska, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      <a href="https://sketchfab.com/3d-models/gothic-library-abf15eb87b85435d9ace290b84d8d856">View on Sketchfab</a>
+    </div>
+  </section>
+  <section id="alexandriaRoom" aria-label="Library of Alexandria Book Room" hidden>
+    <div id="alexandriaView"><p id="roomStatus" role="status">Loading the Book Room…</p></div>
+    <div class="room-footer">
+      <p>Historically informed reconstruction of the Book Room, adapted from Ethan Mollick’s <a href="https://github.com/emollick/alexandria-mouseion/tree/c2856df63fa2aba99f19fe62a1af2743b04da5c8">Alexandria Mouseion</a> under the <a href="alexandria/LICENSE">MIT license</a>. <a href="https://alexandria-mouseion.netlify.app/">Visit the full reconstruction</a>.</p>
+      <button id="flyRoom" type="button" aria-pressed="false" disabled>Fly around</button>
+      <button id="resetRoom" type="button" disabled>Reset view</button>
+      <p id="roomHints" hidden>WASD to move · Drag to look · E / Q to rise or descend · Esc to exit</p>
+    </div>
+  </section>
+  <noscript><p>Enable JavaScript to explore the room models.</p></noscript>
+</main>
+<script type="module" src="rooms.js"></script>
+</body>
+</html>
