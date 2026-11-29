@@ -1,6 +1,6 @@
 # Translation of cc. 174r-175v, Ercole Gonzaga to Ferrante Gonzaga, Mantua, 9 January 1544
 
-Same blocks and the same holes as `reading_0174_0175.md`.
+Same blocks and the same holes as `reading_0174_0175.md`; probable words (`word*`) are not marked again here.
 
 EN[D01-D07]: As Your Excellency may have seen from the many reports I have given you from time to time, I have always taken great pains to learn the Pope's dealings with France, at my own expense and trouble and at manifest danger to those who have served me in it; and I did it all so as to inform His Majesty and his ministers, to whom it seems to me this diligence of mine has always been little welcome; indeed they have held that I am being duped by whoever gives me the reports.
 
