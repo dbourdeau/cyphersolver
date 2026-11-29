@@ -9,12 +9,12 @@ Regle (fixee avant tout resultat) :
   triee par chain_id ; on retient les 7 premieres dont la fuite 12-grammes <= 5 % (corpus du modele 4-grammes OU du
   lexique), les autres sont notees 'fuite'. Si la tranche a moins de 7 eligibles, on prend tout ce qui passe."""
 import json, subprocess, sys, os, random
-sys.path.insert(0, "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/scripts")
+sys.path.insert(0, "<WORKDIR>/ljs51-aveugle/scripts")
 from common import words, strip_meta, CORPUS, TRAIN
-C = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/cyphersolver-pr/clone"
+C = "<WORKDIR>/cyphersolver-pr/clone"
 REF = "d8ac608093e1149f9456eaa2c99bb456ca0abc92"
-E = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-echelle/"
-LEXCORP = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-22r1-61r3/modele/CORPUS-LM2.txt"
+E = "<WORKDIR>/ljs51-echelle/"
+LEXCORP = "<WORKDIR>/ljs51-22r1-61r3/modele/CORPUS-LM2.txt"
 OUT = E + "transcriptions/"
 SEED, PER = 2812, 7
 BINS = ((40,55),(56,70),(71,85),(86,100))

@@ -1,8 +1,8 @@
 """Compte du vivier eligible (sans lire le clair : seulement sa presence). Diagnostic de faisabilite, pas de tirage."""
 import json, subprocess, os, sys
-C = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/cyphersolver-pr/clone"
+C = "<WORKDIR>/cyphersolver-pr/clone"
 REF = "d8ac608093e1149f9456eaa2c99bb456ca0abc92"
-E = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-echelle/transcriptions/"
+E = "<WORKDIR>/ljs51-echelle/transcriptions/"
 def show(p): return subprocess.run(["git","-C",C,"show",f"{REF}:{p}"],capture_output=True,text=True,check=True).stdout
 chains = {c['chain_id']: c for c in json.loads(show("targets/ljs51corpus/chains_all.json"))}
 names = [n for n in subprocess.run(["git","-C",C,"ls-tree","--name-only",REF,"targets/ljs51corpus/keys_eye/"],capture_output=True,text=True).stdout.split() if n.endswith('.json')]

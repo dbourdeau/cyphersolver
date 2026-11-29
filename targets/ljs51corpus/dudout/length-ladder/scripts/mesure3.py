@@ -7,13 +7,13 @@ Accord en caracteres (difflib, plus longue des deux, lettres seules) avec le cla
 Critere par chaine : accord >= 0.85 ET >= meilleur temoin + 0.30. Verdict sur la regle : voir PREREG."""
 import sys, os, json, random, difflib, subprocess, hashlib, time, math
 from multiprocessing import Pool
-sys.path.insert(0, "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/scripts")
+sys.path.insert(0, "<WORKDIR>/ljs51-aveugle/scripts")
 from common import LETTERS, words
 from sigparse import read_sig
-E = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-echelle/"
-B = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-22r1-61r3/"
-AV = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/ljs51-aveugle/"
-C = "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/cyphersolver-pr/clone"
+E = "<WORKDIR>/ljs51-echelle/"
+B = "<WORKDIR>/ljs51-22r1-61r3/"
+AV = "<WORKDIR>/ljs51-aveugle/"
+C = "<WORKDIR>/cyphersolver-pr/clone"
 REF = "d8ac608093e1149f9456eaa2c99bb456ca0abc92"
 LM = AV + "modele/lm4_sp.bin"; LEX = B + "modele/lex.bin"
 RHO, LAM, R, IT, SEED, NW = "-5", "8", "20", "500000", 2811, 200

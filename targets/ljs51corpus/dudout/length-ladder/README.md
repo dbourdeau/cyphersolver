@@ -6,6 +6,8 @@
 
 **Protocol** (`freeze/PREREG.md`, in French). 21 divided chains never measured by us, 40-85 signs, 7 per bin drawn with seed 2812 (`scripts/selection3.py`; 12-gram leak ≤ 5 %; exclusions in `transcriptions/EXCLUES-*`). Input = sign sequences only. Solver, lexicon, 4-gram model and settings reused unchanged from `dudout/hard-strings` (same SHA-256). 200 shuffled-ciphertext controls per chain and solver. Rule per chain: character agreement ≥ 0.85 and ≥ best control + 0.30. Freeze manifest `4def7f9767545fc2989df6ebc3d783335013e4480367605507524df6883cb72d` posted on #1023 (issuecomment-7247524671) before the run. One run.
 
+**Path redaction (read before checking the freeze).** In `scripts/mesure3.py`, `scripts/pool.py` and `scripts/selection3.py`, our local working-directory prefix was replaced by the literal `<WORKDIR>/` after the run. No other byte was changed. These three files therefore no longer match `freeze/MANIFEST.sha256`; the frozen originals have the hashes listed there (mesure3 `2516d4e2…80af`, selection3 `0fda0e54…b4ae`, pool `cd1e5422…cd92`). The originals are available privately on request, so the freeze can be checked byte for byte. Every other file in the manifest is unchanged and can be checked directly with `sha256sum -c freeze/MANIFEST.sha256`.
+
 **Result** (`results/COURBE.md`, `results/RESULTATS.tsv`).
 
 | length bin | word-level solver (decisive) | character-level solver (reported) |
