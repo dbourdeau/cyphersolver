@@ -15,6 +15,13 @@ words are sure** (cipher words; measured on our copy, 18 Nov 2026), below the 95
 82.1%. The gloss of the time of letter 108 (1707) confirms 80 values of the key and gives four more (section
 "Letters 108 and 119", 18 Nov 2026); a measurement on letter 119 failed.
 
+**29 Nov 2026: L3 and L4 are not first readings.** Their registered clear copies (minutes) are in the Riksarkivet,
+Riksregistraturet 1706, SE/RA/1112.1/B/640: L3 on images 89-91, L4 on images 121-122 (section "Riksregistraturet
+minutes"). They were located by Brice Dudout (with Claude). The key was corrected and extended from them (K5), and the
+readings were redone with it: L3 0.968, L4 0.951 by the repository's count, but these figures measure agreement with
+the period clear text from which K5's new values were taken, not an independent reading. The state of the two
+documents stays as filed until a reader records a `reading_review`.
+
 ## Source
 
 - Uppsala University Library, **F 470** (Alvin record 634917): "Coll. Mss. Regis Gustavi III:ii vol. 60, Äldre svenska
@@ -49,9 +56,10 @@ names in alphabetical order (433 af, 452 armée, 516 Eder, 537 fiende, 542 för,
   Lewenhaupt. Uddgren, *Karolinen Adam Ludvig Lewenhaupt* II (1950), quotes the king's orders of 21 Jan and 19 Feb 1706
   (and 11 Aug 1705) in clear from the **Riksregistraturet** (registered copies, Riksarkivet), and says nothing of a
   reading of this cipher; for 1704 he notes that Lewenhaupt lacked the key.
-- **Not checked:** whether the Riksregistraturet 1706 holds the clear texts of **21 Feb (L3) and 2 Mar 1706 (L4)**.
-  sok.riksarkivet.se answered with an anti-robot check, which we do not pass; no volume was consulted. If those copies
-  exist, L3 and L4 are not first readings.
+- **Checked 29 Nov 2026:** the Riksregistraturet 1706 holds the clear texts of **21 Feb (L3) and 2 Mar 1706 (L4)**
+  (section "Riksregistraturet minutes"). L3 and L4 are therefore not first readings. (On 17 Nov sok.riksarkivet.se had
+  answered with an anti-robot check; on 29 Nov Brice Dudout passed it in his own browser and the volume was then read
+  through the public IIIF images.)
 - L1 and L2 are read by the decipherment and gloss of the time; we used them as key material, not as new readings.
   Part of L3 (passage 2) recalls L1.
 - Repository (17 Nov 2026, origin/main d19e4dba3): no target, catalogue entry, lead, issue or pull request mentions
@@ -108,14 +116,18 @@ were made, each on a different letter.
 - Key K3 (`key/key_K3_after_measure.json`, 244 codes) = K2 plus about 30 values taken from L3 and the
   context (509 den, 680 wäl, 199 ne, 652 samma, 597 magasin, 721 Lifland, 744 Riga, 548 garnison, ...). Not validated
   by a measurement.
-- Key K4 (`key/key_K4_with_gloss108.json`, `key.tsv`, 256 codes, 18 Nov 2026) = K3 plus 12 sure values read in the
-  gloss of the time of letter 108 (below). The decryption files and `validation.tsv` are regenerated with K4
-  (`python3 -I tools/make_texts.py key/key_K4_with_gloss108.json`).
+- Key K4 (`key/key_K4_with_gloss108.json`, 256 codes, 18 Nov 2026) = K3 plus 12 sure values read in the
+  gloss of the time of letter 108 (below).
+- Key K5 (`key/key_K5_after_minutes.json`, `key.tsv`, 286 codes, 29 Nov 2026) = K4 corrected and extended from the
+  Riksregistraturet minutes of L3 and L4 (section "Riksregistraturet minutes"). Since 29 Nov 2026 the decryption files,
+  `key.tsv` and `validation.tsv` are regenerated with K5 (`python3 -I tools/make_texts.py key/key_K5_after_minutes.json`);
+  the 18 Nov text below describes the K4 state.
 - **Filed as "decoded, not read" (18 Nov 2026).** The reading and translation files below are shown for others to
   improve; they are not counted as a reading. The word counts are kept as measurements.
 - Decryptions: `L3_21feb1706_decryption.txt`, `L4_2mar1706_decryption.txt` (`tools/make_texts.py`). Readings in Swedish
-  (`readings/*_reading_sv.txt`) and English (`readings/*_translation_en.md`). Marks: plain = sure, {word} = probable,
-  [word] = supplied, ‹…› = unread; a word with an unread part counts as unread.
+  (`readings/*_reading_sv.txt`) and English (`readings/*_translation_en.md`). On 18 Nov the marks were: plain = sure,
+  {word} = probable, [word] = supplied, ‹…› = unread; a word with an unread part counts as unread. The files were
+  rewritten on 29 Nov 2026 with K5 and the marks stated in their headers (section "Riksregistraturet minutes").
 - Word counts, measured on our copy (counted mechanically from the reading files, 18 Nov 2026, after the K4 values).
   The read share follows the rule of 16 Nov 2026 (PR #728): cipher words only, and only sure words count as read;
   probable, supplied and unread words are holes. A word counts as sure only when it reads as sense in its sentence
@@ -138,7 +150,7 @@ were made, each on a different letter.
   push into Courland and a detachment into Samogitia to drive the enemy out. L4 reports a detachment sent towards Sadowa
   that found the enemy, Russian artillery with Wiśniowiecki and Ogiński and the Lithuanian troops, a march towards
   Vilna, and expects Lewenhaupt to be on the march towards Lithuania.
-- Doubtful values: 154 (le/lu), 96 (fe; L1 Grodno wants g), 174 (re/ra), 614, 661, 522; names 721, 744, 738
+- Doubtful values (18 Nov; settled by the minutes on 29 Nov, see below): 154 (le/lu), 96 (fe; L1 Grodno wants g), 174 (re/ra), 614, 661, 522; names 721, 744, 738
   set from the context and the alphabetical order. (629 and 520, doubtful on 17 Nov, are now glossed in letter 108.)
 - Copy variants in L3: 109/103, 45/75 (B's 75 = u, "undfått", is right), 676/776.
 - The standard statistical check (`docs/_validate.py`) could not run on 17 Nov 2026: the sv-gutenberg corpus download
@@ -179,10 +191,64 @@ Two later letters of Charles XII to Lewenhaupt in F 470 use the same table. File
   not filed as a reading here and is not a document of this target.
 - No fresh portion of this cipher is left in F 470 for a further measurement.
 
+## Riksregistraturet minutes (29 Nov 2026)
+
+- **Source.** Riksarkivet, Riksregistraturet 1706 (January-September), reference code SE/RA/1112.1/B/640, 743 images,
+  IIIF manifest `https://lbiiif.riksarkivet.se/arkis!A0039135/manifest` (image n: `arkis!A0039135_0000n`). Image
+  numbers below are the IIIF sequence numbers; folio numbers are those written on the leaves. The images were used for
+  study only: **no Riksarkivet image is attached to or reproduced in this repository**; they are kept on an external
+  disk of the contributor.
+- **L3 (21 Feb 1706): images 89-91, fols. 86r-88r**, margin "21", heading "Till General Lieutenanten Grefwe
+  Lewenhaupt, swar på dess bref, och huru han sig wid närwarande conjuncturer skall förhålla", countersigned Piper,
+  signed Carolus. Transcription: `transcription/RR1706_L3_21feb1706_minute.txt`.
+- **L4 (2 Mar 1706): images 121-122, fols. 118r-119r**, heading "Til General Lieutenanten Grefwe Lewenhaupt,
+  notification om partiet som slagit fienden och sedan gått til Wilna, item om General Rehnschiölds seger",
+  countersigned Piper, incipit "Wåra förre af d. 19 och 21 Februarii ...". Transcription:
+  `transcription/RR1706_L4_2mar1706_minute.txt`. The paragraph on Rehnskiöld's victory has no counterpart among the
+  cipher groups of L4.
+- **L2 (19 Feb 1706) not found.** Images 84-86 (fols. 80v-83r, margin "19") hold a letter of 19 Feb 1706 that speaks of
+  "General Lieutenanten Grefwe Lewenhaupt" in the third person: it is addressed to someone else, not to him, and is not
+  the register copy of L2. L2 keeps the gloss of the time (F 470, 295-297) as its only clear text.
+- **Transcription.** Two passes on each minute (whole openings, then enlarged crops line by line); the places where
+  the passes differed are listed at the end of each file with the reading kept. Early 18th-century chancery hand.
+- **Key K5** (`key/key_K5_after_minutes.json`, `key.tsv`; list with the evidence for each value:
+  `protocol/K5_minutes_changes.tsv`). The decryptions of L3 and L4 with K4 were aligned word by word with the minutes.
+  The values were set after the minutes had been read: this is key work from a known plaintext, **not a measurement**.
+  - **Confirmed** by the alignment (K4 values that the minute bears out): among them the doubtful ones of 18 Nov,
+    154 le (skulle, skole), 96 fe (fält), 174 re (redan, läre), 10 ch (ryck-, afskickat, tilräckeligit), 744 Riga,
+    721 Lifland; and 520 eller, 629 parti, 544 fram, 557 han from letter 108.
+  - **Corrected (11):** 565 huru → hos; 642 på → regementer; 316 nda → des; 217 f → su; 8 o → c; 249 sina → si;
+    145 t → jä; 180 sa → jä; 258 w → we; 672 pper → troupper; 591 kunn → kunna. Each is justified in the tsv by its
+    alignments; ten of the eleven also fit L1 or L2 (for 217 and 8: L1's "med god" 217 8 43 12 68 is "success"; the
+    decipherment of the time on 293 renders the sense, "fordel", which is where K2's f and o came from). 180 rests on
+    three alignments in L3 only, and its place in the syllable blocks is not explained.
+  - **Added (29) and one null:** 614 när, 616 några, 522 emedan, 571 huru, 661 skrifwelse, 240 tretton, 262 ett,
+    282 tretti, 651 sak, 380 ska, 134 ga, 305 gare, 310 ce, 345 ce, 405 iske, 454 armee, 638 qwarter, 130 fä, 83 bo,
+    79 z, 188 la, 200 ni, 185 ki, 183 ka, 142 ho, 233 sex (the figure 6), 376 erat, 580 ingen, 681 wett; 2 = null.
+  - **Kept out (probable only):** 364 gen, 30 pp, 738 swen (against the alphabetical order of the names).
+  - **Encipherer's slips** (both copies of L3 carry them; L4 has one copy): L3 370 for 730 (Moscowitiske; 370 = lunda is
+    attested on 292/293), L3 661 for 161 in the second "Samoiten"; L4 52 twice where no letters are wanted, and 72 (st)
+    twice where t is wanted.
+- **Readings redone with K5** (`readings/*_reading_sv.txt`, translations beside them). Marks: plain = given by K5; [x] =
+  letters or words the key does not give, supplied from the minute (holes); [?x] = probable (holes); {-x} = a slip
+  group dropped; «...» = clear words of the letter (outside the count). Counted with
+  `research/reading_audit/v10_relabel.py` (`measure_text`): **L3 299 words, 10 holes, 0.968; L4 116 words, 6 holes,
+  0.951.** The word totals differ from the 18 Nov counts (323 and 123) because the word division now follows the
+  minute (derhos, derå, tilbakar ...). These shares measure how far K5 gives the period clear text; K5's new values come
+  from that text, so they are not a test of the key. The 18 Nov figures without the minute (0.737, 0.764) are kept in
+  the profile as `fraction_read`.
+- **What a measurement would need (not run).** The minutes are a reference for a per-group measurement of the frozen
+  K2 (or K4) on L3 and L4, but L3 and L4 have been seen with every key since 17 Nov, and K5 was fitted on the minutes.
+  If one is wanted, freeze first, with the hash recorded outside this branch (the route for #1023): the two minute
+  transcriptions as committed here, a word-to-group alignment file of L3 and L4 against the minutes written before any
+  score, `key/key_K2_frozen.json` (SHA faf24a30...) and `key/key_K4_with_gloss108.json`, and the metric (share of cipher
+  groups whose key value agrees with the letters of the minute, by `tools/holdout/` rules). It would show how far K2
+  was right on L3, not validate K5. Not done here.
+
 ## Remaining gaps
-- L3, 50 unread words (code groups 614, 616, 522, 661, 571, 240, 262, 282, 405, 454, 638, 738 and undivided letter runs) - blocker: open-codes; most occur once or twice, no decipherment of the time for this letter, and the gloss of letter 108 does not cover them
-- L4, 22 unread words (codes 681, 580, 233, 376 and undivided runs) - blocker: open-codes; single copy, no gloss, not covered by the gloss of letter 108
-- Riksregistraturet 1706 copies of 21 Feb and 2 Mar 1706 - blocker: needs-physical-access; the Riksarkivet search answers with an anti-robot check, which we do not pass
+- L3, 10 holes after the minute (3 probable values 364, 30, 738; 2 encipherer's slips 370, 661; 145 in "ry ch 145 in"; 4 words a letter short or wrong: innerlie, beråttes, skulla, skäck) - blocker: open-codes; each group occurs once in this letter, and the minute gives only the word, not the value
+- L4, 6 holes after the minute (364 in wä-gen; 52 and 72 used where the minute wants nothing or t; partit for partiet twice) - blocker: open-codes; single copy
+- Register copy of L2 (19 Feb 1706) - blocker: needs-physical-access; not among images 84-86 of the Riksregistraturet 1706, the rest of the volume not searched for it
 
 ## Escalation
 - [x] siblings: all class A letters of F 470 used (L1-L4, both copies of L2 and L3); class C letters looked at (different table); 1707 letters 108 (glossed, used for the key) and 119 (measured, failed) added on 18 Nov 2026
@@ -191,7 +257,7 @@ Two later letters of Charles XII to Lewenhaupt in F 470 use the same table. File
 - [x] print: Carlson 1893 (no letter to Lewenhaupt), Uddgren 1950 (orders of 21 Jan and 19 Feb 1706 quoted in clear from the Riksregistraturet; 21 Feb and 2 Mar not found there by keyword); Riksregistraturet itself not consulted
 - [x] key-rebuild: key extended by the alphabetical bracketing of the nomenclator and the context (K3, +26 codes)
 - [x] retry: every unread group of L3 and L4 rerun with K3 and regraded
-- [ ] Riksregistraturet 1706: to be checked by a person (anti-robot check)
+- [x] Riksregistraturet 1706: checked 29 Nov 2026 on the IIIF images; minutes of L3 and L4 found (images 89-91, 121-122) and used to correct and extend the key (K5)
 
 ## Credits
 - Decipherment of the time of L1 (image 293) and the gloss of L2 (295-297): the Swedish chancery or Lewenhaupt's
@@ -199,4 +265,8 @@ Two later letters of Charles XII to Lewenhaupt in F 470 use the same table. File
   material, 18 Nov 2026).
 - Images: Uppsala University Library (Alvin).
 - Pointers: Carlson 1893 (system description, corpus), Uddgren 1950 (Riksregistraturet).
-- Transcription, key, measurements and readings: Brice Dudout's agents (Claude Opus 5.5), 17 and 18 Nov 2026.
+- Registered clear copies (minutes) of L3 and L4: the Swedish field chancery, 1706 (Riksarkivet, Riksregistraturet
+  1706, SE/RA/1112.1/B/640, images 89-91 and 121-122). Located by Brice Dudout (with Claude), 29 Nov 2026; used for
+  study only, not reproduced here.
+- Transcription, key, measurements and readings: Brice Dudout's agents (Claude Opus 5.5), 17 and 18 Nov 2026;
+  transcription of the minutes, key K5 and readings redone, 29 Nov 2026.
