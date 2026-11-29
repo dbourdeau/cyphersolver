@@ -1,10 +1,14 @@
 """Publish the individual casebook transcriptions from the reviewed corpus tables."""
 from collections import Counter
+import argparse
+from functools import lru_cache
 from html import escape
 import json
 from pathlib import Path
 import re
 import sys
+
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -22,6 +26,8 @@ CATALOGUE = {"1r.2": 3938, "12v.8": 3939, "12v.11": 3940,
              "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
 DATE = "29 Nov 2026"
 MANUSCRIPT_DATE = "text c. 1330–1361; copy 15th c."
+WRITINGS = DOCS / "ljs51-cipher-images"
+OPPENN = "https://openn.library.upenn.edu/Data/0001/ljs51/"
 
 
 def sections(prefix):
@@ -33,6 +39,97 @@ def sections(prefix):
                 raise ValueError(f"Duplicate {prefix} entry: {identifier}")
             result[identifier] = (material.strip(), path.name)
     return result
+
+
+def translation_records():
+    records = {}
+    for path in sorted(CORPUS.glob("translation_0*.md")):
+        parts = re.split(r"^## ([^\n]+)\n", path.read_text(encoding="utf-8"), flags=re.M)
+        for title, block in zip(parts[1::2], parts[2::2], strict=True):
+            blocks = re.findall(r"^\*\*(?:English|Translation)[^*]*\*\*[^\S\n]*(.*?)(?=^\*\*|^---|\Z)",
+                                block, flags=re.M | re.S)
+            english = "\n\n".join(part.strip() for part in blocks if part.strip())
+            notes = re.findall(r"^\*\*(?:Metre|Note|Technique note)[^*]*\*\*[^\S\n]*(.*?)(?=^\*\*|^---|\Z)",
+                               block, flags=re.M | re.S)
+            if english:
+                records[title.split()[0]] = (english, " ".join(note.strip() for note in notes if note.strip()), path.name)
+    supplement = CORPUS / "translation_supplement.md"
+    parts = re.split(r"^## ([^\n]+)\n", supplement.read_text(encoding="utf-8"), flags=re.M)
+    for title, block in zip(parts[1::2], parts[2::2], strict=True):
+        paragraphs = re.split(r"\n\s*\n", block.strip())
+        identifier = title.split()[0]
+        if identifier == "20r.8+47r.1":
+            english = next(p for p in paragraphs if p.startswith("1. What"))
+            english += "\n\nVerses 6–8\n\n" + records["47r.1"][0]
+        elif identifier == "46v.11+13r.1":
+            english = next(p for p in paragraphs if p.startswith("I said to my soul"))
+        elif identifier == "49r.1":
+            english = next(p for p in paragraphs if p.startswith("At forenoon"))
+        elif identifier == "63v.1":
+            english = next(p for p in paragraphs if p.startswith("My member"))
+        else:
+            raise ValueError(f"Unreviewed translation supplement: {title}")
+        notes = "\n\n".join(p for p in paragraphs if p.startswith(("The compiler", "The referent", "(confidence")))
+        records[identifier] = (english, notes, supplement.name)
+    return records
+
+
+@lru_cache(maxsize=32)
+def source_lines(images, number):
+    path = images / "signs_v2" / f"{number:04d}" / "lines.json"
+    return json.loads(path.read_text(encoding="utf-8"))["lines"]
+
+
+def manuscript_crops(slug, location, images):
+    figures = []
+    for folio, first, last, number in re.findall(
+            r"f\. (\d+[rv]) l\.(\d+)-(\d+) \(image (\d+)\)", location):
+        number, first, last = int(number), int(first), int(last)
+        selected = [line for line in source_lines(images, number) if first <= line["index"] <= last]
+        if not selected:
+            continue
+        boxes = [(line["x0"], line["y0"], line["x1"], line["y1"]) for line in selected]
+        boxes += [tuple(red["box"]) for line in selected for red in line.get("red_letters", [])]
+        bounds = tuple((min if k < 2 else max)(box[k] for box in boxes) + (-46 if k < 2 else 46)
+                       for k in range(4))
+        name = f"{slug}_{number:04d}-{first}-{last}.jpg"
+        path = WRITINGS / name
+        if not path.is_file() or path.stat().st_size >= 400_000:
+            with Image.open(images / "master" / f"0084_{number:04d}.tif") as source:
+                x0, y0, x1, y1 = bounds
+                crop = source.crop((max(0,x0), max(0,y0), min(source.width,x1), min(source.height,y1))).convert("RGB")
+                crop.thumbnail((1100, 1600), Image.Resampling.LANCZOS)
+                for quality in range(86, 59, -4):
+                    crop.save(path, quality=quality, optimize=True)
+                    if path.stat().st_size < 400_000:
+                        break
+                else:
+                    raise ValueError(f"Crop exceeds 400 KB: {path}")
+        with Image.open(path) as crop:
+            width, height = crop.size
+        excerpt = f"Folio {folio}, lines {selected[0]['index']}–{selected[-1]['index']}"
+        figures.append(f'<figure><a href="ljs51-book/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
+                       f'alt="Manuscript excerpt from Penn LJS 51, {excerpt.lower()}" loading="lazy"></a>'
+                       f'<figcaption>{excerpt}. University of Pennsylvania, Kislak Center, LJS 51, via OPenn (image {number:04d}).</figcaption></figure>')
+    if not figures:
+        raise ValueError(f"No manuscript excerpts for {slug}: {location}")
+    return "\n".join(figures)
+
+
+def translation_html(record, confirmed):
+    if record is None:
+        return ""
+    english, notes, filename = record
+    paragraphs = [re.sub(r"(?m)^>\s?", "", p).strip() for p in english.split("\n\n")]
+    text = "".join(f"<p>{escape(p)}</p>" for p in paragraphs if p)
+    heading = "English translation" if confirmed else "English translation of the candidate plaintext"
+    context = ("This translation follows the manuscript’s clear copy as recorded in the corpus translation files. "
+               "Where it differs, the Arabic above follows the sign alignment.")
+    if not confirmed:
+        context = "The clear passage is translated here as proposed evidence. Its alignment with the ciphertext remains unconfirmed."
+    return (f'<h3>{heading}</h3><p>{context}</p><blockquote>{text}</blockquote>'
+            + (f'<p>{escape(notes)}</p>' if notes else "")
+            + f'<p><a href="{RAW}{filename}">Translation notes and confidence</a></p>')
 
 
 def classification(identifier, open_states):
@@ -65,7 +162,7 @@ def details(cipher):
     return blocks
 
 
-def render(entry, identifier, cipher, arabic, cfile, afile, images):
+def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, translation, location):
     label = escape(entry["label"])
     selector = identifier.replace("+", "")
     scan_links = " · ".join(
@@ -88,12 +185,21 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images):
     if (CORPUS / "keys_eye" / f"{identifier}.json").is_file():
         key_id = escape(identifier)
         key_link = f'<li><a href="{RAW}keys_eye/{key_id}.json">Sign-by-sign key record or inventory</a></li>'
+    if entry["method"] == methods.NOT and identifier not in UNALIGNED_PLAINTEXT:
+        english = "<p>No English translation is available because the cipher remains unread.</p>"
+    else:
+        if translation is None:
+            raise ValueError(f"Missing translation evidence: {identifier}")
+        english = translation_html(translation, entry["method"] != methods.NOT)
+    signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
+    measure = f" · {signs[1]} cipher signs" if signs else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{label}</title>
+<meta name="description" content="{escape(entry['blurb'], quote=True)}">
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="top" class="nojs">
@@ -104,16 +210,26 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images):
 <p class="sub">{escape(entry['blurb'])}</p>
 </section>
 <main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">{entry['stt']}{measure}</span></p>
+<dl>
+<dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 51. {escape(location)}</dd>
+<dt>How the text was obtained</dt><dd>{escape(entry['blurb'])}</dd>
+</dl>
+</div>
 <p><a href="ljs51corpus.html#individual-ciphers">Penn LJS 51 casebook and cipher index</a></p>
-<h2>Manuscript and ciphertext</h2>
-<p>University of Pennsylvania, Kislak Center, LJS 51. {scan_links}</p>
+<h2><span class="num">01</span> Manuscript and ciphertext</h2>
+{figures}
+<p>Open the full scans: {scan_links}</p>
 {details(cipher)}
-<h2>Reading</h2>
+<h2><span class="num">02</span> Reading</h2>
 {reading}
+{english}
 {related}
-<h2>Source records</h2>
+<h2><span class="num">03</span> Sources</h2>
 <p>The corpus transcriptions were made with AI assistance. The source records give the evidence and uncertainties for this cipher.</p>
 <ul>
+<li><a href="{OPPENN}">University of Pennsylvania manuscript facsimile and metadata</a></li>
 <li><a href="{RAW}texts/{cfile}#{selector}">Cipher transcription</a></li>
 <li><a href="{RAW}texts/{afile}#{selector}">Arabic transcription and textual evidence</a></li>
 {key_link}
@@ -151,6 +267,12 @@ def update_readme(rows):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--images", type=Path, required=True, help="Directory containing master/ and signs_v2/")
+    parser.add_argument("--articles-only", action="store_true", help="Refresh article bodies and images without changing ledger rows")
+    args = parser.parse_args()
+    WRITINGS.mkdir(exist_ok=True)
+    translation = translation_records()
     ciphers, readings = sections("cipher"), sections("arabic")
     stats = json.loads((CORPUS / "texts" / "stats.json").read_text(encoding="utf-8"))
     open_states = {identifier: state for identifier, state, _ in stats["open"]}
@@ -172,11 +294,16 @@ def main():
                      stt=methods.badge(method, extent), method=method, extent=extent,
                      blurb=description, rights="Manuscript images: University of Pennsylvania Libraries, LJS 51, via OPenn")
         data.append(entry)
-        (DOCS / f"{slug}.html").write_text(render(entry, identifier, cipher, arabic, cfile, afile, images),
+        figures = manuscript_crops(slug, location, args.images)
+        (DOCS / f"{slug}.html").write_text(render(entry, identifier, cipher, arabic, cfile, afile, images,
+                                                 figures, translation.get(identifier), location),
                                            encoding="utf-8", newline="\n")
         note = f"{description} Location: {location.replace('|', ' / ')}."
         rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {DATE} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
         links.append((identifier, slug, entry["stt"]))
+    if args.articles_only:
+        print(f"Enriched {len(data)} individual write-ups")
+        return
     existing_labels = {"48r.8": "ciphertext-only break", "106v.6": "key from adjacent plaintext · partial",
                        "63v.trees": "existing decipherment"}
     links.extend((identifier, slug, existing_labels[identifier]) for identifier, slug in EXISTING.items())
