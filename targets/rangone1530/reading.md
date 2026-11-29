@@ -14,7 +14,7 @@ B1 **il Fre[·]goso** (the fifth sign, `vt`, is a null)
 
 Clear: "li giorni passati con spada et cappa"
 
-B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il f[?] da
+B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il [u] da
 rovi[n]are, e ho una pratica di lei mi dispiacera.**
 
 - "de [?]en": the sign `a` occurs once (Fregoso's Genoa enterprise, "la cosa de Gen[ova]", would give `a` = g, but
@@ -32,12 +32,12 @@ the [?] to ruin [?], and I have a negotiation about her [or: Your Excellency] wh
 Clear: "Io vi scrissi ultimamente Ill.mo S.re uno certo caso acaduto mi et non li dissi piu oltra per alhora;
 adesso lo diro piu brevemente che io potro. Mons.r"
 
-A1-A5a **'l fa instantia [a m]e de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
+A1-A5a **'l fa instantia [? p] de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
 mandato a dirlo al [s]ignore Cesare e farli grande oferte.**
 
 Clear: "Vida V. Ex. che tratti sono questi"
 
-A5b-A6 **essendo seguito la [? ·] icon [?] uorano a tenderui.**
+A5b-A6 **essendo seguito la [? ·] ison [?] uorano a tenderui.**
 
 Clear: "Hora lassamo andare questi mei particulari; a qualche tempo faro cognoscer a V. Ex. che non mancaro al
 debito mio ..."
@@ -58,7 +58,7 @@ debito mio ..."
 - "la [?]icon[?]uorano a tenderui": `xo` and ✳ occur once each here; ✳ is p in "mai piu" (B3), which gives
   "la [?]icon puorano"; not read. "atenderui" = "attendervi".
 
-Translation (the sure part): "My Lord, he urges [me] to come into their service ... is very ill satisfied with him;
+Translation (the sure part): "My Lord, he urges [?] to come into their service ... is very ill satisfied with him;
 he has sent to tell it to Signor Cesare [Fregoso] and to make him great offers. See, Your Excellency, what
 treatment this is, it having followed [?] ..."
 
@@ -76,3 +76,8 @@ dismissed Rangone over his complaints about a reduced pension (condottieridivent
 (y S), A2 1 (y), A6 12 ("?icon puorano"), B3 3 ("?en"), B4 1 ("f") = 19. A 134/149 = 89.9%, B 111/115 = 96.5%,
 overall 245/264 = 92.8%. B3 "r[c d 9]a" is now "ruina": d is the cursive theta (i), and ruina is the only corpus word
 of that shape; c = u and 9 = n are set by the word. The earlier 87.9% was a phrase-level hand count.
+
+29 Nov 2026, blind shape check by a human (Brice Dudout, plate rangone1530-2911, 3/3 controls; NOTES.md): the A1
+blotted star is the ✳ p, so "[a m]e" falls and A1 prints "[? p] de" (no word); the A6 straight X is N (s), "la
+[?]ison[?]uorano" (no word); the B4 sign after ξ is the c of "ruina" (u), "il [u] da" (no word). `y` and `xo` are
+signs of their own. Unread signs unchanged: 19, 245/264 = 92.8%.

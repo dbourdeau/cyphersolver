@@ -4,4 +4,4 @@
 
 ## Reading
 
-… La S.ta di N. S. haura saputo che non si mancava cercar di satisfarli, et n'haura obligo a S. M.ta senza dubio sopra le cose di Ravenna et Cervia; ancora che la recuperi per questa altra via, haura visto sua bona voluntade. Il Fregoso li giorni passati con spada et cappa tolse fare la cosa de [?]en; mai piu volse ruina[r] le cose ben disposte in casa, e hara il f[?] da rovi[n]are, e ho una pratica di lei mi dispiacera.
+… La S.ta di N. S. haura saputo che non si mancava cercar di satisfarli, et n'haura obligo a S. M.ta senza dubio sopra le cose di Ravenna et Cervia; ancora che la recuperi per questa altra via, haura visto sua bona voluntade. Il Fregoso li giorni passati con spada et cappa tolse fare la cosa de [?]en; mai piu volse ruina[r] le cose ben disposte in casa, e hara il [u] da rovi[n]are, e ho una pratica di lei mi dispiacera.
