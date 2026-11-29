@@ -83,6 +83,41 @@ Also recorded in `deviations.tsv`: Bergenroth's misfiling of CSP I nos. 380-381 
 - Because our own error on code numbers (≈ 7 %) is of the same order as the deviations measured, **Bergenroth's rate on
   code numbers is an upper bound**; four imputed deviations in D5 are flagged as fragile in `D5-ecarts.tsv`.
 
+## 4b. Batch 2: two more dispatches, under stricter rules (D6, D7)
+
+After D4/D5, we added a pre-registered amendment against our own number errors (`frozen/AVENANT-3.md`, with the corrected key `frozen/K1v2.1/`, both frozen before batch 2; in French, summarised here):
+- the strokes before each hundreds ligature are counted on ×3 crops;
+- a number is "certain" only if a single candidate fits;
+- a script checks the forms;
+- a blind second reader re-reads 20 random "certain" ligature numbers per dispatch. If more than 2 of the 20 disagree, all of that dispatch's ligature numbers become "probable".
+
+The two batch-2 dispatches are the only 1496 Puebla dispatches we had not opened that are readable with K1/K2:
+- D6 = PTR 52/44 (PARES 2207766), 27 Apr 1496, CSP I no. 133;
+- D7 = PTR 52/128 (PARES 2207851), 25 Aug 1496, CSP I no. 157.
+
+Both have a Simancas copy naming Bergenroth. Freeze 3 was posted on #1023 (comment 7262113169) before any witness was opened.
+
+| measure | deviations | certain units | per 100 | Wilson 95 % |
+|---|---|---|---|---|
+| Bergenroth's Spanish (W-B) | 1 (severity 1) | 82 | **1.2** | 0.2 - 6.6 |
+| — signs (K2) / code numbers (K1) | 1 / 0 | 57 / 25 | 1.8 / 0.0 | 0.3 - 9.3 / 0 - 13.3 |
+| Printed English (W-E) | 1 (inherited from W-B) | 82 | 1.2 | 0.2 - 6.6 |
+| T, translation (separate) | 10 | 82 | 12.2 | 6.8 - 21.0 |
+| variant B (hundreds written as separate "c" counted certain, declared before freeze) | 1 | 107 | 0.9 | 0.2 - 5.1 |
+| indicative total with D5, W-B / W-E | 13 / 10 | 486 | 2.7 / 2.1 | 1.6 - 4.5 / 1.1 - 3.7 |
+
+- **The pre-registered threshold of 300 certain words was not reached.** The second-reader check was triggered in both dispatches and removed about 75 % of the code numbers. As pre-registered, no dispatch was added.
+- **What the batch does and does not show.** It does not contradict D5, but it is too small to refine it.
+- **Our errors: 3 of 82 (3.7 %, 1.3-10.2).**
+  - Code numbers: 1508 read twice for 1509 (viiij read viij: a stroke count on the units, which the new rule did not cover).
+  - Signs: one misreading.
+  - The check did catch a repeat of the D5 error: 1694 for 1794 "por", four times.
+- **Notable deviations, not imputed** (they fall on numbers we read only as probable):
+  - Bergenroth's copy turns Perkin Warbeck into "el Duque Yorque", where the key reads "el que se llama duque de yorca"; the Calendar has "the so-called Duke of York".
+  - The Calendar drops the Pope: "asentó con el Papa y los Embaxadores de la liga" becomes "with the ambassadors of the league".
+- **A second cipher sheet of D6 was excluded.** It is a letter-group code our keys do not fit. There, Bergenroth's copy, Ruiz de Alday (1867) and the Calendar give three different versions, and the Calendar says the key was not communicated to the editor. The sheet carries a note "Descifrada y copiada el 6 de 7bre de 1859 por los Sres Pidal y Salvá"; we have not found that decipherment in print.
+- **Lesson.** At the ≈ 1,000 px of the PARES images, a stricter rule protects against our own errors only by discarding most code numbers. Measuring Bergenroth on the K1 numbers needs higher-resolution AGS images.
+
 ## 5. What next (recommendation)
 
 1. A full audit of the ≈ 40 dispatches would probably not change the main finding; its value would be a **table of the
