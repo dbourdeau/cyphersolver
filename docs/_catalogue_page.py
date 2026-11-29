@@ -870,7 +870,8 @@ def build_html():
   <p class="kicker">{min(years)}–{max(years)} · {len(E)} ciphers · {len(gone)} moved out to <a href="writeups.html">write-ups</a> · entries last checked {fmt_day(AS_OF)}</p>
   <h1>The Unsolved <span class="stk">Catalogue<a class="sticker" href="#list" title="Pick a cipher below"><span><b>Help<br>Solve!</b><small>pick one below</small></span></a></span></h1>
   <p class="sub">Historical cipher letters and messages that nobody has read. Pick a row to open its case page for the sources and what is known.</p>
-  <p><a href="#v=try&amp;source=ww1" data-go="try" data-source="ww1">Browse WWI Cipher Repository entries</a></p>
+  <p><a href="https://www.ww1ciphers.com/"><strong>George Lasry&rsquo;s WWI Cipher Repository</strong></a> &middot;
+  <a href="#v=try&amp;source=ww1" data-go="try" data-source="ww1">Browse its entries in our catalogue</a></p>
   <ol class="steps"><li><b>1</b>pick a row</li><li><b>2</b>open its page</li><li><b>3</b>point your agent at the URL</li><li><b>4</b>send back what it finds</li><li class="jsonly"><button type="button" class="deal" id="deal" title="Open one of the ciphers that can be tried from a desk, picked at random">Deal me a cipher</button></li></ol>
 {summary_html(E, keys, len(gone), prs)}
 </section>
