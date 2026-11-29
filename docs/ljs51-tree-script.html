@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The tree script in Penn LJS 51</title>
+<meta name="description" content="How the tree script on folio 63v of Penn LJS 51 works, with Ibn al-Durayhim’s branch-count rule, the alphabet in the Shawq al-mustahām, and a reading of the manuscript’s 79 trees.">
+<link rel="stylesheet" href="style.css?v=18ff2458">
+<link rel="stylesheet" href="pg-ljs51-tree-script.css?v=4a9ae7ac">
+<meta name="date" content="2026-11-29">
+<meta name="last-modified" content="2026-11-29">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/ljs51-tree-script.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/ljs51-tree-script.html">
+<meta property="og:title" content="The tree script in Penn LJS 51">
+<meta property="og:description" content="How the tree script on folio 63v of Penn LJS 51 works, with Ibn al-Durayhim’s branch-count rule, the alphabet in the Shawq al-mustahām, and a reading of the manuscript’s 79 trees.">
+<meta property="og:image" content="https://cyphersolver.com/ljs51corpus_trees.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary>Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="ljs51corpus_trees.jpg" width="1100" height="762" decoding="async" alt=""></div><!-- /hero-ms -->
+  <p class="kicker">Arabic cipher scripts · Penn LJS 51, f. 63v</p>
+  <h1>The tree script in Penn LJS 51</h1>
+  <p class="sub">A Mamluk-era Arabic couplet shows how a medieval cipher turned the alphabet into rows of branching trees.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-29">29 November 2026</time></p>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#folio">The folio</a><a href="#shawq">The tree alphabet in the Shawq al-mustahām</a><a href="#miftah">The branch rule in Ibn al-Durayhim’s Miftāḥ</a><a href="#reading">Reading the 79 trees on f. 63v</a><a href="#compiler">The tree script and the compiler</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+  <p class="gl-top"><strong>At a glance</strong><span class="gl-res">78 of 79 branch counts agree</span></p>
+  <dl>
+    <dt>The folio</dt><dd>University of Pennsylvania, Kislak Center, LJS 51, f. 63v. The compiler rewrote an Arabic couplet as five rows of trees.</dd>
+    <dt>The rule</dt><dd>Count the branches on the right for the <i>abjad</i> group and on the left for the letter’s position.</dd>
+    <dt>Earlier accounts</dt><dd>The <i>Shawq al-mustahām</i> illustrates the alphabet. Ibn al-Durayhim’s <i>Miftāḥ al-kunūz</i> explains how to draw it.</dd>
+    <dt>Prior identification</dt><dd>Lisa Fagin Davis connected the manuscript’s tree script with the <i>Shawq</i> plate.</dd>
+  </dl>
+</div>
+<h2 id="folio"><span class="num">01</span> The folio</h2>
+<p>On f. 63v of Penn LJS 51, the compiler writes out a couplet as five rows of small trees. He calls it <i>al-qalam al-mushajjar</i> (<span lang="ar" dir="rtl" translate="no">القلم المشجّر</span>), the tree script, and says he copied the verse this way so that whoever knew the script could read it. Two treatises help explain the page. The <i>Shawq al-mustahām</i> illustrates the alphabet. Ibn al-Durayhim’s <i>Miftāḥ al-kunūz</i> explains how to draw each letter by counting branches. <a href="ljs51corpus.html#trees">The cipher casebook</a>.</p>
+
+<figure data-credit="University of Pennsylvania Libraries, Kislak Center, LJS 51, f. 63v, public domain, via OPenn (image 0084_0131)">
+  <img src="ljs51corpus_trees.jpg" width="1100" height="762" alt="Five rows of branching trees marked with red Arabic letters. The compiler’s note is above the trees, and the couplet in ordinary Arabic is in the right margin.">
+  <figcaption>The first tree is the Y-shaped figure at the far right of the top tree row. <a href="https://openn.library.upenn.edu/Data/0001/ljs51/data/web/0084_0131_web.jpg">View the full folio</a>. <span class="credit">Image: University of Pennsylvania Libraries, Kislak Center, LJS 51, f. 63v, public domain, via OPenn (image 0084_0131).</span></figcaption>
+</figure>
+<figure class="book3d" data-credit="University of Pennsylvania, Kislak Center, LJS 51, manuscript photographs via OPenn">
+  <iframe src="ljs51-book/index.html?embed&amp;open=66" loading="lazy" title="3D book of Penn LJS 51, open to folios 63 verso and 64 recto" allow="fullscreen"></iframe>
+  <figcaption>The 3D book opens to ff. 63v–64r. Drag or click to turn a page from left to right, or use the slider and arrow keys. <a href="ljs51-book/index.html?open=66">Open the 3D book full screen</a>. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 51, manuscript photographs via OPenn.</span></figcaption>
+</figure>
+
+<h2 id="shawq"><span class="num">02</span> The tree alphabet in the <i>Shawq al-mustahām</i></h2>
+<p>The <i>Shawq al-mustahām fī maʿrifat rumūz al-aqlām</i>, traditionally attributed to Ibn Waḥshiyya, presents the tree alphabet under the name of Dioscorides. The accompanying story says he wrote about plants and their properties in this script and that other sages used it in their books. Joseph von Hammer’s 1806 edition prints the tree signs in <i>abjad</i> order. The plate begins with a Y-shaped alif, just like the folio. The signs that follow add branches on one side as the letters advance through the first <i>abjad</i> group. The treatise’s authorship is disputed. <a href="https://www.digitale-sammlungen.de/en/view/bsb10219150">Hammer’s edition, Arabic p. 38 and English § XVI</a>. <a href="https://www.nomos-elibrary.de/10.5771/9783956503757.pdf">Toral-Niehoff and Sundermeyer, p. 251</a>.</p>
+
+<p>Lisa Fagin Davis connected the tree script in LJS 51 to the <i>Shawq</i> plate in a description she prepared after examining the manuscript for Lawrence Schoenberg in the mid-1990s. She posted the description publicly in January 2026. The sign-by-sign reading below shows how the branch counts on f. 63v compare with Ibn al-Durayhim’s instructions. <a href="https://www.voynich.ninja/showthread.php?mode=threaded&amp;pid=78477&amp;tid=4685">Davis’s manuscript description</a>.</p>
+
+<h2 id="miftah"><span class="num">03</span> The branch rule in Ibn al-Durayhim’s <i>Miftāḥ</i></h2>
+<p>Ibn al-Durayhim’s fourteenth-century treatise tells the reader to start with a stem. The branches on the viewer’s <strong>right</strong> give the number of the <i>abjad</i> group. The branches on the <strong>left</strong> give the letter’s position in that group. The groups are mnemonic words that preserve a traditional order of the Arabic alphabet. The treatise demonstrates the rule with <span lang="ar" dir="rtl" translate="no">محمد ابن عم علي</span>, “Muḥammad is ʿAlī’s cousin.” Its first letter, <span lang="ar" dir="rtl" translate="no">م</span>, is third in the fourth group, so it takes three left branches and four right branches. The editors flag a copyist’s error affecting the shapes for alif and dāl in the example. <a href="https://archive.org/download/origins_of_ancient_arab_criptography_and_criptanalysis/ta3miyah1.pdf">1987 Arabic edition, vol. 1, pp. 313 and 335</a>. <a href="https://pdfcoffee.com/arabic-origins-of-cryptology-vol-3-pdf-free.html"><i>Arabic Origins of Cryptology</i>, vol. 3, pp. 42 and 74–76</a>.</p>
+
+<table>
+  <caption>Eastern <i>abjad</i> groups used in the treatise</caption>
+  <thead><tr><th scope="col">Right branches</th><th scope="col">Group</th><th scope="col">Letters in order of increasing left branches</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1</th><td><i>abjad</i></td><td><span lang="ar" dir="rtl" translate="no">ا ب ج د</span></td></tr>
+    <tr><th scope="row">2</th><td><i>hawwaz</i></td><td><span lang="ar" dir="rtl" translate="no">ه و ز</span></td></tr>
+    <tr><th scope="row">3</th><td><i>ḥuṭṭī</i></td><td><span lang="ar" dir="rtl" translate="no">ح ط ي</span></td></tr>
+    <tr><th scope="row">4</th><td><i>kalaman</i></td><td><span lang="ar" dir="rtl" translate="no">ك ل م ن</span></td></tr>
+    <tr><th scope="row">5</th><td><i>saʿfaṣ</i></td><td><span lang="ar" dir="rtl" translate="no">س ع ف ص</span></td></tr>
+    <tr><th scope="row">6</th><td><i>qarashat</i></td><td><span lang="ar" dir="rtl" translate="no">ق ر ش ت</span></td></tr>
+    <tr><th scope="row">7</th><td><i>thakhadh</i></td><td><span lang="ar" dir="rtl" translate="no">ث خ ذ</span></td></tr>
+    <tr><th scope="row">8</th><td><i>ḍaẓagh</i></td><td><span lang="ar" dir="rtl" translate="no">ض ظ غ</span></td></tr>
+  </tbody>
+</table>
+
+<p>An earlier positional method appears in Ibn Wahb’s work. He identifies each letter by its word and place in a verse containing every letter of the alphabet. The Damascus editors compare this with the tree script, which draws those two counts using the <i>abjad</i> groups. Al-Qalqashandī’s later summary of Ibn al-Durayhim lists several ways to conceal letters, including substituting pictures and names of trees, and passes over the branch-count rule. <a href="https://archive.org/download/origins_of_ancient_arab_criptography_and_criptanalysis/ta3miyah2.pdf">Damascus edition, vol. 2, p. 169</a>. <a href="https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0821Qalqashandi/0821Qalqashandi.SubhAcsha/0821Qalqashandi.SubhAcsha.Shamela0009429-ara1.mARkdown">Al-Qalqashandī, <i>Ṣubḥ al-aʿshā</i>, vol. 9, pp. 229–232</a>.</p>
+
+<h2 id="reading"><span class="num">04</span> Reading the 79 trees on f. 63v</h2>
+<p>Shihāb al-Dīn al-Mutarjim sent the couplet in a sign cipher. The compiler records that cipher, then rewrites the verse in trees. Red Arabic letters stand over the trees, and a copy in ordinary Arabic runs up the right margin. The trees read right to left within each row, starting at the top. The first four give <span lang="ar" dir="rtl" translate="no">ا ي ر ي</span>. The first is a fork with one branch on each side, the second has three on each side, and the third has two on the left and six on the right. <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/63v.trees.json">Sign-by-sign transcription</a>.</p>
+
+<p>The Eastern table accounts for 76 of the 79 trees. Both occurrences of ṣād (<span lang="ar" dir="rtl" translate="no">ص</span>), in rows 1 and 3, have one branch on the left and five on the right. This puts ṣād first in the fifth group, as in the Maghribi <i>ṣaʿfaḍ</i>. In the Eastern table, ṣād is fourth in that group. The signs for shīn and ghayn agree with the Eastern order. Giving ṣād the position it has on the folio brings the agreement to 78 of 79. The remaining tree, row 3, sign 15, is torn at the crown. Its recorded count gives mīm, while the gloss and parallel text support lām, which requires one fewer left branch. Six letters are absent from the verse, leaving their positions in this copy untested. <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/63v.trees.json">Branch counts and comparison tables</a>.</p>
+
+<p>The two ciphers also help read the marginal copy. They support three corrected readings that can be made out in the margin, <span lang="ar" dir="rtl" translate="no">ايري</span>, <span lang="ar" dir="rtl" translate="no">لا يجوز</span> and <span lang="ar" dir="rtl" translate="no">يجوز</span>. Both give <span lang="ar" dir="rtl" translate="no">فنكته</span> before the final word, where the margin is rubbed. <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/63v.1.json">Parallel sign cipher</a>. <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/errata.md">Checks against the margin</a>.</p>
+<blockquote lang="ar" dir="rtl" translate="no"><p>ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا<br>
+ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا</p></blockquote>
+<p>In the bawdy verse, the speaker is urged to be bold. He objects that the act is forbidden, and his companion replies that he permits it. The exact force of the closing <i>taqlīdan</i> is uncertain. <a href="ljs51corpus.html#texts">Casebook translation supplement</a>.</p>
+
+<h2 id="compiler"><span class="num">05</span> The tree script and the compiler</h2>
+<p>Penn dates the surviving copy to the fifteenth century, possibly in Syria. On f. 102v the compiler calls the <i>Miftāḥ al-kunūz</i> “my book” and names its chapter on <i>maqlūb</i>, or rearrangement. That chapter appears in Ibn al-Durayhim’s treatise. On f. 50r the compiler gives al-Durayhim as the sobriquet of a remote ancestor. Taken together with the branch counts on f. 63v, these details support identifying the compiler as Ibn al-Durayhim. The folio preserves the method in use on an exchanged verse, with glosses and parallel copies that make it possible to check the reading. <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">Penn’s manuscript catalogue</a>. <a href="ljs51corpus.html#compiler">The casebook’s account of the compiler</a>.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+  <li>University of Pennsylvania Libraries, Kislak Center, LJS 51, ff. 50r, 63v and 102v. <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">OPenn record and page images</a>.</li>
+  <li><i>Shawq al-mustahām fī maʿrifat rumūz al-aqlām</i>, attributed to Ibn Waḥshiyya, edited and translated by Joseph von Hammer as <i>Ancient Alphabets and Hieroglyphic Characters Explained</i> (London, 1806), Arabic p. 38, English § XVI. <a href="https://www.digitale-sammlungen.de/en/view/bsb10219150">Bavarian State Library scan</a>.</li>
+  <li>Ibn al-Durayhim, <i>Miftāḥ al-kunūz fī īḍāḥ al-marmūz</i>, edited by M. Mrayati, Y. Mīr ʿĀlam and M. H. al-Ṭayyān, <i>ʿIlm al-taʿmiya wa-istikhrāj al-muʿammā ʿinda al-ʿArab</i>, vol. 1 (Damascus, 1987), pp. 313 and 335. <a href="https://archive.org/details/origins_of_ancient_arab_criptography_and_criptanalysis">Arabic edition</a>. <a href="https://pdfcoffee.com/arabic-origins-of-cryptology-vol-3-pdf-free.html">English edition, vol. 3, pp. 42 and 74–76</a>.</li>
+  <li>Lisa Fagin Davis, description of LJS 51 for Lawrence Schoenberg, reposted 30 January 2026. <a href="https://www.voynich.ninja/showthread.php?mode=threaded&amp;pid=78477&amp;tid=4685">Manuscript description</a>.</li>
+</ul>
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="zoom.js?v=18ff2458" defer></script>
+<script src="site.js?v=18ff2458"></script>
+</body>
+</html>
