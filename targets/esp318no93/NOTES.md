@@ -1,128 +1,109 @@
-# BnF Espagnol 318 no. 93: Lorenzo Suárez (Venice, 1504) — key not identified
+# BnF Espagnol 318 no. 93: Lorenzo Suárez de Figueroa (Venice) to the Catholic Monarchs, 24 February 1504 — partial ciphertext-only re-solution and audit-checked revision
 
-Split on 14 Oct 2026 from `esp318` (the whole volume, catalogue no. 9) under the one-key rule (George Lasry,
-14 Oct 2026). **Attempted, not solved.** Until 21 Oct 2026 this entry also held no. 94, the viceroy of Sicily's letter
-(Messina, 1503), with no shared key claimed. Michael Brackx then recovered no. 94's alphabet and part of its code
-([issue #62](https://github.com/dbourdeau/cyphersolver/issues/62)) and found it in a different key from no. 93; the
-check here agrees (no. 93's commonest groups `gto` ×21, `pie` ×19, `heg` ×13, `zoe`, `zoc`, `hug` never occur in
-no. 94, and no. 94's `qa`, `rah`, `mny`, `qag` are absent from no. 93 except `pif` twice), so **no. 94 now has its own
-entry, [`targets/esp318no94/`](../esp318no94/NOTES.md)**, and this one covers no. 93 only. The other
-ciphered letters of Espagnol 318 are different ciphers, each with its own entry and page:
-[`targets/esp318/`](../esp318/NOTES.md) (no. 92, the *Cifra general*), [`targets/federico1497/`](../federico1497/NOTES.md)
-(no. 5, Escrivà's cipher), [`targets/esp318no94/`](../esp318no94/NOTES.md) (no. 94, alphabet recovered by Brackx),
-[`targets/esp318no95/`](../esp318no95/NOTES.md) (no. 95, Lasry's alphabet).
+Status: in progress (54 sign/ligature labels and 23 multi-occurrence code groups firm; 55 rare code groups and 2 singleton signs open; decoded, not read)
 
-`ct93_eye.txt` and `solve93.py` moved here (the script now reads the Spanish model `lm.py` / `lm_tabs.pkl` from
-`targets/esp318/`). The scans (`full/f118r.jpg` … `full/f121v.jpg`), the segmentation of f. 118r
-(`f118r_glyphs.pkl`, `ov/m93a.png`) and the literature (`lit/`, with Quirantes's photographs of the Gran Capitán key
-sheets in `lit/crypt/img/`) stay in `targets/esp318/`. Session of 17 Sept 2026.
+Catalogue 9. Split on 14 Oct 2026 from `esp318` (the whole volume) under the one-key rule (George Lasry, 14 Oct 2026), and narrowed on 21 Oct 2026 to **no. 93** alone (`f. 118r–v`) after Michael Brackx ([issue #62](https://github.com/dbourdeau/cyphersolver/issues/62)) recovered the alphabet of no. 94 (`targets/esp318no94/`) and showed that the two code inventories barely overlap. The other ciphered letters in *Espagnol 318* are in separate keys: [`targets/federico1497/`](../federico1497/NOTES.md) (no. 5, Escrivà's cipher), [`targets/esp318/`](../esp318/NOTES.md) (no. 92, *Cifra general*), [`targets/esp318no94/`](../esp318no94/NOTES.md) (no. 94, Viceroy of Sicily, 27 Apr 1503), and [`targets/esp318no95/`](../esp318no95/NOTES.md) (no. 95, 8 Jan 1497).
 
-## 23 Oct 2026: Brackx's full transcription (v3) and the joint solver
+**Priority and provenance (two-stage record):**
+1. **Prior published online solution (9–11 Oct 2026):** Paolo Rosson published a transcription, key table, 50-line Spanish reading, English translation, and historical source audit for this leaf in [`pangoleen/cipher-readings` (`espagnol-318-no93`)](https://github.com/pangoleen/cipher-readings/tree/main/espagnol-318-no93) (commit `39c1c8df` of 11 Oct 2026; illustrated page at `https://pangoleen.github.io/cipher-readings/espagnol-318-no93.html`). The repository's Cryptoole triage (`research/cryptoole/triage_A.json`, item `IT1504-12`, 14 Oct 2026) had already flagged Rosson's reading as awaiting integration into `esp318` before `esp318no93` was split out.
+2. **Stage 1 (blind ciphertext-only recovery, 28 Nov 2026) vs Stage 2 (audit-informed revision):** On 28 Nov 2026, before checking `research/cryptoole/triage_A.json` or Rosson's repository, our initial solver run (`probe_wsa.c`, reproduced in `reproduce_discovery.py`) recovered the core homophonic alphabet and frequent code groups blind from `transcription_v3.txt` and `targets/esp318/full/f118{r,v}.jpg`. Two subsequent rounds of adversarial review (`OpenAI Codex gpt-6.2-astra`) located `triage_A.json` and Rosson's folder and compared our pre-audit decode against both the native Gallica scans and Rosson's reading, prompting occurrence-level revisions (`4e=e`, `U=y`, `hug=esta`, `Y2=m`, `Ur=o`, `G=r`, `TF=s`, `met=nos`, `gee=dio`, overstroked `gie2=del` vs plain `gie`, macroned `me=por` vs `mie`, *Rimyno*, *medianero*, *trabajar*, *de qualquier*, *y de ayer*, `sa[b]ido`). Because the filed revision drew on that audit comparison (`gee=dio` in particular was open before the audit), `first_break` is `false` and `conditions.prior_solution` records `exists: "online"`, `found: "after reading"`, `used: true`, while leaving `55` low-frequency code groups open rather than importing Rosson's full table.
 
-Michael Brackx ([issue #93](https://github.com/dbourdeau/cyphersolver/issues/93)) re-read both pages (33 + 17 lines)
-at full resolution from the BnF IIIF images and posted **transcription v3**, now `transcription_v3.txt` (credit:
-Michael Brackx, @brackxm): **1,322 tokens** (`python docs/_check_profile.py --measure`), 968 signs (53 types) and 354
-code groups (73 types). It **supersedes `ct93_eye.txt`** (f. 118r ll. 1-21 only, groups split into letters), which is
-kept for the record of the 17 Sept run. Label splits from his v2: the ρ-like sign is four shapes (`p` 96, `E` 25, `R`
-15, `P`/`Px` 5); underbarred `Z2`/`Y2`/`U2`; `luq` ×6 and `muy` ×3 stand.
+**Outcome (28 Nov 2026): key recovered from ciphertext-only (`key: partial`, `class: not read`, `state: decoded, not read`).** Across the `1,264` tokens (`137` types) of `transcription_no93_recheck.txt`, the partial key fixes `3` null/cancelled types (`73` tokens), `54` spelled sign/ligature types (`884` tokens: `52` single-letter homophones across `21` Spanish output letters plus `QH = ll` and `PTF = al`), and `23` multi-occurrence nomenclator code groups (`219 / 305 = 71.8%` of code-group tokens), emitting valued plaintext on `1,103` tokens (`1,442` letters) while leaving `55` low-frequency code groups (`86` tokens) and `2` singleton signs (`h`, `Ex`) open (`88` open tokens total). Official statistical validation (`docs/_validate.py`) passes at seeds 1, 2, and 3 on `validation.tsv` (`-2.066` nats per order-4 window across `1224` windows, `polyphony = 0.0`, `z = 7.1` vs `200` random keys, `z = 19.7` vs `6` shuffled-ciphertext refits [empirical tail $p = 1/7 = 0.1429$], beating real-text random-start annealing at `-2.313`) and on a single-value projection over Michael Brackx's preserved `1,322`-token `transcription_v3.txt` (`validation_v3_raw.tsv`: `-2.455`, `z = 6.7` vs random keys, `z = 17.3` vs `6` shuffled refits). Because `88` open tokens leave `[...]` gaps of unknown word extent in most sentences (`clean_share = 5/40 = 0.125`; `v10_relabel.measure_detail` filed cipher-word share `335/442 = 0.758`; `docs/_replay.py` exact words `348/355 = 0.980`, exact units `1098/1103 = 0.995`, `0` unmarked differences), the document stays **decoded, not read**.
 
-His solver anneals a value for each sign (a letter or one of 40 letter pairs) and a word for each group (574 Spanish
-words + 70 syllables, or unknown) together, scored by a character 5-gram (Celestina, Quijote) plus an encipherment
-term (n log(n/N) per sign and per group). Controls from *Lazarillo de Tormes*, held out and enciphered like no. 93,
-all solve with every letter right, including one matched to no. 93 (1,322 tokens, 54 sign types with 8 pairs, 338
-group tokens): −3.21 per token. **No. 93 does not converge:** best −3.64 per token (300k iterations × 3 restarts × 16)
-and −3.50 (1.5M), against −4.18 for shuffled no. 93; the best keys disagree on most signs and none reads as Spanish.
-**The simple nomenclator model (signs = letters/pairs, groups = words, Castilian literary spelling) is ruled out.**
-Still untested: syllable signs beyond the 40 pairs, underbars as modifiers, chancery or Aragonese/Catalan spelling,
-and Bergenroth's list. Not solved.
+Files in `targets/esp318no93/`:
+- `transcription_v3.txt` — Michael Brackx's Oct 2026 transcription (`1,322` cipher tokens, `126` types; cipher body identical byte for byte to [issue #93](https://github.com/dbourdeau/cyphersolver/issues/93) after the local `#` attribution comment).
+- `transcription_no93_recheck.txt` & `corrections_v3.tsv` — replayable line-by-line scan re-check (`1,264` tokens, `137` types; `104` ledger rows = `46` span rewrites + `58` 1-based post-merge point edits) against `targets/esp318/full/f118r.jpg` (`4155×5300`) and `f118v.jpg` (`3574×5137`, BnF Gallica `ark:/12148/btv1b52503046q`, canvases 446–447).
+- `key_no93.tsv` — zero-polyphony partial key (`80` firm null/sign/code entries + `57` open entries).
+- `decrypt_no93.py` & `decryption_no93.txt` — deterministic mechanical decryption (`L01–L50`).
+- `reading_no93.md`, `translation_no93.md`, `holes_no93.md`, `replay.py`, `replay.json`, `replay.tsv` — word-divided Castilian text (`clear_markup=⟨⟩`), English translation with matching hole brackets (`87` literal `[...]` of unknown word extent in each), hole ledger, and `docs/_replay.py` adapter (`0` unmarked differences).
+- `probe_wsa.c` & `reproduce_discovery.py` — self-contained C joint sign-and-group simulated annealer and Seed-18 discovery reproduction harness (auto-provisioning `es-vasto-memorias` and `es-quijote` via `lang.corpora.fetch`).
+- `validation.tsv`, `validation_v3_raw.tsv`, `validate_no93.py`, `validation_report.txt` — multi-tier validation and negative-control suite.
 
-## The letter, and its former companion
+---
 
-| no. | ff. | canvases | letter | code initials |
-|---|---|---|---|---|
-| 93 | 118–118v | 446–447 | Lorenzo Suárez (de Figueroa), ambassador at Venice, to the Catholic Monarchs, Venice, 24 Feb 1504. Wholly in cipher | c/g/h/l/m/n/p/q/r/t/z |
-| 94 | 120–121v | 452–455 | The viceroy of Sicily to Ferdinand, Messina, 27 Apr 1503. Now its own entry (`esp318no94`) | m/q/n/r/p/l (Brackx's full count; the earlier g- reading of the sample was q-) |
+## 1. Earlier Attempts, Blind Discovery Reproduction, and Scan Revision
 
-f. 121v carries the superscription "Alto y muy poderoso prinçipe Rey y Señor", the wax seal, and a later Spanish
-endorsement written sideways in the left margin: **"Del virrey de Siçilia en çifra"**. There is no decipherment
-anywhere in the volume for either letter.
+In Sept 2026 (`ct93_eye.txt`, header `lines 1-21`, `22` data lines / `1,016` tokens; `solve93.py`), annealing f. 118r as a flat letter stream failed (`-3.5` nats/token vs `-1.8` for Spanish) because the lowercase Latin 2–4 letter groups are atomic nomenclator units. On 23 Oct 2026 ([issue #93](https://github.com/dbourdeau/cyphersolver/issues/93)), Michael Brackx transcribed all 50 lines (`transcription_v3.txt`, `1,322` tokens) and ran `wsa3.c`, which solved matched *Lazarillo* controls (`-3.21`/token) but failed to converge on no. 93 (`-3.50`/token vs `-4.18` shuffled).
 
-## What they are
+Positional auditing of `transcription_v3.txt` combined with `reproduce_discovery.py` and re-checking the native `4155×5300` / `3574×5137` Gallica scans resolved the main structural barriers:
 
-Both are written the way the secretariat's ciphers are written: single invented symbols for letters, with homophones,
-interleaved with groups of two to four Latin letters that are nomenclator entries. In no. 93 the groups read
-`gto pie roe hug heg mat gnd gab zoe mae cpm lnq hoe hac zup qup gre zen gne` …; in no. 94 `gag rah mnb mms nob gik
-luy mei nen mok pol pat par paq vaz mal nyb nyl gob gib lob moe nak rag lue` …. The standalone symbols are
-`+ ÷ ʒ ff ıı :/ ⧻ 7`.
+1. **`gto` ($\times 41$ after L03 `gt` correction; $\times 42$ in `v3`) and `gt` ($\times 13$) are invented single-letter signs (`gto = t`, `gt = e`), not nomenclator words:**
+   - Across all 50 lines, `gto` has `0` occurrences before a code group and `0` at line-end, continuing every time into spelled signs (`gt` precedes code groups `4` times, on L11, L15, L16, and L17). Comparing L03 (`pie gto 5 gt W I Z`) with L12 (`gto 5 gt W A zih gto 5 gt W I Z`) shows `gto` and `gt` spelling **`tiene [?zih] tiene`**.
+2. **Boundary nulls (`Z` $\times 58$, `%` [$\div$] $\times 14`), `/` = `s` ($\times 28`), and `+ = a` ($\times 31`):**
+   - `Z` stands at 7 line-ends (including the final cipher token before clear `de venecia xxiiij de febrero de IUDiiij°`) and alone between two code groups `10` times (`9` on raw `v3`); `%` stands at line-starts and clause breaks; `/` (`:/`, $\times 28`) is `s` both word-finally (`15x`, e.g. *años, les, a Dios, gracias, Luys*) and word-internally (`13x`, e.g. *mostraron, rostro, hasta, castillos, esquisitas, mostrar, desdeños*).
+   - **Exact discovery reproduction (`python3 targets/esp318no93/reproduce_discovery.py --quick`):** Auto-provisions `lang/corpora/` via `lang.corpora.fetch(...)`, builds the exact `622`-entry candidate vocabulary (zero target-specific proper names appear in the group list — `faenca, rimyno, sesena, uenosa, luys, soldan, portogal, gonzalo, fernandez` are all absent — though `targets/esp318/texts/f116_running_reading.md`'s heading and corpus occurrences of *Luys* / *Portogal* enter the character 5-gram table), verifies `100.0%` non-null sign accuracy on a `376`-word 1854 Spanish prose control from `codoin_1854b.txt[1000:5000]` (`1323` tokens, `52` sign types, `184` code tokens across `44` observed groups), and reproduces **Seed 18 = `-3.1679`/tok** on preprocessed `no. 93` (`1,168` tokens, `306` code tokens across `74` groups) vs `-3.9504` across independent shuffled streams — printing all 50 decoded lines where `[en] biaronlu|ego` (L04–05), `dolor [del] coracon` (L08), `soldan` (L39), `pueblo` (L46), and `[es] pecieria` (L47) appear directly alongside recognizable stems `particu [la] rida...` (L04) and `...gra [de] ci [en] | do...` (L22–23). (Off-tree exploration runs additionally ruled out Italian, Catalan, Latin, and a 75-unit CV syllabary.)
+3. **Multi-stroke ligatures, split Latin groups, and diacritic distinctions on the Gallica scans:**
+   - `m f` ($\times 21$) = `MF` (`g`); `H o` ($\times 6$) = `HO` (`o`) beside standalone `H = m` ($\times 5$); `t f` ($\times 2$) = `TF` (`s`: *les di a entender* L06, *no replicalles* L09); `Q H` ($\times 5$ incl. L01[6] and L09[21]) = `QH` (`ll`: *llegó, replicalles, castillos, en ello, concordallos*); `p t f` / `p e t` before `MF` ($\times 7$) = `PTF` (`al`, though graphically the output `al` alone does not decide between one ligature and `a` + an `l` sign); plus six split Latin groups (`poz` L02, `zig` L03, `muq` L10 after `de qualquier`, `fij` L20, `nez` L35, `zarf` L49).
+   - All 14 `por` tokens (`me`) carry a curved macron (`mē = por`), whereas L39[1] and L40[10] show four un-macroned minims (`mie`, kept open); similarly, L37[1], L39[3], and L47[7] carry a dark overstroke (`gie2 = del`: *Del reame*, *del Soldán*, *En esto del especiería*) absent on L37[22] and L44[4] (`gie`, kept open).
+4. **Allographs, audit-checked sign repairs, and confidence rule:**
+   - `X` separates into 4-dotted `Xt = t` (4x), plain `Xf = f` (9x), and top-looped `Xr = r` (7x, incl. *ni a Rimyno* L19); `4` separates into open-topped `4q = q` (7x: *aquí* $\times 4$, *qualquier* L10, *esquisitas* L30, *aquel* L38) and post-consonantal `4e = e` (9x); `U` ($\times 26$) reads single-letter **`y`** throughout; `Y2 = m` (2x); `Ur = o` (3x: *medianero o no* L29 $\times 2$, *aora* L37); `G = r` (2x: *replicalles* L09, *restituyr* L18–19); L15[21] reads curled `y` (*y de ayer*); L30[23] `M` + L31[3] `Pj` read *de trabajar*; L50[12] keeps open c/e-shaped `E` (`l`, emended in brackets to `sa[b]ido`).
+   - **Confidence rule:** Nomenclator code groups require $\ge 2$ unambiguous internal contexts (`23` firm, `55` open; `gee = dio` has two internal *a Dios* contexts on L11 and L49 identified during the audit). Spelled sign labels are marked firm either from $\ge 2$ contexts or, for `6` singletons (`K, S2, Os, V, Gb, U2`), where a multi-letter Spanish word or name (*particularidad, hecha, quien, esquisitas, Gº Fernández, un muy gran*) uniquely fixes the remaining character slot; singletons in short or uncertain spans (`h` L10, `Ex` L48) stay open (`?`).
+5. **Partly alphabetical nomenclator structure:**
+   - Across the `23` firm code groups, code initials correlate with plaintext initials at Spearman $\rho = 0.974$ (full-string $\rho = 0.935$), with out-of-band exceptions (`me = por`, `nan = papa`, `luq = ha`). Comparison against `targets/esp318no94/texts/bergenroth_gran_cifra_codes.tsv` (`78` rows / `78` literal first-column strings / `85` slash-expanded code forms from BNE MSS 20.211/52) shows `0` shared core function words, indicating a distinct working key without determining the issuing office or physical sheet layout.
 
-The initial range of the code groups is the discriminator. Three keys of this office are in print or reconstructed:
+---
 
-* **Escrivà no. 1** (the key of no. 5, `federico1497`): initials p-, q-, r-, s-, t-, v-, x-.
-* **Cifra general de los RRCC** (the key of no. 92, `esp318`): initials v-, x-, y-, z-, b-, c-.
-* **Gran cifra of the Gran Capitán, 1501–1504** — Bergenroth's reconstruction, BNE MSS 20.211/52, re-found by the
-  CNI in 2018: initials h-, l-, m-, p-, q-, r-, s-, u-/v-.
+## 2. Partial Key Summary (`key_no93.tsv`)
 
-Nos. 93 and 94 fall outside the first two and inside the third. One concrete hook: Bergenroth reads **LUQ = capitán**,
-and no. 93 has the group `lnq` — *u* and *n* being the same two minims in this hand. Bergenroth also has `muy` = de,
-and `muy` occurs in no. 93. That is a lead, not a demonstration: both Bergenroth's list and the CNI's are partial
-(Bergenroth's own sheet counts 89 unidentified symbols), and most groups in nos. 93–94 are in neither. Testing it
-needs a full transcription of one of the two. A second candidate, untested because unpublished: Galende Díaz's file
-BRAH 9/15 opens with **"Cifra del visorrey" (ff. 1–6)**, which he describes but does not reproduce. No. 94 is a
-viceroy's letter.
+- **Nulls & cancellation (`3` types, `73` tokens):** `Z` (58), `%` (14), `Zc` (1).
+- **Open singleton signs (`2` types, `2` tokens):** `h` (L10), `Ex` (L48).
+- **Firm spelled signs (`54` types, `884` tokens: `52` single-letter signs across `21` output letters + `PTF=al`, `QH=ll`; zero polyphony):**
+  - **a:** `p` (88), `+` (31), `R` (14) | **b:** `Z2` (9) | **c/ç:** `d` (34) | **d:** `n` (26), `b` (10), `K` (1) | **e:** `A` (60), `gt` (13), `I` (11), `4e` (9) | **f:** `Xf` (9) | **g:** `MF` (21) | **h:** `t` (2), `7` (2), `S2` (1) | **i/j:** `m` (44), `5` (25), `Pj` (2) | **l:** `E` (26), `P` (2) | **m:** `Y` (21), `H` (5), `Y2` (2) | **n/ñ:** `F` (44), `W` (19) | **o:** `O` (61), `HO` (6), `Ur` (3), `Os` (1) | **p:** `C` (15) | **q:** `4q` (7), `V` (1) | **r:** `M` (64), `Xr` (7), `Ps` (5), `G` (2) | **s:** `/` (28), `T` (12), `TF` (2), `Gb` (1) | **t:** `gto` (41), `Xt` (4) | **u/v:** `Q` (36), `Px` (2), `Yu` (2) | **y:** `U` (26), `y` (5), `U2` (1) | **z:** `#` (7), `Uz` (2) | **units:** `PTF = al` (7), `QH = ll` (5).
+- **Firm nomenclator code groups (`23` types, `219 / 305` code tokens = `71.8%`):**
+  `pie` (35) = **que**, `gnd` (23) = **de**, `heg` (21) = **en**, `zoc` (17) = **se**, `mat` (16) = **no**, `me` (14) = **por**, `pet` (10) = **si**, `hif` (10) = **es**, `hug` (10) = **esta**, `zoe` (10) = **se**, `hoe` (9) = **el**, `gne` (7) = **con**, `luq` (6) = **ha**, `mae` (6) = **la**, `nan` (4) = **papa**, `pif` (4) = **qual**, `gie2` (3) = **del**, `met` (3) = **nos**, `pa` (3) = **ue** (plaintext `ue/ve` secure; graphic status as one entry vs two signs open), `gee` (2) = **dio**, `mez` (2) = **medio**, `zas` (2) = **un**, `zer` (2) = **uer**. All remaining `55` code-group types (`86` tokens) stay open (`?`).
 
-**Since 21 Oct 2026** (the paragraphs above are the state of 17 Sept): Brackx's reading of no. 94 makes `mny` = de
-there, which is Bergenroth's `muy` = de, so no. 94 sits in the *Gran cifra* family. No. 93 uses `muy` only three
-times in 1,016 signs and its commonest groups begin with g- and z-, outside Bergenroth's band, so its relation to the
-*Gran cifra* is open: it may be a different key of the same office.
+---
 
-The segmentation run over f. 118r (910 glyphs on 33 lines) makes the architecture measurable. The clean clusters
-split into two kinds. Single signs with letter-like frequencies: the p-with-loop sign in three drawings (81 tokens,
-9 % — a vowel), the `oo` ligature (24), the heavy double bar (22), the `ʒ`/h-like sign (21), the `re` ligature (15),
-`ꝺ` (14), the triple stroke (13), and `+ ÷ :/`. And letter groups that recur as units: `gto` alone occurs 15 times on
-the page, `zoc`, `zen`, `hac`, `mae`, `maq`, `muy`, `zup`, `gne`, `mat`, `zel` several times each.
+## 3. Historical Context & Supported Passages (Venice, 24 Feb 1504)
 
-## The attempt that failed
+Following the Spanish victory on the Garigliano (28–29 Dec 1503), the Franco-Spanish **Truce of Lyon** was concluded at Lyon on **31 January 1504**, the royal ratification arrived there on **11 February**, and **25 February** was set for publication (Zurita, *Anales*, Book V, noting delayed proclamation in Naples; royal court inferred at Medina del Campo from joint cédulas of 23 and 28 Feb 1504, with no delivery address on this folio):
 
-If the letter groups were not code units but runs of letter-shaped signs (as the *Cifra general*'s alphabet is), a
-plain homophonic solver on the character stream would break the leaf. Lines 1–21 of f. 118r were transcribed sign by
-sign (`ct93_eye.txt`, 1,016 tokens, 40 distinct signs; `python docs/_check_profile.py --measure
-targets/esp318no93/ct93_eye.txt`) and annealed against the Spanish 5-gram model from eight starts (`solve93.py`): the
-best key scores −3.5 nats a token where real Spanish scores −1.8, and the output is vowel soup. The token statistics
-say why: 66 % of all `p` signs occur inside `pie`, 28 % of `g` inside `gto`, and the top trigrams (`gto` ×21, `pie`
-×19, `gnꝺ` ×15, `heg` ×13) are far too concentrated for letter runs. The groups are atomic. No. 93 is a nomenclator
-problem and needs the key.
+1. **Multi-year truce report and Venetian audience (`L01–L14`):** A letter arrived the previous day reporting that a truce had been settled for a term of years (`se auya asentado tregua por [...] años ... lo que tiene. Esta sola particularidad les dezía`, L02–04). Summoned to be notified (`enbiaron luego por mí [...] notificármelo`, L04–05), Suárez de Figueroa gave them to understand that he believed it (`les di a entender que lo creya`, L06–07), contrasting outward joy on the face with grief in the heart (`alegría estaua [...] rostro y el dolor [...] coraçón`, L07–08) and resolving not to reply further (`no replicalles`, L09), affirming (`afirmo`, L12) from experience (`por el espiriencia de lo que ueen`, L12–13) how little heed is paid save to power (`poder`, L14).
+2. **Pope Julius II's brief, Romagna towns, and mediation (`L15–L36`):** Amid the Romagna dispute, a wish has been signified for a mediator (`alguno que se [ynterpusiese] en medio [...] haz[e]r en concordia`, L16–18), with Faenza and Rimini named under restitution (`queriendo restituyr a Faença, ni a Rimyno [...] an auido`, L18–19) and castles in Cesena's territory mentioned in the following clause (`[...] castillos de lo de Sesena`, L20, where open groups leave the exact disposition of those castles unsettled; cf. Zurita V ch. 68). The Pope wrote the ambassador a brief thanking him (`El Papa me escriuió un breue gradeciéndome algo de lo que aquí auía hablado`, L22–23; Rosson's source audit cites a close contemporary parallel in Marin Sanuto, *Diarii* V, col. 891, under 23 Feb 1504). He will accept if invited without pressing before instructions, whether made mediator or not (`ante, o me hagan medianero o no`, L29), intends through special means to work on the matter (`entiendo por uías esquisitas de trabajar`, L30–31), and notes that the Pope's inclination becomes manifest (`se manifyesta ... que el Papa se declina ... y en [...] ynsinias se le conoce`, L34–36).
+3. **Kingdom of Naples and Louis d'Ars besieged at Venosa (`L37–L38`):** *“Of the kingdom nothing is known right now here except [...] that Louis [...] is besieged in Venosa”* (`Del reame no se sabe aora aquí sino [...] aquel Luys [...] [ce] está sitiado en Uenosa`, L37–38; cf. Zurita V ch. 63 on Louis d'Ars besieged in Venosa).
+4. **The Mamluk Sultan, Portugal, and the spice trade (`L39–L48`):** Mentions of the Mamluk Sultan (`del Soldán [...] que se auía escrito que uenían`, L39–40), suspending action on advice from Venice (`a sobreseydo [...] algunos, que se le a consejado de aquí`, L40–41), making light of Portuguese business and displaying disdain to hearten a confused populace (`menospreciando el [...] de Portogal ... desdeños se muestran por [...] por esforçar al pueblo, el qual está en gran confusión`, L43–46; `desdenos` also admits *desde nos*), and the spice trade (`En esto del especiería`, L47).
+5. **Gonzalo Fernández de Córdoba (`L49–L50`):** Closing report on `Gº Fernández` (`Gº Fernández está [...] [...], a Dios gracias, según [...] aurán sa[b]ido`, L49–50; cf. Zurita V ch. 66 on the Great Captain's illness, with his specific condition left open), followed by clear `de venecia xxiiij de febrero de IUDiiij°`.
 
-## Why it stops here
+---
 
-The *Gran cifra* survives only as Bergenroth's nineteenth-century reconstruction in BNE MSS 20.211/52; the Biblioteca
-Nacional returns a bot-check page on its viewer, search and image endpoints; the manuscript is absent from Europeana
-and Hispana; Bergenroth's Simancas transcripts on the Internet Archive are handwritten and their OCR yields almost
-nothing. Quirantes's two photographs are one the first-campaign alphabet of 1494–98 and the other a partial list of the
-second. BRAH 9/15 is not digitised.
+## 4. Statistical Validation, Scope Qualifications & Key Replay (`validate_no93.py`)
 
-The dates, for whoever continues: no. 94 is Messina, 27 April 1503 — the day before Cerignola — and no. 93 is Venice,
-24 February 1504, in the weeks after the Garigliano.
+1. **Official `docs/_validate.py` on `transcription_no93_recheck.txt` (`validation.tsv`, seeds 1, 2, 3):**
+   - `1176` read rows (`1103` valued non-null + `73` nulls; `88` open tokens), `80` types (`14.7` tokens/type), `1224` scored order-4 windows (`1,442` emitted letters), `es-golden-age` order 4:
+   - Seed 1 score **`-2.066`** (`polyphony = 0.0`; real-text random-start annealer power `-2.313`), vs `200` random keys mean `-4.51` (**`z = 7.1`**, `p = 0.005`) and `6` shuffled-ciphertext refits mean `-2.684`, max `-2.652` (**`z = 19.7`**, empirical tail `p = 1/7 = 0.1429`) — **`verdict: pass`** (seeds 2 and 3 also `pass`, random-key `z = 7.1` and `7.2`). Six refits hold token lengths, null identities, and open slots fixed and confirm Spanish structure without calibrating a multi-sigma tail probability.
+2. **Fixed single-value projection on Brackx's `1,322`-token `transcription_v3.txt` (`validation_v3_raw.tsv`):**
+   - `RAW_V3_SINGLE_MAP` collapses unsplit `v3` labels (`4->e, X->f, f->g, o->o, e->l`) across `77` positions (literal lookup in `key_no93.tsv` leaves `166` positions unread vs `89` under the projection; `1233` read rows, `1272` order-4 windows from `1,487` letters): score **`-2.455`**, `polyphony = 0.0`, **`z = 6.7`** vs random keys, **`z = 17.3`** vs `6` shuffled refits — **`verdict: pass`** (real-text random-start annealing on raw `v3` reaches `-2.36`).
+3. **Zero-code-group spelled-sign-run tests (`es-golden-age` order 5):**
+   - Masking all `78` code-group types (`95` runs $\ge 4$ signs, `377` order-5 windows, `53` sign types): **`-2.1504`** vs `-5.8917` (**`z = +7.14`**).
+   - Additionally masking `gt` and `gto` (`86` runs, `276` windows): **`-2.3257`** vs `-5.8772` (**`z = +7.38`**).
+4. **Negative controls & key replay:**
+   - `--control` (`verdict = underdetermined`), constant `all-'e'` (`underdetermined`), and constant `all-'a'` (`underdetermined`) all fail to pass.
+   - `docs/_replay.py esp318no93 --check`: `1098 / 1103` (`99.5%`) exact cipher units, `5` marked differences, **`0` unmarked differences** (verifying zero silent letter edits under folded character alignment; note that bracketed opaque spans whose letters equal the key output also count as exact under replay's conventions).
+
+---
+
+## Transcription doubts
+
+- `m f` (f. 118r–v, 21 occurrences) - read: `MF` (`g`); checked: image, decode, transcription; continuous 3-minim ligature with a crossed final descender (*llegó, tregua, luego, alegría, gradeciéndome, algo, gracias, gran, Portogal*).
+- `H o` (f. 118r ll. 3, 8, 16, 23) - read: `HO` (`o`); checked: image, decode, transcription; joined `πo` ligature distinct from standalone `H` (`m`), confirmed in *años, dolor, coraçón, sinifycado, algo*.
+- `p t f` and `p e t` (f. 118r ll. 16, 23; f. 118v ll. 1, 7, 10, 11, 12) - read: `PTF` (`al`); checked: image, decode, transcription; outputs `al` across all 7 occurrences (*alguno, algo, realmente, algunos, algún, Portogal, esforçar al*; graphically may represent one ligature or `a` + an `l` sign).
+- `t f` (f. 118r ll. 6, 9) and `p` / `Q` (f. 118r l. 9) - read: `TF` (`s`), `E` (`l`), `QH` (`ll`); checked: image, decode, transcription; crossed double-stem `TF = s` in *les di a entender* (L06) and *no replicalles* (L09, with curly `E = l` after `C` and two-legged `QH = ll` before `A TF`, parallel to *concordallos* L28).
+- `pif + 4 Q m A M m m Q` (f. 118r l. 10) - read: `pif 4q Q m A M muq` (*de qualquier [...]*) ; checked: image, decode, transcription; the supposed `+` is the crossbar of `pif`, followed by `4q Q m A M` (*quier*) and 3-letter Latin code group `muq`.
+- `X` (f. 118r–v, 20 occurrences) - read: `Xt` (`t`, 4x), `Xf` (`f`, 9x), `Xr` (`r`, 7x); checked: image, decode, transcription; 4-dotted `Xt`, plain `Xf`, and top-looped `Xr` (incl. *ni a Rimyno* L19).
+- `4` (f. 118r–v, 16 occurrences) - read: `4q` (`q`, 7x before `Q`) and `4e` (`e`, 9x after `Y`/`d`); checked: image, decode, transcription; open-topped `4q` (*aquí* 4x, *qualquier*, *esquisitas*, *aquel*) vs post-consonantal `4e` (*notificármelo, me escriuió, gradeciéndome, me conbidan, me parece* 2x, *medianero, reame, menospreciando*).
+- `gie` and `me` (f. 118v ll. 4, 6, 7, 11, 14) - read: overstroked `gie2` (`del`, L37[1], L39[3], L47[7]) vs plain `gie` (open, L37[22], L44[4]) and macroned `me` (`por`, 14x) vs un-macroned 4-minim `mie` (open, L39[1], L40[10]); checked: image, decode, transcription; diacritic and minim-count distinctions on `f118v.jpg`.
+- `gto` (L03[26]), `E` (L15[21]), `m` / `R` (L30[23], L31[3]), `n` (L34[20]), `4 Q m A t` (L38[1..5]), `e` (L04[31], L50[12]) - read: `gt` (*tiene*), `y` (*y de ayer*), `M` / `Pj` (*de trabajar*), `U` (*se manifyesta*), `4q Q A P` (*aquel Luys*), and `E` (*lu|ego*, `sa[b]ido`); checked: image, decode, transcription; verified on native Gallica scans (L50[12] is an open c/e-shaped stroke kept as `E` and emended in brackets to `sa[b]ido`).
 
 ## Remaining gaps
 
-- No. 93 (f. 118r-v), whole letter - blocker: no-key-material; CVC nomenclator with atomic groups; the suspected Gran cifra key survives only as Bergenroth's partial list (BNE MSS 20.211/52), not online; no. 94's key (Brackx 2026) does not fit it
+- 55 low-frequency nomenclator code groups (86 of 305 code-group tokens, each occurring 1–5 times, e.g. `zup` x5, `zen` x4, `gab, gib, gre, hog, muy, myl, nez` x3) plus 2 singleton signs (`h` L10, `Ex` L48), all of unknown word extent - blocker: no-key-material; single-leaf contexts here do not uniquely fix 1x–5x entries under a $\ge 2$-context rule, no online scans were located for Suárez de Figueroa's other 1503–04 cipher originals / partly ciphered letters in RAH Colección Salazar y Castro (A-10 ff. 17, 20; A-11 ff. 400, 422), and Bergenroth's partial *Gran cifra* list does not match
+- Short unparsed or damaged spelled spans bordering open code groups (`L03 pose sdendr`, `L06 mr`, `L09 do / ai`, `L11 due`, `L38 ce`, `L48 e [...] istencia`) - blocker: no-key-material; adjacent open code groups prevent secure word division without a second witness in the same key (though `L03`/`L06` may also repay further local paleographic comparison)
 
 ## Escalation
 
-- [x] siblings: all thirteen cipher folios of the volume opened; no decipherment of no. 93 anywhere in it; no. 94's alphabet and code, recovered by Brackx in Oct 2026, do not fit no. 93 (he reports the anneal gets worse with no. 94's shared glyph values fixed; the code inventories barely overlap)
-- [x] clear-pages: none for no. 93; it is wholly in cipher
-- [x] known-keys: Escrivà no. 1 and the Cifra general excluded by code-initial range; no. 94's key (esp318no94) tried by Brackx and not fitting; Bergenroth's Gran-cifra list not obtained
-- [x] print: Parisi 2004 and 2020, Galende Díaz 1994, Tomokiyo's Spanish-cipher and Lasry pages, Quirantes 2018
-- [x] key-rebuild: done 23 Oct 2026 by Brackx (issue #93): joint sign-and-group annealer with an encipherment term on his v3 transcription (1,322 tokens); matched Lazarillo controls solve, no. 93 does not converge (-3.50/token vs -4.18 shuffled)
-- [ ] retry: not done
-
-## Next step, in order
-
-1. Bergenroth's Gran-cifra list (BNE MSS 20.211/52), to test the code groups directly, if the BNE viewer becomes
-   reachable; no. 93's g-/h-/z- initials fall partly outside its band, so it may be a different key of the same office.
-2. Rerun the joint solver with an Aragonese/Catalan or chancery-spelling model (untested; the model so far is
-   Castilian literary prose), and with syllable signs beyond the 40 commonest pairs.
-
-## Assumptions for George's review
-
-- No. 93 alone; no. 94 split off on 21 Oct 2026 on the code-inventory evidence (Brackx, issue #62, checked here).
+- [x] siblings: ciphered folios of BnF Espagnol 318 checked (`federico1497` no. 5, `esp318` no. 92, `esp318no94` no. 94, `esp318no95` no. 95); none shares no. 93's key; RAH Salazar y Castro A-10 (ff. 17, 20) and A-11 (ff. 400, 422) list cipher originals / partly ciphered letters of Suárez de Figueroa for which no online scans were located
+- [x] clear-pages: f. 118r–v is wholly in cipher save the closing dateline `de venecia xxiiij de febrero de IUDiiij°`; no contemporary decipherment in the volume
+- [x] known-keys: Escrivà no. 1, *Cifra general*, `esp318no94`, `esp318no95`, `vich1511`, `vich1515`, and Bergenroth's partial *Gran cifra* list (`targets/esp318no94/texts/bergenroth_gran_cifra_codes.tsv`, `78` rows / `85` slash-expanded code forms from BNE MSS 20.211/52) tested and ruled out
+- [x] print: Parisi 2004 & 2020, Galende Díaz 1994, Quirantes 2018, Tomokiyo, Bergenroth *CSP Spain* I, Zurita *Anales* Book V; Paolo Rosson's Oct 2026 online reading (`pangoleen/cipher-readings`, flagged in `research/cryptoole/triage_A.json` on 14 Oct 2026) credited as prior solution (`used: true` for post-audit revisions)
+- [x] key-rebuild: blind initial joint sign-and-group simulated annealing (`probe_wsa.c`, `reproduce_discovery.py`, Seed 18 = `-3.1679`/tok), followed by two-round Codex adversarial audit and full-resolution scan revision (`corrections_v3.tsv`, `104` rows)
+- [x] retry: disputed signs and code groups re-checked against `f118r.jpg` and `f118v.jpg` and occurrence concordance; code groups lacking $\ge 2$ unambiguous internal contexts left open (`?`)
