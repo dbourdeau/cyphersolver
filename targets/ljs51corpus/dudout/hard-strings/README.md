@@ -74,6 +74,6 @@ Full rows are in `results/RESULTATS.tsv`.
 - 22r.1 itself is not re-measured: it is spent. In development the word-level solver reached 0.56 on it, against 0.11. 61r.3 stays at chance (0.17), as predicted for its genre.
 - The freeze uses a posted hash rather than `tools/holdout/freeze.py` (#1014), for the same reason as #1055.
 - The lexicon binary (`lex.bin`, 1.5 MB) and the character model (`../blind-confirmation`, not versioned) are not committed. Their sha256 values are in the manifest.
-- The scripts contain the local absolute paths they were frozen with.
+- Path redaction: in mesure2.py `b3f480ab…83c1`, selection2.py `90663595…9232`, lexbin.py `9a12d3df…4be2`, build_lex.py `38c2724d…8d80`, our local working-directory prefix was replaced by the literal `<WORKDIR>/` after the run (no other byte changed). These four files therefore no longer match `freeze/MANIFEST.sha256`; the hashes just given are those of the frozen originals, as listed in the manifest. The originals are available privately on request, so the freeze can be checked byte for byte.
 
 Credit: dudout (verification). Keys, transcriptions and plaintexts are D. Bourdeau's (`keys_eye/`, `chains_all.json`).
