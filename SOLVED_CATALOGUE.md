@@ -292,6 +292,7 @@ but are not "solved" in the sense of the title.
 | 406 | [Spinelli to Pedro de Urrea](docs/spinelli1512.html) | 1512 | 28 Nov 2026 | 62/83 and 70/81 cipher words | key recovered based on adjacent plaintext | Andrew Beling with AI agents · 62/83 and 70/81 cipher words |
 | 407 | [Pandolfini to Lorenzo de’ Medici](docs/pandolfini1482.html) | 1483 | 28 Nov 2026 | 213 of 441 cipher words | key recovered based on adjacent plaintext | Gemini 4 Carbon and worker agents via @tttzqw · 213 of 441 cipher words |
 | 408 | [Terranova to Paolo Sfondrati](docs/sfondrati1583.html) | 1583 | 28 Nov 2026 | 1,400 of 1,964 cipher words | key recovered from ciphertext-only | Gemini 4 Carbon and worker agents via @tttzqw · 1,400 of 1,964 cipher words |
+| 409 | **Isḥāq the Jew's cipher sheet, Cairo Geniza**, Cambridge University Library T-S NS J479 (PGP 8804; not in the catalogue; signs first mapped by Alan Elbaum, unpublished) | c. 1400–1650 | 20 Nov 2026 | Key recovered from ciphertext-only, read in part (about 302 of 406 signs, 74%): invented sign alphabet for Judaeo-Arabic, key from the scribe's alphabet rows, confirmed by Burda verses 1–2 (phonetic spellings, two slips); Burda, date formula, signature, love poetry and an erotic passage read; two lines and words in holes open | [`targets/tsnsj479/`](targets/tsnsj479/) · [write-up](https://dbourdeau.github.io/cyphersolver/tsnsj479.html) |
 
 ## 3. Explained: not a cipher, or nothing to read
 
