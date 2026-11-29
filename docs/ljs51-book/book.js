@@ -891,6 +891,13 @@ const archivePoses = {
 };
 let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
 let wide = !EMBED && params.get('view') !== 'book';
+let translationEnabled = false;
+function fitEnglishSpread() {
+  const distance = WB * 1.12 / (Math.tan(camera.fov * Math.PI / 360) * camera.aspect);
+  if (camera.position.distanceTo(controls.target) >= distance) return;
+  controls.maxDistance = Math.max(controls.maxDistance, distance);
+  camera.position.sub(controls.target).setLength(distance).add(controls.target);
+}
 function resetView() {
   fly?.stop();
   const reference=wide && referenceView;
@@ -916,6 +923,7 @@ function resetView() {
   } else {
     camera.position.copy(HOME.pos);
     controls.target.copy(HOME.target);
+    if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
   if(wide && !reference)fly?.start();
@@ -952,6 +960,207 @@ function resize() {
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
 window.__b = { camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+
+// ---- English overlay -------------------------------------------------------------------------
+const translationToggle = $('translation-toggle');
+const translationNotice = $('translation-notice');
+const translationStatus = $('translation-status');
+const translationText = $('translation-text');
+const translationTextures = new Map();
+const inkMaterials = new Map();
+const TRANSLATION_LIMIT = 12;
+let translationPromise, translationData, translationFailed = false;
+let translatedSpread = -1;
+
+translationToggle.onclick = () => {
+  translationEnabled = !translationEnabled;
+  translationToggle.setAttribute('aria-pressed', String(translationEnabled));
+  translationNotice.hidden = translationText.hidden = !translationEnabled;
+  translationStatus.hidden = true;
+  redraw = true;
+  if (!translationEnabled) {
+    for (const uniforms of inkMaterials.values()) {
+      uniforms.show.value = false;
+      uniforms.map.value = null;
+    }
+    inkMaterials.clear();
+    return;
+  }
+  if (wide) {
+    wide = false;
+    referenceView = null;
+    resetView();
+  } else if (camera.position.distanceToSquared(HOME.pos) < 1e-6) {
+    fitEnglishSpread();
+  }
+  if (!translationPromise) {
+    translationFailed = false;
+    const url = new URL('translations.json', import.meta.url);
+    url.search = new URL(import.meta.url).search;
+    translationPromise = fetch(url).then(response => {
+      if (!response.ok) throw new Error('Unable to load translations');
+      return response.json();
+    }).then(data => {
+      translationData = data;
+      redraw = true;
+    }).catch(() => {
+      translationPromise = null;
+      translationFailed = true;
+      redraw = true;
+    });
+  }
+};
+
+function wrapTranslation(ctx, text, width) {
+  const lines = [];
+  for (const paragraph of text.split(/\n\s*\n|\s+\/\s+|\n(?=\s*(?:[-]\s|\d+[.]\s))/)) {
+    let line = '';
+    for (const word of paragraph.trim().split(/\s+/)) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > width) {
+        lines.push(line);
+        line = word;
+      } else line = next;
+    }
+    if (line) lines.push(line);
+  }
+  return lines;
+}
+
+function paintTranslation(entries) {
+  const canvas = document.createElement('canvas');
+  canvas.width = 900;
+  canvas.height = 1300;
+  const ctx = canvas.getContext('2d');
+  ctx.textBaseline = 'top';
+  for (const { text, status, regions } of entries) for (const { box, paper } of regions) {
+    const x = box[0] * canvas.width, y = box[1] * canvas.height;
+    const width = (box[2] - box[0]) * canvas.width, height = (box[3] - box[1]) * canvas.height;
+    if (width < 12 || height < 10) continue;
+    const padding = Math.min(13, height * .12, width * .055);
+    const start = Math.max(x + padding, canvas.width * .055);
+    const available = Math.min(x + width - padding, canvas.width * .945) - start;
+    if (available <= 0) continue;
+    const words = status ? `[${status}] ${text}` : text;
+    let lines, fontSize = 40;
+    do {
+      ctx.font = `${fontSize}px Georgia, serif`;
+      lines = wrapTranslation(ctx, words, available);
+      if (lines.length * fontSize * 1.16 <= height - padding * 2 || fontSize <= 4) break;
+      fontSize--;
+    } while (true);
+    ctx.save();
+    const tone = `${paper[0]}, ${paper[1]}, ${paper[2]}`;
+    ctx.fillStyle = `rgba(${tone}, .97)`;
+    ctx.shadowColor = `rgba(${tone}, .85)`;
+    ctx.shadowBlur = 8;
+    ctx.fillRect(x, y, width, height);
+    ctx.shadowBlur = 0;
+    ctx.beginPath();
+    ctx.rect(x, y, width, height);
+    ctx.clip();
+    ctx.fillStyle = '#302117';
+    lines.forEach((line, index) => ctx.fillText(line, start, y + padding + index * fontSize * 1.16, available));
+    ctx.restore();
+  }
+  const map = new THREE.CanvasTexture(canvas);
+  map.colorSpace = THREE.SRGBColorSpace;
+  return map;
+}
+
+// Sample English ink in the same transformed photo UVs as the manuscript scan.
+function translationShader(shader) {
+  const ink = this.userData.translationInk;
+  shader.uniforms.translationInkMap = ink.map;
+  shader.uniforms.showTranslationInk = ink.show;
+  shader.fragmentShader = shader.fragmentShader.replace('#include <map_pars_fragment>', `
+    #include <map_pars_fragment>
+    uniform sampler2D translationInkMap;
+    uniform bool showTranslationInk;
+  `).replace('#include <map_fragment>', `
+    #include <map_fragment>
+    #ifdef USE_MAP
+      if (showTranslationInk) {
+        vec4 ink = texture2D(translationInkMap, vMapUv);
+        // Keep subtle variations in the photographed paper without bringing back its ink.
+        vec3 surface = ink.rgb + clamp(diffuseColor.rgb - ink.rgb, -0.027, 0.027);
+        diffuseColor.rgb = mix(diffuseColor.rgb, surface, ink.a);
+      }
+    #endif
+  `);
+}
+
+function bindTranslation(mat, map) {
+  if (!mat.userData.translationInk) {
+    mat.userData.translationInk = { map: { value: null }, show: { value: false } };
+    mat.onBeforeCompile = translationShader;
+    mat.needsUpdate = true;
+  }
+  const ink = mat.userData.translationInk;
+  if (ink.show.value && ink.map.value === map) return;
+  ink.map.value = map;
+  ink.show.value = true;
+  inkMaterials.set(mat, ink);
+  redraw = true;
+}
+
+function updateTranslations() {
+  const spread = [[leaves[current], false], [leaves[current - 1], true]];
+  const visible = [...spread];
+  for (let i = leaves.length - 1; i >= 0; i--) if (moving(leaves[i])) {
+    visible.push([leaves[i], false], [leaves[i], true]);
+  }
+  const needed = new Set();
+  const onPaper = new Set();
+  let uploads = 0;
+  for (const [leaf, back] of visible) {
+    if (!leaf || leaf.board || !leaf.group.visible || !translationData) continue;
+    const id = (back ? leaf.back : leaf.front).id;
+    const mat = back ? leaf.backMat : leaf.frontMat;
+    const entries = translationData[id];
+    if (!entries?.some(entry => entry.regions.length) || !mat.map ||
+        needed.has(id) || needed.size >= TRANSLATION_LIMIT) continue;
+    needed.add(id);
+    if (!translationTextures.has(id) && uploads < 2) {
+      translationTextures.set(id, paintTranslation(entries));
+      uploads++;
+    }
+    const map = translationTextures.get(id);
+    if (!map) continue;
+    translationTextures.delete(id);
+    translationTextures.set(id, map);
+    bindTranslation(mat, map);
+    onPaper.add(mat);
+  }
+  for (const [mat, ink] of inkMaterials) {
+    if (onPaper.has(mat)) continue;
+    ink.show.value = false;
+    ink.map.value = null;
+    inkMaterials.delete(mat);
+    redraw = true;
+  }
+  for (const [id, map] of translationTextures) {
+    if (translationTextures.size <= TRANSLATION_LIMIT) break;
+    if (needed.has(id)) continue;
+    map.dispose();
+    translationTextures.delete(id);
+  }
+  if (translationData && translatedSpread !== current) {
+    translatedSpread = current;
+    translationText.textContent = spread.flatMap(([leaf, back]) => {
+      const page = leaf && (back ? leaf.back : leaf.front);
+      return (translationData[page?.id] || []).map(({lines, status, text}) =>
+        [lines, status, text].filter(Boolean).join('. '));
+    }).join('\n\n');
+  }
+  let status = '';
+  if (translationFailed) status = 'English translations could not load.';
+  else if (!translationData) status = 'Loading English translations…';
+  else if (visible.length === 2 && !translationText.textContent) status = 'No English translation available for this spread.';
+  else if (visible.length === 2 && onPaper.size === 0 && needed.size === 0) status = 'No translation placement available for this spread.';
+  if (translationStatus.textContent !== status) translationStatus.textContent = status;
+  translationStatus.hidden = !status;
+}
 
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') || '0', 10) || 0));
@@ -994,6 +1203,7 @@ function frame(now) {
   if(fly?.active)fly.update(now);else controls.update();
   serviceTextures();
   updateDetails(now);
+  if (translationEnabled) updateTranslations();
   if (EMBED && !redraw) return;
   redraw = false;
   renderer.setRenderTarget(roomBuffer || null);

@@ -1,5 +1,6 @@
 """Publish the individual casebook transcriptions from the reviewed corpus tables."""
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 from functools import lru_cache
 from html import escape
@@ -72,6 +73,99 @@ def translation_records():
         notes = "\n\n".join(p for p in paragraphs if p.startswith(("The compiler", "The referent", "(confidence")))
         records[identifier] = (english, notes, supplement.name)
     return records
+
+
+def write_book_translations(ciphers, translations, open_states, images):
+    """Index published translations by scan and manuscript line range."""
+    import cv2
+
+    viewer = DOCS / "ljs51-book"
+    pages = {page["id"]: page["label"] for page in json.loads((viewer / "pages.json").read_text(encoding="utf-8"))}
+    overlays = {}
+
+    def add(location, english, slug, status=None):
+        by_page = {}
+        for folio, first, last, number in re.findall(r"f\. (\d+[rv]) l\.(\d+)-(\d+) \(image (\d+)\)", location):
+            image = f"0084_{int(number):04d}"
+            if pages.get(image) != f"fol. {folio}":
+                raise ValueError(f"Book scan {image} does not match folio {folio}")
+            by_page.setdefault(image, []).append((folio, int(first), int(last)))
+        if not by_page:
+            raise ValueError(f"No book locations for {slug}: {location}")
+        text = re.sub(r"(?m)^> ?", "", english.strip())
+        text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"\1", text)
+        coverage = " · ".join(
+            f"f. {folio}, {'line ' + str(first) if first == last else f'lines {first}–{last}'}"
+            for spans in by_page.values() for folio, first, last in spans
+        )
+        for image, spans in by_page.items():
+            entry = dict(lines=coverage, text=text, href=f"../{slug}",
+                         spans=[(first, last) for _, first, last in spans])
+            if status:
+                entry["status"] = status
+            overlays.setdefault(image, []).append(entry)
+
+    for identifier, (cipher, _) in ciphers.items():
+        if identifier not in translations or identifier in EXISTING:
+            continue
+        location = cipher.splitlines()[0].removeprefix("- Where: ")
+        english, _, _ = translations[identifier]
+        method, extent, _ = classification(identifier, open_states)
+        status = "Candidate reading" if method == methods.NOT else "Partial reading" if extent == "partial" else None
+        slug = "ljs51-cipher-" + re.sub(r"[^a-z0-9]+", "-", identifier) + ".html"
+        if identifier == "63v.1":
+            slug = "ljs51-tree-script.html#translation"
+        add(location, english, slug, status)
+
+    riddle = (ROOT / "targets/ljs51f48r/translation_en.md").read_text(encoding="utf-8")
+    riddle_quote = "\n".join(line for line in riddle.splitlines() if line.startswith("> "))
+    add("f. 48r l.8-13 (image 0100); f. 48v l.1-13 (image 0101); f. 21r l.1-5 (image 0046)",
+        riddle_quote, "ljs51f48r.html", "Reading with uncertainties")
+    verses = (ROOT / "targets/qaysarani1350/translation_en.md").read_text(encoding="utf-8").split("\n\n")[1]
+    add("f. 106v l.6-12 (image 0217)", verses, "qaysarani1350.html", "Partial reading")
+    cv2.setNumThreads(1)
+    with ThreadPoolExecutor(max_workers=4) as workers:
+        list(workers.map(lambda item: register_translation_regions(viewer, images, *item), overlays.items()))
+    (viewer / "translations.json").write_text(json.dumps(overlays, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+                                               encoding="utf-8", newline="\n")
+
+
+def register_translation_regions(viewer, images, name, entries):
+    import cv2
+    import numpy as np
+    from build_ljs51_detail import register_page
+
+    number = int(name.rsplit("_", 1)[1])
+    lines = source_lines(images, number)
+    master = cv2.imread(str(images / "master" / f"{name}.tif"))
+    page = cv2.imread(str(viewer / "pages" / f"{name}.jpg"))
+    gray = cv2.cvtColor(page, cv2.COLOR_BGR2GRAY)
+    transform = register_page(master, gray, name, cv2.SIFT_create(nfeatures=1400), cv2.BFMatcher())
+    height, width = gray.shape
+    entries.sort(key=lambda entry: entry["spans"][0][0])
+    for entry in entries:
+        regions = []
+        for first, last in entry.pop("spans"):
+            selected = [line for line in lines if first <= line["index"] <= last]
+            if not selected:
+                print(f"No manuscript coordinates for {name}, lines {first}-{last}")
+                continue
+            boxes = [(line["x0"], line["y0"], line["x1"], line["y1"]) for line in selected]
+            boxes += [red["box"] for line in selected for red in line.get("red_letters", [])]
+            corners = np.float32([(x, y) for left, top, right, bottom in boxes
+                                  for x in (left, right) for y in (top, bottom)])
+            points = corners @ transform[:, :2].T + transform[:, 2]
+            x0, y0 = np.maximum(points.min(axis=0) - [5, 3], [0, 0]).astype(int)
+            x1, y1 = np.minimum(points.max(axis=0) + [5, 3], [width, height]).astype(int)
+            sample = page[y0:y1, x0:x1]
+            if sample.size == 0:
+                raise ValueError(f"Empty texture region for {name}, lines {first}–{last}")
+            light = gray[y0:y1, x0:x1]
+            paper = np.median(sample[light >= np.percentile(light, 65)], axis=0)
+            regions.append(dict(box=[round(x0/width, 5), round(y0/height, 5),
+                                     round(x1/width, 5), round(y1/height, 5)],
+                                paper=[int(value) for value in paper[::-1]]))
+        entry["regions"] = regions
 
 
 @lru_cache(maxsize=32)
@@ -274,15 +368,21 @@ def update_readme(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--images", type=Path, required=True, help="Directory containing master/ and signs_v2/")
+    parser.add_argument("--images", type=Path, help="Directory containing master/ and signs_v2/")
     parser.add_argument("--articles-only", action="store_true", help="Refresh article bodies and images without changing ledger rows")
+    parser.add_argument("--book-translations-only", action="store_true", help="Refresh the 3D viewer's English overlay data")
     args = parser.parse_args()
-    WRITINGS.mkdir(exist_ok=True)
+    if args.images is None:
+        parser.error("--images is required to register manuscript passages")
     translation = translation_records()
     ciphers, readings = sections("cipher"), sections("arabic")
     stats = json.loads((CORPUS / "texts" / "stats.json").read_text(encoding="utf-8"))
     open_states = {identifier: state for identifier, state, _ in stats["open"]}
     assert set(ciphers) == set(readings) and len(ciphers) == stats["documents"]
+    if args.book_translations_only:
+        write_book_translations(ciphers, translation, open_states, args.images)
+        return
+    WRITINGS.mkdir(exist_ok=True)
     data, links = [], []
     rows = {method: [] for method in (methods.DECIPH, methods.ADJ_PT, methods.NOT)}
     for identifier, (cipher, cfile) in ciphers.items():
