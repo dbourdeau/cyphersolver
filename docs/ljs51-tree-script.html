@@ -6,7 +6,7 @@
 <title>The tree script in Penn LJS 51</title>
 <meta name="description" content="How the tree script on folio 63v of Penn LJS 51 works, with Ibn al-Durayhim’s branch-count rule, the alphabet in the Shawq al-mustahām, and a reading of the manuscript’s 79 trees.">
 <link rel="stylesheet" href="style.css?v=18ff2458">
-<link rel="stylesheet" href="pg-ljs51-tree-script.css?v=2a416182">
+<link rel="stylesheet" href="pg-ljs51-tree-script.css?v=bb4bc02b">
 <meta name="date" content="2026-11-29">
 <meta name="last-modified" content="2026-11-29">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -75,7 +75,7 @@
 <p>On f. 63v of Penn LJS 51, the compiler writes out a couplet as five rows of small trees. He calls it <i>al-qalam al-mushajjar</i> (<span lang="ar" dir="rtl" translate="no">القلم المشجّر</span>), the tree script, and says he copied the verse this way so that whoever knew the script could read it. Two treatises help explain the page. The <i>Shawq al-mustahām</i> illustrates the alphabet. Ibn al-Durayhim’s <i>Miftāḥ al-kunūz</i> explains how to draw each letter by counting branches. <a href="ljs51corpus.html#trees">The cipher casebook</a>.</p>
 
 <h3 id="comparison">The three scans side by side</h3>
-<p>Start with alif at the upper right of the <i>Shawq</i> alphabet and the Penn folio. Both give it one branch on each side of the stem. The <i>Miftāḥ</i> example starts at the right with mīm, drawn with three left branches and four right branches. Select any scan to enlarge it.</p>
+<p>Start with alif at the upper right of the <i>Shawq</i> alphabet and the Penn folio. Both give it one branch on each side of the stem. The <i>Miftāḥ</i> example starts at the right with mīm, drawn with three left branches and four right branches. Select any scan to enlarge it, or go to the <a href="#letter-comparison">letter-by-letter comparison</a>.</p>
 <div class="tree-comparison">
 <figure data-credit="University of Pennsylvania Libraries, Kislak Center, LJS 51, f. 63v, public domain, via OPenn (image 0084_0131)">
   <img src="ljs51corpus_trees.jpg" width="1100" height="762" alt="Five rows of branching trees marked with red Arabic letters. The compiler’s note is above the trees, and the couplet in ordinary Arabic is in the right margin.">
@@ -99,6 +99,47 @@
 <p>The <i>Shawq al-mustahām fī maʿrifat rumūz al-aqlām</i>, traditionally attributed to Ibn Waḥshiyya, presents the tree alphabet under the name of Dioscorides. The accompanying story says he wrote about plants and their properties in this script and that other sages used it in their books. Joseph von Hammer’s 1806 edition prints the tree signs in <i>abjad</i> order. The plate begins with a Y-shaped alif, just like the folio. The signs that follow add branches on one side as the letters advance through the first <i>abjad</i> group. The treatise’s authorship is disputed. <a href="https://www.digitale-sammlungen.de/en/view/bsb10219150">Hammer’s edition, Arabic p. 38 and English § XVI</a>. <a href="https://www.nomos-elibrary.de/10.5771/9783956503757.pdf">Toral-Niehoff and Sundermeyer, p. 251</a>.</p>
 
 <p>Lisa Fagin Davis connected the tree script in LJS 51 to the <i>Shawq</i> plate in a description she prepared after examining the manuscript for Lawrence Schoenberg in the mid-1990s. She posted the description publicly in January 2026. The sign-by-sign reading below shows how the branch counts on f. 63v compare with Ibn al-Durayhim’s instructions. <a href="https://www.voynich.ninja/showthread.php?mode=threaded&amp;pid=78477&amp;tid=4685">Davis’s manuscript description</a>.</p>
+
+<h3 id="letter-comparison">Letter-by-letter comparison</h3>
+<p>Hammer’s printed <i>Shawq</i> plate follows the Eastern <i>abjad</i> counts for all 28 letters. The Penn couplet contains 22 of those letters. Of its 79 trees, 76 match the plate, both trees for ṣād differ, and one tree for lām is damaged. The counts below exclude the tip of the central stem and the lines joining the trees at their base. <a href="https://archive.org/download/10219150bsb/10219150bsb.pdf#page=185">Bavarian State Library copy, Arabic p. 38</a>. <a href="https://archive.org/download/ancientalphabets00ibnw/ancientalphabets00ibnw.pdf#page=44">UNC Chapel Hill copy, Arabic p. 38</a>. <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/63v.trees.json">Folio transcription and counts</a>.</p>
+
+<p><strong>Ṣād</strong> (<span lang="ar" dir="rtl" translate="no">ص</span>) has four left branches and five right in the <i>Shawq</i>. Both red-glossed occurrences on f. 63v, row 1 tree 12 and row 3 tree 1, have one left branch and five right. The right side still points to the fifth group. The left side moves ṣād from fourth to first within it. Hammer’s plate uses 1/5 for sīn (<span lang="ar" dir="rtl" translate="no">س</span>), which is absent from the couplet.</p>
+<p id="comparison-lam-note"><strong>Lām</strong> (<span lang="ar" dir="rtl" translate="no">ل</span>) matches the plate in six trees. A tear crosses the crown of the seventh, row 3 tree 15. The visible strokes can be counted as 3/4 if the possible stem tip is taken for a branch. The red gloss and parallel sign cipher support lām.</p>
+
+<table class="tree-counts">
+  <caption>Branch counts from the viewer’s left and right, written left/right</caption>
+  <thead><tr><th scope="col">Letter</th><th scope="col"><i>Shawq</i></th><th scope="col">LJS 51, f. 63v</th><th scope="col">Comparison</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ا</span></th><td>1/1</td><td>1/1</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ب</span></th><td>2/1</td><td>2/1</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ج</span></th><td>3/1</td><td>3/1</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">د</span></th><td>4/1</td><td>4/1</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ه</span></th><td>1/2</td><td>1/2</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">و</span></th><td>2/2</td><td>2/2</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ز</span></th><td>3/2</td><td>3/2</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ح</span></th><td>1/3</td><td>1/3</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ط</span></th><td>2/3</td><td>2/3</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ي</span></th><td>3/3</td><td>3/3</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ك</span></th><td>1/4</td><td>1/4</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ل</span></th><td>2/4</td><td>2/4 (6 trees)<br>3/4? (1 tree)</td><td>Six match, one <a href="#comparison-lam-note">torn</a></td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">م</span></th><td>3/4</td><td>&mdash;</td><td>Absent from folio</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ن</span></th><td>4/4</td><td>4/4</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">س</span></th><td>1/5</td><td>&mdash;</td><td>Absent from folio</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ع</span></th><td>2/5</td><td>2/5</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ف</span></th><td>3/5</td><td>3/5</td><td>Match</td></tr>
+    <tr id="comparison-sad" class="tree-sad"><th scope="row"><span lang="ar" dir="rtl" translate="no">ص</span></th><td>4/5</td><td>1/5</td><td><strong>Different in both trees</strong></td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ق</span></th><td>1/6</td><td>1/6</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ر</span></th><td>2/6</td><td>2/6</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ش</span></th><td>3/6</td><td>3/6</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ت</span></th><td>4/6</td><td>4/6</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ث</span></th><td>1/7</td><td>&mdash;</td><td>Absent from folio</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">خ</span></th><td>2/7</td><td>&mdash;</td><td>Absent from folio</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ذ</span></th><td>3/7</td><td>3/7</td><td>Match</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ض</span></th><td>1/8</td><td>&mdash;</td><td>Absent from folio</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">ظ</span></th><td>2/8</td><td>&mdash;</td><td>Absent from folio</td></tr>
+    <tr><th scope="row"><span lang="ar" dir="rtl" translate="no">غ</span></th><td>3/8</td><td>3/8</td><td>Match</td></tr>
+  </tbody>
+</table>
 
 <h2 id="miftah"><span class="num">03</span> The branch rule in Ibn al-Durayhim’s <i>Miftāḥ</i></h2>
 <p>Ibn al-Durayhim’s fourteenth-century treatise tells the reader to start with a stem. The branches on the viewer’s <strong>right</strong> give the number of the <i>abjad</i> group. The branches on the <strong>left</strong> give the letter’s position in that group. The groups are mnemonic words that preserve a traditional order of the Arabic alphabet. The treatise demonstrates the rule with <span lang="ar" dir="rtl" translate="no">محمد ابن عم علي</span>, “Muḥammad is ʿAlī’s cousin.” Its first letter, <span lang="ar" dir="rtl" translate="no">م</span>, is third in the fourth group, so it takes three left branches and four right branches. The editors flag a copyist’s error affecting the shapes for alif and dāl in the example. <a href="https://archive.org/download/origins_of_ancient_arab_criptography_and_criptanalysis/ta3miyah1.pdf">1987 Arabic edition, vol. 1, pp. 313 and 335</a>. <a href="https://pdfcoffee.com/arabic-origins-of-cryptology-vol-3-pdf-free.html"><i>Arabic Origins of Cryptology</i>, vol. 3, pp. 42 and 74–76</a>.</p>
