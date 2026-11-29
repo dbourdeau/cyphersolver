@@ -7,7 +7,7 @@ Leads: catalogue **2077** (`BYU Vault MSS 771`, vetted 3 Nov 2026) and companion
 ## Documents
 
 Brigham Young University, L. Tom Perry Special Collections:
-- **Cat. 2077 (`Vault MSS 771`, *Sfondrati Family Papers*, 14 Aug - 26 Sep 1583):** Twelve cipher-bearing items out of 27 digitized records (6 flagship multi-page solid-cipher dispatches: Items 6, 9, 12, 14, 16, 21; 6 partial-cipher items: Items 7, 13, 18, 19, 25, 26; zero key sheet and zero contemporary decipherment across all 27 items). This submission covers **5 selected items** from MSS 771 (`transcript_2077_v2.txt`, `diplomatic_2077_core.txt`): **Items 6, 16, and 21** in full, the inline cipher passages of **Item 19**, and a **2-line transition excerpt of Item 26** (`p. 1 L01-L02`; the rest of Item 26 onto p. 2 remains untranscribed and is listed in `## Remaining gaps` alongside the 7 untranscribed MSS 771 items): `170` cipher lines, `3,116` factored tokens across `413` surface types (`IC = 0.01171` surface / `0.01838` base+vowel; 19 lines revised at 4x zoom, documented in `V2_CORRECTIONS.md`).
+- **Cat. 2077 (`Vault MSS 771`, *Sfondrati Family Papers*, 14 Aug - 26 Sep 1583):** Twelve cipher-bearing items out of 27 digitized records (6 flagship multi-page solid-cipher dispatches: Items 6, 9, 12, 14, 16, 21; 6 partial-cipher items: Items 7, 13, 18, 19, 25, 26; zero key sheet and zero contemporary decipherment across all 27 items). This submission covers **5 selected items** from MSS 771 (`transcript_2077_v2.txt`, `diplomatic_2077_core.txt`): **Items 6, 16, and 21** in full, the inline cipher passages of **Item 19**, and a **2-line transition excerpt of Item 26** (`p. 1 L01-L02`; the rest of Item 26 onto p. 2 remains untranscribed and is listed in the catalogue follow-up below): `170` cipher lines, `3,116` factored tokens across `413` surface types (`IC = 0.01171` surface / `0.01838` base+vowel; 19 lines revised at 4x zoom, documented in `V2_CORRECTIONS.md`).
 - **Cat. 2518 (`Vault MSS 518`, Folder 3, Item 2, Milan, 5 Oct 1583; CONTENTdm `53906`, pages `53902-53905`):** Companion Terranova-to-Sfondrati dispatch from a separate archival fonds 9 days later, held out blind during `#2077` key recovery (`transcript_2518.txt`, `diplomatic_2518.txt`: `19` cipher lines across p. 1 and p. 2, `323` factored tokens across `149` surface types; 3 water-stain gaps on p. 1 L01-L03 marked `[stain]` in `diplomatic_2518.txt`). Combined surface inventory across both transcripts is **`431` distinct types** (`3,439` tokens).
 
 ## The system and the key (`key.tsv`, `SIGN_CONVENTIONS.md`)
@@ -71,8 +71,15 @@ No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 
 ## Remaining gaps
 
 - **Unglossed semantic nomenclators and literal numerals (`91` open types: `242` mechanical tokens in `#2077`, `35` mechanical tokens in `#2518`, total `277`)** - blocker: open-codes; Tier-A/Tier-B codes (`{sim?}`, `{hom?}`, `{him?}`, `{58=?}`, `{cem?}`, `{ful?}`, `{sa?}`, `{95?}`, `{Si?}`, `{xol?}`, `{hol?}`, `{Co?}`, `{71=^?}`, `{21=?}`, `{38=?}`, `{48=?}`, etc.) and overbarred numerals require an archival key sheet or a contemporary decipherment (such as `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, or DECODE `R9318`) to fix exact Spanish headwords.
-- **Seven remaining online cipher items in `BYU Vault MSS 771` (`Items 7, 9, 12, 13, 14, 18, 25`) and the untranscribed remainder of `Item 26` (`p. 1 L03` onto `p. 2`)** - blocker: not-attempted; these pages are online and legible on BYU CONTENTdm in the same cipher system, and only a 5-item subset (`Items 6, 16, 21`, inline `Item 19`, and `Item 26 p. 1 L01-L02`) was transcribed in this pass.
 - **Three bleached water-stain lacunae on `#2518 p. 1 L01-L03` (`[stain]`) and ambiguous cursive strokes / graphic collisions (`268` repaired words + `30` uncertain spans)** - blocker: illegible; ink is bleached out at the three `#2518` stain spots on the scan, and cross-bearing `11+/11|` vs. `14+/14|`, `32+` vs. `34`, graphic collisions (`21`, `16`, `26`), and Grade-3 singletons stay bracketed in `reading_2077.md` and `reading_2518.md`.
+
+## Catalogue 2077 follow-up
+
+This edition covers MSS 771 items 6, 16 and 21, the cipher in item 19, item 26 p. 1 L01–L02, and the MSS 518 companion. The remaining material in catalogue 2077 is outside the edition and its word counts.
+
+- MSS 771 items 7, 13 and 18, and item 26 from p. 1 L03 through p. 2, still await a filed transcription and reading.
+- MSS 771 items 9, 12 and 14 await a filed reading. Brice Dudout reported separate applications of the unchanged key in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Those transcriptions were made with the key in hand.
+- MSS 771 item 25 awaits a filed reading. Its two cipher blocks on p. 2 passed Dudout’s [frozen blind key test](https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7241295424). The key mapped 329 of 369 tokens, with lexical coverage 0.829 against 0.515 for the best of 200 shuffled controls.
 
 ## Escalation
 

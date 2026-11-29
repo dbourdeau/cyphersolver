@@ -234,6 +234,7 @@
    "notes": "Custom order-5 DenseLM ('es-golden-age-nospace', unboosted lang/lexicons/es.json.gz, clm.norm j->i/v->u, var > 1e-12 guard; mutated all-'e' and all-'a' key.tsv negative controls without CLI flags both returned DECISION: FAIL exit=1). Headline numbers above are #2077 v2 alone (3,116 tokens, 413 types, 2,874/3,116 = 92.23% mapped, 6,196 chars, WordHit 0.9444, Cov4 z=+8.53/+30.26, Cov5 z=+8.30/+39.23, p=0.0050; combined inventory across #2077+#2518 is 3,439 tokens and 431 types). Companion #2518 is reported separately in validation.txt: pre-revision transfer (286/323 = 88.54%, 632 chars) LM/ch -2.2090, WordHit 0.9330, Shuf-Key z=+8.54, Shuf-Strm z=+17.05 (p=0.0050); revised joint key.tsv (288/323 = 89.16%, 638 chars) LM/ch -2.2203, WordHit 0.9333, Shuf-Key z=+8.54, Shuf-Strm z=+17.36 (p=0.0050). Cyphersolver standard order-4 refitting test (docs/_validate.py) separately returns PASS on #2077 (-2.074 vs best of 6 shuffled-ciphertext refits -2.385) and UNDERDETERMINED on short #2518 (-2.178 vs -1.980)."
   },
   "fraction_read": 0.713,
+  "fraction_read_unit": "words",
   "fraction_read_method": "measured",
   "fraction_read_source": "reading_2077.md (1,272/1,768 = 0.719, 496 holes, clear_markup=⟨⟩) and reading_2518.md (128/196 = 0.653, 68 holes, clear_markup=⟨⟩) measured identically by word_audit.py and research/reading_audit/v10_relabel.py (combined 1,400/1,964 = 0.713 sure cipher words).",
   "codes_open": {
@@ -262,11 +263,6 @@
     "item": "Unglossed semantic nomenclators and literal numerals (91 open types: 242 mechanical tokens in #2077, 35 mechanical tokens in #2518, total 277)",
     "blocker": "open-codes",
     "detail": "Tier-A/Tier-B codes ({sim?}, {hom?}, {him?}, {58=?}, {cem?}, {98e=^?}, {ful?}, {sa?}, {95?}, {Si?}, {xol?}, {hol?}, {Co?}, {71=^?}, {21=?}, {38=?}, {48=?}, etc.) and literal-numeral overbars (~) remain explicitly bracketed pending an archival key sheet or contemporary decipherment (such as BYU Vault MSS 518 f. 4 item 24, pointer 54152, or DECODE R9318)."
-   },
-   {
-    "item": "Seven remaining online cipher items in BYU Vault MSS 771 (Items 7, 9, 12, 13, 14, 18, 25) and the untranscribed remainder of Item 26 (p. 1 L03 onto p. 2)",
-    "blocker": "not-attempted",
-    "detail": "Online and legible on BYU CONTENTdm in the same cipher system; only a 5-item subset (Items 6, 16, 21, inline Item 19, and Item 26 p. 1 L01-L02) was transcribed in this pass."
    },
    {
     "item": "Three bleached water-stain lacunae on #2518 p. 1 L01-L03 ([stain]) and ambiguous cursive strokes / graphic collisions (268 repaired words + 30 uncertain spans)",
