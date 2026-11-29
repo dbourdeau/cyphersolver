@@ -893,10 +893,11 @@ let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.ge
 let wide = !EMBED && params.get('view') !== 'book';
 let translationEnabled = false;
 function fitEnglishSpread() {
-  const distance = WB * 1.12 / (Math.tan(camera.fov * Math.PI / 360) * camera.aspect);
-  if (camera.position.distanceTo(controls.target) >= distance) return;
+  const halfFov = Math.tan(camera.fov * Math.PI / 360);
+  const distance = Math.max(WB * 1.10 / (halfFov * camera.aspect), H * 1.46 / (2 * halfFov));
+  const tilt = 25 * Math.PI / 180;
   controls.maxDistance = Math.max(controls.maxDistance, distance);
-  camera.position.sub(controls.target).setLength(distance).add(controls.target);
+  camera.position.set(0, Math.cos(tilt) * distance, Math.sin(tilt) * distance).add(controls.target);
 }
 function resetView() {
   fly?.stop();
@@ -1042,15 +1043,20 @@ function paintTranslation(entries) {
     const available = Math.min(x + width - padding, canvas.width * .945) - start;
     if (available <= 0) continue;
     const words = status ? `[${status}] ${text}` : text;
-    let lines, fontSize = 40;
-    do {
-      ctx.font = `${fontSize}px Georgia, serif`;
-      lines = wrapTranslation(ctx, words, available);
-      if (lines.length * fontSize * 1.16 <= height - padding * 2 || fontSize <= 4) break;
-      fontSize--;
-    } while (true);
+    const leading = 1.12;
+    let minSize = 4, maxSize = 60;
+    while (minSize < maxSize) {
+      const size = Math.ceil((minSize + maxSize) / 2);
+      ctx.font = `${size}px Georgia, serif`;
+      const fits = wrapTranslation(ctx, words, available).length * size * leading <= height - padding * 2;
+      if (fits) minSize = size;
+      else maxSize = size - 1;
+    }
+    const fontSize = minSize;
+    ctx.font = `${fontSize}px Georgia, serif`;
+    const lines = wrapTranslation(ctx, words, available);
     ctx.save();
-    const tone = `${paper[0]}, ${paper[1]}, ${paper[2]}`;
+    const tone = paper.map(channel => Math.round(channel + (255 - channel) * .13)).join(', ');
     ctx.fillStyle = `rgba(${tone}, .97)`;
     ctx.shadowColor = `rgba(${tone}, .85)`;
     ctx.shadowBlur = 8;
@@ -1059,8 +1065,14 @@ function paintTranslation(entries) {
     ctx.beginPath();
     ctx.rect(x, y, width, height);
     ctx.clip();
-    ctx.fillStyle = '#302117';
-    lines.forEach((line, index) => ctx.fillText(line, start, y + padding + index * fontSize * 1.16, available));
+    ctx.fillStyle = ctx.strokeStyle = '#21150f';
+    ctx.lineWidth = fontSize * .045;
+    ctx.lineJoin = 'round';
+    lines.forEach((line, index) => {
+      const baseline = y + padding + index * fontSize * leading;
+      ctx.strokeText(line, start, baseline, available);
+      ctx.fillText(line, start, baseline, available);
+    });
     ctx.restore();
   }
   const map = new THREE.CanvasTexture(canvas);
@@ -1082,8 +1094,9 @@ function translationShader(shader) {
     #ifdef USE_MAP
       if (showTranslationInk) {
         vec4 ink = texture2D(translationInkMap, vMapUv);
-        // Keep subtle variations in the photographed paper without bringing back its ink.
-        vec3 surface = ink.rgb + clamp(diffuseColor.rgb - ink.rgb, -0.027, 0.027);
+        // Keep some photographed grain in the paper, without lifting the dark English type.
+        float paper = smoothstep(0.10, 0.42, dot(ink.rgb, vec3(0.2126, 0.7152, 0.0722)));
+        vec3 surface = ink.rgb + paper * clamp(diffuseColor.rgb - ink.rgb, -0.027, 0.027);
         diffuseColor.rgb = mix(diffuseColor.rgb, surface, ink.a);
       }
     #endif
