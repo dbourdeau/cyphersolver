@@ -502,10 +502,11 @@ def nav_html(current):
     the counts by outcome (each a link into the filtered index) and the way to the full list on writeups.html."""
     cur = lambda slug: ' aria-current="page"' if slug == current else ''
     in_explore = any(slug == current for slug, _, _ in EXPLORE)
-    on = ' class="active"' if not in_explore and (current == 'writeups' or any(p['slug'] == current for p in PAGES)) else ''
+    on = ' class="active"' if not in_explore and (current in ('writeups', 'ljs51-tree-script') or any(p['slug'] == current for p in PAGES)) else ''
     # Latest and By outcome change with every new write-up, so they live in menu.json (site.js fills them in) and a new
     # write-up no longer rewrites every page; without JavaScript the menu still has these links
     panel = (f'<div class="foot"><a class="all" href="writeups.html"{cur("writeups")}>All write-ups, with filters &rarr;</a>'
+             f'<a href="ljs51-tree-script.html"{cur("ljs51-tree-script")}>The tree script in Penn LJS 51</a>'
              f'<a href="findings.html"{cur("findings")}>All findings, newest first</a>'
              f'<a href="writeups.html#src=notes">Results only in the notes</a></div>')
     explore = (''.join(f'<div class="grp"><h4>{head}</h4><ul>' + ''.join(
