@@ -52,6 +52,8 @@ const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate = !EMBED;
+let redraw = true;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
@@ -125,48 +127,118 @@ const book = new THREE.Group(); scene.add(book);
 // ---- textures ---------------------------------------------------------------------------------
 const loader = new THREE.TextureLoader();
 const texCache = new Map();
-let onFirst = () => { const l = document.getElementById('loading'); if (l) { l.style.opacity = 0; setTimeout(() => l.remove(), 600); } onFirst = () => {}; };
-function tex(id, mirrored) {
-  const key = id + (mirrored ? ':m' : '');
-  if (texCache.has(key)) return texCache.get(key);
-  const t = loader.load(`pages/${id}.jpg`, () => onFirst());
-  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso;
-  if (mirrored) { t.wrapS = THREE.RepeatWrapping; t.repeat.x = -1; t.offset.x = 1; }
-  texCache.set(key, t); return t;
+let pageLoads = 0;
+let loading = document.getElementById('loading');
+function paperTexture(channel, color) {
+  const t = new THREE.DataTexture(new Uint8Array([...color, 255]), 1, 1);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.channel = channel;
+  t.needsUpdate = true;
+  return t;
 }
-function dropTex(id, mirrored) {
-  const key = id + (mirrored ? ':m' : ''); const t = texCache.get(key);
-  if (t) { t.dispose(); texCache.delete(key); }
+const paperMaps = [0, 1, 2].map(channel => paperTexture(channel, [220, 198, 158]));
+const boardMap = paperTexture(0, [112, 82, 56]);
+const edgeMap = paperTexture(0, [155, 133, 104]);
+function queueTexture(path, mat, { leaf = null, channel = 0, mirror = false,
+    wrap = THREE.ClampToEdgeWrapping, fallback = paperMaps[channel] } = {}) {
+  mat.map = fallback;
+  mat.needsUpdate = true;
+  texCache.set(mat, { path, mat, leaf, channel, mirror, wrap, state: 'queued' });
 }
-// Keep the base texture until its registered master crop is ready. Only the
-// visible faces at reading distance and the moving leaf need large textures.
+function dropTexture(mat) {
+  texCache.get(mat)?.texture?.dispose();
+  texCache.delete(mat);
+  mat.map = null;
+}
+function texturePriority(entry) {
+  const L = entry.leaf;
+  if (!L) return 1;
+  if (L.exposed || moving(L)) return 0;
+  if (L.board) return current === 0 || current === N ? 0 : 2;
+  if (L.group.visible) return 2;
+  return 3 + Math.min(Math.abs(L.i - current), Math.abs(L.i - (requestedOpening ?? current)));
+}
+function serviceTextures() {
+  const pending = [...texCache.values()]
+    .filter(entry => entry.state === 'queued' || entry.state === 'decoded');
+  pending.sort((a, b) => texturePriority(a) - texturePriority(b));
+  let uploads = 0;
+  for (const entry of pending) {
+    if (entry.state === 'decoded' && uploads < 2) {
+      renderer.initTexture(entry.texture);
+      entry.mat.map = entry.texture;
+      entry.state = 'ready';
+      redraw = true;
+      uploads++;
+      if (loading && entry.leaf && texturePriority(entry) === 0) {
+        const overlay = loading;
+        overlay.style.opacity = 0;
+        setTimeout(() => overlay.remove(), 600);
+        loading = null;
+      }
+    } else if (entry.state === 'queued' && pageLoads < 4) {
+      entry.state = 'loading';
+      pageLoads++;
+      const finish = state => {
+        pageLoads--;
+        if (texCache.get(entry.mat) === entry) entry.state = state;
+      };
+      const t = loader.load(entry.path, async texture => {
+        try {
+          await texture.image.decode();
+          finish('decoded');
+        } catch {
+          finish('failed');
+        }
+      }, undefined, () => finish('failed'));
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.anisotropy = maxAniso;
+      t.channel = entry.channel;
+      t.wrapS = entry.wrap;
+      if (entry.mirror) { t.repeat.x = -1; t.offset.x = 1; }
+      entry.texture = t;
+    }
+  }
+}
+// Load master crops only after a spread settles at reading distance.
 const details = new Map();
-let detailView = '';
-function updateDetails() {
-  const close = camera.position.distanceTo(controls.target) < 1.9 ||
-    renderer.domElement.height / (2*Math.tan(camera.fov*Math.PI/360)*camera.position.distanceTo(controls.target)) > 1080;
-  const active = leaves.filter(L => L.i >= 3 && L.i <= 108 && moving(L));
-  const key = close ? [current,...active.map(L=>L.i)].join(',') : 'off';
-  if (key === detailView) return;
+let detailView = 'off', detailTarget = 'off', detailSince = 0;
+function updateDetails(now) {
+  const distance = camera.position.distanceTo(controls.target);
+  const close = distance < 1.9 ||
+    renderer.domElement.height / (2*Math.tan(camera.fov*Math.PI/360)*distance) > 1080;
+  const key = close && requestedOpening === null && !leaves.some(moving) ? current : 'off';
+  if (key !== detailTarget) {
+    detailTarget = key;
+    detailSince = now;
+    detailView = 'off';
+    for (const entry of details.values()) {
+      if (entry.mat.map === entry.texture) {
+        entry.mat.map = entry.base;
+        redraw = true;
+      }
+      entry.texture.dispose();
+    }
+    details.clear();
+  }
+  if (key === detailView || now - detailSince < 180) return;
+  const faces = [[leaves[current], false], [leaves[current - 1], true]]
+    .filter(([L]) => L && L.i >= 3 && L.i <= 108)
+    .map(([L, back]) => ({
+      id: (back ? L.back : L.front).id,
+      mat: back ? L.backMat : L.frontMat,
+    }));
+  if (faces.some(({ mat }) => ['queued', 'loading', 'decoded'].includes(texCache.get(mat)?.state))) return;
   detailView = key;
-  const wanted = new Map();
-  function want(L, back) {
-    if (!L?.dressed || L.i < 3 || L.i > 108) return;
-    const id = (back ? L.back : L.front).id;
-    wanted.set(id, {mat:back ? L.backMat : L.frontMat, base:tex(id,back)});
-  }
-  if (close) {
-    for (const L of active.slice(-2)) { want(L,false); want(L,true); }
-    want(leaves[current],false);
-    want(leaves[current-1],true);
-  }
-  for (const [id, entry] of details) if (!wanted.has(id)) {
-    if (entry.mat.map === entry.texture) entry.mat.map = entry.base;
-    entry.texture.dispose(); details.delete(id);
-  }
-  for (const [id, entry] of wanted) if (!details.has(id)) {
-    const texture = loader.load(`detail/${id}.jpg`, () => {
-      if (details.get(id) === entry && entry.mat.map === entry.base) entry.mat.map = texture;
+  for (const { id, mat } of faces) {
+    if (texCache.get(mat)?.state !== 'ready') continue;
+    const entry = { mat, base: mat.map };
+    const texture = loader.load(`detail/${id}.jpg`, async () => {
+      try { await texture.image.decode(); } catch { return; }
+      if (details.get(id) === entry && entry.mat.map === entry.base) {
+        entry.mat.map = texture;
+        redraw = true;
+      }
     }, undefined, () => { if (details.get(id) === entry) { details.delete(id); texture.dispose(); } });
     texture.colorSpace = entry.base.colorSpace;
     texture.anisotropy = maxAniso; texture.channel = entry.base.channel;
@@ -177,11 +249,9 @@ function updateDetails() {
 
 // U follows physical leaf depth on every wall and rim, including during turns.
 function stackMaterial(right) {
-  const photo = loader.load(`stack-${right ? 'right' : 'left'}.jpg`);
-  photo.colorSpace = THREE.SRGBColorSpace;
-  photo.anisotropy = maxAniso;
-  if (right) { photo.repeat.x = -1; photo.offset.x = 1; }
-  return new THREE.MeshBasicMaterial({ map: photo, side: THREE.DoubleSide, toneMapped: false });
+  const mat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, toneMapped: false });
+  queueTexture(`stack-${right ? 'right' : 'left'}.jpg`, mat, { mirror: right, fallback: edgeMap });
+  return mat;
 }
 const stackMats = [stackMaterial(false),stackMaterial(true)];
 const boardEdgeMat = new THREE.MeshStandardMaterial({ color: 0x4a3426, roughness: 0.8 });
@@ -495,8 +565,8 @@ for (let i = 0; i < N; i++) {
   Object.assign(L, { i, t: 0, dir: 1, anim: null, board: isBoard(i) });
   if (L.board) {
     L.group = makeBoard(L);
-    L.frontMat.map = tex(L.front.id, false); L.backMat.map = tex(L.back.id, false);
-    L.dressed = true;
+    queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, fallback: boardMap });
+    queueTexture(`pages/${L.back.id}.jpg`, L.backMat, { leaf: L, fallback: boardMap });
     L.shape = () => shapeBoard(L);
   } else {
     L.cut = cutMeshes[L.front.id];
@@ -515,18 +585,17 @@ for (let i = 0; i < N; i++) {
 }
 function dress(L) {
   if (L.dressed) return;
-  L.frontMat.map = tex(L.front.id, false); L.backMat.map = tex(L.back.id, true);
-  if (L.cut) {
-    if (L.cut.coveredFace > 0) L.frontMat.map.channel = 2;
-    L.backMat.map.channel = 1;
-    L.backMat.map.wrapS = THREE.ClampToEdgeWrapping;
-  }
-  L.frontMat.needsUpdate = L.backMat.needsUpdate = true; L.dressed = true;
+  queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0 });
+  queueTexture(`pages/${L.back.id}.jpg`, L.backMat, {
+    leaf: L, channel: L.cut ? 1 : 0, mirror: true,
+    wrap: L.cut ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping,
+  });
+  L.dressed = true;
 }
 function undress(L) {
   if (!L.dressed || L.board) return;
-  dropTex(L.front.id, false); dropTex(L.back.id, true);
-  L.frontMat.map = L.backMat.map = null; L.frontMat.needsUpdate = L.backMat.needsUpdate = true; L.dressed = false;
+  dropTexture(L.frontMat); dropTexture(L.backMat);
+  L.dressed = false;
 }
 
 // ---- the two piles of resting leaves, as solids shaped like the fan of leaves ---------------------
@@ -537,6 +606,29 @@ const ROWS = 20;
 const RX = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
 const RY = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
 const RV = new Float32Array(ROWS + 1);
+const pileIndices = new Map();
+function sizePileGeometry(g, rows) {
+  const counts = [2 * NU * rows, 2 * rows, 2 * NU];
+  const quads = counts[0] + counts[1] + counts[2];
+  if (!pileIndices.has(rows)) {
+    const index = new Uint16Array(quads * 6);
+    for (let q = 0; q < quads; q++) {
+      const v = q * 4, i = q * 6;
+      index[i] = v; index[i+1] = v+1; index[i+2] = v+2;
+      index[i+3] = v+1; index[i+4] = v+3; index[i+5] = v+2;
+    }
+    pileIndices.set(rows, index);
+  }
+  g.setIndex(new THREE.BufferAttribute(pileIndices.get(rows), 1));
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(quads * 12), 3).setUsage(THREE.DynamicDrawUsage));
+  g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(quads * 8), 2).setUsage(THREE.DynamicDrawUsage));
+  g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(quads * 12), 3).setUsage(THREE.DynamicDrawUsage));
+  let start = 0;
+  for (const [material, count] of counts.entries()) {
+    g.addGroup(start, count * 6, material);
+    start += count * 6;
+  }
+}
 function makePile(side) {
   const m = new THREE.Mesh(new THREE.BufferGeometry(), [stackMats[side], stackMats[side], plainMat]);
   m.castShadow = m.receiveShadow = true; book.add(m); return m;
@@ -553,38 +645,39 @@ function setPile(m, top, bottom, t) {
     // Anchor the texture to the physical leaves as the exposed pile shrinks.
     RV[r] = (N - 2 - i) / (N - 3);
   }
-  const pos = [], uv = [], groups = [[], [], []];
+  if (m.userData.rows !== rows) {
+    m.geometry.dispose();
+    m.geometry = new THREE.BufferGeometry();
+    sizePileGeometry(m.geometry, rows);
+    m.userData.rows = rows;
+  }
+  const g = m.geometry;
+  const pos = g.attributes.position.array, uv = g.attributes.uv.array;
   const z0 = -(H - 0.006) / 2, z1 = -z0;
-  const quad = (g, a, b, c, d) => {             // a b c d: four [x,y,z,u,v] corners
-    const base = pos.length / 3;
-    for (const p of [a, b, c, d]) { pos.push(p[0], p[1], p[2]); uv.push(p[3], p[4]); }
-    groups[g].push(base, base + 1, base + 2, base + 1, base + 3, base + 2);
+  let p = 0, u = 0;
+  const vertex = (r, j, z, v, edge = true) => {
+    pos[p++] = RX[r][j]; pos[p++] = RY[r][j]; pos[p++] = z;
+    uv[u++] = edge ? RV[r] : 0; uv[u++] = v;
   };
   for (let r = 0; r < rows; r++) for (let j = 0; j < NU; j++) for (const z of [z0, z1]) {
     // head and tail: lines along each leaf
     const v0 = .15 + .69*j/NU, v1 = .15 + .69*(j+1)/NU;
-    quad(0, [RX[r][j], RY[r][j], z, RV[r], v0], [RX[r][j+1], RY[r][j+1], z, RV[r], v1],
-            [RX[r+1][j], RY[r+1][j], z, RV[r+1], v0], [RX[r+1][j+1], RY[r+1][j+1], z, RV[r+1], v1]);
+    vertex(r, j, z, v0); vertex(r, j+1, z, v1);
+    vertex(r+1, j, z, v0); vertex(r+1, j+1, z, v1);
   }
   for (let r = 0; r < rows; r++) for (const j of [0, NU]) {
     // fore-edge (j = NU) and the sewn edge (j = 0)
-    quad(1, [RX[r][j], RY[r][j], z0, RV[r], 1], [RX[r+1][j], RY[r+1][j], z0, RV[r+1], 1],
-            [RX[r][j], RY[r][j], z1, RV[r], 0], [RX[r+1][j], RY[r+1][j], z1, RV[r+1], 0]);
+    vertex(r, j, z0, 1); vertex(r+1, j, z0, 1);
+    vertex(r, j, z1, 0); vertex(r+1, j, z1, 0);
   }
   for (const r of [0, rows]) for (let j = 0; j < NU; j++) {
-    quad(2, [RX[r][j], RY[r][j], z0, 0, 0], [RX[r][j+1], RY[r][j+1], z0, 0, 0],
-            [RX[r][j], RY[r][j], z1, 0, 0], [RX[r][j+1], RY[r][j+1], z1, 0, 0]);
+    vertex(r, j, z0, 0, false); vertex(r, j+1, z0, 0, false);
+    vertex(r, j, z1, 0, false); vertex(r, j+1, z1, 0, false);
   }
-  const idx = [...groups[0], ...groups[1], ...groups[2]];
-  const g = new THREE.BufferGeometry();
-  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
-  g.setIndex(idx);
-  g.addGroup(0, groups[0].length, 0);
-  g.addGroup(groups[0].length, groups[1].length, 1);
-  g.addGroup(groups[0].length + groups[1].length, groups[2].length, 2);
+  g.attributes.position.needsUpdate = true;
+  g.attributes.uv.needsUpdate = true;
   g.computeVertexNormals();
-  m.geometry.dispose(); m.geometry = g;
+  g.computeBoundingSphere();
 }
 
 // ---- spine strip -----------------------------------------------------------------------------------
@@ -599,7 +692,9 @@ const spineGeo = (() => {
   g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
   return g;
 })();
-const spine = new THREE.Mesh(spineGeo, new THREE.MeshStandardMaterial({ map: tex(spineImg.id, false), roughness: 0.75, side: THREE.DoubleSide }));
+const spineMat = new THREE.MeshStandardMaterial({ roughness: 0.75, side: THREE.DoubleSide });
+queueTexture(`pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
+const spine = new THREE.Mesh(spineGeo, spineMat);
 spine.castShadow = true; spine.receiveShadow = true; book.add(spine);
 function shapeSpine() {
   const p = spineGeo.attributes.position.array, z = BOARD_H / 2, q = { x: 0, y: 0 };
@@ -616,6 +711,7 @@ const goal = L => L.anim ? L.anim.to : L.t;
 const moving = L => !!L.dragging || !!L.anim;
 const turnedCount = () => leaves.reduce((n, L) => n + (goal(L) > 0.5 ? 1 : 0), 0);
 let current = 0, lTop = null, rTop = null;
+let requestedOpening = null, scrubOpening = null, nextTurn = 0;
 
 function refresh() {
   current = turnedCount();
@@ -623,17 +719,18 @@ function refresh() {
     L.group.visible = moving(L);
     L.exposed = moving(L);
   }
-  // Draw successive real leaves through the openings. Only an intact resting
-  // sheet can hide the solid pile, including during a multi-leaf turn.
+  // Keep the real leaves closest to the surface so their tears stay visible.
+  // The solid pile represents the deeper leaves, even in long runs of tears.
   function reveal(t, start, step) {
     let exposed = t === 0 ? goal(leaves[0]) === 1 : goal(leaves[N-1]) === 0;
+    let visible = 0;
     for (let i = start; i > 0 && i < N-1; i += step) {
       const L = leaves[i];
       if (moving(L) || L.t !== t) continue;
       L.group.visible = true;
       L.exposed = exposed;
       exposed = false;
-      if (!L.cut) return i;
+      if (!L.cut || ++visible === 4) return i;
     }
     return null;
   }
@@ -667,28 +764,57 @@ function reshapeAll() {
 }
 
 const ease = x => x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
-function turn(L, to) {
-  if (goal(L) === to) return;
+const RAPID_TURN_MS = 400;
+function turn(L, to, now, rapid) {
   L.dir = to > L.t ? 1 : -1;
-  L.anim = { from: L.t, to, start: performance.now(), dur: (L.board ? 1150 : 950) * Math.max(0.25, Math.abs(to - L.t)) };
-  refresh(); dirty = true;
+  const duration = L.board ? 1150 : rapid ? RAPID_TURN_MS : 950;
+  L.anim = { from: L.t, to, start: now, dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
 }
-function forward() { const L = leaves.find(L => goal(L) === 0); if (L) turn(L, 1); }
-function backward() { for (let i = N - 1; i >= 0; i--) if (goal(leaves[i]) === 1) return turn(leaves[i], 0); }
-let jumpTimer = null;
+function forward() { goTo((requestedOpening ?? scrubOpening ?? current) + 1); }
+function backward() { goTo((requestedOpening ?? scrubOpening ?? current) - 1); }
 function setOpening(c) {
+  requestedOpening = scrubOpening = null;
+  nextTurn = 0;
   for (const L of leaves) { L.anim = null; L.t = L.i < c ? 1 : 0; }
   refresh(); dirty = true;
 }
 function goTo(target) {
-  clearInterval(jumpTimer);
-  const diff = target - turnedCount();
-  if (Math.abs(diff) > 10) setOpening(target - Math.sign(diff) * 2);
-  jumpTimer = setInterval(() => {
-    const c = turnedCount();
-    if (c === target) return clearInterval(jumpTimer);
-    c < target ? forward() : backward();
-  }, 110);
+  scrubOpening = null;
+  requestedOpening = Math.max(0, Math.min(N, target));
+}
+function advanceOpening(now) {
+  if (drag) return false;
+  if (scrubOpening !== null) {
+    if (scrubOpening !== current || leaves.some(moving)) setOpening(scrubOpening);
+    scrubOpening = null;
+    return false;
+  }
+  if (requestedOpening === null) return false;
+  const target = requestedOpening;
+  if (Math.abs(target - current) > 10) {
+    setOpening(target - Math.sign(target - current) * 2);
+    requestedOpening = target;
+  }
+  if (current === target) {
+    requestedOpening = null;
+    return false;
+  }
+  const L = leaves[target > current ? current : current - 1];
+  const active = leaves.filter(moving);
+  if (active.some(page => page.board && page !== L) ||
+      (!L.anim && (now < nextTurn || active.length >= 3 || (L.board && active.length)))) return false;
+  const to = target > current ? 1 : 0;
+  const rapid = active.length > 0 || Math.abs(target - current) > 1;
+  if (rapid && !L.board) for (const page of active) {
+    const a = page.anim;
+    // Keep the first slow turn ahead of the faster leaves that follow it.
+    if (page === L || a.to !== to || a.dur <= RAPID_TURN_MS) continue;
+    a.start = now - (now - a.start) * RAPID_TURN_MS / a.dur;
+    a.dur = RAPID_TURN_MS;
+  }
+  turn(L, to, now, rapid);
+  nextTurn = now + 130;
+  return true;
 }
 
 // ---- UI ------------------------------------------------------------------------------------------------
@@ -703,8 +829,12 @@ function updateUI() {
   $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
-slider.oninput = () => goTo(+slider.value);
+slider.oninput = () => {
+  requestedOpening = null;
+  scrubOpening = +slider.value;
+};
 addEventListener('keydown', e => {
+  if (e.target === slider) return;
   if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
   else if (e.key === 'ArrowRight') { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
@@ -723,8 +853,7 @@ function setRay(e) {
 const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? p.x - book.position.x : null; };
 const el = renderer.domElement;
 el.addEventListener('pointerdown', e => {
-  if(fly?.active)return;
-  if (e.button !== 0) return;
+  if (fly?.active || drag || e.button !== 0 || leaves.filter(moving).length >= 3) return;
   setRay(e);
   const meshes = leaves.filter(L => L.group.visible && !L.anim).flatMap(L => L.pick);
   const hit = ray.intersectObjects(meshes, false)[0];
@@ -733,6 +862,7 @@ el.addEventListener('pointerdown', e => {
   if (x0 === null) return;
   const top = L.t === 0 ? leaves.find(l => goal(l) === 0) : [...leaves].reverse().find(l => goal(l) === 1);
   if (top !== L) return;                                   // only the top leaf of a pile can be lifted
+  requestedOpening = scrubOpening = null;
   drag = { L, x0, t0: L.t, sx: e.clientX, sy: e.clientY, moved: false, id: e.pointerId };
   L.dragging = true; refresh(); dirty = true;
   el.setPointerCapture(e.pointerId);
@@ -760,6 +890,7 @@ el.addEventListener('pointerup', endDrag, true);
 el.addEventListener('pointercancel', endDrag, true);
 
 const controls = new OrbitControls(camera, el);
+controls.addEventListener('change', () => { redraw = true; });
 controls.enableDamping = true; controls.dampingFactor = 0.08;
 controls.minDistance = 0.5; controls.maxDistance = 5.5;
 controls.maxPolarAngle = Math.PI * 0.49;
@@ -827,6 +958,7 @@ function resize() {
   if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
+  redraw = true;
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
@@ -839,7 +971,11 @@ book.position.x = OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0;
 
 // ---- loop ---------------------------------------------------------------------------------------------
 let onScreen = true;
-new IntersectionObserver(es => { onScreen = es[0].isIntersecting; }).observe(el);
+new IntersectionObserver(es => {
+  onScreen = es[0].isIntersecting;
+  if (onScreen) redraw = true;
+}).observe(el);
+el.addEventListener('webglcontextrestored', () => { dirty = true; });
 function frame(now) {
   requestAnimationFrame(frame);
   if (!onScreen) return;
@@ -852,11 +988,22 @@ function frame(now) {
     dirty = true;
   }
   if (settled) refresh();
-  if (dirty) { reshapeAll(); dirty = false; }
-  const c = turnedCount(), goalX = c === 0 ? W / 2 : c === N ? -W / 2 : 0;
-  book.position.x += (goalX - book.position.x) * 0.08;
+  if (advanceOpening(now)) { refresh(); dirty = true; }
+  const c = drag ? turnedCount() : current;
+  const goalX = c === 0 ? W / 2 : c === N ? -W / 2 : 0;
+  const shift = goalX - book.position.x;
+  if (dirty || shift) {
+    if (dirty) reshapeAll();
+    book.position.x = Math.abs(shift) < .0001 ? goalX : book.position.x + shift * .08;
+    renderer.shadowMap.needsUpdate = true;
+    redraw = true;
+    dirty = false;
+  }
   if(fly?.active)fly.update(now);else controls.update();
-  updateDetails();
+  serviceTextures();
+  updateDetails(now);
+  if (EMBED && !redraw) return;
+  redraw = false;
   renderer.setRenderTarget(roomBuffer || null);
   renderer.render(scene, camera);
   if (roomBuffer) {
