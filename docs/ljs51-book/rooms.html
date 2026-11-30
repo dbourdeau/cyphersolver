@@ -21,11 +21,8 @@
     button { font: inherit; cursor: pointer; color: inherit; background: #2b2119; }
     section { display: grid; grid-template-rows: minmax(19rem, 1fr) auto; }
     [hidden] { display: none !important; }
-    #model, #alexandriaView { width: 100%; height: 100%; border: 0; display: block; }
-    #alexandriaView { position: relative; overflow: hidden; background: #241b11; }
+    #model { width: 100%; height: 100%; border: 0; display: block; }
     @media (max-width:640px) { #mogilaRoom { grid-template-rows: minmax(24rem, 1fr) auto; } }
-    canvas { position: absolute; inset: 0; display: block; touch-action: none; }
-    #roomStatus { position: relative; padding: 16px; }
     .room-footer { display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; padding: 12px clamp(14px, 3vw, 32px); }
     .room-footer p:first-child { flex: 1 1 26rem; }
     #desk { width: min(920px, calc(100vw - 16px)); height: min(780px, calc(100dvh - 16px));
@@ -48,22 +45,12 @@
   <nav aria-label="Choose a reading room">
     <a id="damascusLink" href="index.html">Ẓāhirīya Library</a>
     <a id="mogilaLink" href="?room=mogila" aria-current="page">Mogiła Abbey</a>
-    <a id="alexandriaLink" href="?room=alexandria">Library of Alexandria</a>
   </nav>
   <section id="mogilaRoom" aria-label="Mogiła Abbey Gothic Library">
     <div id="mogilaView"></div>
     <div class="room-footer">
       <p>Historic library interior in Kraków, Poland. 3D model by Paweł Szelest for Virtual Museums of Małopolska, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The scan was adapted for the web with a reading table and the manuscript.</p>
       <a href="https://sketchfab.com/3d-models/gothic-library-abf15eb87b85435d9ace290b84d8d856">View on Sketchfab</a>
-    </div>
-  </section>
-  <section id="alexandriaRoom" aria-label="Library of Alexandria Book Room" hidden>
-    <div id="alexandriaView"><p id="roomStatus" role="status">Loading the Book Room…</p></div>
-    <div class="room-footer">
-      <p>Historically informed reconstruction of the Book Room, adapted from Ethan Mollick’s <a href="https://github.com/emollick/alexandria-mouseion/tree/c2856df63fa2aba99f19fe62a1af2743b04da5c8">Alexandria Mouseion</a> under the <a href="alexandria/LICENSE">MIT license</a>. <a href="https://alexandria-mouseion.netlify.app/">Visit the full reconstruction</a>.</p>
-      <button id="flyRoom" type="button" aria-pressed="false" disabled>Fly around</button>
-      <button id="resetRoom" type="button" disabled>Reset view</button>
-      <p id="roomHints" hidden>WASD to move · Drag to look · E / Q to rise or descend · Esc to exit</p>
     </div>
   </section>
   <noscript><p>Enable JavaScript to explore the room models.</p></noscript>
@@ -75,6 +62,6 @@
   </header>
   <iframe id="deskBook" title="Turn the pages of LJS 51 at the reading table"></iframe>
 </dialog>
-<script type="module" src="rooms.js?v=mogila1"></script>
+<script type="module" src="rooms.js?v=mogila2"></script>
 </body>
 </html>

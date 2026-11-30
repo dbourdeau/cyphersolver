@@ -6,7 +6,7 @@ let opening = params.get('open') ?? '';
 let roomBook;
 function updateRoomLinks() {
   if (!/^\d{1,3}$/.test(opening)) return;
-  for (const id of ['damascusLink', 'mogilaLink', 'alexandriaLink']) {
+  for (const id of ['damascusLink', 'mogilaLink']) {
     const link = get(id);
     const url = new URL(link.href);
     url.searchParams.set('open', opening);
@@ -38,27 +38,11 @@ window.addEventListener('message', event => {
   history.replaceState(history.state, '', url);
 });
 
-if (params.get('room') === 'alexandria') {
-  get('openDesk').hidden = false;
-  get('mogilaLink').removeAttribute('aria-current');
-  get('alexandriaLink').setAttribute('aria-current', 'page');
-  get('mogilaRoom').hidden = true;
-  get('alexandriaRoom').hidden = false;
-  const status = get('roomStatus');
-  try {
-    const { showAlexandria } = await import('./alexandria/viewer.js');
-    showAlexandria(get('alexandriaView'), get('flyRoom'), get('resetRoom'), get('roomHints'), openDesk);
-    status.hidden = true;
-  } catch (error) {
-    status.textContent = 'The local 3D view could not load. You can still open the full reconstruction below.';
-    console.error(error);
-  }
-} else {
-  roomBook = document.createElement('iframe');
-  roomBook.id = 'model';
-  roomBook.title = 'Read the cipher casebook in the Gothic Library at Mogiła Abbey';
-  const url = new URL('index.html?embed&room=mogila', location.href);
-  if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
-  roomBook.src = url.href;
-  get('mogilaView').append(roomBook);
-}
+roomBook = document.createElement('iframe');
+roomBook.id = 'model';
+roomBook.title = 'Read the cipher casebook in the Gothic Library at Mogiła Abbey';
+const url = new URL('index.html?embed&room=mogila', location.href);
+if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
+roomBook.src = url.href;
+get('mogilaView').append(roomBook);
+
