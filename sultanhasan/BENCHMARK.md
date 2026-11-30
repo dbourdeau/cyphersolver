@@ -228,3 +228,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, after review l: horizontal pink-and-cream banding on every ashlar wall (0.6 m bands, a pink tint: red up, green and blue down,
   at a strength tuned against plate XXVI after two stronger tries that read as salmon); the minaret shafts a little heavier again
   (4.0 m and 3.0 m radius).
+- 1 Dec, measurement note: three phone-proxy runs after the banding pass read 3.05-3.10 s to first frame and about 400 ms blocking
+  time (32-34 fps), against 2.64 s and 185 ms before it, with identical triangle count (48,270) and CPU build time (174 ms). Another
+  job on this machine (a video render, python tools/ljs51_film/film.py, about 626 s of CPU) was running during those runs, and the
+  Chrome processes of the proxy compete with it; the figures are not a clean test and should be re-run when the machine is idle.
