@@ -516,14 +516,14 @@ def voice(lines, vname):
     out = {}
     for ln in lines:
         say = ln.get('say', ln['text'])
-        h = hashlib.sha1(f'{vname}|{say}'.encode()).hexdigest()[:10]
+        h = hashlib.sha1(f'{vname}|1.0|{say}'.encode()).hexdigest()[:10]
         p = VO / f"{ln['id']}_{h}.wav"
         if not p.exists():
             import soundfile as sf
             if pipe is None:
                 from kokoro import KPipeline
                 pipe = KPipeline(lang_code='b' if vname.startswith('b') else 'a')
-            chunks = [np.asarray(a) for _, _, a in pipe(say, voice=vname, speed=0.95)]
+            chunks = [np.asarray(a) for _, _, a in pipe(say, voice=vname, speed=1.0)]
             sf.write(p, np.concatenate(chunks), SR)
             print('voiced', ln['id'], file=sys.stderr)
         import soundfile as sf
@@ -533,7 +533,7 @@ def voice(lines, vname):
     return out
 
 
-LEAD = 13.5
+LEAD = 10.5
 
 
 def timeline(lines, audio):
@@ -543,13 +543,13 @@ def timeline(lines, audio):
     prev_scene = None
     for ln in lines:
         if ln['scene'] != prev_scene:
-            t += 0.9 if prev_scene else 0
+            t += 0.7 if prev_scene else 0
             scenes.append([ln['scene'], t - (0.5 if prev_scene else t), None])
             prev_scene = ln['scene']
         dur = len(audio[ln['id']]) / SR
         items.append((t, t + dur, ln))
-        t += dur + 0.55
-    t += 7.0
+        t += dur + 0.4
+    t += 5.0
     for i, s in enumerate(scenes):
         s[2] = scenes[i + 1][1] if i + 1 < len(scenes) else t
     scenes.insert(0, ['title3d', 0.0, LEAD])

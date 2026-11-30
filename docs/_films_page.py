@@ -17,9 +17,9 @@ HERE = Path(__file__).resolve().parent
 
 FILMS = [
     dict(id='ljs51casebook', card='Can you read a tree?', title='Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)',
-         src='ljs51casebook.mp4?v=3', vtt='ljs51casebook.vtt?v=3', poster='ljs51casebook-poster.jpg', secs=288,
-         about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, meet the '
-               'compiler, very probably Ibn al-Durayhim, see how the keys were rebuilt and the misbound quire found, and watch '
+         src='ljs51casebook.mp4?v=4', vtt='ljs51casebook.vtt?v=4', poster='ljs51casebook-poster.jpg', secs=235,
+         about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, see why a book of real '
+               'cipher letters is so rare, meet the compiler, very probably Ibn al-Durayhim, see how the keys were rebuilt and the misbound quire found, and watch '
                'the last leaf give up its love poem.',
          links=[('ljs51corpus.html', 'Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)'), ('ljs51f48r.html', 'The riddle'), ('qaysarani1350.html', 'The poem')],
          credit='Manuscript images: University of Pennsylvania Libraries, Kislak Center, LJS 51, via OPenn (public domain). '

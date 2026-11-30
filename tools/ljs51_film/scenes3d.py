@@ -158,7 +158,40 @@ def sc_poem_t(which, t, dur):
     return im
 
 
+def sc_history(t, dur):
+    im = blurred_room(t)
+    d = ImageDraw.Draw(im)
+    x0, x1, y = 200, 1720, 470
+    def X(year):
+        return x0 + (year - 800) / (1500 - 800) * (x1 - x0)
+    d.line((x0, y, x1, y), fill=(120, 106, 86), width=3)
+    for yr in range(800, 1501, 100):
+        d.line((X(yr), y - 8, X(yr), y + 8), fill=(120, 106, 86), width=2)
+        text_c(d, (X(yr), y + 36), str(yr), F_SMALL, fill=(130, 116, 96))
+    text_c(d, (W / 2, 170), 'Cipher in the medieval Arab world', F_H2, fill=GOLD)
+    marks = [(850, 'al-Kindī', 'treatise'), (1268, 'Ibn ʿAdlān', 'treatise'), (1361, 'Ibn al-Durayhim', 'treatise'),
+             (1412, 'al-Qalqashandī', 'chancery manual')]
+    for i, (yr, who, what) in enumerate(marks):
+        a = (t - 0.6 - i * 1.4) / 0.6
+        if a > 0:
+            c = mix(BG, INK, a)
+            d.ellipse((X(yr) - 9, y - 9, X(yr) + 9, y + 9), fill=c)
+            yy = y - 70 - (i % 2) * 70
+            d.line((X(yr), y - 12, X(yr), yy + 22), fill=mix(BG, DIM, a), width=2)
+            text_c(d, (X(yr), yy), who, F_SMALL, fill=c)
+            text_c(d, (X(yr), yy - 34), what, font('cambriai.ttf', 24), fill=mix(BG, DIM, a))
+    tb = dur * 0.5
+    if t > tb:
+        a = (t - tb) / 0.8
+        d.rectangle((X(1325), y + 70, X(1361), y + 96), fill=mix(BG, GOLD, a))
+        text_c(d, (X(1343), y + 150), 'Penn LJS 51', F_BODY, fill=mix(BG, GOLD, a))
+        text_c(d, (X(1343), y + 205), 'the messages themselves, c. 1325–1361', F_SMALL, fill=mix(BG, INK, a))
+        text_c(d, (W / 2, 880), 'treatises survive; real cipher letters almost never do', font('cambriai.ttf', 34), fill=mix(BG, DIM, a))
+    return im
+
+
 SCENES3D = {
+    'history': sc_history,
     'title3d': sc_title3d, 'treesclose3d': sc_treesclose3d, 'drawtree1': sc_drawtree1, 'drawtree2': sc_drawtree2,
     'macro3d': sc_macro3d, 'case3d': sc_case3d, 'end3d': sc_end3d, 'book3d': sc_book3d, 'book106': sc_book106,
     'abjad': sc_abjad_p, 'abjad1': sc_abjad1_p, 'open': sc_open_r,
