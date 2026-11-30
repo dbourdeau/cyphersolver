@@ -3124,6 +3124,11 @@ PAGES = [
          blurb='Message A115 from the Higher SS and Police Leader Russia Centre at Mogilev, in the double-box cipher under the daily key of 16 June 1942, published by Frode Weierud in 2020. Bletchley decrypted it at the time and Hanyok reproduced the decrypt: sixteen men of Police Battalion 51 killed, and the village of Borki razed and its inhabitants &ldquo;liquidated&rdquo;. The decrypt could not be aligned letter by letter with the 223 cipher letters, so the key was not recovered here.',
          quote='&ldquo;Das Dorf BORKI &hellip; wurde dem Erdboden gleichgemacht. Die Einwohnerschaft liquidiert.&rdquo;',
          rights='Images: NARA, RG 457 (HCC), via Weierud 2020 and Hanyok 2005'),
+    dict(slug='lombard1944', footer_date='November 2026', label='Lombard to the FF Section 1944', year='23 June 1944', y=1944.47, place='Vercors &rarr; London', st='partial', stt='key from adjacent plaintext',
+         title='Lombard to the FF Section, 23 June 1944',
+         blurb='A radio message of the Vercors operator &ldquo;Lombard&rdquo; to London, 23 June 1944, on a landing ground at Vassieux, in a double columnar transposition. The plaintext was known from the decipherment typed in London; both keys, of 29 and 31 columns, were recovered by a pre-registered search (0.938 on 32 held-out letters against at most 0.469 for random keys). The first is the poem key Albertelli is reported to print; the second&rsquo;s keyword is not identified. 52 of 63 words are sure; the other 11 carry a letter that differs from the 1944 text.',
+         quote='&ldquo;Plat, sans arbres ni obstacles, bon pour Lysander et je pense pour Hudson&rdquo;',
+         rights='Sheets: SHD, BCRA radio traffic, as shown by the Mus&eacute;e de la r&eacute;sistance en ligne and Klaus Schmeh; no image reproduced here'),
     dict(slug='goulart1946', footer_date='November 2026', label='Goulart to Ladislau Abreu 1946', year='1946', y=1946.18, place='S&atilde;o Borja &rarr; Rio de Janeiro', st='partial', stt='read in part',
          title='A coded telegram from Jo&atilde;o Goulart to Ladislau Abreu, March 1946',
          blurb='A 20-word Portuguese telegram signed Jango, in an open code of cover words. The code list filed in the same archive, headed &ldquo;Cifra (Ladislau para Jo&atilde;o Goulart)&rdquo;, gives BARTOLOMEU as H. Borghi, so the telegram tells Ladislau Abreu to let him deal with the matter without any commitment. 17 of 18 words read; the last code word, VIVILA, boxed in ink, is on no list. The catalogue had the addressee as Get&uacute;lio Vargas.',
@@ -3967,3 +3972,4 @@ IMAGES['ornelas1914'] = None
 IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2208', 'U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog')
 
 IMAGES['tsas187240'] = None
+IMAGES['lombard1944'] = None

@@ -1,7 +1,7 @@
 # lombard1944 — Radio message of "Lombard" (Vercors maquis) to the FF Section, 23 June 1944
 
-Status: no write-up page (images under rights: no snip, portrait or reveal can be made). The plaintext was known from
-the decipherment of the time; what is new here is the key, both passes of it.
+Written up on the site (docs/lombard1944.html, 30 Nov 2026). Images are under rights: no snip, portrait or reveal was
+made. The plaintext was known from the decipherment of the time; what is new here is the key, both passes of it.
 
 Source: Service historique de la Défense (SHD), BCRA radio traffic (exact shelfmark not found). Two sheets: the
 ciphertext as received in London (header SRL. A 1147/26, PREFIX FGX ENCODED GR 68, TOO 0925 GMT) and the decipherment
@@ -44,18 +44,11 @@ again on the image on 29 Nov 2026 (`VERIFICATION-2911.md`, in French). Canonical
 320 letters, without WMDAQ (first and last group) and SGBEZ.
 
 ## Transcription doubts
-- P(F) four times (OXAP(F)I, EP(F)SVE, XERP(F)S, ROP(F)TO), U(A) (OLSEU(A)), L(Z) (XSVOL(Z)) - read: the letter
-  outside the brackets; checked: image, decode; the brackets hold a Morse variant (P ·−−· / F ··−·, U ··− / A ·−,
-  L ·−·· / Z −−··), and the main reading is the one the key needs at all six places.
-- PTTSX pos. 4 (S or E, under a stroke) - read: S; checked: image, decode; it decodes to S where BOB is meant
-  (BO[B]), so it stays a restored letter either way.
-- PSRTE, CTORG, ORTTB, ULNTT (letters under a stroke) - read: as transcribed; checked: image, decode; PSRTE and
-  CTORG decode into sure words; ORTTB pos. 5 (B for P) and ULNTT pos. 2-3 (L for C, N for E) are received errors
-  restored from the sense.
-- Struck-out group after XDNBT ("MA?", 3 signs) - read: left out; checked: image, decode; the 320-letter body decrypts
-  in full, so no group was lost (the "lost group" variant of the pre-registration is refuted).
-- ShadowWolf's transcription differs at WMDAQ (WNDAQ), UOAVQ (ROAVQ), MNPVB (KNPVS), MNEAR (MNEAS), TOTLR (TOTLE) -
-  read: ours; checked: image (29 Nov 2026), decode (ours decodes into the plaintext).
+- P(F) four times (OXAP(F)I, EP(F)SVE, XERP(F)S, ROP(F)TO), U(A) (OLSEU(A)), L(Z) (XSVOL(Z)) - read: the letter outside the brackets; checked: image, decode, transcription; the brackets hold a Morse variant (P ·−−· / F ··−·, U ··− / A ·−, L ·−·· / Z −−··), and the main reading is the one the key needs at all six places.
+- PTTSX pos. 4 (S or E, under a stroke) - read: S; checked: image, decode; it decodes to S where BOB is meant (BO[B]), so it stays a restored letter either way.
+- PSRTE, CTORG, ORTTB, ULNTT (letters under a stroke) - read: as transcribed; checked: image, decode; PSRTE and CTORG decode into sure words; ORTTB pos. 5 (B for P) and ULNTT pos. 2-3 (L for C, N for E) are received errors restored from the sense.
+- Struck-out group after XDNBT ("MA?", 3 signs) - read: left out; checked: image, decode; the 320-letter body decrypts in full, so no group was lost (the "lost group" variant of the pre-registration is refuted).
+- WMDAQ (ShadowWolf: WNDAQ), UOAVQ (ROAVQ), MNPVB (KNPVS), MNEAR (MNEAS), TOTLR (TOTLE) - read: ours, not ShadowWolf's; checked: image (29 Nov 2026), decode, transcription; ours decodes into the plaintext, ShadowWolf's (Cipherbrain comment 3) is the independent copy it was compared with.
 
 ## Method (pre-registered)
 `prereg/PREREG.md` (in French) was written before any computation on the real ciphertext in this round, frozen with the

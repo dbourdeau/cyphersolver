@@ -8,8 +8,8 @@ metres by four hundred metres STOP Flat, without trees or obstacles, good for Ly
 Situated [in the] middle [of the] parachute ground Vassieux X X Xavier two two STOP Plateau, neighbouring heights
 not very high STOP Respects Bob STOP Our six of twenty-two June STOP
 
-Notes. BOB: Captain Robert Bennes, air-operations officer of the Vercors, parachuted from Algiers on 14 March 1944;
-DELPHIN: Colonel Lejeune, the London correspondent of the Vercors radio operators (Bulletin no. 94 of the Vercors
+Notes. BOB: probably Captain Robert Bennes (an inference from the name), air-operations officer of the Vercors, parachuted from Algiers on 14 March 1944;
+DELPHIN: probably Colonel Lejeune (an inference), the London correspondent of the Vercors radio operators (Bulletin no. 94 of the Vercors
 veterans' association, Nov. 1996, "Les radios du Vercors"). "Your five four of the seventeenth" and "our six of
 twenty-two June" are message numbers and dates. "X X Xavier two two" is left as written (perhaps the ground's
 designation; not identified). Lysander and Hudson: RAF aircraft used to land agents and pick them up (TWo, Cipherbrain).

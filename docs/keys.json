@@ -5636,6 +5636,14 @@
    "by": "Malcolm McBratney, with AI agents (Claude)",
    "year": 1885,
    "note": "Two-digit numbers for letters, letter n written 60 + (n + 16) mod 26. Recovered from the ciphertext with the crib IRISH WORLD (x-y-x repeat); checked on WOLFE TONE, CANADA, RUS-A and OUR NAT-E L-D; 0 of 5,000 random keys and shuffles reach it (targets/fenian1885letter2/key/KEY.tsv)."
+  },
+  {
+   "id": "k-lombard1944",
+   "label": "Lombard radio message of 23 June 1944: double transposition, K1 of 29 columns (Albertelli's poem key) and K2 of 31 columns, recovered by Brice Dudout",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1944,
+   "note": "Recovered by a pre-registered known-plaintext search against the decipherment of the time (32 letters held out: 0.938 against at most 0.469 for random keys). K1 is exactly the column order of NATURE COULEURS LE LE COUCHER TOUT, the poem key printed by Albertelli (as cited by Thomas); K2's keyword is not identified."
   }
  ],
  "links": [
@@ -9172,6 +9180,12 @@
    "target": "fenian1885letter2",
    "how": "rebuilt from",
    "note": "recovered from the ciphertext alone; gives the letters of 67 of 71 pairs"
+  },
+  {
+   "key": "k-lombard1944",
+   "target": "lombard1944",
+   "how": "rebuilt from",
+   "note": "both keys recovered here from the 1944 decipherment; K1 equals Albertelli's printed poem key"
   }
  ],
  "sources": [
@@ -10716,6 +10730,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-fenian1885"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lombard1944"
   }
  ],
  "unlinked": {
