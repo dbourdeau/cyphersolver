@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Self-contained reproduction of the initial blind annealing stage on BnF Espagnol 318 no. 93.
+"""Self-contained reproduction of the initial 28 Nov 2026 annealing stage on BnF Espagnol 318 no. 93
+(not independently blind: Paolo Rosson's reading had been public online since 11 Oct 2026).
 
 Reproduces the exact joint sign-and-group simulated annealing run (`probe_wsa.c`, Seed 18 = -3.1679/tok)
 from a clean repository checkout:
