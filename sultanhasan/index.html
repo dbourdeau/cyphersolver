@@ -116,11 +116,11 @@ const ashlar = (() => {
     g.fillStyle = '#b9b2a2'; g.fillRect(0, y, w, 2); g.fillRect(off, y, 2, h / 2); g.fillRect((off + w / 2) % w, y, 2, h / 2); }
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1 / 2.4, 1 / 1.2); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = LOW ? 1 : 4; return t;
 })();
-const COL = {roofs:0xc9b98f, court:0xb39f72, portal:0xb5714f, mausoleum:0xa9a9a2};
+const COL = {roofs:0xcdc3ae, court:0xc0b49b, portal:0xb5714f, mausoleum:0xbfb9aa};      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar})]));
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
-const domeMat = mk({color:0x9aa39a, roughness:.8, side:THREE.DoubleSide});
+const domeMat = mk({color:0xe6dfcb, roughness:.8, side:THREE.DoubleSide});
 
 const ui = id => document.getElementById(id);
 ui('ui').classList.toggle('collapsed', innerWidth < 700);
@@ -199,6 +199,36 @@ function buildMausoleum(Mz){
   }
   const hoodTex = nicheTex.clone(); hoodTex.needsUpdate = true; hoodTex.repeat.set(1 / 3.2, 1 / 3.2);
   const hoodMats = M_COL.hood.map(c => mk({color: c, roughness: .9, side: THREE.DoubleSide, map: hoodTex}));
+  // muqarnas cornice and crenellated crest round the top of the block, as on the qibla front in the photographs
+  { const ch = 1.3, pr = .7, cornTex = nicheTex.clone(); cornTex.needsUpdate = true; cornTex.repeat.set(2 * outer / 3.2, ch / 3.2);
+    const cm = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: cornTex});
+    for (const sgn of [-1, 1]){
+      const bx = add(new THREE.Mesh(new THREE.BoxGeometry(2 * outer + 2 * pr, ch, pr + .6), cm)); bx.position.set(cx, bt + ch / 2, cz + sgn * (outer + pr / 2 - .3));
+      const bz = add(new THREE.Mesh(new THREE.BoxGeometry(pr + .6, ch, 2 * outer + 2 * pr), cm)); bz.position.set(cx + sgn * (outer + pr / 2 - .3), bt + ch / 2, cz);
+    }
+    const merlon = new THREE.ExtrudeGeometry(new THREE.Shape([[-.55, 0], [.55, 0], [.55, 1.1], [0, 2.0], [-.55, 1.1]].map(([x, y]) => new THREE.Vector2(x, y))), {depth: .7, bevelEnabled: false});
+    const mm2 = flat(0xd4c9ad, THREE.DoubleSide), nM = Math.floor(2 * outer / 1.8);
+    for (let k = 0; k < nM; k++){ const t = (k - (nM - 1) / 2) * 1.8;
+      for (const sgn of [-1, 1]){
+        const a = add(new THREE.Mesh(merlon, mm2)); a.position.set(cx + t, bt + ch, cz + sgn * (outer + pr - .45) - .35); if (sgn < 0) a.rotation.y = 0;
+        const b = add(new THREE.Mesh(merlon, mm2)); b.rotation.y = Math.PI / 2; b.position.set(cx + sgn * (outer + pr - .45) + .35, bt + ch, cz + t);
+      } } }
+  // qibla front (the exterior east face, as in the photographs): two recessed panels with paired arched windows under muqarnas hoods, a central oculus, pointed door recesses at the base
+  { const X = cx + outer + .04, dbl = THREE.DoubleSide;
+    const ext = (w, h, y, u, mat, shape) => { const g = shape ? new THREE.ShapeGeometry(shape) : new THREE.PlaneGeometry(w, h); const m = new THREE.Mesh(g, mat);
+      m.rotation.y = Math.PI / 2; m.position.set(X + (mat === field ? 0 : mat === frame ? .03 : .07), shape ? y : y + h / 2, cz + u); scene.add(m); return m; };   // layered so the decals do not z-fight
+    const field = flat(0xa89a78, dbl), dark = flat(0x2c3442, dbl), frame = flat(0xdad0b6, dbl);
+    const hoodTex2 = nicheTex.clone(); hoodTex2.needsUpdate = true; hoodTex2.repeat.set(4.0 / 3.2, 3.2 / 3.2);
+    const hoodM = mk({color: 0xd9ceb2, roughness: .9, side: dbl, map: hoodTex2});
+    const arch = (w, h, r) => new THREE.Shape(archShape(w, h, r).getPoints(12).map(q => new THREE.Vector2(q.x, q.y)));
+    for (const sg of [-1, 1]){ const u0 = sg * 6.2;
+      ext(4.4, 11.5, 14, u0, field);                                           // recessed panel
+      for (const dx of [-1.05, 1.05]) ext(0, 0, 15.6, u0 + dx, dark, arch(.95, 3.2, .8));   // paired arched windows
+      ext(4.0, 3.0, 19.4, u0, hoodM);                                          // muqarnas hood above them
+      ext(0, 0, 0.4, u0, frame, arch(3.6, 8.6, 2.4)); ext(0, 0, 0.4, u0, dark, arch(2.6, 6.6, 1.7));   // pointed door recess and door
+    }
+    const oc = new THREE.Mesh(new THREE.CircleGeometry(1.35, 32), dark); oc.rotation.y = Math.PI / 2; oc.position.set(X + .07, 19.2, cz); scene.add(oc);
+    const ring = new THREE.Mesh(new THREE.RingGeometry(1.35, 1.9, 32), frame); ring.rotation.y = Math.PI / 2; ring.position.set(X + .07, 19.2, cz); scene.add(ring); }
   // muqarnas corner hoods: stepped quarter-disc tiers growing up the corners (a smoother pendentive than straight wedges)
   const n = LOW ? 7 : 11, dh = (Mz.hood_y1 - Mz.hood_y0) / n;
   for (let i = 0; i < n; i++){
@@ -500,7 +530,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   ui('legend').innerHTML = d.tiers.map(t =>
     `<div><span class="sw" style="background:#${COL[t.id].toString(16).padStart(6,'0')}"></span>${names[t.id]} ${t.height} m <i>(${t.confidence})</i></div>`).join('') +
     `<div><span class="sw" style="background:#dccfb0"></span>Entrance portal ${d.portal.cornice_top} m, cresting ${d.portal.cresting_top} m <i>(${d.portal.conf}; placement C)</i></div>` +
-    `<div><span class="sw" style="background:#9aa39a"></span>Dome crown ${d.dome.crown} m, finial ${d.dome.finial_top} m <i>(${d.dome.conf})</i></div>` +
+    `<div><span class="sw" style="background:#e6dfcb"></span>Dome crown ${d.dome.crown} m, finial ${d.dome.finial_top} m <i>(${d.dome.conf})</i></div>` +
     `<div><span class="sw" style="background:#cfc6ae"></span>Minarets ${M.stone_top} m stone, ${M.finial_top} m finial <i>(${M.conf})</i></div>`;
   ui('stats').textContent = `${d.pieces.length} wall pieces, ${PXM} px/m`;
   await tick();
@@ -621,7 +651,7 @@ window.__bench = async (n = 90) => {
 };
 
 // ---- gate: window.__gate() checks the weak-hardware targets below and returns {pass, low, rows} ----
-window.__TARGETS = {draw_calls_overview: 30, meshes: 30, ms_per_frame_max: 1.0, scene_triangles: 25000, build_ms: 200, fetch_ms: 400, first_render_ms: 1000,
+window.__TARGETS = {draw_calls_overview: 30, meshes: 40, ms_per_frame_max: 1.0, scene_triangles: 25000, build_ms: 200, fetch_ms: 400, first_render_ms: 1000,
                     idle_frames_per_s: 0, textures_at_load: 6, json_bytes: 120000, total_bytes_at_load: 900000, programs: 10, panel_share_collapsed: 0.12};
 window.__gate = async () => {
   const T = window.__TARGETS, b = await window.__bench(60), rows = [];

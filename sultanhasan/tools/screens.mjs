@@ -33,4 +33,5 @@ try {
   await ev(`document.getElementById('cut').click()`);
   await set('47.5, 21, 0.4', '68, 21, 0.4', 78); await shot('model_tomb_east_wall');
   await set('-30, 60, 40', '0, 12, 0', 50); await shot('model_sahn_from_above');
+  await set('120, 20, 6', '58, 19, 0', 58); await shot('model_qibla_front');
 } finally { ws.close(); proc.kill(); await sleep(500); try { rmSync(profile, { recursive: true, force: true }); } catch {} }
