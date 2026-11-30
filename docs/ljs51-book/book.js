@@ -1007,6 +1007,7 @@ function updateUI() {
   $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;
   if (document.activeElement !== slider) slider.value = c;
   $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
+  dispatchEvent(new CustomEvent('book-opening', { detail: c }));   // tools.js follows the opening
   const unfold = $('unfold');
   if (unfold) {
     const fo = foldsOnSpread();
@@ -1084,6 +1085,7 @@ if (LTR) {   // the button on the left goes back, the one on the right goes forw
 }
 slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
+  if (e.defaultPrevented || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
   if (e.key === (LTR ? 'ArrowRight' : 'ArrowLeft')) { forward(); e.preventDefault(); }
   else if (e.key === (LTR ? 'ArrowLeft' : 'ArrowRight')) { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
@@ -1481,6 +1483,15 @@ $('shelfView').onclick = goToShelf;
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA ? '66' : '0'), 10) || 0));
 setOpening(OPEN);
+// The reader, page grid, text, search, compare and leaf tools (tools.js) drive the book through this.
+window.bookViewer = {
+  N, BASE, rtl: !LTR, book: BOOK, aspect: W,
+  pages: leaves.map((L, i) => ({ front: L.front, back: L.back, board: isBoard(i) })),
+  get current() { return current; },
+  goTo, forward, backward,
+  jump(c) { setOpening(Math.max(0, Math.min(N, c))); },
+};
+dispatchEvent(new Event('book-ready'));
 book.position.x = MX * (OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0);
 
 // ---- loop ---------------------------------------------------------------------------------------------
