@@ -15,7 +15,7 @@ from shapely.ops import unary_union, nearest_points
 from shapely import affinity
 
 d = json.load(open('walls3d.json'))
-FL, DOOR_H, DOOR_W, MAX_WALL, BODY = d['floor'], 3.2, 1.3, 5.0, .45      # BODY: the walker's clearance; a gap narrower than 2 x BODY does not connect
+FL, DOOR_H, DOOR_W, MAX_WALL, BODY = d["floor"], 3.2, 1.4, 5.0, .62      # BODY: the walker's clearance; a gap narrower than 2 x BODY does not connect
 
 def poly(p): return Polygon(p['outer'], p['holes']).buffer(0)
 

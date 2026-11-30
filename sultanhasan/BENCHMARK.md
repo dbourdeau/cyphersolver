@@ -48,3 +48,10 @@ of solid wall masses (the scorer samples surfaces), not closed rooms: the madras
   risers count as steps; a step up to 0.3 m; a lintel is no longer left inside a taller opening. The waypoint "mausoleum roof at
   the dome drum" is dropped: the measured drum and block leave a 0.6 m ledge, not a terrace. Score 15/20 (75%). Open: the 5
   untraced waypoints (the bent corridor and the cells of the four madrasas), which need the madrasa interiors.
+- 1 Dec, pass 3: the cell waypoints now sit in the largest traced room next to each madrasa court and the corridor waypoint on
+  the traced path from the vestibule to the sahn (no position is invented). `tools/openings.py` now treats a gap under 1.24 m
+  as closed (the voxel walker needs about that much), so it cut 51 assumed doorways (C) instead of 16. Score 20/20 (100%).
+  Caveats: those 51 doorways and the stair shaft are placed by rule, not from Coste, and are to be replaced by the doorways and
+  stairs Coste XXI draws (it shows a stair beside each madrasa court); the scorer does not fill closed volumes, so the empty
+  space under the ground-floor slab counts as standable (it is sealed from the street, so it cannot raise the score).
+  Low mode after this pass: 38.9 fps in the headless proxy, 35.1k triangles.

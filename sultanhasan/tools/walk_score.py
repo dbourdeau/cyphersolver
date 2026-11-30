@@ -150,11 +150,12 @@ def main():
     print(f"reachable floor plan area: {area:.0f} m2 (street included)")
     try:
         from PIL import Image
-        top = np.where(reach.any(axis=1), 255, 0).astype(np.uint8)
+        b0, b1 = int((-.5 - lo[1]) / PY), int((3.5 - lo[1]) / PY)      # the map shows the street and the ground floor only (not the roof)
+        top = np.where(reach[:, b0:b1, :].any(axis=1), 255, 0).astype(np.uint8)
         k1, k2 = int((1.9 + .6 - lo[1]) / PY), int((1.9 + 1.8 - lo[1]) / PY); solid = g[:, k1:k2, :].any(axis=1)   # walls at walking height on the main floor
         img = np.stack([np.where(solid, 120, 30), np.maximum(top, np.where(solid, 110, 30)), np.where(solid, 100, 30)], -1).astype(np.uint8)
         img[top > 0] = [90, 200, 120]
-        if S2 is not None: img[((lab == S2).any(axis=1)).T.T] = [90, 140, 220]
+        if S2 is not None: img[((lab[:, b0:b1, :] == S2).any(axis=1)) & (top == 0)] = [90, 140, 220]
         Image.fromarray(img.transpose(1, 0, 2)).resize((shape[0] * 2, shape[2] * 2), Image.NEAREST).save(png); print('wrote', png)
     except Exception as e: print('no map:', e)
     json.dump({'score': n_ok, 'of': len(res), 'points': [{'name': a, 'ok': b, 'why': c} for a, b, c in res]}, open(png.rsplit('.', 1)[0] + '.json', 'w'), indent=1)
