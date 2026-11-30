@@ -291,13 +291,20 @@ def build_decipher(images, signs):
     if tf.exists() and all(tlines.get(i, {}).get("trees") for i in range(8, 13)):
         plain = json.loads(tf.read_text(encoding="utf-8"))["plaintext"]
         n_trees = sum(len(tlines[i]["items"]) for i in range(8, 13))
+        # the red gloss over each tree and its branch counts, read by eye (tree_glosses.json): a tree is filed under
+        # its gloss; when its left/right branches do not give that letter under the rule, it is marked doubtful
+        gl = CORPUS / "tree_glosses.json"
+        glosses = {t["n"]: t for t in json.loads(gl.read_text(encoding="utf-8"))["trees"]} if gl.exists() else {}
         if n_trees == len(plain):
             page = pages.setdefault("0084_0131", {"lines": {}, "chainLines": {}})
             j = 0
             for i in range(8, 13):
                 cells = []
                 for _ in tlines[i]["items"]:
-                    cells.append(["63v.trees", "tree " + plain[j], plain[j], "exact"]); j += 1
+                    t = glosses.get(j + 1, {})
+                    letter = t.get("gloss") if t.get("gloss") not in (None, "?") else plain[j]
+                    how = "exact" if not t or t.get("rule") == letter else "doubtful"
+                    cells.append(["63v.trees", "tree " + letter, letter, how]); j += 1
                 page["lines"][str(i)] = cells
             page["chainLines"]["63v.trees"] = list(range(8, 13))
             st["tree_signs"] = n_trees

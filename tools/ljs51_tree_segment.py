@@ -35,8 +35,8 @@ def trees(rgb, lines):
     r = rgb.astype(np.int16)
     redness = r[..., 0] - (r[..., 1] + r[..., 2]) // 2
     bg = cv2.GaussianBlur(cv2.morphologyEx(g.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((41, 41), np.uint8)), (0, 0), 20).astype(np.int16)
-    ink = ((bg - g) > 45) & (redness < 20)
-    ink = cv2.morphologyEx(ink.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 3), np.uint8)) > 0
+    raw = ((bg - g) > 45) & (redness < 20)
+    ink = cv2.morphologyEx(raw.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 3), np.uint8)) > 0
     out = {}
     prev = lines[min(LINES) - 1]["y1"] - 20 if min(LINES) - 1 in lines else lines[min(LINES)]["y0"] - 120
     for i in LINES:
@@ -92,7 +92,7 @@ def trees(rgb, lines):
             ys, xx = np.nonzero(sub)
             boxes.append([a + int(xx.min()), top + int(ys.min()), a + int(xx.max()) + 1, top + int(ys.max()) + 1] if len(xx) else [a, top, b, base])
         out[i] = dict(trunks=xs, boxes=boxes[::-1], base=base, top=top)     # right to left, the reading order
-    out["_ink"] = ink
+    out["_ink"] = raw          # the crops show the ink as written (the closed mask only finds the trunks)
     return out, redness
 
 

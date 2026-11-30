@@ -19,6 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 START, END = "<!-- ljs51-key:start -->", "<!-- ljs51-key:end -->"
+# the tree script's branch rule (left/right), as on docs/ljs51-tree-script.html, and the trees read by eye
+RULE = {"ا": "1/1", "ب": "2/1", "ج": "3/1", "د": "4/1", "ه": "1/2", "و": "2/2", "ز": "3/2", "ح": "1/3", "ط": "2/3", "ي": "3/3",
+        "ك": "1/4", "ل": "2/4", "م": "3/4", "ن": "4/4", "س": "1/5", "ع": "2/5", "ف": "3/5", "ص": "4/5", "ق": "1/6", "ر": "2/6",
+        "ش": "3/6", "ت": "4/6", "ث": "1/7", "خ": "2/7", "ذ": "3/7", "ض": "1/8", "ظ": "2/8", "غ": "3/8"}
+_tg = Path(__file__).resolve().parents[1] / "targets" / "ljs51corpus" / "tree_glosses.json"
+TREES = {t["n"]: t for t in json.loads(_tg.read_text(encoding="utf-8"))["trees"]} if _tg.exists() else {}
 _cache = {}
 
 
@@ -68,15 +74,29 @@ def key_section(chain, num="03", trees=False):
         ex = sorted(v["instances"], key=lambda i: (i["how"] != "exact", i["image"], i["line"], i["k"]))[:3]
         cells = "".join(glyph(i["image"], t) for i in ex if (t := _tile(signs, i["image"], i["line"], i["k"])) is not None)
         href = f'ljs51-signs/index.html#{escape(chain)}/{escape(lab)}'
+        extra = ""
+        if trees:
+            rule = RULE.get(lab.replace("tree ", ""), "")
+            seen = [t for t in TREES.values() if "tree " + t.get("gloss", "") == lab]
+            off = [t for t in seen if t.get("rule") != t.get("gloss")]
+            counts = ", ".join(f"#{t['n']} {t['L']}/{t['R']}" for t in off)
+            extra = (f'<td class="kt-n">{rule}</td><td class="kt-n">' + (f'{len(seen) - len(off)} fit' + (f"; differ: {counts}" if off else "")) + '</td>')
+            ex = sorted(v["instances"], key=lambda i: (i["how"] != "exact", i["image"], i["line"], i["k"]))[:3]
+            cells = "".join(glyph(i["image"], t, px=44) for i in ex if (t := _tile(signs, i["image"], i["line"], i["k"])) is not None)
         rows.append(f'<tr><td class="kt-l">{escape(lab)}</td><td>{cells}</td><td class="kt-a" lang="ar">{escape(letter)}</td>'
-                    f'<td class="kt-n"><a href="{href}">{v["count"]}</a></td></tr>')
+                    f'{extra}<td class="kt-n"><a href="{href}">{v["count"]}</a></td></tr>')
     doubtful = any(i["how"] == "doubtful" for v in labs.values() for i in v["instances"])
     note = (" Its own record finds this key inconsistent, so the letters are doubtful." if doubtful and chain == "22v.9" else "")
-    head = (f'<h3 id="key">Every tree, by letter</h3>' if trees else f'<h2 id="key"><span class="num">{num}</span> Key</h2>')
+    head = (f'<h3 id="key">Every tree, by its red gloss</h3>' if trees else f'<h2 id="key"><span class="num">{num}</span> Key</h2>')
+    nfit = sum(1 for t in TREES.values() if t.get("rule") == t.get("gloss"))
     intro = (f"""<p>All {total} trees of f. 63v, cut one by one from Penn&rsquo;s master image (the trees of a word share one ground line,
-so each tree was found from its trunk and the red letter over it) and grouped by the letter of the compiler&rsquo;s plaintext they stand for,
-in reading order. Trees of one letter should share one branch count; the <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a>
-shows every tree large enough to compare, and the number links there.</p>""" if trees else
+so each tree was found from its trunk and the red letter over it), grouped by the red letter written above each tree.
+For every tree the branches were counted by eye, left and right of the trunk, and compared with the branch rule:
+counted for this table, {nfit} of {len(TREES)} trees have exactly the branches their gloss calls for. The others are listed in the last column with
+what was counted: the two ṣād trees and the damaged lām (#49) discussed above, and two trees counted as 3/2 under a rāʾ gloss (#68, whose gloss may
+have lost its dot) and 3/5 under a nūn gloss (#69), which need a second look at the manuscript.
+Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by its branches, which there agree with the compiler&rsquo;s plaintext.
+The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
              f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from the compiler&rsquo;s plaintext
 ({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
 <a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.{note}</p>""")
@@ -86,7 +106,7 @@ shows every tree large enough to compare, and the number links there.</p>""" if 
 .kt-g{{display:inline-block;margin-right:4px;border-radius:3px;background-color:#fff;background-repeat:no-repeat;vertical-align:middle}}
 .kt-a{{font:1.35rem/1 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif}}.kt-l,.kt-n{{font-family:var(--mono,monospace);font-size:.85rem}}</style>
 {intro}
-<table class="kt"><thead><tr><th>{'Tree' if trees else 'Sign'}</th><th>On the page</th><th>Letter</th><th>Times</th></tr></thead><tbody>
+<table class="kt"><thead><tr><th>{'Gloss' if trees else 'Sign'}</th><th>On the page</th><th>Letter</th>{'<th>Rule (left/right)</th><th>Branches counted</th>' if trees else ''}<th>Times</th></tr></thead><tbody>
 {''.join(rows)}
 </tbody></table>
 {END}"""
