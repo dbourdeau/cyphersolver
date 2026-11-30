@@ -225,3 +225,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   blue-dominant block as sky (the sky dome is a darker blue gradient than the flat sky it had). The cell niches now have a plaster
   back. The cells, the corridor, the vestibule and the courts stay the flattest (40-50%): plain rooms.
 - 1 Dec, review l (two runs, after the seven steps and the upper storeys; street view excluded, see below): run a 5.57 / 4.14, run b 5.43 / 4.00 over the other seven views, against review k's 5.14 / 3.29 over the same seven. Likeness +0.35, detail +0.8. The street view scored 1 in both runs because a block of the new street context stood in front of the camera (my surroundings step; the camera had been moved into the blocks): the sight line is now kept clear. Still asked for, by both runs: grey-brown weathered stone (the model's honey stone is Coste's period, the reviewers compare it with the 2008 photographs), the ablaq banding on the walls, a darker carved dikka on slender columns, a heavier minaret, finer portal hood tiers.
+- 1 Dec, after review l: horizontal pink-and-cream banding on every ashlar wall (0.6 m bands, a pink tint: red up, green and blue down,
+  at a strength tuned against plate XXVI after two stronger tries that read as salmon); the minaret shafts a little heavier again
+  (4.0 m and 3.0 m radius).
