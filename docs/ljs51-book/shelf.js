@@ -11,14 +11,21 @@ const ANCHOR = new THREE.Vector3(-14.6, 3.2, -3.0);
 const REACH = 9;                         // how far along the case books may be taken from
 const EYE = { min: .6, max: 7.4 };       // shelf heights a reader can see into
 
+// layout: for a room without lendable volumes (the Mogiła scan), a function that is given the books in
+// shelf order and returns { slots, along, outward, centre, stand }: upright places on one of its shelves.
 export async function addShelf({ world, camera, element, current, active, onTake, onStart, onReadCurrent, tableBook,
-    index = 'books/index.json' }) {
+    index = 'books/index.json', layout = null }) {
   const list = await fetch(index).then(r => r.ok ? r.json() : []).catch(() => []);
   const lib = world.userData.librarySlots;
-  if (!list.length || !lib) return null;
-
-  // ---- choose the volumes to lend: the top book of each pile in the case nearest the anchor -----------
+  if (!list.length || !(lib || layout)) return null;
+  const entries = [...list.filter(e => e.kind !== 'unsolved'), ...list.filter(e => e.kind === 'unsolved')];
   const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
+  let chosen, along, outward, centre, stand;
+  if (layout) {
+    ({ along, outward, centre, stand } = layout(entries));
+    chosen = layout(entries).slots.map(s => ({ s }));
+  } else {
+  // ---- choose the volumes to lend: the top book of each pile in the case nearest the anchor -----------
   const candidates = [];
   for (const s of lib.slots) {
     s.matrix.decompose(pos, q, sc);
@@ -28,8 +35,8 @@ export async function addShelf({ world, camera, element, current, active, onTake
   }
   if (!candidates.length) return null;
   // the case's direction: the volumes' own x axis; its outward face: their +z
-  const along = new THREE.Vector3(1, 0, 0).applyQuaternion(candidates[0].q).setY(0).normalize();
-  const outward = new THREE.Vector3(0, 0, 1).applyQuaternion(candidates[0].q).setY(0).normalize();
+  along = new THREE.Vector3(1, 0, 0).applyQuaternion(candidates[0].q).setY(0).normalize();
+  outward = new THREE.Vector3(0, 0, 1).applyQuaternion(candidates[0].q).setY(0).normalize();
   // keep to one stretch of the case between its posts: the window along it that holds the most volumes
   const at = c => c.p.dot(along), SPAN = 5.2;
   let best = 0, from = 0;
@@ -40,8 +47,8 @@ export async function addShelf({ world, camera, element, current, active, onTake
   const inBay = candidates.filter(c => at(c) >= from && at(c) <= from + SPAN);
   // Stand in front of that stretch, and lend only volumes that can be seen from there: posts, rails and
   // other piles hide some of them. Glass does not count as a blocker.
-  const centre = inBay.reduce((a, c) => a.add(c.p), new THREE.Vector3()).divideScalar(inBay.length);
-  const stand = centre.clone().addScaledVector(outward, 9.5).add(new THREE.Vector3(0, .4, 0));
+  centre = inBay.reduce((a, c) => a.add(c.p), new THREE.Vector3()).divideScalar(inBay.length);
+  stand = centre.clone().addScaledVector(outward, 9.5).add(new THREE.Vector3(0, .4, 0));
   const sight = new THREE.Raycaster();
   const blockers = [];
   world.traverse(o => { if (o.isMesh && !(o.material?.transparent)) blockers.push(o); });
@@ -59,13 +66,13 @@ export async function addShelf({ world, camera, element, current, active, onTake
   }
   const ordered = [...piles.values()].map(p => p.sort((a, b) => b.p.y - a.p.y))
     .sort((a, b) => a[0].p.dot(along) - b[0].p.dot(along));
-  const chosen = [];
+  chosen = [];
   // every other volume of a pile, so that no lent book lies directly on another and each shows its whole spine
   for (let depth = 0; chosen.length < list.length && depth < 9; depth += 2)
     for (const pile of ordered) if (pile[depth] && chosen.length < list.length) chosen.push(pile[depth]);
   // solved books on the upper shelves, unsolved ones below
   chosen.sort((a, b) => b.p.y - a.p.y || a.p.dot(along) - b.p.dot(along));
-  const entries = [...list.filter(e => e.kind !== 'unsolved'), ...list.filter(e => e.kind === 'unsolved')];
+  }
 
   // ---- the lent books: each wears its own model's spine, boards and page edges ----------------------------
   // The volumes lie flat, as the cases store them, with the spine towards the glass.
@@ -90,10 +97,11 @@ export async function addShelf({ world, camera, element, current, active, onTake
   entries.forEach((e, i) => {
     const c = chosen[i]; if (!c) return;
     const { s } = c;
-    lib.setShown(s, false);
+    if (!s.upright) lib.setShown(s, false);
     const plain = new THREE.MeshStandardMaterial({ color: new THREE.Color(e.spine?.color || s.cover), roughness: .72 });
     // BoxGeometry faces: +x, -x, +y (the upper board), -y, +z (the spine, facing the glass), -z (fore-edge)
-    const mats = [edgeColor, edgeColor, plain, plain, plain, edgeColor];
+    // flat: boards on +y/-y; upright (standing on a shelf): boards on +x/-x. The spine is +z either way.
+    const mats = s.upright ? [plain, plain, edgeColor, edgeColor, plain, edgeColor] : [edgeColor, edgeColor, plain, plain, plain, edgeColor];
     const mesh = new THREE.Mesh(new THREE.BoxGeometry(s.w + .02, s.h, s.d + .02), mats);
     mesh.castShadow = mesh.receiveShadow = true;
     s.matrix.decompose(mesh.position, mesh.quaternion, sc);
@@ -106,11 +114,18 @@ export async function addShelf({ world, camera, element, current, active, onTake
       const m = (url, turn) => new THREE.MeshStandardMaterial({ map: load(url, turn), roughness: .78 });
       const page = id => `${a.base}pages/${id}.jpg`;
       // the spine photograph runs up the spine; lying flat it runs across, head to the reader's left
+      const edges = m(`${a.base}stack-left.jpg`);
+      if (s.upright) {                                   // standing: the spine photograph as it is
+        mats[4] = m(page(a.spine));
+        mats[1] = m(page(a.front)); mats[0] = m(page(a.back));
+        mats[2] = mats[3] = mats[5] = edges;
+        mesh.material = mats.slice(); dirty = true;
+        return;
+      }
       mats[4] = m(page(a.spine), a.rtl ? -Math.PI / 2 : Math.PI / 2);
       // upper board: the front cover, its spine edge against the spine
       mats[2] = m(page(a.front), a.rtl ? Math.PI / 2 : -Math.PI / 2);
       mats[3] = m(page(a.back), a.rtl ? -Math.PI / 2 : Math.PI / 2);
-      const edges = m(`${a.base}stack-left.jpg`);
       mats[0] = mats[1] = mats[5] = edges;
       mesh.material = mats.slice();
       dirty = true;
@@ -194,10 +209,13 @@ export async function addShelf({ world, camera, element, current, active, onTake
     const u = m.userData;
     const start = m.position.clone(), startQ = m.quaternion.clone();
     const pulled = start.clone().addScaledVector(u.outward, u.slot.d + 1.2);
-    const end = new THREE.Vector3(0, u.slot.h / 2 + .002, 0);
+    const end = new THREE.Vector3(0, (u.slot.upright ? u.slot.w : u.slot.h) / 2 + .002, 0);
     const lift = pulled.clone().lerp(end, .5).setY(Math.max(pulled.y, end.y) + 2.2);
     // lying flat on the table with its spine to the reader's left
-    const endQ = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), u.slot.spineSide > 0 ? Math.PI : 0);
+    const endQ = u.slot.upright
+      ? new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(   // thickness up, spine left
+        new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, -1), new THREE.Vector3(-1, 0, 0)))
+      : new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), u.slot.spineSide > 0 ? Math.PI : 0);
     onStart?.(id);
     taking = { m, id, t0: performance.now(), start, startQ, pulled, lift, end, endQ, tableFrom: tableBook?.position.clone() };
   }

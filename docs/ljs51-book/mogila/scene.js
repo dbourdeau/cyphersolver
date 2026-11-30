@@ -48,3 +48,32 @@ export async function furnishMogila(scene, anisotropy) {
   });
   scene.add(scan);
 }
+
+// ---- the reading room's books on a scanned shelf -------------------------------------------------------
+// The low case to the right of the table, measured by casting rays at the scan: its front runs along ALONG,
+// faces OUTWARD towards the table, and the spines of its books stand at OUTWARD·p = -14.76. The two upper
+// boards are at y = 2.17 and 0.80 (the case top at 3.9). The lent books stand on those boards just in front
+// of the scanned spines: books that are read or explained on the upper shelf, unsolved ones below.
+const ALONG = new THREE.Vector3(.593, 0, .805).normalize();
+const OUTWARD = new THREE.Vector3(-ALONG.z, 0, ALONG.x);
+const SPINES = -14.70, MIDDLE = 1.28;   // the lower shelf's scanned spines stand further forward
+const ROWS = [{ kind: 'solved', board: 2.17, room: 1.68, spines: -14.84 }, { kind: 'unsolved', board: .80, room: 1.32, spines: -14.64 }];
+const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
+
+export function mogilaShelfLayout(entries) {
+  const turn = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(ALONG, new THREE.Vector3(0, 1, 0), OUTWARD));
+  const slots = [];
+  for (const row of ROWS) {
+    const books = entries.filter(e => (e.kind === 'unsolved') === (row.kind === 'unsolved'))
+      .map(e => ({ w: Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40))), h: row.room * (.8 + .14 * hash(e.id)), d: .55 }));
+    const total = books.reduce((a, b) => a + b.w + .025, 0);
+    let s = MIDDLE - total / 2;
+    for (const b of books) {
+      const p = ALONG.clone().multiplyScalar(s + b.w / 2).addScaledVector(OUTWARD, row.spines + .1 - b.d / 2).setY(row.board + b.h / 2);
+      slots.push({ ...b, upright: true, spineSide: 1, matrix: new THREE.Matrix4().compose(p, turn, new THREE.Vector3(1, 1, 1)) });
+      s += b.w + .025;
+    }
+  }
+  const centre = ALONG.clone().multiplyScalar(MIDDLE).addScaledVector(OUTWARD, SPINES).setY(1.9);
+  return { slots, along: ALONG.clone(), outward: OUTWARD.clone(), centre, stand: centre.clone().addScaledVector(OUTWARD, 8).setY(2.6) };
+}

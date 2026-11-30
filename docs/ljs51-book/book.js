@@ -998,7 +998,7 @@ function updateUI() {
   if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${EXT ? `book=${BOOK}&` : ''}open=${c}`;
   if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
     reportedOpening = c;
-    window.parent.postMessage({ type: 'ljs51-opening', opening: c }, location.origin);
+    window.parent.postMessage({ type: 'ljs51-opening', opening: c, book: BOOK }, location.origin);
   }
   const nextPage = c < N ? leaves[c].front.label : '', prevPage = c > 0 ? leaves[c-1].back.label : '';
   // LJS 51 is read right to left, so the page still to read is on the left; MS 408 is the other way round
@@ -1514,7 +1514,9 @@ function pageAt(hit) {
 
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
-if (!EMBED && !MOGILA) Promise.resolve(roomReady).then(() => import('./shelf.js')).then(({ addShelf }) => addShelf({
+if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
+  MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
+  layout: room?.mogilaShelfLayout ?? null,
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
   onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); },
@@ -1534,19 +1536,19 @@ if (!EMBED && !MOGILA) Promise.resolve(roomReady).then(() => import('./shelf.js'
 function goToShelf() {
   if (!shelf) return;
   if (!wide || referenceView) { wide = true; referenceView = null; resetView(); }
-  const v = shelf.viewpoint();
+  const v = shelf.viewpoint(), flying = fly?.active || (!MOGILA && !!fly);
   fly?.stop();
   camera.clearViewOffset(); camera.fov = 60; camera.updateProjectionMatrix();
   camera.position.copy(v.position); controls.target.copy(v.target);
   controls.maxDistance = Math.max(controls.maxDistance, 26);
   controls.update();
-  fly?.start();
+  if (flying) fly.start();
   redraw = true;
 }
 $('shelfView').onclick = goToShelf;
 
 // opening to start at (?open=N: N leaves already turned)
-const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA ? '66' : '0'), 10) || 0));
+const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA && !EXT ? '66' : '0'), 10) || 0));
 setOpening(OPEN);
 // The reader, page grid, text, search, compare and leaf tools (tools.js) drive the book through this.
 window.bookViewer = {
