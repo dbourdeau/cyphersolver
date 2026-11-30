@@ -39,6 +39,55 @@ held-out items (d e g h i j k), seeds 1-5. Calibration: voynich_A scores 15/20 h
   (b6) should pre-register mechanisms for exactly those (a page-level reuse pool for the cipher; a drift in
   the table between scribes), with the same fit/held-out discipline. Results: results/b5.md, results/b5.json.
 
+## 0c. 29 Nov 2026: b6, mechanisms for the three page-level failures (`b6_PREREG.md`, `b6_generators.py`, `b6_tune.py`, `b6_score.py`, results/b6.md)
+
+b5's G and C plus three declared mechanisms each (G6: copy from previous page, eye stays on source, language habit
+table; C6: recent-word pool, sticky homophones, B-table slot rotation); b5 parameters frozen, new ones tuned at seed 101
+on four targets (adjacent repeats exact and LD<=1, adjacent-page Jaccard excess, first/second-half JSD), the 17 b5 fit
+items as a guard, five new held-out items H6 (d1 class-bigram MI, word MI at lag 1/5/20, A-vs-B Jaccard). The
+pre-registration is hash-checked, not committed. Seeds 1-5, scored once.
+- **Outcome 4 of the pre-registration ("neither reaches").** Targets reached by at least 3 of 5 seeds: G6 two (adjacent-page
+  Jaccard, JSD halves), C6 one (Jaccard; per-seed target counts 3, 3, 1, 0, 1 of 4). Neither reaches all four, and neither
+  gets the three together that b5 failed on: G6 overshoots adjacent repeats (exact 0.019 vs 0.0084, LD<=1 0.072 vs 0.042); C6
+  cannot move the drift (JSD 0.0035 vs 0.062: `ab_rot` 0 was chosen, the tables share 72% of homophones, so rotating
+  slot weights does nothing).
+- **Cost to what b5 had.** Guard: G 5.2 -> G6 3.4 of 17; C 15.2 -> C6 14.2. The meaningless mechanisms buy the page-level targets
+  by giving up character-level fit; the cipher keeps its character fit and gains only overlap.
+- **H6 does not discriminate and nothing carries the word-order structure.** A-vs-B Jaccard is matched by G6, C, C6 alike (and not
+  by G, so it is the one H6 item a mechanism moved). Class MI 0.040 real: G6 0.014, C6 0.021, C 0.030; lag-1 MI 0.151 real: all 0.04-0.09;
+  lag 5/20 (0.035, 0.029): C and C6 about 0 (a Latin excerpt plus a cipher keeps no page-level word-MI), G6 0.021 and 0.018 (closest).
+- Reading*: the copy-and-modify family can be made to carry page-level structure (adjacency, drift, vocabulary overlap) at
+  the price of its character statistics; the cipher family cannot be made to carry the drift or the long-range word MI by
+  these parameters. That is a statement about these six mechanisms, not the families. Not tried: tuning b5's old parameters
+  jointly with the new ones, a per-page topic pool for the cipher (drawing the plaintext from a different book per page), a
+  drift in the table (not only the slot weights) over page order, more than 80 tuning trials (the tuner stopped at 2 of 4 for both).
+  Guard values at the tuning seed and at the scoring seeds differ (G6 5 vs 3-4), so the guard rule should compare means, not one seed.
+
+## 0b. 29 Nov 2026: d1, word-class induction and word-level MI at distance (`d1_wordclass.py`, results/d1.md)
+
+Prompted by the question "what would it take to prove it is not language". The tests that were still open from
+section 7: does Voynichese carry the distributional word-class structure of language at manuscript length?
+Classes fitted on the first half (top 300 types, PPMI contexts, SVD 20, k-means), scored on the second half as
+held-out class-bigram MI minus a shuffled-order null; word MI at lags 1-50 against the same null. N = 34,774.
+- **The class structure is not empty.** k=12 excess: Voynich 0.040 bit (z 60; A 0.015, B 0.047), Latin 0.058,
+  Italian 0.237, English 0.432; global shuffle 0.0005, order-3 character chain 0.0005, within-page shuffle 0.004.
+  Removing adjacent identical tokens changes nothing (Voynich 0.039, Latin 0.061). The earlier claim "no
+  function-word or POS-like structure" is **not supported**: Voynich sits at Latin's level, 1/6 to 1/10 of the
+  Italian and English level, and far above every null.
+- **The test does not separate the live hypotheses.** Autocopist (a4) 0.034, b5 verbose slot cipher of Latin (C)
+  0.030, a word-bigram chain trained on Voynichese 0.057; the b5 drifting autocopist (G) 0.003 is too low. So the
+  signal is first-order neighbour dependence (shared affixes and slot choice between adjacent words), which both
+  copy-and-modify and a cipher of Latin reproduce, and which G's parameters lose.
+- **Lag profile.** Word MI excess at lag 1: Voynich 0.151, Latin 0.248, Italian 0.625, English 0.954; by lag 5 it
+  is 0.035 and at lag 20 0.029, and the within-page shuffle (topic only) already gives 0.028 and 0.035: nothing
+  beyond adjacency except page-level vocabulary. English/Italian chains and texts show the same drop to topic
+  level, so absence of long-range syntax does not separate Voynichese from a first-order language model either.
+- Reading*: word-order tests rule out "random words" and "random characters", and cannot rule out a language of
+  Latin-like freedom of word order. They need a positive comparator the size of Latin/Italian to mean anything,
+  and the comparators here differ by 10x. Not checked: a word-class test on the Naibbe output, V and k
+  sensitivity beyond the three k values, a Hebrew/Arabic/Greek comparator, line-boundary effects (pairs across
+  line breaks are counted).
+
 ## 0. October 2026 update (11 Oct): b1-b4 folded in, c1-c3 added, site page rewritten
 
 Prompted by RBA's post "Not deciphering the Voynich manuscript" (goflaw.substack.com, 22 Sept 2026) and
