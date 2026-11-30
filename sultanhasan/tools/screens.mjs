@@ -35,4 +35,5 @@ try {
   await set('-30, 60, 40', '0, 12, 0', 50); await shot('model_sahn_from_above');
   await set('120, 20, 6', '58, 19, 0', 58); await shot('model_qibla_front');
   await set('105, 58, 40', '43.5, 58, 29.5', 40); await shot('model_minaret');
+  await set('15, 24, 85', '15, 22, 30', 50); await shot('model_street_front');
 } finally { ws.close(); proc.kill(); await sleep(500); try { rmSync(profile, { recursive: true, force: true }); } catch {} }
