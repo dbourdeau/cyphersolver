@@ -113,3 +113,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   corners; a fuller dome; 140 smaller lamps with flared necks; the fountain with a flared canopy, a stone drum and a full
   dome whose top stands at about Coste's finial height (the finial now above it, C); courtyard camera moved up.
 - 1 Dec, review d (after pass 6): likeness 4-6 (mean 4.75), detail 3-4 (mean 3.12). Trend over reviews a-d: likeness 3.9, 4.25, 4.38, 4.75; detail 2.25, 3.0, 3.0, 3.1. The reviewer still reads the minarets as cylinders, the dome as small, the carving as flat texture, and asks for relief that procedural textures do not give.
+- 1 Dec, pass 7 (from review d): white and grey sahn marble; raised carpeted iwan floors with a marble step edge (0.2 m, within
+  the walker's step); a pale dome without the shell openings; portal door zone with a carved inscription band under the
+  hood, a grilled window in a stone frame, colonnettes and a joggled lintel; roll mouldings on every minaret arris and
+  deeper six-tier and five-tier muqarnas corbels.

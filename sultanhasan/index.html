@@ -159,7 +159,7 @@ const COL = {roofs:0xd2c4a4, court:0xcdbf9f, portal:0xb5714f, mausoleum:0xd0c2a2
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})})]));
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
-const domeMat = mk({color:0xe6dfcb, roughness:.8, side:THREE.DoubleSide});
+const domeMat = mk({color:0xf1ebdc, roughness:.8, side:THREE.DoubleSide});      // pale (review d: the dome read as dark)
 
 const ui = id => document.getElementById(id);
 ui('ui').classList.toggle('collapsed', innerWidth < 700);
@@ -184,7 +184,7 @@ const dadoTex = canvasTex(128, 512, (g, w, h) => {
 });
 // polychrome pavement: a patchwork of marble panels (Coste XXV shows the sahn floor as a carpet of geometric panels in red, blue-grey, green and cream)
 const carpetTex = canvasTex(512, 512, (g, w, h) => {
-  const pal = ['#a88070', '#ddd3bd', '#7d8890', '#9aa08a', '#a08c72', '#c8b48a'];     // muted marbles (review b: the first palette read as too bright)
+  const pal = ['#a8968a', '#e6e1d6', '#8e8f8c', '#bdb8ac', '#77736c', '#d3cbbb'];     // white and grey marble with a little rose (reviews b-d: the coloured stars read as garish; the 2008 photograph shows white and grey opus sectile)
   g.fillStyle = '#d8ccae'; g.fillRect(0, 0, w, h);
   for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++){
     const x = c * w / 4 + 4, y = r * h / 4 + 4, sz = w / 4 - 8, a = (r * 3 + c) % pal.length, b = (r * 5 + c * 2 + 1) % pal.length, cx = x + sz / 2, cy = y + sz / 2;
@@ -389,6 +389,16 @@ function buildSahn(d){
     }
   }
   // inside each iwan, along both side walls (2008 photograph; heights by eye, C): a marble dado, smooth plaster above, and a carved stucco inscription band below the springing
+  // raised iwan floors (review d; 2008 photograph): a platform 0.2 m above the sahn with a marble step edge, covered in rows of prayer carpets (C)
+  if (!LOW){ const rug = canvasTex(256, 512, (g, w, h) => { g.fillStyle = '#7d2f2a'; g.fillRect(0, 0, w, h); for (let k = 0; k < 4; k++){ const x = k * w / 4;
+      g.fillStyle = '#2f5d55'; g.fillRect(x + 6, 10, w / 4 - 12, h - 20); g.fillStyle = '#c9b48a'; g.fillRect(x + 12, 16, w / 4 - 24, 6); g.fillRect(x + 12, h - 22, w / 4 - 24, 6);
+      g.beginPath(); g.moveTo(x + 12, 60); g.quadraticCurveTo(x + w / 8, 18, x + w / 4 - 12, 60); g.strokeStyle = '#c9b48a'; g.lineWidth = 4; g.stroke();
+      for (let j = 80; j < h - 30; j += 26){ g.fillStyle = j % 52 ? '#3d6e64' : '#27504a'; g.fillRect(x + 18, j, w / 4 - 36, 12); } } });
+    rug.repeat.set(1 / 4, 1 / 8); const rugM = mk({color: 0xffffff, roughness: 1, map: rug}), edgeM = flat(0xe1dbcc, THREE.DoubleSide);
+    for (const iw of d.iwans){ const ax = iw.dir === 'E' || iw.dir === 'W', L = Math.abs(iw.end - iw.edge) - 1.2, W = iw.w - .3, sg = Math.sign(iw.end - iw.edge), mid = iw.edge + sg * (1.2 + L / 2);
+      const g = new THREE.BoxGeometry(ax ? L : W, .2, ax ? W : L); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * (ax ? L : W), uv.getY(i) * (ax ? W : L));
+      const m = new THREE.Mesh(g, rugM); m.position.set(ax ? mid : iw.c, fl + .1, ax ? iw.c : mid); m.receiveShadow = true; scene.add(m);
+      const e = new THREE.Mesh(new THREE.BoxGeometry(ax ? .6 : W + .2, .2, ax ? W + .2 : .6), edgeM); e.position.set(ax ? iw.edge + sg * .9 : iw.c, fl + .1, ax ? iw.c : iw.edge + sg * .9); scene.add(e); } }
   let iwanDadoM = null, iwanInsM = null;
   if (!LOW) for (const iw of d.iwans){
     const h = iw.w / 2, R = .75 * iw.w, sp = iw.apex - R, ax = iw.dir === 'E' || iw.dir === 'W', L = Math.abs(iw.end - iw.edge), mid = (iw.edge + iw.end) / 2;
@@ -930,9 +940,15 @@ function buildPortal(d){
   if (LOW){ for (let i = 0; i < nt; i++) box(P.recess_w - 0.6 - i * 0.95, th, 2.4, i % 2 ? stoneB : stoneA, 0, P.hood_y0 + i * th, -T + 1.2);     // low mode: stepped boxes; high mode: the concave half-dome below
     put(new THREE.SphereGeometry(1.6, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), stoneA, 0, P.hood_y1, -T + 1.0); }
   // inscription band, door with frame, upper grille
-  box(P.recess_w - 1.6, 1.6, .2, gold, 0, P.band_y, -T + .35);
+  if (LOW) box(P.recess_w - 1.6, 1.6, .2, gold, 0, P.band_y, -T + .35);
+  else { const ig = new THREE.PlaneGeometry(P.recess_w - 1.6, 1.6), uv = ig.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * (P.recess_w - 1.6) / 10);
+    box(P.recess_w - 1.4, 1.8, .18, flat(0xd6c9a8, THREE.DoubleSide), 0, P.band_y - .1, -T + .3);
+    const it = getInscription(); put(ig, mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: it, bumpMap: it, bumpScale: 2}), 0, P.band_y + .8, -T + .4); }   // carved inscription band under the hood (review d)
   for (const sd of [-1, 1]) box(.6, P.door_top - P.platform + .6, .15, stoneB, sd * (P.door_w / 2 + .3), P.platform, -T + .3);   // door jambs (the doorway itself is open)
-  box(2.4, 2.4, .2, dark, 0, P.door_top + 1.2, -T + .4);
+  box(2.9, 2.9, .2, flat(0xd6c9a8, THREE.DoubleSide), 0, P.door_top + .95, -T + .32); box(2.4, 2.4, .2, LOW ? dark : getGrille(), 0, P.door_top + 1.2, -T + .4);   // grilled window over the door, in a stone frame
+  if (!LOW) for (const sd of [-1, 1]){ const cx = sd * (P.door_w / 2 + .75), colM = flat(0x8a857b, THREE.DoubleSide), capM = flat(0xd6c9a8, THREE.DoubleSide);     // colonnettes flanking the door (Coste XXIV)
+    put(new THREE.CylinderGeometry(.2, .2, P.door_top - P.platform - 1.0, 12), colM, cx, (P.platform + .5 + P.door_top - .5) / 2, -T + .65);
+    box(.6, .5, .6, capM, cx, P.door_top - .5, -T + .65); box(.6, .5, .6, capM, cx, P.platform, -T + .65); }
   // broad stone frame round the arch, and the stacked panel fields on the flanking pylons (Coste XXIV: Kufic squares and grilles in vertical stacks)
   const fo = archShape(P.recess_w + 2.6, P.recess_apex - P.platform + 1.3, 9.6).getPoints(14).map(q => new THREE.Vector2(q.x, q.y + P.platform));
   const fsh = new THREE.Shape(fo); fsh.holes.push(new THREE.Path(hole.slice()));
@@ -943,14 +959,13 @@ function buildPortal(d){
   { const red = flat(0xb2574a, THREE.DoubleSide), cream = flat(0xe4d9bd, THREE.DoubleSide), wood = flat(0x5b3d2a, THREE.DoubleSide), stud = flat(0xb89b4a, THREE.DoubleSide);
 
     const nb = 9, lw = (P.door_w + 1.2) / nb, ly = P.door_top + .05;                                        // ablaq lintel: nine alternating blocks
-    for (let k = 0; k < nb; k++) box(lw, .55, .22, k % 2 ? cream : red, (k - (nb - 1) / 2) * lw, ly, -T + .42);
+    for (let k = 0; k < nb; k++) box(lw - .03, 1.0, .22, k % 2 ? flat(0xe6ddc6, THREE.DoubleSide) : flat(0x9c7064, THREE.DoubleSide), (k - (nb - 1) / 2) * lw, ly, -T + .42);   // joggled lintel, 1 m deep (review d: the thin strip read as dots)
     const lh = P.door_top - P.platform; for (const sd of [-1, 1]){                                         // two leaves, each with three panels and studs
       const lz = -T + .5 + (P.door_w / 2) / 2;                                                                  // the leaves stand open against the sides of the recess
       if (LOW){ for (let r = 0; r < 3; r++) box(.1, lh / 3 - .35, P.door_w / 2 - .35, wood, sd * (P.door_w / 2 + .15), P.platform + .25 + r * lh / 3, lz); }
       else { const leaf = box(.12, lh - .3, P.door_w / 2 - .1, getDoorMat(), sd * (P.door_w / 2 + .15), P.platform + .15, lz); }   // one leaf, faced with geometric bronze panels (Coste XXIV)
       for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.06, .14, .14, stud, sd * (P.door_w / 2 + .08), P.platform + .6 + r * lh / 4.3, lz + (c ? .6 : -.6)); }
-    const wg = new THREE.Shape(archShape(.95, 2.6, .7).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));   // windows either side of the door, under the hood
-    for (const sd of [-1, 1]) for (const dy of [0]){ const m = new THREE.Mesh(new THREE.ShapeGeometry(wg), dark); m.position.set(sd * (P.recess_w / 2 - 1.3), P.door_top + 1.0 + dy, -T + .42); m.updateMatrix(); m.applyMatrix4(G); scene.add(m); } }
+  }
   // third detail pass, after Coste XXIV (pattern by eye from the plate, C): carved panel stacks on both pylons, an inscription band under the cornice,
   // a muqarnas cornice, a muqarnas half-dome of stacked cell tiers in the recess, arabesque spandrels, fleur cresting, geometric door leaves
   if (!LOW){
@@ -1049,10 +1064,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     domeGeo.computeVertexNormals(); }
   const dome = add(new THREE.Mesh(domeGeo, domeMat));
   dome.position.set(D.cx, D.spring, D.cz);
-  { // dome base windows: a ring of pointed openings just above the spring (Coste XXI shows the lower dome pierced; count and size by eye, C)
-    const dk = flat(0x2c3442, THREE.DoubleSide), win = new THREE.ShapeGeometry(new THREE.Shape(archShape(1.0, 3.0, .7).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), ny = LOW ? 8 : 16, y = 1.9;
-    const rad = domeR(y + 1.5);
-    for (let k = 0; k < ny; k++){ const a = (k + .5) / ny * Math.PI * 2, w = add(new THREE.Mesh(win, dk)); w.position.set(D.cx + (rad + .4) * Math.cos(a), D.spring + y, D.cz + (rad + .4) * Math.sin(a)); w.rotation.y = Math.PI / 2 - a; } }
+  // (the ring of openings in the dome shell is gone: the photographs show the windows in the drum, not in the dome; review d)
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.09, .2, D.finial_top - D.crown, 8), stone));       // a slender rod with a ball and a crescent (not a spike)
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
   { const b = add(new THREE.Mesh(new THREE.SphereGeometry(.55, 12, 8), stone)); b.position.set(D.cx, D.crown + (D.finial_top - D.crown) * .45, D.cz);
@@ -1084,12 +1096,15 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     cyl(x, z, 4.95, 4.95, M.base - 1.2, M.base, 32, cream);                                                    // its moulded top
     const s1 = Y(28), r1 = 3.4; cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);                           // octagonal first shaft, banded
     for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; face(x, z, az, M.base + 2.5 * k + 1, 1.3, 6.5 * k + 1, r1 * .97 * .9239 + .03); face(x, z, az, Y(15), 1.1, 5.5 * k + .8, r1 * .975 * .9239 + .03); }
-    for (let i = 0; i < 4; i++) cyl(x, z, r1 + .35 * (i + 1), r1 + .35 * i, s1 + i * .6, s1 + (i + 1) * .6, 16, i % 2 ? cream : nicheM);   // muqarnas corbel
-    const b1 = s1 + 2.4; cyl(x, z, 5.0, 5.0, b1, b1 + .35, 24, cream); cyl(x, z, 4.9, 4.9, b1 + .35, b1 + 1.4, 24, nicheM, 0, true);       // first balcony and its pierced parapet
-    const s2 = b1 + 10.5 * k + 1, r2 = 2.5; cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct);             // octagonal second shaft
+    const edge = (r, y0, y1) => { for (let f = 0; f < 8; f++){ const a = (f + .5) * Math.PI / 4, m = add(new THREE.Mesh(new THREE.BoxGeometry(.28, y1 - y0, .28), cream));   // a roll moulding on every arris (review d: the shafts read as cylinders)
+      m.position.set(x + Math.sin(a) * r, (y0 + y1) / 2, z + Math.cos(a) * r); m.rotation.y = a; } };
+    edge(r1 * .985, M.base, s1);
+    for (let i = 0; i < 6; i++) cyl(x, z, r1 + .3 * (i + 1), r1 + .3 * i, s1 + i * .45, s1 + (i + 1) * .45, 16, i % 2 ? cream : nicheM);   // deeper muqarnas corbel, six tiers
+    const b1 = s1 + 2.7; cyl(x, z, 5.0, 5.0, b1, b1 + .35, 24, cream); cyl(x, z, 4.9, 4.9, b1 + .35, b1 + 1.4, 24, nicheM, 0, true);       // first balcony and its pierced parapet
+    const s2 = b1 + 10.5 * k + 1, r2 = 2.5; cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct); edge(r2 * .975, b1 + .35, s2);   // octagonal second shaft
     for (let f = 0; f < 8; f++) face(x, z, f * Math.PI / 4, b1 + 2.2, 1.0, 3.6 * k + 1.2, r2 * .96 * .9239 + .03);
-    for (let i = 0; i < 3; i++) cyl(x, z, r2 + .35 * (i + 1), r2 + .35 * i, s2 + i * .55, s2 + (i + 1) * .55, 16, i % 2 ? cream : nicheM);
-    const b2 = s2 + 1.65; cyl(x, z, 3.8, 3.8, b2, b2 + .3, 20, cream); cyl(x, z, 3.7, 3.7, b2 + .3, b2 + 1.2, 20, nicheM, 0, true);
+    for (let i = 0; i < 5; i++) cyl(x, z, r2 + .26 * (i + 1), r2 + .26 * i, s2 + i * .4, s2 + (i + 1) * .4, 16, i % 2 ? cream : nicheM);
+    const b2 = s2 + 2.0; cyl(x, z, 3.8, 3.8, b2, b2 + .3, 20, cream); cyl(x, z, 3.7, 3.7, b2 + .3, b2 + 1.2, 20, nicheM, 0, true);
     const p0 = b2 + .3, p1 = p0 + 4.2 * Math.max(.75, k);                                                     // open pavilion of eight columns
     for (let f = 0; f < 8; f++){ const a = f * Math.PI / 4; cyl(x + 1.75 * Math.cos(a), z + 1.75 * Math.sin(a), .16, .16, p0, p1, 8, cream); }
     cyl(x, z, .9, .9, p0, p1, 8, bandMat);                                                                    // the stair core inside it
