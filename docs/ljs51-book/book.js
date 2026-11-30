@@ -1255,7 +1255,7 @@ function frame(now) {
     redraw = true;
     dirty = false;
   }
-  if(fly?.active)fly.update(now);else controls.update();
+  if(fly?.active){fly.update(now);redraw=true;}else controls.update();   // fly mode moves the camera without OrbitControls' change event; the embedded loop only draws on redraw
   serviceTextures();
   updateDetails(now);
   if (translationEnabled) updateTranslations();
