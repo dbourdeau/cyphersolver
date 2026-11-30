@@ -177,3 +177,11 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    limestone with alternate pink courses on every ashlar wall (plates XXV and XXVI), pink-and-white banded minaret shafts, a
    pale warm dome, warmer plaster, and Coste XXV's muted multicoloured marble paving in the sahn (in place of the white and
    grey of the 2008 photograph). The photographs stay references for forms the plates do not show.
+2. Plan (what the sources settle, not a full re-trace): the round bastions under the minarets replaced by square corner
+   towers 11 m a side (the photographs and Coste show square towers; the round shapes read as a curved wall); the middle
+   stretch of the south street wall straightened (`tools/straighten.py`: 118 outer vertices snapped onto the line between
+   x = -13.9 and x = 41.4; the trace bowed up to about 2 m outward there, an effect of registering the plan region by region,
+   where the photographs show a straight wall). Pipeline order is now tools/tiers.py, tools/straighten.py, tools/openings.py,
+   tools/rooms.py. Not done: the west stretch of that wall bends by a further 3-4 m between the 1908 plan and Coste, and the
+   sources disagree; Coste's stairs beside the madrasa courts are drawn about 2.8 m by 3.8 m, too small for the walker, so
+   the one assumed stair shaft stays.

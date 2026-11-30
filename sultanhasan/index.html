@@ -1265,9 +1265,10 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const north = m.z < 0, k = north ? .57 : 1, Y = s => M.base + s * k, x = m.x, z = m.z, oct = Math.PI / 8;
     const edge = (r, y0, y1) => { for (let f = 0; f < 8; f++){ const a = (f + .5) * Math.PI / 4, e = add(new THREE.Mesh(new THREE.BoxGeometry(.28, y1 - y0, .28), cream));   // a roll moulding on every arris
       e.position.set(x + Math.sin(a) * r, (y0 + y1) / 2, z + Math.cos(a) * r); e.rotation.y = a; } };
-    cyl(x, z, 4.6, 4.9, 0, M.base, LOW ? 16 : 32, mats.court);                                                 // rounded corner bastion from the street to the roof
-    cyl(x, z, 4.95, 4.95, M.base - 1.2, M.base, 32, cream);
-    if (!LOW) ringCells(x, z, 4.6, .3, M.base - 2.6, .45, 3);                                                   // a muqarnas cornice on the bastion (review g)
+    // a square corner tower from the street to the roof (step 2: the photographs and Coste show square towers here; the round bastion read as a curved wall),
+    // 11 m a side so it covers the round bulge of the traced plan, with a moulded top
+    { const tw = add(new THREE.Mesh(new THREE.BoxGeometry(11, M.base, 11), mats.court)); tw.position.set(x, M.base / 2, z);
+      const tc = add(new THREE.Mesh(new THREE.BoxGeometry(11.6, 1.2, 11.6), cream)); tc.position.set(x, M.base - .6, z); }
     // first shaft
     // a massive square base from the roof, its corners chamfered into the octagon (reviews i, j: "a heavy octagonal shaft on a massive square base")
     const sq = 8.6, sqT = M.base + 5.5 * k; { const b = add(new THREE.Mesh(new THREE.BoxGeometry(sq, sqT - M.base, sq), mats.court)); b.position.set(x, (M.base + sqT) / 2, z);
