@@ -508,6 +508,9 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   dome.position.set(D.cx, D.spring, D.cz);
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
+  { const cr = flat(0xd4c9ad, THREE.DoubleSide), br = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .55, r0 + .55, 1.0, LOW ? 24 : 40), cr)); br.position.set(D.cx, D.spring + .5, D.cz);
+    const nT = LOW ? 16 : 24, tg = new THREE.ConeGeometry(.8, 2.6, 4);
+    for (let k = 0; k < nT; k++){ const a = k / nT * Math.PI * 2, t = add(new THREE.Mesh(tg, cr)); t.rotation.y = Math.PI / 4; t.position.set(D.cx + (r0 + .45) * Math.cos(a), D.spring + 2.2, D.cz + (r0 + .45) * Math.sin(a)); } }
 
   // minarets: schematic stack, heights from Coste XXI
   const M = d.minaret_profile;
@@ -515,14 +518,23 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, y1 - y0, n), stone));
     m.position.set(x, (y0 + y1)/2, z); m.rotation.y = n === 4 ? Math.PI/4 : Math.PI/8;
   };
+  // Mamluk minaret as photographed: chamfered-square first shaft, muqarnas corbels under an open balcony, octagonal shaft,
+  // second balcony, round lantern, bulb and ball finial (heights from Coste XXI; proportions of the tiers by eye from the photographs)
+  const cream = flat(0xd4c9ad, THREE.DoubleSide);      // the same colour as the mausoleum crest and the dome crown, so all of them merge into one draw call
+  const rng = (x, z, r0, r1, y0, y1, mat, n = 16) => { const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, y1 - y0, n), mat)); m.position.set(x, (y0 + y1) / 2, z); return m; };
+  const parapet = (x, z, r, y0, h) => { const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 20, 1, true), cream)); m.position.set(x, y0 + h / 2, z); return m; };
   for (const m of d.minarets){
-    seg(m.x, m.z, 4.5, 3.8, M.base, M.gallery1 - 1, 4);                // square first shaft (circumradius; rotated to axis-aligned below)
-    seg(m.x, m.z, 4.4, 4.4, M.gallery1 - 1, M.gallery1 + .4, 16);       // first gallery
-    seg(m.x, m.z, 2.6, 2.2, M.gallery1 + .4, 73);
-    seg(m.x, m.z, 3.3, 3.3, 73, 74.2, 16);                              // second gallery
-    seg(m.x, m.z, 2.0, 1.8, 74.2, 78);
-    seg(m.x, m.z, 1.8, .3, 78, M.stone_top + .5, 12);                   // cap
-    seg(m.x, m.z, .3, .2, M.stone_top + .5, M.finial_top, 6);           // finial
+    const g1 = M.gallery1;
+    seg(m.x, m.z, 4.6, 4.0, M.base, g1 - 2.4, 4);                                        // chamfered-square first shaft (axis-aligned)
+    for (let i = 0; i < 3; i++) rng(m.x, m.z, 4.0 + i * .35, 4.35 + i * .35, g1 - 2.4 + i * .8, g1 - 1.6 + i * .8, i % 2 ? stone : cream);   // muqarnas corbels
+    rng(m.x, m.z, 5.0, 5.0, g1, g1 + .4, stone); parapet(m.x, m.z, 4.9, g1 + .4, 1.2);   // first balcony
+    seg(m.x, m.z, 2.9, 2.4, g1 + .4, 71.2);                                              // octagonal shaft
+    for (let i = 0; i < 2; i++) rng(m.x, m.z, 2.7 + i * .5, 3.2 + i * .5, 71.2 + i * .9, 72.1 + i * .9, i ? stone : cream);
+    rng(m.x, m.z, 3.9, 3.9, 73, 73.4, stone); parapet(m.x, m.z, 3.8, 73.4, 1.1);       // second balcony
+    rng(m.x, m.z, 2.1, 1.9, 73.4, 78, stone, 16);                                         // round lantern
+    const bulb = add(new THREE.Mesh(new THREE.SphereGeometry(1.8, 14, 10), cream)); bulb.scale.y = 1.25; bulb.position.set(m.x, 79.3, m.z);
+    seg(m.x, m.z, .5, .28, 79.9, M.finial_top - .6, 6);
+    const ball = add(new THREE.Mesh(new THREE.SphereGeometry(.6, 10, 8), cream)); ball.position.set(m.x, M.finial_top - .6, m.z);
   }
 
   await tick();
