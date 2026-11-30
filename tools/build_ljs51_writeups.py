@@ -317,7 +317,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <dt>How the text was obtained</dt><dd>{escape(entry['blurb'])}</dd>
 </dl>
 </div>
-<p><a href="ljs51corpus.html#individual-ciphers">Penn LJS 51 casebook and cipher index</a></p>
+<p><a href="ljs51corpus.html#individual-ciphers">Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) and cipher index</a></p>
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
@@ -350,7 +350,7 @@ def replace_block(text, start, end, content):
 def update_readme(rows):
     path = ROOT / "README.md"
     text = path.read_text(encoding="utf-8")
-    text = re.sub(r"^\| \*\*The cipher casebook in Penn LJS 51\*\*.*\n", "", text, flags=re.M)
+    text = re.sub(r"^\| \*\*(?:The cipher casebook in Penn LJS 51|Ibn al-Durayhim’s Cipher Casebook \(Penn LJS 51\))\*\*.*\n", "", text, flags=re.M)
     text = text.replace("the same Arabic couplet in two encipherments, along with its plaintext",
                         "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
     text = text.replace("Both encipherments are counted here, outside the casebook tally.",

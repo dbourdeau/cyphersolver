@@ -1,4 +1,4 @@
-// LJS 51 in 3D: a page-turnable model of the codex built from the OPenn photographs.
+// Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) in 3D: a page-turnable model of the codex built from the OPenn photographs.
 // An Arabic codex: the front cover has its spine on the right, unread leaves lie on the
 // left, and each leaf turns from left to right.
 //
