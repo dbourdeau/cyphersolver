@@ -480,6 +480,68 @@ function buildQiblaWall(d){
   for (const [dx, dz] of [[-.8, -.8], [.8, -.8], [-.8, .8], [.8, .8]]){ const p = new THREE.Mesh(new THREE.CylinderGeometry(.12, .12, 1.4, 8), wood); p.position.set(bx + dx, fl + 5.35, bz + 3.25 + dz); scene.add(p); }
 }
 
+
+// ---- sahn-facing walls after Coste's plate XXV: stacked grilled windows, red-and-white ablaq doorways with muqarnas hoods, a second small pavilion ----
+function sahnEdges(d, minLen){
+  const out = [];
+  for (const p of d.pieces){
+    const r = p.outer; let area = 0; for (let i = 0; i < r.length; i++){ const a = r[i], b = r[(i + 1) % r.length]; area += a[0] * b[1] - b[0] * a[1]; }
+    const sg = area > 0 ? 1 : -1;
+    for (let i = 0; i < r.length; i++){
+      const a = r[i], b = r[(i + 1) % r.length], dx = b[0] - a[0], dz = b[1] - a[1], len = Math.hypot(dx, dz); if (len < minLen) continue;
+      const nx = sg * dz / len, nz = -sg * dx / len, mx = (a[0] + b[0]) / 2, mz = (a[1] + b[1]) / 2;
+      if (!inRing([mx + nx * .6, mz + nz * .6], d.sahn_void)) continue;
+      out.push({a, b, nx, nz, len, dx: dx / len, dz: dz / len, mx, mz, h: p.h});
+    }
+  }
+  return out;
+}
+function buildSahnWalls(d){
+  const fl = d.floor, edges = sahnEdges(d, 4.5), dbl = THREE.DoubleSide;
+  const dark = flat(0x2c3442, dbl), field = flat(0xa89a78, dbl), frame = flat(0xdad0b6, dbl);
+  // 1. the four stacked grilles of the plate (positions of the windows read off Coste XXI, here on the sahn-facing walls), one stack about every 6.5 m
+  const rows = [{y: 14.8, h: 2.0, w: 1.5}, {y: 17.3, h: 1.4, w: 1.1}, {y: 19.6, h: 2.4, w: 1.1}, {y: 22.7, h: 1.8, w: 1.1}];
+  for (const r of rows) r.geo = new THREE.PlaneGeometry(r.w, r.h);
+  const panel = new THREE.PlaneGeometry(2.0, 11.6); let stacks = 0;
+  for (const e of edges){
+    const n = Math.max(1, Math.floor(e.len / 6.5)), ry = Math.atan2(e.nx, e.nz);
+    for (let k = 0; k < n; k++){
+      const t = (k + .5) * e.len / n, x = e.a[0] + e.dx * t, z = e.a[1] + e.dz * t;
+      const pm = new THREE.Mesh(panel, field); pm.position.set(x + e.nx * .03, 13.6 + 5.8, z + e.nz * .03); pm.rotation.y = ry; scene.add(pm);
+      for (const r of rows){ const m = new THREE.Mesh(r.geo, dark); m.position.set(x + e.nx * .06, r.y + r.h / 2, z + e.nz * .06); m.rotation.y = ry; scene.add(m); }
+      stacks++;
+    }
+  }
+  window.__stacks = stacks;
+  // 2. red-and-white ablaq doorways with muqarnas hoods, one near each corner of the sahn
+  const ablaq = canvasTex(64, 288, (g, w, h) => { for (let i = 0; i < 9; i++){ g.fillStyle = i % 2 ? '#e4d9bd' : '#b2574a'; g.fillRect(0, i * h / 9, w, h / 9 + 1); }
+    g.strokeStyle = 'rgba(70,40,30,.35)'; g.lineWidth = 2; for (let i = 1; i < 9; i++){ g.beginPath(); g.moveTo(0, i * h / 9); g.lineTo(w, i * h / 9); g.stroke(); } });
+  ablaq.wrapS = ablaq.wrapT = THREE.ClampToEdgeWrapping; ablaq.repeat.set(1, 1);
+  const abMat = mk({color: 0xffffff, roughness: .9, side: dbl, map: ablaq}), hoodTex = nicheTex.clone(); hoodTex.needsUpdate = true; hoodTex.repeat.set(3.8 / 3.2, 2.2 / 3.2);
+  const hoodMat = mk({color: 0xd9ceb2, roughness: .9, side: dbl, map: hoodTex});
+  const corners = [[-16.75, -15.5], [16, -15.5], [16, 15.5], [-16.75, 15.5]]; let doors = 0;
+  for (const [cx, cz] of corners){
+    let best = null, bd = 14; for (const e of edges){ if (e.len < 3) continue; const dd = Math.hypot(e.mx - cx, e.mz - cz); if (dd < bd){ bd = dd; best = e; } }
+    if (!best) continue; const e = best, ry = Math.atan2(e.nx, e.nz), P = (u, y, off) => [e.mx + e.dx * u + e.nx * off, y, e.mz + e.dz * u + e.nz * off];
+    const rect = (w, h, yb, mat, off) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat); m.position.set(...P(0, yb + h / 2, off)); m.rotation.y = ry; scene.add(m); return m; };
+    rect(3.8, 8.8, fl, abMat, .04);                                                                                  // the striped surround
+    const door = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(archShape(1.9, 5.2, 1.3).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)))), dark);
+    door.position.set(...P(0, fl, .08)); door.rotation.y = ry; scene.add(door);                                     // the doorway
+    rect(3.8, 2.2, fl + 8.8, hoodMat, .04);                                                                          // the muqarnas hood
+    rect(4.2, .3, fl + 11.0, frame, .06); doors++;
+  }
+  window.__doors = doors;
+}
+// the second small pavilion of plate XXV: a reservoir under a light canopy, near the fountain (position from Coste's plan, key 7: about 4.3 m and 6.6 m from it)
+function buildReservoir(d){
+  const F = d.fountain, fl = d.floor, x = F.x - 4.3, z = F.z + 6.6, stoneM = flat(0xcdc6b2, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide);
+  const at = (g, mat, dx, y, dz, ry = 0) => { const m = new THREE.Mesh(g, mat); m.position.set(x + dx, y, z + dz); m.rotation.y = ry; m.castShadow = true; scene.add(m); return m; };
+  at(new THREE.CylinderGeometry(1.75, 1.75, 1.0, 8), stoneM, 0, fl + .5, 0, Math.PI / 8);
+  const v = at(new THREE.SphereGeometry(1.35, 14, 10), stoneM, 0, fl + 1.9, 0); v.scale.y = .9;
+  for (const [dx, dz] of [[-1.5, -1.5], [1.5, -1.5], [-1.5, 1.5], [1.5, 1.5]]) at(new THREE.CylinderGeometry(.11, .11, 3.4, 8), wood, dx, fl + 1.7, dz);
+  at(new THREE.ConeGeometry(2.7, 1.3, 4), wood, 0, fl + 4.05, 0, Math.PI / 4); at(new THREE.SphereGeometry(.22, 8, 6), stoneM, 0, fl + 4.8, 0);
+}
+
 // ---- madrasa blocks and the rest of the footprint: floor, roof, court basins, optional assumed upper floors ----
 const slabOf = (polys, y0, y1, mat, group) => {
   for (const p of polys){
@@ -660,7 +722,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   await tick();
   buildSahn(d);
   await tick();
-  buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d);
+  buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d);
   await tick();
   buildMadrasa(d);
   await tick();

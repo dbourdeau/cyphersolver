@@ -39,4 +39,5 @@ try {
   await set('98, 50, 40', '57.6, 46, 0.4', 40); await shot('model_dome');
   await set('36, 5.6, -0.2', '-30, 11, -0.2', 67); await shot('model_room_default');
   await set('26, 5.6, -0.2', '44, 9, -0.2', 67); await shot('model_room_back');
+  await set('-12, 6, 6', '14, 13, 12', 70); await shot('model_sahn_corner');
 } finally { ws.close(); proc.kill(); await sleep(500); try { rmSync(profile, { recursive: true, force: true }); } catch {} }
