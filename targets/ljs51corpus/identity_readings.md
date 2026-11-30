@@ -351,3 +351,13 @@ l.1-5 belongs to them.
 | 7. 38v-39r | al-Jawlani to the compiler, من نظمه: هو الحبر تاج الدين نجل الدريهم | moderate for |
 | 8. 49r l.8-9 | مع ظني انني فيه بارع ولي تصانيف فيه | for |
 | 9. self-naming | none by name; al-Durayhim only at 39r and 50r; المفتاح (65v) ambiguous | 50r is the nearest to a self-naming |
+
+## Corrections, 29 Nov 2026 (second TIFF pass; details in `dossier_checks/tiff_reread.md`)
+
+- **49v l.12:** the end of the line reads دريهم at 5x (`وان/وابن دريهم`), not وان ذكرهم as recorded in section 2 and in the
+  chain record. The tooth of ابن is missing, but the word is دريهم. The word before «ابن دنينير» is من.
+- **80v l.2:** the word is plainly كتاب, not كتابي (section 5 already said so); the Damascus pieces were enciphered for the
+  compiler, and the patron solved them.
+- **62r-62v:** the patron has no name or title on these pages (also not on 61v); section 3's bearing is indirect only.
+- **65v l.11-12 / 87r-87v «المفتاح»:** the pair «كم عاقل عاقل اعيت مذاهبه» is in Sakkaki's *Miftah al-'ulum*, not in Ibn
+  al-Durayhim's *Miftah al-kunuz* (section 9 left this open). On 65v the two verses are themselves in cipher.

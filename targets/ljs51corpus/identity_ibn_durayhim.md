@@ -8,8 +8,7 @@ title, and the first two chapter names, of Ibn al-Durayhim's treatise; (2) the c
 a detail on f. 62r checked against Safadi, 'Ala' al-Din 'Ali b. Yahya Ibn Fadl Allah, head of the Cairo chancery,
 and that passage falls after Safar 760, when Ibn al-Durayhim was in Egypt; (3) the compiler's movements, the people
 around him and a second book he cites all match Safadi's account of Ibn al-Durayhim, written by a man who knew him.
-Nothing found contradicts the identification. Two points are unconfirmed (the vizierate of Syria, Alexandria), and the
-Miftah's chapter list is known here only from a secondary article (see section 4).
+Nothing found contradicts the identification. A second round of checks on 29 Nov 2026 (section 5) confirmed the Miftah's chapter order from its edition and found no rival candidate; it also corrected four points (the Miftah verses, the Ajwiba, f. 80v, the date of the copy). Estimated probability that the compiler of the text is Ibn al-Durayhim: about 90% (range 82-94%). That is a judgement, not a measurement. It says nothing about whether this copy is in his own hand: Penn dates the manuscript to the 15th century on no stated basis.
 
 Worked 28 Nov 2026 from `chains_all.json` and the `translation_*.md` files in this folder, and from the biographical
 sources as texts (OpenITI copies of the Shamela editions). No image was read for this note: the manuscript readings
@@ -220,3 +219,71 @@ against.
   for any report of a vizierate offer, an Alexandria stay, or a collection of cipher correspondence.
 - The minor people: Badr al-Din al-Jawlani, Shihab al-Din b. Zayn al-Din al-Safadi the muwaqqi', Taj al-Din nazir of
   Qatya, Taj al-Din Ibn al-Malih, Taqi al-Din Ibn Murajil's dates as sahib.
+
+## 5. Second round of checks, 29 Nov 2026
+
+Five parallel checks; the full reports are in `dossier_checks/` (`miftah_edition.md`, `ajwiba_and_other_witnesses.md`,
+`vizierate_and_people.md`, `penn_dating.md`, `tiff_reread.md`). Nothing was sent to anyone. The Yildirim and Aydin
+outreach stays unsent until Daniel gives a direct OK.
+
+### Raised the case
+- **The Miftah's chapters are confirmed from the edition** (Mrayati, Meer Alam, al-Tayyan, *'Ilm al-ta'miya* vol. 1,
+  1987, read as the Wikisource transcription, not the printed book; the English vol. 3 was blocked). The section on kinds
+  of encipherment opens «بابُ المقلوبِ» (printed p. 325) then «بابُ الإبدالِ» (p. 327), the order f. 102v uses. This
+  replaces the noonpost summary.
+- **f. 50r re-read on the TIFF:** «ان لقب الجد الاعلى الدريهم مصغرا … حذفت منه الالف واللام» is confirmed word by word.
+  The end of 49v l.12 is دريهم (the earlier ذكرهم was a misreading), so the compiler's verse does carry "Ibn Durayhim".
+  The word before «ابن دنينير» is من.
+- **102v «كتابي مفتاح الكنوز»** and **49r «ولي تصانيف فيه»** stand as read.
+- **Qalqashandi, *Subh al-a'sha* 9:240-241**, copies Ibn al-Durayhim's own model cipher, in which the solved word is
+  "al-Durayhim", labelled «for the author of this book». He names himself in a model cipher, as the compiler does at
+  49v-50r.
+- **Ibn Hajar, *Durar* 4:125,** gives «لقب سعيد جده الأعلى» (the laqab is the great-grandfather's), matching the
+  compiler's "al-jadd al-a'la" on 50r. This ties the compiler to the Mosul family; it does not by itself exclude a
+  descendant.
+- **No rival.** No second copy, no other scholar attributing LJS 51, no other candidate author, and no son or nephew who
+  used the laqab. The one attested pupil, Ibn al-Rukn of Aleppo (d. 803), is a pupil, not kin.
+- **f. 39v.12** is a verse of al-Sharif Taqi al-Din al-Qina'i (d. 728), followed by a blessing on him (40v). It fits a
+  compiler born in 712.
+- **Cairo chancery people fit 749-761:** Shihab al-Din b. Zayn al-Din al-Safadi (to Cairo 747, d. end 761), Taqi al-Din
+  Ibn Murajil (d. 764).
+
+### Corrections to earlier sections
+- **The «المفتاح» on 65v and 87r is not Ibn al-Durayhim's Miftah.** The pair «كم عاقل عاقل اعيت مذاهبه» is not in the
+  edited *Miftah al-kunuz* (0 hits), nor in Qalqashandi's chapter, Safadi or Ibn Hajar. It is in Sakkaki's *Miftah
+  al-'ulum* (OpenITI Shamela 26581). Neutral. Section 2 and `identity_readings.md` item 9 had left it open.
+- **The title in LJS 51 is a hybrid, not an exact match.** The author's own preface (Istanbul, Es'ad Efendi 3558, f. 47b)
+  reads «في إيضاح المرموز»; the contents leaf and the *A'yan* manuscript read «في حل الرموز». LJS 51's «في حل المرموز» occurs
+  nowhere else. It joins "marmuz" from the preface to "hall" from Safadi's list. The earlier sentence "agrees with the
+  author's own form against the later title" overstated it. Safadi's printed page (النوز or الكنوز) was still not seen.
+- **al-Ajwiba al-Shamiyya is weaker.** The six *Ajwiba/Tarassulat* titles are in Safadi, *A'yan* 3:526, alone, as bare
+  titles among mostly arithmetic and inheritance-problem titles; no later bibliography repeats them and no manuscript
+  turned up. f. 80v reads plainly «في كتاب الاجوبة الشامية» with **no كتابي and no possessive**, and the Damascus pieces
+  are ciphers sent *to* the compiler, with the patron solving them. The match is by title only: neutral to weakly for.
+- **f. 62r names no patron** on 61v, 62r or 62v; ابن فضل الله and العلائي do not appear there. The patron is addressed as
+  المخدوم / المقر العلائي elsewhere (ff. 1v, 4v, 87v). The 62r date still rests on identifying him through Safadi's
+  entry on his brother.
+
+### Limits on the claim
+- **Date of the copy.** Penn: "possibly written in Syria, in the 15th century", date "14--", no basis stated; no colophon,
+  scribe or hand field. The Christie's 1996 catalogue gives "Syria, c. 1450" (via `prior_art_2.md`). Internal dates run
+  from the 730s AH to after Safar 760. So Ibn al-Durayhim can be the compiler of the text while this is a later copy.
+  The write-up should say "compiler of the text" unless a palaeographic report shows otherwise.
+- **No self-naming, colophon, seal or owner note** in the master set (ff. 1r-106v), flyleaves or covers. One later
+  Persianate note in the right margin of f. 106v (words الشيخ محمد, سنة, a numeral ending 17, اطلع على بعض, الكتاب) is too
+  fragmentary to use and needs a specialist and a better scan.
+- **The refused vizierate cannot be dated.** The Damascus post is *nazar al-nuzzar* (Safadi also says *wazir al-Sham*).
+  No source records anyone offered it and declining it, 740-762; Ibn al-Durayhim is absent from Maqrizi, Ibn Taghribirdi
+  and Ibn Kathir. The best-attested abolition of mukus in Damascus is Rabi' II 742 (Ibn Kathir), before his years there.
+  Neutral.
+
+### Open tests that could still refute it
+- **"Today qadi of Hama" (ff. 71r, 75r)** is Amin al-Din 'Abd al-Wahhab Ibn Wahban, qadi of Hama from 760, dismissed 762,
+  restored 763. If the compiler is Ibn al-Durayhim, those folios were written 760 to Safar 762. A later date would
+  refute the identification. The record's spelling «b. Ruhban [?] al-Mizzi» is probably a misreading: **read 71r.7-9 on
+  the TIFF next.**
+- **Nasir al-Din Ibn Sallar (80v):** the only one found died in 716. If he is the correspondent, that contradicts a
+  compile in the 750s; the name reading is uncertain, so this is a flag, not evidence.
+- Not found: al-Jawlani, the nazir of Qatya, Taj al-Din Ibn al-Malih, Burhan al-Din al-Qudsi, the khatib of
+  al-Salihiyya. Not searched: Safadi's *Najm al-dayaji*, Ibn al-Wardi, Ibn Nubata, Brockelmann GAL, Sezgin GAS. Not seen:
+  the English vol. 3, Safadi's printed page.
