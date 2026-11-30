@@ -91,3 +91,10 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   stacks on both pylons (square Kufic, lattice pairs, star medallions, vine bands, fluted edge colonnettes), an inscription
   band under the cornice, muqarnas cells on the cornice, a concave muqarnas half-dome of 12 cell tiers in the recess,
   arabesque spandrels, fleur cresting. Patterns drawn by rule from the plate, not traced (C).
+- 1 Dec, pass 3: street fronts: every window bay a full-height framed recess with a stepped muqarnas hood, stucco grilles and
+  a lower window pair; a three-tier muqarnas cornice with fleur cresting on every exterior roofline. Fountain: octagonal drum
+  with paired windows, brackets under the eave, a paler dome a little more than a hemisphere. A dikka in the qibla iwan.
+  Iwans: plastered vaults and walls (with stains and patching), a marble dado and a stucco inscription band on the side
+  walls (2008 photograph). Qibla wall repainted at twice the resolution, in muted marbles with veining, gold scrollwork in
+  the mihrab and ablaq voussoirs. Part 2 after this pass: 72/168 (the smooth plaster the photograph shows counts as flatter
+  than ashlar). Part 4: phone proxy 2.48 s, TBT 121 ms, 38.1 fps. glb 10.0 MB (check raised to 12 MB).

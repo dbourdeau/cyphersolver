@@ -378,14 +378,36 @@ function buildSahn(d){
     const rot = {E:Math.PI/2, W:-Math.PI/2, N:Math.PI, S:0}[iw.dir];
     for (const [g, off] of [[wg, 0], [vg, front]]){
       g.rotateY(rot);
-      const m = add(new THREE.Mesh(g, g === wg ? court : mats.roofs));
+      const m = add(new THREE.Mesh(g, g === wg ? court : (LOW ? mats.roofs : getPlaster())));      // the vault is plastered, not bare ashlar (2008 photograph)
       const dx = {E:1, W:-1, N:0, S:0}[iw.dir], dz = {E:0, W:0, N:-1, S:1}[iw.dir];
       const ax = iw.dir === 'E' || iw.dir === 'W';
       m.position.set(ax ? iw.edge + dx*off : iw.c, 0, ax ? iw.c : iw.edge + dz*off);
     }
   }
+  // inside each iwan, along both side walls (2008 photograph; heights by eye, C): a marble dado, smooth plaster above, and a carved stucco inscription band below the springing
+  let iwanDadoM = null, iwanInsM = null;
+  if (!LOW) for (const iw of d.iwans){
+    const h = iw.w / 2, R = .75 * iw.w, sp = iw.apex - R, ax = iw.dir === 'E' || iw.dir === 'W', L = Math.abs(iw.end - iw.edge), mid = (iw.edge + iw.end) / 2;
+    const dadoM = iwanDadoM || (iwanDadoM = mk({color: 0xffffff, roughness: .7, side: THREE.DoubleSide, map: dadoTex})), insM = iwanInsM || (iwanInsM = mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: getInscription(), bumpMap: getInscription(), bumpScale: 2}));
+    for (const sg of [-1, 1]){ const off = sg * (h - .06), ry = ax ? (sg > 0 ? Math.PI : 0) : (sg > 0 ? -Math.PI / 2 : Math.PI / 2);
+      const pl = (y0, y1, mat, ru = 0) => { const geo = new THREE.PlaneGeometry(L, y1 - y0); { const uv = geo.attributes.uv, rv = ru ? 1 : (y1 - y0); for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * L / (ru || 1), uv.getY(i) * rv); }   // UVs repeat along the wall (shared materials); plaster in metres   // UVs repeat along the wall (shared materials)
+        const m = new THREE.Mesh(geo, mat); m.rotation.y = ry; m.position.set(ax ? mid : iw.c + off, (y0 + y1) / 2, ax ? iw.c + off : mid); scene.add(m); };
+      pl(fl, fl + 2.6, dadoM, .9); pl(fl + 2.6, sp - 3.2, getPlaster()); pl(sp - 3.2, sp - 1.2, insM, 10); pl(sp - 1.2, sp, getPlaster()); }
+  }
   buildFountain(d);
 }
+// smooth lime plaster with stains and patching (no joints), 4 m to the tile
+let plasterMat = null;
+const getPlaster = () => plasterMat || (plasterMat = (() => { const t = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#c9bfab'; g.fillRect(0, 0, w, h); let sd = 3; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
+    for (let i = 0; i < 1600; i++){ const v = 130 + r() * 100 | 0; g.fillStyle = `rgba(${v},${v - 8},${v - 22},${.08 + r() * .14})`; g.beginPath(); g.arc(r() * w, r() * h, 3 + r() * 30, 0, 7); g.fill(); }   // stains and patching, as photographed
+    const im = g.getImageData(0, 0, w, h); for (let i = 0; i < im.data.length; i += 4){ const n = (r() - .5) * 30; im.data[i] += n; im.data[i + 1] += n; im.data[i + 2] += n; } g.putImageData(im, 0, 0); });
+  t.repeat.set(1 / 4, 1 / 4); return mk({color: 0xffffff, roughness: .95, side: THREE.DoubleSide, map: t}); })());
+// carved stucco inscription: a Kufic-like rhythm of tall strokes over a scroll, on a tile 10 m long
+let insTexG = null;
+const getInscription = () => insTexG || (insTexG = canvasTex(1024, 128, (g, w, h) => { g.fillStyle = '#d6c9a8'; g.fillRect(0, 0, w, h); let sd = 9; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const stroke = (dx, dy, c, lw) => { g.save(); g.translate(dx, dy); g.strokeStyle = c; g.lineWidth = lw; g.strokeRect(4, 8, w - 8, h - 16); g.beginPath(); for (let x = 0; x <= w; x += 4) g.lineTo(x, h * .7 + Math.sin(x / 11) * 6); g.stroke();
+    g.beginPath(); for (let x = 16; x < w - 10; x += 11){ const t = r(); g.moveTo(x, h - 22); g.lineTo(x, 22 + t * 30); if (t > .6){ g.moveTo(x, h - 22); g.lineTo(x + 9, h - 22); } if (t < .2){ g.moveTo(x + 5, 34); g.arc(x, 34, 5, 0, 7); } } g.stroke(); g.restore(); };
+  const s0 = sd; stroke(0, 0, 'rgba(70,55,38,.9)', 3); sd = s0; stroke(-1.5, -1.5, 'rgba(255,248,230,.7)', 2); }));
 
 
 // ---- sahn and iwan detail from Coste's colour plate XXV and the photographs ----
@@ -458,7 +480,7 @@ function buildLamps(d){
 // a windowed drum, a gold inscription band and a lilac lead dome (heights from Coste XXI: canopy about 8 m, finial about 16.6 m)
 function buildFountain(d){
   const F = d.fountain, fl = d.floor, marble = flat(0xcfcab9, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide), gold = flat(0xb8993e, THREE.DoubleSide);
-  const dark = flat(0x2c3442, THREE.DoubleSide), water = flat(0x6f8fa0, THREE.DoubleSide), lilac = mk({color: 0x9aa0c6, roughness: .55, side: THREE.DoubleSide});
+  const dark = flat(0x2c3442, THREE.DoubleSide), water = flat(0x6f8fa0, THREE.DoubleSide), lilac = mk({color: 0xb3b4cc, roughness: .55, side: THREE.DoubleSide});
   const at = (g, mat, x, y, z, ry = 0) => { const m = new THREE.Mesh(g, mat); m.position.set(F.x + x, y, F.z + z); m.rotation.y = ry; m.castShadow = true; scene.add(m); return m; };
   const oct = (r, y0, y1, mat, ry = Math.PI / 8) => at(new THREE.CylinderGeometry(r, r, y1 - y0, 8), mat, 0, (y0 + y1) / 2, 0, ry);
   oct(F.basin_r + .3, fl, fl + .9, marble); oct(F.basin_r - .25, fl + .85, fl + .95, water);              // basin and water
@@ -468,13 +490,17 @@ function buildFountain(d){
     at(new THREE.BoxGeometry(.75, .45, .75), marble, x, fl + .22, z, -a); at(new THREE.CylinderGeometry(.27, .3, F.column_top - fl - 1.0, 10), marble, x, (fl + .45 + F.column_top - .55) / 2, z);
     at(new THREE.BoxGeometry(.7, .5, .7), marble, x, F.column_top - .3, z, -a); }
   oct(F.roof_r, F.column_top, F.column_top + .45, wood); oct(F.roof_r - .5, F.column_top + .45, F.roof_top + .1, marble);       // wooden canopy with eaves
-  const dT = 11.4, side = 5.4; at(new THREE.BoxGeometry(side, dT - (F.roof_top + .1), side), marble, 0, (dT + F.roof_top + .1) / 2, 0);      // windowed drum
-  const win = new THREE.Shape(archShape(.85, 1.9, .55).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));
-  for (let f = 0; f < 4; f++) for (const dx of [-.8, .8]){ const g = new THREE.ShapeGeometry(win), m = new THREE.Mesh(g, dark), ry = f * Math.PI / 2;
+  for (let k = 0; k < 24; k++){ const a = k * Math.PI / 12; at(new THREE.BoxGeometry(.25, .45, .9), wood, (F.roof_r - .45) * Math.cos(a), F.column_top - .2, (F.roof_r - .45) * Math.sin(a), -a); }   // brackets under the eave (plate XXV)
+  // an octagonal drum with a pair of arched windows on each face, a gold inscription band, and a pale lilac dome a little more than a hemisphere (plate XXV, by eye, C)
+  const dT = 11.4, dr = 4.4, fd = dr * Math.cos(Math.PI / 8); at(new THREE.CylinderGeometry(dr, dr, dT - (F.roof_top + .1), 8), marble, 0, (dT + F.roof_top + .1) / 2, 0, Math.PI / 8);
+  const win = new THREE.Shape(archShape(.6, 1.7, .4).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));
+  for (let f = 0; f < 8; f++) for (const dx of [-.42, .42]){ const g = new THREE.ShapeGeometry(win), m = new THREE.Mesh(g, dark), ry = f * Math.PI / 4;
     m.rotation.y = ry; const nx = Math.sin(ry), nz = Math.cos(ry), px = Math.cos(ry), pz = -Math.sin(ry);
-    m.position.set(F.x + nx * (side / 2 + .03) + px * dx, F.roof_top + .8, F.z + nz * (side / 2 + .03) + pz * dx); scene.add(m); }
-  at(new THREE.CylinderGeometry(4.15, 4.15, .6, 28), gold, 0, dT + .3, 0);                                    // gold inscription band
-  const dome = at(new THREE.SphereGeometry(4.1, 28, 12, 0, Math.PI * 2, 0, Math.PI / 2), lilac, 0, dT + .6, 0); dome.scale.y = (F.finial_top - 1.6 - dT - .6) / 4.1;
+    m.position.set(F.x + nx * (fd + .03) + px * dx, F.roof_top + .7, F.z + nz * (fd + .03) + pz * dx); scene.add(m); }
+  at(new THREE.CylinderGeometry(4.2, 4.2, .7, 32), gold, 0, dT + .35, 0);                                     // gold inscription band
+  const phiE = Math.PI * .6, Rd = 4.1, dome = at(new THREE.SphereGeometry(Rd, 32, 14, 0, Math.PI * 2, 0, phiE), lilac, 0, dT + .7 - Rd * Math.cos(phiE), 0);
+  dome.scale.y = (F.finial_top - 1.6 - dT - .7) / (Rd * (1 - Math.cos(phiE)));
+  dome.position.y = dT + .7 - Rd * Math.cos(phiE) * dome.scale.y;
   at(new THREE.CylinderGeometry(.1, .24, 1.7, 8), marble, 0, F.finial_top - .85, 0); at(new THREE.TorusGeometry(.32, .07, 6, 14, Math.PI * 1.5), gold, 0, F.finial_top - .1, 0, 0);
 }
 
@@ -483,17 +509,18 @@ function buildFountain(d){
 // Painted on a canvas (62 px/m across, 51 px/m up): polychrome marble dado, carved Kufic inscription band, window grilles, a round window,
 // the gold-framed mihrab with its shell hood, and two door openings (the left one is cut out so the tomb chamber shows through).
 function buildQiblaWall(d){
-  const Mz = d.mausoleum, fl = d.floor, WM = 20.6, HM = 17.6, PW = 1024, PH = 900, sx = PW / WM, sy = PH / HM;
+  const Mz = d.mausoleum, fl = d.floor, WM = 20.6, HM = 17.6, PW = LOW ? 1024 : 2048, PH = LOW ? 900 : 1750, sx = PW / WM, sy = PH / HM;
   const U = u => (u + WM / 2) * sx, Y = y => PH - y * sy;                 // wall metres (u across, y above the floor) -> canvas pixels
   let seed = 11; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
   const tex = canvasTex(PW, PH, (g) => {
     g.fillStyle = '#cbb88e'; g.fillRect(0, 0, PW, PH);
     for (let i = 0; i < 700; i++){ g.fillStyle = `rgba(${90 + rnd() * 40 | 0},${70 + rnd() * 30 | 0},${40 + rnd() * 20 | 0},${.04 + rnd() * .05})`; g.fillRect(rnd() * PW, rnd() * PH, 8 + rnd() * 40, 6 + rnd() * 30); }
     // dado: vertical marble panels in cream, red, blue-grey, ochre and grey, with white borders and a row of small arched panels at the foot
-    const cols = ['#ddd5c3', '#a9503f', '#707b8a', '#c49c55', '#8e8e86', '#e8e2d3', '#8b4a3a'];
-    let x = 0, k = 0; while (x < WM){ const w = [1.1, .55, 1.5, .45, 1.2, .7][k % 6]; const x0 = U(x - WM / 2), ww = Math.min(w, WM - x) * sx;
+    const cols = ['#d9d1bf', '#9c6a5a', '#8a8f94', '#b9a27a', '#6f746f', '#e6dfcf', '#7d5e50'];     // muted marbles, as in the 1999 photograph
+    let x = 0, k = 0; while (x < WM){ const w = [.6, .3, .8, .25, .6, .4, .35][k % 7]; const x0 = U(x - WM / 2), ww = Math.min(w, WM - x) * sx;
       g.fillStyle = '#efeadc'; g.fillRect(x0, Y(8.2), ww, 8.2 * sy); g.fillStyle = cols[(k * 3 + (k >> 1)) % cols.length]; g.fillRect(x0 + 3, Y(8.0), ww - 6, (8.0 - 2.7) * sy);
       g.fillStyle = cols[(k * 5 + 2) % cols.length]; g.fillRect(x0 + 8, Y(7.6), ww - 16, (7.6 - 3.1) * sy);
+      g.strokeStyle = 'rgba(255,255,255,.25)'; g.lineWidth = 1; for (let v = 0; v < 3; v++){ g.beginPath(); let vx = x0 + rnd() * ww, vy = Y(8.0); g.moveTo(vx, vy); for (let t = 0; t < 12; t++){ vx += (rnd() - .5) * ww * .3; vy += 5.3 * sy / 12; g.lineTo(vx, vy); } g.stroke(); }   // veining
       x += w; k++; }
     for (let a = 0; a < 14; a++){ const cx = U(-WM / 2 + .75 + a * 1.45), w = 1.1 * sx; g.fillStyle = '#efeadc'; g.fillRect(cx - w / 2 - 3, Y(2.6), w + 6, 2.6 * sy);
       g.beginPath(); g.moveTo(cx - w / 2, Y(0)); g.lineTo(cx - w / 2, Y(1.3)); g.quadraticCurveTo(cx - w / 2, Y(2.4), cx, Y(2.5)); g.quadraticCurveTo(cx + w / 2, Y(2.4), cx + w / 2, Y(1.3)); g.lineTo(cx + w / 2, Y(0)); g.closePath();
@@ -502,7 +529,7 @@ function buildQiblaWall(d){
     // carved inscription band (a Kufic-like rhythm of tall letters over a scroll)
     g.fillStyle = '#d8c89f'; g.fillRect(0, Y(10.5), PW, 2.2 * sy); g.strokeStyle = '#8a7650'; g.lineWidth = 2; g.beginPath();
     for (let px = 0; px <= PW; px += 4){ const py = Y(8.9) + Math.sin(px / 9) * 5; px ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke();
-    g.fillStyle = '#6b5a3c'; for (let px = 6; px < PW - 6; px += 13){ const hh = (.9 + rnd() * 1.0) * sy, ww = 5 + rnd() * 4; g.fillRect(px, Y(8.6) - hh, ww, hh); if (rnd() < .3){ g.beginPath(); g.arc(px + 8, Y(9.9), 5, 0, 6.28); g.fill(); } }
+    g.fillStyle = '#6b5a3c'; for (let px = 6; px < PW - 6; px += 9 * PW / 1024){ const hh = (.9 + rnd() * 1.0) * sy, ww = (3 + rnd() * 3) * PW / 1024; g.fillRect(px, Y(8.6) - hh, ww, hh); if (rnd() < .3){ g.beginPath(); g.arc(px + 8, Y(9.9), 5, 0, 6.28); g.fill(); } }
     g.fillStyle = '#5b4a30'; g.fillRect(0, Y(10.55), PW, 4);
     // window pairs with stucco grilles, and the round window
     const grille = (x0, y0, w, h) => { g.fillStyle = '#2b2f38'; g.fillRect(x0, y0, w, h); g.strokeStyle = '#7a6f58'; g.lineWidth = 1.5; for (let i = 0; i < w; i += 7){ g.beginPath(); g.moveTo(x0 + i, y0); g.lineTo(x0 + i, y0 + h); g.stroke(); } for (let j = 0; j < h; j += 7){ g.beginPath(); g.moveTo(x0, y0 + j); g.lineTo(x0 + w, y0 + j); g.stroke(); } };
@@ -512,7 +539,9 @@ function buildQiblaWall(d){
     g.fillStyle = '#b9a574'; g.beginPath(); g.arc(U(-.1), Y(16.6), 1.75 * sx, 0, 6.28); g.fill(); g.save(); g.beginPath(); g.arc(U(-.1), Y(16.6), 1.4 * sx, 0, 6.28); g.clip(); grille(U(-.1) - 1.4 * sx, Y(16.6) - 1.4 * sx, 2.8 * sx, 2.8 * sx); g.restore();
     // the mihrab: a gold frame round a rectangular mosaic panel, the pointed niche, a ribbed shell hood and two slender columns
     g.fillStyle = '#b8993e'; g.fillRect(U(-3.5), Y(10.2), 7.0 * sx, 9.6 * sy); g.fillStyle = '#7c8695'; g.fillRect(U(-3.25), Y(9.95), 6.5 * sx, 9.1 * sy);
-    for (let i = 0; i < 30; i++){ g.fillStyle = ['#a9503f', '#c49c55', '#e3d9bf', '#5a6a7c'][i % 4]; const bx = U(-3.1) + (i % 10) * 6.3 * sx / 10, by = Y(9.8) + Math.floor(i / 10) * 1.2 * sy; g.fillRect(bx, by, 6.0 * sx / 10, 1.1 * sy); }
+    g.strokeStyle = '#c9a84e'; g.lineWidth = 2 * PW / 1024; for (let i = 0; i < 24; i++){ const cx = U(-3.0) + (i % 8 + .5) * 6.0 * sx / 8, cy = Y(9.7) + (Math.floor(i / 8) + .5) * 1.2 * sy;   // gold scrollwork on the blue-grey mosaic ground
+      g.beginPath(); for (let t = 0; t < 9; t += .25){ const r = t * .1 * sx; g.lineTo(cx + r * Math.cos(t), cy + r * Math.sin(t)); } g.stroke(); }
+    for (let k = 0; k < 15; k++){ g.fillStyle = k % 2 ? '#e6dcc0' : '#9c5a48'; const a0 = Math.PI + k * Math.PI / 15, a1 = a0 + Math.PI / 15; g.beginPath(); g.arc(U(0), Y(5.3), 2.2 * sx, a0, a1); g.arc(U(0), Y(5.3), 1.6 * sx, a1, a0, true); g.closePath(); g.fill(); }   // ablaq voussoirs round the niche head
     g.beginPath(); g.moveTo(U(-1.5), Y(.7)); g.lineTo(U(-1.5), Y(5.2)); g.quadraticCurveTo(U(-1.5), Y(7.0), U(0), Y(7.6)); g.quadraticCurveTo(U(1.5), Y(7.0), U(1.5), Y(5.2)); g.lineTo(U(1.5), Y(.7)); g.closePath(); g.fillStyle = '#4a3426'; g.fill();
     g.save(); g.beginPath(); g.moveTo(U(-1.4), Y(5.3)); g.quadraticCurveTo(U(-1.4), Y(6.9), U(0), Y(7.4)); g.quadraticCurveTo(U(1.4), Y(6.9), U(1.4), Y(5.3)); g.closePath(); g.clip();
     for (let r = 0; r < 14; r++){ g.fillStyle = r % 2 ? '#e3d9bf' : '#c49c55'; g.beginPath(); g.moveTo(U(0), Y(5.3)); const a0 = Math.PI + r * Math.PI / 14, a1 = a0 + Math.PI / 14; g.lineTo(U(0) + 1.5 * sx * Math.cos(a0) * 1.2, Y(5.3) + 1.6 * sy * Math.sin(a0) * 1.4); g.lineTo(U(0) + 1.5 * sx * Math.cos(a1) * 1.2, Y(5.3) + 1.6 * sy * Math.sin(a1) * 1.4); g.closePath(); g.fill(); } g.restore();
@@ -522,7 +551,7 @@ function buildQiblaWall(d){
     g.strokeStyle = 'rgba(20,20,20,.9)'; g.lineWidth = 3; for (let i = 0; i <= 2.6 * sx; i += 10){ g.beginPath(); g.moveTo(U(-8.1) + i, Y(6.6)); g.lineTo(U(-8.1) + i, Y(.2)); g.stroke(); } for (let j = 0; j <= 6.4 * sy; j += 10){ g.beginPath(); g.moveTo(U(-8.1), Y(6.6) + j); g.lineTo(U(-5.5), Y(6.6) + j); g.stroke(); }
     g.fillStyle = '#6a5a43'; g.fillRect(U(8.8), Y(5.0), 1.9 * sx, 4.8 * sy); g.fillStyle = '#4e3524'; g.fillRect(U(8.95), Y(4.8), 1.6 * sx, 4.6 * sy);
   });
-  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping; tex.userData.mimeType = 'image/png';   // keeps its alpha
+  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;   // JPEG: the cleared door area now lies over a real opening, so no alpha is needed
   const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5});
   // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab); the tomb door is a real opening (BENCHMARK part 1)
   const wsh = new THREE.Shape([[-WM / 2, -HM / 2], [WM / 2, -HM / 2], [WM / 2, HM / 2], [-WM / 2, HM / 2]].map(([u, v]) => new THREE.Vector2(u, v)));
@@ -599,6 +628,19 @@ function buildSahnWalls(d){
   window.__doors = doors;
 }
 // the second small pavilion of plate XXV: a reservoir under a light canopy, near the fountain (position from Coste's plan, key 7: about 4.3 m and 6.6 m from it)
+// the dikka of the qibla iwan: a raised marble platform on columns with a balustrade, for the reciters (2008 photograph; size and place by eye, C)
+function buildDikka(d){
+  const fl = d.floor, x = 21.5, z = -.2, L = 7.2, Wd = 3.0, H = 2.8, mar = flat(0xcdc5ae, THREE.DoubleSide), dk = flat(0x8d7a5c, THREE.DoubleSide);
+  const at = (g, m, dx, y, dz) => { const o = new THREE.Mesh(g, m); o.position.set(x + dx, y, z + dz); o.castShadow = true; scene.add(o); return o; };
+  at(new THREE.BoxGeometry(Wd, .35, L), mar, 0, fl + H - .175, 0);                                              // the platform slab
+  at(new THREE.BoxGeometry(Wd + .2, .25, L + .2), dk, 0, fl + H - .45, 0);                                     // carved frieze under it
+  for (const dx of [-Wd / 2 + .2, Wd / 2 - .2]) for (let k = 0; k < 5; k++) at(new THREE.CylinderGeometry(.13, .15, H - .6, 10), mar, dx, fl + (H - .6) / 2, -L / 2 + .2 + k * (L - .4) / 4);
+  for (const dx of [-Wd / 2 + .2, Wd / 2 - .2]) for (let k = 0; k < 5; k++) at(new THREE.BoxGeometry(.4, .3, .4), mar, dx, fl + .15, -L / 2 + .2 + k * (L - .4) / 4);
+  for (let k = 0; k <= 18; k++){ const t = -L / 2 + k * L / 18; for (const dx of [-Wd / 2 + .05, Wd / 2 - .05]) at(new THREE.CylinderGeometry(.05, .05, .7, 6), mar, dx, fl + H + .35, t); }   // balusters
+  for (const dx of [-Wd / 2 + .05, Wd / 2 - .05]) at(new THREE.BoxGeometry(.12, .1, L), mar, dx, fl + H + .72, 0);
+  for (const dz of [-L / 2 + .05, L / 2 - .05]) at(new THREE.BoxGeometry(Wd, .1, .12), mar, 0, fl + H + .72, dz);
+  for (let k = 0; k < 9; k++) at(new THREE.BoxGeometry(.6, .06, .06), dk, Wd / 2 + .5 + k * .08, fl + .3 + k * .3, L / 2 - .5);   // the wooden ladder's rungs
+}
 function buildReservoir(d){
   const F = d.fountain, fl = d.floor, x = F.x - 4.3, z = F.z + 6.6, stoneM = flat(0xcdc6b2, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide);
   const at = (g, mat, dx, y, dz, ry = 0) => { const m = new THREE.Mesh(g, mat); m.position.set(x + dx, y, z + dz); m.rotation.y = ry; m.castShadow = true; scene.add(m); return m; };
@@ -683,6 +725,10 @@ const vcMats = new Map();
 let grainTex = null;
 const getGrain = () => grainTex || (grainTex = canvasTex(256, 256, (g, w, h) => { const im = g.createImageData(w, h); let sd = 5; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
   for (let i = 0; i < w * h; i++){ const v = 222 + r() * 33 - (r() < .01 ? 40 : 0); im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = v; im.data[i * 4 + 3] = 255; } g.putImageData(im, 0, 0); }));
+let grilleMat = null;                                          // stucco window grille: a light lattice on a dark ground (shared by every grilled window)
+const getGrille = () => grilleMat || (grilleMat = mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#1f2630'; g.fillRect(0, 0, w, h);
+  g.strokeStyle = '#c9bb98'; g.lineWidth = 5; for (let i = -w; i < 2 * w; i += 32){ g.beginPath(); g.moveTo(i, 0); g.lineTo(i + h, h); g.stroke(); g.beginPath(); g.moveTo(i + h, 0); g.lineTo(i, h); g.stroke(); }
+  g.lineWidth = 3; for (let i = 16; i < w; i += 32) for (let j = 16; j < h; j += 32){ g.beginPath(); g.arc(i, j, 6, 0, 7); g.stroke(); } })}));
 const vcMat = side => { if (!vcMats.has(side)) vcMats.set(side, mk({color: 0xffffff, roughness: .9, side, vertexColors: true, ...(LOW ? {} : {map: getGrain()})})); return vcMats.get(side); };
 const isPlain = m => m && !Array.isArray(m) && m.isMaterial && !m.map && !m.transparent && m.color && (m.isMeshStandardMaterial || m.isMeshLambertMaterial) && !m.vertexColors;
 async function optimize(only){
@@ -738,9 +784,22 @@ function buildFacade(d){
       edges.push({a, b, nx, nz, len, dx: dx / len, dz: dz / len, mx, mz, h: p.h});   // short edges too: the street wall is split by the projecting window bays
     }
   }
-  const panelGeo = new THREE.PlaneGeometry(2.1, 11.8), panelMat = flat(0xa89a78, THREE.DoubleSide);   // the street front shows tall dark vertical strips (photograph 72830)
-  const place = (x, z, e) => { const pm = new THREE.Mesh(panelGeo, panelMat); pm.position.set(x + e.nx * .03, 13.6 + 5.9, z + e.nz * .03); pm.rotation.y = Math.atan2(e.nx, e.nz); scene.add(pm);
-    for (const r of rows){ const m = new THREE.Mesh(r.geo, wm); m.position.set(x + e.nx * .05, r.y, z + e.nz * .05); m.rotation.y = Math.atan2(e.nx, e.nz); scene.add(m); count++; } };
+  // each bay is a full-height recess (photographs 72830 and from the Citadel; sizes by eye, C): a darker field framed 0.3 m proud, its window stack with
+  // stucco grilles, a lower pair of grilled windows, and a stepped muqarnas hood under the cornice. Low mode keeps the plain strip.
+  const panelGeo = new THREE.PlaneGeometry(2.1, 11.8), panelMat = flat(0xa89a78, THREE.DoubleSide);
+  const gm = LOW ? wm : getGrille(), hoodT = nicheTex.clone(); hoodT.needsUpdate = true; hoodT.repeat.set(1 / 1.6, 1 / 1.6);
+  const hoodM = LOW ? panelMat : mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: hoodT}), frameM = flat(0xd6cab0, THREE.DoubleSide);
+  const fieldM = LOW ? panelMat : mk({color: 0xa8987a, roughness: .95, side: THREE.DoubleSide, map: ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.2} : {})});
+  const lower = new THREE.ShapeGeometry(new THREE.Shape(archShape(1.0, 2.4, .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+  const place = (x, z, e) => { const ry = Math.atan2(e.nx, e.nz), P = (off, y, m) => { m.position.set(x + e.nx * off, y, z + e.nz * off); m.rotation.y = ry; scene.add(m); return m; };
+    if (LOW){ P(.03, 13.6 + 5.9, new THREE.Mesh(panelGeo, panelMat)); }
+    else { const top = Math.min(e.h - 2.2, 29), bot = 3.0, hh = top - bot;
+      P(.02, bot + hh / 2, new THREE.Mesh(new THREE.PlaneGeometry(2.3, hh), fieldM));
+      const fr = new THREE.Shape([[-1.6, 0], [1.6, 0], [1.6, hh], [-1.6, hh]].map(([a, b]) => new THREE.Vector2(a, b))); fr.holes.push(new THREE.Path([[-1.15, 0], [-1.15, hh - .3], [1.15, hh - .3], [1.15, 0]].map(([a, b]) => new THREE.Vector2(a, b))));
+      P(0, bot, new THREE.Mesh(new THREE.ExtrudeGeometry(fr, {depth: .3, bevelEnabled: false}), frameM));
+      for (let t = 0; t < 4; t++) P(.18 + t * .05, top - 2.2 + t * .55 + .27, new THREE.Mesh(new THREE.BoxGeometry(2.3 - t * .45, .55, .3 + t * .1), hoodM));
+      for (const dx of [-.55, .55]){ const m = new THREE.Mesh(lower, gm); m.position.set(x + e.nx * .05 + e.dx * dx, bot + 3.2, z + e.nz * .05 + e.dz * dx); m.rotation.y = ry; scene.add(m); } }
+    for (const r of rows){ P(.05, r.y, new THREE.Mesh(r.geo, gm)); count++; } };
   // 1. where Coste's plan was traced, windows go at the bays it draws (grey blocks on the street wall)
   const used = [], dbg = {sites: 0, skipped: 0, noEdge: 0, dup: 0, edges: edges.length, nearest: []};
   for (const s of d.window_sites || []){
@@ -758,11 +817,17 @@ function buildFacade(d){
     const n = Math.floor(e.len / step), t0 = (e.len - (n - 1) * step) / 2;
     for (let k = 0; k < n; k++){ const t = t0 + k * step, x = e.a[0] + e.dx * t, z = e.a[1] + e.dz * t; if (skip(x, z)) continue; place(x, z, e); }
   }
-  // a moulded cornice along the top of every exterior wall edge (visible along the street front in the photographs)
-  const cornMat = flat(0xd4c9ad, THREE.DoubleSide);     // same colour as the crest: merges into an existing draw call
-  for (const e of edges){ if (e.len < 1.2 || skip(e.mx, e.mz)) continue;
-    const g = new THREE.BoxGeometry(e.len + .1, .7, .55), m = new THREE.Mesh(g, cornMat);
-    m.position.set(e.mx + e.nx * .22, e.h - .35, e.mz + e.nz * .22); m.rotation.y = -Math.atan2(e.dz, e.dx); scene.add(m); }
+  // the cornice along every exterior roofline: three tiers of muqarnas cells stepping out, and fleur cresting above (photographs; Coste XXVI) — low mode: one moulded band
+  const cornMat = flat(0xd4c9ad, THREE.DoubleSide), cellT = nicheTex.clone(); cellT.needsUpdate = true; cellT.repeat.set(1 / 1.6, 1 / 1.6);
+  const cellM = LOW ? cornMat : mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: cellT});
+  const fh = [[0, 0], [.8, 0], [.8, .55], [1.0, 1.0], [.62, 1.12], [.36, .92], [.2, 1.5], [0, 2.2]];
+  const fleur = new THREE.ExtrudeGeometry(new THREE.Shape([...fh, ...fh.slice(1, -1).reverse().map(([a, b]) => [-a, b]), [-.8, 0]].map(([a, b]) => new THREE.Vector2(a * .55, b * .8))), {depth: .35, bevelEnabled: false});
+  for (const e of edges){ if (e.len < 1.2 || skip(e.mx, e.mz)) continue; const rot = -Math.atan2(e.dz, e.dx);
+    if (LOW){ const m = new THREE.Mesh(new THREE.BoxGeometry(e.len + .1, .7, .55), cornMat); m.position.set(e.mx + e.nx * .22, e.h - .35, e.mz + e.nz * .22); m.rotation.y = rot; scene.add(m); continue; }
+    for (let t = 0; t < 3; t++){ const pr = .2 + t * .25, m = new THREE.Mesh(new THREE.BoxGeometry(e.len + .1 + t * .2, .55, pr * 2), t === 2 ? cornMat : cellM);
+      m.position.set(e.mx, e.h - 1.65 + t * .55 + .27, e.mz); m.rotation.y = rot; scene.add(m); }
+    const nC = Math.max(1, Math.floor(e.len / 1.25));
+    for (let k = 0; k < nC; k++){ const t = (k + .5) * e.len / nC, c = new THREE.Mesh(fleur, cornMat); c.position.set(e.a[0] + e.dx * t + e.nx * .4, e.h, e.a[1] + e.dz * t + e.nz * .4); c.rotation.y = Math.atan2(e.nx, e.nz); scene.add(c); } }
   window.__windows = count; window.__windowsDocumented = documented; window.__winDebug = dbg;
   // third detail pass (confidence C, no measured positions): a projecting string course under the window panels, and arched doorways at street level every ~9 m (every ~18 m in low mode)
   { const sc = flat(0xcfc3a5, THREE.DoubleSide), dk = flat(0x2c3442, THREE.DoubleSide), fr = flat(0xdad0b6, THREE.DoubleSide);
@@ -903,7 +968,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   await tick();
   buildSahn(d);
   await tick();
-  buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d);
+  buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d); buildDikka(d);
   await tick();
   buildMadrasa(d); buildStairs(d); buildRooms(d);
   await tick();
