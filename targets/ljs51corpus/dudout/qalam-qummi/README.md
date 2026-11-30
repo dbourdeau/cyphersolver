@@ -16,9 +16,10 @@ and adds that "the ẓāʾ fell out of it, the ḍād stands in for it". Both li
   كمر او حيط صلاله در سع تي برخش غض ثج تذ ق, the same verse with copying slips. Pairs: ك م, ا و, ح ط, ل ه, د ر, س ع,
   ف ي, ب ز, خ ش, غ ض, ث ج, ت ذ, ن ق (uncertain). ص stays alone because its partner ظ has dropped out.
 - **l.4 = another pair verse**, which the compiler calls the "Pahlavi". Read in successive pairs it gives قد ضج زح وش كا ثه مذ سخ طت غص نع لي:
-  12 disjoint pairs covering 24 distinct letters. A random string of 24 letters would have all of them distinct with p ≈ 2.4 × 10⁻⁷.
+  12 disjoint pairs covering 24 distinct letters. The frozen reading has ضح, and the 12 pairs above emend it to ضج. The frozen string has 23 distinct letters in the first 24, and the cut at 24 was chosen after looking. The figure p ≈ 2.4 × 10⁻⁷ (24 distinct of 24 random letters) is computed on the emended string and is descriptive only, not a test.
   The tail «لا اقط» is not resolved. Mrayati's analysis of the *Miftāḥ* (vol. 1 p. 163, cited in prior_art_2.md)
   names "a verse key such as قد ضج زح…" among the fixed substitutions.
+- The compiler signals the second layer himself. 38r l.7: «وهي بالقلم القمي مكتوبه» (it is written in the Qummī pen). 38v l.7-8, right after the key: «فليقرا البيتين من يفهمه» (let whoever understands it read the two verses). So the manuscript tells the reader to read the two verses with that key; what is new here is carrying it out.
 - Both keys are prior art (EXISTING). LJS 51 adds the two verses side by side, the name "Pahlavi" for the second one,
   and the remark on ẓāʾ.
 - *Shawq al-mustahām* (Hammer 1806) has neither a Pahlavi nor a Qummī alphabet.
@@ -40,8 +41,8 @@ decoded text may be the Sasanian cant itself rather than plain Arabic. The decod
 دمخت بالخاجاه ليله عبوا دلقي / وضاع ييس حشيشي وزضدوا علقي / واضحيت قيري مزفت ضاق با خلقي / لا شي اكش ولا ازفت ولا القي
 
 Read after the measurement, descriptive only:
-- The four hemistichs now rhyme in **-لقي** (دلقي، علقي، خلقي، القي). The rhyme of the qummī text was -هنف.
-- Arabic words appear: ليله, وضاع, حشيشي, ضاق, خلقي, لا شي, ولا.
+- The rhyme is not evidence: a substitution maps a rhyme to a rhyme, and the cant already rhymes in -هنف. Only the Arabic look of the ending -لقي counts, and that rests on the uncertain ن↔ق pair.
+- Arabic words appear: ليله, وضاع, حشيشي, ضاق, خلقي, لا شي, ولا. The lexicon share 0.478 is 11 of 23 words; five of the eleven are the function words لا, ولا, ولا, شي, با.
 - The compiler's word list after «هذا باللغة الساسانية» (38r l.12-38v l.2) contains **اكش** next to اكل ("to eat"). اكش is a
   word of the decoded verse. It also has دمخنث, close to the decoded first word دمخت, and عبواسر, close to عبوا.
 

@@ -21,7 +21,7 @@
    "date": "2026-11-28",
    "kind": "control",
    "technique": ["plaintext matching"],
-   "what": "Frozen held-out test (MANIFEST_v1 3541c57c..., hash on #1023 before measuring): key learned on signs 1-40 by gapped hard-EM alignment, decoded on 41-81: 0.692 characters vs best of 200 shuffled controls 0.359 (mean 0.231); declared inverse 0.488 vs 0.350. Both directions failed the frozen criterion. Only the primary direction cleared the +0.30 margin.",
+   "what": "Frozen held-out test (MANIFEST_v1 3541c57c..., hash on #1023 before measuring): key learned on signs 1-40 by gapped hard-EM alignment, decoded on 41-81: 0.692 characters vs best of 200 shuffled controls 0.359 (mean 0.231); declared inverse 0.488 vs 0.350. Both directions failed the frozen criterion; the primary margin (+0.30) was met, the inverse missed it. Not a 'capped' case under the PREREG.",
    "result": "failed",
    "by": "dudout"
   },
