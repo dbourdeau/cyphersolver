@@ -202,6 +202,8 @@ carpetTex.repeat.set(1 / 7, 1 / 7);
 const M_COL = {marble:0xe9e2d2, gold:0xb89b4a, dark:0x2c3442, niche:0x7a6b55, mihrab:0x3a2f26, hood:[0xd8cdb5,0xcdbf9a], band:0xcdbf9a};
 const _flat = new Map();                       // one material per colour+side, so meshes can be merged
 const flat = (c, side=THREE.DoubleSide) => { const k = c + '|' + side; if (!_flat.has(k)) _flat.set(k, mk({color:c, roughness:.9, side})); return _flat.get(k); };
+const keelShape = (w, h, rise) => { const s = new THREE.Shape(); s.moveTo(-w/2, 0); s.lineTo(w/2, 0); s.lineTo(w/2, h - rise);
+  s.bezierCurveTo(w/2, h - rise + rise*.62, w/2*.3, h - rise*.14, 0, h); s.bezierCurveTo(-w/2*.3, h - rise*.14, -w/2, h - rise + rise*.62, -w/2, h - rise); s.lineTo(-w/2, 0); return s; };
 const archShape = (w, h, rise) => {      // lancet: rectangle w x (h-rise) topped by a pointed arch of height `rise`, base centred on x=0
   const s = new THREE.Shape(), r = (rise*rise + (w/2)*(w/2)) / (2*rise);
   s.moveTo(-w/2, 0); s.lineTo(w/2, 0); s.lineTo(w/2, h - rise);
@@ -944,7 +946,7 @@ function buildPortal(d){
   const W = P.screen_w, T = P.thick;
   // screen wall with the recess cut out as a pointed-arch hole starting at the platform
   const sh = new THREE.Shape([[-W / 2, 0], [W / 2, 0], [W / 2, P.cornice_y], [-W / 2, P.cornice_y]].map(([x, y]) => new THREE.Vector2(x, y)));
-  const hole = archShape(P.recess_w, P.recess_apex - P.platform, 9).getPoints(14).map(q => new THREE.Vector2(q.x, q.y + P.platform));
+  const hole = keelShape(P.recess_w, P.recess_apex - P.platform, 6.5).getPoints(20).map(q => new THREE.Vector2(q.x, q.y + P.platform));
   sh.holes.push(new THREE.Path(hole));
   const wg = new THREE.ExtrudeGeometry(sh, {depth: T, bevelEnabled: false}); wg.translate(0, 0, -T);
   put(wg, mats.court, 0, 0, 0);
@@ -959,8 +961,8 @@ function buildPortal(d){
   const ch = (P.cornice_top - P.cornice_y) / 3;
   [0.4, 0.8, 1.2].forEach((pr, i) => box(W + 2 * pr + 2.0, ch, T + pr, i % 2 ? stoneA : stoneB, 0, P.cornice_y + i * ch, -T / 2 + pr / 2));
   const fleurHalf = [[0, 0], [.8, 0], [.8, .55], [1.0, 1.0], [.62, 1.12], [.36, .92], [.2, 1.5], [0, 2.2]];      // trefoil (fleur) cresting as Coste XXIV draws it
-  const merlon = new THREE.ExtrudeGeometry(new THREE.Shape([...fleurHalf, ...fleurHalf.slice(1, -1).reverse().map(([x, y]) => [-x, y]), [-.8, 0]].map(([x, y]) => new THREE.Vector2(x * .7, y))), {depth: .6, bevelEnabled: false});
-  const nm = Math.floor(P.cornice_w / 1.7); for (let k = 0; k < nm; k++) put(merlon, stoneA, (k - (nm - 1) / 2) * 1.7, P.cornice_top, -T / 2 - 0.3 + 0.6);
+  const merlon = new THREE.ExtrudeGeometry(new THREE.Shape([...fleurHalf, ...fleurHalf.slice(1, -1).reverse().map(([x, y]) => [-x, y]), [-.8, 0]].map(([x, y]) => new THREE.Vector2(x * 1.0, y * .85))), {depth: .6, bevelEnabled: false});
+  const nm = Math.floor(P.cornice_w / 1.9); for (let k = 0; k < nm; k++) put(merlon, stoneA, (k - (nm - 1) / 2) * 1.9, P.cornice_top, -T / 2 - 0.3 + 0.6);
   // muqarnas hood: stacked tiers narrowing upward, alternating tones
   const nt = 9, th = (P.hood_y1 - P.hood_y0) / nt;
   if (LOW){ for (let i = 0; i < nt; i++) box(P.recess_w - 0.6 - i * 0.95, th, 2.4, i % 2 ? stoneB : stoneA, 0, P.hood_y0 + i * th, -T + 1.2);     // low mode: stepped boxes; high mode: the concave half-dome below
@@ -976,7 +978,7 @@ function buildPortal(d){
     put(new THREE.CylinderGeometry(.2, .2, P.door_top - P.platform - 1.0, 12), colM, cx, (P.platform + .5 + P.door_top - .5) / 2, -T + .65);
     box(.6, .5, .6, capM, cx, P.door_top - .5, -T + .65); box(.6, .5, .6, capM, cx, P.platform, -T + .65); }
   // broad stone frame round the arch, and the stacked panel fields on the flanking pylons (Coste XXIV: Kufic squares and grilles in vertical stacks)
-  const fo = archShape(P.recess_w + 2.6, P.recess_apex - P.platform + 1.3, 9.6).getPoints(14).map(q => new THREE.Vector2(q.x, q.y + P.platform));
+  const fo = keelShape(P.recess_w + 2.6, P.recess_apex - P.platform + 1.3, 7.2).getPoints(20).map(q => new THREE.Vector2(q.x, q.y + P.platform));
   const fsh = new THREE.Shape(fo); fsh.holes.push(new THREE.Path(hole.slice()));
   const frameMesh = put(new THREE.ExtrudeGeometry(fsh, {depth: .5, bevelEnabled: false}), stoneA, 0, 0, 0);
   const field = flat(0xa89a78, THREE.DoubleSide);
@@ -985,12 +987,21 @@ function buildPortal(d){
   { const red = flat(0xb2574a, THREE.DoubleSide), cream = flat(0xe4d9bd, THREE.DoubleSide), wood = flat(0x5b3d2a, THREE.DoubleSide), stud = flat(0xb89b4a, THREE.DoubleSide);
 
     const nb = 9, lw = (P.door_w + 1.2) / nb, ly = P.door_top + .05;                                        // ablaq lintel: nine alternating blocks
-    for (let k = 0; k < nb; k++) box(lw - .03, 1.0, .22, k % 2 ? flat(0xe6ddc6, THREE.DoubleSide) : flat(0x9c7064, THREE.DoubleSide), (k - (nb - 1) / 2) * lw, ly, -T + .42);   // joggled lintel, 1 m deep (review d: the thin strip read as dots)
+    if (LOW) for (let k = 0; k < nb; k++) box(lw - .03, 1.0, .22, k % 2 ? flat(0xe6ddc6, THREE.DoubleSide) : flat(0x9c7064, THREE.DoubleSide), (k - (nb - 1) / 2) * lw, ly, -T + .42);
+    else { // a moulded marble frame round the door and the grille window, with a carved inscribed lintel between them (Coste XXIV; reviews f, g)
+      const fw = P.door_w + 1.9, fh = P.door_top - P.platform + 3.9, fr = new THREE.Shape([[-fw / 2, 0], [fw / 2, 0], [fw / 2, fh], [-fw / 2, fh]].map(([a, b]) => new THREE.Vector2(a, b)));
+      fr.holes.push(new THREE.Path([[-P.door_w / 2, 0], [-P.door_w / 2, P.door_top - P.platform], [P.door_w / 2, P.door_top - P.platform], [P.door_w / 2, 0]].map(([a, b]) => new THREE.Vector2(a, b))));
+      fr.holes.push(new THREE.Path([[-1.25, P.door_top - P.platform + 1.15], [-1.25, P.door_top - P.platform + 3.55], [1.25, P.door_top - P.platform + 3.55], [1.25, P.door_top - P.platform + 1.15]].map(([a, b]) => new THREE.Vector2(a, b))));
+      const fg = new THREE.ExtrudeGeometry(fr, {depth: .3, bevelEnabled: true, bevelThickness: .06, bevelSize: .06, bevelSegments: 1}); fg.translate(0, P.platform, -T + .3);
+      const fm = new THREE.Mesh(fg, flat(0xe1d9c6, THREE.DoubleSide)); fm.updateMatrix(); fm.applyMatrix4(G); scene.add(fm);
+      const lg = new THREE.PlaneGeometry(P.door_w + .4, .95), uv = lg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * (P.door_w + .4) / 10);
+      const it = getInscription(); put(lg, mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: it, bumpMap: it, bumpScale: 2}), 0, P.door_top + .55, -T + .68); }
     const lh = P.door_top - P.platform; for (const sd of [-1, 1]){                                         // two leaves, each with three panels and studs
       const lz = -T + .5 + (P.door_w / 2) / 2;                                                                  // the leaves stand open against the sides of the recess
       if (LOW){ for (let r = 0; r < 3; r++) box(.1, lh / 3 - .35, P.door_w / 2 - .35, wood, sd * (P.door_w / 2 + .15), P.platform + .25 + r * lh / 3, lz); }
-      else { const leaf = box(.12, lh - .3, P.door_w / 2 - .1, getDoorMat(), sd * (P.door_w / 2 + .15), P.platform + .15, lz); }   // one leaf, faced with geometric bronze panels (Coste XXIV)
-      for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.06, .14, .14, stud, sd * (P.door_w / 2 + .08), P.platform + .6 + r * lh / 4.3, lz + (c ? .6 : -.6)); }
+      else { const L = P.door_w / 2 - .25, an = Math.PI / 3, hx = sd * (P.door_w / 2 - .2), hz = -T + .55, dx = -sd * Math.cos(an), dz = Math.sin(an);      // the leaves stand 60 degrees open: their bronze faces show from the street, and the doorway stays walkable (review g)
+        const lf = new THREE.Mesh(new THREE.BoxGeometry(L, lh - .3, .14), getDoorMat()); lf.position.set(hx + dx * L / 2, P.platform + .15 + (lh - .3) / 2, hz + dz * L / 2); lf.rotation.y = Math.atan2(-dz, dx); lf.updateMatrix(); lf.applyMatrix4(G); lf.castShadow = true; scene.add(lf); }   // one leaf, faced with geometric bronze panels (Coste XXIV)
+      if (LOW) for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.06, .14, .14, stud, sd * (P.door_w / 2 + .08), P.platform + .6 + r * lh / 4.3, lz + (c ? .6 : -.6)); }
   }
   // third detail pass, after Coste XXIV (pattern by eye from the plate, C): carved panel stacks on both pylons, an inscription band under the cornice,
   // a muqarnas cornice, a muqarnas half-dome of stacked cell tiers in the recess, arabesque spandrels, fleur cresting, geometric door leaves
@@ -1001,18 +1012,33 @@ function buildPortal(d){
     const kufic = (g, x, y, s) => carve(g, () => { g.strokeRect(x, y, s, s); g.beginPath(); for (let i = 1; i < 5; i++){ const d = i * s / 10; g.moveTo(x + d, y + d); g.lineTo(x + s - d, y + d); g.lineTo(x + s - d, y + s - d); g.lineTo(x + d + s / 10, y + s - d); } g.stroke(); });
     const vine = (g, x, y, w, h) => carve(g, () => { g.strokeRect(x, y, w, h); g.beginPath(); for (let t = 0; t <= w; t += 4) g.lineTo(x + t, y + h / 2 + Math.sin(t / w * Math.PI * 6) * h * .3); g.stroke();
       for (let k = 0; k < 6; k++){ g.beginPath(); g.arc(x + (k + .5) * w / 6, y + h / 2, h * .22, 0, 7); g.stroke(); } });
+    const hexes = (g, x, y, w, h, s) => carve(g, () => { g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.beginPath();
+      for (let j = 0; j * s * .87 < h + s; j++) for (let i = 0; i * s * 1.5 < w + s; i++){ const cx = x + i * s * 1.5, cy = y + j * s * .87 * 2 + (i % 2) * s * .87;
+        for (let k = 0; k <= 6; k++){ const a = k * Math.PI / 3; k ? g.lineTo(cx + s * Math.cos(a), cy + s * Math.sin(a)) : g.moveTo(cx + s, cy); } } g.stroke(); g.restore(); g.strokeRect(x, y, w, h); });
+    const roundel = (g, cx, cy, r) => carve(g, () => { for (const rr of [r, r * .8, r * .35]){ g.beginPath(); g.arc(cx, cy, rr, 0, 7); g.stroke(); }
+      for (let k = 0; k < 8; k++){ const a = k * Math.PI / 4; g.beginPath(); g.arc(cx + Math.cos(a) * r * .57, cy + Math.sin(a) * r * .57, r * .22, 0, 7); g.stroke(); } });
+    const interlace = (g, x, y, w, h, s) => carve(g, () => { g.strokeRect(x, y, w, h); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip();
+      for (let j = 0; j < h / s + 1; j++) for (let i = 0; i < w / s + 1; i++){ const cx = x + (i + .5) * s, cy = y + (j + .5) * s; g.beginPath();
+        for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4 + Math.PI / 8, rr = k % 2 ? s * .28 : s * .52; g.lineTo(cx + rr * Math.cos(a), cy + rr * Math.sin(a)); } g.stroke(); } g.restore(); });
     const jamb = canvasTex(512, 2048, (g, w, h) => { g.fillStyle = '#d9cdb0'; g.fillRect(0, 0, w, h);
       lattice(g, 4, 8, 44, h - 16, 18); lattice(g, w - 48, 8, 44, h - 16, 18);                                   // twisted colonnettes at the edges (as diagonal fluting)
       const X = 70, Wd = w - 140; let y = 20;
-      const blocks = [['k', 330], ['v', 90], ['l2', 380], ['v', 90], ['s', 330], ['v', 90], ['l2', 380], ['s', 300]];
+      const blocks = [['k', 250], ['v', 60], ['h2', 260], ['r', 200], ['v', 60], ['s', 240], ['i', 230], ['v', 60], ['l2', 250], ['r', 190], ['k', 160]];
       for (const [kd, bh] of blocks){ if (kd === 'k') kufic(g, X + (Wd - 280) / 2, y + 25, 280); if (kd === 'v') vine(g, X, y + 15, Wd, bh - 30);
         if (kd === 'l2'){ lattice(g, X, y + 10, Wd / 2 - 10, bh - 20, 26); lattice(g, X + Wd / 2 + 10, y + 10, Wd / 2 - 10, bh - 20, 26); }
         if (kd === 's') star(g, X + Wd / 2, y + bh / 2, Math.min(Wd, bh) * .38);
+        if (kd === 'h2'){ hexes(g, X, y + 10, Wd / 2 - 10, bh - 20, 16); hexes(g, X + Wd / 2 + 10, y + 10, Wd / 2 - 10, bh - 20, 16); }
+        if (kd === 'r'){ roundel(g, X + Wd / 4, y + bh / 2, bh * .36); roundel(g, X + 3 * Wd / 4, y + bh / 2, bh * .36); }
+        if (kd === 'i') interlace(g, X, y + 10, Wd, bh - 20, 46);
         carve(g, () => g.strokeRect(X - 8, y, Wd + 16, bh)); y += bh + 12; } });
     jamb.wrapS = jamb.wrapT = THREE.ClampToEdgeWrapping;
     const jambM = mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: jamb, bumpMap: jamb, bumpScale: 2});
     const x0 = (P.recess_w + 2.6) / 2, y0 = P.platform, y1 = P.cornice_y - 2.5;
     for (const sd of [-1, 1]) put(new THREE.PlaneGeometry(W / 2 - x0 - .1, y1 - y0), jambM, sd * (x0 + (W / 2 - x0) / 2), (y0 + y1) / 2, .3);
+    { const tw = canvasTex(64, 256, (g, w, h) => { g.fillStyle = '#d8ccae'; g.fillRect(0, 0, w, h); g.strokeStyle = '#8f7d5c'; g.lineWidth = 6; for (let i = -h; i < h; i += 24){ g.beginPath(); g.moveTo(0, i); g.lineTo(w, i + w); g.stroke(); } });
+      const twM = mk({color: 0xffffff, roughness: .8, map: tw, bumpMap: tw, bumpScale: 2});      // twisted (spiral-fluted) colonnettes framing each panel stack (Coste XXIV; review g)
+      for (const sd of [-1, 1]) for (const xc of [W / 2 - .3, x0 + .25]){ const g = new THREE.CylinderGeometry(.24, .24, y1 - y0, 12), uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setY(i, uv.getY(i) * (y1 - y0) / 1.5);
+        put(g, twM, sd * xc, (y0 + y1) / 2, .5); put(new THREE.BoxGeometry(.7, .5, .7), stoneA, sd * xc, y1 + .25, .5); put(new THREE.BoxGeometry(.7, .4, .7), stoneA, sd * xc, y0 + .2, .5); } }
     const ins = canvasTex(1024, 96, (g, w, h) => { g.fillStyle = '#d6c9a8'; g.fillRect(0, 0, w, h); carve(g, () => { g.strokeRect(6, 6, w - 12, h - 12);
       g.beginPath(); for (let x = 30; x < w - 30; x += 22){ const t = (x * 7) % 5; g.moveTo(x, h - 24); g.lineTo(x, 24 + t * 6); if (t > 2){ g.moveTo(x, h - 24); g.lineTo(x + 14, h - 24); } if (t === 1){ g.moveTo(x - 6, 40); g.arc(x, 40, 6, Math.PI, 0); } } g.stroke(); }); });
     ins.wrapS = ins.wrapT = THREE.ClampToEdgeWrapping;
@@ -1023,13 +1049,14 @@ function buildPortal(d){
     [0.4, 0.8, 1.2].forEach((pr, i) => put(new THREE.PlaneGeometry(W + 2 * pr + 2.0, ch), corM, 0, P.cornice_y + i * ch + ch / 2, pr + .02));       // muqarnas cells on the cornice tiers
     // the half-dome: tiers of concave cells narrowing upward (an elliptical half-cylinder per tier, squeezed to the recess depth), then a ribbed cap
     const hc = nicheTex.clone(); hc.needsUpdate = true; hc.repeat.set(6, 1); const hcM = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: hc});
-    const tiers = 12, hy0 = P.hood_y0, hy1 = P.hood_y1, rr0 = P.recess_w / 2 - .25;
+    const tiers = 20, hy0 = P.hood_y0, hy1 = P.hood_y1, rr0 = P.recess_w / 2 - .25;      // 20 tiers (user: extremely detailed; review g: coarse)
     for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))), h = (hy1 - hy0) / tiers;      // a curved half-dome profile (review b: the linear taper read as a cone)
       const m = put(new THREE.CylinderGeometry(r, r, h, 24, 1, true, Math.PI / 2, Math.PI), hcM, 0, hy0 + (i + .5) * h, -.05); m.scale.z = (T - .25) / rr0; }     // axis on the recess face, so the cells curve back into the recess
-    const cap = put(new THREE.SphereGeometry(rr0 * .18 + .4, 16, 8, Math.PI, Math.PI, 0, Math.PI / 2), stoneA, 0, hy1, -.05); cap.scale.z = (T - .25) / rr0;
+    const flute = canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#e2d6b8'; g.fillRect(0, 0, w, h); for (let k = 0; k < 16; k++){ g.fillStyle = k % 2 ? '#bfae88' : '#efe5cc'; g.fillRect(k * w / 16, 0, w / 16, h); } });   // a fluted conch crowning the cells
+    const cap = put(new THREE.SphereGeometry(rr0 * .18 + .6, 20, 8, Math.PI, Math.PI, 0, Math.PI / 2), mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: flute}), 0, hy1, -.05); cap.scale.z = (T - .25) / rr0;
     { // the half-dome's cells in 3D: on each tier a staggered row of concave cells round the curve, facing the axis (review f: an even honeycomb texture)
       const kz = (T - .25) / rr0, mats = [], q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0);
-      for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))) - .15, h = (hy1 - hy0) / tiers, n = Math.max(3, Math.round(Math.PI * r / .85));
+      for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))) - .15, h = (hy1 - hy0) / tiers, n = Math.max(3, Math.round(Math.PI * r / .55));
         for (let k = 0; k < n; k++){ const ph = (k + .5 + (i % 2 ? .5 : 0)) / (n + (i % 2 ? 1 : 0)) * Math.PI, px = r * Math.cos(ph), pz = -.05 - r * Math.sin(ph) * kz;
           const dx = -Math.cos(ph), dz = Math.sin(ph) * kz; q.setFromAxisAngle(up, Math.atan2(dx, dz)); const w = Math.PI * r / n * .96;
           mats.push(new THREE.Matrix4().compose(new THREE.Vector3(px, hy0 + i * h, pz), q, new THREE.Vector3(w, h * 1.02, w * .9)).premultiply(G)); } }

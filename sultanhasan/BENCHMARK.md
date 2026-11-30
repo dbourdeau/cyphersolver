@@ -135,3 +135,9 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   1.95 m with a grilled parapet and coping; second shaft with a tall framed panel on every face and engaged colonnettes on the
   arrises, a five-tier corbel and balcony; an open pavilion of eight keel arches on columns round a stair core, a cornice of
   cells, an onion dome on a necking, a finial of two balls and a crescent; a muqarnas cornice on each corner bastion.
+- 1 Dec, portal (user's second priority): the recess and its frame redrawn as a keel arch (it read as a gable); the half-dome now
+  20 tiers of smaller 3D cells (509 in the portal) crowned by a fluted conch; 3D twisted colonnettes framing both panel stacks;
+  six kinds of carved panel (square Kufic, hexagon lattice pairs, roundel pairs, star, eight-point interlace, lattice pairs,
+  vine bands); a moulded marble frame round the door and the grille window with an inscribed lintel; the bronze-faced leaves
+  stand 60 degrees open (visible from the street, still walkable); broader fleur cresting. Walk 20/20; phone proxy 2.51 s,
+  TBT 209 ms, 35 fps; glb 11.5 MB.
