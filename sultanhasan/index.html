@@ -655,6 +655,17 @@ function buildFacade(d){
     const g = new THREE.BoxGeometry(e.len + .1, .7, .55), m = new THREE.Mesh(g, cornMat);
     m.position.set(e.mx + e.nx * .22, e.h - .35, e.mz + e.nz * .22); m.rotation.y = -Math.atan2(e.dz, e.dx); scene.add(m); }
   window.__windows = count; window.__windowsDocumented = documented; window.__winDebug = dbg;
+  // third detail pass (confidence C, no measured positions): a projecting string course under the window panels, and arched doorways at street level every ~9 m (every ~18 m in low mode)
+  { const sc = flat(0xcfc3a5, THREE.DoubleSide), dk = flat(0x2c3442, THREE.DoubleSide), fr = flat(0xdad0b6, THREE.DoubleSide);
+    const door = new THREE.ShapeGeometry(new THREE.Shape(archShape(1.7, 3.6, 1.0).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+    const surround = new THREE.PlaneGeometry(2.7, 4.6); let nd = 0;
+    for (const e of edges){ if (e.len < 1.2 || skip(e.mx, e.mz)) continue; const ry = Math.atan2(e.nx, e.nz);
+      if (e.h > 14){ const m = new THREE.Mesh(new THREE.BoxGeometry(e.len + .1, .4, .35), sc); m.position.set(e.mx + e.nx * .15, 13.2, e.mz + e.nz * .15); m.rotation.y = -Math.atan2(e.dz, e.dx); scene.add(m); }
+      if (e.len < 6) continue; const n = Math.max(1, Math.floor(e.len / (LOW ? 18 : 9)));
+      for (let k = 0; k < n; k++){ const t = (k + .5) * e.len / n, x = e.a[0] + e.dx * t, z = e.a[1] + e.dz * t;
+        const s = new THREE.Mesh(surround, fr); s.position.set(x + e.nx * .035, 2.3, z + e.nz * .035); s.rotation.y = ry; scene.add(s);
+        const m = new THREE.Mesh(door, dk); m.position.set(x + e.nx * .07, 0, z + e.nz * .07); m.rotation.y = ry; scene.add(m); nd++; } }
+    window.__streetDoors = nd; }
 }
 
 // ---- entrance portal (Coste XXIV): screen wall with a pointed recess, muqarnas hood, cornice, cresting, door, steps ----
@@ -755,6 +766,10 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     domeGeo.computeVertexNormals(); }
   const dome = add(new THREE.Mesh(domeGeo, domeMat));
   dome.position.set(D.cx, D.spring, D.cz);
+  { // dome base windows: a ring of pointed openings just above the spring (Coste XXI shows the lower dome pierced; count and size by eye, C)
+    const dk = flat(0x2c3442, THREE.DoubleSide), win = new THREE.ShapeGeometry(new THREE.Shape(archShape(1.0, 3.0, .7).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), ny = LOW ? 8 : 16, y = 1.9;
+    const rad = c + Math.sqrt(Math.max(0, R * R - (y + 1.5) * (y + 1.5)));
+    for (let k = 0; k < ny; k++){ const a = (k + .5) / ny * Math.PI * 2, w = add(new THREE.Mesh(win, dk)); w.position.set(D.cx + (rad + .4) * Math.cos(a), D.spring + y, D.cz + (rad + .4) * Math.sin(a)); w.rotation.y = Math.PI / 2 - a; } }
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
   { const cr = flat(0xd4c9ad, THREE.DoubleSide), br = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .55, r0 + .55, 1.0, LOW ? 24 : 40), cr)); br.position.set(D.cx, D.spring + .5, D.cz);
