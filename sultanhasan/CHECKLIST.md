@@ -2,7 +2,7 @@
 
 Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its status in the model: present (as the source shows it, within the confidence noted), approximate (there, but simplified or placed by eye), missing. Sources: Coste pl. XXI (plan, section), XXII (tomb), XXIII (sanctuary), XXIV (portal), XXV (courtyard), XXVI (exterior); photographs of 1992, 1999, 2008. Update a row whenever its element changes; python -I tools/checklist.py rebuilds CHECKLIST.md.
 
-**Score: 62%** (15 present, 34 approximate, 3 missing, of 52; present counts 1, approximate 0.5).
+**Score: 62%** (15 present, 35 approximate, 2 missing, of 52; present counts 1, approximate 0.5).
 
 ## Entrance (70%)
 
@@ -78,7 +78,7 @@ Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its st
 | Dikka | photographs | approximate | C |  |
 | Doors to the tomb (left, grilled) and right | photographs | approximate | C | the left door is an open passage, not grilled, so it is walkable |
 
-## Madrasas (50%)
+## Madrasas (58%)
 
 | Element | Source | Status | Confidence | Note |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its st
 | Court iwans | plan XXI | approximate | C |  |
 | Storeys of cells with windows on the courts | XXI section | approximate | C |  |
 | Court basins | plan XXI | present | B |  |
-| Stairs beside each court | plan XXI | missing |  | one assumed stair shaft stands in for them |
+| Stairs beside each court | plan XXI | approximate | C | one walkable switchback shaft beside each court, placed by rule (Coste draws narrower stairs); each reaches the roof |
 | Upper-storey cells you can enter | XXI section | missing |  |  |
 
 ## Roof (50%)

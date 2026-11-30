@@ -82,21 +82,23 @@ R = unary_union([c for c in comps if c.buffer(.01).intersects(Point(-10, 10).buf
 envc = env.buffer(-.6)                                                          # inside the outer walls
 openc = unary_union([Polygon(d['sahn_void']).buffer(.3)] + [box(c['cx'] - c['w'] / 2 - .3, c['cz'] - c['d'] / 2 - .3, c['cx'] + c['w'] / 2 + .3, c['cz'] + c['d'] / 2 + .3) for c in d['courts']])   # keep the sahn, iwans and courts clear
 stairs = []
-for target in [(32.18, -23.19)]:
+taken = []
+for target in [(c['cx'], c['cz']) for c in d['courts']]:       # one stair beside each madrasa court (Coste XXI draws one beside each; his are too narrow to walk, so the shaft is placed by rule, C)
     best = None
     for L, Wd in [(8.6, 3.8), (3.8, 8.6)]:
         for ix in range(-80, 80):
             for iz in range(-60, 60):
                 x0, z0 = ix * 1.0, iz * 1.0; r = box(x0, z0, x0 + L, z0 + Wd)
-                if not envc.contains(r) or r.intersects(openc) or r.intersection(solid).area < .7 * r.area or any(Point(m['x'], m['z']).distance(r) < 6.0 for m in d['minarets']): continue   # not under a minaret
+                if not envc.contains(r) or r.intersects(openc) or r.intersection(solid).area < .7 * r.area or any(Point(m['x'], m['z']).distance(r) < 6.0 for m in d['minarets']) or any(r.distance(t) < 3 for t in taken): continue   # not under a minaret, not next to another shaft
                 dist = r.distance(R)
                 if dist > 2.5: continue
                 score = Point(target).distance(r.centroid)
+                if score > 22: continue                                         # beside this court
                 if best is None or score < best[0]: best = (score, r, L >= Wd)
     if best:
         _, r, alongx = best
         a, b = nearest_points(r, R); ux, uz = b.x - a.x, b.y - a.y; dl = max((ux * ux + uz * uz) ** .5, 1e-6); ux, uz = ux / dl, uz / dl
-        cuts.append((r, 1e9))                                                    # the shaft: no lintel, open to the roof
+        cuts.append((r, 1e9)); taken.append(r)                                     # the shaft: no lintel, open to the roof
         cuts.append((strip(a.x - ux * .8, a.y - uz * .8, b.x + ux * .4, b.y + uz * .4, DOOR_W), FL + DOOR_H))
         x0, z0, x1, z1 = r.bounds
         stairs.append(dict(x0=x0, z0=z0, x1=x1, z1=z1, alongx=alongx, y0=FL, y1=d['roof']['top'] - .05, src='assumed (C): no stair is traced'))

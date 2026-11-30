@@ -210,3 +210,5 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   awnings and benches, C); CORRECTION to step 2: the corner towers under the minarets are round and banded in Coste XXVI and the
   2008 photograph, so the round towers are back (radius 5.6 m, moulded top, muqarnas cornice), the square base above the roof
   kept. Checklist 62%.
+- 1 Dec: a walkable stair shaft beside each of the four madrasa courts (tools/openings.py now places one per court, by rule, C;
+  Coste draws narrower stairs there), each from the ground floor to the roof. Walk 20/20; phone proxy 2.71 s, TBT 220 ms, 38 fps.
