@@ -131,8 +131,10 @@ def inject(path, chain):
 def write_catalogue():
     cat, _ = _data()
     pages = json.loads((DOCS / "ljs51-book" / "pages.json").read_text(encoding="utf-8"))
-    out = {"note": "Every lettered cipher-sign snippet of Penn LJS 51 by chain and sign (reviewed). Instances: [image, line, k from the right, letter, how placed].",
-           "chains": {}}
+    out = {"note": ("Every lettered cipher-sign snippet of Penn LJS 51 by chain and sign (reviewed). Instances: [image, line, k from the right, "
+                    "letter, how placed]. trees: the 79 trees of f. 63v in reading order, [gloss, left branches, right branches, letter of the rule]."),
+           "chains": {}, "rule": RULE,
+           "trees": [[t["gloss"], t["L"], t["R"], t["rule"]] for _, t in sorted(TREES.items())]}
     for chain in sorted(cat, key=lambda c: [(0, int(p)) if p.isdigit() else (1, p) for p in re.split(r"(\d+)", c)]):
         out["chains"][chain] = {lab: [[i["image"], i["line"], i["k"], i["letter"], i["how"]] for i in v["instances"]]
                                 for lab, v in sorted(cat[chain].items(), key=lambda kv: _labkey(kv[0]))}

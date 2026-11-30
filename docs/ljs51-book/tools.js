@@ -61,18 +61,22 @@ function resolve(q) {
 
 // ---- data (LJS 51 only; each file is fetched the first time a tool needs it) ---------------------------
 const cache = {};
-const data = name => cache[name] ??= fetch(new URL(name, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+// the data files are fetched with tools.js's own version (?v=, set by the site build from their content), so a
+// browser never mixes a new page with old data
+const VER = new URL(import.meta.url).search;
+const url = name => new URL(name, import.meta.url).href + VER;
+const data = name => cache[name] ??= fetch(url(name)).then(r => r.ok ? r.json() : {}).catch(() => ({}));
 const hue = id => { let x = 0; for (const ch of id) x = (x * 31 + ch.charCodeAt(0)) % 360; return x; };
 const pageOfNumber = n => '0084_' + String(n).padStart(4, '0');
 // Data the synchronous painters need, loaded once (LJS 51 only).
 const D = {};
-const ready = () => D.ok ??= Promise.all(['chains.json', 'signs.json', 'translations.json', 'decipher.json', 'families.json'].map(data))
-  .then(([chains, signs, trans, dec, fam]) => Object.assign(D, { chains, signs, trans, dec, fam }));
+const ready = () => D.ok ??= Promise.all(['chains.json', 'signs.json', 'translations.json', 'decipher.json', 'families.json', '../ljs51-signs/catalogue.json'].map(data))
+  .then(([chains, signs, trans, dec, fam, cat]) => Object.assign(D, { chains, signs, trans, dec, fam, cat }));
 // a sign's place in its page's glyph sprite: signs counted line by line in signs.json order
 function tileOf(id, r, k) { const rows = D.signs?.[id] || []; let i = 0; for (let j = 0; j < r; j++) i += rows[j][3].length; return i + k; }
 function glyphStyle(id, i, px = 44) {
   const s = px / 32;
-  return `background:#fff url(${B.BASE}glyphs/${id}.jpg) ${-(i % 16) * 32 * s}px ${-Math.floor(i / 16) * 32 * s}px / ${16 * 32 * s}px auto;width:${px}px;height:${px}px`;
+  return `background:#fff url(${B.BASE}glyphs/${id}.jpg${VER}) ${-(i % 16) * 32 * s}px ${-Math.floor(i / 16) * 32 * s}px / ${16 * 32 * s}px auto;width:${px}px;height:${px}px`;
 }
 // Boxes of each chain on a page. A chain with lines named by its transcription (decipher.json) is boxed on exactly
 // those lines; otherwise on the segmenter's cipher lines in its recorded range. A recorded range with no boxed and no
@@ -503,6 +507,50 @@ function similarAlphabets(id) {
       `${fam.includes(c) ? '● ' : ''}${c} · ${Math.round(sc * 100)}%`))),
     h('p', { text: 'Cosine similarity of the chains’ glyph-cluster histograms: shapes alike, not a shown shared key.' }));
 }
+// The key of a chain from the reviewed sign catalogue (the master list, ../ljs51-signs/): every sign with its
+// letter, how often it is placed on the pages, three of its occurrences (click one for similar signs) and a link to all
+// of them. For the tree script: the trees by their red gloss, the branch rule and the branches counted.
+const labOrder = l => { const m = l.match(/^(\D*)(\d*)(.*)$/); return [m[1], +m[2] || 0, m[3]]; };
+const cmpLab = (a, b) => { const x = labOrder(a), y = labOrder(b); return x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : x[1] - y[1] || (x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0); };
+function rowOf(id, line) { const rows = D.signs?.[id] || []; return rows.findIndex(r => r[0] === line); }
+function keyTable(ch) {
+  const labs = D.cat?.chains?.[ch.id];
+  if (!labs) return null;
+  const trees = ch.id === '63v.trees', rule = D.cat.rule || {}, tr = D.cat.trees || [];
+  const entries = Object.entries(labs).sort((a, b) => cmpLab(a[0], b[0]));
+  const total = entries.reduce((s, [, v]) => s + v.length, 0);
+  const max = Math.max(1, ...entries.map(([, v]) => v.length));
+  const head = ['sign', '', 'letter', ...(trees ? ['rule', 'counted'] : []), 'times'];
+  const rows = entries.map(([lab, inst]) => {
+    const letters = {}; for (const x of inst) if (x[3]) letters[x[3]] = (letters[x[3]] || 0) + 1;
+    const letter = Object.keys(letters).sort((a, b) => letters[b] - letters[a]).join(' / ') || '—';
+    const ex = [...inst].sort((a, b) => (a[4] !== 'exact') - (b[4] !== 'exact')).slice(0, 3);
+    const crops = ex.map(([id, line, k]) => {
+      const r = rowOf(id, line); if (r < 0) return '';
+      const t = tileOf(id, r, k);
+      return h('span', { class: 'gl', title: `${pageById.get(id)?.label || id}, line ${line} · click for similar signs`,
+        style: glyphStyle(id, t, 30) + ';cursor:pointer;margin-right:2px', onclick: () => openGlyph(id, r, k, t) });
+    });
+    const extra = [];
+    if (trees) {
+      const g = lab.replace(/^tree /, ''), mine = tr.map((t, n) => [n + 1, ...t]).filter(t => t[1] === g);
+      const off = mine.filter(t => t[4] !== t[1]);
+      extra.push(h('td', { text: rule[g] || '' }),
+        h('td', { title: off.length ? 'trees whose branches do not give this letter under the rule' : '',
+          text: `${mine.length - off.length} fit` + (off.length ? '; ' + off.map(t => `#${t[0]} ${t[2]}/${t[3]}`).join(', ') : '') }));
+    }
+    const href = `../ljs51-signs/index.html#${encodeURIComponent(ch.id)}/${encodeURIComponent(lab)}`;
+    return h('tr', {}, h('td', { text: lab }), h('td', { style: 'white-space:nowrap' }, ...crops), h('td', { class: 'l', lang: 'ar', text: letter }), ...extra,
+      h('td', {}, h('span', { class: 'bar-s', style: `width:${Math.round(50 * inst.length / max)}px` }), ' ', h('a', { href, target: '_blank', style: 'color:var(--accent)', text: String(inst.length) })));
+  });
+  const doubtful = entries.some(([, v]) => v.some(x => x[4] === 'doubtful'));
+  return h('details', {}, h('summary', { class: 'meta', text: trees ? `Key: ${total} trees by their red gloss` : `Key: ${entries.length} signs, ${total} placed on the pages` }),
+    h('table', {}, h('tr', {}, ...head.map(t => h('th', { text: t }))), ...rows),
+    h('p', { class: 'meta', text: (trees ? 'Branches counted by eye, left and right of the trunk, against the rule (left = position in the abjad group, right = group). '
+      : 'From the reviewed sign catalogue: signs moved to the sign they are, boxes that are no sign of this cipher left out, duplicate labels merged. ')
+      + (doubtful ? 'Faded entries are doubtful. ' : '') }),
+    h('a', { class: 'meta', href: `../ljs51-signs/index.html#${encodeURIComponent(ch.id)}`, target: '_blank' }, 'All signs of this cipher in the master list →'));
+}
 async function fillText() {
   if (drawer.hidden) return;
   await ready();
@@ -525,7 +573,7 @@ async function fillText() {
         en?.status ? h('div', { class: 'meta', text: en.status + ' · AI translation, draft' }) : en ? h('div', { class: 'meta', text: 'AI translation, draft' }) : null,
         h('div', { class: 'meta', text: [ch.certainty && `certainty ${ch.certainty}`, ch.answered && `compiler's answer: ${ch.answered}`].filter(Boolean).join(' · ') }),
         ch.style ? h('details', { class: 'meta' }, h('summary', { text: 'Script' }), h('p', { text: ch.style })) : null,
-        ch.key.length ? h('details', {}, h('summary', { class: 'meta', text: `Key, by eye (${ch.key.length} signs)` }),
+        keyTable(ch) || (ch.key.length ? h('details', {}, h('summary', { class: 'meta', text: `Key, by eye (${ch.key.length} signs)` }),
           h('table', {}, h('tr', {}, h('th', { text: 'sign' }), h('th', { text: '' }), h('th', { text: 'letter' }), h('th', { text: 'count' })),
             ...ch.key.map(([sg, let_, st]) => {
               const n = +((let_.match(/\((\d+)\)/) || [])[1] || 0), l = let_.replace(/\s*\(\d+\)/, '');
@@ -534,7 +582,7 @@ async function fillText() {
                 onclick: () => openGlyph(g[0], g[1], g[2], tileOf(...g)) }) : '';
               return h('tr', { title: st }, h('td', { text: sg }), h('td', {}, crop), h('td', { class: 'l', lang: 'ar', text: l }),
                 h('td', {}, h('span', { class: 'bar-s', style: `width:${Math.round(60 * n / max)}px` }), ` ${n || ''}`));
-            }))) : null,
+            }))) : null),
         similarAlphabets(ch.id),
         ch.href ? h('a', { href: ch.href, class: 'meta' }, 'Write-up →') : null);
       card.onmouseenter = () => { highlighted = ch.id; readerSpread.highlight(ch.id); };
@@ -724,7 +772,7 @@ document.body.append(glyphBox);
 const nbCache = {};
 async function openGlyph(id, r, k, i) {
   await ready();
-  const nb = await (nbCache[id] ??= fetch(new URL(`glyphs/${id}.json`, import.meta.url)).then(x => x.ok ? x.json() : { n: [] }).catch(() => ({ n: [] })));
+  const nb = await (nbCache[id] ??= fetch(url(`glyphs/${id}.json`)).then(x => x.ok ? x.json() : { n: [] }).catch(() => ({ n: [] })));
   const cellAt = (pid, rr, kk) => D.dec.pages?.[pid]?.lines?.[D.signs[pid]?.[rr]?.[0]]?.[kk] || null;
   const cell = cellAt(id, r, k), page = pageById.get(id);
   const sameCount = cell ? Object.values(D.dec.pages).reduce((n, p) => n + Object.values(p.lines).flat().filter(c => c && c[0] === cell[0] && c[1] === cell[1]).length, 0) : 0;
