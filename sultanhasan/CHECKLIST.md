@@ -75,7 +75,7 @@ Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its st
 | Marble dado | photographs, XXIII | approximate | C |  |
 | Great stucco inscription frieze | photographs, XXIII | approximate | C | a drawn band, not carved relief |
 | Upper windows with stucco grilles and oculus | photographs, XXIII | approximate | C |  |
-| Dikka | photographs | approximate | C |  |
+| Dikka | photographs | approximate | C | dark timber deck on 14 slender stone columns, open below, a turned rail and a ladder (rebuilt after the 2008 photograph; three reviews had read the earlier carved tribune as a box) |
 | Doors to the tomb (left, grilled) and right | photographs | approximate | C | the left door is an open passage, not grilled, so it is walkable |
 
 ## Madrasas (67%)

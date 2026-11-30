@@ -756,28 +756,24 @@ function buildSahnWalls(d){
 }
 // the second small pavilion of plate XXV: a reservoir under a light canopy, near the fountain (position from Coste's plan, key 7: about 4.3 m and 6.6 m from it)
 // the dikka of the qibla iwan: a raised marble platform on columns with a balustrade, for the reciters (2008 photograph; size and place by eye, C)
-// the dikka of the qibla iwan (2008 photograph; review h asked for a heavy stone tribune): square piers at the corners and middles with colonnettes
-// between, keel arches on the long sides, a carved entablature, a solid carved parapet with finials, a stair at one end (sizes by eye, C)
+// the dikka of the qibla iwan (2008 photograph; reviews e-m: a darker timber-and-stone platform on SLENDER columns, open below, with a plain turned parapet
+// and a ladder; an earlier version was a heavy carved tribune on piers and read as a box). Size and place by eye, C.
 function buildDikka(d){
-  const fl = d.floor + .2, x = 21.5, z = -.2, L = 7.2, Wd = 3.0, H = 2.8, mar = flat(0xd3cbb6, THREE.DoubleSide), dk = flat(0x9b8a6c, THREE.DoubleSide);
+  const fl = d.floor + .2, x = 21.5, z = -.2, L = 7.4, Wd = 3.2, H = 2.9, stone = flat(0xb9ae98, THREE.DoubleSide), wood = flat(0x4e3524, THREE.DoubleSide), dark = flat(0x3a281b, THREE.DoubleSide);
   const at = (g, m, dx, y, dz, ry = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x + dx, y, z + dz); o.rotation.y = ry; o.castShadow = true; scene.add(o); return o; };
-  const carved = LOW ? dk : (() => { const t = getInscription().clone(); t.needsUpdate = true; t.repeat.set(L / 5, 1); return mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: t, bumpMap: t, bumpScale: 2}); })();
-  const lat = LOW ? mar : (() => { const t = canvasTex(256, 64, (g, w, h) => { g.fillStyle = '#d6cdb6'; g.fillRect(0, 0, w, h); g.strokeStyle = '#8f7d5c'; g.lineWidth = 3;
-    for (let i = 0; i < w; i += 32){ g.strokeRect(i + 3, 4, 26, h - 8); g.beginPath(); for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4, r = k % 2 ? 6 : 11; g.lineTo(i + 16 + r * Math.cos(a), h / 2 + r * Math.sin(a)); } g.stroke(); } });
-    t.repeat.set(L / 2, 1); return mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: t, bumpMap: t, bumpScale: 1.5}); })();
-  at(new THREE.BoxGeometry(Wd + .3, .3, L + .3), mar, 0, fl + H - .15, 0);                                             // the platform
-  at(new THREE.BoxGeometry(Wd + .2, .55, L + .2), carved, 0, fl + H - .58, 0);                                        // carved entablature under it
-  const zs = [-L / 2 + .25, 0, L / 2 - .25];
-  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (const dz of zs) at(new THREE.BoxGeometry(.5, H - .85, .5), mar, dx, fl + (H - .85) / 2, dz);   // square piers
-  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (const dz of [-L / 4, L / 4]) at(new THREE.CylinderGeometry(.13, .15, H - .85, 10), mar, dx, fl + (H - .85) / 2, dz);   // colonnettes between
-  const bay = L / 4 - .3, ah = H - .85;
-  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (const dz of [-3 * L / 8, -L / 8, L / 8, 3 * L / 8]){ const sh = new THREE.Shape([[-bay / 2, 0], [bay / 2, 0], [bay / 2, ah], [-bay / 2, ah]].map(([a, b]) => new THREE.Vector2(a, b)));
-    sh.holes.push(new THREE.Path(keelShape(bay - .2, ah - .25, (bay - .2) * .55).getPoints(10).map(q => new THREE.Vector2(q.x, q.y))));
-    const g = new THREE.ExtrudeGeometry(sh, {depth: .18, bevelEnabled: false}); g.translate(0, 0, -.09); at(g, mar, dx, fl, dz, Math.PI / 2); }       // keel arches between the supports
-  for (const dx of [-Wd / 2 + .08, Wd / 2 - .08]) at(new THREE.BoxGeometry(.14, .75, L), lat, dx, fl + H + .375, 0);                     // solid carved parapet
-  for (const dz of [-L / 2 + .08, L / 2 - .08]) at(new THREE.BoxGeometry(Wd, .75, .14), lat, 0, fl + H + .375, dz);
-  for (const dx of [-Wd / 2 + .08, Wd / 2 - .08]) for (const dz of [-L / 2 + .08, 0, L / 2 - .08]){ at(new THREE.CylinderGeometry(.09, .12, .35, 8), mar, dx, fl + H + .92, dz); at(new THREE.SphereGeometry(.12, 8, 6), mar, dx, fl + H + 1.15, dz); }   // finials
-  for (let k = 0; k < 9; k++) at(new THREE.BoxGeometry(.9, .31, .32), mar, Wd / 2 + .55, fl + (k + .5) * .31, L / 2 - .4 - k * .3);       // a stone stair at one end
+  const nz = 7, zs = k => -L / 2 + .3 + k * (L - .6) / (nz - 1);
+  at(new THREE.BoxGeometry(Wd, .22, L), wood, 0, fl + H - .11, 0);                                                   // the timber deck
+  at(new THREE.BoxGeometry(Wd + .12, .3, L + .12), dark, 0, fl + H - .37, 0);                                       // the beam under it
+  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (let k = 0; k < nz; k++){                                       // slender columns, 7 a side, with bases and capitals
+    at(new THREE.CylinderGeometry(.1, .11, H - .7, 10), stone, dx, fl + .35 + (H - .7) / 2, zs(k));
+    at(new THREE.BoxGeometry(.3, .16, .3), stone, dx, fl + .08, zs(k)); at(new THREE.BoxGeometry(.3, .16, .3), stone, dx, fl + H - .55, zs(k)); }
+  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (let k = 0; k < nz - 1; k++) at(new THREE.BoxGeometry(.14, .12, (L - .6) / (nz - 1) - .15), dark, dx, fl + H - .65, (zs(k) + zs(k + 1)) / 2);   // lintels between the columns
+  for (const dx of [-Wd / 2 + .06, Wd / 2 - .06]){ at(new THREE.BoxGeometry(.1, .08, L), wood, dx, fl + H + .85, 0);
+    for (let k = 0; k <= 20; k++) at(new THREE.CylinderGeometry(.035, .035, .8, 6), wood, dx, fl + H + .4, -L / 2 + .1 + k * (L - .2) / 20); }   // a plain turned rail
+  for (const dz of [-L / 2 + .06, L / 2 - .06]){ at(new THREE.BoxGeometry(Wd, .08, .1), wood, 0, fl + H + .85, dz); }
+  for (const dz of [-L / 2 + .06, L / 2 - .06]) for (let k = 0; k <= 5; k++) at(new THREE.CylinderGeometry(.035, .035, .8, 6), wood, -Wd / 2 + .06 + k * (Wd - .12) / 5, fl + H + .4, dz);
+  for (let k = 0; k < 9; k++) at(new THREE.BoxGeometry(.7, .05, .05), wood, Wd / 2 + .5, fl + .3 + k * .32, L / 2 - .5 + k * .02);            // the wooden ladder's rungs
+  for (const dz of [-.33, .33]) at(new THREE.BoxGeometry(.05, H + .6, .05), wood, Wd / 2 + .52, fl + (H + .6) / 2 - .1, L / 2 - .5 + dz * 0);    // and its stiles
 }
 function buildReservoir(d){
   const F = d.fountain, fl = d.floor, x = F.x - 4.3, z = F.z + 6.6, stoneM = flat(0xcdc6b2, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide);
