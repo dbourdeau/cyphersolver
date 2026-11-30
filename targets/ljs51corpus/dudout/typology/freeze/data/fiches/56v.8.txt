@@ -1,0 +1,22 @@
+# UNITÉ 56v.8
+
+## Record chains_all.json : 56v.8
+- style: "same family as 56r.13: ٤, ٧, ٨, ﻫ on a stem, flat bar with hook, U with bar, 'كس', double triangle, sin-curve, ے; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 56v l.6-7: فكتبته وكتبت تحته هذا المترجم وارسلته الى بين يديه الشريفتين وهو جوابه لكنه من نظمي وكنت صدرت به [?] = 'I wrote it out and wrote under it this cipher and sent it ...; it is its answer, but of my own composition'; after it l.11: فحله مع قلته وغرابته وليس فيه سوى الفين وارسله وهو = 'he solved it despite its brevity and strangeness, there being only two alifs in it, and sent it, and it is'"
+- notes: "Worm hole at the left of l.1-2."
+- fit_check: "fits: 32 signs (segmenter, not recounted) vs 31 letters; 10 groups = 10 words. Two alifs (ما, ان), as the compiler says."
+- answered: "yes"
+- plaintext.text: "نديمك في كل وقت جذل ومستنصر بك ما ان خذل"
+- style de la chaîne citée 56r.13: "cursive letter-like signs: ﻫ on a stem, flat bar with hook, ٤, U with bar, sin-curve, kaf-sin 'كس', double triangle 'ﻁﻁ', ے, ٣; dividers a dotted stem"
+
+## Ligne keys_eye/REPORT.md
+| 56v.8 | 31 | 31 | 31 | 18 | 9 | 100.0% / 100.0% (22 occ.) | n/a | consistent: one letter per shape, one shape per letter; 31 signs; same sign family as 56r.13, different alphabet |
+
+## keys_eye/56v.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 31
+- letters: 31
+- measures: {"signs_total": 31, "letters_total": 31, "words": 10, "groups": 10, "aligned_pairs": 31, "surplus_signs": 0, "dropped_letters": 0, "shapes": 18, "singleton_shapes": 9, "singletons": ["S11", "S13", "S14", "S15", "S16", "S18", "S2", "S6", "S9"], "repeated_occurrences": 22, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 31 signs = 31 letters, 10 groups = 10 words; one letter per shape, one shape per letter; two alifs (ما, ان), as the compiler says; record transcription confirmed"
+- notes: ["Rows 8-10 of image 0084_0117: 13 + 12 + 6 = 31 by eye (the record's 32 is the segmenter's, not recounted; l.10 has 6 signs, not 7).", "Same sign family as 56r.13 (كس, ΔΔ, ے with a looped head, S-hook, ﻓﺴ) but a different alphabet: كس is ص here (ك in 56r.13), ΔΔ is ر (ي there), the looped ے is ج (ب there), the S-hook ب (ف there), ﻓﺴ ا (ع there).", "و (comb with a long tail) and ذ (plain comb) are kept apart (cmp_w.png)."]

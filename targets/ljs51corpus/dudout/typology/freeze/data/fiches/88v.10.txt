@@ -1,0 +1,22 @@
+# UNITÉ 88v.10
+
+## Record chains_all.json : 88v.10
+- style: "Arabic-letter-like signs (lam, sin, flat ba'-tooth with a dot, 'ayn, ha', waw, a 8-shape) mixed with a box with a bar (the most frequent invented sign) and alif-strokes with one dot"
+- red_gloss: false
+- technique_note: "88v l.7-9: وامليت الشيخ شهاب الدين المترجم من محفوظي / هذا البيت في معرض فترجمه للمقر العلاي[ي] [?] اسبغ / الله ظلاله ('and I dictated to al-Shaykh Shihab al-Din al-Mutarjim from my memory this verse in [the course of ...], and he enciphered it for al-maqarr al-'Ala'i [?], may God extend his shade'; the first word reads وامليت, not وانشد). After the block, 88v l.13: فحله وارسله وهو ('he [the maqarr] solved it and sent it, and it is'). Catchword at the foot of 88v: مشعوف."
+- notes: "Plaintext found (89r l.1-2, after 'fa-hallahu wa-arsalahu wa-huwa' at the foot of 88v), but 89r l.2 is damaged by a hole (outside blocker: physical damage). A grey smudge crosses one divider on l.12."
+- fit_check: "approximately fits: 44 signs (range 42-45) vs about 44 letters; the first group (6 signs) matches مشعوفة (6). A sign-by-sign check was not possible: the second line of the plaintext is holed and the cipher's Arabic-like shapes do not map to the plaintext letters by their look (the signs are not the plaintext letters), so the group boundaries of l.10 cannot be fixed against words."
+- answered: "partial"
+- plaintext.text: "مشعوفة بخلاي لو اقول لها يوم العذير [?] اقالت / لسنة [?] انا [?] ...ر [?]"
+
+## Ligne keys_eye/REPORT.md
+| 88v.10 | 44 | 43 | 43 | 16 | 6 | 100.0% / 100.0% (38 occ.) | n/a | partly consistent: all repeated signs keep one value; the dotted cup in the final word has no second example. The damaged line gives ليلة الـ؟ـار. |
+
+## keys_eye/88v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 44
+- letters: 43
+- measures: {"signs_total": 44, "letters_total": 43, "aligned_pairs": 43, "shapes": 16, "singleton_shapes": 6, "repeated_occurrences": 38, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: all repeated signs keep one value; the dotted cup in the final word has no second example. The damaged line gives ليلة الـ؟ـار."
+- notes: "The right-to-left sign counts are 16, 17, 11. The apparent letters join in the خ-sign of بخلافي. The small crossed loop after ل ق out in the left margin of l.11 supplies the ا of لقالت; the last two signs continue on l.12. The next four signs are ل ي ل ه and the last five are ا ل [dotted cup] ا ر. A medial-radical dotted form of the plain cup = ع would give الغار, but the mark occurs only once and the damage removes the letter body. The dots of the previous العذير/الغدير are ambiguous. Retain the lacuna. The letters ة/ه and ى/ي are normalized."
+- fit_against_record_wording: {"notes": "بخلاي misses the caret = ف in the six-sign word. The first sign of لقالت matches ل in لو/لها, not ا. The damaged second line has two intact cipher groups of 4 and 5 signs. Its final singleton prevents confirmation of the complete word."}

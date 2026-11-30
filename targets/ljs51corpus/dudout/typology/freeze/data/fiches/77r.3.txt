@@ -1,0 +1,22 @@
+# UNITÉ 77r.3
+
+## Record chains_all.json : 77r.3
+- style: "'another pen' (a second alphabet for the same verse as 76v.6): small circle, V, ح-like hook, ط-like, 3/٣, Lambda, a comb with a flat top, a mim-like loop with a tail, 4/ه-like loops; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "76v l.11-13 and 77r l.1-2: ثم ترجمته بقلم اخر وغيرت لفظة ظلوم بعظيم وكتبته للمشار اليه اسبغ الله ظلاله وعرفه [?] ان امين الدين كتب لي ذلك واني حللته بحضور قاضي القضاة الحنفي في الحال وان الذي قصدته ليس بغلط بل ابدال لفظة بلفظة خوفا من التاويل وهذه ترجمته ('then I enciphered it in another pen and changed the word zalum to 'azim, and wrote it for the aforementioned ... and that what I meant is no error but the replacement of a word by a word for fear of misinterpretation; and this is its cipher'); after the block l.6: فحله وكسه [?] وارسله ('he solved it, ... and sent it')."
+- notes: "The middle word of the solver line l.6 reads وكسه (perhaps وكتبه). Clean block."
+- fit_check: "fits exactly: 38 signs vs 38 letters, 8 groups vs 8 words, group by group equal (4,3,2,4,6,6,6,7). ظلوم and عظيم have the same length, so the counts cannot tell the two versions apart; the sign alphabet differs from 76v.6 (no asterisk), as the compiler says."
+- answered: "yes"
+- plaintext.text: "ظفرت بخط من عظيم تعاظمت ظواهره للناظر المتيقظ"
+- style de la chaîne citée 76v.6: "short strokes and numeral-like forms: 3/٣, 4/ع-like hooks with strokes, 6, 9, a small circle, a d-shape, a waw-like loop, and an asterisk (two occurrences, in ظلوم and ظواهره: = waw); dividers a stroke with three dots above"
+
+## Ligne keys_eye/REPORT.md
+| 77r.3 | 38 | 38 | 38 | 15 | 5 | 97.0% / 100.0% (33 occ.) | n/a | partly consistent: consistent at skeleton level: the small circle is ظ throughout except in بخط where it is ط. |
+
+## keys_eye/77r.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 38
+- letters: 38
+- measures: {"signs_total": 38, "letters_total": 38, "aligned_pairs": 38, "shapes": 15, "singleton_shapes": 5, "repeated_occurrences": 33, "consistency_letter": 0.9696969696969697, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: consistent at skeleton level: the small circle is ظ throughout except in بخط where it is ط."
+- notes: "Read afresh in this alphabet. The fourth group is roof, bead, capped comb, forked stem (عظيم). A small circle supplies ظ throughout, also the final ط of بخط. The two adjacent sinuous ص-like signs on l.4 are the doubled ل of للناظر."

@@ -1,0 +1,23 @@
+# UNITÉ 68r.6
+
+## Record chains_all.json : 68r.6
+- style: "same alphabet as chain 67v.9 (ayn-like hook = alif, phi, =H = mim, double triangle = ta, Psi = ya, V-omega = nun, Pi, sweep, small circle = waw, U, ra-hook); dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "intro 68r l.5: ثم كتبت له احسن الله في الدنيا والاخرة حذو [?] ذلك وارسلته ('then I wrote to him ... after that pattern, and sent it'); after it l.10-11: وهما بيتان مشهوران في التشبيه من ابيات حسن / الاسل [?] فحلهما سريعا وهما ('they are two verses famous for their simile, from the verses of Hasan al-Asal [?]; he solved them quickly, and they are')"
+- notes: "The compiler's cipher of two well-known simile verses (the anemone like ruby banners on emerald lances). A worm track on l.9 and l.11."
+- fit_check: "fits: 54 signs vs 55 letters; 14 word groups = 14 words (اعلام runs over the line end). Every group matches its word except على (2 signs at the end of l.8 for 3 letters). Consistent values: =H = mim (محمر twice, اعلام, رماح, من), double triangle = ta (تصوب, تصعد, ياقوت), V-omega = nun (وكان, نشرن twice), small circle = waw (وكان, او, ياقوت), sweep = ra (نشرن, رماح, زبرجد), Psi = ya (الشقيق, ياقوت)."
+- answered: "yes"
+- plaintext.text: "وكان محمر الشقيق اذا تصوب او تصعد / اعلام ياقوت نشرن على رماح من زبرجد"
+- style de la chaîne citée 67v.9: "another alphabet: ayn-like hook on a stem (= alif, the most frequent), circle on a stem (phi, = mim), Psi (= qaf), triangle and double triangle, inverted triangle, =H, sweep, dumbbell hook, d-loop, 8-loop, ra-hook; dividers a stroke with three dots"
+
+## Ligne keys_eye/REPORT.md
+| 68r.6 | 55 | 55 | 55 | 20 | 5 | 100.0% / 100.0% (50 occ.) | n/a | consistent: 55 signs = 55 letters, 14 groups = 14 words, one letter per shape and one shape per letter (50/50 repeated); record confirmed; على has 3 signs (ع ل ي), not 2; the ن of من is under the worm track |
+
+## keys_eye/68r.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 55
+- letters: 55
+- measures: {"signs_total": 55, "letters_total": 55, "aligned_pairs": 55, "surplus_signs": 0, "dropped_letters": [], "shapes": 20, "singleton_shapes": 5, "singletons": ["S2", "S12", "S18", "S19", "S20"], "repeated_occurrences": 50, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ن": ["S4", "S18"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 55 signs = 55 letters, 14 groups = 14 words, one letter per shape and one shape per letter (50/50 repeated); record confirmed; على has 3 signs (ع ل ي), not 2; the ن of من is under the worm track"
+- notes: "Rows 6-9 of image 0084_0140: 14 + 15 + 15 + 11 = 55 by eye (record 54 = 14,15,14,11: it took على for 2 signs). Plain 1.3x half-line zooms, 2.2-2.3x on the line ends and the worm track. اعلام runs over the line end (ا ع | ل ا م). As in 67v.9 the ayn-head on a stem is two shapes: one tooth ا (9), two teeth ل (3: الشقيق, اعلام, على). The ن of من (l.9) is a sign under the worm track: ink fragments are seen at its place (x 1450-1490) between the م and the divider; it is counted and aligned as ن but labelled as its own shape (illegible). The ᗢ of تصوب has a dot below it (ب-like). Record transcription confirmed letter for letter."
+- fit_against_record_wording: {"record_text": "وكان محمر الشقيق اذا تصوب او تصعد اعلام ياقوت نشرن على رماح من زبرجد", "record_letters": 55, "cipher_form_letters": 55, "letters_matching_in_order": 55, "differences_cipher_vs_record": [], "record_words": 14}

@@ -1,0 +1,22 @@
+# UNITÉ 92v.9
+
+## Record chains_all.json : 92v.9
+- style: "Arabic-letter-like hooks and loops: a stroke (= fa'), double loop (= ya'), ha-like hook with a stem (= ha'), b-hook, C, X (= nun), Phi (= dad), lambda, small box"
+- red_gloss: false
+- technique_note: "92v l.6-8 (see 92r.10): والبيتان / العويصان الذين كان ترجمهما المخدومي العلاي اسبغ / الله ظلاله وارسلهما مما ('the two knotty verses which al-Makhdumi al-'Ala'i, may God extend his shade, had enciphered and sent are among ...'): the block is the maqarr's cipher sent to the compiler. After it, 93r l.2-5: فلما ابطات في حله ارسل [blank] النصف البيت / الاول ولكنه جميع ما فيه من الباء [?] في خمسة احرف / لم يتكرر منها سوى البا والواو والميم واما الالف والقاف / فلم يتكرر ا فحللته بعد صعوبه ('when I was slow to solve it he sent [me] the half [of] the first verse; but all of it is in five letters [?], of which only ba', waw and mim repeat; alif and qaf do not repeat; so I solved it after difficulty'). The repeated letter pattern fits the plaintext (a string of verbs فيـ...ـه)."
+- notes: "The plaintext stands on 93r after the compiler's account of the solving; the draft's identification is confirmed by the verb pattern. Not checked sign by sign; the sign labels in 'style' are approximate."
+- fit_check: "signs > letters by about 3 (77 vs 74, ratio 1.04). The verb string matches the cipher group for group: every group of l.11-13 and 93r l.1 has the pattern stroke + double-loop + ... + ha-hook (= في...ه) with 6 signs (فياخذه, فيرفعه, فيخفضه, فيدمغه, فيحطمه, فيخضمه) and 7 for فيزدرده; فيعتضده (7) runs over 92v l.10-11; بسامي (5) and an X-ending 5-group (القرن/الوزن) and ان (2) open the block. Mismatches: the group for the 4th word has 3+5 signs (written word read قرنثمه, 6 letters?) and the group for the last word of l.7 has 8 signs (written فيقتصك, 6): both words are doubtful in my reading of the plaintext."
+- answered: "yes"
+- plaintext.text: "بسامي القرن ان قرنثمه [?] فيعتضده / فياخذه فيرفعه فيخفضه فيقتصك [?] / فيدمغه فيحطمه فيخضمه فيزدرده"
+
+## Ligne keys_eye/REPORT.md
+| 92v.9 | 77 | 77 | 77 | 22 | 9 | 100.0% / 100.0% (68 occ.) | n/a | partly consistent: the signs resolve قرن تيممه and the final ـده of فيقتصده; a few singleton values depend on the verse. |
+
+## keys_eye/92v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 77
+- letters: 77
+- measures: {"signs_total": 77, "letters_total": 77, "aligned_pairs": 77, "shapes": 22, "singleton_shapes": 9, "repeated_occurrences": 68, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["S3", "S15"]}}
+- verdict: "partly consistent: the signs resolve قرن تيممه and the final ـده of فيقتصده; a few singleton values depend on the verse."
+- notes: "The double-lobed form occurs in every فيـ and twice in the first word, supporting يسامي. The dividers partition قرن (identical shapes at the end of القرن) and تيممه: the two middle forms are the mīm of يسامي and فيدمغه. The seven-sign فيقتصده ends with the dāl of فيدمغه and the common hāʾ. In فياخذه the long-footed alif differs from the stepped alif of the opening words."
+- fit_against_record_wording: "77 signs fit 77 letters after reading يسامي, قرن تيممه and فيقتصده. Positions 4–5 of the latter are a small bent stroke and a peaked arrow; the arrow’s ṣād value is contextual."

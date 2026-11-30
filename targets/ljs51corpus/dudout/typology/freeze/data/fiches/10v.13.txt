@@ -1,0 +1,21 @@
+# UNITÉ 10v.13
+
+## Record chains_all.json : 10v.13
+- style: "geometric simple signs: bars, loops, 'ل'/'ط'-like hooks, circles, boxes; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "11r l.2: 'فحله وكتبه بخطه السعيد وهو' (he solved it and wrote it in his fortunate hand; and it is). 11r l.4: 'وبالشرح كتب له اسبغ الله ظلاله' (and with the explanation [the key] he wrote to him, may God extend his shade) introduces the next block"
+- notes: "Chain crosses the page turn 10v to 11r. The solver here is 'he' (the patron), not the compiler."
+- fit_check: "signs > letters: about 37 signs vs 34 letters (+3), dividers+1 = 12 groups vs 9 words (+2); small mismatch, nearly fits (doubtful 'بلقا', 'عائد'/'عابد' variant); not forced."
+- answered: "yes"
+- plaintext.text: "هل زماني بلقا الاحباب عائد مل من سقمي طبيب"
+
+## Ligne keys_eye/REPORT.md
+| 10v.13 | 40 | 41 | 40 | 15 | 6 | 94.1% / 94.1% (34 occ.) | n/a | consistent: ring S7 = ي and the ئ seat; the verse goes on لي وعائد |
+
+## keys_eye/10v.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 40
+- letters: 41
+- measures: {"signs_total": 40, "letters_total": 41, "aligned_pairs": 40, "surplus_signs": 0, "dropped_letters": 1, "shapes": 15, "singleton_shapes": 6, "singletons": ["S1", "S3", "S10", "S13", "S14", "S15"], "repeated_occurrences": 34, "consistency_letter": 0.941, "consistency_skeleton": 0.941, "shapes_with_two_or_more_letters": {"S7": {"ي": 4, "ئ": 2}}, "letters_with_two_or_more_shapes": {}, "dividers": 10, "groups": 11, "words": 11}
+- verdict: "key consistent: 40 signs for 41 letters (one alif of الاحباب not written), 11 groups = 11 words; one letter per shape; the ring S7 serves ي and the hamza seat ئ (عائد twice); needs the plaintext completed with 'لي وعائد'"
+- notes: "Rows: 10v segmenter lines 12-13 (the record's folio lines 13-14) and 11r l.1. Measured 14+13+13 = 40 signs (record 37) and 10 dividers (record 11). Record errors: (1) the enciphered verse continues after طبيب with لي (S2 S7) and وعائد (S15 S11 S5 S7 S12, spelled as عائد in the first hemistich with و added): the 'interlinear وعابد' after the plaintext line is this وعائد, part of the verse, and the record's plaintext stops 7 letters short. The verse is هل زماني بلقا الأحباب عائد / ملّ من سقمي طبيب لي وعائد (عائد = 'returning' and 'one who visits the sick'), and 'وعابد' is a misreading of وعائد; (2) الاحباب has 6 signs: the second ا is not written (S5 S2 S10 S8 S5 S8 = ا ل ح ب ا ب). S10 (U, ح) has a small brown ring over it, a later addition, not counted as a sign. S4 (one-dot stem, م) is a sign, not a divider: it stands where م is wanted four times. A brown dot near S2 in بلقا and a dash beside the divider after عائد are stains."

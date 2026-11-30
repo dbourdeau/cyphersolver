@@ -1,0 +1,22 @@
+# UNITÉ 4r.9
+
+## Record chains_all.json : 4r.9
+- style: "numeral-like (٦ ٨ ٢ ٣), triangles, U, M, '=' , small circles; dotted-alif dividers; same sign set as 3v.12; no red"
+- red_gloss: false
+- technique_note: "4r l.12-13 right after the block: 'وعمل المعمى على صيغتين فحلله سريعا وارسله فسبحان من اعطاه الذهن العظيم' (and he made the riddle in two forms; he solved it quickly and sent it; glory to Him who gave him the great mind)"
+- notes: "Famous verse (Qays ibn Dharih / Majnun) quoted as the plaintext; the plaintext letter count given is for the verse proper (35), 'قالت' would add 4."
+- fit_check: "fits exactly: about 37 signs vs 37 letters of the verse proper (without 'قالت'); with 'قالت' the text would be 41 letters (-4). Dividers+1 = 10 groups vs 10 words (equal), so 'قالت' is probably not part of the enciphered text."
+- answered: "yes"
+- plaintext.text: "قالت وما حب الديار شغفن قلبي ولكن حب من سكن الديارا"
+- style de la chaîne citée 3v.12: "geometric simple signs: numeral-like (٢ ٣ ٦ ٨), triangles, U and M shapes, 'ΔΔ', bars, small circles; dotted-alif dividers; black ink, no red"
+
+## Ligne keys_eye/REPORT.md
+| 4r.9 | 37 | 37 | 37 | 17 | 7 | 100.0% / 100.0% (30 occ.) | n/a | consistent: the verse without قالت, 10 groups = 10 words; م has two shapes (S2, S16) |
+
+## keys_eye/4r.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 37
+- letters: 37
+- measures: {"signs_total": 37, "letters_total": 37, "aligned_pairs": 37, "surplus_signs": 0, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 7, "singletons": ["S2", "S10", "S11", "S12", "S14", "S16", "S17"], "repeated_occurrences": 30, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {"م": ["S2", "S16"]}, "dividers": 9, "groups": 10, "words": 10}
+- verdict: "key consistent: 37 signs = 37 letters of the verse without قالت, 10 groups = 10 words, one letter per shape; م has two shapes (S2 chevron in وما, S16 low comb in من)"
+- notes: "Rows: 4r l.9 (left part, after 'بسط الله ظلاله'), l.11, l.12, l.13 (right part, before 'وعمل المعمى'); folio lines = segmenter lines on image 0084_0012. 7+12+11+7 = 37 signs, 9 dividers (three-dot stems; l.12 and l.13 each open with one). A small ٤-like mark stands right after 'ظلاله' on l.9 before the first sign; it is drawn smaller and set apart, and is not counted as a sign (with it the count would exceed the verse). قالت is not enciphered (record's own reading confirmed). Both الديار and الديارا are spelled identically (S3 S6 S7 S8 S3 S9 [S3]); the first runs over the l.9/l.11 row end without a divider. S10 (tall comb, ش) and S16 (low comb, م) are distinct shapes, checked at 3x. S12 is a stem with one dot, not a divider (three dots)."

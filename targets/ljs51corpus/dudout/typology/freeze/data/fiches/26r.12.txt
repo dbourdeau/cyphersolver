@@ -1,0 +1,22 @@
+# UNITÉ 26r.12
+
+## Record chains_all.json : 26r.12
+- style: "numerals: Arabic-Indic digit shapes (2, 3, 4, 5 as a small ring, 6, 8, 9), a crossed 4 (like 'F'), H-bar, a comb/'sin' stroke and a double-arch; dotted stem dividers"
+- red_gloss: false
+- technique_note: "26r l.11: ومن ذلك ('and of that kind'); 26v l.6: fa-halaltuhu sari'an wa-huwa = 'I solved it quickly, and it is'"
+- notes: "Line numbers follow the segmenter (26r has 13 lines: cipher 1-7, formula 8, verse 9-10, heading 11, this block 12-13). The small ring signs (6 of them) are the digit 5, kept as signs. Last word of the verse read الوابه, not secure (word after وفدت)."
+- fit_check: "signs > letters: segmenter 88, corrected by eye 83 (the segmenter splits several dotted dividers into a stroke 'sign' plus dots: 26r l.12, 26v l.1, l.3, l.4) vs 76 letters (1.09); dividers 25 vs 24 words: word structure fits. The 7 surplus signs are real on the overlay (not splits); hypothesis: some letters written with two numerals (abjad-type values above 9), or the doubtful last word (الوابه) is misread. Not forced."
+- answered: "yes"
+- plaintext.text: "ما دون بابك لي باب الوذ به ولا سواك لنا مثوى ولا طلب / يا خير من سمعت اذن به ورات عين ومن وفدت الوابه [?]"
+
+## Ligne keys_eye/REPORT.md
+| 26r.12 | 81 | 81 | 81 | 19 | 4 | 100.0% / 100.0% (77 occ.) | n/a | consistent; last words ابوابه العرب (record الوابه); numeral shapes, plain substitution |
+
+## keys_eye/26r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 81
+- letters: 81
+- measures: {"signs_total": 81, "letters_total": 81, "words": 25, "groups": 25, "aligned_pairs": 81, "surplus_signs": 0, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 4, "singletons": ["S13", "S14", "S15", "S19"], "repeated_occurrences": 77, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 81 signs = 81 letters once the plaintext is read from the master (ابوابه العرب), 77/77 repeated occurrences, 19 shapes for 19 letters, no homophones, no two-sign letters."
+- notes: ["Text as enciphered and as the clear text on 26v l.7-9 has it: ما دون بابك لي باب الوذ به ولا سواك لنا مثوى ولا طلب / يا خير من سمعت اذن به ورات عين ومن وفدت ابوابه العرب. The record reads the last word الوابه [?] and misses العرب, which is written below 26v l.9 as the overflow of the rhyme (-ab, as طلب); its 76 letters are 81.", "Numeral-shaped signs, but a plain substitution, not abjad values: ٩ = ا, ٣ = و, ٨ = د, ٢-like T = م, ٥ ring = ي, ٦ = ر.", "Counts by eye: 26r l.12 13, l.13 14; 26v l.1 13, l.2 11, l.3 11, l.4 13, l.5 6 = 81 (record by eye 83; segmenter 88). 25 groups = 25 words. Against the record's wording: 5 surplus signs (the 'surplus' the record hypothesised as two-numeral letters is العرب)."]
+- fit_against_record_wording: {"signs_total": 81, "letters_total": 76, "words": 24, "groups": 25, "aligned_pairs": 76, "surplus_signs": 5, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 4, "singletons": ["S13", "S14", "S15", "S19"], "repeated_occurrences": 72, "consistency_letter": 0.986, "consistency_skeleton": 0.986, "letters_with_two_or_more_shapes": {}}

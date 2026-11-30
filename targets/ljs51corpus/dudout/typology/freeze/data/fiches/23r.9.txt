@@ -1,0 +1,22 @@
+# UNITÉ 23r.9
+
+## Record chains_all.json : 23r.9
+- style: "wave-shaped and small closed-loop signs (m-like triple waves, rings, U-forms, small numerals 2/5/7), dotted stem dividers 2-5 per line"
+- red_gloss: false
+- technique_note: "23r l.8: wa-kataba lak [?] = 'and he wrote to you'; 23v l.6: fa-halaltuha sari'an li-suhulatiha wa-hiya li-l-Buhturi = 'I solved it quickly because of its ease, and it is by al-Buhturi' [the verses]"
+- notes: "Block is 23r l.9-13 (68 signs) and 23v l.1-5 (64 signs, l.5 short); 10 lines. The page-pass numbered it 23r l.9-13 and 23v l.1-5: confirmed. Line numbers on 23v follow the segmenter, which counts the small inserted words واهي السبب as a line of their own. Plaintext: three verse hemistichs-lines ascribed by the compiler to al-Buhturi ('love of the family of the Messenger of God first, that I am of the noblest Arabs second, and no doubt thirdly that the profession of letters (harfat al-adab) befell me'); first word of the first line (ends in a ya-tail, probably في) not secure, 'حب' (l.9 first word) and 'واهي' as written. Next block (23v l.12-13, 'a man of Mosul wrote to us as a test') is a separate chain."
+- fit_check: "signs > letters (132 vs 123, ratio 1.10); word groups 28 vs plaintext words 30: close (+/-2). The surplus of about 10 percent is the same as in 13r.11, 13v.10, 18r.11 and 19r.7 (blocks with dotted dividers); no two-sign rule is stated by the compiler. Hypotheses: segmenter splits of two-part signs; first word of l.7 not read, so letters are a lower bound of 1-2. Not forced."
+- answered: "yes"
+- plaintext.text: "ي[?] الثلاث اللواتي لو اصيب بهن رضوى لاصبح منها واهي السبب / حب لال رسول الله اولة وثانيا انني من اكرم العرب / ولا اشك ولا ارتاب ثالثه بانني ادركتني حرفة الادب"
+
+## Ligne keys_eye/REPORT.md
+| 23r.9 | 125 | 125 | 125 | 22 | 4 | 99.2% / 100.0% (121 occ.) | n/a | consistent: 125 = 125; first word بي, بها, حبي (cipher and clear text) |
+
+## keys_eye/23r.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 125
+- letters: 125
+- measures: {"signs_total": 125, "letters_total": 125, "words": 30, "groups": 31, "aligned_pairs": 125, "surplus_signs": 0, "dropped_letters": 0, "shapes": 22, "singleton_shapes": 4, "singletons": ["Bd", "Cq", "F", "Sh"], "repeated_occurrences": 121, "consistency_letter": 0.992, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["o", "Bd"], "ه": ["Bx", "Dl"], "ر": ["El", "Eq"]}}
+- verdict: "key consistent: 125 signs = 125 letters of the three verses as enciphered, 31 groups for 30 words; 120 of 121 repeated-shape occurrences on their majority letter (99.2%, skeleton 100%: the ψ sign is ص twice and ض once). Simple substitution with two shapes for ر (El, Eq), two for ه (box for ه, the lying triangle for ة), and one blob for ا."
+- notes: ["Text as enciphered: بي الثلاث اللواتي لو اصيب بها رضوى لاصبح منها واهي السبب / حبي لال رسول الله اولة وثانيا انني من اكرم العرب / ولا اشك ولا ارتاب ثالثة بانني ادركتني حرفة الادب (al-Buhturi, per the compiler).", "Departures from the record's reading: the first word is بي (the record has ي[?]; the clear text on 23v l.7 starts with a ba-tooth); بهن -> بها; حب -> حبي. All three are what the clear text on 23v shows on a re-read of the overview, and what the cipher writes.", "Against the record's wording: 98.3% / 99.2% with 2 surplus signs.", "Counts by eye: 23r l.9-13 = 15, 12, 13, 14, 14; 23v l.1-5 = 14, 12, 15, 11, 5 (125; the record's 132 is the segmenter's). A dot cluster on 23r l.11 between منها and واهي is read as a divider, not a sign.", "The ة of اولة, ثالثة, حرفة has its own shape (Dl), distinct from ه (Bx) in بها, منها, واهي, الله: the encipherer kept ta marbuta apart."]
+- fit_against_record_wording: {"signs_total": 125, "letters_total": 123, "words": 30, "groups": 31, "aligned_pairs": 123, "surplus_signs": 2, "dropped_letters": 0, "shapes": 22, "singleton_shapes": 4, "singletons": ["Bd", "Cq", "F", "Sh"], "repeated_occurrences": 119, "consistency_letter": 0.983, "consistency_skeleton": 0.992, "letters_with_two_or_more_shapes": {"ا": ["o", "Bd"], "ه": ["Bx", "Dl"], "ر": ["El", "Eq"]}}

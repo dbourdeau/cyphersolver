@@ -1,0 +1,21 @@
+# UNITÉ 57r.2
+
+## Record chains_all.json : 57r.2
+- style: "cursive letter-like signs: double-lam 'لل', ﻫ-loop, K, m-arch, sin 'س', 'ط'-hook, H-bar, کا, ﺻ; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 56v l.13 - 57r l.1: وكتبت اليه ... اتى على الله شانه وقد نويت [?] امرا لم يكن (the compiler's own cipher); after it l.5-8: فحله ونبه على انني غلطت وجعلت الشين صيغتين ونبه على انه فهم قصدي [?] بقوله فبصدق وان كان فيه مني بعض اساءة ادب ولكن ما يفهمها كل احد فكتبته = 'he solved it and pointed out that I erred and made the shin two forms, and that he understood my intent by «fa-bi-sidq» ... and he wrote it'; l.10-11: the fa ought to be a waw (والفاء ينبغي ان تكون واوا)"
+- notes: "The page-pass draft took l.8-9 as a reply, not the solution; the count and the solver's remarks (shin, fa of فبصدق) make it the plaintext. Worm hole right margin l.2."
+- fit_check: "fits: 39 signs (segmenter, not recounted) vs 38 letters; about 9 groups vs 9 words. The compiler's admitted slip (shin in two shapes: حاشاك, كاشح) is in the text."
+- answered: "yes"
+- plaintext.text: "حاشاك ان يثنيك عني كاشح فبصدق وعدك يطمين ضميري"
+
+## Ligne keys_eye/REPORT.md
+| 57r.2 | 38 | 38 | 38 | 20 | 12 | 100.0% / 100.0% (26 occ.) | n/a | consistent; ش two shapes (the compiler's admitted slip), ي two; 38 signs; record confirmed (يطمين) |
+
+## keys_eye/57r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 38
+- letters: 38
+- measures: {"signs_total": 38, "letters_total": 38, "words": 9, "groups": 9, "aligned_pairs": 38, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 12, "singletons": ["S10", "S11", "S12", "S13", "S15", "S16", "S17", "S19", "S20", "S3", "S6", "S7"], "repeated_occurrences": 26, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ش": ["S3", "S10"], "ي": ["S6", "S8"]}}
+- verdict: "consistent: 38 signs = 38 letters, 9 groups = 9 words; one letter per shape; ش two shapes (m-arch in حاشاك, 工 in كاشح: the compiler's admitted slip), ي two (V-loop once, peaked loop x6); record transcription confirmed (يطمين as written)"
+- notes: ["Rows 2-4 of image 0084_0118: 12 + 12 + 14 = 38 by eye (record 39, segmenter, not recounted; it gives 13 and 12 for l.2-3).", "The first ي of يثنيك is a V with a loop (z2l.png); every other ي (6) is the small peaked loop. Possibly one design drawn large; kept as two shapes.", "ض is the ص-loop (م elsewhere) with three dots above it: kept as its own shape; ص is the ﻠ-cup and ف the looped ے."]

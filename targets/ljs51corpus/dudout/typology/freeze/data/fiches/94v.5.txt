@@ -1,0 +1,22 @@
+# UNITÉ 94v.5
+
+## Record chains_all.json : 94v.5
+- style: "Arabic letter shapes used as signs (they do not stand for themselves): lam-alif ligature (= ya'), nun-tooth, ha-loop, sin, waw, ya-tail, 5, a box with a bar, H"
+- red_gloss: false
+- technique_note: "94v l.1-4: وظن احسن الله اليه انني غلطت في [?] فكتبها فقال / ومعناه حسن وهذا مما استعملته في الشعر فحذف الكلمة / يدل عليها سياق الكلام لقد بين يعود كما كان المحالات [?] / او ان ثم كتبت له اسبغ الله ظلاله من قصيدة لي فيه قديما ('then I wrote to him ... from an old ode of mine about him'). In the block, at the left end of l.6 and of l.9, a dotted leader runs to the note ان شا تركه ('if he wishes, he leaves it out'): the groups of l.6 (خاضع منيب) and l.9 (حبهم وحفظ) are optional. After the block, l.11: فحله سريعا وكتبه وشطب على الزيادة في الوسط هكذا ('he solved it quickly, wrote it, and struck out the addition in the middle, thus'); 95r l.1-3: وهي اذا حذف الوسط قريت هكذا / بمن [?] عبيد لهم بعهدهم واثق / باني ما حلت عن ودادهم الصادق; 95r l.4: ولكنه كتب عوض خاضع ضارع ... (the solver wrote ضارع for خاضع: ضارع is written above خاضع on 94v l.12)."
+- notes: "A block with optional groups (the solver deletes the 'middle' to get the short form). l.5 group boundaries not confirmed sign by sign."
+- fit_check: "signs > letters: 61 vs 57 for the full form as written on 94v. The cipher's group sizes (l.6 4+4 and l.9 4+4 = the optional pairs خاضع منيب and حبهم وحفظ; l.7 6 + 1|3 = بعهدهم واثق; l.8 4,2,3,2 = باني ما حلت عن; l.10 6,6 = ودادهم الصادق) show that the enciphered text has لهم after عبيدهم and بعهدهم (6) for written بعدهم (5), as in the short form on 95r: ممن عبيدهم لهم خاضع منيب بعهدهم واثق / باني ما حلت عن حبهم وحفظ ودادهم الصادق = 61 letters = 61 signs. (Correction on re-reading 95r: the short form reads عبيد لهم and ودادهم; the cipher groups of l.5 (eye 4,4,4) are then ممن عبيدهم لهم or a near form, not confirmed.)"
+- answered: "yes"
+- plaintext.text: "ممن عبيد لهم خاضع [ضارع above] منيب بعدهم واثق / باني ما حلت عن حبهم وحفظ ودادهم الصادق"
+
+## Ligne keys_eye/REPORT.md
+| 94v.5 | 60 | 60 | 60 | 19 | 7 | 100.0% / 100.0% (53 occ.) | n/a | consistent: the first group gives يمين, with four shapes independently assigned in the remainder. |
+
+## keys_eye/94v.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 60
+- letters: 60
+- measures: {"signs_total": 60, "letters_total": 60, "aligned_pairs": 60, "shapes": 19, "singleton_shapes": 7, "repeated_occurrences": 53, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: the first group gives يمين, with four shapes independently assigned in the remainder."
+- notes: "First line has eleven signs in groups of four, four and three. First and third are the crossed loop (yāʾ of باني and منيب); second is a dotted cup (mīm of ما); fourth is H (nūn of عن). Read يمين عبيد لهم, “an oath of a humble servant to them.” The full optional pairs are present. بعهدهم has six signs including both hāʾs."
+- fit_against_record_wording: "60 signs = 60 letters after يمين replaces the record’s ممن and بعهدهم replaces بعدهم. First line 11, not 12; no appended ـهم in عبيد."

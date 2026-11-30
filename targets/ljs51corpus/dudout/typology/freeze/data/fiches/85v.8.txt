@@ -1,0 +1,22 @@
+# UNITÉ 85v.8
+
+## Record chains_all.json : 85v.8
+- style: "cursive invented glyphs: a (= alif), l-hook (= lam), two-legged m (= mim), triple-hump m (= nun), < (= jim), xi/epsilon (= ya), balance/trident sign (= 'ayn), 4 (= sin), w-hook (= waw), flag (= sad), triangle-on-bar (= ta'), 8 (= fa'), S (= dhal), long-tailed rho (= ha'), fish (= kha'), shield with dot (= ha')"
+- red_gloss: false
+- technique_note: "85v l.6-7: وكتبت له اسبغ الله ظلاله من نظم تقي الدين محمد بن جعفر الحسيني رحمه الله عملا بقول القايل [?] لعلية بنت المهدي ('and I wrote to him, may God extend his shade, from the verse of Taqi al-Din Muhammad b. Ja'far al-Husayni, God have mercy on him, acting on the saying of the sayer [?] by 'Ulayya bint al-Mahdi'). LAQAB: read at 4x on the master as tooth + raised loop + final ya, undotted (ٮٯى) = تقي; there is no initial mim loop and no ha' hook, so not محيي. The quoted saying stands in the right margin, written upwards: اذا لم يكن في الحب سخط ولا رضى فاين حلاوات [?] الرسايل والكتب [?] (the verse attributed to 'Ulayya bint al-Mahdi; margin read only roughly). 86r l.3 then announces the next block: وكتبت تخميسها من نظم المذكور."
+- notes: "The plaintext is on the next page (86r l.1-2), directly before 'wa-katabtu takhmisaha' of the next block. Clean except small worm holes on l.10-12 that do not touch signs."
+- fit_check: "fits: 70 signs vs 69 letters (33 + 36); the one surplus sign is the ya of the cipher form لساني. Read through by eye: a = ا, l = ل, two-legged m = م (مجال twice, الكلام, وصمت, منيع, ما), triple hump = ن, 4 = س (وسيع, لسان, ونفس), w-hook = و, balance = ع (وسيع, منيع, تعز, يعتز, خضوع), triangle-on-bar = ت (وصمت, تهان, تعز, يعتز), rho = ه (تهان, بها). 18 groups against 18 words, but not one to one: no divider between يعتز and بها (one group of 7), and a divider after the kha' of خضوع (faint, 1 | 3); الشريف and بها run over line ends. Cipher forms: لسان has 5 signs (the fifth is the epsilon = ya: cipher لساني); the sign 6 stands for ر in الشريف and ز in يعتز (same skeleton), and ي has three shapes (epsilon, xi, T+xi)."
+- answered: "yes"
+- plaintext.text: "مجال الكلام مجال وسيع وصمت لسان حصن منيع / ونفس الشريف اذا ما تهان تعز ولا يعتريها خضوع"
+
+## Ligne keys_eye/REPORT.md
+| 85v.8 | 70 | 70 | 70 | 22 | 9 | 100.0% / 100.0% (61 occ.) | n/a | consistent: the signs support يعتريها continuously, with the capped coil of ر and the bent foot of ي, as in الشريف. |
+
+## keys_eye/85v.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 70
+- letters: 70
+- measures: {"signs_total": 70, "letters_total": 70, "aligned_pairs": 70, "shapes": 22, "singleton_shapes": 9, "repeated_occurrences": 61, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ف": ["S14", "S17"]}}
+- verdict: "consistent: the signs support يعتريها continuously, with the capped coil of ر and the bent foot of ي, as in الشريف."
+- notes: "The extra fifth sign of لساني agrees with ي in وسيع. The final tiny cup after خ on l.13 is uncertain as a divider; treated as a divider here. The angular 2 (ض) follows it. The two forms of ف differ in the upper loop."
+- fit_against_record_wording: {"record_letters": 69, "aligned_pairs": 69, "notes": "The record writes لسان. The cipher writes لساني."}

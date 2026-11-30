@@ -1,0 +1,22 @@
+# UNITÉ 30r.4
+
+## Record chains_all.json : 30r.4
+- style: "Arabic-letter-like signs: a very frequent U/lam-like cup (about one sign in five), kaf/'<', ayn, 8-loop, 3, sin and long sin, ta with dots, fa, mim, waw-curl, V-bar, double triangle, crossed T, small ring; dotted stem dividers often touching the U sign"
+- red_gloss: false
+- technique_note: "30r l.1-3: wa-kataba l-shaykh Shihab al-Din al-mutarjim aydan saj'atayn ahaduhuma li wa-l-ukhra li-l-maqarr al-sharif al-'ali al-'Ala'i basata llahu zilalahu = 'shaykh Shihab al-Din the cipherer also wrote two rhymed pieces, one for me and the other for his excellency al-Ala'i'; 30r l.12: fa-halaltu dhalika bi-hudurihi sari'an li-suhulatihi wa-huwa = 'I solved that in his presence quickly because of its ease, and it is'; 30v l.3-6: wa-amma l-makhdumi l-'Ala'i ... fa-innahu lam yaktub al-abyat wa-innama kataba lana l-mutarjim bi-khattihi l-sa'id: mawlana l-shaykh min wasat Najd la min al-aknaf, fa-'alima annahu qad hallaha = 'as for my lord al-Ala'i, he did not write out the verses; the cipherer wrote for us in his hand \"our lord the shaykh is from the middle of Najd, not from its outskirts\", so it was known that he had solved it' (al-Ala'i answered the pun instead of writing the solution)"
+- notes: "signs_per_line: ll.4-10 from the segmenter, l.11 by eye; signs_total is the sum of those (121); the by-eye total is 112. The plaintext is the three rhymed lines (-add/-ajd), a bawdy pun on aknaf Najd; the second saj' piece (for al-Ala'i) seems to be the one al-Ala'i answered with the Najd line (30v l.5) - the text does not give a separate cipher for it on these pages, unless it is 30v.7."
+- fit_check: "signs > letters, near fit: by eye 112 signs vs 109 letters (1.03), 23 dividers (about 24 groups) vs 24 words: fits on words. Segmenter: its line 3 is the Arabic line بسط الله ظلاله (6 'signs', not cipher), it classes the last cipher line (page l.11, 11 signs by eye) as Arabic, it misses 7 dividers on ll.6-7 (counted as signs or merged into the U sign) and splits two-part ligature-like signs (U+ayn) in places. The 3 surplus are within my counting error on this dense page (U+ayn pairs and a long double-loop sign on l.11 counted as two)."
+- answered: "yes"
+- plaintext.text: "وجاريه حسبناها غلاما بفتره مقله ونشاط قد / راها الشيخ فانبعث قواه وعاد الى الشباب المستجد / واتبع ردفها نظرا فقالت اظن الشيخ من اكناف نجد"
+
+## Ligne keys_eye/REPORT.md
+| 30r.4 | 111 | 111 | 111 | 25 | 6 | 100.0% / 100.0% (105 occ.) | n/a | consistent; فانبعثت as enciphered; ق two shapes |
+
+## keys_eye/30r.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 111
+- letters: 111
+- measures: {"signs_total": 111, "letters_total": 111, "words": 24, "groups": 23, "aligned_pairs": 111, "surplus_signs": 0, "dropped_letters": 0, "shapes": 25, "singleton_shapes": 6, "singletons": ["S11", "S18", "S19", "S23", "S25", "S7"], "repeated_occurrences": 105, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ق": ["S16", "S19"]}}
+- verdict: "key consistent: 111 signs = 111 letters with فانبعثت as enciphered, 105/105 repeated occurrences one letter per shape; ق has two shapes (double triangle 3x, a single triangle with a tail in قد)."
+- notes: ["Text as enciphered: وجاريه حسبناها غلاما بفتره مقله ونشاط قد / راها الشيخ فانبعثت قواه وعاد الى الشباب المستجد / واتبع ردفها نظرا فقالت اظن الشيخ من اكناف نجد. The cipher has فانبعثت (feminine with the plural قواه): seven signs, the last the ت sign Nn as in بفتره, المستجد, واتبع, فقالت. Against the record's wording (فانبعث): 111 signs vs 110 letters.", "The record's letter count (109) is short: its plaintext has 110 letters as normalised (حسبناها 7, الشباب 6, المستجد 7).", "Counts by eye: 19, 14, 14, 17, 14, 11, 12, 10 = 111 (record by eye 112; segmenter 121). 23 dividers for the 23 word ends inside the text. The U sign is ا, 24 times (about one sign in five, as the record notes); the long double-loop sign on l.11 (dumbbell) is one sign, ك of اكناف.", "This key is used below to test 30v.7 (see 30v.7.json)."]
+- fit_against_record_wording: {"signs_total": 111, "letters_total": 110, "words": 24, "groups": 23, "aligned_pairs": 110, "surplus_signs": 1, "dropped_letters": 0, "shapes": 25, "singleton_shapes": 6, "singletons": ["S11", "S18", "S19", "S23", "S25", "S7"], "repeated_occurrences": 104, "consistency_letter": 0.99, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ق": ["S16", "S19"], "ع": ["S23", "S22"]}}

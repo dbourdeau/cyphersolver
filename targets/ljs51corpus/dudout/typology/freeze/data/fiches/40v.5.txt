@@ -1,0 +1,21 @@
+# UNITÉ 40v.5
+
+## Record chains_all.json : 40v.5
+- style: "numeral- and letter-like signs: gamma/Ɣ (alif, the commonest), '=' double bar (mim), small ring (ya), dotted ring (ayn), 3 (dal), r-hook (waw), l-hook (lam), plain stroke (zay; not a divider), H (fa), 4 (dad), M (ha), Y (nun), Lambda (ra), arrow-triangle (ba), < (tha), comb (sin), C-hook (kaf); dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 40v l.3-4: وكتب الشيخ شهاب الدين المترجم للمخدوم المشار اليه اسبغ الله ظلاله من نظمه; after it 40v l.11: فحله وهو = 'he solved it, and it is'"
+- notes: "On the master the last word reads like رحما and من الله is joined (مزالله); the cipher's 5-sign group with the ya-ring gives رحيما. وراينا is written with two dotted teeth. Page-pass draft corrected (وراينا عدوك المهموما; ما زال برا رحيما). A small paper defect on l.9 near the left end is not a sign. Segmenter: run for image 85 not used (counts by eye)."
+- fit_check: "fits exactly: 73 signs by eye = 73 letters; 20 word groups = 20 words, every group equal to its word length (3,3,4,4,5,6,4,8 / 2,2,3,2,4,4,2,4,2,3,3,5). Simple substitution, one sign per letter; the key is visible from the alignment (e.g. Ɣ=ا, '='=م, ring=ي, dotted ring=ع, 3=د, r-hook=و, stroke=ز, H=ف, Y=ن, Lambda=ر, M=ه)."
+- answered: "yes"
+- plaintext.text: "زدت عزا وزدت فضلا عميما وراينا عدوك المهموما / ثم لا زلت في نعيم وسعد من الله ما زال برا رحيما"
+
+## Ligne keys_eye/REPORT.md
+| 40v.5 | 72 | 73 | 72 | 19 | 6 | 100.0% / 100.0% (66 occ.) | n/a | consistent, one letter per shape, no homophones; الله written with one ل |
+
+## keys_eye/40v.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 73
+- measures: {"signs_total": 72, "letters_total": 73, "words": 20, "groups": 20, "aligned_pairs": 72, "surplus_signs": 0, "dropped_letters": 1, "shapes": 19, "singleton_shapes": 6, "singletons": ["S14", "S16", "S17", "S18", "S19", "S8"], "repeated_occurrences": 66, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 72 signs for 73 letters, 20 groups = 20 words, one letter per shape over all 66 repeated occurrences (100% / 100%), no homophones; الله is written with one ل (3 signs: ا ل ه)."
+- notes: ["Counts by eye 14, 12, 13, 12, 10, 11 = 72 (record 73): 40v l.9 has 10 signs; the الله group is Ɣ, l-hook, M (one lam, as if the shadda were not doubled), and the light paper defect after it is not a sign.", "The stroke sign (ز) is told from the divider by its dots: one or two dots against the divider's three. The r-hook (و: a round hook) and the l-hook (ل: a notched hook) are separate shapes and never cross (cmp_wl.png).", "The record's plaintext and its key are confirmed: رحيما (ring = ي in the 5-sign group), وراينا, المهموما."]

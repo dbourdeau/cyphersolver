@@ -1,0 +1,22 @@
+# UNITÉ 83v.12
+
+## Record chains_all.json : 83v.12
+- style: "Latin/Greek-capital-like signs: A with a loop (= alif), N (= nun), T (= ra), a 4/Я shape (= ta), I (= ya), K (= kaf), M (= mim), B (= ba), lambda (= lam), 3 (= ha), O (= sin), H (= dal), Pi, E with a lozenge (= waw); dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "83v l.11: وكتب له ايضا في ذلك ادلال المملوك الصادق المحبة على المالك [?] ('and he also wrote to him on that, the presumption of the mamluk true in love upon the master'). After the block 84r l.5: وارسلته وهو. 84r l.8-11 (Shihab al-Din's report that the master took it amiss, and the compiler's answer that he meant only ajnas, craft and familiarity) comments on it."
+- notes: "Crack across 83v l.12-13. The proverb اليأس احدى الراحتين ends the second verse."
+- fit_check: "signs < letters (72 vs 76, ratio 0.95); 17 groups vs 17 words, group by group equal for وكنت اظن اني بانتماي اليك انال (4,3,3,7,4,4), الراحتين (8), وما (3, over the line end), ذنبي سوى حبي (4,3,3), الياس (5), الراحتين (8). Cipher forms one letter shorter: ملا as مل (2), رضاكم as 4 (no sign for dad between ra and alif), فقلنا as فقلت (4: the fourth sign is the ta-sign of وكنت, بانتماي, الراحتين), احدى as حدى (3). Sign values agree throughout (A = alif, N = nun, I = ya, K = kaf in وكنت and اليك, T = ra in الراحتين twice and رضاكم)."
+- answered: "yes"
+- plaintext.text: "وكنت اظن اني بانتماي اليك انال ملا الراحتين / وما ذنبي سوى حبي رضاكم فقلنا [?] الياس احدى [?] الراحتين"
+
+## Ligne keys_eye/REPORT.md
+| 83v.12 | 74 | 74 | 74 | 18 | 6 | 100.0% / 100.0% (68 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/83v.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 74
+- letters: 74
+- measures: {"signs_total": 74, "letters_total": 74, "aligned_pairs": 74, "shapes": 18, "singleton_shapes": 6, "repeated_occurrences": 68, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "On 84r.1, the group before الراحتين has two signs مل; the copy has ملا. Initial diamond and adjoining comb are a single composite glyph; the same combination supplies و in وما and سوي. The last sign of احدي is a small, low capital-I shape closely set beside the preceding H but separate, confirmed against the independent I-shapes for ي. The four signs before الياس give فقلت. No red gloss."
+- fit_against_record_wording: {"note": "The cipher gives مل in place of ملا and فقلت in place of the tentative فقلنا."}

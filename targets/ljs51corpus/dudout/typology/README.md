@@ -13,6 +13,26 @@ here is the classification of the whole volume and its comparison with the treat
 - **B columns** are hand-coded from per-document fact sheets, following a coding grid frozen before any coding (hash
   posted on #1023): system, lam-alif, hamza, the difficulty the compiler declares, the encipherer, whether the compiler
   comments on the technique, and whether the cipher departs from the written plaintext.
+- Two rows were corrected after the freeze (99r.10 and 1v.3, both SKELETON -> SIMPLE); see "Changelog" below.
+
+Files:
+- `freeze/`: the 215 frozen files and `MANIFEST_v1.sha256` (sha256 b569138d..., posted on #1023): `PREREG.md`,
+  `GRILLE.md` (grid v1), `CONSIGNE-CODEURS.md`, `data/units_207.json`, `data/echantillon_30.json`, `data/fiches/`
+  (207 fact sheets), `scripts/fiches.py`, `scripts/kappa.py`, `scripts/freeze.py`. The local folder was called `gel/`
+  at freeze time; the manifest paths are relative to the manifest, so the rename does not change any hash. The frozen
+  French files still say `gel/` in their text. Check: `python3 -I freeze/scripts/freeze.py verify freeze/MANIFEST_v1.sha256`.
+- `scripts/auto.py`: computes the A columns. **It is not in the manifest and was not frozen.** It is committed
+  unchanged, as run on 28 Nov.
+- `codeur_A.tsv`, `codeur_B.tsv`, `KAPPA.txt`: the blind coders' sheets and the kappas
+  (`python3 -I freeze/scripts/kappa.py codeur_A.tsv codeur_B.tsv` gives the kappa and A-B agreement columns; the last
+  two columns of `KAPPA.txt`, my coding against A and B, need my coding sheet as a third argument). The two corrected
+  rows are not in the sample, so the kappas are unchanged.
+
+To rebuild the fact sheets and the A columns from `targets/ljs51corpus` at d8ac608093, both scripts read the key JSONs
+from a folder named `ke` (a copy of `keys_eye/` at freeze time): from `targets/ljs51corpus`, `ln -s keys_eye ke`, then
+`python3 -I dudout/typology/freeze/scripts/fiches.py . dudout/typology/freeze/data/units_207.json <out>` (207 sheets,
+identical to `freeze/data/fiches/`) and `python3 -I dudout/typology/scripts/auto.py . dudout/typology/freeze/data/units_207.json`
+(A columns, byte-identical to our run).
 
 ## Reliability
 
@@ -31,23 +51,29 @@ started. This was the only measurement.
 | B7 cipher differs from written plaintext | 0.911 | 29/30 | 0.90 / 0.87 |
 
 All seven dimensions pass, with three caveats:
-- The sample has no SKELETON, NO_KEY, tree or maqlub document. The B1 skeleton count (20) is therefore not validated.
+- The sample has no SKELETON, NO_KEY, tree or maqlub document. The B1 skeleton count (18) is therefore not validated.
 - B2 and B3 are mostly ND in the sample, and their kappa rests on 4 and 5 coded cases.
 - The 207-row B coding is mine. It was not done blind, and it agrees 87-100% with the blind coders.
 
 ## Findings (descriptive)
 
-- 207 ciphers, 15,203 signs, median 73 signs and 20 shapes. Systems: simple substitution 109, substitution with flagged
-  homophones 68, substitution that merges letters of one skeleton 20 (13r.11 ب/ي; 68v.13 12 shapes for 13 dotted letters;
-  99r.10 one sign per rasm group throughout), tashifi 1 (14v.7), tree script 1 (63v), maqlub 1 (102v.11), no key 7.
-  The tashifi of 14v.7 is the end of a range of partial skeleton ciphers, not a one-off.
+- 207 ciphers, 15,203 signs, median 73 signs and 20 shapes. Systems: simple substitution 111, substitution with flagged
+  homophones 68, substitution with at least one sign shared by letters of one skeleton 18 (13r.11 ب/ي; 68v.13 12
+  shapes for 13 dotted letters; 7r.5, 7r.12 and 54v.1 have a single such stray), tashifi 1 (14v.7), tree script 1 (63v),
+  maqlub 1 (102v.11), no key 7. The 18 are those whose key file says so; mechanically (A4), 33 keys have at least one
+  shape that writes two letters of one skeleton. None of them merges the skeleton throughout: 14v.7 stands alone as a
+  full tashifi, and the partial cases range from one stray sign to 12r.8 (four such shapes).
+- NO_KEY (1r.2, 3v.12, 12v.8, 12v.11, 22v.9, 30v.7, 98v.10) is a grid category: no key file establishes a key. It is
+  not the list of open ciphers in `NOTES.md` ("Remaining gaps"): it includes 22v.9 and leaves out 88v.10, which has a key
+  for 43 of its 44 signs.
 - 107 keys have at least one letter with two shapes, mostly one letter (54). The compiler calls several such cases slips
   (50v.1, 57r.2, 64r.3, 69r.12): a stray homophone is often an accident, not a system.
 - Of 492 shapes that the key files describe by an Arabic letter ("ط-like"), 69 (14%) take that letter: letter-shaped
   signs are mostly decoys, with a minority derived from the plain letter (as Daniel noted under "Shared alphabets?").
 - Lam-alif as one sign is noted six times (10v.1, 22r.1, 22v.9, 42v.3, 103v.11, 105v.6). At 103v.11 the compiler adds
   that it is "not the rule". Hamza is noted as not written 17 times, and as written (usually with its seat) 10 times.
-- Pieces the compiler calls hard are shorter (median 55.5 signs against 73) and have no more shapes or homophones. The
+- Pieces the compiler calls hard (24) are shorter than the other 183 (median 55.5 signs against 74) and have no more
+  shapes (median 17.5 against 20) or homophones (0.5 letters with two shapes on average, against 1.1). The
   difficulty is in the text, and the compiler hardens his own plaintexts against exactly the solving cues of the
   treatises: no definite article (55r.7, 55v.5, 65r.5, 70v.11), only dotted letters (68v.13), five two-letter words
   (41r.3), few distinct letters (53r.3), dropped letters or added ones (3r.7, 51r.10, 105v.6), optional groups (94v.5).
@@ -59,7 +85,9 @@ All seven dimensions pass, with three caveats:
 
 ## Against Qalqashandi, *Subh al-a'sha* 9:229-231 (after Ibn al-Durayhim)
 
-Read in OpenITI `0821Qalqashandi.SubhAcsha.Shamela0009429-ara1`, PageV09P229-235.
+Read in OpenITI `0821Qalqashandi.SubhAcsha.Shamela0009429-ara1`, PageV09P229-235. Qalqashandi's list of kinds is
+already summarised in `prior_art_2.md` (section 3, lines 130-134, with the observation that he leaves out the qalam
+mushajjar); the table below only sets that list against the 207 documents.
 
 | Qalqashandi's kind | LJS 51 |
 |---|---|
@@ -77,3 +105,20 @@ shifts.
 
 Miftah: only what `prior_art_2.md` cites (Mrayati et al., Arabic vol. 1, 1987). The English *Arabic Origins of
 Cryptology* vol. 3 was not seen; that is a limit of this comparison.
+
+## Changelog
+
+- 30 Nov 2026, after Daniel Bourdeau's review (#1051). Two rows of `typology.tsv` changed after the freeze; no frozen file
+  was touched (`freeze.py verify` still passes on b569138d...).
+  - 99r.10: B1 SKELETON -> SIMPLE. `keys_eye/99r.10.json` has 22 shapes, letter consistency 1.0, no shape with two
+    letters, and the verdict "consistent: dāl and dhāl differ by the internal dot". The grid reads the verdict first,
+    which gives SIMPLE. The SKELETON code came from the chain record's older `style` line ("one per rasm group"), which
+    the key file corrects; it was forced by hand in my coding script. Reported by Daniel.
+  - 1v.3: B1 SKELETON -> SIMPLE. Found while checking 99r.10: the verdict is "every shape one letter", and the only
+    "skeleton-level" item in its REPORT line is a red-gloss variant (ح for خ), not a shared sign. My keyword rule caught
+    that phrase.
+  - Counts: B1 simple 109 -> 111, skeleton 20 -> 18. Neither row is in the 30-document sample, so the kappas and
+    agreement figures do not change.
+  - Wording: the skeleton class is relabelled "at least one shared sign"; NO_KEY is distinguished from the open
+    ciphers of `NOTES.md`; the hard pieces are compared with the other 183, not with all 207; the frozen files and
+    `auto.py` are committed.

@@ -1,0 +1,22 @@
+# UNITÉ 25v.4
+
+## Record chains_all.json : 25v.4
+- style: "angular invented signs: X, K, triangle, I-bar, comb (E on its side with a hook), ring-with-bar, '8'-loop, small 'mim'-like hooks; dotted stem dividers"
+- red_gloss: false
+- technique_note: "25v l.4 opens with the Arabic words ومن ذلك ('and of that kind') before the first signs; 25v l.11: fa-halaltu dhalika li-suhulatihi wa-huwa = 'I solved that because of its ease, and it is'"
+- notes: "Block 7 lines, last line short. Clean page, light show-through."
+- fit_check: "segmenter 81 includes the 4 pieces of the Arabic heading ومن ذلك on l.4 and 2 dotted dividers taken as signs (l.8, l.9); corrected by eye 75 signs vs 72 letters (1.04) and about 20 dividers vs 19 words: fits on words, 3 surplus signs (one overlap on l.6, where a small 3-like sign sits in the bowl of an ayn-like sign, may be one sign or two)."
+- answered: "yes"
+- plaintext.text: "قصدتك حين ضاق الامر لما رايت الدهر انشب مخلبيه / علمت ان غيرك ليس يرجى وانك كهف من ياوي اليه"
+
+## Ligne keys_eye/REPORT.md
+| 25v.4 | 72 | 73 | 72 | 24 | 10 | 100.0% / 100.0% (62 occ.) | n/a | consistent; cipher has بان for ان; انشب in 3 signs; word-initial ي shape |
+
+## keys_eye/25v.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 73
+- measures: {"signs_total": 72, "letters_total": 73, "words": 19, "groups": 19, "aligned_pairs": 72, "surplus_signs": 0, "dropped_letters": 1, "shapes": 24, "singleton_shapes": 10, "singletons": ["S15", "S17", "S18", "S19", "S2", "S20", "S22", "S24", "S6", "S9"], "repeated_occurrences": 62, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ي": ["S7", "S21"], "ن": ["S8", "S15"]}}
+- verdict: "key consistent: 72 signs for 73 letters as enciphered, 62/62 repeated occurrences one letter per shape; ي has a word-initial shape (Gl, in يرجى and ياوي) beside the usual one (Bk); انشب is written with three signs (ش or ن not written separately: the π-with-hook sign may stand for نش); the cipher has بان for the record's ان."
+- notes: ["Text as enciphered: قصدتك حين ضاق الامر لما رايت الدهر انشب مخلبيه / علمت بان غيرك ليس يرجى وانك كهف من ياوي اليه. The second hemistich's ان is enciphered بان (the group runs ب ا | ن across the line end, I X / Dl, with the same ب, ا and ن signs as elsewhere).", "انشب: X, Pi2, I. ن is elsewhere Dl (four times) and Pi2 carries a ے-like curl over a π: the alignment puts Pi2 on ن and records ش as dropped; it may be one sign for نش, or ش with ن dropped. Not forced.", "Counts by eye: 8, 11, 13, 11, 12, 10, 7 = 72 (record by eye 75; the segmenter's 81 included the heading ومن ذلك). 19 groups = 19 words. Against the record's wording: 72 signs vs 72 letters with one surplus/dropped pair at بان.", "The ي shapes look positional: Gl begins words (يرجى, ياوي), Bk stands inside and at the end (حين, رايت, مخلبيه, غيرك, ليس, يرجى, ياوي, اليه)."]
+- fit_against_record_wording: {"signs_total": 72, "letters_total": 72, "words": 19, "groups": 19, "aligned_pairs": 71, "surplus_signs": 1, "dropped_letters": 1, "shapes": 24, "singleton_shapes": 10, "singletons": ["S15", "S17", "S18", "S19", "S2", "S20", "S22", "S24", "S6", "S9"], "repeated_occurrences": 61, "consistency_letter": 0.984, "consistency_skeleton": 0.984, "letters_with_two_or_more_shapes": {"ي": ["S7", "S21"], "ن": ["S8", "S15"]}}

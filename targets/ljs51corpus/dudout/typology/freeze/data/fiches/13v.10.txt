@@ -1,0 +1,22 @@
+# UNITÉ 13v.10
+
+## Record chains_all.json : 13v.10
+- style: "angular signs: hash/double-bar forms, K-like, chevrons, small hooks; dotted divider stem, about 3 per line"
+- red_gloss: false
+- technique_note: "13v l.9: wa-katabtu lahu wa-qad 'azamtu 'ala l-safar in sha'a llah = 'and I wrote to him when I had made up my mind to travel'; 14r l.4: fa-halla dhalika sari'an li-suhulatihi wa-huwa = 'I solved that quickly because of its ease, and it is'"
+- notes: "Block runs 13v l.10-13 and 14r l.1-3 (7 lines, last line short). Segmenter reads 13v l.11 as 14 signs with 1 divider (merged groups). Plaintext is a 2-hemistich praise line to the patron; 14r l.7-13 is a different item (a riddle poem received by the compiler), not the answer. Plaintext read clearly on the master; \"جد لي\" is written joined in one stroke."
+- fit_check: "signs > letters (77 vs 71, ratio 1.08); word groups 22 vs plaintext words 20 (within 2): fits on words. The surplus is about the same as on 13r.11 (segmenter splits and/or 'jidli' read as two words). Not forced."
+- answered: "yes"
+- plaintext.text: "يا من له كل الموالي عبيد وبره في كل يوم يزيد / جد لي برسوم على عادتي بعودي الشام نخيل البريد"
+
+## Ligne keys_eye/REPORT.md
+| 13v.10 | 72 | 72 | 72 | 20 | 9 | 100.0% / 100.0% (63 occ.) | n/a | consistent: 72 = 72, one letter per shape; plaintext needs بمرسوم and بخيل (cipher) |
+
+## keys_eye/13v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 72
+- measures: {"signs_total": 72, "letters_total": 72, "words": 20, "groups": 20, "aligned_pairs": 72, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 9, "singletons": ["CHr", "F", "J", "KH", "N", "S", "SH", "T", "Z"], "repeated_occurrences": 63, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ع": ["CH", "CHr"]}}
+- verdict: "key consistent: 72 signs = 72 letters, 20 groups = 20 words with every group length equal to its word; one letter per shape, 63 of 63 repeated occurrences. Needs two plaintext changes, both supported by the cipher: برسوم -> بمرسوم and نخيل -> بخيل. Simple substitution, one shape per letter except ع (chevron, once turned the other way)."
+- notes: ["Text as enciphered: يا من له كل الموالي عبيد وبره في كل يوم يزيد / جد لي بمرسوم على عادتي بعودي الشام بخيل البريد ('grant me a decree, as is my custom, on my return to Syria with the post horses').", "بمرسوم: the cipher has B M R S W M (6 signs); the master on 14r l.6 can be read بمرسوم (the record has برسوم). بخيل: the cipher's first sign is the fan (ب in عبيد, وبره, بمرسوم, بعودي, البريد), so بخيل البريد 'with the post horses', not نخيل; the dot on the master is ambiguous.", "Against the record's wording (71 letters): 1 surplus sign (the م of بمرسوم) and one fan for ن; 98.4% letter, 100% skeleton.", "Counts by eye: 13v l.10-13 = 11, 12, 11, 10; 14r l.1-3 = 13, 11, 5 (72). The record's 77 came from the segmenter (13v l.11 as 14 signs with 1 divider). Dividers: 20 groups, one at every word end (جدلي is enciphered as two groups, جد | لي)."]
+- fit_against_record_wording: {"signs_total": 72, "letters_total": 71, "words": 20, "groups": 20, "aligned_pairs": 71, "surplus_signs": 1, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 9, "singletons": ["CHr", "F", "J", "KH", "N", "S", "SH", "T", "Z"], "repeated_occurrences": 62, "consistency_letter": 0.984, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ع": ["CH", "CHr"]}}

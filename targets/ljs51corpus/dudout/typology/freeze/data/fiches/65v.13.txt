@@ -1,0 +1,23 @@
+# UNITÉ 65v.13
+
+## Record chains_all.json : 65v.13
+- style: "same round-headed alphabet as chain 65v.2 (d-loop on a stem, triple arch, hook-o, 6-hook, theta, sin-wave, sweep, T, ^, Y on a bar), but with other values (the triple arch is ta here, jim there)"
+- red_gloss: false
+- technique_note: "65v l.11-12: فكتبتها وكتبت تحتها ببيتين قديمين مشهورين من ابيات / المفتاح وارسلت ذلك ('I wrote it out and wrote under it two old, well-known verses from the verses of al-Miftah, and sent that'); after it 66r l.6: فحلهما سريعا وارسلهما وهما ('he solved them quickly and sent them, and they are')"
+- notes: "A small sign group (a divider and an 8-shaped sign) in the outer margin beside 66r l.3; not counted, possibly a correction. The draft took the first line (65v l.13) for a repeat of the start of 65v l.2: the first signs are similar because قالت and تزوجت share letters, not a repeat."
+- fit_check: "fits: 76 signs vs 77 letters; 20 word groups = 20 words (الجوى runs over the line end without a divider). Group by group: قالت لترب معها | منكرة لوقفني هذا | الذي نراه من قالت | فتى, then متيم with 3 signs (d-loop, arch, d-loop = م ت م: the ya is not enciphered), يشكو, الجوى, then قالت بمن x3; the key is consistent (hook-ayn = alif in قالت, هذا, الذي, نراه; d-loop = mim in من, بمن, متيم; theta = dhal in هذا, الذي)."
+- answered: "yes"
+- plaintext.text: "قالت لترب معها منكرة لوقفني [?] هذا الذي نراه من / قالت فتى متيم يشكو الجوى قالت بمن قالت بمن قالت بمن"
+- style de la chaîne citée 65v.2: "round-headed signs: d-loop on a stem (most frequent), triple arch (like Arabic م with a peak), b-hook, 4-hook, crossed double bar, theta-like barred circle, sin-wave, sweep, ^, T, Y on a bar, loop+V; dividers a stroke with three dots. A different alphabet from ff. 61r-65r."
+
+## Ligne keys_eye/REPORT.md
+| 65v.13 | 77 | 76 | 76 | 18 | 5 | 100.0% / 100.0% (71 occ.) | n/a | consistent: 77 signs (one surplus) for 76 letters, 20 groups = 20 words, one letter per shape (71/71 repeated); لوقفني is لوقفتي in the cipher (triple arch = ت); ي of متيم not enciphered; ف has two shapes (فتى, لوقفتي) |
+
+## keys_eye/65v.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 77
+- letters: 76
+- measures: {"signs_total": 77, "letters_total": 76, "aligned_pairs": 76, "surplus_signs": 1, "dropped_letters": [{"word": "متيم", "letter": "ي", "note": "3 signs م ت م, as the record notes: the ya is not enciphered"}], "shapes": 18, "singleton_shapes": 5, "singletons": ["S8", "S13", "S16", "S17", "S18"], "repeated_occurrences": 71, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ف": ["S13", "S16"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 77 signs (one surplus) for 76 letters, 20 groups = 20 words, one letter per shape (71/71 repeated); لوقفني is لوقفتي in the cipher (triple arch = ت); ي of متيم not enciphered; ف has two shapes (فتى, لوقفتي)"
+- notes: "Rows 65v l.13 (image 0084_0135) and 66r l.1-5 (image 0084_0136): 12 + 14 + 14 + 14 + 13 + 10 = 77, as the record (its count includes the Λ at the end of 66r l.3). Plain 1.3-1.4x half-line zooms, 2-3x on look-alikes. الجوى runs over the line end: ا ل ج at the end of 66r l.3, و ى at the start of l.4. After ج, at the left end of l.3 (x 640) stands a Λ (= ي elsewhere) and beside it (x 580) a blotted 8-shaped sign: a false start, crossed out; the Λ is kept as a surplus sign, the blotted sign is not counted (this is the \"small sign group beside 66r l.3\" of the record). Keyed as enciphered: لوقفني -> لوقفتي (its fifth sign is the triple arch, ت in قالت x5, لترب, فتى, متيم; ن is the 6-loop in منكرة, من, بمن x3): قالت لترب معها منكرة لوقفتي (\"disapproving of my standing\"). The 9-loop is ق (6), the closed-head ε alif (10), the lam-waw ل (9), and the T و (3)."
+- fit_against_record_wording: {"record_text": "قالت لترب معها منكرة لوقفني هذا الذي نراه من قالت فتى متيم يشكو الجوى قالت بمن قالت بمن قالت بمن", "record_letters": 77, "cipher_form_letters": 76, "letters_matching_in_order": 75, "differences_cipher_vs_record": [["replace", "ت", "ن"], ["insert", "", "ي"]], "record_words": 20}

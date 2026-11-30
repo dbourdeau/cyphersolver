@@ -1,0 +1,22 @@
+# UNITÉ 84r.12
+
+## Record chains_all.json : 84r.12
+- style: "boxy signs: boxes with bars (⊟, ⊕), H, U-cups, a cup on a stem (Ф-like), a slashed hook, m-shape, Λ, T, a pin, a triple comb (three small combs on a base), an arrow-cup; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "84r l.8-11: ذكر الشيخ شهاب الدين ان المخدوم حصل له ابراغ [?] وقال رضانا يبغي ان لا يحصل له شي قال فقلت له والله ما قصد الا الاجناس والصنعة والانبساط فقال صدقت وتبسم وكتبت له في ذلك حتى اطلعه [?] بنشرح وعلم ان القصد الانبساط لا غير ('Shihab al-Din reported that the master was displeased ...; I said: by God he meant only paronomasia, craft and familiarity; he said: you are right, and smiled. And I wrote to him about that ... so that he knew the intent was familiarity only'). 84v l.6 ends وهو."
+- notes: "The narrative at 84v l.11-13 continues on 85r l.1-4 and introduces the next chain (85r l.5, verse of al-Sharif Shihab al-Din, muwaqqi' al-dast), which starts outside these pages."
+- fit_check: "fits: 92 signs vs 93 letters; 23 groups vs 23 words. Group by group equal except وجودك 4 signs (5 letters), قلبي 5 (4), جميل 3 (4); the line-end letters standing at the left edge are needed for بجنابك (6), ما/اعطيتني (2, 7) to come out."
+- answered: "yes"
+- plaintext.text: "حلمك وجودك ويمنك [?] في النهى مشهور ومن يلذ / بجنابك لم يزل منصور / اني تركت قلبي سيدي مكسور طلبت منك جميل / ما اعطيتني عصفور"
+
+## Ligne keys_eye/REPORT.md
+| 84r.12 | 93 | 93 | 93 | 24 | 5 | 97.7% / 97.7% (88 occ.) | n/a | partly consistent: two letter assignments in اني conflict with otherwise regular shape values; all other groups have a consistent reading. |
+
+## keys_eye/84r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 93
+- letters: 93
+- measures: {"signs_total": 93, "letters_total": 93, "aligned_pairs": 93, "shapes": 24, "singleton_shapes": 5, "repeated_occurrences": 88, "consistency_letter": 0.9772727272727273, "consistency_skeleton": 0.9772727272727273, "letters_with_two_or_more_shapes": {"ل": ["S2", "S21"], "ن": ["S3", "S13"], "ا": ["S12", "S13"]}}
+- verdict: "partly consistent: two letter assignments in اني conflict with otherwise regular shape values; all other groups have a consistent reading."
+- notes: "On 84r.12 a barred box with a raised correction mark sits by itself in the far left margin, matching the locator between ج and د of وجودك. Its sign is placed at that point in the logical sequence. The next word is وبيتك. The clear copy and cipher give قليبي (five signs) and جمل (three), the latter in the contrast with عصفور. At the start of the second half, the three shapes for the clear-text اني are the capped double bowl, capital H and trident. The first two diverge from their regular values ن and م; both are sharply inked. No red gloss."
+- fit_against_record_wording: {"note": "The cipher includes the marginal و; وبيتك, قليبي and جمل differ from the record."}

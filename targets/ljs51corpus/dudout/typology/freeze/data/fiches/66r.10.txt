@@ -1,0 +1,22 @@
+# UNITÉ 66r.10
+
+## Record chains_all.json : 66r.10
+- style: "a third alphabet: flat bowls (sin-like cup), T, inverted T, =H, triangle on a bar, theta, Pi, V, 3-shape, 4-hook, 8-loop, triple arch, small circle, U; dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "66r l.9: ثم كتبت له بيتين دوبيت مشهورين قديمين ('then I wrote him two verses, a dubayt, well known and old'); after it 66v l.2-7: فحلهما ولم يكتبهما بل كتب بخطه السعيد تحت المترجم / يا مولانا اعزك الله اثبت لنا قضيته حتى نقبل الوصية / نحن والله على الارض لبيضا لا سمرا ولا بيضا / فلينظر لي حسن هذه العبارة وما تحتها من المعاني / والتوجيهات فاسال الله ان يمتع بسعادته وان يديم عليه / نعمه الظاهرة والباطنة والسلام ('he solved them but did not write them out; instead he wrote in his blessed hand under the cipher: O our lord, may God strengthen you, establish his case for us so that we may accept the advice; by God we are on the ground for white ones, neither brown nor white ... see the beauty of this phrasing and the meanings and turns under it ...')"
+- notes: "A crack crosses the right half of 66r l.10. The master did not write the solution; the compiler gives it himself."
+- fit_check: "fits: 72 signs vs 73 letters; 19 word groups = 19 words (لسانه runs over the line end without a divider). Every group matches its word in length except اندبلت (6 letters, 5 signs: the cipher has ذبلت or ندبلت). The key holds: sin-cup = alif (ما, اذا, لسانه, فاه), 3-shape = ha at word end (تهواه, غشاه, عيناه, لسانه, فاه), V = fa (في, فاه)."
+- answered: "yes"
+- plaintext.text: "ما اطيب ما يكون من تهواه في حضنك والنعاس قد غشاه / اوصيك اذا اندبلت [?] عيناه امتص [?] لسانه وقبل فاه"
+
+## Ligne keys_eye/REPORT.md
+| 66r.10 | 72 | 72 | 72 | 22 | 6 | 100.0% / 100.0% (66 occ.) | n/a | consistent: 72 signs = 72 letters, 19 groups = 19 words, one letter per shape and one shape per letter (66/66 repeated); the record's doubtful اندبلت is enciphered ت ذ ب ل ت (تذبلت, i.e. the verb ذبل "to languish"); امتص confirmed |
+
+## keys_eye/66r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 72
+- measures: {"signs_total": 72, "letters_total": 72, "aligned_pairs": 72, "surplus_signs": 0, "dropped_letters": [], "shapes": 22, "singleton_shapes": 6, "singletons": ["S3", "S12", "S13", "S18", "S19", "S20"], "repeated_occurrences": 66, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 72 signs = 72 letters, 19 groups = 19 words, one letter per shape and one shape per letter (66/66 repeated); the record's doubtful اندبلت is enciphered ت ذ ب ل ت (تذبلت, i.e. the verb ذبل \"to languish\"); امتص confirmed"
+- notes: "Rows 66r l.10-13 (image 0084_0136) and 66v l.1 (image 0084_0137): 14 + 18 + 14 + 16 + 10 = 72, as the record; لسانه runs over the page turn (ل س | ا ن ه). Plain 1.3-1.4x half-line zooms, 2.2-2.5x on look-alikes. Every sign takes one letter: the sin-cup is alif (14), the 3-shape ه (6), the 8-loop ن (6), the circle م (4), Π ت (4). The doubtful word: 5 signs, Π ൻ + ᘐ Π, which the key reads ت ذ ب ل ت: the root is ذبل (languish, of the eyes: اذا ذبلت عيناه), with ت where the record has ان (the clear text is unclear between اندبلت and انذبلت). Keyed as تذبلت; the key has no ambiguity there (Π is ت in تهواه and امتص, the triple arch ذ in اذا, the cross ب in اطيب and وقبل, ᘐ ل in والنعاس, لسانه, وقبل). The loop-on-a-stem signs are three shapes by their side stroke: plain curve ق (قد, وقبل), teeth to the right غ, teeth to the left ش. The bar of the ب has the upright above it only in اطيب and through it in تذبلت and وقبل: one shape."
+- fit_against_record_wording: {"record_text": "ما اطيب ما يكون من تهواه في حضنك والنعاس قد غشاه اوصيك اذا اندبلت عيناه امتص لسانه وقبل فاه", "record_letters": 73, "cipher_form_letters": 72, "letters_matching_in_order": 70, "differences_cipher_vs_record": [["replace", "تذ", "اند"]], "record_words": 19}
