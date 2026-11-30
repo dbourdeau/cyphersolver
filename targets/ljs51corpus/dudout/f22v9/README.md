@@ -2,7 +2,7 @@
 
 Contribution by dudout (Brice Dudout, with Claude). Images: University of Pennsylvania, LJS 51, OPenn (Penn IIIF, 2343 px; f. 22v = canvas 50, f. 23r = canvas 51).
 
-**Both directions failed the frozen criterion.** The frozen criterion was missed, but there is a clear signal above the controls in the primary test. No key is claimed.
+**Both directions failed the frozen criterion; the primary margin was met.** The primary score (0.692) is below the 0.85 threshold, and the inverse (0.488) misses both the threshold and the +0.30 margin. This is not the PREREG's "capped" case, which is reserved for one test passing and the other failing. There is a clear signal above the controls in the primary test. No key is claimed.
 
 ## Prior work
 
@@ -26,7 +26,7 @@ Contribution by dudout (Brice Dudout, with Claude). Images: University of Pennsy
 
 The primary decode of signs 41-81 is `انبﻻمارا?ال?اامل?ب?وال?ومعندو?ولذالك?دنذر`. The compiler's text is `لبنيﻻخبارالشاملشوقوالصومعندوصولذلكقدنذر`.
 
-In the primary test the score beats all 200 controls by more than 0.30, showing that the map learned on one half predicts the other better than the shuffled controls. However, 40 training signs do not reach the 0.85 threshold. The PREREG declared this power limit in advance: on synthetic data of the same size, a true key reached 0.85 in only 3 of 10 trials.
+In the primary test the score beats all 200 controls by more than 0.30, showing only that a map learned on one half predicts the other half above chance (the control shuffles the training plaintext). It does not show that the plaintext is the right text or how close the cipher is to a plain substitution. However, 40 training signs do not reach the 0.85 threshold. The PREREG declared this power limit in advance: on synthetic data of the same size, a true key reached 0.85 in only 3 of 10 trials.
 
 ## Exploratory observations after the measurement (whole text, NOT validated)
 
@@ -35,7 +35,7 @@ Both halves have now been measured, so nothing below can be tested again on this
 - **Class S1 (the dotted hook with a descending tail) is a hamza sign.** It falls on أثبتك (sign 31), أعتذر (36) and الشآم (53, ء before alif S10). It also starts both copies of the first word (signs 1 and 41), where the compiler writes ل. This fits the compiler's note on 23r l.2-3, "the hamza is other than the alif". It also suggests that the cipher's word may be أبني and not لبني; we leave that open.
 - **ذلك is enciphered twice as ذالك**, with an extra alif sign S10 (signs 25-28 and 73-76). This is a plene spelling, and a candidate for the "error" the compiler mentions ("وقد خبط فيه").
 - **The teeth letters share signs.** S3 covers ب ي ن و, and S6 covers ت ث ن. Over the repeated classes, the alignment's consistency is 0.795 at letter level and 0.877 at skeleton level, against Daniel's 0.40 / 0.453. This is a self-fit, which inflates it.
-- **Reading sheet (Daniel's 95% rule):** 10 of 21 words are sure, 4 probable, 1 restored and 6 unresolved, so the rule is far from met. No reading is claimed beyond the compiler's own plaintext.
+- **Reading sheet (Daniel's 95% rule):** 10 of 21 words are sure, 4 probable, 1 restored and 6 unresolved, so the rule is far from met. The sheet is a self-fit (key learnt on all 81 signs). Under the 25 Nov rule, the places the arbiter settled are probable, not sure: L1.12, L2.11, L4.2, L4.3/4, L5.4, L6.2, L6.6. That moves ذلك and نذر out of "sure". No reading is claimed beyond the compiler's own plaintext.
 
 ## Files
 
@@ -43,3 +43,4 @@ Both halves have now been measured, so nothing below can be tested again on this
 - `PREREG_v1.md` (in French), `procedure.py`, `MANIFEST_v1.sha256`: the frozen material.
 - `measurement/result.json`: the measurement, with all 200 control scores for each test.
 - `measurement/post_*`: the exploratory analysis made after the measurement.
+- `NOTE_2026-11-30_review.md`: corrections after Daniel's review (freeze time in `arbitrage.txt`, PREREG paths). The hashed files are unchanged.
