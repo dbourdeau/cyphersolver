@@ -358,6 +358,10 @@ const __t0 = performance.now();
 
 // merge every static mesh that shares a parent, a material and shadow flags into one draw call
 const CELL = +new URLSearchParams(location.search).get('cell') || 1e6;   // metres per merge cell. Default: one cell, i.e. fewest draw calls. At about 20k triangles draw calls cost more than triangles on weak GPUs; ?cell=45 trades 2x the calls for half the triangles in close views
+// plain-colour meshes share one vertex-coloured material per side, so they merge into a handful of draw calls instead of one per colour
+const vcMats = new Map();
+const vcMat = side => { if (!vcMats.has(side)) vcMats.set(side, mk({color: 0xffffff, roughness: .9, side, vertexColors: true})); return vcMats.get(side); };
+const isPlain = m => m && !Array.isArray(m) && m.isMaterial && !m.map && !m.transparent && m.color && (m.isMeshStandardMaterial || m.isMeshLambertMaterial) && !m.vertexColors;
 async function optimize(only){
   const parents = only || [scene, roofGroup].filter(Boolean);
   for (const par of parents){
@@ -365,17 +369,20 @@ async function optimize(only){
     for (const o of [...par.children]){
       if (!o.isMesh || o.userData.keep) continue;
       o.updateMatrix(); o.geometry.computeBoundingBox(); const ctr = new THREE.Vector3(); o.geometry.boundingBox.getCenter(ctr).applyMatrix4(o.matrix);
-      const k = o.material.uuid + '|' + o.castShadow + '|' + o.receiveShadow + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.x / CELL)) + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.z / CELL));   // per area, so frustum culling still works
+      const plain = isPlain(o.material), k = (plain ? 'vc|' + o.material.side : o.material.uuid) + '|' + o.castShadow + '|' + o.receiveShadow + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.x / CELL)) + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.z / CELL));   // per area, so frustum culling still works
       if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(o);
     }
     for (const list of buckets.values()){
       if (list.length < 2) continue;
       await tick();                                       // one merge per task
+      const vc = isPlain(list[0].material);
       const geos = list.map(o => { o.updateMatrix(); const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()); g.applyMatrix4(o.matrix);
-        for (const a of Object.keys(g.attributes)) if (!['position','normal','uv'].includes(a)) g.deleteAttribute(a); return g; });
+        for (const a of Object.keys(g.attributes)) if (!['position','normal','uv'].includes(a)) g.deleteAttribute(a);
+        if (vc){ const n = g.attributes.position.count, col = new Float32Array(n * 3), c = o.material.color; for (let i = 0; i < n; i++){ col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; } g.setAttribute('color', new THREE.BufferAttribute(col, 3)); }
+        return g; });
       const merged = mergeGeometries(geos, false);
-      const m = new THREE.Mesh(merged, list[0].material); m.castShadow = list[0].castShadow; m.receiveShadow = list[0].receiveShadow;
-      m.name = 'part-' + (list[0].material.color ? list[0].material.color.getHexString() : 'x') + (par === roofGroup ? '-roof' : par === upperFloors ? '-upper' : '') + '-' + buckets.size;
+      const m = new THREE.Mesh(merged, vc ? vcMat(list[0].material.side) : list[0].material); m.castShadow = list[0].castShadow; m.receiveShadow = list[0].receiveShadow;
+      m.name = 'part-' + (vc ? 'plain' : list[0].material.color ? list[0].material.color.getHexString() : 'x') + (par === roofGroup ? '-roof' : par === upperFloors ? '-upper' : '') + '-' + buckets.size;
       par.add(m);
       for (const o of list){ par.remove(o); o.geometry.dispose(); }
       geos.forEach(g => g.dispose());
