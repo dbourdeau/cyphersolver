@@ -78,3 +78,10 @@ of solid wall masses (the scorer samples surfaces), not closed rooms: the madras
 git-ignored `likeness/pairs/`; references sit in the git-ignored `reference/`), `python -I tools/likeness_score.py` (edge
 overlap). The reviewer is a separate agent given only the pair images and the scoring rubric; each review is saved as
 `likeness/review_<date><n>.json`. Its differences list is the work list for the next passes.
+
+## Progress log (part 3)
+- 1 Dec, pass 1 (from review a): minarets rebuilt as octagonal banded shafts with arched panels, muqarnas corbels, two balconies
+  with pierced parapets, an open pavilion of eight columns, a bulb and a crescent, each on a rounded corner bastion from the
+  street; the north minaret is 0.57 of the south one above the roof (measured on the 2008 photograph and Coste XXVI, which
+  agree); a ring of 16 small domed turrets round the dome replaces the spikes; stepped corner buttresses replace the
+  pinnacles; the dome has a slight bulge in its lower part (C).

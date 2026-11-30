@@ -247,8 +247,8 @@ function buildMausoleum(Mz){
   // step ledge between block top and the wider drum interior
   // corner pinnacles
   for (const sx of [-1, 1]) for (const sz of [-1, 1]){
-    const p = add(new THREE.Mesh(new THREE.ConeGeometry(1.35, pinnacle_top - dt, 4), wall));
-    p.position.set(cx + sx*(dO - .8), (dt + pinnacle_top)/2, cz + sz*(dO - .8)); p.rotation.y = Math.PI/4;
+    for (let st = 0; st < 3; st++){ const w = 2.6 - st * .75, p = add(new THREE.Mesh(new THREE.BoxGeometry(w, 1.2, w), wall));     // stepped corner buttress (replaces the spike; photographs, C)
+      p.position.set(cx + sx*(dO - 1.3 + st * .35), dt + .6 + st * 1.2, cz + sz*(dO - 1.3 + st * .35)); }
   }
   const hoodTex = nicheTex.clone(); hoodTex.needsUpdate = true; hoodTex.repeat.set(1 / 3.2, 1 / 3.2);
   const hoodMats = M_COL.hood.map(c => mk({color: c, roughness: .9, side: THREE.DoubleSide, map: hoodTex}));
@@ -859,7 +859,8 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const D = d.dome, rise = D.crown - D.spring, r0 = D.ring_radius;
   const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
   const prof = [];
-  for (let i = 0; i <= 24; i++){ const t = th * i/24; prof.push(new THREE.Vector2(Math.max(c + R*Math.cos(t), 0.001), R*Math.sin(t))); }
+  for (let i = 0; i <= 24; i++){ const t = th * i/24, yy = R*Math.sin(t), bulge = 1 + .07 * Math.sin(Math.PI * Math.min(1, yy / (rise * .75)));   // a slight bulge in the lower part, as photographed (C)
+    prof.push(new THREE.Vector2(Math.max((c + R*Math.cos(t)) * bulge, 0.001), yy)); }
   const domeGeo = new THREE.LatheGeometry(prof, LOW ? 48 : 96);
   { // vertical ribs as on the photographed dome: modulate the radius round the axis, fading out toward the crown (12 ribs in low mode, 24 otherwise)
     const pos = domeGeo.attributes.position, nRib = LOW ? 12 : 24, H = D.crown - D.spring;
@@ -870,46 +871,51 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   dome.position.set(D.cx, D.spring, D.cz);
   { // dome base windows: a ring of pointed openings just above the spring (Coste XXI shows the lower dome pierced; count and size by eye, C)
     const dk = flat(0x2c3442, THREE.DoubleSide), win = new THREE.ShapeGeometry(new THREE.Shape(archShape(1.0, 3.0, .7).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), ny = LOW ? 8 : 16, y = 1.9;
-    const rad = c + Math.sqrt(Math.max(0, R * R - (y + 1.5) * (y + 1.5)));
+    const rad = (c + Math.sqrt(Math.max(0, R * R - (y + 1.5) * (y + 1.5)))) * (1 + .07 * Math.sin(Math.PI * Math.min(1, (y + 1.5) / (rise * .75))));
     for (let k = 0; k < ny; k++){ const a = (k + .5) / ny * Math.PI * 2, w = add(new THREE.Mesh(win, dk)); w.position.set(D.cx + (rad + .4) * Math.cos(a), D.spring + y, D.cz + (rad + .4) * Math.sin(a)); w.rotation.y = Math.PI / 2 - a; } }
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
-  { const cr = flat(0xd4c9ad, THREE.DoubleSide), br = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .55, r0 + .55, 1.0, LOW ? 24 : 40), cr)); br.position.set(D.cx, D.spring + .5, D.cz);
-    const nT = LOW ? 16 : 24, tg = new THREE.ConeGeometry(.8, 2.6, 4);
-    for (let k = 0; k < nT; k++){ const a = k / nT * Math.PI * 2, t = add(new THREE.Mesh(tg, cr)); t.rotation.y = Math.PI / 4; t.position.set(D.cx + (r0 + .45) * Math.cos(a), D.spring + 2.2, D.cz + (r0 + .45) * Math.sin(a)); } }
+  { // drum base: a moulded ring and a ring of small domed buttress turrets round the dome (Coste XXVI, photographs of 2008; count by eye, C), replacing the spikes
+    const cr = flat(0xd4c9ad, THREE.DoubleSide), br = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .55, r0 + .55, 1.0, LOW ? 24 : 40), cr)); br.position.set(D.cx, D.spring + .5, D.cz);
+    const nT = LOW ? 8 : 16, tb = new THREE.CylinderGeometry(.7, .85, 2.6, 8), tc = new THREE.SphereGeometry(.78, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2);
+    for (let k = 0; k < nT; k++){ const a = (k + .5) / nT * Math.PI * 2 + Math.PI / nT, x = D.cx + (r0 + .45) * Math.cos(a), z = D.cz + (r0 + .45) * Math.sin(a);
+      const b = add(new THREE.Mesh(tb, cr)); b.position.set(x, D.spring + 2.3, z); const cap = add(new THREE.Mesh(tc, domeMat)); cap.position.set(x, D.spring + 3.6, z); } }
 
-  // minarets: schematic stack, heights from Coste XXI
-  const M = d.minaret_profile;
-  const seg = (x, z, r0, r1, y0, y1, n=8) => {
-    const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, y1 - y0, n), stone));
-    m.position.set(x, (y0 + y1)/2, z); m.rotation.y = n === 4 ? Math.PI/4 : Math.PI/8;
-  };
-  // Mamluk minaret as photographed: chamfered-square first shaft, muqarnas corbels under an open balcony, octagonal shaft,
-  // second balcony, round lantern, bulb and ball finial (heights from Coste XXI; proportions of the tiers by eye from the photographs)
-  const cream = flat(0xd4c9ad, THREE.DoubleSide);      // the same colour as the mausoleum crest and the dome crown, so all of them merge into one draw call
-  const rng = (x, z, r0, r1, y0, y1, mat, n = 16) => { const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, y1 - y0, n), mat)); m.position.set(x, (y0 + y1) / 2, z); return m; };
-  const parapet = (x, z, r, y0, h) => { const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 20, 1, true), cream)); m.position.set(x, y0 + h / 2, z); return m; };
+  // minarets (second pass, from the 2008 photographs and Coste XXVI; tier proportions by eye, C): a rounded corner bastion from the ground to the roof,
+  // an octagonal first shaft with arched panels, a muqarnas corbel under the first balcony, a slimmer octagonal second shaft, a second balcony,
+  // an open pavilion of eight columns, a bulb and a crescent finial. The north minaret is shorter: about 0.57 of the south one above the roof
+  // (measured on the 2008 photograph of the qibla front and on Coste XXVI, which agree; the north minaret is a 17th-century rebuild).
+  const M = d.minaret_profile, cream = flat(0xd4c9ad, THREE.DoubleSide), darkM = flat(0x2c3442, THREE.DoubleSide);
+  const mUV = (g, su, sv) => { const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * su, uv.getY(i) * sv); return g; };   // UVs in metres
+  const bandTex = canvasTex(64, 128, (g, w, h) => { for (let i = 0; i < 4; i++){ g.fillStyle = i % 2 ? '#c9b994' : '#e3d7ba'; g.fillRect(0, i * h / 4, w, h / 4); }
+    g.fillStyle = 'rgba(80,60,40,.35)'; for (let i = 0; i < 4; i++) g.fillRect(0, i * h / 4, w, 2); for (let i = 0; i < 4; i++) g.fillRect((i % 2) * w / 2, i * h / 4, 2, h / 4); });   // banded courses, 0.3 m each
+  bandTex.repeat.set(1 / .6, 1 / 1.2);
+  const bandMat = LOW ? stone : mk({color: 0xffffff, roughness: .9, map: bandTex});
+  const nicheM = LOW ? cream : (() => { const t = nicheTex.clone(); t.needsUpdate = true; t.repeat.set(1 / 1.6, 1 / 1.6); return mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: t}); })();
+  const cyl = (x, z, rt, rb, y0, y1, n, mat, rot = 0, open = false) => { const h = y1 - y0, g = mUV(new THREE.CylinderGeometry(rt, rb, h, n, 1, open), 2 * Math.PI * Math.max(rt, rb), h);
+    const m = add(new THREE.Mesh(g, mat)); m.position.set(x, (y0 + y1) / 2, z); m.rotation.y = rot; return m; };
+  const face = (x, z, az, y, w, h, rad) => { const sh = new THREE.Shape(archShape(w, h, w * .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))), mm = add(new THREE.Mesh(new THREE.ShapeGeometry(sh), darkM));
+    mm.position.set(x + Math.sin(az) * rad, y, z + Math.cos(az) * rad); mm.rotation.y = az; };
   for (const m of d.minarets){
-    const g1 = M.gallery1;
-    seg(m.x, m.z, 4.6, 4.0, M.base, g1 - 2.4, 4);                                        // chamfered-square first shaft (axis-aligned)
-    for (let i = 0; i < 3; i++) rng(m.x, m.z, 4.0 + i * .35, 4.35 + i * .35, g1 - 2.4 + i * .8, g1 - 1.6 + i * .8, i % 2 ? stone : cream);   // muqarnas corbels
-    rng(m.x, m.z, 5.0, 5.0, g1, g1 + .4, stone); parapet(m.x, m.z, 4.9, g1 + .4, 1.2);   // first balcony
-    seg(m.x, m.z, 2.9, 2.4, g1 + .4, 71.2);                                              // octagonal shaft
-    for (let i = 0; i < 2; i++) rng(m.x, m.z, 2.7 + i * .5, 3.2 + i * .5, 71.2 + i * .9, 72.1 + i * .9, i ? stone : cream);
-    rng(m.x, m.z, 3.9, 3.9, 73, 73.4, stone); parapet(m.x, m.z, 3.8, 73.4, 1.1);       // second balcony
-    rng(m.x, m.z, 2.1, 1.9, 73.4, 78, stone, 16);                                         // round lantern
-    const bulb = add(new THREE.Mesh(new THREE.SphereGeometry(1.8, 14, 10), cream)); bulb.scale.y = 1.25; bulb.position.set(m.x, 79.3, m.z);
-    seg(m.x, m.z, .5, .28, 79.9, M.finial_top - .6, 6);
-    const ball = add(new THREE.Mesh(new THREE.SphereGeometry(.6, 10, 8), cream)); ball.position.set(m.x, M.finial_top - .6, m.z);
-    // openings: tall arched recesses on the four faces of the square shaft, two rows on the eight faces of the octagonal shaft, eight small arches round the lantern
-    const darkM = flat(0x2c3442, THREE.DoubleSide), lerp = (a, b, t) => a + (b - a) * t;
-    const face = (az, y, w, h, rad) => { const sh = new THREE.Shape(archShape(w, h, w * .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))), mm = add(new THREE.Mesh(new THREE.ShapeGeometry(sh), darkM));
-      mm.position.set(m.x + Math.sin(az) * rad, y, m.z + Math.cos(az) * rad); mm.rotation.y = az; };
-    const sq0 = M.base, sq1 = g1 - 2.4, sqY = sq0 + (sq1 - sq0) * .35, sqH = Math.min(9, (sq1 - sq0) * .45);
-    for (let k = 0; k < 4; k++) face(k * Math.PI / 2, sqY, 2.2, sqH, lerp(4.6, 4.0, (sqY - sq0) / (sq1 - sq0)) * .7071 + .03);
-    for (const [fy, fh] of [[g1 + 2.0, 4.6], [g1 + 9.5, 4.6]]) if (fy + fh < 70.5) for (let k = 0; k < 8; k++)
-      face(k * Math.PI / 4, fy, 1.3, fh, lerp(2.9, 2.4, (fy - g1 - .4) / (71.2 - g1 - .4)) * .9239 + .03);
-    for (let k = 0; k < 8; k++) face((2 * k + 1) * Math.PI / 8, 74.2, .9, 2.8, 2.0 * .981 + .03);
+    const north = m.z < 0, k = north ? .57 : 1, Y = s => M.base + s * k, x = m.x, z = m.z, oct = Math.PI / 8;
+    cyl(x, z, 4.6, 4.9, 0, M.base, LOW ? 16 : 32, mats.court);                                                 // rounded corner bastion from the street to the roof
+    cyl(x, z, 4.95, 4.95, M.base - 1.2, M.base, 32, cream);                                                    // its moulded top
+    const s1 = Y(28), r1 = 3.4; cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);                           // octagonal first shaft, banded
+    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; face(x, z, az, M.base + 2.5 * k + 1, 1.3, 6.5 * k + 1, r1 * .97 * .9239 + .03); face(x, z, az, Y(15), 1.1, 5.5 * k + .8, r1 * .975 * .9239 + .03); }
+    for (let i = 0; i < 4; i++) cyl(x, z, r1 + .35 * (i + 1), r1 + .35 * i, s1 + i * .6, s1 + (i + 1) * .6, 16, i % 2 ? cream : nicheM);   // muqarnas corbel
+    const b1 = s1 + 2.4; cyl(x, z, 5.0, 5.0, b1, b1 + .35, 24, cream); cyl(x, z, 4.9, 4.9, b1 + .35, b1 + 1.4, 24, nicheM, 0, true);       // first balcony and its pierced parapet
+    const s2 = b1 + 10.5 * k + 1, r2 = 2.5; cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct);             // octagonal second shaft
+    for (let f = 0; f < 8; f++) face(x, z, f * Math.PI / 4, b1 + 2.2, 1.0, 3.6 * k + 1.2, r2 * .96 * .9239 + .03);
+    for (let i = 0; i < 3; i++) cyl(x, z, r2 + .35 * (i + 1), r2 + .35 * i, s2 + i * .55, s2 + (i + 1) * .55, 16, i % 2 ? cream : nicheM);
+    const b2 = s2 + 1.65; cyl(x, z, 3.8, 3.8, b2, b2 + .3, 20, cream); cyl(x, z, 3.7, 3.7, b2 + .3, b2 + 1.2, 20, nicheM, 0, true);
+    const p0 = b2 + .3, p1 = p0 + 4.2 * Math.max(.75, k);                                                     // open pavilion of eight columns
+    for (let f = 0; f < 8; f++){ const a = f * Math.PI / 4; cyl(x + 1.75 * Math.cos(a), z + 1.75 * Math.sin(a), .16, .16, p0, p1, 8, cream); }
+    cyl(x, z, .9, .9, p0, p1, 8, bandMat);                                                                    // the stair core inside it
+    cyl(x, z, 2.15, 2.0, p1, p1 + .7, 16, nicheM); cyl(x, z, 2.2, 2.2, p1 + .7, p1 + 1.0, 16, cream);
+    const bulb = add(new THREE.Mesh(new THREE.SphereGeometry(1.6, 16, 12), cream)); bulb.scale.y = 1.35; bulb.position.set(x, p1 + 2.6, z);
+    const top = M.base + (M.finial_top - M.base) * k;
+    cyl(x, z, .12, .3, p1 + 4.5, top - .3, 6, cream);
+    const cres = add(new THREE.Mesh(new THREE.TorusGeometry(.38, .08, 6, 14, Math.PI * 1.4), cream)); cres.position.set(x, top - .15, z); cres.rotation.z = Math.PI * .8;
   }
 
   await tick();
