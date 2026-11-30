@@ -1,4 +1,5 @@
 const params = new URLSearchParams(location.search);
+const ROOM = params.get('room') === 'sultanhasan' ? 'sultanhasan' : 'mogila';   // which glb room this page shows
 const get = id => document.getElementById(id);
 const desk = get('desk');
 const deskBook = get('deskBook');
@@ -6,7 +7,7 @@ let opening = params.get('open') ?? '';
 let roomBook;
 function updateRoomLinks() {
   if (!/^\d{1,3}$/.test(opening)) return;
-  for (const id of ['damascusLink', 'mogilaLink']) {
+  for (const id of ['damascusLink', 'mogilaLink', 'sultanHasanLink']) {
     const link = get(id);
     const url = new URL(link.href);
     url.searchParams.set('open', opening);
@@ -40,9 +41,14 @@ window.addEventListener('message', event => {
 
 roomBook = document.createElement('iframe');
 roomBook.id = 'model';
-roomBook.title = 'Read the cipher casebook in the Gothic Library at Mogiła Abbey';
-const url = new URL('index.html?embed&room=mogila', location.href);
+roomBook.title = ROOM === 'sultanhasan' ? 'Read the cipher casebook in the Sultan Hasan complex, Cairo' : 'Read the cipher casebook in the Gothic Library at Mogiła Abbey';
+const url = new URL(`index.html?embed&room=${ROOM}`, location.href);
 if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
 roomBook.src = url.href;
-get('mogilaView').append(roomBook);
+get(ROOM === 'sultanhasan' ? 'sultanHasanView' : 'mogilaView').append(roomBook);
+get('mogilaRoom').hidden = ROOM !== 'mogila';
+get('sultanHasanRoom').hidden = ROOM !== 'sultanhasan';
+get('mogilaLink').toggleAttribute('aria-current', ROOM === 'mogila');
+get('sultanHasanLink').toggleAttribute('aria-current', ROOM === 'sultanhasan');
+if (ROOM === 'sultanhasan') document.title = 'Reading rooms · Sultan Hasan complex, Cairo';
 
