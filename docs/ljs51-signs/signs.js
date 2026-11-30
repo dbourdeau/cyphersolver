@@ -50,8 +50,8 @@
         const t = tileOf(id, line, k); if (t == null) return;
         const a = document.createElement('a');
         a.href = `../ljs51-book/index.html#o=${opening(id)}&v=reader&s=1`;
-        a.title = `${folio[id]}, line ${line}, sign ${k + 1} from the right${let_ ? ' · ' + let_ : ''}${how === 'relabelled' ? ' · moved to this sign in review' : how === 'doubtful' ? ' · doubtful' : ''}`;
-        if (how === 'relabelled') a.className = 'moved'; else if (how === 'doubtful') a.className = 'doubtful';
+        a.title = `${folio[id]}, line ${line}, sign ${k + 1} from the right${let_ ? ' · ' + let_ : ''}${how === 'relabelled' ? ' · moved to this sign in review' : how === 'off-key' ? ' · moved to this sign in review; off-key: the plaintext has this letter here (a slip or a variant)' : how === 'doubtful' ? ' · doubtful' : ''}`;
+        if (how === 'relabelled' || how === 'off-key') a.className = 'moved'; else if (how === 'doubtful') a.className = 'doubtful';
         a.style.cssText = `width:${PX}px;height:${PX}px;background-image:url(../ljs51-book/glyphs/${id}.jpg);background-position:${-(t % 16) * 32 * S}px ${-Math.floor(t / 16) * 32 * S}px;background-size:${16 * 32 * S}px auto`;
         a.innerHTML = `<span>${j + 1}</span>`;
         sn.append(a);

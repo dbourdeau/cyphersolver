@@ -1,5 +1,5 @@
 {
- "_note": "Reviewed corrections of the LJS 51 sign catalogue (tools/ljs51_token_catalogue.py): each fix names one sign box (image, line, k counted from the right) of a chain; 'to' is the label it really is, null when the box is no sign of the chain (a divider, fragment, two signs, a shape the key lacks). Applied by build_ljs51_viewer_analysis.py; the letter shown becomes that label's key letter. 'merges': two labels of one chain that are the same sign with the same key letter (from the catalogue review); every instance of 'frm' takes 'to'.",
+ "_note": "Reviewed corrections of the LJS 51 sign catalogue (tools/ljs51_token_catalogue.py): each fix names one sign box (image, line, k counted from the right) of a chain; 'to' is the label it really is, null when the box is no sign of the chain (a divider, fragment, two signs, a shape the key lacks). Applied by build_ljs51_viewer_analysis.py; the letter shown becomes that label's key letter. 'merges': two labels of one chain that are the same sign with the same key letter (from the catalogue review); every instance of 'frm' takes 'to'. 'letter' on a fix: the shape is the label 'to', but the compiler's plaintext needs this letter at that place (an encipherer's slip or a variant form); the viewer shows the plaintext letter and marks the sign off-key.",
  "fixes": [
   {
    "chain": "100v.6",
@@ -428,7 +428,9 @@
    "to": "S15",
    "why": "belongs:S15: closed loop on top (9-shape) as S15",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ا",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S15 by two readers, but the plaintext has ا here (S15 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "29r.4",
@@ -439,7 +441,9 @@
    "to": "S15",
    "why": "belongs:S15: looped shape like S15 (ta)",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ث",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S15 by two readers, but the plaintext has ث here (S15 is ت in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "29r.4",
@@ -450,7 +454,9 @@
    "to": "S15",
    "why": "belongs:S15: looped shape like S15 (ta)",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ش",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S15 by two readers, but the plaintext has ش here (S15 is ت in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "2r.4",
@@ -516,7 +522,9 @@
    "to": "S22",
    "why": "belongs:S22: mim-with-tail shape as S22",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ن",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S22 by two readers, but the plaintext has ن here (S22 is ت in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "2v.3",
@@ -637,7 +645,9 @@
    "to": "S15",
    "why": "belongs:S15: hooked loop shape like S15, not the w-shape",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ل",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S15 by two readers, but the plaintext has ل here (S15 is ف in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "32v.3",
@@ -670,7 +680,9 @@
    "to": "S12",
    "why": "belongs:S12: same U sign as S12",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S12 by two readers, but the plaintext has ي here (S12 is ا in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "33r.4",
@@ -681,7 +693,9 @@
    "to": "S12",
    "why": "belongs:S12: same U sign as S12",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S12 by two readers, but the plaintext has ي here (S12 is ا in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "33r.4",
@@ -692,7 +706,9 @@
    "to": "S1",
    "why": "belongs:S1: ya-like curve with dots, as S1",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ل",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S1 by two readers, but the plaintext has ل here (S1 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "33v.12",
@@ -813,7 +829,9 @@
    "to": "S10",
    "why": "belongs:S10: double slash sign of S10",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ل",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S10 by two readers, but the plaintext has ل here (S10 is ا in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "35r.6",
@@ -890,7 +908,9 @@
    "to": "S8",
    "why": "belongs:S8: same sign as S8, letter ya in S8 label",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S8 by two readers, but the plaintext has ي here (S8 is ب in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "37r.11",
@@ -1022,7 +1042,9 @@
    "to": "S14",
    "why": "belongs:S14: same open curve as S14",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S14 by two readers, but the plaintext has ي here (S14 is ل in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "41r.3",
@@ -1440,7 +1462,9 @@
    "to": "S10",
    "why": "belongs:S10: same ha-like loop as S10",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "و",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S10 by two readers, but the plaintext has و here (S10 is ه in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "55r.7",
@@ -1462,7 +1486,9 @@
    "to": "S7",
    "why": "belongs:S7: hooked 2-like sign of S7, not a plain vertical stroke",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S7 by two readers, but the plaintext has ي here (S7 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "57v.4",
@@ -1484,7 +1510,9 @@
    "to": "S22",
    "why": "belongs:S22: trapezoid shape like S22, differs from S18 #1",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ن",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S22 by two readers, but the plaintext has ن here (S22 is ش in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "58r.11",
@@ -1605,7 +1633,9 @@
    "to": "S7",
    "why": "belongs:S7: flat stroke like S7, no ring",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ع",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S7 by two readers, but the plaintext has ع here (S7 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "62r.3",
@@ -1627,7 +1657,9 @@
    "to": "S16",
    "why": "belongs:S16: kaf-like with tail as S16 / S2 #2; rows S2-S6 look partly misassigned",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ت",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S16 by two readers, but the plaintext has ت here (S16 is ص in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "64r.3",
@@ -1858,7 +1890,9 @@
    "to": "S14",
    "why": "belongs:S14: bar with ring as S14 #1",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ش",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S14 by two readers, but the plaintext has ش here (S14 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "65r.5",
@@ -2034,7 +2068,9 @@
    "to": "S19",
    "why": "belongs:S19: 4-like sign of S19",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S19 by two readers, but the plaintext has ي here (S19 is ر in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "77r.10",
@@ -2155,7 +2191,9 @@
    "to": "S1",
    "why": "belongs:S1: open triangle identical to S1",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ب",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S1 by two readers, but the plaintext has ب here (S1 is ي in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "7r.5",
@@ -2166,7 +2204,9 @@
    "to": "S12",
    "why": "belongs:S12: same shape as S12 snippets",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ن",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S12 by two readers, but the plaintext has ن here (S12 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "7v.12",
@@ -2177,7 +2217,9 @@
    "to": "S3",
    "why": "belongs:S3: m-shape identical to S3",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ح",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S3 by two readers, but the plaintext has ح here (S3 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "80r.9",
@@ -2221,7 +2263,9 @@
    "to": "S12",
    "why": "belongs:S12: single kaf-like hook as in S12, lacks S1 second stroke",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ن",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S12 by two readers, but the plaintext has ن here (S12 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "80v.9",
@@ -2386,7 +2430,9 @@
    "to": "S6",
    "why": "belongs:S6: U shape of S6",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ذ",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S6 by two readers, but the plaintext has ذ here (S6 is ا in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "83r.13",
@@ -2672,7 +2718,9 @@
    "to": "S3",
    "why": "belongs:S3: J shape of S3",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ر",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S3 by two readers, but the plaintext has ر here (S3 is ت in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "8v.10",
@@ -2881,7 +2929,9 @@
    "to": "S6",
    "why": "belongs:S6: same boxed-8 shape as S6",
    "confidence": "high",
-   "round": 1
+   "round": 1,
+   "letter": "ح",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S6 by two readers, but the plaintext has ح here (S6 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "97v.9",
@@ -2900,10 +2950,10 @@
    "line": 4,
    "k": 1,
    "label": "S4",
-   "to": "S5",
-   "why": "belongs:S5: 9-shape with tail, not the ring of S4; resembles S5",
+   "to": "S4",
+   "why": "belongs:S4: re-checked 30 Nov 2026 (two readers + master crop): thick ring with a hole as S4, the faint smear below is no stem; the plaintext also has alif (S4) here",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "99r.10",
@@ -2980,7 +3030,9 @@
    "to": "S17",
    "why": "belongs:S17: plain sin-like shape without dots; row mostly shin with three dots",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "ت",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S17 by two readers, but the plaintext has ت here (S17 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "105v.6",
@@ -2991,7 +3043,9 @@
    "to": "S17",
    "why": "belongs:S17: boxy sin-like shape like S17, no dots",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "ت",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S17 by two readers, but the plaintext has ت here (S17 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "11r.5",
@@ -3068,7 +3122,9 @@
    "to": "S5",
    "why": "belongs:S5: upright stroke like S5, not the sin-like curve of n2-n4",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "م",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S5 by two readers, but the plaintext has م here (S5 is ي in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "2r.4",
@@ -3255,7 +3311,9 @@
    "to": "S3",
    "why": "belongs:S3: same angled-stroke shape as S3",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "ا",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S3 by two readers, but the plaintext has ا here (S3 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "64r.3",
@@ -3266,7 +3324,9 @@
    "to": "S6",
    "why": "belongs:S6: same hooked T-bar shape as S6 (letters differ, one row mislabeled)",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "د",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S6 by two readers, but the plaintext has د here (S6 is ر in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "65r.5",
@@ -3277,7 +3337,9 @@
    "to": "S13",
    "why": "belongs:S13: same open H shape as S13",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "ت",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S13 by two readers, but the plaintext has ت here (S13 is ش in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "65r.5",
@@ -3299,7 +3361,9 @@
    "to": "S15",
    "why": "belongs:S15: upright loop shape identical to S15, unlike lying S14 n1/n3",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "ن",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S15 by two readers, but the plaintext has ن here (S15 is ق in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "65v.2",
@@ -3398,7 +3462,9 @@
    "to": "S14",
    "why": "belongs:S14: kaf-like S-shape as S14, not the m of S3",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "م",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S14 by two readers, but the plaintext has م here (S14 is ح in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "80r.9",
@@ -3442,7 +3508,9 @@
    "to": "S4",
    "why": "belongs:S4: ha-like loop identical to S4 n1, not the U of S6",
    "confidence": "high",
-   "round": 2
+   "round": 2,
+   "letter": "ا",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S4 by two readers, but the plaintext has ا here (S4 is و in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "83r.1",
@@ -3761,7 +3829,9 @@
    "to": "S12",
    "why": "belongs:S12: arrowhead on vertical stem, same as S12 thā signs [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 3,
+   "letter": "ح",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S12 by two readers, but the plaintext has ح here (S12 is ث in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "60r.5",
@@ -3827,7 +3897,9 @@
    "to": "S2",
    "why": "belongs:S2: thick sin-like double hump as S2 [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 3,
+   "letter": "ي",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S2 by two readers, but the plaintext has ي here (S2 is م in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "7r.5",
@@ -3849,7 +3921,9 @@
    "to": "S23",
    "why": "belongs:S23: sin-alif shape matching S23 [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 3,
+   "letter": "ك",
+   "letter_note": "re-checked 30 Nov 2026: shape confirmed as S23 by two readers, but the plaintext has ك here (S23 is د in the key): an encipherer's slip or a variant"
   },
   {
    "chain": "83r.1",

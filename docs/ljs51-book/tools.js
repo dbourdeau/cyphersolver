@@ -309,7 +309,7 @@ class Spread {
             if (!cell && !(state.signs && row[1] === 'cipher')) return;
             const el = h('div', { class: 'sg' + (cell ? ' on' : '') + (cell?.[3] === 'doubtful' ? ' doubt' : ''), style: pos(b) + (cell ? `--h:${hue(cell[0])}` : ''),
               'data-key': cell ? cell[0] + '|' + cell[1] : '',
-              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : cell[3] === 'doubtful' ? ' (doubtful: on this line the glyphs fit their labels poorly; check by eye)' : ''} · click for every snippet of this sign`
+              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : cell[3] === 'off-key' ? ' (off-key: the plaintext needs this letter here, though the shape is this sign: a slip of the encipherer or a variant)' : cell[3] === 'doubtful' ? ' (doubtful: on this line the glyphs fit their labels poorly; check by eye)' : ''} · click for every snippet of this sign`
                 : 'segmented sign · click for look-alikes by shape' });
             if (state.letters && cell?.[2]) el.append(h('span', { class: 'lt', lang: 'ar', text: cell[2] }));
             el.onmouseenter = () => this.same(cell ? el.dataset.key : null);
@@ -800,7 +800,7 @@ async function openGlyph(id, r, k, i) {
       h('span', { class: 'gl', style: glyphStyle(id, i, 88) }),
       h('div', {}, h('b', { text: `${lbl(page)}, line ${D.signs[id][r][0]}, sign ${k + 1} from the right` }),
         cell ? h('div', {}, `${same ? same[0] : cell[0]} · ${same ? same[1] : cell[1]} → `, cell[2] ? h('bdi', { class: 'ar', lang: 'ar', style: 'font-size:22px;margin:0 4px', text: cell[2] }) : '(no letter)',
-          h('div', { class: 'muted', text: `${same ? same[1] : cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${same ? same[0] : cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : cell[3] === 'doubtful' ? ' · doubtful line: the glyphs fit their labels poorly' : ''}` }))
+          h('div', { class: 'muted', text: `${same ? same[1] : cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${same ? same[0] : cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : cell[3] === 'off-key' ? ' · off-key: the plaintext needs this letter here, though the shape is this sign (an encipherer’s slip or a variant)' : cell[3] === 'doubtful' ? ' · doubtful line: the glyphs fit their labels poorly' : ''}` }))
           : h('div', { class: 'muted', text: 'Not in a transcribed chain line.' }))),
     same ? h('div', {},
       h('p', { class: 'muted' }, `All ${sameInst.length} snippets of sign ${same[1]} in cipher ${same[0]}, as classified in the reviewed `,
