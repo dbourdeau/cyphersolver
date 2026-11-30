@@ -1,6 +1,6 @@
 # vocbatavia: the VOC Batavia number cipher, 1623-1643 (one key, four letters)
 
-Status: read in part (write-up left to the maintainers). Bulk drop prepared 26 Nov 2026 AEST (25 Nov UTC) by a Claude session (claude-opus-5-5) in hunts40 G3/M4;
+Status: read in part (written up 30 Nov 2026: docs/vocbatavia.html). Bulk drop prepared 26 Nov 2026 AEST (25 Nov UTC) by a Claude session (claude-opus-5-5) in hunts40 G3/M4;
 filed as one pull request on 26 Nov 2026 AEST at Malcolm McBratney's direction. Two independent blind second readings (AI) added before filing.
 No person has checked the transcriptions, keys or readings yet (AI-checked only).
 The checks were done with AI tools and no person checked each record by hand.
@@ -41,7 +41,7 @@ Per-letter arithmetic is in letters/<letter>/RESULT*.md and the *_output.txt fil
 - 1640: 12 = b and blotted group = 57, both from the 617 gloss.
 - 1643: copy 2 '74' is '70' in copy 1 (copy variant or misreading); '2 28 6 ...' copy 1 may write '12 28 6 ...'.
 
-## Reading state and house count (27 Nov 2026, Dan Bourdeau's review of PR #996)
+## Reading state and house count (27 Nov 2026, maintainers' review of PR #996)
 - [measured] Rule: cipher words only, sure words only (`python -I scripts/house_count.py`, run from this folder; it lists
   every hole and why). A word is read when the key gives every letter and nothing is supplied or emended. Words resting on
   a gloss alone (system B, the code numerals, numbers with no key value) are holes.
@@ -65,12 +65,24 @@ Per-letter arithmetic is in letters/<letter>/RESULT*.md and the *_output.txt fil
 - Made as a new frozen version, letters/1640/v2_2026-11-27/ (v1 files untouched): FREEZE_v2.txt 2026-11-27 04:23:58 UTC,
   T1640_transcription_v2.txt md5 77202d0359683d472985ec0412581f79; stamped (Sectigo 04:23:59Z, FreeTSA 04:24:00Z).
 - E1: after "Amsterdam" the image shows the letter-cipher words "k bd. p." (reader 2: "te Bd. p."); v1 skipped them, so the
-  postscript has 16 letter-cipher words, not 13 (Dan Bourdeau, review of PR #996; reader 2).
+  postscript has 16 letter-cipher words, not 13 (maintainers' review of PR #996; reader 2).
 - E2: the last letter-cipher word but one is "qbhm" (reader 2 and the image), not "qbbm".
 - One re-decode with the frozen LC_KEY_v1 (RESULT_v2.md): 7/16 words = 43.75% (k -> r and bd -> en added; four of the seven are
   single letters); letters keyed 45/60 = 75.00% (v1 43/56 = 76.79%); key shuffles 9/5,000 and 12/5,000, letter shuffles
   235/5,000 and 230/5,000. Under the 65% line; not the figure of record. Number tokens identical (11 = 11), so 9/11 stands.
 - Figures of record unchanged: LC 5/13 = 38.46% (v1 first pass). House count unchanged (all 16 already counted as holes).
+
+## Test of KEY_v2 on the 7 Mar 1643 letter (Brice Dudout with Claude, 29 Nov 2026; PR #996 comment)
+- Letter: NA 1.04.02 inv. 1141, scans 0875-0877, the only other system-A letter in the GLOBALISE HTR of inv. 1076-1152
+  (no second copy found; factory archives not searched). Frozen with sha256 before one scripted decode, but not blind:
+  the copy has an interlinear gloss and KEY_v2 was read before transcribing.
+- Five all-number passages, 28 groups, KEY_v2 unchanged, each counted as system A. L = 0.667, best of 200 shuffled keys
+  0.185, R (1634 key source) = 0.880. L >= best + 0.30: yes. L >= 0.85 x R: no. **The test fails the pass line.**
+- Two passages (10.13.4.16.30 and 35.25.48.20.21) are glossed "China" and are not system A (KEY_B_v1 agrees with the gloss
+  on the 4 checkable letters; noticed after the test, not pre-registered). The three system-A passages read REALEN,
+  TAYOUAN, IAPAN: 18 of 18 letters agree with the gloss. The text is not new (deciphered in the margin).
+- Not a validation: 300 characters are not reached and the system-A corpus of 1623-1643 looks used up. System B stays open.
+  Files are held by the tester, not in this folder.
 
 ## Remaining gaps
 
