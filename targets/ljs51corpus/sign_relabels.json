@@ -1,5 +1,5 @@
 {
- "_note": "Reviewed corrections of the LJS 51 sign catalogue (tools/ljs51_token_catalogue.py): each fix names one sign box (image, line, k counted from the right) of a chain; 'to' is the label it really is, null when the box is no sign of the chain (a divider, fragment, two signs, a shape the key lacks). Applied by build_ljs51_viewer_analysis.py; the letter shown becomes that label's key letter. 'merges': two labels of one chain that are the same sign with the same key letter (from the catalogue review); every instance of 'frm' takes 'to'. 'letter' on a fix: the shape is the label 'to', but the compiler's plaintext needs this letter at that place (an encipherer's slip or a variant form); the viewer shows the plaintext letter and marks the sign off-key.",
+ "_note": "Reviewed corrections of the LJS 51 sign catalogue (tools/ljs51_token_catalogue.py): each fix names one sign box (image, line, k counted from the right) of a chain; 'to' is the label it really is, null when the box is no sign of the chain (a divider, fragment, two signs, a shape the key lacks). Applied by build_ljs51_viewer_analysis.py; the letter shown becomes that label's key letter. 'merges': two labels of one chain that are the same sign with the same key letter (from the catalogue review); every instance of 'frm' takes 'to'. 'letter' on a fix: the shape is the label 'to', but the compiler's plaintext needs this letter at that place (an encipherer's slip or a variant form); the viewer shows the plaintext letter and marks the sign off-key. 'adds': unlettered boxes that are the sign the plaintext needs there (found in the 30 Nov 2026 review of dropped boxes, usually beside a dropped box when a run is shifted by one). Label 'clear': the needed letter written in plain script in place of a sign.",
  "fixes": [
   {
    "chain": "100v.6",
@@ -29,10 +29,10 @@
    "line": 6,
    "k": 5,
    "label": "S19",
-   "to": null,
-   "why": "not-a-sign: blurred stroke cluster, not a single sign",
+   "to": "S19",
+   "why": "restored 30 Nov 2026: the plaintext needs S19 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: blurred stroke cluster, not a single sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "103v.2",
@@ -51,10 +51,10 @@
    "line": 4,
    "k": 13,
    "label": "S6",
-   "to": null,
-   "why": "not-a-sign: row sign with a second c-shaped sign attached (two signs)",
+   "to": "S6",
+   "why": "restored 30 Nov 2026: the plaintext needs S6 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: row sign with a second c-shaped sign attached (two signs)",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "105r.11",
@@ -620,10 +620,10 @@
    "line": 8,
    "k": 10,
    "label": "S5",
-   "to": null,
-   "why": "not-a-sign: two shapes together, looks like naskh mrs",
+   "to": "S5",
+   "why": "restored 30 Nov 2026: the plaintext needs S5 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: two shapes together, looks like naskh mrs",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "32v.3",
@@ -1228,10 +1228,10 @@
    "line": 1,
    "k": 13,
    "label": "S2",
-   "to": null,
-   "why": "not-a-sign: single slash, fragment of the caret",
+   "to": "S2",
+   "why": "restored 30 Nov 2026: the plaintext needs S2 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: single slash, fragment of the caret",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "44r.10",
@@ -1272,10 +1272,10 @@
    "line": 3,
    "k": 3,
    "label": "C3",
-   "to": null,
-   "why": "not-a-sign: smudge, no clear sign",
+   "to": "A",
+   "why": "restored 30 Nov 2026: the plaintext needs C3 here and two readers (plus a check of the disputes) found the sign in the box (A, a sign with the same letter); dropped earlier as: not-a-sign: smudge, no clear sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "46v.11+13r.1",
@@ -1575,10 +1575,10 @@
    "line": 8,
    "k": 7,
    "label": "S3",
-   "to": null,
-   "why": "not-a-sign: looks like naskh word, not the S3 hook",
+   "to": "S3",
+   "why": "restored 30 Nov 2026: the plaintext needs S3 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: looks like naskh word, not the S3 hook",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "5r.12",
@@ -1586,10 +1586,10 @@
    "line": 13,
    "k": 5,
    "label": "S2",
-   "to": null,
-   "why": "not-a-sign: single slanted stroke, fragment of the sign",
+   "to": "S2",
+   "why": "restored 30 Nov 2026: the plaintext needs S2 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: single slanted stroke, fragment of the sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "5r.12",
@@ -1643,10 +1643,10 @@
    "line": 3,
    "k": 8,
    "label": "S4",
-   "to": null,
-   "why": "not-a-sign: two shapes together (hook + K), not the S4 sign",
+   "to": "S4",
+   "why": "restored 30 Nov 2026: the plaintext needs S4 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: two shapes together (hook + K), not the S4 sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "62r.3",
@@ -1854,10 +1854,10 @@
    "line": 8,
    "k": 8,
    "label": "S7",
-   "to": null,
-   "why": "not-a-sign: naskh/fragments",
+   "to": "S7",
+   "why": "restored 30 Nov 2026: the plaintext needs S7 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: naskh/fragments",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "65r.5",
@@ -1865,10 +1865,10 @@
    "line": 8,
    "k": 12,
    "label": "S7",
-   "to": null,
-   "why": "not-a-sign: naskh, two letters",
+   "to": "S7",
+   "why": "restored 30 Nov 2026: the plaintext needs S7 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: naskh, two letters",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "65r.5",
@@ -1911,10 +1911,10 @@
    "line": 11,
    "k": 12,
    "label": "S12",
-   "to": null,
-   "why": "not-a-sign: naskh stroke plus box fragment",
+   "to": "S12",
+   "why": "restored 30 Nov 2026: the plaintext needs S12 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: naskh stroke plus box fragment",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "67v.9",
@@ -2021,10 +2021,10 @@
    "line": 9,
    "k": 8,
    "label": "S8",
-   "to": null,
-   "why": "unknown-shape: filled ring/blob, not the kaf-like S8 sign",
+   "to": "S8",
+   "why": "restored 30 Nov 2026: the plaintext needs S8 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: unknown-shape: filled ring/blob, not the kaf-like S8 sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "74r.3",
@@ -2043,10 +2043,10 @@
    "line": 5,
    "k": 5,
    "label": "S15",
-   "to": null,
-   "why": "not-a-sign: smudged blot, no clear sign",
+   "to": "S15",
+   "why": "restored 30 Nov 2026: the plaintext needs S15 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: smudged blot, no clear sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "77r.10",
@@ -2100,10 +2100,10 @@
    "line": 13,
    "k": 3,
    "label": "S12",
-   "to": null,
-   "why": "not-a-sign: two signs together (8-shape + S12)",
+   "to": "S12",
+   "why": "restored 30 Nov 2026: the plaintext needs S12 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: two signs together (8-shape + S12)",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "78r.12",
@@ -2133,10 +2133,10 @@
    "line": 13,
    "k": 3,
    "label": "S4",
-   "to": null,
-   "why": "not-a-sign: ink blot",
+   "to": "S4",
+   "why": "restored 30 Nov 2026: the plaintext needs S4 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: ink blot",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "79v.10",
@@ -2177,10 +2177,10 @@
    "line": 10,
    "k": 3,
    "label": "S4",
-   "to": null,
-   "why": "not-a-sign: S4 row looks like naskh pairs (wa+ayn, wa+sin), not one cipher sign",
+   "to": "S4",
+   "why": "restored 30 Nov 2026: the plaintext needs S4 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: S4 row looks like naskh pairs (wa+ayn, wa+sin), not one cipher sign",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "7r.12",
@@ -2238,10 +2238,10 @@
    "line": 12,
    "k": 1,
    "label": "S10",
-   "to": null,
-   "why": "not-a-sign: different stroke shape, not S10",
+   "to": "S10",
+   "why": "restored 30 Nov 2026: the plaintext needs S10 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: different stroke shape, not S10",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "80r.9",
@@ -2306,10 +2306,10 @@
    "line": 13,
    "k": 2,
    "label": "S1",
-   "to": null,
-   "why": "not-a-sign: scribble/gloss, no S1 bar shape",
+   "to": "S1",
+   "why": "restored 30 Nov 2026: the plaintext needs S1 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: scribble/gloss, no S1 bar shape",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "82r.9",
@@ -2440,10 +2440,10 @@
    "line": 1,
    "k": 13,
    "label": "S2",
-   "to": null,
-   "why": "not-a-sign: different mark with gloss, not the S2 slash-hook",
+   "to": "S2",
+   "why": "restored 30 Nov 2026: the plaintext needs S2 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: different mark with gloss, not the S2 slash-hook",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "83v.12",
@@ -2728,10 +2728,10 @@
    "line": 13,
    "k": 10,
    "label": "S10",
-   "to": null,
-   "why": "not-a-sign: smudge/blot",
+   "to": "S10",
+   "why": "restored 30 Nov 2026: the plaintext needs S10 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: smudge/blot",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "93v.7",
@@ -2739,10 +2739,10 @@
    "line": 7,
    "k": 4,
    "label": "S5",
-   "to": null,
-   "why": "not-a-sign: looks like naskh with gloss above, cut at edge",
+   "to": "S5",
+   "why": "restored 30 Nov 2026: the plaintext needs S5 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: looks like naskh with gloss above, cut at edge",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "94r.3",
@@ -2750,10 +2750,10 @@
    "line": 8,
    "k": 3,
    "label": "S15",
-   "to": null,
-   "why": "not-a-sign: partial shape with stain",
+   "to": "S15",
+   "why": "restored 30 Nov 2026: the plaintext needs S15 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: partial shape with stain",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "96r.2",
@@ -2893,10 +2893,11 @@
    "line": 5,
    "k": 5,
    "label": "S18",
-   "to": null,
-   "why": "not-a-sign: looks like naskh qaf",
+   "to": "clear",
+   "why": "clear letter 30 Nov 2026: the needed letter ق is written in plain script in the place of the sign; dropped earlier as: not-a-sign: looks like naskh qaf",
    "confidence": "high",
-   "round": 1
+   "round": 4,
+   "letter": "ق"
   },
   {
    "chain": "97v.2",
@@ -2961,10 +2962,10 @@
    "line": 10,
    "k": 6,
    "label": "S7",
-   "to": null,
-   "why": "not-a-sign: bare vertical stroke",
+   "to": "S7",
+   "why": "restored 30 Nov 2026: the plaintext needs S7 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: bare vertical stroke",
    "confidence": "high",
-   "round": 1
+   "round": 4
   },
   {
    "chain": "99v.13",
@@ -3143,10 +3144,10 @@
    "line": 3,
    "k": 7,
    "label": "S4",
-   "to": null,
-   "why": "unknown-shape: bold closed 6-like loop, unlike the open ayn of the row",
+   "to": "S4",
+   "why": "restored 30 Nov 2026: the plaintext needs S4 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: unknown-shape: bold closed 6-like loop, unlike the open ayn of the row",
    "confidence": "high",
-   "round": 2
+   "round": 4
   },
   {
    "chain": "33v.12",
@@ -3231,10 +3232,10 @@
    "line": 4,
    "k": 8,
    "label": "tri",
-   "to": null,
-   "why": "not-a-sign: P-like mark with bars and dots, not the triangle; looks like parts of another sign",
+   "to": "tri",
+   "why": "restored 30 Nov 2026: the plaintext needs tri here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: P-like mark with bars and dots, not the triangle; looks like parts of another sign",
    "confidence": "high",
-   "round": 2
+   "round": 4
   },
   {
    "chain": "49r.1",
@@ -3426,10 +3427,10 @@
    "line": 7,
    "k": 3,
    "label": "S4",
-   "to": null,
-   "why": "unknown-shape: looped slanted shape, not the ta-like sign of the row [round 3: verified by Claude]",
+   "to": "S4",
+   "why": "restored 30 Nov 2026: the plaintext needs S4 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: unknown-shape: looped slanted shape, not the ta-like sign of the row [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "79r.5",
@@ -3529,10 +3530,10 @@
    "line": 3,
    "k": 14,
    "label": "S2",
-   "to": null,
-   "why": "not-a-sign: word divider: short vertical stroke with dots",
+   "to": "S2",
+   "why": "restored 30 Nov 2026: the plaintext needs S2 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: word divider: short vertical stroke with dots",
    "confidence": "high",
-   "round": 2
+   "round": 4
   },
   {
    "chain": "83v.12",
@@ -3639,10 +3640,10 @@
    "line": 9,
    "k": 10,
    "label": "S8",
-   "to": null,
-   "why": "unknown-shape: flat stroke with slanted blob, no three-dot cap; rest of row is a shin-like sign [round 3: verified by Claude]",
+   "to": "S17",
+   "why": "restored 30 Nov 2026: the plaintext needs S8 here and two readers (plus a check of the disputes) found the sign in the box (S17, a sign with the same letter); dropped earlier as: unknown-shape: flat stroke with slanted blob, no three-dot cap; rest of row is a shin-like sign [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "19r.7",
@@ -3650,10 +3651,10 @@
    "line": 11,
    "k": 3,
    "label": "Dm",
-   "to": null,
-   "why": "not-a-sign: fragment: only the upper triangle on the bar of the double-triangle sign [round 3: verified by Claude]",
+   "to": "Dm",
+   "why": "restored 30 Nov 2026: the plaintext needs Dm here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: fragment: only the upper triangle on the bar of the double-triangle sign [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "19r.7",
@@ -3661,10 +3662,10 @@
    "line": 5,
    "k": 3,
    "label": "Dm",
-   "to": null,
-   "why": "not-a-sign: fragment: only the upper triangle on the bar [round 3: verified by Claude]",
+   "to": "Dm",
+   "why": "restored 30 Nov 2026: the plaintext needs Dm here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: fragment: only the upper triangle on the bar [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "19r.7",
@@ -3672,10 +3673,10 @@
    "line": 5,
    "k": 0,
    "label": "Dm",
-   "to": null,
-   "why": "not-a-sign: fragment: only the lower inverted triangle under the bar [round 3: verified by Claude]",
+   "to": "Dm",
+   "why": "restored 30 Nov 2026: the plaintext needs Dm here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: fragment: only the lower inverted triangle under the bar [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "1r.2",
@@ -3749,10 +3750,10 @@
    "line": 13,
    "k": 17,
    "label": "S4",
-   "to": null,
-   "why": "not-a-sign: gutter/edge strip with a cut-off fragment, not the sin-over-loop sign [round 3: verified by Claude]",
+   "to": "S4",
+   "why": "restored 30 Nov 2026: the plaintext needs S4 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: gutter/edge strip with a cut-off fragment, not the sin-over-loop sign [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "3r.7",
@@ -3760,10 +3761,10 @@
    "line": 10,
    "k": 3,
    "label": "S12",
-   "to": null,
-   "why": "not-a-sign: only one arm and part of the bowl of the U sign; cropped fragment [round 3: verified by Claude]",
+   "to": "S12",
+   "why": "restored 30 Nov 2026: the plaintext needs S12 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: only one arm and part of the bowl of the U sign; cropped fragment [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "42v.3",
@@ -3804,10 +3805,10 @@
    "line": 8,
    "k": 10,
    "label": "S3",
-   "to": null,
-   "why": "not-a-sign: two signs in one box: an S4-like hooked upright plus a small ring [round 3: verified by Claude]",
+   "to": "S3",
+   "why": "restored 30 Nov 2026: the plaintext needs S3 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: not-a-sign: two signs in one box: an S4-like hooked upright plus a small ring [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "57v.4",
@@ -3839,10 +3840,10 @@
    "line": 7,
    "k": 3,
    "label": "S15",
-   "to": null,
-   "why": "unknown-shape: thick closed loop, unlike the open hooked shape of n2-n3 [round 3: verified by Claude]",
+   "to": "S15",
+   "why": "restored 30 Nov 2026: the plaintext needs S15 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: unknown-shape: thick closed loop, unlike the open hooked shape of n2-n3 [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "62r.3",
@@ -3907,10 +3908,10 @@
    "line": 8,
    "k": 1,
    "label": "S2",
-   "to": null,
-   "why": "unknown-shape: thick boxy closed loop, unlike open curl of n1-n3 [round 3: verified by Claude]",
+   "to": "S2",
+   "why": "restored 30 Nov 2026: the plaintext needs S2 here and two readers (plus a check of the disputes) found the sign in the box; dropped earlier as: unknown-shape: thick boxy closed loop, unlike open curl of n1-n3 [round 3: verified by Claude]",
    "confidence": "high",
-   "round": 3
+   "round": 4
   },
   {
    "chain": "7v.12",
@@ -3997,9 +3998,21 @@
    "line": 4,
    "k": 7,
    "label": "S12",
-   "to": null,
-   "why": "not-a-sign: short stroke with dots above (divider/naskh ta), not the bold three-tooth S12 sign [round 4: verified by Claude]",
+   "to": "clear",
+   "why": "clear letter 30 Nov 2026: the needed letter ب is written in plain script in the place of the sign; dropped earlier as: not-a-sign: short stroke with dots above (divider/naskh ta), not the bold three-tooth S12 sign [round 4: verified by Claude]",
    "confidence": "high",
+   "round": 4,
+   "letter": "ب"
+  },
+  {
+   "chain": "97r.1",
+   "image": "0084_0198",
+   "line": 1,
+   "k": 12,
+   "label": "S9",
+   "to": "S10",
+   "why": "belongs:S10: 30 Nov 2026, both readers of the dropped-box review: the S10 shape (bar over a curve, as every S10), the run is shifted by one; the triangle beside it is S11",
+   "confidence": "medium",
    "round": 4
   }
  ],
@@ -4272,6 +4285,224 @@
    "letter": "ح",
    "why": "same kaf-like hooked shape, same letter ha",
    "round": 3
+  }
+ ],
+ "adds": [
+  {
+   "chain": "103v.2",
+   "image": "0084_0211",
+   "line": 6,
+   "k": 3,
+   "to": "S19",
+   "why": "30 Nov 2026: the plaintext needs S19 at the dropped box k=5; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "1v.3",
+   "image": "0084_0007",
+   "line": 8,
+   "k": 16,
+   "to": "S14",
+   "why": "30 Nov 2026: the plaintext needs S14 at the dropped box k=17; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "1v.3",
+   "image": "0084_0007",
+   "line": 8,
+   "k": 13,
+   "to": "S8",
+   "why": "30 Nov 2026: the plaintext needs S8 at the dropped box k=14; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "22r.1",
+   "image": "0084_0048",
+   "line": 7,
+   "k": 0,
+   "to": "Sb",
+   "why": "30 Nov 2026: the plaintext needs Sb at the dropped box k=1; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "42v.3",
+   "image": "0084_0089",
+   "line": 7,
+   "k": 13,
+   "to": "S16",
+   "why": "30 Nov 2026: the plaintext needs S16 at the dropped box k=12; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "44r.10",
+   "image": "0084_0092",
+   "line": 13,
+   "k": 2,
+   "to": "S7",
+   "why": "30 Nov 2026: the plaintext needs S7 at the dropped box k=3; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "44r.10",
+   "image": "0084_0092",
+   "line": 12,
+   "k": 11,
+   "to": "S9",
+   "why": "30 Nov 2026: the plaintext needs S9 at the dropped box k=10; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "4v.8",
+   "image": "0084_0014",
+   "line": 1,
+   "k": 6,
+   "to": "S1",
+   "why": "30 Nov 2026: the plaintext needs S1 at the dropped box k=7; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "4v.8",
+   "image": "0084_0014",
+   "line": 1,
+   "k": 2,
+   "to": "S2",
+   "why": "30 Nov 2026: the plaintext needs S2 at the dropped box k=1; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "57v.4",
+   "image": "0084_0119",
+   "line": 8,
+   "k": 11,
+   "to": "S18",
+   "why": "30 Nov 2026: the plaintext needs S18 at the dropped box k=12; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "60r.5",
+   "image": "0084_0124",
+   "line": 10,
+   "k": 7,
+   "to": "S1",
+   "why": "30 Nov 2026: the plaintext needs S1 at the dropped box k=8; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "42v.3",
+   "image": "0084_0089",
+   "line": 7,
+   "k": 9,
+   "to": "S2",
+   "why": "30 Nov 2026: the plaintext needs S2 at the dropped box k=7; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "1v.3",
+   "image": "0084_0007",
+   "line": 8,
+   "k": 15,
+   "to": "S10",
+   "why": "30 Nov 2026: the plaintext needs S6 at the dropped box k=15; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "68v.2",
+   "image": "0084_0141",
+   "line": 2,
+   "k": 3,
+   "to": "S3",
+   "why": "30 Nov 2026: the plaintext needs S3 at the dropped box k=2; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "6v.11",
+   "image": "0084_0017",
+   "line": 11,
+   "k": 13,
+   "to": "S9",
+   "why": "30 Nov 2026: the plaintext needs S9 at the dropped box k=12; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "80v.9",
+   "image": "0084_0165",
+   "line": 12,
+   "k": 11,
+   "to": "S19",
+   "why": "30 Nov 2026: the plaintext needs S19 at the dropped box k=12; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "81v.6",
+   "image": "0084_0167",
+   "line": 10,
+   "k": 10,
+   "to": "S4",
+   "why": "30 Nov 2026: the plaintext needs S4 at the dropped box k=11; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "83v.12",
+   "image": "0084_0172",
+   "line": 2,
+   "k": 6,
+   "to": "S14",
+   "why": "30 Nov 2026: the plaintext needs S14 at the dropped box k=5; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "85v.8",
+   "image": "0084_0175",
+   "line": 10,
+   "k": 1,
+   "to": "S13",
+   "why": "30 Nov 2026: the plaintext needs S13 at the dropped box k=0; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "96r.2",
+   "image": "0084_0196",
+   "line": 2,
+   "k": 8,
+   "to": "S7",
+   "why": "30 Nov 2026: the plaintext needs S7 at the dropped box k=7; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "43v.11",
+   "image": "0084_0092",
+   "line": 2,
+   "k": 7,
+   "to": "S20",
+   "why": "30 Nov 2026: the plaintext needs S20 at the dropped box k=8; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "97r.1",
+   "image": "0084_0198",
+   "line": 1,
+   "k": 13,
+   "to": "S11",
+   "why": "30 Nov 2026: the plaintext needs S11 at the dropped box k=14; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "49r.1",
+   "image": "0084_0102",
+   "line": 4,
+   "k": 2,
+   "to": "S10",
+   "why": "30 Nov 2026: the plaintext needs S10 at the dropped box k=3; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
+  },
+  {
+   "chain": "30r.4",
+   "image": "0084_0064",
+   "line": 10,
+   "k": 11,
+   "to": "S21",
+   "why": "30 Nov 2026: the plaintext needs S21 at the dropped box k=12; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
+   "round": 4
   }
  ]
 }

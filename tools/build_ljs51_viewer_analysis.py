@@ -350,12 +350,21 @@ def build_decipher(images, signs):
                 st.setdefault("relabel_missed", 0); st["relabel_missed"] += 1; continue
             if fix.get("to"):
                 # 'letter': the shape is 'to', but the compiler's plaintext needs another letter here (a slip or variant)
-                cells[fix["k"]] = ([fix["chain"], fix["to"], fix["letter"], "off-key"] if fix.get("letter") else
+                cells[fix["k"]] = ([fix["chain"], fix["to"], fix["letter"], "clear" if fix["to"] == "clear" else "off-key"] if fix.get("letter") else
                                    [fix["chain"], fix["to"], keys.get(fix["chain"], {}).get(fix["to"]), "relabelled"])
                 st["relabelled"] += 1
             else:
                 cells[fix["k"]] = None
                 st["unlettered"] += 1
+        # 'adds': a box the alignment left unlettered (or a fix dropped) that is the sign the plaintext needs there, found
+        # by eye in the review of dropped boxes (typically the neighbour of a dropped box when a run is shifted by one)
+        st["added"] = 0
+        for ad in json.loads(rl.read_text(encoding="utf-8")).get("adds", []):
+            cells = pages.get(ad["image"], {}).get("lines", {}).get(str(ad["line"]))
+            if not cells or ad["k"] >= len(cells) or cells[ad["k"]]:      # only an empty box
+                st.setdefault("add_missed", 0); st["add_missed"] += 1; continue
+            cells[ad["k"]] = [ad["chain"], ad["to"], ad.get("letter") or keys.get(ad["chain"], {}).get(ad["to"]), "relabelled"]
+            st["added"] += 1
         merges = {(m["chain"], m["frm"]): m["to"] for m in json.loads(rl.read_text(encoding="utf-8")).get("merges", [])}
         st["merged_labels"] = 0
         for pg in pages.values():
