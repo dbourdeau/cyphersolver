@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sultan Hasan complex: height-tiered grey-box</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  html,body{margin:0;height:100%;background:#cfd6dc;font:14px system-ui,sans-serif;color:#222}
+  #ui{position:fixed;left:12px;top:12px;background:rgba(255,255,255,.9);padding:10px 12px;border-radius:8px;max-width:300px;line-height:1.4}
+  #ui h1{font-size:14px;margin:0 0 6px}
+  #ui label{display:block;margin:3px 0}
+  #ui small{color:#555;display:block;margin-top:6px}
+  .sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+  #legend div{margin:2px 0;font-size:13px}
+  #legend i{color:#666;font-style:normal}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="ui">
+  <h1>Sultan Hasan complex, Cairo (1356–63)</h1>
+  <div id="legend"></div>
+  <label><input id="cut" type="checkbox"> Cutaway along the long axis</label>
+  <label><button id="inside">Inside the tomb chamber</button> <button id="over">Overview</button></label>
+  <label><input id="plan" type="checkbox"> 1908 plan underlay</label>
+  <label><input id="grid" type="checkbox" checked> 10 m grid</label>
+  <small>Footprint traced from the 1908 plan. Heights read off Pascal Coste's measured plates (1818–26), to about ±0.5 m; the tier zones are placed by eye. Dome and minarets are schematic. No openings, no interior. Confidence: A- read from Coste, B partly inferred, C secondary sources only. See heights.md.</small>
+  <small id="stats"></small>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+const PXM = 18.01, CX = 1540, CY = 1027, IMG_W = 3000, IMG_H = 2256;   // must match tools/vec.py
+const renderer = new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(devicePixelRatio);
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xcfd6dc);
+scene.fog = new THREE.Fog(0xcfd6dc, 300, 800);
+const camera = new THREE.PerspectiveCamera(45, innerWidth/innerHeight, 1, 2500);
+camera.position.set(-150, 85, 150);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(15, 20, 0); controls.maxPolarAngle = Math.PI/2 - 0.02;
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8470, 0.9));
+const sun = new THREE.DirectionalLight(0xfff2dc, 2.2);
+sun.position.set(-90, 170, 70); sun.castShadow = true;
+Object.assign(sun.shadow.camera, {left:-120,right:120,top:120,bottom:-120,near:10,far:450});
+sun.shadow.mapSize.set(2048, 2048);
+scene.add(sun);
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(1800, 1800),
+  new THREE.MeshStandardMaterial({color:0xd9cfb8, roughness:1}));
+ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; scene.add(ground);
+
+const tex = new THREE.TextureLoader().load('source/plan_1908_mit_dome_157417.jpg');
+tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+const planMesh = new THREE.Mesh(new THREE.PlaneGeometry(IMG_W/PXM, IMG_H/PXM),
+  new THREE.MeshBasicMaterial({map:tex, transparent:true, opacity:.85, depthWrite:false}));
+planMesh.rotation.x = -Math.PI/2;
+planMesh.position.set((IMG_W/2 - CX)/PXM, 0.05, (IMG_H/2 - CY)/PXM);
+planMesh.visible = false;
+scene.add(planMesh);
+
+const grid = new THREE.GridHelper(400, 40, 0x444444, 0x999999);
+grid.position.y = 0.1; scene.add(grid);
+
+// plan "up" is about 42 deg east of north, so north is 42 deg anticlockwise of plan-up (-z)
+scene.add(new THREE.ArrowHelper(new THREE.Vector3(-Math.sin(42*Math.PI/180), 0, -Math.cos(42*Math.PI/180)),
+  new THREE.Vector3(90, 0.3, -70), 24, 0xaa2222, 5, 4));
+
+const COL = {roofs:0xc9b98f, court:0xb39f72, portal:0xb5714f, mausoleum:0xa9a9a2};
+const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
+  [k, new THREE.MeshStandardMaterial({color:c, roughness:.95, side:THREE.DoubleSide})]));
+const stone = new THREE.MeshStandardMaterial({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
+const domeMat = new THREE.MeshStandardMaterial({color:0x9aa39a, roughness:.8, side:THREE.DoubleSide});
+
+const ui = id => document.getElementById(id);
+const add = (m, shadow=true) => { m.castShadow = m.receiveShadow = shadow; scene.add(m); return m; };
+
+// ---- mausoleum: parametric, from Coste XXI/XXII (heights above slab base) ----
+const M_COL = {marble:0xe9e2d2, gold:0xb89b4a, dark:0x2c3442, niche:0x7a6b55, mihrab:0x3a2f26, hood:[0xd8cdb5,0xcdbf9a], band:0xcdbf9a};
+const flat = (c, side=THREE.DoubleSide) => new THREE.MeshStandardMaterial({color:c, roughness:.9, side});
+const archShape = (w, h, rise) => {      // lancet: rectangle w x (h-rise) topped by a pointed arch of height `rise`, base centred on x=0
+  const s = new THREE.Shape(), r = (rise*rise + (w/2)*(w/2)) / (2*rise);
+  s.moveTo(-w/2, 0); s.lineTo(w/2, 0); s.lineTo(w/2, h - rise);
+  s.quadraticCurveTo(w/2*.55, h - rise + rise*.55, 0, h);     // pointed top, schematic
+  s.quadraticCurveTo(-w/2*.55, h - rise + rise*.55, -w/2, h - rise); s.lineTo(-w/2, 0);
+  return s;
+};
+// wall slab: `len` along the wall, thickness t, height y0..y1, holes = [{u, y, w, h, rise}] through-openings
+function slab(alongX, cx, cz, off, len, t, y0, y1, holes, mat){
+  const sh = new THREE.Shape([[-len/2,y0],[len/2,y0],[len/2,y1],[-len/2,y1]].map(([x,y]) => new THREE.Vector2(x, y)));
+  for (const h of holes){
+    const a = archShape(h.w, h.h, h.rise), pts = a.getPoints(12);
+    sh.holes.push(new THREE.Path(pts.map(p => new THREE.Vector2(p.x + h.u, p.y + h.y))));
+  }
+  const g = new THREE.ExtrudeGeometry(sh, {depth:t, bevelEnabled:false});
+  g.translate(0, 0, -t/2);
+  if (!alongX) g.rotateY(Math.PI/2);
+  const m = add(new THREE.Mesh(g, mat));
+  m.position.set(alongX ? cx : cx + off, 0, alongX ? cz + off : cz);
+  return m;
+}
+const plane = (cx, cz, face, u, y0, y1, w, color, shape) => {   // decal on the interior face of the +x wall
+  const g = shape ? new THREE.ShapeGeometry(shape) : new THREE.PlaneGeometry(w, y1 - y0);
+  const m = new THREE.Mesh(g, flat(color)); m.rotation.y = -Math.PI/2;
+  m.position.set(cx + face - .03, shape ? y0 : (y0 + y1)/2, cz + u);
+  scene.add(m); return m;
+};
+function buildMausoleum(Mz){
+  const {cx, cz, outer, inner, floor, block_top:bt, drum_inner:di, drum_outer:dO, drum_top:dt, sill, win_top, pinnacle_top} = Mz;
+  const t = outer - inner, wall = flat(0xa9a9a2);
+  // chamber floor / foundation fill
+  const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), flat(0xcfc6b0))); fl.position.set(cx, floor/2, cz);
+  // lower walls: N, S full length; W has the doorway to the liwan; E is solid (mihrab wall)
+  const door = [{u:0, y:floor, w:3.2, h:7.0, rise:1.6}];
+  slab(true,  cx, cz, -(inner + t/2), 2*outer, t, 0, bt, [], wall);
+  slab(true,  cx, cz,  (inner + t/2), 2*outer, t, 0, bt, [], wall);
+  slab(false, cx, cz, -(inner + t/2), 2*inner, t, 0, bt, door, wall);
+  slab(false, cx, cz,  (inner + t/2), 2*inner, t, 0, bt, [], wall);
+  // drum with three lancet windows per side (only the east side is drawn by Coste; the rest are assumed)
+  const wins = [-7.2, 0, 7.2].map(u => ({u, y:sill, w:1.5, h:win_top - sill, rise:1.0}));
+  const td = dO - di;
+  slab(true,  cx, cz, -(di + td/2), 2*dO, td, bt, dt, wins, wall);
+  slab(true,  cx, cz,  (di + td/2), 2*dO, td, bt, dt, wins, wall);
+  slab(false, cx, cz, -(di + td/2), 2*di, td, bt, dt, wins, wall);
+  slab(false, cx, cz,  (di + td/2), 2*di, td, bt, dt, wins, wall);
+  // step ledge between block top and the wider drum interior
+  // corner pinnacles
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]){
+    const p = add(new THREE.Mesh(new THREE.ConeGeometry(1.35, pinnacle_top - dt, 4), wall));
+    p.position.set(cx + sx*(dO - .8), (dt + pinnacle_top)/2, cz + sz*(dO - .8)); p.rotation.y = Math.PI/4;
+  }
+  // muqarnas corner hoods: stepped right-triangle prisms growing up the corners
+  const n = 7, dh = (Mz.hood_y1 - Mz.hood_y0) / n;
+  for (let i = 0; i < n; i++){
+    const L = Mz.hood_leg0 + i*(Mz.hood_leg1 - Mz.hood_leg0)/(n - 1);
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]){
+      const X = cx + sx*inner, Z = cz + sz*inner;
+      const sh = new THREE.Shape([new THREE.Vector2(X, Z), new THREE.Vector2(X - sx*L, Z), new THREE.Vector2(X, Z - sz*L)]);
+      const g = new THREE.ExtrudeGeometry(sh, {depth:dh, bevelEnabled:false});
+      g.rotateX(Math.PI/2); g.translate(0, Mz.hood_y0 + (i + 1)*dh, 0);
+      add(new THREE.Mesh(g, flat(M_COL.hood[i % 2])));
+    }
+  }
+  // frieze band above the hoods, projecting 0.35 m into the chamber
+  const bandH = bt - Mz.hood_y1, bm = flat(M_COL.band);
+  for (const s of [-1, 1]){
+    const bx = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, bandH, .35), bm)); bx.position.set(cx, Mz.hood_y1 + bandH/2, cz + s*(inner - .175));
+    const bz = add(new THREE.Mesh(new THREE.BoxGeometry(.35, bandH, 2*inner), bm)); bz.position.set(cx + s*(inner - .175), Mz.hood_y1 + bandH/2, cz);
+  }
+  // east (qibla) wall decals, positions read off Coste XXII; 'u' is the offset along z from the chamber centre
+  const F = inner;
+  plane(cx, cz, F, 0, floor, 11.1, 2*inner - .4, M_COL.marble);                       // marble dado
+  plane(cx, cz, F, 0, 11.7, 13.3, 2*inner - .4, M_COL.gold);                           // inscription band
+  const mih = new THREE.Shape(archShape(3.4, 6.6, 1.6).getPoints(12).map(p => new THREE.Vector2(p.x, p.y)));
+  const mm = plane(cx, cz, F - .02, 0, floor, 0, 0, M_COL.mihrab, mih); mm.position.z = cz;  // mihrab recess
+  for (const u of [-6.8, 7.0]){
+    const dn = new THREE.Shape(archShape(2.4, 6.3, 1.4).getPoints(12).map(p => new THREE.Vector2(p.x, p.y)));
+    const m = plane(cx, cz, F - .02, u, floor, 0, 0, M_COL.niche, dn); m.position.z = cz + u;   // side niches
+    const wn = new THREE.Shape(archShape(2.7, 6.2, 1.5).getPoints(12).map(p => new THREE.Vector2(p.x, p.y)));
+    const w = plane(cx, cz, F - .02, u, floor + 11.3, 0, 0, M_COL.dark, wn); w.position.z = cz + u; // windows
+  }
+  const rose = new THREE.Mesh(new THREE.CircleGeometry(1.3, 32), flat(M_COL.dark)); rose.rotation.y = -Math.PI/2;
+  rose.position.set(cx + F - .05, 19.7, cz); scene.add(rose);
+  // marble dado and band on the north and south walls (assumed, not drawn by Coste)
+  for (const s of [-1, 1]){
+    for (const [y0, y1, c] of [[floor, 11.1, M_COL.marble], [11.7, 13.3, M_COL.gold]]){
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(2*inner - .4, y1 - y0), flat(c)); m.rotation.y = s > 0 ? Math.PI : 0;
+      m.position.set(cx, (y0 + y1)/2, cz + s*(inner - .03)); scene.add(m);
+    }
+  }
+  const lamp = new THREE.PointLight(0xffe2b0, 220, 70, 1.4); lamp.position.set(cx, 22, cz); scene.add(lamp);
+}
+
+fetch('walls3d.json').then(r => r.json()).then(d => {
+  for (const p of d.pieces){
+    const shape = new THREE.Shape(p.outer.map(([x,z]) => new THREE.Vector2(x, z)));
+    for (const h of p.holes) shape.holes.push(new THREE.Path(h.map(([x,z]) => new THREE.Vector2(x, z))));
+    const g = new THREE.ExtrudeGeometry(shape, {depth:p.h, bevelEnabled:false});
+    g.rotateX(Math.PI/2);          // shape y -> world z, extrusion points down from y=0
+    g.translate(0, p.h, 0);        // stand it on the ground
+    add(new THREE.Mesh(g, mats[p.tier]));
+  }
+
+  buildMausoleum(d.mausoleum);
+
+  // dome: two-centred pointed arch, radius R, centre offset so it springs vertically at ring radius
+  const D = d.dome, rise = D.crown - D.spring, r0 = D.ring_radius;
+  const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
+  const prof = [];
+  for (let i = 0; i <= 40; i++){ const t = th * i/40; prof.push(new THREE.Vector2(Math.max(c + R*Math.cos(t), 0.001), R*Math.sin(t))); }
+  const dome = add(new THREE.Mesh(new THREE.LatheGeometry(prof, 48), domeMat));
+  dome.position.set(D.cx, D.spring, D.cz);
+  const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
+  fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
+
+  // minarets: schematic stack, heights from Coste XXI
+  const M = d.minaret_profile;
+  const seg = (x, z, r0, r1, y0, y1, n=8) => {
+    const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, y1 - y0, n), stone));
+    m.position.set(x, (y0 + y1)/2, z); m.rotation.y = Math.PI/8;
+  };
+  for (const m of d.minarets){
+    seg(m.x, m.z, 3.7, 3.0, M.base, M.gallery1 - 1);
+    seg(m.x, m.z, 4.4, 4.4, M.gallery1 - 1, M.gallery1 + .4, 16);       // first gallery
+    seg(m.x, m.z, 2.6, 2.2, M.gallery1 + .4, 73);
+    seg(m.x, m.z, 3.3, 3.3, 73, 74.2, 16);                              // second gallery
+    seg(m.x, m.z, 2.0, 1.8, 74.2, 78);
+    seg(m.x, m.z, 1.8, .3, 78, M.stone_top + .5, 12);                   // cap
+    seg(m.x, m.z, .3, .2, M.stone_top + .5, M.finial_top, 6);           // finial
+  }
+
+  const names = {mausoleum:'Mausoleum block', portal:'Entrance portal', court:'Court fronts', roofs:'Roofs / street wall'};
+  ui('legend').innerHTML = d.tiers.map(t =>
+    `<div><span class="sw" style="background:#${COL[t.id].toString(16).padStart(6,'0')}"></span>${names[t.id]} ${t.height} m <i>(${t.confidence})</i></div>`).join('') +
+    `<div><span class="sw" style="background:#9aa39a"></span>Dome crown ${d.dome.crown} m, finial ${d.dome.finial_top} m <i>(${d.dome.conf})</i></div>` +
+    `<div><span class="sw" style="background:#cfc6ae"></span>Minarets ${M.stone_top} m stone, ${M.finial_top} m finial <i>(${M.conf})</i></div>`;
+  ui('stats').textContent = `${d.pieces.length} wall pieces, ${PXM} px/m`;
+  window.__ready = () => scene.children.length;
+});
+
+// cutaway: remove everything south of z = chamber centre, like Coste's long section (Plate XXI)
+renderer.localClippingEnabled = true;
+const clip = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0.4);
+ui('cut').onchange = e => {
+  const seen = new Set();
+  scene.traverse(o => { if (o.material && o !== ground && o !== planMesh && !seen.has(o.material)){
+    seen.add(o.material); o.material.clippingPlanes = e.target.checked ? [clip] : []; o.material.needsUpdate = true; } });
+};
+ui('inside').onclick = () => {      // stand in the tomb chamber, looking at the mihrab wall
+  camera.position.set(52, 9, 0.4); controls.target.set(68, 14, 0.4); controls.update();
+};
+ui('over').onclick = () => { camera.position.set(-150, 85, 150); controls.target.set(15, 20, 0); controls.update(); };
+ui('plan').onchange = e => planMesh.visible = e.target.checked;
+ui('grid').onchange = e => grid.visible = e.target.checked;
+addEventListener('resize', () => {
+  camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+window.__view = {camera, controls};
+</script>
+</body>
+</html>
