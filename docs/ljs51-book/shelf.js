@@ -1,0 +1,245 @@
+// The reading room's books: volumes already standing in the glazed cases of the Ẓāhirīya model are lent
+// out to the books listed in books/index.json. Each lent volume is hidden in the baked case and replaced by a
+// book of the same size and pose dressed in that book's own spine, boards and page edges. Point at it to
+// see what it is; click it to take it down: it slides out of the case, the book on the table is pushed aside,
+// and it is carried to the table and opened.
+// Units are those of the book viewer: one unit is 18 cm and the table top is y = 0.
+import * as THREE from 'three';
+
+// The wall case on the reader's left, the nearest glazed case in view from the reading table.
+const ANCHOR = new THREE.Vector3(-14.6, 3.2, -3.0);
+const REACH = 9;                         // how far along the case books may be taken from
+const EYE = { min: .6, max: 10.2 };      // shelf heights a reader can see into
+
+export async function addShelf({ world, camera, element, current, active, onTake, onStart, onReadCurrent, tableBook,
+    index = 'books/index.json' }) {
+  const list = await fetch(index).then(r => r.ok ? r.json() : []).catch(() => []);
+  const lib = world.userData.librarySlots;
+  if (!list.length || !lib) return null;
+
+  // ---- choose the volumes to lend: the top book of each pile in the case nearest the anchor -----------
+  const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
+  const candidates = [];
+  for (const s of lib.slots) {
+    s.matrix.decompose(pos, q, sc);
+    if (s.wrapped || s.w < .7 || s.h < .16 || pos.y < EYE.min || pos.y > EYE.max) continue;
+    if (pos.distanceTo(ANCHOR) > REACH) continue;
+    candidates.push({ s, p: pos.clone(), q: q.clone() });
+  }
+  if (!candidates.length) return null;
+  // the case's direction: the volumes' own x axis; its outward face: their +z
+  const along = new THREE.Vector3(1, 0, 0).applyQuaternion(candidates[0].q).setY(0).normalize();
+  const outward = new THREE.Vector3(0, 0, 1).applyQuaternion(candidates[0].q).setY(0).normalize();
+  // keep to one stretch of the case between its posts: the window along it that holds the most volumes
+  const at = c => c.p.dot(along), SPAN = 5.2;
+  let best = 0, from = 0;
+  for (const c of candidates) {
+    const n = candidates.filter(d => at(d) >= at(c) && at(d) <= at(c) + SPAN).length;
+    if (n > best) { best = n; from = at(c); }
+  }
+  const inBay = candidates.filter(c => at(c) >= from && at(c) <= from + SPAN);
+  // Stand in front of that stretch, and lend only volumes that can be seen from there: posts, rails and
+  // other piles hide some of them. Glass does not count as a blocker.
+  const centre = inBay.reduce((a, c) => a.add(c.p), new THREE.Vector3()).divideScalar(inBay.length);
+  const stand = centre.clone().addScaledVector(outward, 9.5).add(new THREE.Vector3(0, .4, 0));
+  const sight = new THREE.Raycaster();
+  const blockers = [];
+  world.traverse(o => { if (o.isMesh && !(o.material?.transparent)) blockers.push(o); });
+  const seen = inBay.filter(c => {
+    const toward = c.p.clone().sub(stand), far = toward.length();
+    sight.set(stand, toward.normalize()); sight.far = far + 2;
+    const hit = sight.intersectObjects(blockers, false)[0];
+    return hit && hit.distance > far - c.s.d / 2 - .45;        // the first thing hit is this volume's own face
+  });
+  const piles = new Map();
+  for (const c of seen) {
+    const key = `${Math.round(c.p.dot(along) / .9)}:${Math.round(c.p.y / 3.2)}`;   // a pile on one shelf
+    if (!piles.has(key)) piles.set(key, []);
+    piles.get(key).push(c);
+  }
+  const ordered = [...piles.values()].map(p => p.sort((a, b) => b.p.y - a.p.y))
+    .sort((a, b) => a[0].p.dot(along) - b[0].p.dot(along));
+  const chosen = [];
+  for (let depth = 0; chosen.length < list.length && depth < 3; depth++)
+    for (const pile of ordered) if (pile[depth] && chosen.length < list.length) chosen.push(pile[depth]);
+  // solved books on the upper shelves, unsolved ones below
+  chosen.sort((a, b) => b.p.y - a.p.y || a.p.dot(along) - b.p.dot(along));
+  const entries = [...list.filter(e => e.kind !== 'unsolved'), ...list.filter(e => e.kind === 'unsolved')];
+
+  // ---- the lent books: each wears its own model's spine, boards and page edges ----------------------------
+  // The volumes lie flat, as the cases store them, with the spine towards the glass.
+  const tex = new THREE.TextureLoader();
+  const load = (url, turn = 0) => {
+    const t = tex.load(url, () => { dirty = true; });
+    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+    if (turn) { t.center.set(.5, .5); t.rotation = turn; }
+    return t;
+  };
+  async function assets(e) {
+    const base = e.id === 'ljs51' ? '' : e.id === 'voynich' ? 'voynich/' : `books/${e.id}/`;
+    const pages = await fetch(base + 'pages.json').then(r => r.json()).catch(() => null);
+    if (!pages) return null;
+    if (e.id === 'ljs51') return { base, spine: pages.at(-1).id, front: pages[0].id, back: pages.at(-2).id, rtl: true };
+    const leaves = pages.filter(p => p.front);
+    return { base, spine: pages.find(p => p.spine)?.spine.id, front: leaves[0].front.id, back: leaves.at(-1).back.id,
+      rtl: e.direction === 'rtl' };
+  }
+  const edgeColor = new THREE.MeshStandardMaterial({ color: 0xd2c3a2, roughness: .95 });
+  const books = [];
+  entries.forEach((e, i) => {
+    const c = chosen[i]; if (!c) return;
+    const { s } = c;
+    lib.setShown(s, false);
+    const plain = new THREE.MeshStandardMaterial({ color: new THREE.Color(e.spine?.color || s.cover), roughness: .72 });
+    // BoxGeometry faces: +x, -x, +y (the upper board), -y, +z (the spine, facing the glass), -z (fore-edge)
+    const mats = [edgeColor, edgeColor, plain, plain, plain, edgeColor];
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(s.w + .02, s.h, s.d + .02), mats);
+    mesh.castShadow = mesh.receiveShadow = true;
+    s.matrix.decompose(mesh.position, mesh.quaternion, sc);
+    mesh.userData = { entry: e, slot: s, home: mesh.position.clone(), out: 0, want: 0,
+      outward: new THREE.Vector3(0, 0, 1).applyQuaternion(mesh.quaternion) };
+    mesh.visible = e.id !== current;                     // the book on the table leaves a gap in its pile
+    world.add(mesh); books.push(mesh);
+    assets(e).then(a => {
+      if (!a) return;
+      const m = (url, turn) => new THREE.MeshStandardMaterial({ map: load(url, turn), roughness: .78 });
+      const page = id => `${a.base}pages/${id}.jpg`;
+      // the spine photograph runs up the spine; lying flat it runs across, head to the reader's left
+      mats[4] = m(page(a.spine), a.rtl ? -Math.PI / 2 : Math.PI / 2);
+      // upper board: the front cover, its spine edge against the spine
+      mats[2] = m(page(a.front), a.rtl ? Math.PI / 2 : -Math.PI / 2);
+      mats[3] = m(page(a.back), a.rtl ? -Math.PI / 2 : Math.PI / 2);
+      const edges = m(`${a.base}stack-left.jpg`);
+      mats[0] = mats[1] = mats[5] = edges;
+      mesh.material = mats.slice();
+      dirty = true;
+    });
+  });
+
+  // ---- pointing and picking ----------------------------------------------------------------------------
+  const tip = document.createElement('div');
+  Object.assign(tip.style, { position: 'fixed', pointerEvents: 'none', zIndex: 20, padding: '7px 10px', maxWidth: '300px',
+    borderRadius: '7px', background: 'rgba(20,17,14,.9)', border: '1px solid rgba(239,230,212,.2)', color: '#efe6d4',
+    font: '13px/1.35 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif', display: 'none' });
+  document.body.append(tip);
+  const veil = document.createElement('div');
+  Object.assign(veil.style, { position: 'fixed', inset: 0, background: '#14110e', opacity: 0, pointerEvents: 'none',
+    transition: 'opacity .45s', zIndex: 30 });
+  document.body.append(veil);
+
+  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+  let hover = null, pressed = null, taking = null, dirty = true;
+  function pick(x, y) {
+    if (taking || !active()) return null;
+    const r = element.getBoundingClientRect();
+    ndc.set(((x - r.left) / r.width) * 2 - 1, -((y - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ndc, camera);
+    const hit = ray.intersectObjects(books.filter(m => m.visible), false)[0];
+    return hit && hit.distance < 45 ? hit.object : null;
+  }
+  function setHover(m, x, y) {
+    if (hover !== m) {
+      if (hover) hover.userData.want = 0;
+      hover = m; dirty = true;
+      if (m) m.userData.want = 1;
+      element.style.cursor = m ? 'pointer' : '';
+    }
+    if (!m) { tip.style.display = 'none'; return; }
+    const e = m.userData.entry;
+    tip.replaceChildren();
+    const t = document.createElement('div'); t.style.fontWeight = '600'; t.textContent = e.title;
+    const d = document.createElement('div'); d.style.color = '#a99f8c';
+    d.textContent = [e.date, e.place, e.kind === 'unsolved' ? 'unsolved' : null].filter(Boolean).join(' · ');
+    const h = document.createElement('div'); h.style.color = '#d9a65a'; h.style.marginTop = '3px';
+    h.textContent = 'Click to take it to the table';
+    tip.append(t, d, h);
+    tip.style.display = 'block';
+    const r = element.getBoundingClientRect();
+    tip.style.left = `${Math.min(x + 16, r.right - 310)}px`; tip.style.top = `${y + 18}px`;
+  }
+  element.addEventListener('pointermove', e => {
+    if (document.pointerLockElement === element) return;
+    setHover(pick(e.clientX, e.clientY), e.clientX, e.clientY);
+  });
+  element.addEventListener('pointerleave', () => setHover(null));
+  // Capture phase: a press on a lent book must not start the fly controls' drag-to-look or the orbit.
+  element.addEventListener('pointerdown', e => {
+    if (e.button !== 0 || document.pointerLockElement === element) return;
+    const m = pick(e.clientX, e.clientY);
+    if (!m) return;
+    pressed = { m, x: e.clientX, y: e.clientY };
+    e.stopImmediatePropagation(); e.preventDefault();
+  }, true);
+  element.addEventListener('pointerup', e => {
+    if (!pressed) return;
+    const { m, x, y } = pressed; pressed = null;
+    if (Math.hypot(e.clientX - x, e.clientY - y) < 8 && pick(e.clientX, e.clientY) === m) take(m.userData.entry.id);
+  }, true);
+  // In mouse-look (pointer lock) the book under the centre of the screen is the one pointed at.
+  document.addEventListener('mousedown', e => {
+    if (document.pointerLockElement !== element || e.button !== 0) return;
+    const r = element.getBoundingClientRect();
+    const m = pick(r.left + r.width / 2, r.top + r.height / 2);
+    if (m) { document.exitPointerLock(); take(m.userData.entry.id); }
+  });
+
+  // ---- taking a book down ------------------------------------------------------------------------------
+  function take(id) {
+    if (taking) return;
+    if (id === current) { onReadCurrent?.(); return; }
+    const m = books.find(b => b.userData.entry.id === id);
+    if (!m || !m.visible) { onTake(id); return; }
+    setHover(null);
+    const u = m.userData;
+    const start = m.position.clone(), startQ = m.quaternion.clone();
+    const pulled = start.clone().addScaledVector(u.outward, u.slot.d + 1.2);
+    const end = new THREE.Vector3(0, u.slot.h / 2 + .002, 0);
+    const lift = pulled.clone().lerp(end, .5).setY(Math.max(pulled.y, end.y) + 2.2);
+    // lying flat on the table with its spine to the reader's left
+    const endQ = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), u.slot.spineSide > 0 ? Math.PI : 0);
+    onStart?.(id);
+    taking = { m, id, t0: performance.now(), start, startQ, pulled, lift, end, endQ, tableFrom: tableBook?.position.clone() };
+  }
+  const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  const bez = (a, b, c, t, out) => out.copy(a).multiplyScalar((1 - t) ** 2).addScaledVector(b, 2 * (1 - t) * t).addScaledVector(c, t * t);
+  const tmp = new THREE.Vector3();
+
+  // Where to stand to see the lent books: in front of the case, at eye level.
+  function viewpoint() {
+    const box = new THREE.Box3();
+    for (const m of books) if (m.visible) box.expandByPoint(m.userData.home);
+    return { position: stand.clone(), target: box.isEmpty() ? centre.clone() : box.getCenter(new THREE.Vector3()) };
+  }
+  return {
+    take, viewpoint, books,
+    update(now) {
+      let changed = dirty; dirty = false;
+      for (const m of books) {   // a pointed-at book slides partway out of its pile
+        const u = m.userData;
+        if (taking?.m === m) continue;
+        if (Math.abs(u.out - u.want) > .001) {
+          u.out += (u.want - u.out) * .2; changed = true;
+          m.position.copy(u.home).addScaledVector(u.outward, .45 * u.out);
+        }
+      }
+      if (taking) {
+        const k = (now - taking.t0) / 1000, m = taking.m;
+        if (k < .6) {                                    // out of the case
+          m.position.lerpVectors(taking.start, taking.pulled, ease(k / .6));
+        } else if (k < 2.0) {                            // carried to the table
+          const t = ease((k - .6) / 1.4);
+          bez(taking.pulled, taking.lift, taking.end, t, m.position);
+          m.quaternion.slerpQuaternions(taking.startQ, taking.endQ, t);
+        } else if (!taking.left) {
+          m.position.copy(taking.end); m.quaternion.copy(taking.endQ);
+          taking.left = true; veil.style.opacity = 1;
+          setTimeout(() => onTake(taking.id), 480);
+        }
+        if (tableBook && taking.tableFrom && k < 1.4)    // the open book is slid away along the table
+          tableBook.position.copy(taking.tableFrom).add(tmp.set(0, 0, -3.2 * ease(Math.min(1, k / 1.2))));
+        changed = true;
+      }
+      return changed;
+    },
+  };
+}

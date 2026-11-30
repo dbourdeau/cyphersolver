@@ -557,7 +557,7 @@ def build_library():
     path = HERE / 'ljs51-book' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
-    assets = ('book.js', 'library.js', 'translations.json')
+    assets = ('book.js', 'library.js', 'shelf.js', 'translations.json')
     version = hashlib.sha1(b''.join(path.with_name(name).read_bytes().replace(b'\r\n', b'\n') for name in assets)).hexdigest()[:8]
     s = re.sub(r'src="book\.js(?:\?v=[^"]*)?"', f'src="book.js?v={version}"', s)
     path.write_text(s, encoding='utf-8')

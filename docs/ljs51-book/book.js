@@ -19,14 +19,18 @@ const MOGILA = !DESK && params.get('room') === 'mogila';
 // ?book=voynich reads Beinecke MS 408 instead of Penn LJS 51. It is a left-to-right codex, so the whole
 // model is mirrored (the pages that LJS 51 turns from left to right turn from right to left) and scaled to
 // its real size against the 18 cm LJS 51 unit.
-const VOY = params.get('book') === 'voynich';
-const BASE = VOY ? (params.get('data') || 'voynich/') : '';
-const config = VOY ? await (await fetch(BASE + 'config.json')).json() : null;
-const S = VOY ? config.dims.heightMm / 180 : 1;
+// ?book=<id> reads another book from the shelf: voynich/ or books/<id>/ (books/index.json lists them).
+const BOOK = /^[a-z0-9_-]{1,40}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
+const EXT = BOOK !== 'ljs51';                     // a book described by a config.json, not the built-in LJS 51
+const VOY = BOOK === 'voynich';
+const BASE = !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
+const config = EXT ? await (await fetch(BASE + 'config.json')).json() : null;
+const LTR = EXT && (config.direction ?? 'ltr') !== 'rtl';   // read left to right: the model is mirrored
+const S = EXT ? config.dims.heightMm / 180 : 1;
 // The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
 // x written to a mesh is multiplied by MX, and faces are drawn on the other side. (A negative scale on the
 // group would do the same, but it breaks the shadow pass.)
-const MX = VOY ? -1 : 1;
+const MX = LTR ? -1 : 1;
 if (EMBED) document.body.classList.add('embed');
 if (DESK) document.body.classList.add('reading-desk');
 if (MOGILA) {
@@ -37,7 +41,7 @@ const pages = await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 
 const cutMeshes = await (await fetch(BASE + 'leaf-meshes.json')).json();
 const leaves = [];
 let spineImg;
-if (VOY) {                                                 // one object per leaf, plus the spine photograph
+if (EXT) {                                                 // one object per leaf, plus the spine photograph
   for (const entry of pages) {
     if (entry.spine) spineImg = entry.spine;
     else leaves.push({ front: entry.front, back: entry.back, fold: entry.fold || null });
@@ -50,18 +54,18 @@ const N = leaves.length;                                   // LJS 51: 112 leaves
 
 // ---- dimensions (text-block height = 1) -------------------------------------------------
 const H = 1;
-const W = VOY ? config.dims.leafAspect : 124/180;   // Penn's catalogue dimensions, in units of leaf height
-const BOARD_H = VOY ? config.dims.coverToLeafHeight : H;   // the bound volume is 180 x 135 mm
-const BT = VOY ? config.dims.boardThickness : .020;   // approximate board thickness from the end view at 9.95 s
-const PAGES_T = VOY ? config.dims.pagesThickness : .108;   // thickness of the paper leaves together
+const W = EXT ? config.dims.leafAspect : 124/180;   // Penn's catalogue dimensions, in units of leaf height
+const BOARD_H = EXT ? config.dims.coverToLeafHeight : H;   // the bound volume is 180 x 135 mm
+const BT = EXT ? config.dims.boardThickness : .020;   // approximate board thickness from the end view at 9.95 s
+const PAGES_T = EXT ? config.dims.pagesThickness : .108;   // thickness of the paper leaves together
 const D = PAGES_T / (N - 2);
 const NU = 48;                     // segments across a leaf
 // Which faces' photographs are flipped before they are drawn. LJS 51's versos are photographed with the
 // spine on the right, so only they need it. MS 408's photographs all have the spine on the left, and the
 // model is mirrored, so every leaf photograph is flipped back.
-const FLIP_FRONT = VOY, FLIP_BACK = true;
-const FLIP_BOARD_FRONT = VOY, FLIP_BOARD_BACK = VOY && !!config.flipBoardBack;
-const WB = VOY ? W * config.dims.coverToLeafWidth : 135/180;   // board width
+const FLIP_FRONT = LTR, FLIP_BACK = true;
+const FLIP_BOARD_FRONT = false, FLIP_BOARD_BACK = false;   // the boards are placed mirrored, not drawn mirrored
+const WB = EXT ? W * config.dims.coverToLeafWidth : 135/180;   // board width
 const isBoard = i => i === 0 || i === N - 1;
 const th = leaves.map((_, i) => isBoard(i) ? BT : D);
 const pre = [0]; for (let i = 0; i < N; i++) pre.push(pre[i] + th[i]);   // pre[i] = sum th[0..i-1]
@@ -72,7 +76,7 @@ const sewing = th.map((width,i) => (pre[i]+width/2)/TOTAL);
 // Penn's collation. Folded sheets in each gathering share a sewing station.
 // The degree of bunching is inferred; the endleaves keep their own positions.
 let gatheringStart = 3;
-for (const count of VOY ? [] : [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
+for (const count of EXT ? [] : [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
   const centre = (pre[gatheringStart]+pre[gatheringStart+count])/(2*TOTAL);
   for (let i=gatheringStart;i<gatheringStart+count;i++) sewing[i] += .42*(centre-sewing[i]);
   gatheringStart += count;
@@ -284,7 +288,7 @@ function updateDetails(now) {
   }
   if (key === detailView || now - detailSince < 180) return;
   const faces = [[leaves[current], false], [leaves[current - 1], true]]
-    .filter(([L]) => L && (VOY ? !L.board : L.i >= 3 && L.i <= 108))
+    .filter(([L]) => L && (EXT ? !L.board : L.i >= 3 && L.i <= 108))
     .map(([L, back]) => ({
       leaf: L,
       id: (back ? L.back : L.front).id,
@@ -412,8 +416,8 @@ function fitPiles() {
 function makeCutGeometry(cut) {
   const g = new THREE.BufferGeometry(), frontUV = [], backUV = [];
   for (const [x, y, bx, by] of cut.vertices) {
-    frontUV.push(VOY ? 1 - x / 450 : x / 450, 1 - y / 650);
-    backUV.push(VOY && config.backUV === 'photo' ? 1 - bx / 450 : bx / 450, 1 - by / 650);
+    frontUV.push(LTR ? 1 - x / 450 : x / 450, 1 - y / 650);
+    backUV.push(EXT && config.backUV === 'photo' ? 1 - bx / 450 : bx / 450, 1 - by / 650);
   }
   g.setIndex(cut.indices);
   g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(cut.vertices.length * 3), 3));
@@ -586,7 +590,7 @@ function shapePaper(L) {
       place(v, Math.max(0, Math.min(NU, (1-u)*NU)), z, sign * height * H / 650);
     }
   }
-  if (VOY) for (let v = 0; v < uv.length / 2; v++) p[3*v] = -p[3*v];
+  if (LTR) for (let v = 0; v < uv.length / 2; v++) p[3*v] = -p[3*v];
   L.geo.attributes.position.needsUpdate = true;
   L.geo.computeVertexNormals(); L.geo.computeBoundingSphere();
   shapeRim(L);
@@ -674,7 +678,7 @@ function shapeFold(L) {
   F.root.visible = true;
   const x1 = XS[NU], y1 = YS[NU];
   const phi = Math.atan2(y1 - YS[NU - 1], x1 - XS[NU - 1]);
-  const phiM = VOY ? Math.PI - phi : phi;            // direction of the free edge in the drawn (mirrored) frame
+  const phiM = LTR ? Math.PI - phi : phi;            // direction of the free edge in the drawn (mirrored) frame
   const cs = Math.cos(phiM) >= 0 ? 1 : -1;            // +1 while the edge points to the right on the screen
   F.root.position.set(MX * x1, y1, 0);
   F.root.rotation.z = phiM;
@@ -767,7 +771,7 @@ function undress(L) {
 // ---- the two piles of resting leaves, as solids shaped like the fan of leaves ---------------------
 // Built from the leaves themselves: rows are sampled leaves, each following its own curve, so
 // the lines on the head, tail and fore-edge bend with the pages. v counts leaves (one line each).
-const plainMat = new THREE.MeshStandardMaterial({ color: VOY ? 0xb3a07f : 0x807668, roughness: 0.95, side: THREE.DoubleSide });
+const plainMat = new THREE.MeshStandardMaterial({ color: EXT ? 0xb3a07f : 0x807668, roughness: 0.95, side: THREE.DoubleSide });
 const ROWS = 20;
 const RX = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
 const RY = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
@@ -991,15 +995,15 @@ const otherRooms = $('otherRooms');
 let reportedOpening;
 function updateUI() {
   const c = current;
-  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${VOY ? 'book=voynich&' : ''}open=${c}`;
+  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${EXT ? `book=${BOOK}&` : ''}open=${c}`;
   if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
     reportedOpening = c;
     window.parent.postMessage({ type: 'ljs51-opening', opening: c }, location.origin);
   }
   const nextPage = c < N ? leaves[c].front.label : '', prevPage = c > 0 ? leaves[c-1].back.label : '';
   // LJS 51 is read right to left, so the page still to read is on the left; MS 408 is the other way round
-  $('lblL').textContent = VOY ? (prevPage && `left: ${prevPage}`) : (nextPage && `left: ${nextPage}`);
-  $('lblR').textContent = VOY ? (nextPage && `right: ${nextPage}`) : (prevPage && `right: ${prevPage}`);
+  $('lblL').textContent = LTR ? (prevPage && `left: ${prevPage}`) : (nextPage && `left: ${nextPage}`);
+  $('lblR').textContent = LTR ? (nextPage && `right: ${nextPage}`) : (prevPage && `right: ${prevPage}`);
   $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;
   if (document.activeElement !== slider) slider.value = c;
   $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
@@ -1021,15 +1025,47 @@ function foldAll() {
   if (any) { foldCamera(false); }
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
+// ---- which book: the chooser in the header, and the book's own title and credit ----------------------
+const keepParams = u => { for (const k of ['room', 'embed', 'desk']) if (params.has(k)) u.searchParams.set(k, params.get(k)); return u; };
+const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href)).href;
 {
-  const here = $(VOY ? 'pickVoynich' : 'pickLjs51');
+  const here = $(VOY ? 'pickVoynich' : BOOK === 'ljs51' ? 'pickLjs51' : '');
   here?.setAttribute('aria-current', 'true');
   for (const id of ['pickLjs51', 'pickVoynich']) {   // keep the room and the opening when switching manuscript
-    const a = $(id); if (!a) continue;
-    const u = new URL(a.getAttribute('href'), location.href);
-    for (const k of ['room', 'embed', 'desk']) if (params.has(k)) u.searchParams.set(k, params.get(k));
-    a.href = u.href;
+    const a = $(id); if (a) a.href = bookURL(id === 'pickVoynich' ? 'voynich' : 'ljs51');
   }
+}
+const shelfList = fetch('books/index.json').then(r => r.ok ? r.json() : []).catch(() => []);
+shelfList.then(list => {   // every book on the shelf, as a plain list for keyboards and small screens
+  const nav = $('manuscripts');
+  if (!nav || !list.length) return;
+  const select = document.createElement('select');
+  select.id = 'bookChoice'; select.setAttribute('aria-label', 'Choose a book from the shelf');
+  for (const [kind, label] of [['solved', 'Read or explained'], ['unsolved', 'Unsolved']]) {
+    const group = document.createElement('optgroup'); group.label = label;
+    for (const b of list.filter(b => (b.kind || 'solved') === kind)) {
+      const o = document.createElement('option');
+      o.value = b.id; o.textContent = b.date ? `${b.shortTitle || b.title} (${b.date})` : (b.shortTitle || b.title);
+      o.selected = b.id === BOOK;
+      group.append(o);
+    }
+    if (group.children.length) select.append(group);
+  }
+  select.onchange = () => window.__shelf && wide && !referenceView ? window.__shelf.take(select.value) : location.assign(bookURL(select.value));
+  nav.replaceChildren('Read: ', select);
+});
+if (EXT && !VOY) {
+  document.title = `${config.title} in 3D`;
+  $('bookTitle').textContent = config.title;
+  const credit = $('bookCredit'); credit.textContent = '';
+  credit.append(`${config.kind === 'unsolved' ? 'Unsolved' : 'From the Cyphersolver write-up'} · images: ${config.credit}`);
+  if (config.slug || config.kind === 'unsolved') {
+    const a = document.createElement('a');
+    a.href = config.slug ? `../${config.slug}.html` : '../catalogue.html';
+    a.textContent = config.slug ? 'Read the write-up' : 'See the catalogue';
+    credit.append(' · ', a);
+  }
+  const note = $('placedNote'); if (note) note.textContent = `${config.shortTitle || config.title} is placed here for reading.`;
 }
 if (VOY) {
   document.title = 'The Voynich Manuscript (Beinecke MS 408) in 3D';
@@ -1038,17 +1074,18 @@ if (VOY) {
   $('bookCredit').innerHTML = `Undeciphered, written left to right · photographs: <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">Beinecke Rare Book &amp; Manuscript Library, Yale University</a> (public domain)`;
   const note = $('placedNote'); if (note) note.textContent = 'MS 408 is placed here for reading.';
 }
-if (VOY) {   // the button on the left goes back, the one on the right goes forward
+if (EXT) $('translation-toggle').hidden = true;      // the English overlay exists only for LJS 51
+if (LTR) {   // the button on the left goes back, the one on the right goes forward
+  if (!VOY) $('keyHelp').textContent = 'Keys: → forward, ← back.';
   $('fwd').textContent = 'Forward →'; $('fwd').title = 'Turn the right page (→ key)';
   $('back').textContent = '← Back'; $('back').title = 'Turn the left page back (← key)';
   $('slider').before($('back')); $('slider').after($('fwd'));
   $('slider').removeAttribute('dir');
-  $('translation-toggle').hidden = true;
 }
 slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
-  if (e.key === (VOY ? 'ArrowRight' : 'ArrowLeft')) { forward(); e.preventDefault(); }
-  else if (e.key === (VOY ? 'ArrowLeft' : 'ArrowRight')) { backward(); e.preventDefault(); }
+  if (e.key === (LTR ? 'ArrowRight' : 'ArrowLeft')) { forward(); e.preventDefault(); }
+  else if (e.key === (LTR ? 'ArrowLeft' : 'ArrowRight')) { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
   else if (e.key === 'End') { goTo(N); e.preventDefault(); }
 });
@@ -1193,7 +1230,7 @@ function resize() {
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+window.__b = { scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
 
 // ---- English overlay -------------------------------------------------------------------------
 const translationToggle = $('translation-toggle');
@@ -1408,6 +1445,39 @@ function updateTranslations() {
   translationStatus.hidden = !status;
 }
 
+// ---- the shelf of books beside the table (the full library view only) ------------------------------
+let shelf = null, camGlide = null;
+if (!EMBED && !MOGILA) Promise.resolve(roomReady).then(() => import('./shelf.js')).then(({ addShelf }) => addShelf({
+  world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
+  active: () => wide && !referenceView,
+  onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); },
+  onReadCurrent: () => { wide = false; referenceView = null; resetView(); },
+  onStart: () => {   // follow the book from the shelf to the table
+    fly?.stop();
+    camGlide = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(),
+      p1: new THREE.Vector3(1.2, 3.9, 4.4), q1: new THREE.Vector3(0, 0, -.4) };
+  },
+})).then(s => {
+  shelf = s; window.__shelf = s; redraw = true;
+  if (!s) return;
+  $('shelfView').hidden = false;
+  if (params.get('view') === 'shelf') goToShelf();
+}).catch(error => console.error(error));
+// Stand in front of the shelf (the library view, looking at the bookcase).
+function goToShelf() {
+  if (!shelf) return;
+  if (!wide || referenceView) { wide = true; referenceView = null; resetView(); }
+  const v = shelf.viewpoint();
+  fly?.stop();
+  camera.clearViewOffset(); camera.fov = 60; camera.updateProjectionMatrix();
+  camera.position.copy(v.position); controls.target.copy(v.target);
+  controls.maxDistance = Math.max(controls.maxDistance, 26);
+  controls.update();
+  fly?.start();
+  redraw = true;
+}
+$('shelfView').onclick = goToShelf;
+
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA ? '66' : '0'), 10) || 0));
 setOpening(OPEN);
@@ -1464,6 +1534,15 @@ function frame(now) {
     dirty = false;
   }
   if(fly?.active){fly.update(now);redraw=true;}else controls.update();   // fly mode moves the camera without OrbitControls' change event; the embedded loop only draws on redraw
+  if (shelf?.update(now)) redraw = true;
+  if (camGlide) {
+    const k = Math.min(1, (now - camGlide.t0) / 1700), e = ease(k);
+    camera.position.lerpVectors(camGlide.p0, camGlide.p1, e);
+    controls.target.lerpVectors(camGlide.q0, camGlide.q1, e);
+    camera.lookAt(controls.target);
+    redraw = true;
+    if (k === 1) camGlide = null;
+  }
   serviceTextures();
   updateDetails(now);
   if (translationEnabled) updateTranslations();
