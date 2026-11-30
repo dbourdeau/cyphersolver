@@ -473,4 +473,11 @@ if __name__ == "__main__":
     pages = build_decipher(a.images, signs)
     apply_overrides(signs, pages, a.images)
     write_decipher(pages)
+    # every lettered line must have exactly as many labels as signs.json has boxes on it, or the viewer would draw the
+    # letters on the wrong boxes (signs.json comes from build_ljs51_viewer_data.py: rerun it after any re-segmentation)
+    bad = [(pid, line, len(cells)) for pid, pg in pages.items() for line, cells in pg["lines"].items()
+           if len(next((r[3] for r in signs.get(pid, []) if r[0] == int(line)), [])) != len(cells)]
+    if bad:
+        raise SystemExit(f"signs.json and decipher.json disagree on {len(bad)} lines, e.g. {bad[:5]}: "
+                         f"rerun build_ljs51_viewer_data.py --signs {SIGNS_DIR} first")
     build_glyphs(a.images, signs, pages)
