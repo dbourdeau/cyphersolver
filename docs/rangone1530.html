@@ -136,17 +136,17 @@
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/cipher.txt">cipher.txt</a></p><pre translate="no"># Guido Rangone cipher. One token per sign, ASCII aliases (see NOTES.md, Sign aliases).
 # &#x27;|&#x27; = clear text interrupts. Lines prefixed with the witness and line.
 # A = BnF fr. 3070 f. 81r (original, DECODE R4249), Venice 10 Jan 1530; Clair. 331 f. 15 = 18th-c. copy.
-A1: hex pi I l k p phi J ob Th L J y S V P Z w k 6 t oo I xi N P t E r
+A1: hex pi I l k p phi J ob Th L J y A V P Z w k 6 t oo I xi N P t E r
 A2: x G 8 W 8 t q y W w oc theta w X I W r p N L X 8 p J phi L p pi J
 A3: phi q + L W g theta 6 I X U ob V I phi 8 I + r t xi 8 J W phi r m
 A4: ob 8 t w O w N J t P theta pi I t W r # t I ob V P 8 e w
 A5: t phi w | P p w k V 8 N w m Z r
-A6: phi 8 W I xo M x 8 B A Z 8 t J ob 8 I phi w k + oo t Z L
+A6: phi 8 W I xo M N 8 B A Z 8 t J ob 8 I phi w k + oo t Z L
 # B = BnF fr. 3082 f. 42r (original), Venice 24 Dec 1529; Clair. 330 f. 206 = 18th-c. copy.
 B1: L W pi t P vt m 8 N 8
 B2: phi q xi p oo pi I t w W J O 8 N U
 B3: + P a w k iii I theta A M Z 8 xi N oo t c d 9 U W P x 8 N P D w ob
-B4: V E2 p D2 q N phi w theta B dv J N U P 6 I t U L xi e V I t 8 E r U t P P
+B4: V E2 p D2 q N phi w theta B dv J N U P 6 I t U L xi c V I t 8 E r U t P P
 B5: 6 8 Z ob J D2 t I phi L O U + L hex S2 M iii L + r p D2 L I x P t J</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/reading.md">reading.md</a></p><pre translate="no"># Reading: Guido Rangone to Montmorency, Venice, 24 Dec 1529 and 10 Jan 1530
 
@@ -164,7 +164,7 @@ B1 **il Fre[·]goso** (the fifth sign, `vt`, is a null)
 
 Clear: &quot;li giorni passati con spada et cappa&quot;
 
-B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il f[?] da
+B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il [u] da
 rovi[n]are, e ho una pratica di lei mi dispiacera.**
 
 - &quot;de [?]en&quot;: the sign `a` occurs once (Fregoso&#x27;s Genoa enterprise, &quot;la cosa de Gen[ova]&quot;, would give `a` = g, but
@@ -182,12 +182,12 @@ the [?] to ruin [?], and I have a negotiation about her [or: Your Excellency] wh
 Clear: &quot;Io vi scrissi ultimamente Ill.mo S.re uno certo caso acaduto mi et non li dissi piu oltra per alhora;
 adesso lo diro piu brevemente che io potro. Mons.r&quot;
 
-A1-A5a **&#x27;l fa instantia [a m]e de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
+A1-A5a **&#x27;l fa instantia [? p] de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
 mandato a dirlo al [s]ignore Cesare e farli grande oferte.**
 
 Clear: &quot;Vida V. Ex. che tratti sono questi&quot;
 
-A5b-A6 **essendo seguito la [? ·] icon [?] uorano a tenderui.**
+A5b-A6 **essendo seguito la [? ·] ison [?] uorano a tenderui.**
 
 Clear: &quot;Hora lassamo andare questi mei particulari; a qualche tempo faro cognoscer a V. Ex. che non mancaro al
 debito mio ...&quot;
@@ -208,7 +208,7 @@ debito mio ...&quot;
 - &quot;la [?]icon[?]uorano a tenderui&quot;: `xo` and ✳ occur once each here; ✳ is p in &quot;mai piu&quot; (B3), which gives
   &quot;la [?]icon puorano&quot;; not read. &quot;atenderui&quot; = &quot;attendervi&quot;.
 
-Translation (the sure part): &quot;My Lord, he urges [me] to come into their service ... is very ill satisfied with him;
+Translation (the sure part): &quot;My Lord, he urges [?] to come into their service ... is very ill satisfied with him;
 he has sent to tell it to Signor Cesare [Fregoso] and to make him great offers. See, Your Excellency, what
 treatment this is, it having followed [?] ...&quot;
 
@@ -225,22 +225,27 @@ dismissed Rangone over his complaints about a reduced pension (condottieridivent
 `python measure.py` (5 Oct 2026): 264 cipher signs; a sign is counted read only inside a corpus word. Unread: A1 2
 (y S), A2 1 (y), A6 12 (&quot;?icon puorano&quot;), B3 3 (&quot;?en&quot;), B4 1 (&quot;f&quot;) = 19. A 134/149 = 89.9%, B 111/115 = 96.5%,
 overall 245/264 = 92.8%. B3 &quot;r[c d 9]a&quot; is now &quot;ruina&quot;: d is the cursive theta (i), and ruina is the only corpus word
-of that shape; c = u and 9 = n are set by the word. The earlier 87.9% was a phrase-level hand count.</pre></details>
+of that shape; c = u and 9 = n are set by the word. The earlier 87.9% was a phrase-level hand count.
+
+29 Nov 2026, blind shape check by a human (Brice Dudout, plate rangone1530-2911, 3/3 controls; NOTES.md): the A1
+blotted star is the ✳ p, so &quot;[a m]e&quot; falls and A1 prints &quot;[? p] de&quot; (no word); the A6 straight X is N (s), &quot;la
+[?]ison[?]uorano&quot; (no word); the B4 sign after ξ is the c of &quot;ruina&quot; (u), &quot;il [u] da&quot; (no word). `y` and `xo` are
+signs of their own. Unread signs unchanged: 19, 245/264 = 92.8%.</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/fr3070_f81_reading.md">fr3070_f81_reading.md</a></p><pre translate="no">&lt;!-- Reading of section A of reading.md (Claude Opus 5.5, 23 Oct 2026): BnF fr. 3070 f. 81r, the clear sentences quoted there and the cipher lines A1-A6 (decipherment with key.json, rebuilt ciphertext-only), run together as one text; letters as there (Lombard spelling, single consonants); the cipher is the stretch from &quot;&#x27;l fa instantia&quot; to &quot;oferte&quot; and from &quot;essendo&quot; to &quot;tenderui&quot;. An excerpt: the rest of the clear letter (news of Venice) is not in the repository. [?] = sign or run not read; […] = the unread stretch after &quot;le mie&quot;; [a m]e conjectural (grade I). --&gt;
 
 # Guido Rangone to Montmorency, Venice, 10 January 1530 (BnF fr. 3070 f. 81r): reading of the cipher with its clear context
 
 ## Reading
 
-Io vi scrissi ultimamente, Ill.mo S.re, uno certo caso acaduto mi, et non li dissi piu oltra per alhora; adesso lo diro piu brevemente che io potro. Mons.r, &#x27;l fa instantia [a m]e de ven[i]re al servicio loro, o[?] le mie […] malissimo satisfato di lui; ha mandato a dirlo al [s]ignore Cesare e farli grande oferte. Vida V. Ex. che tratti sono questi, essendo seguito la [?]icon[?]uorano a tenderui. Hora lassamo andare questi mei particulari; a qualche tempo faro cognoscer a V. Ex. che non mancaro al debito mio …</pre></details>
+Io vi scrissi ultimamente, Ill.mo S.re, uno certo caso acaduto mi, et non li dissi piu oltra per alhora; adesso lo diro piu brevemente che io potro. Mons.r, &#x27;l fa instantia [? p] de ven[i]re al servicio loro, o[?] le mie […] malissimo satisfato di lui; ha mandato a dirlo al [s]ignore Cesare e farli grande oferte. Vida V. Ex. che tratti sono questi, essendo seguito la [?]ison[?]uorano a tenderui. Hora lassamo andare questi mei particulari; a qualche tempo faro cognoscer a V. Ex. che non mancaro al debito mio …</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/fr3070_f81_en.md">fr3070_f81_en.md</a></p><pre translate="no">&lt;!-- English translation of fr3070_f81_reading.md (Claude Opus 5.5, 23 Oct 2026): Rangone&#x27;s letter of 10 Jan 1530, the cipher lines A1-A6 in their quoted clear context. An excerpt; same holes. --&gt;
 
 # Guido Rangone to Montmorency, Venice, 10 January 1530 (BnF fr. 3070 f. 81r): English translation
 
 I wrote to you lately, Most Illustrious Lord, of a certain thing that happened to me, and I did not tell you more of
-it at that time; now I will tell it as briefly as I can. Monsieur, he presses [me] to come into their service, o[?] my
+it at that time; now I will tell it as briefly as I can. Monsieur, he presses [?] to come into their service, o[?] my
 […] very ill satisfied with him; he has sent to tell it to Signor Cesare and to make him great offers. See, Your
-Excellency, what treatment this is, the [?]icon[?]uorano having followed to attend to you. Now let us leave these
+Excellency, what treatment this is, the [?]ison[?]uorano having followed to attend to you. Now let us leave these
 private matters of mine; in time I shall let Your Excellency know that I will not fail in my duty …</pre></details>
 <h3>B. BnF fr. 3082 f. 42r, Venice, 24 Dec 1529 <span class="st partial">read in part</span></h3>
 <p>Rangone to Montmorency in the same cipher: five cipher lines naming &#x27;il Fregoso&#x27; and the business he took on &#x27;con spada et cappa&#x27;, which he never again wanted to ruin; a few signs that occur once stay unread. Section B of reading.md; cipher lines B1-B5 of cipher.txt.</p>
@@ -248,17 +253,17 @@ private matters of mine; in time I shall let Your Excellency know that I will no
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/cipher.txt">cipher.txt</a></p><pre translate="no"># Guido Rangone cipher. One token per sign, ASCII aliases (see NOTES.md, Sign aliases).
 # &#x27;|&#x27; = clear text interrupts. Lines prefixed with the witness and line.
 # A = BnF fr. 3070 f. 81r (original, DECODE R4249), Venice 10 Jan 1530; Clair. 331 f. 15 = 18th-c. copy.
-A1: hex pi I l k p phi J ob Th L J y S V P Z w k 6 t oo I xi N P t E r
+A1: hex pi I l k p phi J ob Th L J y A V P Z w k 6 t oo I xi N P t E r
 A2: x G 8 W 8 t q y W w oc theta w X I W r p N L X 8 p J phi L p pi J
 A3: phi q + L W g theta 6 I X U ob V I phi 8 I + r t xi 8 J W phi r m
 A4: ob 8 t w O w N J t P theta pi I t W r # t I ob V P 8 e w
 A5: t phi w | P p w k V 8 N w m Z r
-A6: phi 8 W I xo M x 8 B A Z 8 t J ob 8 I phi w k + oo t Z L
+A6: phi 8 W I xo M N 8 B A Z 8 t J ob 8 I phi w k + oo t Z L
 # B = BnF fr. 3082 f. 42r (original), Venice 24 Dec 1529; Clair. 330 f. 206 = 18th-c. copy.
 B1: L W pi t P vt m 8 N 8
 B2: phi q xi p oo pi I t w W J O 8 N U
 B3: + P a w k iii I theta A M Z 8 xi N oo t c d 9 U W P x 8 N P D w ob
-B4: V E2 p D2 q N phi w theta B dv J N U P 6 I t U L xi e V I t 8 E r U t P P
+B4: V E2 p D2 q N phi w theta B dv J N U P 6 I t U L xi c V I t 8 E r U t P P
 B5: 6 8 Z ob J D2 t I phi L O U + L hex S2 M iii L + r p D2 L I x P t J</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/reading.md">reading.md</a></p><pre translate="no"># Reading: Guido Rangone to Montmorency, Venice, 24 Dec 1529 and 10 Jan 1530
 
@@ -276,7 +281,7 @@ B1 **il Fre[·]goso** (the fifth sign, `vt`, is a null)
 
 Clear: &quot;li giorni passati con spada et cappa&quot;
 
-B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il f[?] da
+B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il [u] da
 rovi[n]are, e ho una pratica di lei mi dispiacera.**
 
 - &quot;de [?]en&quot;: the sign `a` occurs once (Fregoso&#x27;s Genoa enterprise, &quot;la cosa de Gen[ova]&quot;, would give `a` = g, but
@@ -294,12 +299,12 @@ the [?] to ruin [?], and I have a negotiation about her [or: Your Excellency] wh
 Clear: &quot;Io vi scrissi ultimamente Ill.mo S.re uno certo caso acaduto mi et non li dissi piu oltra per alhora;
 adesso lo diro piu brevemente che io potro. Mons.r&quot;
 
-A1-A5a **&#x27;l fa instantia [a m]e de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
+A1-A5a **&#x27;l fa instantia [? p] de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
 mandato a dirlo al [s]ignore Cesare e farli grande oferte.**
 
 Clear: &quot;Vida V. Ex. che tratti sono questi&quot;
 
-A5b-A6 **essendo seguito la [? ·] icon [?] uorano a tenderui.**
+A5b-A6 **essendo seguito la [? ·] ison [?] uorano a tenderui.**
 
 Clear: &quot;Hora lassamo andare questi mei particulari; a qualche tempo faro cognoscer a V. Ex. che non mancaro al
 debito mio ...&quot;
@@ -320,7 +325,7 @@ debito mio ...&quot;
 - &quot;la [?]icon[?]uorano a tenderui&quot;: `xo` and ✳ occur once each here; ✳ is p in &quot;mai piu&quot; (B3), which gives
   &quot;la [?]icon puorano&quot;; not read. &quot;atenderui&quot; = &quot;attendervi&quot;.
 
-Translation (the sure part): &quot;My Lord, he urges [me] to come into their service ... is very ill satisfied with him;
+Translation (the sure part): &quot;My Lord, he urges [?] to come into their service ... is very ill satisfied with him;
 he has sent to tell it to Signor Cesare [Fregoso] and to make him great offers. See, Your Excellency, what
 treatment this is, it having followed [?] ...&quot;
 
@@ -337,14 +342,19 @@ dismissed Rangone over his complaints about a reduced pension (condottieridivent
 `python measure.py` (5 Oct 2026): 264 cipher signs; a sign is counted read only inside a corpus word. Unread: A1 2
 (y S), A2 1 (y), A6 12 (&quot;?icon puorano&quot;), B3 3 (&quot;?en&quot;), B4 1 (&quot;f&quot;) = 19. A 134/149 = 89.9%, B 111/115 = 96.5%,
 overall 245/264 = 92.8%. B3 &quot;r[c d 9]a&quot; is now &quot;ruina&quot;: d is the cursive theta (i), and ruina is the only corpus word
-of that shape; c = u and 9 = n are set by the word. The earlier 87.9% was a phrase-level hand count.</pre></details>
+of that shape; c = u and 9 = n are set by the word. The earlier 87.9% was a phrase-level hand count.
+
+29 Nov 2026, blind shape check by a human (Brice Dudout, plate rangone1530-2911, 3/3 controls; NOTES.md): the A1
+blotted star is the ✳ p, so &quot;[a m]e&quot; falls and A1 prints &quot;[? p] de&quot; (no word); the A6 straight X is N (s), &quot;la
+[?]ison[?]uorano&quot; (no word); the B4 sign after ξ is the c of &quot;ruina&quot; (u), &quot;il [u] da&quot; (no word). `y` and `xo` are
+signs of their own. Unread signs unchanged: 19, 245/264 = 92.8%.</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/fr3082_f42_reading.md">fr3082_f42_reading.md</a></p><pre translate="no">&lt;!-- Reading of section B of reading.md (Claude Opus 5.5, 23 Oct 2026): BnF fr. 3082 f. 42r, the clear sentences quoted there and the cipher lines B1-B5 (decipherment with key.json), run together; letters as there. The cipher is &quot;il Fre[·]goso&quot; and the stretch from &quot;tolse&quot; to the end. An excerpt: the rest of the clear letter is not in the repository. [?] = sign not read. --&gt;
 
 # Guido Rangone to Montmorency, Venice, 24 December 1529 (BnF fr. 3082 f. 42r): reading of the cipher with its clear context
 
 ## Reading
 
-… La S.ta di N. S. haura saputo che non si mancava cercar di satisfarli, et n&#x27;haura obligo a S. M.ta senza dubio sopra le cose di Ravenna et Cervia; ancora che la recuperi per questa altra via, haura visto sua bona voluntade. Il Fregoso li giorni passati con spada et cappa tolse fare la cosa de [?]en; mai piu volse ruina[r] le cose ben disposte in casa, e hara il f[?] da rovi[n]are, e ho una pratica di lei mi dispiacera.</pre></details>
+… La S.ta di N. S. haura saputo che non si mancava cercar di satisfarli, et n&#x27;haura obligo a S. M.ta senza dubio sopra le cose di Ravenna et Cervia; ancora che la recuperi per questa altra via, haura visto sua bona voluntade. Il Fregoso li giorni passati con spada et cappa tolse fare la cosa de [?]en; mai piu volse ruina[r] le cose ben disposte in casa, e hara il [u] da rovi[n]are, e ho una pratica di lei mi dispiacera.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rangone1530/fr3082_f42_en.md">fr3082_f42_en.md</a></p><pre translate="no">&lt;!-- English translation of fr3082_f42_reading.md (Claude Opus 5.5, 23 Oct 2026): Rangone&#x27;s letter of 24 Dec 1529, the cipher lines B1-B5 in their quoted clear context. An excerpt; same holes. --&gt;
 
 # Guido Rangone to Montmorency, Venice, 24 December 1529 (BnF fr. 3082 f. 42r): English translation
@@ -370,13 +380,13 @@ negotiation about her which will displease me.</pre></details>
 <p class="muted">Transcription, key, solvers and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rangone1530">targets/rangone1530/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Guido Rangone to Montmorency, 1529–1530”, Cyphersolver, posted 22 September 2026, updated 19 November 2026, repository commit 4d3461ecc1, https://cyphersolver.com/rangone1530.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Guido Rangone to Montmorency, 1529–1530”, Cyphersolver, posted 22 September 2026, updated 19 November 2026, repository commit 4d3461ecc1, https://cyphersolver.com/rangone1530.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-rangone1530,
+<p class="citetext">Daniel Bourdeau, “Guido Rangone to Montmorency, 1529–1530”, Cyphersolver, posted 22 September 2026, updated 19 November 2026, repository commit 4c10fd3663, https://cyphersolver.com/rangone1530.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Guido Rangone to Montmorency, 1529–1530”, Cyphersolver, posted 22 September 2026, updated 19 November 2026, repository commit 4c10fd3663, https://cyphersolver.com/rangone1530.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-rangone1530,
   author = {Daniel Bourdeau},
   title = {Guido Rangone to Montmorency, 1529–1530},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 22 September 2026, updated 19 November 2026, repository commit 4d3461ecc1},
+  note = {posted 22 September 2026, updated 19 November 2026, repository commit 4c10fd3663},
   url = {https://cyphersolver.com/rangone1530.html}
 }">Copy BibTeX</button></p>
 </details>
