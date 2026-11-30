@@ -818,6 +818,57 @@ function buildRooms(d){
   }
   window.__niches = n;
 }
+// step 4 (user, 1 Dec): interiors you can walk into. High mode only; positions from walls3d.json, ornament by rule (C).
+// The tomb chamber: a carved cenotaph inside a lattice enclosure and a ring of lamps (the inner dome and drum band are added with the dome).
+// The vestibule: a muqarnas dome of 3D cells over its centre. The four madrasa courts: four storeys of grilled cell windows on every wall,
+// string courses between the storeys, and a framed iwan arch on the court's qibla (east) side.
+function buildInteriors(d){
+  if (LOW) return;
+  const up = new THREE.Vector3(0, 1, 0), mar = flat(0xd8d0bc, THREE.DoubleSide), wood = flat(0x5a3d2a, THREE.DoubleSide);
+  // tomb chamber
+  { const M = d.mausoleum, x = M.cx, z = M.cz, fl = M.floor;
+    const lat = canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#ddd3bb'; g.fillRect(0, 0, w, h); g.strokeStyle = '#8f7d5c'; g.lineWidth = 3; for (let i = 0; i < w; i += 32){ g.strokeRect(i + 3, 6, 26, h - 12);
+      g.beginPath(); for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4, r = k % 2 ? 6 : 12; g.lineTo(i + 16 + r * Math.cos(a), h / 2 + r * Math.sin(a)); } g.stroke(); } });
+    lat.repeat.set(1, 1); const latM = mk({color: 0xffffff, roughness: .8, map: lat, bumpMap: lat, bumpScale: 1.5});
+    const c1 = new THREE.Mesh(new THREE.BoxGeometry(3.4, .5, 1.6), mar); c1.position.set(x, fl + .25, z); scene.add(c1);
+    const c2 = new THREE.Mesh(new THREE.BoxGeometry(3.0, 1.1, 1.2), latM); c2.position.set(x, fl + 1.05, z); scene.add(c2);
+    const c3 = new THREE.Mesh(new THREE.CylinderGeometry(.6, .6, 3.0, 12, 1, false, 0, Math.PI), mar); c3.rotation.z = Math.PI / 2; c3.position.set(x, fl + 1.6, z); scene.add(c3);   // the cenotaph's rounded top
+    const ew = 7.0, ed = 5.0, eh = 2.4;                                                       // the wooden enclosure round it, a lattice screen with posts
+    for (const [w, dx, dz, ry] of [[ew, 0, -ed / 2, 0], [ew, 0, ed / 2, 0], [ed, -ew / 2, 0, Math.PI / 2], [ed, ew / 2, 0, Math.PI / 2]]){
+      const sc = new THREE.Mesh(new THREE.PlaneGeometry(w, eh - .4), getGrille()); sc.position.set(x + dx, fl + .3 + (eh - .4) / 2, z + dz); sc.rotation.y = ry; scene.add(sc);
+      const rail = new THREE.Mesh(new THREE.BoxGeometry(w, .18, .14), wood); rail.position.set(x + dx, fl + eh, z + dz); rail.rotation.y = ry; scene.add(rail);
+      const bot = new THREE.Mesh(new THREE.BoxGeometry(w, .3, .14), wood); bot.position.set(x + dx, fl + .15, z + dz); bot.rotation.y = ry; scene.add(bot); }
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]){ const p = new THREE.Mesh(new THREE.BoxGeometry(.2, eh + .4, .2), wood); p.position.set(x + sx * ew / 2, fl + (eh + .4) / 2, z + sz * ed / 2); scene.add(p); }
+    const lampG = new THREE.LatheGeometry([[0, 0], [.1, .01], [.18, .12], [.2, .25], [.16, .36], [.08, .42], [.1, .5], [.12, .54], [0, .54]].map(([a, b]) => new THREE.Vector2(a, b)), 10);
+    const lampM = mk({color: 0xe8ece6, roughness: .3}), cg = [];
+    for (let k = 0; k < 16; k++){ const a = k / 16 * Math.PI * 2, lx = x + Math.cos(a) * 7.5, lz = z + Math.sin(a) * 7.5, ly = fl + 4.2;
+      const l = new THREE.Mesh(lampG, lampM); l.position.set(lx, ly, lz); scene.add(l); cg.push(lx, ly + .54, lz, lx, M.block_top - 2, lz); }
+    const cgeo = new THREE.BufferGeometry(); cgeo.setAttribute('position', new THREE.Float32BufferAttribute(cg, 3)); scene.add(new THREE.LineSegments(cgeo, new THREE.LineBasicMaterial({color: 0x6a6458}))); }
+  // vestibule: a muqarnas dome over its centre (the free point the walk tool found, under the roof)
+  { const vx = -44.6, vz = -35.65, y0 = d.floor + 7.0, mats = [];
+    for (let i = 0; i < 7; i++){ const r = 3.3 * Math.sqrt(1 - Math.pow(i / 7, 1.5)) + .2, n = Math.max(6, Math.round(2 * Math.PI * r / .7)), h = .55;
+      for (let k = 0; k < n; k++){ const a = (k + (i % 2 ? .5 : 0)) / n * Math.PI * 2, q = new THREE.Quaternion().setFromAxisAngle(up, a + Math.PI);   // cells facing inward, toward the axis
+        mats.push(new THREE.Matrix4().compose(new THREE.Vector3(vx + Math.sin(a) * r, y0 + i * h, vz + Math.cos(a) * r), q, new THREE.Vector3(2 * Math.PI * r / n * .95, h * 1.02, .5))); } }
+    cellMesh(mats);
+    const cap = new THREE.Mesh(new THREE.SphereGeometry(.9, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), mar); cap.position.set(vx, y0 + 7 * .55, vz); cap.material = mar; scene.add(cap);
+    const ring = new THREE.Mesh(new THREE.CylinderGeometry(3.7, 3.7, .5, 32, 1, true), mar); ring.position.set(vx, y0 - .25, vz); scene.add(ring); }
+  // madrasa courts: storeys of cell windows, string courses, an iwan arch on the east side
+  for (const c of d.courts){
+    const hw = c.w / 2, hd = c.d / 2, walls = [[c.cx - hw, c.cz, 0, 1, c.d], [c.cx + hw, c.cz, 0, -1, c.d], [c.cx, c.cz - hd, 1, 0, c.w], [c.cx, c.cz + hd, -1, 0, c.w]];
+    for (const [wx, wz, nzx, nxs, L] of walls){
+      const nx = nxs, nz = nzx, ry = Math.atan2(nx, nz), tx = -nz, tz = nx, east = nx < 0;
+      for (const y of [9.0, 15.0, 21.0, 27.0]){ const sc = new THREE.Mesh(new THREE.BoxGeometry(L, .3, .2), flat(0xd9d3c5, THREE.DoubleSide)); sc.position.set(wx + nx * .1, y - .5, wz + nz * .1); sc.rotation.y = ry; scene.add(sc); }
+      const nW = Math.max(1, Math.floor(L / 2.4));
+      for (const y of [4.0, 10.0, 16.0, 22.0]) for (let k = 0; k < nW; k++){ const u = -L / 2 + (k + .5) * L / nW; if (east && y < 9 && Math.abs(u) < 2.6) continue;
+        const w = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(keelShape(1.0, 2.2, .55).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), getGrille()); w.position.set(wx + nx * .06 + tx * u, y, wz + nz * .06 + tz * u); w.rotation.y = ry; scene.add(w);
+        const fr = new THREE.Shape(keelShape(1.4, 2.5, .75).getPoints(8).map(q => new THREE.Vector2(q.x, q.y - .2))); fr.holes.push(new THREE.Path(keelShape(1.0, 2.2, .55).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+        const f = new THREE.Mesh(new THREE.ExtrudeGeometry(fr, {depth: .14, bevelEnabled: false}), flat(0xd9d3c5, THREE.DoubleSide)); f.position.set(wx + nx * .02 + tx * u, y, wz + nz * .02 + tz * u); f.rotation.y = ry; scene.add(f); }
+      if (east){ const ar = new THREE.Shape(keelShape(5.6, 8.4, 3.0).getPoints(12).map(q => new THREE.Vector2(q.x, q.y))); ar.holes.push(new THREE.Path(keelShape(4.4, 7.6, 2.4).getPoints(12).map(q => new THREE.Vector2(q.x, q.y))));
+        const a = new THREE.Mesh(new THREE.ExtrudeGeometry(ar, {depth: .3, bevelEnabled: false}), flat(0xe0d8c6, THREE.DoubleSide)); a.position.set(wx + nx * .02, d.floor, wz + nz * .02); a.rotation.y = ry; scene.add(a);
+        const fld = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(keelShape(4.4, 7.6, 2.4).getPoints(12).map(q => new THREE.Vector2(q.x, q.y)))), flat(0x9b8a6c, THREE.DoubleSide)); fld.position.set(wx + nx * .03, d.floor, wz + nz * .03); fld.rotation.y = ry; scene.add(fld); }
+    }
+  }
+}
 // switchback stairs in the shafts cut by tools/openings.py (positions assumed, C): flights of 0.28 m treads, landings at both ends, a central wall
 function buildStairs(d){
   const st = flat(0xcdc6b2, THREE.DoubleSide), wl = flat(0xbdb39a, THREE.DoubleSide);
@@ -1173,7 +1224,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d); buildDikka(d);
   await tick();
   window.__TAG = 'madrasa+stairs';
-  buildMadrasa(d); buildStairs(d); buildRooms(d);
+  buildMadrasa(d); buildStairs(d); buildRooms(d); buildInteriors(d);
   await tick();
   window.__TAG = 'facade';
   buildFacade(d);
@@ -1206,7 +1257,16 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     for (let i = 0; i < pos.count; i++){ const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i), r = Math.hypot(x, z); if (r < 1e-3) continue;
       const f = 1; pos.setXYZ(i, x * f, y, z * f); }   // smooth: the photographs show no ribs (review f)
     domeGeo.computeVertexNormals(); }
-  const dome = add(new THREE.Mesh(domeGeo, domeMat)); dome.userData.keep = true;      // kept out of the merge, so it carries no grain (it read as grey)
+  const dome = add(new THREE.Mesh(domeGeo, domeMat)); dome.userData.keep = true;
+  if (!LOW){ // inside the tomb: the inner face of the dome painted with 24 gores, bands and a central medallion, and an inscription band round the drum (step 4; pattern C)
+    const it = canvasTex(1024, 512, (g, w, h) => { g.fillStyle = '#e8dcc0'; g.fillRect(0, 0, w, h);
+      for (let k = 0; k < 24; k++){ const x = k * w / 24; g.fillStyle = k % 2 ? '#c7a85e' : '#e8dcc0'; g.fillRect(x, 0, w / 24, h * .82);
+        g.strokeStyle = '#7d5a3a'; g.lineWidth = 2; g.beginPath(); for (let y = 0; y < h * .82; y += 6) g.lineTo(x + w / 48 + Math.sin(y / 14) * 8, y); g.stroke(); }
+      for (const [y, c] of [[h * .82, '#8c4a3e'], [h * .86, '#2f5d6a'], [h * .9, '#c7a85e']]){ g.fillStyle = c; g.fillRect(0, y, w, h * .04); }
+      g.fillStyle = '#c7a85e'; g.fillRect(0, 0, w, h * .05); });
+    const inner = new THREE.Mesh(domeGeo.clone().scale(.97, .985, .97), mk({color: 0xffffff, roughness: .8, side: THREE.BackSide, map: it})); inner.position.set(D.cx, D.spring, D.cz); inner.userData.keep = true; scene.add(inner);
+    const ib = new THREE.CylinderGeometry(r0 + .02, r0 + .02, 1.1, 64, 1, true), uv = ib.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 2 * Math.PI * r0 / 10);
+    const ig = getInscription(), bm = new THREE.Mesh(ib, mk({color: 0xe8cf88, roughness: .6, side: THREE.BackSide, map: ig})); bm.position.set(D.cx, d.dome.spring + .7, D.cz); scene.add(bm); }      // kept out of the merge, so it carries no grain (it read as grey)
   dome.position.set(D.cx, D.spring, D.cz);
   // (the ring of openings in the dome shell is gone: the photographs show the windows in the drum, not in the dome; review d)
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.09, .2, D.finial_top - D.crown, 8), stone));       // a slender rod with a ball and a crescent (not a spike)

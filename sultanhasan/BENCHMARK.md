@@ -185,3 +185,8 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    tools/rooms.py. Not done: the west stretch of that wall bends by a further 3-4 m between the 1908 plan and Coste, and the
    sources disagree; Coste's stairs beside the madrasa courts are drawn about 2.8 m by 3.8 m, too small for the walker, so
    the one assumed stair shaft stays.
+4. Interiors (high mode; ornament by rule, C): in the tomb chamber the inner face of the dome painted with 24 gores, coloured
+   bands and a gold crown, an inscription band round the drum, a carved cenotaph with a rounded top inside a wooden lattice
+   enclosure, and a ring of 16 lamps on chains; in the vestibule a muqarnas dome of seven tiers of 3D cells under a ring and a cap;
+   in each of the four madrasa courts four storeys of framed, grilled cell windows on every wall, string courses between the
+   storeys, and a framed iwan arch on the court's east side.
