@@ -129,3 +129,9 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   mausoleum's three cornice tiers (high mode only). Phone proxy (low mode): 2.46 s, TBT 190 ms, 35.7 fps; glb 11.2 MB.
 - 1 Dec, review g (after pass 10): likeness 4-6 (mean 5.13), detail 3-4 (mean 3.13). Three reviews in a row at about 5 / 3: the 3D muqarnas cells did not move the scores.
 - 1 Dec, pass 11 (after review g, not yet reviewed): muqarnas cells round the minaret balcony corbels; cells cut to about 40 triangles each (220k triangles drawn in high mode).
+- 1 Dec, the user: "keep going, fix the minarets and portal first. make it extremely detailed". Minarets, third pass: banded
+  octagonal first shaft with two registers of framed keel-arch panels (darker fields, stucco grilles, three muqarnas cells in
+  each head), a plinth and a roll moulding, an inscription band under a six-tier corbel of 3D cells, a balcony projecting
+  1.95 m with a grilled parapet and coping; second shaft with a tall framed panel on every face and engaged colonnettes on the
+  arrises, a five-tier corbel and balcony; an open pavilion of eight keel arches on columns round a stair core, a cornice of
+  cells, an onion dome on a necking, a finial of two balls and a crescent; a muqarnas cornice on each corner bastion.

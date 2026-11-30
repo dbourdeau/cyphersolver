@@ -1133,31 +1133,70 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const ringCells = (x, z, r0, dr, y0, dy, tiers) => { for (let i = 0; i < tiers; i++){ const r = r0 + dr * (i + 1) + .05, n = Math.round(2 * Math.PI * r / .7);   // muqarnas cells round the corbels (reviews a-f: plain rings)
     for (let k = 0; k < n; k++){ const a = (k + (i % 2 ? .5 : 0)) / n * Math.PI * 2, q = new THREE.Quaternion().setFromAxisAngle(up, a);
       ringMats.push(new THREE.Matrix4().compose(new THREE.Vector3(x + Math.sin(a) * r, y0 + i * dy, z + Math.cos(a) * r), q, new THREE.Vector3(2 * Math.PI * r / n * .95, dy * 1.02, .5))); } } };
+  // minarets, third pass (user, 1 Dec: "fix the minarets first, extremely detailed"; reviews a-g: they read as plain cylinders from a distance).
+  // Stages after the 2008 photographs and Coste XXVI (proportions by eye, C): banded octagonal first shaft with two registers of framed keel-arch panels
+  // (grille windows, muqarnas heads), roll mouldings and an inscription band; a deep muqarnas corbel under a balcony projecting about 1.9 m; an octagonal
+  // second shaft with engaged colonnettes on the arrises and a tall niche on every face; a second corbel and balcony; an open pavilion of eight
+  // keel arches on columns under a cornice of cells; an onion dome on a necking; a finial of two balls and a crescent.
+  const fieldDark = LOW ? stone : mk({color: 0x9b8f7b, roughness: .95, map: bandTex}), grilleM = LOW ? darkM : getGrille();
+  const onionProf = [[0, 0], [.9, .1], [1.5, .55], [1.72, 1.15], [1.6, 1.8], [1.18, 2.4], [.62, 2.95], [.24, 3.4], [.06, 3.7], [0, 3.75]].map(([a, b]) => new THREE.Vector2(a, b));
+  const panel = (x, z, az, y, w, h, rad) => {                                      // a framed keel-arch panel set into an octagon face
+    const P = (o, yy, g, mat) => { const m = add(new THREE.Mesh(g, mat)); m.position.set(x + Math.sin(az) * (rad + o), yy, z + Math.cos(az) * (rad + o)); m.rotation.y = az; return m; };
+    P(.02, y, new THREE.ShapeGeometry(new THREE.Shape(archShape(w, h, w * .62).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)))), fieldDark);
+    P(.05, y + h * .18, new THREE.ShapeGeometry(new THREE.Shape(archShape(w * .55, h * .42, w * .34).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), grilleM);
+    if (LOW) return;
+    const fr = new THREE.Shape(archShape(w + .5, h + .4, (w + .5) * .62).getPoints(10).map(q => new THREE.Vector2(q.x, q.y - .2))); fr.holes.push(new THREE.Path(archShape(w, h, w * .62).getPoints(10).map(q => new THREE.Vector2(q.x, q.y))));
+    P(0, y, new THREE.ExtrudeGeometry(fr, {depth: .26, bevelEnabled: false}), cream);
+    const q = new THREE.Quaternion().setFromAxisAngle(up, az), cw = w / 3;
+    for (let c = 0; c < 3; c++) ringMats.push(new THREE.Matrix4().compose(new THREE.Vector3(x + Math.sin(az) * (rad + .1) + Math.cos(az) * (c - 1) * cw, y + h * .62, z + Math.cos(az) * (rad + .1) - Math.sin(az) * (c - 1) * cw), q, new THREE.Vector3(cw * .95, h * .14, .35)));
+  };
+  const insRing = (x, z, r, y, hh) => { const g = new THREE.CylinderGeometry(r, r, hh, 32, 1, true), uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 2 * Math.PI * r / 10);
+    const m = add(new THREE.Mesh(g, LOW ? cream : mk({color: 0xffffff, roughness: .85, map: getInscription(), bumpMap: getInscription(), bumpScale: 2}))); m.position.set(x, y + hh / 2, z); };
   for (const m of d.minarets){
     const north = m.z < 0, k = north ? .57 : 1, Y = s => M.base + s * k, x = m.x, z = m.z, oct = Math.PI / 8;
+    const edge = (r, y0, y1) => { for (let f = 0; f < 8; f++){ const a = (f + .5) * Math.PI / 4, e = add(new THREE.Mesh(new THREE.BoxGeometry(.28, y1 - y0, .28), cream));   // a roll moulding on every arris
+      e.position.set(x + Math.sin(a) * r, (y0 + y1) / 2, z + Math.cos(a) * r); e.rotation.y = a; } };
     cyl(x, z, 4.6, 4.9, 0, M.base, LOW ? 16 : 32, mats.court);                                                 // rounded corner bastion from the street to the roof
-    cyl(x, z, 4.95, 4.95, M.base - 1.2, M.base, 32, cream);                                                    // its moulded top
-    const s1 = Y(28), r1 = 3.4; cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);                           // octagonal first shaft, banded
-    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; face(x, z, az, M.base + 2.5 * k + 1, 1.3, 6.5 * k + 1, r1 * .97 * .9239 + .03); face(x, z, az, Y(15), 1.1, 5.5 * k + .8, r1 * .975 * .9239 + .03); }
-    const edge = (r, y0, y1) => { for (let f = 0; f < 8; f++){ const a = (f + .5) * Math.PI / 4, m = add(new THREE.Mesh(new THREE.BoxGeometry(.28, y1 - y0, .28), cream));   // a roll moulding on every arris (review d: the shafts read as cylinders)
-      m.position.set(x + Math.sin(a) * r, (y0 + y1) / 2, z + Math.cos(a) * r); m.rotation.y = a; } };
+    cyl(x, z, 4.95, 4.95, M.base - 1.2, M.base, 32, cream);
+    if (!LOW) ringCells(x, z, 4.6, .3, M.base - 2.6, .45, 3);                                                   // a muqarnas cornice on the bastion (review g)
+    // first shaft
+    const r1 = 3.4, s1 = Y(27.5), fd1 = r1 * .97 * .9239;
+    cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);
+    cyl(x, z, r1 + .3, r1 + .3, M.base, M.base + .7, 8, cream, oct);                                          // plinth moulding
+    const regA = [M.base + 1.6, (s1 - M.base) * .42], regB = [M.base + (s1 - M.base) * .52, (s1 - M.base) * .34];
+    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, regA[0], 1.55, regA[1], fd1); panel(x, z, az, regB[0], 1.35, regB[1], fd1); }
+    cyl(x, z, r1 + .22, r1 + .22, regB[0] - 1.1, regB[0] - .7, 8, cream, oct);                                // roll moulding between the registers
+    if (!LOW) insRing(x, z, r1 * .99, s1 - 1.7, 1.2);                                                          // inscription band under the corbel
     edge(r1 * .985, M.base, s1);
-    for (let i = 0; i < 6; i++) cyl(x, z, r1 + .3 * (i + 1), r1 + .3 * i, s1 + i * .45, s1 + (i + 1) * .45, 16, i % 2 ? cream : nicheM);   // deeper muqarnas corbel, six tiers
-    if (!LOW) ringCells(x, z, r1, .3, s1, .45, 6);
-    const b1 = s1 + 2.7; cyl(x, z, 5.0, 5.0, b1, b1 + .35, 24, cream); cyl(x, z, 4.9, 4.9, b1 + .35, b1 + 1.4, 24, LOW ? nicheM : getGrille(), 0, true); cyl(x, z, 5.0, 5.0, b1 + 1.4, b1 + 1.6, 24, cream);   // pierced parapet with a coping       // first balcony and its pierced parapet
-    const s2 = b1 + 10.5 * k + 1, r2 = 2.5; cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct); edge(r2 * .975, b1 + .35, s2);   // octagonal second shaft
-    for (let f = 0; f < 8; f++) face(x, z, f * Math.PI / 4, b1 + 2.2, 1.0, 3.6 * k + 1.2, r2 * .96 * .9239 + .03);
-    for (let i = 0; i < 5; i++) cyl(x, z, r2 + .26 * (i + 1), r2 + .26 * i, s2 + i * .4, s2 + (i + 1) * .4, 16, i % 2 ? cream : nicheM);
-    if (!LOW) ringCells(x, z, r2, .26, s2, .4, 5);
-    const b2 = s2 + 2.0; cyl(x, z, 3.8, 3.8, b2, b2 + .3, 20, cream); cyl(x, z, 3.7, 3.7, b2 + .3, b2 + 1.2, 20, LOW ? nicheM : getGrille(), 0, true); cyl(x, z, 3.8, 3.8, b2 + 1.2, b2 + 1.4, 20, cream);
-    const p0 = b2 + .3, p1 = p0 + 4.2 * Math.max(.75, k);                                                     // open pavilion of eight columns
-    for (let f = 0; f < 8; f++){ const a = f * Math.PI / 4; cyl(x + 1.75 * Math.cos(a), z + 1.75 * Math.sin(a), .16, .16, p0, p1, 8, cream); }
-    cyl(x, z, .9, .9, p0, p1, 8, bandMat);                                                                    // the stair core inside it
-    cyl(x, z, 2.15, 2.0, p1, p1 + .7, 16, nicheM); cyl(x, z, 2.2, 2.2, p1 + .7, p1 + 1.0, 16, cream);
-    const bulb = add(new THREE.Mesh(new THREE.SphereGeometry(1.6, 16, 12), cream)); bulb.scale.y = 1.35; bulb.position.set(x, p1 + 2.6, z);
-    const top = M.base + (M.finial_top - M.base) * k;
-    cyl(x, z, .12, .3, p1 + 4.5, top - .3, 6, cream);
-    const cres = add(new THREE.Mesh(new THREE.TorusGeometry(.38, .08, 6, 14, Math.PI * 1.4), cream)); cres.position.set(x, top - .15, z); cres.rotation.z = Math.PI * .8;
+    for (let i = 0; i < 6; i++) cyl(x, z, r1 + .32 * (i + 1), r1 + .32 * i, s1 + i * .45, s1 + (i + 1) * .45, 16, i % 2 ? cream : nicheM);
+    if (!LOW) ringCells(x, z, r1, .32, s1, .45, 6);
+    const b1 = s1 + 2.7, pr1 = r1 + 1.95;
+    cyl(x, z, pr1, pr1, b1, b1 + .35, 32, cream); cyl(x, z, pr1 - .1, pr1 - .1, b1 + .35, b1 + 1.45, 32, grilleM, 0, true); cyl(x, z, pr1, pr1, b1 + 1.45, b1 + 1.65, 32, cream);
+    // second shaft
+    const r2 = 2.6, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
+    cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct);
+    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, b1 + 2.0, 1.15, (s2 - b1 - 3.2), fd2);
+      const va = (f + .5) * Math.PI / 4; if (!LOW) cyl(x + Math.sin(va) * r2 * .97, z + Math.cos(va) * r2 * .97, .17, .17, b1 + .4, s2, 8, cream); }   // engaged colonnettes on the arrises
+    for (let i = 0; i < 5; i++) cyl(x, z, r2 + .28 * (i + 1), r2 + .28 * i, s2 + i * .4, s2 + (i + 1) * .4, 16, i % 2 ? cream : nicheM);
+    if (!LOW) ringCells(x, z, r2, .28, s2, .4, 5);
+    const b2 = s2 + 2.0, pr2 = r2 + 1.5;
+    cyl(x, z, pr2, pr2, b2, b2 + .3, 24, cream); cyl(x, z, pr2 - .1, pr2 - .1, b2 + .3, b2 + 1.25, 24, grilleM, 0, true); cyl(x, z, pr2, pr2, b2 + 1.25, b2 + 1.45, 24, cream);
+    // the open pavilion: eight columns, keel arches between them, a cornice of cells
+    const p0 = b2 + .3, ph = 4.2 * Math.max(.72, k), p1 = p0 + ph, rp = 1.85, bw = 2 * rp * Math.sin(Math.PI / 8);
+    cyl(x, z, .85, .85, p0, p1, 8, bandMat);                                                                   // the stair core
+    for (let f = 0; f < 8; f++){ const a = f * Math.PI / 4; cyl(x + Math.sin(a) * rp, z + Math.cos(a) * rp, .15, .17, p0, p1 - .9, 8, cream);
+      const am = (f + .5) * Math.PI / 4, sh = new THREE.Shape([[-bw / 2, 0], [bw / 2, 0], [bw / 2, ph], [-bw / 2, ph]].map(([u, v]) => new THREE.Vector2(u, v)));
+      sh.holes.push(new THREE.Path(archShape(bw - .34, ph - .55, (bw - .34) * .62).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+      const ar = add(new THREE.Mesh(new THREE.ExtrudeGeometry(sh, {depth: .22, bevelEnabled: false}), cream)); const rr = rp * Math.cos(Math.PI / 8) - .11;
+      ar.position.set(x + Math.sin(am) * rr, p0, z + Math.cos(am) * rr); ar.rotation.y = am; }
+    cyl(x, z, rp + .35, rp + .2, p1, p1 + .5, 16, nicheM); if (!LOW) ringCells(x, z, rp - .1, .3, p1, .5, 1); cyl(x, z, rp + .45, rp + .45, p1 + .5, p1 + .75, 16, cream);
+    // onion dome, necking and finial
+    const so = Math.max(.7, k), on = add(new THREE.Mesh(new THREE.LatheGeometry(onionProf, LOW ? 12 : 20), cream)); on.scale.set(so, so, so); on.position.set(x, p1 + 1.05, z);
+    cyl(x, z, .9 * so, 1.0 * so, p1 + .75, p1 + 1.1, 12, cream);
+    const ot = p1 + 1.05 + 3.75 * so, top = Math.max(M.base + (M.finial_top - M.base) * k, ot + 1.2);
+    cyl(x, z, .07, .12, ot - .1, top - .2, 6, cream);
+    for (const [yy, rb] of [[ot + .35, .26], [ot + .85, .18]]){ const b = add(new THREE.Mesh(new THREE.SphereGeometry(rb, 10, 8), cream)); b.position.set(x, yy, z); }
+    const cres = add(new THREE.Mesh(new THREE.TorusGeometry(.32, .07, 6, 14, Math.PI * 1.4), cream)); cres.position.set(x, top - .1, z); cres.rotation.z = Math.PI * .8;
   }
   if (ringMats.length) cellMesh(ringMats);
 
