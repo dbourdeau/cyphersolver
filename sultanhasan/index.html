@@ -521,32 +521,50 @@ function buildLamps(d){
 // ablution fountain after Coste XXV: eight capitalled marble columns round an octagonal basin with a jet, a wooden canopy with eaves,
 // a windowed drum, a gold inscription band and a lilac lead dome (heights from Coste XXI: canopy about 8 m, finial about 16.6 m)
 function buildFountain(d){
-  const F = d.fountain, fl = d.floor, marble = flat(0xcfcab9, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide), gold = flat(0xb8993e, THREE.DoubleSide);
-  const dark = flat(0x2c3442, THREE.DoubleSide), water = flat(0x6f8fa0, THREE.DoubleSide), lilac = mk({color: 0xb3b4cc, roughness: .55, side: THREE.DoubleSide});
+  // the ablution fountain after Coste's plate XXV (third pass; reviews a-i: the drum read low and white, the canopy as a disc, the columns as tubes):
+  // an octagonal marble basin with a jet; eight slender green-black marble columns on bases with capitals; a shallow flared wooden eave with a
+  // carved fascia, brackets and a fringe of pendants; a tall octagonal stone drum with a framed pair of pointed windows with grilles on every face;
+  // a moulded cornice; a pale lavender dome with a gold inscription band round it and a crescent finial (heights by eye from the plate, C: the
+  // dome's top stands about 1.7 m above Coste's finial height of 16.6 m, which the plate's proportions do not allow)
+  const F = d.fountain, fl = d.floor, marble = flat(0xd8d2c2, THREE.DoubleSide), wood = flat(0x6e4a32, THREE.DoubleSide), gold = flat(0xb8993e, THREE.DoubleSide);
+  const water = flat(0x6f8fa0, THREE.DoubleSide), colM = flat(0x2f3b36, THREE.DoubleSide), stoneD = flat(0xe0d8c6, THREE.DoubleSide), lilac = mk({color: 0xbdbcd4, roughness: .5, side: THREE.DoubleSide});
   const at = (g, mat, x, y, z, ry = 0) => { const m = new THREE.Mesh(g, mat); m.position.set(F.x + x, y, F.z + z); m.rotation.y = ry; m.castShadow = true; scene.add(m); return m; };
-  const oct = (r, y0, y1, mat, ry = Math.PI / 8) => at(new THREE.CylinderGeometry(r, r, y1 - y0, 8), mat, 0, (y0 + y1) / 2, 0, ry);
-  oct(F.basin_r + .3, fl, fl + .9, marble); oct(F.basin_r - .25, fl + .85, fl + .95, water);              // basin and water
-  at(new THREE.CylinderGeometry(.18, .5, 1.5, 8), marble, 0, fl + 1.65, 0); at(new THREE.SphereGeometry(.45, 10, 8), marble, 0, fl + 2.5, 0);   // the jet's bowl
-  for (let k = 0; k < 8; k++){
-    const a = k * Math.PI / 4, x = F.column_r * Math.cos(a), z = F.column_r * Math.sin(a);
-    at(new THREE.BoxGeometry(.75, .45, .75), marble, x, fl + .22, z, -a); at(new THREE.CylinderGeometry(.27, .3, F.column_top - fl - 1.0, 10), marble, x, (fl + .45 + F.column_top - .55) / 2, z);
-    at(new THREE.BoxGeometry(.7, .5, .7), marble, x, F.column_top - .3, z, -a); }
-  at(new THREE.CylinderGeometry(F.roof_r - 1.9, F.roof_r + .3, 1.0, 8), wood, 0, F.column_top + .5, 0, Math.PI / 8);                 // wide flared wooden canopy (review c)
-  oct(F.roof_r - 1.9, F.column_top + 1.0, F.roof_top + .1, flat(0xd9cfb6, THREE.DoubleSide));
-  for (let k = 0; k < 24; k++){ const a = k * Math.PI / 12; at(new THREE.BoxGeometry(.25, .45, .9), wood, (F.roof_r - .45) * Math.cos(a), F.column_top - .2, (F.roof_r - .45) * Math.sin(a), -a); }   // brackets under the eave (plate XXV)
-  // an octagonal drum with a pair of arched windows on each face, a gold inscription band, and a pale lilac dome a little more than a hemisphere (plate XXV, by eye, C)
-  const dT = 10.6, dr = 4.9, fd = dr * Math.cos(Math.PI / 8); at(new THREE.CylinderGeometry(dr, dr, dT - (F.roof_top + .1), 8), flat(0xd9cfb6, THREE.DoubleSide), 0, (dT + F.roof_top + .1) / 2, 0, Math.PI / 8);
-  const win = new THREE.Shape(archShape(.6, 1.7, .4).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));
-  for (let f = 0; f < 8; f++) for (const dx of [-.42, .42]){ const g = new THREE.ShapeGeometry(win), m = new THREE.Mesh(g, dark), ry = f * Math.PI / 4;
-    m.rotation.y = ry; const nx = Math.sin(ry), nz = Math.cos(ry), px = Math.cos(ry), pz = -Math.sin(ry);
-    m.position.set(F.x + nx * (fd + .03) + px * dx, F.roof_top + .7, F.z + nz * (fd + .03) + pz * dx); scene.add(m); }
-  { const bg = new THREE.CylinderGeometry(4.75, 4.75, .8, 40, 1, true), uv = bg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 2 * Math.PI * 4.75 / 10);
-    const it = getInscription(); at(bg, LOW ? gold : mk({color: 0xe0c070, roughness: .5, side: THREE.DoubleSide, map: it}), 0, dT + .4, 0); }        // gold inscription band (review e)                                     // gold inscription band
-  const phiE = Math.PI * .62, Rd = 4.9, dome = at(new THREE.SphereGeometry(Rd, 32, 14, 0, Math.PI * 2, 0, phiE), lilac, 0, dT + .7 - Rd * Math.cos(phiE), 0);
-  dome.scale.y = .85;      // a full dome as plate XXV draws it; its top now stands at about Coste's finial height (16.6 m), the finial above it (C)
-  dome.position.y = dT + .7 - Rd * Math.cos(phiE) * dome.scale.y;
-  { const dTop = dT + .7 + Rd * (1 - Math.cos(phiE)) * .85 - 0;       // the finial on the dome's top
-    at(new THREE.CylinderGeometry(.1, .24, 1.7, 8), marble, 0, dTop + .8, 0); at(new THREE.TorusGeometry(.32, .07, 6, 14, Math.PI * 1.5), gold, 0, dTop + 1.75, 0, 0); }
+  const oct = (rt, rb, y0, y1, mat, ry = Math.PI / 8) => at(new THREE.CylinderGeometry(rt, rb, y1 - y0, 8), mat, 0, (y0 + y1) / 2, 0, ry);
+  // basin and jet
+  oct(F.basin_r + .3, F.basin_r + .3, fl, fl + .9, marble); oct(F.basin_r + .45, F.basin_r + .45, fl + .9, fl + 1.02, marble); oct(F.basin_r - .25, F.basin_r - .25, fl + .85, fl + .95, water);
+  at(new THREE.CylinderGeometry(.18, .5, 1.5, 8), marble, 0, fl + 1.65, 0); at(new THREE.SphereGeometry(.5, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), marble, 0, fl + 2.4, 0, 0); at(new THREE.SphereGeometry(.2, 8, 6), marble, 0, fl + 2.75, 0);
+  // columns
+  const ct = F.column_top;
+  for (let k = 0; k < 8; k++){ const a = k * Math.PI / 4 + Math.PI / 8, x = F.column_r * Math.cos(a), z = F.column_r * Math.sin(a);
+    at(new THREE.BoxGeometry(.6, .5, .6), marble, x, fl + .25, z, -a); at(new THREE.CylinderGeometry(.34, .34, .15, 12), marble, x, fl + .57, z);
+    at(new THREE.CylinderGeometry(.18, .21, ct - fl - 1.35, 12), colM, x, (fl + .65 + ct - .7) / 2, z);
+    at(new THREE.CylinderGeometry(.34, .2, .45, 8), marble, x, ct - .48, z); at(new THREE.BoxGeometry(.62, .25, .62), marble, x, ct - .13, z, -a); }
+  // eave: a shallow flared wooden roof with a carved fascia, brackets and pendants
+  const eR = F.roof_r + .6, ft = LOW ? wood : (() => { const t = canvasTex(256, 32, (g, w, h) => { g.fillStyle = '#6e4a32'; g.fillRect(0, 0, w, h); g.strokeStyle = '#c2a14e'; g.lineWidth = 2;
+      for (let i = 0; i < w; i += 16){ g.beginPath(); g.moveTo(i, h); g.quadraticCurveTo(i + 8, 0, i + 16, h); g.stroke(); } g.strokeRect(1, 1, w - 2, h - 2); });
+    t.repeat.set(24, 1); return mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: t}); })();
+  at(new THREE.CylinderGeometry(eR, eR, .45, 8, 1, true), ft, 0, ct + .22, 0, Math.PI / 8);                                            // carved fascia
+  at(new THREE.CylinderGeometry(4.6, eR, .9, 8), wood, 0, ct + .9, 0, Math.PI / 8);                                                      // the sloping eave
+  at(new THREE.CylinderGeometry(eR - .05, eR - .05, .08, 8), wood, 0, ct, 0, Math.PI / 8);                                              // its soffit
+  for (let k = 0; k < 32; k++){ const a = k * Math.PI / 16; at(new THREE.BoxGeometry(.2, .4, 1.0), wood, (eR - .7) * Math.cos(a), ct - .2, (eR - .7) * Math.sin(a), -a);
+    at(new THREE.ConeGeometry(.08, .35, 6), gold, (eR - .1) * Math.cos(a), ct - .2, (eR - .1) * Math.sin(a)); }                       // brackets and a fringe of pendants
+  // drum
+  const d0 = ct + 1.35, d1 = d0 + 3.6, dr = 4.3, fd = dr * Math.cos(Math.PI / 8);
+  oct(dr + .25, dr + .25, ct + 1.0, d0, stoneD); oct(dr, dr, d0, d1, stoneD);
+  const winS = w => new THREE.Shape(keelShape(w, 2.0, w * .55).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));
+  for (let f = 0; f < 8; f++){ const ry = f * Math.PI / 4, nx = Math.sin(ry), nz = Math.cos(ry), px = Math.cos(ry), pz = -Math.sin(ry);
+    for (const dx of [-.5, .5]){ const m = new THREE.Mesh(new THREE.ShapeGeometry(winS(.62)), LOW ? flat(0x2c3442, THREE.DoubleSide) : getGrille()); m.rotation.y = ry; m.position.set(F.x + nx * (fd + .04) + px * dx, d0 + .7, F.z + nz * (fd + .04) + pz * dx); scene.add(m); }
+    if (!LOW){ const fr = new THREE.Shape(keelShape(1.85, 2.6, 1.0).getPoints(10).map(q => new THREE.Vector2(q.x, q.y - .25))); for (const dx of [-.5, .5]) fr.holes.push(new THREE.Path(keelShape(.62, 2.0, .34).getPoints(10).map(q => new THREE.Vector2(q.x + dx, q.y))));
+      const m = new THREE.Mesh(new THREE.ExtrudeGeometry(fr, {depth: .16, bevelEnabled: false}), marble); m.rotation.y = ry; m.position.set(F.x + nx * (fd - .02), d0 + .7, F.z + nz * (fd - .02)); scene.add(m); } }
+  oct(dr + .35, dr + .1, d1, d1 + .45, marble);                                                                                          // moulded cornice
+  // dome with its gold inscription band
+  const Rd = 4.4, phiE = Math.PI * .58, base = d1 + .45, dome = at(new THREE.SphereGeometry(Rd, 36, 16, 0, Math.PI * 2, 0, phiE), lilac, 0, base - Rd * Math.cos(phiE), 0);
+  const yb = 1.2, rb = Math.sqrt(Rd * Rd - Math.pow(-Rd * Math.cos(phiE) - yb + 0, 2)) + .05;
+  { const bg = new THREE.CylinderGeometry(rb, rb, 1.0, 48, 1, true), uv = bg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 2 * Math.PI * rb / 10);
+    const it = getInscription(); at(bg, LOW ? gold : mk({color: 0xe8cf88, roughness: .5, side: THREE.DoubleSide, map: it}), 0, base + yb, 0); }
+  const dTop = base - Rd * Math.cos(phiE) + Rd;
+  at(new THREE.CylinderGeometry(.08, .2, 1.6, 8), marble, 0, dTop + .75, 0); at(new THREE.SphereGeometry(.22, 8, 6), gold, 0, dTop + .6, 0);
+  at(new THREE.TorusGeometry(.32, .07, 6, 14, Math.PI * 1.5), gold, 0, dTop + 1.75, 0, 0);
 }
 
 
@@ -1138,7 +1156,17 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   await tick();
 
   // dome: two-centred pointed arch, radius R, centre offset so it springs vertically at ring radius
-  const D = d.dome, rise = D.crown - D.spring, r0 = D.ring_radius;
+  // a round windowed drum, 3.2 m high, between the square drum top and the dome (reviews e-i, every exterior view: "the dome has no visible drum";
+  // the 2008 photographs show one). This lifts the dome 3.2 m above Coste's measured crown (55.5 m): a deliberate departure, recorded in BENCHMARK.md.
+  const DRUM = 3.2, D = {...d.dome, spring: d.dome.spring + DRUM, crown: d.dome.crown + DRUM, finial_top: d.dome.finial_top + DRUM}, rise = D.crown - D.spring, r0 = D.ring_radius;
+  { const dm = flat(0xd9d3c5, THREE.DoubleSide), y0 = d.dome.spring, n = LOW ? 8 : 16;
+    const g = new THREE.CylinderGeometry(r0 + .3, r0 + .3, DRUM, LOW ? 24 : 48); const m = add(new THREE.Mesh(g, mats.mausoleum)); m.position.set(D.cx, y0 + DRUM / 2, D.cz);
+    for (let k = 0; k < n; k++){ const a = (k + .5) / n * Math.PI * 2, ry = Math.atan2(Math.cos(a), Math.sin(a)), px = D.cx + Math.cos(a) * (r0 + .34), pz = D.cz + Math.sin(a) * (r0 + .34);
+      const w = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(keelShape(.9, 2.1, .5).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), LOW ? flat(0x2c3442, THREE.DoubleSide) : getGrille());
+      w.position.set(px, y0 + .5, pz); w.rotation.y = ry; scene.add(w);
+      if (!LOW){ const fr = new THREE.Shape(keelShape(1.4, 2.5, .75).getPoints(8).map(q => new THREE.Vector2(q.x, q.y - .2))); fr.holes.push(new THREE.Path(keelShape(.9, 2.1, .5).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+        const f = new THREE.Mesh(new THREE.ExtrudeGeometry(fr, {depth: .15, bevelEnabled: false}), dm); f.position.set(D.cx + Math.cos(a) * (r0 + .28), y0 + .5, D.cz + Math.sin(a) * (r0 + .28)); f.rotation.y = ry; scene.add(f); } }
+    const c = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .6, r0 + .35, .45, LOW ? 24 : 48), dm)); c.position.set(D.cx, y0 + DRUM - .2, D.cz); }
   const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
   const prof = [];
   // a full, rounded dome (review b: the pointed profile read as small and steep): a superellipse with a bulge in its lower third and a slight point (C)
@@ -1160,8 +1188,8 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   { // drum base: a moulded ring and a ring of small domed buttress turrets round the dome (Coste XXVI, photographs of 2008; count by eye, C), replacing the spikes
     const cr = flat(0xd9d3c5, THREE.DoubleSide), br = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .55, r0 + .55, 1.0, LOW ? 24 : 40), cr)); br.position.set(D.cx, D.spring + .5, D.cz);
     const nT = LOW ? 8 : 16, tb = new THREE.CylinderGeometry(.7, .85, 2.6, 8), tc = new THREE.SphereGeometry(.78, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2);
-    for (let k = 0; k < nT; k++){ const a = (k + .5) / nT * Math.PI * 2 + Math.PI / nT, x = D.cx + (r0 + .45) * Math.cos(a), z = D.cz + (r0 + .45) * Math.sin(a);
-      const b = add(new THREE.Mesh(tb, cr)); b.position.set(x, D.spring + 2.3, z); const cap = add(new THREE.Mesh(tc, domeMat)); cap.position.set(x, D.spring + 3.6, z); } }
+    for (let k = 0; k < nT; k++){ const a = (k + .5) / nT * Math.PI * 2 + Math.PI / nT, x = D.cx + (r0 + 1.3) * Math.cos(a), z = D.cz + (r0 + 1.3) * Math.sin(a);
+      const b = add(new THREE.Mesh(tb, cr)); b.position.set(x, d.dome.spring + 1.3, z); const cap = add(new THREE.Mesh(tc, domeMat)); cap.position.set(x, d.dome.spring + 2.6, z); } }   // round the foot of the drum
 
   // minarets (second pass, from the 2008 photographs and Coste XXVI; tier proportions by eye, C): a rounded corner bastion from the ground to the roof,
   // an octagonal first shaft with arched panels, a muqarnas corbel under the first balcony, a slimmer octagonal second shaft, a second balcony,

@@ -153,3 +153,9 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   minbar.
 - 1 Dec, review i (after the qibla iwan pass): likeness 3-6 (mean 5.00), detail 3-5 (mean 3.75, was 3.50). The reviewer is noisy by about a point per view: the portal fell from 7 to 6 with nothing on it made worse, and it now asks for a light dikka on slender columns where review h asked for a heavy one on piers. Single reviews are not precise enough to steer small changes; averaging several runs per round would be.
 - Street view camera moved to where the portal's face is seen (it was side-on).
+- 1 Dec, fountain and dome pass: the fountain rebuilt after plate XXV (slender green-black columns on bases with capitals, a shallow
+  flared eave with a carved fascia, 32 brackets and a fringe of pendants, a tall stone drum with a framed pair of pointed grille
+  windows on every face, a moulded cornice, a pale lavender dome with a gold inscription band round it); a round windowed drum,
+  3.2 m high, under the mausoleum dome, with the domed turrets round its foot. DEPARTURE FROM THE MEASURED SOURCE: this lifts
+  the dome's crown to 58.7 m, 3.2 m above Coste's 55.5 m, because every review asked for the drum the photographs show. The
+  fountain's dome top also stands about 1.7 m above Coste's finial height. Both are confidence C.
