@@ -156,6 +156,7 @@ document.head.append(h('style', { text: `
   .nb { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:8px; margin-top:8px; }
   .nb button { display:flex; flex-direction:column; align-items:center; gap:3px; padding:6px 4px; white-space:normal; font-size:11.5px; }
   .nb .ar, .modal .ar { font-family:"Amiri","Noto Naskh Arabic",serif; font-size:17px; }
+  .modal a { color:var(--accent); }
   .sim { display:flex; flex-wrap:wrap; gap:5px; margin-top:4px; }
   .sim button { font-size:12px; padding:2px 7px; }
   .tr { position:absolute; border:1px dashed rgba(170,210,255,.8); pointer-events:none; }
@@ -308,8 +309,8 @@ class Spread {
             if (!cell && !(state.signs && row[1] === 'cipher')) return;
             const el = h('div', { class: 'sg' + (cell ? ' on' : '') + (cell?.[3] === 'doubtful' ? ' doubt' : ''), style: pos(b) + (cell ? `--h:${hue(cell[0])}` : ''),
               'data-key': cell ? cell[0] + '|' + cell[1] : '',
-              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : cell[3] === 'doubtful' ? ' (doubtful: on this line the glyphs fit their labels poorly; check by eye)' : ''} · click for similar signs`
-                : 'segmented sign · click for similar signs' });
+              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : cell[3] === 'doubtful' ? ' (doubtful: on this line the glyphs fit their labels poorly; check by eye)' : ''} · click for every snippet of this sign`
+                : 'segmented sign · click for look-alikes by shape' });
             if (state.letters && cell?.[2]) el.append(h('span', { class: 'lt', lang: 'ar', text: cell[2] }));
             el.onmouseenter = () => this.same(cell ? el.dataset.key : null);
             el.onmouseleave = () => this.same(null);
@@ -528,7 +529,7 @@ function keyTable(ch) {
     const crops = ex.map(([id, line, k]) => {
       const r = rowOf(id, line); if (r < 0) return '';
       const t = tileOf(id, r, k);
-      return h('span', { class: 'gl', title: `${pageById.get(id)?.label || id}, line ${line} · click for similar signs`,
+      return h('span', { class: 'gl', title: `${pageById.get(id)?.label || id}, line ${line} · click for every snippet of this sign`,
         style: glyphStyle(id, t, 30) + ';cursor:pointer;margin-right:2px', onclick: () => openGlyph(id, r, k, t) });
     });
     const extra = [];
@@ -766,36 +767,63 @@ function toggleLeaf(on = leafOv.el.hidden) {
 // ---- a sign and its look-alikes ---------------------------------------------------------------------------------
 const glyphBox = h('section', { class: 'modal', hidden: true, role: 'dialog', 'aria-label': 'Similar signs' });
 const glyphBody = h('div', { class: 'ov-body' });
-glyphBox.append(h('div', { class: 'ov-head' }, h('h2', { text: 'This sign and the nearest-looking signs in the book' }),
+glyphBox.append(h('div', { class: 'ov-head' }, h('h2', { text: 'This sign and every snippet classified as the same sign' }),
   h('button', { type: 'button', onclick: () => close(glyphBox) }, 'Close')), glyphBody);
 document.body.append(glyphBox);
 const nbCache = {};
+// where each snippet sits in the reviewed sign catalogue (the master list): "page|line|k" -> [chain, sign]
+let catIndex = null;
+function catOf(id, line, k) {
+  if (!catIndex) {
+    catIndex = new Map();
+    for (const [chain, labs] of Object.entries(D.cat?.chains || {}))
+      for (const [lab, inst] of Object.entries(labs)) for (const x of inst) catIndex.set(`${x[0]}|${x[1]}|${x[2]}`, [chain, lab]);
+  }
+  return catIndex.get(`${id}|${line}|${k}`) || null;
+}
+function goSign(pid, rr, kk) {
+  close(glyphBox); state.flash = { id: pid, r: rr, k: kk };
+  if (!state.signs && !state.letters) { state.signs = true; signsBtn?.setAttribute('aria-pressed', 'true'); }
+  const c = openingOf.get(pid);
+  B.jump(c); if (reader.el.hidden) toggleReader(true); else readerSpread.show(c);
+  writeHash();
+}
 async function openGlyph(id, r, k, i) {
   await ready();
   const nb = await (nbCache[id] ??= fetch(url(`glyphs/${id}.json`)).then(x => x.ok ? x.json() : { n: [] }).catch(() => ({ n: [] })));
   const cellAt = (pid, rr, kk) => D.dec.pages?.[pid]?.lines?.[D.signs[pid]?.[rr]?.[0]]?.[kk] || null;
   const cell = cellAt(id, r, k), page = pageById.get(id);
-  const sameCount = cell ? Object.values(D.dec.pages).reduce((n, p) => n + Object.values(p.lines).flat().filter(c => c && c[0] === cell[0] && c[1] === cell[1]).length, 0) : 0;
+  const same = catOf(id, D.signs[id][r][0], k), sameInst = same ? D.cat.chains[same[0]][same[1]] : [];
+  const sameCount = same ? sameInst.length : cell ? Object.values(D.dec.pages).reduce((n, p) => n + Object.values(p.lines).flat().filter(c => c && c[0] === cell[0] && c[1] === cell[1]).length, 0) : 0;
   glyphBody.replaceChildren(
     h('div', { style: 'display:flex;gap:14px;align-items:center;margin:8px 0' },
       h('span', { class: 'gl', style: glyphStyle(id, i, 88) }),
       h('div', {}, h('b', { text: `${lbl(page)}, line ${D.signs[id][r][0]}, sign ${k + 1} from the right` }),
-        cell ? h('div', {}, `${cell[0]} · ${cell[1]} → `, cell[2] ? h('bdi', { class: 'ar', lang: 'ar', style: 'font-size:22px;margin:0 4px', text: cell[2] }) : '(no letter)',
-          h('div', { class: 'muted', text: `${cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : cell[3] === 'doubtful' ? ' · doubtful line: the glyphs fit their labels poorly' : ''}` }))
+        cell ? h('div', {}, `${same ? same[0] : cell[0]} · ${same ? same[1] : cell[1]} → `, cell[2] ? h('bdi', { class: 'ar', lang: 'ar', style: 'font-size:22px;margin:0 4px', text: cell[2] }) : '(no letter)',
+          h('div', { class: 'muted', text: `${same ? same[1] : cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${same ? same[0] : cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : cell[3] === 'doubtful' ? ' · doubtful line: the glyphs fit their labels poorly' : ''}` }))
           : h('div', { class: 'muted', text: 'Not in a transcribed chain line.' }))),
-    h('p', { class: 'muted', text: 'Nearest by shape anywhere in LJS 51 (outline features of the segmented crops; a similar shape, not proof of the same sign or letter). Click one to go there.' }),
+    same ? h('div', {},
+      h('p', { class: 'muted' }, `All ${sameInst.length} snippets of sign ${same[1]} in cipher ${same[0]}, as classified in the reviewed `,
+        h('a', { href: `../ljs51-signs/index.html#${encodeURIComponent(same[0])}/${encodeURIComponent(same[1])}`, target: '_blank', text: 'master list of signs' }),
+        ' (this one outlined). Click one to go there.'),
+      h('div', { class: 'nb' }, ...sameInst.map(([pid, line, kk, letter, how]) => {
+        const rr = rowOf(pid, line); if (rr < 0) return '';
+        const me = pid === id && rr === r && kk === k;
+        return h('button', { type: 'button', title: 'Go to this sign', style: me ? 'outline:2px solid var(--accent,#c9a45c)' : '', onclick: () => goSign(pid, rr, kk) },
+          h('span', { class: 'gl', style: glyphStyle(pid, tileOf(pid, rr, kk), 52) }),
+          h('span', { text: `${lbl(pageById.get(pid))}, l. ${line}` }),
+          h('span', {}, letter ? h('bdi', { class: 'ar', lang: 'ar', text: letter }) : '', how && how !== 'exact' ? h('span', { class: 'muted', text: ` ${how}` }) : ''));
+      })))
+      : h('p', { class: 'muted', text: 'This snippet is not in the reviewed sign catalogue (not a lettered sign of a transcribed chain), so there is no classification to show; the look-alikes by shape are below.' }),
+    h('details', same ? {} : { open: true }, h('summary', { class: 'muted', text: 'Nearest by shape anywhere in LJS 51 (statistical look-alikes)' }),
+    h('p', { class: 'muted', text: 'Outline features of the segmented crops; a similar shape, not proof of the same sign or letter. Click one to go there.' }),
     h('div', { class: 'nb' }, ...(nb.n[i] || []).map(([n, rr, kk, sim]) => {
       const pid = pageOfNumber(n), c2 = cellAt(pid, rr, kk);
-      return h('button', { type: 'button', title: 'Go to this sign', onclick: () => {
-        close(glyphBox); state.flash = { id: pid, r: rr, k: kk };
-        if (!state.signs && !state.letters) { state.signs = true; signsBtn?.setAttribute('aria-pressed', 'true'); }
-        const c = openingOf.get(pid);
-        B.jump(c); if (reader.el.hidden) toggleReader(true); else readerSpread.show(c);
-        writeHash();
-      } }, h('span', { class: 'gl', style: glyphStyle(pid, tileOf(pid, rr, kk), 52) }),
+      return h('button', { type: 'button', title: 'Go to this sign', onclick: () => goSign(pid, rr, kk) },
+        h('span', { class: 'gl', style: glyphStyle(pid, tileOf(pid, rr, kk), 52) }),
         h('span', { text: `${lbl(pageById.get(pid))} · ${sim}%` }),
         c2 ? h('span', {}, `${c2[0]} ${c2[1]} `, c2[2] ? h('bdi', { class: 'ar', lang: 'ar', text: c2[2] }) : '') : h('span', { class: 'muted', text: '—' }));
-    })));
+    }))));
   if (glyphBox.hidden) open(glyphBox);
 }
 
@@ -807,7 +835,7 @@ const keys = [
   ['R', 'reader: the open spread flat, zoomable (+ − 0, wheel, pinch, drag)'],
   ['O', 'every opening as thumbnails'],
   isLJS && ['T', 'text of the open pages: plaintext, translation, key'],
-  isLJS && ['S', 'show the segmented signs in the reader; click any sign for the nearest-looking signs in the book'],
+  isLJS && ['S', 'show the segmented signs in the reader; click any sign for every snippet classified as the same sign'],
   isLJS && ['D', 'decipher: the key letter over every sign of a transcribed chain (reader and 3D pages)'],
   isLJS && ['M', 'mark the cipher passages on the 3D pages; click a box to read it'],
   ['/', 'search' + (isLJS ? ' folios, chains, Arabic and English' : ' folios')],

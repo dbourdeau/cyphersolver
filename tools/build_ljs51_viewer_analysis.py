@@ -161,10 +161,21 @@ def build_decipher(images, signs):
     for f in sorted((CORPUS / "keys_eye").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         cl, chain = d.get("cipher_lines"), d.get("chain_id") or f.stem
+        al = d.get("alignment") or []
+        if isinstance(cl, int) and al and all(isinstance(r, list) and len(r) >= 4 and isinstance(r[0], int) and isinstance(r[1], int) for r in al):
+            # the record gives only the number of cipher lines, but its alignment numbers every sign by line and position
+            # (63v.1: [line, position, label, letter, word]): the sign sequence of each line is rebuilt from it, on the
+            # chain's own folio, line n = manuscript line n
+            folio = re.match(r"\d+[rv]", chain).group(0)
+            seqs = {}
+            for r in sorted(al, key=lambda r: (r[0], r[1])):
+                seqs.setdefault(r[0], []).append(r[2])
+            cl = {f"{folio}_l{n:02d}": " ".join(labs) for n, labs in sorted(seqs.items())}
+            al = [[f"{folio}_l{r[0]:02d}", r[1], r[2], r[3]] for r in al]
         if not isinstance(cl, dict):
             continue
         letters = {}
-        for row in d.get("alignment") or []:
+        for row in al:
             if isinstance(row, list) and len(row) >= 4 and isinstance(row[1], int) and isinstance(row[3], str):
                 letters[(str(row[0]), row[1])] = row[3]
         # a chain transcribed left to right within each line (105v.6) is aligned mirrored; a chain whose own record

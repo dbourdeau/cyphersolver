@@ -57,7 +57,7 @@ def glyph(image, tile, px=34, prefix=""):
             f'background-position:{x:.1f}px {y:.1f}px;background-size:{16 * 32 * s:.1f}px auto;width:{px}px;height:{px}px"></span>')
 
 
-def key_section(chain, num="03", trees=False):
+def key_section(chain, num="03", trees=False, h3=None):
     """The Key section of one cipher's write-up, or '' when the catalogue has no signs for it. trees=True: the
     tree-script page's sub-section (an h3 inside its section 04, every tree by letter)."""
     cat, signs = _data()
@@ -87,7 +87,8 @@ def key_section(chain, num="03", trees=False):
                     f'{extra}<td class="kt-n"><a href="{href}">{v["count"]}</a></td></tr>')
     doubtful = any(i["how"] == "doubtful" for v in labs.values() for i in v["instances"])
     note = (" Its own record finds this key inconsistent, so the letters are doubtful." if doubtful and chain == "22v.9" else "")
-    head = (f'<h3 id="key">Every tree, by its red gloss</h3>' if trees else f'<h2 id="key"><span class="num">{num}</span> Key</h2>')
+    head = (f'<h3 id="key">Every tree, by its red gloss</h3>' if trees else
+            f'<h3 id="key-{escape(chain)}">{h3}</h3>' if h3 else f'<h2 id="key"><span class="num">{num}</span> Key</h2>')
     nfit = sum(1 for t in TREES.values() if t.get("rule") == t.get("gloss"))
     intro = (f"""<p>All {total} trees of f. 63v, cut one by one from Penn&rsquo;s master image (the trees of a word share one ground line,
 so each tree was found from its trunk and the red letter over it), grouped by the red letter written above each tree.
@@ -161,7 +162,8 @@ def main():
     tp = DOCS / "ljs51-tree-script.html"
     if tp.exists():
         text = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", tp.read_text(encoding="utf-8"), flags=re.S)
-        block = key_section("63v.trees", trees=True)
+        # the letter-sign cipher of the same couplet (63v.1, lines 1-6; its own page redirects here), then the trees
+        block = key_section("63v.1", h3="The letter-sign cipher, sign by sign") + "\n" + key_section("63v.trees", trees=True)
         m = re.search(r'<h2 id="compiler"', text)
         if block and m:
             text = text[:m.start()] + block + "\n" + text[m.start():]
