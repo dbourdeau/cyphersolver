@@ -2397,6 +2397,8 @@ Feuquières and Catinat); **B** partial key in print (Tomokiyo) or known family;
 
 ## Read or resolved here, and removed
 
+- **1556 — Cardinal Ercole Gonzaga -> Ferrante Gonzaga, two letters with cipher, Biblioteca Estense, Autografoteca Campori, Lettera G, Gonzaga, Ercole, sfasc. III cc. 77-79 and 174-175**: key rebuilt from the clear decipherments of 1544 in the same file, both letters read in part. [`targets/ercole1544/`](targets/ercole1544/) · [write-up](https://dbourdeau.github.io/cyphersolver/ercole1544.html)
+
 - **3146 — German Admiralty Staff telegram K.Z. 2208, 19 Oct 1914, NARA RG 242, T1022 roll 1061 frame 35**: Schieber I setting recovered from adjacent plaintext and all four paragraphs transcribed from the Admiralty Staff’s decipherment, 22 Nov 2026. [`targets/kz2208/`](targets/kz2208/) · [write-up](https://dbourdeau.github.io/cyphersolver/kz2208.html)
 
 - **2865 — Giovanni Battista Spinelli (Venice) -> Pedro de Urrea, two letters of 16 Apr 1512, each ending in lines of cipher** (Archivo Historico Provincial de Zaragoza (Archivo del Reino de Aragon), Coleccion Zurita, C_CRAR/000001/0055 and C_CRAR/000001/0056). Partial reading, archival references and remaining gaps in the [spinelli1512 write-up](https://dbourdeau.github.io/cyphersolver/spinelli1512.html).
