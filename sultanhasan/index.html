@@ -159,7 +159,7 @@ const COL = {roofs:0xc9bfac, court:0xc6bba6, portal:0xb5714f, mausoleum:0xc8bda8
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})})]));
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
-const domeMat = mk({color:0xf1ebdc, roughness:.8, side:THREE.DoubleSide});      // pale (review d: the dome read as dark)
+const domeMat = mk({color:0xf3ecdc, roughness:.95, side:THREE.DoubleSide});      // pale (review d: the dome read as dark)
 
 const ui = id => document.getElementById(id);
 ui('ui').classList.toggle('collapsed', innerWidth < 700);
@@ -1170,8 +1170,8 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
   const prof = [];
   // a full, rounded dome (review b: the pointed profile read as small and steep): a superellipse with a bulge in its lower third and a slight point (C)
-  const domeR = yy => { const q = Math.min(1, yy / rise); return r0 * Math.pow(Math.max(0, 1 - Math.pow(q, 2.1)), 1 / 2.1) * (1 + .14 * Math.sin(Math.PI * Math.min(1, q / .7))) * (1 - .12 * q * q); };
-  for (let i = 0; i <= 28; i++){ const yy = rise * i / 28; prof.push(new THREE.Vector2(Math.max(domeR(yy), 0.001), yy)); }
+  const domeR = yy => { const q = Math.min(1, yy / rise); return r0 * Math.pow(Math.max(0, 1 - Math.pow(q, 2.0)), 1 / 2.0) * (1 + .05 * Math.sin(Math.PI * Math.min(1, q / .7))); };      // smooth and full, hardly pointed (review j: too bulbous and pointed)
+  for (let i = 0; i <= 48; i++){ const yy = rise * i / 48; prof.push(new THREE.Vector2(Math.max(domeR(yy), 0.001), yy)); }
   const domeGeo = new THREE.LatheGeometry(prof, LOW ? 48 : 96);
   { // vertical ribs as on the photographed dome: modulate the radius round the axis, fading out toward the crown (12 ribs in low mode, 24 otherwise)
     const pos = domeGeo.attributes.position, nRib = LOW ? 12 : 24, H = D.crown - D.spring;
