@@ -886,6 +886,8 @@ function buildContext(d){
     if (x > 260) continue;                                                                   // the Citadel slope
     if (x > -10 && x < 110 && z < -45 && z > -150) continue;                                // al-Rifa'i and the street between
     if (Math.abs(z + .5 * x + 70) < 9 && x < 40) continue;                                  // the street along the portal side
+    { const cx0 = -164.7, cz0 = -164.4, tx0 = -14.1, tz0 = -29.9, dx = tx0 - cx0, dz = tz0 - cz0, L2 = dx * dx + dz * dz, u = Math.max(0, Math.min(1, ((x - cx0) * dx + (z - cz0) * dz) / L2));
+      if (Math.hypot(x - (cx0 + u * dx), z - (cz0 + u * dz)) < 26) continue; }       // the sight line of the 1992 street photograph (camera to the portal) stays open: nothing stands in the street
     const w = 10 + rnd() * 16, dpt = 10 + rnd() * 16, h = 8 + rnd() * 16; q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), .46 + (rnd() - .5) * .3);
     mats.push(new THREE.Matrix4().compose(new THREE.Vector3(x, h / 2, z), q, new THREE.Vector3(w, h, dpt)));
   }
