@@ -13,6 +13,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
+CASEBOOK_TITLE = "Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 RAW = "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/"
 SITE = "https://dbourdeau.github.io/cyphersolver/"
@@ -317,7 +318,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <dt>How the text was obtained</dt><dd>{escape(entry['blurb'])}</dd>
 </dl>
 </div>
-<p><a href="ljs51corpus.html#individual-ciphers">Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) and cipher index</a></p>
+<p><a href="ljs51corpus.html#individual-ciphers">{escape(CASEBOOK_TITLE)} and cipher index</a></p>
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
@@ -350,12 +351,12 @@ def replace_block(text, start, end, content):
 def update_readme(rows):
     path = ROOT / "README.md"
     text = path.read_text(encoding="utf-8")
-    text = re.sub(r"^\| \*\*(?:The cipher casebook in Penn LJS 51|Ibn al-Durayhim’s Cipher Casebook \(Penn LJS 51\))\*\*.*\n", "", text, flags=re.M)
+    text = re.sub(rf"^\| \*\*(?:The cipher casebook in Penn LJS 51|{re.escape(CASEBOOK_TITLE)})\*\*.*\n", "", text, flags=re.M)
     text = text.replace("the same Arabic couplet in two encipherments, along with its plaintext",
                         "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
     text = text.replace("Both encipherments are counted here, outside the casebook tally.",
                         "This row counts the tree-script encipherment. The letter-sign version has its own result.")
-    text = re.sub(r"^\| \*\*Penn LJS 51, cipher .*?ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
+    text = re.sub(rf"^\| \*\*(?:Penn LJS 51|{re.escape(CASEBOOK_TITLE)}), cipher .*?ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
     for method, items in rows.items():
         index = text.index(methods.SECTION[method])
         first_row = re.search(r"^\|[-: |]+\|\n", text[index:], re.M)
@@ -391,7 +392,7 @@ def main():
         arabic, afile = readings[identifier]
         method, extent, description = classification(identifier, open_states)
         slug = "ljs51-cipher-" + re.sub(r"[^a-z0-9]+", "-", identifier)
-        label = f"Penn LJS 51, cipher {identifier}"
+        label = f"{CASEBOOK_TITLE}, cipher {identifier}"
         location = cipher.splitlines()[0].removeprefix("- Where: ")
         images = sorted({int(image) for image in re.findall(r"image (\d+)", location)})
         assert images and all((DOCS / f"ljs51-book/detail/0084_{image:04d}.jpg").is_file() for image in images), identifier
