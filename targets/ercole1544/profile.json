@@ -667,6 +667,11 @@
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-11-30",
+   "verdict": "not applicable",
+   "notes": "key tested on held-out text against the contemporary decipherment of c. 107 (blind R01-R07: 83.0% in matching runs against shuffled-table max 26.1%; see NOTES Held-out test); the letters themselves have no clear text for a pairs file"
+  },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -676,8 +681,8 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count_words.py: 1,021 of about 2,141 words stand in sentences with no [...], on the leaves read in part (385 of 786 on cc. 78r-79r, 636 of 1,023 on cc. 174r, 174v, 175v). c. 175r counts as not read. Those sentences may still hold proposals. In fully clean sentences: 184 and 199 words, and 61 on c. 175r. Word totals are estimates: letters divided by 4.35. The seven letters of catalogue 1554 are decoded, not read and are outside this figure.",
-  "fraction_read": 0.477,
+  "fraction_read_source": "Aymeloglu's recount of 29 Nov 2026 (aymeloglu/README.md), second transcription: 1,001 of 1,340 word units sure on cc. 174r-175v and 601 of 779 on cc. 78r-79r, 1,602 of 2,119 together (75.6%); 406 more are probable and not counted. WAINUT's first reading (385 of 786 and 636 of 1,023 words in sentences with no [...]) is lower. The seven letters of catalogue 1554 are decoded, not read (c. 114r read in part by Dudout, 50 of 117 words sure) and are outside this figure.",
+  "fraction_read": 0.756,
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -743,66 +748,90 @@
   ],
   "gaps": [
    {
-    "item": "Unknown codes 43, 46, 95, 96, L^22, L^30, L^54, L^6; context-only 44, L^o, 55, 63, 69",
-    "blocker": "open-codes",
-    "detail": "L^30 and 43 recur and hold back several clauses"
-   },
-   {
-    "item": "c. 175r decoded, not read; c. 175v G02-G07 decoded only",
-    "blocker": "not-attempted",
-    "detail": "needs a new pass on the signs"
-   },
-   {
-    "item": "Unread stretches: A03, A05, A16-A19, B14, B16-B21, B24, C04, C07, C10, D09, D15, D18, D20, D25, E13, F07-F08, F12, F14, F20-F24, G02-G06, G15",
+    "item": "c. 175r and G02-G07 on c. 175v: WAINUT's pass left them decoded only; Aymeloglu's second transcription reads them (c. 175r in the 1,340 word units, see below), so what is open there is the same look-alike signs as elsewhere",
     "blocker": "illegible",
-    "detail": "mostly look-alike signs or blots; some may be cured by a fresh pass"
+    "detail": "the Estense images do not tell the look-alike pairs apart by shape."
    },
    {
-    "item": "Error rate of the current transcription not measured",
-    "blocker": "not-attempted",
-    "detail": "2-3% of signs is a lower bound for the state before the 60 changes; about 160-240 signs were estimated wrong then"
+    "item": "Unread stretches A03, A05, A16-A19, B14, B16-B21, B24, C04, C07, C10, D09, D15, D18, D20, D25, E13, F07-F08, F12, F14, F20-F24, G15 (WAINUT's count)",
+    "blocker": "illegible",
+    "detail": "look-alike signs and blots."
    },
    {
-    "item": "Not settled on the image: A03, A05, B01, B02, B03, B21, C07, F03, F08, E21, G06",
-    "blocker": "illegible"
+    "item": "Unknown codes 43 (4 uses, a person), 46, 95, 96, L^22, L^30 (5 uses), L^54, L^6; 28 is probably a null; 95, 96, L^22, L^54, L^6 and L^30 got values from the register in aymeloglu/ (probable or inferred)",
+    "blocker": "open-codes",
+    "detail": "no key sheet found, the register names persons but not figures."
    },
    {
-    "item": "Date of cc. 174-175: proposal only",
-    "blocker": "not-attempted"
+    "item": "Context-only values 44 [?sua maesta], L^o [?imperatore], 55 [?bene], 63 [?pero], 69 [?esser]",
+    "blocker": "open-codes",
+    "detail": "no clear text gives them."
    },
    {
-    "item": "Murphy, Furlotti, Solmi and the Mantua copialettere not opened",
-    "blocker": "not-attempted",
-    "detail": "prior art is open"
+    "item": "Not settled on the image: A03 black blot in `d h n g g e b`; A05; B01 b/h; B02; B03 b/o; B21; C07 59; F03; F08 around 24; E21 and G06",
+    "blocker": "illegible",
+    "detail": "the crops do not decide them."
    },
    {
-    "item": "Catalogue 1554: all seven letters decoded, not read; 429 pass disagreements not settled",
-    "blocker": "not-attempted",
-    "detail": "most holes come from look-alike signs"
+    "item": "Error rate of the current state of WAINUT's files: not measured as such; the two independent transcriptions of Aymeloglu and WAINUT agree on 7,471 of 7,913 aligned signs (94.4%), and a fresh blind sample would give the rest",
+    "blocker": "open-codes",
+    "detail": "the check is workable and the codes are what hold the readings back, so this stays on the workable list."
    },
    {
-    "item": "Catalogue 1554: error rate not measured beyond five lines of c. 119r",
-    "blocker": "not-attempted",
-    "detail": "20.6% of 194 signs wrong on the worst page before correction; 193 lines unchecked"
+    "item": "Prior art: web searches (2-3 Nov and 30 Nov 2026) and Aymeloglu's check of Segre (1913), Brunelli (DBI) and Iacovella found no edition or decipherment of these letters; Murphy, Furlotti and Solmi were not opened as books; the Mantua copialettere hold no images online",
+    "blocker": "needs-physical-access",
+    "detail": "the books and the Mantua letter-books are not online."
    },
    {
-    "item": "Catalogue 1554: unknown codes 13, 26, 29, 36, L^3, L^7, L^8, 43, 46, 95, L^22, L^54, the group z5, blot L^? at A08",
-    "blocker": "open-codes"
+    "item": "Fuller reading (aymeloglu/), cc. 78r-79r: 8 word units unread and 29 with a supplied letter, ten of them readings a blind reader did not confirm",
+    "blocker": "illegible",
+    "detail": "a long s joined to the next letter is not told from h by shape."
    },
    {
-    "item": "Catalogue 1554: sender, dates and order of the pieces are proposals",
-    "blocker": "not-attempted"
+    "item": "Fuller reading (aymeloglu/), cc. 174r-175v: 10 word units unread (G06-G07 among them) and 42 with a supplied letter; D07 reads 55 (*ben*) to a blind reader where the sense and the register want 53 (*non*)",
+    "blocker": "illegible",
+    "detail": "the shapes do not settle them."
    },
    {
-    "item": "Catalogue 1554: printed correspondence, Furlotti, Solmi and Murphy not opened",
-    "blocker": "not-attempted",
-    "detail": "prior art is open"
+    "item": "Fuller reading (aymeloglu/): L^30 inferred as the marchese del Vasto, 63 open, the name code at B08, F07 and F24 doubtful between L^9, L^10 and L^11",
+    "blocker": "open-codes",
+    "detail": "the register names the persons but not the figures."
+   },
+   {
+    "item": "Fuller reading (aymeloglu/): 406 word units probable, 130 on cc. 78r-79r and 276 on cc. 174r-175v: 401 hold a sign that an AI editor or reread changed from the frozen shape reading (`aymeloglu/departures.tsv`), and 5 only a code valued from the register",
+    "blocker": "illegible",
+    "detail": "a blind shape check by a person would decide them."
+   },
+   {
+    "item": "Catalogue 1554, letters 1 and 3-7: decoded, not read; letter 2 (c. 114r): 46 probable and 21 unread words; the 128 differences between the two transcriptions and the 429 pass disagreements have not been settled on crops (a workable settling pass)",
+    "blocker": "open-codes",
+    "detail": "the 1554 codes below also hold the letters back, so the pass is listed as workable."
+   },
+   {
+    "item": "Catalogue 1554, error rate: 20.6% of signs wrong on five lines of the worst page, the five lines then corrected; Dudout's second transcription of c. 114r agrees with the first on 72.8% of 470 aligned positions before settling",
+    "blocker": "open-codes",
+    "detail": "a workable settling pass would measure it."
+   },
+   {
+    "item": "Catalogue 1554, codes: 13, 26, 29, 36, L^3, L^7, L^8, the shared 43, 46, 95, L^22, L^54, the group z5 and the blot `L^?` at A08",
+    "blocker": "open-codes",
+    "detail": "no key sheet found."
+   },
+   {
+    "item": "Catalogue 1554, sender, dates, the year of letter 1 and the order of the seven pieces: proposals only",
+    "blocker": "open-codes",
+    "detail": "the letters name persons by code and no clear copy of these seven is known."
+   },
+   {
+    "item": "Catalogue 1554, unsettled in the sample: H03 `a r`, H12 `e` before `h x`, H16 `h r e`",
+    "blocker": "illegible",
+    "detail": "the crops do not decide them."
    }
   ],
   "texts": [
    {
     "doc": "ercole-1544-05-04",
-    "label": "Ercole Gonzaga to Ferrante Gonzaga, Mantua, 4 May 1544, cc. 78r-79r",
+    "label": "WAINUT's first reading (3 Nov 2026 state; 49% of words in sentences with no gap): Ercole Gonzaga to Ferrante Gonzaga, Mantua, 4 May 1544, cc. 78r-79r",
     "transcription": "transcription_0078_0079.txt",
     "decryption": "decryption_0078_0079.txt",
     "reading": "reading_0078_0079.md",
@@ -823,7 +852,7 @@
      "ercole-c174",
      "ercole-c175v"
     ],
-    "label": "Ercole Gonzaga to Ferrante Gonzaga, undated, cc. 174r, 174v, 175v",
+    "label": "WAINUT's first reading (3 Nov 2026 state, before the register date of 9 Jan 1544; 62% of words in sentences with no gap): Ercole Gonzaga to Ferrante Gonzaga, undated, cc. 174r, 174v, 175v",
     "transcription": "transcription_0174_0175.txt",
     "decryption": "decryption_0174_0175.txt",
     "reading": "reading_0174_0175.md",
@@ -841,7 +870,7 @@
    },
    {
     "doc": "ercole-c175r",
-    "label": "Same letter, c. 175r",
+    "label": "WAINUT's first reading (3 Nov 2026 state; read in the second reading): Same letter, c. 175r",
     "transcription": "transcription_0174_0175.txt",
     "decryption": "decryption_0174_0175.txt",
     "language": "it",
@@ -993,6 +1022,7 @@
   "key_file": [
    "key.tsv",
    "aymeloglu/key.tsv"
-  ]
+  ],
+  "fraction_read_unit": "words"
  }
 }

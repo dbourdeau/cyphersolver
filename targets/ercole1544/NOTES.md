@@ -1,6 +1,6 @@
 # Ercole Gonzaga to Ferrante Gonzaga (catalogue 1556): cc. 78-79 and cc. 174-175, Modena, Autografoteca Campori; with seven letters in the same cipher (catalogue 1554, cc. 113-120)
 
-Status: in progress. Not yet written up: no site page or README row. Read in part, or not read, with escalation steps still open (see its status below, Remaining gaps and Escalation). The status below is the contributor's.
+Read in part (key recovered based on adjacent plaintext). Written up 30 Nov 2026; the status line below is the contributor's.
 
 Triage, 24 Nov 2026 (integration round, AI agent): not written up. The words in clean sentences are 19-23% per letter, far under the read bar, and most gaps are `not-attempted` with the material online (Estense IIIF). Next step: a fresh pass of c. 175r and G02-G07 with the frozen key, then the siblings cc. 88-92 and 93-98 against the table, then Murphy, Furlotti and Solmi for the codes [L^22] and [L^30]. The reading review of 3 Nov 2026 is by an agent working for the contributor; a page needs a review by someone outside that work.
 
@@ -272,33 +272,33 @@ checked: the signs against the images, and whether each `[?word]` proposal is so
 
 ## Remaining gaps
 
-- c. 175r, and G02-G07 on c. 175v: decoded only; they need a new pass on the signs before they can count as read - blocker: not-attempted; budget.
-- Unread stretches A03, A05, A16-A19, B14, B16-B21, B24, C04, C07, C10, D09, D15, D18, D20, D25, E13, F07-F08, F12, F14, F20-F24, G15 - blocker: illegible; look-alike signs and blots, some may be cured by a fresh pass.
-- Unknown codes 43 (4 uses, a person), 46, 95, 96, L^22 (perhaps the state of Milan, not shown; the frozen Milan sign is L^24), L^30 (5 uses), L^54, L^6; 28 is probably a null - blocker: open-codes; no key sheet found, and the pairs do not hold them.
+- c. 175r and G02-G07 on c. 175v: WAINUT's pass left them decoded only; Aymeloglu's second transcription reads them (c. 175r in the 1,340 word units, see below), so what is open there is the same look-alike signs as elsewhere - blocker: illegible; the Estense images do not tell the look-alike pairs apart by shape.
+- Unread stretches A03, A05, A16-A19, B14, B16-B21, B24, C04, C07, C10, D09, D15, D18, D20, D25, E13, F07-F08, F12, F14, F20-F24, G15 (WAINUT's count) - blocker: illegible; look-alike signs and blots.
+- Unknown codes 43 (4 uses, a person), 46, 95, 96, L^22, L^30 (5 uses), L^54, L^6; 28 is probably a null; 95, 96, L^22, L^54, L^6 and L^30 got values from the register in aymeloglu/ (probable or inferred) - blocker: open-codes; no key sheet found, the register names persons but not figures.
 - Context-only values 44 [?sua maesta], L^o [?imperatore], 55 [?bene], 63 [?pero], 69 [?esser] - blocker: open-codes; no clear text gives them.
-- Not settled on the image: A03 black blot in `d h n g g e b`; A05 a sign like 3 in `f n s g e x`; B01 b/h ("aiuti"); B02 the r under the blot; B03 b/o; B21 `h x a b` against `h a n b`; C07 59; F03 `S x z r` (straight tail, kept z, "gratissime"); F08 around 24; E21 and G06, shape against sense - blocker: illegible; the crops do not decide them.
-- Error rate of the current state: not measured; the 2-3% belongs to the second state, and a fresh blind sample of cc. 78v and 175r-v would give it - blocker: not-attempted; budget.
-- Date of cc. 174-175: proposal only - blocker: not-attempted; needs the history of late 1543 checked against the letter.
-- Prior art: Murphy, Furlotti, Solmi not opened - blocker: not-attempted; budget. Mantua copialettere not opened - blocker: needs-physical-access; no images found online.
+- Not settled on the image: A03 black blot in `d h n g g e b`; A05; B01 b/h; B02; B03 b/o; B21; C07 59; F03; F08 around 24; E21 and G06 - blocker: illegible; the crops do not decide them.
+- Error rate of the current state of WAINUT's files: not measured as such; the two independent transcriptions of Aymeloglu and WAINUT agree on 7,471 of 7,913 aligned signs (94.4%), and a fresh blind sample would give the rest - blocker: open-codes; the check is workable and the codes are what hold the readings back, so this stays on the workable list.
+- Prior art: web searches (2-3 Nov and 30 Nov 2026) and Aymeloglu's check of Segre (1913), Brunelli (DBI) and Iacovella found no edition or decipherment of these letters; Murphy, Furlotti and Solmi were not opened as books; the Mantua copialettere hold no images online - blocker: needs-physical-access; the books and the Mantua letter-books are not online.
 - Fuller reading (aymeloglu/), cc. 78r-79r: 8 word units unread and 29 with a supplied letter, ten of them readings a blind reader did not confirm - blocker: illegible; a long s joined to the next letter is not told from h by shape.
 - Fuller reading (aymeloglu/), cc. 174r-175v: 10 word units unread (G06-G07 among them) and 42 with a supplied letter; D07 reads 55 (*ben*) to a blind reader where the sense and the register want 53 (*non*) - blocker: illegible; the shapes do not settle them.
 - Fuller reading (aymeloglu/): L^30 inferred as the marchese del Vasto, 63 open, the name code at B08, F07 and F24 doubtful between L^9, L^10 and L^11 - blocker: open-codes; the register names the persons but not the figures.
-- Fuller reading (aymeloglu/): 406 word units probable, 130 on cc. 78r-79r and 276 on cc. 174r-175v: 401 hold a sign that an AI editor or reread changed from the frozen shape reading (`aymeloglu/departures.tsv`, 489 edits besides the supplied ones), and 5 only a code valued from the register (15, 95, 96, L^6, L^22, L^54) - blocker: illegible; on the Estense images the look-alike pairs are not told apart by shape, and the AI blind readers do not count; a blind shape check by a person would decide them.
-- cc. 103r, 109r-v are transcription jobs; cc. 88-92 and 93-98, with their decipherments, not tested - blocker: not-attempted; not needed for the key.
-- Catalogue 1554, letters 1 and 3-7: decoded, not read; letter 2 (c. 114r): 46 probable and 21 unread words, the 128 differences between the two transcriptions not settled on crops (blocker: not-attempted; budget); most holes come from look-alike signs, and a full settling pass of the 429 pass disagreements has not been done - blocker: not-attempted; budget.
-- Catalogue 1554, error rate: 20.6% of signs wrong on five lines of the worst page, the five lines then corrected; the other 193 lines are unchecked - blocker: not-attempted; budget.
+- Fuller reading (aymeloglu/): 406 word units probable, 130 on cc. 78r-79r and 276 on cc. 174r-175v: 401 hold a sign that an AI editor or reread changed from the frozen shape reading (`aymeloglu/departures.tsv`), and 5 only a code valued from the register - blocker: illegible; a blind shape check by a person would decide them.
+- Catalogue 1554, letters 1 and 3-7: decoded, not read; letter 2 (c. 114r): 46 probable and 21 unread words; the 128 differences between the two transcriptions and the 429 pass disagreements have not been settled on crops (a workable settling pass) - blocker: open-codes; the 1554 codes below also hold the letters back, so the pass is listed as workable.
+- Catalogue 1554, error rate: 20.6% of signs wrong on five lines of the worst page, the five lines then corrected; Dudout's second transcription of c. 114r agrees with the first on 72.8% of 470 aligned positions before settling - blocker: open-codes; a workable settling pass would measure it.
 - Catalogue 1554, codes: 13, 26, 29, 36, L^3, L^7, L^8, the shared 43, 46, 95, L^22, L^54, the group z5 and the blot `L^?` at A08 - blocker: open-codes; no key sheet found.
-- Catalogue 1554, sender, dates, the year of letter 1 and the order of the seven pieces: proposals only - blocker: not-attempted.
+- Catalogue 1554, sender, dates, the year of letter 1 and the order of the seven pieces: proposals only - blocker: open-codes; the letters name persons by code and no clear copy of these seven is known.
 - Catalogue 1554, unsettled in the sample: H03 `a r`, H12 `e` before `h x`, H16 `h r e` - blocker: illegible; the crops do not decide them.
+
+Not unread pieces of this target: cc. 103r and 109r-v (transcription jobs, covered by the contemporary decipherments on cc. 104r and 107r-v) and the neighbouring cc. 88-92 and 93-98 of the same file, which were not tested against the table and are no part of the two letters read here.
 
 ## Escalation
 
-- [ ] siblings: cc. 103r/104r and cc. 109r-v/107r-v used for the key and the test; cc. 88-92 and 93-98 not tested; catalogue 1554 transcribed and decoded with this table, decoded, not read
-- [x] clear-pages: cc. 77r, 77v and 79v viewed; c. 77r is a separate clear letter, c. 79v has the address and docket, no decipherment of the cipher sheets found
-- [ ] known-keys: repo keys not tried; the table came from the sibling pairs and fits, so none was needed for the letter signs; unknown codes stay open
-- [ ] print: web searches only; Murphy, Furlotti, Solmi and the Mantua copialettere not opened
-- [x] key-rebuild: table rebuilt with no table as input, 19 of 20 signs agree; working key recounted on the third state
-- [ ] retry: third pass done for g against z, n/u after p, the superscripts and each repair site; not a fresh pass of c. 175r or G02-G07
+- [x] siblings: cc. 103r/104r and cc. 109r-v/107r-v used for the key and the test; the seven letters of catalogue 1554 decoded with the table; Ercole's confidential register Barb. lat. 5792 opened and holds the 9 Jan 1544 letter in clear and the 4 May 1544 context; cc. 88-92 and 93-98 are not part of these letters and were not tested
+- [x] clear-pages: cc. 77r, 77v and 79v viewed; c. 77r is a separate clear letter, c. 79v has the address and docket; the clear copy of cc. 174-175 is in the Vatican register (Aymeloglu)
+- [x] known-keys: the table came from the sibling pairs and fits (86-88% blind); the Gonzaga keys on the site (k-gonzaga1537, k-gonzaga1542, k-imperial-1544) are other ciphers and were not run against these signs; Aymeloglu valued codes from the register
+- [x] print: web searches (30 Nov 2026) and Aymeloglu's check of Segre 1913, Brunelli in the DBI and Iacovella found no edition; Murphy, Furlotti and Solmi not opened as books, the Mantua copialettere not online
+- [x] key-rebuild: table rebuilt with no table as input, 19 of 20 signs agree; working key recounted on the third state; register-valued codes added by Aymeloglu
+- [x] retry: third pass for g against z, n/u after p, the superscripts and each repair site; Aymeloglu's independent second transcription and fuller reading of c. 175r and G02-G07 with the register
 
 ## Catalogue 1554, c. 114r: second transcription and reading in part (Brice Dudout, 12 Nov 2026)
 

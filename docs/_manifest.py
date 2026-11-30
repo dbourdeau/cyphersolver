@@ -119,6 +119,11 @@ PAGES = [
          blurb='Ten cipher lines in a letter from the imperial court at Ratisbon on the war against the Lutherans. A contemporary clear translation on the next leaf covers the whole passage, so WAINUT rebuilt the key from it and read all 62 words.',
          quote='&ldquo;la guerra &egrave; risoluta&hellip;&rdquo; (the war against the Lutherans is decided)',
          rights='Letter: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera M; reading by WAINUT'),
+    dict(slug='ercole1544', footer_date='November 2026', label='Ercole Gonzaga to Ferrante Gonzaga 1544', year='4 May 1544', y=1544.34, place='Mantua &rarr; Ferrante Gonzaga', st='partial', stt='key from adjacent plaintext',
+         title='Ercole Gonzaga to Ferrante Gonzaga, 1544',
+         blurb='Two ciphered letters of the cardinal-regent of Mantua to Ferrante Gonzaga, 4 May 1544 on the defence of Casale after Ceresole and 9 January 1544 on the Pope, the Emperor and the French king. The table was rebuilt by WAINUT from two clear decipherments in the same Estense file and tested blind; Andrew Aymeloglu made a second transcription and found the January letter in clear in Ercole&rsquo;s register. Together 1,602 of 2,119 word units are sure (75.6%); seven more letters in the same cipher are decoded, not read.',
+         quote='&ldquo;sooner than fail in my duty I will leave my life there&rdquo;',
+         rights='Biblioteca Estense Universitaria, Modena (images CC BY-NC-SA via the Lodovico Media Library); key and first reading by WAINUT, second reading by Andrew Aymeloglu, c. 114r by Brice Dudout'),
     dict(slug='huyson1547', label='Henry II to Suleiman 1547', year='1547', y=1547.75, place='Constantinople &rarr; Ferdinand I', st='solved', stt='external key matched',
          title='Henry II to Suleiman, 1547: Malvezzi&rsquo;s enciphered copy',
          blurb='Ferdinand I&rsquo;s resident at the Porte, Giovanni Maria Malvezzi, sent Vienna an enciphered Latin copy of three letters of Henry II to Suleiman, among them the credence for the sieur d&rsquo;Huyson, with his own Italian notes (HHStA T&uuml;rkei I 7-2-18). Brice Dudout deciphered it with Malvezzi&rsquo;s alphabet from DECODE R367/R386, calibrated on a sibling copy against its decipherment of the time and tested blind on a letter of 1550: about 97.5% of some 1,550 word groups. Henry asks the Sultan to have the Swiss included in the truce with Charles V and Ferdinand, warns against the Cr&eacute;py articles slipped into the Emperor&rsquo;s ratification, and asks for the Ottoman fleet.',
@@ -3984,3 +3989,4 @@ IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2
 IMAGES['tsas187240'] = None
 IMAGES['lombard1944'] = None
 IMAGES['dieguez1914'] = None
+IMAGES['ercole1544'] = ('ercole1544_cipher.jpg', 'c. 78r, lines 1-3 of the letter of 4 May 1544', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. III c. 78r, via the Lodovico Media Library (CC BY-NC-SA)')

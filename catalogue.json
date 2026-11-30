@@ -48428,7 +48428,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale) (1505-1563), sfasc. I, cc. 113-120",
    "folio_note": "8 leaves (IIIF manifest: 16 canvases); 'Sette diverse lettere in cifra, senza chiave né indicazioni di date'",
    "cls": "A",
-   "status": "Estense catalogue (Lodovico / Estense Digital Library): seven cipher letters, no key, no dates, no decipherment noted. Not on DECODE, not in the repo (known.py (your repo + DECODE + Cryptoole list) 'Campori', 'Ercole Gonzaga': no hits). Siblings in the same fonds carry cipher with decipherment (Ercole → Ferrante Gonzaga, June-July 1544, sfasc. III cc. 88-110: enclosures 'in cifra e decifrati'), which may share the key.",
+   "status": "Estense catalogue (Lodovico / Estense Digital Library): seven cipher letters, no key, no dates, no decipherment noted. Not on DECODE, not in the repo (known.py (your repo + DECODE + Cryptoole list) 'Campori', 'Ercole Gonzaga': no hits). Siblings in the same fonds carry cipher with decipherment (Ercole → Ferrante Gonzaga, June-July 1544, sfasc. III cc. 88-110: enclosures 'in cifra e decifrati'), which may share the key. Attempted 3-12 Nov 2026 with the table rebuilt for catalogue 1556 (written up as ercole1544): six letters decoded, not read; c. 114r read in part (50 of 117 words sure, Brice Dudout).",
    "why": "The ciphered correspondence of the Gonzaga brothers (Ercole, regent of Mantua and leading cardinal; Ferrante, viceroy of Sicily then governor of Milan) in the years of the Italian wars and the Council of Trent.",
    "importance": 4,
    "solvability": 4,
@@ -48469,7 +48469,8 @@
     "duplicates": "known.py 'Campori', 'Ercole Gonzaga', 'Ferrante Gonzaga': only sibling leads 1555, 1556 of this batch (different cc.); no catalogue or target entry.",
     "verdict": "open"
    },
-   "repository": "estense"
+   "repository": "estense",
+   "outcome": "attempted, open"
   },
   {
    "id": 1555,
@@ -48528,79 +48529,6 @@
     },
     "key_check": "No Capilupi key is held; the 18 Jun 1544 decipherment (sibling, 0089r) with its cipher original on the neighbouring leaves is a crib for a key rebuild but was not rebuilt or applied here.",
     "duplicates": "known.py 'Capilupi', 'Ferrante Gonzaga': sibling leads of this batch and a lead on Camillo Capilupi (1545-46); no catalogue entry.",
-    "verdict": "open"
-   },
-   "repository": "estense"
-  },
-  {
-   "id": 1556,
-   "counted": true,
-   "year": 1545,
-   "date": "undated (1539-1557)",
-   "title": "Cardinal Ercole Gonzaga → Ferrante Gonzaga, two letters with cipher (one sheet entirely in cipher)",
-   "correspondents": "Cardinal Ercole Gonzaga → Ferrante I Gonzaga",
-   "place": "Mantua (probably)",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "1497-1559",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. III, cc. 77-79 and cc. 174-175",
-   "folio_note": "cc. 77-79: 'Uno dei due fogli che compongono la missiva è totalmente in cifra'; cc. 174-175: 'In cifra'",
-   "cls": "A",
-   "status": "Estense catalogue: cipher, no decipherment noted. Deciphered siblings in the same sub-file: cc. 88-92 (28 Jun 1544), 93-98 (2 Jul 1544, Rome avvisi of 22 Jun in cipher and deciphered), 102-105 (4 Jul 1544), 106-110 (10 Jul 1544), all 'in cifra e decifrati'.",
-   "why": "Ercole's private political line to his brother; a full ciphered sheet plus deciphered siblings in the same file is the ideal set-up for a key rebuild.",
-   "importance": 4,
-   "solvability": 5,
-   "difficulty": 2,
-   "score_note": "Scored from the archive description during the Oct 2026 Italy sweep; not viewed",
-   "verify": "View scans; build the key from cc. 88-110 (cipher + decipherment pairs); check Ercole's copialettere (ASMn) for clear minutes",
-   "links": [
-    {
-     "label": "cc. 77-79",
-     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=6b71f191-e706-4ecd-91e0-21b35d5cf086"
-    },
-    {
-     "label": "cc. 174-175",
-     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=9a179607-eab4-43e9-a552-46623faf7ccd"
-    },
-    {
-     "label": "Deciphered sibling 2 Jul 1544",
-     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=8fb56845-0ae0-40a5-9d1c-8e1da6d4c295"
-    },
-    {
-     "label": "Deciphered sibling 4 Jul 1544",
-     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=2c1077f1-82dd-46c6-a3c4-569740a6683c"
-    },
-    {
-     "label": "Deciphered sibling 10 Jul 1544",
-     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=32883bf0-7d4b-4a6e-ad07-622b5f5a0ceb"
-    }
-   ],
-   "seen": "image",
-   "source": "Biblioteca Estense (Lodovico Media Library) sweep",
-   "prior_art": "open (checked 29 Oct 2026: known.py (your repo + DECODE + Cryptoole list), web search)",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "access_note": "online: Biblioteca Estense, Lodovico Media Library (Mirador viewer from the record page; IIIF manifest edl-jarvis.cultura.gov.it/meta/iiif/<id>/manifest); licence stated CC BY-NC-SA",
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch n01",
-    "seen": {
-     "kind": "scan",
-     "where": "Lodovico records 6b71f191-e706-4ecd-91e0-21b35d5cf086 (cc. 77-79, canvas 0078r) and 9a179607-eab4-43e9-a552-46623faf7ccd (cc. 174-175, canvas 0174r); sibling 8fb56845-0ae0-40a5-9d1c-8e1da6d4c295 (canvases 0093r, 0095r); 2 Nov 2026 in Chrome",
-     "extent": "c. 78r: full page of about 22 lines of cipher; c. 174r: full page of about 20 lines of cipher; both with a cross at the head.",
-     "cipher": "Letter-and-digit substitution without word division, visually the same system as the cc. 113-120 letters (lead 1554); no gloss, key or clear copy on the leaves. The 2 Jul 1544 sibling's first leaf is a clear letter and its second leaf viewed is a blank verso, so the decipherment pairs of cc. 88-110 were not seen here."
-    },
-    "prior_art": {
-     "decode": "known.py 'Ferrante Gonzaga', 'Campori', 'Ercole Gonzaga': only leads of this batch; no DECODE record.",
-     "tomokiyo": "Web search found no cryptiana page on Ercole Gonzaga's cipher to Ferrante.",
-     "lasry": "No Lasry work found by web search.",
-     "edition": "No edition of Ercole's letters to Ferrante with cipher found (searches on Ercole Gonzaga cifra, Campori); ASMn copialettere not accessible.",
-     "literature": "Only general Este/Mantuan cipher studies found; nothing on this file."
-    },
-    "key_check": "No key held. The deciphered 1544 siblings (cc. 88-110) are named by the catalogue as the key source; they were only sampled (two leaves, no cipher-plaintext pair seen) and are not shown to use the same system, so no key was built or applied.",
-    "duplicates": "known.py 'Ercole Gonzaga', 'Campori': only leads 1554, 1555 of this batch; no catalogue entry or target.",
     "verdict": "open"
    },
    "repository": "estense"

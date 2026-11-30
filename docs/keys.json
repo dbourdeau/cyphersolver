@@ -5668,6 +5668,14 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1914,
    "note": "Units figure gives the column and tens figure the row of a 3 x 10 grid, two tens figures per row; rebuilt from the clear copy of the time CMXV.35.3433.2-2 and by a blind second reader (same grid except 40/49/50/59); not tested on any other text; key partial."
+  },
+  {
+   "id": "k-ercole1544-wainut",
+   "label": "Ercole Gonzaga's cipher, 1544: letter signs with figure groups for doubles, words and names, table rebuilt by WAINUT from the contemporary decipherments on cc. 104r and 107r-v",
+   "kind": "rebuilt here",
+   "by": "WAINUT; extended by Andrew Aymeloglu",
+   "year": 1544,
+   "note": "Built by aligning c. 103r with the decipherment on c. 104r, frozen (key_frozen.tsv), tested blind on c. 109r against c. 107 (86.0% letter agreement against a shuffled-table maximum of 40.5%); Andrew Aymeloglu added code values from the register Barb. lat. 5792 (aymeloglu/key.tsv)."
   }
  ],
  "links": [
@@ -9228,6 +9236,12 @@
    "target": "dieguez1914",
    "how": "rebuilt from",
    "note": "rebuilt from the clear copy filed beside the telegram; 19 of 33 cipher words read"
+  },
+  {
+   "key": "k-ercole1544-wainut",
+   "target": "ercole1544",
+   "how": "rebuilt from",
+   "note": "table from the July 1544 pairs applied unchanged to the letters of 4 May 1544 and 9 January 1544 and to catalogue 1554"
   }
  ],
  "sources": [
@@ -10788,6 +10802,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-dieguez1914"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ercole1544-wainut"
   }
  ],
  "unlinked": {
