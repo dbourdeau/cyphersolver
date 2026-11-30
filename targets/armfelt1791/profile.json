@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "armfelt1791",
+ "title": "Gustaf Mauritz Armfelt to Gustav III, cipher letters of 29 July 1791 (Uppsala UB, Alvin F 508)",
+ "documents": [
+  {
+   "id": "F508_v834-835_1791-07-29",
+   "shelfmark": "Uppsala UB, Alvin F 508 (alvin-record:581329), views 834 right page and 835",
+   "date": "1791-07-29",
+   "year": 1791,
+   "country": "Sweden",
+   "route": "Gustaf Mauritz Armfelt, Stockholm -> Gustav III",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the letter; print not searched",
+    "partial": false
+   },
+   "length": {
+    "tokens": 215,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/frozen/gel/CT-test.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two blind passes (A and B) from the Alvin images; consensus in gel/CT-test.txt, divergences kept as [x/y]."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "F508_v836-840_1791-07-29",
+   "shelfmark": "Uppsala UB, Alvin F 508 (alvin-record:581329), views 836-840",
+   "date": "1791-07-29",
+   "year": 1791,
+   "country": "Sweden",
+   "route": "Gustaf Mauritz Armfelt, Stockholm -> Gustav III",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3967,
+    "unit": "symbols",
+    "measured": true,
+    "file": "dudout/frozen/transcription/passA/CT-passA.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two blind passes, 99.3 % agreement, 29 divergences not arbitrated. Language assumed French (the rest of the letter is in French)."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "Gustavian code of 1790 (same as Uppsala UB F 493 no. 106): three-figure groups, four figures for groups starting with 9; 482-523 letters, 530-880 syllables, 9xxx words, each in alphabetical order; 1xx-4xx names and words. Views 836-840 use another, four-figure personal code.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "contiguous"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Runs of figures inside clear French text; cut into groups by the rule '9 starts a four-figure group, otherwise three figures'.",
+  "distinct_symbols": "unknown",
+  "diacritics": "unknown",
+  "nulls": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "View 823 p. 3: contemporary decipherment of view 823 p. 2 only; none for views 834-840",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "tools": [
+   "Alvin (Uppsala UB)",
+   "frozen-key decoder (dudout/frozen/tools/decode.py)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-11-30",
+  "last_date": "2026-11-30",
+  "human_role": "Brice Dudout chose the target and set the rules (two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, decoded, measured and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-11-30",
+   "kind": "literature search",
+   "what": "Prior work in this repository (catalogue, leads, PRs, issues) and in our folders: nothing on F 508. Print not searched.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "sibling key",
+   "what": "The runs of views 823 and 834-835 identified as the Gustavian code of 1790 (F 493 no. 106, Cazal); view 823 p. 3 identified as the contemporary decipherment of p. 2.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "key from source",
+   "what": "Partial key of 161 values built only on view 823 and F 493 no. 106, frozen with the prereg and the held-out ciphertext (MANIFEST_v1.sha256, issue #1023).",
+   "result": "partial",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "reading",
+   "what": "Single pre-registered measurement on the 49 runs of views 834R-835: 83 words, 34 sure, 38 probable, 11 unresolved; 86.7 % read by sense, below 95 %.",
+   "result": "partial",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "statistics",
+   "what": "Views 836-840: four-figure blocks in fixed phase (1st figure never 0, 3 or 6; 4th mostly even), 991 blocks, 569 values; homophonic substitution on two figures and half-blocks fails (synthetic control solved at 99.9 %).",
+   "result": "failed",
+   "technique": [
+    "frequency analysis",
+    "automated search (unspecified)"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Gustavian code of 1790 rebuilt in part from a contemporary decipherment (view 823) and the glosses of F 493 no. 106, extended by the alphabetical order of its series.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "decipherment with ambiguous key"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "dudout/measure/FICHE-v1.md (single pre-registered measurement; sure words only; 86.7 % with probable words)",
+  "fraction_read": 0.41,
+  "verification": [
+   "none"
+  ],
+  "validation": {
+   "date": "2026-11-30",
+   "verdict": "not applicable",
+   "notes": "Pre-registered held-out reading, manifest posted on issue #1023 before measuring: 86.7 % of the words read by sense (34 sure, 38 probable), below the 95 % rule. Decode run once just after the manifest was sent, before its posting was confirmed (declared). tools/holdout/measure.py was not used."
+  },
+  "key_file": "dudout/frozen/gel/KEY-v1.tsv",
+  "gaps": [
+   {
+    "item": "Views 834-835: 11 unresolved words and 38 probable values outside the frozen key",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Views 836-840: fully enciphered letter in a four-figure personal code, not broken; 29 transcription divergences not arbitrated",
+    "blocker": "no-key-material"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "F508_v834-835_1791-07-29",
+    "label": "29 July 1791, cipher runs of views 834R-835",
+    "transcription": "dudout/frozen/gel/CT-test.txt",
+    "decryption": "dudout/measure/mesure-decode-v1.txt",
+    "reading": "dudout/reading_29jul1791.md",
+    "translation": "dudout/reading_29jul1791.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.41,
+    "summary": "Armfelt to the king on the plan to call a Diet over the state debts, the rumour in Stockholm, the police and Håkansson; he urges that the 'infernal faction' be destroyed, the finances set right and the king's power never limited by the Estates.",
+    "note": "Partial reading, below the 95 % rule: 34 sure, 38 probable, 11 unresolved of 83 words (86.7 % by sense, 41 % sure). The clear text of the letter is transcribed only around the runs.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Brice Dudout",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-11-30",
+     "note": "Recorded at Brice Dudout's request: coherent sentences with many marked probables; kept as read in part. The other maintainer may regrade."
+    }
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "Brice Dudout, Europe chiffrée (https://bdudout.github.io/europe-chiffree/): identification of the code, frozen key, pre-registered partial reading, statistics of views 836-840 (with Claude Opus 5.5 agents)",
+    "date": "2026-11-30"
+   }
+  ],
+  "provenance": "contributed"
+ }
+}
