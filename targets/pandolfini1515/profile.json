@@ -156,6 +156,16 @@
    ],
    "what": "Brice Dudout, on WAINUT's transcription: the sign 2 is two signs (looped ʒ = c, bare ʒ = o; flat 2 = b), checked on blind sheets X2, x3 and x4 (controls 2/2 each; 8 signs of 666, all ʒ as expected; 5, 2 and 1 per sheet, so under the floor of 8 target signs per sheet of #789). With the proposal v6b (pandolfini1514/KEY_V6B_PROPOSAL.md), six {c/B} repairs become direct; on our copy certain-alone 74.3% -> 75.0%, read by sense unchanged (94.5%). reading_666.md and key.tsv unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "transcription",
+   "technique": [
+    "key matching",
+    "manual reconstruction"
+   ],
+   "what": "George Lasry, independent of this folder and of key v6 (ctts_lasry/): the four pages boxed and labelled in CTTS (117 rows, 1984 cipher tokens, 127 labels), the key recovered from the ciphertext alone (six runs from different starting hypotheses converged), about 150 label corrections after checking unreadable words against the images, then a line-by-line reading. At integration, from the review of PR #986: the key reproduces decryption/all.txt on 117 of 117 rows; the reading has 785 cipher words, 770 as decrypted, 2 with a letter supplied, .15. and .22. open; his decryption and ours agree on about 90% of letters and the values agree with v6. Nine words that differ from the decryption without a mark (Biagrasa, de, poi twice, piu three times, pero, fra il Re) were bracketed at integration. snapshots/key.png (crops of the ASF images) is not in the repository. No sign was compared on the ASF images at integration.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -205,6 +215,18 @@
     "role": "key corrected",
     "note": "the sign 2 is two signs (flat 2 = b, looped ʒ = c): shapes of the 70 2 of WAINUT's transcription listed, 8 checked on blind sheets; proposal v6b in a separate file of pandolfini1514, key v6 unchanged",
     "date": "2026-11-19"
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "note": "independent CTTS transcription of cc. 674r-674 bis v (ctts_lasry/), made without knowledge of this folder",
+    "date": "2026-11-25"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "note": "key recovered from the ciphertext alone and a line-by-line reading (ctts_lasry/); it agrees with key v6",
+    "date": "2026-11-25"
    }
   ],
   "texts": [
