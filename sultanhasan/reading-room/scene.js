@@ -28,7 +28,10 @@ export async function furnishSultanHasan(scene, anisotropy) {
   const { scene: room } = await new GLTFLoader().loadAsync(new URL('./room.glb', import.meta.url).href);
   room.name = 'Sultan Hasan complex (Coste plates, 1818-26)';
   room.scale.setScalar(metresToBookUnits);
-  room.position.copy(tableTop).multiplyScalar(-metresToBookUnits);       // the table top sits at the origin
+  // Turn the model a quarter-turn so the viewer's default camera (behind the table, looking along -z) looks down the iwan axis,
+  // out through the great pointed arch to the sahn and the fountain, instead of at a side wall. Model -x (towards the sahn) becomes world -z.
+  room.rotation.y = -Math.PI / 2;
+  room.position.copy(tableTop).multiplyScalar(-metresToBookUnits).applyEuler(room.rotation);       // the table top sits at the origin
   room.traverse(object => { if (object.isMesh) { object.castShadow = object.receiveShadow = false;
     if (object.material.map) object.material.map.anisotropy = anisotropy; } });
   scene.add(room);
