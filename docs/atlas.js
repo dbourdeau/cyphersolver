@@ -22,7 +22,7 @@
 
   // ---------------------------------------------------------------- the letters and their routes
   const letters=atlas.letters.map((l,i)=>({...l,i,pg:page[l.slug]})).filter(l=>atlas.places[l.from]&&atlas.places[l.to]).sort((x,y)=>x.year-y.year);
-  const byRoute=new Map(); const label=l=>l.pg?l.pg.label:l.label;
+  const byRoute=new Map(); const label=l=>l.illus||!l.pg?l.label:l.pg.label;
   for(const l of letters){
     l.who=l.who||(l.pg&&l.pg.people)||[]; l.fam=FAM[l.pg&&l.pg.m]||'na'; l.route=l.from+' → '+l.to; l.key=l.slug+'~'+l.doc;
     if(!byRoute.has(l.route)) byRoute.set(l.route,{id:l.route,from:l.from,to:l.to,all:[],v:[],pc:-1,pf:''});
@@ -137,11 +137,11 @@
     else { S.hide.has(f)?S.hide.delete(f):S.hide.add(f); b.setAttribute('aria-pressed',!S.hide.has(f)); }
     leaveCover(); changed(); });
 
-  const YMIN=1395,YMAX=1945, hist=d3.select('#ahist').attr('viewBox',`0 0 ${YMAX-YMIN} 38`);
-  const bins=d3.range(1390,1950,10).map(y=>({y,n:letters.filter(l=>l.year>=y&&l.year<y+10).length}));
+  const YMIN=1345,YMAX=1945, hist=d3.select('#ahist').attr('viewBox',`0 0 ${YMAX-YMIN} 38`);
+  const bins=d3.range(1340,1950,10).map(y=>({y,n:letters.filter(l=>l.year>=y&&l.year<y+10).length}));
   const hy=d3.scaleSqrt().domain([0,d3.max(bins,b=>b.n)]).range([0,36]);
   const bars=hist.selectAll('rect').data(bins).join('rect').attr('x',b=>Math.max(0,b.y-YMIN)+.5).attr('width',9).attr('y',b=>38-hy(b.n)).attr('height',b=>hy(b.n));
-  $('aticks').innerHTML=[1400,1500,1600,1700,1800,1900].map(y=>`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`).join('');
+  $('aticks').innerHTML=[1350,1400,1500,1600,1700,1800,1900].map(y=>`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`).join('');
 
   // ---------------------------------------------------------------- drawing
   const tip=$('atip'), slider=$('aslider'), yearEl=$('ayear'), countEl=$('acount'), feed=$('afeed'), worldBtn=$('aworld');
@@ -298,7 +298,7 @@
   function letterView(v){
     const l=v.l, ctx=v.ctx||[], i=ctx.indexOf(l), prev=ctx[i-1], next=ctx[i+1];
     const nav=ctx.length>1?`<nav class="a-pn" aria-label="Other letters here"><button type="button" ${prev?`data-l="${prev.i}" data-keep="1"`:'disabled'}>‹ Earlier</button><span>${i+1} of ${ctx.length}</span><button type="button" ${next?`data-l="${next.i}" data-keep="1"`:'disabled'}>Later ›</button></nav>`:'';
-    return `<article class="a-letter"><p class="a-kick">${dot(l)}${esc(l.pg?l.pg.stt:FAMS[l.fam][0])}</p>
+    return `<article class="a-letter"><p class="a-kick">${dot(l)}${esc(l.illus?'illustrative placing':l.pg?l.pg.stt:FAMS[l.fam][0])}</p>
       <h3 tabindex="-1">${esc(label(l))}</h3>
       <p class="a-sub">${esc(l.date||Math.floor(l.year))} · ${esc(l.from)} → ${esc(l.to)}</p>
       <div class="a-pty">${parties(l)}</div>
@@ -306,6 +306,7 @@
       <p class="a-go"><a href="${esc(l.slug)}.html">Full write-up &rarr;</a> <button type="button" class="linky" data-act="copy">Copy link</button></p></article>${nav}`;
   }
   async function fillLetter(v){
+    if(v.l.illus){ const b=$('atext'); if(b) b.innerHTML=`<p class="a-sum">${esc(v.l.note)}</p><p class="a-hint">An illustration, not a record: the letter is placed where the book's own words point, and a place is marked as inferred where it is. The book gives no dates, so these letters sit at about 1350 on the timeline. The write-up has the reading.</p>`; return; }
     const rec=await load(v.l.slug); if(stack.at(-1)!==v) return;
     const box=$('atext'); if(!box) return;
     const e=entryOf(rec,v.l); let h='';
