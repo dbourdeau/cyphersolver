@@ -17,12 +17,13 @@ HERE = Path(__file__).resolve().parent
 
 FILMS = [
     dict(id='ljs51casebook', card='Can you read a tree?', title='Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)',
-         src='ljs51casebook.mp4', vtt='ljs51casebook.vtt', poster='ljs51casebook-poster.jpg', secs=177,
-         about='Count the branches of a Mamluk cipher tree, compare a riddle with its plaintext on another leaf, '
-               'and hear a deciphered love poem in English and Arabic as the signs light up on the page.',
+         src='ljs51casebook.mp4?v=3', vtt='ljs51casebook.vtt?v=3', poster='ljs51casebook-poster.jpg', secs=288,
+         about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, meet the '
+               'compiler, very probably Ibn al-Durayhim, see how the keys were rebuilt and the misbound quire found, and watch '
+               'the last leaf give up its love poem.',
          links=[('ljs51corpus.html', 'Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)'), ('ljs51f48r.html', 'The riddle'), ('qaysarani1350.html', 'The poem')],
          credit='Manuscript images: University of Pennsylvania Libraries, Kislak Center, LJS 51, via OPenn (public domain). '
-                '3D model and readings: Cyphersolver. Synthetic voices: Kokoro (English) and Piper (Arabic).'),
+                '3D model and readings: Cyphersolver. Synthetic voice: Kokoro. Original score.'),
     dict(id='siena1496', card='The Emperor’s cipher', title='The Emperor’s Cipher: Maximilian I to Siena, 1496',
          src='siena1496.mp4?v=1', vtt='siena1496.vtt?v=1', poster='siena1496_poster.jpg', secs=190,
          about='Maximilian I, camped at Pisa in November 1496, puts his terms to Siena in a cipher of sixty invented signs. The key was '
