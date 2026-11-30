@@ -397,7 +397,9 @@ function buildPortal(d){
   const field = flat(0xa89a78, THREE.DoubleSide);
   for (const sd of [-1, 1]) for (const [y0, y1] of [[7.5, 11.2], [12.5, 17.5], [19, 24], [25.5, 29.5]]) box(3.6, y1 - y0, .25, field, sd * 9.6, y0, .1);
   // steps from the street up to the platform
-  for (let j = 0; j < 9; j++) box(7.2, P.platform - j * 0.62, (j + 1) * 0.9, stoneA, 0, 0, (j + 1) * 0.45);
+  // Coste's flight runs along the façade to the right of the recess (viewer's right = local +x) and descends away from the door platform
+  { const xs = P.recess_w / 2 + 0.3, xe = P.screen_w / 2 - 0.4, nSt = 9, dxs = (xe - xs) / nSt;
+    for (let j = 0; j < nSt; j++){ const x0 = xs + j * dxs, w = xe - x0; box(w, P.platform - j * 0.62, 2.6, stoneA, x0 + w / 2, 0, 1.3); } }
   window.__portalAt = [O.x, O.z, +(ang * 180 / Math.PI).toFixed(1)];
 }
 let busyMs = 0, lapT = 0;                                   // CPU time spent building, excluding the pauses between stages
