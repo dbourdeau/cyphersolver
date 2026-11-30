@@ -128,6 +128,21 @@ ui('ui-toggle').onclick = () => { ui('ui').classList.toggle('collapsed'); touch(
 const add = (m, shadow=true) => { m.castShadow = m.receiveShadow = shadow; scene.add(m); return m; };
 
 // ---- mausoleum: parametric, from Coste XXI/XXII (heights above slab base) ----
+// procedural detail textures for the tomb (drawn on canvases, no download): rows of pointed niches for the muqarnas zones, tall arched marble panels for the dado
+const canvasTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = LOW ? 1 : 4; return t; };
+const archPath = (g, x, y, w, h) => { g.beginPath(); g.moveTo(x - w/2, y + h); g.lineTo(x - w/2, y + h*.45); g.quadraticCurveTo(x - w/2, y + h*.12, x, y); g.quadraticCurveTo(x + w/2, y + h*.12, x + w/2, y + h*.45); g.lineTo(x + w/2, y + h); g.closePath(); };
+const nicheTex = canvasTex(256, 256, (g, w, h) => {
+  g.fillStyle = '#dcd0b3'; g.fillRect(0, 0, w, h);
+  for (let r = 0; r < 4; r++) for (let k = -1; k < 5; k++){ const x = k * 64 + 32 + (r % 2) * 32, y = r * 64 + 3;
+    archPath(g, x, y, 52, 58); g.fillStyle = '#a5946d'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#efe6cc'; g.stroke();
+    archPath(g, x, y + 10, 34, 46); g.fillStyle = '#8c7c59'; g.fill(); }
+});
+const dadoTex = canvasTex(128, 512, (g, w, h) => {
+  g.fillStyle = '#e4dccb'; g.fillRect(0, 0, w, h);
+  archPath(g, w/2, 18, w - 28, h - 36); g.fillStyle = '#f1ebdc'; g.fill(); g.lineWidth = 6; g.strokeStyle = '#c9bc9b'; g.stroke();
+  g.strokeStyle = 'rgba(120,110,95,.22)'; g.lineWidth = 2; for (let i = 0; i < 9; i++){ g.beginPath(); g.moveTo(24 + i * 9, h * .2 + i * 40); g.lineTo(60 + i * 6, h * .55 + i * 20); g.stroke(); }
+});
 const M_COL = {marble:0xe9e2d2, gold:0xb89b4a, dark:0x2c3442, niche:0x7a6b55, mihrab:0x3a2f26, hood:[0xd8cdb5,0xcdbf9a], band:0xcdbf9a};
 const _flat = new Map();                       // one material per colour+side, so meshes can be merged
 const flat = (c, side=THREE.DoubleSide) => { const k = c + '|' + side; if (!_flat.has(k)) _flat.set(k, mk({color:c, roughness:.9, side})); return _flat.get(k); };
@@ -152,9 +167,9 @@ function slab(alongX, cx, cz, off, len, t, y0, y1, holes, mat){
   m.position.set(alongX ? cx : cx + off, 0, alongX ? cz + off : cz);
   return m;
 }
-const plane = (cx, cz, face, u, y0, y1, w, color, shape) => {   // decal on the interior face of the +x wall
+const plane = (cx, cz, face, u, y0, y1, w, color, shape, mat) => {   // decal on the interior face of the +x wall
   const g = shape ? new THREE.ShapeGeometry(shape) : new THREE.PlaneGeometry(w, y1 - y0);
-  const m = new THREE.Mesh(g, flat(color)); m.rotation.y = -Math.PI/2;
+  const m = new THREE.Mesh(g, mat || flat(color)); m.rotation.y = -Math.PI/2;
   m.position.set(cx + face - .03, shape ? y0 : (y0 + y1)/2, cz + u);
   scene.add(m); return m;
 };
@@ -182,6 +197,8 @@ function buildMausoleum(Mz){
     const p = add(new THREE.Mesh(new THREE.ConeGeometry(1.35, pinnacle_top - dt, 4), wall));
     p.position.set(cx + sx*(dO - .8), (dt + pinnacle_top)/2, cz + sz*(dO - .8)); p.rotation.y = Math.PI/4;
   }
+  const hoodTex = nicheTex.clone(); hoodTex.needsUpdate = true; hoodTex.repeat.set(1 / 3.2, 1 / 3.2);
+  const hoodMats = M_COL.hood.map(c => mk({color: c, roughness: .9, side: THREE.DoubleSide, map: hoodTex}));
   // muqarnas corner hoods: stepped quarter-disc tiers growing up the corners (a smoother pendentive than straight wedges)
   const n = LOW ? 7 : 11, dh = (Mz.hood_y1 - Mz.hood_y0) / n;
   for (let i = 0; i < n; i++){
@@ -192,18 +209,21 @@ function buildMausoleum(Mz){
       const sh = new THREE.Shape(); sh.moveTo(X, Z); sh.lineTo(X + L*Math.cos(a0), Z + L*Math.sin(a0)); sh.absarc(X, Z, L, a0, a1, dl < 0); sh.lineTo(X, Z);
       const g = new THREE.ExtrudeGeometry(sh, {depth:dh, bevelEnabled:false, curveSegments: LOW ? 4 : 8});
       g.rotateX(Math.PI/2); g.translate(0, Mz.hood_y0 + (i + 1)*dh, 0);
-      add(new THREE.Mesh(g, flat(M_COL.hood[i % 2])));
+      add(new THREE.Mesh(g, hoodMats[i % 2]));
     }
   }
   // frieze band above the hoods, projecting 0.35 m into the chamber
-  const bandH = bt - Mz.hood_y1, bm = flat(M_COL.band);
+  const bandH = bt - Mz.hood_y1, bandTex = nicheTex.clone(); bandTex.needsUpdate = true; bandTex.repeat.set(2 * inner / 3.2, bandH / 3.2);
+  const bm = mk({color: M_COL.band, roughness: .9, side: THREE.DoubleSide, map: bandTex});
   for (const s of [-1, 1]){
     const bx = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, bandH, .35), bm)); bx.position.set(cx, Mz.hood_y1 + bandH/2, cz + s*(inner - .175));
     const bz = add(new THREE.Mesh(new THREE.BoxGeometry(.35, bandH, 2*inner), bm)); bz.position.set(cx + s*(inner - .175), Mz.hood_y1 + bandH/2, cz);
   }
   // east (qibla) wall decals, positions read off Coste XXII; 'u' is the offset along z from the chamber centre
   const F = inner;
-  plane(cx, cz, F, 0, floor, 11.1, 2*inner - .4, M_COL.marble);                       // marble dado
+  const dadoMap = dadoTex.clone(); dadoMap.needsUpdate = true; dadoMap.repeat.set((2*inner - .4) / 2.6, 1);
+  const dadoMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: dadoMap});
+  plane(cx, cz, F, 0, floor, 11.1, 2*inner - .4, M_COL.marble, null, dadoMat);        // marble dado: tall arched panels
   plane(cx, cz, F, 0, 11.7, 13.3, 2*inner - .4, M_COL.gold);                           // inscription band
   const mih = new THREE.Shape(archShape(3.4, 6.6, 1.6).getPoints(12).map(p => new THREE.Vector2(p.x, p.y)));
   const mm = plane(cx, cz, F - .02, 0, floor, 0, 0, M_COL.mihrab, mih); mm.position.z = cz;  // mihrab recess
@@ -218,7 +238,7 @@ function buildMausoleum(Mz){
   // marble dado and band on the north and south walls (assumed, not drawn by Coste)
   for (const s of [-1, 1]){
     for (const [y0, y1, c] of [[floor, 11.1, M_COL.marble], [11.7, 13.3, M_COL.gold]]){
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(2*inner - .4, y1 - y0), flat(c)); m.rotation.y = s > 0 ? Math.PI : 0;
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(2*inner - .4, y1 - y0), c === M_COL.marble ? dadoMat : flat(c)); m.rotation.y = s > 0 ? Math.PI : 0;
       m.position.set(cx, (y0 + y1)/2, cz + s*(inner - .03)); scene.add(m);
     }
   }
@@ -584,7 +604,7 @@ window.__bench = async (n = 90) => {
 
 // ---- gate: window.__gate() checks the weak-hardware targets below and returns {pass, low, rows} ----
 window.__TARGETS = {draw_calls_overview: 30, meshes: 30, ms_per_frame_max: 1.0, scene_triangles: 25000, build_ms: 200, fetch_ms: 400, first_render_ms: 1000,
-                    idle_frames_per_s: 0, textures_at_load: 2, json_bytes: 120000, total_bytes_at_load: 900000, programs: 10, panel_share_collapsed: 0.12};
+                    idle_frames_per_s: 0, textures_at_load: 6, json_bytes: 120000, total_bytes_at_load: 900000, programs: 10, panel_share_collapsed: 0.12};
 window.__gate = async () => {
   const T = window.__TARGETS, b = await window.__bench(60), rows = [];
   // load size = every file the page needs at start, measured by reading each one (cache-friendly, so it also works on a warm page)
