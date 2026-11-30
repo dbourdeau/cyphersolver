@@ -10,37 +10,65 @@
   #ui h1{font-size:14px;margin:0 0 6px}
   #ui label{display:block;margin:3px 0}
   #ui small{color:#555;display:block;margin-top:6px}
+  #ui-toggle{position:absolute;right:8px;top:8px;font-size:12px}
+  #ui.collapsed > :not(h1):not(#ui-toggle){display:none}
+  #ui.collapsed h1{margin:0;padding-right:56px}
+  @media (max-width:700px){#ui{max-width:calc(100vw - 24px);max-height:60vh;overflow:auto;font-size:13px}}
   .sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
   #legend div{margin:2px 0;font-size:13px}
   #legend i{color:#666;font-style:normal}
 </style>
 <script type="importmap">
-{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+{"imports":{"three":"./vendor/three/three.module.min.js",
+"three/addons/":"./vendor/three/addons/"}}
 </script>
+<script>if (!window.__tbtObs) { window.__tbtObs = true; window.__tbt = 0; window.__long = []; try { new PerformanceObserver(l => { for (const e of l.getEntries()) { window.__long.push(Math.round(e.duration)); window.__tbt += Math.max(0, e.duration - 50); } }).observe({type: 'longtask', buffered: true}); } catch (e) {} }</script>
+<link rel="modulepreload" href="./vendor/three/three.module.min.js">
+<link rel="modulepreload" href="./vendor/three/addons/controls/OrbitControls.js">
+<link rel="modulepreload" href="./vendor/three/addons/controls/PointerLockControls.js">
+<link rel="modulepreload" href="./vendor/three/addons/utils/BufferGeometryUtils.js">
+<link rel="preload" href="./walls3d.json" as="fetch" crossorigin="anonymous">
 </head>
 <body>
 <div id="ui">
-  <h1>Sultan Hasan complex, Cairo (1356–63)</h1>
+  <h1>Sultan Hasan complex, Cairo (1356–63)</h1><button id="ui-toggle" aria-label="Show or hide the panel">Panel</button>
   <div id="legend"></div>
   <label><input id="cut" type="checkbox"> Cutaway along the long axis</label>
   <label><button id="inside">Inside the tomb chamber</button> <button id="over">Overview</button></label>
+  <label><input id="fly" type="checkbox"> Fly mode (F)</label>
+  <small id="hint"></small>
+  <label><input id="roofs" type="checkbox" checked> Roof terraces</label>
+  <label><input id="upper" type="checkbox"> Assumed upper floors (C)</label>
   <label><input id="plan" type="checkbox"> 1908 plan underlay</label>
   <label><input id="grid" type="checkbox" checked> 10 m grid</label>
-  <small>Footprint traced from the 1908 plan. Heights read off Pascal Coste's measured plates (1818–26), to about ±0.5 m; the tier zones are placed by eye. Dome and minarets are schematic. No openings, no interior. Confidence: A- read from Coste, B partly inferred, C secondary sources only. See heights.md.</small>
+  <small>Footprint traced from the 1908 plan. Heights read off Pascal Coste's measured plates (1818–26), to about ±0.5 m; the tier zones are placed by eye. Dome and minarets are schematic. Only the mausoleum has an interior; elsewhere no openings and no collision, so you can fly through walls. Confidence: A- read from Coste, B partly inferred, C secondary sources only. See heights.md.</small>
   <small id="stats"></small>
 </div>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {PointerLockControls} from 'three/addons/controls/PointerLockControls.js';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 
+window.__boot = performance.now();      // ms from navigation start until the three.js modules have loaded (network, not gated)
 const PXM = 18.01, CX = 1540, CY = 1027, IMG_W = 3000, IMG_H = 2256;   // must match tools/vec.py
-const renderer = new THREE.WebGLRenderer({antialias:true});
-renderer.setPixelRatio(devicePixelRatio);
+// quality: ?q=low | ?q=high, otherwise low on phones, small windows and weak machines
+const qParam = new URLSearchParams(location.search).get('q');
+const LOW = qParam ? qParam === 'low' : (innerWidth < 700 || matchMedia('(pointer: coarse)').matches || (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4);
+window.__low = LOW;
+const renderer = new THREE.WebGLRenderer({antialias: !LOW, powerPreference: LOW ? 'low-power' : 'high-performance'});
+let pr = Math.min(devicePixelRatio, LOW ? 1.25 : 2); const prMax = pr;       // adaptive resolution moves pr between 0.6 and prMax
+renderer.setPixelRatio(pr);
 renderer.setSize(innerWidth, innerHeight);
-renderer.shadowMap.enabled = true;
+renderer.shadowMap.enabled = !LOW;               // low mode: no shadow pass at all
+renderer.shadowMap.autoUpdate = false;     // the scene is static: redraw the shadow map only when something changes
+let dirty = true;                          // render on demand: only when the view or a toggle changed
+const touch = () => { dirty = true; };
+const touchShadow = () => { renderer.shadowMap.needsUpdate = true; dirty = true; };
 document.body.appendChild(renderer.domElement);
 
+const MAT = LOW ? THREE.MeshLambertMaterial : THREE.MeshStandardMaterial;           // Lambert: cheaper shading for low mode
+const mk = o => { if (LOW) delete o.roughness; return new MAT(o); };
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0xcfd6dc);
 scene.fog = new THREE.Fog(0xcfd6dc, 300, 800);
@@ -51,22 +79,24 @@ controls.target.set(15, 20, 0); controls.maxPolarAngle = Math.PI/2 - 0.02;
 
 scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8470, 0.9));
 const sun = new THREE.DirectionalLight(0xfff2dc, 2.2);
-sun.position.set(-90, 170, 70); sun.castShadow = true;
+sun.position.set(-90, 170, 70); sun.castShadow = !LOW;
 Object.assign(sun.shadow.camera, {left:-120,right:120,top:120,bottom:-120,near:10,far:450});
 sun.shadow.mapSize.set(2048, 2048);
 scene.add(sun);
 
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(1800, 1800),
-  new THREE.MeshStandardMaterial({color:0xd9cfb8, roughness:1}));
-ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; scene.add(ground);
+  mk({color:0xd9cfb8, roughness:1}));
+ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; ground.userData.keep = true; scene.add(ground);
 
-const tex = new THREE.TextureLoader().load('source/plan_1908_mit_dome_157417.jpg');
-tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+// the 675 KB plan scan is fetched only the first time the underlay is switched on
+const planMat = new THREE.MeshBasicMaterial({transparent:true, opacity:.85, depthWrite:false});
+const loadPlan = () => { if (planMat.map) return; const t = new THREE.TextureLoader().load('source/plan_1908_mit_dome_157417.jpg', () => { planMat.needsUpdate = true; touch(); });
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; planMat.map = t; planMat.needsUpdate = true; };
 const planMesh = new THREE.Mesh(new THREE.PlaneGeometry(IMG_W/PXM, IMG_H/PXM),
-  new THREE.MeshBasicMaterial({map:tex, transparent:true, opacity:.85, depthWrite:false}));
+  planMat);
 planMesh.rotation.x = -Math.PI/2;
 planMesh.position.set((IMG_W/2 - CX)/PXM, 0.05, (IMG_H/2 - CY)/PXM);
-planMesh.visible = false;
+planMesh.visible = false; planMesh.userData.keep = true;
 scene.add(planMesh);
 
 const grid = new THREE.GridHelper(400, 40, 0x444444, 0x999999);
@@ -78,16 +108,19 @@ scene.add(new THREE.ArrowHelper(new THREE.Vector3(-Math.sin(42*Math.PI/180), 0, 
 
 const COL = {roofs:0xc9b98f, court:0xb39f72, portal:0xb5714f, mausoleum:0xa9a9a2};
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
-  [k, new THREE.MeshStandardMaterial({color:c, roughness:.95, side:THREE.DoubleSide})]));
-const stone = new THREE.MeshStandardMaterial({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
-const domeMat = new THREE.MeshStandardMaterial({color:0x9aa39a, roughness:.8, side:THREE.DoubleSide});
+  [k, mk({color:c, roughness:.95, side:THREE.DoubleSide})]));
+const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
+const domeMat = mk({color:0x9aa39a, roughness:.8, side:THREE.DoubleSide});
 
 const ui = id => document.getElementById(id);
+ui('ui').classList.toggle('collapsed', innerWidth < 700);
+ui('ui-toggle').onclick = () => { ui('ui').classList.toggle('collapsed'); touch(); };
 const add = (m, shadow=true) => { m.castShadow = m.receiveShadow = shadow; scene.add(m); return m; };
 
 // ---- mausoleum: parametric, from Coste XXI/XXII (heights above slab base) ----
 const M_COL = {marble:0xe9e2d2, gold:0xb89b4a, dark:0x2c3442, niche:0x7a6b55, mihrab:0x3a2f26, hood:[0xd8cdb5,0xcdbf9a], band:0xcdbf9a};
-const flat = (c, side=THREE.DoubleSide) => new THREE.MeshStandardMaterial({color:c, roughness:.9, side});
+const _flat = new Map();                       // one material per colour+side, so meshes can be merged
+const flat = (c, side=THREE.DoubleSide) => { const k = c + '|' + side; if (!_flat.has(k)) _flat.set(k, mk({color:c, roughness:.9, side})); return _flat.get(k); };
 const archShape = (w, h, rise) => {      // lancet: rectangle w x (h-rise) topped by a pointed arch of height `rise`, base centred on x=0
   const s = new THREE.Shape(), r = (rise*rise + (w/2)*(w/2)) / (2*rise);
   s.moveTo(-w/2, 0); s.lineTo(w/2, 0); s.lineTo(w/2, h - rise);
@@ -178,11 +211,122 @@ function buildMausoleum(Mz){
       m.position.set(cx, (y0 + y1)/2, cz + s*(inner - .03)); scene.add(m);
     }
   }
-  const lamp = new THREE.PointLight(0xffe2b0, 220, 70, 1.4); lamp.position.set(cx, 22, cz); scene.add(lamp);
+  if (!LOW){ const lamp = new THREE.PointLight(0xffe2b0, 220, 70, 1.4); lamp.position.set(cx, 22, cz); scene.add(lamp); }   // a point light costs every fragment: skipped in low mode
+  else { const h = new THREE.HemisphereLight(0xfff2dc, 0x8a8470, 1.1); h.position.set(cx, 20, cz); scene.add(h); }
 }
 
-fetch('walls3d.json').then(r => r.json()).then(d => {
+// ---- sahn floor, four iwans (arched fronts + pointed vaults) and the ablution fountain ----
+// pointed arch points for clear half-width h, rise R, springing at y = sp, centred on x = 0 (two-centred arch)
+function archPts(h, R, sp, n = 16){
+  const rho = (R*R + h*h) / (2*h), th = Math.acos((rho - h) / rho), right = [];
+  for (let i = 0; i <= n; i++){ const a = th * i/n; right.push([h - rho + rho*Math.cos(a), sp + rho*Math.sin(a)]); }
+  return right;                                   // from the right springing up to the apex (x = 0)
+}
+function buildSahn(d){
+  const fl = d.floor, vm = flat(0xd8cfb8, THREE.FrontSide), court = mats.court;
+  // floor over sahn + iwans (a slab from the slab base up to the floor level)
+  const fs = new THREE.Shape(d.sahn_void.map(([x, z]) => new THREE.Vector2(x, z)));
+  const fg = new THREE.ExtrudeGeometry(fs, {depth:fl, bevelEnabled:false}); fg.rotateX(Math.PI/2); fg.translate(0, fl, 0);
+  const fm = add(new THREE.Mesh(fg, vm), true); fm.castShadow = false;
+  for (const iw of d.iwans){
+    const h = iw.w/2, R = .75*iw.w, sp = iw.apex - R, t = 1.6, front = 3.0;
+    const out = archPts(h + t, R + t, sp), inn = archPts(h, R, sp);
+    const mirror = pts => pts.map(([x, y]) => [-x, y]).reverse();
+    // vault shell: right side up (outer), left side down (outer), then back along the inner arch
+    const o = [...out, ...mirror(out).slice(1)], i = [...inn, ...mirror(inn).slice(1)].reverse();
+    const vs = new THREE.Shape([...o, ...i].map(([x, y]) => new THREE.Vector2(x, y)));
+    const len = Math.abs(iw.end - iw.edge) - front;
+    const vg = new THREE.ExtrudeGeometry(vs, {depth:len, bevelEnabled:false});
+    // front wall over the opening: full height to 36 m with the arch cut out
+    const ws = new THREE.Shape([[-h-3, fl], [h+3, fl], [h+3, 36], [-h-3, 36]].map(([x, y]) => new THREE.Vector2(x, y)));
+    const hole = [...inn, ...mirror(inn).slice(1)];
+    ws.holes.push(new THREE.Path([[-h, fl], ...hole.slice().reverse().map(([x, y]) => [x, y]), [h, fl]].map(([x, y]) => new THREE.Vector2(x, y))));
+    const wg = new THREE.ExtrudeGeometry(ws, {depth:front, bevelEnabled:false});
+    const rot = {E:Math.PI/2, W:-Math.PI/2, N:Math.PI, S:0}[iw.dir];
+    for (const [g, off] of [[wg, 0], [vg, front]]){
+      g.rotateY(rot);
+      const m = add(new THREE.Mesh(g, g === wg ? court : mats.roofs));
+      const dx = {E:1, W:-1, N:0, S:0}[iw.dir], dz = {E:0, W:0, N:-1, S:1}[iw.dir];
+      const ax = iw.dir === 'E' || iw.dir === 'W';
+      m.position.set(ax ? iw.edge + dx*off : iw.c, 0, ax ? iw.c : iw.edge + dz*off);
+    }
+  }
+  // ablution fountain: octagonal canopy on columns with a domed drum (Coste XXI heights)
+  const F = d.fountain, oct = (r, y0, y1, mat, rot = Math.PI/8) => {
+    const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r, r, y1 - y0, 8), mat)); m.position.set(F.x, (y0 + y1)/2, F.z); m.rotation.y = rot; return m; };
+  oct(F.basin_r, fl, F.basin_top, flat(0xbfb6a0, THREE.FrontSide));
+  for (let k = 0; k < 8; k++){
+    const a = k*Math.PI/4, c = add(new THREE.Mesh(new THREE.CylinderGeometry(.22, .22, F.column_top - fl, 8), stone));
+    c.position.set(F.x + F.column_r*Math.cos(a), (fl + F.column_top)/2, F.z + F.column_r*Math.sin(a));
+  }
+  oct(F.roof_r, F.column_top, F.roof_top, stone);
+  oct(F.drum_r, F.roof_top, F.drum_top, stone);
+  const dm = add(new THREE.Mesh(new THREE.SphereGeometry(F.drum_r, 24, 12, 0, Math.PI*2, 0, Math.PI/2), domeMat));
+  dm.scale.y = (F.dome_top - F.drum_top) / F.drum_r; dm.position.set(F.x, F.drum_top, F.z);
+  const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.12, .3, F.finial_top - F.dome_top, 8), stone));
+  fin.position.set(F.x, (F.dome_top + F.finial_top)/2, F.z);
+}
+
+// ---- madrasa blocks and the rest of the footprint: floor, roof, court basins, optional assumed upper floors ----
+const slabOf = (polys, y0, y1, mat, group) => {
+  for (const p of polys){
+    const sh = new THREE.Shape(p.outer.map(([x, z]) => new THREE.Vector2(x, z)));
+    for (const h of p.holes) sh.holes.push(new THREE.Path(h.map(([x, z]) => new THREE.Vector2(x, z))));
+    const g = new THREE.ExtrudeGeometry(sh, {depth:y1 - y0, bevelEnabled:false}); g.rotateX(Math.PI/2); g.translate(0, y1, 0);
+    const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true; (group || scene).add(m);
+  }
+};
+let upperFloors, roofGroup, buildUpper;
+function buildMadrasa(d){
+  slabOf(d.footprint_floor, 0, d.floor, flat(0xd8cfb8, THREE.FrontSide));                       // ground-floor slab under every room and court
+  const R = d.roof; roofGroup = new THREE.Group(); scene.add(roofGroup); slabOf(R.polys, R.top - R.thickness - .05, R.top - .05, flat(0xb8a97a), roofGroup);   // 5 cm below the wall tops so the faces do not z-fight                 // flat roof terraces at about 31 m
+  buildUpper = async () => {                                                                           // storey levels are a guess (confidence C): built on first use
+    upperFloors = new THREE.Group(); scene.add(upperFloors);
+    const A = d.assumed_floors, fm = flat(0xc7b88d, THREE.FrontSide);
+    for (const y of A.levels) slabOf(A.polys, y - A.thickness, y, fm, upperFloors);
+    await optimize([upperFloors]); touchShadow();
+  };
+  const B = d.court_basin;
+  for (const c of d.courts) if (c.basin){
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(B.r, B.r, B.h, 8), flat(0xbfb6a0, THREE.FrontSide));
+    m.position.set(c.cx, d.floor + B.h/2, c.cz); m.rotation.y = Math.PI/8; m.castShadow = true; scene.add(m);
+  }
+}
+
+const __t0 = performance.now();
+
+// merge every static mesh that shares a parent, a material and shadow flags into one draw call
+const CELL = +new URLSearchParams(location.search).get('cell') || 1e6;   // metres per merge cell. Default: one cell, i.e. fewest draw calls. At about 20k triangles draw calls cost more than triangles on weak GPUs; ?cell=45 trades 2x the calls for half the triangles in close views
+async function optimize(only){
+  const parents = only || [scene, roofGroup].filter(Boolean);
+  for (const par of parents){
+    const buckets = new Map();
+    for (const o of [...par.children]){
+      if (!o.isMesh || o.userData.keep) continue;
+      o.updateMatrix(); o.geometry.computeBoundingBox(); const ctr = new THREE.Vector3(); o.geometry.boundingBox.getCenter(ctr).applyMatrix4(o.matrix);
+      const k = o.material.uuid + '|' + o.castShadow + '|' + o.receiveShadow + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.x / CELL)) + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.z / CELL));   // per area, so frustum culling still works
+      if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(o);
+    }
+    for (const list of buckets.values()){
+      if (list.length < 2) continue;
+      await tick();                                       // one merge per task
+      const geos = list.map(o => { o.updateMatrix(); const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()); g.applyMatrix4(o.matrix);
+        for (const a of Object.keys(g.attributes)) if (!['position','normal','uv'].includes(a)) g.deleteAttribute(a); return g; });
+      const merged = mergeGeometries(geos, false);
+      const m = new THREE.Mesh(merged, list[0].material); m.castShadow = list[0].castShadow; m.receiveShadow = list[0].receiveShadow;
+      par.add(m);
+      for (const o of list){ par.remove(o); o.geometry.dispose(); }
+      geos.forEach(g => g.dispose());
+    }
+  }
+}
+
+const tick = () => new Promise(r => setTimeout(r, 0));     // yield to the browser between build stages so no single task blocks for long
+fetch('walls3d.json').then(r => r.json()).then(async d => {
+  window.__fetchMs = +(performance.now() - __t0).toFixed(0); const __t1 = performance.now();
+  let nPieces = 0;
   for (const p of d.pieces){
+    if (++nPieces % 12 === 0) await tick();
     const shape = new THREE.Shape(p.outer.map(([x,z]) => new THREE.Vector2(x, z)));
     for (const h of p.holes) shape.holes.push(new THREE.Path(h.map(([x,z]) => new THREE.Vector2(x, z))));
     const g = new THREE.ExtrudeGeometry(shape, {depth:p.h, bevelEnabled:false});
@@ -191,14 +335,20 @@ fetch('walls3d.json').then(r => r.json()).then(d => {
     add(new THREE.Mesh(g, mats[p.tier]));
   }
 
+  await tick();
   buildMausoleum(d.mausoleum);
+  await tick();
+  buildSahn(d);
+  await tick();
+  buildMadrasa(d);
+  await tick();
 
   // dome: two-centred pointed arch, radius R, centre offset so it springs vertically at ring radius
   const D = d.dome, rise = D.crown - D.spring, r0 = D.ring_radius;
   const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
   const prof = [];
   for (let i = 0; i <= 40; i++){ const t = th * i/40; prof.push(new THREE.Vector2(Math.max(c + R*Math.cos(t), 0.001), R*Math.sin(t))); }
-  const dome = add(new THREE.Mesh(new THREE.LatheGeometry(prof, 48), domeMat));
+  const dome = add(new THREE.Mesh(new THREE.LatheGeometry(prof, LOW ? 24 : 48), domeMat));
   dome.position.set(D.cx, D.spring, D.cz);
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
@@ -219,12 +369,19 @@ fetch('walls3d.json').then(r => r.json()).then(d => {
     seg(m.x, m.z, .3, .2, M.stone_top + .5, M.finial_top, 6);           // finial
   }
 
+  await tick();
   const names = {mausoleum:'Mausoleum block', portal:'Entrance portal', court:'Court fronts', roofs:'Roofs / street wall'};
   ui('legend').innerHTML = d.tiers.map(t =>
     `<div><span class="sw" style="background:#${COL[t.id].toString(16).padStart(6,'0')}"></span>${names[t.id]} ${t.height} m <i>(${t.confidence})</i></div>`).join('') +
     `<div><span class="sw" style="background:#9aa39a"></span>Dome crown ${d.dome.crown} m, finial ${d.dome.finial_top} m <i>(${d.dome.conf})</i></div>` +
     `<div><span class="sw" style="background:#cfc6ae"></span>Minarets ${M.stone_top} m stone, ${M.finial_top} m finial <i>(${M.conf})</i></div>`;
   ui('stats').textContent = `${d.pieces.length} wall pieces, ${PXM} px/m`;
+  await tick();
+  await optimize(); touchShadow();
+  await tick();
+  try { await renderer.compileAsync(scene, camera); } catch (e) {}      // compile shaders off the main thread where the browser supports it window.__texturesAtLoad = renderer.info.memory.textures;
+  window.__buildMs = +(performance.now() - __t1).toFixed(0);   // CPU time to build and merge the scene, excluding the fetch
+  renderer.render(scene, camera); window.__firstRender = +(performance.now() - window.__boot).toFixed(0);   // first frame issued right after the build, not after the next animation callback
   window.__ready = () => scene.children.length;
 });
 
@@ -235,19 +392,156 @@ ui('cut').onchange = e => {
   const seen = new Set();
   scene.traverse(o => { if (o.material && o !== ground && o !== planMesh && !seen.has(o.material)){
     seen.add(o.material); o.material.clippingPlanes = e.target.checked ? [clip] : []; o.material.needsUpdate = true; } });
+  touchShadow();
 };
 ui('inside').onclick = () => {      // stand in the tomb chamber, looking at the mihrab wall
   camera.position.set(52, 9, 0.4); controls.target.set(68, 14, 0.4); controls.update();
 };
 ui('over').onclick = () => { camera.position.set(-150, 85, 150); controls.target.set(15, 20, 0); controls.update(); };
-ui('plan').onchange = e => planMesh.visible = e.target.checked;
-ui('grid').onchange = e => grid.visible = e.target.checked;
+ui('roofs').onchange = e => { if (roofGroup) roofGroup.visible = e.target.checked; touchShadow(); };
+ui('upper').onchange = e => { if (e.target.checked && !upperFloors && buildUpper) buildUpper(); if (upperFloors) upperFloors.visible = e.target.checked; touchShadow(); };
+ui('plan').onchange = e => { if (e.target.checked) loadPlan(); planMesh.visible = e.target.checked; touch(); };
+ui('grid').onchange = e => { grid.visible = e.target.checked; touch(); };
 addEventListener('resize', () => {
   camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix();
-  renderer.setSize(innerWidth, innerHeight);
+  renderer.setSize(innerWidth, innerHeight); touch();
 });
-renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
-window.__view = {camera, controls};
+// ---- fly mode: click the view to capture the mouse; WASD move, Q/E down/up, Shift faster, Esc releases ----
+const look = new PointerLockControls(camera, renderer.domElement);
+const keys = new Set(), clock = new THREE.Clock(), v3 = new THREE.Vector3(), up = new THREE.Vector3(0, 1, 0);
+let fly = false;
+const hint = ui('hint');
+function setFly(on){
+  fly = on; ui('fly').checked = on; controls.enabled = !on;
+  if (on){ hint.textContent = 'Click the view to capture the mouse. W/A/S/D move, Q/E down/up, Shift faster, Esc releases.'; }
+  else {
+    look.unlock(); hint.textContent = '';
+    camera.getWorldDirection(v3); controls.target.copy(camera.position).addScaledVector(v3, 30); controls.update();   // no jump back to orbit
+  }
+}
+ui('fly').onchange = e => setFly(e.target.checked);
+renderer.domElement.addEventListener('click', () => { if (fly && !look.isLocked) look.lock(); });
+look.addEventListener('lock',   () => { hint.textContent = 'Flying. Esc to release the mouse.'; });
+look.addEventListener('unlock', () => { if (fly) hint.textContent = 'Mouse released. Click the view to fly again.'; });
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'BUTTON') return;
+  if (e.code === 'KeyF' && !e.repeat) { setFly(!fly); return; }
+  keys.add(e.code);
+});
+addEventListener('keyup', e => keys.delete(e.code));
+addEventListener('blur', () => keys.clear());
+// the two jump buttons must also set the view direction when flying (OrbitControls is off then)
+const setView = (pos, tgt) => { camera.position.set(...pos); controls.target.set(...tgt); if (fly) camera.lookAt(...tgt); else controls.update(); };
+window.__look = look;   // for testing
+ui('inside').onclick = () => setView([52, 9, 0.4], [68, 14, 0.4]);
+ui('over').onclick   = () => setView([-150, 85, 150], [15, 20, 0]);
+
+let lastT = 0, lastRendered = false, ema = 16, nRendered = 0;
+// adaptive resolution: while the view keeps moving, drop the render scale when frames take > 28 ms and raise it again when they take < 17 ms
+function adaptResolution(nowT, willRender){
+  if (willRender && lastRendered){
+    ema = ema * 0.9 + (nowT - lastT) * 0.1;
+    if (++nRendered % 30 === 0){
+      if (ema > 28 && pr > 0.6){ pr = Math.max(0.6, pr * 0.85); renderer.setPixelRatio(pr); }
+      else if (ema < 17 && pr < prMax){ pr = Math.min(prMax, pr * 1.1); renderer.setPixelRatio(pr); }
+      window.__pr = +pr.toFixed(2);
+    }
+  }
+  lastT = nowT; lastRendered = willRender;
+}
+window.__adapt = adaptResolution;   // for testing with simulated timestamps
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 0.1);
+  const nowT = performance.now();
+  if (fly && look.isLocked){
+    const sp = (keys.has('ShiftLeft') || keys.has('ShiftRight') ? 40 : 12) * dt;
+    camera.getWorldDirection(v3);
+    if (keys.has('KeyW')) camera.position.addScaledVector(v3, sp);
+    if (keys.has('KeyS')) camera.position.addScaledVector(v3, -sp);
+    v3.cross(up).normalize();
+    if (keys.has('KeyD')) camera.position.addScaledVector(v3, sp);
+    if (keys.has('KeyA')) camera.position.addScaledVector(v3, -sp);
+    if (keys.has('KeyE')) camera.position.y += sp;
+    if (keys.has('KeyQ')) camera.position.y -= sp;
+    camera.position.y = Math.max(camera.position.y, 1.7);       // stay above the ground
+  }
+  if (!fly) controls.update();
+  adaptResolution(nowT, dirty || fly);
+  if (dirty || fly){ dirty = false; window.__frames = (window.__frames || 0) + 1; if (window.__buildMs && !window.__firstRender) window.__firstRender = +(performance.now() - window.__boot).toFixed(0); renderer.render(scene, camera); }
+});
+controls.addEventListener('change', touch);
+addEventListener('click', touch); addEventListener('change', touch); addEventListener('input', touch);
+
+// ---- benchmark: window.__bench(n) renders n frames from fixed viewpoints and reports render cost ----
+window.__bench = async (n = 90) => {
+  const t0 = performance.now(); const out = {views: {}};
+  const views = {overview: [[-150,85,150],[15,20,0]], sahn: [[-40,30,50],[0,15,0]], inside: [[52,9,0.4],[68,14,0.4]]};
+  for (const [name, [pos, tgt]] of Object.entries(views)){
+    camera.position.set(...pos); controls.target.set(...tgt); controls.update(); renderer.render(scene, camera);
+    const info = {calls: renderer.info.render.calls, triangles: renderer.info.render.triangles};
+    const f0 = performance.now();
+    for (let i = 0; i < n; i++){ camera.position.x += 0.01; renderer.render(scene, camera); }
+    renderer.getContext().finish();
+    out.views[name] = {...info, ms_per_frame: +((performance.now() - f0) / n).toFixed(2)};
+  }
+  let meshes = 0, tris = 0; scene.traverse(o => { if (o.isMesh){ meshes++; const g = o.geometry; tris += (g.index ? g.index.count : g.attributes.position.count) / 3; } });
+  Object.assign(out, {meshes, scene_triangles: Math.round(tris), geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures,
+    programs: renderer.info.programs.length, build_ms: window.__buildMs, bench_ms: +(performance.now() - t0).toFixed(0)});
+  camera.position.set(-150, 85, 150); controls.target.set(15, 20, 0); controls.update();
+  return out;
+};
+
+// ---- gate: window.__gate() checks the weak-hardware targets below and returns {pass, low, rows} ----
+window.__TARGETS = {draw_calls_overview: 25, meshes: 25, ms_per_frame_max: 1.0, scene_triangles: 25000, build_ms: 200, fetch_ms: 400, first_render_ms: 1000,
+                    idle_frames_per_s: 0, textures_at_load: 0, json_bytes: 120000, total_bytes_at_load: 900000, programs: 10, panel_share_collapsed: 0.12};
+window.__gate = async () => {
+  const T = window.__TARGETS, b = await window.__bench(60), rows = [];
+  // load size = every file the page needs at start, measured by reading each one (cache-friendly, so it also works on a warm page)
+  const deps = ['./', './walls3d.json', './vendor/three/three.module.min.js', './vendor/three/addons/controls/OrbitControls.js', './vendor/three/addons/controls/PointerLockControls.js', './vendor/three/addons/utils/BufferGeometryUtils.js'];
+  const size = {}; for (const u of deps) size[u] = (await (await fetch(u, {cache: 'force-cache'})).arrayBuffer()).byteLength;
+  const bytes = f => Object.entries(size).filter(([u]) => f(u)).reduce((n, [, v]) => n + v, 0);
+  await new Promise(r => setTimeout(r, 300)); const f0 = window.__frames; await new Promise(r => setTimeout(r, 1000)); const idle = window.__frames - f0;
+  const panel = document.getElementById('ui'), was = panel.classList.contains('collapsed'); panel.classList.add('collapsed');
+  const r0 = panel.getBoundingClientRect(), share = (r0.width * r0.height) / (innerWidth * innerHeight); if (!was) panel.classList.remove('collapsed');
+  const add = (name, val, max) => rows.push({name, value: val, target: '<= ' + max, pass: val <= max});
+  add('draw calls (overview)', b.views.overview.calls, T.draw_calls_overview); add('meshes', b.meshes, T.meshes);
+  add('worst ms per frame', Math.max(...Object.values(b.views).map(v => v.ms_per_frame)), T.ms_per_frame_max);
+  add('triangles in the scene', b.scene_triangles, T.scene_triangles);
+  add('build ms (CPU, excl. fetch)', b.build_ms, T.build_ms); add('fetch + parse walls3d.json ms', window.__fetchMs, T.fetch_ms);
+  add('first render ms after the modules loaded', window.__firstRender, T.first_render_ms);
+  add('idle frames in 1 s', idle, T.idle_frames_per_s); add('textures loaded at start', window.__texturesAtLoad ?? b.textures, T.textures_at_load);
+  add('walls3d.json bytes', bytes(u => u.includes('walls3d')), T.json_bytes);
+  add('total bytes needed at load (page + data + three.js)', bytes(() => true), T.total_bytes_at_load);
+  add('shader programs', b.programs, T.programs); add('collapsed panel share of the screen', +share.toFixed(3), T.panel_share_collapsed);
+  return {pass: rows.every(r => r.pass), low: window.__low, viewport: innerWidth + 'x' + innerHeight, pixel_ratio: window.__pr ?? null, module_load_ms: +window.__boot.toFixed(0), rows};
+};
+
+// ---- on-device test: open the page with ?gate=1 and read the result off the screen (no dev tools needed) ----
+async function runDeviceTest(){
+  const box = document.createElement('pre');
+  box.id = 'devtest'; box.style.cssText = 'position:fixed;left:6px;right:6px;bottom:6px;margin:0;padding:8px;background:#fff;color:#111;font:12px/1.35 monospace;white-space:pre-wrap;z-index:9;max-height:70vh;overflow:auto;border-radius:6px';
+  box.textContent = 'running on-device test...'; document.body.appendChild(box);
+  await new Promise(r => setTimeout(r, 600));
+  const g = await window.__gate();
+  const t = await new Promise(res => { let n = 0, worst = 0, last = performance.now(); const t0 = last, x0 = camera.position.x;
+    const f = () => { const now = performance.now(); worst = Math.max(worst, now - last); last = now; camera.position.x += 0.02; touch(); n++;
+      if (now - t0 < 2500) requestAnimationFrame(f); else { camera.position.x = x0; touch(); res({fps: +(n / ((now - t0) / 1000)).toFixed(1), worst: Math.round(worst)}); } };
+    requestAnimationFrame(f); });
+  const gl = document.createElement('canvas').getContext('webgl2'), dbg = gl && gl.getExtension('WEBGL_debug_renderer_info');
+  const first = Math.round(window.__boot + window.__firstRender), tbt = Math.round(window.__tbt || 0);
+  const ext = [['first model frame (ms, from navigation start)', first, 2500, '<='], ['total blocking time (ms)', tbt, 200, '<='], ['sustained animation (fps)', t.fps, 30, '>=']];
+  const L = ['ON-DEVICE TEST   ' + (ext.every(([, v, l, o]) => o === '<=' ? v <= l : v >= l) && g.pass ? 'ALL PASS' : 'SOME FAIL'),
+    'device: ' + navigator.userAgent.slice(0, 70), 'cores ' + navigator.hardwareConcurrency + ', memory ' + (navigator.deviceMemory ?? '?') + ' GB, dpr ' + devicePixelRatio + ', viewport ' + innerWidth + 'x' + innerHeight,
+    'gpu: ' + (dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : 'unknown') + '   quality mode: ' + (window.__low ? 'low' : 'high') + '   pixel ratio now ' + (window.__pr ?? '-'), '',
+    'external targets (Core Web Vitals / Lighthouse / 30 fps):'];
+  for (const [n, v, l, o] of ext) L.push('  ' + ((o === '<=' ? v <= l : v >= l) ? 'PASS ' : 'FAIL ') + n + ': ' + v + '  (limit ' + o + ' ' + l + ')');
+  L.push('  worst frame during the test: ' + t.worst + ' ms', '', 'build and size gate:');
+  for (const r of g.rows) L.push('  ' + (r.pass ? 'PASS ' : 'FAIL ') + r.name + ': ' + r.value + '  (' + r.target + ')');
+  L.push('', 'Note: first-frame time includes your network. Serve with gzip (node tools/serve_gzip.mjs) for a fair test.');
+  box.textContent = L.join('\n'); window.__deviceTest = L;
+}
+if (new URLSearchParams(location.search).has('gate')) addEventListener('load', () => setTimeout(runDeviceTest, 800));
+window.__view = {camera, controls, renderer};
 </script>
 </body>
 </html>
