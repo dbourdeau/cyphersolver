@@ -140,7 +140,7 @@ function makeStone(cfg){
     return (at(i, j) * (1 - fx) + at(i + 1, j) * fx) * (1 - fy) + (at(i, j + 1) * (1 - fx) + at(i + 1, j + 1) * fx) * fy; };
   const rows = cfg.rows, rh = h / rows, jw = Math.max(2, Math.round(w / 256)), tones = [], L = cfg.light || 1;
   for (let r = 0; r < rows; r++){ const n = cfg.cols, bw = w / n, off = cfg.stagger ? ((r * 37) % 10) / 10 * bw : 0, lens = [];       // irregular bond, not a brick stagger
-    for (let k = 0; k < n; k++) lens.push({tone: (1 - (cfg.vary ?? .16) / 2 + rnd() * (cfg.vary ?? .16)) * L, warm: (rnd() - .5) * .04, pink: (cfg.band && ((r >> 1) % 2)) ? cfg.band : 0});   // cfg.band: pink alternate courses (Coste XXV, XXVI)
+    for (let k = 0; k < n; k++) lens.push({tone: (1 - (cfg.vary ?? .16) / 2 + rnd() * (cfg.vary ?? .16)) * L, warm: (rnd() - .5) * .04 + (cfg.band && r % 2 ? cfg.band : 0)});   // cfg.band: pink alternate courses (Coste XXV, XXVI)
     tones.push({lens, bw, off}); }
   for (let y = 0; y < h; y++){ const r = Math.min(rows - 1, Math.floor(y / rh)), yy = y - r * rh, T = tones[r];
     for (let x = 0; x < w; x++){
@@ -149,7 +149,7 @@ function makeStone(cfg){
       const pit = rnd() < .006 ? -.2 : 0, grain = (rnd() - .5) * .16 + pit, bl = (blot(x, y) - .5) * .2 + (blot(x * 7.3 % w, y * 5.1 % h) - .5) * .12;
       const edge = ej < jw ? -(cfg.joint ?? .32) : ej < jw * 2.5 ? -.07 * (cfg.joint ?? .32) / .32 * (1 - (ej - jw) / (jw * 1.5)) : 0;
       const v = Math.max(0, Math.min(1.05, B.tone + grain + bl + edge)), i = (y * w + x) * 4;
-      D[i] = 255 * Math.min(1, v * (1 + B.warm + B.pink * .3)); D[i + 1] = 255 * Math.min(1, v * (.985 - B.pink * 1.0)); D[i + 2] = 255 * Math.min(1, v * (.955 - B.warm - B.pink * .7)); D[i + 3] = 255;      // pink courses: red up, green and blue down
+      D[i] = 255 * Math.min(1, v * (1 + B.warm)); D[i + 1] = 255 * Math.min(1, v * .985); D[i + 2] = 255 * Math.min(1, v * (.955 - B.warm)); D[i + 3] = 255;
       bump[y * w + x] = ej < jw ? 40 : 170 + 60 * (grain + bl) / .3 + (ej < jw * 3 ? -30 * (1 - ej / (jw * 3)) : 0);
     } }
   g.putImageData(img, 0, 0);
@@ -162,7 +162,7 @@ function makeStone(cfg){
 }
 // walls: a 4.8 m x 2.4 m tile (320 px per metre in high mode, 53 in low mode)
 // walls: finer 0.4 m courses, thin joints, little tone change between blocks (review c: the first version read as brick)
-const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 8, cols: 4, stagger: true, seed: 11, vary: .06, joint: .06, band: .09}), ashlar = ASH.map, ashlarBump = ASH.bump;      // stronger pink courses (reviews k, l: ablaq banding)
+const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 6, cols: 4, stagger: true, seed: 11, vary: .06, joint: .06, band: .07}), ashlar = ASH.map, ashlarBump = ASH.bump;
 // floors: square marble flags, 0.8 m, a 3.2 m tile (paler)
 const PAVE = makeStone({px: LOW ? 128 : 1024, tile: [3.2, 3.2], rows: 4, cols: 4, stagger: false, seed: 29, light: 1.03});
 // the street: worn flags in a running bond, 1.0 m x 0.6 m (assumed, C), on the big ground plane (its UVs run 0..1 over 1800 m)
@@ -1394,7 +1394,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const sq = 8.6, sqT = M.base + 5.5 * k; { const b = add(new THREE.Mesh(new THREE.BoxGeometry(sq, sqT - M.base, sq), mats.court)); b.position.set(x, (M.base + sqT) / 2, z);
       for (const [cxs, czs] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]){ const g = new THREE.ConeGeometry(1.9, 2.4, 4, 1); const c = add(new THREE.Mesh(g, mats.court)); c.position.set(x + cxs * (sq / 2 - .95), sqT + .9, z + czs * (sq / 2 - .95)); c.rotation.y = Math.PI / 4; c.scale.set(1, 1, 1); }
       const cb = add(new THREE.Mesh(new THREE.BoxGeometry(sq + .5, .5, sq + .5), cream)); cb.position.set(x, sqT - .25, z); }
-    const r1 = 4.0, s1 = Y(27.5), fd1 = r1 * .97 * .9239;      // between the slender first version and the 4.15 m of review j (review k: squat)
+    const r1 = 3.8, s1 = Y(27.5), fd1 = r1 * .97 * .9239;      // between the slender first version and the 4.15 m of review j (review k: squat)
     cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);
     cyl(x, z, r1 + .3, r1 + .3, sqT, sqT + .7, 8, cream, oct);                                                  // plinth moulding
     const regA = [sqT + 1.2, (s1 - sqT) * .4], regB = [sqT + (s1 - sqT) * .5, (s1 - sqT) * .33];          // the panels start above the square base
@@ -1407,7 +1407,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const b1 = s1 + 2.7, pr1 = r1 + 1.95;
     cyl(x, z, pr1, pr1, b1, b1 + .35, 32, cream); cyl(x, z, pr1 - .1, pr1 - .1, b1 + .35, b1 + 1.45, 32, grilleM, 0, true); cyl(x, z, pr1, pr1, b1 + 1.45, b1 + 1.65, 32, cream);
     // second shaft
-    const r2 = 3.0, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
+    const r2 = 2.85, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
     cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct);
     for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, b1 + 2.0, 1.4, (s2 - b1 - 3.2), fd2);
       const va = (f + .5) * Math.PI / 4; if (!LOW) cyl(x + Math.sin(va) * r2 * .97, z + Math.cos(va) * r2 * .97, .17, .17, b1 + .4, s2, 8, cream); }   // engaged colonnettes on the arrises
