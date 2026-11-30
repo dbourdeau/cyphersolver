@@ -160,3 +160,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   the dome's crown to 58.7 m, 3.2 m above Coste's 55.5 m, because every review asked for the drum the photographs show. The
   fountain's dome top also stands about 1.7 m above Coste's finial height. Both are confidence C.
 - 1 Dec, review j (two independent runs, after the fountain and drum pass): run a likeness 5.13 / detail 3.50, run b 4.75 / 3.25; averaged 4.94 / 3.38. No gain over review i. Both runs: dome grey, too bulbous and pointed (should be smooth, pale, fuller); minarets too thin and tall above the roof; mausoleum face darker than its wings, cornice reads as a flat gilt strip; long side wall reads curved; fountain drum too tall and white under a small dome; qibla mihrab surround too bright yellow; dikka should stand on slender columns (now two votes to one against the heavy arcade).
+- 1 Dec, after review j: stockier minarets (first shaft 4.15 m, second 3.1 m, larger pavilion and onion) on a massive square base
+  rising 5.5 m from the roof with its corners chamfered into the octagon; the mausoleum dome smooth, pale and full (no point,
+  a slight bulge).

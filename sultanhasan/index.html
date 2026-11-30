@@ -1240,11 +1240,15 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     cyl(x, z, 4.95, 4.95, M.base - 1.2, M.base, 32, cream);
     if (!LOW) ringCells(x, z, 4.6, .3, M.base - 2.6, .45, 3);                                                   // a muqarnas cornice on the bastion (review g)
     // first shaft
-    const r1 = 3.4, s1 = Y(27.5), fd1 = r1 * .97 * .9239;
+    // a massive square base from the roof, its corners chamfered into the octagon (reviews i, j: "a heavy octagonal shaft on a massive square base")
+    const sq = 8.6, sqT = M.base + 5.5 * k; { const b = add(new THREE.Mesh(new THREE.BoxGeometry(sq, sqT - M.base, sq), mats.court)); b.position.set(x, (M.base + sqT) / 2, z);
+      for (const [cxs, czs] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]){ const g = new THREE.ConeGeometry(1.9, 2.4, 4, 1); const c = add(new THREE.Mesh(g, mats.court)); c.position.set(x + cxs * (sq / 2 - .95), sqT + .9, z + czs * (sq / 2 - .95)); c.rotation.y = Math.PI / 4; c.scale.set(1, 1, 1); }
+      const cb = add(new THREE.Mesh(new THREE.BoxGeometry(sq + .5, .5, sq + .5), cream)); cb.position.set(x, sqT - .25, z); }
+    const r1 = 4.15, s1 = Y(27.5), fd1 = r1 * .97 * .9239;      // stockier (reviews i, j: too thin)
     cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);
-    cyl(x, z, r1 + .3, r1 + .3, M.base, M.base + .7, 8, cream, oct);                                          // plinth moulding
-    const regA = [M.base + 1.6, (s1 - M.base) * .42], regB = [M.base + (s1 - M.base) * .52, (s1 - M.base) * .34];
-    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, regA[0], 1.55, regA[1], fd1); panel(x, z, az, regB[0], 1.35, regB[1], fd1); }
+    cyl(x, z, r1 + .3, r1 + .3, sqT, sqT + .7, 8, cream, oct);                                                  // plinth moulding
+    const regA = [sqT + 1.2, (s1 - sqT) * .4], regB = [sqT + (s1 - sqT) * .5, (s1 - sqT) * .33];          // the panels start above the square base
+    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, regA[0], 1.9, regA[1], fd1); panel(x, z, az, regB[0], 1.65, regB[1], fd1); }
     cyl(x, z, r1 + .22, r1 + .22, regB[0] - 1.1, regB[0] - .7, 8, cream, oct);                                // roll moulding between the registers
     if (!LOW) insRing(x, z, r1 * .99, s1 - 1.7, 1.2);                                                          // inscription band under the corbel
     edge(r1 * .985, M.base, s1);
@@ -1253,17 +1257,17 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const b1 = s1 + 2.7, pr1 = r1 + 1.95;
     cyl(x, z, pr1, pr1, b1, b1 + .35, 32, cream); cyl(x, z, pr1 - .1, pr1 - .1, b1 + .35, b1 + 1.45, 32, grilleM, 0, true); cyl(x, z, pr1, pr1, b1 + 1.45, b1 + 1.65, 32, cream);
     // second shaft
-    const r2 = 2.6, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
+    const r2 = 3.1, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
     cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct);
-    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, b1 + 2.0, 1.15, (s2 - b1 - 3.2), fd2);
+    for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, b1 + 2.0, 1.4, (s2 - b1 - 3.2), fd2);
       const va = (f + .5) * Math.PI / 4; if (!LOW) cyl(x + Math.sin(va) * r2 * .97, z + Math.cos(va) * r2 * .97, .17, .17, b1 + .4, s2, 8, cream); }   // engaged colonnettes on the arrises
     for (let i = 0; i < 5; i++) cyl(x, z, r2 + .28 * (i + 1), r2 + .28 * i, s2 + i * .4, s2 + (i + 1) * .4, 16, i % 2 ? cream : nicheM);
     if (!LOW) ringCells(x, z, r2, .28, s2, .4, 5);
     const b2 = s2 + 2.0, pr2 = r2 + 1.5;
     cyl(x, z, pr2, pr2, b2, b2 + .3, 24, cream); cyl(x, z, pr2 - .1, pr2 - .1, b2 + .3, b2 + 1.25, 24, grilleM, 0, true); cyl(x, z, pr2, pr2, b2 + 1.25, b2 + 1.45, 24, cream);
     // the open pavilion: eight columns, keel arches between them, a cornice of cells
-    const p0 = b2 + .3, ph = 4.2 * Math.max(.72, k), p1 = p0 + ph, rp = 1.85, bw = 2 * rp * Math.sin(Math.PI / 8);
-    cyl(x, z, .85, .85, p0, p1, 8, bandMat);                                                                   // the stair core
+    const p0 = b2 + .3, ph = 4.2 * Math.max(.72, k), p1 = p0 + ph, rp = 2.2, bw = 2 * rp * Math.sin(Math.PI / 8);
+    cyl(x, z, 1.0, 1.0, p0, p1, 8, bandMat);                                                                    // the stair core
     for (let f = 0; f < 8; f++){ const a = f * Math.PI / 4; cyl(x + Math.sin(a) * rp, z + Math.cos(a) * rp, .15, .17, p0, p1 - .9, 8, cream);
       const am = (f + .5) * Math.PI / 4, sh = new THREE.Shape([[-bw / 2, 0], [bw / 2, 0], [bw / 2, ph], [-bw / 2, ph]].map(([u, v]) => new THREE.Vector2(u, v)));
       sh.holes.push(new THREE.Path(archShape(bw - .34, ph - .55, (bw - .34) * .62).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
@@ -1271,7 +1275,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
       ar.position.set(x + Math.sin(am) * rr, p0, z + Math.cos(am) * rr); ar.rotation.y = am; }
     cyl(x, z, rp + .35, rp + .2, p1, p1 + .5, 16, nicheM); if (!LOW) ringCells(x, z, rp - .1, .3, p1, .5, 1); cyl(x, z, rp + .45, rp + .45, p1 + .5, p1 + .75, 16, cream);
     // onion dome, necking and finial
-    const so = Math.max(.7, k), on = add(new THREE.Mesh(new THREE.LatheGeometry(onionProf, LOW ? 12 : 20), cream)); on.scale.set(so, so, so); on.position.set(x, p1 + 1.05, z);
+    const so = Math.max(.7, k) * 1.18, on = add(new THREE.Mesh(new THREE.LatheGeometry(onionProf, LOW ? 12 : 20), cream)); on.scale.set(so, so, so); on.position.set(x, p1 + 1.05, z);
     cyl(x, z, .9 * so, 1.0 * so, p1 + .75, p1 + 1.1, 12, cream);
     const ot = p1 + 1.05 + 3.75 * so, top = Math.max(M.base + (M.finial_top - M.base) * k, ot + 1.2);
     cyl(x, z, .07, .12, ot - .1, top - .2, 6, cream);
