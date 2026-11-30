@@ -36,6 +36,7 @@ export async function furnishMogila(scene, anisotropy, { renderer = null, hd = f
     const drop = [];
     scan.traverse(o => { if (o.isMesh && ['stolik', 'Material.004'].includes(o.material?.name)) drop.push(o); });
     for (const o of drop) o.removeFromParent();
+    scan.userData.furniture = drop;
     scan.scale.setScalar(metresToBookUnits);
     scan.rotation.x = -Math.PI / 2;
     scan.position.copy(tableTop).multiplyScalar(-metresToBookUnits).applyEuler(scan.rotation);
@@ -75,15 +76,16 @@ export async function furnishMogila(scene, anisotropy, { renderer = null, hd = f
 // ---- the reading room's books on a scanned shelf -------------------------------------------------------
 // The low case to the right of the table, measured by casting rays at the scan: its front runs along ALONG,
 // faces OUTWARD towards the table, and the spines of its books stand at OUTWARD·p = -14.76. The two upper
-// boards are at y = 2.17 and 0.89 (the case top at 3.7). The lent books stand on those boards just in front
+// boards are at y = 2.28 and 0.89 (the case top at 3.7). The lent books stand on those boards just in front
 // of the scanned spines: books that are read or explained on the upper shelf, unsolved ones below.
 const ALONG = new THREE.Vector3(.593, 0, .805).normalize();
 const OUTWARD = new THREE.Vector3(-ALONG.z, 0, ALONG.x);
 const SPINES = -14.70, MIDDLE = 1.28;   // the lower shelf's scanned spines stand further forward
-// Measured on the scan (raycasts down pixel columns): the upper shelf's books stand on y = 2.17 under the case
-// top's lip at 3.70, their spines at OUTWARD·p = -14.80; the lower shelf's board top is at 0.89 (its lip runs
+// Measured on the scan (raycasts down pixel columns): the upper shelf's books stand under the case
+// top's lip at 3.70, the board's top under them at y = 2.2-2.3 (its rounded front reads 2.13-2.16), spines at
+// OUTWARD·p = -14.80; the lower shelf's board top is at 0.89 (its lip runs
 // down to 0.64, behind the spines) and the books there reach 2.09, spines bulging to -14.56.
-const ROWS = [{ kind: 'solved', board: 2.17, room: 1.40, spines: -14.80, ceiling: 3.66 },
+const ROWS = [{ kind: 'solved', board: 2.28, room: 1.30, spines: -14.80, ceiling: 3.66 },
   { kind: 'unsolved', board: .895, room: 1.16, spines: -14.555, ceiling: 2.10, full: true }];   // books there reach the board above
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 
@@ -137,7 +139,7 @@ export function mogilaShelfLayout(entries, current = null) {
   // carve each row's span out of the scan, once
   if (!shelfRoom.regions.length) {
     shelfRoom.regions = rowSpans.map(({ row, from, to, top }) => ({
-      along: [from - .004, to + .004], y: [row.board + .004, top + .015], depth: [row.spines - .72, row.spines + .16] }));
+      along: [from - .004, to + .004], y: [row.board + .025, top + .015], depth: [row.spines - .72, row.spines + .16] }));
     for (const scan of shelfRoom.scans) carve(scan);
   }
   return { slots, along: ALONG.clone(), outward: OUTWARD.clone(), centre, stand: centre.clone().addScaledVector(OUTWARD, 8).setY(2.6) };
