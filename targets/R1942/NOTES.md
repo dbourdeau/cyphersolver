@@ -24,5 +24,5 @@ Status: already solved in archive (contemporary Foreign Ministry decipherment lo
 - `R1942_transcription.txt` — full `287`-group marked transcription from `R1942_p2_enh.png` / `R1942_p1_enh.png` (scans `0368–0369`).
 - `R1942_contemporary.txt` — contemporary Foreign Ministry decipherment from `NL-HaNA_2.01.08_318` scans `0370–0371`.
 - `R1942_alignment.tsv` — group-by-group alignment of all `287` groups (`../toulon1803/key_item34313_stpetersburg.tsv`).
-- `R1942_decryption.md` & `R1942_translation.md` — aligned Dutch reading (restoring `hier` at group 12) and English translation.
+- `R1942_decryption.md`, `R1942_reading.md` & `R1942_translation.md` — aligned Dutch reading in 1803 diplomatic spelling (restoring `hier` at group 12), modernised-spelling Dutch reading, and English translation.
 - `R1942_numeric_transcription.txt`, `R1942_cipher_transcription_draft.txt`, `R1035_codebook_partial.csv` — 20 Sept 2026 draft files retained for record.
