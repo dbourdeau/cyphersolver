@@ -134,3 +134,10 @@ scripts/ (decrypt.py, check_marks.py, heldout.py, keysheet_test.py), work/ (sa.p
 which need two Project Gutenberg Spanish texts, pg2000 and pg15532, not included; keysheet_test.txt).
 
 AI language-model agents (WAINUT) did the transcription, solve and reading; no human palaeographer checked it.
+
+## Blind human shape check of 28 Nov 2026 (issue #1061, Brice Dudout with Claude)
+
+Source: one of five plates, each showing only the framed sign and reference shapes with no reading or gloss and 3 hidden controls (all controls passed on all five plates). The selection rule and what each answer would change were hashed before the thumbnails were made; the answers are kept unedited with their SHA-256 (the hashes are with the contributor, not in the repo). The plates were made by Claude; the shape answers are by Brice Dudout. This only settles what the sign looks like. It is not a validation of a key, and whether to change a reading is the maintainers' decision, so the reading, key and counts below were NOT changed by this entry.
+
+- Result: X-1.3.207.1, L2 g1, 8th letter, is the **b** shape, which is o in this hand. 'Embajador' therefore reads verbatim, without the marked repair Embajad{i/o}r (+1 word); this settles the open gap that the independent blind review of 12 Nov 2026 raised.
+- CEHM image, not shared. Not applied: reading_207, counts.

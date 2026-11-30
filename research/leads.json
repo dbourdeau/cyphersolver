@@ -60941,6 +60941,63 @@
    "access_note": "The 2026 photographs are held by the project and the SHAP and are not distributed; the AD Dordogne has not put 2 E 1841 online.",
    "ark": "",
    "scored": "sweep"
+  },
+  {
+   "id": 3944,
+   "counted": true,
+   "year": 1939,
+   "date": "1939",
+   "title": "Helen Fouche Gaines, Elementary Cryptanalysis (1939): the unsolved challenge cipher at the end of chapter XXIII (125 letters), solved 2026 by Elias Badalov as a variant Beaufort with a progressive key MARK",
+   "correspondents": "none (printed exercise)",
+   "place": "United States",
+   "language": "English",
+   "region": "Americas",
+   "period": "20th century",
+   "shelfmark": "Gaines, Elementary Cryptanalysis (1939), end of chapter XXIII 'Investigating the Unknown Cipher', after exercise 166; Dover 1956 ('Cryptanalysis: A Study of Ciphers and Their Solution'), p. 217 per Nick Pelling (not checked on a scan: archive.org copies are lending-only)",
+   "folio_note": "Ciphertext (125 letters): VQBUP PVSPG GFPNU EDOKD XHEWT IYCLK XRZAP VUFSA WEMUX GPNIV QJMNJ JNIZY KBPNF RRHTB WWNUQ JAJGJ FHADQ LQMFL XRGGW UGWVZ GKFBC MPXKE KQCQQ LBODO QJVEL. The Project Gutenberg #75074 text and Klaus Schmeh's page photo (2019) match letter for letter (per the issue; not rechecked here).",
+   "cls": "C",
+   "status": "Existing decipherment, reported in issue #1062 (Brice Dudout with Claude, 30 Nov 2026). The book's 'Here is one which nobody has ever been able to decrypt:' and the Dover answers say 'Unsolved'. Solution: Elias Badalov, comment of 15 Sep 2026 on Nick Pelling's post https://ciphermysteries.com/2013/01/20/helen-fouche-gaines-challenge-cipher : variant Beaufort with a progressive key MARK (every key letter +1 after each 4 characters); one of the two adjacent Js (positions 55/56) is dropped; plaintext 'HQ SECOND DIV. REPORTS FROM ALL OBSERVATION POSTS ON OUR RIGHT FLANK INDICATE THAT ENEMY IS CONTINUOUSLY ATTEMPTING TO OVERLAP OUR LINE. SEND AID. ZZZZ'. Independent check: Russell Gilbert (with ChatGPT), 16 Sep 2026, same thread: 112 of 124 letters decrypt with no edits (10 of the 12 errors are the opposite operation, Vigenere instead of variant Beaufort); searching every 4-letter key against every 1-letter deletion, MARK is the best result (next best 87 of 124); 10,000 shuffled controls score at most 23 of 124; the same key comes back from the first 20 letters and from the rest separately; exercise 147 (key LOVE, same progression) has the same sign error in 3 of its 4 Gutenberg corrections. The extra J and the 12 errors are still unexplained. Our part: a reproduction only. Our run of the published key gives the same raw output; we did no attack and claim nothing.",
+   "why": "A printed challenge cipher that stood 'unsolved' from 1939; recorded as an existing decipherment, with credit, so nobody re-attacks it as open.",
+   "importance": 1,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored from the issue text, not from a scan of the book (30 Nov 2026)",
+   "verify": "none needed: decipherment exists (Badalov 2026, checked by Gilbert 2026); the book page was not seen on a scan",
+   "links": [
+    {
+     "label": "Pelling, ciphermysteries.com post with the Badalov and Gilbert comments",
+     "href": "https://ciphermysteries.com/2013/01/20/helen-fouche-gaines-challenge-cipher"
+    }
+   ],
+   "seen": "catalogue",
+   "source": "Issue #1062 (Brice Dudout with Claude); Pelling's blog thread",
+   "prior_art": "existing decipherment: Badalov (15 Sep 2026), checked by Gilbert (16 Sep 2026); see status",
+   "ark": "",
+   "scored": "reviewed",
+   "access": "online",
+   "access_note": "text on Project Gutenberg #75074; Dover 1956 edition p. 217 (not seen on a scan)",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-11-30",
+    "by": "integration agent (AI, for the maintainers) from issue #1062; no scan of the book seen",
+    "seen": {
+     "kind": "transcription",
+     "where": "Project Gutenberg #75074 text and Schmeh's 2019 page photo, both reported by the issue as matching the ciphertext letter for letter; not rechecked here",
+     "extent": "125 letters, one block",
+     "cipher": "Variant Beaufort with a progressive key (MARK, +1 every 4 characters), per Badalov; solved by others"
+    },
+    "prior_art": {
+     "decode": "Not a DECODE item (a printed book exercise); lead grep of leads.json, catalogue.json and targets found no Gaines or Badalov entry on 30 Nov 2026.",
+     "tomokiyo": "Not checked for this item.",
+     "lasry": "Not checked for this item.",
+     "edition": "Gaines 1939; Dover 1956 answers 'Unsolved'.",
+     "literature": "Pelling's ciphermysteries.com post of 20 Jan 2013 with Badalov's solution (15 Sep 2026) and Gilbert's independent check (16 Sep 2026) in the comments."
+    },
+    "key_check": "Not applicable: the key (MARK, progressive) is published in the comment; our run of it reproduces the raw output.",
+    "duplicates": "grep for 'Gaines' and 'Badalov' in leads.json, catalogue.json and targets/: no hit before this lead.",
+    "verdict": "read",
+    "closed": "existing decipherment by Elias Badalov (2026), checked by Russell Gilbert (2026); reproduction only here, no write-up of our own"
+   }
   }
  ]
 }
