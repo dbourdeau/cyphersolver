@@ -1232,7 +1232,7 @@ function resize() {
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+window.__b = { THREE, scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
 
 // ---- English overlay -------------------------------------------------------------------------
 const translationToggle = $('translation-toggle');

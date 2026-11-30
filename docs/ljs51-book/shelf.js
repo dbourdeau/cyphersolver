@@ -9,7 +9,7 @@ import * as THREE from 'three';
 // The wall case on the reader's left, the nearest glazed case in view from the reading table.
 const ANCHOR = new THREE.Vector3(-14.6, 3.2, -3.0);
 const REACH = 9;                         // how far along the case books may be taken from
-const EYE = { min: .6, max: 10.2 };      // shelf heights a reader can see into
+const EYE = { min: .6, max: 7.4 };       // shelf heights a reader can see into
 
 export async function addShelf({ world, camera, element, current, active, onTake, onStart, onReadCurrent, tableBook,
     index = 'books/index.json' }) {
@@ -60,7 +60,8 @@ export async function addShelf({ world, camera, element, current, active, onTake
   const ordered = [...piles.values()].map(p => p.sort((a, b) => b.p.y - a.p.y))
     .sort((a, b) => a[0].p.dot(along) - b[0].p.dot(along));
   const chosen = [];
-  for (let depth = 0; chosen.length < list.length && depth < 3; depth++)
+  // every other volume of a pile, so that no lent book lies directly on another and each shows its whole spine
+  for (let depth = 0; chosen.length < list.length && depth < 9; depth += 2)
     for (const pile of ordered) if (pile[depth] && chosen.length < list.length) chosen.push(pile[depth]);
   // solved books on the upper shelves, unsolved ones below
   chosen.sort((a, b) => b.p.y - a.p.y || a.p.dot(along) - b.p.dot(along));
@@ -205,12 +206,22 @@ export async function addShelf({ world, camera, element, current, active, onTake
   const tmp = new THREE.Vector3();
 
   // Where to stand to see the lent books: in front of the case, at eye level.
+  // Stand back far enough that every lent book fits in the clear band of the screen, between the title
+  // panel at the top and the control bar at the foot (measured from the page, so it follows the layout).
   function viewpoint() {
     const box = new THREE.Box3();
     for (const m of books) if (m.visible) box.expandByPoint(m.userData.home);
-    // aim a little below the middle so the lowest books clear the control bar at the foot of the screen
-    const target = box.isEmpty() ? centre.clone() : box.getCenter(new THREE.Vector3()).add(new THREE.Vector3(0, -1.1, 0));
-    return { position: stand.clone().addScaledVector(outward, 1.2).add(new THREE.Vector3(0, -.6, 0)), target };
+    if (box.isEmpty()) return { position: stand.clone(), target: centre.clone() };
+    const H = element.clientHeight || innerHeight;
+    const top = Math.min(H * .4, document.querySelector('header')?.getBoundingClientRect().bottom ?? 0) + 24;
+    const foot = Math.max(H * .6, document.getElementById('bar')?.getBoundingClientRect().top ?? H) - 24;
+    const band = (foot - top) / H, shift = ((top + foot) / 2 - H / 2) / H;    // fraction of the screen height
+    const half = Math.tan(THREE.MathUtils.degToRad(30));                      // the shelf view uses a 60 degree field
+    const size = box.getSize(new THREE.Vector3()), mid = box.getCenter(new THREE.Vector3());
+    const distance = Math.max(7, (size.y + .9) / (2 * half * band));
+    // move the aim up so the books' middle lands in the middle of the band, not of the screen
+    const target = mid.clone().add(new THREE.Vector3(0, shift * 2 * half * distance, 0));
+    return { position: target.clone().addScaledVector(outward, distance), target };
   }
   return {
     take, viewpoint, books,
