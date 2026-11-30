@@ -197,3 +197,8 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    the carved portal panels, the calligraphy bands, the lattices, the spandrels, the twisted colonnettes, the ashlar and the
    paving. Carved geometry already modelled stays as it is (portal and cornice muqarnas cells, colonnettes, mihrab, minbar,
    dikka, door frame). The high-mode build now takes about 1.6 s of CPU.
+5. Surroundings, CONTEXT ONLY (high mode, not in the glb): about 400 generic street blocks in one instanced draw call, keeping the
+   portal street and the Rumayla square open; a massing of the al-Rifa'i mosque across the street to the north-east (block,
+   dome, two minarets); the Citadel's rise and wall line to the east.
+   Bug found on the way: the glb export skipped every mesh flagged 'keep' (do not merge), so the mausoleum dome had been missing
+   from the reading-room model since review j. Export now skips only 'noExport' meshes (ground, plan, sky, context).

@@ -93,7 +93,7 @@ if (!LOW){
   const skyMat = new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false, uniforms: {top: {value: new THREE.Color(0x8fb0cf)}, mid: {value: new THREE.Color(0xd8d6cd)}, bot: {value: new THREE.Color(0xc9b99a)}},
     vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
     fragmentShader: 'uniform vec3 top, mid, bot; varying vec3 vP; void main(){ float h = vP.y; vec3 c = h > 0. ? mix(mid, top, pow(clamp(h * 1.6, 0., 1.), .7)) : mix(mid, bot, clamp(-h * 4., 0., 1.)); gl_FragColor = vec4(c, 1.); }'});
-  const skyDome = new THREE.Mesh(new THREE.SphereGeometry(2200, 32, 16), skyMat); skyDome.userData.keep = true; skyDome.frustumCulled = false; scene.add(skyDome);
+  const skyDome = new THREE.Mesh(new THREE.SphereGeometry(2200, 32, 16), skyMat); skyDome.userData.keep = true; skyDome.userData.noExport = true; skyDome.frustumCulled = false; scene.add(skyDome);
   scene.background = null; scene.fog = new THREE.Fog(0xd8d6cd, 260, 1500);
   const envScene = new THREE.Scene(); envScene.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), skyMat.clone()));
   const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(envScene, .04).texture; scene.environmentIntensity = .4; pmrem.dispose();
@@ -106,7 +106,7 @@ const weather = m => { if (LOW || !m || m.userData.weathered) return m; m.userDa
 
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(1800, 1800),
   mk({color:0xd9cfb8, roughness:1}));
-ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; ground.userData.keep = true; scene.add(ground);
+ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; ground.userData.keep = true; ground.userData.noExport = true; scene.add(ground);
 
 // the 675 KB plan scan is fetched only the first time the underlay is switched on
 const planMat = new THREE.MeshBasicMaterial({transparent:true, opacity:.85, depthWrite:false});
@@ -116,7 +116,7 @@ const planMesh = new THREE.Mesh(new THREE.PlaneGeometry(IMG_W/PXM, IMG_H/PXM),
   planMat);
 planMesh.rotation.x = -Math.PI/2;
 planMesh.position.set((IMG_W/2 - CX)/PXM, 0.05, (IMG_H/2 - CY)/PXM);
-planMesh.visible = false; planMesh.userData.keep = true;
+planMesh.visible = false; planMesh.userData.keep = true; planMesh.userData.noExport = true;
 scene.add(planMesh);
 
 const grid = new THREE.GridHelper(400, 40, 0x444444, 0x999999);
@@ -869,6 +869,38 @@ function buildInteriors(d){
     }
   }
 }
+// step 5 (user, 1 Dec): surroundings, CONTEXT ONLY (not evidence and not reconstructed): a ring of generic Cairo street blocks keeping the streets
+// and the Rumayla square (east, in front of the qibla side) open, a massing of the al-Rifa'i mosque (1869-1912) across the street to the north-east
+// as in the 2008 photograph from the Citadel, and the rise of the Citadel to the east. High mode only; tagged userData.context so the glb leaves them out.
+function buildContext(d){
+  if (LOW) return;
+  const ctx = [], env = new THREE.Box2(new THREE.Vector2(-85, -70), new THREE.Vector2(80, 50));
+  const facade = canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#c9b597'; g.fillRect(0, 0, w, h); for (let y = 10; y < h; y += 32) for (let x = 8; x < w; x += 24){ g.fillStyle = '#5b5248'; g.fillRect(x, y, 10, 16); g.fillStyle = '#e0d2b8'; g.fillRect(x - 2, y + 16, 14, 3); } });
+  facade.repeat.set(1, 1);
+  const blk = mk({color: 0xffffff, roughness: .95, map: facade});
+  let seed = 23; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const mats = [], q = new THREE.Quaternion();
+  for (let i = 0; i < 520; i++){
+    const r = 105 + rnd() * 260, a = rnd() * Math.PI * 2, x = Math.cos(a) * r, z = Math.sin(a) * r * .8;
+    if (x > 70 && x < 230 && Math.abs(z) < 75) continue;                                   // the Rumayla square in front of the qibla side
+    if (x > 260) continue;                                                                   // the Citadel slope
+    if (x > -10 && x < 110 && z < -45 && z > -150) continue;                                // al-Rifa'i and the street between
+    if (Math.abs(z + .5 * x + 70) < 9 && x < 40) continue;                                  // the street along the portal side
+    const w = 10 + rnd() * 16, dpt = 10 + rnd() * 16, h = 8 + rnd() * 16; q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), .46 + (rnd() - .5) * .3);
+    mats.push(new THREE.Matrix4().compose(new THREE.Vector3(x, h / 2, z), q, new THREE.Vector3(w, h, dpt)));
+  }
+  const g = new THREE.BoxGeometry(1, 1, 1); const im = new THREE.InstancedMesh(g, blk, mats.length); mats.forEach((M, i) => im.setMatrixAt(i, M)); im.receiveShadow = true; im.userData.context = true; im.userData.noExport = true; im.frustumCulled = false; scene.add(im); ctx.push(im);
+  // al-Rifa'i: a long block with a dome and two minarets (massing only)
+  const rif = mk({color: 0xc9b89b, roughness: .95}), rx = 50, rz = -105;
+  const add2 = (geo, x, y, z, ry = 0) => { const m = new THREE.Mesh(geo, rif); m.position.set(x, y, z); m.rotation.y = ry; m.userData.context = true; m.userData.keep = true; m.userData.noExport = true; m.castShadow = true; scene.add(m); ctx.push(m); return m; };
+  add2(new THREE.BoxGeometry(90, 26, 46), rx, 13, rz, .46);
+  add2(new THREE.CylinderGeometry(9, 9, 6, 24), rx - 20, 29, rz + 6); const dm = add2(new THREE.SphereGeometry(9.2, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), rx - 20, 32, rz + 6); dm.scale.y = 1.25;
+  for (const [mx, mz] of [[rx + 18, rz - 22], [rx + 32, rz - 14]]){ add2(new THREE.CylinderGeometry(2.2, 2.6, 52, 8), mx, 26, mz); add2(new THREE.CylinderGeometry(3.2, 3.2, .6, 12), mx, 40, mz); add2(new THREE.SphereGeometry(1.6, 10, 8), mx, 54, mz); }
+  // the Citadel: a long rise with a wall line along its edge
+  const cit = mk({color: 0xb9a582, roughness: 1}); const hill = new THREE.Mesh(new THREE.BoxGeometry(260, 34, 520), cit); hill.position.set(420, 17, 0); hill.userData.context = true; hill.userData.keep = true; hill.userData.noExport = true; scene.add(hill); ctx.push(hill);
+  const wall = new THREE.Mesh(new THREE.BoxGeometry(6, 14, 420), cit); wall.position.set(292, 40, 0); wall.userData.context = true; wall.userData.keep = true; wall.userData.noExport = true; scene.add(wall); ctx.push(wall);
+  window.__context = ctx;
+}
 // switchback stairs in the shafts cut by tools/openings.py (positions assumed, C): flights of 0.28 m treads, landings at both ends, a central wall
 function buildStairs(d){
   const st = flat(0xcdc6b2, THREE.DoubleSide), wl = flat(0xbdb39a, THREE.DoubleSide);
@@ -1224,7 +1256,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d); buildDikka(d);
   await tick();
   window.__TAG = 'madrasa+stairs';
-  buildMadrasa(d); buildStairs(d); buildRooms(d); buildInteriors(d);
+  buildMadrasa(d); buildStairs(d); buildRooms(d); buildInteriors(d); buildContext(d);
   await tick();
   window.__TAG = 'facade';
   buildFacade(d);
@@ -1573,7 +1605,7 @@ if (new URLSearchParams(location.search).has('gate')) addEventListener('load', (
 async function buildGlb(){
   const {GLTFExporter} = await import('three/addons/exporters/GLTFExporter.js');
   const root = new THREE.Group(); root.name = 'SultanHasanComplex';
-  const take = o => { if ((o.isMesh || o.isLineSegments) && !o.userData.keep) root.add(o.clone()); };      // lamp chains are line segments
+  const take = o => { if ((o.isMesh || o.isLineSegments) && !o.userData.noExport) root.add(o.clone()); };      // lamp chains are line segments; noExport: ground, plan, sky, context (keep only means 'do not merge': the dome was lost from the glb while keep did both)
   scene.children.forEach(take);
   if (roofGroup && roofGroup.visible) roofGroup.children.forEach(take);
   if (upperFloors && upperFloors.visible) upperFloors.children.forEach(take);
