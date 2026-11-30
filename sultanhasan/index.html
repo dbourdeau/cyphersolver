@@ -154,7 +154,7 @@ const beamTexFn = () => { const t = canvasTex(256, 256, (g, w, h) => { g.fillSty
       g.fillStyle = '#9a3f30'; g.fillRect(x + 22, 0, 6, h); g.fillStyle = '#b8993e'; g.fillRect(x + 32, 0, 3, h);
       for (let y = 0; y < h; y += 32){ g.fillStyle = 'rgba(184,153,62,.8)'; g.beginPath(); g.arc(x + w / 8, y + 16, 5, 0, 7); g.fill(); } } });
   t.repeat.set(1 / 2.4, 1 / 2.4); return t; };
-const COL = {roofs:0xcdc3ae, court:0xc0b49b, portal:0xb5714f, mausoleum:0xbfb9aa};      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
+const COL = {roofs:0xd2c4a4, court:0xcdbf9f, portal:0xb5714f, mausoleum:0xd0c2a2};      // one warm buff limestone for the whole building (review b: the mausoleum read darker than the flanks)      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})})]));
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
@@ -183,7 +183,7 @@ const dadoTex = canvasTex(128, 512, (g, w, h) => {
 });
 // polychrome pavement: a patchwork of marble panels (Coste XXV shows the sahn floor as a carpet of geometric panels in red, blue-grey, green and cream)
 const carpetTex = canvasTex(512, 512, (g, w, h) => {
-  const pal = ['#9a5848', '#d8cdb2', '#4c6371', '#7b8b67', '#8d7455', '#bfa266'];
+  const pal = ['#a88070', '#ddd3bd', '#7d8890', '#9aa08a', '#a08c72', '#c8b48a'];     // muted marbles (review b: the first palette read as too bright)
   g.fillStyle = '#d8ccae'; g.fillRect(0, 0, w, h);
   for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++){
     const x = c * w / 4 + 4, y = r * h / 4 + 4, sz = w / 4 - 8, a = (r * 3 + c) % pal.length, b = (r * 5 + c * 2 + 1) % pal.length, cx = x + sz / 2, cy = y + sz / 2;
@@ -193,8 +193,11 @@ const carpetTex = canvasTex(512, 512, (g, w, h) => {
     g.fillStyle = '#e8dec2'; g.beginPath(); g.arc(cx, cy, .06 * sz, 0, Math.PI * 2); g.fill();
     g.strokeStyle = '#4a3a2a'; g.lineWidth = 2; g.strokeRect(x, y, sz, sz);
   }
+  const im = g.getImageData(0, 0, w, h); let sd = 17; const rn = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;   // marble grain and veining
+  for (let i = 0; i < im.data.length; i += 4){ const n = (rn() - .5) * 22; im.data[i] += n; im.data[i + 1] += n; im.data[i + 2] += n; } g.putImageData(im, 0, 0);
+  g.strokeStyle = 'rgba(255,255,255,.18)'; g.lineWidth = 1; for (let v = 0; v < 60; v++){ g.beginPath(); let vx = rn() * w, vy = rn() * h; g.moveTo(vx, vy); for (let t = 0; t < 10; t++){ vx += (rn() - .5) * 30; vy += (rn() - .3) * 20; g.lineTo(vx, vy); } g.stroke(); }
 });
-carpetTex.repeat.set(1 / 12, 1 / 12);
+carpetTex.repeat.set(1 / 7, 1 / 7);
 const M_COL = {marble:0xe9e2d2, gold:0xb89b4a, dark:0x2c3442, niche:0x7a6b55, mihrab:0x3a2f26, hood:[0xd8cdb5,0xcdbf9a], band:0xcdbf9a};
 const _flat = new Map();                       // one material per colour+side, so meshes can be merged
 const flat = (c, side=THREE.DoubleSide) => { const k = c + '|' + side; if (!_flat.has(k)) _flat.set(k, mk({color:c, roughness:.9, side})); return _flat.get(k); };
@@ -227,7 +230,7 @@ const plane = (cx, cz, face, u, y0, y1, w, color, shape, mat) => {   // decal on
 };
 function buildMausoleum(Mz){
   const {cx, cz, outer, inner, floor, block_top:bt, drum_inner:di, drum_outer:dO, drum_top:dt, sill, win_top, pinnacle_top} = Mz;
-  const t = outer - inner, wall = mk({color:0xb4b2a8, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
+  const t = outer - inner, wall = mk({color:0xd0c2a2, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
   // chamber floor / foundation fill
   const ft = carpetTex.clone(); ft.needsUpdate = true; ft.repeat.set(2 * inner / 6, 2 * inner / 6);       // polychrome marble floor of the tomb chamber (pattern as the sahn's, C)
   const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), LOW ? flat(0xcfc6b0) : mk({color: 0xffffff, roughness: .6, map: ft}))); fl.position.set(cx, floor/2, cz);
@@ -269,7 +272,7 @@ function buildMausoleum(Mz){
   // exterior faces (third pass, from the 2008 photographs and Coste XXVI; sizes by eye, C): on the east (qibla), north and south faces, two tall recessed
   // panels framed in stone, each with a pointed door recess under a muqarnas head and a bronze grille, paired arched windows with stucco grilles under
   // a stepped muqarnas hood, and a stepped hood crowning the panel; a rosette oculus between the panels; a moulded string course.
-  { const dbl = THREE.DoubleSide, frameM = flat(0xdad0b6, dbl), fieldM = mk({color: 0xbfae8c, roughness: .95, side: dbl, map: ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.2} : {})});
+  { const dbl = THREE.DoubleSide, frameM = flat(0xdad0b6, dbl), fieldM = mk({color: 0xc6b696, roughness: .95, side: dbl, map: ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.2} : {})});
     const hoodT = nicheTex.clone(); hoodT.needsUpdate = true; hoodT.repeat.set(1 / 1.6, 1 / 1.6); const hoodM = LOW ? frameM : mk({color: 0xd9ceb2, roughness: .9, side: dbl, map: hoodT});
     const grille = LOW ? flat(0x2c3442, dbl) : mk({color: 0xffffff, roughness: .8, side: dbl, map: canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#1f2630'; g.fillRect(0, 0, w, h);
       g.strokeStyle = '#c9bb98'; g.lineWidth = 5; for (let i = -w; i < 2 * w; i += 32){ g.beginPath(); g.moveTo(i, 0); g.lineTo(i + h, h); g.stroke(); g.beginPath(); g.moveTo(i + h, 0); g.lineTo(i, h); g.stroke(); }
@@ -404,10 +407,19 @@ const getPlaster = () => plasterMat || (plasterMat = (() => { const t = canvasTe
   t.repeat.set(1 / 4, 1 / 4); return mk({color: 0xffffff, roughness: .95, side: THREE.DoubleSide, map: t}); })());
 // carved stucco inscription: a Kufic-like rhythm of tall strokes over a scroll, on a tile 10 m long
 let insTexG = null;
-const getInscription = () => insTexG || (insTexG = canvasTex(1024, 128, (g, w, h) => { g.fillStyle = '#d6c9a8'; g.fillRect(0, 0, w, h); let sd = 9; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
-  const stroke = (dx, dy, c, lw) => { g.save(); g.translate(dx, dy); g.strokeStyle = c; g.lineWidth = lw; g.strokeRect(4, 8, w - 8, h - 16); g.beginPath(); for (let x = 0; x <= w; x += 4) g.lineTo(x, h * .7 + Math.sin(x / 11) * 6); g.stroke();
-    g.beginPath(); for (let x = 16; x < w - 10; x += 11){ const t = r(); g.moveTo(x, h - 22); g.lineTo(x, 22 + t * 30); if (t > .6){ g.moveTo(x, h - 22); g.lineTo(x + 9, h - 22); } if (t < .2){ g.moveTo(x + 5, 34); g.arc(x, 34, 5, 0, 7); } } g.stroke(); g.restore(); };
-  const s0 = sd; stroke(0, 0, 'rgba(70,55,38,.9)', 3); sd = s0; stroke(-1.5, -1.5, 'rgba(255,248,230,.7)', 2); }));
+const getInscription = () => insTexG || (insTexG = canvasTex(2048, 200, (g, w, h) => { g.fillStyle = '#d6c9a8'; g.fillRect(0, 0, w, h); let sd = 9; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
+  // a thuluth-like rhythm (review b: the first band read as tick marks): tall shafts with hooked tops, deep bowls and swashes along a baseline, over a scroll ground
+  const base = h * .72, draw = (c, lw, dx, dy) => { g.save(); g.translate(dx, dy); g.strokeStyle = c; g.lineCap = 'round'; g.strokeRect(6, 8, w - 12, h - 16);
+    g.lineWidth = lw * .5; g.beginPath(); for (let x = 0; x <= w; x += 3) g.lineTo(x, h * .45 + Math.sin(x / 14) * 10); g.stroke();
+    for (let x = 0; x < w; x += 28){ g.beginPath(); g.arc(x + 14, h * .45 + Math.sin((x + 14) / 14) * 10 - 9, 5, 0, 7); g.stroke(); }
+    g.lineWidth = lw; let x = 24; while (x < w - 40){ const t = r(); g.beginPath();
+      if (t < .35){ g.moveTo(x, base); g.lineTo(x, 30 + r() * 20); g.quadraticCurveTo(x, 18, x + 9, 22); x += 16; }                         // alif / lam shaft with a hooked top
+      else if (t < .6){ const bw = 30 + r() * 30; g.moveTo(x, base - 18); g.quadraticCurveTo(x, base + 22, x + bw / 2, base + 22); g.quadraticCurveTo(x + bw, base + 22, x + bw, base - 6); x += bw + 8; }   // deep bowl
+      else if (t < .8){ g.moveTo(x, base); g.bezierCurveTo(x + 10, base - 30, x + 30, base - 30, x + 40, base); g.lineTo(x + 70, base); x += 74; }      // swash along the line
+      else { g.arc(x + 8, base - 14, 9, 0, 7); g.moveTo(x + 17, base - 14); g.lineTo(x + 17, base); x += 26; }                                 // loop (mim / waw)
+      g.stroke(); if (r() < .3){ g.beginPath(); g.arc(x - 6, 26 + r() * 10, 3, 0, 7); g.stroke(); } }
+    g.restore(); };
+  const s0 = sd; draw('rgba(70,55,38,.9)', 5, 0, 0); sd = s0; draw('rgba(255,248,230,.65)', 3, -2, -2); }));
 
 
 // ---- sahn and iwan detail from Coste's colour plate XXV and the photographs ----
@@ -492,13 +504,13 @@ function buildFountain(d){
   oct(F.roof_r, F.column_top, F.column_top + .45, wood); oct(F.roof_r - .5, F.column_top + .45, F.roof_top + .1, marble);       // wooden canopy with eaves
   for (let k = 0; k < 24; k++){ const a = k * Math.PI / 12; at(new THREE.BoxGeometry(.25, .45, .9), wood, (F.roof_r - .45) * Math.cos(a), F.column_top - .2, (F.roof_r - .45) * Math.sin(a), -a); }   // brackets under the eave (plate XXV)
   // an octagonal drum with a pair of arched windows on each face, a gold inscription band, and a pale lilac dome a little more than a hemisphere (plate XXV, by eye, C)
-  const dT = 11.4, dr = 4.4, fd = dr * Math.cos(Math.PI / 8); at(new THREE.CylinderGeometry(dr, dr, dT - (F.roof_top + .1), 8), marble, 0, (dT + F.roof_top + .1) / 2, 0, Math.PI / 8);
+  const dT = 11.4, dr = 4.9, fd = dr * Math.cos(Math.PI / 8); at(new THREE.CylinderGeometry(dr, dr, dT - (F.roof_top + .1), 8), marble, 0, (dT + F.roof_top + .1) / 2, 0, Math.PI / 8);
   const win = new THREE.Shape(archShape(.6, 1.7, .4).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));
   for (let f = 0; f < 8; f++) for (const dx of [-.42, .42]){ const g = new THREE.ShapeGeometry(win), m = new THREE.Mesh(g, dark), ry = f * Math.PI / 4;
     m.rotation.y = ry; const nx = Math.sin(ry), nz = Math.cos(ry), px = Math.cos(ry), pz = -Math.sin(ry);
     m.position.set(F.x + nx * (fd + .03) + px * dx, F.roof_top + .7, F.z + nz * (fd + .03) + pz * dx); scene.add(m); }
-  at(new THREE.CylinderGeometry(4.2, 4.2, .7, 32), gold, 0, dT + .35, 0);                                     // gold inscription band
-  const phiE = Math.PI * .6, Rd = 4.1, dome = at(new THREE.SphereGeometry(Rd, 32, 14, 0, Math.PI * 2, 0, phiE), lilac, 0, dT + .7 - Rd * Math.cos(phiE), 0);
+  at(new THREE.CylinderGeometry(4.75, 4.75, .7, 32), gold, 0, dT + .35, 0);                                     // gold inscription band
+  const phiE = Math.PI * .6, Rd = 4.7, dome = at(new THREE.SphereGeometry(Rd, 32, 14, 0, Math.PI * 2, 0, phiE), lilac, 0, dT + .7 - Rd * Math.cos(phiE), 0);
   dome.scale.y = (F.finial_top - 1.6 - dT - .7) / (Rd * (1 - Math.cos(phiE)));
   dome.position.y = dT + .7 - Rd * Math.cos(phiE) * dome.scale.y;
   at(new THREE.CylinderGeometry(.1, .24, 1.7, 8), marble, 0, F.finial_top - .85, 0); at(new THREE.TorusGeometry(.32, .07, 6, 14, Math.PI * 1.5), gold, 0, F.finial_top - .1, 0, 0);
@@ -725,6 +737,14 @@ const vcMats = new Map();
 let grainTex = null;
 const getGrain = () => grainTex || (grainTex = canvasTex(256, 256, (g, w, h) => { const im = g.createImageData(w, h); let sd = 5; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
   for (let i = 0; i < w * h; i++){ const v = 222 + r() * 33 - (r() < .01 ? 40 : 0); im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = v; im.data[i * 4 + 3] = 255; } g.putImageData(im, 0, 0); }));
+let doorMat = null;                                            // door leaves faced with bronze: nested rectangles and interlaced bands on dark wood (Coste XXIV draws the portal's)
+const getDoorMat = () => doorMat || (doorMat = (() => { const t = canvasTex(256, 512, (g, w, h) => { g.fillStyle = '#3b2a1d'; g.fillRect(0, 0, w, h);
+  const br = (x, y, ww, hh, lw) => { g.strokeStyle = '#a8843f'; g.lineWidth = lw; g.strokeRect(x, y, ww, hh); g.strokeStyle = 'rgba(255,230,160,.5)'; g.lineWidth = 1; g.strokeRect(x - 1, y - 1, ww, hh); };
+  br(8, 8, w - 16, h - 16, 6);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++){ const x = 20 + c * (w - 40) / 2, y = 20 + r * (h - 40) / 4, ww = (w - 40) / 2 - 8, hh = (h - 40) / 4 - 8;
+    br(x, y, ww, hh, 4); br(x + 14, y + 14, ww - 28, hh - 28, 3); g.fillStyle = '#b8954a'; g.beginPath(); g.arc(x + ww / 2, y + hh / 2, 8, 0, 7); g.fill();
+    for (const [px, py] of [[x, y], [x + ww, y], [x, y + hh], [x + ww, y + hh]]){ g.beginPath(); g.arc(px, py, 4, 0, 7); g.fill(); } } });
+  t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return mk({color: 0xffffff, roughness: .5, metalness: .2, side: THREE.DoubleSide, map: t}); })());
 let grilleMat = null;                                          // stucco window grille: a light lattice on a dark ground (shared by every grilled window)
 const getGrille = () => grilleMat || (grilleMat = mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#1f2630'; g.fillRect(0, 0, w, h);
   g.strokeStyle = '#c9bb98'; g.lineWidth = 5; for (let i = -w; i < 2 * w; i += 32){ g.beginPath(); g.moveTo(i, 0); g.lineTo(i + h, h); g.stroke(); g.beginPath(); g.moveTo(i + h, 0); g.lineTo(i, h); g.stroke(); }
@@ -891,7 +911,8 @@ function buildPortal(d){
     for (let k = 0; k < nb; k++) box(lw, .55, .22, k % 2 ? cream : red, (k - (nb - 1) / 2) * lw, ly, -T + .42);
     const lh = P.door_top - P.platform; for (const sd of [-1, 1]){                                         // two leaves, each with three panels and studs
       const lz = -T + .5 + (P.door_w / 2) / 2;                                                                  // the leaves stand open against the sides of the recess
-      for (let r = 0; r < 3; r++) box(.1, lh / 3 - .35, P.door_w / 2 - .35, wood, sd * (P.door_w / 2 + .15), P.platform + .25 + r * lh / 3, lz);
+      if (LOW){ for (let r = 0; r < 3; r++) box(.1, lh / 3 - .35, P.door_w / 2 - .35, wood, sd * (P.door_w / 2 + .15), P.platform + .25 + r * lh / 3, lz); }
+      else { const leaf = box(.12, lh - .3, P.door_w / 2 - .1, getDoorMat(), sd * (P.door_w / 2 + .15), P.platform + .15, lz); }   // one leaf, faced with geometric bronze panels (Coste XXIV)
       for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.06, .14, .14, stud, sd * (P.door_w / 2 + .08), P.platform + .6 + r * lh / 4.3, lz + (c ? .6 : -.6)); }
     const wg = new THREE.Shape(archShape(.95, 2.6, .7).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));   // windows either side of the door, under the hood
     for (const sd of [-1, 1]) for (const dy of [0]){ const m = new THREE.Mesh(new THREE.ShapeGeometry(wg), dark); m.position.set(sd * (P.recess_w / 2 - 1.3), P.door_top + 1.0 + dy, -T + .42); m.updateMatrix(); m.applyMatrix4(G); scene.add(m); } }
@@ -919,14 +940,15 @@ function buildPortal(d){
     const ins = canvasTex(1024, 96, (g, w, h) => { g.fillStyle = '#d6c9a8'; g.fillRect(0, 0, w, h); carve(g, () => { g.strokeRect(6, 6, w - 12, h - 12);
       g.beginPath(); for (let x = 30; x < w - 30; x += 22){ const t = (x * 7) % 5; g.moveTo(x, h - 24); g.lineTo(x, 24 + t * 6); if (t > 2){ g.moveTo(x, h - 24); g.lineTo(x + 14, h - 24); } if (t === 1){ g.moveTo(x - 6, 40); g.arc(x, 40, 6, Math.PI, 0); } } g.stroke(); }); });
     ins.wrapS = ins.wrapT = THREE.ClampToEdgeWrapping;
-    put(new THREE.PlaneGeometry(W - .4, 2.0), mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: ins, bumpMap: ins, bumpScale: 2}), 0, P.cornice_y - 1.25, .32);   // inscription band (Coste XXIV: Kufic-style lettering under the cornice)
+    { const ig = new THREE.PlaneGeometry(W - .4, 2.0), uv = ig.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * (W - .4) / 10);
+      const it = getInscription(); put(ig, mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: it, bumpMap: it, bumpScale: 2}), 0, P.cornice_y - 1.25, .32); }   // inscription band (Coste XXIV: Kufic-style lettering under the cornice)
     const cor = nicheTex.clone(); cor.needsUpdate = true; cor.repeat.set((W + 4) / 1.6, 1);
     const corM = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: cor});
     [0.4, 0.8, 1.2].forEach((pr, i) => put(new THREE.PlaneGeometry(W + 2 * pr + 2.0, ch), corM, 0, P.cornice_y + i * ch + ch / 2, pr + .02));       // muqarnas cells on the cornice tiers
     // the half-dome: tiers of concave cells narrowing upward (an elliptical half-cylinder per tier, squeezed to the recess depth), then a ribbed cap
     const hc = nicheTex.clone(); hc.needsUpdate = true; hc.repeat.set(6, 1); const hcM = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: hc});
     const tiers = 12, hy0 = P.hood_y0, hy1 = P.hood_y1, rr0 = P.recess_w / 2 - .25;
-    for (let i = 0; i < tiers; i++){ const r = rr0 * (1 - .82 * i / tiers), h = (hy1 - hy0) / tiers;
+    for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))), h = (hy1 - hy0) / tiers;      // a curved half-dome profile (review b: the linear taper read as a cone)
       const m = put(new THREE.CylinderGeometry(r, r, h, 24, 1, true, Math.PI / 2, Math.PI), hcM, 0, hy0 + (i + .5) * h, -.05); m.scale.z = (T - .25) / rr0; }     // axis on the recess face, so the cells curve back into the recess
     const cap = put(new THREE.SphereGeometry(rr0 * .18 + .4, 16, 8, Math.PI / 2, Math.PI, 0, Math.PI / 2), stoneA, 0, hy1, -.05); cap.scale.z = (T - .25) / rr0;
     const sp = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#d9cdb0'; g.fillRect(0, 0, w, h); carve(g, () => { for (let k = 0; k < 9; k++){ g.beginPath(); const cx = (k % 3 + .5) * w / 3, cy = (Math.floor(k / 3) + .5) * h / 3;
@@ -981,8 +1003,9 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const D = d.dome, rise = D.crown - D.spring, r0 = D.ring_radius;
   const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
   const prof = [];
-  for (let i = 0; i <= 24; i++){ const t = th * i/24, yy = R*Math.sin(t), bulge = 1 + .07 * Math.sin(Math.PI * Math.min(1, yy / (rise * .75)));   // a slight bulge in the lower part, as photographed (C)
-    prof.push(new THREE.Vector2(Math.max((c + R*Math.cos(t)) * bulge, 0.001), yy)); }
+  // a full, rounded dome (review b: the pointed profile read as small and steep): a superellipse with a bulge in its lower third and a slight point (C)
+  const domeR = yy => { const q = Math.min(1, yy / rise); return r0 * Math.pow(Math.max(0, 1 - Math.pow(q, 2.3)), 1 / 2.3) * (1 + .1 * Math.sin(Math.PI * Math.min(1, q / .7))) * (1 - .12 * q * q); };
+  for (let i = 0; i <= 28; i++){ const yy = rise * i / 28; prof.push(new THREE.Vector2(Math.max(domeR(yy), 0.001), yy)); }
   const domeGeo = new THREE.LatheGeometry(prof, LOW ? 48 : 96);
   { // vertical ribs as on the photographed dome: modulate the radius round the axis, fading out toward the crown (12 ribs in low mode, 24 otherwise)
     const pos = domeGeo.attributes.position, nRib = LOW ? 12 : 24, H = D.crown - D.spring;
@@ -993,10 +1016,12 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   dome.position.set(D.cx, D.spring, D.cz);
   { // dome base windows: a ring of pointed openings just above the spring (Coste XXI shows the lower dome pierced; count and size by eye, C)
     const dk = flat(0x2c3442, THREE.DoubleSide), win = new THREE.ShapeGeometry(new THREE.Shape(archShape(1.0, 3.0, .7).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), ny = LOW ? 8 : 16, y = 1.9;
-    const rad = (c + Math.sqrt(Math.max(0, R * R - (y + 1.5) * (y + 1.5)))) * (1 + .07 * Math.sin(Math.PI * Math.min(1, (y + 1.5) / (rise * .75))));
+    const rad = domeR(y + 1.5);
     for (let k = 0; k < ny; k++){ const a = (k + .5) / ny * Math.PI * 2, w = add(new THREE.Mesh(win, dk)); w.position.set(D.cx + (rad + .4) * Math.cos(a), D.spring + y, D.cz + (rad + .4) * Math.sin(a)); w.rotation.y = Math.PI / 2 - a; } }
-  const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
+  const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.09, .2, D.finial_top - D.crown, 8), stone));       // a slender rod with a ball and a crescent (not a spike)
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
+  { const b = add(new THREE.Mesh(new THREE.SphereGeometry(.55, 12, 8), stone)); b.position.set(D.cx, D.crown + (D.finial_top - D.crown) * .45, D.cz);
+    const cr = add(new THREE.Mesh(new THREE.TorusGeometry(.55, .1, 6, 16, Math.PI * 1.4), stone)); cr.position.set(D.cx, D.finial_top - .3, D.cz); cr.rotation.z = Math.PI * .8; }
   { // drum base: a moulded ring and a ring of small domed buttress turrets round the dome (Coste XXVI, photographs of 2008; count by eye, C), replacing the spikes
     const cr = flat(0xd4c9ad, THREE.DoubleSide), br = add(new THREE.Mesh(new THREE.CylinderGeometry(r0 + .55, r0 + .55, 1.0, LOW ? 24 : 40), cr)); br.position.set(D.cx, D.spring + .5, D.cz);
     const nT = LOW ? 8 : 16, tb = new THREE.CylinderGeometry(.7, .85, 2.6, 8), tc = new THREE.SphereGeometry(.78, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2);
@@ -1012,7 +1037,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const bandTex = canvasTex(64, 128, (g, w, h) => { for (let i = 0; i < 4; i++){ g.fillStyle = i % 2 ? '#c9b994' : '#e3d7ba'; g.fillRect(0, i * h / 4, w, h / 4); }
     g.fillStyle = 'rgba(80,60,40,.35)'; for (let i = 0; i < 4; i++) g.fillRect(0, i * h / 4, w, 2); for (let i = 0; i < 4; i++) g.fillRect((i % 2) * w / 2, i * h / 4, 2, h / 4); });   // banded courses, 0.3 m each
   bandTex.repeat.set(1 / .6, 1 / 1.2);
-  const bandMat = LOW ? stone : mk({color: 0xffffff, roughness: .9, map: bandTex});
+  const bandMat = LOW ? stone : mk({color: 0xffffff, roughness: .9, map: bandTex, flatShading: true});      // flat shading: the octagonal faces read as faces
   const nicheM = LOW ? cream : (() => { const t = nicheTex.clone(); t.needsUpdate = true; t.repeat.set(1 / 1.6, 1 / 1.6); return mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: t}); })();
   const cyl = (x, z, rt, rb, y0, y1, n, mat, rot = 0, open = false) => { const h = y1 - y0, g = mUV(new THREE.CylinderGeometry(rt, rb, h, n, 1, open), 2 * Math.PI * Math.max(rt, rb), h);
     const m = add(new THREE.Mesh(g, mat)); m.position.set(x, (y0 + y1) / 2, z); m.rotation.y = rot; return m; };

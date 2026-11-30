@@ -98,3 +98,8 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   walls (2008 photograph). Qibla wall repainted at twice the resolution, in muted marbles with veining, gold scrollwork in
   the mihrab and ablaq voussoirs. Part 2 after this pass: 72/168 (the smooth plaster the photograph shows counts as flatter
   than ashlar). Part 4: phone proxy 2.48 s, TBT 121 ms, 38.1 fps. glb 10.0 MB (check raised to 12 MB).
+- 1 Dec, review b (after passes 1-3): likeness 3-5 (mean 4.25, was 3.9), detail 2-4 (mean 3.00, was 2.25); edge overlap mean 0.46. `likeness/review_2026-12-01b.json`.
+- 1 Dec, pass 4 (from review b): one warm buff limestone for the whole building; a fuller, rounder dome (superellipse with a
+  lower bulge) with a slender rod, ball and crescent instead of the spike; flat-shaded octagonal minaret shafts; a larger
+  fountain drum and dome; muted, finer sahn marble with grain and veining; a curved muqarnas half-dome in the portal; a
+  thuluth-like calligraphy band shared by the portal and the iwans; bronze-faced door leaves with geometric panels.
