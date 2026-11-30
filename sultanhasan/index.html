@@ -62,6 +62,7 @@ let pr = Math.min(devicePixelRatio, LOW ? 1.0 : 2); const prMax = pr;       // a
 renderer.setPixelRatio(pr);
 renderer.setSize(innerWidth, innerHeight);
 renderer.shadowMap.enabled = !LOW;               // low mode: no shadow pass at all
+if (!LOW){ renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .78; renderer.shadowMap.type = THREE.PCFSoftShadowMap; }   // lighting pass: filmic tone mapping and soft shadow edges (high mode)
 renderer.shadowMap.autoUpdate = false;     // the scene is static: redraw the shadow map only when something changes
 let dirty = true;                          // render on demand: only when the view or a toggle changed
 const touch = () => { dirty = true; };
@@ -78,12 +79,29 @@ camera.position.set(-150, 85, 150);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(15, 20, 0); controls.maxPolarAngle = Math.PI/2 - 0.02;
 
-scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8470, 0.9));
-const sun = new THREE.DirectionalLight(0xfff2dc, 2.2);
-sun.position.set(-90, 170, 70); sun.castShadow = !LOW;
-Object.assign(sun.shadow.camera, {left:-120,right:120,top:120,bottom:-120,near:10,far:450});
-sun.shadow.mapSize.set(2048, 2048);
+const hemi = new THREE.HemisphereLight(0xffffff, 0x8a8470, LOW ? 0.9 : 0.45); scene.add(hemi);
+const sun = new THREE.DirectionalLight(LOW ? 0xfff2dc : 0xffe0b8, LOW ? 2.2 : 2.7);       // high mode: a warmer, lower afternoon sun
+if (LOW) sun.position.set(-90, 170, 70); else sun.position.set(-130, 120, 95);
+sun.castShadow = !LOW;
+Object.assign(sun.shadow.camera, {left:-120,right:120,top:120,bottom:-120,near:10,far:480});
+sun.shadow.mapSize.set(LOW ? 1024 : 4096, LOW ? 1024 : 4096); sun.shadow.bias = -0.0003; sun.shadow.normalBias = .04; sun.shadow.radius = 3;
 scene.add(sun);
+// high mode: a painted sky dome (zenith blue to a pale warm Cairo haze at the horizon) that also lights the scene as an environment map,
+// and a matching haze for distance (core three.js only: PMREMGenerator from a small sky scene)
+if (!LOW){
+  const skyMat = new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false, uniforms: {top: {value: new THREE.Color(0x8fb0cf)}, mid: {value: new THREE.Color(0xd8d6cd)}, bot: {value: new THREE.Color(0xc9b99a)}},
+    vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: 'uniform vec3 top, mid, bot; varying vec3 vP; void main(){ float h = vP.y; vec3 c = h > 0. ? mix(mid, top, pow(clamp(h * 1.6, 0., 1.), .7)) : mix(mid, bot, clamp(-h * 4., 0., 1.)); gl_FragColor = vec4(c, 1.); }'});
+  const skyDome = new THREE.Mesh(new THREE.SphereGeometry(2200, 32, 16), skyMat); skyDome.userData.keep = true; skyDome.frustumCulled = false; scene.add(skyDome);
+  scene.background = null; scene.fog = new THREE.Fog(0xd8d6cd, 260, 1500);
+  const envScene = new THREE.Scene(); envScene.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), skyMat.clone()));
+  const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(envScene, .04).texture; scene.environmentIntensity = .4; pmrem.dispose();
+}
+// weathering for the stone materials (high mode): darker grime in the lowest 4 m, a little darker again in the first metre, by world height
+const weather = m => { if (LOW || !m || m.userData.weathered) return m; m.userData.weathered = true;
+  m.onBeforeCompile = sh => { sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vWY;').replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWY = (modelMatrix * vec4(transformed, 1.0)).y;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vWY;').replace('#include <map_fragment>', '#include <map_fragment>\ndiffuseColor.rgb *= mix(.72, 1., smoothstep(0., 4.5, vWY)) * mix(.9, 1., smoothstep(0., 1., vWY));'); };
+  m.customProgramCacheKey = () => 'weathered'; return m; };
 
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(1800, 1800),
   mk({color:0xd9cfb8, roughness:1}));
@@ -158,6 +176,7 @@ const beamTexFn = () => { const t = canvasTex(256, 256, (g, w, h) => { g.fillSty
 const COL = {roofs:0xc9bfac, court:0xc6bba6, portal:0xb5714f, mausoleum:0xc8bda8};      // one warm buff limestone for the whole building (review b: the mausoleum read darker than the flanks)      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})})]));
+for (const m of Object.values(mats)) weather(m);
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
 const domeMat = mk({color:0xf3ecdc, roughness:.95, side:THREE.DoubleSide});      // pale (review d: the dome read as dark)
 

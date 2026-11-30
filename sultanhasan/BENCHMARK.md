@@ -164,3 +164,9 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   rising 5.5 m from the roof with its corners chamfered into the octagon; the mausoleum dome smooth, pale and full (no point,
   a slight bulge).
 - 1 Dec, review k (two runs, after the stockier minarets): run a 5.00 / 3.25, run b 5.00 / 3.25. Both now call the thicker minarets squat, where reviews i and j called them too thin: the minaret radii are set halfway back (3.8 m and 2.85 m), the square bases kept. Likeness has held at about 5 for seven rounds.
+
+## The user's seven steps (1 Dec: "do all those steps")
+1. Lighting and rendering (high mode; core three.js only, no downloaded add-ons): ACES filmic tone mapping, a warmer and lower
+   afternoon sun with 4096 px soft shadows, a painted sky dome (zenith blue to a pale warm haze) that also lights the scene as
+   a PMREM environment map, a matching distance haze, and grime in the lowest 4.5 m of every stone wall by world height.
+   Screen-space ambient occlusion needs three.js post-processing add-ons that are not vendored here: not done.
