@@ -12,11 +12,18 @@ near = lambda a, b, tol: abs(a - b) <= tol
 polys = [Polygon(p['outer'], p['holes']) for p in d['pieces']]
 check('all wall pieces valid', all(p.is_valid for p in polys), f"{sum(not p.is_valid for p in polys)} invalid of {len(polys)}")
 check('no sliver pieces (< 0.5 m2)', all(p.area >= 0.5 for p in polys), f"smallest {min(p.area for p in polys):.2f} m2")
+walls_for_portal = unary_union([p.buffer(0) for p in polys])
 tiers = {t['id']: t for t in d['tiers']}
 heights = {p['tier']: p['h'] for p in d['pieces']}
-for tid, (h, tol) in {'roofs': (31.0, 0.5), 'court': (36.0, 0.5), 'portal': (39.4, 0.5)}.items():
+for tid, (h, tol) in {'roofs': (31.0, 0.5), 'court': (36.0, 0.5)}.items():
     check(f'tier {tid} height {h} m (Coste)', tid in heights and near(heights[tid], h, tol), f"model {heights.get(tid)}")
 check('every wall piece sits in a known tier', set(heights) <= set(tiers), str(sorted(heights)))
+# portal against Coste XXIV
+Po = d['portal']
+check('portal screen 25.8 m wide, cornice 29.3 m (Coste XXIV)', near(Po['screen_w'], 25.8, 0.1) and near(Po['cornice_w'], 29.3, 0.1), f"{Po['screen_w']}, {Po['cornice_w']}")
+check('portal cornice top 39.4 m, cresting 41.4 m (Coste XXIV)', near(Po['cornice_top'], 39.4, 0.1) and near(Po['cresting_top'], 41.4, 0.1), f"{Po['cornice_top']}, {Po['cresting_top']}")
+check('portal platform 5.6 m above the street line (Coste XXIV)', near(Po['platform'], 5.6, 0.1), str(Po['platform']))
+check('portal stands on the entrance mass (a wall within 12 m behind it)', walls_for_portal.distance(Point(Po['c'][0], Po['c'][1])) < 12, '')
 # mausoleum, dome, minaret against Coste XXI/XXII
 M = d['mausoleum']
 check('chamber clear width 20.7 m (Coste XXII)', near(2 * M['inner'], 20.7, 0.1), f"{2 * M['inner']:.2f}")
@@ -61,6 +68,19 @@ check('roof top <= wall tops (no z-fight, no overshoot)', d['roof']['top'] <= mi
 # every material/confidence field present
 check('every tier carries confidence and source', all(t.get('confidence') and t.get('source') for t in d['tiers']), '')
 check('walls3d.json under 120 KB', os.path.getsize('walls3d.json') < 120_000, f"{os.path.getsize('walls3d.json') / 1000:.0f} KB")
+# exported model (model/sultanhasan.glb, written by tools/export_glb.mjs)
+import struct
+if os.path.exists('model/sultanhasan.glb'):
+    g = open('model/sultanhasan.glb', 'rb').read(); magic, ver, tot = struct.unpack('<4sII', g[:12]); cl, _ = struct.unpack('<I4s', g[12:20]); gj = json.loads(g[20:20 + cl])
+    check('glb is valid glTF 2 and its length field matches', magic == b'glTF' and ver == 2 and tot == len(g), f"{magic} v{ver}, {len(g)} bytes")
+    acc = gj['accessors']; mn = [1e9] * 3; mx = [-1e9] * 3; tris = 0
+    for m in gj['meshes']:
+        for pr in m['primitives']:
+            a = acc[pr['attributes']['POSITION']]; tris += a['count'] // 3
+    check('glb under 4 MB and 30,000 triangles', len(g) < 4_000_000 and tris < 30000, f"{len(g) / 1e6:.1f} MB, {tris} triangles")
+    check('glb carries one embedded texture and at most 30 materials', len(gj.get('images', [])) == 1 and len(gj['materials']) <= 30, f"{len(gj.get('images', []))} images, {len(gj['materials'])} materials")
+else:
+    check('glb exists (run tools/export_glb.mjs)', False, 'model/sultanhasan.glb missing')
 w = max(len(r[0]) for r in rows)
 for n, ok, det in rows: print(('PASS ' if ok else 'FAIL ') + n.ljust(w + 1) + det)
 fails = [r for r in rows if not r[1]]

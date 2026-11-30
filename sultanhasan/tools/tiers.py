@@ -8,7 +8,6 @@ from shapely.ops import unary_union
 d = json.load(open('walls.json'))
 TIERS = [  # priority order; later 'rest' takes whatever is left
   dict(id='mausoleum', h=40.0, zone=box(43.6, -14, 71.6, 14.8),   conf='A-', src='Coste XXI/XXII: wall top / dome springing about 40 m above slab base (about 37.5 above the floor)'),
-  dict(id='portal',    h=39.4, zone=box(-47, -52, -33, -37), conf='B',  src='Coste XXIV: cornice top about 39.4 m above the drawing base line (cresting tips 41.4); datum link to XXI not established; zone placed by eye'),
   dict(id='court',     h=36.0, zone=box(-23, -21, 22, 21),  conf='B',  src='Coste XXI: iwan front wall top about 35.6 m; zone = ring around the sahn, by eye'),
   dict(id='roofs',     h=31.0, zone=None,                   conf='A-', src='Coste XXI: madrasa/corridor roofs and street wall about 30-32 m'),
 ]
@@ -51,6 +50,9 @@ pieces = [p for p in pieces if p['tier'] != 'mausoleum']   # replaced by the par
 out = dict(units='metres', axes=d['axes'], north_bearing_of_plan_up_deg=d['north_bearing_of_plan_up_deg'],
   tiers=[dict(id=t['id'], height=t['h'], confidence=t['conf'], source=t['src']) for t in TIERS],
   pieces=pieces,
+  portal=dict(c=[-40.2, -43.0], n=[0.447, -0.894], front=5.0, screen_w=25.8, cornice_w=29.3, thick=3.0, platform=5.6, recess_w=10.2, recess_apex=33.5,
+              cornice_y=35.2, cornice_top=39.4, cresting_top=41.4, hood_y0=21.0, hood_y1=31.4, door_w=5.4, door_top=15.4, band_y=19.7,
+              conf='B', src='Coste XXIV (widths, heights above the street base line); position and orientation from the 1908 plan porch (key 1) and the street direction, about +/-2 m: confidence C for placement'),
   mausoleum=dict(cx=57.6, cz=0.4, outer=14.0, inner=10.35, floor=2.6, block_top=34.5,
                  drum_inner=11.4, drum_outer=13.4, drum_top=40.0, sill=34.6, win_top=38.3, pinnacle_top=44.0,
                  hood_y0=19.7, hood_y1=28.0, hood_leg0=2.9, hood_leg1=8.7,
