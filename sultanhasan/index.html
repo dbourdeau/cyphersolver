@@ -554,17 +554,22 @@ function buildFountain(d){
 // Painted on a canvas (62 px/m across, 51 px/m up): polychrome marble dado, carved Kufic inscription band, window grilles, a round window,
 // the gold-framed mihrab with its shell hood, and two door openings (the left one is cut out so the tomb chamber shows through).
 function buildQiblaWall(d){
-  const Mz = d.mausoleum, fl = d.floor, WM = 20.6, HM = 17.6, PW = LOW ? 1024 : 2048, PH = LOW ? 900 : 1750, sx = PW / WM, sy = PH / HM;
+  const QI = d.iwans.find(i => i.id === 'qibla'), Mz = d.mausoleum, fl = d.floor, WM = 20.6, HM = QI.apex - d.floor, PW = LOW ? 768 : 1536, PH = Math.round(PW * HM / WM), sx = PW / WM, sy = PH / HM;
   const U = u => (u + WM / 2) * sx, Y = y => PH - y * sy;                 // wall metres (u across, y above the floor) -> canvas pixels
   let seed = 11; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
   const tex = canvasTex(PW, PH, (g) => {
     g.fillStyle = '#cbb88e'; g.fillRect(0, 0, PW, PH);
     for (let i = 0; i < 700; i++){ g.fillStyle = `rgba(${90 + rnd() * 40 | 0},${70 + rnd() * 30 | 0},${40 + rnd() * 20 | 0},${.04 + rnd() * .05})`; g.fillRect(rnd() * PW, rnd() * PH, 8 + rnd() * 40, 6 + rnd() * 30); }
     // dado: vertical marble panels in cream, red, blue-grey, ochre and grey, with white borders and a row of small arched panels at the foot
-    const cols = ['#d9d1bf', '#9c6a5a', '#8a8f94', '#b9a27a', '#6f746f', '#e6dfcf', '#7d5e50'];     // muted marbles, as in the 1999 photograph
+    const cols = ['#d9d1bf', '#8c4a3e', '#7f868c', '#b9a27a', '#3f4a44', '#e6dfcf', '#6d4a3e', '#a7a29a'];     // muted marbles with deeper reds and a green-black (review h)     // muted marbles, as in the 1999 photograph
     let x = 0, k = 0; while (x < WM){ const w = [.6, .3, .8, .25, .6, .4, .35][k % 7]; const x0 = U(x - WM / 2), ww = Math.min(w, WM - x) * sx;
       g.fillStyle = '#efeadc'; g.fillRect(x0, Y(8.2), ww, 8.2 * sy); g.fillStyle = cols[(k * 3 + (k >> 1)) % cols.length]; g.fillRect(x0 + 3, Y(8.0), ww - 6, (8.0 - 2.7) * sy);
       g.fillStyle = cols[(k * 5 + 2) % cols.length]; g.fillRect(x0 + 8, Y(7.6), ww - 16, (7.6 - 3.1) * sy);
+      g.strokeStyle = '#efeadc'; g.lineWidth = 2; g.strokeRect(x0 + 13, Y(7.3), ww - 26, (7.3 - 3.4) * sy);                       // a fine inner border (review h: finer, richer panelling)
+      if (k % 3 === 1 && ww > 30){ const cx = x0 + ww / 2, cy = Y(5.4), rr = Math.min(ww * .32, .5 * sy); g.fillStyle = '#efeadc'; g.beginPath(); g.arc(cx, cy, rr, 0, 7); g.fill();
+        g.fillStyle = cols[(k + 3) % cols.length]; g.beginPath(); g.arc(cx, cy, rr * .7, 0, 7); g.fill(); g.fillStyle = '#c2a14e'; g.beginPath(); g.arc(cx, cy, rr * .25, 0, 7); g.fill(); }   // inlaid roundel
+      if (k % 3 === 2 && ww > 20){ const cx = x0 + ww / 2, cy = Y(6.6), rr = ww * .36; g.fillStyle = '#e8e1cf'; g.beginPath(); g.moveTo(cx, cy - rr * 1.6); g.lineTo(cx + rr, cy); g.lineTo(cx, cy + rr * 1.6); g.lineTo(cx - rr, cy); g.closePath(); g.fill();
+        g.fillStyle = '#6a3f36'; g.beginPath(); g.moveTo(cx, cy - rr); g.lineTo(cx + rr * .6, cy); g.lineTo(cx, cy + rr); g.lineTo(cx - rr * .6, cy); g.closePath(); g.fill(); }           // inlaid lozenge
       g.strokeStyle = 'rgba(255,255,255,.25)'; g.lineWidth = 1; for (let v = 0; v < 3; v++){ g.beginPath(); let vx = x0 + rnd() * ww, vy = Y(8.0); g.moveTo(vx, vy); for (let t = 0; t < 12; t++){ vx += (rnd() - .5) * ww * .3; vy += 5.3 * sy / 12; g.lineTo(vx, vy); } g.stroke(); }   // veining
       x += w; k++; }
     for (let a = 0; a < 14; a++){ const cx = U(-WM / 2 + .75 + a * 1.45), w = 1.1 * sx; g.fillStyle = '#efeadc'; g.fillRect(cx - w / 2 - 3, Y(2.6), w + 6, 2.6 * sy);
@@ -574,7 +579,7 @@ function buildQiblaWall(d){
     // carved inscription band (a Kufic-like rhythm of tall letters over a scroll)
     g.fillStyle = '#d8c89f'; g.fillRect(0, Y(10.5), PW, 2.2 * sy); g.strokeStyle = '#8a7650'; g.lineWidth = 2; g.beginPath();
     for (let px = 0; px <= PW; px += 4){ const py = Y(8.9) + Math.sin(px / 9) * 5; px ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke();
-    g.fillStyle = '#6b5a3c'; for (let px = 6; px < PW - 6; px += 9 * PW / 1024){ const hh = (.9 + rnd() * 1.0) * sy, ww = (3 + rnd() * 3) * PW / 1024; g.fillRect(px, Y(8.6) - hh, ww, hh); if (rnd() < .3){ g.beginPath(); g.arc(px + 8, Y(9.9), 5, 0, 6.28); g.fill(); } }
+    { const ins = getInscription().image, segW = 10 * sx; for (let px = 0; px < PW; px += segW) g.drawImage(ins, px, Y(10.5), segW, 2.2 * sy); }   // the same carved thuluth band as the iwan walls (review h: tick marks)
     g.fillStyle = '#5b4a30'; g.fillRect(0, Y(10.55), PW, 4);
     // window pairs with stucco grilles, and the round window
     const grille = (x0, y0, w, h) => { g.fillStyle = '#2b2f38'; g.fillRect(x0, y0, w, h); g.strokeStyle = '#7a6f58'; g.lineWidth = 1.5; for (let i = 0; i < w; i += 7){ g.beginPath(); g.moveTo(x0 + i, y0); g.lineTo(x0 + i, y0 + h); g.stroke(); } for (let j = 0; j < h; j += 7){ g.beginPath(); g.moveTo(x0, y0 + j); g.lineTo(x0 + w, y0 + j); g.stroke(); } };
@@ -600,7 +605,8 @@ function buildQiblaWall(d){
   tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;   // JPEG: the cleared door area now lies over a real opening, so no alpha is needed
   const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5});
   // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab); the tomb door is a real opening (BENCHMARK part 1)
-  const wsh = new THREE.Shape([[-WM / 2, -HM / 2], [WM / 2, -HM / 2], [WM / 2, HM / 2], [-WM / 2, HM / 2]].map(([u, v]) => new THREE.Vector2(u, v)));
+  const qh = WM / 2, qR = .75 * QI.w, qsp = QI.apex - qR, qa = archPts(qh, qR, qsp, 24);       // the outline of the iwan's arch, so the wall fills it exactly
+  const wsh = new THREE.Shape([[-qh, fl], [qh, fl], ...qa, ...qa.slice(0, -1).reverse().map(([u, y]) => [-u, y])].map(([u, y]) => new THREE.Vector2(u, y - fl - HM / 2)));
   wsh.holes.push(new THREE.Path([[-8.1, -HM / 2], [-8.1, 6.6 - HM / 2], [-5.5, 6.6 - HM / 2], [-5.5, -HM / 2]].map(([u, v]) => new THREE.Vector2(u, v))));
   const wg = new THREE.ShapeGeometry(wsh), wp = wg.attributes.position, wuv = wg.attributes.uv;
   for (let i = 0; i < wp.count; i++) wuv.setXY(i, (wp.getX(i) + WM / 2) / WM, (wp.getY(i) + HM / 2) / HM);
@@ -611,7 +617,7 @@ function buildQiblaWall(d){
     [[41.57, 41.92, fl + .23], [41.92, 42.27, fl + .47], [42.27, 43.75, Mz.floor]].forEach(([x0, x1, h]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, h, 2.6), st); m.position.set((x0 + x1) / 2, h / 2, z0); scene.add(m); }); }
   // the minbar (review b; 1999 photograph): a tall stone stair rising toward the wall to the right of the mihrab, its sides carved with geometric
   // interlace, a balustrade, a doorway at the foot and a kiosk of four colonnettes under a bulbous canopy at the top (sizes by eye, C)
-  const stoneM = flat(0xd9cfb6, THREE.DoubleSide), zM = Mz.cz + 4.6, xW = x - .05, xs = xW - 6.2, xt = xW - 1.9, top = fl + 4.1;
+  const stoneM = flat(0xb7ad99, THREE.DoubleSide), zM = Mz.cz + 4.6, xW = x - .05, xs = xW - 6.2, xt = xW - 1.9, top = fl + 4.1;
   const latT = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#ddd2b8'; g.fillRect(0, 0, w, h); g.strokeStyle = '#8f7d5c'; g.lineWidth = 4;
     for (let i = -w; i < 2 * w; i += 42){ g.beginPath(); g.moveTo(i, 0); g.lineTo(i + h, h); g.stroke(); g.beginPath(); g.moveTo(i + h, 0); g.lineTo(i, h); g.stroke(); }
     for (let i = 0; i < w; i += 42) for (let j = 0; j < h; j += 42){ g.beginPath(); for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4, r = k % 2 ? 8 : 15; g.lineTo(i + 21 + r * Math.cos(a), j + 21 + r * Math.sin(a)); } g.stroke(); } });
@@ -636,17 +642,24 @@ function buildQiblaWall(d){
     const at = (geo, mat, u, y, o, ry = -Math.PI / 2) => { const m = new THREE.Mesh(geo, mat); m.position.set(X0 - o, y, zc + u); m.rotation.y = ry; scene.add(m); return m; };
     const sur = new THREE.Shape([[-3.3, 0], [3.3, 0], [3.3, 9.4], [-3.3, 9.4]].map(([a, b]) => new THREE.Vector2(a, b)));
     sur.holes.push(new THREE.Path(archShape(3.0, 7.0, 1.5).getPoints(12).map(q => new THREE.Vector2(q.x, q.y + .7))));
-    const surM = mk({color: 0xffffff, roughness: .6, side: THREE.DoubleSide, map: dadoTex}); at(new THREE.ExtrudeGeometry(sur, {depth: out, bevelEnabled: false}), surM, 0, fl, 0);
+    const mihT = canvasTex(512, 728, (g, w, h) => { g.fillStyle = '#b8993e'; g.fillRect(0, 0, w, h);                         // gold ground with geometric polychrome inlay (review h)
+      const cols2 = ['#8c4a3e', '#3f4a44', '#e6dfcf', '#5b6e86', '#c9b48a'];
+      for (let j = 0; j < 14; j++) for (let i = 0; i < 10; i++){ const cx = (i + .5) * w / 10, cy = (j + .5) * h / 14, r = w / 24; g.fillStyle = cols2[(i + j) % cols2.length]; g.beginPath();
+        for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4 + Math.PI / 8, rr = k % 2 ? r * .55 : r; g.lineTo(cx + rr * Math.cos(a), cy + rr * Math.sin(a)); } g.fill();
+        g.strokeStyle = '#efe0a8'; g.lineWidth = 2; g.stroke(); }
+      g.strokeStyle = '#efe0a8'; g.lineWidth = 6; g.strokeRect(10, 10, w - 20, h - 20); g.strokeRect(26, 26, w - 52, h - 52); });
+    mihT.wrapS = mihT.wrapT = THREE.ClampToEdgeWrapping; mihT.repeat.set(1 / 6.6, 1 / 9.4); mihT.offset.set(.5, 0);
+    const surM = mk({color: 0xffffff, roughness: .45, side: THREE.DoubleSide, map: mihT}); at(new THREE.ExtrudeGeometry(sur, {depth: out, bevelEnabled: false}), surM, 0, fl, 0);
     const fr = new THREE.Shape([[-3.5, 0], [3.5, 0], [3.5, 9.6], [-3.5, 9.6]].map(([a, b]) => new THREE.Vector2(a, b))); fr.holes.push(new THREE.Path([[-3.25, .25], [-3.25, 9.35], [3.25, 9.35], [3.25, .25]].map(([a, b]) => new THREE.Vector2(a, b))));
     at(new THREE.ExtrudeGeometry(fr, {depth: out + .08, bevelEnabled: false}), gold, 0, fl, 0);
     const stripes = canvasTex(64, 256, (g, w, h) => { for (let i = 0; i < 8; i++){ g.fillStyle = i % 2 ? '#e9e1cf' : '#6f6a64'; g.fillRect(i * w / 8, 0, w / 8, h); } });
     stripes.repeat.set(3, 1); const niche = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, 4.6, 20, 1, true, 0, Math.PI), mk({color: 0xffffff, roughness: .5, side: THREE.DoubleSide, map: stripes}));
     niche.position.set(X0 - out, fl + .7 + 2.3, zc); niche.rotation.y = 0; niche.scale.x = .8; scene.add(niche);           // the half-cylinder opens toward the iwan (-x) and curves back into the surround
-    const conchT = canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#e3d6b2'; g.fillRect(0, 0, w, h); for (let k = 0; k < 15; k++){ g.fillStyle = k % 2 ? '#c49c55' : '#efe6cf'; g.beginPath(); g.moveTo(w / 2, h); g.arc(w / 2, h, w / 2, Math.PI + k * Math.PI / 15, Math.PI + (k + 1) * Math.PI / 15); g.closePath(); g.fill(); } });
+    const conchT = canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#e3d6b2'; g.fillRect(0, 0, w, h); for (let k = 0; k < 15; k++){ g.fillStyle = k % 2 ? '#9c4a3e' : '#efe6cf'; g.beginPath(); g.moveTo(w / 2, h); g.arc(w / 2, h, w / 2, Math.PI + k * Math.PI / 15, Math.PI + (k + 1) * Math.PI / 15); g.closePath(); g.fill(); } });
     const conch = new THREE.Mesh(new THREE.SphereGeometry(1.5, 20, 10, Math.PI / 2, Math.PI, 0, Math.PI / 2), mk({color: 0xffffff, roughness: .5, side: THREE.DoubleSide, map: conchT}));
     conch.position.set(X0 - out, fl + 5.3, zc); conch.scale.x = .8; scene.add(conch);
-    for (const du of [-1.7, 1.7]){ const c = at(new THREE.CylinderGeometry(.13, .13, 4.4, 10), flat(0x6d6a63, THREE.DoubleSide), du, fl + .7 + 2.2, out + .15, 0);
-      at(new THREE.BoxGeometry(.4, .35, .4), gold, du, fl + 5.1, out + .15, 0); at(new THREE.BoxGeometry(.4, .3, .4), gold, du, fl + .85, out + .15, 0); } }
+    for (const du of [-1.95, -1.6, 1.6, 1.95]){ at(new THREE.CylinderGeometry(.12, .13, 4.4, 12), flat(0x3d4a42, THREE.DoubleSide), du, fl + .7 + 2.2, out + .15, 0);      // paired green-black marble columns (review h)
+      at(new THREE.BoxGeometry(.32, .35, .32), gold, du, fl + 5.1, out + .15, 0); at(new THREE.BoxGeometry(.32, .3, .32), gold, du, fl + .85, out + .15, 0); } }
 }
 
 
@@ -703,17 +716,28 @@ function buildSahnWalls(d){
 }
 // the second small pavilion of plate XXV: a reservoir under a light canopy, near the fountain (position from Coste's plan, key 7: about 4.3 m and 6.6 m from it)
 // the dikka of the qibla iwan: a raised marble platform on columns with a balustrade, for the reciters (2008 photograph; size and place by eye, C)
+// the dikka of the qibla iwan (2008 photograph; review h asked for a heavy stone tribune): square piers at the corners and middles with colonnettes
+// between, keel arches on the long sides, a carved entablature, a solid carved parapet with finials, a stair at one end (sizes by eye, C)
 function buildDikka(d){
-  const fl = d.floor, x = 21.5, z = -.2, L = 7.2, Wd = 3.0, H = 2.8, mar = flat(0xcdc5ae, THREE.DoubleSide), dk = flat(0x8d7a5c, THREE.DoubleSide);
-  const at = (g, m, dx, y, dz) => { const o = new THREE.Mesh(g, m); o.position.set(x + dx, y, z + dz); o.castShadow = true; scene.add(o); return o; };
-  at(new THREE.BoxGeometry(Wd, .35, L), mar, 0, fl + H - .175, 0);                                              // the platform slab
-  at(new THREE.BoxGeometry(Wd + .2, .25, L + .2), dk, 0, fl + H - .45, 0);                                     // carved frieze under it
-  for (const dx of [-Wd / 2 + .2, Wd / 2 - .2]) for (let k = 0; k < 5; k++) at(new THREE.CylinderGeometry(.13, .15, H - .6, 10), mar, dx, fl + (H - .6) / 2, -L / 2 + .2 + k * (L - .4) / 4);
-  for (const dx of [-Wd / 2 + .2, Wd / 2 - .2]) for (let k = 0; k < 5; k++) at(new THREE.BoxGeometry(.4, .3, .4), mar, dx, fl + .15, -L / 2 + .2 + k * (L - .4) / 4);
-  for (let k = 0; k <= 18; k++){ const t = -L / 2 + k * L / 18; for (const dx of [-Wd / 2 + .05, Wd / 2 - .05]) at(new THREE.CylinderGeometry(.05, .05, .7, 6), mar, dx, fl + H + .35, t); }   // balusters
-  for (const dx of [-Wd / 2 + .05, Wd / 2 - .05]) at(new THREE.BoxGeometry(.12, .1, L), mar, dx, fl + H + .72, 0);
-  for (const dz of [-L / 2 + .05, L / 2 - .05]) at(new THREE.BoxGeometry(Wd, .1, .12), mar, 0, fl + H + .72, dz);
-  for (let k = 0; k < 9; k++) at(new THREE.BoxGeometry(.6, .06, .06), dk, Wd / 2 + .5 + k * .08, fl + .3 + k * .3, L / 2 - .5);   // the wooden ladder's rungs
+  const fl = d.floor + .2, x = 21.5, z = -.2, L = 7.2, Wd = 3.0, H = 2.8, mar = flat(0xd3cbb6, THREE.DoubleSide), dk = flat(0x9b8a6c, THREE.DoubleSide);
+  const at = (g, m, dx, y, dz, ry = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x + dx, y, z + dz); o.rotation.y = ry; o.castShadow = true; scene.add(o); return o; };
+  const carved = LOW ? dk : (() => { const t = getInscription().clone(); t.needsUpdate = true; t.repeat.set(L / 5, 1); return mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: t, bumpMap: t, bumpScale: 2}); })();
+  const lat = LOW ? mar : (() => { const t = canvasTex(256, 64, (g, w, h) => { g.fillStyle = '#d6cdb6'; g.fillRect(0, 0, w, h); g.strokeStyle = '#8f7d5c'; g.lineWidth = 3;
+    for (let i = 0; i < w; i += 32){ g.strokeRect(i + 3, 4, 26, h - 8); g.beginPath(); for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4, r = k % 2 ? 6 : 11; g.lineTo(i + 16 + r * Math.cos(a), h / 2 + r * Math.sin(a)); } g.stroke(); } });
+    t.repeat.set(L / 2, 1); return mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: t, bumpMap: t, bumpScale: 1.5}); })();
+  at(new THREE.BoxGeometry(Wd + .3, .3, L + .3), mar, 0, fl + H - .15, 0);                                             // the platform
+  at(new THREE.BoxGeometry(Wd + .2, .55, L + .2), carved, 0, fl + H - .58, 0);                                        // carved entablature under it
+  const zs = [-L / 2 + .25, 0, L / 2 - .25];
+  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (const dz of zs) at(new THREE.BoxGeometry(.5, H - .85, .5), mar, dx, fl + (H - .85) / 2, dz);   // square piers
+  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (const dz of [-L / 4, L / 4]) at(new THREE.CylinderGeometry(.13, .15, H - .85, 10), mar, dx, fl + (H - .85) / 2, dz);   // colonnettes between
+  const bay = L / 4 - .3, ah = H - .85;
+  for (const dx of [-Wd / 2 + .25, Wd / 2 - .25]) for (const dz of [-3 * L / 8, -L / 8, L / 8, 3 * L / 8]){ const sh = new THREE.Shape([[-bay / 2, 0], [bay / 2, 0], [bay / 2, ah], [-bay / 2, ah]].map(([a, b]) => new THREE.Vector2(a, b)));
+    sh.holes.push(new THREE.Path(keelShape(bay - .2, ah - .25, (bay - .2) * .55).getPoints(10).map(q => new THREE.Vector2(q.x, q.y))));
+    const g = new THREE.ExtrudeGeometry(sh, {depth: .18, bevelEnabled: false}); g.translate(0, 0, -.09); at(g, mar, dx, fl, dz, Math.PI / 2); }       // keel arches between the supports
+  for (const dx of [-Wd / 2 + .08, Wd / 2 - .08]) at(new THREE.BoxGeometry(.14, .75, L), lat, dx, fl + H + .375, 0);                     // solid carved parapet
+  for (const dz of [-L / 2 + .08, L / 2 - .08]) at(new THREE.BoxGeometry(Wd, .75, .14), lat, 0, fl + H + .375, dz);
+  for (const dx of [-Wd / 2 + .08, Wd / 2 - .08]) for (const dz of [-L / 2 + .08, 0, L / 2 - .08]){ at(new THREE.CylinderGeometry(.09, .12, .35, 8), mar, dx, fl + H + .92, dz); at(new THREE.SphereGeometry(.12, 8, 6), mar, dx, fl + H + 1.15, dz); }   // finials
+  for (let k = 0; k < 9; k++) at(new THREE.BoxGeometry(.9, .31, .32), mar, Wd / 2 + .55, fl + (k + .5) * .31, L / 2 - .4 - k * .3);       // a stone stair at one end
 }
 function buildReservoir(d){
   const F = d.fountain, fl = d.floor, x = F.x - 4.3, z = F.z + 6.6, stoneM = flat(0xcdc6b2, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide);

@@ -145,3 +145,9 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, pass after review h: cresting, cornice and moulding colour changed from a gold-looking cream to pale grey limestone
   (gilt trim); lighter portal panels and spandrels; the qibla wall's upper zone painted as plain darker stone above the
   frieze; street-front bays broadened to 2.9 m with frames standing 0.85 m proud, so they read as deep recesses.
+- 1 Dec, qibla iwan pass: the mihrab surround faced with a gold-ground geometric inlay, red-and-white radiating voussoirs in
+  the conch, paired green-black columns each side; the dado with deeper reds and a green-black, fine inner borders, inlaid
+  roundels and lozenges; the painted qibla wall now fills the iwan arch to its apex (no bare structure above), its frieze the
+  same carved thuluth band as the side walls; the dikka rebuilt as a stone tribune (square piers, colonnettes, keel arches,
+  a carved entablature, a solid carved parapet with finials, a stone stair) standing on the raised iwan floor; a darker marble
+  minbar.
