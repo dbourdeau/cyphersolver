@@ -212,3 +212,10 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   kept. Checklist 62%.
 - 1 Dec: a walkable stair shaft beside each of the four madrasa courts (tools/openings.py now places one per court, by rule, C;
   Coste draws narrower stairs there), each from the ground floor to the roof. Walk 20/20; phone proxy 2.71 s, TBT 220 ms, 38 fps.
+- 1 Dec, upper storeys (the user's "walk the entire place"): the storey floors at 9, 15, 21 and 27 m are built in high mode and
+  exported; the ground-floor doorways repeat on every storey; five stairs (one per court plus one for each stranded block) land
+  on every storey; upstairs the rooms are linked by their own doorways open only at storey heights (a link must run over a
+  floor, up to 14 m of wall, never across a court's void; `tools/openings.py` grows the network from each landing). 43 of 44
+  floored rooms reached; one 9 m2 room stays closed. All assumed (C): no source shows the upper plans. Waypoints: 27, with an
+  upper cell at 9, 15, 21 and 27 m in the SW madrasa and one in each of the others: 27 of 27 reached. Low mode keeps one climb per
+  stair and merges wall fills (phone proxy 2.64 s, TBT 185 ms, 34 fps). walls3d.json 201 KB (check raised to 300 KB).

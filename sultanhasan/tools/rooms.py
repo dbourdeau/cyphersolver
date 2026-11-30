@@ -12,7 +12,7 @@ from shapely.geometry import Polygon, MultiPolygon, box
 from shapely.ops import unary_union
 
 d = json.load(open('walls3d.json'))
-solid = unary_union([Polygon(p['outer'], p['holes']).buffer(0) for p in d.get('pieces_cut', d['pieces'])])
+solid = unary_union([Polygon(p['outer'], p['holes']).buffer(0) for p in d.get('pieces_cut', d['pieces'])] + [Polygon(L['outer']).buffer(0) for L in d.get('lintels', []) if L['y0'] <= .01])      # plus the wall fills that start at the ground (under the upper-storey doorways)
 env = unary_union([Polygon(f['outer']).buffer(0) for f in d['footprint_floor']])
 free = env.buffer(-.05).difference(solid)
 open_areas = unary_union([Polygon(d['sahn_void']).buffer(.5)] +

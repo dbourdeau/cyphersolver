@@ -917,18 +917,24 @@ function buildShops(d){
 }
 // switchback stairs in the shafts cut by tools/openings.py (positions assumed, C): flights of 0.28 m treads, landings at both ends, a central wall
 function buildStairs(d){
+  // switchback stairs that land on every storey floor (S.levels) at the end where the shaft's door is (S.doorEnd), with a half landing at the
+  // far end between: two flights per storey. Positions assumed (C); 0.31 m treads; risers 0.12-0.23 m depending on the storey height.
   const st = flat(0xcdc6b2, THREE.DoubleSide), wl = flat(0xbdb39a, THREE.DoubleSide);
   for (const S of d.stairs || []){
-    const ax = S.alongx, A0 = ax ? S.x0 : S.z0, A1 = ax ? S.x1 : S.z1, B0 = ax ? S.z0 : S.x0, B1 = ax ? S.z1 : S.x1, Bc = (B0 + B1) / 2;
-    const land = 1.8, run = .31, n = Math.floor((A1 - A0 - 2 * land) / run), H = S.y1 - S.y0, F = Math.ceil(H / (n * .19)), r = H / (F * n);
-    const put = (a0, a1, b0, b1, y0, y1, mat) => { const g = new THREE.BoxGeometry(ax ? a1 - a0 : b1 - b0, y1 - y0, ax ? b1 - b0 : a1 - a0), m = new THREE.Mesh(g, mat);
+    const ax = S.alongx, flip = S.doorEnd === 1, A0r = ax ? S.x0 : S.z0, A1r = ax ? S.x1 : S.z1, B0 = ax ? S.z0 : S.x0, B1 = ax ? S.z1 : S.x1, Bc = (B0 + B1) / 2;
+    const Lr = A1r - A0r, land = 1.8, run = .31, n = Math.floor((Lr - 2 * land) / run);
+    const A = u => flip ? A1r - u : A0r + u;                                                    // u runs from the door end (0) to the far end (Lr)
+    const put = (u0, u1, b0, b1, y0, y1, mat) => { const a0 = Math.min(A(u0), A(u1)), a1 = Math.max(A(u0), A(u1)), g = new THREE.BoxGeometry(ax ? a1 - a0 : b1 - b0, y1 - y0, ax ? b1 - b0 : a1 - a0), m = new THREE.Mesh(g, mat);
       m.position.set(ax ? (a0 + a1) / 2 : (b0 + b1) / 2, (y0 + y1) / 2, ax ? (b0 + b1) / 2 : (a0 + a1) / 2); m.castShadow = true; scene.add(m); };
-    put(A0 + land, A1 - land, Bc - .15, Bc + .15, S.y0, S.y1 + 1.0, wl);                                  // central wall
-    for (let f = 0; f < F; f++){
-      const yb = S.y0 + f * n * r, up = f % 2 === 0, b0 = up ? B0 + .05 : Bc + .15, b1 = up ? Bc - .15 : B1 - .05;
-      for (let i = 0; i < n; i++){ const top = yb + (i + 1) * r, a0 = up ? A0 + land + i * run : A1 - land - (i + 1) * run;
-        put(a0, a0 + run, b0, b1, top - r - .12, top, st); }
-      const yl = yb + n * r; if (up) put(A1 - land, A1, B0 + .05, B1 - .05, yl - .3, yl, st); else put(A0, A0 + land, B0 + .05, B1 - .05, yl - .3, yl, st);   // landing
+    put(land, Lr - land, Bc - .15, Bc + .15, S.y0, S.y1 + 1.0, wl);                                        // central wall
+    const levels = [S.y0, ...(LOW ? [] : (S.levels || []).filter(y => y > S.y0 + 1 && y < S.y1 - 1)), S.y1];      // low mode has no storey floors: one long climb
+    for (let k = 0; k < levels.length - 1; k++){
+      const yb = levels[k], seg = levels[k + 1] - yb, r = seg / (2 * n);
+      for (let f = 0; f < 2; f++){ const up = f === 0, b0 = up ? B0 + .05 : Bc + .15, b1 = up ? Bc - .15 : B1 - .05, y0 = yb + f * seg / 2;
+        for (let i = 0; i < n; i++){ const top = y0 + (i + 1) * r, u0 = up ? land + i * run : Lr - land - (i + 1) * run;
+          put(u0, u0 + run, b0, b1, top - r - .12, top, st); } }
+      put(Lr - land, Lr, B0 + .05, B1 - .05, yb + seg / 2 - .3, yb + seg / 2, st);                          // half landing at the far end
+      put(0, land, B0 + .05, B1 - .05, levels[k + 1] - .3, levels[k + 1], st);                              // storey landing at the door end
     }
   }
 }
@@ -1253,7 +1259,9 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     g.translate(0, p.h, 0);        // stand it on the ground
     add(new THREE.Mesh(g, mats[p.tier]));
   }
-  for (const L of d.lintels || []){                          // the wall above each doorway cut by tools/openings.py
+  for (const L0 of d.lintels || []){                          // the wall above each doorway cut by tools/openings.py (low mode: no storey floors, so the fills above a ground doorway merge into one up to the wall top)
+    if (LOW && L0.y0 > 5.3) continue;
+    const L = LOW ? {...L0, y1: L0.tier === 'court' ? 36 : 31} : L0;
     const shape = new THREE.Shape(L.outer.map(([x,z]) => new THREE.Vector2(x, z)));
     const g = new THREE.ExtrudeGeometry(shape, {depth: L.y1 - L.y0, bevelEnabled: false}); g.rotateX(Math.PI/2); g.translate(0, L.y1, 0);
     add(new THREE.Mesh(g, mats[L.tier]));
@@ -1271,6 +1279,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   await tick();
   window.__TAG = 'madrasa+stairs';
   buildMadrasa(d); buildStairs(d); buildRooms(d); buildInteriors(d); buildContext(d); buildShops(d);
+  if (!LOW && buildUpper){ await buildUpper(); const ub = ui('upper'); if (ub) ub.checked = true; }      // walkable upper storeys (C): floors at 9, 15, 21, 27 m
   await tick();
   window.__TAG = 'facade';
   buildFacade(d);
