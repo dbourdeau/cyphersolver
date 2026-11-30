@@ -34,7 +34,7 @@ courts SE, NE and SW). Not reached: court NW, the mausoleum (its door is painted
 the roofs and minaret feet (no stairs), and the 5 waypoints not yet traced (corridor, the cells of the four madrasas). The map
 `likeness/walk_map.png` shows green for reached from the street, blue for reached from the sahn. Black areas are the hollow insides
 of solid wall masses (the scorer samples surfaces), not closed rooms: the madrasa blocks have no interiors yet.
-**Parts 2 and 3:** scorers not built yet. **Part 4:** last measured in low mode on the phone proxy: first frame 2.2 s, 37 fps.
+**Part 2, 1 Dec:** 26/168 views pass (15%), median flat share 50% (`tools/detail_shots.mjs`, `tools/detail_score.py`; flat = a 16 px block whose luminance varies by less than 3 of 255; sky left out). **Part 3:** scorer not built yet. **Part 4:** last measured in low mode on the phone proxy: first frame 2.2 s, 37 fps.
 
 ## Progress log (part 1)
 - 1 Dec, pass 1: portal doorway opened, 28 street steps of 0.2 m with a landing, a 19-step flight down from the door platform to
@@ -55,3 +55,9 @@ of solid wall masses (the scorer samples surfaces), not closed rooms: the madras
   stairs Coste XXI draws (it shows a stair beside each madrasa court); the scorer does not fill closed volumes, so the empty
   space under the ground-floor slab counts as standable (it is sealed from the street, so it cannot raise the score).
   Low mode after this pass: 38.9 fps in the headless proxy, 35.1k triangles.
+
+## Progress log (part 2)
+- 1 Dec, pass 1: stone drawn per block with grain, pits, weathering blotches, worn arrises and recessed joints, with a bump map
+  (320 px per metre in high mode); marble flags on the ground-floor slab; painted timber ceilings under the roof (pattern C).
+  Textures go into the glb as JPEG (6.9 MB, was 12.7 MB as PNG). Score 53/168 (32%), median flat share 24%. Worst: the cells,
+  the mausoleum chamber (plain floor, flat painted dado), the corridor, and the street (plain sand).
