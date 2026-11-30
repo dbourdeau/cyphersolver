@@ -5628,6 +5628,14 @@
    "by": "cyphersolver",
    "year": null,
    "note": "22 invented signs for the Hebrew letters, read from the scribe's own unlabelled alphabet rows and the frequent short words; variant signs for tav, resh, het and tsade; dots for the Arabic letters without a Hebrew equivalent. A. Elbaum had mapped the signs first (unpublished)."
+  },
+  {
+   "id": "k-dieguez1914",
+   "label": "Diéguez telegram of July 1914: 3 x 10 grid of two-figure groups with -ción = 121, rebuilt by Andrew Beling from the clear copy",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1914,
+   "note": "Units figure gives the column and tens figure the row of a 3 x 10 grid, two tens figures per row; rebuilt from the clear copy of the time CMXV.35.3433.2-2 and by a blind second reader (same grid except 40/49/50/59); not tested on any other text; key partial."
   }
  ],
  "links": [
@@ -9158,6 +9166,12 @@
    "target": "tsnsj479",
    "how": "rebuilt from",
    "note": "recovered from the folio's alphabet rows and frequent words, confirmed by Burda verses 1-2"
+  },
+  {
+   "key": "k-dieguez1914",
+   "target": "dieguez1914",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear copy filed beside the telegram; 19 of 33 cipher words read"
   }
  ],
  "sources": [
@@ -10698,6 +10712,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-tsnsj479"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-dieguez1914"
   }
  ],
  "unlinked": {
@@ -12176,6 +12194,11 @@
    "key": "k-ljs51-47r",
    "target": "ljs51f48r",
    "note": "same sign shapes, but the 47r key does not read the 48r block"
+  },
+  {
+   "key": "k-extra3-murguia1914",
+   "target": "dieguez1914",
+   "note": "Clave Extra 3 has the same layout but another key: it agrees on 0 of 28 shared groups"
   }
  ]
 }
