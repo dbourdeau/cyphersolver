@@ -34,7 +34,7 @@ courts SE, NE and SW). Not reached: court NW, the mausoleum (its door is painted
 the roofs and minaret feet (no stairs), and the 5 waypoints not yet traced (corridor, the cells of the four madrasas). The map
 `likeness/walk_map.png` shows green for reached from the street, blue for reached from the sahn. Black areas are the hollow insides
 of solid wall masses (the scorer samples surfaces), not closed rooms: the madrasa blocks have no interiors yet.
-**Part 2, 1 Dec:** 26/168 views pass (15%), median flat share 50% (`tools/detail_shots.mjs`, `tools/detail_score.py`; flat = a 16 px block whose luminance varies by less than 3 of 255; sky left out). **Part 3:** scorer not built yet. **Part 4:** last measured in low mode on the phone proxy: first frame 2.2 s, 37 fps.
+**Part 2, 1 Dec:** 26/168 views pass (15%), median flat share 50% (`tools/detail_shots.mjs`, `tools/detail_score.py`; flat = a 16 px block whose luminance varies by less than 3 of 255; sky left out). **Part 3, 1 Dec:** reviewer (a separate agent, shown the 8 pairs with no notes) likeness 3-5 (mean 3.9), detail 1-3 (mean 2.2); edge overlap mean 0.44, 2/8 views at or above 0.6. Review in `likeness/review_2026-12-01a.json`. **Part 4:** last measured in low mode on the phone proxy: first frame 2.2 s, 37 fps.
 
 ## Progress log (part 1)
 - 1 Dec, pass 1: portal doorway opened, 28 street steps of 0.2 m with a landing, a 19-step flight down from the door platform to
@@ -72,3 +72,9 @@ of solid wall masses (the scorer samples surfaces), not closed rooms: the madras
 ## Part 4 checks
 - 1 Dec after part-2 pass 2: phone proxy (4x CPU, Slow 4G, low mode) first frame 2.44 s, TBT 130 ms, 33.7 fps: pass.
   (A first try that also re-indexed merged geometry in low mode gave 3.28 s and 26 fps; low mode now skips it.) glb 6.7 MB.
+
+## Part 3 tooling
+`tools/likeness_views.json` (8 references, cameras matched by eye), `node tools/likeness_shots.mjs` (renders and pairs, into the
+git-ignored `likeness/pairs/`; references sit in the git-ignored `reference/`), `python -I tools/likeness_score.py` (edge
+overlap). The reviewer is a separate agent given only the pair images and the scoring rubric; each review is saved as
+`likeness/review_<date><n>.json`. Its differences list is the work list for the next passes.
