@@ -2,7 +2,7 @@
 
 Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its status in the model: present (as the source shows it, within the confidence noted), approximate (there, but simplified or placed by eye), missing. Sources: Coste pl. XXI (plan, section), XXII (tomb), XXIII (sanctuary), XXIV (portal), XXV (courtyard), XXVI (exterior); photographs of 1992, 1999, 2008. Update a row whenever its element changes; python -I tools/checklist.py rebuilds CHECKLIST.md.
 
-**Score: 61%** (15 present, 33 approximate, 4 missing, of 52; present counts 1, approximate 0.5).
+**Score: 62%** (15 present, 34 approximate, 3 missing, of 52; present counts 1, approximate 0.5).
 
 ## Entrance (70%)
 
@@ -19,15 +19,15 @@ Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its st
 | Domed vestibule with a muqarnas dome | plan XXI | approximate | C |  |
 | Bent corridor to the sahn | plan XXI, 1908 plan | present | B |  |
 
-## Exterior (58%)
+## Exterior (67%)
 
 | Element | Source | Status | Confidence | Note |
 |---|---|---|---|---|
 | Long street facades with full-height recessed bays and stacked windows | XXVI, photographs | approximate | C | bays framed, not cut into the wall |
 | Muqarnas cornice and cresting along every roofline | XXVI, photographs | present | B |  |
 | Straight long walls | photographs | approximate | C | middle stretch of the south wall straightened; west stretch still bends |
-| Square corner towers carrying the minarets | photographs, XXVI | approximate | C |  |
-| Shops along the base of the qibla side | XXVI | missing |  |  |
+| Round banded corner towers carrying the minarets | XXVI, photographs | approximate | C | round to the roof, a square base above it |
+| Shops along the base of the qibla side | XXVI | approximate | C | a row of 14 one-storey shops with awnings and benches, sizes by eye from XXVI |
 | Warm limestone with pink courses (Coste's period) | XXV, XXVI | present | B |  |
 
 ## Mausoleum (67%)

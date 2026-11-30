@@ -206,3 +206,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    and confidence; `python -I tools/checklist.py` writes CHECKLIST.md and a score (present 1, approximate 0.5). This replaces the
    blind AI review as the measure of progress (it disagreed with itself by about a point per view between runs), alongside
    the user's own walkthroughs at milestones. The walk score (part 1) and the phone proxy (part 4) stay as they are.
+- 1 Dec, checklist pass: the row of shops along the foot of the qibla side that Coste XXVI draws (14 one-storey shops with
+  awnings and benches, C); CORRECTION to step 2: the corner towers under the minarets are round and banded in Coste XXVI and the
+  2008 photograph, so the round towers are back (radius 5.6 m, moulded top, muqarnas cornice), the square base above the roof
+  kept. Checklist 62%.

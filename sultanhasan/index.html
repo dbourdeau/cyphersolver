@@ -901,6 +901,20 @@ function buildContext(d){
   const wall = new THREE.Mesh(new THREE.BoxGeometry(6, 14, 420), cit); wall.position.set(292, 40, 0); wall.userData.context = true; wall.userData.keep = true; wall.userData.noExport = true; scene.add(wall); ctx.push(wall);
   window.__context = ctx;
 }
+// the row of low shops along the foot of the qibla side, as Coste's plate XXVI draws it in the 1820s (one storey, wooden fronts and awnings;
+// sizes by eye from the plate, C). Part of Coste's period, so it is in the model (and the glb), unlike the street context.
+function buildShops(d){
+  const M = d.mausoleum, x0 = M.cx + M.outer + .2, wood = flat(0x6a4a32, THREE.DoubleSide), plaster = flat(0xd8c7a6, THREE.DoubleSide), cloth = flat(0xb9a17a, THREE.DoubleSide), dark = flat(0x3a3028, THREE.DoubleSide);
+  const n = LOW ? 7 : 14, z0 = M.cz - 31, z1 = M.cz + 31, w = (z1 - z0) / n, D = 4.2, H = 4.4;
+  const at = (g, m, x, y, z) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = true; scene.add(o); return o; };
+  at(new THREE.BoxGeometry(D, H, z1 - z0), plaster, x0 + D / 2, H / 2, (z0 + z1) / 2);                              // the shop block
+  at(new THREE.BoxGeometry(D + .3, .35, z1 - z0 + .3), wood, x0 + D / 2, H + .17, (z0 + z1) / 2);                   // its roof edge
+  for (let k = 0; k < n; k++){ const zc = z0 + (k + .5) * w;
+    at(new THREE.BoxGeometry(.08, H - 1.4, w - .7), dark, x0 + D + .04, (H - 1.4) / 2 + .2, zc);                        // the shop opening
+    at(new THREE.BoxGeometry(.6, .7, w - .6), wood, x0 + D + .3, .35, zc);                                               // the mastaba bench in front
+    if (!LOW){ const aw = new THREE.Mesh(new THREE.BoxGeometry(1.6, .06, w - .3), cloth); aw.position.set(x0 + D + .75, H - .9, zc); aw.rotation.z = -.25; aw.castShadow = true; scene.add(aw);   // awning
+      for (const dz of [-(w - .5) / 2, (w - .5) / 2]) at(new THREE.CylinderGeometry(.05, .05, H - 1.0, 6), wood, x0 + D + 1.45, (H - 1.0) / 2, zc + dz); } }
+}
 // switchback stairs in the shafts cut by tools/openings.py (positions assumed, C): flights of 0.28 m treads, landings at both ends, a central wall
 function buildStairs(d){
   const st = flat(0xcdc6b2, THREE.DoubleSide), wl = flat(0xbdb39a, THREE.DoubleSide);
@@ -1256,7 +1270,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d); buildDikka(d);
   await tick();
   window.__TAG = 'madrasa+stairs';
-  buildMadrasa(d); buildStairs(d); buildRooms(d); buildInteriors(d); buildContext(d);
+  buildMadrasa(d); buildStairs(d); buildRooms(d); buildInteriors(d); buildContext(d); buildShops(d);
   await tick();
   window.__TAG = 'facade';
   buildFacade(d);
@@ -1359,8 +1373,11 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
       e.position.set(x + Math.sin(a) * r, (y0 + y1) / 2, z + Math.cos(a) * r); e.rotation.y = a; } };
     // a square corner tower from the street to the roof (step 2: the photographs and Coste show square towers here; the round bastion read as a curved wall),
     // 11 m a side so it covers the round bulge of the traced plan, with a moulded top
-    { const tw = add(new THREE.Mesh(new THREE.BoxGeometry(11, M.base, 11), mats.court)); tw.position.set(x, M.base / 2, z);
-      const tc = add(new THREE.Mesh(new THREE.BoxGeometry(11.6, 1.2, 11.6), cream)); tc.position.set(x, M.base - .6, z); }
+    // correction: Coste XXVI and the 2008 photograph show these corner towers ROUND (banded), so the round tower is back, at 5.6 m radius so it covers the
+    // traced bulge, with a moulded top and a muqarnas cornice; the square base above the roof stays (the curved look came from the long wall, now straightened)
+    cyl(x, z, 5.6, 5.8, 0, M.base, LOW ? 16 : 40, mats.court);
+    cyl(x, z, 6.0, 6.0, M.base - 1.2, M.base, LOW ? 16 : 40, cream);
+    if (!LOW) ringCells(x, z, 5.6, .32, M.base - 2.6, .45, 3);
     // first shaft
     // a massive square base from the roof, its corners chamfered into the octagon (reviews i, j: "a heavy octagonal shaft on a massive square base")
     const sq = 8.6, sqT = M.base + 5.5 * k; { const b = add(new THREE.Mesh(new THREE.BoxGeometry(sq, sqT - M.base, sq), mats.court)); b.position.set(x, (M.base + sqT) / 2, z);
