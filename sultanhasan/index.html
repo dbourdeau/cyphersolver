@@ -360,23 +360,39 @@ function inRing(pt, ring){ let c = false; for (let i = 0, j = ring.length - 1; i
 function buildFacade(d){
   const env = d.roof.polys[0].outer, wm = flat(0x4a4237, THREE.FrontSide);
   const geo = new THREE.ShapeGeometry(new THREE.Shape([[-.65, 0], [.65, 0], [.65, 1.9], [0, 2.8], [-.65, 1.9]].map(([x, y]) => new THREE.Vector2(x, y))));
-  const rows = [4.0, 10.0, 16.0, 22.0], step = 3.6; let count = 0;
+  const rows = [4.0, 10.0, 16.0, 22.0], step = 5.0; let count = 0, documented = 0;      // 5.0 m: the median spacing of the bays Coste draws on the SE, NE and NW street walls
   const skip = (x, z) => x > 41.5 || d.minarets.some(m => Math.hypot(x - m.x, z - m.z) < 8) || (x > -51 && x < -29 && z > -57 && z < -35);
+  const covered = (x, z) => (d.window_covered || []).some(r => x >= r.x0 && x <= r.x1 && z >= r.z0 && z <= r.z1);
+  const edges = [];                                                   // exterior wall edges: {a, b, nx, nz, len}
   for (const p of d.pieces){
     const r = p.outer; let area = 0; for (let i = 0; i < r.length; i++){ const a = r[i], b = r[(i + 1) % r.length]; area += a[0] * b[1] - b[0] * a[1]; }
     const sgn = area > 0 ? 1 : -1;
     for (let i = 0; i < r.length; i++){
-      const a = r[i], b = r[(i + 1) % r.length], dx = b[0] - a[0], dz = b[1] - a[1], len = Math.hypot(dx, dz); if (len < 3) continue;
+      const a = r[i], b = r[(i + 1) % r.length], dx = b[0] - a[0], dz = b[1] - a[1], len = Math.hypot(dx, dz); if (len < 0.8) continue;
       const nx = sgn * dz / len, nz = -sgn * dx / len, mx = (a[0] + b[0]) / 2, mz = (a[1] + b[1]) / 2;
-      if (skip(mx, mz) || inRing([mx + nx * .6, mz + nz * .6], env)) continue;          // only edges whose outward side is outside the building
-      const n = Math.floor(len / step); const t0 = (len - (n - 1) * step) / 2;
-      for (let k = 0; k < n; k++){
-        const t = t0 + k * step, x = a[0] + dx / len * t + nx * .05, z = a[1] + dz / len * t + nz * .05; if (skip(x, z)) continue;
-        for (const y of rows){ const m = new THREE.Mesh(geo, wm); m.position.set(x, y, z); m.rotation.y = Math.atan2(nx, nz); scene.add(m); count++; }
-      }
+      if (inRing([mx + nx * .6, mz + nz * .6], env)) continue;       // only edges whose outward side is outside the building
+      edges.push({a, b, nx, nz, len, dx: dx / len, dz: dz / len, mx, mz});   // short edges too: the street wall is split by the projecting window bays
     }
   }
-  window.__windows = count;
+  const place = (x, z, e) => { for (const y of rows){ const m = new THREE.Mesh(geo, wm); m.position.set(x + e.nx * .05, y, z + e.nz * .05); m.rotation.y = Math.atan2(e.nx, e.nz); scene.add(m); count++; } };
+  // 1. where Coste's plan was traced, windows go at the bays it draws (grey blocks on the street wall)
+  const used = [], dbg = {sites: 0, skipped: 0, noEdge: 0, dup: 0, edges: edges.length, nearest: []};
+  for (const s of d.window_sites || []){
+    dbg.sites++; if (skip(s.x, s.z)){ dbg.skipped++; continue; }
+    let best = null, bd = 3.4;      // the model's street face lies up to about 3 m beyond Coste's drawn bay (a strip of the coarse trace remains outside the replaced region)
+    for (const e of edges){ const t = Math.max(0, Math.min(e.len, (s.x - e.a[0]) * e.dx + (s.z - e.a[1]) * e.dz));      // nearest point on the segment (clamped)
+      const dist = Math.hypot(s.x - (e.a[0] + e.dx * t), s.z - (e.a[1] + e.dz * t)); if (dist < bd){ bd = dist; best = {e, t}; } }
+    if (!best){ dbg.noEdge++; let nd = 1e9; for (const e of edges) nd = Math.min(nd, Math.hypot(s.x - e.mx, s.z - e.mz)); dbg.nearest.push([s.unit, s.x, s.z, +nd.toFixed(1)]); continue; }   // an interior or hall bay: no exterior wall beside it
+    const x = best.e.a[0] + best.e.dx * best.t, z = best.e.a[1] + best.e.dz * best.t;
+    if (used.some(u => Math.hypot(u[0] - x, u[1] - z) < 2.5)){ dbg.dup++; continue; } used.push([x, z]); place(x, z, best.e); documented++;
+  }
+  // 2. elsewhere (not traced from Coste) an even rhythm: assumed
+  for (const e of edges){
+    if (e.len < 3 || skip(e.mx, e.mz) || covered(e.mx, e.mz)) continue;
+    const n = Math.floor(e.len / step), t0 = (e.len - (n - 1) * step) / 2;
+    for (let k = 0; k < n; k++){ const t = t0 + k * step, x = e.a[0] + e.dx * t, z = e.a[1] + e.dz * t; if (skip(x, z)) continue; place(x, z, e); }
+  }
+  window.__windows = count; window.__windowsDocumented = documented; window.__winDebug = dbg;
 }
 
 // ---- entrance portal (Coste XXIV): screen wall with a pointed recess, muqarnas hood, cornice, cresting, door, steps ----
@@ -625,7 +641,7 @@ window.__gate = async () => {
   add('walls3d.json bytes', bytes(u => u.includes('walls3d')), T.json_bytes);
   add('total bytes needed at load (page + data + three.js)', bytes(() => true), T.total_bytes_at_load);
   add('shader programs', b.programs, T.programs); add('collapsed panel share of the screen', +share.toFixed(3), T.panel_share_collapsed);
-  return {pass: rows.every(r => r.pass), low: window.__low, viewport: innerWidth + 'x' + innerHeight, pixel_ratio: window.__pr ?? null, module_load_ms: +window.__boot.toFixed(0), rows};
+  return {pass: rows.every(r => r.pass), windows: window.__windows, windows_documented: window.__windowsDocumented, low: window.__low, viewport: innerWidth + 'x' + innerHeight, pixel_ratio: window.__pr ?? null, module_load_ms: +window.__boot.toFixed(0), rows};
 };
 
 // ---- on-device test: open the page with ?gate=1 and read the result off the screen (no dev tools needed) ----

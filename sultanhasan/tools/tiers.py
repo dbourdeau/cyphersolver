@@ -154,5 +154,7 @@ out['assumed_floors'] = dict(levels=[9.0, 15.0, 21.0, 27.0], thickness=0.4, poly
 out['courts'] = [dict(id=i, cx=round(r.centroid.x, 2), cz=round(r.centroid.y, 2), w=round(r.bounds[2]-r.bounds[0], 1), d=round(r.bounds[3]-r.bounds[1], 1), basin=o,
                       solid_fraction=round(unary_union([Polygon(p['outer'], p['holes']).buffer(0) for p in pieces]).intersection(r).area / r.area, 2)) for i, r, o in crt]
 out['court_basin'] = dict(r=1.4, h=1.0, conf='B', src='Coste XXI: octagonal basin about 2.7 m across in three of the four courts')
+if os.path.exists('window_sites.json'):          # window bays read off Coste's street walls by tools/window_sites.py
+    ws = json.load(open('window_sites.json')); out['window_sites'] = ws['sites']; out['window_covered'] = ws['covered']
 json.dump(out, open('walls3d.json', 'w'), separators=(',', ':'))
 print(len(pieces), 'pieces', {t['id']: sum(1 for p in pieces if p['tier'] == t['id']) for t in TIERS})

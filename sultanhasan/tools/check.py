@@ -60,6 +60,10 @@ for f in sorted(glob.glob('unit_*.json')):
     check(f"{u['name']} registration score >= 0.5", u['score'] >= 0.5, f"{u['score']}")
     check(f"{u['name']} shift within search (|px| < 24)", max(abs(v) for v in u['shift_px']) < 24, str(u['shift_px']))
     check(f"{u['name']} has polygons", len(u['polygons']) >= 2, str(len(u['polygons'])))
+# window bays read off Coste's street walls
+ws = d.get('window_sites', [])
+check('window_sites present: at least 30 bays across the traced blocks', len(ws) >= 30, str(len(ws)))
+check('bays found in every traced street block (se, ne, nw)', {'se', 'ne', 'nw'} <= {s['unit'] for s in ws}, str(sorted({s['unit'] for s in ws})))
 # roof / floor consistency
 roof = unary_union([Polygon(p['outer'], p['holes']) for p in d['roof']['polys']])
 check('roof leaves the sahn open', roof.intersection(void.buffer(-0.5)).area < 1.0, f"{roof.intersection(void.buffer(-0.5)).area:.1f} m2 over the void")
