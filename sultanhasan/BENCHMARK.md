@@ -151,3 +151,5 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   same carved thuluth band as the side walls; the dikka rebuilt as a stone tribune (square piers, colonnettes, keel arches,
   a carved entablature, a solid carved parapet with finials, a stone stair) standing on the raised iwan floor; a darker marble
   minbar.
+- 1 Dec, review i (after the qibla iwan pass): likeness 3-6 (mean 5.00), detail 3-5 (mean 3.75, was 3.50). The reviewer is noisy by about a point per view: the portal fell from 7 to 6 with nothing on it made worse, and it now asks for a light dikka on slender columns where review h asked for a heavy one on piers. Single reviews are not precise enough to steer small changes; averaging several runs per round would be.
+- Street view camera moved to where the portal's face is seen (it was side-on).
