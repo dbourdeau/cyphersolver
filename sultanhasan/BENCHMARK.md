@@ -85,3 +85,9 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   street; the north minaret is 0.57 of the south one above the roof (measured on the 2008 photograph and Coste XXVI, which
   agree); a ring of 16 small domed turrets round the dome replaces the spikes; stepped corner buttresses replace the
   pinnacles; the dome has a slight bulge in its lower part (C).
+- 1 Dec, pass 2: mausoleum faces (east, north, south) rebuilt in 3D: two framed recessed panels each with a pointed door recess
+  under a muqarnas head and a bronze grille, paired arched windows with stucco grilles under a stepped hood, a stepped hood
+  crowning the panel, a rosette oculus, a string course; a three-tier muqarnas cornice. Portal after Coste XXIV: carved panel
+  stacks on both pylons (square Kufic, lattice pairs, star medallions, vine bands, fluted edge colonnettes), an inscription
+  band under the cornice, muqarnas cells on the cornice, a concave muqarnas half-dome of 12 cell tiers in the recess,
+  arabesque spandrels, fleur cresting. Patterns drawn by rule from the plate, not traced (C).
