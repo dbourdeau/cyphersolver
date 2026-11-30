@@ -29,10 +29,10 @@ try {
   for (let i = 0; i < 160; i++) { await sleep(250); try { if (await ev('!!window.__built && !!window.__portalAt')) break; } catch {} }
   await ev(`(() => { document.getElementById('ui').style.display = 'none'; const g = document.getElementById('grid'); if (g) g.click(); const {controls} = window.__view; controls.maxPolarAngle = Math.PI; })()`);
   for (const p of spots){
-    const y = (p.y == null ? 1.9 : p.y) + 1.7;
+    const y = (p.y == null ? 1.9 : p.y) + 1.7, [px, pz] = p.eye || [p.x, p.z];      // eye: the most open point near the waypoint (tools/waypoints.json)
     for (let k = 0; k < 8; k++){
-      const a = k * Math.PI / 4, tx = p.x + 5 * Math.cos(a), tz = p.z + 5 * Math.sin(a);
-      await ev(`(() => { const {camera, controls, renderer, scene} = window.__view; camera.fov = 70; camera.near = .1; camera.updateProjectionMatrix(); camera.position.set(${p.x}, ${y}, ${p.z}); controls.target.set(${tx}, ${y + .4}, ${tz}); controls.update(); renderer.render(scene, camera); })()`);
+      const a = k * Math.PI / 4, tx = px + 5 * Math.cos(a), tz = pz + 5 * Math.sin(a);
+      await ev(`(() => { const {camera, controls, renderer, scene} = window.__view; camera.fov = 70; camera.near = .1; camera.updateProjectionMatrix(); camera.position.set(${px}, ${y}, ${pz}); controls.target.set(${tx}, ${y + .4}, ${tz}); controls.update(); renderer.render(scene, camera); })()`);
       await sleep(350);
       const name = `${slug(p.name)}__${k * 45}`;
       const r = await send('Page.captureScreenshot', { format: 'png' }); writeFileSync(join(out, name + '.png'), Buffer.from(r.result.data, 'base64'));

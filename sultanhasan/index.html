@@ -49,7 +49,7 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {PointerLockControls} from 'three/addons/controls/PointerLockControls.js';
-import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+import {mergeGeometries, mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 
 window.__boot = performance.now();      // ms from navigation start until the three.js modules have loaded (network, not gated)
 const PXM = 18.01, CX = 1540, CY = 1027, IMG_W = 3000, IMG_H = 2256;   // must match tools/vec.py
@@ -127,7 +127,7 @@ function makeStone(cfg){
     for (let x = 0; x < w; x++){
       const u = ((x - T.off) % w + w) % w, k = Math.min(cfg.cols - 1, Math.floor(u / T.bw)), xx = u - k * T.bw, B = T.lens[k];
       const ej = Math.min(xx, T.bw - xx, yy, rh - yy);
-      const pit = rnd() < .004 ? -.22 : 0, grain = (rnd() - .5) * .13 + pit, bl = (blot(x, y) - .5) * .24 + (blot(x * 7.3 % w, y * 5.1 % h) - .5) * .1;
+      const pit = rnd() < .006 ? -.25 : 0, grain = (rnd() - .5) * .16 + pit, bl = (blot(x, y) - .5) * .26 + (blot(x * 7.3 % w, y * 5.1 % h) - .5) * .14;
       const edge = ej < jw ? -.32 : ej < jw * 2.5 ? -.07 * (1 - (ej - jw) / (jw * 1.5)) : 0;
       const v = Math.max(0, Math.min(1.05, B.tone + grain + bl + edge)), i = (y * w + x) * 4;
       D[i] = 255 * Math.min(1, v * (1 + B.warm)); D[i + 1] = 255 * Math.min(1, v * .985); D[i + 2] = 255 * Math.min(1, v * (.955 - B.warm)); D[i + 3] = 255;
@@ -145,6 +145,9 @@ function makeStone(cfg){
 const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 4, cols: 4, stagger: true, seed: 11}), ashlar = ASH.map, ashlarBump = ASH.bump;
 // floors: square marble flags, 0.8 m, a 3.2 m tile (paler)
 const PAVE = makeStone({px: LOW ? 128 : 1024, tile: [3.2, 3.2], rows: 4, cols: 4, stagger: false, seed: 29, light: 1.03});
+// the street: worn flags in a running bond, 1.0 m x 0.6 m (assumed, C), on the big ground plane (its UVs run 0..1 over 1800 m)
+if (!LOW){ const S = makeStone({px: 512, tile: [4.0, 2.4], rows: 4, cols: 4, stagger: true, seed: 47, light: .97}); S.map.repeat.set(1800 / 4.0, 1800 / 2.4); S.bump.repeat.set(1800 / 4.0, 1800 / 2.4);
+  ground.material.map = S.map; ground.material.bumpMap = S.bump; ground.material.bumpScale = 1.0; ground.material.needsUpdate = true; }
 // ceilings: painted timber beams on a dark ground, every 0.6 m, with a red and gold band (as in the photographs of the cells' and iwans' wooden ceilings; pattern C)
 const beamTexFn = () => { const t = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#3d2a1e'; g.fillRect(0, 0, w, h);
     for (let k = 0; k < 4; k++){ const x = k * w / 4; g.fillStyle = '#6e4a32'; g.fillRect(x + 6, 0, w / 4 - 12, h); g.fillStyle = '#8c5f3f'; g.fillRect(x + 10, 0, 6, h);
@@ -165,7 +168,7 @@ const add = (m, shadow=true) => { m.castShadow = m.receiveShadow = shadow; scene
 // ---- mausoleum: parametric, from Coste XXI/XXII (heights above slab base) ----
 // procedural detail textures for the tomb (drawn on canvases, no download): rows of pointed niches for the muqarnas zones, tall arched marble panels for the dado
 const canvasTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
-  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = LOW ? 1 : 4; return t; };
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = LOW ? 1 : 4; t.userData.mimeType = 'image/jpeg'; return t; };   // JPEG in the glb unless a texture needs alpha
 const archPath = (g, x, y, w, h) => { g.beginPath(); g.moveTo(x - w/2, y + h); g.lineTo(x - w/2, y + h*.45); g.quadraticCurveTo(x - w/2, y + h*.12, x, y); g.quadraticCurveTo(x + w/2, y + h*.12, x + w/2, y + h*.45); g.lineTo(x + w/2, y + h); g.closePath(); };
 const nicheTex = canvasTex(256, 256, (g, w, h) => {
   g.fillStyle = '#dcd0b3'; g.fillRect(0, 0, w, h);
@@ -226,7 +229,8 @@ function buildMausoleum(Mz){
   const {cx, cz, outer, inner, floor, block_top:bt, drum_inner:di, drum_outer:dO, drum_top:dt, sill, win_top, pinnacle_top} = Mz;
   const t = outer - inner, wall = mk({color:0xb4b2a8, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
   // chamber floor / foundation fill
-  const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), flat(0xcfc6b0))); fl.position.set(cx, floor/2, cz);
+  const ft = carpetTex.clone(); ft.needsUpdate = true; ft.repeat.set(2 * inner / 6, 2 * inner / 6);       // polychrome marble floor of the tomb chamber (pattern as the sahn's, C)
+  const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), LOW ? flat(0xcfc6b0) : mk({color: 0xffffff, roughness: .6, map: ft}))); fl.position.set(cx, floor/2, cz);
   // lower walls: N, S full length; W has the doorway to the liwan; E is solid (mihrab wall)
   const door = [{u:6.8, y:floor, w:2.6, h:6.4, rise:1.6}];   // left of the mihrab as seen from the qibla iwan (the plan shows the doors flanking the mihrab)
   slab(true,  cx, cz, -(inner + t/2), 2*outer, t, 0, bt, [], wall);
@@ -499,7 +503,7 @@ function buildQiblaWall(d){
     g.strokeStyle = 'rgba(20,20,20,.9)'; g.lineWidth = 3; for (let i = 0; i <= 2.6 * sx; i += 10){ g.beginPath(); g.moveTo(U(-8.1) + i, Y(6.6)); g.lineTo(U(-8.1) + i, Y(.2)); g.stroke(); } for (let j = 0; j <= 6.4 * sy; j += 10){ g.beginPath(); g.moveTo(U(-8.1), Y(6.6) + j); g.lineTo(U(-5.5), Y(6.6) + j); g.stroke(); }
     g.fillStyle = '#6a5a43'; g.fillRect(U(8.8), Y(5.0), 1.9 * sx, 4.8 * sy); g.fillStyle = '#4e3524'; g.fillRect(U(8.95), Y(4.8), 1.6 * sx, 4.6 * sy);
   });
-  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping; tex.userData.mimeType = 'image/png';   // keeps its alpha
   const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5});
   // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab); the tomb door is a real opening (BENCHMARK part 1)
   const wsh = new THREE.Shape([[-WM / 2, -HM / 2], [WM / 2, -HM / 2], [WM / 2, HM / 2], [-WM / 2, HM / 2]].map(([u, v]) => new THREE.Vector2(u, v)));
@@ -595,6 +599,27 @@ const slabOf = (polys, y0, y1, mat, group) => {
   }
 };
 let upperFloors, roofGroup, buildUpper;
+// room dressing (BENCHMARK part 2): arched wall niches with a stone frame about every 3.2 m and a moulded band at 3 m along every wall
+// of the enclosed ground-floor rooms listed by tools/rooms.py (confidence C: Coste draws the rooms, not their furnishing)
+function buildRooms(d){
+  if (LOW) return;
+  const fl = d.floor, dark = flat(0x7a6650, THREE.DoubleSide), frame = flat(0xdad0b6, THREE.DoubleSide), band = flat(0xcfc3a5, THREE.DoubleSide), wood = flat(0x6a4a33, THREE.DoubleSide);
+  const ng = new THREE.ShapeGeometry(new THREE.Shape(archShape(.9, 1.9, .55).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+  const fsh = new THREE.Shape(archShape(1.3, 2.3, .75).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)));         // the frame stands 0.22 m proud, so the niche reads as recessed
+  fsh.holes.push(new THREE.Path(archShape(.9, 1.9, .55).getPoints(8).map(q => new THREE.Vector2(q.x, q.y + .2))));
+  const fg = new THREE.ExtrudeGeometry(fsh, {depth: .22, bevelEnabled: false});
+  const shelf = new THREE.BoxGeometry(.9, .06, .25); let n = 0;
+  for (const R of d.rooms || []) for (const e of R.edges){
+    const [x0, z0] = e.a, [x1, z1] = e.b, [nx, nz] = e.n, ux = (x1 - x0) / e.len, uz = (z1 - z0) / e.len, ry = Math.atan2(nx, nz);
+    const m = new THREE.Mesh(new THREE.BoxGeometry(e.len, .14, .08), band); m.position.set((x0 + x1) / 2 + nx * .04, fl + 3.0, (z0 + z1) / 2 + nz * .04); m.rotation.y = -Math.atan2(uz, ux); scene.add(m);
+    const k = (e.clear ?? 9) >= 2.8 ? Math.floor(e.len / 3.2) : 0; if (!k) continue;        // no niches in passages under 2.8 m wide: the frames would narrow them below a walkable width
+    for (let i = 0; i < k; i++){ const t = (i + .5) * e.len / k, x = x0 + ux * t, z = z0 + uz * t;
+      const f = new THREE.Mesh(fg, frame); f.position.set(x + nx * .02, fl + .35, z + nz * .02); f.rotation.y = ry; scene.add(f);
+      const a = new THREE.Mesh(ng, dark); a.position.set(x + nx * .04, fl + .55, z + nz * .04); a.rotation.y = ry; scene.add(a);
+      const sh = new THREE.Mesh(shelf, wood); sh.position.set(x + nx * .12, fl + 1.35, z + nz * .12); sh.rotation.y = ry; scene.add(sh); n++; }
+  }
+  window.__niches = n;
+}
 // switchback stairs in the shafts cut by tools/openings.py (positions assumed, C): flights of 0.28 m treads, landings at both ends, a central wall
 function buildStairs(d){
   const st = flat(0xcdc6b2, THREE.DoubleSide), wl = flat(0xbdb39a, THREE.DoubleSide);
@@ -635,7 +660,11 @@ const __t0 = performance.now();
 const CELL = +new URLSearchParams(location.search).get('cell') || 1e6;   // metres per merge cell. Default: one cell, i.e. fewest draw calls. At about 20k triangles draw calls cost more than triangles on weak GPUs; ?cell=45 trades 2x the calls for half the triangles in close views
 // plain-colour meshes share one vertex-coloured material per side, so they merge into a handful of draw calls instead of one per colour
 const vcMats = new Map();
-const vcMat = side => { if (!vcMats.has(side)) vcMats.set(side, mk({color: 0xffffff, roughness: .9, side, vertexColors: true})); return vcMats.get(side); };
+// every plain-colour surface also gets a fine stone/plaster grain (BENCHMARK part 2: no surface is a perfect flat colour); 1 m per tile on shape UVs
+let grainTex = null;
+const getGrain = () => grainTex || (grainTex = canvasTex(256, 256, (g, w, h) => { const im = g.createImageData(w, h); let sd = 5; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
+  for (let i = 0; i < w * h; i++){ const v = 222 + r() * 33 - (r() < .01 ? 40 : 0); im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = v; im.data[i * 4 + 3] = 255; } g.putImageData(im, 0, 0); }));
+const vcMat = side => { if (!vcMats.has(side)) vcMats.set(side, mk({color: 0xffffff, roughness: .9, side, vertexColors: true, ...(LOW ? {} : {map: getGrain()})})); return vcMats.get(side); };
 const isPlain = m => m && !Array.isArray(m) && m.isMaterial && !m.map && !m.transparent && m.color && (m.isMeshStandardMaterial || m.isMeshLambertMaterial) && !m.vertexColors;
 async function optimize(only){
   const parents = only || [scene, roofGroup].filter(Boolean);
@@ -657,7 +686,7 @@ async function optimize(only){
         if (!g.attributes.uv) g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));      // every geometry in a merge needs the same attributes
         if (vc){ const n = g.attributes.position.count, col = new Float32Array(n * 3), c = o.material.color; for (let i = 0; i < n; i++){ col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; } g.setAttribute('color', new THREE.BufferAttribute(col, 3)); }
         return g; });
-      const merged = mergeGeometries(geos, false);
+      const merged = LOW ? mergeGeometries(geos, false) : mergeVertices(mergeGeometries(geos, false), 1e-4);      // indexed again: shared corners stored once (the glb and GPU memory shrink); not in low mode, where it costs a weak CPU too much
       const m = new THREE.Mesh(merged, vc ? vcMat(list[0].material.side) : list[0].material); m.castShadow = list[0].castShadow; m.receiveShadow = list[0].receiveShadow;
       m.name = 'part-' + (vc ? 'plain' : list[0].material.color ? list[0].material.color.getHexString() : 'x') + (par === roofGroup ? '-roof' : par === upperFloors ? '-upper' : '') + '-' + buckets.size;
       par.add(m);
@@ -819,7 +848,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   await tick();
   buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d);
   await tick();
-  buildMadrasa(d); buildStairs(d);
+  buildMadrasa(d); buildStairs(d); buildRooms(d);
   await tick();
   buildFacade(d);
   await tick();

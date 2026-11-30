@@ -71,7 +71,7 @@ check('roof stays off the mausoleum block', roof.intersection(box(M['cx'] - M['o
 check('roof top <= wall tops (no z-fight, no overshoot)', d['roof']['top'] <= min(heights.values()) + 1e-6, f"{d['roof']['top']} vs {min(heights.values())}")
 # every material/confidence field present
 check('every tier carries confidence and source', all(t.get('confidence') and t.get('source') for t in d['tiers']), '')
-check('walls3d.json under 120 KB', os.path.getsize('walls3d.json') < 120_000, f"{os.path.getsize('walls3d.json') / 1000:.0f} KB")
+check('walls3d.json under 200 KB (raised from 120 KB on 1 Dec: cut pieces, doorways, rooms)', os.path.getsize('walls3d.json') < 200_000, f"{os.path.getsize('walls3d.json') / 1000:.0f} KB")
 # exported model (model/sultanhasan.glb, written by tools/export_glb.mjs)
 import struct
 if os.path.exists('model/sultanhasan.glb'):
