@@ -32,6 +32,13 @@ A walkthrough video and screenshots from every waypoint; the loop ends only on t
 and the steps up to the platform rise 0.62 m each. Measured from the sahn instead, 9/21 are reached (vestibule, sahn, four iwans,
 courts SE, NE and SW). Not reached: court NW, the mausoleum (its door is painted and its floor is 0.7 m above the sahn, with no step),
 the roofs and minaret feet (no stairs), and the 5 waypoints not yet traced (corridor, the cells of the four madrasas). The map
-`likeness/walk_map.png` (green: reached from the street; blue: from the sahn; black: empty rooms with no way in) shows that many
-traced rooms already exist as closed boxes: they need doorways.
+`likeness/walk_map.png` shows green for reached from the street, blue for reached from the sahn. Black areas are the hollow insides
+of solid wall masses (the scorer samples surfaces), not closed rooms: the madrasa blocks have no interiors yet.
 **Parts 2 and 3:** scorers not built yet. **Part 4:** last measured in low mode on the phone proxy: first frame 2.2 s, 37 fps.
+
+## Progress log (part 1)
+- 1 Dec, pass 1: portal doorway opened, 28 street steps of 0.2 m with a landing, a 19-step flight down from the door platform to
+  the vestibule, a passage cut from the recess to the vestibule, and 16 assumed doorways (C) cut by `tools/openings.py` where the
+  trace left gaps narrower than a walker. The scorer now lets a walker step past a neighbour's next stair (it counted the next
+  step as a wall). Score 11/21 (52%): portal, vestibule, sahn, four iwans, four courts. Open: mausoleum, roofs, minaret feet,
+  and the 5 untraced waypoints.

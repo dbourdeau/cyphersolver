@@ -91,7 +91,9 @@ def main():
     k0 = int(np.floor((0.0 - lo[1]) / P)); g[:, k0, :] |= True
     above = np.zeros_like(g)                   # any solid in the HEAD voxels above
     for d in range(1, HEAD + 1): above[:, :-d, :] |= g[:, d:, :]
-    blocked = ndimage.binary_dilation(above, structure=np.array([[[0, 1, 0], [1, 1, 1], [0, 1, 0]]], bool).transpose(1, 0, 2))   # 0.3 m body radius, per layer
+    knee = np.zeros_like(g)                    # the same, starting one voxel up: a neighbour's next step (0.3 m) is not a wall
+    for d in range(2, HEAD + 1): knee[:, :-d, :] |= g[:, d:, :]
+    blocked = above | ndimage.binary_dilation(knee, structure=np.array([[[0, 1, 0], [1, 1, 1], [0, 1, 0]]], bool).transpose(1, 0, 2))   # 0.3 m body radius, per layer
     stand = g & ~blocked
     stand[:, -HEAD - 1:, :] = False
     st = np.zeros((3, 3, 3), bool)             # 4-neighbours across, any of three heights (a step of one voxel)

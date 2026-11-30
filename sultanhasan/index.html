@@ -684,7 +684,12 @@ function buildPortal(d){
   const wg = new THREE.ExtrudeGeometry(sh, {depth: T, bevelEnabled: false}); wg.translate(0, 0, -T);
   put(wg, mats.court, 0, 0, 0);
   // recess back wall (closes the hole at the back so the recess reads as a niche) and platform
-  box(P.recess_w + 1, P.recess_apex, 0.4, mats.court, 0, 0, -T - 0.2);
+  { const bw = P.recess_w + 1, bs = new THREE.Shape([[-bw / 2, 0], [bw / 2, 0], [bw / 2, P.recess_apex], [-bw / 2, P.recess_apex]].map(([x, y]) => new THREE.Vector2(x, y)));
+    const dw = P.door_w - .4; bs.holes.push(new THREE.Path([[-dw / 2, P.platform], [-dw / 2, P.door_top], [dw / 2, P.door_top], [dw / 2, P.platform]].map(([x, y]) => new THREE.Vector2(x, y))));   // the doorway is open (BENCHMARK part 1)
+    const bg = new THREE.ExtrudeGeometry(bs, {depth: .4, bevelEnabled: false}); bg.translate(0, 0, -T - .4); put(bg, mats.court, 0, 0, 0); }
+  // inside the door: a flight down from the door platform to the ground-floor level of the vestibule (19 risers of about 0.19 m)
+  { const nS = 19, rise = (P.platform - 1.9) / nS, run = .4, dw = P.door_w - .4;
+    for (let j = 0; j < nS; j++) box(dw, P.platform - (j + 1) * rise - 1.9 + .02, run, stoneB, 0, 1.9 - .02, -T - .4 - (j + .5) * run); }
   // three-step cornice, then cresting of pointed merlons
   const ch = (P.cornice_top - P.cornice_y) / 3;
   [0.4, 0.8, 1.2].forEach((pr, i) => box(W + 2 * pr + 2.0, ch, T + pr, i % 2 ? stoneA : stoneB, 0, P.cornice_y + i * ch, -T / 2 + pr / 2));
@@ -696,8 +701,7 @@ function buildPortal(d){
   put(new THREE.SphereGeometry(1.6, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), stoneA, 0, P.hood_y1, -T + 1.0);
   // inscription band, door with frame, upper grille
   box(P.recess_w - 1.6, 1.6, .2, gold, 0, P.band_y, -T + .35);
-  box(P.door_w + 1.2, P.door_top - P.platform + .6, .15, stoneB, 0, P.platform, -T + .3);
-  box(P.door_w, P.door_top - P.platform, .2, dark, 0, P.platform, -T + .4);
+  for (const sd of [-1, 1]) box(.6, P.door_top - P.platform + .6, .15, stoneB, sd * (P.door_w / 2 + .3), P.platform, -T + .3);   // door jambs (the doorway itself is open)
   box(2.4, 2.4, .2, dark, 0, P.door_top + 1.2, -T + .4);
   // broad stone frame round the arch, and the stacked panel fields on the flanking pylons (Coste XXIV: Kufic squares and grilles in vertical stacks)
   const fo = archShape(P.recess_w + 2.6, P.recess_apex - P.platform + 1.3, 9.6).getPoints(14).map(q => new THREE.Vector2(q.x, q.y + P.platform));
@@ -712,14 +716,17 @@ function buildPortal(d){
     const nb = 9, lw = (P.door_w + 1.2) / nb, ly = P.door_top + .05;                                        // ablaq lintel: nine alternating blocks
     for (let k = 0; k < nb; k++) box(lw, .55, .22, k % 2 ? cream : red, (k - (nb - 1) / 2) * lw, ly, -T + .42);
     const lh = P.door_top - P.platform; for (const sd of [-1, 1]){                                         // two leaves, each with three panels and studs
-      for (let r = 0; r < 3; r++) box(P.door_w / 2 - .35, lh / 3 - .35, .1, wood, sd * P.door_w / 4, P.platform + .25 + r * lh / 3, -T + .53);
-      for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.14, .14, .06, stud, sd * (P.door_w / 4 + (c ? .6 : -.6)), P.platform + .6 + r * lh / 4.3, -T + .62); }
+      const lz = -T + .5 + (P.door_w / 2) / 2;                                                                  // the leaves stand open against the sides of the recess
+      for (let r = 0; r < 3; r++) box(.1, lh / 3 - .35, P.door_w / 2 - .35, wood, sd * (P.door_w / 2 + .15), P.platform + .25 + r * lh / 3, lz);
+      for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.06, .14, .14, stud, sd * (P.door_w / 2 + .08), P.platform + .6 + r * lh / 4.3, lz + (c ? .6 : -.6)); }
     const wg = new THREE.Shape(archShape(.95, 2.6, .7).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));   // windows either side of the door, under the hood
     for (const sd of [-1, 1]) for (const dy of [0]){ const m = new THREE.Mesh(new THREE.ShapeGeometry(wg), dark); m.position.set(sd * (P.recess_w / 2 - 1.3), P.door_top + 1.0 + dy, -T + .42); m.updateMatrix(); m.applyMatrix4(G); scene.add(m); } }
   // steps from the street up to the platform
   // Coste's flight runs along the façade to the right of the recess (viewer's right = local +x) and descends away from the door platform
-  { const xs = P.recess_w / 2 + 0.3, xe = P.screen_w / 2 - 0.4, nSt = 9, dxs = (xe - xs) / nSt;
-    for (let j = 0; j < nSt; j++){ const x0 = xs + j * dxs, w = xe - x0; box(w, P.platform - j * 0.62, 2.6, stoneA, x0 + w / 2, 0, 1.3); } }
+  // 28 risers of 0.2 m (Coste's 9 drawn steps would rise 0.62 m each: the drawing shows the flight, not every step); a landing in front of the recess joins it to the door
+  { const xs = P.recess_w / 2 + 0.3, xe = P.screen_w / 2 - 0.4, nSt = 28, rise = P.platform / nSt, dxs = (xe - xs) / nSt;
+    for (let j = 0; j < nSt; j++){ const x0 = xs + j * dxs, w = xe - x0; box(dxs + .01, P.platform - j * rise, 2.6, stoneA, x0 + dxs / 2, 0, 1.3); }
+    box(P.recess_w + .6, P.platform, 2.6, stoneA, 0, 0, 1.3); }
   window.__portalAt = [O.x, O.z, +(ang * 180 / Math.PI).toFixed(1)];
 }
 let busyMs = 0, lapT = 0;                                   // CPU time spent building, excluding the pauses between stages
@@ -729,7 +736,7 @@ async function tick(){                                      // yield to the brow
 fetch('walls3d.json').then(r => r.json()).then(async d => {
   window.__fetchMs = +(performance.now() - __t0).toFixed(0); const __t1 = performance.now(); lapT = __t1;
   let nPieces = 0;
-  for (const p of d.pieces){
+  for (const p of d.pieces_cut || d.pieces){          // doorways cut by tools/openings.py; d.pieces stays whole for the decoration code
     if (++nPieces % 12 === 0) await tick();
     const shape = new THREE.Shape(p.outer.map(([x,z]) => new THREE.Vector2(x, z)));
     for (const h of p.holes) shape.holes.push(new THREE.Path(h.map(([x,z]) => new THREE.Vector2(x, z))));
@@ -737,6 +744,11 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     g.rotateX(Math.PI/2);          // shape y -> world z, extrusion points down from y=0
     g.translate(0, p.h, 0);        // stand it on the ground
     add(new THREE.Mesh(g, mats[p.tier]));
+  }
+  for (const L of d.lintels || []){                          // the wall above each doorway cut by tools/openings.py
+    const shape = new THREE.Shape(L.outer.map(([x,z]) => new THREE.Vector2(x, z)));
+    const g = new THREE.ExtrudeGeometry(shape, {depth: L.y1 - L.y0, bevelEnabled: false}); g.rotateX(Math.PI/2); g.translate(0, L.y1, 0);
+    add(new THREE.Mesh(g, mats[L.tier]));
   }
 
   await tick();
