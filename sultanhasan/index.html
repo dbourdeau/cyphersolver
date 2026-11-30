@@ -140,7 +140,7 @@ function makeStone(cfg){
     return (at(i, j) * (1 - fx) + at(i + 1, j) * fx) * (1 - fy) + (at(i, j + 1) * (1 - fx) + at(i + 1, j + 1) * fx) * fy; };
   const rows = cfg.rows, rh = h / rows, jw = Math.max(2, Math.round(w / 256)), tones = [], L = cfg.light || 1;
   for (let r = 0; r < rows; r++){ const n = cfg.cols, bw = w / n, off = cfg.stagger ? ((r * 37) % 10) / 10 * bw : 0, lens = [];       // irregular bond, not a brick stagger
-    for (let k = 0; k < n; k++) lens.push({tone: (1 - (cfg.vary ?? .16) / 2 + rnd() * (cfg.vary ?? .16)) * L, warm: (rnd() - .5) * .04});
+    for (let k = 0; k < n; k++) lens.push({tone: (1 - (cfg.vary ?? .16) / 2 + rnd() * (cfg.vary ?? .16)) * L, warm: (rnd() - .5) * .04 + (cfg.band && r % 2 ? cfg.band : 0)});   // cfg.band: pink alternate courses (Coste XXV, XXVI)
     tones.push({lens, bw, off}); }
   for (let y = 0; y < h; y++){ const r = Math.min(rows - 1, Math.floor(y / rh)), yy = y - r * rh, T = tones[r];
     for (let x = 0; x < w; x++){
@@ -162,7 +162,7 @@ function makeStone(cfg){
 }
 // walls: a 4.8 m x 2.4 m tile (320 px per metre in high mode, 53 in low mode)
 // walls: finer 0.4 m courses, thin joints, little tone change between blocks (review c: the first version read as brick)
-const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 6, cols: 4, stagger: true, seed: 11, vary: .06, joint: .06}), ashlar = ASH.map, ashlarBump = ASH.bump;
+const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 6, cols: 4, stagger: true, seed: 11, vary: .06, joint: .06, band: .07}), ashlar = ASH.map, ashlarBump = ASH.bump;
 // floors: square marble flags, 0.8 m, a 3.2 m tile (paler)
 const PAVE = makeStone({px: LOW ? 128 : 1024, tile: [3.2, 3.2], rows: 4, cols: 4, stagger: false, seed: 29, light: 1.03});
 // the street: worn flags in a running bond, 1.0 m x 0.6 m (assumed, C), on the big ground plane (its UVs run 0..1 over 1800 m)
@@ -174,12 +174,12 @@ const beamTexFn = () => { const t = canvasTex(256, 256, (g, w, h) => { g.fillSty
       g.fillStyle = '#9a3f30'; g.fillRect(x + 22, 0, 6, h); g.fillStyle = '#b8993e'; g.fillRect(x + 32, 0, 3, h);
       for (let y = 0; y < h; y += 32){ g.fillStyle = 'rgba(184,153,62,.8)'; g.beginPath(); g.arc(x + w / 8, y + 16, 5, 0, 7); g.fill(); } } });
   t.repeat.set(1 / 2.4, 1 / 2.4); return t; };
-const COL = {roofs:0xc9bfac, court:0xc6bba6, portal:0xb5714f, mausoleum:0xc8bda8};      // one warm buff limestone for the whole building (review b: the mausoleum read darker than the flanks)      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
+const COL = {roofs:0xd6c6a6, court:0xd3c29f, portal:0xb5714f, mausoleum:0xd4c4a2};      // step 6: the building as Coste drew it, 1818-26: warm honey limestone      // one warm buff limestone for the whole building (review b: the mausoleum read darker than the flanks)      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})})]));
 for (const m of Object.values(mats)) weather(m);
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
-const domeMat = mk({color:0xf3ecdc, roughness:.95, side:THREE.DoubleSide});      // pale (review d: the dome read as dark)
+const domeMat = mk({color:0xeedfc8, roughness:.95, side:THREE.DoubleSide});      // Coste XXVI: a pale warm dome      // pale (review d: the dome read as dark)
 
 const ui = id => document.getElementById(id);
 ui('ui').classList.toggle('collapsed', innerWidth < 700);
@@ -204,7 +204,7 @@ const dadoTex = canvasTex(128, 512, (g, w, h) => {
 });
 // polychrome pavement: a patchwork of marble panels (Coste XXV shows the sahn floor as a carpet of geometric panels in red, blue-grey, green and cream)
 const carpetTex = canvasTex(512, 512, (g, w, h) => {
-  const pal = ['#a8968a', '#e6e1d6', '#8e8f8c', '#bdb8ac', '#77736c', '#d3cbbb'];     // white and grey marble with a little rose (reviews b-d: the coloured stars read as garish; the 2008 photograph shows white and grey opus sectile)
+  const pal = ['#b07a64', '#e3d9c2', '#7d8a96', '#a3a585', '#a6896a', '#cdb383'];     // step 6: Coste XXV's muted multicoloured marble paving     // white and grey marble with a little rose (reviews b-d: the coloured stars read as garish; the 2008 photograph shows white and grey opus sectile)
   g.fillStyle = '#d8ccae'; g.fillRect(0, 0, w, h);
   for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++){
     const x = c * w / 4 + 4, y = r * h / 4 + 4, sz = w / 4 - 8, a = (r * 3 + c) % pal.length, b = (r * 5 + c * 2 + 1) % pal.length, cx = x + sz / 2, cy = y + sz / 2;
@@ -253,7 +253,7 @@ const plane = (cx, cz, face, u, y0, y1, w, color, shape, mat) => {   // decal on
 };
 function buildMausoleum(Mz){
   const {cx, cz, outer, inner, floor, block_top:bt, drum_inner:di, drum_outer:dO, drum_top:dt, sill, win_top, pinnacle_top} = Mz;
-  const t = outer - inner, wall = mk({color:0xc8bda8, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
+  const t = outer - inner, wall = mk({color:0xd4c4a2, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
   // chamber floor / foundation fill
   const ft = carpetTex.clone(); ft.needsUpdate = true; ft.repeat.set(2 * inner / 6, 2 * inner / 6);       // polychrome marble floor of the tomb chamber (pattern as the sahn's, C)
   const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), LOW ? flat(0xcfc6b0) : mk({color: 0xffffff, roughness: .6, map: ft}))); fl.position.set(cx, floor/2, cz);
@@ -447,7 +447,7 @@ function buildSahn(d){
 }
 // smooth lime plaster with stains and patching (no joints), 4 m to the tile
 let plasterMat = null;
-const getPlaster = () => plasterMat || (plasterMat = (() => { const t = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#c9bfab'; g.fillRect(0, 0, w, h); let sd = 3; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
+const getPlaster = () => plasterMat || (plasterMat = (() => { const t = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#d4c4a4'; g.fillRect(0, 0, w, h); let sd = 3; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
     for (let i = 0; i < 1600; i++){ const v = 130 + r() * 100 | 0; g.fillStyle = `rgba(${v},${v - 8},${v - 22},${.08 + r() * .14})`; g.beginPath(); g.arc(r() * w, r() * h, 3 + r() * 30, 0, 7); g.fill(); }   // stains and patching, as photographed
     const im = g.getImageData(0, 0, w, h); for (let i = 0; i < im.data.length; i += 4){ const n = (r() - .5) * 30; im.data[i] += n; im.data[i + 1] += n; im.data[i + 2] += n; } g.putImageData(im, 0, 0); });
   t.repeat.set(1 / 4, 1 / 4); return mk({color: 0xffffff, roughness: .95, side: THREE.DoubleSide, map: t}); })());
@@ -1225,7 +1225,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   // (measured on the 2008 photograph of the qibla front and on Coste XXVI, which agree; the north minaret is a 17th-century rebuild).
   const M = d.minaret_profile, cream = flat(0xd9d3c5, THREE.DoubleSide), darkM = flat(0x2c3442, THREE.DoubleSide);
   const mUV = (g, su, sv) => { const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * su, uv.getY(i) * sv); return g; };   // UVs in metres
-  const bandTex = canvasTex(64, 128, (g, w, h) => { for (let i = 0; i < 4; i++){ g.fillStyle = i % 2 ? '#c9b994' : '#e3d7ba'; g.fillRect(0, i * h / 4, w, h / 4); }
+  const bandTex = canvasTex(64, 128, (g, w, h) => { for (let i = 0; i < 4; i++){ g.fillStyle = i % 2 ? '#d2a68e' : '#ecdfc2'; g.fillRect(0, i * h / 4, w, h / 4); }
     g.fillStyle = 'rgba(80,60,40,.35)'; for (let i = 0; i < 4; i++) g.fillRect(0, i * h / 4, w, 2); for (let i = 0; i < 4; i++) g.fillRect((i % 2) * w / 2, i * h / 4, 2, h / 4); });   // banded courses, 0.3 m each
   bandTex.repeat.set(1 / .6, 1 / 1.2);
   const bandMat = LOW ? stone : mk({color: 0xffffff, roughness: .9, map: bandTex, flatShading: true});      // flat shading: the octagonal faces read as faces

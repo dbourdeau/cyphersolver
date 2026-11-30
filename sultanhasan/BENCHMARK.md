@@ -173,3 +173,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    Low mode had grown to 57-65k triangles and failed part 4 (3.36 s, 28.5 fps): it now keeps 8-sided minaret cylinders, a
    16-ring dome, plain pointed merlons, flat mausoleum frames without hoods, no iwan-front cresting and no 3D mihrab; phone
    proxy 2.63 s, TBT 189 ms, 33.6 fps (47k triangles). A ?tri=1 debug switch reports triangles per build stage.
+6. One period: the building as Pascal Coste drew it in 1818-26 (his plates are the project's main source). Warm honey
+   limestone with alternate pink courses on every ashlar wall (plates XXV and XXVI), pink-and-white banded minaret shafts, a
+   pale warm dome, warmer plaster, and Coste XXV's muted multicoloured marble paving in the sahn (in place of the white and
+   grey of the 2008 photograph). The photographs stay references for forms the plates do not show.
