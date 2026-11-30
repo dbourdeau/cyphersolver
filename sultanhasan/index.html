@@ -517,8 +517,14 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const D = d.dome, rise = D.crown - D.spring, r0 = D.ring_radius;
   const R = (rise*rise + r0*r0) / (2*r0), c = r0 - R, th = Math.acos(-c / R);
   const prof = [];
-  for (let i = 0; i <= 40; i++){ const t = th * i/40; prof.push(new THREE.Vector2(Math.max(c + R*Math.cos(t), 0.001), R*Math.sin(t))); }
-  const dome = add(new THREE.Mesh(new THREE.LatheGeometry(prof, LOW ? 24 : 48), domeMat));
+  for (let i = 0; i <= 24; i++){ const t = th * i/24; prof.push(new THREE.Vector2(Math.max(c + R*Math.cos(t), 0.001), R*Math.sin(t))); }
+  const domeGeo = new THREE.LatheGeometry(prof, LOW ? 48 : 96);
+  { // vertical ribs as on the photographed dome: modulate the radius round the axis, fading out toward the crown (12 ribs in low mode, 24 otherwise)
+    const pos = domeGeo.attributes.position, nRib = LOW ? 12 : 24, H = D.crown - D.spring;
+    for (let i = 0; i < pos.count; i++){ const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i), r = Math.hypot(x, z); if (r < 1e-3) continue;
+      const f = 1 + .028 * Math.cos(nRib * Math.atan2(z, x)) * Math.max(0, 1 - y / (H * .92)); pos.setXYZ(i, x * f, y, z * f); }
+    domeGeo.computeVertexNormals(); }
+  const dome = add(new THREE.Mesh(domeGeo, domeMat));
   dome.position.set(D.cx, D.spring, D.cz);
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.25, .6, D.finial_top - D.crown, 10), stone));
   fin.position.set(D.cx, (D.finial_top + D.crown)/2, D.cz);
