@@ -202,7 +202,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    dome, two minarets); the Citadel's rise and wall line to the east.
    Bug found on the way: the glb export skipped every mesh flagged 'keep' (do not merge), so the mausoleum dome had been missing
    from the reading-room model since review j. Export now skips only 'noExport' meshes (ground, plan, sky, context).
-7. Yardstick: `tools/checklist.json` lists 53 elements the sources show, each present, approximate or missing with its source
+7. Yardstick: `tools/checklist.json` lists 52 elements the sources show, each present, approximate or missing with its source
    and confidence; `python -I tools/checklist.py` writes CHECKLIST.md and a score (present 1, approximate 0.5). This replaces the
    blind AI review as the measure of progress (it disagreed with itself by about a point per view between runs), alongside
    the user's own walkthroughs at milestones. The walk score (part 1) and the phone proxy (part 4) stay as they are.
