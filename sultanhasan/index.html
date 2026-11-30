@@ -1387,7 +1387,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   // step 3 (user, 1 Dec): real relief for the carving. Every bump map drawn on a canvas becomes a normal map computed from its heights
   // (Sobel gradients), so carving, lettering, lattice and joints catch the light by direction rather than only by brightness. High mode only.
   if (!LOW){ const cache = new Map();
-    const toNormal = (bt, k) => { if (cache.has(bt.uuid)) return cache.get(bt.uuid); const src = bt.image; if (!src || !src.getContext) return null;
+    const toNormal = (bt, k) => { if (cache.has(bt.uuid)) return cache.get(bt.uuid); const src = bt.image; if (!src || !src.getContext || src.width > 1024) return null;   // the big stone maps keep their bump (size)
       const w = src.width, h = src.height, sd = src.getContext('2d').getImageData(0, 0, w, h).data, c = document.createElement('canvas'); c.width = w; c.height = h;
       const g = c.getContext('2d'), out = g.createImageData(w, h), O = out.data, H = (x, y) => sd[(((y + h) % h) * w + ((x + w) % w)) * 4] / 255;
       for (let y = 0; y < h; y++) for (let x = 0; x < w; x++){
