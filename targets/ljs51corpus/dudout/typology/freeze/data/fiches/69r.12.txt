@@ -1,0 +1,22 @@
+# UNITÉ 69r.12
+
+## Record chains_all.json : 69r.12
+- style: "curled signs: loop+hook ('er'), sweep, triangle, inverted triangle, Pi, omega cup, long sin, ^ with a dot, 4-hook, 2-hook, crossed bars, h-hook, d-loop; dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "intro 69r l.11: ثم كتب لي مد الله ظلاله هذا المترجم من نظمه السعيد ('then he, may God extend his shade, wrote me this cipher of his own blessed verse'); after it 69v l.5: فحللته بعد تعب لغرابته وهو ('I solved it after effort, because of its strangeness, and it is'); 69v l.8-10: ظل كتبها بالظا من اخوتك كان وساما بالهمز ليس / فيه تاسيس والجيم على صيغتين سهوا ثم كتبت له / عظم الله شانه ('he wrote ظل with za ...; وشأما with hamza; there is no ta'sis in it; and the jim in two forms, by mistake. Then I wrote to him')"
+- notes: "The note's 'jim in two forms by mistake' (cf. the waw on 64r) means the master used two different signs for jim in this cipher."
+- fit_check: "fits: 69 signs vs 68 letters (with the hamza of وشأما); about 21 groups vs 19 words. Checked: قد 2, ظل 2, عنه 3, هواه 4 (loop = ha at both ends of هواه and at the end of عنه); the opening والصب comes as 2 + 3 (a divider after وا or و ال); يمينا تارة = 4 + 5 against 5 + 4 (a word break displaced by one sign); the rest checked by total only."
+- answered: "yes"
+- plaintext.text: "والصب قد ظل عنه هواه يمينا تارة جوب [?] وشأما / فهو نضو الوف غارب نضو قداري [?] كل مطلع منه نجما"
+
+## Ligne keys_eye/REPORT.md
+| 69r.12 | 68 | 68 | 68 | 23 | 9 | 100.0% / 100.0% (59 occ.) | n/a | consistent: all recurring signs retain their values, and two different signs represent jīm as the compiler records. |
+
+## keys_eye/69r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 68
+- letters: 68
+- measures: {"signs_total": 68, "letters_total": 68, "aligned_pairs": 68, "shapes": 23, "singleton_shapes": 9, "repeated_occurrences": 59, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ج": ["S16", "S23"]}}
+- verdict: "consistent: all recurring signs retain their values, and two different signs represent jīm as the compiler records."
+- notes: "A divider splits وا | لصب in the opening. The four signs after هواه are ي م ن ا (يمنا, Yemen in the accusative); تارة has four further signs. The next word begins with the same toothed yāʾ then an upright with hooked head: يجوب. The verse reads يمنا تارة يجوب وشأما, “at times he traverses Yemen and Syria.” The two signs for قد recur at the opening of 69v l.3 and the following group is ا ر ي (أرى). Initial jīm in يجوب uses the hooked upright; medial jīm in نجما uses the oblique double bar. The normalized cipher form وشاما represents the clear copy’s وشأما; there is no extra sign for seated hamza."
+- fit_against_record_wording: "68 signs in lines of 12,12,12,14,12,6. يمنا lacks the second yāʾ in the recorded يمينا, while يجوب includes the preceding yāʾ missing from the recorded جوب. قد | أرى is clearly divided."

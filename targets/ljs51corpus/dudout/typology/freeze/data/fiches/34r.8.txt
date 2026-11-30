@@ -1,0 +1,21 @@
+# UNITÉ 34r.8
+
+## Record chains_all.json : 34r.8
+- style: "hooks and cups: ta with stem (ط), sin curl (ﺶ), lh loop, inverted U, long ya-barree, d-hook (S), 9, triangle 5, kaf/'<', V-bar, long kaf-ha; dotted stem dividers"
+- red_gloss: false
+- technique_note: "34r l.7: thumma kataba li ba'da dhalika = 'then he (al-Ala'i) wrote to me after that'; 34v l.2: fa-lam yanhall illa ba'da su'uba wa-huwa = 'it was not solved except with difficulty, and it is'; 34v l.5: thumma katabtu hallaha wa-arsaltuha ila bayna yadayhi = 'then I wrote its solution and sent it into his presence'"
+- notes: "Plaintext as written: هيات (not هيهات), لكوب in the first hemistich against لركوب in the second; a pun verse on sam/ham (jinas). Two dots at the right margin of 34r l.8 not counted."
+- fit_check: "fits exactly: 77 signs by eye = 77 letters; 20 dividers (about 20-21 groups) vs 20 words. Segmenter 76: it misses the last sign of 34r l.8 (written apart at the left end) and takes one 9-sign on l.10 for a divider, and splits one divider on l.13."
+- answered: "yes"
+- plaintext.text: "هيات كميتنا لكوب ولجام ليست بكميت لركوب ولجام / كم سام سيأها بما عملك سام هذا ولكم حام على ذلك حام"
+
+## Ligne keys_eye/REPORT.md
+| 34r.8 | 77 | 77 | 77 | 18 | 5 | 97.2% / 98.6% (72 occ.) | n/a | consistent, two single breaks (ي in سيأها, ع in عملك) |
+
+## keys_eye/34r.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 77
+- letters: 77
+- measures: {"signs_total": 77, "letters_total": 77, "words": 20, "groups": 19, "aligned_pairs": 77, "surplus_signs": 0, "dropped_letters": 0, "shapes": 18, "singleton_shapes": 5, "singletons": ["S13", "S14", "S16", "S18", "S7"], "repeated_occurrences": 72, "consistency_letter": 0.972, "consistency_skeleton": 0.986, "letters_with_two_or_more_shapes": {"ا": ["S3", "S14", "S16"]}}
+- verdict: "key consistent: 77 signs = 77 letters, 70/72 repeated occurrences (97.2%; skeleton 98.6%); breaks: the chevron (ب, 4 times) is ي once (سيأها, same skeleton), and the سـ-teeth sign (ي, 5 times) is ع once (عملك); ا has a main sign and two e-curls seen once."
+- notes: ["Text as enciphered = the record's: هيات كميتنا لكوب ولجام ليست بكميت لركوب ولجام / كم سام سياها بما عملك سام هذا ولكم حام على ذلك حام (hamza of سيأها not written).", "Look-alike pair separated (cmp_t.png): the closed b-loop on a stem is و, the open ط-shape is س.", "Counts by eye: 12, 13, 13, 12, 11, 10, 6 = 77 (record by eye 77). The small s-hooks standing alone at the left end of l.8 and l.9 are the ك of لكوب and بكميت. 19 dividers for the 19 word ends inside the text."]

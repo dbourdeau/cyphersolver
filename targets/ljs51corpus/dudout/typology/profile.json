@@ -10,8 +10,8 @@
  ],
  "conditions": {
   "inputs": [
-   "key files (targets/ljs51corpus at d8ac608093)",
-   "printed treatise text (OpenITI, Qalqashandi, Subh al-a'sha)"
+   "transcription",
+   "published key"
   ],
   "first_date": "2026-11-28",
   "last_date": "2026-11-28",
@@ -19,14 +19,27 @@
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
    "Claude Sonnet (Anthropic), the two blind coders"
-  ]
+  ],
+  "attack": "none"
  },
  "solution": [
   {
    "date": "2026-11-28",
-   "kind": "analysis",
-   "what": "Coding grid v1 (8 automatic, 7 hand-coded dimensions) frozen with tools/holdout/freeze.py (manifest sha256 b569138d5696373c0956db3865a1614d568209709f0e81a3f1bacabf7b3a1e6c); 207 documents coded; Cohen's kappa between two blind coders on 30 documents (seed 3030), criterion >= 0.80 per dimension.",
-   "result": "worked: kappa 0.91-1.00 on all seven hand-coded dimensions (criterion 0.80); the skeleton class is absent from the sample"
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Coding grid v1 (8 automatic, 7 hand-coded dimensions) frozen with tools/holdout/freeze.py (manifest sha256 b569138d5696373c0956db3865a1614d568209709f0e81a3f1bacabf7b3a1e6c, posted on #1023); 207 documents coded from Daniel Bourdeau's chain records and by-eye key files at d8ac608093; Cohen's kappa between two blind coders on 30 documents (seed 3030), criterion >= 0.80 per dimension. Kappa 0.91-1.00 on all seven hand-coded dimensions; the skeleton class is absent from the sample. Two rows (99r.10, 1v.3) corrected after review, outside the sample (README, Changelog).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "The 207 documents set against Qalqashandi, Subh al-a'sha 9:229-231 (OpenITI printed text) and against the Miftah al-kunuz as cited in prior_art_2.md; Mrayati vol. 3 (English) not seen.",
+   "result": "worked"
   }
  ]
 }

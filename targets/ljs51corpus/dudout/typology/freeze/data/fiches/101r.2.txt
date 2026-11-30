@@ -1,0 +1,23 @@
+# UNITÉ 101r.2
+
+## Record chains_all.json : 101r.2
+- style: "the rounded alphabet of 100r.8 and 100v.6 (< = alif, 4 = lam, kaf-ha = ya', 1 = nun, lam-ha = kaf, waw-loop = waw, mim-hook = mim, w = qaf, triangle = ra') with new signs for dal (triangle with a dot) and 'ayn (4 with a hook), as the compiler says; divider = dotted alif stroke; no red gloss"
+- red_gloss: false
+- technique_note: "101r l.1 (introduction): ومما كتبه تاج الدين المذكور بالشرح ايضا ('and of what the aforementioned Taj al-Din wrote, with the explanation, too'). l.8: فحللته في الحال لسهولته وهو. l.11-12: وهذه الثنى[?] كلها ما غير فيها سوى العين والدال وباقي / الحروف على ما هي عليه واظنه سهوا ولم يقصد ('in all of these [?] nothing was changed except the 'ayn and the dal, the other letters being as they were; I think it was an oversight, not intended'): i.e. the same alphabet as Taj al-Din's two previous ciphers except two letters. The first word after وهذه is not certain (الثنى or البنى as written). Left margin beside l.11: ترجمها[?] (or نرجمها) followed by a small loop; beside l.6-7: سهو with a small ح-like mark above (a reader's or the compiler's mark, perhaps for the short group in l.7)."
+- notes: "The marginal سهو beside l.6-7 may flag the short group. Clean otherwise; stain at the top of the page above l.1."
+- fit_check: "fits (72 signs vs 74 letters, within 2); 19 groups = 19 words. Every group fits its word except two, each one sign short and each containing a composite triangle sign: اعياد = 4 signs (alif, 'ayn, kaf-on-triangle, dotted triangle = dal: the ya-alif pair on one sign, or the second alif dropped) and الحساد = 5 signs (alif, lam, triangle-with-tail, alif, dotted triangle: ح and س on one sign, or a letter dropped). Read through: < = ا, 4 = ل (كلها, الا, الحساد), kaf-ha = ي (يا, مياد, ايام, تهجرني), dotted triangle = د (مياد, اعياد, عندما, الحساد), plain triangle = ر (رضاك, تهجرني, حذرا)."
+- answered: "yes"
+- plaintext.text: "يا غصن نقا قوامه مياد ايام رضاك كلها اعياد / ما اكثر حزني عندما تهجرني الا حذرا ان تشمت الحساد"
+- style de la chaîne citée 100r.8: "rounded letter- and numeral-like glyphs: < (= alif), 1 (= nun), 3/ba-hook (= ba'), 4 (= lam), lam-ha shape (= kaf), kaf-ha shape (= ya'), loop (= zay/za'), 5 (= ta'?), waw-loop (= waw), ha-hooks (= ha', jim), mim-like hook (= mim); divider = dotted alif stroke; no red gloss"
+
+## Ligne keys_eye/REPORT.md
+| 101r.2 | 74 | 74 | 74 | 21 | 9 | 95.4% / 95.4% (65 occ.) | n/a | partly consistent: the open crossed shape appears equally often for ه and ح. Other repeated forms keep a single value. |
+
+## keys_eye/101r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 74
+- letters: 74
+- measures: {"signs_total": 74, "letters_total": 74, "aligned_pairs": 74, "shapes": 21, "singleton_shapes": 9, "repeated_occurrences": 65, "consistency_letter": 0.9538461538461539, "consistency_skeleton": 0.9538461538461539, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: the open crossed shape appears equally often for ه and ح. Other repeated forms keep a single value."
+- notes: "Above row 4, a small chevron supplies the missing ا in اعياد. In the left margin of row 7 a forked loop and teeth supply س in الحساد; a bent insertion mark specifies the position. Both are transcribed in logical order. The common footed comb ends اكتم, also supported by the clear verse, compared with اكثر in the record. The divider separates عند and ما. No red gloss."
+- fit_against_record_wording: {"note": "اكتم instead of اكثر; عند and ما are separated."}

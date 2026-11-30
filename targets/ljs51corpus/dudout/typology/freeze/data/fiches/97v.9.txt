@@ -1,0 +1,21 @@
+# UNITÉ 97v.9
+
+## Record chains_all.json : 97v.9
+- style: "letter-like glyphs: ta-shape (= dhal), 'ayn/4-hook (= ha'), closed loop like medial ha (= alif), T-bar (= ba'), kaf-like hook (= lam), box 8 (= mim), small circle (= fa'), 3/dhal-hook (= ya'), 2-hook (= ha'/jim), triangle (= dal), = (= ra'), sin-curve (= waw); divider = dotted alif stroke"
+- red_gloss: true
+- technique_note: "97v l.8: وكتبت له بيتا ('and I wrote him a verse'); l.12: فحله مع قلته وقلة حروفه وتكرر الفاظه فسبحان الوهاب وهو ('he solved it despite its shortness, the fewness of its letters and the repetition of its words - glory to the Bestower - and it is'). Note the verb فحله: the recipient solved the compiler's cipher."
+- notes: "Clean; a worm track at the left end of l.9 below the last sign. A catchword-like mark at the foot left (وارس..., the first word of 98r)."
+- fit_check: "fits exactly: 34 signs = 34 letters; 10 groups = 10 words (4,5,2,3,(1 / 3),4,2,4,2 / 4; واجر runs over the line end)."
+- answered: "yes"
+- plaintext.text: "ذهاب المال في حمد واجر ذهاب لا يقال له ذهاب"
+
+## Ligne keys_eye/REPORT.md
+| 97v.9 | 34 | 34 | 34 | 15 | 9 | 100.0% / 100.0% (25 occ.) | 34/34 | consistent: the three ذهاب groups repeat their letters in the same order. |
+
+## keys_eye/97v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 34
+- letters: 34
+- measures: {"signs_total": 34, "letters_total": 34, "aligned_pairs": 34, "shapes": 15, "singleton_shapes": 9, "repeated_occurrences": 25, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"م": ["S6", "S10"]}}
+- verdict: "consistent: the three ذهاب groups repeat their letters in the same order."
+- notes: "The small upright barred boxes for mīm in المال and حمد differ in height and number of internal bars."

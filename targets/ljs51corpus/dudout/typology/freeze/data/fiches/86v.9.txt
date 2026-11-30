@@ -1,0 +1,22 @@
+# UNITÉ 86v.9
+
+## Record chains_all.json : 86v.9
+- style: "Coptic-looking letters (the compiler's 'Coptic pen'): pi (= 'ayn), D/triangle (= dal), I (= ya'), mu-hump (= nun), zigzag xi (= sin), chi-hook (= ta'), loop-on-bar (= qaf), upsilon loop (= ra'), epsilon (= waw), delta with loop (= alif), lambda (= lam), c with dot (= fa'), plus the هو-shaped sign (= mim here)"
+- red_gloss: false
+- technique_note: "86v l.8: وكتبت له ايضا بالقلم القبطي لمناسبة اللفظ الكا[?] ('and I wrote to him also in the Coptic pen, to suit the wording ...'; last word not read: الكاٮه/الكابه). The suiting word is the opening of the plaintext, عقد تسعين, which the compiler explains on 87r l.1-2: عقد تسعين بالحساب القبطي ضم السبابة الى اصل الابهام / قويا ('the knot of ninety in the Coptic reckoning: joining the index finger to the root of the thumb, tightly'), i.e. finger-reckoning by the Coptic reckoning, a figure for a tight (ضيق) chest."
+- notes: "Clean; a brown stain crosses l.10-12 without hiding signs. The 'Coptic pen' signs are Coptic-letter-like shapes (pi, mu, chi, xi, epsilon, delta, lambda, upsilon), used as a simple substitution."
+- fit_check: "fits: 41 signs vs 42 letters; 9 groups = 9 words, group by group 3,5,3,4,5,6,5,5,5 (همومي runs over the line end). Read through by eye: I = ي (تسعين, ضيق, صدري, ورزقي, همومي, وفكري), D = د (عقد, صدري, الدنيا), pi = ع (عقد, تسعين, واتساع), loop-on-bar = ق (عقد, ضيق, ورزقي), upsilon = ر (صدري, ورزقي, وفكري), epsilon = و (ورزقي, واتساع, وفكري), delta = ا. The missing letter: الدنيا has 5 signs (ا ل د + the arc-topped epsilon + ا): either the arc above the epsilon is the ya (then 42 = 42) or the cipher writes الدنا."
+- answered: "yes"
+- plaintext.text: "عقد تسعين ضيق صدري ورزقي واتساع الدنيا همومي / وفكري"
+
+## Ligne keys_eye/REPORT.md
+| 86v.9 | 41 | 41 | 41 | 19 | 9 | 100.0% / 100.0% (32 occ.) | n/a | consistent on the visible main-line signs; an arc over the ن-shape in الدنيا has no independently established value. |
+
+## keys_eye/86v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 41
+- letters: 41
+- measures: {"signs_total": 41, "letters_total": 41, "aligned_pairs": 41, "shapes": 19, "singleton_shapes": 9, "repeated_occurrences": 32, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ن": ["S7", "S15"]}}
+- verdict: "consistent on the visible main-line signs; an arc over the ن-shape in الدنيا has no independently established value."
+- notes: "Eighth group spans the line break. In الدنيا the arc over the shouldered ن is real, but does not look like the I-sign used for ي elsewhere. Counted as a marked variant. The aligned five signs encode الدنا; if the upper arc supplies ي the group instead uses a two-letter sign."
+- fit_against_record_wording: {"record_letters": 42, "aligned_pairs": 41, "notes": "The clear copy has الدنيا, with one more letter than the five main-line signs. The extra arc could carry ي."}

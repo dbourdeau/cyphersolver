@@ -1,0 +1,21 @@
+# UNITÉ 29r.4
+
+## Record chains_all.json : 29r.4
+- style: "small curls and hooks: 3-like, B, s-curl, sin stroke, comb (E on its side), T, ring-in-box, 2/9/4 numeral-like, 'ayn-like', triangle-on-stem, fork; dotted stem dividers"
+- red_gloss: false
+- technique_note: "29r l.3: wa-kataba li = 'and (someone, unnamed) wrote to me'; 29r l.9-10: fa-halaltuhu sari'an wa-l-baytan li-l-shaykh 'Abd al-'Aziz al-Dabrini [?] wa-huma = 'I solved it quickly; the two verses are by shaykh Abd al-Aziz al-Dabrini [nisba doubtful], and they are'; 29r l.13 - 29v l.1: wa-azunnuha bi-l-tha' al-muthallatha katabaha 'ala lughat al-Misriyyin wa-laha ma'na bi-l-muthannat aydan = 'I think he wrote it with the three-dotted tha' (ثم), after the speech of the Egyptians, and it has a meaning with the two-dotted ta' (تم) as well' - a remark on the first word of the plaintext (ما ثم / ما تم), i.e. the Egyptian merger of th and t"
+- notes: "التي is written with the alif barely separated (لتي), counted as 4 letters. The compiler's note on th/t says the cipher spells the first word with one value that reads both ways; the count does not decide which."
+- fit_check: "fits: 55 signs (segmenter 55; by eye 55 after offsetting its errors: on l.4 two signs taken as dividers and one divider taken as a sign; on l.8 one sign boxed twice) vs 55 letters; 14 dividers / 14-15 groups vs 14 words."
+- answered: "yes"
+- plaintext.text: "ما ثم الا ما يريد فدع همومك واطرح / واترك خواطرك التي [?] شغلت فوادك تنشرح"
+
+## Ligne keys_eye/REPORT.md
+| 29r.4 | 55 | 55 | 55 | 19 | 6 | 98.0% / 98.0% (49 occ.) | n/a | consistent but one sign writes ث (ثم) and ش (تنشرح): the compiler's ثم/تم note |
+
+## keys_eye/29r.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 55
+- letters: 55
+- measures: {"signs_total": 55, "letters_total": 55, "words": 14, "groups": 14, "aligned_pairs": 55, "surplus_signs": 0, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 6, "singletons": ["S10", "S16", "S17", "S18", "S19", "S9"], "repeated_occurrences": 49, "consistency_letter": 0.98, "consistency_skeleton": 0.98, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent at letter level, consistent in its own terms: 55 signs = 55 letters, 48/49 repeated occurrences (98.0%); one sign (Bw) writes both three-dot letters, ث in ثم and ش in تنشرح, which is what the compiler's note on ثم/تم points at; ش also has its own sign (Xb) in شغلت. Every other shape takes one letter."
+- notes: ["Text as enciphered = the record's: ما ثم الا ما يريد فدع همومك واطرح / واترك خواطرك التي شغلت فوادك تنشرح.", "The first word: ثم is written with Bw (6-loop under a long hooked bar), not with Bl, the sign of ت in واترك, التي, شغلت, تنشرح; Bw comes back for ش in تنشرح. The compiler (29r l.13-29v l.1) reads ثم and says تم also gives sense: on this evidence the encipherer wrote a sign for the three-dotted letter, not ت.", "Counts by eye: 13, 11, 13, 11, 7 = 55 (record 55). 14 groups = 14 words.", "ع (6 with a rising tail), ح (6) and خ (٦) are three different hook shapes."]

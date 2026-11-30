@@ -1,0 +1,22 @@
+# UNITÉ 70v.11
+
+## Record chains_all.json : 70v.11
+- style: "a new cursive family: smooth connected sweeps and hooks like distorted Arabic letter forms (ha-curve, S-hook, b-loop, d-hook, long sin, heart-shaped loop, triangle, 8-loop); dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "70v l.8-10: وكتبت له بيتين قد بين [?] للمارهين [?] من المهملات / التي ذكرتها في كتاب العروض المجملة في المجموعة / والمهملة ولكن غيرت منهما لفظتين لنكر اداة التعريف ('I wrote him two verses in one of the muhmal (unused) metres that I set out in the book of prosody, ... but I changed two words in them to avoid the article'); after it 71r l.4: فحله سريعا وارسله وهو ('he solved it quickly and sent it, and it is'); 71r l.7: وهو في الاصل لا تدن من الخيام تقل غيرتها ('in the original it is: لا تدن من الخيام تقل غيرتها' - the unchanged wording with the article). NB: المهملات here are the unused metres of the prosody book, not undotted letters: the verses contain dotted letters (قلت, بنجد, تتبع ...), so this is not a lipogram."
+- notes: "71r l.7 (the original wording) is not part of the enciphered pair. Draft's counts (17, 14, 16 / 18, 20, 15) were far too high."
+- fit_check: "fits within the count's margin: about 65 signs (+-3) vs 63 letters; 16 groups = 16 words. Group check only at the end: الغصون 2 + 4 over the line end (71r l.2-3), تخجل as 2 + 2 (a divider-like mark inside). Not checked word by word."
+- answered: "yes"
+- plaintext.text: "كم قلت لصاحبي بنجد لا تتبع حبا [?] مهم [?] فتقتل / فهارشا [?] اذا انثنى من قامته الغصون تخجل"
+
+## Ligne keys_eye/REPORT.md
+| 70v.11 | 62 | 62 | 62 | 22 | 8 | 98.1% / 100.0% (54 occ.) | n/a | partly consistent: the repeated signs recover خيامهم and فيها رشا; the toothed-curve family covers both ʿayn and ghayn. |
+
+## keys_eye/70v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 62
+- letters: 62
+- measures: {"signs_total": 62, "letters_total": 62, "aligned_pairs": 62, "shapes": 22, "singleton_shapes": 8, "repeated_occurrences": 54, "consistency_letter": 0.9814814814814815, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: the repeated signs recover خيامهم and فيها رشا; the toothed-curve family covers both ʿayn and ghayn."
+- notes: "70v l.12 has three signs in تبع, not four: one upright b-form (tāʾ), the doubled horizontal of bāʾ and the toothed curve. Line 13 resolves خيامهم, with yāʾ as in لصاحبي and two identical triangle-on-baseline mīms. On 71r l.1 a divider follows فيها, then a separate three-sign رشا (“a fawn”). The next line begins تثنى: tāʾ, loop-footed upright, nūn and yāʾ. The four signs of تخجل follow an ordinary word separator; the vertical just before nūn in الغصون accompanies the preceding triangle-on-baseline. The upper hook of the first qāf in قلت differs in ink flow from the two rounded peaks in the later qāfs."
+- fit_against_record_wording: "62 signs in 16 groups. The verse includes لا تبع خيامهم فتقتل / فيها رشا اذا تثنى, resolving the record’s doubtful حبا مهم and فهارشا."

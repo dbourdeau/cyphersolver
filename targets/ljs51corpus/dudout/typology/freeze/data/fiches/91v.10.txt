@@ -1,0 +1,21 @@
+# UNITÉ 91v.10
+
+## Record chains_all.json : 91v.10
+- style: "angular invented glyphs: inverted T (= alif), X with a hat (= lam), Pi (= ya'), E-box (= ta'), a هو-shaped loop pair (= mim), crossed K-diamond (= ha'), spiral (= dal, the 'spiral signs' of 92r), U-swirl (= ba'), w (= sin), 3 (= dhal), I (= jim)"
+- red_gloss: false
+- technique_note: "91v l.9: وكتبت له بيتين هما لابرهيم بن المهدي كتبهما للمامون ('and I wrote to him two verses, by Ibrahim b. al-Mahdi, which he wrote to al-Ma'mun'). After the plaintext 92r l.8-9: ورايتها في بعض الكتب مكان قربت ادنيت وكتبت / له اسبغ الله ظلاله ('I have seen it in some books with adnaytu in place of qarrabtu'); the cipher has قربت (4 signs)."
+- notes: "Clean. The cipher has قربت, the reading of the plaintext, not the variant ادنيت mentioned after it."
+- fit_check: "fits: 84 signs vs 85 letters; the hamza of ماء is not enciphered (ما, 2 signs). 23 groups = 23 words (البشاشة, بالعين and في run over line ends). Read by eye: inverted T = ا (اذا, ما, البشاشة, العين, التي, الي, بها, سالف, الدهر), X = ل, Pi = ي (جيت, مجلسي, يقطر, لي, العين, التي, سيدي x2, الي, في), E-box = ت (وكنت, جيت, قربت, التي, كنت, تنظر), هو-loop = م (ما, مجلسي, من, ماء, فمن), spiral = د (سيدي, الدهر), K-diamond = ه (ووجهك, البشاشة, بها, الدهر)."
+- answered: "yes"
+- plaintext.text: "وكنت اذا ما جيت قربت مجلسي ووجهك من ماء البشاشة / يقطر / فمن لي بالعين التي كنت سيدي الي بها في سالف الدهر / تنظر"
+
+## Ligne keys_eye/REPORT.md
+| 91v.10 | 84 | 84 | 84 | 21 | 4 | 100.0% / 100.0% (80 occ.) | n/a | consistent: all repeated shapes keep one value. |
+
+## keys_eye/91v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 84
+- letters: 84
+- measures: {"signs_total": 84, "letters_total": 84, "aligned_pairs": 84, "shapes": 21, "singleton_shapes": 4, "repeated_occurrences": 80, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: all repeated shapes keep one value."
+- notes: "The terminal hāʾ of البشاشة has the flanked diamond of وجهك, بها and الدهر; the two shīns have joined rails. ما has no separate terminal hamza sign."

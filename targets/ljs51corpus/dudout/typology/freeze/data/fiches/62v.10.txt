@@ -1,0 +1,22 @@
+# UNITÉ 62v.10
+
+## Record chains_all.json : 62v.10
+- style: "letter-like invented signs: ha/ayn curve (very frequent), waw-like loop with tail (3), sin-wave ω, Pi, =H bar sign, small circle, V, ^, <, loop-on-stem (like ظ), fa-loop; dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "intro 62v l.9: ثم كتب له احسن الله اليه في الدنيا والاخرة ('then he wrote to him, may God reward him in this world and the next'); after it l.13: فحله وارسله وهو ('he solved it and sent it, and it is')"
+- notes: "The draft's counts (22, 25, 11) were wrong. Segmenter one sign short on l.11."
+- fit_check: "fits: 36 signs = 36 letters as written (هبا, no hamza); 10 word groups = 10 words; group sizes 4,2,4,4,3,3,3,6,4,3 = واذا ما رياح جودك هبت صار قول العذال فيها هبا exactly."
+- answered: "yes"
+- plaintext.text: "واذا ما رياح جودك هبت صار قول العذال فيها هبا"
+
+## Ligne keys_eye/REPORT.md
+| 62v.10 | 36 | 36 | 36 | 19 | 12 | 100.0% / 100.0% (24 occ.) | n/a | consistent: 36 signs = 36 letters, 10 groups = 10 words; one letter per shape; ذ has two shapes (heart loop in اذا, φ-loop in العذال) |
+
+## keys_eye/62v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 36
+- letters: 36
+- measures: {"signs_total": 36, "letters_total": 36, "aligned_pairs": 36, "surplus_signs": 0, "dropped_letters": [], "shapes": 19, "singleton_shapes": 12, "singletons": ["S3", "S4", "S7", "S8", "S9", "S10", "S13", "S14", "S15", "S17", "S18", "S19"], "repeated_occurrences": 24, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ذ": ["S3", "S18"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 36 signs = 36 letters, 10 groups = 10 words; one letter per shape; ذ has two shapes (heart loop in اذا, φ-loop in العذال)"
+- notes: "Rows 10-12 of image 0084_0129 (14 + 15 + 7 = 36, as the record). Plain 1x line crops (x 150-1600, the verso text block sits left) and 2x zooms on the line ends. The ayn/ha curve is alif throughout (9 times); the small circle is waw (3); the teeth-on-a-loop sign is lam (3: قول, العذال twice). Record transcription confirmed letter for letter."
+- fit_against_record_wording: {"record_text": "واذا ما رياح جودك هبت صار قول العذال فيها هبا", "record_letters": 36, "cipher_form_letters": 36, "letters_matching_in_order": 36, "differences_cipher_vs_record": [], "record_words": 10}

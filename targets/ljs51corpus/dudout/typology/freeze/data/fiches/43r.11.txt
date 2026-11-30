@@ -1,0 +1,21 @@
+# UNITÉ 43r.11
+
+## Record chains_all.json : 43r.11
+- style: "numeral-like signs (8, 9, 5/0, 2-hook), kaf-like hook, dotted ring, H, comb, double box, ayn-hook; a short dotted stroke is a sign (ya), not a divider; dividers bare three-dot or two-dot clusters"
+- red_gloss: false
+- technique_note: "intro 43r l.10: وكتب له ايضا بالشرح; after the plaintext, 43v l.3-10: وهذا البيت المفرد لو عاش ابن عدلان او الكندي او غيرهما من المتقدمين وعلموا حله سنين لاعياهم والله اعلم / والبيت الذي قبله حله ايضا من العجب فسبحان الوهاب / فان هذا الذي اعطيه المخدوم المشار اليه ... الله في مدة لم يصل احد اليه فيما مضى من الزمان من علمناه والبيت لابن الفارض ('had Ibn 'Adlan or al-Kindi or others of the ancients lived and worked at solving this single verse for years, it would have defeated them ... the verse is by Ibn al-Farid')"
+- notes: "Ibn al-Farid's verse (usual form ما سقيت لغنت; here written ما سقوني لغنت, and the cipher agrees: 5 signs). 43v l.1 'وقالوا لا تغن' carries shaddas."
+- fit_check: "fits exactly: 42 signs by eye = 42 letters; 11 groups = 11 words, every group equal to its word length (5,6,2,3,3,4,4,4,2,5,4); سقوني has the same five signs both times. The dotted short stroke inside سقوني and حنين is ya (the segmenter marks it as a divider: corrected)."
+- answered: "yes"
+- plaintext.text: "سقوني وقالوا لا تغن ولو سقوا جبال حنين ما سقوني / لغنت"
+
+## Ligne keys_eye/REPORT.md
+| 43r.11 | 42 | 42 | 42 | 13 | 4 | 100.0% / 100.0% (38 occ.) | n/a | consistent: one letter per shape, one shape per letter; سقوني repeats sign for sign; record confirmed |
+
+## keys_eye/43r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 42
+- measures: {"signs_total": 42, "letters_total": 42, "words": 11, "groups": 11, "aligned_pairs": 42, "surplus_signs": 0, "dropped_letters": 0, "shapes": 13, "singleton_shapes": 4, "singletons": ["S10", "S11", "S12", "S13"], "repeated_occurrences": 38, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 42 signs = 42 letters, 11 groups = 11 words; one letter per shape, one shape per letter; سقوني repeats sign for sign; record transcription confirmed (ما سقوني لغنت as enciphered)"
+- notes: ["Rows 11-13 of image 0084_0090: 14 + 13 + 15 = 42, as the record; the dotted short stroke is ي (three times), not a divider.", "Letter-shaped signs with other values: ب-like cup = ج, Π = ب, comb = ح, ε = ن (six times, one shape: cmp_nun.png)."]

@@ -1,0 +1,21 @@
+# UNITÉ 86r.4
+
+## Record chains_all.json : 86r.4
+- style: "invented letter-like glyphs: C-in-C (= alif), N (= nun), long-tailed mim-ha ligature shape (= 'ayn), lambda (= lam), crossed bar (= ta'), T (= ra'), 5 (= kaf), M (= mim), hooked 6 (= ha'), Pi (= fa'), small ya-hook"
+- red_gloss: false
+- technique_note: "86r l.3: وكتبت [تخميسها ?] من نظم المذكور ('and I wrote its [takhmis?] from the verse of the aforementioned', i.e. Taqi al-Din Muhammad b. Ja'far al-Husayni of 85v l.6); first word after وكتبت not certain (draft تخميسها). No فحللته; plaintext directly under the block."
+- notes: "Clean. The plaintext is a jinas (تراكم 'sees you' / 'heaps up')."
+- fit_check: "fits exactly: 26 signs = 26 letters; 7 groups = 7 words, group by group 2,4,2,5,5,3,5. Read through: C-in-C = ا (ان, عينا, تراكم x2, دمعها), N = ن, M = م, crossed bar = ت, T = ر, 5 = ك; تراكم is enciphered identically twice (the two lines end with the same 5 signs, a rhyme, not a repeated block)."
+- answered: "yes"
+- plaintext.text: "ان عينا لن تراكم دمعها فيه تراكم"
+
+## Ligne keys_eye/REPORT.md
+| 86r.4 | 26 | 26 | 26 | 12 | 3 | 100.0% / 100.0% (23 occ.) | n/a | consistent: the repeated five-sign group at each line end is تراكم. |
+
+## keys_eye/86r.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 26
+- letters: 26
+- measures: {"signs_total": 26, "letters_total": 26, "aligned_pairs": 26, "shapes": 12, "singleton_shapes": 3, "repeated_occurrences": 23, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: the repeated five-sign group at each line end is تراكم."
+- notes: "The two stem-and-dot dividers at the ends of the lines are distinct from signs. All seven word groups fit."

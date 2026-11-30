@@ -1,0 +1,22 @@
+# UNITÉ 77v.9
+
+## Record chains_all.json : 77v.9
+- style: "numerals and boxes: 6 (= ta; the pair 66 opens تتوق, ends باتت, opens تتلو), 8 (= alif), ε (= lam), a boxed square (= ya), 1 (= nun), V, K, X, a triple loop (ooo), 4, Lambda, sin-like cup; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "intro 77v l.7-8: فلما اجتمعنا عند والد قاضي القضاة كتب هذا المترجم بحضوره وحضور امين الدين المذكور وبرهان الدين ايضا ('when we met at the house of the chief qadi's father, this mutarjim [Sadr al-Din] wrote [this] in his presence and in the presence of Amin al-Din and Burhan al-Din'); after the block 78r l.4: فحللته في الحال لسهولته وهو; l.7: فتعجبوا من سرعة حله ('they marvelled at the speed of the solution')."
+- notes: "A thin crack at the foot of 77v crosses l.11 near the middle (no sign lost). The verse is built on initial ta (tatuqu, tatlu, tatihu, tutlifu, taftinu) for the 'easy' cipher."
+- fit_check: "fits: 94 signs vs 93 letters, 23 groups vs 23 words. First hemistich-line group by group equal (4,4,3,2,6,4,4,4,[7],4,4,4) with ليا لبنا written as one group of 7 (no divider); the cipher's sign values are consistent (66 = تت in تتوق, باتت, تتلو; the alif-sign 8 in الى, بالحمى, باتت). Second line: بالحسن 6, مذ 2, روض 3, الحشى 5 equal; then 6 against افنات (5, so the cipher's word has one more letter, e.g. افنانت/اقتنات), تتلف 4, 5 = جناني, وكم 3, and the last ten signs are grouped 3+3+4 where the page has تفتنها ماتا (6+4); the cipher's last group ends in the 66 pair (…تت), so the final word is likely ماتت, not ماتا."
+- answered: "yes"
+- plaintext.text: "تتوق نفسي الى من بالحمى باتت تتلو حديث ليا لبنا التي فاتت / تتيه بالحسن مذ روض الحشى افنات [?] تتلف جناني [?] وكم تفتنها [?] ماتا [?]"
+
+## Ligne keys_eye/REPORT.md
+| 77v.9 | 94 | 94 | 94 | 21 | 8 | 100.0% / 100.0% (86 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/77v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 94
+- letters: 94
+- measures: {"signs_total": 94, "letters_total": 94, "aligned_pairs": 94, "shapes": 21, "singleton_shapes": 8, "repeated_occurrences": 86, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["S8", "S19"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "Three joined loops form one sign for و. The word ليالينا starts with the final lām on 77v l.10 and continues across l.11 before its divider. The three teeth of ه finish تتيه at the left of that line. At the bottom of 78r the last groups give نفس | بها | ماتت. The uncertain record wording at the end of the second verse is superseded by this sign-by-sign reading."
+- fit_against_record_wording: {"notes": "Record ليا لبنا corresponds to ليالينا within one group. The second verse has اقتاتت instead of افنات, حياتي instead of جناني, and نفس بها ماتت instead of تفتنها ماتا. The replacement letters agree with the same shapes elsewhere."}
