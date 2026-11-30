@@ -1383,7 +1383,24 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     `<div><span class="sw" style="background:#cfc6ae"></span>Minarets ${M.stone_top} m stone, ${M.finial_top} m finial <i>(${M.conf})</i></div>`;
   ui('stats').textContent = `${d.pieces.length} wall pieces, ${PXM} px/m`;
   await tick();
-  await optimize(); touchShadow();
+  await optimize();
+  // step 3 (user, 1 Dec): real relief for the carving. Every bump map drawn on a canvas becomes a normal map computed from its heights
+  // (Sobel gradients), so carving, lettering, lattice and joints catch the light by direction rather than only by brightness. High mode only.
+  if (!LOW){ const cache = new Map();
+    const toNormal = (bt, k) => { if (cache.has(bt.uuid)) return cache.get(bt.uuid); const src = bt.image; if (!src || !src.getContext) return null;
+      const w = src.width, h = src.height, sd = src.getContext('2d').getImageData(0, 0, w, h).data, c = document.createElement('canvas'); c.width = w; c.height = h;
+      const g = c.getContext('2d'), out = g.createImageData(w, h), O = out.data, H = (x, y) => sd[(((y + h) % h) * w + ((x + w) % w)) * 4] / 255;
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++){
+        const dx = (H(x + 1, y - 1) + 2 * H(x + 1, y) + H(x + 1, y + 1)) - (H(x - 1, y - 1) + 2 * H(x - 1, y) + H(x - 1, y + 1));
+        const dy = (H(x - 1, y + 1) + 2 * H(x, y + 1) + H(x + 1, y + 1)) - (H(x - 1, y - 1) + 2 * H(x, y - 1) + H(x + 1, y - 1));
+        let nx = -dx * k, ny = dy * k, nz = 1; const l = Math.hypot(nx, ny, nz); nx /= l; ny /= l; nz /= l; const i = (y * w + x) * 4;
+        O[i] = (nx * .5 + .5) * 255; O[i + 1] = (ny * .5 + .5) * 255; O[i + 2] = (nz * .5 + .5) * 255; O[i + 3] = 255; }
+      g.putImageData(out, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = bt.wrapS; t.wrapT = bt.wrapT; t.repeat.copy(bt.repeat); t.offset.copy(bt.offset); t.anisotropy = 4; t.userData.mimeType = 'image/jpeg';
+      cache.set(bt.uuid, t); return t; };
+    scene.traverse(o => { if (!o.isMesh) return; for (const m of Array.isArray(o.material) ? o.material : [o.material]){ if (!m || !m.bumpMap || m.normalMap) continue;
+      const n = toNormal(m.bumpMap, (m.bumpScale || 1) * 1.6); if (!n) continue; m.normalMap = n; m.normalScale = new THREE.Vector2(1, 1); m.bumpMap = null; m.needsUpdate = true; } });
+    window.__normalMaps = cache.size; }
+  touchShadow();
   await tick();
   try { await renderer.compileAsync(scene, camera); } catch (e) {}      // compile shaders off the main thread where the browser supports it
   busyMs += performance.now() - lapT; window.__buildMs = +busyMs.toFixed(0);   // CPU time to build and merge the scene, excluding the fetch and the pauses

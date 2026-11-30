@@ -193,3 +193,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    Fixes after step 4: the dark field inside each court's east arch removed (the court iwan is an opening), a 1.6 m opening in
    the west side of the cenotaph enclosure, and the lowest row of court windows raised above head height (frames reaching 3.8 m
    blocked passages where a court's wall line crosses one); flat court window frames (glb 12.8 MB). Walk 20/20 again.
+3. Relief (high mode): every bump map drawn on a canvas is turned into a normal map computed from its heights (Sobel), 11 maps:
+   the carved portal panels, the calligraphy bands, the lattices, the spandrels, the twisted colonnettes, the ashlar and the
+   paving. Carved geometry already modelled stays as it is (portal and cornice muqarnas cells, colonnettes, mihrab, minbar,
+   dikka, door frame). The high-mode build now takes about 1.6 s of CPU.
