@@ -172,12 +172,23 @@ def timeline_svg(items):
         placed.append((it, x, h))
     swarm_height = 0
     if corpus:
-        columns, pitch = 24, 7.5
-        for n,it in enumerate(corpus):
-            row,col = divmod(n, columns)
-            x = band_left + 7 + pitch*(col + .5*(row%2))
-            placed.append((it,x,row*pitch*.866))
-        swarm_height = ((len(corpus)-1)//columns)*pitch*.866
+        # An uneven mound, not a lattice (29 Nov 2026): column heights follow a lumpy bump, and each dot gets a small
+        # offset from a hash of its page, so the layout is the same on every build. Folio order still runs left to right.
+        import math, zlib
+        columns, pitch, n_all = 24, 7.5, len(corpus)
+        jit = lambda it, salt: (zlib.crc32((it['href'] + salt).encode()) % 1000) / 1000 - .5     # -0.5 .. 0.5, fixed per page
+        bump = [math.sin(math.pi * (c + .5) / columns) ** 1.4 * (1 + .7 * jit({'href': 'col%d' % c}, 'h')) for c in range(columns)]
+        counts = [max(1, round(n_all * b / sum(bump))) for b in bump]
+        counts[bump.index(max(bump))] += n_all - sum(counts)          # rounding goes to the tallest column
+        n = 0
+        for col, k in enumerate(counts):
+            for row in range(k):
+                it = corpus[n]; n += 1
+                x = band_left + 7 + pitch * (col + .5) + 2.6 * jit(it, 'x') + (pitch * .25 if row % 2 else -pitch * .25)
+                x = min(max(x, band_left + 4), band_right - 4)
+                h = row * pitch * .8 + 1.6 * jit(it, 'y') + 1.2
+                placed.append((it, x, max(h, 0)))
+        swarm_height = max(h for it_, x_, h in placed[-n_all:])
     hmax = max(h for _, _, h in placed)
     base = top + hmax + 2 * r + 12
     H = round(base + 30)
