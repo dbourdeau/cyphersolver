@@ -17,6 +17,7 @@ import argparse, json, re, csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+SIGNS_DIR = "signs_v2"   # --signs: the segmentation export to read (signs_v3 = re-segmented, tools/ljs51_resegment.py)
 BOOK = ROOT / "docs" / "ljs51-book"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 
@@ -83,7 +84,7 @@ def build_signs(images):
     out = {}
     for number in range(6, 218):
         name = f"0084_{number:04d}"
-        lj = images / "signs_v2" / f"{number:04d}" / "lines.json"
+        lj = images / SIGNS_DIR / f"{number:04d}" / "lines.json"
         tif = images / "master" / f"{name}.tif"
         if not lj.exists() or not tif.exists():
             continue
@@ -127,7 +128,9 @@ def build_thumbs():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--images", type=Path)
+    ap.add_argument("--signs", default="signs_v2")
     a = ap.parse_args()
+    globals()["SIGNS_DIR"] = a.signs
     build_chains()
     build_thumbs()
     if a.images:

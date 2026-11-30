@@ -38,6 +38,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
+SIGNS_DIR = "signs_v2"   # --signs: the segmentation export to read (signs_v3 = re-segmented, tools/ljs51_resegment.py)
 BOOK = ROOT / "docs" / "ljs51-book"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 TILE, PER_ROW, K = 32, 16, 8
@@ -90,7 +91,7 @@ _seg_cache = {}
 def seg_lines(images, image):
     """The segmenter's lines for a page, by line index (raw: its own cipher/naskh call)."""
     if image not in _seg_cache:
-        lj = json.loads((images / "signs_v2" / image[-4:] / "lines.json").read_text(encoding="utf-8"))["lines"]
+        lj = json.loads((images / SIGNS_DIR / image[-4:] / "lines.json").read_text(encoding="utf-8"))["lines"]
         _seg_cache[image] = {x["index"]: x for x in lj}
     return _seg_cache[image]
 
@@ -106,12 +107,12 @@ class Glyphs:
         key = (image, line, k)
         if key not in self.cache:
             if image not in self.idx:
-                recs = json.loads((self.images / "signs_v2" / image[-4:] / "index.json").read_text(encoding="utf-8"))
+                recs = json.loads((self.images / SIGNS_DIR / image[-4:] / "index.json").read_text(encoding="utf-8"))
                 self.idx[image] = {(r["line"], r["pos"]): r["file"] for r in recs if r["kind"] == "sign"}
             fn = self.idx[image].get((line, k + 1))
             v = None
             if fn:
-                a = 1 - np.asarray(Image.open(self.images / "signs_v2" / image[-4:] / fn).convert("L").resize((64, 64)), float) / 255
+                a = 1 - np.asarray(Image.open(self.images / SIGNS_DIR / image[-4:] / fn).convert("L").resize((64, 64)), float) / 255
                 v = hog(a, orientations=9, pixels_per_cell=(8, 8), cells_per_block=(2, 2))
                 v = v / (np.linalg.norm(v) + 1e-9)
             self.cache[key] = v
@@ -327,7 +328,7 @@ def build_glyphs(images, signs, pages):
     dest = BOOK / "glyphs"; dest.mkdir(exist_ok=True)
     refs, feats = [], []
     for image in sorted(signs):
-        idx = json.loads((images / "signs_v2" / image[-4:] / "index.json").read_text(encoding="utf-8"))
+        idx = json.loads((images / SIGNS_DIR / image[-4:] / "index.json").read_text(encoding="utf-8"))
         files = {}
         for rec in idx:
             if rec["kind"] == "sign":
@@ -336,7 +337,7 @@ def build_glyphs(images, signs, pages):
         for r, row in enumerate(signs[image]):
             for k in range(len(row[3])):
                 fn = files.get((row[0], k + 1))
-                im = Image.open(images / "signs_v2" / image[-4:] / fn).convert("L") if fn else Image.new("L", (64, 64), 255)
+                im = Image.open(images / SIGNS_DIR / image[-4:] / fn).convert("L") if fn else Image.new("L", (64, 64), 255)
                 im = im.resize((64, 64))
                 a = 1 - np.asarray(im, float) / 255
                 feats.append(hog(a, orientations=9, pixels_per_cell=(8, 8), cells_per_block=(2, 2)))
@@ -393,7 +394,9 @@ def build_glyphs(images, signs, pages):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--images", type=Path, required=True)
+    ap.add_argument("--signs", default="signs_v2")
     a = ap.parse_args()
+    globals()["SIGNS_DIR"] = a.signs
     signs = json.loads((BOOK / "signs.json").read_text(encoding="utf-8"))
     pages = build_decipher(a.images, signs)
     apply_overrides(signs, pages, a.images)
