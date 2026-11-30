@@ -12,17 +12,37 @@ const tableTop = new THREE.Vector3(-1.35, 1.8, -.78);
 // hd: after the room has loaded at web resolution, replace the scan with the one carrying the original
 // 4096 px photographs (KTX2, GPU-compressed), when the renderer can transcode them.
 export async function furnishMogila(scene, anisotropy, { renderer = null, hd = false, onSharper = null } = {}) {
-  const wood = new THREE.MeshStandardMaterial({ color: 0x5a3d26, roughness: .84 });
-  addReadingTable(scene, wood, {
-    width: 8.6, depth: 4.6, floor: -4.12, thickness: .24, leg: .27,
-  });
-  const textureLoader = new THREE.TextureLoader();
-  textureLoader.load(new URL('../zahiriyya/walnut.jpg', import.meta.url).href, texture => {
-    texture.colorSpace = THREE.SRGBColorSpace;
-    texture.anisotropy = anisotropy;
-    wood.map = texture;
-    wood.color.set(0xa38567);
-    wood.needsUpdate = true;
+  // Photo-scanned furniture from Poly Haven (CC0): a carved Gothic table raised to desk height, the book's
+  // contact plane (y = 0) on its top, and two carved chairs. If it cannot load, a plain modelled table stands in.
+  const FLOOR = -4.12;
+  const furnish = async () => {
+    const gl = new GLTFLoader();
+    const [table, chair] = await Promise.all(['gothic_coffee_table/gothic_coffee_table_2k.gltf', 'WoodenChair_01/WoodenChair_01_2k.gltf']
+      .map(f => gl.loadAsync(new URL(`./furniture/${f}`, import.meta.url).href).then(g => g.scene)));
+    const prepare = (obj, scale) => {
+      obj.scale.setScalar(scale);
+      obj.traverse(o => {
+        if (!o.isMesh) return;
+        o.castShadow = o.receiveShadow = true;
+        for (const map of ['map', 'normalMap', 'roughnessMap', 'aoMap']) if (o.material[map]) o.material[map].anisotropy = anisotropy;
+      });
+      return obj;
+    };
+    const tableHeight = new THREE.Box3().setFromObject(table).max.y;
+    prepare(table, -FLOOR / tableHeight);                 // its top at the book's contact plane
+    table.position.y = FLOOR;
+    scene.add(table);
+    const chairScale = metresToBookUnits;                  // Poly Haven models are in metres
+    for (const [x, z, turn] of [[0, -6.4, 0], [-6.6, -.6, Math.PI / 2]]) {   // behind the table and to its left, clear of the shelf
+      const c = prepare(chair.clone(), chairScale);
+      c.position.set(x, FLOOR, z); c.rotation.y = turn;
+      scene.add(c);
+    }
+  };
+  await furnish().catch(error => {
+    console.warn('The furniture could not load; using a plain table.', error);
+    const wood = new THREE.MeshStandardMaterial({ color: 0x5a3d26, roughness: .84 });
+    addReadingTable(scene, wood, { width: 8.6, depth: 4.6, floor: FLOOR, thickness: .24, leg: .27 });
   });
 
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
@@ -36,7 +56,6 @@ export async function furnishMogila(scene, anisotropy, { renderer = null, hd = f
     const drop = [];
     scan.traverse(o => { if (o.isMesh && ['stolik', 'Material.004'].includes(o.material?.name)) drop.push(o); });
     for (const o of drop) o.removeFromParent();
-    scan.userData.furniture = drop;
     scan.scale.setScalar(metresToBookUnits);
     scan.rotation.x = -Math.PI / 2;
     scan.position.copy(tableTop).multiplyScalar(-metresToBookUnits).applyEuler(scan.rotation);
