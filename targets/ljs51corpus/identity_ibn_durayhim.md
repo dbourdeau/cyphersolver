@@ -422,3 +422,32 @@ Ibn Habib's *Durrat al-aslak*; the facsimile plates of the Miftah (printed pp. 3
 Ibn 'Adlan's printed p. 272 (blank Wikisource page); the 83r petition and the chief Hanafi qadi Jamal al-Din (ff. 76v-77v);
 the torn strip before «الكمال» on 82v.12; the margin word on 37v; «ناصر الدين سلار» as a personal name; Shihab al-Din b. Zayn
 al-Din al-Safadi the muwaqqi' (ff. 1v, 101v); the English vol. 3; Safadi's *Najm al-dayaji* (no text).
+
+## 8. Fifth round (manuscript images only) and where the work stopped, 29 Nov 2026
+
+Report: `dossier_checks/round5_tiff.md`. A text and catalogue round (Nasir al-Din Sallar as a personal name, the chief Hanafi
+qadi Jamal al-Din, Ibn Habib's printed nisba, the Escorial 432 page image, *Najm al-dayaji*, images of the Istanbul manuscript)
+was started and stopped at Daniel's request before it reported; those leads are open, not negative. Estimate unchanged: about
+92% (range 84-95%) that the compiler of the text is Ibn al-Durayhim; no claim is made that this copy is in his hand.
+
+- **ff. 4v-6r (chain 5r.12), the Miftah's worked example, is presented as the compiler's own composition**, sent to the patron:
+  «ومما كتبته للمقر الشريف المخدومي العلائي»; 5v says the two verses before it were «نظمتهما في حال الصبى»; on 6r he swears he
+  knows no one in his age who can solve it («اقسم بالله اني لم اعلم في العصر احدا يحل هذا»). The Miftah and «كتابي» are not
+  named on 4v-6r. The surface words «بحلب» and «حطوما» confirm the by-key correction. Weakly for.
+- **71r l.8 reads «بن وهبان»** (about 75-80%; «روهبان» about 15%, as it needs a letter the hand does not show). This supersedes
+  section 5a's «بن روهبان»: the spelling difference from Ibn Wahban probably does not exist.
+- **ff. 83r l.8 - 84r:** Amin al-Din's petition (قصة) was granted, the compiler's partly; the 83v verse names «المزي امين الدين»
+  and ends with «اليمن» and «الصين»; Shihab al-Din relays that the patron was vexed. No post, place or date. Neutral.
+- **82v.12:** the crack runs through the line end, not before «الكمال»; the word before it is «بداهة؟» (about 55%) or «بداله».
+- **ff. 76v-77r:** «قاضي القضاة جمال الدين الحنفي» (with «مولانا» and «اسبغ الله ظلاله») and «القاضي صدر الدين ابن قاضي القضاة
+  الحنفي»; no city, father or date. The chain record for 60r names «كمال الدين ابن القاضي جمال الدين ابن الشهاب محمود», not
+  re-read.
+- **f. 37v margin word** is «الدين» (about 85%), supplying a word dropped in l.9: «القاضي امين [الدين] لاجله». Same omission as
+  82v.12, so that line names the same man.
+
+### Still open when work stopped
+Identify Jamal al-Din and his son Sadr al-Din (Durar, Ibn Taghribirdi, Ibn Habib); re-read 60r l.2-4; read 77v and the end of
+84r; the verb before «المترجم» on 5v; whether the Miftah contains the 6r oath; «ناصر الدين سلار» as a personal name; Ibn Habib's
+nisba on the page image; the Escorial 432 page image; *Najm al-dayaji*; images of Istanbul Es'ad Efendi 3558 or the edition's
+plates for a sign-shape comparison; the English vol. 3; a palaeographic opinion on the hand and date of the copy; a specialist
+reading of the f. 106v note. Contact with Yildirim and Aydin stays on hold until Daniel gives a direct OK.
