@@ -20,7 +20,7 @@ const send = (method, params = {}) => new Promise(res => { const i = ++id; pendi
 const ev = async expr => { const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) throw new Error(JSON.stringify(r.result.exceptionDetails.exception?.description)); return r.result.result.value; };
 try {
   await send('Page.enable');
-  await send('Page.navigate', { url: url + (url.includes('?') ? '&' : '?') + 'q=high&like=' + Date.now() });
+  await send('Page.navigate', { url: url + (url.includes('?') ? '&' : '?') + 'q=high&like=' + Date.now() + (process.env.LOOK ? '&look=' + process.env.LOOK : '') });
   for (let i = 0; i < 160; i++) { await sleep(250); try { if (await ev('!!window.__built && !!window.__portalAt')) break; } catch {} }
   await ev(`(() => { document.getElementById('ui').style.display = 'none'; const g = document.getElementById('grid'); if (g) g.click(); window.__view.controls.maxPolarAngle = Math.PI; })()`);
   const [ox, oz] = await ev('window.__portalAt');

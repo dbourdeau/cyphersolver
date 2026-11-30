@@ -233,3 +233,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   job on this machine (a video render, python tools/ljs51_film/film.py, about 626 s of CPU) was running during those runs, and the
   Chrome processes of the proxy compete with it; the figures are not a clean test and should be re-run when the machine is idle.
 - 1 Dec, review m (two runs, on the banded-wall pass): run a 5.12 / 3.62, run b 4.75 / 3.12 over all eight views; over the seven views of review l (street view excluded) 5.14 / 3.50, against review l's 5.50 / 4.07. Both runs read the pink courses as a pink-and-cream brick pattern and asked for grey-brown stone. REGRESSION: the banding pass is reverted (index.html and the glb restored to ef2d7e2588f, the state review l scored); the plain Coste honey stone with faint pink courses stays. The minaret radii go back to 3.8 m and 2.85 m with it. Edge overlap is the same either way (0.63 to 0.64), so only the reviewers saw the difference.
+- 1 Dec, the stone choice as a switch: `?look=today` renders the building as photographed (weathered grey-brown stone, no pink courses, a
+  paler dome, greyer plaster and paving); the default stays Coste's 1820s honey stone. `LOOK=today node tools/likeness_shots.mjs`
+  renders the reference pairs in that look. The glb carries the default look.
