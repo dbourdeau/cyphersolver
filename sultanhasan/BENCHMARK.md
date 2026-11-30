@@ -236,3 +236,4 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, the stone choice as a switch: `?look=today` renders the building as photographed (weathered grey-brown stone, no pink courses, a
   paler dome, greyer plaster and paving); the default stays Coste's 1820s honey stone. `LOOK=today node tools/likeness_shots.mjs`
   renders the reference pairs in that look. The glb carries the default look.
+- 1 Dec, review n (two runs, `?look=today`, grey-brown stone as photographed): run a 4.88 / 3.62, run b 5.00 / 3.62; over the seven views of review l 5.07 / 3.71, against Coste's look 5.50 / 4.07 and the banded pass 5.14 / 3.50. So the reviewers, who compare mostly with the 2008 photographs, still scored Coste's plain honey stone no lower than the grey-brown stone they keep asking for: the stone colour is not what holds the score down. Default stays Coste's period (the look the plates show); `?look=today` stays as a switch.
