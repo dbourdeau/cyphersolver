@@ -240,3 +240,5 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec: the dikka rebuilt the way the reviews kept asking and the 2008 photograph shows: a dark timber deck on 14 slender stone columns,
   open below, a plain turned rail, a ladder (it had been a heavy carved tribune on piers; reviews j, k, l, m all read it as a box).
   Walk 27/27, all checks pass. Not yet reviewed.
+- 1 Dec, portal hood and qibla wall: projecting half-ring ledges every fourth tier of the portal's muqarnas half-dome (the hood had read as
+  one woven cone), and the qibla wall's inlay and joints given bump relief in the viewer (the glb keeps no bump on that texture).

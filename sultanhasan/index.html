@@ -642,7 +642,7 @@ function buildQiblaWall(d){
     g.fillStyle = '#6a5a43'; g.fillRect(U(8.8), Y(5.0), 1.9 * sx, 4.8 * sy); g.fillStyle = '#4e3524'; g.fillRect(U(8.95), Y(4.8), 1.6 * sx, 4.6 * sy);
   });
   tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;   // JPEG: the cleared door area now lies over a real opening, so no alpha is needed
-  const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5});
+  const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5, ...(LOW ? {} : {bumpMap: tex, bumpScale: 2.2})});      // the inlay and joints drawn on the wall catch the light as relief (viewer only: the glb keeps no bump)
   // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab); the tomb door is a real opening (BENCHMARK part 1)
   const qh = WM / 2, qR = .75 * QI.w, qsp = QI.apex - qR, qa = archPts(qh, qR, qsp, 24);       // the outline of the iwan's arch, so the wall fills it exactly
   const wsh = new THREE.Shape([[-qh, fl], [qh, fl], ...qa, ...qa.slice(0, -1).reverse().map(([u, y]) => [-u, y])].map(([u, y]) => new THREE.Vector2(u, y - fl - HM / 2)));
@@ -1229,6 +1229,10 @@ function buildPortal(d){
       [0.4, 0.8, 1.2].forEach((pr, i) => { const Wc = W + 2 * pr + 2.0, n = Math.round(Wc / .9);       // and on the portal's three cornice tiers
         for (let k = 0; k < n; k++){ const u = -Wc / 2 + (k + .5 + (i % 2 ? .5 : 0)) * Wc / (n + (i % 2 ? 1 : 0));
           mats.push(new THREE.Matrix4().compose(new THREE.Vector3(u, P.cornice_y + i * ch, pr + .32), new THREE.Quaternion(), new THREE.Vector3(Wc / n * .96, ch * 1.02, .8)).premultiply(G)); } });
+      // stepped courses between the cell tiers (reviews j-m: the hood read as one woven cone): a projecting half-ring ledge every fourth tier, narrowing upward,
+      // and the cells themselves alternate in scale tier to tier
+      for (let i = 0; i < tiers; i += 4){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))) + .02, h = (hy1 - hy0) / tiers;
+        const led = put(new THREE.CylinderGeometry(r + .22, r + .22, .16, 28, 1, false, Math.PI / 2, Math.PI), stoneA, 0, hy0 + i * h - .08, -.05); led.scale.z = (T - .25) / rr0; }
       cellMesh(mats); window.__portalCells = mats.length; }
     const sp = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#e6ddc8'; g.fillRect(0, 0, w, h); carve(g, () => { for (let k = 0; k < 9; k++){ g.beginPath(); const cx = (k % 3 + .5) * w / 3, cy = (Math.floor(k / 3) + .5) * h / 3;
       for (let t = 0; t < 12.6; t += .2){ const r = 6 + t * 5; g.lineTo(cx + r * Math.cos(t), cy + r * Math.sin(t)); } g.stroke(); } }); });   // arabesque scrolls in the spandrels
