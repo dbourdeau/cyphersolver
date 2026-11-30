@@ -107,3 +107,8 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   marble under a ribbed conch, two colonnettes) and a tall stone minbar (carved lattice sides, balustrade, doorway, kiosk
   with a bulbous canopy); 188 lamps hanging lower (110 in the qibla iwan). After it: part 1 20/20, part 2 75/168 (45%),
   edge overlap mean 0.47 (3/8 at or above 0.6).
+- 1 Dec, review c (after pass 5): likeness 3-6 (mean 4.38), detail 2-4 (mean 3.00). The stone reads as brick in four views.
+- 1 Dec, pass 6 (from review c): ashlar redrawn as fine 0.4 m courses with thin joints, an irregular bond and little tone change
+  (it read as brick); the iwan voussoir stripes continue down the jambs to the floor; domelets on stepped bases at the drum
+  corners; a fuller dome; 140 smaller lamps with flared necks; the fountain with a flared canopy, a stone drum and a full
+  dome whose top stands at about Coste's finial height (the finial now above it, C); courtyard camera moved up.
