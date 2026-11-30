@@ -83,7 +83,7 @@ def key_section(chain, num="03", trees=False):
             extra = (f'<td class="kt-n">{rule}</td><td class="kt-n">' + (f'{len(seen) - len(off)} fit' + (f"; differ: {counts}" if off else "")) + '</td>')
             ex = sorted(v["instances"], key=lambda i: (i["how"] != "exact", i["image"], i["line"], i["k"]))[:3]
             cells = "".join(glyph(i["image"], t, px=44) for i in ex if (t := _tile(signs, i["image"], i["line"], i["k"])) is not None)
-        rows.append(f'<tr><td class="kt-l">{escape(lab)}</td><td>{cells}</td><td class="kt-a" lang="ar">{escape(letter)}</td>'
+        rows.append(f'<tr><td class="kt-l">{escape(lab)}</td><td>{cells}</td><td class="kt-a" lang="ar" translate="no">{escape(letter)}</td>'
                     f'{extra}<td class="kt-n"><a href="{href}">{v["count"]}</a></td></tr>')
     doubtful = any(i["how"] == "doubtful" for v in labs.values() for i in v["instances"])
     note = (" Its own record finds this key inconsistent, so the letters are doubtful." if doubtful and chain == "22v.9" else "")
