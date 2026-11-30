@@ -452,7 +452,7 @@ function makeLeafGeometry() {
   return g;
 }
 const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88,
-  side: VOY ? (side === THREE.FrontSide ? THREE.BackSide : THREE.FrontSide) : side,
+  side,
   polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: -1 });
 const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1);
 // Each visible sheet has a narrow fore-edge and head/tail, even where the
@@ -596,80 +596,80 @@ function shapePaper(L) {
 
 // ---- foldouts (MS 408) ------------------------------------------------------------------------------
 // Several leaves of MS 408 are sheets folded one or more times. Yale photographed them unfolded. The leaf
-// itself carries the panel that is sewn in (as in every other leaf); the others are flat panels hinged on
-// its free edge. Folded, they lie under it, out of sight; unfolded, they swing down around the fore-edge and
-// lie on the table. Which way a sheet folds is modelled from the photographs, not observed.
+// itself carries the panel that is sewn in (as in every other leaf); the other panels are flat sheets of their
+// own width, hinged on the sewn panel's fore-edge or head, or on each other (voynich/README.md lists the
+// structure and what is guessed). Folded, they lie under the leaf, out of sight; unfolded, they swing down
+// around the edge and lie on the table. The edges of the photographed sheets are cut out with a mask.
 const foldTextures = new Map();
-function foldTexture(id, file) {
-  if (!foldTextures.has(id)) {
+function foldTexture(file, linear = false) {
+  if (!foldTextures.has(file)) {
     const t = loader.load(BASE + file, () => { redraw = true; });
-    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso;
-    foldTextures.set(id, t);
+    t.anisotropy = maxAniso;
+    if (!linear) t.colorSpace = THREE.SRGBColorSpace;
+    foldTextures.set(file, t);
   }
-  return foldTextures.get(id);
+  return foldTextures.get(file);
 }
+const foldSide = L => (L.t < .5 ? 0 : 1);
+const foldRect = (p, side) => side ? p.back : p.front;
+const hingedPanels = (L, side) => L.fold.panels.filter(p => p.hingeTo !== 'leaf' && foldRect(p, side));
+const canUnfold = L => !!(L.fx && hingedPanels(L, foldSide(L)).length);
 function makeFold(L) {
-  const F = { side: -1, u: 0, target: 0, groups: [], rows: [], root: new THREE.Group(), levels: 0 };
-  F.root.visible = false;
-  L.group.add(F.root);
-  L.fx = F;
-  return F;
+  L.fx = { side: -1, u: 0, target: 0, nodes: [], root: new THREE.Group(), depth: 0, extent: 1 };
+  L.fx.root.visible = false;
+  L.group.add(L.fx.root);
 }
 // (re)build the panels for the side the leaf is lying on: 0 = front face up, 1 = back face up
 function buildFold(L, side) {
-  const F = L.fx, f = L.fold;
-  for (const g of F.root.children.slice()) { F.root.remove(g); g.traverse(o => { o.geometry?.dispose(); }); }
-  F.groups = []; F.rows = []; F.side = side;
-  const ac = side ? (f.attachBack ?? [f.cols - 1 - f.attach[0], 0])[0] : f.attach[0], ar = f.attach[1];
-  const edges = (side ? f.colEdges?.back : f.colEdges?.front) || Array.from({ length: f.cols + 1 }, (_, i) => i / f.cols);
-  const dir = side ? -1 : 1;
-  const face = side ? f.back : f.front;
-  const map = foldTexture(face.id, face.file);
-  const K = side ? ac : f.cols - 1 - ac;            // columns beyond the sewn panel, going outwards
-  F.levels = K;
-  const panel = (c, r, flipU) => {
-    const g = new THREE.PlaneGeometry(W, H);
-    const u0 = edges[c], u1 = edges[c + 1], v0 = 1 - (r + 1) / f.rows, v1 = 1 - r / f.rows;
+  const F = L.fx, panels = L.fold.panels;
+  for (const g of F.root.children.slice()) { F.root.remove(g); g.traverse(o => o.geometry?.dispose()); }
+  F.nodes = []; F.side = side; F.depth = 0; F.extent = 1;
+  const wide = p => p.widthLeaf * W, tall = p => p.heightLeaf * H;
+  const groups = new Map();                       // panel index -> its hinge group
+  const anchoredLeft = new Set();
+  const leafIdx = panels.find(p => p.hingeTo === 'leaf')?.index ?? 0;   // the panel that is the leaf itself
+  const depth = new Map([[leafIdx, 0]]), reach = new Map([[leafIdx, 1]]);
+  for (const p of panels) {
+    if (p.hingeTo === 'leaf' || !foldRect(p, side)) continue;
+    const parent = panels[p.hingeTo], toLeaf = p.hingeTo === leafIdx;
+    if (!depth.has(p.hingeTo)) continue;                     // its parent has no picture on this side
+    const r = foldRect(p, side), mask = r.mask ? foldTexture(r.mask, true) : null;
+    const g = new THREE.PlaneGeometry(wide(p), tall(p));
     const uv = g.attributes.uv, pos = g.attributes.position;
+    const headHinge = p.hingeEdge === 'head' || p.hingeEdge === 'tail';
     for (let i = 0; i < pos.count; i++) {
-      const gx = pos.getX(i) / W + .5, gy = pos.getY(i) / H + .5;
-      uv.setXY(i, flipU ? u1 - gx * (u1 - u0) : u0 + gx * (u1 - u0), v0 + gy * (v1 - v0));
-      pos.setXYZ(i, gx * W, 0, -pos.getY(i));       // lies in x'-z' with the top of the picture towards -z
+      const gx = pos.getX(i) / wide(p) + .5, gy = pos.getY(i) / tall(p) + .5;
+      uv.setXY(i, side ? r.u1 - gx * (r.u1 - r.u0) : r.u0 + gx * (r.u1 - r.u0), 1 - r.v1 + gy * (r.v1 - r.v0));
+      // lies in x'-z', hinged at x' = 0 (a head hinge: along z' = 0, extending towards -z'); the top of the
+      // picture is towards -z'
+      const x = gx * wide(p) - (headHinge && toLeaf ? wide(p) : 0);
+      const z = headHinge ? -gy * tall(p) : -pos.getY(i);
+      pos.setXYZ(i, x, 0, z);
     }
     g.computeVertexNormals();
-    const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map, side: THREE.DoubleSide, roughness: .9 }));
-    m.castShadow = m.receiveShadow = true;
-    return m;
-  };
-  // level 0: panels above and below the sewn one, hinged on its head and tail
-  let parent = F.root;
-  const levels = [];
-  for (let k = 0; k <= K; k++) {
-    const g = new THREE.Group();
-    parent.add(g); if (k > 1) g.position.x = W;
-    const c = side ? ac - k : ac + k;
-    const flipU = !!side;
-    for (let r = 0; r < f.rows; r++) {
-      if (k === 0 && r === ar) continue;
-      const m = panel(c, r, flipU);
-      m.position.z = (r - ar) * H;
-      if (k === 0) {
-        // hinged on the chord of the leaf: a pivot per row at the head or tail edge
-        const pivot = new THREE.Group();
-        pivot.position.z = (r - ar) * H + (r > ar ? -H / 2 : H / 2);
-        m.position.z = (r > ar ? 1 : -1) * H / 2;
-        pivot.add(m); g.add(pivot); F.rows.push({ pivot, sign: r > ar ? 1 : -1 });
-      } else g.add(m);
-    }
-    levels.push(g);
-    if (k > 0) parent = g;
+    const mat = new THREE.MeshStandardMaterial({ map: foldTexture(r.file), side: THREE.DoubleSide, roughness: .9,
+      alphaMap: mask, alphaTest: mask ? .5 : 0 });
+    const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true;
+    const grp = new THREE.Group(); grp.add(m);
+    const holder = toLeaf ? F.root : groups.get(p.hingeTo);
+    // hinge position in the parent's frame
+    if (headHinge) grp.position.set(0, 0, (p.hingeEdge === 'head' ? -1 : 1) * (toLeaf ? H : tall(parent)) / 2);
+    else grp.position.set(toLeaf || anchoredLeft.has(p.hingeTo) ? 0 : wide(parent), 0, 0);   // a head panel is cut back from the free edge, so its far edge is at 0
+    holder.add(grp);
+    groups.set(p.index, grp);
+    if (headHinge && toLeaf) anchoredLeft.add(p.index);
+    const d = (depth.get(p.hingeTo) ?? 0) + 1;
+    depth.set(p.index, d);
+    reach.set(p.index, (reach.get(p.hingeTo) ?? 1) + (headHinge ? 0 : p.widthLeaf));
+    F.nodes.push({ grp, p, depth: d, headHinge });
+    F.depth = Math.max(F.depth, d);
+    F.extent = Math.max(F.extent, reach.get(p.index));
   }
-  F.groups = levels;
 }
 function shapeFold(L) {
   const F = L.fx;
   if (F.u < .002 && F.target === 0) { F.root.visible = false; return; }
-  const side = L.t < .5 ? 0 : 1;
+  const side = foldSide(L);
   if (F.side !== side) buildFold(L, side);
   F.root.visible = true;
   const x1 = XS[NU], y1 = YS[NU];
@@ -677,19 +677,20 @@ function shapeFold(L) {
   const phiM = VOY ? Math.PI - phi : phi;            // direction of the free edge in the drawn (mirrored) frame
   const cs = Math.cos(phiM) >= 0 ? 1 : -1;            // +1 while the edge points to the right on the screen
   F.root.position.set(MX * x1, y1, 0);
-  F.root.rotation.z = phiM; F.root.scale.y = 1;
-  const K = F.levels, p = F.u;
-  const drop = Math.asin(Math.min(.95, Math.max(0, (y1 - .0006) / W)));
-  F.groups.forEach((g, k) => {
-    if (k === 0) return;
-    const q = Math.min(1, Math.max(0, p * (K + 1) - (k - 1)));   // the levels open one after another
-    const e = ease(q);
-    // folded: lying back under the previous panel (-PI); unfolded: 0, with the first panel sloping to the table
-    const slope = k === 1 ? drop : k === 2 ? -drop : 0;
-    g.rotation.z = -cs * (Math.PI * (1 - e) + slope * e);
-    g.position.y = -.0004 * k * (1 - e);
-  });
-  for (const row of F.rows) row.pivot.rotation.x = row.sign * cs * Math.PI * (1 - ease(Math.min(1, p * (K + 1))));
+  F.root.rotation.z = phiM;
+  const D = Math.max(1, F.depth), drop = Math.asin(Math.min(.95, Math.max(0, (y1 - .0006) / W)));
+  for (const n of F.nodes) {
+    // the panels open one tier after another, nearest the sewn leaf first
+    const e = ease(Math.min(1, Math.max(0, F.u * D - (n.depth - 1))));
+    // folded: lying back under what it is hinged on (pi); unfolded: 0, the first tier sloping to the table
+    if (n.headHinge) {
+      n.grp.rotation.x = (n.p.hingeEdge === 'head' ? -1 : 1) * cs * (Math.PI * (1 - e) + (n.depth === 1 ? drop * e * .6 : 0));
+    } else {
+      const slope = n.depth === 1 ? drop : n.depth === 2 ? -drop : 0;
+      n.grp.rotation.z = -cs * (Math.PI * (1 - e) + slope * e);
+    }
+    n.grp.position.y = -.0004 * n.depth * (1 - e);
+  }
 }
 
 // ---- boards: rigid, hinged on the ends of the spine ---------------------------------------------------
@@ -766,7 +767,7 @@ function undress(L) {
 // ---- the two piles of resting leaves, as solids shaped like the fan of leaves ---------------------
 // Built from the leaves themselves: rows are sampled leaves, each following its own curve, so
 // the lines on the head, tail and fore-edge bend with the pages. v counts leaves (one line each).
-const plainMat = new THREE.MeshStandardMaterial({ color: 0x807668, roughness: 0.95, side: THREE.DoubleSide });
+const plainMat = new THREE.MeshStandardMaterial({ color: VOY ? 0xb3a07f : 0x807668, roughness: 0.95, side: THREE.DoubleSide });
 const ROWS = 20;
 const RX = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
 const RY = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
@@ -971,12 +972,12 @@ function goTo(target) {
 const $ = id => document.getElementById(id);
 const foldLeaves = leaves.filter(L => L.fold);
 // the foldouts on the open spread: the leaf on the left page (back face up) and the one on the right (front up)
-const foldsOnSpread = () => [leaves[current], leaves[current - 1]].filter(L => L?.fx && !moving(L) && L.group.visible);
+const foldsOnSpread = () => [leaves[current], leaves[current - 1]].filter(L => L?.fx && !moving(L) && L.group.visible && canUnfold(L));
 let foldView = null;
 function foldCamera(open) {
   const fo = foldsOnSpread().filter(L => L.fx.target);
   if (open && fo.length && !foldView) {
-    const L = fo[0], K = Math.max(1, L.fx.levels, L.fold.rows - 1 + 1);
+    const L = fo[0], K = Math.max(1, L.fx.extent - 1 + (L.fold.rows > 1 ? 1 : 0));
     const sx = L.t < .5 ? -1 : 1;
     const from = controls.target.clone();
     const out = book.localToWorld(new THREE.Vector3(MX * sx * (W + K * W / 2), 0, 0));
@@ -1426,7 +1427,7 @@ function frame(now) {
   const dt = Math.min(.1, (now - lastFrame) / 1000); lastFrame = now;
   for (const L of foldLeaves) {
     const F = L.fx;
-    if (F.u !== F.target) { F.u += Math.sign(F.target - F.u) * Math.min(Math.abs(F.target - F.u), dt / (.9 + .45 * F.levels)); dirty = true; if (F.u === F.target) refreshPending = true; }
+    if (F.u !== F.target) { F.u += Math.sign(F.target - F.u) * Math.min(Math.abs(F.target - F.u), dt / (.9 + .45 * F.depth)); dirty = true; if (F.u === F.target) refreshPending = true; }
   }
   if (foldView) {   // ease the camera out to take in the unfolded sheet, and back
     const goal = foldView.back ? foldView.from : foldView.target;

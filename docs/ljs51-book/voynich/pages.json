@@ -696,15 +696,95 @@
    "front": {
     "id": "v120c",
     "label": "f. 67r unfolded (panels 1-2)",
-    "file": "fold/v120c.jpg"
+    "file": "fold/v120c.jpg",
+    "mask": "fold/v120c.mask.png",
+    "size": [
+     2800,
+     2088
+    ]
    },
    "back": {
     "id": "v121c",
     "label": "f. 67v unfolded as photographed (spine at right: panels 2,1)",
-    "file": "fold/v121c.jpg"
+    "file": "fold/v121c.jpg",
+    "mask": "fold/v121c.mask.png",
+    "size": [
+     2800,
+     2080
+    ]
    },
    "confidence": "medium",
-   "note": "Two panels. Recto: panel 1 (attached) left, panel 2 right. Verso composite is stored as photographed, spine at the RIGHT, so the attached panel is col 1."
+   "note": "Two panels. Recto: panel 1 (attached) left, panel 2 right. Verso composite is stored as photographed, spine at the RIGHT, so the attached panel is col 1.",
+   "panels": [
+    {
+     "id": "f67-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.93,
+     "heightLeaf": 0.99,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.0,
+      "u1": 0.5049,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v120c.jpg",
+      "mask": "fold/v120c.mask.png"
+     },
+     "back": {
+      "u0": 0.499,
+      "u1": 0.9947,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v121c.jpg",
+      "mask": "fold/v121c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v120c.mask.png",
+      "back": "fold/v121c.mask.png"
+     }
+    },
+    {
+     "id": "f67-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.91,
+     "heightLeaf": 0.99,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.5049,
+      "u1": 1,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v120c.jpg",
+      "mask": "fold/v120c.mask.png"
+     },
+     "back": {
+      "u0": 0.0001,
+      "u1": 0.499,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v121c.jpg",
+      "mask": "fold/v121c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v120c.mask.png",
+      "back": "fold/v121c.mask.png"
+     }
+    }
+   ],
+   "foldOrder": [
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -745,15 +825,161 @@
    "front": {
     "id": "v122c",
     "label": "f. 68r unfolded (panels 1-3)",
-    "file": "fold/v122c.jpg"
+    "file": "fold/v122c.jpg",
+    "mask": "fold/v122c.mask.png",
+    "size": [
+     2800,
+     1265
+    ]
    },
    "back": {
     "id": "v123c",
     "label": "f. 68v unfolded as photographed (spine at right)",
-    "file": "fold/v123c.jpg"
+    "file": "fold/v123c.jpg",
+    "mask": "fold/v123c.mask.png",
+    "size": [
+     2800,
+     1282
+    ]
    },
    "confidence": "medium",
-   "note": "Three panels. Crease positions estimated from the scans (see colEdges)."
+   "note": "Three panels. Crease positions estimated from the scans (see colEdges).",
+   "panels": [
+    {
+     "id": "f68-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.86,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.0124,
+      "u1": 0.2934,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v122c.jpg",
+      "mask": "fold/v122c.mask.png"
+     },
+     "back": {
+      "u0": 0.6979,
+      "u1": 0.9979,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v123c.jpg",
+      "mask": "fold/v123c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v122c.mask.png",
+      "back": "fold/v123c.mask.png"
+     }
+    },
+    {
+     "id": "f68-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.8,
+     "heightLeaf": 1.0,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.2934,
+      "u1": 0.5549,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v122c.jpg",
+      "mask": "fold/v122c.mask.png"
+     },
+     "back": {
+      "u0": 0.4295,
+      "u1": 0.6979,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v123c.jpg",
+      "mask": "fold/v123c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v122c.mask.png",
+      "back": "fold/v123c.mask.png"
+     }
+    },
+    {
+     "id": "f68-p2",
+     "index": 2,
+     "col": 2,
+     "row": 0,
+     "widthLeaf": 0.78,
+     "heightLeaf": 1.0,
+     "hingeTo": 1,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.5549,
+      "u1": 0.8082,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v122c.jpg",
+      "mask": "fold/v122c.mask.png"
+     },
+     "back": {
+      "u0": 0.1747,
+      "u1": 0.4295,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v123c.jpg",
+      "mask": "fold/v123c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v122c.mask.png",
+      "back": "fold/v123c.mask.png"
+     }
+    },
+    {
+     "id": "f68-p3",
+     "index": 3,
+     "col": 3,
+     "row": 0,
+     "widthLeaf": 0.53,
+     "heightLeaf": 1.0,
+     "hingeTo": 2,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": true,
+     "front": {
+      "u0": 0.8082,
+      "u1": 0.9805,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v122c.jpg",
+      "mask": "fold/v122c.mask.png"
+     },
+     "back": {
+      "u0": 0.0,
+      "u1": 0.1747,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v123c.jpg",
+      "mask": "fold/v123c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v122c.mask.png",
+      "back": "fold/v123c.mask.png"
+     }
+    }
+   ],
+   "foldOrder": [
+    3,
+    2,
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -804,15 +1030,121 @@
    "front": {
     "id": "v125c",
     "label": "f. 70r unfolded (panels 1-3; panel 3 narrow)",
-    "file": "fold/v125c.jpg"
+    "file": "fold/v125c.jpg",
+    "mask": "fold/v125c.mask.png",
+    "size": [
+     2800,
+     1788
+    ]
    },
    "back": {
     "id": "v126c",
     "label": "f. 70v partly unfolded as photographed (spine at right)",
-    "file": "fold/v126c.jpg"
+    "file": "fold/v126c.jpg",
+    "mask": "fold/v126c.mask.png",
+    "size": [
+     2800,
+     2800
+    ]
    },
-   "confidence": "low",
-   "note": "Recto: three creased panels of unequal width. Verso: only a partial unfolding is photographed (canvas 126; canvas 127 shows another part and is not used)."
+   "confidence": "medium",
+   "note": "Recto: three creased panels of unequal width. Verso: only a partial unfolding is photographed (canvas 126; canvas 127 shows another part and is not used).",
+   "panels": [
+    {
+     "id": "f70-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.89,
+     "heightLeaf": 1.02,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0,
+      "u1": 0.4011,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v125c.jpg",
+      "mask": "fold/v125c.mask.png"
+     },
+     "back": {
+      "u0": 0.4144,
+      "u1": 1,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v126c.jpg",
+      "mask": "fold/v126c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v125c.mask.png",
+      "back": "fold/v126c.mask.png"
+     }
+    },
+    {
+     "id": "f70-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.83,
+     "heightLeaf": 1.02,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.4011,
+      "u1": 0.7767,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v125c.jpg",
+      "mask": "fold/v125c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v125c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f70-p2",
+     "index": 2,
+     "col": 2,
+     "row": 0,
+     "widthLeaf": 0.49,
+     "heightLeaf": 1.02,
+     "hingeTo": 1,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": true,
+     "front": {
+      "u0": 0.7767,
+      "u1": 1,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v125c.jpg",
+      "mask": "fold/v125c.mask.png"
+     },
+     "back": {
+      "u0": 0.037,
+      "u1": 0.4144,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v126c.jpg",
+      "mask": "fold/v126c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v125c.mask.png",
+      "back": "fold/v126c.mask.png"
+     }
+    }
+   ],
+   "foldOrder": [
+    2,
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -864,15 +1196,154 @@
    "front": {
     "id": "v129c",
     "label": "f. 72r unfolded (panels 1-3)",
-    "file": "fold/v129c.jpg"
+    "file": "fold/v129c.jpg",
+    "mask": "fold/v129c.mask.png",
+    "size": [
+     2800,
+     1200
+    ]
    },
    "back": {
     "id": "v130c",
     "label": "f. 72v partly unfolded as photographed (spine at right)",
-    "file": "fold/v130c.jpg"
+    "file": "fold/v130c.jpg",
+    "mask": "fold/v130c.mask.png",
+    "size": [
+     2800,
+     1672
+    ]
    },
    "confidence": "medium",
-   "note": "Voynich.nu: f72 is a foldout attached to f71, panels numbered away from the binding on both sides. Verso composite is canvas 130; attached verso panel is canvas 131 (hole at its right edge matches the hole in 72r1)."
+   "note": "Voynich.nu: f72 is a foldout attached to f71, panels numbered away from the binding on both sides. Verso composite is canvas 130; attached verso panel is canvas 131 (hole at its right edge matches the hole in 72r1).",
+   "panels": [
+    {
+     "id": "f72-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.99,
+     "heightLeaf": 0.99,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0,
+      "u1": 0.3065,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v129c.jpg",
+      "mask": "fold/v129c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v129c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f72-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.85,
+     "heightLeaf": 0.99,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.3065,
+      "u1": 0.5725,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v129c.jpg",
+      "mask": "fold/v129c.mask.png"
+     },
+     "back": {
+      "u0": 0.5929,
+      "u1": 0.9696,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v130c.jpg",
+      "mask": "fold/v130c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v129c.mask.png",
+      "back": "fold/v130c.mask.png"
+     }
+    },
+    {
+     "id": "f72-p2",
+     "index": 2,
+     "col": 2,
+     "row": 0,
+     "widthLeaf": 0.77,
+     "heightLeaf": 0.99,
+     "hingeTo": 1,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.5725,
+      "u1": 0.812,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v129c.jpg",
+      "mask": "fold/v129c.mask.png"
+     },
+     "back": {
+      "u0": 0.2508,
+      "u1": 0.5929,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v130c.jpg",
+      "mask": "fold/v130c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v129c.mask.png",
+      "back": "fold/v130c.mask.png"
+     }
+    },
+    {
+     "id": "f72-p3",
+     "index": 3,
+     "col": 3,
+     "row": 0,
+     "widthLeaf": 0.6,
+     "heightLeaf": 0.99,
+     "hingeTo": 2,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": true,
+     "front": {
+      "u0": 0.812,
+      "u1": 1,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v129c.jpg",
+      "mask": "fold/v129c.mask.png"
+     },
+     "back": {
+      "u0": 0.0173,
+      "u1": 0.2508,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v130c.jpg",
+      "mask": "fold/v130c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v129c.mask.png",
+      "back": "fold/v130c.mask.png"
+     }
+    }
+   ],
+   "foldOrder": [
+    3,
+    2,
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -1005,6 +1476,91 @@
   "back": {
    "id": "v157a",
    "label": "f. 85v"
+  },
+  "fold": {
+   "cols": 3,
+   "rows": 2,
+   "attach": [
+    0,
+    1
+   ],
+   "attachBack": [
+    0,
+    1
+   ],
+   "colEdges": {
+    "front": null,
+    "back": null
+   },
+   "front": null,
+   "back": {
+    "id": "v157c",
+    "label": "ff. 85v-86r side unfolded (3 x 2 sheet; f85 = left column)",
+    "file": "fold/v157c.jpg",
+    "mask": "fold/v157c.mask.png",
+    "size": [
+     2800,
+     2682
+    ]
+   },
+   "confidence": "medium",
+   "note": "Per voynich.nu (quire 14) f85 is the left column of the 3 x 2 sheet: the attached panel (bottom-left) and one panel above it, hinged along the head. Only the verso side is photographed unfolded.",
+   "panels": [
+    {
+     "id": "f85-p0",
+     "index": 0,
+     "col": 0,
+     "row": 1,
+     "widthLeaf": 1.05,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": null,
+     "back": {
+      "u0": 0.0001,
+      "u1": 0.3616,
+      "v0": 0.5015,
+      "v1": 0.996,
+      "file": "fold/v157c.jpg",
+      "mask": "fold/v157c.mask.png"
+     },
+     "maskFile": {
+      "front": null,
+      "back": "fold/v157c.mask.png"
+     }
+    },
+    {
+     "id": "f85-p1",
+     "index": 1,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.96,
+     "heightLeaf": 0.99,
+     "hingeTo": 0,
+     "hingeEdge": "head",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": null,
+     "back": {
+      "u0": 0.0504,
+      "u1": 0.3798,
+      "v0": 0.009,
+      "v1": 0.5015,
+      "file": "fold/v157c.jpg",
+      "mask": "fold/v157c.mask.png"
+     },
+     "maskFile": {
+      "front": null,
+      "back": "fold/v157c.mask.png"
+     }
+    }
+   ],
+   "foldOrder": [
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -1032,15 +1588,133 @@
    "front": {
     "id": "v157c",
     "label": "ff. 85v-86r side unfolded (3 x 2 grid)",
-    "file": "fold/v157c.jpg"
+    "file": "fold/v157c.jpg",
+    "mask": "fold/v157c.mask.png",
+    "size": [
+     2800,
+     2682
+    ]
    },
    "back": {
     "id": "v155c",
     "label": "other side, partly unfolded (canvas 155)",
-    "file": "fold/v155c.jpg"
+    "file": "fold/v155c.jpg",
+    "mask": "fold/v155c.mask.png",
+    "size": [
+     2800,
+     1267
+    ]
    },
    "confidence": "low",
-   "note": "A 3 x 2 sheet. In canvas 157 the bottom-left cell is the standard left-hand page f85v; the attached cell is bottom-middle; the top row spans all three columns. Other side only partly photographed. Which leaf (85 or 86) the sheet belongs to is not established."
+   "note": "A 3 x 2 sheet. In canvas 157 the bottom-left cell is the standard left-hand page f85v; the attached cell is bottom-middle; the top row spans all three columns. Other side only partly photographed. Which leaf (85 or 86) the sheet belongs to is not established.",
+   "panels": [
+    {
+     "id": "f86-p0",
+     "index": 0,
+     "col": 1,
+     "row": 1,
+     "widthLeaf": 1.03,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.3616,
+      "u1": 0.7145,
+      "v0": 0.5015,
+      "v1": 0.996,
+      "file": "fold/v157c.jpg",
+      "mask": "fold/v157c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v157c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f86-p1",
+     "index": 1,
+     "col": 2,
+     "row": 1,
+     "widthLeaf": 0.76,
+     "heightLeaf": 1.0,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.7145,
+      "u1": 0.9755,
+      "v0": 0.5015,
+      "v1": 0.996,
+      "file": "fold/v157c.jpg",
+      "mask": "fold/v157c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v157c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f86-p2",
+     "index": 2,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.96,
+     "heightLeaf": 0.99,
+     "hingeTo": 0,
+     "hingeEdge": "head",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.3798,
+      "u1": 0.7102,
+      "v0": 0.009,
+      "v1": 0.5015,
+      "file": "fold/v157c.jpg",
+      "mask": "fold/v157c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v157c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f86-p3",
+     "index": 3,
+     "col": 2,
+     "row": 0,
+     "widthLeaf": 0.86,
+     "heightLeaf": 0.99,
+     "hingeTo": 2,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.7102,
+      "u1": 1,
+      "v0": 0.009,
+      "v1": 0.5015,
+      "file": "fold/v157c.jpg",
+      "mask": "fold/v157c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v157c.mask.png",
+      "back": null
+     }
+    }
+   ],
+   "foldOrder": [
+    1,
+    3,
+    2
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -1102,15 +1776,121 @@
    "front": {
     "id": "v161c",
     "label": "f. 89r unfolded (panels 1-3)",
-    "file": "fold/v161c.jpg"
+    "file": "fold/v161c.jpg",
+    "mask": "fold/v161c.mask.png",
+    "size": [
+     2800,
+     1602
+    ]
    },
    "back": {
-    "id": "v163c",
-    "label": "f. 89v side (canvas 163, partly unfolded)",
-    "file": "fold/v163c.jpg"
+    "id": "v162c",
+    "label": "f. 89v side as photographed, spine at right (canvas 162, partly unfolded)",
+    "file": "fold/v162c.jpg",
+    "mask": "fold/v162c.mask.png",
+    "size": [
+     2800,
+     2464
+    ]
    },
    "confidence": "low",
-   "note": "Panel count inferred from visible creases; verso composite is a partial spread."
+   "note": "Panel count inferred from visible creases; verso composite is a partial spread.",
+   "panels": [
+    {
+     "id": "f89-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 1.02,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.0207,
+      "u1": 0.4425,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v161c.jpg",
+      "mask": "fold/v161c.mask.png"
+     },
+     "back": {
+      "u0": 0.4336,
+      "u1": 0.9644,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v162c.jpg",
+      "mask": "fold/v162c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v161c.mask.png",
+      "back": "fold/v162c.mask.png"
+     }
+    },
+    {
+     "id": "f89-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.76,
+     "heightLeaf": 1.0,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.4425,
+      "u1": 0.7552,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v161c.jpg",
+      "mask": "fold/v161c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v161c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f89-p2",
+     "index": 2,
+     "col": 2,
+     "row": 0,
+     "widthLeaf": 0.54,
+     "heightLeaf": 1.0,
+     "hingeTo": 1,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": true,
+     "front": {
+      "u0": 0.7552,
+      "u1": 0.9779,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v161c.jpg",
+      "mask": "fold/v161c.mask.png"
+     },
+     "back": {
+      "u0": 0.0001,
+      "u1": 0.3425,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v162c.jpg",
+      "mask": "fold/v162c.mask.png"
+     },
+     "maskFile": {
+      "front": "fold/v161c.mask.png",
+      "back": "fold/v162c.mask.png"
+     }
+    }
+   ],
+   "foldOrder": [
+    2,
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -1175,15 +1955,81 @@
    "front": {
     "id": "v169c",
     "label": "f. 95r unfolded (panels 1-2)",
-    "file": "fold/v169c.jpg"
+    "file": "fold/v169c.jpg",
+    "mask": "fold/v169c.mask.png",
+    "size": [
+     2800,
+     2194
+    ]
    },
    "back": {
     "id": "v170c",
     "label": "f. 95v part (canvas 170)",
-    "file": "fold/v170c.jpg"
+    "file": "fold/v170c.jpg",
+    "mask": "fold/v170c.mask.png",
+    "size": [
+     2568,
+     3552
+    ]
    },
    "confidence": "low",
-   "note": "Two panels visible at the right of canvas 169; verso only as a partial scan."
+   "note": "Two panels visible at the right of canvas 169; verso only as a partial scan.",
+   "panels": [
+    {
+     "id": "f95-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.93,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.0189,
+      "u1": 0.5459,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v169c.jpg",
+      "mask": "fold/v169c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v169c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f95-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.81,
+     "heightLeaf": 1.0,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.5459,
+      "u1": 1,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v169c.jpg",
+      "mask": "fold/v169c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v169c.mask.png",
+      "back": null
+     }
+    }
+   ],
+   "foldOrder": [
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -1248,15 +2094,81 @@
    "front": {
     "id": "v177c",
     "label": "f. 101r unfolded (panels 1-2)",
-    "file": "fold/v177c.jpg"
+    "file": "fold/v177c.jpg",
+    "mask": "fold/v177c.mask.png",
+    "size": [
+     2800,
+     2244
+    ]
    },
    "back": {
-    "id": "v179c",
+    "id": "v179d",
     "label": "f. 101v side (canvas 179 left page)",
-    "file": "fold/v179c.jpg"
+    "file": "fold/v179d.jpg",
+    "mask": "fold/v179d.mask.png",
+    "size": [
+     2715,
+     3534
+    ]
    },
    "confidence": "low",
-   "note": "Two panels at the right of canvas 177."
+   "note": "Two panels at the right of canvas 177.",
+   "panels": [
+    {
+     "id": "f101-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 0.85,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.0001,
+      "u1": 0.4942,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v177c.jpg",
+      "mask": "fold/v177c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v177c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f101-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.87,
+     "heightLeaf": 1.0,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.4942,
+      "u1": 1,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v177c.jpg",
+      "mask": "fold/v177c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v177c.mask.png",
+      "back": null
+     }
+    }
+   ],
+   "foldOrder": [
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
@@ -1288,15 +2200,107 @@
    "front": {
     "id": "v179c",
     "label": "f. 102r unfolded (panels 1-2)",
-    "file": "fold/v179c.jpg"
+    "file": "fold/v179c.jpg",
+    "mask": "fold/v179c.mask.png",
+    "size": [
+     2800,
+     1839
+    ]
    },
    "back": {
     "id": "v180c",
     "label": "f. 102v part (canvas 180)",
-    "file": "fold/v180c.jpg"
+    "file": "fold/v180c.jpg",
+    "mask": "fold/v180c.mask.png",
+    "size": [
+     2682,
+     3622
+    ]
    },
    "confidence": "low",
-   "note": "Two panels at the right of canvas 179 (second panel torn)."
+   "note": "Two panels at the right of canvas 179 (second panel torn).",
+   "panels": [
+    {
+     "id": "f102-p0",
+     "index": 0,
+     "col": 0,
+     "row": 0,
+     "widthLeaf": 1.01,
+     "heightLeaf": 1.0,
+     "hingeTo": "leaf",
+     "hingeEdge": null,
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.0001,
+      "u1": 0.4757,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v179c.jpg",
+      "mask": "fold/v179c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v179c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f102-p1",
+     "index": 1,
+     "col": 1,
+     "row": 0,
+     "widthLeaf": 0.76,
+     "heightLeaf": 1.0,
+     "hingeTo": 0,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": false,
+     "front": {
+      "u0": 0.4757,
+      "u1": 0.8329,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v179c.jpg",
+      "mask": "fold/v179c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v179c.mask.png",
+      "back": null
+     }
+    },
+    {
+     "id": "f102-p2",
+     "index": 2,
+     "col": 2,
+     "row": 0,
+     "widthLeaf": 0.31,
+     "heightLeaf": 1.0,
+     "hingeTo": 1,
+     "hingeEdge": "fore",
+     "foldAngleDir": 1,
+     "additionalFold": true,
+     "front": {
+      "u0": 0.8329,
+      "u1": 0.9772,
+      "v0": 0,
+      "v1": 1,
+      "file": "fold/v179c.jpg",
+      "mask": "fold/v179c.mask.png"
+     },
+     "back": null,
+     "maskFile": {
+      "front": "fold/v179c.mask.png",
+      "back": null
+     }
+    }
+   ],
+   "foldOrder": [
+    2,
+    1
+   ],
+   "foldAngleDirMeaning": "+1: the panel folds forward over the face on which it is hinged (recto-to-recto, its verso ends up outside); -1: folds back under it. Direction is inferred, see README."
   }
  },
  {
