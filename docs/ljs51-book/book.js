@@ -16,27 +16,52 @@ const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
 const DESK = EMBED && params.has('desk');
 const MOGILA = !DESK && params.get('room') === 'mogila';
+// ?book=voynich reads Beinecke MS 408 instead of Penn LJS 51. It is a left-to-right codex, so the whole
+// model is mirrored (the pages that LJS 51 turns from left to right turn from right to left) and scaled to
+// its real size against the 18 cm LJS 51 unit.
+const VOY = params.get('book') === 'voynich';
+const BASE = VOY ? (params.get('data') || 'voynich/') : '';
+const config = VOY ? await (await fetch(BASE + 'config.json')).json() : null;
+const S = VOY ? config.dims.heightMm / 180 : 1;
+// The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
+// x written to a mesh is multiplied by MX, and faces are drawn on the other side. (A negative scale on the
+// group would do the same, but it breaks the shadow pass.)
+const MX = VOY ? -1 : 1;
 if (EMBED) document.body.classList.add('embed');
 if (DESK) document.body.classList.add('reading-desk');
 if (MOGILA) {
   document.body.classList.add('mogila');
   document.getElementById('gothicViewport').hidden = false;
 }
-const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
-const cutMeshes = await (await fetch('leaf-meshes.json')).json();
-const spineImg = pages.pop();
-const N = pages.length / 2;                                // 112 leaves; 0 and N-1 are the boards
+const pages = await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
+const cutMeshes = await (await fetch(BASE + 'leaf-meshes.json')).json();
 const leaves = [];
-for (let k = 0; k < N; k++) leaves.push({ front: pages[2*k], back: pages[2*k+1] });
+let spineImg;
+if (VOY) {                                                 // one object per leaf, plus the spine photograph
+  for (const entry of pages) {
+    if (entry.spine) spineImg = entry.spine;
+    else leaves.push({ front: entry.front, back: entry.back, fold: entry.fold || null });
+  }
+} else {
+  spineImg = pages.pop();
+  for (let k = 0; k < pages.length / 2; k++) leaves.push({ front: pages[2*k], back: pages[2*k+1] });
+}
+const N = leaves.length;                                   // LJS 51: 112 leaves; 0 and N-1 are the boards
 
 // ---- dimensions (text-block height = 1) -------------------------------------------------
-const W = 124/180, H = 1;          // Penn's catalogue dimensions, in units of leaf height
-const BOARD_H = H;                 // the bound volume is 180 x 135 mm
-const BT = .020;                   // approximate board thickness from the end view at 9.95 s
-const PAGES_T = .108;              // thickness of the 110 paper leaves together
+const H = 1;
+const W = VOY ? config.dims.leafAspect : 124/180;   // Penn's catalogue dimensions, in units of leaf height
+const BOARD_H = VOY ? config.dims.coverToLeafHeight : H;   // the bound volume is 180 x 135 mm
+const BT = VOY ? config.dims.boardThickness : .020;   // approximate board thickness from the end view at 9.95 s
+const PAGES_T = VOY ? config.dims.pagesThickness : .108;   // thickness of the paper leaves together
 const D = PAGES_T / (N - 2);
 const NU = 48;                     // segments across a leaf
-const WB = 135/180;                 // board width
+// Which faces' photographs are flipped before they are drawn. LJS 51's versos are photographed with the
+// spine on the right, so only they need it. MS 408's photographs all have the spine on the left, and the
+// model is mirrored, so every leaf photograph is flipped back.
+const FLIP_FRONT = VOY, FLIP_BACK = true;
+const FLIP_BOARD_FRONT = VOY, FLIP_BOARD_BACK = VOY && !!config.flipBoardBack;
+const WB = VOY ? W * config.dims.coverToLeafWidth : 135/180;   // board width
 const isBoard = i => i === 0 || i === N - 1;
 const th = leaves.map((_, i) => isBoard(i) ? BT : D);
 const pre = [0]; for (let i = 0; i < N; i++) pre.push(pre[i] + th[i]);   // pre[i] = sum th[0..i-1]
@@ -47,7 +72,7 @@ const sewing = th.map((width,i) => (pre[i]+width/2)/TOTAL);
 // Penn's collation. Folded sheets in each gathering share a sewing station.
 // The degree of bunching is inferred; the endleaves keep their own positions.
 let gatheringStart = 3;
-for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
+for (const count of VOY ? [] : [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
   const centre = (pre[gatheringStart]+pre[gatheringStart+count])/(2*TOTAL);
   for (let i=gatheringStart;i<gatheringStart+count;i++) sewing[i] += .42*(centre-sewing[i]);
   gatheringStart += count;
@@ -57,7 +82,7 @@ const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front
 // ---- renderer ------------------------------------------------------------------------------
 const host = MOGILA ? document.getElementById('gothicViewport')
   : document.getElementById('book3d') || document.body;
-const renderer = new THREE.WebGLRenderer({ antialias: true });
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: params.has('dbg') });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -75,13 +100,14 @@ scene.background = new THREE.Color(0x14110e);
 scene.fog = MOGILA ? null : EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
 const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
+const HOME_TARGET = HOME.target.clone().multiplyScalar(S);   // the model, not the room, is scaled
 
 scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
 const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
 sun.position.set(-1.2, 3.2, 1.6);
 sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048);
-Object.assign(sun.shadow.camera, { left: -1.7, right: 1.7, top: 1.7, bottom: -1.7, near: 0.5, far: 8 });
+Object.assign(sun.shadow.camera, { left: -1.7 * S, right: 1.7 * S, top: 1.7 * S, bottom: -1.7 * S, near: 0.5, far: 8 + 4 * S });
 sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.01;
 scene.add(sun);
 const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.5, -1); scene.add(fill);
@@ -147,7 +173,9 @@ if (MOGILA) {
   roomOffset.copy(libraryOffset);
   roomReady = furnishLibrary(scene, renderer, maxAniso);
 }
-const book = new THREE.Group(); scene.add(book);
+const root = new THREE.Group(); scene.add(root);
+root.scale.setScalar(S);
+const book = new THREE.Group(); root.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
 const loader = new THREE.TextureLoader();
@@ -256,7 +284,7 @@ function updateDetails(now) {
   }
   if (key === detailView || now - detailSince < 180) return;
   const faces = [[leaves[current], false], [leaves[current - 1], true]]
-    .filter(([L]) => L && L.i >= 3 && L.i <= 108)
+    .filter(([L]) => L && (VOY ? !L.board : L.i >= 3 && L.i <= 108))
     .map(([L, back]) => ({
       leaf: L,
       id: (back ? L.back : L.front).id,
@@ -267,7 +295,7 @@ function updateDetails(now) {
   for (const { id, leaf, mat } of faces) {
     if (details.has(id) || texCache.get(mat)?.state !== 'ready') continue;
     const entry = { leaf, mat, base: mat.map };
-    const texture = loader.load(`detail/${id}.jpg`, async () => {
+    const texture = loader.load(`${BASE}detail/${id}.jpg`, async () => {
       try { await texture.image.decode(); } catch { return; }
       if (details.get(id) === entry && entry.mat.map === entry.base) {
         entry.mat.map = texture;
@@ -284,7 +312,7 @@ function updateDetails(now) {
 // U follows physical leaf depth on every wall and rim, including during turns.
 function stackMaterial(right) {
   const mat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, toneMapped: false });
-  queueTexture(`stack-${right ? 'right' : 'left'}.jpg`, mat, { mirror: right, fallback: edgeMap });
+  queueTexture(`${BASE}stack-${right ? 'right' : 'left'}.jpg`, mat, { mirror: right, fallback: edgeMap });
   return mat;
 }
 const stackMats = [stackMaterial(false),stackMaterial(true)];
@@ -384,8 +412,8 @@ function fitPiles() {
 function makeCutGeometry(cut) {
   const g = new THREE.BufferGeometry(), frontUV = [], backUV = [];
   for (const [x, y, bx, by] of cut.vertices) {
-    frontUV.push(x / 450, 1 - y / 650);
-    backUV.push(bx / 450, 1 - by / 650);
+    frontUV.push(VOY ? 1 - x / 450 : x / 450, 1 - y / 650);
+    backUV.push(VOY && config.backUV === 'photo' ? 1 - bx / 450 : bx / 450, 1 - by / 650);
   }
   g.setIndex(cut.indices);
   g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(cut.vertices.length * 3), 3));
@@ -423,7 +451,8 @@ function makeLeafGeometry() {
   g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
   return g;
 }
-const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88, side,
+const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88,
+  side: VOY ? (side === THREE.FrontSide ? THREE.BackSide : THREE.FrontSide) : side,
   polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: -1 });
 const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1);
 // Each visible sheet has a narrow fore-edge and head/tail, even where the
@@ -471,14 +500,14 @@ function shapeRim(L) {
   for (let k=0; k<ends.length; k+=2) {
     const v=ends[k], column=(1-uv.getX(v))*NU;
     const i=Math.min(NU-1,Math.floor(column)), f=column-i;
-    const x=src[3*v], y=src[3*v+1], z=src[3*v+2];
+    const x=MX*src[3*v], y=src[3*v+1], z=src[3*v+2];
     const dx=XS[i+1]-XS[i], dy=YS[i+1]-YS[i];
     const normal=(side ? D : -D)/Math.hypot(dx,dy);
-    dst[k*3]=x; dst[k*3+1]=y; dst[k*3+2]=z;
+    dst[k*3]=MX*x; dst[k*3+1]=y; dst[k*3+2]=z;
     // At the free edge the next sheet extends beyond this one. Leave that
     // photographed sliver exposed; only the head and tail follow the fan.
-    dst[k*3+3]=join && L.rim.userData.headTail[k/2]
-      ? lowerX[i]+f*(lowerX[i+1]-lowerX[i]) : x+dy*normal;
+    dst[k*3+3]=MX*(join && L.rim.userData.headTail[k/2]
+      ? lowerX[i]+f*(lowerX[i+1]-lowerX[i]) : x+dy*normal);
     dst[k*3+4]=join ? lowerY[i]+f*(lowerY[i+1]-lowerY[i]) : y-dx*normal;
     dst[k*3+5]=z;
   }
@@ -557,9 +586,110 @@ function shapePaper(L) {
       place(v, Math.max(0, Math.min(NU, (1-u)*NU)), z, sign * height * H / 650);
     }
   }
+  if (VOY) for (let v = 0; v < uv.length / 2; v++) p[3*v] = -p[3*v];
   L.geo.attributes.position.needsUpdate = true;
   L.geo.computeVertexNormals(); L.geo.computeBoundingSphere();
   shapeRim(L);
+  if (L.fx) shapeFold(L);
+}
+
+
+// ---- foldouts (MS 408) ------------------------------------------------------------------------------
+// Several leaves of MS 408 are sheets folded one or more times. Yale photographed them unfolded. The leaf
+// itself carries the panel that is sewn in (as in every other leaf); the others are flat panels hinged on
+// its free edge. Folded, they lie under it, out of sight; unfolded, they swing down around the fore-edge and
+// lie on the table. Which way a sheet folds is modelled from the photographs, not observed.
+const foldTextures = new Map();
+function foldTexture(id, file) {
+  if (!foldTextures.has(id)) {
+    const t = loader.load(BASE + file, () => { redraw = true; });
+    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso;
+    foldTextures.set(id, t);
+  }
+  return foldTextures.get(id);
+}
+function makeFold(L) {
+  const F = { side: -1, u: 0, target: 0, groups: [], rows: [], root: new THREE.Group(), levels: 0 };
+  F.root.visible = false;
+  L.group.add(F.root);
+  L.fx = F;
+  return F;
+}
+// (re)build the panels for the side the leaf is lying on: 0 = front face up, 1 = back face up
+function buildFold(L, side) {
+  const F = L.fx, f = L.fold;
+  for (const g of F.root.children.slice()) { F.root.remove(g); g.traverse(o => { o.geometry?.dispose(); }); }
+  F.groups = []; F.rows = []; F.side = side;
+  const ac = side ? (f.attachBack ?? [f.cols - 1 - f.attach[0], 0])[0] : f.attach[0], ar = f.attach[1];
+  const edges = (side ? f.colEdges?.back : f.colEdges?.front) || Array.from({ length: f.cols + 1 }, (_, i) => i / f.cols);
+  const dir = side ? -1 : 1;
+  const face = side ? f.back : f.front;
+  const map = foldTexture(face.id, face.file);
+  const K = side ? ac : f.cols - 1 - ac;            // columns beyond the sewn panel, going outwards
+  F.levels = K;
+  const panel = (c, r, flipU) => {
+    const g = new THREE.PlaneGeometry(W, H);
+    const u0 = edges[c], u1 = edges[c + 1], v0 = 1 - (r + 1) / f.rows, v1 = 1 - r / f.rows;
+    const uv = g.attributes.uv, pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      const gx = pos.getX(i) / W + .5, gy = pos.getY(i) / H + .5;
+      uv.setXY(i, flipU ? u1 - gx * (u1 - u0) : u0 + gx * (u1 - u0), v0 + gy * (v1 - v0));
+      pos.setXYZ(i, gx * W, 0, -pos.getY(i));       // lies in x'-z' with the top of the picture towards -z
+    }
+    g.computeVertexNormals();
+    const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map, side: THREE.DoubleSide, roughness: .9 }));
+    m.castShadow = m.receiveShadow = true;
+    return m;
+  };
+  // level 0: panels above and below the sewn one, hinged on its head and tail
+  let parent = F.root;
+  const levels = [];
+  for (let k = 0; k <= K; k++) {
+    const g = new THREE.Group();
+    parent.add(g); if (k > 1) g.position.x = W;
+    const c = side ? ac - k : ac + k;
+    const flipU = !!side;
+    for (let r = 0; r < f.rows; r++) {
+      if (k === 0 && r === ar) continue;
+      const m = panel(c, r, flipU);
+      m.position.z = (r - ar) * H;
+      if (k === 0) {
+        // hinged on the chord of the leaf: a pivot per row at the head or tail edge
+        const pivot = new THREE.Group();
+        pivot.position.z = (r - ar) * H + (r > ar ? -H / 2 : H / 2);
+        m.position.z = (r > ar ? 1 : -1) * H / 2;
+        pivot.add(m); g.add(pivot); F.rows.push({ pivot, sign: r > ar ? 1 : -1 });
+      } else g.add(m);
+    }
+    levels.push(g);
+    if (k > 0) parent = g;
+  }
+  F.groups = levels;
+}
+function shapeFold(L) {
+  const F = L.fx;
+  if (F.u < .002 && F.target === 0) { F.root.visible = false; return; }
+  const side = L.t < .5 ? 0 : 1;
+  if (F.side !== side) buildFold(L, side);
+  F.root.visible = true;
+  const x1 = XS[NU], y1 = YS[NU];
+  const phi = Math.atan2(y1 - YS[NU - 1], x1 - XS[NU - 1]);
+  const phiM = VOY ? Math.PI - phi : phi;            // direction of the free edge in the drawn (mirrored) frame
+  const cs = Math.cos(phiM) >= 0 ? 1 : -1;            // +1 while the edge points to the right on the screen
+  F.root.position.set(MX * x1, y1, 0);
+  F.root.rotation.z = phiM; F.root.scale.y = 1;
+  const K = F.levels, p = F.u;
+  const drop = Math.asin(Math.min(.95, Math.max(0, (y1 - .0006) / W)));
+  F.groups.forEach((g, k) => {
+    if (k === 0) return;
+    const q = Math.min(1, Math.max(0, p * (K + 1) - (k - 1)));   // the levels open one after another
+    const e = ease(q);
+    // folded: lying back under the previous panel (-PI); unfolded: 0, with the first panel sloping to the table
+    const slope = k === 1 ? drop : k === 2 ? -drop : 0;
+    g.rotation.z = -cs * (Math.PI * (1 - e) + slope * e);
+    g.position.y = -.0004 * k * (1 - e);
+  });
+  for (const row of F.rows) row.pivot.rotation.x = row.sign * cs * Math.PI * (1 - ease(Math.min(1, p * (K + 1))));
 }
 
 // ---- boards: rigid, hinged on the ends of the spine ---------------------------------------------------
@@ -568,13 +698,13 @@ function shapePaper(L) {
 function makeBoard(L) {
   const g = new THREE.Group(), bh = BOARD_H;
   const box = new THREE.Mesh(new THREE.BoxGeometry(WB, BT * 0.96, bh), boardEdgeMat);
-  box.position.set(-WB / 2, -BT / 2, 0); box.castShadow = box.receiveShadow = true;
+  box.position.set(-MX * WB / 2, -BT / 2, 0); box.castShadow = box.receiveShadow = true;
   const topG = new THREE.PlaneGeometry(WB, bh); topG.rotateX(-Math.PI / 2);
   const botG = new THREE.PlaneGeometry(WB, bh); botG.rotateZ(Math.PI); botG.rotateX(Math.PI / 2);
   L.frontMat = new THREE.MeshStandardMaterial({ roughness: 0.8 });
   L.backMat = new THREE.MeshStandardMaterial({ roughness: 0.85 });
   const top = new THREE.Mesh(topG, L.frontMat), bot = new THREE.Mesh(botG, L.backMat);
-  top.position.set(-WB / 2, 0.0004, 0); bot.position.set(-WB / 2, -BT - 0.0004, 0);
+  top.position.set(-MX * WB / 2, 0.0004, 0); bot.position.set(-MX * WB / 2, -BT - 0.0004, 0);
   top.receiveShadow = bot.receiveShadow = true;
   g.add(box, top, bot);
   L.pick = [box, top, bot];
@@ -589,9 +719,9 @@ function shapeBoard(L) {
   const yLeft = front ? TOTAL : 0, yRight = front ? 0 : TOTAL;
   const phiL = Math.PI - asinC((yLeft - end.y) / WB), phiR = asinC((yRight - end.y) / WB);
   const phi = phiL + (phiR - phiL) * L.t, r = phi - Math.PI;
-  if (front) L.group.position.set(end.x, end.y, 0);
-  else L.group.position.set(end.x - BT * Math.sin(r), end.y + BT * Math.cos(r), 0);
-  L.group.rotation.z = r;
+  if (front) L.group.position.set(MX * end.x, end.y, 0);
+  else L.group.position.set(MX * (end.x - BT * Math.sin(r)), end.y + BT * Math.cos(r), 0);
+  L.group.rotation.z = MX * r;
 }
 
 for (let i = 0; i < N; i++) {
@@ -599,8 +729,8 @@ for (let i = 0; i < N; i++) {
   Object.assign(L, { i, t: 0, dir: 1, anim: null, board: isBoard(i) });
   if (L.board) {
     L.group = makeBoard(L);
-    queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, fallback: boardMap });
-    queueTexture(`pages/${L.back.id}.jpg`, L.backMat, { leaf: L, fallback: boardMap });
+    queueTexture(`${BASE}pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, fallback: boardMap, mirror: FLIP_BOARD_FRONT });
+    queueTexture(`${BASE}pages/${L.back.id}.jpg`, L.backMat, { leaf: L, fallback: boardMap, mirror: FLIP_BOARD_BACK });
     L.shape = () => shapeBoard(L);
   } else {
     L.cut = cutMeshes[L.front.id];
@@ -613,15 +743,16 @@ for (let i = 0; i < N; i++) {
     L.wave = paperUndulation(L);
     L.rim = makeRim(L);
     L.group = new THREE.Group(); L.group.add(f, b, L.rim); L.group.visible = false;
+    if (L.fold) makeFold(L);
     L.shape = () => shapePaper(L);
   }
   book.add(L.group);
 }
 function dress(L) {
   if (L.dressed) return;
-  queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0 });
-  queueTexture(`pages/${L.back.id}.jpg`, L.backMat, {
-    leaf: L, channel: L.cut ? 1 : 0, mirror: true,
+  queueTexture(`${BASE}pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0, mirror: FLIP_FRONT });
+  queueTexture(`${BASE}pages/${L.back.id}.jpg`, L.backMat, {
+    leaf: L, channel: L.cut ? 1 : 0, mirror: FLIP_BACK,
     wrap: L.cut ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping,
   });
   L.dressed = true;
@@ -690,7 +821,7 @@ function setPile(m, top, bottom, t) {
   const z0 = -(H - 0.006) / 2, z1 = -z0;
   let p = 0, u = 0;
   const vertex = (r, j, z, v, edge = true) => {
-    pos[p++] = RX[r][j]; pos[p++] = RY[r][j]; pos[p++] = z;
+    pos[p++] = MX * RX[r][j]; pos[p++] = RY[r][j]; pos[p++] = z;
     uv[u++] = edge ? RV[r] : 0; uv[u++] = v;
   };
   for (let r = 0; r < rows; r++) for (let j = 0; j < NU; j++) for (const z of [z0, z1]) {
@@ -727,14 +858,14 @@ const spineGeo = (() => {
   return g;
 })();
 const spineMat = new THREE.MeshStandardMaterial({ roughness: 0.75, side: THREE.DoubleSide });
-queueTexture(`pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
+queueTexture(`${BASE}pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
 const spine = new THREE.Mesh(spineGeo, spineMat);
 spine.castShadow = true; spine.receiveShadow = true; book.add(spine);
 function shapeSpine() {
   const p = spineGeo.attributes.position.array, z = BOARD_H / 2, q = { x: 0, y: 0 };
   for (let i = 0; i <= NS; i++) {
     spinePoint(i / NS, q);
-    for (let j = 0; j < 2; j++) { const v = (i*2 + j) * 3; p[v] = q.x; p[v+1] = Math.max(q.y, 0.0003); p[v+2] = j === 0 ? -z : z; }
+    for (let j = 0; j < 2; j++) { const v = (i*2 + j) * 3; p[v] = MX * q.x; p[v+1] = Math.max(q.y, 0.0003); p[v+2] = j === 0 ? -z : z; }
   }
   spineGeo.attributes.position.needsUpdate = true;
   spineGeo.computeVertexNormals(); spineGeo.computeBoundingSphere();
@@ -801,6 +932,7 @@ function reshapeAll() {
 
 const ease = x => x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
 function turn(L, to) {
+  foldAll();
   L.dir = to > L.t ? 1 : -1;
   turnDirection = L.dir;
   const duration = L.board ? 1150 : 950;
@@ -837,41 +969,99 @@ function goTo(target) {
 
 // ---- UI ------------------------------------------------------------------------------------------------
 const $ = id => document.getElementById(id);
+const foldLeaves = leaves.filter(L => L.fold);
+// the foldouts on the open spread: the leaf on the left page (back face up) and the one on the right (front up)
+const foldsOnSpread = () => [leaves[current], leaves[current - 1]].filter(L => L?.fx && !moving(L) && L.group.visible);
+let foldView = null;
+function foldCamera(open) {
+  const fo = foldsOnSpread().filter(L => L.fx.target);
+  if (open && fo.length && !foldView) {
+    const L = fo[0], K = Math.max(1, L.fx.levels, L.fold.rows - 1 + 1);
+    const sx = L.t < .5 ? -1 : 1;
+    const from = controls.target.clone();
+    const out = book.localToWorld(new THREE.Vector3(MX * sx * (W + K * W / 2), 0, 0));
+    foldView = { from, offset: camera.position.clone().sub(from), target: from.clone().lerp(out, .55), k: 1 + .5 * K };
+  } else if (!open && foldView) {
+    foldView.back = true;
+  }
+}
 const slider = $('slider'); slider.max = N;
 const otherRooms = $('otherRooms');
 let reportedOpening;
 function updateUI() {
   const c = current;
-  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}open=${c}`;
+  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${VOY ? 'book=voynich&' : ''}open=${c}`;
   if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
     reportedOpening = c;
     window.parent.postMessage({ type: 'ljs51-opening', opening: c }, location.origin);
   }
-  $('lblL').textContent = c < N ? `left: ${leaves[c].front.label}` : '';
-  $('lblR').textContent = c > 0 ? `right: ${leaves[c-1].back.label}` : '';
+  const nextPage = c < N ? leaves[c].front.label : '', prevPage = c > 0 ? leaves[c-1].back.label : '';
+  // LJS 51 is read right to left, so the page still to read is on the left; MS 408 is the other way round
+  $('lblL').textContent = VOY ? (prevPage && `left: ${prevPage}`) : (nextPage && `left: ${nextPage}`);
+  $('lblR').textContent = VOY ? (nextPage && `right: ${nextPage}`) : (prevPage && `right: ${prevPage}`);
   $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;
   if (document.activeElement !== slider) slider.value = c;
   $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
+  const unfold = $('unfold');
+  if (unfold) {
+    const fo = foldsOnSpread();
+    unfold.hidden = !fo.length;
+    unfold.textContent = fo.some(L => L.fx.target) ? 'Fold up' : 'Unfold';
+  }
+}
+if ($('unfold')) $('unfold').onclick = () => {
+  const fo = foldsOnSpread(), open = !fo.some(L => L.fx.target);
+  for (const L of fo) L.fx.target = open ? 1 : 0;
+  foldCamera(open); updateUI(); dirty = true;
+};
+function foldAll() {
+  let any = false;
+  for (const L of foldLeaves) if (L.fx.target) { L.fx.target = 0; any = true; }
+  if (any) { foldCamera(false); }
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
+{
+  const here = $(VOY ? 'pickVoynich' : 'pickLjs51');
+  here?.setAttribute('aria-current', 'true');
+  for (const id of ['pickLjs51', 'pickVoynich']) {   // keep the room and the opening when switching manuscript
+    const a = $(id); if (!a) continue;
+    const u = new URL(a.getAttribute('href'), location.href);
+    for (const k of ['room', 'embed', 'desk']) if (params.has(k)) u.searchParams.set(k, params.get(k));
+    a.href = u.href;
+  }
+}
+if (VOY) {
+  document.title = 'The Voynich Manuscript (Beinecke MS 408) in 3D';
+  $('keyHelp').textContent = 'Keys: → forward, ← back. Foldouts: the Unfold button.';
+  $('bookTitle').textContent = 'The Voynich Manuscript (Beinecke MS 408)';
+  $('bookCredit').innerHTML = `Undeciphered, written left to right · photographs: <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">Beinecke Rare Book &amp; Manuscript Library, Yale University</a> (public domain)`;
+  const note = $('placedNote'); if (note) note.textContent = 'MS 408 is placed here for reading.';
+}
+if (VOY) {   // the button on the left goes back, the one on the right goes forward
+  $('fwd').textContent = 'Forward →'; $('fwd').title = 'Turn the right page (→ key)';
+  $('back').textContent = '← Back'; $('back').title = 'Turn the left page back (← key)';
+  $('slider').before($('back')); $('slider').after($('fwd'));
+  $('slider').removeAttribute('dir');
+  $('translation-toggle').hidden = true;
+}
 slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
-  if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
-  else if (e.key === 'ArrowRight') { backward(); e.preventDefault(); }
+  if (e.key === (VOY ? 'ArrowRight' : 'ArrowLeft')) { forward(); e.preventDefault(); }
+  else if (e.key === (VOY ? 'ArrowLeft' : 'ArrowRight')) { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
   else if (e.key === 'End') { goTo(N); e.preventDefault(); }
 });
 
 // ---- pointer: drag a page to turn it, drag elsewhere to orbit -------------------------------------------
 const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
-const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05);
+const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05 * S);
 let drag = null, dirty = true, fly = null;
 function setRay(e) {
   const r = renderer.domElement.getBoundingClientRect();
   ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ndc, camera);
 }
-const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? p.x - book.position.x : null; };
+const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? MX * book.worldToLocal(p).x : null; };
 const el = renderer.domElement;
 el.addEventListener('pointerdown', e => {
   if (fly?.active || drag || e.button !== 0) return;
@@ -885,7 +1075,7 @@ el.addEventListener('pointerdown', e => {
   if (top !== L) return;                                   // only the top leaf of a pile can be lifted
   clearInterval(jumpTimer);
   drag = { L, x0, t0: L.t, sx: e.clientX, sy: e.clientY, moved: false, id: e.pointerId };
-  L.dragging = true; refresh(); dirty = true;
+  foldAll(); L.dragging = true; refresh(); dirty = true;
   el.setPointerCapture(e.pointerId);
   e.stopImmediatePropagation();
 }, true);
@@ -956,15 +1146,15 @@ function resetView() {
     controls.target.set(0, 4.6, -1.8);
   } else if (wide && DESK) {
     const distance = Math.max(1, .88 / camera.aspect);
-    controls.maxDistance = Math.max(controls.maxDistance, 6 * distance);
-    camera.position.set(2.1, 2.5, 2.8).multiplyScalar(distance);
+    controls.maxDistance = Math.max(controls.maxDistance, 6 * distance * S);
+    camera.position.set(2.1, 2.5, 2.8).multiplyScalar(distance * S);
     controls.target.set(0, -.4, 0);
   } else if (wide) {
     camera.position.set(1.3,2.8,6.9);
     controls.target.set(0,.85,0);
   } else {
-    camera.position.copy(HOME.pos);
-    controls.target.copy(HOME.target);
+    camera.position.copy(HOME.pos).multiplyScalar(S);
+    controls.target.copy(HOME_TARGET);
     if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
@@ -1033,7 +1223,7 @@ translationToggle.onclick = () => {
     wide = false;
     referenceView = null;
     resetView();
-  } else if (camera.position.distanceToSquared(HOME.pos) < 1e-6) {
+  } else if (camera.position.distanceToSquared(HOME.pos) < 1e-6 * S) {
     fitEnglishSpread();
   }
   if (!translationPromise) {
@@ -1220,7 +1410,7 @@ function updateTranslations() {
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA ? '66' : '0'), 10) || 0));
 setOpening(OPEN);
-book.position.x = OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0;
+book.position.x = MX * (OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0);
 
 // ---- loop ---------------------------------------------------------------------------------------------
 let onScreen = true;
@@ -1229,9 +1419,26 @@ new IntersectionObserver(es => {
   if (onScreen) redraw = true;
 }).observe(el);
 el.addEventListener('webglcontextrestored', () => { dirty = true; });
+let lastFrame = 0;
 function frame(now) {
   requestAnimationFrame(frame);
   if (!onScreen) return;
+  const dt = Math.min(.1, (now - lastFrame) / 1000); lastFrame = now;
+  for (const L of foldLeaves) {
+    const F = L.fx;
+    if (F.u !== F.target) { F.u += Math.sign(F.target - F.u) * Math.min(Math.abs(F.target - F.u), dt / (.9 + .45 * F.levels)); dirty = true; if (F.u === F.target) refreshPending = true; }
+  }
+  if (foldView) {   // ease the camera out to take in the unfolded sheet, and back
+    const goal = foldView.back ? foldView.from : foldView.target;
+    const dist = foldView.back ? 1 : foldView.k;
+    controls.target.lerp(goal, .07);
+    const want = foldView.offset.clone().multiplyScalar(dist);
+    const cur = camera.position.clone().sub(controls.target);
+    cur.lerp(want, .07); camera.position.copy(controls.target).add(cur);
+    controls.maxDistance = Math.max(controls.maxDistance, want.length() * 1.3);
+    redraw = true;
+    if (foldView.back && controls.target.distanceTo(goal) < .002) foldView = null;
+  }
   let settled = false;
   for (const L of leaves) {
     if (!L.anim || L.dragging) continue;
@@ -1246,7 +1453,7 @@ function frame(now) {
     dirty = true;
   }
   const c = drag ? turnedCount() : current;
-  const goalX = c === 0 ? W / 2 : c === N ? -W / 2 : 0;
+  const goalX = MX * (c === 0 ? W / 2 : c === N ? -W / 2 : 0);
   const shift = goalX - book.position.x;
   if (dirty || shift) {
     if (dirty) reshapeAll();

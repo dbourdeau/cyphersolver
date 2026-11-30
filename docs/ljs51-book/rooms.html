@@ -18,6 +18,8 @@
     nav a, button { border: 1px solid #77654b; border-radius: 6px; padding: 5px 10px; }
     nav a { text-decoration: none; }
     nav a[aria-current="page"], button[aria-pressed="true"] { background: #ead2a8; color: #241b11; }
+    #manuscripts { border: 0; padding: 0; align-items: center; }
+    #manuscripts a[aria-current="true"] { background: #ead2a8; color: #241b11; }
     button { font: inherit; cursor: pointer; color: inherit; background: #2b2119; }
     section { display: grid; grid-template-rows: minmax(19rem, 1fr) auto; }
     [hidden] { display: none !important; }
@@ -40,6 +42,10 @@
 <main>
   <header>
     <h1>Reading rooms</h1>
+    <nav aria-label="Choose a manuscript" id="manuscripts">Read:
+      <a id="pickLjs51" href="rooms.html">Ibn al-Durayhim, LJS 51</a>
+      <a id="pickVoynich" href="rooms.html?book=voynich">The Voynich manuscript, MS 408</a>
+    </nav>
     <button id="openDesk" type="button" aria-haspopup="dialog" hidden>Read LJS 51 at the table</button>
   </header>
   <nav aria-label="Choose a reading room">
@@ -62,6 +68,6 @@
   </header>
   <iframe id="deskBook" title="Turn the pages of LJS 51 at the reading table"></iframe>
 </dialog>
-<script type="module" src="rooms.js?v=mogila2"></script>
+<script type="module" src="rooms.js?v=voynich1"></script>
 </body>
 </html>
