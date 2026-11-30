@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from '../vendor/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from '../vendor/libs/meshopt_decoder.module.js';
+import { KTX2Loader } from '../vendor/loaders/KTX2Loader.js';
 import { addReadingTable } from '../reading-table.js';
 
 // The codex is 18 cm high (one viewer unit). The OBJ is in metres, with Z up.
@@ -8,7 +9,9 @@ import { addReadingTable } from '../reading-table.js';
 const metresToBookUnits = 1 / .18;
 const tableTop = new THREE.Vector3(-1.35, 1.8, -.78);
 
-export async function furnishMogila(scene, anisotropy) {
+// hd: after the room has loaded at web resolution, replace the scan with the one carrying the original
+// 4096 px photographs (KTX2, GPU-compressed), when the renderer can transcode them.
+export async function furnishMogila(scene, anisotropy, { renderer = null, hd = false, onSharper = null } = {}) {
   const wood = new THREE.MeshStandardMaterial({ color: 0x5a3d26, roughness: .84 });
   addReadingTable(scene, wood, {
     width: 8.6, depth: 4.6, floor: -4.12, thickness: .24, leg: .27,
@@ -23,30 +26,43 @@ export async function furnishMogila(scene, anisotropy) {
   });
 
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  const { scene: scan } = await loader.loadAsync(new URL('./library.glb', import.meta.url).href);
-  scan.name = 'Mogila Abbey library scan';
-  scan.getObjectByName('Cone')?.removeFromParent();
-  scan.getObjectByName('skan_meble')?.removeFromParent();
-  scan.scale.setScalar(metresToBookUnits);
-  scan.rotation.x = -Math.PI / 2;
-  scan.position.copy(tableTop).multiplyScalar(-metresToBookUnits).applyEuler(scan.rotation);
-
   // Photogrammetry textures already contain the room's illumination.
-  const materials = new Map();
-  const bakedMaterial = material => {
-    if (!materials.has(material)) {
-      if (material.map) material.map.anisotropy = anisotropy;
-      materials.set(material, new THREE.MeshBasicMaterial({
-        map: material.map, color: material.color, side: THREE.DoubleSide, toneMapped: false,
-      }));
-    }
-    return materials.get(material);
+  const place = scan => {
+    scan.name = 'Mogila Abbey library scan';
+    scan.getObjectByName('Cone')?.removeFromParent();
+    scan.getObjectByName('skan_meble')?.removeFromParent();
+    scan.scale.setScalar(metresToBookUnits);
+    scan.rotation.x = -Math.PI / 2;
+    scan.position.copy(tableTop).multiplyScalar(-metresToBookUnits).applyEuler(scan.rotation);
+    const materials = new Map();
+    const bakedMaterial = material => {
+      if (!materials.has(material)) {
+        if (material.map) material.map.anisotropy = anisotropy;
+        materials.set(material, new THREE.MeshBasicMaterial({
+          map: material.map, color: material.color, side: THREE.DoubleSide, toneMapped: false,
+        }));
+      }
+      return materials.get(material);
+    };
+    scan.traverse(object => {
+      if (object.isMesh) object.material = Array.isArray(object.material)
+        ? object.material.map(bakedMaterial) : bakedMaterial(object.material);
+    });
+    return scan;
   };
-  scan.traverse(object => {
-    if (object.isMesh) object.material = Array.isArray(object.material)
-      ? object.material.map(bakedMaterial) : bakedMaterial(object.material);
-  });
-  scene.add(scan);
+  const { scene: scan } = await loader.loadAsync(new URL('./library.glb', import.meta.url).href);
+  scene.add(place(scan));
+  if (hd && renderer) {
+    const ktx2 = new KTX2Loader().setTranscoderPath(new URL('../vendor/libs/basis/', import.meta.url).href).detectSupport(renderer);
+    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).setKTX2Loader(ktx2)
+      .loadAsync(new URL('./library-hd.glb', import.meta.url).href).then(({ scene: sharp }) => {
+        scene.add(place(sharp));
+        scan.removeFromParent();
+        scan.traverse(o => { if (o.isMesh) { o.geometry.dispose(); [].concat(o.material).forEach(m => { m.map?.dispose(); m.dispose(); }); } });
+        ktx2.dispose();
+        onSharper?.();
+      }).catch(error => console.warn('The sharper scan could not load; keeping the web-resolution one.', error));
+  }
 }
 
 // ---- the reading room's books on a scanned shelf -------------------------------------------------------

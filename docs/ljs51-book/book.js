@@ -87,7 +87,14 @@ const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front
 const host = MOGILA ? document.getElementById('gothicViewport')
   : document.getElementById('book3d') || document.body;
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: params.has('dbg') });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+// Supersampling: on a desktop the scene is drawn at up to 1.6 times the screen's own pixel density and scaled
+// down, which sharpens spine lettering, page text and fine scan detail. If frames get slow the scale steps back
+// towards 1 (see the frame loop). ?quality=low turns it off; ?quality=high forces it on any device.
+const QUALITY = params.get('quality');
+const DESKTOP = matchMedia('(pointer:fine)').matches && !/Mobi|Android/i.test(navigator.userAgent);
+let renderScale = QUALITY === 'low' ? 1 : (DESKTOP || QUALITY === 'high') ? 1.6 : 1;
+const pixelRatio = () => Math.max(Math.min(devicePixelRatio, 2), Math.min(devicePixelRatio * renderScale, 2.5));
+renderer.setPixelRatio(pixelRatio());
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.shadowMap.autoUpdate = !EMBED;
@@ -158,7 +165,8 @@ if (MOGILA) {
   setting.querySelector('.setting-title').textContent = 'Kraków · Gothic Library at Mogiła Abbey';
   setting.querySelector('#archive').hidden = true;
   roomReady = import('./mogila/scene.js').then(({ furnishMogila }) =>
-    furnishMogila(scene, maxAniso)).then(() => {
+    furnishMogila(scene, maxAniso, { renderer, hd: QUALITY !== 'low' && (DESKTOP || QUALITY === 'high'),
+      onSharper: () => { redraw = true; renderer.shadowMap.needsUpdate = true; } })).then(() => {
     status.hidden = true;
     redraw = true;
   }).catch(error => {
@@ -1571,11 +1579,16 @@ new IntersectionObserver(es => {
   if (onScreen) redraw = true;
 }).observe(el);
 el.addEventListener('webglcontextrestored', () => { dirty = true; });
-let lastFrame = 0;
+let lastFrame = 0, slowFrames = 0, drewLast = false;
 function frame(now) {
   requestAnimationFrame(frame);
   if (!onScreen) return;
-  const dt = Math.min(.1, (now - lastFrame) / 1000); lastFrame = now;
+  const raw = now - lastFrame, dt = Math.min(.1, raw / 1000); lastFrame = now;
+  // Step the supersampling down while consecutive drawn frames take longer than about 30 fps.
+  if (drewLast && renderScale > 1 && QUALITY !== 'high') {
+    slowFrames = raw > 34 ? slowFrames + 1 : Math.max(0, slowFrames - 2);
+    if (slowFrames > 45) { renderScale = Math.max(1, renderScale - .2); slowFrames = 0; renderer.setPixelRatio(pixelRatio()); resize(); }
+  }
   for (const L of foldLeaves) {
     const F = L.fx;
     if (F.u !== F.target) { F.u += Math.sign(F.target - F.u) * Math.min(Math.abs(F.target - F.u), dt / (.9 + .45 * F.depth)); dirty = true; if (F.u === F.target) refreshPending = true; }
@@ -1628,6 +1641,7 @@ function frame(now) {
   updateDetails(now);
   if (translationEnabled) updateTranslations();
   if (annotator || annotated.size) updateAnnotations();
+  drewLast = redraw || !EMBED;
   if (EMBED && !redraw) return;
   redraw = false;
   renderer.setRenderTarget(roomBuffer || null);
