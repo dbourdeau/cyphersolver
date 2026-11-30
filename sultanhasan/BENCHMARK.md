@@ -243,3 +243,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, portal hood and qibla wall: projecting half-ring ledges every fourth tier of the portal's muqarnas half-dome (the hood had read as
   one woven cone), and the qibla wall's inlay and joints given bump relief in the viewer (the glb keeps no bump on that texture).
 - 1 Dec, review o (two runs, after the timber dikka, the portal hood ledges and the qibla relief): run a 5.12 / 3.88, run b 5.38 / 3.88 over eight views; over the seven views of review l 5.43 / 4.00, against review l's 5.50 / 4.07: flat. Both runs now describe the real dikka as a low stone platform on stout piers, the opposite of the four earlier reviews that asked for slender columns: the dikka verdict flips with the reviewer, so it cannot be steered by review. Edge overlap 0.63.
+- 1 Dec, the user: "good enough, push the branch". The branch `sultanhasan-room` (18 commits on top of origin/main from the reading room's
+  base, the room's glb of 16 MB with the scene, README and small edits to book.js, rooms.html and rooms.js) was pushed to origin as a new
+  branch; no pull request was opened. The standalone viewer, scorers and notes in `sultanhasan/` are commits on the local `main` and are
+  not pushed. Final state: walk 27/27, checklist 63%, blind review likeness 5.4 and detail 4.0 on the seven comparable views, edge overlap 0.63.
