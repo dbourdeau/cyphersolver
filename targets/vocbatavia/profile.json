@@ -381,7 +381,7 @@
   {
    "date": "2026-11-27",
    "kind": "reading",
-   "what": "Review response (Dan Bourdeau, PR #996): house count by script (scripts/house_count.py), cipher words only, sure words only: 1623 53/54 (read), 1634 35/35 (key source, read from glosses), 1640 postscript 9/27, 1643 11/55 (read in part); class read in part; fraction_read 0.956 (key coverage) replaced by the read share 73/136; primary method key recovered based on adjacent plaintext; provenance contributed.",
+   "what": "Review response (maintainers' review of PR #996): house count by script (scripts/house_count.py), cipher words only, sure words only: 1623 53/54 (read), 1634 35/35 (key source, read from glosses), 1640 postscript 9/27, 1643 11/55 (read in part); class read in part; fraction_read 0.956 (key coverage) replaced by the read share 73/136; primary method key recovered based on adjacent plaintext; provenance contributed.",
    "result": "partial"
   },
   {
@@ -412,7 +412,7 @@
   {
    "date": "2026-11-27",
    "kind": "transcription",
-   "what": "1640 postscript transcription version 2 (letters/1640/v2_2026-11-27/T1640_transcription_v2.txt), frozen 2026-11-27 04:23:58 UTC, md5 77202d0359683d472985ec0412581f79, stamped (Sectigo 04:23:59Z, FreeTSA 04:24:00Z, manifest sha256 30c6f3b7...). Two emendations from Dan Bourdeau's review of PR #996 and blind reader 2: E1 letter-cipher words 'k bd. p.' inserted after 'Amsterdam' (v1 skipped them; LC words 13 -> 16); E2 'qbbm' -> 'qbhm'. Number tokens unchanged (11 = 11, identical). v1 (md5 9b68d68b...) stays the figure of record.",
+   "what": "1640 postscript transcription version 2 (letters/1640/v2_2026-11-27/T1640_transcription_v2.txt), frozen 2026-11-27 04:23:58 UTC, md5 77202d0359683d472985ec0412581f79, stamped (Sectigo 04:23:59Z, FreeTSA 04:24:00Z, manifest sha256 30c6f3b7...). Two emendations from maintainers' review of PR #996 and blind reader 2: E1 letter-cipher words 'k bd. p.' inserted after 'Amsterdam' (v1 skipped them; LC words 13 -> 16); E2 'qbbm' -> 'qbhm'. Number tokens unchanged (11 = 11, identical). v1 (md5 9b68d68b...) stays the figure of record.",
    "result": "worked"
   },
   {
@@ -432,6 +432,15 @@
    ],
    "what": "Leupe 1858 page image read at full size (p. 6, archive.org reizevanmaarten01siebgoog image n16): the 905.3 run is printed \"24, 39, 17, 30, 16, 5, 50, 20\", and 905.9 (11 9 16 10 2) and 905.10 (2 25 20 72 22) match too: 18 of 18 numbers agree with our frozen transcription. The OCR's 89/6 were OCR reading errors, not a witness difference. Prior-art verdict (meaning in print since 1858) unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "solver",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Test of KEY_v2 on the 7 Mar 1643 letter (NA 1.04.02 inv. 1141, scans 0875-0877), the only other system-A letter in the GLOBALISE HTR of inv. 1076-1152, by Brice Dudout with Claude (PR #996 comment, 29 Nov 2026). Frozen with sha256, but not blind: the copy has an interlinear 17th-century gloss and KEY_v2 had been read before transcribing. Five all-number passages (28 groups), KEY_v2 unchanged, every all-number passage counted as system A. L = 0.667, best of 200 shuffled keys 0.185, R (1634 key source) = 0.880: L >= best + 0.30 yes, L >= 0.85 x R no, so the test fails the pass line. Two of the five passages are glossed China and are not system A; the three system-A passages read REALEN, TAYOUAN, IAPAN, 18 of 18 letters agreeing with the gloss. Not a validation: 300 characters are not reached and the system-A corpus of 1623-1643 looks used up. System B stays open.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -506,7 +515,7 @@
    },
    {
     "who": "mcbratney",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "VOC Batavia number cipher, letters of 1623, 1634, 1640 and 1643 (NA 1.04.02): found, transcribed, key rebuilt from the 1634 glosses and applied, with AI agents (Claude); PR #996",
     "date": "2026-11-26",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/996"
@@ -551,12 +560,12 @@
     "translation": "letters/1623_1634/ENGLISH.md",
     "language": "nl",
     "summary": "Dispatch of the yacht de Hase; pepper, mace and nutmeg loaded in the Wapen and Leyden; fleet to Manila.",
-    "note": "House count, 27 Nov 2026 (Dan Bourdeau, review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 53 of 54 cipher words (A 25/26, B 23/23, C 5/5). The one hole is kolden, read konden (EMENDATIONS.md 2). The 13 values set from context after the first pass agree word for word with the contemporary decipherment in the inv. 1079 margins. The 65% first-pass test figure (59.26%) is key evidence and does not decide the state. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
+    "note": "House count, 27 Nov 2026 (maintainers' review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 53 of 54 cipher words (A 25/26, B 23/23, C 5/5). The one hole is kolden, read konden (EMENDATIONS.md 2). The 13 values set from context after the first pass agree word for word with the contemporary decipherment in the inv. 1079 margins. The 65% first-pass test figure (59.26%) is key evidence and does not decide the state. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
     "reading_review": {
-     "by": "OpenAI Codex (AI text review)",
+     "by": "integration review (AI agent, for the maintainers); not a person",
      "grade": "B",
-     "date": "2026-11-28",
-     "note": "Cargo quantities, ships and the destination around Manila yield continuous clauses. The uncertain fleet qualification remains bracketed. Repository texts reviewed; no image check."
+     "date": "2026-11-30",
+     "note": "Read from the reading files against the key output: sentences build around the number groups, holes are marked. Replaces the OpenAI Codex text review of 28 Nov. Repository texts only; no image check; no person has checked the reading."
     }
    },
    {
@@ -570,17 +579,17 @@
     "cipher_words": 35,
     "holes": 0,
     "read_share": 1.0,
-    "note": "House count, 27 Nov 2026 (Dan Bourdeau, review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 35 of 35: the key source. Every cipher word is glossed in the margin of inv. 1108 and the key built from the glosses gives every letter (10 words spelled differently from the gloss, e.g. enbocadero for embarcadero, are kept as enciphered). Read from the existing decipherment, not a test of the key. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
+    "note": "House count, 27 Nov 2026 (maintainers' review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 35 of 35: the key source. Every cipher word is glossed in the margin of inv. 1108 and the key built from the glosses gives every letter (10 words spelled differently from the gloss, e.g. enbocadero for embarcadero, are kept as enciphered). Read from the existing decipherment, not a test of the key. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
     "reading_review": {
-     "by": "OpenAI Codex (AI text review)",
+     "by": "integration review (AI agent, for the maintainers); not a person",
      "grade": "B",
-     "date": "2026-11-28",
-     "note": "The 1634 reading comes from the contemporary glosses on destinations, fabrics and amounts. This is the training witness for the recovered table. Repository texts reviewed; no image check."
+     "date": "2026-11-30",
+     "note": "Read from the reading files against the key output: sentences build around the number groups, holes are marked. Replaces the OpenAI Codex text review of 28 Nov. Repository texts only; no image check; no person has checked the reading."
     }
    },
    {
     "doc": "voc_1640-09-09_postscript",
-    "transcription": "letters/1640/transcriptions/T1640_transcription.txt",
+    "transcription": "letters/1640/v2_2026-11-27/T1640_transcription_v2.txt",
     "decryption": "letters/1640/decryptions/decode_1640_firstpass.tsv",
     "reading": "letters/1640/readings/reading.md",
     "state": "read in part",
@@ -590,12 +599,12 @@
     "translation": "letters/1640/readings/reading.md",
     "language": "nl",
     "summary": "The duplicate goes by the English ship Caesar, to be delivered through Cornelis Sybertsen, pastry-baker, Amsterdam.",
-    "note": "House count, 27 Nov 2026 (Dan Bourdeau, review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 9 of 27: 11 system-A words, 9 given by KEY_v2 (?rieuen and the blotted o? rest on the 617 gloss, holes); 16 letter-cipher words, all holes (LC_KEY_v1 failed its test): 13 in the frozen transcription plus k bd. p. after Amsterdam, which the image and reader 2 show and the transcription skips (NOTES, emendations to make). Builds sentences with holes. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
+    "note": "House count, 27 Nov 2026 (maintainers' review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 9 of 27: 11 system-A words, 9 given by KEY_v2 (?rieuen and the blotted o? rest on the 617 gloss, holes); 16 letter-cipher words, all holes (LC_KEY_v1 failed its test): 13 in the frozen transcription plus k bd. p. after Amsterdam, which the image and reader 2 show and the transcription skips (NOTES, emendations to make). Builds sentences with holes. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
     "reading_review": {
-     "by": "OpenAI Codex (AI text review)",
+     "by": "integration review (AI agent, for the maintainers); not a person",
      "grade": "B",
-     "date": "2026-11-28",
-     "note": "The routing instructions name the Caesar and the Amsterdam intermediary. The embedded letter-cipher words remain unresolved. The number-key test and the 9/27 word count measure different things. Repository texts reviewed; no image check."
+     "date": "2026-11-30",
+     "note": "Read from the reading files against the key output: sentences build around the number groups, holes are marked. Replaces the OpenAI Codex text review of 28 Nov. Repository texts only; no image check; no person has checked the reading."
     }
    },
    {
@@ -610,12 +619,12 @@
     "translation": "letters/1643/ENGLISH.md",
     "language": "nl",
     "summary": "Japan trade hopes; Vries voyage to Tartary and the gold and silver islands east of Japan.",
-    "note": "House count, 27 Nov 2026 (Dan Bourdeau, review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 11 of 55 (uyt, geven, negotie, rycx, ontseyt, ses, winst, tonnen, voor, Japan, noort). Holes: d'advisen (74 has no key value), every letter-cipher word (gloss only), the code numerals XXI and IV, and isolated or partly keyed number runs. Word division of the mixed letter and number runs is ours: each <letter word> and each number run counts as one word, so a mixed run such as <crf> 21 <d> (Japan) counts as three; merging such runs gives fewer words, still 11 read. voor is given by the key; copy 1 glosses naer. Builds sentences with holes. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
+    "note": "House count, 27 Nov 2026 (maintainers' review of PR #996): cipher words only, sure words only, counted by scripts/house_count.py. 11 of 55 (uyt, geven, negotie, rycx, ontseyt, ses, winst, tonnen, voor, Japan, noort). Holes: d'advisen (74 has no key value), every letter-cipher word (gloss only), the code numerals XXI and IV, and isolated or partly keyed number runs. Word division of the mixed letter and number runs is ours: each <letter word> and each number run counts as one word, so a mixed run such as <crf> 21 <d> (Japan) counts as three; merging such runs gives fewer words, still 11 read. voor is given by the key; copy 1 glosses naer. Builds sentences with holes. Reading review owed (the maintainer records it). The checks were done with AI tools and no person checked each record by hand.\"",
     "reading_review": {
-     "by": "OpenAI Codex (AI text review)",
+     "by": "integration review (AI agent, for the maintainers); not a person",
      "grade": "B",
-     "date": "2026-11-28",
-     "note": "The Castricum and Breskens itinerary can be followed in context. In the figures and commodity passages many cipher words remain holes. The blind-key score is distinct from the 11/55 sure-word count. Repository texts reviewed; no image check."
+     "date": "2026-11-30",
+     "note": "Read from the reading files against the key output: sentences build around the number groups, holes are marked. Replaces the OpenAI Codex text review of 28 Nov. Repository texts only; no image check; no person has checked the reading."
     }
    }
   ]
