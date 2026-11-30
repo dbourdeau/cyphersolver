@@ -5628,6 +5628,14 @@
    "by": "cyphersolver",
    "year": null,
    "note": "22 invented signs for the Hebrew letters, read from the scribe's own unlabelled alphabet rows and the frequent short words; variant signs for tav, resh, het and tsade; dots for the Arabic letters without a Hebrew equivalent. A. Elbaum had mapped the signs first (unpublished)."
+  },
+  {
+   "id": "k-lombard1944",
+   "label": "Lombard radio message of 23 June 1944: double transposition, K1 of 29 columns (Albertelli's poem key) and K2 of 31 columns, recovered by Brice Dudout",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1944,
+   "note": "Recovered by a pre-registered known-plaintext search against the decipherment of the time (32 letters held out: 0.938 against at most 0.469 for random keys). K1 is exactly the column order of NATURE COULEURS LE LE COUCHER TOUT, the poem key printed by Albertelli (as cited by Thomas); K2's keyword is not identified."
   }
  ],
  "links": [
@@ -9158,6 +9166,12 @@
    "target": "tsnsj479",
    "how": "rebuilt from",
    "note": "recovered from the folio's alphabet rows and frequent words, confirmed by Burda verses 1-2"
+  },
+  {
+   "key": "k-lombard1944",
+   "target": "lombard1944",
+   "how": "rebuilt from",
+   "note": "both keys recovered here from the 1944 decipherment; K1 equals Albertelli's printed poem key"
   }
  ],
  "sources": [
@@ -10698,6 +10712,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-tsnsj479"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lombard1944"
   }
  ],
  "unlinked": {
