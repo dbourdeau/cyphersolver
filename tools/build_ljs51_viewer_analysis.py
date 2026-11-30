@@ -167,6 +167,11 @@ def build_decipher(images, signs):
         for row in d.get("alignment") or []:
             if isinstance(row, list) and len(row) >= 4 and isinstance(row[1], int) and isinstance(row[3], str):
                 letters[(str(row[0]), row[1])] = row[3]
+        # a chain transcribed left to right within each line (105v.6) is aligned mirrored; a chain whose own record
+        # finds its key inconsistent (consistency of letter per shape under 0.6: 22v.9, 0.40) gets doubtful letters
+        ltr = "left-to-right" in str(d.get("direction", ""))
+        meas = d.get("measures") if isinstance(d.get("measures"), dict) else {}
+        weak = isinstance(meas.get("consistency_letter"), (int, float)) and meas["consistency_letter"] < 0.6
         folios, fi, last = cpages.get(chain) or [chain.split(".")[0]], 0, 0
         for key, seq in cl.items():
             m = re.match(r"^(\d+[rv])(?:_l|\.|)(\d+)$", key)
@@ -183,7 +188,7 @@ def build_decipher(images, signs):
             image = ids.get(folio)
             if not image or image not in signs:
                 st["unplaced"] += 1; continue
-            raw.append(dict(chain=chain, key=key, image=image, line=line, tr=tokens(seq), letters=letters))
+            raw.append(dict(chain=chain, key=key, image=image, line=line, tr=tokens(seq), letters=letters, ltr=ltr, weak=weak))
     # The transcribers numbered lines by eye; the segmenter counts every text line it finds. On some pages the two
     # differ by a line or two (a heading or a faint line counted on one side only). For each chain on each page,
     # try offsets of -2..+2 and keep the one whose segmenter lines best match the transcribed sign counts and are
@@ -229,6 +234,8 @@ def build_decipher(images, signs):
     acc = {}
     for rec in records:
         labels = [t for t in rec["tr"] if t != "|"]
+        if rec.get("ltr"):
+            labels = labels[::-1]
         if len(labels) == rec["seg"].count("s"):
             for k, lab in enumerate(labels):
                 v = glyphs(rec["image"], rec["line"], k)
@@ -242,6 +249,8 @@ def build_decipher(images, signs):
     # pass 2: map signs to labels; uneven lines (and even ones whose glyphs disagree) by glyph-scored alignment
     for rec in records:
         tr, seg, chain, image, line = rec["tr"], rec["seg"], rec["chain"], rec["image"], rec["line"]
+        if rec.get("ltr"):
+            tr = tr[::-1]                     # the segmenter reads right to left
         labels = [t for t in tr if t != "|"]
         ns, nb = len(labels), seg.count("s")
         if abs(ns - nb) > 4:
@@ -270,10 +279,48 @@ def build_decipher(images, signs):
         out = pages[image]["lines"].setdefault(str(line), [None] * nb)
         for sk, tk in mapping.items():
             lab = labels[tk]
-            let = rec["letters"].get((rec["key"], tk + 1))
-            out[sk] = [chain, lab, let, "doubtful" if doubtful else how]
+            pos = ns - tk if rec.get("ltr") else tk + 1          # position in the transcription's own order
+            let = rec["letters"].get((rec["key"], pos))
+            out[sk] = [chain, lab, let, "doubtful" if doubtful or rec.get("weak") else how]
             st["signs_lettered"] += let is not None
             glyph.setdefault(chain, {}).setdefault(lab, [image, rec["r"], sk])
+    # reviewed corrections from the sign catalogue (tools/ljs51_token_catalogue.py): an instance moved to the label it
+    # is, with that label's key letter in its chain, or (label null) a box that is no sign of the chain: letter removed
+    rl = CORPUS / "sign_relabels.json"
+    if rl.exists():
+        keys = {}
+        for f in (CORPUS / "keys_eye").glob("*.json"):
+            dd = json.loads(f.read_text(encoding="utf-8"))
+            if isinstance(dd.get("key"), dict):
+                kk = {}
+                for lab, v in dd["key"].items():
+                    if isinstance(v, dict):
+                        num = {l: c for l, c in v.items() if isinstance(c, (int, float))}
+                        if num:
+                            kk[lab] = max(num, key=num.get)
+                    elif isinstance(v, str):
+                        kk[lab] = v
+                keys[dd.get("chain_id") or f.stem] = kk
+        st["relabelled"] = st["unlettered"] = 0
+        for fix in json.loads(rl.read_text(encoding="utf-8")).get("fixes", []):
+            cells = pages.get(fix["image"], {}).get("lines", {}).get(str(fix["line"]))
+            if not cells or fix["k"] >= len(cells) or not cells[fix["k"]] or cells[fix["k"]][0] != fix["chain"]:
+                st.setdefault("relabel_missed", 0); st["relabel_missed"] += 1; continue
+            if fix.get("to"):
+                cells[fix["k"]] = [fix["chain"], fix["to"], keys.get(fix["chain"], {}).get(fix["to"]), "relabelled"]
+                st["relabelled"] += 1
+            else:
+                cells[fix["k"]] = None
+                st["unlettered"] += 1
+        merges = {(m["chain"], m["frm"]): m["to"] for m in json.loads(rl.read_text(encoding="utf-8")).get("merges", [])}
+        st["merged_labels"] = 0
+        for pg in pages.values():
+            for cells in pg["lines"].values():
+                for i, c in enumerate(cells):
+                    if c and (c[0], c[1]) in merges:
+                        to = merges[(c[0], c[1])]
+                        cells[i] = [c[0], to, keys.get(c[0], {}).get(to, c[2]), c[3]]
+                        st["merged_labels"] += 1
     (BOOK / "decipher.json").write_text(json.dumps({"pages": pages, "glyph": glyph, "stats": st}, ensure_ascii=False,
                                                    separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     print("decipher.json:", st)
