@@ -103,3 +103,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   lower bulge) with a slender rod, ball and crescent instead of the spike; flat-shaded octagonal minaret shafts; a larger
   fountain drum and dome; muted, finer sahn marble with grain and veining; a curved muqarnas half-dome in the portal; a
   thuluth-like calligraphy band shared by the portal and the iwans; bronze-faced door leaves with geometric panels.
+- 1 Dec, pass 5: a 3D mihrab (a marble surround 1.4 m out from the wall, a gilded frame, a concave niche lined with striped
+  marble under a ribbed conch, two colonnettes) and a tall stone minbar (carved lattice sides, balustrade, doorway, kiosk
+  with a bulbous canopy); 188 lamps hanging lower (110 in the qibla iwan). After it: part 1 20/20, part 2 75/168 (45%),
+  edge overlap mean 0.47 (3/8 at or above 0.6).

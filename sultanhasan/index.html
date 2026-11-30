@@ -469,11 +469,11 @@ function buildLamps(d){
   let seed = 7; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
   const items = [], chain = [];
   for (const iw of d.iwans){
-    const h = iw.w / 2, R = .75 * iw.w, sp = iw.apex - R, rho = (R * R + h * h) / (2 * h), depth = Math.abs(iw.end - iw.edge), n = iw.id === 'qibla' ? 46 : 12;
+    const h = iw.w / 2, R = .75 * iw.w, sp = iw.apex - R, rho = (R * R + h * h) / (2 * h), depth = Math.abs(iw.end - iw.edge), n = iw.id === 'qibla' ? 110 : 26;      // denser (review b; the 2008 photograph shows a field of lamps)
     const vault = u => sp + Math.sqrt(Math.max(0, rho * rho - (Math.abs(u) - h + rho) ** 2)) - .8;
     const sgn = {E: 1, W: -1, N: -1, S: 1}[iw.dir], ax = iw.dir === 'E' || iw.dir === 'W';
     for (let k = 0; k < n; k++){
-      const u = (rnd() * 2 - 1) * (h - 1.4), s = 4 + rnd() * (depth - 7), y = d.floor + 5.8 + rnd() * 3.6, top = Math.max(y + 3, vault(u));
+      const u = (rnd() * 2 - 1) * (h - 1.4), s = 4 + rnd() * (depth - 7), y = d.floor + 3.4 + rnd() * 3.2, top = Math.max(y + 3, vault(u));
       const x = ax ? iw.edge + sgn * s : iw.c + u, z = ax ? iw.c + u : iw.edge + sgn * s;
       items.push([x, y, z]); chain.push(x, y + .55, z, x, top, z);
     }
@@ -575,16 +575,44 @@ function buildQiblaWall(d){
   // three steps up from the iwan floor to the tomb chamber floor (0.7 m higher), then a sill through the wall (confidence C)
   { const st = flat(0xcdc6b2, THREE.DoubleSide), z0 = Mz.cz - 6.8;
     [[41.57, 41.92, fl + .23], [41.92, 42.27, fl + .47], [42.27, 43.75, Mz.floor]].forEach(([x0, x1, h]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, h, 2.6), st); m.position.set((x0 + x1) / 2, h / 2, z0); scene.add(m); }); }
-  // the minbar: a stair rising toward a cuspidal canopy, to the right of the mihrab (looking at the wall), in carved wood
-  const wood = flat(0x7a5236, THREE.DoubleSide), pale = flat(0xd8cdae, THREE.DoubleSide), tx = nicheTex.clone(); tx.needsUpdate = true; tx.repeat.set(1 / 2, 1 / 2);
-  const canopy = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: tx}); const bx = x - .85, bz = Mz.cz + 4.6;
-  for (let i = 0; i < 9; i++){ const h = .5 + i * .46, m = new THREE.Mesh(new THREE.BoxGeometry(1.6, h, .32), wood); m.position.set(bx, fl + h / 2, bz + i * .3 - .1); scene.add(m); }
-  for (const dz of [-.85, .85]){ const side = new THREE.Mesh(new THREE.BoxGeometry(1.7, .16, 3.6), wood); side.position.set(bx, fl + 2.7, bz + 1.3 + dz * 0); side.rotation.x = -Math.atan2(4.1, 2.7) * (dz > 0 ? 1 : 1); side.visible = false; }
-  const pl = new THREE.Mesh(new THREE.BoxGeometry(1.9, .35, 1.9), wood); pl.position.set(bx, fl + 4.55, bz + 3.25); scene.add(pl);
-  const can = new THREE.Mesh(new THREE.BoxGeometry(1.9, 2.4, 1.9), canopy); can.position.set(bx, fl + 6.0, bz + 3.25); scene.add(can);
-  const roof = new THREE.Mesh(new THREE.ConeGeometry(1.5, 1.5, 8), pale); roof.position.set(bx, fl + 7.95, bz + 3.25); scene.add(roof);
-  const knob = new THREE.Mesh(new THREE.SphereGeometry(.28, 8, 6), pale); knob.position.set(bx, fl + 8.9, bz + 3.25); scene.add(knob);
-  for (const [dx, dz] of [[-.8, -.8], [.8, -.8], [-.8, .8], [.8, .8]]){ const p = new THREE.Mesh(new THREE.CylinderGeometry(.12, .12, 1.4, 8), wood); p.position.set(bx + dx, fl + 5.35, bz + 3.25 + dz); scene.add(p); }
+  // the minbar (review b; 1999 photograph): a tall stone stair rising toward the wall to the right of the mihrab, its sides carved with geometric
+  // interlace, a balustrade, a doorway at the foot and a kiosk of four colonnettes under a bulbous canopy at the top (sizes by eye, C)
+  const stoneM = flat(0xd9cfb6, THREE.DoubleSide), zM = Mz.cz + 4.6, xW = x - .05, xs = xW - 6.2, xt = xW - 1.9, top = fl + 4.1;
+  const latT = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#ddd2b8'; g.fillRect(0, 0, w, h); g.strokeStyle = '#8f7d5c'; g.lineWidth = 4;
+    for (let i = -w; i < 2 * w; i += 42){ g.beginPath(); g.moveTo(i, 0); g.lineTo(i + h, h); g.stroke(); g.beginPath(); g.moveTo(i + h, 0); g.lineTo(i, h); g.stroke(); }
+    for (let i = 0; i < w; i += 42) for (let j = 0; j < h; j += 42){ g.beginPath(); for (let k = 0; k <= 8; k++){ const a = k * Math.PI / 4, r = k % 2 ? 8 : 15; g.lineTo(i + 21 + r * Math.cos(a), j + 21 + r * Math.sin(a)); } g.stroke(); } });
+  latT.repeat.set(1, 1); const latM = mk({color: 0xffffff, roughness: .8, side: THREE.DoubleSide, map: latT, bumpMap: latT, bumpScale: 1.5});
+  const sideSh = new THREE.Shape([[xs, fl], [xt, fl], [xt, top + .1], [xs + .4, fl + 1.0], [xs, fl + 1.0]].map(([a, b]) => new THREE.Vector2(a, b)));
+  for (const dz of [-.88, .88]){ const g = new THREE.ExtrudeGeometry(sideSh, {depth: .14, bevelEnabled: false}); const m = new THREE.Mesh(g, latM); m.position.set(0, 0, zM + dz - .07); scene.add(m);   // carved side panels (UVs in metres)
+    const rail = new THREE.Mesh(new THREE.BoxGeometry(Math.hypot(xt - xs - .4, top - fl - 1.0) + .2, .12, .14), stoneM); rail.position.set((xs + .4 + xt) / 2, (fl + 1.0 + top) / 2 + .95, zM + dz); rail.rotation.z = Math.atan2(top - fl - 1.0, xt - xs - .4); scene.add(rail);
+    for (let k = 0; k < 9; k++){ const t = (k + .5) / 9, px = xs + .4 + (xt - xs - .4) * t, py = fl + 1.0 + (top - fl - 1.0) * t; const b = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, .9, 6), stoneM); b.position.set(px, py + .5, zM + dz); scene.add(b); } }
+  const nS = 12, run = (xt - xs - .6) / nS;
+  for (let i = 0; i < nS; i++){ const hh = (i + 1) * (top - fl) / nS, m = new THREE.Mesh(new THREE.BoxGeometry(run, hh, 1.62), stoneM); m.position.set(xs + .6 + (i + .5) * run, fl + hh / 2, zM); scene.add(m); }
+  for (const dz of [-.95, .95]){ const p = new THREE.Mesh(new THREE.BoxGeometry(.3, 2.9, .3), stoneM); p.position.set(xs + .15, fl + 1.45, zM + dz); scene.add(p); }   // the doorway at the foot
+  { const lin = new THREE.Mesh(new THREE.BoxGeometry(.32, .45, 2.2), latM); lin.position.set(xs + .15, fl + 3.1, zM); scene.add(lin);
+    const cr = new THREE.Mesh(new THREE.ConeGeometry(.5, .8, 4), stoneM); cr.position.set(xs + .15, fl + 3.75, zM); cr.rotation.y = Math.PI / 4; scene.add(cr); }
+  const pl = new THREE.Mesh(new THREE.BoxGeometry(1.9, .3, 1.9), stoneM); pl.position.set(xt + .85, top, zM); scene.add(pl);       // the top platform, against the wall
+  for (const [dx, dz] of [[-.8, -.8], [.8, -.8], [-.8, .8], [.8, .8]]){ const p = new THREE.Mesh(new THREE.CylinderGeometry(.1, .12, 2.6, 8), stoneM); p.position.set(xt + .85 + dx, top + 1.45, zM + dz); scene.add(p); }
+  const ent = new THREE.Mesh(new THREE.BoxGeometry(2.0, .6, 2.0), latM); ent.position.set(xt + .85, top + 3.05, zM); scene.add(ent);
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(.95, 14, 10), stoneM); bulb.scale.y = 1.35; bulb.position.set(xt + .85, top + 4.15, zM); scene.add(bulb);
+  const fin = new THREE.Mesh(new THREE.CylinderGeometry(.04, .09, 1.0, 6), stoneM); fin.position.set(xt + .85, top + 5.6, zM); scene.add(fin);
+  // the mihrab in relief (review b: it read as a flat panel): a marble surround standing 1.4 m out from the wall with a gilded frame, a concave niche
+  // lined with striped marble under a ribbed conch, and a colonnette on either side
+  { const gold = flat(0xc2a14e, THREE.DoubleSide), zc = Mz.cz, out = 1.4, X0 = x - .02;     // 1.4 m out, so the whole niche lies in front of the painted wall
+    const at = (geo, mat, u, y, o, ry = -Math.PI / 2) => { const m = new THREE.Mesh(geo, mat); m.position.set(X0 - o, y, zc + u); m.rotation.y = ry; scene.add(m); return m; };
+    const sur = new THREE.Shape([[-3.3, 0], [3.3, 0], [3.3, 9.4], [-3.3, 9.4]].map(([a, b]) => new THREE.Vector2(a, b)));
+    sur.holes.push(new THREE.Path(archShape(3.0, 7.0, 1.5).getPoints(12).map(q => new THREE.Vector2(q.x, q.y + .7))));
+    const surM = mk({color: 0xffffff, roughness: .6, side: THREE.DoubleSide, map: dadoTex}); at(new THREE.ExtrudeGeometry(sur, {depth: out, bevelEnabled: false}), surM, 0, fl, 0);
+    const fr = new THREE.Shape([[-3.5, 0], [3.5, 0], [3.5, 9.6], [-3.5, 9.6]].map(([a, b]) => new THREE.Vector2(a, b))); fr.holes.push(new THREE.Path([[-3.25, .25], [-3.25, 9.35], [3.25, 9.35], [3.25, .25]].map(([a, b]) => new THREE.Vector2(a, b))));
+    at(new THREE.ExtrudeGeometry(fr, {depth: out + .08, bevelEnabled: false}), gold, 0, fl, 0);
+    const stripes = canvasTex(64, 256, (g, w, h) => { for (let i = 0; i < 8; i++){ g.fillStyle = i % 2 ? '#e9e1cf' : '#6f6a64'; g.fillRect(i * w / 8, 0, w / 8, h); } });
+    stripes.repeat.set(3, 1); const niche = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, 4.6, 20, 1, true, 0, Math.PI), mk({color: 0xffffff, roughness: .5, side: THREE.DoubleSide, map: stripes}));
+    niche.position.set(X0 - out, fl + .7 + 2.3, zc); niche.rotation.y = 0; niche.scale.x = .8; scene.add(niche);           // the half-cylinder opens toward the iwan (-x) and curves back into the surround
+    const conchT = canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#e3d6b2'; g.fillRect(0, 0, w, h); for (let k = 0; k < 15; k++){ g.fillStyle = k % 2 ? '#c49c55' : '#efe6cf'; g.beginPath(); g.moveTo(w / 2, h); g.arc(w / 2, h, w / 2, Math.PI + k * Math.PI / 15, Math.PI + (k + 1) * Math.PI / 15); g.closePath(); g.fill(); } });
+    const conch = new THREE.Mesh(new THREE.SphereGeometry(1.5, 20, 10, Math.PI / 2, Math.PI, 0, Math.PI / 2), mk({color: 0xffffff, roughness: .5, side: THREE.DoubleSide, map: conchT}));
+    conch.position.set(X0 - out, fl + 5.3, zc); conch.scale.x = .8; scene.add(conch);
+    for (const du of [-1.7, 1.7]){ const c = at(new THREE.CylinderGeometry(.13, .13, 4.4, 10), flat(0x6d6a63, THREE.DoubleSide), du, fl + .7 + 2.2, out + .15, 0);
+      at(new THREE.BoxGeometry(.4, .35, .4), gold, du, fl + 5.1, out + .15, 0); at(new THREE.BoxGeometry(.4, .3, .4), gold, du, fl + .85, out + .15, 0); } }
 }
 
 
@@ -950,7 +978,7 @@ function buildPortal(d){
     const tiers = 12, hy0 = P.hood_y0, hy1 = P.hood_y1, rr0 = P.recess_w / 2 - .25;
     for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))), h = (hy1 - hy0) / tiers;      // a curved half-dome profile (review b: the linear taper read as a cone)
       const m = put(new THREE.CylinderGeometry(r, r, h, 24, 1, true, Math.PI / 2, Math.PI), hcM, 0, hy0 + (i + .5) * h, -.05); m.scale.z = (T - .25) / rr0; }     // axis on the recess face, so the cells curve back into the recess
-    const cap = put(new THREE.SphereGeometry(rr0 * .18 + .4, 16, 8, Math.PI / 2, Math.PI, 0, Math.PI / 2), stoneA, 0, hy1, -.05); cap.scale.z = (T - .25) / rr0;
+    const cap = put(new THREE.SphereGeometry(rr0 * .18 + .4, 16, 8, Math.PI, Math.PI, 0, Math.PI / 2), stoneA, 0, hy1, -.05); cap.scale.z = (T - .25) / rr0;
     const sp = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#d9cdb0'; g.fillRect(0, 0, w, h); carve(g, () => { for (let k = 0; k < 9; k++){ g.beginPath(); const cx = (k % 3 + .5) * w / 3, cy = (Math.floor(k / 3) + .5) * h / 3;
       for (let t = 0; t < 12.6; t += .2){ const r = 6 + t * 5; g.lineTo(cx + r * Math.cos(t), cy + r * Math.sin(t)); } g.stroke(); } }); });   // arabesque scrolls in the spandrels
     sp.repeat.set(1 / 4, 1 / 4); frameMesh.material = (mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: sp, bumpMap: sp, bumpScale: 2}));
