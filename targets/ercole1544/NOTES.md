@@ -429,3 +429,7 @@ These are the doubts of the second transcription (`aymeloglu/transcription_*.txt
 - `a` (G19, sign 2, in `n a! g b`) - read: supplied, plain [n]; checked: image, decode, transcription; the frozen shape reading has no sign here, the word needs `a`, so the letter is bracketed in the reading and the word counted as a hole; blind crops cut on this line: c108,c123 (aymeloglu/blind/)
 - `{c/19}` (G22, sign 10, in `19 x {c/19} {p/r} n`) - read: unresolved, keeps its mark; checked: image, decode, transcription; the shape allows both and the decode does not decide
 - `{p/r}` (G22, sign 11, in `x {c/19} {p/r} n p`) - read: unresolved, keeps its mark; checked: image, decode, transcription; the shape allows both and the decode does not decide
+
+## Integration, 30 Nov 2026 (PR #979 linear copy)
+
+The three commits of PR #979 were cherry-picked onto main (the merge commit left out; the profile.json credit lists kept on both sides). The two aymeloglu readings (4 May 1544, cc. 78r-79r; 9 Jan 1544, cc. 174r-175v) carry a `reading_review` recorded by an AI agent for the maintainers (grade B, read in part; not a person): the weak sentences of the May reading (62% clean in the write-up checker's warning) are those with several marked holes. The shares 0.772 and 0.747 are the contributor's recount of 29 Nov (made with Claude, disclosed), not recounted here. WAINUT (PR #221) is the first solver; `prior_solution.used` is true. Still not written up: no page and no README row.
