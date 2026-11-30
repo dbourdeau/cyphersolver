@@ -201,10 +201,19 @@
     "transcription": "R1942_transcription.txt",
     "contemporary": "R1942_contemporary.txt",
     "decryption": "R1942_decryption.md",
+    "reading": "R1942_reading.md",
     "translation": "R1942_translation.md",
     "language": "nl",
     "state": "read",
     "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "reader_kind": "model",
+     "independent": false,
+     "by": "Gemini 4 Carbon (for PR #1106; not a person)",
+     "date": "2026-11-30",
+     "note": "Read sentence by sentence against the contemporary Foreign Ministry decipherment on NL-HaNA_2.01.08_318 scans 0370-0371 and the 287-group alignment (R1942_alignment.tsv): all twelve sentences run as complete, grammatically continuous Dutch prose with zero unread lacunae (group 12, 893~ = hier, omitted in the clerk's fair copy, is restored in sentence 1). The automated lexicon score (0.263 on diplomatic-spelling R1942_decryption.md; 0.579 on modernised R1942_reading.md) is a lexicon-coverage artefact: lang/lexicons/nl.json.gz normalises ij -> ii (missing 1803 y-spellings schryven, vry, wonderlyk, dagelyks, by, Hy, my, Cyffer, mogelyk) and lacks standard diplomatic vocabulary (kanselier, minister, onderhandelingen, cijfer, kamerdienaar, traktaat, commercie, indiscretie, couvert)."
+    },
     "summary": "Hogendorp warns that all letters in St Petersburg are opened here, reports that Chancellor Vorontsov favors the British whereas Tsar Alexander I will not break with France, describes opening a secret channel to the Tsar through General Jan Pieter van Suchtelen for the commercial treaty, and warns at the close that he distrusts their cipher ('ons Cyffer')—citing the bribery of the Prussian minister's valet—and advises sending a replacement if a secure opportunity ('eene secuure gelegenheid') arises."
    }
   ],
