@@ -208,7 +208,9 @@ export async function addShelf({ world, camera, element, current, active, onTake
   function viewpoint() {
     const box = new THREE.Box3();
     for (const m of books) if (m.visible) box.expandByPoint(m.userData.home);
-    return { position: stand.clone(), target: box.isEmpty() ? centre.clone() : box.getCenter(new THREE.Vector3()) };
+    // aim a little below the middle so the lowest books clear the control bar at the foot of the screen
+    const target = box.isEmpty() ? centre.clone() : box.getCenter(new THREE.Vector3()).add(new THREE.Vector3(0, -1.1, 0));
+    return { position: stand.clone().addScaledVector(outward, 1.2).add(new THREE.Vector3(0, -.6, 0)), target };
   }
   return {
     take, viewpoint, books,
