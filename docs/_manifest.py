@@ -1652,6 +1652,11 @@ PAGES = [
     dict(slug='meza1901', footer_date='November 2026', label='Meza Salinas to Bernardo Reyes', year='12 October 1901', y=1901, place='Mexico', st='solved', stt='read',
          title='Meza Salinas to Bernardo Reyes', blurb='Meza Salinas warns Bernardo Reyes that the Flores Magón brothers plan to distribute a pamphlet.', quote='', rights='Archive images linked in Sources'),
     dict(slug='ornelas1914', label='Ornelas to González Garza', year='1914', y=1914, place='Ciudad Juárez', st='read', stt='read', title='Was Villa coming to Ciudad Juárez? (1914)', blurb='On 24 August 1914 General Tomás Ornelas asked Federico González Garza whether a newspaper rumour about Villa’s arrival was true. One defective cipher group interrupts the courtesy formula.', quote='23 of 24 cipher words', rights='Text edition. See the archival references in the sources.'),
+    dict(slug='dieguez1914', footer_date='November 2026', label='Di&eacute;guez to Chihuahua 1914', year='22 July 1914', y=1914.55, place='Guadalajara &rarr; Chihuahua', st='partial', stt='key from adjacent plaintext',
+         title='Di&eacute;guez to the Governor of Chihuahua, July 1914',
+         blurb='A coded telegram of General Manuel M. Di&eacute;guez at Guadalajara on a clerical plot discovered the day before: priests arrested, more than a hundred weapons seized. Its two-figure grid key was rebuilt from the clear copy of the time, filed next to it, after nine existing keys missed; 19 of 33 cipher words read. The key is untested on any other text.',
+         quote='&ldquo;Castigar&eacute; con mano en&eacute;rgica&rdquo;',
+         rights='CEHM-Carso, Fondo CMXV (images all rights reserved, not reproduced); transcription, key and reading by Andrew Beling with AI agents'),
     dict(slug='kz2208', label='K.Z. 2208, 1914', year='1914', y=1914.8, place='Great Headquarters &rarr; German Admiralty Staff', st='solved', stt='key from adjacent plaintext',
          title='Admiralty Staff telegram K.Z. 2208, 19 October 1914',
          blurb='A forwarding draft gives the crib for Schieber I setting 376. A contemporary typewritten decipherment preserves all four paragraphs. The telegram covers the Firth of Forth, Dunkirk and Boulogne, the Baltic, and airship hangars at Namur.',
@@ -3978,3 +3983,4 @@ IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2
 
 IMAGES['tsas187240'] = None
 IMAGES['lombard1944'] = None
+IMAGES['dieguez1914'] = None
