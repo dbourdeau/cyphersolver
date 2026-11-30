@@ -117,3 +117,4 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   the walker's step); a pale dome without the shell openings; portal door zone with a carved inscription band under the
   hood, a grilled window in a stone frame, colonnettes and a joggled lintel; roll mouldings on every minaret arris and
   deeper six-tier and five-tier muqarnas corbels.
+- 1 Dec, review e (after pass 7): likeness 4-6 (mean 5.00), detail 3-4 (mean 3.12). Part 2 after pass 7: 59/168 (the carpets on the raised iwan floors count as flat). Part 4: 2.65 s, TBT 277 ms, 34 fps.
