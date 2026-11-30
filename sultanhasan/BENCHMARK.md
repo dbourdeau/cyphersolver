@@ -190,3 +190,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    enclosure, and a ring of 16 lamps on chains; in the vestibule a muqarnas dome of seven tiers of 3D cells under a ring and a cap;
    in each of the four madrasa courts four storeys of framed, grilled cell windows on every wall, string courses between the
    storeys, and a framed iwan arch on the court's east side.
+   Fixes after step 4: the dark field inside each court's east arch removed (the court iwan is an opening), a 1.6 m opening in
+   the west side of the cenotaph enclosure, and the lowest row of court windows raised above head height (frames reaching 3.8 m
+   blocked passages where a court's wall line crosses one); flat court window frames (glb 12.8 MB). Walk 20/20 again.

@@ -834,7 +834,7 @@ function buildInteriors(d){
     const c2 = new THREE.Mesh(new THREE.BoxGeometry(3.0, 1.1, 1.2), latM); c2.position.set(x, fl + 1.05, z); scene.add(c2);
     const c3 = new THREE.Mesh(new THREE.CylinderGeometry(.6, .6, 3.0, 12, 1, false, 0, Math.PI), mar); c3.rotation.z = Math.PI / 2; c3.position.set(x, fl + 1.6, z); scene.add(c3);   // the cenotaph's rounded top
     const ew = 7.0, ed = 5.0, eh = 2.4;                                                       // the wooden enclosure round it, a lattice screen with posts
-    for (const [w, dx, dz, ry] of [[ew, 0, -ed / 2, 0], [ew, 0, ed / 2, 0], [ed, -ew / 2, 0, Math.PI / 2], [ed, ew / 2, 0, Math.PI / 2]]){
+    for (const [w, dx, dz, ry] of [[ew, 0, -ed / 2, 0], [ew, 0, ed / 2, 0], [(ed - 1.6) / 2, -ew / 2, -(ed + 1.6) / 4, Math.PI / 2], [(ed - 1.6) / 2, -ew / 2, (ed + 1.6) / 4, Math.PI / 2], [ed, ew / 2, 0, Math.PI / 2]]){   // a 1.6 m opening in the west side
       const sc = new THREE.Mesh(new THREE.PlaneGeometry(w, eh - .4), getGrille()); sc.position.set(x + dx, fl + .3 + (eh - .4) / 2, z + dz); sc.rotation.y = ry; scene.add(sc);
       const rail = new THREE.Mesh(new THREE.BoxGeometry(w, .18, .14), wood); rail.position.set(x + dx, fl + eh, z + dz); rail.rotation.y = ry; scene.add(rail);
       const bot = new THREE.Mesh(new THREE.BoxGeometry(w, .3, .14), wood); bot.position.set(x + dx, fl + .15, z + dz); bot.rotation.y = ry; scene.add(bot); }
@@ -859,13 +859,13 @@ function buildInteriors(d){
       const nx = nxs, nz = nzx, ry = Math.atan2(nx, nz), tx = -nz, tz = nx, east = nx < 0;
       for (const y of [9.0, 15.0, 21.0, 27.0]){ const sc = new THREE.Mesh(new THREE.BoxGeometry(L, .3, .2), flat(0xd9d3c5, THREE.DoubleSide)); sc.position.set(wx + nx * .1, y - .5, wz + nz * .1); sc.rotation.y = ry; scene.add(sc); }
       const nW = Math.max(1, Math.floor(L / 2.4));
-      for (const y of [4.0, 10.0, 16.0, 22.0]) for (let k = 0; k < nW; k++){ const u = -L / 2 + (k + .5) * L / nW; if (east && y < 9 && Math.abs(u) < 2.6) continue;
+      for (const y of [4.8, 10.6, 16.6, 22.6]) for (let k = 0; k < nW; k++){ const u = -L / 2 + (k + .5) * L / nW; if (east && y < 9 && Math.abs(u) < 2.6) continue;
         const w = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(keelShape(1.0, 2.2, .55).getPoints(8).map(q => new THREE.Vector2(q.x, q.y)))), getGrille()); w.position.set(wx + nx * .06 + tx * u, y, wz + nz * .06 + tz * u); w.rotation.y = ry; scene.add(w);
         const fr = new THREE.Shape(keelShape(1.4, 2.5, .75).getPoints(8).map(q => new THREE.Vector2(q.x, q.y - .2))); fr.holes.push(new THREE.Path(keelShape(1.0, 2.2, .55).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
-        const f = new THREE.Mesh(new THREE.ExtrudeGeometry(fr, {depth: .14, bevelEnabled: false}), flat(0xd9d3c5, THREE.DoubleSide)); f.position.set(wx + nx * .02 + tx * u, y, wz + nz * .02 + tz * u); f.rotation.y = ry; scene.add(f); }
+        const f = new THREE.Mesh(new THREE.ShapeGeometry(fr, 6), flat(0xd9d3c5, THREE.DoubleSide)); f.position.set(wx + nx * .04 + tx * u, y, wz + nz * .04 + tz * u); f.rotation.y = ry; scene.add(f); }   // flat frames keep the glb small
       if (east){ const ar = new THREE.Shape(keelShape(5.6, 8.4, 3.0).getPoints(12).map(q => new THREE.Vector2(q.x, q.y))); ar.holes.push(new THREE.Path(keelShape(4.4, 7.6, 2.4).getPoints(12).map(q => new THREE.Vector2(q.x, q.y))));
         const a = new THREE.Mesh(new THREE.ExtrudeGeometry(ar, {depth: .3, bevelEnabled: false}), flat(0xe0d8c6, THREE.DoubleSide)); a.position.set(wx + nx * .02, d.floor, wz + nz * .02); a.rotation.y = ry; scene.add(a);
-        const fld = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(keelShape(4.4, 7.6, 2.4).getPoints(12).map(q => new THREE.Vector2(q.x, q.y)))), flat(0x9b8a6c, THREE.DoubleSide)); fld.position.set(wx + nx * .03, d.floor, wz + nz * .03); fld.rotation.y = ry; scene.add(fld); }
+      }      // (no field inside the arch: the court's iwan is an opening, and a field there blocked the walk)
     }
   }
 }
