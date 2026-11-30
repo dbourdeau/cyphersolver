@@ -37,8 +37,8 @@ export async function furnishSultanHasan(scene, anisotropy) {
   scene.add(room);
 
   // The model has no baked light: a sky/ground fill plus a low sun through the iwan opening.
-  const fill = new THREE.HemisphereLight(0xfff4e0, 0x8a8470, 1.15); fill.name = 'Sultan Hasan fill';
-  const sun = new THREE.DirectionalLight(0xfff2dc, 1.6); sun.name = 'Sultan Hasan sun';
+  const fill = new THREE.HemisphereLight(0xfff4e0, 0x8a8470, 0.8); fill.name = 'Sultan Hasan fill';
+  const sun = new THREE.DirectionalLight(0xfff2dc, 1.25); sun.name = 'Sultan Hasan sun';
   sun.position.set(-40, 90, 50); scene.add(fill, sun);
   return room;
 }

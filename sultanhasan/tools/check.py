@@ -81,8 +81,8 @@ if os.path.exists('model/sultanhasan.glb'):
     for m in gj['meshes']:
         for pr in m['primitives']:
             a = acc[pr['attributes']['POSITION']]; tris += a['count'] // 3
-    check('glb under 4 MB and 30,000 triangles', len(g) < 4_000_000 and tris < 30000, f"{len(g) / 1e6:.1f} MB, {tris} triangles")
-    check('glb carries 1-4 embedded procedural textures and at most 30 materials', 1 <= len(gj.get('images', [])) <= 4 and len(gj['materials']) <= 30, f"{len(gj.get('images', []))} images, {len(gj['materials'])} materials")
+    check('glb under 8 MB and 120,000 triangles', len(g) < 8_000_000 and tris < 120000, f"{len(g) / 1e6:.1f} MB, {tris} triangles")
+    check('glb carries 1-8 embedded procedural textures and at most 40 materials', 1 <= len(gj.get('images', [])) <= 8 and len(gj['materials']) <= 40, f"{len(gj.get('images', []))} images, {len(gj['materials'])} materials")
 else:
     check('glb exists (run tools/export_glb.mjs)', False, 'model/sultanhasan.glb missing')
 w = max(len(r[0]) for r in rows)

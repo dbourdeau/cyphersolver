@@ -37,4 +37,6 @@ try {
   await set('105, 58, 40', '43.5, 58, 29.5', 40); await shot('model_minaret');
   await set('15, 24, 85', '15, 22, 30', 50); await shot('model_street_front');
   await set('98, 50, 40', '57.6, 46, 0.4', 40); await shot('model_dome');
+  await set('36, 5.6, -0.2', '-30, 11, -0.2', 67); await shot('model_room_default');
+  await set('26, 5.6, -0.2', '44, 9, -0.2', 67); await shot('model_room_back');
 } finally { ws.close(); proc.kill(); await sleep(500); try { rmSync(profile, { recursive: true, force: true }); } catch {} }

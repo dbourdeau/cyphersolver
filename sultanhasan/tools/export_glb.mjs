@@ -17,7 +17,10 @@ const send = (method, params = {}) => new Promise(res => { const i = ++id; pendi
 const ev = async expr => { const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) throw new Error(JSON.stringify(r.result.exceptionDetails.exception?.description)); return r.result.result.value; };
 try {
   await send('Page.enable'); await send('Page.navigate', { url: url + (url.includes('?') ? '&' : '?') + 'q=high&glb=' + Date.now() });
-  for (let i = 0; i < 120; i++) { await sleep(250); try { if (await ev('!!window.__built && !!window.__exportGlb64')) break; } catch {} }
-  const b64 = await ev('window.__exportGlb64()'); const buf = Buffer.from(b64, 'base64'); writeFileSync(out, buf);
+  let waited = 0; for (let i = 0; i < 480; i++) { await sleep(250); waited = (i + 1) * .25; try { if (await ev('!!window.__built && !!window.__exportGlb64')) break; } catch {} }
+  console.log('viewer built after', waited, 's; exporting...');
+  // the base64 string can exceed what one DevTools message carries, so it is read back in 1 MB slices
+  const len = await ev('(async () => { window.__g = await window.__exportGlb64(); return window.__g.length; })()'); let b64 = '';
+  for (let off = 0; off < len; off += 1000000) b64 += await ev(`window.__g.slice(${off}, ${off + 1000000})`); const buf = Buffer.from(b64, 'base64'); writeFileSync(out, buf);
   console.log('wrote', out, buf.length, 'bytes; magic', buf.subarray(0, 4).toString('latin1'), 'version', buf.readUInt32LE(4));
 } finally { ws.close(); proc.kill(); await sleep(500); try { rmSync(profile, { recursive: true, force: true }); } catch {} }

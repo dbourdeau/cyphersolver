@@ -143,6 +143,20 @@ const dadoTex = canvasTex(128, 512, (g, w, h) => {
   archPath(g, w/2, 18, w - 28, h - 36); g.fillStyle = '#f1ebdc'; g.fill(); g.lineWidth = 6; g.strokeStyle = '#c9bc9b'; g.stroke();
   g.strokeStyle = 'rgba(120,110,95,.22)'; g.lineWidth = 2; for (let i = 0; i < 9; i++){ g.beginPath(); g.moveTo(24 + i * 9, h * .2 + i * 40); g.lineTo(60 + i * 6, h * .55 + i * 20); g.stroke(); }
 });
+// polychrome pavement: a patchwork of marble panels (Coste XXV shows the sahn floor as a carpet of geometric panels in red, blue-grey, green and cream)
+const carpetTex = canvasTex(512, 512, (g, w, h) => {
+  const pal = ['#9a5848', '#d8cdb2', '#4c6371', '#7b8b67', '#8d7455', '#bfa266'];
+  g.fillStyle = '#d8ccae'; g.fillRect(0, 0, w, h);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++){
+    const x = c * w / 4 + 4, y = r * h / 4 + 4, sz = w / 4 - 8, a = (r * 3 + c) % pal.length, b = (r * 5 + c * 2 + 1) % pal.length, cx = x + sz / 2, cy = y + sz / 2;
+    g.fillStyle = pal[a]; g.fillRect(x, y, sz, sz); g.fillStyle = '#e8dec2'; g.fillRect(x + 7, y + 7, sz - 14, sz - 14);
+    g.fillStyle = pal[b]; g.fillRect(x + 15, y + 15, sz - 30, sz - 30); g.fillStyle = pal[(a + 2) % pal.length];
+    g.beginPath(); for (let k = 0; k < 16; k++){ const ang = k * Math.PI / 8, rr = (k % 2 ? .13 : .27) * sz; g.lineTo(cx + rr * Math.cos(ang), cy + rr * Math.sin(ang)); } g.closePath(); g.fill();
+    g.fillStyle = '#e8dec2'; g.beginPath(); g.arc(cx, cy, .06 * sz, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = '#4a3a2a'; g.lineWidth = 2; g.strokeRect(x, y, sz, sz);
+  }
+});
+carpetTex.repeat.set(1 / 12, 1 / 12);
 const M_COL = {marble:0xe9e2d2, gold:0xb89b4a, dark:0x2c3442, niche:0x7a6b55, mihrab:0x3a2f26, hood:[0xd8cdb5,0xcdbf9a], band:0xcdbf9a};
 const _flat = new Map();                       // one material per colour+side, so meshes can be merged
 const flat = (c, side=THREE.DoubleSide) => { const k = c + '|' + side; if (!_flat.has(k)) _flat.set(k, mk({color:c, roughness:.9, side})); return _flat.get(k); };
@@ -179,7 +193,7 @@ function buildMausoleum(Mz){
   // chamber floor / foundation fill
   const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), flat(0xcfc6b0))); fl.position.set(cx, floor/2, cz);
   // lower walls: N, S full length; W has the doorway to the liwan; E is solid (mihrab wall)
-  const door = [{u:0, y:floor, w:3.2, h:7.0, rise:1.6}];
+  const door = [{u:6.8, y:floor, w:2.6, h:6.4, rise:1.6}];   // left of the mihrab as seen from the qibla iwan (the plan shows the doors flanking the mihrab)
   slab(true,  cx, cz, -(inner + t/2), 2*outer, t, 0, bt, [], wall);
   slab(true,  cx, cz,  (inner + t/2), 2*outer, t, 0, bt, [], wall);
   slab(false, cx, cz, -(inner + t/2), 2*inner, t, 0, bt, door, wall);
@@ -284,7 +298,7 @@ function archPts(h, R, sp, n = 16){
   return right;                                   // from the right springing up to the apex (x = 0)
 }
 function buildSahn(d){
-  const fl = d.floor, vm = flat(0xd8cfb8, THREE.FrontSide), court = mats.court;
+  const fl = d.floor, vm = LOW ? flat(0xd8cfb8, THREE.FrontSide) : mk({color: 0xffffff, roughness: .9, side: THREE.FrontSide, map: carpetTex}), court = mats.court;
   // floor over sahn + iwans (a slab from the slab base up to the floor level)
   const fs = new THREE.Shape(d.sahn_void.map(([x, z]) => new THREE.Vector2(x, z)));
   const fg = new THREE.ExtrudeGeometry(fs, {depth:fl, bevelEnabled:false}); fg.rotateX(Math.PI/2); fg.translate(0, fl, 0);
@@ -312,20 +326,158 @@ function buildSahn(d){
       m.position.set(ax ? iw.edge + dx*off : iw.c, 0, ax ? iw.c : iw.edge + dz*off);
     }
   }
-  // ablution fountain: octagonal canopy on columns with a domed drum (Coste XXI heights)
-  const F = d.fountain, oct = (r, y0, y1, mat, rot = Math.PI/8) => {
-    const m = add(new THREE.Mesh(new THREE.CylinderGeometry(r, r, y1 - y0, 8), mat)); m.position.set(F.x, (y0 + y1)/2, F.z); m.rotation.y = rot; return m; };
-  oct(F.basin_r, fl, F.basin_top, flat(0xbfb6a0, THREE.FrontSide));
-  for (let k = 0; k < 8; k++){
-    const a = k*Math.PI/4, c = add(new THREE.Mesh(new THREE.CylinderGeometry(.22, .22, F.column_top - fl, 8), stone));
-    c.position.set(F.x + F.column_r*Math.cos(a), (fl + F.column_top)/2, F.z + F.column_r*Math.sin(a));
+  buildFountain(d);
+}
+
+
+// ---- sahn and iwan detail from Coste's colour plate XXV and the photographs ----
+// ablaq voussoir bands on every iwan arch: three concentric bands of alternating red and cream stones
+function buildIwanRings(d){
+  const pos = {red: [], cream: []}, rotOf = {E: Math.PI / 2, W: -Math.PI / 2, N: Math.PI, S: 0};
+  for (const iw of d.iwans){
+    const h = iw.w / 2, R = .75 * iw.w, sp = iw.apex - R, bw = .85, nb = 3, n = LOW ? 8 : 16;
+    const mir = pts => pts.map(([x, y]) => [-x, y]).reverse();
+    const pr = k => { const o = archPts(h + k * bw, R + k * bw, sp, n); return [...o, ...mir(o).slice(1)]; };
+    const M = new THREE.Matrix4().makeRotationY(rotOf[iw.dir]); const ax = iw.dir === 'E' || iw.dir === 'W';
+    M.setPosition(ax ? iw.edge : iw.c, 0, ax ? iw.c : iw.edge);
+    const v = (x, y) => new THREE.Vector3(x, y, -.07).applyMatrix4(M);
+    for (let b = 0; b < nb; b++){ const A = pr(b), B = pr(b + 1);
+      for (let i = 0; i < A.length - 1; i++){
+        const q = [v(...A[i]), v(...A[i + 1]), v(...B[i + 1]), v(...B[i])], tgt = pos[i % 2 ? 'red' : 'cream'];      // aligned radial stripes across the three bands, as in Coste's plate
+        for (const k of [0, 1, 2, 0, 2, 3]) tgt.push(q[k].x, q[k].y, q[k].z); } }
   }
-  oct(F.roof_r, F.column_top, F.roof_top, stone);
-  oct(F.drum_r, F.roof_top, F.drum_top, stone);
-  const dm = add(new THREE.Mesh(new THREE.SphereGeometry(F.drum_r, 24, 12, 0, Math.PI*2, 0, Math.PI/2), domeMat));
-  dm.scale.y = (F.dome_top - F.drum_top) / F.drum_r; dm.position.set(F.x, F.drum_top, F.z);
-  const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.12, .3, F.finial_top - F.dome_top, 8), stone));
-  fin.position.set(F.x, (F.dome_top + F.finial_top)/2, F.z);
+  for (const [name, col] of [['red', 0xb2574a], ['cream', 0xe4d9bd]]){
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos[name], 3)); g.computeVertexNormals();
+    const m = new THREE.Mesh(g, flat(col, THREE.DoubleSide)); scene.add(m); }
+}
+// fleur cresting and a red band along the tops of the walls that face the sahn
+function buildCrest(d){
+  const half = [[0, 0], [.8, 0], [.8, .55], [1.0, 1.0], [.62, 1.12], [.36, .92], [.2, 1.5], [0, 2.2]];
+  const shape = new THREE.Shape([...half, ...half.slice(1, -1).reverse().map(([x, y]) => [-x, y]), [-.8, 0]].map(([x, y]) => new THREE.Vector2(x, y)));
+  const geo = new THREE.ExtrudeGeometry(shape, {depth: .45, bevelEnabled: false}); geo.translate(0, 0, -.22);
+  const cm = flat(0xd4c9ad, THREE.DoubleSide), bm = flat(0xc58a74, THREE.DoubleSide), step = LOW ? 3.4 : 1.7; let n = 0;
+  for (const p of d.pieces){
+    const r = p.outer; let area = 0; for (let i = 0; i < r.length; i++){ const a = r[i], b = r[(i + 1) % r.length]; area += a[0] * b[1] - b[0] * a[1]; }
+    const sg = area > 0 ? 1 : -1;
+    for (let i = 0; i < r.length; i++){
+      const a = r[i], b = r[(i + 1) % r.length], dx = b[0] - a[0], dz = b[1] - a[1], len = Math.hypot(dx, dz); if (len < 1.5) continue;
+      const nx = sg * dz / len, nz = -sg * dx / len, mx = (a[0] + b[0]) / 2, mz = (a[1] + b[1]) / 2;
+      if (!inRing([mx + nx * .6, mz + nz * .6], d.sahn_void)) continue;                 // only walls whose outer face looks into the sahn or an iwan
+      const band = new THREE.Mesh(new THREE.BoxGeometry(len, .55, .12), bm); band.position.set(mx + nx * .06, p.h - 3.4, mz + nz * .06); band.rotation.y = -Math.atan2(dz, dx); scene.add(band);
+      const m = Math.max(1, Math.floor(len / step));
+      for (let k = 0; k < m; k++){ const t = (k + .5) * len / m, c = new THREE.Mesh(geo, cm);
+        c.position.set(a[0] + dx / len * t - nx * .3, p.h, a[1] + dz / len * t - nz * .3); c.rotation.y = Math.atan2(nx, nz); scene.add(c); n++; }
+    }
+  }
+  window.__crests = n;
+}
+// hanging lamps on chains from the iwan vaults (a deterministic scatter; Coste shows them in the iwan mouths and the arcades)
+function buildLamps(d){
+  if (LOW) return;
+  let seed = 7; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const items = [], chain = [];
+  for (const iw of d.iwans){
+    const h = iw.w / 2, R = .75 * iw.w, sp = iw.apex - R, rho = (R * R + h * h) / (2 * h), depth = Math.abs(iw.end - iw.edge), n = iw.id === 'qibla' ? 46 : 12;
+    const vault = u => sp + Math.sqrt(Math.max(0, rho * rho - (Math.abs(u) - h + rho) ** 2)) - .8;
+    const sgn = {E: 1, W: -1, N: -1, S: 1}[iw.dir], ax = iw.dir === 'E' || iw.dir === 'W';
+    for (let k = 0; k < n; k++){
+      const u = (rnd() * 2 - 1) * (h - 1.4), s = 4 + rnd() * (depth - 7), y = d.floor + 5.8 + rnd() * 3.6, top = Math.max(y + 3, vault(u));
+      const x = ax ? iw.edge + sgn * s : iw.c + u, z = ax ? iw.c + u : iw.edge + sgn * s;
+      items.push([x, y, z]); chain.push(x, y + .55, z, x, top, z);
+    }
+  }
+  const prof = [[0, 0], [.16, .02], [.3, .2], [.34, .42], [.27, .6], [.13, .7], [.1, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x, y));
+  const body = new THREE.InstancedMesh(new THREE.LatheGeometry(prof, 10), mk({color: 0xe6ece6, roughness: .35, side: THREE.DoubleSide}), items.length);
+  const cap = new THREE.InstancedMesh(new THREE.ConeGeometry(.2, .32, 8), flat(0x5a5348, THREE.DoubleSide), items.length), M = new THREE.Matrix4();
+  const LS = .62, S = new THREE.Matrix4();      // Coste's lamps are about 0.5 m tall
+  items.forEach(([x, y, z], i) => { body.setMatrixAt(i, M.makeTranslation(x, y, z).multiply(S.makeScale(LS, LS, LS))); cap.setMatrixAt(i, M.makeTranslation(x, y + .86 * LS, z).multiply(S.makeScale(LS, LS, LS))); });
+  body.frustumCulled = cap.frustumCulled = false; scene.add(body, cap);
+  const cg = new THREE.BufferGeometry(); cg.setAttribute('position', new THREE.Float32BufferAttribute(chain, 3));
+  const lines = new THREE.LineSegments(cg, new THREE.LineBasicMaterial({color: 0x6a6458})); lines.frustumCulled = false; scene.add(lines);
+  window.__lamps = items.length;
+}
+// ablution fountain after Coste XXV: eight capitalled marble columns round an octagonal basin with a jet, a wooden canopy with eaves,
+// a windowed drum, a gold inscription band and a lilac lead dome (heights from Coste XXI: canopy about 8 m, finial about 16.6 m)
+function buildFountain(d){
+  const F = d.fountain, fl = d.floor, marble = flat(0xcfcab9, THREE.DoubleSide), wood = flat(0x7a4f36, THREE.DoubleSide), gold = flat(0xb8993e, THREE.DoubleSide);
+  const dark = flat(0x2c3442, THREE.DoubleSide), water = flat(0x6f8fa0, THREE.DoubleSide), lilac = mk({color: 0x9aa0c6, roughness: .55, side: THREE.DoubleSide});
+  const at = (g, mat, x, y, z, ry = 0) => { const m = new THREE.Mesh(g, mat); m.position.set(F.x + x, y, F.z + z); m.rotation.y = ry; m.castShadow = true; scene.add(m); return m; };
+  const oct = (r, y0, y1, mat, ry = Math.PI / 8) => at(new THREE.CylinderGeometry(r, r, y1 - y0, 8), mat, 0, (y0 + y1) / 2, 0, ry);
+  oct(F.basin_r + .3, fl, fl + .9, marble); oct(F.basin_r - .25, fl + .85, fl + .95, water);              // basin and water
+  at(new THREE.CylinderGeometry(.18, .5, 1.5, 8), marble, 0, fl + 1.65, 0); at(new THREE.SphereGeometry(.45, 10, 8), marble, 0, fl + 2.5, 0);   // the jet's bowl
+  for (let k = 0; k < 8; k++){
+    const a = k * Math.PI / 4, x = F.column_r * Math.cos(a), z = F.column_r * Math.sin(a);
+    at(new THREE.BoxGeometry(.75, .45, .75), marble, x, fl + .22, z, -a); at(new THREE.CylinderGeometry(.27, .3, F.column_top - fl - 1.0, 10), marble, x, (fl + .45 + F.column_top - .55) / 2, z);
+    at(new THREE.BoxGeometry(.7, .5, .7), marble, x, F.column_top - .3, z, -a); }
+  oct(F.roof_r, F.column_top, F.column_top + .45, wood); oct(F.roof_r - .5, F.column_top + .45, F.roof_top + .1, marble);       // wooden canopy with eaves
+  const dT = 11.4, side = 5.4; at(new THREE.BoxGeometry(side, dT - (F.roof_top + .1), side), marble, 0, (dT + F.roof_top + .1) / 2, 0);      // windowed drum
+  const win = new THREE.Shape(archShape(.85, 1.9, .55).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));
+  for (let f = 0; f < 4; f++) for (const dx of [-.8, .8]){ const g = new THREE.ShapeGeometry(win), m = new THREE.Mesh(g, dark), ry = f * Math.PI / 2;
+    m.rotation.y = ry; const nx = Math.sin(ry), nz = Math.cos(ry), px = Math.cos(ry), pz = -Math.sin(ry);
+    m.position.set(F.x + nx * (side / 2 + .03) + px * dx, F.roof_top + .8, F.z + nz * (side / 2 + .03) + pz * dx); scene.add(m); }
+  at(new THREE.CylinderGeometry(4.15, 4.15, .6, 28), gold, 0, dT + .3, 0);                                    // gold inscription band
+  const dome = at(new THREE.SphereGeometry(4.1, 28, 12, 0, Math.PI * 2, 0, Math.PI / 2), lilac, 0, dT + .6, 0); dome.scale.y = (F.finial_top - 1.6 - dT - .6) / 4.1;
+  at(new THREE.CylinderGeometry(.1, .24, 1.7, 8), marble, 0, F.finial_top - .85, 0); at(new THREE.TorusGeometry(.32, .07, 6, 14, Math.PI * 1.5), gold, 0, F.finial_top - .1, 0, 0);
+}
+
+
+// ---- the qibla end wall of the qibla iwan (the west face of the mausoleum block), after Coste XXIII and the photograph of the qibla iwan ----
+// Painted on a canvas (62 px/m across, 51 px/m up): polychrome marble dado, carved Kufic inscription band, window grilles, a round window,
+// the gold-framed mihrab with its shell hood, and two door openings (the left one is cut out so the tomb chamber shows through).
+function buildQiblaWall(d){
+  const Mz = d.mausoleum, fl = d.floor, WM = 20.6, HM = 17.6, PW = 1024, PH = 900, sx = PW / WM, sy = PH / HM;
+  const U = u => (u + WM / 2) * sx, Y = y => PH - y * sy;                 // wall metres (u across, y above the floor) -> canvas pixels
+  let seed = 11; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const tex = canvasTex(PW, PH, (g) => {
+    g.fillStyle = '#cbb88e'; g.fillRect(0, 0, PW, PH);
+    for (let i = 0; i < 700; i++){ g.fillStyle = `rgba(${90 + rnd() * 40 | 0},${70 + rnd() * 30 | 0},${40 + rnd() * 20 | 0},${.04 + rnd() * .05})`; g.fillRect(rnd() * PW, rnd() * PH, 8 + rnd() * 40, 6 + rnd() * 30); }
+    // dado: vertical marble panels in cream, red, blue-grey, ochre and grey, with white borders and a row of small arched panels at the foot
+    const cols = ['#ddd5c3', '#a9503f', '#707b8a', '#c49c55', '#8e8e86', '#e8e2d3', '#8b4a3a'];
+    let x = 0, k = 0; while (x < WM){ const w = [1.1, .55, 1.5, .45, 1.2, .7][k % 6]; const x0 = U(x - WM / 2), ww = Math.min(w, WM - x) * sx;
+      g.fillStyle = '#efeadc'; g.fillRect(x0, Y(8.2), ww, 8.2 * sy); g.fillStyle = cols[(k * 3 + (k >> 1)) % cols.length]; g.fillRect(x0 + 3, Y(8.0), ww - 6, (8.0 - 2.7) * sy);
+      g.fillStyle = cols[(k * 5 + 2) % cols.length]; g.fillRect(x0 + 8, Y(7.6), ww - 16, (7.6 - 3.1) * sy);
+      x += w; k++; }
+    for (let a = 0; a < 14; a++){ const cx = U(-WM / 2 + .75 + a * 1.45), w = 1.1 * sx; g.fillStyle = '#efeadc'; g.fillRect(cx - w / 2 - 3, Y(2.6), w + 6, 2.6 * sy);
+      g.beginPath(); g.moveTo(cx - w / 2, Y(0)); g.lineTo(cx - w / 2, Y(1.3)); g.quadraticCurveTo(cx - w / 2, Y(2.4), cx, Y(2.5)); g.quadraticCurveTo(cx + w / 2, Y(2.4), cx + w / 2, Y(1.3)); g.lineTo(cx + w / 2, Y(0)); g.closePath();
+      g.fillStyle = cols[(a * 2 + 1) % cols.length]; g.fill(); }
+    g.fillStyle = '#5b4a30'; g.fillRect(0, Y(8.3), PW, 5);
+    // carved inscription band (a Kufic-like rhythm of tall letters over a scroll)
+    g.fillStyle = '#d8c89f'; g.fillRect(0, Y(10.5), PW, 2.2 * sy); g.strokeStyle = '#8a7650'; g.lineWidth = 2; g.beginPath();
+    for (let px = 0; px <= PW; px += 4){ const py = Y(8.9) + Math.sin(px / 9) * 5; px ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke();
+    g.fillStyle = '#6b5a3c'; for (let px = 6; px < PW - 6; px += 13){ const hh = (.9 + rnd() * 1.0) * sy, ww = 5 + rnd() * 4; g.fillRect(px, Y(8.6) - hh, ww, hh); if (rnd() < .3){ g.beginPath(); g.arc(px + 8, Y(9.9), 5, 0, 6.28); g.fill(); } }
+    g.fillStyle = '#5b4a30'; g.fillRect(0, Y(10.55), PW, 4);
+    // window pairs with stucco grilles, and the round window
+    const grille = (x0, y0, w, h) => { g.fillStyle = '#2b2f38'; g.fillRect(x0, y0, w, h); g.strokeStyle = '#7a6f58'; g.lineWidth = 1.5; for (let i = 0; i < w; i += 7){ g.beginPath(); g.moveTo(x0 + i, y0); g.lineTo(x0 + i, y0 + h); g.stroke(); } for (let j = 0; j < h; j += 7){ g.beginPath(); g.moveTo(x0, y0 + j); g.lineTo(x0 + w, y0 + j); g.stroke(); } };
+    const winPair = u0 => { g.fillStyle = '#b9a574'; g.fillRect(U(u0) - 1.5 * sx, Y(17.7), 3.0 * sx, 6.0 * sy);
+      for (const du of [-.75, .75]){ const cx = U(u0 + du), w = .95 * sx; g.save(); g.beginPath(); g.moveTo(cx - w / 2, Y(11.9)); g.lineTo(cx - w / 2, Y(15.6)); g.quadraticCurveTo(cx - w / 2, Y(17.0), cx, Y(17.2)); g.quadraticCurveTo(cx + w / 2, Y(17.0), cx + w / 2, Y(15.6)); g.lineTo(cx + w / 2, Y(11.9)); g.closePath(); g.clip(); grille(cx - w / 2, Y(17.3), w, 5.5 * sy); g.restore(); } };
+    winPair(-7.3); winPair(6.6);
+    g.fillStyle = '#b9a574'; g.beginPath(); g.arc(U(-.1), Y(16.6), 1.75 * sx, 0, 6.28); g.fill(); g.save(); g.beginPath(); g.arc(U(-.1), Y(16.6), 1.4 * sx, 0, 6.28); g.clip(); grille(U(-.1) - 1.4 * sx, Y(16.6) - 1.4 * sx, 2.8 * sx, 2.8 * sx); g.restore();
+    // the mihrab: a gold frame round a rectangular mosaic panel, the pointed niche, a ribbed shell hood and two slender columns
+    g.fillStyle = '#b8993e'; g.fillRect(U(-3.5), Y(10.2), 7.0 * sx, 9.6 * sy); g.fillStyle = '#7c8695'; g.fillRect(U(-3.25), Y(9.95), 6.5 * sx, 9.1 * sy);
+    for (let i = 0; i < 30; i++){ g.fillStyle = ['#a9503f', '#c49c55', '#e3d9bf', '#5a6a7c'][i % 4]; const bx = U(-3.1) + (i % 10) * 6.3 * sx / 10, by = Y(9.8) + Math.floor(i / 10) * 1.2 * sy; g.fillRect(bx, by, 6.0 * sx / 10, 1.1 * sy); }
+    g.beginPath(); g.moveTo(U(-1.5), Y(.7)); g.lineTo(U(-1.5), Y(5.2)); g.quadraticCurveTo(U(-1.5), Y(7.0), U(0), Y(7.6)); g.quadraticCurveTo(U(1.5), Y(7.0), U(1.5), Y(5.2)); g.lineTo(U(1.5), Y(.7)); g.closePath(); g.fillStyle = '#4a3426'; g.fill();
+    g.save(); g.beginPath(); g.moveTo(U(-1.4), Y(5.3)); g.quadraticCurveTo(U(-1.4), Y(6.9), U(0), Y(7.4)); g.quadraticCurveTo(U(1.4), Y(6.9), U(1.4), Y(5.3)); g.closePath(); g.clip();
+    for (let r = 0; r < 14; r++){ g.fillStyle = r % 2 ? '#e3d9bf' : '#c49c55'; g.beginPath(); g.moveTo(U(0), Y(5.3)); const a0 = Math.PI + r * Math.PI / 14, a1 = a0 + Math.PI / 14; g.lineTo(U(0) + 1.5 * sx * Math.cos(a0) * 1.2, Y(5.3) + 1.6 * sy * Math.sin(a0) * 1.4); g.lineTo(U(0) + 1.5 * sx * Math.cos(a1) * 1.2, Y(5.3) + 1.6 * sy * Math.sin(a1) * 1.4); g.closePath(); g.fill(); } g.restore();
+    for (const du of [-1.75, 1.75]){ g.fillStyle = '#d9cfa8'; g.fillRect(U(du) - 5, Y(5.4), 10, 4.7 * sy); g.fillStyle = '#b8993e'; g.fillRect(U(du) - 7, Y(5.4), 14, 8); }
+    // the two doors: the left leads to the tomb chamber and is cut out (transparent) with a lattice drawn over it; the right is a smaller wooden door
+    g.fillStyle = '#6a5a43'; g.fillRect(U(-8.3), Y(7.0), 3.0 * sx, 6.8 * sy); g.clearRect(U(-8.1), Y(6.6), 2.6 * sx, 6.4 * sy);
+    g.strokeStyle = 'rgba(20,20,20,.9)'; g.lineWidth = 3; for (let i = 0; i <= 2.6 * sx; i += 10){ g.beginPath(); g.moveTo(U(-8.1) + i, Y(6.6)); g.lineTo(U(-8.1) + i, Y(.2)); g.stroke(); } for (let j = 0; j <= 6.4 * sy; j += 10){ g.beginPath(); g.moveTo(U(-8.1), Y(6.6) + j); g.lineTo(U(-5.5), Y(6.6) + j); g.stroke(); }
+    g.fillStyle = '#6a5a43'; g.fillRect(U(8.8), Y(5.0), 1.9 * sx, 4.8 * sy); g.fillStyle = '#4e3524'; g.fillRect(U(8.95), Y(4.8), 1.6 * sx, 4.6 * sy);
+  });
+  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+  const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5});
+  const x = 42.62, plane = new THREE.Mesh(new THREE.PlaneGeometry(WM, HM), wallMat);      // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab)
+  plane.rotation.y = -Math.PI / 2; plane.position.set(x, fl + HM / 2, Mz.cz); scene.add(plane);
+  // the minbar: a stair rising toward a cuspidal canopy, to the right of the mihrab (looking at the wall), in carved wood
+  const wood = flat(0x7a5236, THREE.DoubleSide), pale = flat(0xd8cdae, THREE.DoubleSide), tx = nicheTex.clone(); tx.needsUpdate = true; tx.repeat.set(1 / 2, 1 / 2);
+  const canopy = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: tx}); const bx = x - .85, bz = Mz.cz + 4.6;
+  for (let i = 0; i < 9; i++){ const h = .5 + i * .46, m = new THREE.Mesh(new THREE.BoxGeometry(1.6, h, .32), wood); m.position.set(bx, fl + h / 2, bz + i * .3 - .1); scene.add(m); }
+  for (const dz of [-.85, .85]){ const side = new THREE.Mesh(new THREE.BoxGeometry(1.7, .16, 3.6), wood); side.position.set(bx, fl + 2.7, bz + 1.3 + dz * 0); side.rotation.x = -Math.atan2(4.1, 2.7) * (dz > 0 ? 1 : 1); side.visible = false; }
+  const pl = new THREE.Mesh(new THREE.BoxGeometry(1.9, .35, 1.9), wood); pl.position.set(bx, fl + 4.55, bz + 3.25); scene.add(pl);
+  const can = new THREE.Mesh(new THREE.BoxGeometry(1.9, 2.4, 1.9), canopy); can.position.set(bx, fl + 6.0, bz + 3.25); scene.add(can);
+  const roof = new THREE.Mesh(new THREE.ConeGeometry(1.5, 1.5, 8), pale); roof.position.set(bx, fl + 7.95, bz + 3.25); scene.add(roof);
+  const knob = new THREE.Mesh(new THREE.SphereGeometry(.28, 8, 6), pale); knob.position.set(bx, fl + 8.9, bz + 3.25); scene.add(knob);
+  for (const [dx, dz] of [[-.8, -.8], [.8, -.8], [-.8, .8], [.8, .8]]){ const p = new THREE.Mesh(new THREE.CylinderGeometry(.12, .12, 1.4, 8), wood); p.position.set(bx + dx, fl + 5.35, bz + 3.25 + dz); scene.add(p); }
 }
 
 // ---- madrasa blocks and the rest of the footprint: floor, roof, court basins, optional assumed upper floors ----
@@ -367,7 +519,7 @@ async function optimize(only){
   for (const par of parents){
     const buckets = new Map();
     for (const o of [...par.children]){
-      if (!o.isMesh || o.userData.keep) continue;
+      if (!o.isMesh || o.isInstancedMesh || o.userData.keep) continue;      // instanced meshes (the lamps) stay as they are
       o.updateMatrix(); o.geometry.computeBoundingBox(); const ctr = new THREE.Vector3(); o.geometry.boundingBox.getCenter(ctr).applyMatrix4(o.matrix);
       const plain = isPlain(o.material), k = (plain ? 'vc|' + o.material.side : o.material.uuid) + '|' + o.castShadow + '|' + o.receiveShadow + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.x / CELL)) + '|' + (CELL >= 1e5 ? 0 : Math.floor(ctr.z / CELL));   // per area, so frustum culling still works
       if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(o);
@@ -378,6 +530,8 @@ async function optimize(only){
       const vc = isPlain(list[0].material);
       const geos = list.map(o => { o.updateMatrix(); const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()); g.applyMatrix4(o.matrix);
         for (const a of Object.keys(g.attributes)) if (!['position','normal','uv'].includes(a)) g.deleteAttribute(a);
+        if (!g.attributes.normal) g.computeVertexNormals();
+        if (!g.attributes.uv) g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));      // every geometry in a merge needs the same attributes
         if (vc){ const n = g.attributes.position.count, col = new Float32Array(n * 3), c = o.material.color; for (let i = 0; i < n; i++){ col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; } g.setAttribute('color', new THREE.BufferAttribute(col, 3)); }
         return g; });
       const merged = mergeGeometries(geos, false);
@@ -505,6 +659,8 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   buildMausoleum(d.mausoleum);
   await tick();
   buildSahn(d);
+  await tick();
+  buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d);
   await tick();
   buildMadrasa(d);
   await tick();
@@ -683,8 +839,9 @@ window.__bench = async (n = 90) => {
 };
 
 // ---- gate: window.__gate() checks the weak-hardware targets below and returns {pass, low, rows} ----
-window.__TARGETS = {draw_calls_overview: 30, meshes: 40, ms_per_frame_max: 1.0, scene_triangles: 25000, build_ms: 200, fetch_ms: 400, first_render_ms: 1000,
-                    idle_frames_per_s: 0, textures_at_load: 6, json_bytes: 120000, total_bytes_at_load: 900000, programs: 10, panel_share_collapsed: 0.12};
+window.__TARGETS = {draw_calls_overview: 30, meshes: 40, ms_per_frame_max: 1.0, scene_triangles: LOW ? 35000 : 60000,       // raised on 1 Dec when the brief became 'way more detailed': the sahn, iwans, fountain and qibla wall now carry real detail
+                     build_ms: 200, fetch_ms: 400, first_render_ms: 1000,
+                    idle_frames_per_s: 0, textures_at_load: 6, json_bytes: 120000, total_bytes_at_load: 900000, programs: 16, panel_share_collapsed: 0.12};
 window.__gate = async () => {
   const T = window.__TARGETS, b = await window.__bench(60), rows = [];
   // load size = every file the page needs at start, measured by reading each one (cache-friendly, so it also works on a warm page)
@@ -738,7 +895,7 @@ if (new URLSearchParams(location.search).has('gate')) addEventListener('load', (
 async function buildGlb(){
   const {GLTFExporter} = await import('three/addons/exporters/GLTFExporter.js');
   const root = new THREE.Group(); root.name = 'SultanHasanComplex';
-  const take = o => { if (o.isMesh && !o.userData.keep) root.add(o.clone()); };
+  const take = o => { if ((o.isMesh || o.isLineSegments) && !o.userData.keep) root.add(o.clone()); };      // lamp chains are line segments
   scene.children.forEach(take);
   if (roofGroup && roofGroup.visible) roofGroup.children.forEach(take);
   if (upperFloors && upperFloors.visible) upperFloors.children.forEach(take);
@@ -746,7 +903,7 @@ async function buildGlb(){
 }
 window.__exportGlb64 = async () => { const b = new Uint8Array(await buildGlb()); let s = ''; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(s); };
 ui('export').onclick = async () => { const blob = new Blob([await buildGlb()], {type: 'model/gltf-binary'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'sultanhasan.glb'; a.click(); URL.revokeObjectURL(a.href); };
-window.__view = {camera, controls, renderer};
+window.__view = {camera, controls, renderer, scene};
 </script>
 </body>
 </html>
