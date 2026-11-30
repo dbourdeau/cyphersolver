@@ -112,3 +112,4 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   (it read as brick); the iwan voussoir stripes continue down the jambs to the floor; domelets on stepped bases at the drum
   corners; a fuller dome; 140 smaller lamps with flared necks; the fountain with a flared canopy, a stone drum and a full
   dome whose top stands at about Coste's finial height (the finial now above it, C); courtyard camera moved up.
+- 1 Dec, review d (after pass 6): likeness 4-6 (mean 4.75), detail 3-4 (mean 3.12). Trend over reviews a-d: likeness 3.9, 4.25, 4.38, 4.75; detail 2.25, 3.0, 3.0, 3.1. The reviewer still reads the minarets as cylinders, the dome as small, the carving as flat texture, and asks for relief that procedural textures do not give.
