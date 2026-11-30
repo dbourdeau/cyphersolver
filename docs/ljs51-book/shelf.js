@@ -14,7 +14,13 @@ const EYE = { min: .6, max: 7.4 };       // shelf heights a reader can see into
 // layout: for a room without lendable volumes (the Mogiła scan), a function that is given the books in
 // shelf order and returns { slots, along, outward, centre, stand }: upright places on one of its shelves.
 export async function addShelf({ world, camera, element, current, active, onTake, onStart, onReadCurrent, tableBook,
-    index = 'books/index.json', layout = null }) {
+    index = 'books/index.json', layout = null, look = 'room' }) {
+  // How the lent books are made to sit among the room's own: 'room' (the modelled Ẓāhirīya volumes, lit by the
+  // scene, pale and matte under glass) or 'scan' (the Mogiła photogrammetry, whose light is baked into soft,
+  // sun-faded photographs, so the books carry baked shading and an unlit material like the scan).
+  const LOOK = look === 'scan'
+    ? { filter: 'brightness(1.22) saturate(.7) sepia(.42) contrast(.84)', res: .26, blur: .7, baked: true, round: .55, tint: '#ffd9ad' }
+    : { filter: 'brightness(1.12) saturate(.38) sepia(.22) contrast(.72)', res: .4, blur: .4, baked: false, round: .25, haze: .18 };
   const list = await fetch(index).then(r => r.ok ? r.json() : []).catch(() => []);
   const lib = world.userData.librarySlots;
   if (!list.length || !(lib || layout)) return null;
@@ -76,13 +82,48 @@ export async function addShelf({ world, camera, element, current, active, onTake
 
   // ---- the lent books: each wears its own model's spine, boards and page edges ----------------------------
   // The volumes lie flat, as the cases store them, with the spine towards the glass.
-  const tex = new THREE.TextureLoader();
-  const load = (url, turn = 0) => {
-    const t = tex.load(url, () => { dirty = true; });
-    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  // Each photograph is graded to the room's palette, brought down to roughly the texture resolution of the
+  // books around it, and (on spines) given the light and dark of a rounded back and the gap beside it.
+  const load = (url, turn = 0, spine = false) => {
+    const t = new THREE.Texture();
+    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
     if (turn) { t.center.set(.5, .5); t.rotation = turn; }
+    const img = new Image();
+    img.onload = () => {
+      const w = Math.max(24, Math.round(img.width * LOOK.res)), h = Math.max(24, Math.round(img.height * LOOK.res));
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      const g = c.getContext('2d');
+      g.filter = `${LOOK.filter} blur(${LOOK.blur}px)`;
+      g.drawImage(img, 0, 0, w, h);
+      g.filter = 'none';
+      if (LOOK.haze) { g.fillStyle = `rgba(214,206,190,${LOOK.haze})`; g.fillRect(0, 0, w, h); }
+      if (LOOK.tint) {                               // the scan's warm, sunlit cast
+        g.globalCompositeOperation = 'multiply'; g.fillStyle = LOOK.tint; g.fillRect(0, 0, w, h);
+        g.globalCompositeOperation = 'source-over';
+      }
+      if (spine) {                                   // across the spine: dark at the joints, light on the crown
+        const across = g.createLinearGradient(0, 0, w, 0);
+        across.addColorStop(0, `rgba(10,6,2,${.75 * LOOK.round})`);
+        across.addColorStop(.18, `rgba(10,6,2,${.12 * LOOK.round})`);
+        across.addColorStop(.45, `rgba(255,244,222,${.22 * LOOK.round})`);
+        across.addColorStop(.62, 'rgba(0,0,0,0)');
+        across.addColorStop(.86, `rgba(10,6,2,${.25 * LOOK.round})`);
+        across.addColorStop(1, `rgba(10,6,2,${.8 * LOOK.round})`);
+        g.fillStyle = across; g.fillRect(0, 0, w, h);
+        const along = g.createLinearGradient(0, 0, 0, h);   // worn, darker head and tail
+        along.addColorStop(0, `rgba(20,12,4,${.35 * LOOK.round})`); along.addColorStop(.06, 'rgba(0,0,0,0)');
+        along.addColorStop(.94, 'rgba(0,0,0,0)'); along.addColorStop(1, `rgba(20,12,4,${.4 * LOOK.round})`);
+        g.fillStyle = along; g.fillRect(0, 0, w, h);
+      }
+      t.image = c; t.needsUpdate = true; dirty = true;
+    };
+    img.src = url;
     return t;
   };
+  // the scan is unlit: a lent book there carries its shading in the material colour, face by face
+  const surface = (map, shade = 1) => LOOK.baked
+    ? new THREE.MeshBasicMaterial({ map, color: new THREE.Color(shade, shade * .98, shade * .95), toneMapped: false })
+    : new THREE.MeshStandardMaterial({ map, roughness: .96, metalness: 0 });
   async function assets(e) {
     const base = e.id === 'ljs51' ? '' : e.id === 'voynich' ? 'voynich/' : `books/${e.id}/`;
     const pages = await fetch(base + 'pages.json').then(r => r.json()).catch(() => null);
@@ -92,13 +133,15 @@ export async function addShelf({ world, camera, element, current, active, onTake
     return { base, spine: pages.find(p => p.spine)?.spine.id, front: leaves[0].front.id, back: leaves.at(-1).back.id,
       rtl: e.direction === 'rtl' };
   }
-  const edgeColor = new THREE.MeshStandardMaterial({ color: 0xd2c3a2, roughness: .95 });
+  const edgeColor = LOOK.baked ? new THREE.MeshBasicMaterial({ color: 0xa8977c, toneMapped: false })
+    : new THREE.MeshStandardMaterial({ color: 0xcfc4ad, roughness: .97 });
   const books = [];
   entries.forEach((e, i) => {
     const c = chosen[i]; if (!c) return;
     const { s } = c;
     if (!s.upright) lib.setShown(s, false);
-    const plain = new THREE.MeshStandardMaterial({ color: new THREE.Color(e.spine?.color || s.cover), roughness: .72 });
+    const tone = new THREE.Color(e.spine?.color || s.cover).lerp(new THREE.Color(LOOK.baked ? 0xa67a50 : 0xb8ad98), .55);
+    const plain = LOOK.baked ? new THREE.MeshBasicMaterial({ color: tone, toneMapped: false }) : new THREE.MeshStandardMaterial({ color: tone, roughness: .96 });
     // BoxGeometry faces: +x, -x, +y (the upper board), -y, +z (the spine, facing the glass), -z (fore-edge)
     // flat: boards on +y/-y; upright (standing on a shelf): boards on +x/-x. The spine is +z either way.
     const mats = s.upright ? [plain, plain, edgeColor, edgeColor, plain, edgeColor] : [edgeColor, edgeColor, plain, plain, plain, edgeColor];
@@ -111,21 +154,21 @@ export async function addShelf({ world, camera, element, current, active, onTake
     world.add(mesh); books.push(mesh);
     assets(e).then(a => {
       if (!a) return;
-      const m = (url, turn) => new THREE.MeshStandardMaterial({ map: load(url, turn), roughness: .78 });
+      const m = (url, turn, shade = 1, spine = false) => surface(load(url, turn, spine), shade);
       const page = id => `${a.base}pages/${id}.jpg`;
       // the spine photograph runs up the spine; lying flat it runs across, head to the reader's left
-      const edges = m(`${a.base}stack-left.jpg`);
+      const edges = m(`${a.base}stack-left.jpg`, 0, .82);
       if (s.upright) {                                   // standing: the spine photograph as it is
-        mats[4] = m(page(a.spine));
-        mats[1] = m(page(a.front)); mats[0] = m(page(a.back));
+        mats[4] = m(page(a.spine), 0, 1, true);
+        mats[1] = m(page(a.front), 0, .58); mats[0] = m(page(a.back), 0, .5);
         mats[2] = mats[3] = mats[5] = edges;
         mesh.material = mats.slice(); dirty = true;
         return;
       }
-      mats[4] = m(page(a.spine), a.rtl ? -Math.PI / 2 : Math.PI / 2);
+      mats[4] = m(page(a.spine), a.rtl ? -Math.PI / 2 : Math.PI / 2, 1, true);
       // upper board: the front cover, its spine edge against the spine
-      mats[2] = m(page(a.front), a.rtl ? Math.PI / 2 : -Math.PI / 2);
-      mats[3] = m(page(a.back), a.rtl ? -Math.PI / 2 : Math.PI / 2);
+      mats[2] = m(page(a.front), a.rtl ? Math.PI / 2 : -Math.PI / 2, .9);
+      mats[3] = m(page(a.back), a.rtl ? -Math.PI / 2 : Math.PI / 2, .6);
       mats[0] = mats[1] = mats[5] = edges;
       mesh.material = mats.slice();
       dirty = true;

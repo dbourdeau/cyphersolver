@@ -81,13 +81,16 @@ export function mogilaShelfLayout(entries) {
   const slots = [];
   for (const row of ROWS) {
     const books = entries.filter(e => (e.kind === 'unsolved') === (row.kind === 'unsolved'))
-      .map(e => ({ w: Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40))), h: row.room * (.8 + .14 * hash(e.id)), d: .55 }));
-    const total = books.reduce((a, b) => a + b.w + .025, 0);
+      .map(e => ({ id: e.id, w: Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40))), h: row.room * (.8 + .14 * hash(e.id)), d: .55 }));
+    const total = books.reduce((a, b) => a + b.w + .012, 0);
     let s = MIDDLE - total / 2;
     for (const b of books) {
-      const p = ALONG.clone().multiplyScalar(s + b.w / 2).addScaledVector(OUTWARD, row.spines + .1 - b.d / 2).setY(row.board + b.h / 2);
-      slots.push({ ...b, upright: true, spineSide: 1, matrix: new THREE.Matrix4().compose(p, turn, new THREE.Vector3(1, 1, 1)) });
-      s += b.w + .025;
+      const p = ALONG.clone().multiplyScalar(s + b.w / 2).addScaledVector(OUTWARD, row.spines + .03 - b.d / 2).setY(row.board + b.h / 2);
+      // narrow dark gaps between volumes, and the slight settle of books that have stood for a long time
+      const lean = new THREE.Quaternion().setFromAxisAngle(OUTWARD, (hash(b.id + 'lean') - .5) * .035);
+      slots.push({ ...b, w: b.w - .03, upright: true, spineSide: 1,
+        matrix: new THREE.Matrix4().compose(p, lean.multiply(turn.clone()), new THREE.Vector3(1, 1, 1)) });
+      s += b.w + .012;
     }
   }
   const centre = ALONG.clone().multiplyScalar(MIDDLE).addScaledVector(OUTWARD, SPINES).setY(1.9);

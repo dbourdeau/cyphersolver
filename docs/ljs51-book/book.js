@@ -1524,7 +1524,7 @@ function pageAt(hit) {
 let shelf = null, camGlide = null;
 if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
   MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
-  layout: room?.mogilaShelfLayout ?? null,
+  layout: room?.mogilaShelfLayout ?? null, look: MOGILA ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
   onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); },
