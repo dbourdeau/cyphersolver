@@ -124,3 +124,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, review f (after pass 8): likeness 4-6 (mean 5.00), detail 2-4 (mean 3.00): a plateau. Recurring: stone reads as yellow brick on a grid, cornices as thin dark bands, dome grey and ribbed.
 - 1 Dec, pass 9 (from review f): greyer stone, fainter joints; a smooth dome (no ribs) kept out of the grain merge; lighter
   muqarnas cells everywhere; the mausoleum cornice projecting 1.6 m; grey-blue iwan carpets.
+- 1 Dec, pass 10: real muqarnas geometry: a concave cell (a small niche with a pointed hood and a shelf), GPU-instanced; 260
+  cells fill the portal's half-dome in staggered tiers and run along its three cornice tiers, and 400 run round the
+  mausoleum's three cornice tiers (high mode only). Phone proxy (low mode): 2.46 s, TBT 190 ms, 35.7 fps; glb 11.2 MB.

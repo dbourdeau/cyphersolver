@@ -259,6 +259,13 @@ function buildMausoleum(Mz){
   // muqarnas cornice and crenellated crest round the top of the block, as on the qibla front in the photographs
   { const ch = 1.3, pr = 1.6, cornTex = nicheTex.clone();      // projects 1.6 m (review f: deeper) cornTex.needsUpdate = true; cornTex.repeat.set(2 * outer / 3.2, ch / 3.2);
     const cm = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: cornTex});
+    if (!LOW){ // the cornice's cells in 3D: on each tier's front a row of concave cells, staggered tier to tier (review f: it read as a thin textured band)
+      const mats = [], q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0);
+      for (let t = 0; t < 3; t++){ const p = pr * (t + 1) / 3, yb = bt - 1.4 + t * (ch + 1.4) / 3, hh = (ch + 1.4) / 3, half = outer + p, n = Math.round(2 * half / .9);
+        for (const [nx, nz] of [[1, 0], [-1, 0], [0, 1], [0, -1]]){ q.setFromAxisAngle(up, Math.atan2(nx, nz));
+          for (let k = 0; k < n; k++){ const u = -half + (k + .5 + (t % 2 ? .5 : 0)) * 2 * half / (n + (t % 2 ? 1 : 0)), off = half + .32;
+            mats.push(new THREE.Matrix4().compose(new THREE.Vector3(cx + nx * off - nz * u, yb, cz + nz * off + nx * u), q, new THREE.Vector3(2 * half / n * .96, hh * 1.02, .8))); } } }
+      cellMesh(mats); window.__corniceCells = mats.length; }
     for (const sgn of [-1, 1]) for (let t = 0; t < 3; t++){ const p = pr * (t + 1) / 3, yb = bt - 1.4 + t * (ch + 1.4) / 3, hh = (ch + 1.4) / 3;   // three tiers stepping out (a deep muqarnas cornice, photographs)
       const bx = add(new THREE.Mesh(new THREE.BoxGeometry(2 * outer + 2 * p, hh, p + .6), cm)); bx.position.set(cx, yb + hh / 2, cz + sgn * (outer + p / 2 - .3));
       const bz = add(new THREE.Mesh(new THREE.BoxGeometry(p + .6, hh, 2 * outer + 2 * p), cm)); bz.position.set(cx + sgn * (outer + p / 2 - .3), yb + hh / 2, cz);
@@ -789,6 +796,18 @@ const vcMats = new Map();
 let grainTex = null;
 const getGrain = () => grainTex || (grainTex = canvasTex(256, 256, (g, w, h) => { const im = g.createImageData(w, h); let sd = 5; const r = () => (sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296;
   for (let i = 0; i < w * h; i++){ const v = 222 + r() * 33 - (r() < .01 ? 40 : 0); im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = v; im.data[i * 4 + 3] = 255; } g.putImageData(im, 0, 0); }));
+// muqarnas cell (a small concave niche with a pointed hood), modelled in 3D and GPU-instanced (reviews d-f asked for carved cells, not a texture).
+// Local frame: the cell's mouth faces +z, it is 1 m wide and 1 m tall at scale 1, its back curves to z = -0.42.
+let cellGeo = null;
+const getCellGeo = () => cellGeo || (cellGeo = (() => {
+  const back = new THREE.CylinderGeometry(.5, .5, .62, 10, 1, true, Math.PI / 2, Math.PI); back.scale(1, 1, .84); back.translate(0, .31, 0);        // the concave back (the -z half)
+  const hood = new THREE.SphereGeometry(.5, 10, 6, Math.PI, Math.PI, 0, Math.PI / 2); hood.scale(1, .76, .84); hood.translate(0, .62, 0);          // the hood over it
+  const lip = new THREE.BoxGeometry(1.0, .06, .12); lip.translate(0, .02, .02);                                                                    // the shelf at its foot
+  for (const g of [back, hood, lip]){ if (g.index) { const n = g.toNonIndexed(); g.copy(n); } g.deleteAttribute('uv'); g.computeVertexNormals(); }
+  return mergeGeometries([back, hood, lip], false); })());
+let cellMatHi = null;
+const getCellMat = () => cellMatHi || (cellMatHi = mk({color: 0xd8ccb0, roughness: .9, side: THREE.DoubleSide}));
+const cellMesh = (mats) => { const m = new THREE.InstancedMesh(getCellGeo(), getCellMat(), mats.length); mats.forEach((M, i) => m.setMatrixAt(i, M)); m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false; scene.add(m); return m; };
 let doorMat = null;                                            // door leaves faced with bronze: nested rectangles and interlaced bands on dark wood (Coste XXIV draws the portal's)
 const getDoorMat = () => doorMat || (doorMat = (() => { const t = canvasTex(256, 512, (g, w, h) => { g.fillStyle = '#3b2a1d'; g.fillRect(0, 0, w, h);
   const br = (x, y, ww, hh, lw) => { g.strokeStyle = '#a8843f'; g.lineWidth = lw; g.strokeRect(x, y, ww, hh); g.strokeStyle = 'rgba(255,230,160,.5)'; g.lineWidth = 1; g.strokeRect(x - 1, y - 1, ww, hh); };
@@ -1008,6 +1027,16 @@ function buildPortal(d){
     for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))), h = (hy1 - hy0) / tiers;      // a curved half-dome profile (review b: the linear taper read as a cone)
       const m = put(new THREE.CylinderGeometry(r, r, h, 24, 1, true, Math.PI / 2, Math.PI), hcM, 0, hy0 + (i + .5) * h, -.05); m.scale.z = (T - .25) / rr0; }     // axis on the recess face, so the cells curve back into the recess
     const cap = put(new THREE.SphereGeometry(rr0 * .18 + .4, 16, 8, Math.PI, Math.PI, 0, Math.PI / 2), stoneA, 0, hy1, -.05); cap.scale.z = (T - .25) / rr0;
+    { // the half-dome's cells in 3D: on each tier a staggered row of concave cells round the curve, facing the axis (review f: an even honeycomb texture)
+      const kz = (T - .25) / rr0, mats = [], q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0);
+      for (let i = 0; i < tiers; i++){ const r = rr0 * Math.max(.16, Math.sqrt(1 - Math.pow(i / tiers, 1.6))) - .15, h = (hy1 - hy0) / tiers, n = Math.max(3, Math.round(Math.PI * r / .85));
+        for (let k = 0; k < n; k++){ const ph = (k + .5 + (i % 2 ? .5 : 0)) / (n + (i % 2 ? 1 : 0)) * Math.PI, px = r * Math.cos(ph), pz = -.05 - r * Math.sin(ph) * kz;
+          const dx = -Math.cos(ph), dz = Math.sin(ph) * kz; q.setFromAxisAngle(up, Math.atan2(dx, dz)); const w = Math.PI * r / n * .96;
+          mats.push(new THREE.Matrix4().compose(new THREE.Vector3(px, hy0 + i * h, pz), q, new THREE.Vector3(w, h * 1.02, w * .9)).premultiply(G)); } }
+      [0.4, 0.8, 1.2].forEach((pr, i) => { const Wc = W + 2 * pr + 2.0, n = Math.round(Wc / .9);       // and on the portal's three cornice tiers
+        for (let k = 0; k < n; k++){ const u = -Wc / 2 + (k + .5 + (i % 2 ? .5 : 0)) * Wc / (n + (i % 2 ? 1 : 0));
+          mats.push(new THREE.Matrix4().compose(new THREE.Vector3(u, P.cornice_y + i * ch, pr + .32), new THREE.Quaternion(), new THREE.Vector3(Wc / n * .96, ch * 1.02, .8)).premultiply(G)); } });
+      cellMesh(mats); window.__portalCells = mats.length; }
     const sp = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#d9cdb0'; g.fillRect(0, 0, w, h); carve(g, () => { for (let k = 0; k < 9; k++){ g.beginPath(); const cx = (k % 3 + .5) * w / 3, cy = (Math.floor(k / 3) + .5) * h / 3;
       for (let t = 0; t < 12.6; t += .2){ const r = 6 + t * 5; g.lineTo(cx + r * Math.cos(t), cy + r * Math.sin(t)); } g.stroke(); } }); });   // arabesque scrolls in the spandrels
     sp.repeat.set(1 / 4, 1 / 4); frameMesh.material = (mk({color: 0xffffff, roughness: .85, side: THREE.DoubleSide, map: sp, bumpMap: sp, bumpScale: 2}));
