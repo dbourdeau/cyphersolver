@@ -289,13 +289,15 @@ checked: the signs against the images, and whether each `[?word]` proposal is so
 - Catalogue 1554, sender, dates, the year of letter 1 and the order of the seven pieces: proposals only - blocker: open-codes; the letters name persons by code and no clear copy of these seven is known.
 - Catalogue 1554, unsettled in the sample: H03 `a r`, H12 `e` before `h x`, H16 `h r e` - blocker: illegible; the crops do not decide them.
 
+- Untested material: cc. 88-92 and 93-98 against the table, and the other Gonzaga keys on the site against these signs - blocker: open-codes; the letters' remaining codes are what hold the reading back and neither test has been run, so both stay on the workable list.
+
 Not unread pieces of this target: cc. 103r and 109r-v (transcription jobs, covered by the contemporary decipherments on cc. 104r and 107r-v) and the neighbouring cc. 88-92 and 93-98 of the same file, which were not tested against the table and are no part of the two letters read here.
 
 ## Escalation
 
-- [x] siblings: cc. 103r/104r and cc. 109r-v/107r-v used for the key and the test; the seven letters of catalogue 1554 decoded with the table; Ercole's confidential register Barb. lat. 5792 opened and holds the 9 Jan 1544 letter in clear and the 4 May 1544 context; cc. 88-92 and 93-98 are not part of these letters and were not tested
+- [ ] siblings: NOT DONE for the neighbouring leaves cc. 88-92 and 93-98 of the same file, which were never tested against the table; done only for the pairs that gave the key (cc. 103r/104r, cc. 109r-v/107r-v), the seven letters of catalogue 1554 decoded with the table, and Ercole's register Barb. lat. 5792 (9 Jan 1544 letter in clear)
 - [x] clear-pages: cc. 77r, 77v and 79v viewed; c. 77r is a separate clear letter, c. 79v has the address and docket; the clear copy of cc. 174-175 is in the Vatican register (Aymeloglu)
-- [x] known-keys: the table came from the sibling pairs and fits (86-88% blind); the Gonzaga keys on the site (k-gonzaga1537, k-gonzaga1542, k-imperial-1544) are other ciphers and were not run against these signs; Aymeloglu valued codes from the register
+- [ ] known-keys: NOT DONE; no other Gonzaga key (k-gonzaga1537, k-gonzaga1542, k-imperial-1544 or any other) was run against these signs; the table came from the sibling pairs and fits (86-88% blind), and Aymeloglu valued codes from the register, which is not a test of other keys
 - [x] print: web searches (30 Nov 2026) and Aymeloglu's check of Segre 1913, Brunelli in the DBI and Iacovella found no edition; Murphy, Furlotti and Solmi not opened as books, the Mantua copialettere not online
 - [x] key-rebuild: table rebuilt with no table as input, 19 of 20 signs agree; working key recounted on the third state; register-valued codes added by Aymeloglu
 - [x] retry: third pass for g against z, n/u after p, the superscripts and each repair site; Aymeloglu's independent second transcription and fuller reading of c. 175r and G02-G07 with the register
