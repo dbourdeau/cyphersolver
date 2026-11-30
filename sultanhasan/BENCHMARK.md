@@ -42,3 +42,9 @@ of solid wall masses (the scorer samples surfaces), not closed rooms: the madras
   trace left gaps narrower than a walker. The scorer now lets a walker step past a neighbour's next stair (it counted the next
   step as a wall). Score 11/21 (52%): portal, vestibule, sahn, four iwans, four courts. Open: mausoleum, roofs, minaret feet,
   and the 5 untraced waypoints.
+- 1 Dec, pass 2: a real tomb door (the painted qibla wall now has an opening, three steps up 0.7 m, the slab cut), and one
+  switchback stair shaft from the ground floor to the 31 m roof (position assumed, C: no stair is traced; 0.31 m treads, 0.18 m
+  risers, 1.8 m landings; the roof and the assumed floors have a hole over it). Scorer: voxels are now 0.15 m high so 0.19 m
+  risers count as steps; a step up to 0.3 m; a lintel is no longer left inside a taller opening. The waypoint "mausoleum roof at
+  the dome drum" is dropped: the measured drum and block leave a 0.6 m ledge, not a terrace. Score 15/20 (75%). Open: the 5
+  untraced waypoints (the bent corridor and the cells of the four madrasas), which need the madrasa interiors.

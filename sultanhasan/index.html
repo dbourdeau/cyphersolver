@@ -466,8 +466,16 @@ function buildQiblaWall(d){
   });
   tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
   const wallMat = mk({color: 0xffffff, roughness: .9, side: THREE.DoubleSide, map: tex, alphaTest: .5});
-  const x = 42.62, plane = new THREE.Mesh(new THREE.PlaneGeometry(WM, HM), wallMat);      // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab)
+  // the iwan's end face (traced from Coste: x about 42.7, with recesses at the two doors and the mihrab); the tomb door is a real opening (BENCHMARK part 1)
+  const wsh = new THREE.Shape([[-WM / 2, -HM / 2], [WM / 2, -HM / 2], [WM / 2, HM / 2], [-WM / 2, HM / 2]].map(([u, v]) => new THREE.Vector2(u, v)));
+  wsh.holes.push(new THREE.Path([[-8.1, -HM / 2], [-8.1, 6.6 - HM / 2], [-5.5, 6.6 - HM / 2], [-5.5, -HM / 2]].map(([u, v]) => new THREE.Vector2(u, v))));
+  const wg = new THREE.ShapeGeometry(wsh), wp = wg.attributes.position, wuv = wg.attributes.uv;
+  for (let i = 0; i < wp.count; i++) wuv.setXY(i, (wp.getX(i) + WM / 2) / WM, (wp.getY(i) + HM / 2) / HM);
+  const x = 42.62, plane = new THREE.Mesh(wg, wallMat);
   plane.rotation.y = -Math.PI / 2; plane.position.set(x, fl + HM / 2, Mz.cz); scene.add(plane);
+  // three steps up from the iwan floor to the tomb chamber floor (0.7 m higher), then a sill through the wall (confidence C)
+  { const st = flat(0xcdc6b2, THREE.DoubleSide), z0 = Mz.cz - 6.8;
+    [[41.57, 41.92, fl + .23], [41.92, 42.27, fl + .47], [42.27, 43.75, Mz.floor]].forEach(([x0, x1, h]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, h, 2.6), st); m.position.set((x0 + x1) / 2, h / 2, z0); scene.add(m); }); }
   // the minbar: a stair rising toward a cuspidal canopy, to the right of the mihrab (looking at the wall), in carved wood
   const wood = flat(0x7a5236, THREE.DoubleSide), pale = flat(0xd8cdae, THREE.DoubleSide), tx = nicheTex.clone(); tx.needsUpdate = true; tx.repeat.set(1 / 2, 1 / 2);
   const canopy = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: tx}); const bx = x - .85, bz = Mz.cz + 4.6;
@@ -552,13 +560,30 @@ const slabOf = (polys, y0, y1, mat, group) => {
   }
 };
 let upperFloors, roofGroup, buildUpper;
+// switchback stairs in the shafts cut by tools/openings.py (positions assumed, C): flights of 0.28 m treads, landings at both ends, a central wall
+function buildStairs(d){
+  const st = flat(0xcdc6b2, THREE.DoubleSide), wl = flat(0xbdb39a, THREE.DoubleSide);
+  for (const S of d.stairs || []){
+    const ax = S.alongx, A0 = ax ? S.x0 : S.z0, A1 = ax ? S.x1 : S.z1, B0 = ax ? S.z0 : S.x0, B1 = ax ? S.z1 : S.x1, Bc = (B0 + B1) / 2;
+    const land = 1.8, run = .31, n = Math.floor((A1 - A0 - 2 * land) / run), H = S.y1 - S.y0, F = Math.ceil(H / (n * .19)), r = H / (F * n);
+    const put = (a0, a1, b0, b1, y0, y1, mat) => { const g = new THREE.BoxGeometry(ax ? a1 - a0 : b1 - b0, y1 - y0, ax ? b1 - b0 : a1 - a0), m = new THREE.Mesh(g, mat);
+      m.position.set(ax ? (a0 + a1) / 2 : (b0 + b1) / 2, (y0 + y1) / 2, ax ? (b0 + b1) / 2 : (a0 + a1) / 2); m.castShadow = true; scene.add(m); };
+    put(A0 + land, A1 - land, Bc - .15, Bc + .15, S.y0, S.y1 + 1.0, wl);                                  // central wall
+    for (let f = 0; f < F; f++){
+      const yb = S.y0 + f * n * r, up = f % 2 === 0, b0 = up ? B0 + .05 : Bc + .15, b1 = up ? Bc - .15 : B1 - .05;
+      for (let i = 0; i < n; i++){ const top = yb + (i + 1) * r, a0 = up ? A0 + land + i * run : A1 - land - (i + 1) * run;
+        put(a0, a0 + run, b0, b1, top - r - .12, top, st); }
+      const yl = yb + n * r; if (up) put(A1 - land, A1, B0 + .05, B1 - .05, yl - .3, yl, st); else put(A0, A0 + land, B0 + .05, B1 - .05, yl - .3, yl, st);   // landing
+    }
+  }
+}
 function buildMadrasa(d){
   slabOf(d.footprint_floor, 0, d.floor, flat(0xd8cfb8, THREE.FrontSide));                       // ground-floor slab under every room and court
-  const R = d.roof; roofGroup = new THREE.Group(); scene.add(roofGroup); slabOf(R.polys, R.top - R.thickness - .05, R.top - .05, flat(0xb8a97a), roofGroup);   // 5 cm below the wall tops so the faces do not z-fight                 // flat roof terraces at about 31 m
+  const R = d.roof; roofGroup = new THREE.Group(); scene.add(roofGroup); slabOf(d.roof_polys_cut || R.polys, R.top - R.thickness - .05, R.top - .05, flat(0xb8a97a), roofGroup);   // 5 cm below the wall tops so the faces do not z-fight                 // flat roof terraces at about 31 m
   buildUpper = async () => {                                                                           // storey levels are a guess (confidence C): built on first use
     upperFloors = new THREE.Group(); scene.add(upperFloors);
     const A = d.assumed_floors, fm = flat(0xc7b88d, THREE.FrontSide);
-    for (const y of A.levels) slabOf(A.polys, y - A.thickness, y, fm, upperFloors);
+    for (const y of A.levels) slabOf(d.assumed_floors_cut || A.polys, y - A.thickness, y, fm, upperFloors);
     await optimize([upperFloors]); touchShadow();
   };
   const B = d.court_basin;
@@ -758,7 +783,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   await tick();
   buildIwanRings(d); buildCrest(d); buildLamps(d); buildQiblaWall(d); buildSahnWalls(d); buildReservoir(d);
   await tick();
-  buildMadrasa(d);
+  buildMadrasa(d); buildStairs(d);
   await tick();
   buildFacade(d);
   await tick();
