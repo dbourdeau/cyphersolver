@@ -141,3 +141,7 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   vine bands); a moulded marble frame round the door and the grille window with an inscribed lintel; the bronze-faced leaves
   stand 60 degrees open (visible from the street, still walkable); broader fleur cresting. Walk 20/20; phone proxy 2.51 s,
   TBT 209 ms, 35 fps; glb 11.5 MB.
+- 1 Dec, review h (after the minaret and portal passes): likeness 4-7 (mean 5.00), detail 3-5 (mean 3.50, was 3.13). Portal 7 / 5 (was 6 / 4), Citadel view 6 / 4, qibla front 5 / 4.
+- 1 Dec, pass after review h: cresting, cornice and moulding colour changed from a gold-looking cream to pale grey limestone
+  (gilt trim); lighter portal panels and spandrels; the qibla wall's upper zone painted as plain darker stone above the
+  frieze; street-front bays broadened to 2.9 m with frames standing 0.85 m proud, so they read as deep recesses.
