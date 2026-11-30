@@ -139,3 +139,10 @@ applied unchanged here; the key entry is `murguia1914`, this page is one more do
 the key as a whole has only 60 of its cells valued. Other Mexican targets (mexico1911, hernandez1911, mccarty1911,
 nuevaclave1911, duron1911, mundic1912, delabarra1913, nunez1899, reyes1886) use other systems; reyes1886's numeric key agrees
 with this one in 1 of 27 common groups.
+
+## Blind human shape check of 28 Nov 2026 (issue #1061, Brice Dudout with Claude)
+
+Source: one of five plates, each showing only the framed sign and reference shapes with no reading or gloss and 3 hidden controls (all controls passed on all five plates). The selection rule and what each answer would change were hashed before the thumbnails were made; the answers are kept unedited with their SHA-256 (the hashes are with the contributor, not in the repo). The plates were made by Claude; the shape answers are by Brice Dudout. This only settles what the sign looks like. It is not a validation of a key, and whether to change a reading is the maintainers' decision, so the reading, key and counts below were NOT changed by this entry.
+
+- Result: F04 g11, the figure under the pencil loop, is **4**, not 1. The group is 42, so 'establecer' is read by the figure itself, with no hidden figure to supply (+1 word). The Remaining-gaps item on F04 g11 and the Checks line that reads 12 (i) where 42 (r) gives 'establecer' are affected.
+- CEHM image, not shared. Not applied: the transcription, key and counts.

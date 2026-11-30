@@ -71,7 +71,7 @@
   "summary": "Homophonic simple substitution for Italian with about 50 invented signs (vowels 2-8 signs, consonants 1-3), one null, no word division, no nomenclator found.",
   "symbol_kind": "symbols",
   "digit_groups": "unknown",
-  "distinct_symbols": 54,
+  "distinct_symbols": 53,
   "diacritics": {
    "used": false
   },
@@ -88,7 +88,7 @@
   },
   "key_order": "unknown",
   "word_division": "none",
-  "notes": "54 = sign types as transcribed after splitting three look-alike pairs; key in key.json."
+  "notes": "53 = sign types as transcribed after splitting three look-alike pairs (54 until 29 Nov 2026, when a blind shape check showed the A1 blotted star S to be the p sign A); key in key.json."
  },
  "conditions": {
   "prior_solution": {
@@ -101,7 +101,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Project-level: posed the catalogue card (item 181) with /goal. No target-specific intervention.",
+  "human_role": "Project-level: posed the catalogue card (item 181) with /goal. 29 Nov 2026: blind shape check by a human (Brice Dudout), plate rangone1530-2911, 3/3 controls, seven doubtful signs judged by shape only (NOTES.md).",
   "tools": [
    "curl (DECODE with project cookie, Gallica IIIF)",
    "python simulated annealing (solve.py, solve2.py)",
@@ -113,7 +113,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-22",
-  "last_date": "2026-09-22"
+  "last_date": "2026-11-29"
  },
  "solution": [
   {
@@ -222,7 +222,8 @@
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): cipher.txt (both letters, lines A1-A6 and B1-B5), reading.md (both, with translation), key key.json", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): reading.md read through. Both cipher insertions build Italian sentences with one-sign holes (A1-A5a; B1-B5); only A6 (12 signs) reads as a fragment. Audit grade C refined to B for both letters; class and fraction_read (0.928, signs in corpus words, both letters reading) unchanged.", "result": "worked", "technique": ["language-model scoring", "statistical test"]},
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, the cipher stretches as each reading's header names them. B (fr3082_f42): 0.952 -> 0.875 (28/32; [?]en, ruina[r], f[?], rovi[n]are), read -> read in part. A (fr3070_f81): 0.915 -> 0.778 (28/36), read in part already. Target read in part unchanged; fraction_read 0.928 (245/264 signs, measure.py) is a sign count and is kept.", "result": "worked"}
+  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, the cipher stretches as each reading's header names them. B (fr3082_f42): 0.952 -> 0.875 (28/32; [?]en, ruina[r], f[?], rovi[n]are), read -> read in part. A (fr3070_f81): 0.915 -> 0.778 (28/36), read in part already. Target read in part unchanged; fraction_read 0.928 (245/264 signs, measure.py) is a sign count and is kept.", "result": "worked"},
+  {"date": "2026-11-29", "kind": "verification", "technique": ["other"], "what": "Blind shape check by a human (Brice Dudout), plate rangone1530-2911, 3/3 controls; rule hashed before the vignettes (REGLE-SELECTION.md sha256 6aeea7fc6a7e4518b2da57060d58e266faa36d754fa864869cb6529971551b02), Gallica natives only. Conclusive: A1 blotted star = the p sign (S -> A; the 'me' conjecture falls, '[y p] de' is no word), A6 straight X = N (s) ('la [xo]ison', no word), B4 sign after xi = the c (u) of 'ruina', not the f of A4 ('il [u] da', no word). y (x2) and xo answered 'another shape': signs of their own. B3 a not conclusive. Applied to cipher.txt/tokens.txt with the key unchanged; measure.py: 245/264 unchanged, no word gained.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 260, "types": 51, "tokens_per_type": 5.1, "score": -2.162, "nulls": {"random keys": {"n": 200, "mean": -3.88, "sd": 0.254, "max": -3.215, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.464, "sd": 0.018, "max": -2.433, "z": 17.2, "p": 0.1429}}, "power": -2.404, "verdict": "pass", "notes": "claimed per-occurrence score -2.079; polyphony 0.012; 4 unread tokens left out; annealer on the real text from random keys reached -2.404"}, 
   "method": "key recovered from ciphertext-only",
@@ -245,14 +246,14 @@
   },
   "gaps": [
    {
-    "item": "A1 'instantia [y S] de ven[i]re' and A2 'loro [y] le mie' (3 signs)",
+    "item": "A1 'instantia [y p] de ven[i]re' and A2 'loro [y] le mie' (3 signs)",
     "blocker": "too-short",
-    "detail": "y occurs twice; re-inspected at full resolution, same sign both places; 'me' fits A1, no letter fits A2; S occurs once"
+    "detail": "y occurs twice, a sign of its own (blind shape check 29 Nov 2026); no letter fits A2; the A1 star is the p sign (same check), so 'me' falls and '?p' is no word"
    },
    {
-    "item": "A6 'la [xo]icon puorano' (12 signs)",
+    "item": "A6 'la [xo]ison puorano' (12 signs)",
     "blocker": "too-short",
-    "detail": "xo occurs once; the X of A6 is straight-stroked, not the cursive x (c) of A2, so 'icon' is itself doubtful; no corpus match for any value"
+    "detail": "xo occurs once, a sign of its own; the straight X of A6 is the N (s) (blind shape check 29 Nov 2026); no corpus word '?ison' for any value"
    },
    {
     "item": "B3 'de [a]en' (3 signs)",
@@ -260,9 +261,9 @@
     "detail": "sign a occurs once; 'ben', 'Gen(ova)' both fit"
    },
    {
-    "item": "B4 'il f[?] da' (1 sign)",
+    "item": "B4 'il [u] da' (1 sign)",
     "blocker": "too-short",
-    "detail": "the B4 sign has a back-loop unlike A4's tailed f; occurs once"
+    "detail": "the B4 sign is the c (u) of B3 'ruina', not A4's tailed f (blind shape check 29 Nov 2026); 'il u da' is no Italian"
    }
   ],
   "fraction_read_method": "measured",
@@ -281,14 +282,14 @@
      "grade": "B",
      "by": "Claude (reading audit)",
      "date": "2026-10-22",
-     "note": "reading.md read through: A1-A5a build Italian sentences (he presses [me] to come into their service; he has sent to tell it to Signor Cesare and to make him great offers) with one-sign holes; only the last clause A6 ('la [?]icon puorano a tenderui', 12 of 149 signs) does not read. The low automatic score counts the clear passages and the editorial notes. Audit grade C refined: the cipher insertions are short but read."
+     "note": "reading.md read through: A1-A5a build Italian sentences (he presses [?] to come into their service; he has sent to tell it to Signor Cesare and to make him great offers) with one-sign holes; only the last clause A6 ('la [?]icon puorano a tenderui', 12 of 149 signs) does not read. The low automatic score counts the clear passages and the editorial notes. Audit grade C refined: the cipher insertions are short but read."
     },
     "state": "read in part",
     "language": "it",
     "reading": "fr3070_f81_reading.md",
     "translation": "fr3070_f81_en.md",
     "read_share": 0.778,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading's header names the cipher, from \"'l fa instantia\" to \"oferte\" and from \"essendo\" to \"tenderui\"; the clear sentences around them are left out. 28 of 36 words read; holes [a m]e (2), ven[i]re, o[?], the unread stretch […] after 'le mie' (extent unknown, one word), [s]ignore, [?]icon[?]uorano (2): 0.778, read in part. Whole excerpt, clear included, not the measure: 86/94 = 0.915 (24 Oct 2026)."
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading's header names the cipher, from \"'l fa instantia\" to \"oferte\" and from \"essendo\" to \"tenderui\"; the clear sentences around them are left out. 28 of 36 words read; holes [? p] (2; '[a m]e' until the shape check of 29 Nov 2026), ven[i]re, o[?], the unread stretch […] after 'le mie' (extent unknown, one word), [s]ignore, [?]ison[?]uorano (2): 0.778, read in part. Whole excerpt, clear included, not the measure: 86/94 = 0.915 (24 Oct 2026)."
    },
    {
     "doc": "fr3082_f42",
@@ -300,14 +301,14 @@
      "grade": "B",
      "by": "Claude (reading audit)",
      "date": "2026-10-22",
-     "note": "reading.md read through: B1-B5 build Italian sentences ('il Fregoso ... tolse fare la cosa de [?]en, mai piu volse ruina[r] le cose ben disposte in casa ... e ho una pratica di lei mi dispiacera') with two one-sign holes (de [?]en, il f[?]); 111 of 115 signs in corpus words. Audit grade C refined: the sense of the clause 'hara il f[?] da rovinare' stays approximate, the sentence frame holds."
+     "note": "reading.md read through: B1-B5 build Italian sentences ('il Fregoso ... tolse fare la cosa de [?]en, mai piu volse ruina[r] le cose ben disposte in casa ... e ho una pratica di lei mi dispiacera') with two one-sign holes (de [?]en, il [u], the sign identified on 29 Nov 2026 but no word); 111 of 115 signs in corpus words. Audit grade C refined: the sense of the clause 'hara il f[?] da rovinare' stays approximate, the sentence frame holds."
     },
     "state": "read in part",
     "language": "it",
     "reading": "fr3082_f42_reading.md",
     "translation": "fr3082_f42_en.md",
     "read_share": 0.875,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading's header names the cipher, 'il Fre[·]goso' and the stretch from 'tolse' to the end; the clear sentences around them are left out. 28 of 32 words read; holes [?]en, ruina[r], f[?], rovi[n]are: 0.875, read in part. Whole excerpt, clear included, not the measure: 80/84 = 0.952."
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading's header names the cipher, 'il Fre[·]goso' and the stretch from 'tolse' to the end; the clear sentences around them are left out. 28 of 32 words read; holes [?]en, ruina[r], [u], rovi[n]are: 0.875, read in part. Whole excerpt, clear included, not the measure: 80/84 = 0.952."
    }
   ],
   "key_file": "key.json"

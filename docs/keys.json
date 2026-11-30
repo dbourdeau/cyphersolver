@@ -5577,6 +5577,105 @@
    "year": 1651,
    "found": 1983,
    "note": "Syllable grid and key sheet left with his unpublished typescript decipherment in AD Dordogne, 2 E 1841/18; summary in BSHAP CX (1983). Transcribed and frozen here as K2 (targets/conde1651/key.tsv); not reproduced as an image."
+  },
+  {
+   "id": "k-cardona1478",
+   "label": "Cardona to John II of Aragon · 1478",
+   "year": 1478,
+   "kind": "rebuilt here",
+   "note": "The glosses leave parts of the Catalan unstated. Andrew Beling’s AI-assisted reconstruction took the lower lines, L10–L17, as its starting point. It paired recurring cipher signs with the glosses there and used the surrounding clear Catalan to constrain the values. The original plan had reversed the roles of the two passages. After the lead reader recognized Camarasa in the lower lines, a timestamped amendment assigned the upper nine lines to the test."
+  },
+  {
+   "id": "k-spinelli1512",
+   "label": "Spinelli to Pedro de Urrea · 1512",
+   "year": 1512,
+   "kind": "rebuilt here",
+   "note": "One letter helps read the other. Andrew Beling’s AI-assisted reconstruction used the interlinear glosses in letter B to assign values to the signs. The lead reader had already seen A’s glosses and briefly tried values there. Those values were discarded. After amending the plan, the team froze the key built from B and tested it against four glossed blocks in A."
+  },
+  {
+   "id": "k-pandolfini1482",
+   "label": "Pandolfini to Lorenzo de’ Medici · 1483",
+   "year": 1483,
+   "kind": "rebuilt here",
+   "note": "The March dispatch includes 18 passages in clear Italian. Gemini 4 Carbon and its worker agents, contributed through @tttzqw, used them alongside repetitions across both ciphertexts to recover the shared key. Some signs can represent two letters. Even when context suggests which one fits, the sign alone cannot settle it."
+  },
+  {
+   "id": "k-sfondrati1583",
+   "label": "Terranova to Paolo Sfondrati · 1583",
+   "year": 1583,
+   "kind": "rebuilt here",
+   "note": "The recovery began with selected passages in Vault MSS 771. A search seeded with one proposed letter value, followed by manual refinement, recovered a syllabary and signs for short words. Clear passages in the dispatches supplied context after the search. Gemini 4 Carbon and its worker agents contributed the work through @tttzqw."
+  },
+  {
+   "id": "k-ornelas1914",
+   "label": "Ornelas to González Garza · 1914",
+   "year": 1914,
+   "kind": "archive key",
+   "note": "The surviving typed card bears no heading, date or owner’s name. It was filed elsewhere in the same fonds. Andrew Beling’s AI-assisted study applied Daniel Jalkut’s transcription of the card unchanged. A separate transcription agreed on all 100 cells."
+  },
+  {
+   "id": "k-vb-schieber-i-376-kz2208",
+   "label": "Verkehrsbuch Schieber I setting 376, K.Z. 2208",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver",
+   "year": 1914,
+   "note": "Message slider positions recovered from the submarine crib in the adjacent forwarding draft and the published group 65873."
+  },
+  {
+   "id": "k-tsnsj479",
+   "label": "Isḥāq the Jew's sign alphabet for Judaeo-Arabic (T-S NS J479)",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": null,
+   "note": "22 invented signs for the Hebrew letters, read from the scribe's own unlabelled alphabet rows and the frequent short words; variant signs for tav, resh, het and tsade; dots for the Arabic letters without a Hebrew equivalent. A. Elbaum had mapped the signs first (unpublished)."
+  },
+  {
+   "id": "k-fenian1885",
+   "label": "Fenian letter No. II number alphabet, 1885: one shifted alphabet over 60-85 (A = 77, J = 60)",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with AI agents (Claude)",
+   "year": 1885,
+   "note": "Two-digit numbers for letters, letter n written 60 + (n + 16) mod 26. Recovered from the ciphertext with the crib IRISH WORLD (x-y-x repeat); checked on WOLFE TONE, CANADA, RUS-A and OUR NAT-E L-D; 0 of 5,000 random keys and shuffles reach it (targets/fenian1885letter2/key/KEY.tsv)."
+  },
+  {
+   "id": "k-lombard1944",
+   "label": "Lombard radio message of 23 June 1944: double transposition, K1 of 29 columns (Albertelli's poem key) and K2 of 31 columns, recovered by Brice Dudout",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1944,
+   "note": "Recovered by a pre-registered known-plaintext search against the decipherment of the time (32 letters held out: 0.938 against at most 0.469 for random keys). K1 is exactly the column order of NATURE COULEURS LE LE COUCHER TOUT, the poem key printed by Albertelli (as cited by Thomas); K2's keyword is not identified."
+  },
+  {
+   "id": "k-vocbatavia-a",
+   "label": "VOC Batavia number cipher, system A (KEY_v2), 1623-1643: rebuilt from the 1634 glosses",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with AI agents (Claude)",
+   "year": 1634,
+   "note": "Homophonic numbers 1 to about 74; 47 values from the glossed cipher words of the 20 Feb 1634 letter (NA 1.04.02 inv. 1108) and 13 set from the 1623 context, agreeing with the 1623 margin decipherment. Frozen 25 Nov 2026 and applied unchanged to the 1640 postscript (9/11) and the 1643 letter (59/86 groups); 0 of 5,000 shuffles (targets/vocbatavia/key/KEY_v2.tsv)."
+  },
+  {
+   "id": "k-vocbatavia-b",
+   "label": "VOC Batavia mixed letter cipher, system B (KEY_B_v1), 1640-1643: values from contemporary glosses",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with AI agents (Claude)",
+   "year": 1643,
+   "note": "Letters and numbers each standing for a plain letter, for names, places and goods; Roman numerals XXI and IV as code words. Built only from the interlinear glosses of 1640 and 1643; no held-out test passed (LC_KEY_v1 5/13 on the 1640 letter words) (targets/vocbatavia/key/KEY_B_v1.tsv)."
+  },
+  {
+   "id": "k-dieguez1914",
+   "label": "Diéguez telegram of July 1914: 3 x 10 grid of two-figure groups with -ción = 121, rebuilt by Andrew Beling from the clear copy",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1914,
+   "note": "Units figure gives the column and tens figure the row of a 3 x 10 grid, two tens figures per row; rebuilt from the clear copy of the time CMXV.35.3433.2-2 and by a blind second reader (same grid except 40/49/50/59); not tested on any other text; key partial."
+  },
+  {
+   "id": "k-ercole1544-wainut",
+   "label": "Ercole Gonzaga's cipher, 1544: letter signs with figure groups for doubles, words and names, table rebuilt by WAINUT from the contemporary decipherments on cc. 104r and 107r-v",
+   "kind": "rebuilt here",
+   "by": "WAINUT; extended by Andrew Aymeloglu",
+   "year": 1544,
+   "note": "Built by aligning c. 103r with the decipherment on c. 104r, frozen (key_frozen.tsv), tested blind on c. 109r against c. 107 (86.0% letter agreement against a shuffled-table maximum of 40.5%); Andrew Aymeloglu added code values from the register Barb. lat. 5792 (aymeloglu/key.tsv)."
   }
  ],
  "links": [
@@ -9065,6 +9164,84 @@
    "target": "conde1651",
    "how": "read unchanged",
    "note": "frozen K2 passed its held-out test on P1370688 (0.869 against a best control of 0.293, after a '?' step declared after the run; 0.792 without it); 478 of 788 cipher words sure over the five letters"
+  },
+  {
+   "key": "k-cardona1478",
+   "target": "cardona1478",
+   "how": "rebuilt from",
+   "note": "67 of 103 cipher words"
+  },
+  {
+   "key": "k-spinelli1512",
+   "target": "spinelli1512",
+   "how": "rebuilt from",
+   "note": "62/83 and 70/81 cipher words"
+  },
+  {
+   "key": "k-pandolfini1482",
+   "target": "pandolfini1482",
+   "how": "rebuilt from",
+   "note": "213 of 441 cipher words"
+  },
+  {
+   "key": "k-sfondrati1583",
+   "target": "sfondrati1583",
+   "how": "rebuilt from",
+   "note": "1,400 of 1,964 cipher words"
+  },
+  {
+   "key": "k-ornelas1914",
+   "target": "ornelas1914",
+   "how": "read unchanged",
+   "note": "23 of 24 cipher words"
+  },
+  {
+   "key": "k-vb-schieber-i-376-kz2208",
+   "target": "kz2208",
+   "how": "rebuilt from",
+   "note": "Setting 376 gives 65873 from 67683. The Admiralty Staff decipherment supplies the full text."
+  },
+  {
+   "key": "k-tsnsj479",
+   "target": "tsnsj479",
+   "how": "rebuilt from",
+   "note": "recovered from the folio's alphabet rows and frequent words, confirmed by Burda verses 1-2"
+  },
+  {
+   "key": "k-fenian1885",
+   "target": "fenian1885letter2",
+   "how": "rebuilt from",
+   "note": "recovered from the ciphertext alone; gives the letters of 67 of 71 pairs"
+  },
+  {
+   "key": "k-lombard1944",
+   "target": "lombard1944",
+   "how": "rebuilt from",
+   "note": "both keys recovered here from the 1944 decipherment; K1 equals Albertelli's printed poem key"
+  },
+  {
+   "key": "k-vocbatavia-a",
+   "target": "vocbatavia",
+   "how": "rebuilt from",
+   "note": "rebuilt from the 1634 glosses and the 1623 context; deciphers 53 of 54 cipher words of 1623 and the system-A words of 1640 and 1643"
+  },
+  {
+   "key": "k-vocbatavia-b",
+   "target": "vocbatavia",
+   "how": "partial",
+   "note": "gloss values only; the B words count as holes"
+  },
+  {
+   "key": "k-dieguez1914",
+   "target": "dieguez1914",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear copy filed beside the telegram; 19 of 33 cipher words read"
+  },
+  {
+   "key": "k-ercole1544-wainut",
+   "target": "ercole1544",
+   "how": "rebuilt from",
+   "note": "table from the July 1544 pairs applied unchanged to the letters of 4 May 1544 and 9 January 1544 and to catalogue 1554"
   }
  ],
  "sources": [
@@ -10581,6 +10758,54 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ljs51corpus"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cardona1478"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-spinelli1512"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-pandolfini1482"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sfondrati1583"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vb-schieber-i-376-kz2208"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-tsnsj479"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-fenian1885"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lombard1944"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vocbatavia-a"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vocbatavia-b"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-dieguez1914"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ercole1544-wainut"
   }
  ],
  "unlinked": {
@@ -10681,7 +10906,8 @@
   "waldeck1744": "not deciphered: no key known; a two-part nomenclator not rebuildable from one letter",
   "esterhazy1744": "not deciphered: no key known; only 176 groups of a code of about 2,000 values are online",
   "urquhart": "No cipher key: a rule-based word puzzle, read by applying the stated rule (see the write-up).",
-  "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried."
+  "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried.",
+  "tsk2423": "The source is Bohak’s printed key for this booklet."
  },
  "tried": [
   {
@@ -12058,6 +12284,11 @@
    "key": "k-ljs51-47r",
    "target": "ljs51f48r",
    "note": "same sign shapes, but the 47r key does not read the 48r block"
+  },
+  {
+   "key": "k-extra3-murguia1914",
+   "target": "dieguez1914",
+   "note": "Clave Extra 3 has the same layout but another key: it agrees on 0 of 28 shared groups"
   }
  ]
 }

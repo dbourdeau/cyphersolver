@@ -4,7 +4,7 @@ ASF Mediceo avanti il Principato LXXII, doc. 333 (c. 417r, pos. 837): Francesco 
 
 ## Status
 
-**Read: 29 cipher words, 28 certain, 1 probable, 0 restored, 0 unresolved = 100% read by sense.**
+**Read: 28 of 29 cipher words secure (96.6%), with one probable word. Including the probable word gives 29 of 29 by sense (100%).**
 
 The content is NOT new: 332 (c. 416, the clear copy of the letter to the Otto of the same day, the "allegata copia" that 333 mentions) gives the same news in clear, with shared words ("dalle bande di qua", "grandissima suspitione", "aspectando la resolutione di Roma"). The wording differs, so 332 is not a decipherment of 333: a new reading of the cipher, not new history.
 

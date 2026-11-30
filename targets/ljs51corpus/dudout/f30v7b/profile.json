@@ -1,0 +1,30 @@
+{
+ "target": "ljs51corpus",
+ "chain": "30v.7",
+ "contributors": [
+  {
+   "name": "dudout",
+   "role": "pre-registered free-decipherment test of chain 30v.7 (protocol, transcription A/B arbitration, solver, witnesses, calibration on 30r.4)"
+  }
+ ],
+ "status": "measured once: FAILURE (C3 convergence 0.33 < 0.70); no reading",
+ "freeze": {
+  "manifest": "verification/MANIFEST_v1.sha256",
+  "sha256": "0fd12f4b477161681491fb20a9f6d96636a6911f5ac261db1b34d275ab64a40c",
+  "frozen_utc": "2026-11-29T00:09:20Z",
+  "registry": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7247929520 (2026-11-29T00:10:41Z)"
+ },
+ "result": {
+  "file": "verification/RESULT_v1.json",
+  "measured_utc": "2026-11-29T00:10:59Z",
+  "C1": true,
+  "C2": true,
+  "C3": false,
+  "C4": true,
+  "best_score": -52.8947,
+  "witness_max": -70.8559,
+  "witness_sd": 5.19,
+  "z": 5.79,
+  "verdict": "FAILURE"
+ }
+}

@@ -1,4 +1,4 @@
-# Penn LJS 51: transcription and key rebuilding across the whole manuscript
+# Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)
 
 Status: read in part
 Outcome: read from existing decipherment (the compiler's own solutions, transcribed from the masters), with keys

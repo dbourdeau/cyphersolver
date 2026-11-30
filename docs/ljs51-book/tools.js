@@ -1,0 +1,668 @@
+// Reading and analysis tools around the 3D book (book.js stays the main view).
+// Reader (flat, zoomable spread), page grid, text panel, search, compare, a leaf held in the hand,
+// bookmarks, go to folio, keyboard help, and the state in the URL hash.
+// book.js publishes window.bookViewer and fires 'book-opening' whenever the opening changes.
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/OrbitControls.js';
+
+const B = window.bookViewer || await new Promise(r => addEventListener('book-ready', () => r(window.bookViewer), { once: true }));
+const $ = (sel, root = document) => root.querySelector(sel);
+const h = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else if (k === 'text') e.textContent = v;
+    else if (k === 'html') e.innerHTML = v;
+    else e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(k));
+  return e;
+};
+const isLJS = B.book === 'ljs51';
+const N = B.N, P = B.pages;
+const img = (id, size = 'detail') => `${B.BASE}${size}/${id}.jpg`;
+const lbl = p => p ? p.label.replace(/^fol\. /, 'f. ') : '';
+
+// ---- openings and pages -------------------------------------------------------------------------------
+// Opening c shows the back of leaf c-1 and the front of leaf c. LJS 51 reads right to left, so the
+// page read first (back of c-1) is on the right.
+function spread(c) {
+  const prev = c > 0 ? P[c - 1].back : null;
+  const next = c < N ? P[c].front : null;
+  return { first: prev, second: next, left: B.rtl ? next : prev, right: B.rtl ? prev : next };
+}
+const openingOf = new Map();
+P.forEach((p, i) => { openingOf.set(p.front.id, i); openingOf.set(p.back.id, i + 1); });
+const pageById = new Map();
+P.forEach(p => { pageById.set(p.front.id, p.front); pageById.set(p.back.id, p.back); });
+function openingLabel(c) {
+  const s = spread(c);
+  if (c === 0) return 'Closed · front cover';
+  if (c === N) return 'Closed · back cover';
+  return [s.first, s.second].filter(Boolean).map(lbl).join(' · ');
+}
+// "12r", "f. 12v", "fol. 3r", "o40" / "opening 40", a chain id "6r.11", or a bare folio number
+function resolve(q) {
+  q = q.trim().toLowerCase().replace(/^(fol\.?|f\.?|folio)\s*/, '');
+  let m;
+  if ((m = q.match(/^(?:o|opening)\s*(\d+)$/))) return Math.min(N, +m[1]);
+  if ((m = q.match(/^(\d+)\s*([rv])(?:\.(\d+))?$/))) {
+    const want = `fol. ${+m[1]}${m[2]}`;
+    for (const [id, p] of pageById) if (p.label.toLowerCase() === want) return openingOf.get(id);
+  }
+  if ((m = q.match(/^(\d+)$/))) {
+    for (const [id, p] of pageById) if (p.label.toLowerCase() === `fol. ${+m[1]}r`) return openingOf.get(id);
+    return Math.min(N, +m[1]);
+  }
+  for (const [id, p] of pageById) if (p.label.toLowerCase().includes(q)) return openingOf.get(id);
+  return null;
+}
+
+// ---- data (LJS 51 only; each file is fetched the first time a tool needs it) ---------------------------
+const cache = {};
+const data = name => cache[name] ??= fetch(new URL(name, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+const hue = id => { let x = 0; for (const ch of id) x = (x * 31 + ch.charCodeAt(0)) % 360; return x; };
+
+// ---- state in the hash: #o=40&v=reader&b=12&t=1&s=1 ---------------------------------------------------
+const state = { view: null, b: null, text: false, signs: false };
+function writeHash() {
+  const q = new URLSearchParams();
+  q.set('o', B.current);
+  if (state.view) q.set('v', state.view);
+  if (state.view === 'compare' && state.b != null) q.set('b', state.b);
+  if (state.text) q.set('t', 1);
+  if (state.signs) q.set('s', 1);
+  history.replaceState(null, '', '#' + q);
+}
+
+// ---- styles -----------------------------------------------------------------------------------------------
+document.head.append(h('style', { text: `
+  #toolrow { margin-top:8px; flex-wrap:wrap; gap:6px; }
+  #toolrow button { font-size:12.5px; padding:4px 9px; }
+  #toolrow button[aria-pressed=true] { color:#1d160d; background:var(--accent); border-color:var(--accent); }
+  body.embed #toolrow { display:none; }
+  .ov { position:fixed; inset:0; z-index:50; background:#0e0c0a; color:var(--ink); display:flex; flex-direction:column; }
+  .ov[hidden], .drawer[hidden] { display:none; }
+  @media (min-width:900px) { body.text-open .ov { right:min(440px,94vw); } }
+  .ov-head { display:flex; align-items:center; gap:10px; padding:10px 14px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .ov-head h2 { margin:0; font-size:15px; font-weight:600; margin-right:auto; }
+  .ov-head .sub { margin:0; }
+  .ov-body { flex:1; min-height:0; position:relative; overflow:hidden; }
+  .stage { position:absolute; inset:0; overflow:hidden; cursor:grab; touch-action:none; }
+  .stage.dragging { cursor:grabbing; }
+  .zoomer { position:absolute; left:0; top:0; transform-origin:0 0; display:flex; gap:6px; }
+  .pg { position:relative; background:#2a241d; box-shadow:0 4px 24px rgba(0,0,0,.5); }
+  .pg img { display:block; width:100%; height:100%; user-select:none; -webkit-user-drag:none; }
+  .pg .cap { position:absolute; bottom:-22px; left:0; right:0; text-align:center; font-size:12px; color:var(--dim); }
+  .pg.blank { background:transparent; box-shadow:none; }
+  .hl { position:absolute; border:2px solid hsla(var(--h),80%,62%,.9); background:hsla(var(--h),80%,55%,.10); border-radius:3px; cursor:pointer; }
+  .hl:hover, .hl.on { background:hsla(var(--h),80%,55%,.26); }
+  .hl .tag { position:absolute; top:-17px; right:0; font:11px/1.3 system-ui,sans-serif; padding:0 4px; border-radius:3px;
+    background:hsla(var(--h),70%,40%,.95); color:#fff; white-space:nowrap; }
+  .sg { position:absolute; border:1px solid rgba(255,214,120,.85); pointer-events:none; }
+  .tr { position:absolute; border:1px dashed rgba(170,210,255,.8); pointer-events:none; }
+  .compare { display:grid; grid-template-columns:1fr 1fr; height:100%; }
+  .compare > div { position:relative; display:flex; flex-direction:column; min-width:0; border-left:1px solid var(--line); }
+  .compare .ov-head { padding:6px 10px; }
+  .grid { position:absolute; inset:0; overflow:auto; padding:14px; display:grid; gap:14px 10px;
+    grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); align-content:start; }
+  .op { display:flex; gap:2px; flex-direction:${B.rtl ? 'row-reverse' : 'row'}; padding:5px; border-radius:6px; border:1px solid transparent;
+    cursor:pointer; position:relative; justify-content:center; background:rgba(239,230,212,.03); }
+  .op:hover { border-color:var(--line); } .op.cur { border-color:var(--accent); }
+  .op img { width:calc(50% - 1px); aspect-ratio:${B.aspect.toFixed(3)}; object-fit:cover; background:#2a241d; }
+  .op .n { position:absolute; left:6px; right:6px; bottom:-15px; font-size:11px; color:var(--dim); text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .op .badges { position:absolute; top:7px; left:7px; display:flex; gap:3px; }
+  .badge { font:10.5px/1.4 system-ui,sans-serif; padding:0 4px; border-radius:3px; background:rgba(20,17,14,.85); color:var(--ink); }
+  .badge.star { color:var(--accent); }
+  .drawer { position:fixed; top:0; right:0; bottom:0; width:min(440px,94vw); z-index:55; background:rgba(20,17,14,.97);
+    border-left:1px solid var(--line); display:flex; flex-direction:column; }
+  .drawer .ov-body { overflow:auto; padding:12px 16px 40px; }
+  .drawer h3 { font-size:14px; margin:18px 0 6px; color:var(--accent); font-weight:600; }
+  .chain { border:1px solid var(--line); border-left:4px solid hsl(var(--h),70%,55%); border-radius:6px; padding:8px 10px; margin:8px 0; }
+  .chain.on { background:rgba(239,230,212,.06); }
+  .chain .hd { display:flex; justify-content:space-between; gap:8px; font-size:13px; }
+  .chain .ar { font:19px/1.7 "Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif; direction:rtl; text-align:right; margin:6px 0; }
+  .chain .en { font-size:13.5px; white-space:pre-line; margin:6px 0; }
+  .chain .meta { font-size:12px; color:var(--dim); }
+  .chain table { border-collapse:collapse; font-size:12.5px; margin-top:4px; }
+  .chain td, .chain th { border-bottom:1px solid var(--line); padding:2px 8px 2px 0; text-align:left; }
+  .chain td.l { font-family:"Amiri","Noto Naskh Arabic",serif; font-size:16px; }
+  .bar-s { display:inline-block; height:8px; background:var(--accent); opacity:.7; vertical-align:middle; border-radius:2px; }
+  .modal { position:fixed; z-index:60; left:50%; top:12vh; transform:translateX(-50%); width:min(620px,94vw); max-height:76vh;
+    display:flex; flex-direction:column; background:rgba(20,17,14,.98); border:1px solid var(--line); border-radius:10px; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+  .modal[hidden] { display:none; }
+  .modal input { font:inherit; font-size:15px; color:var(--ink); background:rgba(239,230,212,.06); border:1px solid var(--line);
+    border-radius:7px; padding:8px 10px; width:100%; }
+  .modal .ov-body { overflow:auto; padding:6px 14px 14px; }
+  .res { display:block; width:100%; text-align:left; white-space:normal; margin:5px 0; padding:7px 9px; }
+  .res b { color:var(--accent); font-weight:600; } .res mark { background:rgba(217,166,90,.35); color:inherit; }
+  .res .ar { direction:rtl; font-family:"Amiri","Noto Naskh Arabic",serif; font-size:16px; }
+  kbd { font:12px system-ui,sans-serif; border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; }
+  .keys { display:grid; grid-template-columns:auto 1fr; gap:6px 14px; font-size:13.5px; padding:6px 2px; }
+  #leafCanvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  .muted { color:var(--dim); font-size:12.5px; }
+` }));
+
+// ---- toolbar ------------------------------------------------------------------------------------------------
+const toolrow = h('div', { class: 'row', id: 'toolrow', role: 'toolbar', 'aria-label': 'Reading tools' });
+const tools = {};
+function tool(id, label, key, title, fn, available = true) {
+  if (!available) return;
+  const b = h('button', { type: 'button', id: 'tool-' + id, title: `${title} (${key})`, 'aria-keyshortcuts': key, onclick: fn }, label);
+  toolrow.append(b); tools[id] = b;
+}
+$('#bar').append(toolrow);
+
+// ---- overlay helpers ------------------------------------------------------------------------------------------
+const stack = [];   // open overlays, the top one closes on Esc
+function open(el, onClose) { el.hidden = false; stack.push({ el, onClose }); }
+function close(el) {
+  const k = stack.findIndex(s => s.el === el);
+  if (k < 0) return;
+  const [s] = stack.splice(k, 1); el.hidden = true; s.onClose?.();
+}
+function overlay(title) {
+  const el = h('section', { class: 'ov', hidden: true, role: 'dialog', 'aria-label': title });
+  const head = h('div', { class: 'ov-head' }, h('h2', { text: title }));
+  const body = h('div', { class: 'ov-body' });
+  head.append(h('button', { type: 'button', title: 'Close (Esc)', onclick: () => close(el) }, 'Close'));
+  el.append(head, body); document.body.append(el);
+  return { el, head, body };
+}
+function press(id, on) { tools[id]?.setAttribute('aria-pressed', String(!!on)); }
+
+// ---- the flat spread (reader and compare) ------------------------------------------------------------------
+// A stage holds one spread, zoomed with the wheel, + − 0 or pinch, and panned by dragging.
+class Spread {
+  constructor(host, { onChain } = {}) {
+    this.host = host; this.onChain = onChain;
+    this.stage = h('div', { class: 'stage' });
+    this.zoomer = h('div', { class: 'zoomer' });
+    this.stage.append(this.zoomer); host.append(this.stage);
+    this.z = 1; this.x = 0; this.y = 0; this.c = -1;
+    this.stage.addEventListener('wheel', e => { e.preventDefault(); this.zoomAt(e.deltaY < 0 ? 1.15 : 1 / 1.15, e); }, { passive: false });
+    const pts = new Map(); let last = null, pinch = null;
+    this.stage.addEventListener('pointerdown', e => {
+      if (e.target.closest('.hl')) return;
+      this.stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, e); last = e; this.stage.classList.add('dragging');
+    });
+    this.stage.addEventListener('pointermove', e => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, e);
+      if (pts.size === 2) {
+        const [a, b] = [...pts.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+        if (pinch) this.zoomAt(d / pinch, { clientX: (a.clientX + b.clientX) / 2, clientY: (a.clientY + b.clientY) / 2 });
+        pinch = d; return;
+      }
+      this.x += e.clientX - last.clientX; this.y += e.clientY - last.clientY; last = e; this.apply();
+    });
+    const up = e => { pts.delete(e.pointerId); pinch = null; last = [...pts.values()][0] || null; if (!pts.size) this.stage.classList.remove('dragging'); };
+    this.stage.addEventListener('pointerup', up); this.stage.addEventListener('pointercancel', up);
+    new ResizeObserver(() => this.fit()).observe(this.stage);
+  }
+  apply() { this.zoomer.style.transform = `translate(${this.x}px,${this.y}px) scale(${this.z})`; }
+  zoomAt(f, e) {
+    const r = this.stage.getBoundingClientRect();
+    const px = (e ? e.clientX - r.left : r.width / 2), py = (e ? e.clientY - r.top : r.height / 2);
+    const z = Math.max(this.base * .5, Math.min(this.base * 12, this.z * f));
+    this.x = px - (px - this.x) * z / this.z; this.y = py - (py - this.y) * z / this.z; this.z = z; this.apply();
+  }
+  fit() {
+    const r = this.stage.getBoundingClientRect(); if (!r.width) return;
+    const W = this.zoomer.offsetWidth, H = this.zoomer.offsetHeight + 28;
+    this.base = Math.min(r.width / W, r.height / H) * .96;
+    this.z = this.base; this.x = (r.width - W * this.z) / 2; this.y = (r.height - H * this.z) / 2 + 4; this.apply();
+  }
+  async show(c, { keepZoom = false } = {}) {
+    this.c = c;
+    const s = spread(c), aspect = B.aspect, PH = 1300, PW = Math.round(PH * aspect);
+    this.zoomer.replaceChildren(...[s.left, s.right].map(p => {
+      if (!p) return h('div', { class: 'pg blank', style: `width:${PW}px;height:${PH}px` });
+      const pg = h('div', { class: 'pg', style: `width:${PW}px;height:${PH}px`, 'data-id': p.id });
+      const im = h('img', { alt: p.label, src: img(p.id), draggable: 'false' });
+      im.onerror = () => { if (!im.dataset.fb) { im.dataset.fb = 1; im.src = img(p.id, 'pages'); } };
+      pg.append(im, h('div', { class: 'cap', text: lbl(p) }));
+      return pg;
+    }));
+    if (!keepZoom) this.fit();
+    if (isLJS) this.mark();
+  }
+  async mark() {
+    const [chains, signs, trans] = await Promise.all([data('chains.json'), data('signs.json'), data('translations.json')]);
+    for (const pg of this.zoomer.querySelectorAll('.pg[data-id]')) {
+      const id = pg.dataset.id, rows = signs[id] || [];
+      pg.querySelectorAll('.hl,.sg,.tr').forEach(e => e.remove());
+      const box = (b, cls, extra = {}) => h('div', Object.assign({ class: cls,
+        style: `left:${b[0] * 100}%;top:${b[1] * 100}%;width:${(b[2] - b[0]) * 100}%;height:${(b[3] - b[1]) * 100}%;${extra.style || ''}` }, extra.attrs || {}));
+      for (const ch of chains[id] || []) for (const [a, z] of ch.ranges) {
+        if (a == null) continue;
+        // the segmenter's cipher lines inside the chain's line range, one box per run of consecutive lines
+        // (the compiler's naskh between them is left out); all lines if the segmenter called none cipher
+        const inRange = rows.filter(r => r[0] >= a && r[0] <= z);
+        const ciph = inRange.filter(r => r[1] === 'cipher');
+        const lines = ciph.length ? ciph : inRange;
+        if (!lines.length) continue;
+        const runs = [];
+        for (const r of lines) { const run = runs[runs.length - 1]; if (run && r[0] - run[run.length - 1][0] === 1) run.push(r); else runs.push([r]); }
+        runs.forEach((run, k) => {
+          const u = [Math.min(...run.map(r => r[2][0])), Math.min(...run.map(r => r[2][1])),
+                     Math.max(...run.map(r => r[2][2])), Math.max(...run.map(r => r[2][3]))];
+          const el = box(u, 'hl', { style: `--h:${hue(ch.id)}`, attrs: { title: `${ch.id}, lines ${a}–${z}${ch.plaintext ? '' : ' · no plaintext'}`, 'data-chain': ch.id } });
+          if (!k) el.append(h('span', { class: 'tag', text: ch.id }));
+          el.onclick = e => { e.stopPropagation(); this.onChain?.(ch.id); };
+          pg.append(el);
+        });
+        if (state.signs) for (const r of lines) for (const sgn of r[3]) pg.append(box(sgn, 'sg'));
+      }
+      if (state.signs) for (const t of trans[id] || []) for (const r of t.regions || []) pg.append(box(r.box, 'tr'));
+    }
+    this.highlight(highlighted);
+  }
+  highlight(id) { this.zoomer.querySelectorAll('.hl').forEach(e => e.classList.toggle('on', e.dataset.chain === id)); }
+}
+let highlighted = null;
+
+// ---- reader ----------------------------------------------------------------------------------------------------
+const reader = overlay('Reader');
+const readerTitle = h('span', { class: 'sub' });
+const zoomBtns = [['−', 1 / 1.25, 'Zoom out (−)'], ['+', 1.25, 'Zoom in (+)']].map(([t, f, ti]) =>
+  h('button', { type: 'button', title: ti, onclick: () => readerSpread.zoomAt(f) }, t));
+const prevBtn = h('button', { type: 'button', onclick: () => B.backward() }, B.rtl ? 'Back →' : '← Back');
+const nextBtn = h('button', { type: 'button', onclick: () => B.forward() }, B.rtl ? '← Forward' : 'Forward →');
+const signsBtn = isLJS ? h('button', { type: 'button', title: 'Show the segmented signs and translated regions (S)', 'aria-pressed': 'false',
+  onclick: () => toggleSigns() }, 'Signs') : null;
+reader.head.firstChild.after(readerTitle);
+reader.head.lastChild.before(...(B.rtl ? [nextBtn, prevBtn] : [prevBtn, nextBtn]), ...zoomBtns,
+  h('button', { type: 'button', title: 'Fit (0)', onclick: () => readerSpread.fit() }, 'Fit'), signsBtn || '');
+const readerSpread = new Spread(reader.body, { onChain: id => { showText(true, id); } });
+function toggleReader(on = reader.el.hidden) {
+  if (on) { closeViews(); open(reader.el, () => { state.view = null; press('reader', false); writeHash(); }); state.view = 'reader'; press('reader', true); readerSpread.show(B.current); }
+  else close(reader.el);
+  writeHash();
+}
+function toggleSigns(on = !state.signs) {
+  state.signs = on; signsBtn?.setAttribute('aria-pressed', String(on));
+  readerSpread.mark(); if (!compare.el.hidden) { cmpA.mark(); cmpB.mark(); }
+  writeHash();
+}
+
+// ---- compare ---------------------------------------------------------------------------------------------------
+const compare = overlay('Compare two openings');
+const grid2 = h('div', { class: 'compare' });
+compare.body.append(grid2);
+function pane(name, getC, setC) {
+  const box = h('div');
+  const title = h('span', { class: 'sub' });
+  const input = h('input', { type: 'text', size: 8, placeholder: 'f. 12r', 'aria-label': `Go to, ${name}`,
+    style: 'font:inherit;font-size:12.5px;width:80px;padding:3px 6px;color:var(--ink);background:rgba(239,230,212,.06);border:1px solid var(--line);border-radius:6px' });
+  input.onkeydown = e => { if (e.key === 'Enter') { const c = resolve(input.value); if (c != null) setC(c); input.value = ''; } };
+  const back = h('button', { type: 'button', onclick: () => setC(Math.max(0, getC() - 1)) }, B.rtl ? '→' : '←');
+  const fwd = h('button', { type: 'button', onclick: () => setC(Math.min(N, getC() + 1)) }, B.rtl ? '←' : '→');
+  const head = h('div', { class: 'ov-head' }, h('h2', { text: name }), title, ...(B.rtl ? [fwd, back] : [back, fwd]), input);
+  const body = h('div', { class: 'ov-body' });
+  box.append(head, body); grid2.append(box);
+  const sp = new Spread(body, { onChain: id => showText(true, id) });
+  sp.title = title;
+  return sp;
+}
+const cmpA = pane('A · the book', () => B.current, c => B.goTo(c));
+const cmpB = pane('B', () => state.b ?? 0, c => { state.b = c; cmpB.show(c); cmpB.title.textContent = openingLabel(c); writeHash(); });
+compare.head.lastChild.before(h('button', { type: 'button', title: 'Swap A and B', onclick: () => {
+  const a = B.current; B.jump(state.b ?? 0); state.b = a; cmpB.show(a); cmpB.title.textContent = openingLabel(a); writeHash();
+} }, 'Swap'));
+function toggleCompare(on = compare.el.hidden) {
+  if (on) {
+    closeViews(); state.view = 'compare'; press('compare', true);
+    open(compare.el, () => { state.view = null; press('compare', false); writeHash(); });
+    if (state.b == null) state.b = Math.min(N, B.current + 1);
+    cmpA.show(B.current); cmpA.title.textContent = openingLabel(B.current);
+    cmpB.show(state.b); cmpB.title.textContent = openingLabel(state.b);
+  } else close(compare.el);
+  writeHash();
+}
+
+// ---- page grid -------------------------------------------------------------------------------------------------
+const pagesOv = overlay('Every opening');
+const filt = h('select', { 'aria-label': 'Show', style: 'font:inherit;font-size:12.5px;color:var(--ink);background:#1d1914;border:1px solid var(--line);border-radius:6px;padding:3px 6px' },
+  h('option', { value: 'all', text: 'All openings' }),
+  isLJS ? h('option', { value: 'cipher', text: 'Openings with cipher' }) : null,
+  isLJS ? h('option', { value: 'read', text: 'With a plaintext' }) : null,
+  h('option', { value: 'star', text: 'Bookmarked' }));
+pagesOv.head.lastChild.before(filt);
+const gridEl = h('div', { class: 'grid' });
+pagesOv.body.append(gridEl);
+filt.onchange = () => buildGrid();
+async function buildGrid() {
+  const chains = isLJS ? await data('chains.json') : {};
+  const marks = bookmarks();
+  gridEl.replaceChildren();
+  for (let c = 0; c <= N; c++) {
+    const s = spread(c), ids = [s.first, s.second].filter(Boolean).map(p => p.id);
+    const ch = ids.flatMap(id => chains[id] || []);
+    const f = filt.value;
+    if (f === 'cipher' && !ch.length) continue;
+    if (f === 'read' && !ch.some(x => x.plaintext)) continue;
+    if (f === 'star' && !marks[c]) continue;
+    const thumb = p => {
+      if (!p) return h('img', { alt: '', style: 'visibility:hidden' });
+      const im = h('img', { alt: p.label, loading: 'lazy', src: isLJS ? img(p.id, 'thumbs') : img(p.id, 'pages') });
+      return im;
+    };
+    const el = h('div', { class: 'op' + (c === B.current ? ' cur' : ''), tabindex: 0, role: 'button', title: openingLabel(c),
+      onclick: () => { close(pagesOv.el); B.jump(c); },
+      onkeydown: e => { if (e.key === 'Enter') { close(pagesOv.el); B.jump(c); } } },
+      thumb(s.first), thumb(s.second),
+      h('div', { class: 'n', text: `${c} · ${openingLabel(c)}` }),
+      h('div', { class: 'badges' }, marks[c] ? h('span', { class: 'badge star', text: '★' }) : null,
+        ch.length ? h('span', { class: 'badge', title: `${ch.length} cipher passage(s)`, text: `${ch.length} cipher` }) : null));
+    gridEl.append(el);
+  }
+  if (!gridEl.children.length) gridEl.append(h('p', { class: 'muted', text: 'Nothing to show for this filter.' }));
+  gridEl.querySelector('.cur')?.scrollIntoView({ block: 'center' });
+}
+function togglePages(on = pagesOv.el.hidden) {
+  if (on) { open(pagesOv.el, () => { press('pages', false); if (state.view === 'pages') state.view = null; writeHash(); }); press('pages', true); if (!state.view) state.view = 'pages'; buildGrid(); writeHash(); }
+  else close(pagesOv.el);
+}
+
+// ---- text panel ------------------------------------------------------------------------------------------------
+const drawer = h('aside', { class: 'drawer', hidden: true, 'aria-label': 'Text of the open pages' });
+const drawerBody = h('div', { class: 'ov-body' });
+drawer.append(h('div', { class: 'ov-head' }, h('h2', { text: 'Text of this opening' }),
+  h('button', { type: 'button', title: 'Close (T)', onclick: () => showText(false) }, 'Close')), drawerBody);
+document.body.append(drawer);
+async function fillText() {
+  if (drawer.hidden) return;
+  const [chains, trans] = await Promise.all([data('chains.json'), data('translations.json')]);
+  const s = spread(B.current);
+  drawerBody.replaceChildren();
+  for (const p of [s.first, s.second]) {
+    if (!p) continue;
+    drawerBody.append(h('h3', { text: p.label }));
+    const list = chains[p.id] || [], tr = (trans[p.id] || []).slice();
+    if (!list.length && !tr.length) drawerBody.append(h('p', { class: 'muted', text: 'No cipher recorded on this page.' }));
+    for (const ch of list) {
+      const t = tr.findIndex(x => x.href === ch.href);
+      const en = t >= 0 ? tr.splice(t, 1)[0] : null;
+      const max = Math.max(1, ...ch.key.map(k => +((k[1].match(/\((\d+)\)/) || [])[1] || 0)));
+      const card = h('div', { class: 'chain' + (ch.id === highlighted ? ' on' : ''), style: `--h:${hue(ch.id)}`, 'data-chain': ch.id },
+        h('div', { class: 'hd' }, h('b', { text: ch.id }), h('span', { class: 'meta', text: `lines ${ch.ranges.map(r => r[0] === r[1] ? r[0] : r.join('–')).join(', ')}${ch.signs ? ` · ≈${ch.signs} signs` : ''}` })),
+        ch.plaintext ? h('div', { class: 'ar', lang: 'ar', text: ch.plaintext }) : h('p', { class: 'muted', text: 'No plaintext recorded.' }),
+        en ? h('div', { class: 'en', lang: 'en', text: en.text }) : null,
+        en?.status ? h('div', { class: 'meta', text: en.status + ' · AI translation, draft' }) : en ? h('div', { class: 'meta', text: 'AI translation, draft' }) : null,
+        h('div', { class: 'meta', text: [ch.certainty && `certainty ${ch.certainty}`, ch.answered && `compiler's answer: ${ch.answered}`].filter(Boolean).join(' · ') }),
+        ch.style ? h('details', { class: 'meta' }, h('summary', { text: 'Script' }), h('p', { text: ch.style })) : null,
+        ch.key.length ? h('details', {}, h('summary', { class: 'meta', text: `Key, by eye (${ch.key.length} signs)` }),
+          h('table', {}, h('tr', {}, h('th', { text: 'sign' }), h('th', { text: 'letter' }), h('th', { text: 'count' })),
+            ...ch.key.map(([sg, let_, st]) => {
+              const n = +((let_.match(/\((\d+)\)/) || [])[1] || 0), l = let_.replace(/\s*\(\d+\)/, '');
+              return h('tr', { title: st }, h('td', { text: sg }), h('td', { class: 'l', lang: 'ar', text: l }),
+                h('td', {}, h('span', { class: 'bar-s', style: `width:${Math.round(60 * n / max)}px` }), ` ${n || ''}`));
+            }))) : null,
+        ch.href ? h('a', { href: ch.href, class: 'meta' }, 'Write-up →') : null);
+      card.onmouseenter = () => { highlighted = ch.id; readerSpread.highlight(ch.id); };
+      drawerBody.append(card);
+    }
+    for (const en of tr) drawerBody.append(h('div', { class: 'chain', style: '--h:210' },
+      h('div', { class: 'hd' }, h('b', { text: en.lines })), h('div', { class: 'en', text: en.text }),
+      en.href ? h('a', { href: en.href, class: 'meta' }, 'Write-up →') : null));
+  }
+  drawerBody.querySelector('.chain.on')?.scrollIntoView({ block: 'nearest' });
+}
+function showText(on = drawer.hidden, chain = null) {
+  if (chain) { highlighted = chain; readerSpread.highlight(chain); cmpA.highlight(chain); cmpB.highlight(chain); }
+  state.text = on; drawer.hidden = !on; press('text', on); document.body.classList.toggle('text-open', on);
+  if (on) fillText();
+  writeHash();
+}
+
+// ---- search ----------------------------------------------------------------------------------------------------
+const searchBox = h('section', { class: 'modal', hidden: true, role: 'dialog', 'aria-label': 'Search the book' });
+const q = h('input', { type: 'search', placeholder: isLJS ? 'Search folios, chains, Arabic plaintext, English…' : 'Search folios…', 'aria-label': 'Search' });
+const results = h('div', { class: 'ov-body', role: 'list' });
+searchBox.append(h('div', { class: 'ov-head' }, q), results);
+document.body.append(searchBox);
+const norm = s => (s || '').toLowerCase().normalize('NFKD').replace(/[̀-ًͯ-ٰٟـ]/g, '')
+  .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[ʿʾ'’]/g, '');
+let index = null;
+async function buildIndex() {
+  const items = [];
+  for (const [id, p] of pageById) items.push({ c: openingOf.get(id), title: p.label, text: '', kind: 'page' });
+  if (isLJS) {
+    const [chains, trans] = await Promise.all([data('chains.json'), data('translations.json')]);
+    const seen = new Set();
+    for (const [id, list] of Object.entries(chains)) for (const ch of list) {
+      if (seen.has(ch.id)) continue; seen.add(ch.id);
+      items.push({ c: openingOf.get(id), chain: ch.id, title: `${ch.id} · ${pageById.get(id)?.label || ''}`, text: ch.plaintext || '', ar: true, extra: ch.style || '', kind: 'chain' });
+    }
+    for (const [id, list] of Object.entries(trans)) for (const t of list)
+      items.push({ c: openingOf.get(id), title: `${t.lines}`, text: t.text, kind: 'english', chain: (Object.values(chains).flat().find(ch => ch.href === t.href) || {}).id });
+  }
+  for (const it of items) it.n = norm([it.title, it.text, it.extra].join(' '));
+  return items;
+}
+function snippet(text, terms) {
+  const n = norm(text); let at = -1;
+  for (const t of terms) { at = n.indexOf(t); if (at >= 0) break; }
+  if (at < 0) return text.slice(0, 140);
+  const a = Math.max(0, at - 60);
+  return (a ? '…' : '') + text.slice(a, at + 100) + (at + 100 < text.length ? '…' : '');
+}
+async function runSearch() {
+  index ??= await buildIndex();
+  const terms = norm(q.value).split(/\s+/).filter(Boolean);
+  results.replaceChildren();
+  if (!terms.length) { results.append(h('p', { class: 'muted', text: 'Try “12v”, “6r.11”, a word of the Arabic plaintext, or an English word.' })); return; }
+  const hits = index.filter(it => terms.every(t => it.n.includes(t))).slice(0, 80);
+  if (!hits.length) results.append(h('p', { class: 'muted', text: 'No match.' }));
+  for (const it of hits) {
+    const snip = it.text ? snippet(it.text, terms) : '';
+    results.append(h('button', { type: 'button', class: 'res', role: 'listitem', onclick: () => {
+      closeSearch(); if (it.c != null) B.jump(it.c); if (it.chain && isLJS) showText(true, it.chain);
+    } }, h('b', { text: it.title }), h('span', { class: 'muted', text: ` · ${it.kind}` }),
+      snip ? h('div', { class: it.ar ? 'ar' : '', lang: it.ar ? 'ar' : 'en', text: snip }) : null));
+  }
+}
+q.oninput = runSearch;
+q.onkeydown = e => { if (e.key === 'Enter') results.querySelector('.res')?.click(); };
+function openSearch() { open(searchBox, () => press('search', false)); press('search', true); q.focus(); q.select(); runSearch(); }
+function closeSearch() { close(searchBox); }
+
+// ---- go to ------------------------------------------------------------------------------------------------------
+const gotoBox = h('section', { class: 'modal', hidden: true, role: 'dialog', 'aria-label': 'Go to a folio' });
+const gq = h('input', { type: 'text', placeholder: isLJS ? 'Folio (12r, 12v), opening (o40) or chain (6r.11)' : 'Folio (12r, 12v) or opening (o40)', 'aria-label': 'Go to' });
+const gmsg = h('p', { class: 'muted', style: 'margin:6px 14px 12px' });
+gotoBox.append(h('div', { class: 'ov-head' }, gq), gmsg);
+document.body.append(gotoBox);
+gq.onkeydown = async e => {
+  if (e.key !== 'Enter') return;
+  let c = resolve(gq.value);
+  if (c == null && isLJS) {   // a chain id
+    const chains = await data('chains.json'), want = gq.value.trim().toLowerCase();
+    for (const [id, list] of Object.entries(chains)) if (list.some(ch => ch.id.toLowerCase() === want)) { c = openingOf.get(id); showText(true, list.find(ch => ch.id.toLowerCase() === want).id); break; }
+  }
+  if (c == null) { gmsg.textContent = `No folio or chain “${gq.value}”.`; return; }
+  close(gotoBox); B.goTo(c);
+};
+function openGoto() { gmsg.textContent = ''; open(gotoBox); gq.value = ''; gq.focus(); }
+
+// ---- bookmarks ----------------------------------------------------------------------------------------------------
+const BKEY = `book3d-bookmarks:${B.book}`;
+const bookmarks = () => { try { return JSON.parse(localStorage.getItem(BKEY)) || {}; } catch { return {}; } };
+function toggleBookmark() {
+  const m = bookmarks(), c = B.current;
+  if (m[c]) delete m[c]; else m[c] = { label: openingLabel(c), at: Date.now() };
+  try { localStorage.setItem(BKEY, JSON.stringify(m)); } catch {}
+  syncStar();
+}
+function syncStar() {
+  const on = !!bookmarks()[B.current];
+  if (tools.star) { tools.star.textContent = on ? '★' : '☆'; tools.star.setAttribute('aria-pressed', String(on)); tools.star.title = (on ? 'Remove the bookmark' : 'Bookmark this opening') + ' (B)'; }
+}
+
+// ---- the leaf in the hand ----------------------------------------------------------------------------------------
+// One leaf, lifted out of the book: drag to turn it over and look at both sides.
+const leafOv = overlay('Hold a leaf');
+const leafWhich = h('select', { 'aria-label': 'Which leaf', style: 'font:inherit;font-size:12.5px;color:var(--ink);background:#1d1914;border:1px solid var(--line);border-radius:6px;padding:3px 6px' });
+const leafInfo = h('span', { class: 'sub' });
+leafOv.head.firstChild.after(leafInfo);
+leafOv.head.lastChild.before(leafWhich, h('button', { type: 'button', title: 'Turn the leaf over (F)', onclick: () => flipLeaf() }, 'Turn over'));
+let leaf3 = null;
+function leafScene() {
+  if (leaf3) return leaf3;
+  const canvas = h('canvas', { id: 'leafCanvas' });
+  leafOv.body.append(canvas);
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(2, devicePixelRatio));
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, .01, 50);
+  camera.position.set(0, 0, 2.3);
+  scene.add(new THREE.AmbientLight(0xffffff, 1.6));
+  const sun = new THREE.DirectionalLight(0xfff2dd, 1.6); sun.position.set(1, 1.5, 2); scene.add(sun);
+  const back = new THREE.DirectionalLight(0xfff2dd, 1.2); back.position.set(-1, -.5, -2); scene.add(back);
+  const W = B.aspect;
+  const group = new THREE.Group(); scene.add(group);
+  // a little sag, so it reads as paper rather than a card; the back sheet is turned half round and
+  // bent to lie just behind the front one
+  const sag = x => .03 * Math.sin(Math.PI * (x / W + .5)) - .01 * (x / W + .5);
+  const sheet = z => {
+    const g = new THREE.PlaneGeometry(W, 1, 24, 32), pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) pos.setZ(i, z(pos.getX(i)));
+    g.computeVertexNormals(); return g;
+  };
+  const front = new THREE.Mesh(sheet(x => sag(x)), new THREE.MeshStandardMaterial({ roughness: .9 }));
+  const backM = new THREE.Mesh(sheet(x => -(sag(-x) - .0015)), new THREE.MeshStandardMaterial({ roughness: .9 }));
+  backM.rotation.y = Math.PI;
+  group.add(front, backM);
+  const controls = new OrbitControls(camera, canvas);
+  controls.enablePan = false; controls.minDistance = .6; controls.maxDistance = 4; controls.enableDamping = true;
+  const loader = new THREE.TextureLoader();
+  const tex = (id, cb) => loader.load(img(id), t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; cb(t); },
+    undefined, () => loader.load(img(id, 'pages'), t => { t.colorSpace = THREE.SRGBColorSpace; cb(t); }));
+  let flip = null;
+  function frame() {
+    if (leafOv.el.hidden) return;
+    requestAnimationFrame(frame);
+    const r = canvas.getBoundingClientRect();
+    if (canvas.width !== Math.round(r.width * renderer.getPixelRatio())) { renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix(); }
+    if (flip) { const k = Math.min(1, (performance.now() - flip.t0) / 700); group.rotation.y = flip.from + (flip.to - flip.from) * (1 - Math.pow(1 - k, 3)); if (k === 1) flip = null; }
+    controls.update(); renderer.render(scene, camera);
+  }
+  leaf3 = {
+    set(i) {
+      const L = P[i];
+      for (const [mesh, page] of [[front, L.front], [backM, L.back]]) {
+        mesh.material.map?.dispose(); mesh.material.map = null; mesh.material.color.set(0x8a7d68); mesh.material.needsUpdate = true;
+        tex(page.id, t => { mesh.material.map = t; mesh.material.color.set(0xffffff); mesh.material.needsUpdate = true; });
+      }
+      group.rotation.set(0, 0, 0);
+      leafInfo.textContent = `${lbl(L.front)} / ${lbl(L.back)} · drag to turn it, scroll to zoom`;
+    },
+    flip() { flip = { t0: performance.now(), from: group.rotation.y, to: Math.round(group.rotation.y / Math.PI + 1) * Math.PI }; },
+    start() { controls.reset(); frame(); },
+  };
+  return leaf3;
+}
+function flipLeaf() { leaf3?.flip(); }
+leafWhich.onchange = () => leafScene().set(+leafWhich.value);
+function toggleLeaf(on = leafOv.el.hidden) {
+  if (!on) return close(leafOv.el);
+  closeViews(); state.view = 'leaf'; press('leaf', true);
+  open(leafOv.el, () => { state.view = null; press('leaf', false); writeHash(); });
+  const c = B.current, opts = [];
+  if (c < N && !P[c].board) opts.push([c, `${B.rtl ? 'Left' : 'Right'}-hand leaf, ${lbl(P[c].front)} / ${lbl(P[c].back)}`]);
+  if (c > 0 && !P[c - 1].board) opts.push([c - 1, `${B.rtl ? 'Right' : 'Left'}-hand leaf, ${lbl(P[c - 1].front)} / ${lbl(P[c - 1].back)}`]);
+  if (!opts.length) opts.push([1, `${lbl(P[1].front)} / ${lbl(P[1].back)}`]);
+  leafWhich.replaceChildren(...opts.map(([v, t]) => h('option', { value: v, text: t })));
+  const s = leafScene(); s.set(opts[0][0]); s.start();
+  writeHash();
+}
+
+// ---- help --------------------------------------------------------------------------------------------------------
+const helpBox = h('section', { class: 'modal', hidden: true, role: 'dialog', 'aria-label': 'Keyboard shortcuts' });
+const keys = [
+  [B.rtl ? '← / →' : '→ / ←', 'turn forward / back (in the book, the reader and compare A)'],
+  ['Home / End', 'close the book on its front / back cover'],
+  ['R', 'reader: the open spread flat, zoomable (+ − 0, wheel, pinch, drag)'],
+  ['O', 'every opening as thumbnails'],
+  isLJS && ['T', 'text of the open pages: plaintext, translation, key'],
+  isLJS && ['S', 'show the segmented signs in the reader'],
+  ['/', 'search' + (isLJS ? ' folios, chains, Arabic and English' : ' folios')],
+  ['G', 'go to a folio' + (isLJS ? ', opening or chain' : ' or opening')],
+  ['C', 'compare two openings side by side'],
+  ['L', 'hold a leaf and turn it over (F flips it)'],
+  ['B', 'bookmark this opening (bookmarks: O, then the filter)'],
+  ['?', 'this list'], ['Esc', 'close the top panel'],
+].filter(Boolean);
+helpBox.append(h('div', { class: 'ov-head' }, h('h2', { text: 'Keys' }), h('button', { type: 'button', onclick: () => close(helpBox) }, 'Close')),
+  h('div', { class: 'ov-body' }, h('div', { class: 'keys' }, ...keys.flatMap(([k, t]) => [h('div', {}, ...k.split(' / ').flatMap((x, i) => [i ? ' / ' : '', h('kbd', { text: x })])), h('div', { text: t })])),
+    h('p', { class: 'muted', text: 'The state is kept in the address (#o=opening&v=view…), so a link opens the same view. Bookmarks stay in this browser.' }),
+    isLJS ? h('p', { class: 'muted', text: 'The coloured boxes in the reader are the line ranges recorded for each cipher chain, drawn on the lines an automatic segmenter found there; it sometimes takes a line of the compiler’s naskh for cipher. Plaintexts and keys are the corpus records (keys by eye); English translations are AI drafts.' }) : null));
+document.body.append(helpBox);
+function toggleHelp() { if (helpBox.hidden) open(helpBox); else close(helpBox); }
+
+// ---- buttons, keys, sync -------------------------------------------------------------------------------------------
+function closeViews() { for (const el of [reader.el, compare.el, leafOv.el]) if (!el.hidden) close(el); }
+tool('reader', 'Reader', 'R', 'Read the open spread flat and zoom in', () => toggleReader());
+tool('pages', 'Pages', 'O', 'Every opening as thumbnails', () => togglePages());
+tool('text', 'Text', 'T', 'Plaintext, translation and key of the open pages', () => showText(), isLJS);
+tool('search', 'Search', '/', 'Search the book', () => openSearch());
+tool('goto', 'Go to', 'G', 'Go to a folio', () => openGoto());
+tool('compare', 'Compare', 'C', 'Two openings side by side', () => toggleCompare());
+tool('leaf', 'Hold leaf', 'L', 'Lift a leaf out and turn it over', () => toggleLeaf());
+tool('star', '☆', 'B', 'Bookmark this opening', () => toggleBookmark());
+tool('help', '?', '?', 'Keyboard shortcuts', () => toggleHelp());
+syncStar();
+
+addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const typing = e.target.closest?.('input, textarea, select, [contenteditable]');
+  if (e.key === 'Escape' && stack.length) { close(stack[stack.length - 1].el); e.preventDefault(); return; }
+  if (typing) return;
+  if (document.getElementById('fly')?.getAttribute('aria-pressed') === 'true' && !stack.length && /^[wasdqec ]$/i.test(e.key)) return;   // fly mode's movement keys (C and S are also Compare and Signs)
+  const top = stack[stack.length - 1]?.el;
+  const modalOpen = top && (top === searchBox || top === gotoBox || top === helpBox || top === pagesOv.el);
+  if (modalOpen && e.key.startsWith('Arrow')) { e.preventDefault(); return; }   // don't turn pages behind a list
+  const k = e.key;
+  const act = {
+    r: () => toggleReader(), R: () => toggleReader(), o: () => togglePages(), O: () => togglePages(),
+    '/': () => openSearch(), g: () => openGoto(), G: () => openGoto(), c: () => toggleCompare(), C: () => toggleCompare(),
+    l: () => toggleLeaf(), L: () => toggleLeaf(), f: () => flipLeaf(), F: () => flipLeaf(),
+    b: () => toggleBookmark(), B: () => toggleBookmark(), '?': () => toggleHelp(),
+    ...(isLJS ? { t: () => showText(), T: () => showText(), s: () => toggleSigns(), S: () => toggleSigns() } : {}),
+  }[k];
+  if (act) { act(); e.preventDefault(); return; }
+  if (!reader.el.hidden && ['+', '=', '-', '0'].includes(k)) {
+    if (k === '0') readerSpread.fit(); else readerSpread.zoomAt(k === '-' ? 1 / 1.25 : 1.25);
+    e.preventDefault();
+  }
+}, true);
+
+addEventListener('book-opening', e => {
+  const c = e.detail;
+  if (!reader.el.hidden && readerSpread.c !== c) { readerSpread.show(c, { keepZoom: false }); }
+  readerTitle.textContent = openingLabel(c);
+  if (!compare.el.hidden && cmpA.c !== c) { cmpA.show(c); cmpA.title.textContent = openingLabel(c); }
+  fillText(); syncStar(); writeHash();
+});
+readerTitle.textContent = openingLabel(B.current);
+
+// ---- restore from the hash ---------------------------------------------------------------------------------------
+{
+  const hq = new URLSearchParams(location.hash.slice(1));
+  const o = hq.get('o');
+  if (o != null && /^\d+$/.test(o) && +o !== B.current) B.jump(+o);
+  if (hq.get('b') != null) state.b = Math.max(0, Math.min(N, +hq.get('b') || 0));
+  if (hq.get('s') === '1' && isLJS) toggleSigns(true);
+  const v = hq.get('v');
+  if (v === 'reader') toggleReader(true);
+  else if (v === 'compare') toggleCompare(true);
+  else if (v === 'leaf') toggleLeaf(true);
+  else if (v === 'pages') togglePages(true);
+  if (hq.get('t') === '1' && isLJS) showText(true);
+  addEventListener('hashchange', () => {
+    const o2 = new URLSearchParams(location.hash.slice(1)).get('o');
+    if (o2 != null && +o2 !== B.current) B.jump(+o2);
+  });
+}

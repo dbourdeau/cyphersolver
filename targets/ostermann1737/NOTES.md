@@ -248,3 +248,11 @@ The checks were done with AI tools and no person checked each record by hand.
 - [unverified] Neither reading has been checked by a Russian reader or against the archive's decipherment (GAAO f. 394, op. 1 dop., d. 11). Credit for the first solution stays with Prizmic; the comparison corroborates both solutions.
 
 The checks were done with AI tools and no person checked each record by hand.
+
+## Blind human shape check of 28 Nov 2026 (issue #1061, Brice Dudout with Claude)
+
+Source: one of five plates, each showing only the framed sign and reference shapes with no reading or gloss and 3 hidden controls (all controls passed on all five plates). The selection rule and what each answer would change were hashed before the thumbnails were made; the answers are kept unedited with their SHA-256 (the hashes are with the contributor, not in the repo). The plates were made by Claude; the shape answers are by Brice Dudout. This only settles what the sign looks like. It is not a validation of a key, and whether to change a reading is the maintainers' decision, so the reading, key and counts below were NOT changed by this entry.
+
+- Result: the six 'о for е' slips (подтвержд... l.2, спе... l.3, случае l.6, имеешъ l.6 and l.13, перс... l.7) are **е** on the page, not о; all six signs were judged the same way. So these look like transcription errors (the S03/S04 minim count), not encipherer's slips, and the six words would read without any fault (+6 words of about 152 by our count; the issue says about 144).
+- Caution: the Wikimedia Commons image used is only 714 x 1021, so the signs are 10-15 px; no 'blurred' remark was made.
+- Open for the maintainers: whether to re-transcribe S03/S04 on those six signs and re-run the frozen decode (the frozen decode was not re-run). The target has no page yet.

@@ -1,0 +1,239 @@
+{
+ "seed": 1010,
+ "n_draws": 2000,
+ "min_shared_tokens": 3,
+ "primary_geometric_tokens": {
+  "MUT10": {
+   "n_chains": 9,
+   "delta": 0.02404272386283262,
+   "within": 0.07431457431457432,
+   "between": 0.0502718504517417,
+   "n_within_pairs": 33,
+   "n_between_pairs": 1353,
+   "null_mean": 0.00022974854525390447,
+   "null_max": 0.08240724456906885,
+   "p_one_sided": 0.05997001499250375,
+   "n_null": 2000
+  },
+  "JAWL": {
+   "n_chains": 7,
+   "delta": -0.0057265579480031276,
+   "within": 0.04470238095238095,
+   "between": 0.05042893890038408,
+   "n_within_pairs": 20,
+   "n_between_pairs": 1143,
+   "null_mean": -9.672050621088802e-05,
+   "null_max": 0.08035748931624068,
+   "p_one_sided": 0.5932033983008496,
+   "n_null": 2000
+  },
+  "ALAI": {
+   "n_chains": 9,
+   "delta": -0.007765831830279284,
+   "within": 0.04117414847883598,
+   "between": 0.04893998030911526,
+   "n_within_pairs": 32,
+   "n_between_pairs": 1381,
+   "null_mean": 0.00022974854525390447,
+   "null_max": 0.08240724456906885,
+   "p_one_sided": 0.6966516741629185,
+   "n_null": 2000
+  },
+  "COMP2ALAI": {
+   "n_chains": 9,
+   "delta": -0.0022063992693071993,
+   "within": 0.05149343711843712,
+   "between": 0.05369983638774432,
+   "n_within_pairs": 28,
+   "n_between_pairs": 1325,
+   "null_mean": 0.00022974854525390447,
+   "null_max": 0.08240724456906885,
+   "p_one_sided": 0.5397301349325337,
+   "n_null": 2000
+  },
+  "NUR": {
+   "n_chains": 3,
+   "delta": -0.038155838300069064,
+   "within": 0.013333333333333334,
+   "between": 0.0514891716334024,
+   "n_within_pairs": 3,
+   "n_between_pairs": 481,
+   "null_mean": 0.0007750873204144542,
+   "null_max": 0.6052411156514839,
+   "p_one_sided": 0.7463512833417212,
+   "n_null": 1986
+  },
+  "ALL_GROUPS": {
+   "n_chains": 37,
+   "delta": 0.009712222133693202,
+   "within": 0.05298118587989278,
+   "between": 0.043268963746199575,
+   "n_within_pairs": 116,
+   "n_between_pairs": 484,
+   "null_mean": 0.00016021292609694904,
+   "null_max": 0.026858346686672058,
+   "p_one_sided": 0.0879560219890055,
+   "n_null": 2000
+  },
+  "_pool": {
+   "n_chains": 182,
+   "n_scored_pairs": 14169
+  }
+ },
+ "secondary_with_letter_tokens": {
+  "MUT10": {
+   "n_chains": 9,
+   "delta": 0.021398003713915238,
+   "within": 0.07120811287477954,
+   "between": 0.049810109160864306,
+   "n_within_pairs": 33,
+   "n_between_pairs": 1381,
+   "null_mean": 0.00029318259968025024,
+   "null_max": 0.07081317727147105,
+   "p_one_sided": 0.07796101949025487,
+   "n_null": 2000
+  },
+  "JAWL": {
+   "n_chains": 7,
+   "delta": -0.0026633077113152603,
+   "within": 0.04838827838827839,
+   "between": 0.05105158609959365,
+   "n_within_pairs": 20,
+   "n_between_pairs": 1162,
+   "null_mean": 6.780140031300839e-06,
+   "null_max": 0.0919652368447785,
+   "p_one_sided": 0.5272363818090955,
+   "n_null": 2000
+  },
+  "ALAI": {
+   "n_chains": 9,
+   "delta": -0.008298296857094517,
+   "within": 0.04051390016233766,
+   "between": 0.04881219701943218,
+   "n_within_pairs": 32,
+   "n_between_pairs": 1397,
+   "null_mean": 0.00029318259968025024,
+   "null_max": 0.07081317727147105,
+   "p_one_sided": 0.7211394302848576,
+   "n_null": 2000
+  },
+  "COMP2ALAI": {
+   "n_chains": 9,
+   "delta": -0.0012872269117019525,
+   "within": 0.052591364574123195,
+   "between": 0.05387859148582515,
+   "n_within_pairs": 29,
+   "n_between_pairs": 1331,
+   "null_mean": 0.00029318259968025024,
+   "null_max": 0.07081317727147105,
+   "p_one_sided": 0.5152423788105946,
+   "n_null": 2000
+  },
+  "NUR": {
+   "n_chains": 3,
+   "delta": -0.038049488307527725,
+   "within": 0.013333333333333334,
+   "between": 0.05138282164086106,
+   "n_within_pairs": 3,
+   "n_between_pairs": 482,
+   "null_mean": 0.0013825535460806793,
+   "null_max": 0.603833476646713,
+   "p_one_sided": 0.7545180722891566,
+   "n_null": 1991
+  },
+  "ALL_GROUPS": {
+   "n_chains": 37,
+   "delta": 0.009846235167949205,
+   "within": 0.05281391171348436,
+   "between": 0.042967676545535155,
+   "n_within_pairs": 117,
+   "n_between_pairs": 486,
+   "null_mean": 0.00015325756411022995,
+   "null_max": 0.02717311817685298,
+   "p_one_sided": 0.079960019990005,
+   "n_null": 2000
+  },
+  "_pool": {
+   "n_chains": 182,
+   "n_scored_pairs": 14454
+  }
+ },
+ "secondary_pairs_at_least_10_pages_apart": {
+  "MUT10": {
+   "n_chains": 9,
+   "delta": 0.027485074389649693,
+   "within": 0.07684729064039408,
+   "between": 0.04936221625074439,
+   "n_within_pairs": 29,
+   "n_between_pairs": 1221,
+   "null_mean": 0.0003044938183134702,
+   "null_max": 0.07884798964691786,
+   "p_one_sided": 0.049475262368815595,
+   "n_null": 2000
+  },
+  "JAWL": {
+   "n_chains": 7,
+   "delta": -0.02158976361633267,
+   "within": 0.029365079365079365,
+   "between": 0.050954842981412035,
+   "n_within_pairs": 12,
+   "n_between_pairs": 1091,
+   "null_mean": -7.538468117475874e-05,
+   "null_max": 0.08887881249855156,
+   "p_one_sided": 0.8745627186406797,
+   "n_null": 2000
+  },
+  "ALAI": {
+   "n_chains": 9,
+   "delta": -0.013059604034158269,
+   "within": 0.03659698601662887,
+   "between": 0.04965659005078714,
+   "n_within_pairs": 28,
+   "n_between_pairs": 1245,
+   "null_mean": 0.0003044938183134702,
+   "null_max": 0.07884798964691786,
+   "p_one_sided": 0.8190904547726137,
+   "n_null": 2000
+  },
+  "COMP2ALAI": {
+   "n_chains": 9,
+   "delta": 0.006057133580563888,
+   "within": 0.060583721833721835,
+   "between": 0.05452658825315795,
+   "n_within_pairs": 22,
+   "n_between_pairs": 1199,
+   "null_mean": 0.0003044938183134702,
+   "null_max": 0.07884798964691786,
+   "p_one_sided": 0.32533733133433285,
+   "n_null": 2000
+  },
+  "NUR": {
+   "n_chains": 3,
+   "delta": null,
+   "within": null,
+   "between": null,
+   "n_within_pairs": 0,
+   "n_between_pairs": 0,
+   "null_mean": 0.00028151418042075604,
+   "null_max": 0.6066442093718526,
+   "p_one_sided": null,
+   "n_null": 1955
+  },
+  "ALL_GROUPS": {
+   "n_chains": 37,
+   "delta": 0.011033047188226203,
+   "within": 0.05426933922813044,
+   "between": 0.043236292039904235,
+   "n_within_pairs": 91,
+   "n_between_pairs": 438,
+   "null_mean": 0.00014693896176896077,
+   "null_max": 0.025882042727741097,
+   "p_one_sided": 0.08345827086456771,
+   "n_null": 2000
+  },
+  "_pool": {
+   "n_chains": 182,
+   "n_scored_pairs": 12869
+  }
+ }
+}

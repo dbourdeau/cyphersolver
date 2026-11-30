@@ -1,4 +1,4 @@
-// LJS 51 in 3D: a page-turnable model of the codex built from the OPenn photographs.
+// Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) in 3D: a page-turnable model of the codex built from the OPenn photographs.
 // An Arabic codex: the front cover has its spine on the right, unread leaves lie on the
 // left, and each leaf turns from left to right.
 //
@@ -10,25 +10,62 @@
 import * as THREE from 'three';
 import {createFlyControls} from './fly-controls.js';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
+import { addReadingTable } from './reading-table.js';
 
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
+const DESK = EMBED && params.has('desk');
+const MOGILA = !DESK && params.get('room') === 'mogila';
+// ?book=voynich reads Beinecke MS 408 instead of Penn LJS 51. It is a left-to-right codex, so the whole
+// model is mirrored (the pages that LJS 51 turns from left to right turn from right to left) and scaled to
+// its real size against the 18 cm LJS 51 unit.
+// ?book=<id> reads another book from the shelf: voynich/ or books/<id>/ (books/index.json lists them).
+const BOOK = /^[a-z0-9_-]{1,40}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
+const EXT = BOOK !== 'ljs51';                     // a book described by a config.json, not the built-in LJS 51
+const VOY = BOOK === 'voynich';
+const BASE = !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
+const config = EXT ? await (await fetch(BASE + 'config.json')).json() : null;
+const LTR = EXT && (config.direction ?? 'ltr') !== 'rtl';   // read left to right: the model is mirrored
+const S = EXT ? config.dims.heightMm / 180 : 1;
+// The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
+// x written to a mesh is multiplied by MX, and faces are drawn on the other side. (A negative scale on the
+// group would do the same, but it breaks the shadow pass.)
+const MX = LTR ? -1 : 1;
 if (EMBED) document.body.classList.add('embed');
-const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
-const cutMeshes = await (await fetch('leaf-meshes.json')).json();
-const spineImg = pages.pop();
-const N = pages.length / 2;                                // 112 leaves; 0 and N-1 are the boards
+if (DESK) document.body.classList.add('reading-desk');
+if (MOGILA) {
+  document.body.classList.add('mogila');
+  document.getElementById('gothicViewport').hidden = false;
+}
+const pages = await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
+const cutMeshes = await (await fetch(BASE + 'leaf-meshes.json')).json();
 const leaves = [];
-for (let k = 0; k < N; k++) leaves.push({ front: pages[2*k], back: pages[2*k+1] });
+let spineImg;
+if (EXT) {                                                 // one object per leaf, plus the spine photograph
+  for (const entry of pages) {
+    if (entry.spine) spineImg = entry.spine;
+    else leaves.push({ front: entry.front, back: entry.back, fold: entry.fold || null });
+  }
+} else {
+  spineImg = pages.pop();
+  for (let k = 0; k < pages.length / 2; k++) leaves.push({ front: pages[2*k], back: pages[2*k+1] });
+}
+const N = leaves.length;                                   // LJS 51: 112 leaves; 0 and N-1 are the boards
 
 // ---- dimensions (text-block height = 1) -------------------------------------------------
-const W = 124/180, H = 1;          // Penn's catalogue dimensions, in units of leaf height
-const BOARD_H = H;                 // the bound volume is 180 x 135 mm
-const BT = .020;                   // approximate board thickness from the end view at 9.95 s
-const PAGES_T = .108;              // thickness of the 110 paper leaves together
+const H = 1;
+const W = EXT ? config.dims.leafAspect : 124/180;   // Penn's catalogue dimensions, in units of leaf height
+const BOARD_H = EXT ? config.dims.coverToLeafHeight : H;   // the bound volume is 180 x 135 mm
+const BT = EXT ? config.dims.boardThickness : .020;   // approximate board thickness from the end view at 9.95 s
+const PAGES_T = EXT ? config.dims.pagesThickness : .108;   // thickness of the paper leaves together
 const D = PAGES_T / (N - 2);
 const NU = 48;                     // segments across a leaf
-const WB = 135/180;                 // board width
+// Which faces' photographs are flipped before they are drawn. LJS 51's versos are photographed with the
+// spine on the right, so only they need it. MS 408's photographs all have the spine on the left, and the
+// model is mirrored, so every leaf photograph is flipped back.
+const FLIP_FRONT = LTR, FLIP_BACK = true;
+const FLIP_BOARD_FRONT = false, FLIP_BOARD_BACK = false;   // the boards are placed mirrored, not drawn mirrored
+const WB = EXT ? W * config.dims.coverToLeafWidth : 135/180;   // board width
 const isBoard = i => i === 0 || i === N - 1;
 const th = leaves.map((_, i) => isBoard(i) ? BT : D);
 const pre = [0]; for (let i = 0; i < N; i++) pre.push(pre[i] + th[i]);   // pre[i] = sum th[0..i-1]
@@ -39,7 +76,7 @@ const sewing = th.map((width,i) => (pre[i]+width/2)/TOTAL);
 // Penn's collation. Folded sheets in each gathering share a sewing station.
 // The degree of bunching is inferred; the endleaves keep their own positions.
 let gatheringStart = 3;
-for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
+for (const count of EXT ? [] : [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
   const centre = (pre[gatheringStart]+pre[gatheringStart+count])/(2*TOTAL);
   for (let i=gatheringStart;i<gatheringStart+count;i++) sewing[i] += .42*(centre-sewing[i]);
   gatheringStart += count;
@@ -47,8 +84,9 @@ for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
 const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front board)
 
 // ---- renderer ------------------------------------------------------------------------------
-const host = document.getElementById('book3d') || document.body;
-const renderer = new THREE.WebGLRenderer({ antialias: true });
+const host = MOGILA ? document.getElementById('gothicViewport')
+  : document.getElementById('book3d') || document.body;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: params.has('dbg') });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -63,16 +101,17 @@ const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight ||
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x14110e);
-scene.fog = EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED ? 30 : 115);
+scene.fog = MOGILA ? null : EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
+const HOME_TARGET = HOME.target.clone().multiplyScalar(S);   // the model, not the room, is scaled
 
 scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
 const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
 sun.position.set(-1.2, 3.2, 1.6);
 sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048);
-Object.assign(sun.shadow.camera, { left: -1.7, right: 1.7, top: 1.7, bottom: -1.7, near: 0.5, far: 8 });
+Object.assign(sun.shadow.camera, { left: -1.7 * S, right: 1.7 * S, top: 1.7 * S, bottom: -1.7 * S, near: 0.5, far: 8 + 4 * S });
 sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.01;
 scene.add(sun);
 const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.5, -1); scene.add(fill);
@@ -83,7 +122,7 @@ const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.
 let roomBuffer, displayScene, displayCamera;
 let roomReady = Promise.resolve();
 const roomOffset = new THREE.Vector3();
-if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
+if (!EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_float')) {
   const gl = renderer.getContext();
   const samples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
   roomBuffer = new THREE.WebGLRenderTarget(1, 1, {
@@ -112,7 +151,23 @@ if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
   displayScene.add(screen);
 }
 
-if (EMBED) {
+if (MOGILA) {
+  const status = document.getElementById('room-load-status');
+  status.hidden = false;
+  const setting = document.getElementById('setting');
+  setting.querySelector('.setting-title').textContent = 'Kraków · Gothic Library at Mogiła Abbey';
+  setting.querySelector('#archive').hidden = true;
+  roomReady = import('./mogila/scene.js').then(({ furnishMogila }) =>
+    furnishMogila(scene, maxAniso)).then(() => {
+    status.hidden = true;
+    redraw = true;
+  }).catch(error => {
+    status.textContent = 'The Gothic library could not load. The book is still available.';
+    console.error(error);
+  });
+} else if (DESK) {
+  addReadingTable(scene, new THREE.MeshStandardMaterial({ color: 0x62412a, roughness: .88 }));
+} else if (EMBED) {
   const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
     new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
   table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
@@ -122,7 +177,9 @@ if (EMBED) {
   roomOffset.copy(libraryOffset);
   roomReady = furnishLibrary(scene, renderer, maxAniso);
 }
-const book = new THREE.Group(); scene.add(book);
+const root = new THREE.Group(); scene.add(root);
+root.scale.setScalar(S);
+const book = new THREE.Group(); root.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
 const loader = new THREE.TextureLoader();
@@ -152,19 +209,25 @@ function dropTexture(mat) {
 }
 function texturePriority(entry) {
   const L = entry.leaf;
-  if (!L) return 1;
-  if (L.exposed || moving(L)) return 0;
-  if (L.board) return current === 0 || current === N ? 0 : 2;
-  if (L.group.visible) return 2;
-  return 3 + Math.min(Math.abs(L.i - current), Math.abs(L.i - (requestedOpening ?? current)));
+  if (L) {
+    const facing = L.t === 0 ? L.frontMat : L.backMat;
+    const closedCover = L.board && (current === 0 && L.i === 0 || current === N && L.i === N - 1);
+    if (moving(L) || (entry.mat === facing && (L.exposed || closedCover))) return 0;
+  }
+  if (!L) return 2;
+  const distance = Math.abs(L.i - current);
+  const ahead = turnDirection && (turnDirection > 0 ? L.i >= current : L.i < current);
+  return 3 + (ahead ? distance / 2 : distance);
 }
 function serviceTextures() {
   const pending = [...texCache.values()]
     .filter(entry => entry.state === 'queued' || entry.state === 'decoded');
   pending.sort((a, b) => texturePriority(a) - texturePriority(b));
+  const turning = leaves.some(moving);
   let uploads = 0;
   for (const entry of pending) {
-    if (entry.state === 'decoded' && uploads < 2) {
+    if (entry.state === 'decoded' && uploads < 2 &&
+        (!turning || texturePriority(entry) <= 5)) {
       renderer.initTexture(entry.texture);
       entry.mat.map = entry.texture;
       entry.state = 'ready';
@@ -200,40 +263,43 @@ function serviceTextures() {
     }
   }
 }
-// Load master crops only after a spread settles at reading distance.
+// Load new master crops after settling, and keep loaded ones on exposed or turning leaves.
 const details = new Map();
 let detailView = 'off', detailTarget = 'off', detailSince = 0;
 function updateDetails(now) {
   const distance = camera.position.distanceTo(controls.target);
   const close = distance < 1.9 ||
     renderer.domElement.height / (2*Math.tan(camera.fov*Math.PI/360)*distance) > 1080;
-  const key = close && requestedOpening === null && !leaves.some(moving) ? current : 'off';
+  const key = close && !leaves.some(moving) ? current : 'off';
+  for (const [id, entry] of details) {
+    const { leaf, mat, base, texture } = entry;
+    if (close && (leaf.exposed || moving(leaf)) && (key !== 'off' || mat.map === texture)) continue;
+    if (mat.map === texture) {
+      mat.map = base;
+      redraw = true;
+    }
+    texture.dispose();
+    details.delete(id);
+  }
   if (key !== detailTarget) {
     detailTarget = key;
     detailSince = now;
     detailView = 'off';
-    for (const entry of details.values()) {
-      if (entry.mat.map === entry.texture) {
-        entry.mat.map = entry.base;
-        redraw = true;
-      }
-      entry.texture.dispose();
-    }
-    details.clear();
   }
   if (key === detailView || now - detailSince < 180) return;
   const faces = [[leaves[current], false], [leaves[current - 1], true]]
-    .filter(([L]) => L && L.i >= 3 && L.i <= 108)
+    .filter(([L]) => L && (EXT ? !L.board : L.i >= 3 && L.i <= 108))
     .map(([L, back]) => ({
+      leaf: L,
       id: (back ? L.back : L.front).id,
       mat: back ? L.backMat : L.frontMat,
     }));
   if (faces.some(({ mat }) => ['queued', 'loading', 'decoded'].includes(texCache.get(mat)?.state))) return;
   detailView = key;
-  for (const { id, mat } of faces) {
-    if (texCache.get(mat)?.state !== 'ready') continue;
-    const entry = { mat, base: mat.map };
-    const texture = loader.load(`detail/${id}.jpg`, async () => {
+  for (const { id, leaf, mat } of faces) {
+    if (details.has(id) || texCache.get(mat)?.state !== 'ready') continue;
+    const entry = { leaf, mat, base: mat.map };
+    const texture = loader.load(`${BASE}detail/${id}.jpg`, async () => {
       try { await texture.image.decode(); } catch { return; }
       if (details.get(id) === entry && entry.mat.map === entry.base) {
         entry.mat.map = texture;
@@ -250,7 +316,7 @@ function updateDetails(now) {
 // U follows physical leaf depth on every wall and rim, including during turns.
 function stackMaterial(right) {
   const mat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, toneMapped: false });
-  queueTexture(`stack-${right ? 'right' : 'left'}.jpg`, mat, { mirror: right, fallback: edgeMap });
+  queueTexture(`${BASE}stack-${right ? 'right' : 'left'}.jpg`, mat, { mirror: right, fallback: edgeMap });
   return mat;
 }
 const stackMats = [stackMaterial(false),stackMaterial(true)];
@@ -350,8 +416,8 @@ function fitPiles() {
 function makeCutGeometry(cut) {
   const g = new THREE.BufferGeometry(), frontUV = [], backUV = [];
   for (const [x, y, bx, by] of cut.vertices) {
-    frontUV.push(x / 450, 1 - y / 650);
-    backUV.push(bx / 450, 1 - by / 650);
+    frontUV.push(LTR ? 1 - x / 450 : x / 450, 1 - y / 650);
+    backUV.push(EXT && config.backUV === 'photo' ? 1 - bx / 450 : bx / 450, 1 - by / 650);
   }
   g.setIndex(cut.indices);
   g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(cut.vertices.length * 3), 3));
@@ -389,7 +455,8 @@ function makeLeafGeometry() {
   g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
   return g;
 }
-const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88, side,
+const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88,
+  side,
   polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: -1 });
 const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1);
 // Each visible sheet has a narrow fore-edge and head/tail, even where the
@@ -437,14 +504,14 @@ function shapeRim(L) {
   for (let k=0; k<ends.length; k+=2) {
     const v=ends[k], column=(1-uv.getX(v))*NU;
     const i=Math.min(NU-1,Math.floor(column)), f=column-i;
-    const x=src[3*v], y=src[3*v+1], z=src[3*v+2];
+    const x=MX*src[3*v], y=src[3*v+1], z=src[3*v+2];
     const dx=XS[i+1]-XS[i], dy=YS[i+1]-YS[i];
     const normal=(side ? D : -D)/Math.hypot(dx,dy);
-    dst[k*3]=x; dst[k*3+1]=y; dst[k*3+2]=z;
+    dst[k*3]=MX*x; dst[k*3+1]=y; dst[k*3+2]=z;
     // At the free edge the next sheet extends beyond this one. Leave that
     // photographed sliver exposed; only the head and tail follow the fan.
-    dst[k*3+3]=join && L.rim.userData.headTail[k/2]
-      ? lowerX[i]+f*(lowerX[i+1]-lowerX[i]) : x+dy*normal;
+    dst[k*3+3]=MX*(join && L.rim.userData.headTail[k/2]
+      ? lowerX[i]+f*(lowerX[i+1]-lowerX[i]) : x+dy*normal);
     dst[k*3+4]=join ? lowerY[i]+f*(lowerY[i+1]-lowerY[i]) : y-dx*normal;
     dst[k*3+5]=z;
   }
@@ -523,9 +590,111 @@ function shapePaper(L) {
       place(v, Math.max(0, Math.min(NU, (1-u)*NU)), z, sign * height * H / 650);
     }
   }
+  if (LTR) for (let v = 0; v < uv.length / 2; v++) p[3*v] = -p[3*v];
   L.geo.attributes.position.needsUpdate = true;
   L.geo.computeVertexNormals(); L.geo.computeBoundingSphere();
   shapeRim(L);
+  if (L.fx) shapeFold(L);
+}
+
+
+// ---- foldouts (MS 408) ------------------------------------------------------------------------------
+// Several leaves of MS 408 are sheets folded one or more times. Yale photographed them unfolded. The leaf
+// itself carries the panel that is sewn in (as in every other leaf); the other panels are flat sheets of their
+// own width, hinged on the sewn panel's fore-edge or head, or on each other (voynich/README.md lists the
+// structure and what is guessed). Folded, they lie under the leaf, out of sight; unfolded, they swing down
+// around the edge and lie on the table. The edges of the photographed sheets are cut out with a mask.
+const foldTextures = new Map();
+function foldTexture(file, linear = false) {
+  if (!foldTextures.has(file)) {
+    const t = loader.load(BASE + file, () => { redraw = true; });
+    t.anisotropy = maxAniso;
+    if (!linear) t.colorSpace = THREE.SRGBColorSpace;
+    foldTextures.set(file, t);
+  }
+  return foldTextures.get(file);
+}
+const foldSide = L => (L.t < .5 ? 0 : 1);
+const foldRect = (p, side) => side ? p.back : p.front;
+const hingedPanels = (L, side) => L.fold.panels.filter(p => p.hingeTo !== 'leaf' && foldRect(p, side));
+const canUnfold = L => !!(L.fx && hingedPanels(L, foldSide(L)).length);
+function makeFold(L) {
+  L.fx = { side: -1, u: 0, target: 0, nodes: [], root: new THREE.Group(), depth: 0, extent: 1 };
+  L.fx.root.visible = false;
+  L.group.add(L.fx.root);
+}
+// (re)build the panels for the side the leaf is lying on: 0 = front face up, 1 = back face up
+function buildFold(L, side) {
+  const F = L.fx, panels = L.fold.panels;
+  for (const g of F.root.children.slice()) { F.root.remove(g); g.traverse(o => o.geometry?.dispose()); }
+  F.nodes = []; F.side = side; F.depth = 0; F.extent = 1;
+  const wide = p => p.widthLeaf * W, tall = p => p.heightLeaf * H;
+  const groups = new Map();                       // panel index -> its hinge group
+  const anchoredLeft = new Set();
+  const leafIdx = panels.find(p => p.hingeTo === 'leaf')?.index ?? 0;   // the panel that is the leaf itself
+  const depth = new Map([[leafIdx, 0]]), reach = new Map([[leafIdx, 1]]);
+  for (const p of panels) {
+    if (p.hingeTo === 'leaf' || !foldRect(p, side)) continue;
+    const parent = panels[p.hingeTo], toLeaf = p.hingeTo === leafIdx;
+    if (!depth.has(p.hingeTo)) continue;                     // its parent has no picture on this side
+    const r = foldRect(p, side), mask = r.mask ? foldTexture(r.mask, true) : null;
+    const g = new THREE.PlaneGeometry(wide(p), tall(p));
+    const uv = g.attributes.uv, pos = g.attributes.position;
+    const headHinge = p.hingeEdge === 'head' || p.hingeEdge === 'tail';
+    for (let i = 0; i < pos.count; i++) {
+      const gx = pos.getX(i) / wide(p) + .5, gy = pos.getY(i) / tall(p) + .5;
+      uv.setXY(i, side ? r.u1 - gx * (r.u1 - r.u0) : r.u0 + gx * (r.u1 - r.u0), 1 - r.v1 + gy * (r.v1 - r.v0));
+      // lies in x'-z', hinged at x' = 0 (a head hinge: along z' = 0, extending towards -z'); the top of the
+      // picture is towards -z'
+      const x = gx * wide(p) - (headHinge && toLeaf ? wide(p) : 0);
+      const z = headHinge ? -gy * tall(p) : -pos.getY(i);
+      pos.setXYZ(i, x, 0, z);
+    }
+    g.computeVertexNormals();
+    const mat = new THREE.MeshStandardMaterial({ map: foldTexture(r.file), side: THREE.DoubleSide, roughness: .9,
+      alphaMap: mask, alphaTest: mask ? .5 : 0 });
+    const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true;
+    const grp = new THREE.Group(); grp.add(m);
+    const holder = toLeaf ? F.root : groups.get(p.hingeTo);
+    // hinge position in the parent's frame
+    if (headHinge) grp.position.set(0, 0, (p.hingeEdge === 'head' ? -1 : 1) * (toLeaf ? H : tall(parent)) / 2);
+    else grp.position.set(toLeaf || anchoredLeft.has(p.hingeTo) ? 0 : wide(parent), 0, 0);   // a head panel is cut back from the free edge, so its far edge is at 0
+    holder.add(grp);
+    groups.set(p.index, grp);
+    if (headHinge && toLeaf) anchoredLeft.add(p.index);
+    const d = (depth.get(p.hingeTo) ?? 0) + 1;
+    depth.set(p.index, d);
+    reach.set(p.index, (reach.get(p.hingeTo) ?? 1) + (headHinge ? 0 : p.widthLeaf));
+    F.nodes.push({ grp, p, depth: d, headHinge });
+    F.depth = Math.max(F.depth, d);
+    F.extent = Math.max(F.extent, reach.get(p.index));
+  }
+}
+function shapeFold(L) {
+  const F = L.fx;
+  if (F.u < .002 && F.target === 0) { F.root.visible = false; return; }
+  const side = foldSide(L);
+  if (F.side !== side) buildFold(L, side);
+  F.root.visible = true;
+  const x1 = XS[NU], y1 = YS[NU];
+  const phi = Math.atan2(y1 - YS[NU - 1], x1 - XS[NU - 1]);
+  const phiM = LTR ? Math.PI - phi : phi;            // direction of the free edge in the drawn (mirrored) frame
+  const cs = Math.cos(phiM) >= 0 ? 1 : -1;            // +1 while the edge points to the right on the screen
+  F.root.position.set(MX * x1, y1, 0);
+  F.root.rotation.z = phiM;
+  const D = Math.max(1, F.depth), drop = Math.asin(Math.min(.95, Math.max(0, (y1 - .0006) / W)));
+  for (const n of F.nodes) {
+    // the panels open one tier after another, nearest the sewn leaf first
+    const e = ease(Math.min(1, Math.max(0, F.u * D - (n.depth - 1))));
+    // folded: lying back under what it is hinged on (pi); unfolded: 0, the first tier sloping to the table
+    if (n.headHinge) {
+      n.grp.rotation.x = (n.p.hingeEdge === 'head' ? -1 : 1) * cs * (Math.PI * (1 - e) + (n.depth === 1 ? drop * e * .6 : 0));
+    } else {
+      const slope = n.depth === 1 ? drop : n.depth === 2 ? -drop : 0;
+      n.grp.rotation.z = -cs * (Math.PI * (1 - e) + slope * e);
+    }
+    n.grp.position.y = -.0004 * n.depth * (1 - e);
+  }
 }
 
 // ---- boards: rigid, hinged on the ends of the spine ---------------------------------------------------
@@ -534,13 +703,13 @@ function shapePaper(L) {
 function makeBoard(L) {
   const g = new THREE.Group(), bh = BOARD_H;
   const box = new THREE.Mesh(new THREE.BoxGeometry(WB, BT * 0.96, bh), boardEdgeMat);
-  box.position.set(-WB / 2, -BT / 2, 0); box.castShadow = box.receiveShadow = true;
+  box.position.set(-MX * WB / 2, -BT / 2, 0); box.castShadow = box.receiveShadow = true;
   const topG = new THREE.PlaneGeometry(WB, bh); topG.rotateX(-Math.PI / 2);
   const botG = new THREE.PlaneGeometry(WB, bh); botG.rotateZ(Math.PI); botG.rotateX(Math.PI / 2);
   L.frontMat = new THREE.MeshStandardMaterial({ roughness: 0.8 });
   L.backMat = new THREE.MeshStandardMaterial({ roughness: 0.85 });
   const top = new THREE.Mesh(topG, L.frontMat), bot = new THREE.Mesh(botG, L.backMat);
-  top.position.set(-WB / 2, 0.0004, 0); bot.position.set(-WB / 2, -BT - 0.0004, 0);
+  top.position.set(-MX * WB / 2, 0.0004, 0); bot.position.set(-MX * WB / 2, -BT - 0.0004, 0);
   top.receiveShadow = bot.receiveShadow = true;
   g.add(box, top, bot);
   L.pick = [box, top, bot];
@@ -555,9 +724,9 @@ function shapeBoard(L) {
   const yLeft = front ? TOTAL : 0, yRight = front ? 0 : TOTAL;
   const phiL = Math.PI - asinC((yLeft - end.y) / WB), phiR = asinC((yRight - end.y) / WB);
   const phi = phiL + (phiR - phiL) * L.t, r = phi - Math.PI;
-  if (front) L.group.position.set(end.x, end.y, 0);
-  else L.group.position.set(end.x - BT * Math.sin(r), end.y + BT * Math.cos(r), 0);
-  L.group.rotation.z = r;
+  if (front) L.group.position.set(MX * end.x, end.y, 0);
+  else L.group.position.set(MX * (end.x - BT * Math.sin(r)), end.y + BT * Math.cos(r), 0);
+  L.group.rotation.z = MX * r;
 }
 
 for (let i = 0; i < N; i++) {
@@ -565,8 +734,8 @@ for (let i = 0; i < N; i++) {
   Object.assign(L, { i, t: 0, dir: 1, anim: null, board: isBoard(i) });
   if (L.board) {
     L.group = makeBoard(L);
-    queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, fallback: boardMap });
-    queueTexture(`pages/${L.back.id}.jpg`, L.backMat, { leaf: L, fallback: boardMap });
+    queueTexture(`${BASE}pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, fallback: boardMap, mirror: FLIP_BOARD_FRONT });
+    queueTexture(`${BASE}pages/${L.back.id}.jpg`, L.backMat, { leaf: L, fallback: boardMap, mirror: FLIP_BOARD_BACK });
     L.shape = () => shapeBoard(L);
   } else {
     L.cut = cutMeshes[L.front.id];
@@ -579,15 +748,16 @@ for (let i = 0; i < N; i++) {
     L.wave = paperUndulation(L);
     L.rim = makeRim(L);
     L.group = new THREE.Group(); L.group.add(f, b, L.rim); L.group.visible = false;
+    if (L.fold) makeFold(L);
     L.shape = () => shapePaper(L);
   }
   book.add(L.group);
 }
 function dress(L) {
   if (L.dressed) return;
-  queueTexture(`pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0 });
-  queueTexture(`pages/${L.back.id}.jpg`, L.backMat, {
-    leaf: L, channel: L.cut ? 1 : 0, mirror: true,
+  queueTexture(`${BASE}pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0, mirror: FLIP_FRONT });
+  queueTexture(`${BASE}pages/${L.back.id}.jpg`, L.backMat, {
+    leaf: L, channel: L.cut ? 1 : 0, mirror: FLIP_BACK,
     wrap: L.cut ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping,
   });
   L.dressed = true;
@@ -601,7 +771,7 @@ function undress(L) {
 // ---- the two piles of resting leaves, as solids shaped like the fan of leaves ---------------------
 // Built from the leaves themselves: rows are sampled leaves, each following its own curve, so
 // the lines on the head, tail and fore-edge bend with the pages. v counts leaves (one line each).
-const plainMat = new THREE.MeshStandardMaterial({ color: 0x807668, roughness: 0.95, side: THREE.DoubleSide });
+const plainMat = new THREE.MeshStandardMaterial({ color: EXT ? 0xb3a07f : 0x807668, roughness: 0.95, side: THREE.DoubleSide });
 const ROWS = 20;
 const RX = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
 const RY = Array.from({ length: ROWS + 1 }, () => new Float32Array(NU + 1));
@@ -656,7 +826,7 @@ function setPile(m, top, bottom, t) {
   const z0 = -(H - 0.006) / 2, z1 = -z0;
   let p = 0, u = 0;
   const vertex = (r, j, z, v, edge = true) => {
-    pos[p++] = RX[r][j]; pos[p++] = RY[r][j]; pos[p++] = z;
+    pos[p++] = MX * RX[r][j]; pos[p++] = RY[r][j]; pos[p++] = z;
     uv[u++] = edge ? RV[r] : 0; uv[u++] = v;
   };
   for (let r = 0; r < rows; r++) for (let j = 0; j < NU; j++) for (const z of [z0, z1]) {
@@ -693,14 +863,14 @@ const spineGeo = (() => {
   return g;
 })();
 const spineMat = new THREE.MeshStandardMaterial({ roughness: 0.75, side: THREE.DoubleSide });
-queueTexture(`pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
+queueTexture(`${BASE}pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
 const spine = new THREE.Mesh(spineGeo, spineMat);
 spine.castShadow = true; spine.receiveShadow = true; book.add(spine);
 function shapeSpine() {
   const p = spineGeo.attributes.position.array, z = BOARD_H / 2, q = { x: 0, y: 0 };
   for (let i = 0; i <= NS; i++) {
     spinePoint(i / NS, q);
-    for (let j = 0; j < 2; j++) { const v = (i*2 + j) * 3; p[v] = q.x; p[v+1] = Math.max(q.y, 0.0003); p[v+2] = j === 0 ? -z : z; }
+    for (let j = 0; j < 2; j++) { const v = (i*2 + j) * 3; p[v] = MX * q.x; p[v+1] = Math.max(q.y, 0.0003); p[v+2] = j === 0 ? -z : z; }
   }
   spineGeo.attributes.position.needsUpdate = true;
   spineGeo.computeVertexNormals(); spineGeo.computeBoundingSphere();
@@ -711,7 +881,7 @@ const goal = L => L.anim ? L.anim.to : L.t;
 const moving = L => !!L.dragging || !!L.anim;
 const turnedCount = () => leaves.reduce((n, L) => n + (goal(L) > 0.5 ? 1 : 0), 0);
 let current = 0, lTop = null, rTop = null;
-let requestedOpening = null, scrubOpening = null, nextTurn = 0;
+let turnDirection = 0, refreshPending = false, jumpTimer = null;
 
 function refresh() {
   current = turnedCount();
@@ -738,8 +908,10 @@ function refresh() {
   rTop = reveal(1, N-2, -1);
   for (const L of leaves) {
     if (L.board) continue;
-    if (Math.abs(L.i - current) <= 3 || L.group.visible) dress(L);
-    else if (Math.abs(L.i - current) > 8) undress(L);
+    const distance = L.i - current;
+    const ahead = distance * turnDirection > 0;
+    if (Math.abs(distance) <= (ahead ? 8 : 5) || L.group.visible) dress(L);
+    else if (Math.abs(distance) > 8) undress(L);
   }
   updateUI();
 }
@@ -764,96 +936,175 @@ function reshapeAll() {
 }
 
 const ease = x => x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
-const RAPID_TURN_MS = 400;
-function turn(L, to, now, rapid) {
+function turn(L, to) {
+  foldAll();
   L.dir = to > L.t ? 1 : -1;
-  const duration = L.board ? 1150 : rapid ? RAPID_TURN_MS : 950;
-  L.anim = { from: L.t, to, start: now, dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
+  turnDirection = L.dir;
+  const duration = L.board ? 1150 : 950;
+  L.anim = { from: L.t, to, start: performance.now(), dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
+  refreshPending = true;
 }
-function forward() { goTo((requestedOpening ?? scrubOpening ?? current) + 1); }
-function backward() { goTo((requestedOpening ?? scrubOpening ?? current) - 1); }
+function turnAdjacent(to) {
+  if (drag) return;
+  const L = to === 1 ? leaves.find(L => goal(L) === 0) : leaves.findLast(L => goal(L) === 1);
+  if (L) turn(L, to);
+}
+function forward() { clearInterval(jumpTimer); turnAdjacent(1); }
+function backward() { clearInterval(jumpTimer); turnAdjacent(0); }
 function setOpening(c) {
-  requestedOpening = scrubOpening = null;
-  nextTurn = 0;
+  clearInterval(jumpTimer);
   for (const L of leaves) { L.anim = null; L.t = L.i < c ? 1 : 0; }
-  refresh(); dirty = true;
+  refresh();
+  refreshPending = false;
+  dirty = true;
 }
 function goTo(target) {
-  scrubOpening = null;
-  requestedOpening = Math.max(0, Math.min(N, target));
-}
-function advanceOpening(now) {
-  if (drag) return false;
-  if (scrubOpening !== null) {
-    if (scrubOpening !== current || leaves.some(moving)) setOpening(scrubOpening);
-    scrubOpening = null;
-    return false;
+  clearInterval(jumpTimer);
+  const diff = target - turnedCount();
+  if (Math.abs(diff) > 10) {
+    turnDirection = Math.sign(diff);
+    setOpening(target - turnDirection * 2);
   }
-  if (requestedOpening === null) return false;
-  const target = requestedOpening;
-  if (Math.abs(target - current) > 10) {
-    setOpening(target - Math.sign(target - current) * 2);
-    requestedOpening = target;
-  }
-  if (current === target) {
-    requestedOpening = null;
-    return false;
-  }
-  const L = leaves[target > current ? current : current - 1];
-  const active = leaves.filter(moving);
-  if (active.some(page => page.board && page !== L) ||
-      (!L.anim && (now < nextTurn || active.length >= 3 || (L.board && active.length)))) return false;
-  const to = target > current ? 1 : 0;
-  const rapid = active.length > 0 || Math.abs(target - current) > 1;
-  if (rapid && !L.board) for (const page of active) {
-    const a = page.anim;
-    // Keep the first slow turn ahead of the faster leaves that follow it.
-    if (page === L || a.to !== to || a.dur <= RAPID_TURN_MS) continue;
-    a.start = now - (now - a.start) * RAPID_TURN_MS / a.dur;
-    a.dur = RAPID_TURN_MS;
-  }
-  turn(L, to, now, rapid);
-  nextTurn = now + 130;
-  return true;
+  jumpTimer = setInterval(() => {
+    const c = turnedCount();
+    if (c === target) return clearInterval(jumpTimer);
+    turnAdjacent(c < target ? 1 : 0);
+  }, 110);
 }
 
 // ---- UI ------------------------------------------------------------------------------------------------
 const $ = id => document.getElementById(id);
+const foldLeaves = leaves.filter(L => L.fold);
+// the foldouts on the open spread: the leaf on the left page (back face up) and the one on the right (front up)
+const foldsOnSpread = () => [leaves[current], leaves[current - 1]].filter(L => L?.fx && !moving(L) && L.group.visible && canUnfold(L));
+let foldView = null;
+function foldCamera(open) {
+  const fo = foldsOnSpread().filter(L => L.fx.target);
+  if (open && fo.length && !foldView) {
+    const L = fo[0], K = Math.max(1, L.fx.extent - 1 + (L.fold.rows > 1 ? 1 : 0));
+    const sx = L.t < .5 ? -1 : 1;
+    const from = controls.target.clone();
+    const out = book.localToWorld(new THREE.Vector3(MX * sx * (W + K * W / 2), 0, 0));
+    foldView = { from, offset: camera.position.clone().sub(from), target: from.clone().lerp(out, .55), k: 1 + .5 * K };
+  } else if (!open && foldView) {
+    foldView.back = true;
+  }
+}
 const slider = $('slider'); slider.max = N;
+const otherRooms = $('otherRooms');
+let reportedOpening;
 function updateUI() {
   const c = current;
-  $('lblL').textContent = c < N ? `left: ${leaves[c].front.label}` : '';
-  $('lblR').textContent = c > 0 ? `right: ${leaves[c-1].back.label}` : '';
+  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${EXT ? `book=${BOOK}&` : ''}open=${c}`;
+  if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
+    reportedOpening = c;
+    window.parent.postMessage({ type: 'ljs51-opening', opening: c }, location.origin);
+  }
+  const nextPage = c < N ? leaves[c].front.label : '', prevPage = c > 0 ? leaves[c-1].back.label : '';
+  // LJS 51 is read right to left, so the page still to read is on the left; MS 408 is the other way round
+  $('lblL').textContent = LTR ? (prevPage && `left: ${prevPage}`) : (nextPage && `left: ${nextPage}`);
+  $('lblR').textContent = LTR ? (nextPage && `right: ${nextPage}`) : (prevPage && `right: ${prevPage}`);
   $('lblMid').textContent = c === 0 ? 'Closed · front cover' : c === N ? 'Closed · back cover' : `opening ${c} of ${N - 1}`;
   if (document.activeElement !== slider) slider.value = c;
   $('fwd').disabled = c >= N; $('back').disabled = c <= 0;
+  dispatchEvent(new CustomEvent('book-opening', { detail: c }));   // tools.js follows the opening
+  const unfold = $('unfold');
+  if (unfold) {
+    const fo = foldsOnSpread();
+    unfold.hidden = !fo.length;
+    unfold.textContent = fo.some(L => L.fx.target) ? 'Fold up' : 'Unfold';
+  }
+}
+if ($('unfold')) $('unfold').onclick = () => {
+  const fo = foldsOnSpread(), open = !fo.some(L => L.fx.target);
+  for (const L of fo) L.fx.target = open ? 1 : 0;
+  foldCamera(open); updateUI(); dirty = true;
+};
+function foldAll() {
+  let any = false;
+  for (const L of foldLeaves) if (L.fx.target) { L.fx.target = 0; any = true; }
+  if (any) { foldCamera(false); }
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
-slider.oninput = () => {
-  requestedOpening = null;
-  scrubOpening = +slider.value;
-};
+// ---- which book: the chooser in the header, and the book's own title and credit ----------------------
+const keepParams = u => { for (const k of ['room', 'embed', 'desk']) if (params.has(k)) u.searchParams.set(k, params.get(k)); return u; };
+const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href)).href;
+{
+  const here = $(VOY ? 'pickVoynich' : BOOK === 'ljs51' ? 'pickLjs51' : '');
+  here?.setAttribute('aria-current', 'true');
+  for (const id of ['pickLjs51', 'pickVoynich']) {   // keep the room and the opening when switching manuscript
+    const a = $(id); if (a) a.href = bookURL(id === 'pickVoynich' ? 'voynich' : 'ljs51');
+  }
+}
+const shelfList = fetch('books/index.json').then(r => r.ok ? r.json() : []).catch(() => []);
+shelfList.then(list => {   // every book on the shelf, as a plain list for keyboards and small screens
+  const nav = $('manuscripts');
+  if (!nav || !list.length) return;
+  const select = document.createElement('select');
+  select.id = 'bookChoice'; select.setAttribute('aria-label', 'Choose a book from the shelf');
+  for (const [kind, label] of [['solved', 'Read or explained'], ['unsolved', 'Unsolved']]) {
+    const group = document.createElement('optgroup'); group.label = label;
+    for (const b of list.filter(b => (b.kind || 'solved') === kind)) {
+      const o = document.createElement('option');
+      o.value = b.id; o.textContent = b.date ? `${b.shortTitle || b.title} (${b.date})` : (b.shortTitle || b.title);
+      o.selected = b.id === BOOK;
+      group.append(o);
+    }
+    if (group.children.length) select.append(group);
+  }
+  select.onchange = () => window.__shelf && wide && !referenceView ? window.__shelf.take(select.value) : location.assign(bookURL(select.value));
+  nav.replaceChildren('Read: ', select);
+});
+if (EXT && !VOY) {
+  document.title = `${config.title} in 3D`;
+  $('bookTitle').textContent = config.title;
+  const credit = $('bookCredit'); credit.textContent = '';
+  credit.append(`${config.kind === 'unsolved' ? 'Unsolved' : 'From the Cyphersolver write-up'} · images: ${config.credit}`);
+  if (config.slug || config.kind === 'unsolved') {
+    const a = document.createElement('a');
+    a.href = config.slug ? `../${config.slug}.html` : '../catalogue.html';
+    a.textContent = config.slug ? 'Read the write-up' : 'See the catalogue';
+    credit.append(' · ', a);
+  }
+  const note = $('placedNote'); if (note) note.textContent = `${config.shortTitle || config.title} is placed here for reading.`;
+}
+if (VOY) {
+  document.title = 'The Voynich Manuscript (Beinecke MS 408) in 3D';
+  $('keyHelp').textContent = 'Keys: → forward, ← back. Foldouts: the Unfold button.';
+  $('bookTitle').textContent = 'The Voynich Manuscript (Beinecke MS 408)';
+  $('bookCredit').innerHTML = `Undeciphered, written left to right · photographs: <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">Beinecke Rare Book &amp; Manuscript Library, Yale University</a> (public domain)`;
+  const note = $('placedNote'); if (note) note.textContent = 'MS 408 is placed here for reading.';
+}
+if (EXT) $('translation-toggle').hidden = true;      // the English overlay exists only for LJS 51
+if (LTR) {   // the button on the left goes back, the one on the right goes forward
+  if (!VOY) $('keyHelp').textContent = 'Keys: → forward, ← back.';
+  $('fwd').textContent = 'Forward →'; $('fwd').title = 'Turn the right page (→ key)';
+  $('back').textContent = '← Back'; $('back').title = 'Turn the left page back (← key)';
+  $('slider').before($('back')); $('slider').after($('fwd'));
+  $('slider').removeAttribute('dir');
+}
+slider.oninput = () => goTo(+slider.value);
 addEventListener('keydown', e => {
-  if (e.target === slider) return;
-  if (e.key === 'ArrowLeft') { forward(); e.preventDefault(); }
-  else if (e.key === 'ArrowRight') { backward(); e.preventDefault(); }
+  if (e.defaultPrevented || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+  if (e.key === (LTR ? 'ArrowRight' : 'ArrowLeft')) { forward(); e.preventDefault(); }
+  else if (e.key === (LTR ? 'ArrowLeft' : 'ArrowRight')) { backward(); e.preventDefault(); }
   else if (e.key === 'Home') { goTo(0); e.preventDefault(); }
   else if (e.key === 'End') { goTo(N); e.preventDefault(); }
 });
 
 // ---- pointer: drag a page to turn it, drag elsewhere to orbit -------------------------------------------
 const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
-const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05);
+const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.05 * S);
 let drag = null, dirty = true, fly = null;
 function setRay(e) {
   const r = renderer.domElement.getBoundingClientRect();
   ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ndc, camera);
 }
-const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? p.x - book.position.x : null; };
+const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? MX * book.worldToLocal(p).x : null; };
 const el = renderer.domElement;
 el.addEventListener('pointerdown', e => {
-  if (fly?.active || drag || e.button !== 0 || leaves.filter(moving).length >= 3) return;
+  if (fly?.active || drag || e.button !== 0) return;
   setRay(e);
   const meshes = leaves.filter(L => L.group.visible && !L.anim).flatMap(L => L.pick);
   const hit = ray.intersectObjects(meshes, false)[0];
@@ -862,9 +1113,9 @@ el.addEventListener('pointerdown', e => {
   if (x0 === null) return;
   const top = L.t === 0 ? leaves.find(l => goal(l) === 0) : [...leaves].reverse().find(l => goal(l) === 1);
   if (top !== L) return;                                   // only the top leaf of a pile can be lifted
-  requestedOpening = scrubOpening = null;
+  clearInterval(jumpTimer);
   drag = { L, x0, t0: L.t, sx: e.clientX, sy: e.clientY, moved: false, id: e.pointerId };
-  L.dragging = true; refresh(); dirty = true;
+  foldAll(); L.dragging = true; refresh(); dirty = true;
   el.setPointerCapture(e.pointerId);
   e.stopImmediatePropagation();
 }, true);
@@ -894,21 +1145,29 @@ controls.addEventListener('change', () => { redraw = true; });
 controls.enableDamping = true; controls.dampingFactor = 0.08;
 controls.minDistance = 0.5; controls.maxDistance = 5.5;
 controls.maxPolarAngle = Math.PI * 0.49;
-if (EMBED) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
+if (EMBED && !MOGILA) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
 // Positions, directions and fields of view follow the three archival benchmark cameras.
 const archivePoses = {
   saxon: {position:[31.585063,4.284184,-6.316863],forward:[-.167979,.104201,-.980268],up:[.027198,.994509,.101054],fov:50.035291},
   figure21b: {position:[16.689785,5.129003,13.569407],forward:[-.102351,.113019,-.988307],up:[.044022,.993066,.109004],fov:46.173834}
 };
-let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
-let wide = !EMBED && params.get('view') !== 'book';
+let referenceView = !EMBED && !MOGILA && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
+let wide = (!EMBED || DESK || MOGILA) && params.get('view') !== 'book';
+let translationEnabled = false;
+function fitEnglishSpread() {
+  const halfFov = Math.tan(camera.fov * Math.PI / 360);
+  const distance = Math.max(WB * 1.10 / (halfFov * camera.aspect), H * 1.46 / (2 * halfFov));
+  const tilt = 25 * Math.PI / 180;
+  controls.maxDistance = Math.max(controls.maxDistance, distance);
+  camera.position.set(0, Math.cos(tilt) * distance, Math.sin(tilt) * distance).add(controls.target);
+}
 function resetView() {
   fly?.stop();
   const reference=wide && referenceView;
   camera.up.set(reference ? -.00196 : 0, 1, 0).normalize();
   if(reference==='figure5'){const {w,h}=size();camera.setViewOffset(w,h,-w*.63/1046,-h*37.17/756,w,h);}
   else camera.clearViewOffset();
-  camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? 63 : 32;
+  camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? (MOGILA ? 67 : 63) : 32;
   controls.maxDistance = reference ? 26 : wide ? 9.1 : 5.5;
   controls.maxPolarAngle = Math.PI * (wide ? .52 : .49);
   camera.updateProjectionMatrix();
@@ -921,17 +1180,27 @@ function resetView() {
     camera.fov=pose.fov;camera.updateProjectionMatrix();
   } else if(reference){
     camera.position.set(7.1,3.75,3.2).add(roomOffset);controls.target.set(7.1,3.75,-20.4).add(roomOffset);
+  } else if (wide && MOGILA) {
+    controls.maxDistance = 24;
+    camera.position.set(2.6, 5.6, 16.5);
+    controls.target.set(0, 4.6, -1.8);
+  } else if (wide && DESK) {
+    const distance = Math.max(1, .88 / camera.aspect);
+    controls.maxDistance = Math.max(controls.maxDistance, 6 * distance * S);
+    camera.position.set(2.1, 2.5, 2.8).multiplyScalar(distance * S);
+    controls.target.set(0, -.4, 0);
   } else if (wide) {
     camera.position.set(1.3,2.8,6.9);
     controls.target.set(0,.85,0);
   } else {
-    camera.position.copy(HOME.pos);
-    controls.target.copy(HOME.target);
+    camera.position.copy(HOME.pos).multiplyScalar(S);
+    controls.target.copy(HOME_TARGET);
+    if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
-  if(wide && !reference)fly?.start();
+  if(wide && !reference && !MOGILA)fly?.start();
   $('setting').hidden=!wide;
-  $('libraryView').textContent = wide ? 'Read book' : 'Library view';
+  $('libraryView').textContent = wide ? 'Read book' : DESK ? 'Table view' : 'Library view';
 }
 for(const button of document.querySelectorAll('[data-angle]')){
   button.onclick=()=>{
@@ -940,7 +1209,7 @@ for(const button of document.querySelectorAll('[data-angle]')){
   };
 }
 $('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
-if(!EMBED && $('fly')){
+if((!EMBED || MOGILA) && $('fly')){
   fly=createFlyControls({camera,element:el,controls,button:$('fly'),hints:$('flyHints'),
     onEnter:()=>{
       if(!wide){wide=true;referenceView=false;resetView();}
@@ -958,16 +1227,272 @@ function resize() {
   if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
+  if (MOGILA && camera.aspect < .67) HOME.pos.multiplyScalar(.67 / camera.aspect);
   redraw = true;
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+window.__b = { THREE, scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+
+// ---- English overlay -------------------------------------------------------------------------
+const translationToggle = $('translation-toggle');
+const translationNotice = $('translation-notice');
+const translationStatus = $('translation-status');
+const translationText = $('translation-text');
+const translationTextures = new Map();
+const inkMaterials = new Map();
+const TRANSLATION_LIMIT = 12;
+let translationPromise, translationData, translationFailed = false;
+let translatedSpread = -1;
+
+translationToggle.onclick = () => {
+  translationEnabled = !translationEnabled;
+  translationToggle.setAttribute('aria-pressed', String(translationEnabled));
+  translationNotice.hidden = translationText.hidden = !translationEnabled;
+  translationStatus.hidden = true;
+  redraw = true;
+  if (!translationEnabled) {
+    for (const uniforms of inkMaterials.values()) {
+      uniforms.show.value = false;
+      uniforms.map.value = null;
+    }
+    inkMaterials.clear();
+    return;
+  }
+  if (wide) {
+    wide = false;
+    referenceView = null;
+    resetView();
+  } else if (camera.position.distanceToSquared(HOME.pos) < 1e-6 * S) {
+    fitEnglishSpread();
+  }
+  if (!translationPromise) {
+    translationFailed = false;
+    const url = new URL('translations.json', import.meta.url);
+    url.search = new URL(import.meta.url).search;
+    translationPromise = fetch(url).then(response => {
+      if (!response.ok) throw new Error('Unable to load translations');
+      return response.json();
+    }).then(data => {
+      translationData = data;
+      redraw = true;
+    }).catch(() => {
+      translationPromise = null;
+      translationFailed = true;
+      redraw = true;
+    });
+  }
+};
+
+function wrapTranslation(ctx, text, width) {
+  const lines = [];
+  for (const paragraph of text.split(/\n\s*\n|\s+\/\s+|\n(?=\s*(?:[-]\s|\d+[.]\s))/)) {
+    let line = '';
+    for (const word of paragraph.trim().split(/\s+/)) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > width) {
+        lines.push(line);
+        line = word;
+      } else line = next;
+    }
+    if (line) lines.push(line);
+  }
+  return lines;
+}
+
+function paintTranslation(entries) {
+  const canvas = document.createElement('canvas');
+  canvas.width = 900;
+  canvas.height = 1300;
+  const ctx = canvas.getContext('2d');
+  ctx.textBaseline = 'top';
+  for (const { text, status, regions } of entries) for (const { box, paper } of regions) {
+    const x = box[0] * canvas.width, y = box[1] * canvas.height;
+    const width = (box[2] - box[0]) * canvas.width, height = (box[3] - box[1]) * canvas.height;
+    if (width < 12 || height < 10) continue;
+    const padding = Math.min(13, height * .12, width * .055);
+    const start = Math.max(x + padding, canvas.width * .055);
+    const available = Math.min(x + width - padding, canvas.width * .945) - start;
+    if (available <= 0) continue;
+    const words = status ? `[${status}] ${text}` : text;
+    const leading = 1.12;
+    let minSize = 4, maxSize = 60;
+    while (minSize < maxSize) {
+      const size = Math.ceil((minSize + maxSize) / 2);
+      ctx.font = `${size}px Georgia, serif`;
+      const fits = wrapTranslation(ctx, words, available).length * size * leading <= height - padding * 2;
+      if (fits) minSize = size;
+      else maxSize = size - 1;
+    }
+    const fontSize = minSize;
+    ctx.font = `${fontSize}px Georgia, serif`;
+    const lines = wrapTranslation(ctx, words, available);
+    ctx.save();
+    const tone = paper.map(channel => Math.round(channel + (255 - channel) * .13)).join(', ');
+    ctx.fillStyle = `rgba(${tone}, .97)`;
+    ctx.shadowColor = `rgba(${tone}, .85)`;
+    ctx.shadowBlur = 8;
+    ctx.fillRect(x, y, width, height);
+    ctx.shadowBlur = 0;
+    ctx.beginPath();
+    ctx.rect(x, y, width, height);
+    ctx.clip();
+    ctx.fillStyle = ctx.strokeStyle = '#21150f';
+    ctx.lineWidth = fontSize * .045;
+    ctx.lineJoin = 'round';
+    lines.forEach((line, index) => {
+      const baseline = y + padding + index * fontSize * leading;
+      ctx.strokeText(line, start, baseline, available);
+      ctx.fillText(line, start, baseline, available);
+    });
+    ctx.restore();
+  }
+  const map = new THREE.CanvasTexture(canvas);
+  map.colorSpace = THREE.SRGBColorSpace;
+  return map;
+}
+
+// Sample English ink in the same transformed photo UVs as the manuscript scan.
+function translationShader(shader) {
+  const ink = this.userData.translationInk;
+  shader.uniforms.translationInkMap = ink.map;
+  shader.uniforms.showTranslationInk = ink.show;
+  shader.fragmentShader = shader.fragmentShader.replace('#include <map_pars_fragment>', `
+    #include <map_pars_fragment>
+    uniform sampler2D translationInkMap;
+    uniform bool showTranslationInk;
+  `).replace('#include <map_fragment>', `
+    #include <map_fragment>
+    #ifdef USE_MAP
+      if (showTranslationInk) {
+        vec4 ink = texture2D(translationInkMap, vMapUv);
+        // Keep some photographed grain in the paper, without lifting the dark English type.
+        float paper = smoothstep(0.10, 0.42, dot(ink.rgb, vec3(0.2126, 0.7152, 0.0722)));
+        vec3 surface = ink.rgb + paper * clamp(diffuseColor.rgb - ink.rgb, -0.027, 0.027);
+        diffuseColor.rgb = mix(diffuseColor.rgb, surface, ink.a);
+      }
+    #endif
+  `);
+}
+
+function bindTranslation(mat, map) {
+  if (!mat.userData.translationInk) {
+    mat.userData.translationInk = { map: { value: null }, show: { value: false } };
+    mat.onBeforeCompile = translationShader;
+    mat.needsUpdate = true;
+  }
+  const ink = mat.userData.translationInk;
+  if (ink.show.value && ink.map.value === map) return;
+  ink.map.value = map;
+  ink.show.value = true;
+  inkMaterials.set(mat, ink);
+  redraw = true;
+}
+
+function updateTranslations() {
+  const spread = [[leaves[current], false], [leaves[current - 1], true]];
+  const visible = [...spread];
+  for (let i = leaves.length - 1; i >= 0; i--) if (moving(leaves[i])) {
+    visible.push([leaves[i], false], [leaves[i], true]);
+  }
+  const needed = new Set();
+  const onPaper = new Set();
+  let uploads = 0;
+  for (const [leaf, back] of visible) {
+    if (!leaf || leaf.board || !leaf.group.visible || !translationData) continue;
+    const id = (back ? leaf.back : leaf.front).id;
+    const mat = back ? leaf.backMat : leaf.frontMat;
+    const entries = translationData[id];
+    if (!entries?.some(entry => entry.regions.length) || !mat.map ||
+        needed.has(id) || needed.size >= TRANSLATION_LIMIT) continue;
+    needed.add(id);
+    if (!translationTextures.has(id) && uploads < 2) {
+      translationTextures.set(id, paintTranslation(entries));
+      uploads++;
+    }
+    const map = translationTextures.get(id);
+    if (!map) continue;
+    translationTextures.delete(id);
+    translationTextures.set(id, map);
+    bindTranslation(mat, map);
+    onPaper.add(mat);
+  }
+  for (const [mat, ink] of inkMaterials) {
+    if (onPaper.has(mat)) continue;
+    ink.show.value = false;
+    ink.map.value = null;
+    inkMaterials.delete(mat);
+    redraw = true;
+  }
+  for (const [id, map] of translationTextures) {
+    if (translationTextures.size <= TRANSLATION_LIMIT) break;
+    if (needed.has(id)) continue;
+    map.dispose();
+    translationTextures.delete(id);
+  }
+  if (translationData && translatedSpread !== current) {
+    translatedSpread = current;
+    translationText.textContent = spread.flatMap(([leaf, back]) => {
+      const page = leaf && (back ? leaf.back : leaf.front);
+      return (translationData[page?.id] || []).map(({lines, status, text}) =>
+        [lines, status, text].filter(Boolean).join('. '));
+    }).join('\n\n');
+  }
+  let status = '';
+  if (translationFailed) status = 'English translations could not load.';
+  else if (!translationData) status = 'Loading English translations…';
+  else if (visible.length === 2 && !translationText.textContent) status = 'No English translation available for this spread.';
+  else if (visible.length === 2 && onPaper.size === 0 && needed.size === 0) status = 'No translation placement available for this spread.';
+  if (translationStatus.textContent !== status) translationStatus.textContent = status;
+  translationStatus.hidden = !status;
+}
+
+// ---- the shelf of books beside the table (the full library view only) ------------------------------
+let shelf = null, camGlide = null;
+if (!EMBED && !MOGILA) Promise.resolve(roomReady).then(() => import('./shelf.js')).then(({ addShelf }) => addShelf({
+  world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
+  active: () => wide && !referenceView,
+  onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); },
+  onReadCurrent: () => { wide = false; referenceView = null; resetView(); },
+  onStart: () => {   // follow the book from the shelf to the table
+    fly?.stop();
+    camGlide = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(),
+      p1: new THREE.Vector3(1.2, 3.9, 4.4), q1: new THREE.Vector3(0, 0, -.4) };
+  },
+})).then(s => {
+  shelf = s; window.__shelf = s; redraw = true;
+  if (!s) return;
+  $('shelfView').hidden = false;
+  if (params.get('view') === 'shelf') goToShelf();
+}).catch(error => console.error(error));
+// Stand in front of the shelf (the library view, looking at the bookcase).
+function goToShelf() {
+  if (!shelf) return;
+  if (!wide || referenceView) { wide = true; referenceView = null; resetView(); }
+  const v = shelf.viewpoint();
+  fly?.stop();
+  camera.clearViewOffset(); camera.fov = 60; camera.updateProjectionMatrix();
+  camera.position.copy(v.position); controls.target.copy(v.target);
+  controls.maxDistance = Math.max(controls.maxDistance, 26);
+  controls.update();
+  fly?.start();
+  redraw = true;
+}
+$('shelfView').onclick = goToShelf;
 
 // opening to start at (?open=N: N leaves already turned)
-const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') || '0', 10) || 0));
+const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA ? '66' : '0'), 10) || 0));
 setOpening(OPEN);
-book.position.x = OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0;
+// The reader, page grid, text, search, compare and leaf tools (tools.js) drive the book through this.
+window.bookViewer = {
+  N, BASE, rtl: !LTR, book: BOOK, aspect: W,
+  pages: leaves.map((L, i) => ({ front: L.front, back: L.back, board: isBoard(i) })),
+  get current() { return current; },
+  goTo, forward, backward,
+  jump(c) { setOpening(Math.max(0, Math.min(N, c))); },
+};
+dispatchEvent(new Event('book-ready'));
+book.position.x = MX * (OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0);
 
 // ---- loop ---------------------------------------------------------------------------------------------
 let onScreen = true;
@@ -976,21 +1501,41 @@ new IntersectionObserver(es => {
   if (onScreen) redraw = true;
 }).observe(el);
 el.addEventListener('webglcontextrestored', () => { dirty = true; });
+let lastFrame = 0;
 function frame(now) {
   requestAnimationFrame(frame);
   if (!onScreen) return;
+  const dt = Math.min(.1, (now - lastFrame) / 1000); lastFrame = now;
+  for (const L of foldLeaves) {
+    const F = L.fx;
+    if (F.u !== F.target) { F.u += Math.sign(F.target - F.u) * Math.min(Math.abs(F.target - F.u), dt / (.9 + .45 * F.depth)); dirty = true; if (F.u === F.target) refreshPending = true; }
+  }
+  if (foldView) {   // ease the camera out to take in the unfolded sheet, and back
+    const goal = foldView.back ? foldView.from : foldView.target;
+    const dist = foldView.back ? 1 : foldView.k;
+    controls.target.lerp(goal, .07);
+    const want = foldView.offset.clone().multiplyScalar(dist);
+    const cur = camera.position.clone().sub(controls.target);
+    cur.lerp(want, .07); camera.position.copy(controls.target).add(cur);
+    controls.maxDistance = Math.max(controls.maxDistance, want.length() * 1.3);
+    redraw = true;
+    if (foldView.back && controls.target.distanceTo(goal) < .002) foldView = null;
+  }
   let settled = false;
   for (const L of leaves) {
     if (!L.anim || L.dragging) continue;
-    const a = L.anim, x = Math.min(1, (now - a.start) / a.dur);
+    const a = L.anim, x = Math.max(0, Math.min(1, (now - a.start) / a.dur));
     L.t = a.from + (a.to - a.from) * ease(x);
     if (x >= 1) { L.t = a.to; L.anim = null; settled = true; }
     dirty = true;
   }
-  if (settled) refresh();
-  if (advanceOpening(now)) { refresh(); dirty = true; }
+  if (settled || refreshPending) {
+    refresh();
+    refreshPending = false;
+    dirty = true;
+  }
   const c = drag ? turnedCount() : current;
-  const goalX = c === 0 ? W / 2 : c === N ? -W / 2 : 0;
+  const goalX = MX * (c === 0 ? W / 2 : c === N ? -W / 2 : 0);
   const shift = goalX - book.position.x;
   if (dirty || shift) {
     if (dirty) reshapeAll();
@@ -999,9 +1544,19 @@ function frame(now) {
     redraw = true;
     dirty = false;
   }
-  if(fly?.active)fly.update(now);else controls.update();
+  if(fly?.active){fly.update(now);redraw=true;}else controls.update();   // fly mode moves the camera without OrbitControls' change event; the embedded loop only draws on redraw
+  if (shelf?.update(now)) redraw = true;
+  if (camGlide) {
+    const k = Math.min(1, (now - camGlide.t0) / 1700), e = ease(k);
+    camera.position.lerpVectors(camGlide.p0, camGlide.p1, e);
+    controls.target.lerpVectors(camGlide.q0, camGlide.q1, e);
+    camera.lookAt(controls.target);
+    redraw = true;
+    if (k === 1) camGlide = null;
+  }
   serviceTextures();
   updateDetails(now);
+  if (translationEnabled) updateTranslations();
   if (EMBED && !redraw) return;
   redraw = false;
   renderer.setRenderTarget(roomBuffer || null);

@@ -1057,3 +1057,21 @@ research/sweep_2026-11-27_muslimheritage_cryptology/src/
 
 # ljs51corpus (28 Nov 2026): OPenn master TIFFs, line crops and sign crops stay local
 output/ljs51/
+
+# tsnsj479: page images, crops, built corpus (regenerate with stitch.py and build_ja_corpus.py)
+targets/tsnsj479/img/
+targets/tsnsj479/corpus/
+
+# tsnsj479 CTTS project (Cambridge images, bands, overlays)
+research/ctts/projects/tsnsj479/
+
+# Voynich 3D book working files (master scans, crops)
+targets/voynich/book3d/master/
+targets/voynich/book3d/raw_*.jpg
+targets/voynich/book3d/*.log
+targets/voynich/book3d/work/
+targets/voynich/book3d/shot*.png
+targets/voynich/book3d/s*.log
+targets/voynich/book3d/manifest.json
+targets/voynich/book3d/*.png
+targets/voynich/book3d/stage*.json

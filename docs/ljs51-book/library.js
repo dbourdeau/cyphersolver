@@ -566,6 +566,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   }
   const batches=new Map(), pose=new THREE.Object3D(), transform=new THREE.Matrix4();
   let currentCase=null;
+  // Volumes in the glazed cases that the reading room's shelf can lend out: each records its pose and the
+  // instanced parts it is made of, so the shelf can hide the baked volume and show a book it can move.
+  const shelfSlots=[];let collecting=null;
   let seed=1899;
   function random(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;}
   function part(parent,mat,color,x,y,z,w,h,d,angle=0){
@@ -578,6 +581,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
     const materials=batches.get(zone);
     if(!materials.has(mat))materials.set(mat,[]);
     materials.get(mat).push([transform.clone(),new THREE.Color(color)]);
+    collecting?.push([zone,mat,materials.get(mat).length-1]);
   }
   function mount(parent,x,z,angle=0) {
     const g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=angle;parent.add(g);return g;
@@ -715,6 +719,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
             bowedBoard(volume,leather,coverTone,w+.035,board,depthOfBook+.04,edge,binding);
           continue;
         }
+        collecting=[];
         part(volume,pageEdge,paper,0,0,0,w,h-2*board,depthOfBook);
         if(binding==='spine'){
           const bindingTone=paper.clone().multiplyScalar(.70);
@@ -745,6 +750,10 @@ export function furnishLibrary(world, renderer, anisotropy) {
           volume.updateWorldMatrix(true,false);
           flapParts.push([new THREE.Matrix4().multiplyMatrices(volume.matrixWorld,pose.matrix),paper.clone().multiplyScalar(shade)]);
         }
+        volume.updateWorldMatrix(true,false);
+        shelfSlots.push({matrix:volume.matrixWorld.clone(),w,h,d:depthOfBook,spineSide,cover,paper:paper.clone(),
+          wrapped:!!wrapper?.length,parts:collecting});
+        collecting=null;
         g.remove(volume);
       }
     }
@@ -2042,12 +2051,27 @@ export function furnishLibrary(world, renderer, anisotropy) {
     geo.setAttribute('doorPlane',new THREE.InstancedBufferAttribute(new Float32Array(plane.toArray()),4,false,count));
     return geo;
   }
+  const instancedFor=new Map(), hidden=new THREE.Matrix4().makeScale(0,0,0);
+  // Hide or restore the baked parts of a lendable volume.
+  world.userData.librarySlots={slots:shelfSlots,
+    setShown(slot,shown){
+      for(const [zone,material,index] of slot.parts){
+        const mesh=instancedFor.get(zone)?.get(material);if(!mesh)continue;
+        if(!slot.saved)slot.saved=new Map();
+        const key=mesh.uuid+':'+index;
+        if(!shown){if(!slot.saved.has(key)){const m=new THREE.Matrix4();mesh.getMatrixAt(index,m);slot.saved.set(key,m);}mesh.setMatrixAt(index,hidden);}
+        else if(slot.saved.has(key))mesh.setMatrixAt(index,slot.saved.get(key));
+        mesh.instanceMatrix.needsUpdate=true;
+      }
+    }};
   for(const [zone,materials] of batches)for(const [material,items] of materials){
     const shared=material===pageEdge?blockGeo:boxGeo;
     const inside=glazedCases.has(zone) && (material===polished || material===pageEdge || material===leather);
     const geo=inside?cabinetGeometry(shared,glazingPlane(zone),items.length):shared;
     const mesh=new THREE.InstancedMesh(geo,material,items.length);
     items.forEach(([matrix,color],i)=>{mesh.setMatrixAt(i,matrix);mesh.setColorAt(i,color);});
+    if(!instancedFor.has(zone))instancedFor.set(zone,new Map());
+    instancedFor.get(zone).set(material,mesh);
     mesh.castShadow=true;mesh.receiveShadow=true;world.add(mesh);
   }
   scene.traverse(mesh=>{

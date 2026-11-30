@@ -17,3 +17,7 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 ## 0186 | 2 February 1915 | Shanghai → “Rosamonde”, Tokyo | JACAR B03050087600, PDF page 24 | sent 3.42 pm
 
 近{柚}{俗}{弟}甚嚴，故不能乘平常船，須待七號方{可}往。
+
+## 00304f1 | 1 January 1915 | Tokyo (頭山滿) → “Chu, 70 Broadway East”, Shanghai | JACAR B03050087500, PDF page 49 (image 0160, right-hand form, sheet 1) | form no. 00304, sent 0.35 pm
+
+宋{女}士{之}{妹}　miss rosamonde soong　爲母姊[?]嫁非所{願}，求我{救}。今請兄令女子{秘}送下電到宋家，約他見。[?][?][?][?][?][?][?][?]

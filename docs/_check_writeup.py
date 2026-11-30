@@ -48,7 +48,7 @@ def tdir(folder):
     """A target's folder: targets/<name>, or a nested research folder named from the root (research/gallica_sweep/x)."""
     return TARGETS / folder if (TARGETS / folder).is_dir() or not (ROOT / folder).is_dir() else ROOT / folder
 SITE = 'https://dbourdeau.github.io/cyphersolver/'
-SURVEYS = {'solved', 'highlights', 'top25'}
+SURVEYS = {'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
 TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections'}   # interactive and reference pages, not write-ups
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
@@ -71,16 +71,11 @@ def uncommented(s):
 
 
 def manifest():
-    """slug -> st for every PAGES entry, and the IMAGES keys, from _manifest.py (read as text)."""
-    # commented-out entries (unpublished pages) are not in the manifest
-    s = uncommented(read(HERE / '_manifest.py'))
-    pages = {m.group(1): m.group(2) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'.*?st='([a-z]+)'", s)}
-    im = re.search(r'^IMAGES = \{(.*)\}\s*$', s, re.M)
-    images = {}
-    if im:
-        for m in re.finditer(r"'([a-z0-9-]+)': (\(|None)", im.group(1)): images[m.group(1)] = m.group(2) == '('
-    for m in re.finditer(r"^IMAGES\['([a-z0-9-]+)'\] = (\(|None)", s, re.M): images[m.group(1)] = m.group(2) == '('
-    version = re.search(r"^VERSION = '([^']+)'", s, re.M)
+    """Return the published slugs and image declarations used by the site."""
+    from _manifest import PAGES, IMAGES
+    pages = {entry['slug']: entry['st'] for entry in PAGES}
+    images = {slug: image is not None for slug, image in IMAGES.items()}
+    version = re.search(r"^VERSION = '([^']+)'", read(HERE / '_manifest.py'), re.M)
     return pages, images, version.group(1) if version else ''
 
 def dates():
@@ -98,7 +93,7 @@ def readme_rows():
         if len(cells) < 4: continue
         where = cells[-1]
         rows.append(dict(section=sect, target=cells[0], where=where, line=line,
-                         slugs=set(re.findall(r'cyphersolver/([a-z0-9]+)\.html', where)),
+                         slugs=set(re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)),
                          dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
     return rows
 
@@ -303,15 +298,9 @@ def _toks(s):
     return set(re.findall(r'[a-z]{4,}|\d{4}', s))
 
 def manifest_titles():
-    """slug -> 'title label' of its PAGES entry (the text the page head must agree with)."""
-    s = uncommented(read(HERE / '_manifest.py'))
-    starts = [(m.start(), m.group(1)) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'", s)]
-    out = {}
-    for i, (a, slug) in enumerate(starts):
-        entry = s[a:starts[i + 1][0] if i + 1 < len(starts) else len(s)]
-        bits = [m.group(1) for m in re.finditer(r"\b(?:title|label)='((?:[^'\\]|\\.)*)'", entry[:2500])]
-        out[slug] = ' '.join(bits)
-    return out
+    """Return the title and label for every page in the published manifest."""
+    from _manifest import PAGES
+    return {entry['slug']: ' '.join((entry.get('title') or '', entry.get('label') or '')) for entry in PAGES}
 
 def page_heads():
     """slug -> (<title>, <h1>, page) of every docs/*.html page."""
@@ -1167,7 +1156,7 @@ if __name__ == '__main__':
             sys.exit(gate(write_baseline='--write-baseline' in args))
         elif args[:1] == ['--reviewed'] and len(args) > 1:
             sys.exit(mark_reviewed(args[1:]))
-        elif len(args) == 1 and re.fullmatch(r'[a-z0-9]+', args[0]):
+        elif len(args) == 1 and re.fullmatch(r'[a-z0-9-]+', args[0]):
             sys.exit(0 if check_slug(args[0]) else 1)
         else:
             print(__doc__); sys.exit(2)

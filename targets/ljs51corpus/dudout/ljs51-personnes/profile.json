@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "target": "ljs51corpus/dudout/ljs51-personnes",
+ "title": "Penn LJS 51: identification of secondary people named in the compiler's headings, and internal dating (partial profile, contribution only)",
+ "documents": "unknown",
+ "system": "unknown",
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "targets/ljs51corpus/identity_ibn_durayhim.md (Daniel Bourdeau, origin/main d8ac608093): sections 2 and 4 list these people as 'not identified (not checked)'; identity_readings.md section 6 already reads f. 45v l.11.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "none",
+  "human_role": "Brice Dudout chose the task and set the rules (heading readings frozen by SHA-256 before any biographical search; identification criterion fixed in advance); an AI agent read the headings on the images, searched the sources and wrote up.",
+  "tools": [
+   "OpenITI full-text search (grep over the texts)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-11-28",
+  "last_date": "2026-11-29"
+ },
+ "solution": "unknown",
+ "outcome": {
+  "class": "unknown",
+  "method": "unknown",
+  "verification": "unknown",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "secondary people in the LJS 51 headings and internal dating",
+    "date": "2026-11-28"
+   }
+  ]
+ }
+}

@@ -341,7 +341,9 @@
    "kind": "sibling key",
    "what": "Full-texts audit: the frozen system Y key (dudout/KEY-1555.json, longest code first) applied to the system X transcriptions of 03r and 09r with the marks dropped: no Italian word run on either page (e.g. 03r line 1 'rrmenidlisdagl ama', 09r line 1 'pelrrsnuioa euo oinaisr'). System X is not system Y with marks. No decryption of 03r or 09r exists or can be produced: no key.",
    "result": "ruled out",
-   "technique": ["key matching"]
+   "technique": [
+    "key matching"
+   ]
   },
   {
    "date": "2026-11-25",
@@ -387,9 +389,10 @@
   "credits": [
    {
     "who": "dudout",
-    "role": "solution",
-    "note": "transcription of cc. 80a-80h from the Estense images (two blind passes, arbitrated); preregistered protocol and the single held-out measure; key of system Y (proposed by Claude Fable 5.2, frozen and measured); reading, count and translation. System X not attacked.",
-    "date": "2026-11-12"
+    "role": "new cipher with solution",
+    "note": "transcription of cc. 80a-80h from the Estense images (two blind passes, arbitrated); preregistered protocol and the single held-out measure; key of system Y (proposed by Claude Fable 5.2, frozen and measured); reading, count and translation. System X not attacked. Lead: lead 1555 (Dudout leads, 29 Oct 2026): Ippolito Capilupi cc. 80a-80h found in the Lodovico catalogue of the Estense and checked on the images; this write-up came from that lead.",
+    "date": "2026-11-12",
+    "source": "research/dudout_leads_2026-10-29/candidates.json"
    },
    {
     "who": "lccompany",

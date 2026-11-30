@@ -1,0 +1,69 @@
+const params = new URLSearchParams(location.search);
+const get = id => document.getElementById(id);
+const desk = get('desk');
+const deskBook = get('deskBook');
+let opening = params.get('open') ?? '';
+const VOY = params.get('book') === 'voynich';
+const bookParam = VOY ? '&book=voynich' : '';
+const NAME = VOY ? 'the Voynich manuscript' : 'the cipher casebook';
+get('openDesk').textContent = VOY ? 'Read MS 408 at the table' : 'Read LJS 51 at the table';
+get('deskTitle').textContent = VOY ? 'MS 408 reading table' : 'LJS 51 reading table';
+get('deskBook').title = `Turn the pages of ${VOY ? 'the Voynich manuscript' : 'LJS 51'} at the reading table`;
+// the manuscript choice and the opening travel with every link
+for (const id of ['pickLjs51', 'pickVoynich']) {
+  const a = get(id);
+  a.setAttribute('aria-current', String((id === 'pickVoynich') === VOY));
+  const u = new URL(a.href);
+  if (params.get('room')) u.searchParams.set('room', params.get('room'));
+  a.dataset.base = u.href;
+}
+let roomBook;
+function updateRoomLinks() {
+  if (!/^\d{1,3}$/.test(opening)) return;
+  for (const id of ['damascusLink', 'mogilaLink', 'pickLjs51', 'pickVoynich']) {
+    const link = get(id);
+    const url = new URL(link.dataset.base || link.href);
+    if (!link.dataset.base) link.dataset.base = link.href;
+    url.searchParams.set('open', opening);
+    link.href = url.href;
+  }
+}
+for (const id of ['damascusLink', 'mogilaLink']) {
+  const a = get(id);
+  const u = new URL(a.href);
+  if (VOY) u.searchParams.set('book', 'voynich');
+  a.href = u.href; a.dataset.base = u.href;
+}
+updateRoomLinks();
+
+function openDesk() {
+  if (desk.open) return;
+  if (!deskBook.hasAttribute('src')) {
+    const url = new URL('index.html?embed&desk' + bookParam, location.href);
+    if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
+    deskBook.src = url.href;
+  }
+  desk.showModal();
+}
+get('openDesk').onclick = openDesk;
+window.addEventListener('message', event => {
+  const sender = event.source;
+  if (event.origin !== location.origin ||
+      (sender !== deskBook.contentWindow && sender !== roomBook?.contentWindow) ||
+      event.data?.type !== 'ljs51-opening' || !Number.isInteger(event.data.opening) ||
+      event.data.opening < 0 || event.data.opening > 999) return;
+  opening = String(event.data.opening);
+  updateRoomLinks();
+  const url = new URL(location.href);
+  url.searchParams.set('open', opening);
+  history.replaceState(history.state, '', url);
+});
+
+roomBook = document.createElement('iframe');
+roomBook.id = 'model';
+roomBook.title = `Read ${NAME} in the Gothic Library at Mogiła Abbey`;
+const url = new URL('index.html?embed&room=mogila' + bookParam, location.href);
+if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
+roomBook.src = url.href;
+get('mogilaView').append(roomBook);
+
