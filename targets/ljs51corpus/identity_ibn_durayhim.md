@@ -312,3 +312,51 @@ Read on the master TIFFs (f. 71r = image 146, f. 74v = 153, f. 82v = 169; crops 
   to Cairo in 760; that is my inference, not a statement in the text.
 - **What it does not show.** The order of the folios in time is assumed. The qadi's name is not independently dated
   to a Cairo visit. The passage "mentioned above" (المقدم ذكره) refers to an earlier mention that was not looked for.
+
+## 6. Third round of checks, 29 Nov 2026
+
+Reports in `dossier_checks/` (`round3_people.md`, `round3_books.md`, `round3_tiff.md`). Net effect: nothing against, nothing that
+moves the estimate (about 91%). Several earlier statements are corrected here.
+
+### Corrections
+- **Safadi's printed title is settled.** The printed *A'yan* (Dar al-Fikr, vol. 3 p. 527, page images on archive.org) reads
+  «مفتاح **الكنوز** في حلّ الرموز». The «النوز» in the Shamela/OpenITI text is a typo. Safadi's list also prints
+  «المسألة **الحموية**», not "Hajmawiyya". The LJS 51 title «في حل المرموز» still matches no source exactly.
+- **"No other author has a Miftah al-kunuz on cipher"** should read "no other *cipher* author". Ibn Ghanim al-Maqdisi's *Hall
+  al-rumuz wa-mafatih al-kunuz* is a different, mystical text with mirrored title words.
+- **What «المفتاح» means on 65v is open again.** The two verses cited on 65v are in cipher and solve to the dialogue verse
+  «قالت لترب معها منكرة … قالت فتى متيم يشكو الجوى قالت بمن» (key `keys_eye/65v.13.json`; all 20 sign-group lengths equal the 20
+  plaintext word lengths), not the «كم عاقل» pair, which is the pair read plainly on 87v («في المفتاح»). The dialogue verse is
+  not in the OpenITI Sakkaki text searched ("not found"). Whether either verse is in Ibn al-Durayhim's own *Miftah* has been
+  tested only for «كم عاقل» (0 hits). Section 5's correction, "the «المفتاح» on 65v and 87r is not Ibn al-Durayhim's Miftah",
+  is therefore too strong for 65v.
+- **Hama qadi window.** The pages fit "today qadi of Hama" in 760-762 and in 763-768 equally, so 5a's window is a lower bound.
+  The identification would be refuted by a date after Safar 762 for ff. 71r-83v; nothing on the pages gives one.
+
+### New facts
+- **Escorial lead (not yet closed).** Derenbourg's catalogue (no. 432, "Cas. 430") describes a 56-folio volume,
+  copied before 850 AH, titled "La conversation avec Salah ed-Din sur la solution des énigmes relatives aux termes techniques":
+  a Damascus conversation between Safadi and Ibn al-Durayhim, followed by their correspondence "recueillie dans ce volume".
+  No digital copy found. If it exists online it is a second, independent witness to a book of Ibn al-Durayhim's solved
+  correspondence.
+- **Ibn Nubata's *Diwan*** (JK007636 recension, `PageV01P701`) has a two-line epigram on "al-imam al-fadil Ibn Durayhim". Whether
+  that is Taj al-Din is not established.
+- **f. 71v** reads «ابن الوردي رحمه الله تعالى», so Ibn al-Wardi (d. 749, from general knowledge, not checked) was dead when it
+  was written. Folio order is consistent with time order of composition; the book contains retrospective passages (70r, 86r).
+- **First mention of Amin al-Din** is a bare «امين الدين» on f. 31r l.1; he is «القاضي امين الدين» by f. 37v; Hama appears first
+  on 71r. Nothing there dates his appointment.
+- **f. 106v margin note:** a later reader's note naming «الشيخ محمد الحنفي» with a hijri year ending in 17 (hundreds digit
+  unreadable; 1017/1117/1217 look likelier than 717/917, an impression only). Neutral.
+- **Safadi's circle:** the epigram on 100r.8 and 105r.1 appears in Safadi's own *Lawat al-shaki*; his *Alhan al-sawaji'* confirms
+  Shihab al-Din al-Mutarjim al-Baghdadi as a member of Safadi's circle and dates Ibn Fadl Allah's return from Syria to Cairo
+  to 753 AH. The 39r.10 verse is an old verse to the caliph al-Wathiq with Ibn Fadl Allah's name put in. No LJS 51 verse was
+  found as a dated exchange with Ibn al-Durayhim in any text searched.
+- **Brockelmann.** GAL I-2 p. 165 lists only *Ghayat al-maghnam* for him; GAL S II p. 213 has a biography and no cipher book;
+  S II 219 §13,3 files a cipher *urjuza* under his father, with a cross-reference (OCR, possibly a slip). Sezgin: not seen.
+
+### Not closed
+- Nasir al-Din Ibn Sallar (f. 80v): the only bearer found died in 716; the name needs checking on image 165.
+- The nazir of Qatya, al-Jawlani, Ibn al-Malih, al-Qudsi, the khatib of al-Salihiyya: no dated bearer found; none is shown to
+  be dead before 745.
+- Ibn Qadi Shuhba's *Tarikh* 3:300-301 and Ibn Habib's *Tadhkira* 3:303: not in OpenITI.
+- English vol. 3 of *Arabic Origins of Cryptology*: pdfcoffee 503, KACST not loading, Scribd walled.
