@@ -263,7 +263,8 @@ function buildMausoleum(Mz){
       const bx = add(new THREE.Mesh(new THREE.BoxGeometry(2 * outer + 2 * p, hh, p + .6), cm)); bx.position.set(cx, yb + hh / 2, cz + sgn * (outer + p / 2 - .3));
       const bz = add(new THREE.Mesh(new THREE.BoxGeometry(p + .6, hh, 2 * outer + 2 * p), cm)); bz.position.set(cx + sgn * (outer + p / 2 - .3), yb + hh / 2, cz);
     }
-    const merlon = new THREE.ExtrudeGeometry(new THREE.Shape([[-.55, 0], [.55, 0], [.55, 1.1], [0, 2.0], [-.55, 1.1]].map(([x, y]) => new THREE.Vector2(x, y))), {depth: .7, bevelEnabled: false});
+    const fhM = [[0, 0], [.8, 0], [.8, .55], [1.0, 1.0], [.62, 1.12], [.36, .92], [.2, 1.5], [0, 2.2]];      // fleur-de-lis cresting (reviews d, e)
+    const merlon = new THREE.ExtrudeGeometry(new THREE.Shape([...fhM, ...fhM.slice(1, -1).reverse().map(([a, b]) => [-a, b]), [-.8, 0]].map(([a, b]) => new THREE.Vector2(a * .75, b * 1.15))), {depth: .7, bevelEnabled: false});
     const mm2 = flat(0xd4c9ad, THREE.DoubleSide), nM = Math.floor(2 * outer / 1.8);
     for (let k = 0; k < nM; k++){ const t = (k - (nM - 1) / 2) * 1.8;
       for (const sgn of [-1, 1]){
@@ -387,6 +388,11 @@ function buildSahn(d){
       const ax = iw.dir === 'E' || iw.dir === 'W';
       m.position.set(ax ? iw.edge + dx*off : iw.c, 0, ax ? iw.c : iw.edge + dz*off);
     }
+    { // fleur-de-lis cresting and a red band along the top of each iwan's front wall, which is the sahn facade (Coste XXV; reviews c-e)
+      const fh = [[0, 0], [.8, 0], [.8, .55], [1.0, 1.0], [.62, 1.12], [.36, .92], [.2, 1.5], [0, 2.2]], cg = new THREE.ExtrudeGeometry(new THREE.Shape([...fh, ...fh.slice(1, -1).reverse().map(([a, b]) => [-a, b]), [-.8, 0]].map(([a, b]) => new THREE.Vector2(a, b))), {depth: .45, bevelEnabled: false});
+      const cm = flat(0xd4c9ad, THREE.DoubleSide), bm = flat(0xc58a74, THREE.DoubleSide), ax = iw.dir === 'E' || iw.dir === 'W', sgn = {E: -1, W: 1, N: 1, S: -1}[iw.dir], Wf = 2 * h + 6, n = Math.floor(Wf / 1.7);
+      for (let k = 0; k < n; k++){ const u = -Wf / 2 + (k + .5) * Wf / n, c = new THREE.Mesh(cg, cm); c.position.set(ax ? iw.edge + sgn * .2 : iw.c + u, 36, ax ? iw.c + u : iw.edge + sgn * .2); c.rotation.y = ax ? (sgn > 0 ? -Math.PI / 2 : Math.PI / 2) : (sgn > 0 ? Math.PI : 0); scene.add(c); }
+      const band = new THREE.Mesh(new THREE.BoxGeometry(ax ? .15 : Wf, .55, ax ? Wf : .15), bm); band.position.set(ax ? iw.edge + sgn * .05 : iw.c, 33.2, ax ? iw.c : iw.edge + sgn * .05); scene.add(band); }
   }
   // inside each iwan, along both side walls (2008 photograph; heights by eye, C): a marble dado, smooth plaster above, and a carved stucco inscription band below the springing
   // raised iwan floors (review d; 2008 photograph): a platform 0.2 m above the sahn with a marble step edge, covered in rows of prayer carpets (C)
@@ -525,7 +531,8 @@ function buildFountain(d){
   for (let f = 0; f < 8; f++) for (const dx of [-.42, .42]){ const g = new THREE.ShapeGeometry(win), m = new THREE.Mesh(g, dark), ry = f * Math.PI / 4;
     m.rotation.y = ry; const nx = Math.sin(ry), nz = Math.cos(ry), px = Math.cos(ry), pz = -Math.sin(ry);
     m.position.set(F.x + nx * (fd + .03) + px * dx, F.roof_top + .7, F.z + nz * (fd + .03) + pz * dx); scene.add(m); }
-  at(new THREE.CylinderGeometry(4.75, 4.75, .7, 32), gold, 0, dT + .35, 0);                                     // gold inscription band
+  { const bg = new THREE.CylinderGeometry(4.75, 4.75, .8, 40, 1, true), uv = bg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 2 * Math.PI * 4.75 / 10);
+    const it = getInscription(); at(bg, LOW ? gold : mk({color: 0xe0c070, roughness: .5, side: THREE.DoubleSide, map: it}), 0, dT + .4, 0); }        // gold inscription band (review e)                                     // gold inscription band
   const phiE = Math.PI * .62, Rd = 4.9, dome = at(new THREE.SphereGeometry(Rd, 32, 14, 0, Math.PI * 2, 0, phiE), lilac, 0, dT + .7 - Rd * Math.cos(phiE), 0);
   dome.scale.y = .85;      // a full dome as plate XXV draws it; its top now stands at about Coste's finial height (16.6 m), the finial above it (C)
   dome.position.y = dT + .7 - Rd * Math.cos(phiE) * dome.scale.y;
@@ -1089,7 +1096,10 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   const cyl = (x, z, rt, rb, y0, y1, n, mat, rot = 0, open = false) => { const h = y1 - y0, g = mUV(new THREE.CylinderGeometry(rt, rb, h, n, 1, open), 2 * Math.PI * Math.max(rt, rb), h);
     const m = add(new THREE.Mesh(g, mat)); m.position.set(x, (y0 + y1) / 2, z); m.rotation.y = rot; return m; };
   const face = (x, z, az, y, w, h, rad) => { const sh = new THREE.Shape(archShape(w, h, w * .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))), mm = add(new THREE.Mesh(new THREE.ShapeGeometry(sh), darkM));
-    mm.position.set(x + Math.sin(az) * rad, y, z + Math.cos(az) * rad); mm.rotation.y = az; };
+    mm.position.set(x + Math.sin(az) * rad, y, z + Math.cos(az) * rad); mm.rotation.y = az;
+    if (LOW) return;                                                                       // a keel-arched stone frame standing 0.18 m proud round each opening (review e: the shafts read as plain)
+    const fr = new THREE.Shape(archShape(w + .7, h + .6, (w + .7) * .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y - .3))); fr.holes.push(new THREE.Path(archShape(w, h, w * .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))));
+    const fm = add(new THREE.Mesh(new THREE.ExtrudeGeometry(fr, {depth: .18, bevelEnabled: false}), cream)); fm.position.set(x + Math.sin(az) * (rad - .02), y, z + Math.cos(az) * (rad - .02)); fm.rotation.y = az; };
   for (const m of d.minarets){
     const north = m.z < 0, k = north ? .57 : 1, Y = s => M.base + s * k, x = m.x, z = m.z, oct = Math.PI / 8;
     cyl(x, z, 4.6, 4.9, 0, M.base, LOW ? 16 : 32, mats.court);                                                 // rounded corner bastion from the street to the roof
@@ -1100,11 +1110,11 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
       m.position.set(x + Math.sin(a) * r, (y0 + y1) / 2, z + Math.cos(a) * r); m.rotation.y = a; } };
     edge(r1 * .985, M.base, s1);
     for (let i = 0; i < 6; i++) cyl(x, z, r1 + .3 * (i + 1), r1 + .3 * i, s1 + i * .45, s1 + (i + 1) * .45, 16, i % 2 ? cream : nicheM);   // deeper muqarnas corbel, six tiers
-    const b1 = s1 + 2.7; cyl(x, z, 5.0, 5.0, b1, b1 + .35, 24, cream); cyl(x, z, 4.9, 4.9, b1 + .35, b1 + 1.4, 24, nicheM, 0, true);       // first balcony and its pierced parapet
+    const b1 = s1 + 2.7; cyl(x, z, 5.0, 5.0, b1, b1 + .35, 24, cream); cyl(x, z, 4.9, 4.9, b1 + .35, b1 + 1.4, 24, LOW ? nicheM : getGrille(), 0, true); cyl(x, z, 5.0, 5.0, b1 + 1.4, b1 + 1.6, 24, cream);   // pierced parapet with a coping       // first balcony and its pierced parapet
     const s2 = b1 + 10.5 * k + 1, r2 = 2.5; cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct); edge(r2 * .975, b1 + .35, s2);   // octagonal second shaft
     for (let f = 0; f < 8; f++) face(x, z, f * Math.PI / 4, b1 + 2.2, 1.0, 3.6 * k + 1.2, r2 * .96 * .9239 + .03);
     for (let i = 0; i < 5; i++) cyl(x, z, r2 + .26 * (i + 1), r2 + .26 * i, s2 + i * .4, s2 + (i + 1) * .4, 16, i % 2 ? cream : nicheM);
-    const b2 = s2 + 2.0; cyl(x, z, 3.8, 3.8, b2, b2 + .3, 20, cream); cyl(x, z, 3.7, 3.7, b2 + .3, b2 + 1.2, 20, nicheM, 0, true);
+    const b2 = s2 + 2.0; cyl(x, z, 3.8, 3.8, b2, b2 + .3, 20, cream); cyl(x, z, 3.7, 3.7, b2 + .3, b2 + 1.2, 20, LOW ? nicheM : getGrille(), 0, true); cyl(x, z, 3.8, 3.8, b2 + 1.2, b2 + 1.4, 20, cream);
     const p0 = b2 + .3, p1 = p0 + 4.2 * Math.max(.75, k);                                                     // open pavilion of eight columns
     for (let f = 0; f < 8; f++){ const a = f * Math.PI / 4; cyl(x + 1.75 * Math.cos(a), z + 1.75 * Math.sin(a), .16, .16, p0, p1, 8, cream); }
     cyl(x, z, .9, .9, p0, p1, 8, bandMat);                                                                    // the stair core inside it
