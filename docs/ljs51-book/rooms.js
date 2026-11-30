@@ -3,6 +3,7 @@ const get = id => document.getElementById(id);
 const desk = get('desk');
 const deskBook = get('deskBook');
 let opening = params.get('open') ?? '';
+let roomBook;
 function updateRoomLinks() {
   if (!/^\d{1,3}$/.test(opening)) return;
   for (const id of ['damascusLink', 'mogilaLink', 'alexandriaLink']) {
@@ -25,7 +26,9 @@ function openDesk() {
 }
 get('openDesk').onclick = openDesk;
 window.addEventListener('message', event => {
-  if (event.origin !== location.origin || event.source !== deskBook.contentWindow ||
+  const sender = event.source;
+  if (event.origin !== location.origin ||
+      (sender !== deskBook.contentWindow && sender !== roomBook?.contentWindow) ||
       event.data?.type !== 'ljs51-opening' || !Number.isInteger(event.data.opening) ||
       event.data.opening < 0 || event.data.opening > 999) return;
   opening = String(event.data.opening);
@@ -36,6 +39,7 @@ window.addEventListener('message', event => {
 });
 
 if (params.get('room') === 'alexandria') {
+  get('openDesk').hidden = false;
   get('mogilaLink').removeAttribute('aria-current');
   get('alexandriaLink').setAttribute('aria-current', 'page');
   get('mogilaRoom').hidden = true;
@@ -50,10 +54,11 @@ if (params.get('room') === 'alexandria') {
     console.error(error);
   }
 } else {
-  const viewer = document.createElement('iframe');
-  viewer.id = 'model';
-  viewer.title = 'Interactive 3D model of the Gothic library at Mogiła Abbey';
-  viewer.src = 'https://sketchfab.com/models/abf15eb87b85435d9ace290b84d8d856/embed?autostart=1';
-  viewer.allowFullscreen = true;
-  get('mogilaView').append(viewer);
+  roomBook = document.createElement('iframe');
+  roomBook.id = 'model';
+  roomBook.title = 'Read the cipher casebook in the Gothic Library at Mogiła Abbey';
+  const url = new URL('index.html?embed&room=mogila', location.href);
+  if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
+  roomBook.src = url.href;
+  get('mogilaView').append(roomBook);
 }

@@ -10,12 +10,18 @@
 import * as THREE from 'three';
 import {createFlyControls} from './fly-controls.js';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
+import { addReadingTable } from './reading-table.js';
 
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
 const DESK = EMBED && params.has('desk');
+const MOGILA = !DESK && params.get('room') === 'mogila';
 if (EMBED) document.body.classList.add('embed');
 if (DESK) document.body.classList.add('reading-desk');
+if (MOGILA) {
+  document.body.classList.add('mogila');
+  document.getElementById('gothicViewport').hidden = false;
+}
 const pages = await (await fetch('pages.json')).json();   // 225 images; the last is the spine
 const cutMeshes = await (await fetch('leaf-meshes.json')).json();
 const spineImg = pages.pop();
@@ -49,7 +55,8 @@ for (const count of [2,10,8,8,10,4,6,10,10,10,10,10,8]) {
 const uOf = i => sewing[i];   // where leaf i is sewn along the spine (0 = front board)
 
 // ---- renderer ------------------------------------------------------------------------------
-const host = document.getElementById('book3d') || document.body;
+const host = MOGILA ? document.getElementById('gothicViewport')
+  : document.getElementById('book3d') || document.body;
 const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
@@ -65,8 +72,8 @@ const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight ||
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x14110e);
-scene.fog = EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED ? 30 : 115);
+scene.fog = MOGILA ? null : EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
 
 scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
@@ -85,7 +92,7 @@ const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.
 let roomBuffer, displayScene, displayCamera;
 let roomReady = Promise.resolve();
 const roomOffset = new THREE.Vector3();
-if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
+if (!EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_float')) {
   const gl = renderer.getContext();
   const samples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
   roomBuffer = new THREE.WebGLRenderTarget(1, 1, {
@@ -114,19 +121,22 @@ if (!EMBED && renderer.extensions.has('EXT_color_buffer_float')) {
   displayScene.add(screen);
 }
 
-if (DESK) {
-  // The book's contact plane is the tabletop at y = 0.
-  const wood = new THREE.MeshStandardMaterial({ color: 0x62412a, roughness: .88 });
-  for (const [position, dimensions] of [
-    [[0, -.08, 0], [3.5, .16, 2.2]],
-    [[-1.53, -.84, -.88], [.16, 1.36, .16]], [[1.53, -.84, -.88], [.16, 1.36, .16]],
-    [[-1.53, -.84, .88], [.16, 1.36, .16]], [[1.53, -.84, .88], [.16, 1.36, .16]],
-  ]) {
-    const part = new THREE.Mesh(new THREE.BoxGeometry(...dimensions), wood);
-    part.position.fromArray(position);
-    part.receiveShadow = true;
-    scene.add(part);
-  }
+if (MOGILA) {
+  const status = document.getElementById('room-load-status');
+  status.hidden = false;
+  const setting = document.getElementById('setting');
+  setting.querySelector('.setting-title').textContent = 'Kraków · Gothic Library at Mogiła Abbey';
+  setting.querySelector('#archive').hidden = true;
+  roomReady = import('./mogila/scene.js').then(({ furnishMogila }) =>
+    furnishMogila(scene, maxAniso)).then(() => {
+    status.hidden = true;
+    redraw = true;
+  }).catch(error => {
+    status.textContent = 'The Gothic library could not load. The book is still available.';
+    console.error(error);
+  });
+} else if (DESK) {
+  addReadingTable(scene, new THREE.MeshStandardMaterial({ color: 0x62412a, roughness: .88 }));
 } else if (EMBED) {
   const table = new THREE.Mesh(new THREE.CircleGeometry(6, 64),
     new THREE.MeshStandardMaterial({ color: 0x2b2119, roughness: 0.92 }));
@@ -832,8 +842,8 @@ const otherRooms = $('otherRooms');
 let reportedOpening;
 function updateUI() {
   const c = current;
-  if (otherRooms) otherRooms.href = `rooms.html?open=${c}`;
-  if (DESK && window.parent !== window && reportedOpening !== c) {
+  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}open=${c}`;
+  if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
     reportedOpening = c;
     window.parent.postMessage({ type: 'ljs51-opening', opening: c }, location.origin);
   }
@@ -905,14 +915,14 @@ controls.addEventListener('change', () => { redraw = true; });
 controls.enableDamping = true; controls.dampingFactor = 0.08;
 controls.minDistance = 0.5; controls.maxDistance = 5.5;
 controls.maxPolarAngle = Math.PI * 0.49;
-if (EMBED) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
+if (EMBED && !MOGILA) controls.enableZoom = false;   // inside a page the wheel scrolls the page; zoom with the buttons
 // Positions, directions and fields of view follow the three archival benchmark cameras.
 const archivePoses = {
   saxon: {position:[31.585063,4.284184,-6.316863],forward:[-.167979,.104201,-.980268],up:[.027198,.994509,.101054],fov:50.035291},
   figure21b: {position:[16.689785,5.129003,13.569407],forward:[-.102351,.113019,-.988307],up:[.044022,.993066,.109004],fov:46.173834}
 };
-let referenceView = !EMBED && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
-let wide = (!EMBED || DESK) && params.get('view') !== 'book';
+let referenceView = !EMBED && !MOGILA && ['figure5','saxon','figure21b'].includes(params.get('view')) ? params.get('view') : null;
+let wide = (!EMBED || DESK || MOGILA) && params.get('view') !== 'book';
 let translationEnabled = false;
 function fitEnglishSpread() {
   const halfFov = Math.tan(camera.fov * Math.PI / 360);
@@ -927,7 +937,7 @@ function resetView() {
   camera.up.set(reference ? -.00196 : 0, 1, 0).normalize();
   if(reference==='figure5'){const {w,h}=size();camera.setViewOffset(w,h,-w*.63/1046,-h*37.17/756,w,h);}
   else camera.clearViewOffset();
-  camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? 63 : 32;
+  camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? (MOGILA ? 67 : 63) : 32;
   controls.maxDistance = reference ? 26 : wide ? 9.1 : 5.5;
   controls.maxPolarAngle = Math.PI * (wide ? .52 : .49);
   camera.updateProjectionMatrix();
@@ -940,6 +950,10 @@ function resetView() {
     camera.fov=pose.fov;camera.updateProjectionMatrix();
   } else if(reference){
     camera.position.set(7.1,3.75,3.2).add(roomOffset);controls.target.set(7.1,3.75,-20.4).add(roomOffset);
+  } else if (wide && MOGILA) {
+    controls.maxDistance = 24;
+    camera.position.set(2.6, 5.6, 16.5);
+    controls.target.set(0, 4.6, -1.8);
   } else if (wide && DESK) {
     const distance = Math.max(1, .88 / camera.aspect);
     controls.maxDistance = Math.max(controls.maxDistance, 6 * distance);
@@ -954,7 +968,7 @@ function resetView() {
     if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
-  if(wide && !reference)fly?.start();
+  if(wide && !reference && !MOGILA)fly?.start();
   $('setting').hidden=!wide;
   $('libraryView').textContent = wide ? 'Read book' : DESK ? 'Table view' : 'Library view';
 }
@@ -965,7 +979,7 @@ for(const button of document.querySelectorAll('[data-angle]')){
   };
 }
 $('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
-if(!EMBED && $('fly')){
+if((!EMBED || MOGILA) && $('fly')){
   fly=createFlyControls({camera,element:el,controls,button:$('fly'),hints:$('flyHints'),
     onEnter:()=>{
       if(!wide){wide=true;referenceView=false;resetView();}
@@ -983,6 +997,7 @@ function resize() {
   if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
+  if (MOGILA && camera.aspect < .67) HOME.pos.multiplyScalar(.67 / camera.aspect);
   redraw = true;
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
@@ -1203,7 +1218,7 @@ function updateTranslations() {
 }
 
 // opening to start at (?open=N: N leaves already turned)
-const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') || '0', 10) || 0));
+const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA ? '66' : '0'), 10) || 0));
 setOpening(OPEN);
 book.position.x = OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0;
 

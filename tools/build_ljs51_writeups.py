@@ -257,7 +257,17 @@ def details(cipher):
     return blocks
 
 
-def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, translation, location):
+def correspondent_rows(exchange):
+    """Render the documented exchange, leaving uncertain roles unfilled."""
+    sender, recipient, *notes = exchange or (None, None)
+    rows = [f"<dt>{label}</dt><dd>{escape(name or 'Unclear')}</dd>"
+            for label, name in [("From", sender), ("To", recipient)]]
+    if notes:
+        rows.append(f"<dt>Exchange note</dt><dd>{escape(notes[0])}</dd>")
+    return "\n".join(rows)
+
+
+def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, translation, location, exchange):
     label = escape(entry["label"])
     if identifier == "63v.1":
         destination = "ljs51-tree-script.html#letter-sign-cipher"
@@ -314,6 +324,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">{entry['stt']}{measure}</span></p>
 <dl>
+{correspondent_rows(exchange)}
 <dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 51. {escape(location)}</dd>
 <dt>How the text was obtained</dt><dd>{escape(entry['blurb'])}</dd>
 </dl>
@@ -383,6 +394,11 @@ def main():
     if args.book_translations_only:
         write_book_translations(ciphers, translation, open_states, args.images)
         return
+    # Each entry gives the sender and addressee in the chain transcription,
+    # followed by an optional note about a copy, intermediary or uncertain reading.
+    correspondents = json.loads((CORPUS / "correspondents.json").read_text(encoding="utf-8"))
+    if correspondents.keys() - (ciphers.keys() | EXISTING.keys()):
+        raise ValueError("A correspondence entry does not match a cipher")
     WRITINGS.mkdir(exist_ok=True)
     data, links = [], []
     rows = {method: [] for method in (methods.DECIPH, methods.ADJ_PT, methods.NOT)}
@@ -392,7 +408,8 @@ def main():
         arabic, afile = readings[identifier]
         method, extent, description = classification(identifier, open_states)
         slug = "ljs51-cipher-" + re.sub(r"[^a-z0-9]+", "-", identifier)
-        label = f"{CASEBOOK_TITLE}, cipher {identifier}"
+        sender, recipient, *_ = correspondents.get(identifier, (None, None))
+        label = f"{sender or 'Unknown sender'} → {recipient or 'Unknown recipient'} · cipher {identifier}" if sender or recipient else f"{CASEBOOK_TITLE}, cipher {identifier}"
         location = cipher.splitlines()[0].removeprefix("- Where: ")
         images = sorted({int(image) for image in re.findall(r"image (\d+)", location)})
         assert images and all((DOCS / f"ljs51-book/detail/0084_{image:04d}.jpg").is_file() for image in images), identifier
@@ -403,7 +420,8 @@ def main():
         data.append(entry)
         figures = manuscript_crops(slug, location, args.images)
         (DOCS / f"{slug}.html").write_text(render(entry, identifier, cipher, arabic, cfile, afile, images,
-                                                 figures, translation.get(identifier), location),
+                                                 figures, translation.get(identifier), location,
+                                                 correspondents.get(identifier)),
                                            encoding="utf-8", newline="\n")
         note = f"{description} Location: {location.replace('|', ' / ')}."
         rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {DATE} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
@@ -424,6 +442,7 @@ def main():
     start, end = "<!-- ljs51-index:start -->", "<!-- ljs51-index:end -->"
     index = '<section id="individual-ciphers"><h2>Individual cipher write-ups</h2>\n'
     index += '<p>This casebook is an overview. The results ledger counts the individual ciphers, including the two separate encipherments on folio 63v. The corpus totals below describe the underlying transcription.</p>\n'
+    index += '<p>From and To describe the exchange recorded in the manuscript. Some names and directions are provisional.</p>\n'
     index += f'<details><summary>Browse all {len(links)} ciphers by folio</summary>\n<ul>\n'
     index += "\n".join(f'<li><a href="{slug}.html">Cipher {escape(identifier)}</a> · {outcome}'
                        '</li>'

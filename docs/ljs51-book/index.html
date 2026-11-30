@@ -41,6 +41,16 @@
   body.embed header, body.embed #libraryView { display:none; }
   body.reading-desk #libraryView { display:inline-block; }
   body.embed #fly, body.embed #flyHints { display:none; }
+  body.mogila #libraryView, body.mogila #fly { display:inline-block; }
+  body.mogila #flyHints:not([hidden]) { display:block; }
+  #gothicViewport { position:absolute; inset:0; }
+  #room-load-status { margin:.35rem 0 0; color:var(--dim); }
+  @media (max-width:640px) {
+    body.mogila.embed { display:flex; flex-direction:column; }
+    body.mogila.embed #gothicViewport { position:relative; flex:1; min-height:0; }
+    body.mogila.embed #bar { position:relative; left:auto; bottom:auto; transform:none;
+      width:100%; border-radius:0; flex:0 0 auto; }
+  }
   #fly[aria-pressed=true] { border-color:var(--accent); }
   #flyHints { position:fixed;bottom:110px;left:50%;transform:translateX(-50%);max-width:calc(100% - 32px);
     padding:10px 15px;border:1px solid var(--line);border-radius:8px;background:var(--panel);
@@ -61,6 +71,7 @@
 </script>
 </head>
 <body>
+<div id="gothicViewport" hidden></div>
 <header>
   <div class="t">
     <h1>Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)</h1>
@@ -99,11 +110,12 @@
     <button id="fly" aria-pressed="false" title="Explore the library with WASD and mouse look">Fly around</button>
     <button id="reset" title="Reset the camera">Reset</button>
   </div>
+  <p id="room-load-status" role="status" hidden>Loading the Gothic library…</p>
   <p id="translation-notice" hidden>AI translations · Draft · May contain errors</p>
   <p id="translation-status" role="status" hidden></p>
 </div>
 <div id="translation-text" class="sr-only" role="region" aria-label="English text of the open pages" lang="en" hidden></div>
 
-<script type="module" src="book.js?v=d2627cc6"></script>
+<script type="module" src="book.js?v=mogila1"></script>
 </body>
 </html>
