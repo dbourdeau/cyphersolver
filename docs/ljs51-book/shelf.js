@@ -28,8 +28,9 @@ export async function addShelf({ world, camera, element, current, active, onTake
   const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
   let chosen, along, outward, centre, stand;
   if (layout) {
-    ({ along, outward, centre, stand } = layout(entries));
-    chosen = layout(entries).slots.map(s => ({ s }));
+    const l = layout(entries, current);
+    ({ along, outward, centre, stand } = l);
+    chosen = l.slots.map(s => ({ s }));
   } else {
   // ---- choose the volumes to lend: the top book of each pile in the case nearest the anchor -----------
   const candidates = [];
