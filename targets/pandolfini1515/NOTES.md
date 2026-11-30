@@ -218,3 +218,4 @@ word signs, numbers between points). Points where it bears on the gaps above:
 - Sign names differ from `SIGN_CONVENTIONS.md` (e.g. our `phi` = Q, `c_flipped` = O, `w` = W, `Delta` = A, `a+` = α,
   `l#` = H, `Lam^o` = V^0); no concordance table has been made yet.
 - A token-by-token comparison of this transcription with `transcription_666.txt` has not been done.
+- At integration (30 Nov 2026, review of PR #986): the key reproduces `decryption/all.txt` on 117 of 117 rows (1984 cipher tokens, 127 labels, all used); the reading has 785 cipher words, 770 as decrypted, 2 with a letter supplied, .15. and .22. open. Nine words differing from the decryption were bracketed in `edited/edits.txt` (Biagrasa, de, poi twice, piu three times, pero, fra il Re). `snapshots/key.png` holds crops of the ASF images and is not in the repository; the two font-only snapshots stay. No sign was compared on the ASF images at integration.

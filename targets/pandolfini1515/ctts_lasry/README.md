@@ -12,9 +12,9 @@ v6; the two were compared only afterwards. Work done with AI agents (Claude) und
   it; `CLEARn` = a plaintext segment (its text is in `key.txt`); `15`, `20`, `22`, bare `2` and `4` = numbers between points.
 - `decryption/all.txt`: the unedited output of the key on that transcription, token by token.
 - `edited/edits.txt`: the reading, one row per manuscript line, plaintext and decrypted cipher together, word-divided.
-  Square brackets = expanded abbreviations of the plaintext and letters the writer omitted. `.15.` and `.22.` are left as numbers.
+  Square brackets = expanded abbreviations of the plaintext and letters the writer omitted. Square brackets also mark the nine words where the reading departs from the unedited decryption: [Biagrasa] (the decryption has pa), [de], [poi] twice, [piu] three times, [pero], and fra [il] Re (marked 30 Nov 2026 on integration, not by the author). `.15.` and `.22.` are left as numbers.
 - `key.txt`: CTTS key (`label - value`), 127 sign values followed by the 64 plaintext segments.
-- `snapshots/`: CTTS graphical key (`key.png`: label, value and sample crops of each sign), `decryption key.png`, `symbols.png`.
+- `snapshots/`: two font-only snapshots, `decryption key.png` and `symbols.png`. The CTTS key snapshot (`key.png`, with crops of the ASF images) is left out of this repository.
 
 ## System, as recovered
 
