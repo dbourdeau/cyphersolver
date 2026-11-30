@@ -284,6 +284,24 @@ def build_decipher(images, signs):
             out[sk] = [chain, lab, let, "doubtful" if doubtful or rec.get("weak") else how]
             st["signs_lettered"] += let is not None
             glyph.setdefault(chain, {}).setdefault(lab, [image, rec["r"], sk])
+    # the tree script on f. 63v (chain 63v.trees): tools/ljs51_tree_segment.py cut one box per tree on lines 8-12;
+    # in reading order tree n carries letter n of the compiler's plaintext (keys/f63v_trees.json, 79 trees)
+    tf = CORPUS / "keys" / "f63v_trees.json"
+    tlines = {x["index"]: x for x in seg_lines(images, "0084_0131").values()} if (images / SIGNS_DIR / "0131").exists() else {}
+    if tf.exists() and all(tlines.get(i, {}).get("trees") for i in range(8, 13)):
+        plain = json.loads(tf.read_text(encoding="utf-8"))["plaintext"]
+        n_trees = sum(len(tlines[i]["items"]) for i in range(8, 13))
+        if n_trees == len(plain):
+            page = pages.setdefault("0084_0131", {"lines": {}, "chainLines": {}})
+            j = 0
+            for i in range(8, 13):
+                cells = []
+                for _ in tlines[i]["items"]:
+                    cells.append(["63v.trees", "tree " + plain[j], plain[j], "exact"]); j += 1
+                page["lines"][str(i)] = cells
+            page["chainLines"]["63v.trees"] = list(range(8, 13))
+            st["tree_signs"] = n_trees
+            st["signs_lettered"] += n_trees
     # reviewed corrections from the sign catalogue (tools/ljs51_token_catalogue.py): an instance moved to the label it
     # is, with that label's key letter in its chain, or (label null) a box that is no sign of the chain: letter removed
     rl = CORPUS / "sign_relabels.json"

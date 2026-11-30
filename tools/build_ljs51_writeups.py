@@ -304,6 +304,9 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         english = translation_html(translation, entry["method"] != methods.NOT)
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
+    from ljs51_key_tables import key_section          # the Key table (tools/ljs51_key_tables.py)
+    key = key_section(identifier)
+    sources_num = "04" if key else "03"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -338,7 +341,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 {reading}
 {english}
 {related}
-<h2><span class="num">03</span> Sources</h2>
+{key}
+<h2><span class="num">{sources_num}</span> Sources</h2>
 <p>The corpus transcriptions were made with AI assistance. The source records give the evidence and uncertainties for this cipher.</p>
 <ul>
 <li><a href="{OPPENN}">University of Pennsylvania manuscript facsimile and metadata</a></li>

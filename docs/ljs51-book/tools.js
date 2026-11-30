@@ -87,7 +87,8 @@ function chainBoxes(id) {
     if (mine) for (const run of runsOf(mine)) push(ch, run, false, [run[0][0], run[run.length - 1][0]]);
     for (const [a, z] of ch.ranges) {
       if (a == null) continue;
-      const inRange = rows.filter(r => r[0] >= a && r[0] <= z);
+      const taken = new Set(Object.entries(named).filter(([c]) => c !== ch.id).flatMap(([, ls]) => ls));
+      const inRange = rows.filter(r => r[0] >= a && r[0] <= z && !taken.has(r[0]));   // not lines another chain names
       const cipher = inRange.filter(r => r[1] === 'cipher');
       if (mine && inRange.some(r => named[ch.id].includes(r[0]))) continue;
       if (!cipher.length) { for (const run of runsOf(inRange)) push(ch, run, true, [a, z]); }

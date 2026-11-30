@@ -46,7 +46,8 @@ def chain_boxes(pid, rows, chains, named):
         for a, z in ch["ranges"]:
             if a is None:
                 continue
-            in_range = [r for r in rows if a <= r[0] <= z]
+            taken = {l for c, ls in named.items() if c != ch["id"] for l in ls}
+            in_range = [r for r in rows if a <= r[0] <= z and r[0] not in taken]
             cipher = [r for r in in_range if r[1] == "cipher"]
             if mine is not None and any(r[0] in named[ch["id"]] for r in in_range):
                 continue
