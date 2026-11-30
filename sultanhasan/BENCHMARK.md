@@ -163,3 +163,4 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, after review j: stockier minarets (first shaft 4.15 m, second 3.1 m, larger pavilion and onion) on a massive square base
   rising 5.5 m from the roof with its corners chamfered into the octagon; the mausoleum dome smooth, pale and full (no point,
   a slight bulge).
+- 1 Dec, review k (two runs, after the stockier minarets): run a 5.00 / 3.25, run b 5.00 / 3.25. Both now call the thicker minarets squat, where reviews i and j called them too thin: the minaret radii are set halfway back (3.8 m and 2.85 m), the square bases kept. Likeness has held at about 5 for seven rounds.

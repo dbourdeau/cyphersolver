@@ -1244,7 +1244,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const sq = 8.6, sqT = M.base + 5.5 * k; { const b = add(new THREE.Mesh(new THREE.BoxGeometry(sq, sqT - M.base, sq), mats.court)); b.position.set(x, (M.base + sqT) / 2, z);
       for (const [cxs, czs] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]){ const g = new THREE.ConeGeometry(1.9, 2.4, 4, 1); const c = add(new THREE.Mesh(g, mats.court)); c.position.set(x + cxs * (sq / 2 - .95), sqT + .9, z + czs * (sq / 2 - .95)); c.rotation.y = Math.PI / 4; c.scale.set(1, 1, 1); }
       const cb = add(new THREE.Mesh(new THREE.BoxGeometry(sq + .5, .5, sq + .5), cream)); cb.position.set(x, sqT - .25, z); }
-    const r1 = 4.15, s1 = Y(27.5), fd1 = r1 * .97 * .9239;      // stockier (reviews i, j: too thin)
+    const r1 = 3.8, s1 = Y(27.5), fd1 = r1 * .97 * .9239;      // between the slender first version and the 4.15 m of review j (review k: squat)
     cyl(x, z, r1 * .97, r1, M.base, s1, 8, bandMat, oct);
     cyl(x, z, r1 + .3, r1 + .3, sqT, sqT + .7, 8, cream, oct);                                                  // plinth moulding
     const regA = [sqT + 1.2, (s1 - sqT) * .4], regB = [sqT + (s1 - sqT) * .5, (s1 - sqT) * .33];          // the panels start above the square base
@@ -1257,7 +1257,7 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const b1 = s1 + 2.7, pr1 = r1 + 1.95;
     cyl(x, z, pr1, pr1, b1, b1 + .35, 32, cream); cyl(x, z, pr1 - .1, pr1 - .1, b1 + .35, b1 + 1.45, 32, grilleM, 0, true); cyl(x, z, pr1, pr1, b1 + 1.45, b1 + 1.65, 32, cream);
     // second shaft
-    const r2 = 3.1, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
+    const r2 = 2.85, s2 = b1 + 10 * k + 1, fd2 = r2 * .96 * .9239;
     cyl(x, z, r2 * .95, r2, b1 + .35, s2, 8, bandMat, oct);
     for (let f = 0; f < 8; f++){ const az = f * Math.PI / 4; panel(x, z, az, b1 + 2.0, 1.4, (s2 - b1 - 3.2), fd2);
       const va = (f + .5) * Math.PI / 4; if (!LOW) cyl(x + Math.sin(va) * r2 * .97, z + Math.cos(va) * r2 * .97, .17, .17, b1 + .4, s2, 8, cream); }   // engaged colonnettes on the arrises
