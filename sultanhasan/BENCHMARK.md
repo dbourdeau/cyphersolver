@@ -127,3 +127,5 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, pass 10: real muqarnas geometry: a concave cell (a small niche with a pointed hood and a shelf), GPU-instanced; 260
   cells fill the portal's half-dome in staggered tiers and run along its three cornice tiers, and 400 run round the
   mausoleum's three cornice tiers (high mode only). Phone proxy (low mode): 2.46 s, TBT 190 ms, 35.7 fps; glb 11.2 MB.
+- 1 Dec, review g (after pass 10): likeness 4-6 (mean 5.13), detail 3-4 (mean 3.13). Three reviews in a row at about 5 / 3: the 3D muqarnas cells did not move the scores.
+- 1 Dec, pass 11 (after review g, not yet reviewed): muqarnas cells round the minaret balcony corbels; cells cut to about 40 triangles each (220k triangles drawn in high mode).
