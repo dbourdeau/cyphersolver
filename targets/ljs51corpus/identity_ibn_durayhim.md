@@ -8,7 +8,7 @@ title, and the first two chapter names, of Ibn al-Durayhim's treatise; (2) the c
 a detail on f. 62r checked against Safadi, 'Ala' al-Din 'Ali b. Yahya Ibn Fadl Allah, head of the Cairo chancery,
 and that passage falls after Safar 760, when Ibn al-Durayhim was in Egypt; (3) the compiler's movements, the people
 around him and a second book he cites all match Safadi's account of Ibn al-Durayhim, written by a man who knew him.
-Nothing found contradicts the identification. A second round of checks on 29 Nov 2026 (section 5) confirmed the Miftah's chapter order from its edition and found no rival candidate; it also corrected four points (the Miftah verses, the Ajwiba, f. 80v, the date of the copy). Estimated probability that the compiler of the text is Ibn al-Durayhim: about 90% (range 82-94%). That is a judgement, not a measurement. It says nothing about whether this copy is in his own hand: Penn dates the manuscript to the 15th century on no stated basis.
+Nothing found contradicts the identification. A second round of checks on 29 Nov 2026 (section 5) confirmed the Miftah's chapter order from its edition and found no rival candidate; it also corrected four points (the Miftah verses, the Ajwiba, f. 80v, the date of the copy). Estimated probability that the compiler of the text is Ibn al-Durayhim: about 91% (range 83-94%). That is a judgement, not a measurement. It says nothing about whether this copy is in his own hand: Penn dates the manuscript to the 15th century on no stated basis.
 
 Worked 28 Nov 2026 from `chains_all.json` and the `translation_*.md` files in this folder, and from the biographical
 sources as texts (OpenITI copies of the Shamela editions). No image was read for this note: the manuscript readings
@@ -287,3 +287,28 @@ outreach stays unsent until Daniel gives a direct OK.
 - Not found: al-Jawlani, the nazir of Qatya, Taj al-Din Ibn al-Malih, Burhan al-Din al-Qudsi, the khatib of
   al-Salihiyya. Not searched: Safadi's *Najm al-dayaji*, Ibn al-Wardi, Ibn Nubata, Brockelmann GAL, Sezgin GAS. Not seen:
   the English vol. 3, Safadi's printed page.
+
+### 5a. The Hama qadi test, read on the TIFFs the same day (29 Nov 2026)
+
+Read on the master TIFFs (f. 71r = image 146, f. 74v = 153, f. 82v = 169; crops in the git-ignored
+`output/ljs51/crops/idn3/`). Result: **the test did not refute the identification.**
+
+- **f. 71r l.7-9** reads «وكتب لي / امين الدين عبد الوهاب بن روهبان المزي الحنفي قاضي حماه / اليوم المقدم ذكره»
+  ("... wrote to me, today qadi of Hama, mentioned above"). The name is certain at 1.8x: بن روهبان المزي الحنفي, with a
+  و after the ر. So "Ruhban" is what the page says, not a misreading of "Wahban", and the nisba is al-Mizzi.
+- **f. 74v l.12-13** reads «وعندنا المملوك حاضر القاضي امين الدين الحنفي المقدم ذكره / قاضي حماه اليوم وقد كتب هذا البيت
+  وحللته في الحال». Confirmed.
+- **f. 82v l.5-6** reads «ومما كتبه لي امين الدين قاضي حماه فحللته بحضوره [اليه in the margin] وارسلته الى المخدوم المشار
+  [اليه] بعد ذلك فحله هذا البيت». Confirmed, including «بحضوره» ("in his presence"). 83r.1's introduction calls him
+  «القاضي امين الدين المذكور».
+- **Who he is.** The best match is 'Abd al-Wahhab b. Ahmad Ibn Wahban al-Dimashqi al-Hanafi, Amin al-Din, qadi of Hama from
+  760, dismissed in 762, reinstated 763, d. 768 (Durar no. 2541). The given name, laqab, madhhab and office agree; the
+  spelling differs (Ruhban against Wahban), and no source seen gives him the nisba al-Mizzi. So the identification of
+  this man is probable, not certain.
+- **The date.** "Qadi of Hama today" is written in the present tense on 71r and 74v, and these folios follow 62r, which is
+  after Safar 760, if the book runs in time order. That puts 71r-83v in his first term, 760 to Safar 762, inside Ibn
+  al-Durayhim's last Egyptian years and before his death. A date after 763 would have refuted it; nothing on the pages
+  points to one. That the qadi was "present" in the compiler's presence (74v, 82v) fits a newly appointed qadi coming
+  to Cairo in 760; that is my inference, not a statement in the text.
+- **What it does not show.** The order of the folios in time is assumed. The qadi's name is not independently dated
+  to a Cairo visit. The passage "mentioned above" (المقدم ذكره) refers to an earlier mention that was not looked for.
