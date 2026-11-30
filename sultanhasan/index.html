@@ -359,8 +359,10 @@ function inRing(pt, ring){ let c = false; for (let i = 0, j = ring.length - 1; i
   if ((zi > pt[1]) !== (zj > pt[1]) && pt[0] < (xj - xi) * (pt[1] - zi) / (zj - zi) + xi) c = !c; } return c; }
 function buildFacade(d){
   const env = d.roof.polys[0].outer, wm = flat(0x4a4237, THREE.FrontSide);
-  const geo = new THREE.ShapeGeometry(new THREE.Shape([[-.65, 0], [.65, 0], [.65, 1.9], [0, 2.8], [-.65, 1.9]].map(([x, y]) => new THREE.Vector2(x, y))));
-  const rows = [4.0, 10.0, 16.0, 22.0], step = 5.0; let count = 0, documented = 0;      // 5.0 m: the median spacing of the bays Coste draws on the SE, NE and NW street walls
+  // the four stacked grilled windows Coste draws in Plate XXI (read off the plate: heights above the slab base, widths from the drawing)
+  const rows = [{y: 14.8, h: 2.0, w: 1.5}, {y: 17.3, h: 1.4, w: 1.1}, {y: 19.6, h: 2.4, w: 1.1}, {y: 22.7, h: 1.8, w: 1.1}];
+  for (const r of rows) r.geo = new THREE.ShapeGeometry(new THREE.Shape([[-r.w / 2, 0], [r.w / 2, 0], [r.w / 2, r.h], [-r.w / 2, r.h]].map(([x, y]) => new THREE.Vector2(x, y))));
+  const step = 5.0; let count = 0, documented = 0;      // 5.0 m: the median spacing of the bays Coste draws on the SE, NE and NW street walls
   const skip = (x, z) => x > 41.5 || d.minarets.some(m => Math.hypot(x - m.x, z - m.z) < 8) || (x > -51 && x < -29 && z > -57 && z < -35);
   const covered = (x, z) => (d.window_covered || []).some(r => x >= r.x0 && x <= r.x1 && z >= r.z0 && z <= r.z1);
   const edges = [];                                                   // exterior wall edges: {a, b, nx, nz, len}
@@ -374,7 +376,7 @@ function buildFacade(d){
       edges.push({a, b, nx, nz, len, dx: dx / len, dz: dz / len, mx, mz});   // short edges too: the street wall is split by the projecting window bays
     }
   }
-  const place = (x, z, e) => { for (const y of rows){ const m = new THREE.Mesh(geo, wm); m.position.set(x + e.nx * .05, y, z + e.nz * .05); m.rotation.y = Math.atan2(e.nx, e.nz); scene.add(m); count++; } };
+  const place = (x, z, e) => { for (const r of rows){ const m = new THREE.Mesh(r.geo, wm); m.position.set(x + e.nx * .05, r.y, z + e.nz * .05); m.rotation.y = Math.atan2(e.nx, e.nz); scene.add(m); count++; } };
   // 1. where Coste's plan was traced, windows go at the bays it draws (grey blocks on the street wall)
   const used = [], dbg = {sites: 0, skipped: 0, noEdge: 0, dup: 0, edges: edges.length, nearest: []};
   for (const s of d.window_sites || []){
