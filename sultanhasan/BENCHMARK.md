@@ -1,0 +1,37 @@
+# Sultan Hasan benchmark (proposed 1 Dec, awaiting the user's approval)
+
+The user's brief (1 Dec): "I should be able to walk around the entire place, the detail should be immaculately impressive."
+The loop runs until parts 1 to 4 pass, then part 5 (the user's sign-off) ends it. Scores come from scripts or a separate
+reviewer, never from the builder's own judgement. Run `python -I tools/walk_score.py model/sultanhasan.glb` for part 1.
+
+## 1. Walk the whole place (`tools/walk_score.py`)
+A walker 1.8 m tall and 0.3 m wide, stepping at most 0.3 m up or down, starts in the street in front of the portal and must
+reach every waypoint in `tools/waypoints.json` through the exported glb (voxels of 0.3 m from the real geometry; a painted
+door is a wall). Pass: 100% of waypoints reached. Waypoints whose positions are not yet traced (madrasa cells, stairs,
+corridor) are listed and count as not reached until they are traced and built.
+
+## 2. No plain surface at walking distance (`tools/detail_score` — to build)
+8 views at eye height from every waypoint. Pass: no flat untextured region above 15% of any frame; no wall area above 6 m²
+without relief, ornament or opening; at 2 m, textures of at least 256 px per metre; every element Coste or the photographs show
+(muqarnas in 3D, inscription bands, marble panelling, grilles, wooden doors, lamps, minbar) modelled.
+
+## 3. Likeness against the sources (`tools/likeness_score` — to build)
+About 16 reference views (Coste XXI-XXV, public-domain photographs) matched by camera. Pass: edge overlap at least 0.6 per view,
+and a separate reviewer agent, shown each pair blind, scores likeness at least 8/10 and detail at least 8/10. At least 70% of
+the modelled elements confidence A or B; every guess labelled in the README; the library stays unplaced without a source.
+
+## 4. Still usable
+At least 60 fps walking at 1080p on a desktop GPU; low mode at least 30 fps on the phone proxy (4x CPU, Slow 4G) with the first
+frame within 3 s, the street and sahn first and the rest streamed; loads and walks in the reading room with no console errors.
+
+## 5. The user's sign-off
+A walkthrough video and screenshots from every waypoint; the loop ends only on the user's yes.
+
+## Baseline
+**Part 1, 1 Dec (glb 074bf97c778):** 0/21 waypoints from the street. The model cannot be entered: the portal door is painted on,
+and the steps up to the platform rise 0.62 m each. Measured from the sahn instead, 9/21 are reached (vestibule, sahn, four iwans,
+courts SE, NE and SW). Not reached: court NW, the mausoleum (its door is painted and its floor is 0.7 m above the sahn, with no step),
+the roofs and minaret feet (no stairs), and the 5 waypoints not yet traced (corridor, the cells of the four madrasas). The map
+`likeness/walk_map.png` (green: reached from the street; blue: from the sahn; black: empty rooms with no way in) shows that many
+traced rooms already exist as closed boxes: they need doorways.
+**Parts 2 and 3:** scorers not built yet. **Part 4:** last measured in low mode on the phone proxy: first frame 2.2 s, 37 fps.
