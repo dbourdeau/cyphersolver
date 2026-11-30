@@ -74,20 +74,25 @@ function glyphStyle(id, i, px = 44) {
   const s = px / 32;
   return `background:#fff url(${B.BASE}glyphs/${id}.jpg) ${-(i % 16) * 32 * s}px ${-Math.floor(i / 16) * 32 * s}px / ${16 * 32 * s}px auto;width:${px}px;height:${px}px`;
 }
-// Boxes of each chain on a page: the lines its transcription names (decipher.json) when there are any, else the
-// segmenter's cipher lines in the recorded range; one box per run of consecutive lines.
+// Boxes of each chain on a page. A chain with lines named by its transcription (decipher.json) is boxed on exactly
+// those lines; otherwise on the segmenter's cipher lines in its recorded range. A recorded range with no boxed and no
+// cipher line is where the chain's plaintext (or the compiler's answer) runs on, boxed as plaintext.
 function chainBoxes(id) {
-  const rows = D.signs?.[id] || [], named = D.dec?.pages?.[id]?.chainLines || {}, out = [];
-  for (const ch of D.chains?.[id] || []) for (const [a, z] of ch.ranges) {
-    if (a == null) continue;
-    const inRange = rows.filter(r => r[0] >= a && r[0] <= z);
-    // a range with no cipher line is where the chain's plaintext (or the compiler's answer) runs on: boxed as plaintext
-    const plain = !named[ch.id] && !inRange.some(r => r[1] === 'cipher');
-    const lines = named[ch.id] ? inRange.filter(r => named[ch.id].includes(r[0])) : plain ? inRange : inRange.filter(r => r[1] === 'cipher');
-    const runs = [];
-    for (const r of lines) { const run = runs[runs.length - 1]; if (run && r[0] - run[run.length - 1][0] === 1) run.push(r); else runs.push([r]); }
-    runs.forEach(run => out.push({ chain: ch.id, plain, first: !out.some(o => o.chain === ch.id && o.plain === plain), range: [a, z], plaintext: !!ch.plaintext,
-      box: [Math.min(...run.map(r => r[2][0])), Math.min(...run.map(r => r[2][1])), Math.max(...run.map(r => r[2][2])), Math.max(...run.map(r => r[2][3]))] }));
+  const rows = (D.signs?.[id] || []).filter(r => r[1] !== 'void'), named = D.dec?.pages?.[id]?.chainLines || {}, out = [];
+  const runsOf = lines => { const runs = []; for (const r of lines) { const run = runs[runs.length - 1]; if (run && r[0] - run[run.length - 1][0] === 1) run.push(r); else runs.push([r]); } return runs; };
+  const push = (ch, run, plain, range) => out.push({ chain: ch.id, plain, first: !out.some(o => o.chain === ch.id && o.plain === plain), range, plaintext: !!ch.plaintext,
+    box: [Math.min(...run.map(r => r[2][0])), Math.min(...run.map(r => r[2][1])), Math.max(...run.map(r => r[2][2])), Math.max(...run.map(r => r[2][3]))] });
+  for (const ch of D.chains?.[id] || []) {
+    const mine = named[ch.id] ? rows.filter(r => named[ch.id].includes(r[0])) : null;
+    if (mine) for (const run of runsOf(mine)) push(ch, run, false, [run[0][0], run[run.length - 1][0]]);
+    for (const [a, z] of ch.ranges) {
+      if (a == null) continue;
+      const inRange = rows.filter(r => r[0] >= a && r[0] <= z);
+      const cipher = inRange.filter(r => r[1] === 'cipher');
+      if (mine && inRange.some(r => named[ch.id].includes(r[0]))) continue;
+      if (!cipher.length) { for (const run of runsOf(inRange)) push(ch, run, true, [a, z]); }
+      else if (!mine) for (const run of runsOf(cipher)) push(ch, run, false, [a, z]);
+    }
   }
   return out;
 }
@@ -135,6 +140,7 @@ document.head.append(h('style', { text: `
   .sg { position:absolute; border:1px solid rgba(255,214,120,.6); cursor:pointer; }
   .sg.on { border-color:hsla(var(--h),85%,55%,.85); }
   .sg:hover { background:rgba(255,230,140,.25); }
+  .sg.doubt { border-style:dashed; } .sg.doubt .lt { opacity:.55; }
   .sg.same { background:hsla(var(--h),90%,60%,.33); border-width:2px; }
   .sg.flash { outline:3px solid #ffe14d; outline-offset:2px; animation:flash 1s ease-in-out 4; }
   @keyframes flash { 50% { outline-color:transparent; } }
@@ -295,9 +301,9 @@ class Spread {
           row[3].forEach((b, k) => {
             const i = tile++, cell = cells?.[k];
             if (!cell && !(state.signs && row[1] === 'cipher')) return;
-            const el = h('div', { class: 'sg' + (cell ? ' on' : ''), style: pos(b) + (cell ? `--h:${hue(cell[0])}` : ''),
+            const el = h('div', { class: 'sg' + (cell ? ' on' : '') + (cell?.[3] === 'doubtful' ? ' doubt' : ''), style: pos(b) + (cell ? `--h:${hue(cell[0])}` : ''),
               'data-key': cell ? cell[0] + '|' + cell[1] : '',
-              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : ''} · click for similar signs`
+              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : cell[3] === 'doubtful' ? ' (doubtful: on this line the glyphs fit their labels poorly; check by eye)' : ''} · click for similar signs`
                 : 'segmented sign · click for similar signs' });
             if (state.letters && cell?.[2]) el.append(h('span', { class: 'lt', lang: 'ar', text: cell[2] }));
             el.onmouseenter = () => this.same(cell ? el.dataset.key : null);
@@ -384,7 +390,7 @@ function paintPage(id) {
         ctx.font = `600 ${size}px Amiri, "Noto Naskh Arabic", "Traditional Arabic", serif`;
         const tw = ctx.measureText(cell[2]).width + 6;
         ctx.fillStyle = 'rgba(255,250,236,.92)'; ctx.fillRect(cx - tw / 2, top - size - 2, tw, size + 2);
-        ctx.fillStyle = `hsl(${c},75%,22%)`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+        ctx.fillStyle = cell[3] === 'doubtful' ? `hsla(${c},50%,30%,.55)` : `hsl(${c},75%,22%)`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
         ctx.fillText(cell[2], cx, top - 1); ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic';
       });
     }
@@ -726,7 +732,7 @@ async function openGlyph(id, r, k, i) {
       h('span', { class: 'gl', style: glyphStyle(id, i, 88) }),
       h('div', {}, h('b', { text: `${lbl(page)}, line ${D.signs[id][r][0]}, sign ${k + 1} from the right` }),
         cell ? h('div', {}, `${cell[0]} · ${cell[1]} → `, cell[2] ? h('bdi', { class: 'ar', lang: 'ar', style: 'font-size:22px;margin:0 4px', text: cell[2] }) : '(no letter)',
-          h('div', { class: 'muted', text: `${cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : ''}` }))
+          h('div', { class: 'muted', text: `${cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : cell[3] === 'doubtful' ? ' · doubtful line: the glyphs fit their labels poorly' : ''}` }))
           : h('div', { class: 'muted', text: 'Not in a transcribed chain line.' }))),
     h('p', { class: 'muted', text: 'Nearest by shape anywhere in LJS 51 (outline features of the segmented crops; a similar shape, not proof of the same sign or letter). Click one to go there.' }),
     h('div', { class: 'nb' }, ...(nb.n[i] || []).map(([n, rr, kk, sim]) => {
