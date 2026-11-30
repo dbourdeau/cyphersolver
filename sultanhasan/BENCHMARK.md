@@ -121,3 +121,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
 - 1 Dec, pass 8 (from review e): fleur-de-lis cresting on the mausoleum and on top of each iwan's front wall (the sahn facades,
   with a red band below); keel-arched stone frames round every minaret opening; grilled balcony parapets with copings; a
   gold inscription band on the fountain dome; courtyard camera framed to include the parapets.
+- 1 Dec, review f (after pass 8): likeness 4-6 (mean 5.00), detail 2-4 (mean 3.00): a plateau. Recurring: stone reads as yellow brick on a grid, cornices as thin dark bands, dome grey and ribbed.
+- 1 Dec, pass 9 (from review f): greyer stone, fainter joints; a smooth dome (no ribs) kept out of the grain merge; lighter
+  muqarnas cells everywhere; the mausoleum cornice projecting 1.6 m; grey-blue iwan carpets.

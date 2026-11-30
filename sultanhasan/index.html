@@ -143,7 +143,7 @@ function makeStone(cfg){
 }
 // walls: a 4.8 m x 2.4 m tile (320 px per metre in high mode, 53 in low mode)
 // walls: finer 0.4 m courses, thin joints, little tone change between blocks (review c: the first version read as brick)
-const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 6, cols: 4, stagger: true, seed: 11, vary: .07, joint: .12}), ashlar = ASH.map, ashlarBump = ASH.bump;
+const ASH = makeStone({px: LOW ? 256 : 1536, tile: [4.8, 2.4], rows: 6, cols: 4, stagger: true, seed: 11, vary: .06, joint: .06}), ashlar = ASH.map, ashlarBump = ASH.bump;
 // floors: square marble flags, 0.8 m, a 3.2 m tile (paler)
 const PAVE = makeStone({px: LOW ? 128 : 1024, tile: [3.2, 3.2], rows: 4, cols: 4, stagger: false, seed: 29, light: 1.03});
 // the street: worn flags in a running bond, 1.0 m x 0.6 m (assumed, C), on the big ground plane (its UVs run 0..1 over 1800 m)
@@ -155,7 +155,7 @@ const beamTexFn = () => { const t = canvasTex(256, 256, (g, w, h) => { g.fillSty
       g.fillStyle = '#9a3f30'; g.fillRect(x + 22, 0, 6, h); g.fillStyle = '#b8993e'; g.fillRect(x + 32, 0, 3, h);
       for (let y = 0; y < h; y += 32){ g.fillStyle = 'rgba(184,153,62,.8)'; g.beginPath(); g.arc(x + w / 8, y + 16, 5, 0, 7); g.fill(); } } });
   t.repeat.set(1 / 2.4, 1 / 2.4); return t; };
-const COL = {roofs:0xd2c4a4, court:0xcdbf9f, portal:0xb5714f, mausoleum:0xd0c2a2};      // one warm buff limestone for the whole building (review b: the mausoleum read darker than the flanks)      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
+const COL = {roofs:0xc9bfac, court:0xc6bba6, portal:0xb5714f, mausoleum:0xc8bda8};      // one warm buff limestone for the whole building (review b: the mausoleum read darker than the flanks)      // paler, greyer limestone than the first tan (MIT Dome photographs 43458, 43454)
 const mats = Object.fromEntries(Object.entries(COL).map(([k,c]) =>
   [k, mk({color:c, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})})]));
 const stone = mk({color:0xcfc6ae, roughness:.9, side:THREE.DoubleSide});
@@ -174,8 +174,8 @@ const archPath = (g, x, y, w, h) => { g.beginPath(); g.moveTo(x - w/2, y + h); g
 const nicheTex = canvasTex(256, 256, (g, w, h) => {
   g.fillStyle = '#dcd0b3'; g.fillRect(0, 0, w, h);
   for (let r = 0; r < 4; r++) for (let k = -1; k < 5; k++){ const x = k * 64 + 32 + (r % 2) * 32, y = r * 64 + 3;
-    archPath(g, x, y, 52, 58); g.fillStyle = '#a5946d'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#efe6cc'; g.stroke();
-    archPath(g, x, y + 10, 34, 46); g.fillStyle = '#8c7c59'; g.fill(); }
+    archPath(g, x, y, 52, 58); g.fillStyle = '#c2b18a'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#efe6cc'; g.stroke();
+    archPath(g, x, y + 10, 34, 46); g.fillStyle = '#a8966f'; g.fill(); }     // lighter cells (review f: the cornices read as dark bands)
 });
 const dadoTex = canvasTex(128, 512, (g, w, h) => {
   g.fillStyle = '#e4dccb'; g.fillRect(0, 0, w, h);
@@ -231,7 +231,7 @@ const plane = (cx, cz, face, u, y0, y1, w, color, shape, mat) => {   // decal on
 };
 function buildMausoleum(Mz){
   const {cx, cz, outer, inner, floor, block_top:bt, drum_inner:di, drum_outer:dO, drum_top:dt, sill, win_top, pinnacle_top} = Mz;
-  const t = outer - inner, wall = mk({color:0xd0c2a2, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
+  const t = outer - inner, wall = mk({color:0xc8bda8, roughness:.95, side:THREE.DoubleSide, map:ashlar, ...(ashlarBump ? {bumpMap: ashlarBump, bumpScale: 1.6} : {})});
   // chamber floor / foundation fill
   const ft = carpetTex.clone(); ft.needsUpdate = true; ft.repeat.set(2 * inner / 6, 2 * inner / 6);       // polychrome marble floor of the tomb chamber (pattern as the sahn's, C)
   const fl = add(new THREE.Mesh(new THREE.BoxGeometry(2*inner, floor, 2*inner), LOW ? flat(0xcfc6b0) : mk({color: 0xffffff, roughness: .6, map: ft}))); fl.position.set(cx, floor/2, cz);
@@ -257,7 +257,7 @@ function buildMausoleum(Mz){
   const hoodTex = nicheTex.clone(); hoodTex.needsUpdate = true; hoodTex.repeat.set(1 / 3.2, 1 / 3.2);
   const hoodMats = M_COL.hood.map(c => mk({color: c, roughness: .9, side: THREE.DoubleSide, map: hoodTex}));
   // muqarnas cornice and crenellated crest round the top of the block, as on the qibla front in the photographs
-  { const ch = 1.3, pr = .7, cornTex = nicheTex.clone(); cornTex.needsUpdate = true; cornTex.repeat.set(2 * outer / 3.2, ch / 3.2);
+  { const ch = 1.3, pr = 1.6, cornTex = nicheTex.clone();      // projects 1.6 m (review f: deeper) cornTex.needsUpdate = true; cornTex.repeat.set(2 * outer / 3.2, ch / 3.2);
     const cm = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: cornTex});
     for (const sgn of [-1, 1]) for (let t = 0; t < 3; t++){ const p = pr * (t + 1) / 3, yb = bt - 1.4 + t * (ch + 1.4) / 3, hh = (ch + 1.4) / 3;   // three tiers stepping out (a deep muqarnas cornice, photographs)
       const bx = add(new THREE.Mesh(new THREE.BoxGeometry(2 * outer + 2 * p, hh, p + .6), cm)); bx.position.set(cx, yb + hh / 2, cz + sgn * (outer + p / 2 - .3));
@@ -397,9 +397,9 @@ function buildSahn(d){
   // inside each iwan, along both side walls (2008 photograph; heights by eye, C): a marble dado, smooth plaster above, and a carved stucco inscription band below the springing
   // raised iwan floors (review d; 2008 photograph): a platform 0.2 m above the sahn with a marble step edge, covered in rows of prayer carpets (C)
   if (!LOW){ const rug = canvasTex(256, 512, (g, w, h) => { g.fillStyle = '#7d2f2a'; g.fillRect(0, 0, w, h); for (let k = 0; k < 4; k++){ const x = k * w / 4;
-      g.fillStyle = '#2f5d55'; g.fillRect(x + 6, 10, w / 4 - 12, h - 20); g.fillStyle = '#c9b48a'; g.fillRect(x + 12, 16, w / 4 - 24, 6); g.fillRect(x + 12, h - 22, w / 4 - 24, 6);
+      g.fillStyle = '#5d6b78'; g.fillRect(x + 6, 10, w / 4 - 12, h - 20); g.fillStyle = '#c9b48a'; g.fillRect(x + 12, 16, w / 4 - 24, 6); g.fillRect(x + 12, h - 22, w / 4 - 24, 6);
       g.beginPath(); g.moveTo(x + 12, 60); g.quadraticCurveTo(x + w / 8, 18, x + w / 4 - 12, 60); g.strokeStyle = '#c9b48a'; g.lineWidth = 4; g.stroke();
-      for (let j = 80; j < h - 30; j += 26){ g.fillStyle = j % 52 ? '#3d6e64' : '#27504a'; g.fillRect(x + 18, j, w / 4 - 36, 12); } } });
+      for (let j = 80; j < h - 30; j += 26){ g.fillStyle = j % 52 ? '#6f7d8a' : '#4f5c68'; g.fillRect(x + 18, j, w / 4 - 36, 12); } } });
     rug.repeat.set(1 / 4, 1 / 8); const rugM = mk({color: 0xffffff, roughness: 1, map: rug}), edgeM = flat(0xe1dbcc, THREE.DoubleSide);
     for (const iw of d.iwans){ const ax = iw.dir === 'E' || iw.dir === 'W', L = Math.abs(iw.end - iw.edge) - 1.2, W = iw.w - .3, sg = Math.sign(iw.end - iw.edge), mid = iw.edge + sg * (1.2 + L / 2);
       const g = new THREE.BoxGeometry(ax ? L : W, .2, ax ? W : L); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * (ax ? L : W), uv.getY(i) * (ax ? W : L));
@@ -1067,9 +1067,9 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
   { // vertical ribs as on the photographed dome: modulate the radius round the axis, fading out toward the crown (12 ribs in low mode, 24 otherwise)
     const pos = domeGeo.attributes.position, nRib = LOW ? 12 : 24, H = D.crown - D.spring;
     for (let i = 0; i < pos.count; i++){ const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i), r = Math.hypot(x, z); if (r < 1e-3) continue;
-      const f = 1 + .028 * Math.cos(nRib * Math.atan2(z, x)) * Math.max(0, 1 - y / (H * .92)); pos.setXYZ(i, x * f, y, z * f); }
+      const f = 1; pos.setXYZ(i, x * f, y, z * f); }   // smooth: the photographs show no ribs (review f)
     domeGeo.computeVertexNormals(); }
-  const dome = add(new THREE.Mesh(domeGeo, domeMat));
+  const dome = add(new THREE.Mesh(domeGeo, domeMat)); dome.userData.keep = true;      // kept out of the merge, so it carries no grain (it read as grey)
   dome.position.set(D.cx, D.spring, D.cz);
   // (the ring of openings in the dome shell is gone: the photographs show the windows in the drum, not in the dome; review d)
   const fin = add(new THREE.Mesh(new THREE.CylinderGeometry(.09, .2, D.finial_top - D.crown, 8), stone));       // a slender rod with a ball and a crescent (not a spike)
