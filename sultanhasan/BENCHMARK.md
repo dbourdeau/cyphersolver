@@ -170,3 +170,6 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
    afternoon sun with 4096 px soft shadows, a painted sky dome (zenith blue to a pale warm haze) that also lights the scene as
    a PMREM environment map, a matching distance haze, and grime in the lowest 4.5 m of every stone wall by world height.
    Screen-space ambient occlusion needs three.js post-processing add-ons that are not vendored here: not done.
+   Low mode had grown to 57-65k triangles and failed part 4 (3.36 s, 28.5 fps): it now keeps 8-sided minaret cylinders, a
+   16-ring dome, plain pointed merlons, flat mausoleum frames without hoods, no iwan-front cresting and no 3D mihrab; phone
+   proxy 2.63 s, TBT 189 ms, 33.6 fps (47k triangles). A ?tri=1 debug switch reports triangles per build stage.
