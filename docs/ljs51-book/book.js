@@ -1109,6 +1109,10 @@ el.addEventListener('pointerdown', e => {
   const meshes = leaves.filter(L => L.group.visible && !L.anim).flatMap(L => L.pick);
   const hit = ray.intersectObjects(meshes, false)[0];
   if (!hit) return;
+  if (window.bookViewer?.onPick) {   // tools.js: a click on a marked passage opens it instead of turning the page
+    const at = pageAt(hit);
+    if (at && window.bookViewer.onPick(at, e)) { e.stopImmediatePropagation(); return; }
+  }
   const L = hit.object.userData.leaf, x0 = worldX(e);
   if (x0 === null) return;
   const top = L.t === 0 ? leaves.find(l => goal(l) === 0) : [...leaves].reverse().find(l => goal(l) === 1);
@@ -1354,13 +1358,17 @@ function paintTranslation(entries) {
 
 // Sample English ink in the same transformed photo UVs as the manuscript scan.
 function translationShader(shader) {
-  const ink = this.userData.translationInk;
+  const ink = this.userData.translationInk, note = this.userData.annotationInk;
   shader.uniforms.translationInkMap = ink.map;
   shader.uniforms.showTranslationInk = ink.show;
+  shader.uniforms.annotationMap = note.map;
+  shader.uniforms.showAnnotation = note.show;
   shader.fragmentShader = shader.fragmentShader.replace('#include <map_pars_fragment>', `
     #include <map_pars_fragment>
     uniform sampler2D translationInkMap;
     uniform bool showTranslationInk;
+    uniform sampler2D annotationMap;
+    uniform bool showAnnotation;
   `).replace('#include <map_fragment>', `
     #include <map_fragment>
     #ifdef USE_MAP
@@ -1371,16 +1379,24 @@ function translationShader(shader) {
         vec3 surface = ink.rgb + paper * clamp(diffuseColor.rgb - ink.rgb, -0.027, 0.027);
         diffuseColor.rgb = mix(diffuseColor.rgb, surface, ink.a);
       }
+      if (showAnnotation) {   // tools.js: chain boxes and deciphered letters drawn on the page
+        vec4 note = texture2D(annotationMap, vMapUv);
+        diffuseColor.rgb = mix(diffuseColor.rgb, note.rgb, note.a);
+      }
     #endif
   `);
 }
-
-function bindTranslation(mat, map) {
+function inkUniforms(mat) {
   if (!mat.userData.translationInk) {
     mat.userData.translationInk = { map: { value: null }, show: { value: false } };
+    mat.userData.annotationInk = { map: { value: null }, show: { value: false } };
     mat.onBeforeCompile = translationShader;
     mat.needsUpdate = true;
   }
+}
+
+function bindTranslation(mat, map) {
+  inkUniforms(mat);
   const ink = mat.userData.translationInk;
   if (ink.show.value && ink.map.value === map) return;
   ink.map.value = map;
@@ -1447,6 +1463,55 @@ function updateTranslations() {
   translationStatus.hidden = !status;
 }
 
+// ---- annotations painted by tools.js ------------------------------------------------------------------
+// tools.js hands a painter (page id -> canvas in page-image coordinates, or null); the visible pages get it as
+// a second ink layer. bookViewer.annotate(null) removes it, bookViewer.repaint() redraws after a change.
+let annotator = null, annotationVersion = 0;
+const annotationTextures = new Map(), annotated = new Set();
+function updateAnnotations() {
+  const want = new Set();
+  const faces = [[leaves[current], false], [leaves[current - 1], true]];
+  for (const L of leaves) if (moving(L)) faces.push([L, false], [L, true]);
+  for (const [L, back] of faces) {
+    if (!annotator || !L || L.board || !L.group.visible) continue;
+    const mat = back ? L.backMat : L.frontMat;
+    if (!mat?.map) continue;
+    const id = (back ? L.back : L.front).id, key = id + '@' + annotationVersion;
+    if (!annotationTextures.has(key)) {
+      const canvas = annotator(id);
+      annotationTextures.set(key, canvas ? Object.assign(new THREE.CanvasTexture(canvas), { colorSpace: THREE.SRGBColorSpace }) : null);
+    }
+    const map = annotationTextures.get(key);
+    if (!map) continue;
+    inkUniforms(mat);
+    const note = mat.userData.annotationInk;
+    if (note.map.value !== map || !note.show.value) { note.map.value = map; note.show.value = true; redraw = true; }
+    want.add(mat);
+  }
+  for (const mat of annotated) if (!want.has(mat)) { mat.userData.annotationInk.show.value = false; mat.userData.annotationInk.map.value = null; redraw = true; }
+  annotated.clear(); for (const m of want) annotated.add(m);
+  for (const [key, map] of annotationTextures) if (!key.endsWith('@' + annotationVersion) || annotationTextures.size > 24) {
+    if ([...annotated].some(m => m.userData.annotationInk.map.value === map)) continue;
+    map?.dispose(); annotationTextures.delete(key);
+  }
+}
+// The page and the point (fractions of the page image) under a pointer hit, for tools.js.
+const triA = new THREE.Vector3(), triB = new THREE.Vector3(), triC = new THREE.Vector3(), localHit = new THREE.Vector3();
+function pageAt(hit) {
+  const L = hit.object.userData.leaf, mat = hit.object.material;
+  if (!L || L.board || !hit.face) return null;
+  const front = mat === L.frontMat;
+  if (!front && mat !== L.backMat) return null;
+  const entry = texCache.get(mat), g = hit.object.geometry;
+  const attr = g.attributes[['uv', 'uv1', 'uv2'][entry?.channel || 0]] || g.attributes.uv;
+  if (!attr) return null;
+  const pos = g.attributes.position, { a, b, c } = hit.face;
+  hit.object.worldToLocal(localHit.copy(hit.point));
+  const uv = THREE.Triangle.getInterpolation(localHit, triA.fromBufferAttribute(pos, a), triB.fromBufferAttribute(pos, b), triC.fromBufferAttribute(pos, c),
+    new THREE.Vector2().fromBufferAttribute(attr, a), new THREE.Vector2().fromBufferAttribute(attr, b), new THREE.Vector2().fromBufferAttribute(attr, c), new THREE.Vector2());
+  return { id: (front ? L.front : L.back).id, u: entry?.mirror ? 1 - uv.x : uv.x, v: 1 - uv.y };
+}
+
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
 if (!EMBED && !MOGILA) Promise.resolve(roomReady).then(() => import('./shelf.js')).then(({ addShelf }) => addShelf({
@@ -1490,6 +1555,9 @@ window.bookViewer = {
   get current() { return current; },
   goTo, forward, backward,
   jump(c) { setOpening(Math.max(0, Math.min(N, c))); },
+  annotate(painter) { annotator = painter; annotationVersion++; redraw = true; },
+  repaint() { annotationVersion++; redraw = true; },
+  onPick: null,
 };
 dispatchEvent(new Event('book-ready'));
 book.position.x = MX * (OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0);
@@ -1557,6 +1625,7 @@ function frame(now) {
   serviceTextures();
   updateDetails(now);
   if (translationEnabled) updateTranslations();
+  if (annotator || annotated.size) updateAnnotations();
   if (EMBED && !redraw) return;
   redraw = false;
   renderer.setRenderTarget(roomBuffer || null);

@@ -63,9 +63,37 @@ function resolve(q) {
 const cache = {};
 const data = name => cache[name] ??= fetch(new URL(name, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({}));
 const hue = id => { let x = 0; for (const ch of id) x = (x * 31 + ch.charCodeAt(0)) % 360; return x; };
+const pageOfNumber = n => '0084_' + String(n).padStart(4, '0');
+// Data the synchronous painters need, loaded once (LJS 51 only).
+const D = {};
+const ready = () => D.ok ??= Promise.all(['chains.json', 'signs.json', 'translations.json', 'decipher.json', 'families.json'].map(data))
+  .then(([chains, signs, trans, dec, fam]) => Object.assign(D, { chains, signs, trans, dec, fam }));
+// a sign's place in its page's glyph sprite: signs counted line by line in signs.json order
+function tileOf(id, r, k) { const rows = D.signs?.[id] || []; let i = 0; for (let j = 0; j < r; j++) i += rows[j][3].length; return i + k; }
+function glyphStyle(id, i, px = 44) {
+  const s = px / 32;
+  return `background:#fff url(${B.BASE}glyphs/${id}.jpg) ${-(i % 16) * 32 * s}px ${-Math.floor(i / 16) * 32 * s}px / ${16 * 32 * s}px auto;width:${px}px;height:${px}px`;
+}
+// Boxes of each chain on a page: the lines its transcription names (decipher.json) when there are any, else the
+// segmenter's cipher lines in the recorded range; one box per run of consecutive lines.
+function chainBoxes(id) {
+  const rows = D.signs?.[id] || [], named = D.dec?.pages?.[id]?.chainLines || {}, out = [];
+  for (const ch of D.chains?.[id] || []) for (const [a, z] of ch.ranges) {
+    if (a == null) continue;
+    const inRange = rows.filter(r => r[0] >= a && r[0] <= z);
+    // a range with no cipher line is where the chain's plaintext (or the compiler's answer) runs on: boxed as plaintext
+    const plain = !named[ch.id] && !inRange.some(r => r[1] === 'cipher');
+    const lines = named[ch.id] ? inRange.filter(r => named[ch.id].includes(r[0])) : plain ? inRange : inRange.filter(r => r[1] === 'cipher');
+    const runs = [];
+    for (const r of lines) { const run = runs[runs.length - 1]; if (run && r[0] - run[run.length - 1][0] === 1) run.push(r); else runs.push([r]); }
+    runs.forEach(run => out.push({ chain: ch.id, plain, first: !out.some(o => o.chain === ch.id && o.plain === plain), range: [a, z], plaintext: !!ch.plaintext,
+      box: [Math.min(...run.map(r => r[2][0])), Math.min(...run.map(r => r[2][1])), Math.max(...run.map(r => r[2][2])), Math.max(...run.map(r => r[2][3]))] }));
+  }
+  return out;
+}
 
 // ---- state in the hash: #o=40&v=reader&b=12&t=1&s=1 ---------------------------------------------------
-const state = { view: null, b: null, text: false, signs: false };
+const state = { view: null, b: null, text: false, signs: false, letters: false, marks: false, flash: null };
 function writeHash() {
   const q = new URLSearchParams();
   q.set('o', B.current);
@@ -73,6 +101,8 @@ function writeHash() {
   if (state.view === 'compare' && state.b != null) q.set('b', state.b);
   if (state.text) q.set('t', 1);
   if (state.signs) q.set('s', 1);
+  if (state.letters) q.set('d', 1);
+  if (state.marks) q.set('m', 1);
   history.replaceState(null, '', '#' + q);
 }
 
@@ -98,9 +128,25 @@ document.head.append(h('style', { text: `
   .pg.blank { background:transparent; box-shadow:none; }
   .hl { position:absolute; border:2px solid hsla(var(--h),80%,62%,.9); background:hsla(var(--h),80%,55%,.10); border-radius:3px; cursor:pointer; }
   .hl:hover, .hl.on { background:hsla(var(--h),80%,55%,.26); }
+  .hl.plain { border-style:dashed; background:transparent; }
+  .hl.plain .tag { background:hsla(var(--h),40%,35%,.9); }
   .hl .tag { position:absolute; top:-17px; right:0; font:11px/1.3 system-ui,sans-serif; padding:0 4px; border-radius:3px;
     background:hsla(var(--h),70%,40%,.95); color:#fff; white-space:nowrap; }
-  .sg { position:absolute; border:1px solid rgba(255,214,120,.85); pointer-events:none; }
+  .sg { position:absolute; border:1px solid rgba(255,214,120,.6); cursor:pointer; }
+  .sg.on { border-color:hsla(var(--h),85%,55%,.85); }
+  .sg:hover { background:rgba(255,230,140,.25); }
+  .sg.same { background:hsla(var(--h),90%,60%,.33); border-width:2px; }
+  .sg.flash { outline:3px solid #ffe14d; outline-offset:2px; animation:flash 1s ease-in-out 4; }
+  @keyframes flash { 50% { outline-color:transparent; } }
+  .lt { position:absolute; left:50%; bottom:100%; transform:translateX(-50%); margin-bottom:1px; pointer-events:none;
+    font:600 22px/1.05 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif; color:hsl(var(--h),75%,22%);
+    background:rgba(255,250,236,.9); border:1px solid hsla(var(--h),70%,45%,.6); border-radius:4px; padding:0 3px; white-space:nowrap; }
+  .gl { display:inline-block; vertical-align:middle; border-radius:3px; border:1px solid var(--line); }
+  .nb { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:8px; margin-top:8px; }
+  .nb button { display:flex; flex-direction:column; align-items:center; gap:3px; padding:6px 4px; white-space:normal; font-size:11.5px; }
+  .nb .ar, .modal .ar { font-family:"Amiri","Noto Naskh Arabic",serif; font-size:17px; }
+  .sim { display:flex; flex-wrap:wrap; gap:5px; margin-top:4px; }
+  .sim button { font-size:12px; padding:2px 7px; }
   .tr { position:absolute; border:1px dashed rgba(170,210,255,.8); pointer-events:none; }
   .compare { display:grid; grid-template-columns:1fr 1fr; height:100%; }
   .compare > div { position:relative; display:flex; flex-direction:column; min-width:0; border-left:1px solid var(--line); }
@@ -184,7 +230,7 @@ class Spread {
     this.stage.addEventListener('wheel', e => { e.preventDefault(); this.zoomAt(e.deltaY < 0 ? 1.15 : 1 / 1.15, e); }, { passive: false });
     const pts = new Map(); let last = null, pinch = null;
     this.stage.addEventListener('pointerdown', e => {
-      if (e.target.closest('.hl')) return;
+      if (e.target.closest('.hl, .sg')) return;
       this.stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, e); last = e; this.stage.classList.add('dragging');
     });
     this.stage.addEventListener('pointermove', e => {
@@ -229,36 +275,45 @@ class Spread {
     if (isLJS) this.mark();
   }
   async mark() {
-    const [chains, signs, trans] = await Promise.all([data('chains.json'), data('signs.json'), data('translations.json')]);
+    await ready();
     for (const pg of this.zoomer.querySelectorAll('.pg[data-id]')) {
-      const id = pg.dataset.id, rows = signs[id] || [];
+      const id = pg.dataset.id, rows = D.signs[id] || [], dp = D.dec.pages?.[id] || {};
       pg.querySelectorAll('.hl,.sg,.tr').forEach(e => e.remove());
-      const box = (b, cls, extra = {}) => h('div', Object.assign({ class: cls,
-        style: `left:${b[0] * 100}%;top:${b[1] * 100}%;width:${(b[2] - b[0]) * 100}%;height:${(b[3] - b[1]) * 100}%;${extra.style || ''}` }, extra.attrs || {}));
-      for (const ch of chains[id] || []) for (const [a, z] of ch.ranges) {
-        if (a == null) continue;
-        // the segmenter's cipher lines inside the chain's line range, one box per run of consecutive lines
-        // (the compiler's naskh between them is left out); all lines if the segmenter called none cipher
-        const inRange = rows.filter(r => r[0] >= a && r[0] <= z);
-        const ciph = inRange.filter(r => r[1] === 'cipher');
-        const lines = ciph.length ? ciph : inRange;
-        if (!lines.length) continue;
-        const runs = [];
-        for (const r of lines) { const run = runs[runs.length - 1]; if (run && r[0] - run[run.length - 1][0] === 1) run.push(r); else runs.push([r]); }
-        runs.forEach((run, k) => {
-          const u = [Math.min(...run.map(r => r[2][0])), Math.min(...run.map(r => r[2][1])),
-                     Math.max(...run.map(r => r[2][2])), Math.max(...run.map(r => r[2][3]))];
-          const el = box(u, 'hl', { style: `--h:${hue(ch.id)}`, attrs: { title: `${ch.id}, lines ${a}–${z}${ch.plaintext ? '' : ' · no plaintext'}`, 'data-chain': ch.id } });
-          if (!k) el.append(h('span', { class: 'tag', text: ch.id }));
-          el.onclick = e => { e.stopPropagation(); this.onChain?.(ch.id); };
-          pg.append(el);
-        });
-        if (state.signs) for (const r of lines) for (const sgn of r[3]) pg.append(box(sgn, 'sg'));
+      const pos = b => `left:${b[0] * 100}%;top:${b[1] * 100}%;width:${(b[2] - b[0]) * 100}%;height:${(b[3] - b[1]) * 100}%;`;
+      for (const cb of chainBoxes(id)) {
+        const el = h('div', { class: 'hl' + (cb.plain ? ' plain' : ''), style: pos(cb.box) + `--h:${hue(cb.chain)}`, 'data-chain': cb.chain,
+          title: cb.plain ? `${cb.chain}: its plaintext or the compiler's answer, lines ${cb.range[0]}–${cb.range[1]}`
+            : `${cb.chain}, lines ${cb.range[0]}–${cb.range[1]}${cb.plaintext ? '' : ' · no plaintext'}` });
+        if (cb.first) el.append(h('span', { class: 'tag', text: cb.plain ? `${cb.chain} · plaintext` : cb.chain }));
+        el.onclick = e => { e.stopPropagation(); this.onChain?.(cb.chain); };
+        pg.append(el);
       }
-      if (state.signs) for (const t of trans[id] || []) for (const r of t.regions || []) pg.append(box(r.box, 'tr'));
+      if (state.signs || state.letters) {
+        let tile = 0;
+        rows.forEach((row, r) => {
+          const cells = dp.lines?.[row[0]];
+          row[3].forEach((b, k) => {
+            const i = tile++, cell = cells?.[k];
+            if (!cell && !(state.signs && row[1] === 'cipher')) return;
+            const el = h('div', { class: 'sg' + (cell ? ' on' : ''), style: pos(b) + (cell ? `--h:${hue(cell[0])}` : ''),
+              'data-key': cell ? cell[0] + '|' + cell[1] : '',
+              title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : ''} · click for similar signs`
+                : 'segmented sign · click for similar signs' });
+            if (state.letters && cell?.[2]) el.append(h('span', { class: 'lt', lang: 'ar', text: cell[2] }));
+            el.onmouseenter = () => this.same(cell ? el.dataset.key : null);
+            el.onmouseleave = () => this.same(null);
+            el.onclick = ev => { ev.stopPropagation(); openGlyph(id, r, k, i); };
+            const f = state.flash;
+            if (f && f.id === id && f.r === r && f.k === k) el.classList.add('flash');
+            pg.append(el);
+          });
+        });
+      }
+      if (state.signs) for (const t of D.trans[id] || []) for (const rg of t.regions || []) pg.append(h('div', { class: 'tr', style: pos(rg.box) }));
     }
     this.highlight(highlighted);
   }
+  same(key) { this.zoomer.querySelectorAll('.sg.on').forEach(e => e.classList.toggle('same', !!key && e.dataset.key === key)); }
   highlight(id) { this.zoomer.querySelectorAll('.hl').forEach(e => e.classList.toggle('on', e.dataset.chain === id)); }
 }
 let highlighted = null;
@@ -273,19 +328,76 @@ const nextBtn = h('button', { type: 'button', onclick: () => B.forward() }, B.rt
 const signsBtn = isLJS ? h('button', { type: 'button', title: 'Show the segmented signs and translated regions (S)', 'aria-pressed': 'false',
   onclick: () => toggleSigns() }, 'Signs') : null;
 reader.head.firstChild.after(readerTitle);
+const lettersBtn = isLJS ? h('button', { type: 'button', title: 'Write the key letter over every sign of a transcribed chain (D)', 'aria-pressed': 'false',
+  onclick: () => toggleLetters() }, 'Decipher') : null;
 reader.head.lastChild.before(...(B.rtl ? [nextBtn, prevBtn] : [prevBtn, nextBtn]), ...zoomBtns,
-  h('button', { type: 'button', title: 'Fit (0)', onclick: () => readerSpread.fit() }, 'Fit'), signsBtn || '');
+  h('button', { type: 'button', title: 'Fit (0)', onclick: () => readerSpread.fit() }, 'Fit'), signsBtn || '', lettersBtn || '');
 const readerSpread = new Spread(reader.body, { onChain: id => { showText(true, id); } });
 function toggleReader(on = reader.el.hidden) {
   if (on) { closeViews(); open(reader.el, () => { state.view = null; press('reader', false); writeHash(); }); state.view = 'reader'; press('reader', true); readerSpread.show(B.current); }
   else close(reader.el);
   writeHash();
 }
+function remark() { if (!reader.el.hidden) readerSpread.mark(); if (!compare.el.hidden) { cmpA.mark(); cmpB.mark(); } }
 function toggleSigns(on = !state.signs) {
   state.signs = on; signsBtn?.setAttribute('aria-pressed', String(on));
-  readerSpread.mark(); if (!compare.el.hidden) { cmpA.mark(); cmpB.mark(); }
-  writeHash();
+  remark(); writeHash();
 }
+// Decipher: the key letter over each sign, in the reader and on the 3D pages.
+async function toggleLetters(on = !state.letters) {
+  state.letters = on; lettersBtn?.setAttribute('aria-pressed', String(on)); press('decipher', on);
+  remark(); await paint3d(); writeHash();
+}
+// Marks on the 3D book: chain boxes (and the letters when Decipher is on); a click on a box opens its text.
+async function toggleMarks(on = !state.marks) {
+  state.marks = on; press('marks', on);
+  await paint3d(); writeHash();
+}
+async function paint3d() {
+  if (!isLJS) return;
+  await ready();
+  B.annotate(state.marks || state.letters ? paintPage : null);
+}
+function paintPage(id) {
+  const boxes = state.marks ? chainBoxes(id) : [], cells = state.letters ? D.dec.pages?.[id]?.lines : null;
+  if (!boxes.length && !cells) return null;
+  const W = 900, H = 1300, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+  for (const cb of boxes) {
+    const [x0, y0, x1, y1] = cb.box, c = hue(cb.chain);
+    if (!cb.plain) { ctx.fillStyle = `hsla(${c},80%,55%,.10)`; ctx.fillRect(x0 * W, y0 * H, (x1 - x0) * W, (y1 - y0) * H); }
+    ctx.setLineDash(cb.plain ? [10, 7] : []);
+    ctx.strokeStyle = `hsla(${c},80%,42%,.9)`; ctx.lineWidth = 3; ctx.strokeRect(x0 * W, y0 * H, (x1 - x0) * W, (y1 - y0) * H);
+    ctx.setLineDash([]);
+    if (cb.first) {
+      ctx.font = '600 19px system-ui, sans-serif'; const tw = ctx.measureText(cb.chain).width + 10;
+      ctx.fillStyle = `hsla(${c},70%,36%,.95)`; ctx.fillRect(x1 * W - tw, y0 * H - 24, tw, 22);
+      ctx.fillStyle = '#fff'; ctx.fillText(cb.chain, x1 * W - tw + 5, y0 * H - 7);
+    }
+  }
+  if (cells) {
+    for (const row of D.signs[id] || []) {
+      const line = cells[row[0]]; if (!line) continue;
+      row[3].forEach((b, k) => {
+        const cell = line[k]; if (!cell?.[2]) return;
+        const c = hue(cell[0]), cx = (b[0] + b[2]) / 2 * W, top = b[1] * H, size = Math.max(14, Math.min(30, (b[3] - b[1]) * H * .55));
+        ctx.font = `600 ${size}px Amiri, "Noto Naskh Arabic", "Traditional Arabic", serif`;
+        const tw = ctx.measureText(cell[2]).width + 6;
+        ctx.fillStyle = 'rgba(255,250,236,.92)'; ctx.fillRect(cx - tw / 2, top - size - 2, tw, size + 2);
+        ctx.fillStyle = `hsl(${c},75%,22%)`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+        ctx.fillText(cell[2], cx, top - 1); ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic';
+      });
+    }
+  }
+  return cv;
+}
+B.onPick = at => {
+  if (!isLJS || !(state.marks || state.letters) || !D.chains) return false;
+  const hit = chainBoxes(at.id).find(b => at.u >= b.box[0] && at.u <= b.box[2] && at.v >= b.box[1] && at.v <= b.box[3]);
+  if (!hit) return false;
+  showText(true, hit.chain);
+  return true;
+};
 
 // ---- compare ---------------------------------------------------------------------------------------------------
 const compare = overlay('Compare two openings');
@@ -372,9 +484,22 @@ const drawerBody = h('div', { class: 'ov-body' });
 drawer.append(h('div', { class: 'ov-head' }, h('h2', { text: 'Text of this opening' }),
   h('button', { type: 'button', title: 'Close (T)', onclick: () => showText(false) }, 'Close')), drawerBody);
 document.body.append(drawer);
+function goToChain(id) {
+  for (const [pid, list] of Object.entries(D.chains)) if (list.some(c => c.id === id)) { B.jump(openingOf.get(pid)); showText(true, id); return; }
+}
+function similarAlphabets(id) {
+  const f = D.fam?.chains?.[id];
+  if (!f) return null;
+  const fam = (D.fam.families[f.family] || []).filter(c => c !== id);
+  return h('details', { class: 'meta' }, h('summary', { text: `Alphabets with similar sign shapes${fam.length ? ` · shape family of ${fam.length + 1}` : ''}` }),
+    h('div', { class: 'sim' }, ...f.similar.map(([c, sc]) => h('button', { type: 'button', title: fam.includes(c) ? 'same shape family' : '', onclick: () => goToChain(c) },
+      `${fam.includes(c) ? '● ' : ''}${c} · ${Math.round(sc * 100)}%`))),
+    h('p', { text: 'Cosine similarity of the chains’ glyph-cluster histograms: shapes alike, not a shown shared key.' }));
+}
 async function fillText() {
   if (drawer.hidden) return;
-  const [chains, trans] = await Promise.all([data('chains.json'), data('translations.json')]);
+  await ready();
+  const { chains, trans } = D;
   const s = spread(B.current);
   drawerBody.replaceChildren();
   for (const p of [s.first, s.second]) {
@@ -394,12 +519,16 @@ async function fillText() {
         h('div', { class: 'meta', text: [ch.certainty && `certainty ${ch.certainty}`, ch.answered && `compiler's answer: ${ch.answered}`].filter(Boolean).join(' · ') }),
         ch.style ? h('details', { class: 'meta' }, h('summary', { text: 'Script' }), h('p', { text: ch.style })) : null,
         ch.key.length ? h('details', {}, h('summary', { class: 'meta', text: `Key, by eye (${ch.key.length} signs)` }),
-          h('table', {}, h('tr', {}, h('th', { text: 'sign' }), h('th', { text: 'letter' }), h('th', { text: 'count' })),
+          h('table', {}, h('tr', {}, h('th', { text: 'sign' }), h('th', { text: '' }), h('th', { text: 'letter' }), h('th', { text: 'count' })),
             ...ch.key.map(([sg, let_, st]) => {
               const n = +((let_.match(/\((\d+)\)/) || [])[1] || 0), l = let_.replace(/\s*\(\d+\)/, '');
-              return h('tr', { title: st }, h('td', { text: sg }), h('td', { class: 'l', lang: 'ar', text: l }),
+              const g = D.dec.glyph?.[ch.id]?.[sg];
+              const crop = g ? h('span', { class: 'gl', title: 'first occurrence; click for similar signs', style: glyphStyle(g[0], tileOf(...g), 30) + ';cursor:pointer',
+                onclick: () => openGlyph(g[0], g[1], g[2], tileOf(...g)) }) : '';
+              return h('tr', { title: st }, h('td', { text: sg }), h('td', {}, crop), h('td', { class: 'l', lang: 'ar', text: l }),
                 h('td', {}, h('span', { class: 'bar-s', style: `width:${Math.round(60 * n / max)}px` }), ` ${n || ''}`));
             }))) : null,
+        similarAlphabets(ch.id),
         ch.href ? h('a', { href: ch.href, class: 'meta' }, 'Write-up →') : null);
       card.onmouseenter = () => { highlighted = ch.id; readerSpread.highlight(ch.id); };
       drawerBody.append(card);
@@ -579,6 +708,42 @@ function toggleLeaf(on = leafOv.el.hidden) {
   writeHash();
 }
 
+// ---- a sign and its look-alikes ---------------------------------------------------------------------------------
+const glyphBox = h('section', { class: 'modal', hidden: true, role: 'dialog', 'aria-label': 'Similar signs' });
+const glyphBody = h('div', { class: 'ov-body' });
+glyphBox.append(h('div', { class: 'ov-head' }, h('h2', { text: 'This sign and the nearest-looking signs in the book' }),
+  h('button', { type: 'button', onclick: () => close(glyphBox) }, 'Close')), glyphBody);
+document.body.append(glyphBox);
+const nbCache = {};
+async function openGlyph(id, r, k, i) {
+  await ready();
+  const nb = await (nbCache[id] ??= fetch(new URL(`glyphs/${id}.json`, import.meta.url)).then(x => x.ok ? x.json() : { n: [] }).catch(() => ({ n: [] })));
+  const cellAt = (pid, rr, kk) => D.dec.pages?.[pid]?.lines?.[D.signs[pid]?.[rr]?.[0]]?.[kk] || null;
+  const cell = cellAt(id, r, k), page = pageById.get(id);
+  const sameCount = cell ? Object.values(D.dec.pages).reduce((n, p) => n + Object.values(p.lines).flat().filter(c => c && c[0] === cell[0] && c[1] === cell[1]).length, 0) : 0;
+  glyphBody.replaceChildren(
+    h('div', { style: 'display:flex;gap:14px;align-items:center;margin:8px 0' },
+      h('span', { class: 'gl', style: glyphStyle(id, i, 88) }),
+      h('div', {}, h('b', { text: `${lbl(page)}, line ${D.signs[id][r][0]}, sign ${k + 1} from the right` }),
+        cell ? h('div', {}, `${cell[0]} · ${cell[1]} → `, cell[2] ? h('bdi', { class: 'ar', lang: 'ar', style: 'font-size:22px;margin:0 4px', text: cell[2] }) : '(no letter)',
+          h('div', { class: 'muted', text: `${cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : ''}` }))
+          : h('div', { class: 'muted', text: 'Not in a transcribed chain line.' }))),
+    h('p', { class: 'muted', text: 'Nearest by shape anywhere in LJS 51 (outline features of the segmented crops; a similar shape, not proof of the same sign or letter). Click one to go there.' }),
+    h('div', { class: 'nb' }, ...(nb.n[i] || []).map(([n, rr, kk, sim]) => {
+      const pid = pageOfNumber(n), c2 = cellAt(pid, rr, kk);
+      return h('button', { type: 'button', title: 'Go to this sign', onclick: () => {
+        close(glyphBox); state.flash = { id: pid, r: rr, k: kk };
+        if (!state.signs && !state.letters) { state.signs = true; signsBtn?.setAttribute('aria-pressed', 'true'); }
+        const c = openingOf.get(pid);
+        B.jump(c); if (reader.el.hidden) toggleReader(true); else readerSpread.show(c);
+        writeHash();
+      } }, h('span', { class: 'gl', style: glyphStyle(pid, tileOf(pid, rr, kk), 52) }),
+        h('span', { text: `${lbl(pageById.get(pid))} · ${sim}%` }),
+        c2 ? h('span', {}, `${c2[0]} ${c2[1]} `, c2[2] ? h('bdi', { class: 'ar', lang: 'ar', text: c2[2] }) : '') : h('span', { class: 'muted', text: '—' }));
+    })));
+  if (glyphBox.hidden) open(glyphBox);
+}
+
 // ---- help --------------------------------------------------------------------------------------------------------
 const helpBox = h('section', { class: 'modal', hidden: true, role: 'dialog', 'aria-label': 'Keyboard shortcuts' });
 const keys = [
@@ -587,7 +752,9 @@ const keys = [
   ['R', 'reader: the open spread flat, zoomable (+ − 0, wheel, pinch, drag)'],
   ['O', 'every opening as thumbnails'],
   isLJS && ['T', 'text of the open pages: plaintext, translation, key'],
-  isLJS && ['S', 'show the segmented signs in the reader'],
+  isLJS && ['S', 'show the segmented signs in the reader; click any sign for the nearest-looking signs in the book'],
+  isLJS && ['D', 'decipher: the key letter over every sign of a transcribed chain (reader and 3D pages)'],
+  isLJS && ['M', 'mark the cipher passages on the 3D pages; click a box to read it'],
   ['/', 'search' + (isLJS ? ' folios, chains, Arabic and English' : ' folios')],
   ['G', 'go to a folio' + (isLJS ? ', opening or chain' : ' or opening')],
   ['C', 'compare two openings side by side'],
@@ -611,6 +778,8 @@ tool('search', 'Search', '/', 'Search the book', () => openSearch());
 tool('goto', 'Go to', 'G', 'Go to a folio', () => openGoto());
 tool('compare', 'Compare', 'C', 'Two openings side by side', () => toggleCompare());
 tool('leaf', 'Hold leaf', 'L', 'Lift a leaf out and turn it over', () => toggleLeaf());
+tool('decipher', 'Decipher', 'D', 'Write the key letter over each cipher sign, in the reader and on the 3D pages', () => toggleLetters(), isLJS);
+tool('marks', 'Mark pages', 'M', 'Box each cipher passage on the 3D pages; click a box to read it', () => toggleMarks(), isLJS);
 tool('star', '☆', 'B', 'Bookmark this opening', () => toggleBookmark());
 tool('help', '?', '?', 'Keyboard shortcuts', () => toggleHelp());
 syncStar();
@@ -622,7 +791,7 @@ addEventListener('keydown', e => {
   if (typing) return;
   if (document.getElementById('fly')?.getAttribute('aria-pressed') === 'true' && !stack.length && /^[wasdqec ]$/i.test(e.key)) return;   // fly mode's movement keys (C and S are also Compare and Signs)
   const top = stack[stack.length - 1]?.el;
-  const modalOpen = top && (top === searchBox || top === gotoBox || top === helpBox || top === pagesOv.el);
+  const modalOpen = top && (top === searchBox || top === gotoBox || top === helpBox || top === pagesOv.el || top === glyphBox);
   if (modalOpen && e.key.startsWith('Arrow')) { e.preventDefault(); return; }   // don't turn pages behind a list
   const k = e.key;
   const act = {
@@ -630,7 +799,7 @@ addEventListener('keydown', e => {
     '/': () => openSearch(), g: () => openGoto(), G: () => openGoto(), c: () => toggleCompare(), C: () => toggleCompare(),
     l: () => toggleLeaf(), L: () => toggleLeaf(), f: () => flipLeaf(), F: () => flipLeaf(),
     b: () => toggleBookmark(), B: () => toggleBookmark(), '?': () => toggleHelp(),
-    ...(isLJS ? { t: () => showText(), T: () => showText(), s: () => toggleSigns(), S: () => toggleSigns() } : {}),
+    ...(isLJS ? { t: () => showText(), T: () => showText(), s: () => toggleSigns(), S: () => toggleSigns(), d: () => toggleLetters(), D: () => toggleLetters(), m: () => toggleMarks(), M: () => toggleMarks() } : {}),
   }[k];
   if (act) { act(); e.preventDefault(); return; }
   if (!reader.el.hidden && ['+', '=', '-', '0'].includes(k)) {
@@ -655,6 +824,8 @@ readerTitle.textContent = openingLabel(B.current);
   if (o != null && /^\d+$/.test(o) && +o !== B.current) B.jump(+o);
   if (hq.get('b') != null) state.b = Math.max(0, Math.min(N, +hq.get('b') || 0));
   if (hq.get('s') === '1' && isLJS) toggleSigns(true);
+  if (hq.get('d') === '1' && isLJS) toggleLetters(true);
+  if (hq.get('m') === '1' && isLJS) toggleMarks(true);
   const v = hq.get('v');
   if (v === 'reader') toggleReader(true);
   else if (v === 'compare') toggleCompare(true);
