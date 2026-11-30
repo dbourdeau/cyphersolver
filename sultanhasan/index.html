@@ -694,6 +694,17 @@ function buildPortal(d){
   put(new THREE.ExtrudeGeometry(fsh, {depth: .5, bevelEnabled: false}), stoneA, 0, 0, 0);
   const field = flat(0xa89a78, THREE.DoubleSide);
   for (const sd of [-1, 1]) for (const [y0, y1] of [[7.5, 11.2], [12.5, 17.5], [19, 24], [25.5, 29.5]]) box(3.6, y1 - y0, .25, field, sd * 9.6, y0, .1);
+  // second detail pass (confidence C for the exact patterns): cells on the hood tiers, an ablaq lintel, panelled door leaves with studs, flanking window pairs
+  { const red = flat(0xb2574a, THREE.DoubleSide), cream = flat(0xe4d9bd, THREE.DoubleSide), wood = flat(0x5b3d2a, THREE.DoubleSide), stud = flat(0xb89b4a, THREE.DoubleSide);
+    if (!LOW){ const ht = nicheTex.clone(); ht.needsUpdate = true; ht.repeat.set(1, 1); const hm = mk({color: 0xd9ceb2, roughness: .9, side: THREE.DoubleSide, map: ht});
+      for (let i = 0; i < nt; i++) put(new THREE.PlaneGeometry(P.recess_w - .6 - i * .95, th), hm, 0, P.hood_y0 + i * th + th / 2, -T + 2.43); }
+    const nb = 9, lw = (P.door_w + 1.2) / nb, ly = P.door_top + .05;                                        // ablaq lintel: nine alternating blocks
+    for (let k = 0; k < nb; k++) box(lw, .55, .22, k % 2 ? cream : red, (k - (nb - 1) / 2) * lw, ly, -T + .42);
+    const lh = P.door_top - P.platform; for (const sd of [-1, 1]){                                         // two leaves, each with three panels and studs
+      for (let r = 0; r < 3; r++) box(P.door_w / 2 - .35, lh / 3 - .35, .1, wood, sd * P.door_w / 4, P.platform + .25 + r * lh / 3, -T + .53);
+      for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) box(.14, .14, .06, stud, sd * (P.door_w / 4 + (c ? .6 : -.6)), P.platform + .6 + r * lh / 4.3, -T + .62); }
+    const wg = new THREE.Shape(archShape(.95, 2.6, .7).getPoints(10).map(q => new THREE.Vector2(q.x, q.y)));   // windows either side of the door, under the hood
+    for (const sd of [-1, 1]) for (const dy of [0]){ const m = new THREE.Mesh(new THREE.ShapeGeometry(wg), dark); m.position.set(sd * (P.recess_w / 2 - 1.3), P.door_top + 1.0 + dy, -T + .42); m.updateMatrix(); m.applyMatrix4(G); scene.add(m); } }
   // steps from the street up to the platform
   // Coste's flight runs along the façade to the right of the recess (viewer's right = local +x) and descends away from the door platform
   { const xs = P.recess_w / 2 + 0.3, xe = P.screen_w / 2 - 0.4, nSt = 9, dxs = (xe - xs) / nSt;
@@ -773,6 +784,15 @@ fetch('walls3d.json').then(r => r.json()).then(async d => {
     const bulb = add(new THREE.Mesh(new THREE.SphereGeometry(1.8, 14, 10), cream)); bulb.scale.y = 1.25; bulb.position.set(m.x, 79.3, m.z);
     seg(m.x, m.z, .5, .28, 79.9, M.finial_top - .6, 6);
     const ball = add(new THREE.Mesh(new THREE.SphereGeometry(.6, 10, 8), cream)); ball.position.set(m.x, M.finial_top - .6, m.z);
+    // openings: tall arched recesses on the four faces of the square shaft, two rows on the eight faces of the octagonal shaft, eight small arches round the lantern
+    const darkM = flat(0x2c3442, THREE.DoubleSide), lerp = (a, b, t) => a + (b - a) * t;
+    const face = (az, y, w, h, rad) => { const sh = new THREE.Shape(archShape(w, h, w * .6).getPoints(8).map(q => new THREE.Vector2(q.x, q.y))), mm = add(new THREE.Mesh(new THREE.ShapeGeometry(sh), darkM));
+      mm.position.set(m.x + Math.sin(az) * rad, y, m.z + Math.cos(az) * rad); mm.rotation.y = az; };
+    const sq0 = M.base, sq1 = g1 - 2.4, sqY = sq0 + (sq1 - sq0) * .35, sqH = Math.min(9, (sq1 - sq0) * .45);
+    for (let k = 0; k < 4; k++) face(k * Math.PI / 2, sqY, 2.2, sqH, lerp(4.6, 4.0, (sqY - sq0) / (sq1 - sq0)) * .7071 + .03);
+    for (const [fy, fh] of [[g1 + 2.0, 4.6], [g1 + 9.5, 4.6]]) if (fy + fh < 70.5) for (let k = 0; k < 8; k++)
+      face(k * Math.PI / 4, fy, 1.3, fh, lerp(2.9, 2.4, (fy - g1 - .4) / (71.2 - g1 - .4)) * .9239 + .03);
+    for (let k = 0; k < 8; k++) face((2 * k + 1) * Math.PI / 8, 74.2, .9, 2.8, 2.0 * .981 + .03);
   }
 
   await tick();
