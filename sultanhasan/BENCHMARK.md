@@ -219,3 +219,8 @@ overlap). The reviewer is a separate agent given only the pair images and the sc
   floored rooms reached; one 9 m2 room stays closed. All assumed (C): no source shows the upper plans. Waypoints: 27, with an
   upper cell at 9, 15, 21 and 27 m in the SW madrasa and one in each of the others: 27 of 27 reached. Low mode keeps one climb per
   stair and merges wall fills (phone proxy 2.64 s, TBT 185 ms, 34 fps). walls3d.json 201 KB (check raised to 300 KB).
+- 1 Dec, measuring after the seven steps: edge overlap with the references rose from a mean 0.47 to 0.59 (4 of 8 views at or above 0.6;
+  was 3 of 8). Part 2 now runs over 28 spots (the four upper-storey cells added), 224 views: 61 pass (27%), median flat share 28%; the
+  roof had read as flat ochre (70% flat), so it now has the stone-flag paving (14% flat), and the detail metric now excludes any
+  blue-dominant block as sky (the sky dome is a darker blue gradient than the flat sky it had). The cell niches now have a plaster
+  back. The cells, the corridor, the vestibule and the courts stay the flattest (40-50%): plain rooms.

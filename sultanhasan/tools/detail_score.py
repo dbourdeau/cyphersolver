@@ -20,7 +20,7 @@ def flat_share(path):
     lum = a @ [.299, .587, .114]
     L = lum.reshape(h // BLOCK, BLOCK, w // BLOCK, BLOCK).swapaxes(1, 2).reshape(h // BLOCK, w // BLOCK, -1)
     C = a.reshape(h // BLOCK, BLOCK, w // BLOCK, BLOCK, 3).swapaxes(1, 2).reshape(h // BLOCK, w // BLOCK, -1, 3).mean(2)
-    sky = (C[..., 2] > C[..., 0] + 4) & (C.mean(-1) > 170)
+    sky = (C[..., 2] > C[..., 0] + 20) & (C[..., 2] > C[..., 1] + 5)          # blue-dominant blocks (the sky dome is now a darker blue gradient)
     flat = (L.std(-1) < FLAT_STD) & ~sky
     return float(flat.sum() / flat.size), flat
 
