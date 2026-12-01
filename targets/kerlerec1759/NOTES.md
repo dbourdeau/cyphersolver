@@ -2,7 +2,7 @@
 
 Status: in progress (no site page yet; target files and checks only)
 
-Next step (integration review, 24 Nov 2026): not written up yet, because the open pieces are still workable online. No. 206 stands at 278-279 of 295 cipher words (94.2-94.6%), under the 95% bar; codes 107 and 209, both in no. 206, would lift it over the bar. Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758, 247, 256, 263, 277, 279, 284, 308, 332; C13A 39-43, plain-curl IIIF route below) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
+Next step (integration review, 24 Nov 2026): not written up yet, because the open pieces are still workable online. No. 206 stands at 270 of 295 cipher words (91.5%) since the ten gutter restorations were bracketed as holes (decision of 1 Dec 2026, section "Gutter restorations" below; 279 before), under the 95% bar; codes 107 and 209, both in no. 206, would add two words (272, 92.2%), and the rest needs the gutter groups (microfilm or the leaves). Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758, 247, 256, 263, 277, 279, 284, 308, 332; C13A 39-43, plain-curl IIIF route below) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
 
 Class: read in part (read with known key). The key is the Marine ministry clerks' own decipherments of twelve other
 Kerlérec despatches (two in the first round, ten more in the follow-up of 14 November 2026, below), cut into
@@ -333,7 +333,7 @@ held-out pages (96.0%; 200 shuffled keys, at most 17.8%). To rebuild and re-run 
 `scripts/compare_a_with_pusch.py --pusch <your_table.tsv>` gives the check of the clerks' basis (a) values against his
 table (213 of 257 equal with our copy). Do not commit the table, the merged key or any extracted text of the article.
 
-## Gutter restorations counted as holes (Andrew Beling, 15 Nov 2026, PR #655 thread)
+## Gutter restorations counted as holes (Andrew Beling, 15 Nov 2026, PR #655 thread; applied 1 Dec 2026)
 
 [Contributor's report; the figures are not re-measured here.] After PR #655 was merged, Andrew Beling (with AI agents)
 wrote on the thread (https://github.com/dbourdeau/cyphersolver/pull/655, comment of 15 Nov 2026) that nine words of
@@ -350,13 +350,34 @@ Checked here (1 Dec 2026), files only: `reading_fr_206.txt` prints *longues*, *p
 and the profile shares stay as they are; bracketing the ten restorations and re-measuring is left to the maintainer and
 the contributor (proposed share change: 206 279 -> 271 or 270, 215 179 -> 178; total 558 -> 549 or 548 of 585).
 
+**Applied, 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026).** The ten restorations are now bracketed as supplied
+text in `reading_fr_206.txt`, `reading_fr_215.txt`, `readings/no206_1759-07-03.md` and `readings/no215_1759-09-17.md`
+(section 2): chif[f]re, sévè[re]s, long[u]es, [pas]ser (the second *passer*, f. 81v l. 13-14), mili[t]aire,
+éparg[ne]r, [m]oi (*comme moi*), pruden[te], cet[te] in no. 206, and [mo]ment in no. 215. The decoded files and the
+English translations are unchanged (the decodes already show the losses as [??]). The reading files are authoritative
+for these words. Recount:
+
+| count | no. 206 | no. 207 | no. 215 | total |
+|---|---|---|---|---|
+| strict count of record, before | 279/295 | 100/103 | 179/187 | 558/585 (0.954) |
+| strict count of record, after | 270/295 (0.915) | 100/103 | 178/187 (0.952) | 548/585 (0.937) |
+| `measure_reading.py`, before | 371/387 | 129/133 | 218/223 | 718/743 |
+| `measure_reading.py`, after | 362/387 | 129/133 | 217/223 | 708/743 |
+
+The strict count is the integration count of 14 Nov (its parser is not in the folder); the after figure is that count
+less the ten words, each of which was unbracketed and counted read, and none of which was among the slip restorations
+already counted as holes (`readings/DOUBTS.md`). `measure_reading.py` (clear lines included) was re-run and
+`reading_measurements.json` regenerated; it moves by nine in no. 206 and one in no. 215, as expected. The decision expected 549/585 (0.938): that is the contributor's nine-word figure, with *chiffre* left
+unbracketed; with chif[f]re, the tenth restoration the decision names, the count is 548/585 (0.937). Class unchanged:
+read in part (it was already under the read bar). Credit: Andrew Beling, with AI agents.
+
 ## Remaining gaps
 
 - Groups lost in the binding gutter at the line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7) - blocker:
   needs-physical-access; no second copy in C13A 41-42; the Library of Congress microfilm (Louisiana Colonial Records
   Project, reel 48) or the leaves themselves would restore them. Ten words bridging these losses are restored by sense
-  and still printed unbracketed in the readings (Andrew Beling, 15 Nov 2026; section above); bracketing them lowers
-  no. 206 to 271 (or 270) of 295 and no. 215 to 178 of 187.
+  (Andrew Beling, 15 Nov 2026) and, since 1 Dec 2026, bracketed in the readings and counted as holes (no. 206 270 of
+  295, no. 215 178 of 187; section above).
 - Codes 107 and 209 in no. 206 have no value in the clerks' pairs of twelve glossed despatches or in Pusch's table -
   blocker: open-codes; context suggests *surpris* and *ô(ter)* (`readings/DOUBTS.md`); left as holes. (591 was settled
   in the follow-up: *autorité*.)
