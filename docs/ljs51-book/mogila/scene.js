@@ -11,6 +11,11 @@ const tableTop = new THREE.Vector3(-1.35, 1.8, -.78);
 
 // hd: after the room has loaded at web resolution, replace the scan with the one carrying the original
 // 4096 px photographs (KTX2, GPU-compressed), when the renderer can transcode them.
+// Where the site's name board stands (wordmark-sign.js): on the low red-panelled cabinet under the window, its
+// back against the wall, in view from the reading table. Measured by casting rays down onto the cabinet top
+// (y = 1.36-1.39 over a 10-unit run, 30 Nov 2026); the board is about 65 cm wide.
+export const SIGN = { position: new THREE.Vector3(8.427, 1.36, -20.149), outward: new THREE.Vector3(-.7317, 0, .6816), width: 3.8, lean: .1 };
+
 export async function furnishMogila(scene, anisotropy, { renderer = null, hd = false, onSharper = null } = {}) {
   // Photo-scanned furniture from Poly Haven (CC0): a carved Gothic table raised to desk height, the book's
   // contact plane (y = 0) on its top, and two carved chairs. If it cannot load, a plain modelled table stands in.

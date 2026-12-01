@@ -100,6 +100,7 @@ renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.shadowMap.autoUpdate = !EMBED;
 let redraw = true;
+const tickers = [];   // things in the room that animate on their own for a while (each returns true while it moves)
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
@@ -1529,6 +1530,12 @@ function pageAt(hit) {
 
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
+// The site's name board, only in the Mogiła library: the Ẓāhirīya and the Sultan Hasan iwan are places of burial
+// and prayer, and carry no sign of ours.
+if (MOGILA && !SULTANHASAN && !DESK) Promise.resolve(roomReady).then(() => Promise.all([import('./wordmark-sign.js'), import('./mogila/scene.js')]))
+  .then(([{ addWordmarkSign }, { SIGN }]) => addWordmarkSign(scene, { ...SIGN, camera, anisotropy: maxAniso }))
+  .then(sign => { tickers.push(now => sign.update(now)); window.__sign = sign; redraw = true; })
+  .catch(error => console.warn('The name board could not be placed.', error));
 // the Sultan Hasan model has no bookcase (nothing documents the complex's library): no shelf there
 if ((!EMBED || MOGILA) && !SULTANHASAN) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
   MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
@@ -1637,6 +1644,7 @@ function frame(now) {
   }
   if(fly?.active){fly.update(now);redraw=true;}else controls.update();   // fly mode moves the camera without OrbitControls' change event; the embedded loop only draws on redraw
   if (shelf?.update(now)) redraw = true;
+  for (const tick of tickers) if (tick(now)) redraw = true;   // the name board's decipherment
   if (camGlide) {
     const k = Math.min(1, (now - camGlide.t0) / 1700), e = ease(k);
     camera.position.lerpVectors(camGlide.p0, camGlide.p1, e);
