@@ -2813,6 +2813,11 @@ PAGES = [
          blurb='Eleven runs of lower-case cipher words in a clear Spanish letter, read with the shift key 313 that the letter names and that Narv&aacute;ez published for another letter of the fondo: the death of a General Landeros, a newspaper &ldquo;El L&aacute;tigo&rdquo; to be printed in Tlaxcala, greetings from friends, a cover address in Puebla, the signature. 23 of 32 cipher words read as typed. Read in part.',
          quote='&ldquo;anule la 103, y haga uso de la 313&rdquo;',
          rights='Images: CEHM-Carso, Fondo DCXXI (Archivo de F&eacute;lix D&iacute;az), via visor.cehm.org.mx; transcription and application of the key by WAINUT'),
+    dict(slug='wellington1922b', label='Wellington letters 1922', year='1922', y=1922.8, place='&ldquo;J.W.Wellington&rdquo; &rarr; unknown recipient', st='partial', stt='read in part',
+         title='&ldquo;J.W.Wellington&rdquo;: three letters in number-letter groups, October&ndash;November 1922',
+         blurb='Three typed felicista letters of 1922 hide names and sentences in hyphenated groups of numbers and letters, one sign per letter; the third also has 19 runs of red letters in a 4-3-2 shift. Pencil slips filed with the letters give the plain text of most groups: the key was rebuilt from the slips of two letters and, in a test frozen and timestamped before it ran, read the third against its own slip (98.8% of 258 signs). 225 of 258 cipher words come out clean (87%); the rest are the encipherer&rsquo;s typing slips and doubtful names. All the work is by AI agents, and no person has checked it.',
+         quote='&ldquo;NOMBRE DE GUERRA ES MATEO LOPEZ&rdquo;',
+         rights='Text only: the CEHM-Carso images (Fondo DCXXI, Archivo de F&eacute;lix D&iacute;az, visor.cehm.org.mx) are linked, not reproduced; transcription, key and reading by Andrew Beling with AI agents'),
     dict(slug='spaen1808', label='Van Spaen 1808', year='1808', y=1808.0, place='D&uuml;sseldorf &rarr; The Hague', st='stuck', stt='key not found',
          title='Van Spaen to Van der Goes, 12 and 15 January 1808',
          blurb='A letter and its annex in a plain numerical code reaching at least 1339, 303 groups (DECODE R1941). The archive inventory places them with the commissioners for the districts ceded around Zevenaar, writing from D&uuml;sseldorf. No key was found on DECODE or in print, and the text is too short for a ciphertext-only attack; not solved.',
@@ -3942,6 +3947,7 @@ IMAGES['duron1911'] = ('duron1911_lead.jpg', 'The cipher of the telegram as type
 IMAGES['duhart1921'] = ('duhart1921_lead.jpg', 'Page 1 of the letter of 29 August 1921: the first four runs of typed capitals among the Spanish text', 'CEHM-Carso, Fondo DCXXI, DCXXI.3.231.1, image 0001, via visor.cehm.org.mx')
 IMAGES['sanchez1922'] = ('sanchez1922_lead.jpg', 'Page 2 of the letter of 12 January 1922: cipher words typed among the Spanish text, the greetings from friends', 'CEHM-Carso, Fondo DCXXI, DCXXI.3.323.1, image 0002, via visor.cehm.org.mx')
 IMAGES['argumedo1921'] = None
+IMAGES['wellington1922b'] = None
 IMAGES['murguia1914'] = ('murguia1914_lead.jpg', 'Page 4 of the typed copy: two-figure groups with the contemporary pencil decipherment above them', 'CEHM-Carso, Fondo LXVIII-1, LXVIII-1.14.1943.1, image 0004, via visor.cehm.org.mx')
 IMAGES['ewsum1535'] = ('ewsum1535_lead.jpg', 'Left page, top: the writer&rsquo;s key alphabet, his clear note on the null sign and the first lines of cipher', 'Groninger Archieven, 696 Familie van Ewsum, inv. nr. 595, scan 1, via archieven.nl')
 IMAGES['ljs51f48r'] = ('ljs51f48r_lead.jpg', 'F. 48r, the heading and the first six lines of the cipher block', 'University of Pennsylvania, Kislak Center, LJS 51, f. 48r, via OPenn (image 0084_0100)')
