@@ -353,6 +353,15 @@
     "contextual inference",
     "manual reconstruction"
    ]
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Brice Dudout (with Claude), comment on issue #697 after it was closed, 25 Nov 2026; contributor's report, sheet and edited files not in the repository: blind sign check of ten doubtful places on the full-size BAV images (reader saw shapes only; 3 hidden controls right; rule and boxes hashed before any crop; key.json unchanged). Six transcription changes proposed: 298r H1/4 four-minim m i (Victorie), 68r 05/5 x (Milano), 68r 13/6 n (gian-, so giannetto), 68r 10/1 9 (dovea venire), 68r 18/5 9 (facendo); confirmed as transcribed: 68r 19/3, 298r 15/5, 298r 03/2 (IZ), 68r 18/4 CROSS, 68r 01/5 (l, with a probable writer's correction, left forced). With the changes his count is 151/282 (53.5%) against 145/281 (51.6%). Not applied: the files are Andrew Aymeloglu's and he has not answered; the counted share is unchanged."
   }
  ],
  "outcome": {
@@ -490,6 +499,13 @@
     "role": "new cipher",
     "note": "ff. 68r and 198r found by paging all 816 images of Vat. lat. 8214",
     "date": "2026-11-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/697"
+   },
+   {
+    "date": "2026-11-25",
+    "note": "blind sign check of ten doubtful places on the BAV images; six transcription changes proposed, not yet adopted (issue #697 comment after closing)",
+    "role": "verification",
+    "who": "dudout",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/697"
    }
   ]

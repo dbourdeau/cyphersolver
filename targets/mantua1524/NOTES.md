@@ -89,15 +89,49 @@ For each document, in `aaymeloglu/`: the transcription (`transcription-298.tsv`,
 
 The contributor's own reading with notes per passage is `aaymeloglu/reading.md`; the sign inventory `aaymeloglu/signs.md`.
 
+## Blind sign check of ten doubtful places (Brice Dudout, 25 Nov 2026), a proposal
+
+Brice Dudout (with Claude), comment on issue #697 after it was closed (25 Nov 2026,
+https://github.com/dbourdeau/cyphersolver/issues/697). [contributor's report, not checked here: his sheet, rule and
+edited files are not in the repository, and the contributor's files below are unchanged.]
+
+A human reader (Brice Dudout) compared ten doubtful signs on the full-size BAV images with examples of the same hand on
+the same leaf, chosen beforehand, seeing shapes only (no key, no reading); the sheet was built and scored by AI agents.
+Three hidden controls (68r 11 the second 7 of *cavalcato*, 68r 19 the x of *orinato*, 298r 05 the first `m i`), all
+right; selection rule and box coordinates hashed before any crop. `key.json` unchanged (sha256 f78de9d1…).
+
+Proposed transcription changes (no key value changes):
+
+| place | was | matched shape | proposed | tier |
+|---|---|---|---|---|
+| 298r H1/4 | `p# i n{m}? i 7 o o 9+ 8 m i 2` (uf[n]fctorie) | `m i` (four minims) | `p# m i 7 o o 9+ 8 m i 2` = Victorie | doubt → strict |
+| 68r 05/5 | `e+ m i ss# 9 p+{?} 9+` (milauo) | x | `... 9 x 9+` = Milano | lenient → strict |
+| 68r 13/6 | `3 m i 9 m{n}? o` (giam) | n | `3 m i 9 n o` = gian- | lenient → strict |
+| 68r 14/1 | `-netto` | no sign change | lenient only through 13/6, so giannetto is read | lenient → strict |
+| 68r 10/1 | `s 9+ p# 2 7 p# 2 x m i 8 2` (douecuenire) | 9 | `... 2 9 p# ...` = dovea venire | doubt → strict |
+| 68r 18/5 | `i 7 7 2 n o s 9+` (fccendo) | 9 | `i 9 7 2 n o s 9+` = facendo | lenient → strict |
+
+Confirmed as transcribed (no gain): 68r 19/3 *orincto* (the sign is 7, stays lenient); 298r 15/5 *dfnari* (i, not 2;
+the exception "i reads e" stands); 298r 03/2 (the box sign matches IZ of 298r 20, not H or BOX, supporting the
+re-transcription); 68r 18/4 CROSS (neither x nor 4, stays unread); 68r 01/5 *haveti* (`l{?}` is an l; points under the
+l and under the blotted o and the raised `l a` of 01/6 look like the writer's own expunction and interlinear
+correction, so *haveti*, *havesti* or *havesi*; left forced).
+
+Counts he gives with the changes (`running_text.py`): 298r-v 39/95 → 40/95, 68r 95/172 → 100/173, 198r 11/14
+unchanged, all 145/281 (51.6%) → 151/282 (53.5%) (150/281 if *dovea venire* stays one token). `verify.py` and
+`running_text.py --check` pass on his edited copy. The edits are offered as a PR against `aaymeloglu/` if Andrew
+Aymeloglu agrees; no answer from him on the thread by 1 Dec 2026, so nothing is applied. His "before" figures agree with the counts
+above (52% of 281; 41%, 55%, 79%); the counted share moves only when the owner adopts the edits, with a solution step.
+
 ## Remaining gaps
 
 - The source of Benzoni's quotation for 68r ("orine" tinte di "sangue", "sano et gagliardo") - blocker: needs-physical-access; the candidate texts (a clear minute in Federico's copialettere, ASMn, Archivio Gonzaga; a decipherment among Castiglione's papers in the BAV; La Rocca's notes) are not online as far as checked; Vat. lat. 8211 frames 1-113 and 190-209 checked, no decipherment of 68r (Escalation, print)
 - The ASMn original of f. 298 (Suardino, Archivio Gonzaga, Carteggio estero: Spagna) may carry a chancery decipherment; likewise Capino's letter of 198r (Carteggio estero: Milano) - blocker: needs-physical-access; not online, not seen; it would give the first values above grade S
-- Victorie in the heading of 298r (key output `uf[n]fctorie`; the minim cluster after the crossed p shows three minims, not the four of `m i`) - blocker: illegible; the full-size image does not settle the cluster; the court's presence at Vitoria makes the place plausible
+- Victorie in the heading of 298r (key output `uf[n]fctorie`; the minim cluster after the crossed p shows three minims, not the four of `m i`) - blocker: illegible; the full-size image does not settle the cluster; the court's presence at Vitoria makes the place plausible; Brice Dudout's blind sign check (25 Nov 2026, above) matched the cluster to the four-minim `m i`, giving Victorie from the signs (a proposal, not adopted)
 - `l o` reads t in most words but l in five (canceltere twice, lattro, caualto, alti) - blocker: open-codes; no graphic rule found to separate the two; a doubling device is speculation; those words are lenient
 - Code signs BOX, H and IZ (also CROSS and the looped C@), and the single-occurrence signs `p@`, `b+`, `8+`, `) )` - blocker: open-codes; the box referents are inferred from context and their exact titles remain open. H would need incompatible values
 - 68r lines 01-02 blotted and partly clear; the given name at 07-08 (key output `cchilte`, probably Achille) and the clear "salve" (02, 10) remain uncertain - blocker: illegible; lines 01-02 are blotted on the only image, the given name requires two substitutions and "salve" has no secure interpretation
-- 68r second check partial: 5 of 23 lines plus targeted checks of disputed signs - blocker: not-attempted; the other 18 lines can be second-checked from the images
+- 68r second check partial: 5 of 23 lines plus targeted checks of disputed signs (and Brice Dudout's blind sign check of ten places, 25 Nov 2026, not adopted) - blocker: not-attempted; the other 18 lines can be second-checked from the images
 - One-word values (q, o, bb, c, S, b, g1, p+) and the weak units mo, gr, bu - blocker: too-short; about 1,200 units in this key; any further letter in it would test them
 
 ## Escalation

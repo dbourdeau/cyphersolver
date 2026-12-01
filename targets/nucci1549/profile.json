@@ -333,6 +333,24 @@
    ],
    "what": "docs/_validate.py on validation.tsv (five pages, round-3 table), run once without --write by the packaging agent: underdetermined, meaning that an annealed key scored about as well as the reading (reading -2.298 per letter, annealer from a random key on the real text -2.293). Entered only as this failed step; no outcome.validation. The two held-out tests are not affected.",
    "result": "failed"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout's agent (Claude Opus 5.5, no person checking; #1070 comment before the merge, 29 Nov 2026; files not in the repository): the frozen round-3 table applied unchanged to two untried siblings, one reader, no A/B transcription; protocol, transcriptions and table stamped by FreeTSA 08:19:14 UTC before the decode, the decipherments read afterwards and stamped 08:20:47 UTC, score run once against 200 shuffles (seed 20261129). 401 c. 177r lines 1-16 (532 symbols): S = 0.821 against best control 0.301 (mean 0.252): passes the target's rule (>= 0.70, above every control), fails his own (>= 0.85 and best + 0.30). 427 c. 38r lines 1-2 (80 symbols, another hand, dotted figures, weak transcription): S = 0.235 against best 0.318: fails; the table does not apply as it is. Five values proposed after the score, untested: 4^ 0 = non, 2^ = Imb.re, 16^ = franzesi, 82^ = i, 6^ 5 = S. M.ta C."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling with AI agents (Claude Opus 5.5, no person checking; #1070 comment after the merge, 29 Nov 2026; files not in the repository): held-out test of Dudout's five values on 401 c. 177r line 17 to the end and 177v (767 symbols), two blind independent transcriptions settled from the images before 178 was opened, decipherment 178r-v read by a third agent who never saw 177; manifest stamped by FreeTSA 16:22:04 UTC (SHA-256 85ba043a...a717), one run against 1,000 shuffles. Round 3 + the five values: S = 0.767 against best 0.304 (mean 0.262): passes the target's rule (>= 0.70, above all controls), fails Dudout's 0.85; round 3 unchanged: 0.766 against 0.298. Per value (rule fixed before: at least 2 hits and more than half the occurrences): 4^ 0 = non 2 of 2, supported; 16^ = franzesi 1 of 1, not settled (the dot was settled by the lead, who knew the proposals); 2^ = Imb.re 0 of 1 (stands opposite 'di Ferrara'); 6^ 5 and 82^ absent. Not part of the rules: on lines 1-16, with their own transcription and reading, round 3 gives 0.873 (Dudout 0.821); seen after the run, untested: 11^ 13^ opposite 'il duca di Fiorenza', 6^ a general title sign, 30^ opposite 'lettere'. The table files are unchanged."
   }
  ],
  "outcome": {
@@ -459,13 +477,20 @@
     "note": "lead 2325 (ASF Florence sweep, research/sweep_2026-11_asf_florence/, 6 Nov 2026); the folder's documents are in that lead (issue #969)",
     "date": "2026-11-06",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Brice Dudout's agent (Claude Opus 5.5): frozen round-3 table tested on 401 c. 177r lines 1-16 (S 0.821, best control 0.301) and 427 c. 38r (fails); five values proposed (#1070 comment, 29 Nov 2026)",
+    "date": "2026-11-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1070"
    }
   ],
   "gaps": [
    {
     "item": "dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages)",
     "blocker": "open-codes",
-    "detail": "no settled value from the build pages; 401 cc. 177-178 and 427 cc. 37-38 not used"
+    "detail": "no settled value from the build pages; on 401 c. 177 (tests of 29 Nov 2026, files not in the repository) 4^ 0 = non was supported 2 of 2, 16^ = franzesi 1 of 1 and 2^ = Imb.re 0 of 1, none added to the table; 427 cc. 37-38 looks like another system"
    },
    {
     "item": "413 c. 625v L03 end to L04, L05 'de nod per oino', L07 'udie pe per per'",
