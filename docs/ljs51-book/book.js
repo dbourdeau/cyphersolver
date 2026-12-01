@@ -1600,12 +1600,14 @@ function fetchFromShelf(id) {
   setTimeout(() => shelf.take(id), 900);
 }
 // The catalogue (catalogue.js): every book, with the shelf's books fetched from the shelf and the rest opened.
-Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(async ([list]) => {
+Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(async ([shelfBooks]) => {
+  let list = shelfBooks;
   const button = $('catalogueBtn');
   if (!list.length || !button) return;
   await new Promise(r => setTimeout(r, 0));
-  const { addCatalogue } = await import('./catalogue.js');
-  addCatalogue({ list, button, current: BOOK,
+  const [{ addCatalogue }, { loadStacks }] = await Promise.all([import('./catalogue.js'), import('./genbook.js')]);
+  list = [...list, ...await loadStacks()];   // the open shelf's books and the closed stacks
+  addCatalogue({ list, button, current: BOOK, quiet: !MOGILA || SULTANHASAN,
     onShelf: id => !!shelf?.books.some(b => b.userData.entry.id === id && b.visible),
     fetchFromShelf, open: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); } });
 }).catch(error => console.error(error));

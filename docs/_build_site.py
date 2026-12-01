@@ -618,8 +618,13 @@ def write_stacks(idx, dates):
         if not f.exists() or not (HERE.parent / 'targets' / slug).is_dir(): continue   # target write-ups only
         n = _figure_count(f.read_text(encoding='utf-8'))
         if not n: continue
-        try: oc = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8')).get('outcome') or {}
-        except (OSError, ValueError): oc = {}
+        try: prof = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8'))
+        except (OSError, ValueError): prof = {}
+        oc = prof.get('outcome') or {}
+        # the shelfmark itself (no viewer, canvas or image numbers), the first two documents
+        marks = list(dict.fromkeys(re.split(r'\s*[;(]|,?\s+(?:via|Gallica|images?|canvas(?:es)?|views?)', d['shelfmark'])[0].strip(' ,.')
+                                   for d in (prof.get('documents') or []) if isinstance(d, dict) and d.get('shelfmark')))
+        shelf = '; '.join(marks[:2]) + ('; …' if len(marks) > 2 else '') if marks else None
         method = oc.get('method')
         if method in M.LABEL:
             label = M.LABEL[method]
@@ -627,7 +632,7 @@ def write_stacks(idx, dates):
         else: outcome = None
         out.append({'id': 'w-' + slug, 'slug': slug, 'gen': True, 'title': plain(p.get('title') or p.get('label') or slug),
                     'shortTitle': plain(p.get('label') or slug)[:40], 'date': plain(p.get('year')), 'place': plain(p.get('place')),
-                    'outcome': outcome, 'kind': 'unsolved' if method == M.NOT else 'solved',
+                    'outcome': outcome, 'shelf': shelf, 'kind': 'unsolved' if method == M.NOT else 'solved',
                     'added': dates.get(slug, {}).get('first'), 'figures': n})
     path = HERE / 'ljs51-book' / 'books' / 'writeups.json'
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))

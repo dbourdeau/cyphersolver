@@ -5,6 +5,7 @@
 // and it is carried to the table and opened.
 // Units are those of the book viewer: one unit is 18 cm and the table top is y = 0.
 import * as THREE from 'three';
+import { loadStacks, shelfFaces, hash } from './genbook.js';
 
 // The wall case on the reader's left, the nearest glazed case in view from the reading table.
 const ANCHOR = new THREE.Vector3(-14.6, 3.2, -3.0);
@@ -27,15 +28,24 @@ export async function addShelf({ world, camera, element, current, active, onTake
   // shelf order: the first collection (finished targets, then the open catalogue items), then the books made from
   // the other write-ups (auto: targets/_bookshelf/auto.py). A room with fewer places lends the first ones.
   const first = list.filter(e => !e.auto);
-  const entries = [...first.filter(e => e.kind !== 'unsolved'), ...first.filter(e => e.kind === 'unsolved'), ...list.filter(e => e.auto)];
+  // After the first collection the shelves rotate: the newest write-ups, then a selection from the made books and the
+  // closed stacks (books/writeups.json, bound in the browser) that changes every week. A room lends as many as it
+  // has places for; every book is in the catalogue either way.
+  const stacks = (await loadStacks()).map(e => ({ ...e, leaves: Math.ceil((e.figures || 2) / 2) + 4 }));
+  const rest = [...list.filter(e => e.auto), ...stacks];
+  const newest = rest.filter(e => e.added).sort((a, b) => b.added.localeCompare(a.added)).slice(0, 6);
+  const week = Math.floor((Date.now() / 864e5 + 3) / 7);           // changes each Monday (UTC)
+  const rotation = rest.filter(e => !newest.includes(e)).sort((a, b) => hash(a.id + week) - hash(b.id + week));
+  const entries = [...first.filter(e => e.kind !== 'unsolved'), ...first.filter(e => e.kind === 'unsolved'), ...newest, ...rotation];
   const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
   let chosen, along, outward, centre, stand, removedSlots = new Set();
   const bays = [];      // the stretches of case that hold lent books: { centre, along, outward, stand }
   if (layout) {
     const l = layout(entries, current);
     ({ along, outward, centre, stand } = l);
-    chosen = entries.map(e => { const s = l.slots.find(x => x.id === e.id); return s ? { s } : null; });   // a book the room has no place for stays off the shelf
+    chosen = entries.map(e => { const s = l.slots.find(x => x.id === e.id); return s ? { s, bay: s.bay ?? 0 } : null; });   // a book the room has no place for stays off the shelf
     bays.push({ centre, along, outward, stand, index: 0 });
+    if (l.cabinet) bays.push({ ...l.cabinet, index: 1 });           // the new acquisitions on the cabinet
   } else {
   // ---- choose the volumes to lend, bay by bay ---------------------------------------------------------
   // Every lendable volume in the glazed cases is grouped by the case face it stands in (its outward direction
@@ -166,6 +176,10 @@ export async function addShelf({ world, camera, element, current, active, onTake
     ? new THREE.MeshBasicMaterial({ map, color: new THREE.Color(shade, shade * .98, shade * .95), toneMapped: false })
     : new THREE.MeshStandardMaterial({ map, roughness: .96, metalness: 0 });
   async function assets(e) {
+    if (e.gen) {                                       // a book from the stacks: its boards and spine drawn here
+      const f = shelfFaces(e);
+      return { urls: { spine: await f.spine, front: await f.front, back: await f.back }, rtl: false };
+    }
     const base = e.id === 'ljs51' ? '' : e.id === 'voynich' ? 'voynich/' : `books/${e.id}/`;
     if (e.faces?.front) return { base, ...e.faces, rtl: e.id === 'ljs51' || e.direction === 'rtl' };   // listed in index.json
     const pages = await fetch(base + 'pages.json').then(r => r.json()).catch(() => null);
@@ -199,9 +213,10 @@ export async function addShelf({ world, camera, element, current, active, onTake
     assets(e).then(a => {
       if (!a) return;
       const m = (url, turn, shade = 1, spine = false) => surface(load(url, turn, spine), shade);
-      const page = id => `${a.base}pages/${id}.jpg`;
+      const page = id => a.urls ? a.urls[id] : `${a.base}pages/${id}.jpg`;
+      if (a.urls) Object.assign(a, { spine: 'spine', front: 'front', back: 'back' });
       // the spine photograph runs up the spine; lying flat it runs across, head to the reader's left
-      const edges = m(`${a.base}stack-left.jpg`, 0, .82);
+      const edges = m(a.urls ? 'books/stack-paper.jpg' : `${a.base}stack-left.jpg`, 0, .82);
       if (s.upright) {                                   // standing: the spine photograph as it is
         mats[4] = m(page(a.spine), 0, 1, true);
         mats[1] = m(page(a.front), 0, .58); mats[0] = m(page(a.back), 0, .5);
