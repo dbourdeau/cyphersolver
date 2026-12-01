@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approve merges: LJS 51 shapes</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --green:#2e7d32; --muted:#635f54; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 system-ui,sans-serif; }
+header { padding:16px 22px 10px; border-top:5px solid #873b2f; background:#efeadf; border-bottom:1px solid var(--line); }
+h1 { font:normal 1.8rem Georgia,serif; margin:0 0 4px; }
+header p { margin:4px 0; max-width:100ch; }
+.bar { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; padding:8px 22px; background:var(--paper); border-bottom:1px solid var(--line); font-size:.9rem; }
+.bar button { font:inherit; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.bar button.primary { background:#873b2f; color:#fff; border-color:#873b2f; }
+#count { font-weight:600; }
+main { padding:6px 22px 60px; }
+.sug { padding:10px 0 12px; border-bottom:1px solid var(--line); }
+.sug.yes { background:#eef6ee; } .sug.no { background:#f6efee; }
+.sug h2 { font:normal 1.1rem Georgia,serif; margin:2px 0 6px; }
+.sug h2 .meta { font:.8rem system-ui; color:var(--muted); }
+.row { display:grid; grid-template-columns:150px 1fr; gap:10px; align-items:start; margin:4px 0; }
+.row .lab { font-size:.85rem; padding-top:6px; }
+.row .lab b { display:block; font:normal 1rem Georgia,serif; }
+.row label.pick { display:flex; gap:6px; align-items:flex-start; cursor:pointer; }
+.signs { display:flex; flex-wrap:wrap; gap:5px; }
+.s { position:relative; width:66px; padding:3px 2px 2px; border:1px solid var(--line); border-radius:6px; background:#fff; text-align:center; }
+.s img { width:56px; height:56px; filter:invert(1); display:block; margin:0 auto; }
+.s .let { font:1.05rem/1.1 "Amiri","Noto Naskh Arabic",serif; color:#873b2f; }
+.s .cap { font-size:.58rem; color:var(--muted); line-height:1.15; }
+.small .s { border-color:#873b2f; box-shadow:inset 0 0 0 1px #873b2f; }
+.s.blocked { opacity:.35; }
+.s.blocked::after { content:"stays apart"; position:absolute; top:1px; left:0; right:0; font-size:.55rem; color:var(--red); }
+.choices { display:flex; flex-wrap:wrap; gap:6px 18px; margin:6px 0 0 160px; font-size:.9rem; }
+.choices input[type=text] { width:26em; max-width:50vw; font:.85rem system-ui; padding:2px 6px; border:1px solid var(--line); border-radius:4px; }
+.more { font-size:.75rem; color:var(--muted); align-self:center; }
+</style></head>
+<body>
+<header><h1>Approve merges of small shapes</h1>
+<p>Each block is a <strong>small shape</strong> (outlined in red, top row) and the <strong>two bigger shapes closest to it</strong>, with their signs nearest to the small shape shown first. Choose <b>merge into</b> one of them, or <b>keep apart</b>. Signs greyed with “stays apart” cannot join that shape (their cipher already has a sign there, or one of your reviews put them apart) and will stay where they are.</p>
+<p style="color:var(--muted);font-size:.85rem">Closest suggestions come first; the similarity in the heading is between the two shapes’ averages (1 = identical). Your choices are saved in this browser. When done, press <b>Download choices</b> and tell Claude: the file goes to Downloads as <code>ljs51-shape-merges.json</code>. Shape numbers are those of the current site and review page.</p></header>
+<div class="bar">
+<label><input type="checkbox" id="undecided"> only undecided</label>
+<label>similarity at least <select id="min"><option value="0">any</option><option value="0.5">0.5</option><option value="0.6" selected>0.6</option><option value="0.7">0.7</option></select></label>
+<span id="count"></span>
+<button class="primary" id="dl">Download choices</button>
+<button id="clear">Clear all</button>
+</div>
+<main id="main"></main>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-shape-merges-' + DATA.build;
+let st = JSON.parse(localStorage.getItem(KEY) || '{"pick":{},"notes":{}}');
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const save = () => { localStorage.setItem(KEY, JSON.stringify(st)); count(); };
+const tile = (s, blocked) => `<div class="s${blocked ? ' blocked' : ''}" title="Cipher ${esc(s.c)}, sign ${esc(s.l)}${s.let ? ' = ' + s.let : ''}, ${s.n}×${blocked ? ' · ' + esc(blocked) : ''}"><img src="../occ/${s.f}" alt="" loading="lazy"><div class="let">${s.let || '&nbsp;'}</div><div class="cap">${esc(s.c)} · ${esc(s.l)}</div></div>`;
+function count() {
+  const v = Object.values(st.pick); const y = v.filter(x => x && x !== 'no').length, n = v.filter(x => x === 'no').length;
+  $('count').textContent = `${y} merge${y === 1 ? '' : 's'} approved · ${n} kept apart · ${DATA.suggestions.length - y - n} undecided`;
+}
+function render() {
+  const min = +$('min').value, und = $('undecided').checked;
+  $('main').innerHTML = DATA.suggestions.filter(x => x.opts[0].sim >= min && (!und || !st.pick[x.id])).map(x => {
+    const p = st.pick[x.id];
+    return `<section class="sug${p && p !== 'no' ? ' yes' : p === 'no' ? ' no' : ''}" data-id="${x.id}"><h2>Shape ${x.id} <span class="meta">${x.n} signs · ${x.ciphers} ciphers · nearest: shape ${x.opts[0].id} (${x.opts[0].sim.toFixed(2)})</span></h2>` +
+      `<div class="row small"><div class="lab"><b>Shape ${x.id}</b>small shape</div><div class="signs">${x.signs.map(s => tile(s)).join('')}</div></div>` +
+      x.opts.map(o => `<div class="row"><label class="pick lab"><input type="radio" name="p${x.id}" value="${o.id}"${p == o.id ? ' checked' : ''}><span><b>Shape ${o.id}</b>${o.n} signs · ${o.ciphers} ciphers · ${o.sim.toFixed(2)}</span></label>` +
+        `<div class="signs">${x.signs.filter(s => o.blocked[s.c + '|' + s.l]).length ? '' : ''}${o.signs.map(s => tile(s)).join('')}${o.n > o.signs.length ? `<span class="more">+ ${o.n - o.signs.length} more</span>` : ''}</div></div>` +
+        (Object.keys(o.blocked).length ? `<div class="row"><div class="lab" style="font-size:.75rem;color:var(--red)">would stay apart if merged into ${o.id}</div><div class="signs">${x.signs.filter(s => o.blocked[s.c + '|' + s.l]).map(s => tile(s, o.blocked[s.c + '|' + s.l])).join('')}</div></div>` : '')).join('') +
+      `<div class="choices"><label><input type="radio" name="p${x.id}" value="no"${p === 'no' ? ' checked' : ''}> keep apart</label>` +
+      `<input type="text" data-note="${x.id}" placeholder="note (optional)" value="${esc(st.notes[x.id] || '')}"></div></section>`;
+  }).join('') || '<p>No suggestions to show.</p>';
+  count();
+}
+$('main').addEventListener('change', e => {
+  if (e.target.type === 'radio') { const id = e.target.closest('.sug').dataset.id; st.pick[id] = e.target.value; save();
+    const sec = e.target.closest('.sug'); sec.classList.toggle('yes', e.target.value !== 'no'); sec.classList.toggle('no', e.target.value === 'no'); }
+});
+$('main').addEventListener('input', e => { if (e.target.dataset.note) { st.notes[e.target.dataset.note] = e.target.value; save(); } });
+for (const id of ['undecided', 'min']) $(id).addEventListener('change', render);
+$('dl').addEventListener('click', () => {
+  const merges = [], apart = [];
+  for (const x of DATA.suggestions) {
+    const p = st.pick[x.id]; if (!p) continue;
+    if (p === 'no') { apart.push(x.id); continue; }
+    const o = x.opts.find(o => String(o.id) === String(p));
+    merges.push({ small: x.id, into: o.id, signs: x.signs.filter(s => !o.blocked[s.c + '|' + s.l]).map(s => s.k), stay: x.signs.filter(s => o.blocked[s.c + '|' + s.l]).map(s => s.k), target: o.signs.map(s => s.k) });
+  }
+  const notes = Object.fromEntries(Object.entries(st.notes).filter(([, v]) => v));
+  const out = { what: 'Merges of small LJS 51 shapes approved by eye', build: DATA.build, saved: new Date().toISOString(), merges, apart, notes };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'ljs51-shape-merges.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+$('clear').addEventListener('click', () => { if (confirm('Clear every choice?')) { st = { pick: {}, notes: {} }; save(); render(); } });
+render();
+</script>
+</body></html>
