@@ -2650,10 +2650,10 @@ PAGES = [
          blurb='Dispatch no. 16 of the Batavian charg&eacute; d&rsquo;affaires in Berlin, in a numerical code (DECODE R1944). The ministry&rsquo;s contemporary clear copy was found misfiled under R1946 and transcribed; the code groups were not decoded. It reports that a diplomat&rsquo;s cipher was stolen in St Petersburg.',
          quote='&ldquo;dat het bureau, waar in zyn Cyffer was, is geforceerd geworden&rdquo;',
          rights='Manuscript images: Nationaal Archief, The Hague, via DECODE R1944 and R1946'),
-    dict(slug='r1942', label='Hogendorp 1803', year='1803', y=1803, place='St Petersburg &rarr; The Hague', st='found', stt='subject identified',
+    dict(slug='r1942', label='Hogendorp 1803', year='1803', y=1803, place='St Petersburg &rarr; The Hague', st='solved', stt='decipherment of the time',
          title='Dirk van Hogendorp to Maarten van der Goes, 5 July 1803',
-         blurb='Hogendorp&rsquo;s dispatch no. 12 in a numerical nomenclator (DECODE R1942); the code was not decoded. Sillem&rsquo;s 1890 biography cites this dispatch for his attempt to reach Alexander I through the Dutch-born general Van Suchtelen after Vorontsov rebuffed him. The matching 1803 codebook, DECODE R1035, was identified but not yet applied to the 286 groups.',
-         quote='&ldquo;Hogendorp vond zijne houding althans zo wonderlijk dat hij naar andere kanalen zocht&rdquo;',
+         blurb='Hogendorp&rsquo;s ciphered dispatch no. 12 (DECODE R1942) is in Croiset&rsquo;s six-series Correspondentiecijffer, not the 1803 codebook R1035 as first thought. The Foreign Ministry&rsquo;s decipherment of the time is bound beside the cipher; tttzqw, with Gemini 4 Carbon, found and transcribed it and aligned all 287 groups. Letters are opened in St Petersburg, a channel to Alexander I runs through General van Suchtelen, and Hogendorp asks for a new cipher.',
+         quote='&ldquo;Ik vertrouw niet volkomen op ons Cyffer&rdquo;',
          rights='Manuscript image: Nationaal Archief, The Hague, via DECODE R1942'),
     dict(slug='r1892', label='Prince Frederick, late 1795', year='1795', y=1795.9, place='England &rarr; the Orange troops', st='partial', stt='read in part',
          title='Prince Frederick of Orange to an officer of the Orange troops, late 1795',
@@ -2748,10 +2748,10 @@ PAGES = [
          blurb='A copy of the mar&eacute;chal de Villars&rsquo;s letter to the abb&eacute; de Polignac, French plenipotentiary at Geertruidenberg, intercepted and kept in the Blenheim Papers (DECODE R8756, which has sender and receiver reversed). Between a clear opening and close are 173 groups of a code with values to 560, a different code from Torcy&rsquo;s letter in the same volume. Tomokiyo&rsquo;s 1710 Desmarets table and the marquis de Rose&rsquo;s code do not fit, and the letter is too short to attack without a key; not solved.',
          quote='&ldquo;Vous scavez, Monsieur, que je suis inform&eacute;&rdquo; &middot; the last clear words before the code',
          rights='British Library, Add MS 61575, via DECODE R8756'),
-    dict(slug='toulon1803', label='Toulon 1803', year='1803', y=1803.6, place='The Hague &rarr; St Petersburg', st='stuck', stt='key not digitised',
+    dict(slug='toulon1803', label='Toulon 1803', year='1803', y=1803.6, place='The Hague &rarr; St Petersburg', st='stuck', stt='key in part, decoded, not read',
          title='Lodewijk van Toulon to Dirk van Hogendorp, 30 July 1803',
-         blurb='A one-page letter in Croiset&rsquo;s six-series numerical word code (DECODE R2034), whose only copy is an undigitised booklet (NA 2.21.045/34313). Three 1801 letters in the same code with contemporary decipherments were transcribed and aligned: they fix 3 of the 67 words, and nine values claimed earlier are withdrawn. No other key fits; not solved.',
-         quote='394 handen &middot; 58 brengen &middot; 222&#773; niet',
+         blurb='A one-page letter in Croiset&rsquo;s six-series numerical word code (DECODE R2034), answering Hogendorp&rsquo;s request for a new cipher. tttzqw, with Gemini 4 Carbon, rebuilt 457 entries of the code from St Petersburg dispatches whose decipherments of the time survive, tested them on a dispatch kept apart, and decoded 27 of the 67 text groups; 30 groups occur nowhere else, so the letter is decoded, not read. The three words once taken from Berlin letters are withdrawn.',
+         quote='&hellip; Rusland &hellip; Nieuw Cijffer &hellip; secuure &hellip; te maaken &hellip;',
          rights='Nationaal Archief, The Hague, via DECODE R2034'),
     dict(slug='limantour1909', label='L&oacute;pez Portillo to Reyes 1909', year='1909', y=1909.54, place='Mexico City &rarr; Galeana', st='partial', stt='read in part',
          title='L&oacute;pez Portillo y Rojas to General Bernardo Reyes, July 1909',
@@ -3667,7 +3667,7 @@ IMAGES['vaudreuil1760'] = ('vaudreuil1760_lead.jpg', 'f.150v, lines 9&ndash;13: 
 IMAGES['jefferson1787'] = ('jefferson1787_lead.jpg', 'Jefferson to Barclay, 4 July 1787, lines 3&ndash;6: &ldquo;M. 1420. 1336. 459. 1089.&rdquo; (de Rayneval?), &ldquo;M. 1420. 374. 1139. 1128.&rdquo; (de Montmorin), &ldquo;another quarter of the 495.&rdquo;', 'Library of Congress, Thomas Jefferson Papers, series 1, Jefferson to Thomas Barclay, 4 July 1787, press copy, image mtj1 007_0605')
 IMAGES['murray1801'] = ('murray1801_lead.jpg', 'Frame 0398: Murray&rsquo;s postscript, &ldquo;P.S. As to 536. 406. 1004. 264. 1136. 1175. not a Word has yet been said&rdquo;, beside his signature', 'National Archives and Records Administration, RG 59, Despatches from US Ministers to the Netherlands, vol. 4, microfilm M42 reel 5, frame 0398 (left page), via catalog.archives.gov NAID 188770447')
 IMAGES['r2232'] = ('r2232_lead.jpg', 'The opening of the letter: clear text, then the numbers with superscript indices', 'Koninklijk Huisarchief, The Hague, via DECODE R2232')
-IMAGES['r1942'] = ('r1942_lead.jpg', 'Hogendorp&rsquo;s ciphered dispatch no. 12 of 5 July 1803: the clear address to Maarten van der Goes followed by the marked numerical groups', 'Nationaal Archief, The Hague, via DECODE R1942')
+IMAGES['r1942'] = ('r1942_lead.jpg', 'Hogendorp&rsquo;s ciphered dispatch no. 12 of 5 July 1803: the opening of the marked numerical groups', 'Nationaal Archief, The Hague, via DECODE R1942')
 IMAGES['vizani1637'] = ('vizani1637_lead.jpg', 'The first two cipher lines of the letter, f. 292r: a row of look-alike symbols divided by strokes, beginning with the word sign for <em>il</em>', 'Biblioth&egrave;que nationale de France, Fran&ccedil;ais 16158 f. 292r, via Gallica')
 IMAGES['waldeck1744'] = ('waldeck1744_lead.jpg', 'HStAM 118 a Nr. 3954 f. 3r: &ldquo;Durchlauchtigster F&uuml;rst&rdquo;, the date 1744 in a later hand, and the first lines of the code after Ew. H. Dl.', 'Hessisches Staatsarchiv Marburg, HStAM 118 a Nr. 3954 f. 3r, via Arcinsys Hessen')
 
