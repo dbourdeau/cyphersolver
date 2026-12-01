@@ -41,7 +41,11 @@ Download only the few pages you need, into the scratch directory named in your t
 - `no_image`: no scan online after the search above. `seen.kind` is then "not online", and `seen.cipher` must quote
   the archive's own description of the cipher in quotation marks. `needs_archive_scan` is "yes".
 
-Never write `glossed` or `not_cipher` from a low-resolution glance. If unsure, say what you saw and choose `no_image`
+Never write `glossed` or `not_cipher` from a low-resolution glance. **`not_cipher` on a sample is not enough for a
+long volume**: if you opened only some pages of a treatise, manual or miscellany (under about half), and saw key
+tables or alphabets but no message, write `no_image`, say in `notes` "key material; pages seen: …; the rest not
+opened", and put the tables in `key_in_volume`. The main session files such a row as a key lead. (BnF sweep,
+30 Nov 2026: two treatises seen on 6 of 276 and 6 of 65 pages had been closed as `not_cipher`.) If unsure, say what you saw and choose `no_image`
 with the blocker in `notes`.
 
 ## Output
