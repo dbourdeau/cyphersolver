@@ -23,7 +23,7 @@ Marks. Cipher words are in bold; clear words are as written. A bold word with no
 
 - Count (40 cipher words, Brice Dudout's strict count): **6 sure** (France, to, MURRAY, ME, M&c&c&c&c, M&c&c&c&cY),
   **31 probable** (LOGAN, MAKE, DANDRIGE and SEAMEN, each on a new letter value or a binding hole; at and but, place-fixed
-  values of the 1801 key standing next to a group that is not read; and 25 word values proposed from position and sense),
+  values of the 1801 key standing next to a group that is not read (524) or only proposed (642); and 25 word values proposed from position and sense),
   **3 unresolved** (501 twice, 524). Read share 6/40 = 0.15; 92.5% read by sense. Under the bar: read in part. Counted by hand from
   `decryption_1798.txt` (the automatic measure splits the M&c&c&c&c forms into several words, so no markup is declared).
 - LOGAN uses 438 = G (`key_addendum_1798.tsv`, grade S); it is kept probable here as in the strict count, since G

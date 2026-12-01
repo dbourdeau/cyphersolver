@@ -263,21 +263,21 @@
     "who": "ajbeling",
     "role": "identification",
     "date": "2026-11-28",
-    "note": "identified NARA M42 reel 4 frames 0282-0283 (Mountflorence to C. C. Pinckney, 13 Oct 1798), listed in targets/murray1801/scan/vol3_codes.md as 'possibly different code', as a second letter in this code (the 1801 NOTES had none)",
+    "note": "1798 letter (Mountflorence to Pinckney, 13 Oct 1798), not the 1801 one: identified NARA M42 reel 4 frames 0282-0283 (Mountflorence to C. C. Pinckney, 13 Oct 1798), listed in targets/murray1801/scan/vol3_codes.md as 'possibly different code', as a second letter in this code (the 1801 NOTES had none)",
     "source": "issue #1038 (dbourdeau/cyphersolver)"
    },
    {
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-11-28",
-    "note": "transcribed and decoded the 13 Oct 1798 letter with this key and read it, proposing 438 = G and 472 = K and the word values from position; with AI agents",
+    "note": "1798 letter (Mountflorence to Pinckney, 13 Oct 1798), not the 1801 one: transcribed and decoded the 13 Oct 1798 letter with this key and read it, proposing 438 = G and 472 = K and the word values from position; with AI agents",
     "source": "issue #1038 (dbourdeau/cyphersolver)"
    },
    {
     "who": "dudout",
     "role": "verification",
     "date": "2026-11-29",
-    "note": "re-transcription of frames 0282-0283, frozen test of the 1801 key on the 1798 letter (L = 1.000 vs best control 0.538; not blind), strict count 6/31/3; with Claude",
+    "note": "1798 letter (Mountflorence to Pinckney, 13 Oct 1798), not the 1801 one: re-transcription of frames 0282-0283, frozen test of the 1801 key on the 1798 letter (L = 1.000 vs best control 0.538; not blind), strict count 6/31/3; with Claude",
     "source": "issue #1038 (dbourdeau/cyphersolver)"
    }
   ],
@@ -311,8 +311,8 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.15,
-    "summary": "Mountflorence tells Pinckney that Murray has made him his secretary until another man arrives, that he can no longer write to the Secretary of State while in that post, that Logan's every move is watched, and that he could serve better at Paris in some public capacity such as commissary of seamen; France still wishes to conciliate matters.",
-    "note": "40 cipher words (62 groups; 668 'Secretary of State' counted as three): 6 sure, 31 probable (four spelled words on a new letter or a binding hole, at and but beside unread groups, 25 word values from position and sense), 3 unresolved (501 twice, 524); counted by hand from decryption_1798.txt (Brice Dudout's strict count, issue #1038). Filed on Daniel Bourdeau's decision of 1 Dec 2026; found by Andrew Beling.",
+    "summary": "Mountflorence tells Pinckney that Murray has made him his secretary until another man arrives, that he can no longer write to the Secretary of State while in that post, that Logan's every move is watched, and that he could serve at Paris (a proposed value) in some post such as commissary of seamen; France still wishes to conciliate matters.",
+    "note": "40 cipher words (62 groups; 668 'Secretary of State' counted as three): 6 sure, 31 probable (four spelled words on a new letter or a binding hole, at and but beside groups not read or only proposed, 25 word values from position and sense), 3 unresolved (501 twice, 524); counted by hand from decryption_1798.txt (Brice Dudout's strict count, issue #1038). Filed on Daniel Bourdeau's decision of 1 Dec 2026; found by Andrew Beling.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review; not a person",

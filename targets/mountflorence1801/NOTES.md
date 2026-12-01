@@ -100,7 +100,7 @@ The measure cannot be declared: the reading file sets the coded words inside cle
 
 ## Remaining gaps
 
-- 521 (Mississippi), 249 (but), 228 (at), 688 (the) - blocker: too-short; each occurs once in a 39-group message in a one-part code of some 600 numbers, only the alphabetical slot and the sense fix them. The second message in this code (13 Oct 1798, below) does not settle them: 521 and 688 do not occur in it, and 228 and 249 occur once each, next to a group that is not read
+- 521 (Mississippi), 249 (but), 228 (at), 688 (the) - blocker: too-short; each occurs once in a 39-group message in a one-part code of some 600 numbers, only the alphabetical slot and the sense fix them. The second message in this code (13 Oct 1798, below) does not settle them: 521 and 688 do not occur in it, and 228 and 249 occur once each, next to a group that is not read (524) or only proposed (642, Paris)
 - 1798 letter: 501 (twice) and 524 - blocker: too-short; one-part code, no value fixed by spelling or slot (the Pinckney edition's McHenry for 501 fits only if the code files Mc as Mac)
 - 1798 letter: 66[?] in DANDRIGE, [?]64 in SEAMEN and 472 in MAKE - blocker: needs-physical-access; digits hidden in the binding gutter of the bound volume, filmed as a black bar; Pinckney's received copy (if it survives) or the volume opened at the gutter would settle them
 - 1798 letter: the 25 word values proposed from position and sense (448 Hague, 522 Mr, 667 secretary, 668 Secretary of State, 642 Paris ...) - blocker: too-short; each fits its alphabetical slot and the sense, which is how they were chosen, so the order is no evidence for them
@@ -114,7 +114,7 @@ The measure cannot be declared: the reading file sets the coded words inside cle
   State key is ruled out by his 1801 letter
 - [x] print: Madison Papers SS 1 and Founders: undecoded; nothing else found
 - [x] key-rebuild: whole key rebuilt from the four spelled names and the alphabetical order
-- [x] retry: the four weak word values were retried against the second message in this code (13 Oct 1798, Andrew Beling, issue #1038): 521 and 688 do not occur in it; 228 and 249 fit their new contexts but stand next to unread groups, so nothing is settled
+- [x] retry: the four weak word values were retried against the second message in this code (13 Oct 1798, Andrew Beling, issue #1038): 521 and 688 do not occur in it; 228 and 249 fit their new contexts but stand next to groups not read (524) or only proposed (642), so nothing is settled
 - [ ] lead, not tried: the part of a cipher Pinckney sent Pickering on 22 June 1799 (Massachusetts Historical Society; calendared in the Pinckney Statesmen edition), after Pinckney's letter of 18 June 1799 (PNKY-01-03-02-0001-0062) said the cipher of an enclosed Mountflorence letter was one he had made for his letters with Murray at Paris; probably a key, perhaps of this code
 
 ## Second letter in this code: Mountflorence to C. C. Pinckney, 13 Oct 1798 (issue #1038; decision of 1 Dec 2026)
@@ -138,7 +138,7 @@ validate the key. M42 reel 4 frames 0276-0300 and T1 roll 1 frames 49-84 checked
 - The letter is filed here as a **second document**, counted strictly with Brice Dudout's count: `transcription_1798.tsv`
   (one row per cipher word, from the issue; not compared with the frames here), `decode_1798.py` and its output
   `decryption_1798.txt`, `reading_1798.md`. **6 sure** (France, to, MURRAY, ME, M&c&c&c&c, M&c&c&c&cY), **31 probable**
-  (LOGAN, MAKE, DANDRIGE, SEAMEN; at and but beside unread groups; 25 word values from position and sense), **3
+  (LOGAN, MAKE, DANDRIGE, SEAMEN; at and but beside groups not read or only proposed; 25 word values from position and sense), **3
   unresolved** (501 twice, 524): **6 of 40, 0.15**, 92.5% by sense; read in part. Counted by hand from the decryption.
 - **438 = G (grade S, fixed by LOGAN, also in DANDRIGE) and 472 = K (grade U, uncertain: the group ends at the binding)**
   go into `key_addendum_1798.tsv`. `key.tsv` is left as it was (Brice Dudout's test froze it). The 25 proposed word
