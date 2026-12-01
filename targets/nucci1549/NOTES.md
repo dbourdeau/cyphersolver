@@ -175,6 +175,11 @@ signs (`nucci_round3/r3_dotsigns.txt`), the split of 131r between the two cipher
 Doubtful words on 131r: line 15 "motichinone", line 17 "uolti", line 23 "pero", line 26 "hora". On 131r line 23
 the decode gives "perche" where the lead agent read "pero(?)".
 
+Seen on 1 Dec 2026 by the write-up agent (Claude Opus 5.5) on the 2000 px image of 131r, after all the work above and not
+checked by a person: line 1 looks like "Io ho uisto ... et trouo che fu mandato", not "Solo uisto ... et come che". The decode of
+130r L01-L02 gives "io o uisto" and "et truouo che", so the slip and the cipher may agree there. The frozen and reviewed readings
+are not changed; the reveal on the page marks those figures uncertain and says why.
+
 ## Word counts on the paired pages (made after the tests, not frozen)
 
 `scripts/word_counts.py` aligns the round-3 decode of each paired page to its reviewed decipherment and marks
@@ -352,7 +357,7 @@ target's figures and class are unchanged.
 - [x] siblings: 394 A cc. 1150-1153, 395 cc. 130-131 and 413 cc. 625-628 opened; 401 cc. 177-178 and 427 cc. 37-38 were not used by the build; both were tried on 29 Nov 2026 after the merge of #1070 (section "Tests on 401 cc. 177-178 and 427 c. 38"); 413 c. 624 could not be fetched
 - [x] clear-pages: 394 A c. 1151r, c. 1153r and 395 c. 131r are the decipherments of their cipher pages (already noted in the lead's vetting of 6 Nov 2026); 413 c. 625r carries only show-through; 413 c. 628 is a clear summary of an Alvarotti letter, perhaps of the different cipher on cc. 626-627
 - [n/a] known-keys: the ASF chancery keys (Cifrari II serie, Chiavi delle cifre del Carteggio di Cosimo I 1536-1573) are not online; the lead's vetting found no DECODE key of this period for the series; not searched again
-- [n/a] print: the lead's vetting of 6 Nov 2026 found no edition of Nucci's letters and no study of the cipher; not searched again
+- [x] print: the lead's vetting of 6 Nov 2026 found no edition of Nucci's letters and no study of the cipher; web searches on 1 Dec 2026 ("Medoro Nucci" with Venezia, Cosimo, cifra, Mediceo del Principato, Medici Archive Project) found nothing on him or his cipher; the MAP database itself was not searched
 - [x] key-rebuild: round 3 extended the table from 395 c. 130r against c. 131r (frozen, tested on 130v, passed); 4^ 5 = per settled by hand from the build alignment
 - [x] retry: 413 c. 625v re-decoded with the round-3 table and re-read; round 2's three "che + per" groups now read per
 
@@ -387,12 +392,24 @@ below was checked against the decode for what that choice yields.
 - [1/4] and [6/8] (394 A c. 1150r L18), [7/1] (L22) - read: open (first alternative decoded; the settling helper counts only [1/4] as still open); checked: image, decode, transcription; build page; under the open-figure rule "come" (word 230) is a hole
 - [9/?] (395 c. 130v L06, last figure) and [3/8] (L07) - read: open; checked: image, decode, transcription; the two places the settling helper left open on the held-out page; the other bracketed marks there ([5/?], [8/?]) are figures cut at the gutter
 - [4/?], [8/5], [7/3] (395 c. 130r lines 11-30) - read: open (first alternative decoded); checked: image, decode, transcription; four places left open; build page in round 3
+- "Solo", "come" (395 c. 131r L01, the decipherment of the time) - read: frozen and reviewed readings keep "Solo uisto" and "et come che"; checked: image, decode; on the 2000 px image (write-up agent, 1 Dec 2026) the words look like "Io ho" and "trouo", which the decode of 130r L01-L02 gives ("io o uisto", "et truouo che"); unresolved, no person has looked; the word counts use the reviewed reading
 - random sample of 20 figures on 413 c. 625v, seed 1552 - read: as settled in 19 of 20; checked: image (independent AI reviewer, 2.4x-5x), decode, transcription; the 20th is the [4/15] above; three agreements medium sure: L01 tokens 12 and 44 (whether a dot is over the 1 or the 4), L03 token 51 (gutter)
 
 The figures were read by two helper agents blind; a third settled the disagreements on the image, leaving open
 the places listed above (rules of shape at the top of each `S_` file). Disagreements before settling, by `nucci_round3/scripts/diff_ab.py`: 84
 (130r lines 11-30), 71 (130v), 123, 45, 145 and 51 (626r-627v). On the round-2 pages the settling helper reports
 42 (1150r), 41 (1152r) and 45 (625v) settled.
+
+## Write-up (1 Dec 2026)
+
+Page `docs/nucci1549.html`, written from this file and `profile.json` by an AI agent (Claude Opus 5.5) on 1 Dec 2026. The
+crops `docs/nucci1549_lead.jpg` (395 c. 130r), `nucci1549_131r.jpg` and `nucci1549_625v.jpg` were cut from the ASF IIIF images
+(2000 px, fetched 1 Dec 2026). Class kept at read in part: 459 of 787 words (0.583) is far under the 95% read bar, and 625v is
+decoded, not read. Portrait: not yet added. The chosen file for Cosimo I (recipient of 395 c. 130 and 413 c. 625v) is
+"File:Agnolo Bronzino - Cosimo I de' Medici in armour - Google Art Project.jpg" (public domain on Commons), but Wikimedia
+rate-limited this environment (HTTP 429) and `docs/_add_portrait.py` could not fetch it; run it from another machine. No
+portrait of Medoro Nucci was found. `docs/_validate.py --write` could not be rerun on 1 Dec 2026: Project Gutenberg answered 503 (Retry-After 6 h)
+to this environment, as it did on 28 Nov, so the it-cinquecento corpus could not be built; the 28 Nov result above stands.
 
 ## Prior work
 
