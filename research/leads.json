@@ -17458,25 +17458,34 @@
    "id": 1564,
    "counted": true,
    "year": 1555,
-   "date": "4 Apr 1555",
-   "title": "Giuliano Gosellini (Ferrante Gonzaga's secretary) → Ferrante Gonzaga, letter partly in cipher, 1555 (the Rossi and Muzio letters formerly listed here are read in part: targets/rossi1537/, targets/muzio1550/)",
+   "date": "8 May 1555",
+   "title": "Giuliano Gosellini (Ferrante Gonzaga's secretary) → Ferrante Gonzaga, Milan, 8 May 1555: clear letter with four short numeric cipher passages (123 digits) (the Rossi and Muzio letters formerly listed here are read in part: targets/rossi1537/, targets/muzio1550/)",
    "correspondents": "Giuliano Gosellini (Ferrante's secretary) → Ferrante I Gonzaga",
-   "place": "various",
+   "place": "Milan",
    "language": "Italian",
    "region": "Italy",
    "period": "1501-1600",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori: Lettera G, Gosellini, Giuliano, cc. 7-10",
-   "folio_note": "04-04-1555: Lettera G, Gosellini, Giuliano, cc. 7-10 (Lettera parzialmente cifrata.)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori: Lettera G, Gosellini, Giuliano, cc. 11-14",
+   "folio_note": "08-05-1555: Lettera G, Gosellini, Giuliano, cc. 11-14 (not flagged as cipher in the Estense record). Four short numeric passages, 123 digits in all, three on 12v and one on 13r, inside clear sentences. The record flagged 'Lettera parzialmente cifrata' is cc. 7-10 (4 Apr 1555), which is in clear.",
    "cls": "B",
-   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): Lettera parzialmente cifrata. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py on the names: no hits). Narrowed and returned to the leads 12 Nov 2026: this entry held five letters. The two Rossi di San Secondo letters of 4 and 8 Nov 1537 (cc. 31-34, issue #428, targets/rossi1537/) and the two Muzio letters of 11 and 12 Jan 1550 (cc. 3-6, issue #405, targets/muzio1550/) are read in part, each in its own cipher, and left this entry. The Gosellini letter was NOT viewed in the vetting of 29 Oct 2026 and was not looked at since; the contributor's first manifest (11 Nov 2026) lists a file with Gosellini in its name that was not sent. Deciphered Italian siblings in the fonds: Francesco d'Este → Ferrante, 13 Apr 1546 (Lettera E, cc. 42-45, interlinear).",
-   "why": "Ferrante's Italian network in cipher: Gosellini as his secretary in 1555.",
+   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): Lettera parzialmente cifrata. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py on the names: no hits). Narrowed and returned to the leads 12 Nov 2026: this entry held five letters. The two Rossi di San Secondo letters of 4 and 8 Nov 1537 (cc. 31-34, issue #428, targets/rossi1537/) and the two Muzio letters of 11 and 12 Jan 1550 (cc. 3-6, issue #405, targets/muzio1550/) are read in part, each in its own cipher, and left this entry. The Gosellini letter was NOT viewed in the vetting of 29 Oct 2026 and was not looked at since; the contributor's first manifest (11 Nov 2026) lists a file with Gosellini in its name that was not sent. Deciphered Italian siblings in the fonds: Francesco d'Este → Ferrante, 13 Apr 1546 (Lettera E, cc. 42-45, interlinear). Update 2026-12-01 (issue #1125, Brice Dudout with Claude, 30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026): the cipher is not in cc. 7-10. All eight images of cc. 7-10 (Milan, 4 Apr 1555; manifest 271052f1-dae2-4862-9c25-f7075a7a1cb9, 7r-10v) are clear Italian, 9r-10r blank, 10v address and a clear endorsement: the Estense flag 'Lettera parzialmente cifrata' seems misplaced. The cipher is in the next letter, cc. 11-14, Milan, 8 May 1555, which the catalogue does not flag: four short numeric passages, 123 digits, three on 12v and one on 13r, names or short phrases inside clear sentences (e.g. \"ch'egli per <14 digits>, che fu ammazzato\"), no period decipherment; Gosellini says the matter is safe 'per esser in cifra'. The other Gosellini letters to Ferrante in the series (cc. 15-39, 31 May 1555 to 21 Apr 1556) show no cipher at thumbnail level. Key test (contributor's report, unverified; no pre-registration on file here): the Capilupi 1545-1546 key (capilupi1546, PR #497) does not read the passages. Not read; at 123 digits probably too short for a key recovery without a sibling or a clear copy. Images seen by the contributor's AI agent, not by a person or by the project.",
+   "why": "Ferrante's Italian network in cipher: Gosellini as his secretary in 1555; a short numeric cipher of his circle.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 3,
-   "score_note": "Scored from the archive description during the Oct 2026 Italy sweep; the Gosellini letter has not been viewed",
-   "verify": "View the scans (Mirador viewer on Lodovico, IIIF manifest); the Gosellini record is not among the links; check for a decipherment on the verso or a clear minute elsewhere. Note: the Muzio letters' printed edition (Ronchini 1864) does not cover Gosellini.",
-   "links": [],
-   "seen": "none",
+   "score_note": "Scored from the archive description during the Oct 2026 Italy sweep; location corrected 1 Dec 2026 from Brice Dudout's viewing of the images (issue #1125); not viewed by the project",
+   "verify": "View cc. 11-14 (12v-13r) at full size and transcribe the four passages; look for a sibling in the same numeric cipher or a clear minute of the 8 May 1555 letter; ask the contributor for the Capilupi test files.",
+   "links": [
+    {
+     "label": "Estense record, Gosellini cc. 11-14 (8 May 1555)",
+     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=8e8521e5-fb51-44a4-99e7-09f02c3fa9a9"
+    },
+    {
+     "label": "IIIF manifest, cc. 11-14",
+     "href": "https://edl-jarvis.cultura.gov.it/meta/iiif/8e8521e5-fb51-44a4-99e7-09f02c3fa9a9/manifest"
+    }
+   ],
+   "seen": "image",
    "source": "Biblioteca Estense (Lodovico Media Library) sweep",
    "prior_art": "open as far as checked (checked 29 Oct 2026: known.py (your repo + DECODE + Cryptoole list), web search)",
    "access": "online",
@@ -17485,7 +17494,7 @@
    "ark": "",
    "scored": "sweep",
    "repository": "estense",
-   "as_of": "2026-11-12"
+   "as_of": "2026-12-01"
   },
   {
    "id": 1568,
