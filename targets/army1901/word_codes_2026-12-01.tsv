@@ -1,0 +1,10 @@
+# Word codes for the off-grid values, accepted 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026).
+# Proposed by Harumi-Matsuba (issue #374, update of 10 Nov 2026; kagigo1901-public commit dcba1ec, docs/READING1901B.en.md "Word codes").
+# Accepted only where the drafts' own context in this repository supports the value; see NOTES.md "1 Dec 2026".
+# status: accepted = counted as read; not accepted = stays a hole.  Used by: python decode.py --count word_codes_2026-12-01.tsv
+value	word	status	occurrences	context in the drafts
+99	露 (Russia)	accepted	C09122809400 x2	[99]〔ボ〕ミツ〔マ〕クノ不利益ナル我ガ忠告 (the secret agreement Japan advised against) and [99][60]ゼウ (the Russo-Chinese articles); in the same draft Zhang Zhidong asks that "this treaty" not come into being
+60	清 (China)	accepted	C09122809400 x2	リコウシヨウハ[60][80]ヲシテ (Li Hongzhang had the [60][80] tell ...) and [99][60]ゼウ; one value fits both places
+80	公使 (minister)	accepted	C09122809400, C09122810100, C09122812300	[60][80]ヲシテ (Li had the Chinese minister tell [59]); [89][80]ノ都合 (how a [89] minister is placed to receive the Field Marshal); 交代兵ノ数ハ[80]ガ (the number of relief troops ... the minister: the weakest of the three, the romaji after it is withdrawn by the contributor)
+89	独 (Germany)	not accepted	C09122810100	contributor's conjecture, one occurrence; fits a German Field Marshal but is not fixed by the context
+59	政府 (government)	not accepted	C09122809400 x2	contributor's conjecture; Foreign Ministry or Foreign Minister fit as well
