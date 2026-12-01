@@ -5708,6 +5708,22 @@
    "by": "Brice Dudout",
    "year": 1592,
    "note": "Learnt from AGS EST,LEG,1424,78 with its decipherment 1424,79, then 1424,2/1 and 1424,76/77; four codes from the margins of 1424,70; not validated at the project's bar. targets/binasco1592/key_v2.json."
+  },
+  {
+   "id": "k-wellington1922b-nl",
+   "label": "Wellington number-letter key, 1922: one sign per letter (A-N reversed, 24-37 for A-N, 02-09 and 8-1 for O-V, 12 for Y), rebuilt by Andrew Beling with AI agents",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1922,
+   "note": "Rebuilt from the plain-text slips filed with CEHM-Carso DCXXI.6.624.1 and 7.657.2 (cribs), then tested frozen on the held-out DCXXI.7.647.1 against its own slip: 98.8% of 258 signs, best of 1,000 permuted keys 34.9%. Not an independent break. targets/wellington1922b/key_v1.tsv."
+  },
+  {
+   "id": "k-wellington1922b-red",
+   "label": "Shift key 4-3-2 over the 27-letter Spanish alphabet, red runs of the Wellington letter of 7 Nov 1922, rebuilt by Andrew Beling with AI agents",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1922,
+   "note": "Plain = cipher shifted back 4, 3, 2 repeating, the cycle starting at each run. Fitted on four red runs of DCXXI.7.657.2 paired with names of its slip, tested frozen on the other 15 runs: 80.0% of 165 letters, next best triple 60.6%. The family of Narváez's key 313, another key."
   }
  ],
  "links": [
@@ -9298,6 +9314,18 @@
    "target": "binasco1592",
    "how": "rebuilt from",
    "note": "learnt from sibling letters of the same hand and their decipherments; 1424,43, 342 of 399 words sure"
+  },
+  {
+   "key": "k-wellington1922b-nl",
+   "target": "wellington1922b",
+   "how": "rebuilt from",
+   "note": "key rebuilt from the slips filed with two of the letters and tested frozen on the third"
+  },
+  {
+   "key": "k-wellington1922b-red",
+   "target": "wellington1922b",
+   "how": "rebuilt from",
+   "note": "shift 4-3-2 fitted on four red runs paired with slip names, tested frozen on the other fifteen"
   }
  ],
  "sources": [
@@ -10878,6 +10906,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-binasco1592"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wellington1922b-nl"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wellington1922b-red"
   }
  ],
  "unlinked": {
@@ -12367,6 +12403,16 @@
    "key": "k-vaudreuil1757-272",
    "target": "montcalm1758c",
    "note": "the Marine table for Montcalm of 1758 (sheet e001295272, frozen copy in targets/montcalm1758i), tested blind on the 311 groups of F3 15 f.194: 0.8465 agreement with the period decipherment against 0.2325 for the best of 200 shuffled tables; the margin was met but not the 0.85 fixed in advance, so not confirmed (23 Nov 2026)"
+  },
+  {
+   "key": "k-narvaez313",
+   "target": "wellington1922b",
+   "note": "key 313 misses on all three letters in the registered test of pull request #1033; the red runs are its family with shifts 4-3-2"
+  },
+  {
+   "key": "k-narvaez-argumedo",
+   "target": "wellington1922b",
+   "note": "Argumedo's two-digit table is a different table from the Wellington number-letter key"
   }
  ]
 }
