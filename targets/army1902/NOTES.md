@@ -100,16 +100,44 @@ answered 403 with its access-restriction page (アクセス制限のお知らせ
 is seen the telegram is not added to this target's four, the dates on the page stay 1902-04, and the middle of the
 telegram (the `…`) is not transcribed here.
 
+## 21 Nov 2026: C09122800900 transcribed in full, and the June 1901 drafts in this table (issue #611, after close)
+
+Harumi-Matsuba, comment of 21 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/611 (commit 12d2730 of
+`kagigo1901-public`: row in `data/telegrams.tsv`, last section of `docs/READING1901C.en.md`) [contributor's report, not
+checked here except as said]:
+
+- C09122800900 (6 Jun 1901, Maj. Tachibana, Taku, frame 0152) transcribed from the JACAR image: `06192 72945` henk..jote
+  `6810` / jiwaikani tachibana. These are the only digits (14 digits, 7 pairs), so the "…" of Brice Dudout's report hides
+  romaji, not cipher. 06 19 27 29 45 = タイスウノ, 68 10 = ジン, 7 of 7 against the translation on the form
+  (隊数ノ変化上デ人事ハ如何); 0 of 1,000 tables with permuted row and column digits reach 7 (maximum 4). The digits agree in
+  his first reading (Claude Fable 5.2), a Claude Sonnet 5.5 reading given neither the answer nor the table (which
+  hesitated between 0 and 6 for the first digit) and Brice Dudout's transcription; Codex was not used; no human check.
+- The "third table" he reported on 11 Nov 2026 (issue #374) for the General Staff drafts C09122814000 (3 Jun 1901, Vice-Chief
+  Terauchi to Maj. Tachibana) and C09122815900 (June 1901, romaji telegram on the merit survey), `src/table1901c.py`, is
+  this table: all 65 cells present in both agree, and his adds the パ column (ペ = 85 in 北京). So the table is in use on
+  3 June 1901, and the 1901 serial table (`targets/army1901in/`) is last seen on 31 May (C09122813500, to Lt.-Gen.
+  Yamaguchi). For the Tientsin traffic the change falls between 31 May and 3 June 1901, with the caveat that the two
+  drafts have different addressees.
+- Checked here (1 Dec 2026), on the contributor's figures only, not the images: `decode.py`'s table gives the kana he
+  reports for every pair of the two June drafts, 28 10 37 18 16 42 29 17 クンセキチヨウシ, 18 10 16 29 58 19 キンチウザイ
+  (85, the パ column, is not in `decode.py`), 49 47 オソ, 28 43 クモ, 48 29 06 19 コウタイ, 99 41 ゴロ, 37 17 23 21 セシムル,
+  and 06 19 27 29 45 / 68 10 タイスウノ / ジン for C09122800900. The 17 of C09122815900 is glossed like サ on the form, by
+  his report, where the table gives シ. ゴロ and セシムル rest on the JACAR catalogue transcription only (contributor).
+- Not done here: the three telegrams are not added to this target's four, `ct_` files are not made, and the dates on the
+  page are not changed; that waits for a decision (the condition named on #611, the full digit runs, is now met for
+  C09122800900; the project has not seen any of the three frames).
+
 ## Remaining gaps
 - C09122909900 pair 2 (17 for イ) - blocker: needs-physical-access; the image shows 七, writer's or transmission error; binarised JBIG2 scan cannot settle the head of column 2 either
 - C03020059400 three cramped characters of the translation (frame 0118) - blocker: illegible; re-read on the JACAR scan 23 Oct 2026. Pairs 5 and 7 settled 25 Oct 2026: pair 5 = 04 (ハ) on Tomokiyo's reading of the image, pair 7 八八 (ゼ) read as ゼウ = 場 (Harumi-Matsuba, issue #97); 12/12 against the translation
-- C09122800900 (6 Jun 1901, Tachibana, Taku), 7 pairs タイスウノ … ジン by Brice Dudout's transcription (issue #611), which would date the table to June 1901 - blocker: needs-physical-access; the image has not been seen here (JACAR access-restriction page, 14 Nov 2026), and the middle of the telegram was not sent
+- C09122800900 (6 Jun 1901, Tachibana, Taku), 7 pairs タイスウノ … ジン by Brice Dudout's transcription (issue #611) and by the contributor's from the image (21 Nov 2026: these are the only digits), and the June 1901 drafts C09122814000 and C09122815900 in this table (contributor, 11 and 21 Nov 2026), which date it to 3 June 1901 - blocker: needs-physical-access; none of the three images has been seen here (JACAR access-restriction page, 14 Nov 2026); not yet added to the four telegrams
 
 Closed (taken out of the open list, 23 Oct 2026): b24, 23 Oct 2026: C03020059400 decoded, not read (read with its filed translation, frame 0118)
 
 ## Escalation
 - [x] siblings: the contributor viewed about 420 items (1,088 frames) of the 1901-02 telegram files and 235 items of the 1904 Daijiki; C09123116600 found by a catalogue search for digit runs
 - [x] siblings, 14 Nov 2026: C09122800900 (6 Jun 1901) reported by Brice Dudout (issue #611) as an earlier telegram in this table, 7 of 7 pairs by his digits; image not seen here
+- [x] siblings, 21 Nov 2026 (contributor): C09122800900 transcribed in full from the image; the General Staff drafts C09122814000 (3 Jun 1901) and C09122815900 (June 1901) found to be in this table
 - [x] clear-pages: the filed translations (fr. 0108, 0078, the Daijiki text) and the outgoing draft C09122909800 used as cribs
 - [x] known-keys: Cryptiana's 1874 and 1894 Army coordinate ciphers (iroha order) do not fit; the 1902 table does not read C09122806100
 - [x] print: contributor's prior-work check (PRIOR_CHECK.md, 20 Oct 2026) found no earlier reading

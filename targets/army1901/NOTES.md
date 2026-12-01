@@ -79,11 +79,40 @@ C09122809400 first group 99606 in his, 99506 here, both outside the grid. Nothin
 The first group of C09122809400 now has three readings (99506, 77306, 99606) and stays in the gaps below. None of these
 digits was looked at here: JACAR answered 403 with its access-restriction page on 14 Nov 2026.
 
+## 11 Nov 2026: the contributor's follow-up on the open points (issue #374, after close)
+
+Context: in an update posted on #374 shortly before it was closed (10 Nov 2026, commit dcba1ec of `kagigo1901-public`,
+`docs/READING1901B.en.md`, "Word codes"), the contributor proposed word codes for the five off-grid values: 99 = 露
+(Russia), 60 = 清 (China), 80 = 公使 (minister) from context and from the Foreign Ministry minutes of the Chinese Minister's
+call of 1 Mar 1901 (JACAR B03030000800, frame 0061), and, as conjectures, 89 = 独 (Germany) and 59 = 政府 (government).
+With 99, 60 and 80 he counts 137 of 148 pairs as read (by draft 10/11, 15/15, 53/59, 38/42, 21/21), 89 and 59 not
+counted. He also withdrew 決マラザレバ after `[80]ガ` in C09122812300 and gave the first group of C09122809400 as 99506
+(two more blind readings; JACAR's catalogue has 99606), a slip for 60 (conjecture). That update was not taken into this
+folder when the target was written up; it is recorded here, and the table above keeps 130 of 148 [contributor's report,
+not checked here].
+
+Harumi-Matsuba, comment of 11 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/374 (`docs/READING1901C.en.md`
+and `docs/OPEN.en.md` §1b of `kagigo1901-public`) [contributor's report, not checked here]:
+
+- "The rest of the file": the three drafts that follow the Fukushima drafts in the binder were viewed. C09122813500 (31 May
+  1901, to Lt.-Gen. Yamaguchi, No. 113) is written with the serial table of the incoming telegrams (`targets/army1901in/`):
+  20 words (97 pairs) follow it except at two places, and 68 there stands for the numeral 一. C09122814000 (3 June 1901, to
+  Maj. Tachibana) and C09122815900 (June 1901, romaji telegram on the merit survey) use a third table, worked out from the
+  kana glosses over the pairs in 15900 (クンセキチヨウ?, ペキンチウザイ) and the gloss オソ in 14000, with ゴロ, コウタイ and
+  セシムル read with it afterwards (ゴロ and セシムル from the JACAR catalogue transcription only). The second half of 13500
+  cannot be read in the bilevel image. On 21 Nov 2026 (issue #611) he found that this third table is the 1902-04 table of
+  `targets/army1902/` (all 65 shared cells agree; his adds the パ column); see army1902 NOTES. None of the three drafts is in
+  this target's table: they are in other tables.
+- 59 and 89: no new record. 日本外交文書 vol. 34 and the 北清事変 volumes are in the NDL digital collection but in-library only;
+  the MOFA digital archive refused access to his script. Both stay conjecture.
+- The doubtful digits in OPEN §1b: no change (no contemporary plaintext found).
+- Transcription by AI (Claude Opus 5.5; Codex as blind second reader); no human has checked the images.
+
 ## Remaining gaps
-- values 59, 60, 80, 89, 99 (ten occurrences in C09122809400, C09122810100, C09122812300) - blocker: no-key-material; outside the grid, apparently word codes; no code list found, and contexts only suggest (Russia, China, Germany, minister) without confirming
+- values 59, 60, 80, 89, 99 (ten occurrences in C09122809400, C09122810100, C09122812300) - blocker: no-key-material; outside the grid, apparently word codes; no code list found. The contributor reads 99 露, 60 清, 80 公使 from context and the Foreign Ministry minutes of 1 Mar 1901, and 89 独, 59 政府 as conjecture (dcba1ec, 10 Nov; no new record for 59 and 89 on 11 Nov 2026: 日本外交文書 vol. 34 is in-library only at the NDL); not checked here
 - C09122809400 first group (99506 or 77306; 99606 in Brice Dudout's transcription, issue #611), 22652 (マ vs ヤ for 密約), re-read digits 43962/43162 and 16598/16593 - blocker: illegible; the blind second reader and the first transcription disagree, and JACAR was not reachable from this session to look again
 - C09122810100 09626 (ミ vs マ for 漫遊) and 〔モチ〕 (92 16); C09122808300 〔ケ〕コウ (32) - blocker: illegible; the images, per the contributor, show these digits; drafter's slip or misreading cannot be settled without the originals at NIDS
-- the rest of the 通報綴 after C09122810000 (only C09122810100 and C09122812300 viewed) - blocker: needs-physical-access; JACAR unreachable from this session (proxy), so the sibling items could not be opened here
+- the rest of the 通報綴 after C09122810000 - blocker: needs-physical-access; JACAR unreachable from this session (proxy), so the sibling items could not be opened here. The contributor viewed C09122813500, C09122814000 and C09122815900 (11 Nov 2026): other tables (the serial table of army1901in and the 1902-04 table of army1902), none in this grid; by his count the binder's items C09122807700-C09122816000 hold no further telegram to Fukushima
 - C09122806100 (18 Feb 1901, incoming) values 69 and 91 - blocker: no-key-material; outside the #371 incoming table, which reads the rest of it; a different key from this target's, to go with a separate #371 target not created in this session
 
 ## Escalation
@@ -92,6 +121,7 @@ digits was looked at here: JACAR answered 403 with its access-restriction page o
 - [x] known-keys: the #371 incoming table and the 1902-04 table of army1902 tried; neither reads these drafts (decode.py)
 - [x] print: contributor's prior-work list (PRIOR_CHECK.en.md); Cryptiana pages; nothing found
 - [x] key-rebuild: table fixed by the grid rule from 13 cribbed values; the five off-grid values tried against context only
+- [x] siblings, 11 Nov 2026 (contributor): the three drafts after the Fukushima drafts (C09122813500, C09122814000, C09122815900) viewed; other tables
 - [x] retry: every doubtful digit re-read by the contributor and judged blind by Codex; the four re-reads kept apart, two confirmed
 
 ## Files

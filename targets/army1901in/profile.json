@@ -342,7 +342,10 @@
       "what": "Project: JACAR images could not be fetched from this session (proxy); digits not checked against the images.",
       "result": "failed"
     },
-    {"date": "2026-11-14", "kind": "verification", "technique": ["key matching"], "what": "Issue #611 (Brice Dudout): JACAR C09122810200 (8 Mar 1901, Taku, Yamaguchi to the Chief of the General Staff, fr. 0353; translation fr. 0350-0351) reported as an eighth telegram in this table. His run 16253 222 decoded here with the table of decode.py: 16 25 32 22 = ki mi tsu hi (kimitsuhi, secret funds), 4 of 4 against the translation; the 1902-04 table does not give it. The digits were not checked on the image: JACAR returned its access-restriction page (403) on 14 Nov 2026. Not added to the 77 of 80 count.", "result": "partial"}
+    {"date": "2026-11-14", "kind": "verification", "technique": ["key matching"], "what": "Issue #611 (Brice Dudout): JACAR C09122810200 (8 Mar 1901, Taku, Yamaguchi to the Chief of the General Staff, fr. 0353; translation fr. 0350-0351) reported as an eighth telegram in this table. His run 16253 222 decoded here with the table of decode.py: 16 25 32 22 = ki mi tsu hi (kimitsuhi, secret funds), 4 of 4 against the translation; the 1902-04 table does not give it. The digits were not checked on the image: JACAR returned its access-restriction page (403) on 14 Nov 2026. Not added to the 77 of 80 count.", "result": "partial"},
+    {"date": "2026-11-11", "kind": "hypothesis", "technique": ["contextual inference"], "what": "Harumi-Matsuba (issue #371, comment after close): in the General Staff draft C09122813500 (31 May 1901, to Yamaguchi), written with this serial table, 68 stands for the numeral ichi in Tachibana Koichiro (54 68 66 27; JACAR catalogue transcription, his reading and a blind Codex reading agree). So values from 68 up look like codes for numerals or words, and 69 = ni would give the ni of ninchi in C09122806100 (conjecture, one occurrence). 91 not settled. Contributor's report, not checked here.", "result": "partial"},
+    {"date": "2026-11-11", "kind": "transcription", "what": "Harumi-Matsuba (issue #371, comment after close): the three re-read groups of C09122724200 looked at on the PDF at full resolution with blind Codex readings: 25427 follows a separate 7 and its last figure is a 2 overwritten with 7; 02748 agrees with the image; the third digit of 45676 looks like 0 to both readers, so the 6 stays a conjecture from the table. AI checks only; not checked here.", "result": "partial"},
+    {"date": "2026-11-21", "kind": "transcription", "what": "Harumi-Matsuba (issue #611, comment after close; kagigo1901-public commit 12d2730): C09122810200 (8 Mar 1901, fr. 0353) transcribed in full from the JACAR image: Googai 16253 222 / ichimanyen saranizoka arit(a)si / yamaguchi, the run being the only cipher; 16 25 32 22 = kimitsuhi, 4 of 4; 0 of 1,000 random rearrangements of the table give all four. His first reading (Claude Fable 5.2), a blind Claude Sonnet 5.5 reading and Brice Dudout's transcription agree on all 8 digits; no Codex, no human check. Project (1 Dec 2026): his row's digits match Brice Dudout's; image not seen; not added to the 77 of 80 count.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -375,14 +378,14 @@
       {
         "item": "C09122806100 values 91 (twice) and 69",
         "blocker": "no-key-material",
-        "detail": "outside the table; 91 stands where the translation has ニ就キ/ニ就テ, apparently a word code; no code list found"
+        "detail": "outside the table; 91 stands where the translation has ニ就キ/ニ就テ, apparently a word code; 69 = 二 is the contributor's conjecture from 68 = 一 in C09122813500 (11 Nov 2026), one occurrence; no code list found"
       },
       {
         "item": "C09122724200 three digits re-read with the table in hand",
         "blocker": "illegible",
-        "detail": "poor image; first readings 72542, 45075, 02948; JACAR unreachable from this session"
+        "detail": "poor image; first readings 72542, 45075, 02948; the contributor's full-resolution look (11 Nov 2026): 25427 a 2 overwritten with 7, 02748 as on the image, a 0 where the table needs the 6 of 45676; JACAR unreachable from this session"
       },
-      {"item": "C09122810200 (8 Mar 1901), reported eighth telegram", "blocker": "needs-physical-access", "detail": "one run, 4 of 4 by Brice Dudout's transcription (issue #611); the image was not seen here (JACAR access-restriction page, 14 Nov 2026) and the rest of the digits were not sent"}
+      {"item": "C09122810200 (8 Mar 1901), reported eighth telegram", "blocker": "needs-physical-access", "detail": "its only run, 4 of 4 by Brice Dudout's transcription (issue #611) and by the contributor's from the image (21 Nov 2026, a blind Sonnet reading agreeing); the image was not seen here (JACAR access-restriction page, 14 Nov 2026); not yet in the count"}
     ],
     "notes": "Outside the LLM paper's scope (Japanese; contributed). The telegrams were read at the time; what is new is the table. AI transcriptions only.",
     "provenance": "contributed",
@@ -411,7 +414,8 @@
         "source": "http://cryptiana.web.fc2.com/code/meijiarmy2.htm",
         "published": true
       },
-      {"who": "dudout", "role": "pointer", "note": "JACAR C09122810200 as an eighth telegram in the serial table (one run, 4 of 4 by his transcription of 28 Oct 2026); image not checked here", "date": "2026-11-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/611", "published": true}
+      {"who": "dudout", "role": "pointer", "note": "JACAR C09122810200 as an eighth telegram in the serial table (one run, 4 of 4 by his transcription of 28 Oct 2026); image not checked here", "date": "2026-11-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/611", "published": true},
+      {"who": "harumi-matsuba", "role": "transcription", "note": "C09122810200 transcribed in full from the JACAR image (21 Nov 2026, commit 12d2730); C09122724200's re-read groups looked at again at full resolution (11 Nov 2026)", "date": "2026-11-21", "source": "https://github.com/dbourdeau/cyphersolver/issues/611; https://github.com/dbourdeau/cyphersolver/issues/371", "published": true}
     ],
     "texts": [
       {
