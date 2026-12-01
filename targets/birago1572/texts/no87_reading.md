@@ -40,4 +40,4 @@ others, from what I hear; so that, if there were to be a cutting-down on these p
 ## Count (cipher words)
 217 words: 192 sure, 21 probable, 3 with supplied letters, 1 unread. Read by sense (sure + probable): 213/217 = 98.2%; sure only 88.5%.
 
-Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 22 holes in 221 measured words, read share 0.900.
+Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 22 holes in 221 measured words, read share 0.900 (after the inventory of forms and plate 161, 1 Dec 2026).

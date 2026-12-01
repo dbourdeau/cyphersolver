@@ -1,6 +1,6 @@
 # birago1572: Lodovico Birago to the Duke of Nevers, Saluzzo, February-October 1572 (BnF fr. 3251, nine letters)
 
-Status: read in part (30 Nov 2026). Nine cipher letters of 1572 read with S. Tomokiyo's published Nevers-Birago key, corrected here. By the README read bar (sure words only, 19 Nov 2026), measured with `research/reading_audit/v10_relabel.py`: no. 87 0.900 (it has a decipherment of the time, so this is the check of the key), no. 90 0.870, no. 86 0.834, no. 77 0.848, no. 71 0.760, no. 85 0.757; no. 82 read (no hole); f. 166 read by the short-text floor (6 cipher words, 2 holes); no. 73 decoded, not read. Whole target 711 of 831 measured words (0.856).
+Status: read in part (30 Nov 2026). Nine cipher letters of 1572 read with S. Tomokiyo's published Nevers-Birago key, corrected here. By the README read bar (sure words only, 19 Nov 2026), measured with `research/reading_audit/v10_relabel.py`: no. 87 0.900 (it has a decipherment of the time, so this is the check of the key), no. 90 0.889, no. 86 0.834, no. 77 0.879, no. 71 0.780, no. 85 0.784; no. 82 and f. 166 read (no hole); no. 73 decoded, not read. Whole target 721 of 831 measured words (0.868). Figures after the blind shape plate 161 (30 Nov) and the inventory of forms (1 Dec 2026); before them, see the solution steps in profile.json.
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. **The key is Tomokiyo's**, not ours: Satoshi Tomokiyo, Cryptiana, `nevers.htm`, "Nevers-Birago Cipher (1572)", reconstructed from the decipherment attached to no. 87. What is ours: the transcription, the corrections to the key listed below, and the readings of the letters no one had read.
 
@@ -10,15 +10,15 @@ BnF français 3251 (Nevers papers), Gallica `ark:/12148/btv1b9060248g`; Gallica 
 
 | doc | date | folios | cipher words | state | read share |
 |---|---|---|---|---|---|
-| no. 71 | 7 Feb 1572 | f. 139v | 45 | read in part | 0.760 |
+| no. 71 | 7 Feb 1572 | f. 139v | 45 | read in part | 0.780 |
 | no. 73 | 27 Mar 1572 | f. 144r-v | 35 | decoded, not read | - |
-| no. 77 | 9 Jun 1572 | f. 152r-v | 24 | read in part (5 holes, over the floor of 2) | 0.848 |
+| no. 77 | 9 Jun 1572 | f. 152r-v | 24 | read in part (4 holes, over the floor of 2) | 0.879 |
 | no. 82 | 27 Jun 1572 | f. 160r | 4 | read | 1.0 |
-| f. 166 | 2 Jul 1572 | f. 166r | 6 | read (floor: 2 holes) | 0.667 |
-| no. 85 | 29 Jul 1572 | f. 168r-v | 31 | read in part | 0.757 |
+| f. 166 | 2 Jul 1572 | f. 166r | 6 | read | 1.0 |
+| no. 85 | 29 Jul 1572 | f. 168r-v | 31 | read in part | 0.784 |
 | no. 86 | 27 Aug 1572 | ff. 174r-175v | 208 | read in part | 0.834 |
 | no. 87 | 8 Sep 1572 | ff. 178r-179r | 217 | read in part; existing decipherment of the time | 0.900 |
-| no. 90 | 2 Oct 1572 | ff. 184r-185v | 233 | read in part | 0.870 |
+| no. 90 | 2 Oct 1572 | ff. 184r-185v | 233 | read in part | 0.889 |
 
 f. 166 is not in Tomokiyo's list; it is probably his no. 84.
 
@@ -53,7 +53,8 @@ Corrections and additions to Tomokiyo's table, each with its occurrences:
 - The **double cross has two forms** at full size on no. 87: thin with horizontal bars = e, thick with slanted bars = n (12 cases checked, no counter-example).
   - The transcriptions of the other letters do not separate the two forms. There every double cross is coded `#?` (e|n) and read by sense.
   - No. 90 was first coded with the split. The independent review found the reading taking the thick form as e, so no. 90 was recoded `#?`.
-- **Barred b (б)** is the conjunction e when alone (8 cases: nos. 77, 82, 86, 90, f. 166) and p inside a word.
+- **Barred b has two forms** (inventory of forms, 1 Dec 2026): the round bowl (б) is p (64 cases); the flat-headed form (Ƃ, code `Bf`, the same form as `Eb` = et) is the conjunction e or et (13 cases). The earlier rule "alone = e, in a word p" was this distinction seen through the transcription.
+- **Dotted delta = questo** (the dot, not the bar, marks it); plain delta = g. **Fork (ψ) = si** (2 cases, from context, probable).
 - The **= sign is f** (fratello, fastidio, Sanfrè; once s).
 - The **4** is g or t (servigio / servitio): open.
 - **Small o** = q/c; **looped cross** and **p with a loop** = a; **m with a tilde** = ll.
@@ -70,26 +71,27 @@ Signs the key gives two values (d|s, p|e, g|t, f|s, e|n) appear in the decryptio
 
 ## Transcription doubts
 
-- ◬ dotted delta (no. 86 f. 174v V16, before "nome"): read [...]; checked: image, decode. If it is the barred delta it is "questo"; if plain, g, which gives no word. Left on the review sheet.
-- Looped cross (no. 86 V11 end, "po?uti"): read [...]; checked: image, decode. The sign is rubbed; if it is l, "polluti". On the review sheet.
-- Cross (no. 86 V12 end, name "m?nin" after Costanzo Cordero): read [...]; checked: image, decode. On the review sheet.
-- `y` open sign (no. 90 A11, "di lui ‹y› non anche buono"): read [...]; checked: image, decode. If ɩ, "e". On the review sheet.
-- ψ (no. 90 B1, "Altramente ‹ψ› per conto"): read [...]; checked: image, decode. On the review sheet.
-- Dotted delta (no. 90 B5, "che ‹Δ̇› del tutto"): read [...]; checked: image, decode. Barred delta = "questo" or a mark. On the review sheet.
-- First sign of `Pk il N8 n9 A` (no. 90 B7, after "favorise"): read [...]; checked: image, decode. It holds code 8 = Re ("ai [Re] na"); the first sign is a or l. On the review sheet.
-- Double cross, thin or thick (all letters except no. 87): read by sense as e|n; checked: image (no. 87 at 1:1), decode. Not separated in these transcriptions.
-- `z3`, the word sign "non" (no. 90 A11 [?soggetto], s2:L2 [?Cengio]): read as letters in two words; checked: image, decode. This conflicts with the key; both words stay probable.
-- 4 (no. 90 A11 "so4etto", B4 "servitio"): read g in one place and t in the other; checked: image, decode. Open.
-- `t pi M~ L H` (no. 87 f. 178v l5): read "mollie" (*la moglie*); checked: image, decode, the slip of the time ("lamossi").
-- Line ends of nos. 71 and 85: in the gutter; checked: image. Left as holes.
+Sign forms: a full inventory of the forms used in the nine letters (100 forms, each with 2-3 located examples on the Gallica views) was made on 1 Dec 2026, after the blind plate showed that some forms had no matching option. It is kept with the contributor's working files (images not included). What it changed is listed here.
 
-**Blind review sheet:**
-- **Content:** the seven review-sheet signs above, plus 3 hidden controls (π, ∞, θ from f. 185r).
-- **How it was built:** the rule was hashed before the thumbnails were made (sha256 `1f5fd409…afc31a`). Options are forms written by the same hand; neighbouring text is blurred.
-- **Status:** prepared for Brice Dudout on 30 Nov 2026, not yet answered.
-- **Scope:** it has fewer than 8 target signs, so it gives no `sign_check` record.
-- **Scoring rule:** if 2 or more controls are missed, the sheet is not used. A call on a sign's shape can at most turn a `[?]` into a read word, and NOTES.md will then give the counts before and after.
-- **Images:** Gallica images ("Source gallica.bnf.fr / BnF"); none is included here.
+- ◬ dotted delta (no. 86 f. 174v V16, before "nome"): read [?questo]; checked: image, decode, blind plate 161 (Brice Dudout, q10: dotted delta). Probable by the plate's rule.
+- Dotted delta (no. 90 B5, "che ‹Δ̇› del tutto"): read [?questo]; checked: image, decode, blind plate 161 (q08). Probable.
+- Delta before "particolar" (no. 85 f. 168r l2): read questo; checked: image (inventory: dotted), decode.
+- Barred b, flat-headed (nos. 71 l2, l3 ×2; 77 l3; 86 V3, V11, V14; 90 V2, B3, B6, s3:L1; f. 166 ×2): read e/et; checked: image (inventory), decode. Before: coded P (p|e).
+- "qual" of no. 71 ll. 3-4: the cross-and-bar sign di; checked: image (inventory), decode ("anima e corpo di 47").
+- Cross with four dots (no. 71 l2 sign 14): outside the key; left as a hole.
+- z3 at no. 90 s2:L2: the hooked h (G); read "Cenchio" (Cengio); checked: image (inventory), decode.
+- Fork ψ (no. 90 B1b; no. 86 V21): read [?sì] / si; checked: image (inventory, two cases), decode. On plate 161 (q03) Brice Dudout answered "none of these forms: it is a fork"; the value comes from context.
+- `y` open sign (no. 90 A11, "di lui ‹y› non anche buono"): read [...]; checked: image, plate 161 (q01: "none of these forms", remark "a y"), inventory: one case, outside the key.
+- Rubbed sign (no. 86 V11 end, "po?uti"): the loop with a slanted stroke (`ik`, i, as in V22 "il"); "poiuti" gives no word; plate 161 (q09): none of the offered forms. Left as a hole.
+- Cross of the name "m?nin" (no. 86 V12): plate 161 (q04): looped cross = a ("manin"); no place identified, left as a hole.
+- First sign of `Pk il N8 n9 A` (no. 90 B7): plate 161 (q05): ƚ = l ("li [Re] na"): no word; left unread.
+- Double cross, thin or thick (all letters except no. 87): read by sense as e|n; checked: image (no. 87 at 1:1), decode. Not separated in these transcriptions (196 cases): the next check.
+- `z3` (no. 90 A11 [?soggetto]): read as letters; conflict with the key open.
+- 4 (no. 90 A11 "so4etto", B4 "servitio"): g or t; open.
+- `t pi M~ L H` (no. 87 f. 178v l5): read "mollie" (*la moglie*); checked: image, decode, the slip of the time ("lamossi").
+- Line ends of nos. 71 and 85: in the gutter; left as holes.
+
+**Blind plate 161** (Brice Dudout, answered 30 Nov 2026, 23:09 UTC). Seven doubtful signs of nos. 86 and 90 plus 3 hidden controls (π, ∞, θ); rule hashed before the thumbnails (sha256 `1f5fd409…afc31a`); options were forms of the same hand, nearby text blurred. Controls 3/3. Results: q08 and q10 dotted delta = questo (+2 probable words: the read share does not move, by the plate's own rule a single human call gives a probable word); q04 a, q05 l (no word); q01, q03, q09 "none of these forms" (remarks noted, nothing added). Fewer than 8 target signs: no `sign_check` record. Gallica images ("Source gallica.bnf.fr / BnF"); none included.
 
 ## Review
 

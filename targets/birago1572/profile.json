@@ -369,7 +369,7 @@
   "attack": "published key",
   "first_date": "2026-11-30",
   "last_date": "2026-11-30",
-  "human_role": "Brice Dudout chose the target, set the rules (sign-by-sign transcription, marks, read bar) and the review sheet rule. Claude agents transcribed, applied and corrected the key, read and translated. No human palaeographer has checked the transcription; a blind review sheet of 7 doubtful signs (+3 controls) is prepared, not yet answered.",
+  "human_role": "Brice Dudout chose the target, set the rules (sign-by-sign transcription, marks, read bar) and the review sheet rule. Claude agents transcribed, applied and corrected the key, read and translated. No human palaeographer has checked the transcription; Brice Dudout answered a blind shape plate of 7 doubtful signs (+3 controls, 3/3 passed) on 30 Nov 2026.",
   "tools": [
    "Gallica IIIF (openapi.bnf.fr)",
    "decode.py"
@@ -422,8 +422,14 @@
   {
    "date": "2026-11-30",
    "kind": "control",
-   "what": "Blind review sheet prepared for Brice Dudout: 7 doubtful signs of nos. 86 and 90 and 3 controls, rule hashed before the thumbnails (sha256 1f5fd409...). Not answered at the time of this pull request; fewer than 8 target signs, so no sign_check record.",
-   "result": "partial"
+   "what": "Blind shape plate 161 for Brice Dudout: 7 doubtful signs of nos. 86 and 90 and 3 hidden controls, rule hashed before the thumbnails (sha256 1f5fd409...). Answered 30 Nov 2026: controls 3/3; the dotted delta is questo in no. 90 B5 and no. 86 V16 (counted probable by the plate's rule: read share unchanged); 3 answers 'none of these forms' (the y of no. 90 A11, the fork of B1, the rubbed sign of no. 86 V11). Fewer than 8 target signs: no sign_check record.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Inventory of every distinct sign form in the nine letters (100 forms, 2-3 located examples each), made after the plate showed missing options. It splits the barred b into a round-bowl form (p) and a flat-headed form (e|et, 13 cases), finds the fork psi = si (2 cases), the dotted delta = questo under three codes, the hooked h under one z3 (no. 90 'Cenchio'), di under two 'qual' of no. 71; key.tsv and transcriptions recoded, decryptions regenerated. Read shares before/after: no. 90 0.870/0.889, no. 71 0.760/0.780, no. 85 0.757/0.784, no. 77 0.848/0.879, f. 166 0.667/1.0, nos. 86 and 87 unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -436,9 +442,9 @@
    "key extended or corrected",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.856,
+  "fraction_read": 0.868,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words only, v10_relabel measure with clear text left out, eight read or read-in-part letters: 711 read words of 831 measured (no. 73, decoded not read, left out).",
+  "fraction_read_source": "Sure words only, v10_relabel measure with clear text left out, eight read or read-in-part letters: 721 read words of 831 measured (no. 73, decoded not read, left out).",
   "codes_open": {
    "open": 3,
    "total": 10,
@@ -550,9 +556,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.87,
+    "read_share": 0.889,
     "summary": "Birago reports his dealings with the Count of Millesimo to bring him to the King's side and the Cengio fort; Bellegarde, after the execution of the Admiral (Coligny), is shaken, his letters to the Admiral in favour of the Huguenots are said to be found; Birago asks that the governments be given to men who are not dependent on the Montmorency.",
-    "note": "Sure words only: 34 holes in 261 measured words; codes 53, 58 and 67 have no value. By sense 220 of 233 cipher words (94.4%).",
+    "note": "Sure words only: 29 holes in 261 measured words; codes 53, 58 and 67 have no value. By sense 220 of 233 cipher words (94.4%).",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
@@ -570,9 +576,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.76,
+    "read_share": 0.78,
     "summary": "Bellegarde and the Count of Coconato, 'body and soul' Bellegarde's man; the wicked nature of the governor.",
-    "note": "Sure words only: 12 holes in 50 measured words; the line ends are in the gutter.",
+    "note": "Sure words only: 11 holes in 50 measured words; the line ends are in the gutter.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
@@ -590,9 +596,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.757,
+    "read_share": 0.784,
     "summary": "Progress with their Highnesses of Savoy; Bellegarde's conduct gives much trouble.",
-    "note": "Sure words only: 9 holes in 37 measured words (31 cipher words).",
+    "note": "Sure words only: 8 holes in 37 measured words (31 cipher words).",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
@@ -610,9 +616,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.848,
+    "read_share": 0.879,
     "summary": "Birago must dissemble, since Bellegarde has, without occasion, tried to take away his reputation and put his honour in jeopardy; he lets the Huguenots show themselves.",
-    "note": "24 cipher words, 5 holes: over the short-text floor (2), so read in part. A modern slip (Gallica view 154) reads part of the f. 152r passage; this reading agrees and fills its gaps.",
+    "note": "24 cipher words, 4 holes: over the short-text floor (2), so read in part. A modern slip (Gallica view 154) reads part of the f. 152r passage; this reading agrees and fills its gaps.",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
@@ -652,12 +658,11 @@
     "language": "it",
     "state": "read",
     "clear_markup": "⟨⟩",
-    "read_share": 0.667,
+    "read_share": 1.0,
     "summary": "The castle goes to nothing.",
-    "note": "Short-text floor: 6 cipher words, 2 holes (two probable 'e', barred b alone).",
-    "floor_used": true,
+    "note": "6 cipher words, no hole (the two e are the flat-headed barred b, e|et in key.tsv).",
     "cipher_words": 6,
-    "holes": 2,
+    "holes": 0,
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",

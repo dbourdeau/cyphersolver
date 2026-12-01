@@ -5,7 +5,7 @@ An anonymous modern slip (squared paper, loose in the volume, Gallica view 154) 
 Marks as in no. 87; clear text in ⟨angle brackets⟩.
 
 ## Reading
-f. 152r: che io disimuli, poi che sen[?z]a alcuna o[?c]casione ha [?p]ensato di levarmi la reputatione [?e] metermi in compromeso l'honore
+f. 152r: che io disimuli, poi che sen[?z]a alcuna o[?c]casione ha [?p]ensato di levarmi la reputatione e metermi in compromeso l'honore
 f. 152v: ⟨n'insurgerà⟩ lascia [?mostrare] a parte li Ugonotti (89, written in figures)
 
 ## Translation
@@ -18,4 +18,4 @@ f. 152v: [...] he lets the Huguenots show themselves openly
 - Signs at the edges of the passage (turned A, triangle on a cross, double barred l, cross on a square, right triangle) give no value: marks or nulls.
 Count: 24 words, 22 sure, 2 probable, 0 unread (100% by sense; under 300 letters).
 
-Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 5 holes in 33 measured words, read share 0.848.
+Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 4 holes in 33 measured words, read share 0.879 (after the inventory of forms and plate 161, 1 Dec 2026).

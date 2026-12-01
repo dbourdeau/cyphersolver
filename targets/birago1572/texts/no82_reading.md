@@ -11,4 +11,4 @@ Monsieur de Sanfrè, who is wholly Bellegarde's man
 - 47 = M. di Bellegarde: no. 87 slip, and this modern slip.
 Count: 3 cipher words + the code, all sure (100%; under 300 letters).
 
-Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 0 holes in 6 measured words, read share 1.000.
+Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 0 holes in 6 measured words, read share 1.000 (after the inventory of forms and plate 161, 1 Dec 2026).
