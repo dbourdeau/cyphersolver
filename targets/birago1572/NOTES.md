@@ -93,6 +93,11 @@ Sign forms: a full inventory of the forms used in the nine letters (100 forms, e
 
 **Blind plate 161** (Brice Dudout, answered 30 Nov 2026, 23:09 UTC). Seven doubtful signs of nos. 86 and 90 plus 3 hidden controls (π, ∞, θ); rule hashed before the thumbnails (sha256 `1f5fd409…afc31a`); options were forms of the same hand, nearby text blurred. Controls 3/3. Results: q08 and q10 dotted delta = questo (+2 probable words: the read share does not move, by the plate's own rule a single human call gives a probable word); q04 a, q05 l (no word); q01, q03, q09 "none of these forms" (remarks noted, nothing added). Fewer than 8 target signs: no `sign_check` record. Gallica images ("Source gallica.bnf.fr / BnF"); none included.
 
+**Blind plate 162** (Brice Dudout, answered 1 Dec 2026, 07:38 UTC). Blind check of the inventory's new identifications before this branch was pushed further: 16 target signs plus 3 hidden controls (π, ∞, θ). Rule and full specification hashed before the thumbnails were built; question order and option order drawn from fixed seeds; options were forms of the same hand, nearby text blurred. Controls 3/3.
+- Double cross, 8 cases drawn at random (seed 1122572; 4 in no. 86, 4 in no. 90), options thin double cross (e in no. 87), thick double cross (n in no. 87), double gallows (decoy). The shape chosen agreed with the value the sense asks for (fixed before the plate) in **8 of 8** cases, none "cannot tell". By the plate's rule the thin/thick split holds outside no. 87; a full sort of the 196 `#?` signs on the images is now justified (not done yet). Both values are in the key, so the read share does not move.
+- Inventory identifications, all **confirmed** (the shape of the inventory was chosen each time): flat-headed Ƃ = e/et (no. 86 V14, no. 90 B3), round б = p (no. 86 V2 "pratica"), fork ψ = si (no. 86 V21), hooked h (no. 90 f. 184r "Cenchio"), double gallows = di under the two "qual" of no. 71 (l3, l4), dotted delta = questo (no. 85 f. 168r l2). The readings of commit 4408d68feb stand unchanged; figures above are unchanged.
+- One measure only: no second plate on the same signs. Gallica images ("Source gallica.bnf.fr / BnF"); none included.
+
 ## Review
 
 On 30 Nov 2026 an independent Claude agent, which had not written the readings, reviewed the texts against the decryptions (decode.py re-run, identical output).
