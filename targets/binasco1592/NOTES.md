@@ -48,8 +48,9 @@ hum#), **mel^ = dineros**, **Jem = Gran Duque**, **49T = Su Santidad**; dum = Fl
 ## Reading of 1424,43 (`reading/t43_reading_es.txt`, translation `reading/t43_reading_en.md`)
 A Corsican privateer fitted out in a Genoese port (code Zim) is recruiting and carries a letter of recommendation for
 Provence. Binasco raises it with the Doge and the Senate. Through his brother Francesco Grimaldi, the vice-legate of
-Avignon reports that Montmorency is at Villeneuve, treating with the consuls of the neighbouring lands for money and men
-against Lesdiguières and Savoy. He also reports on the Duke of Lorraine and his sons at Nancy, on the nobility leaning to
+Avignon reports that Montmorency is at Villeneuve, treating with the consuls of neighbouring places to keep them loyal
+and to ask them for money to raise men, meaning to join the ‹digue› forces (perhaps Lesdiguières) and to recover places
+that Savoy seems to have taken from him. He also reports on the Duke of Lorraine and his sons at Nancy, on the nobility leaning to
 Béarn (Henry IV), and on the election and the Parlement of Paris. Finally, the Signoria resolves in council to fortify
 Savona, and La Spezia.
 
