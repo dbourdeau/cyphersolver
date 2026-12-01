@@ -1275,7 +1275,7 @@ function resize() {
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { THREE, scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+window.__b = { THREE, scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; }, redraw: () => { redraw = true; } };   // for inspection from the console
 
 // ---- English overlay -------------------------------------------------------------------------
 const translationToggle = $('translation-toggle');
@@ -1627,6 +1627,12 @@ window.bookViewer = {
   onPick: null,
 };
 dispatchEvent(new Event('book-ready'));
+// Deciphering at the table (reading.js): the write-up's texts beside the book, its key, and a key sheet on the table
+{
+  const slug = config?.slug || (BOOK === 'ljs51' ? 'qaysarani1350' : null);
+  if (slug) import('./reading.js').then(({ addReading }) => addReading({ slug, button: $('readingBtn'), THREE, scene, camera, element: renderer.domElement,
+    S, redraw: () => { redraw = true; }, embedded: EMBED && !MOGILA && !DESK })).catch(error => console.error(error));
+}
 book.position.x = MX * (OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0);
 
 // ---- loop ---------------------------------------------------------------------------------------------
