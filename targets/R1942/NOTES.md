@@ -26,3 +26,9 @@ Status: already solved in archive (contemporary Foreign Ministry decipherment lo
 - `R1942_alignment.tsv` — group-by-group alignment of all `287` groups (`../toulon1803/key_item34313_stpetersburg.tsv`).
 - `R1942_decryption.md`, `R1942_reading.md` & `R1942_translation.md` — aligned Dutch reading in 1803 diplomatic spelling (restoring `hier` at group 12), modernised-spelling Dutch reading, and English translation.
 - `R1942_numeric_transcription.txt`, `R1942_cipher_transcription_draft.txt`, `R1035_codebook_partial.csv` — 20 Sept 2026 draft files retained for record.
+
+## Integration of PR #1106 (1 Dec 2026)
+Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau.
+- **Reading review by the reviewer.** `R1942_decryption.md` and the modernised `R1942_reading.md` were read as sentences against `R1942_translation.md` and the clerk's decipherment in `R1942_contemporary.txt`. The dispatch runs as continuous Dutch, with no unread place: all letters are opened at St Petersburg; the chancellor is old and leans to the English, the Emperor does not; Russia will not break with France; Hogendorp has found a channel to Alexander through General van Suchtelen for the treaty of commerce, to be kept secret; he will work on Russia if France and England negotiate again; he distrusts "ons Cyffer", since the Prussian minister's was had by bribing a valet, and asks for another by a secure opportunity. Grade A, recorded as `reading_review`. The two forms marked probable in the modernised reading ({Suchtelen}, {tort}) are spellings of words the clerk's text gives, not holes.
+- **Author note.** The contributor's own `reading_review` (grade A, Gemini 4 Carbon, 30 Nov 2026, `independent: false`) is kept word for word in the note of the `outcome.texts` entry.
+- Not checked by the reviewer: the scans 0368-0371 and the 287-group alignment.
