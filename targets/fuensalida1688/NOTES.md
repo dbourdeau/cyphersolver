@@ -80,7 +80,14 @@ summaries are a crib for it, and it is not attacked here.
 ## Files
 * `transcription/c62_25nov1688_cipher.txt` (arbitrated) and `c62_25nov1688_pass2.txt` (second blind pass).
 * `transcription/d145_30nov1690_cipher.txt` and `d145_30nov1690_pass2.txt`.
-* `K5.tsv`: as-filed key, SHA-256 `1097b049f790b2184dc940c06afc3e3357b318520898067ef91d36ce956505e1`. The header reports `0a66e65b…` for the frozen 14 November version. The as-filed checksum differs and the original frozen bytes are unavailable here.
+* `K5.tsv`: as-filed key, SHA-256 `1097b049f790b2184dc940c06afc3e3357b318520898067ef91d36ce956505e1`. The header reports `0a66e65b…` for the frozen 14 November version. The as-filed checksum differs and the original frozen bytes are unavailable here. On 1 Dec 2026, at the integration, the first header line was corrected to say this (decision by Daniel Bourdeau); the rows are unchanged. SHA-256 of the file since then: `05e472da7fb524f4764728af605c8a483ae50f85402911ddc547da752af6361c`.
 * `reading/c62_25nov1688_reading_K5.txt`, `c62_25nov1688_reading_K4.txt`, `c62_25nov1688_en.md`, `d145_30nov1690_decoding_K5.txt`.
 
 Images: AHNOB via PARES, not included (study use only).
+
+## Integration of PR #748 (1 Dec 2026)
+Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau.
+- **Reading review by the reviewer.** The letter of 25 Nov 1688 (`reading/c62_25nov1688_reading_K5.txt` with `c62_25nov1688_en.md`) was read as sentences: one long sentence that holds together from "En vista de lo que referís" to "las negociaciones de franceses" (the King approves what Fuensalida did about the Prince-Abbot of Saint Gall's letter to Count Casati on the French seizing and sacking Swiss places, and asks to be kept informed), and agrees with the archivist's "lugares esguízaros". Grade B, recorded as `reading_review`: 54 sure of 62 words (0.871, unchanged), 8 probable words marked in place; three words (Abad, escrivió, apruebo) rest on the arbitrated ip/ap against iʃ/aʃ shapes, still to be checked on image 62; the key is not validated.
+- **Author notes.** The review by "Codex (independent text review)" (29 Nov 2026), run by the contributor, and the contributor's own review of the 30 Nov 1690 decoding (17 Nov 2026) are kept word for word in the notes of their `outcome.texts` entries, as author notes; they are not the reviewer's review.
+- **K5 header.** The first line of `K5.tsv` contradicted the file (it quoted the frozen hash `0a66e65b…`). It now says that the frozen file is not here and that the as-filed file hashed `1097b049…`. Rows unchanged; new SHA-256 `05e472da7fb524f4764728af605c8a483ae50f85402911ddc547da752af6361c` (Files, above).
+- Class and counts unchanged: read in part, `fraction_read` 0.871; the 30 Nov 1690 letter and D.141 stay decoded, not read.
