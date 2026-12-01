@@ -644,7 +644,7 @@ def build_library():
     path = HERE / 'ljs51-book' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
-    assets = ('book.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
+    assets = ('book.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'tour.js', 'tours.json', 'books/writeups.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
     files = [path.parent / name for name in assets] + sorted((HERE / 'ljs51-book' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json']
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
     s = re.sub(r'src="(book|tools)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
