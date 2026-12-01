@@ -54,3 +54,22 @@ a next step is to retrain with the review as supervision (marked pairs as negati
 
 Five catalogue signs are word-divider dots, not signs (sign list follow-up): 7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16,
 103v.2 S9.
+
+## Second pass (1 Dec 2026, `review_2026-12-01b.json`, build 20261201-101651)
+
+79 signs in 32 shapes marked; notes on 15, 19, 65 ask whether slanted / upright and open / closed forms differ (marks
+applied as made, unmarked variants left together); 71's unmarked rings moved into the ring shape (9 of 11; 12v.11 S11
+and 59r.2 S9 are blocked because their cipher already has a ring sign there: 12v.11 S13, and 59r.2 S3 = ha' against
+S9 = fa'. Two ring signs in one cipher, or one sign split in two in the sign list: open). review_make.py now refuses an
+export whose build stamp is not the review page's, and keeps one INTERPRET table per build. After both passes: 250 groups
+in 2+ ciphers, 189 in 3+ (2,712 signs), 83 in 10+, 30 in 30+.
+
+## Retraining with the review (1 Dec 2026, `train_review.py`, `review_eval.py`)
+
+Fine-tuned cnn.pt with the first review as pairs across ciphers (36,141 together, 4,551 apart; 20% of reviewed shapes
+held out, 27 shapes). Held-out AUC of fit to the kept signs, marked vs kept: old 0.930, after 12 epochs 0.925-0.943.
+Grouping without the review applied, on the held-out shapes (kept pairs left together / marked-kept pairs split):
+cnn 0.6/0.70 1.000/0.000 (the reviewed build), cnn 0.6/0.80 0.945/0.372, cnn 0.7/0.70 0.960/0.286, cnnr 0.6/0.70
+0.933/0.399, cnnr 0.75/0.80 0.931/0.439: the retrained network lies on the same trade-off as the old one at a stricter
+setting. Not adopted: the page uses cnn with the reviews applied as decisions. `feat_cnnr.npy` and `cnnr.pt` are kept in
+output/ (git-ignored).
