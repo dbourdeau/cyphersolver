@@ -3,7 +3,7 @@
 WAINUT, 12 Nov 2026. Work done with AI language-model agents viewing the CEHM images; no human palaeographer has
 checked the text. An independent AI language-model agent reviewed the reading blind from the scans (below).
 
-Read in part, 12 Nov 2026: both telegrams (X-1.3.207.1, X-1.3.239.1) are read in part. Written up on the site
+Read in part, 12 Nov 2026: both telegrams (X-1.3.207.1, X-1.3.239.1) are read in part. Recounted 1 Dec 2026 (decision by Daniel Bourdeau, issue #1061: "embajador" verbatim): 207 8 of 10, together 19 of 22 (0.864); still read in part. Written up on the site
 (mundic1912.html) at the integration of PR #466, 12 Nov 2026.
 
 ## Documents
@@ -21,8 +21,9 @@ https://www.cehm.org.mx/Buscador/FichaBasica/58286?Tipo=A. Scans are not in this
 
 Lower-case monoalphabetic letter substitution of Spanish, the same key in both telegrams. 21 cipher letters seen
 (key.tsv). Two cipher letters each stand for two plain letters: n = t and u (situación has both: m-o-n-n-x-z-o-b-w),
-u = n (necesario) and w (Wilson). Three single slips, marked in the readings: o = o once (embajador; i in eight other
-places), e = l once (vuelvas; d elsewhere), one l missing (resuelvas).
+u = n (necesario) and w (Wilson). Two single slips, marked in the readings: e = l once (vuelvas; d elsewhere), one l missing (resuelvas). Until
+1 Dec 2026 a third was counted, o = o once (embajador; i in eight other places); that sign is now transcribed b (see the
+blind shape check below).
 
 The key sheet in the same fondo, X-1.5.466.1 ("Abecedario y su clave", typed on Secretaría Particular del Presidente
 paper, addressed to Lic. Francisco L. de la Barra), is a different key: applied either way it gives no Spanish
@@ -81,13 +82,10 @@ together 18/22 = 81.8%. The profile's earlier fraction_read of 1.0 was key cover
 
 - 239: the first letter (h) is not read; it may be the remnant of a word such as "Hechas". - blocker: too-short; one
   letter before "aclaraciones", and nothing on the form decides it.
-- 207 L2 g1, 8th letter (o, read with the marked repair Embajad{i/o}r). - blocker: illegible; the independent blind
-  review found that the sign may be this hand's b (= o), which would make "embajador" verbatim and remove one repair;
-  on a 5x crop it could not be settled, so the repair stays marked.
 - 239: "buena" rests on reading the first sign of group 4 as a variant f (pass 1 f, pass 2 t). - blocker: illegible;
   the shape is unusual for this hand; the independent blind review also reads f.
-- The three slips in 207 are read from sense, not from a second witness. - blocker: too-short; ten cipher words give
-  no second place for any of them (cipher o read as o, not i; cipher e read as l, not d; one l missing).
+- The two slips in 207 are read from sense, not from a second witness. - blocker: too-short; ten cipher words give
+  no second place for either (cipher e read as l, not d; one l missing).
 - t (z) and l (h) rest on one and two occurrences. - blocker: too-short.
 
 Not reading gaps: "Mundic" (the sender) is not identified, and the telegraphic address "Barradella" is read from the
@@ -124,7 +122,7 @@ Its grades are recorded as `reading_review` in profile.json.
   no edition found. Narváez 2019 not read.
 - [x] key-rebuild: every cipher letter of both telegrams has a value (key.tsv), from annealing and by hand.
 - [x] retry: every doubtful sign re-checked on 2x-5x crops, by the solver and again blind by the reviewer; the gaps
-  left have the blockers listed above.
+  left have the blockers listed above. 207 L2 g1 settled as b by the blind human shape check (28 Nov 2026), applied 1 Dec 2026.
 
 ## Files
 
@@ -141,3 +139,14 @@ Source: one of five plates, each showing only the framed sign and reference shap
 
 - Result: X-1.3.207.1, L2 g1, 8th letter, is the **b** shape, which is o in this hand. 'Embajador' therefore reads verbatim, without the marked repair Embajad{i/o}r (+1 word); this settles the open gap that the independent blind review of 12 Nov 2026 raised.
 - CEHM image, not shared. Not applied: reading_207, counts.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): "embajador" is read verbatim.** Applied by Claude (AI agent)
+for him:
+- `transcription_207.txt`: L2 g1 fvyxpxeoh -> fvyxpxebh, with a dated header line; the raw passes `_pass1` and
+  `_pass2` are kept as they were. `decryption_207.txt` rebuilt with `scripts/decrypt.py` (L2 now "embajador").
+  `validation.tsv`: the pair at that sign is b/o (was o/o); `docs/_validate.py` was not re-run for one pair.
+- `reading_207.md`: "Embajador" without its mark. `python scripts/check_marks.py`: both decryptions rebuilt identical,
+  no unmarked departure; 207 now 9 verbatim and 2 repairs of 11 words with the clear signature, i.e. **8 of 10 cipher
+  words verbatim (0.80)**, before 7 of 10 (0.70).
+- Both telegrams: **19 of 22 cipher words (0.864)**, before 18 of 22 (0.818). Under the 95% bar: **read in part**, no
+  class change. The Remaining-gaps item on this sign is closed; the slips line now names two slips.
