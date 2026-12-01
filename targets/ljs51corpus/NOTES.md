@@ -239,3 +239,4 @@ Second pass the same day (shapes/review_2026-12-01b.json): 79 more signs in 32 s
 ring signs under different labels in one cipher, 59r.2 S3 (ha') / S9 (fa') and 12v.11 S11 / S13. Retraining the network
 on the review did not improve held-out agreement (shapes/README.md), so the reviews are applied as decisions.
 Third pass (shapes/review_2026-12-01d.json): 22 more signs in 11 shapes marked and taken out.
+Merges of small shapes (shapes/review_2026-12-01e.json): 12 approved (32 signs moved), 2 signs moved on notes, 1 shape dissolved, 39 kept apart.

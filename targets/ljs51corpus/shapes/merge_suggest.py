@@ -56,13 +56,22 @@ def main():
     vec = lambda g: P[[pos[tuple(s['k'])] for s in g['signs']]]
     cent = {i: (lambda m: m / np.linalg.norm(m))(vec(g).mean(0)) for i, g in G.items()}
     apart = apart_pairs()
+    kept = []                                   # pairs kept apart on an earlier merge page (merge_apply.py)
+    for p in sorted(HERE.glob('review_*.json')):
+        for ka in json.loads(p.read_text(encoding='utf-8')).get('kept_apart', []):
+            kept.append((set(map(tuple, ka['small'])), [set(map(tuple, c)) for c in ka['candidates']]))
+
+    def was_kept_apart(g, b):
+        gs, bs = {tuple(s['k']) for s in g['signs']}, {tuple(s['k']) for s in b['signs']}
+        return any(len(gs & sm) * 2 > len(gs) and any(len(bs & c) * 2 > len(bs) for c in cs) for sm, cs in kept)
     cipher = lambda k: CIPHER_ALIAS.get(k[0], k[0])
     out = []
     for g in G.values():
         if len(g['signs']) > nsmall:
             continue
         cands = sorted(((float(cent[g['id']] @ cent[b['id']]), b['id']) for b in G.values()
-                        if len(b['signs']) >= nbig and len(b['signs']) > len(g['signs'])), reverse=True)[:2]
+                        if len(b['signs']) >= nbig and len(b['signs']) > len(g['signs']) and not was_kept_apart(g, b)),
+                       reverse=True)[:2]
         opts = []
         for sim, bid in cands:
             b = G[bid]
