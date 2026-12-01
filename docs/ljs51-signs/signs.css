@@ -14,3 +14,5 @@
 .sn a span { position:absolute; left:2px; top:0; font-size:9px; color:#8a8476; }
 .about { margin-top:40px; font-size:.92rem; max-width:80ch; }
 @media (max-width:700px) { #list { columns:3; max-height:30vh; } .row { grid-template-columns:80px 1fr; } }
+.lab .shp { display:block; font-size:.72rem; color:var(--muted); }
+a.shp { color:var(--red); }

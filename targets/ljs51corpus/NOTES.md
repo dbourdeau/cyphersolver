@@ -241,3 +241,14 @@ on the review did not improve held-out agreement (shapes/README.md), so the revi
 Third pass (shapes/review_2026-12-01d.json): 22 more signs in 11 shapes marked and taken out.
 Merges of small shapes (shapes/review_2026-12-01e.json): 12 approved (32 signs moved), 2 signs moved on notes, 1 shape dissolved, 39 kept apart.
 Fourth pass (shapes/review_2026-12-01f.json): 21 signs marked; three T-on-legs shapes joined. Open for the sign list: two T-on-legs signs under different labels in 24r.7 (Pm, T) and 58r.11 (S9, S21).
+
+Same-cipher look-alikes found by the shape reviews, checked on every occurrence (1 Dec 2026): 24r.7 Pm and T are one
+sign (a bar on three legs, both ra): merged in sign_relabels.json ('merges'), so 24r.7 has 27 signs; the visual key
+record (docs/ljs51-keys/records/24r.7.json) was merged by hand, as build_visual_keys.py reads keys_eye, which keeps the
+transcription as made. Kept apart: 58r.11 S9 (a T on one stem with curled ends) and S21 (a bar on three legs) are two
+forms, both ba'; 59r.2 S3 (ha') and S9 (fa') look alike, two rings, but the plaintext gives them different letters, so
+merging them would claim a sign for two letters (open); 12v.11 S11 (a teardrop) and S13 (a round ring), unlettered.
+Every key surface now shows each sign's shape across the book: the key table of each cipher page
+(tools/ljs51_key_tables.py, last column), the sign list, the 3D book's key drawer and sign panel, and the visual keys,
+all from docs/ljs51-signs/shape_of.json (written by shapes/page.py; rerun tools/ljs51_key_tables.py after page.py, since
+shape numbers change between builds).

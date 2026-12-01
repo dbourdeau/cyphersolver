@@ -99,7 +99,7 @@ def apply_review(groups, keys, cip, rev, name):
     pos = {tuple(k): i for i, k in enumerate(keys)}
     where = lambda: {i: gi for gi, g in enumerate(groups) for i in g}
     ids = lambda lst: {pos[tuple(m)] for m in lst if tuple(m) in pos}
-    later, out, lost = [], 0, 0
+    later, out, lost, lost_ids = [], 0, 0, []
     for s in rev['shapes']:
         mem = ids(s['members'])
         w = where()
@@ -110,7 +110,7 @@ def apply_review(groups, keys, cip, rev, name):
         # found again: the group holding most of its members, if that is half of them, or if the group is made only of
         # reviewed members (a shape that has partly come apart since, e.g. after the sign list changed)
         if gi is None or not (n >= len(mem) / 2 or (n >= 2 and set(groups[gi]) <= mem)):
-            lost += 1; continue
+            lost += 1; lost_ids.append(s['shape']); continue
         g = set(groups[gi])
         keep = ids(s['keep']) & g
         news = [ids(nl) & g for nl in s['new']]
@@ -170,6 +170,7 @@ def apply_review(groups, keys, cip, rev, name):
             groups[w[i]] = [x for x in groups[w[i]] if x != i]; groups.append([i])
     groups = [g for g in groups if g]
     print(f'review {name}: {len(rev["shapes"])} shapes, {out} signs taken out, {lost} shapes not found again'
+          + (f' ({", ".join(map(str, lost_ids))})' if lost_ids else '')
           + (f', {len(rev["pull"])} pulled out as shapes of their own' if rev.get('pull') else ''))
     return groups
 

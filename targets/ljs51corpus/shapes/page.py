@@ -124,6 +124,18 @@ def main():
     data = {'note': 'Signs of Penn LJS 51 grouped by shape across ciphers (targets/ljs51corpus/shapes). signs: [cipher, label, letter, occurrences, image, sprite tile].',
             'families': FAMILIES, 'total_signs': nsigns, 'listed_signs': listed, 'groups': out}
     (DOCS / 'ljs51-signs/shapes.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # every sign-list row (cipher/label) that belongs to a shape of 2+ ciphers -> [shape id, ciphers]: read by the key
+    # surfaces (cipher-page key tables, sign list, 3D book, visual keys) to link each sign to its shape
+    gid = {}
+    for r in out:
+        for c, l, *_ in r['signs']:
+            gid[sign_key({'cipher': c, 'label': l})] = (r['id'], r['ciphers'])
+    shape_of = {}
+    for o in occ:
+        k = sign_key(o)
+        if k in gid:
+            shape_of[f"{o['cipher']}/{o['label']}"] = list(gid[k])
+    (DOCS / 'ljs51-signs/shape_of.json').write_text(json.dumps({'note': 'cipher/label -> [shape id on shapes.html, ciphers in that shape] (targets/ljs51corpus/shapes/page.py)', 'shapes': shape_of}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     big = [r for r in out if r['ciphers'] >= 3]
     print('groups 2+:', len(out), ' 3+:', len(big), ' 10+:', sum(r['ciphers'] >= 10 for r in out), ' 30+:', sum(r['ciphers'] >= 30 for r in out))
     print('signs in 3+ groups:', sum(len(r['signs']) for r in big), 'of', nsigns)

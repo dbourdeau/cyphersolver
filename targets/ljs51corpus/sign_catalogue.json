@@ -34000,9 +34000,9 @@
     ]
    },
    "T": {
-    "count": 4,
+    "count": 5,
     "letters": {
-     "ر": 4
+     "ر": 5
     },
     "instances": [
      {
@@ -34013,29 +34013,29 @@
       "k": 3,
       "letter": "ر",
       "how": "exact",
-      "own": 0.821,
+      "own": 0.832,
       "flag": null
      },
      {
       "n": 2,
       "image": "0084_0052",
       "folio": "24r",
-      "line": 11,
-      "k": 2,
+      "line": 10,
+      "k": 5,
       "letter": "ر",
       "how": "exact",
-      "own": 0.778,
-      "flag": null
+      "own": 0.73,
+      "flag": "relabel?"
      },
      {
       "n": 3,
       "image": "0084_0052",
       "folio": "24r",
-      "line": 13,
-      "k": 4,
+      "line": 11,
+      "k": 2,
       "letter": "ر",
       "how": "exact",
-      "own": 0.846,
+      "own": 0.828,
       "flag": null
      },
      {
@@ -34043,29 +34043,21 @@
       "image": "0084_0052",
       "folio": "24r",
       "line": 13,
+      "k": 4,
+      "letter": "ر",
+      "how": "exact",
+      "own": 0.831,
+      "flag": null
+     },
+     {
+      "n": 5,
+      "image": "0084_0052",
+      "folio": "24r",
+      "line": 13,
       "k": 10,
       "letter": "ر",
       "how": "exact",
-      "own": 0.685,
-      "flag": null
-     }
-    ]
-   },
-   "Pm": {
-    "count": 1,
-    "letters": {
-     "ر": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0052",
-      "folio": "24r",
-      "line": 10,
-      "k": 5,
-      "letter": "ر",
-      "how": "exact",
-      "own": null,
+      "own": 0.669,
       "flag": null
      }
     ]
@@ -186145,6 +186137,20 @@
    "own": 0.589,
    "best_label": "DS",
    "best": 0.752,
+   "kind": "relabel?",
+   "folio": "24r"
+  },
+  {
+   "chain": "24r.7",
+   "label": "T",
+   "image": "0084_0052",
+   "line": 10,
+   "k": 5,
+   "letter": "ر",
+   "how": "exact",
+   "own": 0.73,
+   "best_label": "Sq",
+   "best": 0.812,
    "kind": "relabel?",
    "folio": "24r"
   },

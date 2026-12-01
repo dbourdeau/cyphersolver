@@ -64,5 +64,9 @@
   for (const id of ['sort', 'pairs']) $(id).addEventListener('change', render);
   $('letter').addEventListener('input', render);
   window.addEventListener('hashchange', () => { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); });
+  // a link to a shape found in only two ciphers (from a key table) shows those shapes, which are hidden by default
+  const linked = () => { const m = /^#shape-(\d+)$/.exec(location.hash); const g = m && G.find(x => x.id === +m[1]);
+    if (g && g.ciphers < 3 && !$('pairs').checked) { $('pairs').checked = true; render(); } };
+  linked(); window.addEventListener('hashchange', linked);
   render();
 })();
