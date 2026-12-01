@@ -413,7 +413,11 @@
    "date": "2026-09-28"
   },
   {
-   "kind": "solver", "technique": ["simulated annealing", "frequency analysis"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "frequency analysis"
+   ],
    "what": "Homophonic annealing of f. 3 alone against de-1640s, with and without a letter-frequency penalty.",
    "result": "failed",
    "date": "2026-09-28"
@@ -425,19 +429,28 @@
    "date": "2026-09-28"
   },
   {
-   "kind": "solver", "technique": ["simulated annealing"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
    "what": "Annealing ff. 3+12+18 (1,575 groups): all four restarts converged on the same key and German text (das ich auch noch nit weiss ... garnisonen ... contributiones vom platten lande).",
    "result": "worked",
    "date": "2026-09-28"
   },
   {
-   "kind": "hypothesis", "technique": ["contextual inference"],
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
    "what": "Letter signs valued from context: N/D ch, Y/G ei, Z/O st, W/P ss, L/A tt, R/C/E/M mm, X/j/J sch, H ll, S/F au, T/B ff, Q ai; single figures are numerals.",
    "result": "worked",
    "date": "2026-09-28"
   },
   {
-   "kind": "solver", "technique": ["simulated annealing"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
    "what": "Digit table re-annealed and polished over all pages with the signs fixed: 23, 40, 75 corrected; rare groups 14, 17, 20, 33, 85 assigned.",
    "result": "worked",
    "date": "2026-09-28"
@@ -455,13 +468,21 @@
    "date": "2026-09-28"
   },
   {
-   "kind": "hypothesis", "technique": ["contextual inference"],
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
    "what": "Codes valued from context: 128 Cöln, 130 Hamburg, 188 die Staaten, 253 Regiment, 273 Compagnien (grade I).",
    "result": "partial",
    "date": "2026-09-28"
   },
   {
-   "kind": "solver", "technique": ["simulated annealing", "frequency analysis", "repeat/pattern analysis"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
    "what": "f. 12 letter-cipher block: many-to-one and null-allowing annealing in German, Latin, French, Italian and Dutch; periodic IC for periods 1-15; Caesar shifts; HCPortal letter keys 2 and 105.",
    "result": "failed",
    "date": "2026-09-28"
@@ -508,21 +529,164 @@
    "what": "Integrated inspected documentary findings and their limits: Geyso p.99 n.2 paraphrases an uninspected Malsburg letter of 16 November 1636 concerning Melander and authority; retention letters complicate an actual-dismissal hypothesis. Koblenz 47/4400 is a catalogue lead for cipher codes, not an inspected matching key. No values for 43, 45 or LL established.",
    "result": "partial"
   },
-  {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9506 tokens, 119 types, de-1640s order 4: reading -2.066 per letter; random keys -5.639 (z 15.0); key annealed onto shuffled ciphertext best -3.662 (mean -3.692, z 52.7); annealer on the real text -2.423. Verdict: pass.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): per-record transcriptions ct/hcp*.txt and the folio files f0*.txt; decryption reading_segmented.txt (measured text, one block per folio) and work/reading_auto.txt for the address leaves; the alphabetic block from Larry Beck's alphabetic/ package; keys key.txt, codes.txt and the alphabetic key in alphabetic_reading.md.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): reading_segmented.txt read letter by letter and the alphabetic block's edition. ff. 12-13, 18, 23-24, 25 and the alphabetic block build German sentences with codes as name holes (kept read, reviewed B); ff. 3, 14, 15-17, 28-29 (and its duplicate 30-31) and 32-33 have open codes, bracketed letters or noise in most sentences, relabelled decoded, not read. fraction_read 0.959 (tokens in dictionary words) -> 0.436.", "result": "failed", "technique": ["language-model scoring", "statistical test"]},
-  {"date": "2026-10-22", "kind": "access", "what": "Re-read (REREAD_BRIEF, batch b08): HCPortal records 496, 502, 503, 507, 508, 509 and their 12 original scans fetched from api.hcportal.eu (browser User-Agent and Origin header; scratchpad only). No contemporary decipherment on any leaf or address side, no clear copy, no edition (NOTES Escalation).", "result": "worked", "technique": ["other"]},
-  {"date": "2026-10-22", "kind": "reading", "what": "Readings built sentence by sentence from the decodes with the group under each letter (b08_dec.py), the breaks checked on scan crops (b08_crop.py): HCP496/502/503/507/509_reading.md with English _en.md. ff. 28-29 read against the writer's duplicate ff. 30-31 (HCP507_corrections.tsv: uberlant, Schieffe, wider Bestellung (the \"128\" of f. 28 is a w-group), Forstenau aber, Hohendorf, den Rest, Rantzo); f. 32 extraordin<Q>re (not mm), f032_corrected.txt; the French letter of \"232\" transcribed from the scan. Signs whose value is not one letter pair (the crossed H gives ll and tt; the lone 7 gives st, ö and b) left open. Spelling normalised in part (b08_norm.py) and every reading aligned word by word with its decode (b08_align.py), which caught \"Verlusts\", \"Tractes\", \"itzigen\" and unmarked slips, all corrected or bracketed.", "result": "partial", "technique": ["manual reconstruction", "contextual inference"]},
-  {"date": "2026-10-22", "kind": "verification", "what": "Clean-sentence share of the reading bodies (b05_score.py; before = the reading_segmented.txt blocks of the document): HCPortal 496 0.333 -> 0.667 (read, B); 502 0.143 -> 0.167; 503 0.389 -> 0.375; 507 0.271 -> 0.437 (508 its duplicate); 509 0.182 -> 0.545 with the French paragraph scored as French (decoded, not read: the German extracts are not re-transcribed). fraction_read 0.436 -> 0.480.", "result": "partial", "technique": ["language-model scoring", "statistical test"]},
-  {"date": "2026-10-23", "kind": "control", "technique": ["statistical test"], "what": "v3 verification: HCPortal 497, 504, 505, 506 had been kept read on the machine segmentation reading_segmented.txt; their blocks score 0.0, 0.5, 0.5, 0.286 explicit-hole (hole rate 0.21-0.32) and are not readings. Demoted to decoded, not read; a b08-style re-read on the scans is the next step.", "result": "failed"},
-  {"date": "2026-10-23", "kind": "verification", "technique": ["manual reconstruction"], "what": "r2b: the b08 spelling normalisation of the sibling readings undone with r2b_mals_denorm.py (each normalised word restored to the form the figures or transcribed clear words give at that point, walked in order against the decode stream): 496 10 words, 502 10, 503 11, 507 87, 509 0. Explicit-hole scores unchanged (496 0.667, 502 0.118, 503 0.458, 507 0.662, 509 0.659); plain scores fall (496 0.667 -> 0.333). 496 stays read on the German explicit-hole bar.", "result": "worked"},
-  {"date": "2026-10-23", "kind": "verification", "technique": ["manual reconstruction", "language-model scoring"], "what": "r2b: HCPortal 497, 504, 505, 506 re-read on the HCPortal scans 0012, 0018, 0023-0025 (fetched to the scratchpad): sentence-by-sentence readings from the b08_dec decode with key.txt unchanged, breaks checked on full-resolution crops (f. 25 l. 15 two transcription corrections, HCP506_corrections.tsv; f. 18 'Reiterei noch'), word-by-word alignment (b08_align.py: three spelling slips of the draft corrected), slips bracketed, English files. v2_score explicit holes: 497 0.0 -> 0.632 and 506 0.286 -> 0.625 (read, B); 504 0.5 -> 0.562 and 505 0.5 -> 0.545 (decoded, not read: open codes and signs, no key material).", "result": "partial"},
-  {"date": "2026-10-23", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "r2k: HCPortal 507 reviewed as a reader on the b08 decode, the duplicate ff. 30-31 and scan 0028 (l. 33 spot check confirms 'i AU wartenberg'); one word re-spelt (nitt, r2b_mals_denorm.py). v2_score de explicit holes 0.662 (47/71): read (B). fraction_read 0.221 -> 0.530.", "result": "worked"},
-  {"date": "2026-10-23", "kind": "transcription", "technique": ["manual reconstruction"], "what": "r2k: HCPortal 509 German news extracts (second hand, lower f. 32 and f. 33) transcribed line by line on 2-3x crops of the HCPortal scans and set around the decoded runs; English written. v2_score: whole 0.667, German extracts alone 0.50 explicit holes: 509 kept decoded, not read; gap not-attempted replaced by no-key-material (codes, signs) and illegible (about 30 second-hand words).", "result": "partial"},
-  {"date": "2026-10-23", "kind": "verification", "what": "Consistency pass (cl): documents[].read brought in line with outcome.texts states and fraction_read_source (0.530 = 496, 497, the letter block, 506, 507 read): 503, 504, 505 read -> read in part (decoded, not read); 508 read -> not read (duplicate, not deciphered separately); the letter block read in part -> read and its texts state set to read (it carries a grade-B reading_review and is counted in the 0.530).", "result": "worked", "technique": ["statistical test"]},
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 5 of 5 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {
+   "date": "2026-10-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 9506 tokens, 119 types, de-1640s order 4: reading -2.066 per letter; random keys -5.639 (z 15.0); key annealed onto shuffled ciphertext best -3.662 (mean -3.692, z 52.7); annealer on the real text -2.423. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): per-record transcriptions ct/hcp*.txt and the folio files f0*.txt; decryption reading_segmented.txt (measured text, one block per folio) and work/reading_auto.txt for the address leaves; the alphabetic block from Larry Beck's alphabetic/ package; keys key.txt, codes.txt and the alphabetic key in alphabetic_reading.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): reading_segmented.txt read letter by letter and the alphabetic block's edition. ff. 12-13, 18, 23-24, 25 and the alphabetic block build German sentences with codes as name holes (kept read, reviewed B); ff. 3, 14, 15-17, 28-29 (and its duplicate 30-31) and 32-33 have open codes, bracketed letters or noise in most sentences, relabelled decoded, not read. fraction_read 0.959 (tokens in dictionary words) -> 0.436.",
+   "result": "failed",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "access",
+   "what": "Re-read (REREAD_BRIEF, batch b08): HCPortal records 496, 502, 503, 507, 508, 509 and their 12 original scans fetched from api.hcportal.eu (browser User-Agent and Origin header; scratchpad only). No contemporary decipherment on any leaf or address side, no clear copy, no edition (NOTES Escalation).",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "reading",
+   "what": "Readings built sentence by sentence from the decodes with the group under each letter (b08_dec.py), the breaks checked on scan crops (b08_crop.py): HCP496/502/503/507/509_reading.md with English _en.md. ff. 28-29 read against the writer's duplicate ff. 30-31 (HCP507_corrections.tsv: uberlant, Schieffe, wider Bestellung (the \"128\" of f. 28 is a w-group), Forstenau aber, Hohendorf, den Rest, Rantzo); f. 32 extraordin<Q>re (not mm), f032_corrected.txt; the French letter of \"232\" transcribed from the scan. Signs whose value is not one letter pair (the crossed H gives ll and tt; the lone 7 gives st, ö and b) left open. Spelling normalised in part (b08_norm.py) and every reading aligned word by word with its decode (b08_align.py), which caught \"Verlusts\", \"Tractes\", \"itzigen\" and unmarked slips, all corrected or bracketed.",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Clean-sentence share of the reading bodies (b05_score.py; before = the reading_segmented.txt blocks of the document): HCPortal 496 0.333 -> 0.667 (read, B); 502 0.143 -> 0.167; 503 0.389 -> 0.375; 507 0.271 -> 0.437 (508 its duplicate); 509 0.182 -> 0.545 with the French paragraph scored as French (decoded, not read: the German extracts are not re-transcribed). fraction_read 0.436 -> 0.480.",
+   "result": "partial",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "v3 verification: HCPortal 497, 504, 505, 506 had been kept read on the machine segmentation reading_segmented.txt; their blocks score 0.0, 0.5, 0.5, 0.286 explicit-hole (hole rate 0.21-0.32) and are not readings. Demoted to decoded, not read; a b08-style re-read on the scans is the next step.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "r2b: the b08 spelling normalisation of the sibling readings undone with r2b_mals_denorm.py (each normalised word restored to the form the figures or transcribed clear words give at that point, walked in order against the decode stream): 496 10 words, 502 10, 503 11, 507 87, 509 0. Explicit-hole scores unchanged (496 0.667, 502 0.118, 503 0.458, 507 0.662, 509 0.659); plain scores fall (496 0.667 -> 0.333). 496 stays read on the German explicit-hole bar.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "language-model scoring"
+   ],
+   "what": "r2b: HCPortal 497, 504, 505, 506 re-read on the HCPortal scans 0012, 0018, 0023-0025 (fetched to the scratchpad): sentence-by-sentence readings from the b08_dec decode with key.txt unchanged, breaks checked on full-resolution crops (f. 25 l. 15 two transcription corrections, HCP506_corrections.tsv; f. 18 'Reiterei noch'), word-by-word alignment (b08_align.py: three spelling slips of the draft corrected), slips bracketed, English files. v2_score explicit holes: 497 0.0 -> 0.632 and 506 0.286 -> 0.625 (read, B); 504 0.5 -> 0.562 and 505 0.5 -> 0.545 (decoded, not read: open codes and signs, no key material).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "statistical test"
+   ],
+   "what": "r2k: HCPortal 507 reviewed as a reader on the b08 decode, the duplicate ff. 30-31 and scan 0028 (l. 33 spot check confirms 'i AU wartenberg'); one word re-spelt (nitt, r2b_mals_denorm.py). v2_score de explicit holes 0.662 (47/71): read (B). fraction_read 0.221 -> 0.530.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "r2k: HCPortal 509 German news extracts (second hand, lower f. 32 and f. 33) transcribed line by line on 2-3x crops of the HCPortal scans and set around the decoded runs; English written. v2_score: whole 0.667, German extracts alone 0.50 explicit holes: 509 kept decoded, not read; gap not-attempted replaced by no-key-material (codes, signs) and illegible (about 30 second-hand words).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "what": "Consistency pass (cl): documents[].read brought in line with outcome.texts states and fraction_read_source (0.530 = 496, 497, the letter block, 506, 507 read): 503, 504, 505 read -> read in part (decoded, not read); 508 read -> not read (duplicate, not deciphered separately); the letter block read in part -> read and its texts state set to read (it carries a grade-B reading_review and is counted in the 0.530).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 5 of 5 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Larry Beck (comment on the PR #17 thread, 3 Oct 2026, after the merge), asked where the 33 image-based edits of the selected alphabetic branch are least certain: check first line 3 (u read as ii, ledger position 20), line 8 (two l-like strokes dropped, positions 35 and 39; possible overlap from the line above) and line 7 (an l dropped and z read as t, positions 23 and 26). Priorities for checking, not a confidence ranking. Not yet checked on the image here.",
+   "result": "partial"
+  }
  ],
- "outcome": {"validation": {"date": "2026-10-11", "model": "de-1640s", "file": "validation.tsv", "tokens": 9506, "types": 119, "tokens_per_type": 79.88, "score": -2.066, "nulls": {"random keys": {"n": 200, "mean": -5.639, "sd": 0.238, "max": -5.024, "z": 15.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.692, "sd": 0.031, "max": -3.662, "z": 52.7, "p": 0.1429}}, "power": -2.423, "verdict": "pass", "notes": "claimed per-occurrence score -2.073; polyphony 0.0; 230 unread tokens left out; annealer on the real text from random keys reached -2.423"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-10-11",
+   "model": "de-1640s",
+   "file": "validation.tsv",
+   "tokens": 9506,
+   "types": 119,
+   "tokens_per_type": 79.88,
+   "score": -2.066,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.639,
+     "sd": 0.238,
+     "max": -5.024,
+     "z": 15.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.692,
+     "sd": 0.031,
+     "max": -3.662,
+     "z": 52.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.423,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.073; polyphony 0.0; 230 unread tokens left out; annealer on the real text from random keys reached -2.423"
+  },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
@@ -557,7 +721,11 @@
    "total": 45,
    "tokens_open": 193
   },
-  "verification": ["matched control", "historical consistency", "statistical test"],
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
   "gaps": [
    {
     "item": "about 40 numerical three-digit codes and name signs (193 tokens)",
@@ -572,7 +740,7 @@
    {
     "item": "alphabetic source alternatives in lines 3, 6, 7, 8, 9 and 10, plus blot",
     "blocker": "illegible",
-    "detail": "Selected 510-position branch and bounded alternatives retained; original or better authentic imaging plus human hand comparison needed to settle strokes and blot extent."
+    "detail": "Selected 510-position branch and bounded alternatives retained; original or better authentic imaging plus human hand comparison needed to settle strokes and blot extent. Larry Beck's order for checking (PR #17 thread, 3 Oct 2026): line 3 u read as ii, line 8 the two dropped l, line 7 the dropped l and z read as t."
    },
    {
     "item": "alphabetic tqouppen, itzigdn and er ... wurden",
@@ -614,7 +782,12 @@
   "fraction_coherent": "unknown",
   "provenance": "mixed",
   "credits": [
-    {"who": "beck", "role": "solution", "note": "PR #17: period-five key of the f. 12 alphabetic block recovered (with ChatGPT), critical reading", "source": "https://github.com/dbourdeau/cyphersolver/pull/17"}
+   {
+    "who": "beck",
+    "role": "solution",
+    "note": "PR #17: period-five key of the f. 12 alphabetic block recovered (with ChatGPT), critical reading",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/17"
+   }
   ],
   "texts": [
    {
@@ -735,8 +908,13 @@
     "doc": "HCPortal 504",
     "label": "f. 18, 14/24 Feb 1637",
     "language": "de",
-    "transcription": ["ct/hcp504.txt", "f018.txt"],
-    "decryption": ["reading_segmented.txt"],
+    "transcription": [
+     "ct/hcp504.txt",
+     "f018.txt"
+    ],
+    "decryption": [
+     "reading_segmented.txt"
+    ],
     "summary": "Some of the <212> are so frozen that several have become cripples; the obligation over the loss before Hermannstein; the new recruiters. Block 'work/f018.txt' of reading_segmented.txt.",
     "note": "Re-read 23 Oct 2026 (batch r2b; HCP504_reading.md, _en.md, HCP497-506_reread_log.md) on the HCPortal scan 0018: sentences built from the decode, breaks checked on the scan ('Reiterei noch', not 'Reiter ein noch'), aligned word by word. v2_score: explicit holes 0.562 (9/16), plain 0.438 (before: 0.5 on the segmentation), below the 0.60 bar: codes 212, 122, 120, 123, 148, 260 and the signs L, 16#, 9#, H, V stand in most sentences, and three letter strings give no word after the image check. Blocker: no-key-material. Partial reading kept.",
     "state": "decoded, not read",
@@ -747,8 +925,14 @@
     "doc": "HCPortal 505",
     "label": "ff. 23-24, 7/17 Feb 1637",
     "language": "de",
-    "transcription": ["ct/hcp505.txt", "f023.txt", "f024.txt"],
-    "decryption": ["reading_segmented.txt"],
+    "transcription": [
+     "ct/hcp505.txt",
+     "f023.txt",
+     "f024.txt"
+    ],
+    "decryption": [
+     "reading_segmented.txt"
+    ],
     "summary": "The dispute over whether Hermannstein was effectively provisioned; ransom and gifts for the commanders; the finding that 'we have dealt with a Frenchman'; peace talks in Picardy with nobody sent to <128>; a separate peace with the imperial commissioners; the garrisons ruined. Blocks 'work/f023.txt' and 'work/f024.txt' of reading_segmented.txt.",
     "note": "Re-read 23 Oct 2026 (batch r2b; HCP505_reading.md, _en.md, HCP497-506_reread_log.md) on the HCPortal scans 0023-0024: sentences built from the decode, breaks checked on the scans, aligned word by word ('Estat', 'Stillstant', 'mit de[m] Reiderlant', 'in [M]eckelburg'). v2_score: explicit holes 0.545 (24/44), plain 0.364 (before: 0.5 on the segmentation), below the 0.60 bar: thirteen open codes (120, 122, 140, 137, 163, 177, 189, 191, 200, 202, 217, 231, 269) and the signs f, S, F, 0, 8, V stand in most sentences. Blocker: no-key-material. Partial reading kept.",
     "state": "decoded, not read",

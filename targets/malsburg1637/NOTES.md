@@ -109,6 +109,24 @@ Source: HStAM 4 h Nr. 1411, digital image 0012, HCPortal cryptogram 497,
 [authentic 2834 x 4284 image](https://api.hcportal.eu/media/1395/79511677516420.jpg).
 No generated detail was used. The numerical decipherment and source presentation remain credited to Bourdeau.
 
+### Where to check the image-based edits first (Larry Beck, 3 Oct 2026)
+
+On merge (3 Oct 2026) Daniel Bourdeau noted that the 33 image-based edits of the selected 510-position branch had not
+been checked against the manuscript image and asked where an edit is least certain. Larry Beck answered on the thread
+(https://github.com/dbourdeau/cyphersolver/pull/17, comment of 3 Oct 2026) with three places to check first, counting
+the ten alphabetic lines from the top (normalized ciphertext; priorities for checking, not a confidence ranking; keep
+the line above visible, because strokes overlap):
+
+- line 3, middle: `...gnhtush...` -> `...gnhtiish...`: one u read as two i signs, which changes the count and the
+  alignment after it (ledger line 3, position 20, u -> ii);
+- line 8, right: `...iklaoglltx...` -> `...ikaogltx...`: whether the two omitted l-like strokes are separate letters or
+  overlap from the line above (ledger line 8, positions 35 and 39, l deleted);
+- line 7, middle: `...wismaiilghzmssx...` -> `...wismaiightmssx...`: an omitted l and a z -> t reading, the z -> t
+  "particularly" to be looked at again (ledger line 7, positions 23 and 26).
+
+The ledger positions were matched here to `alphabetic/alphabetic_edit_ledger.csv` (1 Dec 2026); the image was not
+checked. The check of these edits on the image is still to do (Remaining gaps).
+
 ### Alphabetic mechanism and counting
 
 Use `a=0` through `z=23` in `abcdefghiklmnopqrstuwxyz`; encrypt by adding and decrypt by subtracting
@@ -294,7 +312,7 @@ not-attempted. fraction_read 0.221 -> 0.530 (5,434 of 10,246 tokens).
 - ff. 32-33 (HCPortal 509): about 30 words of the fast second hand in the extracts - blocker: illegible; unread or doubtful at 2-3x on the HCPortal scans 0032-0033
 - about 40 three-digit codes and name signs (193 tokens: 120, 122, 129, 140, 148, 176, 193, 212 ... V, K, f, 4#, +, AA, GG ...) - blocker: no-key-material; mostly single occurrences, five valued from context (128, 130, 188, 253, 273, grade I)
 - alphabetic 43, 45 and LL (three labels, five tokens) - blocker: no-key-material; no primary key equation or named parallel, and no demonstrated shared nomenclature with the numerical system; LHA Koblenz 47/4400 remains uninspected
-- alphabetic source alternatives in lines 3, 6, 7, 8, 9 and 10, plus the blot - blocker: illegible; selected 510-position branch and bounded alternatives retained; a human comparison with the original or better authentic imaging is needed to decide ambiguous strokes and the blot's extent
+- alphabetic source alternatives in lines 3, 6, 7, 8, 9 and 10, plus the blot (Larry Beck's order for checking, 3 Oct 2026: line 3 u -> ii, line 8 the two dropped l, line 7 the dropped l and z -> t) - blocker: illegible; selected 510-position branch and bounded alternatives retained; a human comparison with the original or better authentic imaging is needed to decide ambiguous strokes and the blot's extent
 - alphabetic residual forms tqouppen, itzigdn and er ... wurden - blocker: no-key-material; the alphabetic mechanism is recovered, but no independent primary parallel or fair copy has been located to establish the intended forms; literal output and conjectures remain separate, and physical access has not been shown necessary
 - exact reading of the annotation - blocker: illegible; [E?]: Sixt: / cla: remains tentative; a clearer authentic image or comparison with the same hand is needed before expanding it
 - provenance of the appended intelligence - blocker: no-key-material; no contemporary source attribution or matching named parallel established; a possible Hoff comparison and original correspondence remain uninspected, without a claim that they require physical access
