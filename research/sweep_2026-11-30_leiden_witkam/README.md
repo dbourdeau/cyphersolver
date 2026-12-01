@@ -40,16 +40,22 @@ undeciphered, unknown script, enigmatic script, coded letter, numerals as letter
 | triage (Haiku, with a source note) | keep 21, drop 14 (all read by hand: "difficult to decipher" a name or date, dating by fractions, muʿammā riddles, a watermark "cipher", the hadith name Muʾammal) |
 | dedup | 0 known |
 | rank (Sonnet) | A 4, B 0, C 17. A first ranking gave Or. 944 only a B, because `funnel.py compact()` cut every description to 400 characters and hid the matched passage. Fixed to 1,500 and re-ranked. |
-| stages 4–7 | 4 → all unvetted (Leiden blocked) |
+| stages 4–7 | 4 → all unvetted (Leiden blocked); Or. 944 closed as read on 1 Dec 2026 (Elmore 1998) |
 
 ## Finds (all unvetted; images not seen)
 
 - **Or. 944**, an Arabic collective volume (texts of Ibn al-ʿArabī; Witkam vol. 1 p. 402; c. 1606 or later): "Section
-  in secret script (ff. 44b–45a)", in *ʿAnqāʾ mughrib*. **The best early-Arabic lead of the run.** The same work's
-  secret-alphabet passage is already lead **ÖNB Cod. N.F. 303** (`research/leads.json`; passage not yet located in
-  images 5–72). The prior-art agent also names Berlin Ms. or. oct. 3266 (captioned "special coded letters") as a
-  third witness. These are copies of one passage, so the copies can be compared, and the passage may be printed in
-  editions of *ʿAnqāʾ mughrib* (Elmore 1999): not checked.
+  in secret script (ff. 44b–45a)", in *ʿAnqāʾ mughrib*. **Closed 1 Dec 2026: deciphered in print.** The secret script
+  (*qalam marmūz bi-hi*) is the author's own simple substitution, and every passage in it is read: Gerald T. Elmore,
+  *Islamic Sainthood in the Fullness of Time: Ibn al-ʿArabī's Book of the Fabulous Gryphon* (Brill 1998), App. III
+  "Some notes on the cryptic script", pp. 574–80, Plates XI–XV. The encoded text is Qurʾān 2:87; 3:45–46, 48–49, 55
+  and 59; 19:30–31, two hadith on Jesus's descent, and the line *ʿĪsā ibn Maryam ʿalay-hi l-salām* (pp. 523–24 of the
+  translation). Elmore translates them from his base manuscript Berlin 3266 (copied in Fez, 597/1201), ff. 45 and
+  46b. Fig. VII (p. 580) tabulates the keys (*fakk al-qalam*) from Berlin 3266, Şehid Ali Paşa 1340 f. 100b,
+  Karaçelebizade 345 f. 199, Vatican 292, Berlin 2895 and the Cairo 1954 edition p. 80. Or. 944 is the same passage
+  in a later copy (not seen; Leiden is blocked here). The other two witnesses close with it: **Berlin 3266** is
+  Elmore's manuscript B, and **ÖNB Cod. N.F. 303** (Flügel 1906, lead 3854) is his manuscript W (its cryptic folios, ff. 65b–66, are Plate XV, with Vatican 292 ff. 44b–45). Elmore's full text
+  is on archive.org (`Fabulous_Gryphon`).
 - **Or. 6529**, Javanese dluang compilation, 32 ff., Arabic (pegon) script: ff. 5b–10a "written in a secret script,
   or a magical script (not deciphered)", "several pages cryptograms". Not early, but described as unread.
 - **Or. 6511**, *Sandi Pawukon* (Surakarta, c. 1900), wuku divination "in cryptograms": Javanese characters modified
@@ -65,7 +71,7 @@ undeciphered, unknown script, enigmatic script, coded letter, numerals as letter
 
 - **Leiden images, from another network**: Or. 944 ff. 44b–45a first, then Or. 6529, 6511 and 11.528, and their
   neighbours.
-- **ʿAnqāʾ mughrib**: compare Or. 944, ÖNB N.F. 303 and Berlin or. oct. 3266, and look for the passage in Elmore's
-  1999 translation and the Arabic editions. If the passage is printed with its reading, all three are read.
+- ~~ʿAnqāʾ mughrib~~: done 1 Dec 2026. Elmore 1998, App. III, prints and translates the passage, so Or. 944, ÖNB N.F. 303
+  and Berlin 3266 are all read.
 - Pigeaud, *Literature of Java* II, for Or. 6511 and 6529.
 - The other archived PDFs (Kong Koan Batavia inventory, Struyk's Ethiopic and photo catalogues) were not grepped.
