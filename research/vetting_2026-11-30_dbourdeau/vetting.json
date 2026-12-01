@@ -1,0 +1,32 @@
+{
+ "3857": {
+  "date": "2026-11-30",
+  "by": "dbourdeau (contributor); Claude Sonnet 5.5 in Claude Code",
+  "seen": {
+   "kind": "scan",
+   "where": "Gotha, Forschungsbibliothek, Ms. orient. A 1299, IIIF derivate ufb_derivate_00004297 (https://dhb.thulb.uni-jena.de/receive/ufb_cbu_00005027), image 218 (fol. 106v) opened at full size (1837 x 2581 px) in crops of 700 px; Paris, BnF Arabe 2764, Gallica btv1b110024829, views 69 and 70 (1800 px) via openapi.bnf.fr",
+   "extent": "Gotha: sign lines on fols. 34v, 36r-36v, 102r, 106r, 106v, 111v, 117r-117v (73 glyph tokens and 87 tally strokes in the seven lines counted on 106r-106v by the sweep); on 106v alone four ruled sign lines, a red heading 'kitaba thalitha', two rows of pictographic signs and two more sign lines. Paris Arabe 2764 (104 views) carries the same passage (view 76) and adds a table of named scripts (view 69) and a table headed 'qalam al-Qibt 'ala abjad' (view 70).",
+   "cipher": "Gotha fol. 106v, seen at full size: four underlined sign lines made of digit-shaped glyphs (the 9 and 7 shapes recur), runs of tally strokes and a few plain Arabic letters (ta, ayn, ha, shin); a red heading 'kitaba thalitha' (third writing); then pictographic sign rows; then an Arabic sentence ending 'its writing is thus' (kitabatuhu fihi hakadha) before further sign lines. The signs sit inside the Arabic prose and the scribe calls them writing (kitaba). No Arabic reading of the signs is written on the leaf, between the lines or filed with it. Pertsch (1880) says the text is often written in secret alphabets; de Sacy (1810) says the author uses one alphabet very often instead of the Arabic one to write the names of substances for his fumigations."
+  },
+  "prior_art": {
+   "decode": "Not on DECODE: research/sweep_2026-11-11_german/decode_search.py on Gotha, Seetzen, Arabic, Egypt, treasure and mushajjar (30 Nov 2026) returned no Gotha, BnF Arabe or Arabic record. The keyword search is shallow, so this is weak evidence.",
+   "tomokiyo": "No Cryptiana page found: web searches on Arabic tree and secret alphabets with Gotha (30 Nov 2026) returned none. The site's front page is a frameset and was not crawled, so this is not proof of absence.",
+   "lasry": "Lasry's key list (cryptiana.web.fc2.com/code/GL.htm, fetched 30 Nov 2026): no hit for Egypt, Coptic, treasure, Gotha, Arabe, Arabic or Hammer. No Lasry paper on Arabic treasure manuals found.",
+   "edition": "No edition or study of Ghayat al-maʾrab (Ghayat al-marib) found: web search 30 Nov 2026 returned only the Gotha record. Pertsch, Bd. 2 pp. 476-477, prints no reading. De Sacy, Relation de l'Egypte (1810), note on the Ancien fonds 816 volume (archive.org bub_gb_tNivq4w3_EAC, text read 30 Nov 2026): the values of the alphabet 'can be found by comparing several places in this volume', but no signs or values are given. De Slane 1883 lists Arabe 2764 (not re-read).",
+   "literature": "El Daly, UCL thesis (discovery.ucl.ac.uk/id/eprint/10103492, section 2.6.1, text searched and read 30 Nov 2026): studies Paris Arabe 2764, 2765 and 2767 as treasure manuals; calls the scripts in them pseudo-ancient Egyptian and Coptic inserts, probably to impress the reader; says the author's claimed decipherments on fols. 66a, 66b and 70b are not correctly written or identified; does not read the sign lines. Negri 2025 uses A 1299 for a poem variant only (as recorded in the lead; not re-read). No other study found."
+  },
+  "key_check": "Hammer 1806 (Ibn Wahshiyya, the 'Coptic pen', 28 signs) was tested on the Gotha rows in the sweep and does not fit (its 9 family covers about 11 percent of letters against 37 percent here). Burton's six tree alphabets and Hammer's other plates were compared by eye: no match. Digit-per-letter abjad, positional numbers and additive abjad sums failed (chi-square 186 on 8 df; P = 0.29). The sign lines mix digit shapes, tally strokes and plain letters, so a one-sign-per-letter key may not be the right model. No key reads the lines.",
+  "key_in_volume": "Paris copy, view 70 (right page): a table headed 'qalam al-Qibt 'ala abjad' with rows of signs and small Arabic letters above some of them, and view 69 (p. 66): a table of named scripts. Not paired with the Gotha sign lines and not tested; the glosses were read only tentatively in the sweep.",
+  "duplicates": "known.py on 'A 1299', 'Arabe 2764', 'Ghayat', 'treasure' and 'Kah. 92' (30 Nov 2026): only this lead and the sweep folder research/sweep_2026-11-30_gotha_arabic; no catalogue entry, no target. DECODE: 0 records. gh search of open issues and pull requests for 3857, 'Gotha A 1299' and 'treasure Arabic Ghayat': 0 results. Paris Arabe 2764 is the second copy of this lead; Arabe 2765 and 2767 are other manuscripts of related manuals and are not covered by it.",
+  "searches": [
+   {"query": "known.py 'A 1299' 'Arabe 2764' 'Ghayat' 'treasure' 'Kah. 92'", "result": "Only this lead and the sweep folder hit; no catalogue entry, no target, no sibling lead."},
+   {"query": "decode_search.py 'Gotha' 'Seetzen' 'Arabic' 'Egypt' 'treasure' 'mushajjar' 'Arabe'", "result": "0 records for each term; the 'tree' term returned only BL Add MS 20361, unrelated."},
+   {"query": "web: Ghayat al-maʾrib treasure book Egypt manuscript edition secret alphabet Paris 2764 Gotha", "result": "Only the Gotha record and unrelated Hammer/Princeton alphabet items; no edition and no study of the sign lines."},
+   {"query": "web: El Daly Egyptology treasure hunting Arabic manuscripts Paris 2764 Gotha decipherment treasure books", "result": "Led to El Daly's open UCL thesis; read section 2.6.1: Paris Arabe 2764 described, scripts called pseudo-Egyptian, no reading of the sign lines."},
+   {"query": "de Sacy 1810 Relation de l'Egypte note alphabet fumigations Ancien fonds 816", "result": "De Sacy's note found in the archive.org text: one alphabet used instead of the Arabic one, values findable by comparison; no signs or values printed."},
+   {"query": "Lasry key list GL.htm for Egypt, Coptic, treasure, Gotha, Arabe, Arabic, Hammer", "result": "No hit for any of the terms in the 184 kB page."},
+   {"query": "gh search issues open: 3857; Gotha A 1299; treasure Arabic Ghayat", "result": "0 open issues or pull requests name this lead or the manuscript."}
+  ],
+  "verdict": "open"
+ }
+}
