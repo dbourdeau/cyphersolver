@@ -1,0 +1,76 @@
+{
+ "n": 858,
+ "row": {
+  "year": 1941,
+  "date": "24 Feb 1941 - 8 Jun 1959",
+  "title": "Norwegian legation in Bern <-> UD (Oslo), cipher telegrams on China, Iraq, free-trade talks, Norway's debt to the Payments Union",
+  "correspondents": "Legasjonen/Ambassaden i Bern <-> Utenriksdepartementet (individuals not named in the record)",
+  "place": "Bern",
+  "language": "Norwegian",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Nasjonalarkivet, RA-S-2674/1/D/Da/L0066/0003 (AV/RA-S-2674/1/D/Da/L0066/0003)",
+  "folio_note": "one mappe of cipher telegrams 1941-59; extent unknown, not digitised",
+  "cls": "C",
+  "status": "Archive description names cipher telegrams (chiffertelegrammer) to/from UD; restricted, digitised 0; no decipherment or key found in the stage 4 searches; not on DECODE.",
+  "why": "Postwar and wartime Norwegian diplomatic cipher traffic from Bern, possibly with Swiss/UK affairs and early EFTA-era trade talks.",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 4,
+  "score_note": "Scored in the harness run of 30 Nov 2026 (research/sweep_2026-11-30_arkivportalen/) from the archive description only; not viewed",
+  "verify": "Ask Nasjonalarkivet whether the mappe holds ciphertext or only decoded copies, and whether a copy can be ordered; look for clear decrypts in the same series.",
+  "links": [
+   {
+    "label": "Arkivportalen record",
+    "href": "https://www.arkivportalen.no/entity/cdaf7f0a-eb48-47cd-93dc-b81f22bb0195"
+   }
+  ],
+  "seen": "catalogue",
+  "source": "Arkivportalen sweep",
+  "prior_art": "open (checked 30 Nov 2026: DECODE, Tomokiyo, Lasry/HistoCrypt/Cryptologia and Norwegian sources searched, nothing on this file)",
+  "needs_archive_scan": "yes",
+  "access_note": "not digitised; Nasjonalarkivet reading room or a copy order"
+ },
+ "vetting": {
+  "date": "30 Nov 2026",
+  "by": "Daniel Bourdeau with Claude (lead harness), harness stages 4-6 (Sonnet 5.5)",
+  "seen": {
+   "kind": "not online",
+   "where": "https://www.arkivportalen.no/entity/cdaf7f0a-eb48-47cd-93dc-b81f22bb0195",
+   "extent": "unknown: the unit is not digitised (digitised pages 0; restricted in the catalogue)",
+   "cipher": "archive description: \"Sveits/Norge (Storbritannia). Legasjonens chiffertelegrammer til/fra UD vedr. forholdet til Kina, Irak, frihandelsforhandlingene, Norges gjeld til Betalingsunionen m.m.. in: -- > Sakarkiv > Saksarkiv ordnet etter organets hovedsystem > Tidligere avlevering > Utenriksstasjonene, Legasjonen/Ambassaden i Bern, Sveits | creator: Legasjonen/Ambassaden i Bern, Sveits\""
+  },
+  "prior_art": {
+   "decode": "DECODE searched on Bern (5 rows, Naples ASN Swiss-Bern 1859 items and BL Add MS items, none Norwegian 1941-59), Sveits (0), Switzerland (4 rows, none matching). Nothing for Norway 1941-59.",
+   "tomokiyo": "unsolved.htm searched for Bern and Norge: no entry for this file or this legation.",
+   "lasry": "Lasry search via web: no Lasry or HistoCrypt or Cryptologia item on Norwegian legation telegrams 1941-59. Only the Megyesi/Lasry DECRYPT paper (Cryptologia 2020) in Tomokiyo, which is about other manuscripts.",
+   "edition": "No printed edition plausibly covers a 1941-59 Norwegian foreign-ministry cipher file. Norwegian document series (Norges utenrikspolitikk, UD historical series) cover policy, not the cipher traffic. Not opened on archive.org; judged not to cover the item, reason given here.",
+   "literature": "Web search on cipher telegrams Norway Bern 1941-59: nothing published. Swiss/Bern cipher literature found (Swiss diplomatic Enigma, OSS Bern station) concerns other correspondents."
+  },
+  "key_check": "No key known for this Nasjonalarkivet UD/Bern cipher file; searched DECODE, Tomokiyo and the literature for Norwegian legation ciphers 1941-59 and found none to try, and no ciphertext is online to test one.",
+  "duplicates": "known.py 'Pinna' 'Bern' 'RA-S-2674': no hit on this shelfmark or this mappe. Hits were harley287 NOTES (unrelated), catalogue.json entries for Affry/Zablocki (different documents), and the sweep's own review.md (ignored, same sweep). DECODE search for Bern, Sveits, Switzerland: no Norwegian 1941-59 duplicate.",
+  "searches": [
+   {
+    "query": "site:cryptiana.web.fc2.com Norway Switzerland Bern cipher telegrams 1941",
+    "result": "No cryptiana.web.fc2.com pages returned. Hits were unrelated (Swiss diplomatic codes blog, NSA Geheimschreiber history, VENONA index); nothing on a Norwegian legation file."
+   },
+   {
+    "query": "Norwegian legation Bern cipher telegrams 1941-1959 Lasry cipher Cryptologia HistoCrypt",
+    "result": "No paper, project or Lasry/HistoCrypt/Cryptologia item on Norwegian Bern telegrams. Closest: newsinenglish.no note on FBI files on Norwegian diplomatic telegrams in the US; RG 457 Swiss cipher material. Neither concerns this file."
+   },
+   {
+    "query": "Norsk utenrikstjeneste chiffertelegrammer Bern 1941 kryptert dekryptert UD dokumentserie",
+    "result": "No Norwegian source on UD cipher telegrams from Bern in 1941 or a document series covering them. Only a Riksarkivet UD register of Stockholm-London telegrams 1940-43 (different post, different years)."
+   },
+   {
+    "query": "archive.org full text: \"chiffertelegram\" Bern (page_production fts)",
+    "result": "Query returned the search API response only as a guest session; no hit page was opened. Treated as empty, no decipherment found."
+   },
+   {
+    "query": "grep -i \"bern\" unsolved.htm (Tomokiyo snapshot); grep -i \"norw|Norge\" unsolved.htm",
+    "result": "Tomokiyo list: only a Megyesi/Lasry DECRYPT project entry matches the name Lasry; no Bern or Norway entry."
+   }
+  ],
+  "verdict": "open"
+ }
+}

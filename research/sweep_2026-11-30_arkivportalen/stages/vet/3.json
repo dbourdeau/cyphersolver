@@ -1,0 +1,80 @@
+{
+ "n": 3,
+ "row": {
+  "year": 1944,
+  "date": "18 Aug 1944 - 11 Jun 1945",
+  "title": "Milorg D 12 radio station Chiff Chaff: telegram printouts, two binders, and operator Timian's report",
+  "correspondents": "Milorg D 12 radio station 'Chiff Chaff' (operator 'Timian', Erik Ræstad) -> unknown",
+  "place": "Norway",
+  "language": "Norwegian (assumed)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Norges Hjemmefrontmuseum, NHM/HS-D12/F/L0010 (D 12/11)",
+  "folio_note": "Perm 1: telegrams 18 Aug 1944-22 Feb 1945; Perm 2: 22 Feb-11 Jun 1945; plus operator's report; extent unknown",
+  "cls": "C",
+  "status": "Archive description only; restricted, not digitised. Whether the telegrams are enciphered is not stated. Not on DECODE, not in Tomokiyo; no published reading found.",
+  "why": "Would show the code or cipher used by a Milorg radio station in the last year of the occupation, tied to the operator's own report.",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 3,
+  "score_note": "Scored in the harness run of 2026-11-30 (research/sweep_2026-11-30_arkivportalen/) from the archive description and stages 4-5; not viewed",
+  "verify": "Ask Norges Hjemmefrontmuseum for access or copies; check whether the telegrams are in cipher or clear; read the Staubo report section on Stasjon TIMIAN (nrhf.no).",
+  "links": [
+   {
+    "label": "Arkivportalen record",
+    "href": "https://www.arkivportalen.no/entity/5cfc039d-3b2b-4dd4-ac4f-c8b5ff64fcf1"
+   }
+  ],
+  "seen": "catalogue",
+  "source": "Arkivportalen sweep",
+  "prior_art": "open (checked 30 Nov 2026: not on DECODE, Tomokiyo, Lasry/Cryptologia; only the Staubo signals report mentions the station operator)",
+  "needs_archive_scan": "yes",
+  "access_note": "not digitised; Norges Hjemmefrontmuseum reading room or a copy order"
+ },
+ "vetting": {
+  "date": "2026-11-30",
+  "by": "Daniel Bourdeau, with Claude (lead harness), harness stages 4-6",
+  "seen": {
+   "kind": "not online",
+   "where": "https://www.arkivportalen.no/entity/5cfc039d-3b2b-4dd4-ac4f-c8b5ff64fcf1",
+   "extent": "unknown: the unit is not digitised (digitised pages 0; restricted in the catalogue)",
+   "cipher": "archive description: \"D 12/11. Telegramutskrifter fra radiostasjonen Chiff Chaff. - Perm nr. 1. Telegrammer i tidsrommet fra 18. august 1944 til 22. februar 1945 - Perm nr. 2 Telegrammer i tidsrommet fra 22. februar til 11. juni 1945 - Beretning fra operatøren \"Timian\" (Erik Ræstad) om virksomheten til radiosenderen\"Chiff Chaff\" | in: Krigstidsdokumenter. Gjelder dokumentsamlinger > Hjemmestyrkene (Milorg) i D 12 | cre\""
+  },
+  "prior_art": {
+   "decode": "not on DECODE (searched Chiff, Raestad, Ræstad, Timian; 'Chiff' returns only unrelated 17th-18th c. items)",
+   "tomokiyo": "not in the unsolved.htm snapshot (grep Chiff, Raestad, Ræstad, Milorg, Timian: no entry)",
+   "lasry": "no Lasry or HistoCrypt or Cryptologia item found on Chiff Chaff or Norwegian Milorg radio traffic (web search, 2 queries; Lasry hits concern Biafra)",
+   "edition": "no printed edition plausibly covers Milorg radio telegrams of 1944-45 in a station's own transcripts; looked for WWII Norwegian resistance radio material, found the Staubo report only. Not opened at this item. The 'Krigstidsdokumenter' series named in the description is an archive collection, not checked as an edition",
+   "literature": "Staubo report on Milorg signals (nrhf.no PDF) names Stasjon TIMIAN and Ræstad; it describes the radio service, not a decipherment. No published read of Chiff Chaff traffic found"
+  },
+  "key_check": "none known; searched DECODE, Tomokiyo and the Staubo report for Chiff Chaff, Ræstad and Timian and found no key or code book; it is not even known that the telegrams are enciphered",
+  "duplicates": "known.py terms Ræstad, Raestad, Chiff Chaff, HS-D12: no hit outside this sweep's own folder. DECODE: Chiff (47 pages, none on this station), Raestad, Ræstad, Timian (0)",
+  "searches": [
+   {
+    "query": "known.py \"Ræstad\" \"Raestad\" \"Chiff Chaff\" \"HS-D12\"",
+    "result": "no hits for Ræstad, Raestad or Chiff Chaff; HS-D12 and Chiff Chaff hits only in this sweep's own review.md (ignored as own folder)"
+   },
+   {
+    "query": "decode_search.py \"Chiff\" \"Raestad\" \"Ræstad\" \"Timian\"",
+    "result": "DECODE 'Chiff': 47 pages, top rows are 17th-18th c. French and Swedish items (BnF Clairambault, Erik Brahe diary, BL Add MS 61575); 'Raestad', 'Ræstad' and 'Timian': 0 pages. Nothing for the Chiff Chaff station or the 1944-45 telegrams"
+   },
+   {
+    "query": "grep -i -E \"chiff|raestad|ræstad|milorg|timian\" unsolved.htm",
+    "result": "Tomokiyo snapshot: no entry for Chiff Chaff, Ræstad, Timian or Milorg; only unrelated 1547 Saint-Mauris, Marmont and Berthier items"
+   },
+   {
+    "query": "site:cryptiana.web.fc2.com Chiff Chaff",
+    "result": "no results from cryptiana.web.fc2.com; results were generic 'chaffing' cryptography pages and cryptiana.blogspot.com posts that do not mention the station"
+   },
+   {
+    "query": "\"Chiff Chaff\" radiostasjon Milorg Ræstad Timian telegram chiffer Lasry Cryptologia",
+    "result": "no source on Chiff Chaff or on Ræstad as a cipher reader. Best adjacent lead: nrhf.no Salve Staubo report (radiohistorie/SalveStaubo/SalveStaubo.pdf) which has a section on Stasjon TIMIAN (Erik Ræstad); Lasry and Cryptologia hits concern Biafra, not Norway"
+   },
+   {
+    "query": "archive.org fts page_production \"Chiff Chaff\" Milorg",
+    "result": "1 hit, an unrelated English-Yiddish dictionary page; nothing on the station or the telegrams"
+   }
+  ],
+  "verdict": "open"
+ }
+}
