@@ -8,6 +8,7 @@ across all the ciphers, whatever letter each stands for. Run from the repository
     python targets/ljs51corpus/shapes/train.py --epochs 30   # the CNN (about 18 min on CPU), feat_cnn.npy
     python targets/ljs51corpus/shapes/cluster.py --feat cnn --thr 0.6 --prune 0.70 --sheet
     python targets/ljs51corpus/shapes/page.py --feat cnn     # docs/ljs51-signs/shapes.json
+    python targets/ljs51corpus/shapes/embed.py --name cnn    # after crop.py when the sign list changed: re-embed, no training
     python targets/ljs51corpus/shapes/review.py              # output/ljs51/shapes/review/index.html, the local review page
     python targets/ljs51corpus/shapes/review_make.py <export.json> targets/ljs51corpus/shapes/review_<date>.json
 
@@ -52,8 +53,11 @@ Applied: 575 signs taken out, all 162 decided shapes found again. After it: 251 
 find them. The reviewer separates variants the network joins (dots, extra or missing strokes, a box inside a sign), so
 a next step is to retrain with the review as supervision (marked pairs as negatives).
 
-Five catalogue signs are word-divider dots, not signs (sign list follow-up): 7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16,
-103v.2 S9.
+Five catalogue signs are word-divider dots, not signs: 7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16, 103v.2 S9. Checked
+against the page and the plaintext on 1 Dec 2026 and confirmed: the sign list drops their letter and gives it to the
+unlettered box beside each (sign_relabels.json round 5), and 7r.5 S10 is gone from it. The clusters were not rebuilt:
+the four remaining labels still have the dots' crops in occ.json and stand alone; the next run from crop.py on picks up
+the real signs.
 
 ## Second pass (1 Dec 2026, `review_2026-12-01b.json`, build 20261201-101651)
 
@@ -61,8 +65,8 @@ Five catalogue signs are word-divider dots, not signs (sign list follow-up): 7r.
 applied as made, unmarked variants left together); 71's unmarked rings moved into the ring shape (9 of 11; 12v.11 S11
 and 59r.2 S9 are blocked because their cipher already has a ring sign there: 12v.11 S13, and 59r.2 S3 = ha' against
 S9 = fa'. Two ring signs in one cipher, or one sign split in two in the sign list: open). review_make.py now refuses an
-export whose build stamp is not the review page's, and keeps one INTERPRET table per build. After both passes: 250 groups
-in 2+ ciphers, 189 in 3+ (2,712 signs), 83 in 10+, 30 in 30+.
+export whose build stamp is not the review page's, and keeps one INTERPRET table per build. After both passes (before the sign-list round 5 refresh below): 250
+groups in 2+ ciphers, 189 in 3+ (2,712 signs), 83 in 10+, 30 in 30+.
 
 ## Retraining with the review (1 Dec 2026, `train_review.py`, `review_eval.py`)
 
@@ -73,3 +77,14 @@ cnn 0.6/0.70 1.000/0.000 (the reviewed build), cnn 0.6/0.80 0.945/0.372, cnn 0.7
 0.933/0.399, cnnr 0.75/0.80 0.931/0.439: the retrained network lies on the same trade-off as the old one at a stricter
 setting. Not adopted: the page uses cnn with the reviews applied as decisions. `feat_cnnr.npy` and `cnnr.pt` are kept in
 output/ (git-ignored).
+
+## Sign list round 5 (1 Dec 2026) and `review_2026-12-01c.json`
+
+After the sign list dropped the five divider dots (sign_relabels round 5), the occurrences were re-cut (crop.py) and
+re-embedded with the same network (embed.py), and the groups rebuilt with all reviews: 158 of the 162 shapes of the
+first review come back exactly, three nearly, and old shape 103 (the divider shape) has come apart, so cluster.py reports
+it as not found again. Its four other signs had joined the hook shape; `review_2026-12-01c.json` (by hand, from the
+reviewer's note "the other 4 fall into 2 different signs") pulls 77r.10 S13 and 89r.4 S9, a stroke with a loop at each
+end, out as a shape of their own and leaves the two hooks. cluster.py now also finds a reviewed shape that has partly
+come apart, when the group it lies in is made only of reviewed members. Result: 251 groups in 2+ ciphers, 189 in 3+
+(2,714 of 3,965 signs), 83 in 10+, 30 in 30+.

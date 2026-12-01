@@ -107,7 +107,9 @@ def apply_review(groups, keys, cip, rev, name):
         for i in mem:
             cnt[w[i]] = cnt.get(w[i], 0) + 1
         gi, n = max(cnt.items(), key=lambda kv: kv[1]) if cnt else (None, 0)
-        if gi is None or n < len(mem) / 2:
+        # found again: the group holding most of its members, if that is half of them, or if the group is made only of
+        # reviewed members (a shape that has partly come apart since, e.g. after the sign list changed)
+        if gi is None or not (n >= len(mem) / 2 or (n >= 2 and set(groups[gi]) <= mem)):
             lost += 1; continue
         g = set(groups[gi])
         keep = ids(s['keep']) & g
@@ -138,13 +140,19 @@ def apply_review(groups, keys, cip, rev, name):
             groups[a] = [x for x in groups[a] if x != i]
             groups[b] = sorted(groups[b] + [i])
             w = where()
+    for p in rev.get('pull', []):              # signs taken out of wherever they are, to make a shape of their own
+        mem = ids(p['signs'])
+        if len({cip[i] for i in mem}) < len(mem):
+            continue
+        groups = [[x for x in g if x not in mem] for g in groups] + [sorted(mem)]
     for k in rev.get('dividers', []):
         i = pos.get(tuple(k))
         w = where()
         if i is not None and len(groups[w[i]]) > 1:
             groups[w[i]] = [x for x in groups[w[i]] if x != i]; groups.append([i])
     groups = [g for g in groups if g]
-    print(f'review {name}: {len(rev["shapes"])} shapes, {out} signs taken out, {lost} shapes not found again')
+    print(f'review {name}: {len(rev["shapes"])} shapes, {out} signs taken out, {lost} shapes not found again'
+          + (f', {len(rev["pull"])} pulled out as shapes of their own' if rev.get('pull') else ''))
     return groups
 
 
