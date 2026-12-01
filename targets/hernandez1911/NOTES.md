@@ -34,6 +34,28 @@ Daniel Jalkut applied the card to the Presidio telegrams of Braulio Hernández (
 
 These four are not filed in this profile yet: a "read in part" or "decoded, not read" text would make this target read in part (`docs/_texts.py` refuses a target classed read that holds one), and that change of class is the owner's to make. Until then their record is the contributor's files in `../duron1911/siblings/`.
 
+## Three outgoing documents of the same card (issue #1087, Ashton Allen; decision of 1 Dec 2026)
+
+Ashton Allen (ashtonwallen; with OpenAI Codex and Python) applied the card, unchanged, to three outgoing documents of
+Federico González Garza in El Paso to Braulio Hernández (issue #1087, 29 Nov 2026), none of them in any target before:
+- CMXV.15.1432.4-4, telegram, 29 March 1911 (a different item from Jalkut's 1432.3-4): `usula` TOTAL, `hsmbio` HOMBRS:
+  "¿qué significa total 160 hombr{e}s y capitulación?"; **1 of 2 coded words sure**, hombr{e}s a hole (decision); the
+  short-text floor would class it read.
+- CMXV.15.1437.1, letter, 30 March 1911 (2 pp.): VILLAREAL SALDRA ... DOCIENTOS HOMBRES ... CANON MANEJADO POR (Thatcher in
+  clear): Villarreal will leave with about two hundred men and a cannon worked by Thatcher; **7 of 7**. The CEHM record
+  (no. 8970) summarises the letter in the same terms.
+- CMXV.17.1672.2-2, telegram, 1 April 1911: CHIHU AHUA (Chihuahua, in two groups), OJINAGA: "No podemos auxiliar
+  Chihuahua hasta tomar Ojinaga"; **2 of 2**.
+Our check (draft reply on #1087): the coded words decode with `key.tsv` as he says. The images, his script and print
+(Narváez 2011 and 2019) were not checked.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026.** The three documents are **held with the sibling telegrams**, as Jalkut's
+four are, not filed in this profile; this target's class stays read. hombr{e}s in the 29 March telegram counts as a hole.
+Applied by Claude (AI agent) for him: the transcriptions (from the file his issue links, commit 78fa4773a5), `decode.py`,
+the decryption and the readings with English are filed in `../duron1911/siblings/allen/`, in the layout of
+`../duron1911/siblings/`. Credit: Ashton Allen, readings of the three outgoing documents (credited in `profile.json`,
+with a note that the documents are held, not filed).
+
 ## Remaining gaps
 
 - A human check of the transcriptions and of the key card against the CEHM scans - blocker: needs-physical-access; the PR #831 review (an AI agent) compared the card with scan 16 and the groups of 1430.3-3 with its image over plain http, but no person has, the four coded words of 1420.3-6 were not compared with their image, and the images may not be redistributed
@@ -41,7 +63,7 @@ These four are not filed in this profile yet: a "read in part" or "decoded, not 
 
 ## Escalation
 
-- [x] siblings: the telegram of 19 May 1911 from the same fonds (`../mexico1911/`) read with another key card; five Presidio telegrams of 27-31 March 1911 decode with this card (PR #831): 1430.3-3 filed here, the other four in `../duron1911/siblings/` (see above)
+- [x] siblings: the telegram of 19 May 1911 from the same fonds (`../mexico1911/`) read with another key card; five Presidio telegrams of 27-31 March 1911 decode with this card (PR #831): 1430.3-3 filed here, the other four in `../duron1911/siblings/` (see above); three outgoing González Garza documents of 29 March - 1 April 1911 (issue #1087, Ashton Allen) held in `../duron1911/siblings/allen/`
 - [x] clear-pages: the clear parts of 1420.3-6 read with the coded words, and no page is a decipherment of it; 1430.3-3 carries a pencil decipherment of the time on its form; neither is in the typed list CMXV.18.1795.1 (searched by the PR #831 contributor)
 - [x] known-keys: the Hernández key card of the fonds (CMXV.16.1557.1 scan 16) is the key used
 - [x] print: the contributors report no earlier publication found; the repository was checked by the project (no earlier reading of these telegrams)
@@ -59,4 +81,5 @@ These four are not filed in this profile yet: a "read in part" or "decoded, not 
 | `contributor_issue.md` | the submission as filed |
 | `VERIFICATION.md` | what the project re-checked |
 | `../duron1911/siblings/` | CMXV.15.1430.3-3 and the four other Hernández-card telegrams of PR #831: transcription, decryption, readings with translations (Daniel Jalkut's files, referenced from `profile.json`) |
+| `../duron1911/siblings/allen/` | the three outgoing González Garza documents of issue #1087 (Ashton Allen): transcription, `decode.py`, decryption, readings with English; held, not filed in `profile.json` |
 | `profile.json` | the target profile |
