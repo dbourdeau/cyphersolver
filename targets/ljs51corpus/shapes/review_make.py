@@ -40,6 +40,11 @@ INTERPRET_BY_BUILD = {
         # questions about variants; the marks are applied as made and the unmarked variants stay together.
         71: ('move_kept', 3),   # "could most of these be sign 3": the unmarked rings of 71 are the ring of 3 by eye
     },
+    '20261201-111939': {
+        # 27 "some are just a line, some have a hook", 76 "tall vs short?": marks applied as made.
+        151: ('move_kept', 149),   # "i feel like 149 and 151 are the same" (a T on two legs, by eye)
+        206: ('move_kept', 149),   # "also the same as 149 151"
+    },
 }
 
 

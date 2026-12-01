@@ -106,3 +106,11 @@ hand in merge_apply.py: 1r.2 S5 moved into the shape of 26r.12 S8 / 77r.10 S5 / 
 29r.4 S8 / 67v.9 S7 / 68r.6 S8, and shape 224 (1r.2 S9, 28v.1 S16) dissolved. cluster.py applies `moves` after the
 shape decisions. After it: 237 groups in 2+ ciphers, 181 in 3+ (2,694 of 3,965 signs), 83 in 10+, 29 in 30+; 5 small
 shapes left with a candidate at 0.6 or more.
+
+## Fourth pass (1 Dec 2026, `review_2026-12-01f.json`, build 20261201-111939)
+
+21 signs in 7 shapes marked (notes on 27, "some are just a line, some have a hook", and 76, "tall vs short?": applied as
+made). Shapes 149, 151 and 206, a T on two legs ("149 and 151 are the same", "also the same as 149 151"), joined into one
+shape of 8 signs. 24r.7 T and 58r.11 S21 stay apart: their ciphers already have a T-on-legs sign under another label
+(24r.7 Pm, 58r.11 S9), so either each cipher has two such signs or the sign list split one in two (open, as for the
+rings of 59r.2 and 12v.11).

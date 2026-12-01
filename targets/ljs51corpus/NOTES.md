@@ -240,3 +240,4 @@ ring signs under different labels in one cipher, 59r.2 S3 (ha') / S9 (fa') and 1
 on the review did not improve held-out agreement (shapes/README.md), so the reviews are applied as decisions.
 Third pass (shapes/review_2026-12-01d.json): 22 more signs in 11 shapes marked and taken out.
 Merges of small shapes (shapes/review_2026-12-01e.json): 12 approved (32 signs moved), 2 signs moved on notes, 1 shape dissolved, 39 kept apart.
+Fourth pass (shapes/review_2026-12-01f.json): 21 signs marked; three T-on-legs shapes joined. Open for the sign list: two T-on-legs signs under different labels in 24r.7 (Pm, T) and 58r.11 (S9, S21).
