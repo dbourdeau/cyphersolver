@@ -1,0 +1,21 @@
+# UNITÉ 4v.8
+
+## Record chains_all.json : 4v.8
+- style: "geometric simple signs (bars, H, tall wavy 'comb' sign, 'ص' and '٦' hooks, circles), dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "4v l.7 heading: 'فنظم الملوك في عنفوان الشباب'. 5v l.6: 'والبيتان اللذان نظمهما في حال الصبى هما' (the two verses he composed in his youth are). No separate remark on the technique of this block"
+- notes: "Plaintext reading: l.7 'وسكر جميع الناس بخمر سادر وسكري باسباب ثمانية ها:' (doubtful 'سادر', 'ها'); l.8 'صبا وشدا عشق وطيب حديثكم سرور ومال والمرق والجاه' (doubtful 'والمرق')."
+- fit_check: "signs > letters: 94 signs (66 on 4v + 28 on 5r) vs 80 letters (ratio 1.18, +14); the 4v rows alone (66) are 14 short, 4v + the first 5r row (82) would fit. The compiler announces two verses but only the text printed here is on the page after 'هما'; the first verse may be missing (damage or omitted) or the two rows on 5r may belong elsewhere. Not forced."
+- answered: "partial"
+- plaintext.text: "وسكر جميع الناس بخمر سادر وسكري باسباب ثمانية ها صبا وشدا عشق وطيب حديثكم سرور ومال والمرق والجاه"
+
+## Ligne keys_eye/REPORT.md
+| 4v.8 | 87 | 86 | 86 | 24 | 8 | 100.0% / 100.0% (79 occ.) | n/a | partly consistent: one surplus stroke (S24) in ومال; the 5r rows belong (حديثكم runs over the page turn); both bayts present |
+
+## keys_eye/4v.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 87
+- letters: 86
+- measures: {"signs_total": 87, "letters_total": 86, "aligned_pairs": 86, "surplus_signs": 1, "dropped_letters": 0, "shapes": 24, "singleton_shapes": 8, "singletons": ["S13", "S15", "S18", "S20", "S21", "S22", "S23", "S24"], "repeated_occurrences": 79, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {"د": ["S14", "S20"]}, "dividers": 19, "groups": 19, "words": 19}
+- verdict: "key partly consistent: 87 signs = 86 letters + 1 surplus (the plain stroke S24 inside ومال), 19 groups = 19 words; one letter per shape; two letters with two shapes (د: S14 and S20; ج/ن look-alikes S5/S11 kept apart at 3x). Both bayts are present; the 5r l.1-2 rows belong to the chain"
+- notes: "Rows 4v l.8-13 (l.10 is cipher, the segmenter calls it naskh) and 5r l.1-2 (black signs; the grey naskh around them is show-through from 5v). By eye 10+12+10+11+10+11+13+10 = 87 signs incl. the surplus stroke (record 11,12,10,11,11,11,16,12 = 94; its 5r figures came from an overlay that took show-through as signs), 19 dividers (record 19; 4v l.12 opens with one). The 5r rows continue حديثكم (S3 ك at the end of 4v l.13, S6 م at the start of 5r l.1) and carry سرور ومال والمروه والجاه, so they belong here and the fit is exact: the record's 'first verse missing' is wrong, the page text is the two bayts. Record plaintext corrected from the groups: (1) بخمر is بالخمر (6 signs: ب ا ل خ م ر; S9 ا and S10 ل as in الناس); (2) سادر is a 5-sign word ending in ي (S7, the ي of جميع, ثمانيه, هي, وطيب, حديثكم): read سادتي 'my lords', with S15 = ت a singleton (an ر would need a second ر shape; S4 is ر 5 times); (3) ها: is ها هي, two groups of two (S17 ه, S9 ا | S17 ه, S7 ي); (4) والمرق is والمروه (والمروءة without hamza; 7 signs, S1 و and S17 ه). Look-alike pairs checked at 3x: S12 (triangle, ب, 5x) vs S17 (open hook with loop, ه, 5x); S5 (ج: جميع, والجاه) vs S11 (ن: الناس, ثمانيه); S3 (cup on base, ك) vs S6 (pronged cup with tail, م, 6x incl. جميع, بالخمر, ثمانيه, حديثكم, ومال, والمروه). د has two shapes: S14 in سادتي and حديثكم, S20 in وشدا. Unexplained: S24, a long undotted stroke between م and ا of ومال on 5r l.1, with a black interlinear mark above it (a ر-like curve over show-through); counted as a surplus sign, not keyed; it is not a divider (no dots) and the word is complete without it."

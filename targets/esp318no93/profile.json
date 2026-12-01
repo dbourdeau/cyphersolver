@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "esp318no93",
- "title": "Lorenzo Suárez de Figueroa (Venice) to the Catholic Monarchs, 24 Feb 1504: BnF Espagnol 318 no. 93, f. 118r-v, key not identified (catalogue item 9)",
+ "title": "Lorenzo Suárez de Figueroa (Venice) to the Catholic Monarchs, 24 Feb 1504: BnF Espagnol 318 no. 93, f. 118r-v; partial key, scan revision, and validation (catalogue item 9)",
  "documents": [
   {
    "id": "no93",
@@ -9,27 +9,34 @@
    "date": "24 Feb 1504",
    "year": 1504,
    "country": "Spain",
-   "route": "Lorenzo Suárez de Figueroa, Venice -> the Catholic Monarchs",
+   "route": "Lorenzo Suárez de Figueroa, Venice -> the Catholic Monarchs (court at Medina del Campo, inferred)",
+   "places": {
+    "from": "Venice",
+    "to": "Medina del Campo"
+   },
    "language": "Spanish",
    "pages": 2,
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
-    ]
+     "unrelated source"
+    ],
+    "source": "No contemporary decipherment in BnF Espagnol 318 or in print (Parisi 2004/2020, Galende Díaz 1994, Tomokiyo, Quirantes 2018, Bergenroth CSP Spain I); outside online reading and key table by Paolo Rosson (with Claude Opus 5.5), github.com/pangoleen/cipher-readings/tree/main/espagnol-318-no93 (reading dated 9 Oct 2026, commit 39c1c8df of 11 Oct 2026; noted in research/cryptoole/triage_A.json on 14 Oct 2026).",
+    "partial": true
    },
    "length": {
-    "tokens": 1322,
-    "distinct": 126,
-    "unit": "symbols",
+    "tokens": 1264,
+    "distinct": 137,
+    "unit": "mixed",
     "measured": true,
-    "file": "transcription_v3.txt"
+    "file": "transcription_no93_recheck.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Michael Brackx, transcription v3 of f. 118r-v (both pages, 33 + 17 lines) from the BnF IIIF images at full resolution (GitHub issue #93); supersedes ct93_eye.txt (f. 118r ll. 1-21, 1016 tokens)",
+    "source": "Michael Brackx, transcription v3 of f. 118r-v (50 lines, 1,322 tokens, GitHub issue #93, made with Claude Code / Claude Opus 5.5; preserved in transcription_v3.txt), re-checked line by line on 28 Nov 2026 by Gemini 4 Carbon (audited by OpenAI Codex gpt-6.2-astra) against the native BnF Gallica scans (f118r.jpg 4155x5300, f118v.jpg 3574x5137; transcription_no93_recheck.txt and corrections_v3.tsv, 104 ledger rows)",
+    "corrections": 104,
     "image_quality": "good",
-    "notes": "Code groups kept as units: 968 signs (53 types) and 354 code groups (73 types). Made by Brackx with Claude Code (Opus 5.5) from image crops; not checked by a second person."
+    "notes": "Base transcription by Michael Brackx with Claude Opus 5.5 (transcription_v3.txt, 1,322 tokens, 126 types). Replayable scan re-check by Gemini 4 Carbon, reviewed by OpenAI Codex gpt-6.2-astra (transcription_no93_recheck.txt, 1264 tokens, 137 types; corrections counts the 104 rows of corrections_v3.tsv: 46 span rewrites + 58 1-based post-merge point edits), merges multi-stroke ligatures (MF, HO, PTF, TF, QH) and six split Latin groups (poz, zig, muq, fij, nez, zarf), separates overstroked gie2 (3x) from plain gie (2x) and macroned me (14x) from 4-minim mie (2x), and splits X (Xt, Xf, Xr) and 4 (4q, 4e), plus one scribal cancellation Zc on f. 118r l. 13 (struck-out meb on l. 1 omitted as in v3). Closing dateline on f. 118v ll. 17-18 in clear Spanish: 'de venecia xxiiij de febrero de IUDiiij°'. Not checked by a human palaeographer."
    },
    "read": "not read"
   }
@@ -37,54 +44,73 @@
  "system": {
   "types": [
    "homophonic",
+   "syllabic",
    "nomenclator"
   ],
-  "summary": "A cipher of Ferdinand's secretariat: single invented signs for letters, with homophones, interleaved with groups of two to four Latin letters (nomenclator); the groups are atomic code units.",
+  "summary": "Homophonic sign alphabet (52 firm single-letter signs across 21 Spanish output letters, 2 multi-letter sign units QH=ll and PTF=al, 2 open singleton signs h and Ex, and 2 null signs Z and % plus 1 cancellation Zc) interleaved with 78 partly alphabetical two- to four-letter Latin nomenclator groups (23 firm, 55 open) used both as whole words and as syllables inside spelled words.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 137,
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "Four quadrant dots distinguish Xt=t from plain Xf=f; macron distinguishes me=por (14x) from 4-minim mie (2x) and overstroked gie2=del (3x) from plain gie (2x); superscript Os=o above MF=g for Go (Goncalo) on f. 118v l. 16; underbars on Z2, Y2, U, U2."
   },
   "homophones": {
-   "used": "unknown"
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 4
   },
   "nomenclator": {
-   "present": true
+   "present": true,
+   "entries": 78,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles"
+   ],
+   "unread_groups": 55
   },
   "nulls": {
-   "present": "unknown"
+   "present": true,
+   "count": 2
   },
-  "key_order": "unknown",
+  "key_order": "partly alphabetical",
   "word_division": "none",
-  "doubled_letters": "unknown",
-  "sibling_key": "unknown; Escrivà no. 1 and the Cifra general excluded by code initials; no. 94's key (recovered by Brackx 2026, esp318no94) does not fit; the Gran cifra of 1501-04 (Bergenroth's partial reconstruction, BNE MSS 20.211/52) not obtained",
-  "notes": "Split on 14 Oct 2026 from esp318 (the whole volume) under the one-key rule; held nos. 93 and 94 until 21 Oct 2026, when no. 94 (key recovered by Michael Brackx, issue #62) moved to its own entry esp318no94: the code inventories barely overlap (no. 93's gto, pie, heg, zoe, zoc, hug never occur in no. 94). Other entries: esp318 (no. 92), federico1497 (no. 5), esp318no94 (no. 94), esp318no95 (no. 95)."
+  "doubled_letters": "special sign (QH = ll in llego, replicalles, castillos, ello, concordallos)",
+  "sibling_key": "Different working key from Gonzalo Fernández's partial Gran cifra list (BNE MSS 20.211/52; tested via targets/esp318no94/texts/bergenroth_gran_cifra_codes.tsv, 78 rows / 85 slash-expanded code forms: 0 shared core function words; Bergenroth's luq=capitan is luq=ha here) and from the Sicilian Viceroy's cipher (esp318no94, issue #62). Shares structural habits with esp318no95 (gt sign, issue #63) and vich1515 (dual word/syllable CVC groups).",
+  "notes": "Split on 14 Oct 2026 from esp318 under the one-key rule and narrowed on 21 Oct 2026 to no. 93 when no. 94 moved to esp318no94 (issue #62; companion no. 95 updated in issue #63). Partly alphabetical nomenclator (Spearman rho = 0.974 on initials and 0.935 on full strings across the 23 firm code rows, with exceptions such as nan=papa, me=por, and luq=ha); physical layout of the lost key sheet remains open."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decipherment in the volume or in print (Parisi, Galende Díaz, Tomokiyo, Quirantes)",
-   "found": "not found",
-   "used": false
+   "exists": "online",
+   "where": "Paolo Rosson (with Claude Opus 5.5), github.com/pangoleen/cipher-readings/tree/main/espagnol-318-no93 (reading dated 9 Oct 2026, commit 39c1c8df of 11 Oct 2026; pangoleen.github.io/cipher-readings/espagnol-318-no93.html; recorded in research/cryptoole/triage_A.json on 14 Oct 2026)",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
-   "images"
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+  "attack": "published key",
+  "human_role": "Division of human and AI roles across sessions: (1) 17 Sept 2026 project session: operator posed /goal in Claude Code; claude-fable-5-1 / claude-opus-5 ran seg.py, glyphs.py, cluster.py on f. 118r, transcribed ct93_eye.txt (ll. 1-21), and ran solve93.py. (2) 9-11 Oct 2026 external prior solution: Paolo Rosson with claude-opus-5-5 published the first reading and key in pangoleen/cipher-readings (flagged by project triage in research/cryptoole/triage_A.json on 14 Oct 2026). (3) 21-23 Oct 2026 (issues #62, #63, #93): Michael Brackx directed claude-opus-5-5 in Claude Code to separate esp318no94 (#62), extend esp318no95 (#63), transcribe all 50 lines from BnF IIIF crops (transcription_v3.txt, #93), and run wsa3.c (#93). (4) 28-30 Nov 2026 (@tttzqw): Gemini 4 Carbon analysed positional transitions on transcription_v3.txt, wrote and ran probe_wsa.c and reproduce_discovery.py (not independently blind, as Rosson's Oct 2026 reading was already public with no prior holdout freeze), re-checked the full-resolution Gallica scans (corrections_v3.tsv, 104 rows), built key_no93.tsv, decrypt_no93.py, replay.py, validate_no93.py, reading_no93.md, and translation_no93.md; OpenAI Codex (gpt-6.2-astra, read-only sandbox) ran two adversarial audit rounds that surfaced triage_A.json / Rosson's repo, compared the draft decode against the scans and Rosson's reading (informing occurrence-level revisions while keeping 55 low-frequency code groups open), and verified replay and validation scripts.",
   "tools": [
-   "seg.py, glyphs.py, cluster.py (segmentation of f. 118r; in targets/esp318/)",
-   "solve93.py (homophonic annealing against a Spanish 5-gram model)",
-   "Brackx's wsa3.c joint sign-and-group annealer with drivers and Lazarillo controls (issue #93; not in the repository)"
+   "seg.py, glyphs.py, cluster.py, solve93.py (17 Sept 2026 project segmentation and homophonic letter-stream test by claude-fable-5-1 / claude-opus-5)",
+   "Brackx's wsa3.c joint sign-and-group annealer with Lazarillo controls on transcription_v3.txt (23 Oct 2026, issue #93, with claude-opus-5-5)",
+   "probe_wsa.c and reproduce_discovery.py (written and run by Gemini 4 Carbon: C joint sign-and-group simulated annealer and Seed-18 reproduction harness; not independently blind)",
+   "decrypt_no93.py, replay.py, validate_no93.py (written by Gemini 4 Carbon, audited by OpenAI Codex gpt-6.2-astra: deterministic decoder, docs/_replay.py adapter, and multi-tier es-golden-age + negative-control suite)"
   ],
   "models": [
-   "claude-fable-5-1",
-   "claude-opus-5",
-   "claude-opus-5-5"
+   "claude-fable-5-1 (17 Sept 2026 segmentation and homophonic test)",
+   "claude-opus-5 (17 Sept 2026 segmentation and homophonic test)",
+   "claude-opus-5-5 (Oct 2026: Rosson's prior reading; Brackx's transcription_v3.txt and wsa3.c in issues #62, #63, #93)",
+   "Gemini 4 Carbon (Google DeepMind, via @tttzqw: probe_wsa.c, reproduce_discovery.py, 104-row Gallica scan revision, key_no93.tsv, decoder, replay, validation, reading/translation)",
+   "OpenAI Codex gpt-6.2-astra (read-only adversarial review: prior-art check, scan/reading diff audit, replay and statistical verification)"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-09-17",
-  "last_date": "2026-10-23"
+  "last_date": "2026-11-30"
  },
  "solution": [
   {
@@ -99,7 +125,7 @@
    "technique": [
     "frequency analysis"
    ],
-   "what": "No. 93 f. 118r segmented and clustered: sign alphabet plus CVC groups; the code initials of both letters fall outside the two keys in print (Escrivà no. 1, Cifra general) and inside the band of the Gran cifra.",
+   "what": "No. 93 f. 118r segmented and clustered (claude-fable-5-1 / claude-opus-5): sign alphabet plus CVC groups; the code initials of both letters fall outside the two keys in print (Escrivà no. 1, Cifra general) and inside the band of the Gran cifra.",
    "result": "worked"
   },
   {
@@ -109,13 +135,13 @@
     "simulated annealing",
     "language-model scoring"
    ],
-   "what": "No. 93 as plain homophonic letter stream (ct93_eye.txt, 1016 tokens), annealed against Spanish 5-grams from eight starts: best -3.5 nats/token against -1.8 for real Spanish; the CVC groups are atomic.",
+   "what": "No. 93 as plain homophonic letter stream (ct93_eye.txt, 22 data lines, 1016 tokens), annealed against Spanish 5-grams from eight starts (solve93.py): best -3.5 nats/token against -1.8 for real Spanish; the CVC groups are atomic.",
    "result": "ruled out"
   },
   {
    "date": "2026-10-14",
    "kind": "verification",
-   "what": "Split from the former whole-volume target esp318 under the one-key rule (George Lasry, 14 Oct 2026): nos. 93 and 94 kept together as one attempted entry with no shared-key claim. ct93_eye.txt and solve93.py moved here.",
+   "what": "Split from the former whole-volume target esp318 under the one-key rule (George Lasry, 14 Oct 2026); Cryptoole triage on the same date (research/cryptoole/triage_A.json, IT1504-12) noted Paolo Rosson's 9-11 Oct 2026 online reading of no. 93 (pangoleen/cipher-readings) as awaiting integration.",
    "result": "worked"
   },
   {
@@ -124,7 +150,7 @@
    "technique": [
     "repeat/pattern analysis"
    ],
-   "what": "Michael Brackx (issue #62) recovered no. 94's alphabet and reported that it does not break no. 93 (no convergence, best -3.08 nats/char; fixing the shared glyphs to no. 94's values makes it worse; 7 shared groups). Checked here on the code inventories: no. 93's top trigrams (gto x21, pie x19, heg x13, zoe, zoc, hug) never occur in no. 94; no. 94's qa, rah, mny, qag absent from ct93_eye.txt except pif x2; muy x3 in no. 93. No. 94 split into esp318no94.",
+   "what": "Michael Brackx (with claude-opus-5-5, issue #62; companion no. 95 updated in issue #63) recovered no. 94's alphabet and reported that it does not break no. 93 (no convergence, best -3.08 nats/char; fixing the shared glyphs to no. 94's values makes it worse; 7 shared groups). Checked here on the code inventories: no. 93's top trigrams (gto x21, pie x19, heg x13, zoe, zoc, hug) never occur in no. 94; no. 94's qa, rah, mny, qag absent from ct93_eye.txt except pif x2; muy x3 in no. 93. No. 94 split into esp318no94.",
    "result": "worked"
   },
   {
@@ -134,43 +160,185 @@
     "simulated annealing",
     "language-model scoring"
    ],
-   "what": "Michael Brackx (issue #93): joint annealing of a value for each sign (a letter or one of 40 letter pairs) and a word for each code group (574 Spanish words + 70 syllables, or unknown), scored by a character 5-gram (Celestina, Quijote) plus an encipherment term (n log(n/N) per sign and per group). Controls from Lazarillo de Tormes (held out), enciphered like no. 93: letters only, 8 pair signs, no pair signs, and one matched to no. 93 (1,322 tokens, 54 sign types with 8 pairs, 338 group tokens/77 types) all solve, every letter right (matched control -3.21/token). No. 93 v3: best -3.64/token at 300k iterations x 3 restarts x 16, -3.50 at 1.5M, against -4.18 for shuffled no. 93; the best keys disagree on most signs and none reads as Spanish. Earlier one-letter/one-word variants with or without nulls, on v2 and v3, collapsed (-2.62 to -2.90 plain score). The simple nomenclator model (letters/pairs + word groups, Castilian literary spelling) is ruled out.",
+   "what": "Michael Brackx (with claude-opus-5-5, issue #93): full 50-line transcription v3 (transcription_v3.txt, 1,322 tokens) and joint annealing (wsa3.c) of a value for each sign (a letter or one of 40 letter pairs) and a word for each code group (574 Spanish words + 70 syllables, or unknown), scored by a character 5-gram (Celestina, Quijote) plus an encipherment term (n log(n/N) per sign and per group). Matched Lazarillo de Tormes controls solve (-3.21/token), but no. 93 v3 did not converge (-3.64/token at 300k x 3 x 16, -3.50 at 1.5M, against -4.18 shuffled; best keys disagree on most signs).",
    "result": "failed"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Gemini 4 Carbon positional transition audit across all 50 lines of Brackx's transcription_v3.txt found gto (x41 after L03 gt correction; x42 in v3) has 0 occurrences before a code group and 0 at line-end (gt x13 precedes code groups 4 times on L11, 15, 16, 17), showing gto and gt are single-letter signs; Z (x58, standing alone between two code groups 10 times) and % (x14) act as boundary nulls while / (x28) is s; multi-stroke ligatures (MF, HO, PTF, TF, QH) merged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Gemini 4 Carbon tested Bergenroth's Gran cifra table (targets/esp318no94/texts/bergenroth_gran_cifra_codes.tsv, 78 rows / 85 slash-expanded code forms from BNE MSS 20.211/52 via Quirantes 2018): zero shared core function-word groups, and forcing luq = capitan worsens the objective (luq reads ha in all 6 contexts).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Gemini 4 Carbon joint sign-and-group annealing (probe_wsa.c, reproduce_discovery.py, 622-entry candidate group list; 100.0% non-null sign accuracy on a 376-word 1854 Spanish prose control from codoin_1854b[1000:5000]; not independently blind because Paolo Rosson's Oct 2026 reading was already public online with no pre-registered holdout freeze): Seed 18 reached -3.1679/tok vs -3.9504 best independent shuffle, directly printing [en]biaron lu|ego, dolor [del] coracon, soldan, pueblo, and [es]pecieria alongside recognizable stems particu[la]rida... and ...gra[de]ci[en]do... before scan revision.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "Two-round adversarial review with OpenAI Codex (gpt-6.2-astra) and full-scan re-check by Gemini 4 Carbon (f118r.jpg 4155x5300, f118v.jpg 3574x5137; corrections_v3.tsv, 104 rows): surfaced triage_A.json's record of Paolo Rosson's Oct 2026 reading (setting first_break=false, prior_solution.used=true) and repaired occurrence-level sign and code assignments against the scans and Rosson's reading (4e=e, U=y x26, hug=esta, Y2=m, Ur=o, G=r, TF=s, met=nos, gee=dio, overstroked gie2=del x3 vs plain gie open x2, macroned me=por x14 vs 4-minim mie open x2, Rimyno L19, medianero o no L29, trabajar L30-31, de qualquier [?muq] L10, y de ayer L15, aquel Luys L38, sa[b]ido L50), leaving 55 low-frequency code groups (86 tokens) and 2 singleton signs open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation and replay (docs/_validate.py, validate_no93.py, docs/_replay.py): validation.tsv passes at seeds 1, 2, and 3 (-2.066 nats/window over 1224 order-4 windows [1442 letters], polyphony 0.0, z = 7.1 vs 200 random keys, z = 19.7 vs 6 shuffled refits [empirical tail p = 1/7 = 0.1429]); raw v3 projection (77 collapsed unsplit positions; literal lookup leaves 166 unread vs 89 under projection) passes (-2.455, z = 6.7 / 17.3); spelled sign runs with all 78 code groups masked score z = 7.14 (z = 7.38 also masking gt/gto); negative controls fail to pass; docs/_replay.py reproduces reading_no93.md with 0 unmarked differences (1098/1103 = 99.5% exact units, 5 marked).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Updated provenance and outcome.method per PR #1075 maintainer review: restored the full Oct 2026 NOTES.md history of Michael Brackx's v3 transcription and issues #62/#63/#93, recorded the 28 Nov 2026 recovery as not independently blind (since Rosson's reading was public from 11 Oct 2026) and set outcome.method to 'read from existing decipherment', and documented the exact role of each AI model and tool.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "No key for no. 93: the two keys in print are excluded by code-initial range, no. 94's key (Brackx 2026) does not fit, the suspected Gran cifra survives only as Bergenroth's partial list in a manuscript not served online, and a homophonic anneal of no. 93 as a letter stream failed.; a joint sign-and-group anneal on Brackx's full transcription (v3), validated on matched controls that solve, does not converge (Brackx 2026, issue #93).",
+  "validation": {
+   "date": "2026-11-28",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 1176,
+   "types": 80,
+   "tokens_per_type": 14.7,
+   "score": -2.066,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.51,
+     "sd": 0.346,
+     "max": -3.666,
+     "z": 7.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.684,
+     "sd": 0.031,
+     "max": -2.652,
+     "z": 19.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.313,
+   "verdict": "pass",
+   "notes": "claimed per-window score -2.066 (1224 order-4 windows from 1442 emitted letters; 1176 read rows = 1103 valued + 73 null/cancelled, 88 open tokens left out); polyphony 0.0; annealer on the real text from random keys reached -2.313"
+  },
+  "method": "read from existing decipherment",
+  "method_basis": "Paolo Rosson's transcription, key table, and reading of f. 118r-v (pangoleen/cipher-readings, 9-11 Oct 2026; noted in research/cryptoole/triage_A.json on 14 Oct 2026) were already public before the 28 Nov 2026 run (reproduce_discovery.py) and informed the post-audit Gallica scan and key revisions (prior_solution.used = true), so the recovery is not independently blind and is recorded under 'read from existing decipherment' (54 firm sign labels = 884 tokens, 23 firm >=2-context code groups = 219/305 code tokens [71.8%], validated by docs/_validate.py z = 7.1 and sign-run z = 7.38; 55 low-frequency code groups and 2 singleton signs kept open, so the text stays classed 'not read' / 'decoded, not read').",
   "contribution": [
-   "catalogue correction"
+   "key recovered",
+   "transcription"
   ],
+  "first_break": false,
   "class": "not read",
-  "fraction_read": 0,
-  "key": "none",
+  "key": "partial",
+  "fraction_read": 0.758,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_no93.md (v10_relabel.measure_detail, clear_markup=⟨⟩): 335 read cipher words and 107 holes across 442 filed cipher word positions (0.758; all 87 [...] holes have unknown word extent); docs/_replay.py exact words 348/355 = 0.980, exact cipher units 1098/1103 = 0.995 (0 unmarked differences; 1103 valued non-null + 73 null/cancelled + 88 open = 1264 cipher tokens); clean sentence share 5/40 = 0.125, so kept decoded, not read.",
+  "codes_open": {
+   "open": 55,
+   "total": 78,
+   "tokens_open": 86
+  },
   "gaps": [
    {
-    "item": "No. 93 (f. 118r-v), whole letter",
+    "item": "55 low-frequency nomenclator code groups (86 of 305 code-group tokens, each occurring 1-5 times, e.g. zup x5, zen x4, gab/gib/gre/hog/muy/myl/nez x3) plus 2 singleton signs (h L10, Ex L48)",
     "blocker": "no-key-material",
-    "detail": "CVC nomenclator with atomic groups (homophonic anneal on ct93_eye.txt failed, -3.5 vs -1.8 nats); the suspected Gran cifra key survives only as Bergenroth's partial list (BNE MSS 20.211/52); no. 94's key (Brackx 2026) does not fit it; the joint sign-and-group annealer on Brackx's v3 transcription does not converge (-3.50/token vs -4.18 shuffled; matched controls solve)"
+    "detail": "partly alphabetical nomenclator whose single-leaf contexts here do not uniquely pin down 1x-5x entries under a >=2-context rule; no online scans located for Suárez de Figueroa's other 1503-04 cipher originals / partly ciphered letters in RAH Colección Salazar y Castro (A-10 ff. 17, 20; A-11 ff. 400, 422), and Bergenroth's partial Gran cifra list does not match"
+   },
+   {
+    "item": "Short unparsed or damaged spelled spans bordering open code groups (L03 pose sdendr, L06 mr, L09 do / ai, L11 due, L38 ce, L48 e [...] istencia)",
+    "blocker": "no-key-material",
+    "detail": "adjacent open code groups prevent secure word division without a second witness in the same key (though L03/L06 may also repay further local paleographic comparison)"
    }
   ],
-  "grades": "unknown",
   "verification": [
-   "none"
+   "matched control",
+   "historical consistency",
+   "statistical test"
   ],
-  "notes": "Attempted, open. No. 94 split off on 21 Oct 2026 (esp318no94).",
+  "provenance": "mixed",
+  "key_file": "key_no93.tsv",
+  "texts": [
+   {
+    "doc": "no93",
+    "label": "no. 93, f. 118r-v, Lorenzo Suárez de Figueroa to the Catholic Monarchs, Venice, 24 Feb 1504",
+    "transcription": "transcription_no93_recheck.txt",
+    "decryption": "decryption_no93.txt",
+    "reading": "reading_no93.md",
+    "translation": "translation_no93.md",
+    "clear_markup": "⟨⟩",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.758,
+    "summary": "Lorenzo Suárez de Figueroa reports from Venice (24 Feb 1504) on Venetian outward joy and inward grief upon hearing that a multi-year truce had been settled, Pope Julius II's brief thanking him and the prospect of mediating in the dispute over the restitution of Faenza and Rimini (with castles in Cesena's territory also mentioned), news that Louis d'Ars is besieged in Venosa, affairs involving the Mamluk Sultan, Portugal, and the spice trade amid popular confusion, and Gonzalo Fernández de Córdoba.",
+    "note": "Not independently blind (Paolo Rosson's Oct 2026 online reading was public beforehand and used in the post-audit scan/key revision; outcome.method = 'read from existing decipherment'): 54 firm sign labels = 884 tokens, 23 firm >=2-context code groups = 219/305 code tokens; 55 code groups (86 tokens) and 2 singleton signs kept open as [...] (extent unknown; clean_share 0.125; filed word share 0.758; key replay 99.5% exact units, 0 unmarked differences)."
+   }
+  ],
+  "notes": "Status: in progress. Recorded under 'read from existing decipherment' (not independently blind, as Paolo Rosson's 9-11 Oct 2026 reading in pangoleen/cipher-readings was public before the 28 Nov 2026 run and used in the post-audit revision); kept decoded, not read (55 code groups and 2 singleton signs open, 88 tokens).",
   "credits": [
+   {
+    "who": "rosson",
+    "role": "prior solution",
+    "note": "first online transcription, key table, reading, translation, and Sanuto source audit of f. 118r-v (with Claude Opus 5.5, 9-11 Oct 2026; noted in research/cryptoole/triage_A.json on 14 Oct 2026)",
+    "date": "2026-10-11",
+    "source": "https://github.com/pangoleen/cipher-readings/tree/main/espagnol-318-no93"
+   },
+   {
+    "who": "rosson",
+    "role": "key or decipherment used",
+    "note": "comparison against Rosson's Oct 2026 key and reading informed occurrence-level revisions during the 28 Nov 2026 audit",
+    "date": "2026-10-11",
+    "source": "https://github.com/pangoleen/cipher-readings/tree/main/espagnol-318-no93"
+   },
+   {
+    "who": "gemini4carbon",
+    "role": "solution",
+    "note": "not independently blind (Rosson's reading public from 11 Oct 2026): joint sign-and-group annealing (probe_wsa.c, reproduce_discovery.py), 104-row Gallica scan revision, conservative >=2-context partial key, replay adapter, and multi-tier statistical validation (audited with OpenAI Codex gpt-6.2-astra)",
+    "date": "2026-11-28"
+   },
    {
     "who": "brackx",
     "role": "identification",
-    "note": "showed no. 94 is in a different key from no. 93 (no convergence with no. 94's alphabet, 7 shared code groups, different initials); the entry was split",
+    "note": "showed no. 94 is in a different key from no. 93 (no convergence with no. 94's alphabet, 7 shared code groups, different initials; with Claude Opus 5.5); the entry was split",
     "date": "2026-10-21",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/62"
    },
    {
     "who": "brackx",
     "role": "transcription",
-    "note": "transcription v3 of f. 118r-v (1,322 tokens) and the joint sign-and-group solver run with controls",
+    "note": "transcription v3 of f. 118r-v (1,322 tokens) and the Oct 2026 joint sign-and-group solver run with Lazarillo controls (with Claude Opus 5.5)",
     "date": "2026-10-23",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/93"
    }

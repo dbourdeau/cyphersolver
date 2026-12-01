@@ -1,0 +1,21 @@
+# UNITÉ 27v.3
+
+## Record chains_all.json : 27v.3
+- style: "angular crossed signs: double-cross (#), cross with four dots, crossed 4 and crossed T (dagger-like), arrow-fork (ψ), Π, figure-8, s-curl, loop-hook; dotted stem dividers"
+- red_gloss: false
+- technique_note: "27v l.2: wa-kana kataba li qabla dhalika mutarjamayn ahaduhuma = 'he (Nur al-Din al-Baghdadi) had written to me before that two ciphered pieces, one of them'; 27v l.11: fa-halaltuhu sari'an wa-huwa = 'I solved it quickly, and it is'"
+- notes: "Moral verse (humility of man made from clay). The page-pass draft had ذا الكبرياء and gaps; the master reads ذا الكبر يا من اين الست ... and وجيفة انت بعد يومين. Catchword والثاني at the foot."
+- fit_check: "signs > letters: 77 vs 72 (1.07; 71 without the hamza of حماء); about 20-21 word groups vs 20 words: fits on words. On the overlay the signs are clean single glyphs (no two-part signs split, no dividers taken as signs on the lines checked, ll.3-10), so the 5 surplus look like real extra signs: nulls or a spelling different from the clear text (e.g. يا من اين). Not forced."
+- answered: "yes"
+- plaintext.text: "يا نفس ذا الكبر يا من اين الست من مخرج السبيلين / ابوك بالامس كان من حماء وجيفة انت بعد يومين"
+
+## Ligne keys_eye/REPORT.md
+| 27v.3 | 71 | 72 | 71 | 19 | 6 | 100.0% / 100.0% (65 occ.) | n/a | consistent; 71 signs, not 77 (no surplus); hamza of حماء not written |
+
+## keys_eye/27v.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 71
+- letters: 72
+- measures: {"signs_total": 71, "letters_total": 72, "words": 20, "groups": 19, "aligned_pairs": 71, "surplus_signs": 0, "dropped_letters": 1, "shapes": 19, "singleton_shapes": 6, "singletons": ["S13", "S16", "S17", "S18", "S19", "S6"], "repeated_occurrences": 65, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 71 signs for 72 letters, 65/65 repeated occurrences one letter per shape, 19 shapes for 19 letters, no homophones; the hamza of حماء is not written. The record's 77 signs (5 surplus) were a miscount."
+- notes: ["Text as enciphered = the record's, with الكبريا run together (no divider between الكبر and يا, as the clear text on 27v l.12 also writes it) and حماء without its hamza: يا نفس ذا الكبريا من اين الست من مخرج السبيلين / ابوك بالامس كان من حما وجيفه انت بعد يومين.", "Counts by eye on 1.3x line crops: 9, 10, 9, 11, 8, 8, 10, 6 = 71 (record 77). 19 dividers inside the text (the one after الكبر missing) plus one at the end.", "Two Z-like shapes are distinct: the angular three-stroke Ƶ is ذ (ذا), the rounded 3 is ة (وجيفة) (cmp_z.png)."]

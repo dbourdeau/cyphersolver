@@ -1,0 +1,113 @@
+=== BnF Espagnol 318 no. 93 (24 Feb 1504) Validation Report ===
+
+1. Official docs/_validate.py on transcription_no93_recheck.txt (validation.tsv, seeds 1, 2, 3):
+{
+  "seed1": {
+    "date": "2026-11-28",
+    "model": "es-golden-age",
+    "file": "validation.tsv",
+    "tokens": 1176,
+    "unread": 88,
+    "types": 80,
+    "tokens_per_type": 14.7,
+    "letters": 1224,
+    "polyphony": 0.0,
+    "score": -2.066,
+    "claimed_score": -2.066,
+    "nulls": {
+      "random keys": {
+        "n": 200,
+        "mean": -4.51,
+        "sd": 0.346,
+        "max": -3.666,
+        "z": 7.1,
+        "p": 0.005
+      },
+      "shuffled refit": {
+        "n": 6,
+        "mean": -2.684,
+        "sd": 0.031,
+        "max": -2.652,
+        "z": 19.7,
+        "p": 0.1429
+      }
+    },
+    "power": -2.313,
+    "verdict": "pass"
+  },
+  "seed2_verdict": "pass",
+  "seed2_random_z": 7.1,
+  "seed3_verdict": "pass",
+  "seed3_random_z": 7.2
+}
+
+2. Official docs/_validate.py on preserved Oct 2026 transcription_v3.txt (validation_v3_raw.tsv, RAW_V3_SINGLE_MAP):
+{
+  "date": "2026-11-28",
+  "model": "es-golden-age",
+  "file": "validation_v3_raw.tsv",
+  "tokens": 1233,
+  "unread": 89,
+  "types": 71,
+  "tokens_per_type": 17.37,
+  "letters": 1272,
+  "polyphony": 0.0,
+  "score": -2.455,
+  "claimed_score": -2.455,
+  "nulls": {
+    "random keys": {
+      "n": 200,
+      "mean": -4.536,
+      "sd": 0.309,
+      "max": -3.805,
+      "z": 6.7,
+      "p": 0.005
+    },
+    "shuffled refit": {
+      "n": 6,
+      "mean": -2.758,
+      "sd": 0.018,
+      "max": -2.732,
+      "z": 17.3,
+      "p": 0.1429
+    }
+  },
+  "power": -2.36,
+  "verdict": "pass"
+}
+
+3. Zero-code-group spelled-sign-run tests (es-golden-age order 5):
+{
+  "all_codes_masked": {
+    "masked_extra": [],
+    "runs_ge_4_signs": 95,
+    "order5_windows": 377,
+    "sign_types_in_runs": 53,
+    "real_score_per_window": -2.1504,
+    "perm200_mean": -5.8917,
+    "perm200_max": -4.6385,
+    "perm200_sd": 0.5236,
+    "perm200_z": 7.14
+  },
+  "codes_plus_gt_gto_masked": {
+    "masked_extra": [
+      "gt",
+      "gto"
+    ],
+    "runs_ge_4_signs": 86,
+    "order5_windows": 276,
+    "sign_types_in_runs": 51,
+    "real_score_per_window": -2.3257,
+    "perm200_mean": -5.8772,
+    "perm200_max": -4.5034,
+    "perm200_sd": 0.4813,
+    "perm200_z": 7.38
+  }
+}
+
+4. Negative controls (must NOT pass):
+   - shuffled-ciphertext refit (--control): verdict=underdetermined (z_null2=-2.0)
+   - constant all-'e' key: verdict=underdetermined
+   - constant all-'a' key: verdict=underdetermined
+
+OVERALL GATE: PASS

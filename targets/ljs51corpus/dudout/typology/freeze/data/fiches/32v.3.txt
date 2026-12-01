@@ -1,0 +1,22 @@
+# UNITÉ 32v.3
+
+## Record chains_all.json : 32v.3
+- style: "numerals and letter-like signs: Arabic-Indic 5, 6, 7, 8, 9 (often doubled 99), a long 'mlh' ligature-like sign (very frequent), lam-alif with loop, crossed double bar (≠), box (⊏), sin curl, fa, mim, heart, double triangle; dotted stem dividers"
+- red_gloss: false
+- technique_note: "32v l.1-2: wa-katabtu li-l-makhdum al-'Ala'i asbagha llahu zilalahu min nazmi = 'I wrote to my lord al-Ala'i, of my own verse'; 32v l.10: fa-halla dhalika sari'an ma'a su'ubatihi wa-jinasihi fa-'ajibtu min dhalika wa-huwa = 'he solved it quickly despite its difficulty and its pun, and I marvelled at that; it is'; 32v l.13-33r l.1: wa-l-harfan 'iwad al-harf fa-idha kanat fa-l-ahsan an takun wasa'il ma'rifa fa-yakun hubbuhum li-l-ilah khayr al-wasa'il = 'and the two letters in place of the letter: if so, the better reading is wasa'il ma'rifa, so that their love for God is the best of means' (a note on reading the last rhyme word وسايل)"
+- notes: "A brown ink loop (heart shape) is drawn round three signs on l.8 (heart, sin, 8) with a small mark below: a reader's mark. Plaintext written وسايل (no hamza) four times; the jinas on wa-sa'il/wasa'il is the compiler's point."
+- fit_check: "signs > letters: segmenter 77, by eye 79 counting each numeral of the doubled pairs (99 on ll.4 and 9, 9+fa on ll.6 and 8) separately, 75 if each pair is one sign; vs 73 letters (1.03 to 1.08); about 19-20 word groups vs 19 words: fits on words. Hypothesis: the doubled-numeral pairs are single signs (then 75, near fit), or the cipher writes some letters with two signs - the compiler's remark on 'two letters in place of one' (32v l.13) concerns the plaintext reading, not the signs. Not forced."
+- answered: "yes"
+- plaintext.text: "جز بوادي عقيق دمعي وسايل فهو جار على الخد وسايل / انا في بابهم فقير وسايل فهم للاله خير وسايل"
+
+## Ligne keys_eye/REPORT.md
+| 32v.3 | 76 | 76 | 76 | 21 | 6 | 100.0% / 100.0% (70 occ.) | n/a | consistent; ٩٩ is one sign (س); الخدود, فبهم as enciphered |
+
+## keys_eye/32v.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 76
+- letters: 76
+- measures: {"signs_total": 76, "letters_total": 76, "words": 19, "groups": 18, "aligned_pairs": 76, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S19", "S2", "S20", "S21", "S4", "S6"], "repeated_occurrences": 70, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"و": ["S4", "S12"], "ا": ["S5", "S21"], "د": ["S6", "S10"], "ف": ["S15", "S20"]}}
+- verdict: "key consistent: 76 signs = 76 letters with الخدود and فبهم as enciphered, 70/70 repeated occurrences; no letter written with two signs (the doubled ٩٩ is one sign, س); و, ا, د and ف each have a second shape seen once (the ا is an insertion over the end of l.9)."
+- notes: ["Text as enciphered: جز بوادي عقيق دمعي وسايل فهو جار على الخدود وسايل / انا في بابهم فقير وسايل فبهم للاله خير وسايل. على الخدود: the cipher has ا ل خ د و د before the divider (the ل, خ, د and و signs as elsewhere), and the clear text on 32v l.11 can be read الخدود وسايل (the record's الخد). فبهم: four signs (heart, ب, ه, م) where the record has فهم; the brown reader's loop is drawn round exactly the heart, the ب and the ه. Against the record's wording: 76 signs vs 73 letters.", "The doubled numerals the record counted twice (99) are one sign, two ٩ loops on a joined base, and it is س in all four وسايل. With that, no letter is written with two signs; the compiler's 'two letters in place of the letter' (32v l.13) is about reading the rhyme word.", "l.9: the last وسايل is written V7 N9 MLH S with a و-like loop over the S: an inserted ا (read before MLH), as in 31r.11.", "Counts by eye: 11, 11, 10, 11, 12, 14, 7 = 76 (record by eye 79 with the 99 pairs split). 18 dividers for the 18 word ends inside the text."]
+- fit_against_record_wording: {"signs_total": 76, "letters_total": 73, "words": 19, "groups": 18, "aligned_pairs": 73, "surplus_signs": 3, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S19", "S2", "S20", "S21", "S4", "S6"], "repeated_occurrences": 67, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"و": ["S4", "S12"], "ا": ["S5", "S21"], "د": ["S6", "S10"], "ف": ["S15", "S20"]}}

@@ -1,0 +1,21 @@
+# UNITÉ 58r.11
+
+## Record chains_all.json : 58r.11
+- style: "ornate geometric signs: scissors (ha), lollipop/arrow on a loop (alif), arrow-T (tha), T-bar (ba), oval 0 and D (waw), m-arch (dal), ^ (lam), long bar Γ (kaf), boxes ▭ (fa, qaf), ﻙ٤ (ya), small circle (mim), V (sin), c (jim), ﺀ/ﺡ (ta); dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 58r l.8-10: ثم كتبت له بيتين قد من الاول منهما ركبت صدره على عجز ثانيه واتبعته الثالث [?] وكان فيهما من اداة التعريف وهك ترجمتهما = 'two verses: I set the first hemistich of the first on the second hemistich of the second ... and here is their cipher'; after it 58v l.4-7: فحلهما وارسلهما ... وكتب سمي بالباء [?] مثلما غلطت وترجمته ... ففهمت ذلك وهما; 58v l.10-11 give the hemistichs he displaced: وعجز البيت الاول فالمجد من وصفاته وصفاته وصدر الثاني كالبحر في ارواءه ورواية ومكان الكاف في كالليث واو"
+- notes: "The cipher holds the recombined verses as solved (58v l.8-9), not the original hemistichs the compiler quotes on l.10-11. Page-pass draft 'ولفظ ندى وكف ردى' corrected. Worm hole at the left of 58v l.1."
+- fit_check: "fits exactly: 77 signs by eye = 77 letters (38 + 39); 18 groups = 18 words, every group equal to its word length; وثباته وثباته and عداته وعداته repeat sign for sign. Segmenter 82: a stain at the right of 58r l.12 boxed as a sign, one sign split in two on 58r l.13, a long-bar sign split on 58v l.2, and part of l.13 off its counting."
+- answered: "yes"
+- plaintext.text: "مولى سمي جدوده ونجوده كالليث في وثباته وثباته / ذو راحة وكفت ندى وكفت ردى فقضت بهلك عداته وعداته"
+
+## Ligne keys_eye/REPORT.md
+| 58r.11 | 77 | 77 | 77 | 22 | 7 | 98.6% / 100.0% (70 occ.) | n/a | consistent; the curled T writes ب x2 and ن once (one skeleton); وثباته وثباته, عداته وعداته, both وكفت repeat sign for sign |
+
+## keys_eye/58r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 77
+- letters: 77
+- measures: {"signs_total": 77, "letters_total": 77, "words": 18, "groups": 18, "aligned_pairs": 77, "surplus_signs": 0, "dropped_letters": 0, "shapes": 22, "singleton_shapes": 7, "singletons": ["S15", "S17", "S18", "S19", "S20", "S21", "S5"], "repeated_occurrences": 70, "consistency_letter": 0.986, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ب": ["S9", "S21"]}}
+- verdict: "consistent: 77 signs = 77 letters, 18 groups = 18 words; 98.6% / 100.0% over 70 repeated occurrences; the curled T writes ب (وثباته x2) and the ن of ونجوده (one skeleton); ن has a second shape in ندى, ب a second in بهلك; وثباته وثباته and عداته وعداته repeat sign for sign; record transcription confirmed"
+- notes: ["Rows 11-13 of image 0084_0120 (12 + 12 + 14) and rows 1-3 of 0084_0121 (13 + 11 + 15) = 77, as the record.", "Above the divider after سمي (58r l.11) stands an arch on a tall stem (z11m.png) whose stem runs down to the divider's dots; it has no letter in the plaintext and is not counted (a flourish of the divider or a struck sign; not read).", "Both وكفت are the same 4 signs (و Γ ▭ ﺀ), as the record says; ف is the divided box (في, وكفت x2, فقضت) and ق the plain box (فقضت)."]

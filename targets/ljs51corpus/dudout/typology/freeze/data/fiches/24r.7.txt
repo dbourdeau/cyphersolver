@@ -1,0 +1,22 @@
+# UNITÉ 24r.7
+
+## Record chains_all.json : 24r.7
+- style: "mixed invented signs: double slash //, squares, triangle, 8/9 forms, T-shapes and cross-hatched forms, bracket signs; dotted stem dividers, 2-3 per line"
+- red_gloss: false
+- technique_note: "24r l.5-6: wa-kataba li insan min ahl Isna yusamma Nur al-Din 'Ali = 'a man of Isna, called Nur al-Din Ali, wrote to me' (introduces the block); 24v l.1: fa-halaltu dhalika sari'an li-suhulatihi wa-huwa = 'I solved that quickly because of its ease, and it is' [the verse]"
+- notes: "Block is 24r l.7-13 (7 lines) and ends at the foot of 24r; the plaintext begins the next page. The verse (a known bayt: the man of virtue dies hungry, the favoured is the one who ...; second line 'we were struck by a strange turn of time: the base sat and the noble stood behind') is read on the master; l.2 end 'ينسخر' is not secure (reads 'يقود او ينسخر' / 'يتسخر'). The block is introduced by the Isna man (Nur al-Din Ali) at 24r l.5-6; 24v l.4-5 then introduces a further sender (al-Mawla 'Alam al-Din Ibn ..., clerk of the horse market, muwaqqi' at the Noble Porte), whose cipher is 24v.6."
+- fit_check: "signs > letters (86 vs 73, ratio 1.18); word groups 18 = plaintext words 18: the word structure fits exactly while there are about 13 more signs than letters, spread over the words (about one per word). Hypotheses: nulls or extra signs inside words (the compiler states none), two signs for some letters, or the verse being followed by words not written out; the segmenter's per-line error (+-1) cannot explain 13. This is the clearest 'signs > letters with equal word groups' case on pages 30-53. Not forced."
+- answered: "yes"
+- plaintext.text: "مات من عاش بالفضيله جوعا وحظي من يقود او ينسخر[?] / ورمينا بصرف دهر عجيب جلس النذل والكريم تاخر"
+
+## Ligne keys_eye/REPORT.md
+| 24r.7 | 74 | 74 | 74 | 28 | 11 | 100.0% / 100.0% (63 occ.) | n/a | consistent: 74 = 74, no nulls (record 86 was the segmenter); ينسخر -> يتمسخر |
+
+## keys_eye/24r.7.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 74
+- letters: 74
+- measures: {"signs_total": 74, "letters_total": 74, "words": 18, "groups": 18, "aligned_pairs": 74, "surplus_signs": 0, "dropped_letters": 0, "shapes": 28, "singleton_shapes": 11, "singletons": ["Ad", "Bo", "Lp", "Pi", "Pm", "Sw", "Tq", "Wf", "Wm", "Zh", "Zs"], "repeated_occurrences": 63, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"م": ["Tr", "Tl"], "ي": ["Wm", "Dh"], "ر": ["T", "Pm", "Pi"]}}
+- verdict: "key consistent: 74 signs = 74 letters, 18 groups = 18 words with every group length equal to its word; one letter per shape, 63 of 63 repeated occurrences. The record's 'signs > letters with equal word groups' (86 vs 73) was the segmenter's count; there are no nulls. The doubtful ينسخر is يتمسخر."
+- notes: ["Text as enciphered: مات من عاش بالفضيله جوعا وحظي من يقود او يتمسخر / ورمينا بصرف دهر عجيب جلس النذل والكريم تاخر ('the man of virtue died hungry, and the lucky one is he who pimps or plays the buffoon; time has struck us with a strange turn: the base sat down and the noble stayed behind').", "يتمسخر: the cipher's last group on 24r l.9-10 is Dh Lam | Tl Mh Eb T (ي ت م س خ ر, split over the line end); the master's clear word (24v l.2) was read ينسخر[?] in the record.", "Counts by eye: 24r l.7-13 = 12, 12, 10, 10, 10, 9, 11 (74; record 86).", "Homophones: م two shapes (triangle Tr, triangle-loop Tl), ي two (hook Dh, comb Wm once), ر three (T, Π once, three-legged comb once). Eleven shapes are seen once."]
+- fit_against_record_wording: {"signs_total": 74, "letters_total": 73, "words": 18, "groups": 18, "aligned_pairs": 73, "surplus_signs": 1, "dropped_letters": 0, "shapes": 28, "singleton_shapes": 11, "singletons": ["Ad", "Bo", "Lp", "Pi", "Pm", "Sw", "Tq", "Wf", "Wm", "Zh", "Zs"], "repeated_occurrences": 62, "consistency_letter": 0.984, "consistency_skeleton": 0.984, "letters_with_two_or_more_shapes": {"ن": ["Sg", "Tl"], "ي": ["Wm", "Dh"], "ر": ["T", "Pm", "Pi"]}}

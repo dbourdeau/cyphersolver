@@ -1,0 +1,22 @@
+# UNITÉ 34v.6
+
+## Record chains_all.json : 34v.6
+- style: "angular signs: box with a bar (⊟, very frequent), crossed box (ф), box with stem (ﻃ-box), E and reversed E, V, ∧, '<', U, d-hook, m, K, a bar, a '//' stroke; dotted stem dividers"
+- red_gloss: false
+- technique_note: "34v l.5: thumma katabtu hallaha wa-arsaltuha ila bayna yadayhi = 'then I wrote its solution and sent it into his presence' (this block follows); 34v l.13: fa-hallaha sari'an wa-hiya = 'he solved it quickly, and it is'"
+- notes: "signs_per_line by eye (segmenter: l.6 14, l.7 classed Arabic, l.8 14, l.9 13, l.10 12, l.11 11, l.12 9); signs_total 84 = 83 in the lines + 1 sign in the right margin. A brown reader's mark stands above the margin sign. ينيف/يضيف and تطيف/نطيف are unpointed or doubtful in the clear text; the count is the same either way."
+- fit_check: "signs > letters, near fit: 84 signs by eye (segmenter 72 on its lines plus page l.7, which it classes as Arabic, 11 by eye, plus the margin sign) vs 81 letters (1.04); 22 dividers vs 22 words: word structure fits. The 3 surplus may be the two '//' strokes on l.6 (if they are marks, not letters) and the margin sign (if it is a correction, not an addition). Not forced."
+- answered: "yes"
+- plaintext.text: "اجبت باحسانك من كان ضعيف يا من ينيف [?] بابه الناس / تطيف [?] / من لطفك قد شرفني كل ظريف مولاي مني يكتب توقيع / شريف"
+
+## Ligne keys_eye/REPORT.md
+| 34v.6 | 84 | 83 | 83 | 21 | 4 | 97.5% / 100.0% (80 occ.) | n/a | consistent; احييت (record اجبت), بمنيف (record ينيف); margin sign = ي of يكتب |
+
+## keys_eye/34v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 84
+- letters: 83
+- measures: {"signs_total": 84, "letters_total": 83, "words": 22, "groups": 20, "aligned_pairs": 83, "surplus_signs": 1, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 4, "singletons": ["S10", "S13", "S17", "S20"], "repeated_occurrences": 80, "consistency_letter": 0.975, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 84 signs for 83 letters as enciphered (احييت, بمنيف), 78/80 repeated occurrences (97.5%; skeleton 100%); the chevron (ت 4 times) is ن once (مني); ظريف has one surplus sign, the brown-circled b-loop next to the ط sign (a correction); the margin sign is the ي of يكتب, inserted."
+- notes: ["Text as enciphered: احييت باحسانك من كان ضعيف يا من بمنيف بابه الناس تطيف من لطفك قد شرفني كل ظريف مولاي مني يكتب توقيع شريف. احييت: five signs ا ح ي ي ت (the ح sign as in باحسانك, the ي sign ⊟ as in ضعيف, يا, شرفني), not the record's اجبت. بمنيف: ب م ن ي ف (يا من بمنيف بابه الناس تطيف, 'O you round whose lofty gate people circle'), not ينيف [?].", "The margin sign (⊟ with a divider, under a brown mark) is the ي of يكتب: l.11 has مني and كتب with no ي between; read so, every sign is placed.", "ظريف: b-loop (circled in brown), d-loop (ط), r, ⊟, U: one sign too many; the alignment takes the circled one as surplus and the ط sign for ظ (same skeleton).", "Counts by eye: 14, 11, 14, 12, 12, 11+1 margin, 9 = 84 (record 84). Against the record's wording: 84 signs vs 81 letters."]
+- fit_against_record_wording: {"signs_total": 84, "letters_total": 81, "words": 22, "groups": 20, "aligned_pairs": 81, "surplus_signs": 3, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 4, "singletons": ["S10", "S13", "S17", "S20"], "repeated_occurrences": 78, "consistency_letter": 0.923, "consistency_skeleton": 0.974, "letters_with_two_or_more_shapes": {"ا": ["S2", "S1"]}}

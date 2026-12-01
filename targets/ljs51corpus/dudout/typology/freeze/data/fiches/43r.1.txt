@@ -1,0 +1,21 @@
+# UNITÉ 43r.1
+
+## Record chains_all.json : 43r.1
+- style: "Arabic letters and numerals used as cipher signs (sin, ta, 'ayn-alif, lam-alif, qaf, ha, fa, 8, long sin stroke, mim); dividers are bare three-dot clusters"
+- red_gloss: false
+- technique_note: "intro 42v l.13: وكتب الشيخ شهاب الدين المنجم للمخدوم بسط الله ظلاله فحله ('Shihab al-Din the astrologer wrote to the master ...; and he solved it'); no sentence between cipher and plaintext"
+- notes: "Segmenter misses the first three signs of l.2 (right of its box) and counts a mim on l.3 as a divider; corrected by eye. Page-pass draft 'خبر' is خير (dots as written ambiguous; the cipher's group is 3 signs either way)."
+- fit_check: "fits exactly: 37 signs by eye = 37 letters; 10 groups = 10 words, every group equal to its word length (2,2,2,5,3,3,4,4,8,4). Simple substitution with Arabic letters as signs: ك=س, ل=ط (all six lams), م='ayn-alif, ا=م (all alifs), ر=ع, و=8, د=lam-alif, ب=long sin stroke; repeated words and letters agree."
+- answered: "yes"
+- plaintext.text: "كل من مد للورى خير باع زاده الله بالمكارم طولا"
+
+## Ligne keys_eye/REPORT.md
+| 43r.1 | 37 | 37 | 37 | 15 | 5 | 100.0% / 100.0% (32 occ.) | n/a | consistent: one letter per shape, one shape per letter; record transcription confirmed |
+
+## keys_eye/43r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 37
+- letters: 37
+- measures: {"signs_total": 37, "letters_total": 37, "words": 10, "groups": 10, "aligned_pairs": 37, "surplus_signs": 0, "dropped_letters": 0, "shapes": 15, "singleton_shapes": 5, "singletons": ["S12", "S13", "S15", "S4", "S9"], "repeated_occurrences": 32, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 37 signs = 37 letters, 10 groups = 10 words; one letter per shape, one shape per letter (Arabic letters used as signs: ك=س, ل=ط x7, ا=م x6, م=عا, ر=ع, ي=ق); record transcription confirmed"
+- notes: ["Rows 1-3 of image 0084_0090: 14 + 17 + 6 = 37, as the record. Every group equals its word length (2,2,2,5,3,3,4,4,8,4).", "ب is a plain long dash (باع, بالمكارم) and ز a toothed long sin stroke (زاده); ط is a long stroke ending in a waw hook (طولا): three distinct stroke signs.", "Lams are seven, not six as the record's fit note says (كل, للورى x2, الله x2, بالمكارم, طولا); all seven are the ط-sign."]

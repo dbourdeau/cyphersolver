@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "target": "ljs51corpus",
+ "title": "Penn LJS 51: a typology of the 207 ciphers from Daniel Bourdeau's key files, set against Qalqashandi and the Miftah al-kunuz",
+ "credits": [
+  {
+   "who": "dudout",
+   "role": "analysis"
+  }
+ ],
+ "conditions": {
+  "inputs": [
+   "transcription",
+   "published key"
+  ],
+  "first_date": "2026-11-28",
+  "last_date": "2026-11-28",
+  "human_role": "Brice Dudout chose the task and set the rules (coding grid frozen and its hash posted before the reliability measurement, blind double coding, no image work, no inference on the author); AI agents coded, measured and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Sonnet (Anthropic), the two blind coders"
+  ],
+  "attack": "none"
+ },
+ "solution": [
+  {
+   "date": "2026-11-28",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Coding grid v1 (8 automatic, 7 hand-coded dimensions) frozen with tools/holdout/freeze.py (manifest sha256 b569138d5696373c0956db3865a1614d568209709f0e81a3f1bacabf7b3a1e6c, posted on #1023); 207 documents coded from Daniel Bourdeau's chain records and by-eye key files at d8ac608093; Cohen's kappa between two blind coders on 30 documents (seed 3030), criterion >= 0.80 per dimension. Kappa 0.91-1.00 on all seven hand-coded dimensions; the skeleton class is absent from the sample. Two rows (99r.10, 1v.3) corrected after review, outside the sample (README, Changelog).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "The 207 documents set against Qalqashandi, Subh al-a'sha 9:229-231 (OpenITI printed text) and against the Miftah al-kunuz as cited in prior_art_2.md; Mrayati vol. 3 (English) not seen.",
+   "result": "worked"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# UNITÉ 104v.2
+
+## Record chains_all.json : 104v.2
+- style: "loop-stem glyphs: looped lambda ٨ (= alif, the commonest), 9-loop (= lam), ل-hook (= dhal), ٢-flag (= jim; also ya'), ل-box (= dal), ⊔ (= ta'), ш (= nun), ٣ (= ya'), long sin-stroke (= ha'), heart-triangle (= sin), L (= ta'/kaf), H (= ra'), ط-hook (= 'ayn), crossed 4 (= fa'), ɣ-loop (= qaf), Π (= ba'), ζ (= waw), triangle-loop (= kha'); divider = dotted alif stroke"
+- red_gloss: false
+- technique_note: "104v l.1 (introduction): وكتب لي ايضا ('and he wrote to me also'; the companion of 103r-v). l.10: فحللتها بحضوره سريعا لسهولته وهي ('I solved it in his presence quickly because it was easy, and it is'). No technique stated. Lam-alif is written with two signs here (فلا, ولا), unlike 103v.11."
+- notes: "Stain at the top of the page above l.1; a smudge in the middle of l.6-7."
+- fit_check: "fits exactly: 90 signs = 90 letters; 23 groups = 23 words, group by group. Read through: ٨ = ا (19 times), the three-sign group ٨ ل-hook ٨ = اذا three times, ـسـ ٣ = هي twice, ⊔ ⊔ = تت (تتقلب), ɣ = ق (تتقلب, اقبلت, يبقيها), Π = ب (تتقلب, اقبلت, البخل, يبقيها, تذهب)."
+- answered: "yes"
+- plaintext.text: "اذا جادت الدنيا عليك فجد بها على الناس طرا انها تتقلب / فلا الجود يفنيها اذا هي اقبلت ولا البخل يبقيها اذا هي تذهب"
+
+## Ligne keys_eye/REPORT.md
+| 104v.2 | 90 | 90 | 90 | 19 | 5 | 100.0% / 100.0% (85 occ.) | n/a | consistent: the three occurrences of اذا and both هي groups repeat identically. |
+
+## keys_eye/104v.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 90
+- letters: 90
+- measures: {"signs_total": 90, "letters_total": 90, "aligned_pairs": 90, "shapes": 19, "singleton_shapes": 5, "repeated_occurrences": 85, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: the three occurrences of اذا and both هي groups repeat identically."
+- notes: "The alif is a small apical loop above two downstrokes. The dhāl in اذا and تذهب lacks the leftward top cap of dāl in جادت/الدنيا/الجود. Final yāʾ and alif maqṣūra use the same angular arm in عليك and على."

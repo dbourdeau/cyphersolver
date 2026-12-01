@@ -1,0 +1,22 @@
+# UNITÉ 51r.5
+
+## Record chains_all.json : 51r.5
+- style: "angular geometric signs: inverted U, U, H-bar (I with crossbars), triangle, 'ك'-like chevron, 4/٥/٦ numerals, flat bar; dividers a dotted stem; lines end with a divider"
+- red_gloss: false
+- technique_note: "51r l.1-2: ودهشت [?] حسن معنى البيتين وكتبت الجواب بعدهما = the compiler's reply in cipher (one verse, 'al-bayt al-mufrad'); answered on 51v l.6: وحل البيت المفرد وكتبه وهو = 'he solved the single verse and wrote it, and it is'"
+- notes: "Its answer on 51v l.6-7 comes after the answer of the next chain (51r.10); the correspondent's reply verse 'كيف لا اشكر ...' (chain 51v.9) turns this verse round (52r l.5)."
+- fit_check: "fits: 37 signs by eye (segmenter 38: one box at the left of l.5 holds a divider merged with a sign, counted once) vs 36 letters; about 11 groups vs 11 words."
+- answered: "yes"
+- plaintext.text: "لست اشكو الزمان اذ جاد منك بدر من بحر علم تدفق"
+
+## Ligne keys_eye/REPORT.md
+| 51r.5 | 38 | 38 | 38 | 21 | 12 | 96.2% / 96.2% (26 occ.) | n/a | partly consistent: 38 = 38 and 12 groups = 12 words with جاد لي منك (record omits لي; the reply 51v.9 has it); breaks in the Ч-shapes (right-long Ч = ب twice and ل once; ل has three shapes) |
+
+## keys_eye/51r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 38
+- letters: 38
+- measures: {"signs_total": 38, "letters_total": 38, "aligned_pairs": 38, "surplus_signs": 0, "dropped_letters": [], "shapes": 21, "singleton_shapes": 12, "singletons": ["S1", "S2", "S5", "S7", "S9", "S12", "S13", "S16", "S18", "S19", "S20", "S21"], "repeated_occurrences": 26, "consistency_letter": 0.9615, "consistency_skeleton": 0.9615, "letters_with_two_or_more_shapes": {"ل": ["S1", "S8", "S15"]}, "shapes_with_two_or_more_letters": {"S8": {"ل": 1, "ب": 2}}}
+- verdict: "partly consistent: 38 signs = 38 letters, 12 groups = 12 words once لي is read after جاد (the cipher has it; the reply verse 51v.9 has جاد لي منك too); the Ч-shapes break: the right-long Ч writes ب twice and the ل of الزمان, the left-long Ч the ل of لي and علم, a third shape ϟ the ل of لست"
+- notes: "Rows 5-7 of image 0084_0106. By eye 15 + 13 + 10 = 38 signs (record 14,13,10 = 37: it missed one on l.5), dividers after every word, 12 groups. The record's plaintext lacks لي: l.6 has a two-sign group (Ll Is) between جاد and منك; the reply verse (51v.9, كيف لا اشكر دهرا جاد لي منك بحبر) turns this one round with the same جاد لي منك, so the record's line dropped the word. ل has three shapes and the right-long Ч is shared with ب (montage m_I_ch.png): either the encipherer used near-identical Ч forms for ل and ب, or the small difference between right-long and left-long Ч is not a key distinction; by shape, 2 of the 3 Lr occurrences take ب. ز (Ib, curved top bar) and ي (Is, straight top bar) are near twins too. د and ذ are near twins (Lt plain <, Cc < with a hook)."
+- fit_against_record_wording: {"record_text": "لست اشكو الزمان اذ جاد منك بدر من بحر علم تدفق", "record_letters": 36, "cipher_form_letters": 38, "letters_matching_in_order": 36, "differences_cipher_vs_record": [["delete", "لي", ""]], "record_words": 11}

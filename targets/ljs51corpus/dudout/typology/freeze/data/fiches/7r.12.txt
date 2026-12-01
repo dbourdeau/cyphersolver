@@ -1,0 +1,21 @@
+# UNITÉ 7r.12
+
+## Record chains_all.json : 7r.12
+- style: "geometric simple signs: triangles, circles, 'ص'-like and 'م'-like combs, bars, crossed signs; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "7v l.7: 'فحللته وهو موالي[ا]' (I solved it, and it is a mawwal[iya]); the plaintext is a colloquial verse of the mawwal type"
+- notes: "Right margin of 7v beside rows 5-6: a vertical pencil/ink scribble, not read. A catchword-like word 'ومنها' follows on l.12 and introduces the next block."
+- fit_check: "fits: 93 signs vs 92 letters (+1); dividers+1 = 30 groups vs 30 words (equal). Despite the doubtful reading the two totals agree, which supports the chain (7r rows 12-13 continuing into 7v rows 1-6)."
+- answered: "yes"
+- plaintext.text: "يا قلب مو بنقري لي من حر وفك خط بقلو ومن قرص / بقه في الهوى تسقط / اخضع وذل لمن تهوى ودع يشترط عاشق ولو نقس دا شي ما / سمح بوفا"
+
+## Ligne keys_eye/REPORT.md
+| 7r.12 | 87 | 87 | 87 | 25 | 7 | 98.8% / 100.0% (80 occ.) | n/a | consistent: 29 groups = 29 words; S23 = ذ and د; 8 words differ from the record |
+
+## keys_eye/7r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 87
+- letters: 87
+- measures: {"signs_total": 87, "letters_total": 87, "aligned_pairs": 87, "surplus_signs": 0, "dropped_letters": 0, "shapes": 25, "singleton_shapes": 7, "singletons": ["S8", "S9", "S12", "S14", "S18", "S21", "S26"], "repeated_occurrences": 80, "consistency_letter": 0.988, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {"S23": {"ذ": 1, "د": 1}}, "letters_with_two_or_more_shapes": {"ب": ["S5", "S8"], "ن": ["S9", "S11"], "د": ["S23", "S26"]}, "dividers": 30, "groups": 29, "words": 29}
+- verdict: "key consistent: 87 signs = 87 letters of the cipher's text, 29 groups = 29 words, one letter per shape at skeleton level (S23 = ذ in وذل, د in دا); homophones ب (S5, S8), ن (S9, S11), د (S23, S26). The cipher's mawwal differs from the record in eight words (the cipher writes تنقط where the page has تسقط)"
+- notes: "Rows 7r l.12-13 (image 0084_0018) and 7v l.1-6 (image 0084_0019). Signs per row 12,11,11,12,11,11,9,10 = 87 (record 13,12,11,12,12,11,10,12 = 93); dividers 4,4,3,3,4,3,4,5 = 30 (record 29). Cipher's text: يا قلب مو بنقري لي من حروفك خط تقلق ومن قرص بقه في الهوى تنقط / اخضع وذل لمن تهوى ودع يشتط عاش نفس دا شي ما سمع بو قط. Differences from the record, all from the divider groups and shapes that are constant elsewhere: (1) حر وفك is one group of 5 (ح ر و ف ك): حروفك 'your letters'; (2) بقلو is S17 S3 S4 S3 = ت ق ل ق (S17 = ت in تهوى, يشتط; S3 = ق in قلب, بنقري, قرص, بقه; و is always S7): تقلق; (3) يشترط is 4 signs ي ش ت ط, and the page itself reads يشتط; (4) عاشق ولو is 3 signs then a divider: عاش, no ولو in the cipher; a short hooked stroke above S24 on 7v l.5 (next to the margin scribble) is not counted; (5) نقس is ن ف س (S13 = ف as in حروفك, في; the dot-C opening right is ق): نفس; (6) سمح ends with S22 (ع in اخضع, ودع, عاش): سمع; (7) بوفا is two groups S5 S7 | S3 S16 = بو | قط: 'دا شي ما سمع بو قط', 'this is a thing never heard of'. (8) The second sign of تسقط is < (S11), which is ن in من, ومن, لمن, نفس, while س is S25 in نفس, سمع: keyed as written (تنقط), possibly an encipherer's slip. The record's 'answered yes' and the chain's line range are confirmed. Label S20 is not used."

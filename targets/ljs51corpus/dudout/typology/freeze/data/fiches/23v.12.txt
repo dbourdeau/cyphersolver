@@ -1,0 +1,22 @@
+# UNITÉ 23v.12
+
+## Record chains_all.json : 23v.12
+- style: "angular/numeral-like and letter-like signs: 4, 5, 7, 8, 6, bracket < and V forms, m-like wave; dotted stem dividers"
+- red_gloss: false
+- technique_note: "23v l.11: wa-kataba li insan min ahl al-Mawsil bina imtihanan = 'a man of the people of Mosul wrote to us as a test' (introduces the block); 24r l.1-2: fa-fataha llah ta'ala bi-hallihi sari'an ma'a gharabatihi wa-qillatihi wa-huwa = 'God (most high) opened its solution quickly despite its strangeness and rareness, and it is'; 24r l.4-5: wa-kunna na'rif al-bayt dhakarahu al-Ghazali rahimahu llah fi kitab Jawahir al-Qur'an = 'we knew the verse, al-Ghazali mentions it in his Jawahir al-Qur'an'"
+- notes: "Block is 23v l.12-13 and 24r l.1 (3 lines; 15, 13 and 11 signs). The line numbers follow the segmenter (the page pass called these 11-12). 24r l.1 begins with the compiler's word ففتح at the right end (the cipher ends in the left 11 signs). Verse read from the master: 'تعلما' and 'تجداني' clear; the first word cut off at the margin of my crop and read only as '-يتما' (probably حيثما/حيتما); 'سعدى' twice. The same verse is identified by the compiler as one al-Ghazali cites in Jawahir al-Qur'an. The sender: a man from Isna, named Nur al-Din Ali, introduced at 24r l.5-6, belongs to the NEXT chain (24r.7)."
+- fit_check: "signs > letters (39 vs 35, ratio 1.08); word groups 11 vs plaintext words 8 (+3). The first word of the verse is cut at the right margin of the master crop and not secure, so letters are a lower bound by 0-2. A one-hemistich or one-line verse (35-37 letters) against 39 signs is the closest fit in the corpus pages 30-54 after 22v.9; no hypothesis needed beyond the usual ~8 percent surplus. Not forced."
+- answered: "yes"
+- plaintext.text: "حيتما[?] لتعلما سر سعدى تجداني بسر سعدى شحيحا"
+
+## Ligne keys_eye/REPORT.md
+| 23v.12 | 37 | 37 | 37 | 14 | 2 | 100.0% / 100.0% (35 occ.) | n/a | consistent: 37 = 37; first word جيتماني (record حيتما[?]) |
+
+## keys_eye/23v.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 37
+- letters: 37
+- measures: {"signs_total": 37, "letters_total": 37, "words": 8, "groups": 6, "aligned_pairs": 37, "surplus_signs": 0, "dropped_letters": 0, "shapes": 14, "singleton_shapes": 2, "singletons": ["Cb", "Om"], "repeated_occurrences": 35, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 37 signs = 37 letters, one letter per shape, 35 of 35 repeated occurrences; the first word is جيتماني (جئتماني), which the clear text on 24r l.3 also has, not the record's حيتما[?]."
+- notes: ["Text as enciphered: جيتماني لتعلما سر سعدى تجداني بسر سعدى شحيحا ('you two came to me to learn Su'da's secret: you will find me miserly with Su'da's secret'). The hamza of جئتماني is written on its ya seat, enciphered with the ya sign.", "The record's first word (حيتما[?], 'cut at the right margin of my crop') is جيتماني on the master (24r l.3, overview crop 24r_full.png); with it, signs = letters. Against the record's wording: 2 surplus signs, 96.9% letter / 100% skeleton.", "Counts by eye: 23v l.12 = 15, l.13 = 12, 24r l.1 = 10 after the compiler's ففتح (37; the record's 39 = 15+13+11). 6 groups for 8 words: لتعلما سر and بسر سعدى... are partly run together (dividers missing at two word ends)."]
+- fit_against_record_wording: {"signs_total": 37, "letters_total": 35, "words": 8, "groups": 6, "aligned_pairs": 35, "surplus_signs": 2, "dropped_letters": 0, "shapes": 14, "singleton_shapes": 2, "singletons": ["Cb", "Om"], "repeated_occurrences": 32, "consistency_letter": 0.969, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ح": ["Hk", "Dh"]}}
