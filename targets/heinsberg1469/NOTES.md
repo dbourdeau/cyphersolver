@@ -1,17 +1,36 @@
 # heinsberg1469: two cipher letters of the lordship of Heinsberg, 1469 (catalogue 1618, archive request ar-776)
 
+Status: **read in part**. Key recovered and tested; both letters read as sentences, but on the strict count (sure words
+only) letter 1 is 86.8 % and letter 2 86.4 % read, under the 95 % read bar (strict_count.md).
+
 **Source.** Landesarchiv NRW, Abteilung Rheinland (Duisburg), AA 0582 Herrschaft Heinsberg, Akten, B 2, fol. 120r-v
 (letter 1) and fol. 121r-v (letter 2). The archivist's summary on fol. 109r ("Heinsberg 1469") ends with "Zwei
 chiffrirte Schreiben an Johann". Both letters are addressed on the back in clear: "Unsern lieben getruwen Johanne von
-Russeb[ruck]" (fol. 120v), so they are letters *to* Johann von Russebruck, the lord's officer, not to Count Johann.
-The "we/us" style and the address fit Count Johann II of Nassau-Saarbrücken, lord of Heinsberg, as sender (probable:
-the cipher does not name him). Johann von Russebruck and Johan Hucking appear together on fol. 112v of the same file.
+Russeb[ruch]" (fol. 120v), so they are letters *to* Johann von Russebruch, the lord's officer, not to Count Johann.
 
-**Photographs** by Elke Schwedmann (WGfF, Bezirksgruppe Ruhr), taken for this project on 16-17 Nov 2026, with thanks to
-the Landesarchiv NRW. They are held privately for study and are not reproduced here; only text transcriptions are.
+**Spelling of the name (provisional).** The clear address on fol. 112v of the same file (to Russebruch and Johan Hucking)
+ends in *-bruch* (final h with its descender); on fol. 120v the end is cramped and fits *-ruch* as well as *-ruck*. We
+write *Russebruch*, the spelling of the source as we read it; *Russebruck* is the form of the online finding aid, which
+also calls a Johann van Russebruck the lord's secretary about 1466. This was read on the photographs by an AI agent, not
+by a palaeographer: provisional until a person checks it.
 
-**System.** Simple substitution of invented signs, word division kept; 15th-century German (Early New High German) chancery language with Rhine-Franconian
-features (daz, zu, zit, uf, uch). Key: key.tsv. One sign gives d and b, one h and ch, one u and v.
+**Sender.** The "we/us" style and the address fit Count Johann III of Nassau-Saarbrücken (1423-1472; Johann II in the
+older numbering of the ADB), lord of Heinsberg through his marriage to Johanna of Loon-Heinsberg, as sender (probable:
+the cipher does not name him). The Saarland numbering (Johann III) was pointed out to us by Prof. Joachim Conrad
+(Historischer Verein für die Saargegend).
+
+**Photographs** by Elke Schwedmann (WGfF, Bezirksgruppe Ruhr), taken for this project in the reading room of the
+Landesarchiv NRW in Duisburg on 16-17 Nov 2026, with thanks to the Landesarchiv NRW. They are held privately for study and
+are not reproduced here; only text transcriptions are. Conditions: the Landesarchiv NRW has attached no written
+conditions to these photographs for us (they are a reader's own photographs, taken under the reading-room rules, which
+we have not seen in writing), and we have no statement on whether processing them with AI models is covered. On 1 Dec
+2026 we asked the Landesarchiv for permission to reproduce fol. 120-121 in a journal article; the answer is pending. The
+question of AI processing will be put to it as well, and both answers recorded here.
+
+**System.** Simple substitution of invented signs, word division kept; 15th-century German (Early New High German)
+chancery language with Rhine-Franconian features (daz, zu, zit, uf, uch). Key: key.tsv. In the reading one sign value
+gives d and b (the frozen key keeps two signs, L = d and I = b, which the two transcriptions do not always separate), one
+h and ch, one u and v.
 
 **Method.** Two blind transcriptions by two independent AI agents (transcription_*_passA/B.txt; codes mapped in key.tsv,
 SIGNS.md). Preregistration frozen by SHA-256 before any key search (heldout/PREREG.md): letter 1 for training, letter 2
@@ -21,13 +40,46 @@ against at most 0.073 for 200 permuted keys: preregistered verdict PARTIAL (thre
 letter-1 words plus a hand list, misses the new words of letter 2, whose decryption reads throughout). heldout/
 keeps the files as frozen (the scripts expect the original file names TRANSCRIPTION-A/B.txt).
 
-**Reading.** reading_120.md (546 words, 99.1 % read by sense, strict), reading_121.md (88 words, 98.9 %); translations in
-translation_120.md and translation_121.md. Independent AI review: grade A for both (profile.json).
+**Protocol deviation (declared 1 Dec 2026).** heldout/PREREG.md § 3 set a precondition for the measure: the decoded
+letter 1 had to read as Rhineland German (Ripuarian / Lower Rhine) over at least three consecutive lines, "else no
+measure". It does not: it reads as chancery German (daz, zu, zit, where Ripuarian would write dat, zo). The precondition
+was not met, so by the protocol the measure should not have been run. It was run anyway; its result (PARTIAL) stands
+only with this deviation. Neither the PREREG, nor MEASURE.txt, nor the first version of these notes said so. The hand
+list of the lexicon also assumed Ripuarian forms, one more reason for the low coverage on letter 2. The frozen files
+are left unchanged.
+
+**Reading.** reading_120.md (545 words) and reading_121.md (88 words); translations in translation_120.md and
+translation_121.md. Strict count (strict_count.md): a word is sure only if both passes give it with the frozen key.
+Letter 1: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved. Letter 2: 76 sure (86.4 %), 11 probable, 0 restored,
+1 unresolved. Both letters: 549 / 633 = 0.867 (`fraction_read`). The first proposal counted as sure the words where d or
+b was chosen by sense against the frozen key (32 in letter 1, 5 in letter 2) and words with one corrected stroke:
+533/545 (97.8 %) and 85/88 (96.6 %). The earlier 546 for letter 1 counted "ver- / mutes" as two words; the 552 counted
+in review were 545 plus the seven words of a heading line, now moved out of the reading. Correction of 1 Dec 2026:
+fol. 120v l. 2 "wusten" (both passes) is read [?musten] (w and m confused, as in r24); the earlier translation "so as to
+know" was wrong.
 
 **Content.** Letter 1: the lord's debt to Krumel (deferment of a month or six weeks, or repayment against the return of
 the letters of debt with a sealed receipt; Electors' gulden struck before the letter's date, four gulden per hundred as
 surcharge), new lenders' securities, a possible loan from Godart von Flodrop for a redemption (losunge), and the Vogt of
-Roermond's money. Letter 2: Russebruck and Hucking the rent-master to be at Aachen on Friday evening or Saturday morning
+Roermond's money. Letter 2: Russebruch and Hucking the rent-master to be at Aachen on Friday evening or Saturday morning
 with the money and letters; Krumel to come; the lord's envoy will be there; Heinsberg to be kept safe meanwhile.
 
-**Open.** Letter 1 r18 ("3rude", "sen"), r35 ("gedin"); letter 2 l. 9 ("dame"). The d/b strokes of the transcriptions.
+## Transcription doubts
+- d and b (signs L and I, throughout) - read: d or b by sense (geschriben, bliben, geben, haben, Heinsberg); checked: image, decode, transcription; the two passes separate the two vertical strokes inconsistently; the reviewer checked 12 places on the photographs (r02, r10, r16, r22, r24, r27, r36, v01, v02, letter 2 l. 2, 5, 9); open in general (37 words, strict_count.md).
+- w and m (r24, v02) - read: m (muszen, [?musten]); checked: image, decode, transcription; pass B gives "wmuszen" in r24, both passes "wusten" in v02, where only "musten" makes sense; probable.
+- last sign of Flodrop (v07) - read: [?Flodrop]; checked: image, decode, transcription; unreadable in both passes; the family name Flodorp occurs on fol. 115 of the same file; probable.
+- blotted sign before "=" (letter 2 l. 1) - read: [?rent[m]eister]; checked: image, decode, transcription; pass A {del:?}; probable.
+- end of the address on fol. 120v (in clear) - read: Russeb[ruch]; checked: image, decode (not cipher), transcription; cramped, -ruch or -ruck; fol. 112v writes Russebruch; provisional.
+
+## Remaining gaps
+- Letter 1 r18, first word "3rude" - blocker: too-short; its first sign occurs only here, so the key cannot fix its value ("brude" or "frunde" both fit); retried with the frozen key on 1 Dec 2026.
+- Letter 1 r18 "sen" and r35 "gedin"; letter 2 l. 9 "dame" - blocker: needs-physical-access; the frozen key decodes them, but the letters give no known word ("sin"/"den"? "gedinge"? a name or "dan me"?); the strokes need checking on the original, or by a palaeographer on the photographs, which are private and not in this repository.
+- The 69 words moved from sure to probable on the strict count (37 on the d/b choice alone, 32 where the passes disagree or one stroke was corrected; strict_count.md) - blocker: needs-physical-access; settling them needs a person reading the strokes on the original or the photographs; each reads by sense and none is a hole.
+
+## Escalation
+- [x] siblings: fol. 1-74 and 109-121 of the file photographed and opened; fol. 112v (clear address to Russebruch and Hucking) and fol. 115 (Wilhelm van Flodorp) used.
+- [x] clear-pages: no decipherment on the leaves; the addresses on the backs are in clear; the archivist's summary on fol. 109r gives only "Zwei chiffrirte Schreiben an Johann".
+- [n/a] known-keys: no other key of this sign alphabet is known (catalogue vetting of 3 Nov 2026: DECODE, Tomokiyo, Lasry); the key was recovered from letter 1 itself and decodes both letters in full.
+- [x] print: catalogue vetting (3 Nov 2026) and repository search found no edition, regest or decipherment of the two letters; the regional journals remain to be searched.
+- [x] key-rebuild: the substitution is complete from letter 1 (every sign has a value); the open question is the d/b strokes, a transcription question, not a key one.
+- [x] retry: every unread and probable word retried with the frozen key and regraded on 1 Dec 2026 (strict_count.md); [?musten] corrected.
