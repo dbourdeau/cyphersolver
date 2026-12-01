@@ -228,5 +228,10 @@ rarely keep a letter: the best of those in 8+ ciphers is ba' in 8 of 10. Gold ch
 Method, scores and limits in shapes/README.md.
 
 Review by eye of the shapes (1 Dec 2026, shapes/review_2026-12-01.json): 580 signs in 159 shapes marked as not
-belonging, 17 notes; applied in cluster.py (575 signs taken out). Open for the sign list: 7r.5 S10, 43r.1 S4,
-43r.6 S14, 44r.10 S16 and 103v.2 S9 were marked as the three dots of a word divider, not signs.
+belonging, 17 notes; applied in cluster.py (575 signs taken out). 7r.5 S10, 43r.1 S4, 43r.6 S14,
+44r.10 S16 and 103v.2 S9, marked as the three dots of a word divider, were checked on the crops against each line's
+plaintext (1 Dec 2026): all five are dividers, each a three-dot group at a word boundary (من | مد, جود | فقال,
+رايت | من, انتقاص | كل, من | هذا), four of the same form as the dividers on their line. They lost their letter
+(sign_relabels.json round 5), and the letter each carried went to the unlettered box beside it (adds: 43r.1 l.1 k3 ن,
+43r.6 l.7 k4 د, 44r.10 44v l.1 k3 ت, 103v.2 l.3 k2 ص; 7r.5 l.6 k8 as S12 م, with k9 S12 read off-key as ن as at k0).
+7r.5 S10 is gone from the list (3,985 rows). The shape groups were not retrained; the five were already out of them.

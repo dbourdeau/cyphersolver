@@ -52,5 +52,8 @@ Applied: 575 signs taken out, all 162 decided shapes found again. After it: 251 
 find them. The reviewer separates variants the network joins (dots, extra or missing strokes, a box inside a sign), so
 a next step is to retrain with the review as supervision (marked pairs as negatives).
 
-Five catalogue signs are word-divider dots, not signs (sign list follow-up): 7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16,
-103v.2 S9.
+Five catalogue signs are word-divider dots, not signs: 7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16, 103v.2 S9. Checked
+against the page and the plaintext on 1 Dec 2026 and confirmed: the sign list drops their letter and gives it to the
+unlettered box beside each (sign_relabels.json round 5), and 7r.5 S10 is gone from it. The clusters were not rebuilt:
+the four remaining labels still have the dots' crops in occ.json and stand alone; the next run from crop.py on picks up
+the real signs.
