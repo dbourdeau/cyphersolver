@@ -3,7 +3,10 @@
 Status: read in part. The cipher groups of the mixed letter of 29 July 1791 (view 834 right page and view 835) are read
 in part in one pre-registered measurement: 83 words, 34 sure, 38 probable, 0 restored, 11 unresolved; 86.7 % read by
 sense (sure + probable), 41 % sure. **Partial reading, below the 95 % rule; not solved.** The fully enciphered letter
-of the same day (views 836-840) is in another system and is not read.
+of the same day (views 836-840) is in another system, is not read, and was split off on 1 Dec 2026 to its own folder,
+`targets/armfelt1791b/` (one key, one entry). A Swedish translation of this letter was printed in 1852 (Schinkel and
+Bergman, *Minnen* II, Bilagor no. 26, pp. 328-329); it was found at the write-up on 1 Dec 2026, after the measurement,
+and is compared with the reading below (section "The printed translation").
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 
@@ -62,22 +65,57 @@ blow" destroy for ever the "infernal faction", give the finances a true form and
 never being limited by the Estates, and that the restoration of [138] and [...] Russia come before everything.
 Probably the run-up to the Diet that met at Gävle in January 1792 (context, not checked against the sources).
 
-## The fully enciphered letter of 29 July 1791 (views 836-840): another system, not broken
-Copyist's hand, 3,967 figures, two blind passes (`dudout/frozen/transcription/passA|passB/CT-pass*.txt`), 99.3 %
-agreement, 29 divergences not arbitrated. Statistics:
-- a continuous stream of four-figure blocks in a fixed phase: in each block the 1st figure is never 0, 3 or 6
-  (9 is rare) and the 4th is mostly even; the phase breaks only at transcription divergences;
-- 991 blocks, 569 distinct values;
-- the 1790 code does not apply; homophonic substitution on two figures and on half-blocks, scored with a French model,
-  fails (a synthetic control of the same size is solved at 99.9 %).
-On view 834 left page Armfelt tells the king in Swedish that the cipher that follows must be deciphered by the king
-himself: a personal key. Without its table or a parallel clear text no useful attack is expected.
+## The fully enciphered letter of 29 July 1791 (views 836-840): split off
+Another system (four-figure blocks in a fixed phase, a personal key), not broken. Since 1 Dec 2026 it has its own
+folder, `targets/armfelt1791b/` (one key, one entry; the contributor's transcription passes stay in
+`dudout/frozen/transcription/` here because they are covered by the freeze manifest). Statistics and status are there.
 
-## Prior work checked (30 Nov 2026)
+## Prior work checked (30 Nov 2026; print searched 1 Dec 2026)
 This repository: `catalogue.json`, the lead files under `research/`, pull requests and issues searched for "Armfelt",
-"581329" and "F 508": nothing. Our own folders: only the sweep of 30 Nov 2026 that found the volume. Not checked: printed
-editions (for example E. Tegnér, *Gustaf Mauritz Armfelt*, 1883-1887, and editions of Gustav III's correspondence),
-the Riksarkivet Armfelt papers.
+"581329" and "F 508": nothing. Our own folders: only the sweep of 30 Nov 2026 that found the volume. Not in DECODE as
+far as these searches show (DECODE itself not searched).
+
+Print (1 Dec 2026, at the write-up, after the measurement): E. Tegnér, *Gustaf Mauritz Armfelt* I (Stockholm, 1883),
+p. 425 note *, cites "hans bref till konungen d. 29 Juli 1791 (i chiffer bland Armfelts bref i Gust. MSS, löst och i
+öfversättning tryckt i Schinkels Minnen, II: 328)": the letter in cipher among Armfelt's letters in the Gustavian
+manuscripts, deciphered and printed in translation in Schinkel's *Minnen* II p. 328. That is B. von Schinkel, *Minnen ur
+Sveriges nyare historia*, written and edited by C. W. Bergman, Andra delen (Stockholm, 1852), Bilagor no. 26, pp.
+328-329, "Bref från baron G. A. Armfelt till Gustaf III", undated, in Swedish; the volume's text cites it at p. 483
+note 4 with Håkansson's letter of 2 July 1791 on calling the Estates. Both read from the Internet Archive OCR
+(items gustafmauritzar01tegngoog and minnenursverige00berggoog); the text of no. 26 is copied in
+`print/schinkel1852_bil26_ocr.txt`. Its content is the letter of views 834R-835 run for run (next section), so this is a
+printed decipherment, in translation, of the letter measured here: a prior solution in print, found after the reading
+and not used by it. Who deciphered it, and whether a French decipherment survives in the Gustavian collection, is not
+known here. Not checked: the French original of any decipherment, editions of Gustav III's letters to Armfelt, the
+Riksarkivet Armfelt papers.
+
+## The printed translation compared with the reading (1 Dec 2026, after the measurement)
+A check, not a measurement: the frozen figures above stand. Every probable and unresolved word of `LECTURE-v1.txt`
+against the Swedish of Schinkel and Bergman no. 26. The French words below are inferred from a translation, so they
+give the sense of a group, not its code value.
+
+Probable words (38): 34 have their word in the translation (données gifna, supporter bära, dettes skulder, aussi så,
+banque banken, une en (twice), chose sak, diabolique fanders, yeux ögonen, esprit förståndet, préventions
+förutsättningar, Votre Majesté E. M:t, coup stöt, faction faktionen, infernale infernaliska, assurera försäkra, bonheur
+lycka, tranquillité lugn, pays-ci detta landets, finances finanser, pouvoir makt, limité inskränkas, chicané
+chikaneras, assujetti kufvas, états ständernas, armes vapen, ennemi fiendes, terrasser krossa, rétablissement
+återställande, encore ännu, braver trotsa, soutenir stödja, autorité makt); 2 are rendered together as one word
+(assemblée des états: riksdag); 2 have no counterpart (porté; tout in "avant tout", where the Swedish has only "gå
+förut"). None is contradicted.
+
+Unresolved words (11): 9 get their sense from the translation and 2 do not.
+- name after "par les" (v834R.10): "af partimännen. Frietsky, som är en man af förstånd": the run holds a word for
+  "party men" and a name printed "Frietsky"; at least two words, not one.
+- 9319 (v834R.11): "med beräkning, har sett, att": a verb "seen" (perhaps "voir"); tentative.
+- dé-228-isant (v834R.22): "förstöra": détruisant.
+- 138 (v835.09): "Frankrikes återställande": France.
+- l-435-u and 9370 690 249 171 (v835.09-10): "föreningen med Ryssland": "l'union avec la" Russie.
+- 322 and dé-651-é (v835.12): "med godo eller ondo": "by fair means or foul" (French wording not fixed).
+- 597-677-s (v835.13): "rättigheter": droits.
+- no counterpart: 392 (v834R.04, "Le Successeur de": the print has nothing there) and 677 (v834R.19, "att det skulle
+  blifva en sådan"). The run [615 522] left out of the measure (v834R.22) has no counterpart either.
+
+
 
 ## Transcription doubts
 - 488/482 (v834R.18, first group) - read: 488 (variant 482 à kept as alternative); checked: image, decode, transcription (passes A and B); both variants decode in `mesure-decode-v1.txt`, the word is read `d'[?une]` either way.
@@ -91,14 +129,12 @@ the Riksarkivet Armfelt papers.
 - v835.10 initial 0 in pass B - read: no 0 (a stroke of the f of the line above); checked: image, decode, transcription.
 
 ## Remaining gaps
-- v834-835 cipher runs: 11 unresolved words (392, the name after "par les", 9319, 677, dé-228-isant, 138, l-435-u, 9370 690 249 171, 322, dé-651-é, 597-677-s) and 38 probable values outside the frozen key - blocker: open-codes; the key needs more glossed letters in the same code (other letters of F 508, F 493) and a fresh held-out portion.
-- v836-840 fully enciphered letter, four-figure personal code, not broken - blocker: no-key-material; the table of the Armfelt-Gustav III personal cipher is not known (to look for in the Gustavian collection and the Riksarkivet Armfelt papers).
-- v836-840: 29 divergences between the two blind passes not arbitrated - blocker: no-key-material; to settle only once a key exists.
+- v834-835 cipher runs: 11 unresolved words (392, the name after "par les", 9319, 677, dé-228-isant, 138, l-435-u, 9370 690 249 171, 322, dé-651-é, 597-677-s) and 38 probable values outside the frozen key - blocker: open-codes; not blocked from outside: the printed translation (1 Dec 2026) gives the sense of 9 of the 11 and agrees with 36 of the 38 probables, so the next step is a new key version set from it and from more glossed letters in the same code (other letters of F 508, F 493), tested on a fresh held-out portion. Only 392 and 677 (and the uncounted [615 522]) have no counterpart in the print.
 
 ## Escalation
 - [x] siblings: views 823 and 834-840 of F 508 opened, and F 493 no. 106 (same code) used for the key; the other letters of F 508 are not yet opened page by page (first next step).
 - [x] clear-pages: view 823 p. 3 identified as the contemporary decipherment of p. 2; view 834 left page (Swedish, clear) announces the personal cipher; no decipherment found with views 834-840.
-- [x] known-keys: the Gustavian code of 1790 (F 493 no. 106) tried; it fits views 823 and 834-835, not 836-840.
-- [ ] print: not searched yet (Tegnér's Armfelt biography and editions of Gustav III's correspondence may print the letter of 29 July 1791 in clear).
+- [x] known-keys: the Gustavian code of 1790 (F 493 no. 106) tried; it fits views 823 and 834-835, not 836-840 (now `armfelt1791b`).
+- [x] print: Tegnér, *Gustaf Mauritz Armfelt* I (1883) p. 425 note, points to a Swedish translation of this letter in Schinkel and Bergman, *Minnen* II (1852), Bilagor no. 26, pp. 328-329 (found 1 Dec 2026, after the measurement; `print/schinkel1852_bil26_ocr.txt`); it matches the reading run for run. No French decipherment found in print.
 - [x] key-rebuild: alphabetical bracketing of the 9xxx words and of the 530-880 syllables, fixed in the prereg before the measurement.
-- [n/a] retry: a retry with an extended key would be a new key version, and this held-out portion is spent; it waits for more glossed training letters and a fresh portion.
+- [x] retry: every probable and unresolved word regraded against the printed translation on 1 Dec 2026 (section above): 36 of 38 probables agree, 9 of 11 unresolved get their sense, none contradicted; the frozen figures are not changed. A re-decode with values set from the print would be a new key version, and this held-out portion is spent: it waits for a fresh portion (another letter of F 508 in the same code).
