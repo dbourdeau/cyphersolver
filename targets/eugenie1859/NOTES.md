@@ -191,6 +191,28 @@ folio cropped to the telegram sheet, its decryption with the enciphered parts in
   or assumed) and, as a page image, in `lasry/report/images/key_1.png`. `lasry/report/readable.md` follows the new
   version; the first PDF is kept.
 
+## Proposed sign corrections from blind shape checks (issue #1122): awaiting George Lasry
+
+Brice Dudout (with Claude) checked doubtful signs of this reading on blind shape plates (29 and 30 Nov 2026, issue #1122):
+one sign per question, thumbnail options taken elsewhere in the same hand with no value shown, rule and criteria hashed
+before the thumbnails, three hidden controls per plate, all passed (the plates and hashes are with him, not in the
+repository). **Decision by Daniel Bourdeau, 1 Dec 2026:** the proposals are recorded here as a re-reading log, **awaiting
+George Lasry's yes or no**. George Lasry's own report (`lasry/report/readable.md`) is not edited, and no reading, key,
+count or class here is changed until he answers. Recorded by Claude (AI agent) for Daniel Bourdeau; the shapes were not
+looked at here. Credit, if used: "blind shape check, Brice Dudout, plate eugenie1859-2911 (plate 116) and eugenie1859-3011 (plate 151)".
+
+| place | as transcribed | sign seen (blind) | proposed |
+|---|---|---|---|
+| f. 30r l. 5 | "768" | the last figure is a 3 (plate 151); the 29 Nov proposal "708 = le" (plate 116) is **withdrawn** by Brice Dudout | **703**: not in `lasry_key.csv` (702 la, 704 lai): a key gap |
+| "162z" | 162 + an overwritten figure | the visible final state reads 3 (plate 151; under his pre-written rule this settles nothing) | 1623: not in the key, a key gap |
+| f. 30r l. 4 | "565" (middle figure overwritten) | 555 confirmed | *général*, as read |
+| f. 9r l. 3 | "?51" | 751 confirmed | *main*, as read |
+| f. 9r l. 8 | "485" | as transcribed | a key gap, as recorded |
+
+Effect if accepted: no word is gained; 703 and 1623 are recorded as key gaps. Not settled: the other "z" groups (329z,
+980z, 1047z, 1102z) may be worth a look on the images. Checked here: `lasry_key.csv` has 702 = la, 704 = lai, 708 = le,
+no 703 and no code in the 1620s; 555 = général and 751 = main are there.
+
 ## Remaining gaps
 
 - the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one
