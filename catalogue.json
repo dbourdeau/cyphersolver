@@ -43769,13 +43769,7 @@
    },
    "access": "online",
    "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: Historic Newton record JHA-1809.53, https://historicnewton.catalogaccess.com/archives/10132, Image Viewer in C)",
-   "repository": "newton",
-   "reserved": {
-    "by": "Jacob Houtrouw",
-    "since": "2026-11-14",
-    "until": "2026-11-28",
-    "kind": "claim"
-   }
+   "repository": "newton"
   },
   {
    "id": 1437,
@@ -55045,9 +55039,10 @@
      "edition": "Not searched on the web (search limit); no edition found locally (decode_updates/queue.json, SOLVED_CATALOGUE.md, research READMEs name Dorffler only in this sweep).",
      "literature": "Not searched on the web (search limit) for Swedish literature on Dorffler in Warsaw under Sobieski."
     },
-    "key_check": "No Dorffler key held here or on DECODE; Chifferklaver keys on DECODE (R4282-R4341) are 17th-century Oxenstierna/Bremen, unrelated. Sibling volume 19/102 (lead 1773) is the same hand and cipher style.",
+    "key_check": "Original Dorffler key at Riksarkivet (Chifferklaver vol. 3, III:20; found and transcribed by Mike German, PR #742, 24 Nov 2026, see key_held); none on DECODE (checked 2 Nov 2026); Chifferklaver keys on DECODE (R4282-R4341) are 17th-century Oxenstierna/Bremen, unrelated. Sibling volume 19/102 (lead 1773) is the same hand and cipher style.",
     "duplicates": "known.py on 'Diplomatica Polonica' and Dorffler: only this sweep's candidates rows (19/100 and 19/102 are two volumes, different years, not duplicates); no catalogue entry.",
-    "verdict": "open"
+    "verdict": "open",
+    "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Tested by him on 19/100-103 (held-out half 75.8% against 73.9% for TABLE-C04 + fills); his figures, not checked here."
    },
    "access": "online",
    "repository": "riksarkivet"
@@ -55114,9 +55109,10 @@
      "edition": "Not searched on the web (search limit); nothing found locally.",
      "literature": "Not searched on the web (search limit); nothing in local research READMEs, targets NOTES or SOLVED_CATALOGUE beyond this sweep."
     },
-    "key_check": "No Dorffler key held here or on DECODE; the clear German context around each numeric run gives cribs; sibling 19/100 (lead 1772) is the same cipher style. Chifferklaver keys on DECODE do not apply (17th-century, other correspondents).",
+    "key_check": "Original Dorffler key at Riksarkivet (Chifferklaver vol. 3, III:20; found and transcribed by Mike German, PR #742, 24 Nov 2026, see key_held); none on DECODE (checked 2 Nov 2026); the clear German context around each numeric run gives cribs; sibling 19/100 (lead 1772) is the same cipher style. Chifferklaver keys on DECODE do not apply (17th-century, other correspondents).",
     "duplicates": "known.py on 'Diplomatica Polonica' and Dorffler: only this sweep's candidates rows; separate volume from lead 1772; no catalogue entry.",
-    "verdict": "open"
+    "verdict": "open",
+    "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Tested by him on 19/100-103 (held-out half 75.8% against 73.9% for TABLE-C04 + fills); his figures, not checked here."
    },
    "access": "online",
    "repository": "riksarkivet"
@@ -90516,13 +90512,7 @@
     "verdict": "open",
     "key_in_volume": "Same filza: MAP XI 691-694 (Gonzaga to Cosimo, 31 Dec 1439) is in the same sign set with a contemporary interlinear decipherment; key not yet rebuilt or tested."
    },
-   "repository": "asf",
-   "reserved": {
-    "by": "Jacob Houtrouw",
-    "since": "2026-11-21",
-    "until": "2026-12-05",
-    "kind": "claim"
-   }
+   "repository": "asf"
   },
   {
    "id": 2948,
