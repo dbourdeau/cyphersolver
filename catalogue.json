@@ -14356,7 +14356,7 @@
    "prior_art": "open (checked 26 Oct 2026: known.py, quick web search).",
    "ark": "",
    "scored": "sweep",
-   "as_of": "2026-10-27",
+   "as_of": "2026-11-30",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: ...se verschlüsselt'; 113/9 (Johann of Hesse-Braubach 1642-43) digitised Finding aid as quoted. Key 'Alphabete und Chiffren einer Ge...)",
    "frame_check": {
@@ -14388,7 +14388,9 @@
     "duplicates": "known.py: no duplicate among the 17 shelfmarks; they are separate files.",
     "verdict": "open"
    },
-   "repository": "hstad"
+   "repository": "hstad",
+   "known": "D 4 Nr. 113/9 (Johann of Hesse-Braubach to the Darmstadt councillors, Nov 1643), Bl. 2 and Bl. 5: cipher words in letter, digit and symbol groups with clear words written between the lines over them (e.g. 'reiß', 'Darmstatt', 'condition'), so these letters are deciphered on the leaf, at least in part. Seen 30 Nov 2026 in the lead-harness gold test (research/harness/gold/run_2026-11-30/, stages/leaf/8.json; crop checked by the main session). The entry's vetting saw only image 16 (bare two-digit groups, letter of 18 Nov 1643).",
+   "open": "The 16 other files (E 8 A 113/4 ... 240/2; D 4 7/6 ... 23/4), not digitised; image 16 of D 4 113/9 (bare numeric groups); whether every group of Bl. 2 and 5 is glossed (not checked); key D 4 Nr. 141/2 and Auflösungen D 4 Nr. 239/1, not digitised."
   },
   {
    "id": 570,
@@ -16907,75 +16909,6 @@
     "date": "2026-11-02",
     "by": "claude frame check p01"
    },
-   "repository": "ags"
-  },
-  {
-   "id": 625,
-   "counted": true,
-   "year": 1500,
-   "date": "undated (late 15th / early 16th c.)",
-   "title": "Document in cipher with an English cover, not deciphered (Patronato Real, England papers)",
-   "correspondents": "unknown (Anglo-Spanish correspondence of the Puebla period)",
-   "place": "England (probably)",
-   "language": "unknown",
-   "region": "England",
-   "period": "1497-1559",
-   "shelfmark": "AGS, Patronato Real, LEG,54,DOC.13 (PARES 2208053; probably Paz, Catalogo V, no. 4715, English cover not seen)",
-   "folio_note": "2 hoj. fol., in poor condition",
-   "cls": "B",
-   "status": "Paz, Catálogo V Patronato Real (1912) no. 4715: \"Documento en cifra con sobre inglés. S. f. Ni descifrado. 2 hoj. fol., en mal estado de conservación.\" No. 4716 is Catherine, Princess of Wales, to Dr Puebla. catalogue.json already has three PTR leg. 52 Puebla-code items; this one's PARES DOC number is unknown, so it may coincide with one of them: check before merging. 28 Oct 2026: Brice Dudout's PARES sweep proposes PTR,LEG,54,13 (PARES 2208053, \"Documento en cifra\") as this document, very probably; the mapping is his and is not confirmed here (images not seen).",
-   "why": "An undeciphered Anglo-Spanish cipher of the Henry VII / Catherine of Aragon years; Puebla's Roman-numeral code (key PTR leg. 52 doc. 33) is the first key to try.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "Scored from the printed-catalogue description during the Oct 2026 PARES (AGS) sweep (research/pares_ags/); not viewed",
-   "verify": "Confirm PARES 2208053 = Paz no. 4715 (leaf count, condition note, English cover); then view the images and try Puebla's code.",
-   "links": [
-    {
-     "label": "Paz, Catálogo V (1912), Google Books",
-     "href": "https://books.google.com/books?id=V0hQAQAAMAAJ&pg=PT2&q=cifra"
-    },
-    {
-     "label": "PARES 2208053 (PTR,LEG,54,13), proposed match",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2208053"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "PARES (AGS) sweep",
-   "prior_art": "open as far as checked (27 Oct 2026: Paz says not deciphered; web, Tomokiyo and Bergenroth 1868 Supplement: nothing; CSP Spain i not grepped). Paz places it in the undated England run (nos. ~4670-4747) next to Catherine, Princess of Wales, to Puebla (4716-4717). Folder targets/ptr4715, blocked on PARES 429.",
-   "ark": "",
-   "scored": "sweep",
-   "frame_check": {
-    "result": "confirmed",
-    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2208053",
-    "frame": "image 1 (43R), PTR,LEG,54,13",
-    "saw": "Image 1 (folio 43R, old mark T.C.Y.5): dense full page of about 38 lines of stroke-and-symbol cipher, heavy show-through from the verso, no clear words, no decipherment on the page. 4 images (43R-44V); only image 1 viewed (image 3 fetched, not viewed), so the English cover was not seen.",
-    "note": "PARES title is Documento en cifra, PTR,LEG,54,13: the cipher matches the Paz no. 4715 description (cipher document, 2 leaves); the English cover not seen here, so the mapping is plausible, not proven.",
-    "date": "2026-11-02",
-    "by": "claude frame check p01"
-   },
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L03",
-    "seen": {
-     "kind": "scan",
-     "where": "AGS PTR,LEG,54,13 = PARES 2208053, images 1-4 (43R, 43V, 44R, 44V) fetched via the PARES recipe from the Spanish exit on 2 Nov 2026 (3 s pause, no 429) and viewed as a strip at about 1000 px per page.",
-     "extent": "Two full pages of about 38 dense lines each (43R/43V) plus 12 lines and a block of loose signs at the foot of 44R; 44V is a docket page with the old mark T.c.Y.5 and a modern pencil note; heavy show-through; poor condition.",
-     "cipher": "Dense stroke and numeral cipher in a Spanish chancery hand with a short tail of separate symbols; no clear words and no decipherment. The English cover named by Paz no. 4715 (sobre ingles) was not seen on any of the four images, so the mapping of this document to Paz 4715 (Dudout proposal) is plausible, not confirmed."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE (known.py PTR,LEG,54 and Paz 4715: only the CATALOGUE.md rows and targets/ptr4715 notes).",
-     "tomokiyo": "Tomokiyo cryptiana spanish.htm lists the Puebla code only; no entry for Paz 4715 (checked via the entry notes and a 2 Nov 2026 search).",
-     "lasry": "No Lasry reading of this item found.",
-     "edition": "Paz, Catalogo V Patronato Real (1912) no. 4715: Documento en cifra con sobre ingles, Ni descifrado; Bergenroth CSP Spain not grepped for it; 1868 Supplement starts in 1498.",
-     "literature": "targets/ptr4715 (blocked on PARES 429 until now) holds only the Paz entry; nothing published on the cipher."
-    },
-    "key_check": "Puebla Great Roman Numeral code (key AGS PTR leg. 52 doc. 33) is the first key to try but was not applied here; at the size of these images a numeral-by-numeral comparison was not made, so no key is ruled out.",
-    "duplicates": "known.py PTR,LEG,54: catalogue 615-618 are PTR leg. 52 and the 1506 Puebla letters (PTR 54 doc. 78), not doc. 13; the candidate does not coincide with them.",
-    "verdict": "open"
-   },
-   "access": "online",
-   "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: AGS PTR,LEG,54,13 = PARES 2208053, images 1-4 (43R, 43V, 44R, 44V) fetched via the PARES recipe from the Spani)",
    "repository": "ags"
   },
   {
