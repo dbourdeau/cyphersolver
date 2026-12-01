@@ -60,7 +60,7 @@
    "used": false
   },
   "key_order": "not applicable",
-  "notes": "The rule is the contributor's, applied unchanged here. Mauborgne's own method statement (the second sealed envelope) is lost, so it is not known that this was his rule or that 'It' replaces 'Field fortification' in his key; the edit is a contributor choice that makes the two paragraphs 499 letters, the length of the message. The message stops where the key runs out. Altifina's index of coincidence 4.30% (here 0.043) fits a polyalphabetic cipher."
+  "notes": "The rule is the contributor's, applied unchanged here. Mauborgne's own method statement (the second sealed envelope) is lost, so it is not known that this was his rule but the 'It' in place of 'Field fortification' is forced by the ciphertext, not chosen: with 'It', 210 of the 214 positions from 286 to 499 fit the rule, with 'Field fortification' 18 (checked 1 Dec 2026); so altered, the two paragraphs are 499 letters, the length of the message. The message stops where the key runs out. Altifina's index of coincidence 4.30% (here 0.043) fits a polyalphabetic cipher."
  },
  "conditions": {
   "prior_solution": {
@@ -73,7 +73,7 @@
    "transcription"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Jacob Houtrouw directed the work, approved a test plan the AI model drafted, and checked the result on his own machine; the AI model proposed the odd-shift structure and found the key text and the plaintext in a search over candidate texts. Order of events by his record only (see the steps).",
+  "human_role": "Credit as the contributor asked for it: \"Jacob Houtrouw: direction, test design and verification. Claude Fable 5.2 (Anthropic): method and solution.\" The model proposed the odd-shift structure, drafted the test plan and found the key text and the plaintext in a search over candidate texts; Jacob Houtrouw directed the work, approved the test plan and checked the result on his own machine. Order of events by his record only (see the steps).",
   "models": [
    "Claude Fable 5.2 (Anthropic), working at the contributor's direction (named in his issue #487)"
   ],
@@ -166,6 +166,12 @@
    "kind": "reading",
    "what": "Strict count on the words: 97 words, 89 come out of the key uncorrected (91.8%), 8 words each carry one letter read from the sense (endeavors, operations, Thus, penetrated, of, civilians, the, dispatches); the two spelling differences are not holes. Under the 95% bar: read in part. The ten slips are not explained: four are not producible by any key letter (a slip in the cipher letter), the other four may be slips in the printed text, a copyist or the key text.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "The 'It' in the key text checked (the contributor's point 2, issue #487, 12 Nov 2026): the key letters at positions 286-287 are 'IT'; from 286 to 499, 210 of the 214 letters fit the rule c = p - (2(k mod 13)+1) mod 26 with key.txt as it stands (211 with the American spelling at 457), and 18 with 'Field fortification' put in place of 'It'. The substitution is forced by the ciphertext, not a contributor choice; the record is corrected. Credit line changed to the wording the contributor asked for.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -196,7 +202,7 @@
    {
     "who": "houtrouw",
     "role": "new cipher with solution",
-    "note": "key text (Engineer Field Manual Part V p. 357, with 'It' for 'Field fortification') and plaintext (Hague IV Art. 29), found with an AI model working at his direction; strings, audit script and screenshots sent in issue #487; may be named publicly",
+    "note": "credit as he asked for it (issue #487, 12 and 14 Nov 2026): \"Jacob Houtrouw: direction, test design and verification. Claude Fable 5.2 (Anthropic): method and solution.\" Key text (Engineer Field Manual Part V p. 357, with 'It' for 'Field fortification') and plaintext (Hague IV Art. 29); strings, audit script and screenshots sent in issue #487; may be named publicly",
     "date": "2026-11-11",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/487",
     "published": true

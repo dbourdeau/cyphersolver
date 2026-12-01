@@ -1,6 +1,18 @@
 # BnF Espagnol 318 no. 94: the viceroy of Sicily to Ferdinand, Messina, 27 April 1503 — alphabet recovered ciphertext-only and code partly read by Michael Brackx
 
 Status: in progress (contributed reading, about 90 code groups open; the decrypt needs a line-by-line check against the scans)
+**1 Dec 2026, an earlier reading (prior work, found after ours).** Paolo Rosson (GitHub `pangoleen`) published a reading
+of no. 94 online before Brackx's: [`pangoleen/cipher-readings`, `espagnol-318/README.md`](https://github.com/pangoleen/cipher-readings/blob/main/espagnol-318/README.md), status
+line "4 October 2026" (the README's own date; the repository's commit history was not checked here), listed by Tomokiyo
+in the Espagnol 318 section of his unsolved list (the repository's snapshot of that list predates it). He reported it in
+issue #62 on 23 Oct 2026, after the issue closed. By his README (read here 1 Dec 2026): the sign alphabet rebuilt from the
+letter, done by a model, not checked by a palaeographer, 44 signs for 20 letters, 36 of 100 code words given a value (570
+of 677 code-word tokens), the Gran cifra sharing a few code words (raz = que, muy = de) but not its sign alphabet. Brackx's
+work (21 Oct 2026) and his are independent by both their accounts; neither was used for the other, and the entry here was
+written (21-22 Oct 2026) without knowing of it. So Brackx's is not the first reading: Rosson's came first. Rosson also
+names the writer as **Juan de Lanuza**, viceroy of Sicily, and places the original key, the "Cifra del visorrey", at the
+Real Academia de la Historia, 9/15 ff. 1-6 (not online, not seen by him), and a probable cover letter, Lanuza to Almazán,
+Messina, 26 April 1503 (RAH, Salazar A-11, f. 373). These are his findings, not checked here.
 **22 Oct 2026, reading audit** (George Lasry's test): the repository holds only Brackx's sign transcription; his provisional decryption (issue #62) has holes in most sentences around about 90 open code groups. No. 94 is *decoded, not read*: class read in part -> not read, method -> not solved, fraction_read 0.929 -> 0. The ciphertext-only recovery of the alphabet stands.
 **23 Oct 2026, re-read (b27):** Brackx's decipherment and reading copied into the folder ([`texts/no94_decryption.md`](texts/no94_decryption.md), [`texts/no94_partial_reading.md`](texts/no94_partial_reading.md), log [`texts/no94_reread_log.md`](texts/no94_reread_log.md)): 0.157 clean (13/83), explicit holes 0.253, so it stays *decoded, not read*. **Bergenroth's Gran cifra list is not lost**: Arturo Quirantes published a photocopy of BNE MSS 20.211/52 and a transcription in Feb 2018 (the pages were in `targets/esp318/lit/quirantes*.html`); about 75 groups read off it into [`texts/bergenroth_gran_cifra_codes.tsv`](texts/bergenroth_gran_cifra_codes.tsv). Tested (`research/reading_audit/b27_esp94_berg.py`): of 12 firm no. 94 readings with a Bergenroth counterpart, only `mny`/`muy` = de agrees; que, se, en, la, no, los, lo, como, por, su, gente all differ. No. 94 is in another code of the same shape (the "Cifra del visorrey"?). For no. 93 the list is directly useful: `luq` = capitán is on it.
 
@@ -110,6 +122,8 @@ What the issue raised, and what was checked here (`check94.py`):
 
 - about 90 code groups, 154 of 623 code-group tokens, mostly once or twice - blocker: no-key-material; two-part code, no alphabetical bracket; Bergenroth's Gran cifra list (BNE MSS 20.211/52, read 23 Oct 2026 from Quirantes's photocopy) is a different code (1 of 12 firm readings agrees); the 'Cifra del visorrey' (BRAH 9/15 ff. 1-6) is not online
 - 14 tentative code readings (93 tokens) - blocker: no-key-material; one or two contexts each
+- Rosson's key and code-word table (pangoleen/cipher-readings, 4 Oct 2026: 44 signs, 36 code words) not yet compared with Brackx's, sign by sign and group by group; open groups in one may be read in the other - blocker: none; Rosson offered the comparison in issue #62 (23 Oct 2026), not yet done
+- the original key, "Cifra del visorrey", RAH 9/15 ff. 1-6 (located by Rosson; Galende Díaz's file) - blocker: needs-physical-access; not online
 - spelled-out stretches that do not parse (about a fifth of the letter-sign text) - blocker: not-attempted; single misread glyphs in a transcription by eye; a third of the ß/thorn/B glyphs not cropped and checked; sign K unstable. Not re-checked in b27: the code holes alone keep about every second sentence open
 - ~~no. 94 decryption not in the folder~~ closed 23 Oct 2026: texts/no94_decryption.md, texts/no94_partial_reading.md (0.157 clean)
 
@@ -118,7 +132,7 @@ What the issue raised, and what was checked here (`check94.py`):
 - [x] siblings: all thirteen cipher folios of Espagnol 318 opened; no decipherment of no. 94; no. 93 is a different code (see Review 5)
 - [x] clear-pages: the clear islands of no. 94 itself are the context Brackx read the code from; no clear copy
 - [x] known-keys: Escrivà no. 1 and the Cifra general excluded by code initials; Bergenroth's Gran cifra list read from Quirantes's 2018 photocopy (23 Oct 2026): agrees only on mny/muy = de, 11 firm readings differ, so not this code
-- [x] print: Parisi 2004 and 2020, Galende Díaz 1994, Tomokiyo, Quirantes 2018: nothing on no. 94
+- [x] print: Parisi 2004 and 2020, Galende Díaz 1994, Tomokiyo, Quirantes 2018: nothing on no. 94 in print; online, Paolo Rosson's reading of 4 Oct 2026 (pangoleen/cipher-readings, listed by Tomokiyo), found 23 Oct 2026 after Brackx's, see the top of these notes
 - [x] key-rebuild: Brackx's ciphertext-only anneal and class splitting; reproduced here from random starts (Review 3)
 - [x] retry: Brackx ran three rounds over the code groups with the improving key (round 3 moved `mys` from la to en and `mnb` to la, revised `nyb` from assí to lo, withdrew `mos` = fueron) and cropped the suspect sign classes from the scans (254 + 149 occurrences, a third of the ß/thorn/B missed) and re-solved the split classes from scratch; the open groups were retried in each round. Still to do, not blocked: re-transcribe the non-parsing stretches against the scans with the final key
 
