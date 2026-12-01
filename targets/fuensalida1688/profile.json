@@ -193,6 +193,12 @@
    "kind": "reading",
    "what": "25 Nov 1688 read with K5 (exploratory): 62 words, 54 sure, 8 probable; with K4: 95.2%.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Integration of PR #748 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 Dec 2026): the 25 Nov 1688 reading read as sentences by the reviewer and graded B (reading_review); the Codex review run by the contributor and the contributor's own review of the 1690 decoding kept as author notes; the first header line of K5.tsv corrected to name the as-filed hash 1097b049... (rows unchanged; new SHA-256 05e472da7fb5...). Counts unchanged: 54 of 62 sure (0.871).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -280,10 +286,13 @@
     "read_share": 0.871,
     "reading_review": {
      "grade": "B",
-     "by": "Codex (independent text review)",
-     "date": "2026-11-29",
-     "note": "Read the filed K5 Spanish alongside the English version. It forms an order to keep the King informed after the French sacked some Swiss places, with the letter from the Prince-Abbot to Casati as context. The probable forms affect the details. The image and held-out files were unavailable for this review."
-    }
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-01",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences against c62_25nov1688_en.md: one coherent sentence (the King approves Fuensalida's handling of the Prince-Abbot of Saint Gall's letter to Count Casati on the French seizing and sacking Swiss places, and asks to be kept informed), agreeing with the archivist's 'lugares esguizaros'. 54 sure of 62 words; the 8 probable words are marked in place. B: three words (Abad, escrivio, apruebo) rest on the arbitrated ip/ap against is/as shapes, not yet checked on image 62; the key is not validated; images not seen by the reviewer."
+    },
+    "note": "Author note (the contributor's model review, not the reviewer's; moved here 1 Dec 2026): grade B by Codex (independent text review), 2026-11-29: Read the filed K5 Spanish alongside the English version. It forms an order to keep the King informed after the French sacked some Swiss places, with the letter from the Prince-Abbot to Casati as context. The probable forms affect the details. The image and held-out files were unavailable for this review."
    },
    {
     "doc": "d145-1690-11-30",
@@ -299,12 +308,7 @@
     "state": "decoded, not read",
     "read_share": 0.809,
     "summary": "On the order of battle of the armies, the Duke of Savoy, Prince Eugene and a question of precedence ('la derecha').",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Opus 5.5), contributor's own",
-     "date": "2026-11-17",
-     "note": "Decoding only; 29 words unread; lines 5-6 not yet sentences."
-    }
+    "note": "Author note (the contributor's own review, moved here 1 Dec 2026; the entry is decoded, not read): grade B by Claude (Opus 5.5), contributor's own, 2026-11-17: Decoding only; 29 words unread; lines 5-6 not yet sentences."
    },
    {
     "doc": "d141-1690-11-09",
