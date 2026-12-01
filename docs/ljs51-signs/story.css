@@ -1,0 +1,17 @@
+.story { max-width:1000px; padding:28px 0 42px; }
+.story section { margin-bottom:38px; }
+.story h2 { font-size:clamp(1.6rem,3vw,2.2rem); margin:1.2em 0 .4em; border-bottom:1px solid var(--line); padding-bottom:.2em; }
+.story h3 { font-size:1.25rem; margin:1.4em 0 .4em; }
+.story p { max-width:75ch; }
+.story blockquote { font:1.7rem/1.6 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif; margin:.6em 0 .2em; color:var(--red); }
+.story .tr { font-style:italic; color:var(--muted); margin-top:0; }
+[lang="ar"] { font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif; }
+.strip { display:flex; flex-wrap:wrap; gap:8px; margin:.6em 0 1em; }
+.g { display:flex; flex-direction:column; align-items:center; width:84px; padding:6px 4px 4px; border:1px solid var(--line); border-radius:6px; background:#fff; text-decoration:none; color:var(--ink); }
+.g:hover { outline:2px solid var(--red); }
+.g i { display:block; width:64px; height:64px; background-repeat:no-repeat; background-size:1024px auto; }
+.g b { font:1.5rem/1.2 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif; color:var(--red); font-weight:normal; }
+.g small { font-size:.7rem; color:var(--muted); text-align:center; line-height:1.2; }
+.pair { display:flex; gap:2px; padding:3px; border:1px dashed var(--line); border-radius:8px; }
+.about { font-size:.92rem; color:var(--muted); }
+footer { padding:20px 0 40px; font-size:.85rem; border-top:1px solid var(--line); }
