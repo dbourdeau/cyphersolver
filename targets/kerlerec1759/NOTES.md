@@ -333,11 +333,30 @@ held-out pages (96.0%; 200 shuffled keys, at most 17.8%). To rebuild and re-run 
 `scripts/compare_a_with_pusch.py --pusch <your_table.tsv>` gives the check of the clerks' basis (a) values against his
 table (213 of 257 equal with our copy). Do not commit the table, the merged key or any extracted text of the article.
 
+## Gutter restorations counted as holes (Andrew Beling, 15 Nov 2026, PR #655 thread)
+
+[Contributor's report; the figures are not re-measured here.] After PR #655 was merged, Andrew Beling (with AI agents)
+wrote on the thread (https://github.com/dbourdeau/cyphersolver/pull/655, comment of 15 Nov 2026) that nine words of
+the readings are restorations: each joins letters decoded on two lines across groups lost in the gutter (no. 206
+f. 81v; *moment*, no. 215 f. 111v), the missing piece supplied by sense: sévè[re]s, long[u]es, [pas]ser, mili[t]aire,
+éparg[ne]r, [m]oi, pruden[te], cet[te], [mo]ment. For *longues* and *passer* the digits visible at the line end (25...,
+20) fit the supplied groups (258 u, 20 pas), but neither group is whole. A tenth, chif[f]re (no. 206 l. 4-5), is joined
+the same way. Bracketed and counted as holes on the integration base, he gives: no. 206 271 of 295 (91.9 %; 270 with
+*chiffre*), no. 207 100 of 103 (unchanged), no. 215 178 of 187 (95.2 %). The reading files were not changed by him.
+
+Checked here (1 Dec 2026), files only: `reading_fr_206.txt` prints *longues*, *passer*, *épargner*, *moi*, *cette* and
+*chiffre* without brackets, so these restorations are counted as read in the strict count of record (no. 206 279 of
+295 after 591, no. 215 179 of 187). Not changed here: `reading_fr_*.txt`, `readings/*.md`, `reading_measurements.json`
+and the profile shares stay as they are; bracketing the ten restorations and re-measuring is left to the maintainer and
+the contributor (proposed share change: 206 279 -> 271 or 270, 215 179 -> 178; total 558 -> 549 or 548 of 585).
+
 ## Remaining gaps
 
 - Groups lost in the binding gutter at the line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7) - blocker:
   needs-physical-access; no second copy in C13A 41-42; the Library of Congress microfilm (Louisiana Colonial Records
-  Project, reel 48) or the leaves themselves would restore them.
+  Project, reel 48) or the leaves themselves would restore them. Ten words bridging these losses are restored by sense
+  and still printed unbracketed in the readings (Andrew Beling, 15 Nov 2026; section above); bracketing them lowers
+  no. 206 to 271 (or 270) of 295 and no. 215 to 178 of 187.
 - Codes 107 and 209 in no. 206 have no value in the clerks' pairs of twelve glossed despatches or in Pusch's table -
   blocker: open-codes; context suggests *surpris* and *ô(ter)* (`readings/DOUBTS.md`); left as holes. (591 was settled
   in the follow-up: *autorité*.)
