@@ -4,7 +4,7 @@
 <meta name="description" content="Girolamo Ghinucci, Bishop of Worcester, to Cardinal Wolsey, duplicate of 22 July 1527 (BL Cotton MS Vespasian C IV f. 363, DECODE R8613), listed in Letters and Papers as undeciphered." data-full="Girolamo Ghinucci, Bishop of Worcester, to Cardinal Wolsey, duplicate of 22 July 1527 (BL Cotton MS Vespasian C IV f. 363, DECODE R8613), listed in Letters and Papers as undeciphered. Its syllabic cipher, consonant signs with superscript digits, was recovered from three sibling letters whose decipherments are in print or interlined, and 797 of its 814 cipher signs (97.9%) now give Latin.">
 <link rel="stylesheet" href="style.css?v=18cbf6a4">
 <meta name="date" content="2026-10-09">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-01">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -56,7 +56,7 @@
 <div class="parties"><figure class="party sender"><img src="portrait_girolamo-ghinucci.jpg" width="192" height="192" decoding="async" alt="Girolamo Ghinucci" title="Girolamo Ghinucci: Engraved portrait with his arms as cardinal (created 1535). Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Girolamo Ghinucci</figcaption></figure><span class="arrow" aria-hidden="true">&rarr;</span><figure class="party recipient"><img src="portrait_cardinal-wolsey.jpg" width="192" height="192" decoding="async" alt="Cardinal Wolsey" title="Cardinal Wolsey: Portrait by an unknown artist, 1590s. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Cardinal Wolsey</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">Henry VIII&rsquo;s envoy at Charles V&rsquo;s court reports the Imperial wish to part England from France, in a cipher with no known decipherment, on the letter or in print; the key was rebuilt from three of his other letters whose decipherments survive.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-09">9 October 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-09">9 October 2026</time> &middot; updated <time datetime="2026-12-01">1 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#extpt" title="key recovered based on plaintext from external sources">key from external plaintext</a> &middot; Extent: complete &middot; <a href="atlas.html#slug=ghinucci1527">On the map</a></p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#tomokiyo">Satoshi Tomokiyo</a> (key or decipherment used) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used) &middot; <a href="contributors.html#brewer">J. S. Brewer</a> (key or decipherment used)</p><!-- /credits -->
 <div class="seal solved" aria-hidden="true"><span class="long">external plaintext</span></div>
@@ -256,56 +256,58 @@ V18 L2 q+ d+ o7 z1 q3 17 C u7 y8 d+</pre></details>
 # (built from R8589 + L&amp;P 5282, R8590 interlinear, R8476 + St.P. VI, and this letter&#x27;s own context).
 # Clear text in plain type; deciphered text in &lt;angle brackets&gt;; [..n] = n cipher tokens not read;
 # (?) = doubtful word. Spelling as enciphered (e for ae; the cipher often drops a doubled consonant).
+# [x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none: a doubled consonant
+# restored, a code word&#x27;s case ending, a correction (python docs/_replay.py ghinucci1527 lists each against the key).
 # Code words recovered: L8 Regiam Majestatem, K5 Regem Gallorum, n2 Caesar, y6 Pontificem, d4 Galli,
 # 313 pace (from context), c7 Anglicana (from context + L&amp;P), b; fili-.
 # Line breaks follow the MS. Token count: 814 cipher tokens (r8613_cipher.txt); unread 17 (2.1%; image pass of 9 Oct settled P1 l4 &quot;pinguiores eis&quot; and P1 l6-7 &quot;spes nutriret&quot;).
 
 P1
 1  &lt;Cesarei&gt; videntur potissime &lt;[..1] habere cupere, ho[..2]&gt; curare et aliqua-
-2  liter sperare ut aliquibus mediis &lt;Regiam Majestatem ad se trahant&gt; ut saltem &lt;a Rege Gallorum&gt;
+2  liter sperare ut aliquibus mediis &lt;Regiam Majestatem ad se trahant&gt; ut saltem &lt;a Reg[e] Gallorum&gt;
 3  &lt;separent; et donec&gt; hoc sperare posse sibi persuaserit, &lt;credo
 4  eos nil minus&gt; cogitare quam &lt;de pace&gt;. Et si &lt;pinguiores eis&gt;
 5  offerret &lt;conditiones&gt;, quamvis ad honestatem quandam &lt;verbis dicant se ni-
-6  l aliud cupere&gt;. Bene credo quod nisi &lt;hec eos spes nutri-
-7  ret, oblatis eis [..1] pinguioribus conditionibus&gt;, satis
-8  sperari posset &lt;[..3] ad [pacem?] venirent&gt;. Et multo plus iudicio meo spe-
-9  rari posset nisi &lt;pro certo tenerent amicitiam et unio-
-10 nem inter Regiam Majestatem (et) Regem Gallorum non diu duraturam&gt;.
+6  l al[iu]d cupere&gt;. Bene credo quod nisi &lt;hec eos spe[s] nutri-
+7  ret, oblatis ei[s] [..1] pingui[o]ribus conditionibus&gt;, satis
+8  sperari posset &lt;[..3] [ad] [pacem?] venirent&gt;. Et multo plus iudicio meo spe-
+9  rari posset nisi &lt;pro certo tenerent amicitiam et uni[o]-
+10 nem inter Regiam Majestate[m] (et) Regem Gallorum non diu duraturam&gt;.
 11 &lt;Galli&gt; videntur multum, &lt;si non nimis, cupere [..1]&gt;. Conatusque quantum
-12 possunt dum &lt;cum consiliariis Caesaris&gt; conveniunt, ut divisum habent sermo-
-13 nem(?), ut aliquam &lt;ansam dimittatur(?) qua&gt; possint ipsi &lt;aut nos&gt; semper
-14 &lt;ad colloquia redire; saepeque apud nos&gt; instant ut parti-
-15 culariter super hoc &lt;apud consiliarios Caesaris&gt; tamquam ex Nobis &lt;ins-
+12 possunt dum &lt;cum consiliariis Caesar[is]&gt; conveniunt, ut divisum habent sermo-
+13 nem(?), ut aliquam &lt;ansa[m] dimi[t]tatur(?) qua&gt; possint ipsi &lt;aut nos&gt; semper
+14 &lt;[a]d co[l]loquia redire; s[a]epeque apud nos&gt; instant ut parti-
+15 culariter super hoc &lt;ap[u]d cons[il]iario[s] Caesar[is]&gt; tamquam ex Nobis &lt;ins-
 16 temus&gt;, ostendentes satis aperte &lt;cupere se&gt; magnopere &lt;ut tracta-
 17 tus&gt; omnino &lt;non excludatur&gt;. Ex hoc &lt;nimio de-
 18 siderio&gt; credo causam quod &lt;per Avemariam&gt; diebus pre-
-19 teritis &lt;tres milliones obtulisse Caesar&gt; Nobis dixit,
+19 teritis &lt;tres mi[l]liones obtuli[s]se Caesar&gt; Nobis dixit,
 20 si modo id verum sit. Ego quidem parum huic rei fidei adhibui donec &lt;Ta-
 21 rbensis&gt;, volens hoc purgare, id iudicio meo magis approbavit:
 22 nuncium .N. &lt;fratre in domo sua [invento], voluit&gt; ipsumque coram Nobis dicere
 
 P2
 1  quod circa hoc mandatum fuerat. &lt;Ipse autem&gt; non incipiens, ut mihi
-2  visum fuit, a principio sed a fine &lt;sue commissionis, dixit
-3  de Lautrec in discessu ipsius fratris&gt;
-4  sibi dixisse quod non erat &lt;parcendum pro liberatione fi-
-5  liorum, et quod offerret et usque ad millionem&gt;. Cum autem,
-6  quas audivi, numquam antea fuisset &lt;oblatum minus millione&gt;, sed
-7  bene &lt;[..1] satis plus&gt; nullo modo videtur verisimile quod &lt;de uno&gt; tantum &lt;millione
-8  Lautrec&gt; ageret, sed potius &lt;de millione&gt; ultra id &lt;obla-
-9  ta&gt;, quod etiam satis videtur approbari quod eo tempore non tamen forsan &lt;sibi de Regia Majestate&gt;
+2  visum fuit, a principio sed a fine &lt;sue co[m]mi[s]sionis, d[ix]i[t]
+3  [d]e Lautrec in disce[s]su ipsius fratri[s]&gt;
+4  sibi dixisse quod non erat &lt;parcendum pro liberatione [f]i-
+5  [li]orum, et quod off[err]et et usque ad mi[l]lionem&gt;. Cum autem,
+6  quas audivi, numquam antea fuisset &lt;oblatum minus mi[l]lione&gt;, sed
+7  bene &lt;[..1] satis plus&gt; nullo modo videtur verisimile quod &lt;de uno&gt; tantum &lt;mi[l]lion[e]
+8  Lautre[c]&gt; ageret, sed potius &lt;de mi[l]lione&gt; ultra id &lt;ob[la]-
+9  [t]a&gt;, quod etiam satis videtur approbari quod eo tempore non tamen forsan &lt;sibi de Regi[a] Majestat[e]&gt;
 10 pollicebantur. Videtur etiam satis verisimilitudinis rei dari quod Nobis innuit &lt;Caesar&gt;,
 11 videlicet fuisse petitam &lt;longam dilationem&gt; ad illos &lt;t-
-12 res milliones solvendos, solutionemque&gt; dividendam
-13 in plures &lt;[..1] pagas&gt;, quod forsan magis &lt;Regi Gallorum expediet&gt;. Quicquid sit, non dubito D.V.R.
+12 res mi[l]liones solvendos, solutionemque&gt; dividendam
+13 in plures &lt;[..1] pagas&gt;, quod forsan magis &lt;Re[gi] Gallorum expediet&gt;. Quicquid sit, non dubito D.V.R.
 14 de veritate certum lumen habituram.
-15 Graves viri putant &lt;eum qui a Caesare ad Pontificem mittitu(r)&gt; in nulla habere commis-
-16 sionem &lt;super eius liberatione, et hic [..1] divulgari ad o-
-17 bturandum ora(?) obloquentium&gt; tam hic quam alibi &lt;de Pontificis deten-
+15 Graves viri putant &lt;eum qui a Caesar[e] ad Pontificem mi[t]titu(r)&gt; in nulla habere commis-
+16 sionem &lt;super eius liberatione, et hic [..1] divulgari a[d] o-
+17 bturandum or[a](?) obloquentium&gt; tam hic quam alibi &lt;de Pontific[is] deten-
 18 tione&gt;.
-19 A gravi viro intellexi &lt;disseminari [..3] is(tos?)&gt; quod D.V.
-20 R.ma veniat in Galliam curaturam inter alia ut &lt;ecclesia Anglicana et Gallicana a Roma-
-21 na separetur&gt; non quidem &lt;durante Pontificis captivitate&gt; et ad
+19 A gravi viro intellexi &lt;disseminar[i] [..3] is(tos?)&gt; quod D.V.
+20 R.ma veniat in Galliam curaturam inter alia ut &lt;e[cc]lesia Anglicana et Galli[cana] a Roma-
+21 na separetur&gt; non quidem &lt;durante Pontific[is] captivitate&gt; et ad
 22 iuvandum(?) &lt;eius liberationem&gt;, ut dicitur, &lt;[..3] sed ad perpe-
 23 tuam divisionem&gt;.</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ghinucci1527/R8613_reading.md">R8613_reading.md</a></p><pre translate="no"># R8613 = BL Cotton Vesp. C IV f. 363: Ghinucci to Wolsey, duplicate of 22 July 1527: reading
@@ -314,40 +316,42 @@ Running text of the line-by-line reading in `r8613_reading.txt` (9 Oct 2026, key
 (translation wave v7). Only word division across line breaks, capitals and punctuation are changed; the spelling is
 the letter&#x27;s (e for ae; the cipher often drops a doubled consonant). The letter is partly in clear: text in ⟨ ⟩ was
 in cipher and is deciphered; the rest is clear text. `[…]` = cipher tokens not read (17 of 814); `[?word]` = a doubtful
-word (the file&#x27;s &quot;(?)&quot; or &quot;[word?]&quot;); `[word]` or `wor[d]` = letters or a word supplied that no figure carries. Latin.
+word (the file&#x27;s &quot;(?)&quot; or &quot;[word?]&quot;); `[word]` or `wor[d]` = letters or a word supplied that no figure carries, or letters where the reading departs
+from what the key gives (a doubled consonant restored, a code word&#x27;s case ending, a correction); those were marked
+1 Dec 2026 so that the key replay (`replay.py`, `python docs/_replay.py ghinucci1527`) finds every difference marked. Latin.
 
 ## Reading
 
 ⟨Cesarei⟩ videntur potissime ⟨[…] habere cupere, ho[…]⟩ curare et aliqualiter sperare ut aliquibus mediis ⟨Regiam
-Majestatem ad se trahant⟩, ut saltem ⟨a Rege Gallorum separent; et donec⟩ hoc sperare posse sibi persuaserit, ⟨credo
+Majestatem ad se trahant⟩, ut saltem ⟨a Reg[e] Gallorum separent; et donec⟩ hoc sperare posse sibi persuaserit, ⟨credo
 eos nil minus⟩ cogitare quam ⟨de pace⟩. Et si ⟨pinguiores eis⟩ offerret ⟨conditiones⟩, quamvis ad honestatem quandam
-⟨verbis dicant se nil aliud cupere⟩. Bene credo quod, nisi ⟨hec eos spes nutriret, oblatis eis […] pinguioribus
-conditionibus⟩, satis sperari posset ⟨[…] ad [?pacem] venirent⟩. Et multo plus iudicio meo sperari posset, nisi ⟨pro
-certo tenerent amicitiam et unionem inter Regiam Majestatem [et] Regem Gallorum non diu duraturam⟩.
+⟨verbis dicant se nil al[iu]d cupere⟩. Bene credo quod, nisi ⟨hec eos spe[s] nutriret, oblatis ei[s] […] pingui[o]ribus
+conditionibus⟩, satis sperari posset ⟨[…] [ad] [?pacem] venirent⟩. Et multo plus iudicio meo sperari posset, nisi ⟨pro
+certo tenerent amicitiam et uni[o]nem inter Regiam Majestate[m] [et] Regem Gallorum non diu duraturam⟩.
 
-⟨Galli⟩ videntur multum, ⟨si non nimis, cupere […]⟩. Conatusque quantum possunt, dum ⟨cum consiliariis Caesaris⟩
-conveniunt, ut divisum habent [?sermonem], ut aliquam ⟨ansam [?dimittatur] qua⟩ possint ipsi ⟨aut nos⟩ semper ⟨ad
-colloquia redire; saepeque apud nos⟩ instant ut particulariter super hoc ⟨apud consiliarios Caesaris⟩ tamquam ex
+⟨Galli⟩ videntur multum, ⟨si non nimis, cupere […]⟩. Conatusque quantum possunt, dum ⟨cum consiliariis Caesar[is]⟩
+conveniunt, ut divisum habent [?sermonem], ut aliquam ⟨ansa[m] [?dimittatur] qua⟩ possint ipsi ⟨aut nos⟩ semper ⟨[a]d
+co[l]loquia redire; s[a]epeque apud nos⟩ instant ut particulariter super hoc ⟨ap[u]d cons[il]iario[s] Caesar[is]⟩ tamquam ex
 Nobis ⟨instemus⟩, ostendentes satis aperte ⟨cupere se⟩ magnopere ⟨ut tractatus⟩ omnino ⟨non excludatur⟩. Ex hoc
-⟨nimio desiderio⟩ credo causam quod ⟨per Avemariam⟩ diebus preteritis ⟨tres milliones obtulisse Caesar⟩ Nobis dixit,
+⟨nimio desiderio⟩ credo causam quod ⟨per Avemariam⟩ diebus preteritis ⟨tres mi[l]liones obtuli[s]se Caesar⟩ Nobis dixit,
 si modo id verum sit. Ego quidem parum huic rei fidei adhibui, donec ⟨Tarbensis⟩, volens hoc purgare, id iudicio meo
 magis approbavit: nuncium .N. ⟨fratre in domo sua [invento], voluit⟩ ipsumque coram Nobis dicere quod circa hoc
-mandatum fuerat. ⟨Ipse autem⟩, non incipiens, ut mihi visum fuit, a principio sed a fine ⟨sue commissionis, dixit de
-Lautrec in discessu ipsius fratris⟩ sibi dixisse quod non erat ⟨parcendum pro liberatione filiorum, et quod offerret
-et usque ad millionem⟩.
+mandatum fuerat. ⟨Ipse autem⟩, non incipiens, ut mihi visum fuit, a principio sed a fine ⟨sue co[m]mi[s]sionis, d[ix]i[t] [d]e
+Lautrec in disce[s]su ipsius fratri[s]⟩ sibi dixisse quod non erat ⟨parcendum pro liberatione [f]i[li]orum, et quod off[err]et
+et usque ad mi[l]lionem⟩.
 
-Cum autem, quas audivi, numquam antea fuisset ⟨oblatum minus millione⟩, sed bene ⟨[…] satis plus⟩, nullo modo
-videtur verisimile quod ⟨de uno⟩ tantum ⟨millione Lautrec⟩ ageret, sed potius ⟨de millione⟩ ultra id ⟨oblata⟩, quod
-etiam satis videtur approbari, quod eo tempore non tamen forsan ⟨sibi de Regia Majestate⟩ pollicebantur. Videtur
+Cum autem, quas audivi, numquam antea fuisset ⟨oblatum minus mi[l]lione⟩, sed bene ⟨[…] satis plus⟩, nullo modo
+videtur verisimile quod ⟨de uno⟩ tantum ⟨mi[l]lion[e] Lautre[c]⟩ ageret, sed potius ⟨de mi[l]lione⟩ ultra id ⟨ob[lat]a⟩, quod
+etiam satis videtur approbari, quod eo tempore non tamen forsan ⟨sibi de Regi[a] Majestat[e]⟩ pollicebantur. Videtur
 etiam satis verisimilitudinis rei dari quod Nobis innuit ⟨Caesar⟩, videlicet fuisse petitam ⟨longam dilationem⟩ ad
-illos ⟨tres milliones solvendos, solutionemque⟩ dividendam in plures ⟨[…] pagas⟩, quod forsan magis ⟨Regi Gallorum
+illos ⟨tres mi[l]liones solvendos, solutionemque⟩ dividendam in plures ⟨[…] pagas⟩, quod forsan magis ⟨Re[gi] Gallorum
 expediet⟩. Quicquid sit, non dubito D.V.R. de veritate certum lumen habituram.
 
-Graves viri putant ⟨eum qui a Caesare ad Pontificem mittitu[r]⟩ in nulla habere commissionem ⟨super eius
-liberatione, et hic […] divulgari ad obturandum [?ora] obloquentium⟩ tam hic quam alibi ⟨de Pontificis detentione⟩.
+Graves viri putant ⟨eum qui a Caesar[e] ad Pontificem mi[t]titu[r]⟩ in nulla habere commissionem ⟨super eius
+liberatione, et hic […] divulgari a[d] obturandum [?ora] obloquentium⟩ tam hic quam alibi ⟨de Pontific[is] detentione⟩.
 
-A gravi viro intellexi ⟨disseminari […] is[?tos]⟩ quod D.V.R.ma veniat in Galliam curaturam inter alia ut ⟨ecclesia
-Anglicana et Gallicana a Romana separetur⟩, non quidem ⟨durante Pontificis captivitate⟩ et ad [?iuvandum] ⟨eius
+A gravi viro intellexi ⟨disseminar[i] […] is[?tos]⟩ quod D.V.R.ma veniat in Galliam curaturam inter alia ut ⟨e[cc]lesia
+Anglicana et Galli[cana] a Romana separetur⟩, non quidem ⟨durante Pontific[is] captivitate⟩ et ad [?iuvandum] ⟨eius
 liberationem⟩, ut dicitur, ⟨[…] sed ad perpetuam divisionem⟩.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ghinucci1527/R8613_en.md">R8613_en.md</a></p><pre translate="no"># R8613 = BL Cotton Vesp. C IV f. 363: Ghinucci to Wolsey, duplicate of 22 July 1527: English translation
 
@@ -942,13 +946,13 @@ The words cited (non, discederem, quousque, nuncio, mittenda) are words of the L
 <p class="muted">Transcriptions, key, decoder and reading: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ghinucci1527">targets/ghinucci1527/</a> in the repository. Until 14 October 2026 this page also carried Gilino&rsquo;s letter, as &ldquo;Ghinucci to Wolsey and Gilino to Sforza, 1527&rdquo;.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Ghinucci to Wolsey, 22 July 1527”, Cyphersolver, posted 9 October 2026, updated 7 November 2026, repository commit 2bb8ba004f, https://cyphersolver.com/ghinucci1527.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Ghinucci to Wolsey, 22 July 1527”, Cyphersolver, posted 9 October 2026, updated 7 November 2026, repository commit 2bb8ba004f, https://cyphersolver.com/ghinucci1527.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-ghinucci1527,
+<p class="citetext">Daniel Bourdeau, “Ghinucci to Wolsey, 22 July 1527”, Cyphersolver, posted 9 October 2026, updated 1 December 2026, repository commit c39da6ab1f, https://cyphersolver.com/ghinucci1527.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Ghinucci to Wolsey, 22 July 1527”, Cyphersolver, posted 9 October 2026, updated 1 December 2026, repository commit c39da6ab1f, https://cyphersolver.com/ghinucci1527.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-ghinucci1527,
   author = {Daniel Bourdeau},
   title = {Ghinucci to Wolsey, 22 July 1527},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 9 October 2026, updated 7 November 2026, repository commit 2bb8ba004f},
+  note = {posted 9 October 2026, updated 1 December 2026, repository commit c39da6ab1f},
   url = {https://cyphersolver.com/ghinucci1527.html}
 }">Copy BibTeX</button></p>
 </details>
