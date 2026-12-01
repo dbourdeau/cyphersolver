@@ -61,6 +61,16 @@ places, the King approves what Fuensalida has done and asks to be kept informed 
 negotiations. This agrees with the archivist's "lugares esguízaros". The key is not validated, so the reading is
 exploratory and is **not** claimed as "read".
 
+## Transcription doubts
+From the arbitrated transcription of 25 Nov 1688 (`transcription/c62_25nov1688_cipher.txt`), compared with the second blind pass (`c62_25nov1688_pass2.txt`, 148 of 148 tokens, agreement 0.905). The image checks are the contributor's arbitration on image 62 (14 Nov 2026); the image was not seen again at the write-up (PARES answered HTTP 429).
+- ip/ap against iʃ/aʃ (five of the six differences between the passes, line 1 `ip`, line 4 `ip`, line 3 `ap` and others) - read: ip/ap; checked: image (contributor's arbitration), decode, transcription (second blind pass); the chosen shapes give Abad, escrivió and apruebo, so the choice is not independent of the Spanish; a second look at image 62 is owed (Remaining gaps)
+- 339|319 (line 4) - read: 319 (haber), left open in the transcription; checked: image (contributor's arbitration), decode, transcription; 319 or 339 (cardenal) cannot be told on the image, 319 by sense, so {haverse} is probable
+- ap‹?› (line 6) - read: ap; checked: image (contributor's arbitration), decode, transcription; the sign stays doubtful and falls in {apruebo}, a probable word
+- 37‹?› (line 7) - read: 37; checked: image (contributor's arbitration), decode, transcription; doubtful sign left as marked
+- b‹?› (line 8) - read: b; checked: image (contributor's arbitration), decode, transcription; doubtful sign left as marked
+
+The letter of 30 Nov 1690 (decoded, not read) has two blind passes (agreement 0.876) whose differences are not yet settled on the image; they are an open gap, not listed sign by sign here.
+
 ## Remaining gaps
 - 30 Nov 1690 (3962173 images 25-26), 29 of 152 words - blocker: open-codes; codes 335, 357, 103, 460, 44, 667, 607 unknown; two blind passes, disagreements not yet settled on the image; decoded with K5 to 80.9% (exploratory).
 - Image 62 (PARES 3962172): recheck the ip/ap and iʃ/aʃ shapes independently (blocker: needs-physical-access). PARES returned HTTP 429 during review.
@@ -91,3 +101,9 @@ Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Danie
 - **Author notes.** The review by "Codex (independent text review)" (29 Nov 2026), run by the contributor, and the contributor's own review of the 30 Nov 1690 decoding (17 Nov 2026) are kept word for word in the notes of their `outcome.texts` entries, as author notes; they are not the reviewer's review.
 - **K5 header.** The first line of `K5.tsv` contradicted the file (it quoted the frozen hash `0a66e65b…`). It now says that the frozen file is not here and that the as-filed file hashed `1097b049…`. Rows unchanged; new SHA-256 `05e472da7fb524f4764728af605c8a483ae50f85402911ddc547da752af6361c` (Files, above).
 - Class and counts unchanged: read in part, `fraction_read` 0.871; the 30 Nov 1690 letter and D.141 stay decoded, not read.
+
+## Write-up (1 Dec 2026)
+Page `docs/fuensalida1688.html` (Claude, AI agent, for Daniel Bourdeau), with the manifest entry, README row (key recovered based on adjacent plaintext), findings line, SOLVED_CATALOGUE no. 437, SOLVED_RANKING row, key web node `k-fuensalida1688` and a reveal of the whole letter decoded group by group with K5 (`docs/reveal/fuensalida1688.json`, built from `K5.tsv` and the arbitrated transcription; the groups of the eight probable words are marked uncertain).
+- **Validation.** `validation.tsv` was built at the write-up from `K5.tsv` applied to the two cipher transcriptions (one value per type; doubtful signs, open readings and groups with no value left out). `docs/_validate.py` (es-golden-age, order 4): 387 read tokens, 122 types; reading -1.971 per letter, random keys -2.952 (z 7.8), shuffled refit -1.981 (max -1.932), annealer -1.928: **underdetermined** (the letter model cannot tell the reading from a key fitted to shuffled text). Recorded in `outcome.validation`.
+- **Image.** PARES answered HTTP 429 to every request from this environment on 1 Dec 2026 (as during the review of 17 Nov), so no crop of image 62 is on the page yet.
+- Not on DECODE, so no DECODE queue entry. The claims review of the page is owed.

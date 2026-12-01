@@ -199,6 +199,16 @@
    "kind": "verification",
    "what": "Integration of PR #748 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 Dec 2026): the 25 Nov 1688 reading read as sentences by the reviewer and graded B (reading_review); the Codex review run by the contributor and the contributor's own review of the 1690 decoding kept as author notes; the first header line of K5.tsv corrected to name the as-filed hash 1097b049... (rows unchanged; new SHA-256 05e472da7fb5...). Counts unchanged: 54 of 62 sure (0.871).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 387 tokens, 122 types, es-golden-age order 4: reading -1.971 per letter; random keys -2.952 (z 7.8); key annealed onto shuffled ciphertext best -1.932 (mean -1.981, z 0.3); annealer on the real text -1.928. Verdict: underdetermined.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -316,7 +326,9 @@
     "language": "es",
     "state": "decoded, not read",
     "transcription": "transcription/d141_9nov1690_cipher.txt",
-    "note": "The period decipherment is D.144 (PARES 3962173, images 19–20). This repository has the cipher transcription and the contributor’s reported K3 score."
+    "note": "The period decipherment is D.144 (PARES 3962173, images 19–20). This repository has the cipher transcription and the contributor’s reported K3 score. Decryption: the transcription decoded mechanically with K5 at the write-up (1 Dec 2026), not a reading.",
+    "decryption": "reading/d141_9nov1690_decoding_K5.txt",
+    "summary": "A test pair: the duplicate of 9 Nov 1690 on the winter quarters of the imperial troops in Piedmont, whose translation of the time is in the same unit."
    }
   ],
   "key_file": [
@@ -330,6 +342,36 @@
     "date": "2026-11-17",
     "source": "this folder"
    }
-  ]
+  ],
+  "validation": {
+   "date": "2026-12-01",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 387,
+   "types": 122,
+   "tokens_per_type": 3.17,
+   "score": -1.971,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -2.952,
+     "sd": 0.126,
+     "max": -2.654,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -1.981,
+     "sd": 0.031,
+     "max": -1.932,
+     "z": 0.3,
+     "p": 0.4286
+    }
+   },
+   "power": -1.928,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -1.971; polyphony 0.0; 93 unread tokens left out; annealer on the real text from random keys reached -1.928"
+  }
  }
 }

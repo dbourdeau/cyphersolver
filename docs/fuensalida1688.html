@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Charles II to Fuensalida (25 November 1688) &mdash; Read in part</title>
+<meta name="description" content="A cipher letter of Charles II&rsquo;s Secretariat of State to the conde de Fuensalida, governor of Milan, Buen Retiro, 25 November 1688 (AHNOB FRIAS,C.61, PARES 3962172 image 62), the one letter of its bundle filed without a translation. A key rebuilt by Brice Dudout from 23 letters of the same bundles and their translations of the time decodes it in part (54 of 62 words sure); the key failed every preregistered held-out test at the project&rsquo;s bar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip"><code translate="no">96 ip f 90 67 ob 64 en 41 in 11~ 96 344</code> &rarr; <i>En vista de lo que referís en carta</i> &middot; 344 = carta &middot; 189 = Rey</div>
+<p class="kicker">Madrid (Buen Retiro) &rarr; Milan &middot; numerical nomenclator with syllables and vowel pairs &middot; 25 November 1688 &middot; key rebuilt from the bundle&rsquo;s translations, partial</p>
+<h1>Charles II to the conde de Fuensalida, 25 November 1688</h1>
+<p class="sub">The one cipher letter of its bundle filed without a translation was decoded in part with a key rebuilt from the bundle&rsquo;s other letters and their translations: the King approves the governor&rsquo;s handling of French raids on Swiss places.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key rebuilt from translations of the time &middot; partial, 54 of 62 words sure; key not validated</span></p>
+<dl>
+<dt>The letter</dt><dd>Charles II&rsquo;s Secretariat of State (countersigned Alonso Carnero) to the conde de Fuensalida, governor of Milan, Buen Retiro, 25 November 1688: one page of cipher.</dd>
+<dt>Where</dt><dd>Archivo Hist&oacute;rico de la Nobleza, Toledo, FRIAS,C.61 (PARES 3962172, image 62). The archivist&rsquo;s cover note says it is the only letter of the bundle that came without its translation (&ldquo;lugares esgu&iacute;zaros&rdquo;). Not on DECODE, not in the catalogue.</dd>
+<dt>The cipher</dt><dd>A three-digit nomenclator (189 Rey, 306 Saboya, 344 carta), numbers of one or two digits for letters and syllables with homophones, vowel pairs with a substituted consonant, and nulls.</dd>
+<dt>How it was decoded</dt><dd>Brice Dudout rebuilt the key (K5, 347 entries) from 23 cipher letters of the same bundles and their translations of the time. Each version ranked first against 200 permuted controls, but none passed the preregistered bar.</dd>
+<dt>What it says</dt><dd>The King approves what Fuensalida did about the Prince-Abbot of Saint Gall&rsquo;s letter to Count Casati on the French seizing and sacking Swiss places, and asks to be kept informed.</dd>
+<dt>Still open</dt><dd>Eight probable words; three shapes (ip/ap against i&#643;/a&#643;) to check on the image; a validation of the key on a fresh pair; the letter of 30 November 1690, decoded only.</dd>
+<dt>Credit</dt><dd>Brice Dudout, with Claude (pull request #748): transcription, key, tests and reading.</dd>
+</dl>
+</div>
+
+<h2 id="letters"><span class="num">01</span> The bundle and the letter</h2>
+<p>The two PARES units of FRIAS C.61 hold the cipher letters of Charles II&rsquo;s Secretariat of State to the conde de Fuensalida. Almost every letter is filed as the cipher, a blank verso, the address and a translation of the time (the <i>traducci&oacute;n</i>). The nineteenth-century archivist&rsquo;s cover note says that all came with their translation except one of 25 November 1688, &ldquo;lugares esgu&iacute;zaros&rdquo;. That letter, image 62 of PARES 3962172, is the one decoded here. PARES dates the second unit (3962173) to 1688, but its letters are of 1690.</p>
+<p>The cipher was transcribed in two blind passes by AI agents (148 groups each, agreement 0.905); the contributor settled the differences on the image. Five of the six differences are one pair of shapes, <i>ip</i>/<i>ap</i> against <i>i&#643;</i>/<i>a&#643;</i>, and the choice made gives the words <i>Abad</i>, <i>escrivi&oacute;</i> and <i>apruebo</i>; a second look at image 62 is still owed.</p>
+
+<h2 id="key"><span class="num">02</span> The key and its tests</h2>
+<p>The system mixes a nomenclator of three-digit code words (grouped by initial letter, with no order inside a group), one- and two-digit numbers for letters and syllables with homophones, vowel pairs whose consonant is substituted (<i>ex</i> for <i>ne</i>, <i>al</i> for <i>ga</i>), and nulls. Three hands write it, and the same key runs from 4 March 1688 to 31 December 1690. Brice Dudout rebuilt it in five versions from 23 pairs of cipher and translation; the last, K5, has 347 entries (<code translate="no">K5.tsv</code>).</p>
+<p>Each version was tested on a pair of cipher and translation it was not built from, against 200 controls with the key&rsquo;s values permuted. The bar was at least 0.85 of the characters and at least the best control plus 0.30:</p>
+<table>
+<tr><th>Key</th><th>Held-out pair</th><th>Characters</th><th>Best control</th><th>Verdict</th></tr>
+<tr><td>K3</td><td>D.130 / D.131 (28 Oct 1688)</td><td>0.733</td><td>0.623</td><td>not validated</td></tr>
+<tr><td>K3</td><td>D.141 / D.144 (9 Nov 1690)</td><td>0.789</td><td>0.668</td><td>not validated</td></tr>
+<tr><td>K4</td><td>D.132 / D.133 (10 Nov 1688)</td><td>0.786</td><td>0.631</td><td>not validated</td></tr>
+<tr><td>K4</td><td>images 58&ndash;59 / 61&ndash;62 (31 Dec 1690)</td><td>0.738</td><td>0.645</td><td>not validated</td></tr>
+<tr><td>K5</td><td>images 36&ndash;37 / 39 (30 Nov 1690)</td><td>0.899</td><td>0.703</td><td>not validated (margin not met)</td></tr>
+</table>
+<p>Every key ranked first of 201, but none passed. The contributor found afterwards that the permuted controls decode to text about 2.25 times longer than the clear, which raises their character score, so the margin of 0.30 cannot be reached with this control; a revised protocol was written but has not been run, because no unused pair is left. These measurements are the contributor&rsquo;s record: the held-out pairs, the protocols and the scorer are not in the repository, so they cannot be reproduced from it. The repository&rsquo;s own letter-model test (<code translate="no">docs/_validate.py</code>) is underdetermined on this key: the letter model cannot tell the reading from a key fitted to shuffled text, as is usual for a syllabic nomenclator with few tokens per type.</p>
+
+<h2 id="reading"><span class="num">03</span> The reading</h2>
+<p>With K5 the letter gives 62 words, 54 sure and 8 probable (in braces), with none left unread:</p>
+<blockquote><p>En vista de lo que refer&iacute;s en carta de once del pasado {acompa&ntilde;ando} copia de la que {el} Pr&iacute;ncipe Abad de San Galo escrivi&oacute; {al} conde Casati sobre {haverse} apoderado y saqueado franceses {algunos} {lugares} de {esgu&iacute;zaros}, os {apruebo} lo obrado en esta dependencia, y encargo vais dando quenta de lo que resultare de la negociaci&oacute;n y de las negociaciones de franceses.</p></blockquote>
+<p>&ldquo;In view of what you report in your letter of the eleventh of last month, enclosing a copy of the one that the Prince-Abbot of Saint Gall wrote to Count Casati about the French having seized and sacked some places of the Swiss, I approve what you have done in this matter, and I charge you to keep me informed of what comes of the negotiation and of the negotiations of the French.&rdquo; The archivist&rsquo;s &ldquo;lugares esgu&iacute;zaros&rdquo; agrees with the decode.</p>
+<figure class="creveal" data-src="reveal/fuensalida1688.json"></figure>
+<p>The reading was reviewed for the project on 1 December 2026 (an AI agent for Daniel Bourdeau) and graded B: one coherent sentence, with its probable words marked, three words resting on the shapes still to be checked, and a key that is not validated. A review by another model, run by the contributor, is kept with the profile as his note.</p>
+
+<h2 id="count"><span class="num">04</span> How it was counted</h2>
+<p>Only sure words count: 54 of 62 cipher words, 87.1%, under the bar of 95%, so the extent is partial. The eight probable words are holes. With the earlier key K4 on one pass the count was 50 sure of 63.</p>
+<p>Two more letters of 1690 in the same system have no translation either. The letter of 30 November 1690 (PARES 3962173, images 25&ndash;26) decodes with K5 to 80.9% but does not yet build sentences; seven codes (335, 357, 103, 460, 44, 667, 607) have no value and its two passes are not yet settled on the image. It is shown as decoded, not read. D.141 (9 November 1690) has its translation of the time in the same unit and served only as a test pair. Three other letters of 9 November 1690 use a different code of three-digit groups and are not treated.</p>
+
+<h2 id="open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li>The eight probable words of the letter of 1688, and the shapes ip/ap against i&#643;/a&#643; on image 62.</li>
+<li>A validation of K5 on a fresh pair of 300 tokens or more: none is left in the two units; the other units of the &ldquo;Funciones militares&rdquo; series in PARES have still to be opened.</li>
+<li>The letter of 30 November 1690: seven codes without a value, two passes to settle on the image.</li>
+<li>The held-out pairs, protocols and scorer, which are not in the repository.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archivo Hist&oacute;rico de la Nobleza, FRIAS,C.61: PARES 3962172 (D.106&ndash;136, 1688; the letter at image 62, the archivist&rsquo;s cover note at images 1&ndash;2) and 3962173 (D.137&ndash;162, 1690).</li>
+<li>Contributor&rsquo;s pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/748">#748</a> (Brice Dudout, with Claude).</li>
+</ul>
+<p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688"><code translate="no">targets/fuensalida1688/</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
