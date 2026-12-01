@@ -270,6 +270,11 @@ finding aids returns 4 records for "Montcalm" (none in F3) and nothing for "COL 
 inventories or its "Autres fonds numérisés". FranceArchives (record 03740afc...) still describes F3 15 as not
 digitised. So the cipher of f.194 is not online.
 
+Later (23-24 Nov 2026): ANOM's viewer now serves the microfilm of F3 15, and Brice Dudout's agents transcribed the
+311 groups of f.194 and ran test (1) blind with the frozen table: 0.8465 agreement with the interlinear decipherment
+against 0.85 fixed in advance (best shuffled table 0.2325), so not confirmed under that protocol; 0.891 with the
+Lévis readings, exploratory. See `targets/montcalm1758c/` and its write-up, docs/montcalm1758c.html (1 Dec 2026).
+
 ## Remaining gaps
 
 - The Lévis copy supplies groups 1–20. After an independent follow-up, groups 52, 251 and 638 still lack two unqualified matching readings. The evidence for 151, 355, 437 and 591 is discussed in the close-up comparison below. The 14 November results above record what the earlier ANOM photograph and Casgrain’s text showed at that time.
