@@ -15,18 +15,18 @@
   const letters = g => g.letters.map(([l, n]) => `<bdi class="lt"><span lang="ar">${l}</span>&thinsp;${n}</bdi>`).join(" · ");
   const big = G.filter(g => g.ciphers >= 3);
   const signsIn = big.reduce((s, g) => s + g.signs.length, 0);
-  $('summary').innerHTML = `${big.length} shapes are each drawn in three or more ciphers, and they hold ${signsIn.toLocaleString('en')} of the book’s ${data.total_signs.toLocaleString('en')} signs. ` +
+  $('summary').innerHTML = `${big.length} shapes are each drawn in three or more ciphers, and they hold ${signsIn.toLocaleString('en')} of the book’s ${data.total_signs.toLocaleString('en')} signs (see below for how they are counted). ` +
     `${big.filter(g => g.ciphers >= 10).length} shapes recur in ten ciphers or more, ${big.filter(g => g.ciphers >= 30).length} in thirty or more. The commonest is drawn in ${G[0].ciphers} ciphers and stands for ${G[0].letters.length} different letters.`;
 
   // highlight cards: the most reused shape, the one that keeps its letter best, the one confined to the fewest leaves
   const loyal = big.filter(g => g.ciphers >= 8).sort((a, b) => b.loyal - a.loyal || b.ciphers - a.ciphers)[0];
   const narrow = big.filter(g => g.ciphers >= 5).sort((a, b) => (a.last - a.first) - (b.last - b.first))[0];
   const spread = big.slice().sort((a, b) => b.letters.length - a.letters.length)[0];
-  const card = (g, title, text) => `<div class="card"><h3>${title}</h3><div class="strip">${g.signs.slice(0, 6).map(s => tile(s)).join('')}</div><p>${text} <a href="#shape-${g.id}">Shape ${g.id} →</a></p></div>`;
-  $('cards').innerHTML = card(G[0], 'Drawn most often', `In ${G[0].ciphers} ciphers, from f. ${fol(G[0].first)} to f. ${fol(G[0].last)}, as ${G[0].letters.length} different letters.`) +
+  const card = (g, title, text) => `<div class="hl-card"><h3>${title}</h3><div class="strip">${g.signs.slice(0, 6).map(s => tile(s)).join('')}</div><p>${text} <a href="#shape-${g.id}">Shape ${g.id} →</a></p></div>`;
+  $('highlights').innerHTML = card(G[0], 'Drawn most often', `In ${G[0].ciphers} ciphers, from f. ${fol(G[0].first)} to f. ${fol(G[0].last)}, as ${G[0].letters.length} different letters.`) +
     card(spread, 'Serves the most letters', `${spread.letters.length} different letters in ${spread.ciphers} ciphers.`) +
     (loyal ? card(loyal, 'Keeps its letter best', `<span lang="ar">${loyal.letters[0][0]}</span> in ${loyal.letters[0][1]} of its ${loyal.ciphers} ciphers.`) : '') +
-    (narrow ? card(narrow, 'Confined to a few leaves', `${narrow.ciphers} ciphers, all between f. ${fol(narrow.first)} and f. ${fol(narrow.last)}.`) : '');
+    (narrow ? card(narrow, 'Confined to one stretch of the book', `${narrow.ciphers} ciphers, all between f. ${fol(narrow.first)} and f. ${fol(narrow.last)}.`) : '');
 
   const famOrder = Object.keys(data.families);
   let fam = '';

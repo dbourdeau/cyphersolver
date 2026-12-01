@@ -14,7 +14,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from features import OUT, topo_one
+from features import OUT, topo_one, sign_key
 
 DOCS = HERE.parents[2] / 'docs'
 
@@ -79,10 +79,11 @@ def main():
     feat = sys.argv[sys.argv.index('--feat') + 1] if '--feat' in sys.argv else 'cnn'
     cl = json.loads((OUT / f'clusters_{feat}.json').read_text(encoding='utf-8'))
     occ = json.loads((OUT / 'occ.json').read_text(encoding='utf-8'))
+    F = np.load(OUT / f'feat_{feat}.npy')
     signs = json.loads((DOCS / 'ljs51-book/signs.json').read_text(encoding='utf-8'))
     rows = collections.defaultdict(list)
     for i, o in enumerate(occ):
-        rows[(o['cipher'], o['label'])].append(i)
+        rows[sign_key(o)].append(i)
     start = {}
     for img, lines in signs.items():
         t = 0
@@ -96,9 +97,12 @@ def main():
         items, topo = [], []
         for c, l in g['signs']:
             ids = rows[(c, l)]
-            o = occ[ids[0]]
+            # the tile: the occurrence nearest the sign's average (the first one is sometimes stained or broken)
+            m = F[ids].mean(0)
+            o = occ[ids[int(np.argmax(F[ids] @ m))]]
             lt = collections.Counter(occ[i]['letter'] for i in ids if occ[i]['letter'])
-            items.append([c, l, lt.most_common(1)[0][0] if lt else '', len(ids), o['image'], start[(o['image'], o['line'])] + o['k']])
+            # link to the catalogue row of that occurrence (a pooled 47r.1 label may have no row under 20r.8+47r.1)
+            items.append([o['cipher'], o['label'], lt.most_common(1)[0][0] if lt else '', len(ids), o['image'], start[(o['image'], o['line'])] + o['k']])
             for i in ids[:6]:
                 topo.append(shape_counts(np.asarray(Image.open(OUT / "occ" / occ[i]["file"]), np.float32) / 255))
         items.sort(key=lambda x: (folio_key(x[0]), x[0]))
@@ -115,9 +119,10 @@ def main():
     out.sort(key=lambda r: (-r['ciphers'], -r['occ']))
     for i, r in enumerate(out):
         r['id'] = i + 1
-    nsigns = sum(len(v) for v in json.loads((DOCS / 'ljs51-signs/catalogue.json').read_text(encoding='utf-8'))['chains'].values())
+    listed = sum(len(v) for v in json.loads((DOCS / 'ljs51-signs/catalogue.json').read_text(encoding='utf-8'))['chains'].values())
+    nsigns = len(rows)          # the sign list's rows, with the 20r.8 / 47r.1 halves of one cipher pooled (features.sign_key)
     data = {'note': 'Signs of Penn LJS 51 grouped by shape across ciphers (targets/ljs51corpus/shapes). signs: [cipher, label, letter, occurrences, image, sprite tile].',
-            'families': FAMILIES, 'total_signs': nsigns, 'groups': out}
+            'families': FAMILIES, 'total_signs': nsigns, 'listed_signs': listed, 'groups': out}
     (DOCS / 'ljs51-signs/shapes.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     big = [r for r in out if r['ciphers'] >= 3]
     print('groups 2+:', len(out), ' 3+:', len(big), ' 10+:', sum(r['ciphers'] >= 10 for r in out), ' 30+:', sum(r['ciphers'] >= 30 for r in out))

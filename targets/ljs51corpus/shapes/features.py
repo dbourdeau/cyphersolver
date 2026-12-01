@@ -88,10 +88,20 @@ def within(occ, F):
     return ok / n
 
 
+# One cipher kept as two catalogue entries: 20r.8 and 47r.1 are the halves of a single cipher separated by a misbound
+# quire (NOTES.md). Their signs are one sign per label, so they are pooled here and counted as one cipher.
+CIPHER_ALIAS = {'47r.1': '20r.8+47r.1'}
+LABEL_ALIAS = {('47r.1', 'B'): 'Bh'}
+
+
+def sign_key(o):
+    return (CIPHER_ALIAS.get(o['cipher'], o['cipher']), LABEL_ALIAS.get((o['cipher'], o['label']), o['label']))
+
+
 def prototypes(occ, F):
     keys, rows = [], {}
     for i, o in enumerate(occ):
-        rows.setdefault((o['cipher'], o['label']), []).append(i)
+        rows.setdefault(sign_key(o), []).append(i)
     keys = list(rows)
     P = np.stack([F[rows[k]].mean(0) for k in keys])
     P /= np.linalg.norm(P, axis=1, keepdims=True) + 1e-9

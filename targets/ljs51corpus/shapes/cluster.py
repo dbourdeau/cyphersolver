@@ -50,6 +50,48 @@ def agglomerate(P, cip, thr):
     return list(members.values())
 
 
+def fit(P, ids, i):
+    """cosine of sign i to the mean of the other members of ids"""
+    rest = [x for x in ids if x != i]
+    c = P[rest].mean(0)
+    return float(P[i] @ c / (np.linalg.norm(c) + 1e-9))
+
+
+def prune(groups, P, cip, thr, join, small=0.76):
+    """Take out of each group, worst first, every sign whose fit to the rest is under thr (average linkage lets a sign
+    in on the strength of a few close members; review on the sheets found most such signs wrong). A sign taken out joins
+    the group it fits best if that fit is at least join, the group has no sign of its cipher, and every member still
+    fits; otherwise it stands alone."""
+    groups = [list(g) for g in groups]
+    out = []
+    changed = True
+    while changed:
+        changed = False
+        for g in groups:
+            if len(g) < 2:
+                continue
+            f = [fit(P, g, i) for i in g]
+            j = int(np.argmin(f))
+            if f[j] < (small if len(g) <= 3 else thr):   # in a group of 2-3 the rest is one or two signs: ask more
+                out.append(g.pop(j)); changed = True
+    moved = 0
+    for i in out:
+        best, bf = None, join
+        for gi, g in enumerate(groups):
+            if not g or any(cip[x] == cip[i] for x in g):
+                continue
+            c = P[g].mean(0)
+            v = float(P[i] @ c / (np.linalg.norm(c) + 1e-9))
+            if v >= bf and all(fit(P, g + [i], x) >= thr for x in g + [i]):
+                best, bf = gi, v
+        if best is None:
+            groups.append([i])
+        else:
+            groups[best].append(i); moved += 1
+    groups = [g for g in groups if g]
+    return groups, moved, len(out) - moved
+
+
 def main():
     feat = arg('--feat', 'cnn')
     thr = arg('--thr', 0.8, float)
@@ -60,6 +102,10 @@ def main():
     cid = {c: i for i, c in enumerate(ciphers)}
     cip = np.array([cid[k[0]] for k in keys])
     groups = agglomerate(P, cip, thr)
+    prune_thr = arg('--prune', 0.70, float)
+    if prune_thr > 0:
+        groups, moved, alone = prune(groups, P, cip, prune_thr, arg('--join', 0.75, float), arg('--small', 0.76, float))
+        print(f'prune {prune_thr} (groups of 2-3: {arg("--small", 0.76, float)}): {moved} signs moved to a better group, {alone} left on their own')
     # gold check: share of gold pairs that end up in one group, and of gold-group members grouped with no other gold group
     G = json.loads((Path(__file__).parent / 'gold.json').read_text(encoding='utf-8'))['groups']
     where = {}

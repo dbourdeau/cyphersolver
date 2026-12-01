@@ -221,6 +221,8 @@ Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effo
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
-separate signs within a cipher, cannot-link agglomeration). 260 shapes recur in 3+ ciphers and hold 3,624 signs; the
-commonest (a caret) is in 65 ciphers as 20 letters. Shapes rarely keep a letter: the best of those in 8+ ciphers is
-ba' in 8 of 10. Gold check 74/119 pairs grouped, none mixed. Method, scores and limits in shapes/README.md.
+separate signs within a cipher, cannot-link agglomeration, then pruning of poorly fitting signs). Review of 1 Dec 2026: 20r.8+47r.1 and 47r.1 were
+counted as two ciphers (now pooled), and the worst-fitting group members were mostly wrong (now pruned). After it:
+229 shapes recur in 3+ ciphers and hold 3,392 of 3,966 signs; the commonest is in 63 ciphers as 19 letters. Shapes
+rarely keep a letter: the best of those in 8+ ciphers is ba' in 8 of 10. Gold check 66/117 pairs grouped, none mixed.
+Method, scores and limits in shapes/README.md.
