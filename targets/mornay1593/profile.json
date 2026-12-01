@@ -519,6 +519,12 @@
    "kind": "verification",
    "what": "Full-texts audit: the seven documents that are not read (Loménie 1595, Duplessis 1597, 1597-98 and 1599, Rohan 1599 and 1611-12, unsigned 1612) listed in outcome.texts with their transcriptions and the pre-registered mechanical decodes already in beling/results (mechanical.txt, round2_mechanical.txt), state decoded, not read. No new decode was run and no file changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "control",
+   "what": "Key test (Brice Dudout, with Claude, 29 Nov 2026; PR #1126, folder dudout_keytest_1595_1598/): the two keys of PR #1044 (Shawn Grening; key A, folded alphabet, Lomenie to Duplessis 24 Feb 1595; key B, alphabet in order a = 7, Duplessis to Cargroy 19 Jan 1597), copied unchanged, applied to the cipher runs of Duplessis's letters to his wife 1595-1598 (vols 6-8; blind transcription T1-T24, T2 excluded, including vol. 8 LXXV p. 183, 16 Mar 1598, not transcribed before), pre-registered and hashed (gel/PREREG.md, gel/MANIFEST.sha256) before any key was applied. One measure: lexical coverage by French words of 5+ letters (lang/lexicons/fr.json.gz), 200 shuffled-key controls; pass if L >= best control + 0.30 and L >= 0.85 R. Result (resultats/mesure.json): key A L 0.045 (best control 0.189, own passages R 0.790), key B L 0.072 (best control 0.140, R 0.716): both FAIL; no French word on any of the 23 runs. 114 groups, 222 figures; 15 groups hold an isolated 0 (40, 60, 80, 130, 160, 201) with no value in a 1-10 table, so another system. Reproduced by Shawn Grening (1 Dec 2026, #1126): identical output from the frozen files. The 1595-98 figures to his wife stay open; a small nomenclator (40 = 'M.'?) is a hypothesis, not tested.",
+   "result": "failed"
   }
  ],
  "outcome": {
