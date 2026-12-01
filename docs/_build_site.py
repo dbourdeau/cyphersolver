@@ -434,6 +434,15 @@ def lasry_report_html(page):
     return (f'{LR_START}\n<section class="lreport">\n<h2 id="lasry-report">George Lasry&rsquo;s decipherment</h2>\n'
             + '\n'.join(out) + f'\n</section>\n{LR_END}\n')
 
+def lead_contributors(p, order=None):
+    """The people the hero names after 'Contributed by' (provenance contributed) or 'With' (mixed), in display order."""
+    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    if order is None:
+        order = sorted(dict.fromkeys(c['who'] for c in cs),
+                       key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
+    return [w for w in order if p.get('provenance') in ('contributed', 'mixed') and CONTRIB[w]['kind'] == 'person'
+            and any(c['who'] == w and c['role'] not in ('pointer', 'prior solution') for c in cs)]
+
 def credits_html(p):
     """The hero's credits line: everyone credited on the page's target(s), grouped by person, linked to contributors.html."""
     cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
@@ -453,8 +462,7 @@ def credits_html(p):
     order = sorted(people, key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
     bit = lambda w: f'<a href="contributors.html#{w}">{html.escape(CONTRIB[w]["name"])}</a> ({roles_text(w)})'
     # a contributed or mixed result names its contributors first, then everyone else credited
-    outside = [w for w in order if p.get('provenance') in ('contributed', 'mixed') and CONTRIB[w]['kind'] == 'person'
-               and any(c['who'] == w and c['role'] not in ('pointer', 'prior solution') for c in cs)]
+    outside = lead_contributors(p, order)
     rest = [w for w in order if w not in outside]
     parts = []
     if outside: parts.append(('Contributed by ' if p['provenance'] == 'contributed' else 'With ') + ' and '.join(bit(w) for w in outside))
@@ -1231,8 +1239,13 @@ def readjump_html(page, lr, tb):
 
 CITE_ROLES = [r for r in CR.DIRECT if r != 'pointer']      # a pointer to a source, or a key used, is credited, not cited
 def cite_authors(page):
-    """The authors a citation names: the page's author and every person who contributed directly to its target(s).
-    A contributed result names its contributors first."""
+    """The authors a citation names. A contributed or mixed result names only the people on the hero's
+    'Contributed by' / 'With' line who have a citable role (the page's author only if named there, user's rule
+    1 Dec 2026). Otherwise the page's author and every person who contributed directly to its target(s)."""
+    lead = lead_contributors(page)
+    if lead:
+        cited = [w for w in lead if any(c.get('who') == w and c.get('role') in CITE_ROLES for c in page.get('credits') or [])] or lead
+        return list(dict.fromkeys(plain(CONTRIB[w]['name']) for w in cited))
     own = plain(page.get('author', 'Daniel Bourdeau'))
     cs = [c for c in page.get('credits') or [] if c.get('role') in CITE_ROLES and CONTRIB.get(c.get('who'), {}).get('kind') == 'person']
     order = sorted({c['who'] for c in cs}, key=lambda w: (min(CITE_ROLES.index(c['role']) for c in cs if c['who'] == w), CONTRIB[w]['name']))
