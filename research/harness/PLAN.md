@@ -138,3 +138,23 @@ Pick the cheapest model that keeps false drops near zero. Re-run the eval whenev
 - **Promotion:** the plan keeps it manual (stage 8). Auto-promote after an Opus skeptic pass is possible, but every
   `open` puts a cipher in front of solvers.
 - **Issue claim** (SWEEP.md §2): needed for contributors, maybe not for your own runs.
+
+## Review by Brice Dudout (PR #1128, 1 Dec 2026) and what was changed
+
+- **Deterministic prior art moved into code** (`funnel.py dedup` → `auto_prior` on each row, shown to the agents by
+  `show`): a grep of `unsolved.htm` for the row's shelfmark tokens, record numbers and R-numbers, keeping link targets
+  (Tomokiyo puts PARES ids in hrefs) and noting a "Solved" label; and the open pull requests whose title, branch or
+  files name those tokens (`gh pr list`). On the gold rows it flags n12 (cat. 625, PARES 2208053, "Solved") with no
+  false hit elsewhere. `queue` skips rows an open PR names (`--include-pr` to override).
+- **`priorart.md`**: quote the DECODE Status field of any R-number; search `pangoleen/cipher-readings`, WAINUT,
+  HistoCrypt, Cryptologia and the repo's open PRs; an "archive → standard edition" table (CSP Spain, L&P, CSP
+  Foreign/Domestic/Venetian, HMC, Edizione nazionale, Nunziature, Négociations, Austro-Turcica …); `read` needs a
+  citation to the same document (date, correspondents, incipit or folio); an extract or summary is `partly_read`
+  (closes the row as partly read); an archive's "deciphered" note alone is not a citation.
+- **`leaf.md`**: Gallica full size through `openapi.bnf.fr/iiif/image/v3/.../full/max/...`; match a neighbouring
+  decipherment to the letter (date, correspondents, first words, length) and say whether it matches; page images
+  never go into the repository or the site, not even as crops (DECODE, BL, AGAD above all).
+- **Not done yet**: `blind_known.py` should also hide catalogue numbers inside `targets/*/NOTES.md` for gold rows
+  (n14 artefact); the open-PR check matches titles, branches and file names, not the contents of `leads.json`
+  diffs; reserved leads only matter for vetting existing leads (a sweep row that matches a lead is `known` and never
+  queued).

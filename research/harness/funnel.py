@@ -183,6 +183,76 @@ def norm(s):
     return re.sub(r'\s+', ' ', (s or '')).strip()
 
 
+
+# ---- deterministic prior-art checks (B. Dudout's review of PR #1128): run in code at dedup, cannot be skipped ----
+
+def _tomokiyo_text():
+    p = os.path.join(ROOT, 'unsolved.htm')
+    if not os.path.exists(p):
+        return ''
+    raw = open(p, 'rb').read()
+    for enc in ('utf-8', 'cp932', 'shift_jis'):
+        try:
+            t = raw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    else:
+        t = raw.decode('utf-8', 'replace')
+    t = re.sub(r'<a\s[^>]*href="([^"]+)"[^>]*>', lambda m: ' ' + m.group(1) + ' ', t, flags=re.I)   # link targets carry record numbers
+    t = re.sub(r'<[^>]+>', ' ', t)
+    return re.sub(r'\s+', ' ', t)
+
+
+def _open_prs():
+    """Open pull requests of the repository as searchable text: number, title, branch, changed files."""
+    import subprocess
+    try:
+        out = subprocess.run(['gh', 'pr', 'list', '--repo', 'dbourdeau/cyphersolver', '--state', 'open', '--limit',
+                              '300', '--json', 'number,title,headRefName,files'], capture_output=True, text=True,
+                             timeout=120, encoding='utf-8')
+        prs = json.loads(out.stdout or '[]')
+    except Exception as e:                       # gh missing or offline: record it, do not fail the dedup
+        print('open-PR check skipped:', e)
+        return None
+    return [(p['number'], f"PR #{p['number']} {p['title']} {p['headRefName']} "
+             + ' '.join(f.get('path', '') for f in p.get('files') or [])) for p in prs]
+
+
+def _tokens(r):
+    """Distinctive strings for a row: shelfmark-shaped tokens (letters + digits, 6-30 chars, e.g. LEG,54,DOC.13,
+    Or. 944, RA-EA-5965), long record numbers and DECODE R-numbers. Whole long shelfmark strings and month-year
+    fragments are left out (they matched nothing or the wrong entry on the gold rows)."""
+    path = norm(r.get('path'))
+    toks = set()
+    if 6 <= len(path) <= 40:
+        toks.add(path)
+    for m in re.findall(r'[A-Z][A-Za-z]*[.,]?\s?[\w.,/-]*\d[\w.,/-]*', path):
+        m = m.strip(' ,;.')
+        month = re.match(r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s\d{4}$', m)
+        punct = any(c in m for c in ',.-/')
+        if 6 <= len(m) <= 30 and punct and not month:
+            toks.add(m)
+    for src in (path, r.get('url') or '', str(r.get('id') or ''), r.get('desc') or ''):
+        toks.update(re.findall(r'\b\d{6,}\b', src))
+        toks.update(re.findall(r'\bR\d{3,5}\b', src))
+    return sorted(t for t in toks if t and len(t) >= 6)
+
+
+def auto_prior(rows, tomo, prs):
+    for r in rows:
+        hits = []
+        for t in _tokens(r):
+            for m in re.finditer(re.escape(t), tomo):
+                ctx = tomo[max(0, m.start() - 500): m.end() + 400]
+                hits.append({'token': t, 'solved_label': bool(re.search(r'\bSolved\b', tomo[max(0, m.start() - 700):m.start()])),
+                             'context': ctx})
+                break
+        pr = [n for n, text in (prs or []) if any(t in text for t in _tokens(r))]
+        r['auto_prior'] = {'tomokiyo': hits[:3], 'open_prs': pr,
+                           'open_prs_checked': prs is not None}
+
+
 def cmd_dedup(a):
     import known
     own = os.path.relpath(os.path.abspath(a.dir), ROOT).replace('\\', '/')
@@ -216,6 +286,12 @@ def cmd_dedup(a):
                                                                 if related else 'no match'),
                              'by': 'known.py corpus'})
         r['stage'] = verdict
+    auto_prior(todo, _tomokiyo_text(), _open_prs())
+    flagged = [r for r in todo if r['auto_prior']['tomokiyo'] or r['auto_prior']['open_prs']]
+    for r in flagged:
+        ap = r['auto_prior']
+        print(f"n{r['n']}: Tomokiyo {len(ap['tomokiyo'])} hit(s)"
+              f"{' (SOLVED label)' if any(h['solved_label'] for h in ap['tomokiyo']) else ''}; open PRs {ap['open_prs']}")
     save(a.dir, st)
     print(f'deduped {len(todo)}: ' + ', '.join(f"{s} {sum(1 for r in todo if r['stage'] == s)}"
                                                for s in ('new', 'known')))
@@ -285,7 +361,10 @@ def cmd_queue(a):
     want = {int(x) for x in a.n.split(',')} if a.n else None
     sel = [r for r in rows if r['stage'] == 'new' and (
         (want and r['n'] in want) or (not want and (r.get('rank') or {}).get('tier') in a.tier.split(',')))]
-    sel = sel[:a.limit]
+    held = [r['n'] for r in sel if (r.get('auto_prior') or {}).get('open_prs') and not a.include_pr]
+    if held:
+        print(f'skipped (an open pull request names them; --include-pr to queue anyway): n{held}', file=sys.stderr)
+    sel = [r for r in sel if r['n'] not in held][:a.limit]
     items = []
     # only trust "digitised 0" where the adapter says its count is reliable (LibraryCloud's finding-aid components
     # report 0 even when Houghton has scanned the folder: Harvard sweep, 30 Nov 2026)
@@ -373,7 +452,7 @@ def cmd_ingest(a):
             by = o.get('by') or f'harness {stage}'
             if stage == 'priorart':
                 v = o.get('verdict')
-                if v in ('read', 'duplicate') and C_text_ok(o.get('closed')):
+                if v in ('read', 'partly_read', 'duplicate') and C_text_ok(o.get('closed')):
                     _close(r, v, o['closed'], by)
                 else:
                     r['stage'] = 'leaf'
@@ -573,7 +652,8 @@ def main():
     s = sub.add_parser('queue'); s.add_argument('dir'); s.add_argument('--tier', default='A')
     s.add_argument('--n', help='comma-separated row numbers instead of a tier'); s.add_argument('--limit', type=int,
                                                                                                 default=20)
-    s.add_argument('--by', default='main session'); s.set_defaults(f=cmd_queue)
+    s.add_argument('--by', default='main session'); s.add_argument('--include-pr', action='store_true')
+    s.set_defaults(f=cmd_queue)
     s = sub.add_parser('show'); s.add_argument('dir'); s.add_argument('n', type=int); s.set_defaults(f=cmd_show)
     for name, f in [('ingest', cmd_ingest), ('export', cmd_export), ('check', cmd_check)]:
         s = sub.add_parser(name); s.add_argument('dir'); s.set_defaults(f=f)

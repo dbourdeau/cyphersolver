@@ -14,7 +14,13 @@ ciphertext on the page. You do not decipher anything.
 3. Stop after about 20 requests in total. Never get round a CAPTCHA, a "verify you are human" page or a login wall:
    report the host as blocked. One request every two or three seconds per host.
 
-Download only the few pages you need, into the scratch directory named in your task (never into the repository).
+Routes that work: Gallica/BnF images at full size through
+`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/<ark>/f<n>/full/max/0/default.jpg` (the manifest is
+`https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/<ark>/manifest.json`; `gallica.bnf.fr` itself answers 403).
+
+Download only the few pages you need, into the scratch directory named in your task. **Page images never go into the
+repository or the site, not even as crops**: DECODE, British Library and AGAD images above all (their terms forbid
+it); the write-up stage handles credited snips separately.
 
 ## Look
 
@@ -27,7 +33,10 @@ Download only the few pages you need, into the scratch directory named in your t
 - **Look next door.** Open the units filed immediately before and after (the next record number or folio, the
   sibling items of the same series). A contemporary decipherment or clear copy is often a separate unit
   ("descifrado", "dechiffriert", "Auflösung", a docket "en clair"). Three of eight known-read letters in the gold
-  test of 30 Nov 2026 were read in exactly this way, and only the skeptic found it.
+  test of 30 Nov 2026 were read in exactly this way, and only the skeptic found it. **When a neighbour holds clear
+  text or a decipherment, match it to this letter**: date, correspondents, first words, length (number of lines or
+  groups). Say in `notes` whether it matches, and if it does the verdict is `glossed` (gold n13 opened the neighbour
+  but did not compare it, and ended unvetted).
 
 ## Verdict
 

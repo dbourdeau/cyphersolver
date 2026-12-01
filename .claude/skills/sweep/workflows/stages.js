@@ -45,7 +45,7 @@ async function leafSlot(fn) {
   try { return await fn() } finally { leafSlots++; const w = waiting.shift(); if (w) w() }
 }
 
-const S4 = { type: 'object', properties: { n: { type: 'number' }, verdict: { type: 'string', enum: ['pass', 'read', 'duplicate'] }, closed: { type: 'string' } }, required: ['n', 'verdict'] }
+const S4 = { type: 'object', properties: { n: { type: 'number' }, verdict: { type: 'string', enum: ['pass', 'read', 'partly_read', 'duplicate'] }, closed: { type: 'string' } }, required: ['n', 'verdict'] }
 const S5 = { type: 'object', properties: { n: { type: 'number' }, leaf: { type: 'string', enum: ['bare', 'partly_glossed', 'glossed', 'not_cipher', 'no_image'] } }, required: ['n', 'leaf'] }
 const S6 = { type: 'object', properties: { n: { type: 'number' }, verdict: { type: 'string', description: '"open" if the vetting block has verdict open, else "unvetted" or the closing verdict' } }, required: ['n', 'verdict'] }
 const S7 = { type: 'object', properties: { n: { type: 'number' }, refuted: { type: 'boolean' }, new_verdict: { type: 'string' } }, required: ['n', 'refuted'] }
