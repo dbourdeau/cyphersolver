@@ -26,59 +26,96 @@ export async function addShelf({ world, camera, element, current, active, onTake
   if (!list.length || !(lib || layout)) return null;
   const entries = [...list.filter(e => e.kind !== 'unsolved'), ...list.filter(e => e.kind === 'unsolved')];
   const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
-  let chosen, along, outward, centre, stand;
+  let chosen, along, outward, centre, stand, removedSlots = new Set();
+  const bays = [];      // the stretches of case that hold lent books: { centre, along, outward, stand }
   if (layout) {
     const l = layout(entries, current);
     ({ along, outward, centre, stand } = l);
     chosen = l.slots.map(s => ({ s }));
+    bays.push({ centre, along, outward, stand, index: 0 });
   } else {
-  // ---- choose the volumes to lend: the top book of each pile in the case nearest the anchor -----------
-  const candidates = [];
+  // ---- choose the volumes to lend, bay by bay ---------------------------------------------------------
+  // Every lendable volume in the glazed cases is grouped by the case face it stands in (its outward direction
+  // and the plane of the face) and cut into bays one post-to-post stretch long. The bays are filled nearest
+  // the reading table first (the left wall case), so the first books are the ones in view from the table.
+  const up = new THREE.Vector3(0, 1, 0);
+  const faces = new Map();
   for (const s of lib.slots) {
     s.matrix.decompose(pos, q, sc);
     if (s.wrapped || s.w < .7 || s.h < .16 || pos.y < EYE.min || pos.y > EYE.max) continue;
-    if (pos.distanceTo(ANCHOR) > REACH) continue;
-    candidates.push({ s, p: pos.clone(), q: q.clone() });
+    const out = new THREE.Vector3(0, 0, 1).applyQuaternion(q).setY(0).normalize();
+    const turn = Math.round(Math.atan2(out.x, out.z) / (Math.PI / 4));
+    const dir = new THREE.Vector3(Math.sin(turn * Math.PI / 4), 0, Math.cos(turn * Math.PI / 4));
+    const key = `${turn}:${Math.round(pos.dot(dir) / 2)}`;
+    if (!faces.has(key)) faces.set(key, { out: new THREE.Vector3(), cands: [] });
+    faces.get(key).out.add(out);                  // the face's real direction: the mean of its volumes'
+    faces.get(key).cands.push({ s, p: pos.clone(), q: q.clone() });
   }
-  if (!candidates.length) return null;
-  // the case's direction: the volumes' own x axis; its outward face: their +z
-  along = new THREE.Vector3(1, 0, 0).applyQuaternion(candidates[0].q).setY(0).normalize();
-  outward = new THREE.Vector3(0, 0, 1).applyQuaternion(candidates[0].q).setY(0).normalize();
-  // keep to one stretch of the case between its posts: the window along it that holds the most volumes
-  const at = c => c.p.dot(along), SPAN = 5.2;
-  let best = 0, from = 0;
-  for (const c of candidates) {
-    const n = candidates.filter(d => at(d) >= at(c) && at(d) <= at(c) + SPAN).length;
-    if (n > best) { best = n; from = at(c); }
+  const SPAN = 5.2;
+  const bayList = [];
+  for (const f of faces.values()) {
+    f.out.normalize();
+    const al = new THREE.Vector3().crossVectors(up, f.out).normalize();
+    f.cands.sort((x, y) => x.p.dot(al) - y.p.dot(al));
+    let cur = null;
+    for (const c of f.cands) {
+      if (!cur || c.p.dot(al) > cur.from + SPAN) { cur = { from: c.p.dot(al), along: al, outward: f.out, cands: [] }; bayList.push(cur); }
+      cur.cands.push(c);
+    }
   }
-  const inBay = candidates.filter(c => at(c) >= from && at(c) <= from + SPAN);
-  // Stand in front of that stretch, and lend only volumes that can be seen from there: posts, rails and
-  // other piles hide some of them. Glass does not count as a blocker.
-  centre = inBay.reduce((a, c) => a.add(c.p), new THREE.Vector3()).divideScalar(inBay.length);
-  stand = centre.clone().addScaledVector(outward, 9.5).add(new THREE.Vector3(0, .4, 0));
+  for (const bay of bayList) {
+    bay.centre = bay.cands.reduce((a, c) => a.add(c.p), new THREE.Vector3()).divideScalar(bay.cands.length);
+    bay.stand = bay.centre.clone().addScaledVector(bay.outward, 9.5).add(new THREE.Vector3(0, .4, 0));
+  }
+  const usable = bayList.filter(b => b.cands.length >= 4)
+    .sort((x, y) => x.centre.distanceTo(ANCHOR) - y.centre.distanceTo(ANCHOR));
+  if (!usable.length) return null;
+  // Lend only volumes that can be seen from in front of their bay: posts, rails and other piles hide some.
+  // Glass does not count as a blocker.
   const sight = new THREE.Raycaster();
   const blockers = [];
   world.traverse(o => { if (o.isMesh && !(o.material?.transparent)) blockers.push(o); });
-  const seen = inBay.filter(c => {
-    const toward = c.p.clone().sub(stand), far = toward.length();
-    sight.set(stand, toward.normalize()); sight.far = far + 2;
-    const hit = sight.intersectObjects(blockers, false)[0];
-    return hit && hit.distance > far - c.s.d / 2 - .45;        // the first thing hit is this volume's own face
-  });
-  const piles = new Map();
-  for (const c of seen) {
-    const key = `${Math.round(c.p.dot(along) / .9)}:${Math.round(c.p.y / 3.2)}`;   // a pile on one shelf
-    if (!piles.has(key)) piles.set(key, []);
-    piles.get(key).push(c);
-  }
-  const ordered = [...piles.values()].map(p => p.sort((a, b) => b.p.y - a.p.y))
-    .sort((a, b) => a[0].p.dot(along) - b[0].p.dot(along));
+  const removedAll = new Set(), lentSlots = new Set();
   chosen = [];
-  // every other volume of a pile, so that no lent book lies directly on another and each shows its whole spine
-  for (let depth = 0; chosen.length < list.length && depth < 9; depth += 2)
-    for (const pile of ordered) if (pile[depth] && chosen.length < list.length) chosen.push(pile[depth]);
-  // solved books on the upper shelves, unsolved ones below
-  chosen.sort((a, b) => b.p.y - a.p.y || a.p.dot(along) - b.p.dot(along));
+  for (const [bi, bay] of usable.entries()) {
+    if (chosen.length >= list.length) break;
+    const seen = bay.cands.filter(c => {
+      const toward = c.p.clone().sub(bay.stand), far = toward.length();
+      sight.set(bay.stand, toward.normalize()); sight.far = far + 2;
+      const hit = sight.intersectObjects(blockers, false)[0];
+      return hit && hit.distance > far - c.s.d / 2 - .45;        // the first thing hit is this volume's own face
+    });
+    const piles = new Map();
+    for (const c of seen) {
+      const key = `${Math.round(c.p.dot(bay.along) / .9)}:${Math.round(c.p.y / 3.2)}`;   // a pile on one shelf
+      if (!piles.has(key)) piles.set(key, []);
+      piles.get(key).push(c);
+    }
+    const ordered = [...piles.values()].map(p => p.sort((a, b) => b.p.y - a.p.y))
+      .sort((a, b) => a[0].p.dot(bay.along) - b[0].p.dot(bay.along));
+    // Every other volume of a pile, so that no lent book lies directly on another and each shows its whole
+    // spine, and only where the book has room (clearance(), below).
+    const room = clearance(lib, bay.centre, SPAN + 4, removedAll);
+    const before = chosen.length;
+    const tryLend = c => {
+      if (!c || chosen.length >= list.length || lentSlots.has(c.s)) return;
+      const fit = room.fit(c.s, lentSlots);
+      if (!fit) return;
+      for (const r of fit.remove) removedAll.add(r);
+      c.s.fit = fit; c.bay = bi; lentSlots.add(c.s); chosen.push(c);
+    };
+    for (let depth = 0; chosen.length < list.length && depth < 9; depth += 2) for (const pile of ordered) tryLend(pile[depth]);
+    for (let depth = 1; chosen.length < list.length && depth < 9; depth += 2) for (const pile of ordered) {
+      if (lentSlots.has(pile[depth - 1]?.s) || lentSlots.has(pile[depth + 1]?.s)) continue;
+      tryLend(pile[depth]);
+    }
+    if (chosen.length > before) bays.push({ ...bay, index: bays.length });
+  }
+  for (const c of chosen) c.bay = bays.findIndex(x => x.centre === usable[c.bay].centre);
+  removedSlots = removedAll;
+  ({ along, outward, centre, stand } = bays[0] || usable[0]);
+  // bay by bay; in each, the books in reading order: top shelf first, along the case
+  chosen.sort((a, b) => a.bay - b.bay || b.p.y - a.p.y || a.p.dot(bays[a.bay].along) - b.p.dot(bays[a.bay].along));
   }
 
   // ---- the lent books: each wears its own model's spine, boards and page edges ----------------------------
@@ -141,15 +178,17 @@ export async function addShelf({ world, camera, element, current, active, onTake
     const c = chosen[i]; if (!c) return;
     const { s } = c;
     if (!s.upright) lib.setShown(s, false);
+    if (i === 0) for (const r of removedSlots) lib.setShown(r, false);   // neighbours taken out to make room
     const tone = new THREE.Color(e.spine?.color || s.cover).lerp(new THREE.Color(LOOK.baked ? 0xa67a50 : 0xb8ad98), .55);
     const plain = LOOK.baked ? new THREE.MeshBasicMaterial({ color: tone, toneMapped: false }) : new THREE.MeshStandardMaterial({ color: tone, roughness: .96 });
     // BoxGeometry faces: +x, -x, +y (the upper board), -y, +z (the spine, facing the glass), -z (fore-edge)
     // flat: boards on +y/-y; upright (standing on a shelf): boards on +x/-x. The spine is +z either way.
     const mats = s.upright ? [plain, plain, edgeColor, edgeColor, plain, edgeColor] : [edgeColor, edgeColor, plain, plain, plain, edgeColor];
-    const mesh = new THREE.Mesh(new THREE.BoxGeometry(s.w + .02, s.h, s.d + .02), mats);
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(s.w, s.h, s.fit?.depth ?? s.d), mats);
     mesh.castShadow = mesh.receiveShadow = true;
     s.matrix.decompose(mesh.position, mesh.quaternion, sc);
-    mesh.userData = { entry: e, slot: s, home: mesh.position.clone(), out: 0, want: 0,
+    if (s.fit?.shift) mesh.position.addScaledVector(new THREE.Vector3(0, 0, 1).applyQuaternion(mesh.quaternion), s.fit.shift);
+    mesh.userData = { entry: e, slot: s, bay: c.bay ?? 0, home: mesh.position.clone(), out: 0, want: 0,
       outward: new THREE.Vector3(0, 0, 1).applyQuaternion(mesh.quaternion) };
     mesh.visible = e.id !== current;                     // the book on the table leaves a gap in its pile
     world.add(mesh); books.push(mesh);
@@ -270,9 +309,10 @@ export async function addShelf({ world, camera, element, current, active, onTake
   // Where to stand to see the lent books: in front of the case, at eye level.
   // Stand back far enough that every lent book fits in the clear band of the screen, between the title
   // panel at the top and the control bar at the foot (measured from the page, so it follows the layout).
-  function viewpoint() {
+  function viewpoint(bay = 0) {
     const box = new THREE.Box3();
-    for (const m of books) if (m.visible) box.expandByPoint(m.userData.home);
+    const facing = bays[bay]?.outward ?? outward;
+    for (const m of books) if (m.visible && m.userData.bay === bay) box.expandByPoint(m.userData.home);
     if (box.isEmpty()) return { position: stand.clone(), target: centre.clone() };
     const H = element.clientHeight || innerHeight;
     const top = Math.min(H * .4, document.querySelector('header')?.getBoundingClientRect().bottom ?? 0) + 24;
@@ -283,10 +323,10 @@ export async function addShelf({ world, camera, element, current, active, onTake
     const distance = Math.max(7, (size.y + .9) / (2 * half * band));
     // move the aim up so the books' middle lands in the middle of the band, not of the screen
     const target = mid.clone().add(new THREE.Vector3(0, shift * 2 * half * distance, 0));
-    return { position: target.clone().addScaledVector(outward, distance), target };
+    return { position: target.clone().addScaledVector(facing, distance), target };
   }
   return {
-    take, viewpoint, books,
+    take, viewpoint, books, bays,
     update(now) {
       let changed = dirty; dirty = false;
       for (const m of books) {   // a pointed-at book slides partway out of its pile
@@ -315,6 +355,120 @@ export async function addShelf({ world, camera, element, current, active, onTake
         changed = true;
       }
       return changed;
+    },
+  };
+}
+
+// ---- clearance -----------------------------------------------------------------------------------------
+// Oriented boxes for every instanced part of the room near the shelf (volumes, boards, rails, case backs), each
+// with the lendable volume it belongs to, if any. fit(slot) says whether a book can stand in the slot's place:
+//  - the slot's own parts are hidden and do not count;
+//  - a neighbouring volume the book would cut into is taken out too, but only one that nothing rests on, that is
+//    not a wrapped bundle (its tongue would stay behind) and that is not beneath the book itself;
+//  - the case (a board, a rail, the back panel) is never cut: where only the back is in the way the book is made
+//    shallower from the back, by at most a third; anything else and the slot is not used.
+const EPS = .006;                         // about a millimetre: touching is allowed, passing through is not
+export function obbOf(matrix, box) {
+  const c = box.getCenter(new THREE.Vector3()).applyMatrix4(matrix), size = box.getSize(new THREE.Vector3()).multiplyScalar(.5);
+  const e = matrix.elements, ax = [0, 1, 2].map(i => new THREE.Vector3(e[i * 4], e[i * 4 + 1], e[i * 4 + 2]));
+  const half = ax.map((a, i) => { const l = a.length(); a.divideScalar(l || 1); return size.getComponent(i) * l; });
+  return { c, ax, half, r: Math.hypot(...half) };
+}
+// how far A and B pass into each other (0 when they are apart or only touch)
+export function penetration(A, B, eps = EPS) {
+  const d = B.c.clone().sub(A.c);
+  if (d.length() > A.r + B.r) return 0;
+  const axes = [...A.ax, ...B.ax];
+  for (const a of A.ax) for (const b of B.ax) { const x = a.clone().cross(b); if (x.lengthSq() > 1e-8) axes.push(x.normalize()); }
+  let least = Infinity;
+  for (const L of axes) {
+    const ra = A.ax.reduce((s, a, i) => s + A.half[i] * Math.abs(a.dot(L)), 0);
+    const rb = B.ax.reduce((s, a, i) => s + B.half[i] * Math.abs(a.dot(L)), 0);
+    const pen = ra + rb - Math.abs(d.dot(L));
+    if (pen < eps) return 0;
+    least = Math.min(least, pen);
+  }
+  return least;
+}
+// the overlap of B with A along A's own axis i, and on which side of A it lies
+function alongAxis(A, B, i) {
+  const L = A.ax[i], d = B.c.clone().sub(A.c).dot(L);
+  const rb = B.ax.reduce((s, a, k) => s + B.half[k] * Math.abs(a.dot(L)), 0);
+  return { pen: A.half[i] + rb - Math.abs(d), side: Math.sign(d) };
+}
+export function clearance(lib, centre, radius, removed = new Set()) {
+  const m4 = new THREE.Matrix4(), owner = new Map(), items = [];
+  for (const s of lib.slots) for (const [zone, material, index] of s.parts) {
+    const mesh = lib.meshFor(zone, material); if (mesh) owner.set(mesh.uuid + ':' + index, s);
+  }
+  const at = new THREE.Vector3();
+  for (const mesh of lib.instanced()) {
+    mesh.updateMatrixWorld(true);
+    if (!mesh.geometry.boundingBox) mesh.geometry.computeBoundingBox();
+    for (let i = 0; i < mesh.count; i++) {
+      mesh.getMatrixAt(i, m4);
+      if (Math.abs(m4.determinant()) < 1e-12) continue;
+      m4.premultiply(mesh.matrixWorld);
+      const o = obbOf(m4, mesh.geometry.boundingBox);
+      if (o.c.distanceTo(centre) > radius + o.r) continue;
+      items.push({ o, slot: owner.get(mesh.uuid + ':' + i) ?? null });
+    }
+  }
+  const box = new THREE.Box3();
+  const slotBox = (s, depth = s.d, shift = 0) => {
+    box.min.set(-s.w / 2, -s.h / 2, -depth / 2 + shift); box.max.set(s.w / 2, s.h / 2, depth / 2 + shift);
+    return obbOf(s.matrix, box);
+  };
+  const lentBox = s => slotBox(s, s.fit?.depth ?? s.d, s.fit?.shift ?? 0);
+  const partsOf = new Map();
+  for (const it of items) if (it.slot) { if (!partsOf.has(it.slot)) partsOf.set(it.slot, []); partsOf.get(it.slot).push(it.o); }
+  const middle = s => { const ps = partsOf.get(s) || []; return ps.reduce((a, o) => a + o.c.y, 0) / (ps.length || 1); };
+  const up = new THREE.Vector3(0, 1, 0);
+  // does anything still standing rest on volume n: a part of another volume, or a lent book, just above it?
+  function holdsUp(n, lentBoxes) {
+    const own = partsOf.get(n) || [];
+    const raised = own.map(o => ({ ...o, c: o.c.clone().addScaledVector(up, .035) }));
+    const floor = Math.max(...own.map(o => o.c.y));
+    for (const it of items) {
+      if (it.slot === n || (it.slot && removed.has(it.slot)) || it.o.c.y <= floor) continue;
+      if (raised.some(o => penetration(o, it.o))) return true;
+    }
+    for (const L of lentBoxes) if (L.c.y > floor && raised.some(o => penetration(o, L))) return true;
+    return false;
+  }
+  return {
+    removed,
+    remove(s) { removed.add(s); },
+    fit(s, lent) {
+      let depth = s.d, shift = 0;
+      let A = slotBox(s);
+      // the case first: only the back may be dealt with, by a shallower book
+      for (const it of items) {
+        if (it.slot || !penetration(A, it.o)) continue;
+        const z = alongAxis(A, it.o, 2);
+        const free = s.d - z.pen - EPS;
+        if (z.side > 0 || free < s.d * .67) return null;   // on the glass side, or too deep a cut
+        if (free < depth) { depth = free; shift = (s.d - depth) / 2; }
+      }
+      if (depth !== s.d) {
+        A = slotBox(s, depth, shift);
+        for (const it of items) if (!it.slot && penetration(A, it.o)) return null;
+      }
+      const others = [...lent].map(lentBox);
+      if (others.some(L => penetration(A, L))) return null;
+      const remove = new Set();
+      for (const it of items) {
+        const n = it.slot;
+        if (!n || n === s || removed.has(n) || remove.has(n) || lent.has(n) || !penetration(A, it.o)) continue;
+        if (n.wrapped) return null;
+        if (middle(n) < A.c.y - A.half[1] * .6) return null;   // it lies under the book and holds it up
+        remove.add(n);
+      }
+      for (const n of remove) removed.add(n);
+      const blocked = [...remove].some(n => holdsUp(n, [...others, A]));
+      for (const n of remove) removed.delete(n);
+      if (blocked) return null;
+      return { depth, shift, remove: [...remove] };
     },
   };
 }

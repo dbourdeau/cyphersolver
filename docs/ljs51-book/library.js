@@ -2054,6 +2054,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const instancedFor=new Map(), hidden=new THREE.Matrix4().makeScale(0,0,0);
   // Hide or restore the baked parts of a lendable volume.
   world.userData.librarySlots={slots:shelfSlots,
+    // the instanced batches, for clearance tests: every box of the room's cases, volumes, boards and rails
+    instanced:()=>{const all=[];world.traverse(o=>{if(o.isInstancedMesh)all.push(o);});return all;},   // the wrapper tongues too
+    meshFor:(zone,material)=>instancedFor.get(zone)?.get(material)??null,
     setShown(slot,shown){
       for(const [zone,material,index] of slot.parts){
         const mesh=instancedFor.get(zone)?.get(material);if(!mesh)continue;

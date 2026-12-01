@@ -108,10 +108,22 @@ const ROWS = [{ kind: 'solved', board: 2.28, room: 1.30, spines: -14.80, ceiling
   { kind: 'unsolved', board: .895, room: 1.16, spines: -14.555, ceiling: 2.10, full: true }];   // books there reach the board above
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 
+// ---- the scanned books, one by one -------------------------------------------------------------------
+// Where each scanned book starts and ends along its row, read off straight-on pictures of the sharp scan
+// (targets/_bookshelf/mgshoot.py + mgbounds.py, 30 Nov 2026): the dark gaps between spines. The first and last
+// values of each row are the inner faces of the case's side posts.
+const BOUNDS = {
+  solved: [-1.265, -1.137, -0.991, -0.809, -0.627, -0.445, -0.274, -0.08, 0.157, 0.352, 0.528, 0.68, 0.886, 1.117,
+    1.366, 1.67, 1.883, 2.168, 2.448, 2.697, 2.971, 3.195, 3.335, 3.469, 3.615, 3.73, 3.839, 3.943, 4.107],
+  unsolved: [-1.259, -1.143, -0.931, -0.663, -0.499, -0.293, -0.086, 0.084, 0.181, 0.431, 0.607, 0.856, 1.05, 1.421,
+    1.646, 1.767, 1.992, 2.181, 2.393, 2.569, 2.794, 2.971, 3.171, 3.396, 3.657, 3.791, 3.87],
+};
+
 // ---- carving the scanned books out where the lent ones stand ------------------------------------------
-// The scan is one surface: its books are part of the room mesh. Where a row of lent books stands, the scan's
-// triangles in each lent book's own footprint are removed, so it stands in the row in place of the scanned
-// volumes there, touching its neighbours. The slot of the book out on the table is left as scanned.
+// The scan is one surface: its books are part of the room mesh. A row of lent books takes the place of a run of
+// whole scanned books, from one gap between spines to another, so no scanned book is ever cut in half or left
+// standing inside a lent one. The run is emptied from the board to the board above and back past the depth
+// of the books. The place of the book out on the table stays empty, as on a real shelf.
 const shelfRoom = { scene: null, scans: new Set(), regions: [] };
 const inside = (p, r) => {
   const a = p.x * ALONG.x + p.z * ALONG.z, d = p.x * OUTWARD.x + p.z * OUTWARD.z;
@@ -121,45 +133,85 @@ function carve(scan) {
   if (!shelfRoom.regions.length || scan.userData.carved) return;
   scan.userData.carved = true;
   scan.updateMatrixWorld(true);
-  const v = new THREE.Vector3(), c = new THREE.Vector3();
+  const c = new THREE.Vector3();
   scan.traverse(o => {
     if (!o.isMesh || !o.geometry.index) return;
     const pos = o.geometry.attributes.position, idx = o.geometry.index.array, keep = [];
     const world = new THREE.Vector3();
     for (let t = 0; t < idx.length; t += 3) {
       c.set(0, 0, 0);
-      for (let k = 0; k < 3; k++) c.add(world.fromBufferAttribute(pos, idx[t + k]).applyMatrix4(o.matrixWorld));
+      let any = false;
+      for (let k = 0; k < 3; k++) {
+        world.fromBufferAttribute(pos, idx[t + k]).applyMatrix4(o.matrixWorld);
+        c.add(world);
+        if (!any && shelfRoom.regions.some(r => inside(world, r.core))) any = true;   // a corner well inside the run
+      }
       c.multiplyScalar(1 / 3);
-      if (!shelfRoom.regions.some(r => inside(c, r))) keep.push(idx[t], idx[t + 1], idx[t + 2]);
+      if (!any && !shelfRoom.regions.some(r => inside(c, r))) keep.push(idx[t], idx[t + 1], idx[t + 2]);
     }
     if (keep.length !== idx.length) o.geometry.setIndex(keep);
   });
 }
+// The run of whole scanned books a row of lent books replaces: from bound i to bound j, at least as wide as
+// the books need and as little wider as possible, near the middle of the case. The books are then widened a
+// little to fill it exactly, so they stand shoulder to shoulder like the books around them.
+function chooseRun(bounds, need, middle) {
+  let best = null;
+  for (let i = 0; i < bounds.length; i++) for (let j = i + 1; j < bounds.length; j++) {
+    const width = bounds[j] - bounds[i];
+    if (width < need) continue;
+    if (width > need * 1.35) break;
+    const score = (width - need) * 3 + Math.abs((bounds[i] + bounds[j]) / 2 - middle);
+    if (!best || score < best.score) best = { from: bounds[i], to: bounds[j], score };
+  }
+  return best;
+}
+// The scan has nothing behind its books: where a run is emptied, a dark back and the underside of the board
+// above are put in, so a gap on the shelf (the book out on the table) reads as a shadowed empty place.
+function liner(r) {
+  const g = new THREE.Group(), w = r.along[1] - r.along[0], h = r.y[1] - r.y[0];
+  const mid = (r.along[0] + r.along[1]) / 2, turn = Math.atan2(ALONG.x, ALONG.z) - Math.PI / 2;
+  const back = new THREE.Mesh(new THREE.PlaneGeometry(w, h + .03), new THREE.MeshBasicMaterial({ color: 0x24170e, toneMapped: false }));
+  back.position.copy(ALONG.clone().multiplyScalar(mid).addScaledVector(OUTWARD, r.depth[0] + .38)).setY((r.y[0] + r.y[1]) / 2);
+  back.rotation.y = turn;
+  const top = new THREE.Mesh(new THREE.PlaneGeometry(w + .1, .8), new THREE.MeshBasicMaterial({ color: 0x5a3c24, toneMapped: false }));
+  top.position.copy(ALONG.clone().multiplyScalar(mid).addScaledVector(OUTWARD, r.depth[0] + .78)).setY(r.y[1] + .012);
+  top.rotation.set(Math.PI / 2, turn, 0, 'YXZ');            // facing down, its width along the case
+  g.add(back, top);
+  return g;
+}
 export function mogilaShelfLayout(entries, current = null) {
   const turn = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(ALONG, new THREE.Vector3(0, 1, 0), OUTWARD));
-  const slots = [], rowSpans = [];
+  const slots = [], regions = [];
   for (const row of ROWS) {
     const books = entries.filter(e => (e.kind === 'unsolved') === (row.kind === 'unsolved'))
       .map(e => ({ id: e.id, w: Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40))),
         h: (row.ceiling - row.board) * (row.full ? .985 + .012 * hash(e.id) : .94 + .04 * hash(e.id)), d: .62 }));   // as tall as the row allows, like their neighbours
-    const total = books.reduce((a, b) => a + b.w + .004, 0);
-    let s = MIDDLE - total / 2;
+    if (!books.length) continue;
+    const GAP = .004, need = books.reduce((a, b) => a + b.w + GAP, 0);
+    const run = chooseRun(BOUNDS[row.kind], need, MIDDLE);
+    if (!run) continue;
+    const scale = (run.to - run.from - .008) / need;      // 4 mm clear of the scanned neighbour at each end
+    let s = run.from + .004;
     for (const b of books) {
-      const p = ALONG.clone().multiplyScalar(s + b.w / 2).addScaledVector(OUTWARD, row.spines - .01 - b.d / 2).setY(row.board + b.h / 2 + .006);
+      const w = b.w * scale, gap = GAP * scale;
+      const p = ALONG.clone().multiplyScalar(s + w / 2).addScaledVector(OUTWARD, row.spines - .01 - b.d / 2).setY(row.board + b.h / 2 + .006);
       // narrow dark gaps between volumes, and the slight settle of books that have stood for a long time
       const lean = new THREE.Quaternion().setFromAxisAngle(OUTWARD, (hash(b.id + 'lean') - .5) * .012);
-      slots.push({ ...b, w: b.w - .004, upright: true, spineSide: 1,
+      slots.push({ ...b, w: w - gap, upright: true, spineSide: 1,
         matrix: new THREE.Matrix4().compose(p, lean.multiply(turn.clone()), new THREE.Vector3(1, 1, 1)) });
-      if (b.id !== current) rowSpans.push({ row, from: s, to: s + b.w, top: row.board + b.h });
-      s += b.w + .004;
+      s += w + gap;
     }
+    const depth = [row.spines - 1.05, row.spines + .25], y = [row.board + .02, row.ceiling - .01];
+    regions.push({ along: [run.from + .002, run.to - .002], y, depth,
+      core: { along: [run.from + .03, run.to - .03], y, depth } });
   }
   const centre = ALONG.clone().multiplyScalar(MIDDLE).addScaledVector(OUTWARD, SPINES).setY(1.9);
-  // carve each row's span out of the scan, once
+  // carve each row's run out of the scan, once
   if (!shelfRoom.regions.length) {
-    shelfRoom.regions = rowSpans.map(({ row, from, to, top }) => ({
-      along: [from - .004, to + .004], y: [row.board + .025, top + .015], depth: [row.spines - .72, row.spines + .16] }));
+    shelfRoom.regions = regions;
     for (const scan of shelfRoom.scans) carve(scan);
+    if (shelfRoom.scene) for (const r of regions) shelfRoom.scene.add(liner(r));
   }
   return { slots, along: ALONG.clone(), outward: OUTWARD.clone(), centre, stand: centre.clone().addScaledVector(OUTWARD, 8).setY(2.6) };
 }
