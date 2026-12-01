@@ -51,7 +51,7 @@ main { padding:6px 22px 60px; }
 <main id="main"></main>
 <script>
 const DATA = /*DATA*/null;
-const KEY = 'ljs51-shape-review-v1';
+const KEY = 'ljs51-shape-review-' + DATA.stamp;   // marks belong to one build: shape numbers change between builds
 let st = JSON.parse(localStorage.getItem(KEY) || '{"marks":{},"notes":{}}');
 const save = () => { localStorage.setItem(KEY, JSON.stringify(st)); count(); };
 const $ = id => document.getElementById(id);
@@ -100,7 +100,7 @@ function exportData() {
   const marks = Object.entries(st.marks).map(([k, v]) => { const [g, s] = find(k); return { shape: g.id, cipher: s.c, label: s.l, sign: s.k, letter: s.let, fit: s.fit, to: v.to }; })
     .sort((a, b) => a.shape - b.shape);
   const notes = Object.fromEntries(Object.entries(st.notes).filter(([, v]) => v));
-  return { what: 'Review of the LJS 51 shape groups (shape numbers as on shapes.html)', saved: new Date().toISOString(), marks, notes };
+  return { what: 'Review of the LJS 51 shape groups (shape numbers as on shapes.html)', build: DATA.stamp, saved: new Date().toISOString(), marks, notes };
 }
 $('dl').addEventListener('click', () => {
   const b = new Blob([JSON.stringify(exportData(), null, 1)], { type: 'application/json' });

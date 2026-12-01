@@ -226,3 +226,7 @@ counted as two ciphers (now pooled), and the worst-fitting group members were mo
 229 shapes recur in 3+ ciphers and hold 3,392 of 3,966 signs; the commonest is in 63 ciphers as 19 letters. Shapes
 rarely keep a letter: the best of those in 8+ ciphers is ba' in 8 of 10. Gold check 66/117 pairs grouped, none mixed.
 Method, scores and limits in shapes/README.md.
+
+Review by eye of the shapes (1 Dec 2026, shapes/review_2026-12-01.json): 580 signs in 159 shapes marked as not
+belonging, 17 notes; applied in cluster.py (575 signs taken out). Open for the sign list: 7r.5 S10, 43r.1 S4,
+43r.6 S14, 44r.10 S16 and 103v.2 S9 were marked as the three dots of a word divider, not signs.

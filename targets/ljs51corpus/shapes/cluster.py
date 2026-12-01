@@ -92,6 +92,62 @@ def prune(groups, P, cip, thr, join, small=0.76):
     return groups, moved, len(out) - moved
 
 
+def apply_review(groups, keys, cip, rev, name):
+    """Apply a review by eye (review_make.py): each reviewed shape is found again as the group holding most of its
+    members at review time; its 'keep' signs stay, each 'new' list becomes a group, the rest stand alone; then merges and
+    moves, never putting two signs of one cipher together. Divider pieces stand alone."""
+    pos = {tuple(k): i for i, k in enumerate(keys)}
+    where = lambda: {i: gi for gi, g in enumerate(groups) for i in g}
+    ids = lambda lst: {pos[tuple(m)] for m in lst if tuple(m) in pos}
+    later, out, lost = [], 0, 0
+    for s in rev['shapes']:
+        mem = ids(s['members'])
+        w = where()
+        cnt = {}
+        for i in mem:
+            cnt[w[i]] = cnt.get(w[i], 0) + 1
+        gi, n = max(cnt.items(), key=lambda kv: kv[1]) if cnt else (None, 0)
+        if gi is None or n < len(mem) / 2:
+            lost += 1; continue
+        g = set(groups[gi])
+        keep = ids(s['keep']) & g
+        news = [ids(nl) & g for nl in s['new']]
+        rest = g - keep - set().union(*news) if news else g - keep
+        groups[gi] = sorted(keep)
+        groups += [sorted(nl) for nl in news if nl]
+        groups += [[i] for i in sorted(rest)]
+        out += len(rest)
+        if s.get('merge_with') or s.get('move'):
+            later.append(s)
+    for s in later:
+        w = where()
+        def home(lst):
+            c = {}
+            for i in ids(lst):
+                c[w[i]] = c.get(w[i], 0) + 1
+            return max(c, key=c.get) if c else None
+        if s.get('merge_with'):
+            a, b = home(s['members']), home(s['merge_with'])
+            if a is not None and b is not None and a != b and not ({cip[i] for i in groups[a]} & {cip[i] for i in groups[b]}):
+                groups[b] = sorted(groups[b] + groups[a]); groups[a] = []
+        for k, target in s.get('move', []):
+            i, b = pos.get(tuple(k)), home(target)
+            if i is None or b is None or cip[i] in {cip[x] for x in groups[b]}:
+                continue
+            a = w[i]
+            groups[a] = [x for x in groups[a] if x != i]
+            groups[b] = sorted(groups[b] + [i])
+            w = where()
+    for k in rev.get('dividers', []):
+        i = pos.get(tuple(k))
+        w = where()
+        if i is not None and len(groups[w[i]]) > 1:
+            groups[w[i]] = [x for x in groups[w[i]] if x != i]; groups.append([i])
+    groups = [g for g in groups if g]
+    print(f'review {name}: {len(rev["shapes"])} shapes, {out} signs taken out, {lost} shapes not found again')
+    return groups
+
+
 def main():
     feat = arg('--feat', 'cnn')
     thr = arg('--thr', 0.8, float)
@@ -106,6 +162,9 @@ def main():
     if prune_thr > 0:
         groups, moved, alone = prune(groups, P, cip, prune_thr, arg('--join', 0.75, float), arg('--small', 0.76, float))
         print(f'prune {prune_thr} (groups of 2-3: {arg("--small", 0.76, float)}): {moved} signs moved to a better group, {alone} left on their own')
+    for rv in sorted(Path(__file__).parent.glob('review_*.json')):
+        if '--no-review' not in sys.argv:
+            groups = apply_review(groups, keys, cip, json.loads(rv.read_text(encoding='utf-8')), rv.name)
     # gold check: share of gold pairs that end up in one group, and of gold-group members grouped with no other gold group
     G = json.loads((Path(__file__).parent / 'gold.json').read_text(encoding='utf-8'))['groups']
     where = {}

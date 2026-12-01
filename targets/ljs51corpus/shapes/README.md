@@ -8,6 +8,11 @@ across all the ciphers, whatever letter each stands for. Run from the repository
     python targets/ljs51corpus/shapes/train.py --epochs 30   # the CNN (about 18 min on CPU), feat_cnn.npy
     python targets/ljs51corpus/shapes/cluster.py --feat cnn --thr 0.6 --prune 0.70 --sheet
     python targets/ljs51corpus/shapes/page.py --feat cnn     # docs/ljs51-signs/shapes.json
+    python targets/ljs51corpus/shapes/review.py              # output/ljs51/shapes/review/index.html, the local review page
+    python targets/ljs51corpus/shapes/review_make.py <export.json> targets/ljs51corpus/shapes/review_<date>.json
+
+cluster.py applies every `review_*.json` in this folder after pruning (`--no-review` to leave them out). A review is
+read against the build the reviewer saw: run review_make.py before rebuilding review/index.html.
 
 Working files go to `output/ljs51/shapes/` (git-ignored): `occ/`, `occ.json`, `feat_*.npy`, `cnn.pt`, `clusters_*.json`,
 `sheet_*.png` (one row per shape, for review by eye).
@@ -35,3 +40,17 @@ Working files go to `output/ljs51/shapes/` (git-ignored): `occ/`, `occ.json`, `f
   them by default. Tiles show the occurrence nearest each sign's mean.
 - **Families** (`page.py`): rough, from median stroke counts (closed loops, stroke ends after pruning spurs of about
   two stroke widths, small separate dots); wrong for some shapes, and said so on the page.
+
+## Review by eye (1 Dec 2026, `review_2026-12-01.json`)
+
+The repository owner marked 580 signs in 159 shapes as not belonging, with notes on 17 shapes, on the local review page
+(review.py). review_make.py turns the export into explicit sets per shape (members at review time, keep, new groups);
+the notes read by hand are in its INTERPRET table (marked signs as the shape for 65, 102, 116, 40; split 36; dissolve 89;
+the last five of 112; 103's marked signs are word-divider dots; 258 merged with 259; 65v.2 S18 moved to the V-hooks).
+Applied: 575 signs taken out, all 162 decided shapes found again. After it: 251 groups in 2+ ciphers, 195 in 3+
+(2,803 signs), 87 in 10+, 30 in 30+; gold 65/117. The marked signs' fit had a median of 0.84: the fit score does not
+find them. The reviewer separates variants the network joins (dots, extra or missing strokes, a box inside a sign), so
+a next step is to retrain with the review as supervision (marked pairs as negatives).
+
+Five catalogue signs are word-divider dots, not signs (sign list follow-up): 7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16,
+103v.2 S9.

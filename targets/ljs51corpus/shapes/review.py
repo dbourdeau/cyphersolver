@@ -51,7 +51,7 @@ def main():
             it['fit'] = round(float(P[j] @ rest / (np.linalg.norm(rest) + 1e-9)), 3)
         groups.append({'id': g['id'], 'ciphers': g['ciphers'], 'family': g['family'], 'signs': items})
     page = (HERE / 'review_template.html').read_text(encoding='utf-8')
-    page = page.replace('/*DATA*/null', json.dumps({'groups': groups, 'families': data['families'], 'built': sys.argv[0]},
+    page = page.replace('/*DATA*/null', json.dumps({'groups': groups, 'families': data['families'], 'stamp': __import__('datetime').datetime.now().strftime('%Y%m%d-%H%M%S')},
                                                     ensure_ascii=False, separators=(',', ':')))
     (OUT / 'review').mkdir(exist_ok=True)
     (OUT / 'review' / 'index.html').write_text(page, encoding='utf-8')
