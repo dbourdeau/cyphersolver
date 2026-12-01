@@ -217,6 +217,17 @@ UNSOLVED = [
              P('src/cat2891/v058.jpg', 'f. 55v', ar % ('f. 55v', 58), half='R')]),
 ]
 
+# Special collection: the whole volume, not excerpts (build.py SPECIAL)
+SOLVED.append(dict(id='naf11355', slug='eugenie1859',
+      title='Ciphered dispatches between Napoleon III and the Empress Eugénie, 1859: the complete volume',
+      shortTitle='NAF 11355, complete', date='1859', place='Italy and Paris',
+      shelf='BnF, nouv. acq. fr. 11355 (the whole volume, Gallica views 1–78)',
+      outcome=next(b['outcome'] for b in SOLVED if b['id'] == 'eugenie1859'),
+      cover=dict(style='leather', color='#3a2a1e', gilt=True), paper='paper', heightMm=310,
+      credit='Bibliothèque nationale de France, NAF 11355, via Gallica (btv1b52517729k)',
+      pages=[P('src/naf11355/v%03d.jpg' % v, 'Binding (front)' if v == 1 else 'Gallica view %d' % v, eug % v)
+             for v in range(1, 79)]))
+
 for b in SOLVED:
     b['kind'] = 'solved'
 for b in UNSOLVED:

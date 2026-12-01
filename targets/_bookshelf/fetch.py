@@ -32,6 +32,8 @@ JOBS = {
  'lanssac':   lambda: gallica('lanssac', 'btv1b9060724s', [242, 294, 297, 300, 301, 302, 303, 307, 313, 329]),
  'cat2891':   lambda: gallica('cat2891', 'btv1b100375395', [56, 57, 58]),
  'cat2746':   lambda: gallica('cat2746', 'btv1b52521512h', [35, 36, 37, 38, 51, 52, 53, 54, 61, 62, 63, 64, 65, 66]),
+ # special collection: the whole volume (80 views)
+ 'naf11355':  lambda: gallica('naf11355', 'btv1b52517729k', list(range(1, 81))),
 }
 
 def wellcome():

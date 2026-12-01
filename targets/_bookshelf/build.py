@@ -584,9 +584,9 @@ def write_index():
     json.dump(idx, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
-# complete facsimiles of a whole document (the others are excerpts): LJS 51 and MS 408 in full, and the Agenais
-# mémoire, ff. 152-156 and its dorse
-SPECIAL = {'ljs51', 'voynich', 'memoire1560'}
+# complete facsimiles of a whole document (the others are excerpts): LJS 51 and MS 408 in full, the Agenais
+# mémoire, ff. 152-156 and its dorse, and the Napoleon III-Eugénie dispatch volume NAF 11355
+SPECIAL = {'ljs51', 'voynich', 'memoire1560', 'naf11355'}   # naf11355: NAF 11355, all 78 views of the volume
 
 
 def faces_of(pages, builtin=None):
