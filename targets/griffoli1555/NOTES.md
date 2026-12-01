@@ -214,13 +214,26 @@ What follows from it:
 - His two unsettled digit readings are recorded for the same second pass: r10 `03946` here, `03976` or `03946` in
   his; r06 `2387645` here, `2387643` or `2387645` in his.
 
+**WAINUT's answer (14 Nov 2026, issue #613 after the close).** Asked on the thread whether they would look at the three
+places and update their files, LcCompany for WAINUT replied (https://github.com/dbourdeau/cyphersolver/issues/613,
+comment of 14 Nov 2026, 22:46 UTC) that the six readings look right to them: in all three places their transcription
+has a group with one digit too many (74533, 72423, 65345), which cannot be split into units as it stands, and dropping
+that digit gives exactly the key values for fermi, fugira and fidano. Both of their transcription passes had the extra
+digits, so whether the digits are on the page is for the image to decide. They ask the project to **apply the six after
+its own second pass**: as transcription corrections where the digit is not on the page, as marked repairs where it is;
+the verso then reads with the two futures and the translation should follow. Brice Dudout is to be credited for the
+proposals; the reading stays WAINUT's. Not yet done (1 Dec 2026): the second pass on r09, r20 and v02 has not been made,
+so the files are unchanged.
+
 ## Remaining gaps
 
 - 451 c. 25v (about 19 lines) not transcribed; same key, should read on the same terms. (not attempted)
 - 451 c. 25r r04-r05, r17-r21 and the «...» stretches of 443 c. 315: decoded, not parsed. (not attempted)
 - Units 29, 71, 86, 97 and the single-place values 36, 78, 79, 83, 84, 88. (open codes)
 - 443 c. 315 r09, r20, v01-v04: six readings by Brice Dudout (issue #613) tested and supported, not yet written into
-  the transcription and the reading; three digit corrections wait for a second pass. (not attempted)
+  the transcription and the reading; three digit corrections wait for a second pass. WAINUT agreed on 14 Nov 2026
+  and asked the project to apply all six after that pass (corrections where the digit is absent, marked repairs where
+  it is present), with the translation's two futures. (not attempted)
 - The joined "2_2" groups and the blotted digits on 451 c. 25r; the overwritten sign in r02 is read as 0, not
   certainly. (illegible in part)
 - The held-out test is small (24 words, 77 units). (too short)
