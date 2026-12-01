@@ -1,0 +1,22 @@
+# UNITÉ 72r.12
+
+## Record chains_all.json : 72r.12
+- style: "hooked-loop alphabet: 6-shaped hooked loop (= alif, the most frequent), 4-arrow, ra-hook, 8-loop (= za), slash with a dot, double loop, U, box open on the left, Pi, T, inverted-A, b with a dot, sweeps; dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "intro 72r l.11: ... وكتبت للمشار اليه دام ظله ('and I wrote for the aforementioned, may his shade endure'); after it 72v l.4-5: هذان البيتان نظمتهما فيه ارتجالا وترجمتهما له فحلهما / وارسلهما وهما ('these two verses I composed about him extempore and enciphered (tarjamtuhuma) for him; he solved them and sent them, and they are')"
+- notes: "A worm track crosses the middle of 72r l.12-13."
+- fit_check: "fits: 67 signs vs 69 letters; about 23 groups = 23 words. Second verse and the end of the first checked group by group: لفظا 4, ما 2, ذل 2, من 2, كنت 3, له 2 (over the line end), ناصرا 5, او 2, ضاع 3, من 2, كنت 3 (over the line end), له 2, حافظا 5; the hooked loop is alif in every one of them (ناصرا twice, حافظا twice, او, ضاع, ما), 8-loop = za in لفظا and حافظا. The first verse's opening groups on 72r are not checked one by one (two signs short there overall)."
+- answered: "yes"
+- plaintext.text: "يا مسعدي رقمك زهر ونثر الدر ما فهمت به لا لفظا / ما ذل من كنت له ناصرا او ضاع من كنت له حافظا"
+
+## Ligne keys_eye/REPORT.md
+| 72r.12 | 67 | 67 | 67 | 24 | 10 | 100.0% / 100.0% (57 occ.) | n/a | consistent: the shorter cipher wording is ما فهت به لافظا. |
+
+## keys_eye/72r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 67
+- letters: 67
+- measures: {"signs_total": 67, "letters_total": 67, "aligned_pairs": 67, "shapes": 24, "singleton_shapes": 10, "repeated_occurrences": 57, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ل": ["S15", "S19"]}}
+- verdict: "consistent: the shorter cipher wording is ما فهت به لافظا."
+- notes: "After ما, the three forms are fāʾ (also in حافظا), hāʾ (as in زهر and له) and tāʾ (as in كنت). This spells فهت, “I uttered”, without mīm. After به the final lām of 72r l.13 continues directly with ا ف ظ ا on 72v l.1 as one word لافظا. There is no divider after لا and no second lām. The 67 signs all have a reading."
+- fit_against_record_wording: "67 signs = 67 letters in the cipher spelling. The prose gloss as previously transcribed adds a mīm to فهت and an additional lām in لا لفظا. The verse reads ما فهت به لافظا."

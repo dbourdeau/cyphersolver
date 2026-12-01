@@ -91,8 +91,10 @@ As found on the build pages (`nucci/PROTOCOL_nucci.md`, `nucci_round3/scripts/r3
   figure 1, 3 or 8 opens a pair" was chosen because it was the only cut that aligned cleanly with the two build
   decipherments; it was never compared against a test page.
 - **A dot above a figure makes a word sign:** 4^ che, 6^ the title (V.S., S. Ex., V. Ecc.a), and the pair "4^ 5"
-  per (round 3: 14 of 16 cases in the build alignment). A lone 5 is per. Other dotted signs (5^ 7^ 2^ 9^ 14^ 18^
-  34^ 80^ 81^ 82^) have no value; 5^ stands for q-words on 130r ("quando" once, "quella" twice) but was not put
+  per (round 3: 14 of 16 cases in the build alignment). A lone 5 is per. Eighteen other dotted signs have no value: 5^ 7^ 2^ 9^ 14^ 18^
+  34^ 80^ 81^ 82^, and 0^ 11^ 17^ 30^ 31^ 33^ 35^ 84^, once or twice each on the paired pages (most are in
+  `nucci_round3/r3_dotsigns.txt`; counted in `ciphertext/` on 1 Dec 2026 after the claims review: 37 occurrences on the
+  five pages, plus one unsettled 8?^); 5^ stands for q-words on 130r ("quando" once, "quella" twice) but was not put
   in the table. Round 2 had 7^ = o on weak evidence; round 3 dropped it.
 - **h is not written**, and doubled consonants are mostly written once. The long stroke after many 4s is a pen
   habit, not a sign.
@@ -175,6 +177,11 @@ signs (`nucci_round3/r3_dotsigns.txt`), the split of 131r between the two cipher
 Doubtful words on 131r: line 15 "motichinone", line 17 "uolti", line 23 "pero", line 26 "hora". On 131r line 23
 the decode gives "perche" where the lead agent read "pero(?)".
 
+Seen on 1 Dec 2026 by the write-up agent (Claude Opus 5.5) on the 2000 px image of 131r, after all the work above and not
+checked by a person: line 1 looks like "Io ho uisto ... et trouo che fu mandato", not "Solo uisto ... et come che". The decode of
+130r L01-L02 gives "io o uisto" and "et truouo che", so the slip and the cipher may agree there. The frozen and reviewed readings
+are not changed; the reveal on the page marks those figures uncertain and says why.
+
 ## Word counts on the paired pages (made after the tests, not frozen)
 
 `scripts/word_counts.py` aligns the round-3 decode of each paired page to its reviewed decipherment and marks
@@ -226,8 +233,9 @@ L08 andarne ni[ss]uno
   letters straight from the key, plus the word signs; 8 holes with a supplied or changed letter (di[s]pute,
   uole[r], [c]osi twice, [c]osa, un{?}, d[i], ni[ss]uno); 1 hole resting on an open figure ("necesita", on
   [3/7]);
-  3 unread stretches (L03 end to L04; L05 "de nod per oino"; L07 "udie pe per per"); 15 places with unknown
-  dot-above signs (5^ x4, 7^ x3, 80^ x2, 14^, 81^, 9^, 2^, 82^, 18^, 34^). Aside: the lead agent's count in
+  3 unread stretches (L03 end to L04; L05 "de nod per oino"; L07 "udie pe per per"); 16 places with unknown
+  dot-above signs (5^ x4, 7^ x3, 80^ x2, 14^, 81^, 9^, 2^, 82^, 18^, 34^; 18^ is read as c in [c]osa; the count
+  said 15 until the claims review of 1 Dec 2026). Aside: the lead agent's count in
   the frozen `nucci_round3/reading_413_625v_round3.txt` is 22 words, with "necesita" counted as read.
 - **Slot count** (packaging agent, `reading_413_625v_words.tsv`, every word as the reading divides it, every
   fragment inside an unread stretch one slot, so an estimate): 96 slots, 39 read, 57 holes (0.406). Under the
@@ -262,27 +270,105 @@ In `profile.json` the run is entered only as a failed verification step in `solu
 `outcome.validation`, and "statistical test" is not claimed in `outcome.verification`. `--write` was not run: with
 Python 3.9 on our machine it fails inside `write_text` (its `newline` argument needs Python 3.10).
 
+## Tests on 401 cc. 177-178 and 427 c. 38 (29 Nov 2026)
+
+Two comments on #1070, both of 29 Nov 2026 (https://github.com/dbourdeau/cyphersolver/issues/1070). [reports of the
+contributors, not checked here: none of their files (protocols, manifests and stamps, transcriptions, readings, score
+outputs) is in the repository; the frozen table files of this target are unchanged; 4^ 0 = non was added on 1 Dec
+2026 as an addendum, see the next section.] AI agents (Claude Opus 5.5) did all of
+it; no person checked any of it.
+
+**1. Brice Dudout's agent, before the merge (08:43 UTC).** The frozen round-3 table
+(`nucci_round3/table_r3_frozen.json`, SHA-256 `9ea1976a…`) applied unchanged, with this target's cutting rule and
+"4^ 5 = per", to the two untried siblings. One reader for figures and decipherments, no A/B transcription. Order: ASF
+images by IIIF; 401 c. 177r lines 1-16 transcribed blind (178r not opened), 427 c. 38r lines 1-2 as a probe;
+manifest stamped by FreeTSA 08:19:14 UTC; decode run once, hashed, not opened; decipherments read (401 c. 178r lines
+1-16, 427 c. 37r lines 1-2), second stamp 08:20:47 UTC; score run once (`nucci_test.S`, 200 shuffles of the table's
+values, seed 20261129). Rules fixed in advance: his (S ≥ 0.85 and best control + 0.30) and this target's (S ≥ 0.70,
+above every control).
+
+| piece | symbols | S | best control (mean) | his rule | target's rule |
+|---|---|---|---|---|---|
+| 401 c. 177r, lines 1-16 (13 Jan 1551) | 532 | 0.821 | 0.301 (0.252) | fail | pass |
+| 427 c. 38r, lines 1-2 (2 Jun 1554), probe | 80 | 0.235 | 0.318 (0.235) | fail | fail |
+
+On 401 the decode reads as Italian ("come el dito ? o daua da credere al conte otobuono ..."); part of the shortfall is
+his reading of 178r ("dalla francia" where the slip probably has "dalla pratica"), kept in the registered score. Strict
+count after the score over the 140 words the decode covers: 87 read, 24 one letter off (mostly doubled consonants), 29
+holes. On 427 S equals the control mean: the 1549-51 table does not apply there as it is (another hand, dotted figures;
+weak transcription). Seen after the score, untested: 4^ 0 = non (twice), 2^ = the title Imb.re, 16^ = franzesi, 82^ = i
+(twice), 6^ 5 = S. M.ta C.; a lone 5 = per gives nonsense in L04 (another value, or 8/5 misread); "otobuono" decodes "oto
+? puono" from his "7 1 1 0 2" for "7 1 0 2" (a transcription doubt). Lines 17 to the end of 177r and 177v left untouched.
+
+**2. Andrew Beling, after the merge (19:40 UTC).** The untouched lines used as a held-out test of those five values:
+401 c. 177r line 17 to the end and all of 177v (767 symbols). The five values added to the round-3 table as given,
+nothing else changed. Two agents transcribed 177r-v blind and independently; a third read 178r-v and never saw 177;
+the A/B differences were settled from the 177 images before 178 was opened. Protocol, transcriptions, reading, table
+and scripts in one manifest, FreeTSA 16:22:04 UTC (SHA-256 `85ba043a…a717`), one run. The held-out reference was split
+by script (round-3 decode of lines 1-16 aligned to the whole reading; the reference starts 60 letters before that
+alignment ends). Rules fixed in advance: S ≥ 0.70 and above all 1,000 shuffled controls; a value is supported with at
+least 2 hits that are more than half its occurrences.
+
+| table | S | best control (mean) | target's rule | Dudout's 0.85 rule |
+|---|---|---|---|---|
+| round 3 + the five values | 0.767 | 0.304 (0.262) | pass | fail |
+| round 3 unchanged | 0.766 | 0.298 (0.252) | | |
+
+- 4^ 0 = non: 2 occurrences, 2 hits, **supported**.
+- 16^ = franzesi: 1 of 1, not settled by the rule; the dot on this 16 (177r line 20) was an A/B difference settled by
+  the lead, who knew the proposals (helper B also saw the dot).
+- 2^ = Imb.re: 1 occurrence, a miss (it stands opposite "di Ferrara" in "cardinali di Ghisa et di Ferrara").
+- 6^ 5 and 82^: no occurrences. The values move S by +0.001 (three of the 767 symbols).
+- Outside the rules: on lines 1-16, with their own transcription and reading, round 3 gives 0.873 (Dudout 0.821;
+  their reader also has "dalla pratica(?)"). Seen after the run, untested: 11^ 13^ opposite "il duca di Fiorenza"; 6^
+  mostly opposite "vostra eccellentia", once "signor" (a general title sign?); 30^ opposite "lettere".
+- Limits: the decipherment had one reader (three lines of 178v marked doubtful); that 178 stayed closed until the
+  freeze rests on their account and local file times.
+
+So the round-3 table passed a third held-out portion (401 c. 177r line 17 - 177v) at the target's rule, and a fourth
+portion (177r lines 1-16) at that rule by Dudout's run; neither reaches 0.85. 401 cc. 177-178 is a pair with a
+decipherment of the time, so these are key tests, not new readings; no file of them is in the repository, and the
+target's figures and class are unchanged.
+
+## Table addendum of 1 Dec 2026: 4^ 0 = non (decision by Daniel Bourdeau, 1 Dec 2026)
+
+- **What was added.** The pair 4^ 0 = non, proposed by Brice Dudout after his run on 401 c. 177r lines 1-16 and
+  supported 2 of 2 on Andrew Beling's held-out portion (401 c. 177r line 17 - 177v, rule fixed before; previous
+  section). It is in `table_addendum_2026-12-01.json`. The frozen round-3 table (`nucci_round3/table_r3_frozen.json`)
+  and every hashed file are unchanged. The other four proposals (16^, 2^, 6^ 5, 82^) were not supported and are not
+  added.
+- **The table in force for the unfrozen outputs is now `table_r3_frozen.json` plus `table_addendum_2026-12-01.json`.**
+  `scripts/make_texts.py` and `scripts/word_counts.py` load the addendum on top of the frozen table (the pair is tried
+  before single symbols, as 4^ 5 = per is). The registered tests, `r3_decode.py` and the frozen decodes keep the
+  round-3 table alone.
+- **Regenerated and recounted.** The pair does not occur in the five pages transcribed here (4^ stands 58 times, never
+  followed by 0), so `decryption/`, `ciphertext/`, `validation.tsv`, `word_counts.tsv` and `word_counts.txt` came out
+  identical apart from the header line of the decryption files naming the addendum. Word counts before: 459 of 787
+  (0.583; 154/233, 142/232, 129/233, 34/89); after: the same. 413 c. 625v: 39 of 96 slots, unchanged. Class unchanged
+  (read in part). The pair matters for 401 cc. 177-178, whose files are not in the repository.
+- Credit: Brice Dudout (key corrected: proposed the value); Andrew Beling (held-out test that supported it).
+
 ## Remaining gaps
 
-- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); 401 c. 177-178 and 427 cc. 37-38, not used, may give more cases
+- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ and 0^ 11^ 17^ 30^ 31^ 33^ 35^ 84^ (18 signs; 37 occurrences on the five pages, 16 of them on 413 c. 625v) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); the 29 Nov 2026 tests on 401 c. 177 (section "Tests on 401 cc. 177-178 and 427 c. 38") support 4^ 0 = non (2 of 2; added to the table as an addendum on 1 Dec 2026, no occurrence on the pages here) and leave 16^, 2^, 6^ 5 and 82^ unsettled; none of these four is in the table
 - 413 c. 625v L03 end to L04, L05 "de nod per oino", L07 "udie pe per per" - blocker: open-codes; unread stretches around unknown signs and unsettled figures
 - 413 c. 625v unsettled figures [3/8] L02, [0/00][8/9] L03, [?2] L04, [3/7] and [7/3] L05, [4/15] L04 - blocker: illegible; both helpers and the settling helper left them open, the reviewer could not settle [4/15] either
 - words of the paired pages the table does not give (328 of 787) - blocker: open-codes; rarer homophones and dotted signs without a value; the sense is in the decipherments of the time
 
 ## Escalation
 
-- [x] siblings: 394 A cc. 1150-1153, 395 cc. 130-131 and 413 cc. 625-628 opened; 401 cc. 177-178 and 427 cc. 37-38 are on disk but were not transcribed or used (untried, below); 413 c. 624 could not be fetched
+- [x] siblings: 394 A cc. 1150-1153, 395 cc. 130-131 and 413 cc. 625-628 opened; 401 cc. 177-178 and 427 cc. 37-38 were not used by the build; both were tried on 29 Nov 2026 after the merge of #1070 (section "Tests on 401 cc. 177-178 and 427 c. 38"); 413 c. 624 could not be fetched
 - [x] clear-pages: 394 A c. 1151r, c. 1153r and 395 c. 131r are the decipherments of their cipher pages (already noted in the lead's vetting of 6 Nov 2026); 413 c. 625r carries only show-through; 413 c. 628 is a clear summary of an Alvarotti letter, perhaps of the different cipher on cc. 626-627
 - [n/a] known-keys: the ASF chancery keys (Cifrari II serie, Chiavi delle cifre del Carteggio di Cosimo I 1536-1573) are not online; the lead's vetting found no DECODE key of this period for the series; not searched again
-- [n/a] print: the lead's vetting of 6 Nov 2026 found no edition of Nucci's letters and no study of the cipher; not searched again
+- [x] print: the lead's vetting of 6 Nov 2026 found no edition of Nucci's letters and no study of the cipher; web searches on 1 Dec 2026 ("Medoro Nucci" with Venezia, Cosimo, cifra, Mediceo del Principato, Medici Archive Project) found nothing on him or his cipher; the MAP database itself was not searched
 - [x] key-rebuild: round 3 extended the table from 395 c. 130r against c. 131r (frozen, tested on 130v, passed); 4^ 5 = per settled by hand from the build alignment
 - [x] retry: 413 c. 625v re-decoded with the round-3 table and re-read; round 2's three "che + per" groups now read per
 
 ## Untried
 
 Material of the same series that was not compared, so the gaps above are not "no key material":
-- 401 cc. 177-178 (13 Jan 1551, cipher and decipherment headed "Deciferato"): images on disk, not transcribed;
-- 427 cc. 37-38 (c. 38 figures, c. 37 decipherment): images on disk, not transcribed;
+- 401 cc. 177-178 (13 Jan 1551, cipher and decipherment headed "Deciferato"): images on disk; tested on 29 Nov 2026 (section "Tests on 401 cc. 177-178 and 427 c. 38"), the transcriptions and readings are not in the repository;
+- 427 cc. 37-38 (c. 38 figures, c. 37 decipherment): images on disk; lines 1-2 of c. 38 probed on 29 Nov 2026, the table does not fit (another hand, dotted figures);
 - 413 c. 624 (first leaf of the letter of 9 Feb 1552/3): not fetched; ten attempts on 28 Nov 2026 14:43-15:44 EST
   all timed out;
 - 413 cc. 626-627: a different figure cipher (figure 1 is 23% and 2 is 15% of all figures there, against 12% and
@@ -309,12 +395,24 @@ below was checked against the decode for what that choice yields.
 - [1/4] and [6/8] (394 A c. 1150r L18), [7/1] (L22) - read: open (first alternative decoded; the settling helper counts only [1/4] as still open); checked: image, decode, transcription; build page; under the open-figure rule "come" (word 230) is a hole
 - [9/?] (395 c. 130v L06, last figure) and [3/8] (L07) - read: open; checked: image, decode, transcription; the two places the settling helper left open on the held-out page; the other bracketed marks there ([5/?], [8/?]) are figures cut at the gutter
 - [4/?], [8/5], [7/3] (395 c. 130r lines 11-30) - read: open (first alternative decoded); checked: image, decode, transcription; four places left open; build page in round 3
+- "Solo", "come" (395 c. 131r L01, the decipherment of the time) - read: frozen and reviewed readings keep "Solo uisto" and "et come che"; checked: image, decode; on the 2000 px image (write-up agent, 1 Dec 2026) the words look like "Io ho" and "trouo", which the decode of 130r L01-L02 gives ("io o uisto", "et truouo che"); unresolved, no person has looked; the word counts use the reviewed reading
 - random sample of 20 figures on 413 c. 625v, seed 1552 - read: as settled in 19 of 20; checked: image (independent AI reviewer, 2.4x-5x), decode, transcription; the 20th is the [4/15] above; three agreements medium sure: L01 tokens 12 and 44 (whether a dot is over the 1 or the 4), L03 token 51 (gutter)
 
 The figures were read by two helper agents blind; a third settled the disagreements on the image, leaving open
 the places listed above (rules of shape at the top of each `S_` file). Disagreements before settling, by `nucci_round3/scripts/diff_ab.py`: 84
 (130r lines 11-30), 71 (130v), 123, 45, 145 and 51 (626r-627v). On the round-2 pages the settling helper reports
 42 (1150r), 41 (1152r) and 45 (625v) settled.
+
+## Write-up (1 Dec 2026)
+
+Page `docs/nucci1549.html`, written from this file and `profile.json` by an AI agent (Claude Opus 5.5) on 1 Dec 2026. The
+crops `docs/nucci1549_lead.jpg` (395 c. 130r), `nucci1549_131r.jpg` and `nucci1549_625v.jpg` were cut from the ASF IIIF images
+(2000 px, fetched 1 Dec 2026). Class kept at read in part: 459 of 787 words (0.583) is far under the 95% read bar, and 625v is
+decoded, not read. Portrait: not yet added. The chosen file for Cosimo I (recipient of 395 c. 130 and 413 c. 625v) is
+"File:Agnolo Bronzino - Cosimo I de' Medici in armour - Google Art Project.jpg" (public domain on Commons), but Wikimedia
+rate-limited this environment (HTTP 429) and `docs/_add_portrait.py` could not fetch it; run it from another machine. No
+portrait of Medoro Nucci was found. `docs/_validate.py --write` could not be rerun on 1 Dec 2026: Project Gutenberg answered 503 (Retry-After 6 h)
+to this environment, as it did on 28 Nov, so the it-cinquecento corpus could not be built; the 28 Nov result above stands.
 
 ## Prior work
 

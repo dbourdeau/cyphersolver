@@ -20,16 +20,16 @@
     "source": "No decipherment on the leaf or filed with it; the contributor found none in print. The original letter, if it survives in ASMn, Archivio Gonzaga (Carteggio estero, Spagna), was not seen and may carry a chancery decipherment."
    },
    "length": {
-    "tokens": 395,
+    "tokens": 393,
     "unit": "symbols",
     "measured": true,
-    "file": "aaymeloglu/transcription-298.tsv"
+    "file": "corrected_2026-12-01/transcription-298.tsv"
    },
    "transcription": {
     "by": "llm from images",
     "source": "the contributor's transcription sign by sign from the BAV IIIF images at 1962 px (full size), with alternatives for doubtful signs; a second model (Codex) checked signs on the images and two corrections on 298v were applied",
     "image_quality": "good",
-    "notes": "Heading and 23 lines on 298r, 8 lines on 298v; clear Italian with cipher runs in nearly every line. Length: units after the letter-pair merges of key.json, as counted by aaymeloglu/verify.py; 69 cipher segments."
+    "notes": "Heading and 23 lines on 298r, 8 lines on 298v; clear Italian with cipher runs in nearly every line. Length: units after the letter-pair merges of key.json, as counted by aaymeloglu/verify.py; 69 cipher segments. Since 1 Dec 2026 the corrected copy corrected_2026-12-01/transcription-298.tsv is the one in force (H1/4 re-read from Brice Dudout's blind sign check: four-minim m i); 393 units there, 395 in the contributor's file."
    },
    "places": {
     "from": "Vitoria? (the heading place is in cipher and doubtful)",
@@ -56,7 +56,7 @@
     "tokens": 733,
     "unit": "symbols",
     "measured": true,
-    "file": "aaymeloglu/transcription-68r.tsv"
+    "file": "corrected_2026-12-01/transcription-68r.tsv"
    },
    "transcription": {
     "by": "llm from images",
@@ -89,7 +89,7 @@
     "tokens": 66,
     "unit": "symbols",
     "measured": true,
-    "file": "aaymeloglu/transcription-198r.tsv"
+    "file": "corrected_2026-12-01/transcription-198r.tsv"
    },
    "transcription": {
     "by": "llm from images",
@@ -353,6 +353,21 @@
     "contextual inference",
     "manual reconstruction"
    ]
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Brice Dudout (with Claude), comment on issue #697 after it was closed, 25 Nov 2026; contributor's report, sheet and edited files not in the repository: blind sign check of ten doubtful places on the full-size BAV images (reader saw shapes only; 3 hidden controls right; rule and boxes hashed before any crop; key.json unchanged). Six transcription changes proposed: 298r H1/4 four-minim m i (Victorie), 68r 05/5 x (Milano), 68r 13/6 n (gian-, so giannetto), 68r 10/1 9 (dovea venire), 68r 18/5 9 (facendo); confirmed as transcribed: 68r 19/3, 298r 15/5, 298r 03/2 (IZ), 68r 18/4 CROSS, 68r 01/5 (l, with a probable writer's correction, left forced). With the changes his count is 151/282 (53.5%) against 145/281 (51.6%). Not applied: the files are Andrew Aymeloglu's and he has not answered; the counted share is unchanged."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "result": "worked",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Brice Dudout's six transcription changes from his blind sign check (issue #697, 25 Nov 2026) adopted as a project-level addendum, corrections_2026-12-01.tsv; Andrew Aymeloglu's files in aaymeloglu/ untouched (key.json unchanged; its per-unit n counts are now off by the amounts Dudout gives, not edited). apply_corrections_2026-12-01.py copies the files, applies the six rows, recomputes units and key output with verify.py (ok: key output and tiers reproduce) and regenerates the running texts and decryptions with running_text.py into corrected_2026-12-01/, which is now the text in force. Segments strict: 298r 23 -> 24, 68r 77 -> 81 (outside the reserved lines). Recount (issue #697 rule): before 145/281 = 0.516 (298r-v 39/95, 68r 95/172, 198r 11/14); after 151/282 = 0.535 (40/95, 100/173, 11/14), as Dudout expected; 282 because dovea venire is two words. 298 units 395 -> 393. Class unchanged (read in part; far below the read bar)."
   }
  ],
  "outcome": {
@@ -365,9 +380,9 @@
   "class": "read in part",
   "key": "partial",
   "provenance": "contributed",
-  "fraction_read": 0.516,
+  "fraction_read": 0.535,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Issue #697 rule applied to the 17 November transcriptions by aaymeloglu/running_text.py. Only strict segments count as read. 145 of 281 cipher words (298r-v 39/95, 68r 95/172, 198r 11/14). With holes sized as in the running texts, 145 of 252 (57.5%). Strict segments: 142 of 227.",
+  "fraction_read_source": "Issue #697 rule applied by aaymeloglu/running_text.py to the transcriptions with the six corrections of 1 Dec 2026 (corrections_2026-12-01.tsv, applied by apply_corrections_2026-12-01.py into corrected_2026-12-01/). Only strict segments count as read. 151 of 282 cipher words (298r-v 40/95, 68r 100/173, 198r 11/14); before the corrections 145 of 281 (0.516). With holes sized as in the running texts, 151 of 253 (59.7%).",
   "verification": [
    "matched control",
    "historical consistency",
@@ -386,11 +401,6 @@
     "detail": "not online; would give the first C-grade values"
    },
    {
-    "item": "the heading place Victorie (key output uf[n]fctorie; the minim cluster after the crossed p shows three minims)",
-    "blocker": "illegible",
-    "detail": "the full-size image does not settle the cluster; the court's presence at Vitoria makes the place plausible"
-   },
-   {
     "item": "lo reads t in most words but l in five (canceltere twice, lattro, caualto, alti)",
     "blocker": "open-codes",
     "detail": "no graphic rule found to separate them; those words are lenient"
@@ -406,7 +416,7 @@
     "detail": "Borromei reads under the key. Achille requires two substitutions. The blots and 'salve' remain unresolved."
    },
    {
-    "item": "68r second check partial: 5 of 23 lines plus targeted checks of disputed signs",
+    "item": "68r second check partial: 5 of 23 lines plus targeted checks of disputed signs and Brice Dudout's blind sign check of ten places (25 Nov 2026; six changes adopted 1 Dec 2026)",
     "blocker": "not-attempted",
     "detail": "the other 18 lines can be second-checked from the images"
    },
@@ -422,13 +432,13 @@
      "vatlat8214-298"
     ],
     "label": "Suardino from the Imperial court, [Vitoria?], 26 February [1524], f. 298r-v",
-    "transcription": "aaymeloglu/transcription-298.tsv",
-    "decryption": "aaymeloglu/decryption_298.tsv",
-    "reading": "aaymeloglu/reading_298.md",
-    "translation": "aaymeloglu/translation_298.md",
+    "transcription": "corrected_2026-12-01/transcription-298.tsv",
+    "decryption": "corrected_2026-12-01/decryption_298.tsv",
+    "reading": "corrected_2026-12-01/reading_298.md",
+    "translation": "corrected_2026-12-01/translation_298.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.411,
+    "read_share": 0.421,
     "summary": "Suardino reports from Charles V's court on Carpi, granted to Prospero Colonna, who died in late December 1523, without the investiture: the grant stands for his heirs, though the Emperor might draw money from it for his needs in Italy and compensate the heirs otherwise; whether Carpi had been taken from Alberto Pio by right was still undetermined.",
     "reading_review": {
      "grade": "B",
@@ -442,14 +452,14 @@
      "vatlat8214-68r"
     ],
     "label": "A letter in the first person plural [Federico II Gonzaga to Castiglione?], early 1524, f. 68r",
-    "transcription": "aaymeloglu/transcription-68r.tsv",
-    "decryption": "aaymeloglu/decryption_68r.tsv",
-    "reading": "aaymeloglu/reading_68r.md",
-    "translation": "aaymeloglu/translation_68r.md",
+    "transcription": "corrected_2026-12-01/transcription-68r.tsv",
+    "decryption": "corrected_2026-12-01/decryption_68r.tsv",
+    "reading": "corrected_2026-12-01/reading_68r.md",
+    "translation": "corrected_2026-12-01/translation_68r.md",
     "language": "it",
     "state": "decoded, not read",
     "note": "Decoded, not read, by the reviewer of pull request #716 (AI agent, for the maintainers; not a person), 16 Nov 2026, entered at the reviewer's request. reading_68r.md was read against translation_68r.md and decryption_68r.tsv: of its 6 sentences (the translation's three sentences split at its semicolons), 5 have more than one hole in ten words (17 of 38, 16 of 57, 6 of 16, 16 of 48 and 3 of 10 words, counting every [?word], [?CROSS] and [...] as a hole); only the closing fragment 'tutto fareti inten-' (3 words) is clean. Even the strongest passage, 'havemo questa matina [?mandato] fori [?alli] medici in sala orine fatte tingere a posta con sangue', and 'siamo [?sano] et [?gagliardo] como [?mai] fossimo' carry holes. The opening of the letter is mostly holes. The strict words (95 of 172 cipher words, 0.552) and their agreement with Benzoni's account (DBI 45) show the key carries signal, but the text does not yet build sentences without holes in most of them (schema: 'decoded, not read'). Retry after the source of Benzoni's quotation or the second image check of the 18 lines not yet checked. A model's reading: no person has checked it.",
-    "read_share": 0.552,
+    "read_share": 0.578,
     "summary": "A 'we' told not to ride out feigns illness: rode a horse and schooled a jennet and made a show of being hurt, then sent the physicians urine dyed with blood, letting it be known that he had passed blood, so that it could be shown to the Duke of Sessa; 'but in truth we are as sound and vigorous as we ever were'. Benzoni's life of Federico II tells the same deception, admitted to Castiglione."
    },
    {
@@ -457,9 +467,9 @@
      "vatlat8214-198r"
     ],
     "label": "Capino de Capo, Robbio, 8 April 1524, f. 198r",
-    "transcription": "aaymeloglu/transcription-198r.tsv",
-    "decryption": "aaymeloglu/decryption_198r.tsv",
-    "reading": "aaymeloglu/reading_198r.md",
+    "transcription": "corrected_2026-12-01/transcription-198r.tsv",
+    "decryption": "corrected_2026-12-01/decryption_198r.tsv",
+    "reading": "corrected_2026-12-01/reading_198r.md",
     "translation": "aaymeloglu/translation_198r.md",
     "language": "it",
     "state": "read in part",
@@ -490,6 +500,20 @@
     "role": "new cipher",
     "note": "ff. 68r and 198r found by paging all 816 images of Vat. lat. 8214",
     "date": "2026-11-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/697"
+   },
+   {
+    "date": "2026-11-25",
+    "note": "blind sign check of ten doubtful places on the BAV images (issue #697 comment after closing); six transcription changes proposed, adopted 1 Dec 2026",
+    "role": "verification",
+    "who": "dudout",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/697"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "six transcription corrections from his blind sign check (298r H1/4 Victorie, 68r 05/5 Milano, 13/6 gian-, 14/1 -netto, 10/1 dovea venire, 18/5 facendo), adopted as a project-level addendum (corrections_2026-12-01.tsv; decision by Daniel Bourdeau, 1 Dec 2026)",
+    "date": "2026-12-01",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/697"
    }
   ]

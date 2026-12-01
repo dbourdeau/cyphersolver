@@ -4014,6 +4014,74 @@
    "why": "belongs:S10: 30 Nov 2026, both readers of the dropped-box review: the S10 shape (bar over a curve, as every S10), the run is shifted by one; the triangle beside it is S11",
    "confidence": "medium",
    "round": 4
+  },
+  {
+   "chain": "7r.5",
+   "image": "0084_0018",
+   "line": 6,
+   "k": 10,
+   "label": "S10",
+   "to": null,
+   "why": "1 Dec 2026, shapes review follow-up: three dots in a slanting row at the word boundary between من and هذا (the line reads بد | من | هذا); a word divider, not a sign",
+   "confidence": "high",
+   "round": 5
+  },
+  {
+   "chain": "43r.1",
+   "image": "0084_0090",
+   "line": 1,
+   "k": 4,
+   "label": "S4",
+   "to": null,
+   "why": "1 Dec 2026, shapes review follow-up: three dots, the same form as the line's dividers at k=1/2, 6/7 and 11/12, at the word boundary after من (كل | من | مد); a word divider, not a sign",
+   "confidence": "high",
+   "round": 5
+  },
+  {
+   "chain": "43r.6",
+   "image": "0084_0090",
+   "line": 7,
+   "k": 5,
+   "label": "S14",
+   "to": null,
+   "why": "1 Dec 2026, shapes review follow-up: three dots, the same form as the line's dividers at k=1/2 and 9/10, at the word boundary after جود (جود | فقال | نعم); a word divider, not a sign",
+   "confidence": "high",
+   "round": 5
+  },
+  {
+   "chain": "44r.10",
+   "image": "0084_0093",
+   "line": 1,
+   "k": 4,
+   "label": "S16",
+   "to": null,
+   "why": "1 Dec 2026, shapes review follow-up: three dots, the same form as the line's divider at k=7, at the word boundary after رايت (رايت | من | الزمان); a word divider, not a sign",
+   "confidence": "high",
+   "round": 5
+  },
+  {
+   "chain": "103v.2",
+   "image": "0084_0211",
+   "line": 3,
+   "k": 3,
+   "label": "S9",
+   "to": null,
+   "why": "1 Dec 2026, shapes review follow-up: three dots, the same form as the line's dividers at k=5/6 and 9/10, at the word boundary after انتقاص (انتقاص | كل | تمام); a word divider, not a sign",
+   "confidence": "high",
+   "round": 5
+  },
+  {
+   "chain": "7r.5",
+   "image": "0084_0018",
+   "line": 6,
+   "k": 9,
+   "label": "S12",
+   "to": "S12",
+   "why": "1 Dec 2026, shapes review follow-up: the second letter of من: the shape is S12, as labelled, but the plaintext has ن here, as at l.6 k=0 (S12 is م in the key)",
+   "confidence": "high",
+   "round": 5,
+   "letter": "ن",
+   "letter_note": "1 Dec 2026: same off-key use of S12 for ن as at l.6 k=0"
   }
  ],
  "merges": [
@@ -4285,6 +4353,13 @@
    "letter": "ح",
    "why": "same kaf-like hooked shape, same letter ha",
    "round": 3
+  },
+  {
+   "chain": "24r.7",
+   "frm": "Pm",
+   "to": "T",
+   "letter": "ر",
+   "why": "1 Dec 2026, shapes review (shapes 149/151/206 joined as one T-on-legs shape): Pm (1 instance) is the same bar on three legs as T (4 instances), both carry ra in the plaintext; one sign split in two labels"
   }
  ],
  "adds": [
@@ -4503,6 +4578,51 @@
    "to": "S21",
    "why": "30 Nov 2026: the plaintext needs S21 at the dropped box k=12; two readers found the sign in the unlettered box beside it (the run is shifted by one)",
    "round": 4
+  },
+  {
+   "chain": "43r.1",
+   "image": "0084_0090",
+   "line": 1,
+   "k": 3,
+   "to": "S4",
+   "why": "1 Dec 2026, shapes review follow-up: the plaintext's ن of من was carried by the divider dots at k=4; the unlettered box beside them is the sign (the run was shifted by one)",
+   "round": 5
+  },
+  {
+   "chain": "43r.6",
+   "image": "0084_0090",
+   "line": 7,
+   "k": 4,
+   "to": "S14",
+   "why": "1 Dec 2026, shapes review follow-up: the plaintext's د of جود was carried by the divider dots at k=5; the unlettered box beside them is the sign (the run was shifted by one)",
+   "round": 5
+  },
+  {
+   "chain": "44r.10",
+   "image": "0084_0093",
+   "line": 1,
+   "k": 3,
+   "to": "S16",
+   "why": "1 Dec 2026, shapes review follow-up: the plaintext's ت of رايت was carried by the divider dots at k=4; the unlettered box beside them is the sign (the run was shifted by one)",
+   "round": 5
+  },
+  {
+   "chain": "103v.2",
+   "image": "0084_0211",
+   "line": 3,
+   "k": 2,
+   "to": "S9",
+   "why": "1 Dec 2026, shapes review follow-up: the plaintext's ص of انتقاص was carried by the divider dots at k=3; the unlettered box beside them is the sign (the run was shifted by one)",
+   "round": 5
+  },
+  {
+   "chain": "7r.5",
+   "image": "0084_0018",
+   "line": 6,
+   "k": 8,
+   "to": "S12",
+   "why": "1 Dec 2026, shapes review follow-up: من is k=8, k=9 after the divider at 8d; k=8 is unlettered and has the shape of S12 (م in the key), so it is the م (the run was shifted by one)",
+   "round": 5
   }
  ]
 }

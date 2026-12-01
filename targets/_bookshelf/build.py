@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from books import BOOKS, ROOT  # noqa: E402
+from books import BOOKS, AUTO, ROOT  # noqa: E402
 
 OUT = os.path.join(ROOT, 'docs', 'ljs51-book', 'books')
 PW, PH = 720, 1040          # page
@@ -390,6 +390,12 @@ def image_page(b, pg, scale):
     if pg['opts'].get('trim', True):
         src = autotrim(src)
     mx, mt, mb = int(34 * scale), int(36 * scale), int(86 * scale)
+    cap = pg['opts'].get('caption')
+    cap_lines, fcap = [], None
+    if cap:                      # the write-up's own caption under the picture: what it shows, often the reading
+        fcap, cap_lines = fit_lines(cap, 'reg', 15 * scale, W - 2 * mx - int(20 * scale), 14, 11 * scale)
+        cap_lines = cap_lines[:14]
+        mb += int(len(cap_lines) * fcap.size * 1.32 + 24 * scale)
     bw, bh = W - 2 * mx, H - mt - mb
     r = min(bw / src.width, bh / src.height)
     nw, nh = max(1, int(src.width * r)), max(1, int(src.height * r))
@@ -401,6 +407,12 @@ def image_page(b, pg, scale):
     img.paste(Image.new('RGB', (W, H), (60, 45, 30)), (0, 0), shd)
     img.paste(src, (x, y))
     d = ImageDraw.Draw(img)
+    if cap_lines:
+        yy = y + nh + int(30 * scale)
+        for ln in cap_lines:
+            d.text((mx + int(10 * scale), yy), ln, font=fcap, fill=(48, 36, 24), anchor='la')
+            yy += int(fcap.size * 1.32)
+        mb = H - yy - int(10 * scale)
     cy = H - mb + int(20 * scale)
     fl, ll = fit_lines(pg['label'], 'bold', 16 * scale, W - 2 * mx, 1, 10 * scale)
     d.text((W / 2, cy), ll[0], font=fl, fill=(52, 38, 26), anchor='mm')
@@ -550,16 +562,46 @@ def write_index():
          'direction': 'ltr', 'leaves': sum(1 for x in vpages if 'front' in x),
          'credit': 'Beinecke Rare Book & Manuscript Library, Yale University, MS 408 (open access / public domain)'},
     ]
+    idx[0].update(outcome='Key from adjacent plaintext', shelf='Penn LJS 51', faces=faces_of(lpages, builtin='ljs51'))
+    idx[1].update(outcome='Not solved', shelf='Beinecke MS 408', faces=faces_of(vpages))
     for b in BOOKS:
         col, txt = spine_colors(b)
+        p = os.path.join(OUT, b['id'], 'pages.json')
         idx.append({'id': b['id'], 'title': b['title'], 'shortTitle': b['shortTitle'], 'kind': b['kind'],
                     'date': b['date'], 'place': b['place'], 'spine': {'color': col, 'text': txt},
                     'slug': b.get('slug'), 'catalogueId': b.get('catalogueId'),
-                    'direction': b.get('direction', 'ltr'), 'leaves': leaf_count(b['id']), 'credit': b['credit']})
+                    'direction': b.get('direction', 'ltr'), 'leaves': leaf_count(b['id']), 'credit': b['credit'],
+                    'outcome': b.get('outcome'), 'shelf': b.get('shelf'),
+                    'auto': any(x is b for x in AUTO) or None,
+                    'faces': faces_of(json.load(open(p, encoding='utf8'))) if os.path.exists(p) else None})
+    # when each book's write-up first went up (docs/_dates.json), for the catalogue's newest-first order and the
+    # new-acquisitions display; and the special collections: the books that give the whole document
+    dates = json.load(open(os.path.join(ROOT, 'docs', '_dates.json'), encoding='utf8')).get('pages', {})
+    for e in idx:
+        slug = e.get('slug')
+        e['added'] = dates.get(slug, {}).get('first') if slug and e.get('kind') != 'unsolved' else None
+        e['special'] = e['id'] in SPECIAL or None
     json.dump(idx, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
+# complete facsimiles of a whole document (the others are excerpts): LJS 51 and MS 408 in full, the Agenais
+# mémoire, ff. 152-156 and its dorse, and the Napoleon III-Eugénie dispatch volume NAF 11355
+SPECIAL = {'ljs51', 'voynich', 'memoire1560', 'naf11355'}   # naf11355: NAF 11355, all 78 views of the volume
+
+
+def faces_of(pages, builtin=None):
+    # the three faces a book shows on the shelf (spine, front and back boards), so the shelf need not fetch each
+    # book's pages.json; the pages themselves load only when the book is opened
+    if builtin == 'ljs51':
+        return {'spine': pages[-1]['id'], 'front': pages[0]['id'], 'back': pages[-2]['id']}
+    leaves = [p for p in pages if 'front' in p]
+    sp = next((p['spine']['id'] for p in pages if 'spine' in p), None)
+    return {'spine': sp, 'front': leaves[0]['front']['id'], 'back': leaves[-1]['back']['id']}
+
+
 if __name__ == '__main__':
+    if sys.argv[1:] == ['--index']:          # rewrite index.json only
+        write_index(); sys.exit()
     want = set(sys.argv[1:])
     os.makedirs(OUT, exist_ok=True)
     for b in BOOKS:

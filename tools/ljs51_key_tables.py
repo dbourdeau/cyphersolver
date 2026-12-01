@@ -32,6 +32,8 @@ def _data():
     if not _cache:
         _cache["cat"] = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"]
         _cache["signs"] = json.loads((DOCS / "ljs51-book" / "signs.json").read_text(encoding="utf-8"))
+        so = DOCS / "ljs51-signs" / "shape_of.json"     # sign -> its shape across ciphers (targets/ljs51corpus/shapes/page.py)
+        _cache["shape"] = json.loads(so.read_text(encoding="utf-8"))["shapes"] if so.exists() else {}
     return _cache["cat"], _cache["signs"]
 
 
@@ -83,8 +85,11 @@ def key_section(chain, num="03", trees=False, h3=None):
             extra = (f'<td class="kt-n">{rule}</td><td class="kt-n">' + (f'{len(seen) - len(off)} fit' + (f"; differ: {counts}" if off else "")) + '</td>')
             ex = sorted(v["instances"], key=lambda i: (i["how"] != "exact", i["image"], i["line"], i["k"]))[:3]
             cells = "".join(glyph(i["image"], t, px=44) for i in ex if (t := _tile(signs, i["image"], i["line"], i["k"])) is not None)
+        sh = _cache["shape"].get(f"{chain}/{lab}")
+        shape = (f'<a href="ljs51-signs/shapes.html#shape-{sh[0]}" title="the same shape in {sh[1]} ciphers">{sh[0]}</a> '
+                 f'<span class="kt-s">· {sh[1]} ciphers</span>' if sh else '<span class="kt-s">own</span>')
         rows.append(f'<tr><td class="kt-l">{escape(lab)}</td><td>{cells}</td><td class="kt-a" lang="ar" translate="no">{escape(letter)}</td>'
-                    f'{extra}<td class="kt-n"><a href="{href}">{v["count"]}</a></td></tr>')
+                    f'{extra}<td class="kt-n"><a href="{href}">{v["count"]}</a></td>{"" if trees else f"<td class=kt-n>{shape}</td>"}</tr>')
     doubtful = any(i["how"] == "doubtful" for v in labs.values() for i in v["instances"])
     note = (" Its own record finds this key inconsistent, so the letters are doubtful." if doubtful and chain == "22v.9" else "")
     head = (f'<h3 id="key">Every tree, by its red gloss</h3>' if trees else
@@ -100,14 +105,16 @@ Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by it
 The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
              f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from the compiler&rsquo;s plaintext
 ({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
-<a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.{note}</p>""")
+<a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.
+The last column gives the sign&rsquo;s shape across the whole book: the same drawn shape in other ciphers, whatever letter it stands for there
+(<a href="ljs51-signs/shapes.html">the signs grouped by shape</a>); &ldquo;own&rdquo; means no other cipher draws it.{note}</p>""")
     return f"""{START}
 {head}
 <style>.kt{{border-collapse:collapse;margin:.6rem 0 1rem}}.kt th,.kt td{{padding:3px 12px 3px 0;border-bottom:1px solid var(--rule,#ddd);text-align:left;vertical-align:middle}}
 .kt-g{{display:inline-block;margin-right:4px;border-radius:3px;background-color:#fff;background-repeat:no-repeat;vertical-align:middle}}
-.kt-a{{font:1.35rem/1 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif}}.kt-l,.kt-n{{font-family:var(--mono,monospace);font-size:.85rem}}</style>
+.kt-a{{font:1.35rem/1 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif}}.kt-l,.kt-n{{font-family:var(--mono,monospace);font-size:.85rem}}.kt-s{{color:var(--muted,#777);font-size:.78rem}}</style>
 {intro}
-<table class="kt"><thead><tr><th>{'Gloss' if trees else 'Sign'}</th><th>On the page</th><th>Letter</th>{'<th>Rule (left/right)</th><th>Branches counted</th>' if trees else ''}<th>Times</th></tr></thead><tbody>
+<table class="kt"><thead><tr><th>{'Gloss' if trees else 'Sign'}</th><th>On the page</th><th>Letter</th>{'<th>Rule (left/right)</th><th>Branches counted</th>' if trees else ''}<th>Times</th>{'' if trees else '<th>Shape</th>'}</tr></thead><tbody>
 {''.join(rows)}
 </tbody></table>
 {END}"""

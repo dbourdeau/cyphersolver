@@ -280,6 +280,27 @@
    "result": "partial"
   },
   {
+   "date": "2026-11-19",
+   "kind": "verification",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout (#747 comment after the merge, 19 Nov 2026; contributor's report, files not in the repository): an independent class-A key rebuilt blind by a separate model run (Fable 5.2; it saw the ciphertexts of L1-L4 and no. 119, the L1 decipherment, the L2 gloss, a system description with no values and a Swedish corpus, not K/K2/K3 nor letter 108), pre-registration and key frozen by SHA-256 (71b08445..., 00b3fa98...), measured once against the interlinear gloss of letter 108 (446 groups, 729 letters): character agreement 0.947 against 200 permuted keys (mean 0.043, max 0.111), thresholds 0.85 and max + 0.30 fixed beforehand: passed. Letter 108 had been seen on 18 Nov, so K3's 0.903 on it is not blind; 108 is now burned as a test portion."
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "verification",
+   "result": "failed",
+   "what": "Brice Dudout (same comment): the letter 108 gloss refutes three values of the Fable key: 544 fram (not fort), 511 det (not deras), 85 la (not ca)."
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "reading",
+   "result": "partial",
+   "what": "Brice Dudout (same comment): a working key of 19 Nov (K3 + sure T108 glosses + Fable values accepted by a rule fixed before the measurement; 12 codes left doubtful: 10, 52, 180, 227, 267, 508, 565, 597, 601, 642, 678, part of 672), not in the repository and not the K5 filed on 29 Nov. Recount, sure words only: L3 253/308 = 82.1%, L4 102/120 = 85.0%, no. 119 110/145 = 75.9%, together 465/573 = 81.2%. Contributor's figures; the class stays as filed."
+  },
+  {
    "date": "2026-11-29",
    "kind": "literature search",
    "what": "Riksregistraturet 1706 (Riksarkivet SE/RA/1112.1/B/640, IIIF arkis!A0039135) looked through on the IIIF images: registered clear copies of L3 (images 89-91, fols. 86r-88r, margin 21, countersigned Piper) and L4 (images 121-122, fols. 118r-119r, countersigned Piper) found. L3 and L4 are therefore not first readings. Images 84-86 hold a letter of 19 Feb 1706 about Lewenhaupt but not to him; the register copy of L2 was not found there. Located by Brice Dudout (with Claude).",
@@ -370,6 +391,13 @@
     "role": "key corrected",
     "note": "key K5: 11 values corrected, 29 added and code 2 set as a null by aligning L3 and L4 with the minutes (protocol/K5_minutes_changes.tsv)",
     "date": "2026-11-29"
+   },
+   {
+    "date": "2026-11-19",
+    "note": "independent key rebuilt blind (Fable 5.2 run) and measured once on the letter 108 gloss, 0.947 (#747 comment after the merge)",
+    "role": "verification",
+    "who": "dudout",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/747"
    }
   ],
   "gaps": [

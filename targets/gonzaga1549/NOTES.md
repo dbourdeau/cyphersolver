@@ -475,7 +475,7 @@ Six passages of the dispatch of 14 March 1553 also have a Spanish witness on 37r
 
 ## The November 1549 proposals (PR #833, merged 20 Nov 2026)
 
-[`beling_nov1549/`](beling_nov1549/NOTES.md) (Andrew Beling with AI agents) compares the disputed signs of the 14 Nov 1549 letter on the Estense images and proposes a reading at eleven of the 23 places where the two readings differ: apuntar; de at A11.21; no at A13.13, A14.6, A15.19 and B27.21; pretiende; nonbre; dezis; segura; procurar. Its three tests for the other places (the cross against Figueroa's letters, a lexical test, a nearest-shape test of c. 60v line 22) missed. **The proposals are not applied**: no reading, key or count here is changed by them. Who decides each kind:
+[`beling_nov1549/`](beling_nov1549/NOTES.md) (Andrew Beling with AI agents) compares the disputed signs of the 14 Nov 1549 letter on the Estense images and proposes a reading at eleven of the 23 places where the two readings differ: apuntar; de at A11.21; no at A13.13, A14.6, A15.19 and B27.21; pretiende; nonbre; dezis; segura; procurar. Its three tests for the other places (the cross against Figueroa's letters, a lexical test, a nearest-shape test of c. 60v line 22) missed. **Applied on 1 Dec 2026** where Brice Dudout's look at the images agrees, which is at all eleven (decision by Daniel Bourdeau; section "The 23 places of 14 Nov 1549" below). Until then they were not applied, for the reasons that follow. Who decides each kind:
 - pretiende and nonbre follow from the project's own sign file (pre, ti, e, n, de; no, n, b, re), which the rule above already counts: the maintainers can correct the project's reading.
 - The other nine rest on the image, a kind of evidence the rule above does not yet count: the owner decides whether an image settles a difference, and a change to the project's reading needs the second maintainer.
 - Five of them would change WAINUT's reading (apuntar and the four de / no at A11.21, A13.13, A14.6, A15.19): WAINUT is asked on issue #618; its files under `wainut/` stay as filed.
@@ -483,8 +483,33 @@ Six passages of the dispatch of 14 March 1553 also have a Spanish witness on 37r
 
 `beling_nov1549/goselini_and_the_parma_letters.md` (commit 304fbabd53, merged with #833) was added after the review of #833. Its sources are not checked here (Goselini's *Vita del prencipe don Ferrando Gonzaga*, 1574; cc. 71-75 of the Modena file), with one exception: the Calendar of State Papers Spain IX, pp. 479-480 (british-history.ac.uk, one request, 20 Nov 2026) does print an extract of Gonzaga to the Emperor, Milan, 29 Nov 1549, Simancas E. 1196, with the Count of Lodron's two proposals from Ottavio (the Farnese party for the Emperor in the election; Siena asked for, Parma, Piacenza, Novara and the Naples holdings offered), Gonzaga declining to promise the exchange, and copies of his letters to Diego de Mendoza and the Cardinal of Mantua. The Calendar names the writer Fernando Gonzaga.
 
+## The 23 places of 14 Nov 1549: decision of 1 Dec 2026 (issue #618)
+
+Brice Dudout (with Claude, issue #618, 28 Nov 2026) proposed readings at the 23 places where the project's reading and
+WAINUT's differ on a sure word: the cross is tt in Meister 1906 no. 62 (pp. 212-213, "Cifra di Don Ferrante Gonzaga con
+la M.ta cesarea dell'imperatore Carlo V. Item con Natale suo secretario"; double-letter box ll, rr, ss, tt = +, no ct; a
+later copy, Argenti collection; public domain, archive.org `diegeheimschrift00meis` leaves 228-229), *hallarnos* at B21-B22
+(with a blind human shape check of B22 on 28 Nov 2026), and agreement with Andrew Beling's eleven proposals of PR #833 after
+his own look at the Estense images (not blind: he knew both readings and Beling's results).
+
+**Decision by Daniel Bourdeau, 1 Dec 2026.** (1) + = tt from Meister's table is applied where the project's reading uses
+that sign: the eleven places (Ottavio at nine, remittimos at two) are settled as tt, as the project read them; `sign_table.tsv`
+records the source. (2) Of the 23 places, only those where both image comparisons (Andrew Beling's and Brice Dudout's) agree
+change; the rest stay doubts. Applied by Claude (AI agent) for him:
+- Both agree at Beling's eleven: **apuntar, de at A11.21, no at A13.13, A14.6 and A15.19** are the project's reading already
+  (WAINUT's differ; its files under `wainut/` are not edited); **no at B27.21, pretiende, nonbre, dezis, segura, procurar**
+  change in the project's reading. pretiende and nonbre follow the project's own sign file (no sign changed); the other four
+  change one sign each in the sign files (`14nov1549_60v.tsv` line 27: x-stroke-o de -> x-curl no; `14nov1549_61v.tsv`
+  line 11: crossV-bar ze -> crossV-2dots zi, g-o ro -> g-1dot ra; line 23: x-stroke-o de -> X-o pro), each with a dated
+  header note; `build_texts.py` rebuilt `14nov1549_decryption_signs.txt` and `validation.tsv` (counts.json unchanged).
+- **hallarse / hallarnos stays a doubt**: Beling's readers split there, so the two comparisons do not agree.
+- `comparison_14nov1549.tsv`: 22 of the 23 verdicts now read "settled 1 Dec 2026" with the basis; hallarse stays open.
+- Counts: the six changed words were sure before and stay sure, so the project's count (837 of 1,007 tokens, 83%) and the
+  class (read in part) do not change.
+- vela = Roma and the open code words are not part of this decision.
+
 ## Remaining gaps
-- 14 Nov 1549: 23 differences between sure words of the two readings (Ottavio / Octauio and remittimos / remictimos; de / no at five places; hallarse / hallarnos; procurar / de curar; four vowel marks) and the systematic table differences (R, N, f / ff) - blocker: not-attempted; each is one sign on the Estense images, which are open; `comparison_14nov1549.tsv` lists the places. Eleven of the 23 have a proposal from image comparisons in `beling_nov1549/NOTES.md` (Andrew Beling with AI agents, PR #833), not applied; hallarse / hallarnos and the eleven tt / ct places have none.
+- 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026); a third, blind comparison of the sign would settle it
 - 14 Nov 1549, reading 1: 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others) - blocker: not-attempted; reading 2 gives words at most of them, not yet checked sign by sign against the sign files of reading 1
 - 14 Nov 1549, reading 2: 53 repairs, 38 proposals, 2 holes (A14 `lalgunte`, A16 `et ud y tu`); differences of WAINUT's blind pass on A08-D23 not all settled; A00-A07 one pass - blocker: not-attempted; reading 1 is sure at 25 of these places; a zoom reading of A00-D13
 - Hints from Brice Dudout (issue #618, 17 Nov 2026), from his study transcription of the Simancas sheet of 1866, **not checked** on the Estense images or on the sheet: `et` is listed among the nulls, beside the sheet's rule that signs with two dots below are nulls; `tu` = lea (doubtful, perhaps liga); `ud` is not on the sheet. Leads only. His own reading file differs from WAINUT's at three code places only (D08, D15, D17), all already carried in `14nov1549_reading_wainut_codes.md`.

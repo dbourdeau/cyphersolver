@@ -1,0 +1,21 @@
+# UNITÉ 57v.4
+
+## Record chains_all.json : 57v.4
+- style: "letter-like signs: inverted U Π (alif), Π with hook (lam), ٥ (ya), M (qaf), ٦ (ra), 3/ε (dal), flat ﺩ (mim), J-hook (ayn), ے٥ (ha), ﻼ (kaf, dhal), ٮ (nun), T-bar (ta), ﻭ (fa), triangle (shin); dividers a dotted stem"
+- red_gloss: true
+- technique_note: "intro 57v l.2-3: ثم كتبت له عظم الله شانه بيتين من قصيدة لي انتقيتهما; after it l.11: فحله سريعا وارسله واختار ان يكون حققت عوض رددت = 'he solved it quickly and sent it, and preferred حققت in place of رددت'; 58r l.3-8 comments on iham and jinas (the compiler changed غرب to اشرقا to make a jinas hard to solve)"
+- notes: "Pilot chain B (rekey failed): the alignment is in fact one red letter per sign, 79 = 79, and the cipher is a simple substitution (ا = Π in every word, ق = M, ر = ٦, د = 3, ى = ٥). The page-pass draft put 58r's verse as 'وكم عيون بدت مع'; the red and the master read بدمع. Segmenter 79 by coincidence (12/11/11 on l.5-7, 14 on l.8)."
+- fit_check: "fits: 79 signs by eye = 79 red letters; the written plaintext has 80 letters (رونقا with waw, the cipher has رنقا); 20 groups = 20 words with equal lengths. The second verse runs over to the top of 58r and looks like a separate passage there; the count needs it."
+- answered: "yes"
+- plaintext.text: "على وجهه ما الجمال مرقرق يزيد اذا رددت طرفك رونقا / تبدي فاخفى صبر عشاقه وكم عيون بدمع حين اشرق اشرقا"
+
+## Ligne keys_eye/REPORT.md
+| 57v.4 | 80 | 80 | 80 | 23 | 6 | 100.0% / 100.0% (74 occ.) | 80/80 | consistent: 80 signs = 80 letters, one letter per shape, 80/80 red agree; record's رنقا corrected to رونقا |
+
+## keys_eye/57v.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 80
+- letters: 80
+- measures: {"signs_total": 80, "letters_total": 80, "aligned_pairs": 80, "surplus_signs": 0, "dropped_letters": 0, "shapes": 23, "singleton_shapes": 6, "singletons": ["S11", "S13", "S15", "S19", "S20", "S23"], "repeated_occurrences": 74, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: a simple substitution, one letter per shape and one shape per letter (23 shapes, 23 letters), signs = letters = 80, every red letter agrees. The record's one-letter mismatch (رنقا) does not exist: the cipher and the red both have رونقا."
+- notes: "Rows 4-10 of image 0084_0119. Signs by eye 13+14+13+12+12+11+5 = 80 (record 79: row 6 has 13, not 12). Word groups 20 = 20 words with equal lengths except that الجمال runs over the row 4/5 end. S11 (wide U, ز once) and S19 (narrow U, خ once) look alike and are kept apart on width and leg height; if merged they would be the one break in the table. S2 (lam) and S8 (alif) are both arches, told apart by S2's longer left leg; all 11 S8 and 3 S2 instances agree with the red."

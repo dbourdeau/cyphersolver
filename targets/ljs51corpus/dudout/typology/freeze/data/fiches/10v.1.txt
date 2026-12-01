@@ -1,0 +1,21 @@
+# UNITÉ 10v.1
+
+## Record chains_all.json : 10v.1
+- style: "mixed geometric: tall loops (8-shapes, 'ö'), lam-alif-like 'لا' sign, 'ص'/'م' combs, bars, double slashes, circles; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "10r l.11-13 (just before the block): 'وما ترجم المقر الشريف المخدومي بسط الله ظلاله وارسله قسما وضاع ثم وجدته بتدبير الاوراق فحللته ولم اكتب به اليه واللام الف حرف واحد' (and what the noble master translated and sent was lost, then I found it by arranging the papers and solved it and did not write [the solution] to him; and lam-alif is one letter [one sign]). There is no 'فحللته وهو' line before the plaintext"
+- notes: "It is not certain that the praise text is the plaintext rather than the compiler's comment: no 'wa-huwa' formula introduces it; the sign groups equal its word count."
+- fit_check: "nearly fits: 73 signs vs 77 letters when l.9 is included (-4), 62 for l.7-8 alone (+11); dividers+1 = 17 groups vs 19 words incl. l.9 (equal). The group count supports l.7-9 as one text. Lam-alif as one sign would lower the letter count further if the text has لا, but none is in my reading. Not forced."
+- answered: "partial"
+- plaintext.text: "بديع جمال ذو خصال شريفة كثير صلات يحسن / فقيه معاز للعيوب ملاحظ جزيل عطاء فاضل / ولعمري انه هو كذلك"
+
+## Ligne keys_eye/REPORT.md
+| 10v.1 | 70 | 73 | 70 | 29 | 12 | 100.0% / 100.0% (58 occ.) | n/a | consistent: lam-alif is one sign (S19, as the compiler says); the hamza of عطاء is not written; 5 plaintext corrections; answered in full |
+
+## keys_eye/10v.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 70
+- letters: 73
+- measures: {"signs_total": 70, "letters_total": 73, "aligned_pairs": 70, "surplus_signs": 0, "dropped_letters": 1, "shapes": 29, "singleton_shapes": 12, "singletons": ["S2", "S9", "S10", "S11", "S13", "S17", "S18", "S22", "S25", "S26", "S27", "S28"], "repeated_occurrences": 58, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {}, "dividers": 17, "groups": 17, "words": 17}
+- verdict: "key consistent: 70 signs for 73 letters (two lam-alif signs, the hamza of عطاء not written), 17 groups = 17 words; exactly one letter per shape and one shape per letter (29 shapes, lam-alif its own sign S19); needs the corrected plaintext (5 changes)"
+- notes: "Rows: 10v segmenter lines 1-6 (record's 1-6). Measured 12+14+13+13+11+7 = 70 signs (record 73; overlay figure 71) and 17 dividers (record 16; the last row ends with one). The record's note 'lam-alif is one letter' (10r l.13) is borne out: صلات and ملاحظ each have one sign S19 for لا. Record errors, from the cipher: (1) the enciphered text is 17 words and ends with متفضل (S6 S20 S15 S29 S8, the م ت ف ل as elsewhere, ض = S29 as in فاضل): 'ولعمري انه هو كذلك' (10v l.9) is the compiler's own comment, not part of the plaintext; the interlinear word over l.9 is this متفضل; (2) يحسن is محسن (first sign S6 = م as in جمال, متغافل, ملاحظ); (3) the cipher has an extra word متغافل after محسن (6 signs; غ S24 as in للغريب): the interlinear 'فل' over l.8 belongs to it; (4) معاز is معان (last sign S23 = ن as in محسن); (5) للعيوب is للغريب (S8 S8 S24 S14 S3 S1: ر S14 and ي S3 as in شريفة / كثير, ب S1 as in بديع). Corrected plaintext: بديع جمال ذو خصال شريفة كثير صلات محسن متغافل / فقيه معان للغريب ملاحظ جزيل عطاء فاضل متفضل. With it every group fits; the only gap is the hamza of عطاء (not written). The plaintext should therefore be marked answered (it was 'partial' because the praise text was doubtful). Built with keytool_lafix.py (keytool.py with the lam-alif check fixed: it compared every letter of a two-letter token with the same stream position)."

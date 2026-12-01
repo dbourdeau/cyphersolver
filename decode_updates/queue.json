@@ -7060,7 +7060,9 @@
   "toulon1803": {
    "writeup": "https://dbourdeau.github.io/cyphersolver/toulon1803.html",
    "key": {
-    "none": "the key is Croiset's physical Correspondentiecijffer, NA 2.21.045 inv. 34313 (original Museum voor Communicatie B1 392; also described at NA 2.21.227/335); not digitised"
+    "file": "targets/toulon1803/key_item34313_stpetersburg.tsv",
+    "lang": "NL",
+    "how": "partial, 457 entries, PR #1106: S. E. Croiset's Correspondentiecijffer rebuilt from St Petersburg dispatches of 1801-1803 and their Foreign Ministry decipherments (NA 2.01.08 inv. 317-318); the booklet itself (NA 2.21.045 inv. 34313, a photocopy; original Museum voor Communicatie B1 392; also described at NA 2.21.227/335) not digitised"
    },
    "cite": "none",
    "fields": {},
@@ -7070,7 +7072,7 @@
      "proposed": "Non-decrypted",
      "sent": false,
      "reading_not_needed": true,
-     "note": "Attempted, not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's 1799-1803 Batavian Correspondentiecijffer, the code of the decrypted 1801 Bourdeaux dispatches R1944-R1946 and of Hogendorp's R1942. 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. Same-key solutions fix 394 = handen, 58 = brengen, 222(overbar) = niet; the rest needs the key. Not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
+     "note": "Attempted; key recovered in part, text not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), the code of Hogendorp's R1942 and of the St Petersburg dispatches of 1801-1803 in NA 2.01.08 inv. 317-318, whose Foreign Ministry decipherments give 457 entries (PR #1106). 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. 27 of the 67 text groups decode (Rusland, Nieuw Cijffer, secuure ... te maaken, gelegenheid, Cijffer tusschen eenige); 30 occur in no deciphered dispatch. Not the code of the Berlin dispatches R1944-R1946 (the values handen, brengen, niet once taken from them are withdrawn); not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
      "transcription": [
       "targets/toulon1803/ciphertext.txt"
      ]
@@ -16288,7 +16290,7 @@
    }
   },
   "argumedo1921": {
-   "skip": "No DECODE record for CEHM-Carso DCXXI.3.244.1 or 3.250.2 (known.py on the DECODE harvest dumps, 25 Nov 2026: no hit for Argumedo or DCXXI); nothing on DECODE to correct. The contributed transcription is held until Brice Dudout agrees to its being sent."
+   "skip": "No DECODE record for CEHM-Carso DCXXI.3.244.1 or 3.250.2 (known.py on the DECODE harvest dumps, 25 Nov 2026: no hit for Argumedo or DCXXI); nothing on DECODE to correct. The contributed transcription is held until Brice Dudout agrees to its being sent. 1 Dec 2026: the period decipherment slips CEHM-Carso DCXXI.3.306.1 (images 0004-0006, found by Andrew Beling, issue #1035) are not on DECODE either; if records are made for the two letters, the slips are their contemporary decipherment on a separate folio."
   },
   "francia346b": {
    "writeup": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/francia346b/NOTES.md (notes only, no site page)",
@@ -16426,6 +16428,48 @@
      "sent": false
     }
    ]
+  },
+  "nucci1549": {
+   "skip": "No DECODE record for ASF Mediceo del Principato 394 A, 395, 401, 413 or 427 (lead 2325 vetting of 6 Nov 2026: known.py on the filze, carte and correspondent finds none; DECODE's ASFi Governo Mediceo cipher volumes R5687-R7459 are 17th-18th c.); nothing on DECODE to correct. A new record for the Nucci letters could be proposed once DECODE takes submissions."
+  },
+  "dudout_dorffler1773": {
+   "writeup": null,
+   "key": {
+    "none": "key record proposed below; the key itself is Mike German's transcription, cited, not copied here"
+   },
+   "cite": "Mike German (Steps Ventures), transcription of the original key, https://github.com/steps-re/dorffler-cipher (data/key_original.json), reported in dbourdeau/cyphersolver PR #742, 24 Nov 2026; research/dudout_dorffler1773/ (Brice Dudout's TABLE-C04 and Mike German's german2026 test)",
+   "fields": {},
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Riksarkivet, Stockholm, Chifferklaver vol. 3, III:20",
+     "what": "Key: \"Clavis Positiva et Resolutiva mit Resident Dörfler\", the original key of the Swedish resident Dörffler's despatches from Warsaw (Riksarkivet, Diplomatica Polonica 19/100-103; catalogue 1772 and 1773 here). Numeric nomenclator: nulls 1-13, 155 and 349 upward (so 10 is a null, not e), letters, syllables and words. Found and transcribed by Mike German (steps-re/dorffler-cipher, data/key_original.json; issue/PR #742, 24 Nov 2026). By his figures it scores 75.8% of the clerk's letters on the held-out half of 19/100-103 against 73.9% for TABLE-C04 + fills (shuffled 14%); his figures, not rerun here. No Dörffler key or letter is on DECODE (checked 2 Nov 2026). Suggested as a new DECODE key record, linked to the 19/100-103 ciphertexts if those are added. Image rights stay with Riksarkivet.",
+     "sent": false
+    }
+   ]
+  },
+  "R1942": {
+   "writeup": "https://dbourdeau.github.io/cyphersolver/r1942.html",
+   "key": {
+    "file": "targets/toulon1803/key_item34313_stpetersburg.tsv",
+    "lang": "NL",
+    "how": "S. E. Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), entries rebuilt from St Petersburg dispatches of 1801-1803 and their Foreign Ministry decipherments (NA 2.01.08 inv. 317-318), PR #1106"
+   },
+   "cite": "Nationaal Archief 2.01.08 inv. 318, scans 0370-0371: the Foreign Ministry's decipherment of the time (exhibited 28 July 1803)",
+   "fields": {},
+   "records": {
+    "R1942": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "The Foreign Ministry's decipherment of the time is bound after the cipher in the same volume (NA 2.01.08 inv. 318, scans 0370-0371, exhibited 28 July 1803); transcribed and aligned with all 287 groups (group 12 'hier', missing from the clerk's copy, restored). The code is Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), not the 1803 codebook R1035.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R1942.txt"
+      }
+     ],
+     "sent": false
+    }
+   }
   }
  }
 }

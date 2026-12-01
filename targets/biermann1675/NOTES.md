@@ -96,6 +96,15 @@ on slots left blank on the sheet. Not proven; the sheet may be an incomplete cop
 Not testable: 309 (wrapper "Jens Juel or Petkum to Sweden 1670-71", key too faint), 083/091 rotated,
 096/098, 092 (pre-1672), 281-284 and 287-290 (large later keys).
 
+Glossed letters in the volume, now leads (issue #1129, Brice Dudout with Claude, 1 Dec 2026; decision by Daniel
+Bourdeau, 1 Dec 2026): from the contemporary glosses of 131/132 (Moscow, 26 Feb 1658; about 90 code values and 12
+letters) and 241-243 (The Hague, winter 1659-60; 20 letters with 36 homophones, 17 codes, 3 names) he rebuilt the keys,
+and with Polen B units 262319 and 261420 (1704-05) these are filed as leads 3946, 3947 and 3948
+(`research/issue_leads_2026-12-01/`). Outside the 1675 range; not tested on the copybook's open families. His image
+numbers follow Rigsarkivet's ids, which run 2 below the numbers of `keyhunt.md` after rank 290 (his statement, not
+checked here). Images 254-260 ("ciphered letters" in `keyhunt.md`) are read in his #1130 as a cipher copy of the 1701
+treaty of Birsen with key "S" (230-232); not checked here.
+
 ## Brice Dudout's reading of the image-55 letters (27 Oct 2026)
 
 Brice Dudout (Europe chiffrée, `https://bdudout.github.io/europe-chiffree/en/documents.html#hoeg-1675` and

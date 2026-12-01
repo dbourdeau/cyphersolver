@@ -6319,6 +6319,25 @@
    ],
    "what": "Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 13,838 aligned occurrences of 197 letter keys. All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Five sign-list entries marked in the shape review as word-divider dots (7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16, 103v.2 S9) checked on the line crops against each line's plaintext: all five are three-dot dividers at word boundaries; their letters moved to the unlettered box beside each (runs shifted by one), sign_relabels.json round 5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "other",
+    "plaintext matching"
+   ],
+   "what": "Same-cipher look-alikes found by the shape reviews checked on every occurrence: 24r.7 Pm and T are one sign (a bar on three legs, both ra in the plaintext) and were merged (sign_relabels.json merges; visual-key record merged by hand); 58r.11 S9/S21 (two forms of ba'), 59r.2 S3/S9 (look alike, plaintext gives ha' and fa') and 12v.11 S11/S13 (teardrop and ring, unlettered) kept apart. Each sign's shape across the book added to every key surface (cipher-page key tables, sign list, 3D book, visual keys).",
+   "result": "worked"
   }
  ],
  "outcome": {

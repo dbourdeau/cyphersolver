@@ -8296,7 +8296,7 @@
    "imp": 1,
    "solv": 1,
    "region": "Americas",
-   "status": "received",
+   "status": "closed",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -8310,6 +8310,12 @@
      "status": "received",
      "who": "Andrew Aymeloglu (issue #1099), Claude agents",
      "note": "cipher online: M1085 roll 525 frames 2565-2572 (public domain); no reading"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "closed",
+     "who": "Brice Dudout (issue #1121), Claude; decision by Daniel Bourdeau",
+     "note": "not a cipher: plaintext family names, explained in the BOI file (M1085 roll 525 frame 2571, F. L. Turner, 1 Mar 1918); catalogue 690 no longer counted; MID 10496-18 need not be ordered"
     }
    ]
   },
@@ -19343,14 +19349,24 @@
    "imp": 2,
    "solv": 2,
    "region": "Central Europe",
-   "status": "open",
-   "volunteer": null,
-   "issue": null,
+   "status": "requested",
+   "volunteer": {
+    "name": "Brice Dudout",
+    "contributor": "dudout",
+    "month": "2026-11"
+   },
+   "issue": 976,
    "history": [
     {
      "date": "2026-11-03",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "requested",
+     "who": "Brice Dudout",
+     "note": "ordered copies of 1700M-0/C/P/661, /674 and /701 from Devon Archives (£22, images kept private, no permission to share; Devon expects 8-10 weeks); /398 and /453 not ordered and still open (issue #976)"
     }
    ]
   },

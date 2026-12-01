@@ -15,17 +15,30 @@ import { addReadingTable } from './reading-table.js';
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
 const DESK = EMBED && params.has('desk');
-const MOGILA = !DESK && params.get('room') === 'mogila';
+const SULTANHASAN = !DESK && params.get('room') === 'sultanhasan';
+const MOGILA = !DESK && (params.get('room') === 'mogila' || SULTANHASAN);   // a second glb room reuses every Mogila code path
 // ?book=voynich reads Beinecke MS 408 instead of Penn LJS 51. It is a left-to-right codex, so the whole
 // model is mirrored (the pages that LJS 51 turns from left to right turn from right to left) and scaled to
 // its real size against the 18 cm LJS 51 unit.
 // ?book=<id> reads another book from the shelf: voynich/ or books/<id>/ (books/index.json lists them).
-const BOOK = /^[a-z0-9_-]{1,40}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
+const BOOK = /^[a-z0-9_-]{1,64}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
 const EXT = BOOK !== 'ljs51';                     // a book described by a config.json, not the built-in LJS 51
 const VOY = BOOK === 'voynich';
-const BASE = !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
-const config = EXT ? await (await fetch(BASE + 'config.json')).json() : null;
+// ?book=w-<slug>: a write-up from the closed stacks, bound in the browser from its own page (genbook.js)
+const GEN = /^w-/.test(BOOK);
+const gen = GEN ? await (await import('./genbook.js')).makeGenBook(BOOK) : null;
+const BASE = GEN ? 'gen:' : !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
+const config = GEN ? gen.config : EXT ? await (await fetch(BASE + 'config.json')).json() : null;
 const LTR = EXT && (config.direction ?? 'ltr') !== 'rtl';   // read left to right: the model is mirrored
+// A dispatch is laid on the table as a folded letter (letter.js), not as a bound book: the shelf lists say which
+// (books/index.json and books/writeups.json carry form 'letter' and the docket, from the target's profile).
+// ?form=book shows it bound; ?form=letter folds any book from the shelf.
+const shelfEntry = EXT && !GEN && !VOY ? await fetch('books/index.json').then(r => r.ok ? r.json() : []).then(l => l.find(b => b.id === BOOK)).catch(() => null) : null;
+const formEntry = GEN ? gen.entry : shelfEntry;
+const LETTER = EXT && !VOY && params.get('form') !== 'book' && (params.get('form') === 'letter' || formEntry?.form === 'letter');
+const letterMod = LETTER ? await import('./letter.js') : null;
+// In the Ẓāhirīya room the book on the table gets the room's surface finishes (materials.js): paper fibre, leather grain
+const FINISH = !EMBED && !MOGILA ? await import('./materials.js') : null;
 const S = EXT ? config.dims.heightMm / 180 : 1;
 // The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
 // x written to a mesh is multiplied by MX, and faces are drawn on the other side. (A negative scale on the
@@ -37,8 +50,8 @@ if (MOGILA) {
   document.body.classList.add('mogila');
   document.getElementById('gothicViewport').hidden = false;
 }
-const pages = await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
-const cutMeshes = await (await fetch(BASE + 'leaf-meshes.json')).json();
+const pages = GEN ? gen.pages : await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
+const cutMeshes = GEN ? gen.cutMeshes : await (await fetch(BASE + 'leaf-meshes.json')).json();
 const leaves = [];
 let spineImg;
 if (EXT) {                                                 // one object per leaf, plus the spine photograph
@@ -99,6 +112,7 @@ renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.shadowMap.autoUpdate = !EMBED;
 let redraw = true;
+const tickers = [];   // things in the room that animate on their own for a while (each returns true while it moves)
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
@@ -109,7 +123,7 @@ const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight ||
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x14110e);
 scene.fog = MOGILA ? null : EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 115);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : SULTANHASAN ? 2500 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
 const HOME_TARGET = HOME.target.clone().multiplyScalar(S);   // the model, not the room, is scaled
 
@@ -162,11 +176,22 @@ if (MOGILA) {
   const status = document.getElementById('room-load-status');
   status.hidden = false;
   const setting = document.getElementById('setting');
-  setting.querySelector('.setting-title').textContent = 'Kraków · Gothic Library at Mogiła Abbey';
+  setting.querySelector('.setting-title').textContent = SULTANHASAN ? 'Cairo · Sultan Hasan complex (Coste plates, 1818–26)' : 'Kraków · Gothic Library at Mogiła Abbey';
   setting.querySelector('#archive').hidden = true;
-  roomReady = import('./mogila/scene.js').then(({ furnishMogila }) =>
+  const note = setting.querySelector('#settingNote');
+  if (note) {
+    if (SULTANHASAN) note.textContent = 'A place of prayer and burial: the table stands in the qibla iwan of the mosque-madrasa of Sultan Hasan, before the door of the mausoleum built for him.';
+    else note.hidden = true;
+  }
+  // the room guide: where this room's books are
+  const guide = setting.querySelector('#roomGuide');
+  if (guide) guide.textContent = SULTANHASAN
+    ? 'This room has no bookcase, and none has been added: open a book from the Catalogue or the Read list.'
+    : 'Lent books fill three rows of the low case to the right of the table; the newest lie on the red cabinet under the window. Use the Shelf button to stand in front of them, or the Catalogue to find one.';
+  roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
+    : import('./mogila/scene.js').then(({ furnishMogila }) =>
     furnishMogila(scene, maxAniso, { renderer, hd: QUALITY !== 'low' && (DESKTOP || QUALITY === 'high'),
-      onSharper: () => { redraw = true; renderer.shadowMap.needsUpdate = true; } })).then(() => {
+      onSharper: () => { redraw = true; renderer.shadowMap.needsUpdate = true; } }))).then(() => {
     status.hidden = true;
     redraw = true;
   }).catch(error => {
@@ -191,6 +216,16 @@ const book = new THREE.Group(); root.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
 const loader = new THREE.TextureLoader();
+if (GEN) {                       // a page of a book bound in the browser is drawn when it is first asked for
+  const plain = loader.load.bind(loader);
+  loader.load = (path, onLoad, onProgress, onError) => {
+    if (!String(path).startsWith('gen:')) return plain(path, onLoad, onProgress, onError);
+    const texture = new THREE.Texture();
+    gen.render(path).then(url => plain(url, t => { texture.image = t.image; texture.needsUpdate = true; onLoad?.(texture); }, undefined, onError))
+      .catch(error => onError?.(error));
+    return texture;
+  };
+}
 const texCache = new Map();
 let pageLoads = 0;
 let loading = document.getElementById('loading');
@@ -329,6 +364,7 @@ function stackMaterial(right) {
 }
 const stackMats = [stackMaterial(false),stackMaterial(true)];
 const boardEdgeMat = new THREE.MeshStandardMaterial({ color: 0x4a3426, roughness: 0.8 });
+FINISH?.leatherFinish(boardEdgeMat, { half: [WB / 2, BT * .48, BOARD_H / 2], scale: 150, wear: .6 });
 
 // ---- the spine ------------------------------------------------------------------------------------
 // f: share of the book's thickness lying on the right (moving leaves count in part).
@@ -463,9 +499,12 @@ function makeLeafGeometry() {
   g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
   return g;
 }
-const pageMat = side => new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88,
-  side,
-  polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: -1 });
+const pageMat = side => {
+  const m = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88, side,
+    polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: -1 });
+  FINISH?.paperFinish(m);
+  return m;
+};
 const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1);
 // Each visible sheet has a narrow fore-edge and head/tail, even where the
 // simplified pile stops. Join resting rows along the fan, and carry only
@@ -716,6 +755,8 @@ function makeBoard(L) {
   const botG = new THREE.PlaneGeometry(WB, bh); botG.rotateZ(Math.PI); botG.rotateX(Math.PI / 2);
   L.frontMat = new THREE.MeshStandardMaterial({ roughness: 0.8 });
   L.backMat = new THREE.MeshStandardMaterial({ roughness: 0.85 });
+  // the cover is leather (its photograph or drawing gives the colour); the inside of the board is paper
+  FINISH?.leatherFinish(L.frontMat, { half: [WB / 2, 1, bh / 2], face: 1, scale: 150, wear: .45 });
   const top = new THREE.Mesh(topG, L.frontMat), bot = new THREE.Mesh(botG, L.backMat);
   top.position.set(-MX * WB / 2, 0.0004, 0); bot.position.set(-MX * WB / 2, -BT - 0.0004, 0);
   top.receiveShadow = bot.receiveShadow = true;
@@ -871,6 +912,7 @@ const spineGeo = (() => {
   return g;
 })();
 const spineMat = new THREE.MeshStandardMaterial({ roughness: 0.75, side: THREE.DoubleSide });
+FINISH?.leatherFinish(spineMat, { half: [1, 1, BOARD_H / 2], face: 0, scale: 150, wear: .35 });
 queueTexture(`${BASE}pages/${spineImg.id}.jpg`, spineMat, { fallback: boardMap });
 const spine = new THREE.Mesh(spineGeo, spineMat);
 spine.castShadow = true; spine.receiveShadow = true; book.add(spine);
@@ -882,6 +924,37 @@ function shapeSpine() {
   }
   spineGeo.attributes.position.needsUpdate = true;
   spineGeo.computeVertexNormals(); spineGeo.computeBoundingSphere();
+}
+
+// ---- the letter (letter.js): the book's pages, laid out as folded sheets ------------------------------------
+let letter = null;
+if (LETTER) {
+  // the pages a reader of the letter sees: every face of the paper leaves except the made book's title leaf and blanks
+  const content = leaves.filter(L => !L.board).flatMap(L => [L.front, L.back])
+    .filter(f => f && !/^title leaf|^blank|\(blank\)/i.test(f.label || ''));
+  const letterTex = (path, mat) => {
+    const t = loader.load(path, () => {
+      mat.map = t; mat.needsUpdate = true; redraw = true; renderer.shadowMap.needsUpdate = true;
+      if (loading) { const overlay = loading; overlay.style.opacity = 0; setTimeout(() => overlay.remove(), 600); loading = null; }
+    }, undefined, () => {});
+    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso;
+    return t;
+  };
+  letter = letterMod.makeLetter({ THREE, W, H, anisotropy: maxAniso, docket: formEntry?.docket || config.title, date: config.date,
+    pages: content.map(f => ({ id: f.id, label: f.label })),
+    load: (page, mat) => letterTex(`${BASE}pages/${page.id}.jpg`, mat) });
+  // the faces that are up get the sharper image once the letter has settled
+  letter.sharpen = () => {
+    const up = new Set(letter.visible().filter(pg => pg && pg.id).map(pg => pg.id));
+    for (const mat of letter.materials()) {
+      const pg = mat.userData.page;
+      if (!pg || !up.has(pg.id) || mat.userData.sharp) continue;
+      mat.userData.sharp = true;
+      letterTex(`${BASE}detail/${pg.id}.jpg`, mat);
+    }
+  };
+  book.visible = false;
+  root.add(letter.group);
 }
 
 // ---- state -----------------------------------------------------------------------------------------
@@ -957,9 +1030,11 @@ function turnAdjacent(to) {
   const L = to === 1 ? leaves.find(L => goal(L) === 0) : leaves.findLast(L => goal(L) === 1);
   if (L) turn(L, to);
 }
-function forward() { clearInterval(jumpTimer); turnAdjacent(1); }
-function backward() { clearInterval(jumpTimer); turnAdjacent(0); }
+function letterGo(n, animate = true) { letter.setStep(n, animate); updateUI(); redraw = true; }
+function forward() { if (letter) return letterGo(letter.step + 1); clearInterval(jumpTimer); turnAdjacent(1); }
+function backward() { if (letter) return letterGo(letter.step - 1); clearInterval(jumpTimer); turnAdjacent(0); }
 function setOpening(c) {
+  if (letter && letterReady) return letterGo(c, false);
   clearInterval(jumpTimer);
   for (const L of leaves) { L.anim = null; L.t = L.i < c ? 1 : 0; }
   refresh();
@@ -967,6 +1042,7 @@ function setOpening(c) {
   dirty = true;
 }
 function goTo(target) {
+  if (letter) return letterGo(target);
   clearInterval(jumpTimer);
   const diff = target - turnedCount();
   if (Math.abs(diff) > 10) {
@@ -982,6 +1058,7 @@ function goTo(target) {
 
 // ---- UI ------------------------------------------------------------------------------------------------
 const $ = id => document.getElementById(id);
+const label = (id, text) => { const b = $(id); if (!b) return; const sp = b.querySelector('span'); if (sp) sp.textContent = text; else b.textContent = text; };
 const foldLeaves = leaves.filter(L => L.fold);
 // the foldouts on the open spread: the leaf on the left page (back face up) and the one on the right (front up)
 const foldsOnSpread = () => [leaves[current], leaves[current - 1]].filter(L => L?.fx && !moving(L) && L.group.visible && canUnfold(L));
@@ -998,10 +1075,12 @@ function foldCamera(open) {
     foldView.back = true;
   }
 }
-const slider = $('slider'); slider.max = N;
+const slider = $('slider'); slider.max = letter ? letter.steps : N;
+let letterReady = false;
 const otherRooms = $('otherRooms');
 let reportedOpening;
 function updateUI() {
+  if (letter && letterReady) return letterUI();
   const c = current;
   if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${EXT ? `book=${BOOK}&` : ''}open=${c}`;
   if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
@@ -1020,10 +1099,23 @@ function updateUI() {
   if (unfold) {
     const fo = foldsOnSpread();
     unfold.hidden = !fo.length;
-    unfold.textContent = fo.some(L => L.fx.target) ? 'Fold up' : 'Unfold';
+    label('unfold', fo.some(L => L.fx.target) ? 'Fold up' : 'Unfold');
   }
 }
+function letterUI() {
+  const st = letter.step, [l, r] = letter.visible();
+  const name = pg => pg === 'outside' ? 'outside, with the docket' : pg ? pg.label : '';
+  $('lblL').textContent = l ? `left: ${name(l)}` : '';
+  $('lblR').textContent = r ? `right: ${name(r)}` : '';
+  $('lblMid').textContent = st === 0 ? `Folded letter · ${letter.sheets} sheet${letter.sheets > 1 ? 's' : ''} · ${matchMedia('(pointer:coarse)').matches ? 'tap' : 'click'} it to open` : `Letter, open · ${st} of ${letter.steps}`;
+  if (document.activeElement !== slider) slider.value = st;
+  $('fwd').disabled = st >= letter.steps; $('back').disabled = st <= 0;
+  const unfold = $('unfold');
+  if (unfold) { unfold.hidden = false; label('unfold', st === 0 ? 'Open letter' : 'Fold up'); unfold.title = st === 0 ? 'Turn the packet over, break the seal and unfold the letter (U)' : 'Fold the letter back into its packet (U)'; }
+  dispatchEvent(new CustomEvent('book-opening', { detail: st }));
+}
 if ($('unfold')) $('unfold').onclick = () => {
+  if (letter) return letterGo(letter.step === 0 ? 1 : 0);
   const fo = foldsOnSpread(), open = !fo.some(L => L.fx.target);
   for (const L of fo) L.fx.target = open ? 1 : 0;
   foldCamera(open); updateUI(); dirty = true;
@@ -1035,7 +1127,13 @@ function foldAll() {
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
 // ---- which book: the chooser in the header, and the book's own title and credit ----------------------
-const keepParams = u => { for (const k of ['room', 'embed', 'desk']) if (params.has(k)) u.searchParams.set(k, params.get(k)); return u; };
+// the room, and a guided tour in progress (tour.js), travel with every change of book
+let tourOpen = null;
+const keepParams = u => {
+  for (const k of ['room', 'embed', 'desk', 'tour', 'stop', 'play']) if (params.has(k)) u.searchParams.set(k, params.get(k));
+  if (tourOpen !== null) u.searchParams.set('open', tourOpen);
+  return u;
+};
 const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href)).href;
 {
   const here = $(VOY ? 'pickVoynich' : BOOK === 'ljs51' ? 'pickLjs51' : '');
@@ -1050,7 +1148,7 @@ shelfList.then(list => {   // every book on the shelf, as a plain list for keybo
   if (!nav || !list.length) return;
   const select = document.createElement('select');
   select.id = 'bookChoice'; select.setAttribute('aria-label', 'Choose a book from the shelf');
-  for (const [kind, label] of [['solved', 'Read or explained'], ['unsolved', 'Unsolved']]) {
+  for (const [kind, label] of [['solved', 'Deciphered'], ['unsolved', 'Not yet deciphered']]) {
     const group = document.createElement('optgroup'); group.label = label;
     for (const b of list.filter(b => (b.kind || 'solved') === kind)) {
       const o = document.createElement('option');
@@ -1060,6 +1158,11 @@ shelfList.then(list => {   // every book on the shelf, as a plain list for keybo
     }
     if (group.children.length) select.append(group);
   }
+  if (!list.some(b => b.id === BOOK) && config) {   // a book from the stacks: name it in the list too
+    const o = document.createElement('option'); o.value = BOOK; o.selected = true;
+    o.textContent = config.date ? `${config.shortTitle || config.title} (${config.date})` : (config.shortTitle || config.title);
+    const group = document.createElement('optgroup'); group.label = 'From the stacks'; group.append(o); select.append(group);
+  }
   select.onchange = () => window.__shelf && wide && !referenceView ? window.__shelf.take(select.value) : location.assign(bookURL(select.value));
   nav.replaceChildren('Read: ', select);
 });
@@ -1067,7 +1170,7 @@ if (EXT && !VOY) {
   document.title = `${config.title} in 3D`;
   $('bookTitle').textContent = config.title;
   const credit = $('bookCredit'); credit.textContent = '';
-  credit.append(`${config.kind === 'unsolved' ? 'Unsolved' : 'From the Cyphersolver write-up'} · images: ${config.credit}`);
+  credit.append(`${config.kind === 'unsolved' ? 'Not solved' : (config.outcome || 'From the Cyphersolver write-up')} · images: ${config.credit}`);
   if (config.slug || config.kind === 'unsolved') {
     const a = document.createElement('a');
     a.href = config.slug ? `../${config.slug}.html` : '../catalogue.html';
@@ -1075,6 +1178,10 @@ if (EXT && !VOY) {
     credit.append(' · ', a);
   }
   const note = $('placedNote'); if (note) note.textContent = `${config.shortTitle || config.title} is placed here for reading.`;
+  if (letter) {
+    const a = document.createElement('a'); a.href = (() => { const u = new URL(location.href); u.searchParams.set('form', 'book'); return u.href; })();
+    a.textContent = 'See it bound'; credit.append(' · ', a);
+  }
 }
 if (VOY) {
   document.title = 'The Voynich Manuscript (Beinecke MS 408) in 3D';
@@ -1111,7 +1218,15 @@ function setRay(e) {
 }
 const worldX = e => { setRay(e); const p = ray.ray.intersectPlane(plane, new THREE.Vector3()); return p ? MX * book.worldToLocal(p).x : null; };
 const el = renderer.domElement;
+let letterPress = null;
 el.addEventListener('pointerdown', e => {
+  if (letter) {   // the letter: act on the click when the pointer comes up without having dragged (a drag orbits)
+    if (fly?.active || e.button !== 0) return;
+    setRay(e);
+    const hit = ray.intersectObjects(letter.pickables, false)[0];
+    letterPress = hit ? { x: e.clientX, y: e.clientY, side: letter.sideOf(hit.object) } : null;
+    return;
+  }
   if (fly?.active || drag || e.button !== 0) return;
   setRay(e);
   const meshes = leaves.filter(L => L.group.visible && !L.anim).flatMap(L => L.pick);
@@ -1150,6 +1265,14 @@ function endDrag(e) {
   e.stopImmediatePropagation();
 }
 el.addEventListener('pointerup', endDrag, true);
+el.addEventListener('pointerup', e => {
+  if (!letter || !letterPress) return;
+  const pr = letterPress; letterPress = null;
+  if (Math.hypot(e.clientX - pr.x, e.clientY - pr.y) > 6) return;
+  if (pr.side === 'packet') letterGo(1);
+  else if (pr.side === 'left') backward();
+  else forward();
+});
 el.addEventListener('pointercancel', endDrag, true);
 
 const controls = new OrbitControls(camera, el);
@@ -1178,7 +1301,7 @@ function resetView() {
   const reference=wide && referenceView;
   camera.up.set(reference ? -.00196 : 0, 1, 0).normalize();
   if(reference==='figure5'){const {w,h}=size();camera.setViewOffset(w,h,-w*.63/1046,-h*37.17/756,w,h);}
-  else camera.clearViewOffset();
+  else applyPanelShift();
   camera.fov = reference ? THREE.MathUtils.radToDeg(2*Math.atan(378/860)) : wide ? (MOGILA ? 67 : 63) : 32;
   controls.maxDistance = reference ? 26 : wide ? 9.1 : 5.5;
   controls.maxPolarAngle = Math.PI * (wide ? .52 : .49);
@@ -1210,9 +1333,10 @@ function resetView() {
     if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
-  if(wide && !reference && !MOGILA)fly?.start();
+  if(wide && !reference && !MOGILA && DESKTOP)fly?.start();   // a touch screen has no keys to fly with
   $('setting').hidden=!wide;
-  $('libraryView').textContent = wide ? 'Read book' : DESK ? 'Table view' : 'Library view';
+  label('libraryView', wide ? (letter ? 'Read letter' : 'Read book') : DESK ? 'Table view' : 'Library view');
+  $('libraryView').setAttribute('aria-pressed', String(!!wide && !DESK));
 }
 for(const button of document.querySelectorAll('[data-angle]')){
   button.onclick=()=>{
@@ -1226,16 +1350,25 @@ if((!EMBED || MOGILA) && $('fly')){
     onEnter:()=>{
       if(!wide){wide=true;referenceView=false;resetView();}
       referenceView=false;camera.clearViewOffset();camera.fov=63;camera.updateProjectionMatrix();
-      $('libraryView').textContent='Read book';
+      label('libraryView', letter ? 'Read letter' : 'Read book');
     }});
 }
 if ($('reset')) $('reset').onclick = resetView;
 if ($('zin')) $('zin').onclick = () => { if(fly?.active)fly.advance(1);else camera.position.lerp(controls.target, 0.2); };
 if ($('zout')) $('zout').onclick = () => { if(fly?.active)fly.advance(-1);else camera.position.sub(controls.target).multiplyScalar(1.25).add(controls.target); };
 
+// While a side panel covers the right of a wide screen, the picture is shifted left by half its width, so the
+// table stays in the middle of what can be seen.
+let panelShift = 0;
+function applyPanelShift() {
+  const { w, h } = size();
+  if (panelShift && w > 760 && !(wide && referenceView)) camera.setViewOffset(w, h, panelShift / 2, 0, w, h);
+  else camera.clearViewOffset();
+  camera.updateProjectionMatrix(); redraw = true;
+}
 function resize() {
   const { w, h } = size();
-  camera.aspect = w / h; camera.updateProjectionMatrix(); renderer.setSize(w, h, false);
+  camera.aspect = w / h; renderer.setSize(w, h, false); if (!(wide && referenceView === 'figure5')) applyPanelShift(); camera.updateProjectionMatrix();
   if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
@@ -1244,7 +1377,7 @@ function resize() {
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { THREE, scene, camera, controls, roomReady, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; } };   // for inspection from the console
+window.__b = { THREE, scene, camera, controls, roomReady, get letter() { return letter; }, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; }, redraw: () => { redraw = true; } };   // for inspection from the console
 
 // ---- English overlay -------------------------------------------------------------------------
 const translationToggle = $('translation-toggle');
@@ -1398,7 +1531,9 @@ function inkUniforms(mat) {
   if (!mat.userData.translationInk) {
     mat.userData.translationInk = { map: { value: null }, show: { value: false } };
     mat.userData.annotationInk = { map: { value: null }, show: { value: false } };
-    mat.onBeforeCompile = translationShader;
+    const finish = mat.onBeforeCompile, finishKey = mat.customProgramCacheKey?.() || '';
+    mat.onBeforeCompile = function (shader, r) { finish?.call(this, shader, r); translationShader.call(this, shader); };
+    mat.customProgramCacheKey = () => finishKey + '|ink';
     mat.needsUpdate = true;
   }
 }
@@ -1522,7 +1657,14 @@ function pageAt(hit) {
 
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
-if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
+// The site's name board, only in the Mogiła library: the Ẓāhirīya and the Sultan Hasan iwan are places of burial
+// and prayer, and carry no sign of ours.
+if (MOGILA && !SULTANHASAN && !DESK) Promise.resolve(roomReady).then(() => Promise.all([import('./wordmark-sign.js'), import('./mogila/scene.js')]))
+  .then(([{ addWordmarkSign }, { SIGN }]) => addWordmarkSign(scene, { ...SIGN, camera, anisotropy: maxAniso }))
+  .then(sign => { tickers.push(now => sign.update(now)); window.__sign = sign; redraw = true; })
+  .catch(error => console.warn('The name board could not be placed.', error));
+// the Sultan Hasan model has no bookcase (nothing documents the complex's library): no shelf there
+if ((!EMBED || MOGILA) && !SULTANHASAN) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
   MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
   layout: room?.mogilaShelfLayout ?? null, look: MOGILA ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
@@ -1541,10 +1683,10 @@ if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import(
   if (params.get('view') === 'shelf') goToShelf();
 }).catch(error => console.error(error));
 // Stand in front of the shelf (the library view, looking at the bookcase).
-function goToShelf() {
+function goToShelf(bay = 0) {
   if (!shelf) return;
   if (!wide || referenceView) { wide = true; referenceView = null; resetView(); }
-  const v = shelf.viewpoint(), flying = fly?.active || (!MOGILA && !!fly);
+  const v = shelf.viewpoint(bay), flying = fly?.active || (!MOGILA && !!fly);
   fly?.stop();
   camera.clearViewOffset(); camera.fov = 60; camera.updateProjectionMatrix();
   camera.position.copy(v.position); controls.target.copy(v.target);
@@ -1553,11 +1695,40 @@ function goToShelf() {
   if (flying) fly.start();
   redraw = true;
 }
-$('shelfView').onclick = goToShelf;
+$('shelfView').onclick = () => goToShelf();
+// From the catalogue: go to the bay where the book stands, then take it down.
+function fetchFromShelf(id) {
+  const m = shelf?.books.find(b => b.userData.entry.id === id && b.visible);
+  if (!m) { location.assign(bookURL(id)); return; }
+  goToShelf(m.userData.bay);
+  setTimeout(() => shelf.take(id), 900);
+}
+// The catalogue (catalogue.js): every book, with the shelf's books fetched from the shelf and the rest opened.
+Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(async ([shelfBooks]) => {
+  let list = shelfBooks;
+  const button = $('catalogueBtn');
+  if (!list.length || !button) return;
+  await new Promise(r => setTimeout(r, 0));
+  const [{ addCatalogue }, { loadStacks }] = await Promise.all([import('./catalogue.js'), import('./genbook.js')]);
+  list = [...list, ...await loadStacks()];   // the open shelf's books and the closed stacks
+  addCatalogue({ list, button, current: BOOK, quiet: !MOGILA || SULTANHASAN,
+    onShelf: id => !!shelf?.books.some(b => b.userData.entry.id === id && b.visible),
+    fetchFromShelf, open: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); } });
+  // guided tours: a stop opens its book at its first figure, from the shelf if it stands there
+  const { addTours } = await import('./tour.js');
+  addTours({ button: $('toursBtn'), list, params, current: BOOK, go: (id, tour, stop) => {
+    params.set('tour', tour); params.set('stop', String(stop));
+    tourOpen = id === 'ljs51' || id === 'voynich' ? null : 2;
+    if (shelf?.books.some(b => b.userData.entry.id === id && b.visible) && id !== BOOK) fetchFromShelf(id);
+    else { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); }
+  } });
+}).catch(error => console.error(error));
 
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA && !EXT ? '66' : '0'), 10) || 0));
-setOpening(OPEN);
+setOpening(letter ? 0 : OPEN);
+// a letter arrives folded; a tour or a link to an opening (?open=N, N leaves of the bound form) opens it at its first page
+if (letter) { letterReady = true; letterGo(OPEN ? Math.min(letter.steps, Math.max(1, OPEN - 1)) : 0, false); }
 // The reader, page grid, text, search, compare and leaf tools (tools.js) drive the book through this.
 window.bookViewer = {
   N, BASE, rtl: !LTR, book: BOOK, aspect: W,
@@ -1569,7 +1740,58 @@ window.bookViewer = {
   repaint() { annotationVersion++; redraw = true; },
   onPick: null,
 };
+// ⓘ opens the title card's details; on phones, More opens the dock's other buttons (and the book tools) as a sheet
+for (const [btn, box] of [['infoBtn', document.querySelector('header')], ['moreBtn', $('dock')]]) {
+  const b = $(btn); if (!b || !box) continue;
+  b.onclick = () => { const open = box.classList.toggle('open'); b.setAttribute('aria-expanded', String(open)); if (btn === 'moreBtn') label('moreBtn', open ? 'Less' : 'More'); };
+}
+{
+  const phone = matchMedia('(max-width:760px), (pointer:coarse) and (max-width:1024px)');
+  const dock = $('dock'), more = $('dockMore');
+  const home = dock ? [...dock.children] : [];          // the dock's own order, restored on a wide screen
+  const place = () => {
+    if (!dock || !more) return;
+    const tools = $('toolrow');                          // the book tools (tools.js) join the sheet on a phone
+    if (phone.matches) { for (const b of home) { if (b.classList?.contains('sec')) more.append(b); } if (tools) more.append(tools); }
+    else { for (const b of home) dock.insertBefore(b, more); if (tools) $('bar').insertBefore(tools, $('room-load-status')); dock.classList.remove('open'); $('moreBtn')?.setAttribute('aria-expanded', 'false'); }
+  };
+  place(); phone.addEventListener('change', place);
+  addEventListener('load', place); setTimeout(place, 1500);
+  // a choice in the sheet closes it
+  more?.addEventListener('click', e => { if (e.target.closest('.dk') && dock.classList.contains('open')) $('moreBtn').click(); });
+}
+// Help: how to use the room, and its keys
+{
+  const help = $('helpBtn'), sheet = $('helpSheet');
+  if (help && sheet) {
+    help.onclick = () => { sheet.hidden = !sheet.hidden; help.setAttribute('aria-expanded', String(!sheet.hidden)); help.setAttribute('aria-pressed', String(!sheet.hidden)); };
+    addEventListener('pointerdown', e => { if (!sheet.hidden && !sheet.contains(e.target) && !help.contains(e.target)) help.click(); });
+  }
+}
+// Keys for the room (the book tools in tools.js have their own: R, O, /, G, C, L, F, B, ?, T, S, D, M)
+addEventListener('keydown', e => {
+  if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+  if (fly?.active) return;
+  const press = id => { const b = $(id); if (b && !b.hidden && b.offsetParent !== null || b && !b.hidden && b.closest('#dockMore')) { b.click(); e.preventDefault(); } };
+  const k = e.key.toLowerCase();
+  if (k === 'h') press('shelfView');
+  else if (k === 'k') press('catalogueBtn');
+  else if (k === 'x') press('readingBtn');
+  else if (k === 'j') press('toursBtn');
+  else if (k === 'u') press('unfold');
+  else if (k === 'v') press('libraryView');
+  else if (k === 'e' && !EXT) press('translation-toggle');
+  else if (k === '0') press('reset');
+  else if (e.key === 'Escape' && !$('helpSheet')?.hidden) $('helpBtn').click();
+});
 dispatchEvent(new Event('book-ready'));
+// Deciphering at the table (reading.js): the write-up's texts beside the book, its key, and a key sheet on the table
+{
+  const slug = config?.slug || (BOOK === 'ljs51' ? 'qaysarani1350' : null);
+  if (slug) import('./reading.js').then(({ addReading }) => addReading({ slug, button: $('readingBtn'), THREE, scene, camera, element: renderer.domElement,
+    onPanel: px => { panelShift = px; applyPanelShift(); document.documentElement.style.setProperty('--sidew', `${px}px`); },
+    S, redraw: () => { redraw = true; }, embedded: EMBED && !MOGILA && !DESK })).catch(error => console.error(error));
+}
 book.position.x = MX * (OPEN === 0 ? W / 2 : OPEN === N ? -W / 2 : 0);
 
 // ---- loop ---------------------------------------------------------------------------------------------
@@ -1629,6 +1851,11 @@ function frame(now) {
   }
   if(fly?.active){fly.update(now);redraw=true;}else controls.update();   // fly mode moves the camera without OrbitControls' change event; the embedded loop only draws on redraw
   if (shelf?.update(now)) redraw = true;
+  if (letter) {
+    if (letter.update(now, dt)) { renderer.shadowMap.needsUpdate = true; redraw = true; letter.settledAt = now; }
+    else if (letter.settledAt && now - letter.settledAt > 250) { letter.settledAt = 0; letter.sharpen(); }
+  }
+  for (const tick of tickers) if (tick(now)) redraw = true;   // the name board's decipherment
   if (camGlide) {
     const k = Math.min(1, (now - camGlide.t0) / 1700), e = ease(k);
     camera.position.lerpVectors(camGlide.p0, camGlide.p1, e);

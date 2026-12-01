@@ -7072,9 +7072,9 @@
       "image": "0084_0211",
       "folio": "103v",
       "line": 3,
-      "k": 3,
+      "k": 2,
       "letter": "ص",
-      "how": "aligned",
+      "how": "relabelled",
       "own": null,
       "flag": null
      }
@@ -34000,9 +34000,9 @@
     ]
    },
    "T": {
-    "count": 4,
+    "count": 5,
     "letters": {
-     "ر": 4
+     "ر": 5
     },
     "instances": [
      {
@@ -34013,29 +34013,29 @@
       "k": 3,
       "letter": "ر",
       "how": "exact",
-      "own": 0.821,
+      "own": 0.832,
       "flag": null
      },
      {
       "n": 2,
       "image": "0084_0052",
       "folio": "24r",
-      "line": 11,
-      "k": 2,
+      "line": 10,
+      "k": 5,
       "letter": "ر",
       "how": "exact",
-      "own": 0.778,
-      "flag": null
+      "own": 0.73,
+      "flag": "relabel?"
      },
      {
       "n": 3,
       "image": "0084_0052",
       "folio": "24r",
-      "line": 13,
-      "k": 4,
+      "line": 11,
+      "k": 2,
       "letter": "ر",
       "how": "exact",
-      "own": 0.846,
+      "own": 0.828,
       "flag": null
      },
      {
@@ -34043,29 +34043,21 @@
       "image": "0084_0052",
       "folio": "24r",
       "line": 13,
+      "k": 4,
+      "letter": "ر",
+      "how": "exact",
+      "own": 0.831,
+      "flag": null
+     },
+     {
+      "n": 5,
+      "image": "0084_0052",
+      "folio": "24r",
+      "line": 13,
       "k": 10,
       "letter": "ر",
       "how": "exact",
-      "own": 0.685,
-      "flag": null
-     }
-    ]
-   },
-   "Pm": {
-    "count": 1,
-    "letters": {
-     "ر": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0052",
-      "folio": "24r",
-      "line": 10,
-      "k": 5,
-      "letter": "ر",
-      "how": "exact",
-      "own": null,
+      "own": 0.669,
       "flag": null
      }
     ]
@@ -72146,9 +72138,9 @@
       "image": "0084_0090",
       "folio": "43r",
       "line": 1,
-      "k": 4,
+      "k": 3,
       "letter": "ن",
-      "how": "aligned",
+      "how": "relabelled",
       "own": null,
       "flag": null
      }
@@ -73399,9 +73391,9 @@
       "image": "0084_0090",
       "folio": "43r",
       "line": 7,
-      "k": 5,
+      "k": 4,
       "letter": "د",
-      "how": "aligned",
+      "how": "relabelled",
       "own": null,
       "flag": null
      }
@@ -75588,9 +75580,9 @@
       "image": "0084_0093",
       "folio": "44v",
       "line": 1,
-      "k": 4,
+      "k": 3,
       "letter": "ت",
-      "how": "aligned",
+      "how": "relabelled",
       "own": null,
       "flag": null
      }
@@ -139248,25 +139240,6 @@
      }
     ]
    },
-   "S10": {
-    "count": 1,
-    "letters": {
-     "ن": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0018",
-      "folio": "7r",
-      "line": 6,
-      "k": 10,
-      "letter": "ن",
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
    "S11": {
     "count": 2,
     "letters": {
@@ -139298,9 +139271,9 @@
     ]
    },
    "S12": {
-    "count": 3,
+    "count": 4,
     "letters": {
-     "ن": 1,
+     "ن": 2,
      "م": 2
     },
     "instances": [
@@ -139312,7 +139285,7 @@
       "k": 0,
       "letter": "ن",
       "how": "off-key",
-      "own": 0.745,
+      "own": 0.763,
       "flag": null
      },
      {
@@ -139320,22 +139293,33 @@
       "image": "0084_0018",
       "folio": "7r",
       "line": 6,
-      "k": 9,
+      "k": 8,
       "letter": "م",
-      "how": "aligned",
-      "own": 0.783,
+      "how": "relabelled",
+      "own": 0.809,
       "flag": null
      },
      {
       "n": 3,
       "image": "0084_0018",
       "folio": "7r",
+      "line": 6,
+      "k": 9,
+      "letter": "ن",
+      "how": "off-key",
+      "own": 0.777,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0018",
+      "folio": "7r",
       "line": 8,
       "k": 6,
       "letter": "م",
       "how": "aligned",
-      "own": 0.695,
-      "flag": "relabel?"
+      "own": 0.775,
+      "flag": null
      }
     ]
    },
@@ -186157,6 +186141,20 @@
    "folio": "24r"
   },
   {
+   "chain": "24r.7",
+   "label": "T",
+   "image": "0084_0052",
+   "line": 10,
+   "k": 5,
+   "letter": "ر",
+   "how": "exact",
+   "own": 0.73,
+   "best_label": "Sq",
+   "best": 0.812,
+   "kind": "relabel?",
+   "folio": "24r"
+  },
+  {
    "chain": "24v.6",
    "label": "L",
    "image": "0084_0053",
@@ -192523,20 +192521,6 @@
    "own": 0.641,
    "best_label": "S7",
    "best": 0.75,
-   "kind": "relabel?",
-   "folio": "7r"
-  },
-  {
-   "chain": "7r.5",
-   "label": "S12",
-   "image": "0084_0018",
-   "line": 8,
-   "k": 6,
-   "letter": "م",
-   "how": "aligned",
-   "own": 0.695,
-   "best_label": "S6",
-   "best": 0.746,
    "kind": "relabel?",
    "folio": "7r"
   },

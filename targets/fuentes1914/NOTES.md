@@ -3,7 +3,7 @@
 WAINUT, 12-13 Nov 2026. Work done with AI language-model agents viewing the CEHM images; no human palaeographer has
 checked the text. An independent AI language-model agent reviewed the work blind from the scans (below).
 
-Status: read in part, 13 Nov 2026. The four coded runs of this pencil note are read with the Clave Extra 3 key rebuilt
+Status: read in part, 13 Nov 2026; recounted 1 Dec 2026 at 12 of 13 coded words verbatim (decision by Daniel Bourdeau on issue #1061: F04 g11 is 42; see the end of this file). The four coded runs of this pencil note are read with the Clave Extra 3 key rebuilt
 in `targets/murguia1914/` from the contemporary pencil decipherment of LXVIII-1.14.1943.1. All 13 coded words read as
 sense, but 2 of them rest on a marked one-figure repair chosen by the sense, and by the README read bar a repaired word
 is not read: 11 of 13 (84.6%) are verbatim from the signs, under the 95% bar. The contributor's own count is the same;
@@ -92,8 +92,6 @@ Narváez 2019 and 2025 and M. W. González, *Con Carranza*, were not read (see `
 
 ## Remaining gaps
 
-- F04 g11, the first figure of "establece{i/r}" - blocker: illegible. Hidden where the pencil loop crosses the line; read
-  12 as it shows, the sense needs 42.
 - F02 g10, "{g/e}l" - blocker: too-short. The sheet shows 24 (g) where the sense needs 26 (e); it is a single occurrence, so
   a slip of the writer or a misread cannot be told apart.
 - F01 g2 (second figure of the second group of "haberes") - blocker: illegible. Open at the top, 0 or 9; the transcription
@@ -116,6 +114,7 @@ and the corner word ("Earle"?) is not read; the year 1914 is the catalogue's.
 - [x] key-rebuild: every group on the sheet has a value in the frozen key; 25 f, 39 ll and 53 z, filled from the
   table layout, read here.
 - [x] retry: the two groups with a repair re-read on enlarged crops and by the reviewer; the figures stay as read.
+  F04 g11 settled as 42 by the blind human shape check (28 Nov 2026), applied 1 Dec 2026.
 
 ## Files
 
@@ -146,3 +145,15 @@ Source: one of five plates, each showing only the framed sign and reference shap
 
 - Result: F04 g11, the figure under the pencil loop, is **4**, not 1. The group is 42, so 'establecer' is read by the figure itself, with no hidden figure to supply (+1 word). The Remaining-gaps item on F04 g11 and the Checks line that reads 12 (i) where 42 (r) gives 'establecer' are affected.
 - CEHM image, not shared. Not applied: the transcription, key and counts.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): F04 g11 12 → 42.** Applied by Claude (AI agent) for him:
+- `transcription_LXVIII-1.17.2435.1_2026-12-01.txt`: a dated copy of WAINUT's reconciled transcription with F04 g11 as 42 and a header saying
+  so; `transcription_LXVIII-1.17.2435.1.txt` is kept unchanged. `decryption_LXVIII-1.17.2435.1_2026-12-01.txt`: `scripts/decrypt.py` on that
+  copy with `key_frozen.tsv`; F04 now decrypts "deestableceruniformidad". The old decryption file is kept.
+- `reading_LXVIII-1.17.2435.1.md`: "establecer" without its mark. `scripts/check_marks.py transcription_LXVIII-1.17.2435.1_2026-12-01.txt
+  reading_LXVIII-1.17.2435.1.md`: 4 runs, 1 mark, PASS. `scripts/count_words.py`: 13 coded words, **12 verbatim**,
+  1 repaired ({g/e}l): verbatim share 0.923 (before 11 of 13, 0.846). The Remaining-gaps item on F04 g11 is closed.
+- **Class not changed: read in part.** Open for Daniel Bourdeau: by the README short-text floor of 19 Nov 2026 (fewer than
+  40 cipher words, at most 2 holes) this 13-word note would count as read, at 12 of 13 and already at 11 of 13. The floor
+  was not applied, because the decision did not say so and `docs/_check_writeup.py` measures the read bar at target level
+  (`fraction_read` 0.923 < 0.95), so a single floor-read text under 0.95 fails its check.

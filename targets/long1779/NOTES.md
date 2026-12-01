@@ -1,6 +1,6 @@
 # Enoch Long's journal, Tiverton and Newport, 1779-1780 (pension file W. 16138)
 
-Status: in progress (both alphabets recovered; after a blind second reading, 49% of the cipher words are read with
+Status: in progress (both alphabets recovered; after a blind second reading and a sign check, 50% of the cipher words are read with
 confidence and 25% more are probable; the site page waits for a human check of the readings against the images and the
 claims review)
 
@@ -113,7 +113,7 @@ or without a tail) are often at the limit of the film.
 All the reading was done by AI agents, in two independent readings and an adjudication on the image; no person has
 checked it against the images. The two readings agreed sign for sign on only about half the words the first reading
 had called confident (48% of a fixed sample of 60), so the first reading's confidence was too high. After the second
-reading, of 1,041 cipher words 513 (49%) are confident, 262 (25%) probable, 60 (6%) doubtful and 206 (20%) unread. Many
+reading and the sign check of 23 Nov 2026 (carried over 1 Dec 2026), of 1,041 cipher words 517 (50%) are confident, 258 (25%) probable, 60 (6%) doubtful and 206 (20%) unread. Many
 probable words differ from a confident reading by one look-alike sign.
 
 Confident share by passage (words now; confident before and after the second reading; probable, doubtful and unread
@@ -199,8 +199,9 @@ but does not yet build sentences can still be sent, marked "decoded, not read"".
 #670 (15 Nov 2026, his first option), `outcome.texts` has two entries. The **ink recipe of 9 August 1779** (image 13
 right, lines 11-16; `ink_recipe_1779-08-09.md`) is its own entry, **read**: its 22 cipher words are all read with
 confidence and nothing in it is a hole, guess or supplied word (`read_share` 1.0); the review reports that all 22 agree
-on NARA image 13 read with the alphabet A key. The **rest of the journal** is **decoded, not read**: 491 of its 1,019
-cipher words are confident (48.2%); 513 of 1,041 (49.3%) for the whole journal. Our earlier `read_share` for the
+on NARA image 13 read with the alphabet A key. The **rest of the journal** is **decoded, not read**: 495 of its 1,019
+cipher words are confident (48.6%); 517 of 1,041 (49.7%) for the whole journal (since 1 Dec 2026; 491 and 513 before
+the sign check was carried over). Our earlier `read_share` for the
 journal as one entry, 0.752 (`research/reading_audit/v2_score.py`, probable words counted as holes), included the plain
 text. The target stays read in part.
 
@@ -227,8 +228,8 @@ rose from 0.456 to 0.466 with this change only because `_check_reading.py` count
 
 `journal_as_written.md` (his spelling, cipher marked) and `journal_modernized.md`, both generated from
 `reconciled_source.txt` by `scripts/build_journal.py`.
-Share read (cipher words, `reconciled_transcription.tsv`): 1,041 counted. **Read with confidence: 513 (49.3%).**
-Probable 262 (25.2%), doubtful 60 (5.8%), unread 206 (19.8%), nonsense 0. Confident and probable 74.4%; 80.2% including
+Share read (cipher words, `reconciled_transcription.tsv`): 1,041 counted. **Read with confidence: 517 (49.7%).**
+Probable 258 (24.8%), doubtful 60 (5.8%), unread 206 (19.8%), nonsense 0. Confident and probable 74.4%; 80.2% including
 the doubtful readings. These are upper bounds: unread stretches may hold more words than counted, and image 11's margin
 column (about 30 signs) is not counted. Before the second reading: 743 confident, 24 probable, 60 doubtful, 208 unread,
 4 nonsense of 1,039 (two words dropped where no sign is on the image, four added where the second readers found one).
@@ -318,3 +319,19 @@ probable words as certain in `second_reading/second_reading.tsv`: W0720 love, W0
 stays probable: its first sign is m by shape, its r/s sign only by context. The r/s pair was answered as one form in
 this hand (W0961 seeing, W0966 last unchanged). Record, rule and answers: `second_reading/sign_check_2311/`. The counts
 above and `reconciled_transcription.tsv` are not rebuilt here (513 -> 517 certain of 1,041 once carried over).
+
+On 25 Nov 2026, after PR #965 was merged, Andrew Beling (with AI agents) confirmed on the thread
+(https://github.com/dbourdeau/cyphersolver/pull/965, comment of 25 Nov 2026) that he keeps W0710 probable: the sheet
+rules out "wore", but the third sign (r/s, one form in Long's hand) and the fourth (e/n, the same dash in his alphabet
+rows) are both decided by context only; the signs also allow "morn", and the words before it (W0707, W0709) are
+unread, so the sentence cannot confirm "more". He accepts the four words; the certain count stays 517 of 1,041 once they
+are carried over. (Contributor's decision on his own reading; nothing changed in the files.)
+
+**Carried over, 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026).** The four words are now confident in
+`reconciled_source.txt`, which stays the authority (a header line records the change): W0720 love (16R l16), W0763 my
+(17L l03), W0769 me (17L l05), W0943 which (25L l03). W0710 stays probable. `reconciled_transcription.tsv` was rebuilt
+with `scripts/build_reconciled.py`, the two journal files with `scripts/build_journal.py`, and `validation.tsv` with
+`scripts/build_validation.py` (unchanged: it takes system A words only, and the four are system B). Counts before ->
+after: confident 513 -> 517 of 1,041 (49.3% -> 49.7%), probable 262 -> 258, doubtful 60 and unread 206 unchanged;
+the journal outside the recipe 491 -> 495 of 1,019 (48.2% -> 48.6%). The per-passage table above is the state after the
+second reading and is not recounted. Class and states unchanged. Credit: Brice Dudout, with Claude (sign check).

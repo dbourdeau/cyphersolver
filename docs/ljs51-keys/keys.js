@@ -90,6 +90,15 @@ function lineView(place, sign, target) {
   const notes=Object.entries(active.marks || {}).filter(([k])=>k.startsWith(row+"/")).map(([,v])=>v);
   for(const n of new Set(notes))target.append(el("p","* "+n,"loc"));
 }
+// a sign's shape across the book (../ljs51-signs/shapes.html), from ../ljs51-signs/shape_of.json: [shape id, ciphers]
+let shapeOf={};
+fetch("../ljs51-signs/shape_of.json").then(r=>r.ok?r.json():{}).then(d=>{shapeOf=d.shapes||{};}).catch(()=>{});
+function shapeNote(c) {
+  const sh=shapeOf[active.id+"/"+c.id];   // only signs of the sign list that share a shape with other ciphers
+  const p=el("p",undefined,"loc");
+  if(sh){p.append("Shape across the book: ");p.append(link("shape "+sh[0]+", drawn in "+sh[1]+" ciphers","../ljs51-signs/shapes.html#shape-"+sh[0]));}
+  return p;
+}
 function inspect(c, requested) {
   const panel=byId("detail");
   panel.hidden=!c;panel.replaceChildren();
@@ -102,6 +111,7 @@ function inspect(c, requested) {
     panel.append(specimen);
   }
   if(c.description)panel.append(el("p",c.description));
+  panel.append(shapeNote(c));
   if(c.uncertainty){
     const u=c.uncertainty;
     panel.append(el("p",u.evidence));
@@ -159,6 +169,8 @@ function displayMode(view) {
       const ref=c.refs[0];
       const where=c.locator || (ref ? "First recorded occurrence: "+rowName(ref[0])+", sign "+ref[1] : "");
       if(where)info.append(el("div",where,"loc"));
+      const sh=shapeOf[active.id+"/"+c.id];
+      if(sh){const d=el("div",undefined,"loc");d.append(link("shape "+sh[0]+" · "+sh[1]+" ciphers","../ljs51-signs/shapes.html#shape-"+sh[0]));info.append(d);}
       if(!first.context && c.tile!==undefined)info.prepend(picture(c));
       row.append(info);block.append(row);
     }

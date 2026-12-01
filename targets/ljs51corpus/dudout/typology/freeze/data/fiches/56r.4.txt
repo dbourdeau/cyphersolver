@@ -1,0 +1,22 @@
+# UNITÉ 56r.4
+
+## Record chains_all.json : 56r.4
+- style: "Indian-numeral signs: ١, ٢, ٣, ٤, ٥, ٧, ٨, ٩ and a few letter-like ones (H-bar, m-arch, inverted V, ط-hook); the sequence ١٤٨ recurs (عليك/على); dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 56r l.2-3: ثم كتبت له بيتين من ابيات لابن فرح الاشبيلي وزكن [?] فيها بعلم الحديث انتقيتهما [?] وهما = 'two verses from verses by Ibn Farh al-Ishbili ... on the science of hadith'; after it l.9: فحل ذلك سريعا وارسله وهو"
+- notes: "Ibn Farh al-Ishbili's verses in hadith terms (which poem not checked)."
+- fit_check: "fits exactly: 74 signs by eye = 74 letters (segmenter 73: it boxes one ٤ on l.6 as a divider); 17 words as written (ولاحسن may be ولا حسن). The numeral strokes ١ beside dividers make the divider count uncertain (segmenter 23 including line ends)."
+- answered: "yes"
+- plaintext.text: "ولاحسن الاسماع حديثكم مشافهة يملى علي فانقل / وامري موقوف عليك وليس لي على احد الا عليك معول"
+
+## Ligne keys_eye/REPORT.md
+| 56r.4 | 75 | 75 | 75 | 17 | 3 | 100.0% / 100.0% (72 occ.) | n/a | consistent: 75 signs = 75 letters, 19 groups = 19 words once read from the cipher (ولا حسن الا سماع حديثكم ..., and فانقلي); one letter per shape, one shape per letter; the numerals are a plain substitution (١ ي, ٢ م, ٤ ل, ٥ و, ٧ ف, ٨ ع); ١٤٨ is على, ١٤٨ H عليك The line-6 shaft may instead belong to the preceding lam, yielding 74 signs and فانقل as in the clear copy. |
+
+## keys_eye/56r.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 75
+- letters: 75
+- measures: {"signs_total": 75, "letters_total": 75, "words": 19, "groups": 19, "aligned_pairs": 75, "surplus_signs": 0, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 3, "singletons": ["S11", "S13", "S17"], "repeated_occurrences": 72, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 75 signs = 75 letters, 19 groups = 19 words once read from the cipher (ولا حسن الا سماع حديثكم ..., and فانقلي); one letter per shape, one shape per letter; the numerals are a plain substitution (١ ي, ٢ م, ٤ ل, ٥ و, ٧ ف, ٨ ع); ١٤٨ is على, ١٤٨ H عليك The line-6 shaft may instead belong to the preceding lam, yielding 74 signs and فانقل as in the clear copy."
+- notes: ["Rows 4-8 of image 0084_0116: 13 + 16 + 19 + 16 + 11 = 75 by eye (record 74: it has 18 on l.6).", "Word division as enciphered: ولا | حسن | الا | سماع (3+3+3+4 groups for the record's ولاحسن الاسماع), i.e. ولا حُسنَ إلا سماعُ حديثكم, 'no beauty but hearing your words ...'. Every group then equals its word.", "فانقل: the group has six signs ٧ ш ن ق ٤ ١ (z6m.png), the last the ١ that writes ي throughout (علي, عليك, على, يملى). So the cipher has فانقلي; the clear text and the record have فانقل. Keyed as enciphered; against the record's wording it is one surplus sign.", "ن is a ٩-hook on a base bar in both حسن and فانقل (cmp_n.png); و is ٥, filled once (موقوف)."]
+- fit_against_record_wording: {"signs_total": 75, "letters_total": 74, "words": 17, "groups": 19, "aligned_pairs": 74, "surplus_signs": 1, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 3, "singletons": ["S11", "S13", "S17"], "repeated_occurrences": 71, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}

@@ -63,6 +63,30 @@ them in the target's NOTES.md under `## Transcription doubts`
 doubt that stays unresolved keeps its mark (`?52'`, `[4]`). Editing boxes in a tool such as CTTS gives a usable file;
 the checks are what make the transcription accurate (README Conventions).
 
+## Held-out tests and the freeze registry
+
+A held-out test means something only if its files were fixed before the measurement (`tools/holdout/README.md`). Issue
+[#1023](https://github.com/dbourdeau/cyphersolver/issues/1023) is the project's freeze registry. A comment
+carrying a manifest hash, posted and never edited before the result, shows from GitHub's own time that the files were
+fixed before the result was public; with rebase merges, which rewrite every commit, it is the one route that survives a
+merge for contributors. It cannot exclude a trial run before the freeze, and a local manifest is only a notice until its
+files land in a pull request. The rule (decision by Daniel Bourdeau, 28 Nov 2026, written here 1 Dec 2026):
+
+- **One freeze per comment, never edited.** Each result links its freeze by the comment's URL, so two freezes in one
+  comment would share one link. `check.py --online` reads edits from GitHub's edit history: a comment edited at or after
+  the result leaves the order unverified.
+- **Posted before the run**, with the committed manifest path (`targets/<t>/verification/MANIFEST_vN.sha256`) and the
+  manifest's full SHA-256. Before a target folder exists, name the path once the folder is in a pull request.
+- **Say what will be run**: the exact command, and the hashes of the script and of the input. A manifest that replaces
+  an earlier one keeps the superseded manifest and names it inside the new one.
+- **Results go in the pull request, not in the registry**: the result, the manifest and every file it names are committed
+  with the pull request that reports it, and the registry gets at most one line linking that pull request. That keeps
+  the registry easy to scan.
+- **Format.** A freeze made with `tools/holdout/freeze.py`, with its `PROTOCOL_vN.json` and the committed manifest
+  path, is checked by `python tools/holdout/check.py --online`; pass the comment's URL to the measurement with
+  `measure.py PROTOCOL_vN.json --issue-comment=<URL>`. Entries in another format (a manifest listing, `shasum`, a
+  contributor's own kit) are welcome as notices: `check.py` can verify them once they come in the `tools/holdout` format.
+
 ## Searching an archive with your AI
 
 Every catalogue entry started as a lead: a ciphered document in an archive that nobody seems to have read. The leads

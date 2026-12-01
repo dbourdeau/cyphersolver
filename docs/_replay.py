@@ -152,6 +152,9 @@ def compare(label, words, text, poly, divided):
         u = units[cu[mi]]
         if u['b'] - u['a'] == 1 and y in polyset.get(u['unit'], ()):
             return 'poly'
+        if u['b'] - u['a'] > 1 and any(len(alt) == u['b'] - u['a'] and alt[mi - u['a']] == y   # a word value: esta/este
+                                       for alt in polyset.get(u['unit'], ())):
+            return 'poly'
         return 'sub'
     mk = [kind(i) for i in range(len(mech))]
     changed = True                      # a deleted run next to a hole is part of the hole

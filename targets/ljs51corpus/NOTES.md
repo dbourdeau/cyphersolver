@@ -217,3 +217,38 @@ Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effo
 - 43 plaintext words (errata.md, verdict c) - read: as in the chain records, marked [?]; checked: image, decode (the cipher's group lengths where keyed); not settled from the image, they keep their mark
 - 22v.9 and 24v.6 sign classes - read: letter-shape classes; checked: image, decode; 22v.9 does not fit as a substitution (40%), 24v.6 breaks in the lam-alif-like and alif-like classes: both keys stay unconfirmed
 
+
+## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
+
+docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
+separate signs within a cipher, cannot-link agglomeration, then pruning of poorly fitting signs). Review of 1 Dec 2026: 20r.8+47r.1 and 47r.1 were
+counted as two ciphers (now pooled), and the worst-fitting group members were mostly wrong (now pruned). After it:
+229 shapes recur in 3+ ciphers and hold 3,392 of 3,966 signs; the commonest is in 63 ciphers as 19 letters. Shapes
+rarely keep a letter: the best of those in 8+ ciphers is ba' in 8 of 10. Gold check 66/117 pairs grouped, none mixed.
+Method, scores and limits in shapes/README.md.
+
+Review by eye of the shapes (1 Dec 2026, shapes/review_2026-12-01.json): 580 signs in 159 shapes marked as not
+belonging, 17 notes; applied in cluster.py (575 signs taken out). 7r.5 S10, 43r.1 S4, 43r.6 S14,
+44r.10 S16 and 103v.2 S9, marked as the three dots of a word divider, were checked on the crops against each line's
+plaintext (1 Dec 2026): all five are dividers, each a three-dot group at a word boundary (من | مد, جود | فقال,
+رايت | من, انتقاص | كل, من | هذا), four of the same form as the dividers on their line. They lost their letter
+(sign_relabels.json round 5), and the letter each carried went to the unlettered box beside it (adds: 43r.1 l.1 k3 ن,
+43r.6 l.7 k4 د, 44r.10 44v l.1 k3 ت, 103v.2 l.3 k2 ص; 7r.5 l.6 k8 as S12 م, with k9 S12 read off-key as ن as at k0).
+7r.5 S10 is gone from the list (3,985 rows). The shape groups were not retrained; the five were already out of them.
+Second pass the same day (shapes/review_2026-12-01b.json): 79 more signs in 32 shapes. Open for the sign list: two
+ring signs under different labels in one cipher, 59r.2 S3 (ha') / S9 (fa') and 12v.11 S11 / S13. Retraining the network
+on the review did not improve held-out agreement (shapes/README.md), so the reviews are applied as decisions.
+Third pass (shapes/review_2026-12-01d.json): 22 more signs in 11 shapes marked and taken out.
+Merges of small shapes (shapes/review_2026-12-01e.json): 12 approved (32 signs moved), 2 signs moved on notes, 1 shape dissolved, 39 kept apart.
+Fourth pass (shapes/review_2026-12-01f.json): 21 signs marked; three T-on-legs shapes joined. Open for the sign list: two T-on-legs signs under different labels in 24r.7 (Pm, T) and 58r.11 (S9, S21).
+
+Same-cipher look-alikes found by the shape reviews, checked on every occurrence (1 Dec 2026): 24r.7 Pm and T are one
+sign (a bar on three legs, both ra): merged in sign_relabels.json ('merges'), so 24r.7 has 27 signs; the visual key
+record (docs/ljs51-keys/records/24r.7.json) was merged by hand, as build_visual_keys.py reads keys_eye, which keeps the
+transcription as made. Kept apart: 58r.11 S9 (a T on one stem with curled ends) and S21 (a bar on three legs) are two
+forms, both ba'; 59r.2 S3 (ha') and S9 (fa') look alike, two rings, but the plaintext gives them different letters, so
+merging them would claim a sign for two letters (open); 12v.11 S11 (a teardrop) and S13 (a round ring), unlettered.
+Every key surface now shows each sign's shape across the book: the key table of each cipher page
+(tools/ljs51_key_tables.py, last column), the sign list, the 3D book's key drawer and sign panel, and the visual keys,
+all from docs/ljs51-signs/shape_of.json (written by shapes/page.py; rerun tools/ljs51_key_tables.py after page.py, since
+shape numbers change between builds).

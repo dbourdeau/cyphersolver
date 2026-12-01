@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { carveIslandCrest } from './library-crest.js';
+import { leatherFinish, edgeFinish } from './materials.js';
 import inlay from './zahiriyya/niche-inlay.json' with { type: 'json' };
 import wallCarvings from './zahiriyya/wall-carving.json' with { type: 'json' };
 import nicheVolumes from './zahiriyya/niche-volumes.json' with { type: 'json' };
@@ -538,6 +539,11 @@ export function furnishLibrary(world, renderer, anisotropy) {
   agedSurface(polished,1.36,1.4); agedSurface(footMat,1.39,1.6);
   agedSurface(floorMat,.30,1.05); agedSurface(marble,.70,1.9); agedSurface(pale,.9,1.8);
   agedSurface(leather,.92,5.4); agedSurface(pageEdge,.86,7.2);
+  // The volumes up close: leather grain, rubbed corners and edges, and page blocks drawn as leaves, shaded where
+  // they meet the boards (materials.js). The boxes are unit boxes scaled per volume, so the edges are found in
+  // their own coordinates.
+  leatherFinish(leather,{half:.5,scale:190,wear:.5,bump:.45});
+  edgeFinish(pageEdge,{half:.5,axis:1,lines:1400,ao:.34});
   // Fraction of sky and clerestory light visible at floor level, baked
   // from the footprints and heights of the cabinets, desk, chairs and divan.
   const floorLight=loader.load('zahiriyya/floor-light.png');
@@ -2054,6 +2060,9 @@ export function furnishLibrary(world, renderer, anisotropy) {
   const instancedFor=new Map(), hidden=new THREE.Matrix4().makeScale(0,0,0);
   // Hide or restore the baked parts of a lendable volume.
   world.userData.librarySlots={slots:shelfSlots,
+    // the instanced batches, for clearance tests: every box of the room's cases, volumes, boards and rails
+    instanced:()=>{const all=[];world.traverse(o=>{if(o.isInstancedMesh)all.push(o);});return all;},   // the wrapper tongues too
+    meshFor:(zone,material)=>instancedFor.get(zone)?.get(material)??null,
     setShown(slot,shown){
       for(const [zone,material,index] of slot.parts){
         const mesh=instancedFor.get(zone)?.get(material);if(!mesh)continue;
