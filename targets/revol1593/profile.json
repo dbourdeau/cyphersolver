@@ -82,7 +82,7 @@
     "image_quality": "unknown"
    },
    "id": "f176",
-   "shelfmark": "BnF fr. 3985 no. 88 (duplicate no. 94), f. 176 (about ten lines)",
+   "shelfmark": "BnF fr. 3985 no. 88 (BnF catalogue: same content as no. 94, which the contributor tunarob reports is an Italian print, not a copy), f. 176 (about ten lines)",
    "date": "2 Sep 1593",
    "route": "Nevers -> Revol"
   },
@@ -318,7 +318,10 @@
    "kind": "verification",
    "what": "Reading audit (George Lasry's test: can a reader build coherent sentences and translate them?). texts/f88_decode60.txt, f146v_decode60.txt and f157v_decode60.txt read: token-by-token decoder output, headed 'NOT a reading', with a few anchors and nothing between them that reads. All three entries relabelled decoded, not read; class read in part -> not read, method read with known key -> not solved (key kept as a part); fraction_read unknown -> 0 (estimated).",
    "result": "failed",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-23",
@@ -335,9 +338,40 @@
   {
    "date": "2026-10-24",
    "kind": "verification",
-   "technique": ["other"],
+   "technique": [
+    "other"
+   ],
    "what": "Method restored: key obtained by key no. 60, the Court cipher given to Nevers, identified by Tomokiyo (read with known key); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.",
    "result": "partial"
+  },
+  {
+   "date": "2026-10-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "crib testing"
+   ],
+   "what": "Robert Węglarek (tunarob), issue #32 follow-up after the close, 13 Oct 2026: replicated our f. 88r shuffle control (absolution, 0/5000, P = 0.0002) with the Instruction print as lexicon; showed it depends on 8 = t (table) and vanishes with 8 = f (sheet), and that on f. 88v and f. 198 every shuffle scores 6 (+ = nostre), P = 1. Withdrew his correction no. 12 (f. 111 compounds: two stems, one bar, our labels stand); kept that be has a y-shaped form on the f. 109 sheet beside the table's d; corrected his report (the 'key-only' map used Instruction values too). Contributor's report, not checked here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-13",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Robert Węglarek (tunarob), 13 Oct 2026: candidate reading of f. 88r R6 '10 E q 4 xx ur f++ ∂' = 'pretexte qu'il a', taking the dotless pair x x as the sign xx = t (open: whether it is the ·x·x· sign). Found by eye after our qu'il; candidate only. Contributor's report, not checked here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-13",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Robert Węglarek (tunarob), 13 Oct 2026: f. 115r (view 231) cipher line of about 13 units transcribed, no reading (at most 'son'); f. 176r (view 353) about 68 of about 150 units transcribed roughly, no reading beyond oo+ = le Roy and f++ = qu'il; reported that fr. 3985 no. 94 (ff. 181-182) is an Italian print signed by Carlo Emanuele, not a second copy of no. 88. Files (and his iiif-regions.tsv and scripts zip) not in the repository. Contributor's report, not checked here.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -380,9 +414,19 @@
     "detail": "transcribed by the contributor (116 units, issue #32), no reading under key no. 60; not re-transcribed here"
    },
    {
-    "item": "fr. 3985 f. 115 (27 Aug, one line), f. 176 (2 Sept, no. 88/94), fr. 3986 f. 198 (23 Oct, no. 101)",
+    "item": "fr. 3985 f. 115 (27 Aug, one line), f. 176 (2 Sept, no. 88), fr. 3986 f. 198 (23 Oct, no. 101)",
     "blocker": "not-attempted",
-    "detail": "located and cut but never transcribed; key no. 60 is fully in hand"
+    "detail": "located and cut but never transcribed; key no. 60 is fully in hand The contributor reported (13 Oct 2026) a transcription of f. 115 (about 13 units, no reading) and a rough partial one of f. 176 (about 68 of 150 units), files not filed."
+   },
+   {
+    "item": "fr. 3985 f. 88r R6, candidate 'pretexte qu'il a' (tunarob, 13 Oct 2026)",
+    "blocker": "not-attempted",
+    "detail": "needs the dotless x x pair settled as the ·x·x· sign on the image"
+   },
+   {
+    "item": "key no. 60: be in two forms (table d; y-shape on the f. 109 sheet, tunarob 13 Oct 2026)",
+    "blocker": "not-attempted",
+    "detail": "f. 109 region 3570,2080,200,130 not re-checked here"
    }
   ],
   "provenance": "mixed",
@@ -407,14 +451,14 @@
    {
     "who": "tunarob",
     "role": "key corrected",
-    "note": "issue #32: corrections to key no. 60 (10 of 12 adopted), tag split, partial reading of f. 88r",
+    "note": "issue #32: corrections to key no. 60 (10 of 12 adopted), tag split, partial reading of f. 88r; 13 Oct 2026: shuffle control replicated and its limits shown, no. 12 withdrawn, candidate \"pretexte qu'il a\" in R6",
     "date": "2026-10-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/32"
    },
    {
     "who": "tunarob",
     "role": "transcription",
-    "note": "issue #32: transcription of fr. 3985 f. 88r-v (116 units of f. 88v)",
+    "note": "issue #32: transcription of fr. 3985 f. 88r-v (116 units of f. 88v); 13 Oct 2026: f. 115 line and part of f. 176 transcribed (files not filed), no. 94 identified as an Italian print",
     "date": "2026-10-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/32"
    }
