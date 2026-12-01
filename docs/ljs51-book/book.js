@@ -21,11 +21,14 @@ const MOGILA = !DESK && (params.get('room') === 'mogila' || SULTANHASAN);   // a
 // model is mirrored (the pages that LJS 51 turns from left to right turn from right to left) and scaled to
 // its real size against the 18 cm LJS 51 unit.
 // ?book=<id> reads another book from the shelf: voynich/ or books/<id>/ (books/index.json lists them).
-const BOOK = /^[a-z0-9_-]{1,40}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
+const BOOK = /^[a-z0-9_-]{1,64}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
 const EXT = BOOK !== 'ljs51';                     // a book described by a config.json, not the built-in LJS 51
 const VOY = BOOK === 'voynich';
-const BASE = !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
-const config = EXT ? await (await fetch(BASE + 'config.json')).json() : null;
+// ?book=w-<slug>: a write-up from the closed stacks, bound in the browser from its own page (genbook.js)
+const GEN = /^w-/.test(BOOK);
+const gen = GEN ? await (await import('./genbook.js')).makeGenBook(BOOK) : null;
+const BASE = GEN ? 'gen:' : !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
+const config = GEN ? gen.config : EXT ? await (await fetch(BASE + 'config.json')).json() : null;
 const LTR = EXT && (config.direction ?? 'ltr') !== 'rtl';   // read left to right: the model is mirrored
 const S = EXT ? config.dims.heightMm / 180 : 1;
 // The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
@@ -38,8 +41,8 @@ if (MOGILA) {
   document.body.classList.add('mogila');
   document.getElementById('gothicViewport').hidden = false;
 }
-const pages = await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
-const cutMeshes = await (await fetch(BASE + 'leaf-meshes.json')).json();
+const pages = GEN ? gen.pages : await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
+const cutMeshes = GEN ? gen.cutMeshes : await (await fetch(BASE + 'leaf-meshes.json')).json();
 const leaves = [];
 let spineImg;
 if (EXT) {                                                 // one object per leaf, plus the spine photograph
@@ -204,6 +207,16 @@ const book = new THREE.Group(); root.add(book);
 
 // ---- textures ---------------------------------------------------------------------------------
 const loader = new THREE.TextureLoader();
+if (GEN) {                       // a page of a book bound in the browser is drawn when it is first asked for
+  const plain = loader.load.bind(loader);
+  loader.load = (path, onLoad, onProgress, onError) => {
+    if (!String(path).startsWith('gen:')) return plain(path, onLoad, onProgress, onError);
+    const texture = new THREE.Texture();
+    gen.render(path).then(url => plain(url, t => { texture.image = t.image; texture.needsUpdate = true; onLoad?.(texture); }, undefined, onError))
+      .catch(error => onError?.(error));
+    return texture;
+  };
+}
 const texCache = new Map();
 let pageLoads = 0;
 let loading = document.getElementById('loading');
@@ -1072,6 +1085,11 @@ shelfList.then(list => {   // every book on the shelf, as a plain list for keybo
       group.append(o);
     }
     if (group.children.length) select.append(group);
+  }
+  if (!list.some(b => b.id === BOOK) && config) {   // a book from the stacks: name it in the list too
+    const o = document.createElement('option'); o.value = BOOK; o.selected = true;
+    o.textContent = config.date ? `${config.shortTitle || config.title} (${config.date})` : (config.shortTitle || config.title);
+    const group = document.createElement('optgroup'); group.label = 'From the stacks'; group.append(o); select.append(group);
   }
   select.onchange = () => window.__shelf && wide && !referenceView ? window.__shelf.take(select.value) : location.assign(bookURL(select.value));
   nav.replaceChildren('Read: ', select);

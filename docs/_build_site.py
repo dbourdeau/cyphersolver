@@ -589,6 +589,50 @@ def refresh_shelf():
             and (json.loads((HERE.parent / 'targets' / p['slug'] / 'profile.json').read_text(encoding='utf-8')).get('outcome') or {}).get('method') in
             set(M.LABEL) - {M.NOT, M.NA}]
     print(f'reading room: {len(idx)} books; {len(want)} finished write-ups without one (auto.py --n N adds those with three credited figures)')
+    write_stacks(idx, dates)
+
+# The closed stacks: every other write-up, as a book the viewer makes in the browser from the write-up page itself
+# (genbook.js: title leaf from this list, one page per figure with its caption and credit). Only this small list is
+# written here; nothing else is stored. Never in the stacks: the famous targets, held or withheld work, the LJS 51
+# corpus pages (held for review) and the targets already on the shelf as made books.
+STACKS_NEVER = {'tsnsj479', 'fr3029f134', 'fr3092', 'vindob11016', 'indus', 'lineara', 'linear_a', 'qaysarani1350'}
+_FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
+           'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud'}
+
+def _figure_count(page):
+    n = 0
+    for m in re.finditer(r'<figure\b([^>]*)>(.*?)</figure>', page, re.S):
+        if 'party' in m.group(1): continue
+        img = re.search(r'<img[^>]*\bsrc="([^"/]+\.(?:jpe?g|png))"', m.group(2), re.I)
+        if img and not img.group(1).startswith('portrait_') and 'class="credit"' in m.group(2): n += 1
+    return n
+
+def write_stacks(idx, dates):
+    have = {b.get('slug') for b in idx}
+    plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', str(t or '')))).strip()
+    out = []
+    for p in PAGES:
+        slug = p['slug']
+        if slug in have or slug in STACKS_NEVER or slug in _FAMOUS or slug.startswith('ljs51'): continue
+        f = HERE / f'{slug}.html'
+        if not f.exists() or not (HERE.parent / 'targets' / slug).is_dir(): continue   # target write-ups only
+        n = _figure_count(f.read_text(encoding='utf-8'))
+        if not n: continue
+        try: oc = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8')).get('outcome') or {}
+        except (OSError, ValueError): oc = {}
+        method = oc.get('method')
+        if method in M.LABEL:
+            label = M.LABEL[method]
+            outcome = label[:1].upper() + label[1:] + (' \u00b7 deciphered in part' if oc.get('class') == 'read in part' else '')
+        else: outcome = None
+        out.append({'id': 'w-' + slug, 'slug': slug, 'gen': True, 'title': plain(p.get('title') or p.get('label') or slug),
+                    'shortTitle': plain(p.get('label') or slug)[:40], 'date': plain(p.get('year')), 'place': plain(p.get('place')),
+                    'outcome': outcome, 'kind': 'unsolved' if method == M.NOT else 'solved',
+                    'added': dates.get(slug, {}).get('first'), 'figures': n})
+    path = HERE / 'ljs51-book' / 'books' / 'writeups.json'
+    text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+    if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
+    print(f'reading room stacks: {len(out)} write-ups the viewer can make into books')
 
 def build_library():
     refresh_shelf()

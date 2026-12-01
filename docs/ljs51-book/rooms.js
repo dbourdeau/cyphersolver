@@ -5,7 +5,7 @@ const desk = get('desk');
 const deskBook = get('deskBook');
 let opening = params.get('open') ?? '';
 const VOY = params.get('book') === 'voynich';
-const shelfBook = /^[a-z0-9_-]{1,40}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
+const shelfBook = /^[a-z0-9_-]{1,64}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
 const bookParam = shelfBook !== 'ljs51' ? `&book=${shelfBook}` : '';
 const NAME = VOY ? 'the Voynich manuscript' : 'the cipher casebook';
 get('openDesk').textContent = VOY ? 'Read MS 408 at the table' : 'Read LJS 51 at the table';
@@ -61,7 +61,7 @@ window.addEventListener('message', event => {
   url.searchParams.set('open', opening);
   // a book taken from the room's shelf replaces the one in the room: follow it in the address and the desk
   const book = event.data.book;
-  if (typeof book === 'string' && /^[a-z0-9_-]{1,40}$/.test(book) && book !== (params.get('book') || 'ljs51')) {
+  if (typeof book === 'string' && /^[a-z0-9_-]{1,64}$/.test(book) && book !== (params.get('book') || 'ljs51')) {
     if (book === 'ljs51') url.searchParams.delete('book'); else url.searchParams.set('book', book);
     params.set('book', book);
     get('pickLjs51').setAttribute('aria-current', String(book === 'ljs51'));
