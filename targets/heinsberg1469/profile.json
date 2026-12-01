@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "heinsberg1469",
- "title": "Heinsberg 1469 (catalogue 1618): two letters in an invented sign alphabet to Johann von Russebruck, officer of the lord of Heinsberg; simple substitution recovered from letter 1, tested on letter 2, both read",
+ "title": "Heinsberg 1469 (catalogue 1618): two letters in an invented sign alphabet to Johann von Russebruch, officer of the lord of Heinsberg; simple substitution recovered from letter 1, tested on letter 2, both read in part (strict count)",
  "documents": [
   {
    "id": "fol120_letter1",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Landesarchiv NRW, Abteilung Rheinland (Duisburg), AA 0582 Herrschaft Heinsberg, Akten, B 2, fol. 120r-v",
    "date": "undated; filed with the letters of 1469 (pencil '[1469]')",
    "year": 1469,
    "country": "Germany",
-   "route": "Count Johann II of Nassau-Saarbrücken, lord of Heinsberg (probable, from the address and style) -> Johann von Russebruck, his officer",
+   "route": "Count Johann III of Nassau-Saarbrücken (Johann II in the ADB numbering), lord of Heinsberg (probable, from the address and style) -> Johann von Russebruch (Russebruck in the finding aid), his officer",
    "places": {
     "from": "unknown",
     "to": "Heinsberg (probable)"
@@ -40,12 +40,12 @@
   },
   {
    "id": "fol121_letter2",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Landesarchiv NRW, Abteilung Rheinland (Duisburg), AA 0582 Herrschaft Heinsberg, Akten, B 2, fol. 121r",
    "date": "undated; filed with the letters of 1469 (pencil '[1469]')",
    "year": 1469,
    "country": "Germany",
-   "route": "Count Johann II of Nassau-Saarbrücken, lord of Heinsberg (probable, from the address and style) -> Johann von Russebruck, his officer",
+   "route": "Count Johann III of Nassau-Saarbrücken (Johann II in the ADB numbering), lord of Heinsberg (probable, from the address and style) -> Johann von Russebruch (Russebruck in the finding aid), his officer",
    "places": {
     "from": "unknown",
     "to": "Heinsberg (probable)"
@@ -108,7 +108,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Elke Schwedmann (WGfF, Bezirksgruppe Ruhr) photographed the folder at the archive for the project. AI language-model agents (Claude) transcribed, recovered the key, ran the held-out test, read and reviewed. No human palaeographer checked the text.",
+  "human_role": "Elke Schwedmann (WGfF, Bezirksgruppe Ruhr) photographed the folder at the archive for the project. AI language-model agents (Claude) transcribed, recovered the key, ran the held-out test, read, reviewed and recounted. No human palaeographer checked the text.",
   "tools": [
    "photographs",
    "scripts/ (decoder, normalisation, held-out measure)"
@@ -117,7 +117,7 @@
    "Claude (Anthropic) agents, Opus, viewing the images"
   ],
   "first_date": "2026-11-17",
-  "last_date": "2026-11-17"
+  "last_date": "2026-12-01"
  },
  "solution": [
   {
@@ -151,13 +151,13 @@
     "language-model scoring",
     "statistical test"
    ],
-   "what": "One measure on letter 2 (held out, both passes) with the key, lexicon and script frozen by SHA-256: lexical coverage S = 0.580 (pass A) and 0.548 (pass B) against at most 0.073 for 200 keys with permuted values. Preregistered outcome: PARTIAL (threshold 0.85 not reached, margin over the controls 0.48-0.51); the low coverage comes from the lexicon (letter 1 vocabulary plus a hand list), since the decryption of letter 2 reads throughout.",
+   "what": "One measure on letter 2 (held out, both passes) with the key, lexicon and script frozen by SHA-256: lexical coverage S = 0.580 (pass A) and 0.548 (pass B) against at most 0.073 for 200 keys with permuted values. Preregistered outcome: PARTIAL (threshold 0.85 not reached, margin over the controls 0.48-0.51); the low coverage comes from the lexicon (letter 1 vocabulary plus a hand list), since the decryption of letter 2 reads throughout. Protocol deviation, declared 1 Dec 2026: the PREREG made the measure conditional on letter 1 reading as Ripuarian / Lower Rhine German; it reads as chancery German, so the precondition was not met and the measure should not have been run (NOTES.md).",
    "result": "partial"
   },
   {
    "date": "2026-11-17",
    "kind": "reading",
-   "what": "Both letters read with every doubtful word marked; strict counts letter 1: 535 sure, 6 probable, 2 restored, 3 unresolved of 546 words (99.1 %); letter 2: 85 sure, 2 probable, 1 unresolved of 88 (98.9 %).",
+   "what": "Both letters read with every doubtful word marked; first (lenient) counts letter 1: 535 sure, 6 probable, 2 restored, 3 unresolved of 546 words; letter 2: 85 sure, 2 probable, 1 unresolved of 88 (d/b chosen by sense counted sure).",
    "result": "worked"
   },
   {
@@ -175,10 +175,16 @@
    "kind": "literature search",
    "what": "Repository issues, pull requests and targets searched for Heinsberg, Russebruck, 1618, ar-776: nothing. Catalogue vetting (3 Nov 2026) found no edition or decipherment.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "what": "Strict recount (strict_count.md): a word is sure only if both blind passes give it with the frozen key. Letter 1: 545 words (not 546: 'ver- / mutes' is one word), 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved; letter 2: 76 of 88 sure (86.4 %), 11 probable, 1 unresolved. Both read in part. Corrections: fol. 120v l. 2 [?musten] for 'wusten'; Russebruch as written on fol. 112v; sender numbered Johann III (Saarland numbering).",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Substitution recovered from letter 1 by frequent words; frozen and tested on letter 2 (held out).",
@@ -188,15 +194,15 @@
    "key recovered",
    "sender or date identified"
   ],
-  "fraction_read": 0.99,
+  "fraction_read": 0.867,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict word counts in reading_120.md and reading_121.md (sure + probable over all words of both letters).",
+  "fraction_read_source": "strict_count.md: sure words only, a word being sure when both blind passes give it with the frozen key; (473 + 76) / (545 + 88) = 0.867. Lenient count 618/633 = 0.976.",
   "verification": [
    "matched control",
    "independent verification",
    "historical consistency"
   ],
-  "provenance": "project",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
@@ -217,14 +223,19 @@
   ],
   "gaps": [
    {
-    "item": "Letter 1, r18: two words ('3rude', 'sen'); r35: 'gedin'",
-    "blocker": "not-attempted",
-    "detail": "Unresolved; the first sign of r18 occurs only here."
+    "item": "Letter 1 r18, first word '3rude'",
+    "blocker": "too-short",
+    "detail": "Its first sign occurs only here, so the key cannot fix its value ('brude' or 'frunde'); retried with the frozen key on 1 Dec 2026."
    },
    {
-    "item": "Letter 2, l. 9: 'dame'",
-    "blocker": "not-attempted",
-    "detail": "A name or 'dan me'; unresolved."
+    "item": "Letter 1 r18 'sen', r35 'gedin'; letter 2 l. 9 'dame'",
+    "blocker": "needs-physical-access",
+    "detail": "Decoded by the frozen key but no known word; the strokes need checking on the original or by a palaeographer on the private photographs."
+   },
+   {
+    "item": "69 words moved from sure to probable on the strict count (37 on the d/b choice alone)",
+    "blocker": "needs-physical-access",
+    "detail": "Each reads by sense; settling the d/b and single strokes needs a person reading the original or the photographs (strict_count.md)."
    }
   ],
   "texts": [
@@ -242,15 +253,16 @@
     "reading": "reading_120.md",
     "translation": "translation_120.md",
     "language": "de",
-    "state": "read",
+    "state": "read in part",
     "summary": "To his officer: Krumel's loan. Ask him to wait a month or six weeks, or else take his money and return the letters of debt with a sealed receipt; his letters stipulate Electors' gulden struck before their date, so offer four gulden per hundred as surcharge in other coin; find out what bond the new lenders want, whether Godart von Flodrop will lend for the redemption, and ask the Vogt of Roermond not to press for his money now.",
-    "note": "546 words: 535 sure, 6 probable, 2 restored, 3 unresolved.",
+    "note": "545 words, strict count: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved (lenient count 533 sure, 97.8 %; strict_count.md).",
     "reading_review": {
      "grade": "A",
-     "by": "independent AI language-model agent (Claude, review session)",
-     "date": "2026-11-17",
-     "note": "Reads as coherent prose over 48 lines about deferring and repaying Krumel's loan (sealed receipt, Electors' gulden, a four-per-hundred surcharge, Godart von Flodrop, the Vogt of Roermond); translation faithful. Doubtful: r18 (two unresolved words), r35-36, v02 phrasing. Own decoder reproduces the decryption 549/549 words; 9 places checked on the photographs; its corrections (r27 niemt, restorations marked) were taken over."
-    }
+     "by": "integration review of PR #777 (AI agent, for the maintainers); not a person",
+     "date": "2026-11-18",
+     "note": "Grade given by the reviewer, not by the author of the reading: stated in the review of pull request #777 and entered here verbatim at the reviewer's request. reading_120.md read as sentences against translation_120.md: coherent Middle High German over 48 lines (Krumel's loan, deferment of a month or six weeks, Electors' gulden, four per hundred, Godart von Flodrop, the Vogt of Roermond); holes are scattered single words ([?hinder], [?mant], [?inbrag], [?hant], [?halten], [?Flodrop], r18 and r35), none clustered. A decoder written by the reviewer from heldout/KEY_frozen.tsv reproduces decryption_120_passA/B.txt in full. Transcription not checked against images (private photographs). 535 of 546 cipher words read (0.980). A model's reading: no person has checked it."
+    },
+    "read_share": 0.868
    },
    {
     "doc": "fol121_letter2",
@@ -266,15 +278,16 @@
     "reading": "reading_121.md",
     "translation": "translation_121.md",
     "language": "de",
-    "state": "read",
+    "state": "read in part",
     "summary": "To his officer: come to Aachen on Friday evening or Saturday morning with Hucking the rent-master, the money and the needed letters; tell Krumel to come too; the lord's envoy will be there; keep Heinsberg safe meanwhile.",
-    "note": "88 words: 85 sure, 2 probable, 1 unresolved.",
+    "note": "88 words, strict count: 76 sure (86.4 %), 11 probable, 0 restored, 1 unresolved (lenient count 85 sure, 96.6 %; strict_count.md).",
     "reading_review": {
      "grade": "A",
-     "by": "independent AI language-model agent (Claude, review session)",
-     "date": "2026-11-17",
-     "note": "Reads as clean connected prose throughout: the officer is told to come to Aachen with Hucking and the money, bring the needed letters, summon Krumel and keep Heinsberg secure during the absence. Translation is faithful; only 'dame' is unresolved and the rent[m]eister restoration is marked. Own decoder reproduces the decryption 90/90 words."
-    }
+     "by": "integration review of PR #777 (AI agent, for the maintainers); not a person",
+     "date": "2026-11-18",
+     "note": "As above for reading_121.md and translation_121.md: ten lines, one connected instruction (Aachen on Friday evening or Saturday morning with Hucking, the money and the letters; Krumel to come; keep Heinsberg safe); holes [?rentmeister], [?einch], dame. Own decoder reproduces decryption_121_passA/B.txt; the held-out measure reproduces (0.580 / 0.548, controls at most 0.075). 85 of 88 cipher words read (0.966). A model's reading: no person has checked it."
+    },
+    "read_share": 0.864
    }
   ]
  }

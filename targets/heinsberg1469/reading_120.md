@@ -1,15 +1,16 @@
 # Letter 1 (fol. 120r-v): reading
 
 LAV NRW Abt. Rheinland, AA 0582 (Herrschaft Heinsberg, Akten), B 2, fol. 120r (36 lines) and 120v (12 lines, then the
-address in clear: "Unsern lieben getruwen Johanne von Russeb[ruck]"). Undated; filed with the letters of 1469.
-Language: 15th-century German (Early New High German), a chancery language with Rhine-Franconian features (daz, zu, zit, uf, uch), not the Rhine-Maas written language of the Heinsberg region.
+address in clear: "Unsern lieben getruwen Johanne von Russeb[ruch]"). Undated; filed with the letters of 1469.
+Language: 15th-century German (Early New High German), a chancery language with Rhine-Franconian features (daz, zu, zit, uf, uch),
+not Ripuarian, the written language of the Heinsberg region (which would write dat, zo).
 
 Read from decryption_120_passA.txt and decryption_120_passB.txt. Sign values (key.tsv): L = d or b, P = h or ch,
 2 = u or v; these are values of the key, not changes. Marks: [?word] probable, [...|signs] unresolved,
-{x/y} a sign read as y where the decryption gives x. Words joined across line ends. Status: **read**
-(word count below).
+{x/y} a sign read as y where the decryption gives x. Words joined across line ends. The reading below gives one line of the page per line.
+Status: **read in part** on the strict count (word count below; strict_count.md).
 
-## Reading (one line of the page per line)
+## Reading
 
 Lieber getruwer, als du uns nest geschriben hast aller [?hinder]
 an dem gelde und dem wessel, und daz Krumel mit dir geret habe
@@ -50,7 +51,7 @@ uns [?halten] wolt, dan sin briefe mit fast faren gemacht sint
 
 (fol. 120v)
 und die zit also versigeln musten; dan solten wir bi ein sin,
-so wusten die faren abe gestalt werden. und besich, ob du etwas
+so [?musten] die faren abe gestalt werden. und besich, ob du etwas
 dar in gearbeiden magst; und ob daz also gesche, so were alle sachen
 bisz uf unsern vorder bescheit in gudem an stan zu laszen.
 du bist lest von uns gescheiden, uns wiszen zu laszen, wie die, die
@@ -73,6 +74,8 @@ ein vereingen, dan wir iezt gedun kunnen.
 - [...|3rude] and [...|sen] (r18): the first sign (3) occurs only here; "brude"/"frunde" and "sin"/"den" both possible;
   unresolved.
 - [...|gedin] (r35): unresolved ("gedinge"?).
+- [?musten] (v02): the decryption gives "wusten" in both passes; the sentence requires "musten" (must): the signs for w and m are
+  confused, as in r24 (pass B "wmuszen"). Corrected 1 Dec 2026; the earlier translation "to know" was a mistranslation.
 - [?halten] (r36): decryption "chaiten" (pass A) / "chaiten" (B): probable "halten" with one misread stroke.
 - [?Flodrop] (v07): last sign unreadable on both passes; Godart von Flodorp, a Guelders/Limburg family (a Wilhelm van
   Flodorp is addressed in fol. 115 of the same file).
@@ -82,4 +85,6 @@ ein vereingen, dan wir iezt gedun kunnen.
 
 ## Word count (strict)
 
-Sure 535, probable 6, restored 2 (Korfurst[en] at the page edge, r22; dat[u]m, r23), unresolved 3 (546 words): read by sense 99.1 % (sure + probable); 99.5 % with the two restorations.
+Lenient count (d/b and misread strokes chosen by sense counted sure), after the [?musten] correction: sure 533, probable 7, restored 2 (Korfurst[en] at the page edge, r22; dat[u]m, r23), unresolved 3 (545 words; the earlier 546 counted "ver- / mutes" as two words): 533/545 = 97.8 % sure.
+
+Strict count (1 Dec 2026, strict_count.md): a word is sure only if both passes give it with the frozen key (L = d, I = b, P = ch/h, 2 = u/v): 545 words (line-end hyphens joined), 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved. Of the words moved to probable, 32 rest on the d/b choice alone. Under the 95 % read bar, letter 1 is **read in part** on the strict count.

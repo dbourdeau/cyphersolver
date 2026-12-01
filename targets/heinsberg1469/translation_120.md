@@ -1,8 +1,8 @@
 # Letter 1 (fol. 120r-v): English translation
 
 Working translation of reading_120.md; [?] marks a probable word, [...] an unresolved one. The sender is not named in the
-cipher; the address on the back ("To our dear faithful Johann von Russebruck") and the "we/us" style fit the lord of
-Heinsberg, Count Johann II of Nassau-Saarbrücken, writing to his officer.
+cipher; the address on the back ("To our dear faithful Johann von Russebruch") and the "we/us" style fit the lord of
+Heinsberg, Count Johann III of Nassau-Saarbrücken (Johann II in the older numbering of the ADB), writing to his officer (the finding aid calls a Johann van Russebruck the lord's secretary about 1466).
 
 Dear faithful one. As you lately wrote to us about all the [?hindrances] concerning the money and the exchange, and that
 Krumel had spoken with you on the way, that he would gladly stay there; and since the time is now short and might well
@@ -27,8 +27,8 @@ gulden and Electors' coin as good as those struck before the date of the letter,
 it in good faith; and that this too be expressly stated and provided for in the aforesaid letter.
 
 You may also put it to him that it would make us more willing towards him if we heard that he would [...] [?keep] it
-fairly with us, since his letters are drawn up with many hazards and had to be sealed that way at the time; then we
-should be together, so as to know how the hazards may be removed. And see whether you can achieve anything in this; and
+fairly with us, since his letters are drawn up with many hazards and had to be sealed that way at the time; should we then be together,
+the hazards would have to [?] be removed. And see whether you can achieve anything in this; and
 if that happens, all matters should rest in good order until our further instruction.
 
 You were lately parted from us [with the charge] to let us know what bond and security those who now lend us money want
