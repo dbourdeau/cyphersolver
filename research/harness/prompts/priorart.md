@@ -56,6 +56,8 @@ Run at least three distinct searches for this document; record each with its res
 - `read`: a decipherment of **this** document exists, and the citation shows it is the same document: same date,
   same correspondents, and an incipit or folio. `closed` gives the citation (URL or book + page) and a short quote.
   No citation, no `read`.
+  Fill `same_document` with the date, the correspondents and the incipit or folio as the citation gives them:
+  `funnel.py ingest` sends a `read` without all three on to the leaf stage instead of closing the row.
 - `partly_read`: the edition or calendar prints only an extract or a summary of the deciphered part ("in cipher:
   …"), or only some letters of a multi-letter row. `closed` says what is printed and what is not.
 - A "deciphered" or "with decipherment" note in the **archive's catalogue alone is not a citation**: archive
@@ -76,6 +78,7 @@ Write this JSON object to the output file named in your task, and return the sam
 ```json
 {"n": 931, "verdict": "pass | read | partly_read | duplicate",
  "closed": "only for read/partly_read/duplicate: exact citation",
+ "same_document": {"date": "...", "correspondents": "...", "incipit_or_folio": "..."},
  "names": ["Peder Svave (guess for 'Peter Schwaue')", "..."],
  "searches": [{"query": "...", "result": "what it showed, 12+ characters"}, "... at least 3"],
  "prior_art": {"decode": "what was searched on DECODE and found; the Status field of any R-number", "tomokiyo": "...", "lasry": "...",

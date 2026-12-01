@@ -154,6 +154,13 @@ Pick the cheapest model that keeps false drops near zero. Re-run the eval whenev
 - **`leaf.md`**: Gallica full size through `openapi.bnf.fr/iiif/image/v3/.../full/max/...`; match a neighbouring
   decipherment to the letter (date, correspondents, first words, length) and say whether it matches; page images
   never go into the repository or the site, not even as crops (DECODE, BL, AGAD above all).
+- **Second round** (his reading of `funnel.py`, 1 Dec 2026): a failed `gh` call (non-zero exit) now records the
+  open-PR check as unchecked, not as "no open PRs"; a PR with 100 or more files has its full file list paged through
+  `gh api .../pulls/<n>/files` (`gh pr list --json files` stops at 100); a "Solved" label is read from the matched
+  Tomokiyo entry only (entries split at their `<H2>`-`<H4>` headings), not from the 700 characters before the match;
+  `queue` also holds rows with a Solved hit (`--include-solved` to override), since the code already has the likely
+  citation; `ingest` enforces the same-document rule: a `read` without `same_document` (date, correspondents,
+  incipit or folio) goes on to the leaf stage instead of closing the row; `show` on an unknown row prints a message.
 - **Not done yet**: `blind_known.py` should also hide catalogue numbers inside `targets/*/NOTES.md` for gold rows
   (n14 artefact); the open-PR check matches titles, branches and file names, not the contents of `leads.json`
   diffs; reserved leads only matter for vetting existing leads (a sweep row that matches a lead is `known` and never

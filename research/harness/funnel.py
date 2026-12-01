@@ -206,8 +206,21 @@ def _tomokiyo_text():
     else:
         t = raw.decode('utf-8', 'replace')
     t = re.sub(r'<a\s[^>]*href="([^"]+)"[^>]*>', lambda m: ' ' + m.group(1) + ' ', t, flags=re.I)   # link targets carry record numbers
+    # entries start at a heading (<H2>-<H4>; the "Solved" label sits in it): keep the boundary as ENTRY so a label
+    # is read from this entry only, never the one above (B. Dudout, PR #1128 review 2)
+    t = re.sub(r'<h[1-4]\b', ' ' + ENTRY + ' <h', t, flags=re.I)
     t = re.sub(r'<[^>]+>', ' ', t)
     return re.sub(r'\s+', ' ', t)
+
+
+ENTRY = '[[ENTRY]]'
+
+
+def _entry_span(tomo, pos):
+    """Start and end of the Tomokiyo entry holding position pos."""
+    a = tomo.rfind(ENTRY, 0, pos)
+    b = tomo.find(ENTRY, pos)
+    return (0 if a < 0 else a), (len(tomo) if b < 0 else b)
 
 
 def _open_prs():
@@ -217,12 +230,26 @@ def _open_prs():
         out = subprocess.run(['gh', 'pr', 'list', '--repo', 'dbourdeau/cyphersolver', '--state', 'open', '--limit',
                               '300', '--json', 'number,title,headRefName,files'], capture_output=True, text=True,
                              timeout=120, encoding='utf-8')
+        if out.returncode != 0:                  # not logged in, rate-limited: unchecked, not "no open PRs"
+            print('open-PR check skipped: gh exited', out.returncode, (out.stderr or '').strip()[:200])
+            return None
         prs = json.loads(out.stdout or '[]')
     except Exception as e:                       # gh missing or offline: record it, do not fail the dedup
         print('open-PR check skipped:', e)
         return None
-    return [(p['number'], f"PR #{p['number']} {p['title']} {p['headRefName']} "
-             + ' '.join(f.get('path', '') for f in p.get('files') or [])) for p in prs]
+    res = []
+    for p in prs:
+        paths = [f.get('path', '') for f in p.get('files') or []]
+        if len(paths) >= 100:                    # `gh pr list --json files` stops at 100 files: page the full list
+            full = subprocess.run(['gh', 'api', '--paginate', f"repos/dbourdeau/cyphersolver/pulls/{p['number']}/files",
+                                   '--jq', '.[].filename'], capture_output=True, text=True, timeout=300,
+                                  encoding='utf-8')
+            if full.returncode == 0:
+                paths = full.stdout.split()
+            else:
+                print(f"open-PR check: PR #{p['number']} has 100+ files and the full list failed; only the first 100 searched")
+        res.append((p['number'], f"PR #{p['number']} {p['title']} {p['headRefName']} " + ' '.join(paths)))
+    return res
 
 
 def _tokens(r):
@@ -250,8 +277,9 @@ def auto_prior(rows, tomo, prs):
         hits = []
         for t in _tokens(r):
             for m in re.finditer(re.escape(t), tomo):
-                ctx = tomo[max(0, m.start() - 500): m.end() + 400]
-                hits.append({'token': t, 'solved_label': bool(re.search(r'\bSolved\b', tomo[max(0, m.start() - 700):m.start()])),
+                a, b = _entry_span(tomo, m.start())
+                ctx = tomo[max(a, m.start() - 500): min(b, m.end() + 400)].replace(ENTRY, '').strip()
+                hits.append({'token': t, 'solved_label': bool(re.search(r'\bSolved\b', tomo[a:b])),
                              'context': ctx})
                 break
         pr = [n for n, text in (prs or []) if any(t in text for t in _tokens(r))]
@@ -370,7 +398,14 @@ def cmd_queue(a):
     held = [r['n'] for r in sel if (r.get('auto_prior') or {}).get('open_prs') and not a.include_pr]
     if held:
         print(f'skipped (an open pull request names them; --include-pr to queue anyway): n{held}', file=sys.stderr)
-    sel = [r for r in sel if r['n'] not in held][:a.limit]
+    # a Tomokiyo entry labelled Solved names this row: the code already has the likely citation, so do not pay a
+    # prior-art agent to find it again; the main session checks the entry (`show`) and closes or overrides
+    solved = [r['n'] for r in sel if r['n'] not in held and not a.include_solved
+              and any(h.get('solved_label') for h in (r.get('auto_prior') or {}).get('tomokiyo') or [])]
+    if solved:
+        print(f'skipped (a Tomokiyo entry marked Solved names them; check it with `show`, --include-solved to queue '
+              f'anyway): n{solved}', file=sys.stderr)
+    sel = [r for r in sel if r['n'] not in held and r['n'] not in solved][:a.limit]
     items = []
     # only trust "digitised 0" where the adapter says its count is reliable (LibraryCloud's finding-aid components
     # report 0 even when Houghton has scanned the folder: Harvard sweep, 30 Nov 2026)
@@ -416,7 +451,9 @@ def write_leaf_stub(d, r):
 
 def cmd_show(a):
     st = load(a.dir)
-    r = next(r for r in st['rows'].values() if r['n'] == a.n)
+    r = next((r for r in st['rows'].values() if r['n'] == a.n), None)
+    if r is None:
+        sys.exit(f'no row n{a.n} in {a.dir}')
     # only the harvest record and the decisions so far; stage outputs live in their own files, and an earlier run's
     # outputs ("run1") must not leak into a re-run (it did on 30 Nov 2026: the vetter copied run 1's text)
     keep = {k: v for k, v in r.items() if k not in ('history', 'parent_ids', 'run1') + STAGES}
@@ -458,6 +495,16 @@ def cmd_ingest(a):
             by = o.get('by') or f'harness {stage}'
             if stage == 'priorart':
                 v = o.get('verdict')
+                if v == 'read':
+                    # the same-document rule in code, not only in the prompt (B. Dudout, PR #1128 review 2): a
+                    # `read` must name the date, the correspondents and an incipit or folio of the cited reading;
+                    # without them it goes on to the leaf stage instead of closing the row
+                    sd = o.get('same_document') or {}
+                    missing = [k for k in ('date', 'correspondents', 'incipit_or_folio') if not C_text_ok(sd.get(k), 4)]
+                    if missing:
+                        print(f"priorart/{fn}: `read` without same_document {missing}; sent to leaf, not closed")
+                        o['demoted'] = f"read without same_document {missing}"
+                        v = None
                 if v in ('read', 'partly_read', 'duplicate') and C_text_ok(o.get('closed')):
                     _close(r, v, o['closed'], by)
                 else:
@@ -497,8 +544,8 @@ def cmd_ingest(a):
     print(f'{len(moved)} stage results applied')
 
 
-def C_text_ok(v):
-    return isinstance(v, str) and len(v.strip()) >= 12
+def C_text_ok(v, n=12):
+    return isinstance(v, str) and len(v.strip()) >= n
 
 
 def cmd_export(a):
@@ -659,6 +706,7 @@ def main():
     s.add_argument('--n', help='comma-separated row numbers instead of a tier'); s.add_argument('--limit', type=int,
                                                                                                 default=20)
     s.add_argument('--by', default='main session'); s.add_argument('--include-pr', action='store_true')
+    s.add_argument('--include-solved', action='store_true')
     s.set_defaults(f=cmd_queue)
     s = sub.add_parser('show'); s.add_argument('dir'); s.add_argument('n', type=int); s.set_defaults(f=cmd_show)
     for name, f in [('ingest', cmd_ingest), ('export', cmd_export), ('check', cmd_check)]:
