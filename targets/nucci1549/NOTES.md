@@ -262,16 +262,75 @@ In `profile.json` the run is entered only as a failed verification step in `solu
 `outcome.validation`, and "statistical test" is not claimed in `outcome.verification`. `--write` was not run: with
 Python 3.9 on our machine it fails inside `write_text` (its `newline` argument needs Python 3.10).
 
+## Tests on 401 cc. 177-178 and 427 c. 38 (29 Nov 2026)
+
+Two comments on #1070, both of 29 Nov 2026 (https://github.com/dbourdeau/cyphersolver/issues/1070). [reports of the
+contributors, not checked here: none of their files (protocols, manifests and stamps, transcriptions, readings, score
+outputs) is in the repository; the table files of this target are unchanged.] AI agents (Claude Opus 5.5) did all of
+it; no person checked any of it.
+
+**1. Brice Dudout's agent, before the merge (08:43 UTC).** The frozen round-3 table
+(`nucci_round3/table_r3_frozen.json`, SHA-256 `9ea1976a…`) applied unchanged, with this target's cutting rule and
+"4^ 5 = per", to the two untried siblings. One reader for figures and decipherments, no A/B transcription. Order: ASF
+images by IIIF; 401 c. 177r lines 1-16 transcribed blind (178r not opened), 427 c. 38r lines 1-2 as a probe;
+manifest stamped by FreeTSA 08:19:14 UTC; decode run once, hashed, not opened; decipherments read (401 c. 178r lines
+1-16, 427 c. 37r lines 1-2), second stamp 08:20:47 UTC; score run once (`nucci_test.S`, 200 shuffles of the table's
+values, seed 20261129). Rules fixed in advance: his (S ≥ 0.85 and best control + 0.30) and this target's (S ≥ 0.70,
+above every control).
+
+| piece | symbols | S | best control (mean) | his rule | target's rule |
+|---|---|---|---|---|---|
+| 401 c. 177r, lines 1-16 (13 Jan 1551) | 532 | 0.821 | 0.301 (0.252) | fail | pass |
+| 427 c. 38r, lines 1-2 (2 Jun 1554), probe | 80 | 0.235 | 0.318 (0.235) | fail | fail |
+
+On 401 the decode reads as Italian ("come el dito ? o daua da credere al conte otobuono ..."); part of the shortfall is
+his reading of 178r ("dalla francia" where the slip probably has "dalla pratica"), kept in the registered score. Strict
+count after the score over the 140 words the decode covers: 87 read, 24 one letter off (mostly doubled consonants), 29
+holes. On 427 S equals the control mean: the 1549-51 table does not apply there as it is (another hand, dotted figures;
+weak transcription). Seen after the score, untested: 4^ 0 = non (twice), 2^ = the title Imb.re, 16^ = franzesi, 82^ = i
+(twice), 6^ 5 = S. M.ta C.; a lone 5 = per gives nonsense in L04 (another value, or 8/5 misread); "otobuono" decodes "oto
+? puono" from his "7 1 1 0 2" for "7 1 0 2" (a transcription doubt). Lines 17 to the end of 177r and 177v left untouched.
+
+**2. Andrew Beling, after the merge (19:40 UTC).** The untouched lines used as a held-out test of those five values:
+401 c. 177r line 17 to the end and all of 177v (767 symbols). The five values added to the round-3 table as given,
+nothing else changed. Two agents transcribed 177r-v blind and independently; a third read 178r-v and never saw 177;
+the A/B differences were settled from the 177 images before 178 was opened. Protocol, transcriptions, reading, table
+and scripts in one manifest, FreeTSA 16:22:04 UTC (SHA-256 `85ba043a…a717`), one run. The held-out reference was split
+by script (round-3 decode of lines 1-16 aligned to the whole reading; the reference starts 60 letters before that
+alignment ends). Rules fixed in advance: S ≥ 0.70 and above all 1,000 shuffled controls; a value is supported with at
+least 2 hits that are more than half its occurrences.
+
+| table | S | best control (mean) | target's rule | Dudout's 0.85 rule |
+|---|---|---|---|---|
+| round 3 + the five values | 0.767 | 0.304 (0.262) | pass | fail |
+| round 3 unchanged | 0.766 | 0.298 (0.252) | | |
+
+- 4^ 0 = non: 2 occurrences, 2 hits, **supported**.
+- 16^ = franzesi: 1 of 1, not settled by the rule; the dot on this 16 (177r line 20) was an A/B difference settled by
+  the lead, who knew the proposals (helper B also saw the dot).
+- 2^ = Imb.re: 1 occurrence, a miss (it stands opposite "di Ferrara" in "cardinali di Ghisa et di Ferrara").
+- 6^ 5 and 82^: no occurrences. The values move S by +0.001 (three of the 767 symbols).
+- Outside the rules: on lines 1-16, with their own transcription and reading, round 3 gives 0.873 (Dudout 0.821;
+  their reader also has "dalla pratica(?)"). Seen after the run, untested: 11^ 13^ opposite "il duca di Fiorenza"; 6^
+  mostly opposite "vostra eccellentia", once "signor" (a general title sign?); 30^ opposite "lettere".
+- Limits: the decipherment had one reader (three lines of 178v marked doubtful); that 178 stayed closed until the
+  freeze rests on their account and local file times.
+
+So the round-3 table passed a third held-out portion (401 c. 177r line 17 - 177v) at the target's rule, and a fourth
+portion (177r lines 1-16) at that rule by Dudout's run; neither reaches 0.85. 401 cc. 177-178 is a pair with a
+decipherment of the time, so these are key tests, not new readings; no file of them is in the repository, and the
+target's figures and class are unchanged.
+
 ## Remaining gaps
 
-- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); 401 c. 177-178 and 427 cc. 37-38, not used, may give more cases
+- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); the 29 Nov 2026 tests on 401 c. 177 (section "Tests on 401 cc. 177-178 and 427 c. 38") support 4^ 0 = non (2 of 2) and leave 16^, 2^, 6^ 5 and 82^ unsettled; none is in the table
 - 413 c. 625v L03 end to L04, L05 "de nod per oino", L07 "udie pe per per" - blocker: open-codes; unread stretches around unknown signs and unsettled figures
 - 413 c. 625v unsettled figures [3/8] L02, [0/00][8/9] L03, [?2] L04, [3/7] and [7/3] L05, [4/15] L04 - blocker: illegible; both helpers and the settling helper left them open, the reviewer could not settle [4/15] either
 - words of the paired pages the table does not give (328 of 787) - blocker: open-codes; rarer homophones and dotted signs without a value; the sense is in the decipherments of the time
 
 ## Escalation
 
-- [x] siblings: 394 A cc. 1150-1153, 395 cc. 130-131 and 413 cc. 625-628 opened; 401 cc. 177-178 and 427 cc. 37-38 are on disk but were not transcribed or used (untried, below); 413 c. 624 could not be fetched
+- [x] siblings: 394 A cc. 1150-1153, 395 cc. 130-131 and 413 cc. 625-628 opened; 401 cc. 177-178 and 427 cc. 37-38 were not used by the build; both were tried on 29 Nov 2026 after the merge of #1070 (section "Tests on 401 cc. 177-178 and 427 c. 38"); 413 c. 624 could not be fetched
 - [x] clear-pages: 394 A c. 1151r, c. 1153r and 395 c. 131r are the decipherments of their cipher pages (already noted in the lead's vetting of 6 Nov 2026); 413 c. 625r carries only show-through; 413 c. 628 is a clear summary of an Alvarotti letter, perhaps of the different cipher on cc. 626-627
 - [n/a] known-keys: the ASF chancery keys (Cifrari II serie, Chiavi delle cifre del Carteggio di Cosimo I 1536-1573) are not online; the lead's vetting found no DECODE key of this period for the series; not searched again
 - [n/a] print: the lead's vetting of 6 Nov 2026 found no edition of Nucci's letters and no study of the cipher; not searched again
@@ -281,8 +340,8 @@ Python 3.9 on our machine it fails inside `write_text` (its `newline` argument n
 ## Untried
 
 Material of the same series that was not compared, so the gaps above are not "no key material":
-- 401 cc. 177-178 (13 Jan 1551, cipher and decipherment headed "Deciferato"): images on disk, not transcribed;
-- 427 cc. 37-38 (c. 38 figures, c. 37 decipherment): images on disk, not transcribed;
+- 401 cc. 177-178 (13 Jan 1551, cipher and decipherment headed "Deciferato"): images on disk; tested on 29 Nov 2026 (section "Tests on 401 cc. 177-178 and 427 c. 38"), the transcriptions and readings are not in the repository;
+- 427 cc. 37-38 (c. 38 figures, c. 37 decipherment): images on disk; lines 1-2 of c. 38 probed on 29 Nov 2026, the table does not fit (another hand, dotted figures);
 - 413 c. 624 (first leaf of the letter of 9 Feb 1552/3): not fetched; ten attempts on 28 Nov 2026 14:43-15:44 EST
   all timed out;
 - 413 cc. 626-627: a different figure cipher (figure 1 is 23% and 2 is 15% of all figures there, against 12% and
