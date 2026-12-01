@@ -53,7 +53,15 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
       letter-spacing: .12em; text-transform: uppercase; transform: rotate(-9deg) scale(1.6); opacity: 0; transition: opacity .2s, transform .25s; }
     .callslip.stamped .cs-stamp { opacity: .85; transform: rotate(-9deg) scale(1); }
     #catalogue .tag { font-style: normal; font-weight: 400; font-size: 11px; color: #d9a65a; border: 1px solid rgba(217,166,90,.4);
-      border-radius: 4px; padding: 0 4px; margin-left: 4px; vertical-align: 1px; } #catalogue .tag.new { color: #b8c7a6; border-color: rgba(184,199,166,.4); }`;
+      border-radius: 4px; padding: 0 4px; margin-left: 4px; vertical-align: 1px; } #catalogue .tag.new { color: #b8c7a6; border-color: rgba(184,199,166,.4); }
+    #catalogue .tag.letter { color: #cfc4ad; border-color: rgba(207,196,173,.35); }
+    #catalogue { border-radius: 14px; box-shadow: 0 18px 50px rgba(0,0,0,.5); }
+    #catalogue li { border-radius: 8px; } #catalogue li:hover { background: rgba(239,230,212,.04); }
+    @media (max-width: 760px) {
+      #catalogue { width: 100vw; max-width: 100vw; max-height: 88dvh; margin: auto 0 0; border-radius: 16px 16px 0 0; padding-bottom: env(safe-area-inset-bottom); }
+      #catalogue .cat-list { max-height: calc(88dvh - 170px); }
+      #catalogue li { grid-template-columns: 1fr; } #catalogue li .acts { grid-row: auto; grid-column: 1; flex-direction: row; flex-wrap: wrap; }
+    }`;
   document.head.append(css);
   document.body.append(dlg);
   const q = dlg.querySelector('#catQ'), cSel = dlg.querySelector('#catC'), kSel = dlg.querySelector('#catK'), sSel = dlg.querySelector('#catS');
@@ -78,7 +86,7 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
       const outcome = b.kind === 'unsolved' ? `Not solved · open in the catalogue${b.catalogueId ? ` (no. ${b.catalogueId})` : ''}` : (b.outcome || '');
       const link = b.slug ? `<a href="../${esc(b.slug)}.html" target="_top">Write-up</a>` : b.catalogueId ? `<a href="../catalogue.html" target="_top">Catalogue</a>` : '';
       return `<li${b.id === current ? ' aria-current="true"' : ''}>
-        <span class="t">${esc(b.title)}${b.special ? ' <em class="tag">special collection</em>' : ''}${isNew(b) ? ' <em class="tag new">new</em>' : ''}</span>
+        <span class="t">${esc(b.title)}${b.special ? ' <em class="tag">special collection</em>' : ''}${isNew(b) ? ' <em class="tag new">new</em>' : ''}${b.form === 'letter' ? ' <em class="tag letter" title="Laid on the table as a folded letter">letter</em>' : ''}</span>
         <span class="m">${esc([b.date, b.place, b.shelf].filter(Boolean).join(' · '))}</span>
         <span class="o${b.kind === 'unsolved' ? ' open' : ''}">${esc(outcome)}</span>
         <span class="acts"><button type="button" data-id="${esc(b.id)}">${b.id === current ? 'On the table' : here ? 'Take from the shelf' : 'Order from the stacks'}</button>${link}</span>

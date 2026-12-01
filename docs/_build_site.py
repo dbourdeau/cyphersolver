@@ -553,6 +553,20 @@ def site_navigation(s, slug):
         return s.replace('<!-- site:nav -->', nav, 1)
     return re.sub(r'<header class="nav">.*?</header>|<nav class="nav">.*?</nav>', lambda m: nav, s, count=1, flags=re.S)
 
+# A book of the reading room is laid on the table as a folded letter (letter.js) when its target's documents are
+# letters: most documents carry a route with a sender and a recipient. The docket written on the packet is that
+# route, as profile.json records it (no address is invented).
+_NO_RECIPIENT = re.compile(r'readers of|no recipient|^\s*unknown\s*$|-> *unknown\s*$|private record', re.I)
+def letter_form(slug):
+    try: prof = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError): return {}
+    docs = [d for d in (prof.get('documents') or []) if isinstance(d, dict)]
+    routes = [str(d.get('route') or '') for d in docs]
+    ok = [r for r in routes if re.search(r'->|→|\sto\s', r) and not _NO_RECIPIENT.search(r)]
+    if not docs or len(ok) < len(docs) / 2: return {}
+    docket = re.sub(r'\s*->\s*', ' → ', ok[0]).strip()
+    return {'form': 'letter', 'docket': docket[:110] + ('…' if len(docket) > 110 else ''), 'sheets': len(docs)}
+
 def refresh_shelf():
     """The reading room's shelf data follows the targets: each book's outcome is rewritten from its target's
     profile.json (outcome.method and class) and its 'added' date from _dates.json, in books/index.json and the
@@ -576,13 +590,17 @@ def refresh_shelf():
             new['outcome'] = (label[:1].upper() + label[1:] + (' · deciphered in part' if oc.get('class') == 'read in part' else '')
                               + (f' · by {by.group(1)}' if by else ''))
         if dates.get(slug, {}).get('first'): new['added'] = dates[slug]['first']
+        lf = {} if b.get('builtin') else letter_form(slug)
+        for k in ('form', 'docket', 'sheets'):
+            if lf.get(k): new[k] = lf[k]
+            else: new.pop(k, None)
         if new != b:
             changed = True
             cfg = shelf / b['id'] / 'config.json'
             if cfg.exists() and new.get('outcome') != b.get('outcome'):
                 c = json.loads(cfg.read_text(encoding='utf-8')); c['outcome'] = new['outcome']
                 cfg.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding='utf-8')
-            b.update(new)
+            b.clear(); b.update(new)
     if changed: (shelf / 'index.json').write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding='utf-8')
     have = {b.get('slug') for b in idx}
     want = [p['slug'] for p in PAGES if p['slug'] not in have and (HERE.parent / 'targets' / p['slug'] / 'profile.json').exists()
@@ -633,18 +651,23 @@ def write_stacks(idx, dates):
         out.append({'id': 'w-' + slug, 'slug': slug, 'gen': True, 'title': plain(p.get('title') or p.get('label') or slug),
                     'shortTitle': plain(p.get('label') or slug)[:40], 'date': plain(p.get('year')), 'place': plain(p.get('place')),
                     'outcome': outcome, 'shelf': shelf, 'kind': 'unsolved' if method == M.NOT else 'solved',
-                    'added': dates.get(slug, {}).get('first'), 'figures': n})
+                    'added': dates.get(slug, {}).get('first'), 'figures': n, **letter_form(slug)})
     path = HERE / 'ljs51-book' / 'books' / 'writeups.json'
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
     print(f'reading room stacks: {len(out)} write-ups the viewer can make into books')
+    try:
+        import _align_export
+        _align_export.write()
+    except Exception as e:   # the table's Decipher view is an extra; a failure must not stop the site build
+        print('reading room alignments: not written:', repr(e)[:200])
 
 def build_library():
     refresh_shelf()
     path = HERE / 'ljs51-book' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
-    assets = ('book.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'tour.js', 'tours.json', 'books/writeups.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
+    assets = ('book.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
     files = [path.parent / name for name in assets] + sorted((HERE / 'ljs51-book' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json']
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
     s = re.sub(r'src="(book|tools)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
