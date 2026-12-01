@@ -62,7 +62,7 @@
       "length": {
         "tokens": 25,
         "unit": "code groups",
-        "measured": false,
+        "measured": true,
         "file": "ps_f59v.txt"
       },
       "transcription": {
@@ -149,6 +149,15 @@
       ],
       "what": "Postscript of 11 Apr decoded with K8 (after the measurement, before sheet 0088 was seen): 'L'escadre part après-demain jeudi au nombre de vingt-deux vaisseaux ; j'ai embarqué tro[is ...]'; it agrees with the modern translation of image 0088.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up: K8 group-by-group decryption of both passages and the postscript opening written to decryption.txt (re-applied from targets/grassebouille1779/key.tsv, SHA-256 checked), postscript reading and English translation written, page docs/bouille1780.html. Own page by Daniel Bourdeau's decision of 1 Dec 2026, cross-linked with the other targets of the code of 25 April 1778.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -193,6 +202,47 @@
         "note": "passages of C8 A 79 ff.58v-59v transcribed; K8 validated on them; postscript of 11 Apr 1780 decoded"
       }
     ],
-    "provenance": "mixed"
+    "provenance": "mixed",
+    "texts": [
+      {
+        "doc": "A",
+        "label": "f.58v and f.59, 29 Mar 1780 (no. 398)",
+        "transcription": "cipher.txt",
+        "decryption": "decryption.txt",
+        "reading": "validation/reference.txt",
+        "translation": "translation.md",
+        "language": "fr",
+        "state": "read",
+        "summary": "Two cipher passages of Bouillé's letter to the minister of the Navy: Guichen refused him three ships to take St Kitts with the 2,000 men already embarked, his squadron being short of water, and Bouillé writes that 'nous avons manqué un coup superbe qui pouvoit terminer la guerre'; Guichen's instructions forbid him to risk the fleet or keep any island.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (write-up agent)",
+          "date": "2026-12-01",
+          "note": "The reading is the modern archivist's French text (sheet 0085, transcribed in validation/reference.txt); it reads as coherent sentences throughout. The K8 decryption beside it agrees on 206 of 232 words (measure.py); its 10 groups with no K8 value fall in words the archivist's text gives (rentrer, objecté, eau, besoins, craignent, sorte, différence, désire, glorieuses, aucune)."
+        }
+      },
+      {
+        "doc": "B",
+        "label": "postscript of 11 Apr 1780, f.59v (opening)",
+        "transcription": "ps_f59v.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_ps.md",
+        "translation": "translation.md",
+        "language": "fr",
+        "state": "read",
+        "summary": "The opening of the ciphered postscript: the squadron of twenty-two ships sails on Thursday 13 April and Bouillé has embarked troops; the rest, on f.60, is given in clear on the second modern sheet (image 0088) and is not transcribed here.",
+        "note": "Only the 25 groups of f.59v are transcribed and read: 14 cipher words, 2 of them restored by sense (par[t], après-de[main]), so read under the short-text floor; the continuation on f.60 and the modern sheet 0088 are not transcribed in this folder.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (write-up agent)",
+          "date": "2026-12-01",
+          "note": "One coherent sentence with two restorations (par[t], de[main]) justified in reading_ps.md; stops at the foot of f.59v."
+        },
+        "floor_used": true,
+        "cipher_words": 14,
+        "holes": 2,
+        "read_share": 0.857
+      }
+    ]
   }
 }

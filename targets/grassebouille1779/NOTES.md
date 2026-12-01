@@ -53,3 +53,10 @@ From the reading's own count for fol. 196 (Bouillé's code, text and tables): 1,
 probable, 46 restored, 14 unresolved. Sure words only: **1,194 of 1,266 = 94.3%** (text 759 of 794, 95.6%; tables 435
 of 472, 92.2%): class **read -> read in part** (was 98.9%). Main cause: the 46 restored words, most in the tables.
 Fol. 191 (code M) is not counted here. No image re-read. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
+
+## Sibling letter with its own page (1 Dec 2026)
+Bouillé's letter no. 398 of 29 March 1780 (ANOM COL C8 A 79 ff. 57-59v), checked with this folder's K8 unchanged
+(0.9483 of characters against its modern archivist's translation), is targets/bouille1780 with its own page,
+docs/bouille1780.html: Daniel Bourdeau decided on 1 Dec 2026 not to fold it in here, as a separate letter with its own
+measurement and profile. When this target is written up, its page links bouille1780.html (and bouille1778.html,
+martinique1778.html), as bouille1780.html links this folder.
