@@ -60,6 +60,7 @@ hypothesis for the letter nomenclator) would raise the nominal share to 99.5%. O
 
 ## Remaining gaps
 - codes Zim, Jas, dir, tur, ne, gim, rol, dis, Jee, qua(e) in 1424,43 - blocker: open-codes; no period decipherment attests them; Zim recurs five times (a place, perhaps "puerto").
+- second blind transcription pass over 1424,43 (all three images): the cipher has one pass only, so no transcription doubt is checked against an independent reading - blocker: needs-physical-access; PARES 3645975 answered HTTP 429 during review; left open at the merge (decision by Daniel Bourdeau, 1 Dec 2026)
 - validation of the key on a fresh portion of 300+ units in the hand of 1424,78 - blocker: needs-physical-access; the only cipher-decipherment pairs online in legajo 1424 are used up or struck through; the original cipher of 1424,72 (deciphered in 72, the notice says) has not been found online, and the originals (not "Duplicado") of 1424,70/71/72/75 have to be located in AGS Estado 1424-1425 or the Secretaría.
 
 Not part of this target, same hand and system: 1424,54 (17 July 1592; 6 sample lines read), 1425,58, 1426,38-42 and 1422,42
@@ -80,3 +81,10 @@ Not part of this target, same hand and system: 1424,54 (17 July 1592; 6 sample l
 * `reading/`: reading by Daniel's rule and English translation.
 
 Images: AGS via PARES, not included (study use only).
+
+## Integration of PR #749 (1 Dec 2026)
+Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau.
+- **Reading review by the reviewer.** `reading/t43_reading_es.txt` was read as sentences against `reading/t43_reading_en.md`. P1, P1b and P2 hold together as reports (the Corsican privateer recruiting for Provence and Binasco's protest to the Doge and Senate; the vice-legate of Avignon's news of Montmorency at Villeneuve; Lorraine, the election and the nobility leaning to Béarn), with the unread codes (Zim, Jas, dir, tur ...) marked in place in most sentences; P3 (the fortification of Savona and La Spezia) is fragmentary. Grade B, recorded as `reading_review`. Counts unchanged: 342 of 399 sure (0.857).
+- **Author note.** The review by "Codex (independent text review)" (29 Nov 2026), run by the contributor, is kept word for word in the note of the `outcome.texts` entry; it is not the reviewer's review.
+- **Second blind pass.** Merged with the second blind pass over 1424,43 still to do; it is an open gap (Remaining gaps above, `outcome.gaps`).
+- **89.8%.** The PR's title and first description give 89.8% (sure + probable over 403 words, the count of 14 Nov 2026). NOTES and the profile already give 85.7% (342 of 399, sure words only) as the share and label 89.8% as the older count, so nothing was stale here; the merge commit should carry 85.7%.
