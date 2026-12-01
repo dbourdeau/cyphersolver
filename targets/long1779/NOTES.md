@@ -318,3 +318,10 @@ probable words as certain in `second_reading/second_reading.tsv`: W0720 love, W0
 stays probable: its first sign is m by shape, its r/s sign only by context. The r/s pair was answered as one form in
 this hand (W0961 seeing, W0966 last unchanged). Record, rule and answers: `second_reading/sign_check_2311/`. The counts
 above and `reconciled_transcription.tsv` are not rebuilt here (513 -> 517 certain of 1,041 once carried over).
+
+On 25 Nov 2026, after PR #965 was merged, Andrew Beling (with AI agents) confirmed on the thread
+(https://github.com/dbourdeau/cyphersolver/pull/965, comment of 25 Nov 2026) that he keeps W0710 probable: the sheet
+rules out "wore", but the third sign (r/s, one form in Long's hand) and the fourth (e/n, the same dash in his alphabet
+rows) are both decided by context only; the signs also allow "morn", and the words before it (W0707, W0709) are
+unread, so the sentence cannot confirm "more". He accepts the four words; the certain count stays 517 of 1,041 once they
+are carried over. (Contributor's decision on his own reading; nothing changed in the files.)
