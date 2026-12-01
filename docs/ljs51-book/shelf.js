@@ -16,6 +16,8 @@ const EYE = { min: .6, max: 7.4 };       // shelf heights a reader can see into
 // shelf order and returns { slots, along, outward, centre, stand }: upright places on one of its shelves.
 export async function addShelf({ world, camera, element, current, active, onTake, onStart, onReadCurrent, tableBook,
     index = 'books/index.json', layout = null, look = 'room' }) {
+  // the Ẓāhirīya's lent books get the room's leather and page-edge finishes (materials.js); the scanned rooms are unlit
+  const FINISH = look === 'room' ? await import('./materials.js') : null;
   // How the lent books are made to sit among the room's own: 'room' (the modelled Ẓāhirīya volumes, lit by the
   // scene, pale and matte under glass) or 'scan' (the Mogiła photogrammetry, whose light is baked into soft,
   // sun-faded photographs, so the books carry baked shading and an unlit material like the scan).
@@ -203,6 +205,20 @@ export async function addShelf({ world, camera, element, current, active, onTake
     // flat: boards on +y/-y; upright (standing on a shelf): boards on +x/-x. The spine is +z either way.
     const mats = s.upright ? [plain, plain, edgeColor, edgeColor, plain, edgeColor] : [edgeColor, edgeColor, plain, plain, plain, edgeColor];
     const mesh = new THREE.Mesh(new THREE.BoxGeometry(s.w, s.h, s.fit?.depth ?? s.d), mats);
+    // the Ẓāhirīya: leather grain and rubbed edges on the boards and spine, leaves on the page edges
+    const half = [s.w / 2, s.h / 2, (s.fit?.depth ?? s.d) / 2];
+    const finishMats = (list, edges) => {
+      if (!FINISH) return list;
+      const done = new Map();
+      return list.map(m => {
+        if (done.has(m)) return done.get(m);
+        let f = m;
+        if (m === edges || m === edgeColor) { f = m.clone(); FINISH.edgeFinish(f, { half, axis: s.upright ? 0 : 1, lines: 1400, ao: .3 }); }
+        else FINISH.leatherFinish(f, { half, scale: 190, wear: .45, bump: .4 });
+        done.set(m, f); return f;
+      });
+    };
+    mesh.material = finishMats(mats.slice(), edgeColor);
     mesh.castShadow = mesh.receiveShadow = true;
     s.matrix.decompose(mesh.position, mesh.quaternion, sc);
     if (s.fit?.shift) mesh.position.addScaledVector(new THREE.Vector3(0, 0, 1).applyQuaternion(mesh.quaternion), s.fit.shift);
@@ -221,7 +237,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
         mats[4] = m(page(a.spine), 0, 1, true);
         mats[1] = m(page(a.front), 0, .58); mats[0] = m(page(a.back), 0, .5);
         mats[2] = mats[3] = mats[5] = edges;
-        mesh.material = mats.slice(); dirty = true;
+        mesh.material = finishMats(mats.slice(), edges); dirty = true;
         return;
       }
       mats[4] = m(page(a.spine), a.rtl ? -Math.PI / 2 : Math.PI / 2, 1, true);
@@ -229,7 +245,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
       mats[2] = m(page(a.front), a.rtl ? Math.PI / 2 : -Math.PI / 2, .9);
       mats[3] = m(page(a.back), a.rtl ? -Math.PI / 2 : Math.PI / 2, .6);
       mats[0] = mats[1] = mats[5] = edges;
-      mesh.material = mats.slice();
+      mesh.material = finishMats(mats.slice(), edges);
       dirty = true;
     });
   });

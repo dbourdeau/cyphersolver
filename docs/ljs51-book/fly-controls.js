@@ -16,7 +16,7 @@ export function createFlyControls({camera, element, controls, button, hints, onE
     controls.target.copy(camera.position).addScaledVector(direction,3);
     controls.maxPolarAngle=Math.PI-.001;
     controls.enabled=true;
-    button.textContent='Fly around';button.setAttribute('aria-pressed','false');
+    (button.querySelector('span')||button).textContent='Fly around';button.setAttribute('aria-pressed','false');
     hints.hidden=true;element.style.cursor='';
     controls.update();
   }
@@ -27,7 +27,7 @@ export function createFlyControls({camera, element, controls, button, hints, onE
     controls.enabled=false;camera.up.set(0,1,0);
     rotation.setFromQuaternion(camera.quaternion,'YXZ');rotation.z=0;
     camera.quaternion.setFromEuler(rotation);
-    button.textContent='Exit fly mode';button.setAttribute('aria-pressed','true');
+    (button.querySelector('span')||button).textContent='Exit fly';button.setAttribute('aria-pressed','true');
     hints.hidden=false;element.style.cursor='grab';
   }
 
