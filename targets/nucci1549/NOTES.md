@@ -91,8 +91,10 @@ As found on the build pages (`nucci/PROTOCOL_nucci.md`, `nucci_round3/scripts/r3
   figure 1, 3 or 8 opens a pair" was chosen because it was the only cut that aligned cleanly with the two build
   decipherments; it was never compared against a test page.
 - **A dot above a figure makes a word sign:** 4^ che, 6^ the title (V.S., S. Ex., V. Ecc.a), and the pair "4^ 5"
-  per (round 3: 14 of 16 cases in the build alignment). A lone 5 is per. Other dotted signs (5^ 7^ 2^ 9^ 14^ 18^
-  34^ 80^ 81^ 82^) have no value; 5^ stands for q-words on 130r ("quando" once, "quella" twice) but was not put
+  per (round 3: 14 of 16 cases in the build alignment). A lone 5 is per. Eighteen other dotted signs have no value: 5^ 7^ 2^ 9^ 14^ 18^
+  34^ 80^ 81^ 82^, and 0^ 11^ 17^ 30^ 31^ 33^ 35^ 84^, once or twice each on the paired pages (most are in
+  `nucci_round3/r3_dotsigns.txt`; counted in `ciphertext/` on 1 Dec 2026 after the claims review: 37 occurrences on the
+  five pages, plus one unsettled 8?^); 5^ stands for q-words on 130r ("quando" once, "quella" twice) but was not put
   in the table. Round 2 had 7^ = o on weak evidence; round 3 dropped it.
 - **h is not written**, and doubled consonants are mostly written once. The long stroke after many 4s is a pen
   habit, not a sign.
@@ -231,8 +233,9 @@ L08 andarne ni[ss]uno
   letters straight from the key, plus the word signs; 8 holes with a supplied or changed letter (di[s]pute,
   uole[r], [c]osi twice, [c]osa, un{?}, d[i], ni[ss]uno); 1 hole resting on an open figure ("necesita", on
   [3/7]);
-  3 unread stretches (L03 end to L04; L05 "de nod per oino"; L07 "udie pe per per"); 15 places with unknown
-  dot-above signs (5^ x4, 7^ x3, 80^ x2, 14^, 81^, 9^, 2^, 82^, 18^, 34^). Aside: the lead agent's count in
+  3 unread stretches (L03 end to L04; L05 "de nod per oino"; L07 "udie pe per per"); 16 places with unknown
+  dot-above signs (5^ x4, 7^ x3, 80^ x2, 14^, 81^, 9^, 2^, 82^, 18^, 34^; 18^ is read as c in [c]osa; the count
+  said 15 until the claims review of 1 Dec 2026). Aside: the lead agent's count in
   the frozen `nucci_round3/reading_413_625v_round3.txt` is 22 words, with "necesita" counted as read.
 - **Slot count** (packaging agent, `reading_413_625v_words.tsv`, every word as the reading divides it, every
   fragment inside an unread stretch one slot, so an estimate): 96 slots, 39 read, 57 holes (0.406). Under the
@@ -347,7 +350,7 @@ target's figures and class are unchanged.
 
 ## Remaining gaps
 
-- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); the 29 Nov 2026 tests on 401 c. 177 (section "Tests on 401 cc. 177-178 and 427 c. 38") support 4^ 0 = non (2 of 2; added to the table as an addendum on 1 Dec 2026, no occurrence on the pages here) and leave 16^, 2^, 6^ 5 and 82^ unsettled; none of these four is in the table
+- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ and 0^ 11^ 17^ 30^ 31^ 33^ 35^ 84^ (18 signs; 37 occurrences on the five pages, 16 of them on 413 c. 625v) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); the 29 Nov 2026 tests on 401 c. 177 (section "Tests on 401 cc. 177-178 and 427 c. 38") support 4^ 0 = non (2 of 2; added to the table as an addendum on 1 Dec 2026, no occurrence on the pages here) and leave 16^, 2^, 6^ 5 and 82^ unsettled; none of these four is in the table
 - 413 c. 625v L03 end to L04, L05 "de nod per oino", L07 "udie pe per per" - blocker: open-codes; unread stretches around unknown signs and unsettled figures
 - 413 c. 625v unsettled figures [3/8] L02, [0/00][8/9] L03, [?2] L04, [3/7] and [7/3] L05, [4/15] L04 - blocker: illegible; both helpers and the settling helper left them open, the reviewer could not settle [4/15] either
 - words of the paired pages the table does not give (328 of 787) - blocker: open-codes; rarer homophones and dotted signs without a value; the sense is in the decipherments of the time
