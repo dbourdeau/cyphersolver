@@ -8439,7 +8439,7 @@
    "period": "1701-1800",
    "shelfmark": "Archives nationales d'outre-mer (Aix-en-Provence), COL F3 16 (Collection Moreau de Saint-Méry)",
    "folio_note": "1 letter",
-   "status": "ANOM: 'annonçant en chiffres la perte de la colonie'. Neighbouring COL F3 15 (Montcalm 1758) is already in the Archives nationales sweep. Whether 'en chiffres' = in cipher is plausible but not certain. Checked 28 Oct 2026: Checked 28 Oct 2026: notice only says 'annonçant en chiffres la perte de la colonie' (1760, Moreau de Saint-Méry F3 16); no viewer, and 'en chiffres' may mean figures, not cipher. Possibly the same letter as the Vaudreuil 13 Aug 1760 cipher in research/canada_lac (COL C11A 105). (could not be verified: see prior_art)",
+   "status": "ANOM: 'annonçant en chiffres la perte de la colonie'. Neighbouring COL F3 15 (Montcalm 1758) is already in the Archives nationales sweep. Whether 'en chiffres' = in cipher is plausible but not certain. Checked 28 Oct 2026: Checked 28 Oct 2026: notice only says 'annonçant en chiffres la perte de la colonie' (1760, Moreau de Saint-Méry F3 16); no viewer, and 'en chiffres' may mean figures, not cipher. Possibly the same letter as the Vaudreuil 13 Aug 1760 cipher in research/canada_lac (COL C11A 105). (could not be verified: see prior_art) Update 1 Dec 2026: the leaf was seen on the ANOM IREL images (FRANOM82_247MIOM013_F3_016_187-195, 23 Nov 2026); it is in cipher, with the period decipherment above every line. Vaudreuil's 1757 table (targets/vaudreuil1760/cat1388/dudout/key.tsv), applied unchanged to ff.115r-v, gives a character-similarity score of 0.9739 against that decipherment (best of 200 shuffled tables 0.2221). Written up as targets/vaudreuil1760b (vaudreuil1760b.html). The notes above are kept as history.",
    "why": "Vaudreuil's announcement of the fall of New France.",
    "importance": 3,
    "solvability": 2,
@@ -8467,10 +8467,10 @@
      "literature": "Internet Archive full-text searches on the calendar summary and on 'Vaudreuil Berryer 29 août 1760 chiffre' (14 Nov 2026) found no printed text; no further study known."
     },
     "key_check": "Vaudreuil's 1757 numerical table (ANOM COL C11E 10 f. 289; targets/vaudreuil1760/key/key274.json) reads his 1759-60 cipher letters and is very likely the key; untested on this letter because the leaf is not online.",
-    "key_held": "targets/vaudreuil1760/key/key274.json with overrides.json (C11E 10 sheet 274 table); not tested on F3 16 f. 115.",
+    "key_held": "targets/vaudreuil1760/cat1388/dudout/key.tsv (Vaudreuil's 1757 table, C11E 10, LAC e001295274), tested on F3 16 ff.115r-v on 23 Nov 2026: 0.9739 against the period decipherment (targets/vaudreuil1760b). Before 1 Dec 2026 this field named targets/vaudreuil1760/key/key274.json with overrides.json, not tested.",
     "duplicates": "known.py 'F3 16', 'Vaudreuil', 'C11A 105': different date and volume from catalogue 1391 (13 Aug 1760, C11A 105), which this despatch acknowledges. The original of 29 Aug 1760 may also be in C11A 105; not checked.",
     "verdict": "read",
-    "closed": "Read at the time: the clerk's decipherment is written above every line of the despatch (ANOM COL F3 16 ff.115-119, images 187-195), and Brymner's calendar summarises it. ff.115r-v were transcribed from the ANOM images and checked against the 1757 Vaudreuil table (Brice Dudout with AI agents, 23 Nov 2026; targets/vaudreuil1760b, page vaudreuil1760b.html, 1 Dec 2026). A different letter from catalogue 1391 (13 Aug 1760, targets/vaudreuil1760), which it acknowledges."
+    "closed": "Read at the time: the clerk's decipherment is written above every line of the despatch (ANOM COL F3 16 ff.115-119, images 187-195), and Richard's calendar (Supplement to Dr Brymner's Report on Canadian Archives for 1899) summarises it. ff.115r-v were transcribed from the ANOM images and checked against the 1757 Vaudreuil table (Brice Dudout with AI agents, 23 Nov 2026; targets/vaudreuil1760b, page vaudreuil1760b.html, 1 Dec 2026). A different letter from catalogue 1391 (13 Aug 1760, targets/vaudreuil1760), which it acknowledges."
    },
    "writeup": "vaudreuil1760b.html",
    "outcome": "already solved (period interlinear decipherment); ff.115r-v transcribed and the 1757 Vaudreuil table confirmed on them, targets/vaudreuil1760b (Brice Dudout, PR #916); ff.116-119 not transcribed"
