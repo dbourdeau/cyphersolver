@@ -351,6 +351,12 @@
     "statistical test"
    ],
    "what": "Andrew Beling with AI agents (Claude Opus 5.5, no person checking; #1070 comment after the merge, 29 Nov 2026; files not in the repository): held-out test of Dudout's five values on 401 c. 177r line 17 to the end and 177v (767 symbols), two blind independent transcriptions settled from the images before 178 was opened, decipherment 178r-v read by a third agent who never saw 177; manifest stamped by FreeTSA 16:22:04 UTC (SHA-256 85ba043a...a717), one run against 1,000 shuffles. Round 3 + the five values: S = 0.767 against best 0.304 (mean 0.262): passes the target's rule (>= 0.70, above all controls), fails Dudout's 0.85; round 3 unchanged: 0.766 against 0.298. Per value (rule fixed before: at least 2 hits and more than half the occurrences): 4^ 0 = non 2 of 2, supported; 16^ = franzesi 1 of 1, not settled (the dot was settled by the lead, who knew the proposals); 2^ = Imb.re 0 of 1 (stands opposite 'di Ferrara'); 6^ 5 and 82^ absent. Not part of the rules: on lines 1-16, with their own transcription and reading, round 3 gives 0.873 (Dudout 0.821); seen after the run, untested: 11^ 13^ opposite 'il duca di Fiorenza', 6^ a general title sign, 30^ opposite 'lettere'. The table files are unchanged."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "result": "worked",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: the pair 4^ 0 = non (Brice Dudout's proposal, supported 2 of 2 on Andrew Beling's held-out portion of 401 c. 177, #1070) added to the round-3 table as table_addendum_2026-12-01.json; table_r3_frozen.json and all hashed files unchanged; scripts/make_texts.py and scripts/word_counts.py load the addendum. Regenerated decryption/, ciphertext/, validation.tsv and the word counts: identical apart from the decryption header line, because the pair never occurs on the five pages here (4^ 58 times, never before 0). Recount: before 459/787 = 0.583 (154/233, 142/232, 129/233, 34/89), after the same; 413 c. 625v 39/96 slots, unchanged; class unchanged (read in part)."
   }
  ],
  "outcome": {
@@ -378,7 +384,12 @@
   "texts": [
    {
     "doc": "394A-1150",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The key output gives recognizable clauses on lodging with the Chancellor's widowed sister and ten ducats for the rent. The period decipherment supplies the sentence structure and the uncertain allowance passage. The English follows that witness. Text review only."},
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (AI text review)",
+     "date": "2026-11-29",
+     "note": "The key output gives recognizable clauses on lodging with the Chancellor's widowed sister and ten ducats for the rent. The period decipherment supplies the sentence structure and the uncertain allowance passage. The English follows that witness. Text review only."
+    },
     "label": "394 A c. 1150r, to Pagni, 23 Oct 1549",
     "transcription": "nucci/transcripts/S_394A_1150r.txt",
     "decryption": "decryption/394A_1150r.txt",
@@ -393,7 +404,12 @@
    },
    {
     "doc": "394A-1152",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The decoded lines preserve the camp report, plague and hardship, and the five thousand deaths among eight thousand Tartar volunteers. The corrected period decipherment and English resolve damaged words and reported numbers. The review covers the filed texts rather than the scan."},
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (AI text review)",
+     "date": "2026-11-29",
+     "note": "The decoded lines preserve the camp report, plague and hardship, and the five thousand deaths among eight thousand Tartar volunteers. The corrected period decipherment and English resolve damaged words and reported numbers. The review covers the filed texts rather than the scan."
+    },
     "label": "394 A c. 1152r, to Pagni, 23 Oct 1549",
     "transcription": "nucci/transcripts/S_394A_1152r.txt",
     "decryption": "decryption/394A_1152r.txt",
@@ -408,7 +424,12 @@
    },
    {
     "doc": "395-130r",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The decoded opening supports the French king's mission, the cover as a student in Siena, and contacts with the young nobility. The period decipherment fills several clauses, including a doubtful addressee for the cipher reports. Reviewed the filed texts, including the stated limits of the two test rounds."},
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (AI text review)",
+     "date": "2026-11-29",
+     "note": "The decoded opening supports the French king's mission, the cover as a student in Siena, and contacts with the young nobility. The period decipherment fills several clauses, including a doubtful addressee for the cipher reports. Reviewed the filed texts, including the stated limits of the two test rounds."
+    },
     "label": "395 c. 130r, to Cosimo I, 8 Dec 1549",
     "transcription": "nucci_round3/transcripts/S_395_130r_full.txt",
     "decryption": "decryption/395_130r_full.txt",
@@ -423,7 +444,12 @@
    },
    {
     "doc": "395-130v",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The decipherment and translation make sense of the decision never to return, the warning about horses and inns, and the request for a Levant posting. The mechanical output still has broken words. The reference and the disclosed pre-freeze sighting of torna limit the test. No image review."},
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (AI text review)",
+     "date": "2026-11-29",
+     "note": "The decipherment and translation make sense of the decision never to return, the warning about horses and inns, and the request for a Levant posting. The mechanical output still has broken words. The reference and the disclosed pre-freeze sighting of torna limit the test. No image review."
+    },
     "label": "395 c. 130v, to Cosimo I, 8 Dec 1549",
     "transcription": "nucci_round3/transcripts/S_395_130v.txt",
     "decryption": "decryption/395_130v.txt",
@@ -484,13 +510,20 @@
     "note": "Brice Dudout's agent (Claude Opus 5.5): frozen round-3 table tested on 401 c. 177r lines 1-16 (S 0.821, best control 0.301) and 427 c. 38r (fails); five values proposed (#1070 comment, 29 Nov 2026)",
     "date": "2026-11-29",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1070"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "proposed 4^ 0 = non (supported 2 of 2 on Andrew Beling's held-out portion of 401 c. 177); added to the table as table_addendum_2026-12-01.json (decision by Daniel Bourdeau, 1 Dec 2026)",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1070"
    }
   ],
   "gaps": [
    {
     "item": "dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages)",
     "blocker": "open-codes",
-    "detail": "no settled value from the build pages; on 401 c. 177 (tests of 29 Nov 2026, files not in the repository) 4^ 0 = non was supported 2 of 2, 16^ = franzesi 1 of 1 and 2^ = Imb.re 0 of 1, none added to the table; 427 cc. 37-38 looks like another system"
+    "detail": "no settled value from the build pages; on 401 c. 177 (tests of 29 Nov 2026, files not in the repository) 4^ 0 = non was supported 2 of 2 (added to the table as table_addendum_2026-12-01.json, decision by Daniel Bourdeau, 1 Dec 2026; no occurrence on the five pages here), 16^ = franzesi 1 of 1 and 2^ = Imb.re 0 of 1, not added; 427 cc. 37-38 looks like another system"
    },
    {
     "item": "413 c. 625v L03 end to L04, L05 'de nod per oino', L07 'udie pe per per'",
