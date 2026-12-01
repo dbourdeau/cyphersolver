@@ -2585,6 +2585,11 @@ PAGES = [
          blurb='Two reports of the governor of French Guiana, of 19 July and 29 August 1779, lie in the archive with no decipherment. Brice Dudout aligned a key on two letters of the same series that survive with their clear text, and had it extended from context; the frozen key passed one weak held-out test (0.703 against 0.644). With certain values 2,384 of the 3,404 cipher words are read (70%). The governor reports a convoy badly fitted out and plans the defence of Cayenne island against a landing.',
          quote='&ldquo;mais nous n&rsquo;auons pas de pareilles troupes&rdquo;',
          rights='Letters: Archives nationales d&rsquo;outre-mer, COL C14 51; reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='bouille1780', label='Bouill&eacute; to the Navy, March 1780', year='1780', y=1780.25, place='Martinique &rarr; Versailles', st='solved', stt='known key applied',
+         title='Bouill&eacute; to the minister of the Navy, 29 March 1780: the missed stroke at St Kitts',
+         blurb='Two cipher passages of the governor general&rsquo;s letter no. 398, with a ciphered postscript of 11 April. A modern archivist&rsquo;s translation is bound with the letter; Brice Dudout and AI agents transcribed the 363 numbers and checked them against it with the frozen key K8 of Bouill&eacute;&rsquo;s code: 0.9483 of characters agree, against at most 0.2550 for 200 shuffled keys. Guichen had refused Bouill&eacute; the ships to take St Kitts.',
+         quote='&ldquo;nous avons manqu&eacute; un coup superbe qui pouvoit terminer la guerre&rdquo;',
+         rights='Letter: Archives nationales d&rsquo;outre-mer, COL C8 A 79 (free reuse, ANOM decision 2018-1); transcription and check by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='martinique1778', label='Bouill&eacute; to the Navy 1780-82', year='1780&ndash;82', y=1780.4, place='Martinique &rarr; Versailles', st='partial', stt='read in part',
          title='Bouill&eacute; to the Navy minister, Martinique, 1780&ndash;1782',
          blurb='Three cipher-only letters of the governor general of the Windward Islands: a troop return (24 May 1780), a provisions return (14 November 1780) and a long letter on the defence of the islands (24 November 1782). A key of 507 groups was read off the clerks&rsquo; glosses on five letters of 1779 and decodes them as French sentences, 93.6&ndash;95.9% of their groups; the same key reads the 1778 letters first read by Brice Dudout.',
@@ -3871,6 +3876,7 @@ IMAGES['adrian1520'] = None
 IMAGES['damas1787'] = None
 IMAGES['bouille1778'] = None
 IMAGES['aragon1676'] = ('aragon1676_lead.jpg', 'Left page of p. 0496: six lines of cipher, with the contemporary decipherment in the margin', 'Biblioteca Nacional de Espa&ntilde;a, Mss/2043, PDF view 0496, via BNE Digital (BDH)')
+IMAGES['bouille1780'] = None
 IMAGES['martinique1778'] = ('martinique1778_lead.jpg', 'The opening of Bouill&eacute;&rsquo;s letter of 24 May 1780 (no. 415): the clear words J&rsquo;ai l&rsquo;honneur de vous envoyer, then the dotted code numbers', 'Archives nationales d&rsquo;outre-mer, COL C8 A 79 f. 70, via recherche-anom.culture.gouv.fr')
 IMAGES['partyet1721'] = None
 IMAGES['genes1638'] = None
