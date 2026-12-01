@@ -173,6 +173,32 @@ Context cribs:
    - Not tested: 40 heads the name codes (40 9 64 33, 40 25 87 32, 40 25 99 11 83, 40 80 231) and doubled groups
      recur (11, 22, 44, 55, 77, 99), which suggests a small nomenclator (Dudout).
 
+12. **1 Dec 2026, integration of PR #1044 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau,
+    1 Dec 2026).** The PR branch carried two merges of `main`; it was replaced by a linear copy of its three commits
+    (authorship kept) on top of `main`, which already held #1126.
+   - Reading reviews, recorded by the reviewer (CONTRIBUTING: not the author of the reading): both readings
+     (`grening/lomenie1595_reading.md`, `grening/duplessis1597_reading.md`) were read as sentences against their
+     English and against the decryption files. Loménie: the cipher phrases complete the printed sentences
+     ("telle ville de seureté de Bretaigne", "rien mandé de l'assamblée de Saumur", "les deputés de Bearn mesmes pour
+     la messe"), with the two holes marked in place. Cargroy: six of the eight passages give whole phrases that fit
+     their sentences ("pour signal une eguillete bleue au pourpoint ou a la mandille", "pour n'attirer ruine sur sa
+     maison"); C1 is marked doubtful and C5 unread. Grade A for both (coherent sentences with scattered holes).
+     The readings choose among two or three letters per figure, and only the 1824 print has been seen.
+   - Class: **Loménie 24 Feb 1595 stays read in part** (decision by Daniel Bourdeau, 1 Dec 2026): 33 of 35 cipher
+     words, 2 holes, `read_share` 0.943; the short-text floor (fewer than 40 cipher words, at most 2 holes) is not
+     applied to it. Cargroy stays read in part (27 of 30, 0.9). The target stays read in part.
+   - `fraction_read` recount (groups read as sense, sure words only, from the two decryption files):
+     - Loménie: 85 groups in the thirteen exact passages, plus 87 (*du*) of L8 and the five groups of *querelles* in
+       L15 = 91 of 95. The contributor counted 92: 410 of L8 is part of the doubtful word *[?roy]*, so it is a hole.
+     - Cargroy: 68 groups in the six exact passages, plus 105 (*du*) of C1 = 69 of 79. The contributor counted 68.
+     - Numerator: 93 (1593) + 4 (Rohan 1597) + 91 + 69 = 257, the contributor's total.
+     - Denominator: the 534 of 12 Nov 2026 does not come out of the files. Counting every figure group in
+       `ciphertext.txt` (93), `lomenie1595.txt` (L 95, N1 1, D1 10), `duplessis1597.txt` (C 79, W 19) and Beling's two
+       tables (R 50, M 79, D 30, R20-R62 88, U 9) gives 553. The 12 Nov list has 95 for the Loménie file and 90 for
+       Jan 1597, where the files hold 106 and 98.
+     - `fraction_read`: 0.481 (contributor, 257/534) -> **0.465** (257/553). The vol. 8 p. 183 run of #1126 is not in
+       a transcription file here and is not counted.
+
 ## Integration check (12 Nov 2026)
 
 - Re-run: hash lists check; the vol. 6 OCR from archive.org (`mmoiresetcorre06morn_djvu.txt`) has the sha256 stated in
