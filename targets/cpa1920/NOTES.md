@@ -191,3 +191,8 @@ Source: one of five plates, each showing only the framed sign and reference shap
 - Result (NARA M1085, public domain): A887.2 '?/16': the faint figure is **9**, so the token is 9/16. A887.3, the mark after '9/2': **4**, so the token is 9/24.
 - Neither cell is in `key_new.tsv`. From the Bureau decode on the same page the contributor proposes 9/16 = T ('S[T]R', Winter St.) and 9/24 = S ('WI[S]', a second cell for S beside 9/3). These are proposals, not readings, and are not entered in `key_new.tsv`. Even with both, the target stays at most 417/439 = 0.9499, under the 95% bar.
 - Open for the maintainers: whether to enter the two cells. The target has no site page yet (status in progress).
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): 9/16 and 9/24 stay proposals only.** The two tokens are read 9/16 and
+9/24 as the shape check gives them, but the cells 9/16 = T and 9/24 = S are not entered in `key_new.tsv`, and the reading,
+decryption and counts are unchanged (the target stays at most 417/439 = 0.9499 with both). Recorded by Claude (AI agent)
+for Daniel Bourdeau.
