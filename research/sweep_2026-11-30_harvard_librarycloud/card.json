@@ -1,0 +1,22 @@
+{
+ "sweep": "Harvard LibraryCloud (Houghton Library and Harvard manuscripts) cipher-term sweep, 30 Nov 2026",
+ "source": "librarycloud",
+ "planner": "Claude Opus 5.5 (main session, /sweep skill test)",
+ "why": "Every Harvard host returned 403 to earlier sweeps; HOLLIS for Archival Discovery was swept once in a browser (finding aids, 18 terms) and DPLA's Harvard records only regex-filtered. LibraryCloud (api.lib.harvard.edu) now answers with a browser User-Agent and filters to Houghton and to manuscripts: item-level catalogue records not swept before",
+ "terms": [
+  "cipher",
+  "cypher",
+  "chiffr*",
+  "cryptogra*",
+  "nomenclator",
+  "steganograph*",
+  "cifra",
+  "cifr*",
+  "decipher*",
+  "decypher*"
+ ],
+ "budget_requests": 300,
+ "max_per_term": 1000,
+ "date": "2026-11-30",
+ "note": "Filters: repository=Houghton%20Library and isManuscript=true, each term run under both (counts are the sum). Printed items are dropped in code from physicalDescription.form. Phrases are not honoured (unquoted words are ORed: \"in code\" = 1.59M) and cipher/ciphers/ciphered/\"in cipher\" return one stemmed set (161), so those were dropped."
+}

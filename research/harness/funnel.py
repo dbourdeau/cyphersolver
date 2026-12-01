@@ -104,7 +104,11 @@ def cmd_harvest(a):
             if hasattr(ad, 'enrich'):
                 ad.enrich(h, fetcher)
             y = h.get('year_from')
-            if isinstance(y, int) and y > LAST_YEAR:
+            if h.get('rule_drop'):          # an adapter rule settled by the metadata (e.g. a printed book)
+                h['stage'] = 'dropped'
+                h['history'].append({'stage': 'rules', 'verdict': 'drop', 'reason': 'rule: ' + h.pop('rule_drop'),
+                                     'by': f"adapters/{card['source']}.py"})
+            elif isinstance(y, int) and y > LAST_YEAR:
                 h['stage'] = 'dropped'
                 h['history'].append({'stage': 'rules', 'verdict': 'drop', 'reason': f'rule: after {LAST_YEAR}',
                                      'by': 'funnel.py'})
@@ -283,13 +287,20 @@ def cmd_queue(a):
         (want and r['n'] in want) or (not want and (r.get('rank') or {}).get('tier') in a.tier.split(',')))]
     sel = sel[:a.limit]
     items = []
+    # only trust "digitised 0" where the adapter says its count is reliable (LibraryCloud's finding-aid components
+    # report 0 even when Houghton has scanned the folder: Harvard sweep, 30 Nov 2026)
+    try:
+        from adapters import load as load_adapter
+        reliable = getattr(load_adapter(st['card']['source']), 'DIGITIZED_RELIABLE', True)
+    except Exception:
+        reliable = True
     for r in sel:
         r['stage'] = 'priorart'
         r['history'].append({'stage': 'queue', 'verdict': 'priorart', 'reason': 'queued for stages 4-7', 'by': a.by})
         # A unit with no scans and no pointer to an original elsewhere gets its leaf result from code: a vision
         # agent would only confirm "not digitised" (first run, 30 Nov 2026: 5 of 5 leaf agents did exactly that).
         text = f"{r.get('title') or ''} {r.get('desc') or ''}"
-        if r.get('digitized') == 0 and not COPY_HINT.search(text):
+        if reliable and r.get('digitized') == 0 and not COPY_HINT.search(text):
             write_leaf_stub(a.dir, r)
             items.append({'n': r['n'], 'leaf': False})
         else:
