@@ -27,7 +27,7 @@ copied it and montcalm1758i already quotes it; Richard 1899 summarises it. We ad
 - Words: 131/194 gloss words (67.5%) supported letter for letter.
 - Exploratory, declared after the measurement (not a pass): the same table with the Lévis close-up readings
   (`levis_detail_concordance.tsv`, agreed_reading) gives **0.891** (controls best 0.236), 145/194 words (74.7%).
-  Gains: cells 2 *nécessaire*, 16 *n*, 355 *homme* (frozen *honteuse*), which the Lévis copy supplies.
+  Gains: cells 2 *nécessaire*, 16 *na*, 355 *homme* (frozen *honteuse*), which the Lévis copy supplies.
 - Exploratory, after the fact (24 Nov 2026): two misreadings of the gloss, pointed out by Daniel Bourdeau, are
   corrected in gloss.txt ("ou la Belle Rivière" for "de la Belle riviere", "toute la campagne" for "pour la
   campagne", as in LAC's transcript and the decode). The frozen table against the corrected gloss gives **0.8517**
@@ -40,7 +40,7 @@ misses are cells 1-20 absent from the LAC photograph, a few doubtful cells and p
 (5 marked *, 8 groups marked ? as cut at the page edge or illegible; counted in cipher.txt at the write-up, 1 Dec 2026,
 where this line had said 4 and 7). Useful for settling cells: e.g. 359 160 654 515* under "armée pour" (the line
 had said 582 445 382, which the table gives as in-depen-da, under "indépenda[ment]"; corrected at the write-up),
-615 16 under "Canadiens" (16 = n confirmed by the Lévis reading).
+615 16 183 under "Canadiens" (ca-na-di; 16 = na in the Lévis reading; corrected from "n" at the claims review, 1 Dec 2026).
 The first sentence of this section is the contributor's conclusion; it is not what the pre-registered
 test found, which is "not confirmed" (0.8465 against the 0.85 fixed in advance). The write-up reports the test as
 failed and the code I attribution as likely but not shown by it (1 Dec 2026).
