@@ -116,6 +116,19 @@ Open: P1 l1-8 (the opening: Imperialists, separation of England from France, con
 - Prior solution: none for R8613 (L&P: "undeciphered"); the summary of the original (L&P 3291) was known before
   the attempt and was used as a context check; the Latin plaintext of the cipher passages is new.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py ghinucci1527` apply key.tsv to `r8613_tokens.txt` line by line (decode.py's
+rule; '-' is a null) and compare it with `r8613_reading.txt`. The clear text serves only as an anchor. A reading line
+with no transcription line (P2 l. 14, all clear) joins the line before it. key.tsv's own note on p+ ("also 'a' in
+aut/amicitiam?") is declared as polyphony. 161 of 204 words of the reading are the key's output (78.9%). The other 43
+differed with no mark. They are emendations the header announces ("the cipher often drops a doubled consonant") but did
+not bracket: *mi[l]liones*, *co[m]mi[s]sionis*, *mi[t]titu(r)*; case endings of the code words (*Caesar[is]*,
+*Pontific[is]*, *Majestate[m]*, *Galli[cana]*); final letters the cipher drops (*spe[s]*, *fratri[s]*); and a few
+corrections (*al[iu]d* for the key's *aliquid*). 51 brackets were added to `r8613_reading.txt` and carried into
+`R8613_reading.md`. No word changed, and the replay now finds every difference marked. The read count (797 of 814 tokens) is
+unchanged.
+
 ## Remaining gaps
 
 - R8613 P1 l1 "[..1] habere cupere, ho[..2]" (c; b t7) - blocker: no-key-material; single occurrences, no sibling letter has these tokens and the original (Vit. B IX f.127) is mutilated and not imaged.
