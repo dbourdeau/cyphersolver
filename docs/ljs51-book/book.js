@@ -165,6 +165,11 @@ if (MOGILA) {
   const setting = document.getElementById('setting');
   setting.querySelector('.setting-title').textContent = SULTANHASAN ? 'Cairo · Sultan Hasan complex (Coste plates, 1818–26)' : 'Kraków · Gothic Library at Mogiła Abbey';
   setting.querySelector('#archive').hidden = true;
+  const note = setting.querySelector('#settingNote');
+  if (note) {
+    if (SULTANHASAN) note.textContent = 'A place of prayer and burial: the table stands in the qibla iwan of the mosque-madrasa of Sultan Hasan, before the door of the mausoleum built for him.';
+    else note.hidden = true;
+  }
   roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
     : import('./mogila/scene.js').then(({ furnishMogila }) =>
     furnishMogila(scene, maxAniso, { renderer, hd: QUALITY !== 'low' && (DESKTOP || QUALITY === 'high'),
