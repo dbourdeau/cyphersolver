@@ -88,3 +88,9 @@ reviewer's note "the other 4 fall into 2 different signs") pulls 77r.10 S13 and 
 end, out as a shape of their own and leaves the two hooks. cluster.py now also finds a reviewed shape that has partly
 come apart, when the group it lies in is made only of reviewed members. Result: 251 groups in 2+ ciphers, 189 in 3+
 (2,714 of 3,965 signs), 83 in 10+, 30 in 30+.
+
+## Third pass (1 Dec 2026, `review_2026-12-01d.json`, build 20261201-105050)
+
+22 signs in 11 shapes marked, no notes; all applied as made (among them 20r.8+47r.1 GH, which the follow-up in
+`review_2026-12-01c.json` had left in the hook shape). review_make.py reads a build with no table as marks only. After
+it: 250 groups in 2+ ciphers, 189 in 3+ (2,693 of 3,965 signs), 83 in 10+, 29 in 30+.

@@ -51,7 +51,7 @@ def main():
     if rev.get('build') != data.get('stamp'):
         sys.exit(f"the export is for build {rev.get('build')}, the review page is build {data.get('stamp')}: "
                  'rebuild the page the reviewer saw before reading the export')
-    INTERPRET = INTERPRET_BY_BUILD[rev.get('build')]
+    INTERPRET = INTERPRET_BY_BUILD.get(rev.get('build'), {})   # a build with no notes read by hand: every mark as made
     G = {g['id']: g for g in data['groups']}
     marks = {}
     for m in rev['marks']:
