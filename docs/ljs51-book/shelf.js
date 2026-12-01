@@ -181,7 +181,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
   entries.forEach((e, i) => {
     const c = chosen[i]; if (!c) return;
     const { s } = c;
-    if (!s.upright) lib.setShown(s, false);
+    if (!s.upright && lib && !layout) lib.setShown(s, false);   // a modelled volume makes way (a layout's flat books lie on furniture)
     if (i === 0) for (const r of removedSlots) lib.setShown(r, false);   // neighbours taken out to make room
     const tone = new THREE.Color(e.spine?.color || s.cover).lerp(new THREE.Color(LOOK.baked ? 0xa67a50 : 0xb8ad98), .55);
     const plain = LOOK.baked ? new THREE.MeshBasicMaterial({ color: tone, toneMapped: false }) : new THREE.MeshStandardMaterial({ color: tone, roughness: .96 });

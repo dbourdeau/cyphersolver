@@ -574,7 +574,19 @@ def write_index():
                     'outcome': b.get('outcome'), 'shelf': b.get('shelf'),
                     'auto': any(x is b for x in AUTO) or None,
                     'faces': faces_of(json.load(open(p, encoding='utf8'))) if os.path.exists(p) else None})
+    # when each book's write-up first went up (docs/_dates.json), for the catalogue's newest-first order and the
+    # new-acquisitions display; and the special collections: the books that give the whole document
+    dates = json.load(open(os.path.join(ROOT, 'docs', '_dates.json'), encoding='utf8')).get('pages', {})
+    for e in idx:
+        slug = e.get('slug')
+        e['added'] = dates.get(slug, {}).get('first') if slug and e.get('kind') != 'unsolved' else None
+        e['special'] = e['id'] in SPECIAL or None
     json.dump(idx, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
+# complete facsimiles of a whole document (the others are excerpts): LJS 51 and MS 408 in full, and the Agenais
+# mémoire, ff. 152-156 and its dorse
+SPECIAL = {'ljs51', 'voynich', 'memoire1560'}
 
 
 def faces_of(pages, builtin=None):

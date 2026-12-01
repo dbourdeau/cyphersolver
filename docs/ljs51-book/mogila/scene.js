@@ -217,12 +217,31 @@ function liner(r) {
   }
   return g;
 }
-export function mogilaShelfLayout(entries, current = null) {
+export function mogilaShelfLayout(entries, current = null) {   // entries: the shelf in order
   const turn = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(ALONG, new THREE.Vector3(0, 1, 0), OUTWARD));
   const slots = [], regions = [];
   // The books in shelf order (finished targets first, then the open catalogue items) fill the rows top down,
   // as many to a row as fit between its posts; any left over are reached from the Read list, not the shelf.
   const GAP = .004, width = e => Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40)));
+  // New acquisitions: the three most recently written-up books lie in a small stack on the red cabinet, left of
+  // the name board (SIGN), instead of on the shelf.
+  const fresh = entries.filter(e => e.added && e.id !== current && e.kind !== 'unsolved')
+    .sort((a, b) => b.added.localeCompare(a.added)).slice(0, 3);
+  {
+    const OUTC = SIGN.outward.clone().normalize(), ALC = new THREE.Vector3(OUTC.z, 0, -OUTC.x);
+    const basis = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(ALC, new THREE.Vector3(0, 1, 0), OUTC));
+    const foot = SIGN.position.clone().addScaledVector(ALC, -2.8).addScaledVector(OUTC, .9);   // left of the board, nearer the edge
+    let y = 1.45;                                              // above the highest slat under the stack (1.444, measured)
+    fresh.forEach((e, k) => {
+      const h = .07 + .002 * Math.min(20, e.leaves || 5), w = .9 - .05 * k, d = 1.22 - .06 * k;
+      const turn = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), (hash(e.id + 'stack') - .5) * .3);
+      const p = foot.clone().addScaledVector(ALC, (hash(e.id) - .5) * .12).setY(y + h / 2);
+      slots.push({ id: e.id, w, h, d, upright: false, spineSide: 1,
+        matrix: new THREE.Matrix4().compose(p, turn.multiply(basis.clone()), new THREE.Vector3(1, 1, 1)) });
+      y += h + .002;
+    });
+  }
+  entries = entries.filter(e => !fresh.includes(e));
   let next = 0;
   for (const row of ROWS) {
     const bounds = BOUNDS[row.name], inner = bounds.at(-1) - bounds[0];

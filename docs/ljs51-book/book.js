@@ -171,6 +171,11 @@ if (MOGILA) {
     if (SULTANHASAN) note.textContent = 'A place of prayer and burial: the table stands in the qibla iwan of the mosque-madrasa of Sultan Hasan, before the door of the mausoleum built for him.';
     else note.hidden = true;
   }
+  // the room guide: where this room's books are
+  const guide = setting.querySelector('#roomGuide');
+  if (guide) guide.textContent = SULTANHASAN
+    ? 'This room has no bookcase, and none has been added: open a book from the Catalogue or the Read list.'
+    : 'Lent books fill three rows of the low case to the right of the table; the newest lie on the red cabinet under the window. Use the Shelf button to stand in front of them, or the Catalogue to find one.';
   roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
     : import('./mogila/scene.js').then(({ furnishMogila }) =>
     furnishMogila(scene, maxAniso, { renderer, hd: QUALITY !== 'low' && (DESKTOP || QUALITY === 'high'),

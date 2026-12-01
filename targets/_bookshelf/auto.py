@@ -1,6 +1,8 @@
 """Choose more books for the reading-room shelf from the finished write-ups, and describe them for build.py.
 
-    python -I targets/_bookshelf/auto.py [--n 45]      # writes auto_books.json; then: python -I build.py <ids>
+    python -I targets/_bookshelf/auto.py --n 5     # keeps auto_books.json and adds up to 5 newly finished write-ups
+    python -I targets/_bookshelf/auto.py --fresh   # chooses 45 again from scratch
+    then: python -I targets/_bookshelf/build.py <ids it prints>
 
 A book here is made only from what a published write-up already shows: each figure on docs/<slug>.html (its image,
 its caption and its own credit line, word for word), behind a title leaf made from the target's profile.json
@@ -79,7 +81,8 @@ def short_label(caption, i):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--n', type=int, default=45)
+    ap.add_argument('--n', type=int, default=45, help='books to choose (with an existing list: books to add)')
+    ap.add_argument('--fresh', action='store_true', help='choose again from scratch instead of keeping the list')
     a = ap.parse_args()
     have = {b['id'] for b in SOLVED + UNSOLVED} | {b.get('slug') for b in SOLVED}
     cands = []
@@ -113,15 +116,21 @@ def main():
         cands.append(dict(slug=slug, year=year, c=century(year), place=text(pg.get('place', '')).replace(' → ', ' to '),
                           title=text(pg.get('title') or pg.get('label') or slug), label=text(pg.get('label') or slug),
                           shelf=shelf, outcome=outcome, figs=figs))
+    # keep the books already on the shelf (still eligible), refreshed from their pages; add new ones up to --n more
+    out = os.path.join(HERE, 'auto_books.json')
+    kept_ids = [] if a.fresh or not os.path.exists(out) else [b['id'] for b in json.load(open(out, encoding='utf8'))]
+    kept = [c for c in cands if c['slug'] in kept_ids]
+    cands = [c for c in cands if c['slug'] not in kept_ids]
     by = defaultdict(list)
     for c in cands:
         by[c['c']].append(c)
     for v in by.values():
         v.sort(key=lambda c: (-min(len(c['figs']), 10), c['slug']))
-    chosen, round_ = [], 0
-    while len(chosen) < a.n and any(by.values()):
+    chosen, round_ = list(kept), 0
+    target = len(kept) + a.n if kept_ids else a.n
+    while len(chosen) < target and any(by.values()):
         for cen in sorted(by):
-            if by[cen] and len(chosen) < a.n:
+            if by[cen] and len(chosen) < target:
                 chosen.append(by[cen].pop(0))
     books = []
     for c in sorted(chosen, key=lambda c: (c['c'], c['slug'])):
@@ -142,7 +151,10 @@ def main():
     cnt = defaultdict(int)
     for b in books:
         cnt[b['century']] += 1
-    print(len(cands), 'candidates;', len(books), 'chosen; by century', dict(sorted(cnt.items())))
+    added = [b['id'] for b in books if b['id'] not in kept_ids]
+    print(len(cands) + len(kept), 'candidates;', len(books), 'books; by century', dict(sorted(cnt.items())))
+    if kept_ids: print('kept', len(kept), '; dropped', sorted(set(kept_ids) - {b['id'] for b in books}), '; added', added)
+    print('next: python -I targets/_bookshelf/build.py', ' '.join(added) or '--index')
 
 
 if __name__ == '__main__':

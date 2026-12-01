@@ -18,7 +18,8 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
     <div class="cat-filters">
       <input type="search" id="catQ" placeholder="Search title, place, shelfmark" aria-label="Search the catalogue">
       <select id="catC" aria-label="Century"><option value="">All centuries</option>${cents.map(c => `<option value="${c}">${ordinal(c)}</option>`).join('')}</select>
-      <select id="catK" aria-label="Outcome"><option value="">All books</option><option value="solved">Deciphered</option><option value="unsolved">Not yet deciphered</option></select>
+      <select id="catK" aria-label="Outcome"><option value="">All books</option><option value="solved">Deciphered</option><option value="unsolved">Not yet deciphered</option><option value="special">Special collections</option></select>
+      <select id="catS" aria-label="Order"><option value="">Shelf order</option><option value="new">Newest write-ups first</option><option value="date">By date of the document</option></select>
     </div>
     <p class="cat-count" id="catN" role="status"></p>
     <ul class="cat-list" id="catL"></ul>`;
@@ -41,26 +42,34 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
     #catalogue li .o { font-size: 12.5px; color: #b8c7a6; } #catalogue li .o.open { color: #c9a0a0; }
     #catalogue li .acts { grid-row: 1 / span 3; grid-column: 2; display: flex; flex-direction: column; gap: 4px; align-items: stretch; justify-content: center; }
     #catalogue li .acts a { color: #d9a65a; font-size: 12.5px; text-align: center; }
-    #catalogue li[aria-current="true"] { background: rgba(217,166,90,.08); }`;
+    #catalogue li[aria-current="true"] { background: rgba(217,166,90,.08); }
+    #catalogue .tag { font-style: normal; font-weight: 400; font-size: 11px; color: #d9a65a; border: 1px solid rgba(217,166,90,.4);
+      border-radius: 4px; padding: 0 4px; margin-left: 4px; vertical-align: 1px; } #catalogue .tag.new { color: #b8c7a6; border-color: rgba(184,199,166,.4); }`;
   document.head.append(css);
   document.body.append(dlg);
-  const q = dlg.querySelector('#catQ'), cSel = dlg.querySelector('#catC'), kSel = dlg.querySelector('#catK');
+  const q = dlg.querySelector('#catQ'), cSel = dlg.querySelector('#catC'), kSel = dlg.querySelector('#catK'), sSel = dlg.querySelector('#catS');
+  // new acquisitions: written up within 30 days of the newest book's write-up
+  const newest = list.map(b => b.added).filter(Boolean).sort().at(-1);
+  const isNew = b => b.added && newest && (Date.parse(newest) - Date.parse(b.added)) / 864e5 <= 30;
+  const year = b => { const m = String(b.date).match(/(1[0-9]{3})/); return m ? +m[1] : 9999; };
   const ul = dlg.querySelector('#catL'), n = dlg.querySelector('#catN');
   function render() {
     const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
     const shown = list.filter(b => {
       if (cSel.value && century(b.date) !== +cSel.value) return false;
-      if (kSel.value && (b.kind || 'solved') !== kSel.value) return false;
+      if (kSel.value === 'special' ? !b.special : kSel.value && (b.kind || 'solved') !== kSel.value) return false;
       const hay = [b.title, b.shortTitle, b.place, b.shelf, b.date, b.outcome].join(' ').toLowerCase();
       return words.every(w => hay.includes(w));
     });
+    if (sSel.value === 'new') shown.sort((a, b) => (b.added || '').localeCompare(a.added || ''));
+    if (sSel.value === 'date') shown.sort((a, b) => year(a) - year(b));
     n.textContent = `${shown.length} of ${list.length}`;
     ul.innerHTML = shown.map(b => {
       const here = onShelf(b.id);
       const outcome = b.kind === 'unsolved' ? `Not solved · open in the catalogue${b.catalogueId ? ` (no. ${b.catalogueId})` : ''}` : (b.outcome || '');
       const link = b.slug ? `<a href="../${esc(b.slug)}.html" target="_top">Write-up</a>` : b.catalogueId ? `<a href="../catalogue.html" target="_top">Catalogue</a>` : '';
       return `<li${b.id === current ? ' aria-current="true"' : ''}>
-        <span class="t">${esc(b.title)}</span>
+        <span class="t">${esc(b.title)}${b.special ? ' <em class="tag">special collection</em>' : ''}${isNew(b) ? ' <em class="tag new">new</em>' : ''}</span>
         <span class="m">${esc([b.date, b.place, b.shelf].filter(Boolean).join(' · '))}</span>
         <span class="o${b.kind === 'unsolved' ? ' open' : ''}">${esc(outcome)}</span>
         <span class="acts"><button type="button" data-id="${esc(b.id)}">${b.id === current ? 'On the table' : here ? 'Take from the shelf' : 'Open'}</button>${link}</span>
@@ -74,7 +83,7 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
     if (id === current) return;
     if (onShelf(id)) fetchFromShelf(id); else open(id);
   });
-  for (const el of [q, cSel, kSel]) el.addEventListener('input', render);
+  for (const el of [q, cSel, kSel, sSel]) el.addEventListener('input', render);
   button.hidden = false;
   button.onclick = () => { render(); dlg.showModal(); q.focus(); };
   return { dialog: dlg, render };
