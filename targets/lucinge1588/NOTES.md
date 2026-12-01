@@ -130,6 +130,37 @@ damage or danger, did better to let the storm pass [?], if he is re…
 
 Lasry sent his report on this item as a PDF, extracted with `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/` (summary, key image, excerpt and translation, the full Readable text by folio). The page shows it at the top. Measured: whole text 0.923 (v10_relabel.measure), deciphered passages 0.93 (bare ? counted as unread). His status: 7/30 pages transcribed; 1 more in part; 7/30 pages deciphered; 1 more in part. Outcome: read in part.
 
+## Proposed sign corrections from blind shape checks (issue #1122): awaiting George Lasry
+
+Brice Dudout (with Claude) checked doubtful signs of this reading on blind shape plates (29 and 30 Nov 2026, issue #1122):
+one sign per question, thumbnail options taken elsewhere in the same hand with no value shown, rule and criteria hashed
+before the thumbnails, three hidden controls per plate, all passed (the plates and hashes are with him, not in the
+repository). **Decision by Daniel Bourdeau, 1 Dec 2026:** the proposals are recorded here as a re-reading log, **awaiting
+George Lasry's yes or no**. George Lasry's own report (`lasry/report/readable.md`) is not edited, and no reading, key,
+count or class here is changed until he answers. Recorded by Claude (AI agent) for Daniel Bourdeau; the shapes were not
+looked at here. Credit, if used: "blind shape check, Brice Dudout, plate lucinge1588-2911 (plate 119) and lucinge1588-3011 (plate 152)".
+
+The sign transcription is not in the repository; Brice Dudout found each doubtful word by aligning the readable text with
+the key, one sign for one letter. Italien 2242 f. 122r.
+
+| line | in readable.md | sign seen (blind) | proposed |
+|---|---|---|---|
+| L07 | despuic? | right part of the last block = the s sign (I), not c (plate 152) | *despuis* |
+| L08 | cist? | the e sign "n", not i | *c'est* |
+| L09 | ohoc? | the c sign (box), not o | *choc* |
+| L14 | reiente? | 5th sign = c, not n (plate 152) | *reiecte* |
+| L16 | peince? | one n sign, not "n c" (an alignment slip) (plate 152) | *peine* |
+| L23 | adlantageuse? | the v sign "x", not l | *advantageuse* |
+| L29 | coulerte?ment | the v sign "x", not l | *couverte(ment)* |
+| L32 | Reependant? | 2nd sign = c; the leading Δ is an extra sign (plate 152) | *Cependant* |
+| L37 | n'an? | 2nd sign = the key's o (plate 152) | *n'on(t)* |
+| L41 | cefus? | the r sign Δ, not c | *refus* |
+
+Not counted: L43 "Macesté?", whose third sign "⊢o" matches the overlined "sa Mte" (L22) and is outside the key: *Majesté*
+(⊢o = j) is a hypothesis only. L36 "dise": the 3rd sign is the s sign, so "dise" is what is enciphered (a clerk's slip for
+*dire*); no change. The same x/λ and box confusions may occur on ff. 122v-132v (not checked).
+Checked here: every word above is in `lasry/report/readable.md` with its question mark.
+
 ## Remaining gaps
 
 - ff122r-132v: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one
