@@ -37,3 +37,27 @@ do not join; the Canadians stay loyal.
 ## Not done
 ff.116-119 (images 189-195): neither figures nor gloss transcribed; they are outside this entry and its fraction
 (1.0 for the filed gloss of ff.115r-v).
+
+## Transcription doubts
+Checked on 1 Dec 2026 (write-up session) against the decode (`decryption_ff115.txt`, the 1757 table applied
+unchanged) and the period decipherment (`gloss_ff115.txt`). The page images were not re-opened: they are not in this
+folder and recherche-anom.culture.gouv.fr was refused by the session's network proxy. These stay open until someone
+looks at images 187-188.
+- 9 groups cut at the right edge (b05, b13, b16, b18, b19, b21, b25, b29, b30) - read: not transcribed ("?"); checked: decode, gloss, not image; the gloss supplies each (aban[don], t[ri]ste, [en]sorte, [qui], [arme]s, maison[s], [ca]nadiens, son[t], [leur] sang).
+- 292 (a04) - read: entre (table); checked: decode, gloss, not image; the gloss has "13 de ce mois", so a misread figure or a slip.
+- 436 (b15) - read: envoy (table); checked: decode, gloss, not image; the gloss has "les habitations".
+- 613 (b18) - read: cas (table); checked: decode, gloss, not image; the gloss has "la peine de mort".
+- 238 (a19) - read: ap (table); checked: decode, gloss, not image; the gloss has "opiniatreté" (ap-i-ni-a-tre-te).
+- a02 "les lettres chiffrées" (decode) against "la lettre chiffrée" (gloss as transcribed) - read: gloss kept; checked: decode, gloss, not image; Brymner's calendar has "lettres chiffrées", so the gloss transcription may be wrong here.
+- a08 107 = et before "par eau" - read: et (table); checked: decode, gloss, not image; the gloss as transcribed has "employent par eau", without it.
+- b33 "c est ce s sentiment s" (decode) against "C'est avec ces sentiments" (gloss) - read: gloss kept; checked: decode, gloss, not image; no group for "avec" in the transcription.
+
+## Lead
+Lead 1208 (research/leads.json) is this letter; its vetting verdict was already `read` (16 Nov 2026, from Brymner's
+calendar, leaf not seen). On 1 Dec 2026 its closing note was updated to cite this folder and the page (it stays a
+lead, not a catalogue entry). Catalogue 1391 (13 Aug 1760, targets/vaudreuil1760) is a different letter, which this
+one acknowledges; both use the same 1757 table.
+
+## Write-up
+1 Dec 2026: docs/vaudreuil1760b.html (method: read from existing decipherment; extent complete for ff.115r-v).
+No crop of the cipher: the ANOM images could not be fetched from this session (docs/_explore_skip.json "snip").
