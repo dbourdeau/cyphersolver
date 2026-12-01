@@ -16429,6 +16429,22 @@
   },
   "nucci1549": {
    "skip": "No DECODE record for ASF Mediceo del Principato 394 A, 395, 401, 413 or 427 (lead 2325 vetting of 6 Nov 2026: known.py on the filze, carte and correspondent finds none; DECODE's ASFi Governo Mediceo cipher volumes R5687-R7459 are 17th-18th c.); nothing on DECODE to correct. A new record for the Nucci letters could be proposed once DECODE takes submissions."
+  },
+  "dudout_dorffler1773": {
+   "writeup": null,
+   "key": {
+    "none": "key record proposed below; the key itself is Mike German's transcription, cited, not copied here"
+   },
+   "cite": "Mike German (Steps Ventures), transcription of the original key, https://github.com/steps-re/dorffler-cipher (data/key_original.json), reported in dbourdeau/cyphersolver PR #742, 24 Nov 2026; research/dudout_dorffler1773/ (Brice Dudout's TABLE-C04 and Mike German's german2026 test)",
+   "fields": {},
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Riksarkivet, Stockholm, Chifferklaver vol. 3, III:20",
+     "what": "Key: \"Clavis Positiva et Resolutiva mit Resident Dörfler\", the original key of the Swedish resident Dörffler's despatches from Warsaw (Riksarkivet, Diplomatica Polonica 19/100-103; catalogue 1772 and 1773 here). Numeric nomenclator: nulls 1-13, 155 and 349 upward (so 10 is a null, not e), letters, syllables and words. Found and transcribed by Mike German (steps-re/dorffler-cipher, data/key_original.json; issue/PR #742, 24 Nov 2026). By his figures it scores 75.8% of the clerk's letters on the held-out half of 19/100-103 against 73.9% for TABLE-C04 + fills (shuffled 14%); his figures, not rerun here. No Dörffler key or letter is on DECODE (checked 2 Nov 2026). Suggested as a new DECODE key record, linked to the 19/100-103 ciphertexts if those are added. Image rights stay with Riksarkivet.",
+     "sent": false
+    }
+   ]
   }
  }
 }
