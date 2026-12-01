@@ -5,8 +5,9 @@ come out of the key with no correction = 91.8% by the README read bar; 8 words e
 Key recovered from the ciphertext alone, by the contributor's record. The order of events rests on his word: one issue,
 his own timestamps and screenshots, no outside timestamp seen here.
 
-Contributed by Jacob Houtrouw (issue #487, who may be named; he writes as Jake Tschakka), with an AI model working at
-his direction. Not in the catalogue (the catalogue's Mauborgne entry 664 is a different cipher, the 1917 one sent to MI-8).
+Contributed by Jacob Houtrouw (issue #487, who may be named; he writes as Jake Tschakka). Credit, as he asked for it (issue
+#487, 12 and 14 Nov 2026): "Jacob Houtrouw: direction, test design and verification. Claude Fable 5.2 (Anthropic): method
+and solution." Not in the catalogue (the catalogue's Mauborgne entry 664 is a different cipher, the 1917 one sent to MI-8).
 Not on DECODE.
 
 ## The document
@@ -29,8 +30,10 @@ back by an odd number of places chosen by the key letter (A or N: 1, B or O: 3 .
 Because every shift is odd, a cipher letter has the opposite alphabet parity to its plaintext letter.
 
 - Key text: Engineer Field Manual (Professional Papers of the Corps of Engineers No. 29), Part V (Field Fortification),
-  paragraphs 1 and 2, p. 357, with "Field fortification" at the head of paragraph 2 replaced by "It" (a contributor choice:
-  so altered, the two paragraphs are exactly 499 letters, and that is why the message stops mid-sentence).
+  paragraphs 1 and 2, p. 357, with "Field fortification" at the head of paragraph 2 replaced by "It" (forced by the ciphertext, not
+  chosen: the key letters at positions 286-287 are "IT"; from 286 to the end, 210 of the 214 letters fit the rule with
+  "It" in the key and 18 with "Field fortification", checked here 1 Dec 2026; so altered, the two paragraphs are exactly
+  499 letters, and that is why the message stops mid-sentence).
 - Plaintext: the English text of Article 29 of the Regulations annexed to Hague Convention IV (1907), 499 letters, from "A
   person can only be considered a spy" to "... either for their own army or for". It differs from the treaty text in the
   U.S. treaty series (Bevans) in three ways, per the contributor: "a hostile party" for "the hostile party"; "who having
@@ -78,7 +81,8 @@ item were used, and no one had linked either text to this cipher before. Key: re
 
 ## The contributor's account, by his record only
 
-Found on 11 Nov 2026 by an AI model working at his direction, from a test plan sealed before any decryption code touched
+Found on 11 Nov 2026 by Claude Fable 5.2 (Anthropic), working at his direction (method and solution by the model;
+direction, test design and verification by him), from a test plan sealed before any decryption code touched
 the ciphertext (SHA-256 9e934fd3bb18456766686c67cf99b18d3f3a036311bfec3fec6929179c4c2e92, sealed 15:28:38 UTC by the
 session's own clock); the model's own forecast before the run was 2%. Exploratory statistics showed adjacent cipher letters
 alternating in parity (333 of 498); a search over 338 candidate tables ranked the real text first of 41, about 20 standard
@@ -94,8 +98,10 @@ files (about 60 MB) are on request and were not seen; the search was not re-run 
   at four of them no key letter can give the printed letter, so those are slips in the cipher letters, Mauborgne's or a
   copyist's or printer's; the other four may be slips in the key text of the edition he used. Not explained, not tried to be
   explained here.
-- **Edit of the key text.** "Field fortification" replaced by "It" is the contributor's choice and what makes 499 letters.
-  The second envelope (the method) is lost, so Mauborgne's own rule is not known.
+- **Edit of the key text.** "Field fortification" replaced by "It" is read from the ciphertext, not chosen (the
+  contributor's point, issue #487, 12 Nov 2026, checked here 1 Dec 2026): with "It", 210 of the 214 positions from 286 to
+  499 fit the rule; with "Field fortification" in its place the rest of the key falls 16 places out of line and 18 fit. The
+  second envelope (the method) is lost, so why Mauborgne's key reads "It" there is not known.
 - **Printed letters of Kruh and Bauer** were not compared by eye by anyone in this record: the contributor's comparison with
   Bauer was made by two AI sessions; Kruh's printing was not seen. The books were not scanned. The Chaocipher Clearing
   House (chaocipher.com, page 027) reports that Bauer, in chapter 8, lists inaccuracies in Kruh's articles and thinks Kruh may

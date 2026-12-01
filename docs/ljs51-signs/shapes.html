@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The signs grouped by shape, across ciphers · Penn LJS 51</title>
+<meta name="description" content="The cipher signs of Penn LJS 51 grouped by shape across all 206 ciphers: which shapes the compiler reused, how many letters each one served, and where in the book it appears.">
+<link rel="stylesheet" href="../ljs51-keys/keys.css">
+<link rel="stylesheet" href="story.css">
+<link rel="stylesheet" href="shapes.css">
+</head>
+<body><a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to the shapes</a>
+<header><div class="wrap"><a href="index.html">← All cipher signs, grouped</a> · <a href="story.html">How the signs are used and shared</a> · <a href="../ljs51corpus.html">Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)</a>
+<h1>The signs grouped by shape</h1>
+<p>The <a href="index.html">sign list</a> groups the signs cipher by cipher. This page groups them by <em>shape</em>, across all the ciphers of the book, without regard to the letter they stand for. Each row is one shape and every cipher that draws it; under each sign is the letter it has in its own cipher. Click a sign to open its row in the sign list.</p>
+<p id="summary" class="lede">Loading the shapes…</p></div></header>
+<main id="main" tabindex="-1" class="wrap story">
+<section id="cards" class="cards" aria-label="Highlights"></section>
+<section aria-label="Sort and filter" class="controls">
+<label>Sort <select id="sort">
+<option value="ciphers">most ciphers first</option>
+<option value="family">by shape family</option>
+<option value="first">by first folio</option>
+<option value="loyal">keeps its letter most</option>
+<option value="spread">serves most letters</option>
+</select></label>
+<span id="fams" class="fams" role="group" aria-label="Shape family"></span>
+<label>Letter <input id="letter" type="search" lang="ar" dir="rtl" placeholder="ب" size="3" autocomplete="off"></label>
+<label><input id="pairs" type="checkbox"> include shapes found in only two ciphers (less sure)</label>
+<span id="count" class="hint"></span>
+</section>
+<div id="groups"></div>
+<section class="about"><h2>How the shapes were grouped</h2>
+<p><strong>Images.</strong> Every occurrence in the reviewed sign list (13,713) was taken from the segmenter’s 64-pixel crops, the same crops as the sign tiles on this site, cleaned of specks and centred on its ink.</p>
+<p><strong>Comparing shapes.</strong> A small neural network was trained on these crops, and on nothing else, to tell apart the signs of one cipher: two occurrences of a sign should come out close, two different signs of the <em>same</em> cipher far apart. Signs of different ciphers were never compared in training, so two ciphers that draw the same 8 are not pushed apart, and the network is free to place them together. On 36 ciphers held out of training it tells a cipher’s signs apart 95.0% of the time (nearest occurrence has the same label), against 90.4% on the same ciphers for the gradient-histogram (HOG) features used by the 3D viewer.</p>
+<p><strong>Grouping.</strong> Each sign of each cipher is the average of its occurrences (3,986 signs). Signs were merged into shapes from the most similar pair down (average linkage, cosine similarity 0.6 or more), with one rule taken from the manuscript itself: two different signs of the same cipher are never put in one shape, since the cipher keeps them apart.</p>
+<p><strong>Checks.</strong> Seven shapes checked by eye before grouping (the 8, the T, the H, the stick figure, the scissors, and the caret and 4 of the 100r–101r alphabet; 38 signs in 119 pairs) were used to judge the result: 74 of the 119 pairs end up in the same shape, and no shape mixes two of the seven. What is missed is mostly the 8s and Ts, which fall into two to four shapes each. Shapes with many ciphers are tight; shapes found in only two ciphers are looser and are hidden unless asked for. The shape family is a rough sort from stroke counts (closed loops, stroke ends after pruning, small separate dots) and is wrong for some shapes.</p>
+<p>The code is in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ljs51corpus/shapes">targets/ljs51corpus/shapes</a> (crop.py, train.py, cluster.py, page.py); the data of this page is <a href="shapes.json">shapes.json</a>.</p></section>
+</main>
+<footer class="wrap">Manuscript images: University of Pennsylvania, Kislak Center, LJS 51, via <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">OPenn</a>. See also the <a href="index.html">full sign list</a>, <a href="story.html">how the signs are used and shared</a>, the <a href="../ljs51-keys/index.html">visual keys by folio</a> and the <a href="../ljs51-book/index.html">3D book</a>.</footer>
+<script src="shapes.js" defer></script>
+</body></html>

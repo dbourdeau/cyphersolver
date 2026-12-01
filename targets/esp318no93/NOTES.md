@@ -70,8 +70,10 @@ Nos. 93 and 94 fall outside the first two and inside the third. One concrete hoo
 **LUQ = capitán**, and no. 93 has the group `lnq` / `luq` — *u* and *n* being the same two minims in this hand *(ruled
 out in Nov 2026 below: `luq` reads `ha` across all six contexts in no. 93)*. Bergenroth also has `muy` = de, and `muy`
 occurs in no. 93. Both Bergenroth's list and the CNI's are partial (Bergenroth's own sheet counts 89 unidentified
-symbols), and most groups in nos. 93–94 are in neither. A second candidate, untested because unpublished: Galende Díaz's
-file BRAH 9/15 opens with **"Cifra del visorrey" (ff. 1–6)**, which he describes but does not reproduce. No. 94 is a
+symbols), and most groups in nos. 93–94 are in neither. A second candidate, not yet compared: Galende Díaz's
+file BRAH 9/15 opens with **"Cifra del visorrey" (ff. 1–6)**, which he describes but does not reproduce; since 26 Oct
+2026 the file is known to be on DECODE as R9815–R9832 (ff. 1–6 = R9815–R9820, images restricted; see
+`targets/esp318/NOTES.md`). No. 94 is a
 viceroy's letter.
 
 **Since 21 Oct 2026** (the paragraphs above are the state of 17 Sept): Brackx's reading of no. 94 ([issue #62](https://github.com/dbourdeau/cyphersolver/issues/62))
@@ -174,3 +176,22 @@ Validation summary:
 - [x] print: Parisi 2004 & 2020, Galende Díaz 1994, Quirantes 2018, Tomokiyo, Bergenroth *CSP Spain* I, Zurita *Anales* Book V; Paolo Rosson's Oct 2026 online reading (`pangoleen/cipher-readings`, flagged in `research/cryptoole/triage_A.json` on 14 Oct 2026) credited as prior solution (`used: true`; `outcome.method = "read from existing decipherment"`)
 - [x] key-rebuild: joint sign-and-group simulated annealing (`probe_wsa.c`, `reproduce_discovery.py`, Seed 18 = `-3.1679`/tok; not independently blind since Rosson's Oct 2026 reading was public beforehand), followed by two-round Codex adversarial audit and full-resolution scan revision (`corrections_v3.tsv`, `104` rows)
 - [x] retry: disputed signs and code groups re-checked against `f118r.jpg` and `f118v.jpg` and occurrence concordance; code groups lacking $\ge 2$ unambiguous internal contexts left open (`?`)
+
+## Next step, in order
+
+1. Compare the 55 open code groups and the 2 singleton signs with Paolo Rosson's key table
+   (`pangoleen/cipher-readings`, `espagnol-318-no93`), group by group, against the scans; any value taken from it is
+   read from the existing decipherment and is recorded as such.
+2. Suárez de Figueroa's other cipher letters of 1503-04 in RAH Colección Salazar y Castro (A-10 ff. 17, 20; A-11 ff. 400,
+   422), when scans can be had: a second witness in the same key would fix the rare groups and the unparsed spans.
+3. ~~Bergenroth's Gran-cifra list (BNE MSS 20.211/52), to test the code groups directly~~ done: read from Quirantes's
+   photocopy (`targets/esp318no94/texts/bergenroth_gran_cifra_codes.tsv`); no shared core function words, ruled out.
+4. ~~Rerun the joint solver with an Aragonese/Catalan or chancery-spelling model, and with syllable signs beyond the 40
+   commonest pairs~~ superseded (28-30 Nov 2026): the v3 anneal stalled on `gto`/`gt`, which are single-letter signs,
+   not on the language model; the partial key above decodes the leaf.
+
+## Assumptions for George's review
+
+- No. 93 alone; no. 94 split off on 21 Oct 2026 on the code-inventory evidence (Brackx, issue #62, checked here).
+- The 28-30 Nov 2026 partial key is recorded as read from existing decipherment, not as a ciphertext-only break:
+  Rosson's reading was public from 11 Oct 2026 and was consulted during the audit (section 1 above).
