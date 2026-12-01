@@ -5692,6 +5692,22 @@
    "by": "Andrew Beling",
    "year": 1647,
    "note": "Recovered from the ciphertext alone with a hill-climbing solver and letter 4-gram models; the rare signs set by the reciprocal pairing and the sense. Pairs a-x, b-y, c-z, d-h, e-p, f-o, g-n, i-m, k-l, q-r, t-u, s-w. targets/vind1647/key.tsv."
+  },
+  {
+   "id": "k-fuensalida1688",
+   "label": "Carnero's secretariat cipher to Fuensalida, 1688-1690: nomenclator with syllables and vowel pairs, K5 (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1688,
+   "note": "347 entries learnt from 23 cipher letters of AHNOB FRIAS,C.61 and their translations of the time; not validated at the project's bar. targets/fuensalida1688/K5.tsv."
+  },
+  {
+   "id": "k-binasco1592",
+   "label": "Binasco's cipher, Genoa 1592: numeric syllabary in rows of five with a letter nomenclator (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1592,
+   "note": "Learnt from AGS EST,LEG,1424,78 with its decipherment 1424,79, then 1424,2/1 and 1424,76/77; four codes from the margins of 1424,70; not validated at the project's bar. targets/binasco1592/key_v2.json."
   }
  ],
  "links": [
@@ -9270,6 +9286,18 @@
    "target": "vind1647",
    "how": "rebuilt from",
    "note": "recovered from the twelve cipher lines of the leaf alone; 65 of 74 cipher words read (87.8%), nine holes"
+  },
+  {
+   "key": "k-fuensalida1688",
+   "target": "fuensalida1688",
+   "how": "rebuilt from",
+   "note": "rebuilt from the bundle's own translations of the time; the letter of 25 Nov 1688, 54 of 62 words sure"
+  },
+  {
+   "key": "k-binasco1592",
+   "target": "binasco1592",
+   "how": "rebuilt from",
+   "note": "learnt from sibling letters of the same hand and their decipherments; 1424,43, 342 of 399 words sure"
   }
  ],
  "sources": [
@@ -10842,6 +10870,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-vind1647"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-fuensalida1688"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-binasco1592"
   }
  ],
  "unlinked": {

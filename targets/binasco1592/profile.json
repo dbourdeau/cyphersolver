@@ -137,6 +137,16 @@
    "kind": "verification",
    "what": "Integration of PR #749 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 Dec 2026): the 1424,43 reading read as sentences by the reviewer and graded B (reading_review); the Codex review run by the contributor kept as an author note; merged with the second blind pass over 1424,43 recorded as an open gap. Counts unchanged: 342 of 399 sure (0.857); the 89.8% of the PR title is the older sure + probable count, already labelled so in NOTES.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 267 tokens, 104 types, es-golden-age order 4: reading -2.062 per letter; random keys -2.943 (z 8.1); key annealed onto shuffled ciphertext best -1.989 (mean -2.006, z -4.0); annealer on the real text -2.049. Verdict: underdetermined.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -229,6 +239,36 @@
     "date": "2026-11-17",
     "source": "this folder"
    }
-  ]
+  ],
+  "validation": {
+   "date": "2026-12-01",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 267,
+   "types": 104,
+   "tokens_per_type": 2.57,
+   "score": -2.062,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -2.943,
+     "sd": 0.108,
+     "max": -2.666,
+     "z": 8.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.006,
+     "sd": 0.014,
+     "max": -1.989,
+     "z": -4.0,
+     "p": 1.0
+    }
+   },
+   "power": -2.049,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.062; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.049"
+  }
  }
 }

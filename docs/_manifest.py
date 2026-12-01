@@ -134,6 +134,11 @@ PAGES = [
          quote='&ldquo;tunc michi scripsit literas lusorias et ridicolas&rdquo;',
          rights='&Ouml;sterreichisches Staatsarchiv, HHStA StAbt T&uuml;rkei I 7-2-18; no image reproduced'),
     dict(slug='sfondrati1583', label='Terranova to Paolo Sfondrati', year='1583', y=1583, place='Milan', st='partial', stt='read in part', title='What Milan told its ambassador in Savoy (1583)', blurb='The governor of Milan sent Paolo Sfondrati news and instructions about Turin, Asti and negotiations involving French noblemen. An October companion letter tests how far the cipher key travels.', quote='1,400 of 1,964 cipher words', rights='Text edition. See the archival references in the sources.'),
+    dict(slug='binasco1592', label='Binasco to Philip II 1592', year='1592', y=1592.48, place='Genoa &rarr; Philip II', st='partial', stt='key from sibling decipherments, partial',
+         title='Pedro de Mendoza, conde de Binasco, to Philip II, Genoa, 25 June 1592',
+         blurb='A partly ciphered letter of the Spanish ambassador at Genoa with no decipherment filed with it (AGS EST,LEG,1424,43). Brice Dudout learnt the key, a numeric syllabary in rows of five with a letter nomenclator, from sibling letters in the same hand and their decipherments of the time, and decoded it in part, 342 of 399 cipher words sure: a Corsican privateer recruiting for Provence, Montmorency at Villeneuve, Genoa fortifying Savona and La Spezia. The key failed its preregistered tests.',
+         quote='&ldquo;Haviendo venido a mi noticia que en este &lsaquo;Zim&rsaquo; ay un &lsaquo;ne&rsaquo; corso&rdquo;',
+         rights='Archivo General de Simancas (PARES), Estado, legajo 1424; transcription, key and reading by Brice Dudout with Claude'),
     dict(slug='dresdenj345', label='Dresden cipher recipes', year='1596–1700 (manuscript catalogue)', y=1650, place='Dresden manuscript', st='partial', stt='read in part',
          title='Dresden cipher recipes', blurb='Two German recipes, a cure for leprosy and a way of writing in the sun, in a symbol alphabet that the manuscript copies on the facing leaf.', quote='', rights='Archive images linked in Sources', footer_date='November 2026'),
     dict(slug='philadelphia10a132', label='Latin conjuration in MS 10a 132', year='c. 1550', y=1550, place='Philadelphia manuscript', st='partial', stt='read in part',
@@ -890,6 +895,11 @@ PAGES = [
          blurb='A nun at Santa Chiara in Naples wrote estate and grain business to her brother with passages in a number cipher: the alphabet numbered in fives with neighbouring pairs swapped, and a few code groups. WAINUT, working with AI agents, recovered the key from the ciphertext and Matthew Kennedy completed four letters with it; a fifth letter, of 18 September 1691, was found and deciphered here and gave four code values a sure grade. 380 of 422 cipher words read as sure (90.0%).',
          quote='&ldquo;questa benedetta peste, che tiene in travaglio&rdquo;',
          rights='Letters: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Vittoria (CC BY-NC-SA, via the Estense Digital Library); key, and readings of four letters, by WAINUT and Matthew Kennedy; the fifth letter read for the maintainers'),
+    dict(slug='fuensalida1688', label='Charles II to Fuensalida 1688', year='1688', y=1688.9, place='Madrid &rarr; Milan', st='partial', stt='key from translations of the time, partial',
+         title='Charles II to the conde de Fuensalida, governor of Milan, 25 November 1688',
+         blurb='The cipher letters of Charles II&rsquo;s Secretariat of State to the governor of Milan are filed with their translations of the time, all but one (AHNOB FRIAS,C.61). Brice Dudout rebuilt the key from 23 of the others and their translations and decoded that one in part, 54 of 62 words sure: the King approves the governor&rsquo;s handling of French raids on Swiss places. The key ranked first against every control but failed each preregistered test at the project&rsquo;s bar.',
+         quote='&ldquo;os {apruebo} lo obrado en esta dependencia&rdquo;',
+         rights='Archivo Hist&oacute;rico de la Nobleza (PARES), FRIAS,C.61; transcription, key and reading by Brice Dudout with Claude'),
     dict(slug='szembek1689', label='Wallachian postscript against Dunod', year='after 1688', y=1689, place='Wallachia &rarr; a Reverend Father', st='found', stt='read at the time',
          title='A Wallachian postscript against Antide Dunod, after 1688',
          blurb='A Latin &ldquo;encrypted letter&rdquo; in the Szembek papers at K&oacute;rnik, catalogued as an 18th-century letter to the Szembeks, is the postscript of a letter from the Wallachian court written after the death of Prince Şerban Cantacuzino in October 1688. Every two-digit cipher run was glossed at the time; the key rebuilt from the glosses (22 numbers, no conflicts) reproduces them. It denounces the imperial Jesuit envoy Antide Dunod as the man who misled the late prince.',
@@ -3642,6 +3652,8 @@ IMAGES['fuentes1914'] = ('fuentes1914_lead.jpg', 'The note of 13 June [1914]: Sp
 IMAGES['frankenthal1646'] = None
 IMAGES['anover1610'] = None
 IMAGES['blaufeldt1646'] = ('blaufeldt1646_lead.jpg', 'The cipher lines of inv. 24854, rotated upright: runs of two-figure groups with plain Italian between them', 'SOA Z&aacute;mrsk, Rodinn&yacute; archiv Piccolomin&#367; (N&aacute;chod), inv. 24854, photograph of a microfilm-reader screen from the appendix of Vlnas 2017 (theses.cz/id/p3p2kb)')
+IMAGES['fuensalida1688'] = None
+IMAGES['binasco1592'] = None
 IMAGES['vind1647'] = ('vind1647_lead.jpg', 'The riddle heading &ldquo;Mitto tibi navem sine prora puppique&rdquo; and the first four cipher lines', 'Rigsarkivet, Copenhagen, TKUA, Almindelig del 3 nr. 112 &ldquo;Chiffer&rdquo;, Arkivalieronline unit 260610, image 126 (right-hand leaf)')
 IMAGES['juel1647'] = ('juel1647_lead.jpg', 'Register p. 5: the first nine lines of the run of numbers in the entry to the chancellor of 20 November 1647', 'Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ekstraktprotokol 1647-49, Arkivalieronline unit 261585, image 5 (p. 5)')
 IMAGES['hopken1740'] = ('hopken1740_lead.jpg', 'The start of the bare cipher copy of the comte de Castellane\'s letter, image 49: the heading row and the first rows', 'Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/27, image 49 (R0003636_00049), via Riksarkivet IIIF')

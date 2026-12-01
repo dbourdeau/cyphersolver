@@ -58,6 +58,9 @@ probable 362 (89.8%); supplied 4 (90.8% with them); unread 37.** The secure-only
 hypothesis for the letter nomenclator) would raise the nominal share to 99.5%. Of the 390 units on which that share rests,
 65 depend on unattested values, so those values are **not** counted here.
 
+## Transcription doubts
+- none: the one transcription pass of 1424,43 (28 Oct 2026, three files under `transcription/`) marks no sign as doubtful; that pass has not been checked by a second blind pass, which is an open gap (Remaining gaps), so the absence of marks is not a check
+
 ## Remaining gaps
 - codes Zim, Jas, dir, tur, ne, gim, rol, dis, Jee, qua(e) in 1424,43 - blocker: open-codes; no period decipherment attests them; Zim recurs five times (a place, perhaps "puerto").
 - second blind transcription pass over 1424,43 (all three images): the cipher has one pass only, so no transcription doubt is checked against an independent reading - blocker: needs-physical-access; PARES 3645975 answered HTTP 429 during review; left open at the merge (decision by Daniel Bourdeau, 1 Dec 2026)
@@ -88,3 +91,9 @@ Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Danie
 - **Author note.** The review by "Codex (independent text review)" (29 Nov 2026), run by the contributor, is kept word for word in the note of the `outcome.texts` entry; it is not the reviewer's review.
 - **Second blind pass.** Merged with the second blind pass over 1424,43 still to do; it is an open gap (Remaining gaps above, `outcome.gaps`).
 - **89.8%.** The PR's title and first description give 89.8% (sure + probable over 403 words, the count of 14 Nov 2026). NOTES and the profile already give 85.7% (342 of 399, sure words only) as the share and label 89.8% as the older count, so nothing was stale here; the merge commit should carry 85.7%.
+
+## Write-up (1 Dec 2026)
+Page `docs/binasco1592.html` (Claude, AI agent, for Daniel Bourdeau), with the manifest entry, README row (key recovered based on adjacent plaintext), findings line, SOLVED_CATALOGUE no. 436, SOLVED_RANKING row, key web node `k-binasco1592`, Philip II's portrait (reused) and a reveal of lines T01-T09 decoded group by group with `key_v2.json` (`docs/reveal/binasco1592.json`; mel^ and hum marked uncertain, unvalued codes as ?).
+- **Validation.** `validation.tsv` was built at the write-up from `key_v2.json` applied to the three transcription files (rows, marks, letter-signs, codes including the four attested in 1424,70; unvalued codes left out). `docs/_validate.py` (es-golden-age, order 4): 267 read tokens, 104 types; reading -2.062 per letter, random keys -2.943 (z 8.1), shuffled refit -2.006 (max -1.989), annealer -2.049: **underdetermined** (a key fitted to shuffled groups scores above the reading on this short syllabic text). Recorded in `outcome.validation`.
+- **Image.** PARES answered HTTP 429 to every request from this environment on 1 Dec 2026, so no crop of the letter is on the page yet.
+- Not on DECODE, so no DECODE queue entry. No portrait of Binasco was looked for beyond the site's own set. The claims review of the page is owed.
