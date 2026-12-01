@@ -18,7 +18,7 @@ book. Four telegrams of January 1874 are copied there in cipher, in the clerk's 
 
 Scans: Newberry Digital Collections, assets 2KXJ8ZSFQYFRB (p. 84) and 2KXJ8ZSFQY9EQ (p. 85), 1246 x 2000 px, free.
 Newberry Transcribe has volunteer transcriptions; the project's transcriptions (`ct_*.txt`) were checked against the
-scans and correct them in places: 29 "table" (not "take"), "Nueces" (not "Neces"), telegram number 29 (not 8529);
+scans and correct them in places (29 Oct 2026): 29 "table" (not "take"; reversed 1 Dec 2026: the scan reads "take", as the volunteer had it), "Nueces" (not "Neces"), telegram number 29 (not 8529);
 22 "I. Davis" (not "J. Davis"), "to" (not "ta"), "late" (not "last"), "united and government" (not "with").
 Word counts measured with `docs/_check_profile.py --measure` (indicator included): 91, 50, 35, 70.
 
@@ -47,14 +47,15 @@ themselves are not in the folder. Augur's telegrams use the same family without 
 5. Telegram 22 (found on the facing page by the bigram scan): "Baltic" is an indicator outside the grid; 9 columns,
    all read down in the order 2, 4, 6, 8, 9, 7, 5, 3, 1.
 6. Telegram 29: "Dresden" is an indicator and "I. I." two words, giving 7 x 7; route 1 down, 7 up, 6 up, 2 down,
-   5 up, 4 down, 3 down; three fillers. Seven words are arbitraries.
+   5 up, 4 down, 3 down; three fillers. Seven words are arbitraries. (Superseded on 1 Dec 2026: the route of 30 and 45,
+   and six arbitraries; see the section at the end.)
 
 `route.py` holds the four routes and prints the reading; `reading.md` is the punctuated text.
 
 ## Result
 
-Telegrams 22, 30 and 45 are fully deciphered. Telegram 29 is deciphered except seven code words. Of 244 grid words,
-237 have a reading (7 of them fillers); 7 arbitraries are open: 97%.
+Telegrams 22, 30 and 45 are fully deciphered. Telegram 29 is deciphered except six code words (seven until 1 Dec 2026).
+Of 244 grid words, 238 have a reading (7 of them fillers); 6 arbitraries are open: 97.5% (237 and 97.1% before).
 
 The telegrams cover the Davis-Coke crisis in Austin: Augur reports the Supreme Court ruling and Davis's request for
 troops and declines to act without the President (9 Jan); forwards a dispatch from Davis warning that unauthorized persons may try to take the state buildings, sent on through Augur apparently because
@@ -62,7 +63,7 @@ Davis had no cypher (12 Jan); tells Russell the President has no instructions (1
 17 Jan tells Russell he need not recognize either governor and may come back unless his stay is needed.
 
 ## Remaining gaps
-- telegram 29, arbitraries nun, scatter, faint, table, novel, fussy, self - blocker: no-key-material; the Department of Texas list of arbitraries is not in the Augur or Grierson papers, and each word occurs once
+- telegram 29, arbitraries nun, scatter, faint, novel, fussy, self - blocker: no-key-material; the Department of Texas list of arbitraries is not in the Augur or Grierson papers, and each word occurs once
 
 ## Escalation
 - [x] siblings: all 842 transcribed Augur pages scored for cipher; only pp. 84-85 hold cipher telegrams
@@ -80,3 +81,22 @@ No published decipherment found (web searches 29 Oct 2026; no hit in the reposit
 ## Dudout corrections, 29 Oct 2026
 - For the seven open arbitraries of telegram 29: Davis's dispatch to Grant of 12 Jan 1874 (forwarded by Augur) is probably printed in The Papers of Ulysses S. Grant vol. 25 (1874), a crib for scatter / faint / table / novel / fussy. Not checked (the Mississippi State PDF refused a script).
 (Brice Dudout, research/dudout_2026-10-29/; his findings, not re-checked here.)
+
+## Telegram 29: the route of 30/45 and "take" (issue #1123; decision of 1 Dec 2026)
+
+Brice Dudout (with Claude, issue #1123, 30 Nov 2026) proposed that telegram 29 uses the route of 30 and 45 (1 down, 7 up,
+4 down, 6 up, 2 down, 5 up, 3 down) and that line 3 of no. 29 on the scan (asset 2KXJ8ZSFQY9EQ) reads "take", with this
+clerk's looped k, not "table". Our check (draft reply on #1123): `route.py` with only the route of 29 changed gives his
+text word for word; the dispatch then begins with its address ("To [scatter] Grant"), "forward it, as he has no Cypher"
+says why Davis's dispatch went through Augur, and the "to to" of the old route goes.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026: adopted.** Applied by Claude (AI agent) for him: `route.py` (route of 29 = that of
+30/45; the old route kept in a comment), `ct_29.txt` ("take", with a dated header line), `dec_29.txt` regenerated from
+`route.py`, `reading.md`, this file, the profile, the page and the ledgers. Telegram 29 now has **six** open arbitraries
+(nun, scatter, faint, novel, fussy, self); over the four telegrams **238 of 244 grid words** have a reading (0.975; was
+237, 0.971). The class stays read in part (telegram 29: 43 of 49 grid words, fillers included). One route serves all three
+telegrams of p. 85 (7 columns). The scan itself was not looked at here; "take" rests on Brice Dudout's reading of it.
+
+Catalogue 1536 (this lead's catalogue entry, still listed as open with class B) is removed from `catalogue.json` and
+listed in `CATALOGUE.md` under "Read or resolved here, and removed", pointing here (README Conventions; the writeup skill).
+

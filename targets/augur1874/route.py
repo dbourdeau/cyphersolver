@@ -15,7 +15,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # telegram: (file, indicator word or None, K columns, route as (column 1-based, 'd' down | 'u' up), fillers)
 TELEGRAMS = {
     '22': ('ct_22.txt', 'Baltic', 9, [(2, 'd'), (4, 'd'), (6, 'd'), (8, 'd'), (9, 'd'), (7, 'd'), (5, 'd'), (3, 'd'), (1, 'd')], 0),
-    '29': ('ct_29.txt', 'Dresden', 7, [(1, 'd'), (7, 'u'), (6, 'u'), (2, 'd'), (5, 'u'), (4, 'd'), (3, 'd')], 3),
+    # 29: route of 30 and 45 since 1 Dec 2026 (Brice Dudout, issue #1123; decision by Daniel Bourdeau). Was
+    # [(1, 'd'), (7, 'u'), (6, 'u'), (2, 'd'), (5, 'u'), (4, 'd'), (3, 'd')], which left 'to to self'.
+    '29': ('ct_29.txt', 'Dresden', 7, [(1, 'd'), (7, 'u'), (4, 'd'), (6, 'u'), (2, 'd'), (5, 'u'), (3, 'd')], 3),
     '30': ('ct_30.txt', None, 7, [(1, 'd'), (7, 'u'), (4, 'd'), (6, 'u'), (2, 'd'), (5, 'u'), (3, 'd')], 1),
     '45': ('ct_45.txt', None, 7, [(1, 'd'), (7, 'u'), (4, 'd'), (6, 'u'), (2, 'd'), (5, 'u'), (3, 'd')], 3),
 }
