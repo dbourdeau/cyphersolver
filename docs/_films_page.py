@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 
 FILMS = [
     dict(id='ljs51casebook', card='Can you read a tree?', title='Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)',
-         src='ljs51casebook.mp4?v=4', vtt='ljs51casebook.vtt?v=4', poster='ljs51casebook-poster.jpg', secs=235,
+         src='ljs51casebook.mp4?v=5', vtt='ljs51casebook.vtt?v=5', poster='ljs51casebook-poster.jpg', secs=235,
          about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, see why a book of real '
                'cipher letters is so rare, meet the compiler, very probably Ibn al-Durayhim, see how the keys were rebuilt and the misbound quire found, and watch '
                'the last leaf give up its love poem.',
