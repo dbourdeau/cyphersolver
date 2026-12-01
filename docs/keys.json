@@ -5684,6 +5684,14 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1549,
    "note": "Rebuilt by alignment from the decipherments of the time on ASF MdP 394 A cc. 1151r, 1153r and 395 c. 131r in two frozen rounds; held-out tests S 0.865 (395 c. 130r lines 1-10) and 0.773 (395 c. 130v), best of 1,000 shuffled tables 0.308 and 0.314; the pair 4^ 0 = non added on 1 Dec 2026 (Brice Dudout's proposal, supported on 401 c. 177); eighteen dotted signs open; key partial (targets/nucci1549/nucci_round3/table_r3_frozen.json)."
+  },
+  {
+   "id": "k-vind1647",
+   "label": "Holger Vind, Copenhagen 1647: reciprocal letter substitution, twelve pairs (recovered by Andrew Beling with AI agents)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling",
+   "year": 1647,
+   "note": "Recovered from the ciphertext alone with a hill-climbing solver and letter 4-gram models; the rare signs set by the reciprocal pairing and the sense. Pairs a-x, b-y, c-z, d-h, e-p, f-o, g-n, i-m, k-l, q-r, t-u, s-w. targets/vind1647/key.tsv."
   }
  ],
  "links": [
@@ -9256,6 +9264,12 @@
    "target": "nucci1549",
    "how": "rebuilt from",
    "note": "rebuilt from the decipherments of the time filed beside the cipher pages; 459 of 787 words of the paired pages, the bare page 413 c. 625v decoded in part"
+  },
+  {
+   "key": "k-vind1647",
+   "target": "vind1647",
+   "how": "rebuilt from",
+   "note": "recovered from the twelve cipher lines of the leaf alone; 65 of 74 cipher words read (87.8%), nine holes"
   }
  ],
  "sources": [
@@ -10824,6 +10838,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-nucci1549"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vind1647"
   }
  ],
  "unlinked": {
