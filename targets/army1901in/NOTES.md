@@ -26,7 +26,8 @@ wrote the kana beside the digits. What is new is the reconstruction of the table
 | C09122724200 | 0325 | 23 Feb 1901, Taku: Lt.-Gen. Yamaguchi -> General Staff | build | 14 | 14 (three digits re-read with the table) |
 | C09122796200 | 0071 | 8 Mar 1901, Chungking: Capt. Idogawa -> Fukushima | test | 10 | 10 |
 | C09122806100 | 0245-0246 | 18 Feb 1901, Hiroshima: Maj.-Gen. Manabe -> Tamura (kana telegram) | test | 14 | 11 |
-| total | | | | 80 | 77 |
+| C09122810200 | 0353 (translation 0350-0351) | 8 Mar 1901, Taku: Lt.-Gen. Yamaguchi -> Chief of the General Staff, gogai | later test (added 1 Dec 2026) | 4 | 4 |
+| total | | | | 84 | 81 (80 and 77 before 1 Dec 2026) |
 
 C09122806100 was listed as unread in `targets/army1902/` (the 1902-04 table does not read it). With this table:
 45 67 18 65 28 = テンシヨク (translation 転任, transfer; the digits say 転職), 67 20 14 = ンチワ (任地ハ), 34 28 37 = フクム (服務).
@@ -88,10 +89,25 @@ contributor's file only: the digits of his row match Brice Dudout's, and `decode
 not looked at here. Whether to take the telegram into the table of telegrams and the 77 of 80 count is left open
 (the condition named on #611, the full digit run, is now met; the project has still not seen the frame).
 
+## 1 Dec 2026: C09122810200 taken into the telegrams (decision by Daniel Bourdeau, 1 Dec 2026)
+
+Decision: take the fully transcribed telegram C09122810200 into the telegram table and the counts. The condition named on
+#611 (the full digit run in the contributor's data) is met: the contributor's row `later` of `data/telegrams1901.tsv`
+(commit 12d2730, fetched and read 1 Dec 2026) has `16253 222`, the telegram's only cipher, the same digits as Brice
+Dudout's transcription of 28 Oct 2026. New file `ct_C09122810200.txt` (digits from that row), reading and English in
+`texts/`. `decode.py` re-run (`decode_out.txt`): 16 25 32 22 = キミツヒ (機密費), 4 of 4 against the filed translation
+号外 機密費一万円更ニ増加アリタシ. It is a test of the table, not a build telegram: the table was fixed before it was seen,
+by the contributor's record and Brice Dudout's. The shuffled-table control (`control_out.txt`) is unchanged; it covers the
+two original test telegrams only. The contributor's own control on it: none of 1,000 rearrangements gives all four.
+
+Recount: before 77 of 80 pairs agree (0.9625), 7 telegrams; after 81 of 84 (0.964), 8 telegrams. C09122806100 is still
+read in part (91, 91, 69), so the class stays read in part. The image has not been seen here (JACAR access restriction,
+14 Nov 2026); the digits rest on the contributor's and Brice Dudout's AI-assisted transcriptions.
+
 ## Remaining gaps
 - C09122806100 values 91 (twice) and 69 - blocker: no-key-material; outside the table, 91 apparently a code for ニ就キ; 69 = 二 is the contributor's conjecture from 68 = 一 in C09122813500 (11 Nov 2026), one occurrence; no code list found
 - C09122724200 three digits re-read with the table in hand (first readings 72542, 45075, 02948) - blocker: illegible; poor image; the contributor's full-resolution look (11 Nov 2026) finds 25427 a 2 overwritten with 7 after a separate 7, 02748 as on the image, and a 0 where the table needs the 6 of 45676; JACAR was not reachable from this session to look again
-- C09122810200 (8 Mar 1901, Yamaguchi), its only run キミツヒ 4 of 4 by Brice Dudout's transcription (issue #611) and by the contributor's from the image (21 Nov 2026, Sonnet agreeing) - blocker: needs-physical-access; the image has not been seen here (JACAR access-restriction page, 14 Nov 2026); not yet in the count
+- C09122810200 (8 Mar 1901, Yamaguchi), in the count since 1 Dec 2026 (4 of 4) - blocker: needs-physical-access; its digits were not checked against the image here (JACAR access-restriction page, 14 Nov 2026)
 
 ## Escalation
 - [x] siblings: the contributor viewed the 1901 telegram files; the outgoing drafts of the same months use another table (army1901)
@@ -104,5 +120,5 @@ not looked at here. Whether to take the telegram into the table of telegrams and
 - [x] retry: every telegram re-decoded here with the completed table; 69 and 91 stay off the table
 
 ## Files
-- `ct_<JACAR>.txt`: digit runs with the translation's kana (contributor's `data/telegrams1901.tsv`)
+- `ct_<JACAR>.txt`: digit runs with the translation's kana (contributor's `data/telegrams1901.tsv`; `ct_C09122810200.txt` from commit 12d2730, added 1 Dec 2026)
 - `decode.py`, `decode_out.txt`, `control_out.txt`; `texts/<JACAR>_reading.md`, `_en.md`, `texts/key.md`
