@@ -33,6 +33,7 @@ segmenter's call for a line (applied to signs.json here, starting from the segme
 "chain_lines" ({image: {chain: [line indices]}}) adds cipher lines a chain's transcription does not name to its
 box (decipher.json chainLines; no letters).
 """
+import os
 import argparse, json, re
 from pathlib import Path
 import numpy as np
@@ -150,6 +151,8 @@ def glyph_align(trans, seg, feats, cent, chain):
     si = {k: n_ for n_, k in enumerate(k for k, t in enumerate(seg) if t != "d")}
     return {si[j]: ti[i] for i, j in pairs if trans[i] != "|" and seg[j] != "d"}, float(S[n, m])
 
+
+TRANS_DUMP = {}
 
 def build_decipher(images, signs):
     ids, cpages = page_ids(), chain_pages()
@@ -295,6 +298,9 @@ def build_decipher(images, signs):
             out[sk] = [chain, lab, let, "doubtful" if doubtful or rec.get("weak") else how]
             st["signs_lettered"] += let is not None
             glyph.setdefault(chain, {}).setdefault(lab, [image, rec["r"], sk])
+        if os.environ.get("LJS51_TRANS_DUMP"):          # the transcription behind each lettered line, for relabel checks
+            TRANS_DUMP[f"{image}|{line}"] = {"chain": chain, "labels": labels, "how": how, "map": {str(sk): tk for sk, tk in mapping.items()},
+                                             "letters": [rec["letters"].get((rec["key"], ns - tk if rec.get("ltr") else tk + 1)) for tk in range(ns)]}
     # the tree script on f. 63v (chain 63v.trees): tools/ljs51_tree_segment.py cut one box per tree on lines 8-12;
     # in reading order tree n carries letter n of the compiler's plaintext (keys/f63v_trees.json, 79 trees)
     tf = CORPUS / "keys" / "f63v_trees.json"
@@ -343,11 +349,22 @@ def build_decipher(images, signs):
             if not cells or fix["k"] >= len(cells) or not cells[fix["k"]] or cells[fix["k"]][0] != fix["chain"]:
                 st.setdefault("relabel_missed", 0); st["relabel_missed"] += 1; continue
             if fix.get("to"):
-                cells[fix["k"]] = [fix["chain"], fix["to"], keys.get(fix["chain"], {}).get(fix["to"]), "relabelled"]
+                # 'letter': the shape is 'to', but the compiler's plaintext needs another letter here (a slip or variant)
+                cells[fix["k"]] = ([fix["chain"], fix["to"], fix["letter"], "clear" if fix["to"] == "clear" else "off-key"] if fix.get("letter") else
+                                   [fix["chain"], fix["to"], keys.get(fix["chain"], {}).get(fix["to"]), "relabelled"])
                 st["relabelled"] += 1
             else:
                 cells[fix["k"]] = None
                 st["unlettered"] += 1
+        # 'adds': a box the alignment left unlettered (or a fix dropped) that is the sign the plaintext needs there, found
+        # by eye in the review of dropped boxes (typically the neighbour of a dropped box when a run is shifted by one)
+        st["added"] = 0
+        for ad in json.loads(rl.read_text(encoding="utf-8")).get("adds", []):
+            cells = pages.get(ad["image"], {}).get("lines", {}).get(str(ad["line"]))
+            if not cells or ad["k"] >= len(cells) or cells[ad["k"]]:      # only an empty box
+                st.setdefault("add_missed", 0); st["add_missed"] += 1; continue
+            cells[ad["k"]] = [ad["chain"], ad["to"], ad.get("letter") or keys.get(ad["chain"], {}).get(ad["to"]), "relabelled"]
+            st["added"] += 1
         merges = {(m["chain"], m["frm"]): m["to"] for m in json.loads(rl.read_text(encoding="utf-8")).get("merges", [])}
         st["merged_labels"] = 0
         for pg in pages.values():
@@ -357,6 +374,8 @@ def build_decipher(images, signs):
                         to = merges[(c[0], c[1])]
                         cells[i] = [c[0], to, keys.get(c[0], {}).get(to, c[2]), c[3]]
                         st["merged_labels"] += 1
+    if os.environ.get("LJS51_TRANS_DUMP"):
+        Path(os.environ["LJS51_TRANS_DUMP"]).write_text(json.dumps(TRANS_DUMP, ensure_ascii=False), encoding="utf-8")
     (BOOK / "decipher.json").write_text(json.dumps({"pages": pages, "glyph": glyph, "stats": st}, ensure_ascii=False,
                                                    separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     print("decipher.json:", st)
