@@ -362,6 +362,37 @@ codes; king1797 tested the WE028 sheet of this folder against its own code in bo
 **Catalogue.** Entry 650 had been narrowed on 3 Nov 2026 to No. 18, No. 28 and the despatch on frames 0220-0221. All
 three are read here, so the entry leaves the catalogue.
 
+## Contributor's answer of 2 Nov 2026 (PR #200, after the merge)
+
+[Contributor's report, not checked here, except where said.] Andrew Beling answered the merge comment on 2 Nov 2026
+(https://github.com/dbourdeau/cyphersolver/pull/200, comment of 2 Nov 2026):
+
+- **Clean share, 0.679 against 0.965.** They measure different things. 0.965 is a word count over the `## Reading`
+  section of frame 0039 only (13 of 371 tokens carry a bracket). `_check_reading.py` counts sentences or 12-word chunks
+  over the whole file, notes and intro included, and treats names and figures outside its lexicon as holes: with
+  `--file` it gives 0.679 on the whole file (53 of 78) and, by his run, 0.811 on the Reading section alone (30 of 37).
+  All follow non-blind rereads, so he does not claim the 95 % read bar. He notes `read_share` held his 0.965, not a
+  `v2_score.py` figure (the old 0.678 was `v2_score.py` on the first reading and is not comparable). The counts of record
+  are now the integration figures above (12, 14 and 22 Nov 2026); this note only explains the PR #200 figures.
+- **JQA codes 251 and 257** (the question in the merge comment). M97 roll 13 frames 1056-1057 give 250 some, 251 son,
+  252 sor, 253 sort, 254 sp, 255 spa, 256 Spain, 257 speci, 258 spi (1056 clear, 1057 faint at 255-258; the order is
+  alphabetical). His proposals for `../jqa/code_table.tsv`: **251 = son** (the table's u rests on one group,
+  "universally" at M35 roll 3 frame 0198, right page, line 5, which looks like 451, read with 451 in mind; frame 0173
+  has 1076.251 sea-son, Ford "season"; Morris's Jeffer-son and Madi-son move to 1351 in the rereads); **257 = speci**
+  (the key; frame 0190 line 20 speci-al, frame 0187 spec-ulations, Everett's e-speci-ally), with "soon" at frame 0103
+  (Ford 4:115; 257 with a cross under the middle figure, which by the printed rule doubles the penultimate letter: son
+  -> soon, so son written with a 7) and frame 0188 ("very soon", 257 unmarked) noted as an anomaly of unproven cause.
+  Checked here (1 Dec 2026), files only: `beling/key/` gives the same values; `../jqa/code_table.tsv` has 251 "u
+  (universally)", grade M, and 257 "soon", grade C. **Not applied**: a change to the JQA table is the maintainer's
+  decision (see Checks not made).
+- **The 27 Oct digits.** He sent `morris1813_transcription.txt` with all the rereads of `beling/frame39/frame0039_rereads.md`
+  applied (none blind; L20 keeps 652.655.657.654, frame 55 has 652.658.657.654). Filed as
+  `beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, verbatim; the 27 Oct file is left as it is, since
+  the page's mechanical decode of frame 0039 is the 27 Oct one and `decode.py` draws on the JQA table (he advised
+  regenerating the decryption only after the 251/257 decision). Compared here with the 27 Oct file: 24 of the 26 lines
+  differ (lines 3 and 9 identical).
+- He also supplied draft text for the write-up; the page (12 Nov 2026) was written from the integration record instead.
+
 ## Proposed table changes (for `../jqa/code_table.tsv`, not applied)
 
 None is proposed from this page alone. Candidates to test on more Morris text: 670 Florida(s) (JQA 970), 1566
@@ -593,6 +624,13 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 ## Checks not made
 
 These are not gaps in the reading (12 Nov 2026):
+
+- JQA table codes 251 and 257 (`../jqa/code_table.tsv` u / soon; Andrew Beling's proposal of 2 Nov 2026: 251 = son,
+  257 = speci, "soon" at JQA frames 0103 and 0188 an anomaly; added 1 Dec 2026): the M97 roll 13 frame 1056-1057 entries
+  and M35 roll 3 frame 0198 are not checked on the images, and the change to the JQA table is the maintainer's
+  decision; after it, `morris1813_decryption.txt` can be regenerated from
+  `beling/frame39/frame0039_transcription_updated_2026-11-01.txt`. The letter readings use the key sheet file (251 son,
+  257 speci), so they do not depend on it.
 
 - Frames 0036-0038 and 0050-0057 are further coded copies of the letter of 4 January 1814 and its proposal, whose text
   is known from the clear copies (section 1). Their numerals are not in the repository (working numerals for 0050 and

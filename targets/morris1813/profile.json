@@ -952,6 +952,15 @@
    "kind": "verification",
    "what": "Integration of PR #901 (owner's decision of 23 Nov 2026). No. 17 recorded as read under the short-text floor: 34 cipher words, 2 holes (floor_used, cipher_words, holes on its outcome.texts entry). The target stays read in part while the mark 370 and the group 575.1060 of No. 19 are open; frame 0039 stays read in part as a fragment reread with the clear copies in view. The reviewer's own line for the three one-digit places added to the reading_review notes of Nos. 13 and 24: in round 4 of the review of PR #901 an AI agent for the maintainers (not a person) fetched NARA M31 roll 14 frames 0084, 0088, 0196 and 0220, cropped them itself and read 510, 146 and 593 as written; frame 0205 was not opened. word_share.py rerun at review: twelve letters 2,259 words and 52 holes; with frame 0039 (350, 10) 2,609 words, 62 holes, 0.976. Page re-read against NOTES and profile, README row updated.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling (PR #200 thread after the merge, 2 Nov 2026): reconciles the frame 0039 clean shares (0.965 his word count over the Reading section; _check_reading.py 0.679 on the whole file, 0.811 on the Reading section alone; none claims the read bar); from M97 roll 13 frames 1056-1057 proposes JQA code_table 251 = son (not u) and 257 = speci (with 'soon' at frames 0103 and 0188 an anomaly); sends the frame 0039 transcription with all rereads applied (filed as beling/frame39/frame0039_transcription_updated_2026-11-01.txt; the 27 Oct file unchanged). Table change not applied (maintainer's decision); contributor's report, not checked on the images here.",
+   "result": "partial"
   }
  ],
  "outcome": {
