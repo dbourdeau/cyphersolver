@@ -198,7 +198,16 @@
    "what": "Paged C13A 41 (1,010 images) and C13A 42 (638 images) at thumbnail crops for further cipher pages and duplicate copies: none of nos. 206, 207, 215; C13A 42 ff. 42-47 is the first copy of no. 228, already deciphered in its second copy.",
    "result": "failed"
   },
-  {"date": "2026-11-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1065 tokens, 247 types, fr-modern order 4: reading -1.976 per letter; random keys -3.377 (z 11.5); key annealed onto shuffled ciphertext best -2.3 (mean -2.322, z 18.3); annealer on the real text -2.283. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1065 tokens, 247 types, fr-modern order 4: reading -1.976 per letter; random keys -3.377 (z 11.5); key annealed onto shuffled ciphertext best -2.3 (mean -2.322, z 18.3); annealer on the real text -2.283. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-11-14",
    "kind": "verification",
@@ -241,13 +250,26 @@
    "kind": "verification",
    "what": "Integration review of 24 Nov 2026 (AI agent, for the maintainers): write-up held. No. 206 is at 278-279 of 295 cipher words (under 95%); codes 107 and 209 (both in no. 206) are open-codes that the untranscribed glossed despatches in C13A 39-43 (online, plain-curl IIIF) may settle, so the gaps are workable and the folder stays in progress. Catalogue 829 and 830 checked against this folder: consistent, left open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-15",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Andrew Beling (PR #655 thread after the merge, 15 Nov 2026): nine words of the readings are restored across gutter losses by sense (sévè[re]s, long[u]es, [pas]ser, mili[t]aire, éparg[ne]r, [m]oi, pruden[te], cet[te] in no. 206 f. 81v; [mo]ment in no. 215 f. 111v), plus chif[f]re (no. 206 l. 4-5); bracketed as holes they give no. 206 271/295 (91.9%; 270 with chiffre), no. 207 100/103, no. 215 178/187 (95.2%). Checked here on 1 Dec 2026 from the files only: reading_fr_206.txt prints longues, passer, épargner, moi, cette, chiffre unbracketed. Reading files, measurements and profile shares not changed (left to the maintainer).",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "verification": ["statistical test", "contemporary decipherment", "historical consistency"],
+  "verification": [
+   "statistical test",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -367,7 +389,36 @@
    }
   ],
   "notes": "Lead 1207. First full text and translation of three Kerlérec cipher despatches of 1759 that carry no period decipherment; Pusch 2008 summarised the content of nos. 206 and 207 but printed no text. After the follow-up of 14 Nov 2026 (ten more glossed despatches), 1,057 of 1,068 groups decode with values attested in the clerks' glosses; 11 rest on Pusch's values alone.",
-  "validation": {"date": "2026-11-14", "model": "fr-modern", "file": "validation.tsv", "tokens": 1065, "types": 247, "tokens_per_type": 4.31, "score": -1.976, "nulls": {"random keys": {"n": 200, "mean": -3.377, "sd": 0.122, "max": -3.035, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.322, "sd": 0.019, "max": -2.3, "z": 18.3, "p": 0.1429}}, "power": -2.283, "verdict": "pass", "notes": "claimed per-occurrence score -1.976; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.283"},
+  "validation": {
+   "date": "2026-11-14",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 1065,
+   "types": 247,
+   "tokens_per_type": 4.31,
+   "score": -1.976,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.377,
+     "sd": 0.122,
+     "max": -3.035,
+     "z": 11.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.322,
+     "sd": 0.019,
+     "max": -2.3,
+     "z": 18.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.283,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.976; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.283"
+  },
   "fraction_read": 0.9538,
   "fraction_read_method": "measured",
   "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743."
