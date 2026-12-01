@@ -121,13 +121,22 @@
    ],
    "what": "Exploratory, declared after the measurement: the same table with the Lévis close-up readings (levis_detail_concordance.tsv agreed_reading) gives 0.891 (controls best 0.236). Cells 2 (nécessaire), 16 (n), 355 (homme) are the main gains. Also exploratory, after the fact: the frozen table against the gloss corrected in two places (gloss.txt: 'ou la Belle Rivière', 'toute la campagne', pointed out by Daniel Bourdeau) gives 0.8517 (controls best 0.233; result_exploratory_gloss.txt). Neither changes the result, 0.8465, not confirmed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Write-up: measure.py rerun on the frozen table, cipher.txt and gloss_frozen.txt (311 groups, 0.8465, best control 0.2325, NON CONFIRME, as recorded; SHA-256 of the table, gloss_frozen.txt and PREREG_fr.md match NOTES). Counted in cipher.txt 5 groups marked * and 8 marked ? (NOTES had 4 and 7) and corrected the NOTES example 'armée pour' (359 160 654 515*, not 582 445 382). English translation added from montcalm1758i.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "not applicable",
   "method": "read from existing decipherment",
-  "method_basis": "The period interlinear decipherment gives the text; the figures confirm that the letter is in code I (Moras's 1758 Marine cipher), a text the table had never seen.",
+  "method_basis": "The period interlinear decipherment gives the text. The frozen code I table (Moras's 1758 Marine cipher), tested blind on the figures, agreed with it at 0.8465 against 0.2325 for the best shuffled table, under the 0.85 fixed in advance: by the pre-registered criterion the test did not confirm code I.",
   "contribution": [
    "transcription"
   ],
@@ -158,6 +167,27 @@
     "note": "figures of F3 15 f.194 transcribed from the ANOM images and tested blind against the frozen code I table"
    }
   ],
-  "provenance": "mixed"
+  "provenance": "mixed",
+  "texts": [
+   {
+    "doc": "C1",
+    "label": "F3 15 f.194r-v, 1 Sep 1758",
+    "transcription": "cipher.txt",
+    "contemporary": "gloss.txt",
+    "decryption": "result_frozen.txt",
+    "translation": "translation_en.txt",
+    "language": "fr",
+    "state": "read",
+    "summary": "Montcalm, writing from the camp at Carillon, tells the minister that the colony is in a most critical state: the English had thirty thousand men besides their Louisbourg army, the Canadians will not stay in the field for a whole campaign, and without two thousand recruits and six battalions peace is necessary or Canada is lost. He has just heard that the English are at Frontenac and foresees the colony cut in two.",
+    "read_share": 1.0,
+    "note": "The reading is the period decipherment written above the figures (gloss.txt, shown as the decipherment of the time; corrected in two places on 24 Nov 2026; gloss_frozen.txt is the version measured). The decryption file is the frozen code I table applied to the figures as transcribed, unedited (the DECODE line of result_frozen.txt, a cell number in angle quotes = cell empty in the table); it agrees with the gloss at 0.8465 and is shown for checking, not as the reading. read_share: the gloss has no hole marks, 194 of 194 words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (write-up agent), not a person",
+     "date": "2026-12-01",
+     "note": "Read gloss.txt as French sentences against translation_en.txt: coherent throughout, no holes; the translation follows it. Images not seen by this reviewer; no person has checked the transcription."
+    }
+   }
+  ]
  }
 }

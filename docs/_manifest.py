@@ -2110,6 +2110,11 @@ PAGES = [
          blurb='A sheet of 139 number groups docketed &lsquo;Cypher from Mr Eichel 1758 / Prussia&rsquo; carries no message. A key in the same volume, R596, found by scoring the SP 106 keys, declares its own nulls: under its rules 117 groups are nulls and 21 of the other 22 fall on cells the key leaves blank.',
          quote='&ldquo;Tous les nro o&ugrave; je trouve un ou plusieurs 7 sont les nonvaleurs&rdquo; &middot; heading of key R596',
          rights='The National Archives, Kew, via DECODE R595'),
+    dict(slug='montcalm1758c', label='Montcalm to the Marine minister 1758', year='1758', y=1758.67, place='Carillon &rarr; Versailles', st='found', stt='read at the time',
+         title='Montcalm to the Marine minister, Carillon, 1 September 1758: the figures and a blind test of code I',
+         blurb='Montcalm&rsquo;s enciphered letter from the camp at Carillon (ANOM COL F3 15 f.&nbsp;194), with the decipherment of the time written above every line of figures: the colony most critical, peace necessary or Canada lost, the English at Frontenac. The text was already known from that decipherment and from a later transcript; what is new is the transcription of its 311 groups and a blind test of the frozen table of Montcalm&rsquo;s 1758 Marine code on them. The pre-registered test did not confirm the code: 0.8465 agreement with the decipherment, under the 0.85 fixed in advance, though far above the shuffled tables. Contributed by Brice Dudout, with AI agents.',
+         quote='&ldquo;Donc la paix necessaire ou le Canada perdu&rdquo;',
+         rights='Manuscript: Archives nationales d&rsquo;outre-mer (France), COL F3 15'),
     dict(slug='acciaiuoli1757', label='Acciaiuoli 1758', year='1758&ndash;60', y=1758.7, place='Lisbon &rarr; Rome', st='solved', stt='key from the ciphertext',
          title='Nuncio Acciaiuoli from Lisbon, 1758&ndash;60',
          blurb='Eight cipher leaves from the papal nuncio in Lisbon. George Lasry&rsquo;s key and letter-by-letter decryption were on DECODE; here the text was divided into Italian words and 25 code groups fixed from three leaves deciphered at the time. The first leaf is the nuncio&rsquo;s secret account of the attempt on King Jos&eacute; I in September 1758.',
@@ -3947,6 +3952,7 @@ IMAGES['qaysarani1350'] = ('qaysarani1350_lead.jpg', 'F. 106v, the first two cip
 IMAGES['tremais1759'] = ('tremais1759_lead.jpg', 'F. 346r, the paragraph on Bigot in numbers, with a marginal note at the left', 'Archives nationales d&rsquo;outre-mer, COL C11A 104 f. 346r, Library and Archives Canada microfilm e000875270, via New France Archives')
 IMAGES['vittoria1686'] = ('vittoria1686_lead.jpg', 'The letter of 18 September 1691, c. 24v: the first four lines of the number block (&ldquo;ho levato il foglio in cifra&rdquo;)', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Vittoria, c. 24v, via the Estense Digital Library (CC BY-NC-SA)')
 IMAGES['montcalm1757w'] = ('montcalm1757w_annex.jpg', 'The first lines of the annexed cipher sheet, p. 517: &ldquo;Quebec sera toujours quoique l&rsquo;on y fasse une mauvaise place&rdquo; above its groups', 'Service historique de la D&eacute;fense, GR A1 3457 pi&egrave;ce 180, copy p. 517, Library and Archives Canada, MG4 B1 reel C-12578, frame 0537, via Canadiana H&eacute;ritage')
+IMAGES['montcalm1758c'] = None
 IMAGES['crawford1814'] = ('crawford1814_cipher.jpg', 'Frame 0064R, lines 1&ndash;13: &ldquo;to a determination 1554 1229 1036 1048 very 1025 1390&rdquo;, to sacrifice every thing for the friendship of England', 'US National Archives, RG 59, Despatches from US Ministers to France vol. 15, M34 roll 18 frame 0064 (right page), via catalog.archives.gov')
 IMAGES['tsnsj479'] = None
 

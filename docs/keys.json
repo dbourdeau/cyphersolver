@@ -10979,7 +10979,8 @@
   "esterhazy1744": "not deciphered: no key known; only 176 groups of a code of about 2,000 values are online",
   "urquhart": "No cipher key: a rule-based word puzzle, read by applying the stated rule (see the write-up).",
   "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried.",
-  "tsk2423": "The source is Bohak’s printed key for this booklet."
+  "tsk2423": "The source is Bohak’s printed key for this booklet.",
+  "montcalm1758c": "Read from the period decipherment written between the lines; no key was used to read it and no values were rebuilt. The Marine code I table (sheet e001295272, node k-vaudreuil1757-272) was only tested on the figures, and the pre-registered test did not confirm it (see tried)."
  },
  "tried": [
   {
@@ -12361,6 +12362,11 @@
    "key": "k-extra3-murguia1914",
    "target": "dieguez1914",
    "note": "Clave Extra 3 has the same layout but another key: it agrees on 0 of 28 shared groups"
+  },
+  {
+   "key": "k-vaudreuil1757-272",
+   "target": "montcalm1758c",
+   "note": "the Marine table for Montcalm of 1758 (sheet e001295272, frozen copy in targets/montcalm1758i), tested blind on the 311 groups of F3 15 f.194: 0.8465 agreement with the period decipherment against 0.2325 for the best of 200 shuffled tables; the margin was met but not the 0.85 fixed in advance, so not confirmed (23 Nov 2026)"
   }
  ]
 }
