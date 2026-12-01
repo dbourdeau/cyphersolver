@@ -15,7 +15,8 @@ import { addReadingTable } from './reading-table.js';
 const params = new URLSearchParams(location.search);
 const EMBED = params.has('embed');
 const DESK = EMBED && params.has('desk');
-const MOGILA = !DESK && params.get('room') === 'mogila';
+const SULTANHASAN = !DESK && params.get('room') === 'sultanhasan';
+const MOGILA = !DESK && (params.get('room') === 'mogila' || SULTANHASAN);   // a second glb room reuses every Mogila code path
 // ?book=voynich reads Beinecke MS 408 instead of Penn LJS 51. It is a left-to-right codex, so the whole
 // model is mirrored (the pages that LJS 51 turns from left to right turn from right to left) and scaled to
 // its real size against the 18 cm LJS 51 unit.
@@ -109,7 +110,7 @@ const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight ||
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x14110e);
 scene.fog = MOGILA ? null : EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 115);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : SULTANHASAN ? 2500 : 115);
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
 const HOME_TARGET = HOME.target.clone().multiplyScalar(S);   // the model, not the room, is scaled
 
@@ -162,11 +163,12 @@ if (MOGILA) {
   const status = document.getElementById('room-load-status');
   status.hidden = false;
   const setting = document.getElementById('setting');
-  setting.querySelector('.setting-title').textContent = 'Kraków · Gothic Library at Mogiła Abbey';
+  setting.querySelector('.setting-title').textContent = SULTANHASAN ? 'Cairo · Sultan Hasan complex (Coste plates, 1818–26)' : 'Kraków · Gothic Library at Mogiła Abbey';
   setting.querySelector('#archive').hidden = true;
-  roomReady = import('./mogila/scene.js').then(({ furnishMogila }) =>
+  roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
+    : import('./mogila/scene.js').then(({ furnishMogila }) =>
     furnishMogila(scene, maxAniso, { renderer, hd: QUALITY !== 'low' && (DESKTOP || QUALITY === 'high'),
-      onSharper: () => { redraw = true; renderer.shadowMap.needsUpdate = true; } })).then(() => {
+      onSharper: () => { redraw = true; renderer.shadowMap.needsUpdate = true; } }))).then(() => {
     status.hidden = true;
     redraw = true;
   }).catch(error => {
@@ -1522,7 +1524,8 @@ function pageAt(hit) {
 
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
-if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
+// the Sultan Hasan model has no bookcase (nothing documents the complex's library): no shelf there
+if ((!EMBED || MOGILA) && !SULTANHASAN) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
   MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
   layout: room?.mogilaShelfLayout ?? null, look: MOGILA ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,

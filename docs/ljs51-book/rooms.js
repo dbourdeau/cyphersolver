@@ -1,4 +1,5 @@
 const params = new URLSearchParams(location.search);
+const ROOM = params.get('room') === 'sultanhasan' ? 'sultanhasan' : 'mogila';   // which glb room this page shows
 const get = id => document.getElementById(id);
 const desk = get('desk');
 const deskBook = get('deskBook');
@@ -21,7 +22,7 @@ for (const id of ['pickLjs51', 'pickVoynich']) {
 let roomBook;
 function updateRoomLinks() {
   if (!/^\d{1,3}$/.test(opening)) return;
-  for (const id of ['damascusLink', 'mogilaLink', 'pickLjs51', 'pickVoynich']) {
+  for (const id of ['damascusLink', 'mogilaLink', 'sultanHasanLink', 'pickLjs51', 'pickVoynich']) {
     const link = get(id);
     const url = new URL(link.dataset.base || link.href);
     if (!link.dataset.base) link.dataset.base = link.href;
@@ -29,7 +30,7 @@ function updateRoomLinks() {
     link.href = url.href;
   }
 }
-for (const id of ['damascusLink', 'mogilaLink']) {
+for (const id of ['damascusLink', 'mogilaLink', 'sultanHasanLink']) {
   const a = get(id);
   const u = new URL(a.href);
   if (VOY) u.searchParams.set('book', 'voynich');
@@ -73,9 +74,14 @@ window.addEventListener('message', event => {
 
 roomBook = document.createElement('iframe');
 roomBook.id = 'model';
-roomBook.title = `Read ${NAME} in the Gothic Library at Mogiła Abbey`;
-const url = new URL('index.html?embed&room=mogila' + bookParam, location.href);
+roomBook.title = `Read ${NAME} in ${ROOM === 'sultanhasan' ? 'the Sultan Hasan complex, Cairo' : 'the Gothic Library at Mogiła Abbey'}`;
+const url = new URL(`index.html?embed&room=${ROOM}` + bookParam, location.href);
 if (/^\d{1,3}$/.test(opening)) url.searchParams.set('open', opening);
 roomBook.src = url.href;
-get('mogilaView').append(roomBook);
+get(ROOM === 'sultanhasan' ? 'sultanHasanView' : 'mogilaView').append(roomBook);
+get('mogilaRoom').hidden = ROOM !== 'mogila';
+get('sultanHasanRoom').hidden = ROOM !== 'sultanhasan';
+get('mogilaLink').toggleAttribute('aria-current', ROOM === 'mogila');
+get('sultanHasanLink').toggleAttribute('aria-current', ROOM === 'sultanhasan');
+if (ROOM === 'sultanhasan') document.title = 'Reading rooms · Sultan Hasan complex, Cairo';
 
