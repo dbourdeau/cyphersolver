@@ -131,6 +131,12 @@
    "kind": "reading",
    "what": "1424,43 recounted with hum = gente, mel = dineros, Tas = Rey from the period glosses: 89.8% of 403 words sure + probable.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Integration of PR #749 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 Dec 2026): the 1424,43 reading read as sentences by the reviewer and graded B (reading_review); the Codex review run by the contributor kept as an author note; merged with the second blind pass over 1424,43 recorded as an open gap. Counts unchanged: 342 of 399 sure (0.857); the 89.8% of the PR title is the older sure + probable count, already labelled so in NOTES.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -173,7 +179,7 @@
    {
     "item": "Second blind transcription pass of AGS EST,LEG,1424,43",
     "blocker": "needs-physical-access",
-    "detail": "PARES 3645975 returned HTTP 429 during review."
+    "detail": "PARES 3645975 returned HTTP 429 during review. Left open at the merge (decision by Daniel Bourdeau, 1 Dec 2026)."
    }
   ],
   "grades": "unknown",
@@ -203,10 +209,13 @@
     "read_share": 0.857,
     "reading_review": {
      "grade": "B",
-     "by": "Codex (independent text review)",
-     "date": "2026-11-29",
-     "note": "Read the filed Spanish and English together. Connected passages report the Genoese privateer, Montmorency near Villeneuve and the Duke of Lorraine’s men at Nancy. The Genoese council passage fragments at Savona and La Spezia. The supplied money and men follow the recorded key glosses and remain probable. The archive image and held-out evidence were unavailable for this review."
-    }
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-01",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences against t43_reading_en.md: P1, P1b and P2 hold together as reports (the Corsican privateer and Binasco's protest to the Doge and Senate; Montmorency at Villeneuve via the vice-legate of Avignon; Lorraine, the election, the nobility leaning to Bearn), with unread codes marked in place in most sentences; P3 (Savona, La Spezia) is fragmentary. B: holes in many clauses, one transcription pass only, key not validated; images not seen by the reviewer."
+    },
+    "note": "Author note (the contributor's model review, not the reviewer's; moved here 1 Dec 2026): grade B by Codex (independent text review), 2026-11-29: Read the filed Spanish and English together. Connected passages report the Genoese privateer, Montmorency near Villeneuve and the Duke of Lorraine’s men at Nancy. The Genoese council passage fragments at Savona and La Spezia. The supplied money and men follow the recorded key glosses and remain probable. The archive image and held-out evidence were unavailable for this review."
    }
   ],
   "key_file": [
