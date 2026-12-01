@@ -70,8 +70,12 @@ const hue = id => { let x = 0; for (const ch of id) x = (x * 31 + ch.charCodeAt(
 const pageOfNumber = n => '0084_' + String(n).padStart(4, '0');
 // Data the synchronous painters need, loaded once (LJS 51 only).
 const D = {};
-const ready = () => D.ok ??= Promise.all(['chains.json', 'signs.json', 'translations.json', 'decipher.json', 'families.json', '../ljs51-signs/catalogue.json'].map(data))
-  .then(([chains, signs, trans, dec, fam, cat]) => Object.assign(D, { chains, signs, trans, dec, fam, cat }));
+const ready = () => D.ok ??= Promise.all(['chains.json', 'signs.json', 'translations.json', 'decipher.json', 'families.json', '../ljs51-signs/catalogue.json', '../ljs51-signs/shape_of.json'].map(data))
+  .then(([chains, signs, trans, dec, fam, cat, sho]) => Object.assign(D, { chains, signs, trans, dec, fam, cat, shapeOf: sho.shapes || {} }));
+// a sign's shape across the book (../ljs51-signs/shapes.html), from shape_of.json: [shape id, ciphers]
+const shapeLink = (chain, lab) => { const sh = D.shapeOf?.[chain + '/' + lab];
+  return sh ? h('a', { href: `../ljs51-signs/shapes.html#shape-${sh[0]}`, target: '_blank', title: `the same shape in ${sh[1]} ciphers`, style: 'color:var(--accent)', text: `${sh[0]} · ${sh[1]}` })
+    : h('span', { class: 'muted', text: 'own' }); };
 // a sign's place in its page's glyph sprite: signs counted line by line in signs.json order
 function tileOf(id, r, k) { const rows = D.signs?.[id] || []; let i = 0; for (let j = 0; j < r; j++) i += rows[j][3].length; return i + k; }
 function glyphStyle(id, i, px = 44) {
@@ -521,7 +525,7 @@ function keyTable(ch) {
   const entries = Object.entries(labs).sort((a, b) => cmpLab(a[0], b[0]));
   const total = entries.reduce((s, [, v]) => s + v.length, 0);
   const max = Math.max(1, ...entries.map(([, v]) => v.length));
-  const head = ['sign', '', 'letter', ...(trees ? ['rule', 'counted'] : []), 'times'];
+  const head = ['sign', '', 'letter', ...(trees ? ['rule', 'counted'] : []), 'times', ...(trees ? [] : ['shape'])];
   const rows = entries.map(([lab, inst]) => {
     const letters = {}; for (const x of inst) if (x[3]) letters[x[3]] = (letters[x[3]] || 0) + 1;
     const letter = Object.keys(letters).sort((a, b) => letters[b] - letters[a]).join(' / ') || '—';
@@ -542,7 +546,8 @@ function keyTable(ch) {
     }
     const href = `../ljs51-signs/index.html#${encodeURIComponent(ch.id)}/${encodeURIComponent(lab)}`;
     return h('tr', {}, h('td', { text: lab }), h('td', { style: 'white-space:nowrap' }, ...crops), h('td', { class: 'l', lang: 'ar', text: letter }), ...extra,
-      h('td', {}, h('span', { class: 'bar-s', style: `width:${Math.round(50 * inst.length / max)}px` }), ' ', h('a', { href, target: '_blank', style: 'color:var(--accent)', text: String(inst.length) })));
+      h('td', {}, h('span', { class: 'bar-s', style: `width:${Math.round(50 * inst.length / max)}px` }), ' ', h('a', { href, target: '_blank', style: 'color:var(--accent)', text: String(inst.length) })),
+      ...(trees ? [] : [h('td', { style: 'white-space:nowrap' }, shapeLink(ch.id, lab))]));
   });
   const doubtful = entries.some(([, v]) => v.some(x => x[4] === 'doubtful'));
   return h('details', {}, h('summary', { class: 'meta', text: trees ? `Key: ${total} trees by their red gloss` : `Key: ${entries.length} signs, ${total} placed on the pages` }),
@@ -800,6 +805,7 @@ async function openGlyph(id, r, k, i) {
       h('span', { class: 'gl', style: glyphStyle(id, i, 88) }),
       h('div', {}, h('b', { text: `${lbl(page)}, line ${D.signs[id][r][0]}, sign ${k + 1} from the right` }),
         cell ? h('div', {}, `${same ? same[0] : cell[0]} · ${same ? same[1] : cell[1]} → `, cell[2] ? h('bdi', { class: 'ar', lang: 'ar', style: 'font-size:22px;margin:0 4px', text: cell[2] }) : '(no letter)',
+          same && D.shapeOf?.[same[0] + '/' + same[1]] ? h('div', { class: 'muted' }, 'Shape across the book: ', shapeLink(same[0], same[1]), ' ciphers') : '',
           h('div', { class: 'muted', text: `${same ? same[1] : cell[1]} occurs ${sameCount} time${sameCount === 1 ? '' : 's'} in ${same ? same[0] : cell[0]}${cell[3] === 'aligned' ? ' · this sign was placed by alignment: check it by eye' : cell[3] === 'clear' ? ' · the letter is written in plain script here, in place of a sign' : cell[3] === 'off-key' ? ' · off-key: the plaintext needs this letter here, though the shape is this sign (an encipherer’s slip or a variant)' : cell[3] === 'doubtful' ? ' · doubtful line: the glyphs fit their labels poorly' : ''}` }))
           : h('div', { class: 'muted', text: 'Not in a transcribed chain line.' }))),
     same ? h('div', {},

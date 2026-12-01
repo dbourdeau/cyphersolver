@@ -3,9 +3,10 @@
 (async () => {
   const $ = id => document.getElementById(id);
   const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
-  let cat, signs, pages;
+  let cat, signs, pages, shapeOf = {};
   try { [cat, signs, pages] = await Promise.all([get('catalogue.json'), get('../ljs51-book/signs.json'), get('../ljs51-book/pages.json')]); }
   catch (e) { $('loading').textContent = 'The sign catalogue could not be loaded.'; return; }
+  try { shapeOf = (await get('shape_of.json')).shapes; } catch (e) { /* the shape column is optional */ }
   const chains = Object.keys(cat.chains);
   const folio = {}; pages.forEach(p => { folio[p.id] = p.label.replace(/^fol\. /, 'f. '); });
   const pageIndex = {}; pages.forEach((p, i) => { pageIndex[p.id] = i; });
@@ -44,7 +45,9 @@
       const row = document.createElement('div'); row.className = 'row'; row.id = c + '/' + l;
       const letters = {}; for (const x of inst) if (x[3]) letters[x[3]] = (letters[x[3]] || 0) + 1;
       const letter = Object.keys(letters).sort((a, b) => letters[b] - letters[a]).join(' / ') || '—';
-      row.innerHTML = `<div class="lab"><b>${l}</b> · ${inst.length}<span class="ar" lang="ar">${letter}</span></div>`;
+      const sh = shapeOf[c + '/' + l];
+      row.innerHTML = `<div class="lab"><b>${l}</b> · ${inst.length}<span class="ar" lang="ar">${letter}</span>` +
+        (sh ? `<a class="shp" href="shapes.html#shape-${sh[0]}" title="the same shape in ${sh[1]} ciphers">shape ${sh[0]} · ${sh[1]} ciphers</a>` : '<span class="shp">own shape</span>') + `</div>`;
       const sn = document.createElement('div'); sn.className = 'sn';
       inst.forEach(([id, line, k, let_, how], j) => {
         const t = tileOf(id, line, k); if (t == null) return;

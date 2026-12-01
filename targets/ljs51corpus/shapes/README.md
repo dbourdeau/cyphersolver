@@ -7,7 +7,8 @@ across all the ciphers, whatever letter each stands for. Run from the repository
     python targets/ljs51corpus/shapes/features.py hog        # baseline features + the two scores
     python targets/ljs51corpus/shapes/train.py --epochs 30   # the CNN (about 18 min on CPU), feat_cnn.npy
     python targets/ljs51corpus/shapes/cluster.py --feat cnn --thr 0.6 --prune 0.70 --sheet
-    python targets/ljs51corpus/shapes/page.py --feat cnn     # docs/ljs51-signs/shapes.json
+    python targets/ljs51corpus/shapes/page.py --feat cnn     # docs/ljs51-signs/shapes.json and shape_of.json
+    python tools/ljs51_key_tables.py                          # then the key tables, whose Shape column reads shape_of.json
     python targets/ljs51corpus/shapes/embed.py --name cnn    # after crop.py when the sign list changed: re-embed, no training
     python targets/ljs51corpus/shapes/review.py              # output/ljs51/shapes/review/index.html, the local review page
     python targets/ljs51corpus/shapes/review_make.py <export.json> targets/ljs51corpus/shapes/review_<date>.json
@@ -114,3 +115,12 @@ made). Shapes 149, 151 and 206, a T on two legs ("149 and 151 are the same", "al
 shape of 8 signs. 24r.7 T and 58r.11 S21 stay apart: their ciphers already have a T-on-legs sign under another label
 (24r.7 Pm, 58r.11 S9), so either each cipher has two such signs or the sign list split one in two (open, as for the
 rings of 59r.2 and 12v.11).
+
+## Shapes on the keys (1 Dec 2026)
+
+page.py writes `docs/ljs51-signs/shape_of.json` (cipher/label -> [shape id, ciphers]) for every sign-list row in a shape
+of 2+ ciphers. It is read by the key table on each cipher page (tools/ljs51_key_tables.py, a Shape column; rerun it after
+page.py), the sign list (signs.js), the 3D book (tools.js: key drawer and the sign panel) and the visual keys (keys.js,
+cards whose label is a sign-list label). shapes.js shows two-cipher shapes when a link points at one. The sign list
+merged 24r.7 Pm into T the same day; after it the first review's shapes 103 and 180 are reported as not found again
+(both have come apart; their decisions still hold: 180's two marked signs stand alone).
