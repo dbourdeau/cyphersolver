@@ -266,7 +266,8 @@ Python 3.9 on our machine it fails inside `write_text` (its `newline` argument n
 
 Two comments on #1070, both of 29 Nov 2026 (https://github.com/dbourdeau/cyphersolver/issues/1070). [reports of the
 contributors, not checked here: none of their files (protocols, manifests and stamps, transcriptions, readings, score
-outputs) is in the repository; the table files of this target are unchanged.] AI agents (Claude Opus 5.5) did all of
+outputs) is in the repository; the frozen table files of this target are unchanged; 4^ 0 = non was added on 1 Dec
+2026 as an addendum, see the next section.] AI agents (Claude Opus 5.5) did all of
 it; no person checked any of it.
 
 **1. Brice Dudout's agent, before the merge (08:43 UTC).** The frozen round-3 table
@@ -321,9 +322,27 @@ portion (177r lines 1-16) at that rule by Dudout's run; neither reaches 0.85. 40
 decipherment of the time, so these are key tests, not new readings; no file of them is in the repository, and the
 target's figures and class are unchanged.
 
+## Table addendum of 1 Dec 2026: 4^ 0 = non (decision by Daniel Bourdeau, 1 Dec 2026)
+
+- **What was added.** The pair 4^ 0 = non, proposed by Brice Dudout after his run on 401 c. 177r lines 1-16 and
+  supported 2 of 2 on Andrew Beling's held-out portion (401 c. 177r line 17 - 177v, rule fixed before; previous
+  section). It is in `table_addendum_2026-12-01.json`. The frozen round-3 table (`nucci_round3/table_r3_frozen.json`)
+  and every hashed file are unchanged. The other four proposals (16^, 2^, 6^ 5, 82^) were not supported and are not
+  added.
+- **The table in force for the unfrozen outputs is now `table_r3_frozen.json` plus `table_addendum_2026-12-01.json`.**
+  `scripts/make_texts.py` and `scripts/word_counts.py` load the addendum on top of the frozen table (the pair is tried
+  before single symbols, as 4^ 5 = per is). The registered tests, `r3_decode.py` and the frozen decodes keep the
+  round-3 table alone.
+- **Regenerated and recounted.** The pair does not occur in the five pages transcribed here (4^ stands 58 times, never
+  followed by 0), so `decryption/`, `ciphertext/`, `validation.tsv`, `word_counts.tsv` and `word_counts.txt` came out
+  identical apart from the header line of the decryption files naming the addendum. Word counts before: 459 of 787
+  (0.583; 154/233, 142/232, 129/233, 34/89); after: the same. 413 c. 625v: 39 of 96 slots, unchanged. Class unchanged
+  (read in part). The pair matters for 401 cc. 177-178, whose files are not in the repository.
+- Credit: Brice Dudout (key corrected: proposed the value); Andrew Beling (held-out test that supported it).
+
 ## Remaining gaps
 
-- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); the 29 Nov 2026 tests on 401 c. 177 (section "Tests on 401 cc. 177-178 and 427 c. 38") support 4^ 0 = non (2 of 2) and leave 16^, 2^, 6^ 5 and 82^ unsettled; none is in the table
+- dot-above signs 5^ 7^ 2^ 9^ 14^ 18^ 34^ 80^ 81^ 82^ (15 places on 413 c. 625v, more on the paired pages) - blocker: open-codes; no settled value from the build pages (5^ looks like q-words on 130r, unproven); the 29 Nov 2026 tests on 401 c. 177 (section "Tests on 401 cc. 177-178 and 427 c. 38") support 4^ 0 = non (2 of 2; added to the table as an addendum on 1 Dec 2026, no occurrence on the pages here) and leave 16^, 2^, 6^ 5 and 82^ unsettled; none of these four is in the table
 - 413 c. 625v L03 end to L04, L05 "de nod per oino", L07 "udie pe per per" - blocker: open-codes; unread stretches around unknown signs and unsettled figures
 - 413 c. 625v unsettled figures [3/8] L02, [0/00][8/9] L03, [?2] L04, [3/7] and [7/3] L05, [4/15] L04 - blocker: illegible; both helpers and the settling helper left them open, the reviewer could not settle [4/15] either
 - words of the paired pages the table does not give (328 of 787) - blocker: open-codes; rarer homophones and dotted signs without a value; the sense is in the decipherments of the time
