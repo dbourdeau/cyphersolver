@@ -383,8 +383,8 @@ three are read here, so the entry leaves the catalogue.
   (Ford 4:115; 257 with a cross under the middle figure, which by the printed rule doubles the penultimate letter: son
   -> soon, so son written with a 7) and frame 0188 ("very soon", 257 unmarked) noted as an anomaly of unproven cause.
   Checked here (1 Dec 2026), files only: `beling/key/` gives the same values; `../jqa/code_table.tsv` has 251 "u
-  (universally)", grade M, and 257 "soon", grade C. **Not applied**: a change to the JQA table is the maintainer's
-  decision (see Checks not made).
+  (universally)", grade M, and 257 "soon", grade C. **Applied 1 Dec 2026** (decision by Daniel Bourdeau, 1 Dec 2026;
+  section "JQA codes 251 and 257 applied" below).
 - **The 27 Oct digits.** He sent `morris1813_transcription.txt` with all the rereads of `beling/frame39/frame0039_rereads.md`
   applied (none blind; L20 keeps 652.655.657.654, frame 55 has 652.658.657.654). Filed as
   `beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, verbatim; the 27 Oct file is left as it is, since
@@ -407,6 +407,26 @@ in the table (a slot inference); it fits here (democratic).
 - The mechanical decode of frame 0039 shown on the page is the first one, of 27 October, made with the rebuilt Adams
   table; the letter decodes use the code sheet file.
 - The mark example on the page corrected: dispose with one stroke, then -it-ion (140 = it).
+
+## JQA codes 251 and 257 applied (1 Dec 2026)
+
+Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal above. `../jqa/code_table.tsv` now has **251 = son**
+and **257 = speci**, both grade H from the M97 roll 13 code sheet (Beling's transcription, `beling/key/`), and the two
+rows are also in `../jqa/overrides.tsv` so that `consolidate.py` keeps them. The table is not hash-frozen, so it was
+edited in place; `consolidate.py` was not re-run, because on today's sources it does not reproduce the committed table
+exactly (five unrelated rows change spelling). The NARA frames (M97 roll 13 1056-1057, M35 roll 3 0198) were **not
+seen**: catalog.archives.gov was refused by this session's network proxy (403); the values rest on Beling's reading of
+the sheet and on the fits listed above.
+
+`morris1813_decryption.txt` was regenerated with `decode.py`, this time from
+`beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, the digits the reading rests on (Daniel Bourdeau asked
+on #200 that the decryption match the reading); `morris1813_transcription.txt` (27 Oct) is kept unchanged, and
+`decode.py` now writes its input file into the header. Groups with a table value: 506 of 554 (0.913, 27 Oct digits, old
+table) -> 514 of 557 (0.923). With the 27 Oct digits the new table also gives 506 of 554. Morris 1351/1357 now decode
+ie-fer-son (Jefferson), [904]-i-son (Madison) and "as son as" (soon, by the doubling hook) where the old file had soon.
+Word counts are unchanged: `word_share.py` prints the same figures before and after (the letter readings use the key
+sheet file, which already had 251 son and 257 speci), and frame 0039's reading was not changed (350 words, 10 holes):
+all thirteen texts 2,609 words, 62 holes, 0.976. Class unchanged. Credit: Andrew Beling (key correction, PR #200).
 
 ## Independent verification by Brice Dudout (PR #570, 14 Nov 2026)
 
@@ -625,12 +645,11 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 
 These are not gaps in the reading (12 Nov 2026):
 
-- JQA table codes 251 and 257 (`../jqa/code_table.tsv` u / soon; Andrew Beling's proposal of 2 Nov 2026: 251 = son,
-  257 = speci, "soon" at JQA frames 0103 and 0188 an anomaly; added 1 Dec 2026): the M97 roll 13 frame 1056-1057 entries
-  and M35 roll 3 frame 0198 are not checked on the images, and the change to the JQA table is the maintainer's
-  decision; after it, `morris1813_decryption.txt` can be regenerated from
-  `beling/frame39/frame0039_transcription_updated_2026-11-01.txt`. The letter readings use the key sheet file (251 son,
-  257 speci), so they do not depend on it.
+- JQA table codes 251 and 257 (Andrew Beling's proposal of 2 Nov 2026: 251 = son, 257 = speci, "soon" at JQA frames
+  0103 and 0188 an anomaly): applied to `../jqa/code_table.tsv` on 1 Dec 2026 by decision of Daniel Bourdeau, and
+  `morris1813_decryption.txt` regenerated from the 1 Nov digits; but the M97 roll 13 frame 1056-1057 entries and M35
+  roll 3 frame 0198 are still not seen on the images by the project (catalog.archives.gov refused by the session's
+  proxy, 1 Dec 2026).
 
 - Frames 0036-0038 and 0050-0057 are further coded copies of the letter of 4 January 1814 and its proposal, whose text
   is known from the clear copies (section 1). Their numerals are not in the repository (working numerals for 0050 and
