@@ -1,7 +1,8 @@
 """Adapter for docs/_replay.py: key.tsv (Narváez's table) applied to the two transcriptions, against the ```marked
 blocks of the two reading files. Each two-digit pair is a unit; the writer divides the runs into words ("|"), so words
-are counted over cipher words. In the reading, {x/y} (the signs give x, read y) becomes the marked emendation [y], and
-{x} (the key gives x, sense uncertain) becomes [x]. The overstruck pair "0?" has no key value (an open unit)."""
+are counted over cipher words. In the reading, {x/y} and {+x/y} (the signs give x, read y; {+..} a one-digit slip counted
+read under the README rule since 1 Dec 2026) become the marked emendation [y], and {x} (the key gives x, sense
+uncertain; none left since 1 Dec 2026) becomes [x]. The overstruck pair "0?" has no key value (an open unit)."""
 import os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
