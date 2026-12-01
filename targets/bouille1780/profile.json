@@ -81,7 +81,7 @@
     ],
     "summary": "Numerical syllabary/nomenclator of about 850 numbers, homophones, code names for islands",
     "symbol_kind": "digits",
-    "distinct_symbols": 390,
+    "distinct_symbols": 182,
     "diacritics": {
       "used": false
     },
@@ -158,6 +158,15 @@
       ],
       "what": "Write-up: K8 group-by-group decryption of both passages and the postscript opening written to decryption.txt (re-applied from targets/grassebouille1779/key.tsv, SHA-256 checked), postscript reading and English translation written, page docs/bouille1780.html. Own page by Daniel Bourdeau's decision of 1 Dec 2026, cross-linked with the other targets of the code of 25 April 1778.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Claims review of the page by a separate reader: folio split corrected (157 + 206 = 363, not 166 + 197), K8 misfits listed in full, Guichen request and 'se compromettre' wording, transcription credit to AI agents run by Brice Dudout, distinct_symbols remeasured (182 distinct groups in cipher.txt + ps_f59v.txt).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -199,7 +208,7 @@
         "who": "dudout",
         "role": "verification",
         "date": "2026-11-23",
-        "note": "passages of C8 A 79 ff.58v-59v transcribed; K8 validated on them; postscript of 11 Apr 1780 decoded"
+        "note": "downloaded the ANOM images and set the rules of the check (protocol hashed before any computation, key K8 frozen by its SHA-256, one measurement); AI agents run by him transcribed the passages of C8 A 79 ff.58v-59v, measured K8 on them (pass) and decoded the postscript of 11 Apr 1780; no person checked the transcription"
       }
     ],
     "provenance": "mixed",
@@ -213,7 +222,7 @@
         "translation": "translation.md",
         "language": "fr",
         "state": "read",
-        "summary": "Two cipher passages of Bouillé's letter to the minister of the Navy: Guichen refused him three ships to take St Kitts with the 2,000 men already embarked, his squadron being short of water, and Bouillé writes that 'nous avons manqué un coup superbe qui pouvoit terminer la guerre'; Guichen's instructions forbid him to risk the fleet or keep any island.",
+        "summary": "Two cipher passages of Bouillé's letter to the minister of the Navy: Guichen refused him three ships, and the 2,000 men already embarked, to take St Kitts, his squadron being short of water, and Bouillé writes that 'nous avons manqué un coup superbe qui pouvoit terminer la guerre'; Guichen's instructions forbid him to compromise himself or keep any island.",
         "reading_review": {
           "grade": "A",
           "by": "Claude Opus 5.5 (write-up agent)",
