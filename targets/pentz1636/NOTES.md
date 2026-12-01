@@ -228,6 +228,19 @@ record.
 - **Date note (unverified, the contributor's).** The leaf may date to Feb 1644 rather than c.1629-30 (Bricka & Fridericia
   vol. V, letter 381; another citation gives vol. 2, no. 214, p. 234). Not checked here; the date stays "c.1629-30, uncertain".
 
+## Second Glückstadt reading and the verso (comment of 13 Nov 2026)
+
+[Contributor's report, not checked here.] On 13 Nov 2026, after PR #522 was merged, Malcolm McBratney reported on the
+thread (https://github.com/dbourdeau/cyphersolver/pull/522, comment of 13 Nov 2026, 11:34 UTC) a second reading of the
+Glückstadt letter, made blind to the earlier transcription and frozen and stamped 13 Nov 2026 10:40 GMT, with the
+tables unchanged: image 2 (recto) 27/68 = 39.71 %, and the verso (image 3, held out) 19/51 = 37.25 %; 0 of 5,000
+shuffled keys reach either, at both seeds. Both are under the contributor's 65 % line and are not filed as readings.
+The same comment gives the 28 = o withdrawal and the Feb 1644 date note recorded in the section above (later filed as
+`CORRECTION_2026-11-14_figure28.md`, PR #558). The second reading's files (transcription, freeze, stamp) are not in
+this folder; the contributor offered to send them as a PR. Note that `CORRECTION_2026-11-14_figure28.md` says the b193
+re-read of the three figures was not blind to the suspicion; whether the 10:40 reading is b193 or a separate reader is
+not stated. No figure of record changes.
+
 ## Archival key sheet (25 Nov 2026)
 
 Files in `keysheet_260610_150/` (`SOURCE.md`, `sheet150_transcription.tsv`, `COMPARISON.tsv`, `COMPARISON.md`, `crops.tsv`, `make_crops.py`; crop images not filed, re-cut from the archive's image). Linked by Malcolm McBratney with Claude, 25 Nov 2026. Tags: [sourced] [measured] [derived] [unverified].
@@ -255,7 +268,7 @@ other names on the sheet, Prizmic's paper, prior art for the sheet.
 - Codes: Vienna 168 (3x), 226 (2x), 85 and 165 (names: see the code-names line below); Glückstadt 182, 220 (2x), 232, 260 (2x), 280 (2x), 730, 767 - blocker: open-codes; no code list found. Vienna 64, 63, 12 (2x), 11, 8 and 9 are not codes: the chancery sheet (unit 260610, image 150) gives them as index numbers (62 63 64 table 1, 13 12 11 table 2, 8 9 10 table 3), as key v3 of documents 3-4 reads them (edited at the merge of PR #974, 27 Nov 2026). The Vienna count of record still lists them as codes until the separately counted key-v3 pass is made.
 - Glückstadt letter, the three figures once suspected as 28 = o (andwzrt, bekzme, anherkzmen): withdrawn as 18 with a hooked 1 (PR #558); a blind, shuffled digit-crop test is still to do - blocker: not-attempted; the frozen transcription and its counts are unchanged.
 - Glückstadt letter date (c.1629-30, or Feb 1644 by the contributor's unverified note) - blocker: not-attempted; Bricka & Fridericia vol. V letter 381 and vol. 2 no. 214 not checked.
-- Glückstadt verso (image 3) - blocker: not-attempted; the letter runs on there and is not transcribed.
+- Glückstadt verso (image 3) - blocker: not-attempted; the letter runs on there and is not transcribed in this folder. The contributor reported a held-out reading of it (19/51 = 37.25 %, comment of 13 Nov 2026) whose files are not filed; ask for them or transcribe it here.
 - Second, blind transcription of both letters (including Vienna line 4 figure 8, 25 or 15, wowen / wolen, seen on the image at integration, and code 165) - blocker: not-attempted; one reader each, neither blind.
 - Vienna clear text - blocker: not-attempted; transcribed only next to the cipher runs.
 - Ny kgl. Saml. Fol. 616c, Fridericia's Bremen Nr. 29, 30 a, TKUA Kejseren 14 - blocker: needs-physical-access; may hold copies or decipherments.
