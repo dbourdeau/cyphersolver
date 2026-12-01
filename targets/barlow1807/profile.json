@@ -195,6 +195,15 @@
    "kind": "verification",
    "what": "Existing text files registered in outcome.texts for the clear letter of 15 June 1807 (jun15): transcription_15jun1807.txt, decryption_15jun1807.txt (states that there is no cipher) and reading_15jun1807.md. No new transcription or reading was made.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Harumi-Matsuba (issue #253, comment after close; his repository commit 9f8722f): the 75 places where his and this folder's transcriptions differ (77 questions) judged on crops of the Cleveland images by Claude Sonnet and OpenAI Codex, blind to the source of each value, with 80 sampled shared numbers and 10 planted errors (caught 10/10 by both). Both readers support his transcription at 24 places, this folder's at 20, disagree at 30, read something else at 3 (recounted here from data/image_check_wainut.tsv). He applied the 14 one-to-one places on this folder's side (mostly writer's slips; his per-token share 96.3% -> 96.2%, per word 92.4% -> 91.4%); 4 numbers only this folder has were confirmed by both readers but not yet put in. The 101 reading differences sorted by script: 20 transcription, 15 key, 39 spelling/division/choice, 15 words only here, 12 clear text. AI readers only; not checked here, and nothing applied to this folder's transcription.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -236,7 +245,7 @@
    {
     "who": "harumi-matsuba",
     "role": "verification",
-    "note": "a separate transcription, key and reading of the letter of 12 Feb 1807, made without sight of this one, recorded beside it in matsuba/ (issue #253); reproduces the result and adds a reading of p03 and of the holes of p08 and p18; 101 differences in the reading and 21 of 79 shared key signs differ, not judged",
+    "note": "a separate transcription, key and reading of the letter of 12 Feb 1807, made without sight of this one, recorded beside it in matsuba/ (issue #253); reproduces the result and adds a reading of p03 and of the holes of p08 and p18; 101 differences in the reading and 21 of 79 shared key signs differ, not judged; on 10 Nov 2026 he judged the 75 transcription differences on the images with two blind AI readers (24 for his, 20 for this folder's, 30 split, 3 neither; commit 9f8722f)",
     "date": "2026-11-08"
    }
   ],
@@ -312,6 +321,11 @@
     "item": "Prior art",
     "blocker": "not-attempted",
     "detail": "The Dropmore (Grenville) papers and the India Office records were not searched; a clear copy may exist."
+   },
+   {
+    "item": "24 places where Harumi-Matsuba's image check supports his transcription against this folder's",
+    "blocker": "not-attempted",
+    "detail": "two AI readers, 10 Nov 2026 (matsuba/data/image_check_wainut.tsv); not applied or rechecked here"
    }
   ]
  }

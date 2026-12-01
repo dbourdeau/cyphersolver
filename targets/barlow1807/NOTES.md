@@ -2,7 +2,7 @@
 
 Status: in progress. Not yet written up: no site page or README row. Read in part, with escalation steps still open (see Remaining gaps and Escalation). The status below is the contributor's.
 
-Next step (integration review, 24 Nov 2026; no page written): five gaps are still `not-attempted` and workable from the online images and files here. Build the corrected key (80 = c, 99 = b, 58 = m) and re-decode, compare word by word with the independent reading in `matsuba/` (issue #253) to settle the image 8 and image 18 holes and the doubtful words, test the null rule (10, 11, 12, 20, 21, 22) over every place, and search the HMC Dropmore volumes (Internet Archive / HathiTrust full text) and the India Office calendars for the letter; then recount the share and give each remaining gap an outside blocker.
+Next step (integration review, 24 Nov 2026; no page written): five gaps are still `not-attempted` and workable from the online images and files here. Build the corrected key (80 = c, 99 = b, 58 = m) and re-decode, compare word by word with the independent reading in `matsuba/` (issue #253) to settle the image 8 and image 18 holes and the doubtful words, check the 24 places where the contributor's image check of 10 Nov 2026 sides with his transcription (`matsuba/data/image_check_wainut.tsv`; recorded 1 Dec 2026), test the null rule (10, 11, 12, 20, 21, 22) over every place, and search the HMC Dropmore volumes (Internet Archive / HathiTrust full text) and the India Office calendars for the letter; then recount the share and give each remaining gap an outside blocker.
 
 Status: read in part (3 Nov 2026). 1192 of 1379 words of the letter to Grenville read with no letter changed (86.4%).
 The letter to Tierney is in clear.
@@ -168,6 +168,7 @@ One line per unread piece (mirrors `outcome.gaps` in profile.json); details in t
 - Key errors at signs 80, 99, 58 - blocker: too-short; no unseen cipher text left to test a corrected key.
 - Nulls 10, 11, 12, 20, 21, 22 - blocker: not-attempted; one stated rule, not proved everywhere.
 - Blind reading beyond images 8, 16 and 19 - blocker: not-attempted.
+- The 24 places where Harumi-Matsuba's image check (two AI readers, 10 Nov 2026) supports his transcription against this folder's - blocker: not-attempted; listed in `matsuba/data/image_check_wainut.tsv`, not yet applied or rechecked here.
 - Prior art - blocker: not-attempted; Dropmore and India Office papers not searched.
 
 ## Gap details
@@ -230,6 +231,42 @@ What it says of itself (`matsuba/docs/COMPARISON.en.md`, `matsuba/docs/METHOD.en
 What it adds: a reading of p03 (this folder's "in effect not read"; uncertain words remain), readings of the words left as holes on p08 and p18 (or secret enemies, state [?might] be employed, facility of accomplishing), and a key set with the whole text in view (80 = c and 99 = b, which this folder lists as errors in its frozen key, and 58 = m). What this folder has and it lacks: the letter to Tierney in clear, the held-out test of a frozen key, and the blind reading of three pages.
 
 Where they disagree: 101 places in the reading (`matsuba/docs/comparison_reading.tsv`: 52 marked uncertain only here, 8 only there, 41 mixed; different words include elements / limits, privileges / prejudices, consecrated / inscribed, concerns / interests, purity / piety). They are recorded as disagreements and **not judged**. The project recounted the shared key signs from the two key files, letters only: of 79 signs carrying a letter in both, 58 agree and 21 differ (his count is 59 and 20; the signs where one key has a null or a code are left out). The project did not check the reading, the controls or the agreement figures.
+
+### The two transcriptions judged on the images by the contributor (10 Nov 2026, issue #253 after close)
+
+Harumi-Matsuba, comment of 10 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/253 (his repository commit 9f8722f, `docs/COMPARISON.en.md`
+"Image check", `data/image_check_wainut.tsv`) [contributor's report; the counts below were recounted here from his table,
+the judgments themselves not checked]:
+
+- The 75 places where the two transcriptions differ (77 questions; one-to-one stretches split into single numbers) were
+  cropped from the Cleveland images and put to Claude Sonnet and OpenAI Codex (gpt-6-astra, reasoning effort high), not told
+  which value came from which transcription and given no plaintext or key. 80 questions sampled from numbers both share and
+  10 planted look-alike errors were mixed in: planted errors caught 10/10 by both; sample 79/80 (Sonnet), 78/80 (Codex). A
+  side counts as supported only where both readers chose it.
+- Result (recounted here from `matsuba/data/image_check_wainut.tsv`, column `image_supports`): his transcription 24, this
+  folder's (WAINUT's) 20, readers disagree 30, both read something else 3; 77 in all.
+- The 14 one-to-one places on WAINUT's side are corrected in his `data/tr1.txt` (14 rows marked `applied`; 14 changed lines
+  between the two copies). Most are the writer's own slips (75 for 78 in *support*, 56 for 66 in *sentiment*), so no word of
+  his reading changes, but these tokens now count as not fitting: 96.2% per token (was 96.3%), 91.4% per word (was 92.4%);
+  controls unchanged at 0/1000.
+- Five numbers only WAINUT has are catchwords (first word of the next page at the foot), which he had left out, and one is
+  the dotted 75 on p17, which he treats as cancelled: differences of treatment. Four numbers only WAINUT has were also found
+  by both readers (37 on p07, 99 on p08, 10 on p16, 00 on p19); not yet put into his transcription, as they change the word
+  division.
+- The 101 reading differences sorted by cause by script (`matsuba/docs/comparison_reading_cause.tsv`, not checked by hand;
+  counts recounted here): transcription difference 20, key difference 15 (his tokens read with WAINUT's key give WAINUT's
+  word), spelling, division, ? marks or choice of word 39, words only WAINUT has 15, clear text 12. The key and reading
+  ones cannot be settled on the images and he has not judged them.
+- No human has checked the images; the judgments are by two AI readers.
+
+For this folder: the 24 places where both AI readers side with his transcription are candidate misreadings in this
+folder's transcription. They have not been applied here: `trans_final/` and the frozen key stay as they are, and the
+counts at the top of these notes are unchanged.
+
+Files: `matsuba/` refreshed from his repository at commit 9f8722f on 1 Dec 2026 (`README.en.md`, `data/tr1.txt`,
+`docs/COMPARISON.en.md`, `docs/OPEN.en.md`, `docs/open_tokens.tsv` replaced; `data/image_check_wainut.tsv` and
+`docs/comparison_reading_cause.tsv` added; the other files and the LICENSE are unchanged at that commit). The 9ee34ba copy of `tr1.txt` is in
+this repository's history.
 
 ## Files
 
