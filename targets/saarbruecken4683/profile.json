@@ -206,6 +206,12 @@
    "kind": "verification",
    "what": "Integration review of PR #1008 (AI agent, for the maintainers): outcome method changed from 'key recovered based on adjacent plaintext' to 'read from existing decipherment' and first_break set to false, since both texts have a decipherment of the time (interlinear on fol. 290; fol. 293 copies the glossed letter fol. 279r-281r); the key rebuild is kept as the work added. Counts of reading_290.md recounted: 246 sure of 285; target share on sure words (246 + 56) / (285 + 80) = 302/365 = 0.827. Reading reviews recorded for both texts. Images not seen.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Integration of the last commit of PR #1008 (0d96dd5d, blind shape plate), decision by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau: outcome kept as reclassified at the 28 Nov integration (read from existing decipherment; first_break false, the decipherment of the time being the first break; the method 'key recovered based on adjacent plaintext' removed). The plate's recount taken in: fol. 290 248 certain of 284 (read_share 0.863 -> 0.873), fraction_read 0.827 -> 0.835 (arithmetic checked; images not seen). No contributors.json change: lasaar is already on main.",
+   "result": "worked"
   }
  ],
  "outcome": {

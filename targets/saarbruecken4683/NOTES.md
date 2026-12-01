@@ -60,3 +60,11 @@ No prior key, decipherment or edition of the Hague letter found. The text of the
 
 ## Conditions of the images
 Photographs supplied free of charge by the Landesarchiv Saarland on 26 Nov 2026 (Dr David Schnur), with permission to publish them online with the credit line above. Analysis with an AI assistant was not raised with the archive. None is committed.
+
+## Integration of the last commit of PR #1008 (1 Dec 2026)
+Decision by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau. The first three commits of the PR and the reclassification promised at the merge are on `main` since 28 Nov 2026 (integration commit 7579c048). The fourth commit (0d96dd5d, the blind shape plate) was put on top of it; the profile conflict was resolved by keeping `main`'s outcome and reading reviews and taking the plate's counts.
+- Outcome method: **read from existing decipherment**, as promised on 27 Nov 2026. `first_break` is false: the first break is the decipherment of the time (interlinear on fol. 290r-v; for fol. 293, the gloss of its original fol. 279r-281r). The method "key recovered based on adjacent plaintext" is gone from the outcome; the key rebuild of systems A and H is recorded as the work added (`contribution`: transcription, key recovered).
+- Counts after the plate (contributor's recount, arithmetic checked): fol. 290r-v 248 certain of 284 (`read_share` 0.863 -> 0.873); `fraction_read` (246 + 56) / (285 + 80) = 0.827 -> (248 + 56) / (284 + 80) = 0.835. Fol. 293 unchanged (56 of 80). Class unchanged: read in part. Status unchanged: no write-up.
+- `contributors.json`: no change needed; the `lasaar` entry is already on `main`.
+- The reading review of fol. 290 (28 Nov 2026) was made on the count of 246 of 285; the plate changes six words, not the sense, so it stands.
+- Not checked: the plate's crops and controls against the images (not online).
