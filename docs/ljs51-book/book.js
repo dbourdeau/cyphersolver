@@ -1061,7 +1061,13 @@ function foldAll() {
 }
 $('fwd').onclick = forward; $('back').onclick = backward;
 // ---- which book: the chooser in the header, and the book's own title and credit ----------------------
-const keepParams = u => { for (const k of ['room', 'embed', 'desk']) if (params.has(k)) u.searchParams.set(k, params.get(k)); return u; };
+// the room, and a guided tour in progress (tour.js), travel with every change of book
+let tourOpen = null;
+const keepParams = u => {
+  for (const k of ['room', 'embed', 'desk', 'tour', 'stop', 'play']) if (params.has(k)) u.searchParams.set(k, params.get(k));
+  if (tourOpen !== null) u.searchParams.set('open', tourOpen);
+  return u;
+};
 const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href)).href;
 {
   const here = $(VOY ? 'pickVoynich' : BOOK === 'ljs51' ? 'pickLjs51' : '');
@@ -1610,6 +1616,14 @@ Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(asyn
   addCatalogue({ list, button, current: BOOK, quiet: !MOGILA || SULTANHASAN,
     onShelf: id => !!shelf?.books.some(b => b.userData.entry.id === id && b.visible),
     fetchFromShelf, open: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); } });
+  // guided tours: a stop opens its book at its first figure, from the shelf if it stands there
+  const { addTours } = await import('./tour.js');
+  addTours({ button: $('toursBtn'), list, params, current: BOOK, go: (id, tour, stop) => {
+    params.set('tour', tour); params.set('stop', String(stop));
+    tourOpen = id === 'ljs51' || id === 'voynich' ? null : 2;
+    if (shelf?.books.some(b => b.userData.entry.id === id && b.visible) && id !== BOOK) fetchFromShelf(id);
+    else { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); }
+  } });
 }).catch(error => console.error(error));
 
 // opening to start at (?open=N: N leaves already turned)
