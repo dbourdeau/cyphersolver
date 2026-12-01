@@ -24,7 +24,7 @@
 0235R heavy, 0236R heavy, 0237R(top 974?), 0238L(bottom), 0239L/R, 0240L/R
 0256(single, mid/lower), 0257L/R, 0258L(mid)
 0268R(lower), 0269L(lower)
-0282R(top, letter of 13 Oct 1798), 0283L/R (to Maj Gen Pinckney - possibly different code: 522, 500, 207...), 0286R (decoded 'points in cypher' copy), 0287L(notes)/R heavy, 0288L/R heavy, 0289L/R heavy, 0290L/R
+0282R(top, letter of 13 Oct 1798), 0283L/R (to Maj Gen Pinckney, 13 Oct 1798; in the Mountflorence code of targets/mountflorence1801, filed there 1 Dec 2026, issue #1038), 0286R (decoded 'points in cypher' copy), 0287L(notes)/R heavy, 0288L/R heavy, 0289L/R heavy, 0290L/R
 0291L heavy, 0292R (points to Buys, coded), 0293L(bleed), 0295R, 0296L(top), 0297R(bottom), 0298L/R, 0299L
 0300L, 0301L(notes)/R heavy (Pinckney extracts), 0302R heavy (Buys note encoded), 0305R heavy, 0306L/R heavy, 0307L(bleed), 0308L(top)/R(bottom)
 0309L/R, 0311L, 0312L(margin note), 0314R heavy, 0315L/R heavy, 0316L heavy, 0316R (deciphered copy No.38, 6 Apr 1798 - plaintext), 0317L(top)/R(top, dateline numbers)
