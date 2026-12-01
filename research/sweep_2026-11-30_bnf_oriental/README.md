@@ -59,14 +59,17 @@ these fonds.
   **with no letter values**, i.e. lettrist sign inventories, not a key. Its siblings Arabe 2676 and 2657 were not
   opened.
 - **Arabe 6134**, "Recueil d'alphabets cryptographiques, recueillis à Zanzibar, par M. de Vienne, consul de France"
-  (19th c., digitised; not opened). The most interesting key lead: East-African cipher alphabets, and possibly keys
-  for the Zanzibar telegrams already among the leads.
+  (18th-c. hands per the notice; Gallica btv1b10031475k, microfilm, 55 views). **Opened in full by the main session.**
+  The volume holds about 45 alphabets, one per page, each headed "qalam <name> ʿalā tartīb abjad" (f. 6: *qalam
+  al-barāwī*, the script of Barawa/Brava on the Somali coast), with each invented sign written over its Arabic
+  letter: substitution keys with their values, some of them numeral alphabets. There is no ciphertext in it. It
+  reads nothing in the repository: the only Zanzibar lead (1613, Mackinnon papers) is English commercial telegraph
+  code. Kept in `key_leads.json` for any Swahili-coast Arabic-script cipher that turns up.
 - Arabe 4651 (calques of Samaritan, Hebrew, Greek and "cabalistic and hermetic" alphabets with Arabic explanations),
   two "Recueil d'alphabets magiques", and a "Pièces … alphabets magiques" lot (talismanic).
 
 ## What is left
 
-- Open Arabe 6134 (the Zanzibar alphabets) and compare it with the Zanzibar leads in `research/leads.json`.
 - Page through Arabe 6805 in full (both arks) for worked examples of the alphabets. Most likely there are none.
 - Blochet's catalogue of the Arabic *nouvelles acquisitions* (Arabe 4666–6753) and Vajda's index, in print: not
   grepped. Most of their notices are on Archives et manuscrits, which this sweep searched, but the printed index
