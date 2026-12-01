@@ -1,6 +1,6 @@
 # ostermann1737: A. I. Ostermann in the Empress's name to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (O.S.), GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247)
 
-Status: in progress. Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, 140 of 152 words read as sense (0.921) with the one-letter slips counted as holes, so the target is filed read in part. The page, ledgers, DECODE queue and catalogue edit are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done; the page and ledgers wait for the write-up).
+Status: in progress. Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, 144 of 152 words read as sense (0.947) since 1 Dec 2026 (140 of 152, 0.921, before four о-for-е slips were corrected as transcription errors on Daniel Bourdeau's decision, issue #1061), with the other one-letter slips counted as holes, so the target is filed read in part. The page, ledgers, DECODE queue and catalogue edit are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done; the page and ledgers wait for the write-up).
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic): Claude Fable 5.2 the solver session, Claude Opus 5.5 the strict judge and the assembly of this folder.
 
@@ -98,7 +98,7 @@ The judge's 10 E (one-letter slips), none emended:
 
 The judge scored "писа" (l.8) and "происходи[...]ъ" (l.16) as sense; the reading counts both as holes (below).
 
-Read share by words, the README read bar (`reading.md`) [measured with `research/reading_audit/v10_relabel.measure_text`]: 152 words; holes are the 9 one-letter slip words, marked `(?)` (the 10 judged slips less хъъ, which joins которы into one word), and 3 words with a letter not in the cipher (писа[л], разведыъа[ть], происходи[т]ъ). **Read share 140/152 = 0.921**; 149/152 = 0.980 if the slips were counted as read. The slip rule of README Conventions applies only to a surviving period key, and this key is rebuilt, so the slips are holes. The text builds coherent sentences throughout, so it is **read in part**. Word division in `reading.md` is today's (prepositions split off, line-end breaks joined); the count on the clerk's own gaps was not made.
+Read share by words, the README read bar (`reading.md`) [measured with `research/reading_audit/v10_relabel.measure_text`]: 152 words; holes are the 9 one-letter slip words, marked `(?)` (the 10 judged slips less хъъ, which joins которы into one word), and 3 words with a letter not in the cipher (писа[л], разведыъа[ть], происходи[т]ъ). **Read share 140/152 = 0.921** (24 Nov 2026); 149/152 = 0.980 if the slips were counted as read. **Since 1 Dec 2026: 144/152 = 0.947** (four о-for-е slips corrected as transcription errors; see the section on the blind shape check), still under the 95% bar. The slip rule of README Conventions applies only to a surviving period key, and this key is rebuilt, so the slips are holes. The text builds coherent sentences throughout, so it is **read in part**. Word division in `reading.md` is today's (prepositions split off, line-end breaks joined); the count on the clerk's own gaps was not made.
 
 Shuffle control (`shuffle_out.txt`) [measured]:
 
@@ -161,7 +161,7 @@ Checked by a model session for the project (an AI agent, not a person) on the pu
 ## Remaining gaps
 
 - Better image - blocker: needs-physical-access; only a 713x1020 re-encoded thumbnail was read; the Commons original (HTTP 429) and the archive's PNG (unreachable) were not obtained. A full image from GAAO would settle the doubtful sign pairs and the slips.
-- The о/е slips, 6 of the 10 (подтворждаютца, порсицкимъ, случао, имоешъ twice, порсицкои) - blocker: illegible; S03 (three minims, о) and S04 (two minims, е) are hard to tell apart at this resolution; a misreading here or a key-cell confusion by the clerk; not emended.
+- The о/е slips, 2 of the 10 (подтворждаютца l.2, порсицкимъ l.3) - blocker: illegible; S03 (three minims, о) and S04 (two minims, е) are hard to tell apart at this resolution; a blind human check (28 Nov 2026) saw е at both, the project's check (24 Nov 2026) a clear three-minim sign at both, on the same 714 x 1021 image; not emended (decision by Daniel Bourdeau, 1 Dec 2026). The other four о/е places (случае, имеешъ twice, персицкои) were corrected as transcription errors on 1 Dec 2026.
 - The other 4 slips (которыхъъ, сосланось, разведыъа, констянтинополя) - blocker: illegible; one sign each to be re-read on a better image.
 - Flourishes and marks at line ends: above the line at the ends of lines 8 ({sup. flourish}) and 15 ({sup. y}), and the flourish after line 10 - blocker: illegible; transcribed as marks, not decoded; the sense wants писа[л] and разведыва[ть] (the line 15 mark may be S08 = т written above the line).
 - One illegible sign in line 16 (происходи[...]ъ, т by sense) - blocker: illegible; a blot on the thumbnail.
@@ -256,3 +256,18 @@ Source: one of five plates, each showing only the framed sign and reference shap
 - Result: the six 'о for е' slips (подтвержд... l.2, спе... l.3, случае l.6, имеешъ l.6 and l.13, перс... l.7) are **е** on the page, not о; all six signs were judged the same way. So these look like transcription errors (the S03/S04 minim count), not encipherer's slips, and the six words would read without any fault (+6 words of about 152 by our count; the issue says about 144).
 - Caution: the Wikimedia Commons image used is only 714 x 1021, so the signs are 10-15 px; no 'blurred' remark was made.
 - Open for the maintainers: whether to re-transcribe S03/S04 on those six signs and re-run the frozen decode (the frozen decode was not re-run). The target has no page yet.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061).** Only the four о-for-е places that the project's own look did not
+contest are taken: случае (l.6), имеешъ (l.6), персицкои (l.7) and имеешъ (l.13) are read with е, as transcription
+errors (S03 written for S04 here, not the clerk's slip). The two places where the check of PR #935 saw a clear
+three-minim sign on the same thumbnail, подтв-о-рждаютца (l.2) and сп-о-рсицкимъ (l.3), stay as doubts and holes.
+Applied by Claude (AI agent) for Daniel Bourdeau:
+- `transcription_corrections_2026-12-01.tsv`: the four signs (line, group, sign, S03 -> S04), a layer over the frozen
+  `TRANSCRIPTION.tsv`, which is not edited; `DECODE.txt` and the judge are frozen and not re-run (with the four signs
+  as S04 the key gives е there, S04 = е in `KEY.tsv`).
+- `reading.md`: the four words without their `(?)` mark and with е; the reading now departs from `DECODE.txt` at those
+  four letters only, as its header says.
+- Recount with `research/reading_audit/v10_relabel.measure_text` on `reading.md`: **144 of 152 words (0.947)**, before
+  140 of 152 (0.921); holes now 5 one-letter slip words (подтворждаютца, порсицкимъ, которыхъъ, сосланось,
+  констянтинополя) and 3 words with a supplied letter. Still under the 95% bar: **read in part**, no class change.
+  The strict judge by letters would be 764/770 if re-scored with the four signs; it is not re-run.

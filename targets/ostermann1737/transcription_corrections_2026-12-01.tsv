@@ -1,0 +1,11 @@
+# Correction layer of 1 Dec 2026 over the frozen TRANSCRIPTION.tsv (which is not edited). Decision by Daniel Bourdeau,
+# 1 Dec 2026 (issue #1061): Brice Dudout's blind human shape check of 28 Nov 2026 (plate with 3 hidden controls, all
+# passed; Commons image 714 x 1021) judged all six o-for-e places to be S04 (two minims, е) on the page. Only the four
+# places below are taken. The two others, подтв-о-рждаютца (l.2) and сп-о-рсицкимъ (l.3), stay as doubts: the project's
+# check of PR #935 saw a clear three-minim sign (S03) there on the same image (NOTES, "Three minims").
+# group and sign are 1-based, counted on the line in TRANSCRIPTION.tsv with "|" as group separator.
+line	group	sign	frame_tx	corrected	group_tx	decoded	reading
+6	3	6	S03	S04	S11 S17 S19 S14 S07 S03	случао	случае
+6	5	3	S03	S04	S09 S15 S03 S04 S23 S16 S26 S06 S03	имоешъ	имеешъ
+7	2	2	S03	S04	S02 S03 S05 S11 S09 S24 S01 S03 S09	порсицкои	персицкои
+13	6	3	S03	S04	S09 S15 S03 S04 S23 S16 S33 S26	имоешъ	имеешъ
