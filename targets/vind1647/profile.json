@@ -173,6 +173,12 @@
    ],
    "what": "Record only, made at 02:30 UTC after the cold review and after the key was set: the solver on the whole frozen text with Latin, Danish, German and Dutch models (seed 2, 12 restarts; work/scripts/whole_text.sh, work/runs/whole_text.txt). The Danish run gives readable Danish. It did not choose the language.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Reading review by Brice Dudout (review on PR #1036, 30 Nov 2026, assisted by Claude): own implementation of the twelve pairs gives decryption.txt on all 12 lines; transcription compared with the Rigsarkivet image on lines 1-4 and 9-12; read as sentences, 17th-century Danish; grade B. Recorded in profile.json at the integration (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 1 Dec 2026), with Daniel Bourdeau's credit as pointer accepted and no lead entry. Class unchanged: read in part, 65 of 74 (0.878).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -244,6 +250,14 @@
     "language": "da",
     "state": "read in part",
     "read_share": 0.878,
+    "reading_review": {
+     "grade": "B",
+     "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
+     "date": "2026-12-01",
+     "reader_kind": "person assisted by model",
+     "independent": true,
+     "note": "Twelve reciprocal pairs re-implemented independently: all 12 lines decode letter for letter as decryption.txt. Transcription compared with the Rigsarkivet image 48691601 on lines 1-4 and 9-12; doubtful signs (line 1 sign 2, line 11 sign 2, line 12 sign 1) are where NOTES puts them and are counted as holes. Reads as 17th-c. Danish consistent with the clear heading and Latin close. B: single AI reader, post-solve re-readings, four slips read from sense; registered Latin test missed, language chosen after the plan (disclosed)."
+    },
     "floor_used": false,
     "cipher_words": 74,
     "holes": 9,

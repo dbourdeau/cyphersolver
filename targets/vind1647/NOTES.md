@@ -235,3 +235,21 @@ not be run on 26 Nov 2026: the da-modern corpus fetch from gutenberg.org returne
 - Danish printed sources and the Vind family papers, for an edition or the puzzle.
 - The viewer link (only the image API URL was fetched).
 - Whether the leaf's year is 1647 or a slip for another year; 1647 rests on Vind's dates.
+
+## Integration of PR #1036 (1 Dec 2026)
+
+Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau.
+- **Reading review.** Brice Dudout's review on the PR (30 Nov 2026, assisted by Claude: his own implementation of the twelve
+  pairs gives `decryption.txt` on all 12 lines; transcription compared with the image on lines 1-4 and 9-12; read as
+  sentences; grade B) is recorded as the reviewer's `reading_review` on `outcome.texts[0]`, with his wording.
+- **Credit.** Daniel Bourdeau's credit as `pointer` (the line 84 mention in `targets/biermann1675/keyhunt.md`) is accepted as
+  written. The leaf needs no lead entry: it is written up directly as a contributed target.
+- **Class.** Unchanged: read in part, 65 of 74 cipher words (0.878), key recovered from ciphertext-only.
+- **Validation.** `docs/_validate.py vind1647` was run again on 1 Dec 2026: the da-modern corpus fetch from gutenberg.org
+  still returns HTTP 503 (`pg2143.txt`), so the key has no validation verdict yet. To be run when Gutenberg answers.
+- **Image for the page.** The Rigsarkivet image (`api.rigsarkivet.dk/ao/v1/images/48691601`, 4704 x 3436) was fetched on
+  1 Dec 2026 and the right-hand leaf cropped for the write-up (`docs/vind1647_leaf.jpg`, `docs/vind1647_lead.jpg`), as other
+  pages do with Arkivalieronline images (christianv1673, quemnovit1627, sehested1657). It was not used to re-read any sign.
+- **Write-up.** Page `docs/vind1647.html`, manifest, README row, findings, SOLVED_CATALOGUE no. 435, SOLVED_RANKING row,
+  key web node, reveal of lines 1-4. Not on DECODE, so no DECODE queue entry. The claims review by a separate reader is
+  still owed.
