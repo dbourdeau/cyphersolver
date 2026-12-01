@@ -52344,7 +52344,7 @@
    "language": "French",
    "region": "France",
    "period": "1589-1598",
-   "shelfmark": "BnF Manuscrits, fr. 3373, fr. 3086",
+   "shelfmark": "BnF Manuscrits, fr. 3575, fr. 3586",
    "folio_note": "fr. 3086 no. 57 (f. 118, 22 Nov 1597, with a second letter no. 58; OCR heading 5086, Gallica has fr. 3086) and fr. 3373 no. 29 (f. 43, 14 Jun 1598); fr. 3373 no. 36 (f. 56) is a \"Chiffre\" (key)",
    "cls": "A",
    "status": "SHELFMARK CORRECTION (audit 16 Nov 2026): BnF fr. 3586 (Anc. 9075) no. 57; fr. 3575 (Anc. 9064) nos. 29, 36. fr. 3086 (Charles V letters of grace) and fr. 3373 (Bellievre 1587) hold none of it (OCR 5/3 swap in the hundreds). 22 Nov 1597 Pezenas letter = fr. 3586 no. 57; 14 June 1598 Pezenas letter = fr. 3575 no. 29; the key \"36 Chiffre\" = fr. 3575 no. 36. No decipherment noted. Gallica: fr. 3575 btv1b90605406; fr. 3586 none. Printed catalogue entry (Omont/Delisle printed Catalogue general des manuscrits francais, Ancien fonds (1868-1895; archive.org cataloguemanfran / p1cataloguegnr volumes, OCR)) lists these pieces as \"avec chiffre\" / \"en chiffre\" with no decipherment noted; where the catalogue says \"avec chiffre et dechiffrement\" a decipherment is attached and the piece is not counted here. Not viewed.",
@@ -52398,10 +52398,10 @@
      "edition": "No printed edition of Ventadour's letters to Montmorency was found; the notices give no printed reference.",
      "literature": "Lasry's GL.htm decipherment of f. 56r is the only work found on these leaves; no web search beyond the cryptiana lists."
     },
-    "key_check": "Lasry's reconstructed key for fr. 3575 f. 56r (43 letter codes) comes from the same volume, probably the same correspondent: f. 56 follows Ventadour's letter of 16 Oct 1595 to Montmorency. It is the obvious key to try on the runs of no. 29 and on fr. 3586 no. 57. Not tested here.",
-    "key_held": "Lasry's key for fr. 3575 f. 56r (GL.htm, 43 letter codes), published as a decipherment; not tested on f. 43r or fr. 3586 no. 57.",
+    "key_check": "Lasry's reconstructed key for fr. 3575 f. 56r (two homophones per letter, a-z = 18-39 and 40-61) comes from the same volume. It is not the system of the two runs of no. 29 (f. 43r): they mix letters (r, g, d, s, n, i, j, a, v, b) with one-digit (3, 4, 6) and two-digit figures (17, 20, 40, 43, 49-58), while Lasry's key has no letters, no one-digit codes and no 17, and the 18-61 numbers read through it give scattered letters, no words (Brice Dudout, issue #1123, 30 Nov 2026, Gallica btv1b90605406 view 89; noted 1 Dec 2026 on Daniel Bourdeau's decision). Different system; about 35 signs, too short to break. fr. 3586 no. 57 not seen.",
+    "key_held": "Lasry's key for fr. 3575 f. 56r (GL.htm, 43 letter codes), published as a decipherment; does not fit the f. 43r runs (different system, see key_check); not tested on fr. 3586 no. 57 (not online).",
     "duplicates": "known.py found no catalogue entry or target for these pieces. The f. 56r decipherment is Lasry's GL.htm item 'Francais 3575 - f56r', not yet in the repo ledgers.",
-    "closed": "The longest cipher piece in the lead (fr. 3575 f. 56r) has been deciphered by Lasry, and what is left is two short runs in a clear letter (f. 43r) plus one unseen letter (fr. 3586 no. 57), probably in the same Ventadour cipher: read in part, with the remainder a likely key application.",
+    "closed": "f. 56r (fr. 3575 no. 36) is deciphered by Lasry (GL.htm); the two short runs of no. 29 (f. 43r) are a different system (letters and figures mixed, about 35 signs), too short to break (Brice Dudout, issue #1123, 30 Nov 2026; noted 1 Dec 2026); fr. 3586 no. 57 (22 Nov 1597) is not online. Read in part.",
     "date": "2026-11-16",
     "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
     "verdict": "partly_read"

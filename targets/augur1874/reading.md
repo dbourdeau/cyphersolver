@@ -17,15 +17,17 @@ In clear after the cipher: Am I correct, please reply.
 
 ## Telegram 29, to Lt. Gen. Sheridan, Chicago, 12 January 1874 (indicator "Dresden", 7 columns x 7 rows)
 
-I have just received this following dispatch from [nun =? Governor] Davis with request to forward:
-"[scatter =? President] Grant, [faint]: as I anticipate unauthorized persons may attempt to [table =? take]
-possession of the state [novel =? capitol] buildings, I request [fussy]" -- it, as he has no cypher to [self] that
-secure.
+I have just received this following dispatch from [nun =? Governor] Davis with request to forward it, as he has no
+cypher: "To [scatter =? President] Grant, [faint]: As I anticipate unauthorized persons may attempt to take possession
+of the state [novel =? capitol] buildings, I request [fussy] to [self] that secure."
 
 Fillers: Houston Nueces Cheyenne.
 
-Open: nun, scatter, faint, table, novel, fussy, self (7 code words; no list of the Department's arbitraries is
-known). "to to" before "self" is as the route gives it.
+Open: nun, scatter, faint, novel, fussy, self (6 code words; no list of the Department's arbitraries is known).
+Route and "take" of 1 Dec 2026 (decision by Daniel Bourdeau, issue #1123, after Brice Dudout): the route of 30 and 45
+(1 down, 7 up, 4 down, 6 up, 2 down, 5 up, 3 down) replaces the route of 29 Oct 2026 (1 down, 7 up, 6 up, 2 down, 5 up,
+4 down, 3 down), which put "it as he has no Cypher to" after "fussy" and left "to to self"; and the scan reads "take",
+not "table", so it is plain text, not a code word.
 
 ## Telegram 30, to Maj. G. B. Russell, Austin, 12 January 1874 (no indicator, 7 columns x 5 rows)
 

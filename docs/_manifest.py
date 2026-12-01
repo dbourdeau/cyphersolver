@@ -2875,7 +2875,7 @@ PAGES = [
          rights='Telegram: Alexandre Pillon&rsquo;s private collection (crops of the scan and the transcription published with his permission)'),
     dict(slug='augur1874', label='Augur&rsquo;s Texas cipher telegrams 1874', year='1874', y=1874.03, place='San Antonio &rarr; Sheridan', st='partial', stt='read in part',
          title='Augur&rsquo;s cipher telegrams, Texas, 1874',
-         blurb='Four Army telegrams of January 1874, copied as scrambled English words into the letter-book of General Augur, commanding the Department of Texas, with no decipherment. They are a word route transposition with indicator words; the column routes were recovered here from the words alone with a word-pair model of English. They follow the Davis&ndash;Coke crisis in Austin day by day; seven code words in one telegram stay open.',
+         blurb='Four Army telegrams of January 1874, copied as scrambled English words into the letter-book of General Augur, commanding the Department of Texas, with no decipherment. They are a word route transposition with indicator words; the column routes were recovered here from the words alone with a word-pair model of English. They follow the Davis&ndash;Coke crisis in Austin day by day; six code words in one telegram stay open.',
          quote='&ldquo;I decline to act without orders from the President, who by law is made judge as to when United States troops are to interfere in the troubles of a State&rdquo;',
          rights='Newberry Library, Chicago, via Newberry Digital Collections'),
     dict(slug='meiji1874', footer_date='November 2026', label='Meiji Army telegrams 1874', year='1874', y=1874.85, place='Tokyo, Nagasaki &rarr; garrisons, Yamagata', st='partial', stt='read in part',
