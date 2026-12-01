@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
 <title>A. Fuentes D. to Pablo González, Monterrey, 13 June [1914] — read it further</title>
-<meta name="description" content="A cipher read in part (84.6%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (92.3%), with its open gaps and instructions for an AI agent to take it further.">
 <link rel="stylesheet" href="style.css?v=18cbf6a4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -42,15 +42,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 84.6% · key from adjacent plaintext &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 92.3% · key from adjacent plaintext &middot; partial</p>
   <h1>A. Fuentes D. to Pablo Gonz&aacute;lez, Monterrey, 13 June [1914]</h1>
-  <p class="sub">A pencil note of Gen. Pablo Gonz&aacute;lez&rsquo;s chief of staff with four coded runs in Clave Extra 3, a two-figure table. The key, built from another sheet of the same papers and frozen before this one was decrypted (by the contributor&rsquo;s record), reads all 13 coded words, 11 from the figures as written. A proposed scale of pay from private to colonel; read in part (84.6%).</p>
+  <p class="sub">A pencil note of Gen. Pablo Gonz&aacute;lez&rsquo;s chief of staff with four coded runs in Clave Extra 3, a two-figure table. The key, built from another sheet of the same papers and frozen before this one was decrypted (by the contributor&rsquo;s record), reads all 13 coded words, 12 from the figures as written. A proposed scale of pay from private to colonel; read in part (92.3%).</p>
   <dl class="facts">
     <dt>Date</dt><dd>1914</dd>
-    <dt>Read now</dt><dd>84.6% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>92.3% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="fuentes1914.html">fuentes1914.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuentes1914" rel="noopener">targets/fuentes1914</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan ×2</span><span class="gap">too short to break</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">too short to break</span><span class="gap">hard to read on the scan</span></dd>
   </dl>
 </section>
 
@@ -69,20 +69,19 @@ THE READING
   Write-up:   https://dbourdeau.github.io/cyphersolver/fuentes1914.html (read it first: how the text was read, the key, the reading)
   Date:       1914
   Outcome:    key from adjacent plaintext · partial
-  Read now:   84.6% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   92.3% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuentes1914 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [illegible: needs a new source] F04 g11, the first figure of "establece{i/r}" - blocker: illegible. Hidden where the pencil loop crosses the line; read 12 as it shows, the sense needs 42.
-  2. [too-short: needs a new source] F02 g10, "{g/e}l" - blocker: too-short. The sheet shows 24 (g) where the sense needs 26 (e); it is a single occurrence, so a slip of the writer or a misread cannot be told apart.
-  3. [illegible: needs a new source] F01 g2 (second figure of the second group of "haberes") - blocker: illegible. Open at the top, 0 or 9; the transcription keeps 20 (a) because "haberes" needs it (the integration check saw 20 and 29 as both possible on the scan). The word stays counted as verbatim, as the contributor counted it; the doubt is recorded here.
+  1. [too-short: needs a new source] F02 g10, "{g/e}l" - blocker: too-short. The sheet shows 24 (g) where the sense needs 26 (e); it is a single occurrence, so a slip of the writer or a misread cannot be told apart.
+  2. [illegible: needs a new source] F01 g2 (second figure of the second group of "haberes") - blocker: illegible. Open at the top, 0 or 9; the transcription keeps 20 (a) because "haberes" needs it (the integration check saw 20 and 29 as both possible on the scan). The word stays counted as verbatim, as the contributor counted it; the doubt is recorded here.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: every cipher item the catalogue entry names was opened: LXVIII-1.2.56.1 and 2.75.1 (1913, other systems, not read), 7.890.1 (`targets/gonzalez1913`), 14.1943.1 (`targets/murguia1914`), 17.2435.1 (`targets/fuentes1914`), 23.3165.1 (`targets/carranza1914`), and the cover note 23.3148.1 ("Clave alpha-32"; no key on the scan); 8.957.1-2 returned 404 on the image route.
   [x] known-keys: Clave Extra 3 from 14.1943.1 (same fondo, same year) reads every coded run.
   [x] print: web searches on 12 and 13 Nov 2026 (no edition or decipherment found); Narváez 2019 and 2025 and *Con Carranza* not read (see Prior art).
   [x] key-rebuild: every group on the sheet has a value in the frozen key; 25 f, 39 ll and 53 z, filled from the table layout, read here.
-  [x] retry: the two groups with a repair re-read on enlarged crops and by the reviewer; the figures stay as read.
+  [x] retry: the two groups with a repair re-read on enlarged crops and by the reviewer; the figures stay as read. F04 g11 settled as 42 by the blind human shape check (28 Nov 2026), applied 1 Dec 2026.
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -122,8 +121,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> F04 g11, the first figure of "establece{i/r}" - blocker: illegible. Hidden where the pencil loop crosses the line; read 12 as it shows, the sense needs 42.</li><li><span class="gap">too short to break</span> F02 g10, "{g/e}l" - blocker: too-short. The sheet shows 24 (g) where the sense needs 26 (e); it is a single occurrence, so a slip of the writer or a misread cannot be told apart.</li><li><span class="gap">hard to read on the scan</span> F01 g2 (second figure of the second group of "haberes") - blocker: illegible. Open at the top, 0 or 9; the transcription keeps 20 (a) because "haberes" needs it (the integration check saw 20 and 29 as both possible on the scan). The word stays counted as verbatim, as the contributor counted it; the doubt is recorded here.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> every cipher item the catalogue entry names was opened: LXVIII-1.2.56.1 and 2.75.1 (1913, other systems, not read), 7.890.1 (`targets/gonzalez1913`), 14.1943.1 (`targets/murguia1914`), 17.2435.1 (`targets/fuentes1914`), 23.3165.1 (`targets/carranza1914`), and the cover note 23.3148.1 ("Clave alpha-32"; no key on the scan); 8.957.1-2 returned 404 on the image route.</li><li>&#9745; <b>known-keys</b> Clave Extra 3 from 14.1943.1 (same fondo, same year) reads every coded run.</li><li>&#9745; <b>print</b> web searches on 12 and 13 Nov 2026 (no edition or decipherment found); Narváez 2019 and 2025 and *Con Carranza* not read (see Prior art).</li><li>&#9745; <b>key-rebuild</b> every group on the sheet has a value in the frozen key; 25 f, 39 ll and 53 z, filled from the table layout, read here.</li><li>&#9745; <b>retry</b> the two groups with a repair re-read on enlarged crops and by the reviewer; the figures stay as read.</li></ul>
+<ul class="gaplist"><li><span class="gap">too short to break</span> F02 g10, "{g/e}l" - blocker: too-short. The sheet shows 24 (g) where the sense needs 26 (e); it is a single occurrence, so a slip of the writer or a misread cannot be told apart.</li><li><span class="gap">hard to read on the scan</span> F01 g2 (second figure of the second group of "haberes") - blocker: illegible. Open at the top, 0 or 9; the transcription keeps 20 (a) because "haberes" needs it (the integration check saw 20 and 29 as both possible on the scan). The word stays counted as verbatim, as the contributor counted it; the doubt is recorded here.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> every cipher item the catalogue entry names was opened: LXVIII-1.2.56.1 and 2.75.1 (1913, other systems, not read), 7.890.1 (`targets/gonzalez1913`), 14.1943.1 (`targets/murguia1914`), 17.2435.1 (`targets/fuentes1914`), 23.3165.1 (`targets/carranza1914`), and the cover note 23.3148.1 ("Clave alpha-32"; no key on the scan); 8.957.1-2 returned 404 on the image route.</li><li>&#9745; <b>known-keys</b> Clave Extra 3 from 14.1943.1 (same fondo, same year) reads every coded run.</li><li>&#9745; <b>print</b> web searches on 12 and 13 Nov 2026 (no edition or decipherment found); Narváez 2019 and 2025 and *Con Carranza* not read (see Prior art).</li><li>&#9745; <b>key-rebuild</b> every group on the sheet has a value in the frozen key; 25 f, 39 ll and 53 z, filled from the table layout, read here.</li><li>&#9745; <b>retry</b> the two groups with a repair re-read on enlarged crops and by the reviewer; the figures stay as read. F04 g11 settled as 42 by the blind human shape check (28 Nov 2026), applied 1 Dec 2026.</li></ul>
 
 
 <h2>Send a result</h2>
