@@ -219,6 +219,67 @@ export async function addShelf({ world, camera, element, current, active, onTake
     });
   });
 
+  // ---- catalogue cards (modelled rooms only) -----------------------------------------------------------
+  // The Ẓāhirīya is the mausoleum of Baybars: nothing of ours is put up in it but a plain paper card in each bay
+  // that holds lent books, hung on the spine of one of the room's own volumes below them, as a librarian marks a
+  // shelf. No name, no colour, no movement; a card is left out wherever it would touch anything.
+  const cards = [];
+  if (!layout && lib) {
+    const near = new THREE.Vector3(), here = new THREE.Vector3();
+    for (const bay of bays) {
+      const inBay = books.filter(m => m.userData.bay === bay.index);
+      if (!inBay.length) continue;
+      const lowest = inBay.reduce((a, m) => m.userData.home.y < a.userData.home.y ? m : a);
+      const lent = new Set(books.map(m => m.userData.slot));
+      // the room's own volume just below the lowest lent book, in the same pile
+      let host = null, best = Infinity;
+      for (const sl of lib.slots) {
+        if (lent.has(sl) || removedSlots.has(sl) || sl.wrapped) continue;
+        sl.matrix.decompose(here, q, sc);
+        const dy = lowest.userData.home.y - here.y;
+        near.copy(here).setY(0);
+        const flat = near.distanceTo(lowest.userData.home.clone().setY(0));
+        if (dy > .05 && dy < 1.2 && flat < .35 && dy < best) { best = dy; host = sl; }
+      }
+      if (!host) continue;
+      const years = inBay.flatMap(m => (String(m.userData.entry.date).match(/\b(1[0-9]{3})\b/g) || []).map(Number));
+      const open = inBay.filter(m => m.userData.entry.kind === 'unsolved').length;
+      const lines = [open === inBay.length ? 'Lent for reading · not yet deciphered' : 'Lent for reading',
+        years.length ? `${Math.min(...years)}–${Math.max(...years)}` : `${inBay.length} books`];
+      const c = document.createElement('canvas'); c.width = 384; c.height = 96;
+      const g = c.getContext('2d');
+      g.fillStyle = '#e9e1cf'; g.fillRect(0, 0, 384, 96);
+      g.fillStyle = '#2a2219'; g.textAlign = 'center';
+      g.font = 'italic 30px "Palatino Linotype", Palatino, Georgia, serif'; g.fillText(lines[0], 192, 40);
+      g.font = '28px "Palatino Linotype", Palatino, Georgia, serif'; g.fillText(lines[1], 192, 78);
+      const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace;
+      const w = Math.min(.62, host.w * .8), h = w / 4;
+      const card = new THREE.Mesh(new THREE.BoxGeometry(w, h, .004),
+        new THREE.MeshStandardMaterial({ map, roughness: .95, color: 0xd8d0be }));
+      host.matrix.decompose(card.position, card.quaternion, sc);
+      card.position.addScaledVector(new THREE.Vector3(0, 0, 1).applyQuaternion(card.quaternion), host.d / 2 + .035);   // clear of its boards (d + .035) and spine strap
+      card.updateMatrixWorld(true);
+      // leave it out if it would pass into the glass, the case or another volume
+      const box = obbOf(card.matrixWorld, new THREE.Box3(new THREE.Vector3(-w / 2, -h / 2, -.002), new THREE.Vector3(w / 2, h / 2, .002)));
+      let clear = true;
+      for (const mesh of lib.instanced()) {
+        if (!clear) break;
+        if (!mesh.geometry.boundingBox) mesh.geometry.computeBoundingBox();
+        const m4 = new THREE.Matrix4();
+        for (let i = 0; i < mesh.count && clear; i++) {
+          mesh.getMatrixAt(i, m4); if (Math.abs(m4.determinant()) < 1e-12) continue;
+          m4.premultiply(mesh.matrixWorld);
+          if (penetration(box, obbOf(m4, mesh.geometry.boundingBox), .001)) clear = false;
+        }
+      }
+      world.traverse(o => { if (clear && o.isMesh && !o.isInstancedMesh && o.material?.transparent) {
+        if (!o.geometry.boundingBox) o.geometry.computeBoundingBox();
+        if (penetration(box, obbOf(o.matrixWorld, o.geometry.boundingBox), .001)) clear = false; } });   // the glazing
+      if (!clear) continue;
+      card.name = 'catalogue card'; world.add(card); cards.push(card);
+    }
+  }
+
   // ---- pointing and picking ----------------------------------------------------------------------------
   const tip = document.createElement('div');
   Object.assign(tip.style, { position: 'fixed', pointerEvents: 'none', zIndex: 20, padding: '7px 10px', maxWidth: '300px',
@@ -332,7 +393,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
     return { position: target.clone().addScaledVector(facing, distance), target };
   }
   return {
-    take, viewpoint, books, bays,
+    take, viewpoint, books, bays, cards,
     update(now) {
       let changed = dirty; dirty = false;
       for (const m of books) {   // a pointed-at book slides partway out of its pile

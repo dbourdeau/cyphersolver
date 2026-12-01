@@ -553,7 +553,45 @@ def site_navigation(s, slug):
         return s.replace('<!-- site:nav -->', nav, 1)
     return re.sub(r'<header class="nav">.*?</header>|<nav class="nav">.*?</nav>', lambda m: nav, s, count=1, flags=re.S)
 
+def refresh_shelf():
+    """The reading room's shelf data follows the targets: each book's outcome is rewritten from its target's
+    profile.json (outcome.method and class) and its 'added' date from _dates.json, in books/index.json and the
+    book's config.json. Finished targets that could have a book (targets/_bookshelf/auto.py rules) but have none
+    are listed; making their page images stays a local step (auto.py, then build.py)."""
+    shelf = HERE / 'ljs51-book' / 'books'
+    try: idx = json.loads((shelf / 'index.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError): return
+    dates = json.loads((HERE / '_dates.json').read_text(encoding='utf-8')).get('pages', {}) if (HERE / '_dates.json').exists() else {}
+    changed = False
+    for b in idx:
+        slug = b.get('slug')
+        if not slug or b.get('kind') == 'unsolved': continue
+        try: oc = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8')).get('outcome') or {}
+        except (OSError, ValueError): oc = {}
+        method = oc.get('method')
+        new = dict(b)
+        if method in M.LABEL and method not in (M.NOT, M.NA):
+            label = M.LABEL[method]
+            by = re.search(r'\bby ([A-Z][^;:·]+?)\s*$', b.get('outcome') or '')   # keep a credit the book already gives
+            new['outcome'] = (label[:1].upper() + label[1:] + (' · deciphered in part' if oc.get('class') == 'read in part' else '')
+                              + (f' · by {by.group(1)}' if by else ''))
+        if dates.get(slug, {}).get('first'): new['added'] = dates[slug]['first']
+        if new != b:
+            changed = True
+            cfg = shelf / b['id'] / 'config.json'
+            if cfg.exists() and new.get('outcome') != b.get('outcome'):
+                c = json.loads(cfg.read_text(encoding='utf-8')); c['outcome'] = new['outcome']
+                cfg.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding='utf-8')
+            b.update(new)
+    if changed: (shelf / 'index.json').write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding='utf-8')
+    have = {b.get('slug') for b in idx}
+    want = [p['slug'] for p in PAGES if p['slug'] not in have and (HERE.parent / 'targets' / p['slug'] / 'profile.json').exists()
+            and (json.loads((HERE.parent / 'targets' / p['slug'] / 'profile.json').read_text(encoding='utf-8')).get('outcome') or {}).get('method') in
+            set(M.LABEL) - {M.NOT, M.NA}]
+    print(f'reading room: {len(idx)} books; {len(want)} finished write-ups without one (auto.py --n N adds those with three credited figures)')
+
 def build_library():
+    refresh_shelf()
     path = HERE / 'ljs51-book' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)

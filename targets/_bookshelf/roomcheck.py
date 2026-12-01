@@ -13,7 +13,7 @@ import argparse, json, os, sys
 from playwright.sync_api import sync_playwright
 
 MEASURE = r"""(eps)=>{
-  const T=__b.THREE, lent=__shelf.books.filter(b=>b.visible), mine=new Set(__shelf.books);
+  const T=__b.THREE, lent=[...__shelf.books.filter(b=>b.visible), ...(__shelf.cards||[])], mine=new Set([...__shelf.books, ...(__shelf.cards||[])]);
   const table=window.__tableBook||null;
   const m4=new T.Matrix4(), v=new T.Vector3(), c=new T.Vector3();
   function obb(matrix, box){
@@ -38,7 +38,7 @@ MEASURE = r"""(eps)=>{
     return A.ax.every((a,i)=>Math.abs(d.dot(a))<A.half[i]-shrink);
   }
   const boxes=lent.map(b=>{b.updateMatrixWorld(true); b.geometry.computeBoundingBox();
-    return {id:b.userData.entry.id, o:obb(b.matrixWorld,b.geometry.boundingBox), hits:[]};});
+    return {id:b.userData.entry?.id||b.name, o:obb(b.matrixWorld,b.geometry.boundingBox), hits:[]};});
   const skip=o=>{for(let p=o;p;p=p.parent){ if(mine.has(p)||p===table) return true; } return false;};
   __b.scene.updateMatrixWorld(true);
   __b.scene.traverse(o=>{
@@ -106,7 +106,7 @@ def main():
             pg.wait_for_timeout(6000)          # textures, the sharp scan and its carving
             res = pg.evaluate(MEASURE, a.eps)
             n = sum(1 for r in res if r['total'])
-            print(f'{room}: {len(res)} lent books, {n} overlapping')
+            print(f'{room}: {len(res)} lent books and cards, {n} overlapping')
             for r in res:
                 if r['total']:
                     print('  ', r['id'], r['half'], r['total'], json.dumps(r['hits'])[:a.width])
