@@ -1885,7 +1885,7 @@ PAGES = [
          rights='Images: CEHM-Carso, Fondo LXVIII-1 (manuscritos del General Pablo Gonz&aacute;lez), via visor.cehm.org.mx; transcription, key application and reading by WAINUT'),
     dict(slug='fuentes1914', label='Fuentes to Gonz&aacute;lez 1914', year='1914', y=1914.45, place='Monterrey &rarr; Pablo Gonz&aacute;lez', st='partial', stt='read in part',
          title='A. Fuentes D. to Pablo Gonz&aacute;lez, Monterrey, 13 June [1914]',
-         blurb='A pencil note of Gen. Pablo Gonz&aacute;lez&rsquo;s chief of staff with four coded runs in Clave Extra 3, a two-figure table. The key, built from another sheet of the same papers and frozen before this one was decrypted (by the contributor&rsquo;s record), reads all 13 coded words, 11 from the figures as written. A proposed scale of pay from private to colonel; read in part (84.6%).',
+         blurb='A pencil note of Gen. Pablo Gonz&aacute;lez&rsquo;s chief of staff with four coded runs in Clave Extra 3, a two-figure table. The key, built from another sheet of the same papers and frozen before this one was decrypted (by the contributor&rsquo;s record), reads all 13 coded words, 12 from the figures as written. A proposed scale of pay from private to colonel; read in part (92.3%).',
          quote='&ldquo;A fin de establecer uniformidad, se establezca la cuota siguiente: soldado un peso &hellip; Coronel ocho pesos&rdquo;',
          rights='Images: CEHM-Carso, Fondo LXVIII-1 (manuscritos del General Pablo Gonz&aacute;lez), via visor.cehm.org.mx; transcription, key application and reading by WAINUT'),
     dict(slug='loeschnen1816', label='Loeschner&rsquo;s cipher memorandum', year='1816', y=1816.5, place='Vienna', st='found', stt='not a cipher',
