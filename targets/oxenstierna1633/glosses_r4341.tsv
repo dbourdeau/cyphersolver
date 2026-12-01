@@ -1,6 +1,6 @@
 # Cipher groups and contemporary interlinear glosses transcribed from DECODE R4341 (Stockholm, 1/11 February 1635, signed JAS monogram),
 # page 2 glossed passage (only page 2 is present in the local scan crop; page 1 was not inspected here).
-# Used strictly to test whether R4341 shares the 1633 key of R4338-R4340. Result: 0 exact numeric overlaps and 5 direct concept-to-code contradictions.
+# Used strictly to test whether R4341 shares the 1633 key of R4338-R4340. Result: 0 exact numeric overlaps and 6 direct concept-to-code contradictions.
 # No DECODE image is included.
 doc	page_line	cipher_group	contemporary_gloss	r1633_same_code	r1633_same_concept	notes
 R4341	P2_L01	633	[unglossed]	-	-	"medh 633. p. 39. 3342."
@@ -14,7 +14,7 @@ R4341	P2_L03	1974	fiscus	-	-	F-band in 1635; in 1633 1917 is Holsten (H) and 208
 R4341	P2_L03	2206	Krigzmedell	-	-	G-band in 1635 (German Geldmittel)
 R4341	P2_L03	4117	slatt	-	-	Above 1633 range (~100-3841); German schlecht (S)
 R4341	P2_L04	2880	ingen	-	-	"ar 2880. 2653. till 991."
-R4341	P2_L04	2653	hoppning	-	-	H-band in 1635 (German Hoffnung); in 1633 hopp is 1905
+R4341	P2_L04	2653	hoppning	-	CONFLICT: 1905 (R4340 P3 l. 24)	H-band in 1635 (German Hoffnung); in 1633 hopp is 1905
 R4341	P2_L04	991	battring	-	-	B-band in 1635 (German Besserung)
 R4341	P2_L06	264	inthet	-	CONFLICT: ee. (R4340 P3 l. 14, 16)	"Han blifwer 264 ratt myket besokt"
 R4341	P2_L06	1394	Courtisera[t]	-	-	C-band in 1635; in 1633 C is 720-867
