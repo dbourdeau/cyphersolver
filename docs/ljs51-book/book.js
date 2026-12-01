@@ -1247,7 +1247,7 @@ function resetView() {
     if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
-  if(wide && !reference && !MOGILA)fly?.start();
+  if(wide && !reference && !MOGILA && DESKTOP)fly?.start();   // a touch screen has no keys to fly with
   $('setting').hidden=!wide;
   $('libraryView').textContent = wide ? 'Read book' : DESK ? 'Table view' : 'Library view';
 }
@@ -1640,6 +1640,11 @@ window.bookViewer = {
   repaint() { annotationVersion++; redraw = true; },
   onPick: null,
 };
+// phones: ⓘ opens the book and room details, More the room's buttons and the reading tools
+for (const [btn, box] of [['infoBtn', document.querySelector('header')], ['moreBtn', $('bar')]]) {
+  const b = $(btn); if (!b || !box) continue;
+  b.onclick = () => { const open = box.classList.toggle('open'); b.setAttribute('aria-expanded', String(open)); if (btn === 'moreBtn') b.textContent = open ? 'Less' : 'More'; };
+}
 dispatchEvent(new Event('book-ready'));
 // Deciphering at the table (reading.js): the write-up's texts beside the book, its key, and a key sheet on the table
 {

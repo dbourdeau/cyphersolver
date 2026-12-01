@@ -66,6 +66,31 @@
     clip-path:inset(50%); white-space:nowrap; border:0; }
   #translation-toggle[aria-pressed="true"] { color:#1d160d; background:var(--accent); border-color:var(--accent); }
   @media (max-width:640px){ .help{display:none} #labels{font-size:12px} button{padding:6px 8px} }
+  /* the bar: the page buttons first; the room's buttons wrap to a second line on narrow desktops */
+  #bar .row { flex-wrap:wrap; row-gap:8px; }
+  #bar .row input[type=range] { min-width:110px; }
+  #moreBtn, #infoBtn { display:none; }
+  /* phones and small tablets: a one-line title (the rest behind ⓘ), and a bar of the page buttons with the rest
+     behind More; no fly mode (it needs a keyboard), no keyboard hints */
+  @media (max-width:760px), (pointer:coarse) and (max-width:1024px) {
+    header { top:calc(8px + env(safe-area-inset-top)); left:8px; right:8px; padding:7px 10px; gap:8px; }
+    header .t { max-height:calc(100dvh - 210px); }
+    header .t > :not(h1):not(#infoBtn) { display:none; }
+    header.open .t > :not(h1):not(#infoBtn):not([hidden]) { display:block; }
+    header h1 { font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; }
+    header .t { display:flex; flex-wrap:wrap; align-items:center; gap:2px 8px; width:100%; }
+    header.open h1 { white-space:normal; }
+    #infoBtn { display:inline-block; padding:2px 9px; font-size:14px; pointer-events:auto; }
+    header .help { display:none; }
+    #bar { bottom:calc(8px + env(safe-area-inset-bottom)); padding:8px 10px; width:calc(100% - 16px); }
+    #labels { justify-content:center; margin-bottom:6px; } #labels em { display:none; }
+    #bar .row > .sec, #bar #toolrow { display:none; }
+    #bar.open .row > .sec:not([hidden]) { display:inline-block; }
+    #bar.open #toolrow { display:flex; }
+    #moreBtn { display:inline-block; }
+    #fly, #flyHints { display:none !important; }
+    button { padding:7px 10px; }
+  }
 </style>
 <script type="importmap">
 { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/" } }
@@ -75,6 +100,7 @@
 <div id="gothicViewport" hidden></div>
 <header>
   <div class="t">
+    <button id="infoBtn" type="button" aria-expanded="false" aria-label="About this book and room">ⓘ</button>
     <h1 id="bookTitle">Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)</h1>
     <nav class="sub" id="manuscripts" aria-label="Choose a manuscript">Read:
       <a id="pickLjs51" href="index.html">Ibn al-Durayhim, LJS 51</a> ·
@@ -110,17 +136,18 @@
     <input id="slider" type="range" min="0" max="112" step="1" value="0" dir="rtl" aria-label="Opening">
     <button id="back" title="Turn the right page back (→ key)">Back →</button>
     <button id="zout" class="ez" title="Zoom out" aria-label="Zoom out">&minus;</button>
-    <button id="translation-toggle" type="button" aria-label="English translation" aria-pressed="false"
+    <button id="translation-toggle" class="sec" type="button" aria-label="English translation" aria-pressed="false"
       aria-controls="translation-text" aria-describedby="translation-notice">English</button>
     <button id="zin" class="ez" title="Zoom in" aria-label="Zoom in">+</button>
-    <button id="unfold" hidden title="Unfold the folded sheet on this opening">Unfold</button>
-    <button id="shelfView" hidden title="Go to the shelf and choose a book">Shelf</button>
-    <button id="catalogueBtn" hidden title="Every book in the reading room: search, filter, take one down">Catalogue</button>
-    <button id="toursBtn" hidden title="Guided tours through the collection">Tours</button>
+    <button id="unfold" class="sec" hidden title="Unfold the folded sheet on this opening">Unfold</button>
+    <button id="shelfView" class="sec" hidden title="Go to the shelf and choose a book">Shelf</button>
+    <button id="catalogueBtn" class="sec" hidden title="Every book in the reading room: search, filter, take one down">Catalogue</button>
+    <button id="toursBtn" class="sec" hidden title="Guided tours through the collection">Tours</button>
     <button id="readingBtn" hidden title="The write-up's transcription and decryption beside the book, and its key">Reading</button>
-    <button id="libraryView">Library view</button>
-    <button id="fly" aria-pressed="false" title="Explore the library with WASD and mouse look">Fly around</button>
-    <button id="reset" title="Reset the camera">Reset</button>
+    <button id="libraryView" class="sec">Library view</button>
+    <button id="fly" class="sec" aria-pressed="false" title="Explore the library with WASD and mouse look">Fly around</button>
+    <button id="reset" class="sec" title="Reset the camera">Reset</button>
+    <button id="moreBtn" type="button" aria-expanded="false" aria-controls="bar">More</button>
   </div>
   <p id="room-load-status" role="status" hidden>Loading the Gothic library…</p>
   <p id="translation-notice" hidden>AI translations · Draft · May contain errors</p>

@@ -24,7 +24,8 @@ async function readWriteup(slug) {
     for (const d of (n.matches?.('details') ? [n] : n.querySelectorAll?.('details') || [])) {
       const pre = d.querySelector('pre'); if (!pre) continue;
       const kind = (d.querySelector('summary')?.textContent || 'Text').trim();
-      cur.parts.push({ kind, lines: pre.textContent.split('\n').filter(l => !/^\s*#/.test(l)) });
+      // the file's own notes (# comments, <!-- --> blocks) are left out: the text is what the reader sees
+      cur.parts.push({ kind, lines: pre.textContent.replace(/<!--[\s\S]*?-->/g, '').replace(/^\s*\n/, '').split('\n').filter(l => !/^\s*#/.test(l)) });
     }
   }
   const key = section('key');

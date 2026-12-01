@@ -333,10 +333,11 @@ export async function addShelf({ world, camera, element, current, active, onTake
     // the outcome in the site's own wording (outcome.method), and for the open catalogue items, that they are open
     line(e.kind === 'unsolved' ? `Not solved · open in the catalogue${e.catalogueId ? ` (no. ${e.catalogueId})` : ''}` : (e.outcome || ''),
       { color: e.kind === 'unsolved' ? '#c9a0a0' : '#b8c7a6', marginTop: '3px' });
-    line('Click to take it to the table', { color: '#d9a65a', marginTop: '3px' });
+    line(matchMedia('(pointer:coarse)').matches ? 'Tap again to take it to the table' : 'Click to take it to the table', { color: '#d9a65a', marginTop: '3px' });
     tip.style.display = 'block';
     const r = element.getBoundingClientRect();
-    tip.style.left = `${Math.min(x + 16, r.right - 310)}px`; tip.style.top = `${y + 18}px`;
+    tip.style.left = `${Math.max(8, Math.min(x + 16, r.right - Math.min(310, innerWidth - 16)))}px`; tip.style.top = `${Math.min(y + 18, innerHeight - 170)}px`;
+    tip.style.maxWidth = `${Math.min(300, innerWidth - 24)}px`;
   }
   element.addEventListener('pointermove', e => {
     if (document.pointerLockElement === element) return;
@@ -354,7 +355,9 @@ export async function addShelf({ world, camera, element, current, active, onTake
   element.addEventListener('pointerup', e => {
     if (!pressed) return;
     const { m, x, y } = pressed; pressed = null;
-    if (Math.hypot(e.clientX - x, e.clientY - y) < 8 && pick(e.clientX, e.clientY) === m) take(m.userData.entry.id);
+    if (Math.hypot(e.clientX - x, e.clientY - y) >= 8 || pick(e.clientX, e.clientY) !== m) return;
+    if (e.pointerType !== 'mouse' && hover !== m) { setHover(m, e.clientX, e.clientY); return; }   // touch: look first
+    take(m.userData.entry.id);
   }, true);
   // In mouse-look (pointer lock) the book under the centre of the screen is the one pointed at.
   document.addEventListener('mousedown', e => {
