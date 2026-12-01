@@ -9,7 +9,8 @@ the books. mgbounds.py reads book boundaries off these pictures.
 import argparse, json, os
 from playwright.sync_api import sync_playwright
 
-ROWS = {'upper': {'board': 2.28, 'top': 3.66, 'spines': -14.80}, 'lower': {'board': .895, 'top': 2.10, 'spines': -14.555}}
+ROWS = {'upper': {'board': 2.28, 'top': 3.66, 'spines': -14.80}, 'lower': {'board': .895, 'top': 2.10, 'spines': -14.555},
+        'third': {'board': -.53, 'top': .62, 'spines': -14.55}}
 ap = argparse.ArgumentParser()
 ap.add_argument('out'); ap.add_argument('--port', type=int, default=8981)
 ap.add_argument('--from_', type=float, default=-1.5); ap.add_argument('--to', type=float, default=4.5)

@@ -24,14 +24,17 @@ export async function addShelf({ world, camera, element, current, active, onTake
   const list = await fetch(index).then(r => r.ok ? r.json() : []).catch(() => []);
   const lib = world.userData.librarySlots;
   if (!list.length || !(lib || layout)) return null;
-  const entries = [...list.filter(e => e.kind !== 'unsolved'), ...list.filter(e => e.kind === 'unsolved')];
+  // shelf order: the first collection (finished targets, then the open catalogue items), then the books made from
+  // the other write-ups (auto: targets/_bookshelf/auto.py). A room with fewer places lends the first ones.
+  const first = list.filter(e => !e.auto);
+  const entries = [...first.filter(e => e.kind !== 'unsolved'), ...first.filter(e => e.kind === 'unsolved'), ...list.filter(e => e.auto)];
   const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
   let chosen, along, outward, centre, stand, removedSlots = new Set();
   const bays = [];      // the stretches of case that hold lent books: { centre, along, outward, stand }
   if (layout) {
     const l = layout(entries, current);
     ({ along, outward, centre, stand } = l);
-    chosen = l.slots.map(s => ({ s }));
+    chosen = entries.map(e => { const s = l.slots.find(x => x.id === e.id); return s ? { s } : null; });   // a book the room has no place for stays off the shelf
     bays.push({ centre, along, outward, stand, index: 0 });
   } else {
   // ---- choose the volumes to lend, bay by bay ---------------------------------------------------------
@@ -67,7 +70,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
     bay.centre = bay.cands.reduce((a, c) => a.add(c.p), new THREE.Vector3()).divideScalar(bay.cands.length);
     bay.stand = bay.centre.clone().addScaledVector(bay.outward, 9.5).add(new THREE.Vector3(0, .4, 0));
   }
-  const usable = bayList.filter(b => b.cands.length >= 4)
+  const usable = bayList.filter(b => b.cands.length >= 2)
     .sort((x, y) => x.centre.distanceTo(ANCHOR) - y.centre.distanceTo(ANCHOR));
   if (!usable.length) return null;
   // Lend only volumes that can be seen from in front of their bay: posts, rails and other piles hide some.
@@ -164,6 +167,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
     : new THREE.MeshStandardMaterial({ map, roughness: .96, metalness: 0 });
   async function assets(e) {
     const base = e.id === 'ljs51' ? '' : e.id === 'voynich' ? 'voynich/' : `books/${e.id}/`;
+    if (e.faces?.front) return { base, ...e.faces, rtl: e.id === 'ljs51' || e.direction === 'rtl' };   // listed in index.json
     const pages = await fetch(base + 'pages.json').then(r => r.json()).catch(() => null);
     if (!pages) return null;
     if (e.id === 'ljs51') return { base, spine: pages.at(-1).id, front: pages[0].id, back: pages.at(-2).id, rtl: true };
@@ -218,7 +222,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
   // ---- pointing and picking ----------------------------------------------------------------------------
   const tip = document.createElement('div');
   Object.assign(tip.style, { position: 'fixed', pointerEvents: 'none', zIndex: 20, padding: '7px 10px', maxWidth: '300px',
-    borderRadius: '7px', background: 'rgba(20,17,14,.9)', border: '1px solid rgba(239,230,212,.2)', color: '#efe6d4',
+    borderRadius: '7px', background: 'rgba(20,17,14,.92)', border: '1px solid rgba(239,230,212,.2)', color: '#efe6d4',
     font: '13px/1.35 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif', display: 'none' });
   document.body.append(tip);
   const veil = document.createElement('div');
@@ -246,12 +250,14 @@ export async function addShelf({ world, camera, element, current, active, onTake
     if (!m) { tip.style.display = 'none'; return; }
     const e = m.userData.entry;
     tip.replaceChildren();
-    const t = document.createElement('div'); t.style.fontWeight = '600'; t.textContent = e.title;
-    const d = document.createElement('div'); d.style.color = '#a99f8c';
-    d.textContent = [e.date, e.place, e.kind === 'unsolved' ? 'unsolved' : null].filter(Boolean).join(' · ');
-    const h = document.createElement('div'); h.style.color = '#d9a65a'; h.style.marginTop = '3px';
-    h.textContent = 'Click to take it to the table';
-    tip.append(t, d, h);
+    const line = (text, css) => { const el = document.createElement('div'); el.textContent = text; Object.assign(el.style, css); tip.append(el); };
+    line(e.title, { fontWeight: '600' });
+    line([e.date, e.place].filter(Boolean).join(' · '), { color: '#a99f8c' });
+    if (e.shelf) line(e.shelf, { color: '#8f8676', fontSize: '12px', fontStyle: 'italic' });
+    // the outcome in the site's own wording (outcome.method), and for the open catalogue items, that they are open
+    line(e.kind === 'unsolved' ? `Not solved · open in the catalogue${e.catalogueId ? ` (no. ${e.catalogueId})` : ''}` : (e.outcome || ''),
+      { color: e.kind === 'unsolved' ? '#c9a0a0' : '#b8c7a6', marginTop: '3px' });
+    line('Click to take it to the table', { color: '#d9a65a', marginTop: '3px' });
     tip.style.display = 'block';
     const r = element.getBoundingClientRect();
     tip.style.left = `${Math.min(x + 16, r.right - 310)}px`; tip.style.top = `${y + 18}px`;

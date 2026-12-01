@@ -1075,7 +1075,7 @@ if (EXT && !VOY) {
   document.title = `${config.title} in 3D`;
   $('bookTitle').textContent = config.title;
   const credit = $('bookCredit'); credit.textContent = '';
-  credit.append(`${config.kind === 'unsolved' ? 'Unsolved' : 'From the Cyphersolver write-up'} · images: ${config.credit}`);
+  credit.append(`${config.kind === 'unsolved' ? 'Not solved' : (config.outcome || 'From the Cyphersolver write-up')} · images: ${config.credit}`);
   if (config.slug || config.kind === 'unsolved') {
     const a = document.createElement('a');
     a.href = config.slug ? `../${config.slug}.html` : '../catalogue.html';

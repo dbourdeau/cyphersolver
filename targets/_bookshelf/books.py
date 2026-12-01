@@ -222,4 +222,11 @@ for b in SOLVED:
 for b in UNSOLVED:
     b['kind'] = 'unsolved'
     b['outcome'] = 'Unsolved — in the Cyphersolver catalogue (id %d)' % b['catalogueId']
-BOOKS = SOLVED + UNSOLVED
+# More finished targets, chosen and described by auto.py from their write-ups (figures, captions and credits as
+# published there); see auto_books.json.
+AUTO = []
+_auto = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'auto_books.json')
+if os.path.exists(_auto):
+    import json as _json
+    AUTO = [dict(b, kind='solved') for b in _json.load(open(_auto, encoding='utf8'))]
+BOOKS = SOLVED + AUTO + UNSOLVED

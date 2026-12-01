@@ -109,8 +109,11 @@ const SPINES = -14.70, MIDDLE = 1.28;   // the lower shelf's scanned spines stan
 // top's lip at 3.70, the board's top under them at y = 2.2-2.3 (its rounded front reads 2.13-2.16), spines at
 // OUTWARD·p = -14.80; the lower shelf's board top is at 0.89 (its lip runs
 // down to 0.64, behind the spines) and the books there reach 2.09, spines bulging to -14.56.
-const ROWS = [{ kind: 'solved', board: 2.28, room: 1.30, spines: -14.80, ceiling: 3.66 },
-  { kind: 'unsolved', board: .895, room: 1.16, spines: -14.555, ceiling: 2.10, full: true }];   // books there reach the board above
+// The three rows of the low case used for lent books, top down. The third (measured 30 Nov 2026 by horizontal rays:
+// its books stand from y = -0.63 to 0.62, spines at -14.51 to -14.59) is filled after the other two.
+const ROWS = [{ name: 'upper', board: 2.28, room: 1.30, spines: -14.80, ceiling: 3.66 },
+  { name: 'lower', board: .895, room: 1.16, spines: -14.555, ceiling: 2.10, full: true },   // books there reach the board above
+  { name: 'third', board: -.63, room: 1.2, spines: -14.51, ceiling: .62, full: true }];
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 
 // ---- the scanned books, one by one -------------------------------------------------------------------
@@ -118,10 +121,12 @@ const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.c
 // (targets/_bookshelf/mgshoot.py + mgbounds.py, 30 Nov 2026): the dark gaps between spines. The first and last
 // values of each row are the inner faces of the case's side posts.
 const BOUNDS = {
-  solved: [-1.265, -1.137, -0.991, -0.809, -0.627, -0.445, -0.274, -0.08, 0.157, 0.352, 0.528, 0.68, 0.886, 1.117,
+  upper: [-1.265, -1.137, -0.991, -0.809, -0.627, -0.445, -0.274, -0.08, 0.157, 0.352, 0.528, 0.68, 0.886, 1.117,
     1.366, 1.67, 1.883, 2.168, 2.448, 2.697, 2.971, 3.195, 3.335, 3.469, 3.615, 3.73, 3.839, 3.943, 4.107],
-  unsolved: [-1.259, -1.143, -0.931, -0.663, -0.499, -0.293, -0.086, 0.084, 0.181, 0.431, 0.607, 0.856, 1.05, 1.421,
+  lower: [-1.259, -1.143, -0.931, -0.663, -0.499, -0.293, -0.086, 0.084, 0.181, 0.431, 0.607, 0.856, 1.05, 1.421,
     1.646, 1.767, 1.992, 2.181, 2.393, 2.569, 2.794, 2.971, 3.171, 3.396, 3.657, 3.791, 3.87],
+  third: [-1.168, -0.918, -0.578, -0.347, -0.122, 0.133, 0.364, 0.631, 0.88, 1.123, 1.391, 1.634, 1.859, 2.071, 2.266,
+    2.484, 2.703, 2.928, 3.165, 3.42, 3.669, 3.815, 4.07],
 };
 
 // ---- carving the scanned books out where the lent ones stand ------------------------------------------
@@ -188,13 +193,21 @@ function liner(r) {
 export function mogilaShelfLayout(entries, current = null) {
   const turn = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(ALONG, new THREE.Vector3(0, 1, 0), OUTWARD));
   const slots = [], regions = [];
+  // The books in shelf order (finished targets first, then the open catalogue items) fill the rows top down,
+  // as many to a row as fit between its posts; any left over are reached from the Read list, not the shelf.
+  const GAP = .004, width = e => Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40)));
+  let next = 0;
   for (const row of ROWS) {
-    const books = entries.filter(e => (e.kind === 'unsolved') === (row.kind === 'unsolved'))
-      .map(e => ({ id: e.id, w: Math.min(.5, Math.max(.22, .18 + .0035 * (e.leaves || 40))),
+    const bounds = BOUNDS[row.name], inner = bounds.at(-1) - bounds[0];
+    let take = 0, sum = 0;
+    while (next + take < entries.length && sum + width(entries[next + take]) + GAP <= inner - .01) sum += width(entries[next + take++]) + GAP;
+    const books = entries.slice(next, next + take)
+      .map(e => ({ id: e.id, w: width(e),
         h: (row.ceiling - row.board) * (row.full ? .985 + .012 * hash(e.id) : .94 + .04 * hash(e.id)), d: .62 }));   // as tall as the row allows, like their neighbours
+    next += take;
     if (!books.length) continue;
-    const GAP = .004, need = books.reduce((a, b) => a + b.w + GAP, 0);
-    const run = chooseRun(BOUNDS[row.kind], need, MIDDLE);
+    const need = books.reduce((a, b) => a + b.w + GAP, 0);
+    const run = chooseRun(bounds, need, MIDDLE);
     if (!run) continue;
     const scale = (run.to - run.from - .008) / need;      // 4 mm clear of the scanned neighbour at each end
     let s = run.from + .004;

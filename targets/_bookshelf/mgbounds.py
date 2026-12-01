@@ -18,7 +18,7 @@ ap.add_argument('--prom', type=float, default=6, help='least depth of a dark gap
 a = ap.parse_args()
 edits = json.load(open(a.edit)) if a.edit else {}
 out = {}
-for row in ['upper', 'lower']:
+for row in [r for r in ['upper', 'lower', 'third'] if os.path.exists(os.path.join(a.dir, r + '.png'))]:
     im = Image.open(os.path.join(a.dir, row + '.png')).convert('RGB')
     info = json.load(open(os.path.join(a.dir, row + '.json')))
     xs = np.array([x for _, x in info['xs']]); al = np.array([v for v, _ in info['xs']])
