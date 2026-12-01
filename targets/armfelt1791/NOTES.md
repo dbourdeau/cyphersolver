@@ -30,6 +30,11 @@ Partial key `dudout/frozen/gel/KEY-v1.tsv`, 161 values, built only on the traini
 (T1) view 823 p. 2 against its contemporary decipherment on p. 3, in another hand; (T2) the glosses of F 493 no. 106.
 View 823 is therefore an **existing** decipherment (of the time); it served as training and is not a new reading.
 
+## Outcome method
+Key recovered based on adjacent plaintext (decision by Daniel Bourdeau, 1 Dec 2026): the partial key was rebuilt from view 823 p. 3,
+the contemporary decipherment of another letter in the same volume F 508, and the glosses of F 493 no. 106, then extended by
+the alphabetical order of the series. It was not a key already identified for this letter, so "read with known key" does not fit.
+
 ## Pre-registered measurement (one only)
 Files in `dudout/` (see `dudout/README.md`). The prereg, protocol, key, training text, held-out ciphertext, scripts and
 two blind transcription passes were frozen in `dudout/frozen/MANIFEST_v1.sha256` (sha256 `049fa937df11c709...e8f242cb4`,
