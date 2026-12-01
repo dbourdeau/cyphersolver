@@ -1,0 +1,36 @@
+[
+  {
+    "year": 1808,
+    "date": "undated; Seetzen's Cairo number (Stz. Kah. 92) suggests acquisition in Cairo c. 1807-09 (my inference); date of copying unknown",
+    "title": "Anonymous Egyptian treasure-hunting manual, Ghayat al-maʾrab li-kull raghib wa-talib yahtawi ʿala baʿd al-khabaya wa-ʾl-matalib: sign lines in several non-standard notations inside the Arabic text (two copies: Gotha and BnF Arabe 2764)",
+    "correspondents": "unknown (anonymous treatise)",
+    "place": "Egypt (the content); place of copying unknown",
+    "language": "Arabic",
+    "region": "Other",
+    "period": "unknown",
+    "shelfmark": "Forschungsbibliothek Gotha, Ms. orient. A 1299 (Pertsch no. 1299; Stz. Kah. 92); parallel copy Paris, BnF Arabe 2764 (Ancien fonds 816)",
+    "folio_note": "Gotha, 141 leaves, 297 images: sign lines on fols. 34v (circle with angel names), 36r-36v, 102r, 106r, 106v, 111v, 117r, 117v. Four rows on 106r and four on 106v read twice (A1299_rows_v2.txt), about 73 glyph tokens and 87 tally strokes in seven lines. BnF Arabe 2764, 104 two-page views (Gallica btv1b110024829): the same passage on view 76 (right page), ruled sign boxes on view 64, a table of named scripts on view 69 (p. 66), a script glossed in abjad order on view 70 (as read in the sweep notes, tentative).",
+    "cls": "C",
+    "status": "Unvetted lead; ciphertext seen on both copies. Gotha record: 141 leaves, Public Domain Mark, IIIF manifest online. Pertsch (1880) notes 'secret alphabets' in the text, with no reading. The sign lines are not a one-sign-per-letter alphabet: the Gotha rows mix digit-shaped glyphs (a 9-shape is 37% of 73 glyph tokens), tally-stroke runs, a few plain Arabic letters and, further down the page, pictographic signs; the glyph stream's index of coincidence is 0.156. Tests that failed: digit-per-letter abjad (chi-square 186 on 8 df), positional numbers (no zero digit), additive abjad sums (P = 0.29). The Paris copy carries the same lines in the same order: on the three rows compared cleanly the token alignment is 0.65-0.80 against a null of 0.31-0.42 (my readings of both copies, not blind); two other rows do not align (read in part). The sweep README records two further findings from another pass that I have not re-checked: de Sacy 1810 says the author uses one alphabet very often to write the names of fumigation substances and that its values can be found by comparing passages; de Slane 1883 lists BnF Arabe 2764 as the same work (Ancien fonds 816); and Paris view 70 shows a 'Coptic pen in abjad order' with small letters above the signs (a different script from the Gotha lip rows, tentative). No DECODE record (list API, summary fields: no Arabic plaintext, nothing from Gotha or Erfurt). Later tests, all negative or structural, 30 Nov: Hammer 1806 (Ibn Wahshiyya sect. XIX, the 'Coptic pen', 28 signs, said to be the script of treasure books) as a letter key does not fit the Gotha rows (its 9-family covers 3 of 28 letters, about 11 percent, against 37 percent here, and stroke groups and plain Arabic letters are outside it); the ruled sign boxes (Paris view 64, Gotha 117r and 117v) are free strings of signs, not number squares; the angel-name circle (Paris view 70, Gotha 34v) carries the 3 x 3 magic square (buduh) in letters on its first line (two glyphs uncertain), a talismanic text built on the arithmetic of letters. Not a decipherment: no key for the Gotha sign lines has been found.",
+    "why": "A treasure manual that defines or uses several secret notations in a stable layout across two copies, with a possible crib route (ingredient names written in the notation, per de Sacy) and a Paris table of scripts; no reading of its sign lines has been located in print.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "score_note": "Scored 30 Nov 2026 after viewing the Gotha and Paris images (research/sweep_2026-11-30_gotha_arabic/); transcriptions are one reader's, self-checked once; no Arabic reader has read the prose or the grey labels.",
+    "verify": "Have an Arabic reader read the prose around the sign lines and the grey 'qalam' labels on Paris view 69-70 (the word that introduces the signs on Gotha 36r is unread); transcribe the same entry from both copies and align; test de Sacy's crib (do ingredient names written in Arabic recur in the signs?); the small glosses on Paris view 70 sit above only some signs and the signs are cursive, so pairing needs a better image or an Arabic reader; find Qalamos and the Gotha catalogue notes for A 1299; search Tomokiyo, Lasry and El Daly (UCL thesis) before promotion.",
+    "links": [
+      {"label": "Gotha DHB item page (Ms. orient. A 1299; IIIF manifest on the page)", "href": "https://dhb.thulb.uni-jena.de/receive/ufb_cbu_00005027"},
+      {"label": "Gotha record on Qalamos", "href": "https://www.qalamos.net/receive/DE39Book_manuscript_00001305"},
+      {"label": "BnF Arabe 2764 on Gallica (104 views)", "href": "https://gallica.bnf.fr/ark:/12148/btv1b110024829"},
+      {"label": "Pertsch 1880, Bd. 2, p. 476-477 (HathiTrust, no. 1299)", "href": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044048109029&seq=489"},
+      {"label": "Negri 2025, Eurasian Studies 23 (uses A 1299 for a poem variant)", "href": "https://cris.unibo.it/retrieve/7cc89c05-8e53-4e64-a299-e6212d3c84bb/eurs-article-p77_3.pdf"},
+      {"label": "de Sacy 1810, Relation de l'Egypte par Abd-allatif, note 146 (archive.org)", "href": "https://archive.org/details/bub_gb_tNivq4w3_EAC"},
+      {"label": "de Slane 1883, Catalogue des manuscrits arabes (archive.org)", "href": "https://archive.org/details/cataloguearabes00bibluoft"}
+    ],
+    "seen": "image",
+    "source": "Gotha Arabic manuscripts sweep, 30 Nov 2026 (research/sweep_2026-11-30_gotha_arabic)",
+    "prior_art": "open (checked 30 Nov 2026: DECODE list API; Pertsch 1880; Negri 2025 (A 1299 used only for a poem variant); Hammer 1806 and Burton 1879 (no match); de Sacy 1810 and de Slane 1883 as recorded in the sweep README, not re-checked by me). de Sacy says the alphabet's values can be found by comparing passages but gives neither signs nor values. Not checked: Tomokiyo, Lasry, El Daly's thesis, Qalamos, Gotha catalogue notes, any edition of the work.",
+    "needs_archive_scan": "no",
+    "access_note": "Gotha images online at dhb.thulb.uni-jena.de behind a proof-of-work check that a real browser clears (it stalled at 'Continue' and needed a click); IIIF image service works once the cookie is set. BnF copy: plain curl via openapi.bnf.fr IIIF, no login. Images not committed (BnF and Gotha credit needed)."
+  }
+]
