@@ -111,13 +111,31 @@ the holes):
 - Measure declaration: none possible. `translation.md` holds both messages and the English translation in one file, and
   the tool counts it whole (0.913, not split); the hand count is the figure of record.
 
+## 11 Nov 2026: the contributor's follow-up on the open points (issue #370, after close)
+
+Harumi-Matsuba, comment of 11 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/370 (`docs/OPEN.en.md` of
+`soviet1921-public`; `contributor_open.md` here refreshed from it on 1 Dec 2026, taken from the repository's main branch
+because the comment cites no commit; the change is two additions, the note on [16] and the section "Printed editions")
+[contributor's report, not checked here]:
+
+- The numbers in Nr 523: the heading is "FUNKSPRUCH Nr 523 VOM 14 JUNI 1921" (frame 0432), so "письмо [16] июня" cannot be
+  the plain number 16. Reading 1x as the digit x gives "letter of 6 June", which fits, but the only other pair of that form
+  is [18] in "через [76][53][18] часов", so it cannot be checked. Not settled.
+- Pairs outside the table (28, 77, 91, 14): no new material.
+- Soviet editions: *Dokumenty vneshnei politiki SSSR* vol. 4 (1921; 1960) is held on paper by the National Diet Library,
+  Japan; no digitised copy was found, so whether these texts are printed is not known. *Bol'shevistskoe rukovodstvo.
+  Perepiska 1912-1927* (1996): catalogue record only; *Sovetsko-germanskie otnosheniia* (1971): no holding found. Lenin's
+  letter to Lutovinov of 30 May 1921 ("Kopp was removed, Stomonyakov has remained") and his note of June 1921 fit the
+  persons and the dispute of both messages, but they are not the plaintext.
+- Human check of the images: not done; it needs a human.
+
 ## Remaining gaps
 
-- Pairs 16 (Nr 523, the day of the letter) and 76 53 18 (Nr 523, a number of hours) - blocker: too-short; numbers occur once each in two messages, no way to fix how digits are written
+- Pairs 16 (Nr 523, the day of the letter) and 76 53 18 (Nr 523, a number of hours) - blocker: too-short; numbers occur once each in two messages, no way to fix how digits are written (the contributor, 11 Nov 2026: 1x = digit x would give "letter of 6 June", which fits the heading of 14 June, but no second pair can test it)
 - Pairs 28 (three times, read комисс from context), 77 (twice, раб), 91 (once, ц) and 14 (once, taken as an error for 94 д) in Nr 451 - blocker: too-short; outside the 5 x 6 table, values from context only, no further message in this table to confirm them
 - Eleven single wrong letters (Nr 451: то[ф]гого, все[м], бога[]ыи, ревизионо[з], ревизионо[н], высл[50]ть, до[54]лада; Nr 523: опре[о]эленоэ, п[д]ложениэ, окон[ю]ания, ко[у]у) - blocker: illegible; sending or interception errors on the typed sheet, two readers agree on the digits, one (высл[50]ть) is overstruck
 - A human check of the transcription against the NARA frame images - blocker: needs-physical-access; the NARA catalogue is not reachable from the project
-- Printed Soviet editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV) and HW 12 / RG 457 for a calibration text - blocker: needs-physical-access; not online
+- Printed Soviet editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV) and HW 12 / RG 457 for a calibration text - blocker: needs-physical-access; not online (DVP SSSR vol. 4 on paper at the National Diet Library, no digitised copy found by the contributor, 11 Nov 2026)
 
 ## Escalation
 
