@@ -157,6 +157,22 @@ Context cribs:
      C3, C4, C7 (z = 2.2). Annealing with no cribs: 5 of 24 runs score a little above the key with other tables.
    - It is not Loménie's table shifted, and the letter to his wife (W1-W3) is a third system.
 
+11. **29-30 Nov 2026, Brice Dudout (`dudout_keytest_1595_1598/`, PR #1126), rerun by Shawn Grening 30 Nov.**
+    Pre-registered.
+   - Both `grening/` keys, unchanged, on Duplessis's figures to his wife, 1595-98: 23 runs, 114 groups, 222 figures
+     (D1, W1-W3, Beling's M1-M15 and a run not transcribed before, vol. 8 LXXV p. 183, Angers 16 Mar 1598:
+     313 / 4 / 32 28 4 / 2). Transcribed blind from the eight page images; it agrees group for group with the
+     repo's files.
+   - Measure: share of figures covered by French words of five or more letters, against 200 shuffled keys.
+     **Neither key reads them**: Loménie 0.045 (best control 0.189, mean 0.064; 0.790 on its own passages),
+     Cargroy 0.072 (best control 0.140, mean 0.042; 0.716 on its own). No French word on any run.
+   - Rerun from the frozen files with `lang/lexicons/fr.json.gz` (sha256 as in the manifest): the output is
+     identical to `dudout_keytest_1595_1598/resultats/mesure.json`.
+   - 15 of the 114 groups hold a 0 that is not part of a 10 (40 seven times, 80 three times, 60, 70, 130, 160, 201).
+     They have no value under one figure 1-10 per letter, so these figures are in no table of that type.
+   - Not tested: 40 heads the name codes (40 9 64 33, 40 25 87 32, 40 25 99 11 83, 40 80 231) and doubled groups
+     recur (11, 22, 44, 55, 77, 99), which suggests a small nomenclator (Dudout).
+
 ## Integration check (12 Nov 2026)
 
 - Re-run: hash lists check; the vol. 6 OCR from archive.org (`mmoiresetcorre06morn_djvu.txt`) has the sha256 stated in
@@ -205,7 +221,7 @@ printed clear text, and gave one figure for both letters.
 - Loménie 1595, L15: 100 76 before "querelles" unread; 100 holds the only 0 that is not part of a 10, perhaps a name figure like 98 and 99 - blocker: too-short
 - Loménie 1595 name figures in the clear text (3, 11, 14, 16, 25, 26, 98, 99), and the letters f, x, z, which do not occur and are inferred from the pattern - blocker: open-codes
 - Duplessis to Cargroy Jan 1597, C1 (119 where "parti" wants 5; "contrai" without ending) and C5 (75 87 95 66, no word with the key) (step 10) - blocker: needs-physical-access; the manuscript would show whether the print's figures are right
-- Duplessis's figures to his wife, Jan 1597 (W1-W3) and Sep 1597-1599 (about 130 groups incl. the name codes 81 63, 153 63, 33): unread, another system (40, 80, 132, letters printed among the figures) - blocker: no-key-material
+- Duplessis's figures to his wife, 1595-98 (D1, W1-W3, M1-M15 and vol. 8 p. 183: 114 groups) and Jan-Mar 1599 (30 groups), incl. the name codes 81 63, 153 63, 33: unread, another system (40, 80, 132, letters printed among the figures; 15 groups with a 0 that no 1-10 letter table can hold, step 11); perhaps a small nomenclator, untested - blocker: no-key-material
 - Rohan 1597 (vol. 7 LXXXII, CXLI; 50 groups): the 1594 key fits; 672, 134, 160 inferred and not seen again; 38 seen once more (1599) and not supported by the pre-registered test; runs R1 and R18 not read - blocker: too-short
 - Rohan 1611-12 (vol. 11; 84 groups) and the unsigned 1612 letter (9 groups): a different table, unread - blocker: no-key-material
 - Serviez S1, *l'entreprinse*: a letter the writer left out of the cipher (the figures give *lenteprinse*: no r, and no group missing, step 6) - blocker: needs-physical-access; every sign that is there is read, and the missing letter cannot be recovered from any file here. The checker offers no blocker type for letters left out; this is the nearest.
