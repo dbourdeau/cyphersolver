@@ -70,8 +70,10 @@ Nos. 93 and 94 fall outside the first two and inside the third. One concrete hoo
 **LUQ = capitán**, and no. 93 has the group `lnq` / `luq` — *u* and *n* being the same two minims in this hand *(ruled
 out in Nov 2026 below: `luq` reads `ha` across all six contexts in no. 93)*. Bergenroth also has `muy` = de, and `muy`
 occurs in no. 93. Both Bergenroth's list and the CNI's are partial (Bergenroth's own sheet counts 89 unidentified
-symbols), and most groups in nos. 93–94 are in neither. A second candidate, untested because unpublished: Galende Díaz's
-file BRAH 9/15 opens with **"Cifra del visorrey" (ff. 1–6)**, which he describes but does not reproduce. No. 94 is a
+symbols), and most groups in nos. 93–94 are in neither. A second candidate, not yet compared: Galende Díaz's
+file BRAH 9/15 opens with **"Cifra del visorrey" (ff. 1–6)**, which he describes but does not reproduce; since 26 Oct
+2026 the file is known to be on DECODE as R9815–R9832 (ff. 1–6 = R9815–R9820, images restricted; see
+`targets/esp318/NOTES.md`). No. 94 is a
 viceroy's letter.
 
 **Since 21 Oct 2026** (the paragraphs above are the state of 17 Sept): Brackx's reading of no. 94 ([issue #62](https://github.com/dbourdeau/cyphersolver/issues/62))
