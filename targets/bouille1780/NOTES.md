@@ -13,7 +13,7 @@ cross-linked from and to the pages of the other targets of Bouillé's code of 25
 bouille1778, martinique1778). Written up 1 Dec 2026.
 
 ## Prior work
-Two cipher passages (f.58v, 166 groups; f.59, 197 groups). Image 0085 is a **modern archivist's translation**
+Two cipher passages (f.58v, 166 groups; f.59, 197 groups; corrected 1 Dec 2026: 157 and 206, counted by line in cipher.txt, total 363 unchanged). Image 0085 is a **modern archivist's translation**
 ("Traduction des passages chiffrés", sheet headed Ministère d'État - Affaires culturelles), as for no. 415 (f.70,
 image 0106) used in grassebouille1779. Not in the catalogue or targets (checked 23 Nov 2026). Print not searched.
 
@@ -36,6 +36,10 @@ Vincent and Grenada, Bouillé asked Guichen for three ships to carry the 2,000 e
 Guichen refused, his squadron short of water. The British at St Lucia now fear a siege; Bouillé will supply the
 southern islands then cruise with the squadron and 3,000 men; "nous avons manqué un coup superbe qui pouvoit
 terminer la guerre". Guichen's instructions forbid risking the fleet or keeping any island.
+Correction (1 Dec 2026, claims review): the archivist's text asks Guichen "de me donner trois vaisseaux et de
+prendre les deux mille hommes embarqués sur les transports" (three ships, and to take the 2,000 embarked men), not
+ships to carry them; and the instructions forbid him "de ne pas se compromettre" (to compromise himself), not
+expressly to risk the fleet.
 
 ## Postscript of 11 April (f.59v-60; translated on the second modern sheet, image 0088; read with K8 after the test, before that sheet was seen)
 `P.S. du 11 avril` 250 278 503 391 361 178 88 103 402 636 / 101 651 361 331 339 776 44 44 641 304 191 251 727 841 516
