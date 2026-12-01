@@ -11,6 +11,8 @@ across all the ciphers, whatever letter each stands for. Run from the repository
     python targets/ljs51corpus/shapes/embed.py --name cnn    # after crop.py when the sign list changed: re-embed, no training
     python targets/ljs51corpus/shapes/review.py              # output/ljs51/shapes/review/index.html, the local review page
     python targets/ljs51corpus/shapes/review_make.py <export.json> targets/ljs51corpus/shapes/review_<date>.json
+    python targets/ljs51corpus/shapes/merge_suggest.py       # output/ljs51/shapes/merge/index.html: small shapes -> bigger ones
+    python targets/ljs51corpus/shapes/merge_apply.py <merges.json> targets/ljs51corpus/shapes/review_<date>.json
 
 cluster.py applies every `review_*.json` in this folder after pruning (`--no-review` to leave them out). A review is
 read against the build the reviewer saw: run review_make.py before rebuilding review/index.html.
@@ -88,3 +90,19 @@ reviewer's note "the other 4 fall into 2 different signs") pulls 77r.10 S13 and 
 end, out as a shape of their own and leaves the two hooks. cluster.py now also finds a reviewed shape that has partly
 come apart, when the group it lies in is made only of reviewed members. Result: 251 groups in 2+ ciphers, 189 in 3+
 (2,714 of 3,965 signs), 83 in 10+, 30 in 30+.
+
+## Third pass (1 Dec 2026, `review_2026-12-01d.json`, build 20261201-105050)
+
+22 signs in 11 shapes marked, no notes; all applied as made (among them 20r.8+47r.1 GH, which the follow-up in
+`review_2026-12-01c.json` had left in the hook shape). review_make.py reads a build with no table as marks only. After
+it: 250 groups in 2+ ciphers, 189 in 3+ (2,693 of 3,965 signs), 83 in 10+, 29 in 30+.
+
+## Merges of small shapes (1 Dec 2026, `review_2026-12-01e.json`, build 20261201-110251)
+
+merge_suggest.py offered every shape of at most 5 signs with its two nearest bigger shapes (at least 6 signs; a sign is
+blocked from a target that already has its cipher or that a review put it apart from). The reviewer approved 12 merges
+(32 signs moved; blocked signs stayed), kept 39 small shapes apart (recorded, not offered again) and left notes read by
+hand in merge_apply.py: 1r.2 S5 moved into the shape of 26r.12 S8 / 77r.10 S5 / 77v.9 S20, 51r.5 S18 into that of
+29r.4 S8 / 67v.9 S7 / 68r.6 S8, and shape 224 (1r.2 S9, 28v.1 S16) dissolved. cluster.py applies `moves` after the
+shape decisions. After it: 237 groups in 2+ ciphers, 181 in 3+ (2,694 of 3,965 signs), 83 in 10+, 29 in 30+; 5 small
+shapes left with a candidate at 0.6 or more.

@@ -145,6 +145,24 @@ def apply_review(groups, keys, cip, rev, name):
         if len({cip[i] for i in mem}) < len(mem):
             continue
         groups = [[x for x in g if x not in mem] for g in groups] + [sorted(mem)]
+    moved = 0
+    for mv in rev.get('moves', []):            # a sign moved into another shape (approved merges), if its cipher is not there
+        i = pos.get(tuple(mv['sign']))
+        w = where()
+        c = {}
+        for x in ids(mv['into']):
+            if x != i:
+                c[w[x]] = c.get(w[x], 0) + 1
+        if i is None or not c:
+            continue
+        b = max(c, key=c.get)
+        if b == w[i] or cip[i] in {cip[x] for x in groups[b]}:
+            continue
+        groups[w[i]] = [x for x in groups[w[i]] if x != i]
+        groups[b] = sorted(groups[b] + [i])
+        moved += 1
+    if rev.get('moves'):
+        print(f'  moves: {moved} of {len(rev["moves"])} applied')
     for k in rev.get('dividers', []):
         i = pos.get(tuple(k))
         w = where()
