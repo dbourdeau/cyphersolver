@@ -133,6 +133,10 @@ telegrams belong with `../hernandez1911/` and the Clave G.A. ones with `../mccar
   read) are not filed yet: in `../hernandez1911/`, classed read, they would make that target read in part, which is the
   owner's decision. 1648.2-3, 34.3344.1 and 16.1561.10-13 (not cipher) stay here as notes. None of this changes the
   Durón reading above.
+- **1 Dec 2026 (issue #1087, decision by Daniel Bourdeau):** three outgoing documents of Federico González Garza to
+  Hernández (CMXV.15.1432.4-4, 15.1437.1, 17.1672.2-2; 29 Mar - 1 Apr 1911), read with the Hernández card by Ashton Allen,
+  are held here too, in `siblings/allen/` (transcription, `decode.py`, decryption, readings), not filed in
+  `../hernandez1911/`; see that target's NOTES. Nothing here changes the Durón reading.
 - **Corrections** (from the review, PR #831): `hom{b}res` in the reading line of 1420.5-6 (above and in
   `siblings/reading.md`); the key gives "billareal", with one r (`siblings/reading.md`); the sender of 1648.2-3 is perhaps,
   not probably, Gabriel Madero (above and in `siblings/reading.md`); on 1695.1-2 the pencil word over "Luis" is Lewis
