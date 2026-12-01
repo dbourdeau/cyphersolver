@@ -124,6 +124,16 @@ function titleLeaf(e, k) {
   g.font = `${13 * k}px ${SERIF}`; g.fillText(`Write-up: ${e.slug}.html`, c.width / 2, c.height - 48 * k);
   return c;
 }
+function noteLeaf(e, k) {
+  const [c, g] = canvas(PW * k, PH * k); paper(g, c.width, c.height, hash(e.slug) + 5);
+  g.textAlign = 'center'; g.fillStyle = '#3a2d20';
+  g.font = `italic ${22 * k}px ${SERIF}`;
+  let y = 380 * k;
+  for (const l of wrap(g, 'The write-up has no photograph of the cipher to bind here.', c.width - 160 * k)) { g.fillText(l, c.width / 2, y); y += 32 * k; }
+  y += 24 * k; g.font = `${19 * k}px ${SERIF}`;
+  for (const l of wrap(g, 'Its texts and its key are at the table: open Decipher to read the cipher word by word.', c.width - 160 * k)) { g.fillText(l, c.width / 2, y); y += 28 * k; }
+  return c;
+}
 async function figurePage(e, fig, k) {
   const [c, g] = canvas(PW * k, PH * k); paper(g, c.width, c.height, hash(fig.src));
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = fig.url; });
@@ -210,6 +220,8 @@ export async function makeGenBook(id) {
   leaves.push({ folio: 'cover', front: add('Front cover (outside)', k => cover(e, false, k)), back: add('Front cover (inside)', k => marbled(e, k)), board: true });
   leaves.push({ folio: 'title', front: add('Title leaf', k => titleLeaf(e, k)), back: add('Title leaf verso (blank)', k => blank(e, k, 8)) });
   for (const f of figures) faces.push(add(f.label, k => figurePage(e, f, k), { credit: f.credit }));
+  // a write-up with no figure: one leaf with a note, so the book has the two paper leaves the model needs
+  if (!faces.length) faces.push(add('Note', k => noteLeaf(e, k)), add('Blank', k => blank(e, k)));
   if (faces.length % 2) faces.push(add('Blank', k => blank(e, k)));
   for (let i = 0; i < faces.length; i += 2) leaves.push({ folio: i / 2 + 1, front: faces[i], back: faces[i + 1] });
   leaves.push({ folio: 'back cover', front: add('Back cover (inside)', k => marbled(e, k)), back: add('Back cover (outside)', k => cover(e, true, k)), board: true });

@@ -180,6 +180,7 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
     #readingPanel .body { overflow: auto; padding: 10px 14px 16px; flex: 1; overscroll-behavior: contain; }
     #readingPanel .sum { color: #cfc4ad; margin: 0 0 10px; }
     #readingPanel .muted { color: #a99f8c; font-size: 12.5px; }
+    #readingPanel .credit { color: #e7c98f; font-size: 13px; margin: 0 0 6px; }
     #readingPanel .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; font: 12.5px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; }
     #readingPanel .col { max-height: calc(100vh - 250px); overflow: auto; }
     #readingPanel .ln { padding: 1px 4px; border-radius: 3px; white-space: pre-wrap; word-break: break-word; cursor: default; }
@@ -303,12 +304,15 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
   // ---- Decipher: the replay's alignment, word by word ----------------------------------------------------
   function renderDecipher(body, al) {
     const label = l => l.replace(/[_-]+/g, ' ');
-    body.innerHTML = `<p class="muted">Each word of the transcription with the key's value under each sign, and the word${al.basis.startsWith('run') ? '' : 's'} of the published reading it gives.
+    const credit = al.readers?.length ? `<p class="credit">Reading and transcription by ${esc(al.readers.join(', '))}.</p>` : '';
+    body.innerHTML = credit + `<p class="muted">Each word of the transcription with the key's value under each sign, and the word${al.basis.startsWith('run') ? '' : 's'} of the published reading it gives.
       Point at a sign (or tap it) to light every occurrence and its cell on the key sheet. ${al.basis.startsWith('run') ? 'The cipher runs on without word breaks, so its signs are grouped by the words of the reading.' : ''}</p>
       <div class="bar2">${al.docs.length > 1 ? `<select aria-label="Document">${al.docs.map((x, i) => `<option value="${i}">${esc(label(x.label))}</option>`).join('')}</select>` : `<strong>${esc(label(al.docs[0].label))}</strong>`}
         <button type="button" data-prev aria-label="Previous word">‹</button><button type="button" data-play>Play</button><button type="button" data-next aria-label="Next word">›</button></div>
       <p class="info" aria-live="polite"></p><div class="stats"></div><div class="flow"></div>
-      <p class="muted">From the key replay (<code>docs/_replay.py</code>): the target's own key applied to its own transcription and compared with its own reading. A reading word in [brackets] is an emendation the reading marks.</p>`;
+      <p class="muted">${al.auto
+        ? `Aligned automatically from the target's own files: the key (<code>${esc(al.sources.key)}</code>) applied to the transcription (<code>${esc(al.sources.transcription)}</code>) and set against the reading (<code>${esc(al.sources.reading)}</code>). The alignment is mechanical; where it and the reading part, the write-up's reading is the one to trust.`
+        : `From the key replay (<code>docs/_replay.py</code>): the target's own key applied to its own transcription and compared with its own reading.`} A reading word in [brackets] is an emendation the reading marks.</p>`;
     const sel = body.querySelector('select'), flow = body.querySelector('.flow'), info = body.querySelector('.info'), stats = body.querySelector('.stats');
     let doc = al.docs[0], at = -1;
     const draw = () => {

@@ -629,13 +629,16 @@ def write_stacks(idx, dates):
     have = {b.get('slug') for b in idx}
     plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', str(t or '')))).strip()
     out = []
+    try: aligned = set(json.loads((HERE / 'ljs51-book' / 'books' / 'align' / 'auto.json').read_text(encoding='utf-8')))
+    except (OSError, ValueError): aligned = set()
+    aligned |= {d.name for d in (HERE.parent / 'targets').iterdir() if (d / 'replay.py').exists()}
     for p in PAGES:
         slug = p['slug']
         if slug in have or slug in STACKS_NEVER or slug in _FAMOUS or slug.startswith('ljs51'): continue
         f = HERE / f'{slug}.html'
         if not f.exists() or not (HERE.parent / 'targets' / slug).is_dir(): continue   # target write-ups only
         n = _figure_count(f.read_text(encoding='utf-8'))
-        if not n: continue
+        if not n and slug not in aligned: continue   # a write-up with no figure still makes a book when Decipher has its words
         try: prof = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8'))
         except (OSError, ValueError): prof = {}
         oc = prof.get('outcome') or {}
@@ -651,7 +654,7 @@ def write_stacks(idx, dates):
         out.append({'id': 'w-' + slug, 'slug': slug, 'gen': True, 'title': plain(p.get('title') or p.get('label') or slug),
                     'shortTitle': plain(p.get('label') or slug)[:40], 'date': plain(p.get('year')), 'place': plain(p.get('place')),
                     'outcome': outcome, 'shelf': shelf, 'kind': 'unsolved' if method == M.NOT else 'solved',
-                    'added': dates.get(slug, {}).get('first'), 'figures': n, **letter_form(slug)})
+                    'added': dates.get(slug, {}).get('first'), 'figures': n, **(letter_form(slug) if n else {})})   # a letter with no figure would open on blank paper
     path = HERE / 'ljs51-book' / 'books' / 'writeups.json'
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
