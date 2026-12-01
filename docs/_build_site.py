@@ -295,7 +295,7 @@ def texts_html(page):
             if state == 'read in part':
                 rs = t.get('read_share')
                 out.append('<p class="muted">Builds coherent sentences, but ' + ('its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page' if isinstance(t.get('read_share'), (int, float)) and t['read_share'] >= 0.95 else 'under the read bar of 95% of words read as sense')
-                           + (f' ({rs * 100:.1f}% here)' if isinstance(rs, (int, float)) and 0.945 <= rs < 0.95 else f' ({rs * 100:.0f}% here)' if isinstance(rs, (int, float)) else '') + '; the holes are marked in the reading.</p>')
+                           + (f' ({rs * 100:.1f}% of words read sure here)' if isinstance(rs, (int, float)) and 0.945 <= rs < 0.95 else f' ({rs * 100:.0f}% of words read sure here)' if isinstance(rs, (int, float)) else '') + '; the holes are marked in the reading.</p>')
             if state == 'decoded, not read':
                 out.append('<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription '
                            'and the key can be checked and improved, not as a reading.</p>')
@@ -440,11 +440,18 @@ def credits_html(p):
     if not cs: return ''
     people = {}
     for c in cs:
-        roles = people.setdefault(c['who'], [])
+        # roles grouped by the document they cover (profile outcome.credits[].covers, 1 Dec 2026); '' = the whole target
+        roles = people.setdefault(c['who'], {}).setdefault(c.get('covers') or '', [])
         label = 'unpublished earlier solution' if c['role'] == 'prior solution' and c.get('published') is False else CR.ROLE_LABEL[c['role']]
         if label not in roles: roles.append(label)
+    def roles_text(w):
+        out = []
+        for cov, labels in people[w].items():
+            s = ' and '.join(labels) if len(labels) <= 2 else ', '.join(labels[:-1]) + ' and ' + labels[-1]
+            out.append(f'{s} for {html.escape(cov)}' if cov else ', '.join(labels))
+        return '; '.join(out) if any(people[w]) else ', '.join(out)
     order = sorted(people, key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
-    bit = lambda w: f'<a href="contributors.html#{w}">{html.escape(CONTRIB[w]["name"])}</a> ({", ".join(people[w])})'
+    bit = lambda w: f'<a href="contributors.html#{w}">{html.escape(CONTRIB[w]["name"])}</a> ({roles_text(w)})'
     # a contributed or mixed result names its contributors first, then everyone else credited
     outside = [w for w in order if p.get('provenance') in ('contributed', 'mixed') and CONTRIB[w]['kind'] == 'person'
                and any(c['who'] == w and c['role'] not in ('pointer', 'prior solution') for c in cs)]
