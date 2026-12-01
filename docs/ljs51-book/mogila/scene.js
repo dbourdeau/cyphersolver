@@ -111,9 +111,11 @@ const SPINES = -14.70, MIDDLE = 1.28;   // the lower shelf's scanned spines stan
 // down to 0.64, behind the spines) and the books there reach 2.09, spines bulging to -14.56.
 // The three rows of the low case used for lent books, top down. The third (measured 30 Nov 2026 by horizontal rays:
 // its books stand from y = -0.63 to 0.62, spines at -14.51 to -14.59) is filled after the other two.
-const ROWS = [{ name: 'upper', board: 2.28, room: 1.30, spines: -14.80, ceiling: 3.66 },
-  { name: 'lower', board: .895, room: 1.16, spines: -14.555, ceiling: 2.10, full: true },   // books there reach the board above
-  { name: 'third', board: -.63, room: 1.2, spines: -14.51, ceiling: .62, full: true }];
+const ROWS = [{ name: 'upper', board: 2.28, room: 1.30, spines: -14.80, ceiling: 3.66, front: { y: 2.20, depth: -14.77 } },
+  { name: 'lower', board: .895, room: 1.16, spines: -14.555, ceiling: 2.10, full: true, front: { y: .765, depth: -14.62 } },   // books there reach the board above
+  { name: 'third', board: -.63, room: 1.2, spines: -14.51, ceiling: .62, full: true, front: { y: -.765, depth: -14.60 } }];
+// front: the middle of each board's front edge, where the abbey's paper number labels are stuck (horizontal rays,
+// 30 Nov 2026): our slips go there too.
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 
 // ---- the scanned books, one by one -------------------------------------------------------------------
@@ -176,6 +178,25 @@ function chooseRun(bounds, need, middle) {
   }
   return best;
 }
+// A paper slip on the board's front edge, like the abbey's own number labels: what the lent books in the row are.
+function slipText(es) {
+  const years = es.flatMap(e => (String(e.date).match(/\b(1[0-9]{3})\b/g) || []).map(Number));
+  const open = es.filter(e => e.kind === 'unsolved').length, done = es.length - open;
+  const what = !open ? 'Deciphered' : !done ? 'Not yet deciphered' : 'Deciphered · not yet deciphered';
+  return [what, years.length ? `${Math.min(...years)}–${Math.max(...years)}` : ''];
+}
+function slip([line1, line2]) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 72;
+  const g = c.getContext('2d');
+  g.fillStyle = '#efe6d2'; g.fillRect(0, 0, 512, 72);
+  g.strokeStyle = 'rgba(60,40,20,.35)'; g.lineWidth = 2; g.strokeRect(4, 4, 504, 64);
+  g.fillStyle = '#1c140c'; g.textAlign = 'center';
+  g.font = 'italic 700 31px "Palatino Linotype", Palatino, Georgia, serif'; g.fillText(line1, 256, 32);
+  g.font = '600 27px "Palatino Linotype", Palatino, Georgia, serif'; g.fillText(line2, 256, 62);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  // unlit and a little warm, like the scan's own sun-faded labels
+  return new THREE.Mesh(new THREE.PlaneGeometry(.72, .1), new THREE.MeshBasicMaterial({ map: t, color: 0xe8dcc4, toneMapped: false }));
+}
 // The scan has nothing behind its books: where a run is emptied, a dark back and the underside of the board
 // above are put in, so a gap on the shelf (the book out on the table) reads as a shadowed empty place.
 function liner(r) {
@@ -188,6 +209,12 @@ function liner(r) {
   top.position.copy(ALONG.clone().multiplyScalar(mid).addScaledVector(OUTWARD, r.depth[0] + .78)).setY(r.y[1] + .012);
   top.rotation.set(Math.PI / 2, turn, 0, 'YXZ');            // facing down, its width along the case
   g.add(back, top);
+  if (r.slip) {
+    const m = slip(r.slip.text);
+    m.position.copy(ALONG.clone().multiplyScalar(r.slip.along).addScaledVector(OUTWARD, r.slip.depth)).setY(r.slip.y);
+    m.rotation.y = turn;
+    g.add(m);
+  }
   return g;
 }
 export function mogilaShelfLayout(entries, current = null) {
@@ -221,8 +248,10 @@ export function mogilaShelfLayout(entries, current = null) {
       s += w + gap;
     }
     const depth = [row.spines - 1.05, row.spines + .25], y = [row.board + .02, row.ceiling - .01];
+    const here = entries.filter(e => books.some(b => b.id === e.id));
     regions.push({ along: [run.from + .002, run.to - .002], y, depth,
-      core: { along: [run.from + .03, run.to - .03], y, depth } });
+      core: { along: [run.from + .03, run.to - .03], y, depth },
+      slip: { text: slipText(here), along: run.from + .55, y: row.front.y, depth: row.front.depth + .006 } });
   }
   const centre = ALONG.clone().multiplyScalar(MIDDLE).addScaledVector(OUTWARD, SPINES).setY(1.9);
   // carve each row's run out of the scan, once

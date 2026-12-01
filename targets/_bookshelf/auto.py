@@ -99,7 +99,11 @@ def main():
         if len(figs) < 3:
             continue
         docs = pr.get('documents') or []
-        shelf = '; '.join(dict.fromkeys(d.get('shelfmark', '') for d in docs if d.get('shelfmark')))[:160] or 'unknown'
+        def mark(sm):                                   # the shelfmark itself: no viewer, canvas or image numbers
+            sm = re.split(r'\s*[;(]|,?\s+(?:via|Gallica|images?|canvas(?:es)?|views?)', sm)[0]
+            return sm.strip(' ,.')
+        marks = list(dict.fromkeys(mark(d['shelfmark']) for d in docs if d.get('shelfmark')))
+        shelf = '; '.join(marks[:2]) + ('; …' if len(marks) > 2 else '') if marks else 'unknown'
         cls = oc.get('class', '')
         if cls == 'not read':
             continue                                    # a key without a reading: not a book to read yet

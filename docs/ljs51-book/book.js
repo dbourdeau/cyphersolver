@@ -1058,7 +1058,7 @@ shelfList.then(list => {   // every book on the shelf, as a plain list for keybo
   if (!nav || !list.length) return;
   const select = document.createElement('select');
   select.id = 'bookChoice'; select.setAttribute('aria-label', 'Choose a book from the shelf');
-  for (const [kind, label] of [['solved', 'Read or explained'], ['unsolved', 'Unsolved']]) {
+  for (const [kind, label] of [['solved', 'Deciphered'], ['unsolved', 'Not yet deciphered']]) {
     const group = document.createElement('optgroup'); group.label = label;
     for (const b of list.filter(b => (b.kind || 'solved') === kind)) {
       const o = document.createElement('option');
@@ -1556,10 +1556,10 @@ if ((!EMBED || MOGILA) && !SULTANHASAN) Promise.resolve(roomReady).then(() => Pr
   if (params.get('view') === 'shelf') goToShelf();
 }).catch(error => console.error(error));
 // Stand in front of the shelf (the library view, looking at the bookcase).
-function goToShelf() {
+function goToShelf(bay = 0) {
   if (!shelf) return;
   if (!wide || referenceView) { wide = true; referenceView = null; resetView(); }
-  const v = shelf.viewpoint(), flying = fly?.active || (!MOGILA && !!fly);
+  const v = shelf.viewpoint(bay), flying = fly?.active || (!MOGILA && !!fly);
   fly?.stop();
   camera.clearViewOffset(); camera.fov = 60; camera.updateProjectionMatrix();
   camera.position.copy(v.position); controls.target.copy(v.target);
@@ -1568,7 +1568,24 @@ function goToShelf() {
   if (flying) fly.start();
   redraw = true;
 }
-$('shelfView').onclick = goToShelf;
+$('shelfView').onclick = () => goToShelf();
+// From the catalogue: go to the bay where the book stands, then take it down.
+function fetchFromShelf(id) {
+  const m = shelf?.books.find(b => b.userData.entry.id === id && b.visible);
+  if (!m) { location.assign(bookURL(id)); return; }
+  goToShelf(m.userData.bay);
+  setTimeout(() => shelf.take(id), 900);
+}
+// The catalogue (catalogue.js): every book, with the shelf's books fetched from the shelf and the rest opened.
+Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(async ([list]) => {
+  const button = $('catalogueBtn');
+  if (!list.length || !button) return;
+  await new Promise(r => setTimeout(r, 0));
+  const { addCatalogue } = await import('./catalogue.js');
+  addCatalogue({ list, button, current: BOOK,
+    onShelf: id => !!shelf?.books.some(b => b.userData.entry.id === id && b.visible),
+    fetchFromShelf, open: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); } });
+}).catch(error => console.error(error));
 
 // opening to start at (?open=N: N leaves already turned)
 const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA && !EXT ? '66' : '0'), 10) || 0));
