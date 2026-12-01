@@ -1865,7 +1865,7 @@ PAGES = [
          rights='Images: CEHM-Carso, Fondo CDLIV (Colecci&oacute;n Jos&eacute; Y. Limantour), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
     dict(slug='mundic1912', label='&ldquo;Mundic&rdquo; telegrams 1912', year='1912', y=1912.15, place='Mexico &rarr; Paris', st='partial', stt='read in part',
          title='&ldquo;Mundic&rdquo; to Luis Le&oacute;n de la Barra, February and March 1912',
-         blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (18 of 22 cipher words).',
+         blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (19 of 22 cipher words).',
          quote='&ldquo;Aplaudo resuelvas regresar. Embajador Wilson considera necesario vuelvas pronto ayudar&rdquo;',
          rights='Images: CEHM-Carso, Fondo X-1 (manuscritos de Francisco Le&oacute;n de la Barra), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
     dict(slug='delabarra1913', label='De la Barra, New York 1913', year='1913', y=1913.6, place='New York &rarr; Mexico City', st='partial', stt='read in part',
