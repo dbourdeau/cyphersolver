@@ -78,6 +78,7 @@ tables for Vaudreuil/the Marine (1757, two sheets) and the Montcalm table (1758)
 numerical list. The numerical sheet that decodes this letter is e001295274 (the second numerical sheet; the first, e001295272, does
 not fit). Transcribed here in full: `key/key274.json` (700 entries; `?` marks doubtful cells) and `key/overrides.json` (32 cells
 corrected from the letter, each with its reason). The table was not previously connected with this letter.
+Correction (1 Dec 2026): e001295272 is not a Vaudreuil sheet; targets/montcalm1758i identifies it as the Marine ministry's deciphering table for Montcalm, 1758 (code I, covering sheet e001295271), filed in the same volume as Vaudreuil's table (sheet 274).
 
 ## The reading
 
