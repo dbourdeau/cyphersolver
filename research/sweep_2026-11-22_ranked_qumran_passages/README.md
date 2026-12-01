@@ -25,3 +25,45 @@ Rank reflects the prospects for recovering a defensible reading and its potentia
 Oliveiro's section 5.1 supplies the 4Q362 locators and the remaining alternatives after decipherment. For the 4Q249 entries, compare Pfann's plates with the [museum plate inventory](https://lyingpen.uia.no/dssinventoryproject/museum-plates/). Ben-Dov suggests that 4Q249k and 4Q249l may belong to Midrash Moshe. They are counted here as two physical passages, each with its own unread signs. [Discussion](https://www.academia.edu/128436302/The_Scope_and_Purpose_of_Encrypted_Writing_at_Qumran)
 
 Earlier catalogue submissions #861, #864 and #867 concern other passages. This sweep reports research opportunities and makes no new decipherment claim.
+
+## Blind shape checks on leads 3875, 3876, 3878, 3879, 3880 and 3884 (29 Nov 2026, after the merge of PR #868)
+
+Brice Dudout (with Claude), comment on PR #868 (29 Nov 2026, https://github.com/dbourdeau/cyphersolver/issues/868;
+an earlier version of plate 1 was posted on PR #867 on 27 Nov). [contributor's report, not checked here: no plate, crop
+or answer file is in the repository.]
+
+Blind shape plates on the infrared images (924 nm, SQE API and IAA IIIF; photographs by Shai Halevi, Leon Levy DSS
+Digital Library, IAA; used for private study, nothing shared). The reader, Brice Dudout, does not read Hebrew or the
+cryptic scripts; for each question he saw one framed sign and picked the closest shape among options, each option one
+letter shown by secure examples of the same hand, with no letter names. For 4Q362 the examples were placed by Oliveiro's
+transcription (DSD 33, 2026); for 4Q249p (Cryptic A) by the Qumran-Digital diplomatic transcription (version 2026-10-06),
+using only letters it gives as extant and certain. Each selection rule was hashed before any thumbnail existed; each
+plate had three hidden controls, all answered right.
+
+**Plate 1, 4Q362 (IAA plate 901)**: rule sha256 `6f524102…`, controls qof, shin, mem 3/3, answers sha256 `02d7f061…`.
+Fragment numbers are Oliveiro's, then IAA plate 901's (the two series differ; the leads' `shelfmark` carries the IAA
+number and `folio_note` Oliveiro's).
+
+| lead | sign | options shown | answer | outcome (contributor's wording) |
+|---|---|---|---|---|
+| 3878 | Oliveiro frag. 18 = IAA 901 fr. 21, l. 2, first sign at the right edge | lamed · nun · he | **nun** | the shape supports nun; lamed loses its shape support |
+| 3880 | Oliveiro frag. 6 = IAA 901 fr. 9, l. 2, last sign | vav · yod · resh | cannot distinguish | no change |
+| 3876 | Oliveiro frag. 7 = IAA 901 fr. 7, l. 1, last trace | aleph · nun · yod | cannot distinguish | no change |
+| 3879 | Oliveiro frag. 2 = IAA 901 fr. 1, l. 5, unmatched sign | het · bet · nun | none of these | weak support for a letter not attested in 4Q362 (zayin or samekh, as Oliveiro suggests) |
+| 3875 | Oliveiro frag. 14 = IAA 901 fr. 14, l. 3, erased sign | yod · vav · he | none of these | no change (an erased letter need not keep its shape) |
+
+**Plate 3, 4Q249p (IAA plate 589, Cryptic A)**: rule sha256 `c25eba5e…` (frozen with the crop script), controls resh,
+he, bet 3/3, answers sha256 `769f35b3…`.
+
+| lead | sign | options shown | answer | outcome (contributor's wording) |
+|---|---|---|---|---|
+| 3884 | frag. 1 l. 3 (IAA 589-3), first of the two last signs (Qumran-Digital: doubtful bet) | he · bet · resh | **he** | the shape points to he, not bet; one blind question only, a hint, not a reading; the line end could be ...הב rather than ...בב |
+| 3884 | frag. 1 l. 3, last sign (second doubtful bet) | tsade · shin · bet | none of these, note "3" | the sign is shaped like the digit 3 (the reader confirmed the note means the shape, not option 3); not tsade, shin or bet as written elsewhere in this hand; weak doubt on the second bet |
+
+No questions on the other places of lead 3884 (l. 2: only two bars survive; the traces on l. 3 and l. 11 are dots or
+feet of letters). Plate 2 (4Q363, leads 3873 and 3874) is recorded in `research/sweep_2026-11-22_4q363/README.md`.
+
+These are shape opinions by a non-specialist and make no claim to a new reading; no person who reads Hebrew has checked
+the plates. Over eight leads: one sign narrowed (3878: nun), one doubtful letter given a different shape (3884: he for
+bet), three places with weak support for a sign not seen elsewhere in the same hand (3879, 3874, the second sign of
+3884), four leads unchanged. All stay open; the result is noted in each lead's `status` in `research/leads.json`.
