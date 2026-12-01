@@ -71,6 +71,8 @@ def cmd_counts(a):
     from adapters import load as load_adapter
     st = load(a.dir)
     ad = load_adapter(st['card']['source'])
+    if hasattr(ad, 'configure'):
+        ad.configure(st['card'])
     c = ad.counts(st['card']['terms'])
     st['card']['counts'] = c
     save(a.dir, st)
@@ -84,6 +86,8 @@ def cmd_harvest(a):
     st = load(a.dir)
     card = st['card']
     ad = load_adapter(card['source'])
+    if hasattr(ad, 'configure'):
+        ad.configure(card)
     rows = st['rows']
     nxt = max([r['n'] for r in rows.values()], default=0) + 1
     terms = [t for t in card['terms'] if card.get('counts', {}).get(t, 1) > 0]
@@ -126,7 +130,9 @@ def cmd_harvest(a):
 
 def compact(r):
     yrs = '-'.join(str(x) for x in [r.get('year_from'), r.get('year_to')] if x) or 'undated'
-    return {'n': r['n'], 'title': r.get('title'), 'desc': (r.get('desc') or '')[:400], 'path': r.get('path'),
+    # 1,500 characters: adapters put the matched passage ("context: ...") after the record head, and a 400-character
+    # cut hid it from triage and rank on the Leiden run (30 Nov 2026)
+    return {'n': r['n'], 'title': r.get('title'), 'desc': (r.get('desc') or '')[:1500], 'path': r.get('path'),
             'years': yrs, 'level': r.get('level'), 'digitized': r.get('digitized'), 'inst': r.get('institution'),
             'terms': r['terms']}
 
