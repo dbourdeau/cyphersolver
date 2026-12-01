@@ -4,7 +4,7 @@ Statuten.
 
 § 1. Das Übelnehmen oder [?leicht] beleidigt sein ist streng und heilig verboten.
 
-§ 2. Geheimnisze [?untereinander] zu haben ist ein [?großes] Vergehen, wird von den andern übel aufgenommen und
+§ 2. Geheimnisze [?untereinander] zu haben ist ein großes Vergehen, wird von den andern übel aufgenommen und
 strenge durch 25 harte Schläge bestraft werden.
 
 § 3. Mord und Diebstahl sind ebenfalls verboten und durch 50 Schläge bestraft.

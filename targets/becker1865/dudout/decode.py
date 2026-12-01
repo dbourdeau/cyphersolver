@@ -4,8 +4,10 @@
 '=' = line-end hyphen; numbers (#25) and paragraph marks are in clear.
 Tokenizer as in the work folder: a run of small o's is split at the gaps,
 and a group of 1/2/3 o's is the sign o1/o2/o3.
-Usage: python dudout/decode.py > dudout/decryption_v1.txt   (from targets/becker1865)"""
-import os, re
+Usage: python dudout/decode.py > dudout/decryption_v1.txt   (from targets/becker1865)
+       python dudout/decode.py dudout/transcription_v2.txt > dudout/decryption_v2.txt
+       (transcription v2: one sign re-read on the image after the measure, outside the freeze; see NOTES.md)"""
+import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 V = os.path.join(HERE, '..', 'verification')
 TOK = re.compile(r'§\d|#\d+|o+|[A-Za-np-z0-9+\-.@]"?|,|=| ')
@@ -15,7 +17,8 @@ for l in open(os.path.join(V, 'key_v1.tsv'), encoding='utf-8'):
         continue
     c, v = l.rstrip('\n').split('\t')
     key[c] = v
-for l in open(os.path.join(V, 'transcription_v1.txt'), encoding='utf-8'):
+TR = sys.argv[1] if len(sys.argv) > 1 else os.path.join(V, 'transcription_v1.txt')
+for l in open(TR, encoding='utf-8'):
     m = re.match(r'^([RV]\d\d): (.*)$', l.rstrip('\n'))
     if not m:
         continue
