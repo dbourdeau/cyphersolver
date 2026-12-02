@@ -513,3 +513,21 @@ Route 2, the red reader's hand from the whole manuscript (redref.py, red1r2.py, 
   Agreeing with the earlier reading at 0.5 or more: 6.3 ت, 6.4 ل, 6.6 ا, 7.3 ا, 6.11 ر.
 - Proposal now: [.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير (was [.]تي ظريف عاد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير).
 - What is left cannot come from this image: 4.12, 5.12, 6.8 and word 7 have too little red left for any reader.
+
+## Verso show-through and joint decode (2 Dec 2026)
+
+Two further tests on verse 2 (2 Dec 2026, later; no reading):
+- Show-through on the verso. The mirrored image of f. 1v (0084_0007) was registered to f. 1r by correlating the recto's
+  black ink with the verso's paper tone after its own ink was masked (`solve_1r2/showthrough_reg.py`): one clear peak,
+  88 px across and 8 px up, z = 6.6, so recto ink does show on the back. The show-through map
+  (`solve_1r2/showthrough.py`) is far too weak to give letter shapes: the well-preserved cipher lines 5-6 cannot be
+  made out on it, the red glosses leave nothing, and the band of the covered plain copy (lines 9-12) shows only paper
+  texture. Closed, negative.
+- Joint decode (`solve_1r2/joint.py`). Evidence combined: the red-hand classifier's probabilities at the open places,
+  the fixed letters at places written with verse 1 signs, the identity of the signs 6.12 and 7.1, and word and
+  word-pair counts from the verse corpus. Best per word: word 1 متي, then حتي, ستي, فتي; word 2 شريف, then غريب, شريب;
+  word 3 جاه, جاد, عاد, حاد within one unit; word 6 البراري, then الدراري, السراري; word 9 ثاير. Word 4 does not come
+  out as بالمطيه (the classifier has no usable red at 5.12 and 6.1, and the word is rare), so that word rests on the
+  sign evidence alone. Word 7 with the sign of 6.12 in the middle: فيا, ليك, ويا, ايا lead, none separated.
+  The decode supports شريف and ثاير, puts ب beside د at 6.8 (البراري, "the wilds", against الدراري), and separates
+  nothing at 4.12, 5.5 or word 7. No change to the proposal; verse 2 stays not deciphered.
