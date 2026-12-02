@@ -93,7 +93,7 @@ A(f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The signs of LJS 51: how they are used, how they are shared · Penn LJS 51</title>
 <meta name="description" content="A reading of the {len(cat['chains'])} cipher alphabets of Penn LJS 51: how a sign is used, which shapes are shared, and the strangest signs in the book. Every sign links to its row in the full sign list.">
-<link rel="stylesheet" href="../ljs51-keys/keys.css">
+<link rel="stylesheet" href="keys.css">
 <link rel="stylesheet" href="story.css">
 </head>
 <body><a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to the story</a>

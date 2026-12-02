@@ -2,6 +2,10 @@
 
 Run with --images PATH pointing to output/ljs51 (reader crops and master TIFFs).
 The public viewer uses only the checked-in files under docs/ljs51-keys.
+
+RETIRED 1 Dec 2026: the viewer was replaced by the sign list (docs/ljs51-signs/, tools/ljs51_key_tables.py), which
+also carries the two companion ciphers (keys_eye/48r.8.json, 106v.6.json from companions_to_keys_eye.py).
+docs/ljs51-keys/ now holds only redirects; its files are in git history before that date. Do not rerun this script.
 """
 import argparse
 from collections import Counter, defaultdict
