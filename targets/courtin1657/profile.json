@@ -155,6 +155,30 @@
    "kind": "control",
    "what": "Blind sign plate courtin-0312 answered by Brice Dudout: rule hashed before any answer, 19 target signs and 3 hidden controls (3/3 passed); 17 as transcribed, 2 corrected (v069d.L8 86 -> 86:, v070g.L9 7: -> 7\"). Read count before and after: 213/216, unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Merge of PR #1164, decision by Daniel Bourdeau (2 Dec 2026): class 'read' stands at 207/216 sure words while the known-keys step is open. The values the reading uses that are not in the frozen KEY-A-1657.json (97 ga, 56: rupture, 74 Roy probable; 10^ vi, 35: pe, 3- m, 63- luy, 45: qui by sense; all post-freeze, untested) written to key_post_freeze.json and listed in outcome.key_file beside the frozen key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Maintainer reading review (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026): dudout/reading_29jun1657.md read as sentences against decryption.txt; grade A (coherent, holes scattered). The contributor's own grade B is kept as an author note.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "access",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Known-keys check of DECODE R4201 (Riksarkivet 'Chifferklaver låda II 82', 1657) attempted by the maintainers' agent: de-crypt.org record page and API refused by the session's network policy (proxy 403; WebFetch could not resolve the host); the sok.riksarkivet.se search answers a bot check (403); no copy of the record in the repository. Not compared; the write-up is held until it is.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -173,7 +197,10 @@
   "verification": [
    "none"
   ],
-  "key_file": "dudout/measure/KEY-A-1657.json",
+  "key_file": [
+   "dudout/measure/KEY-A-1657.json",
+   "key_post_freeze.json"
+  ],
   "first_break": true,
   "sign_check": [
    {
@@ -209,7 +236,7 @@
    {
     "item": "The key is not validated: the pre-registered held-out test failed (S1 0.814 < 0.85) and the held-out portion is spent",
     "blocker": "no-key-material",
-    "detail": "A fresh test needs another document in the same cipher: the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD 10/300/0/22/300) or the Riksarkivet key 'Chifferklaver låda II 82' (1657, DECODE 4201, not checked)"
+    "detail": "A fresh test needs another document in the same cipher: the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD 10/300/0/22/300) or the Riksarkivet key 'Chifferklaver låda II 82' (1657, DECODE 4201, not checked); R4201 attempted by the maintainers' agent on 2 Dec 2026: de-crypt.org refused by the session's network policy, sok.riksarkivet.se behind a bot check (403); still to be checked before the write-up"
    }
   ],
   "texts": [
@@ -227,12 +254,12 @@
     "summary": "Courtin recommends Abraham Duquesne and his secret plan to arm warships and fireships in France, surprise the Danish fleet in the Elbe or the Sound and burn it; ships lent by the Court or hired from private owners known to Duquesne, who himself fits out privateers in which Mazarin and the great of the kingdom take shares; an estimate of costs is enclosed; Duquesne waits for the King's orders before travelling to Prussia or Pomerania, lest the Danes take alarm.",
     "note": "216 cipher words, about 916 letters: 207 sure, 5 probable, 1 with a supplied letter, 3 unresolved; 213/216 (98.6 %) by sense, 207/216 (95.8 %) sure. Key built on images 068-069; the pre-registered test on image 070 failed (S1 0.814 < 0.85): read, key not validated.",
     "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "reader_kind": "model",
-     "independent": false,
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
      "date": "2026-12-02",
-     "note": "Read as French sentences 2 Dec 2026: every cipher stretch completes the clear sentence around it; three words unresolved, five probable, one supplied letter. Recorded by the agent that wrote the folder; not independent. The other maintainer may regrade."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in dudout/reading_29jun1657.md against dudout/decryption.txt: every bold cipher stretch completes the clear French sentence around it, from 'sieur Duquesne, chef d'escadre de marine' to 'secret et de l'a[d]resse'; the plan (arm warships and fireships in France, surprise and burn the Danish fleet in the Elbe or the Sound) runs without a break. Holes are scattered: 'des <19>s' twice, the noun 'la <78- 58: 5: 86:> de France', five probable words in braces, one supplied letter. A: coherent sentences with scattered holes. Post-freeze values are listed in key_post_freeze.json; images not seen by the reviewer. Author note (the contributor's own model, not independent): grade B, by Claude Opus 5.5 (for Brice Dudout), 2026-12-02: Read as French sentences 2 Dec 2026: every cipher stretch completes the clear sentence around it; three words unresolved, five probable, one supplied letter. Recorded by the agent that wrote the folder; not independent. The other maintainer may regrade."
     }
    }
   ],
