@@ -252,3 +252,18 @@ Every key surface now shows each sign's shape across the book: the key table of 
 (tools/ljs51_key_tables.py, last column), the sign list, the 3D book's key drawer and sign panel, and the visual keys,
 all from docs/ljs51-signs/shape_of.json (written by shapes/page.py; rerun tools/ljs51_key_tables.py after page.py, since
 shape numbers change between builds).
+
+## Visual keys retired; companion ciphers in the sign list (1 Dec 2026)
+
+The visual-keys viewer (docs/ljs51-keys/, build_visual_keys.py) is retired: the sign list (docs/ljs51-signs/) does its
+job, and docs/ljs51-keys/index.html and companions.html now redirect there, keeping the #cipher hash. Its files are in
+git history before this date; keys.css moved to docs/ljs51-signs/.
+The two companion ciphers, studied as targets of their own, are now in the sign list and the 3D book:
+companions_to_keys_eye.py writes keys_eye/48r.8.json (targets/ljs51f48r: 290 signs on 48r, 48v and 21r l.1-5) and
+keys_eye/106v.6.json (targets/qaysarani1350: 89 signs; the unread damaged group on l.7 gets no letter). Their boxes were
+checked by eye, one reader, against the companion samples and the transcriptions; corrections are in sign_relabels.json
+(round "companion 1 Dec 2026"): 106v l.6, 9, 11, 12 and 48v l.2 shifted by one where the segmenter cut too many or too
+few boxes; 106v l.7 (the damaged line) cannot be matched box by box and is left unlettered. 48r l.9: the boxes run
+Q W where the transcription has W Q (الاكانف); recheck_2x.md reads it as the scribe's transposition, so it was left as
+transcribed (the box order may come from overlapping boxes). Open: the shape grouping (shapes/page.py) predates the
+companions, so their signs show "not grouped by shape"; a second reader has not checked their boxes.
