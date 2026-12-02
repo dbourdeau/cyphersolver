@@ -6642,6 +6642,16 @@
    ],
    "what": "1r.2 verse 2: the reviewer confirmed a faded sign at the end of line 6 (verse 2 has 37 signs; the sign is not boxed or in the sign list yet). Metre search rerun with word 7 as three signs: no sequence that scans and makes a sentence.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "hypothesis",
+   "technique": [
+    "beam/DP decoding",
+    "contextual inference"
+   ],
+   "what": "1r.2 verse 2 tested by half-line, allowing the dropped first short that verse 1's second half shows (solve_1r2/metre3.py). Second half: ت[?]ي ال[?]راري + a lost word at the end of line 6 + يا ابن ثاير scans (e.g. تضيء الدراري فيك يا ابن ثاير); 6.4, 6.8 and the lost word are not fixed. First half: no wording of 4.12-6.2 scans with عاد بالم, so signs are probably lost at the ends of lines 4 and 5 as well. A frame, not a reading.",
+   "result": "partial"
   }
  ],
  "outcome": {

@@ -142,3 +142,11 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   37 signs and word 7 is three signs (the faded sign, 7.1, 7.2); the sign has no box yet and is not in the sign list,
   which still counts 76. Whether 6.12 and 7.1 are verse 1's ي was left open. Metre search rerun with the three-sign
   word 7 (solve_1r2/cfg3.json): still no sequence that scans and makes a sentence.
+- Second half, working hypothesis (1 Dec 2026, not a reading). Verse 1's second half as read opens with two long
+  syllables (ذو سو), the licensed dropping of the first short of a tawil half-line. Tested by half-line
+  (solve_1r2/metre3.py, cfg4.json): ت[?]ي ال[?]راري + a lost word of two or three syllables at the worn end of line 6
+  + يا ابن ثاير scans, with or without that dropped short; e.g. تضي(ء) / تجي(ء) / تحيي + الدراري + فيك / منك. The
+  letters of 6.4 and 6.8 and the lost word are not fixed, so this is a frame, not a text. The first half does not scan
+  with عاد بالم… in any wording of 4.12-6.2 as counted (only a short-long word in place of عاد scans, and عاد stands
+  on a clear red ع ا د): signs are probably also lost at the worn ends of lines 4 and 5, which is why a divider
+  follows 5.12 and 6.1-6.2 would be the tail of a word begun there.
