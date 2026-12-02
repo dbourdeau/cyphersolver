@@ -188,3 +188,40 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   6.1-6.2 ه + a sign under a red ring (هو or هم); 6.8, a bare stem, could be the و sign (2.12, 3.7) with its top hook
   worn off, and the small red hook over it is like the red و over those. Skeleton as it stands:
   قت[?] [?]ريف عاد بالم[?] | [?][?] | ت[?]ي ال[?]رار[?] | [faded sign] ي[?] | ابن ثاير.
+
+## Verse 2: proposed reading on the model's own sign calls (1 Dec 2026; low confidence, not established)
+
+The reviewer left every sign call to the model. Calls, each from the enlarged master, the measured matching
+(solve_1r2/match.py) and the red letters:
+
+| sign | call | basis | confidence |
+|---|---|---|---|
+| 4.12 | ح | a sign of its own (tall wavy stroke, close to but not the ق sign); the word | low |
+| 4.13 | ت | same sign as 6.3, whose red letter is ت | medium |
+| 4.14 | ي | two bars with a trace of the left curve: the barred-C ي of 5.3, 6.5, 7.8, faded | medium |
+| 5.1 | ش | a sign of its own under a large toothed red letter; the word | low |
+| 5.2 | ر | red letter (the sign measures nearer ل and م) | medium |
+| 5.3 | ي | barred-C sign, nearest verse 1's ي | high |
+| 5.4 | ف | the ف sign of 3.4 | high |
+| 5.5, 5.6, 5.7 | ع ا د | clear red ع and د; 5.6 is the ا sign | high |
+| 5.8-5.11 | ب ا ل م | signs of verse 1 (5.9 measured; 5.11 by eye, figure-of-eight like 2.13) | medium |
+| 5.12 | ر | crossed loop, nearest the ر sign; its red marks do not agree | low |
+| 6.1 | ه | build of the ه sign of 3.11 | low |
+| 6.2 | و | a sign of its own under a red ring; the word | low |
+| 6.3, 6.4, 6.5 | ت ل ي | red ت and a clear red ل; 6.5 the barred-C ي | medium |
+| 6.6, 6.7 | ا ل | clear red letters; 6.7 measured | high |
+| 6.8 | د | bare stem under a small red hook like the red د of 5.7; the word | low |
+| 6.9-6.11 | ر ا ر | measured matches | high |
+| 6.12, 7.1 | ي | one sign, nearest verse 1's open-C ي (4.9) | medium |
+| faded sign, end of line 6 | ا | the word | low |
+| 7.2 | ا | abraded; a loop and a tail along the crease, as the ا sign | low |
+| 7.3-7.5 | ا ب ن | measured (7.3, 7.4); 7.5 plainly the ن sign | high |
+| 7.6 | ث | a sign of its own under a red bowl with stacked dots; the rhyme | medium |
+| 7.7-7.9 | ا ي ر | ا sign, barred-C ي, ر sign | high |
+
+Text on these calls: حتي شريف عاد بالمر هو تلي الدراري ايا ابن ثاير
+"Even a sharif came back with what is bitter; he follows the bright stars, O son of an avenger."
+
+Standing: the words شريف (its ending), عاد, بال…, تلي, ال[?]راري, ابن, ثاير rest on high or medium calls. حتي, بالمر, هو,
+الدراري (its first letter) and ايا rest on low calls and on the choice of word. The line does not scan as tawil, and
+the sentence is weak, so this is a proposal and verse 2 is not counted as read.

@@ -344,6 +344,9 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   6.1-6.2 ه + a sign under a red ring (هو or هم); 6.8, a bare stem, could be the و sign (2.12, 3.7) with its top hook
   worn off, and the small red hook over it is like the red و over those. Skeleton as it stands:
   قت[?] [?]ريف عاد بالم[?] | [?][?] | ت[?]ي ال[?]رار[?] | [faded sign] ي[?] | ابن ثاير.
+- Proposed reading on the model's own sign calls (the reviewer left them to the model; table in reading_1r.2.md):
+  حتي شريف عاد بالمر هو تلي الدراري ايا ابن ثاير. Low confidence on حتي, بالمر, هو, the د of الدراري and ايا; it does not scan
+  and the sentence is weak. Not counted as read.
 
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
