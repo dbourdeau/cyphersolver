@@ -93,7 +93,7 @@ A(f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The signs of LJS 51: how they are used, how they are shared · Penn LJS 51</title>
 <meta name="description" content="A reading of the {len(cat['chains'])} cipher alphabets of Penn LJS 51: how a sign is used, which shapes are shared, and the strangest signs in the book. Every sign links to its row in the full sign list.">
-<link rel="stylesheet" href="../ljs51-keys/keys.css">
+<link rel="stylesheet" href="keys.css">
 <link rel="stylesheet" href="story.css">
 </head>
 <body><a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to the story</a>
@@ -175,7 +175,7 @@ A(f'''<!doctype html>
 <section class="about"><h2>About this page</h2>
 <p>The sign images are tiles from the reviewed sign list (<a href="index.html">All cipher signs, grouped</a>); each shows the first occurrence of its sign, with the letter the key gives it. The counts of ciphers, signs and occurrences are taken from that list, with one change: the list keeps 20r.8 and 47r.1, the two halves of one cipher, as two entries, and they are counted here as one cipher, their matching signs as one sign. The divider styles and the shape names come from the transcription records of the ciphers; the shapes shown under “shared” were checked by eye on the tiles, and shapes the records name that turned out to be other shapes were left out. The families are the similarity groups of the 3D book’s viewer.</p></section>
 </main>
-<footer class="wrap">Manuscript images: University of Pennsylvania, Kislak Center, LJS 51, via <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">OPenn</a>. See also the <a href="index.html">full sign list</a>, <a href="shapes.html">the signs grouped by shape</a>, the <a href="../ljs51-keys/index.html">visual keys by folio</a> and the <a href="../library/index.html">3D book</a>.</footer>
+<footer class="wrap">Manuscript images: University of Pennsylvania, Kislak Center, LJS 51, via <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">OPenn</a>. See also the <a href="index.html">full sign list</a>, <a href="shapes.html">the signs grouped by shape</a> and the <a href="../library/index.html">3D book</a>.</footer>
 </body></html>
 ''')
 (D / 'ljs51-signs/story.html').write_text(''.join(parts), encoding='utf-8')

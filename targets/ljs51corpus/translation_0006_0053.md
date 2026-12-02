@@ -45,8 +45,8 @@ the Arabic).
 | 11r.10 | 11r l.10-11v l.3; pt 11v l.5-6 | low | low |
 | 11v.11 | 11v l.11-14; pt 12r l.3-4 | medium | high |
 | 12r.8 | 12r l.8-14; pt 12v l.2-3 | medium | low |
-| 12v.8 | 12v l.8-10; candidate pt 13r l.5-8 | low | low |
-| 12v.11 | 12v l.11-13; candidate pt 13r l.5-6 | low | low |
+| 12v.8 | 12v l.8-10; pt not in the MS (verse found outside, solve_12v/) | high | medium |
+| 12v.11 | 12v l.11-13; pt not in the MS (verse found outside, solve_12v/) | high | medium |
 | 13r.11 | 13r l.11-13v l.1 | high | high |
 | 13v.10 | 13v l.10-14r l.3 | high | medium |
 | 14v.7 | 14v l.7-16v l.6; pt 16v l.7-17v l.4 | high for five re-read words, medium for the rest | medium |
@@ -706,47 +706,47 @@ him; and the two verses [are]:"
 
 ---
 
-## 12v.8 (f. 12v l.8-10; candidate plaintext f. 13r l.5-8)
+## 12v.8 (f. 12v l.8-10; plaintext not in the manuscript: first verse of a two-verse piece by ʿAbd al-Ṣamad ibn al-Muʿadhdhal)
 
 **Arabic plaintext:**
 
-ان الحجي ان التقي تقنعني بقولهم هذا او وزير الشام
+تكلفني اذلال نفسي لعزها وهان عليها ان اهان لتكرما
 
-**Translation (tentative):**
+**Translation:**
 
-> Indeed the intelligence (al-ḥijā), indeed the piety - you content me (tuqniʿunī; the compiler: for tuqniʿīnī,
-> feminine) with their saying: "This [one], or the vizier of Syria."
+> She charges me with humbling myself for her glory, and it weighs lightly on her that I be humbled so that she may
+> be honoured.
 
-**Metre:** not identified.
+**Metre:** ṭawīl (scanned here).
 
-**Note:** sense not established; the attribution of this text as plaintext is itself only a candidate (the record: no
-plaintext stands on 12v, and the 13r lines after a different cipher block are the only candidates). The compiler's note
-on تقنعني (the original is تقنعيني, the dropped nūn permissible) at least ties the word to this exchange. Source: not
-checked.
+**Note:** the manuscript gives no plaintext (12v l.4-7: al-ʿAlāʾī "solved it and wrote nothing on it"). The verse was
+found on 1 Dec 2026 by an isomorph search of the classical Arabic poetry corpus (`solve_12v/REPORT.md`): the first of
+two verses attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/853) in the aldiwan.net collection (Ashaar
+dataset; its record links the Abu Dhabi diwan site, poem 53826, not opened). Dates: Arabic Wikipedia. Not checked against a printed edition. The f. 13r verses once
+proposed belong to 46v.11 + 13r.1.
 
 **Technique note:** 12v l.4-7: "And of what Shaykh Shihāb al-Dīn al-Mutarjim brought, saying that he wrote it for the
 most noble master al-ʿAlāʾī, may God extend his shade; he solved it and wrote nothing on it. They are two verses, each
-verse in a different pen, to make it harder, and he said: he will solve it. And the first:" 13r l.5-10: "The original
-is tuqniʿīnī, and it is not a solecism, so do not suspect them [of error], for dropping the nūn is permissible by
-implied construction (ʿalā l-taqdīr)."
+verse in a different pen, to make it harder, and he said: he will solve it. And the first:"
 
 ---
 
-## 12v.11 (f. 12v l.11-13; candidate plaintext f. 13r l.5-6)
+## 12v.11 (f. 12v l.11-13; plaintext not in the manuscript: second verse of the same piece, enciphered up to رب)
 
 **Arabic plaintext:**
 
-قلت لنفسي حين مال لي وزاره الشام وفعل الاتام
+تقول سل المعروف يحيى ابن اكثم فقلت سليه رب
 
-**Translation (tentative):**
+**Translation:**
 
-> I said to my soul when it inclined to me (or: when he inclined to me): "The vizierate of Syria, and the deed of
-> [al-atām: not construed; perhaps al-aytām 'the orphans' or al-āthām 'the sins']."
+> She says: "Ask Yaḥyā ibn Aktham for a favour." I said: "Ask him yourself, O lord [of Yaḥyā ibn Aktham]."
 
-**Metre:** not identified.
+**Metre:** ṭawīl (scanned here).
 
-**Note:** sense not established; a candidate plaintext only, as for 12v.8 (the two "verses in different pens"). Both
-candidates name the vizier(ate) of Syria, which supports their belonging together. Source: not checked.
+**Note:** the cipher stops at رب; the verse ends ربَّ يحيى بن أكثما, a repeat of the name in the first hemistich, which
+the cipherer left for the reader to supply (bracketed in the translation). Yaḥyā ibn Aktham (d. 857) was chief judge
+under al-Maʾmūn, accused throughout his career of pederasty (English Wikipedia): the point is that she, not the poet,
+has power over him. Source as for 12v.8.
 
 **Technique note:** as for 12v.8: "They are two verses, each verse in a different pen, to make it harder"; 12v l.11
 "and the second".

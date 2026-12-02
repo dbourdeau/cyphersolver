@@ -1,0 +1,227 @@
+# 1r.2 (Penn LJS 51, f. 1r l.2-7): reading of 1 Dec 2026
+
+Signs are numbered line.position from the right, lines 2-7 of the page, on the boxes reviewed on the master image
+(OPenn 0084_0006). 76 signs: verse 1 = 2.1-4.10 (40 signs), verse 2 = 4.12-7.9 (36 signs); 4.11 is the faded word
+divider that ends verse 1. `|` marks a word divider (a stem under three dots) before the sign. Letters are model
+readings of the red letters and the sign shapes; the boxes, tracings and shape matches were reviewed by eye by Daniel
+Bourdeau for shape, not for the Arabic. No Arabist has checked the reading.
+
+## Verse 1 (read)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+ببابِ أميرِ المؤمنينَ غضنفرٌ / ذو سَورةٍ فاقت على كلِّ زائرِ
+
+"At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one."
+
+زائر is taken as "roaring" (from زأر, to roar, said of a lion); its commoner sense, from زار, is "visitor" ("whose fury
+surpasses every visitor"). The letters are the same either way.
+
+Both halves scan as tawil (the second with the first foot shortened). The final letters are the model's; they differ
+from the reviewer's earlier readings of the red letter at 2.11, 2.13, 3.14 and 4.9. The verse was not found in the OpenITI texts of
+700-900 AH nor in the 788,143-verse poetry corpus (`lang/corpora/ar-classical-poetry.txt`). Four letters rest on the
+word alone: 2.11 م, 3.1 غ, 3.8 س, 3.11 ه.
+
+| sign | div | letter | basis |
+|---|---|---|---|
+| 2.1 |  | ب | gloss (tooth) + group |
+| 2.2 |  | ب | gloss ب |
+| 2.3 |  | ا | gloss ا |
+| 2.4 |  | ب | gloss (tooth) + group |
+| 2.5 | yes | ا | group (ring-tail), faint ا |
+| 2.6 |  | م | word (امير); reviewer: same sign as 2.11 |
+| 2.7 |  | ي | gloss S-curl = dotless ي |
+| 2.8 |  | ر | gloss ر |
+| 2.9 | yes | ا | gloss ا |
+| 2.10 |  | ل | gloss ل |
+| 2.11 |  | م | word (المومنين) |
+| 2.12 |  | و | gloss و |
+| 2.13 |  | م | gloss م |
+| 2.14 |  | ن | word; reviewer: same sign as 2.16 |
+| 2.15 |  | ي | word; bowl sign |
+| 2.16 |  | ن | word; same sign as 3.3, 7.5 (ن) |
+| 3.1 |  | غ | word (غضنفر); gloss faint |
+| 3.2 |  | ض | gloss ض |
+| 3.3 |  | ن | gloss ں |
+| 3.4 |  | ف | gloss ف (reviewer: fits) |
+| 3.5 |  | ر | gloss ر |
+| 3.6 | yes | ذ | gloss: curl with a dot |
+| 3.7 |  | و | gloss و; sign of 2.12 |
+| 3.8 | yes | س | word (سوره); gloss faint |
+| 3.9 |  | و | gloss و; sign of 2.12 |
+| 3.10 |  | ر | group (crossed loop); reviewer: ر fits |
+| 3.11 |  | ه | reviewer: ه probable |
+| 3.12 | yes | ف | gloss: flat body, head, one dot = ف |
+| 3.13 |  | ا | gloss ا; ring-tail (one sign) |
+| 3.14 |  | ق | gloss: bowl with two dots = ق |
+| 4.1 |  | ت | gloss ت |
+| 4.2 | yes | ع | gloss ع |
+| 4.3 |  | ل | gloss ل |
+| 4.4 |  | ي | gloss S-curl = ي |
+| 4.5 | yes | ك | reviewer: ك |
+| 4.6 |  | ل | gloss ل |
+| 4.7 | yes | ز | gloss ز |
+| 4.8 |  | ا | gloss ا |
+| 4.9 |  | ي | bowl sign = ي (hamza seat) |
+| 4.10 |  | ر | faded crossed loop; gloss ر |
+
+## Verse 2 (not read)
+
+[?]تي [?]ري[?] عاد بالم[?] [?]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير
+
+The letters below are the state of the work, not a reading: no wording of the open words gives a line that scans, so
+one or more of these letters is wrong. An independent second pass over the red letters (a second model instance, not
+shown the readings) gave 9 of the 36 as unreadable or without red (5.8, 5.11, 5.12, 6.1, 6.5, 6.10, 6.12, 7.1, 7.2).
+Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8, and 6.12 = 7.1 (some too faint to compare).
+
+| sign | div | letter | basis |
+|---|---|---|---|
+| 4.12 | yes | ? | tall wavy stroke, a sign verse 1 does not use; red: a hook or cup, not readable |
+| 4.13 |  | ت? | stem and loop, the sign of 6.3 (ت); red: one thick stroke |
+| 4.14 |  | ي | smudged bars; red: a small cup (at 5x: a bowl with two marks above it, ت rather than ي) |
+| 5.1 | yes | ? | three bars; red: a large ك, ق or ف shape |
+| 5.2 |  | ر | reviewer: the crossed loop; red: a small hook |
+| 5.3 |  | ي | flat bowl, the sign of 2.7; red: a small cup |
+| 5.4 |  | ? | stem and bowl, close to 6.3; red: a flat stroke (ت, ب, ف or ن) |
+| 5.5 | yes | ع | red: a complete ع; a four-stroke zigzag, not the ع sign of 4.2 |
+| 5.6 |  | ا | ring with a long tail; red: thin stroke |
+| 5.7 |  | د | red: a clear د; a triangle, a sign verse 1 does not use |
+| 5.8 | yes | ب | zigzag; red gone |
+| 5.9 |  | ا | ring with a long tail; red: faint stroke |
+| 5.10 |  | ل | red: ل |
+| 5.11 |  | م | ring on a stem with a blob, the sign of 2.13; red not readable |
+| 5.12 |  | ? | ladder-like sign; red: three dots and no letter body |
+| 6.1 | yes | ? | a 7-like sign with bars; red: two specks |
+| 6.2 |  | ه | red: a small ring; upright zigzag with a dot |
+| 6.3 | yes | ت | red: flat bowl with two dots; stem and loop |
+| 6.4 |  | ? | a plain circle, a sign of its own (reviewer) and not the ل sign; red: a clear ل |
+| 6.5 |  | ي | two bars; no red letter left |
+| 6.6 | yes | ا | ring with a long tail; red: clear stroke |
+| 6.7 |  | ل | red: clear ل |
+| 6.8 |  | ? | a plain slanted stem; red: a low wavy mark |
+| 6.9 |  | ر | crossed loop; red: small hook |
+| 6.10 |  | ا | ring with a long tail; no red |
+| 6.11 |  | ر | crossed loop; red: faint hook |
+| 6.12 |  | ? | open C with a dot, the sign of 7.1; red: one short dash |
+| 7.1 | yes | ? | open C with a dot, the sign of 6.12; red: a speck |
+| 7.2 |  | ? | abraded cluster on a crease; red: one dot |
+| 7.3 | word | ا | ring with a long tail; red: clear stroke |
+| 7.4 |  | ب | zigzag with a dot; red: flat stroke |
+| 7.5 |  | ن | ٣-shape with a tail; red: bowl with a dot |
+| 7.6 | yes | ث | red: flat stroke with stacked dots (ث or ت); two slanted strokes with a hook |
+| 7.7 |  | ا | ring with a long tail; red: faint stroke |
+| 7.8 |  | ي | two bars; red: a wedge with a tail, perhaps a hamza |
+| 7.9 |  | ر | crossed loop; red: hook |
+
+Dividers (2 Dec 2026, with the second attempt below): a divider stroke follows 7.9 and closes the cipher (box review).
+The dividers after 4.14 (before 5.1) and after 5.12 (before 6.1) are on the enlarged crops of the worn line ends but not
+in the reviewed boxes; the one before 6.1 is new and makes ten word groups. In the div column, `word` marks a word break
+that the words need but that has no divider stroke on the page: before 7.3 there are two dots above the sign and no stem.
+
+## Verse 2, second attempt (1 Dec 2026)
+
+Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not read):
+- Word division. Enlarged crops of the worn left ends of lines 4-6 show a word divider (dots over a stem) after 4.14,
+  after 5.12 and after 6.12. The one after 5.12 is not in the reviewed boxes: with it, 5.8-5.12 (بالم + one sign) is a
+  word and 6.1-6.2 (one sign + ه) is a word of its own, ten word groups instead of nine. Left of the divider that closes
+  line 6 there is more faint ink (a short upright stroke and two low strokes, about x 700-780 of the master): possibly a
+  lost sign at the line end, not established.
+- 6.12 and 7.1 (one sign, label S29) have the form of verse 1's ي at 4.9 (an open C), fainter and with a heavier top.
+  As ي they give ال[?]راري (البراري, الدراري, الذراري, السراري are the words of that shape in the verse corpus) and
+  ي + the abraded 7.2, which with the next word would be يا ابن ثاير. That wording does not scan: a tawil line must
+  end short-long-long-short-long-short-long, and راري يا ابن ثاير puts a long syllable where the first short is needed.
+  So one of 6.10 (ا, by shape; its red letter is gone), S29 = ي, or the two-sign count of 7.1-7.2 is wrong.
+- Syllable count. With 36 signs and the long vowels and closed syllables that the firm pieces already hold, the line
+  as counted has at most about 25 syllables; tawil needs 28. Signs are missing from the count, or the line is defective
+  (verse 1's second half is itself one syllable short as read: ذو سوره where له سوره or وذو سوره would scan).
+- Searches. Web search for the verse 1 wording and for its key words: nothing. Verse corpus (788,143 verses): 41 verses
+  end in ثاير, none with ابن before it and none with عاد, بالم or a word of the ال[?]رار[?] shape; word-pair search
+  over the slots (each open sign as any letter) gave no pair that carries across two slots except يا ابن.
+- Red letters looked at again at 5x and 6x: over 4.14 a bowl with two marks above it (ت rather than ي); over 6.3 a
+  bowl with dots (ت or ن); over 6.4 a clear ل; over 6.2 a ring (ه). None of this fixes a word.
+- Metre search (solve_1r2/metre.py, metre2.py): vowelled word forms from the verse corpus (317,196 bare forms) are
+  fitted to each word slot's sign pattern, and a beam keeps only word sequences that scan as tawil, ranked by word
+  and word-pair counts. Check on verse 1: the line scans only with a short-long word where ذو stands (له, لها, على
+  come out), so verse 1's second half is a syllable short as written. Verse 2 with the 36 signs as read and the ten
+  word groups: no sequence scans. With the looser settings (second foot free, word 7 of two to four letters, a lost
+  first letter, a lost word before word 7, words 4 and 4b joined) sequences scan, but none makes a sentence. Verse 2
+  stays unread: the open signs and the missing syllables leave the line under-determined.
+- Reviewer's call (1 Dec 2026): the faint ink left of the divider at the end of line 6 is a sign. Verse 2 then has
+  37 signs and word 7 is three signs (the faded sign, 7.1, 7.2); the sign has no box yet and is not in the sign list,
+  which still counts 76. Whether 6.12 and 7.1 are verse 1's ي was left open. Metre search rerun with the three-sign
+  word 7 (solve_1r2/cfg3.json): still no sequence that scans and makes a sentence.
+- Second half, working hypothesis (1 Dec 2026, not a reading). Verse 1's second half as read opens with two long
+  syllables (ذو سو), the licensed dropping of the first short of a tawil half-line. Tested by half-line
+  (solve_1r2/metre3.py, cfg4.json): ت[?]ي ال[?]راري + a lost word of two or three syllables at the worn end of line 6
+  + يا ابن ثاير scans, with or without that dropped short; e.g. تضي(ء) / تجي(ء) / تحيي + الدراري + فيك / منك. The
+  letters of 6.4 and 6.8 and the lost word are not fixed, so this is a frame, not a text. The first half does not scan
+  with عاد بالم… in any wording of 4.12-6.2 as counted (only a short-long word in place of عاد scans, and عاد stands
+  on a clear red ع ا د): signs are probably also lost at the worn ends of lines 4 and 5, which is why a divider
+  follows 5.12 and 6.1-6.2 would be the tail of a word begun there.
+- Conjecture tested and not adopted (1 Dec 2026): ذاك كريم عاد بالمشرفيه / تلك الدراري [..] يا ابن ثاير. It scans in
+  both halves with the dropped first short (solve_1r2/cfg5.json), and the red letters over 4.12-4.14 can be read
+  ذ ا ك. Against it: 4.13 is the sign of 4.1 and 6.3 (ت), not the ا sign; 6.5 has the open-C form of verse 1's ي
+  (2.7), not a form of its own, so تلك needs ي read as ك; بالمشرفيه needs two signs (ر ف) after 5.12, where the page
+  shows a word divider and then clean paper. With the signs as they stand (… عاد بالم[?] | [?]ه | تلي …) neither half
+  scans. Verse 2 stays unread.
+- Measured sign matching (1 Dec 2026, solve_1r2/match.py): ink of each sign cut from the master (dark against the
+  local background, red removed), scaled to one frame, and compared by chamfer distance over small rotations,
+  stretches and shifts, plus a size term. Calibrated on verse 1, where the letters are known: same-letter pairs sit
+  below different-letter pairs 93% of the time, and the nearest neighbour of a verse 1 sign has its letter in 27 of
+  30 cases. The method is weak on faded signs and wide boxes (it misses 7.5, which by eye is plainly the ن sign).
+  Verse 2 signs matching a verse 1 sign below the 1% level of different-letter pairs: 5.6, 5.9, 6.10, 7.3, 7.7 (ا),
+  6.7 (ل), 6.9, 6.11, 7.9 (ر), 7.4 (ب). New from it, checked by eye afterwards:
+  - 5.4 is the ف sign of 3.4 (stem, bowl, closing loop), not a new sign: word 2 ends in ف, so [?]ريف, and شريف if
+    5.1 (a new sign, under a toothed red letter) is ش.
+  - 4.12 is nearest the ق sign of 3.14 (a tall wavy stroke), at the edge of the strong level.
+  - 4.13 and 6.3 are one sign, but it is not the form of verse 1's ت at 4.1; the letter ت for it rests on the red
+    letter over 6.3 alone.
+  - 5.3 and 6.5 are one sign and nearest verse 1's ي; 4.14 (two detached bars, faded) does not match them.
+  - 6.12 and 7.1 are nearest verse 1's ي (4.9) but not within the strong level; 5.2 is nearest the ل and م signs
+    by measure while its red letter is ر.
+  - No match for 5.5, 5.7, 5.12, 6.1, 6.4, 6.8, 7.2, 7.6: these stay signs of their own.
+  Conjecture from this for the opening, not adopted: قتل شريف عاد بالم… (it scans with the dropped first short).
+- After the matching (1 Dec 2026): whole-line metre search with word 1 = قت[?] and word 2 = [?]ريف
+  (solve_1r2/cfg6.json): no wording scans, with or without the dropped first short in either half, so the metre
+  cannot be used to choose words while signs are missing. By eye, two more possible identities, neither measured as
+  a match: 6.1 has the build of the ه sign of 3.11 (broken top strokes, a stem, a bowl below), which would make
+  6.1-6.2 ه + a sign under a red ring (هو or هم); 6.8, a bare stem, could be the و sign (2.12, 3.7) with its top hook
+  worn off, and the small red hook over it is like the red و over those. Skeleton as it stands:
+  قت[?] [?]ريف عاد بالم[?] | [?][?] | ت[?]ي ال[?]رار[?] | [faded sign] ي[?] | ابن ثاير.
+
+## Verse 2: proposed reading on the model's own sign calls (1 Dec 2026; low confidence, not established)
+
+The reviewer left every sign call to the model. Calls, each from the enlarged master, the measured matching
+(solve_1r2/match.py) and the red letters:
+
+| sign | call | basis | confidence |
+|---|---|---|---|
+| 4.12 | ح | a sign of its own (tall wavy stroke, close to but not the ق sign); the word | low |
+| 4.13 | ت | same sign as 6.3, whose red letter is ت | medium |
+| 4.14 | ي | two bars with a trace of the left curve: the barred-C ي of 5.3, 6.5, 7.8, faded | medium |
+| 5.1 | ش | a sign of its own under a large toothed red letter; the word | low |
+| 5.2 | ر | red letter (the sign measures nearer ل and م) | medium |
+| 5.3 | ي | barred-C sign, nearest verse 1's ي | high |
+| 5.4 | ف | the ف sign of 3.4 | high |
+| 5.5, 5.6, 5.7 | ع ا د | clear red ع and د; 5.6 is the ا sign | high |
+| 5.8-5.11 | ب ا ل م | signs of verse 1 (5.9 measured; 5.11 by eye, figure-of-eight like 2.13) | medium |
+| 5.12 | ر | crossed loop, nearest the ر sign; its red marks do not agree | low |
+| 6.1 | ه | build of the ه sign of 3.11 | low |
+| 6.2 | و | a sign of its own under a red ring; the word | low |
+| 6.3, 6.4, 6.5 | ت ل ي | red ت and a clear red ل; 6.5 the barred-C ي | medium |
+| 6.6, 6.7 | ا ل | clear red letters; 6.7 measured | high |
+| 6.8 | د | bare stem under a small red hook like the red د of 5.7; the word | low |
+| 6.9-6.11 | ر ا ر | measured matches | high |
+| 6.12, 7.1 | ي | one sign, nearest verse 1's open-C ي (4.9) | medium |
+| faded sign, end of line 6 | ا | the word | low |
+| 7.2 | ا | abraded; a loop and a tail along the crease, as the ا sign | low |
+| 7.3-7.5 | ا ب ن | measured (7.3, 7.4); 7.5 plainly the ن sign | high |
+| 7.6 | ث | a sign of its own under a red bowl with stacked dots; the rhyme | medium |
+| 7.7-7.9 | ا ي ر | ا sign, barred-C ي, ر sign | high |
+
+Text on these calls: حتي شريف عاد بالمر هو تلي الدراري ايا ابن ثاير
+"Even a sharif came back with what is bitter; he follows the bright stars, O son of an avenger."
+
+Standing: the words شريف (its ending), عاد, بال…, تلي, ال[?]راري, ابن, ثاير rest on high or medium calls. حتي, بالمر, هو,
+الدراري (its first letter) and ايا rest on low calls and on the choice of word. The line does not scan as tawil, and
+the sentence is weak, so this is a proposal and verse 2 is not counted as read.

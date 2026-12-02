@@ -25,6 +25,8 @@ RULE = {"ا": "1/1", "ب": "2/1", "ج": "3/1", "د": "4/1", "ه": "1/2", "و": "
         "ش": "3/6", "ت": "4/6", "ث": "1/7", "خ": "2/7", "ذ": "3/7", "ض": "1/8", "ظ": "2/8", "غ": "3/8"}
 _tg = Path(__file__).resolve().parents[1] / "targets" / "ljs51corpus" / "tree_glosses.json"
 TREES = {t["n"]: t for t in json.loads(_tg.read_text(encoding="utf-8"))["trees"]} if _tg.exists() else {}
+# pages that carry their own key figure in the write-up text (tools/build_ljs51_writeups.py PARTIAL_READ): no table added
+NO_TABLE = {"1r.2"}
 _cache = {}
 
 
@@ -103,7 +105,7 @@ what was counted: the two ṣād trees and the damaged lām (#49) discussed abov
 have lost its dot) and 3/5 under a nūn gloss (#69), which need a second look at the manuscript.
 Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by its branches, which there agree with the compiler&rsquo;s plaintext.
 The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
-             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from the compiler&rsquo;s plaintext
+             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from {'the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the compiler&rsquo;s plaintext'}
 ({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
 <a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.
 The last column gives the sign&rsquo;s shape across the whole book: the same drawn shape in other ciphers, whatever letter it stands for there
@@ -161,7 +163,7 @@ def main():
         if not m:
             skipped += 1; continue
         chain = m.group(1).strip().replace("&#x27;", "'")
-        if inject(path, chain):
+        if chain not in NO_TABLE and inject(path, chain):
             done += 1
         else:
             skipped += 1
