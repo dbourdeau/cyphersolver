@@ -395,6 +395,27 @@ Verse 2, metre found and the eighth word settled (1 Dec 2026, later the same day
   writeups/1r.2.html and in translation_supplement.md. The corpus tables (chains_all.json, texts/) still carry verse 1
   with "[... 9]" for verse 2: the page's count stays 40 of 76 until the verse 2 reading is reviewed.
 
+Verse 2: the proposed reading did not pass review (1 Dec 2026, evening). Verse 2 stays not deciphered.
+- Blind re-read. A separate instance of the model was given the stretched tiles of the 33 glossed signs and no wording.
+  It agreed on the clear red letters only: ل at 6.4 and 6.7 (high), ا at 6.6 and 7.3 (high), the ن or ت bowl at 6.3
+  (high), ه at 6.2, ن at 7.5, ث at 7.6, ر at 7.9, dots only over 6.1 and 6.5. It did not arrive at the letters the
+  proposal needs elsewhere: 5.1 (it gave لا, ك, ى, not ش), 4.12 (د, ك, ر), 4.13 (ا, ل: one upright), 5.2 (ل, ن, ك),
+  5.4 (ب, with a dot below), 5.12 (a loop on a stem: ف, و, م), 6.8 (ل, س, ن), 7.2 (dots: ت, ن, ي). On the signs: 6.2 is
+  the sign of 3.11 (yes); 6.1 as the ي sign (cannot tell, leaning no); 6.12 = 7.1 (yes) and = 4.9 (leaning yes); 7.2 as
+  the ا sign (cannot tell: the crease runs down to the left, the ا tail curves right); 4.2 and 5.5 differ (yes);
+  6.8 and 5.7 differ, 6.4 and 6.7 differ (yes).
+- Prosody review. A separate instance, given only the two lines, scanned verse 1 as tawil (kharm at the start of the
+  second half, rare there; a dropped و is possible) and verse 2 as 11 + 10 syllables, six short of tawil, failing at
+  the fourth syllable. First half acceptable rajaz; the second half's ending (short long) is not a canonical rajaz
+  close, and the halves do not rhyme with each other. Sense: grammatical but flat; عاد بالمطيه odd (one returns على a
+  mount). Likelier words named for their slots: بالمنيه, البراري. Verdict: unlikely to be the intended partner of
+  verse 1; words probably missing or misdivided around شريف عاد and before يا ابن.
+- So the wording فتي شريف عاد بالمطيه تلي الدراري يا ابن ثاير is kept as a proposal only (keys_eye verse_2: state
+  "not read", the letters with question marks). Firm: عاد, بالم, ل at 6.4 and 6.7, ابن, ثاير, and that some letters
+  have two signs (ع at 4.2 and 5.5).
+- Blocker for the rest: illegible. The red letters over 4.12-5.4, 5.8-5.12, 6.8-7.2 do not resolve on the one image
+  online even after the stretch, and two readers of the same pixels disagree on them.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
