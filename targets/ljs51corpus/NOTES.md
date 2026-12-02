@@ -768,6 +768,26 @@ Red reference set cleaned and the classifier retrained (2 Dec 2026, evening; no 
   the letter, 5.12 is ه. 6.8 with the mark at its left: ب 0.42, س 0.18 (before ب 0.16-0.36): ب is kept.
 - Verse 2 stays not deciphered.
 
+Sign 5.7 examined (2 Dec 2026, night): د kept.
+- The sign: a triangle standing on its point, with a blob at its upper left corner and faint grey marks under the
+  point (`solve_1r2/sign_5_7_enlarged.jpg`). It is the only triangle on the page (S24). Verse 1 has no د, so a sign
+  that verse 1 does not use is what a د needs; ه already has a sign (the ring of 3.9 and 6.2).
+- The red letter: one of the best kept on the line. A thin hook at the top and a heavy foot running out to the lower
+  left, open to the left. Set beside this reader's letters (`solve_1r2/sign_5_7_red_vs_dal_he.png`): it is his د
+  (36 clean examples, thin top and heavy foot to the left, e.g. cuts 25, 398, 512, 876). His open ه (8 examples) is
+  near it but its lower end curls back up towards the top, closing the letter; 5.7 does not do that. His و has the
+  weight at the top, the reverse.
+- Classifier (cleaned set, `solve_1r2/red57.py`), hand cut: tight window ه 0.40, د 0.31; wider window د 0.35, ه 0.26.
+  It cannot tell د from the open ه; nothing else is in play. The ه 0.52 of the automatic cut and the و 0.31 of the
+  earlier hand cut came from windows that cut the top of the letter off or took in the neighbour.
+- Call: د, medium to high, on the form. ه is the only alternative.
+- Word 3 is then [.]اد with 5.5 = ح, ج or ع: جاد (430 in the verse corpus, "was generous"), عاد (893), حاد (166).
+  With ه it would be جاه ("rank", 160). After شريف both جاد and جاه make sense.
+- Metre: no help either way. Word 3 is three signs with an alif in the middle between two dividers, so it is long +
+  short or long + long whichever letter ends it; the scan found on freeing word 3 needs three syllables there. So
+  the missing syllable is not to be found by changing a letter of word 3; if it is in word 3, the fault would be a
+  sign missed between the dividers, and none is visible.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
