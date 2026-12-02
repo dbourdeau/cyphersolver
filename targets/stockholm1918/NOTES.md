@@ -114,20 +114,22 @@ It never mentions Stockholm or any of these marks.
    Stockholm of these days. FRUS was not checked page by page. No German text of any of these telegrams was found.
 
 Not tested beyond the partial lists in step 6: the "Dutchman" codes 2500, 37000, 29000, 20000; not tested at all: 9700, 5300 (Mendelsohn
-describes them, but the full page tables were never printed). C's range would fit a code of that shape, but that is only a range [?].
+describes them, but the full page tables were never printed). Since 2 Dec 2026 System A is identified in print as 9700 with
+additive (section of that date below); still not tested, for want of the code. C's range would fit a code of that shape, but that is only a range [?].
 
 ## Remaining gaps
 
 - All four systems, 938 groups - blocker: no-key-material; no code book or skeleton for marks 1219, 44xx, or for C and D reached online
 - w752, the last 47 of 120 groups - blocker: no-key-material; missing from both American copies
 - Any MI-8 or Room 40 decode - blocker: needs-physical-access; RG 165 MID 10xxx and RG 457 at NARA, TNA HW 7 for 1918 are not online
+- System A (code 97/9700 with additive, indicator 1219): the SSA files IR 4763 (reconstruction of 9700, instructions for 1219), IR 4764 (encoding table) and IR 4765 (worksheets), cited in the 1945 SSA report (NARA naId 2809899, container 1029) - blocker: needs-physical-access; current shelfmarks not located (issue #1161)
 
 ## Escalation
 
 - [x] siblings: the Ludendorff and legation telegrams from the same batches split off as `ludendorff1918`; the five-letter telegrams (catalogue 655) stay open; Bernstorff's 1917 code tested
 - [x] clear-pages: despatches 1421, 1426, 1475 and Christiania 1214, 1233–37 viewed; no decode or paraphrase filed; the cables were routed "To MID"
 - [x] known-keys: 13040, 5950, 26040, 18470, 12444, 1777, 2310 and slider no. 1 tested against all that Mendelsohn prints; none fits
-- [x] print: Mendelsohn 1937, Friedman's field-code study, Zeman 1958, web searches; FRUS 1918 not checked page by page
+- [x] print: Mendelsohn 1937, Friedman's field-code study, Zeman 1958, web searches; FRUS 1918 not checked page by page; van Kampen & Lasry 2026 (via issue #1161, 2 Dec 2026) identify System A as 9700 with additive, no plaintext
 - [n/a] key-rebuild: nothing reads, so there is no foothold; 938 groups in four books give too few repeats to start from
 - [n/a] retry: no key to retry with
 
@@ -146,3 +148,31 @@ it needs an archive visit.
 - Mendelsohn 1937 and Friedman, *Field Codes Used by the German Army*: NSA Friedman collection on the Internet Archive.
 - Local only, not committed: `images/`, `view/`, `refs/`. The scripts in `work/` read `refs/m.txt`, the Internet Archive
   text with blank lines removed.
+
+## 2 Dec 2026: System A identified as code 97/9700 with additive (Willy Nilsson, issue #1161)
+
+Recorded by Claude (AI agent) for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026. No reading: no plaintext and no additive key; status unchanged
+(attempted, open).
+
+- **The identification is prior art, not ours.** Florentijn van Kampen and George Lasry document the German diplomatic
+  code 97/9700 with an additive under indicator 1219, and illustrate a separate Stockholm telegram of 1 August 1918
+  (van Kampen & Lasry 2026, Cryptologia, doi 10.1080/01611194.2026.2638191, sect. 6.4.8, fig. 66, n. 146; codebook page
+  https://www.ww1ciphers.com/code/hat-97, note 5). George Lasry's WWI Cipher Repository lists three of our telegrams as
+  code 97/9700 with additive: w735 (frame 1262, record nara-rg59-m367-r141-1262-97), w763 (1256, -1256-97) and w765
+  (1265-66, -1265-97). So System A, mark 1219, is 9700 with additive; w2635 (roll 114 f. 0416) has the same mark and is
+  System A here. The paper, the code page and the records were not opened by the maintainers; the matching is the
+  contributor's [contributor's report, not checked here; issue #1161, 2 Dec 2026].
+- **Checked against this folder**: the three telegrams, frames, headers and group counts are as the issue gives them
+  (table above); the issue's 284/285 for w765 is our split of 39520892. The issue says the frame of w763 reads C5428
+  where Lasry's record shows 5438 (not checked here).
+- **Catalogue.** Lasry's three records were already imported as catalogue 2961, 2962 and 2963 (WWI Cipher Repository,
+  checked 22 Nov 2026, score note "1219 - codebook 97 with additive"), never linked to 654. They are now set
+  `counted: false` with a note "same telegram as catalogue 654" and links both ways (decision by Daniel Bourdeau, 2 Dec 2026). Imported entries 3410-3413
+  (frames 1257, 1258, 1260, 1264, "unidentified") are not 654's: they are w769, w716, w592 and w791 of
+  `targets/ludendorff1918/` (catalogue 656); left as they are and reported.
+- **Archive lead.** The 1945 Signal Security Agency report, as the paper's n. 146 quotes it, points to IR 4763
+  (reconstruction of 9700 and instructions for 1219), IR 4764 (encoding table) and IR 4765 (worksheets); NARA's record of
+  the report (https://catalog.archives.gov/id/2809899) gives container 1029. The contributor did not locate the files under
+  current shelfmarks. Added to Remaining gaps (needs-physical-access).
+- **Credit**: the identification to van Kampen and Lasry; the record matching and the header check to Willy Nilsson
+  (with OpenAI ChatGPT / GPT-6 Astra Pro and collaborating AI agents, as he asks).
