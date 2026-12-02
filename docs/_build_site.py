@@ -640,6 +640,36 @@ def _figure_count(page):
         if img and not img.group(1).startswith('portrait_') and 'class="credit"' in m.group(2): n += 1
     return n
 
+def write_facets(slugs):
+    """books/facets.json: what the catalogue filters on, per book, read from each target's profile.json: the
+    languages of its documents, its cipher system's types and its outcome method (Lasry's categories). Nothing is
+    inferred: a field the profile leaves unknown is left out."""
+    def lang(v):
+        v = re.sub(r'\s*\(.*?\)', '', str(v or '')).strip()
+        v = {'fr': 'French', 'ru': 'Russian', 'en': 'English', 'de': 'German', 'it': 'Italian', 'es': 'Spanish', 'la': 'Latin'}.get(v, v)
+        return '' if not v or v.lower() in ('unknown', 'none', 'n/a', 'undetermined', 'mixed') else v
+    profs = {}
+    for slug in dict.fromkeys(x for x in slugs if x):
+        try: profs[slug] = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8'))
+        except (OSError, ValueError): pass
+    docs = lambda prof: [d for d in prof.get('documents') or [] if isinstance(d, dict)]
+    # a language name is one some profile gives on its own ("French"), so fragments of longer notes are not listed
+    names = {lang(d.get('language')) for prof in profs.values() for d in docs(prof)} - {''}
+    books = {}
+    for slug, prof in profs.items():
+        langs = []
+        for d in docs(prof):
+            for part in re.split(r'\s*(?:,|;|/|\band\b|\bwith\b|\+)\s*', re.sub(r'\s*\(.*?\)', '', str(d.get('language') or ''))):
+                l = lang(part)
+                if l in names and l not in langs: langs.append(l)
+        types = [t for t in ((prof.get('system') or {}).get('types') or []) if isinstance(t, str) and t not in ('unknown', 'undetermined', 'other')]
+        method = (prof.get('outcome') or {}).get('method')
+        books[slug] = [langs[:4], types, M.KEY.get(method, '')]
+    out = {'methods': {M.KEY[m]: M.LABEL[m] for m in M.METHODS}, 'books': books}
+    path = HERE / 'library' / 'books' / 'facets.json'
+    text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+    if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
+
 def write_stacks(idx, dates):
     have = {b.get('slug') for b in idx}
     plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', str(t or '')))).strip()
@@ -674,6 +704,7 @@ def write_stacks(idx, dates):
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
     print(f'reading room stacks: {len(out)} write-ups the viewer can make into books')
+    write_facets([b.get('slug') for b in idx] + [b['slug'] for b in out])
     try:
         import _align_export
         _align_export.write()
@@ -685,7 +716,7 @@ def build_library():
     path = HERE / 'library' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
-    assets = ('book.js', 'frontdoor.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
+    assets = ('book.js', 'frontdoor.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'books/facets.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
     files = [path.parent / name for name in assets] + sorted((HERE / 'library' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json', HERE / 'ljs51-signs' / 'shape_of.json']
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
     s = re.sub(r'src="(book|tools|frontdoor)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
