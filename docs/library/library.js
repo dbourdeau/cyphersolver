@@ -2179,9 +2179,18 @@ export function furnishLibrary(world, renderer, anisotropy) {
     material.customProgramCacheKey=()=>key+'-finite-radiance';
   });
   const ready = new Promise(resolve => { manager.onLoad = resolve; });
-  return ready.then(()=>{
+  return ready.then(async ()=>{
     rear.updateWorldMatrix(true,false);
     for(const pane of panes)pane.visible=false;
+    // compile the room's shaders off the main thread first (KHR_parallel_shader_compile where the
+    // browser has it), so the captures below only draw
+    const compileView=new THREE.PerspectiveCamera(90,1,.18,115);
+    // (with a capture's target bound: drawing into it uses other shader variants than the screen)
+    const previousTarget=renderer.getRenderTarget();
+    renderer.setRenderTarget(reflection);
+    const compiling=renderer.compileAsync(world,compileView);
+    renderer.setRenderTarget(previousTarget);
+    try{await compiling;}catch{/* older drivers: the captures compile */}
     function capture(group,point,target,material){
       const probe=new THREE.CubeCamera(.18,115,target);
       group.localToWorld(probe.position.copy(point));
@@ -2191,6 +2200,21 @@ export function furnishLibrary(world, renderer, anisotropy) {
       material.uniforms.roomBasis.value.setFromMatrix4(rear.matrixWorld);
       material.uniforms.probeCenter.value.copy(probe.position).applyMatrix4(material.uniforms.roomInverse.value);
       probe.update(renderer,world);
+    }
+    // The varnished stiles pick up the same broad window reflections as the
+    // adjacent panes: the captured room, prefiltered once for the worn finish.
+    // The prefiltered target is made (blank) and given to the materials before
+    // the captures, and filled in place after them, so every room shader is
+    // compiled once, by the captures, and the first frame reuses it.
+    const filter=new THREE.PMREMGenerator(renderer);
+    const reflectedRoom=filter.fromCubemap(reflection.texture);
+    for(const surface of [polished,footMat,carvedWalnut,sillWood,cornerTimber]){
+      surface.envMap=reflectedRoom.texture;surface.envMapIntensity=.66;
+      surface.needsUpdate=true;
+    }
+    for(const surface of [pageEdge,leather,marble,wood,archDark,archLight]){
+      surface.envMap=reflectedRoom.texture;surface.envMapIntensity=.73;
+      surface.needsUpdate=true;
     }
     capture(cabinet,new THREE.Vector3(-10,11,2),reflection,glass);
     for(const name of ['roomInverse','roomBasis','probeCenter','daylightPosition','endDaylight']){
@@ -2202,18 +2226,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
       rightEndGlass.uniforms[name].value.copy(endGlass.uniforms[name].value);
     capture(inset,new THREE.Vector3(0,9,.8),nicheReflection,nicheGlass);
     capture(otherInset,new THREE.Vector3(0,9,.8),otherNicheReflection,otherNicheGlass);
-    // The varnished stiles pick up the same broad window reflections as the
-    // adjacent panes. Prefilter the captured room once for the worn finish.
-    const filter=new THREE.PMREMGenerator(renderer);
-    const reflectedRoom=filter.fromCubemap(reflection.texture);
-    for(const surface of [polished,footMat,carvedWalnut,sillWood,cornerTimber]){
-      surface.envMap=reflectedRoom.texture;surface.envMapIntensity=.66;
-      surface.needsUpdate=true;
-    }
-    for(const surface of [pageEdge,leather,marble,wood,archDark,archLight]){
-      surface.envMap=reflectedRoom.texture;surface.envMapIntensity=.73;
-      surface.needsUpdate=true;
-    }
+    filter.fromCubemap(reflection.texture,reflectedRoom);
     filter.dispose();
     for(const pane of panes)pane.visible=true;
     return {

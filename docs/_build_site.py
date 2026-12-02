@@ -711,8 +711,38 @@ def write_stacks(idx, dates):
     except Exception as e:   # the table's Decipher view is an extra; a failure must not stop the site build
         print('reading room alignments: not written:', repr(e)[:200])
 
+def pack_leaf_meshes():
+    """Each book's leaf-meshes.json (the cut-out leaves' outlines, made by the book scripts) is also written as
+    leaf-meshes.bin + leaf-meshes.meta.json, which book.js loads instead: the vertices as hundredths in Uint16 and the
+    indices as Uint16, the rest (borders, creases, flaps) in the small JSON. A book whose numbers do not fit exactly
+    (more than two decimals, outside 0-655.35, or 65,536 vertices on one leaf) keeps only its JSON."""
+    import array
+    lib = HERE / 'library'
+    for src in [lib / 'leaf-meshes.json', *sorted(lib.glob('*/leaf-meshes.json')), *sorted(lib.glob('books/*/leaf-meshes.json'))]:
+        binf, meta = src.with_suffix('.bin'), src.with_name('leaf-meshes.meta.json')
+        if binf.exists() and meta.exists() and binf.stat().st_mtime >= src.stat().st_mtime and meta.stat().st_mtime >= src.stat().st_mtime:
+            continue
+        try: d = json.loads(src.read_text(encoding='utf-8'))
+        except (OSError, ValueError): continue
+        verts, idx, leaves, ok = array.array('H'), array.array('H'), [], isinstance(d, dict)
+        for key, m in (d.items() if ok else []):
+            vs, ix = m.get('vertices') or [], m.get('indices') or []
+            if len(vs) > 65535 or any(len(v) != 4 for v in vs) or any(not 0 <= i < 65536 for i in ix): ok = False; break
+            q = [round(c * 100) for v in vs for c in v]
+            if any(not 0 <= n <= 65535 or abs(n - c * 100) > 1e-6 for n, c in zip(q, (c for v in vs for c in v))): ok = False; break
+            verts.extend(q); idx.extend(ix)
+            leaves.append([key, len(vs), len(ix), {k: v for k, v in m.items() if k not in ('vertices', 'indices')}])
+        if not ok:
+            for f in (binf, meta):
+                if f.exists(): f.unlink()
+            continue
+        if array.array('H', [1]).tobytes() != b'\x01\x00': verts.byteswap(); idx.byteswap()   # little-endian on disk
+        binf.write_bytes(verts.tobytes() + idx.tobytes())
+        meta.write_text(json.dumps({'v': len(verts) // 4, 'i': len(idx), 'leaves': leaves}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+
 def build_library():
     refresh_shelf()
+    pack_leaf_meshes()
     path = HERE / 'library' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)

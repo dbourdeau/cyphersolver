@@ -52,7 +52,25 @@ if (MOGILA) {
   document.getElementById('gothicViewport').hidden = false;
 }
 const pages = GEN ? gen.pages : await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
-const cutMeshes = GEN ? gen.cutMeshes : await (await fetch(BASE + 'leaf-meshes.json')).json();
+// The cut-out leaves' outlines: leaf-meshes.bin + .meta.json (written by the build from leaf-meshes.json; a third the
+// bytes and no large JSON to parse), else the JSON itself.
+async function loadCutMeshes() {
+  try {
+    const [meta, bin] = await Promise.all([fetch(BASE + 'leaf-meshes.meta.json').then(r => r.ok ? r.json() : Promise.reject()),
+      fetch(BASE + 'leaf-meshes.bin').then(r => r.ok ? r.arrayBuffer() : Promise.reject())]);
+    if (bin.byteLength !== (meta.v * 4 + meta.i) * 2) throw new Error('size');
+    const V = new Uint16Array(bin, 0, meta.v * 4), I = new Uint16Array(bin, meta.v * 8, meta.i), out = {};
+    let v = 0, i = 0;
+    for (const [id, nv, ni, rest] of meta.leaves) {
+      const vertices = new Array(nv);
+      for (let k = 0; k < nv; k++, v += 4) vertices[k] = [V[v] / 100, V[v + 1] / 100, V[v + 2] / 100, V[v + 3] / 100];
+      out[id] = { vertices, indices: Array.from(I.subarray(i, i + ni)), ...rest };
+      i += ni;
+    }
+    return out;
+  } catch { return (await fetch(BASE + 'leaf-meshes.json')).json(); }
+}
+const cutMeshes = GEN ? gen.cutMeshes : await loadCutMeshes();
 const leaves = [];
 let spineImg;
 if (EXT) {                                                 // one object per leaf, plus the spine photograph
@@ -263,6 +281,17 @@ function texturePriority(entry) {
   const ahead = turnDirection && (turnDirection > 0 ? L.i >= current : L.i < current);
   return 3 + (ahead ? distance / 2 : distance);
 }
+// The loading veil lifts once a page facing the reader has its picture and the shaders are compiled (see the
+// foot of this file), so the first thing seen is the drawn book.
+let pageShown = false;
+function liftVeil() {
+  if (!pageShown || !shadersReady || !loading) return;
+  const overlay = loading;
+  overlay.style.opacity = 0;
+  setTimeout(() => overlay.remove(), 600);
+  loading = null;
+  window.__libraryTableReady = true; document.dispatchEvent(new Event('library-table-ready'));   // the shelf may load now
+}
 function serviceTextures() {
   const pending = [...texCache.values()]
     .filter(entry => entry.state === 'queued' || entry.state === 'decoded');
@@ -277,12 +306,7 @@ function serviceTextures() {
       entry.state = 'ready';
       redraw = true;
       uploads++;
-      if (loading && entry.leaf && texturePriority(entry) === 0) {
-        const overlay = loading;
-        overlay.style.opacity = 0;
-        setTimeout(() => overlay.remove(), 600);
-        loading = null;
-      }
+      if (entry.leaf && texturePriority(entry) === 0) { pageShown = true; liftVeil(); }
     } else if (entry.state === 'queued' && pageLoads < 4) {
       entry.state = 'loading';
       pageLoads++;
@@ -937,6 +961,7 @@ if (LETTER) {
     const t = loader.load(path, () => {
       mat.map = t; mat.needsUpdate = true; redraw = true; renderer.shadowMap.needsUpdate = true;
       if (loading) { const overlay = loading; overlay.style.opacity = 0; setTimeout(() => overlay.remove(), 600); loading = null; }
+      if (!window.__libraryTableReady) { window.__libraryTableReady = true; document.dispatchEvent(new Event('library-table-ready')); }
     }, undefined, () => {});
     t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso;
     return t;
@@ -1873,6 +1898,7 @@ function frame(now) {
   updateDetails(now);
   if (translationEnabled) updateTranslations();
   if (annotator || annotated.size) updateAnnotations();
+  if (!shadersReady) { redraw = true; return; }   // nothing is drawn until the shaders are compiled
   drewLast = redraw || !EMBED;
   if (EMBED && !redraw) return;
   redraw = false;
@@ -1883,4 +1909,30 @@ function frame(now) {
     renderer.render(displayScene, displayCamera);
   }
 }
+// Compile every shader the first view needs before drawing it, off the main thread where the browser allows
+// (KHR_parallel_shader_compile): a first synchronous draw of the room used to block the page for seconds.
+var shadersReady = false;
+setTimeout(() => { pageShown = true; liftVeil(); }, 15000);   // a page picture that failed to load must not keep the veil up
+const shadersDone = () => { if (shadersReady) return; shadersReady = true; redraw = true; liftVeil(); };
+{
+  const previousTarget = renderer.getRenderTarget();
+  renderer.setRenderTarget(roomBuffer || null);   // the target the frames draw into decides the shader variants
+  renderer.compileAsync(scene, camera).then(shadersDone, shadersDone);
+  renderer.setRenderTarget(previousTarget);
+}
+setTimeout(shadersDone, 12000);   // never hold the page longer than this
+// The room's own model arrives later (a glb, or the captured reflections): hold the last frame while its shaders
+// compile in the same way, instead of drawing it with a blocking compile.
+const compiledOnce = new Promise(done => { const t = setInterval(() => { if (shadersReady) { clearInterval(t); done(); } }, 50); });
+Promise.all([Promise.resolve(roomReady), compiledOnce]).then(() => {
+  shadersReady = false;
+  const resume = () => { if (shadersReady) return; shadersReady = true; redraw = true; renderer.shadowMap.needsUpdate = true; liftVeil(); };
+  setTimeout(resume, 8000);
+  const previousTarget = renderer.getRenderTarget();
+  try {
+    renderer.setRenderTarget(roomBuffer || null);
+    renderer.compileAsync(scene, camera).then(resume, resume);
+  } catch (error) { console.warn('room shaders: compiled on first draw', error); resume(); }
+  finally { renderer.setRenderTarget(previousTarget); }
+}).catch(() => {});
 requestAnimationFrame(frame);
