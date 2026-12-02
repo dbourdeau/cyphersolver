@@ -291,6 +291,13 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   over the slots (each open sign as any letter) gave no pair that carries across two slots except يا ابن.
 - Red letters looked at again at 5x and 6x: over 4.14 a bowl with two marks above it (ت rather than ي); over 6.3 a
   bowl with dots (ت or ن); over 6.4 a clear ل; over 6.2 a ring (ه). None of this fixes a word.
+- Metre search (solve_1r2/metre.py, metre2.py): vowelled word forms from the verse corpus (317,196 bare forms) are
+  fitted to each word slot's sign pattern, and a beam keeps only word sequences that scan as tawil, ranked by word
+  and word-pair counts. Check on verse 1: the line scans only with a short-long word where ذو stands (له, لها, على
+  come out), so verse 1's second half is a syllable short as written. Verse 2 with the 36 signs as read and the ten
+  word groups: no sequence scans. With the looser settings (second foot free, word 7 of two to four letters, a lost
+  first letter, a lost word before word 7, words 4 and 4b joined) sequences scan, but none makes a sentence. Verse 2
+  stays unread: the open signs and the missing syllables leave the line under-determined.
 
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
