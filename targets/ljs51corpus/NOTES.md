@@ -832,6 +832,29 @@ Sign 4.12 examined (2 Dec 2026, night): not settled; ك by the form, س by the c
 - Calibration of the retrained classifier on the automatic cuts of verse 1: 22 right of 25 at 0.5 and over, 6 of 9
   from 0.3 to 0.5, 1 of 6 under 0.3.
 
+Sign 4.13 examined (2 Dec 2026, night): ت, by the sign; and a correction to 4.12.
+- The sign: a stem coming down into a loop that turns to the right, with a base stroke running out to the left
+  (`solve_1r2/sign_4_13_enlarged.jpg`, `sign_4_13_vs_t_and_n_signs.png`). Set beside the page's signs it is the sign
+  of 6.3 and 4.1, stroke for stroke; 4.1 is the ت of فاقت in verse 1, and 6.3 has a clear red ت over it (a flat bowl
+  with two dots). It is not the ن sign (2.16, 3.3, 7.5: a w on a stem) and not the م sign (2.11, 2.13: a ring on a
+  stem; 2.6 a stem with a hook). So ن and م, which the red had suggested, are shut out by the sign: each has its
+  own sign on this page and this is not it.
+- The red over it is broken (`sign_4_13_red_vs_page_letters.jpg`): a heavy slanted piece at the left, a small tick
+  at the right, faint traces between them, and a small mark above. It is not the clean two-dot bowl of 4.1 and 6.3,
+  but it is what such a bowl leaves when its middle has gone: the two ends, and one of the dots. The span from the
+  heavy piece to the tick is 42 px, the bowl of 6.3 about 47. Classifier on hand cuts (`solve_1r2/red413.py`):
+  nothing usable (ن 0.32 for the whole, ه 0.23 for the heavy piece alone); in the same run it gets the ت of 4.1
+  (0.63) and of 6.3 (0.31) and misses the known ن of 3.3.
+- Call: ت, medium to high, on the sign.
+- Correction to the note on 4.12 above: the tick lies at x 821, inside the box of 4.13 (784-828), not of 4.12
+  (835-871). It is the right end of the bowl of 4.13, not a foot of the letter over 4.12. The red of 4.12 is then
+  the diagonal alone, and the likeness to the ك of 4.5 (a foot with a diagonal) falls away. Alone, the diagonal is
+  thicker at its upper right end, which is how this reader builds his م (2.11, 2.13: a head with a tail down to the
+  left), though longer and flatter than those; classifier س 0.29, ر 0.20, و 0.17, م 0.13. 4.12 is open again:
+  م or ك, low.
+- Word 1 is [.]تي. The words of that shape are متي (متى, 1,311 in the verse corpus) and فتي (فتى, 1,486); with م
+  for 4.12 it is متى, "when". Both scan short-long, so the metre is as before, one syllable short.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
