@@ -1,6 +1,6 @@
 # Charles IX's ciphered memorandum for Fourquevaux, to be shown to Philip II, January 1568 (Château de Pau, P.67.52.7.1-2)
 
-Status: read in part (Brice Dudout, 2 Dec 2026; key validated by one pre-registered held-out test, 0.874 against a best control of 0.309; 94 % of the words of the pre-registered test portion read by sense, under the 95 % rule; the plaintext was already known, so the key is the contribution).
+Status: read in part (Brice Dudout, 2 Dec 2026; key validated by one pre-registered held-out test, 0.874 against a best control of 0.309; 94.5 % of the words of the pre-registered test portion read by sense, under the 95 % rule; the plaintext was already known, so the key is the contribution).
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Musée national et domaine du château de Pau; photographs B. Lécussan.** The photographs were sent for private
@@ -76,19 +76,21 @@ a word counts as read by sense when at least half its letters are right, and as 
 
 | portion | words | missed | read by sense |
 |---|---|---|---|
-| **whole pre-registered test portion** | 419 | 25 | **94 %** (394/419; 277 exact) |
+| **whole pre-registered test portion** | 417 | 23 | **94.5 %** (394/417; 277 exact) |
 | first part, to "…en paix et tranquilité" (920 letters) | 200 | 4 | 98 % |
-| rest of p. 2 | 219 | 21 | 90 % |
+| rest of p. 2 | 217 | 19 | 91 % |
 
-The only portion fixed before the result is the whole test portion, and it reaches **94 %, under 95 %**. The 98 % on
+Count corrected on 3 Dec 2026 (our own hostile re-reading): the first count gave 419 words, 25 missed, 94.0 %; it counted two isolated semicolons of the reference as missed words (two empty `‹›` tokens in `dudout/MOTS-POSTHOC-v2.txt`). Status unchanged: 95 % would need 397/417.
+
+The only portion fixed before the result is the whole test portion, and it reaches **94.5 %, under 95 %**. The 98 % on
 the first 920 letters comes from a split made after the measure, so we do **not** use it to claim "read".
 
 From about P2-L18 the blind transcription notes the u/v sign (ʒ with a stem) as `Zh` instead of `Z` (P2-L01..L17:
 Z 41 / Zh 2; P2-L18..L36: Z 3 / Zh 40); the key reads `Zh` as *ff* ("pfblier" for "publier"). A blind sign plate (`dudout/planche-zh-0212/`, 3/3 hidden controls, answered by Brice Dudout on 2 Dec 2026) confirmed the u/v `Zh` drift at 16 of 17 tested places (one undecided).
-Correcting those labels gives **284 exact words instead of 277 but leaves 25 misses (94.0 %)**: the drift lowers the
+Correcting those labels gives **284 exact words instead of 277 but leaves 23 misses (94.5 %)**: the drift lowers the
 quality of the decode, not the count of misses. The remaining misses come from nomenclator codes unseen in training
 (que, Sa Majesté, ce, aux…) and from one `Ib` (= f) where the sense needs *i* ("qfofilz" for "quoi ilz"), not from the
-drift. Our first explanation of the 94 % (the drift) was wrong. Status stays **read in part**. The measure itself is
+drift. Our first explanation of the misses (the drift) was wrong. Status stays **read in part**. The measure itself is
 not changed: the plate is a reading aid on a spent portion, not a new test (`dudout/planche-zh-0212/ADDENDUM-PLANCHE-ZH-0212.md`).
 
 ## Transcription doubts
@@ -104,7 +106,7 @@ not changed: the plate is a reading aid on a spent portion, not a new test (`dud
   decoded "#"); checked: image, decode; listed with positions in `dudout/transcription/RELEVE-V2-NOTES.md`.
 
 ## Remaining gaps
-- p. 2 from L18: 21 words missed by the raw decode; the `Zh`/`Z` drift was checked by a blind plate and corrected
+- p. 2 from L18: 19 words missed by the raw decode; the `Zh`/`Z` drift was checked by a blind plate and corrected
   (labels only), but the misses stay: they are nomenclator codes unseen in training and one `Ib`/i - blocker:
   open-codes.
 - p. 3 not transcribed (kept as a held-out reserve) - blocker: not-attempted.

@@ -19,7 +19,7 @@ from the Spanish Netherlands. They speak the language of Artois or Hainault, and
 clear for their "enterprise" against one "who abuses the royal authority", and that God may "call His Majesty to
 you". The cipher passages give the plan: a **slow poison** taken in food or drink; loss of appetite after five or six
 days, three or four months of languor, no medicine able to help, and an autopsy that would find only a natural death.
-They have 4,000 florins. Their masters live near Brussels and between Mons and Valenciennes. The cipher of line 1 reads
+They have 4,000 florins. Asked by the informer, their servants say the elder is a gentleman from near Brussels and the younger comes from between Mons and Valenciennes. The cipher of line 1 reads
 "arrived in this town of Chauny" (Picardy); the inn is on the road to Saint-Quentin. The catalogue links the piece to
 the Protestant plot of Rozay-en-Brie (Surprise de Meaux, 26-28 September 1567); that link comes from the catalogue,
 not from the text read here.
@@ -91,6 +91,13 @@ advance and is not used for the status.
   (3/3 hidden controls; Brice Dudout's notes "variants" pair inf and ow, both b in the family key).
 - R28 n°1 ({Lors}), V02 n°1 (‹?›) - read: unchanged; checked: blind sign plate chauni-0212, answer "none / other
   form": not confirmed by the plate; no second plate on these positions.
+- V04, V06, V07-V09 - read (corrected 3 Dec 2026): V04 "allons", not "n'allons" (the `4 a3` insertion of the second
+  pass was a crop overlap, already rejected in ADDENDUM-BIS); V06 "allerent disner à {Noyon}" (clear "disner", not
+  "disoit"); V07-V09 the servants answer ("Je demanda a leurs seruiteurs … dont estoient leurs maistres": "ce‹…›luy du
+  vieil me dist qu'il estoit gentilhomme…"), so the restored "[le maistre]" is dropped; checked: our own hostile
+  re-reading (Opus), then one blind Fable 5.2 pass on cut-outs of V04-V09 (read first without our proposals; it gives
+  the same three readings). Fable also proposed "au presche", "ministre" with an interlinear r, and "Ilz" before
+  "fermerent" in V04: not applied, not checked. Count unchanged (about 255/280).
 - R28-R29, V01-V07, V12 - read: unresolved stretches as marked in reading.md; checked: two blind passes; no single
   sign decides a word there (see `dudout/planche-0212/REGLE-SELECTION.md`).
 

@@ -36,7 +36,7 @@ Deviations declared before the measure (`ADDENDUM-PREREG-v2.md`):
 
 After the measure, not changed: from about P2-L18 the transcription notes u/v as `Zh` (key: *ff*) instead of `Z`.
 A blind sign plate (`planche-zh-0212/`, below) confirmed it at 16 of 17 places; the correction gives 284 exact words
-instead of 277 but leaves the 25 misses (94.0 %), which come from nomenclator codes unseen in training.
+instead of 277 but leaves the 23 misses (94.5 %; first count 25 and 94.0 %, two semicolons counted as words), which come from nomenclator codes unseen in training.
 
 ## v1 (failed, kept for the record)
 `PREREG-fourquevaux-v1.md`, `KEY-v1.json`, `transcription/RELEVE-P1.txt`, `SIGNES.md`, `RELEVE-NOTES.md`,
@@ -58,5 +58,5 @@ the wrong way round (see NOTES.md).
 - `reponses-fourquevaux-zh-0212.json`: Brice Dudout's answers (exported 22:14:37 UTC); SHA-256 `192224ea…1db89`,
   listed in `ADDENDUM-PLANCHE-ZH-0212.sha256` under its local path `../_planches-reponses/`.
 - `ADDENDUM-PLANCHE-ZH-0212.md` (+ `.sha256`): results. Hidden controls 3/3. Of 17 `Zh` labels tested in P2-L19..L35,
-  16 are `Z`, 1 undecided. Corrected, the raw decode gives 284 exact words instead of 277, still 25 misses: 94.0 %.
+  16 are `Z`, 1 undecided. Corrected, the raw decode gives 284 exact words instead of 277, still 23 misses: 94.5 % (the addendum says 25 and 94.0 %: see the count correction in NOTES.md).
   The frozen transcription, key and measure are not changed.

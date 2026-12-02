@@ -32,9 +32,9 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
   aultre occasion de sa mort que nature luy sera defaillie à faulte d'avoir pris goust et nourriture ou [v]iandes.
   Apres le vieil luy dist : « nous avons quatre mil florins, que nous ne despendrons sans avoir faict ».
 - **Verso**: V01 « …nous serons » … « nous ferions » ‹out› prendre d'aultre ; V02 ‹?› le vieil luy dist ; V04 dist le
-  plus jeune : n'allons au pres che[z] … le minist[r]e, ‹pase› {du} ; V06 … disoit à {Noyon} ; V07 ce ‹Q ff›e luy ;
-  V08-V09 [le maistre] du vieil estoit gentilhomme de deux lieues pres de Bruxelles ; celuy du jeune, d'entre Mons en
-  Haynault et Valenciennes ; V12 ‹ei ne s› ‹caurons› pens[é] ; V13 que {leurs} desseings ‹B› sur la personne du
+  plus jeune : allons au pres che[z] … le minist[r]e, ‹pase› {du} ; V06 *… et allerent disner* à {Noyon} ; V06-V07 *Je demanda
+  a leurs seruiteurs … dont estoient leurs maistres* ; V07-V09 ce‹…›luy du vieil me dist qu'il estoit gentilhomme de deux
+  lieues pres de Bruxelles ; celuy du jeune me dist que son maistre estoit d'entre Mons en Haynault et Valenciennes ; V12 ‹ei ne s› ‹caurons› pens[é] ; V13 que {leurs} desseings ‹B› sur la personne du
   [Roy ?] (the end is struck through).
 
 ## English translation
@@ -54,8 +54,10 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
   four months, and no medicine will keep him from dying; if they open his body, they will find no other cause of death
   than that nature failed him for want of taste and nourishment. Then the elder said: "We have four thousand florins,
   which we will not spend until it is done."
-- Verso: the younger said: "Let us not go near the minister's house"; something was said at Noyon; the elder's master
-  is a gentleman from two leagues near Brussels, the younger's from between Mons in Hainault and Valenciennes; "…their
+- Verso: the younger said: "Let us go near the minister's house" (uncertain); they went to dine at Noyon. The informer
+  asked their servants where their masters came from: the elder's servant said his master was a gentleman from two
+  leagues near Brussels; the younger's, that his master was from between Mons in Hainault and Valenciennes. The masters
+  are the two young men themselves; "…their
   designs on the person of the [King?]" (struck through).
 
 ## Count (Daniel Bourdeau's 95 % rule)

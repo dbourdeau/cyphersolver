@@ -132,7 +132,7 @@
   {
    "date": "2026-12-02",
    "kind": "reading",
-   "what": "Raw decode of the test portion against Douais's words: 419 words, 277 exact, 117 half or more, 25 missed: 94 % by sense on the pre-registered portion (98 % on its first 920 letters, a post-hoc split not used for the status).",
+   "what": "Raw decode of the test portion against Douais's words: 417 words, 277 exact, 117 half or more, 23 missed: 94.5 % by sense on the pre-registered portion (98 % on its first 920 letters, a post-hoc split not used for the status).",
    "result": "partial",
    "technique": [
     "plaintext matching"
@@ -158,16 +158,16 @@
    "file": "dudout/RESULTAT-v2.md",
    "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): character agreement 0.874 on 1,852 new signs vs best of 200 permuted keys 0.309 (margins 0.024 over 0.85 and 0.566 over the controls). A first test (v1, 0.800) failed and is kept in dudout/."
   },
-  "fraction_read": 0.94,
+  "fraction_read": 0.945,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/MOTS-POSTHOC-v2.txt: 419 words of the pre-registered test portion, 277 exact + 117 with half or more letters right = 394 read by sense; 25 missed. Raw decode, nothing retouched.",
+  "fraction_read_source": "dudout/MOTS-POSTHOC-v2.txt: 417 words of the pre-registered test portion, 277 exact + 117 with half or more letters right = 394 read by sense; 23 missed. Raw decode, nothing retouched. Corrected 3 Dec 2026: the script counted two isolated semicolons as missed words (first count 419 / 25 / 94.0 %).",
   "key_file": "dudout/KEY-v2.json",
   "gaps": [
    {
-    "item": "p. 2 from L18: 21 words missed by the raw decode",
+    "item": "p. 2 from L18: 19 words missed by the raw decode",
     "blocker": "open-codes",
-    "detail": "The Zh/Z labelling drift was confirmed by a blind sign plate (3/3 controls, 16 of 17 places) and corrected: 284 exact words instead of 277, still 25 misses (94.0 %). The misses are nomenclator codes unseen in training and one Ib/i, not the drift"
+    "detail": "The Zh/Z labelling drift was confirmed by a blind sign plate (3/3 controls, 16 of 17 places) and corrected: 284 exact words instead of 277, still 23 misses (94.5 %). The misses are nomenclator codes unseen in training and one Ib/i, not the drift"
    },
    {
     "item": "p. 3 not transcribed",
@@ -190,9 +190,9 @@
     "translation": "reading.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.94,
+    "read_share": 0.945,
     "summary": "Charles IX tells Philip II that his peace talks with the Huguenots after the Surprise de Meaux and the siege of Paris were a feint to gain time, arm the Catholics and keep the German Protestant princes from helping the rebels.",
-    "note": "Plaintext existing (Douais 1897 no. LXXIII). 94 % of the words read by sense on the pre-registered test portion (394/419; 277 exact), under the 95 % rule. A blind sign plate confirmed a Zh/Z labelling drift at the end of p. 2; corrected, it gives 284 exact words but still 25 misses (94.0 %), which come from nomenclator codes unseen in training.",
+    "note": "Plaintext existing (Douais 1897 no. LXXIII). 94.5 % of the words read by sense on the pre-registered test portion (394/417; 277 exact), under the 95 % rule. A blind sign plate confirmed a Zh/Z labelling drift at the end of p. 2; corrected, it gives 284 exact words but still 23 misses (94.5 %), which come from nomenclator codes unseen in training.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -230,6 +230,6 @@
    }
   ],
   "provenance": "mixed",
-  "notes": "No new text is claimed: the plaintext is printed and kept in clear with the piece. What is new is the key of this Charles IX-Fourquevaux cipher, validated on held-out text. Status read in part: 94 % by sense on the pre-registered portion. No images: the Château de Pau photographs are for private study."
+  "notes": "No new text is claimed: the plaintext is printed and kept in clear with the piece. What is new is the key of this Charles IX-Fourquevaux cipher, validated on held-out text. Status read in part: 94.5 % by sense on the pre-registered portion. No images: the Château de Pau photographs are for private study."
  }
 }
