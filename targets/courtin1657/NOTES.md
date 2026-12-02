@@ -13,6 +13,9 @@ Danish fleet in the Elbe or in the Sound and burn it, with ships lent by the Fre
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 
+Status: in progress (write-up held: DECODE R4201 still to be checked before the write-up, decision by Daniel Bourdeau,
+2 Dec 2026; see "Maintainer review" below).
+
 ## Source and images
 Riksarkivet, **SE/RA/2105/I/A/11/14** (R0003500), Diplomatica Gallica, letters of Antoine de Courtin, Swedish resident in
 Paris, to Charles X Gustav, 1657-1660 (347 images). Letter dated "A Paris le 29 Juin 1657", signed De Courtin (docket
@@ -93,7 +96,7 @@ were done by Claude Opus 5.5; the answers are Brice Dudout's.
 ## Escalation
 - [x] siblings: all 347 images of R0003500 swept; the neighbouring volume 2105/I/A/11/15 (R0003501) swept whole, no cipher; no other volume of the series is online.
 - [x] clear-pages: no decipherment of these passages in the volume; the "c" marks of 1658 are clear text.
-- [ ] known-keys: the Riksarkivet key "Chifferklaver låda II 82" (1657) was not checked (DECODE images need a login).
+- [ ] known-keys: the Riksarkivet key "Chifferklaver låda II 82" (1657) was not checked (DECODE images need a login). Tried by the maintainers' agent on 2 Dec 2026: de-crypt.org is not reachable from its session (network policy) and the Riksarkivet search answers with a bot check; still open, see "Maintainer review".
 - [x] print: nothing found in this repository, DECODE basic search, Rosson, Cryptiana or a web search; Jal, *Abraham Du Quesne et la marine de son temps* (1873), not checked for the plan itself. WAINUT not checked.
 - [x] key-rebuild: key rebuilt by hand from cribs in the clear text; the solver attempt is in `dudout/tools/`.
 - [n/a] retry: the held-out portion is spent; a new test needs a fresh portion in the same cipher.
@@ -108,3 +111,25 @@ This repository (main c2af19c5, rechecked on main 22295113 before this pull requ
 correspondence and cipher), and unrelated Duquesnel / Fort Duquesne rows. The chrome-pass README lists "intercepted
 Schlippenbach and Courtin papers 1655-56, chancery cipher" at AGAD (10/300/0/22/300, 31/9h): probably the same cipher.
 Open pull requests: no hit. DECODE basic search: 0 records for Courtin, R0003500, Wrangel, 2105/I/A (weak evidence only).
+
+## Maintainer review (2 Dec 2026, PR #1164)
+Integrated from PR #1164 (Brice Dudout) with these fixups, each a decision by Daniel Bourdeau, 2 Dec 2026:
+
+- **Class "read" stands** at 207/216 sure words (95.8 %) while the known-keys step is open: the open words are
+  scattered and the read bar is met. Two more holes would make it read in part. Key state stays "recovered, not
+  validated" unless R4201 matches.
+- **Second key file.** The values the reading uses that are not in the frozen `dudout/measure/KEY-A-1657.json` are now in
+  `key_post_freeze.json`, listed beside it in `outcome.key_file`: three probable ones (97 = ga in {gardes}, 56̈ =
+  rupture, 74 = Roy in {Roys}) and five the reading counts as sure by sense (10̂ = vi, 35̈ = pe, 3̄ = m, 63̄ = luy,
+  45̈ = qui), all proposed after the freeze and none tested. {guerre} (95) and {personne} (47 34̂) are in the frozen
+  key. The contributor's files are unchanged.
+- **Reading review: grade A**, by Claude (AI agent) for Daniel Bourdeau, after reading `dudout/reading_29jun1657.md` as
+  sentences. The author's own grade B (Claude Opus 5.5 for Brice Dudout, not independent) is kept as an author note
+  in the profile's review note.
+- **DECODE R4201** (Riksarkivet "Chifferklaver låda II 82", 1657), the best remaining route to validating the key, to be
+  checked by us before the write-up. Attempted 2 Dec 2026: not reachable from this session. `de-crypt.org` (record page
+  and API) is refused by the session's network policy, and `sok.riksarkivet.se` answers a bot check (HTTP 403); no copy
+  of the record is in this repository (searched for "låda II 82", "R4201" and "Chifferklaver" in `research/` and
+  `catalogue.json`: only the mentions in `targets/ralamb1657` and `research/sweep_2026-11_riksarkivet_turcica`). The
+  write-up waits for that check: it needs a session with `de-crypt.org` allowed and a DECODE login (free), or the
+  user's Chrome. Jal, *Abraham Du Quesne et la marine de son temps* (1873), also not checked yet (contamination question).
