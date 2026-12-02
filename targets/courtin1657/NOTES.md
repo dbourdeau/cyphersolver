@@ -100,7 +100,7 @@ were done by Claude Opus 5.5; the answers are Brice Dudout's.
 - [x] siblings: all 347 images of R0003500 swept; the neighbouring volume 2105/I/A/11/15 (R0003501) swept whole, no cipher; no other volume of the series is online.
 - [x] clear-pages: no decipherment of these passages in the volume; the "c" marks of 1658 are clear text.
 - [x] known-keys: DECODE R4201 (Riksarkivet "Chifferklaver låda II 82", 1657), the one key named for this letter, opened on 2 Dec 2026 from its four page images (DECODE login): a German list of cover letters, signs and cover names for princes, states and Hanse towns, with no French, no letter alphabet and no number above 6; the six numerals it uses (1-6 = Lübeck ... Wismar) all conflict with this key (4 = a, 4̄ = n, 5 = b, 6 = c ...). Different key, see "DECODE R4201 checked". No other key of the Courtin correspondence is known to us.
-- [x] print: nothing found in this repository, DECODE basic search, Rosson, Cryptiana or a web search; Jal, *Abraham Du Quesne et la marine de son temps* (1873), not checked for the plan itself: tried again on 2 Dec 2026, the three Internet Archive copies (abrahamduquesne00jalgoog, 01jalgoog, 02jalgoog) were found but their text could not be downloaded from this session (archive.org download hosts refused by the network policy; Gallica and Google Books not reachable either). WAINUT not checked.
+- [x] print: nothing found in this repository, DECODE basic search, Rosson, Cryptiana or a web search; Jal, *Abraham Du Quesne et la marine de son temps* (1873), checked on 3 Dec 2026 (see "Jal 1873 checked"): it neither prints nor deciphers this letter and does not know the plan. WAINUT not checked.
 - [x] key-rebuild: key rebuilt by hand from cribs in the clear text; the solver attempt is in `dudout/tools/`.
 - [n/a] retry: the held-out portion is spent; a new test needs a fresh portion in the same cipher.
 
@@ -137,7 +137,28 @@ Integrated from PR #1164 (Brice Dudout) with these fixups, each a decision by Da
   write-up waits for that check: it needs a session with `de-crypt.org` allowed and a DECODE login (free), or the
   user's Chrome. Jal, *Abraham Du Quesne et la marine de son temps* (1873), also not checked yet (contamination question).
   **Done later on 2 Dec 2026** from the DECODE images (login): R4201 is a different key, see "DECODE R4201 checked"
-  below; the hold is lifted. Jal 1873 still not checked (text not downloadable from the session).
+  below; the hold is lifted. Jal 1873 checked on 3 Dec 2026, see "Jal 1873 checked".
+
+
+## Jal 1873 checked (3 Dec 2026)
+
+A. Jal, *Abraham Du Quesne et la marine de son temps* (Paris, 1873), read in full text from the Internet Archive scans
+(tome I: abrahamduquesne02jalgoog and abrahamduquesne01jalgoog, two scans of the same volume; tome II:
+abrahamduquesne00jalgoog), through archive.org's text view (the file hosts are refused by the session's network policy).
+Searched for Courtin, 1657, Charles-Gustave, Suède, Danemark, the Elbe and the Sound, and read tome I pp. 213-217.
+
+- Jal does not print, quote or decipher Courtin's letter of 29 June 1657, and does not know the plan. Courtin appears
+  in Jal only as ambassador in England in 1665 (tome I pp. 335, 349). Tome II does not name him.
+- Jal quotes Du Quesne's own letters to Marshal Wrangel (tome I pp. 214-215): on 5 April 1657 Du Quesne writes that he
+  has proposed "quelques expédients" to M. de Tott, and Jal adds "Nous n'avons pu savoir en quoi consistaient ces
+  expédients"; on 5 May 1657 he asks Wrangel "ce qu'elle croit de l'armement des Danois et à peu près l'état de leur
+  flotte ... et si les Danois enverront de grandes forces sur l'Elbe". Jal then says Du Quesne did not serve in 1656-57
+  and gave up going to Sweden (p. 216).
+- So: no earlier decipherment in Jal (the contamination question is answered for this book), and an independent
+  witness that in spring 1657 Du Quesne was offering Sweden unnamed "expedients" and asking about the Danish fleet and
+  the Elbe, which fits the plan in the cipher (to burn the Danish fleet in the Elbe or in the Sound). Whether the
+  "expédients" of 5 April are this plan is an inference, not checked further.
+- Scans not seen as images (OCR text only); the quotations above are from the OCR, checked across the two scans of tome I.
 
 ## DECODE R4201 checked (2 Dec 2026)
 Checked by Claude (AI agent) for Daniel Bourdeau, from the record page and the four page images of DECODE record 4201
