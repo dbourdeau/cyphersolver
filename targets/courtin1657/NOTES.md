@@ -13,8 +13,9 @@ Danish fleet in the Elbe or in the Sound and burn it, with ships lent by the Fre
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 
-Status: in progress (write-up held: DECODE R4201 still to be checked before the write-up, decision by Daniel Bourdeau,
-2 Dec 2026; see "Maintainer review" below).
+DECODE R4201 ("Chifferklaver låda II 82", the key held back for this write-up) was checked on 2 Dec 2026 and is a
+different key: a German cover-name list, not a French nomenclator (see "DECODE R4201 checked" below). The key of this
+letter stays recovered and not validated.
 
 ## Source and images
 Riksarkivet, **SE/RA/2105/I/A/11/14** (R0003500), Diplomatica Gallica, letters of Antoine de Courtin, Swedish resident in
@@ -91,13 +92,13 @@ were done by Claude Opus 5.5; the answers are Brice Dudout's.
 
 ## Remaining gaps
 - "des ‹19›s" (twice) and the noun "la ‹78̄ 58̈ 5̈ 86̈› de France" are not read - blocker: too-short; each unit occurs only in these words and no pair or second copy exists in the volume.
-- The key is not validated: the pre-registered test failed and the held-out portion is spent - blocker: no-key-material; a fresh test needs another document in the same cipher, e.g. the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD, 10/300/0/22/300) or the Swedish key "Chifferklaver låda II 82" (Riksarkivet, 1657, DECODE record 4201, not checked).
+- The key is not validated: the pre-registered test failed and the held-out portion is spent - blocker: no-key-material; a fresh test needs another document in the same cipher, e.g. the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD, 10/300/0/22/300, not online to our knowledge). The Swedish key "Chifferklaver låda II 82" (DECODE R4201) was checked on 2 Dec 2026 and is not this cipher.
 
 ## Escalation
 - [x] siblings: all 347 images of R0003500 swept; the neighbouring volume 2105/I/A/11/15 (R0003501) swept whole, no cipher; no other volume of the series is online.
 - [x] clear-pages: no decipherment of these passages in the volume; the "c" marks of 1658 are clear text.
-- [ ] known-keys: the Riksarkivet key "Chifferklaver låda II 82" (1657) was not checked (DECODE images need a login). Tried by the maintainers' agent on 2 Dec 2026: de-crypt.org is not reachable from its session (network policy) and the Riksarkivet search answers with a bot check; still open, see "Maintainer review".
-- [x] print: nothing found in this repository, DECODE basic search, Rosson, Cryptiana or a web search; Jal, *Abraham Du Quesne et la marine de son temps* (1873), not checked for the plan itself. WAINUT not checked.
+- [x] known-keys: DECODE R4201 (Riksarkivet "Chifferklaver låda II 82", 1657), the one key named for this letter, opened on 2 Dec 2026 from its four page images (DECODE login): a German list of cover letters, signs and cover names for princes, states and Hanse towns, with no French, no letter alphabet and no number above 6; the six numerals it uses (1-6 = Lübeck ... Wismar) all conflict with this key (4 = a, 4̄ = n, 5 = b, 6 = c ...). Different key, see "DECODE R4201 checked". No other key of the Courtin correspondence is known to us.
+- [x] print: nothing found in this repository, DECODE basic search, Rosson, Cryptiana or a web search; Jal, *Abraham Du Quesne et la marine de son temps* (1873), not checked for the plan itself: tried again on 2 Dec 2026, the three Internet Archive copies (abrahamduquesne00jalgoog, 01jalgoog, 02jalgoog) were found but their text could not be downloaded from this session (archive.org download hosts refused by the network policy; Gallica and Google Books not reachable either). WAINUT not checked.
 - [x] key-rebuild: key rebuilt by hand from cribs in the clear text; the solver attempt is in `dudout/tools/`.
 - [n/a] retry: the held-out portion is spent; a new test needs a fresh portion in the same cipher.
 
@@ -133,3 +134,53 @@ Integrated from PR #1164 (Brice Dudout) with these fixups, each a decision by Da
   `catalogue.json`: only the mentions in `targets/ralamb1657` and `research/sweep_2026-11_riksarkivet_turcica`). The
   write-up waits for that check: it needs a session with `de-crypt.org` allowed and a DECODE login (free), or the
   user's Chrome. Jal, *Abraham Du Quesne et la marine de son temps* (1873), also not checked yet (contamination question).
+  **Done later on 2 Dec 2026** from the DECODE images (login): R4201 is a different key, see "DECODE R4201 checked"
+  below; the hold is lifted. Jal 1873 still not checked (text not downloadable from the session).
+
+## DECODE R4201 checked (2 Dec 2026)
+Checked by Claude (AI agent) for Daniel Bourdeau, from the record page and the four page images of DECODE record 4201
+(downloaded with a DECODE login; login-only, not in this repository). Record: "Chifferklaver_låda_II_82", Riksarkivet,
+1657, 4 pages, record type key, cipher type "Simple substitution, Homophonic substitution, Nomenclatures", symbol sets
+"Graphic signs, Alphabet", no author, receiver or language, filed with "a collection of keys used in correspondence
+between" Axel Oxenstierna and others (1633-1641).
+
+What the images show (IMG_24852-24855):
+- **The document** is a letter-packet, not a chancery key table: on the outside "Dienstliches Memoriale an den Herrn
+  Reichs Canzlern etc. Sonst Niemande zu eröffnen", two red wax seals (pencil note "Claus Below"); a German
+  postscript ("P. S.") proposing a code of the writer's own "Fantasie" for the Chancellor's ratification, signed
+  "Cyprianus Bullenkopf mpp", with a Latin closing line ("in hac hieroglyphica quasi et semicabalistica arte ac modo
+  scribendi"); two marginal comments by another hand judge two entries too easy to guess ("Et hoc nimis tritum";
+  "Hoc ultimum minus consultum ... könnte von einem scharfsinnigen leichter errathen werden"). The archive's modern
+  folder reads "Memorial från 'Cyprianus Bullenkopf' C. von Below 1657" and carries the number "II:68" (DECODE's name
+  has "II 82"; not explained here).
+- **The code**: about 25 entries. Princes and states each get a capital letter or a sign, some also a second letter
+  and a cover name: the Emperor A / M; the King of Sweden C / Z; the King of Denmark B / Y; Duke Hans Albrecht S / a
+  triangle; Duke Adolph Friedrich T / a barred triangle; the Elector of Brandenburg ⊕, alias "der M. Cammerjunker";
+  the Elector of Saxony N, alias "der A. Jägermeister"; the King of Poland H, alias "der Schwager" (or "der doppelte
+  Schwager", for his double marriage into the House of Austria); the Muscovite G, alias a man's name; a further
+  entry under ⊙ (not read here); the Hanse towns P, alias "die Creditores", with Creditor 1-6 = Lübeck, Bremen,
+  Hamburg, Rostock, Stralsund, Wismar; the States of Holland a crescent, with a cover name; "Trompetie" = foedus
+  solenne and "Vice-Trompetie" = the known correspondence. Readings of the German hand are provisional.
+- **Comparison with Courtin's key** (`dudout/measure/KEY-A-1657.json`, 78 values, and `key_post_freeze.json`, 8):
+  R4201 has no French, no letter or syllable values, and no number above 6. The only sign forms the two share are the
+  numerals 1-6: all six conflict (R4201: Lübeck, Bremen, Hamburg, Rostock, Stralsund, Wismar; Courtin: 1̄ k, 3 i, 4 a,
+  4̄ n, 4̈ t, 5 b, 5̄ o, 5̈ u, 6 c, 6̄ p; R4201 marks its numerals with a stroke beside them, not above). Agreements: 0.
+  None of the post-freeze values (97 ga, 56̈ rupture, 74 Roy, 10̂ vi, 35̈ pe, 3̄ m, 63̄ luy, 45̈ qui) or the probable
+  words ({guerre}, {personne}, {gardes}, {rupture}, {Roys}) can be checked against it.
+- **Verdict: different key.** R4201 is a German cover-name code for a Swedish correspondence with the Chancellor; it
+  is not Courtin's French nomenclator and does not belong to a French correspondence. It neither confirms nor refutes
+  the reading. Its date is also doubtful: the folder says 1657, but the princes named point earlier (Hans Albrecht II
+  of Mecklenburg-Güstrow died in 1636; a King of Poland married to two Habsburg sisters is Sigismund III, died 1632),
+  which would fit Axel Oxenstierna as the "Reichs Canzler" and the Oxenstierna collection it is filed in. (This dating
+  is an inference from the document and was not checked in the literature.)
+- **Effect here**: none on the transcription, the key, the counts (213/216 by sense, 207/216 sure) or the class. The
+  known-keys step is closed (no other key of this correspondence is known to us), so the write-up is no longer held.
+  The key remains recovered from the adjacent clear text and not validated; the class "read" stands as decided at the
+  merge (Daniel Bourdeau, 2 Dec 2026). DECODE corrections for R4201 (content, language, author, date) are queued in
+  `decode_updates/queue.json`.
+- **Validation record**: `validation.tsv` (551 units, from `dudout/decryption.txt` with the post-freeze values) was
+  written for `docs/_validate.py`, but its n-gram test could not run here: the French model's corpus is not cached
+  and archive.org is refused by this session's network policy. `outcome.validation` records the pre-registered
+  held-out test (fail), as for villeneuve1737maurepas; the n-gram test is still to run.
+- Also relevant to `targets/ralamb1657`, whose notes list R4201 as a possible key for Rålamb's 1657 numbers: it is a
+  code of letters and cover names, not a numerical key (not recorded in that folder here).
