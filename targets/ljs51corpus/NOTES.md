@@ -302,6 +302,10 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   word groups: no sequence scans. With the looser settings (second foot free, word 7 of two to four letters, a lost
   first letter, a lost word before word 7, words 4 and 4b joined) sequences scan, but none makes a sentence. Verse 2
   stays unread: the open signs and the missing syllables leave the line under-determined.
+- Reviewer's call (1 Dec 2026): the faint ink left of the divider at the end of line 6 is a sign. Verse 2 then has
+  37 signs and word 7 is three signs (the faded sign, 7.1, 7.2); the sign has no box yet and is not in the sign list,
+  which still counts 76. Whether 6.12 and 7.1 are verse 1's ي was left open. Metre search rerun with the three-sign
+  word 7 (solve_1r2/cfg3.json): still no sequence that scans and makes a sentence.
 
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
