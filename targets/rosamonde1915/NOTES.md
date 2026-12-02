@@ -59,7 +59,7 @@ deciphered.
 | 20 Feb 1915 | Tokyo → Rosamonde, 628 E. Yuhang Road, signed Hata | Must answer cable to Chu's yesterday. HATA |
 | 21 Feb 1915 | Tokyo → Laisaosang | I am so happy, thanks to you. (*happy* in clear) |
 | 23 Feb 1915 | Tokyo → Laisaosang | Yes, I'll save you or die myself if fail. But you must b[e] strong too. |
-| 25 Feb 1915 | Tokyo → Laisaosang | With de[vou]t love I ask ye to throw off Yung at once. If not I will surely die. I could throw of[f] … and sacrificed 100000 yu[a]n for you. Why are you trouble over a house and automobile? Now the [q]ues is: are you going to cut h[i]m? |
+| 25 Feb 1915 | Tokyo → Laisaosang | With de[vou]t love I ask ye to throw off Yung at once. If not I will surely die. I could {throw} of[f] … and sacrificed 100000 yu[a]n for you. Why are you trouble over a house and automobile? Now the [q]ues is: are you going to cut h[i]m? |
 | 26 Feb 1915 | Tokyo → Laisaosang | Whenever ye see Yung you inflict tor[t]ure [u]pon me, and the [p]ain will surely react on you more intens[e], for our souls are mingled i[n]to one. You can't esca[p]e. |
 | 3 Mar 1915 | Tokyo → Laisaosang | Thirst[y] for hearing from you. Answer. |
 | 6 Mar 1915 | Tokyo → Laisaosang | I a[pp]rehend you going to desert me. Is it true? Tell definitely once for all to me. I shall a[pp]reciate you more for the honesty. |
@@ -68,14 +68,14 @@ deciphered.
 | 11 Mar 1915 | Tokyo → Laisaosang | What make ye cabled me so urgent yesterday? Re[p]ly by ci[p]her. Must write it at home, never do it in office, for [t]hey see. You don't use code book, so they can get our secrets by guessing. Write me often, [p]lease do. |
 | 12 Mar 1915 | Tokyo → Laisaosang | Shall I tell father that you coming by Korea? Answ[er]. |
 | 15 Mar 1915 | Tokyo → "Miss Nit", steamer Korea (wireless) | Who coming with you? Do father know when to meet ye? Are you land Kobe or Yoko? Re[p]ly [q]uick so that I may know what to do for your landing. Love. |
-| 10 Jun 1915 | Tokyo → Laisaosang | Are you forgot me? Why not write and send the [p]hoto? |
+| 10 Jun 1915 | Tokyo → Laisaosang | Are you forgot me? Why not {write} and send the [p]hoto? |
 | 7 Jul 1915 | Shanghai → Rosamonde, Tokio (Ching-ling → Sun) | Lovesick … in torture. Be merciful. Come or free me forever. |
 | 1 May 1916 | Nagasaki → Rosamonde, Tokio (Sun → Ching-ling) | [In]te[n]s[e] love a[n]d ma[n]y k[is]ses to you. |
 | 4 May 1916 | Shanghai → Rosamonde | Safel[y] la[n]d Fre[n]ch concess[i]on yesterday, no[w] very busy now. Love from devoted husba[nd]. |
 | 8 May 1916 | Tokyo → "Junzaburo", Shanghai, form signed 中山 (Ching-ling → Sun, probable) | [I]s [i]t true y[o]u are going to Canton soon? |
 | 10 May 1916 | Shanghai → Rosamonde | [I] not go to Canton. You can come here an[y] t[i]me, b[u]t do[n]'[t] take iro[n] trunk, leave [i]t to Mr Inuzuka's care. Do you understand? |
 | 11 May 1916 | Shanghai → Rosamonde | D[a]rl[ing], have you [r]eceive cable a[sk] [y]ou to come he[r]e a[n]d do you know that iron trunk mus[t] be g[i]ve[n] to M[r] Inuzuka to take care. Love a[n]d k[is]ses to m[y] own w[i]f[e]. |
-| 12 May 1916 | Shanghai → "Nakayama, 109 Harajuku, Tokio" | Cha[ng] K[i] [r]etur[n] Tok[i]o [i]s not true. D[i]d y[o]u [re]ceive two former ca[bl]es ask you to come back a[n]d g[i]ve the iro[n] tru[n]k [to] M[r] Inuzuka's [c]are? Have y[ou] done so? Fo[r] [I] [a]m very [anxi]ous about the t[r]unk, fo[r] [i]t [i]s ve[ry] d[an]ge[r]ou[s] fo[r] [y]ou to take [i]t yourself. Do [y]o[u] [q]uite cl[e]a[r] w[h]at [I] mea[n]? A[ns]wer at once. Husb[and]. (address Murai 317 Joffra) |
+| 12 May 1916 | Shanghai → "Nakayama, 109 Harajuku, Tokio" | Cha[ng] K[i] [r]etur[n] Tok[i]o [i]s not true. D[i]d y[o]u [re]ceive two former ca[bl]es ask you to come back a[n]d g[i]ve the iro[n] tru[n]k [to] M[r] Inuzuka's [c]are? Have y[ou] {done} so? Fo[r] [I] [a]m very [anxi]ous about the t[r]unk, fo[r] [i]t [i]s ve[ry] d[an]ge[r]ou[s] fo[r] [y]ou to take [i]t {yourself}. Do [y]o[u] [q]uite cl[e]a[r] w[h]at [I] mea[n]? A[ns]wer at once. Husb[and]. (address Murai 317 Joffra) |
 | 13 May 1916 | Tokyo → "Junzaburo", Shanghai, form signed 中山 (Ching-ling → Sun, probable) | [Pl]ease tell [T]ai h[i]s w[i]fe com[in]g also. Rosamonde. Porthos. |
 
 Unless marked, 1915 Tokyo telegrams are Sun → Ching-ling and 1916 Shanghai/Nagasaki telegrams are Sun → Ching-ling.
@@ -267,20 +267,32 @@ which does not give the word. The reading keeps these words for now. Plate b cha
 the letters of the form already listed in `dudout/emendations.tsv`. The May 1916 telegrams stay decoded, not read.
 
 **Counts, 1915 telegrams** (unit: English word of the reading; sure = no bracket; "…" = unread groups; letters of
-words, bracketed letters counted as supplied):
+words, bracketed letters counted as supplied; figures after the letter-by-letter plate below):
 
 | telegram | sure words before → after (of) | sure letters before → after (of) |
 |---|---|---|
 | 17 Feb | 17 → 19 (22) | 74 → 76 (80) |
 | 20 Feb | 6 → 7 (7) | 33 → 34 (34) |
 | 21 Feb | 6 → 7 (7) | 19 → 21 (21) |
-| 25 Feb | 38 → 42 (48) | 154 → 159 (171) |
+| 25 Feb | 38 → 41 (48), 1 probable | 154 → 154 (171), 5 probable |
 | 26 Feb | 23 → 23 (29) | 115 → 116 (122) |
 | 3 Mar | 4 → 5 (6) | 28 → 29 (30) |
 | 9 Mar | 26 → 33 (47) | 143 → 153 (240) |
-| 10 Jun | 9 → 10 (11) | 38 → 39 (40) |
+| 10 Jun | 9 → 9 (11), 1 probable | 38 → 34 (40), 5 probable |
 | other 1915 telegrams | unchanged | unchanged |
-| **1915, 15 telegrams** | **257 → 274 (316), 81.3 → 86.7%** | **1122 → 1145 (1271); supplied 63 → 40** |
+| **1915, 15 telegrams** | **257 → 272 (316), 81.3 → 86.1%; 2 probable** | **1122 → 1135 (1271); 10 probable; supplied 63 → 40** |
 
 Read as sense (sure, probable and supplied words) does not change: the unread passages are the same (9 Mar middle,
 25 Feb one group, 7 Jul one group).
+
+### Letter-by-letter plate rosamonde-lettres-0212 (2 Dec 2026): the 11 words settled
+
+Blind, one sign per question, with options that are shapes from the same hand (rule hashed before any answer, sha256
+7f8d94121bbd44daba7aa2d8613d911e0970115328c8baa1445ba8a7c5618d59; files in `dudout/1915-0212/lettres-0212/`). 12
+targets and 3 hidden controls. **Controls 3/3.**
+- Sure: *sacrificed* and *cable*, whose letters are confirmed; *Korea*, *have*, *once*, *devoted* and *tell*, whose reference letter is confirmed.
+- **Probable**: in "I could {throw}" (25 Feb 1915, group 7, sixth letter) Brice chose h, not l. In {done} (12 May 1916, group 12,
+  sixth letter) he chose a, not o. In {yourself} (12 May 1916, group 19, eighth letter) he chose v, not o. {write} (10 Jun 1915) was not on
+  the plate and stays probable: on the whole-word plate it was read with one letter fewer.
+- *husba[nd]* (4 May 1916, group 7, eighth letter): e, not c; it stays supplied.
+- Net effect over the 22 telegrams: 355 sure, 4 probable, 108 supplied and 10 unread words; read as sense unchanged (97.9%).
