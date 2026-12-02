@@ -83,7 +83,7 @@
       "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
     ],
     "first_date": "2026-10-28",
-    "last_date": "2026-11-10"
+    "last_date": "2026-12-02"
   },
   "solution": [
     {
@@ -136,6 +136,15 @@
       ],
       "what": "Retry of the four unresolved words (T35 a<86>, 'aomang', 'any'; T67 <28>) against the row structure and the translator's English: 86 falls in an empty place of row C and 28 outside the rows, both single occurrences; no reading forms.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Issue #1146 (Willy Nilsson with OpenAI Codex, 1 Dec 2026): T35 33 30 84 73 98 72 <to> 33 18 11 read as Román Galán y (Ludlow), Galán = g + the translator's 'to' for al + an; Roman Galan named with Bentley and Ludlow in Senate exhibits 23, 25, 193 (by the issue; not checked here). Decision by Daniel Bourdeau, 2 Dec 2026: applied as 'a {Román} {Galán} {y}' (33 kept as a, r supplied), no key value changed; groups and key values checked against transcription.txt and key.tsv. Recount: 82 words, 43 certain, 34 probable, 3 restored, 2 unresolved, 77/82 = 93.9%; 395/411 groups (96.1%). Class stays read in part (word figure under 95%).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -157,9 +166,9 @@
       "file": "validation.txt",
       "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): lexical coverage 0.796 vs at most 0.545 for 1,000 shuffled keys (margin 0.251); criterion '> best control and > 0.80' fixed in advance: NOT MET (by 0.004). Key partial. Not re-run."
     },
-    "fraction_read": 0.913,
+    "fraction_read": 0.939,
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md, counted by word: 42 certain + 31 probable = 73 of the 80 coded words of the Guajardo/Cárdenas system (3 restored and 4 unresolved not counted); T54 (14 groups, another key) unread and outside the count. By code groups: 386/411 = 0.939.",
+    "fraction_read_source": "reading.md, counted by word: 43 certain + 34 probable = 77 of the 82 coded words of the Guajardo/Cárdenas system (3 restored and 2 unresolved not counted); T54 (14 groups, another key) unread and outside the count. By code groups: 395/411 = 0.961. Recounted 2 Dec 2026 after the T35 reading 'a Román Galán y' (issue #1146); before: 73/80 = 0.913, 386/411 = 0.939.",
     "provenance": "contributed",
     "credits": [
       {
@@ -174,6 +183,13 @@
         "role": "pointer",
         "note": "catalogue entry 758: found in the slice L triage of NARA RG 59, frame check (30 Oct) and vetting (2 Nov 2026)",
         "date": "2026-10-27"
+      },
+      {
+        "who": "nilsson",
+        "role": "identification",
+        "note": "T35 'aomang' (to) 'any' identified as Román Galán (issue #1146), applied as 'a Román Galán y'; \"OpenAI Codex (GPT-6.2 Astra, Ultra), archival comparison and proposed reading. Willy Nilsson (@WillyNilsson), project initiator and submission coordinator\"",
+        "date": "2026-12-01",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1146"
       }
     ],
     "key_file": "key.tsv",
@@ -184,7 +200,7 @@
         "detail": "another key (groups 0x/5x/6x), too short alone; needs other telegrams of the judge (Archivo General del Estado de Coahuila, Saltillo, or the federal telegraph originals)"
       },
       {
-        "item": "4 unresolved words: T35 a‹86›, 'aomang', 'any'; T67 ‹28›",
+        "item": "2 unresolved words: T35 a‹86›; T67 ‹28› ('aomang' and 'any' read 2 Dec 2026, issue #1146)",
         "blocker": "open-codes",
         "detail": "86 and 28 occur once; the Spanish original of T35 would settle them"
       },
@@ -204,13 +220,13 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.913,
+        "read_share": 0.939,
         "summary": "Governor Cárdenas orders the Jefe Político of Múzquiz to act with prudence and impartiality towards the American commissioners; Guajardo reports that Bentley and another are accused by an Indian of forcing him at night, with blows, to sign an unknown document, that Bentley was arrested, that 'the ones abuse as much as the others', and a band of mule thieves (two of them Kickapoo) heading for the Río Bravo.",
         "reading_review": {
           "grade": "B",
           "by": "Claude Opus 5.5 (for Brice Dudout)",
           "date": "2026-11-10",
-          "note": "Re-read word by word as Spanish (T99 English) sentences on 10 Nov 2026: 42 certain, 31 probable, 3 restored, 4 unresolved of 80 coded words (91.3%); many words are part code, part the translator's English; T36 and T104 read in full; T54 not read; key K1 partial (0.796 vs 0.545, criterion 0.80 not met)."
+          "note": "Re-read word by word as Spanish (T99 English) sentences on 10 Nov 2026: 42 certain, 31 probable, 3 restored, 4 unresolved of 80 coded words (91.3%); many words are part code, part the translator's English; T36 and T104 read in full; T54 not read; key K1 partial (0.796 vs 0.545, criterion 0.80 not met). 2 Dec 2026 (Claude (AI agent) for Daniel Bourdeau, maintainer review): T35 'aomang' (to) 'any' re-read as 'a Román Galán y (Ludlow)' (issue #1146), read as a Spanish sentence in context; now 43 certain, 34 probable, 3 restored, 2 unresolved of 82 (93.9%)."
         }
       }
     ],
