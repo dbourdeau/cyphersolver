@@ -133,6 +133,23 @@ export async function addShelf({ world, camera, element, current, active, onTake
   chosen.sort((a, b) => a.bay - b.bay || b.p.y - a.p.y || a.p.dot(bays[a.bay].along) - b.p.dot(bays[a.bay].along));
   }
 
+  // The lent books' pictures wait until the open book on the table has its pages (book.js sends
+  // 'library-table-ready'), then come three at a time, so a first visit is not spent on the shelf. Asked for the
+  // shelf view, or after eight seconds, they start at once.
+  const later = [];
+  let running = 0, started = false;
+  const pump = () => {
+    while (started && running < 3 && later.length) {
+      const [img, url] = later.shift(); running++;
+      const done = () => { running--; pump(); };
+      img.addEventListener('load', done, { once: true }); img.addEventListener('error', done, { once: true });
+      img.src = url;
+    }
+  };
+  const start = () => { if (!started) { started = true; pump(); } };
+  const fetchLater = (img, url) => { later.push([img, url]); pump(); };
+  if (window.__libraryTableReady || new URLSearchParams(location.search).get('view') === 'shelf') start();
+  else { document.addEventListener('library-table-ready', start, { once: true }); setTimeout(start, 8000); }
   // ---- the lent books: each wears its own model's spine, boards and page edges ----------------------------
   // The volumes lie flat, as the cases store them, with the spine towards the glass.
   // Each photograph is graded to the room's palette, brought down to roughly the texture resolution of the
@@ -170,7 +187,7 @@ export async function addShelf({ world, camera, element, current, active, onTake
       }
       t.image = c; t.needsUpdate = true; dirty = true;
     };
-    img.src = url;
+    fetchLater(img, url);
     return t;
   };
   // the scan is unlit: a lent book there carries its shading in the material colour, face by face
