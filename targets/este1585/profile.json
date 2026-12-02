@@ -463,6 +463,12 @@
    "kind": "reading",
    "what": "fr. 16041 f. 272 v read by sense: 120 words, 73 certain, 19 probable, 1 restored, 27 unresolved (strict 60.8%, certain + probable 76.7%); new3 = o on this page. After a blind shape check answered by Brice Dudout (18 Nov 2026): 79 certain, 13 probable (strict 65.8%).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Integration of PR #767 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026): the commit of 2 Dec adds dudout/ (tools_metric.py, kc04-frozen/, shape-sheet-1711/). Hashes checked: kc04-frozen/SHA256SUMS 14/14 (pass A against its committed copy; listed under an absolute path on the contributor's disk, left as the frozen record), kc05-frozen/SHA256SUMS 6/6, the shape-sheet answers and answer key as stated in dudout/README.md; kc04-frozen/tools/mlex2.py identical to kc05-frozen/mlex2.py. The M5 reruns with tools_metric.py (0.414/0.097, 0.391/0.095) are the contributor's, not rerun here (our own M5 of 17-18 Nov gave the same verdicts). f. 272 r and f. 272 v read as sentences by the reviewer and graded B (reading_review); the Codex grades of 29 Nov kept as author notes. The f. 272 r interlinear marks accepted as a recorded gap (not-attempted). Class unchanged (read in part).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -560,6 +566,11 @@
    {
     "item": "A contemporary clear copy of p. 523 elsewhere in Colbert 338 (as p. 515 is for pp. 517-518) not searched",
     "blocker": "not-attempted"
+   },
+   {
+    "item": "fr. 16041 f. 272 r: the interlinear marks (above lines 6-10, 12, 13, 15 and 20) are not transcribed, and whether they are contemporary is not known",
+    "blocker": "not-attempted",
+    "detail": "Recorded gap by decision of Daniel Bourdeau, 2 Dec 2026 (integration of PR #767): the Gallica image is public, so this is not an outside blocker; the marks are not part of the counted cipher text and K-C04 was frozen before the passes, so they cannot have entered the measured key. Their transcription, promised by the pre-registration, is asked for as follow-up work; see NOTES 'Interlinear marks of f. 272 r'."
    }
   ],
   "texts": [
@@ -595,11 +606,13 @@
     "summary": "The writer fears his words to a man 'so cold' will be thrown to the wind; news that the King of Spain, beyond his eighty galleys, wants two hundred and has ordered work at Naples, Sicily and wherever timber is to be had; Cardinal Madruzzo, brother of the Emperor's ambassador, asked about 'the marriage of him and the daughter of Spain', had word that the business ... (continues on f. 272 v).",
     "reading_review": {
      "grade": "B",
-     "by": "Codex (independent text review)",
-     "date": "2026-11-29",
-     "note": "Compared the French text with the English translation. The report about the Spanish galley programme is coherent and the manuscript terms for timber and the numerical targets carry through. The marriage passage breaks off at the page boundary, and the identity of ce seigneur is an inference. The later shape decisions and interlinear marks were not verified from images."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-02",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences on 2 Dec 2026 in reading-f16041-272r.md (word list, probable and unresolved lists) against translation-f16041-272r.md: the page runs as connected French with many marked holes. The writer's fear that his words to 'cest home tant froid' will be thrown to the wind, the King of Spain's order to bring his eighty galleys up to two hundred at Naples, Sicily and wherever timber is to be had, and the question put to Cardinal Madruzzo on 'the marriage of him and the daughter of Spain' each construe; the opening clause and several line ends are holes. B: coherent but raw, normalised in the reading and translation. Strict share 125/179 (69.8%) as stated; read in part. Transcription not compared with the image; the M5 measure not rerun with tools_metric.py; 'ce seigneur' (Savoy) is the contributor's inference, not a reading."
     },
-    "note": "read_share is the strict share: 125 certain of 179 words = 69.8% (114 = 63.7% before the blind shape check of 18 Nov 2026); certain + probable 158/179 = 88.3%."
+    "note": "read_share is the strict share: 125 certain of 179 words = 69.8% (114 = 63.7% before the blind shape check of 18 Nov 2026); certain + probable 158/179 = 88.3%. Author note (the contributor's own model review for PR #767, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Codex (independent text review), 2026-11-29: Compared the French text with the English translation. The report about the Spanish galley programme is coherent and the manuscript terms for timber and the numerical targets carry through. The marriage passage breaks off at the page boundary, and the identity of ce seigneur is an inference. The later shape decisions and interlinear marks were not verified from images."
    },
    {
     "doc": "bnf-fr16041-f272v",
@@ -614,11 +627,13 @@
     "summary": "The business (the marriage of f. 272 r) 'was cooling off'; asked whether the King had asked to be vicar of the Empire, the informant knew nothing, said it looked to the Emperor alone but the Electors would have to be dealt with, and believed it could never succeed; the writer reports it so that it may reach the King.",
     "reading_review": {
      "grade": "B",
-     "by": "Codex (independent text review)",
-     "date": "2026-11-29",
-     "note": "Compared the French text with the English translation. The surviving clauses about the Imperial vicariate, the Emperor and the Electors connect, though the opening and several objects are missing. The king is unnamed in the cipher text. The later shape decisions and the reported masking were not independently verified."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-02",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences on 2 Dec 2026 in reading-f16041-272v.md against translation-f16041-272v.md: the surviving clauses (the business cooling off, the writer pressing his informant on whether the King asked to be vicar of the Empire, the answer that it rested with the Emperor and the Electors and could never succeed, the closing 'le vous ai bien voulu escrire') connect as French sentences, with large marked holes in the middle lines. B: coherent but raw, normalised in the reading and translation. Strict share 79/120 (65.8%) as stated; read in part. Transcription not compared with the image; the M5 measure not rerun with tools_metric.py; the clear lines at the foot of the page and the interlinear glosses not read."
     },
-    "note": "read_share is the strict share: 79 certain of 120 words = 65.8% (73 = 60.8% before the blind shape check of 18 Nov 2026); certain + probable 92/120 = 76.7%."
+    "note": "read_share is the strict share: 79 certain of 120 words = 65.8% (73 = 60.8% before the blind shape check of 18 Nov 2026); certain + probable 92/120 = 76.7%. Author note (the contributor's own model review for PR #767, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Codex (independent text review), 2026-11-29: Compared the French text with the English translation. The surviving clauses about the Imperial vicariate, the Emperor and the Electors connect, though the opening and several objects are missing. The king is unnamed in the cipher text. The later shape decisions and the reported masking were not independently verified."
    },
    {
     "doc": "colbert338-p517",
