@@ -12722,14 +12722,14 @@
    "shelfmark": "Archives nationales, AE/B/I/414",
    "folio_note": "2 letters",
    "cls": "B",
-   "status": "Attempted 20 Nov - 2 Dec 2026 (targets/villeneuve1737maurepas/, contributed by Brice Dudout, PR #913; write-up villeneuve1737maurepas.html): decoded, not read. Key K2 rebuilt from the period interlinear decipherments of Villeneuve's letters of 9 and 29 Jul 1737 in the same volume; the pre-registered held-out test of its forerunner K1 failed (0.661 against a bar of 0.85), and outside the opening clauses the decode does not build sentences (186 target groups use codes absent from K2). Not the Villeneuve -> Otter key read by Lasry (targets/villeneuve1737): 2 of 69 shared codes agree, chance level. Open: a fresh held-out portion from other glossed 1737 letters of AE/B/I/414 (not ordered). Before: AN inventory: '[Lettre chiffrée] - Lettre non déchiffrée'; '[Lettre partiellement chiffrée, non transcrite]'. The repo read Villeneuve's 1737 letters to Jean Otter (villeneuve1737, BnF Français 22225) — same year and writer. Lasry read Villeneuve's 1737 letters to Otter (targets/villeneuve1737); try that key first.",
+   "status": "Attempted 20 Nov - 2 Dec 2026 (targets/villeneuve1737maurepas/, contributed by Brice Dudout, PR #913; write-up villeneuve1737maurepas.html): decoded, not read. Key K2 rebuilt from the period interlinear decipherments of Villeneuve's letters of 9 and 29 Jul 1737 in the same volume; the pre-registered held-out test of its forerunner K1 failed (0.661 against a bar of 0.85), and outside the opening clauses the decode does not build sentences (186 target groups use codes absent from K2). George Lasry's Villeneuve -> Otter key of 1737 (his reading, targets/villeneuve1737) was tried on 2 Dec 2026 and ruled out: 2 of 69 shared codes agree, chance level. Open: a fresh held-out portion from other glossed 1737 letters of AE/B/I/414 (not ordered). AN inventory: '[Lettre chiffrée] - Lettre non déchiffrée'; '[Lettre partiellement chiffrée, non transcrite]'.",
    "outcome": "attempted, open",
    "why": "Villeneuve's Ottoman diplomacy in the run-up to the 1737-39 war and the Treaty of Belgrade.",
    "importance": 4,
    "solvability": 2,
    "difficulty": 2,
    "score_note": "Scored from the archive description during the Oct 2026 FranceArchives / Archives nationales sweep (research/central_archives/); not viewed",
-   "verify": "Consult AE/B/I/414; test the villeneuve1737 key.",
+   "verify": "Order more glossed 1737 letters of AE/B/I/414 for a fresh held-out test.",
    "links": [
     {
      "label": "FranceArchives 18 Feb 1737",
@@ -12763,7 +12763,7 @@
      "edition": "Kuneralp's edition of Villeneuve's reports (Isis Press, 1728-41) exists but is from other fonds; whether it prints these two letters unchecked",
      "literature": "3 web searches (Villeneuve Maurepas 1737; AE/B/I/414; Kuneralp rapports) found no decipherment of these letters"
     },
-    "key_check": "Lasry's Villeneuve-Otter key (323 codes, targets/villeneuve1737) is the key to try first, but it is for another recipient and was not tested because the leaf is not accessible.",
+    "key_check": "Lasry's Villeneuve-Otter key (323 codes, targets/villeneuve1737) is the key to try first, but it is for another recipient and was not tested because the leaf is not accessible. Update 2 Dec 2026 (PR #913, targets/villeneuve1737maurepas/otter_test/): page 1 of Lasry's Otter key compared with key K2 rebuilt from the volume's glossed letters: 2 of 69 shared codes agree, chance level; ruled out.",
     "duplicates": "known.py run on the shelfmark and correspondents (2 Nov 2026): only this entry's own rows in catalogue.json/CATALOGUE.md/candidates.json; no other catalogue id or target folder covers it. villeneuve1737 covers Francais 22225 only.",
     "verdict": "open"
    },
@@ -50446,85 +50446,6 @@
    "needs": "For 90R-93L: a decipherment of the time, or the open key_c02 values confirmed in another clear. For 87-89: its key (the tables at 218-220 are range-checked only) or its clear (94-95 may belong to it).",
    "repository": "riksarkivet",
    "outcome": "attempted, open"
-  },
-  {
-   "id": 1618,
-   "counted": true,
-   "year": 1469,
-   "date": "1460-1469",
-   "title": "Heinsberg lordship letters: two chiffrierte Briefe to Count Johann (Heinsberg, 1469)",
-   "correspondents": "unknown (to Count Johann of Loon-Heinsberg)",
-   "place": "Heinsberg",
-   "language": "German / Middle Dutch",
-   "region": "Germany",
-   "period": "15th century",
-   "shelfmark": "Landesarchiv NRW Abt. Rheinland, AA 0582 (Herrschaft Heinsberg, Akten), B 2 Nr. 798 (partly?) and Nr. 12",
-   "folio_note": "two ciphered letters in a bundle of 1460-1469 correspondence",
-   "cls": "C",
-   "status": "Finding aid: 'Zwei chiffrierte Briefe an Graf Johann. Schuldensachen.' No key noted.",
-   "why": "Two ciphered letters of a small Rhineland lordship in 1469, earlier than almost anything in the repo from the Empire.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored from the archive description during the Nov 2026 Archivportal-D sweep with new terms (research/sweep_2026-11_archivportal_more/); not viewed",
-   "verify": "Order copies; the shelfmark in the aid is ambiguous (Nr. 798 or Nr. 12); check which item holds the pair.",
-   "links": [
-    {
-     "label": "AA 0582 B 2",
-     "href": "https://www.archivportal-d.de/item/UJLW7MMPUZ24XGKIJM24QCU76GDW6KIF"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Archivportal-D sweep (more terms)",
-   "prior_art": "open as far as checked (2 Nov 2026: known.py on shelfmark and correspondents; Tomokiyo, Lasry, DECODE and the edition literature not searched)",
-   "needs_archive_scan": "yes",
-   "access_note": "Catalogue record only; no digitisation flagged on Archivportal-D, copy order needed",
-   "ark": "",
-   "access": "archive",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-03",
-    "by": "claude leads review batch b15; audited claude review r01 3 Nov 2026",
-    "seen": {
-     "kind": "not online",
-     "where": "DDB Solr API record UJLW7MMPUZ24XGKIJM24QCU76GDW6KIF, read 3 Nov 2026 (same object as https://www.archivportal-d.de/item/UJLW7MMPUZ24XGKIJM24QCU76GDW6KIF, which now shows a bot wall to scripts); Landesarchiv NRW AA 0582 B 2, 'Nr. 798; (zum Teil ?) Nr. 12', Sachakte, 1460-1469",
-     "extent": "two letters in a Sachakte of 1460-1469 letters on the Lordship of Heinsberg; no folio numbers given",
-     "cipher": "Archive description, last lines of a year-by-year contents list: 'Brief an Johann von Alensberg und Johann Hucking ... (1469). Zwei chiffrierte Briefe an Graf Johann. Schuldensachen.' The letters follow the 1469 entry and carry no year of their own, so the date is 1469 or undated within the file of 1460-1469. The record shows no scan link and no decipherment."
-    },
-    "prior_art": {
-     "decode": "known.py (searches the harvested DECODE dump) on 'AA 0582', 'Heinsberg', 'Loon': only this lead and its sweep file; no DECODE record.",
-     "tomokiyo": "Web search 'Johann von Loon-Heinsberg 1469 cipher letters' and 'Heinsberg 1469 chiffrierte Briefe' returned no Tomokiyo or cryptiana page; local cryptiana copies have no Heinsberg entry.",
-     "lasry": "Searches for Heinsberg/Loon 1469 cipher found no Lasry or DECRYPT paper; the DECRYPT hits concern 16th-17th c. diplomatic letters, none from Heinsberg.",
-     "edition": "Search for the Heinsberg file's contents (Simon Mulart, Merode-Frankenberg, Femgericht) found no printed regest edition of AA 0582 B 2; only the archive's own summary exists.",
-     "literature": "No HistoCrypt or Cryptologia item on a 15th-century Rhineland lordship cipher turned up; Koeppen/Jozwiak literature on early ciphers concerns the Teutonic Order, not Heinsberg."
-    },
-    "searches": [
-     {
-      "query": "Heinsberg 1469 \"chiffrierte Briefe\" Graf Johann Loon Heinsberg Briefwechsel AA 0582 Geheimschrift",
-      "result": "Nothing on these letters; only unrelated AA 0582 charters and 17th-c. cipher articles."
-     },
-     {
-      "query": "Johann von Loon-Heinsberg 1469 cipher letters Herrschaft Heinsberg Merode Frankenberg decipherment",
-      "result": "No hit on Heinsberg; results were other DECRYPT letters (Maximilian II, Chodkiewicz)."
-     },
-     {
-      "query": "Heinsberg Femgericht Simon Mulart Dekan Kurie Johann von Merode Frankenberg Regesten Urkunden Heinsberg Edition",
-      "result": "No edition of this file; only archive finding-aid pages for other Heinsberg holdings."
-     },
-     {
-      "query": "DDB API q=AA 0582 Heinsberg chiffrierte Briefe, reading the full description",
-      "result": "One record; wording confirmed, two ciphered letters to Count Johann, no Auflösung and no Druck note."
-     },
-     {
-      "query": "archive.org full-text search Heinsberg \"chiffrierte Briefe\" 1469",
-      "result": "Four hits, none on this file (a 1906 Archivalische Zeitschrift inventory of another archive, poetry bibliographies)."
-     }
-    ],
-    "key_check": "No key is listed with the file and none is held here; nothing to test. Shelfmark ambiguity (Nr. 798 vs Nr. 12) must be settled by the archive.",
-    "duplicates": "known.py on 'AA 0582', 'Heinsberg', 'Loon' hit only this lead and the sweep candidates; no catalogue entry or target for the same file.",
-    "verdict": "open"
-   },
-   "repository": "lanrw-r"
   },
   {
    "id": 1625,

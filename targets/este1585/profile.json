@@ -469,6 +469,12 @@
    "kind": "verification",
    "what": "Integration of PR #767 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026): the commit of 2 Dec adds dudout/ (tools_metric.py, kc04-frozen/, shape-sheet-1711/). Hashes checked: kc04-frozen/SHA256SUMS 14/14 (pass A against its committed copy; listed under an absolute path on the contributor's disk, left as the frozen record), kc05-frozen/SHA256SUMS 6/6, the shape-sheet answers and answer key as stated in dudout/README.md; kc04-frozen/tools/mlex2.py identical to kc05-frozen/mlex2.py. The M5 reruns with tools_metric.py (0.414/0.097, 0.391/0.095) are the contributor's, not rerun here (our own M5 of 17-18 Nov gave the same verdicts). f. 272 r and f. 272 v read as sentences by the reviewer and graded B (reading_review); the Codex grades of 29 Nov kept as author notes. The f. 272 r interlinear marks accepted as a recorded gap (not-attempted). Class unchanged (read in part).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Page docs/este1585.html brought in line with NOTES and profile after PR #767 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026): seven passages; f. 272 r and f. 272 v read in part (125/179 and 79/120 strict) with the reviewer's reading review B; the K-C04 (partial) and K-C05 (failed by 0.004) tests and their frozen files; the interlinear-marks gap; README, SOLVED_CATALOGUE and SOLVED_RANKING rows updated. A large rewrite: claims review by a separate reader owed.",
+   "result": "worked"
   }
  ],
  "outcome": {

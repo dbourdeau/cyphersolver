@@ -187,9 +187,55 @@
    "kind": "verification",
    "what": "Integration of PR #777 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026: merge now, with the d/b words as a recorded gap). strict_count.md checked against the class and shares (473/545 = 0.868, 76/88 = 0.864, together 549/633 = 0.867, read in part; 545 words in letter 1, the seven-word heading line out of the reading); the 69 moved words not recounted one by one. The reviewer's two reading reviews of 18 Nov restated with the strict figures, grade A kept (lenient 533/545 and 85/88 given for comparison). The 69 words moved to probable re-blocked from needs-physical-access to not-attempted: a blind d/b shape plate from the contributor's photographs is the open route. Photographer credit (Elke Schwedmann, WGfF Bezirksgruppe Ruhr) waits for the contributor's confirmation that she agrees to be named on the site. Class unchanged (read in part).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2506 tokens, 20 types, de-modern order 4: reading -2.604 per letter; random keys -6.574 (z 7.7); key annealed onto shuffled ciphertext best -4.901 (mean -4.93, z 108.2); annealer on the real text -2.604. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Write-up (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026): docs/heinsberg1469.html, read in part (549/633 strict). validation.tsv built by the reviewer's own aligner (pass A signs paired word by word with the readings, 2,506 read signs; 6 stretches left out) and docs/_validate.py run: pass (reading -2.604 per letter, random keys mean -6.574, max -4.814), with the de-modern model because de-1500s could not be fetched. The reveal (letter 1, lines 1-3, 147 signs) decoded by our own code from heldout/KEY_frozen.tsv. Catalogue 1618 removed (read in part). The photographer's credit waits for the contributor's confirmation.",
+   "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-02",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 2506,
+   "types": 20,
+   "tokens_per_type": 125.3,
+   "score": -2.604,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.574,
+     "sd": 0.514,
+     "max": -4.814,
+     "z": 7.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.93,
+     "sd": 0.021,
+     "max": -4.901,
+     "z": 108.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.604,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.426; polyphony 0.048; 93 unread tokens left out; annealer on the real text from random keys reached -2.604"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -206,7 +252,8 @@
   "verification": [
    "matched control",
    "independent verification",
-   "historical consistency"
+   "historical consistency",
+   "statistical test"
   ],
   "provenance": "contributed",
   "credits": [
