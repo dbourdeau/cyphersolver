@@ -244,6 +244,9 @@ The new S-labels are numbered by first occurrence and are not those of the earli
 under inventory_2026_11), where S1/S2 and S5/S9/S16 were one sign each. Boxes: reviewed_boxes.json, applied with
 `python tools/ljs51_apply_reviewed_boxes.py --images output/ljs51` after any re-segmentation and before the viewer builds
 (`build_ljs51_viewer_data.py` and `build_ljs51_viewer_analysis.py`, both with `--signs signs_v3`).
+Dividers (2 Dec 2026): the reading table now follows the box review. The word breaks before 5.1 (after a line end) and
+7.3 (two dots above the sign, no stem) have no divider stroke on the page, and a divider stroke after 7.9 closes the
+cipher (`reading_1r.2.md`, keys_eye "reading": word_breaks_without_divider, closing_divider_after).
 
 The opening cipher of the volume (f. 1r l.2-7, catalogue 3938) is two verses in one invented alphabet with a later
 reader's red letter over most signs. Counted on boxes reviewed sign by sign on the master (Daniel Bourdeau: boxes,

@@ -79,7 +79,7 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 4.12 | yes | ? | tall wavy stroke, a sign verse 1 does not use; red: a hook or cup, not readable |
 | 4.13 |  | ت? | stem and loop, the sign of 6.3 (ت); red: one thick stroke |
 | 4.14 |  | ي | smudged bars; red: a small cup |
-| 5.1 | yes | ? | three bars; red: a large ك, ق or ف shape |
+| 5.1 | word | ? | three bars; red: a large ك, ق or ف shape |
 | 5.2 |  | ر | reviewer: the crossed loop; red: a small hook |
 | 5.3 |  | ي | flat bowl, the sign of 2.7; red: a small cup |
 | 5.4 |  | ? | stem and bowl, close to 6.3; red: a flat stroke (ت, ب, ف or ن) |
@@ -105,10 +105,15 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 6.12 |  | ? | open C with a dot, the sign of 7.1; red: one short dash |
 | 7.1 | yes | ? | open C with a dot, the sign of 6.12; red: a speck |
 | 7.2 |  | ? | abraded cluster on a crease; red: one dot |
-| 7.3 | yes | ا | ring with a long tail; red: clear stroke |
+| 7.3 | word | ا | ring with a long tail; red: clear stroke |
 | 7.4 |  | ب | zigzag with a dot; red: flat stroke |
 | 7.5 |  | ن | ٣-shape with a tail; red: bowl with a dot |
 | 7.6 | yes | ث | red: flat stroke with stacked dots (ث or ت); two slanted strokes with a hook |
 | 7.7 |  | ا | ring with a long tail; red: faint stroke |
 | 7.8 |  | ي | two bars; red: a wedge with a tail, perhaps a hamza |
 | 7.9 |  | ر | crossed loop; red: hook |
+
+A divider stroke follows 7.9 and closes the cipher (box review). In the div column, `word` marks a word break that the
+words need but that has no divider stroke on the page: the box review (reviewed_boxes.json, 1 Dec 2026) found none
+before 5.1, which follows a line end, or before 7.3, which has two dots above it and no stem (corrected 2 Dec 2026;
+these two were marked as dividers before).
