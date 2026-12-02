@@ -907,7 +907,7 @@
   },
   "verse_2": {
    "signs": "4.12-7.9",
-   "text": "[?]تي [?]ري[?] عاد بالم[??]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير",
+   "text": "[?]تي [?]ري[?] عاد بالم[?] [?]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير",
    "state": "not read",
    "letters": [
     [
@@ -988,7 +988,7 @@
     [
      "6.1",
      "?",
-     0
+     1
     ],
     [
      "6.2",
@@ -1230,7 +1230,12 @@
    }
   },
   "file": "reading_1r.2.md",
-  "by": "model reading; boxes, tracings and shape matches reviewed by eye (shape only); not checked by an Arabist"
+  "by": "model reading; boxes, tracings and shape matches reviewed by eye (shape only); not checked by an Arabist",
+  "dividers_note": "The third value of each letter is 1 where a word break comes before the sign. The break before 7.3 has no divider stroke on the page (two dots and no stem; word_breaks_without_divider). The dividers before 5.1 and 6.1 are on enlarged crops of the worn line ends but not in reviewed_boxes.json; the one before 6.1 makes ten word groups. A divider stroke follows 7.9 and closes the cipher (closing_divider_after). Corrected 2 Dec 2026.",
+  "word_breaks_without_divider": [
+   "7.3"
+  ],
+  "closing_divider_after": "7.9"
  },
  "inventory_2026_11": {
   "label": "by-eye sign inventory (S-labels, 79 signs), kept as the corpus record; superseded for the reading by the \"reading\" block of 1 Dec 2026",
