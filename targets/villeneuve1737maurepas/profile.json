@@ -139,6 +139,12 @@
       ],
       "what": "Otter-key test asked by catalogue 538: page 1 of George Lasry's Villeneuve -> Otter key of 1737 (targets/villeneuve1737, key_1.png, 144 codes typed) compared code by code with K2 (otter_test/). 69 codes valued in both: 2 agree (10 = e, 24 = al), 1 of the 42 status-S codes; best of 200 random re-pairings 2. Agreement at chance level: not the Otter key. Pages 2-3 not typed. Not pre-registered.",
       "result": "ruled out"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Integration of PR #913 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1-2 Dec 2026): points 2-7 of the review of 24 Nov checked at the contributor's commit of 2 Dec (class decoded, not read; 0.422 called an upper bound of a mechanical count; 186 absent codes against K2; NOTES sections; Otter-key test, compare.py read, 2 of 69 codes agree, the same as the best random re-pairing; blind/merged_cipher.json hashes to the value in prereg/SHA256SUMS.txt). Fixed at the merge: the leftover '234 groups' in the sign-check limits (now 186 against K2); the OpenAI Codex grades of 28 Nov on T1 and T2 moved out of reading_review into author notes, since a text decoded but not read takes no reading review. The contributor's scripts (count728.py, decode_targets.py) not rerun here; the typing of Lasry's page 1 and the transcription not compared with the images. Class unchanged (not read).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -193,13 +199,8 @@
         "language": "fr",
         "state": "decoded, not read",
         "summary": "Decoded, not read: fragments only (the opening clause reads). Mechanical count 108 of 255 cipher words, an upper bound.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (AI text review)",
-          "date": "2026-11-28",
-          "note": "Read the 0060 opening alongside T1 in reading.md. The Porte, king, commerce and navigation are identifiable across lines, with broken syntax between them. Clear text supplies the explicit warning about French trade. Retain 108/255 sure. Reviewed repository texts only; no manuscript image check."
-        },
-        "translation": "translation_T1_en.md"
+        "translation": "translation_T1_en.md",
+        "note": "Author note (the contributor's own model review for PR #913, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not a reading review, since the text is decoded, not read): grade B by OpenAI Codex (AI text review), 2026-11-28: Read the 0060 opening alongside T1 in reading.md. The Porte, king, commerce and navigation are identifiable across lines, with broken syntax between them. Clear text supplies the explicit warning about French trade. Retain 108/255 sure. Reviewed repository texts only; no manuscript image check."
       },
       {
         "doc": "T2",
@@ -210,13 +211,8 @@
         "language": "fr",
         "state": "decoded, not read",
         "summary": "Decoded, not read: fragments only (the opening clause and a few clauses read). Mechanical count 355 of 841 cipher words, an upper bound.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (AI text review)",
-          "date": "2026-11-28",
-          "note": "The February dispatch is recalled in clear. T2 recovers phrases about a conference, consuls, the maritime powers and Naples. Intervening subjects and clauses are frequently lost. Retain 355/841 sure and the failed 0.661 key test. Reviewed repository texts only; no manuscript image check."
-        },
-        "translation": "translation_T2_en.md"
+        "translation": "translation_T2_en.md",
+        "note": "Author note (the contributor's own model review for PR #913, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not a reading review, since the text is decoded, not read): grade B by OpenAI Codex (AI text review), 2026-11-28: The February dispatch is recalled in clear. T2 recovers phrases about a conference, consuls, the maritime powers and Naples. Intervening subjects and clauses are frequently lost. Retain 355/841 sure and the failed 0.661 key test. Reviewed repository texts only; no manuscript image check."
       }
     ]
   }

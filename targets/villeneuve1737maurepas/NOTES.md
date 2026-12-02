@@ -100,4 +100,13 @@ does not add values to the key.
 
 **Limits.** One checker inside the project; three controls; the digits were chosen because they were doubtful and the options
 were built from the same hand: a diagnostic, not a sample of the text. No person has audited the model's part. This is not a
-`human_check`. The check does not touch the 234 groups with codes absent from the key.
+`human_check`. The check does not touch the 186 groups with codes absent from K2.
+
+
+## Integration check (2 Dec 2026, PR #913)
+
+By Claude (AI agent) for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 and 2 Dec 2026.
+
+- Points 2-7 of the review of 24 Nov are met at the contributor's commit of 2 Dec: the class (decoded, not read), the "upper bound" wording of 0.422, the 186 groups absent from K2, the NOTES sections, the Otter-key test (`compare.py` read: an exact match after normalising accents, j/i and u/v; 2 of 69 codes agree, the same as the best of 200 random re-pairings, so a different key) and `blind/merged_cipher.json`, which hashes to the value in `prereg/SHA256SUMS.txt`.
+- Fixed at the merge: the sign-check limits said "234 groups with codes absent from the key"; now 186 against K2. The OpenAI Codex grades of 28 Nov on T1 and T2 are kept as author notes in `profile.json`, not as reading reviews: a text decoded but not read takes none.
+- Not done here: `count728.py` and `decode_targets.py` were not rerun (contributor's scripts; on 24 Nov our own code reproduced the decryption and the #728 count); the transcription and the typing of Lasry's page 1 were not compared with the images.
