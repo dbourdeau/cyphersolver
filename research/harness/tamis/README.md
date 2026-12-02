@@ -30,13 +30,13 @@ Python 3 with Pillow and NumPy is required. Be gentle with archive servers: one 
 2. **TAMIS judges page layout on a thumbnail.** It reliably finds letters fully or largely in cipher, cipher tables and keys. It is **not suited to very short cipher passages inside a plaintext letter** (a few words or lines), which are usually missed. On our test bench, this was the main cause of missed pieces (about one third).
 3. **"Nothing found by TAMIS vX" does not mean "no cipher in this volume".**
 
-## Field test (1–2 Dec 2026)
+## Field test (1–2 Dec 2026, status at 2 Dec 23:00)
 
-TAMIS was run end to end on 46 target volumes (≈ 26,500 page views) and 12 witness volumes with no cipher (≈ 3,600 views).
+TAMIS was run end to end on 53 target volumes (≈ 32,300 page views) and 12 witness volumes with no cipher (≈ 3,600 views).
 
-- 22 of the 46 target volumes (48 %) yielded at least one cipher piece that was new to us; 12 more contained only already-known pieces, used as recall checks; 12 gave nothing.
-- The first pass keeps about 12 % of views for a closer look.
+- 24 of the 53 target volumes (45 %) yielded at least one cipher piece that was new to us; 15 more contained only already-known pieces, used as recall checks; 14 gave nothing. Leaving out the volumes chosen because they held a known piece, 24 of 38 (63 %).
+- The first pass keeps about 10 % of views for a closer look.
 - False positives on witness volumes: 7 flagged views out of ≈ 3,600 (0.2 %).
-- Known limitation: isolated cipher words or a single cipher line inside a plain-text page are not visible at thumbnail size (3 of 7 known pieces missed on 2 Dec for this reason).
-- "New" means not in the cyphersolver catalogue nor in our files; in at least 5 of these volumes the new cipher carries a contemporary interlinear decipherment, so it is uncatalogued rather than unread.
-- The volumes were chosen where cipher was expected, so the 48 % is not a rate for random volumes.
+- Recall on known pieces: 6 of 11 found. All 5 misses are short cipher inside a plain-text page (isolated cipher words, a single line, a key strip, or inline number groups in a letter), which are not visible at thumbnail size. Reading such volumes page by page at about 1,100 px finds them, at a much higher cost.
+- "New" means not in the cyphersolver catalogue, `research/leads.json` nor our files. In at least 7 of these volumes the new cipher carries a contemporary interlinear decipherment, so it is uncatalogued rather than unread.
+- The volumes were chosen where cipher was expected, so the 45 % is not a rate for random volumes.
