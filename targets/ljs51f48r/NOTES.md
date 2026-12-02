@@ -1,7 +1,7 @@
 # Penn LJS 51, f. 48r l.8 - 48v l.13 and 21r l.1–5: the fourth cipher riddle
 
 Status: read
-Outcome: key recovered from ciphertext-only, 27 Nov 2026. Blind annealing on ff. 48r–48v yielded recognizable words. Alignment with the clear riddle refined the key. A later comparison identified five more cipher lines on f. 21r. Together the two portions give the complete riddle. The compiler wrote his own solution on f. 21r l.7 – 21v l.2.
+Outcome: split entry (2 Dec 2026). Part 1, ff. 48r–48v (228 signs): key recovered from ciphertext-only, 27 Nov 2026. Part 2, f. 21r l.1–5 (62 signs): read with known key (the key of part 1; two added shapes valued from the clear copy). Blind annealing on ff. 48r–48v yielded recognizable words. Alignment with the clear riddle refined the key. A later comparison identified five more cipher lines on f. 21r. Together the two portions give the complete riddle. The compiler wrote his own solution on f. 21r l.7 – 21v l.2.
 
 The original break, its transcription history and controls are preserved in ../ljs51corpus/solve_48r/, REPORT.md, recheck_2x.md and ruleout.txt. The continuation is transcribed in ../ljs51corpus/keys_eye/20r.8+47r.1.json under block_21r_1_5. The f. 47r verse riddle and the f. 106v cipher use different keys.
 
@@ -141,3 +141,17 @@ f. 21r continue the prose after جملته. The full transcription has 24 lines,
 ## Correction, 2 Dec 2026
 
 2 Dec 2026: the signs of 48r l.9 before CR are Q W on the page, not W Q (re-read on the OPenn image at 4x, boxes drawn: the crossed Q stands right of the W). The cipher writes الاكناف, with no transposition. So the 'الاكانف (ن and ا swapped)' slip of recheck_2x.md and REPORT.md is withdrawn: on ff. 48r-48v 221 of 228 signs give the riddle's letter (96.9%), with 2 surplus signs and 6 dropped letters (it was counted as one of each). The ar-mamluk score of validation.tsv moves from -2.627 to -2.615 per letter; the random-key comparison was not rerun. transcription.txt, reading.md, validation.tsv, keys_eye/48r.8.json and the sign list (sign_relabels.json) are corrected.
+
+## Outcome split (2 Dec 2026)
+
+The single "ciphertext-only" label covered the whole riddle. It holds for ff. 48r–48v only, and with a limit:
+
+- ff. 48r–48v: the blind annealer produced the Arabic and the clear copy was identified from its output (steps 3–4
+  above; Dudout's independent blind re-run). That is the ciphertext-only part. The final key and the 221-of-228 figure
+  are not blind: they come from the alignment with the clear copy.
+- f. 21r l.1–5: read with the key already recovered (59 of 62 letters), placed by comparison with the end of the clear
+  copy, and W2 and EK valued from the clear copy. No blind attack was run on these lines. Method: read with known key.
+- Before the solver ran, three texts of the book were tested as plaintext by length and group pattern and ruled out
+  (step 2); the clear copy on f. 21r was not among them.
+
+`profile.json` carries the two parts in `outcome.parts`; the README has a row in each section.
