@@ -907,6 +907,48 @@ Word 8 sign by sign, and the joint pass (2 Dec 2026, night): no line found; vers
 - Where this leaves verse 2: ten words; ابن ثاير firm; شريف, حاد, تلي medium; بالمط | يه, [.]تي, ال[.]راري,
   [.]ي[.] open. No further gain is to be had from this image by the methods used here.
 
+Five routes worked through (2 Dec 2026, night). None of them gave verse 2.
+1. Sign search across LJS 51: already run (`solve_1r2/alphamatch.py`), negative. No other cipher in the manuscript
+   uses this alphabet with this key; 42v.3 has the same sender and sign set with another key. Nothing new to add.
+   Plaintext under the repair tissue, looked at again with four enhancements (grey high-pass at two scales, blue
+   channel, L minus b*; `solve_1r2/tissue_*.jpg`): line 10 opens باب امير الم… and fades to the left; where the next
+   line should carry verse 2 (master y 1900-2010) only specks and tissue fibres show, nothing legible. The two
+   exposed pieces lower down are clear: [م]شكور (y about 2062) and مطاع شديد (y about 2387). Neither is a word of
+   the proposal and neither rhymes with زاير, so they are not the end of verse 2; they belong to other text of the
+   compiler (not identified). Line 9 at the right shows a few letters that I could not read. Blocker: illegible on
+   the one capture.
+2. Sign-by-sign check of the words graded medium (`solve_1r2/medium_words_signs_vs_verse1_a.jpg`, `_b.jpg`): each
+   sign set beside the verse 1 signs of the letter it is called. They hold for 5.3 ي, 5.8 ب, 5.9 ا, 5.10 ل (faint),
+   5.11 م, 6.3 ت, 6.5 ي, 6.6 ا, 6.7 ل (damaged), 6.9 ر, 6.10 ا, 6.11 ر, 7.3 ا, 7.4 ب, 7.5 ن, 7.7 ا, 7.8 ي, 7.9 ر.
+   One does not: 5.2 (`solve_1r2/sign_5_2_vs_r_l_m_signs.jpg`). The ر sign is a wide triangle with two eyes side by
+   side (box width/height 0.77-1.57 over seven examples). 5.2 is tall and narrow (0.64), a small loop above a larger
+   loop, which is the build and the proportion of the ل sign (0.45-0.66; 4.3, 4.6, 5.10). Its red letter is a small
+   hook: classifier ر 0.24, ل 0.09; an earlier blind reader gave ل, ن, ك. So by sign 5.2 is ل (medium), by red ر
+   (weak). This reverses H25 of the 1 Dec rounds ("5.2 is the ر sign of 2.8"), which was judged without the
+   proportions. With ل the second word is ش ل ي [ف/ب], no Arabic word; حليف, صليب, جليل and the like would need 5.1
+   or 5.4 changed as well, against their red letters. شريف is kept in the proposal line as the only word, and its
+   grade drops from medium to low: sign and word disagree at 5.2.
+3. Word dividers recounted on lines 4-7 (`solve_1r2/line4_dividers.jpg` to `line7_dividers.jpg`): every mark of
+   three dots over a stem was counted afresh. Line 4: after 4.1, 4.4, 4.6 and 4.11 is itself a divider. Line 5:
+   after 5.4, 5.7, 5.12. Line 6: after 6.2, 6.5, 6.12. Line 7: after 7.2 (its dots sit against the ا sign 7.3),
+   after 7.5, after 7.9. No divider missed and none extra; the ten-word division stands, including the unexplained
+   one after 5.12.
+4. Other metres (`solve_1r2/joint4.py`, output `joint4_out.txt`): the line was tested as tawil, basit, kamil,
+   wafir, rajaz, sari, ramal, khafif, mutaqarib, munsarih, madid, hazaj, mujtathth and mutadarik. With the hand
+   scansions of each word (one or two real vowellings, `metre5.FIX`) it scans in none of them; with one word freed
+   only rajaz passes, and only with بالمطيه given up. Runs on the lexicon scansions do report fits in several
+   metres, but each rests on a vowelling nobody would read here (حاد or ثاير as one syllable, ابن as three), so
+   they are artefacts and are not counted. The lexicon has no entry for بالمطيه, so the earlier joint pass
+   (`joint2.py`) could only test the as-called line in its B runs; that limit is noted here. Result: the line as
+   transcribed is not verse in any of the fourteen metres. Either it is prose (a name and titles after the verse
+   would be normal in a letter opening), or two or more letters are still wrong. Prose cannot be tested by metre
+   and gives no new constraint.
+5. Another copy: web searches repeated tonight for the wording of verse 1 (two phrasings) and for the sender with
+   the treatise title: nothing, as in rounds R14 and R23. Gotha A 2758 is a different text (a tree-alphabet leaf);
+   it has no copy of this page. No second witness is known online.
+State: verse 2 not deciphered. What changed tonight: 5.2 is now doubtful (ل by sign), which weakens شريف; the
+division is confirmed; verse form is no longer assumed for verse 2.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
