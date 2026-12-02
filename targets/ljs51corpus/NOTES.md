@@ -272,6 +272,26 @@ remark in plain script.
 - Tools: `signs_review.py` (box, lasso and trace review page), `red_1r_*.py` (red-letter checks, shape matching,
   dictionary and metre searches); working images and the review exports are in `output/ljs51/red_1r/` (git-ignored).
 
+Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not read):
+- Word division. Enlarged crops of the worn left ends of lines 4-6 show a word divider (dots over a stem) after 4.14,
+  after 5.12 and after 6.12. The one after 5.12 is not in the reviewed boxes: with it, 5.8-5.12 (بالم + one sign) is a
+  word and 6.1-6.2 (one sign + ه) is a word of its own, ten word groups instead of nine. Left of the divider that closes
+  line 6 there is more faint ink (a short upright stroke and two low strokes, about x 700-780 of the master): possibly a
+  lost sign at the line end, not established.
+- 6.12 and 7.1 (one sign, label S29) have the form of verse 1's ي at 4.9 (an open C), fainter and with a heavier top.
+  As ي they give ال[?]راري (البراري, الدراري, الذراري, السراري are the words of that shape in the verse corpus) and
+  ي + the abraded 7.2, which with the next word would be يا ابن ثاير. That wording does not scan: a tawil line must
+  end short-long-long-short-long-short-long, and راري يا ابن ثاير puts a long syllable where the first short is needed.
+  So one of 6.10 (ا, by shape; its red letter is gone), S29 = ي, or the two-sign count of 7.1-7.2 is wrong.
+- Syllable count. With 36 signs and the long vowels and closed syllables that the firm pieces already hold, the line
+  as counted has at most about 25 syllables; tawil needs 28. Signs are missing from the count, or the line is defective
+  (verse 1's second half is itself one syllable short as read: ذو سوره where له سوره or وذو سوره would scan).
+- Searches. Web search for the verse 1 wording and for its key words: nothing. Verse corpus (788,143 verses): 41 verses
+  end in ثاير, none with ابن before it and none with عاد, بالم or a word of the ال[?]رار[?] shape; word-pair search
+  over the slots (each open sign as any letter) gave no pair that carries across two slots except يا ابن.
+- Red letters looked at again at 5x and 6x: over 4.14 a bowl with two marks above it (ت rather than ي); over 6.3 a
+  bowl with dots (ت or ن); over 6.4 a clear ل; over 6.2 a ring (ه). None of this fixes a word.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to

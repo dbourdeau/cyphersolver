@@ -109,3 +109,25 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 7.7 |  | ا | ring with a long tail; red: faint stroke |
 | 7.8 |  | ي | two bars; red: a wedge with a tail, perhaps a hamza |
 | 7.9 |  | ر | crossed loop; red: hook |
+
+## Verse 2, second attempt (1 Dec 2026)
+
+Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not read):
+- Word division. Enlarged crops of the worn left ends of lines 4-6 show a word divider (dots over a stem) after 4.14,
+  after 5.12 and after 6.12. The one after 5.12 is not in the reviewed boxes: with it, 5.8-5.12 (بالم + one sign) is a
+  word and 6.1-6.2 (one sign + ه) is a word of its own, ten word groups instead of nine. Left of the divider that closes
+  line 6 there is more faint ink (a short upright stroke and two low strokes, about x 700-780 of the master): possibly a
+  lost sign at the line end, not established.
+- 6.12 and 7.1 (one sign, label S29) have the form of verse 1's ي at 4.9 (an open C), fainter and with a heavier top.
+  As ي they give ال[?]راري (البراري, الدراري, الذراري, السراري are the words of that shape in the verse corpus) and
+  ي + the abraded 7.2, which with the next word would be يا ابن ثاير. That wording does not scan: a tawil line must
+  end short-long-long-short-long-short-long, and راري يا ابن ثاير puts a long syllable where the first short is needed.
+  So one of 6.10 (ا, by shape; its red letter is gone), S29 = ي, or the two-sign count of 7.1-7.2 is wrong.
+- Syllable count. With 36 signs and the long vowels and closed syllables that the firm pieces already hold, the line
+  as counted has at most about 25 syllables; tawil needs 28. Signs are missing from the count, or the line is defective
+  (verse 1's second half is itself one syllable short as read: ذو سوره where له سوره or وذو سوره would scan).
+- Searches. Web search for the verse 1 wording and for its key words: nothing. Verse corpus (788,143 verses): 41 verses
+  end in ثاير, none with ابن before it and none with عاد, بالم or a word of the ال[?]رار[?] shape; word-pair search
+  over the slots (each open sign as any letter) gave no pair that carries across two slots except يا ابن.
+- Red letters looked at again at 5x and 6x: over 4.14 a bowl with two marks above it (ت rather than ي); over 6.3 a
+  bowl with dots (ت or ن); over 6.4 a clear ل; over 6.2 a ring (ه). None of this fixes a word.

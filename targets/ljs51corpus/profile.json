@@ -6595,6 +6595,33 @@
    ],
    "what": "1r.2 relabelled in the sign list from the reviewed boxes: 76 signs under 30 shape labels and one abraded sign (keys_eye/1r.2.json, reviewed_boxes.json, tools/ljs51_apply_reviewed_boxes.py). The earlier by-eye inventory had split one sign in two twice (its S1 and S2, the zigzag, are one sign; its S5, S9 and S16, the crossed loop, are one sign), as the reviewer pointed out. Verse 1's 40 signs carry their letters in the list; verse 2's signs carry labels only. The viewer's box file was rebuilt from the same segmentation as the letter data (it had been rebuilt from the older segmentation and disagreed with the letters on 102 lines).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2, second attempt. Web search for the wording of verse 1 and its key words (to find the poem and so verse 2): no result. Verse corpus: 41 verses end in ثاير, none matches the fixed pieces (عاد, بالم, ابن); a word-pair search over the word slots with each open sign as any letter gave nothing that carries across two slots except يا ابن.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2: worn left ends of lines 4-6 enlarged. A word divider stands after 4.14, 5.12 and 6.12; the one after 5.12 is not in the reviewed boxes and splits 5.8-6.2 into two words (بالم + one sign; one sign + ه). Faint ink left of the divider at the end of line 6 may be a lost sign. Signs 6.12 and 7.1 have the form of verse 1's ي (4.9).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2: metre test. As counted (36 signs) the line holds at most about 25 syllables against the 28 of tawil. The wording the shapes suggest for the end, ال[?]راري يا ابن ثاير, does not scan (a long syllable where the foot needs a short). No wording found; verse 2 stays unread.",
+   "result": "failed"
   }
  ],
  "outcome": {
