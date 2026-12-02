@@ -1,6 +1,6 @@
 # coahuila1906: Coahuila state code telegrams on the Mexican Kickapoo affair, Múzquiz / Saltillo, 25 Jun - 27 Jul 1906 (NARA M862 roll 342)
 
-Status: read in part (Brice Dudout, 10 Nov 2026; partial reading explained: 80 coded words of the Guajardo/Cárdenas system, 42 certain, 31 probable, 3 restored, 4 unresolved, 73/80 = 91.3% read by sense without the restored words; by code groups 386/411 = 93.9%, 97.2% without T54; T54, 14 groups in another key, not read; key K1 partial by our protocol: held-out coverage 0.796 against at most 0.545 for 1,000 shuffled keys, pre-registered criterion > 0.80 not met).
+Status: read in part (Brice Dudout, 10 Nov 2026; partial reading explained: 82 coded words of the Guajardo/Cárdenas system, 43 certain, 34 probable, 3 restored, 2 unresolved, 77/82 = 93.9% read by sense without the restored words; by code groups 395/411 = 96.1%, 99.5% without T54 (recounted 2 Dec 2026 after the T35 reading of issue #1146); T54, 14 groups in another key, not read; key K1 partial by our protocol: held-out coverage 0.796 against at most 0.545 for 1,000 shuffled keys, pre-registered criterion > 0.80 not met).
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **758** (Daniel's: found in the
 slice L word-hit triage of RG 59, frame check of 30 Oct and vetting of 2 Nov 2026, verdict "open"). No target existed for it
@@ -72,7 +72,8 @@ translator's pieces to complete it; **restored** = a coded value contradicts the
 80 coded words (T82 counted once with T67): **42 certain, 31 probable, 3 restored, 4 unresolved**, 73/80 = **91.3%** read by
 sense. By code groups (round C01): 386/411 = 93.9%, 386/397 = 97.2% without T54. The governor's telegram T36 and Guajardo's
 T104 read in full. Unresolved: a‹86› and "aomang", "any" in T35 (a second accused and a phrase after "Bought suit"),
-‹28› in T67. Restored: *advice* in Conine's English T99 (the copy has "advil"), *quien lo* in T124 (two transmission faults).
+‹28› in T67. (Since 2 Dec 2026, "aomang" and "any" are read: section "T35: Román Galán" below; 82 words, 43 certain, 34
+probable, 3 restored, 2 unresolved, 77/82 = 93.9%; 395/411 groups.) Restored: *advice* in Conine's English T99 (the copy has "advil"), *quien lo* in T124 (two transmission faults).
 
 Content: Governor Cárdenas orders the Jefe Político of Múzquiz to act with prudence and impartiality, the recommendations in
 favour of the American government's commissioners being lawful; Guajardo reports that Bentley (the Kickapoo agent) and
@@ -83,7 +84,7 @@ insolent; and he reports a band of mule thieves, two of them Kickapoo, heading f
 ## Remaining gaps
 
 - T54 (Judge Valdés Llano, 14 groups 0x/5x/6x) - blocker: no-key-material; another key, too short alone; needs other telegrams of the judge (Archivo General del Estado de Coahuila, Saltillo, or the federal telegraph originals)
-- T35 a‹86›, "aomang" (33 30 84 73 98 72), "any" (33 18 11) and T67 ‹28› - blocker: open-codes; 86 and 28 occur once; the Spanish original of T35 would settle them
+- T35 a‹86› and T67 ‹28› - blocker: open-codes; 86 and 28 occur once; the Spanish original of T35 would settle them ("aomang" and "any" read 2 Dec 2026, issue #1146)
 - K1 not validated (0.796 against the 0.80 set in advance) - blocker: too-short; a new test needs fresh telegrams of Guajardo or Cárdenas in the same system
 
 ## Escalation
@@ -93,7 +94,7 @@ insolent; and he reports a band of mule thieves, two of them Kickapoo, heading f
 - [x] known-keys: no Mexican state or governors' code of 1906 found in this repository or in print (catalogue 758 key_check, Root's reply of 14 Nov 1907)
 - [x] print: the Senate hearings "Affairs of the Mexican Kickapoo Indians" (1907-08), vol. 2 pp. 1006-1008 (archive.org OCR), print the numbers with no decipherment; the index "cipher dispatches" refers to another affair
 - [x] key-rebuild: key rebuilt by hand on T36 + T104, extended by the pairing rule of the tens and, after the freeze, y/h/q by sense
-- [x] retry: every unread group re-examined with the extended key in the word-by-word re-reading of 10 Nov 2026; 86, 28, "aomang", "any" and T54 stay open; retried again at integration (10 Nov 2026, Daniel's session): 86 sits in an empty place of row C and 28 outside the rows, single occurrences, no reading forms
+- [x] retry: every unread group re-examined with the extended key in the word-by-word re-reading of 10 Nov 2026; 86, 28, "aomang", "any" and T54 stayed open ("aomang" and "any" read on 2 Dec 2026 from Willy Nilsson's identification, issue #1146); retried again at integration (10 Nov 2026, Daniel's session): 86 sits in an empty place of row C and 28 outside the rows, single occurrences, no reading forms
 
 ## Integration check (10 Nov 2026, PR #378)
 
@@ -102,3 +103,29 @@ The `frozen/` hashes verify (`sha256sum -c SHA256SUMS`); `frozen/validate.py` re
 p99 0.508. `key.tsv` applied mechanically to `transcription.txt` reproduces `decryption.txt`; the group counts re-measure to
 411 without T82 (T35 95, T36 84, T53 34, T54 14, T67 72, T99 42, T104 59, T124 11). The NARA frames and Wikimedia were not
 reachable from the integrating session, so the page carries no image or portrait.
+
+## T35: Román Galán (issue #1146, 2 Dec 2026)
+
+Willy Nilsson (GitHub WillyNilsson), with OpenAI Codex (GPT-6.2 Astra), proposed in
+https://github.com/dbourdeau/cyphersolver/issues/1146 (1 Dec 2026) to read the T35 run 33 30 84 73 98 72 `<to>` 33 18 11
+(decoded "aomang" (to) "any", before the clear "Ludlow") as "[R]omán Galán y Ludlow": *Galán* = g (72) + the translator's
+"to" for Spanish *al* + *an* (33 18), *y* = 11; he took 33 as an *R* restored. By the issue, Roman Galan is named with
+Bentley in exhibits 23 and 25 (21 and 23 June 1906) and Ludlow writes to him at Múzquiz in exhibit 193 (26 June) of the
+Senate hearings, vol. II pp. 1004 and 1024; and the NARA copy reads "bought suit" where the Senate print reads "brought suit".
+
+**Decision by Daniel Bourdeau, 2 Dec 2026:** applied in the form suggested in the review, which changes no sign: **a {Román}
+{Galán} {y} (Ludlow)**. 33 stays the key's *a*, here the Spanish personal preposition, and the *r* of Román is missing in both
+copies and supplied. Checked here: the groups are as transcribed (`transcription.txt`, T35), the key values are as he says
+(`key.tsv`: 33 a, 30 o, 84 m grade C, 73 a, 98 n, 72 g, 18 n, 11 y after the freeze; r is 35 or 75, neither present), and
+reading the translator's English as a Spanish piece inside a word is the convention T35 already uses (doocum `<in>` to,
+comi `<if>` onado). Not checked here: the Senate exhibits on pp. 1004 and 1024 (archive.org not fetched) and the
+bought/brought variant on the images. No key value, no frozen file and no validation figure changes.
+
+Recount by the target's convention (`reading.md`): "a" is certain (33 by the frozen key); Román (a letter missing), Galán
+(the translator's piece) and y (11, after the freeze) are probable. The two unresolved items become four words: 82 coded words,
+43 certain, 34 probable, 3 restored, 2 unresolved, **77/82 = 93.9%** by sense (was 73/80 = 91.3%); by groups **395/411 =
+96.1%**, 395/397 = 99.5% without T54 (was 386/411). The issue's own figures (75/81 words, 394/411 groups) count Román as
+restored and 33 as unread; this target's convention counts a supplied letter as probable. The class stays **read in part**:
+the word figure, the one this target and its profile use, stays under the 95% bar (the group figure is now over it). Credit:
+"OpenAI Codex (GPT-6.2 Astra, Ultra), archival comparison and proposed reading. Willy Nilsson (@WillyNilsson), project
+initiator and submission coordinator" (his words). Brice Dudout, whose key and reading this is, is to be told.

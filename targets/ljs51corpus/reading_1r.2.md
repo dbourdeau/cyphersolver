@@ -615,3 +615,29 @@ Which of words 3, 4, 6 is wrong: word 4 (2 Dec 2026, later):
 - Metre (`solve_1r2/metre12.py`): with the new division and word 4 read as bil-m., the letters-only test still finds
   no scanning line. So removing بالمطيه does not by itself repair the metre; one more fault remains, in word 3, in
   these two words, or in word 7. Verse 2 stays not deciphered.
+
+## Signs 5.12 and 6.1 examined (2 Dec 2026)
+
+Signs 5.12 and 6.1 examined (2 Dec 2026, later):
+- 5.12, the sign: a rounded body with crossing strokes at its lower right, faded; no twin among the page's signs.
+  Its red letter, with red and black separated (`solve_1r2/sign_5_12_enlarged.jpg`): an upright in two faded pieces
+  (about 37 px tall) with a round mark at its lower right, and specks below. Set beside this reader's own letters
+  from the 25 glossed pages (`solve_1r2/reader_h_t_reference.png`): his ط is an upright with an oval loop running
+  to the right from its foot (7 examples, all alike); his ه is a plain closed ring with no upright (43 examples).
+  The red of 5.12 has the upright, so it is not his ه. The classifier on a hand cut (`solve_1r2/red512.py`) says ه 0.43,
+  ع 0.10, ط 0.09, but it was trained on 43 ه against 7 ط, and no control was run on that imbalance; the call is
+  made on the form. Call: ط (medium). ظ is the only other letter of that build; no dot is left above to show it.
+  Only the four 5.12 windows in `red512.py` were measured; its other windows were guessed and their rows are not used.
+- 6.1, the sign: a top bar (heavy at the left, faint to the right), a stem down from it, and a bowl to the right ending
+  in a blob (`solve_1r2/sign_6_1_enlarged.jpg`). That is the build of the ي sign of 4.4, 4.14 and 6.5 (top bar,
+  join at the left, bottom bowl), drawn more angularly. Its red letter is two or three specks only; the classifier
+  gives nothing (د, ن, ذ, ف all near 0.13). Call: ي by the sign (medium); the red neither supports nor contradicts it.
+- 6.2: the red letter is a plain closed ring, which is this reader's ه. Firm.
+- Result: the two words either side of the divider are ب ا ل م ط and ي ه, the same seven letters as بالمطيه.
+  So the letters stand, and what is in question is the divider after 5.12. Either the sender marked a break inside
+  بالمطيه at the line end (line 3, the only other line that ends inside a word, shows no such mark even enhanced),
+  or these are two words that I cannot read as Arabic. The first is the simpler account but has no second example
+  on the page. This qualifies the withdrawal of بالمطيه recorded earlier today: the letters are kept, the word
+  division is open.
+- The metre is unchanged by this: the line is still one syllable short. With words 4 and 6 examined on the page,
+  the places left are word 3 ([.]اد), word 7 and the first letter of the line.

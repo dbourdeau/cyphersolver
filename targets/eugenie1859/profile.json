@@ -55,9 +55,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "none known to Lasry's report or to our spot-check; no literature search made here",
-   "found": "not found"
+   "exists": "online",
+   "where": "Jimmy Apples' own decipherment of all twelve code-E telegrams (from the ciphertext alone, by his statement), published on X on 5 Oct 2026 by his statement (https://x.com/apples_jimmy/status/2106790735647539352; the post number decodes to 4 Oct 2026 16:57 UTC; the post itself not seen), repository Jcode1956/1859-Napoleon-Code-E (commits dated 15 Oct 2026, with f. 15r read), and by the issue recorded by S. Tomokiyo on Cryptiana (not seen). That is before Lasry's report of 10 Oct 2026 and his f. 15r revision of 30 Oct 2026. Whether Lasry saw it is not known; he is to be asked (issue #1157, 2 Dec 2026). Found by the project on 2 Dec 2026 (issue #1157).",
+   "found": "after reading"
   },
   "inputs": [
    "images",
@@ -172,6 +172,15 @@
    "kind": "verification",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1122), recorded by Claude (AI agent) for him: Brice Dudout's blind shape checks (eugenie1859-2911 (plate 116) and eugenie1859-3011 (plate 151); 3 of 3 hidden controls passed) propose sign corrections to George Lasry's reading; logged in NOTES.md ('Proposed sign corrections from blind shape checks'), awaiting George Lasry's yes or no. lasry/report/readable.md not edited; no reading, key, count or class changed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #1157 (Jcode1956, 2 Dec 2026): Jimmy Apples' own decipherment of code E (from the ciphertext alone, by his statement), published on X on 5 Oct 2026 by his statement (post number decodes to 4 Oct 16:57 UTC; post and Tomokiyo's Cryptiana record not seen, hosts blocked), repository commits dated 15 Oct 2026. Decision by Daniel Bourdeau, 2 Dec 2026: recorded as prior art with both dates, no ranking; CC0 files imported into apples/ at commit d3cc75b; contamination record updated (published online before Lasry's report; whether Lasry saw it is to be asked). Own key comparison: 228 groups in both keys, 211 the same with accents set aside, 17 differ (6 different words: 262, 849, 941, 1038, 1043, 1210; the rest syllable cuts); 14 only in Lasry's, 4 only in his. Third witness for the #1122 places noted. Lasry's reading, key, counts and class unchanged; his check.py read, not run.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -218,9 +227,17 @@
     "note": "f15r read in full; codebook revised to 242 groups",
     "date": "2026-10-30",
     "source": "targets/eugenie1859/lasry/report/08_naf-11355-emperorempress-code_fr.pdf"
+   },
+   {
+    "who": "apples",
+    "role": "prior solution",
+    "note": "his own decipherment of code E (from the ciphertext alone, by his statement; filed by the GitHub account Jcode1956, the repository README says 'Anonymous'), 232-group key, 422 of 447 coded tokens read (his count); \"Jimmy Apples, with the help of GPT 6 Astra and a little bit of help from Opus 5.5\"; issue #1157; files in apples/ (CC0)",
+    "date": "2026-10-05",
+    "source": "https://x.com/apples_jimmy/status/2106790735647539352",
+    "published": true
    }
   ],
-  "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. 84.1% identified, 50 ?; 2 cipher pages only in part. Telegrams of 1859 were partly printed in the press (he cites L Echo saumurois 28 June 1859) - external plaintext available for f35r. 22 Oct 2026, reading audit: the token table (four pages) and the report excerpts read; Krajcovic's corrections are not prose; fraction_read 0.841 (Lasry's figure) -> about 0.31, what the repository shows.",
+  "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. 84.1% identified, 50 ?; 2 cipher pages only in part. Telegrams of 1859 were partly printed in the press (he cites L Echo saumurois 28 June 1859) - external plaintext available for f35r. 22 Oct 2026, reading audit: the token table (four pages) and the report excerpts read; Krajcovic's corrections are not prose; fraction_read 0.841 (Lasry's figure) -> about 0.31, what the repository shows. Prior art (recorded 2 Dec 2026, issue #1157): Jimmy Apples published his own decipherment of the same code on X on 5 Oct 2026 (by his statement), before Lasry's report of 10 Oct; his files are in apples/. Whether Lasry knew of it is not known.",
   "texts": [
    {
     "doc": "eugenie1859",
