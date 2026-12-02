@@ -1203,7 +1203,13 @@ menu's Latest and By outcome groups are in `docs/menu.json` (site.js fills them 
 are a hash of their content, so there is no version to bump. The scoreboard's timeline is `docs/timeline.svg`, written by `_build_stats.py`: site.js fetches it on screens wider than 760 px, and a phone gets the century columns in its place (the home page's phone layout is the last block of `style.css`). Rules that belong to one large page (the atlas, the key web, the catalogue, the archive requests, read further, the highlights, the secret letter) are in `docs/pg-<slug>.css`, which the build links on that page alone after `style.css`; add a page's rules there, under `body.pg-<slug>`. The search texts are in `docs/search-b/NN.json`, sixteen shards
 the palette fetches one at a time; a page always falls in the same shard. Every build also writes `feed.xml` and
 `sitemap.xml` ([`docs/_feeds.py`](docs/_feeds.py)), each page's share card and "Cite this page" block, and a short
-meta description (the hand-written one is kept in its `data-full`). [`docs/_images.py`](docs/_images.py) puts width, height
+meta description (the hand-written one is kept in its `data-full`). What search engines read is built the same way (2 Dec 2026):
+a write-up whose `<title>` has no word for a cipher, and whose outcome has a key or a decipherment, gets the outcome badge
+at the end of its title in place of a bare "Read" (`write_up_title()`; the title as written is kept in a comment after
+`</title>`, and editing the `<title>` by hand still wins); each page's head carries schema.org JSON-LD
+(`structured_data()`: the site on the home page, an article and its breadcrumb on a write-up, the dataset on the catalogue,
+each film on `films.html`); and the sitemap dates each `solve/` and `further/` page by the day its own data last changed,
+kept in [`docs/_subpage_dates.json`](docs/_subpage_dates.json) (seeded from the git history by `python _seed_subpage_dates.py`). [`docs/_images.py`](docs/_images.py) puts width, height
 and a srcset on every image; [`tools/make_thumbs.py`](tools/make_thumbs.py) makes the lighter copies in `docs/thumbs/` (it
 needs Pillow, and the rebuild workflow runs it). A catalogue number that has left keeps `docs/solve/<id>.html` as a notice
 pointing to its write-up, and `docs/404.html` catches everything else. Anything new that the build adds to a page must

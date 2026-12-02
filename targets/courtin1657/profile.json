@@ -67,7 +67,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Nothing found: this repository (catalogue, leads, targets, open pull requests), DECODE basic search, Rosson's cipher-readings, Cryptiana, web search; DECODE R4201 (a key, checked 2 Dec 2026) is another code and carries no reading. WAINUT and Jal's Abraham Du Quesne (1873) not checked (Jal's text not downloadable from the session, 2 Dec 2026)",
+   "where": "Nothing found: this repository (catalogue, leads, targets, open pull requests), DECODE basic search, Rosson's cipher-readings, Cryptiana, web search; DECODE R4201 (a key, checked 2 Dec 2026) is another code and carries no reading. WAINUT and Jal's Abraham Du Quesne (1873) not checked (Jal's text not downloadable from the session, 2 Dec 2026); Jal, Abraham Du Quesne et la marine de son temps (1873), checked 3 Dec 2026: neither prints nor deciphers the letter.",
    "found": "not found",
    "used": false
   },
@@ -203,6 +203,12 @@
    ],
    "what": "validation.tsv written (551 units from dudout/decryption.txt with the post-freeze values; 19, 78- and 7\" unread) for docs/_validate.py; the n-gram test could not run: the fr-1600-letters corpus is not cached and archive.org is refused by the network policy. outcome.validation records the pre-registered held-out test (fail) instead.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Jal, Abraham Du Quesne et la marine de son temps (1873), read in full text (Internet Archive: tome I abrahamduquesne02jalgoog and 01jalgoog, tome II 00jalgoog, via archive.org's text view): Courtin's letter of 29 June 1657 and its plan are not printed or deciphered (Courtin appears only in 1665). Jal quotes Du Quesne's letters to Wrangel of 5 April 1657 ('quelques expédients' proposed to Tott; 'Nous n'avons pu savoir en quoi consistaient ces expédients') and 5 May 1657 (the Danish armament, Danish forces on the Elbe), tome I pp. 214-215, which fit the plan; that the expédients are this plan is an inference. Contamination question answered for this book; OCR text only, scans not seen as images.",
+   "result": "worked"
   }
  ],
  "outcome": {
