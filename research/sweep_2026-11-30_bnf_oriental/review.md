@@ -1,0 +1,139 @@
+# Funnel review: BnF Archives et manuscrits, Oriental fonds (Arabe, Persan, Turc): transliterated and French cipher terms, 30 Nov 2026
+
+## Kept, not known here (go to prior art + leaf): 10
+
+- n16 ?- **Arabe 611 . ʿALĪ IBN MUḤAMMAD IBN ʿABD AL-ṢAMAD ʿALAM AL-DĪN AL-SAḪĀWĪ. Fatḥ al-waṣīd fī šarḥ al-qaṣīd.** `Arabe 611` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc898256). **C** (15th-16th c. commentary): Commentary on a qasida with tables of sigla (abbreviations); no enciphered messages named.. Triage: commentary with tables of sigla; low odds, kept to check the tables Dedup: no match
+- n35 ?- **Persan 168 . MIFTĀḤ-i KUNŪZ-i ARBĀB-i QALAM VA MIṢBĀḤ-i RUMŪZ-i AṢḤĀB-i RAQAM** `Persan 168` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc101367d). **C** (1498 copy): Persian work on rumuz (symbols) of the pen; no cipher messages suggested by the notice.. Triage: treatise on the rumūz of writers; may cover secret writing, unverified Dedup: no match
+- n176 ?- **Persan 182 . DĀNISTAN, ou TUḤFA-i HĀDIYYA** `Persan 182` (BnF, Département des Manuscrits; notice; digitised 0) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc101383s). **C** (1608 copy): Danistan / Tuhfa-i hadiyya with a 'cryptographique' hit only; no cipher text named.. Triage: Persian text with Turkish interlinear version; matched 'cryptographique' term Dedup: no match
+- n177 ?- **Turc 90 . Tableau généalogique de la famille d'Osman.** `Turc 90` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc929771). **C** (early 18th c.): Genealogical table of the Osman family; 'cryptographique' is incidental.. Triage: Ottoman genealogy table; 'cryptographique' term hit unexplained, kept when in doubt Dedup: no match
+- n191 ?- **عـيـون الـحـقـائـق فـى كـل مـا يـحـمـل مـن عـلـم الـطـرائـق « Source des vérités, traité qui enseigne tout ce qui peut s'apprendre en ce qui concerne la connaissance des procédés ».** `عـيـون الـحـقـائـق فـى كـل مـا يـحـمـل مـن عـلـم الـطـرائـق « Source des vérités, traité qui enseigne tout ce qui peut s'apprendre en ce qui concerne la connaissance des procédés ».` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc30509g/cd0e58). **C** (undated): Uyun al-haqa'iq, compendium of procedures with alphabets; magic or lettrist alphabets, no cipher use shown.. Triage: 'Ayn al-haqa'iq' occult miscellany with Kitab Tamtam; secret-letter content unverified Dedup: no match
+- n196 ?- **Arabe 2673 . عـيــون الـحـقـائــق و أيـضــاح الـطـرائــق « Sources des vérités et exposition des procédés ».** `Arabe 2673` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc30586d). **C** (16th c. copy): Uyun al-haqa'iq, alphabets in a treatise on procedures; no cipher use named.. Triage: 'Ayn al-haqa'iq' treatise on procedures; secret-letter content unverified Dedup: no match
+- n197 ?- **Arabe 2674 . عـيــون الـحـقـائــق و أيـضــاح الـطـرائــق « Sources des vérités et exposition des procédés ».** `Arabe 2674` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc30587n). **C** (18th c. copy): Uyun al-haqa'iq, alphabets in a treatise on procedures; no cipher use named.. Triage: second copy of 'Ayn al-haqa'iq' treatise; secret-letter content unverified Dedup: no match
+- n203 ?- **Papiers provenant de feu M. Jomard (quelques copies, ébauche d'un dictionnaire arabe, des alphabets, etc.).** `Papiers provenant de feu M. Jomard (quelques copies, ébauche d'un dictionnaire arabe, des alphabets, etc.).` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc323764/cd0e50). **C** (19th c. papers): Jomard's papers, copies, a dictionary draft and alphabets; no cipher messages.. Triage: Jomard papers including alphabets and copies; unclear, kept when in doubt Dedup: no match
+- n457 ?- **Arabe 6044 . Recueil de plusieurs opuscules.** `Arabe 6044` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc33072s). **C** (1637-1638): Collection of opuscules with an 'enigmes' hit; no enciphered text named.. Triage: 1637-38 opuscule miscellany, notice truncated, cannot rule out a cipher treatise Dedup: no match
+- n552 ?- **Persan 215 . TUḤFA-i ŠĀHIDĪ** `Persan 215` (BnF, Département des Manuscrits; notice; digitised 0) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc101419z). **C** (c. 1583): Tuhfa-i Shahidi, a Persian-Turkish verse lexicon; 'enigmes' hit only.. Triage: Tuhfa-i Shahidi, Persian text, notice truncated; genre unclear, kept in doubt Dedup: no match
+
+## Kept, already known here: 0
+
+
+## Key leads (key or table, no ciphertext): 7
+
+- n20 ?- **Arabe 6805 . Šawq al-mustahām fī maʿrifat rumūz al-aqlām, attribué à Abū Bakr ibn Aḥmad Ibn Waḥšiyya** `Arabe 6805` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc59242). **B** (1751 copy of a medieval treatise): Ibn Wahshiyya treatise on cipher alphabets with Arabic equivalents; a treatise, worked examples in cipher possible but not named.. Triage: Šawq al-mustahām, cryptographic treatise with alphabet tables
+- n198 ?- **Arabe 2703 . حــلّ الـرمـوز و فـكّ الاقـلام و الـطـلـمـســات « Solution d'énigmes et explication des alphabets et des talismans ».** `Arabe 2703` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc306164). **B** (16th c. copy): Hall al-rumuz wa fakk al-aqlam: solving of rumuz and explanation of alphabets and talismans; an alphabet manual that may hold cipher examples, mixed with talismans.. Triage: solving of riddles and explanation of secret writings (aqlam) and alphabets; cryptographic treatise
+- n195 ?- **Pièces de diverses mains, renfermant des conjurations, des talismans, des alphabets magiques, etc.** `Pièces de diverses mains, renfermant des conjurations, des talismans, des alphabets magiques, etc.` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc30627k/cd0e71). Triage: magic alphabets and talismans in mixed hands; possible secret-letter table, no messages
+- n200 ?- **Recueil d'alphabets magiques.** `Recueil d'alphabets magiques.` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc306409/cd0e56). Triage: collection of magic alphabets with geomancy; alphabet tables, no messages
+- n201 ?- **Recueil d'alphabets magiques.** `Recueil d'alphabets magiques.` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc306398/cd0e56). Triage: magic alphabets with Kitab al-mafatih; alphabet table, no messages
+- n204 ?- **Arabe 4651 . Calques de plusieurs tableaux représentant les alphabets samaritain, hébreu, grec, et quelques alphabets cabalistiques et hermétiques, avec transcriptions, rubriques et explications en arabe.** `Arabe 4651` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc323636). Triage: tables of Samaritan, Hebrew, Greek and cabalistic alphabets with explanations; alphabet tables
+- n205 ?- **Arabe 6134 . Recueil d'alphabets cryptographiques, recueillis à Zanzibar, par M. de Vienne, consul de France.** `Arabe 6134` (BnF, Département des Manuscrits; notice; digitised 1) [record](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc33143k). Triage: collection of cryptographic alphabets gathered at Zanzibar; key table, no messages
+
+## Dropped by triage: 109 (all listed, for the false-drop check)
+
+- n1 ? Risālah-yi dar taʿrīf muʿammā. Aḥmad Ahmadī Ḫwāğa al-Mantašī al-Burūsī. — muʿammā riddle treatise on names, a literary genre
+- n3 ? [INŠĀʾ] — epistolography treatises; 'énigmes' is a riddle term here
+- n4 ? RISĀLA-i [MUʿAMMĀ BI ASMĀʾ-i] NAVAD VA NUH NĀM-i ḤAẔRAT-i RISĀLAT-PANĀH — muʿammā by names, mixed literary recueil
+- n5 ? [DASTŪR-i MUʿAMMĀ] ou [RISĀLA-i MUʿAMMĀ-i SAĠĪR] — dastūr-i muʿammā, riddle rules, no cipher alphabet
+- n6 ? Persan 212 . AFKĀR al-ŠARĪF — muʿammā riddle collection, no cipher described
+- n7 ? MUʿAMMĀ — muʿammā riddle section in a poetry recueil
+- n8 ? Supplément persan 213 . ŻAFAR-NĀMA. Šaraf al-Dīn ‛Alī b. Ḥāğğī Yazdī Mu‛ammā’ī — Ẓafar-nāma chronicle; muʿammāʾī is the poet's nisba
+- n9 ? Supplément persan 215 . ŻAFAR-NĀMA. Šaraf al-Dīn ‛Alī b. Ḥāğğī Yazdī Mu‛ammā’ī — Ẓafar-nāma chronicle; muʿammāʾī is the poet's nisba
+- n10 ? Supplément persan 214 . Recueil d’ouvrages historiques et autres — historical recueil, no cipher implied
+- n11 ? Supplément persan 212 . ŻAFAR-NĀMA.. Šaraf al-Dīn ‛Alī b. Ḥāğğī Yazdī Mu‛ammā’ī — Ẓafar-nāma chronicle; muʿammāʾī is the poet's nisba
+- n12 ? Supplément persan 216 . ŻAFAR-NĀMA. Šaraf al-Dīn ‛Alī b. Ḥāğğī Yazdī Mu‛ammā’ī — Ẓafar-nāma chronicle; muʿammāʾī is the poet's nisba
+- n13 ? ʿABD AL-ĠANĪ [IBN ISMĀʿĪL] AL-NĀBULUSĪ. Fakk ṭilasm al-rumūz al-ǧafriyya ʿan bayān mā yaḥduṯ min ḥawādiṯ al-zamān min al-ḥawādiṯ fī dawlat Āl ʿUṯmān. — rumūz here is occult jafr and history, no cipher described
+- n14 ? Arabe 5049 . Recueil d'opuscules. — recueil of creed commentaries and refutations; rumūz unexplained
+- n15 ? ʿABD AL-SALĀM IBN AḤMAD IBN ĠĀNIM ʿIZZ AL-DĪN AL-MAQDISĪ Ḥall al-rumūz wa-[kašf] mafātīḥ al-kunūz, acéphale. — rumūz as occult treasure-keys, lettrism
+- n17 ? YAʿQŪB IBN BADRĀN IBN MANṢŪR AL-TAQĪ AL-DIMA?QĪ AL-MIṣRĪ connu sous le nom d'AL-ǦARĀʾIDĪ. Ḥall rumūz al-?āṭibiyya. — rumūz of al-Shāṭibiyya, Quranic recitation abbreviations
+- n18 ? Arabe 622 . ʿABD AL-RĀZIQ IBN RIZQ ALLĀH IBN ABĪ AL-HAYǦĀ AL-RASʿANĪ. Rumūz al-kunūz, 2e volume (Coran III, 13/11-IV, 176-175). Le titre est mentionné dans le certificat d'audition. — Kunūz rumūz, Quranic commentary
+- n19 ? YAʿQŪB IBN BADRĀN IBN MANṢŪR AL-TAQĪ AL-DIMA?QĪ AL-MIṢRĪ connu sous le nom de AL-ǦARĀʾIDĪ. Ḥall rumūz al-?āṭibiyya. — rumūz of al-Shāṭibiyya, Quranic recitation abbreviations
+- n21 ? Arabe 6959 . ʿAlī Dedeh ibn Muṣṭafā al-Busnawī. Ḫawātim al-ḥikam wa-ḥall al-rumūz wa-kašf al-kunūz — occult and mystical rumūz, no cipher described
+- n22 ? Taqyīd manāfiʿ ašğār kaṯīra ğumiʿat min Kitāb Kašf al-rumūz. Al-Imām al-Muttaqī ibn Imām al-Mahdī ibn Aḥmad ibn Aḥmad al-Šarīf al-Wadānī. — Kašf al-rumūz extract on tree properties, mystical
+- n23 ? Arabe 7242 . Aḥmad ibn Muḥammad Ibn al-Qāḍī. Fatḥ al-ḫabīr bi-ḥusn al-tadbīr li-fakk rumūz al-iksīr fī ṣināʿat al-taksīr — alchemy: rumūz al-iksīr
+- n24 ? Arabe 7281-7283 . Deux manuscrits et un lot de fragments ayant appartenu à Lucien Leclerc. — medical fragments; rumūz term only
+- n25 ? Arabe 7392 . 'Abd al-Salām ibn Aḥmad ibn Ġānim al-Maqdisī, Ḥall al-rumūz fī mafātiḥ al-kunūz — occult rumūz, lettrism
+- n33 ? Kašf al-rumūz AL-IMĀM IBN AL-MUTTAQĪ IBN IMĀM AL-MAHDĪ IBN AḤMAD AL-ŠARĪF AL-WADDĀNĪ — Kašf al-rumūz, Sufi and bibliographic recueil
+- n34 ? Persan 113 . TAẒKIRAT al-AWLIYYĀ — hagiography (Tazkirat al-awliyā), no cipher implied
+- n36 ? BĀB FĪ l-MUVĀʿTZ̤Z̤AH VA l-ḤIKMAH VA l-NAṢĪḤAT — Persian moral and medical recueil
+- n37 ? KANZ al-RUMŪZ. Hamadānī — Kanz al-rumūz, mystical poem
+- n38 ? Supplément persan 139 . Recueil de traités en persan et en arabe. — Persian and Arabic treatises recueil, no cipher described
+- n39 ? Supplément persan 124 . Recueil de textes soufis. — Sufi texts recueil
+- n40 ? Supplément Persan 1062 . Rumūz-i Ḥamzah — Rumūz-i Ḥamzah, romance of Amir Ḥamza
+- n41 ? Sanāʾī Ġaznavī. Ilāh-i nāmah — Sanāʾī Ilāh-nāma, mystical poetry
+- n42 ? Supplément Persan 1063 . Rumūz-i Ḥamzah — Rumūz-i Ḥamzah, romance of Amir Ḥamza
+- n43 ? Anṣārī,ʿAbd al-Raḥīm Muḥammad ibn ʿAbd Allāh [Karāmāt] — Sufi treatises (Karāmāt), no cipher implied
+- n44 ? Supplément Persan 1065 . Rumūz-i Ḥamzah — Rumūz-i Ḥamzah, romance of Amir Ḥamza
+- n45 ? Supplément Persan 1068 . Rumūz-i Ḥamzah — Rumūz-i Ḥamzah, romance of Amir Ḥamza
+- n46 ? Supplément Persan 1064 . Rumūz-i Ḥamzah — Rumūz-i Ḥamzah, romance of Amir Ḥamza
+- n47 ? Supplément Persan 1061 . Rumūz-i Ḥamzah — Rumūz-i Ḥamzah, romance of Amir Ḥamza
+- n52 ? Arabe 2049 . Nihāyat al-arab fīmaʿrifat ansāb al-ʿArab. Aḥmad ibn ʿAlī al-Qalqašandī — Nihāyat al-arab genealogy, not the cipher section of Qalqashandī
+- n54 ? Kitāb mağmūʿ fī ʿilm al-ḥikma — mixed ʿilm al-ḥikma recueil, numerology tables; no cipher described
+- n60 ? Kašf al-astār (sic) ʿan ʿilm ḥurūf al-ġubārʿALĪ IBN MUḤAMMAD AL-QALAṢĀDĪ AL-ANDALUSĪ AL-BASṬĪ — ʿilm al-ḥurūf al-ġubār, divinatory lettrism, no cipher described
+- n61 ? Kašf al-asrār ʿan ʿilm ḥurūf al-ġubārʿALĪ IBN MUḤAMMAD AL-QALAṢĀDĪ — ʿilm al-ḥurūf al-ġubār, divinatory lettrism, no cipher described
+- n62 ? [sans titre] — poetry and prose recueil; ʿilm al-ḥurūf term only
+- n189 ? Arabe 2367 . Traité de métaphysique, faisant suite à un traité de physique et portant, d'après l'explicit, le titre de المحاكمات « Discussions ». — metaphysics treatise (Discussions); 'alphabets' hit is incidental, no cipher described
+- n190 ? نزهة المحافل و حكم الاوائل « Source d'agrément pour les réunions et maximes des anciens ». — anthology of maxims and genie questions; no cipher or secret script described
+- n192 ? Arabe 2651 . Seconde partie de la grande édition du شـمـس الـمـعـارف و لـطــايـف الـعــوارف « Soleil des connaissances (mystiques) et dons précieux ». — mystical Shams al-ma'arif, lettrism and occult symbolism; no cipher described
+- n193 ? Recueil de formules pour servir d'amulettes et de charmes. — amulet and charm formulas; no cipher
+- n194 ? كـتـاب مـفـاتـيـح اســرار عـلـوم الانـبـيـاء « Clefs des secrets des connaissances des prophètes ». — Clefs des secrets des prophetes: occult letter virtues and verse, no cipher
+- n199 ? Arabe 2676 . كـتـاب مـفـاتـيـح اســرار عـلـوم الانـبـيـاء « Clefs des secrets des connaissances des prophètes », dans une rédaction amplifiée. — amplified Clefs des secrets, occult letter lore; no cipher described
+- n202 ? Arabe 3187 . Commentaire sur la Borda, par ʿAlî ibn Ibrâhîm ibn Idrîs al-Antâkî. — commentary on Borda (prosody); 'alphabets' hit incidental
+- n206 ? Arabe 3 . Pentateuque, à l'usage des Samaritains. — Samaritan Pentateuch; alphabet hit is incidental
+- n207 ? Arabe 152 . Recueil. — miscellany with Greek and Coptic alphabets in Christian context; no cipher described
+- n277 ? Arabe 7101 . Yuwākīm Muṭrān. Al-ṣaḥīfa al-ʿabqariyya fī al-uṣūl al-manṭiqiyya. — Mutran logic treatise; 'caracteres inconnus' hit is a catalogue artefact
+- n281 ? Persan-Intro . Introduction et table de translittération — Persian catalogue introduction and transliteration table; no manuscript with messages
+- n305 ? Arabe 1499 . ʿALĪ IBN MUḤAMMAD ʿIZZ AL-DĪN IBN AL-AṮĪR. Al-Kāmil fī l-taʾrīẖ. — Ibn al-Athir history; 'ecriture inconnue' is a catalogue term for nasta'liq
+- n306 ? Arabe 386 . Fragments d'un Coran. — Qur'an fragments
+- n307 ? Arabe 6716 . Coran. — Qur'an manuscript
+- n308 ? Arabe 384 . Coran. — Qur'an manuscript
+- n309 ? Arabe 76 . Le Livre des Rouleaux, attribué à saint Clément. — Christian Book of Rolls, religious text
+- n310 ? Arabe 60 . Évangile de saint Jean. — Gospel of John, Arabic Christian text
+- n311 ? Arabe 27 . Psaumes et Cantiques, pour le rite melkite. — Melkite psalter; religious text
+- n312 ? Arabe 169 . YAḤYĀ IBN ʿADĪ ABŪ ZAKARIYĀ. Douze traités apologétiques. ḤABĪB IBN ḪIDMA ABŪ RĀʾIṬA. Six traités apologétiques. — Christian apologetic treatises
+- n313 ? Arabe 156 . ÉLIE. IBN AL-ḤADĪṮĪ ABŪ ḤALĪM. Kitāb al-ḫuṭab. — Christian Kitab al-khutab; religious text
+- n393 ? Persan 18 . KANZ al-DAQĀʾIQ — Persian Kanz al-daqa'iq; Indian Nasta'liq script, not a cipher
+- n394 ? [sans titre] — Persian lexicographic collection (Qasimiyya); no cipher described
+- n395 ? FAṢL FĪ l-MUḎLIʿĀT. — mathematics and astronomy treatises; no cipher
+- n396 ? Supplément Persan 490 . Šāhnama. Abū l-Qāsim Ḥasan b. Isḥāq b. Šarafšāh Firdawsī Ṭūsī. — Shahnama, literary epic
+- n397 ? Supplément persan 128 . ĞAVĀHIR al-ASRĀR ou INTIHĀB-i MIFTĀḤ al-ASRĀR — Persian Sufi and occult text on secrets; 'ecriture inconnue' is a catalogue term, no cipher described
+- n398 ? Supplément Persan 1001 . [Gulistān-i Saʿdī, qiṭʿah] — Gulistan Sa'di extract; literary
+- n412 ? Supplément turc 1615 . Cönk — Turkish divination and cosmological book (cönk); letter symbolism, no cipher
+- n448 ? Arabe 2416 . العهود اليونانية المستخرجة من رموز كتاب السياسة لافلاطن « Préceptes grecs, tirés des énigmes contenues dans le Livre de la politique de Platon », par Aḥmad ibn Yoûsof ibn Ibrâhîm. — Greek precepts from Plato's Politics; philosophical enigmas, not cipher
+- n449 ? رتـبـة الـحـكـيــم « Grade auquel peut parvenir le philosophe », traité d'alchimie, par Maslama ibn Aḥmad al-Madjrîṭî (né à Madrid), astronome distingué, mort en 398 de l'hégire (1007-1008 de J. C.). — alchemy treatise; no cipher
+- n450 ? فـكّ الـرمــوز و مـفـاتـيـح الـكـنــوز « Solution des énigmes et clefs des trésors ». — alchemical and occult 'solution of enigmas'; riddles and symbolism, no cipher
+- n451 ? Arabe 2701 . حــلّ الـرمــوز فـى مـفـاتـيـح الـكـنــوز « Solution des énigmes au sujet des clés des trésors ». — alchemical 'solution of enigmas' on treasure keys; riddles, no cipher
+- n452 ? Arabe 3324 . التذكرة الحمدونية « L'Aide-mémoire d'Ibn Ḥamdoûn », grand recueil de notes historiques et littéraires, d'anecdotes et de morceaux de poésie, par Abou ʾl-Maʿâlî Moḥammad ibn al-Ḥasan ...... ibn Ḥamdoûn, surnommé Kâfî ʾl-Kofât « le capable par excellence ». — Ibn Hamdun literary anecdote collection; 'enigmes' term incidental
+- n453 ? Pièces de vers, dont l'une est attribuée à Aboû Nowâs, suivies de quelques énigmes. — poetry with riddles (enigmes); riddle genre, not cipher
+- n454 ? Quelques vers renfermant des énigmes. — verses containing riddles (enigmes); riddle genre, not cipher
+- n455 ? موقد الاذهان و موقظ الوسنان « Qui éclaire les intelligences et qui éveille l'endormi ». — grammar glosses on Ibn Malik's Alfiya; 'énigmes' hit only
+- n456 ? Traité d'énigmes en seize paragraphes, par Niẓâm al-Dîn, fils du schaïkh Maḥmoûd. — riddle treatise (énigmes), literary not cipher
+- n458 ? ʿALQAMA IBN ʿABDA — Segou miscellany of commentaries; no cipher, secret script or riddle described
+- n551 ? NAVAD VA NUH NĀM-i H̱UDĀ — muʿammā riddle on names, plus biographies and poetry
+- n553 ? DĪVĀN-i DAVĀʾĪ [SABZAVĀRĪ] — divans of poetry
+- n554 ? Persan 302 . BŪSTĀN. Saʿdī — Bustan, Sa'di poem
+- n555 ? [MUʿAMMIYYĀT] — muʿammiyyāt, poetic riddles and qasidas
+- n556 ? Persan 339 . GULISTĀN. Saʿdī — Gulistan, Sa'di poem
+- n557 ? Persan 342 . Recueil de pièces poétiques — anthology of poetic pieces
+- n558 ? Persan 308 . BAHĀRISTĀN — Bahаristan, Jami poem
+- n559 ? Supplément Persan 1077 . Kulliyāẗ-i H̱wāǧūy-i Kirmānī — Kulliyat of Khwaju Kirmani, poetry
+- n565 ? Supplément turc 752 . ديوان راتب. Recueil des compositions poétiques de Ratib. — divan of Ratib, poetry
+- n566 ? Supplément turc 305 . رسالۀ عروض. Traité sur la prosodie, par ʿAli ibn Hosam ed-Din el-Amasi. — prosody treatise
+- n567 ? Supplément turc 344 . کنجینۀ راز. Le troisième des poèmes de Yahya Beg, ou Yahya Shebtevi, en mesnevis, écrit à l'imitation du Soubhat el-ebrar de Ğami (voir le n° 268 de l'Ancien fonds) ; ce mesnevi est précédé (folio 10 verso) d'une introduction de quatre lignes, en prose. — Kanjina-i raz, mesnevi poem
+- n568 ? Supplément turc 609 . Recueil comprenant une collection de charades, énigmes et logogriphes, dont certains sont signés de Amin Efendi, Araïd-jizade, Fani, Ferdi, Hakim, Hanif Efendi, ʿIzzi, Lamiʿi, Mounif, Nazim, Neǧib, Nili, Rashid, Rikaʿat, Sabik, Sirri, Tsabit, Vahi, Vehbi. — collection of charades, riddles and logogriphs
+- n569 ? Supplément turc 746 . غرائب الصغر. Le premier divan de Mir ʿAli Shir Nevaï, précédé, aux folios 2 verso-13 recto, de la Khotba-i davavin, de la préface aux quatre divans, en turc-oriental. — Divan of Mir Ali Shir Nevai, poetry
+- n570 ? Supplément turc 1192 . دیوان نهجی. Recueil des poésies de Nahǧi. — divan of Nahji, poetry
+- n571 ? Supplément turc 912 . « Traduction d'un poème turc sur une esclave d'un très riche marchand de Bagdad, qui possédait toutes les sciences et arts dans la dernière perfection, dans lequel sont racontées les disputes qu'elle a eües avec les plus célèbres docteurs en ces sciences et arts en présence du kalife Haroun Rechid, faite par le sieur Le Grand, jeune de langues, Constantinople, 1733 » . — tale-poem translation, literary
+- n572 ? Supplément turc 612 . ديوان نفعى چلبى. Recueil des poésies de ʿOmar Efendi, surnommé Nafʿi Čelebi 1044 de l'hégire = 1634). — divan of Nafi'i, poetry
+- n573 ? Supplément turc 572 . كلّيّات ضعيفى الرومى المعدنى. Recueil des œuvres en prose et en vers, en turc, en arabe, en persan, de Pir Mohammed ibn Ouranos (اورانوس et اورنوس) ibn Nour ed-Din ibn Faris, surnommé el-Zaʿifi el-Roumi el-Maʿdéni el-Kartouvavi القرطواوى el-Konstantini. — collected prose and verse of Zaifi, literary
+- n574 ? Supplément turc 1375 . دیوان باقی. Recueil des poésies de Baki. — divan of Baki, poetry
+- n575 ? Supplément turc 1258 . Le premier Divan, ou غرائب الصغر, de Mir ʿAli Shir Nevaï, en turc-oriental, précédé, suivant l'habitude, de l'introduction aux quatre divans, connue sous le titre de ,خطبۀ دواوین. — Divan of Nevai, poetry
+- n576 ? Supplément turc 1303 . Commentaire du traité sur les énigmes de Mir Hoseïn ibn Mohammed el-Hoseïni el-Nishapouri, qui fut composé en 904 de l'hégire (1498-1499). — commentary on a treatise on riddles (énigmes), literary
+- n577 ? Supplément turc 1383 . دیوان غالب دده. Recueil des poésies de Mohammed Asʿad, surnommé Ghalib Dédé, supérieur du couvent des derviches maulevis, à Galata (1171-26 Reǧeb 1213 de l'hégire = 1757-4 janvier 1798). — divan of Ghalib Dede, poetry
+- n578 ? Supplément turc 1382 . دیوان فطنت. Recueil des poésies de Fitnet, dont l'activité littéraire se place entre 1750 et 1780 ; on y trouve des ghazels à la louange de Dieu (folio 1 verso) ; un takhmis de Asʿad Efendi (folio 2 recto), également à la louange de la Divinité ; une kaside, intitulée بهاریّه, à la louange du sultan Mahmoud Khan Ier (m. 1754) [folio 5 verso] ; une autre, à la louange du grand vizir Hakimzade ʿAli Pacha (folio 6 recto) ; une kaside intitulée عیدیه, dédiée au grand vizir Moustafa Pacha (folio 7 recto) ; des chronogrammes, datés de 1171 à 1193 de l'hégire (1757-1779) [folios 7 verso-21 recto, 38 verso-40 recto] ; des mousaddas, takhmis, dont un sur une pièce de Ǧevri (folio 21 verso) ; les ghazels, rangés alphabétiquement (folio 22 verso) ; un terkib-bend (folio 30 verso) ; les moukattaʿat (folio 31 verso) ; les moufradat (folio 32 verso), qui sont tous des vers initiaux de ghazels ; les énigmes, en mesnevis (folio 34 recto) ; les شرفیّات (folio 36 verso), ou pièces à la louange de grands personnages. — divan of Fitnet; riddles in mesnevi only, otherwise poetry
+- n579 ? Supplément turc 997 . Le premier divan de Mir ʿAli Shir Nevaï ; voir le n° 317 du Supplément. Exemplaire de luxe, orné d'un frontispice assez grossièrement exécuté, et copié sur un carton des écoles de Tabriz ou de Kazvin, sous le règne de Shah Tahmasp. — Divan of Nevai, poetry
+- n580 ? Supplément turc 1079 . ديوان عالى. Recueil des compositions poétiques du célèbre polygraphe Moustafa ibn Ahmed, surnommé ʿÂli, de Gallipoli, l'auteur de la chronique intitulée Kounh el-akhbar. — divan of Ali of Gallipoli, poetry
+- n581 ? Supplément turc 1298 . Recueil de logogriphes et d'énigmes, en vers turcs. — logogriphs and riddles in verse
+- n582 ? Turc 353 . قصّۀ و امق و عذرا. Le Roman des amours de Vamik et de ʿAzra, prince de Chine et princesse du Touran, en vers mesnevis, mêlés de ghazels, imité du persan, par Mahmoud ibn ʿOsman, surnommé Lamiʿi. — romance of Vamik and Azra, literary
+- n583 ? Turc 371 . همايون نامه. Traduction, par ʿAli Čelebi de Philippopoli, surnommé Vâsiʿ ʿAlisi (m. 950 de l'hégire = 1543), de l'Anvar-i Sohaïli, traduction des fables de Bidpaï, par Hoseïn ibn ʿAli ei-Vaʿiz el-Kashifi. — Humayun-nama, fables translation
+- n584 ? Turc 270 . Recueil de divans de poètes turcs. — anthology of Turkish divans, poetry
+- n585 ? Turc 283 . Recueil de deux divans de poètes turcs. — two divans, poetry
+- n586 ? Turc 291 . Recueil de poésies et de fragments de tout genre. — miscellany of poems, literary
+- n587 ? Turc 364 . كّليّات جليلى. Recueil des œuvres poétiques de Hamidizade, qui signait ses compositions du surnom de Ǧelili. — divan of Jelili, poetry
