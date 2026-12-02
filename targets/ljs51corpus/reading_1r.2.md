@@ -419,3 +419,63 @@ State of verse 2 after the rounds: not deciphered. Proposal: كمي لاريب �
 medium (two of their letters each agreed by the blind re-read); كمي low; تلي by sign; 6.8 and 7.1-7.2 open. The line
 does not scan as the tawil of verse 1. Blocker for the rest: illegible on the one image online; the compiler's own
 copy of the plaintext on the same page is under repair tissue.
+
+## Verse 2: rounds 7-26 of tested hypotheses (2 Dec 2026; not deciphered)
+
+Verse 2: twenty more rounds of tested hypotheses (2 Dec 2026, rounds 7-26; five hypotheses a round, 99 in all since round 8 tested four, 16
+supported). Verse 2 stays not deciphered. The proposal of rounds 1-6 (كمي لاريب عاد بالمطيه تلي ال[.]راري ي[.] ابن ثاير) is revised to
+[.]تي ظريف عاد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير. No sign call was referred to a person.
+What changed:
+- Word 1 is [.]تي, not كمي. 4.13 is the ت sign (a stem on a looped base, as 6.3 and 4.1), not the م sign of 2.6 (a
+  stem with a hook); checked twice (rounds 8, 26). 4.14 is the two-bar ي sign. 4.12 is a sign verse 1 does not use;
+  its red letter was read ك, م or ف by the blind readers and is not fixed (فتي would be the natural word; متي possible).
+- Word 2 is probably ظريف, not لاريب. 5.4 red is ف as the second blind reader's first choice (the dot below judged
+  stray); 5.1 is a sign verse 1 does not use, red read ظ or ك (كريف is no word). لا ريب is rare in the verse corpus
+  (20 in 788,143, 8 of them لا ريب فيه). Grade medium-low. ظريف occurs elsewhere in the manuscript (rhymed piece,
+  texts/arabic_0054_0077.md line 133).
+- Word 3 عاد stands (5.5 red an undotted ع; جاد and حاد not supported by the red letter).
+- Word 4 بالمطيه stands at medium: 5.12 red is ط as two blind first choices, the only lexicon fit for بالمط?ه; 5.11
+  is the م sign (بالعطيه rejected).
+- Word 7 has three signs, not two: there is a faint sign with its own red speck at the end of line 6, after the
+  divider that closes ال[.]راري; then 7.1 (the sign of 6.12, ي) and 7.2 (abraded on a crease, not visibly the alif
+  sign). Before ابن the commonest words of that shape in the corpus are the vocatives فيا 53, ايا 37, ويا 35; سيف 20,
+  جيش 4, شيخ 0. None is shown by the signs or the red specks.
+- 6.8 stays open (الدراري 125 in the corpus, البراري 11).
+Structure:
+- Verse 1 uses 19 letters; verse 2 brings 11 or 12 signs verse 1 does not use. In 20,000 random pairs of corpus
+  verses the second verse brought 9 or more new letters in 1.7% and 10 or more in 0.4%. So the excess is not chance:
+  either the couplet was built to cover the alphabet or some letters have second signs. Second signs are certain for
+  ع (4.2, 5.5) and ل (6.4, 6.7) from clear red letters, so a strict one-sign-per-new-letter assignment is excluded,
+  and it gave no sentence when tried (solve_1r2/pangram*.py).
+Metre: nothing scans as tawil (rounds 7, 21: 23-24 syllables against 27-28). The first half scans as rajaz with a
+pause at بالمطيه; the second half scans only with a two-sign يا ابن, which the sign count contradicts. Unresolved.
+Controls:
+- Blind reader on ten known red letters of verse 1: first choice right 6 of 10, in the top three 8 of 10 (known ك
+  read as م, known ف read as ن). That is the ceiling for any red-letter argument here.
+- The second blind reader (given the f. 1v hand as reference) has the proposal's letter in its top three at 5 of 6
+  doubtful places; the first (no reference) at 0 of 5.
+- A template matcher of red-letter masks failed its own control (top choice 5 of 29) and was not used.
+Sources and copies: no other copy or capture of f. 1r online, no transcription in Penn's record, no quotation of the
+verses or of Ibn al-Radi found (rounds 14, 23). The plaintext copy under the repair tissue (lines 9-12) gave nothing
+more under black-hat filtering (round 22).
+Round log (H = hypothesis; names in plain transliteration):
+- R7 metre (tawil beam search, cfg7): H31 H1=4.12-6.2 with kmy/la ryb/ad/bilmatiyya scans: no. H32 W1 free: no. H33 W2 one word: no. H34 H2 tly al?rary .. ibn ?ayr: no. H35 H2 loose: no. 0/5
+- R8 sign identity (plain tiles): H36 4.13 = t sign S16 (4.1, 6.3; open loop; red tooth + two dots): supported. H37 6.1 = y sign 4.4: no (distinct). H38 6.12/7.1 = y sign 4.9: no (distinct small C with dot). H39 5.4 = f sign 3.4: no. H40 (moved to R9). 1/4+
+- R9 first letter and W2 (f.1v forms of j/kh, corpus): H40 4.12 red = h (hatta): no (his h/j/kh body is a zigzag). H41 5.4 red = j/kh: no (flat bar + dot below; b stands). H42 W1 = ktb: no. H43 4.12 red = m (mata; his m on 1v is a long slanted stroke): possible, not confirmed. H44 corpus has X la rayb + verb: no (la rayb 20 times in 788k verses, 8 of them la rayb fihi). 0/5
+- R10 LM decode (lmdecode.py, wide letter sets): H45 top line = proposal: no. H46 W2 = karim: no (5.4 red not m). H47 tilka al-harara: no (6.5 is y sign; 6.12 not h sign). H48 bil-mawadda/mahabba: no (5.12 not w sign). H49 ya ibn favoured by LM: yes but trivial, not counted. 0/5
+- R11 pangram structure (pangram.py, pangram2.py): observation: verse 1 uses 19 letters; 10 are missing (th j h kh d sh s. t. z. + lam-alif = the 29 of the alphabet with lam-alif); verse 2 has 10-11 signs verse 1 does not use. H50 strict pangram (each new sign = a missing letter): no (7 consistent assignments, none a sentence). H51 5.1 = z. (new sign, new letter; red = upright + loop + mark above, his t.-form with a dot) and 5.4 = f (red bar with mark above right; f sign by the first inventory): W2 = zarif: supported, medium-low. H52 5.5 = j (new sign, a has its own sign 4.2; red zigzag body is his j/h/kh/a family): jada bi- : possible, not confirmed. H53 5.4 is the f sign by shape: no (mirror form). H54 6.4 = lam-alif: no (tala + 6.5 gives no word). 1/5
+- R12 metre and LM of the revised line (fata zarif jada bil-matiyya / tali al-darari ya ibn tha'ir): H55 H1 scans u-u- --u- u-- (rajaz trimeter): holds. H56 H2 scans the same: no (one syllable short at the close). H57 same metre as verse 1: no. H58 corpus has jada bil-X idiom: yes (jada bil-mal 7, bil-wasl 6 ...), supports jada over ada: counted. H59 al-darari far commoner than al-barari etc. (125 v 11): yes but 6.8 not d by sign or red: not counted. 1/5
+- R13 structure tests (simulation, pangram3.py, TEI): H60 the number of signs new in verse 2 (9-11) is beyond chance for a second verse (20,000 random verse pairs from the corpus: P(>=9 new letters)=1.7%, P(>=10)=0.4%): confirmed; so either the couplet was built to cover the alphabet or verse 2 uses second signs. H61 a wording that uses all missing letters makes a sentence: no. H62 OPenn has another capture of f.1r: no. H63 bil-mat?a has one lexicon fit (bil-matiyya): yes, counted. H64 W5 under the new-letter rule (taji, tahi, tashi) beats tali: undecided, no. 2/5
+- R14 web and lexical: H65 a known alphabet couplet with ghadanfar online: no. H66 revised wording online: no. H67 6.8 a variant of the d triangle (al-darari): no. H68 4.12 is the f sign: no. H69 hatta/shatta zarif reads better than fata zarif: no. 0/5
+- R15 second blind check (reference: his letters on f.1v) and one sign test: H70 5.11 is the a sign (bil-atiyya): no (ring on a stem with a blob, the m sign of 2.11/2.13). H71 5.1 = z.: blind ranks z. = k first (low); karif is no word, zarif is: supported, counted. H72 5.4 = f: blind first choice (tick above right end as on his f; the dot below judged stray): confirmed. H73 5.5 = j (jada): no (undotted, a first). H74 4.12 = f: no (k > m > f). Also 5.12 = t. first choice again (medium). 2/5
+- R16 control and W1: control: ten verse 1 red letters with known answers read blind: 6/10 first choice, 8/10 in top three; the known k (4.5) read as m first, the known f (3.4) as n first. H75 blind first choice >= 80% right: no (60%). H76 4.13 = t by red (upright with two small marks above): weak, not counted. H77 W1 = kana (three blind first choices): no (4.13 is not the alif sign, 4.14 not the n sign). H78 W1 = mata: undecided, no. H79 W1 = fata: undecided, no. 0/5
+- R17 end of line 6 and start of line 7 (enlarged): H80 7.2 is the alif sign: no (a small abraded cluster). H81 the faint ink at the end of line 6 is a sign (it has a red speck above it): supported, counted. H82 7.1 is the sign of 6.12: yes (open C with a blob at the upper right), counted. H83 the eighth word is ya (two signs): no. H84 a divider stands between 6.12 and the faint ink: yes, counted. So word 6 ends at 6.12 and word 7 has three signs: [faint] + 7.1 + 7.2. 3/5
+- R18 word 7 with three signs (LM): H85 word 7 is a vocative of the form [.]ya (the commonest three-letter words before ibn with y in the middle are fa-ya 53, a-ya 37, wa-ya 35): supported, counted. H86 the faint first sign can be named (f, w or alif): no. H87 7.2 red is the remains of an alif stroke: weak, not counted. H88 word 7 is wa-huwa (sign of 6.12/7.1 = h): no (not the h sign of 6.2). H89 the line with a three-sign word 7 scans as rajaz or tawil: no. 1/5
+- R19 the faint sign at the end of line 6 (enhanced, beside known signs): H90 it is the w sign (wa-ya): weak, no. H91 the f sign: no. H92 the alif sign: no. H93 the two-bar y sign: no. H94 it is offset ink and not a sign: not shown, no. 0/5
+- R20 template matching of red letters (tm.py: red masks, normalised, best correlation against 37 known red letters): control leave-one-out top1 5/29, top3 17/29. H95 the matcher is usable (top1 >= 50%): no (17%). H96 4.14 = y: top match y, tool unreliable, not counted. H97 5.3 = y: same. H98 6.8 = y-like crescent: same. H99 5.12 = t.: no reference t. on this page, matched d. 0/5
+- R21 text-only prosody and wording review of the partial line by a separate instance: H100 some completion with these word lengths scans as tawil: no (23-24 syllables against 27-28). H101 the line scans as rajaz throughout: no (reviewer counted three shorts at bil-matiyyati tali when the ta marbuta is vowelled; with a pause at the half-line the first half is rajaz, the second is not settled). H102 a verse holding every letter is a known device (bayt yajma huruf al-mujam; reviewer from memory, not verified here): supported, counted. H103 jada or hadin is better than ada: not by the red letter (undotted ayn), no. H104 word 7 is jaysh or shaykh (pattern [.]y[.], each brings two missing letters): proposed, to test in R24, not counted. 1/5
+- R22 the plaintext copy again (black-hat morphology after bilateral filtering, lines 9-12): H105 line 10 left of al-muminin gives letters: no. H106 line 11 gives letters: no. H107 line 9 beyond its right end: no. H108 black-hat brings out more than the Gaussian difference: no. H109 any ink is recoverable under the tissue left of mid-line: no. 0/5
+- R23 web search for other witnesses: H110 another copy of the treatise with this page is online: no. H111 Ibn al-Radi's verses are quoted in literature online: no. H112 Penn's catalogue gives a transcription of f. 1r: no. H113 a facsimile differs from the scans: not shown, no. H114 another capture of f. 1r exists: no. 0/5
+- R24 word 7 as a noun before ibn (tiles of 6.12, 7.1, 7.2; verse corpus bigrams): H115 jaysh (red over 7.2 would be three dots): two specks only, and jaysh ibn 4 in corpus: no. H116 shaykh: 0 before ibn in corpus, no dot evidence: no. H117 sayf (20 before ibn in corpus): 7.2 is not the f sign of 3.4 and the faint sign not the s sign: no. H118 a three-sign word 7 completes a rajaz second half: no (only two-sign ya ibn scans; sign count and metre conflict). H119 the corpus shows a three-letter word after al-darari or al-barari that fits: no. 0/5
+- R25 searches of the verse corpus (788,143 verses, unvocalised) and of the manuscript's own readings: H120 a verse with ada bil-matiyya: no (bil-matiyya once, other verse). H121 a verse ending ibn thair: no. H122 fata zarif is an attested collocation: once (fata zarifan), weak, not counted. H123 zarif occurs elsewhere in LJS 51: yes, in the rhymed piece arabic_0054_0077 line 133 (kull zarif ... tawqi sharif), counted. H124 42v.3 by the same sender shares words with the proposal: no. 1/5
+- R26 closing sign checks and agreement count: H125 4.13 is the t sign of 6.3 and 4.1 (stem on a looped base), not the m sign of 2.6 (stem with a hook): supported. H126 4.14 is the two-bar y sign of 4.4 and 6.5: supported. H127 the second blind reader (given the f. 1v reference hand) has the proposal's letter in its top three at the control rate (80%): 5 of 6 doubtful places (5.1, 5.4, 5.5, 5.12, 4.12; not 4.13): supported. H128 the first blind reader (no reference hand) agrees at those places: no (0 of 5). H129 4.12 can be fixed among f, m, k: no. 3/5
