@@ -17607,6 +17607,22 @@
     {
      "label": "M367 roll 108, naId 27128808",
      "href": "https://catalog.archives.gov/id/27128808"
+    },
+    {
+     "label": "Catalogue 3410 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3410.html"
+    },
+    {
+     "label": "Catalogue 3411 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3411.html"
+    },
+    {
+     "label": "Catalogue 3412 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3412.html"
+    },
+    {
+     "label": "Catalogue 3413 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3413.html"
     }
    ],
    "seen": "catalogue",
@@ -17617,7 +17633,7 @@
    "access": "online",
    "access_note": "NARA catalogue file digitised (naId 27158076: 1324 images; naId 27140577: 839 images; naId 27128808: 798 images) (checked 28 Oct 2026)",
    "outcome": "attempted, open",
-   "known": "targets/ludendorff1918/ (2 Nov 2026; page ludendorff1918.html), class not read, method not solved: six telegrams, 328 five-figure groups transcribed; figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/), also not deciphered.",
+   "known": "targets/ludendorff1918/ (2 Nov 2026; page ludendorff1918.html), class not read, method not solved: six telegrams, 328 five-figure groups transcribed; figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/), also not deciphered. 2 Dec 2026: four of its telegrams (w769, w716, w592, w791; roll 141 ff. 1257, 1258, 1260, 1264) are also imported from Lasry's WWI Cipher Repository as catalogue 3410-3413 ('unidentified'); those are now counted under 656 only.",
    "open": "All six telegrams, 328 groups: blocker no key material (needs the key or a clear copy). Any MI-8 or Room 40 decode: blocker needs physical access.",
    "as_of": "2026-11-27",
    "frame_check": {
@@ -105926,7 +105942,7 @@
   },
   {
    "id": 3410,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1257, July 26, 1918",
@@ -105946,6 +105962,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1257-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -105956,11 +105976,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w769, roll 141 frame 1257; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3411,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1258, July 26, 1918",
@@ -105980,6 +106001,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1258-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -105990,11 +106015,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w716, roll 141 frame 1258; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3412,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1260, July 26, 1918",
@@ -106014,6 +106040,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1260-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -106024,11 +106054,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w592, roll 141 frame 1260; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3413,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1264, July 26, 1918",
@@ -106048,6 +106079,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1264-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -106058,7 +106093,8 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w791, roll 141 frame 1264; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3414,
