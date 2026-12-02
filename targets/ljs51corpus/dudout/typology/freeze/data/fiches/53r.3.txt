@@ -1,0 +1,22 @@
+# UNITÉ 53r.3
+
+## Record chains_all.json : 53r.3
+- style: "very simple signs: ٩ (lam, qaf), و-shape (ya), < (dal), plain stroke (waw), = and crossed double bar (alif), ط (ta), م-hook (kaf), sin-cup (mim, nun), لا-shape (ayn); dividers a dotted stem"
+- red_gloss: true
+- technique_note: "intro 53r l.1-2: ثم كتبت له ختم الله له بالخير; after it l.6: فحله سريعا وارسله مع كونه ليس فيه سوى اثني عشر حرفا وهو = 'he solved it quickly and sent it, although it has only twelve letters' (twelve distinct letters: the verse uses exactly ق ي د و ل ك م ط ا ت ن ع); l.8-9: the compiler meant it 'on single meanings' but the solver took it on a proper name (علي)"
+- notes: "Segmenter 29: it loses three signs on l.5 and one on l.3. The page-pass draft read the verse as مطلقا اوليتني; the master has مطلق with ما above (= مطلق ما), confirmed by the red letters (م ا as a separate group)."
+- fit_check: "fits exactly: 33 signs by eye = 33 letters = 33 red letters; 10 groups = 10 words, each group equal to its word length. 12 distinct letters, as the compiler says. Signs reused: ي is the و-shape in all 8 occurrences, ل the ٩ (6 times), ا the = bar."
+- answered: "yes"
+- plaintext.text: "قيد ودي لديك مطلق ما اوليتني يا ولي كل على"
+
+## Ligne keys_eye/REPORT.md
+| 53r.3 | 33 | 33 | 33 | 12 | 4 | 100.0% / 100.0% (29 occ.) | 33/33 | consistent: 33 = 33 = 33 red, 10 groups = 10 words; 12 shapes for the 12 letters the compiler counts, one to one |
+
+## keys_eye/53r.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 33
+- letters: 33
+- measures: {"signs_total": 33, "letters_total": 33, "aligned_pairs": 33, "surplus_signs": 0, "dropped_letters": [], "shapes": 12, "singleton_shapes": 4, "singletons": ["S8", "S10", "S11", "S12"], "repeated_occurrences": 29, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 33 signs = 33 letters = 33 red letters, 10 groups = 10 words; red 33/33; one letter per shape and one shape per letter; 12 distinct letters, as the compiler says"
+- notes: "Rows 3-5 of image 0084_0110: 14 + 11 + 8 = 33, as the record. ي is the waw shape 8 times, ل the ٩ 6 times, ا the = bars 3 times, د the angle < 3 times. ط (Dt, a d-loop) and ت (Tt, a ط shape) are different signs; م (Ms, curved top) and ن (Ns, flat) differ by the curved stroke (m_mn_tt.png)."
+- fit_against_record_wording: {"record_text": "قيد ودي لديك مطلق ما اوليتني يا ولي كل على", "record_letters": 33, "cipher_form_letters": 33, "letters_matching_in_order": 33, "differences_cipher_vs_record": [], "record_words": 10}

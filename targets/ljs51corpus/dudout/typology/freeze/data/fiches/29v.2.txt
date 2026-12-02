@@ -1,0 +1,22 @@
+# UNITÉ 29v.2
+
+## Record chains_all.json : 29v.2
+- style: "Arabic-letter-like and numeral-like signs: mim, 'mh', ayn, ta-waw ligature (طو), H, 6, 8, 3, sin stroke, V-bar (ﻼ), double triangle, comb, small ring (5), thin alif-like stroke; dotted stem dividers"
+- red_gloss: false
+- technique_note: "29v l.1: wa-kataba li l-shaykh Shihab al-Din al-mutarjim = 'and shaykh Shihab al-Din the cipherer (al-mutarjim) wrote to me'; 29v l.9-11: fa-halaltuha bi-hudurihi sari'an wa-kataba nuskhataha al-maqarr al-sharif al-'Ala'i basata llahu zilalahu fa-hallaha sari'an wa-ahdaraha bi-khattihi l-sharif wa-hiya = 'I solved it quickly in his presence; his excellency al-Ala'i copied it, solved it quickly too and brought (the solution) in his own noble hand, and it is'"
+- notes: "Thin alif-like strokes without dots on l.5 (3 of them) are taken as signs, not dividers (+-2 on that line). وافرغت could be read otherwise (same count)."
+- fit_check: "fits: by eye 75 signs vs 75 letters; 17 dividers (about 17-18 groups) vs 17 words. The segmenter's 85 is 10 too many: on this page it splits most dotted dividers into a dot box plus a stroke box counted as a sign (ll.2, 3, 4, 6, 7), splits one 8 (l.2), and boxes overlapping signs separately."
+- answered: "yes"
+- plaintext.text: "ارى سرج الجزيره من بعيد كلحاظ تغازل من تغازل / كان كواكب الجوزا حطت وافرغت المنازل في المنازل"
+
+## Ligne keys_eye/REPORT.md
+| 29v.2 | 76 | 76 | 76 | 21 | 6 | 98.6% / 98.6% (70 occ.) | n/a | consistent; كالحاظ; second تغازل has the م sign for ت |
+
+## keys_eye/29v.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 76
+- letters: 76
+- measures: {"signs_total": 76, "letters_total": 76, "words": 17, "groups": 16, "aligned_pairs": 76, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S12", "S13", "S16", "S20", "S4", "S8"], "repeated_occurrences": 70, "consistency_letter": 0.986, "consistency_skeleton": 0.986, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 76 signs = 76 letters (كالحاظ as enciphered), 69/70 repeated occurrences (98.6%), 21 shapes; the one break is the second تغازل, whose ت is written with the م sign (Hm); the thin stroke the record took as a doubtful sign is ك (with a dot above)."
+- notes: ["Text as enciphered: ارى سرج الجزيره من بعيد كالحاظ تغازل من تغازل / كان كواكب الجوزا حطت وافرغت المنازل في المنازل. The sixth word has six signs, ك ا ل ح ا ظ, with the ا sign Mm: كالحاظ (كألحاظ, 'like glances'), not the record's كلحاظ. Against the record's wording: 76 signs vs 75 letters.", "The second تغازل (29v l.4, last group) begins with Hm, the sign of م in من, المنازل (4 times); the first تغازل has the ت sign Ae, as حطت and وافرغت. A slip of the encipherer, or مغازل intended: not forced.", "The thin strokes on l.5 that the record counted as doubtful signs carry a single dot and are ك (كان, كواكب twice), as is the stroke after the divider on l.3 (كالحاظ).", "Counts by eye: 13, 12, 11, 13, 10, 11, 6 = 76 (record by eye 75). 16 dividers for the 16 word ends inside the text."]
+- fit_against_record_wording: {"signs_total": 76, "letters_total": 75, "words": 17, "groups": 16, "aligned_pairs": 75, "surplus_signs": 1, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S12", "S13", "S16", "S20", "S4", "S8"], "repeated_occurrences": 69, "consistency_letter": 0.986, "consistency_skeleton": 0.986, "letters_with_two_or_more_shapes": {}}

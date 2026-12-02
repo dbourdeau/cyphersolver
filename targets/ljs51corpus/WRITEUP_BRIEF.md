@@ -21,7 +21,7 @@ CLAUDE.md. Everything below is a decision already taken; do not re-open it.
 ## Target, slug, framing
 
 - Folder and slug: `ljs51corpus`. Page `docs/ljs51corpus.html`.
-- Title: "Ibn al-Durayhim's casebook of solved ciphers, Penn LJS 51 (c. 1330-1361)" (or close; the h1/title must
+- Title: "Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)" (or close; the h1/title must
   share a name with the manifest title).
 - What it is: a 14th-century Mamluk secretary's first-person account of about 200 cipher verses and prose pieces
   exchanged with colleagues, each followed (with a few exceptions) by his own decipherment. Text c. 1330-1361 (a cipher
@@ -94,8 +94,7 @@ checked on the master TIFFs; no human Arabist has checked them: say so.
 - Claims review: launch a separate read-only agent with `.claude/skills/writeup/claims-review.md` on the page; fix
   every error; then `python docs/_check_writeup.py --reviewed ljs51corpus --claims-reviewed`.
 - Look at the page in the built-in browser at desktop and 375 px (serve docs/ locally) before committing.
-- Commit by explicit paths, subject "Site: write-up for Penn LJS 51, Ibn al-Durayhim's casebook of solved ciphers,
-  c. 1330-1361", body listing each surface; end the message with the Co-Authored-By line the session uses. Push to main
+- Commit by explicit paths, subject "Site: write-up for Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)", body listing each surface; end the message with the Co-Authored-By line the session uses. Push to main
   and confirm the page URL after the Pages build.
 - Also re-read the existing `docs/qaysarani1350.html` and add one sentence linking the new page (and that the compiler is
   very probably Ibn al-Durayhim), then `--reviewed qaysarani1350`.

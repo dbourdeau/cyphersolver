@@ -1,0 +1,25 @@
+.story { max-width:1210px; }
+.lede { margin-top:.8em !important; font-weight:500; }
+.hl-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:6px 0 28px; }
+.hl-card { border:1px solid var(--line); border-radius:8px; background:#fff; padding:10px 12px; }
+.hl-card h3 { margin:.1em 0 .3em; font-size:1.1rem; }
+.hl-card p { font-size:.9rem; margin:.3em 0 0; }
+.story .strip { height:auto; }   /* keys.css sets .strip { height:100% } for its own page */
+.hl-card .strip { flex-wrap:nowrap; overflow:hidden; gap:4px; }
+.hl-card .g { width:58px; flex:none; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; padding:10px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin-bottom:12px; font-size:.9rem; position:sticky; top:0; background:var(--paper); z-index:2; }
+.controls select, .controls input[type=search] { display:inline-block; width:auto; margin-left:4px; padding:3px 6px; border:1px solid var(--line); border-radius:4px; background:#fff; }
+.controls input[type=search] { font:1.1rem "Amiri","Noto Naskh Arabic",serif; width:3.5em; }
+.fams button { font:inherit; font-size:.8rem; padding:2px 8px; margin:2px; border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--ink); cursor:pointer; }
+.fams button[aria-pressed=true] { background:var(--red); color:#fff; border-color:var(--red); }
+.shape { padding:10px 0 4px; border-bottom:1px solid var(--line); scroll-margin-top:120px; }
+.shape h3 { margin:.2em 0; font-size:1.15rem; }
+.shape .meta { font:.82rem system-ui,sans-serif; color:var(--muted); }
+.lets { font-size:.85rem; margin:.2em 0 .1em; color:var(--muted); }
+.lets span { font:1.15rem "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+.shape .g { width:62px; padding:4px 2px 3px; }
+.shape .g i, .hl-card .g i { background-repeat:no-repeat; }
+.shape .g b, .hl-card .g b { font-size:1.2rem; }
+.shape .g small, .hl-card .g small { font-size:.62rem; }
+.more { font:inherit; font-size:.8rem; border:1px dashed var(--line); background:none; color:var(--red); border-radius:6px; padding:4px 8px; cursor:pointer; }
+.lets .lt { unicode-bidi:isolate; white-space:nowrap; }

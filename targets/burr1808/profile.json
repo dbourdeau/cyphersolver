@@ -296,6 +296,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 963 tokens, 136 types, en-modern order 4: reading -2.213 per letter; random keys -7.468 (z 21.4); key annealed onto shuffled ciphertext best -4.14 (mean -4.197, z 40.6); annealer on the real text -3.507. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): the six shifts of key.txt applied to transcription.txt (decrypt.py's rule and parser; [om] moves the key on, [key -1] moves it back), against reading.md, one run per section. 219 of 226 cipher words are the key's output (96.9%), 958 of 967 numbers. Six words differ: in[?], Have[?], detains[?] and be[s]t were already marked; 'impracticable' and 'for' (a number torn after its 2; the key gives 'impuacticable' and 'fov' on the 2 as transcribed) had no mark in reading.md and are now imp[r]acticable and fo[r] (2 brackets and a header line added, no letter changed). The rubbed group is a hole. Now every difference is marked (replay: reproduces). reading_numbers.txt (decrypt.py's output) is not bracketed.",
+   "result": "worked"
   }
  ],
  "outcome": {

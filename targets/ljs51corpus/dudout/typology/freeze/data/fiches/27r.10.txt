@@ -1,0 +1,21 @@
+# UNITÉ 27r.10
+
+## Record chains_all.json : 27r.10
+- style: "rounded curls: arches with tails (n/u/S shapes), d-hook, 3, 6, ring-with-hook, comb, bracket; dotted stem dividers; a different hand of alphabet from the block above"
+- red_gloss: false
+- technique_note: "27r l.9: wa-mimma katabahu li Nur al-Din 'Ali b. Husayn al-Baghdadi imtihanan = 'of what Nur al-Din Ali son of Husayn al-Baghdadi wrote to me as a test'; 27r l.12-13: fa-baqitu ayyaman lam ahilluhu li-su'ubatihi wa-qillatihi hatta zanantu annahu la yanhall thumma fataha llahu [bi-hallihi ?] fa-farihtu bihi ma lam afrah [bi-ghayrihi ?] wa-huwa = 'I stayed days without solving it because of its difficulty and its shortness, until I thought it could not be solved; then God opened [its solution] and I rejoiced in it as I never rejoiced [in anything else], and it is' (shortness given as a cause of difficulty)"
+- notes: "Segmenter l.11 is this cipher misclassed as Arabic (signs_per_line[1] by eye). The first word is written شويخ (diminutive 'little shaykh of the sea'), not شيخ as in the draft; the text reads like a riddle (a fish-hook?) - sense not checked. Short text, the compiler names its shortness (qilla) as a cause of difficulty."
+- fit_check: "fits: 24 signs by eye (segmenter 14 on l.10 counts the stroke of a split divider as a sign; l.11 is classed Arabic, counted by eye 11) vs 23 letters; 5 word groups = 5 words."
+- answered: "yes"
+- plaintext.text: "شويخ البحر كلني وعلقني بسني"
+
+## Ligne keys_eye/REPORT.md
+| 27r.10 | 23 | 23 | 23 | 14 | 9 | 100.0% / 100.0% (14 occ.) | n/a | consistent; شويخ confirmed |
+
+## keys_eye/27r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 23
+- letters: 23
+- measures: {"signs_total": 23, "letters_total": 23, "words": 5, "groups": 5, "aligned_pairs": 23, "surplus_signs": 0, "dropped_letters": 0, "shapes": 14, "singleton_shapes": 9, "singletons": ["S1", "S10", "S12", "S13", "S14", "S4", "S5", "S8", "S9"], "repeated_occurrences": 14, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 23 signs = 23 letters, 14/14 repeated occurrences one letter per shape, 14 shapes for 14 letters; the first word is شويخ (four signs), as the record says."
+- notes: ["Text as enciphered = the record's: شويخ البحر كلني وعلقني بسني.", "Counts by eye: l.10 13, l.11 10 = 23 (record by eye 24). 4 dividers inside the text and one after the last word: 5 groups = 5 words.", "A short text: 14 shapes, 9 of them seen once (sense of the riddle not checked)."]

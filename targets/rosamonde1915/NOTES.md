@@ -155,3 +155,89 @@ JACAR images and the confusions tested letter by letter against the key, as was 
 ## May 1916 forms transcribed by Brice Dudout (28 Oct 2026)
 
 Blind transcriptions of the seven forms, the decryption word by word and a letter-by-letter table of every emendation against the key, as asked in Verification 3: see `dudout/README.md`.
+
+## Telegram 00304, 1 January 1915: sheets 2 and 3 (added 30 Nov 2026)
+
+Contributed by Brice Dudout, with Claude Opus 5.5 agents. Mention: lecture lettre par lettre, Brice Dudout, planche 139
+(rosamonde-f2). Files in `dudout/00304/`. No JACAR image or crop is committed; the shelfmark is cited.
+
+### The documents and the date
+
+JACAR **B03050087500** (1.6.1.4-2-1-2 vol. 1, July 1914 - January 1915), the file before B03050087600:
+- image 0161 (PDF p. 50): a Tokyo form in Tōyama Mitsuru's name (頭山滿) with six cipher words, no date, time, number or
+  address, only the figure "3" in the address box. Found on 15 Oct 2026 (the key reads it at once, `hea` = you); at the
+  time we took sheets 1 and 2 to be missing;
+- image 0160 (PDF p. 49) holds two forms side by side. Right: Tokyo form no. **00304**, 1 January 1915, 0.35 pm, word
+  count "60/49", to "Chu, 70 Broadway East, Shanghai", fifteen words of syllables with "miss rosamonde soong" in clear
+  (sheet 1, Chinese, read with the “Laisaosang” table: `targets/laisaosang1915`, separate pull request). Left: a form
+  numbered "2", undated, signed 頭山滿, eighteen cipher words in this key (`hea` six times).
+
+**Our finding (29 Nov 2026, rereading images 0160-0161): sheets 2 and 3 are, very probably, the continuation of telegram
+00304.** Grounds: the three sheets follow one another in the file and are numbered 1 (the form), "2", "3"; sheets 2 and
+3 have the same signature and the same key, and the English of sheet 2 runs on into sheet 3 ("… to take you … to /
+Japan for me"); the word count fits (about 19 words on sheet 1, an approximate count, 18 on sheet 2, 6 on sheet 3 and
+5 for the address, about 48 for the 49 noted); and sheet 1 says in Chinese "送下電到宋家" (carry the telegram below to
+the Soong house) and that her mother and elder sister want to marry her against her will, which is what sheet 2 says
+in English. Not a certainty: neither sheet 2 nor sheet 3 repeats the number or the date. "Chu" is most probably Zhu
+Zhuowen (see "Attribution"; "Must answer cable to Chu's yesterday", 20 Feb 1915).
+
+### Transcription
+
+- Sheet 2 (29 Nov 2026): two passes by a Claude Opus 5.5 agent on a 400 dpi extraction (A: word crops enlarged; B: whole
+  lines), same reader and session, key known, not fully independent (declared); 11 of 18 words identical, every
+  difference on a letter already flagged.
+- Sheet 3 (15 Oct 2026): transcribed by Claude; Brice Dudout re-read the doubtful letters on the image, the variants
+  shown without the sense ("he read what is written"): `fuquvjeiwo cooyrwvem jeirmnvl healesngts woiocallej lyowoolrvb`.
+
+### Plates (Brice Dudout, blind, letter by letter)
+
+- **Plate 139** (rosamonde-f2-2911, sheet 2): 6 targets, 3 hidden controls, rule hashed before the vignettes (sha256
+  3f6224e95659855e10735c9ea9ac2f8e3caa8f2a9f2af56f6abfd29e0db6522d); one deviation recorded (an option r replaced by l,
+  no clean r on the sheet). Controls **3/3**. G7 r3 c and r5 o: "sister" read; G5 r4 v: "than" plus one letter, not
+  "that your"; G12 r5 e ("aoked") and G14 r3 d ("adk", remark: x): "asked", "ask" probable; G17 last sign: none of the
+  forms, "take" probable. Six targets, under the 8 a `sign_check` record needs (README, 19 Nov 2026): NOTES and a
+  solution step only.
+- **Plates 146, 146b and 146c** (rosamonde-relecture-2911; rules sha256
+  babc53642d5915924c87a6a14dda0e1e0defbc9f1224daf4a1331d0199582d28, 9d9e13a8ca7693318c6ac2108cac7e0f61945232242ee878cbca0bd1d561fa87,
+  f2ca3607161ac32c1f5c2c31b5d18deaadb3e66fad2765c833be51fa316cb6ae): targets bearer (a/o), cable (u/n), marry (u/m), one
+  (o/s). **All three at 2/3 controls, so nothing was integrated**: 146 and 146b each failed a control on a/o, 146c (u/n/v/w
+  only, controls without a or o) failed on the w of "whom", answered u. With this copyist neither a/o nor u/w can be told
+  apart in a vignette; no further plate on these letters. "cable" and "marry" were answered u three times, which does
+  not exclude a w: they **stay probable**. (Sheet 1 of the same page: plate 145 also failed on a/o, 145b passed.)
+- a/o on this page: the only key-free reference is the clear "miss rosamonde soong" of sheet 1; there the o of
+  "rosamonde" (6th letter) is pointed and open, close to an a. On sheet 2, the 5th letter of `welyaiuvd` has the shape
+  Brice Dudout reads as a: the key then gives "mothur", so **mother is probable** (it was counted sure on the Wenmi page
+  of 29 Nov 2026). The same shape at the 5th letter of `gouiaileco` gives "bearur": bearer stays probable.
+
+### Reading and count
+
+Sheet 2: "… yo[u] with the {bearer} to se[...] [...] I {cable} him {that} your {mother} and sister are forcing you to
+{marry} {one} whom you don't {like}; you {asked} me for hel[p], so I {ask} him to consult [t]o [p]lan with you to {take}
+you [...] to" - Sheet 3: "Ja[p]an for me. See him now, for I {want} you to {cable} me {result} of the meeting."
+
+"than" is written for "that" (plate 139): the reading "that" is probable.
+
+Count by cipher words (README, 16 and 19 Nov 2026; sure only), 24 words:
+
+| | sure | probable | supplied letter | unread | share |
+|---|---|---|---|---|---|
+| sheet 2 (18) | 3 (sisterare, forcingyou, whomyou) | 9 | 4 (yo[u], hel[p], [t]o, [p]lan) | 2 (+ the end of `gouiaileco`, counted with bearer) | 3/18 |
+| sheet 3 (6) | 2 (seehimnow, themeeting) | 3 | 1 (Ja[p]an) | 0 | 2/6 |
+| **both** | **5** | 12 | 5 | 2 | **5/24 = 0.208** |
+
+The Wenmi page counts the q written for p as read (a constant habit of these forms) and gave 9/24; with mother and
+that probable it would give 8/24. Here q-for-p is marked [p] and counted as a hole, as on 6 March 1915 ([pp]). Of the
+220 letters, 16 differ from the key output (7.3%): 8 are look-alike substitutions (3.6%: a for o twice, e for c, d for
+c, n for u twice, s for o, l for t), the others missing or extra letters and the q for p. That is just over the 3%
+look-alike limit; the sense is confirmed from outside the key by sheet 1, a different system (Chinese condenser), which
+says the same thing (mother and elder sister, a marriage against her will, the relay asked to arrange a meeting). We
+propose "read in part"; the decision is the owner's (compare the May 1916 decision of 28 Oct 2026).
+
+### Remaining gaps (00304)
+
+- sheet 2, end of `gouiaileco`, the whole of `syatedzwuv` ("chulodkman"), the middle of `heaur?ile` - blocker:
+  illegible (three or more doubtful letters, no option gives English)
+- the probable words: bearer, cable, marry, one (a/o, u/n/m/w, o/s: plates 146, 146b, 146c each 2/3, not decidable in
+  vignette with this hand), that (than written), mother (a written), like, asked, ask, take, want, cable, result -
+  blocker: illegible (copying or transmission confusions)
+- "him" and "the bearer" are not identified; which sister is meant is not said

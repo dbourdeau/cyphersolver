@@ -32,11 +32,11 @@ Frame 0993: Flakgruppe Friedrichshafen hands over to Flugabwehrkommando Schwarzw
 - How the key follows from the indicator group (the first five letters of each part) - blocker: no-key-material; the 1939 key card lists four three-letter Kenngruppen but no rule for any of the twenty-one days is known
 - 79 of the 13,215 letters of the nineteen days of issue #602 do not make their words as transcribed, and 8 letters are lost (2 on 21 May, 3 on 23 May, 3 on 24 May) - blocker: illegible; the contributor judged the 79 slips of the sheets from the images after the key was known, and the lost letters are on sheet backs that were not filmed
 - A human check of the nineteen days' transcriptions against the NARA frames (84 cipher frames; the project compared frames 1114 and 0931) - blocker: needs-physical-access; no human reader of the frames is available to the project
-- 3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906): the contributor's sealed attempts with the clear copies as cribs found no key - blocker: no-key-material; these and the other unread days are other keys and stay with catalogue 704
+- 3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906): the contributor's sealed attempts with the clear copies as cribs found no key (3 May also tried by Harumi-Matsuba, 11 Nov 2026, with a candidate from frame 1099 and a Codex transcription: no key lengths stood out) - blocker: no-key-material; these and the other unread days are other keys and stay with catalogue 704
 
 ## Escalation
 
-- [x] siblings: the recipient's fair copy (frames 0994-0995), the teleprinter original of the second message (frame 1024) and the 1939 exercise message with its key card (frames 349-350) used; the other days of the reel are other keys; 4 June was added on 12 Nov and nineteen more days on 14 Nov 2026 (sections below), and 3 May, the second message of 9 April and 28 May were tried by Jacob Houtrouw without a key
+- [x] siblings: the recipient's fair copy (frames 0994-0995), the teleprinter original of the second message (frame 1024) and the 1939 exercise message with its key card (frames 349-350) used; the other days of the reel are other keys; 4 June was added on 12 Nov and nineteen more days on 14 Nov 2026 (sections below), and 3 May, the second message of 9 April and 28 May were tried by Jacob Houtrouw without a key (3 May also by Harumi-Matsuba, 11 Nov 2026)
 - [x] clear-pages: the fair copy and the teleprinter original are the plaintexts beside the ciphertext, and were used for the key
 - [x] known-keys: the 1939 key card gave the system and tested the tools; its keys (21 and 19 long) do not apply to 1940
 - [x] print: the contributor searched this ledger (all issues and pull requests at the time), Cryptiana, Cryptoole, Schmeh's blog, GitHub and the web (`contributor_prior_check.md`): nothing on the key or the messages
@@ -64,6 +64,20 @@ The five-part radio message of 4 June 1940 on frames 0863-0867 (179, 190, 194, 1
 - An own decoder written from `dudout/key_0604.txt` decrypts all five parts to the contributor's strings, letter for letter (928 letters). The SHA-256 values of the frozen files match. All 179 letters of frame 0863 (part 1) agree with the NARA image (catalog.archives.gov, reachable); parts 2-5 were not compared with the images.
 - The read share is recounted by the README rule: the five probable words are guessed words, so 124 of 129 words read (96.1%), still over the bar. The contributor's own figure is 129 of 129 words read as sense.
 - The key was public before the contributor's test (Harumi-Matsuba, 11 Nov 2026, 08:28 UTC; issue comment 10:41 UTC), and the K2 search uses the idea of his public `kpb.c`. That the search and the test came first, and that the comment was found only on 12 Nov, rests on the contributor's record (a single commit of 12 Nov 00:25 +0100, self-declared times). The 'held-out' agreement of 0.989 is a comparison with the text of the teleprinter copy on frame 0862, so it shows that the key is right and does not read a new text. Credit for the key of 4 June stays with Harumi-Matsuba (prior solution); this is a same-day re-derivation.
+
+### Harumi-Matsuba's own report of the 4 June key and of 3 May (issue #364, 11 Nov 2026, after close)
+
+Comment of 11 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/364 (repository `flak1940-public`,
+`docs/READING_0604.en.md`, `src/decrypt_0604.py`, `data/ciphertext_0863_0867.txt`) [contributor's report, not checked here
+beyond the integration check above, which used Brice Dudout's files]: the key above was found with his known-plaintext tool
+`kpb` on a candidate plaintext made from frame 0862 before decryption; parts 1-4 each put (19, 22) first independently, and
+the first key came from a tetragram hill-climb (the same key in 4 of 4 restarts); part 5 was not used and decrypts directly.
+925 of 928 letters make words; 0 of 1,000 random keys at or above the real ones. Blind second reader (Codex gpt-6-astra,
+high): parts 1-4 96.8-98.9%, part 5 74.5-84.8%, whole message 92.7-94.9%; the writer of part 5 makes x like a flagged r and
+r like a looped h, and his part 5 fixed these shapes after the key was known, so it is not an independent reading.
+**3 May** (frames 1100-1105) was tried by him with a candidate from teleprinter frame 1099 and a Codex transcription only;
+no key lengths stood out (8-50); no key. Other days were not tried by him. Transcription and decryption by AI (Claude Opus
+5.5; Codex as blind second reader); no human has checked the images.
 
 ## Contribution: the keys of nineteen more days, 9 April to 1 June 1940 (Jacob Houtrouw, issue #602, 14 Nov 2026)
 

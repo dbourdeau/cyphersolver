@@ -103,7 +103,8 @@ def decode(path):
     tab, bmap = code_table(), block_map()
     rows = parse(path)
     out = ['# Anthony Morris to James Monroe, M31 roll 14 frame 0039 (catalogue 650): decryption line by line against',
-           '# morris1813_transcription.txt, with ../jqa/code_table.tsv under block_map.tsv (output of python decode.py).',
+           '# %s, with ../jqa/code_table.tsv under block_map.tsv (output of python decode.py).'
+           % os.path.relpath(path, HERE).replace(os.sep, '/'),
            '# Each group: morris>jqa=value/grade (? = no value in the table; marks of the transcription kept after the value).',
            '# Then => the words, syllables joined by -, [n] = Morris group n with no value, "..." = written in clear.',
            '# This is the mechanical decode. The sentences, with the holes and the context readings marked, are in',

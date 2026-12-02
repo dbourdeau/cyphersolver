@@ -4,6 +4,36 @@
   "title": "The Rosamonde telegrams: Sun Yat-sen and Soong Ching-ling, 1915–1916",
   "documents": [
     {
+      "id": "1915-B03050087500",
+      "read": "read in part",
+      "shelfmark": "Diplomatic Archives of the MOFA of Japan, 1.6.1.4-2-1-2 vol. 1, JACAR B03050087500 (Jul 1914 - Jan 1915), images 0160 (left-hand form, sheet 2) and 0161 (sheet 3)",
+      "date": "1 January 1915 (attributed: sheets 2 and 3 of Tokyo telegram no. 00304)",
+      "year": 1915,
+      "country": "China",
+      "route": "Tokyo -> Shanghai",
+      "language": "English",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Japanese copies with no translation; sheet 1 of the same telegram (Chinese condenser, targets/laisaosang1915) says the same thing in other words.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 220,
+        "unit": "letters",
+        "measured": true,
+        "file": "dudout/00304/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Sheet 2: two passes by a Claude Opus 5.5 agent (29 Nov 2026), six doubtful letters settled by Brice Dudout on blind plate 139; sheet 3: Claude (15 Oct 2026), doubtful letters re-read by Brice Dudout on the image.",
+        "image_quality": "fair",
+        "notes": "24 cipher words, 220 letters (dudout/00304/transcription.txt). No image committed."
+      }
+    },
+    {
       "id": "1915-B03050087600",
       "read": "read in part",
       "shelfmark": "Diplomatic Archives of the MOFA of Japan, 1.6.1.4-2-1-2 vol. 1, JACAR B03050087600 (8 Jan - 11 Mar 1915)",
@@ -245,7 +275,42 @@
       "what": "Claude Opus 5.5 (PR review on merge): the May 1916 transcriptions and emendation table (PR #161) wired into outcome.texts[2]; the entry stays decoded, not read (17% of letters supplied, over the 3% look-alike limit) pending a decision on whether the documented pairs lift it.",
       "result": "partial"
     },
-    {"date": "2026-10-28", "kind": "verification", "what": "Decision (Daniel Bourdeau): the May 1916 telegrams stay decoded, not read under the 3% look-alike rule; the emendation table shows systematic cursive pairs but 17% of letters remain supplied.", "result": "partial"}
+    {
+      "date": "2026-10-28",
+      "kind": "verification",
+      "what": "Decision (Daniel Bourdeau): the May 1916 telegrams stay decoded, not read under the 3% look-alike rule; the emendation table shows systematic cursive pairs but 17% of letters remain supplied.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "access",
+      "what": "Sheets 2 and 3 of telegram 00304 found in JACAR B03050087500 (images 0160 left and 0161): sheet 3 seen on 15 Oct 2026 as a lone sheet numbered 3; on 29 Nov 2026 image 0160 was found to hold Tokyo form no. 00304 of 1 Jan 1915 (sheet 1, to 'Chu', Chinese condenser with 'miss rosamonde soong' in clear) beside a form numbered 2 in this key. Linked as one telegram by order, numbering, signature, key, continuity of the English and word count (60/49); our finding, very probable, not written on sheets 2-3.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "transcription",
+      "what": "Sheet 2: 18 words transcribed in two passes by a Claude Opus 5.5 agent (key known, not fully independent, declared), 11 of 18 identical; sheet 3: 6 words, Claude 15 Oct 2026, doubtful letters re-read by Brice Dudout on the image.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Blind letter-by-letter shape plates by a person (Brice Dudout). Plate 139 (sheet 2; 6 targets, 3 hidden controls, rule hashed before the vignettes, sha256 3f6224e95659855e10735c9ea9ac2f8e3caa8f2a9f2af56f6abfd29e0db6522d): controls 3/3; 'sister' read (c, o), 'than' plus one letter (v), 'asked' and 'ask' probable (e, d), 'take' probable. Plates 146, 146b and 146c (bearer, cable, marry, one): each 2/3 controls (a/o twice, then the w of 'whom' answered u), nothing integrated: a/o and u/w are not told apart in vignettes in this hand. Fewer than 8 targets each: no sign_check record. Images not committed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Sheets 2-3 deciphered with the key unchanged (dudout/00304/decryption.txt) and read: her mother and sister are forcing her to marry one whom she does not like; she asked for help; 'him' is asked to plan with her to take her to Japan; 'See him now ... cable me result of the meeting.' 24 cipher words: 5 sure, 12 probable, 5 with a supplied letter (q written for p counted as a hole), 2 unread = 0.208. 16 of 220 letters differ from the key output (8 look-alikes, 3.6%).",
+      "result": "partial"
+    }
   ],
   "outcome": {
     "validation": {
@@ -319,6 +384,11 @@
         "item": "May 1916 telegrams (B03050089000): 17% of letters emended from look-alikes, decoded, not read",
         "blocker": "illegible",
         "detail": "transmission and copying confusions on the Japanese copies (n/v, i/r, y/h, g/p ...), as on the 1915 forms checked here; the copies carry no translation, so no outside text can confirm the emended letters"
+      },
+      {
+        "item": "1 Jan 1915 (00304, sheets 2-3): the end of the 2nd word and the whole 3rd word of sheet 2, the middle of its last word; 12 probable words (bearer, cable, that, mother, marry, one, like, asked, ask, take; want, cable, result on sheet 3)",
+        "blocker": "illegible",
+        "detail": "copying and transmission confusions on the Japanese copy; plates 146, 146b and 146c each failed one control (a/o, u/w), so these letters are not decidable on vignettes in this hand; dudout/00304/emendations.tsv lists each departure from the key"
       }
     ],
     "notes": "The reading, transcription and key are Brice Dudout's, made with Claude (Opus 5.5). The identification of sender and recipient rests on cross-checks; no form names them. 'Laisaosang' and Yung's Chinese name are unidentified; 'Chang Ki' (Zhang Ji?) and 'Tai' (Dai Jitao?) are probable.",
@@ -337,6 +407,12 @@
         "role": "transcription",
         "note": "the seven May 1916 forms transcribed blind (B1) and confirmed; emendations tested letter by letter against the key (dudout/)",
         "date": "2026-10-28"
+      },
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "telegram 00304 of 1 Jan 1915, sheets 2 and 3 (JACAR B03050087500), found, linked to sheet 1 and read with the key unchanged; lecture lettre par lettre, Brice Dudout, planche 139 (rosamonde-f2)",
+        "date": "2026-11-30"
       }
     ],
     "texts": [
@@ -351,8 +427,13 @@
         "summary": "Sun Yat-sen in Tokyo to Soong Ching-ling ('Laisaosang' / 'Rosamonde') in Shanghai, Japanese Communications Bureau copies: love telegrams, Yung the rival suitor, 'Reply by cipher ... they can get our secrets by guessing'. Readings are Brice Dudout's (contributed); only the 20 and 26 Feb forms were transcribed and re-deciphered here, his transcriptions of the others are not published.",
         "language": "en",
         "read_share": 1.0,
-        "reading_review": {"grade": "A", "by": "Claude Opus 5.5 (PR review on merge)", "date": "2026-10-27", "note": "11 English telegrams (17 Feb-11 Mar 1915, Sun to Ching-ling), all read as sentences; bracketed letters are few cursive corrections; unread only the '…' in 25 Feb and the middle passage of 9 Mar."}
-       },
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (PR review on merge)",
+          "date": "2026-10-27",
+          "note": "11 English telegrams (17 Feb-11 Mar 1915, Sun to Ching-ling), all read as sentences; bracketed letters are few cursive corrections; unread only the '…' in 25 Feb and the middle passage of 9 Mar."
+        }
+      },
       {
         "doc": "1915-B03050087700",
         "label": "JACAR B03050087700, four telegrams, 12 Mar - 7 Jul 1915",
@@ -364,8 +445,13 @@
         "summary": "Sun to Ching-ling about her return by the steamer Korea (12 and 15 Mar), 'Are you forgot me?' (10 Jun), and Ching-ling's 'Lovesick ... in torture. Be merciful. Come or free me forever' (7 Jul). Brice Dudout's readings; only the 7 Jul form was transcribed and re-deciphered here.",
         "language": "en",
         "read_share": 1.0,
-        "reading_review": {"grade": "A", "by": "Claude Opus 5.5 (PR review on merge)", "date": "2026-10-27", "note": "4 English telegrams (12 and 15 Mar, 10 Jun, 7 Jul 1915), all read; one '…' in 7 Jul ('Lovesick … in torture')."}
-       },
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (PR review on merge)",
+          "date": "2026-10-27",
+          "note": "4 English telegrams (12 and 15 Mar, 10 Jun, 7 Jul 1915), all read; one '…' in 7 Jul ('Lovesick … in torture')."
+        }
+      },
       {
         "doc": "1916-B03050089000",
         "label": "JACAR B03050089000, seven telegrams, 1 - 13 May 1916",
@@ -378,6 +464,27 @@
         "state": "decoded, not read",
         "transcription": "dudout/transcription.txt",
         "reading": "dudout/reading.md"
+      },
+      {
+        "doc": "1915-B03050087500",
+        "label": "JACAR B03050087500, telegram 00304 of 1 January 1915, sheets 2 and 3",
+        "transcription": "dudout/00304/transcription.txt",
+        "decryption": "dudout/00304/decryption.txt",
+        "reading": "dudout/00304/reading.md",
+        "translation": "dudout/00304/translation.md",
+        "language": "en",
+        "state": "read in part",
+        "summary": "The oldest telegram in this key found so far (1 Jan 1915, Tokyo, in Tōyama's name, via 'Chu'): her mother and sister are forcing her to marry one whom she does not like; she asked for help, so the sender asks 'him' to plan with her to take her to Japan; 'See him now, for I want you to cable me result of the meeting.' Sheet 1, in Chinese, is in targets/laisaosang1915.",
+        "read_share": 0.208,
+        "reading_review": {
+          "grade": "B",
+          "by": "Brice Dudout",
+          "reader_kind": "person",
+          "independent": false,
+          "date": "2026-11-29",
+          "note": "Sheet 2 checked on blind plate 139 (6 letters, one framed per question, same-hand options with no value shown, rule hashed before the vignettes, 3/3 hidden controls); sheet 3 letters re-read on the image (15 Oct 2026) with the variants shown without the sense; plates 146, 146b, 146c (2/3 each) not integrated. Coherent English sentences, raw (unspaced ten-letter groups) and divided in the reading; 12 probable words and 3 unread passages: grade B. Plates built and scored by Claude Opus 5.5 agents; the reader is the contributor, not independent. lecture lettre par lettre, Brice Dudout, planche 139 (rosamonde-f2)."
+        },
+        "note": "30 Nov 2026, sure cipher words only: 5 of 24 (0.208); probable words, supplied letters (including the q these forms write for p) and unread passages are holes. 16 of 220 letters differ from the key output, 8 of them look-alikes (3.6%, just over the 3% limit); sheet 1, in another system, confirms the sense. Read in part proposed; see NOTES.md."
       }
     ]
   }

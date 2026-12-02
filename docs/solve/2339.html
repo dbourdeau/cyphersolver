@@ -12,7 +12,7 @@
 <meta property="og:title" content="No. 2339: Copy of a cipher letter of Cardinal Alessandro Farnese (to Pier Luigi Farnese), intercepted, August 1547: a full page of figures, bare">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="description" content="An intercepted Farnese cipher of the weeks before Pier Luigi&#x27;s murder (Sept 1547), unread; a Farnese family key of 1541-42 is already worked in this repo (targets/vatican5), and the glossed Amanio and French-ambassador copies in the same gathering show the chancery was reading Farnese traffic. An unread cipher of [Aug 1547] (filed with letters of 3-23 Aug 1547), with instructions for an AI agent.">
-<link rel="stylesheet" href="style.css?v=18ff2458">
+<link rel="stylesheet" href="style.css?v=18cbf6a4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -99,15 +99,16 @@ WHAT IS KNOWN
   Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze), not online; DECODE's ASFi "Governo Mediceo - cifre" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo and Lasry not searched in this run.
   Check first: Transcribe; test against the vatican5 Farnese key family; read cc. 70-71 and 76-79 to see which systems the chancery had broken.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/farnese1547/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/vatican5/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/vatican5/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/farnese1547/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/vatican5/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/farnese1547/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -148,7 +149,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/vatican5/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/farnese1547/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2339&amp;target=catalogue+2339
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -169,7 +170,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> Bare (checked at 2000 px). Its neighbours are glossed: c. 70 (Valerio Amanio to Pier Luigi Farnese, Venice) has its decipherment at c. 71 ("Deciferato di M. Valerio"), and c. 76 (copy of a chapter of the French ambassador's letter, Rome 10 Aug 1547) has its decipherment at c. 79 (same heading); c. 78 has none (c. 80 is an unrelated letter).</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze), not online; DECODE's ASFi "Governo Mediceo - cifre" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo and Lasry not searched in this run..</p>
 <p><b>Check first.</b> Transcribe; test against the vatican5 Farnese key family; read cc. 70-71 and 76-79 to see which systems the chancery had broken.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/vatican5/NOTES.md" rel="noopener">targets/vatican5/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/vatican5" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/farnese1547/NOTES.md" rel="noopener">targets/farnese1547/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/farnese1547" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/vatican5/NOTES.md" rel="noopener">targets/vatican5/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/vatican5" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -192,7 +193,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=2f7f1954"></script>
-<script src="site.js?v=18ff2458"></script>
+<script src="catalogue-data.js?v=a80ca47e"></script>
+<script src="site.js?v=18cbf6a4"></script>
 </body>
 </html>

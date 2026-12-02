@@ -162,7 +162,8 @@ issue and are not copied here. The comparison below was made token by token and 
   reading is the same word for word except for the points below.
 - **Open point, 107.** He reads "Duca di Modena?"; this target reads Gran Duca (Tuscany). The letter says the prince's
   border is no more than twelve miles from Forlì, which fits the Tuscan Romagna and not Modena; that is a judgement from
-  the geography, not a source check, and 107 stays a value given by the sense.
+  the geography, not a source check, and 107 stays a value given by the sense. **Settled between the two readers
+  (24 Nov 2026):** see "After the issue was closed" below; Malcolm McBratney accepts the Grand Duke.
 - **Open point, confino / confine (reading 1.21, transcription 1.22).** He reports that the image shows 66 (ne) for the last
   group, giving confine; this transcription has 68 (no), confino, counted certain. Not checked on the image here.
 - Smaller differences: spiaggie against {spiagge}; stano glossed [stando]; 103 "Francia?" (open here).
@@ -181,6 +182,26 @@ issue and are not copied here. The comparison below was made token by token and 
 
 Recorded as a same-day independent corroboration of the key (one key, one entry): a `verification` credit in
 `profile.json`, "independent verification" in `outcome.verification`.
+
+### After the issue was closed (comments of 23 and 24 Nov 2026)
+
+[Contributors' reports, not checked here.] On issue #421 (https://github.com/dbourdeau/cyphersolver/issues/421):
+
+- **23 Nov 2026, Brice Dudout.** An article on this letter is online on his site *L'Europe chiffrée*
+  (https://bdudout.github.io/europe-chiffree/en/rome-1646.html; French
+  https://bdudout.github.io/europe-chiffree/fr/rome-1646.html). By his account it credits Malcolm McBratney in the
+  byline and in a section of its own, and states, from McBratney's own timestamps, that McBratney froze the key about
+  three hours before PR #403 (06:39 UTC against 09:54 UTC) while PR #403 was the first public announcement. On 107 he
+  gives the reasons for the Grand Duke of Tuscany: twelve miles from Forlì is the Tuscan Romagna (Castrocaro, Terra del
+  Sole), Modena lies beyond Bologna's territory; in spring 1646 Naples sends help "in socorso del {107}", and France and
+  Spain compete for the Grand Duke's neutrality just before the landing at Talamone (9-10 May). An inference from sense,
+  which his article marks as uncertain. He repeats the dot-doubling rule (already in "The cipher" above).
+- **24 Nov 2026, Malcolm McBratney.** Persuaded on 107: "I'm happy for the Grand Duke to stand." His own write-up for
+  general readers credits Brice Dudout first: https://mmcbratney.github.io/cipher-letters/ridolfi-1646.html.
+
+So the two independent readers now agree on 107 = Gran Duca. The value is still given by the sense (no nomenclator
+of Ridolfi is known), so it stays among the 21 values given by the sense; no count changes. The articles were not read
+here, and the timeline statement in Dudout's article rests on McBratney's own clocks, as above.
 
 ## Decrypt audit, 16 Nov 2026
 

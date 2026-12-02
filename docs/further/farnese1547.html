@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
 <title>A letter from Rome on the French ambassador’s advice, 10 August 1547 — read it further</title>
-<meta name="description" content="A cipher read in part (79.0%), with its open gaps and instructions for an AI agent to take it further.">
-<link rel="stylesheet" href="style.css?v=18ff2458">
+<meta name="description" content="A cipher read in part (70.1%), with its open gaps and instructions for an AI agent to take it further.">
+<link rel="stylesheet" href="style.css?v=18cbf6a4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -42,15 +42,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 79.0% · key from adjacent plaintext &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 70.1% · key from adjacent plaintext &middot; partial</p>
   <h1>A letter from Rome on the French ambassador&rsquo;s advice, 10 August 1547</h1>
   <p class="sub">A cipher copy of a chapter of a letter from Rome on the French ambassador&rsquo;s advice, with its decipherment of the time beside it: Brice Dudout rebuilt the key from it, partial on a held-out test, so 192 of 243 words read by the key alone. The content is known from the decipherment; the Farnese letter in the same gathering is not read.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1547</dd>
-    <dt>Read now</dt><dd>79.0% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>70.1% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="farnese1547.html">farnese1547.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/farnese1547" rel="noopener">targets/farnese1547</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap w">code groups open</span><span class="gap">no key known</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap w">code groups open ×2</span><span class="gap">no key known</span></dd>
   </dl>
 </section>
 
@@ -69,18 +69,21 @@ THE READING
   Write-up:   https://dbourdeau.github.io/cyphersolver/farnese1547.html (read it first: how the text was read, the key, the reading)
   Date:       1547
   Outcome:    key from adjacent plaintext · partial
-  Read now:   79.0% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   70.1% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/farnese1547 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [open-codes: doable now] c. 76r: 51 of 243 words restored from c. 79r (nomenclature codes for Ambasciatore, Francia, Inghilterra, and rare homophones unseen in L01-L13) - blocker: open-codes; the text reads and is known from c. 79r, the codes can be filled from the restored words
-  2. [no-key-material: needs a new source] c. 78r (catalogue 2339), the Farnese letter: not read - blocker: no-key-material; Klee and Meister 1906 nos. 1-2 negative, the c. 76r key is only partial and was not applied (protocol), no decipherment in the gathering
+  1. [open-codes: doable now] **c. 76r: 51 of 243 words restored from `c. 79r` under frozen `key_76r.tsv`** - blocker: open-codes; `key_76r.tsv` is kept frozen at its pre-registered measurement, while `key_mdp384_witness.tsv` accounts for the previously missing `L14-L18` nomenclators (`55̄=Francia`, `53̄=Italia`, `58̄=Inghilterra`, `9^3=Ambasciatore`, `2^7=più`, `2^4=detto`).
+  2. [open-codes: doable now] **c. 78r (catalogue 2339): 37 open hapax codes and contextual hypotheses (`[76]`, `[47]`, `[84]`, `[65]`, `[61]`, `[18]`, `[87]`, standalone `[55]`, `[80]`, `[?Svizzeri]`, `[?principe]`, `[?ancora]`, `[?Ambasciatore]`, `[?il]`, etc.)** - blocker: open-codes; unattested in the three online bilingual witnesses, and the archival Medici cipher books (ASF *Cifrari II serie*, 1536–1573) are not digitized online.
+  3. [no-key-material: needs a new source] **c. 78r (catalogue 2339): 70 words affected by target-only homophones (`20=i`, `55=p`, `36=pe`), model-settled `L10 [ferrara]`, `L13` extra `6=e`, scribal slips, and disputed `L15-L17` figures** - blocker: no-key-material; all 70 words are bracketed as holes in `reading_78r.md` pending additional bilingual leaves in MdP 384 or a human palaeographer's check on the scan.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
-  [x] siblings: cc. 70-80 of the filza opened; c. 70 (Amanio) is another system (bigrams 21-39) with its decipherment at c. 71; c. 79r identified as the decipherment of c. 76r
-  [x] clear-pages: c. 79r (same heading as c. 76r) transcribed and aligned; it is the decipherment of the time
-  [x] known-keys: Klee (targets/vatican5) and Meister 1906 nos. 1 and 2 (targets/farnese1541) tried on c. 78r, negative
-  [x] print: Della Casa-Farnese correspondence ed. Comelli 2022 vol. II searched in full text (Daniel's vetting, 6 Nov 2026); DECODE, Cryptiana, Lasry: nothing
+  [x] siblings: `c. 76r/79r`, `c. 77r` (`transcription_77r.txt`, `cleartext_77r.txt`), and `c. 147r/148r` (`transcription_147r.txt`, `cleartext_148r.txt`) transcribed and aligned in `witness_alignment.tsv` to build `key_mdp384_witness.tsv`; `c. 70r/71r` (Amanio) ruled out as a separate system.
+  [x] clear-pages: `c. 79r`, `c. 77r` clear, `c. 148r` clear, and all three inline clear Italian phrases on `c. 78r` (`L09`, `L23`, `L24`) transcribed and checked; `c. 78v` verified blank.
+  [x] known-keys: Klee (`targets/vatican5`), Meister 1906 tables II.1–II.2 (`targets/farnese1541`), Amanio (`c. 70r`), and an exploratory check of 23 digitized Meister Chigi M II 49 key tables tested negative on `c. 78r`.
+  [x] print: Comelli (2022) vol. II checked in full text (corroborates four historical threads, no edition of `c. 78r`); ASFi inventory III p. 103, Affò, Odorici, Ronchini, DECODE, Cryptiana, and Lasry negative.
+  [x] key-rebuild: 69-entry strictly witness-attested `key_mdp384_witness.tsv` applied mechanically to `c. 78r` without modifying frozen `key_76r.tsv`; blind simulated annealing (`mcmc_solver.py`) also recovered real Italian independently.
+  [x] retry: pre-PR adversarial model checks (`independent_check/VALIDATION.md`, `replay.py`) and maintainer review fixes applied (`L10 [ferrara]` bracketed -&gt; `251/358 = 0.701`, witness leaves and scripts packaged).
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -120,8 +123,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap w">code groups open</span> c. 76r: 51 of 243 words restored from c. 79r (nomenclature codes for Ambasciatore, Francia, Inghilterra, and rare homophones unseen in L01-L13) - blocker: open-codes; the text reads and is known from c. 79r, the codes can be filled from the restored words</li><li><span class="gap">no key known</span> c. 78r (catalogue 2339), the Farnese letter: not read - blocker: no-key-material; Klee and Meister 1906 nos. 1-2 negative, the c. 76r key is only partial and was not applied (protocol), no decipherment in the gathering</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> cc. 70-80 of the filza opened; c. 70 (Amanio) is another system (bigrams 21-39) with its decipherment at c. 71; c. 79r identified as the decipherment of c. 76r</li><li>&#9745; <b>clear-pages</b> c. 79r (same heading as c. 76r) transcribed and aligned; it is the decipherment of the time</li><li>&#9745; <b>known-keys</b> Klee (targets/vatican5) and Meister 1906 nos. 1 and 2 (targets/farnese1541) tried on c. 78r, negative</li><li>&#9745; <b>print</b> Della Casa-Farnese correspondence ed. Comelli 2022 vol. II searched in full text (Daniel's vetting, 6 Nov 2026); DECODE, Cryptiana, Lasry: nothing</li></ul>
+<ul class="gaplist"><li><span class="gap w">code groups open</span> **c. 76r: 51 of 243 words restored from `c. 79r` under frozen `key_76r.tsv`** - blocker: open-codes; `key_76r.tsv` is kept frozen at its pre-registered measurement, while `key_mdp384_witness.tsv` accounts for the previously missing `L14-L18` nomenclators (`55̄=Francia`, `53̄=Italia`, `58̄=Inghilterra`, `9^3=Ambasciatore`, `2^7=più`, `2^4=detto`).</li><li><span class="gap w">code groups open</span> **c. 78r (catalogue 2339): 37 open hapax codes and contextual hypotheses (`[76]`, `[47]`, `[84]`, `[65]`, `[61]`, `[18]`, `[87]`, standalone `[55]`, `[80]`, `[?Svizzeri]`, `[?principe]`, `[?ancora]`, `[?Ambasciatore]`, `[?il]`, etc.)** - blocker: open-codes; unattested in the three online bilingual witnesses, and the archival Medici cipher books (ASF *Cifrari II serie*, 1536–1573) are not digitized online.</li><li><span class="gap">no key known</span> **c. 78r (catalogue 2339): 70 words affected by target-only homophones (`20=i`, `55=p`, `36=pe`), model-settled `L10 [ferrara]`, `L13` extra `6=e`, scribal slips, and disputed `L15-L17` figures** - blocker: no-key-material; all 70 words are bracketed as holes in `reading_78r.md` pending additional bilingual leaves in MdP 384 or a human palaeographer's check on the scan.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> `c. 76r/79r`, `c. 77r` (`transcription_77r.txt`, `cleartext_77r.txt`), and `c. 147r/148r` (`transcription_147r.txt`, `cleartext_148r.txt`) transcribed and aligned in `witness_alignment.tsv` to build `key_mdp384_witness.tsv`; `c. 70r/71r` (Amanio) ruled out as a separate system.</li><li>&#9745; <b>clear-pages</b> `c. 79r`, `c. 77r` clear, `c. 148r` clear, and all three inline clear Italian phrases on `c. 78r` (`L09`, `L23`, `L24`) transcribed and checked; `c. 78v` verified blank.</li><li>&#9745; <b>known-keys</b> Klee (`targets/vatican5`), Meister 1906 tables II.1–II.2 (`targets/farnese1541`), Amanio (`c. 70r`), and an exploratory check of 23 digitized Meister Chigi M II 49 key tables tested negative on `c. 78r`.</li><li>&#9745; <b>print</b> Comelli (2022) vol. II checked in full text (corroborates four historical threads, no edition of `c. 78r`); ASFi inventory III p. 103, Affò, Odorici, Ronchini, DECODE, Cryptiana, and Lasry negative.</li><li>&#9745; <b>key-rebuild</b> 69-entry strictly witness-attested `key_mdp384_witness.tsv` applied mechanically to `c. 78r` without modifying frozen `key_76r.tsv`; blind simulated annealing (`mcmc_solver.py`) also recovered real Italian independently.</li><li>&#9745; <b>retry</b> pre-PR adversarial model checks (`independent_check/VALIDATION.md`, `replay.py`) and maintainer review fixes applied (`L10 [ferrara]` bracketed -&gt; `251/358 = 0.701`, witness leaves and scripts packaged).</li></ul>
 
 
 <h2>Send a result</h2>
@@ -134,6 +137,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="further/farnese1547.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=18ff2458"></script>
+<script src="site.js?v=18cbf6a4"></script>
 </body>
 </html>

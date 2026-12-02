@@ -206,7 +206,8 @@
       "note": {"type": "string", "description": "What exactly, in a few words: 'GL.htm §2 key', 'Rommel 1846 key', 'PR #24'."},
       "date": {"type": "string", "description": "When: YYYY, YYYY-MM or YYYY-MM-DD."},
       "source": {"type": "string", "description": "A URL or citation for the contribution (a PR, an issue, a publication, an email)."},
-      "published": {"type": "boolean", "description": "False for a private or unpublished result (shown only as 'unpublished')."}}}},
+      "published": {"type": "boolean", "description": "False for a private or unpublished result (shown only as 'unpublished')."},
+      "covers": {"type": "string", "description": "The document this credit covers when it is not the whole target, in a few words ('the 13 Oct 1798 letter'); the page shows it after the role ('solution for the 13 Oct 1798 letter')."}}}},
     "human_check": {
           "type": "object",
           "required": ["date", "by", "passage", "result"],

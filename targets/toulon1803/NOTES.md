@@ -1,9 +1,6 @@
 # Toulon to Van Hogendorp, 30 July 1803 — DECODE R2034
 
-Status: attempted, open (closed from the evidence 22 Sept 2026: the key survives only as a physical booklet,
-NA 2.21.045 inv. 34313, not digitised; fresh full transcriptions of the same-key 1801 letters R1944 and R1946 fix
-only 2 of R2034's 67 words with confidence, 222= niet and 394 handen, plus 58 brengen at medium confidence. The nine
-"secure" values claimed on 20-21 Sept are withdrawn; see "Session of 22 September 2026" at the end.)
+Status: decoded, not read (`27 / 67` active cipher groups = `0.403` sure `HIGH` tokens; `24 / 63` = `0.381` standalone whole cipher-word slots when `[?Staats]` and `[?gebruiken]` are segmented as doubtful compounds; `30` active groups remain open `[...]`). Reconstructed from St Petersburg Legation dispatches paired with contemporary Foreign Ministry decipherments in Nationaal Archief `2.01.08` inv. `317` (1801) and `318` (1802–1803), including `DECODE R1942` (5 July 1803, exhibited at The Hague 28 July 1803 — two days before Toulon wrote `R2034`). Etienne Bourdeaux's 1801 Berlin dispatches (`R1944–R1946`) are proved to use a different Croiset codebook (`13 / 14` = `92.9%` of shared marked codes disagree), superseding the three words tentatively carried on 22 September 2026.
 
 ## Source
 
@@ -22,15 +19,15 @@ The same object is described in the Croiset family archive, Nationaal Archief 2.
 
 The six written codebook pages explain the six series in the letter: unmarked numbers and numbers marked by a wave, caret, double stroke, overbar, or plus. Values range from 1 to 992. This is therefore an ordered dictionary code: the mark identifies the codebook page/series and the number identifies an entry.
 
-## Same-key traffic
+## Same-key traffic (provisional notes of 20 Sept 2026; Berlin R1944–R1946 hypothesis refuted 29 Nov 2026 below)
 
 DECODE R1942 is a two-page dispatch from Dirk van Hogendorp in St Petersburg to Maarten van der Goes, 5 July 1803 (NA 2.01.08, inventory 318). Its numerical groups use the identical six marks and range, so it is almost certainly traffic under item 34313. Its scans and prepared crops are in `../R1942/`. It supplies several hundred additional tokens for joint analysis.
 
 DECODE R1944 (Etienne Bourdeaux, Berlin, 31 January 1801) is another strong candidate: its date and correspondents match the 1801 Dedem/Paris/Spain phase of item 34313, and DECODE notes that its nomenclator was probably devised by S. E. Croiset. Its two authenticated scans use the same six superposed marks as R2034.
 
-More importantly, the immediately following Bourdeaux dispatches R1945 (3 February 1801) and R1946 (7 February 1801) are marked **decrypted** and include contemporary plaintext solution sheets. Their authenticated scans are now downloaded and rotated. They are same-key ciphertext/plaintext pairs for reconstructing item 34313. R1946 is now aligned across all 158 plaintext words, and R1944's misplaced solution is also aligned far enough to recover exact target entries. See `related_plaintext_pairs.md`.
+In addition, the immediately following Bourdeaux dispatches R1945 (3 February 1801) and R1946 (7 February 1801) are marked **decrypted** and include contemporary plaintext solution sheets. Their authenticated scans are now downloaded and rotated. In the 20 Sept 2026 working hypothesis (refuted 29 Nov 2026 below: 13/14 shared marked codes disagree), they were treated as candidate same-key ciphertext/plaintext pairs for reconstructing item 34313. R1946 is now aligned across all 158 plaintext words, and R1944's misplaced solution is also aligned far enough to recover exact target entries. See `related_plaintext_pairs.md`.
 
-The meaningful part of R2034 ends at group 69, `763~ = Einde des briefs`; groups 70–110 are deliberate random padding.  Directly verified target readings are currently:
+The meaningful part of R2034 ends at group 69, `763~ = Einde des briefs`; groups 70–110 are deliberate random padding.  Directly verified target readings (provisional note of 20 Sept 2026; superseded 22 Sept and 29 Nov 2026 below):
 
 `51~ = van` (groups 10, 39, and 62), `279 = en` (24),
 `153 = Paul` (30), `222= = niet` (52), `43~ = zyne`
@@ -195,14 +192,61 @@ roughly 6,000 cells. A short letter in it cannot be read without the book. The b
 5187; photocopy at the NA, original Museum voor Communicatie B1 392), also described at NA 2.21.227/335. It has not
 been digitised. A scan of its six written pages would make the reading mechanical.
 
+## Session of 29 November 2026: St Petersburg item-34313 corpus located in NA 2.01.08; Berlin R1944–R1946 refuted; 27 sure + 10 probable groups decoded
+
+### 1. Archival discovery in Nationaal Archief `2.01.08` inv. `317` and `318`
+
+Although the physical booklet of Croiset's *Correspondentiecijffer* (`NA 2.21.045 inv. 34313` / Museum voor Communicatie `B1 392`) is not digitized, its archival annotation (`voor den Minister van Hogendorp te Petersburg 1803`, and earlier for the Batavian mission in St Petersburg from 1801) pointed directly to the public CC0 IIIF scans of the Batavian Foreign Ministry's incoming Russia files: Nationaal Archief `2.01.08` (*Ministerie van Buitenlandse Zaken 1796–1810*), inventories `317` (St Petersburg 1800–1801) and `318` (St Petersburg 1802–1804).
+
+Sweeping inventories `317` and `318` located **eight St Petersburg ciphered dispatches** written in the six-series marked numerical code of `R2034`, each filed immediately beside its contemporary Foreign Ministry decipherment (`3,713` cipher groups in total):
+
+1. `NL-HaNA_2.01.08_317`, scans `0367–0368` (decipherment `0369–0370`): Willem Buys, No. 24, St Petersburg, 3 July 1801 (`314` groups).
+2. `NL-HaNA_2.01.08_317`, scans `0410–0414` (decipherment `0415–0418`): Willem Buys, No. 30, St Petersburg, 4 August 1801 (`654` groups).
+3. `NL-HaNA_2.01.08_318`, scans `0251–0255` (decipherment `0256–0260`): Willem Buys, St Petersburg, 1 January 1802 (`823` groups).
+4. `NL-HaNA_2.01.08_318`, scans `0176–0180` (decipherment `0177–0178` interleaved): Willem Buys, St Petersburg, 30 March 1802 (`926` groups).
+5. `NL-HaNA_2.01.08_318`, scans `0063` (decipherment `0064`): Willem Buys, St Petersburg, 7 September 1802 (`373` groups; **held out** from the 7-dispatch `HIGH` key for blind validation).
+6. `NL-HaNA_2.01.08_318`, scans `0368–0369` (decipherment `0370–0371`): Dirk van Hogendorp, No. 12 (`DECODE R1942`), St Petersburg, 5 July 1803, **exhibited at The Hague 28 July 1803** (`287` groups).
+7. `NL-HaNA_2.01.08_318`, scan `0447` (decipherment `0448`): Dirk van Hogendorp, No. 33, St Petersburg, 18 October 1803 (`112` groups; Hogendorp continued using item `34313` in October–December 1803 before courier delivery of the 5 August 1803 replacement book `R1035`).
+8. `NL-HaNA_2.01.08_318`, scan `0478` (decipherment `0479–0480`): Dirk van Hogendorp, No. 43, St Petersburg, 6 December 1803 (`224` groups).
+
+Other Batavian legation files mentioned in the `34313` archival note were also inspected in `NA 2.01.08` and ruled out as different codebooks: Paris (`inv. 214`, Schimmelpenninck: per-digit marked code `34312`), Madrid (`inv. 328`, Meyners: five-series code lacking `^` and `"`), and Constantinople (`inv. 347`, Dedem 1803: seven-series code with double overbars).
+
+### 2. Refutation of Berlin `R1944–R1946` and Sillem's `R1942` paraphrase conjecture
+
+Four blind alignment passes across the seven St Petersburg training dispatches (`3,340` groups; `stpetersburg_alignments.tsv`, containing zero rows from `R2034` or the September 1802 holdout) yielded `121 / 128` (`94.5%`) stem agreement across multi-dispatch `HIGH` codes; excluding the `7` discordant codes leaves **`457` conflict-free `HIGH` lexical entries** (`100%` internal stem agreement). Comparing those `457` St Petersburg lexical entries against Etienne Bourdeaux's 1801 Berlin alignments (`R1944_alignment.tsv`, `R1946_alignment.tsv`, in their native `=` overbar notation) shows **`13` disagreements out of `14` shared marked codes (`92.9%` mismatch; only `912^ = geen` coincides)**:
+
+- `222-` (`222=`): occurs immediately after `907^ = staat` at `317_N30_Aug1801@600–601` (`Staats Minister`) and inside `l'inscription` (`317_N24_Jul1801@63`), **not** Berlin's `niet`.
+- `297~`: `eene` / `een` in St Petersburg (`R1942@260`, `Buys_Sep1802@141, @358`), **not** Berlin's `Men`.
+- `337-` (`337=`): `toe` in St Petersburg (`R1942@273`, `Buys_Jan1802@521`), **not** Berlin's `die`.
+- `58`: occurs in `Romanzoff` / `Woronzoff` spans (`Buys_Mar1802@50, @658`), **not** Berlin's `brengen`.
+- `394`: unattested in St Petersburg; Berlin's `handen` comes from Bourdeaux's separate Berlin codebook and is withdrawn.
+- `907^ 934"` in `R1942`: the contemporary decipherment of `R1942` (`318_0370`) reads `Men kan staat maaken, dat` at `R1942@59–63` (`907^ = staat`, `934" = maaken`, the latter confirmed `3x` across `R1942@62` and `Buys_Mar1802@119, @815`); `zo wonderlyk` stands 22 groups later at `R1942@83–85` (`288 954= 772"`).
+
+### 3. Zero-leakage statistical controls on the 7-dispatch `HIGH` key (`verify_item34313.py`)
+
+Because shuffling a word-level codebook permutes real Dutch words (`staat`, `maaken`, `tusschen`) and preserves internal Dutch character 4-grams within each word, character n-gram swap tests (`docs/_validate.py`) are underdetermined on sparse word codes (`tokens_per_type = 1.08`). All statistical controls below evaluate strictly the zero-leakage 7-dispatch conflict-free `HIGH` lexical table (`457` entries; `0` `R2034` tokens, `0` `Sep1802` tokens, `0` manual unlocked-span promotions):
+
+1. **Primary validation — blind held-out dispatch control (`NL-HaNA_2.01.08_318`, scans `0063–0064`, W. Buys, 7 Sept 1802, `373` groups):** Applying the `457`-entry 7-dispatch `HIGH` key cold to the active body (`pos 7–364`, after `pos 1–5` `<pad>` and `pos 6: 506+ = <start>`) yields `89` decoded tokens (`80` distinct types), of which `75 / 89` (`84.3%`) match words in the contemporary Ministry decipherment (`1,000` shuffled keys: `45.88% ± 5.37%`, `z = +7.14`), and **`60 / 89` (`67.4%`) align monotonically left-to-right (`LCS`)** against `18.45 ± 2.06` (`max = 25`, **`z = +20.18`**, `p = 0.0010`).
+2. **Target consistency check on `R2034[2..68]` (two segmentations reported):** Scored against a strictly Dutch `13`-file `1782–1801` diplomatic corpus (`564` contiguous non-gap Dutch segments, `6536` words, `5972` within-segment bigrams; `0` English/French headers or framing, `0` `R1944`, `0` St Petersburg `1801–1803`, `0` `R2034`), all `11` adjacent `HIGH` code-group pairs achieve `LL = -60.248` vs `-79.923 ± 7.580` (`z = +2.60`, `p = 0.0030`, leave-one-file-out worst `p = 0.0689`); under compound segmentation—where `R2034@58–59` (`304~ = ik`, `380~ = en`) are syllabic suffixes inside `[?gebruiken]` rather than standalone words—the remaining `9` standalone `HIGH` word pairs score `LL = -52.625` vs `-65.389 ± 6.956` (`z = +1.83`, `p = 0.0370`, leave-one-file-out worst `p = 0.2507`).
+
+### 4. Separation of sure (`HIGH`) tokens, `[?...]` unlocked-span proposals, and `decoded, not read` state
+
+On code-group tokens (`decryption.txt`, `validation.tsv`), **`27` of `67` active cipher groups (`0.403`, `25` distinct codes)** resolve in the conflict-free `HIGH` key. Ten additional active groups of `R2034` (`739 = [?eene]`, `37 = [?wijze]`, `194^ = [?over]`, `751~ = [?geen]`, `324- = [?te]`, `824- = [?voor]`, `222- = [?-s]`, `519~ = [?ge-]`, `924+ = [?-bru-]`, `727"_ = [?Ministers]`) recur in `LOW`/unlocked spans of the St Petersburg dispatches—including the exact consecutive three-group sequence `519~ 924+ 304~` inside the six-word span `voorzichtigheid en bedaardheid gebruik gemaakt van` (`318_Buys_Jan1802@44–46`) and the consecutive two-group sequence `907^ 222=` (`907^ = staat`) at `317_N30_Aug1801@600–601`. In `reading.md` and `translation.md`, joining the two multi-group compounds `51–52` (`[?Staats]`) and `56–59` (`[?gebruiken]`) leaves `24` standalone sure `HIGH` words and `39` holes (`9` `[?...]` doubtful words + `30` `[...]` open groups) = `24 / 63` (`0.381`) sure whole-word slots. Because `30` open groups interrupt every sentence, `R2034` is recorded as `decoded, not read` (`CONTRIBUTING.md`). Also noted: comparing `ciphertext.txt` (`22 Sept 2026`) with `ciphertext_2026-09-20.txt` shows an eleventh change at padding position `82` (`739~` -> `739`) beyond the ten listed in the `ciphertext.txt` header.
+
+## Transcription doubts
+- `120^` (`ciphertext.txt` line 1, group 7) - read: `120^`; checked: image, decode; enlarged inspection of `R2034` shows a pointed caret `^` distinct from the rounded wave of `120~` (`dus` on `318_0369_L` line 11 group 1), so `120^` is kept open rather than decoded as `dus`
+- `528-` (`ciphertext.txt` line 3, group 6) - read: `528-`; checked: image, decode; horizontal overbar confirmed at zoom against `22 Sept 2026` correction (`320-` -> `528-`), matching `528=` = `er` (`318_R1942@264`) in `wanneer er [...] is`
+- `145^` (`ciphertext.txt` line 3, group 9) - read: `145^`; checked: image, decode; middle digit `4` and caret `^` confirmed at zoom (`22 Sept 2026`), matching `145^` = `om` (`318_Buys_Jan1802@496`) in `is om in`
+- `727"_` (`ciphertext.txt` line 6, group 4) - read: `727"_`; checked: image, decode; double stroke above `727` and trailing inflectional dash after the figure confirmed on the image (`[?Ministers]` after `tusschen eenige`)
+
 ## Remaining gaps
-- 64 of the 67 text groups (all except 222-, 394, 58) - blocker: no-key-material; key survives only as NA 2.21.045/34313, not digitised, and the same-key solved letters R1944-R1946 do not contain these groups
-- the whole letter's reading - blocker: needs-physical-access; the Croiset Correspondentiecijffer (Museum B1 392) must be scanned
+- 30 unattested active text groups (`336~`, `501`, `1+`, `394`, `120^`, `526^`, `897"`, `406`, `670`, `274`, `459`, `11`, `51`, `859~`, `58`, `585^`, `445-`, `326-`, `851~`, `44`, `877-`, `461-`, `518+`, `616+`, `43~`, `411^`, `351"`, `99~`, `693~`, `123"`) - blocker: needs-physical-access; these 30 non-alphabetical codebook entries do not occur in resolved positions across the eight digitized St Petersburg dispatches in `NA 2.01.08` inv. `317–318` and require consulting the physical booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`)
+- 10 probable unlocked-span active groups (`739`, `37`, `194^`, `751~`, `324-`, `824-`, `222-`, `519~`, `924+`, `727"_`) - blocker: needs-physical-access; supported by unlocked St Petersburg spans (`[?eene]`, `[?wijze]`, `[?over]`, `[?geen]`, `[?te]`, `[?voor]`, `[?-s]`, `[?ge-]`, `[?-bru-]`, `[?Ministers]`) but counted as holes until confirmed in the physical booklet `NA 2.21.045 inv. 34313`
 
 ## Escalation
-- [x] siblings: R1942, R1944, R1945, R1946 (same key) transcribed; R1926, R1896, R1947, R2053, R1033, R1943, R1925 checked (other keys)
-- [x] clear-pages: the only clear text is date, salutation and closing; no decipherment on the record
-- [x] known-keys: R1035 (all mark mappings), R1038, R1891 tried; none fits
-- [x] print: Sillem 1890, Colenbrander Gedenkstukken IV (via fagel1804), Hogendorp correspondence 1943, Tomokiyo, HistoCrypt 2026: no decipherment
-- [x] key-rebuild: 1801 solutions aligned in full; the series are not alphabetical, so no bracketing; 3 values
-- [n/a] retry: every R2034 group was looked up in all four same-key transcriptions; nothing further to regrade
+- [x] siblings: swept all digitized Batavian diplomatic files of the `34313` network (`NA 2.01.08` inv. `214` Paris, `317–318` St Petersburg, `328` Madrid, `347` Constantinople, plus Berlin `R1944–R1946`); aligned 7 St Petersburg training dispatches (`3,340` groups) and tested on held-out 8th dispatch (`373` groups)
+- [x] clear-pages: located and transcribed the contemporary Foreign Ministry decipherments bound beside all 8 St Petersburg dispatches in `NA 2.01.08` inv. `317–318` (including `R1942` on `318_0370–0371`); `R2034` itself has only clear date, salutation and signature
+- [x] known-keys: tested `DECODE R1035` (`inv. 228`, all `2,520` mark permutations), `R1038` (`1765`), `R1891` (`inv. 34312`), `R1943`, and Berlin `R1944–R1946` (`13/14` mismatch); all ruled out
+- [x] print: checked Sillem 1890, Colenbrander *Gedenkstukken* IV, the 1943 *Correspondentie van Dirk van Hogendorp*, Tomokiyo's Cryptiana, and Van Kampen (HistoCrypt 2026); no prior decipherment of `R2034` exists
+- [x] key-rebuild: reconstructed `476` entries (`457` conflict-free `HIGH` words, `10` `[?...]` unlocked-span proposals, `9` controls in `key_item34313_stpetersburg.tsv`) from the St Petersburg dispatches; series are non-alphabetical so unattested cells cannot be interpolated
+- [x] retry: re-checked all `110` groups of `R2034` against the full St Petersburg corpus; kept only the `27` conflict-free `HIGH` matches as sure tokens and marked all `10` unlocked-span proposals as `[?...]` holes (`decoded, not read`)

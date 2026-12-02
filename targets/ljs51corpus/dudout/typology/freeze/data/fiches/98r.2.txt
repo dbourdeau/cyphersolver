@@ -1,0 +1,22 @@
+# UNITÉ 98r.2
+
+## Record chains_all.json : 98r.2
+- style: "rounded letter-like hooks: small circle (= alif), loop G (= kaf), bracket ⊐ (= ta'), U (= ha'), ha-with-loop (= 'ayn), angled hook with long tail (= ya'), sin-like w (= dal), dotted dal-stroke (= ra'), triangle-in-box (= ha'), 8-loop (= nun), I-bar (= zay), 3 (= waw), long bowl (= dhal); divider = dotted alif stroke; no red gloss"
+- red_gloss: false
+- technique_note: "98r l.1 (introduction): وارسل لي اضحية فكتبت اهنيه واذكرها ('he sent me a sacrificial animal, so I wrote congratulating him and mentioning it'); l.8-9: فحلها مع تكرر الكافات وقلة الالفاظ وغرابتها / وهي ملزومة الكاف ('he solved it despite the repetition of the kafs, the fewness of the words and their strangeness; and it is bound to kaf', i.e. the rhyme keeps kaf before the rawi: -kātih)."
+- notes: "Clean; a small stain under l.2 middle. Plaintext is a congratulation for the Feast of Sacrifice."
+- fit_check: "fits exactly: 76 signs = 76 letters; 16 groups = 16 words (3,4,4,2 / 6,4,5 / 5,6,(4 / 2),7,(3 / 2),4,4,(4 / 1),6). Read through: circle = ا (يعاد, بركاته, وزكا, دايما, عداك, وذكاته), loop G = ك (عليك, بركاته, وزكا, صنيعك, كزكاته x2, وذكرتني, عداك, كنحره, وذكاته), ⊐ = ت, U = ه, triangle-box = ح (نحرت, كنحره). One shape doubt: the fork-topped hook stands for س in بسمين and the similar hook for م in دايما and ي at the head of l.6 (not resolved; two or three look-alike shapes)."
+- answered: "yes"
+- plaintext.text: "عيد يعاد عليك من بركاته وزكا صنيعك دايما كزكاته / شرفتني وذكرتني بسمين نحرت عداك كنحره وذكاته"
+
+## Ligne keys_eye/REPORT.md
+| 98r.2 | 76 | 76 | 76 | 20 | 5 | 100.0% / 100.0% (71 occ.) | n/a | consistent: the two matching forked forms in بمسمن are the mīm of من and دايما. |
+
+## keys_eye/98r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 76
+- letters: 76
+- measures: {"signs_total": 76, "letters_total": 76, "aligned_pairs": 76, "shapes": 20, "singleton_shapes": 5, "repeated_occurrences": 71, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: the two matching forked forms in بمسمن are the mīm of من and دايما."
+- notes: "The gift word runs over the break from l.5 to l.6. Its second and fourth forms repeat the mīm in unambiguous neighboring words. Its third form is a singleton long horizontal with a triangular terminal, given sīn by context: بمسمن, “with a fattened [animal].” The yāʾ of عيد/شرفتني/وذكرتني is a different, branching loop. This corrects the record’s بسمين, which requires related signs to change letters."
+- fit_against_record_wording: "76 signs = 76 aligned letters, with بمسمن for recorded بسمين."

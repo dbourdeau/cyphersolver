@@ -946,6 +946,16 @@
    "technique": [
     "key matching"
    ]
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "exhaustive search"
+   ],
+   "what": "Harumi-Matsuba (issue #364, comment after close): 3 May 1940 (frames 1100-1105) tried with a candidate plaintext from teleprinter frame 1099 and a Codex transcription only; with his known-plaintext tool no key lengths stood out over 8-50; no key. His 4 June figures in the same comment: 925 of 928 letters make words, 0 of 1,000 random keys as good; blind Codex reading parts 1-4 96.8-98.9%, part 5 74.5-84.8% (his part 5 fixed letter shapes after the key was known).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -1047,7 +1057,7 @@
     "detail": "84 cipher frames; the project compared two of them (1114 and 0931) and has no human reader for the rest"
    },
    {
-    "item": "3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906): the contributor's sealed attempts found no key",
+    "item": "3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906): the contributor's sealed attempts found no key (3 May also tried by Harumi-Matsuba, 11 Nov 2026: no key lengths stood out)",
     "blocker": "no-key-material",
     "detail": "two attempts each with the clear copies as cribs missed; the other days of the reel are other keys and stay with catalogue 704"
    }

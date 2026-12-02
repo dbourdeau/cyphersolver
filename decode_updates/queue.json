@@ -7060,7 +7060,9 @@
   "toulon1803": {
    "writeup": "https://dbourdeau.github.io/cyphersolver/toulon1803.html",
    "key": {
-    "none": "the key is Croiset's physical Correspondentiecijffer, NA 2.21.045 inv. 34313 (original Museum voor Communicatie B1 392; also described at NA 2.21.227/335); not digitised"
+    "file": "targets/toulon1803/key_item34313_stpetersburg.tsv",
+    "lang": "NL",
+    "how": "partial, 457 entries, PR #1106: S. E. Croiset's Correspondentiecijffer rebuilt from St Petersburg dispatches of 1801-1803 and their Foreign Ministry decipherments (NA 2.01.08 inv. 317-318); the booklet itself (NA 2.21.045 inv. 34313, a photocopy; original Museum voor Communicatie B1 392; also described at NA 2.21.227/335) not digitised"
    },
    "cite": "none",
    "fields": {},
@@ -7070,7 +7072,7 @@
      "proposed": "Non-decrypted",
      "sent": false,
      "reading_not_needed": true,
-     "note": "Attempted, not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's 1799-1803 Batavian Correspondentiecijffer, the code of the decrypted 1801 Bourdeaux dispatches R1944-R1946 and of Hogendorp's R1942. 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. Same-key solutions fix 394 = handen, 58 = brengen, 222(overbar) = niet; the rest needs the key. Not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
+     "note": "Attempted; key recovered in part, text not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), the code of Hogendorp's R1942 and of the St Petersburg dispatches of 1801-1803 in NA 2.01.08 inv. 317-318, whose Foreign Ministry decipherments give 457 entries (PR #1106). 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. 27 of the 67 text groups decode (Rusland, Nieuw Cijffer, secuure ... te maaken, gelegenheid, Cijffer tusschen eenige); 30 occur in no deciphered dispatch. Not the code of the Berlin dispatches R1944-R1946 (the values handen, brengen, niet once taken from them are withdrawn); not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
      "transcription": [
       "targets/toulon1803/ciphertext.txt"
      ]
@@ -16288,7 +16290,7 @@
    }
   },
   "argumedo1921": {
-   "skip": "No DECODE record for CEHM-Carso DCXXI.3.244.1 or 3.250.2 (known.py on the DECODE harvest dumps, 25 Nov 2026: no hit for Argumedo or DCXXI); nothing on DECODE to correct. The contributed transcription is held until Brice Dudout agrees to its being sent."
+   "skip": "No DECODE record for CEHM-Carso DCXXI.3.244.1 or 3.250.2 (known.py on the DECODE harvest dumps, 25 Nov 2026: no hit for Argumedo or DCXXI); nothing on DECODE to correct. The contributed transcription is held until Brice Dudout agrees to its being sent. 1 Dec 2026: the period decipherment slips CEHM-Carso DCXXI.3.306.1 (images 0004-0006, found by Andrew Beling, issue #1035) are not on DECODE either; if records are made for the two letters, the slips are their contemporary decipherment on a separate folio."
   },
   "francia346b": {
    "writeup": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/francia346b/NOTES.md (notes only, no site page)",
@@ -16356,6 +16358,127 @@
   },
   "gonzaga1537": {
    "skip": "No DECODE record: live DECODE queries of 19 Nov 2026 (Federico, Ferrante, Mantova) and the catalogue 2162 vetting of 4 Nov 2026 found none for this Estense Campori letter. Key, transcription, re-check layer and reading are in targets/gonzaga1537/; nothing on DECODE to correct or add."
+  },
+  "tsnsj479": {
+   "skip": "Not a DECODE record: a Cairo Geniza fragment (Cambridge T-S NS J479) with no DECODE entry; nothing on DECODE to correct. A new DECODE record could be proposed later, after Alan Elbaum (who mapped the signs first) has been consulted."
+  },
+  "fenian1885letter2": {
+   "writeup": "https://dbourdeau.github.io/cyphersolver/fenian1885letter2.html",
+   "cite": "Malcolm McBratney, with AI agents (Claude), PR #997 (26-27 Nov 2026).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "The Catholic University of America, American Catholic History Research Center, Fenian Brotherhood Collection, 'Letter, no recipient and author given, June 24, 1885' (JSTOR community.38709311)",
+     "what": "Fenian 'Letter No. II', London, 24 June 1885, unnamed writer to an unnamed friend: English clear text with 13 groups of two-digit numbers (71 pairs) for names and key words; one shifted alphabet over 60-85 (A = 77, J = 60), key recovered here from the ciphertext (crib IRISH WORLD). 10 of 18 cipher words read as sure words; DEC (four times) not identified. No DECODE record found. Suggested as a new DECODE record; proposed status Partially decrypted.",
+     "transcription": [
+      "targets/fenian1885letter2/freeze/TRANSCRIPTION.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "vocbatavia": {
+   "writeup": "https://dbourdeau.github.io/cyphersolver/vocbatavia.html",
+   "cite": "Malcolm McBratney, with AI agents (Claude), PR #996 (26-27 Nov 2026); W. Ph. Coolhaas (ed.), Generale Missiven I (1960) p. 129 and II (1964) pp. 101, 194; P. A. Leupe (ed.), Reize van Maarten Gerritsz. Vries in 1643 (1858).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Nationaal Archief, The Hague, VOC 1.04.02 inv. 1080 scans 376, 380, 486; inv. 1079 scans 129, 133, 263",
+     "what": "Governor-General De Carpentier and Council, Batavia, to the Heren XVII, 25 Dec 1623 (with resolution of 2 Oct 1623): three cipher blocks (homophonic number cipher, Dutch) among clear text; inv. 1079 has the contemporary decipherment in the margin (Coolhaas GM I p. 129: 'de verklaring is in margine in patria bijgeschreven'). Key rebuilt from the 1634 glosses (targets/vocbatavia/key/KEY_v2.tsv); 53 of 54 cipher words read. No DECODE record found. Suggested as a new DECODE record; proposed status Decrypted.",
+     "transcription": [
+      "targets/vocbatavia/letters/1623_1634/T1623_transcription.txt"
+     ],
+     "sent": false
+    },
+    {
+     "shelfmark": "Nationaal Archief, The Hague, VOC 1.04.02 inv. 1108 scans 1154-1155; inv. 1111 scan 564",
+     "what": "Governor-General Brouwer and Council, Batavia, to the Heren XVII, 20 Feb 1634: 14 cipher passages (35 words, same number cipher), each glossed in the margin; the source of the key. Suggested as a new DECODE record (cipher with contemporary decipherment); proposed status Decrypted.",
+     "transcription": [
+      "targets/vocbatavia/letters/1623_1634/T1634_transcription.txt"
+     ],
+     "sent": false
+    },
+    {
+     "shelfmark": "Nationaal Archief, The Hague, VOC 1.04.02 inv. 1134 scans 583 (no gloss) and 617 (interlinear decipherment); body cipher on scans 570 and 605",
+     "what": "Van Diemen and Council, Batavia, to the Heren XVII, 9 Sep 1640 (sent by the English ship Caesar, Coolhaas GM II p. 101): a cipher postscript in the number cipher (9 of 11 words deciphered with KEY_v2) and 16 words of a second, mixed letter cipher, not read. Suggested as a new DECODE record; proposed status Partially decrypted.",
+     "transcription": [
+      "targets/vocbatavia/letters/1640/transcriptions/T1640_transcription.txt"
+     ],
+     "sent": false
+    },
+    {
+     "shelfmark": "Nationaal Archief, The Hague, VOC 1.04.02 inv. 1141 scans 897-908 (copy 2, cipher on 901, 902, 905, 906) and 881-893 (copy 1, interlinear decipherment on 886, 890)",
+     "what": "Van Diemen and Council, Batavia, to the Heren XVII, 23 Jan 1643 (by the English ship Ulysses, Coolhaas GM II p. 194): number cipher and a mixed letter cipher with Roman-numeral code words (XXI silver, IV gold); page 905 is the plan of the Vries voyage to Tartary, printed with its meaning by Leupe 1858. 11 of 55 cipher words read as sure words; the rest rests on the copy-1 gloss. Suggested as a new DECODE record; proposed status Partially decrypted.",
+     "transcription": [
+      "targets/vocbatavia/letters/1643/T1643_transcription.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "ptr4715": {
+   "writeup": null,
+   "cite": "G. A. Bergenroth (ed.), Calendar of State Papers, Spain, vol. 2 (1866), no. 165, pp. 208 ff.; Letters and Papers, Henry VIII, vol. 1 (2nd ed.); Satoshi Tomokiyo, cryptiana code/unsolved.htm (2023 note) and code/henryvii.htm. Identified here 30 Nov 2026 (targets/ptr4715/NOTES.md).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Archivo General de Simancas, Patronato Real, LEG,54,DOC.13 (PARES 2208053; Paz, Catálogo V, 1912, no. 4715)",
+     "what": "John Stile, English ambassador in Spain, to Henry VIII, 21 March 1514: two folio leaves in an English simple-substitution cipher (one sign per letter, words separated), English endorsement, poor condition. Deciphered and printed in English by Bergenroth, CSP Spain ii no. 165 (from this original, ref. 'S. E. Pat. Re. T. c. I. L. 5. f. 18'). No DECODE record found (searched PTR,LEG,54, Stile, Paz 4715). Suggested as a new DECODE record; proposed status Decrypted (printed decipherment).",
+     "transcription": [],
+     "sent": false
+    }
+   ]
+  },
+  "nucci1549": {
+   "skip": "No DECODE record for ASF Mediceo del Principato 394 A, 395, 401, 413 or 427 (lead 2325 vetting of 6 Nov 2026: known.py on the filze, carte and correspondent finds none; DECODE's ASFi Governo Mediceo cipher volumes R5687-R7459 are 17th-18th c.); nothing on DECODE to correct. A new record for the Nucci letters could be proposed once DECODE takes submissions."
+  },
+  "dudout_dorffler1773": {
+   "writeup": null,
+   "key": {
+    "none": "key record proposed below; the key itself is Mike German's transcription, cited, not copied here"
+   },
+   "cite": "Mike German (Steps Ventures), transcription of the original key, https://github.com/steps-re/dorffler-cipher (data/key_original.json), reported in dbourdeau/cyphersolver PR #742, 24 Nov 2026; research/dudout_dorffler1773/ (Brice Dudout's TABLE-C04 and Mike German's german2026 test)",
+   "fields": {},
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Riksarkivet, Stockholm, Chifferklaver vol. 3, III:20",
+     "what": "Key: \"Clavis Positiva et Resolutiva mit Resident Dörfler\", the original key of the Swedish resident Dörffler's despatches from Warsaw (Riksarkivet, Diplomatica Polonica 19/100-103; catalogue 1772 and 1773 here). Numeric nomenclator: nulls 1-13, 155 and 349 upward (so 10 is a null, not e), letters, syllables and words. Found and transcribed by Mike German (steps-re/dorffler-cipher, data/key_original.json; issue/PR #742, 24 Nov 2026). By his figures it scores 75.8% of the clerk's letters on the held-out half of 19/100-103 against 73.9% for TABLE-C04 + fills (shuffled 14%); his figures, not rerun here. No Dörffler key or letter is on DECODE (checked 2 Nov 2026). Suggested as a new DECODE key record, linked to the 19/100-103 ciphertexts if those are added. Image rights stay with Riksarkivet.",
+     "sent": false
+    }
+   ]
+  },
+  "R1942": {
+   "writeup": "https://dbourdeau.github.io/cyphersolver/r1942.html",
+   "key": {
+    "file": "targets/toulon1803/key_item34313_stpetersburg.tsv",
+    "lang": "NL",
+    "how": "S. E. Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), entries rebuilt from St Petersburg dispatches of 1801-1803 and their Foreign Ministry decipherments (NA 2.01.08 inv. 317-318), PR #1106"
+   },
+   "cite": "Nationaal Archief 2.01.08 inv. 318, scans 0370-0371: the Foreign Ministry's decipherment of the time (exhibited 28 July 1803)",
+   "fields": {},
+   "records": {
+    "R1942": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "The Foreign Ministry's decipherment of the time is bound after the cipher in the same volume (NA 2.01.08 inv. 318, scans 0370-0371, exhibited 28 July 1803); transcribed and aligned with all 287 groups (group 12 'hier', missing from the clerk's copy, restored). The code is Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), not the 1803 codebook R1035.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R1942.txt"
+      }
+     ],
+     "sent": false
+    }
+   }
+  },
+  "montcalm1758c": {
+   "skip": "No DECODE record: ANOM COL F3 15 f.194 (Montcalm to the Marine minister, Carillon, 1 Sep 1758) is not on DECODE (known.py on 'COL F3 15' and 'Montcalm', 1 Dec 2026: no DECODE hit; a grep of the local DECODE harvest research/catalogue_harvest/decode for Montcalm and Carillon finds nothing); DECODE itself was not searched again. Nothing to correct. If a record is made, the transcription (targets/montcalm1758c/cipher.txt) and the period decipherment (gloss.txt) could go with it, status Decrypted (read at the time), with Brice Dudout's agreement."
+  },
+  "wellington1922b": {
+   "skip": "No DECODE record for CEHM-Carso DCXXI.6.624.1, DCXXI.7.647.1 or DCXXI.7.657.2 (known.py on the DECODE harvest dumps, 1 Dec 2026: no hit for these shelfmarks, record 91779 or Wellington of 1922); nothing on DECODE to correct or add."
+  },
+  "vaudreuil1760b": {
+   "skip": "Not on DECODE: no record for this despatch (ANOM COL F3 16 ff.115-119; lead 1208 vetting, decode_search 'Vaudreuil' and 'Moreau', 14 Nov 2026: 0 records); nothing to correct or transcribe for DECODE. Transcription, gloss and table test are in targets/vaudreuil1760b/ (Brice Dudout)."
   }
  }
 }

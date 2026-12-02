@@ -5,7 +5,7 @@ available resolution (2000 px, the IIIF maximum) and checked by script as descri
 checked the text. An independent AI language-model agent checked the work (`VERIFY.md`); the fixes made after that
 check are listed at the end of this file.
 
-Status: in progress (not yet written up). Next step (24 Nov 2026 review): transcribe 451 c. 25v (about 19 lines, ASF PAD online), write Dudout's six readings into c. 315, parse the decoded runs, then recount. Read in part, 6 Nov 2026: 443 c. 315 and 451 c. 25r are read in part; the
+Status: in progress (not yet written up). Next step (24 Nov 2026 review): transcribe 451 c. 25v (about 19 lines, ASF PAD online), parse the decoded runs, then recount (Dudout's six readings of c. 315 were applied on 1 Dec 2026). Read in part, 6 Nov 2026: 443 c. 315 and 451 c. 25r are read in part; the
 2 Feb letter (443 cc. 316v, 318r) is a transcription job covered by its contemporary decipherment and served as key
 source and held-out test; 451 c. 25v is not transcribed. No site page or README row; escalation steps remain open
 (see Remaining gaps and Escalation).
@@ -18,8 +18,9 @@ The cipher is a two-digit homophonic substitution with 0 as a null/separator and
 (318r): 22 of 24 words agree with c. 317 (graded by hand, spelling apart), and 89 of 98 letters (90.8%) by script
 against a shuffled-key baseline of 49.9% (max 69.4% in 1,000 shuffles). The test is small and has limits (below).
 The same key reads both bare pieces in part:
-**443 c. 315r-v (1 Feb): read in part. 159 of 187 words (85.0%) verbatim from the signs; 2 with a marked repair,
-11 context fills of holes (counted as guesses), 1 with a hole inside, 14 decoded but not parsed; 10 holes.**
+**443 c. 315r-v (1 Feb): read in part. 165 of 189 words (87.3%) verbatim from the signs; 4 with a marked repair,
+11 context fills of holes (counted as guesses), 0 with a hole inside, 9 decoded but not parsed; 4 holes** (since
+1 Dec 2026, with Brice Dudout's six readings; 159 of 187, 85.0%, before).
 **451 c. 25r (3 Jan): read in part. 92 of 129 words (71.3%) verbatim; 1 marked repair, 5 context fills, 1 with a
 hole, 30 decoded but not parsed (r04-r05 and r17-r21); 7 holes. 451 c. 25v (about 19 lines) is not transcribed.**
 451 is in the same key as 443; no change of system. Neither bare piece reaches the 95% needed for "read".
@@ -29,7 +30,7 @@ hole, 30 decoded but not parsed (r04-r05 and r17-r21); 7 holes. 451 c. 25v (abou
 | doc | shelfmark | date as written | cipher | status |
 |---|---|---|---|---|
 | k316 | ASF MdP 443 c. 316v (two blocks, 7 + 13 lines) and c. 318r (4 lines); decipherment c. 317r | Siena, 2 Feb 1555 | key source | transcription job (glossed by c. 317) |
-| c315 | ASF MdP 443 c. 315r (20 lines) + c. 315v (5 lines) | Siena, 1 Feb 1555 | bare | read in part (85.0% verbatim) |
+| c315 | ASF MdP 443 c. 315r (20 lines) + c. 315v (5 lines) | Siena, 1 Feb 1555 | bare | read in part (87.3% verbatim) |
 | c25 | ASF MdP 451 c. 25r (23 lines); c. 25v about 19 lines more | Siena, 3 Jan 1555 | bare | 25r read in part (71.3% verbatim); 25v not done |
 
 Dates: the letters are dated in the Florentine year. A Medici commissioner writing "di Siena" in January-February
@@ -118,7 +119,7 @@ letters from the signs around an unread unit.
 
 | doc | words | verbatim | marked repair | context fill or guess | with a hole | decoded, not parsed | holes | from a gloss |
 |---|---|---|---|---|---|---|---|---|
-| c315 | 187 | 159 (85.0%) | 2 | 11 | 1 | 14 | 10 | 0 |
+| c315 | 189 | 165 (87.3%) | 4 | 11 | 0 | 9 | 4 | 0 |
 | c25 (25r only) | 129 | 92 (71.3%) | 1 | 5 | 1 | 30 | 7 | 0 |
 
 Words are counted per line, so a word split by a line-end hyphen counts twice; "V. Ecc." counts once.
@@ -214,13 +215,47 @@ What follows from it:
 - His two unsettled digit readings are recorded for the same second pass: r10 `03946` here, `03976` or `03946` in
   his; r06 `2387645` here, `2387643` or `2387645` in his.
 
+**WAINUT's answer (14 Nov 2026, issue #613 after the close).** Asked on the thread whether they would look at the three
+places and update their files, LcCompany for WAINUT replied (https://github.com/dbourdeau/cyphersolver/issues/613,
+comment of 14 Nov 2026, 22:46 UTC) that the six readings look right to them: in all three places their transcription
+has a group with one digit too many (74533, 72423, 65345), which cannot be split into units as it stands, and dropping
+that digit gives exactly the key values for fermi, fugira and fidano. Both of their transcription passes had the extra
+digits, so whether the digits are on the page is for the image to decide. They ask the project to **apply the six after
+its own second pass**: as transcription corrections where the digit is not on the page, as marked repairs where it is;
+the verso then reads with the two futures and the translation should follow. Brice Dudout is to be credited for the
+proposals; the reading stays WAINUT's. Not yet done (1 Dec 2026): the second pass on r09, r20 and v02 has not been made,
+so the files are unchanged.
+
+**Applied, 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026).** The six readings are written in, with WAINUT's
+agreement. The ASF image was **not re-checked**: archiviodistatofirenze.cultura.gov.it was refused by this session's
+network proxy (403), so the second pass was not made; the readings are applied on key fit and the owners' agreement.
+
+- `transcription_c315.txt`: one digit dropped in three groups, as transcription corrections (the decision's wording,
+  and WAINUT's "one digit too many"): r09 `74533` -> `7433`, r20 `65345` -> `5345`, v02 `72423` -> `7423` (the image
+  reading of 14 Nov, `74 0 23`, decodes the same). A header comment records them; `transcription_c315_pass1.txt`
+  keeps the old digits. `decryption_c315.txt` regenerated with `scripts/decrypt.py`. The transcription file is now
+  authoritative for these three groups.
+- `reading_c315.md`: r09 "«del orladino» si so fermi" (fermi verbatim; *del orladino* stays not read); r20 "in chi
+  fi{[?47222]/}{+da}no" and v01 "non riesen{[?477]/}{+d}o la del medico," (the extra joined digit dropped, as a marked
+  repair: the third 2 and the second 7 were seen on the page on 14 Nov); v02 "subito si fugirà" (verbatim after the
+  correction); v03 "Si sc{[?722]/}{+o}pri{[?74222]/}{+rà}" (two marked repairs, the extra 2 dropped); v04 "sta{[?3]/n}"
+  (context fill: probable, counted with the guesses). The running text and `translation_c315.md` now have the two
+  futures: "subito si fuggirà in Montalcino ... Si scoprirà in Siena".
+- Recount (`scripts/check_marks.py`): before 187 words, 159 verbatim (85.0%), 2 repairs, 11 guesses, 1 with a hole,
+  14 not read, 10 holes; after 189 words, 165 verbatim (87.3%), 4 repairs, 11 guesses, 0 with a hole, 9 not read,
+  4 holes. Both pieces: 251 of 316 -> 257 of 318 verbatim; `fraction_read` 0.60 -> 0.61 (451 c. 25v still counted as
+  about 100 unread words). Class unchanged: read in part, under the read bar.
+- Credit: Brice Dudout (the six readings and the three corrections, issue #613); the reading stays WAINUT's.
+
 ## Remaining gaps
 
 - 451 c. 25v (about 19 lines) not transcribed; same key, should read on the same terms. (not attempted)
-- 451 c. 25r r04-r05, r17-r21 and the «...» stretches of 443 c. 315: decoded, not parsed. (not attempted)
+- 451 c. 25r r04-r05, r17-r21 and the «...» stretches of 443 c. 315 (r05-r06, *del orladino* in r09): decoded, not
+  parsed. (not attempted)
 - Units 29, 71, 86, 97 and the single-place values 36, 78, 79, 83, 84, 88. (open codes)
-- 443 c. 315 r09, r20, v01-v04: six readings by Brice Dudout (issue #613) tested and supported, not yet written into
-  the transcription and the reading; three digit corrections wait for a second pass. (not attempted)
+- 443 c. 315 r09, r20, v02: the three one-digit corrections (applied 1 Dec 2026) and the extra joined digits of r20,
+  v01 and v03 have not had a second pass on the image; the ASF server was refused by the session's proxy on 1 Dec 2026.
+  (externally blocked: network)
 - The joined "2_2" groups and the blotted digits on 451 c. 25r; the overwritten sign in r02 is read as 0, not
   certainly. (illegible in part)
 - The held-out test is small (24 words, 77 units). (too short)
@@ -236,4 +271,5 @@ What follows from it:
 - [ ] key-rebuild: units 29, 71, 86, 97 and the single-place values not rebuilt; 451 c. 25v would give more places
 - [ ] retry: blotted digits on 451 c. 25r and the odd groups not retried beyond the two places in the table above.
   14 Nov 2026: six places of 443 c. 315 retried with Brice Dudout's readings (issue #613), all six supported by the key
-  and the image (section above); still to do: a second pass on r09, r20 and v02, then the files and the recount
+  and the image (section above); applied to the files and recounted on 1 Dec 2026; the second pass on r09, r20 and
+  v02 is still to do (ASF server not reachable from the session)

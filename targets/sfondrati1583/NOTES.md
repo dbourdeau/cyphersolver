@@ -1,0 +1,154 @@
+# sfondrati1583: Carlo d'Aragona Tagliavia, Duke of Terranova (Governor of Milan) to Baron Paolo Sfondrati (Ambassador in Savoy), Aug-Oct 1583 (BYU Vault MSS 771, catalogue 2077, and Vault MSS 518 f. 3 item 2, catalogue 2518)
+
+Status: partial (`#2077`: `read_share = 0.719`, 1,272 sure cipher words and 496 explicit holes of 1,768 cipher words with `clear_markup=⟨⟩`; companion `#2518`: `read_share = 0.653`, 128 sure cipher words and 68 explicit holes of 196 cipher words; combined `1,400/1,964 = 0.713`, measured identically by `word_audit.py` and `research/reading_audit/v10_relabel.py`). The factored syllabary and short-word layer of this 1583 Spanish Milanese chancery cipher were recovered from the ciphertext of `#2077` (`2,874/3,116 = 92.23%` mapped) and confirmed on held-out companion `#2518` (`286/323 = 88.54%` pre-revision transfer; `288/323 = 89.16%` revised joint `key.tsv`), while unglossed semantic nomenclators, literal numerals, Grade-3 singletons, and editorial repairs remain explicitly bracketed.
+
+Leads: catalogue **2077** (`BYU Vault MSS 771`, vetted 3 Nov 2026) and companion catalogue **2518** (`BYU Vault MSS 518`, Folder 3, Item 2, vetted 11 Nov 2026 with the note *"it belongs with catalogue 2077 and should be worked with it"*). No manuscript images are committed; full studio color IIIF scans are public on BYU CONTENTdm (`https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50211` for `#2077` Item 6, and `https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/53906` for `#2518`).
+
+## Documents
+
+Brigham Young University, L. Tom Perry Special Collections:
+- **Cat. 2077 (`Vault MSS 771`, *Sfondrati Family Papers*, 14 Aug - 26 Sep 1583):** Twelve cipher-bearing items out of 27 digitized records (6 flagship multi-page solid-cipher dispatches: Items 6, 9, 12, 14, 16, 21; 6 partial-cipher items: Items 7, 13, 18, 19, 25, 26; zero key sheet and zero contemporary decipherment across all 27 items). This submission covers **5 selected items** from MSS 771 (`transcript_2077_v2.txt`, `diplomatic_2077_core.txt`): **Items 6, 16, and 21** in full, the inline cipher passages of **Item 19**, and a **2-line transition excerpt of Item 26** (`p. 1 L01-L02`; the rest of Item 26 onto p. 2 remains untranscribed and is listed in the catalogue follow-up below): `170` cipher lines, `3,116` factored tokens across `413` surface types (`IC = 0.01171` surface / `0.01838` base+vowel; 19 lines revised at 4x zoom, documented in `V2_CORRECTIONS.md`).
+- **Cat. 2518 (`Vault MSS 518`, Folder 3, Item 2, Milan, 5 Oct 1583; CONTENTdm `53906`, pages `53902-53905`):** Companion Terranova-to-Sfondrati dispatch from a separate archival fonds 9 days later, held out blind during `#2077` key recovery (`transcript_2518.txt`, `diplomatic_2518.txt`: `19` cipher lines across p. 1 and p. 2, `323` factored tokens across `149` surface types; 3 water-stain gaps on p. 1 L01-L03 marked `[stain]` in `diplomatic_2518.txt`). Combined surface inventory across both transcripts is **`431` distinct types** (`3,439` tokens).
+
+## The system and the key (`key.tsv`, `SIGN_CONVENTIONS.md`)
+
+Described directly from `#2077` and `#2518` (and matching Satoshi Tomokiyo's secondary summary of Philip II's 1582 general cipher `Cg.12` at `https://cryptiana.web.fc2.com/code/spanish3.htm`, sections `Cp.30 (1581)` and `Cg.12 (1582)`, which notes that substitute letters use the next letter of the alphabet; no period key sheet or printed Devos/Jensen table was consulted directly):
+- **Factored syllable grammar (`<Base>[<VowelMark>][<CodaMarks>]`):** Five right-attached vowel marks (`|` = `a`, `e` = `e`, `+` = `i`, `.` = `o`, `@` = `u`), four coda consonant marks (`'` = `n`, `^` = `s`, `,` = `r`, `:` = `l`), gemination cross (`*`, which mechanically emits doubled `ll, rr, ss, ff` across both transcripts; zero `nn` onsets are emitted mechanically), vowel+`m` dots (`8. = am`, `7. = em`, `5_m = im`, `14|. = tam`, `96. = cum`), literal-numeral overbar (`~`: `11~`, `100~`, `2~`, `3~`, `5~`, `10~`), and cancellation circle (`°`).
+- **Bare vowels, `f = e` letter substitute, and consonant bases:** Bare vowels and homophones (`7, f = e`, `8, Δ = a`, `5 = i`, `21 = o`, `18 = u`, `{, 17 = y`), 19 single-consonant bases (`1..22` plus `D = ch`, `15 = x`), consonant-cluster bases in the `23..34` series (`23=bl, 24=br, 26=cr, 27=dr, 29=fr, 31=gr, 32=pl, 33=pr, 34=tr` attested; slot `25` is unattested, and `28` and `30` remain Grade-3 singletons), and inflected stem **`60 = auis-`** (`auisa, auisar, auise`). Bare `31=fa` / `31:=fal` and singleton `31.=gro` (*peligro*) are separated in `key.tsv`.
+- **Handwritten `<1-digit>+{1,4,6}` forms vs. contextual alternatives:** Because attached `|`, `+`, and `@` resemble digits `1`, `4`, and `6`, `36=fu, 41=ha, 46=hu, 56=ju, 61=ga, 66=gu, 91=ca, 96=cu, Di=cha` and bare `24=di` (distinct in the grammar from vowel-bearing `24=br-`) reproduce directly in `decrypt.py`. By contrast, bare `21` emits `o`, bare `16` emits `z`, and bare `26` emits `a`; proposed readings *da*, *bu*, and *du* are contextual alternatives and are bracketed `[word]` everywhere in `reading_2077.md` and `reading_2518.md`, as are cursive `11+/11|` vs. `14+/14|` disambiguations and `32+` vs. `34` scan doubts.
+- **Recovery provenance and crib check (`scripts/`):** No clear passage was used as a crib during syllabary recovery: `scripts/solve_cg12.py` and `scripts/refine_cg12.py` read only the cipher token stream `transcript_2077_v2.txt` (seeding `f = e` from Tomokiyo's `spanish3.htm` note and boosting general 1580s diplomatic terms in `scripts/lm_goldenage1583.py`), while the clear Spanish framing (`Item 19`, `Item 26`, and `Item 7`'s clear `Duque de Joyosa`) was consulted afterward to check historical context and reading boundaries. The held-out `mendoza1589` synthetic control (`scripts/synthetic_control_1583.py`) encrypted individual letters with homophones and nulls rather than a factored syllabary; manual contextual analysis and 4x scan checks then produced `key.tsv`. The packaged decoder (`decrypt.py`) and validator (`validate.py`) are strictly mechanical and unboosted.
+- **Provenance-graded nomenclator layer (`key.tsv`, `holes.md`):** Eleven short structural/morphemic codes (`56' = jun`, `56^ = jus`, `23=/23=^ = cosa/cosas`, `xe = manera`, `quol = qual`, `79/79^ = carta/cartas`, `224/224^ = mi/mis`, `12° = ''`) are in `key.tsv`; all 91 remaining unglossed nomenclators and overbarred numerals stay open (`?`) in `key.tsv` and explicitly bracketed `{tok?}` in the readings (for example, *franceses* for `{98e=^?}` remains an unverified contextual hypothesis).
+
+## Transcription doubts
+
+- `35| 12|` (`Item 6 p. 2 L15`) - read: `35| 12|` (*haya passado*); checked: image, decode; initial `v2` log row #6 mistakenly proposed `35| 21` (*jornada*, which actually sits on `L14`), whereas the separate initial upright of `12|` is clear on the crop and `transcript_2077_v2.txt` retains `35| 12|` (corrected in `V2_CORRECTIONS.md`).
+- `24` vs. `22+` (`Item 16 p. 2 L23-L24`) - read: `24` kept in `transcript_2077_v2.txt` (*codision* on `L23`, *que dio* on `L24`); checked: image, decode; `L24` shows a single `2` plus cross (*que dio*) while `L23` *codision* (`[comision]`) is a plausible missed `22+` candidate (`V2_CORRECTIONS.md` row #11 updated).
+- `22,` vs. `22|,` (`Item 21 p. 3 PS02`) - read: `22,` kept open in `transcript_2077_v2.txt` (`[22,]gen`, bracketed `[margen]`); checked: image, decode; two `2`s and a lower comma are visible with a faint terminal upright that favors `22|,` (*mar* compositionally), left unedited pending independent palaeographer review.
+- `32+` vs. `34` (`#2518 p. 1 L08` `[pliego]`, `#2518 p. 1 L15` `[cumplimiento]`, `Item 21 p. 3 PS07` `[suplico]`) - read: bare `34` kept open in both transcripts; checked: image, decode; a visible intermediate `2`-hook on the crops favors `32+` (*pli*) compared against the angular `34.` on `#2518 L14`, so these are likely transcription slips rather than proof that bare `34` equals *pli*.
+- `11+/11|` vs. `14+/14|` (recurring cross-bearing forms across `#2077` and `#2518`, e.g. `Item 21 p. 2 L25` *ni lo uno ni lo otro*) - read: `14+`/`14|` in transcripts, disambiguated inside `[word]` brackets; checked: image, decode; `11e` and `14e` separate cleanly on the crops, whereas cross-bearing `11+` and `14+` are harder to separate visually and are kept bracketed rather than claimed as a systematic scribal merger.
+- `46` (`Item 6 p. 1 L06`, mechanical `eldehumala`) - read: `46` in `transcript_2077_v2.txt`, bracketed `[?humala]` in `reading_2077.md`; checked: image, decode; unclear whether `46` is a `4@=hu` syllable or a separate code/name fragment.
+- `[stain]` (`#2518 p. 1 L01-L03`, 3 bleached water-stain spots) - read: `[stain]` in `diplomatic_2518.txt` and `{stain?}` in `reading_2518.md`; checked: image, decode; ink is bleached out across 2-3 tokens per line on the scan and the surrounding decoded clauses break off at each gap without fixing the missing signs, so zero conjectural tokens are transcribed.
+
+## Validation (`validate.py`, `validation.txt`)
+
+`validate.py` loads every mapping directly from `key.tsv`, normalizes decoded text via `clm.norm(..., scheme="early", spaces=False)` so `j->i` and `v->u` fold cleanly before scoring, and evaluates against Cyphersolver's built-in order-5 `DenseLM` (`es-golden-age-nospace`, zero overlap) and unboosted `lang/lexicons/es.json.gz` (ZERO custom boosts; `var > 1e-12` variance guard; zero hardcoded PASS strings; zero dummy CLI flags):
+1. **Cat. `#2077` v2 (`transcript_2077_v2.txt`, `2,874/3,116 = 92.23%` mapped, `6,196` chars):**
+   - Real text: `LM/ch = -2.1567`, `WordHit = 0.9444`, `Len3Hit = 0.9244`, `Cov>=4 = 0.5077`, `Cov>=5 = 0.3773`.
+   - 200 shuffled keys: `LM/ch = -4.5663 +/- 0.2640` (`max = -3.8823`, **z = +9.13**), `Cov>=4` **z = +8.53**, `Cov>=5` **z = +8.30** (`0/200`, `p = 0.0050`).
+   - 200 shuffled streams: `LM/ch = -3.3114 +/- 0.0216` (`max = -3.2643`, **z = +53.42**), `Cov>=4` **z = +30.26**, `Cov>=5` **z = +39.23** (`0/200`, `p = 0.0050`).
+2. **Cat. `#2518` pre-revision transfer (`286/323 = 88.54%` mapped, `632` chars, dropping post-OOS additions `14|.=tam`, `96.=cum`, `31.=gro`):**
+   - Real text: `LM/ch = -2.2090`, `WordHit = 0.9330`, `Len3Hit = 0.9160`, `Cov>=4 = 0.5047`, `Cov>=5 = 0.3718`.
+   - 200 shuffled keys: `LM/ch = -4.5010 +/- 0.2683` (`z = +8.54`), `Cov>=4` `z = +6.90`, `Cov>=5` `z = +6.52` (`0/200`, `p = 0.0050`).
+   - 200 shuffled streams: `LM/ch = -3.3211 +/- 0.0652` (`z = +17.05`), `Cov>=4` `z = +10.16`, `Cov>=5` `z = +12.96` (`0/200`, `p = 0.0050`).
+   - *(The earlier standalone pre-revision script `scripts/oos_test_2518.py`, which also retained `17=de`, scored `LM/ch = -2.2025`, `Shuf-Key z = +7.87` to `+8.31`, `Shuf-Strm z = +16.12` to `+17.25`, `p = 0.0050`.)*
+3. **Cat. `#2518` revised joint edition (`key.tsv`, `288/323 = 89.16%` mapped, `638` chars; adds `14|.=tam` and `96.=cum` [0x in `#2077`, 1x in `#2518`], so not strictly blind):**
+   - Real text: `LM/ch = -2.2203`, `WordHit = 0.9333`, `Len3Hit = 0.9167`, `Cov>=4 = 0.5047`, `Cov>=5 = 0.3793`.
+   - 200 shuffled keys: `LM/ch = -4.5014 +/- 0.2670` (`z = +8.54`), `Cov>=4` `z = +7.37`, `Cov>=5` `z = +7.22` (`0/200`, `p = 0.0050`).
+   - 200 shuffled streams: `LM/ch = -3.3397 +/- 0.0645` (`z = +17.36`), `Cov>=4` `z = +10.56`, `Cov>=5` `z = +13.73` (`0/200`, `p = 0.0050`).
+4. **Cyphersolver standard order-4 refitting test (`docs/_validate.py`):**
+   - Independently run against both documents (shuffling ciphertext and refitting a key): **`#2077` PASS** (`-2.074` vs. best of 6 shuffled-ciphertext refits `-2.385`); short **`#2518` UNDERDETERMINED** (`-2.178` vs. `-1.980`). The chunk-shuffle order-5 test in `validate.py` is complementary and does not certify individual sparse rows.
+5. **Mutated-key negative controls (zero CLI flags):**
+   - Replacing all non-open values in `key.tsv` with `'e'` AND separately with `'a'` both dynamically produced `LM/ch = -5.69..-5.61`, `z = +0.00`, `p = 1.0000`, `DECISION: FAIL`, and exit code `1`.
+6. **Independent blind held-out test on `BYU Vault MSS 771`, Item 25 (`#1023`, 28 Nov 2026):**
+   - Pre-registered blind test by Brice Dudout (`@bdudout`, manifest SHA-256 `6c934413...`) applying `key.tsv` once to an unseen, blindly transcribed dispatch (`H1_item25_p2.txt`, `369` tokens): **`329/369 = 0.892` mapped** (`718` chars), **lexical coverage `L = 0.829`** vs. best of 200 shuffled controls `0.515` (median `0.331`, gap `+0.314 >= 0.30`): **PASS**.
+
+## Decryption, reading, and extent (`decryption_*.txt`, `reading_*.md`, `translation_*.md`)
+
+- **Unedited mechanical decryption (`decrypt.py` -> `decryption_2077.txt`, `decryption_2518.txt`):** Applies `key.tsv` strictly to `transcript_2077_v2.txt` (`2,874/3,116 = 92.23%`, `242` open mechanical tokens) and `transcript_2518.txt` (`288/323 = 89.16%`, `35` open mechanical tokens) with zero LM or overrides.
+- **Readings and hole audit (`reading_2077.md`, `reading_2518.md`, `holes.md`, `word_audit.py`):** Restores the Item 21 p. 2 L26-27 to p. 3 L01 clause, preserves mechanical doubled-consonant spelling, declares minor `c/ç` normalization and Item 19 circled cancellation (`2° 3°`), and brackets every unglossed nomenclator, literal numeral, water-stain lacuna, absorbed open sign, Grade-3 singleton, graphic alternative, and scribal repair. `word_audit.py` and `research/reading_audit/v10_relabel.py` (`clear_markup=⟨⟩`) agree identically: `#2077` measures **`1,272/1,768 = 0.719`** (`496` holes) and `#2518` measures **`128/196 = 0.653`** (`68` holes; combined `1,400/1,964 = 0.713`), placing both in **partial** extent.
+
+## Historical verification (Milan and Turin, Aug-Oct 1583)
+
+- **Joyeuse, Nevers, and Turin's garrison (`#2077` Item 6, 14 Aug 1583):** Reports the alarm in Savoy over the arrival of Anne, Duc de Joyeuse (*el de Joyosa*, independently written in clear as `Duque de Joyosa` in MSS 771 **Item 7**, and attested in Florence on 15 July 1583 in Giuliano de' Ricci's chronicle, fol. 508r) and news of Louis Gonzaga, Duke of Nevers (*la del `{58=?}` de la Neuers*); praises `{hom?}`'s decision to ride out by post to meet Joyeuse rather than antagonize those `{cem^?} {98e=^?}` and approves reinforcing Turin's garrison with infantry.
+- **Asti, Savoy succession contingency, and Montmorency negotiations (`#2077` Item 16, 6 Sep 1583):** Refutes rumors about troops toward Asti while confirming secret contingency discussions *"in case the death of the `{58=?}` should occur"* (*sobre lo que en caso que sucediera la muerte del `{58=?}` se debria hacer*). Joan Davies (*Historical Journal*, *"Neither Politique nor Patriot? Henri, duc de Montmorency and Philip II, 1582-1589"*, n. 23) independently documents the September 1583 *Propositión y respuesta de Memoransi* signed by **Alessandro Constantino** and **Ferrante Pagano** enclosed with Terranova's 25 September 1583 letter to Philip II (`AGS Estado 1258, ff. 165-166`). In Item 16 p. 2 L25, Terranova expresses astonishment at a **reported offer** of `{100~?} mil [ducados] de rrenta` (mechanical `[100~] mil acados de rrenta`: currency `[ducados]` uses contextual `26=du` and "annual income" interprets *renta*).
+- **Gian Andrea Doria, Don Pedro de Aragón, and Languedoc maritime fortresses (`#2077` Item 21, 21 Sep 1583):** Proposes sending the original Montmorency draft and signed note to `{him?}` aboard the `{ca^?}` of `{nul?}` Doria (named `[juan] Andrea` on p. 2; `{ca^?}` stays open rather than forced to "galleys") on the departure of **Don Pedro de Aragón, my `[hijo]`**, with Ferrante going to `[barcelona]` and `[embiar]`ing the papers in his `[compañia]`; the cipher postscript quotes an Italian marginal clause concerning a firstborn son and Montmorency's consent to `{2~?}` or `{3~?}` maritime fortresses, asking whether it was a *yerro de pluma*.
+- **Genoa frigate and St. Gotthard route (`#2518`, 5 Oct 1583):** Coordinates `{5~?} mil {71=^?}` by the `{10~?}` of October and writes to `Genoua` to `[embaxador] Don Pedro de [mendoça]` so `la fragata` is `[patroniçada]` by a trustworthy `{hol?}`; the clear postscript cites **Pompeo della Croce** (*Pompeo de la Cruz*) on a traveler crossing the St. Gotthard Pass toward Varese.
+
+## Prior work (checked 3 Nov, 11 Nov, and 20 Nov 2026)
+
+No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 518` f. 3 item 2 (`#2518`) was found in BYU finding aids, DECODE, Satoshi Tomokiyo's Cryptiana (`https://cryptiana.web.fc2.com/code/spanish3.htm` and `savoy.htm`), George Lasry's `GL.htm`, or web literature. DECODE record `R9318` (*"Duca di Terranova"*, Munich, noted on catalogue 2518) was **not tested** here; likewise, `BYU Vault MSS 518` folder 4 item 24 (CONTENTdm pointer `54152`, catalogued as *"deciphered text sent by Aragona Tagliavia"*) was not tested and may provide an independent check on the open codes. Tomokiyo's web survey (`https://cryptiana.web.fc2.com/code/spanish3.htm`, sections `Cp.30 (1581)` and `Cg.12 (1582)`) summarizes offline studies by J. P. Devos (1950) and De Lamar Jensen (1964) without reproducing a numeric key table.
+
+## Remaining gaps
+
+- **Unglossed semantic nomenclators and literal numerals (`91` open types: `242` mechanical tokens in `#2077`, `35` mechanical tokens in `#2518`, total `277`)** - blocker: open-codes; Tier-A/Tier-B codes (`{sim?}`, `{hom?}`, `{him?}`, `{58=?}`, `{cem?}`, `{ful?}`, `{sa?}`, `{95?}`, `{Si?}`, `{xol?}`, `{hol?}`, `{Co?}`, `{71=^?}`, `{21=?}`, `{38=?}`, `{48=?}`, etc.) and overbarred numerals require an archival key sheet or a contemporary decipherment (such as `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, or DECODE `R9318`) to fix exact Spanish headwords.
+- **Three bleached water-stain lacunae on `#2518 p. 1 L01-L03` (`[stain]`) and ambiguous cursive strokes / graphic collisions (`268` repaired words + `30` uncertain spans)** - blocker: illegible; ink is bleached out at the three `#2518` stain spots on the scan, and cross-bearing `11+/11|` vs. `14+/14|`, `32+` vs. `34`, graphic collisions (`21`, `16`, `26`), and Grade-3 singletons stay bracketed in `reading_2077.md` and `reading_2518.md`.
+- **The small loop sign ("o") and its marked forms (o+, o-, o°, o-^, o., oe) untested; the large looped ℓ = d only probable** - blocker: open-codes; Brice Dudout's frozen test of "o" = n on MSS 771 items 7, 13, 18 (29 Nov 2026) had no power (0 occurrences), ℓ = d is in the key graded probable only (3 of 4 through restorations); the next step he names is to count each form on unread letters, freeze, and measure once. N = m (18/24 on held-out item 15) and bare N = me are in the key since 1 Dec 2026 (`key_addendum_2026-12-01.tsv`).
+
+## Catalogue 2077 follow-up
+
+This edition covers MSS 771 items 6, 16 and 21, the cipher in item 19, item 26 p. 1 L01–L02, and the MSS 518 companion. The remaining material in catalogue 2077 is outside the edition and its word counts.
+
+- MSS 771 items 7, 13 and 18, and item 26 from p. 1 L03 through p. 2, still await a filed transcription and reading.
+- MSS 771 items 9, 12 and 14 await a filed reading. Brice Dudout reported separate applications of the unchanged key in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Those transcriptions were made with the key in hand.
+- MSS 771 item 25 awaits a filed reading. Its two cipher blocks on p. 2 passed Dudout’s [frozen blind key test](https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7241295424). The key mapped 329 of 369 tokens, with lexical coverage 0.829 against 0.515 for the best of 200 shuffled controls.
+
+## Signs missing from the key: Brice Dudout's tests after the merge (29 Nov 2026)
+
+Brice Dudout (with Claude), two comments on PR #1017 after the merge (29 Nov 2026,
+https://github.com/dbourdeau/cyphersolver/issues/1017). [contributor's report, not checked here: his transcriptions,
+manifests and scripts (`followup_dudout/`) are not in the repository. The N, bare N and ℓ rows were added to the key on
+1 Dec 2026 (next section); the decryptions and readings of this target did not change.]
+
+- **Cursive N = m (held-out test passed).** MSS 518 f. 3 item 6 read badly because of two signs `key.tsv` does not
+  list. On a blind shape sheet (planche 2911, 3/3 hidden controls) Brice Dudout rejected every offered sign (11, Δ, 2,
+  ∂, the e-hook ...) and named them himself: a cursive **N** (4/4 places), distinct from 11, Δ and 2, and a large **l
+  with a tilde-like loop** (ℓ, 2/2). Found by template matching and checked by eye: MSS 518 item 6 has 8 N and 4 ℓ;
+  items 1, 25, 27, 30 none; N is common in MSS 771 (item 9 about 36 on pp. 1-2, item 15 25), where his 28 Nov
+  transcriptions wrote it `11e`/`11+`, which may be why some `11e` in this target's transcripts need a contextual "me".
+  The N takes all five vowel marks (Ne, N., N+, N|, N@), so it is not a null, a fixed syllable or a code word. Proposed:
+  N + vowel = m + vowel (a second m beside 22), bare N = me, ℓ = d (probable), `1+e` = ne (probable). Held-out test on
+  MSS 771 item 15 (2 Sep 1583; transcribed 3 Nov, before the key existed, with N already kept apart), values,
+  conversion script, lexicon and decoder frozen in a SHA-256 manifest, run once; criterion fixed before: of the words
+  containing N, at least 60% read by sense with N's letter unchanged and at least 30 points more than with N = n.
+  Result: **18 of 24 N-words (0.75) with N = m, 0 with N = n**; real values rank 1 of 201 shuffled assignments (seed
+  2077): **passed** for N = m. ℓ = d reads 3 of 4, only through restorations: kept probable. Effect on his readings:
+  MSS 518 item 6 65.0% → 75.2%, MSS 771 item 15 68.7% → 74.5% of words read by sense.
+- **Small loop "o" = n: frozen test without power.** Held-out portion: all cipher passages of MSS 771 items 7, 13
+  and 18 (448 tokens), chosen by rule (letters never transcribed or decoded) and hashed first; criterion: at least 8
+  words with the sign, then at least 60% read with n and n in the top 10 of 201 values. Manifest RFC 3161-timestamped by
+  FreeTSA (29 Nov 2026 08:26:34 UTC) before the single run. **The three letters contain the sign 0 times: not
+  conclusive**, nothing changed (the portion was fixed before the sign was counted in it). Mechanical coverage of
+  the three new letters with `key.tsv`: item 7 89.7%, item 13 90.2%, item 18 93.9% (not read word by word). Recount
+  with N = m: MSS 518 item 6 75.2%, MSS 771 item 15 74.5%, item 9 73.4% (unchanged); none reaches 95%.
+- **Second blind shape sheet (29 Nov 2026; 12 questions, 3 hidden controls, all right; options were image crops, no
+  values; rule hashed first):** the loop is a sign of its own (3 of 4 item 15 loops matched to it, not to 6, the 0 of
+  "10" or Δ; the fourth answered "an o+"); the "Δ." tokens of MSS 771 item 9 p. 2 L05 and L09 are the same loop, not
+  the triangle Δ of MSS 518 item 6 (so "Δ + vowel" tokens in item 9 are probably this sign); the accented ℓ of item 15
+  p. 1 L3-L4 is the large looped l of MSS 518 item 6 (ℓ = d stays probable); the "16°" of item 13 p. 2 L02 is the loop
+  with a small circle above. The loop carries several marks (o+, o-, o°, o-^, o., oe), so "o" = n may hold for some
+  forms only; each form is to be transcribed as its own token.
+- The key's author (tttzqw, 29 Nov 2026, same thread) accepted the N, bare N and ℓ rows for `key.tsv`, to be added
+  with Brice Dudout's follow-up files, and noted two `decrypt.py` points: write ℓ (Unicode), not `l~` (line 61 reserves
+  `~` for numeral overbars), and generalize the line 68 exception so that `Ne`, `Ne^`, `Ne,` and `oe` are not taken
+  for Latin nomenclator codes. (Applied 1 Dec 2026: see the next section.)
+
+## Key addendum of 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026)
+
+- **What was added.** Brice Dudout's cursive N = m (held-out MSS 771 item 15, 18/24 N-words), bare N = me, and the large
+  looped l, written `ℓ` (Unicode, not `l~`), = d graded probable, as `key_addendum_2026-12-01.tsv`. Bare `ℓ` has its own
+  row (*merced*), as bare `15` = x has. `key.tsv` itself is unchanged, so the version Dudout froze for the item 25 test
+  in #1023 (blob `8d83fa7d`) stays reproducible. **The key now in force is `key.tsv` plus `key_addendum_2026-12-01.tsv`**,
+  which `decrypt.py` loads in that order. `validate.py` still reads `key.tsv` alone; its figures are unaffected, because
+  no filed transcript has an N or ℓ token.
+- **`decrypt.py`: tttzqw's two notes applied.** The addendum uses `ℓ`, so the `~` numeral guard is not hit. The letter-base
+  exception to the Latin-nomenclator guard now covers every letter base in the key (`D`, `N`) followed by a vowel mark,
+  so `Ne`, `Ne^`, `Ne,` decode as *me*, *mes*, *mer*; multi-letter codes (`xe`, `Si`, `Co`, `quol`) behave as before.
+- **Regenerated and recounted.** `decryption_2077.txt` and `decryption_2518.txt` came out byte-identical (2,874/3,116 and
+  288/323 tokens mapped), because the filed transcripts (MSS 771 items 6, 16, 19, 21, 26 p. 1, and MSS 518 f. 3 item 2)
+  contain no N or ℓ token: where an N may have been written `11e` (the "contextual me" Dudout points to), the
+  transcription was not changed here, since nobody has re-read those signs on the images. Recount with `word_audit.py`
+  and `docs/_check_reading.py`: before 1,272/1,768 = 0.719 (#2077) and 128/196 = 0.653 (#2518); after the same; combined
+  1,400/1,964 = 0.713. Class unchanged: read in part.
+- The new rows matter for Dudout's follow-up transcriptions (MSS 518 item 6, MSS 771 items 9 and 15), which are not in the
+  repository. Credit: Brice Dudout (key corrected); tttzqw (decrypt.py notes).
+
+## Escalation
+
+- [x] siblings: identified companion Cat. `#2518` (`BYU Vault MSS 518 f. 3 item 2`) as an exact same-system witness; compared 1570s-1590s Philip II ciphers in `cyphersolver_repo` and Cryptiana (`https://cryptiana.web.fc2.com/code/spanish3.htm`; `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, noted for follow-up).
+- [x] clear-pages: transcribed clear Spanish framing across the selected MSS 771 items and `#2518` (`diplomatic_2077_core.txt`, `diplomatic_2518.txt`), including Item 7's clear `Duque de Joyosa` (used for historical verification, not as a solver crib).
+- [x] known-keys: checked `philip1574`, `mendoza1589`, `ibarra1593`, `sessa1593`, `sessa1597`, and Cryptiana `spanish3.htm` (DECODE `R9318` not tested).
+- [x] print: checked Tomokiyo's `spanish3.htm` summary, Joan Davies (*Historical Journal*, `AGS Estado 1258 ff. 165-166`), Ricci's chronicle (15 July 1583), DECODE, and Lasry; no prior edition of the BYU letters found.
+- [x] key-rebuild: recovered the factored syllabary (`key.tsv`, `92.23%` of `#2077` tokens / `88.54%` pre-revision transfer / `89.16%` revised joint on `#2518`) via assisted SA on the cipher stream alone (`f=e` seeded) and manual/4x-zoom refinement; validated with unboosted order-5 200-shuffle controls (`z_LM = +9.13/+53.42` on `#2077`, `+8.54/+17.05` pre-revision `#2518`, `+8.54/+17.36` revised `#2518`, `p = 0.0050`), Cyphersolver standard order-4 refitting test (`#2077` PASS `-2.074` vs `-2.385`; short `#2518` UNDERDETERMINED `-2.178` vs `-1.980`), and dual mutated-key negative controls (`'e'` and `'a'`, both FAIL exit `1`).
+- [x] retry: applied pre-PR adversarial audit fixes (OpenAI Codex `gpt-6.2-astra`): separated pre-revision transfer from revised joint `#2518`, fixed `clm.norm` character dropping in `validate.py`, restored Item 21 p. 2 L26-27 to p. 3 L01, bracketed all unmarked repairs/absorbed open signs/Grade-3 singletons, fixed `word_audit.py` to match `v10_relabel.py` identically (`1,272/1,768 = 0.719` and `128/196 = 0.653`), corrected `V2_CORRECTIONS.md` rows #6 and #11, and packaged recovery/control scripts under `scripts/`.
+- [x] key-rebuild (1 Dec 2026): Brice Dudout's N = m, bare N = me and ℓ = d (probable) added as `key_addendum_2026-12-01.tsv` with tttzqw's two `decrypt.py` fixes (decision by Daniel Bourdeau, 1 Dec 2026); decryptions regenerated (byte-identical) and recounted (unchanged, 0.719 / 0.653).
+- [ ] key-rebuild: test the marked forms of the small loop sign on a portion where they occur; re-check on the images the `11e` tokens that need a contextual *me* (possible N).

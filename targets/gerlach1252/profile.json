@@ -959,6 +959,12 @@
    ],
    "what": "At filing: all non-image hashes in the 13 FREEZE.txt and the FREEZE_blind files match the committed files; image md5s of two batches match FETCH_LOG.txt; external timestamp of blind/p20-178/ (241 files, manifest sha256 4dd9e432fef11e036ac33c6d26b019476d67368150eaca54b27d20027a940957; RFC 3161 Sectigo and FreeTSA 2026-11-28 00:59 UTC; OpenTimestamps pending).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "access",
+   "what": "Spot-check of three pages of PR #1047 (blind pass pp.20-123, 161-178) against the Wellcome images, promised to the contributor on 30 Nov 2026 (decision by Daniel Bourdeau, 1 Dec 2026): not done; iiif.wellcomecollection.org was refused by the session's network proxy (Claude, AI agent, for Daniel Bourdeau). No sign compared; the check stays owed.",
+   "result": "failed"
   }
  ],
  "outcome": {

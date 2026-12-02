@@ -88,6 +88,15 @@ Marked on 16 Nov 2026: nothing marked, no reading or header changed (no word dep
 document above and in the At a glance box of `docs/burr1804.html`. The page's two description meta tags in its head
 still say "ten lines"; the head was outside the limits of this repair. The count was not checked on the image.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py burr1804` apply key.tsv (one sign, one letter) to the seven cipher lines of
+`transcription.txt` and compare them with `decryption.txt` line by line, the clear words kept only to anchor the
+alignment and the struck word left out on both sides. 132 of 132 signs and all 32 words of the reading on the cipher
+are the key's output (100%), *pl[e]ant* included (the bracket there marks a doubt, not a change). Nothing to mark; no
+file of the reading changed. The check is weak: the key was rebuilt from this same page, so the replay shows that the
+reading follows the key sign by sign, not that the key is independent of it.
+
 ## Remaining gaps
 
 None. Every sign reads; "pleant" is flagged.

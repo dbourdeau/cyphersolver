@@ -1029,6 +1029,8 @@ docs/search-b/
 docs/feed.xml
 docs/sitemap.xml
 docs/menu.json
+# the Library catalogue's "in the texts" search (docs/_build_site.py write_fulltext, ~16 MB): built at deploy, 1 Dec 2026
+docs/library/books/fulltext.json
 
 # 14 Nov 2026: Koc Ottoman deep sweep working images (CC BY-NC-ND), not committed
 research/sweep_2026-11-14_koc_ottoman_deep/img/
@@ -1057,3 +1059,21 @@ research/sweep_2026-11-27_muslimheritage_cryptology/src/
 
 # ljs51corpus (28 Nov 2026): OPenn master TIFFs, line crops and sign crops stay local
 output/ljs51/
+
+# tsnsj479: page images, crops, built corpus (regenerate with stitch.py and build_ja_corpus.py)
+targets/tsnsj479/img/
+targets/tsnsj479/corpus/
+
+# tsnsj479 CTTS project (Cambridge images, bands, overlays)
+research/ctts/projects/tsnsj479/
+
+# Voynich 3D book working files (master scans, crops)
+targets/voynich/book3d/master/
+targets/voynich/book3d/raw_*.jpg
+targets/voynich/book3d/*.log
+targets/voynich/book3d/work/
+targets/voynich/book3d/shot*.png
+targets/voynich/book3d/s*.log
+targets/voynich/book3d/manifest.json
+targets/voynich/book3d/*.png
+targets/voynich/book3d/stage*.json

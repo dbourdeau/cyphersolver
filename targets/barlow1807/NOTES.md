@@ -2,9 +2,11 @@
 
 Status: in progress. Not yet written up: no site page or README row. Read in part, with escalation steps still open (see Remaining gaps and Escalation). The status below is the contributor's.
 
-Next step (integration review, 24 Nov 2026; no page written): five gaps are still `not-attempted` and workable from the online images and files here. Build the corrected key (80 = c, 99 = b, 58 = m) and re-decode, compare word by word with the independent reading in `matsuba/` (issue #253) to settle the image 8 and image 18 holes and the doubtful words, test the null rule (10, 11, 12, 20, 21, 22) over every place, and search the HMC Dropmore volumes (Internet Archive / HathiTrust full text) and the India Office calendars for the letter; then recount the share and give each remaining gap an outside blocker.
+Next step (integration review, 24 Nov 2026; no page written): five gaps are still `not-attempted` and workable from the online images and files here. Build the corrected key (80 = c, 99 = b, 58 = m) and re-decode, compare word by word with the independent reading in `matsuba/` (issue #253) to settle the image 8 and image 18 holes and the doubtful words, check the 24 places where the contributor's image check of 10 Nov 2026 sides with his transcription (`matsuba/data/image_check_wainut.tsv`; applied 1 Dec 2026 as `corrections_2026-12-01.tsv`, see the section of that date), test the null rule (10, 11, 12, 20, 21, 22) over every place, and search the HMC Dropmore volumes (Internet Archive / HathiTrust full text) and the India Office calendars for the letter; then recount the share and give each remaining gap an outside blocker.
 
 Status: read in part (3 Nov 2026). 1192 of 1379 words of the letter to Grenville read with no letter changed (86.4%).
+1 Dec 2026: with the corrections layer `corrections_2026-12-01.tsv` (24 places from Harumi-Matsuba's image check),
+1196 of 1379 (86.7%); still read in part. The 3 Nov figures below are WAINUT's and stay as the record of their files.
 The letter to Tierney is in clear.
 
 Work by WAINUT with AI language-model agents viewing the images. No human palaeographer has checked any sign.
@@ -168,6 +170,7 @@ One line per unread piece (mirrors `outcome.gaps` in profile.json); details in t
 - Key errors at signs 80, 99, 58 - blocker: too-short; no unseen cipher text left to test a corrected key.
 - Nulls 10, 11, 12, 20, 21, 22 - blocker: not-attempted; one stated rule, not proved everywhere.
 - Blind reading beyond images 8, 16 and 19 - blocker: not-attempted.
+- The 24 places where Harumi-Matsuba's image check (two AI readers, 10 Nov 2026) supports his transcription against this folder's: applied 1 Dec 2026 as `corrections_2026-12-01.tsv` - blocker: needs-physical-access for a human check; the judgments are two AI readers', and the images were not looked at here. The 30 places where his readers split and the 3 where both read something else stay open.
 - Prior art - blocker: not-attempted; Dropmore and India Office papers not searched.
 
 ## Gap details
@@ -231,6 +234,71 @@ What it adds: a reading of p03 (this folder's "in effect not read"; uncertain wo
 
 Where they disagree: 101 places in the reading (`matsuba/docs/comparison_reading.tsv`: 52 marked uncertain only here, 8 only there, 41 mixed; different words include elements / limits, privileges / prejudices, consecrated / inscribed, concerns / interests, purity / piety). They are recorded as disagreements and **not judged**. The project recounted the shared key signs from the two key files, letters only: of 79 signs carrying a letter in both, 58 agree and 21 differ (his count is 59 and 20; the signs where one key has a null or a code are left out). The project did not check the reading, the controls or the agreement figures.
 
+### The two transcriptions judged on the images by the contributor (10 Nov 2026, issue #253 after close)
+
+Harumi-Matsuba, comment of 10 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/253 (his repository commit 9f8722f, `docs/COMPARISON.en.md`
+"Image check", `data/image_check_wainut.tsv`) [contributor's report; the counts below were recounted here from his table,
+the judgments themselves not checked]:
+
+- The 75 places where the two transcriptions differ (77 questions; one-to-one stretches split into single numbers) were
+  cropped from the Cleveland images and put to Claude Sonnet and OpenAI Codex (gpt-6-astra, reasoning effort high), not told
+  which value came from which transcription and given no plaintext or key. 80 questions sampled from numbers both share and
+  10 planted look-alike errors were mixed in: planted errors caught 10/10 by both; sample 79/80 (Sonnet), 78/80 (Codex). A
+  side counts as supported only where both readers chose it.
+- Result (recounted here from `matsuba/data/image_check_wainut.tsv`, column `image_supports`): his transcription 24, this
+  folder's (WAINUT's) 20, readers disagree 30, both read something else 3; 77 in all.
+- The 14 one-to-one places on WAINUT's side are corrected in his `data/tr1.txt` (14 rows marked `applied`; 14 changed lines
+  between the two copies). Most are the writer's own slips (75 for 78 in *support*, 56 for 66 in *sentiment*), so no word of
+  his reading changes, but these tokens now count as not fitting: 96.2% per token (was 96.3%), 91.4% per word (was 92.4%);
+  controls unchanged at 0/1000.
+- Five numbers only WAINUT has are catchwords (first word of the next page at the foot), which he had left out, and one is
+  the dotted 75 on p17, which he treats as cancelled: differences of treatment. Four numbers only WAINUT has were also found
+  by both readers (37 on p07, 99 on p08, 10 on p16, 00 on p19); not yet put into his transcription, as they change the word
+  division.
+- The 101 reading differences sorted by cause by script (`matsuba/docs/comparison_reading_cause.tsv`, not checked by hand;
+  counts recounted here): transcription difference 20, key difference 15 (his tokens read with WAINUT's key give WAINUT's
+  word), spelling, division, ? marks or choice of word 39, words only WAINUT has 15, clear text 12. The key and reading
+  ones cannot be settled on the images and he has not judged them.
+- No human has checked the images; the judgments are by two AI readers.
+
+For this folder: the 24 places where both AI readers side with his transcription are candidate misreadings in this
+folder's transcription. They have not been applied here: `trans_final/` and the frozen key stay as they are, and the
+counts at the top of these notes are unchanged.
+
+Files: `matsuba/` refreshed from his repository at commit 9f8722f on 1 Dec 2026 (`README.en.md`, `data/tr1.txt`,
+`docs/COMPARISON.en.md`, `docs/OPEN.en.md`, `docs/open_tokens.tsv` replaced; `data/image_check_wainut.tsv` and
+`docs/comparison_reading_cause.tsv` added; the other files and the LICENSE are unchanged at that commit). The 9ee34ba copy of `tr1.txt` is in
+this repository's history.
+
+## 1 Dec 2026: corrections layer from the image check (decision by Daniel Bourdeau, 1 Dec 2026)
+
+Decision: adopt, as a dated corrections layer over the project's transcription, the places where both of Harumi-Matsuba's
+image readers side with his transcription (the 24 places of #253); recount; keep WAINUT's and Harumi's files untouched.
+
+- **The layer.** `corrections_2026-12-01.tsv` lists the 24 rows of `matsuba/data/image_check_wainut.tsv` with
+  `image_supports` = "this transcription" (19 one-for-one, 5 spans where a number stands apart), each located in
+  `trans_final/` by aligning his `matsuba/data/tr1.txt` with it page by page (page, cipher word, position, WAINUT's token,
+  corrected token(s)). Where a WAINUT token joins a number to its stop (2401, 152, 104, 831, 173), only the part the readers
+  judged is changed (2401 -> 2,401 keeps WAINUT's 401 = e; 831 -> 83,1). `trans_final/`, `reading/`, `key_final.txt`,
+  `patches.tsv` (WAINUT) and `matsuba/` (Harumi-Matsuba) are unchanged. **Authoritative now:** `trans_final/` with
+  `corrections_2026-12-01.tsv` on top; `transcription_12feb1807.txt`, `decryption_12feb1807.txt` and
+  `reading_12feb1807.md` stay WAINUT's 3 Nov build of the uncorrected files.
+- **Re-marking.** For each corrected word the frozen key's new decode was compared with WAINUT's reading and the word
+  re-marked in WAINUT's conventions (column `reading_after`; "=" where the token stands). 14 words change mark: clean now
+  natur[e], sition, charg[e] and nat[i]v[e]s (natives, doubtful before; 89 = u gives natus); signs dropped only now
+  {t>}my{o>}, b{v>}l[e]s[s][i]ngs and [e]xcit{m>}e (2 = m dropped, where WAINUT dropped 2401 as a four-digit group);
+  newly a changed letter {n>d}[e]clar[e]d and a{o>}n{r>d} (the image gives the writer's slip: 90 = n, 20 = r); one change
+  fewer but still changed in pr[e]s[e]rvation..., m[e]{?>m}oir; still changed [e]xcit{d>e}d, r[e]{n>c}[e]nt; drops only as
+  before {v>}m{h>}{f>}ost. Ten words keep their token, among them the doubtful [?some], [?snrt], [?st], [?and], [?iit],
+  [?accomplishing], [?of] (p19, the 86/36 the blind check left open: now 36) and [?yiets].
+- **Recount** (`python scripts/corrections_2026-12-01.py`, output `corrections_2026-12-01_out.txt`; it also checks every
+  read word against the decode as `check_marks.py` does, exit 0): before 1192 of 1379 words read with no letter changed
+  (86.4%), after **1196 of 1379 (86.7%)**; cipher words clean 315 -> 317, signs dropped only 164 -> 166, a letter changed
+  119 -> 116, doubtful 68 -> 67; read as sense counting changed letters 1311 -> 1312 (95.1%). Code groups 28 -> 27 (2401 is
+  no longer a group). Under the read bar on the headline measure: the class stays **read in part**.
+- Not done: the images were not looked at here; the 30 split places and the 3 "neither" places are not applied; the four
+  numbers both readers found only in WAINUT's transcription need nothing here (they are already in it).
+
 ## Files
 
 - **Letter 1:** `transcription_12feb1807.txt`, `decryption_12feb1807.txt` and `reading_12feb1807.md`, with
@@ -240,6 +308,7 @@ Where they disagree: 101 places in the reading (`matsuba/docs/comparison_reading
   there is no cipher.
 - **Key:** `key_final.txt` (frozen key, `num=letter`, read by the scripts), `key_frozen.tsv` (the same table as a TSV)
   and `key.tsv` (sign, frozen value, count, finding).
+- **Corrections layer (1 Dec 2026):** `corrections_2026-12-01.tsv`, applied and counted by `scripts/corrections_2026-12-01.py` (output `corrections_2026-12-01_out.txt`).
 - **Working files:** `trans_raw/` (two passes per image), `trans_final/` (pass A plus patches), `patches.tsv`,
   `disagreements.tsv`, and `reading/rNN.txt` (one marked token per cipher word, in image order).
 - **Scripts:**

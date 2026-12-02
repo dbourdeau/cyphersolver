@@ -1031,6 +1031,12 @@
    "kind": "verification",
    "what": "October 34r lines 2–3: 30/51 usable signs, 15 matching letters in two ordered fragments, highest score 10 in 1,000 controls. The witness supplies word boundaries. No new free-standing cipher word or key value.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #618), applied by Claude (AI agent) for him: the cross = tt from Meister 1906 no. 62 applied where the project's reading uses it (Ottavio x9, remittimos x2 settled as tt, reading unchanged); of the 23 disputed places of 14 Nov 1549, those where Andrew Beling's (PR #833) and Brice Dudout's (issue #618) image comparisons agree are settled: apuntar and de/no at A11.21, A13.13, A14.6, A15.19 as the project read them; no at B27.21, pretiende, nonbre, dezis, segura, procurar changed in the project's reading (four sign-file changes, decryption rebuilt). hallarse/hallarnos stays open (the comparisons do not agree). Counts and class unchanged (the words were sure before).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1084,9 +1090,9 @@
   ],
   "gaps": [
    {
-    "item": "14 Nov 1549: 23 differences between sure words of the two readings stay open (Ottavio / Octauio and remittimos / remictimos, one sign tt or ct; de / no at five places; hallarse / hallarnos; procurar / de curar; apuntar / apontar, pretende / pretiende, dezes / dezis, seguro / segura), and the systematic table differences (R ra / gra outside gratificacion, N p / pl, f / ff)",
-    "blocker": "not-attempted",
-    "detail": "each is one sign on the Estense images, which are open; comparison_14nov1549.tsv lists the places. Eleven of the 23 have a proposal from image comparisons in beling_nov1549/NOTES.md (Andrew Beling with AI agents, PR #833), not applied; hallarse / hallarnos and the eleven tt / ct places have none."
+    "item": "14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026, and the systematic table differences (R, N, f / ff)",
+    "blocker": "illegible",
+    "detail": "the two image comparisons do not agree at B22 (Andrew Beling's readers split; Brice Dudout reads nos, with a blind human shape check); 22 of the 23 places settled on 1 Dec 2026 (decision by Daniel Bourdeau, issue #618)"
    },
    {
     "item": "14 Nov 1549: the project's reading has 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others); WAINUT's reading gives words at most of them (sure at 36 word places where the project's is not), not yet checked sign by sign against the project's sign files",

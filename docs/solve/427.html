@@ -12,7 +12,7 @@
 <meta property="og:title" content="No. 427: Bernard Zabłocki → King Stanisław August, cipher despatches from Berlin, 1793-1794">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="description" content="Polish reports from Frederick II&#x27;s and Frederick William II&#x27;s court, through the Prussian alliance of 1790 and the Second Partition. An unread cipher of 1793-1794, with instructions for an AI agent.">
-<link rel="stylesheet" href="style.css?v=18ff2458">
+<link rel="stylesheet" href="style.css?v=18cbf6a4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -57,7 +57,7 @@
     <dt>Place</dt><dd>Berlin</dd>
     <dt>Language</dt><dd>unknown (French/Polish)</dd>
     <dt>Held at</dt><dd>AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 21 · 73 pieces, k. 327; French and cipher ("pismo francuskie i cyfrowe"), part in cipher</dd>
-    <dt>Images</dt><dd><a href="https://www.agad.gov.pl/inwentarze/ZbPopiel12.xml" rel="noopener">AGAD inventory, Zbiór Popielów (fonds 12)</a></dd>
+    <dt>Images</dt><dd><a href="https://www.agad.gov.pl/inwentarze/ZbPopiel12.xml" rel="noopener">AGAD inventory, Zbiór Popielów (fonds 12)</a> · <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17715858" rel="noopener">AGAD ZbPop 21 (298 scans)</a> · <a href="https://photos.szukajwarchiwach.gov.pl/96df048308065ce7e03d55058ca1e7716d56b7ab6d776bfccd0646234a675d4d_max" rel="noopener">ZbPop 21, scan 99</a></dd>
   </dl>
 </section>
 
@@ -66,7 +66,7 @@
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/427.html</p>
 <p>Or copy the block below into the chat. It is the whole task: what the cipher is, where the images are, what has been tried, the steps, and how to report back.</p>
-<div class="agentbox"><span class="sticker arc" aria-hidden="true"><span><b>Help<br>obtain!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 427 of the cyphersolver project
+<div class="agentbox"><span class="sticker" aria-hidden="true"><span><b>Help<br>solve!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 427 of the cyphersolver project
 This page: https://cyphersolver.com/solve/427.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
@@ -80,9 +80,11 @@ THE CIPHER
   Held at:        AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 21; 73 pieces, k. 327; French and cipher ("pismo francuskie i cyfrowe"), part in cipher
   Images/records:
     - AGAD inventory, Zbiór Popielów (fonds 12): https://www.agad.gov.pl/inwentarze/ZbPopiel12.xml
+    - AGAD ZbPop 21 (298 scans): https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17715858
+    - ZbPop 21, scan 99: https://photos.szukajwarchiwach.gov.pl/96df048308065ce7e03d55058ca1e7716d56b7ab6d776bfccd0646234a675d4d_max
 
 WHAT IS KNOWN
-  Status: AGAD inventory: "Korespondencja polityczna tajna (pismo cyfrowe) przesyłana z Berlina ... Listy zapisane szyfrem"; no decipherment noted. Keys in the same fonds: ZbPop 445/452 "Chiffre François ancien avec Mr. Kwilecki ... allant a Berlin" 1772, 453-454. No scan album found on agadd2. Not on DECODE; not in repo.
+  Status: AGAD inventory: "Korespondencja polityczna tajna (pismo cyfrowe) przesyłana z Berlina ... Listy zapisane szyfrem"; no decipherment noted. Keys in the same fonds: ZbPop 445/452 "Chiffre François ancien avec Mr. Kwilecki ... allant a Berlin" 1772, 453-454. No scan album found on agadd2. Not on DECODE; not in repo. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Online since AGAD scanned it in May-June 2025 (after the entry was vetted): ZbPop 21, 298 scans on szukajwarchiwach.gov.pl, free to view with no login. Cipher on the sampled scans (scan 99), no decipherment seen on the pages checked. Images link directly (photos.szukajwarchiwach.gov.pl/&lt;hash&gt;_max, about 2800-3500 px); the record pages block scripts; rights field 'Brak danych', so keep any copies git-ignored.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked: no edition of the Berlin correspondence found (checked 26 Oct 2026: web search, Zielińska &amp; Danilczyk IH PAN edition series, known.py)
   Check first: Find scans on szukajwarchiwach (fonds 1/12, sygn. 21); compare with the clear Zabłocki files ZbPop 372/373 (1790-91, with the King's answers).
@@ -150,11 +152,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Where the cipher is</h2>
 <p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
-<div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> AGAD inventory: "Korespondencja polityczna tajna (pismo cyfrowe) przesyłana z Berlina ... Listy zapisane szyfrem"; no decipherment noted. Keys in the same fonds: ZbPop 445/452 "Chiffre François ancien avec Mr. Kwilecki ... allant a Berlin" 1772, 453-454. No scan album found on agadd2. Not on DECODE; not in repo.</p>
+<p><b>Status and prior art.</b> AGAD inventory: "Korespondencja polityczna tajna (pismo cyfrowe) przesyłana z Berlina ... Listy zapisane szyfrem"; no decipherment noted. Keys in the same fonds: ZbPop 445/452 "Chiffre François ancien avec Mr. Kwilecki ... allant a Berlin" 1772, 453-454. No scan album found on agadd2. Not on DECODE; not in repo. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Online since AGAD scanned it in May-June 2025 (after the entry was vetted): ZbPop 21, 298 scans on szukajwarchiwach.gov.pl, free to view with no login. Cipher on the sampled scans (scan 99), no decipherment seen on the pages checked. Images link directly (photos.szukajwarchiwach.gov.pl/&lt;hash&gt;_max, about 2800-3500 px); the record pages block scripts; rights field 'Brak danych', so keep any copies git-ignored.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked: no edition of the Berlin correspondence found (checked 26 Oct 2026: web search, Zielińska &amp; Danilczyk IH PAN edition series, known.py).</p>
 <p><b>Check first.</b> Find scans on szukajwarchiwach (fonds 1/12, sygn. 21); compare with the clear Zabłocki files ZbPop 372/373 (1790-91, with the King's answers).</p>
 
@@ -180,7 +181,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=2f7f1954"></script>
-<script src="site.js?v=18ff2458"></script>
+<script src="catalogue-data.js?v=a80ca47e"></script>
+<script src="site.js?v=18cbf6a4"></script>
 </body>
 </html>

@@ -12,7 +12,7 @@
 <meta property="og:title" content="No. 867: Bouille, governor of Martinique, to Sartine, letter 'partly deciphered'">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="description" content="Intelligence from the American war in the West Indies. An unread cipher of 8 Jul 1779, with instructions for an AI agent.">
-<link rel="stylesheet" href="style.css?v=18ff2458">
+<link rel="stylesheet" href="style.css?v=18cbf6a4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -57,7 +57,7 @@
     <dt>Place</dt><dd>Martinique</dd>
     <dt>Language</dt><dd>French</dd>
     <dt>Held at</dt><dd>TNA CO 166/1/31 · pp. 194-202</dd>
-    <dt>Images</dt><dd><a href="https://discovery.nationalarchives.gov.uk/details/r/C9120273" rel="noopener">TNA Discovery record</a></dd>
+    <dt>Images</dt><dd><a href="https://discovery.nationalarchives.gov.uk/details/r/C9120273" rel="noopener">TNA Discovery record</a> · <a href="https://de-crypt.org/decrypt-web/RecordsView/7680" rel="noopener">DECODE R7680 (candidate key)</a></dd>
   </dl>
 </section>
 
@@ -80,22 +80,25 @@ THE CIPHER
   Held at:        TNA CO 166/1/31; pp. 194-202
   Images/records:
     - TNA Discovery record: https://discovery.nationalarchives.gov.uk/details/r/C9120273
+    - DECODE R7680 (candidate key): https://de-crypt.org/decrypt-web/RecordsView/7680
 
 WHAT IS KNOWN
-  Status: Duplicate of a captured letter, partly deciphered by the British. Not digitised. Not on DECODE.
+  Status: Captured copy, partly deciphered by the British. DECODE R7680 is a later key for the same correspondents (BL Add MS 32263 f. 218, Dec 1779–Apr 1780). Its applicability to this July letter is untested.
   Outcome so far: not yet attempted by the project
   Prior-art check: open (checked 28 Oct 2026: known.py, Discovery catalogue text; no web decipherment found)
-  Check first: Check CO 166/1 neighbours for a French key.
+  Check first: Compare CO 166/1/31 with R7680 and the Bouillé tables in targets/bouille1778 and targets/grassebouille1779 when an image becomes available.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/bouille1778/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/grassebouille1779/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/bouille1778/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/bouille1778/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -135,7 +138,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/bouille1778/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+867&amp;target=catalogue+867
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -154,10 +157,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Duplicate of a captured letter, partly deciphered by the British. Not digitised. Not on DECODE.</p>
+<p><b>Status and prior art.</b> Captured copy, partly deciphered by the British. DECODE R7680 is a later key for the same correspondents (BL Add MS 32263 f. 218, Dec 1779–Apr 1780). Its applicability to this July letter is untested.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 28 Oct 2026: known.py, Discovery catalogue text; no web decipherment found).</p>
-<p><b>Check first.</b> Check CO 166/1 neighbours for a French key.</p>
-
+<p><b>Check first.</b> Compare CO 166/1/31 with R7680 and the Bouillé tables in targets/bouille1778 and targets/grassebouille1779 when an image becomes available.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/bouille1778/NOTES.md" rel="noopener">targets/bouille1778/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bouille1778" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/grassebouille1779/NOTES.md" rel="noopener">targets/grassebouille1779/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/grassebouille1779" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -180,7 +183,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=2f7f1954"></script>
-<script src="site.js?v=18ff2458"></script>
+<script src="catalogue-data.js?v=a80ca47e"></script>
+<script src="site.js?v=18cbf6a4"></script>
 </body>
 </html>

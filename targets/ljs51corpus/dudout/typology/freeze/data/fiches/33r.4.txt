@@ -1,0 +1,21 @@
+# UNITÉ 33r.4
+
+## Record chains_all.json : 33r.4
+- style: "boxed and letter-like signs: box with X (⊠, very frequent), U, waw, long ya/ba, double-mountain (ﮬﮬ), comb with three 9-loops, triangle-flag, K, small ha, triangle; dotted stem dividers"
+- red_gloss: false
+- technique_note: "33r l.2-3: wa-katabtu li-l-shaykh Shihab al-Din al-mutarjim fa-araha l-makhdum al-mushar ilayhi fa-hallaha wa-hiya = 'I wrote (it) to shaykh Shihab al-Din the cipherer; he showed it to the master (al-Ala'i), who solved it, and it is'; 33r l.12: fa-hallaha wa-halla l-uhjiyya wa-hiya = 'he solved it and solved the riddle (uhjiyya), and it is'; 33v l.3-5 explains the riddle: al-nawm al-kara wa-l-mankur fi Dijlat Baghdad huwa l-kabb [?] fi Nil Misr sara l-kara kayb [?] = 'sleep is al-kara, and the reversed (mankur) ... in the Tigris of Baghdad, in the Nile of Egypt ...' (word-play on kara, read only in part)"
+- notes: "The page-pass draft took only 33r l.13-14 as the answer; the second verse (the uhjiyya quoting al-Hajiri) on 33v l.1-2 completes it. On l.11 a dot plus stroke at the left end is taken as a divider."
+- fit_check: "fits: 89 signs by eye vs 90 letters; 20 dividers (about 20-21 groups) vs 20 words. The segmenter reads only 4 of the 8 lines as cipher (ll.4, 7, 9, 10: 12, 12, 11, 12) and classes ll.5, 6, 8, 11 as Arabic; all lines counted by eye. Both verses are needed for the count: the first verse alone (45 letters) does not fit, so the riddle verse on 33v is part of the cipher text."
+- answered: "yes"
+- plaintext.text: "منشور فضلك بين الناس مشهور ولفظك الدر منظوم / ومنثور / ان كنت وافيت مصرا والعراق فجي بمثل قول الحاجري / النوم منكور"
+
+## Ligne keys_eye/REPORT.md
+| 33r.4 | 88 | 90 | 88 | 24 | 8 | 96.3% / 96.3% (80 occ.) | n/a | partly consistent: الحاجري's six signs do not fit the key; منكور without م |
+
+## keys_eye/33r.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 88
+- letters: 90
+- measures: {"signs_total": 88, "letters_total": 90, "words": 20, "groups": 19, "aligned_pairs": 88, "surplus_signs": 0, "dropped_letters": 2, "shapes": 24, "singleton_shapes": 8, "singletons": ["S13", "S14", "S18", "S19", "S20", "S23", "S24", "S7"], "repeated_occurrences": 80, "consistency_letter": 0.963, "consistency_skeleton": 0.963, "letters_with_two_or_more_shapes": {"ل": ["S8", "S23"]}}
+- verdict: "partly consistent: 88 signs for 90 letters, 77/80 repeated occurrences (96.3%); 21 of the 24 shapes take one letter. Breaks: الحاجري has six signs (U Yd Lb U Pm U) that do not fit the key (the U cup elsewhere ا, a second ya-barree, a box), so the reading of that group is open; the U cup is also ي once (فجي); the ◺ sign is د (الدر) and ت (كنت); منكور is written without its م."
+- notes: ["Text as enciphered, by the key: منشور فضلك بين الناس مشهور ولفظك الدر منظوم ومنثور / ان كنت وافيت مصرا والعراق فجي بمثل قول [الحاجري: 6 signs, open] / النوم [م]نكور.", "Signs drawn as Arabic letters, sorted by shape (not by name): the ya-barree is م, the plain و is ن, the dotted و is ر, the mountain is و, the hourglass is ل, the square box with X is ك. The U cup (ا, 11 times) and a U with a taller left stem (ي in بين and وافيت) are close; they were separated on a contact sheet (cmp_u.png).", "Counts by eye: 12, 11, 13, 11, 13, 11, 10, 7 = 88 (record 89). 19 dividers for the 19 word ends inside the text.", "Not re-read in this pass: the clear text of الحاجري on 33v l.1-2 against these six signs."]

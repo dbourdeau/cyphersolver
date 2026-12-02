@@ -16,6 +16,14 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 FILMS = [
+    dict(id='ljs51casebook', card='Can you read a tree?', title='Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)',
+         src='ljs51casebook.mp4?v=5', vtt='ljs51casebook.vtt?v=5', poster='ljs51casebook-poster.jpg', secs=235,
+         about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, see why a book of real '
+               'cipher letters is so rare, meet the compiler, very probably Ibn al-Durayhim, see how the keys were rebuilt and the misbound quire found, and watch '
+               'the last leaf give up its love poem.',
+         links=[('ljs51corpus.html', 'Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)'), ('ljs51f48r.html', 'The riddle'), ('qaysarani1350.html', 'The poem')],
+         credit='Manuscript images: University of Pennsylvania Libraries, Kislak Center, LJS 51, via OPenn (public domain). '
+                '3D model and readings: Cyphersolver. Synthetic voice: Kokoro. Original score.'),
     dict(id='siena1496', card='The Emperor’s cipher', title='The Emperor’s Cipher: Maximilian I to Siena, 1496',
          src='siena1496.mp4?v=1', vtt='siena1496.vtt?v=1', poster='siena1496_poster.jpg', secs=190,
          about='Maximilian I, camped at Pisa in November 1496, puts his terms to Siena in a cipher of sixty invented signs. The key was '
@@ -95,11 +103,14 @@ def page(version):
     for f in FILMS:
         track = (f'<track kind="captions" src="{f["vtt"]}" srclang="en" label="English" default>' if f['vtt'] else '')
         links = ' &middot; '.join(f'<a href="{h}">{html.escape(t)} &rarr;</a>' for h, t in f['links'])
+        # Preserve the existing chapter link when the casebook film title changes.
+        heading_id = (' id="can-you-read-a-tree-the-cipher-casebook-"'
+                      if f['id'] == 'ljs51casebook' else '')
         items.append(
             f'<article class="film" id="{f["id"]}">\n'
             f'  <video controls playsinline preload="none" poster="{f["poster"]}" aria-label="{html.escape(f["title"])}, {mmss(f["secs"])}">'
             f'<source src="{f["src"]}" type="video/mp4">{track}</video>\n'
-            f'  <h2>{html.escape(f["title"])} <span class="fl">{mmss(f["secs"])}</span></h2>\n'
+            f'  <h2{heading_id}>{html.escape(f["title"])} <span class="fl">{mmss(f["secs"])}</span></h2>\n'
             f'  <p>{html.escape(f["about"])}</p>\n  <p class="flinks">{links}</p>\n'
             f'  <p class="hv-credit">{html.escape(f["credit"])}</p>\n</article>')
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'

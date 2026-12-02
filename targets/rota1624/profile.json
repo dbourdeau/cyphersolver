@@ -175,7 +175,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 72 tokens, 18 types, it-cinquecento order 4: reading -2.45 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's tables (letter groups L with 20 = n and 70 = o, word signs S) applied to transcription.txt and compared with reading.txt, the letter as one run, clear text kept only as anchors; ticked, barred and prefixed numbers, code 64, unlisted groups and the signs decode.py has no value for are open codes, and the reading's [nn] and {x} are holes. 90 valued units (72 letter groups, 18 signs) all the key's output; 39 of the 41 reading words they fall in exact; 54 open-code units not counted. Two unmarked differences: etc. where the sign & gives et; bracketed in reading.txt, no letter changed: et[c] (twice), with a header line in its Conventions. Replay: reproduces. Weak as a check: the key was recovered from this same leaf through the clear text, and only 41 words carry cipher with a value. One sentence on the marks added to docs/rota1624.html.", "result": "worked"}
  ],
  "outcome": {
   "validation": {

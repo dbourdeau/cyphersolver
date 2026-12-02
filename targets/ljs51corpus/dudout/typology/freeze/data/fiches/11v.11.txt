@@ -1,0 +1,21 @@
+# UNITÉ 11v.11
+
+## Record chains_all.json : 11v.11
+- style: "geometric simple signs: 'ع'/'ك' hooks, bars, 'ل' and 'ن' letter-like shapes, boxes; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "11v l.14: 'فحله وكتبه بخطه السعيد والباء على شكل ب[ت]...' (he solved it and wrote it in his fortunate hand; and the ba is in the shape of ... [doubtful]). 12r l.1-2: 'والبيت من ابيات الشذور في الحجر المكرم لعلي بن موسى الاندلسي وهو' (the verse is one of the 'verses of gold nuggets in the noble stone' by 'Ali ibn Musa al-Andalusi; and it is)"
+- notes: "Verse by 'Ali ibn Musa al-Andalusi, named by the compiler."
+- fit_check: "signs < or about letters: 41 signs vs 44 letters (-3); dividers+1 = 15 groups vs 11 words (+4). Letter count fits; the divider count does not follow the words. The rows have small boxes that I excluded; the earlier raw segmenter total (46+1 = 47) would give +5. Not forced."
+- answered: "yes"
+- plaintext.text: "عجبت له يخفى على المرء ستره ولولاه ما سارت بنا القدمان"
+
+## Ligne keys_eye/REPORT.md
+| 11v.11 | 42 | 43 | 42 | 18 | 7 | 100.0% / 100.0% (35 occ.) | n/a | consistent: the hamza of المرء is not written; سره, not ستره |
+
+## keys_eye/11v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 43
+- measures: {"signs_total": 42, "letters_total": 43, "aligned_pairs": 42, "surplus_signs": 0, "dropped_letters": 1, "shapes": 18, "singleton_shapes": 7, "singletons": ["S2", "S3", "S8", "S9", "S14", "S16", "S17"], "repeated_occurrences": 35, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {"ب": ["S3", "S14"]}, "dividers": 10, "groups": 11, "words": 11}
+- verdict: "key consistent: 42 signs for 43 letters (hamza of المرء not written), 11 groups = 11 words, one letter per shape; ب has two shapes (S3 in عجبت, S14 in بنا); needs ستره corrected to سره"
+- notes: "Rows: 11v segmenter lines 10-12 and one sign at the right of l.13 (the record's lines 11-13 and 14: its folio count is one higher than the segmenter's). Measured 12+14+15+1 = 42 signs (record 41) and 10 dividers (record 14; the record's 'dividers+1 = 15 groups vs 11 words' is a miscount, the groups follow the words exactly). Record error: the sixth word is سره (3 signs S13 S12 S6: س as in سارت, ر as in المر / سارت, ه as in له / ولولاه), not ستره: the verse reads عجبت له يخفى على المرء سره (the record already marked ستره as doubtful). S13 is drawn small in سره and large in سارت; taken as one shape. The last sign of القدمان (ن, S15) stands alone at the right end of 11v l.13, before the compiler's words, the same double curl as the ن of بنا."

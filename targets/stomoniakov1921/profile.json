@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "target": "stomoniakov1921",
-  "title": "Unbroken letter messages to Stomoniakov, Moscow to Berlin, April-June 1921 (NARA M316 rolls 42-43)",
+  "title": "Radiograms to Stomoniakov and Kopp, Moscow to Berlin, April-June 1921 (NARA M316 rolls 42-43): three keys and partial readings recovered, one truncated message partially aligned",
   "documents": [
     {
       "id": "voikov-16jun",
+      "read": "read in part",
       "shelfmark": "NARA RG 59, 861.00, microfilm M316, frame 043-0436",
       "date": "16 Jun 1921",
       "year": 1921,
@@ -14,7 +15,7 @@
         "from": "Moscow",
         "to": "Berlin"
       },
-      "language": "unknown",
+      "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -25,20 +26,22 @@
       },
       "length": {
         "tokens": 451,
-        "distinct": "unknown",
+        "distinct": 26,
         "unit": "letters",
         "measured": true,
         "file": "m0616.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
+        "source": "NARA M316 frame 043-0436 (RG 64 digital copy), re-checked group by group on 28 Nov 2026",
+        "corrections": 0,
         "image_quality": "good",
-        "notes": "Tail lost."
+        "notes": "Kept verbatim as typed on the Constantinople sheet (91 groups = 451 letters + 5 '?' for group 73 '.....' at line 7 group 8 = 456 characters; group 2 is typed as 6-letter LOZQKA for 5-letter LZQKA, and '...........' precedes 00908/24898 where 34 tail letters were lost)."
       }
     },
     {
       "id": "voikov-5may",
+      "read": "read in part",
       "shelfmark": "NARA RG 59, 861.00, microfilm M316, frame 042-0614",
       "date": "5 May 1921",
       "year": 1921,
@@ -48,7 +51,7 @@
         "from": "Moscow",
         "to": "Berlin"
       },
-      "language": "unknown",
+      "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -59,20 +62,22 @@
       },
       "length": {
         "tokens": 208,
-        "distinct": "unknown",
+        "distinct": 24,
         "unit": "letters",
         "measured": true,
         "file": "m0505.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
+        "source": "NARA M316 frame 042-0614 (RG 64 digital copy), re-checked group by group on 28 Nov 2026",
+        "corrections": 0,
         "image_quality": "good",
-        "notes": "Complete."
+        "notes": "Complete (41 five-letter groups + 3-letter final group THA = 208 letters; numbers in clear 01009/32084, RAYON, NR 1533 VOIKOV NR 2161/C, intercepted 12 May 1921)."
       }
     },
     {
       "id": "krasin-16may",
+      "read": "read in part",
       "shelfmark": "NARA RG 59, 861.00, microfilm M316, frame 042-0627",
       "date": "16 May 1921",
       "year": 1921,
@@ -82,7 +87,7 @@
         "from": "Moscow",
         "to": "Berlin"
       },
-      "language": "unknown",
+      "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -93,20 +98,22 @@
       },
       "length": {
         "tokens": 157,
-        "distinct": "unknown",
+        "distinct": 25,
         "unit": "letters",
         "measured": true,
         "file": "m0516.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
+        "source": "NARA M316 frame 042-0627 (RG 64 digital copy), re-checked group by group on 28 Nov 2026 (1 glyph corrected: PINOS -> PDNOS on cipher line 3 group 6)",
+        "corrections": 1,
         "image_quality": "good",
-        "notes": "Complete."
+        "notes": "Complete (31 five-letter groups + 2-letter final group EO = 157 letters; numbers in clear 00602/21574, R A Y O N, Nr 1707/894/S KRASSIN, intercepted 17 May 1921)."
       }
     },
     {
       "id": "lejava-26apr",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, microfilm M316, frame 042-0250",
       "date": "26 Apr 1921",
       "year": 1921,
@@ -116,7 +123,7 @@
         "from": "Moscow",
         "to": "Berlin"
       },
-      "language": "unknown",
+      "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -127,72 +134,77 @@
       },
       "length": {
         "tokens": 226,
-        "distinct": "unknown",
+        "distinct": 23,
         "unit": "letters",
         "measured": true,
         "file": "m0426.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
+        "source": "NARA M316 frame 042-0250 (RG 64 digital copy), re-checked group by group on 28 Nov 2026",
+        "corrections": 0,
         "image_quality": "good",
-        "notes": "Start lost."
+        "notes": "Start lost ('......ICACD' at start, 44 five-letter groups + 6-letter final group ETKOLV = 226 surviving letters; clear footer '26 APRIL 000 26 NR 1428 LEJAVA NR 1876/S---', intercepted 27 April 1921)."
       }
     }
   ],
   "system": {
     "types": [
-      "undetermined"
+      "transposition"
     ],
-    "summary": "Letter groups with near-Russian letter statistics, same headings as the letters deciphered in lejava1921 and voikov1921. No key found, so the system is not shown for these.",
+    "summary": "Incomplete columnar transposition of Latin-transliterated Russian, each radiogram with its own width and column key (W = 23 on m0505, W = 19 on m0516, W = 20 on m0616, height 25/24 on m0426); Q marks the soft/hard sign, X acts as an occasional separator (and kh in VSNKh), and punctuation is spelled out (zpt, tchk, stop, dvoetochie).",
     "symbol_kind": "letters",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 26,
     "diacritics": {
       "used": false
     },
     "homophones": {
-      "used": "unknown"
+      "used": false
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": false
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
-    "key_order": "unknown",
-    "word_division": "unknown",
-    "doubled_letters": "unknown",
-    "sibling_key": "unknown"
+    "key_order": "not applicable",
+    "word_division": "partial",
+    "doubled_letters": "written twice",
+    "sibling_key": "Same transposition family and RAYON discriminant as lejava1921 (W=11) and voikov1921 / voikov1921b (W=24, shared same-day indicator 01135), but each radiogram here carries a distinct indicator pair (01009/32084, 00602/21574, 00908/24898, 00026) and its own width and column permutation."
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "where": "GC&CS read other Soviet links in 1921 (Tiltman); HW 12 and RG 457 6707N not seen; no reading of this message found",
+      "exists": "no",
+      "where": "None found on 28 Nov 2026 across this ledger, issues/PRs, pangoleen/cipher-readings, GitHub, Cryptiana, Tiltman's Experiences 1920-1939, Chernoperov on Kopp, online OCR of DVP SSSR IV (militera.lib.ru) and Sovetsko-germanskie otnosheniya vol. 2 (docs.historyrussia.org), and Russian/English web search; TNA HW 12 and NARA RG 457 6707N were not checked.",
       "found": "not found",
       "used": false
     },
     "inputs": [
-      "images"
+      "images",
+      "transcription",
+      "cleartext context"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Named the catalogue entry and asked to keep attacking the letter traffic.",
+    "human_role": "Project-level on 2 Nov 2026 (fetched NARA frames and ran initial scans). On 28 Nov 2026, Gemini 4 Carbon (via @tttzqw) recovered the keys of m0505, m0516, and m0616 and the surviving column blocks of m0426, re-checked the NARA scans, produced the frozen Wikipedia-only rerun and statistical controls, and revised the package following an adversarial audit by OpenAI Codex (gpt-6.2-astra).",
     "tools": [
-      "NARA catalogue OCR and images",
-      "simulated annealing",
-      "lang engine with a Russian corpus from ru.wikipedia"
+      "NARA catalogue OCR and M316 microfilm scans",
+      "soviet_col_solver.c and soviet_shuf_ctrl.c (multi-threaded C simulated annealing + segment-shift polish under an unbiased Russian order-1..5 log-likelihood-ratio model)",
+      "decrypt_stomoniakov.py, verify_stomoniakov.py, and ru_wiki_corpus.txt.gz (deterministic decoder and SHA-256-frozen Wikipedia-only 100-shuffle + 2,000-random-key verification suite)"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "Gemini 4 Carbon (Google DeepMind; compute and PR via @tttzqw)",
+      "OpenAI Codex (gpt-6.2-astra, adversarial audit)"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-11-02",
-    "last_date": "2026-11-02"
+    "last_date": "2026-11-28"
   },
   "solution": [
     {
       "date": "2026-11-02",
       "kind": "access",
-      "what": "Fetched the OCR of the M316 reels and found runs of 5-letter groups, then fetched the frame image.",
+      "what": "Fetched the OCR of the M316 reels and found runs of 5-letter groups, then fetched the frame images.",
       "result": "worked"
     },
     {
@@ -207,24 +219,152 @@
     {
       "date": "2026-11-02",
       "kind": "solver",
-      "what": "Each message over widths with shuffled controls, Voikov 16 June to 450,000 steps at widths 19-36; level with controls.",
+      "what": "Each message over widths with shuffled controls, Voikov 16 June to 450,000 steps at widths 19-36; level with controls because joint.py used modern zh/h/c/shch transliteration and divided m0616's 456 chars without modeling the 34 lost tail letters or group 2's 6-letter LOZQKA.",
       "result": "failed",
       "technique": [
         "simulated annealing",
         "language-model scoring"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "hypothesis",
+      "what": "Modeled 1921 Moscow-Berlin Latin transliteration (j, z, ch/kh, sch/sz, q, spelled-out zpt/tchk/stop/dvoetochie) and zero-mean log-likelihood ratios across orders 1..5; corrected scan misread PDNOS on 042-0627 and inferred from the decipherment that O in group 2's typed 6-letter LOZQKA on 043-0436 was extraneous (LOZQKA->LZQKA, where single-letter column-2 completions and 0-column row wraps select W=20, tail_lost=34 over window-tied W=21, tail=59).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "solver",
+      "what": "Initial exploratory C annealing run (using Russian Wikipedia extracts plus repeated sibling readings krassin1921/lejava1921/voikov1921 and telegraphic boilerplate) discovered the column permutations of m0505 (W=23), m0516 (W=19), and m0616 (W=20, tail_lost=34) and a tentative 4-col + 5-col two-block alignment of truncated m0426.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "hill climbing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "control",
+      "what": "Frozen pure-Wikipedia rerun and controls (ru_wiki_corpus.txt.gz, zero 1921 telegrams and zero boilerplate; 60% solver split, 40% evaluation split, verify_stomoniakov.py --full-shuf): independently recovered the exact permutations of m0505 (100-shuffle z = 16.01; 2,000-random-key 4-gram z = 16.0), m0516 (z = 9.49; 4-gram z = 10.2), and m0616 (z = 35.98 masked / 42.27 reframed; 4-gram z = 18.5 / 19.2). On start-truncated m0426, the Stage-1 4+5 block alignment scores LP4 = -3.2293 (z = 4.7, LLR5 = +0.8576), whereas the Stage-2 solver finds a competing abutted alignment (yvop+altru, LLR5 = +0.8351, z = 6.23, LP4 = -3.9287), so m0426 remains tentative (decoded, not read).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
     }
   ],
   "outcome": {
-    "method": "not solved",
-    "method_basis": "No key found on any of the four.",
+    "validation": {
+      "date": "2026-11-28",
+      "verdict": "not applicable",
+      "notes": "Columnar transposition of Latin-transliterated Russian (letters unchanged, and no Russian model in lang/): corroborated instead on a SHA-256-frozen pure-Wikipedia split (verify_stomoniakov.py --full-shuf) by 100 full SA+polish runs on shuffled ciphertexts (m0505 z = 16.01, m0516 z = 9.49, m0616 z = 35.98 masked / 42.27 reframed; m0426 competing abutted solver alignment z = 6.23) and 2,000 random-key 4-gram controls on the 40% Wikipedia split (z = 16.0, 10.2, 18.5/19.2, and 4.7 for m0426's tentative Stage-1 two-block alignment; note the Wikipedia pages were also part of Stage 1's exploratory Wikipedia pull)."
+    },
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Complete columnar transposition keys recovered from the ciphertexts for m0505 (W=23), m0516 (W=19), and m0616 (W=20, tail_lost=34) and corroborated by a pure-Wikipedia solver rerun, plus a tentative Stage-1 4+5-column partial block alignment for start-truncated m0426 (decoded, not read).",
     "contribution": [
-      "transcription"
+      "transcription",
+      "key recovered"
     ],
-    "class": "not read",
-    "fraction_read": 0,
-    "key": "none",
-    "verification": [],
-    "notes": "Widths above 36 untested. Some have letter profiles unlike Russian, so the model may be wrong for them."
+    "provenance": "mixed",
+    "class": "read in part",
+    "key": "partial",
+    "fraction_read": 0.508,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Cipher words only (16 Nov 2026 strict rule), measured identically by v10_relabel.measure_detail over reading_m0505.txt (18/33 = 0.545), reading_m0516.txt (19/26 = 0.731), and reading_m0616.txt (29/71 = 0.408): 66 exact words and 64 holes across 130 cipher words (0.508), with every radio/copying slip, missing '?'/tail letter, reframed LOZQKA letter, and supplied word bracketed in both Russian and English; start-truncated m0426.txt is kept 'decoded, not read'.",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "key_file": [
+      "m0616.key.json",
+      "m0505.key.json",
+      "m0516.key.json",
+      "m0426.key.json"
+    ],
+    "credits": [
+      {
+        "who": "gemini4carbon",
+        "role": "solution",
+        "note": "ciphertext-only recovery of the columnar transposition keys of m0505 (W=23), m0516 (W=19), and m0616 (W=20, tail_lost=34, with LOZQKA->LZQKA reframing inferred from the decode and raw 490-cell replay preserved) plus a tentative 4+5 column block alignment of m0426, NARA scan re-check (PDNOS on 042-0627), bracket-mirrored readings and translations, and frozen pure-Wikipedia statistical controls",
+        "date": "2026-11-28"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "voikov-16jun",
+        "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The decoded paper purchase and the order to hold other purchases are intelligible across the supplied letters. Longer reporting clauses rely on substantial bracketed reconstruction. The five words affected by reframing remain marked, with the 490-cell replay retained. Filed texts only."},
+        "label": "00908/24898, Voikov to Stomoniakov via Lutovinov, 16 June 1921",
+        "transcription": "m0616.txt",
+        "decryption": "decryption_m0616.txt",
+        "reading": "reading_m0616.txt",
+        "translation": "translation_m0616.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.408,
+        "summary": "Replying to Stomoniakov's telegram of 8 June, Voikov authorizes buying paper only, withholds approval of remaining purchase orders pending Moscow's confirmation while VSNKh and Narkomzem requisitions are reduced or revised, requests overdue reports on unfulfilled orders and payments, and notes that several clear orders await an STO resolution.",
+        "note": "16 Nov 2026 strict cipher-word count (reproduced identically by v10_relabel.measure_detail): 29 of 71 words (0.408) read as decrypted on reframed decryption_m0616.txt (applying drop_typist_insertion LOZQKA->LZQKA in m0616.key.json; sign-accounted 490-cell replay with LOZQKA intact preserved in decryption_m0616_raw490.txt); 42 holes mark the 34 lost tail letters (column 2 and bottom 9 rows of column 12), group 73's 5-letter static gap, the 5 words touching reframed LZQKA, and single-letter slips."
+      },
+      {
+        "doc": "voikov-5may",
+        "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The decoded categorical refutation and instruction to act without delay carry the sense. The newspaper title is tentative, and the supplied letters in the date and surrounding wording remain marked. The English preserves these limits. No image review."},
+        "label": "01009/32084, Nr 1533 / 2161/C, Voikov to Stomoniakov via Kopp, 5 May 1921",
+        "transcription": "m0505.txt",
+        "decryption": "decryption_m0505.txt",
+        "reading": "reading_m0505.txt",
+        "translation": "translation_m0505.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.545,
+        "summary": "Replying to Berlin's radio No. 1 of 27 April concerning reports in Deutsche Zeitung on monetary questions, Voikov orders an immediate sharp, categorical newspaper refutation and instructs Berlin to act without delay in similar cases henceforth.",
+        "note": "16 Nov 2026 strict cipher-word count (reproduced identically by v10_relabel.measure_detail): 18 of 33 words (0.545) read as decrypted; 15 holes mark 10 words with single-letter slips (incl. [?Deu]tsche) and 5 supplied Russian prepositions."
+      },
+      {
+        "doc": "krasin-16may",
+        "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The concession, order to begin negotiations, and journey to Berlin via Helsingfors and Stockholm are coherent across the filed texts. The restored letters in the command and Stockholm remain visible. Reviewed the filed texts without checking the image."},
+        "label": "00602/21574, Nr 1707/894/S, Krasin to Stomoniakov via Kopp, 16 May 1921",
+        "transcription": "m0516.txt",
+        "decryption": "decryption_m0516.txt",
+        "reading": "reading_m0516.txt",
+        "translation": "translation_m0516.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.731,
+        "summary": "Replying to Berlin's radio No. 1676 of 6 May, Foreign Trade Commissar Leonid Krasin states that the proposed concession is of extreme interest, instructs Stomoniakov to begin negotiations, and announces his departure that day for Berlin via Helsingfors (Helsinki) and Stockholm.",
+        "note": "16 Nov 2026 strict cipher-word count (reproduced identically by v10_relabel.measure_detail): 19 of 26 words (0.731) read as decrypted (after fixing LLM scan misread PINOS -> PDNOS on 042-0627); 7 holes mark 5 slipped/orthographic words and 2 supplied words."
+      },
+      {
+        "doc": "lejava-26apr",
+        "label": "00026, Nr 1428 / 1876/S, Lejava to Kopp, 26 April 1921",
+        "transcription": "m0426.txt",
+        "decryption": "decryption_m0426.txt",
+        "language": "ru",
+        "state": "decoded, not read",
+        "summary": "Start-truncated radiogram from Lejava to Kopp (Luetzowufer 1, Berlin): tentative Stage-1 partial alignment of 9 surviving columns of height 25/24 into a 4-column block and a 5-column block with fragments mentioning department(s), crossing the border, instructions, and reporting.",
+        "note": "Kept 'decoded, not read': tentative Stage-1 two-block alignment (not independently confirmed by the Stage-2 solver, which abuts a reordered 4-column block 'yvop' against 'altru'); the lost prefix before '......ICACD' leaves total width, horizontal placement, and missing internal column count (>=1) undetermined."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Lost prefix before '......ICACD' in lejava-26apr (m0426.txt, leaving total width, horizontal placement, and missing internal column count >=1 between the tentative 4-col and 5-col blocks open)",
+        "blocker": "too-short",
+        "detail": "start of transmission missed by the Constantinople intercept station, leaving holes in every row"
+      },
+      {
+        "item": "34 lost tail letters and group 73's 5-letter static gap in voikov-16jun (m0616.txt), plus single-letter radio/copying slips and omitted telegraphic words across m0505.txt, m0516.txt, and m0616.txt",
+        "blocker": "too-short",
+        "detail": "each radiogram uses a one-off transposition key with no second copy on M316 rolls 40-48"
+      },
+      {
+        "item": "TNA HW 12 and NARA RG 457 6707N SIGINT files",
+        "blocker": "needs-physical-access",
+        "detail": "not digitized online"
+      }
+    ],
+    "notes": "Status: no write-up. Three complete column keys (m0505 W=23, m0516 W=19, m0616 W=20) and one tentative 4+5-column partial block alignment (m0426) recovered ciphertext-only; reading_review is left empty per CONTRIBUTING.md for maintainer review."
   }
 }
