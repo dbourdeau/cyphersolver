@@ -7124,8 +7124,8 @@
    ],
    "what": "1r.2 verse 2: the classifier and a side-by-side comparison with the reference letters give ش for the red letter of 5.1, so word 2 is شريف (or شريب), not ظريف. 5.5 is ح, ج or ع (عاد no longer firm). 4.12, 5.12, 6.8 and word 7 are not settled: too little red is left. Proposal: [.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير. Not deciphered.",
    "result": "partial"
-   },
-   {
+  },
+  {
    "kind": "verification",
    "technique": [
     "key matching",
@@ -7133,6 +7133,36 @@
    ],
    "what": "12v.11 sign snippets checked for the write-up by drawing the viewer's boxes (docs/library/signs.json) on image 0029: the boxes find 14 signs on l.12 and 10 on l.13 against 15 and 11 in the key, so four snippet labels were shifted. Relabelled (sign_relabels.json fixes, applied to sign_catalogue.json and docs/library/decipher.json by hand, the crops for a full rebuild not being in this checkout): l.12 k12 S16->S6, k13 S1->S16; l.13 k5 S4->S5, k6 S13->S4. Still without a box: the gutter S1 at the end of l.12 and a faint S13 between the S4 and S17 of l.13, so the sign list places 32 of 34. The keys_eye inventory block (33 signs, groups 4,2,7,4,3,3,4,4,2) predates the re-read; the alignment gives 34 signs in groups 4,2,7,4,3,4,4,4,2.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "statistical test",
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2: looked for the recto's writing as show-through on f. 1v. The mirrored verso registers to the recto (one correlation peak, z = 6.6), so show-through exists, but the map gives no letter shapes: not for the clear cipher lines, the red glosses or the covered plain copy on lines 9-12.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test",
+    "contextual inference"
+   ],
+   "what": "1r.2 verse 2: joint decode from the red-hand classifier's probabilities, the fixed letters, the sign identity 6.12 = 7.1 and corpus word and word-pair counts. It supports شريف and ثاير, ranks متي, حتي, ستي, فتي for word 1 and جاه, جاد, عاد, حاد for word 3 without separating them, and puts البراري beside الدراري for word 6. Nothing new is fixed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test",
+    "contextual inference"
+   ],
+   "what": "1r.2 verse 2: metre search rerun on the current letters, allowing the dropped first short (kharm) that verse 1's own second half shows. Vowelled corpus forms per word slot, half-line break after word 3, 4 or 5: no line of real words scans as tawil and makes sense. A lexicon-free check shows the letter skeleton itself can scan, so the proposed words are what fail; by hand, ال[.]راري with a long final i cannot be placed in a tawil half-line before a three-sign word and ابن ثاير. The metre points at words 5-7.",
+   "result": "failed"
   }
  ],
  "outcome": {

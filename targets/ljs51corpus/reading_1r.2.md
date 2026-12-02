@@ -513,3 +513,39 @@ Route 2, the red reader's hand from the whole manuscript (redref.py, red1r2.py, 
   Agreeing with the earlier reading at 0.5 or more: 6.3 ت, 6.4 ل, 6.6 ا, 7.3 ا, 6.11 ر.
 - Proposal now: [.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير (was [.]تي ظريف عاد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير).
 - What is left cannot come from this image: 4.12, 5.12, 6.8 and word 7 have too little red left for any reader.
+
+## Verso show-through and joint decode (2 Dec 2026)
+
+Two further tests on verse 2 (2 Dec 2026, later; no reading):
+- Show-through on the verso. The mirrored image of f. 1v (0084_0007) was registered to f. 1r by correlating the recto's
+  black ink with the verso's paper tone after its own ink was masked (`solve_1r2/showthrough_reg.py`): one clear peak,
+  88 px across and 8 px up, z = 6.6, so recto ink does show on the back. The show-through map
+  (`solve_1r2/showthrough.py`) is far too weak to give letter shapes: the well-preserved cipher lines 5-6 cannot be
+  made out on it, the red glosses leave nothing, and the band of the covered plain copy (lines 9-12) shows only paper
+  texture. Closed, negative.
+- Joint decode (`solve_1r2/joint.py`). Evidence combined: the red-hand classifier's probabilities at the open places,
+  the fixed letters at places written with verse 1 signs, the identity of the signs 6.12 and 7.1, and word and
+  word-pair counts from the verse corpus. Best per word: word 1 متي, then حتي, ستي, فتي; word 2 شريف, then غريب, شريب;
+  word 3 جاه, جاد, عاد, حاد within one unit; word 6 البراري, then الدراري, السراري; word 9 ثاير. Word 4 does not come
+  out as بالمطيه (the classifier has no usable red at 5.12 and 6.1, and the word is rare), so that word rests on the
+  sign evidence alone. Word 7 with the sign of 6.12 in the middle: فيا, ليك, ويا, ايا lead, none separated.
+  The decode supports شريف and ثاير, puts ب beside د at 6.8 (البراري, "the wilds", against الدراري), and separates
+  nothing at 4.12, 5.5 or word 7. No change to the proposal; verse 2 stays not deciphered.
+
+## Metre search on the current letters (2 Dec 2026)
+
+Metre search rerun on the current letters (2 Dec 2026, later; no reading):
+- Verse 1 rescanned by hand: first half regular tawil (faulu mafailun faulu mafailun); second half
+  (ذو سوره فاقت علي كل زاير) opens with a long syllable, i.e. tawil with the first short dropped (kharm). So the
+  licence is in the sender's own verse and was allowed in the search.
+- `solve_1r2/metre3.py` with `cfg8.json`: vowelled forms from the verse corpus for each word slot, kept only if the
+  half-line scans as tawil, full or with kharm; half-line break tried after word 3, 4 and 5. With the current letters
+  (.تي / شري. / [جحخع]ا. / بالم..ه // تل. / ال.رار. / ... / ابن / .اير) no break gives a line of real words that
+  both scans and makes sense. Breaks after word 3 and word 4 die outright; the others return only strings such as
+  تَلَّةٍ الدراري عَلَيَّ ابن ..., which are not Arabic sentences.
+- `solve_1r2/metre4.py` (no lexicon, every vowelling of the letter skeleton allowed): the skeleton can be made to scan,
+  so the sign count alone does not rule tawil out. What fails is the set of words proposed.
+- By hand: with word 6 read as ال[.]راري (long final i) no placement in a tawil half-line works, whatever word 7 is
+  (after it four metrical positions remain before ابن, and word 7 has three signs). So if the line is tawil, word 6
+  does not end in a long i, or the words around it are misread. The metre therefore points at words 5 to 7, the
+  stretch with the least red ink left.
