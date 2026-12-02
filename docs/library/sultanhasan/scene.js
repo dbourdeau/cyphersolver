@@ -11,12 +11,46 @@ import { addReadingTable } from '../reading-table.js';
 const metresToBookUnits = 1 / .18;
 const floorY = 1.9, tableHeight = .74;
 export const tableTop = new THREE.Vector3(30, floorY + tableHeight, -.2);   // model metres: qibla iwan, x 16..43, z -10..10
+// The lent books: nothing documents the complex's library or its cases, so no bookcase is invented. The books are
+// set out flat, in low piles, on a second copy of the reading table, to the reader's left in the iwan (viewer units,
+// the reading table's top at the origin; the iwan is about 20 m wide, so it stands well clear of the walls). No
+// label, slip or sign of ours is added: the iwan is a place of prayer beside the founder's tomb.
+export const LEND = { x: -15, z: 0, width: 4.4, depth: 7.6 };
+const hash = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
+export function sultanHasanShelfLayout(entries) {
+  const up = new THREE.Vector3(0, 1, 0), outward = new THREE.Vector3(1, 0, 0);        // towards the reading table
+  const along = new THREE.Vector3().crossVectors(up, outward).normalize();
+  const basis = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(along, up, outward));
+  const centre = new THREE.Vector3(LEND.x, 0, LEND.z);
+  const COLS = [-2.8, -1.4, 0, 1.4, 2.8], ROWS = [1.42, 0, -1.42], PER = 5;          // five piles along, three deep
+  const slots = [];
+  let k = 0;
+  for (const row of ROWS) for (const col of COLS) {
+    let y = 0;
+    for (let n = 0; n < PER && k < entries.length; n++, k++) {
+      const e = entries[k];
+      const h = .055 + .0022 * Math.min(26, e.leaves || 12), w = .86 + .1 * hash(e.id + 'w'), d = 1.14 + .1 * hash(e.id + 'd');
+      const yaw = new THREE.Quaternion().setFromAxisAngle(up, (hash(e.id + 'yaw') - .5) * .16);
+      const p = centre.clone().addScaledVector(along, col + (hash(e.id + 'a') - .5) * .08)
+        .addScaledVector(outward, row + (hash(e.id + 'o') - .5) * .06).setY(y + h / 2 + .002);
+      slots.push({ id: e.id, w, h, d, upright: false, spineSide: 1, bay: 0,
+        matrix: new THREE.Matrix4().compose(p, yaw.multiply(basis.clone()), new THREE.Vector3(1, 1, 1)) });
+      y += h + .003;
+    }
+  }
+  return { slots, along, outward, centre: centre.clone().setY(.4), stand: centre.clone().addScaledVector(outward, 9).setY(3) };
+}
 
 export async function furnishSultanHasan(scene, anisotropy) {
   const wood = new THREE.MeshStandardMaterial({ color: 0x5a3d26, roughness: .84 });
   addReadingTable(scene, wood, {
     width: 8.6, depth: 4.6, floor: -tableHeight * metresToBookUnits, thickness: .24, leg: .27,
   });
+  const lending = addReadingTable(scene, wood, {
+    width: LEND.width, depth: LEND.depth, floor: -tableHeight * metresToBookUnits, thickness: .24, leg: .27,
+  });
+  lending.name = 'Second reading table (the lent books)';
+  lending.position.set(LEND.x, 0, LEND.z);
   new THREE.TextureLoader().load(new URL('../zahiriyya/walnut.jpg', import.meta.url).href, texture => {
     texture.colorSpace = THREE.SRGBColorSpace;
     texture.anisotropy = anisotropy;

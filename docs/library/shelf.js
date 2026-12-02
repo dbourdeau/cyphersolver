@@ -441,7 +441,12 @@ export async function addShelf({ world, camera, element, current, active, onTake
     const distance = Math.max(7, (size.y + .9) / (2 * half * band));
     // move the aim up so the books' middle lands in the middle of the band, not of the screen
     const target = mid.clone().add(new THREE.Vector3(0, shift * 2 * half * distance, 0));
-    return { position: target.clone().addScaledVector(facing, distance), target };
+    const position = target.clone().addScaledVector(facing, distance);
+    // books lying flat on a table (no case): look down on the piles, about thirty degrees, instead of at their edges
+    if (!books.some(m => m.visible && m.userData.bay === bay && m.userData.slot?.upright)) {
+      position.addScaledVector(facing, -distance * .14).y += distance * .52;
+    }
+    return { position, target };
   }
   return {
     take, viewpoint, books, bays, cards,

@@ -1693,10 +1693,11 @@ if (MOGILA && !SULTANHASAN && !DESK) Promise.resolve(roomReady).then(() => Promi
   .then(([{ addWordmarkSign }, { SIGN }]) => addWordmarkSign(scene, { ...SIGN, camera, anisotropy: maxAniso }))
   .then(sign => { tickers.push(now => sign.update(now)); window.__sign = sign; redraw = true; })
   .catch(error => console.warn('The name board could not be placed.', error));
-// the Sultan Hasan model has no bookcase (nothing documents the complex's library): no shelf there
-if ((!EMBED || MOGILA) && !SULTANHASAN) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
-  MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
-  layout: room?.mogilaShelfLayout ?? null, look: MOGILA ? 'scan' : 'room',
+// the Sultan Hasan model has no bookcase (nothing documents the complex's library): its lent books lie flat on a
+// second reading table (sultanhasan/scene.js), with no label or sign
+if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
+  SULTANHASAN ? import('./sultanhasan/scene.js') : MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
+  layout: room?.sultanHasanShelfLayout ?? room?.mogilaShelfLayout ?? null, look: MOGILA && !SULTANHASAN ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
   onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); },
