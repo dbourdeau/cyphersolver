@@ -67,7 +67,7 @@ word alone: 2.11 م, 3.1 غ, 3.8 س, 3.11 ه.
 
 ## Verse 2 (not read)
 
-[?]تي [?]ري[?] عاد بالم[??]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير
+[?]تي [?]ري[?] عاد بالم[?] [?]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير
 
 The letters below are the state of the work, not a reading: no wording of the open words gives a line that scans, so
 one or more of these letters is wrong. An independent second pass over the red letters (a second model instance, not
@@ -78,8 +78,8 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 |---|---|---|---|
 | 4.12 | yes | ? | tall wavy stroke, a sign verse 1 does not use; red: a hook or cup, not readable |
 | 4.13 |  | ت? | stem and loop, the sign of 6.3 (ت); red: one thick stroke |
-| 4.14 |  | ي | smudged bars; red: a small cup |
-| 5.1 | word | ? | three bars; red: a large ك, ق or ف shape |
+| 4.14 |  | ي | smudged bars; red: a small cup (at 5x: a bowl with two marks above it, ت rather than ي) |
+| 5.1 | yes | ? | three bars; red: a large ك, ق or ف shape |
 | 5.2 |  | ر | reviewer: the crossed loop; red: a small hook |
 | 5.3 |  | ي | flat bowl, the sign of 2.7; red: a small cup |
 | 5.4 |  | ? | stem and bowl, close to 6.3; red: a flat stroke (ت, ب, ف or ن) |
@@ -91,7 +91,7 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 5.10 |  | ل | red: ل |
 | 5.11 |  | م | ring on a stem with a blob, the sign of 2.13; red not readable |
 | 5.12 |  | ? | ladder-like sign; red: three dots and no letter body |
-| 6.1 |  | ? | a 7-like sign with bars; red: two specks |
+| 6.1 | yes | ? | a 7-like sign with bars; red: two specks |
 | 6.2 |  | ه | red: a small ring; upright zigzag with a dot |
 | 6.3 | yes | ت | red: flat bowl with two dots; stem and loop |
 | 6.4 |  | ? | a plain circle, a sign of its own (reviewer) and not the ل sign; red: a clear ل |
@@ -113,7 +113,36 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 7.8 |  | ي | two bars; red: a wedge with a tail, perhaps a hamza |
 | 7.9 |  | ر | crossed loop; red: hook |
 
-A divider stroke follows 7.9 and closes the cipher (box review). In the div column, `word` marks a word break that the
-words need but that has no divider stroke on the page: the box review (reviewed_boxes.json, 1 Dec 2026) found none
-before 5.1, which follows a line end, or before 7.3, which has two dots above it and no stem (corrected 2 Dec 2026;
-these two were marked as dividers before).
+Dividers (2 Dec 2026, with the second attempt below): a divider stroke follows 7.9 and closes the cipher (box review).
+The dividers after 4.14 (before 5.1) and after 5.12 (before 6.1) are on the enlarged crops of the worn line ends but not
+in the reviewed boxes; the one before 6.1 is new and makes ten word groups. In the div column, `word` marks a word break
+that the words need but that has no divider stroke on the page: before 7.3 there are two dots above the sign and no stem.
+
+## Verse 2, second attempt (1 Dec 2026)
+
+Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not read):
+- Word division. Enlarged crops of the worn left ends of lines 4-6 show a word divider (dots over a stem) after 4.14,
+  after 5.12 and after 6.12. The one after 5.12 is not in the reviewed boxes: with it, 5.8-5.12 (بالم + one sign) is a
+  word and 6.1-6.2 (one sign + ه) is a word of its own, ten word groups instead of nine. Left of the divider that closes
+  line 6 there is more faint ink (a short upright stroke and two low strokes, about x 700-780 of the master): possibly a
+  lost sign at the line end, not established.
+- 6.12 and 7.1 (one sign, label S29) have the form of verse 1's ي at 4.9 (an open C), fainter and with a heavier top.
+  As ي they give ال[?]راري (البراري, الدراري, الذراري, السراري are the words of that shape in the verse corpus) and
+  ي + the abraded 7.2, which with the next word would be يا ابن ثاير. That wording does not scan: a tawil line must
+  end short-long-long-short-long-short-long, and راري يا ابن ثاير puts a long syllable where the first short is needed.
+  So one of 6.10 (ا, by shape; its red letter is gone), S29 = ي, or the two-sign count of 7.1-7.2 is wrong.
+- Syllable count. With 36 signs and the long vowels and closed syllables that the firm pieces already hold, the line
+  as counted has at most about 25 syllables; tawil needs 28. Signs are missing from the count, or the line is defective
+  (verse 1's second half is itself one syllable short as read: ذو سوره where له سوره or وذو سوره would scan).
+- Searches. Web search for the verse 1 wording and for its key words: nothing. Verse corpus (788,143 verses): 41 verses
+  end in ثاير, none with ابن before it and none with عاد, بالم or a word of the ال[?]رار[?] shape; word-pair search
+  over the slots (each open sign as any letter) gave no pair that carries across two slots except يا ابن.
+- Red letters looked at again at 5x and 6x: over 4.14 a bowl with two marks above it (ت rather than ي); over 6.3 a
+  bowl with dots (ت or ن); over 6.4 a clear ل; over 6.2 a ring (ه). None of this fixes a word.
+- Metre search (solve_1r2/metre.py, metre2.py): vowelled word forms from the verse corpus (317,196 bare forms) are
+  fitted to each word slot's sign pattern, and a beam keeps only word sequences that scan as tawil, ranked by word
+  and word-pair counts. Check on verse 1: the line scans only with a short-long word where ذو stands (له, لها, على
+  come out), so verse 1's second half is a syllable short as written. Verse 2 with the 36 signs as read and the ten
+  word groups: no sequence scans. With the looser settings (second foot free, word 7 of two to four letters, a lost
+  first letter, a lost word before word 7, words 4 and 4b joined) sequences scan, but none makes a sentence. Verse 2
+  stays unread: the open signs and the missing syllables leave the line under-determined.

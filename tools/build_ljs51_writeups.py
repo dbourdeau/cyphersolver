@@ -372,7 +372,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
             reading = (f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">'
                        f'{escape(paragraphs[0].removesuffix(" [... 9]"))}</blockquote>'
                        "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
-                       "from the sign shapes and from the sense; it scans in the metre ṭawīl. Verse 2, 36 signs in 9 word "
+                       "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
                        "groups, is not read: its letters so far do not make a line (see below).</p>")
         elif len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
