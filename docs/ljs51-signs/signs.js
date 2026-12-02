@@ -7,6 +7,10 @@
   try { [cat, signs, pages] = await Promise.all([get('catalogue.json'), get('../library/signs.json'), get('../library/pages.json')]); }
   catch (e) { $('loading').textContent = 'The sign catalogue could not be loaded.'; return; }
   try { shapeOf = (await get('shape_of.json')).shapes; } catch (e) { /* the shape column is optional */ }
+  // ciphers the shape grouping covered (a label missing from shape_of.json there is a shape of its own)
+  const shaped = new Set(Object.keys(shapeOf).map(k => k.slice(0, k.lastIndexOf('/'))));
+  // ciphers written up as targets of their own, not as ljs51-cipher-<id>.html
+  const OWN_PAGES = { '48r.8': 'ljs51f48r.html', '106v.6': 'qaysarani1350.html' };
   const chains = Object.keys(cat.chains);
   const folio = {}; pages.forEach(p => { folio[p.id] = p.label.replace(/^fol\. /, 'f. '); });
   const pageIndex = {}; pages.forEach((p, i) => { pageIndex[p.id] = i; });
@@ -39,7 +43,7 @@
     $('title').textContent = 'Cipher ' + c;
     const n = Object.values(labs).reduce((s, v) => s + v.length, 0);
     const pagesOf = [...new Set(Object.values(labs).flat().map(x => x[0]))].map(id => folio[id]).join(', ');
-    $('meta').innerHTML = `${Object.keys(labs).length} signs · ${n} occurrences · ${pagesOf} · <a href="../ljs51-cipher-${c.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.html">write-up</a>`;
+    $('meta').innerHTML = `${Object.keys(labs).length} signs · ${n} occurrences · ${pagesOf} · <a href="../${OWN_PAGES[c] || 'ljs51-cipher-' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html'}">write-up</a>`;
     const rows = $('rows'); rows.replaceChildren();
     for (const [l, inst] of Object.entries(labs)) {
       const row = document.createElement('div'); row.className = 'row'; row.id = c + '/' + l;
@@ -47,7 +51,7 @@
       const letter = Object.keys(letters).sort((a, b) => letters[b] - letters[a]).join(' / ') || '—';
       const sh = shapeOf[c + '/' + l];
       row.innerHTML = `<div class="lab"><b>${l}</b> · ${inst.length}<span class="ar" lang="ar">${letter}</span>` +
-        (sh ? `<a class="shp" href="shapes.html#shape-${sh[0]}" title="the same shape in ${sh[1]} ciphers">shape ${sh[0]} · ${sh[1]} ciphers</a>` : '<span class="shp">own shape</span>') + `</div>`;
+        (sh ? `<a class="shp" href="shapes.html#shape-${sh[0]}" title="the same shape in ${sh[1]} ciphers">shape ${sh[0]} · ${sh[1]} ciphers</a>` : (shaped.has(c) ? '<span class="shp">own shape</span>' : '<span class="shp" title="this cipher was added after the shape grouping">not grouped by shape</span>')) + `</div>`;
       const sn = document.createElement('div'); sn.className = 'sn';
       inst.forEach(([id, line, k, let_, how], j) => {
         const t = tileOf(id, line, k); if (t == null) return;
