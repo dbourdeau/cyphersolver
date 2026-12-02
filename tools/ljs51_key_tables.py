@@ -31,7 +31,8 @@ NO_TABLE = {"1r.2"}
 # came from, for the table's opening sentence
 COMPANIONS = {
     "106v.6": ("qaysarani1350.html", "the key recovered above (the compiler&rsquo;s solution is lost with the end of the "
-                                     "volume; the transcription counts 89 signs, and the snippets place those that have a box in the sign list)"),
+                                     "volume; the transcription counts 89 signs, and the snippets place those that have a box in the sign list, checked "
+                                     "against the scan on 2 Dec 2026; the lam-alif sign J, and Y D M at the start of line 2, have none yet)"),
     "48r.8": ("ljs51f48r.html", "the key recovered above"),
 }
 _cache = {}
@@ -179,11 +180,12 @@ def main():
         cp = DOCS / page
         if not cp.exists():
             continue
-        text = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", cp.read_text(encoding="utf-8"), flags=re.S)
+        # idempotent: the block and the blank lines around it go, then come back as one blank line on each side
+        text = re.sub(r"\n*" + re.escape(START) + r".*?" + re.escape(END) + r"\n*", "\n\n", cp.read_text(encoding="utf-8"), flags=re.S)
         block = key_section(chain, h3="Every sign, as drawn on the page", source=source)
         m = re.search(r'<h2 id="reading"', text)
         if block and m:
-            text = text[:m.start()] + block + "\n\n" + text[m.start():]
+            text = text[:m.start()].rstrip("\n") + "\n\n" + block + "\n\n" + text[m.start():]
             done += 1
         cp.write_text(text, encoding="utf-8", newline="\n")
     # the tree script has its own write-up: every tree by letter at the end of its section 04

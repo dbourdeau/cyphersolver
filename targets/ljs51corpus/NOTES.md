@@ -213,6 +213,9 @@ the ten recurring signs cover 35 of the 41 signs and keep one letter each except
 2 Dec 2026, 12v.11 write-up: the viewer's boxes find 14 signs on l.12 and 10 on l.13 (key: 15 and 11), so four
 snippet labels were shifted; relabelled in sign_relabels.json (l.12 k12 S16->S6, k13 S1->S16; l.13 k5 S4->S5, k6 S13->S4).
 The gutter S1 of l.12 and a faint S13 on l.13 have no box (sign list: 32 of 34 placed). Open: boxes for those two.
+2 Dec 2026, 106v.6 snippets checked on image 0217: lines 3-7 right; line 1 box k6 (lettered J) is the small alif
+above the line, un-lettered (J, K, T of line 1 have no box); line 2 had no lettered box, seven lettered (sign_relabels.json
+adds). Sign list: 81 of 89 placed. Open: boxes for J, the K T of line 1 and the Y D M of line 2.
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
@@ -813,5 +816,5 @@ checked by eye, one reader, against the companion samples and the transcriptions
 (round "companion 1 Dec 2026"): 106v l.6, 9, 11, 12 and 48v l.2 shifted by one where the segmenter cut too many or too
 few boxes; 106v l.7 (the damaged line) cannot be matched box by box and is left unlettered. 48r l.9: the boxes run
 Q W where the transcription has W Q (الاكانف); recheck_2x.md reads it as the scribe's transposition, so it was left as
-transcribed (the box order may come from overlapping boxes). Open: the shape grouping (shapes/page.py) predates the
+transcribed (the box order may come from overlapping boxes). Settled 2 Dec 2026: the page has Q W (re-read at 4x), the transcription is corrected and the transposition withdrawn (targets/ljs51f48r/NOTES.md, Correction). Open: the shape grouping (shapes/page.py) predates the
 companions, so their signs show "not grouped by shape"; a second reader has not checked their boxes.

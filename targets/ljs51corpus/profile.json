@@ -7213,6 +7213,14 @@
    "result": "partial"
   },
   {
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "106v.6 sign snippets checked against image 0217 by drawing the viewer's boxes (docs/library/signs.json) and comparing with targets/qaysarani1350/transcription.txt. Lines 3-7: every lettered box is the transcribed sign. Line 1: the box lettered J is the small plain alif above the line (not a cipher sign; un-lettered), and J, K and T before the second divider have no box. Line 2: no box was lettered; seven confident boxes lettered (K M H N K H Z, sign_relabels.json adds), those on the divider and the damaged patch left open, and Y D M at its right end have no box. Sign list: 81 of 89 signs placed under 21 labels (J has none).",
+   "result": "worked"
+  },
+  {
    "date": "2026-12-02",
    "kind": "control",
    "technique": [
