@@ -34,8 +34,9 @@ Deviations declared before the measure (`ADDENDUM-PREREG-v2.md`):
 - E4: the orchestrating agent knew the v1 key and the clear of the training lines; it displayed no test line.
 - E5: signs absent from training decode as "#".
 
-After the measure, not changed: from about P2-L18 the transcription notes u/v as `Zh` (key: *ff*) instead of `Z`;
-this causes most misses at the end of p. 2.
+After the measure, not changed: from about P2-L18 the transcription notes u/v as `Zh` (key: *ff*) instead of `Z`.
+A blind sign plate (`planche-zh-0212/`, below) confirmed it at 16 of 17 places; the correction gives 284 exact words
+instead of 277 but leaves the 25 misses (94.0 %), which come from nomenclator codes unseen in training.
 
 ## v1 (failed, kept for the record)
 `PREREG-fourquevaux-v1.md`, `KEY-v1.json`, `transcription/RELEVE-P1.txt`, `SIGNES.md`, `RELEVE-NOTES.md`,
@@ -46,3 +47,16 @@ re-reading of L01-L02 on better photographs, made before the v2 pre-registration
 the wrong way round (see NOTES.md).
 
 `tools/show.py` is a training-only display helper.
+
+## Blind sign plate (`planche-zh-0212/`, after the measure, not a new test)
+- `REGLE-SELECTION.md` (rule v2) with `REGLE-SELECTION-v2.sha256` (hashed 20:39:05 CET, 2 Dec 2026, before any answer)
+  and `REGLE-SELECTION.sha256` (v1, before any thumbnail; `REGLE-SELECTION.md`, `make_spec.py` and `make_planche.py`
+  were revised for v2, so those lines of the v1 file no longer match, as expected).
+- **Withheld:** `spec.json`, `spec-v2.json` and `scripts/` are not committed: they hold crop coordinates of the private
+  photographs and local paths. Their hashes stay listed, so check with
+  `shasum -a 256 --ignore-missing -c REGLE-SELECTION-v2.sha256`. No thumbnail or image is published.
+- `reponses-fourquevaux-zh-0212.json`: Brice Dudout's answers (exported 22:14:37 UTC); SHA-256 `192224ea…1db89`,
+  listed in `ADDENDUM-PLANCHE-ZH-0212.sha256` under its local path `../_planches-reponses/`.
+- `ADDENDUM-PLANCHE-ZH-0212.md` (+ `.sha256`): results. Hidden controls 3/3. Of 17 `Zh` labels tested in P2-L19..L35,
+  16 are `Z`, 1 undecided. Corrected, the raw decode gives 284 exact words instead of 277, still 25 misses: 94.0 %.
+  The frozen transcription, key and measure are not changed.

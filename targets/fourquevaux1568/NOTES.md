@@ -83,15 +83,18 @@ a word counts as read by sense when at least half its letters are right, and as 
 The only portion fixed before the result is the whole test portion, and it reaches **94 %, under 95 %**. The 98 % on
 the first 920 letters comes from a split made after the measure, so we do **not** use it to claim "read".
 
-The cause of the drop is known but not corrected: from about P2-L18 the blind transcription notes the u/v sign (ʒ with
-a stem) as `Zh` instead of `Z` (P2-L01..L17: Z 41 / Zh 2; P2-L18..L36: Z 3 / Zh 40). The key reads `Zh` as *ff*, which
-gives "pfblier" for "publier". This is a labelling drift in the transcription, not a key error. A label correction
-checked sign by sign on the image (blind plate) could lift it, but the test portion is spent: such a correction would
-be a reading aid, not a new test.
+From about P2-L18 the blind transcription notes the u/v sign (ʒ with a stem) as `Zh` instead of `Z` (P2-L01..L17:
+Z 41 / Zh 2; P2-L18..L36: Z 3 / Zh 40); the key reads `Zh` as *ff* ("pfblier" for "publier"). A blind sign plate (`dudout/planche-zh-0212/`, 3/3 hidden controls, answered by Brice Dudout on 2 Dec 2026) confirmed the u/v `Zh` drift at 16 of 17 tested places (one undecided).
+Correcting those labels gives **284 exact words instead of 277 but leaves 25 misses (94.0 %)**: the drift lowers the
+quality of the decode, not the count of misses. The remaining misses come from nomenclator codes unseen in training
+(que, Sa Majesté, ce, aux…) and from one `Ib` (= f) where the sense needs *i* ("qfofilz" for "quoi ilz"), not from the
+drift. Our first explanation of the 94 % (the drift) was wrong. Status stays **read in part**. The measure itself is
+not changed: the plate is a reading aid on a spent portion, not a new test (`dudout/planche-zh-0212/ADDENDUM-PLANCHE-ZH-0212.md`).
 
 ## Transcription doubts
-- `Zh` / `Z` (p. 2, from L18) - read: decoded as frozen (`Zh` = ff); checked: decode against Douais, label counts; the
-  drift above; the label was not changed after the measure.
+- `Zh` / `Z` (p. 2, from L18) - read: decoded as frozen (`Zh` = ff); checked: decode against Douais, label counts; blind
+  sign plate (3/3 controls): Z at 16 of 17 tested places, 1 undecided; the frozen transcription is not changed, the
+  correction lives in the plate addendum.
 - `OO` vs `OOb` vs `OOa` (all pages) - read: OOb = a, OOa = o, OO = o; checked: training alignment, decode; v1 had
   merged them; the v1 addendum's guess (rising stroke = a) is refuted by the v2 training.
 - `4d?` (P1-L13, L19) - read: 4 (n); checked: image, decode; the dot may be a stain.
@@ -101,8 +104,9 @@ be a reading aid, not a new test.
   decoded "#"); checked: image, decode; listed with positions in `dudout/transcription/RELEVE-V2-NOTES.md`.
 
 ## Remaining gaps
-- p. 2 from L18: about 21 words missed by the raw decode because of the `Zh`/`Z` drift - blocker: illegible; needs a
-  blind sign plate on the image (labels only), not a new key.
+- p. 2 from L18: 21 words missed by the raw decode; the `Zh`/`Z` drift was checked by a blind plate and corrected
+  (labels only), but the misses stay: they are nomenclator codes unseen in training and one `Ib`/i - blocker:
+  open-codes.
 - p. 3 not transcribed (kept as a held-out reserve) - blocker: not-attempted.
 - Nomenclator codes seen only in the test portion (U, =, M, Cqb, BZ, Zo, Lu, 4t, sl, l) decode as "#" - blocker:
   open-codes; their values are given by Douais's text but were not added to the frozen key.

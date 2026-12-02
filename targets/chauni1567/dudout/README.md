@@ -26,3 +26,16 @@ coordinates. Its hash (`48ef38e5…ebd18f`) stands in `SHA256-RELEVE.txt`, so `s
 Command run once: `python3 -I tools/mesure.py KEY-v1.json transcription/RELEVE.txt LEXIQUE.txt --mesure`.
 `tools/show.py` is a display helper. Values after the re-reading and the family key are in `../family-mapping.md`;
 KEY-v1 is not changed.
+
+## Blind sign plate (`planche-0212/`, reading aid, not a new test)
+- `REGLE-SELECTION.md` (rule v2) with `REGLE-SELECTION-v2.sha256` (hashed 20:39:05 CET, 2 Dec 2026, before any answer)
+  and `REGLE-SELECTION.sha256` (v1, before any thumbnail; the rule and two scripts were revised for v2, so those lines
+  of the v1 file no longer match, as expected).
+- **Withheld:** `spec.json`, `spec-v2.json` and `scripts/` are not committed: they hold crop coordinates of the private
+  photographs and local paths. Their hashes stay listed, so check with
+  `shasum -a 256 --ignore-missing -c REGLE-SELECTION-v2.sha256`. No thumbnail or image is published.
+- `reponses-chauni-0212.json`: Brice Dudout's answers (exported 22:15:40 UTC); SHA-256 `63536274…a7ac5b1ac`, quoted in
+  the addendum.
+- `ADDENDUM-PLANCHE-CHAUNI-0212.md` (+ `.sha256`): results. Hidden controls 3/3. R31 n°28 and R34 n°5 are `inf` (b):
+  "{brusler} {vif}" and "pourra il {bi}[en]" (+3 words); R28 n°1 and V02 n°1 undecided (unchanged). About 255/280,
+  about 91 %: still read in part. KEY-v1 and the frozen files are not changed.

@@ -165,9 +165,9 @@
   "key_file": "dudout/KEY-v2.json",
   "gaps": [
    {
-    "item": "p. 2 from L18: about 21 words missed by the raw decode because the blind transcription notes u/v as Zh (ff) instead of Z",
-    "blocker": "illegible",
-    "detail": "Needs a blind sign plate on the image (labels only); the test portion is spent, so a correction would be a reading aid, not a new test"
+    "item": "p. 2 from L18: 21 words missed by the raw decode",
+    "blocker": "open-codes",
+    "detail": "The Zh/Z labelling drift was confirmed by a blind sign plate (3/3 controls, 16 of 17 places) and corrected: 284 exact words instead of 277, still 25 misses (94.0 %). The misses are nomenclator codes unseen in training and one Ib/i, not the drift"
    },
    {
     "item": "p. 3 not transcribed",
@@ -192,7 +192,7 @@
     "state": "read in part",
     "read_share": 0.94,
     "summary": "Charles IX tells Philip II that his peace talks with the Huguenots after the Surprise de Meaux and the siege of Paris were a feint to gain time, arm the Catholics and keep the German Protestant princes from helping the rebels.",
-    "note": "Plaintext existing (Douais 1897 no. LXXIII). 94 % of the words read by sense on the pre-registered test portion (394/419; 277 exact), under the 95 % rule; the misses at the end of p. 2 come from a labelling drift in the transcription, not from the key.",
+    "note": "Plaintext existing (Douais 1897 no. LXXIII). 94 % of the words read by sense on the pre-registered test portion (394/419; 277 exact), under the 95 % rule. A blind sign plate confirmed a Zh/Z labelling drift at the end of p. 2; corrected, it gives 284 exact words but still 25 misses (94.0 %), which come from nomenclator codes unseen in training.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",

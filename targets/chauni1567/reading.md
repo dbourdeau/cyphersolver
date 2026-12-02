@@ -22,9 +22,9 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
   abuse l'auctorité royale « que tu luy as donnée… ».
 - **R28-R32**: {Lors} le plus jeune ‹uc› : « nous devrions estre ung an ‹en oe› et aller partout ‹ou d ron ira› ; si
   executerons-nous nostre entreprise. » Le vieil luy respondit : « A ma volonté qu'il l'eust desja dans son estomach,
-  et que l'on me deust ‹orus le ruif› tout à l'heure. » {Dieu} {ne luy repliqua}. « J'espere que dedans six moys
+  et que l'on me deust {brusler} {vif} tout à l'heure. » {Dieu} {ne luy repliqua}. « J'espere que dedans six moys
   nostre deliberation sera executée, si ainsi plaist à Dieu. »
-- **R33-R43**: Le plus vieil luy demanda ‹pour rail ei›[quoy] cela pouvoit porter longuement sans estre malade. {Lors}
+- **R33-R43**: Le plus vieil luy demanda pourra il {bi}[en] cela porter longuement sans estre malade. {Lors}
   dist le plus jeune {que} l'ayant pris ou à {boyre} ou à manger, cinq ou six jours apres commencera à perdre son
   appetit et ne mangera que peu, sans nourriture de nature ; que petite l'eaue qu'il fera sera {belle} {et}
   l'operation fecale plus malsentant que ses operations accoustumées ; il languira trois ou quatre moys sans que
@@ -46,9 +46,9 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
 - R15-R21 (their prayer, mostly in clear): they make this enterprise seeing the death of one who abuses the royal
   authority that God gave him. (The clear prayer goes on: "Lord God, may it please you to call His Majesty to you.")
 - R28-R32: Then the younger said: "We might have to be a year at it and go everywhere ‹…›; still we shall carry out
-  our enterprise." The elder answered: "Would to God he had it already in his stomach, even if I had to ‹…› at once.
+  our enterprise." The elder answered: "Would to God he had it already in his stomach, even if I were to be burnt alive at once.
   … I hope that within six months our plan will be carried out, if it please God."
-- R33-R43: The elder asked him how it could take so long without his falling ill. Then the younger said that, once he
+- R33-R43: The elder asked him whether he could well bear it so long without falling ill. Then the younger said that, once he
   has taken it in drink or food, five or six days later he will begin to lose his appetite and eat little, without
   natural nourishment; his little urine will be clear, and his stools fouler than usual; he will languish three or
   four months, and no medicine will keep him from dying; if they open his body, they will find no other cause of death
@@ -59,6 +59,7 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
   designs on the person of the [King?]" (struck through).
 
 ## Count (Daniel Bourdeau's 95 % rule)
-About 280 cipher words; about 28 unresolved → **about 90 % read by sense** (about 252/280), counted by hand, not
-measured. The block R33-R43 alone (about 700 letters) is about 97 %, but it was not fixed in advance, so it is not
+About 280 cipher words; about 25 unresolved → **about 91 % read by sense** (about 255/280), counted by hand, not
+measured. A blind sign plate (`dudout/planche-0212/`, 3/3 hidden controls) settled R31 ("brusler vif") and R34
+("bi[en]"): 3 words gained. The block R33-R43 alone (about 700 letters) is about 97 %, but it was not fixed in advance, so it is not
 used for the status. The whole piece is under 95 %: **read in part**.

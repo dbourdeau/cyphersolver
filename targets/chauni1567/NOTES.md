@@ -1,6 +1,6 @@
 # Informer's report "advertissement donné par Chauni", September 1567: a slow-poisoning plot overheard at an inn (Château de Pau, P.65.27.1)
 
-Status: read in part (Brice Dudout, 2 Dec 2026; about 90 % of about 280 cipher words read by sense, under the 95 % rule; the letter's own pre-registered key test failed; values from the family key validated on fourquevaux1568, read-only).
+Status: read in part (Brice Dudout, 2 Dec 2026; about 91 % of about 280 cipher words read by sense, under the 95 % rule; the letter's own pre-registered key test failed; values from the family key validated on fourquevaux1568, read-only).
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Musée national et domaine du château de Pau; photographs B. Lécussan.** The photographs were sent for private
@@ -73,7 +73,7 @@ There is no unused portion of this letter left, so the letter cannot test a key 
 family key validated on fourquevaux1568.
 
 ## Reading (`reading.md`)
-About 280 cipher words, about 28 unresolved: **about 90 % read by sense** (counted by hand, not measured), under the
+About 280 cipher words, about 25 unresolved: **about 91 % read by sense** (about 255/280, counted by hand, not measured), under the
 95 % rule, so **read in part**. The block R33-R43 (about 700 letters) reads at about 97 %, but it was not fixed in
 advance and is not used for the status.
 
@@ -87,12 +87,16 @@ advance and is not used for the status.
 - `ow` / `inf` R35, R37 - read: inf (b) "boyre", "belle"; checked: second photographs, family key.
 - `q` R12, R18 - read: faict; checked: decode, family key (KEY-v1 had a).
 - `tt` R18, R40 - read: unresolved in R18, "ne" in R40; checked: decode; not the Fourquevaux "Sa Majesté" sign.
-- R28-R29, R31, R34, V01-V07, V12 - read: unresolved stretches as marked in reading.md; checked: two blind passes;
-  need targeted blind sign plates.
+- R31 n°28, R34 n°5 - read: inf (b): "{brusler} {vif}", "pourra il {bi}[en]"; checked: blind sign plate chauni-0212
+  (3/3 hidden controls; Brice Dudout's notes "variants" pair inf and ow, both b in the family key).
+- R28 n°1 ({Lors}), V02 n°1 (‹?›) - read: unchanged; checked: blind sign plate chauni-0212, answer "none / other
+  form": not confirmed by the plate; no second plate on these positions.
+- R28-R29, V01-V07, V12 - read: unresolved stretches as marked in reading.md; checked: two blind passes; no single
+  sign decides a word there (see `dudout/planche-0212/REGLE-SELECTION.md`).
 
 ## Remaining gaps
-- R28-R29 (‹uc›, ‹en oe›, ‹ou d ron ira›), R31 (‹orus le ruif›), R34 (‹pour rail ei›) - blocker: illegible; targeted
-  blind sign plates on the photographs.
+- R28-R29 (‹uc›, ‹en oe›, ‹ou d ron ira›) - blocker: illegible; no single sign decides a word (R31 and R34 were
+  settled by the blind sign plate chauni-0212).
 - Verso V01-V07 and V12 (short broken stretches) - blocker: illegible; same.
 - Signs with no sure match in the family key (ZZ, LAM, pd, d, e3, 6, X*, ss, tt, Q, sq, rho, II, oob, 8b, k, ff, Hz,
   B, 4b, i) - blocker: open-codes; values kept as probable.
