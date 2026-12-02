@@ -124078,64 +124078,6 @@
    "outcome": "attempted, open"
   },
   {
-   "id": 3941,
-   "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Cipher whose stated solution does not fit: Penn LJS 51, f. 3v l.12 to f. 4r l.2",
-   "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 3v l.12-13 and f. 4r l.1-2 (OPenn image 0084_0011)",
-   "folio_note": "f. 3v, lines 12-13 and f. 4r, lines 1-2: 42 signs; the compiler gives two verses on f. 4r l.4-7 as the plaintext, but neither verse fits the signs as a simple substitution (best fit 25 of 42 signs, chance level).",
-   "cls": "B",
-   "status": "Answered only in name: the plaintext written after it does not fit (targets/ljs51corpus/keys_eye/3v.12.json).",
-   "why": "The compiler's own plaintext does not decode it, so the cipher is not read: either the plaintext is another text or the system is not simple substitution. Short, single-use alphabet.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
-   "links": [
-    {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
-    },
-    {
-     "label": "f. 3v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0011.tif"
-    }
-   ],
-   "seen": "image",
-   "source": "Penn LJS 51 corpus work, targets/ljs51corpus/ (28 Nov 2026)",
-   "access": "online",
-   "vetting": {
-    "date": "2026-11-28",
-    "by": "Claude (cyphersolver session, LJS 51 corpus work in targets/ljs51corpus/)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "OPenn master TIFF https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0011.tif (2339 x 2959 px), read at 2-3x",
-     "extent": "f. 3v, lines 12-13 and f. 4r, lines 1-2: 42 signs; the compiler gives two verses on f. 4r l.4-7 as the plaintext, but neither verse fits the signs as a simple substitution (best fit 25 of 42 signs, chance level).",
-     "cipher": "Invented-sign alphabet with dividers; the plaintext offered on f. 4r does not fit as simple substitution."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
-     "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
-    },
-    "key_check": "The compiler's plaintext was tried as a known-plaintext key and fails (25 of 42 at best, chance level); no other key known.",
-    "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "penn"
-  },
-  {
    "id": 3942,
    "counted": true,
    "year": 1360,
@@ -124194,69 +124136,63 @@
    "repository": "penn"
   },
   {
+   "id": 3951,
    "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
    "region": "Other",
-   "period": "unknown",
-   "cls": "B",
-   "importance": 2,
-   "access": "online",
-   "repository": "penn",
-   "id": 3943,
-   "title": "Seven-line cipher without a surviving answer, Penn LJS 51, f. 30v, lines 7–13",
-   "correspondents": "Shihāb al-Dīn to al-ʿAlāʾī, as identified in the corpus reading of the preceding line",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 30v, lines 7–13 (OPenn image 0084_0065)",
-   "folio_note": "Seven lines with 81 signs in 20 word groups, counted by eye on the master image.",
-   "status": "Open. The next leaf begins a different cipher with its own answer.",
-   "why": "A search of 1,034 passages in the volume found no plaintext matching the word groups. The closest candidate differs in nine of the twenty group lengths.",
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Short text with an inventory of 19 sign shapes and no matching plaintext or usable key.",
-   "verify": "Compare the sign inventory with the master and test candidate texts against the word groups and repeated signs.",
-   "source": "Penn LJS 51 corpus, chain 30v.7, master-image transcription and neighbouring-key test (27 Nov 2026).",
+   "cls": "C",
+   "seen": "image",
+   "source": "Newberry Library visit, 2 Dec 2026 (photographs)",
+   "access": "archive",
+   "year": 1854,
+   "date": "28 June - 9 Aug 1854",
+   "title": "Saavedra and the Philippine survey: draft papers of July-August 1854, parts in shorthand",
+   "correspondents": "Saavedra; Fortuny; Acha; Morata (names in the papers)",
+   "place": "Madrid",
+   "language": "Spanish",
+   "period": "1801-1900",
+   "shelfmark": "Newberry Library, Edward E. Ayer Manuscript Collection, VAULT Ayer MS 1425",
+   "folio_note": "Photographed 2 Dec 2026 (41 photos, kept off the repository): shorthand of 1 July, 6 July and 8 August, notes partly in shorthand, other papers plain; the backs of three leaves may be missing from the download",
+   "status": "Seen in photographs 2 Dec 2026 (not published). Shorthand, not shown to be cipher; system not identified; not attempted. Ayer MS 1424 (19 Mar 1854) and 1426 (7 July 1854) are related reports and may carry the same text in clear; not compared.",
+   "why": "Same subject and period as Ayer MS 1297 (catalogue 848). Whether the writing system is the same is not checked.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from photographs, no solving attempted",
+   "verify": "Compare the 1 and 6 July shorthand with the report of 7 July 1854 (Ayer MS 1426) and the 8 August shorthand with the plain papers of 9 August; compare the signs with Ayer MS 1297.",
+   "prior_art": "open (checked 2 Dec 2026: no published reading of the shorthand found)",
    "links": [
     {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
+     "label": "Photo index, research/newberry_visit_2026-12-02/INDEX.md",
+     "href": "https://github.com/dbourdeau/cypher/blob/main/research/newberry_visit_2026-12-02/INDEX.md"
     },
     {
-     "label": "f. 30v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0065.tif"
-    },
-    {
-     "label": "Corpus study and open ciphers",
-     "href": "https://cyphersolver.com/ljs51corpus.html#open"
-    },
-    {
-     "label": "Sign inventory and f. 30r key test",
-     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/30v.7.json"
+     "label": "Newberry catalogue record (Alma 991329168805867)",
+     "href": "https://i-share-nby.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991329168805867&vid=01CARLI_NBY:CARLI_NBY"
     }
    ],
+   "ark": "",
+   "scored": "vetted",
    "vetting": {
-    "date": "2026-11-27",
-    "by": "Codex, from the deposited Penn LJS 51 corpus transcription and key comparison",
-    "verdict": "open",
+    "date": "2026-12-02",
+    "by": "claude session (Newberry visit)",
     "seen": {
      "kind": "scan",
-     "where": "OPenn master TIFF 0084_0065, f. 30v, transcribed in targets/ljs51corpus/chains_all.json and keys_eye/30v.7.json.",
-     "extent": "Seven lines with 81 signs in 20 word groups, counted by eye on the master image.",
-     "cipher": "Letter-like curls, zigzags, hooks and double strokes, separated by dotted stems."
+     "where": "Photographs by Daniel Bourdeau at the Newberry, 2 Dec 2026, photos 039-079 (local, not published)",
+     "extent": "Shorthand of 1 July (photos 047-054), 6 July (055) and 8 August (057-058, 060), notes partly in shorthand (071-077); backs of three leaves may be missing",
+     "cipher": "Shorthand-like writing among plain Spanish papers; no decipherment seen written with it in the photographs. May be ordinary Spanish shorthand rather than cipher."
     },
     "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "The corpus bibliography records the Penn descriptions and the edition of Ibn al-Durayhim’s Miftāḥ. It identifies no published decipherment of f. 30v.",
-     "literature": "The volume-wide searches documented in targets/ljs51corpus/prior_art_2.md and research/ljs51_pass/prior_art.md identified no reading for f. 30v."
+     "decode": "Not found on DECODE: record list read by API 2 Dec 2026, no Newberry, Philippine, Filipinas, Manila or Saavedra in the listed fields",
+     "tomokiyo": "Cryptiana crypto.htm page and blog search (Filipinas, Philippine), 2 Dec 2026: nothing found",
+     "lasry": "GL.htm searched 2 Dec 2026 for Philippine, Filipinas and Saavedra: nothing; web search nothing",
+     "edition": "No edition found. Newberry record cites Butler 1425 and Blair and Robertson 53, p. 387 (neither entry read). Related reports Ayer MS 1424 and 1426 are in digitised collections (Newberry, AM Digital); not compared",
+     "literature": "Web searches 2 Dec 2026 (title, shorthand, Ayer, HistoCrypt, Cryptologia): nothing on the shorthand"
     },
-    "key_check": "The key of 30r.4 was tested on the nine shared shapes. It yields no verified reading. No plaintext was identified in the corpus recheck.",
-    "duplicates": "Checked the catalogue and leads for LJS 51 and f. 30v. Entries 3938–3942 cover other passages. Chain 30v.7 is a distinct seven-line block."
+    "key_check": "No key held; no Spanish shorthand manual tested. Possible clear text in Ayer MS 1424/1426 and the 9 August papers, untested",
+    "duplicates": "known.py on the shelfmark, Saavedra, Fortuny and the commission: only this lead and the visit notes; catalogue 848 (Ayer MS 1297) is a different manuscript",
+    "verdict": "open"
    },
-   "scored": "vetted",
-   "seen": "image"
+   "repository": "newberry"
   },
   {
    "id": 3952,

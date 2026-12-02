@@ -20,10 +20,10 @@ is, and the point we think is weakest.
 
 - Claim: the 28 signs of 3v l.12-13 take هتفن ضحى على بان بسلع سواجع كم سلين, the first eight words of the verses on
   49r l.6-7, with the sign values of 49r.1; one cipher of 70 signs. F. 49 followed f. 3.
-- Evidence: `../solve_30v/REPORT.md` (section "3v.12 is the first part of 49r.1"), `../keys_eye/49r.1.json`,
-  `../keys_eye/3v.12.json` (the older inventory, not yet rewritten).
+- Evidence: `../solve_30v/REPORT.md` (section "3v.12 is the first part of 49r.1"), `../keys_eye/3v.12+49r.1.json`
+  (the joint key, 70 signs); page `docs/ljs51-cipher-3v-12-49r-1.html`.
 - Your work it meets: J01 (2v→3r continuous), J07 (48v→49r a break) and the signature "the third" on 49r.
-- Weakest points: read by eye on one crop, no key file, no second reader; one sign stands for both ب and ي.
+- Weakest points: read by eye on one crop; the second reader was a model, matching shapes blind; one sign stands for both ب and ي.
 
 ## 3. 12v.8 and 12v.11: read from an outside text (1 Dec)
 
@@ -46,7 +46,8 @@ is, and the point we think is weakest.
 98v.10 was tried on 2 Dec and stays open (`../solve_30v/REPORT.md`, section "98v.10"). The matching stain on 98v and
 99r dates their facing each other, not the order of the text; your J12 has the join as continuous probable.
 
-## What is held
+## What is published
 
-No site page for 30v.7 or for the 3v.12 + 49r.1 join has been written, and catalogue 3943 and 3941 are still in the
-catalogue, until this review is in.
+The pages for 30v.7 and 3v.12 + 49r.1 went live on 2 Dec 2026, before this review, on Daniel Bourdeau's decision, and
+catalogue 3943 and 3941 are out of the catalogue. The pages say that no person has checked the readings. Anything this
+review finds wrong will be corrected on them.

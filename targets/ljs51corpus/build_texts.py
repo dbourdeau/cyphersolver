@@ -27,7 +27,8 @@ os.chdir(HERE)
 RANGES = [(6, 53), (54, 77), (78, 101), (102, 125), (126, 149), (150, 173), (174, 197), (198, 217)]
 OWN_PAGE = {'48r.8': 'ljs51f48r', '106v.6': 'qaysarani1350'}
 EXTERNAL = {'12v.8', '12v.11'}  # plaintext not in the volume, found outside it (solve_12v/REPORT.md, 1 Dec 2026)
-MERGE = {'46v.11': '46v.11+13r.1', '13r.1': '46v.11+13r.1', '20r.8': '20r.8+47r.1', '47r.1': '20r.8+47r.1'}
+MERGE = {'46v.11': '46v.11+13r.1', '13r.1': '46v.11+13r.1', '20r.8': '20r.8+47r.1', '47r.1': '20r.8+47r.1',
+         '3v.12': '3v.12+49r.1', '49r.1': '3v.12+49r.1'}
 SITE = 'https://cyphersolver.com/'
 
 
@@ -80,11 +81,11 @@ for r in recs:
         signs, how = int(kd['signs']), f'by-eye record keys_eye/{did}.json'
     else:
         signs, how = sum(int(x['signs_total']) for x in rr), 'chain record (by-eye count on the master)'
-    if did == '30v.7': signs, how = 81, 'by-eye recount in recheck_unanswered.jsonl (the record total 95 was the segmenter count)'
     if did == '20r.8+47r.1': how += ' (the record of 20r.8 counted 21r l.1-5, which belong to 48r.8)'
     ans = rr[0]['answered']
     if did == '46v.11+13r.1': ans = 'yes'
     if did == '20r.8+47r.1': ans = 'yes'
+    if did == '3v.12+49r.1': ans = 'yes'
     state = {'yes': 'read', 'partial': 'read in part', 'no': 'not read'}[ans.split()[0]]
     # a by-eye key that aligns the cipher with the plaintext (at least 95% of the signs) shows the plaintext answers it
     # in full, whatever the record's first fit check said (2r.4, 7r.5, 7v.12, 10v.1, 12r.8 ...)

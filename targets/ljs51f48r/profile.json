@@ -248,7 +248,21 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The annealer, given only the signs and an Arabic letter model, reached the text of the riddle; the clear copy on f. 21r was matched to it afterwards and the signs were aligned with that text to refine the letter assignments.",
+  "method_basis": "Primary part (ff. 48r–48v): the annealer, given only the signs and an Arabic letter model, reached the text of the riddle; the clear copy on f. 21r was matched to it afterwards and the signs were aligned with that text to refine the letter assignments. The 62-sign ending on f. 21r l.1–5 was read with that key and is a separate part (outcome.parts).",
+  "parts": [
+   {
+    "label": "ff. 48r–48v, the first 228 signs",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Annealing from random keys with the ar-mamluk letter model and no plaintext gave recognizable Arabic (one of 6 restarts); Brice Dudout's independent blind re-run reached the riddle in 7 of 11 restarts. The compiler's clear copy on f. 21r was identified from that output and then used: the final key and the 221-of-228 figure come from aligning the signs with the clear copy."
+   },
+   {
+    "label": "f. 21r l.1–5, the last 62 signs",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Read with the key recovered on ff. 48r–48v, which gives 59 of the 62 letters; the block was placed by a positional comparison with the end of the clear copy (44 matches there, at most 11 at any other offset), and the two added shapes W2 and EK take their values from the clear copy. No blind attack was run on these lines."
+   }
+  ],
   "contribution": [
    "transcription",
    "key recovered"

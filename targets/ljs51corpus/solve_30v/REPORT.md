@@ -29,7 +29,7 @@ that" (ثم كتب له بعد ذلك). The block follows with no solution after
    on a long straight base (1). A second reader (a separate agent given only a sheet of the twelve crops in shuffled
    order, with no reading) grouped them: closed ring C D and probably A (= g4.3, g18.5, g14.1); open tail B (g19.3);
    angular F G I J L (g6.1, g15.4, g2.1, g11.3, g10.1); loop-headed E K (g15.1, g4.2) with H (g3.2) leaning separate.
-   The same classes.
+   Nearly the same classes: the single S21 (g3.2) only leaned apart from the two S20, and g4.3 was "probably" in S10.
 6. **The key from the clear line** (`verify.py`): on the re-read the line takes groups 1-7 with no conflict (24 of 24).
    Its 15 signs fix 48 of the 57 signs of groups 8-20:
    وفي الفوا·ش مفنن كامل الاو·اف ي·ي دخول ج·نم ان ·وي الا·داف وي··ي ان·ا.
@@ -79,8 +79,9 @@ last 12 words of the two verses written on 49r l.6-7. The first eight words of t
 with the 49r.1 values the signs agree: ن the ٨ (ends هتفن, بان, سلين), ي the loop with a tail (ends ضحى, على), ع the loop
 on a base (على, بسلع, سواجع), ل the ٤ shape, س the ط shape, ج the 6, ك the double triangle, م the crossed ع, ف the hook
 with a tall stem; the ب of بان and بسلع and the ي of سلين are one sign (the tooth letters are not told apart). Read
-by eye on one crop of the master; a joint key file (keys_eye/3v.12+49r.1.json) is still to be written and the fit
-has not had a second reader. The 3v introduction ("then he wrote, on the same theme, from his own verse") and the
+by eye on the master; the joint key is `keys_eye/3v.12+49r.1.json` (`write_join.py`): 70 signs, 20 groups, S3 the only
+sign with two letters. A second reader (a separate model session, shown both pages with no letters) matched every 3v
+sign to the 49r sign the key gives it and found no 49r counterpart for the same six shapes. The 3v introduction ("then he wrote, on the same theme, from his own verse") and the
 49r remark ("it would not come apart except after much toil") are then one item: 70 signs, the two verses.
 So f. 49 followed f. 3.
 
@@ -102,7 +103,8 @@ So f. 49 followed f. 3.
 - The re-read of the five ayn-like shapes was made after the candidate text was known; the blind grouping in step 5
   and the compiler's solution are the checks on it.
 - يري دخول جهنم: read as يرى "he deems"; "he would go to Hell for it" is an interpretation.
-- The leaf order: 30v→4r and 3v→49r are joins of text. The quire structure has not been examined.
+- The leaf order: 30v→4r and 3v→49r are joins of text. Dudout studied the quires on the images (`dudout/codicology/`); the
+  volume has not been checked. By Penn's collation f. 3 opens its quire, so how it stood before f. 49 is not explained.
 
 ## Why the earlier searches missed it
 
@@ -114,18 +116,14 @@ stopped there.
 ## Outcome
 
 30v.7: the key was recovered from adjacent plaintext (the clear line on the same page gives 15 signs; the rest
-follows) and then confirmed by the compiler's solution on the displaced leaf. With that solution in the volume, the
-cipher is also "read from existing decipherment"; which of the two the profile carries is for the write-up to settle.
+follows) and then confirmed by the compiler's solution on the displaced leaf. The profile and the page carry "key
+recovered from adjacent plaintext".
 No published reading of LJS 51 prints the text (prior-art search of 27 Nov and 1 Dec, `prior_art_2.md`).
 
 ## Prior work in this repository (Brice Dudout)
 
 - `dudout/codicology/` (28 Nov 2026), join J23: the catchword of 30v is a sign of the cipher 30v.7 while 31r opens a
-  new item, so "the cipher ran on to a page that is now lost or displaced". That is what f. 4r turns out to be; the
-  catchword (an angular hook) agrees with the first sign of 4r l.1, the م of من. His J07 has 48v→49r as a break, with
-  49r opening mid-verse in another alphabet: the 3v→49r join above supplies the leaf before it. His J01 reads 2v→3r as
-  continuous, and his quire signature on 49r is "the third".
-- `dudout/f30v7b/` (29 Nov 2026): a pre-registered free decipherment of the 81 signs (wāfir hypothesis, simulated
-  annealing). Measured once: failure on the convergence criterion, no reading. So there is no second reading to
-  compare with this one; his calibration (an 84-sign prefix of 30r.4 is not recovered by annealing) agrees with step
-  2 above, where annealing alone did not read the block.
+  new item, so the cipher ran on to a page that is now lost or displaced. F. 4r is that page. His J07 has 48v→49r as a
+  break, with 49r opening mid-verse in another alphabet, and his quire signature on 49r is "the third".
+- `dudout/f30v7b/` (29 Nov 2026): a pre-registered free decipherment of the 81 signs. Measured once: failure on the
+  convergence criterion, no reading.
