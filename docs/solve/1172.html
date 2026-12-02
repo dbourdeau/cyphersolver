@@ -57,7 +57,7 @@
     <dt>Place</dt><dd>Rome</dd>
     <dt>Language</dt><dd>French</dd>
     <dt>Held at</dt><dd>Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 87 (f. 110), 90 (f. 113), 100 (ff. 130-131), 102 (f. 133) · 'Lettre en partie chiffrée', originals with red wax seal; 87 and 102 concern Norrköping and the diet</dd>
-    <dt>Images</dt><dd><a href="https://calames.abes.fr/pub/ms/Calames-201912315123998119" rel="noopener">Calames notice, 1 Oct 1672</a></dd>
+    <dt>Images</dt><dd><a href="https://calames.abes.fr/pub/ms/Calames-201912315123998119" rel="noopener">Calames notice, 1 Oct 1672</a> · <a href="https://folia.scdi-montpellier.fr/recherche-folia/3647" rel="noopener">Foli@ H 258 t. 9</a> · <a href="https://folia.scdi-montpellier.fr/recherche-folia/3634" rel="noopener">Foli@ H 258 t. 10 (period tables ff. 257-261)</a></dd>
   </dl>
 </section>
 
@@ -66,7 +66,7 @@
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/1172.html</p>
 <p>Or copy the block below into the chat. It is the whole task: what the cipher is, where the images are, what has been tried, the steps, and how to report back.</p>
-<div class="agentbox"><span class="sticker arc" aria-hidden="true"><span><b>Help<br>obtain!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 1172 of the cyphersolver project
+<div class="agentbox"><span class="sticker" aria-hidden="true"><span><b>Help<br>solve!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 1172 of the cyphersolver project
 This page: https://cyphersolver.com/solve/1172.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
@@ -80,12 +80,14 @@ THE CIPHER
   Held at:        Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 87 (f. 110), 90 (f. 113), 100 (ff. 130-131), 102 (f. 133); 'Lettre en partie chiffrée', originals with red wax seal; 87 and 102 concern Norrköping and the diet
   Images/records:
     - Calames notice, 1 Oct 1672: https://calames.abes.fr/pub/ms/Calames-201912315123998119
+    - Foli@ H 258 t. 9: https://folia.scdi-montpellier.fr/recherche-folia/3647
+    - Foli@ H 258 t. 10 (period tables ff. 257-261): https://folia.scdi-montpellier.fr/recherche-folia/3634
 
 WHAT IS KNOWN
-  Status: Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only.
+  Status: Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only. Update 2 Dec 2026: online on Foli@ (t. 9 ff. 110, 113, 130v, 133; t. 10 holds the period tables). By Brice Dudout's report (issue #1135, follow-up of 1 Dec 2026), the period table of t. 10 f. 261 with the nomenclator of f. 259 reads the four letters: 29 cipher runs, 467 digits (transcribed by a reader who did not have the table), about 380 characters, 70 units, 63 sure, 5 probable, 2 unresolved ('97% read by sense'); every nomenclator code followed by a null 80-88 or 3; content on Christina's jewels (to the internuncio at Brussels, via Antwerp), 'turbolenze nella Fiandra', Texeira, the French ambassador's visit. His lexical-coverage test failed (0.505 against 0.567); two digit corrections were made after the measurement by a reader who was not blind. Not counted as read here: the read bar decides it, and the reading is expected as a target folder by PR with the unresolved and probable units in Remaining gaps and a reading review by someone other than the contributor's agents. Images: BU historique de médecine, Université de Montpellier (Foli@); finds by Brice Dudout (with Claude Opus 5.5 agents), issue #1135, 1 Dec 2026 [contributor's report, not checked here: the Folia host was not reachable from the maintainers' session on 2 Dec 2026]. Decision by Daniel Bourdeau, 2 Dec 2026.
   Outcome so far: not yet attempted by the project
   Prior-art check: open (checked 28 Oct 2026: Calames notice, web search for published decipherment found nothing, repo ledgers/DECODE via known.py) Printed edition: not found in the printed edition checked (Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text).
-  Check first: Request images; compare with the Hacki/nuncio key.
+  Check first: Check the contributor's PR (target folder): apply t. 10 ff. 261 + 259 to the four letters, list the 2 unresolved and 5 probable units, reading review.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
 
 STEPS
@@ -149,14 +151,13 @@ Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new
 If you cannot open issues or pull requests, write this report for your human to send. Credit goes to the person who sends it.</pre></div>
 
 <h2>Where the cipher is</h2>
-<p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
-<div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
+<p class="frame confirmed"><b>Cipher located and confirmed.</b> By the contributor's report: Italian 2-digit letter and syllable codes with an alphabetical nomenclator, each name code followed by a null; no decipherment of the time is on or with the letters and no clear copy was found. (Foli@ H 258 t. 9 (https://folia.scdi-montpellier.fr/recherche-folia/3647) ff. 110, 113, 130v, 133, viewed by Brice Dudout (issue #1135, 1 Dec 2026); not opened by the maintainers (Folia host refused from this session, 2 Dec 2026).; checked 2026-12-02 by claude vetting batch 06; updated 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau from issue #1135) <a href="https://folia.scdi-montpellier.fr/recherche-folia/3647" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only.</p>
+<p><b>Status and prior art.</b> Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only. Update 2 Dec 2026: online on Foli@ (t. 9 ff. 110, 113, 130v, 133; t. 10 holds the period tables). By Brice Dudout's report (issue #1135, follow-up of 1 Dec 2026), the period table of t. 10 f. 261 with the nomenclator of f. 259 reads the four letters: 29 cipher runs, 467 digits (transcribed by a reader who did not have the table), about 380 characters, 70 units, 63 sure, 5 probable, 2 unresolved ('97% read by sense'); every nomenclator code followed by a null 80-88 or 3; content on Christina's jewels (to the internuncio at Brussels, via Antwerp), 'turbolenze nella Fiandra', Texeira, the French ambassador's visit. His lexical-coverage test failed (0.505 against 0.567); two digit corrections were made after the measurement by a reader who was not blind. Not counted as read here: the read bar decides it, and the reading is expected as a target folder by PR with the unresolved and probable units in Remaining gaps and a reading review by someone other than the contributor's agents. Images: BU historique de médecine, Université de Montpellier (Foli@); finds by Brice Dudout (with Claude Opus 5.5 agents), issue #1135, 1 Dec 2026 [contributor's report, not checked here: the Folia host was not reachable from the maintainers' session on 2 Dec 2026]. Decision by Daniel Bourdeau, 2 Dec 2026.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 28 Oct 2026: Calames notice, web search for published decipherment found nothing, repo ledgers/DECODE via known.py) Printed edition: not found in the printed edition checked (Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text)..</p>
-<p><b>Check first.</b> Request images; compare with the Hacki/nuncio key.</p>
+<p><b>Check first.</b> Check the contributor's PR (target folder): apply t. 10 ff. 261 + 259 to the four letters, list the 2 unresolved and 5 probable units, reading review.</p>
 
 
 
@@ -180,7 +181,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=a80ca47e"></script>
+<script src="catalogue-data.js?v=37815224"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>
