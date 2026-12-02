@@ -7396,6 +7396,35 @@
    ],
    "what": "30v.7: on the re-read the clear line takes groups 1-7 with no conflict and gives 15 signs, which fix 48 of the 57 signs of groups 8-20; the words fix six more (solve_30v/verify.py). Reading, 81 of 81 signs: الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها. The sentence breaks off at the foot of the page; ويدعي rests on two signs that occur once.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "30v.7: after the 81 signs of f. 30v were read, the end of the block and the compiler's own solution were found on f. 4r (l.1-2: 13 more signs, من جمله الالطاف; l.4-7: the solution). The chain record had them under 3v.12. The reading of the 94 signs equals the solution word for word (solve_30v/verify.py). F. 4 followed f. 30.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "3v.12: without 4r l.1-2 it is 28 signs in 8 groups on 3v l.12-13, in the alphabet of 49r.1. The first eight words of the verses on 49r l.6 (هتفن ضحى على بان بسلع سواجع كم سلين) have its group lengths and take its signs with the 49r.1 values. Read by eye on one crop; no key file and no second reader yet. F. 49 followed f. 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "98v.10: transcription re-checked on the master (no change); search of 3,932 Arabic strings of the records for its repeat pattern (solve_30v/jinas_search.py); dictionary beam search (wordbeam.py, CHAIN=chain98). No text, no reading.",
+   "result": "failed"
   }
  ],
  "outcome": {

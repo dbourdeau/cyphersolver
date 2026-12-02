@@ -231,17 +231,28 @@ word lengths 5 2 3 3 2 2 7 are groups 1-7. On the 27 Nov labels the line had 2 c
 2x, the twelve ayn-like signs under S6, S10, S15 are five shapes (S6 م, S10 د, S15 once, S20 ج, S21 س); a second reader
 grouped the twelve crops blind into the same classes. With them the line fits 24 of 24 and its 15 signs fix 48 of the
 57 signs of groups 8-20; the words fix the other six (ح, ص, ر, ه, and the two signs of ويدعي).
-Outcome method for this cipher: key recovered from adjacent plaintext. Catalogue 3943 is to be taken out with the
-write-up. Not settled: the sentence has no end (page foot; f. 31r is another item); ويدعي rests on two signs that occur
-once (S15 read as a loose S10; ويبغي and ويقضي are the alternatives if S15 is its own letter). Brice Dudout's
-pre-registered 30v.7 result has not been compared with this one.
+Its end and its solution (found the same day, after the reading): the block runs on at the top of f. 4r, l.1-2, 13
+signs in the same alphabet, من جمله الالطاف (94 signs, 23 groups in all), and 4r l.2-7 is the compiler's remark and
+solution: فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي / الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل
+الاوصاف يرى دخول جهنم ان حوى الارداف ويدعي انها من جملة الالطاف. It equals the reading word for word (`verify.py`).
+The chain record had these lines under 3v.12, with لدن for لا من and انجى للارداف for ان حوى الارداف.
+Two joins of text follow. F. 4 followed f. 30 (30v l.13 → 4r l.1). And 3v.12, now the two rows of 3v l.12-13 only (28
+signs, 8 groups), is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين, the first eight
+words of the verses on 49r l.6-7, with the 49r.1 sign values; so f. 49 followed f. 3 (read by eye on one crop; joint
+key file and second reader owed). With 46v→13r, 20r→47r and 48v→21r that makes five joins; the quire structure has
+not been examined.
+Outcome for 30v.7: key recovered from adjacent plaintext, then confirmed by the compiler's solution; which method the
+profile carries is for the write-up. Catalogue 3943 and 3941 come out with the write-up. Brice Dudout's pre-registered
+30v.7 result has not been compared with this one; he is asked to review (pull request of 2 Dec 2026).
+98v.10 tried the same day and not read (solve_30v/REPORT.md): transcription unchanged on a re-check, no text in the
+volume with its repeat pattern, the dictionary search undecided. The stain shared by 98v and 99r shows they have faced
+each other since the stain, not that f. 99 followed f. 98 in the text.
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 30v.7 ending (f. 30v l.13; the block is deciphered, 81 of 81 signs) - blocker: no-key-material; the sentence breaks off after ويدعي انها at the foot of the page and f. 31r begins another item, so the end of the piece is not in the volume as it survives
-- 3v.12 (catalogue 3941; ff. 3v-4r, 42 signs) - blocker: no-key-material; the written verses do not take the signs as a simple substitution (best 25 of 42, chance level), single-use alphabet
+- 3v.12 + 49r.1 key file (ff. 3v l.12-13 and 49r l.1-4, 70 signs) - blocker: none, work owed; 3v.12 is the first 28 signs of the 49r.1 cipher and takes the first eight words of the 49r verses (section "30v.7 deciphered"); the joint key file and a second reader are still to do, and catalogue 3941 comes out with the write-up
 - 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
-- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet
+- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing
 
 ## Escalation
 - [x] siblings: the whole volume searched for each open cipher's plaintext (page pass, gap checks, recheck; the 1,034-passage group-length search for 30v.7); the misbound quire found 46v.11+13r.1, 20r.8+47r.1, 48r.8 and 49r.1

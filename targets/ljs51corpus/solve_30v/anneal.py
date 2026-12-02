@@ -5,7 +5,7 @@ import os, sys, math, random
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 import numpy as np
 from lang import lm
-from chain import GROUPS
+import importlib; GROUPS = importlib.import_module(os.environ.get("CHAIN", "chain")).GROUPS
 
 MODEL = sys.argv[1] if len(sys.argv) > 1 else 'ar-classical-poetry'
 RESTARTS = int(sys.argv[2]) if len(sys.argv) > 2 else 30

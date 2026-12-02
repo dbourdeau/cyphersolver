@@ -5,7 +5,7 @@ Run: python wordbeam.py [beam] [skip_penalty] [fixed, e.g. S11=ا,S2=ل]"""
 import os, sys, re, glob, math, collections
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 from lang import lm
-from chain import GROUPS
+import importlib; GROUPS = importlib.import_module(os.environ.get("CHAIN", "chain")).GROUPS
 
 BEAM = int(sys.argv[1]) if len(sys.argv) > 1 else 5000
 SKIP = float(sys.argv[2]) if len(sys.argv) > 2 else 16.0

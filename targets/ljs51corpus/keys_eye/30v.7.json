@@ -1,9 +1,9 @@
 {
  "chain_id": "30v.7",
  "label": "by-eye key from the adjacent clear line (30v l.5) and its continuation; not independently confirmed",
- "signs": 81,
- "letters": 81,
- "plaintext": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها",
+ "signs": 94,
+ "letters": 94,
+ "plaintext": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف",
  "cipher_lines": {
   "30v07": "S1 S2 S3 S4 S5 | S6 S7 | S8 S21 S9 | S7 S20 S10",
   "30v08": "| S2 S11 | S6 S7 | S11 S2 S11 S12 S7 S11 S13 |",
@@ -11,7 +11,9 @@
   "30v10": "| S12 S11 S6 S2 | S11 S2 S11 S8 S16 S11 S13",
   "30v11": "| S4 S17 S4 | S10 S5 S8 S2 | S20 S18 S7 S6 | S11",
   "30v12": "S7 | S14 S8 S4 | S11 S2 S11 S17 S10 S11",
-  "30v13": "S13 | S8 S4 S15 S19 S4 | S11 S7 S18 S11 |"
+  "30v13": "S13 | S8 S4 S15 S19 S4 | S11 S7 S18 S11 |",
+  "4r01": "S6 S7 | S20 S6 S2 S18 | S11 S2 S11 S2 S9",
+  "4r02": "S11 S13 |"
  },
  "cipher_lines_mnemonic": {
   "30v07": "Hb Zg Nn Ch Dk | Ae Z3 | Tt Ae Am | Z3 Ae Six",
@@ -295,7 +297,6 @@
  "shapes_total": 21,
  "singletons": [
   "S1",
-  "S9",
   "S15",
   "S16",
   "S19",
@@ -832,7 +833,7 @@
   ],
   "result": "does not read. With the 30r.4 values the groups come out as ·· ت و ·, سغ, ·س·, غس· ... : no Arabic words. The 3-sign (9 times, second only to Cb) would be غ, which cannot be one of the commonest letters. The most frequent 30v.7 sign (Cb, 16 = 20%) and the third (Zg, 8) do not occur in 30r.4, and 30r.4's commonest signs (U = ا 24, Tr = ن 8, Th = ل 8) do not occur in 30v.7. The two blocks share nine sign shapes from the same stock (chevron, ٩, 3, two ع forms, kaf, ㅈ, ٨, small comb; 35 of the 81 signs) but not their values: 30v.7 is in a different alphabet, or the same stock of shapes reassigned."
  },
- "verdict": "consistent: 81 signs = 81 letters, 20 groups = 20 words; one letter per sign; ا has two signs (S1, the opening sign, once, and S11) and د two if S15 is a sign of its own (S10 three times, S15 once). The text breaks off after انها at the foot of the page.",
+ "verdict": "consistent: 94 signs = 94 letters, 23 groups = 23 words, equal word for word to the compiler's solution on 4r l.4-7; one letter per sign; ا has two signs (S1, the opening sign, once, and S11) and د two if S15 is a sign of its own (S10 three times, S15 once). 81 signs on f. 30v l.7-13, 13 on f. 4r l.1-2.",
  "notes": [
   "No solution follows the block on 30v or 31r (record). Read on plain 1.4x and 2x line crops of the master, right to left; 81 signs by eye (record by eye 81; segmenter 95, which split // signs and dividers).",
   "// stands inside groups and is counted as a sign, as the record does.",
@@ -841,13 +842,14 @@
   "The group lengths can be matched against a candidate text if one is found (the second saj' piece announced on 30r l.1-3, 'for al-Ala'i', is the record's guess; not stated).",
   "Read 2 Dec 2026 (solve_30v/REPORT.md). The verse-corpus search found no source (best position 50 violations, planted control 12). A dictionary beam search on the 27 Nov transcription gave الاكناف, كامل الاوصاف and مفنن with a rhyme in -اف; the page has الشيخ من وسط نجد لا من الاكناف in clear on l.5, whose word lengths 5 2 3 3 2 2 7 are those of groups 1-7.",
   "Re-read of the ayn-like signs on the master at 2x: the old S6, S10 and S15 are five shapes (S6, S10, S15, S20, S21, described under shapes). With them the clear line takes groups 1-7 with no conflict (24 of 24 letters; 22 of 24 on the old labels) and its 15 signs fix 48 of the 57 signs of groups 8-20. A second reader grouped the twelve crops blind into the same classes (S10 at g14.1 nearly closed; S21 leaning separate from S20).",
-  "Open: the sentence has no end (ويدعي انها ...); the block fills the page to l.13 and f. 31r begins another item. S15 and S19 occur once each, in ويدعي: the word is read from the sense and from S15 as a form of S10; ويبغي or ويقضي would need S15 as a new letter."
+  "After the 81 signs were read the sentence had no end (ويدعي انها ...). The end is at the top of f. 4r: l.1-2 carry 13 signs in this alphabet, من جمله الالطاف, and l.2-7 the compiler's remark (فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي) and his solution, which is the reading word for word, ويدعي and ان حوي الارداف included. The chain record had 4r l.1-2 and l.4-7 under 3v.12 and read لدن for لا من and انجى للارداف for ان حوى الارداف. F. 4 followed f. 30 when the text was written.",
+  "On 4r l.1 the second sign (ن) is drawn as a double hook, not the 3 of f. 30v; the solution fixes it. S15 and S19 occur once each, in ويدعي, which the solution confirms."
  ],
  "red_check": "n/a: no red gloss on this chain",
- "plaintext_cipher_form": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها",
- "plaintext_record": "الشيخ من وسط نجد لا من الأكناف، وفي الفواحش مفنّن كامل الأوصاف، يرى دخول جهنّم إن حوى الأرداف، ويدّعي أنّها",
- "plaintext_source": "groups 1-7 are the cipherer's line written in clear on the same page, 30v l.5 (مولانا الشيخ من وسط نجد لا من الاكناف, without مولانا); groups 8-20 are read with the key those seven words give and six further signs fixed by the words (solve_30v/REPORT.md, 2 Dec 2026)",
- "answered": "yes (by the project: the manuscript gives no solution for this block)",
+ "plaintext_cipher_form": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف",
+ "plaintext_record": "الشيخ من وسط نجد لا من الأكناف، وفي الفواحش مفنّن كامل الأوصاف، يرى دخول جهنّم إن حوى الأرداف، ويدّعي أنّها من جملة الألطاف",
+ "plaintext_source": "the compiler's solution on f. 4r l.4-7, which followed f. 30v before the leaves were disordered (the chain record had it under 3v.12). The 81 signs of f. 30v were read first, without it: groups 1-7 from the cipherer's line in clear on 30v l.5, groups 8-20 with the key those seven words give and six further signs fixed by the words (solve_30v/REPORT.md, 2 Dec 2026)",
+ "answered": "yes (the compiler, f. 4r l.4-7; found after the project had read the 81 signs of f. 30v from the clear line of 30v l.5)",
  "plaintext_words": [
   "الشيخ",
   "من",
@@ -868,7 +870,10 @@
   "حوي",
   "الارداف",
   "ويدعي",
-  "انها"
+  "انها",
+  "من",
+  "جمله",
+  "الالطاف"
  ],
  "cipher_lines_2026_11": {
   "30v07": "S1 S2 S3 S4 S5 | S6 S7 | S8 S6 S9 | S7 S6 S10",
@@ -1446,6 +1451,97 @@
    "S11",
    "ا",
    20
+  ],
+  [
+   "4r01",
+   1,
+   "S6",
+   "م",
+   21
+  ],
+  [
+   "4r01",
+   2,
+   "S7",
+   "ن",
+   21
+  ],
+  [
+   "4r01",
+   3,
+   "S20",
+   "ج",
+   22
+  ],
+  [
+   "4r01",
+   4,
+   "S6",
+   "م",
+   22
+  ],
+  [
+   "4r01",
+   5,
+   "S2",
+   "ل",
+   22
+  ],
+  [
+   "4r01",
+   6,
+   "S18",
+   "ه",
+   22
+  ],
+  [
+   "4r01",
+   7,
+   "S11",
+   "ا",
+   23
+  ],
+  [
+   "4r01",
+   8,
+   "S2",
+   "ل",
+   23
+  ],
+  [
+   "4r01",
+   9,
+   "S11",
+   "ا",
+   23
+  ],
+  [
+   "4r01",
+   10,
+   "S2",
+   "ل",
+   23
+  ],
+  [
+   "4r01",
+   11,
+   "S9",
+   "ط",
+   23
+  ],
+  [
+   "4r02",
+   1,
+   "S11",
+   "ا",
+   23
+  ],
+  [
+   "4r02",
+   2,
+   "S13",
+   "ف",
+   23
   ]
  ],
  "key": {
@@ -1453,7 +1549,7 @@
    "ا": 1
   },
   "S2": {
-   "ل": 8
+   "ل": 11
   },
   "S3": {
    "ش": 2
@@ -1465,28 +1561,28 @@
    "خ": 2
   },
   "S6": {
-   "م": 5
+   "م": 7
   },
   "S7": {
-   "ن": 9
+   "ن": 10
   },
   "S8": {
    "و": 7
   },
   "S9": {
-   "ط": 1
+   "ط": 2
   },
   "S10": {
    "د": 3
   },
   "S11": {
-   "ا": 16
+   "ا": 19
   },
   "S12": {
    "ك": 2
   },
   "S13": {
-   "ف": 6
+   "ف": 7
   },
   "S14": {
    "ح": 2
@@ -1501,35 +1597,34 @@
    "ر": 2
   },
   "S18": {
-   "ه": 2
+   "ه": 3
   },
   "S19": {
    "ع": 1
   },
   "S20": {
-   "ج": 2
+   "ج": 3
   },
   "S21": {
    "س": 1
   }
  },
  "measures": {
-  "signs_total": 81,
-  "letters_total": 81,
-  "aligned_pairs": 81,
+  "signs_total": 94,
+  "letters_total": 94,
+  "aligned_pairs": 94,
   "surplus_signs": 0,
   "dropped_letters": 0,
   "shapes": 21,
-  "singleton_shapes": 6,
+  "singleton_shapes": 5,
   "singletons": [
    "S1",
-   "S9",
    "S15",
    "S16",
    "S19",
    "S21"
   ],
-  "repeated_occurrences": 75,
+  "repeated_occurrences": 89,
   "consistency_letter": 1.0,
   "consistency_skeleton": 1.0,
   "shapes_with_two_or_more_letters": {},
@@ -1543,8 +1638,8 @@
     "S15"
    ]
   },
-  "dividers": 20,
-  "groups": 20,
-  "words": 20
+  "dividers": 23,
+  "groups": 23,
+  "words": 23
  }
 }

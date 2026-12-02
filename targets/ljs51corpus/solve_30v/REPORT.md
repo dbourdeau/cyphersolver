@@ -1,4 +1,4 @@
-# 30v.7: the block "he wrote to him after that", deciphered (2 Dec 2026)
+# 30v.7: the block "he wrote to him after that", deciphered; its end and its solution found on f. 4r (2 Dec 2026)
 
 ## The cipher
 
@@ -51,27 +51,70 @@ S11 ا, S12 ك, S13 ف, S14 ح, S15 د, S16 ص, S17 ر, S18 ه, S19 ع, S20 ج, 
 Arabic letter shapes with another value (the ط shape is و, the kaf is ح, the س comb is ك, the numerals 3, 9 and 8 are ن,
 ش and ع), as in 12v.11. n-gram score of the reading -200.19 (the annealer's best on the old labels: -220.14).
 
+## The end of the block and the compiler's solution: f. 4r
+
+Read as above, the sentence had no end (ويدعي انها ...) and the rhyme had not come back. The chain record of another
+cipher, 3v.12, carried as its "plaintext that does not fit" the text of 4r l.4-7, and that text is this reading.
+
+- f. 4r l.1-2 (image 0084_0012) carry 13 signs in the alphabet of 30v.7, not that of f. 3v: S6 S7 | S20 S6 S2 S18 |
+  S11 S2 S11 S2 S9 / S11 S13 | = من جمله الالطاف. The block is 94 signs in 23 groups.
+- 4r l.2-3: فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي ("Shaykh Shihāb al-Dīn brought it to me and I solved it
+  quickly; it is"), then l.4-7: الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يرى دخول جهنم ان حوى
+  الارداف ويدعي انها من جملة الالطاف.
+- `verify.py`: the reading of the 94 signs equals that text word for word, ويدعي and ان حوي الارداف included. The
+  chain record had read لدن for لا من and انجى للارداف for ان حوى الارداف; the cipher and the page have the latter.
+
+"... and claims that they are among the favours (of God)."
+
+So f. 4 followed f. 30 when the text was written. The 81 signs of f. 30v were read here before the solution was
+found; the solution is an independent check on the key and on the re-read of the ayn-like signs.
+
+## 3v.12 is the first part of 49r.1
+
+With 4r l.1-2 taken away, 3v.12 is the two rows of 3v l.12-13: 28 signs in 8 groups (the record's 29: its S3 S4 at
+the start are one sign, a small tooth joined to a tall stem). Its alphabet is that of 49r.1 (double triangle, ٨, ٤,
+6, the ط shape, the loop with a tail), a cipher of 42 signs that begins mid-verse at the top of f. 49r and takes the
+last 12 words of the two verses written on 49r l.6-7. The first eight words of those verses,
+هتفن ضحى على بان بسلع سواجع كم سلين (28 letters, lengths 4 3 3 3 4 5 2 4), are the eight groups of 3v l.12-13, and
+with the 49r.1 values the signs agree: ن the ٨ (ends هتفن, بان, سلين), ي the loop with a tail (ends ضحى, على), ع the loop
+on a base (على, بسلع, سواجع), ل the ٤ shape, س the ط shape, ج the 6, ك the double triangle, م the crossed ع, ف the hook
+with a tall stem; the ب of بان and بسلع and the ي of سلين are one sign (the tooth letters are not told apart). Read
+by eye on one crop of the master; a joint key file (keys_eye/3v.12+49r.1.json) is still to be written and the fit
+has not had a second reader. The 3v introduction ("then he wrote, on the same theme, from his own verse") and the
+49r remark ("it would not come apart except after much toil") are then one item: 70 signs, the two verses.
+So f. 49 followed f. 3.
+
+## 98v.10: tried, not read
+
+- Transcription checked against the master at 1.2x: no change (51 signs, 17 shapes, 12 groups; groups 4 and 12
+  equal, group 7 differing from them in its first sign).
+- The stain at the head of 98v matches the one at the head of 99r, so the two pages have faced each other since the
+  stain; that does not show that f. 99 followed f. 98 when the text was written.
+- `jinas_search.py` over 3,932 Arabic strings of the chain records and the page pass (three 5-letter words sharing
+  their last four letters; word lengths within 3 of 2 4 2 5 4 4 5 5 6 5 4 5): nothing.
+- `wordbeam.py` (CHAIN=chain98): no reading; the best keys make S8 alif and groups 4 and 12 a word of the form
+  ال‥ا, with 3 or 4 of the 12 groups left without a word. Too short to decide without a text.
+
 ## What is not settled
 
-- The sentence has no end: ويدعي انها wants a predicate, and the rhyme in -اف has not come back. The block fills the
-  page to its last line and the hook at the foot of 30v is taken in the chain record for a catchword of f. 31r
-  (واحضر). Either the copy stops short or the rest was on a leaf that is gone. Not decided.
-- ويدعي (group 19): S15 and S19 occur once each. The word is read from the sense, and from S15 as a loose form of S10
-  (د). If S15 is a letter of its own, ويبغي or ويقضي are the other words the unused letters allow.
-- Six signs occur once (S1, S9, S15, S16, S19, S21). S9, S21 are fixed by the clear line; S1 by الشيخ; S16 by الاوصاف.
-- The transcription of the five ayn-like shapes was settled after the candidate text was known. The blind grouping in
-  step 5 is the check on that.
-- يري دخول جهنم: read as يرى "he deems"; the sense "he would go to Hell for it" is an interpretation.
+- 30v.7: nothing in the text. The sign S15 (once, in ويدعي) may be a loose S10 or a second sign for د. On 4r l.1 the
+  ن is a double hook, not the 3 of f. 30v.
+- The re-read of the five ayn-like shapes was made after the candidate text was known; the blind grouping in step 5
+  and the compiler's solution are the checks on it.
+- يري دخول جهنم: read as يرى "he deems"; "he would go to Hell for it" is an interpretation.
+- The leaf order: 30v→4r and 3v→49r are joins of text. The quire structure has not been examined.
 
 ## Why the earlier searches missed it
 
-The group-length search of 27 Nov compared the whole block (20 groups) with windows of the volume's passages; the
-clear line covers only the first seven groups. The 27 Nov key notes named الاكناف as a possible rhyme word and stopped
-there.
+The compiler's solution was in the record all along, attached to 3v.12 because f. 4r now faces f. 3v. The
+group-length search of 27 Nov compared the block with it, but against 20 groups where the text has 23, and in a
+record that read لدن for لا من (one word for two). The 27 Nov key notes named الاكناف as a possible rhyme word and
+stopped there.
 
 ## Outcome
 
-Key recovered from adjacent plaintext (the clear line on the same page gives 15 signs; the rest follows). The reading
-of groups 8-20 is not written anywhere in the manuscript. No published reading of LJS 51 prints it (prior-art search
-of 27 Nov and 1 Dec, `prior_art_2.md`). Brice Dudout holds a pre-registered result for 30v.7 (hash in NOTES.md); it
-has not been compared.
+30v.7: the key was recovered from adjacent plaintext (the clear line on the same page gives 15 signs; the rest
+follows) and then confirmed by the compiler's solution on the displaced leaf. With that solution in the volume, the
+cipher is also "read from existing decipherment"; which of the two the profile carries is for the write-up to settle.
+No published reading of LJS 51 prints the text (prior-art search of 27 Nov and 1 Dec, `prior_art_2.md`). Brice Dudout
+holds a pre-registered result for 30v.7 (hash in NOTES.md); it has not been compared.

@@ -26,12 +26,13 @@ for name, ch in (('old transcription (chain.py)', chain), ('re-read (chain_v2.py
     k, bad, n, homo = crib_fit(ch.GROUPS)
     print(f'{name}: {n - bad} of {n} crib letters consistent, {bad} conflicts; letters with two signs: {homo}')
 k, _, _, _ = crib_fit(chain_v2.GROUPS)
-rest = chain_v2.GROUPS[7:]
+rest = chain_v2.GROUPS[7:20]   # the 13 groups of f. 30v after the crib; groups 21-23 are on f. 4r
 tot = sum(len(g) for g in rest); known = sum(s in k for g in rest for s in g)
 print(f'crib key ({len(k)} signs) on groups 8-20: {known} of {tot} signs fixed')
 print('  ' + ' '.join(''.join(k.get(s, '·') for s in g) for g in rest))
 text = ' '.join(''.join(KEY[s] for s in g) for g in chain_v2.GROUPS)
 print('full reading:', text)
+print("equal to the compiler's solution on 4r l.4-7:", text == chain_v2.SOLUTION_4R)
 rev = {}
 for s, c in KEY.items(): rev.setdefault(c, []).append(s)
 print('signs', len(KEY), 'letters', len(rev), '| letters with two signs:', {c: v for c, v in rev.items() if len(v) > 1})
