@@ -31,7 +31,7 @@ def dir_date(name):
 def row_date(cells):
     """Date a README row from its links: the write-up page first, then the working directory."""
     text = ' | '.join(cells)
-    m = re.search(r'cyphersolver/([a-z0-9]+)\.html', text)
+    m = re.search(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9]+)\.html', text)   # either address of the site
     if m and m.group(1) in PAGES: return PAGES[m.group(1)]['first']
     for d in re.findall(r'\]\((?:targets/)?([a-z0-9_]+)/', text):
         if d in PAGES: return PAGES[d]['first']

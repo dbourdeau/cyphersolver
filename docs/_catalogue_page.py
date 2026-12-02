@@ -76,7 +76,7 @@ def solved_map():
         ids = list(dict.fromkeys(int(x) for m in ms for x in re.findall(r'\d+', m.group(1))))
         name = re.sub(r'\*\*|\[|\]\([^)]*\)', '', cells[0])
         name = re.sub(r'\s*\((?:[^()]|\([^()]*\))*(?:catalogue|DECODE)(?:[^()]|\([^()]*\))*\)\s*$', '', name).strip()
-        slug = re.search(r'dbourdeau\.github\.io/cyphersolver/([\w-]+)\.html', line)
+        slug = re.search(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([\w-]+)\.html', line)   # either address of the site
         part = bool(re.search(r'catalogue(?: item)? \d+[^)]*?\bpart\b|split \d|from catalogue', cells[0]))
         for i in ids:
             out.setdefault(i, []).append((name, sec, cells[2], slug.group(1) if slug else None, part))

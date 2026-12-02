@@ -881,7 +881,7 @@ def readme_notes():
         cells = [c.strip() for c in line.strip().strip('|').split('|')]
         if len(cells) < 4: continue
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
-        pages = re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)
+        pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
