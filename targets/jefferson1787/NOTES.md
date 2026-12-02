@@ -225,7 +225,7 @@ value in key.tsv is a contemporary decoding" now says the key is built only from
 
 - single unread or doubtful groups marked ? in Carmichael 5 Jun 1788, 24 Jul 1788, 26 Jan 1789 and Jefferson 25 Sep 1787, and the conjectural syllables of Jefferson 9 Aug 1789 ([beg], [Bru], [Braban], [motion]) - blocker: no-key-material; Jefferson's interlinear carries a ? for the group, or the group occurs once, and no other letter in this code fixes the value
 
-- TJ to Adams, 28 Sep 1787, coded P.S. (33 groups, from print): 12 of 21 cipher words not given by key.tsv (channel, decided, arranging, two empires, see, recall, their, officers, Dutch service) - blocker: no-key-material; groups 610, 943, 1411, 1246, 1250, 501/581, 390/590, 758, 808, 1064, 1506, 773, 1268, 70, 519, 1401 have no key.tsv value and most occur nowhere else in the transcribed letters. The variants at 13, 16 and 24 need the Adams Papers Early Access record (Founders Online answered with a bot check on 3 Dec 2026) and, to settle 590/390 and 1339/1399, the RC at the Massachusetts Historical Society (not online; needs the archive or its film)
+- TJ to Adams, 28 Sep 1787, coded P.S. (33 groups, from print): 11 of 20 cipher words not given by key.tsv (channel, decided, arranging, two empires, see, recall, their, officers, Dutch service) - blocker: no-key-material; groups 610, 943, 1411, 1246, 1250, 501/581, 390/590, 758, 808, 1064, 1506, 773, 1268, 70, 519, 1401 have no key.tsv value and most occur nowhere else in the transcribed letters. The variants at 13, 16 and 24 need the Adams Papers Early Access record (Founders Online answered with a bot check on 3 Dec 2026) and, to settle 590/390 and 1339/1399, the RC at the Massachusetts Historical Society (not online; needs the archive or its film)
 - Short to Jay, 25 Oct 1789 (No. 5), group 1612 for the Marquis (Lafayette), used twice - blocker: no-key-material; the State Department copy carries no decoding and no other letter has 1612
 - TJ to Barclay 4 Jul 1787, groups 495 ([sea]), 223 ([trouble]), 1336 and 459 ([Rayneval]) - blocker: too-short; each occurs only here, and 495 contradicts the editors' word
 - Barclay ca. 3 Jul 1787, groups 1084, 758, 626 (Pro-, -cur-, General?) - blocker: too-short; single occurrences
@@ -248,7 +248,7 @@ value in key.tsv is a contemporary decoding" now says the key is built only from
 ## Outcome
 
 Method: key recovered based on adjacent plaintext (Jefferson's interlinear decodings and clear-text sheets in the same
-files). Extent: partial (read in part): 97.4% of groups carry a reading, but the Adams P.S. is known only from print (Ford 1904; 9 of 21
+files). Extent: partial (read in part): 97.4% of groups carry a reading, but the Adams P.S. is known only from print (Ford 1904; 9 of 20
 cipher words given by the key) and single-occurrence groups stay open. Prior solution: the Jefferson Papers editors' printed decodings (vols. 9-20,
 1954-1982), found before the work and used for alignment. What this adds: the first value table of Code No. 11; the
 transcription of 18 letters; corrections to four editorial readings (Barclay's footnote split; Kentuck[ians]; [tal]k;
@@ -280,6 +280,9 @@ the numbers are not added as a transcription and no count, gap blocker or class 
 When it is, they go in as a print-sourced transcription (`transcription/tj_17870928_print.tsv`) beside the press-copy reading,
 with the three variants named. (Done for Ford 1904 on 3 Dec 2026, next section.)
 
+Correction, 3 Dec 2026 (second reader): the first count in the next section gave 21 words and 12 holes; the reading file has
+20 words and 11 holes (`wc -w`, 11 `[?` marks), so 9 of 20, 0.45 (0.50 with the Adams 1565). Figures below corrected.
+
 ## Outside check of the printed postscript, 3 Dec 2026 (issue #1144)
 
 One AI reader (Claude), 3 Dec 2026. What was reached and seen:
@@ -305,12 +308,12 @@ press-copy reading (`transcription/tj_17870928.tsv`, `ct/tj_17870928.txt`) is ke
 cipher words only: `texts/tj_17870928_print_reading.txt`, the Jefferson Papers' English with every word the key does not give
 for the printed groups marked `[?word]`.
 
-**Count (sure words only).** 21 cipher words; the key gives 9 (very, good, that, this, court, is, them, in, the); 12 holes
+**Count (sure words only).** 20 cipher words; the key gives 9 (very, good, that, this, court, is, them, in, the); 11 holes
 (channel, decided, arranging, two, empires, see, recall, their, officers, Dutch, service, counted one each). read_share
-**0.429**; state read in part (before: 0.0, decoded, not read, no transcription). With the Adams form 1565 = their at 24,
-once it is seen, 10 of 21 (0.476). Counted the way this target's other readings are (the editors' words counted as read
-unless bracketed in PTJ), the postscript would be 14 of 21; that figure is given for comparison only. Target, cipher words:
-about 1,200 words and 45 holes before, about 1,221 and 57 now, **about 0.95** (estimate, was about 0.96); 8 of the 18
+**0.45**; state read in part (before: 0.0, decoded, not read, no transcription). With the Adams form 1565 = their at 24,
+once it is seen, 10 of 20 (0.50). Counted the way this target's other readings are (the editors' words counted as read
+unless bracketed in PTJ), the postscript would be 13 of 20; that figure is given for comparison only. Target, cipher words:
+about 1,200 words and 45 holes before, about 1,220 and 56 now, **about 0.95** (estimate, was about 0.96); 8 of the 18
 documents with words reach 95%. Class unchanged: read in part.
 
 **Checked against the ledger:** 18 of the 33 printed groups are rows of `key.tsv` (Ford's 1363 at 24 is one of them, as
