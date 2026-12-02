@@ -181,6 +181,56 @@ Files: `blind/p20-178/` (`README.txt` with the layout, the order of events, two 
 - **Stamp**: `blind/p20-178/stamps/` (241 files, manifest sha256 4dd9e432fef11e036ac33c6d26b019476d67368150eaca54b27d20027a940957; RFC 3161 Sectigo and FreeTSA 28 Nov 2026 00:59:20-21 UTC; OpenTimestamps pending).
 - **Who checked**: blind readers, judges, second reader and the reading and English: Claude sessions. No person has checked the signs, the decodes, the German or the English.
 
+## Transcription doubts
+
+pp.20-123 and 161-178 (batches D-O, 2 Dec 2026, PR #1047 review). Counted by script from the token column of the twelve `blind/p20-178/<D..O>/BLIND.tsv`, tokenised as `decode_once.py` does; every total equals the `decode_once.txt` totals. None of these doubts has been checked by a person, and only the two places at the end were looked at on the image (by a model). The decode of record, the judges' figures and the frozen files are unchanged. Earlier pages: pp.7-19 carry 96 doubtful signs (Remaining gaps); pp.124-160 are listed in their own sections above (143, 32 and 191 doubt-marked, 7 + 0 + 7 `#`).
+
+Doubt-marked signs (`LABEL?`) by batch and kind. Figure-4: 4L, 4R, 4U, 4C. Sheet look-alike sets (SHEET.md): ARW/OAR/SIG/SEVEN, MM/S3, THE/DOT. s/f-like tall-stroke shapes: FE, FL, FL2, ST, ST2, PST. Other: every other label.
+
+| Batch | Pages | Figure-4 | Look-alike sets | s/f shapes | Other | Doubt-marked | Main labels (count; alternative the reader named) |
+|---|---|---|---|---|---|---|---|
+| D | 20-29 | 4 | 0 | 1 | 84 | 89 | QQ 63 (QQ/RH), DQ 18 (DQ/VQ) |
+| E | 30-39 | 50 | 3 | 2 | 17 | 72 | 4R 49 (mostly noted as a "dagger form" of 4R) |
+| F | 40-49 | 4 | 66 | 4 | 71 | 145 | MM 45 (MM/PI), SEVENX 29 (SEVENX/FL2), EIGHT 11 |
+| G | 50-57, 68-69 | 1 | 87 | 0 | 47 | 135 | ARW 26, S3 22 (MM/S3), OAR 21 (OAR/ARW), QQ 19 (QQ/THREE) |
+| H | 70-79 | 9 | 33 | 5 | 44 | 91 | SEVENX 25 (SEVENX/QQ), ARW 22 (ARW/SIG), 4C 7 |
+| I | 80-89 | 8 | 18 | 2 | 33 | 61 | CC 9, SEVEN 7 |
+| J | 90-99 | 8 | 85 | 27 | 90 | 210 | S3 44 (MM/S3), FL2 27 (FL2/FL), QQ 24, ARW 19 |
+| K | 100-109 | 13 | 8 | 0 | 17 | 38 | 4R 7 (4R/4L), ZH 4 |
+| L | 110-119 | 34 | 27 | 12 | 29 | 102 | 4U 19 (4U/4L, 4U/4R), DOT 10, FL2 10 (FL/FL2), 4L 8, 4R 7 |
+| M | 120-123 | 18 | 9 | 0 | 14 | 41 | 4R 12 (4R/4U), 4U 5 |
+| N | 161-170 | 27 | 158 | 160 | 28 | 373 | FE 159 (EUR body with a tall loop, EUR/FE; pale hand), ARW 103 (ARW/OAR), S3 38 (S3/PI), 4R 16 |
+| O | 171-178 | 9 | 15 | 6 | 17 | 47 | SEVEN 6, 4R 5, THE 5 |
+| All | | 185 | 509 | 219 | 491 | 1,404 | |
+
+Doubt-marked: 89 + 72 + 145 + 135 + 91 + 61 + 210 + 38 + 102 + 41 + 373 + 47 = 1,404; by kind 185 + 509 + 219 + 491 = 1,404. Each row adds across (e.g. N 27 + 158 + 160 + 28 = 373).
+
+By kind, all batches. Figure-4 (185): 4R 101, 4U 48, 4L 29, 4C 7. 4R + 4U + 4L = 101 + 48 + 29 = 178, Brice Dudout's count; most in E 50, L 34, N 27, M 18 (his figures). The 7 `4C?` (H) are a sign of Kohn's sheet not seen in the text before. Look-alike sets (509): ARW 186, S3 107, MM 47, THE 46, SEVEN 42, SIG 32, OAR 30, DOT 19. s/f shapes (219): FE 160, FL2 43, FL 10, ST 4, ST2 1, PST 1. Other (491): QQ 107, SEVENX 75, EIGHT 40, H 38, CC 25, DQ 23, PI 22, SIX 21, OL 20, HASH 20 (the key's m sign, not `#`), EUR 17, LAM 13, THREE 12, NINE 7, TRI 7, EPS 6, HB 5, RH 4, UPA 4, G 4, ZH 4, PLUS 3, STAR 2, LX 2, LEO 2, SQ 2, II 1, C 1, DEL 1, X 1, HRT 1, PHI 1.
+
+Kohn-sheet signs marked "not yet seen" in `key_v2.tsv` now occur, doubted and not: 4C? 7 (H); LX 2 and LX? 2 (E); II? 1 (E); UPA 8 and UPA? 4 (F, G, H, I, J, K, L); ZH? 4 (K). They want a check on the images before a key_v3 relies on them.
+
+`#` (sign not on the sheet), 22: 3 + 7 + 0 + 0 + 0 + 2 + 0 + 1 + 0 + 5 + 2 + 2 = 22. The reader's description is in the notes column of each row.
+
+| Kind | n | Where |
+|---|---|---|
+| End mark or flourish after the last word (hook over dots, hooked "?") | 9 | D p.26 L03, L16, L21; E p.31 L08, p.32 L06, p.32 L15, p.33 L23, p.36 L09, p.36 L16 |
+| Ampersand-like sign | 1 | E p.34 L21 |
+| Round brackets ( and ) | 2 | I p.85 L14, L15 |
+| Insertion mark (triple-barred), margin | 1 | K p.109 M01 |
+| HB-like sign with an extra crossbar on top (between HASH and HB) | 5 | M p.120 L06, p.122 L23, p.123 L07, L18, L22 |
+| Other letter-like shapes: small z-shaped sign; e-shaped loop with tail (C/EPS?); zigzag like a reversed S; ornate over-size initial (LAM/LEO-like) | 4 | N p.170 L02 (two); O p.172 L21; O p.177 L01 |
+
+9 + 1 + 2 + 1 + 5 + 4 = 22. Twelve are punctuation or layout marks (end marks, brackets, insertion mark) and carry no letter; the ten in the last three rows may be letters (the five M signs a variant of one sign).
+
+Labels not in the key, 22, all in D: every one is `=?`, the run-on mark with a doubt ("line-end single dot past the ruling; possibly hyphen mark"), not a sign. `decode_once.py` counted it as an unknown label because only `=` is in its pass list; it adds no letter. Where: p.20 L05, L17, L18, L19; p.21 L20; p.22 L02, L15, L20; p.24 L07, L21; p.25 L08, L12, L21; p.26 L10, L12; p.28 L07, L11, L12, L14, L22, L23; p.29 L09 (4 + 1 + 3 + 2 + 3 + 2 + 6 + 1 = 22).
+
+Where this pass and the #439 transcription (`transcription.txt`, 11 Nov 2026) differ on the pages #439 opened. The two places below were looked at on the Wellcome images (IIIF, fetched once each on 2 Dec 2026; sha256 equal to the frozen ones in `K/` and `O/PACKET_INDEX.txt`: scan 0100 811b8e09...002b, scan 0182 85c9985e...771d). Crops at full resolution in `blind/p20-178/doubt_crops/`: `p107_L15_scan0100_x320-1440_y2030-2135.png` (sha256 aa46ae81fd196dde9f9b47988716e7c31ca0ba8097ae0239c82da29062f571a0), `p107_L14_scan0100_x320-1440_y1935-2040.png` (the open 4 of L14 for comparison, 7c98045b7592ca02ae782f15a2f485bd90744449d4b8f260b440c7942a3e3349), `p177_L17_scan0182_x320-1460_y2535-2640.png` (b5eaf6a4858fa95fbc0241f9e6290d712568b49bea6f45fc27219ca5aa7de4e5). What is said of them is a model's look at the enlarged crop, not a person's check, and BLIND.tsv is not changed.
+- `H?` (p.107 L15, fourth word, batch K; #439 `4L?`) - read: open 4 (4L, l) more likely than H (n); checked: image (model's look, 4x crop), decode, transcription (#439); the bar runs out to the right past the stem as in the 4L of L14 ("+94λ"), while this page's H (L15 "7H") has its bar between two posts; the left stroke is upright and dips a little below the bar, which is what makes it H-like. Decode of record *nangk*; with 4L *langk* (zehen schu langk), the form the judge and `K/reading.md` give as a corrected slip (note 6).
+- `FL2?` (p.177 L17, last word before ";", batch O; #439 `4U? FL`) - read: two signs, as #439 has them; checked: image (model's look, 4x crop), decode, transcription (#439); after SIX there is an A-like closed sign (a closed 4 of the 4U kind, not certain) and then a separate long slanting stroke with a flag at the top, before the semicolon. Decode of record *draf*; with #439's two signs *drauf*. `O/reading.md` keeps *draf*.
+- `PI` x2 (p.177 L17, second and third words, batch O; #439 `S3` x2) - read: S3 or PI, undecided; checked: image (model's look, 6x crops), decode, transcription (#439); both are three legs under a top bar, the first with a short tick above the bar, no clear stroke through the top; the two-legged π of L13 looks different. PI and S3 are both s in the key, so the letters (*gisen*, *waser*) are the same either way.
+
+Not looked at on the image here: p.115 L03, this pass `FL 4L 4U?` (4U/4R), #439 `FL 4L? 4U`, the same labels with the doubt on a different sign, so the same letters; p.112 L03, `4U?` in both passes (this pass's note: 4U/4L).
+
 ## Remaining gaps
 - 96 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7) - blocker: illegible; assigned partly from context
 - p.9 lines 21-25 and two lines of p.10 - blocker: illegible; stained or damaged in the scan
