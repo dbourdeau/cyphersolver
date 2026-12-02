@@ -156,3 +156,20 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   (2.7), not a form of its own, so تلك needs ي read as ك; بالمشرفيه needs two signs (ر ف) after 5.12, where the page
   shows a word divider and then clean paper. With the signs as they stand (… عاد بالم[?] | [?]ه | تلي …) neither half
   scans. Verse 2 stays unread.
+- Measured sign matching (1 Dec 2026, solve_1r2/match.py): ink of each sign cut from the master (dark against the
+  local background, red removed), scaled to one frame, and compared by chamfer distance over small rotations,
+  stretches and shifts, plus a size term. Calibrated on verse 1, where the letters are known: same-letter pairs sit
+  below different-letter pairs 93% of the time, and the nearest neighbour of a verse 1 sign has its letter in 27 of
+  30 cases. The method is weak on faded signs and wide boxes (it misses 7.5, which by eye is plainly the ن sign).
+  Verse 2 signs matching a verse 1 sign below the 1% level of different-letter pairs: 5.6, 5.9, 6.10, 7.3, 7.7 (ا),
+  6.7 (ل), 6.9, 6.11, 7.9 (ر), 7.4 (ب). New from it, checked by eye afterwards:
+  - 5.4 is the ف sign of 3.4 (stem, bowl, closing loop), not a new sign: word 2 ends in ف, so [?]ريف, and شريف if
+    5.1 (a new sign, under a toothed red letter) is ش.
+  - 4.12 is nearest the ق sign of 3.14 (a tall wavy stroke), at the edge of the strong level.
+  - 4.13 and 6.3 are one sign, but it is not the form of verse 1's ت at 4.1; the letter ت for it rests on the red
+    letter over 6.3 alone.
+  - 5.3 and 6.5 are one sign and nearest verse 1's ي; 4.14 (two detached bars, faded) does not match them.
+  - 6.12 and 7.1 are nearest verse 1's ي (4.9) but not within the strong level; 5.2 is nearest the ل and م signs
+    by measure while its red letter is ر.
+  - No match for 5.5, 5.7, 5.12, 6.1, 6.4, 6.8, 7.2, 7.6: these stay signs of their own.
+  Conjecture from this for the opening, not adopted: قتل شريف عاد بالم… (it scans with the dropped first short).
