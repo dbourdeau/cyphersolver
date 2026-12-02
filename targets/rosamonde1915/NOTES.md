@@ -55,27 +55,27 @@ deciphered.
 
 | Date | From → to | Reading |
 |---|---|---|
-| 17 Feb 1915 | Tokyo → Laisaosang (Sun → Ching-ling) | Your letter [o]f the eight received. My life is [s]afe agai[n], I [ha]ve to thank you. Did you get my l[a]st cable? |
-| 20 Feb 1915 | Tokyo → Rosamonde, 628 E. Yuhang Road, signed Hata | Must an[s]wer cable to Chu's yesterday. HATA |
-| 21 Feb 1915 | Tokyo → Laisaosang | I am so happy, tha[n]k[s] to you. (*happy* in clear) |
+| 17 Feb 1915 | Tokyo → Laisaosang (Sun → Ching-ling) | Your letter of the eight received. My life is [s]afe again, I [ha]ve to thank you. Did you get my l[a]st cable? |
+| 20 Feb 1915 | Tokyo → Rosamonde, 628 E. Yuhang Road, signed Hata | Must answer cable to Chu's yesterday. HATA |
+| 21 Feb 1915 | Tokyo → Laisaosang | I am so happy, thanks to you. (*happy* in clear) |
 | 23 Feb 1915 | Tokyo → Laisaosang | Yes, I'll save you or die myself if fail. But you must b[e] strong too. |
-| 25 Feb 1915 | Tokyo → Laisaosang | With de[vou]t love I ask ye to throw of[f] Yung at once. If not I will surely die. I could throw of[f] … and sacrificed 100000 yu[a]n for you. Why are you [t]roubl[e] over a house a[n]d automobile? Now the [q]ues is: are you go[i]ng to cut h[i]m? |
-| 26 Feb 1915 | Tokyo → Laisaosang | Whenever ye see Yung you inflict tor[t]ure [u]pon me, and the [p]ain will surely react on you more i[n]tens[e], for our souls are mingled i[n]to one. You can't esca[p]e. |
-| 3 Mar 1915 | Tokyo → Laisaosang | Thirst[y] for hearing from you. An[s]wer. |
+| 25 Feb 1915 | Tokyo → Laisaosang | With de[vou]t love I ask ye to throw off Yung at once. If not I will surely die. I could {throw} of[f] … and sacrificed 100000 yu[a]n for you. Why are you trouble over a house and automobile? Now the [q]ues is: are you going to cut h[i]m? |
+| 26 Feb 1915 | Tokyo → Laisaosang | Whenever ye see Yung you inflict tor[t]ure [u]pon me, and the [p]ain will surely react on you more intens[e], for our souls are mingled i[n]to one. You can't esca[p]e. |
+| 3 Mar 1915 | Tokyo → Laisaosang | Thirst[y] for hearing from you. Answer. |
 | 6 Mar 1915 | Tokyo → Laisaosang | I a[pp]rehend you going to desert me. Is it true? Tell definitely once for all to me. I shall a[pp]reciate you more for the honesty. |
 | 7 Mar 1915 | Tokyo → Laisaosang | Why not give me comforts? |
-| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | [J]oy and ho[p]e return to me with your cable yes[ter]day. Many tha[n]k[s]. I just goin[g] … I a[m] well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you [e]agerly. Your father su[r]prised me by a cal[l] t[h]is morni[ng]. (middle passage not deciphered) |
+| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going … I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (middle passage not deciphered) |
 | 11 Mar 1915 | Tokyo → Laisaosang | What make ye cabled me so urgent yesterday? Re[p]ly by ci[p]her. Must write it at home, never do it in office, for [t]hey see. You don't use code book, so they can get our secrets by guessing. Write me often, [p]lease do. |
 | 12 Mar 1915 | Tokyo → Laisaosang | Shall I tell father that you coming by Korea? Answ[er]. |
 | 15 Mar 1915 | Tokyo → "Miss Nit", steamer Korea (wireless) | Who coming with you? Do father know when to meet ye? Are you land Kobe or Yoko? Re[p]ly [q]uick so that I may know what to do for your landing. Love. |
-| 10 Jun 1915 | Tokyo → Laisaosang | Are you forgot me? Why not write and se[n]d the [p]hoto? |
+| 10 Jun 1915 | Tokyo → Laisaosang | Are you forgot me? Why not {write} and send the [p]hoto? |
 | 7 Jul 1915 | Shanghai → Rosamonde, Tokio (Ching-ling → Sun) | Lovesick … in torture. Be merciful. Come or free me forever. |
 | 1 May 1916 | Nagasaki → Rosamonde, Tokio (Sun → Ching-ling) | [In]te[n]s[e] love a[n]d ma[n]y k[is]ses to you. |
 | 4 May 1916 | Shanghai → Rosamonde | Safel[y] la[n]d Fre[n]ch concess[i]on yesterday, no[w] very busy now. Love from devoted husba[nd]. |
 | 8 May 1916 | Tokyo → "Junzaburo", Shanghai, form signed 中山 (Ching-ling → Sun, probable) | [I]s [i]t true y[o]u are going to Canton soon? |
 | 10 May 1916 | Shanghai → Rosamonde | [I] not go to Canton. You can come here an[y] t[i]me, b[u]t do[n]'[t] take iro[n] trunk, leave [i]t to Mr Inuzuka's care. Do you understand? |
 | 11 May 1916 | Shanghai → Rosamonde | D[a]rl[ing], have you [r]eceive cable a[sk] [y]ou to come he[r]e a[n]d do you know that iron trunk mus[t] be g[i]ve[n] to M[r] Inuzuka to take care. Love a[n]d k[is]ses to m[y] own w[i]f[e]. |
-| 12 May 1916 | Shanghai → "Nakayama, 109 Harajuku, Tokio" | Cha[ng] K[i] [r]etur[n] Tok[i]o [i]s not true. D[i]d y[o]u [re]ceive two former ca[bl]es ask you to come back a[n]d g[i]ve the iro[n] tru[n]k [to] M[r] Inuzuka's [c]are? Have y[ou] done so? Fo[r] [I] [a]m very [anxi]ous about the t[r]unk, fo[r] [i]t [i]s ve[ry] d[an]ge[r]ou[s] fo[r] [y]ou to take [i]t yourself. Do [y]o[u] [q]uite cl[e]a[r] w[h]at [I] mea[n]? A[ns]wer at once. Husb[and]. (address Murai 317 Joffra) |
+| 12 May 1916 | Shanghai → "Nakayama, 109 Harajuku, Tokio" | Cha[ng] K[i] [r]etur[n] Tok[i]o [i]s not true. D[i]d y[o]u [re]ceive two former ca[bl]es ask you to come back a[n]d g[i]ve the iro[n] tru[n]k [to] M[r] Inuzuka's [c]are? Have y[ou] {done} so? Fo[r] [I] [a]m very [anxi]ous about the t[r]unk, fo[r] [i]t [i]s ve[ry] d[an]ge[r]ou[s] fo[r] [y]ou to take [i]t {yourself}. Do [y]o[u] [q]uite cl[e]a[r] w[h]at [I] mea[n]? A[ns]wer at once. Husb[and]. (address Murai 317 Joffra) |
 | 13 May 1916 | Tokyo → "Junzaburo", Shanghai, form signed 中山 (Ching-ling → Sun, probable) | [Pl]ease tell [T]ai h[i]s w[i]fe com[in]g also. Rosamonde. Porthos. |
 
 Unless marked, 1915 Tokyo telegrams are Sun → Ching-ling and 1916 Shanghai/Nagasaki telegrams are Sun → Ching-ling.
@@ -241,3 +241,74 @@ propose "read in part"; the decision is the owner's (compare the May 1916 decisi
   vignette with this hand), that (than written), mother (a written), like, asked, ask, take, want, cable, result -
   blocker: illegible (copying or transmission confusions)
 - "him" and "the bearer" are not identified; which sister is meant is not said
+
+## 1915 readings after the blind whole-word plates of 2 Dec 2026 (added 2 Dec 2026)
+
+Contributed by Brice Dudout, with Claude Opus 5.5 agents. Relecture aveugle mots entiers, Brice Dudout, planches
+rosamonde-mots-0212a (1915, controls 6/7) and rosamonde-mots-0212b (May 1916, controls 7/7). The rule was hashed
+before the pages were built (sha256 3b568e16d99310dbff16ffbd8784e9c3da5ffa01ccf0d7545e08caefb5e72481). The rule,
+Brice's answers and the scoring are in `dudout/1915-0212/` (README there). The key is unchanged. Each question showed one
+whole cipher group framed on its line, enlarged, with no plaintext. Brice typed the group. He is the contributor,
+so he is not an independent reader. The plates ask for whole groups, not for one sign out of a set of options, so
+they do not fall under the 19 Nov 2026 sign-sample rule, and there is no `sign_check` record.
+
+**Applied (1915).** In 20 groups (`dudout/1915-0212/groups-1915-0212.tsv`), Brice's blind reading, deciphered with the
+key unchanged, gives the established reading. Their brackets fall: 17 Feb *of*, *again*; 20 Feb *answer*; 21 Feb *thanks*;
+25 Feb *off* (throw off Yung), *trouble*, *and*, *going*; 3 Mar *Answer*; 9 Mar *Joy*, *going*, *am*, *eagerly*, *call*,
+*this*, *morning*; 10 Jun *send*. Fewer brackets: 26 Feb *intens[e]*, 9 Mar *yest[er]day*, *thank[s]*, 25 Feb *h[i]m*.
+For 20 Feb G1 (`wacluvcmoi`) and 26 Feb G8 (`weiorvlovc`), Brice's reading is the same as the project's own
+transcription in `ciphertext_checked.txt` (20 Oct 2026).
+
+**Not applied: 11 words are under review.** A blind letter-by-letter plate is being prepared for them, and they may change. They are
+25 Feb *sacrificed* and 10 Jun *write*, and in May 1916 *cable* and *yourself*: in these four, Brice's reading departs from the group at a
+position that was not in doubt, and the scoring would make them probable. They are also 12 Mar *Korea*, 25 Feb *throw* ("I
+could throw"), and in May 1916 *devoted*, *have*, *once*, *done* and *tell*: for these seven, Brice chose the other reader's variant,
+which does not give the word. The reading keeps these words for now. Plate b changes no 1916 word: most of its answers confirm
+the letters of the form already listed in `dudout/emendations.tsv`. The May 1916 telegrams stay decoded, not read.
+
+**Counts, 1915 telegrams** (unit: English word of the reading; sure = no bracket; "…" = unread groups; letters of
+words, bracketed letters counted as supplied; figures after the letter-by-letter plate below):
+
+| telegram | sure words before → after (of) | sure letters before → after (of) |
+|---|---|---|
+| 17 Feb | 17 → 19 (22) | 74 → 76 (80) |
+| 20 Feb | 6 → 7 (7) | 33 → 34 (34) |
+| 21 Feb | 6 → 7 (7) | 19 → 21 (21) |
+| 25 Feb | 38 → 41 (48), 1 probable | 154 → 154 (171), 5 probable |
+| 26 Feb | 23 → 23 (29) | 115 → 116 (122) |
+| 3 Mar | 4 → 5 (6) | 28 → 29 (30) |
+| 9 Mar | 26 → 33 (47) | 143 → 153 (240) |
+| 10 Jun | 9 → 9 (11), 1 probable | 38 → 34 (40), 5 probable |
+| other 1915 telegrams | unchanged | unchanged |
+| **1915, 15 telegrams** | **257 → 272 (316), 81.3 → 86.1%; 2 probable** | **1122 → 1135 (1271); 10 probable; supplied 63 → 40** |
+
+Read as sense (sure, probable and supplied words) does not change: the unread passages are the same (9 Mar middle,
+25 Feb one group, 7 Jul one group).
+
+### Letter-by-letter plate rosamonde-lettres-0212 (2 Dec 2026): the 11 words settled
+
+Blind, one sign per question, with options that are shapes from the same hand (rule hashed before any answer, sha256
+7f8d94121bbd44daba7aa2d8613d911e0970115328c8baa1445ba8a7c5618d59; files in `dudout/1915-0212/lettres-0212/`). 12
+targets and 3 hidden controls. **Controls 3/3.**
+- Sure: *sacrificed* and *cable*, whose letters are confirmed; *Korea*, *have*, *once*, *devoted* and *tell*, whose reference letter is confirmed.
+- **Probable**: in "I could {throw}" (25 Feb 1915, group 7, sixth letter) Brice chose h, not l. In {done} (12 May 1916, group 12,
+  sixth letter) he chose a, not o. In {yourself} (12 May 1916, group 19, eighth letter) he chose v, not o. {write} (10 Jun 1915) was not on
+  the plate and stays probable: on the whole-word plate it was read with one letter fewer.
+- *husba[nd]* (4 May 1916, group 7, eighth letter): e, not c; it stays supplied.
+- Net effect over the 22 telegrams: 355 sure, 4 probable, 108 supplied and 10 unread words; read as sense unchanged (97.9%).
+
+## Integration of PR #1168 (2 Dec 2026)
+Decision by Daniel Bourdeau, 2 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau. Brice Dudout's two commits (whole-word plates a and b; letter plate rosamonde-lettres-0212) are copied as they stand; the paragraph "Not applied: 11 words are under review" above is the state before the letter plate, which settled them (subsection below it).
+- Checked here: the `texts/readings_dudout.md` diff matches the description; a plain count of the 15 rows of 1915 (parenthetical notes left out, a word with `[` supplied, a word with `{` probable) gives 256 sure / 49 supplied of 305 before and 271 sure / 2 probable / 32 supplied after: +15 sure, 2 probable, the same change as the table above (257 -> 272 of 316). The PR description's 274 is the figure from before the letter plate. `_check_profile` valid. Not checked: any group against the JACAR images.
+- The two 1915 `reading_review` notes (grade A, Claude Opus 5.5, 27 Oct 2026) had a sentence of the contributor appended; a review record belongs to its reviewer, so both notes are restored to their text before the PR. The plates stay recorded in the two solution steps of 2 Dec 2026 and here. Classes and states unchanged; May 1916 stays decoded, not read; no `sign_check` record (whole groups are not a sign sample, and the letter plate has one word per target).
+- Page re-read against these notes and the profile: the 1915 rows and the two May 1916 rows with braces brought in line with `texts/readings_dudout.md`, the braces and the 2 Dec plates explained, "Still open" names the two probable 1915 words.
+
+## 9 March 1915: the form located and a partial reading proposed (issue #1145, 1 Dec 2026) [contributor's report, not checked here]
+
+Willy Nilsson (@WillyNilsson), with OpenAI Codex (GPT-6.2 Astra, Ultra) and a second Codex agent checking the handwriting, GitHub issue https://github.com/dbourdeau/cyphersolver/issues/1145 (opened 1 Dec 2026). Recorded 2 Dec 2026, decision by Daniel Bourdeau: recorded as a contributor's report with credit; no value is applied here, and the page's reading, which is Brice Dudout's, waits for his comment. The JACAR images were not fetched from this session (the request to www.jacar.archives.go.jp got no answer through the session's network), so the location, the transcription and the header figure below are the contributor's.
+
+- **Location.** The Japanese forwarding copy is said to be in B03050087700, image 5 (microfilm frame 0225), with a continuation on the lower form: 9 March 1915, 6.20 pm, Tokyo to Laisaosang, Shanghai. That would explain why it was not among frames 0163-0220 of B03050087600 (Remaining gaps). The issue also puts the 6 and 7 March messages on image 2 (frame 0222) of B03050087700, which, if right, makes the date span of that file given under "The documents" start earlier than 12 March.
+- **Body.** 24 ten-letter groups (six lines of three on the upper form, two on the lower); the address is in clear. By the issue, the "30" of "30-word telegram" is a header figure, not the count of the body. Not checked on the image.
+- **Checked here from the issue text alone** (review of 2 Dec 2026, scratch script, not committed): the key of `decipher.py` (au bg cs eo fj hy ir kz lt mw nv qx; d, p unchanged) applied to the issue's 24-group transcription gives exactly its literal output, and groups 1-6 and 15-24 give Brice Dudout's published words, so the transcription is of this telegram and the gap is groups 7-14.
+- **Proposed reading of groups 7-14** (after "I just goin[g]"): "to s[e]nd you t... two of your[s came in] at once, one f[o]r [Iwa-], one for [me]. [Nothing had happened]." By the issue's own table, 47 of the 80 positions agree with both the transcription and the proposal, 6 differ, 14 are indistinct and 13 have no proposal. Groups 7, 9, 11 and 13 rest on the letters ("to s[e]nd you t", "..two of you", "once one for", "m[e] nothing h"); group 8 is entirely open; group 12 ("[Iwa-]") and group 14 ("[ad happened]", 3 agree, 3 differ, 4 untested; `qq` for `pp`, as on 6 Mar) rest on context: the delivery forms of frames 0226-0227 (an inquiry to "Iwa-" received 3.38 pm on 9 Mar, one to Rosamonde at 4 pm) and the plain reply of 10 Mar on frame 0224 ("Nothing happened perfectly well thanks"). Under this project's conventions most of it would be probable or conjectural, not sure.
+- **What is owed**: a look at B03050087700 images 4-6 (frames 0224-0227) to confirm the form, the 24 groups, the header figure and the 6-7 March location; then the ciphertext into `ciphertext_checked.txt`, the gap re-worded, and the reading of groups 7-14 marked sure / probable / conjectural. The page reading is changed only after Brice Dudout has commented (the reading is his).

@@ -44,7 +44,7 @@ because the alignment scored the clear copy's العسي, so `key.json` here set
    -2.64 to -3.24 with partial words.
 4. That text was recognised as the f. 21r riddle (originally recorded under 20r.8). DP alignment with the key re-learned from it
    (`verify.py`, then `verify_v2.py`): v1 218 of 229 signs (95.2%); after the 2x re-read 220 of 228 (96.5%), 3 surplus
-   signs, 7 dropped letters; the block covers 232 of the riddle's 293 letters and stops at جملته.
+   signs, 7 dropped letters; after the 48r l.9 correction of 2 Dec 2026 (below) 221 of 228 (96.9%), 2 surplus, 6 dropped; the block covers 232 of the riddle's 293 letters and stops at جملته.
 5. 2x-3x re-read of every flagged position on the masters (`recheck_2x.md`): five transcription errors, six misplaced
    dividers corrected (229 -> 228 signs).
 6. Found a second time in the corpus recheck by a group-length search over the book's passages (43 of 49 groups;
@@ -65,7 +65,7 @@ itself is self-consistency.
   a shadda (not جمالها), as the cipher. So the record misread the clear copy; the cipher does not correct the clear copy
   except by settling the undotted ق. Qaws al-naddāf (cotton-carder's bow) + quilting needles would fit القسي (Dudout);
   an Arabist should confirm.
-- Scribal slips in the cipher: الاكانف (ن and ا swapped), وطيها (ب dropped), تتجافاها (TH written twice), اصلاح (ل
+- Scribal slips in the cipher: وطيها (ب dropped), تتجافاها (TH written twice), اصلاح (ل
   dropped, or a correction: see doubts), وجهها for وجمعها, منه ما for منها ما. جملها is not a slip (clear copy جمّلها).
 
 ## Transcription doubts
@@ -137,3 +137,7 @@ The volume's write-up (`docs/ljs51corpus.html`) found that quire 3 (ff. 13-20) i
 the cipher on ff. 20r-20v (chain 20r.8) is not another copy of this riddle but the first five verses of al-Jawlani's
 eight-verse riddle, continued on f. 47r (one cipher, keys_eye/20r.8+47r.1.json); and the five cipher lines at the top of
 f. 21r continue the prose after جملته. The full transcription has 24 lines, 290 signs, 29 labels and 63 dividers. The original key gives 59 of the 62 letters in the continuation. Two added labels account for the rest: W2 gives ا and EK gives ح in حين and ش in واشكر. A positional comparison against the clear prose found 44 matches at its ending and at most 11 elsewhere. The physical order of the quires still needs inspection. The alignment, blind trials, statistical tests and Dudout's independent check refer to ff. 48r–48v alone.
+
+## Correction, 2 Dec 2026
+
+2 Dec 2026: the signs of 48r l.9 before CR are Q W on the page, not W Q (re-read on the OPenn image at 4x, boxes drawn: the crossed Q stands right of the W). The cipher writes الاكناف, with no transposition. So the 'الاكانف (ن and ا swapped)' slip of recheck_2x.md and REPORT.md is withdrawn: on ff. 48r-48v 221 of 228 signs give the riddle's letter (96.9%), with 2 surplus signs and 6 dropped letters (it was counted as one of each). The ar-mamluk score of validation.tsv moves from -2.627 to -2.615 per letter; the random-key comparison was not rerun. transcription.txt, reading.md, validation.tsv, keys_eye/48r.8.json and the sign list (sign_relabels.json) are corrected.

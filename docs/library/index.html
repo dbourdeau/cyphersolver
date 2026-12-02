@@ -37,6 +37,8 @@
   #manuscripts select { max-width:min(100%, 380px); }
   .setting-title { margin-top:7px; font-size:13.5px; color:var(--ink); }
   #settingNote { color:#cbbf9f; }
+  #roomCredit { color:var(--dim); font-size:12.5px; }
+  #roomSwitch a[aria-current="page"] { color:var(--ink); font-weight:600; text-decoration:none; pointer-events:none; }
   details { margin-top:4px; max-width:540px; } summary { cursor:pointer; }
   #archive summary { color:var(--accent); } #archive p { margin:8px 0; }
   .sources { list-style:none; padding:0; margin:8px 0; }
@@ -180,7 +182,11 @@
         <p>The floor plan fixes the wall openings. Colors and furnishings beyond the photographs are interpretations. <span id="placedNote">LJS 51 is placed here for reading.</span> <a href="https://syrie-medievale.com/Fiches-Damas/DMS_madrasa_Zahiriya.htm" target="_blank" rel="noopener">Architectural survey and interior photographs</a></p>
       </details>
     </section>
-    <nav class="sub more-info" aria-label="Reading rooms"><a id="otherRooms" href="rooms.html">Explore other reading rooms</a></nav>
+      <p class="sub more-info" id="roomCredit" hidden></p>
+    <nav class="sub more-info" id="roomSwitch" aria-label="Reading rooms">Rooms:
+      <a id="roomZahiriyya" href="index.html">Ẓāhirīya, Damascus</a> ·
+      <a id="roomMogila" href="index.html?room=mogila">Mogiła Abbey, Kraków</a> ·
+      <a id="roomSultanHasan" href="index.html?room=sultanhasan">Sultan Hasan, Cairo</a></nav>
   </div>
 </header>
 
@@ -250,9 +256,9 @@
 </div>
 <div id="translation-text" class="sr-only" role="region" aria-label="English text of the open pages" lang="en" hidden></div>
 
-<script type="module" src="book.js?v=b96c4587"></script>
-<script type="module" src="tools.js?v=b96c4587"></script>
-<script type="module" src="dropdown.js?v=b96c4587"></script>
-<script type="module" src="frontdoor.js?v=b96c4587"></script>
+<script type="module" src="book.js?v=4804a420"></script>
+<script type="module" src="tools.js?v=4804a420"></script>
+<script type="module" src="dropdown.js?v=4804a420"></script>
+<script type="module" src="frontdoor.js?v=4804a420"></script>
 </body>
 </html>

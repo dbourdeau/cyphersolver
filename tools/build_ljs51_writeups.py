@@ -16,7 +16,7 @@ DOCS = ROOT / "docs"
 CASEBOOK_TITLE = "Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 RAW = "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/"
-SITE = "https://dbourdeau.github.io/cyphersolver/"
+SITE = "https://cyphersolver.com/"
 sys.path.insert(0, str(DOCS))
 import _methods as methods
 
@@ -221,7 +221,7 @@ def manuscript_crops(slug, location, images):
         excerpt = f"Folio {folio}, lines {selected[0]['index']}–{selected[-1]['index']}"
         figures.append(f'<figure data-credit="University of Pennsylvania, Kislak Center, LJS 51, f. {folio}, via OPenn (image {number:04d})"><a href="library/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
                        f'alt="Manuscript excerpt from Penn LJS 51, {excerpt.lower()}" loading="lazy"></a>'
-                       f'<figcaption>{excerpt}. University of Pennsylvania, Kislak Center, LJS 51, via OPenn (image {number:04d}).</figcaption></figure>')
+                       f'<figcaption>{excerpt}.</figcaption></figure>')   # the site build adds the credit from data-credit
     if not figures:
         raise ValueError(f"No manuscript excerpts for {slug}: {location}")
     return "\n".join(figures)
@@ -267,7 +267,14 @@ def classification(identifier, open_states):
     raise ValueError(f"Unreviewed outcome for {identifier}: {state}")
 
 
-def details(cipher):
+def fact_list(facts):
+    """The section 01 facts as labelled rows (style.css dl.facts). "Where" is left out: the glance box above already
+    gives the location."""
+    return ('<dl class="facts">' + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts
+                                          if n != "Where") + "</dl>")
+
+
+def details(identifier, cipher):
     facts = []
     transcription = []
     for line in cipher.splitlines():
@@ -275,10 +282,12 @@ def details(cipher):
             name, _, value = line[2:].partition(":")
             if name.startswith(("Sign labels by line", "Trees (")):
                 continue
-            facts.append(f"<dt>{escape(name)}</dt><dd>{escape(value.strip())}</dd>")
+            # "Sign inventory (2r.4)" on the page of 2r.4: the record id repeats the page's own; a merged page keeps it
+            name = name.removesuffix(f" ({identifier})")
+            facts.append((name, value.strip()))
         elif line.startswith("    "):
             transcription.append(line.strip())
-    blocks = "<dl>" + "".join(facts) + "</dl>"
+    blocks = fact_list(facts)
     if transcription:
         blocks += "<h3>Signs in reading order</h3><pre>" + escape("\n".join(transcription)) + "</pre>"
     return blocks
@@ -309,7 +318,10 @@ def partial_details(identifier, cipher):
         ("Sign inventory", record["Sign inventory"]),
         ("Red letters", record["Red gloss"].removeprefix("yes - ")),
     ]
-    blocks = "<dl>" + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts) + "</dl>"
+    # the record's notes read as sentences on the page: a capital, en dashes in line ranges, a typographic apostrophe
+    tidy = lambda v: re.sub(r"(\d)-(\d)", "\\1–\\2", v[:1].upper() + v[1:]).replace("'", "’").rstrip(".") + "."
+    facts = [(n, tidy(v)) for n, v in facts]
+    blocks = fact_list(facts)
     lines = {}
     no_stroke = set(reading.get("word_breaks_without_divider", []))
     for verse in (v1, v2):
@@ -324,12 +336,16 @@ def partial_details(identifier, cipher):
                    f'<td lang="ar" dir="rtl">{escape(" ".join(row))}</td>'
                    f'<td>{escape(labels.get(n, ""))}</td></tr>' for n, row in lines.items())
     blocks += ("<h3>Letters in reading order</h3>"
-               f"<p>Each sign on the page, right to left, as read here: verse 1 in full, verse 2 as far as it goes. "
-               "| is a word divider (one at the start of a line closes the word on the line before), ¦ a word break with no "
-               "divider stroke on the page, ‖ the divider that ends verse 1, – a sign with no letter yet, a letter in brackets "
-               "a doubtful one. The sign labels, in reading order (right to left on the page), give one label to each distinct shape (S1 is "
-               "the first shape to occur; X1 is an abraded sign), so a label that recurs is the same sign. The sign-by-sign "
-               f'table is in <a href="{RAW}reading_{identifier}.md">reading_{identifier}.md</a>, the labels in '
+               "<p>Each sign on the page, right to left, with the letter read for it: verse 1 in full, verse 2 as far as it "
+               "goes. The sign labels give one label to each distinct shape, in order of first occurrence (X1 is an abraded "
+               "sign), so a label that recurs is the same sign. In the Letters column:</p>"
+               '<ul class="legend">'
+               "<li><code>|</code> a word divider; one at the start of a line closes the word on the line before</li>"
+               "<li><code>¦</code> a word break with no divider stroke on the page</li>"
+               "<li><code>‖</code> the divider that ends verse 1</li>"
+               "<li><code>–</code> a sign with no letter yet</li>"
+               '<li><code>(ب)</code> a doubtful letter</li></ul>'
+               f'<p>The sign-by-sign table is in <a href="{RAW}reading_{identifier}.md">reading_{identifier}.md</a>, the labels in '
                f'<a href="{RAW}keys_eye/{identifier}.json">keys_eye/{identifier}.json</a>.</p>'
                "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
                f"<tbody>{rows}</tbody></table>")
@@ -341,28 +357,35 @@ def aligned_details(identifier, cipher):
     letters line by line from the key record (keys_eye/<id>.json "alignment"), on the sign labels of the reviewed
     master list (sign_relabels.json merges applied), instead of the by-eye inventory alone."""
     keys = json.loads((CORPUS / "keys_eye" / f"{identifier}.json").read_text(encoding="utf-8"))
+    # a by-eye label the reviewed list no longer has was merged into another (sign_relabels.json "fixes"); the fixes
+    # count boxes on the page (k), which need not match the sign positions of the key record, so labels are mapped whole
     fixes = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))["fixes"]
-    relabels = {(r["line"], r["k"]): r["to"] for r in fixes if r.get("chain") == identifier and r.get("to")}
-    merged = sorted({(r_from, r_to) for (line, k), r_to in relabels.items()
-                     for row, pos, r_from, _, _ in keys["alignment"] if int(row.rsplit(".", 1)[1]) == line and pos - 1 == k})
-    letters = {(row, pos): (relabels.get((int(row.rsplit(".", 1)[1]), pos - 1), label), letter)
-               for row, pos, label, letter, _ in keys["alignment"]}
+    reviewed = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"].get(identifier, {})
+    rename = {r["label"]: r["to"] for r in fixes
+              if r.get("chain") == identifier and r.get("to") and r["label"] not in reviewed}
+    merged = sorted(rename.items())
+    letters = {(row, pos): (rename.get(label, label), letter) for row, pos, label, letter, _ in keys["alignment"]}
     record = {}
     for line in cipher.splitlines():
         if line.startswith("- "):
             name, _, value = line[2:].partition(":")
             record[re.sub(r" \(.*", "", name)] = value.strip()
-    inv = keys["inventory"]
+    # counted from the alignment and the sign lines, not the "inventory" block, which can predate a re-read (12v.11)
+    align = keys["alignment"]
+    groups = [sum(1 for a in align if a[4] == w) for w in sorted({a[4] for a in align})]
+    per_line = [sum(1 for t in v.split() if t != "|") for v in keys["cipher_lines"].values()]
+    by_eye = len({a[2] for a in align})
     classes = len({label for label, _ in letters.values()})
     facts = [
         ("Where", record["Where"]),
-        ("Signs", f"{inv['signs_total']} in {inv['groups']} word groups of " + ", ".join(map(str, inv["group_lengths"]))
-                  + "; by line " + ", ".join(f"{n}" for n in inv["per_row"].values()) + ". The dividers are not counted."),
-        ("Distinct signs", f"{classes} in the reviewed master list of signs; the by-eye inventory counted {inv['shapes']}"
-                           + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."),
+        ("Signs", f"{len(align)} in {len(groups)} word groups of " + ", ".join(map(str, groups))
+                  + "; by line " + ", ".join(map(str, per_line)) + ". The dividers are not counted."),
+        ("Distinct signs", f"{classes} in the reviewed master list of signs; the by-eye inventory counted {by_eye}"
+                           + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."
+                           if merged or classes != by_eye else f"{classes}, the same in the by-eye inventory and the reviewed master list of signs."),
         # no "Sign inventory" line: the by-eye summary lists boxes this alphabet lacks; the fragment describes the signs
     ]
-    blocks = "<dl>" + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts) + "</dl>"
+    blocks = fact_list(facts)
     rows = ""
     for row, value in keys["cipher_lines"].items():
         pos, out, labs = 0, [], []
@@ -449,7 +472,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                                    if identifier in PARTIAL_READ else
                                    "The translation follows the verse as printed in the online collection where it was found "
                                    "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else None,
-                                   notes_shown=not external_fragment)
+                                   notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
     fragment = ""
     if identifier in PARTIAL_READ or external_fragment:
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
@@ -489,7 +512,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(identifier, cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}

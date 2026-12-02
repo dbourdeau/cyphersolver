@@ -5,7 +5,7 @@ The cipher begins on f. 48r and ends at the top of f. 21r. The compiler gives th
 ## As enciphered (letter for letter, `python decode.py`, one line per manuscript line)
 
 48r l.8  ولينه الاعطاف
-48r l.9  واسعه الاكانف
+48r l.9  واسعه الاكناف
 48r l.10 وطيها مباح علي
 48r l.11 انها تتجافاها
 48r l.12 اهل اصلاح تز
@@ -32,7 +32,7 @@ The cipher begins on f. 48r and ends at the top of f. 21r. The compiler gives th
 
 ## Running text, the scribe's slips emended in [ ] from the clear copy on f. 21r
 
-ولينه الاعطاف واسعه الا[كناف] وطي[ب]ها مباح علي انها [ت]جافاها اهل ا[ل]صلاح تزور اذا جن الليل وترحل عند الصباح
+ولينه الاعطاف واسعه الاكناف وطي[ب]ها مباح علي انها [ت]جافاها اهل ا[ل]صلاح تزور اذا جن الليل وترحل عند الصباح
 ترميها القسي وتطعنها الاسنه وهي معدوده من نعيم اهل الجنه وج[مع]ها يستر بالظهور وافتراشها بعقد جايز غير محذور يحمد
 منه[ا] ما يذم في المذاهب وظهرها اوطا ظهر للراكبان جملها ربها جملته
 
@@ -40,7 +40,7 @@ The cipher begins on f. 48r and ends at the top of f. 21r. The compiler gives th
 
 ## Notes
 
-- Emendations: الاكانف (ن and ا swapped), وطيها, تتجافاها (one ت written twice), اصلاح, وجهها, منه. جملها is not
+- Emendations: وطيها, تتجافاها (one ت written twice), اصلاح, وجهها, منه. جملها is not
   emended: the clear copy on f. 21r has جمّلها with a shadda (re-read on the image, 27 Nov 2026), not the record's جمالها. The ل of
   اصلاح may be a slip or a correction (NOTES.md, Transcription doubts).
 - Where the cipher and the 20r.8 record of the clear copy differ, the cipher is followed: ترميها (record توهمها),
@@ -49,3 +49,4 @@ The cipher begins on f. 48r and ends at the top of f. 21r. The compiler gives th
 - Alif maqsura is written ي (علي), as in the cipher.
 
 - The continuation uses a squat alif (W2) and the horned sign EK, read ح in حين and ش in واشكر. The clear copy gives وازدها نعمته and استوت بك where the cipher has وان زادها رفعته and استويت.
+- 2 Dec 2026: the signs of 48r l.9 before CR are Q W on the page, not W Q (re-read on the OPenn image at 4x, boxes drawn: the crossed Q stands right of the W). The cipher writes الاكناف, with no transposition. It was earlier read W Q and emended as a scribe's transposition (recheck_2x.md).

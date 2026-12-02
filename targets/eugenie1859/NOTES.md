@@ -209,20 +209,26 @@ looked at here. Credit, if used: "blind shape check, Brice Dudout, plate eugenie
 | f. 9r l. 3 | "?51" | 751 confirmed | *main*, as read |
 | f. 9r l. 8 | "485" | as transcribed | a key gap, as recorded |
 
+A third witness at the same places (added 2 Dec 2026, from Jimmy Apples' `apples/transcription.txt`, issue #1157; not
+checked on the images): f. 30r, the group before 162z, Lasry's "768", is their `#708` (*le*), the reading Brice Dudout
+proposed on 29 Nov and withdrew for 703 on 30 Nov; f. 30r "565" is their `#565`, left unread (Lasry and Brice: 555
+*général*); f. 9r "?51" is their `#751` (*main*), as Brice confirms; f. 9r "485", a key gap for Lasry, is their `#485` =
+*eurs* (FL-EURS, "fleurs"). It is passed to George Lasry with the #1122 questions.
+
 Effect if accepted: no word is gained; 703 and 1623 are recorded as key gaps. Not settled: the other "z" groups (329z,
 980z, 1047z, 1102z) may be worth a look on the images. Checked here: `lasry_key.csv` has 702 = la, 704 = lai, 708 = le,
 no 703 and no code in the 1620s; 555 = général and 751 = main are there.
 
 ## Remaining gaps
 
-- the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one
+- the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other plaintext known; Jimmy Apples' own decipherment (`apples/`, issue #1157) has 4 groups Lasry's key lacks (10z, 26z, 485, 882) and leaves 22 distinct groups unread, ten of them groups Lasry's key values; whether it fills any of his holes is for him to judge
 - 2 of 11 cipher pages, deciphered in part: not transcribed or deciphered in full in Lasry's report - blocker: no-key-material; his report status says so; outside this project's work, no other key or plaintext known
 
 ## Escalation
 
 - [x] siblings: neighbours belong to George Lasry's BnF survey; no sibling key found here
-- [x] clear-pages: the report's pages and the manuscript on Gallica checked against his text; no further decipherment held
-- [x] known-keys: Lasry's reconstructed key is the only key; shown on the page
+- [x] clear-pages: the report's pages and the manuscript on Gallica checked against his text; a second decipherment, Jimmy Apples' (published on X 5 Oct 2026, issue #1157), is in `apples/` and compared above
+- [x] known-keys: Lasry's reconstructed key, shown on the page, and Jimmy Apples' key of 232 groups (`apples/key.tsv`), compared group by group (2 Dec 2026)
 - [x] print: no edition of the unread passages found
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
@@ -242,3 +248,49 @@ Jozef Krajčovič's token streams for f7r, f10r, f11r and f12r (issue #194) are 
 ## Prince Napoléon dispatches: the f12 alignment checked (8 Nov 2026, issue #194)
 
 Jozef Krajčovič's alignment of the 135 groups of f12r with the prince's own minute (400AP/118 n° 59) and his dictionary of 149 codes (`kjfriedo/`, PR #285) were checked as far as the project can: the four images that carry decipherments of f7, f10, f11 (as received in Florence) and the Emperor's reply of 11 June were read at the size shipped and every value the issue lists is written over the groups; the 15 groups of f12 whose code has a value on those decipherments agree with the alignment (all in meaning, 10 in exact wording); and 18 of the 23 repeated-code pairs of f12 fall on the same plaintext unit, against at most 2 for any shifted alignment or shuffle of the units (`kjfriedo/PROJECT_CHECK.md`). Not checked: the BnF transcription of the groups against the scan (Gallica is not reachable), the tier B and C values, groups 87 to 97, 78 and 110. The Prince Napoléon key is **not** written up: it is a different key from Lasry's Emperor–Empress key and would be its own target, after the groups are compared with the scan and a stretch is held out.
+
+## Prior art: Jimmy Apples' decipherment (X, 5 Oct 2026; issue #1157, 2 Dec 2026)
+
+**Decision by Daniel Bourdeau, 2 Dec 2026:** Jimmy Apples' decipherment of code E is recorded as prior art, with its dates
+beside George Lasry's: both decipherments, no ranking beyond the dates. Lasry's reading, key, counts and class are not
+changed. His CC0 files are imported into `apples/` (`apples/PROVENANCE.md`) beside Lasry's, not in place of them. Recorded by
+Claude (AI agent) for Daniel Bourdeau.
+
+The GitHub account Jcode1956 filed issue #1157 (https://github.com/dbourdeau/cyphersolver/issues/1157, 2 Dec 2026, 05:17 UTC):
+a decipherment of all twelve code-E telegrams of NAF 11355 from the Gallica images, "from the ciphertext alone", with GPT 6
+Astra and Opus 5.5; key of 232 groups (68 confirmed, 149 probable, 15 tentative), 422 of 447 coded text tokens read (94.4%),
+22 distinct groups unread; transcription, key, checker, output and a paper in the repository
+https://github.com/Jcode1956/1859-Napoleon-Code-E (CC0). Credit asked for: "Jimmy Apples, with the help of GPT 6 Astra and a
+little bit of help from Opus 5.5" (the repository README says "Anonymous").
+
+**The dates.**
+- Jimmy Apples: by the issue, published on X on 5 Oct 2026 (https://x.com/apples_jimmy/status/2106790735647539352). The post
+  was not seen (x.com is blocked from this session). Its number decodes, by X's public ID scheme, to 4 Oct 2026, 16:57 UTC,
+  which is 5 Oct, 03:57 at UTC+11, the offset of the repository's commits: consistent with the stated date, if the link is
+  the post. The repository's two commits are dated 15 Oct 2026, 11:52 and 12:08 (+1100) (self-declared dates).
+- By the issue, S. Tomokiyo recorded it on Cryptiana (a blog post of October 2026 and `GL.htm#SEC4`), crediting Jimmy Apples
+  "with the English translation and the f15 gap-filling". Not seen: cryptiana.blogspot.com and cryptiana.web.fc2.com are
+  blocked from this session.
+- George Lasry: report "BnF cipher research" dated 10 Oct 2026, sent 13 Oct; revised version with f. 15r read and the
+  codebook at 242 groups, 30 Oct 2026 (sections above).
+
+**Contamination question.** On the dates as stated, Jimmy Apples' X post comes before Lasry's report, and his f. 15r reading
+(in the repository commit of 15 Oct) before Lasry's 30 Oct revision of f. 15r; his f. 15r sentence "Je recueille partout des
+doléances relatives aux exactions commises par l'ennemi" is word for word Lasry's 30 Oct reading of the same run. Whether
+Lasry saw the X post, the repository or Tomokiyo's post before 10 Oct or 30 Oct is not known; he is to be asked (with the
+#1122 questions). Until he answers, the outcome method stays as Lasry reports it ("Ciphertext-only: Yes"), and the profile
+records that another decipherment was published online before his report.
+
+**Comparison (2 Dec 2026, the project's own script on `lasry_key.csv` and `apples/key.tsv`).** 228 groups are in both keys
+(Lasry 242, Apples 232). Setting accents, apostrophes and capitals aside, 211 have the same value and 17 differ; most of the 17
+differ only in where a syllable is cut (197 cau/cause, 227 ch/che, 524 fleurs/fl, 1274 tions/tion, 457 er/ère, 476
+Etats/éta, 704 lai/laient, 284 contents/content, 109 assé/as, 512 faut/faux, 1 un/une); the different words are 262
+compensé/consolé, 849 noms/nominations, 941 personne/pertes, 1038 quand/prince, 1043 que les/quelques, 1210 sort/sortant
+(Lasry's value first). 14 groups are only in Lasry's key (85, 103, 151, 163, 274, 555, 633, 666, 735, 1142, 1197, 1203, 1216,
+1230) and 4 only in Apples' (10z and 26z full stops, 485 eurs, 882 officiers). Such an overlap is what two correct
+decipherments of one code should give; it neither shows nor excludes a shared source. The readings differ where those groups
+fall: f. 29r Lasry "Quand on est loin, il faut y regarder à deux fois", Apples "répond du prince. On est [735]"; f. 32r Lasry
+"Personne de connaissance blessé", Apples "Pertes de [274] sans [163] [1142]-se"; f. 17r Lasry "une bataille sur Chiese"
+(151 bataille, his 22 Oct answer), Apples' repository "une main sur Chiese" but the issue "[1325] [751] sur la Chiese". The
+issue's note "f15 Lasry reads 981 where we read 310" mixes two groups: both read 310 *cueille*, and Lasry's own correction
+was 981 to 381 *do*. The contributor's `check.py` was read, not run; its figures are his. Not checked on the images.

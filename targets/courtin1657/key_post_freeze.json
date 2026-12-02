@@ -1,0 +1,19 @@
+{
+  "_about": "Values the reading (dudout/reading_29jun1657.md) uses that are not in the frozen key dudout/measure/KEY-A-1657.json (built on images 068-069 only, SHA-256 3113f2a2...357b). All were proposed after the freeze, from the sense of the sentence; none has been tested on held-out text (the held-out portion, image 070, is spent). 'grade' is the reading's own category for the word: 'probable' = a unit seen once, value imposed by the sense, counted as a hole in the 207/216 sure-word count; 'by sense' = counted as sure in the reading because the clear sentence leaves one choice, but still post-freeze and not validated. Unit notation as in the key: ':' diaeresis, '-' bar, '^' circumflex. Added at the merge of PR #1164, 2 Dec 2026 (decision by Daniel Bourdeau), from the reading, decryption.txt and T-C1657-v2.txt; contributor's files unchanged.",
+  "values": {
+    "97":  {"value": "ga",      "grade": "probable", "word": "{gardes}",  "where": "v069g.L12", "occurrences": 1},
+    "56:": {"value": "rupture", "grade": "probable", "word": "{rupture}", "where": "v070g.L2",  "occurrences": 1},
+    "74":  {"value": "Roy",     "grade": "probable", "word": "{Roys}",    "where": "v070g.L2",  "occurrences": 1},
+    "10^": {"value": "vi",      "grade": "by sense", "word": "survient",  "where": "v070g.L2",  "occurrences": 1},
+    "35:": {"value": "pe",      "grade": "by sense", "word": "dependent", "where": "v070g.L1",  "occurrences": 1},
+    "3-":  {"value": "m",       "grade": "by sense", "word": "ombrage",   "where": "v070g.L6",  "occurrences": 1},
+    "63-": {"value": "luy",     "grade": "by sense", "word": "luy",       "where": "v070g.L6",  "occurrences": 1},
+    "45:": {"value": "qui",     "grade": "by sense", "word": "qu'ils; qui", "where": "v070g.L6, v070g.L8", "occurrences": 2}
+  },
+  "not_valued": {
+    "19":  "the word 'des <19>s', twice (v069g.L16, v069d.L7): unresolved",
+    "78-": "single occurrence in 'la <78- 58: 5: 86:> de France' (v069d.L8): unresolved",
+    "7\"": "a[d]resse (v070g.L9): the word is read by sense, the d is supplied; no value established for the unit"
+  },
+  "frozen_key_values_used_once": "{guerre} = 95 and {personne} = 47 34^ are in the frozen key; the reading marks them probable because each occurs once."
+}

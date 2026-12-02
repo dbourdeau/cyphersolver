@@ -251,8 +251,9 @@ A verification and a source find, not a new reading; details and files in `belin
 - Of the 8, 628 and 1564 rest on one model reader; at 845 and 880 the first digit is ambiguous (reader 1 gave 345
   and 380, reader 2 845 and 880, each with the other as alternative), though Dudout's 843 and 330 are excluded
   either way. 16 of the 27 groups rest on one reader.
-- The transcription of the period decipherment (`beling/period_decipherment.txt`) has one reader; no second
-  reader has checked it.
+- The transcription of the period decipherment (`beling/period_decipherment.txt`) has one reader. Since 1 Dec 2026 a
+  second transcription by Brice Dudout (issue #1134; whether made by him or by AI agents not yet stated) agrees with it
+  except at six places (dated section of 1 Dec 2026 below).
 - Conditions of the images: the frames are NARA microfilm (RG 59, M31 roll 27) served by the National Archives
   Catalog. The Catalog record (naId 188610348) gives access and use as "Unrestricted", and NARA's notice says that
   materials produced by Federal agencies are generally in the public domain and may be reproduced without
@@ -269,7 +270,8 @@ A verification and a source find, not a new reading; details and files in `belin
 - **The clerk's errors, noted.** The period decipherer worked from the key and corrected himself: 625 mation to
   many, 1593 once to understood, 1596 ongue to of, 1525 agent to personal, 483 until to -ing, 797 done to "Tune"
   (faint), 908 or with "Ton" above (`beling/README.md`). At these places he and Dudout agree against the key.
-- **Readers.** The transcription of the period decipherment has one AI reader and no second reader; a few words are
+- **Readers.** The transcription of the period decipherment has one AI reader (a second transcription by Brice Dudout,
+  1 Dec 2026, agrees except at six places: see the section of that date below); a few words are
   uncertain and some line ends of frame 0111 are lost at the binding. Our review opened frame 0111 and saw the
   decipherment there ("5 part", "6 part", "(ity)" over "necessary"); frame 0110, which carries parts 1-4, was not
   opened by us.
@@ -508,3 +510,42 @@ one-digit slips: the 13 code spellings one letter from the ordinary spelling and
 read (des{+cri}b[i]ng is now a hole for its tick). As holes, the 13 spellings give 805 of 844 (0.954; MS p. 5 0.936,
 MS p. 18 0.934), the four slips 814 of 844 (0.964), and both together 801 of 844 (0.949), with MS pp. 14-18 at 244 of
 257 (0.949), under the bar.
+
+## 1 Dec 2026: NARA confirmation and a second transcription of the period decipherment (Brice Dudout, issue #1134)
+
+Recorded 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau; **decision by Daniel Bourdeau, 2 Dec 2026**: record as
+below, no change to the reading, the class or the method.
+
+- **Location confirmed at NARA** [contributor's report, not checked here; issue #1134, 1 Dec 2026]: David A. Langbart
+  (National Archives at College Park) wrote to Brice Dudout on 1 Dec 2026 that the State Department's decipherment of
+  the coded passages of the Notes is in the file and on M31, between the dispatch and the Notes, in six parts matching
+  the six coded passages. Credit line as the contributor gives it: "Location and six-part structure confirmed by
+  David A. Langbart, National Archives at College Park (1 Dec 2026); first found by Andrew Beling (22 Nov 2026)."
+  We have asked him to confirm that Mr Langbart is happy to be named. Placement on roll 27 by his report: dispatch
+  no. 7 on frames 0107-0109, decipherment 0110 (right page, parts 1-4) and 0111 (part 4 continued; "5 part",
+  "6 part"), Notes 0112-0121; this agrees with frames 0110-0111 above. Pencil marginalia by his report, not checked
+  here (no image opened): "243" before the third part, "366" before the fourth, "14+15" and "17+18" before parts 5
+  and 6 (pages of the Notes).
+- **A second transcription of the period decipherment.** Brice Dudout transcribed the clerk's decipherment from the
+  same frames on 1 Dec 2026, without consulting `beling/period_decipherment.txt` first by his report. It agrees with
+  Beling's file except at six places; the Beling column was checked here against the file:
+
+  | Place | Beling (`beling/period_decipherment.txt`) | Dudout | Note |
+  |---|---|---|---|
+  | Part 2 | supposes | suppose | |
+  | Part 3, over "great" | get | gal | the code sheet gives 1203 = gal (Transcription doubts, 1203) |
+  | Part 4, MS p. 6 | country | county | letters at the binding; doubtful |
+  | Part 6 | seems to me be | seems to ~~u~~ be | struck letter |
+  | Part 6 | ouvil [name reading uncertain] | Ouvril | |
+  | Part 6 | venture to risk | venture risk | "to" may be hidden at the binding |
+
+  Which word the clerk wrote at these places is a reading of the frame, not of the code sheet; the six stay
+  differences between two readers. Neither changes a word of the reading of record (every word counted as read comes
+  from the code sheet). Whether his transcription was made by him or by AI agents is not stated; we have asked. His
+  file is in his own repository (`everett-1825/working/dechiffrement-epoque/TRANSCRIPTION-DECHIFFREMENT-EPOQUE.md`);
+  we asked for it as a PR file `dudout/period_decipherment_second_reader.txt`, to be linked here when it arrives.
+- **His published reading against the clerk.** His word-by-word comparison (816 of 849 words, 0.961; 816 of 827,
+  0.987, leaving out his 14 open places and the clerk's skipped sentence) measures his pre-sheet reading against the
+  clerk, not the reading of record (818 of 844 against the key, above); it agrees with `beling/comparison_with_dudout.tsv`
+  and with what this file already records (70 "ity", 67 monarch, "refinement education"). Nothing in the collated
+  reading changes.

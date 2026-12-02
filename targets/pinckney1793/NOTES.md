@@ -390,6 +390,31 @@ Beling, with AI agents)" and each note begins "PRELIMINARY: author's self-check,
 maintainer to confirm or replace.", followed by the agents' own reading note. No grade letter was changed.
 The seven other entries' reviews (integration review of PR #399) are upstream's and are not changed.
 
+### Eight values for Lear's 1807 passages from the 1793 witnesses (issue #1138, 1 Dec 2026) [contributor's report, not checked here]
+
+Willy Nilsson (GitHub WillyNilsson), with OpenAI Codex (gpt-6.2-astra), in https://github.com/dbourdeau/cyphersolver/issues/1138
+(1 Dec 2026), aligns Pinckney's letter of 15 Aug 1793 (M30 roll 2, frames 0135-0136) with its clear transcript in PTJ 26
+(Founders Online, Jefferson 01-26-02-0620), and uses the interlinears of 25 Sep (frame 0148), 25 Nov (frames 0178-0179) and
+17 Dec 1793 (frame 0183), to propose for the unread groups of Lear's 8 Nov and 31 Dec 1807 passages: **7 = notwithstanding**
+(frame 0135 line 14 g12; Lear P1 g21, P6 g2), **1232 180 = effect**, kept as one two-group value (frame 0136 R5 g14-15, "the
+full effect of the treaty", and frame 0305 before "upon the court of Spain"; Lear P2 g17-19 "effected"; so 180 cannot be
+"pos" in P3 "[?dis:1477][?pos:180]ed", which he would read "affected", 1477 having no gloss of its own), **1324 = ged** (urged;
+P3 g5), **827 = country** (194 827 "this country" three times on frame 0135; P6 g54), **61 = occasion** (frame 0135 line 17,
+after 616 194 "on this"; P6 g66), **1318 = dre** (1318 1466 "drew", frame 0148; P6 g6 "dreads"), **731 = count** (616 936 731
+1518 "on account of", frames 0178-0179; P6 g32) and **264 = where** (264 1527 "whereby", frames 0178 and 0183; P5 g29). Credit
+as asked: "OpenAI Codex (gpt-6.2-astra, Ultra) performed the document comparison and proposed the readings. Willy Nilsson
+(@WillyNilsson) initiated and coordinated the work."
+
+Checked against the repository only (2 Dec 2026, review of the issue): every group and position he cites stands in
+`transcription/pinckney_m30.tsv` and `beling/round_2026-11-14_lear1807/decode_v5.tsv`, and the 1793 neighbours fit key v5
+("si-tu-ation [7] al the", "the ful [1232 180] of the treat-"); all eight groups are "unknown" in key v5 and guesses or blanks
+in `texts/lear_18071231_reading.txt`; 264 = where[by] and 1318 = drew are already in the October `key.tsv`, and 61 sits beside
+"occasion" in Eaton 1801 (`beling/witnesses/eaton_1801-05-25/spans.tsv`). Not checked: the PTJ clear text of 15 Aug 1793 at
+the places named, and the frame images (founders.archives.gov and catalog.archives.gov were not reached from the session).
+**Decision by Daniel Bourdeau, 2 Dec 2026:** recorded as a contributor's report; the values are not applied (no change to
+`local_values.tsv`, the readings, read_share or class) until that outside check is made. When it is, they go in as local
+values with their 1793 source, key v5 unchanged.
+
 ## Remaining gaps
 
 - Pinckney 28 Aug 1793, group 447 (first word of the passage, before "regiments") - blocker: too-short; single occurrence in all 15 coded Pinckney frames on M30 roll 2 and in none of the six other Code No. 16 letters, no decoding; Pinckney's own copy (PrC, Pinckney Family Papers, South Carolina Historical Society) not online
