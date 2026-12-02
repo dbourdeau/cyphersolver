@@ -6784,6 +6784,16 @@
    ],
    "what": "1r.2 verse 2: the unclear red letters compared with a reference alphabet of the same reader's hand, cut from the 40 known red letters of verse 1 on the stretched image. 4.13 has the form of the reader's م and its sign is not the ت sign of 6.3; 4.14 the form of ن or ي; 4.12 of ي or ك; 6.8 nearest ي. The first word is then [?]من or [?]مي, not [?]تي. No word fixed; verse 2 stays not deciphered.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "exhaustive search"
+   ],
+   "what": "1r.2 verse 2: every wording allowed by the three sets of letter readings (word slots as regular expressions) scored against word pairs of the 788,143-verse corpus (solve_1r2/lmsearch.py). Pairs that occur: فتي غريب, فتي شريف, به/له تلك, الدراري فيك, يا ابن; no pair links عاد to a بالم word and none links a بالم word to the next. No line follows from it.",
+   "result": "failed"
   }
  ],
  "outcome": {
