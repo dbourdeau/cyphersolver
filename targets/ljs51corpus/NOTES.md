@@ -242,8 +242,10 @@ words of the verses on 49r l.6-7, with the 49r.1 sign values; so f. 49 followed 
 key file and second reader owed). With 46v→13r, 20r→47r and 48v→21r that makes five joins; the quire structure has
 not been examined.
 Outcome for 30v.7: key recovered from adjacent plaintext, then confirmed by the compiler's solution; which method the
-profile carries is for the write-up. Catalogue 3943 and 3941 come out with the write-up. Brice Dudout's pre-registered
-30v.7 result has not been compared with this one; he is asked to review (pull request of 2 Dec 2026).
+profile carries is for the write-up. Catalogue 3943 and 3941 come out with the write-up. Brice Dudout had shown from
+the catchword of 30v that the cipher ran on to a lost or displaced page (`dudout/codicology/`, J23, 28 Nov), and his
+pre-registered free decipherment of the 81 signs was measured as a failure with no reading (`dudout/f30v7b/`, 29 Nov).
+He is asked to review this and the other recent readings (`dudout/REVIEW_REQUEST_2026-12-02.md`).
 98v.10 tried the same day and not read (solve_30v/REPORT.md): transcription unchanged on a re-check, no text in the
 volume with its repeat pattern, the dictionary search undecided. The stain shared by 98v and 99r shows they have faced
 each other since the stain, not that f. 99 followed f. 98 in the text.

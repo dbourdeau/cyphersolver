@@ -116,5 +116,16 @@ stopped there.
 30v.7: the key was recovered from adjacent plaintext (the clear line on the same page gives 15 signs; the rest
 follows) and then confirmed by the compiler's solution on the displaced leaf. With that solution in the volume, the
 cipher is also "read from existing decipherment"; which of the two the profile carries is for the write-up to settle.
-No published reading of LJS 51 prints the text (prior-art search of 27 Nov and 1 Dec, `prior_art_2.md`). Brice Dudout
-holds a pre-registered result for 30v.7 (hash in NOTES.md); it has not been compared.
+No published reading of LJS 51 prints the text (prior-art search of 27 Nov and 1 Dec, `prior_art_2.md`).
+
+## Prior work in this repository (Brice Dudout)
+
+- `dudout/codicology/` (28 Nov 2026), join J23: the catchword of 30v is a sign of the cipher 30v.7 while 31r opens a
+  new item, so "the cipher ran on to a page that is now lost or displaced". That is what f. 4r turns out to be; the
+  catchword (an angular hook) agrees with the first sign of 4r l.1, the م of من. His J07 has 48v→49r as a break, with
+  49r opening mid-verse in another alphabet: the 3v→49r join above supplies the leaf before it. His J01 reads 2v→3r as
+  continuous, and his quire signature on 49r is "the third".
+- `dudout/f30v7b/` (29 Nov 2026): a pre-registered free decipherment of the 81 signs (wāfir hypothesis, simulated
+  annealing). Measured once: failure on the convergence criterion, no reading. So there is no second reading to
+  compare with this one; his calibration (an 84-sign prefix of 30r.4 is not recovered by annealing) agrees with step
+  2 above, where annealing alone did not read the block.
