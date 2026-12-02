@@ -14,6 +14,9 @@ Bourdeau for shape, not for the Arabic. No Arabist has checked the reading.
 
 "At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one."
 
+زائر is taken as "roaring" (from زأر, to roar, said of a lion); its commoner sense, from زار, is "visitor" ("whose fury
+surpasses every visitor"). The letters are the same either way.
+
 Both halves scan as tawil (the second with the first foot shortened). The final letters are the model's; they differ
 from the reviewer's earlier readings of the red letter at 2.11, 2.13, 3.14 and 4.9. The verse was not found in the OpenITI texts of
 700-900 AH nor in the 788,143-verse poetry corpus (`lang/corpora/ar-classical-poetry.txt`). Four letters rest on the

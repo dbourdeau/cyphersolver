@@ -75,4 +75,4 @@ of imitation.”
 
 At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not read.]
 
-(confidence: medium for verse 1; not checked by an Arabist.) Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion. Verse 2 ends in ابن ثائر ("son of Thāʾir", or "son of an avenger") and is otherwise open.
+(confidence: medium for verse 1; not checked by an Arabist.) Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion (from زأر, to roar); its commoner sense, from زار, is "visitor", which would give "whose fury surpasses every visitor". Verse 2 ends in ابن ثائر ("son of Thāʾir", or "son of an avenger") and is otherwise open.
