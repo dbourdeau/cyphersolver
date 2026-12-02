@@ -68,3 +68,10 @@ Decision by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel
 - `contributors.json`: no change needed; the `lasaar` entry is already on `main`.
 - The reading review of fol. 290 (28 Nov 2026) was made on the count of 246 of 285; the plate changes six words, not the sense, so it stands.
 - Not checked: the plate's crops and controls against the images (not online).
+
+## Integration of PR #1158 (2 Dec 2026): 184 = Reich
+Decision by Daniel Bourdeau, 2 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau. Brice Dudout's commit (re-applying 8f5f930c of #1008, which missed the #1148 integration) is copied as it stands, and this fixup follows it.
+- **184 = Reich checked** against the key-building glosses: `frozen/working/T1.tsv` 247v `184?` Reich; `T2.tsv` 280v `184 171` Reichs; `T3.tsv` 315v Reichs Ständen, 316r Reich, 336v Reich; `T4.tsv` 311r Reich; and `frozen/transcriptions/ARBITRE-336-321.tsv` 336r L14 `66 160 184` "an Reich". "Copying slips" is withdrawn.
+- **key.tsv**: a row `A 184 reich` added as a context-dependent exception (the README rule of 16 Nov 2026: a key value the reading uses must be in the key file). `decode.py` reads nomenclator rows only for numbers from 200 up, so it still decodes 184 as the letter m; `decryption_293.txt` is unchanged (checked: the decoder's output equals the file).
+- **Reading of fol. 293**: the copy writes 253 184, and key.tsv gives 253 = *Kaiser*, so `reading_293.md` now prints `<Kaiser> und <Reich>` (it printed the original's *Kaÿserin*) and `translation_293.md` "the Emperor and the Empire" (was "the Empress"). The original's 283 *Kaÿserin* stays to be checked on the image. Counts unchanged (the word was already read as *Reich*; 253 was already a code word).
+- **Run order** (1 Dec 2026, the PR's measure; recorded as a solution step): 41 of 54 runs placed, all in the original's order (LIS 41/41, Kendall tau 1.0; 200 random permutations at most 14). The protocol (sha256 e1dcbfb2...) and the output are not in the repository; the contributor has been asked whether he wants them added.
