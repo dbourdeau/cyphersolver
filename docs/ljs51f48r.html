@@ -63,14 +63,14 @@
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">The compiler of a Mamluk cipher book recorded a riddle across leaves now bound apart. A solver given only the signs produced enough Arabic to identify the riddle. The compiler&rsquo;s clear copy then helped refine the key.</p>
   <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-27">27 November 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="outcome">Method &middot; ff. 48r–48v, the first 228 signs: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> (complete) &middot; f. 21r l.1–5, the last 62 signs: <a href="glossary.html#known" title="read with known key">known key applied</a> (complete)</p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#dudout">Brice Dudout</a> (verification)</p><!-- /credits -->
 <div class="seal solved" aria-hidden="true"><span class="long">ciphertext-only</span></div>
 </section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#document">The block</a><a href="#method">How the key was recovered</a><a href="#reading">The riddle</a><a href="#open">What is uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break on ff. 48r&ndash;48v &middot; ending read with that key &middot; complete</span></p>
 <dl>
 <dt>From</dt><dd>Possibly Badr al-Dīn al-Jawlānī</dd>
 <dt>To</dt><dd>The compiler (probably Ibn al-Durayhim)</dd>
@@ -78,7 +78,7 @@
   <dt>The document</dt><dd>A riddle in a probably 15th-century copy of correspondence dated about 1325&ndash;1360 from internal evidence.</dd>
   <dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 51, f. 48r line 8 through 48v line 13, continued on f. 21r lines 1&ndash;5.</dd>
   <dt>The cipher</dt><dd>290 signs across 24 lines, written right to left with a dotted stem between words.</dd>
-  <dt>How it was deciphered</dt><dd>Blind annealing produced recognizable words on ff. 48r&ndash;48v. Aligning the signs with the compiler&rsquo;s clear copy refined the letter assignments. The key then identified the five-line ending on f. 21r.</dd>
+  <dt>How it was deciphered</dt><dd>In two parts. On ff. 48r&ndash;48v (228 signs) blind annealing produced recognizable words, and the compiler&rsquo;s clear copy was identified from them; aligning the signs with it then refined the letter assignments. The five-line ending on f. 21r (62 signs) was deciphered with that key and was not attacked blind.</dd>
   <dt>What it says</dt><dd>A riddle about something &ldquo;soft of sides, wide of flanks&rdquo; that visits at night and leaves at morning. The compiler gives the answer as the raised couches of Sūrat al-Wāqiʿa.</dd>
   <dt>Still open</dt><dd>One sign on f. 21r takes two readings. Several expressions remain uncertain in translation. An Arabist&rsquo;s check is still needed.</dd>
 </dl>
@@ -127,6 +127,11 @@ one written above the line) and six dividers were misplaced. On ff. 48r&ndash;48
 the agreement of the key with the clear copy once both are known. A later search by word lengths over the passages of the
 book found the same riddle (43 of 49 groups). Run against all 206 plaintexts in the book, the decoded block matches the
 riddle at 95.2% (the first transcription), the next best text at 22.3%, and the median text at 9.2%.</p>
+<p><strong>What &ldquo;ciphertext-only&rdquo; covers here.</strong> The plaintext of this riddle is in the same book, so the label
+is given in two parts. It applies to ff. 48r&ndash;48v, where the solver produced the Arabic before the clear copy was
+connected with the block. The final key is not a blind result: its letter assignments were settled by the alignment with
+the clear copy. The 62 signs at the top of f. 21r are recorded as read with a known key: they were deciphered with the key from
+ff. 48r&ndash;48v, placed by comparison with the end of the clear copy, and their two added shapes take their values from it.</p>
 <p><strong>An independent re-run.</strong> Brice Dudout repeated the blind break with none of this project&rsquo;s code. He
 built his own 4-gram model from the same five OpenITI texts behind <code translate="no">ar-mamluk</code> and wrote his own
 annealer. 7 of his 11 restarts reached the riddle (about &minus;2.10 per sign). On shuffled ciphertext the best of 12 restarts
