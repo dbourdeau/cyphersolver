@@ -4,7 +4,7 @@
 <meta name="description" content="Contucio, one of Francesco Sforza's envoys at Venice, to the Count, 7 December 1446 (BnF italien 1583 f. 148, DECODE R7911): the cipher passages deciphered with the envoys' own key (ASMi cart." data-full="Contucio, one of Francesco Sforza's envoys at Venice, to the Count, 7 December 1446 (BnF italien 1583 f. 148, DECODE R7911): the cipher passages deciphered with the envoys' own key (ASMi cart. 1597 no. 14, DECODE R5314). What Venice and Florence wanted settled with Sforza against the Duke of Milan, and Cosimo de' Medici's advice.">
 <link rel="stylesheet" href="style.css?v=18cbf6a4">
 <meta name="date" content="2026-11-06">
-<meta name="last-modified" content="2026-11-08">
+<meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -57,7 +57,7 @@
 <div class="parties"><figure class="party recipient"><img src="portrait_francesco-sforza.jpg" width="192" height="192" decoding="async" alt="Francesco Sforza" title="Francesco Sforza: Portrait, School of Lombardy. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Francesco Sforza</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">A Sforza envoy's report from Venice hides, in cipher, what Venice and Florence wanted from the Count against the Duke of Milan and what Cosimo de' Medici advised; the envoys' own key reads it.</p>
-<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-06">6 November 2026</time> &middot; updated <time datetime="2026-11-08">8 November 2026</time></p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-06">6 November 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: complete &middot; <a href="library/index.html?book=contucio1446&amp;view=book">In the reading room</a> &middot; <a href="atlas.html#slug=contucio1446">On the map</a></p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#decode">DECODE database</a> (key or decipherment used) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
 <div class="seal solved" aria-hidden="true"><span>known key</span></div>
@@ -167,6 +167,9 @@ Deciphered with ASMi Carteggio Sforzesco cart. 1597 no. 14 (DECODE R5314), `key.
 `transcription.txt`, decoder output `decryption.txt`. Cipher in **bold**, clear text in roman around it, word
 division and modern punctuation added. [?] after a word = one sign of uncertain shape; [utinam] = code word with no
 value. u/v rendered by sense.
+[x] (added 1 Dec 2026) = letters the reading gives beside a word the key gives and the reading leaves out: the key&#x27;s
+label for *stat* is *lo Duca de Milano*, so *del* + *stat* is *del lo Duca de Milano* by the key and *de[l] Duca de
+Milano* here (`python docs/_replay.py contucio1446` lists each against the key).
 
 ## f. 148r lines 22-30
 
@@ -174,10 +177,10 @@ The Signoria will send its own ambassador to Sforza, Ser Pasquale [Malipiero]; t
 Florence too will send another ambassador; they are to meet with the Count. Then:
 
 &gt; ... li quali si abbiano a trovare insieme con la S. V. Et con la prefata V. S. pratticare e intendere quello che sia
-&gt; da fare **tanto per la desfatione del Duca de Milano quanto de la vostra perdeta, et del vostro danno, et de lo
+&gt; da fare **tanto per la desfatione de[l] Duca de Milano quanto de la vostra perdeta, et del vostro danno, et de lo
 &gt; restoro d&#x27;essi.** Et precipue mi pare che vorieno **se facesse la pace con [utinam], la quale fatta che fosse,**
 &gt; pocho stimeria el male che potesse fare **lo Re de Ragona[?].** Et vorriano poi che la S. V. **personalmente se
-&gt; trovasse a la disfatione del Duca de Milano.** Et sequira altro non so, voglo havere advisato la S. V. di quello che
+&gt; trovasse a la disfatione de[l] Duca de Milano.** Et sequira altro non so, voglo havere advisato la S. V. di quello che
 &gt; sento.
 
 English:
@@ -257,13 +260,13 @@ pleasure. Further: **this part too, Cosimo thought, should be said.**</pre></det
 <p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/contucio1446">targets/contucio1446/</a> (sign-by-sign transcription, key, decoder, reading, notes).</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Contucio to Francesco Sforza, Venice, 7 December 1446: the cipher in his report”, Cyphersolver, posted 6 November 2026, updated 8 November 2026, repository commit 3847788594, https://cyphersolver.com/contucio1446.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Contucio to Francesco Sforza, Venice, 7 December 1446: the cipher in his report”, Cyphersolver, posted 6 November 2026, updated 8 November 2026, repository commit 3847788594, https://cyphersolver.com/contucio1446.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-contucio1446,
+<p class="citetext">Daniel Bourdeau, “Contucio to Francesco Sforza, Venice, 7 December 1446: the cipher in his report”, Cyphersolver, posted 6 November 2026, updated 2 December 2026, repository commit bd2c84dd0f, https://cyphersolver.com/contucio1446.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Contucio to Francesco Sforza, Venice, 7 December 1446: the cipher in his report”, Cyphersolver, posted 6 November 2026, updated 2 December 2026, repository commit bd2c84dd0f, https://cyphersolver.com/contucio1446.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-contucio1446,
   author = {Daniel Bourdeau},
   title = {Contucio to Francesco Sforza, Venice, 7 December 1446: the cipher in his report},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 6 November 2026, updated 8 November 2026, repository commit 3847788594},
+  note = {posted 6 November 2026, updated 2 December 2026, repository commit bd2c84dd0f},
   url = {https://cyphersolver.com/contucio1446.html}
 }">Copy BibTeX</button></p>
 </details>
