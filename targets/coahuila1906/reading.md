@@ -54,7 +54,7 @@ supplied); the counts above include it. Before: 42 certain, 31 probable, 3 resto
   campamento ("campam" + `<in>` + "to"), Román ("oman" 30 84 73 98, the *r* missing in both copies and supplied; 84 m is grade C),
   Galán ("g" 72 + `<to>` + "an" 33 18: *al* rendered "to" by the translator), y (11, read after the freeze)
   (Willy Nilsson, issue #1146, 2 Dec 2026; Roman Galan is named with Bentley and Ludlow in exhibits 23, 25 and 193 of the
-  Senate hearings, vol. II pp. 1004 and 1024, by the issue; those pages were not checked here)
+  Senate hearings, vol. II pp. 1004 and 1024, checked 3 Dec 2026 on the archive.org OCR)
 - unresolved (1): a‹86› (33 86: a second name or word; 86 occurs only here)
 
 ## T36 - Saltillo, 25 Jun 1906, Governor Cárdenas → Guajardo (learning text)
