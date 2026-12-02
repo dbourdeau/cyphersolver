@@ -6632,6 +6632,16 @@
    ],
    "what": "1r.2 verse 2: metre-aware slot search (solve_1r2/metre.py, metre2.py). Vowelled forms from the 788,143-verse corpus fitted to each word slot's sign pattern; a beam keeps sequences that scan as tawil, ranked by word and word-pair counts. With the 36 signs as read, no sequence scans. With looser settings (free second foot, longer word 7, a lost letter or word, words 4 and 4b joined) sequences scan but none makes a sentence. Side result: verse 1's second half scans only with a short-long word where ذو is read.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "1r.2 verse 2: the reviewer confirmed a faded sign at the end of line 6 (verse 2 has 37 signs; the sign is not boxed or in the sign list yet). Metre search rerun with word 7 as three signs: no sequence that scans and makes a sentence.",
+   "result": "failed"
   }
  ],
  "outcome": {
