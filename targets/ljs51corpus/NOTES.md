@@ -428,6 +428,25 @@ The compiler's comment after cipher 1r.2 (1 Dec 2026, seen on the master image; 
   letter verse 1 already has. The argument used for ط at 5.12 (the only unused letter that makes a word) does not hold.
 - Heading (line 1): ثم كتب لي شمس الدين ابن [..] المذكور. The name after ابن begins الص and may be الصايغ; not certain.
 
+Verse 2 against the red reader's own alphabet (1 Dec 2026, late; no reading):
+- Method. The 40 red letters of verse 1, whose letters are known, were cut from the stretched image and set out by
+  letter as a reference for this reader's hand (`solve_1r2/ref.py`). The hand writes isolated forms: ب a flat stroke
+  with a dot below, ف a bowl with a dot above its right end, ن a deep U with a dot, ل a tall hook, م a small head with
+  a tail down, و a comma, ر a short curved stroke, ي a dotless S rising to the right (2.7, 4.4, 4.9) or a small
+  crescent (2.15), ت a flat bowl with two dots, ذ and ز an angle or curve with a dot, ق a ring over a bowl with dots.
+- Unclear verse 2 letters set against it: 4.13 a head with a tail down, the form of م at 2.13 (not ت); 4.14 a deep U,
+  the form of ن at 3.3 with no dot left, or the small crescent ي of 2.15; 4.12 a blob with a stroke rising to the
+  upper right, the form of the reader's ي or of ك at 4.5; 5.3 the crescent ي of 2.15; 5.2 the ر of 2.8; 5.12 an
+  upright with a loop at its lower right, which no verse 1 letter has (ط is written so); 6.8 a bowl at the left with
+  an arm rising to the right, nearest the reader's ي, also possible for ب or س with the dots lost; 6.2 a closed ring
+  (ه); 6.1 and 6.5 dots with no body; 5.1 has no counterpart in verse 1 (a cup with a long arm to the upper right and
+  a mark above).
+- Signs: 4.13 (a stem with an open curl at its foot) is not the sign of 6.3 (a stem standing on a closed base); it is
+  close to the faint م sign of 2.6. So the first word is not [?]تي. With 4.13 = م and 4.14 = ن or ي the word is
+  [?]من or [?]مي (زمن, يمن, كمن, ثمن, ممن are words of that shape); none is fixed.
+- This weakens the proposed فتي and leaves 5.1, 5.12, 6.8, 7.1-7.2 as before. Verse 2 stays not deciphered; the
+  proposal in keys_eye is kept only as a record of the attempt.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
