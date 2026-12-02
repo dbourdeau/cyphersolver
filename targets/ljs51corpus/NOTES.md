@@ -207,6 +207,9 @@ the gutter end of l.12 (greyer ink, the form of S1, the ث of أكثم). Control
 corpus came out at 12 violations against 46 for the next position; 12v.11 came out at 5 against 11. The f. 13r verses
 were tested first and do not fit. Outcome method for these two: key recovered based on plaintext from external
 sources. Catalogue 3939 and 3940 are taken out.
+2 Dec 2026, 12v.8 write-up: on the reviewed sign list (sign_relabels.json) S14 at 10.3 is a thin S7 and was merged,
+so the 12v.8 key has 16 signs for 15 letters (alif S7 and S15, lam S3 and S15), not the 17 of the by-eye record;
+the ten recurring signs cover 35 of the 41 signs and keep one letter each except S15.
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them

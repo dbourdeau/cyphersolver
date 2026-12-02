@@ -33,10 +33,9 @@ CATALOGUE = {"1r.2": 3938, "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
 # Catalogue 3939 and 3940 were taken out when they were read.
 EXTERNAL = {
     "12v.8": "The manuscript gives no plaintext: the solver “solved it and wrote nothing on it”. The project found the clear text "
-             "outside the volume, the first verse of a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853): "
-             "it is the line before the 12v.11 verse in a pattern search of a corpus of classical Arabic verse, and its word "
-             "lengths equal the cipher’s nine groups. "
-             "One key fits 40 of the 41 signs.",
+             "outside the volume: the first verse of a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853), "
+             "whose second verse is cipher 12v.11. A pattern search of a corpus of classical Arabic verse found that second verse; "
+             "the line before it has the word lengths of this cipher’s nine groups. One key fits 40 of the 41 signs.",
     "12v.11": "The manuscript gives no plaintext. The project found the clear text outside the volume, the second verse of the "
               "epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
               "corpus. One key fits all 34 signs (one sign serves for both ت and ث); the cipher stops before the closing repeat of the name Yaḥyā ibn Aktham.",
@@ -228,10 +227,11 @@ def manuscript_crops(slug, location, images):
     return "\n".join(figures)
 
 
-def translation_html(record, confirmed, external=False, context=None):
+def translation_html(record, confirmed, external=False, context=None, notes_shown=True):
     if record is None:
         return ""
     english, notes, filename = record
+    notes = notes if notes_shown else ""
     paragraphs = [re.sub(r"(?m)^>\s?", "", p).strip() for p in english.split("\n\n")]
     text = "".join(f"<p>{escape(p)}</p>" for p in paragraphs if p)
     given = context
@@ -336,6 +336,56 @@ def partial_details(identifier, cipher):
     return blocks
 
 
+def aligned_details(identifier, cipher):
+    """Section 01 for a cipher whose key was rebuilt from an outside text and that has its own write-up fragment: the
+    letters line by line from the key record (keys_eye/<id>.json "alignment"), on the sign labels of the reviewed
+    master list (sign_relabels.json merges applied), instead of the by-eye inventory alone."""
+    keys = json.loads((CORPUS / "keys_eye" / f"{identifier}.json").read_text(encoding="utf-8"))
+    fixes = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))["fixes"]
+    relabels = {(r["line"], r["k"]): r["to"] for r in fixes if r.get("chain") == identifier and r.get("to")}
+    merged = sorted({(r_from, r_to) for (line, k), r_to in relabels.items()
+                     for row, pos, r_from, _, _ in keys["alignment"] if int(row.rsplit(".", 1)[1]) == line and pos - 1 == k})
+    letters = {(row, pos): (relabels.get((int(row.rsplit(".", 1)[1]), pos - 1), label), letter)
+               for row, pos, label, letter, _ in keys["alignment"]}
+    record = {}
+    for line in cipher.splitlines():
+        if line.startswith("- "):
+            name, _, value = line[2:].partition(":")
+            record[re.sub(r" \(.*", "", name)] = value.strip()
+    inv = keys["inventory"]
+    classes = len({label for label, _ in letters.values()})
+    facts = [
+        ("Where", record["Where"]),
+        ("Signs", f"{inv['signs_total']} in {inv['groups']} word groups of " + ", ".join(map(str, inv["group_lengths"]))
+                  + "; by line " + ", ".join(f"{n}" for n in inv["per_row"].values()) + ". The dividers are not counted."),
+        ("Distinct signs", f"{classes} in the reviewed master list of signs; the by-eye inventory counted {inv['shapes']}"
+                           + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."),
+        # no "Sign inventory" line: the by-eye summary lists boxes this alphabet lacks; the fragment describes the signs
+    ]
+    blocks = "<dl>" + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts) + "</dl>"
+    rows = ""
+    for row, value in keys["cipher_lines"].items():
+        pos, out, labs = 0, [], []
+        for token in value.split():
+            if token == "|":
+                out.append("|"); labs.append("|")
+                continue
+            pos += 1
+            label, letter = letters[(row, pos)]
+            out.append(letter); labs.append(label)
+        n = row.rsplit(".", 1)[1]
+        rows += (f'<tr><td>{n}</td><td>{pos}</td><td lang="ar" dir="rtl">{escape(" ".join(out))}</td>'
+                 f'<td>{escape(" ".join(labs))}</td></tr>')
+    blocks += ("<h3>Signs and letters in reading order</h3>"
+               "<p>Each sign on the page, right to left, with the letter the key gives it. | is a word divider (one at the "
+               "start of a line closes the word on the line before). The sign labels give one label to each distinct shape, "
+               "in order of first occurrence, so a label that recurs is the same sign"
+               + "".join(f"; there is no {a}, merged into {b}" for a, b in merged) + ".</p>"
+               "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
+               f"<tbody>{rows}</tbody></table>")
+    return blocks
+
+
 def correspondent_rows(exchange):
     """Render the documented exchange, leaving uncertain roles unfilled."""
     sender, recipient, *notes = exchange or (None, None)
@@ -357,6 +407,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <a href="{destination}">Read the letter-sign cipher</a>.</p></main></body></html>
 """
     selector = identifier.replace("+", "")
+    # a cipher keyed from an outside text with its own write-up fragment (targets/ljs51corpus/writeups/<id>.html)
+    external_fragment = identifier in EXTERNAL and (CORPUS / "writeups" / f"{identifier}.html").is_file()
     scan_links = " · ".join(
         f'<a href="library/detail/0084_{image:04d}.jpg">Manuscript image {image:04d}</a>'
         for image in images
@@ -374,6 +426,9 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                        "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
                        "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
                        "groups, is not read: its letters so far do not make a line (see below).</p>")
+        elif external_fragment:
+            reading += ("<p>The verse as enciphered, letter for letter from the key below. The manuscript has no written "
+                        "solution; the verse was found outside the volume, as told below.</p>")
         elif len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
     related = ""
@@ -391,9 +446,12 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         english = translation_html(translation, entry["method"] != methods.NOT, identifier in EXTERNAL,
                                    "The manuscript has no written solution of this cipher: it was lost with the damaged first leaf. "
                                    "The translation follows the reading above, made from the red letters over the signs."
-                                   if identifier in PARTIAL_READ else None)
+                                   if identifier in PARTIAL_READ else
+                                   "The translation follows the verse as printed in the online collection where it was found "
+                                   "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else None,
+                                   notes_shown=not external_fragment)
     fragment = ""
-    if identifier in PARTIAL_READ:
+    if identifier in PARTIAL_READ or external_fragment:
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
@@ -431,7 +489,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{partial_details(identifier, cipher) if identifier in PARTIAL_READ else details(cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}
@@ -467,7 +525,8 @@ def update_readme(rows):
                         "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
     text = text.replace("Both encipherments are counted here, outside the casebook tally.",
                         "This row counts the tree-script encipherment. The letter-sign version has its own result.")
-    text = re.sub(rf"^\| \*\*(?:Penn LJS 51|{re.escape(CASEBOOK_TITLE)}), cipher .*?ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
+    # every generated cipher row, whatever its label (rows labelled by correspondent used to survive and be re-added)
+    text = re.sub(r"^\| \*\*.*?\]\([^)\s]*ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
     for method, items in rows.items():
         index = text.index(methods.SECTION[method])
         first_row = re.search(r"^\|[-: |]+\|\n", text[index:], re.M)

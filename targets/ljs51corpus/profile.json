@@ -6681,6 +6681,15 @@
    ],
    "what": "1r.2: measured shape matching of the 36 verse 2 signs against the 40 verse 1 signs (solve_1r2/match.py: ink masks from the master, chamfer distance over small affine changes, size term), calibrated on verse 1 pairs with known letters (AUC 0.93; leave-one-out nearest neighbour 27 of 30). Ten verse 2 signs match a verse 1 sign at the strong level (ا, ل, ر, ب). New: 5.4 is the ف sign of 3.4, so word 2 ends in ف ([?]ريف); 4.12 is nearest the ق sign; 4.13 = 6.3 is one sign but not verse 1's ت form; eight signs match nothing. The method misses faded signs and wide boxes (7.5).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "12v.8 key restated on the reviewed sign list for the write-up: the catalogue review (sign_relabels.json, round 1) merged S14 (10.3, a thin S7) into S7, so the key has 16 signs for 15 letters (alif S7 and S15, lam S3 and S15; keys_eye/12v.8.json and solve_12v/REPORT.md still give the 17-sign by-eye inventory). Recurring signs: 10, covering 35 of the 41 signs, all with one letter except S15. The verse scans as regular tawil.",
+   "result": "worked"
   }
  ],
  "outcome": {
