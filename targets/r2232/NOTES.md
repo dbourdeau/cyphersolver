@@ -57,7 +57,7 @@ slips (*prin[c]e*, *pacificati[o]n*, *hom[m]es*, *[j]'ai*, *bes[o]in*, *[b]ritan
 ct.txt, which suggests the transcription dropped groups there; not checked against the scans. 23 brackets at 20 places
 were added to `reading.md`, with a header note. No letter changed, and the replay now finds every difference marked.
 `reading.txt` (deciphered parts in [ ]) is not bracketed. research/reading_audit/v2_score.py counts the new brackets as
-holes: reading.md now scores plain 0.702, explicit holes 0.766 (was 0.833 / 0.896).
+holes: reading.md now scores plain 0.702, explicit holes 0.766 (was 0.833 / 0.896); the profile's reading_review carries the new figures (hole rate 0.079), still read.
 
 ## Prior work
 
