@@ -1,6 +1,6 @@
 # gerlach1252: Johann Gerlach, Occulta scripta chymica, Wellcome Collection MS.309 (catalogue 1252), pp.7-10, 13-19 and parts of six later pages
 
-Status: read in part (Malcolm McBratney with Claude and other model sessions, 10-11 Nov 2026, issue #439; integration check 12 Nov 2026). 1,260 of 1,394 words of the reading carry no doubt mark, bracket or hole = 90.4% by the README read bar (counted from `reading.md`); 17 of about 172 cipher pages. Key: Julius Kohn's of 1889, filed in the volume, applied by the contributor as a table of sign labels with three groups re-aligned. The rest of the cipher (pp.20-178) is not read: catalogue 1252 stays, narrowed. Added 28 Nov 2026 (PR #1047, contributor's work, integrated 2 Dec 2026 after review; image spot-check still owed): pp.20-123 and 161-178 decoded with key_v2 in twelve blind batches, 51,219 of 53,341 decoded letters judged sense = 96.0% strict (first pass of record), with a German reading and an English translation by Claude; filed as "decoded, not read" until a reviewer records a reading_review (section "pp.20-123 and 161-178" below). The checks were done with AI tools and no person checked each reading by hand.
+Status: read in part (Malcolm McBratney with Claude and other model sessions, 10-11 Nov 2026, issue #439; integration check 12 Nov 2026). 1,268 of 1,394 words of the reading carry no doubt mark, bracket or hole = 91.0% by the README read bar (counted from `reading.md`; 1,260 = 90.4% before Brice Dudout's blind sign plate of pp.8-13, PR #1143, applied 2 Dec 2026); 17 of about 172 cipher pages. Key: Julius Kohn's of 1889, filed in the volume, applied by the contributor as a table of sign labels with three groups re-aligned. The rest of the cipher (pp.20-178) is not read: catalogue 1252 stays, narrowed. Added 28 Nov 2026 (PR #1047, contributor's work, integrated 2 Dec 2026 after review; image spot-check still owed): pp.20-123 and 161-178 decoded with key_v2 in twelve blind batches, 51,219 of 53,341 decoded letters judged sense = 96.0% strict (first pass of record), with a German reading and an English translation by Claude; filed as "decoded, not read" until a reviewer records a reading_review (section "pp.20-123 and 161-178" below). The checks were done with AI tools and no person checked each reading by hand.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic), as GitHub issue #439 (no comments); GPT-6 Astra/Sol and Gemini 4 Argon made the first passes of pp.16-18 and independent passes of pp.8-10 and 13, as he names them. The issue carried the key table, the full sign transcription (Part B), the line-by-line decode (Part A), the reading and translation by page; the files here were laid out from it at integration. Catalogue entry **1252** (Daniel Bourdeau, UK libraries sweep, 28-29 Oct 2026).
 
@@ -20,11 +20,11 @@ Recipes: flowers of sulphur (p.7), sulphur sublimed three times with colcothar a
 
 | Rule | Read | Of | Share |
 |---|---|---|---|
-| README bar, from `reading.md`: words with no '?', bracket or hole, 17 pages | 1,260 | 1,394 | 90.4% |
-| Same, per page (read / words): p.8 99/111, p.13 115/125, p.19 99/105, p.7 92/96, p.9 91/118, p.10 91/118 | | | 89.2%, 92.0%, 94.3%, 95.8%, 77.1%, 77.1% |
+| README bar, from `reading.md`: words with no '?', bracket or hole, 17 pages (after the sign plate of 26 Nov 2026; before it 1,260, 90.4%) | 1,268 | 1,394 | 91.0% |
+| Same, per page (read / words): p.8 100/111, p.13 119/125, p.19 99/105, p.7 92/96, p.9 91/118, p.10 94/118 (the plate added 1 word on p.8, 4 on p.13, 3 on p.10) | | | 90.1%, 95.2%, 94.3%, 95.8%, 77.1%, 79.7% |
 | Contributor's rule: signs in words giving sense, firm | p.8 489/529, p.9 405/503, p.10 461/535, p.13 515/536, p.19 450/470 | | 92.4%, 80.5%, 86.2%, 96.1%, 95.7% (his figures) |
 
-No page but p.7 reaches the 95% read bar by the README count, and p.7 only on the marks of `reading.md` (see the check of 14 Nov 2026 below); the contributor's p.13 and p.19 "read" rests on his sign-level count. Class: read in part for all.
+Only p.7 and, since the sign plate of 26 Nov 2026, p.13 (119 of 125, 95.2%) reach the 95% read bar by the README count, p.7 only on the marks of `reading.md` (see the check of 14 Nov 2026 below); the contributor's p.13 and p.19 "read" rests on his sign-level count. Class: read in part for all.
 
 ## Integration check (12 Nov 2026)
 
@@ -183,7 +183,7 @@ Files: `blind/p20-178/` (`README.txt` with the layout, the order of events, two 
 
 ## Transcription doubts
 
-pp.20-123 and 161-178 (batches D-O, 2 Dec 2026, PR #1047 review). Counted by script from the token column of the twelve `blind/p20-178/<D..O>/BLIND.tsv`, tokenised as `decode_once.py` does; every total equals the `decode_once.txt` totals. None of these doubts has been checked by a person, and only the two places at the end were looked at on the image (by a model). The decode of record, the judges' figures and the frozen files are unchanged. Earlier pages: pp.7-19 carry 96 doubtful signs (Remaining gaps); pp.124-160 are listed in their own sections above (143, 32 and 191 doubt-marked, 7 + 0 + 7 `#`).
+pp.20-123 and 161-178 (batches D-O, 2 Dec 2026, PR #1047 review). Counted by script from the token column of the twelve `blind/p20-178/<D..O>/BLIND.tsv`, tokenised as `decode_once.py` does; every total equals the `decode_once.txt` totals. None of these doubts has been checked by a person, and only the two places at the end were looked at on the image (by a model). The decode of record, the judges' figures and the frozen files are unchanged. Earlier pages: pp.7-19 carry 89 doubtful signs (Remaining gaps; 96 before the sign plate below); pp.124-160 are listed in their own sections above (143, 32 and 191 doubt-marked, 7 + 0 + 7 `#`).
 
 Doubt-marked signs (`LABEL?`) by batch and kind. Figure-4: 4L, 4R, 4U, 4C. Sheet look-alike sets (SHEET.md): ARW/OAR/SIG/SEVEN, MM/S3, THE/DOT. s/f-like tall-stroke shapes: FE, FL, FL2, ST, ST2, PST. Other: every other label.
 
@@ -231,8 +231,22 @@ Where this pass and the #439 transcription (`transcription.txt`, 11 Nov 2026) di
 
 Not looked at on the image here: p.115 L03, this pass `FL 4L 4U?` (4U/4R), #439 `FL 4L? 4U`, the same labels with the doubt on a different sign, so the same letters; p.112 L03, `4U?` in both passes (this pass's note: 4U/4L).
 
+pp.8-13 (Brice Dudout's blind sign plate gerlach1252-2511, 26 Nov 2026, PR #1143; applied 2 Dec 2026, decision by Daniel Bourdeau). Ten doubtful figure-4 signs whose shape decides a word, chosen by a rule written and hashed on 25 Nov before any crop was cut (`dudout/sign_check_2511/REGLE-SELECTION.md`, sha256 bd321471...b46b4; English summary `RULE-2511.md`). One boxed sign per question, options 4L, 4R, 4U and ZX shown by two sure examples each, no value or word shown; three hidden controls (SQ, heart, X), all passed. Checker: Brice Dudout (a contributor of the project, shapes only), one pass. It meets the sign_check level (`outcome.sign_check`); it checks shapes, not the key or the reading. The crops were not compared with the full scans here (Wellcome IIIF refused by this session's proxy). `planche-2511.patch` applied: doubtful signs on pp.7-19 96 -> 89, figure-4 24 -> 17; read words 1,260 -> 1,268 of 1,394 (0.904 -> 0.910), recounted here from `reading.md` before and after (8 fewer words with a mark). RECOUNT section 3b ("read by sense", 0.993) counts probable and restored words as read, which is not this project's rule, and is not used.
+- `4U?` (p.8 L12, thu?e) - read: 4U, *thue*; checked: blind sign plate (Brice Dudout, 26 Nov 2026), decode; doubt mark removed.
+- `4R?` (p.8 L24, r?ei(be)) - read: open; checked: blind sign plate; answered 4U (u) against the 4R that *reibe* needs, but a brown stain covers the foot that tells 4R from 4U; transcription not changed, the word stays a hole (*reibe* rests on sense, cf. "Reibe dise drei stuke", p.8 L08); a second look is owed.
+- `4R?` (p.9 L10, dr?iten) - read: open; checked: blind sign plate; answer "none / other shape", not conclusive, unchanged.
+- `4L?` (p.10 L02, dul?cis) - read: 4L, *dulcis*; checked: blind sign plate, decode; doubt mark removed.
+- `4L?` (p.10 L09, pul?wer) - read: 4L, *pulwer*; checked: blind sign plate, decode; doubt mark removed.
+- `4L?` (p.10 L15, heil?et) - read: 4L, *heilet*; checked: blind sign plate, decode; doubt mark removed.
+- `4R?` (p.13 L12, r?auch) - read: 4R, *rauch*; checked: blind sign plate, decode; doubt mark removed.
+- `4R` (p.13 L23, gereget [geleget?]) - read: 4L, *geleget*; checked: blind sign plate, decode; transcribed 4R with no doubt mark, the answer was 4L: transcription recoded 4R -> 4L, the emendation dropped (translation "[laid]" -> "laid").
+- `4R?` (p.13 L24, feber?) - read: 4R, *feber*; checked: blind sign plate, decode; doubt mark removed.
+- `4U?` (p.13 L25, u?nd) - read: 4U, *und*; checked: blind sign plate, decode; doubt mark removed.
+
+Not on the plate (Dudout's list, RECOUNT section 5): 13 more doubtful figure-4 signs outside stains (p.7 *rur?et*; p.10 *mi?rr?ha*, *m?er?*; p.16 *n?u?r?*; p.107 *l?angk*; p.112 *anderthal?be*, *al?le*, *u?nd* twice, *dr?eisi[g]?*, *stu?nden*; p.115 *fl?ussigck*; p.177 *drau?f*) and the stained or cut *all?er*, *d?e?r?*, *z?ehen*, *w?an*, *einem?*, *nim?*.
+
 ## Remaining gaps
-- 96 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7) - blocker: illegible; assigned partly from context
+- 89 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7; 96 until Brice Dudout's sign plate of pp.8-13, 26 Nov 2026, applied 2 Dec 2026: figure-4 24 -> 17) - blocker: illegible; assigned partly from context
 - p.9 lines 21-25 and two lines of p.10 - blocker: illegible; stained or damaged in the scan
 - handwritten pp.11-12 (inserted narrow leaf) - blocker: needs-physical-access; no scan of its own
 - p.40 beyond line 9, p.112 beyond line 5, the rest of pp.107, 115, 156, 177 - blocker: needs-physical-access; only opening lines were transcribed, the rest of those pages is a separate piece (see catalogue 1252, narrowed to pp.20-178 and the unread pages)

@@ -630,7 +630,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-10",
-  "last_date": "2026-11-28"
+  "last_date": "2026-12-02"
  },
  "solution": [
   {
@@ -974,6 +974,24 @@
    ],
    "what": "Integration of PR #1047 (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): the Transcription doubts section asked on 1 Dec is in (1,404 doubt-marked signs by batch and kind, 22 '#', 22 '=?' run-on marks in D; sums re-added at review). The contributor's two commits copied onto main without his merge commit, the profile.json conflict resolved by keeping both sides (the result equals his merge's profile.json); transcription credit added for this pass. The twelve entries stay 'decoded, not read' (no reading_review); figures of record unchanged. The image spot-check promised on 30 Nov is still owed: iiif.wellcomecollection.org was again refused by the session's network proxy on 2 Dec 2026.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Brice Dudout's blind sign plate gerlach1252-2511 (PR #1143, dudout/): ten doubtful figure-4 signs of pp.8-13 chosen by a rule hashed before the crops (bd321471...b46b4), one boxed sign per question, options 4L/4R/4U/ZX, three hidden controls, one pass by Brice Dudout: controls 3/3; 8 of 10 targets get the shape the word needs (thue, dulcis, pulwer, heilet, rauch, feber, und, and geleget with p.13 L23 corrected 4R -> 4L); p.9 L10 'none / other shape'; p.8 L24 answered 4U against the 4R of reibe, under a stain, so left a hole. His files: RECOUNT-2511.md, planche-2511.patch, recount_2511.py, sign_check_2511/.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1143 (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): planche-2511.patch applied to transcription.txt, decryption.txt and reading.md (8 lines, 8 lines, 3 lines); translation.md p.13 '[laid]' -> 'laid'. Read counts by the README word rule (25 Nov 2026 owner's rule: a blind shape call removed the marks): before 1,260 of 1,394 = 0.904, after 1,268 of 1,394 = 0.910 (recount here, whitespace tokens of reading.md with '?', '[' or ']': 143 of 1,814 before, 135 of 1,813 after). Doubtful signs in transcription.txt 96 -> 89, figure-4 24 -> 17. RECOUNT section 3b (0.993 'read by sense', probable and restored words counted as read) is not the project's rule and is not used. outcome.sign_check recorded (10 targets, 3/3 controls). Class and state unchanged (read in part). The crops were not compared with the full scans (Wellcome IIIF refused by the session's proxy).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -985,9 +1003,9 @@
    "transcription",
    "catalogue correction"
   ],
-  "fraction_read": 0.904,
+  "fraction_read": 0.91,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md, words of the 17 pages and parts: 1,260 of 1,394 read with no '?' and no bracketed supply or hole = 90.4% (holes: words with a doubtful letter, supplied or restored words, gaps; recounted at integration, 12 Nov 2026: 1,259 of 1,395, 90.3%; two words of p.7 settled on the image on 14 Nov 2026). The contributor's sign-level figures are firm 92.4% (p.8), 80.5% (p.9), 86.2% (p.10), 96.1% (p.13), 95.7% (p.19), 'probable' 97% to 99%; those are his rule, not the README's. pp.124-137 (16 Nov 2026, separate text entry): strict letter count of a blind decode, 5,667 of 6,097 = 92.9% (judge/JUDGE_NOTES.txt); not merged into the 90.4% word count above; docs/_check_reading.py gives the reading file a clean share of 0.239, so that text entry is 'decoded, not read'. pp.138, 139, 140, 150 (16 Nov 2026, separate text entry, blind decode with key_v2): strict letter count 1,573 of 1,652 = 95.2% (blind/p138-150/judge/JUDGE_NOTES.txt); not merged; _check_reading clean share 0.294, so 'decoded, not read'. pp.141-160 (24 Nov 2026, separate text entry, three blind batches with key_v2): strict letter counts 4,054/4,085 = 99.2%, 3,875/3,973 = 97.5%, 3,965/4,007 = 98.95% (98.20% with long-s f as E) (blind/p141-160/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.466, so 'decoded, not read'. pp.20-123 and 161-178 (28 Nov 2026, twelve text entries, blind batches D-O with key_v2): strict letter counts 51,219 of 53,341 = 96.0% overall, 88.8% (F) to 97.9% per batch (blind/p20-178/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.089 to 0.585 per batch, so 'decoded, not read'.",
+  "fraction_read_source": "reading.md, words of the 17 pages and parts: 1,268 of 1,394 read with no '?' and no bracketed supply or hole = 91.0% (holes: words with a doubtful letter, supplied or restored words, gaps; recounted at integration, 12 Nov 2026: 1,259 of 1,395, 90.3%; two words of p.7 settled on the image on 14 Nov 2026, giving 1,260 of 1,394 = 90.4%; Brice Dudout's blind sign plate of 26 Nov 2026 (PR #1143, dudout/RECOUNT-2511.md section 3a, applied 2 Dec 2026) read 8 words of pp.8-13 on the shape: 1,260 -> 1,268 of 1,394 = 0.910, recounted here from reading.md before and after the patch, 8 fewer words with a mark). The contributor's sign-level figures are firm 92.4% (p.8), 80.5% (p.9), 86.2% (p.10), 96.1% (p.13), 95.7% (p.19), 'probable' 97% to 99%; those are his rule, not the README's. pp.124-137 (16 Nov 2026, separate text entry): strict letter count of a blind decode, 5,667 of 6,097 = 92.9% (judge/JUDGE_NOTES.txt); not merged into the 91.0% word count above; docs/_check_reading.py gives the reading file a clean share of 0.239, so that text entry is 'decoded, not read'. pp.138, 139, 140, 150 (16 Nov 2026, separate text entry, blind decode with key_v2): strict letter count 1,573 of 1,652 = 95.2% (blind/p138-150/judge/JUDGE_NOTES.txt); not merged; _check_reading clean share 0.294, so 'decoded, not read'. pp.141-160 (24 Nov 2026, separate text entry, three blind batches with key_v2): strict letter counts 4,054/4,085 = 99.2%, 3,875/3,973 = 97.5%, 3,965/4,007 = 98.95% (98.20% with long-s f as E) (blind/p141-160/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.466, so 'decoded, not read'. pp.20-123 and 161-178 (28 Nov 2026, twelve text entries, blind batches D-O with key_v2): strict letter counts 51,219 of 53,341 = 96.0% overall, 88.8% (F) to 97.9% per batch (blind/p20-178/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.089 to 0.585 per batch, so 'decoded, not read'.",
   "codes_open": {
    "open": 0,
    "total": 0,
@@ -1035,7 +1053,7 @@
   ],
   "gaps": [
    {
-    "item": "96 doubtful signs, mostly the three figure-4 shapes (l, r, u) and the s-signs (143 before p.7 was re-read on the image, 14 Nov 2026; 7 left on p.7)",
+    "item": "89 doubtful signs, mostly the three figure-4 shapes (l, r, u) and the s-signs (143 before p.7 was re-read on the image, 14 Nov 2026; 7 left on p.7; 96 -> 89 after Brice Dudout's sign plate of pp.8-13, 26 Nov 2026, figure-4 24 -> 17)",
     "blocker": "illegible",
     "detail": "shapes assigned partly from context; a second look at the originals would settle them."
    },
@@ -1105,7 +1123,7 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.904,
+    "read_share": 0.91,
     "summary": "Alchemical and medical recipes of a 1570s German notebook: how to make flowers of sulphur and to prepare sublimed sulphur three times with colcothar and salt as a medicine for the lungs and chest (pp.7-10), flowers of antimony red and white, with a fever remedy (pp.13-15), how to make quicksilver out of gold, and the numbered preparations 'belonging to the corruption of Sol': sal ammoniac sublimed through rock salt, spiritus vini from burnt wine and tartar, and aqua regis (pp.16-19); the openings of later sections on the philosopher's stone, putrefaction, the mercury of Sol and Luna and the arcanum of tartar are read in part.",
     "reading_review": {
      "grade": "B",
@@ -1282,6 +1300,30 @@
   ],
   "key_file": [
    "key.tsv"
+  ],
+  "sign_check": [
+   {
+    "date": "2026-11-26",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring"
+    ],
+    "signs_checked": 10,
+    "controls": 3,
+    "controls_passed": 3,
+    "as_transcribed": 7,
+    "corrected": 1,
+    "unresolved": 1,
+    "not_counted": 0,
+    "rule": "dudout/sign_check_2511/REGLE-SELECTION.md (French; English summary RULE-2511.md), written 25 Nov 2026 before the crops were cut and before the answers; NOTES, Transcription doubts (pp.8-13)",
+    "rule_hash": "bd321471a0a8fe79bd16eeea8b3e777daf6dc9f07ec886143a9b5691760b46b4",
+    "sheet_faults": "none found",
+    "note": "Plate gerlach1252-2511 (PR #1143): ten doubtful figure-4 signs of pp.8, 9, 10, 13 whose shape decides a word, options 4L, 4R, 4U, ZX with two sure examples each, three hidden controls (SQ, heart, X), all passed. The checker is a contributor of the project (he saw shapes only). Answers: dudout/sign_check_2511/reponses-gerlach1252-2511.json (2026-11-26T21:41:12Z); results.tsv. Seven signs as transcribed (thue, dulcis, pulwer, heilet, rauch, feber, und); one corrected, p.13 L23 4R -> 4L (geleget, was gereget [geleget?]); one 'none / other shape' (p.9 L10 dr?iten), unchanged. p.8 L24 (r?ei(be)): the answer 4U went against the 4R the word needs; a stain covers the foot that tells the two apart, so the transcription is not changed and the word stays a hole (reibe rests on sense, cf. p.8 L08). model_roles: the plate files say 'Brice Dudout with Claude' and do not split the roles; recorded as in his earlier plates. Crops not compared with the full scans here (Wellcome IIIF blocked from the integrating session)."
+   }
   ]
  }
 }
