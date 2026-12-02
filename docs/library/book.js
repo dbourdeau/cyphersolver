@@ -1444,7 +1444,8 @@ function resetView() {
   controls.update();
   if(wide && !reference && !MOGILA && DESKTOP)fly?.start();   // a touch screen has no keys to fly with
   $('setting').hidden=!wide;
-  label('libraryView', wide ? (letter ? 'Read letter' : 'Read book') : DESK ? 'Table view' : 'Library view');
+  label('libraryView', wide && EMBED ? (letter ? 'Read letter' : 'Read book') : DESK && !wide ? 'Table view' : 'Library view');
+  label('focusBook', letter ? 'Focus on letter' : 'Focus on book');
   $('libraryView').setAttribute('aria-pressed', String(!!wide && !DESK));
 }
 for(const button of document.querySelectorAll('[data-angle]')){
@@ -1453,13 +1454,15 @@ for(const button of document.querySelectorAll('[data-angle]')){
     resetView();
   };
 }
-$('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
+$('libraryView').onclick = () => { if (wide && !referenceView) glideToReading(); else { wide = !wide; referenceView=false; resetView(); } };
+// Focus on the book: from anywhere, glide down to the close view from above.
+if ($('focusBook')) $('focusBook').onclick = () => { fly?.stop(); glideToReading(); };
 if((!EMBED || MOGILA) && $('fly')){
   fly=createFlyControls({camera,element:el,controls,button:$('fly'),hints:$('flyHints'),
     onEnter:()=>{
       if(!wide){wide=true;referenceView=false;resetView();}
       referenceView=false;camera.clearViewOffset();camera.fov=63;camera.updateProjectionMatrix();
-      label('libraryView', letter ? 'Read letter' : 'Read book');
+      if (EMBED) label('libraryView', letter ? 'Read letter' : 'Read book');
     }});
 }
 if ($('reset')) $('reset').onclick = resetView;
@@ -1767,6 +1770,16 @@ function pageAt(hit) {
 
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
+// A book opened by its address (the front door, the catalogue, a link) is first seen from the room, and the reader
+// comes down to it once the table is ready.
+if (!wide && !EMBED && !letter && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const from = MOGILA ? { p: [2.6, 5.6, 16.5], q: [0, 4.6, -1.8], fov: 67 } : { p: [1.3, 2.8, 6.9], q: [0, .85, 0], fov: 63 };
+  const glide = camGlide = { t0: Infinity, p0: new THREE.Vector3().fromArray(from.p), q0: new THREE.Vector3().fromArray(from.q),
+    p1: camera.position.clone(), q1: controls.target.clone(), f0: from.fov, f1: camera.fov };
+  const go = () => { if (camGlide === glide && glide.t0 === Infinity) glide.t0 = performance.now() + 350; };
+  if (window.__libraryTableReady) go(); else document.addEventListener('library-table-ready', go, { once: true });
+  setTimeout(go, 6000);
+}
 // The site's name board, only in the Mogiła library: the Ẓāhirīya and the Sultan Hasan iwan are places of burial
 // and prayer, and carry no sign of ours.
 if (MOGILA && !SULTANHASAN && !DESK) Promise.resolve(roomReady).then(() => Promise.all([import('./wordmark-sign.js'), import('./mogila/scene.js')]))
@@ -1829,7 +1842,7 @@ if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import(
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
   onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); },
-  onReadCurrent: () => { wide = false; referenceView = null; resetView(); },
+  onReadCurrent: () => glideToReading(),
   onStart: () => {   // follow the book from the shelf to the table
     fly?.stop();
     camGlide = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(),
@@ -1938,7 +1951,7 @@ addEventListener('keydown', e => {
   else if (k === 'x') press('readingBtn');
   else if (k === 'j') press('toursBtn');
   else if (k === 'u') press('unfold');
-  else if (k === 'v') press('libraryView');
+  else if (k === 'v') press(wide && !EMBED ? 'focusBook' : 'libraryView');
   else if (k === 'e' && !EXT) press('translation-toggle');
   else if (k === '0') press('reset');
   else if (e.key === 'Escape' && !$('helpSheet')?.hidden) $('helpBtn').click();
@@ -2025,7 +2038,7 @@ function frame(now) {
   }
   for (const tick of tickers) if (tick(now)) redraw = true;   // the name board's decipherment
   if (camGlide) {
-    const k = Math.min(1, (now - camGlide.t0) / 1700), e = ease(k);
+    const k = Math.max(0, Math.min(1, (now - camGlide.t0) / 1700)), e = ease(k);
     camera.position.lerpVectors(camGlide.p0, camGlide.p1, e);
     if (camGlide.f1) { camera.fov = camGlide.f0 + (camGlide.f1 - camGlide.f0) * e; camera.updateProjectionMatrix(); }
     controls.target.lerpVectors(camGlide.q0, camGlide.q1, e);
