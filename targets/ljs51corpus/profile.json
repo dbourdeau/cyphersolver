@@ -6681,6 +6681,15 @@
    ],
    "what": "1r.2: measured shape matching of the 36 verse 2 signs against the 40 verse 1 signs (solve_1r2/match.py: ink masks from the master, chamfer distance over small affine changes, size term), calibrated on verse 1 pairs with known letters (AUC 0.93; leave-one-out nearest neighbour 27 of 30). Ten verse 2 signs match a verse 1 sign at the strong level (ا, ل, ر, ب). New: 5.4 is the ف sign of 3.4, so word 2 ends in ف ([?]ريف); 4.12 is nearest the ق sign; 4.13 = 6.3 is one sign but not verse 1's ت form; eight signs match nothing. The method misses faded signs and wide boxes (7.5).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding"
+   ],
+   "what": "1r.2 verse 2: whole-line metre search with the matched signs (word 1 قت[?], word 2 [?]ريف): no wording scans in any of the four tawil variants tried, so signs are missing or the line is irregular. By eye, 6.1 may be the ه sign of 3.11 and 6.8 the و sign with its hook worn off; neither is a measured match.",
+   "result": "failed"
   }
  ],
  "outcome": {
