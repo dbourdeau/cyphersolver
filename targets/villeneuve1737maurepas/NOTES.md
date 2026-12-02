@@ -37,6 +37,7 @@ The Porte intends to conclude a treaty of commerce with the King of the Two Sici
 - Key K2 not validated: the single held-out test of K1 failed (0.661 against 0.85), and the held-out portion is burnt - blocker: needs-physical-access (other glossed letters of 1737 in AE/B/I/414, or the register copy at La Courneuve, would give a fresh held-out portion; not ordered).
 - Line ends lost in the binding on frames 0061 L, 0062 L and 0093-0096 L (marked `[G]`) - blocker: illegible (on the reproduction received; the volume itself was not seen).
 - Pages 2 and 3 of George Lasry's Otter key not compared - blocker: not-attempted (page 1 already gives agreement at chance level).
+- Print: whether Kuneralp's edition of Villeneuve's reports (named in the catalogue 538 vetting, 2 Nov 2026) prints these two letters - blocker: not-attempted (not checked; Vandal 1887 checked, nothing).
 
 ## Transcription doubts
 - digits 3 and 5 of this hand, which look alike (passim, the main source of the 62 disagreements of the blind passes) - read: as decided by the blind arbiter, `blind/arbiter_decisions.txt`; checked: image (by the arbiter), decode, transcription
@@ -48,7 +49,7 @@ The Porte intends to conclude a treaty of commerce with the King of the Two Sici
 - [x] siblings: the volume's glossed letters of 9 and 29 Jul 1737 used as key witnesses (frames 0197-0202, 0230-0231); the others not ordered
 - [x] clear-pages: the clear passages of T1 and T2 used only as context, never to fix a value
 - [x] known-keys: George Lasry's Villeneuve -> Otter key of 1737 compared (page 1): agreement at chance level, a different key (`otter_test/`)
-- [x] print: Vandal 1887 has no letter of 1737 to Maurepas; no edition found
+- [x] print: Vandal 1887 has no letter of 1737 to Maurepas; Kuneralp's edition of Villeneuve's reports not checked (claims review of the write-up, 2 Dec 2026)
 - [x] key-rebuild: K1 fitted on TRAIN and measured once (failed at 0.85); K2 fitted on all glossed frames, frozen before decoding
 - [ ] retry: a new held-out test needs more glossed letters of 1737 (reproduction not ordered)
 

@@ -5781,6 +5781,14 @@
    "by": "Brice Dudout (with Claude)",
    "year": 1737,
    "note": "Numeric nomenclator 1-499 (letters with homophones, syllables, some words; 318 a null), fitted on the period interlinear decipherments of Villeneuve's letters of 9 and 29 Jul 1737 in Archives nationales AE/B/I/414. Not validated: the held-out test of its forerunner K1 failed (0.661 against a bar of 0.85)."
+  },
+  {
+   "id": "k-dudout-heinsberg1469",
+   "label": "Heinsberg sign alphabet, 1469, recovered by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1469,
+   "note": "Simple substitution of about 21 invented signs for German letters, word division kept; one stroke sign read d or b, one h or ch, one u or v. Recovered from letter 1 (Landesarchiv NRW AA 0582 B 2 fol. 120) by frequent words, frozen and tested on letter 2 (fol. 121): lexical coverage 0.580 / 0.548 against at most 0.073 for 200 permuted keys, pre-registered verdict partial."
   }
  ],
  "links": [
@@ -9431,6 +9439,12 @@
    "target": "villeneuve1737maurepas",
    "how": "partial",
    "note": "fitted on the volume's glossed letters and applied to the two undeciphered letters of 18 Feb and 2 Apr 1737: decoded, not read (186 target groups use codes absent from the key)"
+  },
+  {
+   "key": "k-dudout-heinsberg1469",
+   "target": "heinsberg1469",
+   "how": "rebuilt from",
+   "note": "recovered from letter 1 ciphertext-only, frozen, tested on the held-out letter 2; both letters read in part on the strict count"
   }
  ],
  "sources": [

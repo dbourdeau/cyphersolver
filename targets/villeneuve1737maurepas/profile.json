@@ -151,6 +151,12 @@
       "kind": "verification",
       "what": "Write-up (Claude, AI agent, for Daniel Bourdeau): docs/villeneuve1737maurepas.html as decoded, not read, with the failed held-out test; outcome.method_basis, contribution and fraction_read_unit (words) added; the Otter-key gap mirrored into outcome.gaps; catalogue 538 kept, set to attempted, open; DECODE queue: not on DECODE (skip with reason). The reveal on the page was decoded by our own code from key.tsv and transcription.txt (frame 0060, lines 3-10, 79 groups), matching decryption.txt group for group.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Claims review of docs/villeneuve1737maurepas.html by a separate reader (all numbers hold); fixes applied: edition gap (Kuneralp not checked) added to page, NOTES and profile; the 62 arbitrated places split as 19 target and 43 witness items (blind/arbiter_items.txt); '[la Co]uronne' marked as partly restored; hero strip shows 440 as *440?; catalogue 538 status and verify brought up to date.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -205,6 +211,11 @@
         "item": "pages 2 and 3 of George Lasry's Villeneuve -> Otter key",
         "blocker": "not-attempted",
         "detail": "not typed or compared; page 1 already gives agreement at chance level (2 of 69 codes), so the key is a different one (otter_test/)"
+      },
+      {
+        "item": "print: Kuneralp's edition of Villeneuve's reports",
+        "blocker": "not-attempted",
+        "detail": "whether it prints the two letters was not checked (named in the catalogue 538 vetting); Vandal 1887 checked, nothing"
       }
     ],
     "texts": [
