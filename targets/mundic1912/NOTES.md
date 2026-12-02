@@ -164,8 +164,8 @@ substitution alphabets headed for F. I. Madero, Lic. Manuel Calero, Ing. Ignacio
 Sheet 3 (Ignacio L. de la Barra) is transcribed in `dudout/key_sheet3.tsv`; `dudout/apply_sheet3.py` applies it. No image is
 in the repository (CEHM material); the sheet image was not viewed by the integrating session.
 
-- Checked here (2 Dec 2026, Claude (AI agent) for Daniel Bourdeau, with its own script, not the contributor's): all 21
-  values of `key.tsv` are on sheet 3; **150 of 150 letters agree within the published alternatives**. At one letter, the
+- Checked here (2 Dec 2026, Claude (AI agent) for Daniel Bourdeau, with its own script, not the contributor's): sheet 3 has a
+  value of `key.tsv` for each of the 21 cipher letters; **150 of 150 letters agree within the published alternatives**. At one letter, the
   "necesario" letter, the published decryption has (n|w) and the sheet gives w, so the telegram's u there is an
   encipherer's slip; `dudout/README.md` says "150 of 150 letters agree" in its headline and gives the slip in a bullet.
 - The two-valued cipher n = t|u is explained: plain u is enciphered as ñ, which the telegraph sends as n.

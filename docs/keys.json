@@ -4894,7 +4894,15 @@
    "kind": "rebuilt here",
    "by": "WAINUT",
    "year": 1912,
-   "note": "21 cipher letters for Spanish, the same in X-1.3.207.1 and X-1.3.239.1; two cipher letters stand for two plain letters (n = t or u, u = n or w). Recovered from the ciphertext by annealing with Spanish 4-grams and finished by hand; frozen on the first telegram it read 58 of the 60 covered letters of the second, none wrong (key partial: values t = z and l = h rest on one or two occurrences)."
+   "note": "21 cipher letters for Spanish, the same in X-1.3.207.1 and X-1.3.239.1; two cipher letters stand for two plain letters (n = t or u, u = n or w). Recovered from the ciphertext by annealing with Spanish 4-grams and finished by hand; frozen on the first telegram it read 58 of the 60 covered letters of the second, none wrong (key partial: values t = z and l = h rest on one or two occurrences in the telegrams; both are on the period key sheet). Confirmed after the solve by the period key sheet CEHM X-1.24.2918.1, sheet 3 (k-cehm-x1-24-2918-3; Brice Dudout, PR #1139)."
+  },
+  {
+   "id": "k-cehm-x1-24-2918-3",
+   "label": "\"Claves para comunicarse\", sheet 3, headed for Ing. Ignacio L. de la Barra (CEHM-Carso X-1.24.2918.1)",
+   "kind": "archive key",
+   "by": "unknown (papers of Francisco León de la Barra)",
+   "year": 1912,
+   "note": "Typed simple-substitution alphabet, plain to cipher, with ch, ll and rr as digits; one of four sheets (for F. I. Madero, Manuel Calero, Ignacio L. de la Barra, Ernesto Madero), undated. Transcribed by Brice Dudout (targets/mundic1912/dudout/key_sheet3.tsv, PR #1139); image not reproduced. Applied mechanically it gives the 150 letters of the Mundic telegrams within the published alternatives: it confirms the key recovered from the ciphertext (found after the solve)."
   },
   {
    "id": "k-delabarra1913",
@@ -8774,6 +8782,12 @@
    "note": "recovered from the ciphertext of both telegrams, frozen on X-1.3.207.1 and tested on X-1.3.239.1"
   },
   {
+   "key": "k-cehm-x1-24-2918-3",
+   "target": "mundic1912",
+   "how": "read unchanged",
+   "note": "confirming source found after the solve: applied mechanically, 150 of 150 letters within the published alternatives (necesario: the sheet gives w, an encipherer's slip)"
+  },
+  {
    "key": "k-delabarra1913",
    "target": "delabarra1913",
    "how": "rebuilt from",
@@ -10668,6 +10682,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-mundic1912"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cehm-x1-24-2918-3"
   },
   {
    "source": "s-cyphersolver",
