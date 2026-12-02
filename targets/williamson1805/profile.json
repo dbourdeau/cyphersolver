@@ -1,0 +1,134 @@
+{
+ "schema_version": 1,
+ "target": "williamson1805",
+ "title": "Charles Williamson papers, coded sheet, ca. 1805 (catalogue 1544)",
+ "documents": [
+  {
+   "id": "794",
+   "shelfmark": "Newberry Library, VAULT Ayer MS 1006, Box 10, Folder 794",
+   "date": "ca. 1805",
+   "year": 1805,
+   "country": "unknown",
+   "route": "unknown",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 86,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "user photographs, 2 Dec 2026",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Four doubtful places, see NOTES.md"
+   },
+   "plaintext": "unknown"
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Page^entry references to an unidentified alphabetical book of about 600 pages, with single letters and clear words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": "unknown",
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "sibling_key": "none held",
+  "notes": "Inferred from the numbers only.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Finding aid, DECODE, Tomokiyo, Lasry, web, Burr and Williamson literature",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "none",
+  "human_role": "Photographed the sheet and posed the target.",
+  "tools": [
+   "python"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Prior art search; no reading or key found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Scored 352 archive.org scans (dictionaries etc., 1740-1815) for common words at the page.entry positions; best z 4.29, planted controls 5.0-6.3; 75 not testable.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "what": "Alphabetical interpolation on a Walker scale; 48^2 perhaps be; many readings fit, none claimed.",
+   "result": "failed",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "HathiTrust: about 280 records screened; Perry 1788/1794/1800 and Walker 1803/1807 ruled out by size or page text; Walker 1809 tested over page shifts (best 15/58, about 6 by chance) and rejected.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "1,248 more archive.org scans (1750-1845, undated, bilingual) plus a tolerant retest of 345 English-related scans and shifted offsets; planted controls clear, no match. Google Books not searched.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Dictionary not identified; no word read.",
+  "contribution": [
+   "none"
+  ],
+  "class": "unknown",
+  "fraction_read": "unknown",
+  "grades": "unknown",
+  "verification": [],
+  "notes": "Unread."
+ }
+}
