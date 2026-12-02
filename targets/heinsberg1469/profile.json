@@ -203,6 +203,12 @@
    "kind": "verification",
    "what": "Write-up (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026): docs/heinsberg1469.html, read in part (549/633 strict). validation.tsv built by the reviewer's own aligner (pass A signs paired word by word with the readings, 2,506 read signs; 6 stretches left out) and docs/_validate.py run: pass (reading -2.604 per letter, random keys mean -6.574, max -4.814), with the de-modern model because de-1500s could not be fetched. The reveal (letter 1, lines 1-3, 147 signs) decoded by our own code from heldout/KEY_frozen.tsv. Catalogue 1618 removed (read in part). The photographer's credit waits for the contributor's confirmation.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Claims review of docs/heinsberg1469.html by a separate reader; fixes applied: fraction_read_unit words (extent shown as cipher words); lexical coverage defined by letters (PREREG section 5); the 12 spot-checked places stated; '69 words moved from sure to probable' wording on page and ledgers; the unmet precondition noted in the glance; controls 0.073 (MEASURE.txt 0.0726) in the letter-2 review note; hero strip limited to letter 1.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -248,6 +254,7 @@
   ],
   "fraction_read": 0.867,
   "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
   "fraction_read_source": "strict_count.md: sure words only, a word being sure when both blind passes give it with the frozen key; (473 + 76) / (545 + 88) = 0.867. Lenient count 618/633 = 0.976.",
   "verification": [
    "matched control",
@@ -315,7 +322,7 @@
      "date": "2026-12-02",
      "reader_kind": "model",
      "independent": true,
-     "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 535/546 predate the strict recount). reading_120.md read again as sentences against translation_120.md: coherent 15th-century German over the letter (Krumel's loan, deferment of a month or six weeks, Electors' gulden, four per hundred, Godart von Flodrop, the Vogt of Roermond); holes are scattered single words, none clustered. Grade A kept: the change is in the count, not in the coherence. Strict count (strict_count.md: a word stays sure only if both blind passes give it under heldout/KEY_frozen.tsv): 473 of 545 words sure (0.868), 67 probable, 2 restored, 3 unresolved; lenient count for comparison 533/545 (0.978). Read in part. The 60 words moved to probable were not recounted one by one here. A decoder written by the reviewer from heldout/KEY_frozen.tsv reproduced decryption_120_passA/B.txt on 18 Nov. Transcription not checked against the images (private photographs). A model's reading: no person has checked it."
+     "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 535/546 predate the strict recount). reading_120.md read again as sentences against translation_120.md: coherent 15th-century German over the letter (Krumel's loan, deferment of a month or six weeks, Electors' gulden, four per hundred, Godart von Flodrop, the Vogt of Roermond); holes are scattered single words, none clustered. Grade A kept: the change is in the count, not in the coherence. Strict count (strict_count.md: a word stays sure only if both blind passes give it under heldout/KEY_frozen.tsv): 473 of 545 words sure (0.868), 67 probable, 2 restored, 3 unresolved; lenient count for comparison 533/545 (0.978). Read in part. The 60 words moved to probable were not recounted one by one here. A decoder written by the reviewer from heldout/KEY_frozen.tsv reproduced decryption_120_passA/B.txt on 18 Nov. Apart from 12 places spot-checked on the photographs by the reviewer (NOTES, Transcription doubts), the transcription has not been checked against them, and no person has checked it. A model's reading."
     },
     "read_share": 0.868
    },
@@ -342,7 +349,7 @@
      "date": "2026-12-02",
      "reader_kind": "model",
      "independent": true,
-     "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 85/88 predate the strict recount). reading_121.md read again as sentences against translation_121.md: one connected instruction (Aachen on Friday evening or Saturday morning with Hucking, the money and the letters; Krumel to come; keep Heinsberg safe). Grade A kept. Strict count (strict_count.md): 76 of 88 words sure (0.864), 11 probable, 1 unresolved; lenient count for comparison 85/88 (0.966). Read in part. The reviewer's own decoder reproduced decryption_121_passA/B.txt and the held-out measure (0.580 / 0.548, controls at most 0.075) on 18 Nov. Transcription not checked against the images (private photographs). A model's reading: no person has checked it."
+     "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 85/88 predate the strict recount). reading_121.md read again as sentences against translation_121.md: one connected instruction (Aachen on Friday evening or Saturday morning with Hucking, the money and the letters; Krumel to come; keep Heinsberg safe). Grade A kept. Strict count (strict_count.md): 76 of 88 words sure (0.864), 11 probable, 1 unresolved; lenient count for comparison 85/88 (0.966). Read in part. The reviewer's own decoder reproduced decryption_121_passA/B.txt and the held-out measure (0.580 / 0.548, controls at most 0.073) on 18 Nov. Apart from 12 places spot-checked on the photographs by the reviewer (NOTES, Transcription doubts), the transcription has not been checked against them, and no person has checked it. A model's reading."
     },
     "read_share": 0.864
    }
