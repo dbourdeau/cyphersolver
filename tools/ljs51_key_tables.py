@@ -188,16 +188,20 @@ def main():
             text = text[:m.start()].rstrip("\n") + "\n\n" + block + "\n\n" + text[m.start():]
             done += 1
         cp.write_text(text, encoding="utf-8", newline="\n")
-    # the tree script has its own write-up: every tree by letter at the end of its section 04
+    # the tree script has its own write-up: every tree by letter closes its section 04 (the reading of the trees). The
+    # letter-sign cipher of the same couplet (63v.1, lines 1-6; its own page redirects here) has section 05 to itself,
+    # and its key closes that section, so the first key on the tree-script page is the tree key.
     tp = DOCS / "ljs51-tree-script.html"
     if tp.exists():
         text = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", tp.read_text(encoding="utf-8"), flags=re.S)
-        # the letter-sign cipher of the same couplet (63v.1, lines 1-6; its own page redirects here), then the trees
-        block = key_section("63v.1", h3="The letter-sign cipher, sign by sign") + "\n" + key_section("63v.trees", trees=True)
-        m = re.search(r'<h2 id="compiler"', text)
-        if block and m:
-            text = text[:m.start()] + block + "\n" + text[m.start():]
-            done += 1
+        placed = 0
+        for block, before in ((key_section("63v.trees", trees=True), r'<h2 id="letter-sign-cipher"'),
+                              (key_section("63v.1", h3="The letter-sign cipher, sign by sign"), r'<h2 id="compiler"')):
+            m = re.search(before, text)
+            if block and m:
+                text = text[:m.start()] + block + "\n" + text[m.start():]
+                placed += 1
+        done += placed > 0
         tp.write_text(text, encoding="utf-8", newline="\n")
     print(f"catalogue: {n} chains; key tables on {done} write-ups, {skipped} without signs in the catalogue")
 

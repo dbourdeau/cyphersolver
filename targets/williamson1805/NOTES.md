@@ -29,8 +29,15 @@ ending, and 191^23 also occurs without it. Later pencil marks sit under groups i
   843 not scorable that way, 25 errors. `scan5.py` (page text, position within 10%) retested 345 English-related ones, from the 352 and the unscorable
   843: planted controls 1.00 hit rate, z 5.5-5.8; best real z 4.27 at hit rate 0.48. No match. High hit rates in encyclopaedias have z below 2.6.
   `scan6.py`: offsets 60-480 over the second-round list for two-part books: no match (best z 4.35, hit rate 0.59); no planted
-  control was valid in this range, and 173 were not scorable. Google Books API: daily quota exhausted, not searched.
+  control was valid in this range, and 173 were not scorable. Google Books API: daily quota exhausted.
   All tests assume an alphabetical book with page^entry. A match whose scan has poor OCR could still be missed.
+- Google Books, 2 Dec 2026 (title feed `www.google.com/books/feeds/volumes` by curl; page text in Chrome, `books?id=..&pg=PA591&output=text`):
+  133 queries, about 6,400 titles, 508 dictionaries etc. of 1740-1830, 106 full-view of 500-830 pages or unknown length. One was on
+  archive.org (tested: no match). 81 English ones were asked for p. 591: 10 have it. Nine are later Walkers and a Johnson miniature
+  1827 (p. 591 is a list of events); the tenth, Sheridan 1800 (0SRnAAAAcAAJ), has only about 14 entries on p. 591, against the code's 55. None
+  fits; the other 71 have no page 591 label (shorter, unpaged or failed to load: 7 gave no page list). Walker 1815 also has WHISTLE on p. 591, like 1809.
+  The bilingual, French and encyclopaedia titles in the 106, and the 2-volume or no-preview books, were not opened.
+- Folder 837 (Cox notes): not online (Newberry finding aid, Digital Collections search, archive.org), checked 2 Dec 2026.
 - Word order only (`tools/order.py`): about 3-5 bits of choice per group with OCR-thinned word lists, so many
   readings fit 88 groups. No reading is claimed.
 
