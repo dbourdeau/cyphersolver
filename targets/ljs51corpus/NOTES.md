@@ -855,6 +855,22 @@ Sign 4.13 examined (2 Dec 2026, night): ت, by the sign; and a correction to 4.1
 - Word 1 is [.]تي. The words of that shape are متي (متى, 1,311 in the verse corpus) and فتي (فتى, 1,486); with م
   for 4.12 it is متى, "when". Both scan short-long, so the metre is as before, one syllable short.
 
+Sign 4.14 examined (2 Dec 2026, night): ي, by the sign, medium.
+- The sign: two short bars one over the other, smudged, with a faint link at the left
+  (`solve_1r2/sign_4_14_enlarged.jpg`, `sign_4_14_vs_page_y_and_n.jpg`). That is the two-bar form of the ي sign at
+  6.5 and 7.8 (a top bar and a bottom bar joined at the left), itself the flattened form of the open C of 4.4, 2.7
+  and 4.9. It is not the ن sign (a w on a stem) nor the ه sign (a ring). The smudging keeps it at medium.
+- Left of it, at the line end, is a dark slanted mark outside the sign box (about x 692-714, y 935-971). It is not
+  boxed and I have not identified it; it may be what is left of the divider that should close word 1.
+- The red: well kept, a U with thick tips, 37 px wide, with no dot (above it the red signal is 87 at most, under the
+  paper's 95th percentile of 108; the U itself is 248). On this page the reader writes ي two ways: an S rising to the
+  right (4.4, 2.7, 4.9) and a small bowl (2.15); the U is of the second kind, larger. It is also the shape of his ن
+  at 3.3, which shows no dot either. So the red fits ي in its bowl form or ن, and does not choose.
+- Classifier (cleaned set, `solve_1r2/red414.py`), hand cut: ه 0.30, ي 0.16, ن 0.13; with the smudge above ي 0.20,
+  ه 0.15. Not usable: it calls the known U-shaped ن of 3.3 ه as well (0.22), and gets one of the three known ي.
+- Call: ي, on the sign. A bowl-form ي at the end of a word is what the alif maqsura of متى or فتى would be.
+- Word 1 stays [.]تي, and the metre is unchanged.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
