@@ -6700,8 +6700,8 @@
    ],
    "what": "1r.2 verse 2: the reviewer left all sign calls to the model. Calls made sign by sign from the enlarged master, the measured matching and the red letters (table in reading_1r.2.md), giving حتي شريف عاد بالمر هو تلي الدراري ايا ابن ثاير. Eight of the calls are low confidence and rest on the choice of word; the line does not scan as tawil. Kept as a proposal, not counted as read.",
    "result": "partial"
-   },
-   {
+  },
+  {
    "date": "2026-12-02",
    "kind": "verification",
    "technique": [
@@ -6709,6 +6709,25 @@
    ],
    "what": "12v.8 key restated on the reviewed sign list for the write-up: the catalogue review (sign_relabels.json, round 1) merged S14 (10.3, a thin S7) into S7, so the key has 16 signs for 15 letters (alif S7 and S15, lam S3 and S15; keys_eye/12v.8.json and solve_12v/REPORT.md still give the 17-sign by-eye inventory). Recurring signs: 10, covering 35 of the 41 signs, all with one letter except S15. The verse scans as regular tawil.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 verse 2: decorrelation stretch (background removal, PCA whitening in LAB) of the page crop to bring out the later reader's faded red letters, read at 6x sign by sign; dividers inside lines 6 and 7 confirmed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "1r.2 verse 2 read from the recovered red letters and the sign key: فتى شريف عاد بالمطيه تلي الدراري ليث ابن ثاير. Firm words: فتى, شريف, عاد, ابن, ثاير; تلي and الدراري need second signs for ل and د; بالمطيه rests on one new sign (ط); ليث is the weakest word. The line does not scan as tawil (three syllables short), so the reading is recorded as probable, not verified.",
+   "result": "partial"
   }
  ],
  "outcome": {

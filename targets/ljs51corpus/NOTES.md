@@ -351,6 +351,32 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   حتي شريف عاد بالمر هو تلي الدراري ايا ابن ثاير. Low confidence on حتي, بالمر, هو, the د of الدراري and ايا; it does not scan
   and the sentence is weak. Not counted as read.
 
+Verse 2 re-read from the red letters under a decorrelation stretch (1 Dec 2026; a reading of every word, metre not confirmed):
+- Method. The page crop is flattened (Gaussian background removed per channel), converted to LAB, whitened by PCA and
+  re-centred (`solve_1r2/dstretch.py`, the DStretch method used on faded pigment). The later reader's red letters, most
+  of them near-invisible in the plain scan, come out saturated red; each was read at 6x beside the plain crop
+  (`solve_1r2/dstiles.py`, sheet by `solve_1r2/sheet.py`). All sign calls below are the model's.
+- Red letters now legible: over 4.12 the head of ف with its dot, over 4.13 a tooth with two dots to its right (ت), over
+  4.14 a bowl (ى); over 5.1 a toothed body with a three-dot cluster above (ش), 5.2 ر, 5.3 a small cup (ي), 5.4 a flat
+  stroke with a head at the right (ف); 5.5 ع, 5.6 ا, 5.7 د; 5.10 ل; over 5.12 an upright with a loop at its foot (ط);
+  over 6.1 dots only (ي, body lost), 6.2 a ring (ه); 6.3 a bowl with dots (ت), 6.4 ل, 6.5 dots (ي); 6.6 ا, 6.7 ل,
+  6.8 a small angled letter (د), 6.9 a tick (ر), 6.11 a tick (ر); 7.3 ا, 7.4 ب, 7.5 ن; 7.6 ث with its dots stacked,
+  7.8 a small mark, 7.9 ر; over 7.2 three dots stacked as over 7.6 and no body (ث).
+- Dividers. The stretch also shows the dividers inside lines 6 and 7 (dots over a stem): after 6.2, after 6.5, after
+  7.2 and after 7.5, which confirms the word groups.
+- Sign calls. 6.1 is the open-C ي sign with a cross tick (compare 4.4); 6.2 is the ه sign of 3.11; 5.12 is a new sign,
+  and of the letters not yet used by either verse only ط makes a word of بالم[?]يه; the faded ink at the end of line 6
+  is taken as the ل sign (short slanted strokes); 6.12 = 7.1 is the ي sign of 4.9. The red letters give ل over the
+  circle 6.4 and د over the stem 6.8, signs that are not verse 1's ل and not 5.7's د: either the alphabet has second
+  signs for some letters or the reader erred there.
+- Reading: فتى شريف عاد بالمطيه تلي الدراري ليث ابن ثاير, "A noble youth who came back on his mount, following the
+  bright stars: a lion, the son of an avenger." The ليث answers the غضنفر of verse 1.
+- Grades. فتى, شريف, عاد, ابن, ثاير: red letters legible. تلي and الدراري: red letters legible, two signs with a second
+  form. بالمطيه: ب ا ل م by sign, ط from the red letter and the unused-letter argument, ي and ه by sign (المنيه is the
+  alternative if 5.12 is a second ن). ليث: weakest (faded first sign, 7.2 abraded, red dots only); يا is the alternative.
+- Open check: the line as read does not scan as tawil (it is three syllables short, as every wording of the counted
+  signs is), so either signs are lost or the couplet is defective. The reading is given as probable, not as verified.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
