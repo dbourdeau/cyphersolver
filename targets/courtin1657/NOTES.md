@@ -32,7 +32,7 @@ not cipher: there are no cipher/clear pairs in the volume.
 ## The system
 French nomenclator of numbers of one or two figures, with or without a mark above (bar, diaeresis, circumflex, once a
 double stroke); each number + mark is a distinct unit. Units stand for letters (8 = e, 8̄ = r, 4̄ = n, 4̈ = t, 9̄ = s,
-3 = i), syllables (69̈ = si, 68̈ = se, 58̈ = ra, 60̈ = ri, 77̄ = me, 59̈ = re, 54 = des) and words (59 = du, 56 = de,
+3 = i), syllables (69̈ = si, 68̈ = se, 58̈ = ra, 60̈ = ri, 77̄ = me, 59̈ = re, 54 = dé) and words (59 = du, 56 = de,
 52 = dans, 84 = France, 95 = guerre, 27̈ = pour, 63 = dit, 45̈ = qui). 89 distinct units in the letter. No word division.
 Key: `dudout/measure/KEY-A-1657.json` (78 valued units, built on images 068-069 only).
 
@@ -89,6 +89,8 @@ were done by Claude Opus 5.5; the answers are Brice Dudout's.
 - 7" (v070g.L9) - read: 7"; checked: image, decode, transcription, plate (S5, corrected from 7:); no value established.
 - 74 (v070g.L2) - read: 74 bare ({Roys}); checked: image, decode, transcription, plate (S2: "nothing above 74").
 - 97 (v069g.L12) - read: 97 ({gardes}); checked: image, decode, transcription; value proposed after the key was frozen.
+- ne (v069g.L11, "{personne} ne se doutant") - read: no unit for "ne"; checked: image (IIIF 069, left page: 8̄ 47 34̂ 92̄ 68̈ 58, no second 92̄), decode, transcription; the units give 47 34̂ 92̄ 68̈ = per son ne se, so one "ne" serves both "personne" and the negation; the write-up prints "{personne} [ne] se doutant" (2 Dec 2026, claims review). The contributor's reading file is left as it is.
+- 54 (passim) - read: dé; checked: image (069 left, "s'en desfier": 68̈ 4̄ 54 88), decode (decryption.txt 54=dé, 5 times), transcription, frozen key; the frozen KEY-A-1657.json has 54 = "dé", where the System section of these notes said "54 = des" (corrected to the key value on 2 Dec 2026, claims review); the reading spells the word "des ‹19›s" from 54 19 9̈, a spelling choice of the reader, not a second key value.
 
 ## Remaining gaps
 - "des ‹19›s" (twice) and the noun "la ‹78̄ 58̈ 5̈ 86̈› de France" are not read - blocker: too-short; each unit occurs only in these words and no pair or second copy exists in the volume.
