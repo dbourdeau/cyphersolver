@@ -364,6 +364,15 @@
    "kind": "literature search",
    "what": "Five English and Swedish web searches for a printed edition or transcription of Hopken and Carlson's Relation No. 5/6 (1/12 April 1739, Riksarkivet SE/RA/2119/2119.1/I/9/21, R0003582); only their 1768/2007 travel accounts and secondary historiography (Malmstrom, SBL, Gorur 2021 citation, Kuneralp's Villeneuve edition) were found, no printed edition of these despatches.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Decision by Daniel Bourdeau, 2 Dec 2026 (PR #1142): Prabal Gupta's six value corrections applied to WAINUT's reading of images 255-260 as a dated addendum (addendum_2026-12-02/rebuild.py: key_corrected.tsv = key.tsv with 1462 nce + 1143 pri, 1021 f, 1601 stra, 1624 ku, 1529 b, 1173 ny; WAINUT's decode/make_reading/check_marks run unchanged on it). check_marks: no unmarked departure; 316 glossed words, confirmed 183 (57.9%), single/mixed 47 (14.9%), gloss alone 86 (27.2%), against 186/49/81. Puissances, instances and def: now follow the key; tems, pas, honorable, redoutable (1601/1624 places, proposed by Prabal Gupta as 1501/1524 misread, not checked on the images) and the written-out 'defensive' move to the gloss. WAINUT's files and the frozen held-out key unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -427,7 +436,7 @@
    {
     "who": "prabal",
     "role": "key corrected",
-    "note": "Swedish Code-1 gloss key extension from R0003582 images 18, 34, 50 (157 swedish_gloss + 50 bare_inferred in prabal_addendum/key_swedish.tsv), supralinear diacritic analysis, and reconciliation of six conflicts with WAINUT's confirmed values (Issue #924)",
+    "note": "Swedish Code-1 gloss key extension from R0003582 images 18, 34, 50 (157 swedish_gloss + 50 bare_inferred in prabal_addendum/key_swedish.tsv), supralinear diacritic analysis, and reconciliation of six conflicts with WAINUT's confirmed values (Issue #924); six of the value corrections (1601, 1624, 1462, 1021, 1529, 1173) applied to the reading of images 255-260 in addendum_2026-12-02 (2 Dec 2026, PR #1142)",
     "date": "2026-11-24",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/924"
    },
@@ -527,7 +536,8 @@
   ],
   "key_file": [
    "key.tsv",
-   "prabal_addendum/key_swedish.tsv"
+   "prabal_addendum/key_swedish.tsv",
+   "addendum_2026-12-02/key_corrected.tsv"
   ],
   "gaps": [
    {
