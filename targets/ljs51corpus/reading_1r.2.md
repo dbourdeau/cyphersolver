@@ -296,3 +296,17 @@ Verse 2: the proposed reading did not pass review (1 Dec 2026, evening). Verse 2
   have two signs (ع at 4.2 and 5.5).
 - Blocker for the rest: illegible. The red letters over 4.12-5.4, 5.8-5.12, 6.8-7.2 do not resolve on the one image
   online even after the stretch, and two readers of the same pixels disagree on them.
+
+## The compiler's comment after the cipher (1 Dec 2026)
+
+The compiler's comment after cipher 1r.2 (1 Dec 2026, seen on the master image; partly legible):
+- The cipher ends at 7.9 with a divider. The rest of line 7 and line 8 are plain Arabic in the compiler's hand:
+  وجعل (end of line 7), then on line 8 [..] الالف واحدا لعلمه [..] حرف [..], "and he made [the sign of / for] the alif
+  one, because he knew [..] letter [..]". The words between لعلمه and حرف and the end of the line are not read; line 9
+  is lost with the damage to the leaf.
+- What it tells: the sender gave the alif a single sign on purpose, which implies the other letters were given more
+  than one. That agrees with the page: ا is one sign throughout (the ring with a long tail), while ع has two signs
+  (4.2, 5.5), ي two (bowl, two bars), and the red reader's ل sits over two signs (6.4, 6.7).
+- Consequence for verse 2: a sign that verse 1 does not use need not be a new letter; it can be the second sign of a
+  letter verse 1 already has. The argument used for ط at 5.12 (the only unused letter that makes a word) does not hold.
+- Heading (line 1): ثم كتب لي شمس الدين ابن [..] المذكور. The name after ابن begins الص and may be الصايغ; not certain.
