@@ -1,6 +1,10 @@
 """Sweep coverage: one row per archive volume, for docs/coverage.html (trial: BnF and Riksarkivet, plus any volume in sweep_coverage.json).
 
-    python tools/build_coverage.py           check ../sweep_coverage.json and the colours; prints the counts
+    python tools/build_coverage.py                check ../sweep_coverage.json and the colours; prints the counts
+    python tools/build_coverage.py --next 20      the 20 best volumes to search next, with the reasons
+    python tools/build_coverage.py --add my.json  check one or more sweep records and append them to sweep_coverage.json
+    python tools/build_coverage.py --benchmark    volumes whose cipher images are known (the answer sheet)
+    python tools/build_coverage.py --score f.json score a method: {volume id: [views it flagged]} against the answer sheet
 
 Takes rows from ../sweep_coverage.json (one record per sweep), catalogue.json, research/leads.json, targets/*/profile.json
 and the Riksarkivet sweep tables. docs/_coverage_page.py calls build(). The colours are Brice Dudout's (2 Dec 2026):
@@ -11,6 +15,8 @@ and the Riksarkivet sweep tables. docs/_coverage_page.py calls build(). The colo
 A catalogue search that found nothing never counts as a sweep. Withheld volumes never enter the list.
 """
 import collections, json, os, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import coverage_facts as CF
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 R = ROOT / 'research'
 WITHHELD = {'bnf:fr:3029', 'bnf:fr:3092'}                       # Lasry's request: never published
@@ -75,6 +81,19 @@ def add_unit(u, ref=None):
     if o.get('man'): BYMAN[o['man']] = ref
 
 
+INV = {}            # fonds -> [volumes, with images online]
+OFFLINE = set()
+
+
+def load_inventory():
+    p = R / 'coverage_inventory' / 'riksarkivet.json'
+    if not p.is_file(): return
+    for v in json.loads(p.read_text(encoding='utf-8'))['volumes']:
+        t = INV.setdefault(v['fonds'], [0, 0]); t[0] += 1; t[1] += v['dig']
+        if v['dig']: add_unit(dict(v, series=v['fonds']))
+        else: OFFLINE.add(norm(v['ref']))
+
+
 def load_units():
     files = [f for pat in ('sweep_*/enum*.json', 'sweep_*riksarkivet*/units.json', 'sweep_*nordic_paging/units.json',
                            'sweep_*denmark_sweden_more/units.json', 'sweep_*/rik_units.json') for f in R.glob(pat)]
@@ -113,26 +132,34 @@ def keys_of(t):
 EV = collections.defaultdict(list)
 
 
-def item(key, state, seen, label, href, src):
-    EV[key].append(dict(kind='item', state=state, seen=seen, label=label, href=href, src=src))
+def item(key, state, seen, label, href, src, cp=()):
+    EV[key].append(dict(kind='item', state=state, seen=seen, label=label, href=href, src=src, cp=list(cp)))
+
+
+def pages_of(keys, *texts):
+    """Cipher image numbers an entry names, kept only when it sits in one volume."""
+    return CF.item_pages(' '.join(t or '' for t in texts), views_only=keys[0].startswith('bnf')) if len(keys) == 1 else []
 
 
 def items():
     for e in js('catalogue.json')['entries']:
-        for k in keys_of(e['shelfmark']):
-            item(k, 'open', e.get('seen') in IMAGE, e['title'], f'solve/{e["id"]}.html', f'cat. {e["id"]}')
+        ks = keys_of(e['shelfmark'])
+        for k in ks:
+            item(k, 'open', e.get('seen') in IMAGE, e['title'], f'solve/{e["id"]}.html', f'cat. {e["id"]}', pages_of(ks, e['shelfmark'], e.get('folio_note')))
     for e in js('research/leads.json')['leads']:
         v = (e.get('vetting') or {}).get('verdict')
         if v in SKIP or v == 'open' or BAD.search(e.get('vetting_note') or ''): continue
-        for k in keys_of(e['shelfmark']):
-            item(k, {'read': 'read', 'partly_read': 'part'}.get(v, 'open'), e.get('seen') in IMAGE, e['title'], '', f'lead {e["id"]}')
+        ks = keys_of(e['shelfmark'])
+        for k in ks:
+            item(k, {'read': 'read', 'partly_read': 'part'}.get(v, 'open'), e.get('seen') in IMAGE, e['title'], '', f'lead {e["id"]}', pages_of(ks, e['shelfmark'], e.get('folio_note')) if e.get('seen') in IMAGE else ())
     for p in sorted((ROOT / 'targets').glob('*/profile.json')):
         d = json.loads(p.read_text(encoding='utf-8')); t = p.parent.name
         if t in HIDDEN or d.get('outcome', {}).get('texts_withheld'): continue
         for doc in d.get('documents', []):
             st = {'read': 'read', 'read in part': 'part', 'not read': 'open'}.get(doc.get('read'))
             if not st: continue
-            for k in keys_of(doc.get('shelfmark')): item(k, st, True, d.get('title', t), '', f'target {t}')
+            ks = keys_of(doc.get('shelfmark'))
+            for k in ks: item(k, st, True, d.get('title', t), '', f'target {t}', pages_of(ks, doc.get('shelfmark')))
 
 
 def ids_in(cell):
@@ -168,10 +195,13 @@ def tables():
                 cipher = bool(re.search(r'\*\*(?:cipher|code|new cipher|Every cipher)', ver))
                 glossed = (not re.search(r'unglossed|\bbare\b|new cipher', ver)
                            and bool(re.search(r'glossed|decipherment|interlinear|deciphered copy', ver)))
-                n = UNITS[ref].get('n'); n = f'{n} images' if n else 'the images'
-                check('riks:' + ref, date=date, extent='all' if full else 'part', result='cipher' if cipher else 'none',
-                      state='read' if glossed else 'unread', pages=f'all {n}' if full else f'a sample of {n}', source=src,
-                      limit='Viewed small. Short codes inside a clear sentence could be missed.' if full else '')
+                n = UNITS[ref].get('n'); k = 24 if 'turcica' in folder else 15
+                whole = full or bool(n and n <= k) or bool(re.search(r'\(all\)|all images', c[3]))
+                one = len(ids_in(c[1])) == 1
+                check('riks:' + ref, date=date, extent='all' if whole else 'part', result='cipher' if cipher else 'none',
+                      state='read' if glossed else 'unread', source=src, seen=n if whole else k, cp=CF.verdict_pages(ver, n) if cipher and one else [],
+                      pages=(f'all {n} images' if whole else f'{k} of {n} images, spread evenly') if n else 'a sample of the images',
+                      limit='Viewed small. Short codes inside a clear sentence could be missed.' if whole else '')
 
 
 def samples():
@@ -185,35 +215,43 @@ def samples():
                 ref = BYMAN.get(man)
                 if not ref:
                     MISS.append((folder, man, c[0][:40])); continue
-                cip = '**cipher' in c[3]
+                cip = '**cipher' in c[3]; k = re.match(r'\d+', c[2]); k = int(k[0]) if k else None; n = UNITS[ref].get('n')
                 check('riks:' + ref, date='2026-11-11', extent='part', result='cipher' if cip else 'none', state='read' if 'glossed' in c[3] else 'unread',
-                      pages='a small sample of images', source=src)
+                      pages=f'{k} of {n} images' if k and n else 'a small sample of images', source=src, seen=k,
+                      cp=CF.nums(re.search(r'images ([\d, -]+)', c[3])[1], n) if cip and re.search(r'images ([\d, -]+)', c[3]) else [])
     byend = {}
     for r in UNITS:
         if m := re.search(r'/E (\d{4}(?: B)?)(?: \(\d+\))?$', r): byend.setdefault(m[1], []).append(r)
     for man, n in (('R0003396', 5134), ('R0003397', 5135), ('R0003398', 5136), ('R0003399', 5137), ('R0003400', 5138), ('R0003401', 5139), ('R0003402', 5140), ('R0003403', 5141)):
         if man in BYMAN: byend[str(n)] = [BYMAN[man]]            # Reuterholm: the reference code does not end in the E number
-    def named(nums, date, src, pages):
+    def named(nums, date, src, pages, **kw):
         for n in nums:
             refs = byend.get(str(n), [])
             if len(refs) != 1:
                 MISS.append((src, f'E {n}', str(refs))); continue
-            check('riks:' + refs[0], date=date, extent='part', result='none', pages=pages, source=src)
+            check('riks:' + refs[0], date=date, extent='part', result='none', pages=pages, source=src, method='program, then by eye', **kw)
     src = 'research/sweep_2026-11-14_riksarkivet_more/README.md'
     named([*range(5134, 5142), *range(5712, 5717), 1329, 1330, 1358, 1387, 1494, 1521, '1646 B', 1656, 6616, 6633, 6634, 6636, 6648, 6700, 6706],
-          '2026-11-14', src, 'a sample of images')
-    named([6618, 6619, 6620, 6621, 6706], '2026-11-15', 'research/sweep_2026-11-15_riksarkivet_ericsberg/README.md', 'a program scored about a third of the images; the top ones were looked at')
+          '2026-11-14', src, 'a program scored every second to sixth image; 36 images were looked at', seen=36, prog=0.25)
+    named([6618, 6619, 6620, 6621, 6706], '2026-11-15', 'research/sweep_2026-11-15_riksarkivet_ericsberg/README.md', 'a program scored about a third of the images; the top ones were looked at', prog=0.33)
 
 
 def reports():
     src = 'research/sweep_2026-11-11_riksarkivet_paging/README.md'
+    tab = {}
+    for line in (ROOT / src).read_text(encoding='utf-8').splitlines():
+        if m := re.match(r'\| (\d+) \(', line):
+            c = line.split('|'); n = int(c[2].split(',')[1])
+            tab[int(m[1])] = CF.nums(re.sub(r'\([^()]*\)', ' ', c[3]), n) + CF.nums(' '.join(re.findall(r'\*\*([\d-]+)\*\*', c[4])), n)
     for v in range(7, 17):
-        check(f'riks:SE/RA/1133/1133.08/{v}', date='2026-11-11', extent='all' if v == 7 else 'part',
+        check(f'riks:SE/RA/1133/1133.08/{v}', date='2026-11-11', extent='all' if v == 7 else 'part', cp=tab.get(v, []), prog=1, method='AI page check' if v == 7 else 'program, then by eye',
               result='cipher' if v <= 13 else 'none', state='unread' if v == 12 else 'read', source=src,
               pages='all images' if v == 7 else 'a program picked one spot on every image; those spots were looked at')
     src = 'research/sweep_2026-11-13_nordic_paging/README.md'
     unread = {'R0000795', 'R0000791', 'R0000783', 'R0000624', 'R0000623'}
     glossed = {'R0000785', 'R0002220', 'R0001369', 'R0001371'}
+    known = {'R0000795': '78, 79, 122', 'R0000791': '249-266', 'R0000783': '197-199', 'R0000624': '55-58', 'R0000623': '356-357', 'R0001369': '262',
+             'R0001371': '96, 99', 'R0002220': '4-5, 156, 205', 'R0000785': '100, 106'}
     for man in ('R0000621 R0000622 R0000623 R0000624 R0000625 R0000781 R0000782 R0000783 R0000784 R0000785 R0000791 R0000792 '
                 'R0000793 R0000794 R0000795 R0000806 R0000807 R0000808 R0000809 R0002220 R0002225 R0001366 R0001367 R0001368 '
                 'R0001369 R0001370 R0001371').split():
@@ -221,8 +259,8 @@ def reports():
         if not ref:
             MISS.append(('nordic', man, '')); continue
         check('riks:' + ref, date='2026-11-13', extent='part', result='cipher' if man in unread | glossed else 'none',
-              state='unread' if man in unread else 'read', source=src,
-              pages='a program scored every image; the top ones were looked at')
+              state='unread' if man in unread else 'read', source=src, prog=1, seen=64, cp=CF.nums(known.get(man, '')), method='program, then by eye',
+              pages='a program scored every image; the top 64 were looked at')
     for r in register():
         k = key_of(r)
         if k in WITHHELD: continue
@@ -231,8 +269,12 @@ def reports():
         if r['status'] == 'grey' and not r.get('pages'): continue              # listed as worth sweeping
         res = {'green': 'cipher', 'orange': 'flagged'}.get(r['status'], 'none')
         c = dict(kind='check', by=r['by'], date=r['date'], extent=r['extent'], result=res, method=r['method'])
-        for x in ('state', 'pages', 'limit', 'source', 'version', 'views', 'flagged', 'pieces', 'witness', 'catalogue'):
+        for x in ('state', 'pages', 'limit', 'source', 'version', 'views', 'flagged', 'pieces', 'witness', 'catalogue', 'seen'):
             if r.get(x) is not None: c[x] = r[x]
+        if r.get('scored'): c['prog'] = 1
+        if r['extent'] == 'all' and r.get('views'): c['seen'] = r['views']
+        c['fp'] = r.get('flagged_views') or []
+        c['cp'] = (r.get('cipher_views') or []) if r.get('catalogue') or r['by'] == 'Project AI' else []
         if r.get('note') and (res == 'none' or r.get('catalogue') or r['by'] == 'Project AI'): c['note'] = r['note']
         EV[k].append(c)
 
@@ -266,7 +308,10 @@ def register_problems():
         if r['method'] == 'TAMIS' and not re.fullmatch(r'\d+(\.\d+)*', str(r.get('version', ''))): bad.append(f'{w}: TAMIS needs a version such as 0.1')
         if r['method'] == 'TAMIS' and not r.get('link'): bad.append(f'{w}: TAMIS needs a link')
         if r.get('link') and not re.match(r'https?://', r['link']): bad.append(f'{w}: bad link')
-        for x in ('views', 'flagged', 'pieces', 'catalogue'):
+        for x in ('flagged_views', 'cipher_views'):
+            if r.get(x) is not None and not (isinstance(r[x], list) and all(type(p) is int and 0 < p <= r.get('views', 10 ** 6) for p in r[x])): bad.append(f'{w}: {x} must be a list of view numbers')
+        if r.get('view_url') and not re.match(r'https?://\S*\{n\}', r['view_url']): bad.append(f'{w}: view_url needs {{n}} for the view number')
+        for x in ('views', 'flagged', 'pieces', 'catalogue', 'seen'):
             if r.get(x) is not None and (type(r[x]) is not int or r[x] < 0): bad.append(f'{w}: {x} must be a whole number')
         if type(r.get('views')) is int and type(r.get('flagged')) is int and r['flagged'] > r['views']: bad.append(f'{w}: flagged is more than views')
         if r['status'] == 'green' and not r.get('catalogue') and r.get('note') and r['by'] != 'Project AI': bad.append(f'{w}: a find not in the catalogue carries no note')
@@ -310,7 +355,7 @@ ARKS = {'15890': 'btv1b105073513', '15894': 'btv1b525216318', '15897': 'btv1b905
 
 
 def build():
-    load_units(); items(); tables(); samples(); reports()
+    load_units(); load_inventory(); items(); tables(); samples(); reports()
     arks = {}
     for a, v in js('research/gallica_sweep/ark_shelfmarks.json').items():
         if m := re.match(r'Fran[cç]ais (\d+)$', v[0]): arks.setdefault(f'bnf:fr:{m[1]}', a)
@@ -325,7 +370,8 @@ def build():
         if repo == 'bnf':
             f, n = ref.split(':')
             row = dict(id=k, archive='bnf', series=NAME[f], mark=f'{NAME[f]} {n}')
-            if k in arks: row['link'] = f'https://gallica.bnf.fr/ark:/12148/{arks[k]}'
+            if k in arks:
+                row['link'] = f'https://gallica.bnf.fr/ark:/12148/{arks[k]}'; row['view'] = row['link'] + '/f{n}.item'; row['online'] = True
         elif repo.startswith('x-'):
             row = dict(id=k, archive=repo, institution=INST[k]['institution'], series=INST[k].get('fonds') or 'Volumes', mark=ref)
         else:
@@ -340,9 +386,14 @@ def build():
             if u.get('date'): row['date'] = re.sub(r'\s*-\s*$', '', u['date'])
             if u.get('id'): row['link'] = f'https://sok.riksarkivet.se/arkiv/{u["id"]}'
             if u.get('n'): row['images'] = u['n']
+            if u.get('man'): row['view'] = f'https://sok.riksarkivet.se/bildvisning/{u["man"]}_' + '{n:05}'
+            if u.get('id') and ref not in OFFLINE: row['online'] = True
+            row['_grp'] = u.get('path') or ref.rsplit('/', 1)[0]
         if k in INST:
             if INST[k].get('link'): row.setdefault('link', INST[k]['link'])
             if INST[k].get('views'): row.setdefault('images', INST[k]['views'])
+            if INST[k].get('view_url'): row.setdefault('view', INST[k]['view_url'])
+            if row.get('link'): row['online'] = True
         row['status'], row['label'] = status(ev)
         tv = [tuple(map(int, str(e['version']).split('.'))) for e in ev if e.get('method') == 'TAMIS' and e.get('version') and e['extent'] == 'all']
         if row['status'] == 'red' and tv and max(tv) < top: row['older'] = True        # worth sweeping again with the current version
@@ -355,8 +406,16 @@ def build():
         ch = [{x: e[x] for x in ('by', 'date', 'extent', 'result', 'state', 'pages', 'limit', 'note', 'source', 'method', 'version', 'views', 'flagged', 'pieces', 'witness', 'catalogue')
                if (e.get(x) or e.get(x) == 0 and x in ('flagged', 'pieces')) and not (x == 'state' and e['result'] == 'none')} for e in ev if e['kind'] == 'check']
         if ch: row['checks'] = ch
+        CF.facts(row, ev)
+        for c, e in zip(ch, [e for e in ev if e['kind'] == 'check']):
+            if e.get('prog'): c['prog'] = e['prog']
         rows.append(row)
-    return {'volumes': rows}
+    # a series or sub-series node is not a volume: nothing known about it, and other rows sit under it
+    marks = {r['mark'] for r in rows if r['archive'] == 'riksarkivet'}
+    parents = {m.rsplit('/', i)[0] for m in marks for i in range(1, m.count('/') + 1)}
+    rows = [r for r in rows if not (r['archive'] == 'riksarkivet' and r['mark'] in parents and not r.get('checks') and not r.get('items') and not r.get('images'))]
+    test = CF.rank(rows)
+    return {'volumes': rows, 'rank_test': test, 'misses': CF.misses(rows), 'inventory': INV}
 
 
 def problems(d):
@@ -372,8 +431,59 @@ def problems(d):
     return bad
 
 
+def next_up(d, n=20):
+    """The volumes to search next: online, not fully searched, no cipher confirmed yet, best score first."""
+    rs = [r for r in d['volumes'] if r.get('score') is not None and r['status'] != 'green']
+    return sorted(rs, key=lambda r: (-r['score'], natural(r['id'])))[:n]
+
+
+def add_records(path):
+    """Append the records in a JSON file (one record, a list, or {"records": [...]}) to sweep_coverage.json, if all are valid."""
+    new = json.loads(pathlib.Path(path).read_text(encoding='utf-8'))
+    new = new.get('records', [new]) if isinstance(new, dict) else new
+    p = ROOT / 'sweep_coverage.json'; text = p.read_text(encoding='utf-8'); d = json.loads(text)
+    before = set(register_problems())
+    d['records'] += new
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+    bad = [b for b in register_problems() if b not in before]
+    if bad:
+        p.write_text(text, encoding='utf-8', newline='\n')
+        print('\n'.join(bad)); print('nothing added'); return 1
+    print(f'{len(new)} record(s) added to sweep_coverage.json. Now run: python tools/build_coverage.py'); return 0
+
+
+def benchmark(d):
+    """Volumes where the cipher images are known: the answer sheet a search method is scored against."""
+    return {r['id']: dict(mark=r['mark'], images=r.get('images'), view=r.get('view'), cipher=r['cp'])
+            for r in d['volumes'] if r.get('cp') and r.get('view') and r['status'] == 'green'}
+
+
+def score_run(d, path, near=1):
+    """Score a method: the file maps a volume id (as --benchmark prints it) to the list of views the method flagged."""
+    run = json.loads(pathlib.Path(path).read_text(encoding='utf-8')); B = benchmark(d); tot = [0, 0, 0, 0]
+    for k, flagged in run.items():
+        if k not in B:
+            print(k, 'is not a benchmark volume'); continue
+        cp = B[k]['cipher']; f = set(flagged)
+        hit = [p for p in cp if any(abs(p - x) <= near for x in f)]
+        extra = [x for x in f if not any(abs(p - x) <= near for p in cp)]
+        print(f'{B[k]["mark"]}: found {len(hit)} of {len(cp)} known cipher images; {len(extra)} other views flagged (new cipher or false alarms: look at them)')
+        tot[0] += len(hit); tot[1] += len(cp); tot[2] += len(extra); tot[3] += bool(hit)
+    if run: print(f'total: {tot[0]} of {tot[1]} known cipher images found, in {tot[3]} of {len(run)} volumes; {tot[2]} other views flagged')
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
+    a = sys.argv[1:]
+    if a[:1] == ['--add']: sys.exit(add_records(a[1]))
+    if a[:1] in (['--next'], ['--benchmark'], ['--score']):
+        d = build()
+        if a[0] == '--next':
+            for r in next_up(d, int(a[1]) if len(a) > 1 else 20):
+                print(f'{r["score"]:5.2f}  {r["mark"]}  {r.get("title", "")[:60]}  {r.get("date", "")}\n       {"; ".join(r["why"])}\n       {r.get("link", "")}')
+        elif a[0] == '--benchmark': print(json.dumps(benchmark(d), ensure_ascii=False, indent=1))
+        else: score_run(d, a[1])
+        sys.exit()
     bad = register_problems()
     if not bad:
         d = build(); bad = problems(d)
