@@ -4,8 +4,9 @@ Status: in progress. **Already solved in the archive** (found 3 Dec 2026, after 
 sheet of the whole letter is bound after it (images 262-264). Our contribution is an independent key with the source
 of every value, checked on the duplicate 260 and, fresh, on the end of the letter (image 261): 0.954 vs 0.308, PASS
 (172 letters, indicative). Nomenclator 1253 = "E. M:t(s)" (Your Majesty['s]). Our own reading of 260 stands at
-144/158 words by sense (91.1 %) with 1253; the sheet gives the rest. Catalogue lead 2569 stays as it is: its row is
-the maintainers' to change (see "Prior work").
+144/158 words by sense (91.1 %) with 1253; the sheet gives the rest. A reading corrected after the sheet is kept
+apart from ours, every word taken from the sheet marked (`dudout/reading_after_sheet.md`, see "Reading after the
+sheet"). Catalogue lead 2569 stays as it is: its row is the maintainers' to change (see "Prior work").
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Lead 2569: Daniel Bourdeau, Riksarkivet paging sweep of 13 Nov 2026.
@@ -15,7 +16,7 @@ Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/11 (G), image series *
 - image **259**: the letter, headed "30. Octob. 632", signed by Grubbe; clear Swedish with long cipher passages; faint
   contemporary letter-by-letter glosses over its first three cipher rows (about 50 letters);
 - image **260**: the same letter again, marked "Doublett" in the margin, with no gloss. Its cipher runs on past the
-  end of 259's page; the end of the letter (259 verso or the next leaf) was not opened.
+  end of 259's page; the end of the letter is on image 261 (see "Neighbouring leaves").
 IIIF: `https://lbiiif.riksarkivet.se/arkis!R0000791_00259/full/max/0/default.jpg` (and `_00260`); Public Domain Mark.
 **No image, crop or thumbnail is in this repository**; positions are cited by image, line and pixel box only.
 
@@ -47,6 +48,9 @@ here; 1,600 horse and about 2,000 foot are expected.
 The word split is the one frozen before the plate ("efter een deel" counted as one token, so the plate could not
 raise the denominator); split into three words it would be 143/160 = 89.4 %.
 Caveat: many sure words rest on Salvius values or values from the sense, not on the 28 glossed codes.
+Compared word by word with the archive's decipherment sheet (3 Dec 2026, see "Reading after the sheet"): of our 141
+read words, 134 agree, 6 were wrong (word division or restoration) and 1 cannot be checked. This count is left as it
+was, not raised with the sheet's help.
 `_check_reading` scores few sentences clean (8 % on `decryption.txt`): the decode is unspaced and its 1632 spelling
 (hafwer, thetta, knechtar, tysende) is far from the Swedish word list; the review read it sentence by sentence.
 
@@ -106,6 +110,23 @@ cipher of 261 (176 letter groups, never used for the key) and the sheet's letter
 keys: PASS** (>= 0.85 and >= best + 0.30). 172 letters, under 300: indicative. This covers the non-gloss values too
 (Salvius 1633 and the sense), so they now have support on this letter.
 
+## Reading after the sheet (3 Dec 2026, not independent)
+`dudout/reading_after_sheet.md`: our reading of 260 corrected and completed from the decipherment sheet (images
+262-263, transcribed in two passes; groups aligned by script with `transcription_260.txt`: 762 identical, 9
+differences). Every word whose value, division or restoration comes from the sheet is marked ° (24 of 159). It is a
+reading, not a measurement; `key.tsv`, `decryption.txt` and `reading_30oct1632.md` are unchanged.
+- **Our six slips** (word division or restoration, no key value wrong): skul[l]e -> skola; {dagars} -> dagar (sijn);
+  förwaras / i -> förwara / sijna (we used the 15 twice); tilbaka -> tilbakars; starck -> starcka.
+- **Read from the sheet** (15 of our 17 unresolved): 1253 = E. M:t(s) (x3); uu (the sheet writes the German "vom": af);
+  "widh otta dagar sijn koos innan"; the blot of L19 = rr (och); "att wij stoor hazard moste uhtstå"; "tilbakars åth
+  Mehren" (towards Moravia); "widh Koningzgretz" (Königgrätz, the margin column of L28 inside the line); "starcka".
+- **The sheet confirms** the two blind-plate answers (25 in "efter", 57 in "wiiset") and our two word-split conjectures
+  (widh otta, widh Koningz...).
+- **Left open**: aa (the sheet has "nach", which reads badly; the Salvius word code aa. = medh fits better: not
+  settled); 9987 (not copied, dots); 97 (no value, "...?..." on the sheet, no word).
+- Count after the sheet: 157/159 words by sense (98.7 %). That is the sheet's reading checked against our key, not
+  ours: our count stays 141/158 (144/158 with 1253).
+
 ## Key: what is validated and what is not
 - 28 codes from the glosses of 259 (+ 75 = g and 17 = s after the plate): checked on the glossed passage.
 - Salvius 1633 values: an earlier pre-registered test of that key on 259 (2 Dec, freetsa) gave 0.963 against 0.849
@@ -129,15 +150,15 @@ Line numbers are those of `dudout/transcription_260.txt` (L01-L38); "259 row n" 
 - 97 (260 L12) - read: no value, skipped; checked: image, decode.
 
 ## Remaining gaps
-- 1253: resolved 3 Dec 2026, "E. M:t(s)" (see "Neighbouring leaves"). 9987 - blocker: open-codes; the decipherment
-  sheet (images 262-263) values it; not compared word by word with our reading.
-- uu, aa - blocker: open-codes; the Salvius word codes (uu. = af, aa. = medh) read well ("efter een deel af
-  fotfolket", "sigh medh honom") but are not counted.
-- hotta, hkoningz - blocker: open-codes; word split, probably "widh otta dagars" and "widh Koningz(gretz)" (margin 75 30 25 82 12 = gretz,
-  to insert at the mark F of line 28); not counted; at most 143/158 = 90.5 %.
-- iin, kousin, twiistour, mosteuht, sta, rsathmehren, two blotted groups, the final a... - blocker: not-attempted
-  beyond this pass.
-- End of the letter - blocker: not-attempted (not opened).
+In our independent reading the unresolved words stay unresolved; the sheet reads all of them but two (see "Reading
+after the sheet").
+- 9987 - blocker: open-codes; not read on the sheet either.
+- aa - blocker: open-codes; the sheet's "nach" reads badly, the Salvius word code aa. = medh fits better ("sigh medh
+  honom ... conjungera"), but that key is not validated on this letter: not settled.
+- 97 - no value; no word in our split, unread on the sheet.
+- The date and the maker of the sheet - blocker: not-attempted (19th-century hand, perhaps the editors of Arkiv II).
+- The clear passages as the sheet copies them ("Så hastigt som nogon sijn skee kan", "Felldtmarskalcken Arnheimb ähr
+  här igåår ankommen") - not rechecked on images 259/260.
 
 ## Escalation
 - [x] siblings: 260 is the duplicate of 259 and was used; 261 (end of the letter) used for the fresh test; 254, 256,

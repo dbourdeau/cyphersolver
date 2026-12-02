@@ -180,6 +180,15 @@
    ],
    "what": "Fresh test of key.tsv as frozen in this PR (commit 28afbb9612): the cipher of 261 (end of the letter, 176 letter groups, never used for the key) transcribed in two passes and timestamped (freetsa 23:03:38 GMT), the letters of the decipherment sheet under the same groups frozen (23:09:00 GMT), one pre-registered measure (23:09:34 GMT): agreement 0.954 vs best of 200 permuted keys 0.308 (rule >= 0.85 and >= best + 0.30): PASS. 172 letters, under 300: indicative only.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Our reading of 260 compared word by word with the later decipherment sheet (images 262-263, transcribed in two passes; groups aligned by script: 762 identical, 9 differences, which confirm the two blind-plate answers 25 and 57). Of the 141 words we read, 134 agree (spelling apart), 6 were our word-division or restoration slips (skul[l]e = skola, dagars = dagar sijn, förwaras i = förwara sijna, tilbaka = tilbakars, starck = starcka), 1 cannot be checked; the sheet reads 15 of our 17 unresolved words. Not a measurement. A corrected reading after the sheet is added as a separate file (dudout/reading_after_sheet.md), every word taken from the sheet marked; our independent reading is unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -220,7 +229,7 @@
    {
     "who": "riksarkivet",
     "role": "prior solution",
-    "note": "later decipherment sheet of the whole letter bound in R0000791 (images 262-264, folios 75a-75b), 19th-century hand",
+    "note": "later decipherment sheet of the whole letter bound in R0000791 (images 262-264, folios 75a-75b), 19th-century hand; the corrected reading (dudout/reading_after_sheet.md) takes 24 words from it, each marked",
     "date": "2026-12-03"
    },
    {
@@ -239,9 +248,9 @@
   ],
   "gaps": [
    {
-    "item": "14 words of our own reading of 260 still unresolved (9987, uu, aa, hotta, iin, kousin, twiistour, mosteuht, sta, rsathmehren, hkoningz, two blotted groups, the final a...)",
+    "item": "9987, and aa (the sheet reads 'nach'; medh, the Salvius 1633 value, fits better)",
     "blocker": "open-codes",
-    "detail": "the decipherment sheet (images 262-263) gives them; not compared word by word with our reading (259/260 are spent portions for measurement); a reading of the whole letter from the sheet is now a transcription task, not a decipherment"
+    "detail": "the decipherment sheet (images 262-263) leaves 9987 unread (dots) and gives aa a German word that reads badly; the other 15 words we left unresolved are read in dudout/reading_after_sheet.md, after the sheet, not independently"
    },
    {
     "item": "the date of the decipherment sheet and who made it",
@@ -252,7 +261,7 @@
   "texts": [
    {
     "doc": "ra-1133-07-11-r0000791-259-260",
-    "label": "30 October 1632, the cipher of images 259 and 260 (read on 260)",
+    "label": "30 October 1632, the cipher of images 259 and 260 (read on 260): our independent reading",
     "transcription": "dudout/transcription_260.txt",
     "decryption": "dudout/decryption.txt",
     "reading": "dudout/reading_30oct1632.md",
@@ -261,7 +270,7 @@
     "state": "read in part",
     "summary": "Grubbe reports that the troops that can be spared from the garrisons are to assemble at Magdeburg, with part of the Brunswick foot, for a general rendezvous there; he hopes to bring 4,000 foot and 2,000 horse. The Elector of Saxony's counsels, in his view, aim only at holding his passes and leave his land to plunder; the enemy will hardly be driven from here; 1,600 horse and about 2,000 foot are expected.",
     "read_share": 0.722,
-    "note": "Our reading of 260 (before the sheet was found): 158 cipher words, about 805 letters: 114 sure, 23 probable, 4 restored, 17 unresolved; 141/158 = 89.2 % by sense. With 1253 = E. M:t(s) (sheet, gloss on 254, Arkiv II no. 847) the three 1253 become read: 144/158 = 91.1 %. The whole letter is deciphered on the sheet of images 262-264.",
+    "note": "Our reading of 260 (before the sheet was found): 158 cipher words, about 805 letters: 114 sure, 23 probable, 4 restored, 17 unresolved; 141/158 = 89.2 % by sense. With 1253 = E. M:t(s) (sheet, gloss on 254, Arkiv II no. 847) the three 1253 become read: 144/158 = 91.1 %. Compared with the archive's decipherment sheet (3 Dec 2026): 134 of our 141 read words confirmed, 6 wrong (word division or restoration), 1 not checkable. Left as it was; the corrected reading is the next entry.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -270,10 +279,31 @@
      "date": "2026-12-02",
      "note": "decryption.txt read line by line as Swedish sentences: the five sentences construe (raw cipher spelling, no word division), normalised and translated in reading_30oct1632.md, holes marked in place; the two words read through the blind sign plate are counted probable. Recorded by the agent that wrote the folder; not independent. The maintainers may regrade."
     }
+   },
+   {
+    "doc": "ra-1133-07-11-r0000791-259-260",
+    "label": "30 October 1632, image 260: reading corrected after the archive's decipherment sheet (images 262-264), not independent",
+    "transcription": "dudout/transcription_260.txt",
+    "decryption": "dudout/decryption.txt",
+    "reading": "dudout/reading_after_sheet.md",
+    "translation": "dudout/reading_after_sheet.md",
+    "language": "sv",
+    "state": "read",
+    "summary": "The same letter, completed from the decipherment sheet: Grubbe reports that Your Majesty's troops that can be spared from the garrisons are to assemble at Magdeburg and that the general rendezvous there is about eight days off; he hopes to bring 4,000 foot and 2,000 horse. The Elector of Saxony's counsels aim at keeping his passes and leaving his land to plunder, his own retreat towards Moravia and the King's march towards Bohemia, to join at Königgrätz.",
+    "read_share": 0.976,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-03",
+     "note": "Read as sentences after the later decipherment sheet (images 262-264), which is the prior solution (Riksarkivet). Not an independent reading: every word whose value, division or restoration comes from the sheet is marked ° (24 of 159). Left open: 9987 (not read on the sheet) and aa (the sheet has 'nach', the Salvius word code aa. = medh fits better; not settled). read_share = 1 - hole rate of research/reading_audit/v2_score.py (0.024). Recorded by the agent that wrote the folder; the maintainers may regrade."
+    },
+    "note": "After the sheet, not ours: 157/159 words read by sense (98.7 %), 24 of them taken from the sheet. Our own count is the previous entry (141/158, 144/158 with 1253). Clear passages copied by the sheet are quoted but not rechecked on 259/260."
    }
   ],
   "key_file": "dudout/key.tsv",
-  "notes": "The writer signs 'Grubbe' (Lars Grubbe, Swedish secretary). Image 260 is the same letter as 259 (a second copy); 261 holds its end. The letter was already deciphered in the archive (sheet on images 262-264), so this target is 'already solved': what is new is an independent key with the source of every value, checked on cipher it had never seen (261). The catalogue's vetting of lead 2569 ('read', printed in Arkiv II) does not hold for this letter as printed, but the letter is deciphered in the archive; the lead row is left to the maintainers.",
+  "notes": "The writer signs 'Grubbe' (Lars Grubbe, Swedish secretary). Image 260 is the same letter as 259 (a second copy); 261 holds its end. The letter was already deciphered in the archive (sheet on images 262-264), so this target is 'already solved': what is new is an independent key with the source of every value, checked on cipher it had never seen (261). Compared word by word with the sheet: 134 of our 141 read words agree, 6 were our word-division slips; a corrected reading after the sheet is kept apart from ours (dudout/reading_after_sheet.md). The catalogue's vetting of lead 2569 ('read', printed in Arkiv II) does not hold for this letter as printed, but the letter is deciphered in the archive; the lead row is left to the maintainers.",
   "fraction_read": 0.722,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
