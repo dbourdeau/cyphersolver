@@ -1084,9 +1084,10 @@ function updateUI() {
   if (letter && letterReady) return letterUI();
   const c = current;
   if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${EXT ? `book=${BOOK}&` : ''}open=${c}`;
-  if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== c) {
-    reportedOpening = c;
-    window.parent.postMessage({ type: 'ljs51-opening', opening: c, book: BOOK }, location.origin);
+  const reportKey = `${c}|${document.title}`;
+  if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== reportKey) {
+    reportedOpening = reportKey;
+    window.parent.postMessage({ type: 'ljs51-opening', opening: c, book: BOOK, title: document.title.split(' · The Library')[0] }, location.origin);
   }
   const nextPage = c < N ? leaves[c].front.label : '', prevPage = c > 0 ? leaves[c-1].back.label : '';
   // LJS 51 is read right to left, so the page still to read is on the left; MS 408 is the other way round
@@ -1135,6 +1136,8 @@ const keepParams = u => {
   if (tourOpen !== null) u.searchParams.set('open', tourOpen);
   return u;
 };
+// in a room's frame the book is swapped in place, so the room page keeps one history entry per book (rooms.js pushes it)
+const goBook = href => EMBED ? location.replace(href) : location.assign(href);
 const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href)).href;
 {
   const here = $(VOY ? 'pickVoynich' : BOOK === 'ljs51' ? 'pickLjs51' : '');
@@ -1164,7 +1167,7 @@ shelfList.then(list => {   // every book on the shelf, as a plain list for keybo
     o.textContent = config.date ? `${config.shortTitle || config.title} (${config.date})` : (config.shortTitle || config.title);
     const group = document.createElement('optgroup'); group.label = 'From the stacks'; group.append(o); select.append(group);
   }
-  select.onchange = () => window.__shelf && wide && !referenceView ? window.__shelf.take(select.value) : location.assign(bookURL(select.value));
+  select.onchange = () => window.__shelf && wide && !referenceView ? window.__shelf.take(select.value) : goBook(bookURL(select.value));
   nav.replaceChildren('Read: ', select);
 });
 if (EXT && !VOY) {
@@ -1671,7 +1674,7 @@ if ((!EMBED || MOGILA) && !SULTANHASAN) Promise.resolve(roomReady).then(() => Pr
   layout: room?.mogilaShelfLayout ?? null, look: MOGILA ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
-  onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); },
+  onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); },
   onReadCurrent: () => { wide = false; referenceView = null; resetView(); },
   onStart: () => {   // follow the book from the shelf to the table
     fly?.stop();
@@ -1701,7 +1704,7 @@ $('shelfView').onclick = () => goToShelf();
 // From the catalogue: go to the bay where the book stands, then take it down.
 function fetchFromShelf(id) {
   const m = shelf?.books.find(b => b.userData.entry.id === id && b.visible);
-  if (!m) { location.assign(bookURL(id)); return; }
+  if (!m) { goBook(bookURL(id)); return; }
   goToShelf(m.userData.bay);
   setTimeout(() => shelf.take(id), 900);
 }
@@ -1715,14 +1718,14 @@ Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(asyn
   list = [...list, ...await loadStacks()];   // the open shelf's books and the closed stacks
   addCatalogue({ list, button, current: BOOK, quiet: !MOGILA || SULTANHASAN,
     onShelf: id => !!shelf?.books.some(b => b.userData.entry.id === id && b.visible),
-    fetchFromShelf, open: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); } });
+    fetchFromShelf, open: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); } });
   // guided tours: a stop opens its book at its first figure, from the shelf if it stands there
   const { addTours } = await import('./tour.js');
   addTours({ button: $('toursBtn'), list, params, current: BOOK, go: (id, tour, stop) => {
     params.set('tour', tour); params.set('stop', String(stop));
     tourOpen = id === 'ljs51' || id === 'voynich' ? null : 2;
     if (shelf?.books.some(b => b.userData.entry.id === id && b.visible) && id !== BOOK) fetchFromShelf(id);
-    else { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); location.assign(u.href); }
+    else { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); }
   } });
 }).catch(error => console.error(error));
 

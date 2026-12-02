@@ -7,6 +7,7 @@ let opening = params.get('open') ?? '';
 const VOY = params.get('book') === 'voynich';
 const shelfBook = /^[a-z0-9_-]{1,64}$/.test(params.get('book') || '') ? params.get('book') : 'ljs51';
 const bookParam = shelfBook !== 'ljs51' ? `&book=${shelfBook}` : '';
+const ROOM_NAME = ROOM === 'sultanhasan' ? 'Sultan Hasan complex' : 'Mogiła Abbey';
 const NAME = VOY ? 'the Voynich manuscript' : 'the cipher casebook';
 get('openDesk').textContent = VOY ? 'Read MS 408 at the table' : 'Read LJS 51 at the table';
 get('deskTitle').textContent = VOY ? 'MS 408 reading table' : 'LJS 51 reading table';
@@ -68,8 +69,26 @@ window.addEventListener('message', event => {
     get('pickVoynich').setAttribute('aria-current', String(book === 'voynich'));
     get('openDesk').textContent = 'Read it at the table';
     deskBook.removeAttribute('src');
-  }
-  history.replaceState(history.state, '', url);
+    history.pushState({ book }, '', url);   // one history entry per book: Back returns to the one before
+  } else history.replaceState(history.state, '', url);
+  // the tab names the book on the table, and the room
+  if (sender === roomBook?.contentWindow && typeof event.data.title === 'string' && event.data.title)
+    document.title = `${event.data.title.slice(0, 160)} · ${ROOM_NAME} · The Library · Cyphersolver`;
+});
+// Back and Forward between books: put the address's book back on the table, in place (no new history entry)
+window.addEventListener('popstate', () => {
+  const p = new URLSearchParams(location.search);
+  const book = /^[a-z0-9_-]{1,64}$/.test(p.get('book') || '') ? p.get('book') : 'ljs51';
+  if (book === (params.get('book') || 'ljs51')) return;
+  params.set('book', book);
+  opening = p.get('open') ?? '';
+  const u = new URL(`index.html?embed&room=${ROOM}`, location.href);
+  if (book !== 'ljs51') u.searchParams.set('book', book);
+  if (/^\d{1,3}$/.test(opening)) u.searchParams.set('open', opening);
+  get('pickLjs51').setAttribute('aria-current', String(book === 'ljs51'));
+  get('pickVoynich').setAttribute('aria-current', String(book === 'voynich'));
+  deskBook.removeAttribute('src');
+  roomBook.contentWindow.location.replace(u.href);
 });
 
 roomBook = document.createElement('iframe');
