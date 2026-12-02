@@ -107,7 +107,7 @@ function chainBoxes(id) {
 }
 
 // ---- state in the hash: #o=40&v=reader&b=12&t=1&s=1 ---------------------------------------------------
-const state = { view: null, b: null, text: false, signs: false, letters: false, marks: false, flash: null };
+const state = { view: null, b: null, text: false, signs: false, letters: false, marks: false, flash: null, step: null };   // step: null = every letter; n = the first n signs of the open spread
 function writeHash() {
   const q = new URLSearchParams();
   q.set('o', B.current);
@@ -150,6 +150,13 @@ document.head.append(h('style', { text: `
   .sg.on { border-color:hsla(var(--h),85%,55%,.85); }
   .sg:hover { background:rgba(255,230,140,.25); }
   .sg.doubt { border-style:dashed; } .sg.doubt .lt { opacity:.55; }
+  .sg.cur { background:rgba(255,196,60,.42); outline:2px solid #e08a00; outline-offset:1px; z-index:2; }
+  #stepbar { margin-top:8px; gap:6px; align-items:center; flex-wrap:wrap; }
+  #stepbar[hidden] { display:none; }
+  #stepbar button { font-size:12.5px; padding:4px 9px; }
+  #stepbar .stepinfo { font-size:12px; color:var(--dim); }
+  #stepbar .steptext { font:19px/1.2 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif; color:var(--ink); max-width:100%; overflow:hidden; white-space:nowrap; }
+  body.embed #stepbar { display:none; }
   .sg.same { background:hsla(var(--h),90%,60%,.33); border-width:2px; }
   .sg.flash { outline:3px solid #ffe14d; outline-offset:2px; animation:flash 1s ease-in-out 4; }
   @keyframes flash { 50% { outline-color:transparent; } }
@@ -215,6 +222,7 @@ function tool(id, label, key, title, fn, available = true) {
   toolrow.append(b); tools[id] = b;
 }
 $('#bar').append(toolrow);
+queueMicrotask(() => toolrow.after(stepbar));
 
 // ---- overlay helpers ------------------------------------------------------------------------------------------
 const stack = [];   // open overlays, the top one closes on Esc
@@ -315,7 +323,8 @@ class Spread {
               'data-key': cell ? cell[0] + '|' + cell[1] : '',
               title: cell ? `${cell[0]} · ${cell[1]}${cell[2] ? ' → ' + cell[2] : ''}${cell[3] === 'aligned' ? ' (placed by alignment)' : cell[3] === 'clear' ? ' (the letter written in plain script in place of a sign)' : cell[3] === 'off-key' ? ' (off-key: the plaintext needs this letter here, though the shape is this sign: a slip of the encipherer or a variant)' : cell[3] === 'doubtful' ? ' (doubtful: on this line the glyphs fit their labels poorly; check by eye)' : ''} · click for every snippet of this sign`
                 : 'segmented sign · click for look-alikes by shape' });
-            if (state.letters && cell?.[2]) el.append(h('span', { class: 'lt', lang: 'ar', text: cell[2] }));
+            if (state.letters && cell?.[2] && stepShown(id, r, k)) el.append(h('span', { class: 'lt', lang: 'ar', text: cell[2] }));
+            if (state.letters && stepNow(id, r, k)) el.classList.add('cur');
             el.onmouseenter = () => this.same(cell ? el.dataset.key : null);
             el.onmouseleave = () => this.same(null);
             el.onclick = ev => { ev.stopPropagation(); openGlyph(id, r, k, i); };
@@ -362,7 +371,71 @@ function toggleSigns(on = !state.signs) {
 // Decipher: the key letter over each sign, in the reader and on the 3D pages.
 async function toggleLetters(on = !state.letters) {
   state.letters = on; lettersBtn?.setAttribute('aria-pressed', String(on)); press('decipher', on);
+  if (!on) { stopStep(); state.step = null; }
+  await ready(); syncStep();
   remark(); await paint3d(); writeHash();
+}
+// Decipher step by step: the signs of the open spread in reading order (first page, then the second; line by line),
+// each lit on the page as its key letter is written over it. Nothing is added: the boxes are signs.json's, the letters
+// decipher.json's, the same ones Decipher shows all at once.
+let stepList = [], stepAt = new Map(), stepTimer = null, stepHold = 0;
+function buildStep(c = B.current) {
+  stepList = []; stepAt = new Map();
+  const sp = spread(c);
+  for (const pg of [sp.first, sp.second]) {
+    if (!pg) continue;
+    const lines = D.dec?.pages?.[pg.id]?.lines; if (!lines) continue;
+    (D.signs?.[pg.id] || []).forEach((row, r) => {
+      const line = lines[row[0]]; if (!line) return;
+      row[3].forEach((b, k) => { const cell = line[k]; if (!cell?.[2]) return; stepAt.set(`${pg.id}|${r}|${k}`, stepList.length); stepList.push({ id: pg.id, cell }); });
+    });
+  }
+}
+const stepShown = (id, r, k) => state.step == null || (stepAt.get(`${id}|${r}|${k}`) ?? -1) < state.step;
+const stepNow = (id, r, k) => state.step != null && state.step > 0 && stepAt.get(`${id}|${r}|${k}`) === state.step - 1;
+const stepbar = h('div', { class: 'row', id: 'stepbar', hidden: true, role: 'group', 'aria-label': 'Decipher step by step' });
+const stepPlay = h('button', { type: 'button', title: 'Write the letters one sign at a time (P)', 'aria-keyshortcuts': 'P', onclick: () => stepTimer ? stopStep() : playStep() }, 'Play');
+const stepSpeed = h('select', { 'aria-label': 'Speed', title: 'Speed' }, h('option', { value: '340', text: 'slow' }), h('option', { value: '170', text: 'steady', selected: true }), h('option', { value: '70', text: 'fast' }));
+const stepInfo = h('span', { class: 'stepinfo' });
+const stepText = h('span', { class: 'steptext', lang: 'ar', dir: 'rtl' });
+stepbar.append(h('button', { type: 'button', title: 'Start of the spread', 'aria-label': 'Start of the spread', onclick: () => { stopStep(); setStep(0); } }, '⏮'),
+  h('button', { type: 'button', title: 'One sign back (,)', 'aria-label': 'One sign back', onclick: () => { stopStep(); setStep((state.step ?? stepList.length) - 1); } }, '‹'),
+  stepPlay,
+  h('button', { type: 'button', title: 'One sign on (.)', 'aria-label': 'One sign on', onclick: () => { stopStep(); setStep((state.step ?? stepList.length) + 1); } }, '›'),
+  h('button', { type: 'button', title: 'Show every letter', onclick: () => { stopStep(); setStep(null); } }, 'All'),
+  stepSpeed, stepInfo, stepText);
+stepSpeed.onchange = () => { if (stepTimer) { stopStep(); playStep(); } };
+function syncStep() {
+  buildStep();
+  stepbar.hidden = !(state.letters && isLJS);
+  if (state.step != null) state.step = Math.max(0, Math.min(stepList.length, state.step));
+  const n = state.step, N2 = stepList.length;
+  if (!N2) { stepInfo.textContent = 'no deciphered signs on these pages'; stepText.textContent = ''; stepPlay.disabled = true; return; }
+  stepPlay.disabled = false;
+  const cur = n ? stepList[n - 1] : null;
+  stepInfo.textContent = n == null ? `${N2} signs on these pages` : cur ? `${cur.cell[0]} · sign ${n} of ${N2} · ${cur.cell[1]} → ${cur.cell[2]}` : `sign 0 of ${N2}`;
+  // the plaintext of the chain in hand, as far as it has been written
+  let text = '';
+  if (cur) for (let i = n - 1; i >= 0 && stepList[i].cell[0] === cur.cell[0] && text.length < 60; i--) text = stepList[i].cell[2] + text;
+  stepText.textContent = text;
+}
+function setStep(n) {
+  state.step = n == null ? null : Math.max(0, Math.min(stepList.length, n));
+  syncStep(); remark(); B.repaint();
+}
+function stopStep() { clearInterval(stepTimer); stepTimer = null; stepPlay.textContent = 'Play'; stepPlay.setAttribute('aria-pressed', 'false'); }
+function playStep() {
+  if (!stepList.length) return;
+  if (state.step == null || state.step >= stepList.length) setStep(0);
+  stepPlay.textContent = 'Pause'; stepPlay.setAttribute('aria-pressed', 'true');
+  stepTimer = setInterval(() => {
+    if (performance.now() < stepHold) return;                       // a leaf is turning
+    if (state.step < stepList.length) { setStep(state.step + 1); return; }
+    // the spread is written out: turn to the next one if it has deciphered signs, else stop
+    const c = B.current + 1;
+    const has = c2 => { const sp = spread(c2); return [sp.first, sp.second].some(pg => pg && D.dec?.pages?.[pg.id]?.lines); };
+    if (c <= N && has(c)) { stepHold = performance.now() + 1500; B.jump(c); } else stopStep();
+  }, +stepSpeed.value);
 }
 // Marks on the 3D book: chain boxes (and the letters when Decipher is on); a click on a box opens its text.
 async function toggleMarks(on = !state.marks) {
@@ -392,10 +465,14 @@ function paintPage(id) {
     }
   }
   if (cells) {
-    for (const row of D.signs[id] || []) {
-      const line = cells[row[0]]; if (!line) continue;
+    (D.signs[id] || []).forEach((row, r) => {
+      const line = cells[row[0]]; if (!line) return;
       row[3].forEach((b, k) => {
-        const cell = line[k]; if (!cell?.[2]) return;
+        const cell = line[k]; if (!cell?.[2] || !stepShown(id, r, k)) return;
+        if (stepNow(id, r, k)) {
+          ctx.fillStyle = 'rgba(255,196,60,.38)'; ctx.fillRect(b[0] * W - 3, b[1] * H - 3, (b[2] - b[0]) * W + 6, (b[3] - b[1]) * H + 6);
+          ctx.strokeStyle = 'rgba(190,110,0,.95)'; ctx.lineWidth = 3; ctx.strokeRect(b[0] * W - 3, b[1] * H - 3, (b[2] - b[0]) * W + 6, (b[3] - b[1]) * H + 6);
+        }
         const c = hue(cell[0]), cx = (b[0] + b[2]) / 2 * W, top = b[1] * H, size = Math.max(14, Math.min(30, (b[3] - b[1]) * H * .55));
         ctx.font = `600 ${size}px Amiri, "Noto Naskh Arabic", "Traditional Arabic", serif`;
         const tw = ctx.measureText(cell[2]).width + 6;
@@ -403,7 +480,7 @@ function paintPage(id) {
         ctx.fillStyle = cell[3] === 'doubtful' ? `hsla(${c},50%,30%,.55)` : `hsl(${c},75%,22%)`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
         ctx.fillText(cell[2], cx, top - 1); ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic';
       });
-    }
+    });
   }
   return cv;
 }
@@ -843,6 +920,7 @@ const keys = [
   isLJS && ['T', 'text of the open pages: plaintext, translation, key'],
   isLJS && ['S', 'show the segmented signs in the reader; click any sign for every snippet classified as the same sign'],
   isLJS && ['D', 'decipher: the key letter over every sign of a transcribed chain (reader and 3D pages)'],
+  isLJS && ['P', 'with Decipher on: play the decipherment, one sign at a time (, and . step back and on)'],
   isLJS && ['M', 'mark the cipher passages on the 3D pages; click a box to read it'],
   ['/', 'search' + (isLJS ? ' folios, chains, Arabic and English' : ' folios')],
   ['G', 'go to a folio' + (isLJS ? ', opening or chain' : ' or opening')],
@@ -888,6 +966,8 @@ addEventListener('keydown', e => {
     '/': () => openSearch(), g: () => openGoto(), G: () => openGoto(), c: () => toggleCompare(), C: () => toggleCompare(),
     l: () => toggleLeaf(), L: () => toggleLeaf(), f: () => flipLeaf(), F: () => flipLeaf(),
     b: () => toggleBookmark(), B: () => toggleBookmark(), '?': () => toggleHelp(),
+    ...(isLJS && state.letters ? { p: () => stepTimer ? stopStep() : playStep(), P: () => stepTimer ? stopStep() : playStep(),
+      '.': () => { stopStep(); setStep((state.step ?? stepList.length) + 1); }, ',': () => { stopStep(); setStep((state.step ?? stepList.length) - 1); } } : {}),
     ...(isLJS ? { t: () => showText(), T: () => showText(), s: () => toggleSigns(), S: () => toggleSigns(), d: () => toggleLetters(), D: () => toggleLetters(), m: () => toggleMarks(), M: () => toggleMarks() } : {}),
   }[k];
   if (act) { act(); e.preventDefault(); return; }
@@ -903,6 +983,7 @@ addEventListener('book-opening', e => {
   readerTitle.textContent = openingLabel(c);
   if (!compare.el.hidden && cmpA.c !== c) { cmpA.show(c); cmpA.title.textContent = openingLabel(c); }
   fillText(); syncStar(); writeHash();
+  if (state.letters) { const playing = !!stepTimer; if (state.step != null) state.step = playing ? 0 : null; syncStep(); B.repaint(); }
 });
 readerTitle.textContent = openingLabel(B.current);
 
