@@ -965,6 +965,15 @@
    "kind": "access",
    "what": "Spot-check of three pages of PR #1047 (blind pass pp.20-123, 161-178) against the Wellcome images, promised to the contributor on 30 Nov 2026 (decision by Daniel Bourdeau, 1 Dec 2026): not done; iiif.wellcomecollection.org was refused by the session's network proxy (Claude, AI agent, for Daniel Bourdeau). No sign compared; the check stays owed.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1047 (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): the Transcription doubts section asked on 1 Dec is in (1,404 doubt-marked signs by batch and kind, 22 '#', 22 '=?' run-on marks in D; sums re-added at review). The contributor's two commits copied onto main without his merge commit, the profile.json conflict resolved by keeping both sides (the result equals his merge's profile.json); transcription credit added for this pass. The twelve entries stay 'decoded, not read' (no reading_review); figures of record unchanged. The image spot-check promised on 30 Nov is still owed: iiif.wellcomecollection.org was again refused by the session's network proxy on 2 Dec 2026.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1003,6 +1012,13 @@
     "note": "catalogue 1252: Kohn's key set up as a sign table and applied, transcription of pp.7-10, 13-19 and parts of six later pages, decode, reading and translation in part, with Claude and other model sessions; issue #439",
     "date": "2026-11-11",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/439"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "pp.20-123 and 161-178: blind transcription in twelve batches with key_v2, decode, judges and shuffle controls, draft German reading and English translation, with Claude; PR #1047",
+    "date": "2026-11-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1047"
    },
    {
     "who": "bourdeau",
