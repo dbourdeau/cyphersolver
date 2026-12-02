@@ -215,6 +215,13 @@ reaches some hosts the earlier one did not and the reverse; each README has its 
   catalogue entries (2520, 2527, 2528, 2530, 2540-2543, 2553); every cipher leaf opened from 1659 on is
   deciphered between the lines. Not done: most 18th-century units of the 236, six enumerated series, 68 sheets made and not viewed, the
   "Chiffer 1670-1709" key volume (unit 260610).
+  Since then (Brice Dudout, PRs #1163 and #1167, merged into the leads 2 Dec 2026): unit 261380 (Buchwaldt, The Hague 1660)
+  inventoried images 1-315 (1-199 on reduced contact sheets only), 1 lead (3950); 262113 (Stöcken 1699-1700) seen beyond images
+  1-77 and 262199 (1702) at images 107, 459-497; 260783 (Ahlefeldt, Berlin 1699, from the `tkua_paging_4` queue) viewed; 262116
+  (1704), 262118 and 262119 (1705) viewed through TAMIS (25, 13 and 57 glossed views; the sieve missed at least 262119 image 244).
+  All but 261380 are deciphered between the lines (no rows), keys rebuilt in `dudout_tkua_copenhagen_2026-12/` and
+  `dudout_tkua_haye_2026-12/`. Not opened in these two folders: 262112 (first film; sampled in `tkua_paging_4`), 262115, 262117 (noted "deciphered between the
+  lines" in `tkua_paging_4`), 262120, 262123.
 - **Dutch round 2** (`dutch_2`): archieven.nl site search, about 80 terms; 8 leads, the Culemborg 1257 and Ewsum 595 leaf lists.
 - **Paused 11 Nov, unfinished, rows not merged:** `mnl_2` (MNL databases round 2; 5 draft rows in its `candidates.json`),
   `bellievre_2` (fr. 15894, 15897, 15898, 15890: fetch scripts only), `alvin_waller` (paging Waller letters on Alvin by image: scripts
