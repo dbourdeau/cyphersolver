@@ -799,6 +799,12 @@ PAGES = [
          blurb='Denmark&rsquo;s incognito envoy to the Emperor wrote to Frederik III and to the chancellor in a number cipher with signs for persons and places. A clerk of the time wrote the letters over the numbers on one page; with that alphabet Brice Dudout transcribed and decoded 27 letters on the secret talks for an alliance against Sweden. By the strict count 6,268 of 6,574 tokens are certain (95.3%), and 12 letters stay under 95% because many sign values rest on the sense or on a single attestation.',
          quote='&ldquo;multa fiunt et cogitantur quae non dicuntur&rdquo;',
          rights='Rigsarkivet, Copenhagen, TKUA Kejseren, Arkivalieronline unit 260651'),
+    dict(slug='courtin1657', footer_date='December 2026', label='Courtin to Charles X Gustav 1657', year='1657', y=1657.49, place='Paris &rarr; Charles X Gustav', st='solved', stt='key from the clear text, not validated',
+         author='Brice Dudout',
+         title='Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657: Duquesne&rsquo;s plan to burn the Danish fleet',
+         blurb='The Swedish resident in Paris passed on to the King of Sweden, in a French number cipher inside a clear letter, Abraham Duquesne&rsquo;s secret plan to arm warships and fireships in France and burn the Danish fleet in the Elbe or the Sound. Brice Dudout&rsquo;s agents rebuilt the key by hand from words the clear text calls for: 213 of 216 cipher words read by sense, 207 sure. The pre-registered test of the key on a held-out page failed, so the key is not validated; the Riksarkivet key R4201, once thought a candidate, is a different code.',
+         quote='&ldquo;d&rsquo;armer secretement en France quelques vaisseaux de guerre et quelques brulots pour aller surprendre la flotte du Danois&rdquo;',
+         rights='Riksarkivet, Stockholm, SE/RA/2105/I/A/11/14 (R0003500)'),
     dict(slug='desnoyers1659', label='Des Noyers to Boulliau 1659', year='1659', y=1659.95, place='Danzig &rarr; Paris', st='solved', stt='existing decipherment',
          author='Brice Dudout',
          title='Pierre Des Noyers to Isma&euml;l Boulliau, Danzig, December 1659',
@@ -3950,6 +3956,7 @@ IMAGES['ebers1664'] = ('ebers1664_lead.jpg', 'Image 138: code runs with the Germ
 IMAGES['lilienthal1665'] = ('lilienthal1665_lead.jpg', 'Image 45, left page, lines 1&ndash;12: code with the gloss between the lines', 'Riksarkivet, Stockholm, SE/RA/2113/2113.1/1/36/82, bildid R0000814_00045, via the Riksarkivet IIIF service')
 IMAGES['christianv1673'] = ('christianv1673_lead.jpg', 'Image 11: ten lines of the closing cipher block, three-digit groups, signs and Danish words in clear', 'Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Jens Juels gesandtskabsarkiv, Arkivalieronline unit 261588, image 11')
 IMAGES['sehested1657'] = ('sehested1657_lead.jpg', 'Image 132, right page, lines 1&ndash;10: the numbers with a clerk&rsquo;s letters written over them', 'Rigsarkivet, Copenhagen, TKUA, Kejseren, Relationer fra Christoffer Sehested 1657, Arkivalieronline unit 260651, image 132, via api.rigsarkivet.dk')
+IMAGES['courtin1657'] = None
 IMAGES['lee1813'] = ('lee1813_lead.jpg', 'Lee to Monroe, 6 February 1813, head of page 2: numerals with the clerk&rsquo;s pencilled key letters and words', 'US National Archives, RG 59, Despatches from US Consuls in Bordeaux, microfilm T164 roll 3, frame 0109 (NAID 211586337), via the National Archives Catalog')
 IMAGES['vibejuel1649'] = ('vibejuel1649_lead.jpg', 'Image 62, 11 January 1649: Vibe names the new alphabet and the old cipher, then writes in numbers', 'Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ordrer og breve 1648&ndash;55, Arkivalieronline unit 261583, image 62')
 IMAGES['vibejuel1651'] = ('vibejuel1651_lead.jpg', 'Image 78, N. 319: cipher numbers with the letters of the time written above some of them', 'Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ordrer og breve 1648&ndash;55, Arkivalieronline unit 261583, image 78')
