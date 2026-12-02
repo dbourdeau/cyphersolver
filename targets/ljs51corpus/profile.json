@@ -7097,6 +7097,35 @@
   },
   {
    "date": "2026-12-02",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "1r.2: tested whether the cipher's alphabet is used by another cipher of LJS 51. The reviewed sign crops were embedded with the corpus shapes network and compared with every sign of the other 205 ciphers: 641 shape matches, 33 with the same letter (5.1%, chance); best cipher 2 agreements of 4-6 matches. No shared alphabet.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "1r.2: classifier of the red glossing hand trained on 1,005 red letters with known values cut from 25 glossed pages of the manuscript (held-out pages 86% first choice). Control on the 40 known red letters of verse 1, cut from the decorrelation stretch: 33 of 40 first choice, 35 of 40 top three, 19 of 19 at confidence 0.5 or more.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2: the classifier and a side-by-side comparison with the reference letters give ش for the red letter of 5.1, so word 2 is شريف (or شريب), not ظريف. 5.5 is ح, ج or ع (عاد no longer firm). 4.12, 5.12, 6.8 and word 7 are not settled: too little red is left. Proposal: [.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير. Not deciphered.",
+   "result": "partial"
+   },
+   {
    "kind": "verification",
    "technique": [
     "key matching",

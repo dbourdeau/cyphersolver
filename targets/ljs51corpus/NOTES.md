@@ -590,6 +590,38 @@ Round log (H = hypothesis; names in plain transliteration):
 - R25 searches of the verse corpus (788,143 verses, unvocalised) and of the manuscript's own readings: H120 a verse with ada bil-matiyya: no (bil-matiyya once, other verse). H121 a verse ending ibn thair: no. H122 fata zarif is an attested collocation: once (fata zarifan), weak, not counted. H123 zarif occurs elsewhere in LJS 51: yes, in the rhymed piece arabic_0054_0077 line 133 (kull zarif ... tawqi sharif), counted. H124 42v.3 by the same sender shares words with the proposal: no. 1/5
 - R26 closing sign checks and agreement count: H125 4.13 is the t sign of 6.3 and 4.1 (stem on a looped base), not the m sign of 2.6 (stem with a hook): supported. H126 4.14 is the two-bar y sign of 4.4 and 6.5: supported. H127 the second blind reader (given the f. 1v reference hand) has the proposal's letter in its top three at the control rate (80%): 5 of 6 doubtful places (5.1, 5.4, 5.5, 5.12, 4.12; not 4.13): supported. H128 the first blind reader (no reference hand) agrees at those places: no (0 of 5). H129 4.12 can be fixed among f, m, k: no. 3/5
 
+Verse 2: two new routes (2 Dec 2026, evening). Verse 2 stays not deciphered; one letter is now settled.
+Route 1, the alphabet elsewhere in the manuscript (solve_1r2/alphamatch.py): negative.
+- The 76 reviewed sign crops of 1r.2 were embedded with the shapes network (shapes/cnn.pt) and each sign's mean
+  compared with every sign of the other 205 ciphers. Over all ciphers, 641 pairs matched in shape at cosine 0.6 and 33
+  of them stood for the same letter (5.1%, the chance level). The best ciphers agree on 2 letters out of 4 to 6 shape
+  matches (24v.6, 64r.3, 74r.3, 2r.4). No cipher shares this alphabet, so the unknown signs cannot be looked up.
+  Printed alphabets outside the manuscript were not compared.
+Route 2, the red reader's hand from the whole manuscript (redref.py, red1r2.py, redcnn.py, redens.py): worked.
+- The same red hand glosses 25 pages. 1,028 red letters over cipher signs were cut from the master scans, 1,005 of them
+  with a known letter from the readings (all 28 letters; ظ once, ث and ز five times each). The forms are constant
+  (sheet: output/ljs51/red_1r/redref_a.png).
+- A small network was trained on them with artificial fading. Held-out pages: first choice 86% (75% when faded).
+- The red letters of f. 1r were cut again from the decorrelation stretch (red pieces assigned to the nearest sign,
+  body and nearby dots kept; solve_1r2/red1r_cutouts.png). Control on the 40 known letters of verse 1, ensemble over ten
+  cut-out settings and five seeds: first choice 33 of 40, top three 35 of 40; 19 of 19 at confidence 0.5 or more,
+  10 of 13 between 0.3 and 0.5, 4 of 8 below 0.3. (The blind readers had 6 of 10.)
+- Verse 2, with the cut-outs set beside the reference letters (solve_1r2/verse2_red_vs_reference.png):
+  5.1 = ش (0.49 in the ensemble, 0.58 at the base setting; by eye a س body with dots above, the form of every ش in
+  the reference, and nothing like this hand's ظ, which is ط with a dot). So word 2 begins with ش: شريف, as first
+  proposed on 1 Dec, not ظريف (rounds 11, 15) and not لاريب.
+  5.4: ب 0.42, ف 0.17 (a flat stroke with a mark at its right end). شريف is kept as the common word; شريب (drinking
+  companion) is possible.
+  5.5: ح 0.35, ج 0.25, ع 0.17. This lowers عاد from firm to open among عاد, حاد and جاد; the sign is not the ع sign
+  of 4.2, and جاد بالـ is an attested idiom (round 12).
+  4.12: س 0.37, م 0.13, ص 0.12; by eye a slanted band, thicker at the upper right. With the blind readers (ك, م, ف)
+  the only letter on both lists is م (متي); not settled. 4.13: ن 0.23, which is ت with its dots faded as easily as ن.
+  6.8: ب 0.20, س 0.19 (البراري or السراري); not settled. 5.12: no call (fragments; ط 0.08). 7.1, 7.2 and the faint
+  sign: no usable red.
+  Agreeing with the earlier reading at 0.5 or more: 6.3 ت, 6.4 ل, 6.6 ا, 7.3 ا, 6.11 ر.
+- Proposal now: [.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير (was [.]تي ظريف عاد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير).
+- What is left cannot come from this image: 4.12, 5.12, 6.8 and word 7 have too little red left for any reader.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to

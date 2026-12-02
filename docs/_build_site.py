@@ -795,14 +795,7 @@ def build_library():
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
     s = re.sub(r'src="(book|tools|frontdoor|dropdown)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
     path.write_text(s, encoding='utf-8')
-    # the rooms page loads rooms.js, and the room's book (index.html in a frame) the assets above
-    rooms = path.parent / 'rooms.html'
-    if rooms.exists():
-        r = rooms.read_text(encoding='utf-8')
-        rv = hashlib.sha1(version.encode() + (path.parent / 'rooms.js').read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8]
-        r2 = re.sub(r'src="rooms\.js(?:\?v=[^"]*)?"', f'src="rooms.js?v={rv}"', r)
-        if r2 != r:
-            rooms.write_text(r2, encoding='utf-8')
+    # rooms.html only forwards to index.html?room=..., where Kraków and Cairo open full page: nothing to stamp
 
 # ---------------------------------------------------------------------------
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.

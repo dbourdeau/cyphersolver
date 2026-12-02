@@ -15,9 +15,12 @@ const style = document.createElement('style');
 style.textContent = `
   #homeBtn { display:block; margin:0 0 2px; padding:0; border:0; background:none; color:var(--accent); font-size:11.5px; letter-spacing:.14em;
     text-transform:uppercase; cursor:pointer; } #homeBtn:hover { background:none; text-decoration:underline; }
-  #frontdoor { position:fixed; inset:0; z-index:40; display:grid; place-items:center; padding:18px; background:rgba(12,9,6,.62);
-    -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); }
+  #frontdoor { position:fixed; inset:0; z-index:40; display:grid; place-items:center; padding:18px; background:rgba(12,9,6,.78); }
   #frontdoor[hidden] { display:none; }
+  #frontdoor.opening { cursor:progress; }
+  #frontdoor.opening .fd { opacity:.25; pointer-events:none; transition:opacity .3s ease; }
+  #frontdoor .opening-note { position:fixed; inset:0; display:none; place-items:center; color:#cbbf9f; font-size:16px; letter-spacing:.04em; pointer-events:none; }
+  #frontdoor.opening .opening-note { display:grid; }
   #frontdoor .fd { width:min(60rem, 100%); max-height:100%; overflow:auto; overscroll-behavior:contain; padding:22px 26px 20px;
     background:var(--panel-solid); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); }
   #frontdoor h2 { margin:0; font-size:30px; font-weight:600; letter-spacing:.01em; }
@@ -39,18 +42,19 @@ style.textContent = `
 `;
 document.head.append(style);
 
+const HERE = ['mogila', 'sultanhasan'].includes(params.get('room')) ? params.get('room') : '';
 const ROOMS = [
-  { name: 'Damascus · the Ẓāhirīya Library', when: 'as it stood about 1900', note: 'The room around the table: glazed cases, a prayer niche, the lent books nearest the table.', here: true },
-  { name: 'Kraków · the Mogiła abbey library', when: 'a Gothic library, from a 3D scan', note: 'A long vaulted room; the books stand on its low case.', href: 'rooms.html' },
-  { name: 'Cairo · the Sultan Hasan complex', when: 'fourteenth century', note: 'The great court and its iwans, to walk through.', href: 'rooms.html?room=sultanhasan' },
-];
+  { name: 'Damascus · the Ẓāhirīya Library', when: 'as it stood about 1900', note: 'The room around the table: glazed cases, a prayer niche, the lent books nearest the table.', room: '' },
+  { name: 'Kraków · the Mogiła abbey library', when: 'a Gothic library, from a 3D scan', note: 'A long vaulted room; the books stand on its low case.', room: 'mogila' },
+  { name: 'Cairo · the Sultan Hasan complex', when: 'fourteenth century', note: 'The great court and its iwans, to walk through.', room: 'sultanhasan' },
+].map(r => ({ ...r, here: r.room === HERE, href: r.room ? `index.html?room=${r.room}` : 'index.html' }));
 
 let box = null;
 async function build() {
   const [shelf, stacks, aligned, tours] = await Promise.all([get('books/index.json'), get('books/writeups.json'), get('books/align/index.json'), get('tours.json')]);
   const byId = new Map([...stacks, ...shelf].map(b => [b.id, b]));
   const hasDecipher = b => aligned.includes(b.slug || b.id);
-  const url = id => { const u = new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href); u.searchParams.set('view', 'book'); return u.href; };
+  const url = id => { const u = new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href); if (HERE) u.searchParams.set('room', HERE); u.searchParams.set('view', 'book'); return u.href; };
   const card = b => `<a class="card" href="${esc(url(b.id))}"><span class="spine" style="--c:${esc(b.spine?.color || '#6a4a2c')}"></span><span>
       <b>${esc(b.shortTitle || b.title)}</b><small>${esc([b.date, b.place].filter(Boolean).join(' · '))}</small>
       <small>${esc(b.outcome || '')}</small>${hasDecipher(b) ? '<span class="tag">Decipher at the table</span>' : ''}</span></a>`;
@@ -75,8 +79,10 @@ async function build() {
       <button type="button" data-do="toursBtn">Take a guided tour</button>
       <a class="card" style="padding:8px 14px" href="../writeups.html">All write-ups</a></div>
     <p class="foot">The rooms are reconstructions; the Ẓāhirīya and Sultan Hasan are places of burial and prayer. Images are credited on each book.</p>
-  </div>`;
+  </div><div class="opening-note" aria-live="polite">Opening…</div>`;
   box.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');   // a book or a room: say it is coming, at once
+    if (a && e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) { box.classList.add('opening'); return; }
     const d = e.target.closest('[data-do]');
     if (d) { close(); const b = document.getElementById(d.dataset.do); if (b && !b.hidden) b.click(); return; }
     if (e.target.closest('[data-close]') || e.target === box) close();
@@ -87,6 +93,7 @@ async function build() {
 let opener = null;
 async function open() {
   if (!box) await build();
+  box.classList.remove('opening');
   opener = document.activeElement;
   box.hidden = false; box.querySelector('.go')?.focus({ preventScroll: true }); box.querySelector('.fd').scrollTop = 0;
 }
@@ -98,5 +105,6 @@ if (h1 && !params.has('embed')) {
   const b = document.createElement('button'); b.id = 'homeBtn'; b.type = 'button'; b.textContent = 'The Library'; b.title = 'The front door: rooms, books to begin with, the catalogue';
   b.onclick = open; h1.parentElement.before(b);
 }
+addEventListener('pageshow', e => { if (e.persisted) box?.classList.remove('opening'); });
 if (!direct) open();
 else if (!params.has('embed')) { try { localStorage.setItem(LAST, JSON.stringify({ id: bookId || 'ljs51', t: Date.now() })); } catch { /* no storage */ } }
