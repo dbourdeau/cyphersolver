@@ -94,12 +94,17 @@ export function edgeFinish(material, { half = .5, axis = 1, lines = 900, ao = .3
 
 // paper: a faint fibre in the surface and a little variation in its sheen
 export function paperFinish(material, { scale = 260, bump = .35 } = {}) {
-  chain(material, `paper-${scale}-${bump}`, (shader, m) => {
+  chain(material, `paper2-${scale}-${bump}`, (shader, m) => {
     varyings(shader, m);
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
         float lfP = lfNoise(lfWorld * ${scale.toFixed(1)} * vec3(1., 1., 3.2));
         roughnessFactor = clamp(roughnessFactor * (.9 + .16 * lfP), .3, 1.);`)
+      .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
+        // thin paper lets light through: a face turned away from the sun glows faintly with it (a lifted leaf)
+        #if NUM_DIR_LIGHTS > 0
+          reflectedLight.directDiffuse += diffuseColor.rgb * directionalLights[0].color * max(0., -dot(normal, directionalLights[0].direction)) * .16;
+        #endif`)
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
         {
           float lfFar = 1. - smoothstep(1.2, 3.5, length(vViewPosition));

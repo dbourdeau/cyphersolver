@@ -163,7 +163,11 @@ const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.
 let roomBuffer, displayScene, displayCamera;
 let roomReady = Promise.resolve();
 const roomOffset = new THREE.Vector3();
-if (!EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_float')) {
+// The room's air and lens (atmosphere.js): shade, sunlight through the windows, glow, depth of field, grain. It
+// draws the scene into its own half-float buffer, so the glass's linear blending below is kept.
+const atmos = (!EMBED || MOGILA) && !DESK ? (await import('./atmosphere.js')).createAtmosphere({ renderer, scene, camera }) : null;
+if (atmos && MOGILA) atmos.set('bakedTone', 1);   // the photographed scan keeps the light it was photographed in
+if (!atmos && !EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_float')) {
   const gl = renderer.getContext();
   const samples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
   roomBuffer = new THREE.WebGLRenderTarget(1, 1, {
@@ -229,6 +233,23 @@ if (MOGILA) {
   const { furnishLibrary, libraryOffset } = await import('./library.js');
   roomOffset.copy(libraryOffset);
   roomReady = furnishLibrary(scene, renderer, maxAniso);
+}
+// Coming in and going out (stage.js): the first visit to a room this session flies in to the table out of the dark;
+// the panels step back while the reader is still; leaving goes down into the dark.
+const stage = (!EMBED || MOGILA) && !DESK ? await import('./stage.js') : null;
+const introPlan = stage?.planIntro({ room: SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : 'zahiriyya' });
+if (stage) { stage.quietUI(); stage.fadeLinks(); }
+// the room's sound (sound.js): its air, what comes in from outside, footsteps, pages; the Sound button and N
+const soundMod = stage ? await import('./sound.js') : null;
+soundMod?.sound.setRoom(SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : 'zahiriyya');
+{
+  const b = document.getElementById('soundBtn');
+  if (b && soundMod) {
+    const show = () => b.setAttribute('aria-pressed', String(soundMod.sound.on));
+    b.hidden = false; show();
+    b.onclick = () => { soundMod.sound.toggle(); show(); };
+    addEventListener('keydown', e => { if (e.key.toLowerCase() === 'n' && !e.ctrlKey && !e.metaKey && !e.altKey && !/input|textarea|select/i.test(e.target.tagName) && !e.target.isContentEditable) { soundMod.sound.toggle(); show(); } });
+  }
 }
 const root = new THREE.Group(); scene.add(root);
 root.scale.setScalar(S);
@@ -531,7 +552,7 @@ const pageMat = side => {
   FINISH?.paperFinish(m);
   return m;
 };
-const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1);
+const XS = new Float32Array(NU + 1), YS = new Float32Array(NU + 1), XS2 = new Float32Array(NU + 1), YS2 = new Float32Array(NU + 1);
 // Each visible sheet has a narrow fore-edge and head/tail, even where the
 // simplified pile stops. Join resting rows along the fan, and carry only
 // the thickness of the individual sheet when it lifts.
@@ -618,13 +639,23 @@ function shapePaper(L) {
     const x = 1-uv[2*v];
     return resting * (x*x*(3-2*x) + L.wave[v]) + airborne * L.wave[v];
   }
+  // In the air a leaf does not turn as a stiff cylinder: one corner leads. A second profile a little further on is
+  // blended in towards the tail, so the sheet twists as it goes over and the leading corner curls first.
+  const lead = flight > .01 ? .11 * flight * (L.dir || 1) : 0;
+  if (lead) leafProfile(L.i, Math.max(0, Math.min(1, L.t + lead)), 0.75 * Math.sin(Math.PI * L.t) * L.dir * 1.35, XS2, YS2);
   for (let v = 0; v < uv.length / 2; v++) {
     const column = (1 - uv[2*v]) * NU;
     const i = Math.min(NU - 1, Math.floor(column)), f = column - i;
     const dx=XS[i+1]-XS[i], dy=YS[i+1]-YS[i];
     const height=ripple(v)/Math.hypot(dx,dy);
-    p[3*v] = XS[i] + f*dx + height*dy;
-    p[3*v+1] = YS[i] + f*dy - height*dx;
+    let x = XS[i] + f*dx + height*dy, y = YS[i] + f*dy - height*dx;
+    if (lead) {
+      const ex=XS2[i+1]-XS2[i], ey=YS2[i+1]-YS2[i], h2=ripple(v)/Math.hypot(ex,ey);
+      const w = (1 - uv[2*v+1]) ** 1.6 * (1 - uv[2*v]) ** .5;   // the corner nearest the reader leads, as a hand turns it; the spine follows
+      x += (XS2[i] + f*ex + h2*ey - x) * w; y += (YS2[i] + f*ey - h2*ex - y) * w;
+    }
+    p[3*v] = x;
+    p[3*v+1] = y;
     p[3*v+2] = (.5 - uv[2*v+1]) * H;
   }
   const upward = L.t < .5 ? 1 : -1;
@@ -1045,19 +1076,29 @@ function reshapeAll() {
 
 const ease = x => x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
 function turn(L, to) {
+  const wasClosed = turnedCount() === 0;
+  soundMod?.sound.page(L.board ? .55 : 1);
   foldAll();
   L.dir = to > L.t ? 1 : -1;
   turnDirection = L.dir;
   const duration = L.board ? 1150 : 950;
   L.anim = { from: L.t, to, start: performance.now(), dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
   refreshPending = true;
+  // the first time the book is opened at the table, the reader leans in a little
+  if (!openedOnce && !wide && !referenceView && to > L.anim.from && wasClosed && !fly?.active) {
+    openedOnce = true;
+    const d = camera.position.clone().sub(controls.target);
+    if (d.length() > 2 * S) camGlide = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(),
+      p1: controls.target.clone().add(d.multiplyScalar(.86)), q1: controls.target.clone() };
+  }
 }
+let openedOnce = false;
 function turnAdjacent(to) {
   if (drag) return;
   const L = to === 1 ? leaves.find(L => goal(L) === 0) : leaves.findLast(L => goal(L) === 1);
   if (L) turn(L, to);
 }
-function letterGo(n, animate = true) { letter.setStep(n, animate); updateUI(); redraw = true; }
+function letterGo(n, animate = true) { if (animate) soundMod?.sound.page(.7); letter.setStep(n, animate); updateUI(); redraw = true; }
 function forward() { if (letter) return letterGo(letter.step + 1); clearInterval(jumpTimer); turnAdjacent(1); }
 function backward() { if (letter) return letterGo(letter.step - 1); clearInterval(jumpTimer); turnAdjacent(0); }
 function setOpening(c) {
@@ -1163,7 +1204,7 @@ const keepParams = u => {
   return u;
 };
 // in a room's frame the book is swapped in place, so the room page keeps one history entry per book (rooms.js pushes it)
-const goBook = href => EMBED ? location.replace(href) : location.assign(href);
+const goBook = href => { const go = () => EMBED ? location.replace(href) : location.assign(href); stage ? stage.leave(go) : go(); };
 const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.html?book=${id}`, location.href)).href;
 {
   const here = $(VOY ? 'pickVoynich' : BOOK === 'ljs51' ? 'pickLjs51' : '');
@@ -1401,6 +1442,7 @@ function resize() {
   const { w, h } = size();
   camera.aspect = w / h; renderer.setSize(w, h, false); if (!(wide && referenceView === 'figure5')) applyPanelShift(); camera.updateProjectionMatrix();
   if (roomBuffer) roomBuffer.setSize(renderer.domElement.width, renderer.domElement.height);
+  atmos?.resize(renderer.domElement.width, renderer.domElement.height, renderScale);
   renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
   if (w / h < 1) HOME.pos.set(0, 3.4, 2.3); else HOME.pos.set(0, 2.5, 1.75);
   if (MOGILA && camera.aspect < .67) HOME.pos.multiplyScalar(.67 / camera.aspect);
@@ -1408,7 +1450,7 @@ function resize() {
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { THREE, scene, camera, controls, roomReady, get letter() { return letter; }, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; }, redraw: () => { redraw = true; } };   // for inspection from the console
+window.__b = { THREE, scene, camera, atmos, controls, roomReady, get letter() { return letter; }, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; }, redraw: () => { redraw = true; } };   // for inspection from the console
 
 // ---- English overlay -------------------------------------------------------------------------
 const translationToggle = $('translation-toggle');
@@ -1707,6 +1749,41 @@ Promise.resolve(roomReady).then(() => {
   if (d.lamp > .5) { sun.color.set(0xffc27a); sun.intensity = 1.1 * d.lamp; }   // at night the lamplight shades the book
   renderer.shadowMap.needsUpdate = true; redraw = true;
 }).catch(() => {});
+// The Ẓāhirīya's daylight (atmosphere.js): the sun stands high over Damascus and comes in through the south
+// windows, a little from the east; its shafts cross the air to the floor, and the glazing looks out on the sky and
+// the street. The book's own sun is turned to come from the same side, so its shadow falls the same way.
+if (atmos && !MOGILA && !DESK) Promise.resolve(roomReady).then(async () => {
+  const { dressWindows } = await import('./atmosphere.js');
+  const south = new THREE.Vector3(-.85, 0, .52), east = new THREE.Vector3(-.52, 0, -.85);
+  const dir = south.multiplyScalar(.75).addScaledVector(east, .25).add(new THREE.Vector3(0, -.62, 0)).normalize();
+  atmos.setWindows(atmos.findWindows(scene, new THREE.Vector3(0, 5, 0)));
+  atmos.setSun(dir, new THREE.Color(1, .9, .74), 1);
+  dressWindows(scene, { sunDir: dir });
+  const reach = sun.position.length();
+  sun.position.copy(dir).multiplyScalar(-reach);
+  renderer.shadowMap.needsUpdate = true; redraw = true;
+}).catch(error => console.warn('daylight', error));
+// footsteps while the visitor walks (fly mode, the flight in); softer over the rugs near the table
+if (soundMod) { const w = soundMod.walker(camera); tickers.push(now => (fly?.active || document.body.classList.contains('intro')) ? w(now) : false); }
+// Each room lit as its place: Kraków's grey northern daylight (the candle on the table does the rest); Damascus's
+// high hard sun is set with its windows above; Cairo lights itself for the hour.
+if (stage && MOGILA && !SULTANHASAN) {
+  sun.color.set(0xdfe6ef); sun.intensity = 1.35; sky.color.set(0xd6dde6); sky.groundColor.set(0x2b2520); sky.intensity = .95; fill.intensity = .45;
+  atmos?.set('vignette', .26);
+}
+// The reader's things beside the book and the light it is read by (props.js); a candle in Kraków.
+if (stage) Promise.resolve(roomReady).then(async () => {
+  const { addProps, addReadingLight, addRelief } = await import('./props.js');
+  if (!MOGILA) setTimeout(() => { addRelief(scene, { skip: new Set([root]) }); redraw = true; }, 1500);   // the room's surfaces catch the light
+  const room = SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : 'zahiriyya';
+  const night = (scene.userData.daylight?.lamp || 0) > .5;
+  addReadingLight(scene, { strength: (room === 'mogila' ? .7 : room === 'sultanhasan' ? .8 : .55) * (night ? 1.8 : 1), scale: Math.max(1, S) });
+  if (!LETTER) {
+    const p = addProps({ scene, room, bookHalfWidth: WB * S, finish: FINISH, rtl: !LTR });
+    if (p.flicker) tickers.push(p.flicker);
+  }
+  renderer.shadowMap.needsUpdate = true; redraw = true;
+}).catch(error => console.warn('props', error));
 // the Sultan Hasan model has no bookcase (nothing documents the complex's library): its lent books lie flat on a
 // second reading table (sultanhasan/scene.js), with no label or sign
 if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
@@ -1856,6 +1933,11 @@ function frame(now) {
     slowFrames = raw > 34 ? slowFrames + 1 : Math.max(0, slowFrames - 2);
     if (slowFrames > 45) { renderScale = Math.max(1, renderScale - .2); slowFrames = 0; renderer.setPixelRatio(pixelRatio()); resize(); }
   }
+  // at the screen's own resolution and still slow: the air and lens step down too (atmosphere.js goLite)
+  else if (drewLast && atmos && !atmos.lite && QUALITY !== 'high' && !EMBED) {
+    slowFrames = raw > 40 ? slowFrames + 1 : Math.max(0, slowFrames - 2);
+    if (slowFrames > 90) { atmos.goLite(); slowFrames = 0; }
+  }
   for (const L of foldLeaves) {
     const F = L.fx;
     if (F.u !== F.target) { F.u += Math.sign(F.target - F.u) * Math.min(Math.abs(F.target - F.u), dt / (.9 + .45 * F.depth)); dirty = true; if (F.u === F.target) refreshPending = true; }
@@ -1917,6 +1999,10 @@ function frame(now) {
   drewLast = redraw || !EMBED;
   if (EMBED && !redraw) return;
   redraw = false;
+  if (atmos) {
+    atmos.setFocus(camera.position.distanceTo(controls.target), wide || fly?.active ? 0 : 1);   // reading: the room behind softens
+    atmos.render(); return;
+  }
   renderer.setRenderTarget(roomBuffer || null);
   renderer.render(scene, camera);
   if (roomBuffer) {
@@ -1931,7 +2017,7 @@ setTimeout(() => { pageShown = true; liftVeil(); }, 15000);   // a page picture 
 const shadersDone = () => { if (shadersReady) return; shadersReady = true; redraw = true; liftVeil(); };
 {
   const previousTarget = renderer.getRenderTarget();
-  renderer.setRenderTarget(roomBuffer || null);   // the target the frames draw into decides the shader variants
+  renderer.setRenderTarget(atmos?.target || roomBuffer || null);   // the target the frames draw into decides the shader variants
   renderer.compileAsync(scene, camera).then(shadersDone, shadersDone);
   renderer.setRenderTarget(previousTarget);
 }
@@ -1945,9 +2031,21 @@ Promise.all([Promise.resolve(roomReady), compiledOnce]).then(() => {
   setTimeout(resume, 8000);
   const previousTarget = renderer.getRenderTarget();
   try {
-    renderer.setRenderTarget(roomBuffer || null);
+    renderer.setRenderTarget(atmos?.target || roomBuffer || null);
     renderer.compileAsync(scene, camera).then(resume, resume);
   } catch (error) { console.warn('room shaders: compiled on first draw', error); resume(); }
   finally { renderer.setRenderTarget(previousTarget); }
 }).catch(() => {});
 requestAnimationFrame(frame);
+// the flight in, once the room is drawn, the first page has its picture and the front door (if any) is closed
+if (introPlan) (async () => {
+  await Promise.resolve(roomReady).catch(() => {});
+  if (!window.__libraryTableReady) await new Promise(r => document.addEventListener('library-table-ready', r, { once: true }));
+  await new Promise(r => setTimeout(r, 300));
+  const door = document.getElementById('frontdoor');
+  if (door && !door.hidden) await new Promise(r => { const mo = new MutationObserver(() => { if (door.hidden || !door.isConnected) { mo.disconnect(); r(); } }); mo.observe(door, { attributes: true }); mo.observe(document.body, { childList: true }); });
+  const ray = new THREE.Raycaster();
+  const raycast = (o, d) => { ray.set(o, d); ray.far = 60; const hit = ray.intersectObjects(scene.children.filter(c => c !== root && !c.isLight), true).find(h => h.object.visible && !h.object.isPoints);
+    return hit ? hit.distance : 60; };
+  stage.playIntro(introPlan, { THREE, camera, controls, raycast, tickers, redraw: () => { redraw = true; } });
+})();
