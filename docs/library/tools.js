@@ -75,7 +75,8 @@ const ready = () => D.ok ??= Promise.all(['chains.json', 'signs.json', 'translat
 // a sign's shape across the book (../ljs51-signs/shapes.html), from shape_of.json: [shape id, ciphers]
 const shapeLink = (chain, lab) => { const sh = D.shapeOf?.[chain + '/' + lab];
   return sh ? h('a', { href: `../ljs51-signs/shapes.html#shape-${sh[0]}`, target: '_blank', title: `the same shape in ${sh[1]} ciphers`, style: 'color:var(--accent)', text: `${sh[0]} · ${sh[1]}` })
-    : h('span', { class: 'muted', text: 'own' }); };
+    : Object.keys(D.shapeOf || {}).some(k => k.startsWith(chain + '/')) ? h('span', { class: 'muted', text: 'own' })
+    : h('span', { class: 'muted', text: 'not grouped', title: 'this cipher was added after the shape grouping' }); };
 // a sign's place in its page's glyph sprite: signs counted line by line in signs.json order
 function tileOf(id, r, k) { const rows = D.signs?.[id] || []; let i = 0; for (let j = 0; j < r; j++) i += rows[j][3].length; return i + k; }
 function glyphStyle(id, i, px = 44) {
