@@ -103,7 +103,7 @@ what was counted: the two ṣād trees and the damaged lām (#49) discussed abov
 have lost its dot) and 3/5 under a nūn gloss (#69), which need a second look at the manuscript.
 Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by its branches, which there agree with the compiler&rsquo;s plaintext.
 The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
-             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from the compiler&rsquo;s plaintext
+             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from {'the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the compiler&rsquo;s plaintext'}
 ({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
 <a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.
 The last column gives the sign&rsquo;s shape across the whole book: the same drawn shape in other ciphers, whatever letter it stands for there

@@ -142,7 +142,8 @@ more. The cipher corrects the 20r.8 record: ترميها (not توهمها), ي�
 - 46v.11 (33 signs) + 13r.1 (44 signs): one cipher in one key, split across a displaced leaf; plaintext 13r l.5-7
   (قلت لنفسي حين مالت الى وزاره الشام وفعل / الاثام اين الحجى ...). Codicology check owed (13r follows 12v in the binding).
 - 49r.1 (42 signs, new record): answered by the last 12 words of the 49r l.6-7 verses; 'فلم تنحل الا بعد تعب كثير' is its.
-- 12v.8 and 12v.11 LOSE their 13r candidates (13r l.5-8 answer 46v.11+13r.1): now unanswered.
+- 12v.8 and 12v.11 LOSE their 13r candidates (13r l.5-8 answer 46v.11+13r.1): now unanswered. Read 1 Dec 2026 from an
+  external text (section "12v.8 and 12v.11 read" below).
 - 30v.7 (81 signs, 20 groups): still unanswered after reading ff. 30r-31v and a group-length search over all 1,034
   passages (best 9/20 lengths wrong). Next: rebuild 30r.4's key and test it here.
 - 1r.2: plaintext lost (page damage). Superseded 1 Dec 2026: verse 1 of two read from the red gloss and the sign shapes, see "1r.2: verse 1 read" below.
@@ -180,7 +181,8 @@ leaf and in Ṣafadī (editors' note p. 309). Penn/Christie's/Schoenberg descrip
 
 Counts at the write-up (`texts/stats.json`, from `chains_all.json` and `keys_eye/` as copied at the final build): 207
 ciphers (211 chain records, less the two merges and the two ciphers with pages of their own), 15,203 signs in the current count. The
-compiler answers 200 in full (14,832 signs, 97.6%), 3 in part, 4 not at all. Sign counts come from the key files where
+compiler answers 200 in full (14,832 signs, 97.6%), 3 in part, 4 not at all. Update 1 Dec 2026: 12v.8 and 12v.11 read from an
+external text, so 202 read in full (14,907 of 15,204 signs, 98.0%), 3 in part, 2 not at all. Sign counts come from the key files where
 a chain is keyed (most record totals were segmenter counts), and 30v.7 is the recheck's 81. A chain that the record
 called answered in part but whose by-eye key aligns at least 95% of its signs with the plaintext and leaves no explicitly unresolved position is counted as answered
 in full (2r.4, 4v.8, 7r.5, 7v.12, 10v.1, 11r.10, 12r.8). The decryption files follow the plaintext as enciphered (from
@@ -191,10 +193,23 @@ seven ciphers stay open, each blocked from outside (below). The 30v.7 test with 
 
 Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 13,838 aligned occurrences of 197 letter keys. All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores. Reproduce with `python targets/ljs51corpus/validate_batches.py`.
 
+## 12v.8 and 12v.11 read from an external text (1 Dec 2026; `solve_12v/REPORT.md`)
+
+The two verses "each in a different pen" that al-ʿAlāʾī "solved and wrote nothing on" (12v l.4-7) are a two-verse
+epigram (ṭawīl) of ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/853), found by isomorph search of the classical
+Arabic poetry corpus (`lang` ar-classical-poetry; text and attribution from aldiwan.net via the Ashaar dataset, whose record
+links poetry.dctabudhabi.ae poem 53826 (did not resolve); not checked against a printed edition):
+تكلفني إذلال نفسي لعزها / وهان عليها أن أهان لتكرما — تقول سل المعروف يحيى بن أكثم / فقلت سليه ربَّ يحيى بن أكثما.
+12v.8 = verse 1: 41 signs = 41 letters, 9 groups = 9 words, one key for 40 of 41 signs (S15 is alif once, lam once).
+12v.11 = verse 2 up to رب: 34 signs = 34 letters, 9 groups = 9 words, one key (S1 writes ت and ث; ي has two signs);
+the repeated name at the end of the verse is not enciphered. The re-read on the master found a 34th sign of 12v.11 at
+the gutter end of l.12 (greyer ink, the form of S1, the ث of أكثم). Control: the 46v.11+13r.1 cipher planted in the
+corpus came out at 12 violations against 46 for the next position; 12v.11 came out at 5 against 11. The f. 13r verses
+were tested first and do not fit. Outcome method for these two: key recovered based on plaintext from external
+sources. Catalogue 3939 and 3940 are taken out.
+
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 12v.8 (catalogue 3939; f. 12v l.8-10, 41 signs) - blocker: too-short; single-use alphabet, no plaintext ("he solved it and wrote nothing on it"); its 13r candidate belongs to 46v.11+13r.1
-- 12v.11 (catalogue 3940; f. 12v l.11-13, 33 signs) - blocker: too-short; its own pen, no plaintext, same situation as 12v.8
 - 30v.7 (catalogue 3943; f. 30v l.7-13, 81 signs) - blocker: too-short; single-use alphabet, no plaintext anywhere in the book (group-length search over all 1,034 passages: closest window differs in 9 of 20 lengths)
 - 3v.12 (catalogue 3941; ff. 3v-4r, 42 signs) - blocker: no-key-material; the written verses do not take the signs as a simple substitution (best 25 of 42, chance level), single-use alphabet
 - 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
@@ -208,6 +223,7 @@ Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effo
 - [x] key-rebuild: 199 tables in keys.tsv, including the taṣḥīfī classes and the tree rule. The sign-alphabet keys come from the compiler's plaintext and await independent confirmation. 21 sign alphabets have 1,291 agreements in 1,296 red-letter comparisons. The test of 3v.12 as a simple substitution gave a chance-level fit.
 - [x] retry (1r.2, 1 Dec 2026): siblings (42v.3 uses the same sign set with another key: 4 of 54 letters agree), known texts (the casebook plaintexts, five Mamluk corpora, 788,143 verses, OpenITI 700-900 AH: not a known text), key rebuild from the red gloss (verse 1 read), then verse 2 retried with that key, shape matching, a dictionary search and a metre search: no line that scans
 - [x] retry: the unanswered chains rechecked on the masters (recheck_unanswered.jsonl, chains_missed.jsonl): 46v.11, 48r.8 and 49r.1 answered, 12v.8/12v.11 lost their candidates
+- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); to run next on 30v.7, 3v.12 and 98v.10
 
 ## Transcription doubts
 - 105v.6 heading mark - read: unresolved; checked: image, decode. The verse runs left to right. Its signs restore كم قد حللت من الالغاز معجمة at the damaged opening of the clear copy. The isolated pointed mark on the heading line could be a heading device or a prefix before كم. All 129 signs from line 6 onward align with the verse; the heading mark has no established value.
@@ -279,7 +295,8 @@ sign (a bar on three legs, both ra): merged in sign_relabels.json ('merges'), so
 record (docs/ljs51-keys/records/24r.7.json) was merged by hand, as build_visual_keys.py reads keys_eye, which keeps the
 transcription as made. Kept apart: 58r.11 S9 (a T on one stem with curled ends) and S21 (a bar on three legs) are two
 forms, both ba'; 59r.2 S3 (ha') and S9 (fa') look alike, two rings, but the plaintext gives them different letters, so
-merging them would claim a sign for two letters (open); 12v.11 S11 (a teardrop) and S13 (a round ring), unlettered.
+merging them would claim a sign for two letters (open); 12v.11 S11 (a teardrop) and S13 (a round ring), unlettered
+at the time; since 1 Dec 2026 both are ya' (solve_12v/REPORT.md), two signs for one letter, kept apart.
 Every key surface now shows each sign's shape across the book: the key table of each cipher page
 (tools/ljs51_key_tables.py, last column), the sign list, the 3D book's key drawer and sign panel, and the visual keys,
 all from docs/ljs51-signs/shape_of.json (written by shapes/page.py; rerun tools/ljs51_key_tables.py after page.py, since

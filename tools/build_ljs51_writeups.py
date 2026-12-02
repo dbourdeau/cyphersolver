@@ -28,8 +28,19 @@ UNALIGNED_PLAINTEXT = {"3v.12", "98v.10"}
 # HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
 PARTIAL_READ = {"1r.2": (40, 76)}
 LANDED = {"1r.2": "1 Dec 2026"}             # a reading that landed after the pages of 29 Nov
-CATALOGUE = {"1r.2": 3938, "12v.8": 3939, "12v.11": 3940,
-             "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
+CATALOGUE = {"1r.2": 3938, "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
+# No plaintext in the volume; the clear text was found outside it (targets/ljs51corpus/solve_12v/REPORT.md, 1 Dec 2026).
+# Catalogue 3939 and 3940 were taken out when they were read.
+EXTERNAL = {
+    "12v.8": "The manuscript gives no plaintext: the solver “solved it and wrote nothing on it”. The project found the clear text "
+             "outside the volume, the first verse of a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853): "
+             "it is the line before the 12v.11 verse in a pattern search of a corpus of classical Arabic verse, and its word "
+             "lengths equal the cipher’s nine groups. "
+             "One key fits 40 of the 41 signs.",
+    "12v.11": "The manuscript gives no plaintext. The project found the clear text outside the volume, the second verse of the "
+              "epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
+              "corpus. One key fits all 34 signs (one sign serves for both ت and ث); the cipher stops before the closing repeat of the name Yaḥyā ibn Aktham.",
+}
 DATE = "29 Nov 2026"
 MANUSCRIPT_DATE = "text c. 1330–1361; copy 15th c."
 WRITINGS = DOCS / "ljs51-cipher-images"
@@ -217,7 +228,7 @@ def manuscript_crops(slug, location, images):
     return "\n".join(figures)
 
 
-def translation_html(record, confirmed, context=None):
+def translation_html(record, confirmed, external=False, context=None):
     if record is None:
         return ""
     english, notes, filename = record
@@ -225,7 +236,9 @@ def translation_html(record, confirmed, context=None):
     text = "".join(f"<p>{escape(p)}</p>" for p in paragraphs if p)
     given = context
     heading = "English translation" if confirmed else "English translation of the candidate plaintext"
-    context = ("This translation follows the manuscript’s clear copy as recorded in the corpus translation files. "
+    context = ("This translation follows the verse as found in the poetry corpus (aldiwan.net via the Ashaar dataset); "
+               "the manuscript has no clear copy. The Arabic above follows the sign alignment." if external else
+               "This translation follows the manuscript’s clear copy as recorded in the corpus translation files. "
                "Where it differs, the Arabic above follows the sign alignment.")
     if not confirmed:
         context = "The clear passage is translated here as proposed evidence. Its alignment with the ciphertext remains unconfirmed."
@@ -238,6 +251,8 @@ def translation_html(record, confirmed, context=None):
 
 def classification(identifier, open_states):
     state = open_states.get(identifier)
+    if identifier in EXTERNAL:
+        return methods.EXT_PT, "complete", EXTERNAL[identifier]
     if state is None:
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
     if identifier in PARTIAL_READ:
@@ -315,7 +330,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
     else:
         if translation is None:
             raise ValueError(f"Missing translation evidence: {identifier}")
-        english = translation_html(translation, entry["method"] != methods.NOT,
+        english = translation_html(translation, entry["method"] != methods.NOT, identifier in EXTERNAL,
                                    "No written copy of this cipher survives. The translation follows the reading above, made from the red letters over the signs."
                                    if identifier in PARTIAL_READ else None)
     fragment = ""
@@ -427,7 +442,7 @@ def main():
         raise ValueError("A correspondence entry does not match a cipher")
     WRITINGS.mkdir(exist_ok=True)
     data, links = [], []
-    rows = {method: [] for method in (methods.DECIPH, methods.ADJ_PT, methods.NOT)}
+    rows = {method: [] for method in (methods.EXT_PT, methods.DECIPH, methods.ADJ_PT, methods.NOT)}
     for identifier, (cipher, cfile) in ciphers.items():
         if identifier in EXISTING:
             continue
@@ -450,7 +465,7 @@ def main():
                                                  correspondents.get(identifier)),
                                            encoding="utf-8", newline="\n")
         note = f"{description} Location: {location.replace('|', ' / ')}."
-        rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {LANDED.get(identifier, DATE)} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
+        rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {LANDED.get(identifier, '1 Dec 2026' if identifier in EXTERNAL else DATE)} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
         links.append((identifier, slug, entry["stt"]))
     if args.articles_only:
         print(f"Enriched {len(data)} individual write-ups")

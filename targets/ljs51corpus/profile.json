@@ -760,20 +760,20 @@
   },
   {
    "id": "12v.8",
-   "read": "not read",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 12v, f. 13r (OPenn image 0084_0029)",
+   "read": "read",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 12v (OPenn image 0084_0029)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
    "country": "Egypt or Syria (Mamluk sultanate)",
    "language": "Arabic",
-   "pages": 2,
-   "cleartext_in_document": "separate passages",
+   "pages": 1,
+   "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "unrelated source"
     ],
-    "partial": true,
-    "source": "No plaintext in the volume."
+    "partial": false,
+    "source": "No plaintext in the volume (the compiler: \"he solved it and wrote nothing on it\"). The clear text, a verse of Abd al-Samad ibn al-Muadhdhal (d. c. 240/853), was found by this project in a poetry corpus (solve_12v/REPORT.md); as enciphered, from the by-eye key in keys_eye/12v.8.json; written copy not in the manuscript; found 1 Dec 2026 by isomorph search of the poetry corpus (solve_1"
    },
    "length": {
     "tokens": 41,
@@ -789,23 +789,23 @@
   },
   {
    "id": "12v.11",
-   "read": "not read",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 12v, f. 13r (OPenn image 0084_0029)",
+   "read": "read",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 12v (OPenn image 0084_0029)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
    "country": "Egypt or Syria (Mamluk sultanate)",
    "language": "Arabic",
-   "pages": 2,
-   "cleartext_in_document": "separate passages",
+   "pages": 1,
+   "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "unrelated source"
     ],
-    "partial": true,
-    "source": "No plaintext in the volume."
+    "partial": false,
+    "source": "No plaintext in the volume (the compiler: \"he solved it and wrote nothing on it\"). The clear text, a verse of Abd al-Samad ibn al-Muadhdhal (d. c. 240/853), was found by this project in a poetry corpus (solve_12v/REPORT.md); as enciphered, from the by-eye key in keys_eye/12v.11.json; written copy not in the manuscript; found 1 Dec 2026 by isomorph search of the poetry corpus (solve_"
    },
    "length": {
-    "tokens": 33,
+    "tokens": 34,
     "unit": "symbols",
     "measured": false
    },
@@ -6084,7 +6084,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-27",
-  "last_date": "2026-11-27"
+  "last_date": "2026-12-01"
  },
  "solution": [
   {
@@ -6527,6 +6527,65 @@
    ],
    "what": "1r.2 written up as read in part: verse 1 (40 of 76 signs) read, verse 2 (36 signs) open with an outside blocker (red letters illegible on the only online image). Records: reading_1r.2.md, keys_eye/1r.2.json \"reading\", texts/arabic_0006_0053.md, translation_supplement.md, NOTES.md; catalogue 3938 narrowed to verse 2. Earlier steps count verse 1 as 41 of 79 signs (sign 3.13 split in two, and the earlier total) and call verse 2 read in part; on the final boxes the count is 40 of 76 and verse 2 is not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "12v.8 and 12v.11 re-read sign by sign on the master TIFF (image 0084_0029, crops at 1.5-3x): 41 and 34 signs; agrees with the earlier inventory except a 34th sign in 12v.11, a ring in greyer ink at the gutter end of l.12 (the form of S1), and S16 (stem with one dot) confirmed as a letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "The f. 13r l.5-7 verses (the plaintext of 46v.11+13r.1, on the same vizierate theme, addressed to the same al-Alai) tested as a second encipherment for 12v.8/12v.11: word lengths (6,5,4,5,4,5,2,4,6 against 3,5,3,5,6,6,3,5,5) and the repeat pattern do not fit in either pairing.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search"
+   ],
+   "what": "Group-length and isomorph search of every Arabic passage in the chain records, page pass and translations (3,929 passages, 59,098 words): no run fits either chain.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ],
+   "what": "Isomorph search of both sign sequences against the classical Arabic poetry corpus (lang ar-classical-poetry, 788,143 verses, 30.1M letters) and four Mamluk corpora, word boundaries ignored, up to 3 violations; positive control: the 46v.11+13r.1 cipher planted in the stream comes out at 12 violations against 46 for the next position. 12v.11: best position 5 violations against 11 for the next, the verse tqwl sl alm'rwf yhya bn akthm (Abd al-Samad ibn al-Muadhdhal); 12v.8: the preceding verse of the same two-verse piece (tklfny idhlal nfsy l'zha ...), missed at first because the corpus drops initial alifs. solve_12v/poetry_search.py, letter_isomorph.py, tolerant.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Keys rebuilt from the found verses (solve_12v/verify.py, write_keys.py): 12v.8 41 signs = 41 letters, 9 groups = 9 words, one key for 40 of 41 signs (S15 alif once, lam once); 12v.11 34 signs = 34 letters, 9 groups = 9 words, one key (S1 = ta twice, tha once; ya with two signs), the cipher stopping at rabb before the repeated name. The gutter sign gives the tha of akthm.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Prior-reading check: the manuscript says the 12v verses were solved by al-Alai who wrote nothing down; no study of LJS 51 prints a reading (prior_art.md, prior_art_2.md). The verse text and its attribution come from aldiwan.net (Ashaar dataset) and the Abu Dhabi diwan site (poem 53826); not checked against a printed edition.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -6563,7 +6622,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule.",
+  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826).",
   "contribution": [
    "transcription",
    "key recovered",
@@ -6572,8 +6631,8 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "texts/stats.json, from chains_all.json and keys_eye/*.json: signs of the ciphers the compiler answers in full over all signs of the documents (by-eye counts); ciphers answered in part counted as unread",
-  "fraction_read": 0.9756,
+  "fraction_read_source": "texts/stats.json, from chains_all.json and keys_eye/*.json: signs of the ciphers answered in full (by the compiler, or for 12v.8/12v.11 by an external text) over all signs of the documents (by-eye counts); ciphers answered in part counted as unread",
+  "fraction_read": 0.9805,
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -6592,16 +6651,6 @@
     "item": "1r.2 verse 2 (f. 1r l.4-7, signs 4.12-7.9, 36 of 76 signs)",
     "blocker": "illegible",
     "detail": "Verse 1 is read. Verse 2 has no written plaintext, the red letters over about a quarter of its signs are gone or reduced to dots on the only online image, and nine of its signs are shapes verse 1 does not use. Catalogue 3938."
-   },
-   {
-    "item": "12v.8 (f. 12v l.8-10, 41 signs)",
-    "blocker": "too-short",
-    "detail": "Single-use alphabet and no plaintext: the text says the solver 'solved it and wrote nothing on it'. Catalogue 3939."
-   },
-   {
-    "item": "12v.11 (f. 12v l.11-13, 33 signs)",
-    "blocker": "too-short",
-    "detail": "Same as 12v.8: its own pen, no plaintext. Catalogue 3940."
    },
    {
     "item": "30v.7 (f. 30v l.7-13, 81 signs)",
@@ -6677,7 +6726,7 @@
     ],
     "language": "ar",
     "state": "read in part",
-    "read_share": 0.9498,
+    "read_share": 0.9689,
     "reading_review": {
      "grade": "B",
      "by": "Claude (model), translation pass over every chain",
@@ -6686,7 +6735,7 @@
      "independent": false,
      "note": "Every plaintext was read as sentences and translated into English; readings are model readings checked on the master TIFFs; no human Arabist has checked them; doubtful words are marked [?]."
     },
-    "summary": "Ff. 1r-24v: love, praise and riddle verses that the compiler, the patron and their correspondents send each other in cipher, each followed by its solution; among them a verse petition for allowances on the compiler's return to Syria (13v), the tashifi run of two poems (14v-16v) and the first five verses of al-Jawlani's eight-verse riddle (20r-20v, continued on f. 47r across the misbound quire). The first cipher (1r) lost its written plaintext to damage; its first verse, on a lion at the caliph's gate, was read from the red letters over the signs and its second is open, and the two pieces on 12v carry none."
+    "summary": "Ff. 1r-24v: love, praise and riddle verses that the compiler, the patron and their correspondents send each other in cipher, each followed by its solution; among them a verse petition for allowances on the compiler's return to Syria (13v), the tashifi run of two poems (14v-16v) and the first five verses of al-Jawlani's eight-verse riddle (20r-20v, continued on f. 47r across the misbound quire). The first cipher (1r) lost its written plaintext to damage; its first verse, on a lion at the caliph's gate, was read from the red letters over the signs and its second is open; the two pieces on 12v carry none and were read from a verse found outside the volume (12v.8, 12v.11)."
    },
    {
     "doc": [

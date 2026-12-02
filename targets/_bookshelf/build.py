@@ -4,10 +4,11 @@
     python -I targets/_bookshelf/build.py segur cat9 # some books (index.json is always rewritten in full)
 
 Format: the same as docs/library/voynich/ (pages/<id>.jpg 720x1040, detail/<id>.jpg 1500x2160, pages.json,
-leaf-meshes.json, config.json, stack-left/right.jpg). Covers, endpapers, title leaves and spines are generated here.
+leaf-meshes.json, config.json, stack-left/right.jpg). A volume photographed binding to binding is built as itself;
+any other book is a facsimile of its pages, with a generated binding and title leaf (see build()).
 Inputs: books.py (the shelf), source scans under src/ (fetch.py) and images tracked in the repository.
 """
-import os, sys, json, math, random, shutil, zlib
+import os, re, sys, json, math, random, shutil, zlib
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
@@ -377,58 +378,6 @@ def half(im, side):
     return im.crop((0, 0, gx, h)) if side == 'L' else im.crop((gx, 0, w, h))
 
 
-def image_page(b, pg, scale):
-    """Render at detail scale; scale = DW/PW."""
-    W, H = DW, DH
-    img = paper(W, H, b['paper'], sh(pg['path'] + pg['label']) % 10000)
-    src = Image.open(resolve(pg['path'])).convert('RGB')
-    if pg['opts'].get('box'):
-        x0, y0, x1, y1 = pg['opts']['box']
-        src = src.crop((int(x0 * src.width), int(y0 * src.height), int(x1 * src.width), int(y1 * src.height)))
-    if pg['opts'].get('half'):
-        src = half(src, pg['opts']['half'])
-    if pg['opts'].get('trim', True):
-        src = autotrim(src)
-    mx, mt, mb = int(34 * scale), int(36 * scale), int(86 * scale)
-    cap = pg['opts'].get('caption')
-    cap_lines, fcap = [], None
-    if cap:                      # the write-up's own caption under the picture: what it shows, often the reading
-        fcap, cap_lines = fit_lines(cap, 'reg', 15 * scale, W - 2 * mx - int(20 * scale), 14, 11 * scale)
-        cap_lines = cap_lines[:14]
-        mb += int(len(cap_lines) * fcap.size * 1.32 + 24 * scale)
-    bw, bh = W - 2 * mx, H - mt - mb
-    r = min(bw / src.width, bh / src.height)
-    nw, nh = max(1, int(src.width * r)), max(1, int(src.height * r))
-    src = src.resize((nw, nh), Image.LANCZOS)
-    x, y = (W - nw) // 2, mt + (bh - nh) // 2
-    shd = Image.new('L', (W, H), 0)
-    ImageDraw.Draw(shd).rectangle((x + 4, y + 6, x + nw + 4, y + nh + 6), fill=70)
-    shd = shd.filter(ImageFilter.GaussianBlur(6))
-    img.paste(Image.new('RGB', (W, H), (60, 45, 30)), (0, 0), shd)
-    img.paste(src, (x, y))
-    d = ImageDraw.Draw(img)
-    if cap_lines:
-        yy = y + nh + int(30 * scale)
-        for ln in cap_lines:
-            d.text((mx + int(10 * scale), yy), ln, font=fcap, fill=(48, 36, 24), anchor='la')
-            yy += int(fcap.size * 1.32)
-        mb = H - yy - int(10 * scale)
-    cy = H - mb + int(20 * scale)
-    fl, ll = fit_lines(pg['label'], 'bold', 16 * scale, W - 2 * mx, 1, 10 * scale)
-    d.text((W / 2, cy), ll[0], font=fl, fill=(52, 38, 26), anchor='mm')
-    fc, lc = fit_lines(pg['credit'], 'it', 12.5 * scale, W - 2 * mx, 2, 9 * scale)
-    if len(lc) > 2:
-        lc = lc[:2]
-        while fc.getlength(lc[1] + '\u2026') > W - 2 * mx:
-            lc[1] = lc[1][:-1]
-        lc[1] += '\u2026'
-    yy = cy + int(22 * scale)
-    for ln in lc:
-        d.text((W / 2, yy), ln, font=fc, fill=(92, 76, 58), anchor='mm')
-        yy += int(fc.size * 1.3)
-    return img
-
-
 # ------------------------------------------------------------------ meshes, stacks
 def rect_mesh(nx=30, ny=44, W=450, H=650):
     V, I = [], []
@@ -462,6 +411,39 @@ def stack_texture(kind, seed):
 
 
 # ------------------------------------------------------------------ book
+# ------------------------------------------------------------------ the book
+# Every book is built the same way. Where the volume is photographed from binding to binding (books.py volume=...),
+# it is built as itself: its own boards, pastedowns and spine, every view a leaf. Otherwise the book is a
+# reproduction, a facsimile of the pages the write-up shows, bound in a plain generated binding with a title leaf, as
+# a printed facsimile is. In both, a page is the photograph of the page, edge to edge: no card, frame, caption or label
+# is drawn on it (labels, credits and captions stay in pages.json for the reader's panel).
+def source(pg):
+    """The photographed page as itself: the crop the book asks for, then the dark ground of the photograph trimmed."""
+    src = Image.open(resolve(pg['path'])).convert('RGB')
+    if pg['opts'].get('box'):
+        x0, y0, x1, y1 = pg['opts']['box']
+        src = src.crop((int(x0 * src.width), int(y0 * src.height), int(x1 * src.width), int(y1 * src.height)))
+    if pg['opts'].get('half'):
+        src = half(src, pg['opts']['half'])
+    if pg['opts'].get('trim', True):
+        src = autotrim(src, thr=60)
+    return src
+
+
+def facsimile(b, src, aspect):
+    """The page at detail size. A photograph close to the leaf's shape fills it; one of another shape (a letter
+    folded across, a strip) is printed on the facsimile's paper at the largest size that fits, as a facsimile does."""
+    ar = src.width / src.height
+    if abs(ar / aspect - 1) < .12:
+        return src.resize((DW, DH), Image.LANCZOS)
+    img = paper(DW, DH, b['paper'], sh(str(src.size)) % 10000)
+    m = int(DW * .035)
+    r = min((DW - 2 * m) / src.width, (DH - 2 * m) / src.height)
+    nw, nh = max(1, int(src.width * r)), max(1, int(src.height * r))
+    img.paste(src.resize((nw, nh), Image.LANCZOS), ((DW - nw) // 2, (DH - nh) // 2))
+    return img
+
+
 def build(b):
     bid = b['id']
     od = os.path.join(OUT, bid)
@@ -469,7 +451,6 @@ def build(b):
         shutil.rmtree(od)
     os.makedirs(os.path.join(od, 'pages'))
     os.makedirs(os.path.join(od, 'detail'))
-    faces = []          # (id, label, PIL page, detail-or-None, extra)
     n = [0]
 
     def nid():
@@ -483,33 +464,65 @@ def build(b):
             det.save(os.path.join(od, 'detail', i + '.jpg'), quality=66, optimize=True)
         return i
 
-    leaves = []
-    f0 = save(cover(b))
-    f1 = save(endpaper(b, 1))
-    leaves.append({'folio': 'cover', 'front': {'id': f0, 'label': 'Front cover (outside)'},
-                   'back': {'id': f1, 'label': 'Front cover (inside)'}, 'board': True})
-    t0 = save(title_page(b))
-    t1 = save(paper(PW, PH, b['paper'], 8))
-    leaves.append({'folio': 'title', 'front': {'id': t0, 'label': 'Title leaf'},
-                   'back': {'id': t1, 'label': 'Title leaf verso (blank)'}})
+    vol = b.get('volume')
     pgs = list(b['pages'])
-    faces = []
-    for pg in pgs:
-        det = image_page(b, pg, DW / PW)
-        small = det.resize((PW, PH), Image.LANCZOS)
-        i = save(small, det)
-        faces.append({'id': i, 'label': pg['label'], 'credit': pg['credit']})
+    by_view = {}
+    if vol:
+        by_view = {int(re.search(r'(\d+)\.jpg$', pg['path']).group(1)): pg for pg in pgs}
+        a, z = vol['leaves']
+        body = [by_view[v] for v in range(a, z + 1)]
+    else:
+        body = pgs
+    srcs = [source(pg) for pg in body]
+    aspect = float(np.clip(np.median([s.width / s.height for s in srcs]), .55, 1.0)) if srcs else .692
+
+    def face(pg, src, label=None, stretch=False):
+        det = src.resize((DW, DH), Image.LANCZOS) if stretch else facsimile(b, src, aspect)
+        i = save(det.resize((PW, PH), Image.LANCZOS), det)
+        f = {'id': i, 'label': label or pg['label'], 'credit': pg['credit']}
+        if pg['opts'].get('caption'):
+            f['caption'] = pg['opts']['caption']
+        return f
+
+    leaves = []
+    cov_aspect = None
+    if vol:                                      # the volume's own boards
+        fs = source(by_view[vol['front']])
+        cov_aspect = fs.width / fs.height
+        f0 = face(by_view[vol['front']], fs, 'Front board (outside)', True)
+        f1 = face(by_view[vol['front_inside']], source(by_view[vol['front_inside']]), 'Front board (inside)', True)
+        leaves.append({'folio': 'cover', 'front': f0, 'back': f1, 'board': True})
+    else:                                        # a facsimile's binding and title leaf
+        f0 = save(cover(b))
+        f1 = save(endpaper(b, 1))
+        leaves.append({'folio': 'cover', 'front': {'id': f0, 'label': 'Front cover (outside)'},
+                       'back': {'id': f1, 'label': 'Front cover (inside)'}, 'board': True})
+        t0 = save(title_page(b))
+        t1 = save(paper(PW, PH, b['paper'], 8))
+        leaves.append({'folio': 'title', 'front': {'id': t0, 'label': 'Title leaf'},
+                       'back': {'id': t1, 'label': 'Title leaf verso (blank)'}})
+    faces = [face(pg, src) for pg, src in zip(body, srcs)]
     if len(faces) % 2:
-        i = save(paper(PW, PH, b['paper'], 9))
-        faces.append({'id': i, 'label': 'Blank'})
+        faces.append({'id': save(paper(PW, PH, b['paper'], 9)), 'label': 'Blank'})
     for k in range(0, len(faces), 2):
         leaves.append({'folio': k // 2 + 1, 'front': faces[k], 'back': faces[k + 1]})
-    e0 = save(endpaper(b, 2))
-    e1 = save(cover(b, back=True))
-    leaves.append({'folio': 'back cover', 'front': {'id': e0, 'label': 'Back cover (inside)'},
-                   'back': {'id': e1, 'label': 'Back cover (outside)'}, 'board': True})
+    if vol:
+        e0 = face(by_view[vol['back_inside']], source(by_view[vol['back_inside']]), 'Back board (inside)', True)
+        e1 = face(by_view[vol['back']], source(by_view[vol['back']]), 'Back board (outside)', True)
+        leaves.append({'folio': 'back cover', 'front': e0, 'back': e1, 'board': True})
+    else:
+        e0 = save(endpaper(b, 2))
+        e1 = save(cover(b, back=True))
+        leaves.append({'folio': 'back cover', 'front': {'id': e0, 'label': 'Back cover (inside)'},
+                       'back': {'id': e1, 'label': 'Back cover (outside)'}, 'board': True})
     sid = nid()
-    spine(b).save(os.path.join(od, 'pages', sid + '.jpg'), quality=82, optimize=True)
+    sp = source(by_view[vol['spine']]).resize((260, PH), Image.LANCZOS) if vol else spine(b)
+    sp.save(os.path.join(od, 'pages', sid + '.jpg'), quality=82, optimize=True)
+    return finish(b, od, leaves, sid, len(pgs), aspect, cov_aspect)
+
+
+def finish(b, od, leaves, sid, npages, leaf_aspect=0.692, cov_aspect=None):
+    bid = b['id']
     pages = leaves + [{'spine': {'id': sid, 'label': 'Spine'}}]
     json.dump(pages, open(os.path.join(od, 'pages.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     mesh = rect_mesh()
@@ -521,15 +534,16 @@ def build(b):
     nleaves = len(leaves)
     cfg = {
         'title': b['title'], 'shortTitle': b['shortTitle'], 'direction': b.get('direction', 'ltr'),
-        'dims': {'leafAspect': 0.692, 'coverToLeafHeight': 1.04, 'coverToLeafWidth': 1.05,
+        'dims': {'leafAspect': round(leaf_aspect, 3), 'coverToLeafHeight': 1.03 if cov_aspect else 1.04,
+                 'coverToLeafWidth': round(max(1.02, cov_aspect * 1.03 / leaf_aspect), 3) if cov_aspect else 1.05,
                  'pagesThickness': round(max(0.03, 0.004 * nleaves), 3), 'boardThickness': 0.02,
                  'heightMm': b['heightMm']},
         'credit': b['credit'], 'slug': b.get('slug'), 'catalogueId': b.get('catalogueId'), 'kind': b['kind'],
         'date': b['date'], 'place': b['place'], 'shelfmark': b['shelf'], 'outcome': b['outcome'],
-        'leafCount': nleaves, 'imagePages': len(pgs),
+        'leafCount': nleaves, 'imagePages': npages, **({'volume': True} if b.get('volume') else {}),
     }
     json.dump(cfg, open(os.path.join(od, 'config.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-    print(bid, 'leaves', nleaves, 'image pages', len(pgs), flush=True)
+    print(bid, 'leaves', nleaves, 'image pages', npages, flush=True)
     return nleaves
 
 
