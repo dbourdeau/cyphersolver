@@ -692,3 +692,26 @@ Sign 5.7 examined (2 Dec 2026, night): د kept.
   short or long + long whichever letter ends it; the scan found on freeing word 3 needs three syllables there. So
   the missing syllable is not to be found by changing a letter of word 3; if it is in word 3, the fault would be a
   sign missed between the dividers, and none is visible.
+
+## Sign 5.5 examined (2 Dec 2026)
+
+Sign 5.5 examined (2 Dec 2026, night): ح, medium; word 3 حاد.
+- The sign: a slanted zigzag of four strokes with two crossbars, used once (`solve_1r2/sign_5_5_enlarged.jpg`). It
+  is not the ع sign of 4.2. Verse 1 has no ح, ج or خ, so a sign verse 1 does not use is what any of them needs;
+  ع already has a sign.
+- The red letter: well kept. A closed head at the top, a neck down to the left and a heavy base, the figure of a 2.
+  Beside this reader's letters (`solve_1r2/sign_5_5_red_vs_ha_jim_ayn.png`): his ح, ج and خ are all that figure of
+  a 2; his ع (41 examples) has a head open to the right, like a 3 turned round. So 5.5 is of the ح family, not ع.
+  His ج carries a heavy dot at the right of the body in all 18 examples, his خ a dot above in all 7. At 5.5 nothing
+  is above the letter (red signal 50 at most, under the paper's 95th percentile of 68), and at the right there is
+  only a faint speck touching the body (86, 11 pixels; the letter is 255). That is not a dot of the weight he gives ج.
+- Classifier (cleaned set, `solve_1r2/red55.py`), hand cut: ح 0.48, ع 0.21, ج 0.08; with the speck ح 0.44, ع 0.15,
+  ج 0.13; wider ح 0.42. Controls in the same run: 5.6 ا 0.72, 5.7 د 0.35.
+- Call: ح (medium). ج if its dot has faded away; ع unlikely; خ no.
+- Word 3 is then حاد. In the verse corpus حاد ب.. is rarer than جاد ب.. (19 against 152), but the only line where
+  any of the three stands before بالمط.. is "ترنم حاد بالمطايا وسائق" (حادٍ, the driver who urges the camels on
+  with song), and "وثور حاد بالرفاق" is of the same kind. So حاد بالمطيه, "a driver urging the mount on", is an
+  attested turn of phrase, and it goes with تلي البراري. This is support from sense, not a proof, and it leans
+  on 5.12 = ط, which is itself low-medium.
+- Metre: unchanged. حادٍ is two long syllables, the same as the scansion already tried for word 3; the line is still
+  one syllable short.
