@@ -696,6 +696,24 @@ Sign 6.8 examined (2 Dec 2026, later):
   The word before الالف is too faint to read on the master image. Tested with `solve_1r2/metre11.py`: putting
   lam-alif at any single sign of verse 2 does not let the line scan with real word shapes. Not supported.
 
+Which of words 3, 4, 6 is wrong: word 4 (2 Dec 2026, later):
+- On the master image, enlarged, a word divider (three dots over a stem) stands at the end of line 5, after 5.12
+  (`solve_1r2/line5_end_divider.jpg`). The sender's practice at line ends, checked on the same page: line 2 ends with
+  a word (المومنين) and has a divider after its last sign; line 3 ends inside a word (فاقـ / ت) and has none; line 6
+  has one after 6.12. So a word ends at 5.12, and 6.1-6.2 are a separate word of two signs. The key file's own word
+  marks already start a word at 6.1; the proposal بالمطيه had read across the divider and is withdrawn.
+- New division of verse 2, ten words: 4.12-4.14 / 5.1-5.4 / 5.5-5.7 / 5.8-5.12 / 6.1-6.2 / 6.3-6.5 / 6.6-6.12 /
+  [faint] 7.1 7.2 / 7.3-7.5 / 7.6-7.9. Current state:
+  [.]تي شريف [.]اد بالم[.] [.]ه تلي ال[.]راري [.]ي[.] ابن ثاير (6.8 leaning to ب).
+- Word 4 is now ب ا ل م + 5.12. The argument for ط at 5.12 that no other word fits بالمط?ه no longer holds; what is
+  left for ط is the form of the red letter. Corpus words of the shape بالم.: بالمر 59, بالمن 33, بالمد 23, بالمس 11
+  (بالما 370 is excluded, 5.12 is not the alif sign); بالمط once.
+- The new word is 6.1 + ه. Corpus: به 31,910, له 28,798, then نه, يه, ره, مه, فه, طه (159). 6.1 was taken as the
+  two-bar ي sign; its red letter is gone. Not settled.
+- Metre (`solve_1r2/metre12.py`): with the new division and word 4 read as bil-m., the letters-only test still finds
+  no scanning line. So removing بالمطيه does not by itself repair the metre; one more fault remains, in word 3, in
+  these two words, or in word 7. Verse 2 stays not deciphered.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
