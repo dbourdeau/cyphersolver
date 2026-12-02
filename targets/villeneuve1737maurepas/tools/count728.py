@@ -4,16 +4,12 @@ decoded string equals a lexicon word exactly. Everything else = holes. Non-lexic
 per started 5 letters (at least one per stretch)."""
 import sys,json,re
 sys.path.insert(0,sys.argv[1]); from vlib import *
-D=sys.argv[2]
-K={};ST={}
-for l in open(D+"/key/KEY-K2-frozen.tsv").read().split('\n')[1:]:
-    if not l: continue
-    c,v,n,a,cu,st=l.split('\t'); K[c]='' if v=='-' else v; ST[c]=st
+K,ST=load_k2()
 lex=set()
-for ln in open(f"{T}/gloss_careful.txt"):
+for ln in open(F("gloss_careful.txt")):
     if re.match(r'L\d+ G:',ln): lex|=set(nz(w) for w in re.split(r"[\s'’,;.]+",ln.split(':',1)[1]) if nz(w))
 for f in ['passA_targets.txt']:
-    for ln in open(f"{T}/{f}"):
+    for ln in open(F(f)):
         for m in re.findall(r'«([^»]*)»',ln)+([ln.split(':',1)[1]] if ' T:' in ln else []):
             lex|=set(nz(w) for w in re.split(r"[\s'’,;.()]+",m) if nz(w))
 lex|=set(nz(w) for w in open(sys.argv[4]).read().split())
@@ -21,7 +17,7 @@ lex.discard('')
 TWO={'le','la','de','du','et','en','au','un','ce','il','ne','se','sa','me','ma','on','ou','si','y','a','nu','ie','lu','eu','ni','qu'}
 lex={w for w in lex if len(w)>2 or w in TWO}
 lex-={'qu','nu','lu','ni'}
-M=json.load(open(f"{T}/merged_cipher.json"))
+M=load_merged(sign_check=True)
 res={}
 detail=[]
 for name,pages in [('T1','0060S,0061L,0061R,0062L'),('T2','0092S,0093L,0093R,0094L,0094R,0095L,0095R,0096L')]:
@@ -29,7 +25,7 @@ for name,pages in [('T1','0060S,0061L,0061R,0062L'),('T2','0092S,0093L,0093R,009
     for pg in pages.split(','):
         lines={}
         for (l,t,s) in M[pg]: lines.setdefault(l,[]).append((t,s))
-        A=parse(f"{T}/passA_targets.txt")[pg]
+        A=parse(F("passA_targets.txt"))[pg]
         gut={no for no,k,p in A if k=='C' and '[G]' in p}
         for l in sorted(lines):
             g=lines[l]; groups+=len(g)

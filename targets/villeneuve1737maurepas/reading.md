@@ -9,9 +9,13 @@ Count by rule #728 (tools/count728.py, output count728_detail.txt): each decoded
 | T1, 18 Feb 1737 (0060-0062) | 350 | 108 | 147 | 255 | 0.424 |
 | T2, 2 Apr 1737 (0092-0096) | 1194 | 355 | 486 | 841 | 0.422 |
 
-Both: **read in part** (well under half the cipher words sure). The figure is conservative: the segmentation counts any stretch with a weak or missing code as holes, and some weak codes may well be right while some long fitted values (e.g. 54 lation, 22 uelila) are surely wrong.
+Both: **decoded, not read**. This is Daniel Bourdeau's class of 1 Dec 2026: the decode builds sentences only in the opening clause of each letter and in a few clauses of T2.
 
-## What can be followed (sense, not counted)
+The "read" column is the **upper bound of a mechanical count**, not a share of text read. The counter takes syllables for words: of the 463 "sure" words, 318 have one or two letters and only 75 have four or more. For example, `‹po› se si on de` (possession) counts as three sure words.
+
+Some long fitted values (e.g. 54 lation, 22 uelila) are surely wrong.
+
+## What can be followed (sense, not counted; fragments, not a continuous reading)
 Words below are from the decode; words in [ ] are restorations from the clear context or from obvious spelling, not counted as read.
 
 **T1, 18 Feb 1737.** The cipher opens: "... que la Porte est dans l'[intention] de faire avec le Roy de[s deux] Siciles [un] traité de commerce ...", then "... la Porte ... paroit avoir ce traité a[vec] ..."; further: "... avec [la Co]uronne ... [di]minuer ... par ... avantage ... qu[e] nous produit ce ..." and "... notre navigation ...". The clear text in between says the treaty "ne puisse pas être préjudiciable à notre commerce en ce qui concerne les marchandises que nous portons en Levant ou que nous en retirions", speaks of (Neapolitan) ships "étant reçus dans les ports des états du Grand Seigneur", and ends with "qui certainement ne feroient aucune difficulté d'entrer dans ses vues" and "Je rends également compte de cette affaire à M. le Garde des Sceaux et je me conformeray aux instructions qu'il vous plaira de me donner à ce sujet."
