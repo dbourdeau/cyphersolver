@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
  "target": "grubbe1632",
- "title": "Lars Grubbe to Gustav II Adolf, (Torgau) 30 October 1632 (Riksarkivet R0000791, images 259 and its duplicate 260): two-digit homophonic cipher for Swedish; key from the contemporary glosses of 259, checked on the bare duplicate 260; read in part (89.2 % by sense) (contributed by Brice Dudout)",
+ "title": "Lars Grubbe to Gustav II Adolf, Torgau 30 October 1632 (Riksarkivet R0000791, images 259-261, with a later decipherment sheet on 262-264): two-digit homophonic cipher for Swedish; already deciphered in the archive; key rebuilt independently from the contemporary glosses of 259 and checked on the duplicate 260 and on the fresh end of the letter (261) (contributed by Brice Dudout)",
  "documents": [
   {
    "id": "ra-1133-07-11-r0000791-259-260",
    "read": "read in part",
-   "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/11 (G), image series R0000791, images 259 (original, glossed on its first three cipher rows) and 260 (the same letter, marked 'Doublett' in the margin)",
+   "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/11 (G), image series R0000791, images 259 (original, glossed on its first three cipher rows), 260 (the same letter, marked 'Doublett' in the margin) and 261 (left page: end of the cipher, date and signature, clear postscript); images 262 (right, pencil '75a') to 264 (left): a later decipherment sheet of the whole letter",
    "date": "1632-10-30",
    "year": 1632,
    "country": "Holy Roman Empire / Sweden",
    "route": "Lars Grubbe (Swedish secretary with Duke Georg of Lüneburg's army in Saxony) -> King Gustav II Adolf",
    "places": {
-    "from": "Torgau (from the context and Grubbe's letters of 28 and 31 Oct; the place is not read on 259/260)",
+    "from": "Torgau (dated 'Torgau den 30 Octobris A:o 1632' at the end of the letter, image 261)",
     "to": "Gustav II Adolf, in the field"
    },
    "language": "Swedish",
@@ -20,10 +20,11 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "interlinear"
+     "interlinear",
+     "separate folio"
     ],
-    "source": "Contemporary letter-by-letter glosses over the first three cipher rows of image 259 only (about 50 letters); the rest of the letter and the whole duplicate 260 carry none.",
-    "partial": true
+    "source": "Contemporary letter-by-letter glosses over the first three cipher rows of image 259 (about 50 letters); and a later decipherment sheet bound after the letter (images 262 right to 264 left, pencil folios '75a', '75b', heading 'Torgau d. 30 Oktober 1632', 19th-century hand), which copies every cipher group of the letter and writes the plaintext letter under it. Found on 3 Dec 2026, after our reading.",
+    "partial": false
    },
    "length": {
     "tokens": 766,
@@ -71,9 +72,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Only the contemporary glosses over the first three cipher rows of image 259 (about 50 letters). Not printed in Arkiv till upplysning om svenska krigens historia II, which prints Grubbe's letters of 28 Oct (no. 850), 31 Oct (no. 854) and 4 Nov 1632 (no. 855) with their cipher in clear, but not this letter of 30 Oct (different openings; the volume's list of nos. 846-855 has no letter of Grubbe of 30 Oct): the catalogue's closing note of 14 Nov 2026 (issue #540) holds for the other letters of the run, not for 259/260. Axel Oxenstiernas skrifter och brevväxling and Handlingar rörande Skandinaviens historia not checked. Not on DECODE (search 'Grubbe', 13 Nov 2026).",
-   "found": "before attempt",
+   "exists": "in archive",
+   "where": "A later decipherment sheet of the whole letter in the same volume (R0000791 images 262 right, 263, 264 left; pencil folios 75a-75b; heading 'Torgau d. 30 Oktober 1632'; 19th-century hand, probably made when the series was edited for Arkiv till upplysning om svenska krigens historia, not verified). Not printed in Arkiv till upplysning om svenska krigens historia II (nos. 850, 854 and 855 are other letters). Not found in the OCR of Axel Oxenstiernas skrifter och brefvexling (series II volumes 1, 2, 5, 7, 8, 10, 11 on archive.org) nor in Handlingar rörande Skandinaviens historia (vols. on archive.org and the general register of its 40 parts: Lars Grubbe only 1630 and 1633-1636). Not on DECODE (search 'Grubbe', 13 Nov 2026).",
+   "found": "after reading",
    "used": true
   },
   "inputs": [
@@ -88,7 +89,7 @@
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-11-13",
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-03"
  },
  "solution": [
   {
@@ -163,10 +164,26 @@
    ],
    "what": "Blind sign plate (sign_check_0212/), rule hashed before any answer: 6 targets + 3 hidden controls, answered by Brice Dudout, controls 3/3. 259's 85, 45, 14 and the 54 of 'wid' are badly formed 7s (75 = g and 17 = s attested by the glosses); two interlinear corrections of 260 read 25 and 57, giving 'efter een deel' and 'på thet wiiset'. Count 141/158 (114 sure, 23 probable, 4 restored, 17 unresolved).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "The neighbouring images of R0000791 opened (254, 256, 258, 261-264, IIIF, Public Domain Mark): 261 holds the end of the cipher and the date; 262-264 hold a later decipherment sheet of the whole letter. Group 1253 = 'E. M:t(s)' (Your Majesty['s]): written so five times on that sheet, glossed 'E. M:tz' over the cipher of Grubbe's letter of 21 Oct 1632 (image 254) and printed 'Allt E. M:ts fotfolk' in the ciphered passage of that letter in Arkiv II (no. 847). AOSB and HSH (archive.org OCR): not there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Fresh test of key.tsv as frozen in this PR (commit 28afbb9612): the cipher of 261 (end of the letter, 176 letter groups, never used for the key) transcribed in two passes and timestamped (freetsa 23:03:38 GMT), the letters of the decipherment sheet under the same groups frozen (23:09:00 GMT), one pre-registered measure (23:09:34 GMT): agreement 0.954 vs best of 200 permuted keys 0.308 (rule >= 0.85 and >= best + 0.30): PASS. 172 letters, under 300: indicative only.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key learned from the contemporary interlinear glosses of the same letter (image 259, first three cipher rows) and applied to the whole bare duplicate (image 260); codes outside the glosses taken from the Salvius 1633 key of targets/oxenstierna1633 as a hypothesis, or from the sense.",
@@ -177,27 +194,34 @@
   ],
   "verification": [
    "contemporary decipherment",
+   "matched control",
    "statistical test"
   ],
   "validation": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "verdict": "pass",
-   "file": "dudout/measure/validation.txt",
-   "notes": "Contributor's pre-registered test (not docs/_validate.py), RFC 3161 timestamps committed (.tsq/.tsr). It checks the gloss key and the transcription of 260 on the glossed passage only; the rest of the key (Salvius values, values from the sense) is not validated on this letter."
+   "file": "dudout/fresh_test_261/validation.txt",
+   "notes": "Contributor's pre-registered tests (not docs/_validate.py), RFC 3161 timestamps committed (.tsq/.tsr). 2 Dec: gloss key on the duplicate 260 (0.920 vs 0.420; same letter, transcription and alignment only). 3 Dec: the whole key.tsv on the fresh end of the letter (261) against the later decipherment sheet: 0.954 vs 0.308 (172 letters, under 300: indicative)."
   },
   "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
-    "note": "transcription of image 260, key from the glosses of 259, pre-registered measurement, blind sign plate (answered by Brice Dudout), reading (114 of 158 words sure, 141 read by sense) and prior-art correction: Brice Dudout with Claude Opus 5.5 agents",
-    "date": "2026-12-02"
+    "note": "transcription of images 260 and 261, key from the glosses of 259, two pre-registered measurements, blind sign plate (answered by Brice Dudout), reading, 1253 identified, prior-art search: Brice Dudout with Claude Opus 5.5 agents",
+    "date": "2026-12-03"
    },
    {
     "who": "bourdeau",
     "role": "new cipher",
     "note": "lead 2569, Riksarkivet paging sweep of 13 Nov 2026 (images 254-264 of R0000791)",
     "date": "2026-11-13"
+   },
+   {
+    "who": "riksarkivet",
+    "role": "prior solution",
+    "note": "later decipherment sheet of the whole letter bound in R0000791 (images 262-264, folios 75a-75b), 19th-century hand",
+    "date": "2026-12-03"
    },
    {
     "who": "contemporary",
@@ -215,19 +239,14 @@
   ],
   "gaps": [
    {
-    "item": "17 unresolved words: nomenclator 1253 (three times, glossed 'Gallits?' or 'Cellits?') and 9987; word codes uu and aa; hotta, iin, kousin, twiistour, mosteuht, sta, rsathmehren, hkoningz; two blotted groups; the final a...",
+    "item": "14 words of our own reading of 260 still unresolved (9987, uu, aa, hotta, iin, kousin, twiistour, mosteuht, sta, rsathmehren, hkoningz, two blotted groups, the final a...)",
     "blocker": "open-codes",
-    "detail": "test uu = af, aa = medh (Salvius) and the word splits 'widh otta' / 'widh Koningz(gretz)'; look for 1253 and the other codes on the other cipher leaves of the same file (254, 256, 258, 261-264; 263 carries a plaintext)"
+    "detail": "the decipherment sheet (images 262-263) gives them; not compared word by word with our reading (259/260 are spent portions for measurement); a reading of the whole letter from the sheet is now a transcription task, not a decipherment"
    },
    {
-    "item": "codes valued from the Salvius 1633 key or from the sense (key outside the 28 glossed codes)",
+    "item": "the date of the decipherment sheet and who made it",
     "blocker": "not-attempted",
-    "detail": "a test on a fresh portion in the same table, e.g. the glossed leaf 263, pre-registered before it is read"
-   },
-   {
-    "item": "end of the letter (259 verso or the next leaf)",
-    "blocker": "not-attempted",
-    "detail": "not opened in the image series used"
+    "detail": "19th-century hand; possibly the editors of Arkiv till upplysning om svenska krigens historia (1854-1861); not verified"
    }
   ],
   "texts": [
@@ -242,7 +261,7 @@
     "state": "read in part",
     "summary": "Grubbe reports that the troops that can be spared from the garrisons are to assemble at Magdeburg, with part of the Brunswick foot, for a general rendezvous there; he hopes to bring 4,000 foot and 2,000 horse. The Elector of Saxony's counsels, in his view, aim only at holding his passes and leave his land to plunder; the enemy will hardly be driven from here; 1,600 horse and about 2,000 foot are expected.",
     "read_share": 0.722,
-    "note": "158 cipher words, about 805 letters: 114 sure, 23 probable, 4 restored, 17 unresolved; 141/158 = 89.2 % by sense, 114/158 = 72.2 % sure. Nomenclator 1253 is unresolved.",
+    "note": "Our reading of 260 (before the sheet was found): 158 cipher words, about 805 letters: 114 sure, 23 probable, 4 restored, 17 unresolved; 141/158 = 89.2 % by sense. With 1253 = E. M:t(s) (sheet, gloss on 254, Arkiv II no. 847) the three 1253 become read: 144/158 = 91.1 %. The whole letter is deciphered on the sheet of images 262-264.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -254,7 +273,7 @@
    }
   ],
   "key_file": "dudout/key.tsv",
-  "notes": "The writer signs 'Grubbe' on the run of letters (Lars Grubbe, Swedish secretary). Image 260 is the same letter as 259 (a second copy): the measurement on it validates the transcription and the alignment only. The catalogue's vetting of lead 2569 ('read', printed in Arkiv II) does not hold for this letter; the lead row is left to the maintainers.",
+  "notes": "The writer signs 'Grubbe' (Lars Grubbe, Swedish secretary). Image 260 is the same letter as 259 (a second copy); 261 holds its end. The letter was already deciphered in the archive (sheet on images 262-264), so this target is 'already solved': what is new is an independent key with the source of every value, checked on cipher it had never seen (261). The catalogue's vetting of lead 2569 ('read', printed in Arkiv II) does not hold for this letter as printed, but the letter is deciphered in the archive; the lead row is left to the maintainers.",
   "fraction_read": 0.722,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
