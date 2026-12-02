@@ -296,3 +296,9 @@ targets and 3 hidden controls. **Controls 3/3.**
   the plate and stays probable: on the whole-word plate it was read with one letter fewer.
 - *husba[nd]* (4 May 1916, group 7, eighth letter): e, not c; it stays supplied.
 - Net effect over the 22 telegrams: 355 sure, 4 probable, 108 supplied and 10 unread words; read as sense unchanged (97.9%).
+
+## Integration of PR #1168 (2 Dec 2026)
+Decision by Daniel Bourdeau, 2 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau. Brice Dudout's two commits (whole-word plates a and b; letter plate rosamonde-lettres-0212) are copied as they stand; the paragraph "Not applied: 11 words are under review" above is the state before the letter plate, which settled them (subsection below it).
+- Checked here: the `texts/readings_dudout.md` diff matches the description; a plain count of the 15 rows of 1915 (parenthetical notes left out, a word with `[` supplied, a word with `{` probable) gives 256 sure / 49 supplied of 305 before and 271 sure / 2 probable / 32 supplied after: +15 sure, 2 probable, the same change as the table above (257 -> 272 of 316). The PR description's 274 is the figure from before the letter plate. `_check_profile` valid. Not checked: any group against the JACAR images.
+- The two 1915 `reading_review` notes (grade A, Claude Opus 5.5, 27 Oct 2026) had a sentence of the contributor appended; a review record belongs to its reviewer, so both notes are restored to their text before the PR. The plates stay recorded in the two solution steps of 2 Dec 2026 and here. Classes and states unchanged; May 1916 stays decoded, not read; no `sign_check` record (whole groups are not a sign sample, and the letter plate has one word per target).
+- Page re-read against these notes and the profile: the 1915 rows and the two May 1916 rows with braces brought in line with `texts/readings_dudout.md`, the braces and the 2 Dec plates explained, "Still open" names the two probable 1915 words.
