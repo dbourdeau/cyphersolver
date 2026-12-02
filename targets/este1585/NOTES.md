@@ -83,6 +83,8 @@ be told, and that no one learn the news came from him, since it reaches him thro
 - p. 513: 4 probable and 4 unresolved words (Espagne for y now sure), mostly the first words of the cipher block (end of L7, start of L8; first sign cut at the margin) - blocker: open-codes.
 - fr. 16041 f. 271: 16 probable, 3 restored and 5 unresolved words (line 1, the start of the page continuing f. 271 r, and two line ends; "d'Espagne" now sure) - blocker: not-attempted (the start of the letter on f. 271 r is not transcribed); ff. 271 r and 272-273 of the same letter (cipher, partly glossed between the lines) are not transcribed.
 - The frozen files of the three tests (PREREG-KC02 with the hashed key file and the frozen block bab39c61...; PREREG-KC03 and the K-C03 key b734cb37...; PREREG-KC03b, AVENANT-1, K-C03.1 eddc33b7..., the frozen f. 271 block 1bd8bb77... and the tool mlex2.py) - blocker: not-attempted; still not in the repository after PR #557: the committed `key-p517.tsv` quotes the frozen hash aa7d73db in its own header and hashes to 98ef85f6, and `key-f16041-271.tsv` and `transcription-f16041-271.txt` carry headers and do not hash to the stated values, so they are copies, not the hashed files; the contributor can send them.
+- f. 272 r: the interlinear marks (above lines 6-10, 12, 13, 15 and 20) are not transcribed, and it is not known whether they are contemporary - blocker: not-attempted (no transcription made; the dating of the hand and ink was not attempted either, and we cannot judge it from the Gallica image); see "Interlinear marks of f. 272 r" below.
+- f. 272 r and f. 272 v: the four g8 words of the shape sheet (maniere, frere, repos, "et" L23) - blocker: open-codes; the checker matched neither candidate shape.
 
 Not gaps of this reading: the other letters of entry 1572 (pp. 433, 459, 491, 503, 511 ff.). They are other documents of the volume, not transcribed in this round (no reserve with a literal gloss is left in this volume to test a new key); this target is Colbert 338 pp. 513, 517-518 and 523 and fr. 16041 f. 271 only. The many other cipher letters of fr. 16041 (ff. 269-280) and fr. 16042 (1585-86) are not gaps of this reading either.
 
@@ -260,4 +262,21 @@ Done on the files as submitted (three commits rebased on our integration of PR #
 
 The bare words promoted after the shape sheet can differ from the frozen decoder output: eleven on f. 272r and six on f. 272v. The reading files list those decisions. The frozen transcriptions and decodes still represent the materials used for the measurements.
 
-For f. 272v the contributor reports that the interlinear notes were masked. Their text and dates are still open, as are the masking and treatment of the interlinear marks on f. 272r. The f. 272r frozen passes and pre-registration, the shape sheet and answer key, and the tools_metric.py loader used by mlex2.py are unavailable in this submission. The K-C04 and K-C05 figures have independent approximate checks reported in PR #767. Exact reruns and the shape-sheet promotions still need the missing material.
+For f. 272v the interlinear notes were masked on every image used, and their text was not read. For f. 272r see "Interlinear marks of f. 272 r" below. Added on 2 Dec 2026 in `dudout/` (README there):
+- `tools_metric.py`, the loader that `mlex2.py` imports. With it, both frozen measures rerun to the same figures: K-C04 0.414 against 0.097, K-C05 0.391 against 0.095.
+- `kc04-frozen/`, the frozen files of the K-C04 test on f. 272r: the pre-registration, the key, both blind passes, the arbitration, the block, the output and the tools. They check against the `SHA256SUMS` of the time.
+- `shape-sheet-1711/`: the shape sheet with its images removed, its answer key, the exported answers with their hashes, and our application note.
+The order of events still rests on our record: local hashes, no external timestamp.
+
+## Interlinear marks of f. 272 r
+
+- The marks were not masked for the K-C04 transcription. The line crops were cut from the full image (`kc04-frozen/tools/cropm.py`), so both blind passes saw them.
+- Neither pass read them:
+  - Pass B's header says that small "9"s, dots and letters above the signs are interlinear writing, to be ignored. The exception is an o topped by a small 9, read as the cipher sign dl.
+  - Pass A ignored the "interlinear letters". Its notes name only an interlinear "t" above a sign in L09 and a cross, perhaps a "+", at the top of L24.
+  - The arbitration rule for L09 calls the cross above a "marque interlinéaire".
+- No text of a mark was read or used before the measure. The agent who wrote the pre-registration had seen the page only at 900 px.
+- The shape sheet masked the notes nearest its targets: above "oultre" (L10-11), below "frere" (L19-20) and above "tel" (L09). One target, "qu'il" (L12), was set aside because a stem and a note overlap there.
+- **Not done:** the pre-registration says the notes would be transcribed after the cipher was frozen. That was not done for f. 272 r. For f. 271 v, the notes were transcribed after its freeze.
+- **Not known:** whether the marks are contemporary. Some may be letters written by a decipherer, as on f. 271 v, and others may be checking marks. We have not examined the hand or the ink, and we do not claim either way.
+- A transcription now would be informative only, because the page was used for the K-C04 measure.
