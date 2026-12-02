@@ -1,8 +1,11 @@
 # Lars Grubbe to Gustav II Adolf, (Torgau) 30 October 1632 (Riksarkivet R0000791, images 259 and 260)
 
-Status: in progress (contributor's result: read in part, 141/158 words by sense = 89.2 %, 114/158 sure = 72.2 %;
-nomenclator 1253 and 16 other words unresolved; the other cipher leaves of the same file can still supply values, so
-no write-up yet). Catalogue lead 2569 stays as it is: its row is the maintainers' to change (see "Prior work").
+Status: in progress. **Already solved in the archive** (found 3 Dec 2026, after our reading): a later decipherment
+sheet of the whole letter is bound after it (images 262-264). Our contribution is an independent key with the source
+of every value, checked on the duplicate 260 and, fresh, on the end of the letter (image 261): 0.954 vs 0.308, PASS
+(172 letters, indicative). Nomenclator 1253 = "E. M:t(s)" (Your Majesty['s]). Our own reading of 260 stands at
+144/158 words by sense (91.1 %) with 1253; the sheet gives the rest. Catalogue lead 2569 stays as it is: its row is
+the maintainers' to change (see "Prior work").
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Lead 2569: Daniel Bourdeau, Riksarkivet paging sweep of 13 Nov 2026.
@@ -47,7 +50,7 @@ Caveat: many sure words rest on Salvius values or values from the sense, not on 
 `_check_reading` scores few sentences clean (8 % on `decryption.txt`): the decode is unspaced and its 1632 spelling
 (hafwer, thetta, knechtar, tysende) is far from the Swedish word list; the review read it sentence by sentence.
 
-## Prior work (checked 2 Dec 2026)
+## Prior work (checked 2-3 Dec 2026)
 - **Correction of the catalogue note on lead 2569.** The vetting of 14 Nov 2026 (issue #540) closed 2569 as printed in
   clear in *Arkiv till upplysning om svenska krigens historia* II. That holds for other letters of the run, not for
   this one. The volume prints Grubbe's letters of 28 Oct (no. 850, "Huruledes Hertig Georg ..."),
@@ -56,13 +59,52 @@ Caveat: many sure words rest on Salvius values or values from the sense, not on 
   befallning skrifver jag nu med all flijt oppå ..."). Checked on the OCR of archive.org `arkivtillupplys01mankgoog`.
   Nos. 850 and 855 report the same situation and figures (Arnheim's 1,600 horse and over 2,000 foot, the Elector's
   2,000 horse), which supports the reading but is not this letter.
-- Not checked: *Axel Oxenstiernas skrifter och brevväxling* (its second part holds letters to Oxenstierna, not to the
-  King) and *Handlingar rörande Skandinaviens historia*; no copy was searched for this letter.
+- **Already deciphered in the archive** (found 3 Dec 2026): the decipherment sheet of images 262-264 (see
+  "Neighbouring leaves"). So the letter is "already solved"; it is not printed as far as checked.
+- *Axel Oxenstiernas skrifter och brefvexling* (3 Dec 2026, archive.org OCR of series II vols. 1, 2, 5, 7, 8, 10, 11;
+  e.g. `rikskanslerenax00styfgoog`): no Grubbe letter of 30 Oct 1632 (series II prints letters to Oxenstierna; Grubbe
+  has no volume of his own there). *Handlingar rörande Skandinaviens historia* (archive.org OCR of the volumes
+  found, incl. the general register of its 40 parts, `handlingarrrand03scangoog`): Lars Grubbe only in documents of
+  1630 and 1633-1636. Volumes not on archive.org (AOSB I:7 and series II vols. 3, 4, 6, 9, 12-15) not checked.
 - This repository (main 8b048e9ed7): "Grubbe" and "R0000791" occur only in lead 2569 (`research/leads.json`); in
   `targets/` only as Lars Grubbe the correspondent or decipherer of other letters (camerarius1630, riksarkivet4284).
   Nothing in `catalogue.json` or `unsolved.htm`. Open pull requests (23): no file and no leads/catalogue diff naming
   Grubbe, R0000791 or 2569; no pull request or issue on Grubbe besides #540.
 - DECODE: no record for "Grubbe" (13 Nov 2026).
+
+## Neighbouring leaves and fresh test (3 Dec 2026)
+Images of R0000791 opened through the IIIF manifest (`https://lbiiif.riksarkivet.se/arkis!R0000791/manifest`, rights:
+Public Domain Mark 1.0); no image is added here.
+- **254**: left, the end of Grubbe's letter of 13 Oct 1632 (clear, printed in Arkiv II); right (folio 70), Grubbe,
+  Dorten by Dessau, 21 Oct 1632, cipher with contemporary interlinear glosses, pencil "Tryckt i Krigshist. Archiv II
+  N:o 847". The gloss over the cipher reads "Als E. M:tz Fotfolk hafwe wij lämnat widh Elffwen", and the cipher has
+  `74,27,82,1253,22,65,...` there; Arkiv II no. 847 prints the passage in italics: "Allt E. M:ts fotfolk hafve vi
+  lemnat vid Elfven".
+- **256**: left, address leaf ("Presentert i Arnstadt uthi Landt Düringen den 27 Octobris 1632"); right (folio 72),
+  Grubbe, Wittenberg 22 Oct 1632, cipher passages, pencil "Tryckt i Krigshist. Archiv II N:o 850" (but no. 850 in the
+  printed volume is dated Torgau 28 Oct: not resolved).
+- **258**: left, address leaf; right (folio 74), Grubbe, Torgau 28 Oct 1632, short cipher passages; a strip of figures
+  pasted at the right edge.
+- **261**: left page, the end of the cipher of our letter (7 lines and a margin column), "Datum Torgau den 30
+  Octobris A:o 1632", a clear postscript (the enemy joined with Pappenheim, Wallenstein's strength ...), signed
+  Grubbe; right page blank.
+- **262**: left, the address leaf of our letter ("An die Königl. Majt. zu Schweden", two seals); right, pencil "75a":
+  **a later decipherment sheet** headed "Torgau d. 30 Oktober 1632", "Stormechtigste Konung, Allernådigste herre",
+  which copies every cipher group of the letter and writes the plaintext letter under each group.
+- **263**: right, pencil "75b", the sheet continued; left, its end is on 264.
+- **264**: left, the last lines of the sheet; right (folio 76), Grubbe, Torgau 31 Oct 1632, cipher with interlinear
+  glosses, pencil "Tryckt i Krigshist. Archiv II N:o 854".
+
+**1253 = "E. M:t(s)"** (Ers/Eders Majestät[s], Your Majesty['s]): five times on the sheet (four in the 261 portion,
+"E.M:ts" once); glossed so over Grubbe's cipher of 21 Oct (254); printed so in Arkiv II no. 847. It fits our three
+places: "alla E. M:ts trouppar", "och E. M:t aht Behmen", "och at E. M:t sigh ... honom wid ... conjungrade". The
+"Gallits?"/"Cellits?" reading of the faint gloss on 259 was wrong. 1252 is also written "E.M:t" on the sheet.
+
+**Fresh test** (`dudout/fresh_test_261/`, see its `validation.txt`): `key.tsv` frozen as in commit 28afbb9612, the
+cipher of 261 (176 letter groups, never used for the key) and the sheet's letters, each timestamped (freetsa
+23:03:38, 23:09:00 and 23:09:34 GMT, 2 Dec) before one run. **A = 0.954 against 0.308 for the best of 200 permuted
+keys: PASS** (>= 0.85 and >= best + 0.30). 172 letters, under 300: indicative. This covers the non-gloss values too
+(Salvius 1633 and the sense), so they now have support on this letter.
 
 ## Key: what is validated and what is not
 - 28 codes from the glosses of 259 (+ 75 = g and 17 = s after the plate): checked on the glossed passage.
@@ -87,8 +129,8 @@ Line numbers are those of `dudout/transcription_260.txt` (L01-L38); "259 row n" 
 - 97 (260 L12) - read: no value, skipped; checked: image, decode.
 
 ## Remaining gaps
-- 1253 (three times, glossed "Gallits?" or "Cellits?": the troops of Celle, or Gallas?), 9987 - blocker: open-codes;
-  look for them on the other cipher leaves of R0000791 (254, 256, 258, 261-264).
+- 1253: resolved 3 Dec 2026, "E. M:t(s)" (see "Neighbouring leaves"). 9987 - blocker: open-codes; the decipherment
+  sheet (images 262-263) values it; not compared word by word with our reading.
 - uu, aa - blocker: open-codes; the Salvius word codes (uu. = af, aa. = medh) read well ("efter een deel af
   fotfolket", "sigh medh honom") but are not counted.
 - hotta, hkoningz - blocker: open-codes; word split, probably "widh otta dagars" and "widh Koningz(gretz)" (margin 75 30 25 82 12 = gretz,
@@ -98,10 +140,10 @@ Line numbers are those of `dudout/transcription_260.txt` (L01-L38); "259 row n" 
 - End of the letter - blocker: not-attempted (not opened).
 
 ## Escalation
-- [x] siblings: 260 is the duplicate of 259 and was used; the other cipher leaves of the run (254, 256, 258, 261-264,
-  263 with an interlinear plaintext) are not yet transcribed.
+- [x] siblings: 260 is the duplicate of 259 and was used; 261 (end of the letter) used for the fresh test; 254, 256,
+  258 and 264 are other letters (21, 22, 28 and 31 Oct), printed in Arkiv II.
 - [x] clear-pages: the clear text between the cipher passages is used for context.
-- [x] known-keys: five repository keys failed (13 Nov); the Salvius 1633 key gives a strong signal, not validated.
-- [~] print: Arkiv II checked (not there); AOSB and HSH not checked.
-- [x] key-rebuild: key from the contemporary glosses, measured once.
-- [ ] retry: a fresh test of the whole key needs a new portion in the same table, e.g. leaf 263, pre-registered first.
+- [x] known-keys: five repository keys failed (13 Nov); the Salvius 1633 key gives a strong signal, not validated alone.
+- [x] print: Arkiv II (not there), AOSB and HSH on archive.org (not there); the letter is deciphered in the archive.
+- [x] key-rebuild: key from the contemporary glosses, measured once on 260.
+- [x] retry: fresh test of the whole key on 261 against the decipherment sheet, pre-registered: PASS (indicative).

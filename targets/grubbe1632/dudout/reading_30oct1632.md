@@ -76,3 +76,15 @@ October (no. 854) and 4 November 1632 (no. 855), with their cipher passages in i
 situation: Duke Georg of Lüneburg's Swedish cavalry at Torgau, the foot near Magdeburg, the Brunswick foot not yet
 arrived, Arnheim coming with 1,600 horse and over 2,000 foot, the Elector of Saxony's 2,000 horse. Our letter of
 30 October is not among them (see NOTES.md). The figures of the last sentences fit nos. 850 and 855.
+
+
+## Addendum, 3 Dec 2026: 1253 and the decipherment sheet
+- 1253 = "E. M:t(s)" (Your Majesty['s]): written so five times on a later decipherment sheet of this letter bound after
+  it (images 262-264), glossed "E. M:tz" over the cipher of Grubbe's letter of 21 Oct 1632 (image 254) and printed
+  "Allt E. M:ts fotfolk" in that letter's ciphered passage (Arkiv II no. 847). So: "alla E. M:ts trouppar" (all Your
+  Majesty's troops), "och E. M:t aht Behmen" (and Your Majesty towards Bohemia), "och at E. M:t sigh ... honom wid ...
+  conjungrade" (and that Your Majesty should join him at ...). The three 1253 become read: 144/158 = 91.1 % by sense.
+- The sheet deciphers the whole letter, including the words we left unresolved. The letter is therefore already
+  solved in the archive; this reading and count are kept as our independent work, not as a first reading.
+- The end of the letter is on image 261 (left page): cipher, then "Datum Torgau den 30 Octobris A:o 1632", a clear
+  postscript and the signature.

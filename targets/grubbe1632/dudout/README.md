@@ -8,6 +8,7 @@
 | `decryption.txt` | the unedited decode of `transcription_260.txt` with `key.tsv`, line by line (L01-L38) |
 | `reading_30oct1632.md` | the reading (Swedish, holes marked), English translation, count and conjectures not counted |
 | `measure/` | the frozen files of the single pre-registered measurement (originals, in French, unchanged so the hashes check), the RFC 3161 timestamps (.tsq/.tsr) and `validation.txt` (English summary) |
+| `fresh_test_261/` | 3 Dec 2026: the fresh test of `key.tsv` (as in commit 28afbb9612, copy `key-PR1187.tsv`) on the end of the letter (image 261) against the later decipherment sheet (images 262-264): transcription, sheet letters, pre-registration, script, result, RFC 3161 timestamps, `validation.txt` |
 | `sign_check_0212/` | the blind sign plate: rule and its hash, specification, scripts, answers, answer-to-form mapping, `results.tsv`, README |
 
 Line numbers L01-L38 are those of `transcription_260.txt`. The French working notes number 260's lines from 0
