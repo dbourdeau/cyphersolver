@@ -25,6 +25,8 @@ RULE = {"ا": "1/1", "ب": "2/1", "ج": "3/1", "د": "4/1", "ه": "1/2", "و": "
         "ش": "3/6", "ت": "4/6", "ث": "1/7", "خ": "2/7", "ذ": "3/7", "ض": "1/8", "ظ": "2/8", "غ": "3/8"}
 _tg = Path(__file__).resolve().parents[1] / "targets" / "ljs51corpus" / "tree_glosses.json"
 TREES = {t["n"]: t for t in json.loads(_tg.read_text(encoding="utf-8"))["trees"]} if _tg.exists() else {}
+# pages that carry their own key figure in the write-up text (tools/build_ljs51_writeups.py PARTIAL_READ): no table added
+NO_TABLE = {"1r.2"}
 _cache = {}
 
 
@@ -161,7 +163,7 @@ def main():
         if not m:
             skipped += 1; continue
         chain = m.group(1).strip().replace("&#x27;", "'")
-        if inject(path, chain):
+        if chain not in NO_TABLE and inject(path, chain):
             done += 1
         else:
             skipped += 1

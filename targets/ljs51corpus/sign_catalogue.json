@@ -18804,9 +18804,10 @@
   },
   "12v.11": {
    "S1": {
-    "count": 2,
+    "count": 3,
     "letters": {
-     "ت": 2
+     "ت": 2,
+     "ث": 1
     },
     "instances": [
      {
@@ -18817,18 +18818,29 @@
       "k": 4,
       "letter": "ت",
       "how": "aligned",
-      "own": 0.581,
+      "own": 0.529,
       "flag": "relabel?"
      },
      {
       "n": 2,
       "image": "0084_0029",
       "folio": "12v",
+      "line": 12,
+      "k": 13,
+      "letter": "ث",
+      "how": "aligned",
+      "own": 0.388,
+      "flag": "relabel?"
+     },
+     {
+      "n": 3,
+      "image": "0084_0029",
+      "folio": "12v",
       "line": 13,
       "k": 4,
       "letter": "ت",
       "how": "aligned",
-      "own": 0.581,
+      "own": 0.602,
       "flag": "relabel?"
      }
     ]
@@ -18887,7 +18899,7 @@
       "line": 12,
       "k": 3,
       "letter": "و",
-      "how": "exact",
+      "how": "aligned",
       "own": 0.837,
       "flag": null
      }
@@ -18907,7 +18919,7 @@
       "k": 7,
       "letter": "ل",
       "how": "aligned",
-      "own": 0.899,
+      "own": 0.853,
       "flag": null
      },
      {
@@ -18918,7 +18930,7 @@
       "k": 9,
       "letter": "ل",
       "how": "aligned",
-      "own": 0.736,
+      "own": 0.759,
       "flag": null
      },
      {
@@ -18929,7 +18941,7 @@
       "k": 11,
       "letter": "ل",
       "how": "aligned",
-      "own": 0.862,
+      "own": 0.835,
       "flag": null
      },
      {
@@ -18940,7 +18952,7 @@
       "k": 3,
       "letter": "ل",
       "how": "aligned",
-      "own": 0.913,
+      "own": 0.872,
       "flag": null
      },
      {
@@ -18948,18 +18960,18 @@
       "image": "0084_0029",
       "folio": "12v",
       "line": 13,
-      "k": 6,
+      "k": 5,
       "letter": "ل",
       "how": "aligned",
-      "own": 0.905,
-      "flag": null
+      "own": 0.61,
+      "flag": "relabel?"
      }
     ]
    },
    "S5": {
-    "count": 2,
+    "count": 1,
     "letters": {
-     "س": 2
+     "س": 1
     },
     "instances": [
      {
@@ -18970,26 +18982,15 @@
       "k": 8,
       "letter": "س",
       "how": "aligned",
-      "own": 0.671,
-      "flag": null
-     },
-     {
-      "n": 2,
-      "image": "0084_0029",
-      "folio": "12v",
-      "line": 13,
-      "k": 5,
-      "letter": "س",
-      "how": "aligned",
-      "own": 0.671,
+      "own": null,
       "flag": null
      }
     ]
    },
    "S6": {
-    "count": 3,
+    "count": 2,
     "letters": {
-     "ا": 3
+     "ا": 2
     },
     "instances": [
      {
@@ -19000,7 +19001,7 @@
       "k": 10,
       "letter": "ا",
       "how": "aligned",
-      "own": 0.869,
+      "own": 0.846,
       "flag": null
      },
      {
@@ -19010,19 +19011,8 @@
       "line": 12,
       "k": 9,
       "letter": "ا",
-      "how": "exact",
-      "own": 0.889,
-      "flag": null
-     },
-     {
-      "n": 3,
-      "image": "0084_0029",
-      "folio": "12v",
-      "line": 12,
-      "k": 12,
-      "letter": "ا",
-      "how": "exact",
-      "own": 0.873,
+      "how": "aligned",
+      "own": 0.846,
       "flag": null
      }
     ]
@@ -19040,7 +19030,7 @@
       "line": 12,
       "k": 0,
       "letter": "م",
-      "how": "exact",
+      "how": "aligned",
       "own": 0.8,
       "flag": null
      },
@@ -19070,7 +19060,7 @@
       "line": 12,
       "k": 1,
       "letter": "ع",
-      "how": "exact",
+      "how": "aligned",
       "own": null,
       "flag": null
      }
@@ -19089,7 +19079,7 @@
       "line": 12,
       "k": 2,
       "letter": "ر",
-      "how": "exact",
+      "how": "aligned",
       "own": 0.806,
       "flag": null
      },
@@ -19119,7 +19109,7 @@
       "line": 12,
       "k": 4,
       "letter": "ف",
-      "how": "exact",
+      "how": "aligned",
       "own": 0.8,
       "flag": null
      },
@@ -19149,7 +19139,7 @@
       "line": 12,
       "k": 5,
       "letter": "ي",
-      "how": "exact",
+      "how": "aligned",
       "own": null,
       "flag": null
      }
@@ -19168,16 +19158,16 @@
       "line": 12,
       "k": 6,
       "letter": "ح",
-      "how": "exact",
+      "how": "aligned",
       "own": null,
       "flag": null
      }
     ]
    },
    "S13": {
-    "count": 2,
+    "count": 3,
     "letters": {
-     "ي": 2
+     "ي": 3
     },
     "instances": [
      {
@@ -19187,8 +19177,8 @@
       "line": 12,
       "k": 7,
       "letter": "ي",
-      "how": "exact",
-      "own": 0.807,
+      "how": "aligned",
+      "own": 0.721,
       "flag": null
      },
      {
@@ -19198,9 +19188,20 @@
       "line": 12,
       "k": 8,
       "letter": "ي",
-      "how": "exact",
-      "own": 0.807,
+      "how": "aligned",
+      "own": 0.693,
       "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0029",
+      "folio": "12v",
+      "line": 13,
+      "k": 6,
+      "letter": "ي",
+      "how": "aligned",
+      "own": 0.377,
+      "flag": "relabel?"
      }
     ]
    },
@@ -19217,7 +19218,7 @@
       "line": 12,
       "k": 10,
       "letter": "ب",
-      "how": "exact",
+      "how": "aligned",
       "own": 0.828,
       "flag": null
      },
@@ -19247,7 +19248,7 @@
       "line": 12,
       "k": 11,
       "letter": "ن",
-      "how": "exact",
+      "how": "aligned",
       "own": null,
       "flag": null
      }
@@ -19264,9 +19265,9 @@
       "image": "0084_0029",
       "folio": "12v",
       "line": 12,
-      "k": 13,
+      "k": 12,
       "letter": "ك",
-      "how": "exact",
+      "how": "aligned",
       "own": null,
       "flag": null
      }
@@ -19807,7 +19808,8 @@
    "S15": {
     "count": 2,
     "letters": {
-     "ا": 2
+     "ا": 1,
+     "ل": 1
     },
     "instances": [
      {
@@ -19827,7 +19829,7 @@
       "folio": "12v",
       "line": 10,
       "k": 6,
-      "letter": "ا",
+      "letter": "ل",
       "how": "exact",
       "own": 0.442,
       "flag": "relabel?"
@@ -24682,9 +24684,10 @@
   },
   "1r.2": {
    "S1": {
-    "count": 1,
+    "count": 5,
     "letters": {
-     "null": 1
+     "ب": 3,
+     "null": 2
     },
     "instances": [
      {
@@ -24693,28 +24696,9 @@
       "folio": "1r",
       "line": 2,
       "k": 0,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S2": {
-    "count": 2,
-    "letters": {
-     "null": 2
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 2,
-      "k": 1,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.836,
+      "letter": "ب",
+      "how": "exact",
+      "own": 0.835,
       "flag": null
      },
      {
@@ -24722,18 +24706,71 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 2,
+      "k": 1,
+      "letter": "ب",
+      "how": "exact",
+      "own": 0.838,
+      "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 2,
+      "k": 3,
+      "letter": "ب",
+      "how": "exact",
+      "own": 0.892,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 7,
+      "letter": null,
+      "how": "exact",
+      "own": 0.839,
+      "flag": "relabel?"
+     },
+     {
+      "n": 5,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
       "k": 3,
       "letter": null,
-      "how": "aligned",
-      "own": 0.836,
+      "how": "exact",
+      "own": 0.876,
       "flag": null
      }
     ]
    },
-   "S3": {
-    "count": 3,
+   "X1": {
+    "count": 1,
     "letters": {
-     "null": 3
+     "null": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
+      "k": 1,
+      "letter": null,
+      "how": "exact",
+      "own": null,
+      "flag": null
+     }
+    ]
+   },
+   "S2": {
+    "count": 11,
+    "letters": {
+     "ا": 5,
+     "null": 6
     },
     "instances": [
      {
@@ -24742,39 +24779,181 @@
       "folio": "1r",
       "line": 2,
       "k": 2,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.753,
-      "flag": "relabel?"
+      "letter": "ا",
+      "how": "exact",
+      "own": 0.864,
+      "flag": null
      },
      {
       "n": 2,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 7,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.859,
+      "line": 2,
+      "k": 4,
+      "letter": "ا",
+      "how": "exact",
+      "own": 0.898,
       "flag": null
      },
      {
       "n": 3,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 11,
+      "line": 2,
+      "k": 8,
+      "letter": "ا",
+      "how": "exact",
+      "own": 0.868,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 12,
+      "letter": "ا",
+      "how": "exact",
+      "own": 0.899,
+      "flag": null
+     },
+     {
+      "n": 5,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 4,
+      "k": 7,
+      "letter": "ا",
+      "how": "exact",
+      "own": 0.905,
+      "flag": null
+     },
+     {
+      "n": 6,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 5,
       "letter": null,
-      "how": "aligned",
-      "own": 0.839,
+      "how": "exact",
+      "own": 0.899,
+      "flag": null
+     },
+     {
+      "n": 7,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 8,
+      "letter": null,
+      "how": "exact",
+      "own": 0.91,
+      "flag": null
+     },
+     {
+      "n": 8,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 5,
+      "letter": null,
+      "how": "exact",
+      "own": 0.896,
+      "flag": null
+     },
+     {
+      "n": 9,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 9,
+      "letter": null,
+      "how": "exact",
+      "own": 0.877,
+      "flag": null
+     },
+     {
+      "n": 10,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
+      "k": 2,
+      "letter": null,
+      "how": "exact",
+      "own": 0.888,
+      "flag": null
+     },
+     {
+      "n": 11,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
+      "k": 6,
+      "letter": null,
+      "how": "exact",
+      "own": 0.909,
       "flag": null
      }
     ]
    },
-   "S4": {
-    "count": 2,
+   "S3": {
+    "count": 4,
     "letters": {
-     "null": 2
+     "م": 3,
+     "null": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 2,
+      "k": 5,
+      "letter": "م",
+      "how": "exact",
+      "own": 0.83,
+      "flag": "relabel?"
+     },
+     {
+      "n": 2,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 2,
+      "k": 10,
+      "letter": "م",
+      "how": "exact",
+      "own": 0.835,
+      "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 2,
+      "k": 12,
+      "letter": "م",
+      "how": "exact",
+      "own": 0.828,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 10,
+      "letter": null,
+      "how": "exact",
+      "own": 0.789,
+      "flag": "relabel?"
+     }
+    ]
+   },
+   "S4": {
+    "count": 8,
+    "letters": {
+     "ي": 4,
+     "null": 4
     },
     "instances": [
      {
@@ -24783,28 +24962,95 @@
       "folio": "1r",
       "line": 2,
       "k": 6,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.796,
-      "flag": "relabel?"
+      "letter": "ي",
+      "how": "exact",
+      "own": 0.873,
+      "flag": null
      },
      {
       "n": 2,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 5,
-      "k": 3,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.796,
+      "line": 2,
+      "k": 14,
+      "letter": "ي",
+      "how": "exact",
+      "own": 0.775,
       "flag": "relabel?"
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 4,
+      "k": 3,
+      "letter": "ي",
+      "how": "exact",
+      "own": 0.871,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 4,
+      "k": 8,
+      "letter": "ي",
+      "how": "exact",
+      "own": 0.91,
+      "flag": null
+     },
+     {
+      "n": 5,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 4,
+      "k": 12,
+      "letter": null,
+      "how": "exact",
+      "own": 0.868,
+      "flag": null
+     },
+     {
+      "n": 6,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 2,
+      "letter": null,
+      "how": "exact",
+      "own": 0.894,
+      "flag": null
+     },
+     {
+      "n": 7,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 4,
+      "letter": null,
+      "how": "exact",
+      "own": 0.851,
+      "flag": null
+     },
+     {
+      "n": 8,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
+      "k": 7,
+      "letter": null,
+      "how": "exact",
+      "own": 0.888,
+      "flag": null
      }
     ]
    },
    "S5": {
-    "count": 1,
+    "count": 8,
     "letters": {
-     "null": 1
+     "ر": 4,
+     "null": 4
     },
     "instances": [
      {
@@ -24813,16 +25059,94 @@
       "folio": "1r",
       "line": 2,
       "k": 7,
+      "letter": "ر",
+      "how": "exact",
+      "own": 0.866,
+      "flag": null
+     },
+     {
+      "n": 2,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 4,
+      "letter": "ر",
+      "how": "exact",
+      "own": 0.876,
+      "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 9,
+      "letter": "ر",
+      "how": "exact",
+      "own": 0.888,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 4,
+      "k": 9,
+      "letter": "ر",
+      "how": "exact",
+      "own": 0.826,
+      "flag": "relabel?"
+     },
+     {
+      "n": 5,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 1,
       "letter": null,
-      "how": "aligned",
-      "own": null,
+      "how": "exact",
+      "own": 0.805,
+      "flag": "relabel?"
+     },
+     {
+      "n": 6,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 8,
+      "letter": null,
+      "how": "exact",
+      "own": 0.879,
+      "flag": null
+     },
+     {
+      "n": 7,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 10,
+      "letter": null,
+      "how": "exact",
+      "own": 0.86,
+      "flag": null
+     },
+     {
+      "n": 8,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
+      "k": 8,
+      "letter": null,
+      "how": "exact",
+      "own": 0.856,
       "flag": null
      }
     ]
    },
    "S6": {
-    "count": 2,
+    "count": 5,
     "letters": {
+     "ل": 3,
      "null": 2
     },
     "instances": [
@@ -24831,29 +25155,62 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 2,
-      "k": 10,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.528,
+      "k": 9,
+      "letter": "ل",
+      "how": "exact",
+      "own": 0.685,
       "flag": "relabel?"
      },
      {
       "n": 2,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 13,
+      "line": 4,
+      "k": 2,
+      "letter": "ل",
+      "how": "exact",
+      "own": 0.845,
+      "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 4,
+      "k": 5,
+      "letter": "ل",
+      "how": "exact",
+      "own": 0.877,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 9,
       "letter": null,
-      "how": "aligned",
-      "own": 0.528,
-      "flag": "relabel?"
+      "how": "exact",
+      "own": 0.881,
+      "flag": null
+     },
+     {
+      "n": 5,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 6,
+      "letter": null,
+      "how": "exact",
+      "own": 0.875,
+      "flag": null
      }
     ]
    },
    "S7": {
-    "count": 1,
+    "count": 3,
     "letters": {
-     "null": 1
+     "و": 3
     },
     "instances": [
      {
@@ -24862,58 +25219,40 @@
       "folio": "1r",
       "line": 2,
       "k": 11,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S8": {
-    "count": 3,
-    "letters": {
-     "null": 3
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 2,
-      "k": 12,
-      "letter": null,
-      "how": "aligned",
+      "letter": "و",
+      "how": "exact",
       "own": 0.757,
-      "flag": null
+      "flag": "relabel?"
      },
      {
       "n": 2,
       "image": "0084_0006",
       "folio": "1r",
       "line": 3,
-      "k": 9,
-      "letter": null,
-      "how": "relabelled",
-      "own": 0.779,
+      "k": 6,
+      "letter": "و",
+      "how": "exact",
+      "own": 0.709,
       "flag": null
      },
      {
       "n": 3,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
+      "line": 3,
       "k": 8,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.624,
+      "letter": "و",
+      "how": "exact",
+      "own": 0.734,
       "flag": "relabel?"
      }
     ]
    },
-   "S9": {
-    "count": 2,
+   "S8": {
+    "count": 4,
     "letters": {
-     "null": 2
+     "ن": 3,
+     "null": 1
     },
     "instances": [
      {
@@ -24922,9 +25261,99 @@
       "folio": "1r",
       "line": 2,
       "k": 13,
+      "letter": "ن",
+      "how": "exact",
+      "own": 0.838,
+      "flag": null
+     },
+     {
+      "n": 2,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 2,
+      "k": 15,
+      "letter": "ن",
+      "how": "exact",
+      "own": 0.884,
+      "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 2,
+      "letter": "ن",
+      "how": "exact",
+      "own": 0.804,
+      "flag": null
+     },
+     {
+      "n": 4,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 7,
+      "k": 4,
       "letter": null,
-      "how": "aligned",
-      "own": 0.711,
+      "how": "exact",
+      "own": 0.865,
+      "flag": null
+     }
+    ]
+   },
+   "S9": {
+    "count": 1,
+    "letters": {
+     "غ": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 0,
+      "letter": "غ",
+      "how": "exact",
+      "own": null,
+      "flag": null
+     }
+    ]
+   },
+   "S10": {
+    "count": 1,
+    "letters": {
+     "ض": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 1,
+      "letter": "ض",
+      "how": "exact",
+      "own": null,
+      "flag": null
+     }
+    ]
+   },
+   "S11": {
+    "count": 2,
+    "letters": {
+     "ف": 2
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 3,
+      "k": 3,
+      "letter": "ف",
+      "how": "exact",
+      "own": 0.739,
       "flag": "relabel?"
      },
      {
@@ -24932,66 +25361,28 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 3,
-      "k": 5,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.711,
+      "k": 11,
+      "letter": "ف",
+      "how": "exact",
+      "own": 0.739,
       "flag": "relabel?"
-     }
-    ]
-   },
-   "S10": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 2,
-      "k": 14,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S11": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 2,
-      "k": 15,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
      }
     ]
    },
    "S12": {
     "count": 1,
     "letters": {
-     "null": 1
+     "ذ": 1
     },
     "instances": [
      {
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 2,
-      "k": 16,
-      "letter": null,
-      "how": "aligned",
+      "line": 3,
+      "k": 5,
+      "letter": "ذ",
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -25000,7 +25391,7 @@
    "S13": {
     "count": 1,
     "letters": {
-     "null": 1
+     "س": 1
     },
     "instances": [
      {
@@ -25008,17 +25399,18 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 3,
-      "k": 3,
-      "letter": null,
-      "how": "aligned",
+      "k": 7,
+      "letter": "س",
+      "how": "exact",
       "own": null,
       "flag": null
      }
     ]
    },
    "S14": {
-    "count": 1,
+    "count": 2,
     "letters": {
+     "ه": 1,
      "null": 1
     },
     "instances": [
@@ -25027,18 +25419,29 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 3,
-      "k": 4,
+      "k": 10,
+      "letter": "ه",
+      "how": "exact",
+      "own": 0.821,
+      "flag": "relabel?"
+     },
+     {
+      "n": 2,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 1,
       "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
+      "how": "exact",
+      "own": 0.821,
+      "flag": "relabel?"
      }
     ]
    },
    "S15": {
     "count": 1,
     "letters": {
-     "null": 1
+     "ق": 1
     },
     "instances": [
      {
@@ -25046,17 +25449,18 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 3,
-      "k": 6,
-      "letter": null,
-      "how": "aligned",
+      "k": 13,
+      "letter": "ق",
+      "how": "exact",
       "own": null,
       "flag": null
      }
     ]
    },
    "S16": {
-    "count": 2,
+    "count": 3,
     "letters": {
+     "ت": 1,
      "null": 2
     },
     "instances": [
@@ -25064,40 +25468,51 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 10,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.82,
+      "line": 4,
+      "k": 0,
+      "letter": "ت",
+      "how": "exact",
+      "own": 0.868,
       "flag": null
      },
      {
       "n": 2,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 12,
+      "line": 4,
+      "k": 11,
       "letter": null,
-      "how": "aligned",
-      "own": 0.82,
+      "how": "exact",
+      "own": 0.818,
       "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 2,
+      "letter": null,
+      "how": "exact",
+      "own": 0.793,
+      "flag": "relabel?"
      }
     ]
    },
    "S17": {
     "count": 1,
     "letters": {
-     "null": 1
+     "ع": 1
     },
     "instances": [
      {
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 8,
-      "letter": null,
-      "how": "aligned",
+      "line": 4,
+      "k": 1,
+      "letter": "ع",
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -25106,17 +25521,17 @@
    "S18": {
     "count": 1,
     "letters": {
-     "null": 1
+     "ك": 1
     },
     "instances": [
      {
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 10,
-      "letter": null,
-      "how": "aligned",
+      "line": 4,
+      "k": 4,
+      "letter": "ك",
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -25125,17 +25540,17 @@
    "S19": {
     "count": 1,
     "letters": {
-     "null": 1
+     "ز": 1
     },
     "instances": [
      {
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 11,
-      "letter": null,
-      "how": "aligned",
+      "line": 4,
+      "k": 6,
+      "letter": "ز",
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -25151,42 +25566,31 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 12,
+      "line": 4,
+      "k": 10,
       "letter": null,
-      "how": "aligned",
+      "how": "exact",
       "own": null,
       "flag": null
      }
     ]
    },
    "S21": {
-    "count": 2,
+    "count": 1,
     "letters": {
-     "null": 2
+     "null": 1
     },
     "instances": [
      {
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 13,
+      "line": 5,
+      "k": 0,
       "letter": null,
-      "how": "aligned",
-      "own": 0.762,
-      "flag": "relabel?"
-     },
-     {
-      "n": 2,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 3,
-      "k": 16,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.762,
-      "flag": "relabel?"
+      "how": "exact",
+      "own": null,
+      "flag": null
      }
     ]
    },
@@ -25200,10 +25604,10 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 15,
+      "line": 5,
+      "k": 3,
       "letter": null,
-      "how": "aligned",
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -25219,10 +25623,48 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 3,
-      "k": 17,
+      "line": 5,
+      "k": 4,
       "letter": null,
-      "how": "aligned",
+      "how": "exact",
+      "own": null,
+      "flag": null
+     }
+    ]
+   },
+   "S24": {
+    "count": 1,
+    "letters": {
+     "null": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 6,
+      "letter": null,
+      "how": "exact",
+      "own": null,
+      "flag": null
+     }
+    ]
+   },
+   "S25": {
+    "count": 1,
+    "letters": {
+     "null": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 11,
+      "letter": null,
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -25238,16 +25680,16 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 5,
-      "k": 1,
+      "line": 6,
+      "k": 0,
       "letter": null,
-      "how": "aligned",
+      "how": "exact",
       "own": null,
       "flag": null
      }
     ]
    },
-   "S32": {
+   "S27": {
     "count": 1,
     "letters": {
      "null": 1
@@ -25257,16 +25699,35 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 5,
-      "k": 0,
+      "line": 6,
+      "k": 3,
       "letter": null,
-      "how": "aligned",
+      "how": "exact",
       "own": null,
       "flag": null
      }
     ]
    },
-   "S33": {
+   "S28": {
+    "count": 1,
+    "letters": {
+     "null": 1
+    },
+    "instances": [
+     {
+      "n": 1,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 6,
+      "k": 7,
+      "letter": null,
+      "how": "exact",
+      "own": null,
+      "flag": null
+     }
+    ]
+   },
+   "S29": {
     "count": 2,
     "letters": {
      "null": 2
@@ -25276,182 +25737,27 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 5,
-      "k": 4,
+      "line": 6,
+      "k": 11,
       "letter": null,
-      "how": "aligned",
-      "own": 0.645,
+      "how": "exact",
+      "own": 0.808,
       "flag": "relabel?"
      },
      {
       "n": 2,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 3,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.645,
-      "flag": "relabel?"
-     }
-    ]
-   },
-   "S34": {
-    "count": 3,
-    "letters": {
-     "null": 3
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 2,
-      "k": 4,
-      "letter": null,
-      "how": "relabelled",
-      "own": 0.859,
-      "flag": null
-     },
-     {
-      "n": 2,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 6,
-      "letter": null,
-      "how": "aligned",
-      "own": 0.807,
-      "flag": null
-     },
-     {
-      "n": 3,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 10,
-      "letter": null,
-      "how": "relabelled",
-      "own": 0.819,
-      "flag": null
-     }
-    ]
-   },
-   "S35": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 7,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S36": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 8,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S37": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 9,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S38": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 12,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S39": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 14,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S40": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 6,
+      "line": 7,
       "k": 0,
       "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
+      "how": "exact",
+      "own": 0.808,
+      "flag": "relabel?"
      }
     ]
    },
-   "S41": {
+   "S30": {
     "count": 1,
     "letters": {
      "null": 1
@@ -25461,67 +25767,10 @@
       "n": 1,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 6,
-      "k": 1,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S42": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 6,
+      "line": 7,
       "k": 5,
       "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S43": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 6,
-      "k": 6,
-      "letter": null,
-      "how": "aligned",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S44": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 6,
-      "k": 9,
-      "letter": null,
-      "how": "aligned",
+      "how": "exact",
       "own": null,
       "flag": null
      }
@@ -188986,11 +189235,25 @@
    "image": "0084_0029",
    "line": 11,
    "k": 4,
-   "letter": null,
+   "letter": "ت",
    "how": "aligned",
-   "own": 0.581,
-   "best_label": "S5",
-   "best": 0.648,
+   "own": 0.529,
+   "best_label": "S4",
+   "best": 0.639,
+   "kind": "relabel?",
+   "folio": "12v"
+  },
+  {
+   "chain": "12v.11",
+   "label": "S1",
+   "image": "0084_0029",
+   "line": 12,
+   "k": 13,
+   "letter": "ث",
+   "how": "aligned",
+   "own": 0.388,
+   "best_label": "S9",
+   "best": 0.487,
    "kind": "relabel?",
    "folio": "12v"
   },
@@ -189000,11 +189263,39 @@
    "image": "0084_0029",
    "line": 13,
    "k": 4,
-   "letter": null,
+   "letter": "ت",
    "how": "aligned",
-   "own": 0.581,
+   "own": 0.602,
    "best_label": "S13",
-   "best": 0.691,
+   "best": 0.708,
+   "kind": "relabel?",
+   "folio": "12v"
+  },
+  {
+   "chain": "12v.11",
+   "label": "S4",
+   "image": "0084_0029",
+   "line": 13,
+   "k": 5,
+   "letter": "ل",
+   "how": "aligned",
+   "own": 0.61,
+   "best_label": "S13",
+   "best": 0.705,
+   "kind": "relabel?",
+   "folio": "12v"
+  },
+  {
+   "chain": "12v.11",
+   "label": "S13",
+   "image": "0084_0029",
+   "line": 13,
+   "k": 6,
+   "letter": "ي",
+   "how": "aligned",
+   "own": 0.377,
+   "best_label": "S4",
+   "best": 0.889,
    "kind": "relabel?",
    "folio": "12v"
   },
@@ -189014,7 +189305,7 @@
    "image": "0084_0029",
    "line": 10,
    "k": 2,
-   "letter": null,
+   "letter": "ا",
    "how": "relabelled",
    "own": 0.628,
    "best_label": "S4",
@@ -189028,7 +189319,7 @@
    "image": "0084_0029",
    "line": 10,
    "k": 4,
-   "letter": null,
+   "letter": "ا",
    "how": "exact",
    "own": 0.442,
    "best_label": "S10",
@@ -189042,7 +189333,7 @@
    "image": "0084_0029",
    "line": 10,
    "k": 6,
-   "letter": null,
+   "letter": "ل",
    "how": "exact",
    "own": 0.442,
    "best_label": "S7",
@@ -189290,57 +189581,85 @@
   },
   {
    "chain": "1r.2",
+   "label": "S1",
+   "image": "0084_0006",
+   "line": 5,
+   "k": 7,
+   "letter": null,
+   "how": "exact",
+   "own": 0.839,
+   "best_label": "S2",
+   "best": 0.892,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
    "label": "S3",
    "image": "0084_0006",
    "line": 2,
-   "k": 2,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.753,
-   "best_label": "S21",
-   "best": 0.843,
+   "k": 5,
+   "letter": "م",
+   "how": "exact",
+   "own": 0.83,
+   "best_label": "S6",
+   "best": 0.889,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S4",
-   "image": "0084_0006",
-   "line": 2,
-   "k": 6,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.796,
-   "best_label": "S34",
-   "best": 0.853,
-   "kind": "relabel?",
-   "folio": "1r"
-  },
-  {
-   "chain": "1r.2",
-   "label": "S4",
+   "label": "S3",
    "image": "0084_0006",
    "line": 5,
-   "k": 3,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.796,
-   "best_label": "S34",
-   "best": 0.859,
-   "kind": "relabel?",
-   "folio": "1r"
-  },
-  {
-   "chain": "1r.2",
-   "label": "S6",
-   "image": "0084_0006",
-   "line": 2,
    "k": 10,
    "letter": null,
-   "how": "aligned",
-   "own": 0.528,
+   "how": "exact",
+   "own": 0.789,
    "best_label": "S8",
-   "best": 0.744,
+   "best": 0.875,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
+   "label": "S4",
+   "image": "0084_0006",
+   "line": 2,
+   "k": 14,
+   "letter": "ي",
+   "how": "exact",
+   "own": 0.775,
+   "best_label": "S6",
+   "best": 0.879,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
+   "label": "S5",
+   "image": "0084_0006",
+   "line": 4,
+   "k": 9,
+   "letter": "ر",
+   "how": "exact",
+   "own": 0.826,
+   "best_label": "S4",
+   "best": 0.873,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
+   "label": "S5",
+   "image": "0084_0006",
+   "line": 5,
+   "k": 1,
+   "letter": null,
+   "how": "exact",
+   "own": 0.805,
+   "best_label": "S6",
+   "best": 0.874,
    "kind": "relabel?",
    "folio": "1r"
   },
@@ -189348,111 +189667,139 @@
    "chain": "1r.2",
    "label": "S6",
    "image": "0084_0006",
-   "line": 6,
-   "k": 13,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.528,
-   "best_label": "S34",
-   "best": 0.844,
+   "line": 2,
+   "k": 9,
+   "letter": "ل",
+   "how": "exact",
+   "own": 0.685,
+   "best_label": "S7",
+   "best": 0.797,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S8",
-   "image": "0084_0006",
-   "line": 6,
-   "k": 8,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.624,
-   "best_label": "S3",
-   "best": 0.826,
-   "kind": "relabel?",
-   "folio": "1r"
-  },
-  {
-   "chain": "1r.2",
-   "label": "S9",
+   "label": "S7",
    "image": "0084_0006",
    "line": 2,
-   "k": 13,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.711,
+   "k": 11,
+   "letter": "و",
+   "how": "exact",
+   "own": 0.757,
    "best_label": "S3",
-   "best": 0.794,
+   "best": 0.857,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S9",
+   "label": "S7",
    "image": "0084_0006",
    "line": 3,
-   "k": 5,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.711,
-   "best_label": "S16",
-   "best": 0.833,
+   "k": 8,
+   "letter": "و",
+   "how": "exact",
+   "own": 0.734,
+   "best_label": "S6",
+   "best": 0.899,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S21",
+   "label": "S11",
    "image": "0084_0006",
    "line": 3,
-   "k": 13,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.762,
-   "best_label": "S34",
-   "best": 0.82,
+   "k": 3,
+   "letter": "ف",
+   "how": "exact",
+   "own": 0.739,
+   "best_label": "S4",
+   "best": 0.845,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S21",
+   "label": "S11",
    "image": "0084_0006",
    "line": 3,
-   "k": 16,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.762,
-   "best_label": "S3",
-   "best": 0.817,
+   "k": 11,
+   "letter": "ف",
+   "how": "exact",
+   "own": 0.739,
+   "best_label": "S5",
+   "best": 0.873,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S33",
+   "label": "S14",
    "image": "0084_0006",
-   "line": 5,
-   "k": 4,
-   "letter": null,
-   "how": "aligned",
-   "own": 0.645,
-   "best_label": "S16",
-   "best": 0.788,
+   "line": 3,
+   "k": 10,
+   "letter": "ه",
+   "how": "exact",
+   "own": 0.821,
+   "best_label": "S5",
+   "best": 0.898,
    "kind": "relabel?",
    "folio": "1r"
   },
   {
    "chain": "1r.2",
-   "label": "S33",
+   "label": "S14",
    "image": "0084_0006",
    "line": 6,
-   "k": 3,
+   "k": 1,
    "letter": null,
-   "how": "aligned",
-   "own": 0.645,
-   "best_label": "S34",
-   "best": 0.776,
+   "how": "exact",
+   "own": 0.821,
+   "best_label": "S2",
+   "best": 0.885,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
+   "label": "S16",
+   "image": "0084_0006",
+   "line": 6,
+   "k": 2,
+   "letter": null,
+   "how": "exact",
+   "own": 0.793,
+   "best_label": "S5",
+   "best": 0.861,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
+   "label": "S29",
+   "image": "0084_0006",
+   "line": 6,
+   "k": 11,
+   "letter": null,
+   "how": "exact",
+   "own": 0.808,
+   "best_label": "S4",
+   "best": 0.884,
+   "kind": "relabel?",
+   "folio": "1r"
+  },
+  {
+   "chain": "1r.2",
+   "label": "S29",
+   "image": "0084_0006",
+   "line": 7,
+   "k": 0,
+   "letter": null,
+   "how": "exact",
+   "own": 0.808,
+   "best_label": "S2",
+   "best": 0.869,
    "kind": "relabel?",
    "folio": "1r"
   },
