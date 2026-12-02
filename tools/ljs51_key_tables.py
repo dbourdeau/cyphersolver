@@ -27,6 +27,13 @@ _tg = Path(__file__).resolve().parents[1] / "targets" / "ljs51corpus" / "tree_gl
 TREES = {t["n"]: t for t in json.loads(_tg.read_text(encoding="utf-8"))["trees"]} if _tg.exists() else {}
 # pages that carry their own key figure in the write-up text (tools/build_ljs51_writeups.py PARTIAL_READ): no table added
 NO_TABLE = {"1r.2"}
+# companion ciphers written up on pages of their own (tools/build_ljs51_writeups.py EXISTING): page, and where the key
+# came from, for the table's opening sentence
+COMPANIONS = {
+    "106v.6": ("qaysarani1350.html", "the key recovered above (the compiler&rsquo;s solution is lost with the end of the "
+                                     "volume; the transcription counts 89 signs, and the snippets place those that have a box in the sign list)"),
+    "48r.8": ("ljs51f48r.html", "the key recovered above"),
+}
 _cache = {}
 
 
@@ -61,7 +68,7 @@ def glyph(image, tile, px=34, prefix=""):
             f'background-position:{x:.1f}px {y:.1f}px;background-size:{16 * 32 * s:.1f}px auto;width:{px}px;height:{px}px"></span>')
 
 
-def key_section(chain, num="03", trees=False, h3=None):
+def key_section(chain, num="03", trees=False, h3=None, source=None):
     """The Key section of one cipher's write-up, or '' when the catalogue has no signs for it. trees=True: the
     tree-script page's sub-section (an h3 inside its section 04, every tree by letter)."""
     cat, signs = _data()
@@ -105,7 +112,7 @@ what was counted: the two ṣād trees and the damaged lām (#49) discussed abov
 have lost its dot) and 3/5 under a nūn gloss (#69), which need a second look at the manuscript.
 Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by its branches, which there agree with the compiler&rsquo;s plaintext.
 The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
-             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in the key rebuilt from {'the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the compiler&rsquo;s plaintext'}
+             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in {source or ('the key rebuilt from ' + ('the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the compiler&rsquo;s plaintext'))}
 ({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
 <a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.
 The last column gives the sign&rsquo;s shape across the whole book: the same drawn shape in other ciphers, whatever letter it stands for there
@@ -167,6 +174,18 @@ def main():
             done += 1
         else:
             skipped += 1
+    # the two companion ciphers have their own write-ups: the table closes their section 02 (how the key was recovered)
+    for chain, (page, source) in COMPANIONS.items():
+        cp = DOCS / page
+        if not cp.exists():
+            continue
+        text = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", cp.read_text(encoding="utf-8"), flags=re.S)
+        block = key_section(chain, h3="Every sign, as drawn on the page", source=source)
+        m = re.search(r'<h2 id="reading"', text)
+        if block and m:
+            text = text[:m.start()] + block + "\n\n" + text[m.start():]
+            done += 1
+        cp.write_text(text, encoding="utf-8", newline="\n")
     # the tree script has its own write-up: every tree by letter at the end of its section 04
     tp = DOCS / "ljs51-tree-script.html"
     if tp.exists():
