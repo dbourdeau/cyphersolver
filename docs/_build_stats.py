@@ -1,9 +1,9 @@
-"""Scoreboard for index.html, computed from the result tables in ../README.md.
+"""Scoreboard for index.html, computed from the results ledger, ../results.json (read through _results.py).
 
 Run  python _build_stats.py  from docs/ (then _build_site.py as usual). Idempotent: rewrites the block between
 <!-- stats:start --> and <!-- stats:end -->, inserting it after <main> the first time, and adds the jump link.
 
-Categories are the README's own sections, one per outcome method (docs/_methods.py, George Lasry's categories):
+Categories are the ledger's own sections, one per outcome method (docs/_methods.py, George Lasry's categories):
   ct, extpt, adjpt   the key recovered here: ciphertext-only, from external plaintext, from adjacent plaintext
   extkey, known      an existing key applied: one matched here from elsewhere, or one already identified
   deciph             an existing complete decipherment transcribed and checked
@@ -16,7 +16,6 @@ import json, re, pathlib, html, datetime, hashlib
 from bisect import bisect_right
 
 HERE = pathlib.Path(__file__).parent
-README = HERE.parent / 'README.md'
 INDEX = HERE / 'index.html'
 YEAR_NOW = datetime.date.today().year
 
@@ -26,7 +25,7 @@ SECTIONS = [(M.KEY[m], M.SECTION[m]) for m in M.METHODS] + [('active', '### In p
 # Rows whose date carries no year but can be bracketed: placed at the latest possible year. Egmond: to the grand maître (Montmorency, from 1526); Charles died June 1538.
 YEAR_BRACKET = {'Charles of Egmond': 1537}
 OFF_TIMELINE = ('Kaliningrad bottle post',)  # counted in the ledger, not drawn on the timeline (BC/BCE rows are left off by parse_year)
-OVERRIDE = {}  # README row text -> category, for rows filed in a table that does not match their outcome
+OVERRIDE = {}  # ledger row text -> category, for rows filed in a table that does not match their outcome
 LABEL = {M.KEY[m]: M.LABEL[m] for m in M.METHODS}
 LABEL.update(na='not a cipher or not reachable', active='in progress')
 COLOR = {  # CSS variables from style.css
@@ -75,25 +74,13 @@ def strip_md(s):
     return html.unescape(s).strip()
 
 def load():
-    text = README.read_text(encoding='utf-8')
+    import _results as R
     items = []
     for cat, head in SECTIONS:
-        i = text.find(head)
-        if i < 0:
-            continue
-        j = text.find('\n### ', i + 1); j = len(text) if j < 0 else j
-        k = text.find('\n## ', i + 1)
-        if 0 <= k < j: j = k
-        cols = []
-        for line in text[i:j].splitlines():
-            if line.startswith('| Target'):
-                cols = [c.strip() for c in line.strip().strip('|').split('|')]
+        for r in R.rows():
+            if r['key'] != cat:
                 continue
-            if not line.startswith('| ') or line.startswith('|---'):
-                continue
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            if len(cells) < 2:
-                continue
+            cols, cells = r['columns'], r['cells']
             name, date = strip_md(cells[0]), cells[1]
             c = cat
             for key, dest in OVERRIDE.items():
@@ -104,7 +91,7 @@ def load():
             head2 = cols[-2] if len(cols) >= 4 else ''
             when = strip_md(cells[2]) if len(cells) >= 5 else ''
             ext = strip_md(cells[cols.index('Extent')]) if 'Extent' in cols and len(cells) == len(cols) else ''
-            folders = re.findall(r'targets/([\w.-]+)/', cells[-1])
+            folders = r['folders']
             items.append(dict(ext=ext, name=name, folders=folders, outside=outside(folders), date=date.strip(), year=parse_year(date) or next((y for k, y in YEAR_BRACKET.items() if name.startswith(k)), None), cat=c, note=note,
                               notehead=head2, when=when, whenhead=cols[2] if len(cols) >= 5 else '',
                               href=m.group(1) if m else ''))
