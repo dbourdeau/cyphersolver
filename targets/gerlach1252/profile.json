@@ -992,6 +992,15 @@
    ],
    "what": "Integration of PR #1143 (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): planche-2511.patch applied to transcription.txt, decryption.txt and reading.md (8 lines, 8 lines, 3 lines); translation.md p.13 '[laid]' -> 'laid'. Read counts by the README word rule (25 Nov 2026 owner's rule: a blind shape call removed the marks): before 1,260 of 1,394 = 0.904, after 1,268 of 1,394 = 0.910 (recount here, whitespace tokens of reading.md with '?', '[' or ']': 143 of 1,814 before, 135 of 1,813 after). Doubtful signs in transcription.txt 96 -> 89, figure-4 24 -> 17. RECOUNT section 3b (0.993 'read by sense', probable and restored words counted as read) is not the project's rule and is not used. outcome.sign_check recorded (10 targets, 3/3 controls). Class and state unchanged (read in part). The crops were not compared with the full scans (Wellcome IIIF refused by the session's proxy).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Claims review of docs/gerlach1252.html by a separate reader (model session for the maintainers) after the #1047/#1143 integration; fixes applied by Claude (AI agent) for Daniel Bourdeau: fraction_read_unit 'words' (the chip showed a token share), old 90%/1,395 counts in the manifest blurb, findings line, keys.json and SOLVED_RANKING, Kohn-only signs that do occur in pp.20-178, the owed spot-check, credits for the PR #686 and #930 passes and the sign plate, the superseded pp.161-170 gap.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1005,6 +1014,7 @@
   ],
   "fraction_read": 0.91,
   "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
   "fraction_read_source": "reading.md, words of the 17 pages and parts: 1,268 of 1,394 read with no '?' and no bracketed supply or hole = 91.0% (holes: words with a doubtful letter, supplied or restored words, gaps; recounted at integration, 12 Nov 2026: 1,259 of 1,395, 90.3%; two words of p.7 settled on the image on 14 Nov 2026, giving 1,260 of 1,394 = 90.4%; Brice Dudout's blind sign plate of 26 Nov 2026 (PR #1143, dudout/RECOUNT-2511.md section 3a, applied 2 Dec 2026) read 8 words of pp.8-13 on the shape: 1,260 -> 1,268 of 1,394 = 0.910, recounted here from reading.md before and after the patch, 8 fewer words with a mark). The contributor's sign-level figures are firm 92.4% (p.8), 80.5% (p.9), 86.2% (p.10), 96.1% (p.13), 95.7% (p.19), 'probable' 97% to 99%; those are his rule, not the README's. pp.124-137 (16 Nov 2026, separate text entry): strict letter count of a blind decode, 5,667 of 6,097 = 92.9% (judge/JUDGE_NOTES.txt); not merged into the 91.0% word count above; docs/_check_reading.py gives the reading file a clean share of 0.239, so that text entry is 'decoded, not read'. pp.138, 139, 140, 150 (16 Nov 2026, separate text entry, blind decode with key_v2): strict letter count 1,573 of 1,652 = 95.2% (blind/p138-150/judge/JUDGE_NOTES.txt); not merged; _check_reading clean share 0.294, so 'decoded, not read'. pp.141-160 (24 Nov 2026, separate text entry, three blind batches with key_v2): strict letter counts 4,054/4,085 = 99.2%, 3,875/3,973 = 97.5%, 3,965/4,007 = 98.95% (98.20% with long-s f as E) (blind/p141-160/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.466, so 'decoded, not read'. pp.20-123 and 161-178 (28 Nov 2026, twelve text entries, blind batches D-O with key_v2): strict letter counts 51,219 of 53,341 = 96.0% overall, 88.8% (F) to 97.9% per batch (blind/p20-178/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.089 to 0.585 per batch, so 'decoded, not read'.",
   "codes_open": {
    "open": 0,
@@ -1034,6 +1044,20 @@
    {
     "who": "mcbratney",
     "role": "transcription",
+    "note": "pp.124-137 and pp.138, 139, 140, 150: blind transcription and decode (key_v2 diagnosed and built for the second), with Claude; PR #686",
+    "date": "2026-11-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/686"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "pp.141-160: blind transcription and decode in three batches with key_v2, with Claude; PR #930",
+    "date": "2026-11-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/930"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
     "note": "pp.20-123 and 161-178: blind transcription in twelve batches with key_v2, decode, judges and shuffle controls, draft German reading and English translation, with Claude; PR #1047",
     "date": "2026-11-28",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1047"
@@ -1049,6 +1073,13 @@
     "role": "verification",
     "note": "decoder re-run (348/348 lines); p.7 re-read on the Wellcome image: 45 doubtful 4-shapes confirmed, three sign corrections (souil, wolet, ruret), p.7 doubtful signs 54 -> 7; VERIFY_dudout_20261114.md",
     "date": "2026-11-14"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "blind sign plate gerlach1252-2511: ten doubtful figure-4 signs of pp.8-13, controls 3/3, eight read on the shape (dudout/RECOUNT-2511.md)",
+    "date": "2026-11-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1143"
    }
   ],
   "gaps": [
@@ -1075,7 +1106,7 @@
    {
     "item": "Values of Kohn's groups that are 'Kohn sheet only, not yet seen in text' (e GT, x 4X and LX, y II and UPA, z ZH)",
     "blocker": "too-short",
-    "detail": "these signs do not occur in the pages read; the values are as the sheet gives them by order, untested."
+    "detail": "these signs do not occur in pp.7-19; the values are as the sheet gives them by order, untested. In the blind pass of pp.20-178 (28 Nov 2026) LX, II, UPA, ZH and 4C do occur, not yet checked on the images (NOTES, Transcription doubts)."
    },
    {
     "item": "pp.124-137: four systematic one-letter slips in the decode (l for u/v 195, r for u 72, g for d/k 57, f for long s 27; 351 of 398 wrong letters)",
@@ -1088,9 +1119,9 @@
     "detail": "first pass of record; a re-read of those signs on the images is the next step. The g/k (ARW/OAR) shape difference rests on 5 crops."
    },
    {
-    "item": "pp.141-160 (24 Nov 2026): slips of the first pass (A 31 E; B 83 E and 15 N, of them 34 r for u/v and 12 f for long s; C 41 E, 1 N); pp.161-170 (scans 0164-0173) not done; the page label of scan 0150 (p.157, written 157a by the blind reader)",
+    "item": "pp.141-160 (24 Nov 2026): slips of the first pass (A 31 E; B 83 E and 15 N, of them 34 r for u/v and 12 f for long s; C 41 E, 1 N); the page label of scan 0150 (p.157, written 157a by the blind reader)",
     "blocker": "not-attempted",
-    "detail": "First pass of record. A re-read of the slipped signs on the images, a fourth batch for pp.161-170 and a check of scan 0150's number on the volume are the next steps."
+    "detail": "First pass of record. A re-read of the slipped signs on the images and a check of scan 0150's number on the volume are the next steps (pp.161-170 were done as batch N of the blind pass of 28 Nov 2026, PR #1047)."
    },
    {
     "item": "pp.20-123 and 161-178 (28 Nov 2026): slips of the first pass (E 1,661, N 461 letters over twelve batches) and the recurring key slips (q/w, d/z, r/z, r/u-v, f/long s, p/q, g/d-k, l/k, c/r)",
