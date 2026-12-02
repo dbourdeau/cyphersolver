@@ -178,6 +178,25 @@ word division, capitals and punctuation added" now lists these exceptions. Hole 
 class in the profile were not changed, and 0.930 is under the 95% read bar. The write-up page shows the reading and
 its old header inside a generated block, which a rebuild refreshes.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r1862` apply `decode.py`'s effective key (`../r1874/key2.json` plus
+`key_over.json`, minus its `_open` list) to `tx/groups.txt` and compare the result with the Reading section of
+`tx/R1862_reading.md`. The letter is one run (the reading's paragraphs do not follow the manuscript lines); the clear
+passages are left out on both sides. The clerk's eight slips are replayed as written, with the value of the written
+group, so the reading's marked corrections show as marked differences. P2 L22 is a hole except its last group, 6270
+*in*, which the reading reads as the start of *intero*. In the reading `[5349]` and `[…]` are holes and `[?word]` is
+compared as plain letters (a doubtful division, not an emendation). Words are counted over the reading.
+
+502 of 529 reading words are the key's output (94.9%; 1,246 of 1,255 valued groups); 25 open codes are not counted.
+The other 25 words differ and were all marked already (the slips and the supplied letters of 16 Nov), but four marks
+sat on a letter the alignment matched to the key and left the difference outside: the key gives *ecelso*, *sprezo*,
+*segreteza* and *spla*. These marks were widened or moved, no letter changed: *e[cc]elso*, *spre[zz]o*,
+*segrete[zz]a* and *Sp[agna]* (the l the key gives is now marked beside the gap), with a dated note in the
+reading's header. The replay now finds every difference marked; one word, *[di]*, is added by the reading. The
+number of bracketed words is unchanged, so the hole rate of 16 Nov stands. The check is weaker than for a period key:
+the key was rebuilt partly from this letter (`key_over.json`), though most values come from the sibling R1874.
+
 ## Remaining gaps
 
 - 12 code-group tokens (0.9%) of the word/name band: 6443 x2, 6279 x2, 6478 x2, 5349, 5370, 51708, 5378, 5379, 6241 - blocker: no-key-material; R1874's decipherment does not cover that band, no other letter in this cipher survives on DECODE, and the ASVe key registers that do (Codice Amadi reg. 1269, Busta 4 regs. 8/16/18) are a century older. Alphabetical brackets: 5370 is a "par-" word, 5349 "papal(i)" (I, 30 Sept 2026); 5378/5379 fall between "piu" and "qual"; 6279 between "molto" and "non"; 6443 after "suo"; 6478 between "poc" and "tio".

@@ -23,6 +23,8 @@ w791 is headed "5 Teile" and each part carries "teil / urachi / n gruppen / 26 7
 33 (the catalogue read the first as 29). Our count is 39, 30, 37, 31, 33: part 3 has four struck groups on the frame, one of
 which must be real. It ends "nr 34298 p roem 4 Ludendorff". It is the Ludendorff telegram: GRHQU is Grosses Hauptquartier.
 
+2 Dec 2026 (decision by Daniel Bourdeau, issue #1161 follow-up): w769, w716, w592 and w791 are also catalogue 3410-3413, imported from Lasry's WWI Cipher Repository (frames 1257, 1258, 1260, 1264, "unidentified"); set counted: false with a "same telegram as catalogue 656" note and links both ways.
+
 ## The clear words
 
 These are facts on the frames. What they stand for is open.

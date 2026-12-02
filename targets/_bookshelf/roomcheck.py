@@ -1,6 +1,6 @@
 """Check the reading-room shelves in a headless browser: no lent book may stand inside another object.
 
-    python -I targets/_bookshelf/roomcheck.py [--port 8981] [--rooms damascus,mogila] [--shots DIR]
+    python -I targets/_bookshelf/roomcheck.py [--port 8981] [--rooms damascus,mogila,sultanhasan] [--shots DIR]
 
 Serve docs/ first (python -m http.server 8981 --bind 127.0.0.1 --directory docs). For each room the viewer is loaded,
 the shelf is waited for, and every lent book's box is tested against
@@ -73,13 +73,14 @@ MEASURE = r"""(eps)=>{
   return boxes.map(b=>({id:b.id, half:b.o.half.map(x=>+x.toFixed(3)), hits:b.hits.slice(0,8), total:b.hits.length}));
 }"""
 
-ROOMS = {'damascus': 'index.html?view=shelf&dbg', 'mogila': 'index.html?embed&room=mogila&view=shelf&dbg'}
+ROOMS = {'damascus': 'index.html?view=shelf&dbg', 'mogila': 'index.html?embed&room=mogila&view=shelf&dbg',
+         'sultanhasan': 'index.html?embed&room=sultanhasan&view=shelf&dbg'}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--port', type=int, default=8981)
-    ap.add_argument('--rooms', default='damascus,mogila')
+    ap.add_argument('--rooms', default='damascus,mogila,sultanhasan')
     ap.add_argument('--shots', default=None)
     ap.add_argument('--eps', type=float, default=.01)
     ap.add_argument('--width', type=int, default=400)
@@ -92,7 +93,7 @@ def main():
             pg = br.new_page(viewport={'width': 1300, 'height': 850})
             errs = []
             pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
-            pg.goto(f'http://127.0.0.1:{a.port}/ljs51-book/{ROOMS[room]}', wait_until='load', timeout=180000)
+            pg.goto(f'http://127.0.0.1:{a.port}/library/{ROOMS[room]}', wait_until='load', timeout=180000)
             ok = False
             for _ in range(240):
                 try:

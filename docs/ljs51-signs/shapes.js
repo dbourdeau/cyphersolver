@@ -1,5 +1,5 @@
 // The signs of Penn LJS 51 grouped by shape across ciphers (shapes.json, from targets/ljs51corpus/shapes/page.py).
-// Tiles come from the 3D viewer's glyph sprites (../ljs51-book/glyphs/<image>.jpg, 32-px tiles, 16 a row).
+// Tiles come from the 3D viewer's glyph sprites (../library/glyphs/<image>.jpg, 32-px tiles, 16 a row).
 (async () => {
   const $ = id => document.getElementById(id);
   let data;
@@ -10,7 +10,7 @@
   const fol = k => k >= 999 ? '' : `${Math.floor(k / 2)}${k % 2 ? 'v' : 'r'}`;
   const tile = ([c, l, let_, n, img, t], cap = c) =>
     `<a class="g" href="index.html#${encodeURIComponent(c)}/${encodeURIComponent(l)}" title="Cipher ${esc(c)}, sign ${esc(l)}${let_ ? ' = ' + let_ : ''}, ${n}× in the cipher. Open its row in the sign list.">` +
-    `<i style="width:${PX}px;height:${PX}px;background-image:url(../ljs51-book/glyphs/${img}.jpg);background-position:${-(t % 16) * PX}px ${-Math.floor(t / 16) * PX}px;background-size:${16 * PX}px auto"></i>` +
+    `<i style="width:${PX}px;height:${PX}px;background-image:url(../library/glyphs/${img}.jpg);background-position:${-(t % 16) * PX}px ${-Math.floor(t / 16) * PX}px;background-size:${16 * PX}px auto"></i>` +
     `<b lang="ar">${let_ || '&nbsp;'}</b><small>${esc(cap)}</small></a>`;
   const letters = g => g.letters.map(([l, n]) => `<bdi class="lt"><span lang="ar">${l}</span>&thinsp;${n}</bdi>`).join(" · ");
   const big = G.filter(g => g.ciphers >= 3);

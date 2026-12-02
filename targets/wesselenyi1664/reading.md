@@ -3,13 +3,15 @@
 Cipher runs in **bold**, deciphered with the key in `key.py` (reversed alphabet, 24=a … 1=z, vowel homophones 25=a,
 26=e, 28=o, 29=u; the alphabet of DECODE key R672). Clear text transcribed from the image; `(?)` marks a doubtful
 clear-text word. Struck words in ⟦ ⟧. Codes left as [60], [64].
+[x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none (python
+docs/_replay.py wesselenyi1664 lists each against the key).
 
 Heading (top centre): "S…zzi" (?), not read with confidence; perhaps a name or "Secreti(?)".
 
 > Castrorum(?) mutationes etiam necessariae essent, quo facto, si Dominus **Generalis [60]** regimenta Dominorum
 > **Haster, Snaidau** et **Spork** coniungeret, possent ad minimum **tria millia hominum constituere**, quibus
 > **si adiungerentur** adhuc **duo millia peditum**, ut cum illis **nos ad [64] in castris** collo-caremus, quam
-> necessitatem videns **[64]** forte promptius **praesidium Maiestatis Vestrae reciperent**. Quod si vero illud
+> necessitatem videns **[64]** forte promptius **pr[a]esidium Maiestatis Vestr[a]e reciperent**. Quod si vero illud
 > **sponte et benevole acceptare nollent**, extunc de ulterioribus faciendis **actionibus temporis occasioni nos**
 > accommodari ⟦…⟧ debebimus, quia hoc est certum(?), quod ista **nux** ⟦tandem aliquando necessario⟧
 > **durissima** tandem aliquando necessario **frangi** debet. Alioquin non esset bonum, si hoc modo **ab indusio**

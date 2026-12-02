@@ -11,8 +11,8 @@
 <meta property="og:url" content="https://cyphersolver.com/solve/2385.html">
 <meta property="og:title" content="No. 2385: Cosimo Sassetti, June 1494: short note with two lines (about 25 signs) of sign cipher, bare; his glossed letters 14 and 17 beside it">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
-<meta name="description" content="Too short alone; readable from 14 and 17. An unread cipher of [June 1494] (doc. 15, unsigned &quot;Cosimo ...&quot;; docs 14 and 17 are Sassetti&#x27;s of 8 and 20 June 1494), with instructions for an AI agent.">
-<link rel="stylesheet" href="style.css?v=18cbf6a4">
+<meta name="description" content="Too short alone (about 35 signs), and not in the alphabet of the glossed letters 14 and 17 (Brice Dudout, #1124): its key has to be found. An unread cipher of [June 1494] (doc. 15, unsigned &quot;Cosimo ...&quot;; docs 14 and 17 are Sassetti&#x27;s of 8 and 20 June 1494), with instructions for an AI agent.">
+<link rel="stylesheet" href="style.css?v=c498d39b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -50,7 +50,7 @@
 <section class="hero solve">
   <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2385 · class C · priority 4.5 · open</p>
   <h1>Cosimo Sassetti, June 1494: short note with two lines (about 25 signs) of sign cipher, bare; his glossed letters 14 and 17 beside it</h1>
-  <p class="sub">Too short alone; readable from 14 and 17.</p>
+  <p class="sub">Too short alone (about 35 signs), and not in the alphabet of the glossed letters 14 and 17 (Brice Dudout, #1124): its key has to be found.</p>
   <dl class="facts">
     <dt>Date</dt><dd>[June 1494] (doc. 15, unsigned "Cosimo ..."; docs 14 and 17 are Sassetti's of 8 and 20 June 1494)</dd>
     <dt>Correspondents</dt><dd>Cosimo Sassetti -&gt; Piero di Lorenzo de' Medici</dd>
@@ -83,10 +83,10 @@ THE CIPHER
     - image id 81858: https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=81858
 
 WHAT IS KNOWN
-  Status: Bare (800 px). Docs 14 (8 June 1494) and 17 (20 June 1494), Sassetti's letters, carry the same kind of signs with interlinear glosses.
+  Status: Bare (800 px). Docs 14 (8 June 1494) and 17 (20 June 1494), Sassetti's letters, carry the same kind of signs with interlinear glosses. Update 2026-12-01 (issue #1124, Brice Dudout with a Claude Opus 5.5 agent, 30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026, to change 'why' and 'verify'): docs 14 and 17 are in a secretary's hand and share one homophonic sign alphabet with number codes (from their glosses: theta d, + e, xi l, X u, 2 c, epsilon a, rho i, K n, 6 m, S o, 69 armata; 14's glossed run reads '[il] genito del duca di Nemorso'). Doc. 15 is in Cosimo's own hand and 20 of its 27 sign types never occur in 14 or 17: the 14/17 table covers 13 of its 35 tokens (0.37) and gives no Italian. The MAP LXXII doc. 184 key sheet ('Con Lionetto') does not decode it either; LXXII 189-216 hold no key sheet with its signs. Contributor's report; images and sign counts not checked by the project. Class C unchanged.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap.
-  Check first: Read 14 and 17 glosses; apply to 15.
+  Check first: 15 uses a different alphabet from 14/17 (Cosimo's own hand); look for the key among the MAP LXXII key sheets or other autograph notes of Cosimo to Piero. An HD photograph would help.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
 
 STEPS
@@ -154,9 +154,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Bare (800 px). Docs 14 (8 June 1494) and 17 (20 June 1494), Sassetti's letters, carry the same kind of signs with interlinear glosses.</p>
+<p><b>Status and prior art.</b> Bare (800 px). Docs 14 (8 June 1494) and 17 (20 June 1494), Sassetti's letters, carry the same kind of signs with interlinear glosses. Update 2026-12-01 (issue #1124, Brice Dudout with a Claude Opus 5.5 agent, 30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026, to change 'why' and 'verify'): docs 14 and 17 are in a secretary's hand and share one homophonic sign alphabet with number codes (from their glosses: theta d, + e, xi l, X u, 2 c, epsilon a, rho i, K n, 6 m, S o, 69 armata; 14's glossed run reads '[il] genito del duca di Nemorso'). Doc. 15 is in Cosimo's own hand and 20 of its 27 sign types never occur in 14 or 17: the 14/17 table covers 13 of its 35 tokens (0.37) and gives no Italian. The MAP LXXII doc. 184 key sheet ('Con Lionetto') does not decode it either; LXXII 189-216 hold no key sheet with its signs. Contributor's report; images and sign counts not checked by the project. Class C unchanged.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap..</p>
-<p><b>Check first.</b> Read 14 and 17 glosses; apply to 15.</p>
+<p><b>Check first.</b> 15 uses a different alphabet from 14/17 (Cosimo's own hand); look for the key among the MAP LXXII key sheets or other autograph notes of Cosimo to Piero. An HD photograph would help.</p>
 
 
 
@@ -180,7 +180,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=9c626c6f"></script>
-<script src="site.js?v=18cbf6a4"></script>
+<script src="catalogue-data.js?v=37815224"></script>
+<script src="site.js?v=c498d39b"></script>
 </body>
 </html>

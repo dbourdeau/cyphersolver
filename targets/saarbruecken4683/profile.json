@@ -183,7 +183,7 @@
   {
    "date": "2026-11-28",
    "kind": "verification",
-   "what": "Blind shape review by Brice Dudout (plate saarbruecken4683-2711: 12 targets, 3 hidden controls passed 3/3, selection rule and integration criteria hashed beforehand, review/plate_2711/). Applied by the rule: the mark before 'Duc' is an H in clear (word leaves the count); würde and Marquis certain; M[e]z read {Maz} and Rechtsgeleh[r]te[r] read {Rechtsgelehrten}, both probable; [s]ondern and {Sach} unchanged; 293 writes 253 and 184 (copying slips against 283/284 of the original). 290r-v now 284 words, 248 certain (87.3 %), 27 probable, 6 restored, 3 unresolved; strict 213/284 = 75.0 %.",
+   "what": "Blind shape review by Brice Dudout (plate saarbruecken4683-2711: 12 targets, 3 hidden controls passed 3/3, selection rule and integration criteria hashed beforehand, review/plate_2711/). Applied by the rule: the mark before 'Duc' is an H in clear (word leaves the count); würde and Marquis certain; M[e]z read {Maz} and Rechtsgeleh[r]te[r] read {Rechtsgelehrten}, both probable; [s]ondern and {Sach} unchanged; 293 writes 253 and 184 (corrected 1 Dec 2026: 253 Kaiser, 184 Reich, i.e. 'Kaiser und Reich', not copying slips; the original's 283 to be checked on the image). 290r-v now 284 words, 248 certain (87.3 %), 27 probable, 6 restored, 3 unresolved; strict 213/284 = 75.0 %.",
    "result": "worked"
   },
   {
@@ -211,6 +211,24 @@
    "date": "2026-12-01",
    "kind": "verification",
    "what": "Integration of the last commit of PR #1008 (0d96dd5d, blind shape plate), decision by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau: outcome kept as reclassified at the 28 Nov integration (read from existing decipherment; first_break false, the decipherment of the time being the first break; the method 'key recovered based on adjacent plaintext' removed). The plate's recount taken in: fol. 290 248 certain of 284 (read_share 0.863 -> 0.873), fraction_read 0.827 -> 0.835 (arithmetic checked; images not seen). No contributors.json change: lasaar is already on main.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Run order of fol. 293 against fol. 279r-v (Brice Dudout, PR #1158): each of the 54 runs of three or more numbers with exactly one exact occurrence in the copy placed (41 of 54); their positions follow the original's order without exception (longest increasing subsequence 41/41, Kendall tau 1.0; 200 random permutations at most 14). Protocol written and hashed just before the computation in the same session (local hash only, sha256 e1dcbfb2...; result expected from the first comparison). Protocol and output not in the repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Integration of PR #1158 (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): 184 = Reich confirmed in the key-building glosses (frozen/working T1-T4: 247v, 280v, 311r, 315v, 316r, 336v; ARBITRE-336-321.tsv 336r L14), so 'copying slips' withdrawn; key.tsv gains 'A 184 reich' as a context-dependent exception (decode.py still decodes 184 as m; decryption_293.txt unchanged); reading_293.md l.7 <Kaÿserin> -> <Kaiser> (the copy writes 253, Kaiser in key.tsv) and translation 'Empress' -> 'Emperor'. Counts unchanged.",
    "result": "worked"
   }
  ],

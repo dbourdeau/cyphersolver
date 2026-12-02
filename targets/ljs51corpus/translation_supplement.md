@@ -68,3 +68,11 @@ The referent of *al-ṣaghīr* (“the little one”) is implicit. The rendering
 *Taʿrīfāt* defines *taqlīd* as following another’s word or deed without examining the proof. The repeated *yajūz*
 suggests a joke about doing something on the strength of the other person’s ruling. The earlier rendering was “by way
 of imitation.”
+
+## 1r.2 (cipher f. 1r l.2-7; no written copy, red letters over the signs)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not deciphered.]
+
+(confidence: medium for verse 1; not checked by an Arabist.) Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion (from زأر, to roar); its commoner sense, from زار, is "visitor", which would give "whose fury surpasses every visitor". For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).

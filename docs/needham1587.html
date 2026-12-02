@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Francis Needham to Walsingham before Sluys, 28 July 1587</title>
 <meta name="description" content="Francis Needham&rsquo;s letter to Walsingham from Leicester&rsquo;s fleet before Sluys, 28 July 1587 (BL Harley MS 287 ff." data-full="Francis Needham&rsquo;s letter to Walsingham from Leicester&rsquo;s fleet before Sluys, 28 July 1587 (BL Harley MS 287 ff. 39–40, DECODE R8479, catalogued as from &ldquo;Needham&rdquo; to an unknown recipient). The cipher is a three-grid pigpen. The key was recovered from a few words glossed at the time on the same pages and the alphabetical order of the grids, and all the unglossed runs were deciphered.">
-<link rel="stylesheet" href="style.css?v=18cbf6a4">
+<link rel="stylesheet" href="style.css?v=c498d39b">
 <meta name="date" content="2026-09-21">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,7 +60,7 @@
 <div class="parties"><figure class="party recipient"><img src="portrait_francis-walsingham.jpg" width="192" height="192" decoding="async" alt="Francis Walsingham" title="Francis Walsingham: Portrait, Attributed to John de Critz. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Francis Walsingham</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the transcriptions &darr;</a></p><!-- /readjump -->
   <p class="sub">British Library, Harley MS 287 ff. 39&ndash;40 (DECODE R8479): Walsingham&rsquo;s servant with Leicester&rsquo;s relief fleet writes of the failure to relieve Sluys. The cipher is a pigpen alphabet. The long cipher passages of f. 39v had no decipherment. The key was recovered from a handful of words glossed at the time on the same pages and from the alphabetical order of the grids, and every run was deciphered; one word stays uncertain. The key is said to survive in BL Add MS 5935, which was not consulted.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: complete &middot; <a href="atlas.html#slug=needham1587">On the map</a></p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
 <div class="seal solved" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
@@ -103,7 +103,7 @@
 
 <h2 id="the-reading-of-f-39v"><span class="num">03</span> The decipherment of f. 39v</h2>
 <figure class="creveal" data-src="reveal/needham1587.json"></figure>
-<p>Cipher in italics; clear words around it paraphrased where the clear text was not transcribed in full.</p>
+<p>Cipher in italics; clear words around it paraphrased where the clear text was not transcribed in full. The reading drops the <i>e</i> of the cipher&rsquo;s <i>wante of intellegence</i> and writes <i>intelligence</i>; in the reading file these letters are marked in brackets (<i>wan[t] of intell[i]gence</i>). Applied to the transcription, the key gives 41 of the 43 cipher words exactly; of the other two, one is unread and one is this marked word.</p>
 <ul>
 <li>&ldquo;&hellip; we had <em>want of intelligence</em> these five days last past &hellip; [no] <em>advise</em> out of the <em>enemyes campe nor the towne</em>&rdquo; (the last four words glossed at the time).</li>
 <li>&ldquo;and we were so far from knowing what was meet to be done at that time [that] we <em>knewe not whether there was any bridge or not, or whether there were any at the chanel</em>.&rdquo;</li>
@@ -155,9 +155,12 @@ advise     aduise
 enemyes    enemyes
 campe nor the towne campe nor the towne</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/needham1587/texts/f39v_reading.md">f39v_reading.md</a></p><pre translate="no"># Copied verbatim from NOTES.md, section &#x27;Reading of f. 39v&#x27; (22 Oct 2026): the cipher runs in their clear context.
+# [x] (added 1 Dec 2026, here and in NOTES.md): a letter the reading gives where the key gives another or none,
+# found by the key replay (docs/_replay.py): the key gives &#x27;wanteofintellegence&#x27;; the reading leaves out the e
+# after want (bracketed beside the gap, wan[t]) and writes intell[i]gence for the cipher&#x27;s intellegence.
 ## Reading of f. 39v (cipher in italics; clear text paraphrased where not transcribed)
 
-- **A**: &quot;... we had *want of intelligence* these five days last past ...&quot; — the gloss &quot;advise&quot; above the next
+- **A**: &quot;... we had *wan[t] of intell[i]gence* these five days last past ...&quot; — the gloss &quot;advise&quot; above the next
   cipher word: &quot;we could have no *advise* out of the *enemyes campe nor the towne*&quot;.
 - **C–D**: &quot;and we were so far from knowing what was meet to be done at that time [that] we *knewe not whether
   there was any bridge or not, or whether there were any at the chanel*&quot;.
@@ -183,13 +186,13 @@ up to &quot;the bridge&quot; across the haven: Parma had closed the channel with
 <p class="muted">Transcription, key and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/needham1587"><code translate="no">targets/needham1587/</code></a> in the repository.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Francis Needham to Walsingham before Sluys, 28 July 1587”, Cyphersolver, posted 21 September 2026, updated 7 November 2026, repository commit c39da6ab1f, https://cyphersolver.com/needham1587.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Francis Needham to Walsingham before Sluys, 28 July 1587”, Cyphersolver, posted 21 September 2026, updated 7 November 2026, repository commit c39da6ab1f, https://cyphersolver.com/needham1587.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-needham1587,
+<p class="citetext">Daniel Bourdeau, “Francis Needham to Walsingham before Sluys, 28 July 1587”, Cyphersolver, posted 21 September 2026, updated 2 December 2026, repository commit cab0e3f709, https://cyphersolver.com/needham1587.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Francis Needham to Walsingham before Sluys, 28 July 1587”, Cyphersolver, posted 21 September 2026, updated 2 December 2026, repository commit cab0e3f709, https://cyphersolver.com/needham1587.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-needham1587,
   author = {Daniel Bourdeau},
   title = {Francis Needham to Walsingham before Sluys, 28 July 1587},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 21 September 2026, updated 7 November 2026, repository commit c39da6ab1f},
+  note = {posted 21 September 2026, updated 2 December 2026, repository commit cab0e3f709},
   url = {https://cyphersolver.com/needham1587.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -200,8 +203,8 @@ up to &quot;the bridge&quot; across the haven: Parma had closed the channel with
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="guise1587.html" rel="prev">&larr; Guise to Merc&oelig;ur, May&ndash;June 1587 1587</a><a href="vieuville1587.html" rel="next">Nevers to La Vieuville 1587 1587 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+needham1587&amp;page=https%3A%2F%2Fcyphersolver.com%2Fneedham1587.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=18cbf6a4" defer></script>
-<script src="zoom.js?v=18cbf6a4" defer></script>
-<script src="site.js?v=18cbf6a4"></script>
+<script src="solve-replay.js?v=c498d39b" defer></script>
+<script src="zoom.js?v=c498d39b" defer></script>
+<script src="site.js?v=c498d39b"></script>
 </body>
 </html>

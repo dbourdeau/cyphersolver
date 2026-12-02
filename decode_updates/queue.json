@@ -16435,15 +16435,17 @@
   "dudout_dorffler1773": {
    "writeup": null,
    "key": {
-    "none": "key record proposed below; the key itself is Mike German's transcription, cited, not copied here"
+    "file": "research/dudout_dorffler1773/original_key/key_original.json",
+    "lang": "DE",
+    "how": "original key 'Clavis Positiva et Resolutiva mit Resident Dörfler', Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (Steps Ventures), github.com/steps-re/dorffler-cipher commit 5916c9a, CC BY 4.0, copied with his permission (PR #742, 1 Dec 2026)"
    },
-   "cite": "Mike German (Steps Ventures), transcription of the original key, https://github.com/steps-re/dorffler-cipher (data/key_original.json), reported in dbourdeau/cyphersolver PR #742, 24 Nov 2026; research/dudout_dorffler1773/ (Brice Dudout's TABLE-C04 and Mike German's german2026 test)",
+   "cite": "Mike German (Steps Ventures), transcription of the original key, https://github.com/steps-re/dorffler-cipher (data/key_original.json, commit 5916c9a, CC BY 4.0; copied as research/dudout_dorffler1773/original_key/key_original.json), reported in dbourdeau/cyphersolver PR #742, 24 Nov 2026; research/dudout_dorffler1773/ (Brice Dudout's TABLE-C04 and Mike German's german2026 test)",
    "fields": {},
    "records": {},
    "new_records": [
     {
      "shelfmark": "Riksarkivet, Stockholm, Chifferklaver vol. 3, III:20",
-     "what": "Key: \"Clavis Positiva et Resolutiva mit Resident Dörfler\", the original key of the Swedish resident Dörffler's despatches from Warsaw (Riksarkivet, Diplomatica Polonica 19/100-103; catalogue 1772 and 1773 here). Numeric nomenclator: nulls 1-13, 155 and 349 upward (so 10 is a null, not e), letters, syllables and words. Found and transcribed by Mike German (steps-re/dorffler-cipher, data/key_original.json; issue/PR #742, 24 Nov 2026). By his figures it scores 75.8% of the clerk's letters on the held-out half of 19/100-103 against 73.9% for TABLE-C04 + fills (shuffled 14%); his figures, not rerun here. No Dörffler key or letter is on DECODE (checked 2 Nov 2026). Suggested as a new DECODE key record, linked to the 19/100-103 ciphertexts if those are added. Image rights stay with Riksarkivet.",
+     "what": "Key: \"Clavis Positiva et Resolutiva mit Resident Dörfler\", the original key of the Swedish resident Dörffler's despatches from Warsaw (Riksarkivet, Diplomatica Polonica 19/100-103; catalogue 1772 and 1773 here). Numeric nomenclator: nulls 1-13, 155 and 349 upward (so 10 is a null, not e), letters, syllables and words. Found and transcribed by Mike German (steps-re/dorffler-cipher, data/key_original.json; issue/PR #742, 24 Nov 2026). By his figures it scores 75.8% of the clerk's letters on the held-out half of 19/100-103 against 73.9% for TABLE-C04 + fills (best of 200 shuffled original keys 17.4%); rerun here 2 Dec 2026 (research/dudout_dorffler1773/original_key/evaluation_2026-12-02.txt). The transcription (CC BY 4.0, credit 'Mike German (Steps Ventures)') can go with the record. No Dörffler key or letter is on DECODE (checked 2 Nov 2026). Suggested as a new DECODE key record, linked to the 19/100-103 ciphertexts if those are added. Image rights stay with Riksarkivet.",
      "sent": false
     }
    ]
@@ -16470,6 +16472,18 @@
      "sent": false
     }
    }
+  },
+  "montcalm1758c": {
+   "skip": "No DECODE record: ANOM COL F3 15 f.194 (Montcalm to the Marine minister, Carillon, 1 Sep 1758) is not on DECODE (known.py on 'COL F3 15' and 'Montcalm', 1 Dec 2026: no DECODE hit; a grep of the local DECODE harvest research/catalogue_harvest/decode for Montcalm and Carillon finds nothing); DECODE itself was not searched again. Nothing to correct. If a record is made, the transcription (targets/montcalm1758c/cipher.txt) and the period decipherment (gloss.txt) could go with it, status Decrypted (read at the time), with Brice Dudout's agreement."
+  },
+  "wellington1922b": {
+   "skip": "No DECODE record for CEHM-Carso DCXXI.6.624.1, DCXXI.7.647.1 or DCXXI.7.657.2 (known.py on the DECODE harvest dumps, 1 Dec 2026: no hit for these shelfmarks, record 91779 or Wellington of 1922); nothing on DECODE to correct or add."
+  },
+  "vaudreuil1760b": {
+   "skip": "Not on DECODE: no record for this despatch (ANOM COL F3 16 ff.115-119; lead 1208 vetting, decode_search 'Vaudreuil' and 'Moreau', 14 Nov 2026: 0 records); nothing to correct or transcribe for DECODE. Transcription, gloss and table test are in targets/vaudreuil1760b/ (Brice Dudout)."
+  },
+  "villeneuve1737maurepas": {
+   "skip": "Not on DECODE: no record for Archives nationales AE/B/I/414 (Villeneuve to Maurepas, 18 Feb and 2 Apr 1737) or for its glossed letters of 9 and 29 Jul 1737 (catalogue 538 vetting, 2 Nov 2026: DECODE harvest list and known.py searched); nothing to correct. Candidate new records only with the Archives nationales' leave: the reproduction is private (not distributed). The two letters are decoded, not read (key K2 from the volume's period decipherments, not validated: held-out test of K1 0.661 against 0.85); transcription in targets/villeneuve1737maurepas/transcription.txt."
   }
  }
 }

@@ -20,34 +20,42 @@ translator's English or the Spanish clear, given for the sense.
 
 | telegram | certain | probable | restored | unresolved | words |
 |---|---|---|---|---|---|
-| T35 (25 Jun, Guajardo) | 8 | 7 | 0 | 3 | 18 |
+| T35 (25 Jun, Guajardo) | 9 | 10 | 0 | 1 | 20 |
 | T36 (25 Jun, Cárdenas) | 11 | 0 | 0 | 0 | 11 |
 | T53 (30 Jun, Guajardo) | 4 | 4 | 0 | 0 | 8 |
 | T67 = T82 (2 and 11 Jul, Guajardo; counted once) | 6 | 15 | 0 | 1 | 22 |
 | T99 (17 Jul, Conine, English) | 3 | 5 | 1 | 0 | 9 |
 | T104 (19 Jul, Guajardo) | 9 | 0 | 0 | 0 | 9 |
 | T124 (27 Jul, Guajardo) | 1 | 0 | 2 | 0 | 3 |
-| **total, Guajardo/Cárdenas system** | **42** | **31** | **3** | **4** | **80** |
+| **total, Guajardo/Cárdenas system** | **43** | **34** | **3** | **2** | **82** |
 | T54 (30 Jun, Judge Valdés Llano) | - | - | - | 14 groups | another key, not read |
 
-Read by sense without the restored words: 73/80 = **91.3%** of the coded words of the Guajardo/Cárdenas system; T54 (14
+Read by sense without the restored words: 77/82 = **93.9%** of the coded words of the Guajardo/Cárdenas system; T54 (14
 groups in another system, word count unknown) is unread. By code groups, as counted in round C01: 411 groups (T82 left out
-as a second copy), 386 read = **93.9%**; without T54, 386/397 = **97.2%**. Unread groups: T54 (14), 86, 28, "aomang" (6),
-"any" (3). Both figures are under the 95% bar: **read in part**.
+as a second copy), 395 read = **96.1%**; without T54, 395/397 = **99.5%**. Unread groups: T54 (14), 86, 28. The word
+figure is under the 95% bar: **read in part**.
+
+2 Dec 2026 (issue #1146, decision by Daniel Bourdeau): the T35 run "aomang" (to) "any" is read *a Román Galán y* (Ludlow),
+as proposed by Willy Nilsson with OpenAI Codex and in the form suggested in the review (33 kept as *a*, the *r* of Román
+supplied); the counts above include it. Before: 42 certain, 31 probable, 3 restored, 4 unresolved of 80 words (73/80 =
+91.3%); 386/411 groups (93.9%), 386/397 without T54 (97.2%).
 
 ## T35 - Múzquiz, 25 Jun 1906, Guajardo (Jefe Político) → Governor Cárdenas
 
 > {Bentley} {y} ‹a86› (is) {todos} (accused criminally for) un indio (of having obligated him by night and pounding him
 > between three to) firmarle {documento} (unknown. Accusation supported by) {comisionado} americano. (Bought suit) {Bentley}
-> (work) ‹aomang› (to) ‹any›. (Ludlow for removing all the) {campamento} indio (to withdraw from all investigation.) Si
+> (work) a {Román} {Galán} {y} (Ludlow for removing all the) {campamento} indio (to withdraw from all investigation.) Si
 > (Commissioners) americanos (negotiate permanence) indios (to round out investigation, I ask you to advise me if I shall
 > assist them.)
 
-- certain (8): un, indio, firmarle (*le* in clear), americano, indio, si, americanos, indios
-- probable (7): Bentley ×2 (bent-le-11: y = 11 read after the freeze), y (11), todos (code "todo", the plural by sense),
+- certain (9): un, indio, firmarle (*le* in clear), americano, a (33, the Spanish personal preposition before Román), indio, si, americanos, indios
+- probable (10): Bentley ×2 (bent-le-11: y = 11 read after the freeze), y (11), todos (code "todo", the plural by sense),
   documento (copy "do-o-cu-m" + `<in>` + "to": doubled o, *en* from the translator), comisionado ("comi" + `<if>` + "onado"),
-  campamento ("campam" + `<in>` + "to")
-- unresolved (3): a‹86› (33 86: a second name or word; 86 occurs only here), aomang (33 30 84 73 98 72), any (33 18 11)
+  campamento ("campam" + `<in>` + "to"), Román ("oman" 30 84 73 98, the *r* missing in both copies and supplied; 84 m is grade C),
+  Galán ("g" 72 + `<to>` + "an" 33 18: *al* rendered "to" by the translator), y (11, read after the freeze)
+  (Willy Nilsson, issue #1146, 2 Dec 2026; Roman Galan is named with Bentley and Ludlow in exhibits 23, 25 and 193 of the
+  Senate hearings, vol. II pp. 1004 and 1024, by the issue; those pages were not checked here)
+- unresolved (1): a‹86› (33 86: a second name or word; 86 occurs only here)
 
 ## T36 - Saltillo, 25 Jun 1906, Governor Cárdenas → Guajardo (learning text)
 

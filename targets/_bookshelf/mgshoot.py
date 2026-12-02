@@ -22,7 +22,7 @@ with sync_playwright() as p:
                                                      '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
     pg = br.new_page(viewport={'width': W, 'height': H})
     pg.route('**/books/index.json', lambda r: r.fulfill(status=200, content_type='application/json', body='[]'))
-    pg.goto(f'http://127.0.0.1:{a.port}/ljs51-book/index.html?embed&room=mogila&dbg&quality=high', wait_until='load', timeout=180000)
+    pg.goto(f'http://127.0.0.1:{a.port}/library/index.html?embed&room=mogila&dbg&quality=high', wait_until='load', timeout=180000)
     for _ in range(300):
         try:
             if pg.evaluate("!!(window.__b && document.getElementById('room-load-status')?.hidden)"): break

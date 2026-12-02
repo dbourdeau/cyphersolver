@@ -54,3 +54,5 @@ slips (الاكانف with letters swapped, وطيها, تتجافاها, وجه
 clear text of 20r.8: ترميها (record توهمها), يحمد (record وخمد), and القسي "the bows" (record العسي[?]; the three-pronged
 OM sign is ق in both its places). Rule-out (`ruleout.txt`): the decoded block against all 206 plaintexts in the book:
 20r.8 95.2%, next best 22%, median 9%.
+
+**Correction, 2 Dec 2026.** 2 Dec 2026: the signs of 48r l.9 before CR are Q W on the page, not W Q (re-read on the OPenn image at 4x, boxes drawn: the crossed Q stands right of the W). The cipher writes الاكناف, with no transposition. The الاكانف transposition above is withdrawn (NOTES.md, Correction).

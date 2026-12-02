@@ -639,6 +639,12 @@
    "kind": "verification",
    "what": "Marked the departures from the key in the three reading files, brackets only, no letter changed: read/f19_reading.md 2 places, read/f70_reading.md 8, read/f114_reading.md 43, found by reading every line of the decryption files against the readings. A header line in each file states the modern spelling, the meaning of [ ] and the decryption file. Syllables the key gives and the sentence leaves out cannot be marked and are listed in NOTES. Audit after: 79 of 1,119 words depart, normalised endings and spellings. Hole rate (v2_score) f. 19 0.083 to 0.104, f. 70 0.055 to 0.117, f. 114 0.043 to 0.104; read_share not changed. Two sentences of the page reworded.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key_bouille.tsv applied to the five transcribed letters (f. 88, f. 101, f. 19, f. 70, f. 114; make_decryptions.py's rule, second values of 'a/b' declared as polyphony), each against its read/<doc>_reading.md as one run. Before: 888 of 1,126 words the key's output, 131 differing with no mark (normalised endings, -ai- for -oi-, modern word forms, left-out syllables). 141 brackets added from the replay's alignment (f. 88 10, f. 101 4, f. 19 9, f. 70 10, f. 114 108), no letter changed; headers updated (f. 88 and f. 101 given one). Now every difference is marked (replay: reproduces; 907 of 1,107 words exact).",
+   "result": "worked"
   }
  ],
  "outcome": {

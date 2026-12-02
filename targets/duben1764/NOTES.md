@@ -160,11 +160,10 @@ Marked on 16 Nov 2026: nothing. Both published texts are the clears of the time,
 Each line names its blocker (README Conventions; types in `docs/_check_writeup.py`). Rewritten 27 Nov 2026 at the merge of
 PR #759, from the sections below; nothing in it is new evidence.
 
-- System A, 6 Mar 1764, the cipher of 103L.08-103R.13 (304 of the 622 words of the clear) - blocker: needs-physical-access;
-  not in this volume as far as checked (102L ends mid-sentence with blank paper below; 100R is the end of letter 96, and 87,
-  90R and 104R each open a letter of their own), so it is in another file or lost. That part of the letter survives in its
-  clear only and is outside the strict count of 27 Nov 2026. Both letters of catalogue 1616 are otherwise read through their
-  decipherments of the time (14 Nov and 27 Nov 2026 sections; 321/321 and 359/360 cipher words).
+- *Closed 2 Dec 2026 (issue #1160): the cipher of 6 Mar 1764 after 103L.08 is in this volume, on 104R-105L (section of 2 Dec
+  2026 at the end). Until then this line said it was not in the volume ("104R opens a letter of its own"), which was wrong.*
+  Both system A letters of the old catalogue 1616 are read through their decipherments of the time: 6 Mar 1764 in full
+  (101R-102L, 321 of 321 cipher words, and 104R-105L, 304 of 304 words of the clear), 15 Nov 1765 359 of 360.
 - System A, 15 Nov 1765, the writer "C. F.?" - blocker: needs-physical-access; the monogram does not identify him and no other
   source in this volume names him, so it needs another source.
 - System A key (key_c01 and key_c02) - blocker: open-codes; both letters of catalogue 1616 read through their period
@@ -185,12 +184,11 @@ PR #759, from the sections below; nothing in it is new evidence.
   doubtful groups stay open. Done through its contemporary decipherment 106R-107L (17 Nov, `sysA_1616/may1764/`; 415 of 418
   words sure, 0.993), after key_c02 passed its pre-registered test there. Open: 58 cipher groups stay marked doubtful;
   key_c02 decodes about 0.80 of the clear's letters.
-- Chiffer n:o 1, 104R-105L (15 May 1764, a second letter of that date) - blocker: open-codes; the letter reads, and the
-  missing key values are still workable from the other system A letters. Read in part with key_c02, no period clear found
-  (`sysA_1616/letter104/`; 235 sure + 41 probable of about 291 words, sure 0.808; 27 Nov 2026, five spans read through the
-  period clears of other letters: 239 sure + 46 probable of about 295, sure 0.810, sure + probable 0.966). Open: words on groups
-  absent from key_c02 (e.g. 429, 539, 603, and the five values of 27 Nov) or on doubtful groups; 105L05 g1-g8 and 105L07
-  blotted and overwritten.
+- Chiffer n:o 1, 104R-105L: the second part of the 6 Mar 1764 letter (not a letter of 15 May; 2 Dec 2026, issue #1160) -
+  blocker: open-codes; the text is read through its period clear 103L.08-103R.13 (304 of 304 words), only key values and
+  doubtful groups stay open: key_c02 gives 232 of the 304 words sure (0.763; `maint_2026-12-02/`); 24 of 557 groups have no
+  value in key_c02 (e.g. 429, 539, 603); 105L05 g1-g8 and 105L07 blotted and overwritten; the Swedish text below 105L.14
+  and the margin of 105L are not transcribed.
 - Chiffer n:o 1, 90R-93L (undated) - blocker: open-codes; the letter reads, and the open values are still workable (a period
   clear would settle most of them). Read in part with key_c02, no period clear found (`sysA_1616/letter90/check_c02/`; 641
   sure and 93 probable of about 858 words, sure 0.747). Open: words on values read by sense here and never met in a clear, on
@@ -612,3 +610,42 @@ The new words are probable, not sure: the values are absent from key_c02 or diff
 clear not yet used, of which Chiffer n:o 1 has none left. Count (`count_words.py`): 239 sure + 46 probable + 10 unresolved of
 about 295 words, sure 0.810, sure + probable 0.966. Files: `sysA_1616/letter104/reading_104R-105L_key_c02_tagged_clears2711.txt`,
 `clear_values_2711.tsv`, README section of 27 Nov.
+
+## 2 Dec 2026: 104R-105L is the cipher of the rest of the 6 Mar 1764 letter (Willy Nilsson, issue #1160)
+
+Recorded by Claude (AI agent) for Daniel Bourdeau; **decision by Daniel Bourdeau, 2 Dec 2026**: record the identification, close the "not in this volume"
+gap, narrow catalogue 1616 to 90R-93L and 87-89, credit the contributor as he asks. Brice Dudout, whose target this is, is
+to be told.
+
+- **The claim** (issue #1160, 2 Dec 2026; manuscript comparison, alignment and verification by OpenAI ChatGPT / GPT-6 Astra
+  Pro and collaborating AI agents, directed and coordinated by Willy Nilsson): the cipher on 104R-105L continues the cipher
+  of 101R-102L, which stops at "Il reitera a" (103L.08 of the clear); it opens with "cet ocasion les assuranses les plus
+  fortes ..." and runs in order to "Ses promesses" (103R.13). His dossier (WillyNilsson/open-math-agents, commit de663d4)
+  was not opened here.
+- **Confirmed from this folder's own files.** Our reading of 104R-105L with key_c02
+  (`sysA_1616/letter104/reading_104R-105L_key_c02_tagged_clears2711.txt`) runs word for word with the clear
+  `tx/p1764-03-06.txt` from 103L.08 on: "104R01 Cette {occasion} les {assurances} les plus fortes sur {l'intention} ..."
+  to "105L13 ... si cette Princesse tar- / 105L14 de trop a réaliser ses promesses". The five spans filled on 27 Nov 2026
+  from other letters' clears (105L05 "afin d'entretenir le ministère d'ici dans l'idée que le roi ne cherche et ne s'attend
+  à d'autre soutien qu'à celui de la Russie") are this clear's 103R.06-07; the 27 Nov session did not see that.
+- **Strict count, as for 101R-102L** (`maint_2026-12-02/strict_104R-105L.py`, which reuses the functions of
+  `sysA_1616/close1616/scripts/strict_align.py` unchanged; output `strict_104R-105L.json`): cipher
+  `c104R-105L_merged.txt`, 557 groups of 100 or above with a value or none in key_c02 (24 without a value); witness the
+  clear from "cet" (103L.08) to "promesses" (103R.13), **304 words, 1,331 letters**, the whole witness aligned. Every word
+  is given by the key or by the period decipherment: **304 of 304 (1.000)**, read from existing decipherment. key_c02 alone:
+  **232 sure (0.763)**, 29 probable (most are spellings, e.g. cet/cette, ocasion, assuranses), 43 restored. The 1,331
+  letters agree with the issue's figure for the clear; his exact-run figures (1,076 of 1,331, 80.84%; 76.03% with doubtful
+  numerals masked; best of 200 shuffled keys 9.24%) were not rerun.
+- **Date.** The 6 Mar letter answers "votre lettre du 7 fevr"; the Swedish marginal note on 105L ("26 Jan., 7 Febr.",
+  `c104R-105L_merged.txt` header) fits. Image check of 2 Dec 2026 (Claude, AI agent, IIIF images A0073297_00104 and _00105,
+  not committed): the heading "ce 15/4 de May 1764" and "Mon cher Comte" that our transcription put at the top of 104R are
+  faint and grey against the dark ink of the groups, with the number lines of the next leaf showing through beside them;
+  the same heading and salutation stand in full ink at the same places on 105R. So they are the opening of the 15/4 May
+  letter on the leaf behind, as the issue says; 104R has no heading of its own. One AI reader, at 1400 px and on a crop of
+  the top of 104R; no person has looked.
+- **What changes.** The old statements are withdrawn: "the cipher of 103L.08-103R.13 is not in this volume ... 104R opens a
+  letter of its own" (Remaining gaps and the sections of 14 and 27 Nov 2026), "104R-105L (15 May 1764, a second letter of that
+  date) ... no period clear found", and the catalogue's "104R-105L: 15 May 1764". The 6 Mar 1764 letter is now complete:
+  101R-102L (321 words) + 104R-105L (304 words) against the clear 102R.01-103R.13. Class of the target unchanged (in progress: 90R-93L and 87-89 open).
+- **Credit**: the identification to Willy Nilsson (with AI agents, as he asks); the key, the transcription and the earlier
+  reading of 104R-105L stay Brice Dudout's, and the clear and its translation arya's (#437, #566, #641, #1022).

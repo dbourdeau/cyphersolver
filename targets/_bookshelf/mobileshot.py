@@ -22,7 +22,7 @@ with sync_playwright() as p:
     for i, q in enumerate(a.pages):
         pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
-        pg.goto(f'http://127.0.0.1:{a.port}/ljs51-book/{q}', wait_until='load', timeout=180000)
+        pg.goto(f'http://127.0.0.1:{a.port}/library/{q}', wait_until='load', timeout=180000)
         pg.wait_for_timeout(int(a.wait * 1000))
         if a.js: pg.evaluate(a.js); pg.wait_for_timeout(2500)
         sw = pg.evaluate('[document.documentElement.scrollWidth, innerWidth]')

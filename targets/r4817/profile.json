@@ -133,7 +133,8 @@
       "result": "worked"
     },
     {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 79 tokens, 19 types, de-1640s order 4: reading -2.144 per letter; Verdict: too short.", "result": "partial"},
-    {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription.txt, literal.txt and READING.md (reading with the GEFAE emendation marked), key key.json / key-decode.txt", "result": "worked"}
+    {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription.txt, literal.txt and READING.md (reading with the GEFAE emendation marked), key key.json / key-decode.txt", "result": "worked"},
+    {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): key.json applied to transcription.txt with decode.py's rule (one sign, one value), against the 'Conservative reading' of READING.md as one run (the editor's gloss '[wohl: Gefäß]' dropped; U/V folded, so vom = UOM). All 79 signs and all 19 words of the reading are the key's output (100%); nothing to mark, no bracket added. The 'Normalized German' version (Ofen, Waage, Gefä[ß]) is a modernisation and is not compared.", "result": "worked"}
    ],
   "outcome": {"validation": {"date": "2026-10-11", "model": "de-1640s", "file": "validation.tsv", "tokens": 79, "types": 19, "tokens_per_type": 4.16, "score": -2.144, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.144; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
     "method": "key recovered based on plaintext from external sources",

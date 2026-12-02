@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review: LJS 51 sign list</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --blue:#1f5fa8; --green:#2e7d32; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 system-ui,sans-serif; }
+header { padding:14px 22px 8px; border-top:5px solid var(--acc); background:#efeadf; border-bottom:1px solid var(--line); }
+h1 { font:normal 1.7rem Georgia,serif; margin:0 0 4px; }
+header p { margin:4px 0; max-width:110ch; }
+.hint { color:var(--muted); font-size:.85rem; }
+.bar { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; padding:7px 22px; background:var(--paper); border-bottom:1px solid var(--line); font-size:.9rem; }
+button { font:inherit; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+button.primary { background:var(--acc); color:#fff; border-color:var(--acc); }
+button:disabled { opacity:.45; cursor:default; }
+#count { font-weight:600; color:var(--red); }
+.layout { display:grid; grid-template-columns:190px 1fr; gap:0 18px; padding:0 22px 60px; }
+aside { position:sticky; top:46px; align-self:start; max-height:calc(100vh - 56px); overflow:auto; padding:10px 0; font-size:.85rem; }
+aside input { width:100%; font:inherit; padding:3px 6px; margin-bottom:6px; }
+#list { display:flex; flex-direction:column; }
+#list a { color:var(--ink); text-decoration:none; padding:1px 6px; border-radius:4px; display:flex; justify-content:space-between; }
+#list a[aria-current] { background:var(--acc); color:#fff; }
+#list a .n { color:var(--red); font-weight:600; }
+#list a[aria-current] .n { color:#fff; }
+main h2 { font:normal 1.4rem Georgia,serif; margin:12px 0 2px; }
+.cnote { width:100%; max-width:70ch; font:inherit; font-size:.85rem; padding:3px 6px; margin:4px 0 8px; }
+.lines { font-size:.82rem; margin:0 0 8px; display:flex; flex-wrap:wrap; gap:4px; align-items:center; }
+.lines button.ln { font-size:.8rem; padding:2px 8px; border-color:var(--green); color:var(--green); }
+.lines button.ln.done { background:#e8f5e9; }
+.row { display:grid; grid-template-columns:200px 1fr; gap:10px; padding:8px 0; border-bottom:1px solid var(--line); scroll-margin-top:60px; }
+.row.merged { background:#eef3fb; }
+.lab b { font-size:1.05rem; }
+.lab .ar { font:1.3rem "Amiri","Noto Naskh Arabic",serif; color:var(--acc); margin-left:6px; }
+.lab .near { font-size:.75rem; color:var(--muted); margin:2px 0; }
+.lab .near a { color:var(--blue); cursor:pointer; text-decoration:underline dotted; }
+.lab select, .lab input { font:inherit; font-size:.75rem; width:100%; margin-top:3px; padding:1px 3px; }
+.lab .shp { font-size:.72rem; color:var(--muted); }
+.sn { display:flex; flex-wrap:wrap; gap:5px; align-content:flex-start; }
+.t { position:relative; width:76px; padding:3px 3px 2px; border:1px solid var(--line); border-radius:6px; background:#fff; text-align:center; cursor:pointer; user-select:none; }
+.t:hover { outline:2px solid var(--acc); }
+.t img { width:64px; height:64px; display:block; margin:0 auto; filter:invert(1); }
+.t .cap { font-size:.6rem; color:var(--muted); line-height:1.2; }
+.t.moved { border-color:var(--blue); }
+.t.bad { border:2px solid var(--red); background:#fbe9e7; }
+.t.bad img { opacity:.55; }
+.t.bad::after { content:"✕"; position:absolute; top:-2px; left:4px; color:var(--red); font-weight:700; }
+.t.boxed { box-shadow:0 0 0 2px var(--green); }
+.t select { display:none; width:100%; font-size:.66rem; margin-top:2px; border:1px solid var(--red); }
+.t.bad select { display:block; }
+.t .bx { display:block; width:100%; margin-top:3px; font-size:.68rem; padding:1px 2px; border:1px solid var(--green); border-radius:4px; background:#f1f8f1; color:var(--green); cursor:pointer; }
+.t .bx:hover { background:var(--green); color:#fff; }
+/* box editor */
+#ed { position:fixed; inset:0; background:rgba(20,18,14,.72); z-index:20; display:none; align-items:flex-start; justify-content:center; padding:24px; }
+#ed.open { display:flex; }
+#edbox { background:var(--paper); border-radius:10px; padding:12px 14px; max-width:96vw; max-height:94vh; overflow:auto; }
+#edbox h3 { position:sticky; left:0; margin:0 0 6px; font:normal 1.15rem Georgia,serif; }
+#edtools { position:sticky; top:-12px; left:0; z-index:6; background:var(--paper); padding:6px 0; display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:8px; font-size:.85rem; }
+#stage { position:relative; display:inline-block; cursor:crosshair; line-height:0; }
+#stage canvas { display:block; }
+.b { position:absolute; border:2px solid #f39c12; background:rgba(243,156,18,.08); cursor:move; }
+.b.sel { border-color:#e53935; background:rgba(229,57,53,.12); z-index:2; }
+.b.orig { border-style:dashed; }
+.b span { position:absolute; top:-17px; left:0; font:600 11px/14px system-ui; color:#fff; background:rgba(0,0,0,.65); padding:0 3px; border-radius:3px; white-space:nowrap; pointer-events:none; }
+.b.sel span { background:#e53935; }
+.h { position:absolute; width:10px; height:10px; background:#fff; border:2px solid #e53935; display:none; }
+.b.sel .h { display:block; }
+.h.nw { left:-6px; top:-6px; cursor:nwse-resize; } .h.ne { right:-6px; top:-6px; cursor:nesw-resize; }
+.h.sw { left:-6px; bottom:-6px; cursor:nesw-resize; } .h.se { right:-6px; bottom:-6px; cursor:nwse-resize; }
+.h.w { left:-6px; top:calc(50% - 5px); cursor:ew-resize; } .h.e { right:-6px; top:calc(50% - 5px); cursor:ew-resize; }
+#lsvg { position:absolute; inset:0; pointer-events:none; z-index:1; }
+#lsvg path { fill:rgba(46,125,50,.10); stroke:#2e7d32; stroke-width:2; }
+#lsvg path.sel { stroke:#e53935; fill:rgba(229,57,53,.12); }
+#lsvg path.draw { fill:none; stroke:#e53935; stroke-dasharray:5 3; }
+.b.lasso { border-color:rgba(46,125,50,.35); background:transparent; }
+#stage.lassoing { cursor:crosshair; }
+#stage.lassoing .b { pointer-events:none; }
+#trsvg { position:absolute; inset:0; pointer-events:none; z-index:3; }
+#trsvg polyline { fill:none; stroke:#00b4ff; stroke-linecap:round; stroke-linejoin:round; }
+#stage.tracing { cursor:crosshair; }
+#stage.tracing .b { pointer-events:none; }
+#trpanel { display:none; margin-top:8px; padding:8px; border:1px solid #9fd8f0; border-radius:8px; background:#f2fbff; font-size:.85rem; }
+#trpanel.on { display:block; }
+#trmatch { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+#trmatch .m { width:84px; text-align:center; border:1px solid var(--line); border-radius:6px; background:#fff; padding:3px; cursor:pointer; }
+#trmatch .m:hover { outline:2px solid #00b4ff; }
+#trmatch .m.pick { border:2px solid var(--green); background:#e8f5e9; }
+#trmatch .m img { width:56px; height:56px; filter:invert(1); display:block; margin:0 auto; }
+#trmatch .m .sc { font-size:.65rem; color:var(--muted); }
+#trmatch .m .ar { font:1rem "Amiri","Noto Naskh Arabic",serif; color:var(--acc); }
+.t.traced::before { content:"\270E"; position:absolute; bottom:16px; right:3px; color:#00b4ff; font-size:.8rem; }
+#ednote { width:100%; font:inherit; font-size:.85rem; margin-top:8px; padding:3px 6px; }
+</style></head>
+<body>
+<header><h1>Review the sign list</h1>
+<p>Same ciphers and signs as <a href="https://cyphersolver.com/ljs51-signs/index.html">cyphersolver.com/ljs51-signs</a>. Three things you can do:</p>
+<p><b>1. A sign in the wrong row:</b> click it (it turns red), then pick in its box what it really is: another sign of this cipher, <i>a new sign</i>, or <i>not a sign</i> (a divider, a fragment, two signs). Leave it on “?” if you are not sure what it is.<br>
+<b>2. Two rows that are the same sign:</b> in the left column of a row, choose “same sign as …”. The dotted “looks like” links under each label are the two rows the network finds closest.<br>
+<b>3. A box cut badly</b> (cuts a sign off, takes in two signs, misses one): press the green <b>✎ box / trace</b> button under the sign to open its line on the manuscript. Drag a box to move it, drag its handles to resize it, <b>Split</b> one box into two, <b>Delete</b> a box, or press <b>Add box</b> and drag on the page. Dashed boxes are untouched, solid ones edited. Signs on an edited line get a green ring.</p>
+<p class="hint">Your work is saved in this browser as you go. Notes per cipher, per row and per line are optional. When done press <b>Download review</b>; the file goes to Downloads as <code>ljs51-sign-review.json</code>; then tell Claude.</p></header>
+<div class="bar">
+<label><input type="checkbox" id="onlymarked"> list only ciphers with marks</label>
+<label><input type="checkbox" id="singles"> singletons first</label>
+<span id="count"></span>
+<button class="primary" id="dl">Download review</button>
+<button id="copy">Copy as text</button>
+<button id="clear">Clear everything</button>
+</div>
+<div class="layout"><aside><input id="find" type="search" placeholder="find a cipher, e.g. 1r.2"><nav id="list"></nav></aside>
+<main id="main"></main></div>
+<div id="ed" role="dialog" aria-modal="true"><div id="edbox">
+<h3 id="edtitle"></h3>
+<div id="edtools">
+<button id="bsplit" title="split the selected box into two side by side (S)">Split ⇹</button>
+<button id="bsplitv" title="split the selected box into two, one above the other">Split ⇳</button>
+<button id="bdel" title="delete the selected box (Del)">Delete</button>
+<button id="badd" title="then drag on the page to draw a new box (A)">Add box</button>
+<button id="blasso" title="draw a loop around a sign's ink (L). With a box selected the loop replaces it; with none selected it adds a sign">Lasso ◌</button>
+<button id="btrace" title="draw over a faded sign to show its strokes (T)">Trace ✎</button>
+<button id="bundo" title="Ctrl+Z">Undo</button>
+<button id="breset">Reset</button>
+<button id="zout" title="zoom out (-)">−</button><label>zoom <input id="zoom" type="range" min="1" max="5" step="0.25" value="1"></label><button id="zin" title="zoom in (+)">+</button>
+<span class="hint" id="edhint"></span>
+<span class="hint" style="flex-basis:100%">The red box is the sign you opened. <b>Drag inside a box</b> to move it; <b>drag the white squares</b> on its corners and sides to resize it; click another box to select it. Signs that touch or overlap? Select one and press <b>Lasso ◌</b>, then draw a loop around just its ink (with nothing selected, a lasso adds a new sign). Faded sign? Select it and press <b>Trace ✎</b>, then draw over it.</span>
+<button class="primary" id="bdone" style="margin-left:auto">Done</button>
+</div>
+<div id="stage"><canvas id="cv"></canvas><svg id="lsvg"></svg><svg id="trsvg"></svg></div>
+<div id="trpanel"><b>Tracing box <span id="trbox"></span>.</b> Draw the strokes you see with the mouse (several strokes are fine). <button id="trclear">Clear tracing</button> <button id="trend">Stop tracing</button> <label>pen <input id="trw" type="range" min="1" max="8" step="1" value="3"></label>
+<div class="hint">Most like (this cipher's signs, by overlap with your tracing): click one to classify the box as that sign.</div><div id="trmatch"></div></div>
+<input id="ednote" placeholder="note on this line (optional), e.g. “box 5 is two signs”">
+</div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-sign-review-' + DATA.stamp;
+// marks from an earlier build of this page carry over (they name cipher, sign and box, not row numbers)
+if (!localStorage.getItem(KEY)) { const old = Object.keys(localStorage).filter(k => k.startsWith('ljs51-sign-review-')).sort((a, b) => (localStorage.getItem(b) || '').length - (localStorage.getItem(a) || '').length)[0]; if (old) localStorage.setItem(KEY, localStorage.getItem(old)); }
+let st = JSON.parse(localStorage.getItem(KEY) || '{}');
+st = Object.assign({ marks: {}, merges: {}, notes: {}, boxes: {}, lnotes: {}, traces: {} }, st);
+// proposed re-cuts (f. 1r from its red glosses) start as edits of their lines, once; Reset line goes back to the old boxes
+st.seeded2 = st.seeded2 || {};   // second seeding: lines that lost the re-cut get it back, edited lines are kept
+for (const [k, b] of Object.entries(DATA.proposed || {})) if (!st.seeded2[k]) { st.seeded2[k] = 1; if (!st.boxes[k]) st.boxes[k] = { boxes: b.map(x => x.slice()) }; }
+localStorage.setItem(KEY, JSON.stringify(st));
+const save = () => { localStorage.setItem(KEY, JSON.stringify(st)); count(); };
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const chains = Object.keys(DATA.chains);
+// who sits on each box: image|line|k -> [cipher, label, letter]
+const at = {};
+for (const c of chains) for (const r of DATA.chains[c]) for (const o of r.occ) at[o[0] + '|' + o[1] + '|' + o[2]] = [c, r.l, o[3]];
+const lineRow = (img, line) => (DATA.signs[img] || []).find(r => r[0] === line);
+const mkey = (c, l, o) => [c, l, o[0], o[1], o[2]].join('|');
+function marksIn(c) {
+  let n = 0;
+  for (const k in st.marks) if (k.startsWith(c + '|')) n++;
+  for (const k in st.merges) if (k.startsWith(c + '|') && st.merges[k]) n++;
+  for (const r of DATA.chains[c]) for (const o of r.occ) if (st.boxes[o[0] + '|' + o[1]]) { n++; break; }
+  return n;
+}
+function count() {
+  const n = Object.keys(st.marks).length, m = Object.values(st.merges).filter(Boolean).length, b = Object.keys(st.boxes).length;
+  $('count').textContent = `${n} sign${n === 1 ? '' : 's'} marked · ${m} merge${m === 1 ? '' : 's'} · ${b} line${b === 1 ? '' : 's'} with box edits`;
+}
+function nav() {
+  const q = $('find').value.trim().toLowerCase(), only = $('onlymarked').checked, cur = current();
+  $('list').innerHTML = chains.filter(c => (!q || c.toLowerCase().includes(q)) && (!only || marksIn(c) || c === cur))
+    .map(c => { const n = marksIn(c); return `<a href="#${encodeURIComponent(c)}" data-c="${esc(c)}"${c === cur ? ' aria-current="true"' : ''}><span>${esc(c)}</span>${n ? `<span class="n">${n}</span>` : ''}</a>`; }).join('');
+  const a = $('list').querySelector('[aria-current]'); if (a) a.scrollIntoView({ block: 'nearest' });
+}
+const current = () => { const c = decodeURIComponent(location.hash.slice(1)).split('/')[0]; return DATA.chains[c] ? c : chains[0]; };
+function render() {
+  const c = current(), rows = DATA.chains[c];
+  const labs = rows.map(r => r.l);
+  const order = $('singles').checked ? rows.slice().sort((a, b) => a.occ.length - b.occ.length) : rows;
+  const n = rows.reduce((s, r) => s + r.occ.length, 0);
+  const pg = [...new Set(rows.flatMap(r => r.occ.map(o => DATA.folio[o[0]])))].join(', ');
+  let h = `<h2>Cipher ${esc(c)}</h2><p class="hint">${rows.length} signs · ${n} occurrences · ${esc(pg)} · <a target="_blank" rel="noopener" href="https://cyphersolver.com/ljs51-signs/index.html#${encodeURIComponent(c)}">live sign list ↗</a></p>` +
+    `<input class="cnote" data-cnote="${esc(c)}" placeholder="note on this cipher (optional)" value="${esc(st.notes[c] || '')}">` +
+    // every cipher line of this cipher's pages, so a line with no sign in the list yet can be boxed too
+    `<div class="lines">${[...new Set(rows.flatMap(r => r.occ.map(o => o[0])))].map(img => `<button class="ln wp" data-img="${esc(img)}" data-line="all"><b>${esc(DATA.folio[img])}: the whole page</b></button>`).join(' ')} Or one line: ${[...new Set(rows.flatMap(r => r.occ.map(o => o[0])))].map(img => (DATA.signs[img] || []).filter(r => r[1] === 'cipher')
+      .map(r => `<button class="ln${st.boxes[img + '|' + r[0]] ? ' done' : ''}" data-img="${esc(img)}" data-line="${r[0]}">${esc(DATA.folio[img])} line ${r[0]}${rows.some(x => x.occ.some(o => o[0] === img && o[1] === r[0])) ? '' : ' (no signs listed)'}</button>`).join(' ')).join(' ')}</div>`;
+  for (const r of order) {
+    const rk = c + '|' + r.l, mg = st.merges[rk];
+    h += `<div class="row${mg ? ' merged' : ''}" id="r-${esc(r.l)}"><div class="lab"><b>${esc(r.l)}</b> · ${r.occ.length}<span class="ar" lang="ar">${esc(r.let) || '—'}</span>` +
+      `<div class="shp">${r.shape ? 'shape ' + r.shape : 'own shape'}</div>` +
+      (r.near && r.near.length ? `<div class="near">looks like ${r.near.map(([l, s]) => `<a data-go="${esc(l)}">${esc(l)}</a> ${s.toFixed(2)}`).join(', ')}</div>` : '') +
+      `<select data-merge="${esc(rk)}"><option value="">same sign as …</option>${labs.filter(l => l !== r.l).map(l => `<option${mg === l ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` +
+      `<input data-rnote="${esc(rk)}" placeholder="note (optional)" value="${esc(st.notes[rk] || '')}"></div><div class="sn">`;
+    r.occ.forEach((o, j) => {
+      const k = mkey(c, r.l, o), m = st.marks[k], boxed = st.boxes[o[0] + '|' + o[1]];
+      const opts = ['?', ...labs.filter(l => l !== r.l), 'new sign', 'not a sign'];
+      h += `<div class="t${m ? ' bad' : ''}${o[4] === 'relabelled' || o[4] === 'off-key' ? ' moved' : ''}${boxed ? ' boxed' : ''}${(st.traces[o[0] + '|' + o[1]] || []).some(t => t.k === o[2] && t.strokes.length && !st.boxes[o[0] + '|' + o[1]]) ? ' traced' : ''}" data-k="${esc(k)}" title="${esc(DATA.folio[o[0]])}, line ${o[1]}, box ${o[2] + 1} from the right${o[3] ? ' · ' + o[3] : ''}${o[4] !== 'aligned' ? ' · ' + o[4] : ''}">` +
+        (o[5] ? `<img src="../shapes/occ/${esc(o[5])}" alt="" loading="lazy">` : `<div style="height:64px"></div>`) +
+        `<div class="cap">${j + 1} · ${esc(DATA.folio[o[0]])} l.${o[1]}</div>` +
+        `<button class="bx" title="open this sign on its manuscript line to move, resize, split or delete its box, or trace it">✎ box / trace</button>` +
+        `<select>${opts.map(x => `<option${m && (m.to || '?') === x ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select></div>`;
+    });
+    h += `</div></div>`;
+  }
+  $('main').innerHTML = h;
+  const lab = decodeURIComponent(location.hash.slice(1)).split('/')[1];
+  if (lab && $('r-' + lab)) $('r-' + lab).scrollIntoView({ block: 'center' }); else scrollTo(0, 0);
+  nav(); count();
+}
+$('main').addEventListener('click', e => {
+  const lb = e.target.closest('button.ln'); if (lb) { openEd(lb.dataset.img, lb.dataset.line === 'all' ? 'all' : +lb.dataset.line, -1); return; }
+  const go = e.target.closest('[data-go]'); if (go) { const el = $('r-' + go.dataset.go); if (el) { el.scrollIntoView({ block: 'center' }); el.animate([{ background: '#fff3c4' }, { background: 'transparent' }], 1500); } return; }
+  const t = e.target.closest('.t'); if (!t) return;
+  const k = t.dataset.k;
+  if (e.target.closest('.bx')) { const [, , img, line, kk] = k.split('|'); openEd(img, +line, +kk); return; }
+  if (e.target.closest('select')) return;
+  if (st.marks[k]) { delete st.marks[k]; t.classList.remove('bad'); }
+  else { st.marks[k] = { to: null }; t.classList.add('bad'); }
+  save(); nav();
+});
+$('main').addEventListener('change', e => {
+  const t = e.target.closest('.t');
+  if (t && e.target.matches('select')) { const k = t.dataset.k; if (st.marks[k]) { st.marks[k].to = e.target.value === '?' ? null : e.target.value; save(); } return; }
+  if (e.target.dataset.merge) { const v = e.target.value; if (v) st.merges[e.target.dataset.merge] = v; else delete st.merges[e.target.dataset.merge]; e.target.closest('.row').classList.toggle('merged', !!v); save(); nav(); }
+});
+$('main').addEventListener('input', e => {
+  const d = e.target.dataset, key = d.rnote || d.cnote;
+  if (key) { if (e.target.value) st.notes[key] = e.target.value; else delete st.notes[key]; save(); }
+});
+addEventListener('hashchange', render);
+$('find').addEventListener('input', nav);
+$('find').addEventListener('keydown', e => { if (e.key === 'Enter') { const a = $('list').querySelector('a'); if (a) location.hash = a.dataset.c; } });
+for (const id of ['onlymarked']) $(id).addEventListener('change', nav);
+$('singles').addEventListener('change', render);
+
+/* ---------- box editor ---------- */
+let ed = null;     // {img, line, k, boxes, hist, region:[x0,y0,x1,y1], W, H, sel, adding}
+const imgCache = {};
+const loadImg = id => imgCache[id] || (imgCache[id] = new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = 'detail/' + id + '.jpg'; }));
+// whole-page mode: every cipher line of the page at once; each box belongs to the line whose centre is nearest
+const cipherRows = img => (DATA.signs[img] || []).filter(r => r[1] === 'cipher');
+function lineOfBox(b) {
+  const cy = (b[1] + b[3]) / 2;
+  return cipherRows(ed.img).reduce((best, r) => Math.abs((r[2][1] + r[2][3]) / 2 - cy) < Math.abs((best[2][1] + best[2][3]) / 2 - cy) ? r : best)[0];
+}
+async function openWhole(img) {
+  const rows = cipherRows(img);
+  if (!rows.length) { alert('No cipher lines on this page.'); return; }
+  const boxes = [], origBy = {};
+  for (const r of rows) {
+    const lk = img + '|' + r[0], polys = st.boxes[lk] && st.boxes[lk].polys || [];
+    origBy[r[0]] = r[3].map(b => b.slice());
+    (st.boxes[lk] ? st.boxes[lk].boxes : r[3]).forEach((b, i) => boxes.push({ b: b.slice(0, 4), o: st.boxes[lk] ? !!(b[4]) : true, p: polys[i] || null, ln: r[0] }));
+  }
+  const all = rows.map(r => r[2]).concat(boxes.map(x => x.b));
+  const lh = (rows[0][2][3] - rows[0][2][1]);
+  const region = [Math.max(0, Math.min(...all.map(b => b[0])) - 0.02), Math.max(0, Math.min(...all.map(b => b[1])) - lh * 0.6),
+    Math.min(1, Math.max(...all.map(b => b[2])) + 0.02), Math.min(1, Math.max(...all.map(b => b[3])) + lh * 0.3)];
+  ed = { img, line: 'all', k: -1, lk: img + '|all', multi: rows.map(r => r[0]), origBy, orig: [], boxes, hist: [], region, sel: -1,
+    adding: false, lassoing: false, tracing: false, cipher: current() };
+  $('edtitle').textContent = `${DATA.folio[img]}, the whole page (${rows.length} cipher lines; boxes numbered line.box from the right)`;
+  $('ednote').value = st.lnotes[ed.lk] || '';
+  $('ed').classList.add('open');
+  try { ed.im = await loadImg(img); } catch (e) { alert('The page image could not be loaded (detail/' + img + '.jpg).'); return; }
+  draw();
+}
+async function openEd(img, line, k) {
+  if (line === 'all') return openWhole(img);
+  const row = lineRow(img, line);
+  if (!row) { alert('No line box for this sign.'); return; }
+  const orig = row[3].map(b => b.slice());
+  const lk = img + '|' + line;
+  const polys = st.boxes[lk] && st.boxes[lk].polys || [];
+  const boxes = (st.boxes[lk] ? st.boxes[lk].boxes : orig).map((b, i) => ({ b: b.slice(0, 4), o: st.boxes[lk] ? !!(b[4]) : true, p: polys[i] || null }));
+  // region: the line box padded by one line height up and down, and a little sideways
+  const [x0, y0, x1, y1] = row[2], lh = y1 - y0;
+  const all = boxes.map(x => x.b).concat([row[2]]);
+  const rx0 = Math.max(0, Math.min(...all.map(b => b[0])) - 0.02), rx1 = Math.min(1, Math.max(...all.map(b => b[2])) + 0.02);
+  const ry0 = Math.max(0, Math.min(...all.map(b => b[1])) - lh * 0.8), ry1 = Math.min(1, Math.max(...all.map(b => b[3])) + lh * 0.8);
+  ed = { img, line, k, lk, orig, boxes, hist: [], region: [rx0, ry0, rx1, ry1], sel: k >= 0 && k < boxes.length ? k : -1, adding: false, lassoing: false, tracing: false, cipher: (at[img + '|' + line + '|' + k] || [])[0] || current() };
+  const who = at[img + '|' + line + '|' + k];
+  $('edtitle').textContent = `${DATA.folio[img]}, line ${line}` + (who ? ` — opened from ${who[0]} ${who[1]}${who[2] ? ' (' + who[2] + ')' : ''}, box ${k + 1} from the right` : '');
+  $('ednote').value = st.lnotes[lk] || '';
+  $('ed').classList.add('open');
+  try { ed.im = await loadImg(img); } catch (e) { alert('The page image could not be loaded (detail/' + img + '.jpg).'); return; }
+  draw();
+}
+function draw() {
+  const z = +$('zoom').value, im = ed.im, [rx0, ry0, rx1, ry1] = ed.region;
+  const sw = (rx1 - rx0) * im.naturalWidth, sh = (ry1 - ry0) * im.naturalHeight;
+  const maxW = Math.min(innerWidth * 0.92 - 30, 2400);
+  const s = z * maxW / sw;   // zoom 1 = the line fits the window; above that the editor scrolls sideways
+  ed.W = Math.round(sw * s); ed.H = Math.round(sh * s);
+  const cv = $('cv'); cv.width = ed.W; cv.height = ed.H;
+  cv.getContext('2d').drawImage(im, rx0 * im.naturalWidth, ry0 * im.naturalHeight, sw, sh, 0, 0, ed.W, ed.H);
+  drawBoxes(); drawTraces();
+}
+const fx = x => (x - ed.region[0]) / (ed.region[2] - ed.region[0]) * ed.W, fy = y => (y - ed.region[1]) / (ed.region[3] - ed.region[1]) * ed.H;
+const ux = p => ed.region[0] + p / ed.W * (ed.region[2] - ed.region[0]), uy = p => ed.region[1] + p / ed.H * (ed.region[3] - ed.region[1]);
+function order() {   // k counts from the right: sort by centre, right to left (by line first on the whole page)
+  const s = ed.boxes[ed.sel];
+  if (ed.multi) for (const x of ed.boxes) x.ln = lineOfBox(x.b);
+  ed.boxes.sort((a, b) => ed.multi && a.ln !== b.ln ? a.ln - b.ln : (b.b[0] + b.b[2]) - (a.b[0] + a.b[2]));
+  ed.sel = s ? ed.boxes.indexOf(s) : -1;
+}
+function drawBoxes() {
+  const stg = $('stage'); stg.querySelectorAll('.b').forEach(x => x.remove());
+  ed.boxes.forEach((x, i) => {
+    const [a, b, c, d] = x.b, el = document.createElement('div');
+    el.className = 'b' + (i === ed.sel ? ' sel' : '') + (x.o ? ' orig' : '') + (x.p ? ' lasso' : '');
+    el.style.cssText = `left:${fx(a)}px;top:${fy(b)}px;width:${fx(c) - fx(a)}px;height:${fy(d) - fy(b)}px`;
+    el.dataset.i = i;
+    // the label shown is the box's sign while the line is unedited; after an edit only the number is certain
+    const who = !ed.multi && !st.boxes[ed.lk] && !ed.hist.length ? at[ed.img + '|' + ed.line + '|' + i] : null;
+    const num = ed.multi ? `${x.ln}.${ed.boxes.filter((y, j) => j <= i && y.ln === x.ln).length}` : i + 1;
+    el.innerHTML = `<span>${num}${who ? ' ' + (who[0] === ed.cipher ? '' : who[0] + ' ') + who[1] + (who[2] ? ' ' + who[2] : '') : ''}</span>` + ['nw', 'ne', 'sw', 'se', 'w', 'e'].map(h => `<i class="h ${h}" data-h="${h}"></i>`).join('');
+    stg.append(el);
+  });
+  drawLassos();
+  $('bsplit').disabled = $('bsplitv').disabled = $('bdel').disabled = ed.sel < 0;
+  $('bundo').disabled = !ed.hist.length;
+  $('edhint').textContent = ed.adding ? 'drag on the page to draw the new box' : (ed.multi ? `${ed.boxes.length} boxes on the page (line.box, from the right)` : `${ed.boxes.length} boxes on this line (numbered from the right)`);
+}
+const snap = () => ed.hist.push(JSON.stringify([ed.boxes, ed.sel]));
+function commitWhole() {
+  order();
+  for (const ln of ed.multi) {
+    const lk = ed.img + '|' + ln, mine = ed.boxes.filter(x => x.ln === ln), orig = ed.origBy[ln];
+    const same = mine.length === orig.length && mine.every((x, i) => x.b.every((v, j) => Math.abs(v - orig[i][j]) < 1e-4));
+    if (same) delete st.boxes[lk];
+    else {
+      st.boxes[lk] = { boxes: mine.map(x => x.b.map(v => Math.round(v * 10000) / 10000).concat(x.o ? [1] : [])) };
+      if (mine.some(x => x.p)) st.boxes[lk].polys = mine.map(x => x.p ? x.p.map(v => Math.round(v * 100000) / 100000) : null);
+    }
+  }
+  save(); drawBoxes();
+}
+function commit() {
+  if (ed.multi) return commitWhole();
+  order();
+  const same = ed.boxes.length === ed.orig.length && ed.boxes.every((x, i) => x.b.every((v, j) => Math.abs(v - ed.orig[i][j]) < 1e-4));
+  if (same) delete st.boxes[ed.lk];
+  else {
+    st.boxes[ed.lk] = { boxes: ed.boxes.map(x => x.b.map(v => Math.round(v * 10000) / 10000).concat(x.o ? [1] : [])) };
+    if (ed.boxes.some(x => x.p)) st.boxes[ed.lk].polys = ed.boxes.map(x => x.p ? x.p.map(v => Math.round(v * 100000) / 100000) : null);
+  }
+  save(); drawBoxes();
+}
+let drag = null;
+$('stage').addEventListener('pointerdown', e => {
+  const r = $('stage').getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+  const bel = e.target.closest('.b');
+  if (ed.tracing) {
+    const t = curTrace(true); t.strokes.push([+ux(px).toFixed(5), +uy(py).toFixed(5)]);
+    drag = { mode: 'trace', t }; $('stage').setPointerCapture(e.pointerId); e.preventDefault(); drawTraces(); return;
+  }
+  if (ed.lassoing) {
+    drag = { mode: 'lasso', pts: [ux(px), uy(py)] }; $('stage').setPointerCapture(e.pointerId); e.preventDefault(); drawLassos(); return;
+  }
+  if (ed.adding) {
+    snap(); const nb = { b: [ux(px), uy(py), ux(px), uy(py)], o: false }; ed.boxes.push(nb); ed.sel = ed.boxes.length - 1;
+    drag = { mode: 'se', i: ed.sel, sx: px, sy: py, start: nb.b.slice() }; ed.adding = false;
+  } else if (bel) {
+    const i = +bel.dataset.i; snap(); ed.sel = i;
+    drag = { mode: e.target.dataset.h || 'move', i, sx: px, sy: py, start: ed.boxes[i].b.slice(), p0: ed.boxes[i].p ? ed.boxes[i].p.slice() : null };
+  } else { ed.sel = -1; drawBoxes(); return; }
+  $('stage').setPointerCapture(e.pointerId); e.preventDefault(); drawBoxes();
+});
+$('stage').addEventListener('pointermove', e => {
+  if (!drag) return;
+  const r = $('stage').getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+  if (drag.mode === 'trace') { const sk = drag.t.strokes[drag.t.strokes.length - 1]; sk.push(+ux(px).toFixed(5), +uy(py).toFixed(5)); drawTraces(); return; }
+  if (drag.mode === 'lasso') { drag.pts.push(ux(px), uy(py)); drawLassos(); return; }
+  const dx = ux(px) - ux(drag.sx), dy = uy(py) - uy(drag.sy), s = drag.start, x = ed.boxes[drag.i];
+  let [a, b, c, d] = s;
+  if (drag.mode === 'move') { a += dx; c += dx; b += dy; d += dy; }
+  else {
+    if (drag.mode.includes('w')) a += dx; if (drag.mode.includes('e')) c += dx;
+    if (drag.mode.includes('n')) b += dy; if (drag.mode.includes('s')) d += dy;
+  }
+  x.b = [Math.min(a, c), Math.min(b, d), Math.max(a, c), Math.max(b, d)]; x.o = false;
+  if (drag.p0) {   // a lassoed sign: its loop moves and stretches with its box
+    const sx = (x.b[2] - x.b[0]) / ((s[2] - s[0]) || 1e-9), sy = (x.b[3] - x.b[1]) / ((s[3] - s[1]) || 1e-9);
+    x.p = drag.p0.map((v, j) => j % 2 ? x.b[1] + (v - s[1]) * sy : x.b[0] + (v - s[0]) * sx);
+  }
+  drawBoxes();
+});
+$('stage').addEventListener('pointerup', () => {
+  if (!drag) return;
+  if (drag.mode === 'trace') { drag = null; save(); matchTrace(); return; }
+  if (drag.mode === 'lasso') { const pts = drag.pts; drag = null; finishLasso(pts); return; }
+  const x = ed.boxes[drag.i];
+  if ((x.b[2] - x.b[0]) * ed.W / (ed.region[2] - ed.region[0]) < 0.002 * ed.W && drag.mode !== 'move') { ed.boxes.splice(drag.i, 1); ed.sel = -1; ed.hist.pop(); }
+  else if (drag.mode === 'move' && x.b.every((v, j) => v === drag.start[j])) ed.hist.pop();   // a click, not a drag
+  drag = null; commit();
+});
+function split(vertical) {
+  if (ed.sel < 0) return; snap();
+  const x = ed.boxes[ed.sel], [a, b, c, d] = x.b;   // a split box loses its loop: redraw each half with the lasso
+  const m1 = vertical ? (b + d) / 2 : (a + c) / 2;
+  const p = vertical ? [{ b: [a, b, c, m1], o: false }, { b: [a, m1, c, d], o: false }] : [{ b: [m1, b, c, d], o: false }, { b: [a, b, m1, d], o: false }];
+  ed.boxes.splice(ed.sel, 1, ...p); ed.sel = ed.boxes.indexOf(p[0]); commit();
+}
+$('bsplit').onclick = () => split(false);
+$('bsplitv').onclick = () => split(true);
+$('bdel').onclick = () => { if (ed.sel < 0) return; snap(); ed.boxes.splice(ed.sel, 1); ed.sel = -1; commit(); };
+$('badd').onclick = () => { ed.adding = true; drawBoxes(); };
+function setLasso(on) {
+  ed.lassoing = on; $('stage').classList.toggle('lassoing', on); $('blasso').textContent = on ? 'Stop lasso' : 'Lasso ◌';
+  $('edhint').textContent = on ? (ed.sel >= 0 ? `draw a loop around the ink of box ${ed.sel + 1}` : 'draw a loop around a sign to add it') : '';
+}
+$('blasso').onclick = () => { if (ed.tracing) endTrace(); setLasso(!ed.lassoing); };
+function drawLassos(extra) {
+  const svg = $('lsvg'); svg.setAttribute('width', ed.W); svg.setAttribute('height', ed.H);
+  const path = p => { let d = ''; for (let i = 0; i < p.length; i += 2) d += (i ? 'L' : 'M') + fx(p[i]).toFixed(1) + ' ' + fy(p[i + 1]).toFixed(1); return d; };
+  svg.innerHTML = ed.boxes.map((x, i) => x.p ? `<path class="${i === ed.sel ? 'sel' : ''}" d="${path(x.p)}Z"/>` : '').join('') +
+    (drag && drag.mode === 'lasso' ? `<path class="draw" d="${path(drag.pts)}"/>` : '');
+}
+function finishLasso(pts) {
+  if (pts.length < 10) { drawLassos(); return; }
+  const xs = pts.filter((_, j) => j % 2 === 0), ys = pts.filter((_, j) => j % 2 === 1);
+  const b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+  if ((b[2] - b[0]) < 0.002 || (b[3] - b[1]) < 0.002) { drawLassos(); return; }
+  snap();
+  const p = pts.map(v => +v.toFixed(5));
+  if (ed.sel >= 0) { const x = ed.boxes[ed.sel]; x.b = b; x.p = p; x.o = false; }
+  else { const nb = { b, p, o: false }; ed.boxes.push(nb); ed.sel = ed.boxes.length - 1; }
+  setLasso(false); commit();
+}
+$('bundo').onclick = () => { if (!ed.hist.length) return; const [b, s] = JSON.parse(ed.hist.pop()); ed.boxes = b; ed.sel = s; commit(); };
+$('breset').onclick = () => {
+  if (ed.multi && !confirm('Put every line of the page back to its old boxes?')) return;
+  snap(); ed.boxes = ed.multi ? ed.multi.flatMap(ln => ed.origBy[ln].map(b => ({ b: b.slice(), o: true, ln }))) : ed.orig.map(b => ({ b: b.slice(), o: true })); ed.sel = -1; commit();
+};
+function setZoom(z, keep) {
+  const box = $('edbox'), sel = ed && ed.boxes[ed.sel];
+  $('zoom').value = Math.max(1, Math.min(5, z)); draw();
+  // keep the selected box (or the centre) in view
+  const cx = sel ? fx((sel.b[0] + sel.b[2]) / 2) : ed.W / 2, cy = sel ? fy((sel.b[1] + sel.b[3]) / 2) : ed.H / 2;
+  const st0 = $('stage').offsetLeft, sy0 = $('stage').offsetTop;
+  box.scrollLeft = st0 + cx - box.clientWidth / 2; box.scrollTop = sy0 + cy - box.clientHeight / 2;
+}
+$('zoom').oninput = () => setZoom(+$('zoom').value);
+$('zin').onclick = () => setZoom(+$('zoom').value + 0.5);
+$('zout').onclick = () => setZoom(+$('zoom').value - 0.5);
+$('stage').addEventListener('wheel', e => { if (!e.ctrlKey && !e.altKey) return; e.preventDefault(); setZoom(+$('zoom').value + (e.deltaY < 0 ? 0.25 : -0.25)); }, { passive: false });
+$('ednote').oninput = e => { if (e.target.value) st.lnotes[ed.lk] = e.target.value; else delete st.lnotes[ed.lk]; save(); };
+function closeEd() { if (ed && ed.lassoing) setLasso(false); $('ed').classList.remove('open'); $('trpanel').classList.remove('on'); $('stage').classList.remove('tracing'); $('btrace').textContent = 'Trace ✎'; ed = null; render(); }
+$('bdone').onclick = closeEd;
+$('ed').addEventListener('pointerdown', e => { if (e.target.id === 'ed') closeEd(); });
+addEventListener('keydown', e => {
+  if (!ed) return;
+  if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.key === 'Escape') closeEd();
+  else if (e.key === 'Delete' || e.key === 'Backspace') { $('bdel').click(); e.preventDefault(); }
+  else if (e.key === 's' || e.key === 'S') $('bsplit').click();
+  else if (e.key === 'a' || e.key === 'A') $('badd').click();
+  else if (e.key === 'l' || e.key === 'L') $('blasso').click();
+  else if (e.key === 't' || e.key === 'T') $('btrace').click();
+  else if (e.key === '+' || e.key === '=') $('zin').click();
+  else if (e.key === '-') $('zout').click();
+  else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('bundo').click();
+});
+
+/* ---------- tracing a faded sign ---------- */
+// a tracing belongs to a box (its coordinates when traced; k too while the line is unedited); strokes are in page fractions
+const sameBox = (a, b) => a && b && a.every((v, j) => Math.abs(v - b[j]) < 1e-4);
+function curTrace(create) {
+  const x = ed.boxes[ed.sel]; if (!x) return null;
+  const tk = ed.multi ? ed.img + '|' + lineOfBox(x.b) : ed.lk;
+  const list = st.traces[tk] || (st.traces[tk] = []);
+  let t = list.find(t => sameBox(t.box, x.b));
+  if (!t && create) { t = { box: x.b.map(v => +v.toFixed(4)), k: ed.multi || st.boxes[ed.lk] ? null : ed.sel, cipher: ed.cipher, strokes: [] }; list.push(t); }
+  return t;
+}
+function drawTraces() {
+  const svg = $('trsvg'); svg.setAttribute('width', ed.W); svg.setAttribute('height', ed.H);
+  const w = +$('trw').value * ed.W / ((ed.region[2] - ed.region[0]) * ed.im.naturalWidth);
+  const tlist = ed.multi ? ed.multi.flatMap(ln => st.traces[ed.img + '|' + ln] || []) : (st.traces[ed.lk] || []);
+  svg.innerHTML = tlist.flatMap(t => t.strokes.map(sk => {
+    const pts = []; for (let i = 0; i < sk.length; i += 2) pts.push(fx(sk[i]).toFixed(1) + ',' + fy(sk[i + 1]).toFixed(1));
+    if (pts.length === 1) pts.push(pts[0]);
+    return `<polyline points="${pts.join(' ')}" stroke-width="${w}"/>`;
+  })).join('');
+}
+$('btrace').onclick = () => {
+  if (!ed) return;
+  if (ed.tracing) { endTrace(); return; }
+  if (ed.lassoing) setLasso(false);
+  if (ed.sel < 0) { alert('Select the box of the faded sign first (click it), or Add box around it.'); return; }
+  ed.tracing = true; $('stage').classList.add('tracing'); $('trpanel').classList.add('on');
+  $('trbox').textContent = ed.sel + 1; $('btrace').textContent = 'Stop tracing';
+  matchTrace();
+};
+function endTrace() { ed.tracing = false; $('stage').classList.remove('tracing'); $('trpanel').classList.remove('on'); $('btrace').textContent = 'Trace ✎'; drawBoxes(); }
+$('trend').onclick = endTrace;
+$('trclear').onclick = () => { const t = curTrace(false); if (t) { t.strokes = []; t.as = null; t.rank = null; save(); } drawTraces(); matchTrace(); };
+$('trw').oninput = () => { drawTraces(); matchTrace(); };
+// the tracing drawn as the crops are made (crop.py: ink box squared, 56 px inside 64, ink white on black), compared at 32 px, blurred
+const SZ = 32;
+function vecOf(draw) {
+  const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, 64, 64); draw(g);
+  const d = document.createElement('canvas'); d.width = d.height = SZ; const h = d.getContext('2d', { willReadFrequently: true });
+  h.filter = 'blur(2px)'; h.drawImage(c, 0, 0, SZ, SZ);
+  const px = h.getImageData(0, 0, SZ, SZ).data, v = new Float32Array(SZ * SZ);
+  let m = 0; for (let i = 0; i < v.length; i++) { v[i] = px[i * 4]; m += v[i]; } m /= v.length;
+  let n = 0; for (let i = 0; i < v.length; i++) { v[i] -= m; n += v[i] * v[i]; } n = Math.sqrt(n) || 1;
+  for (let i = 0; i < v.length; i++) v[i] /= n; return v;
+}
+function traceVec(t) {
+  const W = ed.im.naturalWidth, H = ed.im.naturalHeight;
+  const pts = t.strokes.map(sk => { const o = []; for (let i = 0; i < sk.length; i += 2) o.push([sk[i] * W, sk[i + 1] * H]); return o; });
+  const all = pts.flat(); if (!all.length) return null;
+  const x0 = Math.min(...all.map(p => p[0])), x1 = Math.max(...all.map(p => p[0])), y0 = Math.min(...all.map(p => p[1])), y1 = Math.max(...all.map(p => p[1]));
+  const side = Math.max(x1 - x0, y1 - y0, 1), s = 56 / side, ox = 4 + (56 - (x1 - x0) * s) / 2, oy = 4 + (56 - (y1 - y0) * s) / 2;
+  const lw = Math.max(3, Math.min(10, (+$('trw').value) * s * 1.6));   // pen width in the crop's frame
+  return vecOf(g => {
+    g.strokeStyle = '#fff'; g.lineWidth = lw; g.lineCap = g.lineJoin = 'round';
+    for (const sk of pts) {
+      g.beginPath();
+      sk.forEach(([x, y], i) => { const X = ox + (x - x0) * s, Y = oy + (y - y0) * s; i ? g.lineTo(X, Y) : g.moveTo(X, Y); });
+      if (sk.length === 1) g.lineTo(ox + (sk[0][0] - x0) * s + 0.1, oy + (sk[0][1] - y0) * s);
+      g.stroke();
+    }
+  });
+}
+const cropVec = {};
+const cropOf = f => cropVec[f] || (cropVec[f] = new Promise(ok => { const im = new Image(); im.onload = () => ok(vecOf(g => g.drawImage(im, 0, 0, 64, 64))); im.onerror = () => ok(null); im.src = '../shapes/occ/' + f; }));
+let matchRun = 0;
+async function matchTrace() {
+  const box = $('trmatch'); if (!ed) return;
+  const t = curTrace(false), run = ++matchRun;
+  if (!t || !t.strokes.length) { box.innerHTML = '<span class="hint">Nothing traced yet.</span>'; return; }
+  const c = t.cipher || ed.cipher;
+  if (!c) { box.innerHTML = '<span class="hint">This box has no cipher yet: the tracing is saved and Claude will match it.</span>'; return; }
+  const tv = traceVec(t); if (!tv) return;
+  const res = [];
+  for (const r of DATA.chains[c]) {
+    let best = -2, bf = null;
+    for (const o of r.occ.slice(0, 12)) {
+      if (!o[5]) continue;
+      const v = await cropOf(o[5]); if (!v) continue;
+      let sc = 0; for (let i = 0; i < v.length; i++) sc += v[i] * tv[i];
+      if (sc > best) { best = sc; bf = o[5]; }
+    }
+    if (bf) res.push({ l: r.l, let: r.let, s: best, f: bf });
+  }
+  if (run !== matchRun || !ed) return;
+  res.sort((a, b) => b.s - a.s);
+  t.rank = res.slice(0, 5).map(x => [x.l, +x.s.toFixed(3)]); save();
+  box.innerHTML = res.slice(0, 8).map(x => `<div class="m${t.as === x.l ? ' pick' : ''}" data-as="${esc(x.l)}"><img src="../shapes/occ/${esc(x.f)}" alt=""><b>${esc(x.l)}</b> <span class="ar">${esc(x.let)}</span><div class="sc">${x.s.toFixed(2)}</div></div>`).join('') +
+    `<div class="m${t.as === 'new sign' ? ' pick' : ''}" data-as="new sign"><div style="height:56px;line-height:56px">new</div>none of these</div>`;
+}
+$('trmatch').addEventListener('click', e => {
+  const m = e.target.closest('.m'); if (!m) return;
+  const t = curTrace(false); if (!t) return;
+  t.as = t.as === m.dataset.as ? null : m.dataset.as;
+  // on an unedited line the box is a known occurrence: classifying it as another row is a move of that occurrence
+  if (t.k != null && !st.boxes[ed.lk]) {
+    const w = at[ed.lk + '|' + t.k];
+    if (w) {
+      const k = [w[0], w[1], ed.img, ed.line, t.k].join('|');
+      if (t.as && t.as !== w[1]) st.marks[k] = { to: t.as, from: 'trace' };
+      else if (st.marks[k] && st.marks[k].from === 'trace') delete st.marks[k];
+    }
+  }
+  save(); matchTrace();
+});
+
+/* ---------- export ---------- */
+function exportData() {
+  const marks = Object.entries(st.marks).map(([k, v]) => { const [cipher, label, image, line, kk] = k.split('|'); const w = at[image + '|' + line + '|' + kk]; return { cipher, label, image, line: +line, k: +kk, letter: w ? w[2] : null, to: v.to }; });
+  const merges = Object.entries(st.merges).filter(([, v]) => v).map(([k, to]) => { const [cipher, frm] = k.split('|'); return { cipher, frm, to }; });
+  const boxes = Object.entries(st.boxes).map(([k, v]) => { const [image, line] = k.split('|'); const row = lineRow(image, +line); return { image, line: +line, orig: row ? row[3] : null, boxes: v.boxes.map(b => b.slice(0, 4)), lassos: v.polys || null, untouched: v.boxes.map(b => !!b[4]), note: st.lnotes[k] || null }; });
+  const lnotes = Object.fromEntries(Object.entries(st.lnotes).filter(([k, v]) => v && !st.boxes[k]));
+  const traces = Object.entries(st.traces).flatMap(([k, v]) => { const [image, line] = k.split('|'); return v.filter(t => t.strokes.length).map(t => ({ image, line: +line, box: t.box, k_unedited: st.boxes[k] ? null : t.k, cipher: t.cipher, as: t.as || null, ranking: t.rank || null, strokes: t.strokes })); });
+  return { traces, what: 'Review of the LJS 51 sign list (rows as on ljs51-signs/index.html; boxes as fractions of the page image, k from the right)', build: DATA.stamp, saved: new Date().toISOString(), marks, merges, boxes, notes: st.notes, line_notes: lnotes };
+}
+$('dl').addEventListener('click', () => {
+  const b = new Blob([JSON.stringify(exportData(), null, 1)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'ljs51-sign-review.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+$('copy').addEventListener('click', async () => {
+  const d = exportData();
+  const txt = [...d.marks.map(m => `${m.cipher} ${m.label} (${DATA.folio[m.image]} l.${m.line} box ${m.k + 1}) -> ${m.to || '?'}`),
+    ...d.merges.map(m => `${m.cipher}: ${m.frm} is the same sign as ${m.to}`),
+    ...d.boxes.map(b => `${DATA.folio[b.image]} line ${b.line}: boxes edited (${b.orig ? b.orig.length : '?'} -> ${b.boxes.length})${b.note ? ': ' + b.note : ''}`),
+    ...d.traces.map(t => `${DATA.folio[t.image]} line ${t.line}: traced box${t.k_unedited != null ? ' ' + (t.k_unedited + 1) : ''}${t.as ? ' -> ' + t.cipher + ' ' + t.as : ''}`),
+    ...Object.entries(d.notes).map(([k, v]) => `note ${k.replace('|', ' ')}: ${v}`)].join('\n');
+  try { await navigator.clipboard.writeText(txt); $('copy').textContent = 'Copied'; } catch (e) { prompt('Copy this:', txt); }
+  setTimeout(() => $('copy').textContent = 'Copy as text', 1500);
+});
+$('clear').addEventListener('click', () => { if (confirm('Clear every mark, merge, box edit and note?')) { st = { marks: {}, merges: {}, notes: {}, boxes: {}, lnotes: {}, traces: {} }; save(); render(); } });
+render();
+{ const m = location.search.match(/[?&]page=([\w]+)/); if (m && DATA.signs[m[1]]) openWhole(m[1]); }
+</script>
+</body></html>

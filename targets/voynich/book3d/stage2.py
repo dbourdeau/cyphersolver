@@ -5,7 +5,7 @@ from scipy.spatial import Delaunay
 from shapely.geometry import Polygon,Point
 from shapely.prepared import prep
 from faces import L
-OUT='../../../docs/ljs51-book/voynich'
+OUT='../../../docs/library/voynich'
 S=6
 HN,WN=3564,2610
 SCALE={129:2760/3528}

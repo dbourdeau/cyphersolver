@@ -29,7 +29,7 @@ notes in the British Library (Wright) and an Armenian set of names in a cryptic 
 | 0 | BL Add. MS 21580, fol. 198b (Wright no. DCCXXIII) | 15th-16th c. (notes of 1479, 1518, 1564) | "a signature in secret characters" after four Syriac verses | catalogue only |
 | 1 | BL Add. MS 14471, colophon page (Wright no. LXXVII) | MS dated A.D. 615; line undated | "a line of writing in a secret character" on the outer margin | catalogue only; check the shelfmark on Wright's page |
 | 2 | Beirut USJ MS 2/980, fol. 161r | 16th c. | "Poems in Turkish and secret alphabet" beside the colophon | vHMML, images need sign-in |
-| 3 | ÖNB Cod. N.F. 303 (Ibn al-'Arabi, *'Anqa' mughrib*) | 16th c. (?) | "writing in a secret alphabet"; probably the author's own enigmatic letters | opening 70v-71r seen, passage not located |
+| 3 | ÖNB Cod. N.F. 303 (Ibn al-'Arabi, *'Anqa' mughrib*) | 16th c. (?) | "writing in a secret alphabet"; probably the author's own enigmatic letters | opening 70v-71r seen, passage not located; **closed 1 Dec 2026 as read**: this is Elmore's ms. W, the cryptic folios are ff. 65b-66 (Elmore 1998, Plate XV), and App. III pp. 574-80 translates every encoded passage (lead 3854) |
 
 Not rows:
 

@@ -1,6 +1,6 @@
-# flak1940: radio messages of Flugabwehrkommando Schwarzwald, April to June 1940, and the keys of twenty-one days (NARA RG 242, T405 roll 9)
+# flak1940: radio messages of Flugabwehrkommando Schwarzwald, April to June 1940, and the keys of twenty-two days and of a second message of 9 April (NARA RG 242, T405 roll 9)
 
-Status: read (9 Nov 2026; the message of 4 June added 12 Nov, nineteen more days added 14 Nov 2026, see the two Contribution sections). Contributed by Harumi-Matsuba (issue #364; repository `Harumi-Matsuba/flak1940-public`, commit a181cd7, per the contributor's licence file), who worked with AI agents (one a blind second reader, another for image judgements). **No human has checked the transcriptions**; the project has seen no 17 May image, and of the 4 June message only frame 0863 was compared with the NARA image (parts 2-5 not); what the project checked is the keys against the contributor's own transcriptions (`VERIFICATION.md`).
+Status: read (9 Nov 2026; the message of 4 June added 12 Nov, nineteen more days added 14 Nov 2026, the keys of 28 May and of the second message of 9 April added 2 Dec 2026, see the three Contribution sections). Contributed by Harumi-Matsuba (issue #364; repository `Harumi-Matsuba/flak1940-public`, commit a181cd7, per the contributor's licence file), who worked with AI agents (one a blind second reader, another for image judgements). **No human has checked the transcriptions**; the project has seen no 17 May image, and of the 4 June message only frame 0863 was compared with the NARA image (parts 2-5 not); what the project checked is the keys against the contributor's own transcriptions (`VERIFICATION.md`).
 
 ## The documents
 
@@ -29,14 +29,15 @@ Frame 0993: Flakgruppe Friedrichshafen hands over to Flugabwehrkommando Schwarzw
 
 - Seven of the 1,023 letters are wrong as plaintext (BATBERIE, TRANSPORTIWRT, FERNNUENDLIQER, the X and Q of part 4 of frame 0993, VIENULL and the final H of frame 1027); the contributor takes five of them for errors of the sender or the relay, since they are in the typed cipher text, and has no way to check - blocker: illegible; the typed text is the only witness here and the hand-written ones (e or R, h or k) cannot be settled from the handwriting
 - A human check of both transcriptions against the NARA frame images - blocker: needs-physical-access; NARA is not reachable from the project
-- How the key follows from the indicator group (the first five letters of each part) - blocker: no-key-material; the 1939 key card lists four three-letter Kenngruppen but no rule for any of the twenty-one days is known
+- How the key follows from the indicator group (the first five letters of each part) - blocker: no-key-material; the 1939 key card lists four three-letter Kenngruppen but no rule for any of the twenty-two days (and the second message of 9 April) is known
 - 79 of the 13,215 letters of the nineteen days of issue #602 do not make their words as transcribed, and 8 letters are lost (2 on 21 May, 3 on 23 May, 3 on 24 May) - blocker: illegible; the contributor judged the 79 slips of the sheets from the images after the key was known, and the lost letters are on sheet backs that were not filmed
 - A human check of the nineteen days' transcriptions against the NARA frames (84 cipher frames; the project compared frames 1114 and 0931) - blocker: needs-physical-access; no human reader of the frames is available to the project
-- 3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906): the contributor's sealed attempts with the clear copies as cribs found no key (3 May also tried by Harumi-Matsuba, 11 Nov 2026, with a candidate from frame 1099 and a Codex transcription: no key lengths stood out) - blocker: no-key-material; these and the other unread days are other keys and stay with catalogue 704
+- 3 May (frames 1100-1105): Jacob Houtrouw's sealed attempts with the clear copy as crib found no key (also tried by Harumi-Matsuba, 11 Nov 2026, with a candidate from frame 1099 and a Codex transcription: no key lengths stood out) - blocker: no-key-material; it and the other unread days are other keys and stay with catalogue 704 (the second message of 9 April and 28 May, also missed by him, were keyed by `las7` on 1 Dec 2026, section below)
+- A human check of the two transcriptions of issues #1152 and #1153 (frames 0905 and 1121) against the NARA images, and of the clear copies on frames 0906 and 1120 - blocker: needs-physical-access; no human reader of the frames is available to the project
 
 ## Escalation
 
-- [x] siblings: the recipient's fair copy (frames 0994-0995), the teleprinter original of the second message (frame 1024) and the 1939 exercise message with its key card (frames 349-350) used; the other days of the reel are other keys; 4 June was added on 12 Nov and nineteen more days on 14 Nov 2026 (sections below), and 3 May, the second message of 9 April and 28 May were tried by Jacob Houtrouw without a key (3 May also by Harumi-Matsuba, 11 Nov 2026)
+- [x] siblings: the recipient's fair copy (frames 0994-0995), the teleprinter original of the second message (frame 1024) and the 1939 exercise message with its key card (frames 349-350) used; the other days of the reel are other keys; 4 June was added on 12 Nov and nineteen more days on 14 Nov 2026 (sections below), and 3 May, the second message of 9 April and 28 May were tried by Jacob Houtrouw without a key (3 May also by Harumi-Matsuba, 11 Nov 2026); the keys of the second message of 9 April and of 28 May were sent by `las7` on 1 Dec 2026 (section below), so 3 May is the one tried day still without a key
 - [x] clear-pages: the fair copy and the teleprinter original are the plaintexts beside the ciphertext, and were used for the key
 - [x] known-keys: the 1939 key card gave the system and tested the tools; its keys (21 and 19 long) do not apply to 1940
 - [x] print: the contributor searched this ledger (all issues and pull requests at the time), Cryptiana, Cryptoole, Schmeh's blog, GitHub and the web (`contributor_prior_check.md`): nothing on the key or the messages
@@ -53,6 +54,7 @@ Frame 0993: Flakgruppe Friedrichshafen hands over to Flugabwehrkommando Schwarzw
 | `contributor_*.md` | the contributor's reading, method, open points, prior-art search, README and sources |
 | `VERIFICATION.md` | what the project re-checked |
 | `houtrouw/` | the nineteen days of issue #602: keys, transcriptions, decryptions, readings, the contributor's text and the project's decoder |
+| `las7/` | 28 May and the second message of 9 April (issues #1152, #1153): keys, transcriptions, decryptions, readings, the issues and the project's check |
 | `profile.json` | the target profile |
 
 ## Contribution: the message of 4 June 1940 (Brice Dudout, 12 Nov 2026)
@@ -116,3 +118,22 @@ He also reports the attempts that found no key: 3 May (frames 1100-1105), the se
 - By the contributor's record only: the sealed plans and their times (no plan or timestamp file was sent), the search and its scores, the agreement with the clear copies and with NARA's machine reading, and which model worked which day.
 - The four pairs of days with the same key lengths (9 April and 8 May, 6 and 29 May, 10 and 15 May, 11 and 21 May) have different keys.
 - `python docs/_check_reading.py flak1940` grades these files like the earlier ones of this target (spelled-out radio text is not what it measures).
+
+## Contribution: the keys of 28 May 1940 and of the second message of 9 April 1940 (`las7`, issues #1152 and #1153, 1 Dec 2026)
+
+The GitHub account `las7` sent on 1 Dec 2026, in https://github.com/dbourdeau/cyphersolver/issues/1152 and https://github.com/dbourdeau/cyphersolver/issues/1153, the keys of two messages that Jacob Houtrouw had tried twice each without a key: 28 May 1940 (frame 0905, Luftgaukommando VII to Flugabwehrkommando Schwarzwald, GSMU 0163, 192 letters = indicator NQYEI + 187; keys A 26, B 23) and the second message of 9 April 1940 (frame 1121, GSMU 074 9/4 0040, enciphered at 00:30, 191 letters = indicator QTUPI + 186; keys A 21, B 18). Each issue gives the transcription, both keys, the decryption, a reading with word division, German and English; by the issues, the keys were found with the contributor's own known-plaintext search (simulated annealing on a word template from the recipient's clear copy, frames 0906 and 1120), written and run with Claude. 28 May releases the 4th platoon of Res. Fla.-M.G. 305 for other duties (Nr. 3067/40 g.Kdos.); the 29 May message reports the same platoon moving from Hechingen that evening. The second message of 9 April orders light flak cover at once for the substation at "TINGEN" (Tiengen, as the contributor renders it; Nr. 1961/40 g.Kdos.). Its key is not the 9 April key of `houtrouw/keys.txt`, so 9 April now has two keys and is listed as two rows; the contributor's suggestion that the second is the key of 8 April is a conjecture (no 8 April key is on file to test it). The texts were known from the clear copies; the keys are the new result. Everything is in `las7/` (`las7/README.md`), copied from the issues.
+
+Credit (decision by Daniel Bourdeau, 2 Dec 2026): the keys and readings are recorded now and credited to the GitHub account `las7`, which opened both issues. The issues ask for the credit "Seiji Sakurai (@heapsmasher)", a different account; the project asked the author on 2 Dec 2026 to confirm that both accounts are theirs, and the credit is changed when they answer.
+
+| Message (1940) | Frames | Letters read | Letters that do not make their words | Keys A / B |
+|---|---|---|---|---|
+| 9 April, second message | 1120-1121 | 186 | 1 | 21 / 18 |
+| 28 May | 0905-0906 | 187 | 1 | 26 / 23 |
+
+### Integration check (2 Dec 2026)
+
+- Both keys are permutations. With the decoder of `houtrouw/decode.py` (`las7/check.py`), the two transcriptions give the contributor's decryptions letter for letter (187 and 186 letters, 0 differences); a separate script written by the reviewer, enciphering his plaintexts under A then B, reproduced both transcriptions with 0 differences.
+- The 9 April key of `houtrouw/keys.txt` (23/27) gives no text on the second 9 April message in either order. The new key lengths match no other day on file.
+- Reading review (Claude (AI agent) for Daniel Bourdeau, maintainer review): both decryptions were read as German sentences against the letters the key gives; one letter in each does not make its word, as the contributor declares (FUEWF for FUENF at letter 46 of 28 May; STRIX for STRIQ at letter 120 of the second 9 April message, the slash of "Ia/Ia op 2"). The form of the second 9 April message is headed "1. TEIL", but its text ends with G.KDOS. and the serial number, so the message is complete in this part.
+- Recount, by letters as this target measures (`python docs/_check_profile.py --measure las7/<day>_transcription.txt --letters`: 187 and 186): 373 letters, 371 that make their words. For the whole target, 15,445 of 15,547 letters (99.3%); the class stays read (it was already over the read bar, and these two messages do not move it).
+- Not checked: the transcriptions against the NARA images of frames 0905 and 1121, and the clear copies on frames 0906 and 1120. The issues do not say the transcriptions were fixed before the key search, so a 0-difference fit cannot exclude letters adjusted to fit. No trigram control was run (the plaintext is fixed by the clear copy and reproduced exactly).

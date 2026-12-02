@@ -2082,18 +2082,18 @@
    "note": "Holds the Joel R. Poinsett Papers (Gilpin collection, not digitised); its staff sent study photographs of the 1811 despatches in November 2026, used for poinsett1813."
   },
   {
-    "id": "gemini4carbon",
-    "name": "tttzqw (with Gemini 4 Carbon)",
-    "kind": "person",
-    "github": [
-      "tttzqw"
-    ],
-    "url": "https://github.com/tttzqw",
-    "aliases": [
-      "Gemini 4 Carbon",
-      "tttzqw"
-    ],
-    "note": "Autonomous historical cipher solutions led by Gemini 4 Carbon (Google DeepMind) orchestrating Gemini 4 Neon and Hydrogen worker agents, with independent adversarial pre-PR verification via OpenAI Codex (gpt-6.2-astra); compute sponsored and pull requests filed by @tttzqw."
+   "id": "gemini4carbon",
+   "name": "tttzqw (with Gemini 4 Carbon)",
+   "kind": "person",
+   "github": [
+    "tttzqw"
+   ],
+   "url": "https://github.com/tttzqw",
+   "aliases": [
+    "Gemini 4 Carbon",
+    "tttzqw"
+   ],
+   "note": "Autonomous historical cipher solutions led by Gemini 4 Carbon (Google DeepMind) orchestrating Gemini 4 Neon and Hydrogen worker agents, with independent adversarial pre-PR verification via OpenAI Codex (gpt-6.2-astra); compute sponsored and pull requests filed by @tttzqw."
   },
   {
    "id": "brianson",
@@ -2248,6 +2248,84 @@
     "sgrening"
    ],
    "note": "Read Loménie's cipher letter of 24 Feb 1595 (mornay1593) from Andrew Beling's two cribs, with a ten-figure folded letter key (27 Nov 2026); working with Claude (Anthropic)."
+  },
+  {
+   "id": "schinkel",
+   "name": "Berndt von Schinkel and C. W. Bergman",
+   "kind": "historical",
+   "aliases": [
+    "Schinkel",
+    "Bergman"
+   ],
+   "note": "Minnen ur Sveriges nyare historia (1852-), letters of the Gustavian period printed in Swedish translation."
+  },
+  {
+   "id": "tegner",
+   "name": "Elof Tegnér",
+   "kind": "historical",
+   "aliases": [
+    "Tegnér"
+   ]
+  },
+  {
+   "id": "mgerman",
+   "name": "Mike German (Steps Ventures)",
+   "kind": "person",
+   "url": "https://github.com/steps-re/dorffler-cipher",
+   "github": [
+    "steps-re"
+   ],
+   "aliases": [
+    "Mike German",
+    "Steps Ventures"
+   ],
+   "note": "Found and transcribed the original key of Simon Dörffler's despatches, 'Clavis Positiva et Resolutiva mit Resident Dörfler' (Riksarkivet, Chifferklaver vol. 3, III:20), CC BY 4.0, copied here with his permission (PR #742, 1 Dec 2026; research/dudout_dorffler1773/original_key/); tested TABLE-C04 on a strip transcription of 19/100-103 and proposed additions (PR #742, Nov 2026). Works with AI agents (Gemini, Claude)."
+  },
+  {
+   "id": "nilsson",
+   "name": "Willy Nilsson",
+   "kind": "person",
+   "url": "https://github.com/WillyNilsson",
+   "github": [
+    "WillyNilsson"
+   ],
+   "note": "Directed and coordinated AI agents (OpenAI ChatGPT / GPT-6 Astra Pro and collaborating agents) that found that Düben's cipher on 104R-105L of K 259 is the cipher of the 6 March 1764 clear (issue #1160, 2 Dec 2026) and matched the Stockholm 1918 telegrams of catalogue 654 to Lasry's code 97/9700 records, with a header check (issue #1161, 2 Dec 2026). GitHub contributor (issue #1145, 1 Dec 2026): located the 9 March 1915 Rosamonde telegram in JACAR B03050087700 and proposed a partial reading of its middle groups, with OpenAI Codex (GPT-6.2 Astra, Ultra) and a second Codex agent checking the handwriting; credit as asked in the issue. GitHub contributor working with OpenAI Codex (GPT-6.2 Astra): \"project initiator and submission coordinator\" for Codex's archival comparisons and proposed readings, Dec 2026 (issues #1138, #1144, #1146, #1159). Identified Román Galán in the Coahuila telegram T35 of 25 Jun 1906 (coahuila1906, issue #1146).",
+   "aliases": []
+  },
+  {
+   "id": "impossiblebearclaw",
+   "name": "impossiblebearclaw",
+   "kind": "person",
+   "url": "https://github.com/impossiblebearclaw",
+   "github": [
+    "impossiblebearclaw"
+   ],
+   "aliases": [],
+   "note": "GitHub contributor (issue #1162, 2 Dec 2026): a transcription and reading of f. 209v, the last page of the Hautefort letter in BnF fr. 15568 (hautefort1584, catalogue 2841), and the address on f. 210v; recorded as a contributor's report. The issue gives no credit line, so the account name is used."
+  },
+  {
+   "id": "las7",
+   "name": "las7",
+   "kind": "person",
+   "url": "https://github.com/las7",
+   "github": [
+    "las7"
+   ],
+   "aliases": [],
+   "note": "GitHub contributor (issues #1152 and #1153, 1 Dec 2026): the double-transposition keys of 28 May 1940 and of the second message of 9 April 1940 of the Flak radio messages (flak1940), found with an own known-plaintext search written and run with Claude. The issues ask for the credit \"Seiji Sakurai (@heapsmasher)\", a different GitHub account; the project asked the author on 2 Dec 2026 to confirm that both accounts are theirs, and the credit stays with this account until they answer (decision by Daniel Bourdeau, 2 Dec 2026)."
+  },
+  {
+   "id": "apples",
+   "name": "Jimmy Apples",
+   "kind": "person",
+   "url": "https://github.com/Jcode1956/1859-Napoleon-Code-E",
+   "github": [
+    "Jcode1956"
+   ],
+   "aliases": [
+    "apples_jimmy"
+   ],
+   "note": "His own decipherment (from the ciphertext alone, by his statement) of code E, the 1859 telegrams between Napoleon III and Empress Eugénie (BnF NAF 11355), \"with the help of GPT 6 Astra and a little bit of help from Opus 5.5\": published on X on 5 Oct 2026 (by the contributor), repository Jcode1956/1859-Napoleon-Code-E (CC0), sent as issue #1157 (2 Dec 2026); recorded in eugenie1859 as prior art beside George Lasry's decipherment."
   }
-]
+ ]
 }

@@ -62,7 +62,9 @@ reader could check against the folder. Rules:
    `--na "reason"`. Never edit the reading to make it pass; a weak or fail verdict is a finding.
 
 9. **Credits and provenance.** `outcome.credits` names everyone outside the project who contributed, one item per
-   person and role: `{"who": <contributors.json id>, "role": ..., "note", "date", "source", "published"}`. Roles:
+   person and role: `{"who": <contributors.json id>, "role": ..., "note", "date", "source", "published", "covers"}`
+   (`covers`: the one document a credit is for when it is not the whole target, e.g. "the 13 Oct 1798 letter"; the
+   page's credits line then reads "solution for the 13 Oct 1798 letter"). Roles:
    solution, new cipher, new cipher with solution, verification (George Lasry's four kinds of contribution), key or
    decipherment used (whose key, table, decipherment or edition was applied; `contemporary` for one made at the time,
    `decode` for an unattributed DECODE key), prior solution (`published: false` when unpublished), key corrected,

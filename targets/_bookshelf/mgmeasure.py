@@ -61,7 +61,7 @@ with sync_playwright() as p:
     pg = br.new_page(viewport={'width': 1300, 'height': 850})
     pg.route('**/books/index.json', lambda r: r.fulfill(status=200, content_type='application/json', body='[]'))
     q = 'index.html?embed&room=mogila&dbg' + ('' if a.hd else '&quality=low')
-    pg.goto(f'http://127.0.0.1:{a.port}/ljs51-book/{q}', wait_until='load', timeout=180000)
+    pg.goto(f'http://127.0.0.1:{a.port}/library/{q}', wait_until='load', timeout=180000)
     for _ in range(240):
         try:
             if pg.evaluate("!!(window.__b && document.getElementById('room-load-status')?.hidden)"): break

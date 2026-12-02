@@ -1,7 +1,7 @@
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import json,cv2,numpy as np
 from faces import L
-OUT='../../../docs/ljs51-book/voynich'
+OUT='../../../docs/library/voynich'
 M=json.load(open(OUT+'/leaf-meshes.json'))
 th=int(sys.argv[2]); ids=sys.argv[3:]
 leaves={l['front']['id']:l for l in L if not l.get('board')}

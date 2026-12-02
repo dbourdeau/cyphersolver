@@ -2,10 +2,10 @@
 
     python tools/build_ljs51_viewer_analysis.py --images output/ljs51
 
-Reads docs/ljs51-book/signs.json (from build_ljs51_viewer_data.py, whose row and sign order it keeps),
+Reads docs/library/signs.json (from build_ljs51_viewer_data.py, whose row and sign order it keeps),
 output/ljs51/signs_v2/<n>/ (the segmenter's lines.json and 64-px sign crops), and
 targets/ljs51corpus/keys_eye/<chain>.json (each chain's cipher lines as sign labels and its sign-to-letter
-alignment). Writes, in docs/ljs51-book/:
+alignment). Writes, in docs/library/:
 
   decipher.json  {"pages": {image: {"lines": {line index: [[chain, label, letter, how] | null per sign box]},
                                      "chainLines": {chain: [line indices]}}},
@@ -40,7 +40,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 SIGNS_DIR = "signs_v2"   # --signs: the segmentation export to read (signs_v3 = re-segmented, tools/ljs51_resegment.py)
-BOOK = ROOT / "docs" / "ljs51-book"
+BOOK = ROOT / "docs" / "library"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 TILE, PER_ROW, K = 32, 16, 8
 

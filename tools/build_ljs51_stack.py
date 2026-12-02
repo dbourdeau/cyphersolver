@@ -5,7 +5,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-BOOK = Path(__file__).resolve().parents[1] / "docs/ljs51-book"
+BOOK = Path(__file__).resolve().parents[1] / "docs/library"
 
 
 def strip(directory, number, outer, inner, tone, contrast):

@@ -24,8 +24,22 @@ EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
 PARTIAL_KEY = {"88v.10"}
 UNALIGNED_PLAINTEXT = {"3v.12", "98v.10"}
-CATALOGUE = {"1r.2": 3938, "12v.8": 3939, "12v.11": 3940,
-             "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
+# Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
+# HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
+PARTIAL_READ = {"1r.2": (40, 76)}
+LANDED = {"1r.2": "1 Dec 2026"}             # a reading that landed after the pages of 29 Nov
+CATALOGUE = {"1r.2": 3938, "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
+# No plaintext in the volume; the clear text was found outside it (targets/ljs51corpus/solve_12v/REPORT.md, 1 Dec 2026).
+# Catalogue 3939 and 3940 were taken out when they were read.
+EXTERNAL = {
+    "12v.8": "The manuscript gives no plaintext: the solver “solved it and wrote nothing on it”. The project found the clear text "
+             "outside the volume: the first verse of a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853), "
+             "whose second verse is cipher 12v.11. A pattern search of a corpus of classical Arabic verse found that second verse; "
+             "the line before it has the word lengths of this cipher’s nine groups. One key fits 40 of the 41 signs.",
+    "12v.11": "The manuscript gives no plaintext. The project found the clear text outside the volume, the second verse of the "
+              "epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
+              "corpus. One key fits all 34 signs (one sign serves for both ت and ث); the cipher stops before the closing repeat of the name Yaḥyā ibn Aktham.",
+}
 DATE = "29 Nov 2026"
 MANUSCRIPT_DATE = "text c. 1330–1361; copy 15th c."
 WRITINGS = DOCS / "ljs51-cipher-images"
@@ -69,6 +83,8 @@ def translation_records():
             english = next(p for p in paragraphs if p.startswith("At forenoon"))
         elif identifier == "63v.1":
             english = next(p for p in paragraphs if p.startswith("My member"))
+        elif identifier == "1r.2":
+            english = next(p for p in paragraphs if p.startswith("At the gate"))
         else:
             raise ValueError(f"Unreviewed translation supplement: {title}")
         notes = "\n\n".join(p for p in paragraphs if p.startswith(("The compiler", "The referent", "(confidence")))
@@ -80,7 +96,7 @@ def write_book_translations(ciphers, translations, open_states, images):
     """Index published translations by scan and manuscript line range."""
     import cv2
 
-    viewer = DOCS / "ljs51-book"
+    viewer = DOCS / "library"
     pages = {page["id"]: page["label"] for page in json.loads((viewer / "pages.json").read_text(encoding="utf-8"))}
     overlays = {}
 
@@ -203,25 +219,31 @@ def manuscript_crops(slug, location, images):
         with Image.open(path) as crop:
             width, height = crop.size
         excerpt = f"Folio {folio}, lines {selected[0]['index']}–{selected[-1]['index']}"
-        figures.append(f'<figure><a href="ljs51-book/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
+        figures.append(f'<figure data-credit="University of Pennsylvania, Kislak Center, LJS 51, f. {folio}, via OPenn (image {number:04d})"><a href="library/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
                        f'alt="Manuscript excerpt from Penn LJS 51, {excerpt.lower()}" loading="lazy"></a>'
-                       f'<figcaption>{excerpt}. University of Pennsylvania, Kislak Center, LJS 51, via OPenn (image {number:04d}).</figcaption></figure>')
+                       f'<figcaption>{excerpt}.</figcaption></figure>')   # the site build adds the credit from data-credit
     if not figures:
         raise ValueError(f"No manuscript excerpts for {slug}: {location}")
     return "\n".join(figures)
 
 
-def translation_html(record, confirmed):
+def translation_html(record, confirmed, external=False, context=None, notes_shown=True):
     if record is None:
         return ""
     english, notes, filename = record
+    notes = notes if notes_shown else ""
     paragraphs = [re.sub(r"(?m)^>\s?", "", p).strip() for p in english.split("\n\n")]
     text = "".join(f"<p>{escape(p)}</p>" for p in paragraphs if p)
+    given = context
     heading = "English translation" if confirmed else "English translation of the candidate plaintext"
-    context = ("This translation follows the manuscript’s clear copy as recorded in the corpus translation files. "
+    context = ("This translation follows the verse as found in the poetry corpus (aldiwan.net via the Ashaar dataset); "
+               "the manuscript has no clear copy. The Arabic above follows the sign alignment." if external else
+               "This translation follows the manuscript’s clear copy as recorded in the corpus translation files. "
                "Where it differs, the Arabic above follows the sign alignment.")
     if not confirmed:
         context = "The clear passage is translated here as proposed evidence. Its alignment with the ciphertext remains unconfirmed."
+    if given is not None:
+        context = given
     return (f'<h3>{heading}</h3><p>{context}</p><blockquote>{text}</blockquote>'
             + (f'<p>{escape(notes)}</p>' if notes else "")
             + f'<p><a href="{RAW}{filename}">Translation notes and confidence</a></p>')
@@ -229,8 +251,13 @@ def translation_html(record, confirmed):
 
 def classification(identifier, open_states):
     state = open_states.get(identifier)
+    if identifier in EXTERNAL:
+        return methods.EXT_PT, "complete", EXTERNAL[identifier]
     if state is None:
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
+    if identifier in PARTIAL_READ:
+        return methods.ADJ_PT, "partial", ("A later reader’s red letters over the signs, with the sign shapes, give the first of the "
+                                           "two verses: 40 of the 76 signs. The second verse is not deciphered: a wording proposed from its red letters after image enhancement was not confirmed by an independent check.")
     if identifier in PARTIAL_KEY:
         return methods.ADJ_PT, "partial", "A partial manuscript reading supports a consistent key for the surviving signs. One damaged letter group remains open."
     if identifier in UNALIGNED_PLAINTEXT:
@@ -240,7 +267,14 @@ def classification(identifier, open_states):
     raise ValueError(f"Unreviewed outcome for {identifier}: {state}")
 
 
-def details(cipher):
+def fact_list(facts):
+    """The section 01 facts as labelled rows (style.css dl.facts). "Where" is left out: the glance box above already
+    gives the location."""
+    return ('<dl class="facts">' + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts
+                                          if n != "Where") + "</dl>")
+
+
+def details(identifier, cipher):
     facts = []
     transcription = []
     for line in cipher.splitlines():
@@ -248,12 +282,130 @@ def details(cipher):
             name, _, value = line[2:].partition(":")
             if name.startswith(("Sign labels by line", "Trees (")):
                 continue
-            facts.append(f"<dt>{escape(name)}</dt><dd>{escape(value.strip())}</dd>")
+            # "Sign inventory (2r.4)" on the page of 2r.4: the record id repeats the page's own; a merged page keeps it
+            name = name.removesuffix(f" ({identifier})")
+            facts.append((name, value.strip()))
         elif line.startswith("    "):
             transcription.append(line.strip())
-    blocks = "<dl>" + "".join(facts) + "</dl>"
+    blocks = fact_list(facts)
     if transcription:
         blocks += "<h3>Signs in reading order</h3><pre>" + escape("\n".join(transcription)) + "</pre>"
+    return blocks
+
+
+def partial_details(identifier, cipher):
+    """Section 01 for a cipher read in part from its red letters: the count on the reviewed boxes, and the letters
+    line by line on that numbering (keys_eye/<id>.json, "reading"), instead of the earlier by-eye S-label inventory."""
+    keys = json.loads((CORPUS / "keys_eye" / f"{identifier}.json").read_text(encoding="utf-8"))
+    reading = keys["reading"]
+    # labels only: the dividers are shown with the letters, from the reading table
+    labels = {int(line.rsplit(".", 1)[1]): " ".join(value.replace("|", " ").split())
+              for line, value in keys["cipher_lines"].items()}
+    record = {}
+    for line in cipher.splitlines():
+        if line.startswith("- "):
+            name, _, value = line[2:].partition(":")
+            record[re.sub(r" \(.*", "", name)] = value.strip()
+    read, total = PARTIAL_READ[identifier]
+    by_line = re.search(r"76 signs by line ([0-9, ]+)", reading["numbering"])[1].strip()
+    v1, v2 = reading["verse_1"], reading["verse_2"]
+    facts = [
+        ("Where", record["Where"]),
+        ("Signs", f"{total} on the reviewed boxes, by line {by_line}: verse 1 is signs {v1['signs'].replace('-', '–')} "
+                  f"({len(v1['letters'])}), verse 2 is signs {v2['signs'].replace('-', '–')} ({len(v2['letters'])}). The word "
+                  "dividers, a stem under three dots, are not counted. An earlier by-eye inventory counted 79, because it split two "
+                  "signs in two; it is kept in the key record as inventory_2026_11."),
+        ("Sign inventory", record["Sign inventory"]),
+        ("Red letters", record["Red gloss"].removeprefix("yes - ")),
+    ]
+    # the record's notes read as sentences on the page: a capital, en dashes in line ranges, a typographic apostrophe
+    tidy = lambda v: re.sub(r"(\d)-(\d)", "\\1–\\2", v[:1].upper() + v[1:]).replace("'", "’").rstrip(".") + "."
+    facts = [(n, tidy(v)) for n, v in facts]
+    blocks = fact_list(facts)
+    lines = {}
+    no_stroke = set(reading.get("word_breaks_without_divider", []))
+    for verse in (v1, v2):
+        for sign, letter, divider in verse["letters"]:
+            row = lines.setdefault(int(sign.split(".")[0]), [])
+            if divider:
+                row.append("‖" if sign == v2["letters"][0][0] else "¦" if sign in no_stroke else "|")
+            row.append("–" if letter == "?" else f"({letter[0]})" if letter.endswith("?") else letter)
+            if sign == reading.get("closing_divider_after"):
+                row.append("|")
+    rows = "".join(f'<tr><td>{n}</td><td>{sum(1 for x in row if x not in "|‖¦")}</td>'
+                   f'<td lang="ar" dir="rtl">{escape(" ".join(row))}</td>'
+                   f'<td>{escape(labels.get(n, ""))}</td></tr>' for n, row in lines.items())
+    blocks += ("<h3>Letters in reading order</h3>"
+               "<p>Each sign on the page, right to left, with the letter read for it: verse 1 in full, verse 2 as far as it "
+               "goes. The sign labels give one label to each distinct shape, in order of first occurrence (X1 is an abraded "
+               "sign), so a label that recurs is the same sign. In the Letters column:</p>"
+               '<ul class="legend">'
+               "<li><code>|</code> a word divider; one at the start of a line closes the word on the line before</li>"
+               "<li><code>¦</code> a word break with no divider stroke on the page</li>"
+               "<li><code>‖</code> the divider that ends verse 1</li>"
+               "<li><code>–</code> a sign with no letter yet</li>"
+               '<li><code>(ب)</code> a doubtful letter</li></ul>'
+               f'<p>The sign-by-sign table is in <a href="{RAW}reading_{identifier}.md">reading_{identifier}.md</a>, the labels in '
+               f'<a href="{RAW}keys_eye/{identifier}.json">keys_eye/{identifier}.json</a>.</p>'
+               "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
+               f"<tbody>{rows}</tbody></table>")
+    return blocks
+
+
+def aligned_details(identifier, cipher):
+    """Section 01 for a cipher whose key was rebuilt from an outside text and that has its own write-up fragment: the
+    letters line by line from the key record (keys_eye/<id>.json "alignment"), on the sign labels of the reviewed
+    master list (sign_relabels.json merges applied), instead of the by-eye inventory alone."""
+    keys = json.loads((CORPUS / "keys_eye" / f"{identifier}.json").read_text(encoding="utf-8"))
+    # a by-eye label the reviewed list no longer has was merged into another (sign_relabels.json "fixes"); the fixes
+    # count boxes on the page (k), which need not match the sign positions of the key record, so labels are mapped whole
+    fixes = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))["fixes"]
+    reviewed = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"].get(identifier, {})
+    rename = {r["label"]: r["to"] for r in fixes
+              if r.get("chain") == identifier and r.get("to") and r["label"] not in reviewed}
+    merged = sorted(rename.items())
+    letters = {(row, pos): (rename.get(label, label), letter) for row, pos, label, letter, _ in keys["alignment"]}
+    record = {}
+    for line in cipher.splitlines():
+        if line.startswith("- "):
+            name, _, value = line[2:].partition(":")
+            record[re.sub(r" \(.*", "", name)] = value.strip()
+    # counted from the alignment and the sign lines, not the "inventory" block, which can predate a re-read (12v.11)
+    align = keys["alignment"]
+    groups = [sum(1 for a in align if a[4] == w) for w in sorted({a[4] for a in align})]
+    per_line = [sum(1 for t in v.split() if t != "|") for v in keys["cipher_lines"].values()]
+    by_eye = len({a[2] for a in align})
+    classes = len({label for label, _ in letters.values()})
+    facts = [
+        ("Where", record["Where"]),
+        ("Signs", f"{len(align)} in {len(groups)} word groups of " + ", ".join(map(str, groups))
+                  + "; by line " + ", ".join(map(str, per_line)) + ". The dividers are not counted."),
+        ("Distinct signs", f"{classes} in the reviewed master list of signs; the by-eye inventory counted {by_eye}"
+                           + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."
+                           if merged or classes != by_eye else f"{classes}, the same in the by-eye inventory and the reviewed master list of signs."),
+        # no "Sign inventory" line: the by-eye summary lists boxes this alphabet lacks; the fragment describes the signs
+    ]
+    blocks = fact_list(facts)
+    rows = ""
+    for row, value in keys["cipher_lines"].items():
+        pos, out, labs = 0, [], []
+        for token in value.split():
+            if token == "|":
+                out.append("|"); labs.append("|")
+                continue
+            pos += 1
+            label, letter = letters[(row, pos)]
+            out.append(letter); labs.append(label)
+        n = row.rsplit(".", 1)[1]
+        rows += (f'<tr><td>{n}</td><td>{pos}</td><td lang="ar" dir="rtl">{escape(" ".join(out))}</td>'
+                 f'<td>{escape(" ".join(labs))}</td></tr>')
+    blocks += ("<h3>Signs and letters in reading order</h3>"
+               "<p>Each sign on the page, right to left, with the letter the key gives it. | is a word divider (one at the "
+               "start of a line closes the word on the line before). The sign labels give one label to each distinct shape, "
+               "in order of first occurrence, so a label that recurs is the same sign"
+               + "".join(f"; there is no {a}, merged into {b}" for a, b in merged) + ".</p>"
+               "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
+               f"<tbody>{rows}</tbody></table>")
     return blocks
 
 
@@ -278,16 +430,29 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <a href="{destination}">Read the letter-sign cipher</a>.</p></main></body></html>
 """
     selector = identifier.replace("+", "")
+    # a cipher keyed from an outside text with its own write-up fragment (targets/ljs51corpus/writeups/<id>.html)
+    external_fragment = identifier in EXTERNAL and (CORPUS / "writeups" / f"{identifier}.html").is_file()
     scan_links = " · ".join(
-        f'<a href="ljs51-book/detail/0084_{image:04d}.jpg">Manuscript image {image:04d}</a>'
+        f'<a href="library/detail/0084_{image:04d}.jpg">Manuscript image {image:04d}</a>'
         for image in images
     )
     paragraphs = arabic.split("\n\n", 1)
     reading = f'<p>{escape(arabic)}</p>'
     if not arabic.startswith("[no plaintext:"):
         heading = "Full transcription" if entry["extent"] == "complete" else "Recorded plaintext evidence"
+        if identifier in PARTIAL_READ:
+            heading = "Verse 1 as read; verse 2 open"
         reading = f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">{escape(paragraphs[0])}</blockquote>'
-        if len(paragraphs) == 2:
+        if identifier in PARTIAL_READ:
+            reading = (f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">'
+                       f'{escape(paragraphs[0].removesuffix(" [... 9]"))}</blockquote>'
+                       "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
+                       "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
+                       "groups, is not deciphered: a proposed wording is given below with its grounds and the check it did not pass.</p>")
+        elif external_fragment:
+            reading += ("<p>The verse as enciphered, letter for letter from the key below. The manuscript has no written "
+                        "solution; the verse was found outside the volume, as told below.</p>")
+        elif len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
     related = ""
     if identifier in CATALOGUE:
@@ -301,11 +466,22 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
     else:
         if translation is None:
             raise ValueError(f"Missing translation evidence: {identifier}")
-        english = translation_html(translation, entry["method"] != methods.NOT)
+        english = translation_html(translation, entry["method"] != methods.NOT, identifier in EXTERNAL,
+                                   "The manuscript has no written solution of this cipher: it was lost with the damaged first leaf. "
+                                   "The translation follows the reading above, made from the red letters over the signs."
+                                   if identifier in PARTIAL_READ else
+                                   "The translation follows the verse as printed in the online collection where it was found "
+                                   "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else None,
+                                   notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
+    fragment = ""
+    if identifier in PARTIAL_READ or external_fragment:
+        fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
+    if identifier in PARTIAL_READ:
+        measure = " · {} of {} cipher signs".format(*PARTIAL_READ[identifier])
     from ljs51_key_tables import key_section          # the Key table (tools/ljs51_key_tables.py)
-    key = key_section(identifier)
+    key = "" if identifier in PARTIAL_READ else key_section(identifier)   # the fragment carries its own key
     sources_num = "04" if key else "03"
     return f"""<!doctype html>
 <html lang="en">
@@ -336,10 +512,11 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{details(cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(identifier, cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}
+{fragment}
 {related}
 {key}
 <h2><span class="num">{sources_num}</span> Sources</h2>
@@ -371,7 +548,8 @@ def update_readme(rows):
                         "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
     text = text.replace("Both encipherments are counted here, outside the casebook tally.",
                         "This row counts the tree-script encipherment. The letter-sign version has its own result.")
-    text = re.sub(rf"^\| \*\*(?:Penn LJS 51|{re.escape(CASEBOOK_TITLE)}), cipher .*?ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
+    # every generated cipher row, whatever its label (rows labelled by correspondent used to survive and be re-added)
+    text = re.sub(r"^\| \*\*.*?\]\([^)\s]*ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
     for method, items in rows.items():
         index = text.index(methods.SECTION[method])
         first_row = re.search(r"^\|[-: |]+\|\n", text[index:], re.M)
@@ -405,7 +583,7 @@ def main():
         raise ValueError("A correspondence entry does not match a cipher")
     WRITINGS.mkdir(exist_ok=True)
     data, links = [], []
-    rows = {method: [] for method in (methods.DECIPH, methods.ADJ_PT, methods.NOT)}
+    rows = {method: [] for method in (methods.EXT_PT, methods.DECIPH, methods.ADJ_PT, methods.NOT)}
     for identifier, (cipher, cfile) in ciphers.items():
         if identifier in EXISTING:
             continue
@@ -416,7 +594,7 @@ def main():
         label = f"{sender or 'Unknown sender'} → {recipient or 'Unknown recipient'} · cipher {identifier}" if sender or recipient else f"{CASEBOOK_TITLE}, cipher {identifier}"
         location = cipher.splitlines()[0].removeprefix("- Where: ")
         images = sorted({int(image) for image in re.findall(r"image (\d+)", location)})
-        assert images and all((DOCS / f"ljs51-book/detail/0084_{image:04d}.jpg").is_file() for image in images), identifier
+        assert images and all((DOCS / f"library/detail/0084_{image:04d}.jpg").is_file() for image in images), identifier
         entry = dict(slug=slug, label=label, title=label, year="c. 1330–61", y=1345,
                      place="Syria or Egypt", st=methods.status_class(method, extent),
                      stt=methods.badge(method, extent), method=method, extent=extent,
@@ -428,7 +606,7 @@ def main():
                                                  correspondents.get(identifier)),
                                            encoding="utf-8", newline="\n")
         note = f"{description} Location: {location.replace('|', ' / ')}."
-        rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {DATE} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
+        rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {LANDED.get(identifier, '1 Dec 2026' if identifier in EXTERNAL else DATE)} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
         links.append((identifier, slug, entry["stt"]))
     if args.articles_only:
         print(f"Enriched {len(data)} individual write-ups")

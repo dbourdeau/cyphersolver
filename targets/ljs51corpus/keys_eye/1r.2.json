@@ -1,365 +1,1602 @@
 {
  "chain_id": "1r.2",
- "label": "by-eye sign inventory, no plaintext; not independently confirmed",
- "signs": 79,
- "letters": null,
+ "label": "sign labels on the reviewed boxes of 1 Dec 2026 (76 signs, 30 shapes and one abraded sign); letters for verse 1 from the red letters and the sign shapes",
+ "signs": 76,
+ "letters": 40,
+ "plaintext_words": [
+  "بباب",
+  "امير",
+  "المومنين",
+  "غضنفر",
+  "ذو",
+  "سوره",
+  "فاقت",
+  "علي",
+  "كل",
+  "زاير"
+ ],
  "cipher_lines": {
-  "1r.2": "S1 S2 S3 S2 | S3 S3 S4 S5 | S6 S7 S8 S9 S10 S11 S12",
-  "1r.3": "S13 S14 S9 S15 S16 | S17 S9 | S18 S19 S20 S21 | S22 S21 S23",
-  "1r.4": "S24 | S25 S26 S27 | S28 S5 | S29 S3 S30 S20 | S8 S31 X1 X2",
-  "1r.5": "S32 S26 S4 S33 | S34 S35 S36 | S37 S21 S8 S38 S39 |",
-  "1r.6": "S40 S41 | S33 S42 S43 | S3 S8 S44 S16 S3 S16 S6 | X3",
-  "1r.7": "S40 S20 | S6 S2 S45 | S17 S3 S32 S16 | S46 S47"
+  "1r.2": "S1 S1 S2 S1 | S2 S3 S4 S5 | S2 S6 S3 S7 S3 S8 S4 S8",
+  "1r.3": "S9 S10 S8 S11 S5 | S12 S7 | S13 S7 S5 S14 | S11 S2 S15",
+  "1r.4": "S16 | S17 S6 S4 | S18 S6 | S19 S2 S4 S5 | S20 S16 S4",
+  "1r.5": "S21 S5 S4 S22 | S23 S2 S24 | S1 S2 S6 S3 S25",
+  "1r.6": "S26 S14 | S16 S27 S4 | S2 S6 S28 S5 S2 S5 S29 |",
+  "1r.7": "S29 X1 S2 S1 S8 | S30 S2 S4 S5 |"
  },
  "shapes": [
   {
    "label": "S1",
-   "description": "zigzag N (no dot)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2a.png (right sign)"
+   "description": "zigzag (N) with a dot",
+   "letter": "ب",
+   "signs": [
+    "2.1",
+    "2.2",
+    "2.4",
+    "5.8",
+    "7.4"
+   ]
   },
   {
    "label": "S2",
-   "description": "zigzag N with a dot above",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2a.png (2nd, 4th); z_r7a.png"
+   "description": "ring with a long curved tail",
+   "letter": "ا",
+   "signs": [
+    "2.3",
+    "2.5",
+    "2.9",
+    "3.13",
+    "4.8",
+    "5.6",
+    "5.9",
+    "6.6",
+    "6.10",
+    "7.3",
+    "7.7"
+   ]
   },
   {
    "label": "S3",
-   "description": "letter-like ع (open head, long tail)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2a.png (3rd); z_r6b.png"
+   "description": "ring on a straight stem",
+   "letter": "م",
+   "signs": [
+    "2.6",
+    "2.11",
+    "2.13",
+    "5.11"
+   ]
   },
   {
    "label": "S4",
-   "description": "open C with a toothed base",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2b.png (middle); z_r5a.png"
+   "description": "flat bowl or two bars",
+   "letter": "ي",
+   "signs": [
+    "2.7",
+    "2.15",
+    "4.4",
+    "4.9",
+    "4.14",
+    "5.3",
+    "6.5",
+    "7.8"
+   ]
   },
   {
    "label": "S5",
-   "description": "filled loop (blob) with a short tail",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2b.png (left of C); z_r4b.png"
+   "description": "crossed loop (triangle with two eyes)",
+   "letter": "ر",
+   "signs": [
+    "2.8",
+    "3.5",
+    "3.10",
+    "4.10",
+    "5.2",
+    "6.9",
+    "6.11",
+    "7.9"
+   ]
   },
   {
    "label": "S6",
-   "description": "bowl ں with a dot inside / a rising right arm",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2b.png (left); z_r7a.png"
+   "description": "the 4-shaped sign",
+   "letter": "ل",
+   "signs": [
+    "2.10",
+    "4.3",
+    "4.6",
+    "5.10",
+    "6.7"
+   ]
   },
   {
    "label": "S7",
-   "description": "triangle on a stem with a small loop at the foot",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png (right)"
+   "description": "the ٢-shaped sign",
+   "letter": "و",
+   "signs": [
+    "2.12",
+    "3.7",
+    "3.9"
+   ]
   },
   {
    "label": "S8",
-   "description": "loop on a descending stem (٩-like), often faint",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png"
+   "description": "٣-shape with a tail",
+   "letter": "ن",
+   "signs": [
+    "2.14",
+    "2.16",
+    "3.3",
+    "7.5"
+   ]
   },
   {
    "label": "S9",
-   "description": "٢-hook on a stem",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png; z_r3b.png"
+   "description": "faint hook",
+   "letter": "غ",
+   "signs": [
+    "3.1"
+   ]
   },
   {
    "label": "S10",
-   "description": "filled loop with a dot below",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png"
+   "description": "long flat sign",
+   "letter": "ض",
+   "signs": [
+    "3.2"
+   ]
   },
   {
    "label": "S11",
-   "description": "small loop joined to a toothed comb",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png"
+   "description": "loop on a stroke",
+   "letter": "ف",
+   "signs": [
+    "3.4",
+    "3.12"
+   ]
   },
   {
    "label": "S12",
-   "description": "comb with three teeth and an ascender",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png (left)"
+   "description": "9-like sign",
+   "letter": "ذ",
+   "signs": [
+    "3.6"
+   ]
   },
   {
    "label": "S13",
-   "description": "short diagonal stroke with a dot (ز-like)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png (right)"
+   "description": "faint sign",
+   "letter": "س",
+   "signs": [
+    "3.8"
+   ]
   },
   {
    "label": "S14",
-   "description": "long flat bar with an upturned right end (dotless ب)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png"
+   "description": "faint sign",
+   "letter": "ه",
+   "signs": [
+    "3.11",
+    "6.2"
+   ]
   },
   {
    "label": "S15",
-   "description": "loop at the left of a flat bar (dotless ف)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png"
+   "description": "crescent with a dot",
+   "letter": "ق",
+   "signs": [
+    "3.14"
+   ]
   },
   {
    "label": "S16",
-   "description": "triangle loop with a hole (ه-like)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png (left); z_r6c.png"
+   "description": "small stem and loop",
+   "letter": "ت",
+   "signs": [
+    "4.1",
+    "4.13",
+    "6.3"
+   ]
   },
   {
    "label": "S17",
-   "description": "و-like closed loop with a tail down-left",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3b.png; z_r7b.png"
+   "description": "blob and hook",
+   "letter": "ع",
+   "signs": [
+    "4.2"
+   ]
   },
   {
    "label": "S18",
-   "description": "small bowl with a hook",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3b.png (left)"
+   "description": "long toothed sign",
+   "letter": "ك",
+   "signs": [
+    "4.5"
+   ]
   },
   {
    "label": "S19",
-   "description": "faint Y on a stem",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png (right)"
+   "description": "ω-shaped sign",
+   "letter": "ز",
+   "signs": [
+    "4.7"
+   ]
   },
   {
    "label": "S20",
-   "description": "faint small loop (shape uncertain)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png; z_r4c.png; z_r7a.png"
+   "description": "tall wavy stroke",
+   "signs": [
+    "4.12"
+   ]
   },
   {
    "label": "S21",
-   "description": "ح/ج-like: hook head with a long tail curving back",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png; z_r5c.png"
+   "description": "three bars",
+   "signs": [
+    "5.1"
+   ]
   },
   {
    "label": "S22",
-   "description": "round loop ٥",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png"
+   "description": "stem and bowl, close to the stem-and-loop sign",
+   "signs": [
+    "5.4"
+   ]
   },
   {
    "label": "S23",
-   "description": "crescent ) with a short stroke above",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png (left)"
+   "description": "four-stroke zigzag",
+   "signs": [
+    "5.5"
+   ]
   },
   {
    "label": "S24",
-   "description": "small hooked mark with two ticks",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png (right)"
+   "description": "triangle",
+   "signs": [
+    "5.7"
+   ]
   },
   {
    "label": "S25",
-   "description": "dot and bar over a ر-hook (two-tier)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png"
+   "description": "ladder-like sign",
+   "signs": [
+    "5.12"
+   ]
   },
   {
    "label": "S26",
-   "description": "figure 8 / tall loop on a loop",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png; z_r5a.png"
+   "description": "7-like sign with bars",
+   "signs": [
+    "6.1"
+   ]
   },
   {
    "label": "S27",
-   "description": "toothed bowl under a top bar (ک-like)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png (left)"
+   "description": "plain circle",
+   "signs": [
+    "6.4"
+   ]
   },
   {
    "label": "S28",
-   "description": "loop head with a long tail down-left (ر with a loop head)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4b.png"
+   "description": "plain slanted stem",
+   "signs": [
+    "6.8"
+   ]
   },
   {
    "label": "S29",
-   "description": "small comb ш",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4b.png"
+   "description": "open C with a dot",
+   "signs": [
+    "6.12",
+    "7.1"
+   ]
   },
   {
    "label": "S30",
-   "description": "open C-hook with a top stroke",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png (right)"
-  },
-  {
-   "label": "S31",
-   "description": "loop at the foot of a rising stem (d-like)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png"
+   "description": "two slanted strokes with a hook",
+   "signs": [
+    "7.6"
+   ]
   },
   {
    "label": "X1",
-   "description": "illegible faint sign (row 4, left part)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png (230-350 px)"
-  },
-  {
-   "label": "X2",
-   "description": "illegible faint stroke (row 4, left end)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png (120-190 px)"
-  },
-  {
-   "label": "S32",
-   "description": "two parallel bars with a hook at the right (double-bar ڪ)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5a.png (right); z_r7c.png"
-  },
-  {
-   "label": "S33",
-   "description": "ط-like: stem with a loop on its right base",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5a.png; z_r6a.png"
-  },
-  {
-   "label": "S34",
-   "description": "lightning zigzag with two crossbars",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png (right)"
-  },
-  {
-   "label": "S35",
-   "description": "ع with a dot at the left",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png"
-  },
-  {
-   "label": "S36",
-   "description": "heart / V with a closed top over a short stem",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png"
-  },
-  {
-   "label": "S37",
-   "description": "small v (check mark) with a dot above",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png (left)"
-  },
-  {
-   "label": "S38",
-   "description": "tall ٩ with a second loop at the foot",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5c.png"
-  },
-  {
-   "label": "S39",
-   "description": "faint crossed strokes",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r5c.png"
-  },
-  {
-   "label": "S40",
-   "description": "C-hook with a top bar and a dot",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r6a.png (right); z_r7a.png"
-  },
-  {
-   "label": "S41",
-   "description": "zigzag head with crossbars over a long tail, dot above (ﻏ-like)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r6a.png"
-  },
-  {
-   "label": "S42",
-   "description": "small ring o (solid ink, open centre)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r6a.png (left)"
-  },
-  {
-   "label": "S43",
-   "description": "toothed head curving down to a flat foot running right",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r6b.png (right)"
-  },
-  {
-   "label": "S44",
-   "description": "tall plain stroke (alif-like)",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r6b.png"
-  },
-  {
-   "label": "X3",
-   "description": "illegible faint marks at the left end of row 6",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r6c.png (180-370 px)"
-  },
-  {
-   "label": "S45",
-   "description": "comb with a stem descending at its left",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r7b.png (right)"
-  },
-  {
-   "label": "S46",
-   "description": "small ر-like hook",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r7c.png"
-  },
-  {
-   "label": "S47",
-   "description": "long toothed comb with a dot below and a rising end",
-   "crop": "output/ljs51/crops/eye_1r.2/z_r7c.png (left)"
+   "description": "abraded cluster on a crease, shape not made out",
+   "signs": [
+    "7.2"
+   ]
   }
  ],
- "inventory": {
-  "signs_total": 79,
-  "dividers": 18,
-  "groups": 19,
-  "group_lengths": [
-   4,
-   4,
-   12,
+ "alignment": [
+  [
+   "1r.2",
+   1,
+   "S1",
+   "ب",
+   1
+  ],
+  [
+   "1r.2",
    2,
-   4,
-   4,
+   "S1",
+   "ب",
+   1
+  ],
+  [
+   "1r.2",
    3,
-   2,
+   "S2",
+   "ا",
+   1
+  ],
+  [
+   "1r.2",
    4,
-   8,
-   3,
+   "S1",
+   "ب",
+   1
+  ],
+  [
+   "1r.2",
    5,
-   2,
-   3,
-   7,
-   3,
-   3,
-   4,
+   "S2",
+   "ا",
    2
   ],
-  "shapes": 50,
-  "singleton_shapes": 35,
+  [
+   "1r.2",
+   6,
+   "S3",
+   "م",
+   2
+  ],
+  [
+   "1r.2",
+   7,
+   "S4",
+   "ي",
+   2
+  ],
+  [
+   "1r.2",
+   8,
+   "S5",
+   "ر",
+   2
+  ],
+  [
+   "1r.2",
+   9,
+   "S2",
+   "ا",
+   3
+  ],
+  [
+   "1r.2",
+   10,
+   "S6",
+   "ل",
+   3
+  ],
+  [
+   "1r.2",
+   11,
+   "S3",
+   "م",
+   3
+  ],
+  [
+   "1r.2",
+   12,
+   "S7",
+   "و",
+   3
+  ],
+  [
+   "1r.2",
+   13,
+   "S3",
+   "م",
+   3
+  ],
+  [
+   "1r.2",
+   14,
+   "S8",
+   "ن",
+   3
+  ],
+  [
+   "1r.2",
+   15,
+   "S4",
+   "ي",
+   3
+  ],
+  [
+   "1r.2",
+   16,
+   "S8",
+   "ن",
+   3
+  ],
+  [
+   "1r.3",
+   1,
+   "S9",
+   "غ",
+   3
+  ],
+  [
+   "1r.3",
+   2,
+   "S10",
+   "ض",
+   3
+  ],
+  [
+   "1r.3",
+   3,
+   "S8",
+   "ن",
+   3
+  ],
+  [
+   "1r.3",
+   4,
+   "S11",
+   "ف",
+   3
+  ],
+  [
+   "1r.3",
+   5,
+   "S5",
+   "ر",
+   3
+  ],
+  [
+   "1r.3",
+   6,
+   "S12",
+   "ذ",
+   4
+  ],
+  [
+   "1r.3",
+   7,
+   "S7",
+   "و",
+   4
+  ],
+  [
+   "1r.3",
+   8,
+   "S13",
+   "س",
+   5
+  ],
+  [
+   "1r.3",
+   9,
+   "S7",
+   "و",
+   5
+  ],
+  [
+   "1r.3",
+   10,
+   "S5",
+   "ر",
+   5
+  ],
+  [
+   "1r.3",
+   11,
+   "S14",
+   "ه",
+   5
+  ],
+  [
+   "1r.3",
+   12,
+   "S11",
+   "ف",
+   6
+  ],
+  [
+   "1r.3",
+   13,
+   "S2",
+   "ا",
+   6
+  ],
+  [
+   "1r.3",
+   14,
+   "S15",
+   "ق",
+   6
+  ],
+  [
+   "1r.4",
+   1,
+   "S16",
+   "ت",
+   6
+  ],
+  [
+   "1r.4",
+   2,
+   "S17",
+   "ع",
+   7
+  ],
+  [
+   "1r.4",
+   3,
+   "S6",
+   "ل",
+   7
+  ],
+  [
+   "1r.4",
+   4,
+   "S4",
+   "ي",
+   7
+  ],
+  [
+   "1r.4",
+   5,
+   "S18",
+   "ك",
+   8
+  ],
+  [
+   "1r.4",
+   6,
+   "S6",
+   "ل",
+   8
+  ],
+  [
+   "1r.4",
+   7,
+   "S19",
+   "ز",
+   9
+  ],
+  [
+   "1r.4",
+   8,
+   "S2",
+   "ا",
+   9
+  ],
+  [
+   "1r.4",
+   9,
+   "S4",
+   "ي",
+   9
+  ],
+  [
+   "1r.4",
+   10,
+   "S5",
+   "ر",
+   9
+  ]
+ ],
+ "key": {
+  "S1": {
+   "ب": 3
+  },
+  "S2": {
+   "ا": 5
+  },
+  "S3": {
+   "م": 3
+  },
+  "S4": {
+   "ي": 4
+  },
+  "S5": {
+   "ر": 4
+  },
+  "S6": {
+   "ل": 3
+  },
+  "S7": {
+   "و": 3
+  },
+  "S8": {
+   "ن": 3
+  },
+  "S9": {
+   "غ": 1
+  },
+  "S10": {
+   "ض": 1
+  },
+  "S11": {
+   "ف": 2
+  },
+  "S12": {
+   "ذ": 1
+  },
+  "S13": {
+   "س": 1
+  },
+  "S14": {
+   "ه": 1
+  },
+  "S15": {
+   "ق": 1
+  },
+  "S16": {
+   "ت": 1
+  },
+  "S17": {
+   "ع": 1
+  },
+  "S18": {
+   "ك": 1
+  },
+  "S19": {
+   "ز": 1
+  }
+ },
+ "measures": {
+  "signs_total": 76,
+  "letters_total": 40,
+  "aligned_pairs": 40,
+  "shapes": 30,
   "frequencies": {
-   "S3": 7,
+   "S2": 11,
+   "S4": 8,
+   "S5": 8,
+   "S1": 5,
+   "S6": 5,
+   "S3": 4,
    "S8": 4,
-   "S16": 4,
-   "S2": 3,
-   "S6": 3,
-   "S9": 3,
-   "S20": 3,
-   "S21": 3,
-   "S4": 2,
-   "S5": 2,
-   "S17": 2,
-   "S26": 2,
-   "S32": 2,
-   "S33": 2,
-   "S40": 2,
-   "S1": 1,
-   "S7": 1,
+   "S7": 3,
+   "S16": 3,
+   "S11": 2,
+   "S14": 2,
+   "S29": 2,
+   "S9": 1,
    "S10": 1,
-   "S11": 1,
    "S12": 1,
    "S13": 1,
-   "S14": 1,
    "S15": 1,
+   "S17": 1,
    "S18": 1,
    "S19": 1,
+   "S20": 1,
+   "S21": 1,
    "S22": 1,
    "S23": 1,
    "S24": 1,
    "S25": 1,
+   "S26": 1,
    "S27": 1,
    "S28": 1,
-   "S29": 1,
-   "S30": 1,
-   "S31": 1,
    "X1": 1,
-   "X2": 1,
-   "S34": 1,
-   "S35": 1,
-   "S36": 1,
-   "S37": 1,
-   "S38": 1,
-   "S39": 1,
-   "S41": 1,
-   "S42": 1,
-   "S43": 1,
-   "S44": 1,
-   "X3": 1,
-   "S45": 1,
-   "S46": 1,
-   "S47": 1
+   "S30": 1
   },
-  "per_row": {
-   "1r.2": 15,
-   "1r.3": 14,
-   "1r.4": 14,
-   "1r.5": 12,
-   "1r.6": 13,
-   "1r.7": 11
-  }
+  "singleton_shapes": 19
  },
- "red_check": {
-  "1r.2": "ـ ب/ن ا ـ ا? ? ر/ز ر/ز ا ر/ز ? ر/ز ر/ز ? ?",
-  "1r.3": "? ص/ه? ن د/ن د/ر د/ر د/ر ? ر/ز ? ر/ز ر ? ه?",
-  "1r.4": "ـ ع? ? ? ر ر ر ا ? ? ر ك? ? ?",
-  "1r.5": "ص/ه? ? ? ـ ر/ز ا ر ? ? ? ر ?",
-  "1r.6": "? ? ـ/ه ر/ل ? ا ر/ل ر/ل ? ? ? ? ?",
-  "1r.7": "? ? ا ? ر/ز ن? ? ? ر/ز ? ?",
-  "note": "one token per sign, right to left; '?' = not read; 'ر/ز' = a red curl that can be ر ز د or و; 'ـ' = a flat red stroke (dotless ب/ت/ن or a bowl). About 40 of 79 red marks give a shape; few are certain letters."
+ "verdict": "no plaintext: no written copy; inventory only in the S-labels. Superseded 1 Dec 2026: verse 1 read from the red letters on reviewed boxes, see \"reading\"",
+ "notes": "f. 1r, image 0084_0006, segmenter lines 2-7. Labels were renumbered on 1 Dec 2026 from the reviewed boxes (reviewed_boxes.json), in order of first occurrence: they are not the S-labels of the earlier by-eye inventory, which is kept under \"inventory_2026_11\". In that inventory S1 and S2 (zigzag without and with a dot) are one sign, ب, here S1; and S5, S9 and S16 (the crossed loop) are one sign, ر, here S5 (the reviewer joined S9 and S16 to S5 on the review page). The alignment gives letters to verse 1 only (2.1-4.10); a verse 2 sign that carries a verse 1 label is a shape match, and its letter is not asserted. Verse 2 is not read (reading_1r.2.md). On line 4 the reading numbers the faded divider as 4.11, so its signs 4.12-4.14 are the 11th to 13th signs of the line here. ي is written as a flat bowl or as two bars, taken as one sign.",
+ "reading": {
+  "date": "2026-12-01",
+  "numbering": "line.position from the right on the reviewed boxes; 76 signs by line 16, 14, 13, 12, 12, 9 (the S-labels above are the earlier by-eye inventory, which counted 79 and is kept as the corpus record)",
+  "verse_1": {
+   "signs": "2.1-4.10",
+   "text": "بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير",
+   "state": "read",
+   "letters": [
+    [
+     "2.1",
+     "ب",
+     0
+    ],
+    [
+     "2.2",
+     "ب",
+     0
+    ],
+    [
+     "2.3",
+     "ا",
+     0
+    ],
+    [
+     "2.4",
+     "ب",
+     0
+    ],
+    [
+     "2.5",
+     "ا",
+     1
+    ],
+    [
+     "2.6",
+     "م",
+     0
+    ],
+    [
+     "2.7",
+     "ي",
+     0
+    ],
+    [
+     "2.8",
+     "ر",
+     0
+    ],
+    [
+     "2.9",
+     "ا",
+     1
+    ],
+    [
+     "2.10",
+     "ل",
+     0
+    ],
+    [
+     "2.11",
+     "م",
+     0
+    ],
+    [
+     "2.12",
+     "و",
+     0
+    ],
+    [
+     "2.13",
+     "م",
+     0
+    ],
+    [
+     "2.14",
+     "ن",
+     0
+    ],
+    [
+     "2.15",
+     "ي",
+     0
+    ],
+    [
+     "2.16",
+     "ن",
+     0
+    ],
+    [
+     "3.1",
+     "غ",
+     0
+    ],
+    [
+     "3.2",
+     "ض",
+     0
+    ],
+    [
+     "3.3",
+     "ن",
+     0
+    ],
+    [
+     "3.4",
+     "ف",
+     0
+    ],
+    [
+     "3.5",
+     "ر",
+     0
+    ],
+    [
+     "3.6",
+     "ذ",
+     1
+    ],
+    [
+     "3.7",
+     "و",
+     0
+    ],
+    [
+     "3.8",
+     "س",
+     1
+    ],
+    [
+     "3.9",
+     "و",
+     0
+    ],
+    [
+     "3.10",
+     "ر",
+     0
+    ],
+    [
+     "3.11",
+     "ه",
+     0
+    ],
+    [
+     "3.12",
+     "ف",
+     1
+    ],
+    [
+     "3.13",
+     "ا",
+     0
+    ],
+    [
+     "3.14",
+     "ق",
+     0
+    ],
+    [
+     "4.1",
+     "ت",
+     0
+    ],
+    [
+     "4.2",
+     "ع",
+     1
+    ],
+    [
+     "4.3",
+     "ل",
+     0
+    ],
+    [
+     "4.4",
+     "ي",
+     0
+    ],
+    [
+     "4.5",
+     "ك",
+     1
+    ],
+    [
+     "4.6",
+     "ل",
+     0
+    ],
+    [
+     "4.7",
+     "ز",
+     1
+    ],
+    [
+     "4.8",
+     "ا",
+     0
+    ],
+    [
+     "4.9",
+     "ي",
+     0
+    ],
+    [
+     "4.10",
+     "ر",
+     0
+    ]
+   ],
+   "on_word_alone": [
+    "2.11",
+    "3.1",
+    "3.8",
+    "3.11"
+   ]
+  },
+  "verse_2": {
+   "signs": "4.12-7.9",
+   "text": "[.]تي شريف [.]اد بالمط يه تلي ال[.]راري [.]ي[.] ابن ثاير",
+   "state": "not read", "note": "The text is a proposal, 2 Dec 2026 (NOTES.md). Firm: ابن, ثاير, and ش at 5.1 (classifier of the red hand trained on 1,005 letters from the whole manuscript; control on verse 1: 33 of 40). Medium: شريف (5.4 ف or ب), تلي; بالمط | يه: 5.12 is ط by the form of its red letter and 6.1 is ي by its sign, so the letters of بالمطيه stand, but a divider at the end of line 5 falls between ط and ي and is not explained, and [.]تي for word 1 (4.13 is the ت sign). Open: 4.12, 5.5 (ح, ج or ع), 6.8, and word 7, which has three signs. No metre fits the whole line.",
+   "letters": [
+    [
+     "4.12",
+     "?",
+     1
+    ],
+    [
+     "4.13",
+     "ت",
+     0
+    ],
+    [
+     "4.14",
+     "ي",
+     0
+    ],
+    [
+     "5.1",
+     "ش",
+     1
+    ],
+    [
+     "5.2",
+     "ر",
+     0
+    ],
+    [
+     "5.3",
+     "ي",
+     0
+    ],
+    [
+     "5.4",
+     "ف?",
+     0
+    ],
+    [
+     "5.5",
+     "ع?",
+     1
+    ],
+    [
+     "5.6",
+     "ا",
+     0
+    ],
+    [
+     "5.7",
+     "د",
+     0
+    ],
+    [
+     "5.8",
+     "ب",
+     1
+    ],
+    [
+     "5.9",
+     "ا",
+     0
+    ],
+    [
+     "5.10",
+     "ل",
+     0
+    ],
+    [
+     "5.11",
+     "م",
+     0
+    ],
+    [
+     "5.12",
+     "ط?",
+     0
+    ],
+    [
+     "6.1",
+     "ي?",
+     1
+    ],
+    [
+     "6.2",
+     "ه",
+     0
+    ],
+    [
+     "6.3",
+     "ت",
+     1
+    ],
+    [
+     "6.4",
+     "ل",
+     0
+    ],
+    [
+     "6.5",
+     "ي",
+     0
+    ],
+    [
+     "6.6",
+     "ا",
+     1
+    ],
+    [
+     "6.7",
+     "ل",
+     0
+    ],
+    [
+     "6.8",
+     "ب?",
+     0
+    ],
+    [
+     "6.9",
+     "ر",
+     0
+    ],
+    [
+     "6.10",
+     "ا",
+     0
+    ],
+    [
+     "6.11",
+     "ر",
+     0
+    ],
+    [
+     "6.12",
+     "ي",
+     0
+    ],
+    [
+     "7.1",
+     "ي",
+     1
+    ],
+    [
+     "7.2",
+     "?",
+     0
+    ],
+    [
+     "7.3",
+     "ا",
+     1
+    ],
+    [
+     "7.4",
+     "ب",
+     0
+    ],
+    [
+     "7.5",
+     "ن",
+     0
+    ],
+    [
+     "7.6",
+     "ث",
+     1
+    ],
+    [
+     "7.7",
+     "ا",
+     0
+    ],
+    [
+     "7.8",
+     "ي",
+     0
+    ],
+    [
+     "7.9",
+     "ر",
+     0
+    ]
+   ]
+  },
+  "key_from_verse_1": {
+   "ب": {
+    "shape": "zigzag (N) with a dot",
+    "signs": [
+     "2.1",
+     "2.2",
+     "2.4"
+    ]
+   },
+   "ا": {
+    "shape": "ring with a long curved tail",
+    "signs": [
+     "2.3",
+     "2.5",
+     "2.9",
+     "3.13",
+     "4.8"
+    ]
+   },
+   "م": {
+    "shape": "ring on a straight stem",
+    "signs": [
+     "2.6",
+     "2.11",
+     "2.13"
+    ]
+   },
+   "ي": {
+    "shape": "flat bowl or two bars",
+    "signs": [
+     "2.7",
+     "2.15",
+     "4.4",
+     "4.9"
+    ]
+   },
+   "ر": {
+    "shape": "crossed loop (triangle with two eyes)",
+    "signs": [
+     "2.8",
+     "3.5",
+     "3.10",
+     "4.10"
+    ]
+   },
+   "ل": {
+    "shape": "the 4-shaped sign",
+    "signs": [
+     "2.10",
+     "4.3",
+     "4.6"
+    ]
+   },
+   "و": {
+    "shape": "the ٢-shaped sign",
+    "signs": [
+     "2.12",
+     "3.7",
+     "3.9"
+    ]
+   },
+   "ن": {
+    "shape": "٣-shape with a tail",
+    "signs": [
+     "2.14",
+     "2.16",
+     "3.3"
+    ]
+   },
+   "غ": {
+    "shape": "faint hook",
+    "signs": [
+     "3.1"
+    ]
+   },
+   "ض": {
+    "shape": "long flat sign",
+    "signs": [
+     "3.2"
+    ]
+   },
+   "ف": {
+    "shape": "loop on a stroke",
+    "signs": [
+     "3.4",
+     "3.12"
+    ]
+   },
+   "ذ": {
+    "shape": "9-like sign",
+    "signs": [
+     "3.6"
+    ]
+   },
+   "س": {
+    "shape": "faint sign",
+    "signs": [
+     "3.8"
+    ]
+   },
+   "ه": {
+    "shape": "faint sign",
+    "signs": [
+     "3.11"
+    ]
+   },
+   "ق": {
+    "shape": "crescent with a dot",
+    "signs": [
+     "3.14"
+    ]
+   },
+   "ت": {
+    "shape": "small stem and loop",
+    "signs": [
+     "4.1"
+    ]
+   },
+   "ع": {
+    "shape": "blob and hook",
+    "signs": [
+     "4.2"
+    ]
+   },
+   "ك": {
+    "shape": "long toothed sign",
+    "signs": [
+     "4.5"
+    ]
+   },
+   "ز": {
+    "shape": "ω-shaped sign",
+    "signs": [
+     "4.7"
+    ]
+   }
+  },
+  "file": "reading_1r.2.md",
+  "by": "model reading; boxes, tracings and shape matches reviewed by eye (shape only); not checked by an Arabist",
+  "dividers_note": "The third value of each letter is 1 where a word break comes before the sign. The break before 7.3 has no divider stroke on the page (two dots and no stem; word_breaks_without_divider). The dividers before 5.1 and 6.1 are on enlarged crops of the worn line ends but not in reviewed_boxes.json; the one before 6.1 makes ten word groups. A divider stroke follows 7.9 and closes the cipher (closing_divider_after). Corrected 2 Dec 2026.",
+  "word_breaks_without_divider": [
+   "7.3"
+  ],
+  "closing_divider_after": "7.9"
  },
- "verdict": "no plaintext: inventory only; sign count by eye with several faint signs; red gloss mostly unreadable",
- "notes": "f. 1r, image 0084_0006. In this run's segmentation the six cipher rows are segmenter lines 2-7 (the record's note, from an earlier segmentation, lists 2,3,5,6,7,8); segmenter line 8 is the start of the naskh note 'ثم الالف واحدا ...', not cipher. By eye 15+14+14+12+13+11 = 79 signs (record estimate 85 +-8) and 18 dividers (three dots over a stem; record: not counted), 19 groups (groups run over row ends unless a divider closes the row; only row 5 ends with one). Faint and uncertain: row 2 sign 6 (a faint ع-like, counted as S3), row 4 left part (one divider with a single visible dot; X1, X2 illegible), row 6 left end (X3), S20 (faint loops, shape uncertain); in rows 2 and 7 a bowl (S6) stands under a three-dot divider whose stem runs into the bowl's right arm: read as divider + bowl, but it could be one ث-like sign (then 2 dividers fewer). Shapes: 47 labels plus 3 illegible; many are Arabic-letter-like (ع, ح, ه, و, ط, ں, ک, ب, ف) or numeral-like (٢, ٩, ٥, 8, ٨-like), so the inventory is open-ended and probably over-split for faint copies. Red gloss: a red mark stands over most signs, but the red is pale and small; at 3x most marks are curls (ر/ز/د/و), flat strokes or single alif strokes. The readable ones run e.g. row 2 'ا ? ر ر | ا ر ? ر ر', row 3 '? ن د د | د د', which do not form Arabic words; no word could be read from the red letters. The record's 'ض over a sign in row 2 (right end)' was not confirmed: the red over the first sign of row 2 is a flat stroke (possibly a bowl). Lengths of the divider groups: 4,4,12,2,4,4,3,2,4,8,3,5,2,3,7,3,3,4,2; the 12-sign group (row 2 signs 9-15 + row 3 signs 1-5) is long for one word, so a divider at the left end of row 2 may be lost in the stain, or some faint marks there are not signs."
+ "inventory_2026_11": {
+  "label": "by-eye sign inventory (S-labels, 79 signs), kept as the corpus record; superseded for the reading by the \"reading\" block of 1 Dec 2026",
+  "signs": 79,
+  "cipher_lines": {
+   "1r.2": "S1 S2 S3 S2 | S3 S3 S4 S5 | S6 S7 S8 S9 S10 S11 S12",
+   "1r.3": "S13 S14 S9 S15 S16 | S17 S9 | S18 S19 S20 S21 | S22 S21 S23",
+   "1r.4": "S24 | S25 S26 S27 | S28 S5 | S29 S3 S30 S20 | S8 S31 X1 X2",
+   "1r.5": "S32 S26 S4 S33 | S34 S35 S36 | S37 S21 S8 S38 S39 |",
+   "1r.6": "S40 S41 | S33 S42 S43 | S3 S8 S44 S16 S3 S16 S6 | X3",
+   "1r.7": "S40 S20 | S6 S2 S45 | S17 S3 S32 S16 | S46 S47"
+  },
+  "shapes": [
+   {
+    "label": "S1",
+    "description": "zigzag N (no dot)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2a.png (right sign)"
+   },
+   {
+    "label": "S2",
+    "description": "zigzag N with a dot above",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2a.png (2nd, 4th); z_r7a.png"
+   },
+   {
+    "label": "S3",
+    "description": "letter-like ع (open head, long tail)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2a.png (3rd); z_r6b.png"
+   },
+   {
+    "label": "S4",
+    "description": "open C with a toothed base",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2b.png (middle); z_r5a.png"
+   },
+   {
+    "label": "S5",
+    "description": "filled loop (blob) with a short tail",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2b.png (left of C); z_r4b.png"
+   },
+   {
+    "label": "S6",
+    "description": "bowl ں with a dot inside / a rising right arm",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2b.png (left); z_r7a.png"
+   },
+   {
+    "label": "S7",
+    "description": "triangle on a stem with a small loop at the foot",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png (right)"
+   },
+   {
+    "label": "S8",
+    "description": "loop on a descending stem (٩-like), often faint",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png"
+   },
+   {
+    "label": "S9",
+    "description": "٢-hook on a stem",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png; z_r3b.png"
+   },
+   {
+    "label": "S10",
+    "description": "filled loop with a dot below",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png"
+   },
+   {
+    "label": "S11",
+    "description": "small loop joined to a toothed comb",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png"
+   },
+   {
+    "label": "S12",
+    "description": "comb with three teeth and an ascender",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r2c.png (left)"
+   },
+   {
+    "label": "S13",
+    "description": "short diagonal stroke with a dot (ز-like)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png (right)"
+   },
+   {
+    "label": "S14",
+    "description": "long flat bar with an upturned right end (dotless ب)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png"
+   },
+   {
+    "label": "S15",
+    "description": "loop at the left of a flat bar (dotless ف)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png"
+   },
+   {
+    "label": "S16",
+    "description": "triangle loop with a hole (ه-like)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3a.png (left); z_r6c.png"
+   },
+   {
+    "label": "S17",
+    "description": "و-like closed loop with a tail down-left",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3b.png; z_r7b.png"
+   },
+   {
+    "label": "S18",
+    "description": "small bowl with a hook",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3b.png (left)"
+   },
+   {
+    "label": "S19",
+    "description": "faint Y on a stem",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png (right)"
+   },
+   {
+    "label": "S20",
+    "description": "faint small loop (shape uncertain)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png; z_r4c.png; z_r7a.png"
+   },
+   {
+    "label": "S21",
+    "description": "ح/ج-like: hook head with a long tail curving back",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png; z_r5c.png"
+   },
+   {
+    "label": "S22",
+    "description": "round loop ٥",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png"
+   },
+   {
+    "label": "S23",
+    "description": "crescent ) with a short stroke above",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r3c.png (left)"
+   },
+   {
+    "label": "S24",
+    "description": "small hooked mark with two ticks",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png (right)"
+   },
+   {
+    "label": "S25",
+    "description": "dot and bar over a ر-hook (two-tier)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png"
+   },
+   {
+    "label": "S26",
+    "description": "figure 8 / tall loop on a loop",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png; z_r5a.png"
+   },
+   {
+    "label": "S27",
+    "description": "toothed bowl under a top bar (ک-like)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4a.png (left)"
+   },
+   {
+    "label": "S28",
+    "description": "loop head with a long tail down-left (ر with a loop head)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4b.png"
+   },
+   {
+    "label": "S29",
+    "description": "small comb ш",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4b.png"
+   },
+   {
+    "label": "S30",
+    "description": "open C-hook with a top stroke",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png (right)"
+   },
+   {
+    "label": "S31",
+    "description": "loop at the foot of a rising stem (d-like)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png"
+   },
+   {
+    "label": "X1",
+    "description": "illegible faint sign (row 4, left part)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png (230-350 px)"
+   },
+   {
+    "label": "X2",
+    "description": "illegible faint stroke (row 4, left end)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r4c.png (120-190 px)"
+   },
+   {
+    "label": "S32",
+    "description": "two parallel bars with a hook at the right (double-bar ڪ)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5a.png (right); z_r7c.png"
+   },
+   {
+    "label": "S33",
+    "description": "ط-like: stem with a loop on its right base",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5a.png; z_r6a.png"
+   },
+   {
+    "label": "S34",
+    "description": "lightning zigzag with two crossbars",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png (right)"
+   },
+   {
+    "label": "S35",
+    "description": "ع with a dot at the left",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png"
+   },
+   {
+    "label": "S36",
+    "description": "heart / V with a closed top over a short stem",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png"
+   },
+   {
+    "label": "S37",
+    "description": "small v (check mark) with a dot above",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5b.png (left)"
+   },
+   {
+    "label": "S38",
+    "description": "tall ٩ with a second loop at the foot",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5c.png"
+   },
+   {
+    "label": "S39",
+    "description": "faint crossed strokes",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r5c.png"
+   },
+   {
+    "label": "S40",
+    "description": "C-hook with a top bar and a dot",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r6a.png (right); z_r7a.png"
+   },
+   {
+    "label": "S41",
+    "description": "zigzag head with crossbars over a long tail, dot above (ﻏ-like)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r6a.png"
+   },
+   {
+    "label": "S42",
+    "description": "small ring o (solid ink, open centre)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r6a.png (left)"
+   },
+   {
+    "label": "S43",
+    "description": "toothed head curving down to a flat foot running right",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r6b.png (right)"
+   },
+   {
+    "label": "S44",
+    "description": "tall plain stroke (alif-like)",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r6b.png"
+   },
+   {
+    "label": "X3",
+    "description": "illegible faint marks at the left end of row 6",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r6c.png (180-370 px)"
+   },
+   {
+    "label": "S45",
+    "description": "comb with a stem descending at its left",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r7b.png (right)"
+   },
+   {
+    "label": "S46",
+    "description": "small ر-like hook",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r7c.png"
+   },
+   {
+    "label": "S47",
+    "description": "long toothed comb with a dot below and a rising end",
+    "crop": "output/ljs51/crops/eye_1r.2/z_r7c.png (left)"
+   }
+  ],
+  "inventory": {
+   "signs_total": 79,
+   "dividers": 18,
+   "groups": 19,
+   "group_lengths": [
+    4,
+    4,
+    12,
+    2,
+    4,
+    4,
+    3,
+    2,
+    4,
+    8,
+    3,
+    5,
+    2,
+    3,
+    7,
+    3,
+    3,
+    4,
+    2
+   ],
+   "shapes": 50,
+   "singleton_shapes": 35,
+   "frequencies": {
+    "S3": 7,
+    "S8": 4,
+    "S16": 4,
+    "S2": 3,
+    "S6": 3,
+    "S9": 3,
+    "S20": 3,
+    "S21": 3,
+    "S4": 2,
+    "S5": 2,
+    "S17": 2,
+    "S26": 2,
+    "S32": 2,
+    "S33": 2,
+    "S40": 2,
+    "S1": 1,
+    "S7": 1,
+    "S10": 1,
+    "S11": 1,
+    "S12": 1,
+    "S13": 1,
+    "S14": 1,
+    "S15": 1,
+    "S18": 1,
+    "S19": 1,
+    "S22": 1,
+    "S23": 1,
+    "S24": 1,
+    "S25": 1,
+    "S27": 1,
+    "S28": 1,
+    "S29": 1,
+    "S30": 1,
+    "S31": 1,
+    "X1": 1,
+    "X2": 1,
+    "S34": 1,
+    "S35": 1,
+    "S36": 1,
+    "S37": 1,
+    "S38": 1,
+    "S39": 1,
+    "S41": 1,
+    "S42": 1,
+    "S43": 1,
+    "S44": 1,
+    "X3": 1,
+    "S45": 1,
+    "S46": 1,
+    "S47": 1
+   },
+   "per_row": {
+    "1r.2": 15,
+    "1r.3": 14,
+    "1r.4": 14,
+    "1r.5": 12,
+    "1r.6": 13,
+    "1r.7": 11
+   }
+  },
+  "red_check": {
+   "1r.2": "ـ ب/ن ا ـ ا? ? ر/ز ر/ز ا ر/ز ? ر/ز ر/ز ? ?",
+   "1r.3": "? ص/ه? ن د/ن د/ر د/ر د/ر ? ر/ز ? ر/ز ر ? ه?",
+   "1r.4": "ـ ع? ? ? ر ر ر ا ? ? ر ك? ? ?",
+   "1r.5": "ص/ه? ? ? ـ ر/ز ا ر ? ? ? ر ?",
+   "1r.6": "? ? ـ/ه ر/ل ? ا ر/ل ر/ل ? ? ? ? ?",
+   "1r.7": "? ? ا ? ر/ز ن? ? ? ر/ز ? ?",
+   "note": "one token per sign, right to left; '?' = not read; 'ر/ز' = a red curl that can be ر ز د or و; 'ـ' = a flat red stroke (dotless ب/ت/ن or a bowl). About 40 of 79 red marks give a shape; few are certain letters."
+  },
+  "notes": "f. 1r, image 0084_0006. In this run's segmentation the six cipher rows are segmenter lines 2-7 (the record's note, from an earlier segmentation, lists 2,3,5,6,7,8); segmenter line 8 is the start of the naskh note 'ثم الالف واحدا ...', not cipher. By eye 15+14+14+12+13+11 = 79 signs (record estimate 85 +-8) and 18 dividers (three dots over a stem; record: not counted), 19 groups (groups run over row ends unless a divider closes the row; only row 5 ends with one). Faint and uncertain: row 2 sign 6 (a faint ع-like, counted as S3), row 4 left part (one divider with a single visible dot; X1, X2 illegible), row 6 left end (X3), S20 (faint loops, shape uncertain); in rows 2 and 7 a bowl (S6) stands under a three-dot divider whose stem runs into the bowl's right arm: read as divider + bowl, but it could be one ث-like sign (then 2 dividers fewer). Shapes: 47 labels plus 3 illegible; many are Arabic-letter-like (ع, ح, ه, و, ط, ں, ک, ب, ف) or numeral-like (٢, ٩, ٥, 8, ٨-like), so the inventory is open-ended and probably over-split for faint copies. Red gloss: a red mark stands over most signs, but the red is pale and small; at 3x most marks are curls (ر/ز/د/و), flat strokes or single alif strokes. The readable ones run e.g. row 2 'ا ? ر ر | ا ر ? ر ر', row 3 '? ن د د | د د', which do not form Arabic words; no word could be read from the red letters. The record's 'ض over a sign in row 2 (right end)' was not confirmed: the red over the first sign of row 2 is a flat stroke (possibly a bowl). Lengths of the divider groups: 4,4,12,2,4,4,3,2,4,8,3,5,2,3,7,3,3,4,2; the 12-sign group (row 2 signs 9-15 + row 3 signs 1-5) is long for one word, so a divider at the left end of row 2 may be lost in the stain, or some faint marks there are not signs."
+ }
 }

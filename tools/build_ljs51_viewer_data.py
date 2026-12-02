@@ -2,7 +2,7 @@
 
     python tools/build_ljs51_viewer_data.py --images output/ljs51
 
-Writes, in docs/ljs51-book/:
+Writes, in docs/library/:
   chains.json  {image id: [chain records on that page]}: chain id, the manuscript line ranges it covers on this page,
                style, sign count, plaintext (as recorded in targets/ljs51corpus/chains_all.json), whether the
                compiler answered it, the by-eye key from keys.tsv, and the link to its write-up when one exists.
@@ -18,11 +18,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SIGNS_DIR = "signs_v2"   # --signs: the segmentation export to read (signs_v3 = re-segmented, tools/ljs51_resegment.py)
-BOOK = ROOT / "docs" / "ljs51-book"
+BOOK = ROOT / "docs" / "library"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 
 
+# ciphers written up as targets of their own, not as ljs51-cipher-<id>.html
+OWN_PAGES = {"48r.8": "ljs51f48r.html", "106v.6": "qaysarani1350.html"}
+
+
 def slug(chain_id):
+    if chain_id in OWN_PAGES:
+        return OWN_PAGES[chain_id]
     return "ljs51-cipher-" + re.sub(r"[^a-z0-9]+", "-", chain_id.lower()).strip("-") + ".html"
 
 

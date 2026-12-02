@@ -209,7 +209,8 @@
    "what": "14:42-15:07 EST: an independent AI reviewer of ours (Claude Opus 5.5, which did none of the work) read the images itself: 90 of 90 randomly drawn tokens (seed 1922) agree with the settled transcription; RECOGLDO and PARAMD?ICO are the encipherer's typing slips; BARILLAS (cipher) against 'Barrios' (slip) is a real disagreement; the slip's 'J. W. Wellington' is in the slip writer's pencil, a copied signature.",
    "result": "worked"
   },
-  {"date": "2026-11-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1080 tokens, 46 types, es-modern order 4: reading -2.338 per letter; random keys -7.529 (z 8.3); key annealed onto shuffled ciphertext best -4.027 (mean -4.083, z 44.1); annealer on the real text -2.526. Verdict: pass.", "result": "worked"}
+  {"date": "2026-11-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1080 tokens, 46 types, es-modern order 4: reading -2.338 per letter; random keys -7.529 (z 8.3); key annealed onto shuffled ciphertext best -4.027 (mean -4.083, z 44.1); annealer on the real text -2.526. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-01", "kind": "verification", "what": "Write-up (AI agent, Claude Opus 5.5, for the maintainers): the page docs/wellington1922b.html, ledgers and key web written from NOTES.md and this profile; the word counts rerun with docs/_check_reading.py (225 of 258, as in results/word_counts_marked.txt) and the readings looked through against the decryptions. No DECODE record for the three shelfmarks. The text reviews by OpenAI Codex (29 Nov) are recorded as the contributor's note; the page's separate claims review is still owed. No change to the reading, key or counts.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -309,7 +310,7 @@
     "translation": "reading_DCXXI.7.657.2.md",
     "language": "es",
     "state": "read in part",
-    "summary": "An arrest and a search; secret police; the Junta of Mexico City; risings at Acatlán and in the Sierra; Isabel Guerrero at La Malinche, Federico Córdoba, the Peláez movement, Oaxaca, García Vigil and his Congress; a new cipher like the one the writer uses, through the friend in Havana; the red runs give the names of the slip (Gabriel Barrios, Avelino Gutiérrez, Pomposo Bonilla and others). Only the groups and the clear words just before each are given.",
+    "summary": "An arrest and a search; secret police; the Junta of Mexico City; risings at Acatlán and in the Sierra; Isabel Guerrero at La Malinche, Federico Córdoba, the Peláez movement, Oaxaca, García Vigil and his Congress; a new cipher, and a channel through 'nuestro amigo de La Habana'; the red runs give the names of the slip (Gabriel Barrios, Avelino Gutiérrez, Pomposo Bonilla and others). Only the groups and the clear words just before each are given.",
     "note": "125 clean words of 152 (0.822): number-letter 108 of 117, red runs 17 of 35. BARILLAS (L5.43) is plain in the cipher but the slip has 'Barrios', and JIMENEZ (L5.28) is against the slip's 'Román J. Mendo[z|za]': both counted as holes.",
     "read_share": 0.822,
     "cipher_words": 152,
