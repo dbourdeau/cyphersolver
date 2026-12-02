@@ -7292,6 +7292,52 @@
    ],
    "what": "1r.2 verse 2, joint pass: every letter each sign now allows, every fitting word of the verse lexicon with its attested scansions, the whole line tested as tawil. No line scans with the letters as called, with all open signs free, with the divider after 5.12 kept or ignored, with any one or two short words given up, with a letter added anywhere, or with a short word added between words. The few scanning runs need a three-letter word to carry four syllables and are not lines. At least two things in the transcription are wrong, or the line is not in the metre of verse 1 (not tested).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 verse 2, plaintext under the repair tissue re-examined with four enhancements (grey high-pass at two scales, blue channel, L minus b*). Line 10 opens with verse 1; the line that should carry verse 2 shows nothing legible; the exposed words [م]شكور and مطاع شديد lower down are not words of the proposal and do not rhyme with verse 1, so they belong to other text. The manuscript-wide sign search proposed as a first route had already been run (alphamatch.py, negative).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 verse 2, every sign of the words graded medium set beside the verse 1 signs of its letter. Eighteen signs hold. 5.2 does not: it is tall and narrow (box width/height 0.64) with a small loop over a larger one, the build of the ل sign (0.45-0.66), not the wide ر triangle (0.77-1.57); its red letter is a small hook, ر 0.24 by the classifier. Sign and red disagree; with ل the group ش ل ي ف/ب is no word. شريف kept as the only word, grade lowered to low.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 word dividers recounted on lines 4-7 from enlargements: 4.1|, 4.4|, 4.6|, 4.11 itself a divider, 5.4|, 5.7|, 5.12|, 6.2|, 6.5|, 6.12|, 7.2|, 7.5|, 7.9|. None missed, none extra; the ten-word division of verse 2 stands.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "1r.2 verse 2 tested in fourteen metres (joint4.py): tawil, basit, kamil, wafir, rajaz, sari, ramal, khafif, mutaqarib, munsarih, madid, hazaj, mujtathth, mutadarik. With hand scansions of each word it fits none; with one word freed only rajaz, and only without بالمطيه. Fits reported on lexicon scansions rest on impossible vowellings and are not counted. The line as transcribed is not verse in any of them: prose, or two or more letters still wrong.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 search for another copy repeated (web searches for the wording of verse 1 and for the sender with the treatise): nothing. Gotha A 2758 is a different text. No second witness online.",
+   "result": "failed"
   }
  ],
  "outcome": {
