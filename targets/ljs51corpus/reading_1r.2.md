@@ -783,3 +783,41 @@ Sign 4.14 examined (2 Dec 2026, night): ي, by the sign, medium.
   ه 0.15. Not usable: it calls the known U-shaped ن of 3.3 ه as well (0.22), and gets one of the three known ي.
 - Call: ي, on the sign. A bowl-form ي at the end of a word is what the alif maqsura of متى or فتى would be.
 - Word 1 stays [.]تي, and the metre is unchanged.
+
+## Word 8 and the joint pass (2 Dec 2026)
+
+Word 8 sign by sign, and the joint pass (2 Dec 2026, night): no line found; verse 2 stays not deciphered.
+- Word 8, the faint sign at the end of line 6 (`solve_1r2/word8_line6_end_enlarged.jpg`): after the divider that
+  closes word 7 there is a short upright tick with two short marks below it, and one red speck above. It is a sign
+  and it had a red letter, but neither can be made out. The nearest shape on the page is the faint م sign of 2.6
+  (a thin stem with a blob at its foot); that is a resemblance, not an identification.
+- 7.1 (`word8_line7_start_enlarged.jpg`, `word8_signs_vs_page_signs.png`): an open C with a blob at its upper end,
+  the same sign as 6.12 stroke for stroke. Whatever 6.12 is, 7.1 is. 6.12 is read ي as the last letter of
+  ال[.]راري; the red over 6.12 is a compact blob and over 7.1 a speck, so the letter rests on that word.
+- 7.2: a small knot of ink with light spots inside it, worn, on a crease. At the same scale it has the size and
+  build of the ر sign (a triangle with two eyes; the worn one at 4.10 looks like it). ر, low. Red: two specks.
+- Right of 7.1, at the line start, are a solid dark dot, a brown smear and a curved stroke below. I take the curve
+  for the top of a letter of line 8 and the rest for a stain; I see no sign there.
+- So word 8 is [.]ير at best ([.] the faint sign): غير, خير, سير, طير, مير are words of that shape. Not fixed.
+- Joint pass (`solve_1r2/joint2.py`, `joint3.py`; `all_sign_shapes_1r2.png` shows one example of each of the 30
+  sign shapes): each word slot was given every letter its signs now allow, every word of the verse lexicon
+  (317,196 forms) that fits was taken with its attested scansions, and the whole line was tested as tawil (full, or
+  with kharm in either half). Result: no line scans
+  - with the letters as called, the divider after 5.12 kept or ignored;
+  - with every open sign free (4.12, 5.5, 5.7, 5.12, 6.1, 6.8, the faint sign, 7.2);
+  - with any one short word given up entirely (any word of its length), or any two;
+  - with one letter added at any place in any word (a sign missed);
+  - with a one- or two-letter word added between any two words (a short word missed).
+  The only runs that scan (divider kept, 5.12 free, word 6 free) need a three-letter word to carry four syllables
+  from a one-off vowelling in the lexicon; they are not lines.
+- By hand the reason is plain. A tawil half-line has 13 or 14 syllables. Words 1-4 give at most 13
+  (fa-tiy-yun sha-ri-fun ja-da bil-ma-tiy-ya-ti), and the first three feet can be made to scan that way only with a
+  three-syllable first word and جادَ / حادَ, but the fourth foot (short-long-short-long) cannot be had from طيه. The
+  second half, ta-li l-ba-ra-ri + word 8 + bni tha-i-ri, has a long syllable where the second foot must begin short.
+  So the fault is not one letter and not one missed sign: at least two things in the transcription are wrong, or
+  the line is not in the metre of verse 1.
+- That last possibility is not tested. The rhyme of ثاير with زاير speaks for a second verse of the same poem; but
+  the heading says the cipher was written to the compiler by Shams al-Din Ibn [..], and a line ending in ابن ثاير
+  could also be a name. I have no evidence for that beyond the failure of the metre.
+- Where this leaves verse 2: ten words; ابن ثاير firm; شريف, حاد, تلي medium; بالمط | يه, [.]تي, ال[.]راري,
+  [.]ي[.] open. No further gain is to be had from this image by the methods used here.

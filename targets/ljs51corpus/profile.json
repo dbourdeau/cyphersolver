@@ -7273,6 +7273,25 @@
    ],
    "what": "1r.2 sign 4.14 (last sign of word 1). Sign: two smudged bars joined at the left, the two-bar ي sign of 6.5 and 7.8, not the ن or ه sign. Red: a well-kept dotless U, which fits the bowl form of the reader's ي (2.15) and equally his ن (3.3); classifier not usable (ه 0.30, ي 0.16, ن 0.13; it also calls the known ن of 3.3 ه). ي kept on the sign, medium. An unboxed dark mark left of the sign at the line end may be the rest of a divider. Word 1 stays [.]تي; metre unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 word 8 sign by sign. The faint sign at the end of line 6 is a sign with a red speck, not made out (nearest the م sign of 2.6). 7.1 is the sign of 6.12 stroke for stroke. 7.2 is a worn knot of the size and build of the ر sign: ر, low. Nothing at the start of line 7 is a sign. Word 8 is [.]ير at best; not fixed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "1r.2 verse 2, joint pass: every letter each sign now allows, every fitting word of the verse lexicon with its attested scansions, the whole line tested as tawil. No line scans with the letters as called, with all open signs free, with the divider after 5.12 kept or ignored, with any one or two short words given up, with a letter added anywhere, or with a short word added between words. The few scanning runs need a three-letter word to carry four syllables and are not lines. At least two things in the transcription are wrong, or the line is not in the metre of verse 1 (not tested).",
+   "result": "failed"
   }
  ],
  "outcome": {
