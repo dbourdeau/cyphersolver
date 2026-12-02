@@ -1403,15 +1403,6 @@ null
 10
 ],
 "note": "first of the two verses 'كل بيت بقلم غير الاخر' announced on l.4-7; introduced by 'والاول' at the end of l.7 (segmenter line 7 holds that word); segmenter lines 8-10"
-},
-{
-"image": "0084_0030",
-"folio": "13r",
-"lines": [
-5,
-8
-],
-"note": "candidate plaintext only; the cipher rows at the top of 13r (4 rows, 48 signs, a third angular pen) are a different block and do not continue this one"
 }
 ],
 "signs_per_line": [
@@ -1419,22 +1410,24 @@ null
 14,
 12
 ],
-"signs_total": 40,
-"dividers_total": 12,
+"signs_total": 41,
+"dividers_total": 9,
 "count_method": "segmenter raw 15,14,12 with overlay check (14,14,12); +-3",
 "style": "first pen: angular/lam-alif-like 'ᴧ' and 'ᴊ' shapes, 'ص'-like combs, boxes, small circles; dotted-alif dividers; black ink, no red. Differs from the second pen (12v l.11-13: Arabic-letter-like و ح ط ع ب ك م) and from the third (13r l.1-4: triangles, T and ladder shapes)",
 "red_gloss": false,
 "gloss_letters": null,
 "technique_note": "12v l.4-7: 'ومما احضره الشيخ شهاب الدين المترجم وذكر انه كتبه للمقر الاشرف المخدومي العلائي بسط الله ظلاله فحله ولم يكتب عليه وهما بيتان كل بيت بقلم غير الاخر تصعيبا وقال يحله والاول' (and what Shaykh Shihab al-Din the cipherer brought, saying he wrote it for the noble master al-Ala'i; he solved it and wrote nothing on it; they are two verses, each in a different pen to make it harder, and he said he solves it ... the first ...). 13r l.5-10 (after the cipher rows): a note on a verse: 'الاصل تقنعني وليس يلحن فلا توهمه منهم فان حذف النون جائز على التقدير' (the original is 'تقنعيني' and it is not a mistake; do not suspect them, dropping the nun is permissible by implication)",
 "plaintext": {
-"text": "",
-"note": "the 13r l.5-8 candidates answer 46v.11+13r.1"
+"text": "تكلفني اذلال نفسي لعزها وهان عليها ان اهان لتكرما",
+"folio_lines": "not in the manuscript; found 1 Dec 2026 by isomorph search of the poetry corpus (solve_12v/REPORT.md): Abd al-Samad ibn al-Muadhdhal (d. c. 240/853), two verses, aldiwan.net / poetry.dctabudhabi.ae poem 53826",
+"certainty": "high (external text, isomorph fit)",
+"source": "external"
 },
-"plaintext_letters": 40,
-"plaintext_words": 10,
-"fit_check": "fits, if the candidate is right: 40 signs vs 40 letters for 13r l.7-8 (equal); against the 36 letters of 13r l.5-6 it would be +4. Dividers+1 = 13 groups vs 10 words (+3). Which 13r line answers which 12v block (and in which order) is not settled; the compiler gives no 'فحللته وهو' line. Not forced.",
-"answered": "no",
-"notes": "No plaintext on 12v itself; the two lines at the top of 13r after a third (different) cipher block are the only candidates.",
+"plaintext_letters": 41,
+"plaintext_words": 9,
+"fit_check": "fits: 41 signs = 41 letters, 9 groups = 9 words, group lengths equal; one key for 40 of 41 signs (keys_eye/12v.8.json)",
+"answered": "yes (by the project, from an external source: the manuscript has no plaintext)",
+"notes": "No plaintext on 12v itself; the two lines at the top of 13r after a third (different) cipher block are the only candidates. Answered 1 Dec 2026 from outside the manuscript: the two verses of Abd al-Samad ibn al-Muadhdhal (solve_12v/REPORT.md).",
 "plaintext_candidate_withdrawn": {
 "text": "ان الحجي ان التقي تقنعني بقولهم هذا او وزير الشام",
 "folio_lines": "13r l.7-8 (candidate; read as verse because the compiler's note on the dropped nun refers to 'تقنعني' in it); alternative: the first verse 13r l.5-6 'قلت لنفسي حين مال لي وزاره الشام وفعل الاتام' (35 letters)",
@@ -1445,6 +1438,10 @@ null
 {
 "note": "candidate plaintext withdrawn: 13r l.5-8 answer 46v.11 + 13r.1",
 "source": "recheck_unanswered.jsonl / chains_missed.jsonl (28 Nov 2026)"
+},
+{
+"note": "answered from an external source (poetry corpus isomorph search); the 13r candidates stay withdrawn",
+"source": "solve_12v/REPORT.md (1 Dec 2026)"
 }
 ]
 },
@@ -1459,15 +1456,6 @@ null
 13
 ],
 "note": "second verse, introduced by 'والثاني' at the right of l.11 (row 11 starts with that word, then about 8 signs); segmenter line 11 is classed as naskh"
-},
-{
-"image": "0084_0030",
-"folio": "13r",
-"lines": [
-5,
-6
-],
-"note": "candidate plaintext only; the 13r rows 1-4 are a different block (third pen)"
 }
 ],
 "signs_per_line": [
@@ -1475,22 +1463,24 @@ null
 13,
 11
 ],
-"signs_total": 32,
-"dividers_total": 11,
+"signs_total": 34,
+"dividers_total": 9,
 "count_method": "by eye / overlay: row 11 about 8 signs after 'والثاني', rows 12 and 13 from boxes minus dividers; +-3 (raw segmenter 15,10 for rows 12-13 includes small boxes)",
 "style": "second pen: Arabic-letter-like signs (و ح ط ع ب ك م ص and numeral-like ٨ ٥), bars, small circles; dotted-alif dividers; black ink, no red",
 "red_gloss": false,
 "gloss_letters": null,
 "technique_note": "same remark as 12v.8: 'وهما بيتان كل بيت بقلم غير الاخر تصعيبا' (two verses, each in a different pen to make it harder); l.11 'والثاني' (the second)",
 "plaintext": {
-"text": "",
-"note": "the 13r l.5-8 candidates answer 46v.11+13r.1"
+"text": "تقول سل المعروف يحيى ابن اكثم فقلت سليه رب",
+"folio_lines": "not in the manuscript; found 1 Dec 2026 by isomorph search of the poetry corpus (solve_12v/REPORT.md): Abd al-Samad ibn al-Muadhdhal (d. c. 240/853), two verses, aldiwan.net / poetry.dctabudhabi.ae poem 53826",
+"certainty": "high (external text, isomorph fit)",
+"source": "external"
 },
-"plaintext_letters": 36,
+"plaintext_letters": 34,
 "plaintext_words": 9,
-"fit_check": "nearly fits, if the candidate is right: 32 signs vs 36 letters for 13r l.5-6 (-4); against the 40 letters of l.7-8 it would be -8. Dividers+1 = 12 groups vs 9 words (+3). The order of assignment is unsettled (the better pairing is 12v.8 with l.7-8 and 12v.11 with l.5-6, i.e. reversed); not forced.",
-"answered": "no",
-"notes": "The rows at the top of 13r (image 30, 4 rows of about 48 signs in a third, angular pen) are a separate chain that starts on 13r, not the continuation of 12v.11: the sign shapes differ and the rows stand before the compiler's note. The compiler's note on 13r l.5-10 is the only text between them and the next block (13r l.11-13).",
+"fit_check": "fits: 34 signs = 34 letters, 9 groups = 9 words (two run over a line end); one key, S1 for ت and ث (keys_eye/12v.11.json); the cipher stops at رب, before the repeated يحيى بن أكثما",
+"answered": "yes (by the project, from an external source: the manuscript has no plaintext)",
+"notes": "The rows at the top of 13r (image 30, 4 rows of about 48 signs in a third, angular pen) are a separate chain that starts on 13r, not the continuation of 12v.11: the sign shapes differ and the rows stand before the compiler's note. The compiler's note on 13r l.5-10 is the only text between them and the next block (13r l.11-13). Answered 1 Dec 2026 from outside the manuscript: the two verses of Abd al-Samad ibn al-Muadhdhal (solve_12v/REPORT.md).",
 "plaintext_candidate_withdrawn": {
 "text": "قلت لنفسي حين مال لي وزاره الشام وفعل الاتام",
 "folio_lines": "13r l.5-6 (candidate: 'قلت لنفسي حين مال لي وزاره الشام وفعل' / 'الاتام', l.6 holds only the last word); alternative 13r l.7-8 'ان الحجي ...' (37 letters)",
@@ -1501,6 +1491,10 @@ null
 {
 "note": "candidate plaintext withdrawn: 13r l.5-8 answer 46v.11 + 13r.1",
 "source": "recheck_unanswered.jsonl / chains_missed.jsonl (28 Nov 2026)"
+},
+{
+"note": "answered from an external source (poetry corpus isomorph search); the 13r candidates stay withdrawn",
+"source": "solve_12v/REPORT.md (1 Dec 2026)"
 }
 ]
 },
