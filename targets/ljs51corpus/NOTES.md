@@ -428,6 +428,107 @@ The compiler's comment after cipher 1r.2 (1 Dec 2026, seen on the master image; 
   letter verse 1 already has. The argument used for ط at 5.12 (the only unused letter that makes a word) does not hold.
 - Heading (line 1): ثم كتب لي شمس الدين ابن [..] المذكور. The name after ابن begins الص and may be الصايغ; not certain.
 
+Verse 2 against the red reader's own alphabet (1 Dec 2026, late; no reading):
+- Method. The 40 red letters of verse 1, whose letters are known, were cut from the stretched image and set out by
+  letter as a reference for this reader's hand (`solve_1r2/ref.py`). The hand writes isolated forms: ب a flat stroke
+  with a dot below, ف a bowl with a dot above its right end, ن a deep U with a dot, ل a tall hook, م a small head with
+  a tail down, و a comma, ر a short curved stroke, ي a dotless S rising to the right (2.7, 4.4, 4.9) or a small
+  crescent (2.15), ت a flat bowl with two dots, ذ and ز an angle or curve with a dot, ق a ring over a bowl with dots.
+- Unclear verse 2 letters set against it: 4.13 a head with a tail down, the form of م at 2.13 (not ت); 4.14 a deep U,
+  the form of ن at 3.3 with no dot left, or the small crescent ي of 2.15; 4.12 a blob with a stroke rising to the
+  upper right, the form of the reader's ي or of ك at 4.5; 5.3 the crescent ي of 2.15; 5.2 the ر of 2.8; 5.12 an
+  upright with a loop at its lower right, which no verse 1 letter has (ط is written so); 6.8 a bowl at the left with
+  an arm rising to the right, nearest the reader's ي, also possible for ب or س with the dots lost; 6.2 a closed ring
+  (ه); 6.1 and 6.5 dots with no body; 5.1 has no counterpart in verse 1 (a cup with a long arm to the upper right and
+  a mark above).
+- Signs: 4.13 (a stem with an open curl at its foot) is not the sign of 6.3 (a stem standing on a closed base); it is
+  close to the faint م sign of 2.6. So the first word is not [?]تي. With 4.13 = م and 4.14 = ن or ي the word is
+  [?]من or [?]مي (زمن, يمن, كمن, ثمن, ممن are words of that shape); none is fixed.
+- This weakens the proposed فتي and leaves 5.1, 5.12, 6.8, 7.1-7.2 as before. Verse 2 stays not deciphered; the
+  proposal in keys_eye is kept only as a record of the attempt.
+
+Hypothesis rounds on verse 2 (2 Dec 2026; five hypotheses a round, each tested; no reading claimed).
+Round 1:
+- H1, the compiler copied the plaintext under the cipher on f. 1r: confirmed for verse 1 only. Line 10 of the page
+  (faint, under repair tissue) opens باب امير المومنين after background removal, the opening of verse 1 as read from
+  the red letters. The rest of line 10 and lines 11-14 do not come out on the master image; only two line ends show
+  where the tissue is torn: [..]شكور (مشكور?) and مطاع شديد. Verse 2 is not recovered this way.
+- H2, the sender is the Shams al-Din Ibn al-Rida al-Hanafi of 42v.3: confirmed. The heading reads
+  ثم كتب لي شمس الدين ابن الرضى المذكور; the name has the ض and returning ى of الرضى on f. 42v. The guess الصايغ is
+  withdrawn. المذكور shows he was introduced earlier, so f. 1r did not open the book.
+- H3, the remark after the cipher is the usual lam-alif remark: confirmed on a re-read at higher zoom. Line 7 end and
+  line 8 read وجعل اللام الف واحدا لعلمه [..] المذكور في ال[..] (the م of اللام has its tail below the line): he made
+  the lam-alif one sign, as the compiler says of 42v.3 and of 106v.6. The reading of 1 Dec (the alif one sign, so
+  other letters have several) is withdrawn. Two signs for ع (4.2, 5.5) and for ل (6.4, 6.7) still stand on the red
+  letters, but the remark no longer explains them.
+- H4, a lam-alif sign stands in verse 2 (verse 1 has no لا) and it is 5.1: supported. 5.1 is a sign verse 1 does not
+  use; its red letter is a cup with a long right arm and a mark above, the form of an isolated لا (the blind re-read
+  of 1 Dec gave لا first). With it the second word is لا + ر (5.2, by sign and red) + ي (5.3, by sign and red) +
+  5.4, whose red letter is a flat stroke with a dot below (ب; the 1 Dec blind re-read saw the same dot): لا ريب,
+  written as one group. 5.4 is not the ف sign of 3.4 and 3.12 (those have the loop at the left and no tall stem).
+  Working reading of 5.1-5.4: لاريب, medium confidence; شريف is dropped.
+- H5, the key of 42v.3 carries over to 1r.2 sign by sign, or by a fixed shift of the alphabet: not confirmed. Shared
+  shapes mostly carry other letters (the ε with a tail is ل there and ا here, the ط shape ع there and ت here, the ring
+  ح there and ل here, the ٢ is ق there and و here; only the comb ن and the ص-boat ك agree), and no shift in abjad or
+  hija order fits those pairs.
+Round 1: 4 of 5 confirmed or supported.
+
+Round 2 (2 Dec 2026), the first word and three doubtful letters, each set beside known red letters:
+- H6, 4.14 is ي: confirmed. The sign is the two-bar ي sign (6.5, 7.8) and the red letter is the small crescent that
+  stands over the ي of 5.3 and 2.15.
+- H7, 4.12 is ك: supported by the red letter only. It is a diagonal rising to the upper right from a foot, the form of
+  the red ك over 4.5 (and of this reader's ك on f. 1v). The sign is not the ك sign of 4.5.
+- H8, 4.13 is م: supported, as on 1 Dec (a head with a tail down, the red م of 2.13).
+  With H6-H8 the first word is كمي (kamiyy, an armed champion). Medium to low confidence: one letter by sign, two by
+  red letter alone.
+- H9, 5.12 is ن (بالمنيه): not confirmed. The red letter is an upright with a loop, not the dotted cup of 3.3 and 7.5.
+- H10, 6.8 is ذ (الذراري): not confirmed. The red letter is a small open cup, not the angle with a dot of 3.6.
+Round 2: 3 of 5 confirmed or supported.
+Round 3 (2 Dec 2026), against the same reader's red letters on f. 1v (cipher 1v.3, plaintext known):
+- H11, the new words occur together in the verse corpus: not confirmed (كمي لا and لا ريب عاد do not occur).
+- H12, 5.12 is ط: confirmed. The red ط of طرفي on f. 1v (row 5) is an upright with a loop at its lower right on a
+  short base, the form over 5.12. With 6.1 ي and 6.2 ه the word is بالمطيه.
+- H13, 5.1 is لا and not ك on the form alone: not confirmed. This reader's ك also has a long rising arm; f. 1v has no
+  لا to compare. لا is kept because كريب is not a word, لاريب is, and the compiler says the cipher has a lam-alif.
+- H14, 6.8 is ب (البراري): not confirmed. The red letter is a small cup with no dot left; ب is the only letter that
+  makes a word of ال[.]راري with that form, which is not a reading of the letter.
+- H15, the line as now proposed scans as tawil: not confirmed.
+Round 3: 1 of 5 confirmed.
+Wording after round 3, a proposal and not a reading: كمي لاريب عاد بالمطيه تلي ال[ب]راري ي[ا] ابن ثاير. Firm or
+supported: كمي (medium to low), لاريب (medium), عاد, بالمطيه (medium), ابن, ثاير. Open: 6.5 (dots only), 6.8,
+7.1-7.2, and the metre.
+
+Rounds 4 to 6 (2 Dec 2026): no hypothesis confirmed in three rounds running, so the rounds stop here.
+Round 4:
+- H16, a blind re-read by a separate instance of the model (14 red letters, no wording given, this reader's letters
+  on f. 1v as reference) gives the letters called in rounds 1-3: not confirmed as a whole. It agreed on ك for 4.12
+  (first choice, low confidence), ب for 5.4 (first), ط for 5.12 (first, low), ت for 6.3 (high). It did not agree on
+  م for 4.13 (it saw one slanted stroke: ا, ل, د) or on ي for 4.14 and 5.3 (a cup: ن first, ي third), and for 5.1 it
+  put ك before لا. Specks only over 6.1, 6.5, 7.1, 7.2.
+- H17, 7.2 is the ا sign (يا): not confirmed (specks and an abraded sign on a crease).
+- H18, 6.8 against the reader's letters on f. 1v: not confirmed (a cup with no dot: ن by form, which makes no word).
+- H19, the sixth word is تلك and not تلي: not confirmed (6.5 is the two-bar ي sign of 7.8).
+- H20, the lost lines of f. 1r show through on f. 1v: not confirmed (nothing mirrored there; the leaf is torn and
+  patched at that corner).
+Round 5:
+- H21, 4.13 is the ا sign (كان for the first word): not confirmed (a stem with a curl at its foot, not the ring with a
+  long tail).
+- H22, verse 1 is found on the web: not confirmed. H23, the verse 2 wording is found on the web: not confirmed.
+- H24, 6.8 is ن: not confirmed (النراري is no word). H25, 5.2 is ل: not confirmed (5.2 is the ر sign of 2.8).
+Round 6:
+- H26, the first word is كمن (4.14 the ن sign): not confirmed (4.14 is not the comb on a stem).
+- H27, 6.8 is a stray stroke and not a sign: not confirmed (it has its own red letter).
+- H28, 6.9 and 6.11 are different signs: not confirmed (both the crossed loop of 2.8).
+- H29, the sign of 6.12 and 7.1 is a letter other than ي that makes better words: not confirmed (no letter gives a
+  word for both ال[.]رار[x] and [x][.]).
+- H30, the line ends مطاع شديد and [..]شكور on f. 1r belong to the plaintext of this cipher: not confirmed (neither
+  fits the end of verse 2, ابن ثاير).
+State of verse 2 after the rounds: not deciphered. Proposal: كمي لاريب عاد بالمطيه تلي ال[.]راري ي[.] ابن ثاير
+("A champion, no doubt, came back on the mount ... son of Thāʾir"). Grades: عاد, ابن, ثاير firm; لاريب and بالمطيه
+medium (two of their letters each agreed by the blind re-read); كمي low; تلي by sign; 6.8 and 7.1-7.2 open. The line
+does not scan as the tawil of verse 1. Blocker for the rest: illegible on the one image online; the compiler's own
+copy of the plaintext on the same page is under repair tissue.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to

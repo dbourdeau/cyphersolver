@@ -257,7 +257,7 @@ def classification(identifier, open_states):
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
     if identifier in PARTIAL_READ:
         return methods.ADJ_PT, "partial", ("A later reader’s red letters over the signs, with the sign shapes, give the first of the "
-                                           "two verses: 40 of the 76 signs. The second verse is not deciphered: a wording proposed from its red letters after image enhancement did not pass two independent checks.")
+                                           "two verses: 40 of the 76 signs. The second verse is not deciphered: a wording proposed from its red letters after image enhancement was not confirmed by an independent check.")
     if identifier in PARTIAL_KEY:
         return methods.ADJ_PT, "partial", "A partial manuscript reading supports a consistent key for the surviving signs. One damaged letter group remains open."
     if identifier in UNALIGNED_PLAINTEXT:
@@ -425,7 +425,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                        f'{escape(paragraphs[0].removesuffix(" [... 9]"))}</blockquote>'
                        "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
                        "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
-                       "groups, is not deciphered: a proposed wording is given below with the checks it failed.</p>")
+                       "groups, is not deciphered: a proposed wording is given below with its grounds and the check it did not pass.</p>")
         elif external_fragment:
             reading += ("<p>The verse as enciphered, letter for letter from the key below. The manuscript has no written "
                         "solution; the verse was found outside the volume, as told below.</p>")

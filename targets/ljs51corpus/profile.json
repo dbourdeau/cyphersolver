@@ -6775,6 +6775,129 @@
    ],
    "what": "1r.2: read the plain Arabic that follows the cipher on lines 7-8 (the compiler's comment): وجعل [..] الالف واحدا لعلمه [..] حرف [..], i.e. the alif was given one sign on purpose. It implies more than one sign for the other letters, which the page shows for ع, ي and ل. A sign new in verse 2 can therefore be a second sign of a known letter; the unused-letter argument for ط at 5.12 is dropped.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 verse 2: the unclear red letters compared with a reference alphabet of the same reader's hand, cut from the 40 known red letters of verse 1 on the stretched image. 4.13 has the form of the reader's م and its sign is not the ت sign of 6.3; 4.14 the form of ن or ي; 4.12 of ي or ك; 6.8 nearest ي. The first word is then [?]من or [?]مي, not [?]تي. No word fixed; verse 2 stays not deciphered.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "exhaustive search"
+   ],
+   "what": "1r.2 verse 2: every wording allowed by the three sets of letter readings (word slots as regular expressions) scored against word pairs of the 788,143-verse corpus (solve_1r2/lmsearch.py). Pairs that occur: فتي غريب, فتي شريف, به/له تلك, الدراري فيك, يا ابن; no pair links عاد to a بالم word and none links a بالم word to the next. No line follows from it.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2: three web searches for the couplet with the new lead that the sender may be Shams al-Din Ibn al-Sayigh (the exact first half-line; Ibn al-Durayhim with Ibn al-Sayigh and the verse's key words; the second half-line with ابن ثائر). No page carries the verse.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 round 1 H1: looked for the compiler's plaintext copy under the cipher on f. 1r (background removal on the master image). Line 10 opens باب امير المومنين, the opening of verse 1 as read; the rest of line 10 and lines 11-14 are under repair tissue and do not come out (line ends [..]شكور and مطاع شديد only). Verse 2 not recovered.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "1r.2 round 1 H2: the heading name compared with the heading of 42v.3. It reads ثم كتب لي شمس الدين ابن الرضى المذكور: the sender is the Shams al-Din Ibn al-Rida al-Hanafi of 42v.3. The earlier guess الصايغ is withdrawn.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "1r.2 round 1 H3: the remark after the cipher re-read at higher zoom: وجعل اللام الف واحدا لعلمه [..] المذكور في ال[..], the lam-alif made one sign (as the compiler says of 42v.3 and 106v.6), not the alif. The 1 Dec inference of deliberate homophones from this line is withdrawn.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "1r.2 round 1 H4: a lam-alif sign must stand in verse 2 (verse 1 has no لا). 5.1, a sign verse 1 does not use, carries a red letter of the form of isolated لا; 5.2 ر and 5.3 ي by sign and red letter; the red letter of 5.4 is a flat stroke with a dot below (ب). Working reading of 5.1-5.4: لاريب (medium confidence); شريف dropped.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "1r.2 round 1 H5: the key of 42v.3 (same sender, same family of signs) tested as the key of 1r.2, directly and as a fixed shift in abjad or hija order, on the signs verse 1 fixes. Shared shapes mostly carry other letters; no shift fits.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "1r.2 round 2 (H6-H10): the first word of verse 2 and three doubtful letters set beside known red letters. 4.14 ي by sign and red crescent; 4.12 ك and 4.13 م by red letter form only: first word كمي (medium to low confidence). 5.12 as ن and 6.8 as ذ not confirmed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "1r.2 round 3 (H11-H15): doubtful red letters compared with the same reader's red letters on f. 1v, where the plaintext of 1v.3 is known. 5.12 has the form of his ط (طرفي): بالمطيه. 5.1 as لا not settled by form (kept on the word لاريب and the compiler's lam-alif remark). 6.8 as ب, a corpus collocation and a tawil scansion of the proposed line: not confirmed. Verse 2 stays not deciphered.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 round 4 (H16-H20): blind re-read of 14 red letters by a separate instance of the model with the same reader's letters on f. 1v as reference and no wording given. Agreed: ك 4.12, ب 5.4, ط 5.12 (first choices, low confidence), ت 6.3 (high). Not agreed: م 4.13 (it saw ا, ل or د), ي 4.14 and 5.3 (ن first), لا 5.1 (ك first, لا second). 7.2 as the ا sign, 6.8 by form, تلك for تلي, and show-through of the lost lines on f. 1v: none confirmed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "1r.2 round 5 (H21-H25): web searches for verse 1 and for the proposed verse 2 wording found nothing; 4.13 as the ا sign (كان), 6.8 as ن and 5.2 as ل not confirmed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "1r.2 round 6 (H26-H30): كمن for the first word, 6.8 as a stray stroke, 6.9 and 6.11 as different signs, another letter for the sign of 6.12 and 7.1, and the two surviving line ends on f. 1r as part of this plaintext: none confirmed. Three rounds running without a confirmation; the rounds stop. Verse 2 stays not deciphered, with the proposal كمي لاريب عاد بالمطيه تلي ال[.]راري ي[.] ابن ثاير on record.",
+   "result": "failed"
   }
  ],
  "outcome": {
