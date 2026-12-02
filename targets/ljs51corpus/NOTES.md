@@ -56,7 +56,7 @@ measured fit, a corpus table for the paper with George Lasry, and (after review)
   `translation_0078_0101.md`; each ends with "Suspected Arabic errors" to check on the masters (about 50 items).
 - `keys_fork/`: restricted provisional rebuild (control reproduced; 6v.11 partial; 20r.8 at chance, probably two alphabets
   split at 21r l.1; 62 chains skipped for segmentation). `keys_eye/BRIEF.md`: by-eye key pilot brief, not started.
-- Unanswered chains so far: 1r.2 (page damaged, red gloss unread), 30v.7, 46v.11, 48r.8 (226 signs vs a 72-letter verse).
+- Unanswered chains so far: 1r.2 (page damaged, red gloss unread; superseded 1 Dec 2026, verse 1 read), 30v.7, 46v.11, 48r.8 (226 signs vs a 72-letter verse).
   f. 73v l.8-12 and 74r l.3-7 are answered on 74v (l.6-7 and l.2-3; chains_0150_0173.jsonl): no longer open.
 - Later done: chains_0102_0125, 0126_0149, 0150_0173 (70 chains, all answered); translations 0102_0125, 0126_0149,
   0150_0173; segmenter v2 (signs_v2); by-eye key pilot on 5 chains in keys_eye/ (all consistent, red gloss 119/119).
@@ -145,7 +145,7 @@ more. The cipher corrects the 20r.8 record: ترميها (not توهمها), ي�
 - 12v.8 and 12v.11 LOSE their 13r candidates (13r l.5-8 answer 46v.11+13r.1): now unanswered.
 - 30v.7 (81 signs, 20 groups): still unanswered after reading ff. 30r-31v and a group-length search over all 1,034
   passages (best 9/20 lengths wrong). Next: rebuild 30r.4's key and test it here.
-- 1r.2: plaintext lost (page damage); red gloss unread.
+- 1r.2: plaintext lost (page damage). Superseded 1 Dec 2026: verse 1 of two read from the red gloss and the sign shapes, see "1r.2: verse 1 read" below.
 The published texts apply the two cross-quire joins and assign the riddle on f. 21r to 48r.8. The early master-image
 corrections are listed in `errata.json`. Later by-eye comparisons are recorded under each chain in
 `keys_eye/REPORT.md` and in its JSON alignment. The chain files preserve the earlier transcriptions for comparison.
@@ -192,7 +192,7 @@ seven ciphers stay open, each blocked from outside (below). The 30v.7 test with 
 Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 13,838 aligned occurrences of 197 letter keys. All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores. Reproduce with `python targets/ljs51corpus/validate_batches.py`.
 
 ## Remaining gaps
-- 1r.2 (catalogue 3938; f. 1r l.2-8, about 79 signs) - blocker: illegible; plaintext lost to the damage of the first leaf, the red gloss faint (a few letters read)
+- 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
 - 12v.8 (catalogue 3939; f. 12v l.8-10, 41 signs) - blocker: too-short; single-use alphabet, no plaintext ("he solved it and wrote nothing on it"); its 13r candidate belongs to 46v.11+13r.1
 - 12v.11 (catalogue 3940; f. 12v l.11-13, 33 signs) - blocker: too-short; its own pen, no plaintext, same situation as 12v.8
 - 30v.7 (catalogue 3943; f. 30v l.7-13, 81 signs) - blocker: too-short; single-use alphabet, no plaintext anywhere in the book (group-length search over all 1,034 passages: closest window differs in 9 of 20 lengths)
@@ -206,6 +206,7 @@ Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effo
 - [x] known-keys: the cross-cipher tests found no shared alphabet between distinct pieces (keys_eye/REPORT.md); the 47r key tried on 48r.8 (no), the 30r.4 key tried on 30v.7 (nine shared shapes, does not read it)
 - [x] print: Mrayati et al. vols. 1-2, Mir 'Alam 2018, Qalqashandi, Safadi, Penn/Schoenberg/Digital Scriptorium (prior_art_2.md): no edition or decipherment of LJS 51
 - [x] key-rebuild: 199 tables in keys.tsv, including the taṣḥīfī classes and the tree rule. The sign-alphabet keys come from the compiler's plaintext and await independent confirmation. 21 sign alphabets have 1,291 agreements in 1,296 red-letter comparisons. The test of 3v.12 as a simple substitution gave a chance-level fit.
+- [x] retry (1r.2, 1 Dec 2026): siblings (42v.3 uses the same sign set with another key: 4 of 54 letters agree), known texts (the casebook plaintexts, five Mamluk corpora, 788,143 verses, OpenITI 700-900 AH: not a known text), key rebuild from the red gloss (verse 1 read), then verse 2 retried with that key, shape matching, a dictionary search and a metre search: no line that scans
 - [x] retry: the unanswered chains rechecked on the masters (recheck_unanswered.jsonl, chains_missed.jsonl): 46v.11, 48r.8 and 49r.1 answered, 12v.8/12v.11 lost their candidates
 
 ## Transcription doubts
@@ -215,8 +216,39 @@ Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effo
 - W4 (18r.11, f. 18r) - read: ر (8 times), م once; checked: image, decode; the one م is a look-alike, kept with the key's majority
 - HK, OM, AY, XN, K (48r.8) - read: see targets/ljs51f48r; checked: image, decode; settled on that page's 2x re-read
 - 43 plaintext words (errata.md, verdict c) - read: as in the chain records, marked [?]; checked: image, decode (the cipher's group lengths where keyed); not settled from the image, they keep their mark
+- 1r.2 signs 2.11, 3.1, 3.8, 3.11 (f. 1r, verse 1) - read: م, غ, س, ه; checked: image, decode; the red letter over each is too faint to name, the letter comes from the word (المومنين, غضنفر, سوره); 2.11 is the same sign as 2.6 and 2.13 (م), the other three occur once
+- 1r.2 verse 2 (signs 4.12-7.9) - read: unresolved; checked: image, decode, transcription (a second, independent pass over the red letters); the letters in reading_1r.2.md do not make a line that scans, so they keep their mark
 - 22v.9 and 24v.6 sign classes - read: letter-shape classes; checked: image, decode; 22v.9 does not fit as a substitution (40%), 24v.6 breaks in the lam-alif-like and alif-like classes: both keys stay unconfirmed
 
+
+## 1r.2: verse 1 read, verse 2 open (1 Dec 2026; `reading_1r.2.md`, `keys_eye/1r.2.json` "reading")
+
+The opening cipher of the volume (f. 1r l.2-7, catalogue 3938) is two verses in one invented alphabet with a later
+reader's red letter over most signs. Counted on boxes reviewed sign by sign on the master (Daniel Bourdeau: boxes,
+tracings of faded signs and shape matches, by eye for shape, not for the Arabic): 76 signs, by line 16, 14, 13, 12,
+12, 9. The corpus inventory's earlier by-eye count was 79 and stays in the corpus totals. Word dividers are a stem
+under three dots; sign 4.11 is the faded divider that ends verse 1; "7.10" is the first letter of the compiler's
+remark in plain script.
+
+- Verse 1 (signs 2.1-4.10, 40 signs): بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير = ببابِ أميرِ المؤمنينَ غضنفرٌ / ذو سَورةٍ فاقت على كلِّ زائرِ,
+  "At the gate of the Commander of the Faithful is a lion, whose fury surpasses every roaring one". Read from the red
+  letters, the sign shapes (every repeated sign keeps one letter) and the sense; both halves scan as tawil, the second
+  with a shortened first foot. Four letters rest on the word alone (2.11 م, 3.1 غ, 3.8 س, 3.11 ه). Not found in
+  OpenITI (700-900 AH repositories) nor in the 788,143-verse corpus. Model reading; no Arabist has checked it. The reviewer also read and rated each red letter; the final letters differ from his earlier readings at 2.11, 2.13, 3.14 and 4.9. The opening words begin two other tawil verses in the verse corpus.
+- The key from verse 1: 19 letters (ب ا م ي ر ل و ن غ ض ف ذ س ه ق ت ع ك ز). The long misreading that blocked it: the
+  S-shaped red mark over the bowl sign is a dotless ي, not ك.
+- Verse 2 (signs 4.12-7.9, 36 signs, 9 word groups): not read. State: [?]تي [?]ري[?] عاد بالم[??]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير. Standing on a red letter or a known
+  sign shape for each letter, seldom both: عاد (5.5-5.7, red letters only), بالم (5.8-5.11), ابن (7.3-7.5), ثاير (7.6-7.9, rhyming with زاير). No wording of the open words
+  scans as tawil (metre search per half-line over a vocalised lexicon; the close نِ ثائرِ needs short-long before اب,
+  which ال?رار? cannot give), so one or more letters are wrong or a sign is missing from the count. About nine signs could not be matched to a sign of verse 1 (4.12, 5.1,
+  5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8; 6.12 = 7.1 is a tenth, close to the ي hook of 4.9). A second, independent pass
+  over the red letters gave 9 of the 36 as unreadable or without red (5.8, 5.11, 5.12, 6.1, 6.5, 6.10, 6.12, 7.1, 7.2).
+- Not a known text: casebook plaintexts, five Mamluk corpora, the verse corpus, OpenITI phrase searches. Sibling 42v.3
+  uses the same sign set with a different key (4 of 54 letters agree) and confirms the dotted-stem dividers.
+- Writer: the heading of f. 1r seems to read "ثم كتب لي شمس الدين ابن ... المذكور" (the writer of 42v.3?); not
+  established, and the correspondents table leaves 1r.2 without names.
+- Tools: `signs_review.py` (box, lasso and trace review page), `red_1r_*.py` (red-letter checks, shape matching,
+  dictionary and metre searches); working images and the review exports are in `output/ljs51/red_1r/` (git-ignored).
 
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 

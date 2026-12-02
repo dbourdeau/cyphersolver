@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1r.2",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 1r (OPenn image 0084_0006)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
@@ -18,7 +18,7 @@
      "interlinear"
     ],
     "partial": true,
-    "source": "No plaintext in the volume (a red gloss survives, mostly unread)."
+    "source": "No written plaintext in the volume. A later reader's red letters stand over the signs: verse 1 was read from them and the sign shapes; over verse 2 too many are lost."
    },
    "length": {
     "tokens": 79,
@@ -29,7 +29,7 @@
     "by": "llm from images",
     "source": "OPenn master TIFF, 2339 x 2959 px; texts/cipher_0006_0053.md",
     "image_quality": "poor",
-    "notes": "Count from by-eye record keys_eye/1r.2.json. rough eye estimate from zoomed crops of the six rows (pale ink, segmenter gives 7,9,8,6,14,9 = 53 and is not usable); per-line figures are +-3 and the total +-8; NOT a reliable count"
+    "notes": "Corpus count 79 (earlier by-eye record keys_eye/1r.2.json). Recount on boxes reviewed sign by sign on the master, 1 Dec 2026: 76 signs (verse 1: 40, verse 2: 36); reading_1r.2.md."
    }
   },
   {
@@ -6338,6 +6338,195 @@
    ],
    "what": "Same-cipher look-alikes found by the shape reviews checked on every occurrence: 24r.7 Pm and T are one sign (a bar on three legs, both ra in the plaintext) and were merged (sign_relabels.json merges; visual-key record merged by hand); 58r.11 S9/S21 (two forms of ba'), 59r.2 S3/S9 (look alike, plaintext gives ha' and fa') and 12v.11 S11/S13 (teardrop and ring, unlettered) kept apart. Each sign's shape across the book added to every key surface (cipher-page key tables, sign list, 3D book, visual keys).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 (f. 1r): the red ink was separated by colour (Lab a*) and found to be letter glosses written above the black cipher signs, not red signs (76 red pieces, about 50 legible letters, e.g. ض ش ث ع ك ل ه ن ب). The same black sign takes the same red letter where checked (the n-shaped sign with three dots is glossed alif in all three places). The segmenter's boxes on f. 1r were found misplaced (many on the red letters or bare paper); the six cipher rows were re-cut from the red glosses on the master (targets/ljs51corpus/red_recut_1r.py: 116 sign boxes, 61 under a gloss). Unglossed alif-with-three-dots marks recur between glossed runs and look like word dividers (not yet tested).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other",
+    "plaintext matching"
+   ],
+   "what": "1r.2: a reader re-boxed and traced all six cipher rows of f. 1r in the review page (78 signs, alif-with-three-dots marks left unboxed). Signs grouped by traced shape and paired with the red gloss above each: where a shape recurs its gloss agrees (ring-with-tail = alif 5/5 read, closed '4' loop = lam 4/4, bowl with inner tooth = kaf 3/3, zigzag = ba' 4/4, '2' = waw 2/2); three of my groups give two letters and need splitting. Filled by type, candidate words: 'ابن' (row 6) and 'ابا بكر' (row 1, one sign unglossed). Not yet a reading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "1r.2: glosses re-read at full size on the master for all 78 signs (31 sure, about 30 probable, 17 unread); then the unread signs filled by a beam search under ar-mamluk with the read glosses and the sign types as priors (targets/ljs51corpus/red_1r_fill.py), the alif-with-three-dots marks tried as spaces and as alif. Neither gives running sense; isolated words only: 'عاد' (row 4, between two marks), 'ابن ثا?ر' (row 6), 'عل?ك' (row 3).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "1r.2 hypotheses tested. (1) Re-encipherment of a known text: the partial reading slid over the casebook's plaintexts, five Mamluk corpora and 788,143 classical verses (lang/corpora/ar-classical-poetry.txt, built this session), per line and whole, marks as spaces and as alif: no match for the four most constrained lines (red_1r_match.py, red_1r_verse.py). (2) Dictionary word solver (red_1r_words.py): isolated fits only (زاكي, عاد, نلت), no sentence; too many signs unplaced. (3) Sign types revised from chamfer distances between the reader's tracings (3.9 = 2.12, 2.16 = 3.3, 3.11 ring-with-tail, 6.5 and 7.8 bowl). (4) Context: the compiler's heading reads 'ثم كتب لي شمس الدين ابن ... المذكور', so the cipher is something a correspondent wrote to him; the note below discusses the alif. Candidate readings, unconfirmed: 'ابا بكر' (2.3-2.8), a lone 'و' between two marks (3.7, supports the marks as word dividers), 'ابن شاكر' (7.3-7.9, if the three-dot gloss on 7.6 is shin).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "beam/DP decoding",
+    "crib testing"
+   ],
+   "what": "1r.2: the reader checked every red gloss one sign at a time (47 read, 31 faint or none; ljs51-1r2-glosses.json). With only those as fixed letters, every sign group agrees except the '2' (و, ر, ر). Word marks re-found as dot triples on the master (12). Dictionary solver (red_1r_words.py --derive) on transcription v4: candidate words that fit every confirmed letter and group: اليوم (2.9-2.13), غضنفر (3.1-3.5), زاكي (4.7-4.10), المبارك (4.11-5.3, with the word marks soft), عاد (5.5-5.7), ملك (6.3-6.5), ابن ثاير/ثائر (7.3-7.9, if 7.8 is not a bowl). Not a reading: the start of row 1 and the end of row 5 do not resolve, and the faint glosses the words predict are untested.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "language-model scoring"
+   ],
+   "what": "1r.2: the reader checked 23 faint glosses against the letters the candidate words predicted (ljs51-1r2-predictions.json). Fit: 3.4 ف, 4.12 ل, 4.13 م, 5.3 ك, 6.8 د, 4.1 ش, and ر on the three crossed loops 3.10, 6.9, 6.11. Rejected: اليوم (2.11), غضنفر (3.1), المبارك (5.1), عاد (5.5, 'looks like a 2'), ملك/ذلك (6.3, 6.5), ثائر (7.8), أبا بكر (2.6), and 2.16 as the '٣' sign. Rerun of the word solver on transcription v5 (fits fixed, rejections excluded): الدراري (6.6-6.12, every letter but the last confirmed) and زاكي (4.7-4.10) hold in every run; candidates ال م.. ر (4.11-5.2: المنير or المتبرك), الله / بالله (5.8-5.12), يا ابن (7.1-7.5).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "1r.2 round 2 of predicted letters (20 faint glosses, ljs51-1r2-predictions-round2.json): one fit, 5.5 = ج (جاد, 5.5-5.7); rejected: المنير/المتبرك (5.1), بالله (5.11), يا ابن (7.2), ولا/فلا/بلا (6.3, 6.5), القوم/النوم/اللوم (2.11), اشكر/افكر/انكر (2.6), and the weak line-3 guesses. The reader described the faint shapes instead: 6.3 a U with two dots (ta'), 2.11 a straight line (alif), 2.6 like a Latin r, 3.8 like a j, 3.1 like <, 2.14 a rough c, 4.5 like s or 5, 5.12 three dots, 3.6 and 3.14 one dot. Dictionary guessing has stopped converging: one of 20 signs fit in round 2, against 9 of 23 in round 1.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2: the 31 faint glosses decorrelation-stretched (PCA of Lab over the cipher block; red ink shows pink) and re-checked by the reader on that view (ljs51-1r2-glosses-recheck.json): 7 more read (2.11 ا, 3.6 ذ, 3.14 ذ, 4.5 ك, 5.1 ش, 5.12 ث, 6.3 ت), 13 still faint, 2 no red. Text with sign groups filling (transcription_v6.tsv): '?باٮا?كر · الاوم?ر? / ?ضںفر · ذر · ?رر?نزاذ / ش · علك · كل · زاكٮ?لمں / شركٮ · جاد · بال?ث / ?ه · تل? · الدرارں / ں?ابن · ثا?ر · ?'. Words standing: الدراري, زاكي, كل, جاد, ابن; غضنفر possible if the faint 3.1 is an initial ghayn whose dot is lost (the reader saw a '<').",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2: the reader matched unread signs to read ones by traced shape (ljs51-1r2-shapes.json): 2.6 = 2.11 (ا), 6.12 and 7.1 = 4.14 (ں), 7.8 = 4.9 (ك), 7.10 = 3.6 (ذ), and 2.14 = 2.16 (letter unknown). Row 6 now reads الدراري on confirmed letters and groups alone; row 7 reads ابن · ثاكر, which is ابن شاكر if the flat three-dot gloss on 7.6 is shin (transcription_v7.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "statistics",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "1r.2 metre test (targets/ljs51corpus/red_1r_metre.py, Ashaar poem_meter labels, 13 metres): inconclusive. 79 letters fits two verses of kamil, khafif or tawil about as well as prose; one hemistich per cipher line is ruled out (the line lengths are layout); no metre's letter model separates from shuffled controls. The confirmed letters in order gain only +16 to +24 nats over their shuffles against +49 to +59 for real masked text: some confirmed glosses are probably wrong, or the plaintext is not ordinary Arabic. Leave-one-out (red_1r_suspects.py, ar-classical-poetry) ranks the most suspect confirmed letters: 3.14 ذ, 4.1 ش, 7.6 ث, 2.5 ا, 7.9 ر; sent back to the reader.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1r.2: the reader second-looked the ten most suspect confirmed letters (ljs51-1r2-suspects.json): 3.7 and 3.9 ر -> و (the '2' group now و three times), 4.1 ش -> ت, 4.4 and 3.10 back to faint, the rest kept; 3.6-3.7 reads ذو between dividers (transcription_v8.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1r.2: every letter re-rated by the reader with a confidence, with the red-ink look-alikes and each sign's group shown side by side (red_1r_confidence_page.py; ljs51-1r2-confidence.json): 45 sure, 16 probable, 8 guess, 10 open; 15 changes, among them 6.8 د -> ر (probable), 5.7 د -> ر, 2.13 م -> ا, 7.10 ذ -> و (clashing with its shape match to 3.6). The word solver weighted by confidence (red_1r_words.py, transcription_v9.tsv) still gives no running text; isolated words only (زاكي, كل/بل, جار, ابن).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1r.2: the model's own strict pass over all 78 red marks on the decorrelation-stretched crops, keeping only unmistakable shapes: 17 exact letters (2.2 ب, 2.3 2.9 6.6 7.3 ا, 2.10 4.3 4.6 6.4 6.7 ل, 2.8 7.9 ر, 3.2 ض, 3.12 7.5 ن, 4.2 ع, 4.7 ز) and 8 letter classes where the skeleton is certain and the dots are not (2.1 2.4 7.4 a tooth, 3.3 4.14 a bowl, 4.1 ت/ث/ن, 6.3 ن/ت, 7.6 ث/ش). Where the reader was also sure the two agree (24 of 24); 21 letters the reader rated sure are not clear enough to the model (among them 5.1, 6.2, 7.10, 4.9). With the sign groups, 38 of 79 signs carry a letter or class (transcription_v10_claude_sure.tsv). The word solver from this set still gives no stable text.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction",
+    "crib testing"
+   ],
+   "what": "1r.2 verse 1 read (signs 2.1-4.10, 41 of 79). The S-shaped red mark over the bowl sign is a dotless ya' (first taken for kaf); with bowl = ي the first cipher row gives 'بباب امير المومنين', and the rest follows sign by sign: 'ببابِ أميرِ المؤمنينَ غضنفرٌ / ذو سَورةٍ فاقت على كلِّ زائرِ' (At the gate of the Commander of the Faithful is a lion / whose fury surpasses every roaring one). Checks: the reader's match of 2.14 and 2.16 as one sign (both ن); the '2' sign و three times; ring-on-stem م three times; both hemistichs scan as tawil (targets/ljs51corpus/red_1r_tawil.py, control on known lines); 'بباب امير المومنين' opens two tawil verses in the verse corpus and 'ذو سورة' occurs four times; the verse itself is not in OpenITI (9 period collections, 0700-0900AH) or the verse corpus. The rhyme زائر fixes verse 2's end at 7.6-7.9 (ثائر). Verse 2 (4.12-7.9) is read in part: ... جاد/عاد بال..ه · تلي · ال[د]راري .. ابن ثائر.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "crib testing",
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2 (4.12-7.9) attempted from verse 1's key. Box corrections: 4.11 is the faded divider ending verse 1; an unboxed crescent follows 4.14; 7.10 is the first letter of the compiler's remark in plain script, not cipher. Metre search (red_1r_tawil.py, vocalised lexicon from 788k verses, tawil only) per hemistich over the letters each sign's gloss and shape allow: no filling of real words scans with the readings as they stand ('عاد/جاد بال...ة' followed by 'تلي' cannot stand in tawil), so one or more verse-2 readings are wrong or a sign is miscounted. Shape matching of verse-2 signs to the 20 key signs: the network (cnn.pt on the reader's tracings) matches about a third firmly; the model's own pass over the ink matches 22 and calls 7 new shapes; the matches are offered to the reader for confirmation (output/ljs51/red_1r/verse2). Verse 2 stands as: [?تي] [?[ر/م]ي?] [ج/ع]اد بال???ه تلي ال?رار? ?? ابن ثائر.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "crib testing",
+    "manual reconstruction"
+   ],
+   "what": "1r.2 verse 2, round after the reader's three shape answers: 5.2 is the crossed loop (ر), which restores a ?ري? word (كريم fits); the red mark over 5.12 is three dots only (decorrelation crop confirms a red trefoil, no letter body), and an unboxed dotted stem stands left of 5.12 at the line end, so a word divider probably falls there; 6.4 is a plain circle, a sign of its own and not the ل sign. Metre search rerun (red_1r_v2search.py) over nine segmentations (first word 3 or 4 signs; بال???ه as one word, or split after 5.12, or 5.12 itself a divider): no split gives two halves of real words that scan as tawil. Syllable budget: verse 2 has 36-37 signs against verse 1's 41 for the same 27-28 syllables, and the present readings spend about nine of them on long vowels and silent alifs, which leaves too few consonants. So either signs are missing from the boxes of lines 5-7 or some of the signs read as ا in verse 2 are other letters.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "exhaustive search"
+   ],
+   "what": "1r.2 verse 2, shapes re-compared on the ink (comparison sheets mine/q_cmp1.png, q_cmp2.png). Matches to verse 1's key: 5.11 = the ring on a stem with a blob (2.13, م); 4.13 and 6.3 are the same stem-and-loop sign (ت by the gloss on 6.3); 5.3 = the flat bowl (2.7, ي); 6.12 and 7.1 are one sign, an open C with a dot, close to the open hook 4.9 (ي) and not the crescent 3.14 (ق). Fixed for the search: بالم??ه, ت?ي, ال?رار★ ★? ابن ?اير with ★ tied. First-hemistich search with words of 25+ occurrences: no filling scans as tawil, with or without ت?ي in the first half. Second half by hand: the closing foot نِ ثائرِ fixes a heavy syllable on اب and needs short-long before it, which ال?رار★ cannot supply with ★ as ي (الدراري يا ابن ثائر fails) or as ه. So the present letters of verse 2 cannot all be right; the faded glosses of lines 5-7 are the limit.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "other"
+   ],
+   "what": "1r.2 verse 2: independent reading of the red letters of 4.12-7.9 by a second model instance given only the images and the glossator's letter forms from verse 1, not the current readings. Agreement with the working reading on the clear ones: 5.7 د, 5.10 ل, 6.3 ت, 6.4 ل, 6.6 ا, 6.7 ل, 7.3 ا, 7.5 ن, 7.6 ت/ث; 5.5 is a complete ع-shaped ('2'-like) letter, which favours عاد over جاد; 5.1 is a large ك/ق/ف shape (كريم or قريب stay possible); the mark over 7.8 is a wedge with a tail, possibly a hamza, not the ي curl. Nine of the 36 glosses were given as unreadable or no red visible (5.8, 5.11, 5.12, 6.1, 6.5, 6.10, 6.12, 7.1, 7.2), the same signs the working reading has open. No new word follows from it.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction",
+    "crib testing"
+   ],
+   "what": "1r.2 written up as read in part: verse 1 (40 of 76 signs) read, verse 2 (36 signs) open with an outside blocker (red letters illegible on the only online image). Records: reading_1r.2.md, keys_eye/1r.2.json \"reading\", texts/arabic_0006_0053.md, translation_supplement.md, NOTES.md; catalogue 3938 narrowed to verse 2. Earlier steps count verse 1 as 41 of 79 signs (sign 3.13 split in two, and the earlier total) and call verse 2 read in part; on the final boxes the count is 40 of 76 and verse 2 is not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -6400,9 +6589,9 @@
   ],
   "gaps": [
    {
-    "item": "1r.2 (f. 1r l.2-8, about 79 signs)",
+    "item": "1r.2 verse 2 (f. 1r l.4-7, signs 4.12-7.9, 36 of 76 signs)",
     "blocker": "illegible",
-    "detail": "Plaintext lost to the damaged first leaf; the red gloss is too faint to read except a few letters. Catalogue 3938."
+    "detail": "Verse 1 is read. Verse 2 has no written plaintext, the red letters over about a quarter of its signs are gone or reduced to dots on the only online image, and nine of its signs are shapes verse 1 does not use. Catalogue 3938."
    },
    {
     "item": "12v.8 (f. 12v l.8-10, 41 signs)",
@@ -6497,7 +6686,7 @@
      "independent": false,
      "note": "Every plaintext was read as sentences and translated into English; readings are model readings checked on the master TIFFs; no human Arabist has checked them; doubtful words are marked [?]."
     },
-    "summary": "Ff. 1r-24v: love, praise and riddle verses that the compiler, the patron and their correspondents send each other in cipher, each followed by its solution; among them a verse petition for allowances on the compiler's return to Syria (13v), the tashifi run of two poems (14v-16v) and the first five verses of al-Jawlani's eight-verse riddle (20r-20v, continued on f. 47r across the misbound quire). The first cipher (1r) lost its plaintext to damage, and the two pieces on 12v carry none."
+    "summary": "Ff. 1r-24v: love, praise and riddle verses that the compiler, the patron and their correspondents send each other in cipher, each followed by its solution; among them a verse petition for allowances on the compiler's return to Syria (13v), the tashifi run of two poems (14v-16v) and the first five verses of al-Jawlani's eight-verse riddle (20r-20v, continued on f. 47r across the misbound quire). The first cipher (1r) lost its written plaintext to damage; its first verse, on a lion at the caliph's gate, was read from the red letters over the signs and its second is open, and the two pieces on 12v carry none."
    },
    {
     "doc": [

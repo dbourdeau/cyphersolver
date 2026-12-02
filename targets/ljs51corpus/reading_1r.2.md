@@ -1,0 +1,111 @@
+# 1r.2 (Penn LJS 51, f. 1r l.2-7): reading of 1 Dec 2026
+
+Signs are numbered line.position from the right, lines 2-7 of the page, on the boxes reviewed on the master image
+(OPenn 0084_0006). 76 signs: verse 1 = 2.1-4.10 (40 signs), verse 2 = 4.12-7.9 (36 signs); 4.11 is the faded word
+divider that ends verse 1. `|` marks a word divider (a stem under three dots) before the sign. Letters are model
+readings of the red letters and the sign shapes; the boxes, tracings and shape matches were reviewed by eye by Daniel
+Bourdeau for shape, not for the Arabic. No Arabist has checked the reading.
+
+## Verse 1 (read)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+ببابِ أميرِ المؤمنينَ غضنفرٌ / ذو سَورةٍ فاقت على كلِّ زائرِ
+
+"At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one."
+
+Both halves scan as tawil (the second with the first foot shortened). The final letters are the model's; they differ
+from the reviewer's earlier readings of the red letter at 2.11, 2.13, 3.14 and 4.9. The verse was not found in the OpenITI texts of
+700-900 AH nor in the 788,143-verse poetry corpus (`lang/corpora/ar-classical-poetry.txt`). Four letters rest on the
+word alone: 2.11 م, 3.1 غ, 3.8 س, 3.11 ه.
+
+| sign | div | letter | basis |
+|---|---|---|---|
+| 2.1 |  | ب | gloss (tooth) + group |
+| 2.2 |  | ب | gloss ب |
+| 2.3 |  | ا | gloss ا |
+| 2.4 |  | ب | gloss (tooth) + group |
+| 2.5 | yes | ا | group (ring-tail), faint ا |
+| 2.6 |  | م | word (امير); reviewer: same sign as 2.11 |
+| 2.7 |  | ي | gloss S-curl = dotless ي |
+| 2.8 |  | ر | gloss ر |
+| 2.9 | yes | ا | gloss ا |
+| 2.10 |  | ل | gloss ل |
+| 2.11 |  | م | word (المومنين) |
+| 2.12 |  | و | gloss و |
+| 2.13 |  | م | gloss م |
+| 2.14 |  | ن | word; reviewer: same sign as 2.16 |
+| 2.15 |  | ي | word; bowl sign |
+| 2.16 |  | ن | word; same sign as 3.3, 7.5 (ن) |
+| 3.1 |  | غ | word (غضنفر); gloss faint |
+| 3.2 |  | ض | gloss ض |
+| 3.3 |  | ن | gloss ں |
+| 3.4 |  | ف | gloss ف (reviewer: fits) |
+| 3.5 |  | ر | gloss ر |
+| 3.6 | yes | ذ | gloss: curl with a dot |
+| 3.7 |  | و | gloss و; sign of 2.12 |
+| 3.8 | yes | س | word (سوره); gloss faint |
+| 3.9 |  | و | gloss و; sign of 2.12 |
+| 3.10 |  | ر | group (crossed loop); reviewer: ر fits |
+| 3.11 |  | ه | reviewer: ه probable |
+| 3.12 | yes | ف | gloss: flat body, head, one dot = ف |
+| 3.13 |  | ا | gloss ا; ring-tail (one sign) |
+| 3.14 |  | ق | gloss: bowl with two dots = ق |
+| 4.1 |  | ت | gloss ت |
+| 4.2 | yes | ع | gloss ع |
+| 4.3 |  | ل | gloss ل |
+| 4.4 |  | ي | gloss S-curl = ي |
+| 4.5 | yes | ك | reviewer: ك |
+| 4.6 |  | ل | gloss ل |
+| 4.7 | yes | ز | gloss ز |
+| 4.8 |  | ا | gloss ا |
+| 4.9 |  | ي | bowl sign = ي (hamza seat) |
+| 4.10 |  | ر | faded crossed loop; gloss ر |
+
+## Verse 2 (not read)
+
+[?]تي [?]ري[?] عاد بالم[??]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير
+
+The letters below are the state of the work, not a reading: no wording of the open words gives a line that scans, so
+one or more of these letters is wrong. An independent second pass over the red letters (a second model instance, not
+shown the readings) gave 9 of the 36 as unreadable or without red (5.8, 5.11, 5.12, 6.1, 6.5, 6.10, 6.12, 7.1, 7.2).
+Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8, and 6.12 = 7.1 (some too faint to compare).
+
+| sign | div | letter | basis |
+|---|---|---|---|
+| 4.12 | yes | ? | tall wavy stroke, a sign verse 1 does not use; red: a hook or cup, not readable |
+| 4.13 |  | ت? | stem and loop, the sign of 6.3 (ت); red: one thick stroke |
+| 4.14 |  | ي | smudged bars; red: a small cup |
+| 5.1 | yes | ? | three bars; red: a large ك, ق or ف shape |
+| 5.2 |  | ر | reviewer: the crossed loop; red: a small hook |
+| 5.3 |  | ي | flat bowl, the sign of 2.7; red: a small cup |
+| 5.4 |  | ? | stem and bowl, close to 6.3; red: a flat stroke (ت, ب, ف or ن) |
+| 5.5 | yes | ع | red: a complete ع; a four-stroke zigzag, not the ع sign of 4.2 |
+| 5.6 |  | ا | ring with a long tail; red: thin stroke |
+| 5.7 |  | د | red: a clear د; a triangle, a sign verse 1 does not use |
+| 5.8 | yes | ب | zigzag; red gone |
+| 5.9 |  | ا | ring with a long tail; red: faint stroke |
+| 5.10 |  | ل | red: ل |
+| 5.11 |  | م | ring on a stem with a blob, the sign of 2.13; red not readable |
+| 5.12 |  | ? | ladder-like sign; red: three dots and no letter body |
+| 6.1 |  | ? | a 7-like sign with bars; red: two specks |
+| 6.2 |  | ه | red: a small ring; upright zigzag with a dot |
+| 6.3 | yes | ت | red: flat bowl with two dots; stem and loop |
+| 6.4 |  | ? | a plain circle, a sign of its own (reviewer) and not the ل sign; red: a clear ل |
+| 6.5 |  | ي | two bars; no red letter left |
+| 6.6 | yes | ا | ring with a long tail; red: clear stroke |
+| 6.7 |  | ل | red: clear ل |
+| 6.8 |  | ? | a plain slanted stem; red: a low wavy mark |
+| 6.9 |  | ر | crossed loop; red: small hook |
+| 6.10 |  | ا | ring with a long tail; no red |
+| 6.11 |  | ر | crossed loop; red: faint hook |
+| 6.12 |  | ? | open C with a dot, the sign of 7.1; red: one short dash |
+| 7.1 | yes | ? | open C with a dot, the sign of 6.12; red: a speck |
+| 7.2 |  | ? | abraded cluster on a crease; red: one dot |
+| 7.3 | yes | ا | ring with a long tail; red: clear stroke |
+| 7.4 |  | ب | zigzag with a dot; red: flat stroke |
+| 7.5 |  | ن | ٣-shape with a tail; red: bowl with a dot |
+| 7.6 | yes | ث | red: flat stroke with stacked dots (ث or ت); two slanted strokes with a hook |
+| 7.7 |  | ا | ring with a long tail; red: faint stroke |
+| 7.8 |  | ي | two bars; red: a wedge with a tail, perhaps a hamza |
+| 7.9 |  | ر | crossed loop; red: hook |

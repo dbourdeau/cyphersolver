@@ -24,6 +24,10 @@ EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
 PARTIAL_KEY = {"88v.10"}
 UNALIGNED_PLAINTEXT = {"3v.12", "98v.10"}
+# Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
+# HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
+PARTIAL_READ = {"1r.2": (40, 76)}
+LANDED = {"1r.2": "1 Dec 2026"}             # a reading that landed after the pages of 29 Nov
 CATALOGUE = {"1r.2": 3938, "12v.8": 3939, "12v.11": 3940,
              "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
 DATE = "29 Nov 2026"
@@ -69,6 +73,8 @@ def translation_records():
             english = next(p for p in paragraphs if p.startswith("At forenoon"))
         elif identifier == "63v.1":
             english = next(p for p in paragraphs if p.startswith("My member"))
+        elif identifier == "1r.2":
+            english = next(p for p in paragraphs if p.startswith("At the gate"))
         else:
             raise ValueError(f"Unreviewed translation supplement: {title}")
         notes = "\n\n".join(p for p in paragraphs if p.startswith(("The compiler", "The referent", "(confidence")))
@@ -211,17 +217,20 @@ def manuscript_crops(slug, location, images):
     return "\n".join(figures)
 
 
-def translation_html(record, confirmed):
+def translation_html(record, confirmed, context=None):
     if record is None:
         return ""
     english, notes, filename = record
     paragraphs = [re.sub(r"(?m)^>\s?", "", p).strip() for p in english.split("\n\n")]
     text = "".join(f"<p>{escape(p)}</p>" for p in paragraphs if p)
+    given = context
     heading = "English translation" if confirmed else "English translation of the candidate plaintext"
     context = ("This translation follows the manuscript’s clear copy as recorded in the corpus translation files. "
                "Where it differs, the Arabic above follows the sign alignment.")
     if not confirmed:
         context = "The clear passage is translated here as proposed evidence. Its alignment with the ciphertext remains unconfirmed."
+    if given is not None:
+        context = given
     return (f'<h3>{heading}</h3><p>{context}</p><blockquote>{text}</blockquote>'
             + (f'<p>{escape(notes)}</p>' if notes else "")
             + f'<p><a href="{RAW}{filename}">Translation notes and confidence</a></p>')
@@ -231,6 +240,9 @@ def classification(identifier, open_states):
     state = open_states.get(identifier)
     if state is None:
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
+    if identifier in PARTIAL_READ:
+        return methods.ADJ_PT, "partial", ("A later reader’s red letters over the signs, with the sign shapes, give the first of the "
+                                           "two verses: 40 of the 76 signs. The second verse is not read, because too many of its red letters are lost.")
     if identifier in PARTIAL_KEY:
         return methods.ADJ_PT, "partial", "A partial manuscript reading supports a consistent key for the surviving signs. One damaged letter group remains open."
     if identifier in UNALIGNED_PLAINTEXT:
@@ -286,6 +298,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
     reading = f'<p>{escape(arabic)}</p>'
     if not arabic.startswith("[no plaintext:"):
         heading = "Full transcription" if entry["extent"] == "complete" else "Recorded plaintext evidence"
+        if identifier in PARTIAL_READ:
+            heading = "Verse 1 as read; verse 2 open"
         reading = f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">{escape(paragraphs[0])}</blockquote>'
         if len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
@@ -301,11 +315,18 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
     else:
         if translation is None:
             raise ValueError(f"Missing translation evidence: {identifier}")
-        english = translation_html(translation, entry["method"] != methods.NOT)
+        english = translation_html(translation, entry["method"] != methods.NOT,
+                                   "No written copy of this cipher survives. The translation follows the reading above, made from the red letters over the signs."
+                                   if identifier in PARTIAL_READ else None)
+    fragment = ""
+    if identifier in PARTIAL_READ:
+        fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
+    if identifier in PARTIAL_READ:
+        measure = " · {} of {} cipher signs".format(*PARTIAL_READ[identifier])
     from ljs51_key_tables import key_section          # the Key table (tools/ljs51_key_tables.py)
-    key = key_section(identifier)
+    key = "" if identifier in PARTIAL_READ else key_section(identifier)   # the fragment carries its own key
     sources_num = "04" if key else "03"
     return f"""<!doctype html>
 <html lang="en">
@@ -340,6 +361,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}
+{fragment}
 {related}
 {key}
 <h2><span class="num">{sources_num}</span> Sources</h2>
@@ -428,7 +450,7 @@ def main():
                                                  correspondents.get(identifier)),
                                            encoding="utf-8", newline="\n")
         note = f"{description} Location: {location.replace('|', ' / ')}."
-        rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {DATE} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
+        rows[method].append(f"| **{label}** | {MANUSCRIPT_DATE} | {LANDED.get(identifier, DATE)} | {extent} | {note} | [write-up]({SITE}{slug}.html) |\n")
         links.append((identifier, slug, entry["stt"]))
     if args.articles_only:
         print(f"Enriched {len(data)} individual write-ups")

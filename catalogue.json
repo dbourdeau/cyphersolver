@@ -124070,22 +124070,22 @@
    "counted": true,
    "year": 1360,
    "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Unknown correspondent to the compiler of Penn LJS 51 (very probably Ibn al-Durayhim): seven-line cipher on the damaged first leaf, its solution lost",
+   "title": "Unknown correspondent to the compiler of Penn LJS 51 (very probably Ibn al-Durayhim): the second verse of the cipher on the damaged first leaf, unread",
    "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
    "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
    "language": "Arabic",
    "region": "Other",
    "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 1r l.2-8 (OPenn image 0084_0006)",
-   "folio_note": "f. 1r, lines 2-8: 79 invented signs in 19 word groups (18 dividers), with faint red letters over the signs; the lower half of the leaf (l.9-13) is torn, pasted over and illegible, so the compiler's solution is lost.",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 1r l.2-7 (OPenn image 0084_0006)",
+   "folio_note": "f. 1r, lines 2-7: two verses in 76 invented signs, with a later reader's red letters over the signs. Verse 1 (40 signs) was read on 1 Dec 2026 (write-up ljs51-cipher-1r-2). Open: verse 2, 36 signs in 9 word groups on l.4-7; the lower half of the leaf is torn and pasted over, so no written solution survives.",
    "cls": "B",
-   "status": "Unanswered: no plaintext on f. 1r or at the head of f. 1v (master TIFF read 27-28 Nov 2026).",
-   "why": "The opening cipher of the casebook; the compiler's red gloss survives only in part (about 40 letters legible, few certain, not forming words) and the plaintext is gone. A single-use alphabet.",
+   "status": "Verse 1 read here on 1 Dec 2026 (\"At the gate of the Commander of the Faithful is a lion ...\"). Verse 2 attempted and open: it ends in ابن ثائر, and عاد and بالم... stand in its first half, but the red letters over about a quarter of its signs are gone and no wording scans.",
+   "why": "The opening cipher of the casebook. Verse 1 gives the signs of 19 letters; verse 2 uses nine or ten further shapes whose red letters are faint or lost, so it needs the faded red letters read by someone at home in the hand, or a better image.",
    "importance": 2,
    "solvability": 1,
    "difficulty": 5,
    "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
+   "verify": "Read the red letters over lines 5-7 of f. 1r on the master TIFF (signs 5.1, 5.4, 5.12, 6.1, 6.8, 6.12, 7.1, 7.2 first); the line must scan as tawil and rhyme in -āʾir.",
    "links": [
     {
      "label": "OPenn LJS 51",
@@ -124116,13 +124116,14 @@
      "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
      "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
     },
-    "key_check": "No key read it: each cipher in LJS 51 has its own alphabet (no two keyed chains share one); the legible red letters do not form words.",
+    "key_check": "Verse 1 read from the red gloss and the sign shapes (1 Dec 2026); its 19-letter key leaves nine or ten verse-2 signs without a letter. No other key of the volume reads it (sibling 42v.3: same sign set, different key).",
     "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once.",
-    "key_in_volume": "The red gloss over the signs is a partial key in the volume; about 40 red letters are legible, few certain, and they do not form words (targets/ljs51corpus/keys_eye/1r.2.json)."
+    "key_in_volume": "The red letters over the signs are a partial key in the volume: legible enough over verse 1, largely lost over verse 2 (targets/ljs51corpus/reading_1r.2.md)."
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "penn"
+   "repository": "penn",
+   "outcome": "attempted, open"
   },
   {
    "id": 3939,
