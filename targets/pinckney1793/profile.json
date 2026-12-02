@@ -376,7 +376,7 @@
   ],
   "sessions": 4,
   "first_date": "2026-10-26",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-02"
  },
  "solution": [
   {
@@ -582,6 +582,16 @@
    "kind": "reading",
    "what": "Contributor: readings written with every word marked as key value, local value or guess (texts/lear_18071108_reading.txt, texts/lear_18071231_reading.txt): read_share 0.792 and 0.777, read in part. Lear's further coded passage of 9 Mar 1808 (113 groups, one stained copy) transcribed twice (second reader from the end), 106 of 113 agreeing; decoded preliminarily (0.717 with key v5); not counted (beling/round_2026-11-14_lear1807/lear_18080309/).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Contributor's report (issue #1138, Willy Nilsson with OpenAI Codex, 1 Dec 2026), not checked here: aligning Pinckney's 15 Aug 1793 letter (M30 roll 2 frames 0135-0136) with its clear transcript in PTJ 26, and the 25 Sep, 25 Nov and 17 Dec 1793 interlinears, proposes for Lear's 1807 passages 7 = notwithstanding, 1232 180 = effect (one two-group value), 1324 = ged, 827 = country, 61 = occasion, 1318 = dre, 731 = count, 264 = where. Checked against the repository only: every group and position cited stands in pinckney_m30.tsv and decode_v5.tsv, and the 1793 neighbours fit key v5; 264 = where and 1318 = drew are already in the October key.tsv, 61 beside 'occasion' in Eaton 1801. Not checked: the PTJ clear text and the frame images (founders.archives.gov and catalog.archives.gov not reached). Decision by Daniel Bourdeau, 2 Dec 2026: recorded as a contributor's report; values not applied and read_share unchanged until the outside check.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -670,6 +680,13 @@
     "role": "solution",
     "note": "Lear's coded passages of 8 Nov and 31 Dec 1807 transcribed from both copies and read with key v5 (222 of 281 groups), with a control; the first reading known to us (beling/round_2026-11-14_lear1807/)",
     "date": "2026-11-14"
+   },
+   {
+    "who": "nilsson",
+    "role": "pointer",
+    "note": "issue #1138: eight values for Lear's 1807 passages from the 1793 Pinckney witnesses (contributor's report, not checked here; values not applied); \"OpenAI Codex (gpt-6.2-astra, Ultra) performed the document comparison and proposed the readings. Willy Nilsson (@WillyNilsson) initiated and coordinated the work\"",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1138"
    }
   ],
   "gaps": [
