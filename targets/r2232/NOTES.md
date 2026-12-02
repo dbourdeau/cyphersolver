@@ -41,6 +41,24 @@ Unread or doubtful: two short passages in clear text were not transcribed word f
 a few words after "proportionné" and "si j'ai le [c…]", and the end of the final group ("# 19 28", "en"). Wolff is
 not identified further; the 1795 arrest and 39-month imprisonment would date his release to about December 1798.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r2232` apply the R2233 key (decrypt.py's rule, group N.k = S[N+k-2]) to
+`ct.txt` and compare it with `reading.md`, the three pages (P2, P3, P1) and the signature as one run, since reading.md
+does not mark the page breaks. Clear text is kept on both sides as anchors; where ct.txt shortens a clear passage with
+'...' (and for the closing formula, not in ct.txt) the reading's clear words are cut, so the alignment does not scatter
+cipher letters over them. 205 of the 225 words of the reading in the cipher passages are the key's output (91.1%;
+1,044 of 1,065 groups, 98.0%). The other 20 differed with no mark (only *[?cœur]* was marked): the slips listed above
+(*Wo[l]ff* for womff, *bie[nfai]* for bieôgck, *subsist[ance]* for subsiston, *vou[é]* for vove), other one-letter
+slips (*prin[c]e*, *pacificati[o]n*, *hom[m]es*, *[j]'ai*, *bes[o]in*, *[b]ritannique*, *si[n]cère*; *Frédér[i]c* and
+*mérit[e]* beside a group the reading leaves out) and words the reading supplies where ct.txt has no group
+(*j'étai[s] [dans les]*, *rassemble[ment]*, *[ne veux pas offusquer le mérite des]*, *[ou un] secours*,
+*d[e moi] d[ans les]*, *pui[sse] [donner]*, *à la [bonne] cause*). Several of these fall at the end of a line of
+ct.txt, which suggests the transcription dropped groups there; not checked against the scans. 23 brackets at 20 places
+were added to `reading.md`, with a header note. No letter changed, and the replay now finds every difference marked.
+`reading.txt` (deciphered parts in [ ]) is not bracketed. research/reading_audit/v2_score.py counts the new brackets as
+holes: reading.md now scores plain 0.702, explicit holes 0.766 (was 0.833 / 0.896).
+
 ## Prior work
 
 DECODE status "Non-decrypted"; the key record R2233 is filed next to it with a correct description of the system,

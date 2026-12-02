@@ -41,6 +41,7 @@ OUT = os.path.join(HERE, 'ljs51-book', 'books', 'align')
 
 def adapter(folder):
     tdir = os.path.join(ROOT, 'targets', folder)
+    R.forget_target_modules()
     spec = importlib.util.spec_from_file_location('align_' + folder, os.path.join(tdir, 'replay.py'))
     ad = importlib.util.module_from_spec(spec)
     sys.path.insert(0, tdir)

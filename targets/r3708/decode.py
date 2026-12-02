@@ -42,6 +42,8 @@ def runs(part=''):
         ct[rid] = [s for s in signs.split() if s != 'S^t']
     rd = {}
     for line in open(os.path.join(HERE, f'reading{sfx}.tsv'), encoding='utf8'):
+        if line.startswith('#'):
+            continue
         f = line.rstrip('\n').split('\t')
         rd[f[0]] = (f[2], f[3])
     return ct, rd
