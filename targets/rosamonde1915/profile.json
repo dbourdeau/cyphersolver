@@ -337,6 +337,12 @@
       ],
       "what": "Integration of PR #1168 (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): readings diff checked against the description and the 1915 rows recounted (plain count: 256 sure / 49 supplied of 305 before, 271 sure / 2 probable / 32 supplied after: +15 sure, 2 probable, as in NOTES 257 -> 272 of 316); the sentences the contributor appended to the two 1915 reading_review notes removed, restoring the reviewer's record (the plates stay in the steps and NOTES); page re-read and brought in line. Classes and states unchanged. Groups not compared with the JACAR images.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "access",
+      "what": "Issue #1145 (Willy Nilsson with OpenAI Codex, 1 Dec 2026) recorded as a contributor's report, not checked here (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): the 9 Mar 1915 form reported in B03050087700 image 5 (frame 0225), 24 ten-letter groups ('30' a header figure), with a proposed partial reading of groups 7-14 (47 of 80 positions agree by the issue's table; group 8 open; groups 12 and 14 rest on the delivery forms 0226-0227 and the plain reply on 0224). From the issue text alone, the key of decipher.py applied to the 24-group transcription reproduces the issue's literal output and Dudout's words for groups 1-6 and 15-24. JACAR not reachable from this session; no value applied; the page reading waits for Brice Dudout.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -395,7 +401,7 @@
       {
         "item": "9 Mar 1915, eight cipher words in the middle of the 30-word telegram",
         "blocker": "illegible",
-        "detail": "Transmission garble on the copy: the contributor checked the form on the scan (15 Oct 2026) and its letters do not decipher under the complete key. Not located here: B03050087600 as downloaded holds frames 0163-0220 and the 9 Mar form was not among those inspected (20 Oct 2026)."
+        "detail": "Transmission garble on the copy: the contributor checked the form on the scan (15 Oct 2026) and its letters do not decipher under the complete key. Not located here: B03050087600 as downloaded holds frames 0163-0220 and the 9 Mar form was not among those inspected (20 Oct 2026). A contributor reports the form in B03050087700, image 5 (frame 0225), 24 groups, and proposes a partial reading of groups 7-14 (issue #1145, 1 Dec 2026; contributor's report, not checked here: NOTES)."
       },
       {
         "item": "25 Feb 1915, one word after 'throw of[f]', and the end of 'de[vou]t'",
@@ -440,6 +446,13 @@
         "role": "solution",
         "note": "telegram 00304 of 1 Jan 1915, sheets 2 and 3 (JACAR B03050087500), found, linked to sheet 1 and read with the key unchanged; lecture lettre par lettre, Brice Dudout, planche 139 (rosamonde-f2)",
         "date": "2026-11-30"
+      },
+      {
+        "who": "willynilsson",
+        "role": "pointer",
+        "note": "the 9 March 1915 form located in JACAR B03050087700 image 5 (frame 0225) and a partial reading of its middle groups proposed, with OpenAI Codex; contributor's report, not checked here (issue #1145)",
+        "date": "2026-12-01",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1145"
       }
     ],
     "texts": [
