@@ -331,7 +331,7 @@ def build():
     rd = ROOT / 'README.md'
     r = rd.read_text(encoding='utf-8')
     for m in man:
-        r = re.sub(r'(\[`targets/%s/`\]\(targets/%s/\) · \[write-up\]\(https://dbourdeau\.github\.io/cyphersolver/)lasry-bnf\.html\)'
+        r = re.sub(r'(\[`targets/%s/`\]\(targets/%s/\) · \[write-up\]\(https://(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/)lasry-bnf\.html\)'
                    % (re.escape(m['slug']), re.escape(m['slug'])), r'\g<1>%s.html)' % m['slug'], r)
     rd.write_text(r, encoding='utf-8')
     print(len(man), 'pages')

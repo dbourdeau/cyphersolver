@@ -99,7 +99,7 @@ def load():
             for key, dest in OVERRIDE.items():
                 if key in name:
                     c = dest
-            m = re.search(r'write-up\]\((?:https://dbourdeau\.github\.io/cyphersolver/)?([\w.-]+\.html)\)', cells[-1])
+            m = re.search(r'write-up\]\((?:https://(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/)?([\w.-]+\.html)\)', cells[-1])   # either address of the site
             note = strip_md(cells[-2]) if len(cells) >= 4 else ''
             head2 = cols[-2] if len(cols) >= 4 else ''
             when = strip_md(cells[2]) if len(cells) >= 5 else ''

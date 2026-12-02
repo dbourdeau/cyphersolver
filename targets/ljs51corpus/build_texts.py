@@ -28,7 +28,7 @@ RANGES = [(6, 53), (54, 77), (78, 101), (102, 125), (126, 149), (150, 173), (174
 OWN_PAGE = {'48r.8': 'ljs51f48r', '106v.6': 'qaysarani1350'}
 EXTERNAL = {'12v.8', '12v.11'}  # plaintext not in the volume, found outside it (solve_12v/REPORT.md, 1 Dec 2026)
 MERGE = {'46v.11': '46v.11+13r.1', '13r.1': '46v.11+13r.1', '20r.8': '20r.8+47r.1', '47r.1': '20r.8+47r.1'}
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
+SITE = 'https://cyphersolver.com/'
 
 
 def img(r):

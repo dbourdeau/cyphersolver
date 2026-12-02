@@ -16,7 +16,7 @@ DOCS = ROOT / "docs"
 CASEBOOK_TITLE = "Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 RAW = "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/"
-SITE = "https://dbourdeau.github.io/cyphersolver/"
+SITE = "https://cyphersolver.com/"
 sys.path.insert(0, str(DOCS))
 import _methods as methods
 
