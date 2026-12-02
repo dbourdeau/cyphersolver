@@ -27,7 +27,7 @@ def build_html(pages):
     folder = {f: p['slug'] for p in pages for f in p.get('folders') or []}
     out = []
     for r in d:
-        o = {k: r[k] for k in ('id', 'archive', 'series', 'mark', 'status', 'label', 'older', 'title', 'date', 'link', 'images') if r.get(k)}
+        o = {k: r[k] for k in ('id', 'archive', 'series', 'mark', 'status', 'label', 'older', 'title', 'date', 'link', 'images', 'seen', 'prog', 'cp', 'fl', 'worth', 'easy', 'view', 'online') if r.get(k)}
         its = []
         for i in r.get('items', []):
             href = i.get('href', '')
@@ -42,8 +42,25 @@ def build_html(pages):
     n = collections.Counter(r['status'] for r in d)
     cards = ''.join(f'<button type="button" class="vcard s-{k}" data-s="{k}" aria-pressed="false"><span class="vm" aria-hidden="true">{m}</span>'
                     f'<b>{n[k]:,}</b><span class="vl">{lab}</span><span class="vd">{desc}</span></button>' for k, m, lab, desc in STATUS)
-    meta = json.dumps({'status': {k: [m, lab] for k, m, lab, _ in STATUS}, 'archives': arch, 'labels': LABELS}, ensure_ascii=False)
+    meta = json.dumps({'status': {k: [m, lab] for k, m, lab, _ in STATUS}, 'archives': arch, 'labels': LABELS, 'inv': built['inventory']}, ensure_ascii=False)
     old = sum(bool(r.get('older')) for r in d)
+    worth = sum(bool(r.get('worth')) for r in d); easy = sum(bool(r.get('easy')) for r in d)
+    E = html.escape
+    nxt = ''
+    for r in BC.next_up(built, 20):
+        sub = ' · '.join(x for x in (r.get('title'), r.get('date'), arch[r['archive']][0]) if x)
+        nxt += (f'<li><a href="{E(r.get("link", ""))}" rel="noopener">{E(r["mark"])}</a> <span class="vt">{E(sub)}</span>'
+                f'<br><span class="vwhy">Why: {E("; ".join(r["why"]))}.</span></li>')
+    t = built['rank_test']; pc = lambda a: f'{round(100 * a[0] / a[1])}%'
+    test = (f'<p class="vnote">Does this ranking work? We tested it on the {t["n"]} volumes already searched, hiding each volume&rsquo;s own result. '
+            f'Cipher was in {t["top"][0]} of the top {t["top"][1]} ({pc(t["top"])}), and in {t["rest"][0]} of the other {t["rest"][1]} ({pc(t["rest"])}). '
+            'The rules were written after looking at these same volumes, so this is a rough guide and not a promise.</p>') if t else ''
+    mrows = ''.join(f'<tr><th scope="row">{E(k)}</th><td>found cipher in {m["found"]} of {m["found"] + m["missed"]} volumes that have it</td>'
+                    f'<td>{m["alarm"]} in {m["alarm"] + m["clean"]} volumes with none</td><td>Measured here: each volume was later searched in full</td></tr>'
+                    for k, m in built['misses'].items())
+    mrows += ('<tr><th scope="row">TAMIS v0.1</th><td>missed 3 of 7 known pieces (a few cipher words inside a normal page)</td><td>7 views flagged in about 3,600 (0.2%)</td>'
+              f'<td>Reported by its author (<a href="{REPO}/pull/1173">pull request 1173</a>). Not measured here yet</td></tr>')
+    bench = len(BC.benchmark(built))
     by = {a: collections.Counter(r['status'] for r in d if r['archive'] == a) for a in arch}
     table = ''.join(f'<tr><th scope="row">{html.escape(arch[a][0])}</th>' + ''.join(f'<td>{c[k]:,}</td>' for k, *_ in STATUS) + '</tr>' for a, c in by.items())
     heads = ''.join(f'<th scope="col">{lab}</th>' for _, _, lab, _ in STATUS)
@@ -71,18 +88,30 @@ def build_html(pages):
 <div class="vcards">{cards}</div>
 <p class="vnote"><b>Red does not mean &ldquo;no cipher&rdquo;.</b> It means one search, with one method, found nothing. A few cipher words inside a normal letter are easy to miss. Open &ldquo;Why this color?&rdquo; to see the method, the date and the tool version. A catalogue search never makes a volume red.</p>
 <p>Anyone can search any volume, at any time. There is nothing to reserve.</p>
+<p class="vchips"><button type="button" class="chip" id="vworth" aria-pressed="false">Still worth searching ({worth:,})</button>
+<button type="button" class="chip" id="veasy" aria-pressed="false">Easy start: unread cipher beside solved cipher ({easy})</button></p>
 {again}
 <details class="vtable"><summary>Count by archive</summary><div class="tw"><table><thead><tr><th scope="col">Archive</th>{heads}</tr></thead><tbody>{table}</tbody></table></div></details>
 
+<h2 id="next">Best volumes to search next</h2>
+<p>These 20 volumes are online, are not fully searched, and look most like the volumes where cipher was already found. Anyone can take one.</p>
+<ol class="vnext">{nxt}</ol>
+{test}
+
 <h2 id="list">Volumes</h2>
+<p class="vkey">The bar under a volume is the whole volume, first image on the left. <span class="k k-seen"></span> share of the images a person or an AI model looked at &nbsp; <span class="k k-prog"></span> share a program scored &nbsp; <span class="k k-cp"></span> cipher &nbsp; <span class="k k-fl"></span> flagged, not checked. Click a mark to open that image at the archive. A sample is spread through the volume; the bar shows only how much was seen.</p>
 <div class="vbar"><input type="search" id="vq" placeholder="Search a shelfmark, name or date" aria-label="Search the volumes">
 <select id="va" aria-label="Archive"><option value="">All archives</option>{''.join(f'<option value="{k}">{html.escape(v[0])}</option>' for k, v in arch.items())}</select>
 <button type="button" class="chip" id="vr" hidden>Clear filters</button><span id="vc" aria-live="polite"></span></div>
 <div id="vols"><p>Loading the volumes&hellip;</p></div>
 <noscript><p>This list needs JavaScript. The search records are in <a href="{REPO}/blob/main/sweep_coverage.json">sweep_coverage.json</a>.</p></noscript>
 
+<h2 id="methods">How much does each search method miss?</h2>
+<div class="tw"><table><thead><tr><th scope="col">Method</th><th scope="col">Cipher found</th><th scope="col">False alarms</th><th scope="col">How we know</th></tr></thead><tbody>{mrows}</tbody></table></div>
+<p>These numbers are small, so read them as a first measure. To test a method fairly, run it on the {bench} volumes where the cipher images are already known and compare. <a href="{REPO}/blob/main/research/COVERAGE_SWEEP.md">How to do that, and how to add your own search</a>.</p>
+
 <h2 id="about">About this list</h2>
-<p>This is a trial. It lists volumes that the project has listed, searched or worked on, so it is not a full list of any archive. It comes from the <a href="catalogue.html">catalogue</a>, the write-ups, the project&rsquo;s search notes and <a href="{REPO}/blob/main/sweep_coverage.json">the search records</a>. Some volumes are left out on purpose.</p>
+<p>This is a trial. For Riksarkivet, 18 series (the Diplomatica series and Skrivelser till konungen) are counted against the archive&rsquo;s own list of volumes: each of those series shows how many volumes the archive holds and how many have images online. Everything else, and all of the BnF, lists only volumes the project has listed, searched or worked on. It comes from the <a href="catalogue.html">catalogue</a>, the write-ups, the project&rsquo;s search notes and <a href="{REPO}/blob/main/sweep_coverage.json">the search records</a>. Some volumes are left out on purpose.</p>
 <p>A volume keeps every search made of it. A new search is added beside the old ones. When a find is not in the catalogue yet, the list says only that cipher was found. Found a mistake? <a href="contribute.html">Tell us</a>.</p>
 </main>
 <!-- site:footer -->
@@ -99,17 +128,33 @@ def build_html(pages):
 JS = r'''
 (function(){
 var M=JSON.parse(document.getElementById('vmeta').textContent),S=M.status,box=document.getElementById('vols'),q=document.getElementById('vq'),
- sel=document.getElementById('va'),rst=document.getElementById('vr'),cnt=document.getElementById('vc'),cards=[].slice.call(document.querySelectorAll('.vcard')),D=[],pick='',old=false,vold=document.getElementById('vold'),ORD=Object.keys(S);
+ sel=document.getElementById('va'),rst=document.getElementById('vr'),cnt=document.getElementById('vc'),cards=[].slice.call(document.querySelectorAll('.vcard')),D=[],pick='',old=false,worth=false,easy=false,vold=document.getElementById('vold'),vworth=document.getElementById('vworth'),veasy=document.getElementById('veasy'),ORD=Object.keys(S);
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function link(h,x){var a=el('a','',x);a.href=h;if(/^https?:/.test(h))a.rel='noopener';return a;}
 function tag(r){var s=r.status,t=el('span','vtag s-'+s),m=el('span','vm',S[s][0]);m.setAttribute('aria-hidden','true');t.append(m,s==='red'?redname(r):s==='grey'?cap(M.labels[r.label]):r.label==='found'?S[s][1]:S[s][1]+' · '+M.labels[r.label]);return t;}
 function cap(x){return x.charAt(0).toUpperCase()+x.slice(1);}
 function meth(c){return c.method+(c.version?' v'+c.version:'');}
 function redname(r){var c=(r.checks||[]).filter(function(c){return c.extent==='all';}).pop();return 'Nothing found by '+meth(c);}
-var ST={open:'not read',part:'partly read',read:'read'};
+var ST={open:'not read',part:'partly read',read:'read'},WHY={never:'Never searched',part:'Only partly searched',older:'Searched with an older tool version',disagree:'A full search found nothing, but cipher is reported here'};
+function view(r,p){return r.view?r.view.replace('{n:05}',('0000'+p).slice(-5)).replace('{n}',p):'';}
+function pct(a,b){var x=100*a/b;return (x>0&&x<1?'under 1':Math.round(x))+'%';}
+function facts(r){var n=r.images,f=[],full=(r.checks||[]).some(function(c){return c.extent==='all';});
+ if(full)f.push(n?'All '+n+' images searched':'Whole volume searched');
+ else if(r.seen)f.push(n?r.seen+' of '+n+' images looked at ('+pct(r.seen,n)+')':r.seen+' images looked at');
+ else if((r.checks||[]).length)f.push('Partly searched');else f.push(r.online?'Not searched · images online':'Not searched');
+ if(r.prog&&!full)f.push('a program scored '+(r.prog>=1?'every image':'about '+Math.round(r.prog*100)+'% of the images'));
+ if(r.cp)f.push('cipher on at least '+r.cp.length+' image'+(r.cp.length===1?'':'s'));if(r.fl)f.push(r.fl.length+' flagged, not checked');
+ if(r.easy)f.push('easy start: some cipher here is already solved');return f.join(' · ');}
+function strip(r){var n=r.images;if(!n||!(r.seen||r.prog||r.cp||r.fl))return null;var s=el('div','vstrip');s.setAttribute('role','img');s.setAttribute('aria-label',facts(r));
+ if(r.prog){var p=el('span','vprog');p.style.width=Math.min(100,r.prog*100)+'%';s.append(p);}
+ if(r.seen){var e=el('span','vseen');e.style.width=Math.max(.6,Math.min(100,100*r.seen/n))+'%';s.append(e);}
+ [['cp','cipher'],['fl','flagged']].forEach(function(k){(r[k[0]]||[]).forEach(function(p){var h=view(r,p),t=el(h?'a':'span','vtick t-'+k[0]);if(h){t.href=h;t.rel='noopener';t.setAttribute('aria-label','Image '+p+', '+k[1]);}t.title='Image '+p+': '+k[1];t.style.left=(100*(p-.5)/n)+'%';s.append(t);});});
+ return s;}
+function pages(r,k,lab){var ps=r[k];if(!ps)return null;var x=el('li');x.append(el('b','',lab+': '));ps.slice(0,40).forEach(function(p,i){var h=view(r,p);if(i)x.append(', ');x.append(h?link(h,String(p)):String(p));});if(ps.length>40)x.append(' and '+(ps.length-40)+' more');return x;}
 function row(r){
  var li=el('li','vrow s-'+r.status),h=el('div','vh');h.append(tag(r),r.link?link(r.link,r.mark):el('b','',r.mark));
  var m=[r.title,r.date,r.images?r.images+' images':''].filter(Boolean).join(' · ');if(m)h.append(el('span','vt',m));li.append(h);
+ li.append(el('div','vfacts',facts(r)));var sp=strip(r);if(sp)li.append(sp);
  var n=(r.items||[]).length+(r.checks||[]).length;if(!n)return li;
  var d=el('details'),s=el('summary','','Why this color?');d.append(s);var u=el('ul');
  (r.items||[]).forEach(function(i){var x=el('li');x.append(el('b','',i.v?'Cipher, '+ST[i.s]+': ':'Reported cipher, '+ST[i.s]+': '),i.h?link(i.h,i.t):document.createTextNode(i.t));u.append(x);});
@@ -117,17 +162,19 @@ function row(r){
   x.append(el('b','',(c.result==='none'?'Searched, nothing seen: ':c.result==='flagged'?'Flagged, not checked closely: ':'Searched, cipher seen'+(c.state==='read'?' with its meaning':'')+': ')));
   var f=[meth(c),c.pages||(c.views?(c.extent==='all'?'all ':'part of ')+c.views+' views':''),c.flagged!=null?c.flagged+' flagged':'',c.pieces!=null?c.pieces+' pieces confirmed':'',c.witness?'test volume, chosen because it has no cipher':''].filter(Boolean).join('; ')+'. ';
   x.append(f+(c.note?c.note+' ':'')+(c.limit||'')+' '+c.by+', '+c.date+'. ');if(c.catalogue)x.append(link('solve/'+c.catalogue+'.html','Catalogue '+c.catalogue),' ');if(c.h)x.append(link(c.h,'Notes'));u.append(x);});
+ [pages(r,'cp','Images with cipher (at least)'),pages(r,'fl','Images flagged, not checked')].forEach(function(x){if(x)u.append(x);});
+ if(r.worth){var w=el('li');w.append(el('b','','Still worth searching: '),r.worth.map(function(k){return WHY[k];}).join('; ')+'.');u.append(w);}
  d.append(u);li.append(d);return li;}
 function bar(rs){var b=el('span','vmini');b.setAttribute('aria-hidden','true');ORD.forEach(function(s){var n=rs.filter(function(r){return r.status===s;}).length;if(n){var i=el('i','s-'+s);i.style.flexGrow=n;b.append(i);}});return b;}
-function save(){var p=[];if(pick)p.push('color='+pick);if(sel.value)p.push('archive='+sel.value);if(q.value.trim())p.push('q='+encodeURIComponent(q.value.trim()));
+function save(){var p=[];if(pick)p.push('color='+pick);if(worth)p.push('show=worth');else if(easy)p.push('show=easy');if(sel.value)p.push('archive='+sel.value);if(q.value.trim())p.push('q='+encodeURIComponent(q.value.trim()));
  try{history.replaceState(null,'',p.length?'#'+p.join('&'):location.pathname+location.search);}catch(x){}}
 function load(){var h=location.hash.slice(1);if(h.indexOf('=')<0)return;h.split('&').forEach(function(kv){var i=kv.indexOf('='),k=kv.slice(0,i),v=kv.slice(i+1);try{v=decodeURIComponent(v);}catch(x){}
- if(k==='color'&&S[v])pick=v;if(k==='archive'&&M.archives[v])sel.value=v;if(k==='q')q.value=v;});}
+ if(k==='color'&&S[v])pick=v;if(k==='show'){worth=v==='worth';easy=v==='easy';}if(k==='archive'&&M.archives[v])sel.value=v;if(k==='q')q.value=v;});}
 function txt(r){return r._t||(r._t=[r.mark,r.series,r.title,r.date,M.archives[r.archive].join(' ')].concat((r.items||[]).map(function(i){return i.t;})).join(' ').toLowerCase());}
 function render(){
- var s=q.value.trim().toLowerCase(),base=D.filter(function(r){return (!sel.value||r.archive===sel.value)&&(!s||txt(r).indexOf(s)>=0);}),f=base.filter(function(r){return (!pick||r.status===pick)&&(!old||r.older);});
+ var s=q.value.trim().toLowerCase(),base=D.filter(function(r){return (!sel.value||r.archive===sel.value)&&(!s||txt(r).indexOf(s)>=0);}),f=base.filter(function(r){return (!pick||r.status===pick)&&(!old||r.older)&&(!worth||r.worth)&&(!easy||r.easy);});
  cards.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.s===pick?'true':'false');c.querySelector('b').textContent=base.filter(function(r){return r.status===c.dataset.s;}).length.toLocaleString('en');});
- cnt.textContent=f.length.toLocaleString('en')+' volume'+(f.length===1?'':'s');rst.hidden=!(pick||s||sel.value||old);if(vold)vold.setAttribute('aria-pressed',old?'true':'false');box.textContent='';
+ cnt.textContent=f.length.toLocaleString('en')+' volume'+(f.length===1?'':'s');rst.hidden=!(pick||s||sel.value||old||worth||easy);vworth.setAttribute('aria-pressed',worth?'true':'false');veasy.setAttribute('aria-pressed',easy?'true':'false');if(vold)vold.setAttribute('aria-pressed',old?'true':'false');box.textContent='';
  if(!f.length)box.append(el('p','','No volume matches. Try fewer filters.'));
  Object.keys(M.archives).forEach(function(a){
   var rs=f.filter(function(r){return r.archive===a;});if(!rs.length)return;
@@ -135,14 +182,15 @@ function render(){
   var g={};rs.forEach(function(r){(g[r.series]=g[r.series]||[]).push(r);});
   function known(k){return g[k].filter(function(r){return r.status!=='grey'||r.label==='part';}).length;}
   Object.keys(g).sort(function(x,y){return known(y)-known(x)||g[y].length-g[x].length||(x<y?-1:1);}).forEach(function(k){
-   var d=el('details','vser'),sm=el('summary');sm.append(el('b','',k),el('span','vn',g[k].length+' volume'+(g[k].length===1?'':'s')),bar(g[k]));d.append(sm);
+   var d=el('details','vser'),sm=el('summary');var iv=M.inv[k];sm.append(el('b','',k),el('span','vn',g[k].length+' volume'+(g[k].length===1?'':'s')+' listed'+(iv?' · the archive holds '+iv[0].toLocaleString('en')+', '+iv[1]+' with images online':'')),bar(g[k]));d.append(sm);
    function fill(){if(d.dataset.f)return;d.dataset.f=1;var u=el('ul','vlist');g[k].slice().sort(function(x,y){return ORD.indexOf(x.status)-ORD.indexOf(y.status);}).forEach(function(r){u.append(row(r));});d.append(u);}
    d.addEventListener('toggle',function(){if(d.open)fill();});if(f.length<=40){fill();d.open=true;}sec.append(d);});
   box.append(sec);});
  save();}
 cards.forEach(function(c){c.addEventListener('click',function(){pick=pick===c.dataset.s?'':c.dataset.s;render();});});
 q.addEventListener('input',render);sel.addEventListener('change',render);
-rst.addEventListener('click',function(){pick='';old=false;q.value='';sel.value='';render();});
+vworth.addEventListener('click',function(){worth=!worth;render();});veasy.addEventListener('click',function(){easy=!easy;render();});
+rst.addEventListener('click',function(){pick='';old=false;worth=false;easy=false;q.value='';sel.value='';render();});
 if(vold)vold.addEventListener('click',function(){old=!old;render();});
 fetch('coverage-data.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){D=j;load();render();}).catch(function(){box.textContent='The list could not be loaded. Please reload the page.';});
 })();
