@@ -7211,14 +7211,59 @@
    ],
    "what": "1r.2 signs 5.12 and 6.1. 5.12: red letter is an upright with a round mark at its lower right; against the reader's own letters (ط an upright with a loop to the right, 7 examples; ه a plain ring, 43) it is ط, although the classifier, trained on few ط, says ه 0.43 (no control run on the imbalance). 6.1: the sign has the build of the ي sign of 4.4, 4.14, 6.5; its red is specks only. 6.2 is ه (plain red ring). So the letters either side of the divider at the end of line 5 are بالمط and يه, the letters of بالمطيه; the letters are kept and the divider is left unexplained. The metre is unchanged, one syllable short.",
    "result": "partial"
-   },
-   {
+  },
+  {
    "kind": "verification",
    "technique": [
     "manual reconstruction"
    ],
    "what": "106v.6 sign snippets checked against image 0217 by drawing the viewer's boxes (docs/library/signs.json) and comparing with targets/qaysarani1350/transcription.txt. Lines 3-7: every lettered box is the transcribed sign. Line 1: the box lettered J is the small plain alif above the line (not a cipher sign; un-lettered), and J, K and T before the second divider have no box. Line 2: no box was lettered; seven confident boxes lettered (K M H N K H Z, sign_relabels.json adds), those on the divider and the damaged patch left open, and Y D M at its right end have no box. Sign list: 81 of 89 signs placed under 21 labels (J has none).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2: the reference set of the red reader's letters was cleaned after the user pointed out six wrong cuts: all 1,000 labelled cuts checked by eye on numbered sheets, 67 dropped (two letters in one cut, blobs, wrong letter), classifier retrained. Same held-out pages and test letters: 0.93-0.97 before, 0.94-0.98 after on crisp letters; no clear change on faded ones. Verse 1 control 30 of 40 before, 29 of 40 after. Verse 2 top letters the same at 31 of 37 signs; 6.2 ه firmer (0.59). Hand cut of 5.12 now ه 0.63, ط 0.10, so the classifier does not support ط there; the ط call rests on the form alone and is lowered.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 5.7 (the triangle, end of word 3). Red letter enlarged with red and dark ink separated and set beside the reader's own د (36) and open ه (8): thin hook, heavy foot to the lower left, not curling back, so د. Classifier on hand cuts cannot separate the two (د 0.35 / ه 0.26 and ه 0.40 / د 0.31). د kept, medium to high; ه the only alternative (word 3 جاد, عاد, حاد, or جاه). The metre is not helped: word 3 has three signs with a medial alif and cannot carry the third syllable the scan needs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 5.5 (first sign of word 3). Red letter enlarged and set beside the reader's ح (15), ج (18), خ (7) and ع (41): closed head and figure of a 2, so the ح family and not ع; no dot above, and only a faint speck at the right where his ج has a heavy dot. Classifier on hand cuts ح 0.42-0.48, ع 0.14-0.21, ج 0.08-0.13. Call ح, medium. Word 3 حاد; the verse corpus has حاد بالمطايا once (the camel driver), the only line with any candidate before بالمط. Metre unchanged, one syllable short.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 4.12 (first sign of verse 2). Sign: a tall wavy stroke, used once, no twin. Red: a lumpy diagonal rising from a tick at the lower left, the build of the known red ك of 4.5 on the same page, not of the م of 2.11/2.13 or the س of 3.8. Classifier on hand cuts says س (0.29 alone, 0.72 with the tick) but misses the known س and ك of verse 1. ك kept from the form, low to medium; كتي and ستي are not usable words; a three-syllable first word does not repair the metre.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 4.13. The sign is the ت sign of 6.3 and 4.1 stroke for stroke (stem, loop, base stroke), and is neither the ن sign (2.16, 3.3, 7.5) nor the م sign (2.11, 2.13), so ت by the sign, medium to high. Its red is broken: the two ends of a bowl and one mark above; classifier nothing usable. Correction to the previous step: the tick counted as the foot of the letter over 4.12 lies inside the box of 4.13 and belongs to its bowl, so the ك likeness for 4.12 falls away; 4.12 is open between م and ك. Word 1 [.]تي: متى or فتى. Metre unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {

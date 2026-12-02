@@ -641,3 +641,127 @@ Signs 5.12 and 6.1 examined (2 Dec 2026, later):
   division is open.
 - The metre is unchanged by this: the line is still one syllable short. With words 4 and 6 examined on the page,
   the places left are word 3 ([.]اد), word 7 and the first letter of the line.
+
+## Red reference set cleaned, classifier retrained (2 Dec 2026)
+
+Red reference set cleaned and the classifier retrained (2 Dec 2026, evening; no letter changed):
+- Daniel circled six wrong cuts on the reference sheet of ه ط م و ف د. All 1,000 labelled cuts of `redref.npz` were then
+  checked by eye on numbered sheets (`solve_1r2/redclean_sheets.py`), with 5-fold cross-validation as a pointer
+  (`redclean_cv.py`: 91% of cuts agree with their label, 74 flagged). 67 cuts were dropped
+  (`solve_1r2/redref_removed.json`): 23 with two letters in one cut, 36 blobs or fragments (11 of them from image
+  0113 and 11 from 0199, where the red boxes are bad), 8 that show another letter than their label. 933 are left.
+  The open, د-like ه (5 cuts on 5 pages) is a real form of this reader and was kept.
+- Fair test (`redclean_eval.py`: same held-out pages, same test letters, four folds): trained on the uncleaned set
+  0.966 / 0.945 / 0.965 / 0.930 on clean letters, on the cleaned set 0.981 / 0.948 / 0.970 / 0.944; on artificially
+  faded letters 0.783 / 0.757 / 0.809 / 0.746 against 0.791 / 0.799 / 0.789 / 0.754. A small gain on crisp letters,
+  none that can be told from noise on faded ones.
+- Control on the 40 known red letters of verse 1 (automatic cuts): 30 of 40 uncleaned, 29 of 40 cleaned. (The 33 of
+  40 recorded earlier today was an earlier run; today both sets give 29-30.) With the cleaned set three wrong calls
+  are above 0.5 (2.11 م called ر 0.69, 2.15 ي called ت 0.55, 3.6 ذ called و 0.52), so a probability over 0.5 is
+  not a safe call on this page. The limit is the fading of f. 1r, not the labels of the reference set.
+- Verse 2, automatic cuts, cleaned against uncleaned: the top letter is the same at 31 of 37 signs. Firmer: 6.2 ه
+  0.17 to 0.59; 5.5 ح 0.29 to 0.46; 7.1 ب 0.21 to 0.41; 6.11 م 0.35 (it is read ر by its sign; the hand cut says ر
+  0.76). Changed: 5.7 ه 0.52 (was ه/ذ 0.20; it is read د by its sign, and the hand cut says و 0.31, د 0.15),
+  6.12 و 0.54 (was ف 0.24; read ي), 7.5 ه 0.17 (the ن of ابن; nothing usable). None of these is strong enough,
+  given the control, to change a letter.
+- Hand cuts again: 5.12 upright with round mark ه 0.63, ط 0.10 (before: ه 0.43, ط 0.09); the upright alone ا 0.63,
+  the round mark alone ه 0.67. So the retrained classifier does not support ط; it reads the two parts as ا and ه.
+  The ط call rests only on my comparison of the form with the seven clean ط of this reader (upright with a loop to
+  the right of its foot), and is lowered to low-medium. If the round mark is a ring and the upright is not part of
+  the letter, 5.12 is ه. 6.8 with the mark at its left: ب 0.42, س 0.18 (before ب 0.16-0.36): ب is kept.
+- Verse 2 stays not deciphered.
+
+## Sign 5.7 examined (2 Dec 2026)
+
+Sign 5.7 examined (2 Dec 2026, night): د kept.
+- The sign: a triangle standing on its point, with a blob at its upper left corner and faint grey marks under the
+  point (`solve_1r2/sign_5_7_enlarged.jpg`). It is the only triangle on the page (S24). Verse 1 has no د, so a sign
+  that verse 1 does not use is what a د needs; ه already has a sign (the ring of 3.9 and 6.2).
+- The red letter: one of the best kept on the line. A thin hook at the top and a heavy foot running out to the lower
+  left, open to the left. Set beside this reader's letters (`solve_1r2/sign_5_7_red_vs_dal_he.png`): it is his د
+  (36 clean examples, thin top and heavy foot to the left, e.g. cuts 25, 398, 512, 876). His open ه (8 examples) is
+  near it but its lower end curls back up towards the top, closing the letter; 5.7 does not do that. His و has the
+  weight at the top, the reverse.
+- Classifier (cleaned set, `solve_1r2/red57.py`), hand cut: tight window ه 0.40, د 0.31; wider window د 0.35, ه 0.26.
+  It cannot tell د from the open ه; nothing else is in play. The ه 0.52 of the automatic cut and the و 0.31 of the
+  earlier hand cut came from windows that cut the top of the letter off or took in the neighbour.
+- Call: د, medium to high, on the form. ه is the only alternative.
+- Word 3 is then [.]اد with 5.5 = ح, ج or ع: جاد (430 in the verse corpus, "was generous"), عاد (893), حاد (166).
+  With ه it would be جاه ("rank", 160). After شريف both جاد and جاه make sense.
+- Metre: no help either way. Word 3 is three signs with an alif in the middle between two dividers, so it is long +
+  short or long + long whichever letter ends it; the scan found on freeing word 3 needs three syllables there. So
+  the missing syllable is not to be found by changing a letter of word 3; if it is in word 3, the fault would be a
+  sign missed between the dividers, and none is visible.
+
+## Sign 5.5 examined (2 Dec 2026)
+
+Sign 5.5 examined (2 Dec 2026, night): ح, medium; word 3 حاد.
+- The sign: a slanted zigzag of four strokes with two crossbars, used once (`solve_1r2/sign_5_5_enlarged.jpg`). It
+  is not the ع sign of 4.2. Verse 1 has no ح, ج or خ, so a sign verse 1 does not use is what any of them needs;
+  ع already has a sign.
+- The red letter: well kept. A closed head at the top, a neck down to the left and a heavy base, the figure of a 2.
+  Beside this reader's letters (`solve_1r2/sign_5_5_red_vs_ha_jim_ayn.png`): his ح, ج and خ are all that figure of
+  a 2; his ع (41 examples) has a head open to the right, like a 3 turned round. So 5.5 is of the ح family, not ع.
+  His ج carries a heavy dot at the right of the body in all 18 examples, his خ a dot above in all 7. At 5.5 nothing
+  is above the letter (red signal 50 at most, under the paper's 95th percentile of 68), and at the right there is
+  only a faint speck touching the body (86, 11 pixels; the letter is 255). That is not a dot of the weight he gives ج.
+- Classifier (cleaned set, `solve_1r2/red55.py`), hand cut: ح 0.48, ع 0.21, ج 0.08; with the speck ح 0.44, ع 0.15,
+  ج 0.13; wider ح 0.42. Controls in the same run: 5.6 ا 0.72, 5.7 د 0.35.
+- Call: ح (medium). ج if its dot has faded away; ع unlikely; خ no.
+- Word 3 is then حاد. In the verse corpus حاد ب.. is rarer than جاد ب.. (19 against 152), but the only line where
+  any of the three stands before بالمط.. is "ترنم حاد بالمطايا وسائق" (حادٍ, the driver who urges the camels on
+  with song), and "وثور حاد بالرفاق" is of the same kind. So حاد بالمطيه, "a driver urging the mount on", is an
+  attested turn of phrase, and it goes with تلي البراري. This is support from sense, not a proof, and it leans
+  on 5.12 = ط, which is itself low-medium.
+- Metre: unchanged. حادٍ is two long syllables, the same as the scansion already tried for word 3; the line is still
+  one syllable short.
+
+## Sign 4.12 examined (2 Dec 2026)
+
+Sign 4.12 examined (2 Dec 2026, night): not settled; ك by the form, س by the classifier, no word either way.
+- The sign: a tall, thin, wavy stroke ending in a small hook at the lower left (`solve_1r2/sign_4_12_enlarged.jpg`,
+  `sign_4_12_vs_page_signs.png`). Used once. It is not the س sign of 3.8, the ك sign of 4.5 or the ف sign of 3.10;
+  the nearest on the page is the faint م sign of 2.6 (a thin stem with a hooked foot), but the foot turns the other
+  way. The sign does not decide the letter.
+- The red: three pieces lie over 4.12 and 4.13. Over 4.12 a lumpy diagonal rising to the upper right, with a small
+  tick at its lower left; over 4.13 a heavy slanted blob with small marks above it.
+- Against the known red letters of this same page (`solve_1r2/sign_4_12_red_vs_page_letters.jpg`): the ك of 4.5 is
+  the same build, a foot at the lower left and a lumpy diagonal rising to the upper right, longer than this one.
+  The م of 2.11 and 2.13 is a thick head with a short steep tail, not this. The س of 3.8 is a short flat body with
+  a dot, not this. The ف of 3.10 is a clump. So by form on this page: ك.
+- Classifier (cleaned set, `solve_1r2/red412.py`): diagonal alone س 0.29, ر 0.20, و 0.17, م 0.13; diagonal with the
+  tick س 0.72; the automatic cut س 0.41. But the same classifier misses both letters that matter here on verse 1:
+  the known س of 3.8 (called ل) and the known ك of 4.5 (called ي). So its س is not a safe call, and I keep ك from
+  the form, low to medium. م is the second choice.
+- Word 1 (4.12-4.14, with 4.13 the ت sign and 4.14 the ي sign): كتي is not a word (1 in the verse corpus); ستي is
+  rare (8); متي 1,311 and فتي 1,486 are the words of that shape, and the red does not support م or ف well. If 4.13
+  were م (its red is unclear; its sign is the ت sign of 6.3 and 4.1 by shape) the word would be كمي, "a man in
+  armour", or سمي; if ن, سني. None is fixed, and the first word stays [.]تي.
+- Metre: a three-syllable first word (سنيّ, سميّ, كميّ) was tried in the metre test: no scan. Unchanged.
+- Calibration of the retrained classifier on the automatic cuts of verse 1: 22 right of 25 at 0.5 and over, 6 of 9
+  from 0.3 to 0.5, 1 of 6 under 0.3.
+
+## Sign 4.13 examined (2 Dec 2026)
+
+Sign 4.13 examined (2 Dec 2026, night): ت, by the sign; and a correction to 4.12.
+- The sign: a stem coming down into a loop that turns to the right, with a base stroke running out to the left
+  (`solve_1r2/sign_4_13_enlarged.jpg`, `sign_4_13_vs_t_and_n_signs.png`). Set beside the page's signs it is the sign
+  of 6.3 and 4.1, stroke for stroke; 4.1 is the ت of فاقت in verse 1, and 6.3 has a clear red ت over it (a flat bowl
+  with two dots). It is not the ن sign (2.16, 3.3, 7.5: a w on a stem) and not the م sign (2.11, 2.13: a ring on a
+  stem; 2.6 a stem with a hook). So ن and م, which the red had suggested, are shut out by the sign: each has its
+  own sign on this page and this is not it.
+- The red over it is broken (`sign_4_13_red_vs_page_letters.jpg`): a heavy slanted piece at the left, a small tick
+  at the right, faint traces between them, and a small mark above. It is not the clean two-dot bowl of 4.1 and 6.3,
+  but it is what such a bowl leaves when its middle has gone: the two ends, and one of the dots. The span from the
+  heavy piece to the tick is 42 px, the bowl of 6.3 about 47. Classifier on hand cuts (`solve_1r2/red413.py`):
+  nothing usable (ن 0.32 for the whole, ه 0.23 for the heavy piece alone); in the same run it gets the ت of 4.1
+  (0.63) and of 6.3 (0.31) and misses the known ن of 3.3.
+- Call: ت, medium to high, on the sign.
+- Correction to the note on 4.12 above: the tick lies at x 821, inside the box of 4.13 (784-828), not of 4.12
+  (835-871). It is the right end of the bowl of 4.13, not a foot of the letter over 4.12. The red of 4.12 is then
+  the diagonal alone, and the likeness to the ك of 4.5 (a foot with a diagonal) falls away. Alone, the diagonal is
+  thicker at its upper right end, which is how this reader builds his م (2.11, 2.13: a head with a tail down to the
+  left), though longer and flatter than those; classifier س 0.29, ر 0.20, و 0.17, م 0.13. 4.12 is open again:
+  م or ك, low.
+- Word 1 is [.]تي. The words of that shape are متي (متى, 1,311 in the verse corpus) and فتي (فتى, 1,486); with م
+  for 4.12 it is متى, "when". Both scan short-long, so the metre is as before, one syllable short.

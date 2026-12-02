@@ -67,7 +67,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Nothing found: this repository (catalogue, leads, targets, open pull requests), DECODE basic search, Rosson's cipher-readings, Cryptiana, web search; WAINUT and Jal's Abraham Du Quesne (1873) not checked",
+   "where": "Nothing found: this repository (catalogue, leads, targets, open pull requests), DECODE basic search, Rosson's cipher-readings, Cryptiana, web search; DECODE R4201 (a key, checked 2 Dec 2026) is another code and carries no reading. WAINUT and Jal's Abraham Du Quesne (1873) not checked (Jal's text not downloadable from the session, 2 Dec 2026)",
    "found": "not found",
    "used": false
   },
@@ -83,7 +83,7 @@
    "homophonic solver tried and abandoned (dudout/tools/solve*.py)",
    "lexical-cover scorer (dudout/tools/measure_final.py)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-01",
   "last_date": "2026-12-02",
   "human_role": "Brice Dudout chose the target and set the rules (two blind transcription passes, key built on one portion only, pre-registration timestamped before the single measure on the held-out portion, Daniel Bourdeau's 95 % rule, images kept private), answered the blind sign plate and approved the pull request; AI agents swept the volume, transcribed, built the key, measured, read and wrote up.",
@@ -179,6 +179,30 @@
    ],
    "what": "Known-keys check of DECODE R4201 (Riksarkivet 'Chifferklaver låda II 82', 1657) attempted by the maintainers' agent: de-crypt.org record page and API refused by the session's network policy (proxy 403; WebFetch could not resolve the host); the sok.riksarkivet.se search answers a bot check (403); no copy of the record in the repository. Not compared; the write-up is held until it is.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Known-keys check of DECODE R4201 (Riksarkivet 'Chifferklaver låda II 82', dated 1657 on the folder), from its record page and four page images downloaded with a DECODE login, by Claude (AI agent) for Daniel Bourdeau: a German memorial to the 'Reichs Canzler' signed 'Cyprianus Bullenkopf' (folder: C. von Below) proposing about 25 cover letters, signs and cover names for princes, states and the Hanse towns (Creditor 1-6 = Lübeck ... Wismar). No French, no letter or syllable values, no number above 6; the six numerals shared with Courtin's key all conflict (0 agreements). Different key; it neither confirms nor refutes the post-freeze values or the probable words. Its 1657 date is doubtful (the princes named point before 1632-1636; not checked in the literature).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Jal, Abraham Du Quesne et la marine de son temps (1873), for the plan of 1657 (contamination question): three Internet Archive copies found by metadata search (abrahamduquesne00jalgoog, 01jalgoog, 02jalgoog), but their text could not be downloaded (archive.org download hosts refused by the session's network policy; Gallica and Google Books not reachable). Not checked.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "validation.tsv written (551 units from dudout/decryption.txt with the post-freeze values; 19, 78- and 7\" unread) for docs/_validate.py; the n-gram test could not run: the fr-1600-letters corpus is not cached and archive.org is refused by the network policy. outcome.validation records the pre-registered held-out test (fail) instead.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -236,7 +260,7 @@
    {
     "item": "The key is not validated: the pre-registered held-out test failed (S1 0.814 < 0.85) and the held-out portion is spent",
     "blocker": "no-key-material",
-    "detail": "A fresh test needs another document in the same cipher: the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD 10/300/0/22/300) or the Riksarkivet key 'Chifferklaver låda II 82' (1657, DECODE 4201, not checked); R4201 attempted by the maintainers' agent on 2 Dec 2026: de-crypt.org refused by the session's network policy, sok.riksarkivet.se behind a bot check (403); still to be checked before the write-up"
+    "detail": "A fresh test needs another document in the same cipher, e.g. the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD 10/300/0/22/300, not online to our knowledge). DECODE R4201 (Riksarkivet 'Chifferklaver låda II 82') was checked on 2 Dec 2026: a German cover-name code, a different key."
    }
   ],
   "texts": [
@@ -271,6 +295,11 @@
     "date": "2026-12-02"
    }
   ],
-  "provenance": "contributed"
+  "provenance": "contributed",
+  "validation": {
+   "date": "2026-12-02",
+   "verdict": "fail",
+   "notes": "Pre-registered held-out test on image 070 (102 units; PREREG SHA-256 8b35e501...5758, RFC 3161 stamp 2026-12-02 00:06:39 GMT): S1 0.814 against 0.85; S2 0.407 against the best of 200 permuted controls 0.375 + 0.30 required: not met; underpowered (the key's own training portion gave a margin of only +0.280). Portion spent; key not validated. The n-gram test of docs/_validate.py (validation.tsv) has not run yet: corpus not reachable from the session of 2 Dec 2026. DECODE R4201, the one held key named for this letter, is a different key (2 Dec 2026)."
+  }
  }
 }

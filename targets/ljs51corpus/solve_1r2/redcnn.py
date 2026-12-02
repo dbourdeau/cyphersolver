@@ -4,7 +4,9 @@ import numpy as np, torch, torch.nn as nn, torch.nn.functional as Fn, collection
 O = 'C:/Users/dbour/cypher/output/ljs51/'
 d = np.load(O + 'red_1r/redref.npz', allow_pickle=True); X, meta = d['X'], d['meta']
 NM = {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ة': 'ه', 'ئ': 'ي', 'ؤ': 'و', 'ء': 'ا'}
-ok = [i for i, m in enumerate(meta) if m[4]]
+import os, json
+RM = set() if os.environ.get('REDREF_RAW') else set(sum(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'redref_removed.json'), encoding='utf8'))['removed'].values(), []))
+ok = [i for i, m in enumerate(meta) if m[4] and i not in RM]   # cleaned 2 Dec 2026; REDREF_RAW=1 gives the uncleaned set
 y_l = [NM.get(meta[i][4], meta[i][4]) for i in ok]; cls = sorted(set(y_l)); ci = {c: k for k, c in enumerate(cls)}
 X = X[ok]; y = np.array([ci[c] for c in y_l]); pages = np.array([meta[i][0] for i in ok])
 def aug(x, hard=True):
