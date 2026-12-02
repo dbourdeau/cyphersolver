@@ -1892,7 +1892,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // this as one deep opening, with glazing at the back of the reveals.
   // 6.7 model units is approximately 1.1 m at the registered drawing scale.
   const windowRevealDepth=6.7;
-  const sashLight=new THREE.MeshBasicMaterial({color:0xf4e9d4});
+  const sashLight=new THREE.MeshBasicMaterial({color:0xf4e9d4});sashLight.userData.window=true;   // atmosphere.js: the sun's shafts come through it
   box(sill,sashLight,0,eastWindowMid,-windowRevealDepth,11.28,eastWindowHeight-.03,.10);
   for(const sign of [-1,1]){
     box(sill,marble,sign*5.70,eastWindowMid,-windowRevealDepth/2,.22,eastWindowHeight,windowRevealDepth);
@@ -2000,7 +2000,7 @@ export function furnishLibrary(world, renderer, anisotropy) {
   // The plan shows two windows in the wall opposite the arched cupboards.
   // Their positions are carried into the same survey axes as the mihrab.
   const windowLight=new THREE.MeshBasicMaterial({color:new THREE.Color(4.8,4.65,4.22)});
-  windowLight.color.setRGB(4.8,4.65,4.22);
+  windowLight.color.setRGB(4.8,4.65,4.22);windowLight.userData.window=true;
   for(const surveyX of southWindowCenters){
     const x=south.position.x-surveyX;
     const windowRecess=mount(south,x,-southWindowDepth);

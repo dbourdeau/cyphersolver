@@ -790,7 +790,7 @@ def build_library():
     path = HERE / 'library' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
-    assets = ('book.js', 'frontdoor.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'books/facets.json', 'translations.json', 'tools.js', 'dropdown.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
+    assets = ('book.js', 'frontdoor.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'books/facets.json', 'translations.json', 'tools.js', 'dropdown.js', 'atmosphere.js', 'stage.js', 'props.js', 'sound.js', 'materials.js', 'sultanhasan/scene.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
     files = [path.parent / name for name in assets] + sorted((HERE / 'library' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json', HERE / 'ljs51-signs' / 'shape_of.json']
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
     s = re.sub(r'src="(book|tools|frontdoor|dropdown)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)

@@ -55,6 +55,7 @@
   #dock .dk[aria-pressed="true"] { background:rgba(217,166,90,.24); color:#ffe9c2; }
   #dock .dk svg { width:22px; height:22px; stroke:currentColor; fill:none; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
   #dock .dk[hidden] { display:none; }
+  #soundBtn[aria-pressed="false"] svg .on { opacity:.2; }
   #dock .sep { height:1px; margin:3px 8px; background:var(--line); }
   #dock .kbd { display:none; }
   #moreBtn { display:none !important; }
@@ -204,6 +205,8 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Fly around</span></button>
   <button id="reset" class="dk sec" type="button" title="Reset the camera (0)">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/></svg><span>Reset</span></button>
+  <button id="soundBtn" class="dk sec" type="button" hidden aria-pressed="true" title="The room's sound: its air, what comes in from outside, footsteps, pages (N)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path class="on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Sound</span></button>
   <button id="helpBtn" class="dk sec" type="button" aria-expanded="false" aria-controls="helpSheet" title="How to use the reading room, and its keys (?)">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.6M12 16.6v.1"/></svg><span>Help</span></button>
   <button id="moreBtn" class="dk" type="button" aria-expanded="false" aria-controls="dockMore" title="More">
@@ -224,6 +227,7 @@
     <dt><kbd>V</kbd></dt><dd>Library view / read the book</dd>
     <dt><kbd>E</kbd></dt><dd>English translation (LJS 51)</dd>
     <dt><kbd>0</kbd></dt><dd>Reset the camera</dd>
+    <dt><kbd>N</kbd></dt><dd>Sound on or off</dd>
     <dt><kbd>Home</kbd> <kbd>End</kbd></dt><dd>First and last opening</dd>
     <dt><kbd>?</kbd></dt><dd>The book tools' own keys (Reader, Pages, Search …)</dd>
   </dl>

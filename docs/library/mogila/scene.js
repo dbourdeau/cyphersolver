@@ -68,9 +68,13 @@ export async function furnishMogila(scene, anisotropy, { renderer = null, hd = f
     const bakedMaterial = material => {
       if (!materials.has(material)) {
         if (material.map) material.map.anisotropy = anisotropy;
-        materials.set(material, new THREE.MeshBasicMaterial({
+        const baked = new THREE.MeshBasicMaterial({
           map: material.map, color: material.color, side: THREE.DoubleSide, toneMapped: false,
-        }));
+        });
+        // alpha .5 marks the scan for atmosphere.js, which then leaves its photographed light untouched by tone mapping
+        baked.onBeforeCompile = shader => { shader.fragmentShader = shader.fragmentShader.replace('#include <dithering_fragment>', '#include <dithering_fragment>\n  gl_FragColor.a = .5;'); };
+        baked.customProgramCacheKey = () => 'baked-scan';
+        materials.set(material, baked);
       }
       return materials.get(material);
     };
