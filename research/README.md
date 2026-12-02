@@ -174,6 +174,7 @@ Folder names are historical and are cited by path from `merge.py`, `COVERAGE.md`
 | [`sweep_2026-11-14_russia_ottoman_nordic/`](sweep_2026-11-14_russia_ottoman_nordic/) | 9 |  |
 | [`sweep_2026-11-15_riksarkivet_ericsberg/`](sweep_2026-11-15_riksarkivet_ericsberg/) | 0 | Riksarkivet, Ericsberg volumes, Stedingk E 6706 and E 6618-6621 (15 Nov 2026) |
 | [`dudout_tkua_copenhagen_2026-12/`](dudout_tkua_copenhagen_2026-12/) | 1 | Three Danish cipher files in the Rigsarkivet (TKUA, Copenhagen), 1660-1702: keys rebuilt, three failed held-out measures, no reading claimed (Brice... |
+| [`dudout_tkua_haye_2026-12/`](dudout_tkua_haye_2026-12/) | 0 | Stöcken's despatches from The Hague, 1704-1705 (Rigsarkivet, TKUA): key rebuilt from the period glosses, two failed held-out measures, no reading claimed |
 
 ### Britain and Ireland
 
