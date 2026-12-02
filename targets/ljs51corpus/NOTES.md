@@ -809,6 +809,29 @@ Sign 5.5 examined (2 Dec 2026, night): ح, medium; word 3 حاد.
 - Metre: unchanged. حادٍ is two long syllables, the same as the scansion already tried for word 3; the line is still
   one syllable short.
 
+Sign 4.12 examined (2 Dec 2026, night): not settled; ك by the form, س by the classifier, no word either way.
+- The sign: a tall, thin, wavy stroke ending in a small hook at the lower left (`solve_1r2/sign_4_12_enlarged.jpg`,
+  `sign_4_12_vs_page_signs.png`). Used once. It is not the س sign of 3.8, the ك sign of 4.5 or the ف sign of 3.10;
+  the nearest on the page is the faint م sign of 2.6 (a thin stem with a hooked foot), but the foot turns the other
+  way. The sign does not decide the letter.
+- The red: three pieces lie over 4.12 and 4.13. Over 4.12 a lumpy diagonal rising to the upper right, with a small
+  tick at its lower left; over 4.13 a heavy slanted blob with small marks above it.
+- Against the known red letters of this same page (`solve_1r2/sign_4_12_red_vs_page_letters.jpg`): the ك of 4.5 is
+  the same build, a foot at the lower left and a lumpy diagonal rising to the upper right, longer than this one.
+  The م of 2.11 and 2.13 is a thick head with a short steep tail, not this. The س of 3.8 is a short flat body with
+  a dot, not this. The ف of 3.10 is a clump. So by form on this page: ك.
+- Classifier (cleaned set, `solve_1r2/red412.py`): diagonal alone س 0.29, ر 0.20, و 0.17, م 0.13; diagonal with the
+  tick س 0.72; the automatic cut س 0.41. But the same classifier misses both letters that matter here on verse 1:
+  the known س of 3.8 (called ل) and the known ك of 4.5 (called ي). So its س is not a safe call, and I keep ك from
+  the form, low to medium. م is the second choice.
+- Word 1 (4.12-4.14, with 4.13 the ت sign and 4.14 the ي sign): كتي is not a word (1 in the verse corpus); ستي is
+  rare (8); متي 1,311 and فتي 1,486 are the words of that shape, and the red does not support م or ف well. If 4.13
+  were م (its red is unclear; its sign is the ت sign of 6.3 and 4.1 by shape) the word would be كمي, "a man in
+  armour", or سمي; if ن, سني. None is fixed, and the first word stays [.]تي.
+- Metre: a three-syllable first word (سنيّ, سميّ, كميّ) was tried in the metre test: no scan. Unchanged.
+- Calibration of the retrained classifier on the automatic cuts of verse 1: 22 right of 25 at 0.5 and over, 6 of 9
+  from 0.3 to 0.5, 1 of 6 under 0.3.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to
