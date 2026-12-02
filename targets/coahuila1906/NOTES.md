@@ -92,7 +92,7 @@ insolent; and he reports a band of mule thieves, two of them Kickapoo, heading f
 - [x] siblings: frames 0500-0517 of the roll read (Teller's letter, the memoranda, Root's reply); no other coded telegram of the case on the roll
 - [x] clear-pages: the clear parts of each copy are the translator's English of the same telegram, used as context only; no clear of the coded parts exists on the roll
 - [x] known-keys: no Mexican state or governors' code of 1906 found in this repository or in print (catalogue 758 key_check, Root's reply of 14 Nov 1907)
-- [x] print: the Senate hearings "Affairs of the Mexican Kickapoo Indians" (1907-08), vol. 2 pp. 1006-1008 (archive.org OCR), print the numbers with no decipherment; the index "cipher dispatches" refers to another affair
+- [x] print: the Senate hearings "Affairs of the Mexican Kickapoo Indians" (1907-08), vol. 2 pp. 1006-1008 (archive.org OCR), print the numbers with no decipherment; pp. 1004 and 1024 (exhibits 23, 25, 193) name Roman Galan with Bentley and Ludlow (checked 3 Dec 2026, OCR; HathiTrust behind a bot check); the index "cipher dispatches" refers to another affair
 - [x] key-rebuild: key rebuilt by hand on T36 + T104, extended by the pairing rule of the tens and, after the freeze, y/h/q by sense
 - [x] retry: every unread group re-examined with the extended key in the word-by-word re-reading of 10 Nov 2026; 86, 28, "aomang", "any" and T54 stayed open ("aomang" and "any" read on 2 Dec 2026 from Willy Nilsson's identification, issue #1146); retried again at integration (10 Nov 2026, Daniel's session): 86 sits in an empty place of row C and 28 outside the rows, single occurrences, no reading forms
 
@@ -118,7 +118,7 @@ Senate hearings, vol. II pp. 1004 and 1024; and the NARA copy reads "bought suit
 copies and supplied. Checked here: the groups are as transcribed (`transcription.txt`, T35), the key values are as he says
 (`key.tsv`: 33 a, 30 o, 84 m grade C, 73 a, 98 n, 72 g, 18 n, 11 y after the freeze; r is 35 or 75, neither present), and
 reading the translator's English as a Spanish piece inside a word is the convention T35 already uses (doocum `<in>` to,
-comi `<if>` onado). Not checked here: the Senate exhibits on pp. 1004 and 1024 (archive.org not fetched) and the
+comi `<if>` onado). Not checked here on 2 Dec: the Senate exhibits on pp. 1004 and 1024 (checked 3 Dec, below) and the
 bought/brought variant on the images. No key value, no frozen file and no validation figure changes.
 
 Recount by the target's convention (`reading.md`): "a" is certain (33 by the frozen key); Román (a letter missing), Galán
@@ -129,3 +129,22 @@ restored and 33 as unread; this target's convention counts a supplied letter as 
 the word figure, the one this target and its profile use, stays under the 95% bar (the group figure is now over it). Credit:
 "OpenAI Codex (GPT-6.2 Astra, Ultra), archival comparison and proposed reading. Willy Nilsson (@WillyNilsson), project
 initiator and submission coordinator" (his words). Brice Dudout, whose key and reading this is, is to be told.
+
+**Senate exhibits checked (3 Dec 2026, one AI reader: Claude, AI agent, for Daniel Bourdeau).** HathiTrust
+(`babel.hathitrust.org/cgi/ls`, a full-text search for the volume) answered with a Cloudflare bot check ("Just a moment...",
+HTTP 403), so it was not used; no CAPTCHA was touched. The archive.org copy the issue cites, `affairsmexicank01affagoog`
+(Senate Committee on Indian Affairs, *Affairs of the Mexican Kickapoo Indians*, vol. 2, Google scan), was reached through its
+OCR text (`archive.org/stream/.../affairsmexicank01affagoog_djvu.txt`; the page images on the dn*.archive.org servers were refused
+by the session's proxy), so this is the OCR, not the page image. What it gives (obvious OCR slips such as "Bbown", "Naclmlento" corrected):
+- **p. 1004**, exhibit (23), "C. P. Diaz, June 21, 1906. R. C. Conine, Musquiz: My Indians brought a Nacimiento named Shekithat for
+  Spanish interpreter. Roman Galan is making him trouble for coming without permit from Mexican Government ... A. T. Brown"; exhibit
+  (25), "C. P. Diaz, June 23, 1906. L. A. Guajardo, Musquiz: Think there is arrangements being made to take Indians from camp by
+  Galan and Bentley. Place policeman in camp ... R. C. Conine".
+- **p. 1024**, exhibit (193), "Esperanzas, June 26, 1906. Roman Galan, Musquiz: Advise if Bentley is in jail and charge against him.
+  Edwin Ludlow."
+- **p. 1006**, T35 in print: "... 18 70 brought suit 88 80 18 19 le 11 work 33 30 84 73 98 72 to 33 18 11. Ludlow for removing all
+  the ...": the same groups as `transcription.txt`, and "brought suit" (the NARA copy's "bought suit" was not looked at: the NARA
+  image host did not answer from this session).
+So the issue's citations are right: in the days of T35 (25 June) Roman Galán at Múzquiz is linked with Bentley (planning with him, by
+Conine's telegram) and is Ludlow's correspondent. That supports the identification; it does not prove the reading (the Spanish
+original of T35 is still not known), so Román, Galán and y stay probable and the counts and class do not change.
