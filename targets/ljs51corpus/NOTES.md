@@ -144,8 +144,8 @@ more. The cipher corrects the 20r.8 record: ترميها (not توهمها), ي�
 - 49r.1 (42 signs, new record): answered by the last 12 words of the 49r l.6-7 verses; 'فلم تنحل الا بعد تعب كثير' is its.
 - 12v.8 and 12v.11 LOSE their 13r candidates (13r l.5-8 answer 46v.11+13r.1): now unanswered. Read 1 Dec 2026 from an
   external text (section "12v.8 and 12v.11 read" below).
-- 30v.7 (81 signs, 20 groups): still unanswered after reading ff. 30r-31v and a group-length search over all 1,034
-  passages (best 9/20 lengths wrong). Next: rebuild 30r.4's key and test it here.
+- 30v.7 (81 signs, 20 groups): deciphered 2 Dec 2026 (section "30v.7 deciphered" below). Before that: unanswered after reading
+  ff. 30r-31v and a group-length search over all 1,034 passages (best 9/20 lengths wrong); the 30r.4 key does not read it.
 - 1r.2: plaintext lost (page damage). Superseded 1 Dec 2026: verse 1 of two read from the red gloss and the sign shapes, see "1r.2: verse 1 read" below.
 The published texts apply the two cross-quire joins and assign the riddle on f. 21r to 48r.8. The early master-image
 corrections are listed in `errata.json`. Later by-eye comparisons are recorded under each chain in
@@ -217,9 +217,28 @@ The gutter S1 of l.12 and a faint S13 on l.13 have no box (sign list: 32 of 34 p
 above the line, un-lettered (J, K, T of line 1 have no box); line 2 had no lettered box, seven lettered (sign_relabels.json
 adds). Sign list: 81 of 89 placed. Open: boxes for J, the K T of line 1 and the Y D M of line 2.
 
+## 30v.7 deciphered (2 Dec 2026; `solve_30v/REPORT.md`, `keys_eye/30v.7.json`)
+
+The block that follows "then he wrote to him after that" (30v l.6) opens with the cipherer's own line of l.5 without
+its first word and goes on in rhymed prose on -اف:
+الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها
+("The shaykh is from the middle of Najd, not from its edges; in lewdness versatile and of perfect qualities; he thinks
+entering Hell worth it if he gets hold of the hindquarters, and claims that they ..."). 81 signs = 81 letters, 20
+groups = 20 words, 21 signs for 19 letters, one letter per sign.
+How: the verse-corpus search found no source (50 violations; control 12); blind annealing fixed only ا, ل and the
+rhyme pattern; a dictionary beam search gave الاكناف, كامل الاوصاف, مفنن; الاكناف pointed to the clear line of l.5, whose
+word lengths 5 2 3 3 2 2 7 are groups 1-7. On the 27 Nov labels the line had 2 conflicts in 24, all on S6. Re-read at
+2x, the twelve ayn-like signs under S6, S10, S15 are five shapes (S6 م, S10 د, S15 once, S20 ج, S21 س); a second reader
+grouped the twelve crops blind into the same classes. With them the line fits 24 of 24 and its 15 signs fix 48 of the
+57 signs of groups 8-20; the words fix the other six (ح, ص, ر, ه, and the two signs of ويدعي).
+Outcome method for this cipher: key recovered from adjacent plaintext. Catalogue 3943 is to be taken out with the
+write-up. Not settled: the sentence has no end (page foot; f. 31r is another item); ويدعي rests on two signs that occur
+once (S15 read as a loose S10; ويبغي and ويقضي are the alternatives if S15 is its own letter). Brice Dudout's
+pre-registered 30v.7 result has not been compared with this one.
+
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 30v.7 (catalogue 3943; f. 30v l.7-13, 81 signs) - blocker: too-short; single-use alphabet, no plaintext anywhere in the book (group-length search over all 1,034 passages: closest window differs in 9 of 20 lengths)
+- 30v.7 ending (f. 30v l.13; the block is deciphered, 81 of 81 signs) - blocker: no-key-material; the sentence breaks off after ويدعي انها at the foot of the page and f. 31r begins another item, so the end of the piece is not in the volume as it survives
 - 3v.12 (catalogue 3941; ff. 3v-4r, 42 signs) - blocker: no-key-material; the written verses do not take the signs as a simple substitution (best 25 of 42, chance level), single-use alphabet
 - 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
 - 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet
@@ -232,7 +251,8 @@ adds). Sign list: 81 of 89 placed. Open: boxes for J, the K T of line 1 and the 
 - [x] key-rebuild: 199 tables in keys.tsv, including the taṣḥīfī classes and the tree rule. The sign-alphabet keys come from the compiler's plaintext and await independent confirmation. 21 sign alphabets have 1,291 agreements in 1,296 red-letter comparisons. The test of 3v.12 as a simple substitution gave a chance-level fit.
 - [x] retry (1r.2, 1 Dec 2026): siblings (42v.3 uses the same sign set with another key: 4 of 54 letters agree), known texts (the casebook plaintexts, five Mamluk corpora, 788,143 verses, OpenITI 700-900 AH: not a known text), key rebuild from the red gloss (verse 1 read), then verse 2 retried with that key, shape matching, a dictionary search and a metre search: no line that scans
 - [x] retry: the unanswered chains rechecked on the masters (recheck_unanswered.jsonl, chains_missed.jsonl): 46v.11, 48r.8 and 49r.1 answered, 12v.8/12v.11 lost their candidates
-- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); to run next on 30v.7, 3v.12 and 98v.10
+- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); run on 30v.7 on 2 Dec 2026 (no source; best 50 violations against 12 for the control); still to run on 3v.12 and 98v.10
+- [x] retry (30v.7, 2 Dec 2026): clear-pages again with a shorter window (the clear line of 30v l.5 is groups 1-7), then a re-read of the look-alike signs on the master and the key rebuilt from that line: deciphered (solve_30v/REPORT.md). The same two moves (a clear line that covers only part of the cipher; look-alike signs lumped under one label) are to be tried on 3v.12 and 98v.10, whose written solutions "do not fit"
 
 ## Transcription doubts
 - 105v.6 heading mark - read: unresolved; checked: image, decode. The verse runs left to right. Its signs restore كم قد حللت من الالغاز معجمة at the damaged opening of the clear copy. The isolated pointed mark on the heading line could be a heading device or a prefix before كم. All 129 signs from line 6 onward align with the verse; the heading mark has no established value.

@@ -7338,6 +7338,64 @@
    ],
    "what": "1r.2 search for another copy repeated (web searches for the wording of verse 1 and for the sender with the treatise): nothing. Gotha A 2758 is a different text. No second witness online.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search"
+   ],
+   "what": "30v.7: tolerant isomorph search of the 81 signs (27 Nov transcription) over 31.9 million letters of Arabic verse and Mamluk prose (solve_30v/corpus_search.py), with the 46v.11+13r.1 cipher planted as control. Best position 50 violations, halves 17 and 18; control 12 against 46.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "30v.7: blind annealing of a one-letter-per-sign key under the ar-classical-poetry 5-gram model with the dividers as spaces (solve_30v/anneal.py, 12 restarts). No restart read; the better ones agreed on the signs for alif and lam, on لا, and on three rhyme words of the form الا--ا-.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "30v.7: beam search in which every group must be a word of the corpora (189,463 forms), a group skippable at a penalty (solve_30v/wordbeam.py). Best keys gave الاكناف, كامل الاوصاف, مفنن, وفي, الارداف with three groups that made no word.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "what": "30v.7: الاكناف is the last word of the cipherer's line in clear on the same page (30v l.5). That line without مولانا, الشيخ من وسط نجد لا من الاكناف, has the word lengths of groups 1-7 (5 2 3 3 2 2 7); on the 27 Nov sign labels it fits 22 of 24 letters, the two conflicts both on the sign S6.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "30v.7: the twelve ayn-like signs under the labels S6, S10, S15 re-read on the master at 2x as five shapes (solve_30v/chain_v2.py). A separate agent given only the twelve crops in shuffled order, with no reading, grouped them into the same classes. This re-read was made after the candidate text was known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "technique": [
+    "crib testing",
+    "manual reconstruction"
+   ],
+   "what": "30v.7: on the re-read the clear line takes groups 1-7 with no conflict and gives 15 signs, which fix 48 of the 57 signs of groups 8-20; the words fix six more (solve_30v/verify.py). Reading, 81 of 81 signs: الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها. The sentence breaks off at the foot of the page; ويدعي rests on two signs that occur once.",
+   "result": "worked"
   }
  ],
  "outcome": {

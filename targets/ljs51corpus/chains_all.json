@@ -2765,25 +2765,31 @@ null
 12,
 10
 ],
-"signs_total": 95,
-"dividers_total": 24,
-"word_groups": 25,
+"signs_total": 81,
+"dividers_total": 20,
+"word_groups": 20,
 "signs_corrected_by_eye": 81,
 "dividers_corrected_by_eye": 20,
 "style": "small Arabic-letter-like curls: cup with a ball under it (very frequent), W/M zigzag, ayn, 3, ta, kaf/'<', d-hook, V-bar, sin stroke, a '//' double stroke used as a sign inside lines; dotted stem dividers",
 "red_gloss": false,
 "technique_note": "30v l.6: thumma kataba lahu ba'da dhalika = 'then he (the cipherer Shihab al-Din) wrote to him (al-Ala'i) after that'; nothing more is said about this block",
 "plaintext": {
-"text": "not found",
-"folio_lines": "none: 30v ends with the block (l.13) and a catchword; 31r l.1 starts a new item (واحضر لي هو وامين الدين هذا البيت قد ترجمه انسا[ن]), whose own cipher (31r l.2-5) and plaintext (31r l.7-8) follow",
-"certainty": "low",
-"source": "master"
+"text": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها",
+"folio_lines": "groups 1-7 = 30v l.5 (the clear line, without مولانا); groups 8-20 not in the manuscript, read with the key of groups 1-7 (solve_30v/REPORT.md)",
+"certainty": "high for groups 1-18 and 20; ويدعي (group 19) rests on two signs that occur once",
+"source": "master, and the key"
 },
-"plaintext_letters": 0,
-"plaintext_words": 0,
-"fit_check": "no plaintext to check. Counts: segmenter 95 signs / 24 dividers; by eye 81 signs, 20 dividers (the segmenter splits '//' signs and dotted dividers into two boxes on most lines and counts the dot boxes or strokes as signs). Expected text about 75-80 letters, about 20 words.",
-"answered": "no",
-"notes": "Looked on 30v, 31r and the margins of both: no formula (fa-halaltuhu) and no solution after this block. The small hook at the foot of 30v (lower left) is a catchword, probably for 31r (not a cipher continuation: 31r begins with Arabic). The block may be the second saj' piece announced on 30r l.1-3 (the one for al-Ala'i), left without its solution - not stated."
+"plaintext_letters": 81,
+"plaintext_words": 20,
+"fit_check": "fits: 81 signs = 81 letters, 20 groups = 20 words; one letter per sign (keys_eye/30v.7.json)",
+"answered": "yes (by the project: the manuscript gives no solution for this block)",
+"notes": "Looked on 30v, 31r and the margins of both: no formula (fa-halaltuhu) and no solution after this block. The small hook at the foot of 30v (lower left) is a catchword, probably for 31r (not a cipher continuation: 31r begins with Arabic). The block may be the second saj' piece announced on 30r l.1-3 (the one for al-Ala'i), left without its solution - not stated. Read 2 Dec 2026: the block opens with the clear line of 30v l.5 and goes on in rhymed prose; it breaks off after انها (solve_30v/REPORT.md).",
+"corrections": [
+{
+"note": "answered: key from the clear line on the same page, after the ayn-like signs were re-read as five shapes",
+"source": "solve_30v/REPORT.md (2 Dec 2026)"
+}
+]
 },
 {
 "chain_id": "31r.2",
