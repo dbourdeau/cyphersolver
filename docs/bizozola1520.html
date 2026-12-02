@@ -7,7 +7,7 @@
 <meta name="description" content="A four-page ciphered letter of Ambrogio Bizozola to Maximilian Sforza, the exiled Duke of Milan living in France (BnF Fran&ccedil;ais 3034 ff. 156&ndash;157, DECODE R4224)." data-full="A four-page ciphered letter of Ambrogio Bizozola to Maximilian Sforza, the exiled Duke of Milan living in France (BnF Fran&ccedil;ais 3034 ff. 156&ndash;157, DECODE R4224). George Lasry published its key in 2023 but no decipherment. The key was applied here to a transcription of the four pages, and 97% of the cipher signs give sense. Written at Bologna on the eve of Charles V&rsquo;s entry in November 1529, it reports that the Emperor&rsquo;s council was discussing a partition of the Milanese state.">
 <link rel="stylesheet" href="style.css?v=18cbf6a4">
 <meta name="date" content="2026-09-21">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,7 +60,7 @@
 <div class="parties"><figure class="party recipient"><img src="portrait_maximilian-sforza.jpg" width="192" height="192" decoding="async" alt="Maximilian Sforza" title="Maximilian Sforza: Miniature by G. A. de Predis, Donatus Grammatica. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Maximilian Sforza</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">BnF, Fran&ccedil;ais 3034, ff. 156r&ndash;157v (no. 69 of the volume), DECODE R4224: four pages in cipher, catalogued with no decipherment. George Lasry reconstructed the key in November 2023, and Satoshi Tomokiyo shows it on his cryptiana site, but no text had been published. The letter is on Gallica. Lasry&rsquo;s key was applied here to all four pages, and 97% of the cipher signs give sense; measured on the words of the reading, the letter builds coherent sentences but reads at 93.0%, under the 95% bar. The letter was written at Bologna on the eve of Charles V&rsquo;s entry, 4 November 1529.</p>
-<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: partial (97% of cipher tokens valued, not the word count) &middot; <a href="atlas.html#slug=bizozola1520">On the map</a></p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#lasry">George Lasry</a> (key or decipherment used)</p><!-- /credits -->
 <div class="seal partial" aria-hidden="true"><span>known key</span></div>
@@ -88,7 +88,7 @@
 
 <h2 id="the-reading"><span class="num">02</span> The decipherment</h2>
 <figure class="creveal" data-src="reveal/bizozola1520.json"></figure>
-<p>f. 156r, normalised; square brackets mark stretches not yet secure. In the word-divided reading <code>texts/f156_reading.md</code>, square brackets also mark the eight places where the reading gives a letter the key does not (<em>di[ss]e</em> where the signs give <em>dise</em>, <em>[f]are</em> where they give <em>sare</em>): applied to the letter, Lasry&rsquo;s key with the homophones added here gives 420 of its 432 words, and every other difference is marked (key replay, 1 December 2026).</p>
+<p>f. 156r, normalised; square brackets mark stretches not yet secure. In the word-divided reading <code translate="no">texts/f156_reading.md</code>, square brackets also mark the eight places where the reading gives a letter the key does not (<em>di[ss]e</em> where the signs give <em>dise</em>, <em>[f]are</em> where they give <em>sare</em>): applied to the letter, Lasry&rsquo;s key with the homophones added here gives 420 of its 432 words, and every other difference is marked (key replay, 1 December 2026).</p>
 <blockquote><p>Per le mie ultime di Cremona et far[..] [ꝏ] e de qui [..] intese molte cose de le actione de misere [..] i figli[..], come sono passato li [..] con lo imperatore, et che molte volte si &egrave; misso ogni cosa in rotta. Qua ho saputo per uno omo degno di fede che per questi rumori che il consiglio del imperatore pi&ugrave; volte hanno fatti di grandi discorsi sopra il ducato [..], dicendo che [..] Francesco [..] uno altro [..] di fare molte parte dil stato: al duca [ꝏ] di Savoia, al marchese di Monferrato, al marchese di Mantua, al duca di Ferrara, et Milano al duca Alisandro; in questo ragionamento dise l&rsquo;arciepiscopo di Baro: meglio io seria darlo al duca Maximiliano, che di ragione li viene &hellip;</p>
 <p>(f. 156v, ll. 13&ndash;17) &hellip; domane sar&agrave; l&rsquo;intrata. Non di meno oggi li &egrave; andato incontra tutti li cardinali et ambassatori; quello di Venecia et de Milano hanno parlato [a] Sua Maiest&agrave; coss&igrave; a cavallo.</p>
 <p>(postscript, f. 157v) Sono molti giorni non ho vostre littere; avere il recepto di questa &hellip;</p></blockquote>
@@ -257,6 +257,9 @@ verification (23 Oct 2026). Rules:
 - The stretches listed in `doubtful.txt` are [...]; words the figures give but that do not resolve are [word] (a
   hole); [x] around letters the sense needs and nothing carries.
 - The postscript (249_ps1-2, written on f. 157v beside the text) is placed at the end.
+- [x] (added 1 Dec 2026) also marks letters the reading gives where the key gives other letters or none, or beside a
+  sign the reading leaves out (python docs/_replay.py bizozola1520 lists each against the key; [...], [word] and
+  [?word] are as above). No letter of the reading was changed.
 
 ## Reading
 
@@ -267,17 +270,17 @@ Qua o saputo per uno omo degno degno di fede, che per per questi [roturi], che i
 anno fatti di grandi discorc[i] sopra il ducato di Milano, dicendo che il duca Francesco negociava [...] a uno altro.
 [?Discorendo] disseno de fare molte parte dil stato: al duca di Savoia, al marcheso di Monferrato, al marcheso di
 Mantuda, al duca di Ferrara, et Milano al duca Alisandro. In questo regonamento dise l&#x27;arciapescho [luo] di Baro:
-meglio io seria darlo al duca [?Maximiliano], che di [?ragione] li vene. Uno altro disse: [?credo] certo, se questo si
+meglio io seria darlo al duca [?Maximiliano], che di [?ragione] li vene. Uno altro di[ss]e: [?credo] certo, se questo si
 fasesse, che il duca Francesco hi a [contentrare] che il fratello l&#x27;avesse. Anno altro [?risposto], che meglio sarebe
-[avarne] partita con Franza; et feceno fino al parlare in questa ultima [...] a scritto al papa che pensi fare altro
-duco di Milano che il duca Francesco.
+[avarne] partita con Franza; et feceno fino al parlare in questa ultima [...] a scritto al papa che pensi [f]are altro
+duco di Milano che il duc[a] Francesco.
 
 Cessero questa sera e gionto a la Certosa, che e [ea] uno miglio da questo terra; domane sara l&#x27;intrata. Nondmeno ogi
 li e andato incontra tutti li cardinali et ambassatori, quello di Venecia et de Milano; ano parlato [a] sua maiota
-cossi a cavallo.
+coss[i] a cavallo.
 
-Per Dio gracia una altra volta si e ataca[...] pratica di mi misere Iulio, et se negociara insime con Veniciani. Si
-sepera molto che la cosa de[...] in bene. Io sto qua a aspetara s&#x27;el duca avera a venire qua o no.
+Per Dio gracia u[n]a altra volta si e ataca[...] pratica di mi misere Iulio, et se negociara insime con Veniciani. Si
+sepera molto che la cosa de[...] in bene. Io sto qua a aspetara s&#x27;el duca avera a venire qu[a] o no.
 
 O trovato misere Alesandro Atavante et il Lobino, [qal] sa il spenditore del reverendisimo Triultio. Sin e atanto
 abia vostri [ri] aviso, o so[?] pato per vis de misere [sifione], che con ci ando la cosa di misere Iulio se li dara
@@ -285,9 +288,9 @@ abia vostri [ri] aviso, o so[?] pato per vis de misere [sifione], che con ci and
 in decorse fa fatto per il consiglio de Cessero per o se la mala sorte volesse che la cosa di misere [?Iulio] non
 reassi[o]e in bene, et che vasse in potere dil papa, de elelere altri vogli tenirne qualche preposto con misere
 Iacobo Salviati, che quando la cossa no reuose con misere Iulio, voglia parlare al papa per voi; et che se la cossa
-annesse a rea sire, che li prometta deca mili scuti di intrata l&#x27;anno [...] e ne altro.
+annesse a rea sire, che li prometta deca mili scuti di intrata l&#x27;anno [...] [e] ne altro.
 
-Bologna, quatro del [...] novembre.
+Bologna, q[u]atro del [...] novembre.
 
 Postscript: Sono molti giorni non o vostre litere, avere il recepto di questa [fte].</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/bizozola1520/texts/f156_en.md">f156_en.md</a></p><pre translate="no">&lt;!-- English translation of texts/f156_reading.md (Claude Opus 5.5, 23 Oct 2026), sentence for sentence, with the same holes: [...] unread; [word] a word the figures give that does not resolve (kept untranslated); [?word] partly carried. The last paragraph but one is the least secure in the reading and the translation stays close to its words. --&gt;
@@ -340,13 +343,13 @@ Postscript: For many days I have had no letters from you; [I would like to] have
 <p class="muted">Transcription, key notes and decoder: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bizozola1520">targets/bizozola1520/</a> in the repository.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Ambrogio Bizozola to Maximilian Sforza, Bologna, 4 November 1529”, Cyphersolver, posted 21 September 2026, updated 7 November 2026, repository commit 3847788594, https://cyphersolver.com/bizozola1520.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Ambrogio Bizozola to Maximilian Sforza, Bologna, 4 November 1529”, Cyphersolver, posted 21 September 2026, updated 7 November 2026, repository commit 3847788594, https://cyphersolver.com/bizozola1520.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-bizozola1520,
+<p class="citetext">Daniel Bourdeau, “Ambrogio Bizozola to Maximilian Sforza, Bologna, 4 November 1529”, Cyphersolver, posted 21 September 2026, updated 2 December 2026, repository commit e0f7c73847, https://cyphersolver.com/bizozola1520.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Ambrogio Bizozola to Maximilian Sforza, Bologna, 4 November 1529”, Cyphersolver, posted 21 September 2026, updated 2 December 2026, repository commit e0f7c73847, https://cyphersolver.com/bizozola1520.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-bizozola1520,
   author = {Daniel Bourdeau},
   title = {Ambrogio Bizozola to Maximilian Sforza, Bologna, 4 November 1529},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 21 September 2026, updated 7 November 2026, repository commit 3847788594},
+  note = {posted 21 September 2026, updated 2 December 2026, repository commit e0f7c73847},
   url = {https://cyphersolver.com/bizozola1520.html}
 }">Copy BibTeX</button></p>
 </details>

@@ -50,7 +50,10 @@ def tdir(folder):
 SITE = 'https://dbourdeau.github.io/cyphersolver/'
 SURVEYS = {'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
-TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections'}   # interactive and reference pages, not write-ups
+TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
+# Research notes on a lead, kept out of the write-ups on purpose: Ibn Ezra's 1139 letter stays lead 2885 in
+# research/ibnezra1139, not a catalogue entry or target (owner's decision, 26 Nov 2026). Still term-checked.
+NOTE_PAGES = {'ibnezra1139'}
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
 # profile.json and stay out of the LLM-performance paper data (owner's rule, 23 Sept 2026).
 FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
@@ -787,7 +790,7 @@ def check_slug(slug):
 # the audit
 
 def _html_slugs():
-    return {p.stem for p in HERE.glob('*.html')} - {'index', 'catalogue', 'writeups'} - TOOL_PAGES
+    return {p.stem for p in HERE.glob('*.html')} - {'index', 'catalogue', 'writeups'} - TOOL_PAGES - NOTE_PAGES
 
 def finished_unwritten(pages=None, rows=None, dirs=None, html_slugs=None):
     """(gaps, on_main): targets finished in their notes with no README row and no page, as (folder, why); and those

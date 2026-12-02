@@ -7,7 +7,7 @@
 <meta name="description" content="Jean de Langeac, bishop of Avranches and French ambassador at Venice, to Anne de Montmorency, 14 January 1529 (BnF fr. 3083 no." data-full="Jean de Langeac, bishop of Avranches and French ambassador at Venice, to Anne de Montmorency, 14 January 1529 (BnF fr. 3083 no. 8): eleven cipher lines deciphered with George Lasry's 2023 key 'Avranches' cipher 1', which he recovered and used to decipher the letter at the time without publishing it. Saint-Pol wants leave to quit the army in Lombardy, and the Signoria refuses.">
 <link rel="stylesheet" href="style.css?v=18cbf6a4">
 <meta name="date" content="2026-10-15">
-<meta name="last-modified" content="2026-11-19">
+<meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,7 +60,7 @@
 <div class="parties"><figure class="party recipient"><img src="portrait_anne-de-montmorency.jpg" width="192" height="192" decoding="async" alt="Anne de Montmorency" title="Anne de Montmorency: Portrait by Jean Clouet, c. 1530. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Anne de Montmorency</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">Eleven cipher lines from the French ambassador at Venice, deciphered with George Lasry&rsquo;s 2023 key: Saint-Pol wants leave to quit the army in Lombardy, and the Signoria refuses.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2026-11-19">19 November 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: complete &middot; <a href="atlas.html#slug=langeac1529">On the map</a></p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#lasry">George Lasry</a> (key or decipherment used, unpublished earlier solution) &middot; <a href="contributors.html#tomokiyo">Satoshi Tomokiyo</a> (key or decipherment used)</p><!-- /credits -->
 <div class="seal solved" aria-hidden="true"><span>known key</span></div>
@@ -168,15 +168,19 @@ here refine the table:
 
 ## Reading (cipher in capitals; clear text in lower case)
 
+[x] (added 1 Dec 2026, besides the [CHER], [E], [EN] already supplied) = letters the reading gives where the key
+gives other letters or none (texts/fr3083_no8_cipher_signs.txt decoded label by label), or beside a sign the reading
+leaves out; R[ECHERCHER] widens the old [CHER]. python docs/_replay.py langeac1529 lists each against the key.
+
 [clear] … et pour suyvre la victoire.
 
-MONSEIGNEVR DE SAINCT POL M&#x27;A CONMANDE RECHER[CHER] SON CONGE A CESTE SEIGNEVRIE, CE QV&#x27;ELLE N&#x27;A
-VOLV CONSENTIR, AINS A PROTESTE QVE S&#x27;IL SE DEPARTOIT QVE CE SEROIT LA TOTALLE RVIN[E] DES
-[EN]EMPRINSES. ET ME SEMBLE QV&#x27;IL N&#x27;I A RAISON, VEV L&#x27;EMPRINSE DE MILLAN, LA VENVE DES ESPAIGNOLS
-AVEC ARGĒT POVR ICELLE SECOVRIR, ET LA PRIMEVERE APROCHER. IE CROY QV&#x27;IL NE DEPARTIRA SI LE FAICT
-[3-4 signs unread] sans LE CONSENTEMENT DE TOVS LES CONFEDERES, ET SI APORTEROIT [E + crossed sign] VNG
+MONSEIGNEVR DE SAINCT POL M&#x27;A CONMANDE R[ECHERCHER] SON CONGE A CESTE SEIGNEVRIE, CE QV&#x27;ELLE N&#x27;A
+V[O]LV CONSENTIR, AINS A PROTESTE QVE S&#x27;IL SE DEPARTOIT QVE CE SEROIT LA TOTALLE RVIN[E] DES
+[EN]EMPRI[N]SES. ET ME SEMBLE QV&#x27;IL N&#x27;I A RAISON, VEV L&#x27;EMPRI[N]SE DE MILLAN, LA VENVE DES ESPAIGNOLS
+AVEC ARG[Ē]T POVR ICELLE SECOVRIR, ET LA PRIMEVERE APROCHER. IE CRO[Y] QV&#x27;IL NE DEPARTIRA SI LE FAICT
+[3-4 signs unread] sans LE CONSENTEMENT DE TOV[S] LES CONFEDERES, ET SI APORTEROIT [E + crossed sign] VNG
 PREIVDICE IREPARABLE. [clear] Je luy ay [dict et?] escript AV MIEVLX QV&#x27;IL M&#x27;A ESTE POSSIBLE pour LE
-DIVERTIR DE CESTE OPINION, QVI EST PAR TROP DANGEREVSE.
+DIVERTIR DE CESTE OPINION, QVI EST PAR TROP [D]ANGEREVSE.
 
 [clear] Monseigneur, il vous plaira m&#x27;avoir en vostre bonne grace et souvenance, a laquelle tres humblement
 me recommande. Escript [à Venise] le xiiii^me de janvier.
@@ -254,13 +258,13 @@ Written [at Venice] the 14th of January.</pre></details>
 <p class="muted">The reading, Lasry&rsquo;s and Tomokiyo&rsquo;s tables and the notes are in the repository (<code translate="no">targets/langeac1529/</code>); the Gallica tools are in <code translate="no">targets/gramont1529/</code>. Page images are not committed.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Langeac to Montmorency, Venice, 14 January 1529”, Cyphersolver, posted 15 October 2026, updated 19 November 2026, repository commit 3847788594, https://cyphersolver.com/langeac1529.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Langeac to Montmorency, Venice, 14 January 1529”, Cyphersolver, posted 15 October 2026, updated 19 November 2026, repository commit 3847788594, https://cyphersolver.com/langeac1529.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-langeac1529,
+<p class="citetext">Daniel Bourdeau, “Langeac to Montmorency, Venice, 14 January 1529”, Cyphersolver, posted 15 October 2026, updated 2 December 2026, repository commit e0f7c73847, https://cyphersolver.com/langeac1529.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Langeac to Montmorency, Venice, 14 January 1529”, Cyphersolver, posted 15 October 2026, updated 2 December 2026, repository commit e0f7c73847, https://cyphersolver.com/langeac1529.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-langeac1529,
   author = {Daniel Bourdeau},
   title = {Langeac to Montmorency, Venice, 14 January 1529},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 October 2026, updated 19 November 2026, repository commit 3847788594},
+  note = {posted 15 October 2026, updated 2 December 2026, repository commit e0f7c73847},
   url = {https://cyphersolver.com/langeac1529.html}
 }">Copy BibTeX</button></p>
 </details>
