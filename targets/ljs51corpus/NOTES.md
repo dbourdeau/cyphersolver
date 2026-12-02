@@ -638,6 +638,22 @@ Two further tests on verse 2 (2 Dec 2026, later; no reading):
   The decode supports شريف and ثاير, puts ب beside د at 6.8 (البراري, "the wilds", against الدراري), and separates
   nothing at 4.12, 5.5 or word 7. No change to the proposal; verse 2 stays not deciphered.
 
+Metre search rerun on the current letters (2 Dec 2026, later; no reading):
+- Verse 1 rescanned by hand: first half regular tawil (faulu mafailun faulu mafailun); second half
+  (ذو سوره فاقت علي كل زاير) opens with a long syllable, i.e. tawil with the first short dropped (kharm). So the
+  licence is in the sender's own verse and was allowed in the search.
+- `solve_1r2/metre3.py` with `cfg8.json`: vowelled forms from the verse corpus for each word slot, kept only if the
+  half-line scans as tawil, full or with kharm; half-line break tried after word 3, 4 and 5. With the current letters
+  (.تي / شري. / [جحخع]ا. / بالم..ه // تل. / ال.رار. / ... / ابن / .اير) no break gives a line of real words that
+  both scans and makes sense. Breaks after word 3 and word 4 die outright; the others return only strings such as
+  تَلَّةٍ الدراري عَلَيَّ ابن ..., which are not Arabic sentences.
+- `solve_1r2/metre4.py` (no lexicon, every vowelling of the letter skeleton allowed): the skeleton can be made to scan,
+  so the sign count alone does not rule tawil out. What fails is the set of words proposed.
+- By hand: with word 6 read as ال[.]راري (long final i) no placement in a tawil half-line works, whatever word 7 is
+  (after it four metrical positions remain before ابن, and word 7 has three signs). So if the line is tawil, word 6
+  does not end in a long i, or the words around it are misread. The metre therefore points at words 5 to 7, the
+  stretch with the least red ink left.
+
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
 docs/ljs51-signs/shapes.html groups the 3,986 catalogued signs by shape across the 206 ciphers (CNN trained only to

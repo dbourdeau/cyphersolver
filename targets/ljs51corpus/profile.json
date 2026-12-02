@@ -7153,6 +7153,16 @@
    ],
    "what": "1r.2 verse 2: joint decode from the red-hand classifier's probabilities, the fixed letters, the sign identity 6.12 = 7.1 and corpus word and word-pair counts. It supports شريف and ثاير, ranks متي, حتي, ستي, فتي for word 1 and جاه, جاد, عاد, حاد for word 3 without separating them, and puts البراري beside الدراري for word 6. Nothing new is fixed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test",
+    "contextual inference"
+   ],
+   "what": "1r.2 verse 2: metre search rerun on the current letters, allowing the dropped first short (kharm) that verse 1's own second half shows. Vowelled corpus forms per word slot, half-line break after word 3, 4 or 5: no line of real words scans as tawil and makes sense. A lexicon-free check shows the letter skeleton itself can scan, so the proposed words are what fail; by hand, ال[.]راري with a long final i cannot be placed in a tawil half-line before a three-sign word and ابن ثاير. The metre points at words 5-7.",
+   "result": "failed"
   }
  ],
  "outcome": {
