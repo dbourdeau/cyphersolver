@@ -363,7 +363,8 @@ def build():
     keys = set(EV) | {'riks:' + r for r in UNITS if r.startswith('SE/')} | set(arks)
     keys |= set(INST)
     top = latest_tamis()
-    keys |= {f'bnf:fr:{n}' for n in (15892, 15893, 15895, 15896, 15899, 15901, 15907, 15908, 15909, 15910)}   # Bellièvre, not on Gallica
+    off = {f'bnf:fr:{n}' for n in (15892, 15893, 15895, 15896, 15899, 15901, 15907, 15908, 15909, 15910)}       # Bellièvre, not on Gallica
+    keys |= off
     rows = []
     for k in sorted(keys - WITHHELD, key=natural):
         repo, ref = k.split(':', 1); ev = EV.get(k, [])
@@ -388,12 +389,14 @@ def build():
             if u.get('n'): row['images'] = u['n']
             if u.get('man'): row['view'] = f'https://sok.riksarkivet.se/bildvisning/{u["man"]}_' + '{n:05}'
             if u.get('id') and ref not in OFFLINE: row['online'] = True
+            if ref in OFFLINE: row['offline'] = True
             row['_grp'] = u.get('path') or ref.rsplit('/', 1)[0]
         if k in INST:
             if INST[k].get('link'): row.setdefault('link', INST[k]['link'])
             if INST[k].get('views'): row.setdefault('images', INST[k]['views'])
             if INST[k].get('view_url'): row.setdefault('view', INST[k]['view_url'])
             if row.get('link'): row['online'] = True
+        if k in off and not row.get('online'): row['offline'] = True
         row['status'], row['label'] = status(ev)
         tv = [tuple(map(int, str(e['version']).split('.'))) for e in ev if e.get('method') == 'TAMIS' and e.get('version') and e['extent'] == 'all']
         if row['status'] == 'red' and tv and max(tv) < top: row['older'] = True        # worth sweeping again with the current version

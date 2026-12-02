@@ -15,11 +15,42 @@ STATUS = [('green', '✓', 'Cipher found', 'We or a contributor found cipher her
 LABELS = {'unread': 'some still unread', 'read': 'read', 'found': 'found', 'reported': 'reported', 'flagged': 'flagged', 'none found': 'nothing found', 'part': 'partly checked', 'none': 'not checked'}
 
 
+_BUILT = []
+REQ_NAME = {'bnf': 'Bibliothèque nationale de France', 'riksarkivet': 'Riksarkivet'}      # the same archive in archive_requests.json
+
+
+def built_data():
+    """The coverage rows, built once a run (archives.html uses them too)."""
+    if not _BUILT:
+        sys.path.insert(0, str(HERE.parent / 'tools'))
+        import build_coverage as BC
+        b = BC.build(); bad = BC.problems(b)
+        if bad: raise SystemExit('coverage: ' + '; '.join(bad[:5]))
+        _BUILT.append((BC, b))
+    return _BUILT[0]
+
+
+def home_count(rows, archive=None):
+    """Volumes anyone can search from home: images online, not fully searched."""
+    return sum(bool(r.get('worth') and r.get('online')) for r in rows if archive in (None, r['archive']))
+
+
+def tabs(current):
+    """The two ways to help, shown under the hero of coverage.html and archives.html."""
+    import _archives_page as AR
+    _, b = built_data()
+    live = sum(r['status'] in AR.LIVE for r in AR.load())
+    t = [('coverage', 'coverage.html', 'Search from home', f'{home_count(b["volumes"]):,} volumes are online and not fully searched'),
+         ('archives', 'archives.html', 'Go in person, or order', f'{live:,} pieces only an archive or a library can supply')]
+    return ('<nav class="atabs" aria-label="Two ways to help">'
+            + ''.join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}><b>{a}</b><span>{d}</span></a>' for k, h, a, d in t) + '</nav>')
+
+
 def build_html(pages):
-    sys.path.insert(0, str(HERE.parent / 'tools'))
-    import build_coverage as BC
-    built = BC.build(); bad = BC.problems(built)
-    if bad: raise SystemExit('coverage: ' + '; '.join(bad[:5]))
+    import _archives_page as AR
+    BC, built = built_data()
+    live = collections.Counter(r['archive'] for r in AR.load() if r['status'] in AR.LIVE)
+    req = {a: [live[n], 'archives.html#q=' + n.replace(' ', '%20')] for a, n in REQ_NAME.items() if live[n]}
     d = built['volumes']
     arch = {a: list(v) for a, v in ARCHIVES.items()}
     for r in d:
@@ -27,7 +58,7 @@ def build_html(pages):
     folder = {f: p['slug'] for p in pages for f in p.get('folders') or []}
     out = []
     for r in d:
-        o = {k: r[k] for k in ('id', 'archive', 'series', 'mark', 'status', 'label', 'older', 'title', 'date', 'link', 'images', 'seen', 'prog', 'cp', 'fl', 'worth', 'easy', 'view', 'online') if r.get(k)}
+        o = {k: r[k] for k in ('id', 'archive', 'series', 'mark', 'status', 'label', 'older', 'title', 'date', 'link', 'images', 'seen', 'prog', 'cp', 'fl', 'worth', 'easy', 'view', 'online', 'offline') if r.get(k)}
         its = []
         for i in r.get('items', []):
             href = i.get('href', '')
@@ -42,9 +73,9 @@ def build_html(pages):
     n = collections.Counter(r['status'] for r in d)
     cards = ''.join(f'<button type="button" class="vcard s-{k}" data-s="{k}" aria-pressed="false"><span class="vm" aria-hidden="true">{m}</span>'
                     f'<b>{n[k]:,}</b><span class="vl">{lab}</span><span class="vd">{desc}</span></button>' for k, m, lab, desc in STATUS)
-    meta = json.dumps({'status': {k: [m, lab] for k, m, lab, _ in STATUS}, 'archives': arch, 'labels': LABELS, 'inv': built['inventory']}, ensure_ascii=False)
+    meta = json.dumps({'status': {k: [m, lab] for k, m, lab, _ in STATUS}, 'archives': arch, 'labels': LABELS, 'inv': built['inventory'], 'req': req}, ensure_ascii=False)
     old = sum(bool(r.get('older')) for r in d)
-    worth = sum(bool(r.get('worth')) for r in d); easy = sum(bool(r.get('easy')) for r in d)
+    worth = home_count(d); easy = sum(bool(r.get('easy')) for r in d)
     E = html.escape
     nxt = ''
     for r in BC.next_up(built, 20):
@@ -82,6 +113,7 @@ def build_html(pages):
   <h1>Sweep coverage</h1>
   <p class="sub">Which old volumes contain secret writing? Each volume below has a color. Pick a color, or open a series to look inside.</p>
 </section>
+{tabs('coverage')}
 
 <main class="wrap">
 <h2 id="colors">What the colors mean</h2>
@@ -141,7 +173,7 @@ function pct(a,b){var x=100*a/b;return (x>0&&x<1?'under 1':Math.round(x))+'%';}
 function facts(r){var n=r.images,f=[],full=(r.checks||[]).some(function(c){return c.extent==='all';});
  if(full)f.push(n?'All '+n+' images searched':'Whole volume searched');
  else if(r.seen)f.push(n?r.seen+' of '+n+' images looked at ('+pct(r.seen,n)+')':r.seen+' images looked at');
- else if((r.checks||[]).length)f.push('Partly searched');else f.push(r.online?'Not searched · images online':'Not searched');
+ else if((r.checks||[]).length)f.push('Partly searched');else f.push(r.offline?'Not online: needs a visit or an order':r.online?'Not searched · images online':'Not searched');
  if(r.prog&&!full)f.push('a program scored '+(r.prog>=1?'every image':'about '+Math.round(r.prog*100)+'% of the images'));
  if(r.cp)f.push('cipher on at least '+r.cp.length+' image'+(r.cp.length===1?'':'s'));if(r.fl)f.push(r.fl.length+' flagged, not checked');
  if(r.easy)f.push('easy start: some cipher here is already solved');return f.join(' · ');}
@@ -172,17 +204,18 @@ function load(){var h=location.hash.slice(1);if(h.indexOf('=')<0)return;h.split(
  if(k==='color'&&S[v])pick=v;if(k==='show'){worth=v==='worth';easy=v==='easy';}if(k==='archive'&&M.archives[v])sel.value=v;if(k==='q')q.value=v;});}
 function txt(r){return r._t||(r._t=[r.mark,r.series,r.title,r.date,M.archives[r.archive].join(' ')].concat((r.items||[]).map(function(i){return i.t;})).join(' ').toLowerCase());}
 function render(){
- var s=q.value.trim().toLowerCase(),base=D.filter(function(r){return (!sel.value||r.archive===sel.value)&&(!s||txt(r).indexOf(s)>=0);}),f=base.filter(function(r){return (!pick||r.status===pick)&&(!old||r.older)&&(!worth||r.worth)&&(!easy||r.easy);});
+ var s=q.value.trim().toLowerCase(),base=D.filter(function(r){return (!sel.value||r.archive===sel.value)&&(!s||txt(r).indexOf(s)>=0);}),f=base.filter(function(r){return (!pick||r.status===pick)&&(!old||r.older)&&(!worth||r.worth&&r.online)&&(!easy||r.easy);});
  cards.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.s===pick?'true':'false');c.querySelector('b').textContent=base.filter(function(r){return r.status===c.dataset.s;}).length.toLocaleString('en');});
  cnt.textContent=f.length.toLocaleString('en')+' volume'+(f.length===1?'':'s');rst.hidden=!(pick||s||sel.value||old||worth||easy);vworth.setAttribute('aria-pressed',worth?'true':'false');veasy.setAttribute('aria-pressed',easy?'true':'false');if(vold)vold.setAttribute('aria-pressed',old?'true':'false');box.textContent='';
  if(!f.length)box.append(el('p','','No volume matches. Try fewer filters.'));
  Object.keys(M.archives).forEach(function(a){
   var rs=f.filter(function(r){return r.archive===a;});if(!rs.length)return;
   var sec=el('section'),h=el('h3','',M.archives[a].filter(Boolean).join(', '));sec.append(h);
+  if(M.req[a]){var rp=el('p','vreq',M.req[a][0]+' piece'+(M.req[a][0]===1?'':'s')+' here cannot be had online. ');rp.append(link(M.req[a][1],'Go in person, or order'));sec.append(rp);}
   var g={};rs.forEach(function(r){(g[r.series]=g[r.series]||[]).push(r);});
   function known(k){return g[k].filter(function(r){return r.status!=='grey'||r.label==='part';}).length;}
   Object.keys(g).sort(function(x,y){return known(y)-known(x)||g[y].length-g[x].length||(x<y?-1:1);}).forEach(function(k){
-   var d=el('details','vser'),sm=el('summary');var iv=M.inv[k];sm.append(el('b','',k),el('span','vn',g[k].length+' volume'+(g[k].length===1?'':'s')+' listed'+(iv?' · the archive holds '+iv[0].toLocaleString('en')+', '+iv[1]+' with images online':'')),bar(g[k]));d.append(sm);
+   var d=el('details','vser'),sm=el('summary');var iv=M.inv[k];sm.append(el('b','',k),el('span','vn',g[k].length+' volume'+(g[k].length===1?'':'s')+' listed'+(iv?' · the archive holds '+iv[0].toLocaleString('en')+': '+iv[1]+' with images online, '+(iv[0]-iv[1]).toLocaleString('en')+' need a visit or an order':'')),bar(g[k]));d.append(sm);
    function fill(){if(d.dataset.f)return;d.dataset.f=1;var u=el('ul','vlist');g[k].slice().sort(function(x,y){return ORD.indexOf(x.status)-ORD.indexOf(y.status);}).forEach(function(r){u.append(row(r));});d.append(u);}
    d.addEventListener('toggle',function(){if(d.open)fill();});if(f.length<=40){fill();d.open=true;}sec.append(d);});
   box.append(sec);});

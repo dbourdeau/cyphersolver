@@ -6,7 +6,7 @@
 <title>Sweep coverage — which volumes hold cipher</title>
 <meta name="description" content="A trial list of 3,455 archive volumes: where cipher was found, where a search found nothing, and what nobody has searched.">
 <link rel="stylesheet" href="style.css?v=c498d39b">
-<link rel="stylesheet" href="pg-coverage.css?v=f8190f66">
+<link rel="stylesheet" href="pg-coverage.css?v=3c019a86">
 <meta name="date" content="2026-12-02">
 <meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -36,7 +36,7 @@
     <span class="navlab">Help</span>
     <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
-    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a class="navcat" href="archives.html" aria-current="page">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
@@ -59,13 +59,14 @@
   <h1>Sweep coverage</h1>
   <p class="sub">Which old volumes contain secret writing? Each volume below has a color. Pick a color, or open a series to look inside.</p>
 </section>
+<nav class="atabs" aria-label="Two ways to help"><a href="coverage.html" aria-current="page"><b>Search from home</b><span>3,250 volumes are online and not fully searched</span></a><a href="archives.html"><b>Go in person, or order</b><span>984 pieces only an archive or a library can supply</span></a></nav>
 
 <main class="wrap">
 <h2 id="colors">What the colors mean</h2>
 <div class="vcards"><button type="button" class="vcard s-green" data-s="green" aria-pressed="false"><span class="vm" aria-hidden="true">✓</span><b>182</b><span class="vl">Cipher found</span><span class="vd">We or a contributor found cipher here. The label says if it has been read.</span></button><button type="button" class="vcard s-orange" data-s="orange" aria-pressed="false"><span class="vm" aria-hidden="true">?</span><b>59</b><span class="vl">Possible cipher</span><span class="vd">Reported in a description, or flagged by a search. Not confirmed.</span></button><button type="button" class="vcard s-red" data-s="red" aria-pressed="false"><span class="vm" aria-hidden="true">○</span><b>29</b><span class="vl">Nothing found</span><span class="vd">The whole volume was searched. That search found nothing.</span></button><button type="button" class="vcard s-grey" data-s="grey" aria-pressed="false"><span class="vm" aria-hidden="true">–</span><b>3,185</b><span class="vl">Not fully searched</span><span class="vd">Only partly checked, or not checked at all.</span></button></div>
 <p class="vnote"><b>Red does not mean &ldquo;no cipher&rdquo;.</b> It means one search, with one method, found nothing. A few cipher words inside a normal letter are easy to miss. Open &ldquo;Why this color?&rdquo; to see the method, the date and the tool version. A catalogue search never makes a volume red.</p>
 <p>Anyone can search any volume, at any time. There is nothing to reserve.</p>
-<p class="vchips"><button type="button" class="chip" id="vworth" aria-pressed="false">Still worth searching (3,420)</button>
+<p class="vchips"><button type="button" class="chip" id="vworth" aria-pressed="false">Still worth searching (3,250)</button>
 <button type="button" class="chip" id="veasy" aria-pressed="false">Easy start: unread cipher beside solved cipher (40)</button></p>
 
 <details class="vtable"><summary>Count by archive</summary><div class="tw"><table><thead><tr><th scope="col">Archive</th><th scope="col">Cipher found</th><th scope="col">Possible cipher</th><th scope="col">Nothing found</th><th scope="col">Not fully searched</th></tr></thead><tbody><tr><th scope="row">Bibliothèque nationale de France</th><td>130</td><td>48</td><td>5</td><td>20</td></tr><tr><th scope="row">Riksarkivet</th><td>52</td><td>11</td><td>24</td><td>3,165</td></tr></tbody></table></div></details>
@@ -95,7 +96,7 @@
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script id="vmeta" type="application/json">{"status": {"green": ["✓", "Cipher found"], "orange": ["?", "Possible cipher"], "red": ["○", "Nothing found"], "grey": ["–", "Not fully searched"]}, "archives": {"bnf": ["Bibliothèque nationale de France", "Paris"], "riksarkivet": ["Riksarkivet", "Stockholm"]}, "labels": {"unread": "some still unread", "read": "read", "found": "found", "reported": "reported", "flagged": "flagged", "none found": "nothing found", "part": "partly checked", "none": "not checked"}, "inv": {"Skrivelser till konungen": [296, 73], "Diplomatica Americana": [5, 3], "Diplomatica Anglica": [540, 3], "Diplomatica Brandenburgico-Borussica": [208, 0], "Diplomatica Danica": [578, 2], "Diplomatica Gallica": [548, 9], "Diplomatica Germanica": [1063, 1], "Diplomatica Helvetica": [11, 0], "Diplomatica Hispanica": [64, 0], "Diplomatica Hollandica": [989, 4], "Diplomatica Italica": [65, 6], "Diplomatica Livonica": [81, 0], "Diplomatica Maroccana": [36, 19], "Diplomatica Muscovitica": [643, 16], "Diplomatica Persica": [2, 0], "Diplomatica Polonica": [329, 28], "Diplomatica Portugallica": [32, 0], "Diplomatica Turcica": [148, 69]}}</script>
+<script id="vmeta" type="application/json">{"status": {"green": ["✓", "Cipher found"], "orange": ["?", "Possible cipher"], "red": ["○", "Nothing found"], "grey": ["–", "Not fully searched"]}, "archives": {"bnf": ["Bibliothèque nationale de France", "Paris"], "riksarkivet": ["Riksarkivet", "Stockholm"]}, "labels": {"unread": "some still unread", "read": "read", "found": "found", "reported": "reported", "flagged": "flagged", "none found": "nothing found", "part": "partly checked", "none": "not checked"}, "inv": {"Skrivelser till konungen": [296, 73], "Diplomatica Americana": [5, 3], "Diplomatica Anglica": [540, 3], "Diplomatica Brandenburgico-Borussica": [208, 0], "Diplomatica Danica": [578, 2], "Diplomatica Gallica": [548, 9], "Diplomatica Germanica": [1063, 1], "Diplomatica Helvetica": [11, 0], "Diplomatica Hispanica": [64, 0], "Diplomatica Hollandica": [989, 4], "Diplomatica Italica": [65, 6], "Diplomatica Livonica": [81, 0], "Diplomatica Maroccana": [36, 19], "Diplomatica Muscovitica": [643, 16], "Diplomatica Persica": [2, 0], "Diplomatica Polonica": [329, 28], "Diplomatica Portugallica": [32, 0], "Diplomatica Turcica": [148, 69]}, "req": {"bnf": [25, "archives.html#q=Bibliothèque%20nationale%20de%20France"], "riksarkivet": [10, "archives.html#q=Riksarkivet"]}}</script>
 <script>
 
 (function(){
@@ -113,7 +114,7 @@ function pct(a,b){var x=100*a/b;return (x>0&&x<1?'under 1':Math.round(x))+'%';}
 function facts(r){var n=r.images,f=[],full=(r.checks||[]).some(function(c){return c.extent==='all';});
  if(full)f.push(n?'All '+n+' images searched':'Whole volume searched');
  else if(r.seen)f.push(n?r.seen+' of '+n+' images looked at ('+pct(r.seen,n)+')':r.seen+' images looked at');
- else if((r.checks||[]).length)f.push('Partly searched');else f.push(r.online?'Not searched · images online':'Not searched');
+ else if((r.checks||[]).length)f.push('Partly searched');else f.push(r.offline?'Not online: needs a visit or an order':r.online?'Not searched · images online':'Not searched');
  if(r.prog&&!full)f.push('a program scored '+(r.prog>=1?'every image':'about '+Math.round(r.prog*100)+'% of the images'));
  if(r.cp)f.push('cipher on at least '+r.cp.length+' image'+(r.cp.length===1?'':'s'));if(r.fl)f.push(r.fl.length+' flagged, not checked');
  if(r.easy)f.push('easy start: some cipher here is already solved');return f.join(' · ');}
@@ -144,17 +145,18 @@ function load(){var h=location.hash.slice(1);if(h.indexOf('=')<0)return;h.split(
  if(k==='color'&&S[v])pick=v;if(k==='show'){worth=v==='worth';easy=v==='easy';}if(k==='archive'&&M.archives[v])sel.value=v;if(k==='q')q.value=v;});}
 function txt(r){return r._t||(r._t=[r.mark,r.series,r.title,r.date,M.archives[r.archive].join(' ')].concat((r.items||[]).map(function(i){return i.t;})).join(' ').toLowerCase());}
 function render(){
- var s=q.value.trim().toLowerCase(),base=D.filter(function(r){return (!sel.value||r.archive===sel.value)&&(!s||txt(r).indexOf(s)>=0);}),f=base.filter(function(r){return (!pick||r.status===pick)&&(!old||r.older)&&(!worth||r.worth)&&(!easy||r.easy);});
+ var s=q.value.trim().toLowerCase(),base=D.filter(function(r){return (!sel.value||r.archive===sel.value)&&(!s||txt(r).indexOf(s)>=0);}),f=base.filter(function(r){return (!pick||r.status===pick)&&(!old||r.older)&&(!worth||r.worth&&r.online)&&(!easy||r.easy);});
  cards.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.s===pick?'true':'false');c.querySelector('b').textContent=base.filter(function(r){return r.status===c.dataset.s;}).length.toLocaleString('en');});
  cnt.textContent=f.length.toLocaleString('en')+' volume'+(f.length===1?'':'s');rst.hidden=!(pick||s||sel.value||old||worth||easy);vworth.setAttribute('aria-pressed',worth?'true':'false');veasy.setAttribute('aria-pressed',easy?'true':'false');if(vold)vold.setAttribute('aria-pressed',old?'true':'false');box.textContent='';
  if(!f.length)box.append(el('p','','No volume matches. Try fewer filters.'));
  Object.keys(M.archives).forEach(function(a){
   var rs=f.filter(function(r){return r.archive===a;});if(!rs.length)return;
   var sec=el('section'),h=el('h3','',M.archives[a].filter(Boolean).join(', '));sec.append(h);
+  if(M.req[a]){var rp=el('p','vreq',M.req[a][0]+' piece'+(M.req[a][0]===1?'':'s')+' here cannot be had online. ');rp.append(link(M.req[a][1],'Go in person, or order'));sec.append(rp);}
   var g={};rs.forEach(function(r){(g[r.series]=g[r.series]||[]).push(r);});
   function known(k){return g[k].filter(function(r){return r.status!=='grey'||r.label==='part';}).length;}
   Object.keys(g).sort(function(x,y){return known(y)-known(x)||g[y].length-g[x].length||(x<y?-1:1);}).forEach(function(k){
-   var d=el('details','vser'),sm=el('summary');var iv=M.inv[k];sm.append(el('b','',k),el('span','vn',g[k].length+' volume'+(g[k].length===1?'':'s')+' listed'+(iv?' · the archive holds '+iv[0].toLocaleString('en')+', '+iv[1]+' with images online':'')),bar(g[k]));d.append(sm);
+   var d=el('details','vser'),sm=el('summary');var iv=M.inv[k];sm.append(el('b','',k),el('span','vn',g[k].length+' volume'+(g[k].length===1?'':'s')+' listed'+(iv?' · the archive holds '+iv[0].toLocaleString('en')+': '+iv[1]+' with images online, '+(iv[0]-iv[1]).toLocaleString('en')+' need a visit or an order':'')),bar(g[k]));d.append(sm);
    function fill(){if(d.dataset.f)return;d.dataset.f=1;var u=el('ul','vlist');g[k].slice().sort(function(x,y){return ORD.indexOf(x.status)-ORD.indexOf(y.status);}).forEach(function(r){u.append(row(r));});d.append(u);}
    d.addEventListener('toggle',function(){if(d.open)fill();});if(f.length<=40){fill();d.open=true;}sec.append(d);});
   box.append(sec);});
