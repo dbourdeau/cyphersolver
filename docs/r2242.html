@@ -4,7 +4,7 @@
 <meta name="description" content="DECODE R2242, a four-page letter of 7 May 1795 from Prince Frederick of Orange in London to his brother the Hereditary Prince (KHA, Koning Willem I, XVIII-3), listed with no decryption." data-full="DECODE R2242, a four-page letter of 7 May 1795 from Prince Frederick of Orange in London to his brother the Hereditary Prince (KHA, Koning Willem I, XVIII-3), listed with no decryption. The digit-pair square whose key was recovered from the ciphertext alone for R1892 was found to fit and applied unchanged; about twenty single word signs stay open. The cipher, written in late May or June 1795, reports on the scattered émigré troops, the ratification of the Dutch treaty with France and the envoys De Sitter and Van Grasveld sent to Paris with it; 994 of its 1,037 tokens (95.9%) read as sense under a strict measure, the rest single word signs with no key and two ink blots.">
 <link rel="stylesheet" href="style.css?v=18cbf6a4">
 <meta name="date" content="2026-09-21">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -56,7 +56,7 @@
 <div class="parties"><figure class="party sender"><img src="portrait_prince-frederick-of-orange.jpg" width="192" height="192" decoding="async" alt="Prince Frederick of Orange" title="Prince Frederick of Orange: Portrait miniature, 1795-1810 (Rijksmuseum SK-A-4238). Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Prince Frederick of Orange</figcaption></figure><span class="arrow" aria-hidden="true">&rarr;</span><figure class="party recipient"><img src="portrait_hereditary-prince-william.jpg" width="192" height="192" decoding="async" alt="Hereditary Prince William" title="Hereditary Prince William: Portrait by Joseph Paelinck, 1819. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Hereditary Prince William</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">Koninklijk Huisarchief, The Hague, Koning Willem I, inv. XVIII-3 (DECODE R2242), four pages: a short cipher with clear Dutch under it, a clear letter dated London 7 May 1795, and two pages of cipher. The digits are the same vertical pairs as in R1892, whose key was recovered from the ciphertext alone in this project; the R1892 key was applied to R2242 unchanged. The contemporary clear Dutch under page 1 confirms it; pages 3&ndash;4, written in late May or June 1795, had not been deciphered anywhere and are now deciphered except twenty word signs, each seen once or twice. Their reading builds coherent sentences but reads at 88.0% of its words, under the 95% a complete reading needs.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#extkey" title="read after matching with key from external sources">external key matched</a> &middot; Extent: partial (96% of the cipher coherent by tokens or lines, not the word count)</p><!-- /outcome -->
 <p class="credits">Credits &middot; <a href="contributors.html#lccompany">WAINUT</a> (verification) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used) &middot; <a href="contributors.html#decode">DECODE database</a> (pointer to a source)</p><!-- /credits -->
 <div class="seal partial" aria-hidden="true"><span>key matched</span></div>
@@ -139,9 +139,12 @@ spelling as the figures give it, except *hebt*, where the pairs give *hebf* and 
 has *deezen* where the sign gives *de*, and *is de zaak* before *genoomen*, which has no sign in the cipher and is left
 out.
 
+[x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none: *heb[t]*, where
+the pairs give *hebf* (python docs/_replay.py r2242 lists each difference against the key).
+
 ## Reading
 
-Als de brief geleesen hebt, dan genoomen en gebraaden. Zoo het niet verandert, moeten wy niet in de Zee. Als de
+Als de brief geleesen heb[t], dan genoomen en gebraaden. Zoo het niet verandert, moeten wy niet in de Zee. Als de
 Erfprins iets begeert, zoo zulks maar weet: ben tot zijn dienst, dood of zoo te leeven, is het zelfde.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/r2242/texts/p1_en.md">p1_en.md</a></p><pre translate="no"># R2242 page 1: English
 
@@ -227,6 +230,11 @@ a sign with no value or under an ink blot. No contemporary decipherment of pp. 3
 Dutch under the cipher); the letter is not in Colenbrander&#x27;s *Gedenkstukken*. WAINUT&#x27;s proposals for the open signs
 (`wainut_proposals.md`) are not used. Page 3 runs to *om de ra-*, page 4 begins *-tificatie*.
 
+Plain [x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none, or beside a
+pair the reading leaves out: *[n]og* (the key gives *zelve r nog*), *[de] Sitter* (no sign carries *de* in the
+interlinear line) and *[a]ntwoort* (the pairs give *yntwoort*); python docs/_replay.py r2242 lists each against the
+key. `[?word]` and `[…]` are as above.
+
 ## Reading
 
 De brief braaden. Wat zeid men van onse alliansie met Frankrijk? Geeft dat ook verandering? Men heeft de offeciers
@@ -238,13 +246,13 @@ zijn geheel verstrooyd en zonder hooft.
 dat de benauwtheid de politiken ook […] dat verslappen […] […] er daar men op […] vertrouwen […] als aen o[…], als
 men zig maar niet al te veel openden dat het point der coalitie met alle [?mogelyk]e […] heid behandelt word.
 
-Men heeft de ratificatie van ons met Frankrijk gepubliceert, ofschoon de ratificatie zelve nog niet gekoomen was.
+Men heeft de ratificatie van ons met Frankrijk gepubliceert, ofschoon de ratificatie zelve [n]og niet gekoomen was.
 Het was op […] echte brief uit Parys van onse ministers Meier en Blaauw, en nu zyn nog naar Frankrijk als
-ambassadeurs gesonden de Sitter en van Grasveld om de ratificatie van onse […] t&#x27;oover te brengen.
+ambassadeurs gesonden [de] Sitter en van Grasveld om de ratificatie van onse […] t&#x27;oover te brengen.
 
 Als [?Engeland] maar blyft persisteern om het tegenwoordig gouvernement niet te erkennen, dan zoo zy geen
 Robespierismus durven te introduseeren, daar […] zeer veel dispositie […] is. Myn respect daar het behoort; is het
-geheele geselschap nog daar? […] hier […] omstandig antwoort. Groet myn broer.
+geheele geselschap nog daar? […] hier […] omstandig [a]ntwoort. Groet myn broer.
 
 P.S. Dankaert is ook uitlandig […] […] […] al […] met hen.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/r2242/texts/p3_p4_en.md">p3_p4_en.md</a></p><pre translate="no">&lt;!-- English translation of texts/p3_p4_reading.md (Claude Opus 5.5, 23 Oct 2026), the reading of the project&#x27;s decrypts of pp. 3-4 (decrypt_p3.txt, decrypt_p4.txt; R1892 square key). Same holes: […] = sign with no value or under a blot; [?word] = I-grade word sign. Page 3 runs to &quot;the ra-&quot;, page 4 begins &quot;-tification&quot;. --&gt;
@@ -328,6 +336,11 @@ a sign with no value or under an ink blot. No contemporary decipherment of pp. 3
 Dutch under the cipher); the letter is not in Colenbrander&#x27;s *Gedenkstukken*. WAINUT&#x27;s proposals for the open signs
 (`wainut_proposals.md`) are not used. Page 3 runs to *om de ra-*, page 4 begins *-tificatie*.
 
+Plain [x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none, or beside a
+pair the reading leaves out: *[n]og* (the key gives *zelve r nog*), *[de] Sitter* (no sign carries *de* in the
+interlinear line) and *[a]ntwoort* (the pairs give *yntwoort*); python docs/_replay.py r2242 lists each against the
+key. `[?word]` and `[…]` are as above.
+
 ## Reading
 
 De brief braaden. Wat zeid men van onse alliansie met Frankrijk? Geeft dat ook verandering? Men heeft de offeciers
@@ -339,13 +352,13 @@ zijn geheel verstrooyd en zonder hooft.
 dat de benauwtheid de politiken ook […] dat verslappen […] […] er daar men op […] vertrouwen […] als aen o[…], als
 men zig maar niet al te veel openden dat het point der coalitie met alle [?mogelyk]e […] heid behandelt word.
 
-Men heeft de ratificatie van ons met Frankrijk gepubliceert, ofschoon de ratificatie zelve nog niet gekoomen was.
+Men heeft de ratificatie van ons met Frankrijk gepubliceert, ofschoon de ratificatie zelve [n]og niet gekoomen was.
 Het was op […] echte brief uit Parys van onse ministers Meier en Blaauw, en nu zyn nog naar Frankrijk als
-ambassadeurs gesonden de Sitter en van Grasveld om de ratificatie van onse […] t&#x27;oover te brengen.
+ambassadeurs gesonden [de] Sitter en van Grasveld om de ratificatie van onse […] t&#x27;oover te brengen.
 
 Als [?Engeland] maar blyft persisteern om het tegenwoordig gouvernement niet te erkennen, dan zoo zy geen
 Robespierismus durven te introduseeren, daar […] zeer veel dispositie […] is. Myn respect daar het behoort; is het
-geheele geselschap nog daar? […] hier […] omstandig antwoort. Groet myn broer.
+geheele geselschap nog daar? […] hier […] omstandig [a]ntwoort. Groet myn broer.
 
 P.S. Dankaert is ook uitlandig […] […] […] al […] met hen.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/r2242/texts/p3_p4_en.md">p3_p4_en.md</a></p><pre translate="no">&lt;!-- English translation of texts/p3_p4_reading.md (Claude Opus 5.5, 23 Oct 2026), the reading of the project&#x27;s decrypts of pp. 3-4 (decrypt_p3.txt, decrypt_p4.txt; R1892 square key). Same holes: […] = sign with no value or under a blot; [?word] = I-grade word sign. Page 3 runs to &quot;the ra-&quot;, page 4 begins &quot;-tification&quot;. --&gt;
@@ -384,13 +397,13 @@ P.S. Dankaert is also abroad […] […] […] already […] with them.</pre></d
 <p class="muted">Transcriptions, decrypts and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/r2242">targets/r2242/</a> in the repository.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau and WAINUT, “Prince Frederick of Orange to his brother, London, 7 May 1795”, Cyphersolver, posted 21 September 2026, updated 7 November 2026, repository commit dbf725ec59, https://cyphersolver.com/r2242.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau and WAINUT, “Prince Frederick of Orange to his brother, London, 7 May 1795”, Cyphersolver, posted 21 September 2026, updated 7 November 2026, repository commit dbf725ec59, https://cyphersolver.com/r2242.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-r2242,
+<p class="citetext">Daniel Bourdeau and WAINUT, “Prince Frederick of Orange to his brother, London, 7 May 1795”, Cyphersolver, posted 21 September 2026, updated 2 December 2026, repository commit e0f7c73847, https://cyphersolver.com/r2242.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau and WAINUT, “Prince Frederick of Orange to his brother, London, 7 May 1795”, Cyphersolver, posted 21 September 2026, updated 2 December 2026, repository commit e0f7c73847, https://cyphersolver.com/r2242.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-r2242,
   author = {Daniel Bourdeau and WAINUT},
   title = {Prince Frederick of Orange to his brother, London, 7 May 1795},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 21 September 2026, updated 7 November 2026, repository commit dbf725ec59},
+  note = {posted 21 September 2026, updated 2 December 2026, repository commit e0f7c73847},
   url = {https://cyphersolver.com/r2242.html}
 }">Copy BibTeX</button></p>
 </details>
