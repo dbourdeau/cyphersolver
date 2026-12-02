@@ -74,7 +74,7 @@ with the money and letters; Krumel to come; the lord's envoy will be there; Hein
 ## Remaining gaps
 - Letter 1 r18, first word "3rude" - blocker: too-short; its first sign occurs only here, so the key cannot fix its value ("brude" or "frunde" both fit); retried with the frozen key on 1 Dec 2026.
 - Letter 1 r18 "sen" and r35 "gedin"; letter 2 l. 9 "dame" - blocker: needs-physical-access; the frozen key decodes them, but the letters give no known word ("sin"/"den"? "gedinge"? a name or "dan me"?); the strokes need checking on the original, or by a palaeographer on the photographs, which are private and not in this repository.
-- The 69 words moved from sure to probable on the strict count (37 on the d/b choice alone, 32 where the passes disagree or one stroke was corrected; strict_count.md) - blocker: needs-physical-access; settling them needs a person reading the strokes on the original or the photographs; each reads by sense and none is a hole.
+- The 69 words moved from sure to probable on the strict count (37 on the d/b choice alone, 32 where the passes disagree or one stroke was corrected; strict_count.md) - blocker: not-attempted; each reads by sense and none is a hole. A blind shape plate from the private photographs (L against I for d/b, and the single strokes), as on boissiran1726, ercole1544 and villeneuve1737maurepas, is the open route and could settle many of them (re-blocked from needs-physical-access at the integration of PR #777; decision by Daniel Bourdeau, 2 Dec 2026).
 
 ## Escalation
 - [x] siblings: fol. 1-74 and 109-121 of the file photographed and opened; fol. 112v (clear address to Russebruch and Hucking) and fol. 115 (Wilhelm van Flodorp) used.
@@ -83,3 +83,13 @@ with the money and letters; Krumel to come; the lord's envoy will be there; Hein
 - [x] print: catalogue vetting (3 Nov 2026) and repository search found no edition, regest or decipherment of the two letters; the regional journals remain to be searched.
 - [x] key-rebuild: the substitution is complete from letter 1 (every sign has a value); the open question is the d/b strokes, a transcription question, not a key one.
 - [x] retry: every unread and probable word retried with the frozen key and regraded on 1 Dec 2026 (strict_count.md); [?musten] corrected.
+
+## Integration check (2 Dec 2026, PR #777)
+
+By Claude (AI agent) for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026: merge now, with the d/b words as a recorded gap.
+
+- `strict_count.md` checked against the class and the shares: letter 1 473/545 sure (86.8%), letter 2 76/88 (86.4%), together 549/633 (86.7%), `fraction_read` 0.867, read in part. Letter 1 has 545 words ("ver- / mutes" one word); the 552 of our review of 18 Nov included the seven-word heading line, now out of the reading. The 60 + 9 moved words were not recounted one by one here; the table lists each with both passes and the reason.
+- Our two reading reviews of 18 Nov (535/546 and 85/88, entered by the contributor at our request) are restated in `profile.json` with the strict figures, grade A kept: the sentences still read; the change is in the count, not in the coherence. The transcription is not checked against the photographs, which are private.
+- The 69 words moved to probable are a recorded gap, now `blocker: not-attempted` rather than `needs-physical-access`: the contributor holds the photographs, and a blind d/b shape plate (L against I) is the open route, a natural follow-up.
+- Checked in NOTES: the declared deviation from PREREG section 3 (the decode reads as chancery German, not Ripuarian; the measure was run anyway), `[?musten]`, *Russebruch* from fol. 112v, `outcome.provenance` "contributed", the Landesarchiv NRW paragraph (permission to reproduce asked 1 Dec, answer pending; no image in the repository).
+- Photographer credit (Elke Schwedmann, WGfF Bezirksgruppe Ruhr): to be entered in `outcome.credits` once the contributor confirms she agrees to be named on the site.
