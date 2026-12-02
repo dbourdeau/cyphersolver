@@ -213,6 +213,9 @@ the ten recurring signs cover 35 of the 41 signs and keep one letter each except
 2 Dec 2026, 12v.11 write-up: the viewer's boxes find 14 signs on l.12 and 10 on l.13 (key: 15 and 11), so four
 snippet labels were shifted; relabelled in sign_relabels.json (l.12 k12 S16->S6, k13 S1->S16; l.13 k5 S4->S5, k6 S13->S4).
 The gutter S1 of l.12 and a faint S13 on l.13 have no box (sign list: 32 of 34 placed). Open: boxes for those two.
+2 Dec 2026, 106v.6 snippets checked on image 0217: lines 3-7 right; line 1 box k6 (lettered J) is the small alif
+above the line, un-lettered (J, K, T of line 1 have no box); line 2 had no lettered box, seven lettered (sign_relabels.json
+adds). Sign list: 81 of 89 placed. Open: boxes for J, the K T of line 1 and the Y D M of line 2.
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
