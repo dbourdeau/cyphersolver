@@ -310,6 +310,12 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
   with عاد بالم… in any wording of 4.12-6.2 as counted (only a short-long word in place of عاد scans, and عاد stands
   on a clear red ع ا د): signs are probably also lost at the worn ends of lines 4 and 5, which is why a divider
   follows 5.12 and 6.1-6.2 would be the tail of a word begun there.
+- Conjecture tested and not adopted (1 Dec 2026): ذاك كريم عاد بالمشرفيه / تلك الدراري [..] يا ابن ثاير. It scans in
+  both halves with the dropped first short (solve_1r2/cfg5.json), and the red letters over 4.12-4.14 can be read
+  ذ ا ك. Against it: 4.13 is the sign of 4.1 and 6.3 (ت), not the ا sign; 6.5 has the open-C form of verse 1's ي
+  (2.7), not a form of its own, so تلك needs ي read as ك; بالمشرفيه needs two signs (ر ف) after 5.12, where the page
+  shows a word divider and then clean paper. With the signs as they stand (… عاد بالم[?] | [?]ه | تلي …) neither half
+  scans. Verse 2 stays unread.
 
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
