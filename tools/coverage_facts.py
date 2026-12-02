@@ -68,7 +68,7 @@ def facts(row, ev):
     elif not full: worth.append('part')
     if row.get('older'): worth.append('older')
     if full and all(c['result'] == 'none' for c in ch if c['extent'] == 'all') and (it or any(c['result'] == 'cipher' for c in ch)): worth.append('disagree')
-    if worth: row['worth'] = worth
+    if worth and not row.get('offline'): row['worth'] = worth
     unread = any(e['state'] != 'read' and e['seen'] for e in it) or any(c['result'] == 'cipher' and c.get('state') == 'unread' for c in ch)
     glossed = any(e['state'] == 'read' and e['seen'] for e in it) or any(c['result'] == 'cipher' and c.get('state') == 'read' for c in ch)
     if unread and glossed: row['easy'] = True

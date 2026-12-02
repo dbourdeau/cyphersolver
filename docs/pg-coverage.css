@@ -45,3 +45,9 @@ body.pg-coverage .vnext li{margin:.5rem 0;overflow-wrap:anywhere}
 body.pg-coverage .vwhy,body.pg-coverage .vnext .vt{font-size:var(--fs-xs)}
 body.pg-coverage .vchips{display:flex;flex-wrap:wrap;gap:.5rem}
 @media (max-width:560px){body.pg-coverage .vcards{grid-template-columns:1fr 1fr}body.pg-coverage .vmini{flex-basis:100%}}
+body.pg-coverage .atabs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;max-width:var(--wrap,72rem);margin:1rem auto;padding:0 1rem;font-family:var(--ui)}
+body.pg-coverage .atabs a{display:flex;flex-direction:column;gap:.15rem;padding:.7rem .9rem;border:1px solid var(--rule);border-radius:8px;background:var(--panel2);color:inherit;text-decoration:none}
+body.pg-coverage .atabs a[aria-current]{border-color:var(--gold);box-shadow:inset 0 -3px 0 var(--gold)}
+body.pg-coverage .atabs a span{font-size:var(--fs-xs)}
+@media (max-width:560px){body.pg-coverage .atabs{grid-template-columns:1fr}}
+body.pg-coverage .vreq{font-size:var(--fs-sm);font-family:var(--ui)}
