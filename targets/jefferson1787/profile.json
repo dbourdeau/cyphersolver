@@ -626,7 +626,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-10-26"
+  "last_date": "2026-12-02"
  },
  "solution": [
   {
@@ -736,6 +736,15 @@
    "kind": "verification",
    "what": "Decrypt audit, repair round: each of the 18 texts/*_reading.txt given a header line saying it is Jefferson's decodings and sheets and the editors' text, not the output of key.tsv. The 19 groups that print the editors' word against Jefferson's decoding regraded H to M in six texts/*_decryption.txt files, with a header line in each; no word changed. reading.tsv, the grade counts in this profile (H 1,519, M 216) and the page were not recomputed (H 1,500, M 235 with the regrade). key.tsv not touched. Two page sentences on the key corrected.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor's report (issue #1144, Willy Nilsson with OpenAI Codex, 1 Dec 2026), not checked here: the 33 groups of the coded postscript of TJ to Adams, 28 Sep 1787, from the Adams Papers Early Access record and Ford (1894, 1904), with three variants (13: 581/501, 16: 590/390 unresolved, 24: 1565/1363). Checked against the repository only: read with key.tsv the Adams numbers follow the Jefferson Papers' English (very good ... that this court is ... ran(som) ... them ... their of(fi)cer(s) in the); 18 of 33 are keys in the table; the first digits seen on the blotted press copy agree; 773 = al (1791) fits re-c-al(l). Not checked: the printed numbers (Founders Online, archive.org not reached). Decision by Daniel Bourdeau, 2 Dec 2026: recorded as a contributor's report; not added as a transcription, no count or class change until the outside check.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -791,6 +800,13 @@
     "date": "1954-1982",
     "source": "The Papers of Thomas Jefferson vols. 9-20, via Founders Online",
     "published": true
+   },
+   {
+    "who": "nilsson",
+    "role": "pointer",
+    "note": "issue #1144: the 33 printed numbers of the 28 Sep 1787 postscript (Adams Papers Early Access, Ford 1894 and 1904) with three variants (contributor's report, not checked here; not applied); \"OpenAI Codex (gpt-6.2-astra, Ultra) located and compared the two published numerical texts and checked the cross-letter evidence. Willy Nilsson (@WillyNilsson) initiated and coordinated the work\"",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1144"
    }
   ],
   "gaps": [

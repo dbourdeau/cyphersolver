@@ -99,7 +99,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No decipherment on the forms; CEHM catalogue: 'En clave', no translation. Two web searches (12 Nov 2026: 'León de la Barra August 1913 New York Boaz Long telegram recognition Huerta'; '\"Mundic\" León de la Barra telegrama 1912 clave') found no edition or decipherment of these telegrams; the vetting of 2 Nov 2026 found nothing in DECODE, Tomokiyo or Lasry. Narváez 2019 (SRE book) not read.",
+   "where": "No decipherment on the forms; CEHM catalogue: 'En clave', no translation. Two web searches (12 Nov 2026: 'León de la Barra August 1913 New York Boaz Long telegram recognition Huerta'; '\"Mundic\" León de la Barra telegrama 1912 clave') found no edition or decipherment of these telegrams; the vetting of 2 Nov 2026 found nothing in DECODE, Tomokiyo or Lasry. Narváez 2019 (SRE book) not read. A period key sheet (not a decipherment) was found after the reading, on 1 Dec 2026: CEHM X-1.24.2918.1, sheet 3 (Brice Dudout, PR #1139); it confirms the key.",
    "found": "not found",
    "used": false
   },
@@ -199,6 +199,15 @@
    "kind": "transcription",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061), applied by Claude (AI agent) for him: 207 L2 g1, 8th letter, transcribed b (was o) on Brice Dudout's blind human shape check of 28 Nov 2026; 'embajador' read verbatim. transcription_207.txt (dated header; raw passes kept), decryption_207.txt rebuilt, validation.tsv pair updated, reading_207.md unmarked; scripts/check_marks.py passes. 207: 8 of 10 cipher words (was 7 of 10); both telegrams 19 of 22 = 0.864 (was 0.818); class read in part unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Archival key sheet found after the solve by Brice Dudout (PR #1139): CEHM X-1.24.2918.1, sheet 3 (headed for Ing. Ignacio L. de la Barra), transcribed in dudout/key_sheet3.tsv and applied mechanically. Reproduced on 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau with its own script: the sheet has a key.tsv value for each of the 21 cipher letters; 150 of 150 letters agree within the published alternatives (at 'necesario' the sheet gives w, the telegram's u is an encipherer's slip); n = t|u explained (plain u enciphered as ñ, sent as n). Reading, count (19 of 22) and class unchanged; an archival confirmation, not a held-out test. Decision by Daniel Bourdeau, 2 Dec 2026: integrate the PR with this record.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -251,7 +260,8 @@
    "independent verification",
    "matched control",
    "historical consistency",
-   "statistical test"
+   "statistical test",
+   "key confirms"
   ],
   "provenance": "contributed",
   "credits": [
@@ -273,6 +283,13 @@
     "role": "verification",
     "note": "one independent AI language-model agent, blind from the scans: sign check, scripts re-run, reading read as sentences against the translation; no human palaeographer",
     "date": "2026-11-12"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "found the period key sheet CEHM X-1.24.2918.1 (sheet 3) and applied it: 150 of 150 letters within the published alternatives",
+    "date": "2026-12-01",
+    "source": "PR #1139"
    }
   ],
   "texts": [

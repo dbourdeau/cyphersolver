@@ -6,6 +6,11 @@ Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582, 568 images
 WAINUT. Scope was deliberately narrow: four images with interlinear French (255, 256, 257, 260) and one bare cipher
 postscript (263), out of a volume with well over a hundred pages of numbers.
 
+Two later additions (Prabal Gupta, issue #924 and PR #1142; see the addenda at the end): the 11 unglossed Swedish pages
+114R-120R (Relation No. 5) duplicate the glossed "Douppelt" Relation No. 6 on images 029R-035R of the same volume; and
+six of the values below are corrected from the Swedish glosses, applied to the 255-260 reading as a dated addendum of
+2 Dec 2026 (`addendum_2026-12-02/`), WAINUT's files unchanged.
+
 ## Outcome
 
 | Document | Images | Cipher words | Status |
@@ -199,3 +204,34 @@ All new files live under `prabal_addendum/`; WAINUT's `key.tsv`, transcriptions,
 5. **No pre-bare-page freeze claimed:** In `prabal-rje/branicki-1757`, `hopken-1739/key.tsv` (`SHA-256 0ecff0eef88e9f0cd09dc57a7298f1f4d0a46c1844776434d18e29a8412e0395`) and `transcription.txt` were committed together in commit `b647718bcd3a8b373ccdddecad6a2e6afee02811` (`2026-11-23 22:19:06 -0500` / `2026-11-24 03:19:06 UTC`). No earlier timestamped Tier-1 freeze exists, so zero leakage is not claimed.
 6. **Duplicate-despatch discovery, printed-edition search, and ledger status:** Checking the surrounding openings of `R0003582` established that **all 11 unglossed pages (`p114R` to `p118R`, `p120L` to `p120R`, plus `p119L` to `p119R`) duplicate the interlinearly glossed copy (`Douppelt`, Relation No. 6, received 25 June 1739) bound earlier in the same volume at `p029R` to `p035R`**. The unglossed copy (`p087R` to `p141R`, marked `N:o 5.`, received 28 Sept. 1739, stamped *Från Dublettsamlingen 1907*) is the later-arriving first fair copy (*Första utskriften*) of the same 1/12 April 1739 relation; its November-December dates belong to **1738**, not 1739. Because the 23 Nov decode had not opened `p029` to `p033` or `p035`, the glossed twin provides an independent chancery audit (summarized in `prabal_addendum/check.md`, resolving all 6 open tokens and correcting `1173` from `ra` to `ny` in *nyttan*). Five English and Swedish web searches on 24 Nov 2026 found no printed edition of Relation No. 5/6. The 11 pages are filed in `profile.json` as `decoded, not read` (`documents[].read = "not read"`) pending maintainer review, leaving `outcome.class` (`read in part`) and WAINUT's credits unchanged.
 
+## Addendum: Prabal Gupta's value corrections applied to images 255-260 (2 Dec 2026)
+
+Decision by Daniel Bourdeau, 2 Dec 2026 (review of PR #1142, merged 2 Dec 2026). The six corrections of
+`prabal_addendum/check.md` are applied to WAINUT's reading in `addendum_2026-12-02/`, made by
+`addendum_2026-12-02/rebuild.py`: it writes `key_corrected.tsv` (WAINUT's `key.tsv` with the corrections), then runs
+WAINUT's own `decode.py`, `make_reading.py` and `check_marks.py`, unchanged, on a temporary copy of the inputs with that
+key, and copies back the decryptions, the readings and `counts.txt`. WAINUT's `key.tsv`, decryptions, readings and the
+frozen held-out key (`FROZEN.sha256`) are not changed; the held-out result (111 of 164 groups, frozen key) is unaffected.
+
+| Group | WAINUT (3 Nov) | Corrected | Effect on 255-260 |
+|---|---|---|---|
+| 1462 | rince (confirmed 2/3) | nce, with 1143 = pri (which the 1462 correction implies; WAINUT's own 261 r09 *surprise*) | 256 r29 *Puissances* and 256 r15 *instances* now follow the key; 260 h08/h10 *Prince* unchanged (pri-nce) |
+| 1021 | fensive (hand-set) | f | 260 h04 *def:* now follows the key; 257 r38 *defensive*: the gloss writes out the abbreviation, so "ensive" is now marked as resting on the gloss |
+| 1601 | s (confirmed 2/2) | stra | both French places depart and are marked: 255 r06 *tems*, 260 h11 *pas* (already "1601?"); 256 r16 *Turcs* (X run) too. Prabal Gupta reads them as 1501 misread (5/6); not checked on the images here |
+| 1624 | ble (confirmed 2/2) | ku | both places depart and are marked: 255 r07 *honorable*, 256 r32 *redoutable* ("1624?"). Read by Prabal Gupta as 1524 = ble misread; not checked on the images here |
+| 1529 | [B] (speaker tag) | b | the margin tag "B 1529" is the code for the letter B; not in the runs, no count change |
+| 1173 | (not in the key) | ny | does not occur in 255-260 |
+
+Recount (check_marks.py, "OK: no unmarked departure"), 316 glossed words as before:
+
+| | confirmed key values | single/mixed | gloss alone |
+|---|---|---|---|
+| WAINUT, 3 Nov 2026 | 186 (58.9%) | 49 (15.5%) | 81 (25.6%) |
+| with the corrections, 2 Dec 2026 | 183 (57.9%) | 47 (14.9%) | 86 (27.2%) |
+
+Per document: 255-257 dialogue 140 / 39 / 55 of 234 (was 143 / 41 / 50); 257 "N 2" 5 / 2 / 7 of 14 (unchanged); 260
+38 / 6 / 24 of 68 (unchanged: *def:* gains, *pas* loses). The share from the key falls slightly because 1601 and 1624
+lose their French places; if the four places are 1501 and 1524 misread, as Prabal Gupta proposes, the transcription
+changes there, not the key, and those words return to the key count. That needs a look at the images (255 r06, 255 r07,
+256 r32, 260 h11), not done here. Class unchanged (read in part, through the gloss); the 263 postscript decodes `1021=f`
+in place of `fensive` and stays decoded, not read. Credit: Prabal Gupta, key corrected (issue #924, PR #1142).

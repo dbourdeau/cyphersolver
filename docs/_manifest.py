@@ -134,6 +134,11 @@ PAGES = [
          quote='&ldquo;tunc michi scripsit literas lusorias et ridicolas&rdquo;',
          rights='&Ouml;sterreichisches Staatsarchiv, HHStA StAbt T&uuml;rkei I 7-2-18; no image reproduced'),
     dict(slug='sfondrati1583', label='Terranova to Paolo Sfondrati', year='1583', y=1583, place='Milan', st='partial', stt='read in part', title='What Milan told its ambassador in Savoy (1583)', blurb='The governor of Milan sent Paolo Sfondrati news and instructions about Turin, Asti and negotiations involving French noblemen. An October companion letter tests how far the cipher key travels.', quote='1,400 of 1,964 cipher words', rights='Text edition. See the archival references in the sources.'),
+    dict(slug='heinsberg1469', label='Heinsberg letters 1469', year='1469', y=1469.5, place='Heinsberg lordship &rarr; Johann von Russebruch', st='partial', stt='key from the ciphertext, partial',
+         title='Two cipher letters of the lordship of Heinsberg to Johann von Russebruch, 1469',
+         blurb='Two letters in a sign alphabet, filed with the Heinsberg papers of 1469 at the Landesarchiv NRW (AA 0582 B 2, fol. 120&ndash;121) and summarised by the archivist only as &ldquo;two ciphered letters&rdquo;. Brice Dudout, with AI agents, recovered the substitution from the first letter, froze it and tested it on the second (partial: 0.580 against 0.073 for permuted keys). Both letters read as German sentences: the lord&rsquo;s debt to Krumel, Electors&rsquo; gulden and a meeting at Aachen. On the strict count 549 of 633 words are sure (86.7%); most of the 69 words moved to probable turn on the d and b strokes; 4 words are unresolved. Contributed by Brice Dudout.',
+         quote='&ldquo;zu Ache sin mit dem gelde und aller gereitschaft&rdquo;',
+         rights='Transcription, key and reading: Brice Dudout with Claude; the photographs are not reproduced'),
     dict(slug='binasco1592', label='Binasco to Philip II 1592', year='1592', y=1592.48, place='Genoa &rarr; Philip II', st='partial', stt='key from sibling decipherments, partial',
          title='Pedro de Mendoza, conde de Binasco, to Philip II, Genoa, 25 June 1592',
          blurb='A partly ciphered letter of Philip II&rsquo;s man at Genoa with no decipherment filed with it (AGS EST,LEG,1424,43). Claude, for Brice Dudout, learnt the key, a numeric syllabary in rows of five with a letter nomenclator, from sibling letters in the same hand and their decipherments of the time, and decoded it in part, 342 of 399 cipher tokens sure: a Corsican privateer recruiting for Provence, Montmorency at Villeneuve, Genoa fortifying Savona and La Spezia. The key stayed below the bar on its held-out tests (the contributor&rsquo;s record).',
@@ -676,9 +681,9 @@ PAGES = [
          quote='&ldquo;consiste en la creance du porteur et lesdicts articles&rdquo;',
          rights='Manuscript rights: Biblioth&egrave;que nationale de France'),
     dict(slug='este1585', label='Cardinal d&rsquo;Este 1584&ndash;85', year='1584&ndash;1585', y=1585.0, place='Rome &rarr; the French court', st='partial', stt='known key, in part',
-         title='Five cipher passages in Cardinal d&rsquo;Este&rsquo;s cipher, Rome 1584&ndash;85',
-         blurb='Four passages of BnF Cinq Cents de Colbert 338 (pp. 513, 517&ndash;518 and 523) and one page of BnF fr. 16041 (f. 271), in the cipher of Cardinal Luigi d&rsquo;Este, protector of France at Rome. Brice Dudout transcribed them and deciphered them with Satoshi Tomokiyo&rsquo;s published d&rsquo;Este table, adjusted on pages of the same volume: sure words 146 of 200 on p. 523 (73.0%), 203 of 231 on p. 517 and 87 of 108 on p. 518 (one letter), 39 of 47 on p. 513, 136 of 160 on f. 271. A request for the title of king refused by the pope; Spanish letters urging war on Henri III for the marshal de Montmorency; Spanish schemes for the next conclave; the pope&rsquo;s health. A clear copy of the time of the letter pp. 517&ndash;518 stands on p. 515; it has not yet been compared word by word.',
-         quote='&ldquo;l&rsquo;empereur seul lui donna tel tiltre de sa plaine aucthorit&eacute; sans en rien communiquer ausdicts electeurs&rdquo; &middot; 88.5% measured',
+         title='Seven cipher passages in Cardinal d&rsquo;Este&rsquo;s cipher, Rome 1584&ndash;85',
+         blurb='Four passages of BnF Cinq Cents de Colbert 338 (pp. 513, 517&ndash;518 and 523) and three pages of BnF fr. 16041 (ff. 271, 272 r and 272 v), in the cipher of Cardinal Luigi d&rsquo;Este, protector of France at Rome. Brice Dudout transcribed them and deciphered them with Satoshi Tomokiyo&rsquo;s published d&rsquo;Este table, adjusted on pages of the same volume: sure words 146 of 200 on p. 523 (73.0%), 203 of 231 on p. 517 and 87 of 108 on p. 518 (one letter), 39 of 47 on p. 513, 136 of 160 on f. 271, 125 of 179 on f. 272 r and 79 of 120 on f. 272 v. A request for the title of king refused by the pope; Spanish letters urging war on Henri III for the marshal de Montmorency; Spanish schemes for the next conclave; the pope&rsquo;s health; the King of Spain&rsquo;s galleys; the vicariate of the Empire. A clear copy of the time of the letter pp. 517&ndash;518 stands on p. 515; it has not yet been compared word by word.',
+         quote='&ldquo;l&rsquo;empereur seul lui donna tel tiltre de sa plaine aucthorit&eacute; sans en rien communiquer ausdicts electeurs&rdquo; &middot; 73.0% of words sure (p. 523)',
          rights='Manuscript rights: Biblioth&egrave;que nationale de France'),
     dict(slug='mayenne1586c2', label='Cipher-2 1586', year='1586', y=1586.45, place='Guyenne &rarr; Henri III', st='partial', stt='known key, in part',
          title='Mayenne&ndash;Forget&rsquo;s Cipher-2, 1586',
@@ -1735,7 +1740,7 @@ PAGES = [
          title='Gowna police telegram', blurb='The three surviving copies describe two vehicles connected to the burning of Gowna barracks.', quote='', rights='Archive images linked in Sources'),
     dict(slug='flak1940', label='Flak Command Black Forest 1940', year='1940', y=1940.4, place='Munich &rarr; Black Forest', st='solved', stt='key from adjacent plaintext',
          title='Radio messages of the Flak Command Black Forest, April to June 1940',
-         blurb='Luftwaffe radio messages of 21 days, 9 April to 4 June 1940, in a double columnar transposition whose two keys change every day. The first two, of 17 May (24 and 28 columns), were read after Harumi-Matsuba recovered the day&rsquo;s keys from the recipient&rsquo;s fair copy: platoons of Reserve Light Flak Battalion 932 handed over to the command; 1,016 of 1,023 letters are right as plaintext. The message of 4 June 1940 was added on 12 November 2026 (Brice Dudout), and the keys of nineteen more days, found by Jacob Houtrouw, on 14 November 2026.',
+         blurb='Luftwaffe radio messages of 22 days, 9 April to 4 June 1940, in a double columnar transposition whose two keys change every day. The first two, of 17 May (24 and 28 columns), were read after Harumi-Matsuba recovered the day&rsquo;s keys from the recipient&rsquo;s fair copy: platoons of Reserve Light Flak Battalion 932 handed over to the command; 1,016 of 1,023 letters are right as plaintext. The message of 4 June 1940 was added on 12 November 2026 (Brice Dudout), the keys of nineteen more days, found by Jacob Houtrouw, on 14 November 2026, and the keys of 28 May and of a second message of 9 April, sent by the GitHub account las7, on 2 December 2026.',
          quote='&ldquo;GEHEIME KOMMANDOSACHE&rdquo;',
          rights='Messages: National Archives, RG 242, T405 roll 9 (US government work); keys and reading by Harumi-Matsuba'),
     dict(slug='toledo1479', label='Cipher letter from Toledo 1479', year='1479', y=1479.7, place='Toledo &rarr; Florence', st='partial', stt='key from the ciphertext',
@@ -1880,7 +1885,7 @@ PAGES = [
          rights='Images: CEHM-Carso, Fondo CDLIV (Colecci&oacute;n Jos&eacute; Y. Limantour), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
     dict(slug='mundic1912', label='&ldquo;Mundic&rdquo; telegrams 1912', year='1912', y=1912.15, place='Mexico &rarr; Paris', st='partial', stt='read in part',
          title='&ldquo;Mundic&rdquo; to Luis Le&oacute;n de la Barra, February and March 1912',
-         blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (19 of 22 cipher words).',
+         blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone and later confirmed by a period key sheet. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (19 of 22 cipher words).',
          quote='&ldquo;Aplaudo resuelvas regresar. Embajador Wilson considera necesario vuelvas pronto ayudar&rdquo;',
          rights='Images: CEHM-Carso, Fondo X-1 (manuscritos de Francisco Le&oacute;n de la Barra), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
     dict(slug='delabarra1913', label='De la Barra, New York 1913', year='1913', y=1913.6, place='New York &rarr; Mexico City', st='partial', stt='read in part',
@@ -2974,7 +2979,7 @@ PAGES = [
          rights='Arquivo Nacional Torre do Tombo, PT/TT/CAM/M15, via DigitArq'),
     dict(slug='coahuila1906', footer_date='November 2026', label='Coahuila code telegrams 1906', year='1906', y=1906.5, place='M&uacute;zquiz &harr; Saltillo', st='partial', stt='key from adjacent plaintext, in part',
          title='Coahuila code telegrams on the Kickapoo affair, 1906',
-         blurb='Nine telegrams of June and July 1906 between the Jefe Pol&iacute;tico of M&uacute;zquiz and the Governor of Coahuila, copied for a US Senate inquiry with the clear parts in English and the code numbers left as sent; the Mexican Embassy could not decipher them in 1907. Brice Dudout rebuilt the two-digit homophonic key from two telegrams and the clear context: 73 of 80 coded words read by sense. His held-out test scored 0.796 against a criterion of 0.80 set in advance, so the key is called partial; the judge&rsquo;s telegram T54 uses another key.',
+         blurb='Nine telegrams of June and July 1906 between the Jefe Pol&iacute;tico of M&uacute;zquiz and the Governor of Coahuila, copied for a US Senate inquiry with the clear parts in English and the code numbers left as sent; the Mexican Embassy could not decipher them in 1907. Brice Dudout rebuilt the two-digit homophonic key from two telegrams and the clear context: 77 of 82 coded words read by sense (four of them since Willy Nilsson identified Rom&aacute;n Gal&aacute;n in T35, December 2026). His held-out test scored 0.796 against a criterion of 0.80 set in advance, so the key is called partial; the judge&rsquo;s telegram T54 uses another key.',
          quote='&ldquo;Conviene obre con toda prudencia para evitar quejas fundadas&rdquo;',
          rights='Telegrams: National Archives, RG 59, M862 roll 342 (US government work); key and reading by Brice Dudout (CC BY 4.0)'),
     dict(slug='lima1909', label='Venceslau de Lima to Manuel II 1909', year='1909', y=1909.88, place='Lisbon &rarr; Madrid, Paris', st='partial', stt='existing decipherment',
@@ -3075,7 +3080,7 @@ PAGES = [
          rights='Telegram images: Diplomatic Archives of the Ministry of Foreign Affairs of Japan, via JACAR; 20 May readings &copy; Harumi-Matsuba, CC BY 4.0'),
     dict(slug='stockholm1918', label='German Foreign Office to Stockholm 1918', year='1918', y=1918.55, place='Berlin &rarr; Stockholm', st='stuck', stt='not solved',
          title='The German Foreign Office to Stockholm, July 1918',
-         blurb='Ten telegrams to the Stockholm legation, copied by American diplomats, in at least four numeric code systems. Every German code printed in Mendelsohn&rsquo;s 1937 study was ruled out, so the bodies stay unread. The heads were decoded: Nr. 923&ndash;925 and an unbroken Nr. 1010&ndash;1015, and one batch moves to about 2 July.',
+         blurb='Ten telegrams to the Stockholm legation, copied by American diplomats, in at least four numeric code systems. Every German code printed in Mendelsohn&rsquo;s 1937 study was ruled out, so the bodies stay unread; one system has since been identified in print as code 9700 with an additive. The heads were decoded: Nr. 923&ndash;925 and an unbroken Nr. 1010&ndash;1015, and one batch moves to about 2 July.',
          quote='&ldquo;017 556 405 4416&rdquo;: Nr. 1014, the body unread',
          rights='National Archives (US), via the NARA catalogue'),
     dict(slug='ludendorff1918', label='Ludendorff to Stockholm 1918', year='1918', y=1918.56, place='Grosses Hauptquartier &rarr; Stockholm', st='stuck', stt='not solved',
@@ -3352,7 +3357,7 @@ PAGES = [
          author='George Lasry'),
     dict(slug='eugenie1859', label='Napoleon III / Empress Eugénie', year='1859', y=1859.0, place='BnF NAF 11355', st='partial', stt='read in part',
          title='Napoleon III / Empress Eugénie',
-         blurb='Napoleon III’s policy toward the Pope, his criticism of diplomatic speculation, and reports from the Italian campaign; private family news exchanged with Empress Eugénie.',
+         blurb='Napoleon III’s policy toward the Pope, his criticism of diplomatic speculation, and reports from the Italian campaign; private family news exchanged with Empress Eugénie. Deciphered by George Lasry (report of 10 October 2026); another decipherment, Jimmy Apples&rsquo;s own, was published on X on 5 October 2026.',
          quote='Je suis bien peiné au milieu de mes travaux d’avoir à répondre à toutes les sotte[s] suppo',
          author='George Lasry'),
     dict(slug='feuquieres1678', label='Louis XIV to Marquis de Feuquières, 9&hellip;', year='1678', y=1678.0, place='BnF NAF 22738', st='partial', stt='read in part',
@@ -3457,7 +3462,7 @@ PAGES = [
          rights='Archivio di Stato di Firenze, Mediceo del Principato 444, c. 315r-v; key, transcription and reading contributed by Malcolm McBratney with Claude'),
     dict(slug='gerlach1252', label='Gerlach, Occulta scripta chymica', year='1572&ndash;76', y=1574.1, place='[recipes, no addressee] (Wellcome MS.309)', st='partial', stt='read in part',
          title='Johann Gerlach, Occulta scripta chymica (Wellcome MS.309), 1572&ndash;76',
-         blurb='An alchemical notebook whose recipes are written in a homophonic sign cipher. Julius Kohn left a key in the volume in 1889; Malcolm McBratney, working with AI models, set it up as a table of 52 signs, transcribed pages 7&ndash;10 and 13&ndash;19 and parts of six later pages, and read about 90% of their 1,395 words: flowers of sulphur, flowers of antimony, and the preparations belonging to the corruption of Sol. Pages 20&ndash;178 are not read.',
+         blurb='An alchemical notebook whose recipes are written in a homophonic sign cipher. Julius Kohn left a key in the volume in 1889; Malcolm McBratney, working with AI models, set it up as a table of 52 signs, transcribed pages 7&ndash;10 and 13&ndash;19 and parts of six later pages, and read about 91% of their 1,394 words: flowers of sulphur, flowers of antimony, and the preparations belonging to the corruption of Sol. Pages 20&ndash;178 are transcribed blind and decoded, not read.',
          quote='&ldquo;Flores sulphuris, das ist sublimirter schwewel&rdquo;',
          rights='Wellcome Collection, MS.309 (b19695561), Public Domain Mark; key by Julius Kohn (1889); transcription and reading contributed by Malcolm McBratney with AI models'),
     dict(slug='zobel1629', label='Zobel to Christian IV 1629', year='1629', y=1629.72, place='Paris &rarr; Copenhagen', st='partial', stt='read in part',
@@ -3527,6 +3532,11 @@ PAGES = [
          blurb='French commercial and diplomatic plans in Persia, including an approach to Chah Nadir and a consul at Ispahan; reports of Ottoman, Russian and Imperial military affairs. The June letter repeats the commercial instructions and discusses Otter’s journey, oriental languages and political work.',
          quote='J’ay fait icy le plu[s] de caresses que j’ay pu à Kerim Bey ; & quoique je n’aye pu avoir',
          author='George Lasry'),
+    dict(slug='villeneuve1737maurepas', label='Villeneuve to Maurepas 1737', year='1737', y=1737.15, place='Constantinople &rarr; Maurepas', st='stuck', stt='decoded, not read',
+         title='Villeneuve to Maurepas: two cipher letters of 18 February and 2 April 1737, filed without a decipherment',
+         blurb='Two letters of the French ambassador at Constantinople to the Navy minister, filed in the Archives nationales (AE/B/I/414) as &ldquo;non d&eacute;chiffr&eacute;e&rdquo; and &ldquo;non transcrite&rdquo;. Brice Dudout ordered the reproduction and, with AI agents, rebuilt a numeric nomenclator from the period decipherments of two other letters of 1737 in the same volume; its pre-registered held-out test failed (0.661 against a bar of 0.85). Applied to the two letters, the key gives the opening clauses, on a treaty of commerce between the Porte and the King of the Two Sicilies, and fragments: decoded, not read. It is not the key of Villeneuve&rsquo;s letters to Jean Otter. Contributed by Brice Dudout.',
+         quote='&ldquo;que la Porte est dans l&rsquo;[intention] de faire avec le Roy de[s deux] Siciles [un] trait&eacute; de commerce&rdquo;',
+         rights='Transcription, key and decode: Brice Dudout; the Archives nationales images are not reproduced'),
     dict(slug='villeroy258', label='M. de Villeroy to M. de La Verrière, 19&hellip;', year='undated', y=1600.0, place='BnF Dupuy 61', st='solved', stt='key from the ciphertext',
          title='M. de Villeroy to M. de La Verrière, 19 July; year not written',
          blurb='Villeroy presses for the Rome mission to leave without delay, warns of Spanish forces and unrest in Paris, and discusses Mayenne and a possible truce.',
@@ -3679,6 +3689,7 @@ IMAGES['anover1610'] = None
 IMAGES['blaufeldt1646'] = ('blaufeldt1646_lead.jpg', 'The cipher lines of inv. 24854, rotated upright: runs of two-figure groups with plain Italian between them', 'SOA Z&aacute;mrsk, Rodinn&yacute; archiv Piccolomin&#367; (N&aacute;chod), inv. 24854, photograph of a microfilm-reader screen from the appendix of Vlnas 2017 (theses.cz/id/p3p2kb)')
 IMAGES['fuensalida1688'] = None
 IMAGES['binasco1592'] = None
+IMAGES['heinsberg1469'] = None
 IMAGES['vind1647'] = ('vind1647_lead.jpg', 'The riddle heading &ldquo;Mitto tibi navem sine prora puppique&rdquo; and the first four cipher lines', 'Rigsarkivet, Copenhagen, TKUA, Almindelig del 3 nr. 112 &ldquo;Chiffer&rdquo;, Arkivalieronline unit 260610, image 126 (right-hand leaf)')
 IMAGES['juel1647'] = ('juel1647_lead.jpg', 'Register p. 5: the first nine lines of the run of numbers in the entry to the chancellor of 20 November 1647', 'Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ekstraktprotokol 1647-49, Arkivalieronline unit 261585, image 5 (p. 5)')
 IMAGES['hopken1740'] = ('hopken1740_lead.jpg', 'The start of the bare cipher copy of the comte de Castellane\'s letter, image 49: the heading row and the first rows', 'Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/27, image 49 (R0003636_00049), via Riksarkivet IIIF')
@@ -3769,6 +3780,7 @@ IMAGES['turenne1528'] = None
 IMAGES['vergier1696'] = None
 IMAGES['villardeau'] = None
 IMAGES['villeneuve1737'] = None
+IMAGES['villeneuve1737maurepas'] = None
 IMAGES['villeroy258'] = None
 IMAGES['vulcob1573'] = None
 # lasry-bnf images:end

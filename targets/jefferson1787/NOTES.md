@@ -249,3 +249,29 @@ single-occurrence groups stay open. Prior solution: the Jefferson Papers editors
 1954-1982), found before the work and used for alignment. What this adds: the first value table of Code No. 11; the
 transcription of 18 letters; corrections to four editorial readings (Barclay's footnote split; Kentuck[ians]; [tal]k;
 the 15 Dec 1787 misprints) and the finding that [sea] (495) is contradicted by the code.
+
+## The 33 printed groups of the 28 Sep 1787 postscript (issue #1144, 1 Dec 2026) [contributor's report, not checked here]
+
+Willy Nilsson (GitHub WillyNilsson), with OpenAI Codex (gpt-6.2-astra), in https://github.com/dbourdeau/cyphersolver/issues/1144
+(1 Dec 2026), gives the numbers of the coded postscript of TJ to Adams, 28 Sep 1787, from print: the Adams Papers Early Access
+record (Founders Online, Adams 99-02-02-0221) has 33 groups, and Ford printed 33 in 1894 (vol. IV p. 457) and again in 1904
+(Federal Edition vol. V p. 352), agreeing with the Adams record at 30 positions. Adams numbers: 1547 1406 610 943 708 1111 173
+1363 1411 1001 1246 | 1250 581 1418 1339 | 590 758 808 830 | 1064 520 1506 773 1565 1508 1268 1209 1017 1128 1196 70 519 1401.
+The variants: position 13 Adams 581 / Ford 501 (581 supported by 581 623 "ransom" in Short to Jay, 28 Oct 1789, and 1240 581
+1422 1265 "Arrangement" in 1791); position 16 590 / 390, unresolved; position 24 1565 / 1363 (1565 = their in Carmichael 29 May
+1788). He did not see the recipient's copy (MHi, Adams Family Papers reel 370, slip 053038); the 1829 and 1853 editions omit
+the postscript. Credit as asked: "OpenAI Codex (gpt-6.2-astra, Ultra) located and compared the two published numerical texts
+and checked the cross-letter evidence. Willy Nilsson (@WillyNilsson) initiated and coordinated the work."
+
+Checked against the repository only (2 Dec 2026, review of the issue): read with `key.tsv`, the Adams numbers give 1547 very,
+1406 good, 708 that, 1111 this, 173 court, 1363 is, 1001 i, 581 ran(som), 1418 gi, 1339 on, 830 es, 520 them, 1565 their, 1508
+of, 1209 cor-, 1017 s, 1128 in, 1196 the, in step with the Jefferson Papers' English ("very good channel that this court is
+decided ... see them recall their officers in the Dutch service"); 18 of the 33 are keys in the 348-row table, as he says; the
+first digits the press-copy reading could make out in run 1 (`transcription/tj_17870928.tsv`) agree with the first digits of the
+Adams numbers, and run 4's "77?" falls on 773, which is *al* in the 1791 sheet ("alluded"), fitting re-c-al(l) at 22-23 (a point
+the issue does not make). His cross-references (581, 1565, 1246 = ded, 758 in Barclay's footnote, 1339 = on) stand where he
+says. Not checked: the printed numbers themselves in the Adams Papers record and in Ford (Founders Online, archive.org and the
+OLL PDF were not reached from the session). **Decision by Daniel Bourdeau, 2 Dec 2026:** recorded as a contributor's report;
+the numbers are not added as a transcription and no count, gap blocker or class changes until that outside check is made.
+When it is, they go in as a print-sourced transcription (`transcription/tj_17870928_print.tsv`) beside the press-copy reading,
+with the three variants named.
