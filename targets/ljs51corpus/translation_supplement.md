@@ -73,6 +73,6 @@ of imitation.”
 
 بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
 
-At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not read.]
+At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows, with a probable reading: فتي شريف عاد بالمطيه تلي الدراري يا ابن ثاير, "A noble youth has come back on his mount. You follow the bright stars, son of an avenger."]
 
-(confidence: medium for verse 1; not checked by an Arabist.) Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion (from زأر, to roar); its commoner sense, from زار, is "visitor", which would give "whose fury surpasses every visitor". Verse 2 ends in ابن ثائر ("son of Thāʾir", or "son of an avenger") and is otherwise open.
+(confidence: medium for verse 1; not checked by an Arabist.) Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion (from زأر, to roar); its commoner sense, from زار, is "visitor", which would give "whose fury surpasses every visitor". Verse 2 was deciphered on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image; it scans as rajaz, not as the tawil of verse 1; confidence low to medium, with five doubtful letters (reading_1r.2.md).

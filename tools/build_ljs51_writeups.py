@@ -257,7 +257,7 @@ def classification(identifier, open_states):
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
     if identifier in PARTIAL_READ:
         return methods.ADJ_PT, "partial", ("A later reader’s red letters over the signs, with the sign shapes, give the first of the "
-                                           "two verses: 40 of the 76 signs. The second verse is not read, because too many of its red letters are lost.")
+                                           "two verses: 40 of the 76 signs. The second verse has a probable reading, made from the same red letters after image enhancement.")
     if identifier in PARTIAL_KEY:
         return methods.ADJ_PT, "partial", "A partial manuscript reading supports a consistent key for the surviving signs. One damaged letter group remains open."
     if identifier in UNALIGNED_PLAINTEXT:
@@ -418,14 +418,14 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
     if not arabic.startswith("[no plaintext:"):
         heading = "Full transcription" if entry["extent"] == "complete" else "Recorded plaintext evidence"
         if identifier in PARTIAL_READ:
-            heading = "Verse 1 as read; verse 2 open"
+            heading = "Verse 1 as read"
         reading = f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">{escape(paragraphs[0])}</blockquote>'
         if identifier in PARTIAL_READ:
             reading = (f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">'
                        f'{escape(paragraphs[0].removesuffix(" [... 9]"))}</blockquote>'
                        "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
                        "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
-                       "groups, is not read: its letters so far do not make a line (see below).</p>")
+                       "groups, has a probable reading, given below with its grounds and its doubts; it is not counted in the 40.</p>")
         elif external_fragment:
             reading += ("<p>The verse as enciphered, letter for letter from the key below. The manuscript has no written "
                         "solution; the verse was found outside the volume, as told below.</p>")

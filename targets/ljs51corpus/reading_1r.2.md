@@ -253,3 +253,23 @@ Verse 2 re-read from the red letters under a decorrelation stretch (1 Dec 2026; 
   alternative if 5.12 is a second ن). ليث: weakest (faded first sign, 7.2 abraded, red dots only); يا is the alternative.
 - Open check: the line as read does not scan as tawil (it is three syllables short, as every wording of the counted
   signs is), so either signs are lost or the couplet is defective. The reading is given as probable, not as verified.
+
+## Verse 2: reading and metre (1 Dec 2026; probable)
+
+Verse 2, metre found and the eighth word settled (1 Dec 2026, later the same day; supersedes ليث in the entry above):
+- The line as read from the red letters is not tawil and cannot be made tawil (21 syllables against 27-28). It scans
+  as rajaz: فَتىً شَريفٌ عادَ بِالمَطِيَّه = short long short long | long long short long | short long long, and
+  تَلي الدَّراري يا ابنَ ثائِرِ = short long short long | long long short long | short long. The two halves agree on
+  their first eight syllables. With ليث the second half does not scan (long long long short in the second foot); with
+  يا it does. So the eighth word is يا (7.1 ي by sign, 7.2 the ا sign, an abraded ring whose tail runs into the
+  crease), and the faint ink left of the divider that closes line 6 is not counted as a sign (the reviewer had
+  judged it a sign; the call here is the model's, on the metre).
+- Second signs for a letter are a feature of this alphabet, not an error of the red reader: ع has one sign at 4.2
+  (علي) and another at 5.5 (عاد), both under a clear red ع. On the same pattern: ل at 6.4 (circle) beside the ل sign
+  of 6.7, د at 6.8 (stem) beside 5.7, ف at 4.12 beside 3.4 and 5.4.
+- Reading of verse 2: فتي شريف عاد بالمطيه تلي الدراري يا ابن ثاير. "A noble youth has come back on his mount. You
+  follow the bright stars, son of an avenger." Grade: probable. Doubtful letters: 4.12 ف, 5.12 ط (ن would give
+  بالمنيه), 6.1 ي, 6.8 د, 7.2 ا. Verse 1 (tawil) and verse 2 (rajaz) differ in metre; left as found.
+- Recorded in keys_eye/1r.2.json (verse_2 text, letters, state "read, probable"), on the page fragment
+  writeups/1r.2.html and in translation_supplement.md. The corpus tables (chains_all.json, texts/) still carry verse 1
+  with "[... 9]" for verse 2: the page's count stays 40 of 76 until the verse 2 reading is reviewed.
