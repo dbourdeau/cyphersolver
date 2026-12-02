@@ -267,7 +267,14 @@ def classification(identifier, open_states):
     raise ValueError(f"Unreviewed outcome for {identifier}: {state}")
 
 
-def details(cipher):
+def fact_list(facts):
+    """The section 01 facts as labelled rows (style.css dl.facts). "Where" is left out: the glance box above already
+    gives the location."""
+    return ('<dl class="facts">' + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts
+                                          if n != "Where") + "</dl>")
+
+
+def details(identifier, cipher):
     facts = []
     transcription = []
     for line in cipher.splitlines():
@@ -275,10 +282,12 @@ def details(cipher):
             name, _, value = line[2:].partition(":")
             if name.startswith(("Sign labels by line", "Trees (")):
                 continue
-            facts.append(f"<dt>{escape(name)}</dt><dd>{escape(value.strip())}</dd>")
+            # "Sign inventory (2r.4)" on the page of 2r.4: the record id repeats the page's own; a merged page keeps it
+            name = name.removesuffix(f" ({identifier})")
+            facts.append((name, value.strip()))
         elif line.startswith("    "):
             transcription.append(line.strip())
-    blocks = "<dl>" + "".join(facts) + "</dl>"
+    blocks = fact_list(facts)
     if transcription:
         blocks += "<h3>Signs in reading order</h3><pre>" + escape("\n".join(transcription)) + "</pre>"
     return blocks
@@ -309,7 +318,7 @@ def partial_details(identifier, cipher):
         ("Sign inventory", record["Sign inventory"]),
         ("Red letters", record["Red gloss"].removeprefix("yes - ")),
     ]
-    blocks = "<dl>" + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts) + "</dl>"
+    blocks = fact_list(facts)
     lines = {}
     no_stroke = set(reading.get("word_breaks_without_divider", []))
     for verse in (v1, v2):
@@ -362,7 +371,7 @@ def aligned_details(identifier, cipher):
                            + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."),
         # no "Sign inventory" line: the by-eye summary lists boxes this alphabet lacks; the fragment describes the signs
     ]
-    blocks = "<dl>" + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts) + "</dl>"
+    blocks = fact_list(facts)
     rows = ""
     for row, value in keys["cipher_lines"].items():
         pos, out, labs = 0, [], []
@@ -489,7 +498,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(identifier, cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}

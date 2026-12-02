@@ -220,6 +220,11 @@ hr{border:0;border-top:1px solid var(--rule);margin:2.4rem 0}
 .glance dt{font:600 var(--fs-sm)/1.9 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .glance dd{margin:0;line-height:1.5}
 @media (max-width:640px){.glance dl{grid-template-columns:1fr;gap:0}.glance dt{margin-top:.75rem;line-height:1.4}.glance dt:first-child{margin-top:0}}
+/* Section facts on a generated page (LJS 51 ciphers): the same labelled rows as the glance box, without the box */
+dl.facts{display:grid;grid-template-columns:10rem 1fr;gap:.65rem 1.2rem;margin:1.2rem 0}
+dl.facts dt{font:600 var(--fs-sm)/1.9 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+dl.facts dd{margin:0;line-height:1.5;overflow-wrap:anywhere}
+@media (max-width:640px){dl.facts{grid-template-columns:1fr;gap:0}dl.facts dt{margin-top:.75rem;line-height:1.4}dl.facts dt:first-child{margin-top:0}}
 blockquote{margin:1.2rem 0;padding:1rem 1.3rem;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 var(--radius) var(--radius) 0;line-height:1.7}
 blockquote.big{font-family:var(--display);font-size:var(--fs-2xl);font-weight:400;line-height:1.5;font-variation-settings:"opsz" 40}
 blockquote .c{color:var(--red);font-weight:600;background:var(--red-bg);padding:0 .25em;border-radius:4px}

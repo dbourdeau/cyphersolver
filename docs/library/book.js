@@ -199,6 +199,7 @@ if (!atmos && !EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_flo
 if (MOGILA) {
   const status = document.getElementById('room-load-status');
   status.hidden = false;
+  if (SULTANHASAN) status.textContent = 'Loading the Sultan Hasan complex…';
   const setting = document.getElementById('setting');
   setting.querySelector('.setting-title').textContent = SULTANHASAN ? 'Cairo · Sultan Hasan complex (Coste plates, 1818–26)' : 'Kraków · Gothic Library at Mogiła Abbey';
   setting.querySelector('#archive').hidden = true;
@@ -212,6 +213,13 @@ if (MOGILA) {
   if (guide) guide.textContent = SULTANHASAN
     ? 'This room has no bookcase, and none has been added: the lent books lie on the second table, to the left of yours, and the rest are in the Catalogue.'
     : 'Lent books fill three rows of the low case to the right of the table; the newest lie on the red cabinet under the window. Use the Shelf button to stand in front of them, or the Catalogue to find one.';
+  const credit = document.getElementById('roomCredit');
+  if (credit) {
+    credit.innerHTML = SULTANHASAN
+      ? 'The mosque-madrasa-mausoleum of Sultan Hasan, Cairo (1356&ndash;63), built for this project from Pascal Coste&rsquo;s measured plates (1818&ndash;26) and a 1908 plan, both public domain in MIT Dome. Heights are read from the plates; the portal, windows, tomb and minarets are partly approximated, and no library is reconstructed. Sources and limits are in the <code>sultanhasan</code> folder of the repository.'
+      : 'Historic library interior in Krak&oacute;w, Poland. 3D model by Pawe&#322; Szelest for Virtual Museums of Ma&#322;opolska, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (<a href="https://sketchfab.com/3d-models/gothic-library-abf15eb87b85435d9ace290b84d8d856" target="_blank" rel="noopener">on Sketchfab</a>). The scan was adapted for the web with the manuscripts, and with a table and chairs photo-scanned by <a href="https://polyhaven.com" target="_blank" rel="noopener">Poly Haven</a> (CC0).';
+    credit.hidden = false;
+  }
   roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
     : import('./mogila/scene.js').then(({ furnishMogila }) =>
     furnishMogila(scene, maxAniso, { renderer, hd: QUALITY !== 'low' && (DESKTOP || QUALITY === 'high'),
@@ -219,7 +227,7 @@ if (MOGILA) {
     status.hidden = true;
     redraw = true;
   }).catch(error => {
-    status.textContent = 'The Gothic library could not load. The book is still available.';
+    status.textContent = `${SULTANHASAN ? 'The Sultan Hasan complex' : 'The Gothic library'} could not load. The book is still available.`;
     console.error(error);
   });
 } else if (DESK) {
@@ -1145,12 +1153,24 @@ function foldCamera(open) {
 }
 const slider = $('slider'); slider.max = letter ? letter.steps : N;
 let letterReady = false;
-const otherRooms = $('otherRooms');
+const ROOM_LINKS = [['roomZahiriyya', ''], ['roomMogila', 'mogila'], ['roomSultanHasan', 'sultanhasan']];
+const HERE_ROOM = SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : '';
+function roomLinks(c) {
+  for (const [id, r] of ROOM_LINKS) {
+    const a = $(id); if (!a) continue;
+    const u = new URL('index.html', location.href);
+    if (r) u.searchParams.set('room', r);
+    if (EXT) u.searchParams.set('book', BOOK);
+    if (c) u.searchParams.set('open', c);
+    a.href = u.href;
+    if (r === HERE_ROOM) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  }
+}
 let reportedOpening;
 function updateUI() {
   if (letter && letterReady) return letterUI();
   const c = current;
-  if (otherRooms) otherRooms.href = `rooms.html?${MOGILA ? 'room=mogila&' : ''}${EXT ? `book=${BOOK}&` : ''}open=${c}`;
+  roomLinks(c);
   const reportKey = `${c}|${document.title}`;
   if ((DESK || MOGILA) && window.parent !== window && reportedOpening !== reportKey) {
     reportedOpening = reportKey;
@@ -1924,6 +1944,10 @@ new IntersectionObserver(es => {
 }).observe(el);
 el.addEventListener('webglcontextrestored', () => { dirty = true; });
 let lastFrame = 0, slowFrames = 0, drewLast = false;
+// while the front door (frontdoor.js) covers the room, the room goes on loading but is not drawn again after a few
+// frames: the sheet over it stays quick to use, and a click on it is answered at once
+let doorEl = null, underDoor = 0;
+const doorOpen = () => { if (!doorEl?.isConnected) doorEl = document.getElementById('frontdoor'); return !!doorEl && !doorEl.hidden; };
 function frame(now) {
   requestAnimationFrame(frame);
   if (!onScreen) return;
@@ -1996,6 +2020,7 @@ function frame(now) {
   if (translationEnabled) updateTranslations();
   if (annotator || annotated.size) updateAnnotations();
   if (!shadersReady) { redraw = true; return; }   // nothing is drawn until the shaders are compiled
+  if (doorOpen()) { if (++underDoor > 3) { drewLast = false; lastFrame = now; return; } } else underDoor = 0;
   drewLast = redraw || !EMBED;
   if (EMBED && !redraw) return;
   redraw = false;

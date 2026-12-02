@@ -16,6 +16,9 @@ style.textContent = `
   #stageVeil.on { opacity:1; }
   #loading { z-index:40; }
   #stageVeil.slow { transition:opacity 2.2s ease; }
+  #stageVeil.leaving { z-index:60; pointer-events:auto; cursor:progress; display:grid; place-items:center; }
+  #stageVeil span { color:#a99a7c; font:15px/1.4 Georgia, serif; letter-spacing:.04em; opacity:0; transition:opacity .4s ease .5s; }
+  #stageVeil.leaving span { opacity:1; }
   body.intro header, body.intro #dock, body.intro #bar, body.intro #flyHints, body.intro #placedNote,
   body.intro #translation-notice { opacity:0 !important; pointer-events:none !important; }
   header, #dock, #bar { transition:opacity .8s ease; }
@@ -31,12 +34,13 @@ document.head.append(style);
 const veil = document.createElement('div'); veil.id = 'stageVeil'; document.body.append(veil);
 
 // ---- leaving: down into darkness, then go
+const veilText = document.createElement('span'); veilText.textContent = 'Opening…'; veil.append(veilText);
 export function leave(go) {
-  veil.classList.remove('slow'); veil.classList.add('on');
-  setTimeout(go, 480);
+  veil.classList.remove('slow'); veil.classList.add('on', 'leaving');
+  setTimeout(go, 380);
 }
 // a page shown again from the back/forward cache must not stay dark
-addEventListener('pageshow', e => { if (e.persisted) veil.classList.remove('on'); });
+addEventListener('pageshow', e => { if (e.persisted) veil.classList.remove('on', 'leaving'); });
 
 // ---- the panels step back while the reader is still
 export function quietUI({ delay = 6000 } = {}) {
