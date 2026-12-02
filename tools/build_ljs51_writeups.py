@@ -220,7 +220,7 @@ def manuscript_crops(slug, location, images):
         with Image.open(path) as crop:
             width, height = crop.size
         excerpt = f"Folio {folio}, lines {selected[0]['index']}–{selected[-1]['index']}"
-        figures.append(f'<figure><a href="library/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
+        figures.append(f'<figure data-credit="University of Pennsylvania, Kislak Center, LJS 51, f. {folio}, via OPenn (image {number:04d})"><a href="library/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
                        f'alt="Manuscript excerpt from Penn LJS 51, {excerpt.lower()}" loading="lazy"></a>'
                        f'<figcaption>{excerpt}. University of Pennsylvania, Kislak Center, LJS 51, via OPenn (image {number:04d}).</figcaption></figure>')
     if not figures:
@@ -284,6 +284,58 @@ def details(cipher):
     return blocks
 
 
+def partial_details(identifier, cipher):
+    """Section 01 for a cipher read in part from its red letters: the count on the reviewed boxes, and the letters
+    line by line on that numbering (keys_eye/<id>.json, "reading"), instead of the earlier by-eye S-label inventory."""
+    keys = json.loads((CORPUS / "keys_eye" / f"{identifier}.json").read_text(encoding="utf-8"))
+    reading = keys["reading"]
+    # labels only: the dividers are shown with the letters, from the reading table
+    labels = {int(line.rsplit(".", 1)[1]): " ".join(value.replace("|", " ").split())
+              for line, value in keys["cipher_lines"].items()}
+    record = {}
+    for line in cipher.splitlines():
+        if line.startswith("- "):
+            name, _, value = line[2:].partition(":")
+            record[re.sub(r" \(.*", "", name)] = value.strip()
+    read, total = PARTIAL_READ[identifier]
+    by_line = re.search(r"76 signs by line ([0-9, ]+)", reading["numbering"])[1].strip()
+    v1, v2 = reading["verse_1"], reading["verse_2"]
+    facts = [
+        ("Where", record["Where"]),
+        ("Signs", f"{total} on the reviewed boxes, by line {by_line}: verse 1 is signs {v1['signs'].replace('-', '–')} "
+                  f"({len(v1['letters'])}), verse 2 is signs {v2['signs'].replace('-', '–')} ({len(v2['letters'])}). The word "
+                  "dividers, a stem under three dots, are not counted. An earlier by-eye inventory counted 79, because it split two "
+                  "signs in two; it is kept in the key record as inventory_2026_11."),
+        ("Sign inventory", record["Sign inventory"]),
+        ("Red letters", record["Red gloss"].removeprefix("yes - ")),
+    ]
+    blocks = "<dl>" + "".join(f"<dt>{escape(n)}</dt><dd>{escape(v)}</dd>" for n, v in facts) + "</dl>"
+    lines = {}
+    no_stroke = set(reading.get("word_breaks_without_divider", []))
+    for verse in (v1, v2):
+        for sign, letter, divider in verse["letters"]:
+            row = lines.setdefault(int(sign.split(".")[0]), [])
+            if divider:
+                row.append("‖" if sign == v2["letters"][0][0] else "¦" if sign in no_stroke else "|")
+            row.append("–" if letter == "?" else f"({letter[0]})" if letter.endswith("?") else letter)
+            if sign == reading.get("closing_divider_after"):
+                row.append("|")
+    rows = "".join(f'<tr><td>{n}</td><td>{sum(1 for x in row if x not in "|‖¦")}</td>'
+                   f'<td lang="ar" dir="rtl">{escape(" ".join(row))}</td>'
+                   f'<td>{escape(labels.get(n, ""))}</td></tr>' for n, row in lines.items())
+    blocks += ("<h3>Letters in reading order</h3>"
+               f"<p>Each sign on the page, right to left, as read here: verse 1 in full, verse 2 as far as it goes. "
+               "| is a word divider (one at the start of a line closes the word on the line before), ¦ a word break with no "
+               "divider stroke on the page, ‖ the divider that ends verse 1, – a sign with no letter yet, a letter in brackets "
+               "a doubtful one. The sign labels, in reading order (right to left on the page), give one label to each distinct shape (S1 is "
+               "the first shape to occur; X1 is an abraded sign), so a label that recurs is the same sign. The sign-by-sign "
+               f'table is in <a href="{RAW}reading_{identifier}.md">reading_{identifier}.md</a>, the labels in '
+               f'<a href="{RAW}keys_eye/{identifier}.json">keys_eye/{identifier}.json</a>.</p>'
+               "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
+               f"<tbody>{rows}</tbody></table>")
+    return blocks
+
+
 def correspondent_rows(exchange):
     """Render the documented exchange, leaving uncertain roles unfilled."""
     sender, recipient, *notes = exchange or (None, None)
@@ -316,7 +368,13 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         if identifier in PARTIAL_READ:
             heading = "Verse 1 as read; verse 2 open"
         reading = f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">{escape(paragraphs[0])}</blockquote>'
-        if len(paragraphs) == 2:
+        if identifier in PARTIAL_READ:
+            reading = (f'<h3>{heading}</h3><blockquote lang="ar" dir="rtl">'
+                       f'{escape(paragraphs[0].removesuffix(" [... 9]"))}</blockquote>'
+                       "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
+                       "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
+                       "groups, is not read: its letters so far do not make a line (see below).</p>")
+        elif len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
     related = ""
     if identifier in CATALOGUE:
@@ -331,7 +389,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         if translation is None:
             raise ValueError(f"Missing translation evidence: {identifier}")
         english = translation_html(translation, entry["method"] != methods.NOT, identifier in EXTERNAL,
-                                   "No written copy of this cipher survives. The translation follows the reading above, made from the red letters over the signs."
+                                   "The manuscript has no written solution of this cipher: it was lost with the damaged first leaf. "
+                                   "The translation follows the reading above, made from the red letters over the signs."
                                    if identifier in PARTIAL_READ else None)
     fragment = ""
     if identifier in PARTIAL_READ:
@@ -372,7 +431,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{details(cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else details(cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}

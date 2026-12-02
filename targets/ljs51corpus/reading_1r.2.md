@@ -14,6 +14,9 @@ Bourdeau for shape, not for the Arabic. No Arabist has checked the reading.
 
 "At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one."
 
+زائر is taken as "roaring" (from زأر, to roar, said of a lion); its commoner sense, from زار, is "visitor" ("whose fury
+surpasses every visitor"). The letters are the same either way.
+
 Both halves scan as tawil (the second with the first foot shortened). The final letters are the model's; they differ
 from the reviewer's earlier readings of the red letter at 2.11, 2.13, 3.14 and 4.9. The verse was not found in the OpenITI texts of
 700-900 AH nor in the 788,143-verse poetry corpus (`lang/corpora/ar-classical-poetry.txt`). Four letters rest on the
@@ -64,7 +67,7 @@ word alone: 2.11 م, 3.1 غ, 3.8 س, 3.11 ه.
 
 ## Verse 2 (not read)
 
-[?]تي [?]ري[?] عاد بالم[??]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير
+[?]تي [?]ري[?] عاد بالم[?] [?]ه ت[?]ي ال[?]رار[?] [??] ابن ثاير
 
 The letters below are the state of the work, not a reading: no wording of the open words gives a line that scans, so
 one or more of these letters is wrong. An independent second pass over the red letters (a second model instance, not
@@ -75,7 +78,7 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 |---|---|---|---|
 | 4.12 | yes | ? | tall wavy stroke, a sign verse 1 does not use; red: a hook or cup, not readable |
 | 4.13 |  | ت? | stem and loop, the sign of 6.3 (ت); red: one thick stroke |
-| 4.14 |  | ي | smudged bars; red: a small cup |
+| 4.14 |  | ي | smudged bars; red: a small cup (at 5x: a bowl with two marks above it, ت rather than ي) |
 | 5.1 | yes | ? | three bars; red: a large ك, ق or ف shape |
 | 5.2 |  | ر | reviewer: the crossed loop; red: a small hook |
 | 5.3 |  | ي | flat bowl, the sign of 2.7; red: a small cup |
@@ -88,7 +91,7 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 5.10 |  | ل | red: ل |
 | 5.11 |  | م | ring on a stem with a blob, the sign of 2.13; red not readable |
 | 5.12 |  | ? | ladder-like sign; red: three dots and no letter body |
-| 6.1 |  | ? | a 7-like sign with bars; red: two specks |
+| 6.1 | yes | ? | a 7-like sign with bars; red: two specks |
 | 6.2 |  | ه | red: a small ring; upright zigzag with a dot |
 | 6.3 | yes | ت | red: flat bowl with two dots; stem and loop |
 | 6.4 |  | ? | a plain circle, a sign of its own (reviewer) and not the ل sign; red: a clear ل |
@@ -102,13 +105,18 @@ Not matched to a sign of verse 1: 4.12, 5.1, 5.4, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8,
 | 6.12 |  | ? | open C with a dot, the sign of 7.1; red: one short dash |
 | 7.1 | yes | ? | open C with a dot, the sign of 6.12; red: a speck |
 | 7.2 |  | ? | abraded cluster on a crease; red: one dot |
-| 7.3 | yes | ا | ring with a long tail; red: clear stroke |
+| 7.3 | word | ا | ring with a long tail; red: clear stroke |
 | 7.4 |  | ب | zigzag with a dot; red: flat stroke |
 | 7.5 |  | ن | ٣-shape with a tail; red: bowl with a dot |
 | 7.6 | yes | ث | red: flat stroke with stacked dots (ث or ت); two slanted strokes with a hook |
 | 7.7 |  | ا | ring with a long tail; red: faint stroke |
 | 7.8 |  | ي | two bars; red: a wedge with a tail, perhaps a hamza |
 | 7.9 |  | ر | crossed loop; red: hook |
+
+Dividers (2 Dec 2026, with the second attempt below): a divider stroke follows 7.9 and closes the cipher (box review).
+The dividers after 4.14 (before 5.1) and after 5.12 (before 6.1) are on the enlarged crops of the worn line ends but not
+in the reviewed boxes; the one before 6.1 is new and makes ten word groups. In the div column, `word` marks a word break
+that the words need but that has no divider stroke on the page: before 7.3 there are two dots above the sign and no stem.
 
 ## Verse 2, second attempt (1 Dec 2026)
 
