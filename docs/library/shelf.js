@@ -17,13 +17,28 @@ const EYE = { min: .6, max: 7.4 };       // shelf heights a reader can see into
 export async function addShelf({ world, camera, element, current, active, onTake, onStart, onReadCurrent, tableBook,
     index = 'books/index.json', layout = null, look = 'room' }) {
   // the Ẓāhirīya's lent books get the room's leather and page-edge finishes (materials.js); the scanned rooms are unlit
-  const FINISH = look === 'room' ? await import('./materials.js') : null;
+  const FINISH = look !== 'scan' ? await import('./materials.js') : null;
   // How the lent books are made to sit among the room's own: 'room' (the modelled Ẓāhirīya volumes, lit by the
   // scene, pale and matte under glass) or 'scan' (the Mogiła photogrammetry, whose light is baked into soft,
   // sun-faded photographs, so the books carry baked shading and an unlit material like the scan).
+  // 'table' (Sultan Hasan): lit by the scene like 'room', but out in the open on a table, with no glass haze.
+  // In the scan look the grain and the rubbed edges are painted into the pictures (grain, wear), the light being baked.
   const LOOK = look === 'scan'
-    ? { filter: 'brightness(1.22) saturate(.7) sepia(.42) contrast(.84)', res: .26, blur: .7, baked: true, round: .55, tint: '#ffd9ad' }
+    ? { filter: 'brightness(1.22) saturate(.7) sepia(.42) contrast(.84)', res: .26, blur: .7, baked: true, round: .55, tint: '#ffd9ad', grain: .32, wear: .16 }
+    : look === 'table'
+    ? { filter: 'brightness(1.05) saturate(.6) sepia(.2) contrast(.86)', res: .4, blur: .3, baked: false, round: .3 }
     : { filter: 'brightness(1.12) saturate(.38) sepia(.22) contrast(.72)', res: .4, blur: .4, baked: false, round: .25, haze: .18 };
+  let grainTile = null;   // a small tile of fine noise, for the leather grain of the baked look
+  const grainPattern = g => {
+    if (!grainTile) {
+      grainTile = document.createElement('canvas'); grainTile.width = grainTile.height = 96;
+      const t = grainTile.getContext('2d'), px = t.createImageData(96, 96);
+      let seed = 7; const rnd = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
+      for (let i = 0; i < px.data.length; i += 4) { const v = 96 + rnd() * 64 + (rnd() < .06 ? -40 : 0); px.data[i] = px.data[i + 1] = px.data[i + 2] = v; px.data[i + 3] = 255; }
+      t.putImageData(px, 0, 0);
+    }
+    return g.createPattern(grainTile, 'repeat');
+  };
   const list = await fetch(index).then(r => r.ok ? r.json() : []).catch(() => []);
   const lib = world.userData.librarySlots;
   if (!list.length || !(lib || layout)) return null;
@@ -170,6 +185,18 @@ export async function addShelf({ world, camera, element, current, active, onTake
       if (LOOK.tint) {                               // the scan's warm, sunlit cast
         g.globalCompositeOperation = 'multiply'; g.fillStyle = LOOK.tint; g.fillRect(0, 0, w, h);
         g.globalCompositeOperation = 'source-over';
+      }
+      if (LOOK.grain) {                               // leather grain, faint
+        g.globalCompositeOperation = 'soft-light'; g.globalAlpha = LOOK.grain; g.fillStyle = grainPattern(g); g.fillRect(0, 0, w, h);
+        g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+      }
+      if (LOOK.wear) {                                // edges and corners rubbed paler, as handled leather is
+        const m = Math.max(2, Math.round(Math.min(w, h) * .06));
+        for (const [x0, y0, x1, y1] of [[0, 0, m, 0], [w, 0, w - m, 0], [0, 0, 0, m], [0, h, 0, h - m]]) {
+          const gr = g.createLinearGradient(x0, y0, x1, y1);
+          gr.addColorStop(0, `rgba(255,236,206,${LOOK.wear})`); gr.addColorStop(1, 'rgba(255,236,206,0)');
+          g.fillStyle = gr; g.fillRect(0, 0, w, h);
+        }
       }
       if (spine) {                                   // across the spine: dark at the joints, light on the crown
         const across = g.createLinearGradient(0, 0, w, 0);

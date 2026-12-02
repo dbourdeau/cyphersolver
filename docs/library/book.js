@@ -39,7 +39,7 @@ const formEntry = GEN ? gen.entry : shelfEntry;
 const LETTER = EXT && !VOY && params.get('form') !== 'book' && (params.get('form') === 'letter' || formEntry?.form === 'letter');
 const letterMod = LETTER ? await import('./letter.js') : null;
 // In the Ẓāhirīya room the book on the table gets the room's surface finishes (materials.js): paper fibre, leather grain
-const FINISH = !EMBED && !MOGILA ? await import('./materials.js') : null;
+const FINISH = !DESK ? await import('./materials.js') : null;   // in every room (the desk view keeps it plain)
 const S = EXT ? config.dims.heightMm / 180 : 1;
 // The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
 // x written to a mesh is multiplied by MX, and faces are drawn on the other side. (A negative scale on the
@@ -146,7 +146,8 @@ const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 
 const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
 const HOME_TARGET = HOME.target.clone().multiplyScalar(S);   // the model, not the room, is scaled
 
-scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
+const sky = new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2);
+scene.add(sky);
 const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
 sun.position.set(-1.2, 3.2, 1.6);
 sun.castShadow = true;
@@ -199,13 +200,13 @@ if (MOGILA) {
   setting.querySelector('#archive').hidden = true;
   const note = setting.querySelector('#settingNote');
   if (note) {
-    if (SULTANHASAN) note.textContent = 'A place of prayer and burial: the table stands in the qibla iwan of the mosque-madrasa of Sultan Hasan, before the door of the mausoleum built for him.';
+    if (SULTANHASAN) note.textContent = 'A place of prayer and burial: the table stands in the qibla iwan of the mosque-madrasa of Sultan Hasan, before the door of the mausoleum built for him. It is lit for the hour of your visit, by the sun over Cairo or, at night, the hanging lamps (add ?hour=0-24 to the address for another hour).';
     else note.hidden = true;
   }
   // the room guide: where this room's books are
   const guide = setting.querySelector('#roomGuide');
   if (guide) guide.textContent = SULTANHASAN
-    ? 'This room has no bookcase, and none has been added: open a book from the Catalogue or the Read list.'
+    ? 'This room has no bookcase, and none has been added: the lent books lie on the second table, to the left of yours, and the rest are in the Catalogue.'
     : 'Lent books fill three rows of the low case to the right of the table; the newest lie on the red cabinet under the window. Use the Shelf button to stand in front of them, or the Catalogue to find one.';
   roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
     : import('./mogila/scene.js').then(({ furnishMogila }) =>
@@ -1693,11 +1694,24 @@ if (MOGILA && !SULTANHASAN && !DESK) Promise.resolve(roomReady).then(() => Promi
   .then(([{ addWordmarkSign }, { SIGN }]) => addWordmarkSign(scene, { ...SIGN, camera, anisotropy: maxAniso }))
   .then(sign => { tickers.push(now => sign.update(now)); window.__sign = sign; redraw = true; })
   .catch(error => console.warn('The name board could not be placed.', error));
+// A room that lights itself for the hour (sultanhasan/scene.js: scene.userData.daylight) turns the table book's
+// lights the same way, so the book is shaded as the room is: its sun from the same side, as warm, as strong.
+Promise.resolve(roomReady).then(() => {
+  const d = scene.userData.daylight; if (!d) return;
+  const reach = sun.position.length();
+  sun.position.copy(d.dir).multiplyScalar(reach);
+  if (sun.position.y < .6 * reach) sun.position.setY(.6 * reach);   // keep the book's shadow on the table
+  sun.color.copy(d.sunColor); sun.intensity = 2.2 * Math.max(.08, d.sunIntensity / 1.35);
+  sky.color.copy(d.sky); sky.groundColor.copy(d.ground); sky.intensity = .55 + .35 * d.day;
+  fill.intensity = .35 * (.4 + .6 * d.day);
+  if (d.lamp > .5) { sun.color.set(0xffc27a); sun.intensity = 1.1 * d.lamp; }   // at night the lamplight shades the book
+  renderer.shadowMap.needsUpdate = true; redraw = true;
+}).catch(() => {});
 // the Sultan Hasan model has no bookcase (nothing documents the complex's library): its lent books lie flat on a
 // second reading table (sultanhasan/scene.js), with no label or sign
 if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
   SULTANHASAN ? import('./sultanhasan/scene.js') : MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
-  layout: room?.sultanHasanShelfLayout ?? room?.mogilaShelfLayout ?? null, look: MOGILA && !SULTANHASAN ? 'scan' : 'room',
+  layout: room?.sultanHasanShelfLayout ?? room?.mogilaShelfLayout ?? null, look: SULTANHASAN ? 'table' : MOGILA ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
   onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); },

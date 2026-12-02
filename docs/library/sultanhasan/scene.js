@@ -41,6 +41,41 @@ export function sultanHasanShelfLayout(entries) {
   return { slots, along, outward, centre: centre.clone().setY(.4), stand: centre.clone().addScaledVector(outward, 9).setY(3) };
 }
 
+// Light for the hour of the visit (the visitor's own clock, or ?hour=0-24): the sun where it stands over Cairo
+// (30.05 N) at that hour on today's date, by the usual declination and hour-angle formulas, in local solar time.
+// The qibla iwan is taken to open north-west onto the sahn, with the qibla wall to the south-east: that bearing is
+// approximate (to some ten degrees), which is enough for light. Low sun is warm, high sun white; in twilight the
+// sky cools, and at night only a dim sky and warm lamplight from above remain (no lamp is drawn).
+export function cairoDaylight(hour, date = new Date()) {
+  const rad = Math.PI / 180, lat = 30.05 * rad;
+  const day = Math.floor((date - new Date(date.getFullYear(), 0, 0)) / 864e5);
+  const dec = 23.44 * rad * Math.sin(2 * Math.PI * (284 + day) / 365);
+  const H = (hour - 12) * 15 * rad;
+  const sinEl = Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(H);
+  const el = Math.asin(Math.max(-1, Math.min(1, sinEl)));
+  const az = Math.atan2(Math.sin(H), Math.cos(H) * Math.sin(lat) - Math.tan(dec) * Math.cos(lat)) + Math.PI;   // from north, clockwise
+  // world axes: the camera looks down the iwan (-z) to the north-west, so north-east is +x
+  const N = new THREE.Vector3(Math.SQRT1_2, 0, -Math.SQRT1_2), E = new THREE.Vector3(Math.SQRT1_2, 0, Math.SQRT1_2);
+  const dir = N.multiplyScalar(Math.cos(az)).addScaledVector(E, Math.sin(az)).multiplyScalar(Math.cos(el)).setY(Math.sin(el)).normalize();
+  const elDeg = el / rad;
+  const day01 = THREE.MathUtils.smoothstep(elDeg, -6, 6);              // 0 at night, 1 in daylight
+  const low = 1 - THREE.MathUtils.smoothstep(elDeg, 2, 32);            // how low (warm) the sun is
+  const sunColor = new THREE.Color(0xfff2dc).lerp(new THREE.Color(0xffa25a), low * .85);
+  return {
+    hour, elevation: elDeg, dir, day: day01,
+    sunColor, sunIntensity: 1.35 * THREE.MathUtils.smoothstep(elDeg, -1, 10) * (1 - .35 * low),
+    sky: new THREE.Color(0x2a3350).lerp(new THREE.Color(0xfff4e0), day01).lerp(new THREE.Color(0xffd6a8), low * day01 * .5),
+    ground: new THREE.Color(0x3a2814).lerp(new THREE.Color(0x8a8470), day01),   // at night, lamplight off the floor
+    fill: .4 + .4 * day01,
+    lamp: 1 - day01,                                                    // lamplight at night
+  };
+}
+const visitHour = () => {
+  const q = parseFloat(new URLSearchParams(location.search).get('hour'));
+  if (Number.isFinite(q) && q >= 0 && q <= 24) return q;
+  const d = new Date(); return d.getHours() + d.getMinutes() / 60;
+};
+
 export async function furnishSultanHasan(scene, anisotropy) {
   const wood = new THREE.MeshStandardMaterial({ color: 0x5a3d26, roughness: .84 });
   addReadingTable(scene, wood, {
@@ -70,9 +105,17 @@ export async function furnishSultanHasan(scene, anisotropy) {
     if (object.material.map) object.material.map.anisotropy = anisotropy; } });
   scene.add(room);
 
-  // The model has no baked light: a sky/ground fill plus a low sun through the iwan opening.
-  const fill = new THREE.HemisphereLight(0xfff4e0, 0x8a8470, 0.8); fill.name = 'Sultan Hasan fill';
-  const sun = new THREE.DirectionalLight(0xfff2dc, 1.25); sun.name = 'Sultan Hasan sun';
-  sun.position.set(-40, 90, 50); scene.add(fill, sun);
+  // The model has no baked light: a sky/ground fill and the sun for the hour of the visit (cairoDaylight).
+  const light = cairoDaylight(visitHour());
+  const fill = new THREE.HemisphereLight(light.sky, light.ground, light.fill); fill.name = 'Sultan Hasan fill';
+  const sun = new THREE.DirectionalLight(light.sunColor, light.sunIntensity); sun.name = 'Sultan Hasan sun';
+  sun.position.copy(light.dir).multiplyScalar(120); scene.add(fill, sun);
+  if (light.lamp > 0) {   // at night the iwan's hanging lamps (modelled in room.glb) give the light, from above
+    for (const z of [-6, -34]) {
+      const lamp = new THREE.PointLight(0xffc27a, 520 * light.lamp, 0, 2); lamp.name = 'Sultan Hasan lamplight';
+      lamp.position.set(0, 17, z); scene.add(lamp);
+    }
+  }
+  scene.userData.daylight = light;   // book.js turns the table book's own lights to match
   return room;
 }
