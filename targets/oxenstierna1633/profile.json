@@ -101,7 +101,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Clear Swedish and Latin with a 1633 two-digit homophonic alphabet in contiguous 2-to-3-code blocks (12-82), a 16-code null block (84-99), letter-pair function codes (aa., c., ee., ll., mm., rr., t., tt., u., uu.), and a German-alphabetical 3-to-4-digit nomenclator (up to ~3841); R4341 (1635), with a different nomenclator, is now targets/salvius1635.",
+  "summary": "Clear Swedish and Latin with a 1633 two-digit homophonic alphabet in contiguous 2-to-3-code blocks (12-82), a null block in 84-99 (12 null codes in key.tsv), letter-pair function codes (aa., c., ee., ll., mm., rr., t., tt., u., uu.), and a German-alphabetical 3-to-4-digit nomenclator (up to ~3841); R4341 (1635), with a different nomenclator, is now targets/salvius1635.",
   "symbol_kind": "digits and letters",
   "digit_groups": {
    "width": "2-4",
@@ -137,7 +137,7 @@
   "word_division": "kept",
   "doubled_letters": "written twice",
   "sibling_key": "none",
-  "notes": "R4338 (8/18 June 1633), R4339 (27 June 1633 OS) and R4340 (15 August 1633) share one 1633 key: non-alphabetical contiguous homophonic letter blocks (12-82) + null block (84-99) + German-alphabetical nomenclator (~100-3841) + letter-pair function codes. R4341 (1/11 Feb 1635) is shown from P2 glosses (glosses_r4341.tsv, check.md) to use a separate 1635 nomenclator extending past 5178 and belongs in its own target folder. The archive's key list names a Tungel 1633 key, not needed here because E 708 is Salvius's volume (Brice Dudout, 14 Nov 2026; confirmed by JAS/JASalvius signatures on the leaves, 25 Nov 2026)."
+  "notes": "R4338 (8/18 June 1633), R4339 (27 June 1633 OS) and R4340 (15 August 1633) share one 1633 key: non-alphabetical contiguous homophonic letter blocks (12-82) + null block (84-99) + German-alphabetical nomenclator (~100-3841) + letter-pair function codes. R4341 (1/11 Feb 1635) is shown from P2 glosses (glosses_r4341.tsv, check.md) to use a separate 1635 nomenclator extending past 5178 and is now targets/salvius1635. The archive's key list names a Tungel 1633 key, not needed here because E 708 is Salvius's volume (Brice Dudout, 14 Nov 2026; confirmed by JAS/JASalvius signatures on the leaves, 25 Nov 2026)."
  },
  "conditions": {
   "prior_solution": {
@@ -238,6 +238,12 @@
    "kind": "verification",
    "what": "R4341 split into targets/salvius1635/ under the one-key rule, on the evidence of check.md section 4 (Prabal Gupta, 25 Nov 2026): 0 code numbers shared with 1633, 6 words with different codes, non-matching alphabetical bands. glosses_r4341.tsv moved unchanged; the R4341 document entry and its gaps removed from this profile.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Second reader's review of the page applied: test described as a character 4-gram model from a Latin word list; R4339 summary corrected to what the reading supports (a jealous party drawing Holstein into a balance; a refusal by a party in code to condole); null block stated as 12 codes in 84-99, as in key.tsv; key.tsv linked in docs/keys.json.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -321,7 +327,8 @@
     "cipher_words": 106,
     "holes": 44,
     "read_share": 0.585,
-    "summary": "Johan Adler Salvius reports from Lubeck on 27 June 1633 OS to Axel Oxenstierna on his negotiations with the Lubeck council, their evasive delay, Danish anti-Swedish balance moves, Lubeck's refusal to offer condolences on Gustavus Adolphus's death, and Saxon envoy Friedrich Lebzelter's arrival urging separation from Sweden (37 nomenclator/letter codes remain open)."
+    "summary": "Johan Adler Salvius reports from Lubeck on 27 June 1633 OS to Axel Oxenstierna on his negotiations with the Lubeck council, their evasive delay, a jealous party's moves to draw Holstein into a balance against Sweden, a refusal (by a party in code) to offer condolences on Gustavus Adolphus's death, and Saxon envoy Friedrich Lebzelter's arrival urging separation from Sweden (37 nomenclator/letter codes remain open).",
+    "note": "3 Dec 2026: the pieces outside the 25 Nov crops (salutation line 1, f. 29r with the closing and dateline) are in transcription_r4339_additions.txt; they hold no cipher, so the count is unchanged. The passage after the catchword 'motte' is on no DECODE image."
    }
   ],
   "notes": "Split on 14 Oct 2026 from riksarkivet1628. Updated 25 Nov 2026 (Issue #922): 1633 homophonic alphabet, null block, and 55 nomenclator/function codes (116 rows total in key.tsv) recovered from R4338/R4340 glosses; R4339 transcribed across all scanned pages and mechanically decoded (62/106 cipher groups complete, 44 holes -> decoded, not read); R4341 proven to use a separate 1635 nomenclator. 3 Dec 2026: R4341 (1/11 Feb 1635, separate 1635 nomenclator) split into targets/salvius1635/; R4339's missing pieces (salutation line 1, f. 29r) read on the DECODE images: no cipher group, count unchanged (62/106)."

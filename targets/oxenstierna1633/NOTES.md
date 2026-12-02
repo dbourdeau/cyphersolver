@@ -38,7 +38,7 @@ committed). DECODE dates them 1646 and has no sender, receiver or language. From
 - **R4339, 37 unvalued nomenclator/letter codes (43 occurrences) + trailing `20.18` on `P3_L12`** - blocker: `open-codes`; these codes do not appear among the glosses of R4338 (P1-P2) or R4340 (P3). R4339 therefore remains `decoded, not read` (62/106 cipher groups complete mechanically, 59/106 excluding 3 syntactically uncertain `tt.` occurrences).
 - **R4339, the text between the catchword "motte" (end of f. 27v) and "Credijt" (head of f. 29r)** - blocker: needs-physical-access; on none of DECODE's four images (under the Postscriptum slip pasted on f. 28r, or on f. 28v, not photographed); E 708 is analog only at Riksarkivet. Whether it holds cipher groups is unknown. (The salutation line and f. 29r were read on 3 Dec 2026: no cipher.)
 - **R4340, Pages 1-2** - blocker: `not-attempted`; not in the crops transcribed on 25 Nov 2026 (they may carry contemporary glosses for some open codes in R4339).
-- **Printed edition AOSB II:14 (*Brev från Johan Adler Salvius*, 2012, ISBN 978-91-7402-411-1)** - blocker: `needs-physical-access`; no open-access PDF found online and automated queries to `sok.riksarkivet.se/oxenstierna` did not return individual letter texts; physical/library check needed to see whether these four letters are printed in full or summarized and whether the editors resolved the unglossed codes.
+- **Printed edition AOSB II:14 (*Brev från Johan Adler Salvius*, 2012, ISBN 978-91-7402-411-1)** - blocker: `needs-physical-access`; no open-access PDF found online and automated queries to `sok.riksarkivet.se/oxenstierna` did not return individual letter texts; physical/library check needed to see whether these three letters are printed in full or summarized and whether the editors resolved the unglossed codes.
 
 ## Escalation
 
@@ -124,5 +124,5 @@ https://de-crypt.org/decrypt-web/RecordsView/4339).
 own folder, [`targets/salvius1635/`](../salvius1635/NOTES.md), with its own profile; `glosses_r4341.tsv` moved there
 unchanged (`git mv`), and Prabal Gupta's transcription credit goes with it. `check.md` (his file, unchanged) keeps the
 comparison in its section 4 and names the gloss table at its old place. The R4341 document entry and its gaps are removed
-from this profile. Catalogue entry 1614 still names R4338-R4341; a separate entry for R4341 would go through the vetting
+from this profile. `transcription_r4339.txt`'s coverage header and the Coverage notes of `reading.md` (Prabal Gupta's files, left unchanged) are superseded on these points by this check: f. 29r is the closing, not a wrapper or blank leaf, and the only missing text is the passage after "motte". Catalogue entry 1614 still names R4338-R4341; a separate entry for R4341 would go through the vetting
 gate, not by hand, and is not made here.

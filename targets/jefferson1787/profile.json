@@ -754,6 +754,12 @@
    ],
    "what": "Outside check of issue #1144 (Willy Nilsson, with OpenAI Codex). Ford 1904 (Federal Edition vol. V p. 352, OLL PDF page 372) read on the page image by one AI reader: 33 groups, 1547 1406 610 943 708 1111 173 1363 1411 1001 1246 | 1250 501 1418 1339 | 390 758 808 830 | 1064 520 1506 773 1363 1508 1268 1209 1017 1128 1196 70 519 1401, the same as the issue's Ford column at every position. Not reached: the Adams Papers Early Access record (Founders Online answered with an AWS WAF bot check), Ford 1894 (archive.org file hosts refused by the session's network), HathiTrust (Cloudflare check). Added as a print-sourced transcription (transcription/tj_17870928_print.tsv, ct/tj_17870928_print.txt), with the decryption by key.tsv unedited (texts/tj_17870928_print_decryption.txt) and a reading with the editors' words marked as holes; the press-copy reading kept. Counted in the strict count, marked as from print (decision by Daniel Bourdeau, 2-3 Dec 2026): 9 of 21 cipher words, read_share 0.429, state read in part (before: decoded, not read, 0.0). Target fraction_read about 0.96 -> about 0.95 (estimate). Class unchanged (read in part).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Recount after a second reader's review: the postscript reading (texts/tj_17870928_print_reading.txt) has 20 cipher words and 11 holes, not 21 and 12: 9 of 20, read_share 0.45 (0.50 with the Adams 1565 once seen). Target about 1,220 words, 56 holes, about 0.95 (unchanged). The group count 1,868 of 1,917 noted as including the 30 press-copy positions (grade M).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -779,7 +785,7 @@
   "class": "read in part",
   "key": "partial",
   "fraction_read_method": "estimated",
-  "fraction_read_source": "Cipher words only, hand count of the 18 reading files with words: about 1,221 words (variant and syllable fragments joined), about 57 holes, so about 0.95 of the words of the readings (3 Dec 2026: the 28 Sep 1787 postscript added from print, 21 cipher words, 12 holes; 16 Nov 2026 before it: about 1,200 words, about 45 holes, 0.96). This is an estimate: fragments of words in the files make the word count approximate. The 1,868 of 1,917 counted groups (0.974) of reading.tsv are a count of groups and do not include the postscript. Before 16 Nov: 0.974 (groups).",
+  "fraction_read_source": "Cipher words only, hand count of the 18 reading files with words: about 1,220 words (variant and syllable fragments joined), about 56 holes, so about 0.95 of the words of the readings (3 Dec 2026: the 28 Sep 1787 postscript added from print, 20 cipher words, 11 holes; 16 Nov 2026 before it: about 1,200 words, about 45 holes, 0.96). This is an estimate: fragments of words in the files make the word count approximate. The 1,868 of 1,917 counted groups (0.974) of reading.tsv are a count of groups; they include the 30 positions counted on the blotted press copy of the postscript, read from the editors' text (graded M), not the 33 printed groups. Before 16 Nov: 0.974 (groups).",
   "fraction_read": 0.95,
   "codes_open": {
    "open": "unknown",
@@ -820,7 +826,7 @@
   ],
   "gaps": [
    {
-    "item": "TJ to Adams 28 Sep 1787 coded P.S.: 12 of 21 cipher words not given by key.tsv (channel, decided, arranging, two empires, see, recall, their, officers, Dutch service)",
+    "item": "TJ to Adams 28 Sep 1787 coded P.S.: 11 of 20 cipher words not given by key.tsv (channel, decided, arranging, two empires, see, recall, their, officers, Dutch service)",
     "blocker": "no-key-material",
     "detail": "groups 610, 943, 1411, 1246, 1250, 501/581, 390/590, 758, 808, 1064, 1506, 773, 1268, 70, 519, 1401 have no key.tsv value; transcription from print only (Ford 1904 seen; the Adams Early Access variants at 13, 16, 24 not seen, Founders Online bot check); the RC at the Massachusetts Historical Society not seen"
    },
@@ -942,14 +948,14 @@
     "reading": "texts/tj_17870928_print_reading.txt",
     "summary": "Jefferson's postscript to Adams that France is arranging with the two empires; written by mistake in the Barclay code, which Adams could not read.",
     "language": "en",
-    "read_share": 0.429,
+    "read_share": 0.45,
     "state": "read in part",
-    "note": "3 Dec 2026: the transcription is FROM PRINT, Ford 1904 (Federal Edition vol. V p. 352), all 33 figures seen on the page image; the Adams Papers Early Access record (reported by Willy Nilsson, issue #1144, with variants at 13 581, 16 590, 24 1565) and Ford 1894 were not reached (bot check; network). Counted in the strict count by decision of Daniel Bourdeau (2 Dec 2026), marked as from print: cipher words only, sure words only, 9 of 21 words given by key.tsv, 12 holes (read_share 0.429); with the Adams form 1565 = their at 24, once seen, 10 of 21 (0.476). The press-copy reading (ct/tj_17870928.txt, 30 positions with ?) is kept beside it. Before: 0.0, decoded, not read (no transcription).",
+    "note": "3 Dec 2026: the transcription is FROM PRINT, Ford 1904 (Federal Edition vol. V p. 352), all 33 figures seen on the page image; the Adams Papers Early Access record (reported by Willy Nilsson, issue #1144, with variants at 13 581, 16 590, 24 1565) and Ford 1894 were not reached (bot check; network). Counted in the strict count by decision of Daniel Bourdeau (2 Dec 2026), marked as from print: cipher words only, sure words only, 9 of 20 words given by key.tsv, 11 holes (read_share 0.45); with the Adams form 1565 = their at 24, once seen, 10 of 20 (0.50). The press-copy reading (ct/tj_17870928.txt, 30 positions with ?) is kept beside it. Before: 0.0, decoded, not read (no transcription).",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-12-03",
-     "note": "The reading is the Jefferson Papers' English laid over the 33 groups printed by Ford 1904; key.tsv gives 9 of the 21 cipher words (very, good, that, this, court, is, them, in, the) and the sentence builds only with the editors' words. From print: no manuscript seen."
+     "note": "The reading is the Jefferson Papers' English laid over the 33 groups printed by Ford 1904; key.tsv gives 9 of the 20 cipher words (very, good, that, this, court, is, them, in, the) and the sentence builds only with the editors' words. From print: no manuscript seen."
     }
    },
    {
