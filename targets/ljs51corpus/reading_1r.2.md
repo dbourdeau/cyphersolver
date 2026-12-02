@@ -573,3 +573,25 @@ The metre used to locate the wrong words in verse 2 (2 Dec 2026, later; no readi
   missed at either line end. Word 6: 6.8 is a bare thin upright close against the right side of the r sign 6.9, with
   a faint red mark of its own; it is the least certain sign of the three words, and was read as one letter. Not
   resolved. The proposal is unchanged; verse 2 stays not deciphered.
+
+## Sign 6.8 examined (2 Dec 2026)
+
+Sign 6.8 examined (2 Dec 2026, later):
+- The sign. A bare thin upright, the height of its neighbours, with no dots, in the same thin ink as 6.7. Set beside
+  all 76 signs of the page it has no twin: no other sign is a bare upright (the slanted stroke at 2.2, 2.4 and 7.4 is
+  part of the b sign, with its angle and dot). It is not a word divider (those are three dots over a stem that starts
+  lower), and not part of the r sign 6.9: 6.11, 3.5 and 4.10 are the same r sign with no stroke, and the reader gave
+  6.8 a red letter of its own.
+- Its red letter. With red and black separated, the mark over 6.8 is a small shallow cup, about 30 by 18 px, with a
+  short rising right arm and no dot left; the top of the black upright starts just under it, where a dot below would
+  sit. The speck to its left belongs to 6.9. Cut by hand and given to the red-hand classifier (`solve_1r2/red68.py`,
+  5 seeds, 5 thresholds): ب first in all three cuts (0.16 alone, 0.26 with the stroke top, 0.36 with the speck at its
+  left), س second (0.13-0.24); ل, ن, د and ذ are at 0.05 or below. Controls cut the same way on the same line:
+  6.4 ل 0.73, 6.11 ر 0.68, 6.6 ا 0.50, 6.7 ل 0.35 (all right); 6.3 gives ب 0.19 over ت 0.17 (right letter second).
+- Call: 6.8 is most likely ب, a second sign for that letter, and word 6 البراري ("the wilds"); س (السراري) is the
+  runner-up. د and ذ (الدراري, الذراري) are now unlikely on the ink. Confidence low to medium: at this classifier
+  score the control was right about three times in four.
+- The metre is not helped: البراري scans like الدراري, so the missing syllable is still to be found in word 3, 4 or 6.
+- Tried on the way: the compiler's comment (وجعل [..] الالف واحدا) might say the lam and the alif were given one sign.
+  The word before الالف is too faint to read on the master image. Tested with `solve_1r2/metre11.py`: putting
+  lam-alif at any single sign of verse 2 does not let the line scan with real word shapes. Not supported.
