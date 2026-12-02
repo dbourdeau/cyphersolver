@@ -426,6 +426,7 @@ Passes that took leads already found and checked them against the vetting bar (R
 | [`vetting_2026-11-25_geniza_and_backlog/`](vetting_2026-11-25_geniza_and_backlog/) | Vetting, Daniel Bourdeau (2026-11-25) |
 | [`vetting_2026-11-26_geniza_b5652_k57/`](vetting_2026-11-26_geniza_b5652_k57/) | Vetting, Geniza B 5652 verso and T-S K5.7 (2026-11-26) |
 | [`vetting_2026-12-02_mcbratney_loose_ends/`](vetting_2026-12-02_mcbratney_loose_ends/) | Loose ends from the Code Breaking project (Malcolm McBratney), 2 Dec 2026: corrections to catalogue 2746, 496, 2554-2556, lead 1564 and the Villero... |
+| [`vetting_2026-12-03_mcbratney_corsi2391/`](vetting_2026-12-03_mcbratney_corsi2391/) | Catalogue 2391 (Corsi, ASF MAP CXXXVII): tidy the fields that still disagree with doc 622 being a copy of 623, 3 Dec 2026 (Malcolm McBratney) |
 
 ## Lead batches sent by contributors
 
