@@ -5789,6 +5789,22 @@
    "by": "Brice Dudout (with Claude)",
    "year": 1469,
    "note": "Simple substitution of about 21 invented signs for German letters, word division kept; one stroke sign read d or b, one h or ch, one u or v. Recovered from letter 1 (Landesarchiv NRW AA 0582 B 2 fol. 120) by frequent words, frozen and tested on letter 2 (fol. 121): lexical coverage 0.580 / 0.548 against at most 0.073 for 200 permuted keys, pre-registered verdict partial."
+  },
+  {
+   "id": "k-dudout-courtin1657",
+   "label": "Courtin's nomenclator to Charles X Gustav, 1657, rebuilt by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1657,
+   "note": "French nomenclator of one- and two-figure numbers with or without a mark above (letters, syllables, words); 78 values rebuilt by hand from cribs in the clear text of images 068-069 of Riksarkivet R0003500 and frozen, 8 more added after the freeze. Not validated: the pre-registered held-out test on image 070 failed (S1 0.814 against 0.85)."
+  },
+  {
+   "id": "k-decode-r4201",
+   "label": "Riksarkivet Chifferklaver låda II 82 (DECODE R4201), cover names of Cyprianus Bullenkopf",
+   "kind": "DECODE key record",
+   "by": "'Cyprianus Bullenkopf' (folder: C. von Below)",
+   "year": null,
+   "note": "German memorial to the Reichs-Canzler proposing about 25 cover letters, signs and cover names for princes, states and the Hanse towns (Creditor 1-6 = Lübeck ... Wismar). Dated 1657 on the archive folder; the princes named point to before 1632 (Sigismund III d. 1632; Hans Albrecht II d. 1636; inference, not checked in the literature)."
   }
  ],
  "links": [
@@ -9445,6 +9461,12 @@
    "target": "heinsberg1469",
    "how": "rebuilt from",
    "note": "recovered from letter 1 ciphertext-only, frozen, tested on the held-out letter 2; both letters read in part on the strict count"
+  },
+  {
+   "key": "k-dudout-courtin1657",
+   "target": "courtin1657",
+   "how": "rebuilt from",
+   "note": "rebuilt from cribs in the clear text of the letter; 213 of 216 cipher words read by sense, 207 sure; held-out test failed, key not validated"
   }
  ],
  "sources": [
@@ -12557,6 +12579,11 @@
    "key": "k-villeneuve1737-lasry",
    "target": "villeneuve1737maurepas",
    "note": "page 1 of Lasry's Otter key (144 codes) against K2: 2 of 69 shared codes agree, as many as the best of 200 random re-pairings; a different key (2 Dec 2026)"
+  },
+  {
+   "key": "k-decode-r4201",
+   "target": "courtin1657",
+   "note": "a German cover-name code with no letter values and no number above 6; the six numerals it shares with Courtin's key all conflict: a different key (2 Dec 2026)"
   }
  ]
 }

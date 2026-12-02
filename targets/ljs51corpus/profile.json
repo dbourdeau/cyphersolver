@@ -7211,14 +7211,133 @@
    ],
    "what": "1r.2 signs 5.12 and 6.1. 5.12: red letter is an upright with a round mark at its lower right; against the reader's own letters (ط an upright with a loop to the right, 7 examples; ه a plain ring, 43) it is ط, although the classifier, trained on few ط, says ه 0.43 (no control run on the imbalance). 6.1: the sign has the build of the ي sign of 4.4, 4.14, 6.5; its red is specks only. 6.2 is ه (plain red ring). So the letters either side of the divider at the end of line 5 are بالمط and يه, the letters of بالمطيه; the letters are kept and the divider is left unexplained. The metre is unchanged, one syllable short.",
    "result": "partial"
-   },
-   {
+  },
+  {
    "kind": "verification",
    "technique": [
     "manual reconstruction"
    ],
    "what": "106v.6 sign snippets checked against image 0217 by drawing the viewer's boxes (docs/library/signs.json) and comparing with targets/qaysarani1350/transcription.txt. Lines 3-7: every lettered box is the transcribed sign. Line 1: the box lettered J is the small plain alif above the line (not a cipher sign; un-lettered), and J, K and T before the second divider have no box. Line 2: no box was lettered; seven confident boxes lettered (K M H N K H Z, sign_relabels.json adds), those on the divider and the damaged patch left open, and Y D M at its right end have no box. Sign list: 81 of 89 signs placed under 21 labels (J has none).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2: the reference set of the red reader's letters was cleaned after the user pointed out six wrong cuts: all 1,000 labelled cuts checked by eye on numbered sheets, 67 dropped (two letters in one cut, blobs, wrong letter), classifier retrained. Same held-out pages and test letters: 0.93-0.97 before, 0.94-0.98 after on crisp letters; no clear change on faded ones. Verse 1 control 30 of 40 before, 29 of 40 after. Verse 2 top letters the same at 31 of 37 signs; 6.2 ه firmer (0.59). Hand cut of 5.12 now ه 0.63, ط 0.10, so the classifier does not support ط there; the ط call rests on the form alone and is lowered.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 5.7 (the triangle, end of word 3). Red letter enlarged with red and dark ink separated and set beside the reader's own د (36) and open ه (8): thin hook, heavy foot to the lower left, not curling back, so د. Classifier on hand cuts cannot separate the two (د 0.35 / ه 0.26 and ه 0.40 / د 0.31). د kept, medium to high; ه the only alternative (word 3 جاد, عاد, حاد, or جاه). The metre is not helped: word 3 has three signs with a medial alif and cannot carry the third syllable the scan needs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 5.5 (first sign of word 3). Red letter enlarged and set beside the reader's ح (15), ج (18), خ (7) and ع (41): closed head and figure of a 2, so the ح family and not ع; no dot above, and only a faint speck at the right where his ج has a heavy dot. Classifier on hand cuts ح 0.42-0.48, ع 0.14-0.21, ج 0.08-0.13. Call ح, medium. Word 3 حاد; the verse corpus has حاد بالمطايا once (the camel driver), the only line with any candidate before بالمط. Metre unchanged, one syllable short.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 4.12 (first sign of verse 2). Sign: a tall wavy stroke, used once, no twin. Red: a lumpy diagonal rising from a tick at the lower left, the build of the known red ك of 4.5 on the same page, not of the م of 2.11/2.13 or the س of 3.8. Classifier on hand cuts says س (0.29 alone, 0.72 with the tick) but misses the known س and ك of verse 1. ك kept from the form, low to medium; كتي and ستي are not usable words; a three-syllable first word does not repair the metre.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 4.13. The sign is the ت sign of 6.3 and 4.1 stroke for stroke (stem, loop, base stroke), and is neither the ن sign (2.16, 3.3, 7.5) nor the م sign (2.11, 2.13), so ت by the sign, medium to high. Its red is broken: the two ends of a bowl and one mark above; classifier nothing usable. Correction to the previous step: the tick counted as the foot of the letter over 4.12 lies inside the box of 4.13 and belongs to its bowl, so the ك likeness for 4.12 falls away; 4.12 is open between م and ك. Word 1 [.]تي: متى or فتى. Metre unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 sign 4.14 (last sign of word 1). Sign: two smudged bars joined at the left, the two-bar ي sign of 6.5 and 7.8, not the ن or ه sign. Red: a well-kept dotless U, which fits the bowl form of the reader's ي (2.15) and equally his ن (3.3); classifier not usable (ه 0.30, ي 0.16, ن 0.13; it also calls the known ن of 3.3 ه). ي kept on the sign, medium. An unboxed dark mark left of the sign at the line end may be the rest of a divider. Word 1 stays [.]تي; metre unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 word 8 sign by sign. The faint sign at the end of line 6 is a sign with a red speck, not made out (nearest the م sign of 2.6). 7.1 is the sign of 6.12 stroke for stroke. 7.2 is a worn knot of the size and build of the ر sign: ر, low. Nothing at the start of line 7 is a sign. Word 8 is [.]ير at best; not fixed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "1r.2 verse 2, joint pass: every letter each sign now allows, every fitting word of the verse lexicon with its attested scansions, the whole line tested as tawil. No line scans with the letters as called, with all open signs free, with the divider after 5.12 kept or ignored, with any one or two short words given up, with a letter added anywhere, or with a short word added between words. The few scanning runs need a three-letter word to carry four syllables and are not lines. At least two things in the transcription are wrong, or the line is not in the metre of verse 1 (not tested).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 verse 2, plaintext under the repair tissue re-examined with four enhancements (grey high-pass at two scales, blue channel, L minus b*). Line 10 opens with verse 1; the line that should carry verse 2 shows nothing legible; the exposed words [م]شكور and مطاع شديد lower down are not words of the proposal and do not rhyme with verse 1, so they belong to other text. The manuscript-wide sign search proposed as a first route had already been run (alphamatch.py, negative).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 verse 2, every sign of the words graded medium set beside the verse 1 signs of its letter. Eighteen signs hold. 5.2 does not: it is tall and narrow (box width/height 0.64) with a small loop over a larger one, the build of the ل sign (0.45-0.66), not the wide ر triangle (0.77-1.57); its red letter is a small hook, ر 0.24 by the classifier. Sign and red disagree; with ل the group ش ل ي ف/ب is no word. شريف kept as the only word, grade lowered to low.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 word dividers recounted on lines 4-7 from enlargements: 4.1|, 4.4|, 4.6|, 4.11 itself a divider, 5.4|, 5.7|, 5.12|, 6.2|, 6.5|, 6.12|, 7.2|, 7.5|, 7.9|. None missed, none extra; the ten-word division of verse 2 stands.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "1r.2 verse 2 tested in fourteen metres (joint4.py): tawil, basit, kamil, wafir, rajaz, sari, ramal, khafif, mutaqarib, munsarih, madid, hazaj, mujtathth, mutadarik. With hand scansions of each word it fits none; with one word freed only rajaz, and only without بالمطيه. Fits reported on lexicon scansions rest on impossible vowellings and are not counted. The line as transcribed is not verse in any of them: prose, or two or more letters still wrong.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2 search for another copy repeated (web searches for the wording of verse 1 and for the sender with the treatise): nothing. Gotha A 2758 is a different text. No second witness online.",
+   "result": "failed"
   }
  ],
  "outcome": {

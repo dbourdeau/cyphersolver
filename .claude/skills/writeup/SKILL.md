@@ -161,8 +161,11 @@ place agrees. A claim about people or history that the target's sources do not c
 not from the sources and was not checked here.)" or is cut. Credits follow `profile.json` and the contributor's own
 notes, never a guess from git authorship. Required parts, in order:
 
-1. `<head>`: `<title>Short name (dates) — Read / Read in part / Not a cipher / Attempted</title>`, a one-paragraph
-   `<meta name="description">`, `<link rel="stylesheet" href="style.css">`.
+1. `<head>`: `<title>Short name (dates)</title>`, a one-paragraph `<meta name="description">`,
+   `<link rel="stylesheet" href="style.css">`. Do not end the title with "Read" or "Read in part": when the title has
+   no word for a cipher (cipher, code, decipherment ...) the build adds the outcome badge from the profile's
+   `outcome.method`, e.g. "— cipher, known key applied, partial". A title that already names the cipher is left as
+   written; add "— Not a cipher" or "— Attempted" yourself where that is the outcome.
 2. `<!-- site:nav -->` on its own line right after `<body>`.
 3. `<section class="hero">`: optional `<div class="cipherstrip">` (a line of the cipher, a line of its reading,
    a few key equivalences); `<p class="kicker">place → recipient · cipher type · dates · outcome</p>`; `<h1>`;
@@ -320,7 +323,7 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   Read after matching with key from external sources / Read with known key / Read from existing decipherment / Not
   solved / Not applicable). Six columns: Target (name, place, dates, shelfmark, catalogue item and class), Date (of
   the document), Landed (work date), Extent (complete / partial / &mdash;), Result (what was deciphered and what is
-  open), Where: `` [`targets/<folder>/`](targets/<folder>/) · [write-up](https://dbourdeau.github.io/cyphersolver/<slug>.html) ``.
+  open), Where: `` [`targets/<folder>/`](targets/<folder>/) · [write-up](https://cyphersolver.com/<slug>.html) ``.
   The Where link is what marks the row as written up; without it the row lists as "notes only".
 - `SOLVED_CATALOGUE.md` (solved and partly read only): next number, same columns as the rows above it.
 - `SOLVED_RANKING.md` (solved and partly read only): one row in the single `## Composite ranking` table, inserted
@@ -421,7 +424,7 @@ Stage by explicit path: the new page and its images, `_manifest.py`, `_dates.jso
 `docs/*.html`, the ledgers touched, `decode_updates/queue.json`. Never `git add -A`: the shared tree carries other sessions' work. Commit subject
 `Site: write-up for <who to whom>, <dates> (<shelfmark>)`, body listing what each surface got, as in `git log
 --grep='^Site:'`. Push to `main` (`git push origin HEAD:main` from a worktree) and confirm
-`https://dbourdeau.github.io/cyphersolver/<slug>.html` after the Pages build.
+`https://cyphersolver.com/<slug>.html` after the Pages build.
 
 ## 4a. Keeping a finished page true
 

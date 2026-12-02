@@ -47,8 +47,12 @@ TARGETS = ROOT / 'targets'          # one folder per cipher target
 def tdir(folder):
     """A target's folder: targets/<name>, or a nested research folder named from the root (research/gallica_sweep/x)."""
     return TARGETS / folder if (TARGETS / folder).is_dir() or not (ROOT / folder).is_dir() else ROOT / folder
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
-SURVEYS = {'solved', 'highlights', 'top25', 'ljs51corpus'}
+SITE = 'https://cyphersolver.com/'
+# The site was at dbourdeau.github.io/cyphersolver/ until 3 Nov 2026, and every address there redirects to the same
+# page on cyphersolver.com. Ledger rows are written with SITE; a row from an older branch may still carry the old
+# address, so anything that reads a write-up link out of a row accepts both (SITE_RE, then the page's slug).
+SITE_RE = r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/'
+SURVEYS ={'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
 TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
 # Research notes on a lead, kept out of the write-ups on purpose: Ibn Ezra's 1139 letter stays lead 2885 in
@@ -96,7 +100,7 @@ def readme_rows():
         if len(cells) < 4: continue
         where = cells[-1]
         rows.append(dict(section=sect, target=cells[0], where=where, line=line,
-                         slugs=set(re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)),
+                         slugs=set(re.findall(SITE_RE + r'([a-z0-9-]+)\.html', where)),
                          dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
     return rows
 
