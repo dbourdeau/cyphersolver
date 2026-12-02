@@ -64,7 +64,7 @@ deciphered.
 | 3 Mar 1915 | Tokyo → Laisaosang | Thirst[y] for hearing from you. Answer. |
 | 6 Mar 1915 | Tokyo → Laisaosang | I a[pp]rehend you going to desert me. Is it true? Tell definitely once for all to me. I shall a[pp]reciate you more for the honesty. |
 | 7 Mar 1915 | Tokyo → Laisaosang | Why not give me comforts? |
-| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going … I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (middle passage not deciphered) |
+| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going to [se]nd you t… cable. Two of {yours came in at once, one for Iwas, one for} m[e]. [N]othi[n]g {had happened}. I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (groups 7-14 after issue #1145 by Willy Nilsson, see NOTES) |
 | 11 Mar 1915 | Tokyo → Laisaosang | What make ye cabled me so urgent yesterday? Re[p]ly by ci[p]her. Must write it at home, never do it in office, for [t]hey see. You don't use code book, so they can get our secrets by guessing. Write me often, [p]lease do. |
 | 12 Mar 1915 | Tokyo → Laisaosang | Shall I tell father that you coming by Korea? Answ[er]. |
 | 15 Mar 1915 | Tokyo → "Miss Nit", steamer Korea (wireless) | Who coming with you? Do father know when to meet ye? Are you land Kobe or Yoko? Re[p]ly [q]uick so that I may know what to do for your landing. Love. |
@@ -344,3 +344,26 @@ Willy Nilsson (@WillyNilsson), with OpenAI Codex (GPT-6.2 Astra, Ultra) and a se
 - **Checked here from the issue text alone** (review of 2 Dec 2026, scratch script, not committed): the key of `decipher.py` (au bg cs eo fj hy ir kz lt mw nv qx; d, p unchanged) applied to the issue's 24-group transcription gives exactly its literal output, and groups 1-6 and 15-24 give Brice Dudout's published words, so the transcription is of this telegram and the gap is groups 7-14.
 - **Proposed reading of groups 7-14** (after "I just goin[g]"): "to s[e]nd you t... two of your[s came in] at once, one f[o]r [Iwa-], one for [me]. [Nothing had happened]." By the issue's own table, 47 of the 80 positions agree with both the transcription and the proposal, 6 differ, 14 are indistinct and 13 have no proposal. Groups 7, 9, 11 and 13 rest on the letters ("to s[e]nd you t", "..two of you", "once one for", "m[e] nothing h"); group 8 is entirely open; group 12 ("[Iwa-]") and group 14 ("[ad happened]", 3 agree, 3 differ, 4 untested; `qq` for `pp`, as on 6 Mar) rest on context: the delivery forms of frames 0226-0227 (an inquiry to "Iwa-" received 3.38 pm on 9 Mar, one to Rosamonde at 4 pm) and the plain reply of 10 Mar on frame 0224 ("Nothing happened perfectly well thanks"). Under this project's conventions most of it would be probable or conjectural, not sure.
 - **What is owed**: a look at B03050087700 images 4-6 (frames 0224-0227) to confirm the form, the 24 groups, the header figure and the 6-7 March location; then the ciphertext into `ciphertext_checked.txt`, the gap re-worded, and the reading of groups 7-14 marked sure / probable / conjectural. The page reading is changed only after Brice Dudout has commented (the reading is his).
+
+## 9 March 1915, groups 7-14: Brice Dudout's comment on issue #1145 (added 2 Dec 2026)
+
+Contributed by Brice Dudout, with Claude Opus 5.5 agents. Credit for the proposal and the location of the form:
+**Willy Nilsson (@WillyNilsson), issue #1145** (with OpenAI Codex). Files: `dudout/1915-1145/` (README and
+`groups-9mar-g7-g14.tsv`).
+
+- **Location confirmed** on a working copy of the JACAR PDF (no image committed): B03050087700, image 5, frame 0225.
+  Frame 0224 carries the plain reply of 10 Mar, "Nothing happened perfectly well thanks"; frame 0226 has the 3.38 pm
+  delivery form to "Iwa— Toyama Reinanzaka Tokio". The line "form not located" under Remaining gaps can be corrected.
+- **Groups**, key unchanged, compared with the consensus transcription and Brice Dudout's two re-readings:
+  group 7 *to [se]nd you t* supplied (the c that *send* needs is seen by Nilsson only); group 8 unread; group 9 sure;
+  groups 10 *(you)rs came in at*, 11 *once, one for* and 14 *(h)ad happened* probable, as in our own unpublished
+  proposals of 30 Nov; group 12 *Iwas, one for* probable, better than our *I was [h]ome for* (Brice read c = s in
+  position 4 twice; the consensus is corrected e -> c; position 6 is u/w for v); group 13 *m[e]. [N]othi[n]g h*
+  supplied (three letters differ on each of our readings; the reply of 10 Mar supports it).
+- **Reading**: "I just going to [se]nd you t… cable. Two of {yours came in at once, one for Iwas, one for} m[e].
+  [N]othi[n]g {had happened}. I am well and sound usual." *Iwa—* is not identified.
+- **Count** (the middle counted in groups, as in the tables above): 9 Mar from 33 sure / 0 probable / 6 supplied /
+  8 unread to **34 / 4 / 8 / 1** of 47; read as sense 83.0% -> 97.9%; sure and probable 80.9%. The 15 telegrams of
+  1915: 273 sure and 6 probable of 316, 3 unread groups (was 10). The 22 telegrams: 356 / 8 / 110 / 3 of 477.
+- Left to the maintainer: the gap entry and `fraction_read_source` in profile.json still say "eight words of 9 Mar";
+  the 24 groups are not added to `ciphertext_checked.txt`, which holds the groups transcribed here.
