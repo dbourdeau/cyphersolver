@@ -80,7 +80,7 @@ def write_book_translations(ciphers, translations, open_states, images):
     """Index published translations by scan and manuscript line range."""
     import cv2
 
-    viewer = DOCS / "ljs51-book"
+    viewer = DOCS / "library"
     pages = {page["id"]: page["label"] for page in json.loads((viewer / "pages.json").read_text(encoding="utf-8"))}
     overlays = {}
 
@@ -203,7 +203,7 @@ def manuscript_crops(slug, location, images):
         with Image.open(path) as crop:
             width, height = crop.size
         excerpt = f"Folio {folio}, lines {selected[0]['index']}–{selected[-1]['index']}"
-        figures.append(f'<figure><a href="ljs51-book/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
+        figures.append(f'<figure><a href="library/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
                        f'alt="Manuscript excerpt from Penn LJS 51, {excerpt.lower()}" loading="lazy"></a>'
                        f'<figcaption>{excerpt}. University of Pennsylvania, Kislak Center, LJS 51, via OPenn (image {number:04d}).</figcaption></figure>')
     if not figures:
@@ -279,7 +279,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 """
     selector = identifier.replace("+", "")
     scan_links = " · ".join(
-        f'<a href="ljs51-book/detail/0084_{image:04d}.jpg">Manuscript image {image:04d}</a>'
+        f'<a href="library/detail/0084_{image:04d}.jpg">Manuscript image {image:04d}</a>'
         for image in images
     )
     paragraphs = arabic.split("\n\n", 1)
@@ -416,7 +416,7 @@ def main():
         label = f"{sender or 'Unknown sender'} → {recipient or 'Unknown recipient'} · cipher {identifier}" if sender or recipient else f"{CASEBOOK_TITLE}, cipher {identifier}"
         location = cipher.splitlines()[0].removeprefix("- Where: ")
         images = sorted({int(image) for image in re.findall(r"image (\d+)", location)})
-        assert images and all((DOCS / f"ljs51-book/detail/0084_{image:04d}.jpg").is_file() for image in images), identifier
+        assert images and all((DOCS / f"library/detail/0084_{image:04d}.jpg").is_file() for image in images), identifier
         entry = dict(slug=slug, label=label, title=label, year="c. 1330–61", y=1345,
                      place="Syria or Egypt", st=methods.status_class(method, extent),
                      stt=methods.badge(method, extent), method=method, extent=extent,

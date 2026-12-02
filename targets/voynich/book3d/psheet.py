@@ -1,5 +1,5 @@
 import sys,glob,os,cv2,numpy as np
-OUT='../../../docs/ljs51-book/voynich/pages/'
+OUT='../../../docs/library/voynich/pages/'
 ids=sys.argv[3:]; out=sys.argv[1]; th=int(sys.argv[2]); ims=[]
 for i in ids:
     im=cv2.imread(OUT+i+'.jpg'); im=cv2.resize(im,(int(720*th/1040),th),interpolation=cv2.INTER_AREA)

@@ -1,6 +1,6 @@
 import sys
 from playwright.sync_api import sync_playwright
-B='http://localhost:8766/ljs51-book/index.html?book=voynich&embed&dbg&open='
+B='http://localhost:8766/library/index.html?book=voynich&embed&dbg&open='
 # leaf index -> shot name; open=N shows leaves[N] on the right and leaves[N-1] on the left
 cases=[(61,'f68'),(65,'f72'),(78,'f86'),(60,'f67'),(63,'f70')]
 with sync_playwright() as p:

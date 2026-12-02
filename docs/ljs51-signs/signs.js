@@ -1,10 +1,10 @@
 // The master list of Penn LJS 51's cipher signs: catalogue.json (by cipher and sign) drawn from the 3D viewer's glyph
-// sprites (../ljs51-book/glyphs/<image>.jpg, 32-px tiles, 16 a row, in signs.json order).
+// sprites (../library/glyphs/<image>.jpg, 32-px tiles, 16 a row, in signs.json order).
 (async () => {
   const $ = id => document.getElementById(id);
   const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
   let cat, signs, pages, shapeOf = {};
-  try { [cat, signs, pages] = await Promise.all([get('catalogue.json'), get('../ljs51-book/signs.json'), get('../ljs51-book/pages.json')]); }
+  try { [cat, signs, pages] = await Promise.all([get('catalogue.json'), get('../library/signs.json'), get('../library/pages.json')]); }
   catch (e) { $('loading').textContent = 'The sign catalogue could not be loaded.'; return; }
   try { shapeOf = (await get('shape_of.json')).shapes; } catch (e) { /* the shape column is optional */ }
   const chains = Object.keys(cat.chains);
@@ -52,10 +52,10 @@
       inst.forEach(([id, line, k, let_, how], j) => {
         const t = tileOf(id, line, k); if (t == null) return;
         const a = document.createElement('a');
-        a.href = `../ljs51-book/index.html#o=${opening(id)}&v=reader&s=1`;
+        a.href = `../library/index.html#o=${opening(id)}&v=reader&s=1`;
         a.title = `${folio[id]}, line ${line}, sign ${k + 1} from the right${let_ ? ' · ' + let_ : ''}${how === 'relabelled' ? ' · moved to this sign in review' : how === 'off-key' ? ' · moved to this sign in review; off-key: the plaintext has this letter here (a slip or a variant)' : how === 'clear' ? ' · the letter written in plain script in place of a sign' : how === 'doubtful' ? ' · doubtful' : ''}`;
         if (how === 'relabelled' || how === 'off-key') a.className = 'moved'; else if (how === 'doubtful') a.className = 'doubtful';
-        a.style.cssText = `width:${PX}px;height:${PX}px;background-image:url(../ljs51-book/glyphs/${id}.jpg);background-position:${-(t % 16) * 32 * S}px ${-Math.floor(t / 16) * 32 * S}px;background-size:${16 * 32 * S}px auto`;
+        a.style.cssText = `width:${PX}px;height:${PX}px;background-image:url(../library/glyphs/${id}.jpg);background-position:${-(t % 16) * 32 * S}px ${-Math.floor(t / 16) * 32 * S}px;background-size:${16 * 32 * S}px auto`;
         a.innerHTML = `<span>${j + 1}</span>`;
         sn.append(a);
       });

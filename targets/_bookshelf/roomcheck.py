@@ -92,7 +92,7 @@ def main():
             pg = br.new_page(viewport={'width': 1300, 'height': 850})
             errs = []
             pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
-            pg.goto(f'http://127.0.0.1:{a.port}/ljs51-book/{ROOMS[room]}', wait_until='load', timeout=180000)
+            pg.goto(f'http://127.0.0.1:{a.port}/library/{ROOMS[room]}', wait_until='load', timeout=180000)
             ok = False
             for _ in range(240):
                 try:

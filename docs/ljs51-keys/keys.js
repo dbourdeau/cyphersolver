@@ -74,7 +74,7 @@ function lineView(place, sign, target) {
   const [row,pos]=place, line=active.lines[row];
   target.append(el("p",rowName(row)+" · sign "+pos+" in reading order","loc"));
   const leaf=/^(\d+[rv])/.exec(row)?.[1] || active.id.split(".")[0];
-  target.append(link("Open manuscript leaf "+leaf+" ↗","../ljs51-book/pages/0084_"+String(imageNo(leaf)).padStart(4,"0")+".jpg"));
+  target.append(link("Open manuscript leaf "+leaf+" ↗","../library/pages/0084_"+String(imageNo(leaf)).padStart(4,"0")+".jpg"));
   if(!line) return;
   const tx=el("div",undefined,"tokens");tx.dir=direction();
   for(const [i,item] of line.entries()){

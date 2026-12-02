@@ -1,4 +1,5 @@
-// Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) in 3D: a page-turnable model of the codex built from the OPenn photographs.
+// The Library (docs/library/): page-turnable 3D books in reconstructed reading rooms. The built-in book is Ibn al-Durayhim’s
+// Cipher Casebook (Penn LJS 51), modelled from the OPenn photographs; ?book= opens the others (MS 408, the stacks, write-ups).
 // An Arabic codex: the front cover has its spine on the right, unread leaves lie on the
 // left, and each leaf turns from left to right.
 //
@@ -1167,7 +1168,7 @@ shelfList.then(list => {   // every book on the shelf, as a plain list for keybo
   nav.replaceChildren('Read: ', select);
 });
 if (EXT && !VOY) {
-  document.title = `${config.title} in 3D`;
+  document.title = `${config.title} · The Library · Cyphersolver`;
   $('bookTitle').textContent = config.title;
   const credit = $('bookCredit'); credit.textContent = '';
   credit.append(`${config.kind === 'unsolved' ? 'Not solved' : (config.outcome || 'From the Cyphersolver write-up')} · images: ${config.credit}`);
@@ -1184,12 +1185,13 @@ if (EXT && !VOY) {
   }
 }
 if (VOY) {
-  document.title = 'The Voynich Manuscript (Beinecke MS 408) in 3D';
+  document.title = 'The Voynich Manuscript (Beinecke MS 408) · The Library · Cyphersolver';
   $('keyHelp').textContent = 'Keys: → forward, ← back. Foldouts: the Unfold button.';
   $('bookTitle').textContent = 'The Voynich Manuscript (Beinecke MS 408)';
   $('bookCredit').innerHTML = `Undeciphered, written left to right · photographs: <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">Beinecke Rare Book &amp; Manuscript Library, Yale University</a> (public domain)`;
   const note = $('placedNote'); if (note) note.textContent = 'MS 408 is placed here for reading.';
 }
+if (!EXT) document.title = 'Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) · The Library · Cyphersolver';
 if (EXT) $('translation-toggle').hidden = true;      // the English overlay exists only for LJS 51
 if (LTR) {   // the button on the left goes back, the one on the right goes forward
   if (!VOY) $('keyHelp').textContent = 'Keys: → forward, ← back.';

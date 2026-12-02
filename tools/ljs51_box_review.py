@@ -2,7 +2,7 @@
 
     python tools/ljs51_box_review.py --out output/ljs51/box-review [--all] [--pages 0084_0035,0084_0036]
 
-Each page is drawn as the viewer boxes it (the same rule as chainBoxes() in docs/ljs51-book/tools.js):
+Each page is drawn as the viewer boxes it (the same rule as chainBoxes() in docs/library/tools.js):
   solid green   a chain's cipher lines (the lines its transcription names, else the segmenter's cipher lines in
                 the chain's recorded range), labelled with the chain id;
   dashed blue   a range with no cipher line: the chain's plaintext or the compiler's answer running on;
@@ -18,11 +18,11 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-BOOK = ROOT / "docs" / "ljs51-book"
+BOOK = ROOT / "docs" / "library"
 
 
 def chain_boxes(pid, rows, chains, named):
-    """The viewer's rule (chainBoxes() in docs/ljs51-book/tools.js)."""
+    """The viewer's rule (chainBoxes() in docs/library/tools.js)."""
     out = []
     rows = [r for r in rows if r[1] != "void"]
 

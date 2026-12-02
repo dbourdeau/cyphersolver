@@ -2,7 +2,7 @@ import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import json,glob,os,sys,cv2,numpy as np
 from faces import L,SPINE,LABEL
 os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
-OUT='../../../docs/ljs51-book/voynich'
+OUT='../../../docs/library/voynich'
 os.makedirs(OUT+'/pages',exist_ok=True); os.makedirs(OUT+'/detail',exist_ok=True); os.makedirs(OUT+'/fold',exist_ok=True)
 A=json.load(open('boxes_auto.json'))
 try: OV=json.load(open('boxes_override.json'))

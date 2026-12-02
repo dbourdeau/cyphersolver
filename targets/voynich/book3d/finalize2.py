@@ -2,7 +2,7 @@ import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import json,glob
 from faces import L,SPINE
 import stage4 as S4
-OUT='../../../docs/ljs51-book/voynich/'
+OUT='../../../docs/library/voynich/'
 comps=json.load(open('work/composites.json'))
 pages=[]
 def face(f): return {'id':f['id'],'label':f['label']}

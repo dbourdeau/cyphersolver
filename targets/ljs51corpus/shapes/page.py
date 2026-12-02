@@ -80,7 +80,7 @@ def main():
     cl = json.loads((OUT / f'clusters_{feat}.json').read_text(encoding='utf-8'))
     occ = json.loads((OUT / 'occ.json').read_text(encoding='utf-8'))
     F = np.load(OUT / f'feat_{feat}.npy')
-    signs = json.loads((DOCS / 'ljs51-book/signs.json').read_text(encoding='utf-8'))
+    signs = json.loads((DOCS / 'library/signs.json').read_text(encoding='utf-8'))
     rows = collections.defaultdict(list)
     for i, o in enumerate(occ):
         rows[sign_key(o)].append(i)

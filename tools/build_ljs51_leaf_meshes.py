@@ -15,7 +15,7 @@ from scipy.interpolate import LinearNDInterpolator
 from scipy.spatial import cKDTree
 from shapely import LineString, Point, Polygon, box, constrained_delaunay_triangles, union_all
 
-BOOK = Path(__file__).resolve().parents[1] / "docs/ljs51-book"
+BOOK = Path(__file__).resolve().parents[1] / "docs/library"
 W, H = 450, 650
 RECT = box(0, 0, W, H)
 SEGMENTS = 48

@@ -8,7 +8,7 @@
 2. In every docs/ljs51-cipher-<id>.html, a "Key" section (between the markers ljs51-key:start / ljs51-key:end,
    before Sources): one row per sign of that cipher's alphabet with up to three of its snippets, the Arabic letter
    the key gives it, how often it occurs, and a link to all its snippets in the master list. Glyphs are drawn from
-   the 3D viewer's sprites (docs/ljs51-book/glyphs/), so no new images are written.
+   the 3D viewer's sprites (docs/library/glyphs/), so no new images are written.
 tools/build_ljs51_writeups.py calls key_section() when it renders a page, so a regenerated page keeps its table.
 """
 import json, re
@@ -31,7 +31,7 @@ _cache = {}
 def _data():
     if not _cache:
         _cache["cat"] = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"]
-        _cache["signs"] = json.loads((DOCS / "ljs51-book" / "signs.json").read_text(encoding="utf-8"))
+        _cache["signs"] = json.loads((DOCS / "library" / "signs.json").read_text(encoding="utf-8"))
         so = DOCS / "ljs51-signs" / "shape_of.json"     # sign -> its shape across ciphers (targets/ljs51corpus/shapes/page.py)
         _cache["shape"] = json.loads(so.read_text(encoding="utf-8"))["shapes"] if so.exists() else {}
     return _cache["cat"], _cache["signs"]
@@ -55,7 +55,7 @@ def _labkey(lab):
 def glyph(image, tile, px=34, prefix=""):
     s = px / 32
     x, y = -(tile % 16) * 32 * s, -(tile // 16) * 32 * s
-    return (f'<span class="kt-g" style="background-image:url({prefix}ljs51-book/glyphs/{image}.jpg);'
+    return (f'<span class="kt-g" style="background-image:url({prefix}library/glyphs/{image}.jpg);'
             f'background-position:{x:.1f}px {y:.1f}px;background-size:{16 * 32 * s:.1f}px auto;width:{px}px;height:{px}px"></span>')
 
 
@@ -138,7 +138,7 @@ def inject(path, chain):
 
 def write_catalogue():
     cat, _ = _data()
-    pages = json.loads((DOCS / "ljs51-book" / "pages.json").read_text(encoding="utf-8"))
+    pages = json.loads((DOCS / "library" / "pages.json").read_text(encoding="utf-8"))
     out = {"note": ("Every lettered cipher-sign snippet of Penn LJS 51 by chain and sign (reviewed). Instances: [image, line, k from the right, "
                     "letter, how placed]. trees: the 79 trees of f. 63v in reading order, [gloss, left branches, right branches, letter of the rule]."),
            "chains": {}, "rule": RULE,

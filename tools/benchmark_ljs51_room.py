@@ -171,7 +171,7 @@ def comparison(reference_path, render_path, output, name):
 
 
 def scene_fingerprint():
-    root = Path(__file__).resolve().parents[1] / "docs" / "ljs51-book"
+    root = Path(__file__).resolve().parents[1] / "docs" / "library"
     digest = hashlib.sha256(Path(__file__).read_bytes())
     for path in sorted(root.rglob("*")):
         if path.is_file():
@@ -183,7 +183,7 @@ def scene_fingerprint():
 
 
 def verify_served_sources(url):
-    root = Path(__file__).resolve().parents[1] / "docs" / "ljs51-book"
+    root = Path(__file__).resolve().parents[1] / "docs" / "library"
     for name in ("book.js", "library.js"):
         with urlopen(url.rstrip("/") + "/" + name, timeout=15) as response:
             served = response.read()

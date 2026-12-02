@@ -1,9 +1,9 @@
-"""Build the bookshelf books for the 3D reading room: docs/ljs51-book/books/<id>/ and books/index.json.
+"""Build the bookshelf books for the 3D reading room: docs/library/books/<id>/ and books/index.json.
 
     python -I targets/_bookshelf/build.py            # every book
     python -I targets/_bookshelf/build.py segur cat9 # some books (index.json is always rewritten in full)
 
-Format: the same as docs/ljs51-book/voynich/ (pages/<id>.jpg 720x1040, detail/<id>.jpg 1500x2160, pages.json,
+Format: the same as docs/library/voynich/ (pages/<id>.jpg 720x1040, detail/<id>.jpg 1500x2160, pages.json,
 leaf-meshes.json, config.json, stack-left/right.jpg). Covers, endpapers, title leaves and spines are generated here.
 Inputs: books.py (the shelf), source scans under src/ (fetch.py) and images tracked in the repository.
 """
@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from books import BOOKS, AUTO, ROOT  # noqa: E402
 
-OUT = os.path.join(ROOT, 'docs', 'ljs51-book', 'books')
+OUT = os.path.join(ROOT, 'docs', 'library', 'books')
 PW, PH = 720, 1040          # page
 DW, DH = 1500, 2160         # detail
 F = 'C:/Windows/Fonts/'
@@ -548,8 +548,8 @@ def leaf_count(bid):
 
 
 def write_index():
-    vpages = json.load(open(os.path.join(ROOT, 'docs', 'ljs51-book', 'voynich', 'pages.json'), encoding='utf8'))
-    lpages = json.load(open(os.path.join(ROOT, 'docs', 'ljs51-book', 'pages.json'), encoding='utf8'))
+    vpages = json.load(open(os.path.join(ROOT, 'docs', 'library', 'voynich', 'pages.json'), encoding='utf8'))
+    lpages = json.load(open(os.path.join(ROOT, 'docs', 'library', 'pages.json'), encoding='utf8'))
     idx = [
         {'id': 'ljs51', 'title': 'Ibn al-Durayhim\u2019s Cipher Casebook (Penn LJS 51)', 'shortTitle': 'LJS 51',
          'kind': 'solved', 'builtin': True, 'date': 'c. 1350', 'place': 'Syria / Egypt',

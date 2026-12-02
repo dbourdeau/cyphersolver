@@ -1,5 +1,5 @@
-// Drop-in room for the reading room (docs/ljs51-book/), written in the same pattern as mogila/scene.js:
-//   put this file and room.glb (a copy of model/sultanhasan.glb) in docs/ljs51-book/sultanhasan/
+// Drop-in room for the reading room (docs/library/), written in the same pattern as mogila/scene.js:
+//   put this file and room.glb (a copy of model/sultanhasan.glb) in docs/library/sultanhasan/
 //   and call: const { furnishSultanHasan } = await import('./sultanhasan/scene.js'); await furnishSultanHasan(scene, maxAniso);
 // The codex is 18 cm high (one viewer unit). The .glb is in metres, y up, origin at the centre of the sahn.
 // The reading table stands in the middle of the qibla iwan (the great vaulted hall in front of the mausoleum door),

@@ -83,5 +83,5 @@ get('mogilaRoom').hidden = ROOM !== 'mogila';
 get('sultanHasanRoom').hidden = ROOM !== 'sultanhasan';
 get('mogilaLink').toggleAttribute('aria-current', ROOM === 'mogila');
 get('sultanHasanLink').toggleAttribute('aria-current', ROOM === 'sultanhasan');
-if (ROOM === 'sultanhasan') document.title = 'Reading rooms · Sultan Hasan complex, Cairo';
+if (ROOM === 'sultanhasan') document.title = 'Reading rooms · Sultan Hasan complex, Cairo · The Library';
 

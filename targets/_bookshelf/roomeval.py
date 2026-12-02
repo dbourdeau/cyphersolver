@@ -19,7 +19,7 @@ with sync_playwright() as p:
     errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)[:300]))
     pg.on('console', lambda m: errs.append('console: ' + m.text[:300]) if m.type == 'error' else None)
-    pg.goto(f'http://127.0.0.1:{a.port}/ljs51-book/{a.query}', wait_until='load', timeout=180000)
+    pg.goto(f'http://127.0.0.1:{a.port}/library/{a.query}', wait_until='load', timeout=180000)
     for _ in range(240):
         try:
             if pg.evaluate(a.ready): break

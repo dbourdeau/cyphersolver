@@ -1,9 +1,9 @@
-"""Word-level decipherment for the reading room (docs/ljs51-book/reading.js, the Decipher view).
+"""Word-level decipherment for the reading room (docs/library/reading.js, the Decipher view).
 
     python docs/_align_export.py               # every target with a key replay adapter (targets/<folder>/replay.py)
     python docs/_align_export.py <folder> ...  # only these
 
-For each target with a key replay adapter and a write-up page, writes docs/ljs51-book/books/align/<folder>.json:
+For each target with a key replay adapter and a write-up page, writes docs/library/books/align/<folder>.json:
 every cipher word of the published transcription, its units with the published key's value for each, and the words
 of the published reading that the key replay (docs/_replay.py) aligns it with. Nothing is decided here: the units and
 values are the adapter's (the target's own key and transcription), the reading is the target's own, and the
@@ -36,7 +36,7 @@ import _replay as R  # noqa: E402
 import _replay_groups as G  # noqa: E402
 import glob, hashlib, re  # noqa: E402
 
-OUT = os.path.join(HERE, 'ljs51-book', 'books', 'align')
+OUT = os.path.join(HERE, 'library', 'books', 'align')
 
 
 def adapter(folder):

@@ -587,7 +587,7 @@ def refresh_shelf():
     profile.json (outcome.method and class) and its 'added' date from _dates.json, in books/index.json and the
     book's config.json. Finished targets that could have a book (targets/_bookshelf/auto.py rules) but have none
     are listed; making their page images stays a local step (auto.py, then build.py)."""
-    shelf = HERE / 'ljs51-book' / 'books'
+    shelf = HERE / 'library' / 'books'
     try: idx = json.loads((shelf / 'index.json').read_text(encoding='utf-8'))
     except (OSError, ValueError): return
     dates = json.loads((HERE / '_dates.json').read_text(encoding='utf-8')).get('pages', {}) if (HERE / '_dates.json').exists() else {}
@@ -644,7 +644,7 @@ def write_stacks(idx, dates):
     have = {b.get('slug') for b in idx}
     plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', str(t or '')))).strip()
     out = []
-    try: aligned = set(json.loads((HERE / 'ljs51-book' / 'books' / 'align' / 'auto.json').read_text(encoding='utf-8')))
+    try: aligned = set(json.loads((HERE / 'library' / 'books' / 'align' / 'auto.json').read_text(encoding='utf-8')))
     except (OSError, ValueError): aligned = set()
     aligned |= {d.name for d in (HERE.parent / 'targets').iterdir() if (d / 'replay.py').exists()}
     for p in PAGES:
@@ -670,7 +670,7 @@ def write_stacks(idx, dates):
                     'shortTitle': plain(p.get('label') or slug)[:40], 'date': plain(p.get('year')), 'place': plain(p.get('place')),
                     'outcome': outcome, 'shelf': shelf, 'kind': 'unsolved' if method == M.NOT else 'solved',
                     'added': dates.get(slug, {}).get('first'), 'figures': n, **(letter_form(slug) if n else {})})   # a letter with no figure would open on blank paper
-    path = HERE / 'ljs51-book' / 'books' / 'writeups.json'
+    path = HERE / 'library' / 'books' / 'writeups.json'
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
     print(f'reading room stacks: {len(out)} write-ups the viewer can make into books')
@@ -682,11 +682,11 @@ def write_stacks(idx, dates):
 
 def build_library():
     refresh_shelf()
-    path = HERE / 'ljs51-book' / 'index.html'
-    s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
+    path = HERE / 'library' / 'index.html'
+    s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
     assets = ('book.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
-    files = [path.parent / name for name in assets] + sorted((HERE / 'ljs51-book' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json', HERE / 'ljs51-signs' / 'shape_of.json']
+    files = [path.parent / name for name in assets] + sorted((HERE / 'library' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json', HERE / 'ljs51-signs' / 'shape_of.json']
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
     s = re.sub(r'src="(book|tools)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
     path.write_text(s, encoding='utf-8')
@@ -959,9 +959,9 @@ def footer_html(current):
 
 # the write-ups with letters on the Atlas, for the "On the map" link in their outcome line
 ATLAS_SLUGS = {l['slug'] for l in json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))['letters']}
-# write-ups with a book on the reading-room shelf (ljs51-book/books/index.json): the outcome line links to it
+# write-ups with a book on the reading-room shelf (library/books/index.json): the outcome line links to it
 def _shelf_books():
-    try: idx = json.loads((HERE / 'ljs51-book' / 'books' / 'index.json').read_text(encoding='utf-8'))
+    try: idx = json.loads((HERE / 'library' / 'books' / 'index.json').read_text(encoding='utf-8'))
     except (OSError, ValueError): return {}
     return {b['slug']: b['id'] for b in idx if b.get('slug') and b.get('kind') != 'unsolved'}
 SHELF_BOOKS = _shelf_books()
@@ -1345,7 +1345,7 @@ def process(path):
         onmap = f' &middot; <a href="atlas.html#slug={slug}">On the map</a></p><!-- /outcome -->' if slug in ATLAS_SLUGS else '</p><!-- /outcome -->'
         if slug in SHELF_BOOKS:
             bid = SHELF_BOOKS[slug]
-            room = 'ljs51-book/index.html?view=book' if bid == 'ljs51' else f'ljs51-book/index.html?book={bid}&amp;view=book'
+            room = 'library/index.html?view=book' if bid == 'ljs51' else f'library/index.html?book={bid}&amp;view=book'
             onmap = f' &middot; <a href="{room}">In the reading room</a>' + onmap
         s = re.sub(r'(<section class="hero">.*?<p class="meta">.*?</p>)', lambda m: m.group(1) + '\n' + oc.replace('</p><!-- /outcome -->', onmap), s, count=1, flags=re.S)
     # the At a glance badge follows the profile: method label and extent as the outcome line gives them, so the two cannot disagree
