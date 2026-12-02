@@ -1210,6 +1210,10 @@ def solve_page(e, shell):
 def solve_document(e, shell, body, description):
     title = esc(e['title'])
     url = SITE + solve_href(e)
+    crumbs = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': n, 'name': name, 'item': item} for n, (name, item) in enumerate(
+            (('Cyphersolver', SITE), ('The Unsolved Catalogue', SITE + 'catalogue.html'), (f'No. {e["id"]}', url)), 1)]},
+        separators=(',', ':'))
     return (f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1223,7 +1227,10 @@ def solve_document(e, shell, body, description):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="No. {e["id"]}: {title.replace(chr(34), '&quot;')}">
 <meta property="og:image" content="{SITE}hero_poster.png">
+<meta property="og:description" content="{html.escape(description, quote=True)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="{html.escape(description, quote=True)}">
+<script type="application/ld+json">{crumbs}</script>
 {shell["head"]}
 </head>
 <body id="top" class="pg-solve">

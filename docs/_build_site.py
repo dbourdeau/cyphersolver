@@ -81,6 +81,16 @@ GENERATED = [
     r'<link rel="stylesheet" href="pg-[a-z0-9-]+\.css[^"]*">\n?', r'\n?<p class="readjump">.*?</p><!-- /readjump -->',r'<!-- cite:start -->.*?<!-- cite:end -->\n?', r'<!-- social:start -->.*?<!-- social:end -->\n?',
 ]
 
+# A write-up's <title> may be rewritten by the build (write_up_title): the title the page was written with is then
+# kept in a comment after it, with a short hash of the title the build wrote.  When the hash still matches, the
+# written title is the page's content; when it does not, someone has edited the <title> since and that edit is.
+TITLE_RE = re.compile(r'<title>(.*?)</title>(?:<!-- title: (.*?) #([0-9a-f]{6}) -->)?', re.S)
+def title_stamp(t):
+    return hashlib.sha1(t.encode('utf-8')).hexdigest()[:6]
+def own_title(m):
+    """The title as written, from a TITLE_RE match."""
+    return m.group(2) if m.group(2) is not None and title_stamp(m.group(1)) == m.group(3) else m.group(1)
+
 def normalise(s):
     """The page as content: everything this script generates removed, whitespace flattened."""
     def fold(m):        # the findings list is re-split on every build; compare the entries alone
@@ -98,6 +108,7 @@ def normalise(s):
     s = re.sub(r' ?<span class="credit">[^<]*</span>| data-credit="[^"]*"', '', s)   # figure credits, added flush
     s = IMG.ADDED.sub('', s)                   # image sizes and srcset (_images.py), added flush
     s = re.sub(r'(<meta name="description" content=")[^"]*" data-full="([^"]*)">', r'\1\2">', s)   # the hand-written description is the content
+    s = TITLE_RE.sub(lambda m: f'<title>{own_title(m)}</title>', s, count=1)   # likewise the title the page was written with
     for pat in GENERATED: s = re.sub(pat, ' ', s, flags=re.S)
     return re.sub(r'\s+', ' ', s).strip()
 
@@ -1296,8 +1307,43 @@ def protect_text(s):
 BASE_URL = 'https://cyphersolver.com/'
 DESC_MAX = 200
 
+# words whose full stop does not end a sentence: folio and shelfmark abbreviations, titles, and single initials
+DESC_ABBR = {'no', 'nos', 'nr', 'n', 'f', 'ff', 'fo', 'fol', 'fols', 'fr', 'ms', 'mss', 'vol', 'vols', 'cat', 'p', 'pp', 'c', 'ca',
+             'cf', 'fasc', 'leg', 'lib', 'cod', 'inv', 'art', 'ed', 'eds', 'ch', 'col', 'cols', 'l', 'll', 'r', 'v', 'b', 'bd',
+             'ital', 'lat', 'esp', 'ibid', 'st', 'ste', 'sr', 'dr', 'mr', 'mrs', 'mgr', 'mme', 'mlle', 'fl', 'd', 'r', 'sig', 'cart',
+             'reg', 'ser', 'sez', 'b', 'cc', 'nn', 'e.g', 'i.e', 'viz', 'vs', 'approx', 'jr', 'esq', 'nat', 'suppl', 'add', 'nouv', 'acq'}
+
+def sentences(full):
+    """The sentences of a description. A full stop ends one only where a sentence can end: not after an abbreviation or an
+    initial (BnF fr. 3091 no. 23, f. 45r, J. Smith), not before a small letter or a figure, and not inside brackets."""
+    out, start = [], 0
+    for m in re.finditer(r'[.!?](?:&rdquo;|&rsquo;|&raquo;|[)\]"”’»])*\s+', full):
+        head, rest = full[start:m.start()], full[m.end():]
+        if full[m.start()] == '.':
+            word = re.search(r"([A-Za-z][A-Za-z.]*)$", head)
+            w = word.group(1) if word else ''
+            if w.lower() in DESC_ABBR or len(w) == 1: continue
+            if re.match(r'[a-z]', rest) or (w and len(w) <= 5 and re.match(r'\d', rest)): continue   # "Kt. 13", "Bd. 4": a short word before a figure
+        text = full[start:m.end()]
+        if text.count('(') > text.count(')') or text.count('[') > text.count(']'): continue
+        out.append(text.strip()); start = m.end()
+    if full[start:].strip(): out.append(full[start:].strip())
+    return out
+
 def short_desc(full):
     """The first sentences of a description that fit what search results and share cards show."""
+    if len(full) <= DESC_MAX: return full
+    out = ''
+    for sent in sentences(full):
+        if len(out) + len(sent) + 1 > DESC_MAX: break
+        out = (out + ' ' + sent).strip()
+    if len(out) >= 90: return out
+    return full[:DESC_MAX - 1].rsplit(' ', 1)[0].rstrip(' ,;:&(') + '&hellip;'
+
+def short_desc_before_dec2026(full):
+    """short_desc() as it was until 2 Dec 2026, when it ended a description at 'f.' or 'no.'. head_tags() uses it only to
+    recognise a description that the older build cut, so that the hand-written one in data-full is kept. Do not remove it
+    while a page or a branch built before that day can still arrive."""
     if len(full) <= DESC_MAX: return full
     out = ''
     for sent in re.split(r'(?<=[.!?])\s+', full):
@@ -1306,6 +1352,72 @@ def short_desc(full):
     if len(out) >= 90: return out
     return full[:DESC_MAX - 1].rsplit(' ', 1)[0].rstrip(' ,;:&') + '&hellip;'
 
+# A write-up's <title>.  Search results show the title first, and most hand-written ones name the letter and say
+# "Read" without a word that says the page is about a cipher.  Where the title has no such word and the target's
+# outcome says a key or a decipherment exists, the build ends the title with the outcome badge (the one name an
+# outcome has on the site, _methods.py) in place of a bare status word.  Everything else is left as written.
+TITLE_CIPHER_WORD = re.compile(r'cipher|cypher|crypt|\bcod(?:e|es|ed|ebook|ebooks)\b|decod|nomenclator|chiffr|cifra', re.I)
+TITLE_BARE_STATUS = re.compile(r'(?:read|attempted|not read|already (?:read|in print))\b[^|]{0,60}', re.I)   # replaced by the badge
+TITLE_KEY_STATUS = re.compile(r'(?:key|external key|known key)\b', re.I)       # says how the key was had: kept, "cipher" put before it
+TITLE_DASH = re.compile(r'\s+(?:—|&mdash;|–|&ndash;)\s+')
+
+def write_up_title(page, own):
+    """The <title> the build writes for a write-up whose own title is `own`; `own` itself when nothing is to be added."""
+    if not page or page['slug'] in SURVEYS or '--' in own: return own
+    method = page.get('method')
+    if method not in M.KEY_METHODS and method != M.DECIPH: return own
+    stem = re.sub(r'\s*\|\s*Cyphersolver\s*$', '', own.strip())        # the site's name is not a word for a cipher
+    if TITLE_CIPHER_WORD.search(plain(stem)): return own
+    cuts = list(TITLE_DASH.finditer(stem))
+    last = stem[cuts[-1].end():] if cuts else ''
+    if last and TITLE_KEY_STATUS.match(plain(last)):
+        return f'{stem[:cuts[-1].end()]}cipher, {last[0].lower()}{last[1:]}'
+    if last and TITLE_BARE_STATUS.fullmatch(plain(last)): stem = stem[:cuts[-1].start()]
+    tail = plain(M.badge(method, page.get('extent'))).replace(' · ', ', ')
+    if not TITLE_CIPHER_WORD.search(tail): tail = 'cipher, ' + tail
+    return f'{stem} — {tail}'
+
+def jsonld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+
+SITE_NODE = {'@type': 'WebSite', 'name': SITE, 'url': BASE_URL}
+
+def structured_data(slug, s, page, rec, desc, image):
+    """schema.org records for search engines, as JSON-LD: the site on the home page, an article and its place in the
+    site on a write-up, the dataset on the catalogue, each film on films.html. Only what the build already knows."""
+    url = BASE_URL if slug == 'index' else f'{BASE_URL}{slug}.html'
+    lang = (re.search(r'<html[^>]*\blang="([^"]+)"', s) or [None, 'en'])[1]
+    text = plain(desc)
+    crumb = lambda *steps: {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(steps, 1)]}
+    if slug == 'index':
+        return [jsonld({'@context': 'https://schema.org', **SITE_NODE, 'alternateName': 'cyphersolver.com', 'description': text, 'inLanguage': lang})]
+    if page and slug not in SURVEYS:
+        people = {plain(c['name']): c.get('kind') for c in CONTRIB.values()}
+        art = {'@context': 'https://schema.org', '@type': 'Article', 'headline': plain(page['title']), 'description': text,
+               'url': url, 'mainEntityOfPage': url, 'inLanguage': lang, 'image': [BASE_URL + image], 'isPartOf': SITE_NODE,
+               'author': [{'@type': 'Person' if people.get(n, 'person') == 'person' else 'Organization', 'name': n} for n in cite_authors(page)]}
+        if rec: art.update(datePublished=rec.get('posted') or rec['first'], dateModified=rec['updated'])
+        return [jsonld(art), jsonld(crumb(('Cyphersolver', BASE_URL), ('Write-ups', BASE_URL + 'writeups.html'), (plain(page['label']), url)))]
+    if slug == 'catalogue':
+        import _catalogue_page as C
+        data = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'The Unsolved Catalogue of historical ciphers',
+                'description': text, 'url': url, 'inLanguage': lang, 'isAccessibleForFree': True,
+                'license': 'https://opensource.org/licenses/MIT', 'creator': {'@type': 'Person', 'name': shared_author(slug)},
+                'isPartOf': SITE_NODE, 'keywords': ['historical ciphers', 'undeciphered ciphers', 'cryptology', 'archives'],
+                'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json',
+                                  'contentUrl': C.REPO.replace('github.com', 'raw.githubusercontent.com') + '/main/catalogue.json'}]}
+        if rec: data['dateModified'] = rec['updated']
+        return [jsonld(data)]
+    if slug == 'films':
+        import _films_page as FI
+        return [jsonld({'@context': 'https://schema.org', '@type': 'VideoObject', 'name': f['title'], 'description': f['about'],
+                        'thumbnailUrl': [BASE_URL + f['poster'].split('?')[0]], 'contentUrl': BASE_URL + f['src'].split('?')[0],
+                        'uploadDate': f['added'], 'duration': f'PT{f["secs"] // 60}M{f["secs"] % 60}S',
+                        'url': f'{url}#{f["id"]}', 'inLanguage': lang})
+                for f in FI.FILMS if f.get('added')]
+    return []
+
 def share_image(slug, s):
     """The picture a shared link shows: the page's lead image, else its first figure, else the site's."""
     im = IMAGES.get(slug)
@@ -1313,19 +1425,28 @@ def share_image(slug, s):
     m = re.search(r'<figure[^>]*>\s*(?:<a[^>]*>\s*)?<img\b[^>]*?\bsrc="([^"#?]+)"', s)
     return m.group(1) if m and not re.match(r'(?:https?:|data:|//)', m.group(1)) else 'hero_poster.png'
 
-def head_tags(slug, s):
-    """The short description, and the canonical address, share card and feed link of a page. Moved-page stubs keep theirs."""
+def head_tags(slug, s, page=None, rec=None):
+    """The title of a write-up, the short description, and the canonical address, share card, feed link and structured
+    data of a page. Moved-page stubs keep theirs."""
     s = re.sub(r'<!-- social:start -->.*?<!-- social:end -->\n?', '', s, flags=re.S)
-    if slug == '404' or re.search(r'<meta name="robots" content="noindex"', s): return s
+    stub = slug == '404' or bool(re.search(r'<meta name="robots" content="noindex"', s))
+    t = TITLE_RE.search(s)
+    if t:           # back to the title as written, then forward to the one the build writes (the same, for most pages)
+        own = own_title(t)
+        new = own if stub else write_up_title(page, own)
+        s = s[:t.start()] + f'<title>{new}</title>' + (f'<!-- title: {own} #{title_stamp(new)} -->' if new != own else '') + s[t.end():]
+    if stub: return s
     m = re.search(r'<meta name="description" content="([^"]*)"(?: data-full="([^"]*)")?>', s)
     desc = ''
     if m:
-        full = m.group(2) if m.group(2) and m.group(1) == short_desc(m.group(2)) else m.group(1)   # an edited content wins
+        built = m.group(2) and m.group(1) in (short_desc(m.group(2)), short_desc_before_dec2026(m.group(2)))
+        full = m.group(2) if built else m.group(1)   # an edited content wins
         desc = short_desc(full)
         new = f'<meta name="description" content="{desc}"' + (f' data-full="{full}">' if desc != full else '>')
         s = s[:m.start()] + new + s[m.end():]
     url = BASE_URL if slug == 'index' else f'{BASE_URL}{slug}.html'
-    tags = [f'<link rel="canonical" href="{url}">', f'<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="{BASE_URL}feed.xml">']
+    tags = [] if 'rel="canonical"' in s[:s.find('</head>')] else [f'<link rel="canonical" href="{url}">']      # the home page has its own
+    tags.append(f'<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="{BASE_URL}feed.xml">')
     if 'property="og:title"' not in s:      # the home page has its own
         t = re.search(r'<title>(.*?)</title>', s, re.S)
         title = t.group(1).strip() if t else SITE
@@ -1333,6 +1454,7 @@ def head_tags(slug, s):
         tags += [f'<meta property="og:type" content="{kind}">', f'<meta property="og:site_name" content="{SITE}">', f'<meta property="og:url" content="{url}">',
                  f'<meta property="og:title" content="{title.replace(chr(34), "&quot;")}">', f'<meta property="og:description" content="{desc}">',
                  f'<meta property="og:image" content="{BASE_URL}{share_image(slug, s)}">', '<meta name="twitter:card" content="summary_large_image">']
+    tags += structured_data(slug, s, page, rec, desc, share_image(slug, s))
     return s.replace('</head>', '<!-- social:start -->\n' + '\n'.join(tags) + '\n<!-- social:end -->\n</head>', 1)
 
 def readjump_html(page, lr, tb):
@@ -1573,7 +1695,7 @@ def process(path):
     # how to cite the page, at the end of the body
     s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->\n?', '', s, flags=re.S)
     if page and '</main>' in s: s = s.replace('</main>', cite_html(page, rec) + '</main>', 1)
-    s = head_tags(slug, s)
+    s = head_tags(slug, s, page, rec)
     s = IMG.annotate(s)
     s = protect_text(s)
     after = content_hash(s)
@@ -1760,7 +1882,10 @@ if __name__ == '__main__':
     print('search index:', write_search_index(), 'entries')
     write_menu()
     import _feeds as FD
-    print('feed:', FD.write_feed([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], DATES['pages'], plain), 'entries; sitemap:', FD.write_sitemap(DATES['pages']), 'urls')
+    # the entries as the file has them, not C.DATA (which the catalogue build may add to): _seed_subpage_dates.py hashes the same
+    raw = json.loads((HERE.parent / 'catalogue.json').read_text(encoding='utf-8'))['entries']
+    sub = FD.sub_dates({'solve': {str(e['id']): e for e in raw}, 'further': F.sitemap_items(PAGES)}, TODAY)
+    print('feed:', FD.write_feed([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], DATES['pages'], plain), 'entries; sitemap:', FD.write_sitemap(DATES['pages'], sub), 'urls')
     readme_glance()
     # pages.json: label, year and outcome of every write-up, for the atlas and the key web
     meta = [dict(slug=p['slug'], label=plain(p['label']), title=plain(p['title']), y=p['y'], st=p['st'], stt=plain(p['stt']),

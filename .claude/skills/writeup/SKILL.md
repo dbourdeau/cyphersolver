@@ -161,8 +161,11 @@ place agrees. A claim about people or history that the target's sources do not c
 not from the sources and was not checked here.)" or is cut. Credits follow `profile.json` and the contributor's own
 notes, never a guess from git authorship. Required parts, in order:
 
-1. `<head>`: `<title>Short name (dates) — Read / Read in part / Not a cipher / Attempted</title>`, a one-paragraph
-   `<meta name="description">`, `<link rel="stylesheet" href="style.css">`.
+1. `<head>`: `<title>Short name (dates)</title>`, a one-paragraph `<meta name="description">`,
+   `<link rel="stylesheet" href="style.css">`. Do not end the title with "Read" or "Read in part": when the title has
+   no word for a cipher (cipher, code, decipherment ...) the build adds the outcome badge from the profile's
+   `outcome.method`, e.g. "— cipher, known key applied, partial". A title that already names the cipher is left as
+   written; add "— Not a cipher" or "— Attempted" yourself where that is the outcome.
 2. `<!-- site:nav -->` on its own line right after `<body>`.
 3. `<section class="hero">`: optional `<div class="cipherstrip">` (a line of the cipher, a line of its reading,
    a few key equivalences); `<p class="kicker">place → recipient · cipher type · dates · outcome</p>`; `<h1>`;
