@@ -2916,19 +2916,24 @@
   "oxenstierna1633": {
    "writeup": "https://cyphersolver.com/oxenstierna1633.html",
    "key": {
-    "none": "Not yet worked; the key 'Oxenstierna and Lars Nilsson Tungel (1633)' listed by the archive was not found among the Chifferklaver key records R4259-R4329."
+    "file": "targets/oxenstierna1633/key.tsv",
+    "lang": "Swedish",
+    "how": "Partial 1633 key (116 rows: two-digit homophonic alphabet, nulls 84-99, letter-pair function codes, German-alphabetical nomenclator to ~3841) rebuilt from the contemporary interlinear glosses on R4338 and R4340 (Prabal Gupta, 25 Nov 2026)."
    },
    "cite": null,
    "fields": {
+    "sender": "Johan Adler Salvius (JAS monogram, \"JASalvius\"; Riksarkivet E 708 A, \"Salvius, Johan Adler\")",
     "receiver": "Axel Oxenstierna",
-    "cleartext_lang": "Swedish",
-    "start_year": "1633 (leaves dated 8/18 and 27 June 1633; DECODE has 1646)"
+    "cleartext_lang": "Swedish (Latin in places; R4339 postscript Latin)",
+    "plaintext_lang": "Swedish",
+    "cipher_type": "homophonic substitution with nomenclator",
+    "start_year": "1633 (R4338 Hamburg 8/18 June 1633; R4339 Lubeck 27 June 1633 OS; R4340 Hamburg 15 August 1633; DECODE has 1646)"
    },
    "records": {
     "R4338": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "E 708 letter 1, headed '8/18 Juni 1633' (f. 20), not 1646: Swedish to Oxenstierna, mostly clear, two-digit letter codes and four-digit name codes, some glossed between the lines at the time; surveyed only.",
+     "proposed": "Partially decrypted",
+     "note": "Salvius to Oxenstierna, Hamburg, 8/18 June 1633 (not 1646), signed JAS. Contemporary interlinear decipherment of part of the code on pp. 1-2 (transcribed in targets/oxenstierna1633/glosses_r4338_r4340.tsv); same 1633 code as R4339 and R4340.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -2936,23 +2941,19 @@
     "R4339": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "E 708 letter 2, June 1633 (not 1646); same features; surveyed only.",
+     "note": "Salvius to Oxenstierna, Lubeck, 27 June 1633 OS (not 1646), signed JAS; unglossed. Mechanically decoded with the 1633 key rebuilt from R4338/R4340: 62 of 106 cipher groups (37 codes open); not read. Images: f. 27r, 27v, 28r (postscript on a pasted slip), 29r (closing); the text after the catchword on f. 27v is not imaged.",
      "reading": null,
      "sent": false,
-     "reading_not_needed": true
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/oxenstierna1633/transcription_r4339.txt",
+      "targets/oxenstierna1633/transcription_r4339_additions.txt"
+     ]
     },
     "R4340": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "E 708 letter 3, June 1633 (not 1646); same features; surveyed only.",
-     "reading": null,
-     "sent": false,
-     "reading_not_needed": true
-    },
-    "R4341": {
-     "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "E 708 letter 4, June 1633 (not 1646); same features; surveyed only.",
+     "proposed": "Partially decrypted",
+     "note": "Salvius to Oxenstierna, Hamburg, 15 August 1633 (not 1646), signed JASalvius. Contemporary interlinear decipherment on p. 3 (glosses_r4338_r4340.tsv); same 1633 code as R4338 and R4339.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -16519,6 +16520,34 @@
     }
    },
    "sent": false
+  },
+  "salvius1635": {
+   "writeup": null,
+   "key": {
+    "none": "A 1635 nomenclator, not the 1633 code of R4338-R4340; only the 31 codes glossed between the lines are known (targets/salvius1635/glosses_r4341.tsv)."
+   },
+   "cite": null,
+   "fields": {
+    "sender": "Johan Adler Salvius (JAS monogram; Riksarkivet E 708 B, \"Salvius, Johan Adler\")",
+    "receiver": "Axel Oxenstierna",
+    "cleartext_lang": "Swedish",
+    "plaintext_lang": "Swedish",
+    "cipher_type": "nomenclator",
+    "start_year": "1635 (dated \"4327 [Stockholm] den 1/11 febr. A.o 1635\"; DECODE has 1646)"
+   },
+   "records": {
+    "R4341": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "Salvius to Oxenstierna, Stockholm, 1/11 February 1635 (not 1646), signed JAS. Contemporary interlinear decipherment of part of the codes on the first page (DECODE image 2; image 1 is the second page, with 4327 glossed Stockholm). A different code from R4338-R4340 (no shared code numbers). Not transcribed in full.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/salvius1635/glosses_r4341.tsv"
+     ]
+    }
+   }
   }
  }
 }
