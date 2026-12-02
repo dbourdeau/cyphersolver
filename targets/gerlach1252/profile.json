@@ -526,7 +526,13 @@
   {
    "date": "2026-12-02",
    "kind": "reading",
-   "what": "pp.194 (German) and 204 (Italian) read as sentences by Claude Opus 5.5 for Brice Dudout: 262 words, 1,189 characters; 207 sure, 22 probable, 30 restored (two known reader slips), 3 unresolved; sure 0.790, by sense 0.989. Read in part by the README rule.",
+   "what": "pp.194 (German) and 204 (Italian) read as sentences by Claude Opus 5.5 for Brice Dudout: 262 words, 1,189 characters; 222 sure, 20 probable, 17 restored, 3 unresolved; sure 0.847, by sense 0.989 (before the sign plate gerlach-p188-0312: 207 sure, 0.790). Read in part by the README rule.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "what": "Blind sign plate gerlach-p188-0312 (rule hashed before the vignettes; 22 targets + 4 hidden controls; shape options of the same hand, no letter values), answered by Brice Dudout: controls 4/4; 18 targets confirm the reading, so 15 words of pp.194 and 204 move to sure (207 -> 222 of 262); both blind-reader slips (ARW for SIG+SEVEN 'de'; SIG+SEVEN for the ARW-shaped g) confirmed; the k of kolben/erkalten is an 'anchor' shape, neither the heart sign nor g, so [k]olben stays restored (dudout/p188-207/plate-0312/).",
    "result": "partial"
   }
  ],
@@ -541,7 +547,7 @@
   ],
   "fraction_read": 0.904,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md, words of the 17 pages and parts: 1,260 of 1,394 read with no '?' and no bracketed supply or hole = 90.4% (holes: words with a doubtful letter, supplied or restored words, gaps; recounted at integration, 12 Nov 2026: 1,259 of 1,395, 90.3%; two words of p.7 settled on the image on 14 Nov 2026). The contributor's sign-level figures are firm 92.4% (p.8), 80.5% (p.9), 86.2% (p.10), 96.1% (p.13), 95.7% (p.19), 'probable' 97% to 99%; those are his rule, not the README's. pp.124-137 (16 Nov 2026, separate text entry): strict letter count of a blind decode, 5,667 of 6,097 = 92.9% (judge/JUDGE_NOTES.txt); not merged into the 90.4% word count above; docs/_check_reading.py gives the reading file a clean share of 0.239, so that text entry is 'decoded, not read'. pp.138, 139, 140, 150 (16 Nov 2026, separate text entry, blind decode with key_v2): strict letter count 1,573 of 1,652 = 95.2% (blind/p138-150/judge/JUDGE_NOTES.txt); not merged; _check_reading clean share 0.294, so 'decoded, not read'. pp.141-160 (24 Nov 2026, separate text entry, three blind batches with key_v2): strict letter counts 4,054/4,085 = 99.2%, 3,875/3,973 = 97.5%, 3,965/4,007 = 98.95% (98.20% with long-s f as E) (blind/p141-160/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.466, so 'decoded, not read'. pp.188-207 (2 Dec 2026, Brice Dudout, separate text entries, dudout/p188-207/): pp.194 and 204 read in part, sure words 91/125 and 116/137 (207/262 = 0.790; by sense 0.989); not merged into the 90.4% above; the rest of pp.188-207 decoded, not read.",
+  "fraction_read_source": "reading.md, words of the 17 pages and parts: 1,260 of 1,394 read with no '?' and no bracketed supply or hole = 90.4% (holes: words with a doubtful letter, supplied or restored words, gaps; recounted at integration, 12 Nov 2026: 1,259 of 1,395, 90.3%; two words of p.7 settled on the image on 14 Nov 2026). The contributor's sign-level figures are firm 92.4% (p.8), 80.5% (p.9), 86.2% (p.10), 96.1% (p.13), 95.7% (p.19), 'probable' 97% to 99%; those are his rule, not the README's. pp.124-137 (16 Nov 2026, separate text entry): strict letter count of a blind decode, 5,667 of 6,097 = 92.9% (judge/JUDGE_NOTES.txt); not merged into the 90.4% word count above; docs/_check_reading.py gives the reading file a clean share of 0.239, so that text entry is 'decoded, not read'. pp.138, 139, 140, 150 (16 Nov 2026, separate text entry, blind decode with key_v2): strict letter count 1,573 of 1,652 = 95.2% (blind/p138-150/judge/JUDGE_NOTES.txt); not merged; _check_reading clean share 0.294, so 'decoded, not read'. pp.141-160 (24 Nov 2026, separate text entry, three blind batches with key_v2): strict letter counts 4,054/4,085 = 99.2%, 3,875/3,973 = 97.5%, 3,965/4,007 = 98.95% (98.20% with long-s f as E) (blind/p141-160/*/judge/RECOUNT.txt); not merged; _check_reading clean share 0.466, so 'decoded, not read'. pp.188-207 (2 Dec 2026, Brice Dudout, separate text entries, dudout/p188-207/): pp.194 and 204 read in part, sure words 100/125 and 122/137 after a blind sign plate (222/262 = 0.847; by sense 0.989); not merged into the 90.4% above; the rest of pp.188-207 decoded, not read.",
   "codes_open": {
    "open": 0,
    "total": 0,
@@ -630,7 +636,7 @@
    {
     "item": "pp.188-207: pre-registered held-out test of the blind transcription with key_v2 failed (S = 0.755 < 0.85 on pp.202-207; controls max 0.384); the frozen lexicon had no Italian (post hoc with Italian 0.862, not decisive)",
     "blocker": "not-attempted",
-    "detail": "Q3 is spent. A fresh test needs new held-out pages or a second independent transcription; the 195 doubt-marked signs and the SIG+SEVEN/G slip of batch Q3 need a look at the images (a blind sign plate is prepared)."
+    "detail": "Q3 is spent. A fresh test needs new held-out pages or a second independent transcription; the 195 doubt-marked signs need a look at the images. A blind sign plate (dudout/p188-207/plate-0312/, controls 4/4) confirmed both reader slips on 13 signs; the k sign of kolben/erkalten is an 'anchor' shape of its own, not checked further."
    },
    {
     "item": "pp.188-207 except 194 and 204: decoded, not read",
@@ -699,16 +705,16 @@
     "translation": "dudout/p188-207/translation_p194.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.728,
+    "read_share": 0.8,
     "summary": "A recipe 'für die Schwindsucht': white vine shoots burnt to ashes, a lye made, filtered and evaporated in a flask on warm ashes to an oil, given in wine morning and evening for six weeks; then how to plant trees so that they bear fruit the same year: at the new moon of March, before sunrise, a big branch torn from a fruitful tree and buried a span deep. Closed by the clear initials B: A: M D:.",
-    "note": "125 words: 91 sure, 14 probable, 19 with restored letters (mostly the known ARW for SIG+SEVEN 'de' slip of the blind reader), 1 unresolved ('daselbe [?ir]', Jahr?). Sure words 91/125 = 0.728 (read_share); by sense 124/125 = 0.992.",
+    "note": "125 words: 100 sure, 13 probable, 11 with restored letters, 1 unresolved ('daselbe [?ir]', Jahr?). Sure words 100/125 = 0.800 (read_share); by sense 124/125 = 0.992. Before the sign plate gerlach-p188-0312 (dudout/p188-207/plate-0312/): 91 sure (0.728); the plate confirmed on the image 9 words (the blind reader's ARW for SIG+SEVEN 'de' slip, m/n). [k]olben stays restored: the k sign is an 'anchor' shape, neither the heart sign nor g.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout), the agent that wrote the reading",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-02",
-     "note": "Read as Early New High German sentences against decryption_p194.txt and translation_p194.md, 2 Dec 2026: two coherent recipes with one unresolved word; restored letters are listed in the reading header. Recorded by the agent that wrote the reading; not independent. The other maintainer may regrade. docs/_check_reading.py: 7 of 15 sentences clean (0.467, 'marginal'): every probable or restored word counts as a hole there, and 19 restored words fall in 9 of the 15 sentences."
+     "note": "Read as Early New High German sentences against decryption_p194.txt and translation_p194.md, 2 Dec 2026: two coherent recipes with one unresolved word; restored letters are listed in the reading header. Recorded by the agent that wrote the reading; not independent. The other maintainer may regrade. docs/_check_reading.py: 8 of 15 sentences clean (0.533, 'marginal') after the sign plate (7 of 15 before): every probable or restored word counts as a hole there."
     }
    },
    {
@@ -720,16 +726,16 @@
     "translation": "dudout/p188-207/translation_p204.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.847,
+    "read_share": 0.891,
     "summary": "The philosopher's stone continued from p.203: the vessel broken after some days, the golden matter pounded and covered with oil of vitriol without phlegm, forty days in the lamp furnace between two fires (nigrum, album, rubeum), a hard breakable matter of 24 carats that multiplies 'a di per di', and its projection, one part on twelve of fine cupel silver, into gold of 24 carats.",
-    "note": "137 words: 116 sure, 8 probable, 11 with restored letters (in batch Q3 the blind reader wrote SIG+SEVEN 'de' where the hand has G 'g'), 2 unresolved ([?amarsato], [?derofo]). Sure words 116/137 = 0.847 (read_share); by sense 135/137 = 0.985.",
+    "note": "137 words: 122 sure, 7 probable, 6 with restored letters (in batch Q3 the blind reader wrote SIG+SEVEN 'de' where the hand has the ARW-shaped g), 2 unresolved ([?amarsato], [?derofo]). Sure words 122/137 = 0.891 (read_share); by sense 135/137 = 0.985. Before the sign plate gerlach-p188-0312 (dudout/p188-207/plate-0312/): 116 sure (0.847); the plate confirmed 6 words on the image (Giorni, oglio, flegma, argento, quaranta, untzia).",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout), the agent that wrote the reading",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-02",
-     "note": "Read as Italian sentences against decryption_p204.txt and translation_p204.md, 2 Dec 2026: one coherent alchemical recipe with two unresolved words; 'pauero' taken as a wick from context. Recorded by the agent that wrote the reading; not independent. The other maintainer may regrade. docs/_check_reading.py: 4 of 15 sentences clean (0.267): besides the marked words, the checker's Italian word list lacks common forms of the text (rompete, ponetelo, fornello, fuoci, afinera, proiection); a reader may prefer 'decoded, not read' for this page until the restored g's are checked on the image."
+     "note": "Read as Italian sentences against decryption_p204.txt and translation_p204.md, 2 Dec 2026: one coherent alchemical recipe with two unresolved words; 'pauero' taken as a wick from context. Recorded by the agent that wrote the reading; not independent. The other maintainer may regrade. docs/_check_reading.py: 6 of 15 sentences clean (0.400) after the sign plate (4 of 15 before): besides the marked words, the checker's Italian word list lacks common forms of the text (rompete, ponetelo, fornello, fuoci, afinera, proiection). Four of the restored g's were checked on the image by the sign plate; four more of the same slip stay restored."
     }
    },
    {

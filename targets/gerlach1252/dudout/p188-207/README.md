@@ -57,7 +57,7 @@ already shown Latin on pp.199-201, and the Latin lexicon was added before the pr
 Post hoc, **not decisive** and not a second test (`mesure/POSTHOC-non-decisif.txt`, `tools/posthoc_it.py`): with
 `lang/lexicons/it.json.gz` added, S = 0.862 (controls max 0.436). Q3 is spent. This FAIL does not refute Kohn's key, which
 is the key of record for the whole volume; it says our blind transcription and the frozen lexicon did not pass on
-pp.202-207. Q3 also has a reader slip of its own: SIG+SEVEN ("de") written where the hand has G ("g").
+pp.202-207. Q3 also has a reader slip of its own: SIG+SEVEN ("de") written where the hand has a g (ARW shape, confirmed by the sign plate below).
 
 ## Reading (pp.194 and 204)
 
@@ -66,12 +66,14 @@ with `translation_p194.md`, `translation_p204.md` and the unchanged decode lines
 
 | page | language | words | characters | sure | probable | restored | unresolved | read by sense | sure only |
 |---|---|---|---|---|---|---|---|---|---|
-| 194 | German | 125 | 585 | 91 | 14 | 19 | 1 | 0.992 | 0.728 |
-| 204 | Italian | 137 | 604 | 116 | 8 | 11 | 2 | 0.985 | 0.847 |
-| **both** | | **262** | **1,189** | **207** | **22** | **30** | **3** | **0.989** | **0.790** |
+| 194 | German | 125 | 585 | 100 | 13 | 11 | 1 | 0.992 | 0.800 |
+| 204 | Italian | 137 | 604 | 122 | 7 | 6 | 2 | 0.985 | 0.891 |
+| **both** | | **262** | **1,189** | **222** | **20** | **17** | **3** | **0.989** | **0.847** |
 
-The restored letters are almost all two reader slips of the blind pass that are known for this hand (ARW written for
-SIG+SEVEN "de"; in Q3 SIG+SEVEN written for G "g"), and m/n, d/k confusions. Holes: p.194 "daselbe [?ir]" (*Jahr*?);
+Counts after the sign plate (next section). Before it: 91 and 116 sure, 207/262 = 0.790.
+
+The restored letters were mostly two reader slips of the blind pass (ARW written for SIG+SEVEN "de"; in Q3 SIG+SEVEN
+written for the ARW-shaped g), and m/n, d/k confusions; the plate below confirmed both slips on the image. Holes: p.194 "daselbe [?ir]" (*Jahr*?);
 p.204 [?amarsato] (*amassato*?) and [?derofo] (L07-08). By the README rule (sure words only) both pages are **read in part**.
 
 **What the pages say.** p.194: "Für die Schwindsucht", an oil from the ashes of white vine shoots, a spoonful in wine
@@ -99,7 +101,27 @@ pp.203-207 (another lapis, multiplicatio, proiectio, *oleum vitrioli*). The othe
 - The frozen files stay byte for byte, so the pre-registration is in French and the prompts and two scripts keep local paths.
 - The blind readers did not zoom on every figure-4 sign (their reports say so). No sign was compared with the image after
   the decode; the reading of the two pages is a model's, recorded with its reading review by the same agent (not independent).
-- A blind sign plate on the doubtful signs of pp.188-207 is prepared for a person (Brice Dudout); its result, if any, comes
-  in a later pull request.
+- The sign plate (next section) was answered by the contributor himself, not by an outside reader.
+
+## Sign plate gerlach-p188-0312 (`plate-0312/`)
+
+A blind sign plate, rule written and hashed before any vignette (`plate-0312/REGLE-SELECTION.md`, in French, kept byte for byte;
+`REGLE-SELECTION.sha256`; v2 = four boxes widened or moved before any answer, `REGLE-SELECTION-v2.sha256`, `spec-v2.json`). One sign per
+question, shown in its line and alone, with three-example shape options of the same hand (values confirmed by sure words, no letter value,
+no plaintext on the page), text options (none / other shape, cannot tell, illegible, not a sign) and 4 hidden controls. Answered by Brice
+Dudout on 2 Dec 2026 (`reponses-gerlach-p188-0312.json`); `key-gerlach-p188-0312.json` maps answers to shapes (pixel boxes and file names
+only); scored by the rule fixed in advance (`DEPOUILLEMENT.md`).
+
+- Controls 4/4. 26 questions: 22 targets (11 on p.194, 6 on p.204, 5 on p.197, a page not yet read) + 4 controls.
+- 18 targets confirm the reading: on p.194 *oder, dem, aneinander, der* (L19)*, balde, erden* (SIG+SEVEN "de"), *Nemet, noch* (H = n),
+  *warme* (HASH = m); on p.204 *Giorni, oglio, flegma, argento* (ARW = g), *quaranta* (L09, QQ), *untzia* (H). 15 words move from restored
+  or probable to sure: p.194 91 → 100 (0.800), p.204 116 → 122 (0.891), both 207 → 222/262 = 0.847. Read by sense is unchanged (0.989).
+- Both reader slips are confirmed (the blind reader's shape came back on 0 of 9 "de" targets and 0 of 4 "g" targets). The same slips at
+  places not on the plate (p.194 L20 [de]r; p.204 ni[g]rum, fran[g]ibile, [g]aratti, vi[g]inti) stay restored.
+- **The k sign ("anchor").** The 4 targets for k (*[k]olben* p.194 L07 and L10; *kolben*, *erkalten* p.197) were all answered "none /
+  other shape", each with a note that the sign resembles g (ARW) but is different, an anchor shape. So in this hand the k of these
+  words is neither the heart sign offered as the example of k nor g: it seems to be a shape of its own, close to ARW. *[k]olben* stays
+  restored. Not checked further; a later plate would need true examples of that anchor shape.
+- One measure only: no second plate on these targets. The key is not in question; the pre-registered test above stays FAIL.
 
 Credit: Brice Dudout, with Claude Opus 5.5 (Anthropic). Key: Julius Kohn (1889). Images: Wellcome Collection (Public Domain Mark).
