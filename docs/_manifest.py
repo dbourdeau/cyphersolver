@@ -3527,6 +3527,11 @@ PAGES = [
          blurb='French commercial and diplomatic plans in Persia, including an approach to Chah Nadir and a consul at Ispahan; reports of Ottoman, Russian and Imperial military affairs. The June letter repeats the commercial instructions and discusses Otter’s journey, oriental languages and political work.',
          quote='J’ay fait icy le plu[s] de caresses que j’ay pu à Kerim Bey ; & quoique je n’aye pu avoir',
          author='George Lasry'),
+    dict(slug='villeneuve1737maurepas', label='Villeneuve to Maurepas 1737', year='1737', y=1737.15, place='Constantinople &rarr; Maurepas', st='stuck', stt='decoded, not read',
+         title='Villeneuve to Maurepas: two cipher letters of 18 February and 2 April 1737, filed without a decipherment',
+         blurb='Two letters of the French ambassador at Constantinople to the Navy minister, filed in the Archives nationales (AE/B/I/414) as &ldquo;non d&eacute;chiffr&eacute;e&rdquo; and &ldquo;non transcrite&rdquo;. Brice Dudout ordered the reproduction and, with AI agents, rebuilt a numeric nomenclator from the period decipherments of two other letters of 1737 in the same volume; its pre-registered held-out test failed (0.661 against a bar of 0.85). Applied to the two letters, the key gives the opening clauses, on a treaty of commerce between the Porte and the King of the Two Sicilies, and fragments: decoded, not read. It is not the key of Villeneuve&rsquo;s letters to Jean Otter. Contributed by Brice Dudout.',
+         quote='&ldquo;que la Porte est dans l&rsquo;[intention] de faire avec le Roy de[s deux] Siciles [un] trait&eacute; de commerce&rdquo;',
+         rights='Transcription, key and decode: Brice Dudout; the Archives nationales images are not reproduced'),
     dict(slug='villeroy258', label='M. de Villeroy to M. de La Verrière, 19&hellip;', year='undated', y=1600.0, place='BnF Dupuy 61', st='solved', stt='key from the ciphertext',
          title='M. de Villeroy to M. de La Verrière, 19 July; year not written',
          blurb='Villeroy presses for the Rome mission to leave without delay, warns of Spanish forces and unrest in Paris, and discusses Mayenne and a possible truce.',
@@ -3769,6 +3774,7 @@ IMAGES['turenne1528'] = None
 IMAGES['vergier1696'] = None
 IMAGES['villardeau'] = None
 IMAGES['villeneuve1737'] = None
+IMAGES['villeneuve1737maurepas'] = None
 IMAGES['villeroy258'] = None
 IMAGES['vulcob1573'] = None
 # lasry-bnf images:end

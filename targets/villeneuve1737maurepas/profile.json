@@ -145,6 +145,12 @@
       "kind": "verification",
       "what": "Integration of PR #913 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1-2 Dec 2026): points 2-7 of the review of 24 Nov checked at the contributor's commit of 2 Dec (class decoded, not read; 0.422 called an upper bound of a mechanical count; 186 absent codes against K2; NOTES sections; Otter-key test, compare.py read, 2 of 69 codes agree, the same as the best random re-pairing; blind/merged_cipher.json hashes to the value in prereg/SHA256SUMS.txt). Fixed at the merge: the leftover '234 groups' in the sign-check limits (now 186 against K2); the OpenAI Codex grades of 28 Nov on T1 and T2 moved out of reading_review into author notes, since a text decoded but not read takes no reading review. The contributor's scripts (count728.py, decode_targets.py) not rerun here; the typing of Lasry's page 1 and the transcription not compared with the images. Class unchanged (not read).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Write-up (Claude, AI agent, for Daniel Bourdeau): docs/villeneuve1737maurepas.html as decoded, not read, with the failed held-out test; outcome.method_basis, contribution and fraction_read_unit (words) added; the Otter-key gap mirrored into outcome.gaps; catalogue 538 kept, set to attempted, open; DECODE queue: not on DECODE (skip with reason). The reveal on the page was decoded by our own code from key.tsv and transcription.txt (frame 0060, lines 3-10, 79 groups), matching decryption.txt group for group.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -156,8 +162,14 @@
     "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key K2 (key.tsv) fitted on the period interlinear decipherments of two other letters of Villeneuve in the same volume (9 and 29 Jul 1737, frames 0197-0202 and 0230-0231) and applied to the two undeciphered letters; its forerunner K1 failed the pre-registered held-out test (0.661 against a bar of 0.85), and the decode does not build sentences beyond the opening clauses, so the text is not read.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
     "fraction_read": 0.422,
     "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
     "fraction_read_source": "Upper bound of a mechanical count, not a share of text read: rule of #728 on the decode (count728_detail.txt), 463 'sure' words of 1,096 cipher words (T1 108/255, T2 355/841), after the blind sign check of 23 Nov 2026. The counter takes syllables for words: 318 of the 463 have one or two letters, 75 four or more. Weak values, absent codes and gutter losses are holes.",
     "first_break": true,
     "verification": [
@@ -169,7 +181,8 @@
         "who": "dudout",
         "role": "solution",
         "note": "Reproduction ordered from the Archives nationales; key from the volume's period decipherments; two undeciphered letters decoded, not read",
-        "date": "2026-11-23"
+        "date": "2026-11-23",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/913"
       }
     ],
     "gaps": [
@@ -187,6 +200,11 @@
         "item": "validation",
         "blocker": "needs-physical-access",
         "detail": "other glossed 1737 letters of AE/B/I/414 not ordered"
+      },
+      {
+        "item": "pages 2 and 3 of George Lasry's Villeneuve -> Otter key",
+        "blocker": "not-attempted",
+        "detail": "not typed or compared; page 1 already gives agreement at chance level (2 of 69 codes), so the key is a different one (otter_test/)"
       }
     ],
     "texts": [
