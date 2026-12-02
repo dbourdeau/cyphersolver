@@ -592,6 +592,15 @@
    ],
    "what": "Contributor's report (issue #1138, Willy Nilsson with OpenAI Codex, 1 Dec 2026), not checked here: aligning Pinckney's 15 Aug 1793 letter (M30 roll 2 frames 0135-0136) with its clear transcript in PTJ 26, and the 25 Sep, 25 Nov and 17 Dec 1793 interlinears, proposes for Lear's 1807 passages 7 = notwithstanding, 1232 180 = effect (one two-group value), 1324 = ged, 827 = country, 61 = occasion, 1318 = dre, 731 = count, 264 = where. Checked against the repository only: every group and position cited stands in pinckney_m30.tsv and decode_v5.tsv, and the 1793 neighbours fit key v5; 264 = where and 1318 = drew are already in the October key.tsv, 61 beside 'occasion' in Eaton 1801. Not checked: the PTJ clear text and the frame images (founders.archives.gov and catalog.archives.gov not reached). Decision by Daniel Bourdeau, 2 Dec 2026: recorded as a contributor's report; values not applied and read_share unchanged until the outside check.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Outside check of issue #1138 attempted: the PTJ clear text of Pinckney to Jefferson, 15 Aug 1793 (Founders Online, Jefferson 01-26-02-0620) was to be compared with frames 0135-0136 at the five places named (urged, notwithstanding, this country, on this occasion, the full effect of the treaty). Blocked: the Founders page and API answered with an AWS WAF bot check (no browser session available to this agent; no challenge attempted), and catalog.archives.gov (the frames) was refused by the session's network; Beling's 10 Nov 2026 edition text was never committed. Nothing applied: local_values.tsv, the readings, read_share 0.792 and 0.777 and the class unchanged; key v5 untouched.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -718,7 +727,7 @@
    {
     "item": "Lear 8 Nov and 31 Dec 1807: 48 groups with no key or local value (the readings mark guesses for most of them)",
     "blocker": "no-key-material",
-    "detail": "the groups are not in key v5 and occur nowhere else with a decipherment; the Lear family key is unprinted; the Madison Papers' printed series has not reached late 1807"
+    "detail": "the groups are not in key v5 and occur nowhere else with a decipherment; the Lear family key is unprinted; the Madison Papers' printed series has not reached late 1807; eight values proposed from the 1793 witnesses in issue #1138 (Willy Nilsson, with OpenAI Codex) await the check of the PTJ clear text of 15 Aug 1793, blocked on 3 Dec 2026 by the Founders Online bot check"
    },
    {
     "item": "Lear 9 Mar 1808 (M23 roll 10 frame 0014), 113 groups decoded preliminarily only",

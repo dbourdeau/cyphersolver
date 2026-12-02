@@ -415,13 +415,29 @@ the places named, and the frame images (founders.archives.gov and catalog.archiv
 `local_values.tsv`, the readings, read_share or class) until that outside check is made. When it is, they go in as local
 values with their 1793 source, key v5 unchanged.
 
+#### Outside check attempted, 3 Dec 2026: blocked, nothing applied
+
+One AI reader (Claude), 3 Dec 2026, with founders.archives.gov allowed in the session's network. The PTJ text of Pinckney to
+Jefferson, 15 Aug 1793 (Founders Online, Jefferson 01-26-02-0620), could not be read: both the document page and the
+Founders API (`/API/docdata/...`) answered with an AWS WAF bot check (HTTP 202, `x-amzn-waf-action: challenge`, empty
+body), retried once a second apart; no browser session (Claude in Chrome) was available to this agent, and no CAPTCHA or
+challenge was attempted. The NARA frames (catalog.archives.gov, frames 0135, 0136, 0148, 0178, 0179, 0183, 0305) were refused
+by the session's network. The edition text Andrew Beling aligned on 10 Nov 2026 (`beling/key/scripts/code16_align_cribs_2026_11_10.py`,
+`sources/raw/pinckney_edition_texts_2026-11-10/1793-08-15_TP_to_Jefferson_FO.txt`) was not committed, so it could not stand in;
+none of the eight groups is among the values his aligner accepted (`beling/key/code16_aligned_values.tsv`), which neither
+supports nor contradicts them (his acceptance rule needed known groups on both sides or two agreeing occurrences).
+Result: not checked; none of the eight values applied; `local_values.tsv`, the readings, read_share (0.792 and 0.777) and the
+class are unchanged; the report and its credit stay as recorded above. Next: open 01-26-02-0620 in a browser session and
+compare its words at the five places on frames 0135-0136 (line 4 g3-4 urged; line 14 g12 notwithstanding; lines 10, 15, 26
+this country; line 17 g11 on this occasion; R5 g14-15 the full effect of the treaty).
+
 ## Remaining gaps
 
 - Pinckney 28 Aug 1793, group 447 (first word of the passage, before "regiments") - blocker: too-short; single occurrence in all 15 coded Pinckney frames on M30 roll 2 and in none of the six other Code No. 16 letters, no decoding; Pinckney's own copy (PrC, Pinckney Family Papers, South Carolina Historical Society) not online
 - Pinckney 28 Aug 1793, ?55 668 800 (a general's name ending -at-s; the editors' [Dunda]s) - blocker: illegible; the first digits of ?55 are in the binding gutter, and 668 = at in Eaton 1801, Pinckney 1795 and the Bey's letter of 1802, so the groups do not spell Dundas (234 time and 501 secret are closed: attested in Lear 1813)
 - Pinckney 28 Oct and 18 Dec 1795 (M31 roll 7 frames 0111, 0177), line ends and several groups - blocker: illegible; binding gutter and a shadowed last line, the NARA JPEG is the only image
 - Eaton 22 Oct 1802 (T303 roll 2 frame 0320), six interlinear words - blocker: illegible; blotted on the film; the passage repeats the 9 Oct postscript, which reads
-- Lear 8 Nov and 31 Dec 1807, 48 groups with no key or local value (guesses marked in the readings) - blocker: no-key-material; not in key v5, no other occurrence with a decipherment, the Lear family key unprinted, the Madison Papers' printed series not yet at late 1807
+- Lear 8 Nov and 31 Dec 1807, 48 groups with no key or local value (guesses marked in the readings) - blocker: no-key-material; not in key v5, no other occurrence with a decipherment, the Lear family key unprinted, the Madison Papers' printed series not yet at late 1807; eight of them have values proposed from the 1793 witnesses (issue #1138), which wait on the PTJ clear text of 15 Aug 1793 (Founders Online bot check, 3 Dec 2026; needs a browser session)
 - Lear 9 Mar 1808 (M23 roll 10 frame 0014), 113 groups decoded preliminarily only - blocker: illegible; one stained copy, the two readings differ in 7 groups; not counted in the readings
 - Code No. 16 groups without a value (about 1,600 elements; 537 in key v4, 549 in v5; 598 and 640 carry conflicting values, see the integration check of 12 Nov 2026) - blocker: no-key-material; the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer (contributor's notes)
 
@@ -435,3 +451,4 @@ values with their 1793 source, key v5 unchanged.
 - [x] retry: 447/497 re-read at 2x on frame 0140; every open group searched in all transcribed frames; 11 Nov 2026: the 28 Aug 1793 passage regraded with the six other Code No. 16 letters (PR #399), 447 and 672 searched in them (absent)
 - [x] print (14 Nov 2026, Lear 1807): Founders Online Early Access prints the groups as numbers only; Naval Documents vol. 6, American State Papers, Foreign Relations vol. 3 and Irwin (1931) searched: not decoded there; the Madison Papers' printed series ends at 30 Sep 1807
 - [x] clear-pages (14 Nov 2026, Lear 1807): frames either side on M23 rolls 9 and 10 and the 1808 letters paged; only the postscript has a decipherment (frame 0008)
+- [ ] clear-pages (issue #1138, Lear 1807): check Willy Nilsson's eight values against the PTJ clear text of 15 Aug 1793 (Founders 01-26-02-0620) at frames 0135-0136 - attempted 3 Dec 2026, blocked: Founders Online bot check, NARA catalog refused by the network; needs a browser session

@@ -1,4 +1,4 @@
-# Hautefort to Bellièvre, Grenoble, March 1584 — BnF fr. 15567 ff. 158-161 (catalogue 2839) and fr. 15568 ff. 207-209 (2841)
+# Hautefort to Villeroy, Grenoble, March 1584 — BnF fr. 15567 ff. 158-161 (catalogue 2839) and fr. 15568 ff. 207-209 (2841)
 
 Status: in progress
 
@@ -23,6 +23,7 @@ information only, sure + probable: 0.81, 0.88 and 0.85.
   last transcribed line of the final leaf") repeat it from us; those are the contributor's files and are left as filed. Checked on
   the openapi.bnf.fr IIIF images at low resolution by the integration review of PR #1015 (AI agent, not a person).
 * catalogue 2841 corrected on 2 Dec 2026 to ff. 207r-209v, views 215-218 (title, shelfmark, folio_note; decision by Daniel Bourdeau, issue #1162); its recipient left as Bellièvre until the f. 210v address is seen.
+* **Recipient: Villeroy, not Bellièvre** (3 Dec 2026, on the images; decision by Daniel Bourdeau, issue #1162). Both letters carry an address to "Monsieur de Villeroy Con[seill]er du Roy en son Conseil d'Estat et premier Secret[ai]re de ses comandemens": f. 210v of fr. 15568 (2841, view 219 left) and f. 159v of fr. 15567 (2839, view 166 left). Catalogue 2839 and 2841 (`correspondents`; the 2839 title) and `profile.json` (`route`) corrected; the target's title follows. See "Addresses and f. 209v on the images" below. The writer stays Hautefort (per Omont; Tomokiyo identifies him with Jean de Bellièvre).
 * ff. 207-209 are in **another hand** with different usage (+ = e there, = g on f. 158; small ʌ for both i and g; nomenclator
   signs at the head). Tomokiyo's table does not decode it as it stands; the cipher is the same (see "Second hand" below).
 
@@ -36,7 +37,7 @@ the DECODE dumps, known.py, issues or PRs (searched 16 Nov 2026).
    barred q = e, plain q = t; ɷ = o; dotted ſ = n; ꝭ, A = s; 2 = n; ɼ = u; small ʌ = i; Ձ = y. Codes 14, 15, 17 open.
    key_hand1_v3.json (frozen with PREREG-v3) also carries U = o; PREREG-v3.md does not declare it in its text, but the key file
    it hashes does (protocol/PREREG-v3.sha256).
-2. Blind portion chosen by position before the leaf was looked at (f. 159r, blank, so f. 161r), PREREG and key frozen by SHA-256,
+2. Blind portion chosen by position before the leaf was looked at (f. 159r, blank, so f. 161r; f. 159v carries the address, see below), PREREG and key frozen by SHA-256,
    leaf transcribed in two passes (f161/read1.txt, read2.txt; 7 differences, all decided on the image, f161/read_final.txt).
    Both passes are by the same agent (Claude Opus 5.5), the second on different crops; they are not independent readers.
    The order of the freeze rests on file times in the contributor's folder (protocol/README.md): by the contributor's record.
@@ -51,7 +52,7 @@ the DECODE dumps, known.py, issues or PRs (searched 16 Nov 2026).
 | f. 160v ll. 1-15, 330 signs | PREREG-v3.md (pre-registered bar >= 0.85 and >= best + 0.30) | 0.787 | 0.505 / 0.268 | **fails (pre-registered test failed)** |
 | f. 161v, 287 measurable signs | PREREG-v4.md (∂ = m\|s resolved by the lexicon, controls alike) | not run | — | not measurable (< 300 signs) |
 
-No fresh portion of 300 signs is left in this hand (f. 159 is the blank address leaf).
+No fresh portion of 300 signs is left in this hand (f. 159 is the address leaf: f. 159r blank, f. 159v the address to Villeroy).
 
 ## Reading
 f. 158r opens "Mõsieur de Maugiron se porte bien … la si grant peur de la venue de Monsieur de Montpensier … s'est desia retiré en
@@ -137,7 +138,43 @@ f. 210v address on the images (openapi.bnf.fr was not reached from the session),
 mapping), the six-page transcription and the test (not attached). **Decision by Daniel Bourdeau, 2 Dec 2026:** the f. 209v reading
 is recorded as a contributor's report; nothing is added to the readings or counts. The folios of catalogue 2841 are corrected to
 ff. 207r-209v (views 215-218), which this target had already established (27 Nov 2026); the recipient stays Bellièvre in the target
-and the catalogue until the f. 210v address has been seen on the image by the project.
+and the catalogue until the f. 210v address has been seen on the image by the project. (Superseded on 3 Dec 2026: the address was seen and the recipient corrected to Villeroy; next section.)
+
+## Addresses and f. 209v on the images (3 Dec 2026)
+
+Checked by one AI reader (Claude, AI agent, for Daniel Bourdeau), not a person, on the BnF IIIF images fetched once each
+(openapi.bnf.fr, `full/max`, 4,822 px wide): fr. 15568 (btv1b9063927n) views 218 and 219; fr. 15567 (btv1b90639282) views 165
+and 166. Images kept in the session's scratch space, not committed (Source gallica.bnf.fr / BnF).
+
+- **f. 210v (view 219, left leaf), the address of 2841: clear.** Upside down on the leaf that follows f. 209v, between two
+  seal marks, in an ordinary secretary hand: "A Monsieur. / Monsieur de Villeroy Con[seill]er du Roy / en son Conseil d'Estat et
+  premier / Secret[ai]re de ses comandements". impossiblebearclaw's reading in issue #1162 is right, letter for letter but for
+  his expansion "Secrete[ire]" (the form is a superscript abbreviation). The seal marks show through on f. 210r (view 218 right) at
+  the same place, so the address is on the leaf foliated 210, the one after the cipher; whether it is conjugate with f. 209 cannot be
+  seen on the images. The right page of view 219 is f. 211r, an Italian letter in another hand, which opens on its own leaf.
+- **f. 159v (view 166, left leaf), the address of 2839: the same address.** Upside down, partly in the gutter: "A Monsieur /
+  [Monsie]ur de Villeroy Con[seill]er du Roy / [en son] Conseil d'Estat et premier / [Secretai]re de ses comandemens", with seal marks.
+  Not in the issue; seen while checking whether 2839 had an address. f. 159r (view 165 right) is blank but for show-through.
+- **Decision (Daniel Bourdeau, 3 Dec 2026, issue #1162): the recipient is decided on the addresses.** Both letters go to Nicolas
+  de Neufville, seigneur de Villeroy, secrétaire d'État; Pomponne de Bellièvre, the recipient given by the catalogue since 15 Nov
+  2026, is not named on either leaf. Corrected in the title, the catalogue (2839, 2841) and `profile.json`. Credit: impossiblebearclaw
+  for the f. 210v address.
+- **f. 160r opens with its own salutation** in clear, "Monsieur, Je receu seulement hyer la depesche qu'il vous a pleu me f[aire] du
+  ... de ce moys ...", before its cipher: ff. 158-159 (with the address on f. 159v) and ff. 160-161 may be two letters rather than
+  one. Not settled here; noted for whoever works ff. 158-161 (Remaining gaps).
+- **f. 209v (view 218 left), the nine cipher lines.** The nine lines are there and end the letter; the rest of the page and f. 210r
+  hold only show-through. The issue's transcription is in labels with no mapping to ours, so the check was line by line against
+  its key output, reading the signs with `f207-209/SIGN-MAP.tsv` values (∂ read e or m, + read a as in Beck's key): counting the
+  two-digit codes as one sign, the signs fit the output letters sign for letter on ll. 1, 4 and 5, and to within a sign or two on
+  ll. 2 and 6-9 (cursive look-alikes, not counted closely); l. 3 was not compared. Seen on the image: **20** written four times (ll. 1, 2, 8 and 9), where the output has *nous*; **13** at the end of l. 4,
+  where it has *bonne*, followed by 4 (*a*): "en bonne a|mitié"; one sign struck through in l. 8, the issue's "[DEL]"; a 3 (*p*) in
+  l. 5 "mitie**p**causi", the issue's "[?mais]"; no sign for *t* in l. 6 "ss[t]re". So the emendations the issue marks are real on
+  the image. One correction to our own review of 2 Dec: in l. 2, *nous* is **not inserted**: the image has 20 there ("pour 20 estre"),
+  which the issue's own key output gives as "c" plus a dropped sign; the reading "pour nous estre" is the cipher's. What stays an
+  emendation in l. 2 is "eson|eduis" read "à mon advis": the signs are S ∂ 5 λ | S a r H ∂, so it needs the first S read as G (*a*)
+  and ∂ as *m*, the open ∂ question of the second hand (Transcription doubts). By one AI reader, without a sign-by-sign transcription
+  of our own: the reading of f. 209v is **probable** as a whole, no sure word is added, and the read share and class do not change.
+  A checked sign-by-sign transcription in our labels is still owed (Remaining gaps).
 
 ## Transcription doubts
 
@@ -151,7 +188,8 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 
 - ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
 - ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
-- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162 (contributor's report, not checked here: section "f. 209v and the address on f. 210v"), in the contributor's own sign labels with no mapping to ours and no key table; a checked transcription with the present key is workable from the Gallica image
+- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
+- ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
 - Codes 14, 15, 17 and signs C2, f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
@@ -164,4 +202,5 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 - [x] known-keys: Tomokiyo's partial table (cryptiana henryiii.htm) used as the starting key and credited
 - [n/a] print: no printed edition or decipherment of these letters found (Omont's catalogue lists them; Tomokiyo gives no reading)
 - [x] key-rebuild: key corrected on f. 158r and f. 160r (first hand) and rebuilt for the second hand; tested blind on f. 161r, f. 160v, f. 207v
+- [x] retry (images, 3 Dec 2026): the addresses on f. 159v and f. 210v and the nine lines of f. 209v seen on the BnF IIIF images (recipient corrected to Villeroy; f. 209v reading probable)
 - [ ] retry: no fresh first-hand portion of 300 signs is left for another pre-registered test; the rest of the reading continues on the workable pieces above
