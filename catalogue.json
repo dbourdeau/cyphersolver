@@ -124256,6 +124256,66 @@
    },
    "scored": "vetted",
    "seen": "image"
+  },
+  {
+   "id": 3952,
+   "counted": true,
+   "region": "England",
+   "cls": "C",
+   "seen": "image",
+   "source": "Newberry Library visit, 2 Dec 2026 (photographs)",
+   "access": "archive",
+   "year": 1600,
+   "date": "undated (16th or 17th century assumed; year used for sorting only)",
+   "title": "Augustine on the Psalms: owner's note 'in cipher' written backwards (Richard Cabel), f. 125r",
+   "correspondents": "Richard Cabel (owner)",
+   "place": "unknown",
+   "language": "unknown (English likely)",
+   "period": "1501-1600",
+   "shelfmark": "Newberry Library, VAULT folio Case MS 13, f. 125r",
+   "folio_note": "Three lines, about 50 signs, at the foot of f. 125r; photographed whole 2 Dec 2026 (photos not published); date not established",
+   "status": "Attempted 2 Dec 2026, unread (targets/cabel_case13): the writing is reversed; 'is on a' can be made out and fits English, the rest is not established. Smears hide several letters. The Newberry calls it an inscription in cipher; it may prove to be plain English written backwards.",
+   "why": "A short private note in cipher by a named owner of a medieval book.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from photographs, no solving attempted",
+   "verify": "Compare the signs with Cabel's inscriptions on ff. 72-73; see targets/cabel_case13/PLAN.md.",
+   "prior_art": "open (checked 2 Dec 2026: no published reading found)",
+   "links": [
+    {
+     "label": "Photo index, research/newberry_visit_2026-12-02/INDEX.md",
+     "href": "https://github.com/dbourdeau/cypher/blob/main/research/newberry_visit_2026-12-02/INDEX.md"
+    },
+    {
+     "label": "Digital Scriptorium DS18245",
+     "href": "https://search.digital-scriptorium.org/catalog/DS18245"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude session (Newberry visit)",
+    "seen": {
+     "kind": "scan",
+     "where": "Photographs by Daniel Bourdeau at the Newberry, 2 Dec 2026, photos 080-084 and 105-110 (local, not published)",
+     "extent": "Three lines, about 50 signs, f. 125r, with the show-through on the verso",
+     "cipher": "Reversed letters, some unclear or smeared; no decipherment seen on the photographed pages. Newberry: 'inscription in cipher by Cabel on f. 125'. May be plain mirror writing."
+    },
+    "prior_art": {
+     "decode": "Not found on DECODE: record list read by API 2 Dec 2026, no Newberry, Cabel or Cabil in the listed fields; older full records also without a hit",
+     "tomokiyo": "Cryptiana crypto.htm and site index, and blog search for Newberry and Cabell, 2 Dec 2026: nothing found",
+     "lasry": "GL.htm searched 2 Dec 2026 for Newberry, Cabel and Cabell: nothing; web search found nothing",
+     "edition": "Saenger 1989 (Newberry catalogue), Google Books excerpt: 'inscription in cipher by Cabel on f. 125', no reading in the excerpt; full entry not seen. Digital Scriptorium DS18245 the same",
+     "literature": "Web searches (HistoCrypt, Cryptologia, Forde Abbey manuscripts) and Crossref, 2 Dec 2026: no reading found"
+    },
+    "key_check": "No key held or known; Cabel's inscriptions on ff. 72-73 not yet compared sign by sign",
+    "duplicates": "known.py on 'Case MS 13', Cabel, Cabell, Ry Cabil, Newberry: only this lead and its sweep notes",
+    "verdict": "open"
+   },
+   "repository": "newberry",
+   "outcome": "attempted, open"
   }
  ]
 }
