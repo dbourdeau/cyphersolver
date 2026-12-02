@@ -1,6 +1,35 @@
 """Villeneuve 1737 tooling: parsing transcriptions, building passages. No key inside."""
 import re,json,unicodedata,difflib
-T="/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/villeneuve-1737/transcr"
+import os
+# Paths are relative to the target folder (the parent of tools/): transcription files in blind/ and key_source/,
+# frozen key K2 = key.tsv (columns code, value_K2, status), sign check in sign_check/.
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def F(name):
+    for sub in ('blind','key_source'):
+        p=os.path.join(ROOT,sub,name)
+        if os.path.exists(p): return p
+    raise FileNotFoundError(name)
+def load_k2():
+    """K2 as frozen (prereg/SHA256SUMS: KEY-K2-frozen.tsv = key.tsv without its value_K1 column)."""
+    K={};ST={}
+    rows_=open(os.path.join(ROOT,'key.tsv'),encoding='utf-8').read().split('\n')
+    h=rows_[0].split('\t'); ic,iv,ist=h.index('code'),h.index('value_K2'),h.index('status')
+    for l in rows_[1:]:
+        if not l: continue
+        a=l.split('\t'); K[a[ic]]='' if a[iv]=='-' else a[iv]; ST[a[ic]]=a[ist]
+    return K,ST
+def load_merged(sign_check=False):
+    """blind/merged_cipher.json (frozen 20 Nov, sha256 9f9ff8ee...). With sign_check=True, the nine target groups
+    confirmed by the blind sign check of 23 Nov 2026 (sign_check/sheet-V-results.tsv) get their settled code and
+    the status 'planche-sure', as the integration clause of sign_check/sheet-V-rule.md says."""
+    M=json.load(open(F('merged_cipher.json')))
+    if sign_check:
+        for ln in open(os.path.join(ROOT,'sign_check','sheet-V-results.tsv'),encoding='utf-8').read().split('\n')[1:]:
+            a=ln.split('\t')
+            if len(a)<7 or not a[1].startswith('target') or a[6]!='confirmed': continue
+            code=a[2].split()[0]; pg,lp=a[3].split(); l,i=lp[1:].split('/'); l,i=int(l),int(i)
+            g=[x for x in M[pg] if x[0]==l][i-1]; g[1]=code; g[2]='planche-sure'
+    return M
 def parse(path):
     pages={};cur=None
     for ln in open(path,encoding='utf-8'):
@@ -23,10 +52,11 @@ def nz(s):
 def cc(t):
     t=t.split('|')[0]; d=re.sub(r'[^0-9]','',t.split('^')[0])
     return d if d else '?'
-def rows(pages_list, gloss_file=f"{T}/gloss_careful.txt"):
+def rows(pages_list, gloss_file=None):
     """per cipher line: codes (merged), gutter flag, gloss (careful)"""
-    M=json.load(open(f"{T}/merged_cipher.json"))
-    A=parse(f"{T}/passA_witness.txt"); A.update(parse(f"{T}/passA_targets.txt"))
+    if gloss_file is None: gloss_file=F("gloss_careful.txt")
+    M=load_merged()
+    A=parse(F("passA_witness.txt")); A.update(parse(F("passA_targets.txt")))
     G=parse(gloss_file) if gloss_file else {}
     out=[]
     for pg in pages_list:

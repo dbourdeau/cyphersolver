@@ -1,12 +1,8 @@
 import sys,json,re
 sys.path.insert(0,sys.argv[1]); from vlib import *
-D=sys.argv[2]
-K={};ST={}
-for l in open(D+"/key/KEY-K2-frozen.tsv").read().split('\n')[1:]:
-    if not l: continue
-    c,v,n,a,cu,st=l.split('\t'); K[c]='' if v=='-' else v; ST[c]=st
-M=json.load(open(f"{T}/merged_cipher.json"))
-A=parse(f"{T}/passA_targets.txt")
+K,ST=load_k2()
+M=load_merged(sign_check=True)
+A=parse(F("passA_targets.txt"))
 for pg in sys.argv[3].split(','):
     print('#',pg)
     for no,k,p in A[pg]:
@@ -30,7 +26,7 @@ for pg in sys.argv[3].split(','):
             else:
                 if mi<len(mt): t,s=mt[mi]; mi+=1; c=cc(t); v=K.get(c)
                 else: continue
-                flag='' if (ST.get(c)=='S' and s in('agree','arb-sure')) else '?'
+                flag='' if (ST.get(c)=='S' and s in('agree','arb-sure','planche-sure')) else '?'
                 seq.append(f"{v if v else ('·' if v=='' else '*'+c)}{flag}")
         while mi<len(mt):
             t,s=mt[mi]; mi+=1; c=cc(t); v=K.get(c); seq.append(f"{v if v else ('·' if v=='' else '*'+c)}?")
