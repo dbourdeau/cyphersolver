@@ -221,7 +221,7 @@ def manuscript_crops(slug, location, images):
         excerpt = f"Folio {folio}, lines {selected[0]['index']}–{selected[-1]['index']}"
         figures.append(f'<figure data-credit="University of Pennsylvania, Kislak Center, LJS 51, f. {folio}, via OPenn (image {number:04d})"><a href="library/detail/0084_{number:04d}.jpg"><img src="ljs51-cipher-images/{name}" width="{width}" height="{height}" '
                        f'alt="Manuscript excerpt from Penn LJS 51, {excerpt.lower()}" loading="lazy"></a>'
-                       f'<figcaption>{excerpt}. University of Pennsylvania, Kislak Center, LJS 51, via OPenn (image {number:04d}).</figcaption></figure>')
+                       f'<figcaption>{excerpt}.</figcaption></figure>')   # the site build adds the credit from data-credit
     if not figures:
         raise ValueError(f"No manuscript excerpts for {slug}: {location}")
     return "\n".join(figures)
@@ -318,6 +318,9 @@ def partial_details(identifier, cipher):
         ("Sign inventory", record["Sign inventory"]),
         ("Red letters", record["Red gloss"].removeprefix("yes - ")),
     ]
+    # the record's notes read as sentences on the page: a capital, en dashes in line ranges, a typographic apostrophe
+    tidy = lambda v: re.sub(r"(\d)-(\d)", "\\1–\\2", v[:1].upper() + v[1:]).replace("'", "’").rstrip(".") + "."
+    facts = [(n, tidy(v)) for n, v in facts]
     blocks = fact_list(facts)
     lines = {}
     no_stroke = set(reading.get("word_breaks_without_divider", []))
@@ -333,12 +336,16 @@ def partial_details(identifier, cipher):
                    f'<td lang="ar" dir="rtl">{escape(" ".join(row))}</td>'
                    f'<td>{escape(labels.get(n, ""))}</td></tr>' for n, row in lines.items())
     blocks += ("<h3>Letters in reading order</h3>"
-               f"<p>Each sign on the page, right to left, as read here: verse 1 in full, verse 2 as far as it goes. "
-               "| is a word divider (one at the start of a line closes the word on the line before), ¦ a word break with no "
-               "divider stroke on the page, ‖ the divider that ends verse 1, – a sign with no letter yet, a letter in brackets "
-               "a doubtful one. The sign labels, in reading order (right to left on the page), give one label to each distinct shape (S1 is "
-               "the first shape to occur; X1 is an abraded sign), so a label that recurs is the same sign. The sign-by-sign "
-               f'table is in <a href="{RAW}reading_{identifier}.md">reading_{identifier}.md</a>, the labels in '
+               "<p>Each sign on the page, right to left, with the letter read for it: verse 1 in full, verse 2 as far as it "
+               "goes. The sign labels give one label to each distinct shape, in order of first occurrence (X1 is an abraded "
+               "sign), so a label that recurs is the same sign. In the Letters column:</p>"
+               '<ul class="legend">'
+               "<li><code>|</code> a word divider; one at the start of a line closes the word on the line before</li>"
+               "<li><code>¦</code> a word break with no divider stroke on the page</li>"
+               "<li><code>‖</code> the divider that ends verse 1</li>"
+               "<li><code>–</code> a sign with no letter yet</li>"
+               '<li><code>(ب)</code> a doubtful letter</li></ul>'
+               f'<p>The sign-by-sign table is in <a href="{RAW}reading_{identifier}.md">reading_{identifier}.md</a>, the labels in '
                f'<a href="{RAW}keys_eye/{identifier}.json">keys_eye/{identifier}.json</a>.</p>'
                "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
                f"<tbody>{rows}</tbody></table>")
@@ -465,7 +472,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                                    if identifier in PARTIAL_READ else
                                    "The translation follows the verse as printed in the online collection where it was found "
                                    "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else None,
-                                   notes_shown=not external_fragment)
+                                   notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
     fragment = ""
     if identifier in PARTIAL_READ or external_fragment:
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
