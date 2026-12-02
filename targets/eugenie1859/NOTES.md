@@ -221,7 +221,7 @@ no 703 and no code in the 1620s; 555 = général and 751 = main are there.
 
 ## Remaining gaps
 
-- the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other plaintext known; Jimmy Apples' independent decipherment (`apples/`, issue #1157) has 4 groups Lasry's key lacks (10z, 26z, 485, 882) and leaves 22 distinct groups unread, ten of them groups Lasry's key values; whether it fills any of his holes is for him to judge
+- the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other plaintext known; Jimmy Apples' own decipherment (`apples/`, issue #1157) has 4 groups Lasry's key lacks (10z, 26z, 485, 882) and leaves 22 distinct groups unread, ten of them groups Lasry's key values; whether it fills any of his holes is for him to judge
 - 2 of 11 cipher pages, deciphered in part: not transcribed or deciphered in full in Lasry's report - blocker: no-key-material; his report status says so; outside this project's work, no other key or plaintext known
 
 ## Escalation

@@ -3352,7 +3352,7 @@ PAGES = [
          author='George Lasry'),
     dict(slug='eugenie1859', label='Napoleon III / Empress Eugénie', year='1859', y=1859.0, place='BnF NAF 11355', st='partial', stt='read in part',
          title='Napoleon III / Empress Eugénie',
-         blurb='Napoleon III’s policy toward the Pope, his criticism of diplomatic speculation, and reports from the Italian campaign; private family news exchanged with Empress Eugénie.',
+         blurb='Napoleon III’s policy toward the Pope, his criticism of diplomatic speculation, and reports from the Italian campaign; private family news exchanged with Empress Eugénie. Deciphered by George Lasry (report of 10 October 2026); another decipherment, Jimmy Apples&rsquo;s own, was published on X on 5 October 2026.',
          quote='Je suis bien peiné au milieu de mes travaux d’avoir à répondre à toutes les sotte[s] suppo',
          author='George Lasry'),
     dict(slug='feuquieres1678', label='Louis XIV to Marquis de Feuquières, 9&hellip;', year='1678', y=1678.0, place='BnF NAF 22738', st='partial', stt='read in part',
