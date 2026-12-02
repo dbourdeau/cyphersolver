@@ -65,11 +65,35 @@ def lead_counts(profiles):
     return out
 
 
-def lead_row(c, n_own, lc):
-    bits = ' &middot; '.join(f'{l.lower()} <b>{n}</b>' for l, n in lc.items() if n)
-    return (f'<tr id="row-{c["id"]}"><td><a href="#{c["id"]}">{e(c["name"])}</a> <span class="cmuted">project lead</span></td>'
-            f'<td class="n"><a href="writeups.html" title="the project&rsquo;s own targets">{n_own}</a></td>'
-            f'<td colspan="{len(COLUMNS)}" class="cmuted">own targets by outcome: {bits}</td></tr>')
+# The lead is scored in the same columns as everyone else: the credits naming them, plus the project's own work
+# (done with Claude), read from each own target's outcome.method and outcome.contribution, plus the outside solutions
+# the project checked and filed (provenance "contributed").  A target counts once per column.
+LEAD_SOLVED = set(M.KEY_RECOVERED) | {M.EXT_KEY, M.KNOWN}      # the project produced the reading
+LEAD_FROM_CONTRIBUTION = {'key extended or corrected': 'key corrected', 'transcription': 'transcription',
+                          'sender or date identified': 'identification'}
+
+
+def lead_entry(w, t, profiles):
+    """A tally entry for the lead (same shape as _credits.tally), so counts() scores it like any contributor."""
+    ent = {'targets': set(), 'items': []}
+    for f, cr in (t.get(w) or {}).get('items', []):
+        ent['targets'].add(f); ent['items'].append((f, cr))
+    for f, p in profiles.items():
+        prov, out = CR.provenance_of(p), (p.get('outcome') or {})
+        if prov == 'project':
+            ent['targets'].add(f)
+            if out.get('method') in LEAD_SOLVED: ent['items'].append((f, {'role': 'solution'}))
+            for k, role in LEAD_FROM_CONTRIBUTION.items():
+                if k in (out.get('contribution') or []): ent['items'].append((f, {'role': role}))
+        elif prov == 'contributed':
+            ent['targets'].add(f); ent['items'].append((f, {'role': 'verification'}))
+    return ent
+
+
+def lead_row(c, ent):
+    cells = ''.join(f'<td class="n">{counts(ent, roles) or "&middot;"}</td>' for _, roles in COLUMNS)
+    return (f'<tr id="row-{c["id"]}"><td><a href="#{c["id"]}">{e(c["name"])}</a> <span class="cmuted">project lead, with Claude</span></td>'
+            f'<td class="n"><a href="writeups.html" title="the project&rsquo;s own targets, the targets crediting them, and the outside solutions checked here">{len(ent["targets"])}</a></td>{cells}</tr>')
 
 
 def lead_card(c, n_own, lc, n_verified):
@@ -438,8 +462,8 @@ def page(pages, profiles, reg, dates, version, today):
 
 <h2 id="who"><span class="num">02</span> Who has contributed</h2>
 <p>{"".join(e(c["name"]) + " runs the project (" + str(len(own)) + " of its own targets). " for c in lead)}{len(ranked)} people are credited on {len(credited)} targets; {n_overlap} of those are also among the project&rsquo;s own, credited because a reading there used their key, decipherment or pointer, so the two figures overlap and do not add up to the total. {n_direct} of the credits are direct contributions (a solution, a new cipher, a verification, a key correction, a transcription, an identification or a pointer to a source); the rest record whose key, decipherment or earlier solution a reading used. A count is the number of targets; click it for the write-ups.</p>
-{table_html(ranked, reg, ''.join(lead_row(c, len(own), lc) for c in lead))}
-<p class="cmuted">The project lead&rsquo;s row splits the {len(own)} own targets by outcome. The {n_verified} outside solutions checked and filed here are counted under their contributors, not in that row.</p>
+{table_html(ranked, reg, ''.join(lead_row(c, lead_entry(c["id"], t, real)) for c in lead))}
+<p class="cmuted">The project lead is scored in the same columns, from three sources: the credits that name them; the project&rsquo;s {len(own)} own targets, done with Claude (a solution when the key was recovered here or a known or matched key was applied, a key correction, transcription or identification when the profile records one as the project&rsquo;s contribution); and the {n_verified} outside solutions checked and filed here, as verifications. Those outside solutions are also counted under their contributors. Catalogue corrections, and readings taken from an existing decipherment, are not scored in any column.</p>
 {('<h3 class="listhead">Direct contributions by month</h3>' + hist) if hist else ''}
 
 <h2 id="people"><span class="num">03</span> Contributions in detail</h2>
