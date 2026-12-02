@@ -641,3 +641,32 @@ Signs 5.12 and 6.1 examined (2 Dec 2026, later):
   division is open.
 - The metre is unchanged by this: the line is still one syllable short. With words 4 and 6 examined on the page,
   the places left are word 3 ([.]اد), word 7 and the first letter of the line.
+
+## Red reference set cleaned, classifier retrained (2 Dec 2026)
+
+Red reference set cleaned and the classifier retrained (2 Dec 2026, evening; no letter changed):
+- Daniel circled six wrong cuts on the reference sheet of ه ط م و ف د. All 1,000 labelled cuts of `redref.npz` were then
+  checked by eye on numbered sheets (`solve_1r2/redclean_sheets.py`), with 5-fold cross-validation as a pointer
+  (`redclean_cv.py`: 91% of cuts agree with their label, 74 flagged). 67 cuts were dropped
+  (`solve_1r2/redref_removed.json`): 23 with two letters in one cut, 36 blobs or fragments (11 of them from image
+  0113 and 11 from 0199, where the red boxes are bad), 8 that show another letter than their label. 933 are left.
+  The open, د-like ه (5 cuts on 5 pages) is a real form of this reader and was kept.
+- Fair test (`redclean_eval.py`: same held-out pages, same test letters, four folds): trained on the uncleaned set
+  0.966 / 0.945 / 0.965 / 0.930 on clean letters, on the cleaned set 0.981 / 0.948 / 0.970 / 0.944; on artificially
+  faded letters 0.783 / 0.757 / 0.809 / 0.746 against 0.791 / 0.799 / 0.789 / 0.754. A small gain on crisp letters,
+  none that can be told from noise on faded ones.
+- Control on the 40 known red letters of verse 1 (automatic cuts): 30 of 40 uncleaned, 29 of 40 cleaned. (The 33 of
+  40 recorded earlier today was an earlier run; today both sets give 29-30.) With the cleaned set three wrong calls
+  are above 0.5 (2.11 م called ر 0.69, 2.15 ي called ت 0.55, 3.6 ذ called و 0.52), so a probability over 0.5 is
+  not a safe call on this page. The limit is the fading of f. 1r, not the labels of the reference set.
+- Verse 2, automatic cuts, cleaned against uncleaned: the top letter is the same at 31 of 37 signs. Firmer: 6.2 ه
+  0.17 to 0.59; 5.5 ح 0.29 to 0.46; 7.1 ب 0.21 to 0.41; 6.11 م 0.35 (it is read ر by its sign; the hand cut says ر
+  0.76). Changed: 5.7 ه 0.52 (was ه/ذ 0.20; it is read د by its sign, and the hand cut says و 0.31, د 0.15),
+  6.12 و 0.54 (was ف 0.24; read ي), 7.5 ه 0.17 (the ن of ابن; nothing usable). None of these is strong enough,
+  given the control, to change a letter.
+- Hand cuts again: 5.12 upright with round mark ه 0.63, ط 0.10 (before: ه 0.43, ط 0.09); the upright alone ا 0.63,
+  the round mark alone ه 0.67. So the retrained classifier does not support ط; it reads the two parts as ا and ه.
+  The ط call rests only on my comparison of the form with the seven clean ط of this reader (upright with a loop to
+  the right of its foot), and is lowered to low-medium. If the round mark is a ring and the upright is not part of
+  the letter, 5.12 is ه. 6.8 with the mark at its left: ب 0.42, س 0.18 (before ب 0.16-0.36): ب is kept.
+- Verse 2 stays not deciphered.

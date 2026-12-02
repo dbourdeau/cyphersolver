@@ -7211,6 +7211,15 @@
    ],
    "what": "1r.2 signs 5.12 and 6.1. 5.12: red letter is an upright with a round mark at its lower right; against the reader's own letters (ط an upright with a loop to the right, 7 examples; ه a plain ring, 43) it is ط, although the classifier, trained on few ط, says ه 0.43 (no control run on the imbalance). 6.1: the sign has the build of the ي sign of 4.4, 4.14, 6.5; its red is specks only. 6.2 is ه (plain red ring). So the letters either side of the divider at the end of line 5 are بالمط and يه, the letters of بالمطيه; the letters are kept and the divider is left unexplained. The metre is unchanged, one syllable short.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "1r.2: the reference set of the red reader's letters was cleaned after the user pointed out six wrong cuts: all 1,000 labelled cuts checked by eye on numbered sheets, 67 dropped (two letters in one cut, blobs, wrong letter), classifier retrained. Same held-out pages and test letters: 0.93-0.97 before, 0.94-0.98 after on crisp letters; no clear change on faded ones. Verse 1 control 30 of 40 before, 29 of 40 after. Verse 2 top letters the same at 31 of 37 signs; 6.2 ه firmer (0.59). Hand cut of 5.12 now ه 0.63, ط 0.10, so the classifier does not support ط there; the ط call rests on the form alone and is lowered.",
+   "result": "partial"
   }
  ],
  "outcome": {
