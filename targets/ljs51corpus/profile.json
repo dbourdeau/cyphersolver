@@ -7094,6 +7094,16 @@
    ],
    "what": "1r.2 verse 2 after rounds 7-26: the proposal is revised from كمي لاريب عاد بالمطيه تلي ال[.]راري ي[.] ابن ثاير to [.]تي ظريف عاد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير (word 1 has the ت sign at 4.13; word 2 probably ظريف; word 7 has three signs). It is a proposal, not a decipherment: 4.12, 6.8 and two signs of word 7 are open and no metre fits the whole line.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "manual reconstruction"
+   ],
+   "what": "12v.11 sign snippets checked for the write-up by drawing the viewer's boxes (docs/library/signs.json) on image 0029: the boxes find 14 signs on l.12 and 10 on l.13 against 15 and 11 in the key, so four snippet labels were shifted. Relabelled (sign_relabels.json fixes, applied to sign_catalogue.json and docs/library/decipher.json by hand, the crops for a full rebuild not being in this checkout): l.12 k12 S16->S6, k13 S1->S16; l.13 k5 S4->S5, k6 S13->S4. Still without a box: the gutter S1 at the end of l.12 and a faint S13 between the S4 and S17 of l.13, so the sign list places 32 of 34. The keys_eye inventory block (33 signs, groups 4,2,7,4,3,3,4,4,2) predates the re-read; the alignment gives 34 signs in groups 4,2,7,4,3,4,4,4,2.",
+   "result": "worked"
   }
  ],
  "outcome": {

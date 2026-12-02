@@ -350,25 +350,32 @@ def aligned_details(identifier, cipher):
     letters line by line from the key record (keys_eye/<id>.json "alignment"), on the sign labels of the reviewed
     master list (sign_relabels.json merges applied), instead of the by-eye inventory alone."""
     keys = json.loads((CORPUS / "keys_eye" / f"{identifier}.json").read_text(encoding="utf-8"))
+    # a by-eye label the reviewed list no longer has was merged into another (sign_relabels.json "fixes"); the fixes
+    # count boxes on the page (k), which need not match the sign positions of the key record, so labels are mapped whole
     fixes = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))["fixes"]
-    relabels = {(r["line"], r["k"]): r["to"] for r in fixes if r.get("chain") == identifier and r.get("to")}
-    merged = sorted({(r_from, r_to) for (line, k), r_to in relabels.items()
-                     for row, pos, r_from, _, _ in keys["alignment"] if int(row.rsplit(".", 1)[1]) == line and pos - 1 == k})
-    letters = {(row, pos): (relabels.get((int(row.rsplit(".", 1)[1]), pos - 1), label), letter)
-               for row, pos, label, letter, _ in keys["alignment"]}
+    reviewed = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"].get(identifier, {})
+    rename = {r["label"]: r["to"] for r in fixes
+              if r.get("chain") == identifier and r.get("to") and r["label"] not in reviewed}
+    merged = sorted(rename.items())
+    letters = {(row, pos): (rename.get(label, label), letter) for row, pos, label, letter, _ in keys["alignment"]}
     record = {}
     for line in cipher.splitlines():
         if line.startswith("- "):
             name, _, value = line[2:].partition(":")
             record[re.sub(r" \(.*", "", name)] = value.strip()
-    inv = keys["inventory"]
+    # counted from the alignment and the sign lines, not the "inventory" block, which can predate a re-read (12v.11)
+    align = keys["alignment"]
+    groups = [sum(1 for a in align if a[4] == w) for w in sorted({a[4] for a in align})]
+    per_line = [sum(1 for t in v.split() if t != "|") for v in keys["cipher_lines"].values()]
+    by_eye = len({a[2] for a in align})
     classes = len({label for label, _ in letters.values()})
     facts = [
         ("Where", record["Where"]),
-        ("Signs", f"{inv['signs_total']} in {inv['groups']} word groups of " + ", ".join(map(str, inv["group_lengths"]))
-                  + "; by line " + ", ".join(f"{n}" for n in inv["per_row"].values()) + ". The dividers are not counted."),
-        ("Distinct signs", f"{classes} in the reviewed master list of signs; the by-eye inventory counted {inv['shapes']}"
-                           + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."),
+        ("Signs", f"{len(align)} in {len(groups)} word groups of " + ", ".join(map(str, groups))
+                  + "; by line " + ", ".join(map(str, per_line)) + ". The dividers are not counted."),
+        ("Distinct signs", f"{classes} in the reviewed master list of signs; the by-eye inventory counted {by_eye}"
+                           + ("" if not merged else ", before " + ", ".join(f"{a} was merged into {b}" for a, b in merged)) + "."
+                           if merged or classes != by_eye else f"{classes}, the same in the by-eye inventory and the reviewed master list of signs."),
         # no "Sign inventory" line: the by-eye summary lists boxes this alphabet lacks; the fragment describes the signs
     ]
     blocks = fact_list(facts)
