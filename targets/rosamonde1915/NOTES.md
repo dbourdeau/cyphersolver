@@ -16,7 +16,7 @@ received by Sun Yat-sen's circle in Tokyo for the Foreign Ministry. The copies a
 MOFA of Japan, 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調, digitised by JACAR:
 
 - vol. 1, JACAR **B03050087600** (8 Jan – 11 Mar 1915): eleven telegrams, 17 Feb – 11 Mar 1915;
-- vol. 1, JACAR **B03050087700** (Mar 1915 – Feb 1916): four telegrams, 12 Mar – 7 Jul 1915;
+- vol. 1, JACAR **B03050087700** (Mar 1915 – Feb 1916): four telegrams, 12 Mar – 7 Jul 1915; it also holds the 6 and 7 Mar forms (image 2, frame 0222) and the 9 Mar form (image 5, frame 0225), seen here 3 Dec 2026, so the file opens on 6 Mar and the per-file counts above are not right as they stand (not recounted: whether B03050087600 also holds copies of 6-9 Mar was not checked);
 - vol. 3, JACAR **B03050089000** (29 Apr – 22 May 1916): seven telegrams, 1 – 13 May 1916.
 
 Among the Chinese-code telegrams they form a separate family: ten-letter words of mixed letters with recurring groups
@@ -131,8 +131,40 @@ and nothing outside confirms them (the copies carry no translation; no cipher tr
 this repository). The entry is now **decoded, not read**. What would lift it: the 1916 forms transcribed from the
 JACAR images and the confusions tested letter by letter against the key, as was done for 20 and 26 Feb and 7 Jul 1915.
 
+## 9 March 1915 checked on the image (3 Dec 2026)
+
+Checked by one AI reader (Claude, AI agent, for Daniel Bourdeau), not a person, on the JACAR PDF of B03050087700 (55 images,
+fetched once from www.jacar.archives.go.jp, `/das/image/B03050087700`; sha256 4508b3d1...ab3f3; not committed), image 5 =
+microfilm frame 0225, rendered at 200 and 400 dpi; also images 2 and 4 (frames 0222, 0224).
+
+- **The location is right.** Image 5 holds the Imperial Government Telegraphs forwarding form: Class P, Original office Tokio,
+  No. 1030, **Words 30/26**, Date 9/3 1915, Time 6.20 pm, address in clear "Laisaosang Shanghai", stamped "Copy"; six lines of
+  three ten-letter groups. The left form on the same image is its continuation (marked "2" in Remarks, no header, "Copy"): two
+  lines of three groups, signed in Japanese 頭山滿 under "Signature of Sender". So **24 groups**, as the issue says. The header has
+  two figures; with 24 groups and a two-word address the second, 26, is the count charged; "30" is the first figure and not the
+  length of the body. Our "30-word telegram" came from that header and is corrected here (the page's reading table, which is
+  Brice Dudout's, keeps his "(30 words)").
+- **6 and 7 March** are on image 2 (frame 0222) of the same file: 6/3/15, 8 am, No. 06604, Words 13/12, ten groups beginning
+  "Ruggioyovd heaberoble"; 7/3/15, 7.40 pm, No. 07504, Words 4, two groups "myhvelbrno wosewjeilc". The issue is right that they
+  are in B03050087700 (the documents list above now says so).
+- **The 24 groups.** Willy Nilsson's transcription (issue #1145) was compared with the image group by group: every group has ten
+  letters; on groups 1-6 and 15-24 the letters he gives fit the image and decode to Brice Dudout's published words; in groups 7-14
+  no letter he gives is contradicted by the image, and the positions he marks `?` are indistinct here too (the copy's minims u, n, v,
+  w, r and the c/e and o/e loops run together on the bilevel scan). One position goes his proposal's way: group 13, letter 4, which
+  he transcribes `o` against the `e` that "menothingh" needs, looks like `e` here (not certain). The ciphertext is now in
+  `ciphertext_9mar1915.txt`, as he gives it; its literal decode is `texts/check_9mar1915.txt`.
+- **Image 4 (frame 0224)**, lower form: a Tokyo forwarding form of 10 March to Eling, Shanghai, in plain English, "Nothing happened
+  perfectly well thanks", as the issue says. Frames 0226-0227 (the delivery forms with times) were not looked at closely here.
+- **The partial reading** (decision by Daniel Bourdeau, 2 Dec 2026, applied now that the form is confirmed): groups 7-14, after
+  Dudout's "I just goin[g]", are recorded as **"to s[e]nd you t[...] [...] two of your[s came in] at once, one f[o]r [Iwa-], one
+  for [me]. [Nothing had happened]."**, graded: *to send you t*, *two of you*, *at once one for*, *one for* **probable** (they rest on
+  the letters, with single cursive slips); group 8 **open**; *[s came in]*, *[Iwa-]*, *[Nothing had happened]* **conjectural** (they
+  rest on the delivery forms and the separate plain reply, not on the letters). Not a sure word among them: the image does not settle
+  the middle beyond doubt, so the page reading, which is Brice Dudout's, is unchanged and waits for his comment; the counts of
+  record do not change. Credit: Willy Nilsson with OpenAI Codex (issue #1145), as he asked.
+
 ## Remaining gaps
-- 9 Mar 1915, eight cipher words in the middle of the 30-word telegram - blocker: illegible (transmission garble, per the contributor's check of the form; the form was not among frames 0163-0220 of B03050087600 inspected here 20 Oct 2026); not code groups but cipher words the known key does not turn into English (copying errors on the form, per the contributor); form not seen here, workable from JACAR B03050087600
+- 9 Mar 1915, groups 7-14 of the 24-group telegram (header "Words 30/26") - blocker: illegible; the form is JACAR B03050087700 image 5 (frame 0225), seen here 3 Dec 2026 (section "9 March 1915 checked on the image"); ciphertext in `ciphertext_9mar1915.txt` (Willy Nilsson's transcription, issue #1145, fits the image); groups 7, 9, 11, 13 give "to s[e]nd you t ... two of you ... once one for ... m[e] nothing h" (probable), group 8 is open, groups 10, 12, 14 rest on context; the cursive of the copy (u/n/v/w/r minims) does not settle the indistinct letters on the 400-dpi bilevel scan; the page reading is Brice Dudout's and waits for his comment
 - 25 Feb 1915, the word after "throw of[f]" and the end of "de[vou]t" - blocker: illegible (transmission garble). Checked here 20 Oct 2026 on B03050087600 p. 47 (frame 0209): the form is clear; the word is ejotrubuvd = of|eliag|and, five letters corrupt between "of" and "and"; "de[vou]t" is dogocl, n and a written g and c
 - 7 Jul 1915, one group between "Lovesick" and "in torture" - blocker: illegible (transmission garble); key gives lovesickxa instorture, checked on image 50 here; the copy is corrupt at this point
 - May 1916 telegrams (B03050089000), decoded, not read (v3 check 23 Oct 2026: 17% of letters emended look-alikes, 0.31 explicit holes) - blocker: illegible; 27 Oct 2026: the blind transcriptions and the letter-by-letter emendation table asked for are in `dudout/` (pull request #161): the emendations are systematic cursive pairs (n/v x23, i/r x18, r/i x7, y/h x6), but still 17% of letters, over the 3% limit; decided 28 Oct 2026 (Daniel Bourdeau): the 3% rule stands, so the May 1916 telegrams stay decoded, not read (copying and transmission confusions on the Japanese copies, as on the 1915 forms checked here; no translation on the copies to confirm the emended letters)
@@ -143,11 +175,11 @@ JACAR images and the confusions tested letter by letter against the key, as was 
 - [n/a] known-keys: a single reciprocal key covers every telegram; there is no other key for this family to try
 - [x] print: contributor checked Yang Tianshi 2001, Zhu Jiulin 2016, Chang & Halliday 1986 and the project's sunintercepts page; none prints these telegrams
 - [n/a] key-rebuild: the key is complete (all 26 letters assigned); the open words fail on copying, not on the key
-- [x] retry: 7 Jul retried on image 50; on 20 Oct 2026 B03050087600 was fetched and the 25 Feb form read (garbled word, see above); the 9 Mar form was not found in its frames 0163-0220
+- [x] retry: 7 Jul retried on image 50; on 20 Oct 2026 B03050087600 was fetched and the 25 Feb form read (garbled word, see above); the 9 Mar form was not found in its frames 0163-0220; on 3 Dec 2026 it was found in B03050087700 image 5 (frame 0225), as issue #1145 said, and its groups were checked on the image
 
 ## Files
 
-- `ciphertext_checked.txt`: the three telegrams transcribed here; `decipher.py`: the key; `validation.tsv`: letter pairs
+- `ciphertext_checked.txt`: the three telegrams transcribed here; `ciphertext_9mar1915.txt`: the 9 Mar 1915 telegram (Willy Nilsson's transcription, issue #1145, checked on the image 3 Dec 2026; kept apart because its provenance differs and `?` marks indistinct letters), deciphered unchanged in `texts/check_9mar1915.txt`; `decipher.py`: the key; `validation.tsv`: letter pairs
   for `docs/_validate.py`.
 - Page: `docs/rosamonde1915.html`; figure `docs/rosamonde1915_lead.jpg` (crop of B03050087600 image 52 from the
   contributor's repository); reveal `docs/reveal/rosamonde1915.json`.
