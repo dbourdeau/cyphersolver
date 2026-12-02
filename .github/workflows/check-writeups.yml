@@ -26,6 +26,10 @@ jobs:
         env:
           PYTHONUTF8: '1'
         run: python docs/_check_writeup.py --gate
+      - name: Sweep coverage records (sweep_coverage.json)
+        env:
+          PYTHONUTF8: '1'
+        run: python tools/build_coverage.py
       - name: Smoke tests for the shared code (lang/, checkers, ledgers)
         env:
           PYTHONUTF8: '1'

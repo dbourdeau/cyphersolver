@@ -54,7 +54,7 @@ SITE = 'https://cyphersolver.com/'
 SITE_RE = r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/'
 SURVEYS ={'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
-TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
+TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'coverage', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
 # Research notes on a lead, kept out of the write-ups on purpose: Ibn Ezra's 1139 letter stays lead 2885 in
 # research/ibnezra1139, not a catalogue entry or target (owner's decision, 26 Nov 2026). Still term-checked.
 NOTE_PAGES = {'ibnezra1139'}
