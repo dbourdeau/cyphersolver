@@ -3,6 +3,9 @@
 // any other opens directly. It is a page dialog, not furniture, so it adds nothing to the rooms themselves.
 // Language, cipher type and outcome method come from books/facets.json (the build reads them from each target's
 // profile.json); "Decipher at the table" from books/align/index.json. Each entry has a link that opens that book.
+// "In the texts" also looks through every book's readings and translations (books/fulltext.json, written by the
+// build from each write-up's Full texts; fetched only when first asked for) and lists the lines that hold the words;
+// a line opens its book at that line in Read along (reading.js picks it up from sessionStorage 'library-find').
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const century = d => { const m = String(d).match(/\b(1[0-9]{3})\b/); return m ? Math.floor(+m[1] / 100) + 1 : null; };
 const getJSON = (f, empty) => fetch(new URL(f, import.meta.url)).then(r => r.ok ? r.json() : empty).catch(() => empty);
@@ -28,6 +31,7 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
       <select id="catT" aria-label="Cipher type"><option value="">All cipher types</option></select>
       <select id="catM" aria-label="How it was deciphered"><option value="">Any outcome method</option></select>
       <label class="cat-chk"><input type="checkbox" id="catD"> Decipher at the table</label>
+      <label class="cat-chk" title="Look for the words in every book's readings and translations, not only in the catalogue"><input type="checkbox" id="catX"> In the texts</label>
       <select id="catS" aria-label="Order"><option value="">Shelf order</option><option value="new">Newest write-ups first</option><option value="date">By date of the document</option></select>
     </div>
     <p class="cat-count" id="catN" role="status"></p>
@@ -47,6 +51,13 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
     #catalogue .cat-chk { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: #cfc4ad; white-space: nowrap; }
     #catalogue .cat-chk input { accent-color: #d9a65a; margin: 0; }
     #catalogue li .f { color: #8f8673; font-size: 12px; }
+    #catalogue li.th-head { display: block; color: #d9a65a; font-size: 12.5px; border-top: 0; padding: 6px 8px 2px; }
+    #catalogue li.th { display: block; } #catalogue li.th .t { display: block; margin-bottom: 3px; }
+    #catalogue li.th button.hit { display: block; width: 100%; text-align: left; font: inherit; font-size: 13px; line-height: 1.45; color: #e6dcc8;
+      background: rgba(239,230,212,.04); border: 1px solid transparent; border-radius: 6px; padding: 4px 8px; margin: 2px 0; cursor: pointer; }
+    #catalogue li.th button.hit:hover, #catalogue li.th button.hit:focus-visible { border-color: rgba(217,166,90,.55); background: rgba(217,166,90,.08); }
+    #catalogue li.th button.hit small { color: #8f8673; margin-right: 6px; } #catalogue li.th mark { background: rgba(217,166,90,.35); color: #fff4df; border-radius: 2px; padding: 0 1px; }
+    #catalogue li.th .more { color: #8f8673; font-size: 12px; padding-left: 8px; }
     #catalogue li .acts .lnk { font-size: 12px; padding: 2px 6px; background: none; border: 1px solid rgba(239,230,212,.18); color: #cfc4ad; border-radius: 5px; cursor: pointer; }
     #catalogue li .acts .lnk:hover { color: #efe6d4; border-color: rgba(217,166,90,.5); }
     #catalogue .cat-count { margin: 2px 16px 6px; color: #a99f8c; font-size: 12.5px; }
@@ -82,6 +93,32 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
   document.body.append(dlg);
   const q = dlg.querySelector('#catQ'), cSel = dlg.querySelector('#catC'), kSel = dlg.querySelector('#catK'), sSel = dlg.querySelector('#catS');
   const lSel = dlg.querySelector('#catL2'), tSel = dlg.querySelector('#catT'), mSel = dlg.querySelector('#catM'), dChk = dlg.querySelector('#catD');
+  const xChk = dlg.querySelector('#catX');
+  // ---- the words of the texts: loaded once, each line also kept folded (no accents, no case, no [ ]) for matching
+  const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\[\]]/g, '').replace(/\s+/g, ' ');
+  let TEXTS = null, textsP = null;
+  const loadTexts = () => textsP ??= getJSON('books/fulltext.json', {}).then(d => {
+    TEXTS = [];
+    for (const [slug, docs] of Object.entries(d)) for (const [title, parts] of docs) for (const [kind, part, lines] of parts)
+      lines.forEach((l, i) => { if (l.trim()) TEXTS.push([slug, title, kind, part, i, l, fold(l)]); });
+    return TEXTS;
+  });
+  // the match marked in the line as written: each written character's folded form, so [ ] and accents still line up
+  const markIn = (line, fq) => {
+    let f = '', at = [];
+    for (let i = 0; i < line.length; i++) { const c = fold(line[i]); f += c; for (let k = 0; k < c.length; k++) at.push(i); }
+    const j = f.indexOf(fq); if (j < 0) return esc(line);
+    const a = at[j], z = (at[j + fq.length - 1] ?? line.length - 1) + 1;
+    return esc(line.slice(0, a)) + '<mark>' + esc(line.slice(a, z)) + '</mark>' + esc(line.slice(z));
+  };
+  // the words as a phrase that starts a word (so "malta" is not found inside a run-on string of letters)
+  const atWord = (f, fq) => { for (let i = f.indexOf(fq); i >= 0; i = f.indexOf(fq, i + 1)) if (!i || !/[a-z0-9]/.test(f[i - 1])) return true; return false; };
+  const clip = (line, fq) => {             // a long line cut down around the match
+    if (line.length <= 220) return markIn(line, fq);
+    const j = Math.max(0, fold(line).indexOf(fq) - 80);
+    const s = line.slice(j, j + 220);
+    return (j ? '… ' : '') + markIn(s, fq) + (j + 220 < line.length ? ' …' : '');
+  };
   // the facets: [languages, cipher types, method key] per write-up slug; filled in when the two files arrive
   let F = {}, METHODS = {}, ALIGNED = new Set();
   const facet = b => F[b.slug || b.id] || [[], [], ''];
@@ -107,7 +144,10 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
   const ul = dlg.querySelector('#catL'), n = dlg.querySelector('#catN');
   function render() {
     const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    const shown = list.filter(b => {
+    const shown = list.filter(b => passes(b) && (() => { const [langs, types, mk] = facet(b);
+      const hay = [b.title, b.shortTitle, b.place, b.shelf, b.date, b.outcome, ...langs, ...types, METHODS[mk] || ''].join(' ').toLowerCase();
+      return words.every(w => hay.includes(w)); })());
+    function passes(b) {   // the filters, without the words
       if (cSel.value && century(b.date) !== +cSel.value) return false;
       if (kSel.value === 'special' ? !b.special : kSel.value === 'stacks' ? onShelf(b.id) : kSel.value && (b.kind || 'solved') !== kSel.value) return false;
       const [langs, types, mk] = facet(b);
@@ -115,13 +155,30 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
       if (tSel.value && !types.includes(tSel.value)) return false;
       if (mSel.value && mk !== mSel.value) return false;
       if (dChk.checked && !hasDecipher(b)) return false;
-      const hay = [b.title, b.shortTitle, b.place, b.shelf, b.date, b.outcome, ...langs, ...types, METHODS[mk] || ''].join(' ').toLowerCase();
-      return words.every(w => hay.includes(w));
-    });
+      return true;
+    }
     if (sSel.value === 'new') shown.sort((a, b) => (b.added || '').localeCompare(a.added || ''));
     if (sSel.value === 'date') shown.sort((a, b) => year(a) - year(b));
     n.textContent = `${shown.length} of ${list.length}`;
-    ul.innerHTML = shown.map(b => {
+    // in the texts: lines of the readings and translations holding the words (as one phrase), in the books the
+    // filters leave, grouped by book, four lines a book
+    let hits = '';
+    const fq = fold(q.value.trim());
+    if (xChk.checked && fq.length >= 3) {
+      if (!TEXTS) { hits = '<li class="th-head">Loading the readings and translations…</li>'; loadTexts().then(() => { if (dlg.open) render(); }); }
+      else {
+        const filtered = list.filter(b => passes(b));
+        const bySlug = new Map(filtered.filter(b => b.slug || b.id).map(b => [b.slug || b.id, b]));
+        const groups = new Map(); let total = 0;
+        for (const t of TEXTS) if (bySlug.has(t[0]) && atWord(t[6], fq)) { total++; (groups.get(t[0]) || groups.set(t[0], []).get(t[0])).push(t); }
+        hits = `<li class="th-head">In the texts: ${total ? `${total} line${total === 1 ? '' : 's'} in ${groups.size} book${groups.size === 1 ? '' : 's'}` : 'no line of a reading or translation holds these words'}</li>` +
+          [...groups].slice(0, 60).map(([slug, ts]) => { const b = bySlug.get(slug); return `<li class="th"><span class="t">${esc(b.title)}</span>` +
+            ts.slice(0, 4).map(t => `<button type="button" class="hit" data-find="${esc(JSON.stringify({ id: b.id, slug, title: t[1], kind: t[2], part: t[3], line: t[4], q: q.value.trim() }))}"><small>${esc(t[2])}, line ${t[4] + 1}</small>${clip(t[5], fq)}</button>`).join('') +
+            (ts.length > 4 ? `<span class="more">and ${ts.length - 4} more line${ts.length - 4 === 1 ? '' : 's'} in this book</span>` : '') + '</li>'; }).join('') +
+          (groups.size > 60 ? `<li class="th-head">… and ${groups.size - 60} more books; add words to narrow it</li>` : '');
+      }
+    }
+    ul.innerHTML = hits + shown.map(b => {
       const here = onShelf(b.id);
       const outcome = b.kind === 'unsolved' ? `Not solved · open in the catalogue${b.catalogueId ? ` (no. ${b.catalogueId})` : ''}` : (b.outcome || '');
       const link = b.slug ? `<a href="../${esc(b.slug)}.html" target="_top">Write-up</a>` : b.catalogueId ? `<a href="../catalogue.html" target="_top">Catalogue</a>` : '';
@@ -135,6 +192,15 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
     }).join('');
   }
   ul.addEventListener('click', e => {
+    const fb = e.target.closest('button[data-find]');
+    if (fb) {                               // a line in the texts: its book, open at that line in Read along
+      const f = JSON.parse(fb.dataset.find);
+      dlg.close();
+      if (f.id === current) { dispatchEvent(new CustomEvent('library-find', { detail: f })); return; }
+      try { sessionStorage.setItem('library-find', JSON.stringify(f)); } catch {}
+      if (onShelf(f.id)) fetchFromShelf(f.id); else callSlip(list.find(b => b.id === f.id), () => open(f.id));
+      return;
+    }
     const lb = e.target.closest('button[data-link]');
     if (lb) {
       const show = () => {   // no clipboard here: put the link in a field, selected, to copy by hand
@@ -151,7 +217,10 @@ export function addCatalogue({ list, button, onShelf, fetchFromShelf, open, curr
     if (id === current) return;
     if (onShelf(id)) fetchFromShelf(id); else callSlip(list.find(b => b.id === id), () => open(id));
   });
-  for (const el of [q, cSel, kSel, sSel, lSel, tSel, mSel, dChk]) el.addEventListener('input', render);
+  let typing = 0;   // the text search waits for a pause in the typing
+  for (const el of [q, cSel, kSel, sSel, lSel, tSel, mSel, dChk, xChk]) el.addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(render, el === q && xChk.checked ? 220 : 0); });
+  xChk.addEventListener('change', () => { try { localStorage.setItem('library-cat-texts', xChk.checked ? '1' : ''); } catch {} });
+  try { xChk.checked = localStorage.getItem('library-cat-texts') === '1'; } catch {}
   facetsReady.then(() => { if (dlg.open) render(); });
   // A book not on this room's shelf is ordered from the closed stacks with a call slip, as in a real reading room:
   // the slip is filled in, stamped, and the book is brought to the table. Plain paper, no names; under

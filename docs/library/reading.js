@@ -11,6 +11,11 @@
 // Everything shown is the target's own published material; nothing is decided here.
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SERIF = '"Palatino Linotype", Palatino, Georgia, serif';
+// A reading's [x] marks letters the reading gives where the key gives other letters or none (an emendation it marks):
+// they are shown in the text as marked letters, so the word reads whole and the emendation stays visible.
+const EM_TITLE = 'Marked by the reading: the key gives other letters here, or none';
+const em = s => esc(s).replace(/\[([^\]\[]*)\]/g, (m, x) => /^[\s…\d.?]*$/.test(x)
+  ? `<mark class="gap" title="Unread in the reading">${x.trim() ? m : '[…]'}</mark>` : `<mark class="em" title="${EM_TITLE}">${x}</mark>`);
 
 async function readWriteup(slug) {
   const page = await fetch(new URL(`../${slug}.html`, import.meta.url)).then(r => r.ok ? r.text() : '');
@@ -185,6 +190,7 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
     #readingPanel .col { max-height: calc(100vh - 250px); overflow: auto; }
     #readingPanel .ln { padding: 1px 4px; border-radius: 3px; white-space: pre-wrap; word-break: break-word; cursor: default; }
     #readingPanel .ln.on { background: rgba(217,166,90,.22); }
+    #readingPanel .ln.found { outline: 1px solid rgba(217,166,90,.8); }
     #readingPanel .one .ln { font-family: inherit; }
     #readingPanel table { border-collapse: collapse; margin: 8px 0 14px; font-size: 13px; }
     #readingPanel td, #readingPanel th { border: 1px solid rgba(239,230,212,.18); padding: 2px 6px; text-align: center; }
@@ -200,7 +206,22 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
     #readingPanel .w.marked { border-bottom-color: rgba(217,166,90,.8); }
     #readingPanel .w.other { border-bottom-color: rgba(205,120,110,.85); }
     #readingPanel .w.unread, #readingPanel .w.no-value { border-bottom: 2px dashed rgba(169,159,140,.6); }
+    #readingPanel .w.exact { background: rgba(150,180,120,.10); } #readingPanel .w.marked { background: rgba(217,166,90,.17); }
+    #readingPanel .w.other { background: rgba(205,120,110,.18); }
     #readingPanel .w.clear { background: none; font-style: italic; color: #b9ad97; }
+    #readingPanel mark.em { background: none; color: #f6c784; text-decoration: underline 1.5px rgba(217,166,90,.95); text-underline-offset: 3px; }
+    #readingPanel mark.gap { background: none; color: #8f8574; }
+    #readingPanel [hidden] { display: none !important; }
+    #readingPanel .stats .chip { font: inherit; font-size: 12px; color: inherit; background: none; border: 1px solid transparent; border-radius: 999px; padding: 1px 8px 1px 6px; cursor: pointer; }
+    #readingPanel .stats .chip:hover { border-color: rgba(239,230,212,.2); } #readingPanel .stats .chip[aria-pressed="true"] { border-color: rgba(217,166,90,.8); color: #fff4df; }
+    #readingPanel .focus .w:not(.hit):not(.clear), #readingPanel .focus .t:not(.hit) { opacity: .25; }
+    #readingPanel .seg { display: inline-flex; margin-left: auto; } #readingPanel .seg button { border-radius: 0; padding: 3px 10px; }
+    #readingPanel .seg button:first-child { border-radius: 8px 0 0 8px; } #readingPanel .seg button:last-child { border-radius: 0 8px 8px 0; margin-left: -1px; }
+    #readingPanel .prose { font-size: 15.5px; line-height: 2; color: #f3e9d6; margin: 4px 0 12px; }
+    #readingPanel .prose .t { padding: 2px 2px; border-radius: 4px; cursor: pointer; transition: opacity .15s; }
+    #readingPanel .prose .t.exact { background: rgba(150,180,120,.13); } #readingPanel .prose .t.marked { background: rgba(217,166,90,.2); }
+    #readingPanel .prose .t.other { background: rgba(205,120,110,.24); } #readingPanel .prose .t.unread, #readingPanel .prose .t.no-value { color: #8f8574; }
+    #readingPanel .prose .t:hover { outline: 1px solid rgba(239,230,212,.35); }
     #readingPanel .w.now { background: rgba(217,166,90,.25); }
     #readingPanel .us, #readingPanel .vs { display: flex; gap: 3px; }
     #readingPanel .u, #readingPanel .v { min-width: 1.4em; text-align: center; }
@@ -239,8 +260,25 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
     }
     panel.hidden = false; button.setAttribute('aria-pressed', 'true');
     requestAnimationFrame(() => onPanel(panel.getBoundingClientRect().width + 12));
-    loadAlign().then(al => render(tab || (al ? 'decipher' : 'read')));
+    return loadAlign().then(al => render(tab || (al ? 'decipher' : 'read')));
   }
+  // A line found by the catalogue's search in the texts: Read along at that document, that text, that line.
+  async function find(f) {
+    if (!f || f.slug !== slug) return;
+    await show('read');
+    const body = panel.querySelector('.body'), sel = body.querySelector('select');
+    const di = sel ? [...sel.options].findIndex(o => o.textContent === f.title) : -1;
+    if (di < 0) return;
+    sel.value = String(di); sel.onchange();
+    const side = body.querySelector('select[data-side="1"]');
+    if (side && side.value !== String(f.part)) { side.value = String(f.part); side.dispatchEvent(new Event('change')); }
+    const col = body.querySelector('.col[data-col="1"]') || body.querySelector('.col');
+    const ln = col?.querySelector(`.ln[data-i="${f.line}"]`); if (!ln) return;
+    body.querySelectorAll('.ln.on').forEach(x => x.classList.remove('on'));
+    ln.classList.add('on', 'found'); ln.scrollIntoView({ block: 'center' });
+  }
+  addEventListener('library-find', e => find(e.detail));
+  try { const f = JSON.parse(sessionStorage.getItem('library-find') || 'null'); if (f?.slug === slug) { sessionStorage.removeItem('library-find'); setTimeout(() => find(f), 600); } } catch {}
   async function render(tab) {
     stopPlay();
     panel.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
@@ -290,7 +328,8 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
       }
       pairUp();
     };
-    const lines = (p, side) => p.lines.map((l, i) => `<div class="ln" data-i="${i}" data-s="${side}">${esc(l) || ' '}</div>`).join('');
+    const lines = (p, side) => { const fmt = /decr|decip|reading|plain/i.test(p.kind) && !/transcri|transl/i.test(p.kind) ? em : esc;   // a translation's [ ] are the translator's
+      return p.lines.map((l, i) => `<div class="ln" data-i="${i}" data-s="${side}">${fmt(l) || ' '}</div>`).join(''); };
     sel.onchange = draw; draw();
     // point at or tap a line: it and its partner in the other column light up
     out.onpointerover = out.onclick = e => {
@@ -308,27 +347,56 @@ export function addReading({ slug, button, THREE, scene, camera, element, S = 1,
     body.innerHTML = credit + `<p class="muted">Each word of the transcription with the key's value under each sign, and the word${al.basis.startsWith('run') ? '' : 's'} of the published reading it gives.
       Point at a sign (or tap it) to light every occurrence and its cell on the key sheet. ${al.basis.startsWith('run') ? 'The cipher runs on without word breaks, so its signs are grouped by the words of the reading.' : ''}</p>
       <div class="bar2">${al.docs.length > 1 ? `<select aria-label="Document">${al.docs.map((x, i) => `<option value="${i}">${esc(label(x.label))}</option>`).join('')}</select>` : `<strong>${esc(label(al.docs[0].label))}</strong>`}
-        <button type="button" data-prev aria-label="Previous word">‹</button><button type="button" data-play>Play</button><button type="button" data-next aria-label="Next word">›</button></div>
-      <p class="info" aria-live="polite"></p><div class="stats"></div><div class="flow"></div>
+        <button type="button" data-prev aria-label="Previous word">‹</button><button type="button" data-play>Play</button><button type="button" data-next aria-label="Next word">›</button>
+        <span class="seg" role="group" aria-label="View"><button type="button" data-view="signs" aria-pressed="true" title="Each word with its signs and the key's values">Signs</button><button type="button" data-view="text" aria-pressed="false" title="The reading as text, each word tinted by where it comes from">Text</button></span></div>
+      <p class="info" aria-live="polite"></p><div class="stats"></div><div class="flow"></div><div class="prose" hidden></div>
       <p class="muted">${al.auto
         ? `Aligned automatically from the target's own files: the key (<code>${esc(al.sources.key)}</code>) applied to the transcription (<code>${esc(al.sources.transcription)}</code>) and set against the reading (<code>${esc(al.sources.reading)}</code>). The alignment is mechanical; where it and the reading part, the write-up's reading is the one to trust.`
-        : `From the key replay (<code>docs/_replay.py</code>): the target's own key applied to its own transcription and compared with its own reading.`} A reading word in [brackets] is an emendation the reading marks.</p>`;
+        : `From the key replay (<code>docs/_replay.py</code>): the target's own key applied to its own transcription and compared with its own reading.`} A letter <mark class="em">underlined</mark> in a reading word is an emendation the reading marks: the key gives other letters there, or none. Click a colour in the legend to pick out those words.</p>`;
     const sel = body.querySelector('select'), flow = body.querySelector('.flow'), info = body.querySelector('.info'), stats = body.querySelector('.stats');
-    let doc = al.docs[0], at = -1;
+    const prose = body.querySelector('.prose');
+    let doc = al.docs[0], at = -1, focus = null;
+    const setFocus = c => {             // one kind of word picked out, the others dimmed; again to clear
+      focus = focus === c ? null : c;
+      stats.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.c === focus)));
+      for (const box of [flow, prose]) {
+        box.classList.toggle('focus', !!focus);
+        box.querySelectorAll('[data-c]').forEach(x => x.classList.toggle('hit', x.dataset.c === focus));
+      }
+    };
+    const setView = v => {
+      body.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+      flow.hidden = v !== 'signs'; prose.hidden = v !== 'text';
+      body.querySelectorAll('[data-prev],[data-next],[data-play]').forEach(b => { b.hidden = v !== 'signs'; });
+      if (v !== 'signs') stopPlay();
+    };
+    body.querySelectorAll('[data-view]').forEach(b => b.onclick = () => setView(b.dataset.view));
     const draw = () => {
       doc = al.docs[sel ? +sel.value : 0]; at = -1;
       const c = {}; for (const w of doc.words) c[w.c] = (c[w.c] || 0) + 1;
       const legend = [['exact', 'the key gives the reading', 'rgba(150,180,120,.8)'], ['marked', 'differs, marked by the reading', 'rgba(217,166,90,.9)'],
         ['other', 'differs', 'rgba(205,120,110,.9)'], ['unread', 'unread', '#8f8574'], ['no-value', 'open code', '#8f8574']];
-      stats.innerHTML = `<span>${doc.words.filter(w => w.c !== 'clear').length} words</span>` + legend.filter(([k]) => c[k]).map(([k, t, col]) => `<span><i style="background:${col}"></i>${c[k]} ${t}</span>`).join('');
+      focus = null;
+      stats.innerHTML = `<span>${doc.words.filter(w => w.c !== 'clear').length} words</span>` + legend.filter(([k]) => c[k]).map(([k, t, col]) =>
+        `<button type="button" class="chip" data-c="${k}" aria-pressed="false" title="Pick out these words"><i style="background:${col}"></i>${c[k]} ${t}</button>`).join('');
+      flow.classList.remove('focus'); prose.classList.remove('focus');
       flow.innerHTML = doc.words.map((w, i) => {
         if (w.c === 'clear') return `<div class="w clear" data-w="${i}"><span class="rw">${esc(w.u.map(x => x[1]).join(''))}</span></div>`;
         const units = w.u.filter(x => x[0] != null);
-        return `<div class="w ${w.c}" data-w="${i}"><span class="us">${units.map(([u]) => `<span class="u" data-u="${esc(u)}">${esc(u)}</span>`).join('')}</span>
+        return `<div class="w ${w.c}" data-w="${i}" data-c="${w.c}"><span class="us">${units.map(([u]) => `<span class="u" data-u="${esc(u)}">${esc(u)}</span>`).join('')}</span>
           <span class="vs">${units.map(([, v, ok]) => `<span class="v${v == null ? ' open' : ok === 0 ? ' bad' : ''}">${v == null ? '?' : esc(v) || '·'}</span>`).join('')}</span>
-          <span class="rw">${esc(w.r.map(j => doc.reading[j]).join(' ')) || '&nbsp;'}</span></div>`;
+          <span class="rw">${w.r.map(j => em(doc.reading[j])).join(' ') || '&nbsp;'}</span></div>`;
       }).join('');
+      // the reading as text: each of its words tinted by the transcription word that gives it
+      const of = new Map(); doc.words.forEach((w, i) => w.r.forEach(j => { if (!of.has(j)) of.set(j, i); }));
+      prose.innerHTML = doc.reading.map((t, j) => {
+        const i = of.get(j), w = i == null ? null : doc.words[i];
+        const shown = t === '#' ? '…' : null;
+        return w ? `<span class="t ${w.c}" data-c="${w.c}" data-w="${i}">${shown ?? em(t)}</span>` : `<span class="t">${shown ?? em(t)}</span>`;
+      }).join(' ');
     };
+    stats.onclick = e => { const b = e.target.closest('.chip'); if (b) setFocus(b.dataset.c); };
+    prose.onclick = e => { const t = e.target.closest('.t[data-w]'); if (t) { setView('signs'); goWord(+t.dataset.w); } };
     if (sel) sel.onchange = () => { stopPlay(); draw(); lightSheet([]); };
     draw();
     const count = u => doc.words.reduce((n, w) => n + w.u.filter(x => x[0] === u).length, 0);

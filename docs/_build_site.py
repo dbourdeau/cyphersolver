@@ -670,6 +670,49 @@ def write_facets(slugs):
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
 
+def write_fulltext(slugs):
+    """books/fulltext.json: the words the catalogue's "in the texts" search looks through, per write-up slug: each
+    document of the page's Full texts section (its <h3>) with its readings and translations (the <details> whose
+    summary names a decryption, decipherment, reading, plaintext or translation), line by line, as the reader sees
+    them in Read along (reading.js readWriteup: the file's own # notes and <!-- --> blocks left out). Transcriptions
+    are left out: the search is for words, not ciphertext. {slug: [[document title, [[kind, part no., [lines]]]]]},
+    the part number being the position of that <details> among the document's texts, as Read along counts them."""
+    keep = re.compile(r'decr|decip|reading|plain|transl', re.I)
+    plain = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t))
+    out = {}
+    for slug in dict.fromkeys(x for x in slugs if x):
+        f = HERE / f'{slug}.html'
+        if not f.exists(): continue
+        page = f.read_text(encoding='utf-8')
+        a = page.find('<h2 id="texts"')
+        if a < 0: continue
+        b = page.find('<h2', a + 5)
+        seg = page[a:b if b > 0 else len(page)]
+        docs = []
+        for m in re.finditer(r'<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|$)', seg, re.S):
+            title, body = re.sub(r'\s+', ' ', plain(m.group(1))).strip(), m.group(2)
+            parts = []
+            k = -1                                  # counted as Read along counts them: the <details> that hold a <pre>
+            for d in re.finditer(r'<details[^>]*>(.*?)</details>', body, re.S):
+                summ = re.search(r'<summary>(.*?)</summary>', d.group(1), re.S)
+                pre = re.search(r'<pre[^>]*>(.*?)</pre>', d.group(1), re.S)
+                if not pre: continue
+                k += 1
+                if not summ: continue
+                kind = plain(summ.group(1)).strip()
+                if not keep.search(kind) or re.search(r'transcri', kind, re.I): continue
+                text = re.sub(r'<!--[\s\S]*?-->', '', plain(pre.group(1)))
+                lines = [l.rstrip() for l in re.sub(r'^\s*\n', '', text).split('\n') if not re.match(r'\s*#', l)]
+                while lines and not lines[-1].strip(): lines.pop()
+                if any(l.strip() for l in lines): parts.append([kind, k, lines])
+            if parts: docs.append([title, parts])
+        if docs: out[slug] = docs
+    path = HERE / 'library' / 'books' / 'fulltext.json'
+    text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+    if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
+    return len(out)
+
+
 def write_stacks(idx, dates):
     have = {b.get('slug') for b in idx}
     plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', str(t or '')))).strip()
@@ -705,6 +748,7 @@ def write_stacks(idx, dates):
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
     print(f'reading room stacks: {len(out)} write-ups the viewer can make into books')
     write_facets([b.get('slug') for b in idx] + [b['slug'] for b in out])
+    write_fulltext([b.get('slug') for b in idx] + [b['slug'] for b in out])
     try:
         import _align_export
         _align_export.write()
