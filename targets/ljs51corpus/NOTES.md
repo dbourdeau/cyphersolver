@@ -340,6 +340,16 @@ Second attempt on verse 2 (1 Dec 2026, after the sign list was relabelled; not r
     by measure while its red letter is ر.
   - No match for 5.5, 5.7, 5.12, 6.1, 6.4, 6.8, 7.2, 7.6: these stay signs of their own.
   Conjecture from this for the opening, not adopted: قتل شريف عاد بالم… (it scans with the dropped first short).
+- After the matching (1 Dec 2026): whole-line metre search with word 1 = قت[?] and word 2 = [?]ريف
+  (solve_1r2/cfg6.json): no wording scans, with or without the dropped first short in either half, so the metre
+  cannot be used to choose words while signs are missing. By eye, two more possible identities, neither measured as
+  a match: 6.1 has the build of the ه sign of 3.11 (broken top strokes, a stem, a bowl below), which would make
+  6.1-6.2 ه + a sign under a red ring (هو or هم); 6.8, a bare stem, could be the و sign (2.12, 3.7) with its top hook
+  worn off, and the small red hook over it is like the red و over those. Skeleton as it stands:
+  قت[?] [?]ريف عاد بالم[?] | [?][?] | ت[?]ي ال[?]رار[?] | [faded sign] ي[?] | ابن ثاير.
+- Proposed reading on the model's own sign calls (the reviewer left them to the model; table in reading_1r.2.md):
+  حتي شريف عاد بالمر هو تلي الدراري ايا ابن ثاير. Low confidence on حتي, بالمر, هو, the د of الدراري and ايا; it does not scan
+  and the sentence is weak. Not counted as read.
 
 ## Signs grouped by shape across ciphers (30 Nov 2026; `shapes/README.md`)
 
