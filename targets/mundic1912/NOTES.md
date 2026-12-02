@@ -31,7 +31,11 @@ paper, addressed to Lic. Francisco L. de la Barra), is a different key: applied 
 
 ## Key source
 
-Ciphertext only. No decipherment is on either form and none was found in the fondo or in print. Simulated annealing
+Ciphertext only. No decipherment is on either form and none was found in the fondo or in print. Since 1 Dec 2026 the key
+is confirmed by an archival key sheet found after the solve: the period key sheet CEHM X-1.24.2918.1, sheet 3 (headed for
+Ing. Ignacio L. de la Barra), applied mechanically, gives the same 150 letters within the published alternatives; at one
+letter (necesario) the sheet gives w where the telegram has u, an encipherer's slip (Brice Dudout, PR #1139, `dudout/`;
+see the dated section below). Simulated annealing
 over the 150 letters with Spanish 4-gram statistics (two Project Gutenberg texts) gave fragments (considera necesario,
 situación incierta tendencia); the word division of 207 finished it by hand (regresar, Wilson, pronto), and each value
 was checked on the 2x crops.
@@ -118,6 +122,7 @@ Its grades are recorded as `reading_review` in profile.json.
 - [x] clear-pages: both forms and their address strips checked; no decipherment is written on either.
 - [x] known-keys: the fondo's key sheet X-1.5.466.1 tested in both directions (scripts/keysheet_test.py): not this key;
   the 1913 key of X-1.4.310.1 differs as well.
+  Found after the solve (1 Dec 2026, PR #1139): the key sheet X-1.24.2918.1, sheet 3, is this key (dated section below).
 - [x] print: two web searches (12 Nov 2026) and the vetting of 2 Nov 2026 (DECODE, Tomokiyo, Lasry, Narváez titles);
   no edition found. Narváez 2019 not read.
 - [x] key-rebuild: every cipher letter of both telegrams has a value (key.tsv), from annealing and by hand.
@@ -150,3 +155,36 @@ for him:
   words verbatim (0.80)**, before 7 of 10 (0.70).
 - Both telegrams: **19 of 22 cipher words (0.864)**, before 18 of 22 (0.818). Under the 95% bar: **read in part**, no
   class change. The Remaining-gaps item on this sign is closed; the slips line now names two slips.
+
+## Period key sheet found, 1 Dec 2026 (PR #1139, Brice Dudout with Claude Opus 5.5 agents)
+
+Brice Dudout found the key in the archive while working on catalogue 1463: CEHM-Carso, Fondo X-1, X-1.24.2918.1, "Claves
+para comunicarse" (Archivo No. 122,957 in our own sweep hits, `research/latam_mexico/cehm_hits.json`), four typed
+substitution alphabets headed for F. I. Madero, Lic. Manuel Calero, Ing. Ignacio L. de la Barra and Ernesto Madero.
+Sheet 3 (Ignacio L. de la Barra) is transcribed in `dudout/key_sheet3.tsv`; `dudout/apply_sheet3.py` applies it. No image is
+in the repository (CEHM material); the sheet image was not viewed by the integrating session.
+
+- Checked here (2 Dec 2026, Claude (AI agent) for Daniel Bourdeau, with its own script, not the contributor's): all 21
+  values of `key.tsv` are on sheet 3; **150 of 150 letters agree within the published alternatives**. At one letter, the
+  "necesario" letter, the published decryption has (n|w) and the sheet gives w, so the telegram's u there is an
+  encipherer's slip; `dudout/README.md` says "150 of 150 letters agree" in its headline and gives the slip in a bullet.
+- The two-valued cipher n = t|u is explained: plain u is enciphered as ñ, which the telegraph sends as n.
+- It does not change the reading: the marked repairs vue{d/l}vas and resue{+l}vas are in the telegrams. (The README
+  still lists embajad{i/o}r as a repair; that one was removed on 1 Dec 2026, issue #1061, above.) Count 19 of 22 cipher
+  words (0.864) and class **read in part** unchanged; method unchanged (key recovered from ciphertext-only by WAINUT,
+  PR #466). The sheet is an archival confirmation found after the solve, not a held-out test.
+- "Mundic = Ignacio León de la Barra" is a suggestion from the sheet's heading only; not verified.
+- The contributor reports that none of the four alphabets, nor X-1.5.466.1, reads X-1.4.310.1 (delabarra1913); not
+  re-tested here.
+
+**Decision by Daniel Bourdeau, 2 Dec 2026 (PR #1139, issue #1137): integrate the PR with this record.**
+
+A related find of the same contributor, to come as a new target by PR (issue #1137 addendum, decision by Daniel
+Bourdeau, 2 Dec 2026): **CEHM X-1.2.100.1**, Francisco I. Madero to F. L. de la Barra, 13 Jul 1911, 21 coded words; image
+0002 of the same item is the period decipherment, so it is not a catalogue item. The contributor reports a solve from the
+ciphertext alone (simple substitution, annealing) made before opening image 0002, 21 of 21 words agreeing with the
+period copy (score -4.19 against at most -6.44 for 200 shuffled keys) [contributor's report, not checked here; issue
+#1137, 1 Dec 2026]. His sha256 freeze was not entered in the freeze registry (#1023), so it stands as his note on
+blindness, not a registered held-out test. Not in `catalogue.json`, `research/leads.json` or the CEHM hits file (searched
+2 Dec 2026). Expected as a target folder by PR (transcription, key, decryption, reading, profile with the period copy as
+a prior decipherment found after the attempt, method key recovered from ciphertext-only).
