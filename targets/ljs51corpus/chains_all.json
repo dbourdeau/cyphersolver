@@ -256,56 +256,53 @@ null
 12,
 13
 ]
-},
-{
-"image": "0084_0012",
-"folio": "4r",
-"lines": [
-1,
-2
-],
-"note": "row 1 = 12 signs, then 2 signs at the right end of l.2 before the compiler's 'فاحضرها الشيخ شهاب الدين الي'"
-},
-{
-"image": "0084_0012",
-"folio": "4r",
-"lines": [
-4,
-7
-],
-"note": "plaintext only"
 }
 ],
 "signs_per_line": [
-16,
-18,
-12,
-2
+13,
+15
 ],
-"signs_total": 48,
-"dividers_total": 11,
-"count_method": "by eye on the master (segmenter boxes only 11 and 10 signs on 3v l.12-13 and misses the lighter ones; overlay checked); +-4. 3v row 12 about 16, row 13 about 18, 4r row 1 = 12 (segmenter 14 incl. dividers), 4r l.2 = 2",
-"style": "geometric simple signs: numeral-like (٢ ٣ ٦ ٨), triangles, U and M shapes, 'ΔΔ', bars, small circles; dotted-alif dividers; black ink, no red",
+"signs_total": 28,
+"dividers_total": 8,
+"count_method": "by eye on the master at 2x (2 Dec 2026); the earlier count of 48 took in the 13 signs of 4r l.1-2, which end 30v.7",
+"style": "cursive Arabic-letter-like signs (لے, ك, سے, صے, ط and ع shapes, the numerals ٨ ٤ 6, a double triangle); dotted-stem dividers; black ink, no red. The alphabet of 49r.1",
 "red_gloss": false,
 "gloss_letters": null,
-"technique_note": "4r l.2-3: 'فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي' (Shaykh Shihab al-Din brought it to me and I solved it quickly; it is [the following]). 3v l.9-11 (before the block): 'وتعجبت من سرعة حلهما ... وحذف الياء ثم كتب ايده الله في المعنى من نظمه السعيد' (then he, may God support him, wrote on the matter from his fortunate verse). 4r l.12-13 (after the next block): 'وعمل المعمى على صيغتين' (and he made the riddle in two forms/dyes?; word doubtful)",
+"technique_note": "3v l.9-11 (before the block): 'وتعجبت من سرعة حلهما ... وحذف الياء ثم كتب ايده الله في المعنى من نظمه السعيد' (then he, may God support him, wrote on the matter from his fortunate verse). The remark after the cipher is on 49r l.4-5 (see 49r.1)",
 "plaintext": {
-"text": "الشيخ من وسط نجد لدن الاكناف وفي الفواحش مفنن كامل الاوصاف / يرى دخول جهنم انجى للارداف ويدعي انها من جملة الالطاف",
-"folio_lines": "4r l.4-7 (two lines of verse: bayt 1 = 'الشيخ ... الاوصاف' 48 letters, bayt 2 = 'يرى ... الالطاف' 44 letters; the line breaks fall inside the hemistichs)",
-"certainty": "medium",
+"text": "هتفن ضحى على بان بسلع سواجع كم سلين شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع",
+"folio_lines": "49r l.6-7 (two verses). 3v l.12-13 enciphers the first 8 words, 49r l.1-4 the last 12",
+"certainty": "high",
 "source": "master"
 },
-"plaintext_letters": 92,
-"plaintext_words": 21,
-"fit_check": "signs < letters for the whole text: about 48 signs against 92 letters (ratio 0.52) and about 12 groups against 21 words. The 48 signs equal the 48 letters of the first bayt alone (fits), the second bayt (44 letters) would then need a different block; the compiler says the riddle was made 'on two forms', so the second bayt may be the block that follows on 4r l.9-13, but that block has only about 37 signs (not 44). Not forced.",
-"answered": "partial",
+"plaintext_letters": 28,
+"plaintext_words": 8,
+"fit_check": "fits with 49r.1 as one cipher: 70 signs = 70 letters, 20 groups = 20 words (keys_eye/3v.12+49r.1.json); the 28 signs of 3v l.12-13 are هتفن ضحى على بان بسلع سواجع كم سلين",
+"answered": "yes",
 "notes": "Marginal gloss on 4r in a later hand (slanted, left margin): 'لقيس ابن ذريح مجنون بني عامر' not related to this verse's content. 2 Dec 2026 (solve_30v/REPORT.md): 3v.12 is the cipher of 3v l.12-13 only, 28 signs in 8 groups, and is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين (49r l.6, the first eight words of the two verses) with the 49r.1 values (ن ٨, ج 6, ك double triangle, ع, ل ٤, س the ط shape). F. 49 followed f. 3. The signs of 4r l.1-2 and the text of 4r l.4-7 belong to 30v.7. A joint key file is still to be written.",
 "corrections": [
 {
 "note": "2 Dec 2026 (solve_30v/REPORT.md): 3v.12 is the cipher of 3v l.12-13 only, 28 signs in 8 groups, and is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين (49r l.6, the first eight words of the two verses) with the 49r.1 values (ن ٨, ج 6, ك double triangle, ع, ل ٤, س the ط shape). F. 49 followed f. 3. The signs of 4r l.1-2 and the text of 4r l.4-7 belong to 30v.7. A joint key file is still to be written.",
 "source": "solve_30v/REPORT.md (2 Dec 2026)"
 }
-]
+],
+"word_groups": 8,
+"group_lengths": [
+4,
+3,
+3,
+3,
+4,
+5,
+2,
+4
+],
+"plaintext_withdrawn": {
+"text": "الشيخ من وسط نجد لدن الاكناف وفي الفواحش مفنن كامل الاوصاف / يرى دخول جهنم انجى للارداف ويدعي انها من جملة الالطاف",
+"folio_lines": "4r l.4-7 (two lines of verse: bayt 1 = 'الشيخ ... الاوصاف' 48 letters, bayt 2 = 'يرى ... الالطاف' 44 letters; the line breaks fall inside the hemistichs)",
+"certainty": "medium",
+"source": "master"
+}
 },
 {
 "chain_id": "4r.9",
@@ -338,7 +335,7 @@ null
 "signs_total": 37,
 "dividers_total": 9,
 "count_method": "by eye on the master (segmenter overlay: boxes on l.9 include the text 'بسط الله ظلاله'); a plain bar on row 2 counted as a sign, may be a divider; +-3",
-"style": "numeral-like (٦ ٨ ٢ ٣), triangles, U, M, '=' , small circles; dotted-alif dividers; same sign set as 3v.12; no red",
+"style": "numeral-like (٦ ٨ ٢ ٣), triangles, U, M, '=' , small circles; dotted-alif dividers; same sign set as 3v.12 in the record before 2 Dec 2026, not rechecked; no red",
 "red_gloss": false,
 "gloss_letters": null,
 "technique_note": "4r l.12-13 right after the block: 'وعمل المعمى على صيغتين فحلله سريعا وارسله فسبحان من اعطاه الذهن العظيم' (and he made the riddle in two forms; he solved it quickly and sent it; glory to Him who gave him the great mind)",

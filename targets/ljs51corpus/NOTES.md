@@ -11,7 +11,7 @@ page `docs/ljs51corpus.html`. Counts in `texts/stats.json` (built by `build_text
 The sign ciphers compared across pieces use distinct alphabets (`keys_eye/REPORT.md`, "Shared alphabets?"). The write-up presents the
 volume as one study of one manuscript, the compiler's casebook of solved ciphers, and lists the keys per cipher
 (`keys.tsv`, one block per chain); no two ciphers are merged into one key. Two ciphers that a misbound quire split are
-one cipher each (46v.11+13r.1, 20r.8+47r.1). The two ciphers of the volume with pages of their own are not documents of
+one cipher each (46v.11+13r.1, 20r.8+47r.1), and so are 3v.12 and 49r.1 (3v.12+49r.1, 2 Dec 2026). The two ciphers of the volume with pages of their own are not documents of
 this target: f. 106v (`targets/qaysarani1350/`) and ff. 48r-48v with 21r l.1-5 (`targets/ljs51f48r/`). On the user's
 decision of 27 Nov 2026 five open ciphers were promoted to the catalogue (commit 7c7edcbb50): 3938 (1r.2), 3939
 (12v.8), 3940 (12v.11), 3941 (3v.12), 3942 (98v.10). A subsequent request added 30v.7 as catalogue 3943.
@@ -182,16 +182,17 @@ leaf and in Ṣafadī (editors' note p. 309). Penn/Christie's/Schoenberg descrip
 Counts at the write-up (`texts/stats.json`, from `chains_all.json` and `keys_eye/` as copied at the final build): 207
 ciphers (211 chain records, less the two merges and the two ciphers with pages of their own), 15,203 signs in the current count. The
 compiler answers 200 in full (14,832 signs, 97.6%), 3 in part, 4 not at all. Update 1 Dec 2026: 12v.8 and 12v.11 read from an
-external text, so 202 read in full (14,907 of 15,204 signs, 98.0%), 3 in part, 2 not at all. Sign counts come from the key files where
-a chain is keyed (most record totals were segmenter counts), and 30v.7 is the recheck's 81. A chain that the record
+external text, so 202 read in full (14,907 of 15,204 signs, 98.0%), 3 in part, 2 not at all. Update 2 Dec 2026: 30v.7 read
+(94 signs) and 3v.12 joined to 49r.1 (70 signs), so 206 ciphers, 203 read in full (15,029 of 15,200 signs, 98.9%), 3 in part. Sign counts come from the key files where
+a chain is keyed (most record totals were segmenter counts). A chain that the record
 called answered in part but whose by-eye key aligns at least 95% of its signs with the plaintext and leaves no explicitly unresolved position is counted as answered
 in full (2r.4, 4v.8, 7r.5, 7v.12, 10v.1, 11r.10, 12r.8). The decryption files follow the plaintext as enciphered (from
 the key files) for keyed chains, and the corrected chain record for the rest. The fraction read is not raised to "read":
-seven ciphers stay open, each blocked from outside (below). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
+three ciphers stay open (1r.2, 88v.10, 98v.10), each blocked from outside (below). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
 
 ## Chance tests by starting folio
 
-Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 13,838 aligned occurrences of 197 letter keys. All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores. Reproduce with `python targets/ljs51corpus/validate_batches.py`.
+Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 14,035 aligned occurrences of 200 letter keys (rerun 2 Dec 2026 with 12v.8, 12v.11, 30v.7 and 3v.12+49r.1). All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores. Reproduce with `python targets/ljs51corpus/validate_batches.py`.
 
 ## 12v.8 and 12v.11 read from an external text (1 Dec 2026; `solve_12v/REPORT.md`)
 
@@ -241,16 +242,19 @@ signs, 8 groups), is the first part of 49r.1: its groups take هتفن ضحى ع
 words of the verses on 49r l.6-7, with the 49r.1 sign values; so f. 49 followed f. 3 (read by eye on one crop; joint
 key file and second reader owed). With 46v→13r, 20r→47r and 48v→21r that makes five joins; the quire structure has
 not been examined.
-Outcome for 30v.7: key recovered from adjacent plaintext, then confirmed by the compiler's solution; which method the
-profile carries is for the write-up. Catalogue 3943 and 3941 come out with the write-up. Brice Dudout's pre-registered
-30v.7 result has not been compared with this one; he is asked to review (pull request of 2 Dec 2026).
+Outcome for 30v.7: key recovered from adjacent plaintext, then confirmed by the compiler's solution. Written up on 2 Dec
+2026 on the user's decision ("Build pages now"), with catalogue 3943 and 3941 taken out; the joint key of 3v.12+49r.1 is
+`keys_eye/3v.12+49r.1.json` (70 signs = 70 letters) and the sign boxes of f. 3v are in `reviewed_boxes.json`
+(`solve_30v/boxes_3v.py`, not reviewed by a person). Brice Dudout had shown from the catchword of 30v that the cipher ran
+on to a lost or displaced page (`dudout/codicology/`, J23, 28 Nov), and his pre-registered free decipherment of the 81 signs
+was measured as a failure with no reading (`dudout/f30v7b/`, 29 Nov). He is asked to review (PR 1184).
+The 3v rows have had a second model reader (blind shape matching) and no person.
 98v.10 tried the same day and not read (solve_30v/REPORT.md): transcription unchanged on a re-check, no text in the
 volume with its repeat pattern, the dictionary search undecided. The stain shared by 98v and 99r shows they have faced
 each other since the stain, not that f. 99 followed f. 98 in the text.
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 3v.12 + 49r.1 key file (ff. 3v l.12-13 and 49r l.1-4, 70 signs) - blocker: none, work owed; 3v.12 is the first 28 signs of the 49r.1 cipher and takes the first eight words of the 49r verses (section "30v.7 deciphered"); the joint key file and a second reader are still to do, and catalogue 3941 comes out with the write-up
 - 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
 - 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing
 

@@ -23,12 +23,27 @@ import _methods as methods
 EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
 PARTIAL_KEY = {"88v.10"}
-UNALIGNED_PLAINTEXT = {"3v.12", "98v.10"}
+UNALIGNED_PLAINTEXT = {"98v.10"}
 # Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
 # HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
 PARTIAL_READ = {"1r.2": (40, 76)}
-LANDED = {"1r.2": "1 Dec 2026"}             # a reading that landed after the pages of 29 Nov
-CATALOGUE = {"1r.2": 3938, "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
+LANDED = {"1r.2": "1 Dec 2026", "30v.7": "2 Dec 2026", "3v.12+49r.1": "2 Dec 2026"}   # a reading that landed after the pages of 29 Nov
+CATALOGUE = {"1r.2": 3938, "98v.10": 3942}
+# Key rebuilt by the project from a passage in clear beside the cipher, before the compiler's solution was found on a
+# displaced leaf (targets/ljs51corpus/solve_30v/REPORT.md, 2 Dec 2026). Catalogue 3943 was taken out with the page.
+ADJACENT = {
+    "30v.7": "A line in plain Arabic on the same page gives the cipher’s first seven words. That line gave the project the key. "
+             "The end of the cipher and the compiler’s own answer were then found on another leaf, f. 4r, which is bound in the "
+             "wrong place. His answer matches the reading word for word.",
+}
+ADJACENT_CONTEXT = ("The translation follows the reading above. The compiler’s written solution, on f. 4r l.4–7, has the "
+                    "same words (with يرى, حوى and جملة in his spelling).")
+# One cipher written across two leaves that are no longer together, with the compiler's plaintext in the volume
+# (keys_eye/<id>.json; 3v.12 + 49r.1: solve_30v/REPORT.md, 2 Dec 2026, when catalogue 3941 was taken out).
+JOINED = {
+    "3v.12+49r.1": "The compiler wrote the answer, two verses, in plain Arabic on f. 49r. The cipher starts on f. 3v and ends on "
+                   "f. 49r, two leaves that are now far apart. The project found that they belong together.",
+}
 # No plaintext in the volume; the clear text was found outside it (targets/ljs51corpus/solve_12v/REPORT.md, 1 Dec 2026).
 # Catalogue 3939 and 3940 were taken out when they were read.
 EXTERNAL = {
@@ -79,7 +94,7 @@ def translation_records():
             english += "\n\nVerses 6–8\n\n" + records["47r.1"][0]
         elif identifier == "46v.11+13r.1":
             english = next(p for p in paragraphs if p.startswith("I said to my soul"))
-        elif identifier == "49r.1":
+        elif identifier == "3v.12+49r.1":
             english = next(p for p in paragraphs if p.startswith("At forenoon"))
         elif identifier == "63v.1":
             english = next(p for p in paragraphs if p.startswith("My member"))
@@ -253,6 +268,10 @@ def classification(identifier, open_states):
     state = open_states.get(identifier)
     if identifier in EXTERNAL:
         return methods.EXT_PT, "complete", EXTERNAL[identifier]
+    if identifier in ADJACENT:
+        return methods.ADJ_PT, "complete", ADJACENT[identifier]
+    if state is None and identifier in JOINED:
+        return methods.DECIPH, "complete", JOINED[identifier]
     if state is None:
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
     if identifier in PARTIAL_READ:
@@ -363,6 +382,9 @@ def aligned_details(identifier, cipher):
     reviewed = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"].get(identifier, {})
     rename = {r["label"]: r["to"] for r in fixes
               if r.get("chain") == identifier and r.get("to") and r["label"] not in reviewed}
+    if identifier in ADJACENT.keys() | JOINED.keys():          # labels the reviewed list joined ("merges")
+        relabels = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))
+        rename.update({r["frm"]: r["to"] for r in relabels["merges"] if r.get("chain") == identifier})
     merged = sorted(rename.items())
     letters = {(row, pos): (rename.get(label, label), letter) for row, pos, label, letter, _ in keys["alignment"]}
     record = {}
@@ -396,13 +418,16 @@ def aligned_details(identifier, cipher):
             pos += 1
             label, letter = letters[(row, pos)]
             out.append(letter); labs.append(label)
-        n = row.rsplit(".", 1)[1]
+        n = row.rsplit(".", 1)[-1]
+        if identifier in ADJACENT.keys() | JOINED.keys():      # line keys like 30v07, on two leaves
+            m = re.match(r"^(\d+[rv])(?:_l|\.|)(\d+)$", row)
+            n = f"{m[1]} l.{int(m[2])}"
         rows += (f'<tr><td>{n}</td><td>{pos}</td><td lang="ar" dir="rtl">{escape(" ".join(out))}</td>'
                  f'<td>{escape(" ".join(labs))}</td></tr>')
     blocks += ("<h3>Signs and letters in reading order</h3>"
                "<p>Each sign on the page, right to left, with the letter the key gives it. | is a word divider (one at the "
                "start of a line closes the word on the line before). The sign labels give one label to each distinct shape, "
-               "in order of first occurrence, so a label that recurs is the same sign"
+               + ("" if identifier in ADJACENT.keys() | JOINED.keys() else "in order of first occurrence, ") + "so a label that recurs is the same sign"
                + "".join(f"; there is no {a}, merged into {b}" for a, b in merged) + ".</p>"
                "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
                f"<tbody>{rows}</tbody></table>")
@@ -471,10 +496,12 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                                    "The translation follows the reading above, made from the red letters over the signs."
                                    if identifier in PARTIAL_READ else
                                    "The translation follows the verse as printed in the online collection where it was found "
-                                   "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else None,
+                                   "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else
+                                   ADJACENT_CONTEXT if identifier in ADJACENT else None,
                                    notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
     fragment = ""
-    if identifier in PARTIAL_READ or external_fragment:
+    if identifier in PARTIAL_READ or external_fragment or (
+            identifier in ADJACENT.keys() | JOINED.keys() and (CORPUS / "writeups" / f"{identifier}.html").is_file()):
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
@@ -512,7 +539,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(identifier, cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment or identifier in ADJACENT.keys() | JOINED.keys() else details(identifier, cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}
