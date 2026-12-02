@@ -239,6 +239,12 @@ sources. Catalogue 3939 and 3940 are taken out.
 
 ## 1r.2: verse 1 read, verse 2 open (1 Dec 2026; `reading_1r.2.md`, `keys_eye/1r.2.json` "reading")
 
+Sign list (1 Dec 2026): 1r.2 is relabelled from the reviewed boxes, 76 signs under 30 shape labels and one abraded sign (X1).
+The new S-labels are numbered by first occurrence and are not those of the earlier inventory (kept in keys_eye/1r.2.json
+under inventory_2026_11), where S1/S2 and S5/S9/S16 were one sign each. Boxes: reviewed_boxes.json, applied with
+`python tools/ljs51_apply_reviewed_boxes.py --images output/ljs51` after any re-segmentation and before the viewer builds
+(`build_ljs51_viewer_data.py` and `build_ljs51_viewer_analysis.py`, both with `--signs signs_v3`).
+
 The opening cipher of the volume (f. 1r l.2-7, catalogue 3938) is two verses in one invented alphabet with a later
 reader's red letter over most signs. Counted on boxes reviewed sign by sign on the master (Daniel Bourdeau: boxes,
 tracings of faded signs and shape matches, by eye for shape, not for the Arabic): 76 signs, by line 16, 14, 13, 12,
