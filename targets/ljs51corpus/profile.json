@@ -7163,6 +7163,25 @@
    ],
    "what": "1r.2 verse 2: metre search rerun on the current letters, allowing the dropped first short (kharm) that verse 1's own second half shows. Vowelled corpus forms per word slot, half-line break after word 3, 4 or 5: no line of real words scans as tawil and makes sense. A lexicon-free check shows the letter skeleton itself can scan, so the proposed words are what fail; by hand, ال[.]راري with a long final i cannot be placed in a tawil half-line before a three-sign word and ابن ثاير. The metre points at words 5-7.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "1r.2: letters-only metre test (firm letters, any vowelling, tawil with or without the dropped first short). Control: verse 1 passes; 398 of 537 real tawil lines from the verse corpus pass (182 of 217 with 38 letters or fewer).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test",
+    "contextual inference"
+   ],
+   "what": "1r.2 verse 2: the letters-only metre test finds no vowelling of the firm letters that scans as tawil; the line is one syllable short. Freeing one word at a time, the line can scan only if word 3 ([.]اد), word 4 (بالمطيه) or word 6 (ال[.]راري) is given up or gains a letter; words 1, 2, 5, 7 and 9 are accepted as they stand. On the image word 3 has exactly three signs and word 4 no missed sign at the line break; 6.8, a thin upright against 6.9, is the least certain sign. Not resolved.",
+   "result": "partial"
   }
  ],
  "outcome": {

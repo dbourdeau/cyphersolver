@@ -549,3 +549,27 @@ Metre search rerun on the current letters (2 Dec 2026, later; no reading):
   (after it four metrical positions remain before ابن, and word 7 has three signs). So if the line is tawil, word 6
   does not end in a long i, or the words around it are misread. The metre therefore points at words 5 to 7, the
   stretch with the least red ink left.
+
+## The metre used to locate the wrong words (2 Dec 2026)
+
+The metre used to locate the wrong words in verse 2 (2 Dec 2026, later; no reading):
+- Test (`solve_1r2/metre8.py`, engine in `metre4.py`, `metre5.py`): only the firm letters are kept, every vowelling
+  is allowed (no more syllables than letters), and the line must scan as tawil, full or with the first short dropped
+  in either half, with the half-line ending at a word end. Control (`metre9.py`): verse 1 passes; of 537 real tawil
+  lines from the verse corpus 398 pass (74%), of the 217 with 38 letters or fewer 182 pass (84%). So a "no" from the
+  test is strong evidence, not proof.
+- Result: no vowelling of verse 2's firm letters scans. The line is one syllable short.
+- Where (`metre10.py`): the line can scan if word 3, word 4 or word 6 alone is given up; giving up word 1, 2, 5, 7 or
+  9 alone does not help. The freed word then needs one syllable more than its letters can carry as now read:
+  word 3 three syllables (long-short-long) from three signs with an alif in the middle, which is impossible; word 4
+  six syllables, where بالم..ه can carry five; word 6 six, where ال.رار. can carry five. Adding one letter to word
+  3, 4 or 6 also lets the line scan; adding one to word 1, 2, 5 or 7 does not.
+- So the metre accepts words 1, 2, 5, 7 and 9 as they stand ([.]تي, شريف, تلي, the three-sign word, ثاير) and says
+  the fault is in one of [.]اد, بالمطيه, ال[.]راري: a sign missed or lost there, or a word boundary misplaced.
+  Number of letters in real tawil lines (`metre6.py`, 9,222 lines): verse 2's 37 signs are at the 3rd percentile and
+  its 31 letters other than alif at the 7th; verse 1 has 40 and 35. Short, but within the range.
+- Looked at on the master image, enlarged: word 3 has exactly three signs between its two dividers (zigzag, alif
+  sign, triangle), so no sign is missing there. Word 4 runs over the line break (5.8-5.12, then 6.1-6.2) with no sign
+  missed at either line end. Word 6: 6.8 is a bare thin upright close against the right side of the r sign 6.9, with
+  a faint red mark of its own; it is the least certain sign of the three words, and was read as one letter. Not
+  resolved. The proposal is unchanged; verse 2 stays not deciphered.
