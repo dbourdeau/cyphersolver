@@ -1001,6 +1001,15 @@
    ],
    "what": "Claims review of docs/gerlach1252.html by a separate reader (model session for the maintainers) after the #1047/#1143 integration; fixes applied by Claude (AI agent) for Daniel Bourdeau: fraction_read_unit 'words' (the chip showed a token share), old 90%/1,395 counts in the manifest blurb, findings line, keys.json and SOLVED_RANKING, Kohn-only signs that do occur in pp.20-178, the owed spot-check, credits for the PR #686 and #930 passes and the sign plate, the superseded pp.161-170 gap.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Spot-check of PR #1047 (blind pass pp.20-123, 161-178) against the Wellcome images, as promised on 30 Nov 2026 (decision by Daniel Bourdeau, 1 Dec 2026), by one AI reader (Claude, AI agent, for Daniel Bourdeau), labels read beside the image. Pages and lines drawn with random.Random(20261203) before any image was opened: p.178 (all 8 cipher lines), p.36 L03, L05, L12, L18, L21, p.25 L14, L15, L18, L23, L24. Images fetched once (scans 0183, 0039, 0028), md5 and sha256 equal to the frozen PACKET_INDEX values. 326 cipher signs: 325 agree (figure-4 forms included), 1 undecided (p.36 L12 last group, blind 'RH?' noted RH/TRI, looks like TRI here); word dividers agree on all 18 lines. Transcription only; entries stay decoded, not read; figures unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
