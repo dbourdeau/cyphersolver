@@ -319,6 +319,15 @@
       ],
       "what": "Blind whole-word plates by a person (Brice Dudout): each doubtful cipher group was shown whole on its line of the form, enlarged, with no plaintext, and he typed it. The rule was hashed before the pages were built (sha256 3b568e16d99310dbff16ffbd8784e9c3da5ffa01ccf0d7545e08caefb5e72481). Plate a (1915): 59 targets, controls 6/7; plate b (May 1916): 51 targets, controls 7/7. 1915: in 20 groups his reading gives the established reading, so brackets fall in 17 words (of, again, answer, thanks, off, trouble, and, going, Answer, Joy, going, am, eagerly, call, this, morning, send) and are fewer in 4 (intens[e], yest[er]day, thank[s], h[i]m); sure words in the 1915 telegrams go from 257 to 274 of 316. 11 words (sacrificed, write, cable, yourself: a departure at a position that was not in doubt; Korea, could throw, devoted, have, once, done, tell: the other reader's variant chosen) are kept as they are while a letter-by-letter plate is prepared. Whole groups, not a sign sample: no sign_check record. Images not committed.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Blind letter-by-letter shape plate by a person (Brice Dudout), rosamonde-lettres-0212. Each question showed one sign on its line and then isolated, with same-hand letter shapes from sure groups as options and no plaintext. The rule was hashed before any answer (sha256 7f8d94121bbd44daba7aa2d8613d911e0970115328c8baa1445ba8a7c5618d59). 12 targets on the 11 words held back after the whole-word plates, plus husba[nd]; controls 3/3. Sure: sacrificed, cable, Korea, have, once, devoted, tell. Probable: throw ('I could throw', h not l), done (a not o), yourself (v not o); write, which was not on the plate, also stays probable. husba[nd] stays supplied (e not c). Over the 22 telegrams the reading has 355 sure words, 4 probable, 108 supplied and 10 unread; the share read as sense is unchanged (97.9%). 12 target signs, but every target is one word, under the 8 signs per target a sign_check needs: NOTES.md and this step only. Images not committed.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -440,7 +449,7 @@
           "grade": "A",
           "by": "Claude Opus 5.5 (PR review on merge)",
           "date": "2026-10-27",
-          "note": "11 English telegrams (17 Feb-11 Mar 1915, Sun to Ching-ling), all read as sentences; bracketed letters are few cursive corrections; unread only the '…' in 25 Feb and the middle passage of 9 Mar. 2 Dec 2026: blind whole-word plate by Brice Dudout (rosamonde-mots-0212a, hidden controls 6/7, rule hashed before the pages; the reader is the contributor, not independent): brackets fall in 17 words of 1915 and are fewer in 4; 11 words (sacrificed, write, Korea, 'could throw', and six May 1916 words) are under a letter-by-letter review and may change; see dudout/1915-0212/. Grade unchanged."
+          "note": "11 English telegrams (17 Feb-11 Mar 1915, Sun to Ching-ling), all read as sentences; bracketed letters are few cursive corrections; unread only the '…' in 25 Feb and the middle passage of 9 Mar. 2 Dec 2026: blind whole-word plate by Brice Dudout (rosamonde-mots-0212a, hidden controls 6/7, rule hashed before the pages; the reader is the contributor, not independent): brackets fall in 17 words of 1915 and are fewer in 4; 11 words then went to a blind letter-by-letter plate (rosamonde-lettres-0212, controls 3/3): in 1915 sacrificed and Korea are sure, while {throw} ('I could throw', h read, not l) and {write} are probable. See dudout/1915-0212/. Grade unchanged."
         }
       },
       {
@@ -458,7 +467,7 @@
           "grade": "A",
           "by": "Claude Opus 5.5 (PR review on merge)",
           "date": "2026-10-27",
-          "note": "4 English telegrams (12 and 15 Mar, 10 Jun, 7 Jul 1915), all read; one '…' in 7 Jul ('Lovesick … in torture'). 2 Dec 2026: blind whole-word plate by Brice Dudout (rosamonde-mots-0212a, hidden controls 6/7, rule hashed before the pages; the reader is the contributor, not independent): brackets fall in 17 words of 1915 and are fewer in 4; 11 words (sacrificed, write, Korea, 'could throw', and six May 1916 words) are under a letter-by-letter review and may change; see dudout/1915-0212/. Grade unchanged."
+          "note": "4 English telegrams (12 and 15 Mar, 10 Jun, 7 Jul 1915), all read; one '…' in 7 Jul ('Lovesick … in torture'). 2 Dec 2026: blind whole-word plate by Brice Dudout (rosamonde-mots-0212a, hidden controls 6/7, rule hashed before the pages; the reader is the contributor, not independent): brackets fall in 17 words of 1915 and are fewer in 4; 11 words then went to a blind letter-by-letter plate (rosamonde-lettres-0212, controls 3/3): in 1915 sacrificed and Korea are sure, while {throw} ('I could throw', h read, not l) and {write} are probable. See dudout/1915-0212/. Grade unchanged."
         }
       },
       {
@@ -469,7 +478,7 @@
           "texts/readings_dudout.md"
         ],
         "summary": "Between Shanghai and 'Rosamonde Tokio' after Sun's return to China, May 1916: his safe landing in the French concession, Canton, and repeated orders to leave the iron trunk in Mr Inuzuka's care. Brice Dudout's readings; no cipher transcription of these forms is in the repository.",
-        "note": "Decoded, not read (v3 check 23 Oct 2026): the seven 1916 readings (Brice Dudout's, texts/readings_dudout.md) score 0.31 on explicit holes, 0.25 plain, hole rate 0.48: 109 of 627 letters (17%) are bracketed, letters the forms give differently (n/v, i/r, y/h, g/p cursive and transmission confusions) and supplied from sense. That is far above the 3% look-alike limit, and nothing outside confirms them: the Japanese copies carry no translation, and no cipher transcription of these forms is in the repository (only Dudout's readings). The sense is plain English and not in doubt in most telegrams, but the letters rest on emendation. 27 Oct 2026: Brice Dudout sent the blind transcriptions of the seven forms, the decryption word by word and a table of every emendation against the key (dudout/, pull request #161), as Verification 3 asked; the emendations are systematic cursive pairs (n/v x23, i/r x18, r/i x7, y/h x6). Still 17% of letters supplied, over the 3% look-alike limit: kept decoded, not read: Daniel Bourdeau decided on 28 Oct 2026 that the documented pairs do not lift the 3% look-alike rule. 2 Dec 2026: blind whole-word plate rosamonde-mots-0212b by Brice Dudout (hidden controls 7/7): no word becomes sure, and most answers confirm the letters of the forms; cable, yourself, devoted, have, once, done and tell are under a letter-by-letter review (dudout/1915-0212/README.md). The state is unchanged.",
+        "note": "Decoded, not read (v3 check 23 Oct 2026): the seven 1916 readings (Brice Dudout's, texts/readings_dudout.md) score 0.31 on explicit holes, 0.25 plain, hole rate 0.48: 109 of 627 letters (17%) are bracketed, letters the forms give differently (n/v, i/r, y/h, g/p cursive and transmission confusions) and supplied from sense. That is far above the 3% look-alike limit, and nothing outside confirms them: the Japanese copies carry no translation, and no cipher transcription of these forms is in the repository (only Dudout's readings). The sense is plain English and not in doubt in most telegrams, but the letters rest on emendation. 27 Oct 2026: Brice Dudout sent the blind transcriptions of the seven forms, the decryption word by word and a table of every emendation against the key (dudout/, pull request #161), as Verification 3 asked; the emendations are systematic cursive pairs (n/v x23, i/r x18, r/i x7, y/h x6). Still 17% of letters supplied, over the 3% look-alike limit: kept decoded, not read: Daniel Bourdeau decided on 28 Oct 2026 that the documented pairs do not lift the 3% look-alike rule. 2 Dec 2026: blind whole-word plate rosamonde-mots-0212b by Brice Dudout (hidden controls 7/7): no word becomes sure, and most answers confirm the letters of the forms; Letter-by-letter plate rosamonde-lettres-0212 (controls 3/3): cable, devoted, have, once and tell are confirmed; {done} (a, not o) and {yourself} (v, not o) are probable; husba[nd] stays supplied (dudout/1915-0212/README.md). The state is unchanged.",
         "state": "decoded, not read",
         "transcription": "dudout/transcription.txt",
         "reading": "dudout/reading.md"

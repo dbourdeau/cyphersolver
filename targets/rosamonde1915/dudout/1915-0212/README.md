@@ -41,3 +41,22 @@ They go to a new blind letter-by-letter plate, which is being prepared, and they
 
 Plate b (May 1916) makes no word sure. Most of its answers confirm the letters of the form that the 1916 emendation
 table already records. The May 1916 telegrams stay decoded, not read.
+
+## Letter-by-letter plate rosamonde-lettres-0212 (2 Dec 2026): the 11 words settled
+
+Brice Dudout, blind, one sign per question: the sign framed on its line, then isolated and enlarged, with options that
+are letter shapes of the same hand taken from sure groups (no plaintext, no value shown). The rule was hashed before any
+answer: `lettres-0212/REGLE-SELECTION.md`, sha256 `7f8d94121bbd44daba7aa2d8613d911e0970115328c8baa1445ba8a7c5618d59`
+(`lettres-0212/REGLE-SELECTION-v2.sha256`; in French, verbatim). The plate had 12 targets and 3 hidden controls. **Controls: 3/3.** The scoring is
+`lettres-0212/DEPOUILLEMENT.md`, Brice's export is `lettres-0212/reponses-rosamonde-lettres-0212.json` (shape numbers
+only; the shape-to-letter key stays private), and the letters are in `lettres-0212/groups-lettres-0212.tsv`.
+
+- **Sure:** *sacrificed* (25 Feb 1915) and *cable* (11 May 1916), whose letters are confirmed; *Korea*, *have*, *once*,
+  *devoted*, *tell*, whose reference letter is confirmed.
+- **Probable:** *throw* in "I could throw" (25 Feb 1915: Brice chose h, not l), *done* (12 May 1916: a, not o) and
+  *yourself* (12 May 1916: v, not o). *write* (10 Jun 1915, one letter fewer on the whole-word plate) was not on this
+  plate and is marked probable as well.
+- *husba[nd]* (4 May 1916): Brice chose e, not c; the word stays supplied.
+
+The net effect on the established reading is zero. Over all 22 telegrams there are 355 sure words, 4 probable, 108 with a
+supplied letter and 10 unread, and the share read as sense is unchanged (97.9%).
