@@ -22,6 +22,7 @@ information only, sure + probable: 0.81, 0.88 and 0.85.
   `beck/README.md` (first paragraph, "confirmed that catalogue 2841 ends on 209r") and `beck/reading.md` (first paragraph, "the
   last transcribed line of the final leaf") repeat it from us; those are the contributor's files and are left as filed. Checked on
   the openapi.bnf.fr IIIF images at low resolution by the integration review of PR #1015 (AI agent, not a person).
+* catalogue 2841 corrected on 2 Dec 2026 to ff. 207r-209v, views 215-218 (title, shelfmark, folio_note; decision by Daniel Bourdeau, issue #1162); its recipient left as Bellièvre until the f. 210v address is seen.
 * ff. 207-209 are in **another hand** with different usage (+ = e there, = g on f. 158; small ʌ for both i and g; nomenclator
   signs at the head). Tomokiyo's table does not decode it as it stands; the cipher is the same (see "Second hand" below).
 
@@ -109,6 +110,35 @@ integration (AI agent for the maintainers, not a person):
 - Not checked: his ff. 207r and 208r sign by sign on the images (line counts only), the zip attachments on issue #999, the 158r
   photograph he hashes, and the Beauregard and Costantino sources raised in the issue.
 
+## f. 209v and the address on f. 210v (issue #1162, 2 Dec 2026) [contributor's report, not checked here]
+
+The GitHub account impossiblebearclaw, in https://github.com/dbourdeau/cyphersolver/issues/1162 (2 Dec 2026, 11:38 UTC), reports
+from the openapi.bnf.fr IIIF views 214-219 of fr. 15568:
+- **f. 209v** (view 218 left, nine cipher lines): a transcription in the contributor's own shape labels (N20, B_BAR, D_HORN ...,
+  not those of `f207-209/SIGN-MAP.tsv` or `beck/key.tsv`; no mapping and no key table given, only two SHA-256 values), the key
+  output ("usaduisecomecerteinementnousau / onsoledesirerpourcestreeson / eduistroppluseprposienedi / spasseulementleretenirenbonnea /
+  mitiepcausileconseruerensone / ssrequesiluenoitaseperdrecarte / lsepounoitpreualoirdesaruin / eilnous[DEL]enreuiendroittropplusgr /
+  anddommaigequenousnepouuonspreuoir"), a reading continuing f. 209r l. 25 "pl|us advisé, comme certainement nous avons à le desirer,
+  pour nous estre à mon advis trop plus à propos - ie ne dis pas seulement le retenir en bonne amitié, [?mais] ausi le conserver en
+  son estre - que s'il venoit à se perdre; car tel se pourroit prevaloir de sa ruine [qu']il nous en reviendroit trop plus grand
+  dommaige que nous ne pouvons prevoir", an English translation, and 13 = bonne, 20 = nous (four times on f. 209v).
+- **f. 210v** (view 219 left, the leaf conjugate with f. 209): an upside-down address, "A Monsieur. Monsieur de Villeroy Con[seill]er
+  du Roy en son Conseil d'Estat et premier Secrete[ire] de ses comandemens", with seal marks; so the recipient of 2841 would be
+  Nicolas de Neufville, seigneur de Villeroy, not Pomponne de Bellièvre.
+- A blind double transcription of ff. 207r-209v (136 lines, 3,996 tokens, 96.37% agreement between passes) and a test of a key
+  trained on ff. 207r-208v only, on ff. 209r-209v (log-prob -2.056 per 4-gram against -4.262 ± 0.258 for 200 shuffled keys, Z = 8.56),
+  described but not attached.
+No credit line is given in the issue.
+
+Seen in review (2 Dec 2026), not on the image: the key output makes French over most of its length, but the reading needs
+emendations: some are marked ("[?mais]" for the *p* of l. 5 "mitiepcausi", "ss[t]re" l. 6, "pou[rr]oit" l. 7, "[qu']il" l. 8),
+one is not (l. 2 "pourcestreeson|eduis" read "pour nous estre à mon advis", with *nous* inserted and *eson* read *à mon*). Not checked: the f. 209v transcription and the
+f. 210v address on the images (openapi.bnf.fr was not reached from the session), the values against Beck's and Dudout's keys (no
+mapping), the six-page transcription and the test (not attached). **Decision by Daniel Bourdeau, 2 Dec 2026:** the f. 209v reading
+is recorded as a contributor's report; nothing is added to the readings or counts. The folios of catalogue 2841 are corrected to
+ff. 207r-209v (views 215-218), which this target had already established (27 Nov 2026); the recipient stays Bellièvre in the target
+and the catalogue until the f. 210v address has been seen on the image by the project.
+
 ## Transcription doubts
 
 Listed at integration (27 Nov 2026) from the contributor's transcription headers and readings; the maintainers checked about 110 signs of view 167 and 250 of f. 207v on the image on 16 Nov, not these doubts one by one.
@@ -121,7 +151,7 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 
 - ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
 - ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
-- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; untranscribed, workable from the Gallica image with the present key
+- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162 (contributor's report, not checked here: section "f. 209v and the address on f. 210v"), in the contributor's own sign labels with no mapping to ours and no key table; a checked transcription with the present key is workable from the Gallica image
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
 - Codes 14, 15, 17 and signs C2, f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
