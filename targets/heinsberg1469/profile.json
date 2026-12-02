@@ -181,6 +181,12 @@
    "kind": "reading",
    "what": "Strict recount (strict_count.md): a word is sure only if both blind passes give it with the frozen key. Letter 1: 545 words (not 546: 'ver- / mutes' is one word), 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved; letter 2: 76 of 88 sure (86.4 %), 11 probable, 1 unresolved. Both read in part. Corrections: fol. 120v l. 2 [?musten] for 'wusten'; Russebruch as written on fol. 112v; sender numbered Johann III (Saarland numbering).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Integration of PR #777 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 2 Dec 2026: merge now, with the d/b words as a recorded gap). strict_count.md checked against the class and shares (473/545 = 0.868, 76/88 = 0.864, together 549/633 = 0.867, read in part; 545 words in letter 1, the seven-word heading line out of the reading); the 69 moved words not recounted one by one. The reviewer's two reading reviews of 18 Nov restated with the strict figures, grade A kept (lenient 533/545 and 85/88 given for comparison). The 69 words moved to probable re-blocked from needs-physical-access to not-attempted: a blind d/b shape plate from the contributor's photographs is the open route. Photographer credit (Elke Schwedmann, WGfF Bezirksgruppe Ruhr) waits for the contributor's confirmation that she agrees to be named on the site. Class unchanged (read in part).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -234,8 +240,8 @@
    },
    {
     "item": "69 words moved from sure to probable on the strict count (37 on the d/b choice alone)",
-    "blocker": "needs-physical-access",
-    "detail": "Each reads by sense; settling the d/b and single strokes needs a person reading the original or the photographs (strict_count.md)."
+    "blocker": "not-attempted",
+    "detail": "Each reads by sense and none is a hole. Not an outside blocker (decision by Daniel Bourdeau, 2 Dec 2026, integration of PR #777): the contributor holds the photographs, and the d/b question is one of telling two strokes apart (L against I); a blind shape plate from the private photographs, as on boissiran1726, ercole1544 and villeneuve1737maurepas, is the open route and can settle many of them (strict_count.md)."
    }
   ],
   "texts": [
@@ -258,9 +264,11 @@
     "note": "545 words, strict count: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved (lenient count 533 sure, 97.8 %; strict_count.md).",
     "reading_review": {
      "grade": "A",
-     "by": "integration review of PR #777 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-18",
-     "note": "Grade given by the reviewer, not by the author of the reading: stated in the review of pull request #777 and entered here verbatim at the reviewer's request. reading_120.md read as sentences against translation_120.md: coherent Middle High German over 48 lines (Krumel's loan, deferment of a month or six weeks, Electors' gulden, four per hundred, Godart von Flodrop, the Vogt of Roermond); holes are scattered single words ([?hinder], [?mant], [?inbrag], [?hant], [?halten], [?Flodrop], r18 and r35), none clustered. A decoder written by the reviewer from heldout/KEY_frozen.tsv reproduces decryption_120_passA/B.txt in full. Transcription not checked against images (private photographs). 535 of 546 cipher words read (0.980). A model's reading: no person has checked it."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-02",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 535/546 predate the strict recount). reading_120.md read again as sentences against translation_120.md: coherent 15th-century German over the letter (Krumel's loan, deferment of a month or six weeks, Electors' gulden, four per hundred, Godart von Flodrop, the Vogt of Roermond); holes are scattered single words, none clustered. Grade A kept: the change is in the count, not in the coherence. Strict count (strict_count.md: a word stays sure only if both blind passes give it under heldout/KEY_frozen.tsv): 473 of 545 words sure (0.868), 67 probable, 2 restored, 3 unresolved; lenient count for comparison 533/545 (0.978). Read in part. The 60 words moved to probable were not recounted one by one here. A decoder written by the reviewer from heldout/KEY_frozen.tsv reproduced decryption_120_passA/B.txt on 18 Nov. Transcription not checked against the images (private photographs). A model's reading: no person has checked it."
     },
     "read_share": 0.868
    },
@@ -283,9 +291,11 @@
     "note": "88 words, strict count: 76 sure (86.4 %), 11 probable, 0 restored, 1 unresolved (lenient count 85 sure, 96.6 %; strict_count.md).",
     "reading_review": {
      "grade": "A",
-     "by": "integration review of PR #777 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-18",
-     "note": "As above for reading_121.md and translation_121.md: ten lines, one connected instruction (Aachen on Friday evening or Saturday morning with Hucking, the money and the letters; Krumel to come; keep Heinsberg safe); holes [?rentmeister], [?einch], dame. Own decoder reproduces decryption_121_passA/B.txt; the held-out measure reproduces (0.580 / 0.548, controls at most 0.075). 85 of 88 cipher words read (0.966). A model's reading: no person has checked it."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-02",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 85/88 predate the strict recount). reading_121.md read again as sentences against translation_121.md: one connected instruction (Aachen on Friday evening or Saturday morning with Hucking, the money and the letters; Krumel to come; keep Heinsberg safe). Grade A kept. Strict count (strict_count.md): 76 of 88 words sure (0.864), 11 probable, 1 unresolved; lenient count for comparison 85/88 (0.966). Read in part. The reviewer's own decoder reproduced decryption_121_passA/B.txt and the held-out measure (0.580 / 0.548, controls at most 0.075) on 18 Nov. Transcription not checked against the images (private photographs). A model's reading: no person has checked it."
     },
     "read_share": 0.864
    }
