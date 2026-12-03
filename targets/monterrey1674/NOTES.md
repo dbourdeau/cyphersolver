@@ -44,7 +44,7 @@ The images relied on are pages 194-199, 253-254, 257-258, 275-278 (training and 
 
 ## Method
 
-1. **Upstream check.** Lead 2253 was found by Brice Dudout (4 Nov 2026; issue #254) and vetted upstream on 6 Nov (`research/vetting_2026-11/leads_2253_2254.md`, verdict open). [Corrected at the integration, 3 Dec 2026: "open" was the provisional verdict of that file. On main the lead's vetting verdict is `partly_read`, closed with the note that by the one-key rule the rest should go back as four leads, one per system; the three systems other than this one are re-issued as leads 3980-3982.] On 2 Dec (17:54 EST) and again before packaging (about 21:40 EST): no target folder, claim or pull request on lead 2253, Mss/2408, Monterrey 1674 or Villahermosa; nothing on it in issue #542.
+1. **Upstream check.** Lead 2253 was found by Brice Dudout (4 Nov 2026; issue #254) and vetted upstream on 6 Nov (`research/vetting_2026-11/leads_2253_2254.md`, verdict open). [Corrected at the integration, 3 Dec 2026: "open" was the provisional verdict of that file. On main the lead's vetting verdict is `partly_read`, closed with the note that by the one-key rule the rest should go back as four leads, one per system; the three systems other than this one are re-issued as leads 3981-3983.] On 2 Dec (17:54 EST) and again before packaging (about 21:40 EST): no target folder, claim or pull request on lead 2253, Mss/2408, Monterrey 1674 or Villahermosa; nothing on it in issue #542.
 2. **Transcription.** Cipher groups transcribed by blind AI readers under one set of conventions and a sign chart of shapes only (`verification/SIGN_CHART.md`). 30 Mar: two readers on each of the two cipher copies, settled position by position (`verification/consensus2.py` -> `transcription/0330_cipher_settled.tsv`). The Duke's decipherment: two readers, settled by the lead agent; letters hidden in the gutter are supplied in braces (`transcription/0330_decipherment_cipherparts.txt`).
 3. **Key v1** (153 codes, 13 nulls; `verification/key_v1.tsv`): monotone EM alignment of the settled 30 Mar cipher to the decipherment (`scripts/em_align.py`, about 15 hand anchors); each code's value is its majority segment.
 4. **Held-out test H1** (2 Dec): key v1 frozen and stamped by FreeTSA (RFC 3161) at 23:47:30 UTC before any held-out text was read; scored once with upstream `tools/holdout/measure.py` on the 8 Apr letter.
@@ -136,7 +136,7 @@ Claude (AI agent) for Daniel Bourdeau:
   whether he plans to align the translated letters and re-decode.
 - **Lead 2253** stays closed (`partly_read`), its note amended through `docs/_check_catalogue.py --close`; the other
   three systems are re-issued as leads through `research/issue_leads_2026-12-03_lead2253_split/candidates.json` and
-  `merge.py`: 3980 Constable of Castile (Madrid 1673-75), 3981 Monterrey (Madrid/Aranjuez 1675), 3982 Borja (Madrid
+  `merge.py`: 3981 Constable of Castile (Madrid 1673-75), 3982 Monterrey (Madrid/Aranjuez 1675), 3983 Borja (Madrid
   1673/1679).
 
 ## Transcription doubts
