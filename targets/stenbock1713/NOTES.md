@@ -87,3 +87,15 @@ Riksarkivet IIIF, transcribe Lit. F and one glossed letter, and compare with Dud
    005/52; (b) find Malmström 1901 (LIBRIS; possibly on runeberg or archive.org) and read its source notes for cipher
    letters and Danish decipherments; (c) search Rigsarkivet Daisy for Erlund and for the 1714-17 Stenbock
    interceptions (Gehejmearkivet / Tyske Kancelli).
+
+## Brice Dudout, 15 Nov 2026 (revised 3 Dec 2026): Lit. L verified, petition to Charles XII decoded, not read
+
+See `dudout/README.md`. Erlund's key (Lit. F) transcribed and checked on Lit. L (62/63 clear signs agree with his period
+decipherment: verification, not a new reading; files in `dudout/evidence/litL/`). Stenbock's petition to Charles XII
+([1 May] 1714, Erlund pp. 697-707), in a different one-part code that Erlund glossed only in part, rebuilt: decoded, not read.
+Sure first: 720 of 1,192 groups (60.4%) in v2 of 3 Dec 2026 (714, 59.9%, in the C04 reading of 15 Nov). Sure + probable:
+1,087 of 1,192 (91.2%), 943 of 1,014 outside the held-out page (93.0%); most of the gain is probable and rests on an
+independent reading by Fable (Anthropic API), not checked by a person (`dudout/petition_reading_v2.md`). The files behind
+the held-out p. 705 test, the Malmström crib and the Lit. L check are in `dudout/evidence/`. Malmström (1901) quotes about
+12% of the petition from the Danish copy; a complete Danish decipherment probably exists in Copenhagen, not seen. Write-up:
+https://bdudout.github.io/europe-chiffree/en/copenhague-1714.html
