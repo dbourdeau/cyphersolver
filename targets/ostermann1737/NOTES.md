@@ -1,6 +1,6 @@
 # ostermann1737: A. I. Ostermann in the Empress's name to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (O.S.), GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247)
 
-Status: in progress. Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, 144 of 152 words read as sense (0.947) since 1 Dec 2026 (140 of 152, 0.921, before four о-for-е slips were corrected as transcription errors on Daniel Bourdeau's decision, issue #1061), with the other one-letter slips counted as holes, so the target is filed read in part. The page, ledgers, DECODE queue and catalogue edit are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done; the page and ledgers wait for the write-up).
+Status: in progress (write-up owed; the class is **read** since the maintainer review of 3 Dec 2026). Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, **148 of 152 words read as sense (0.974)** on the declared second pass of 4 Dec 2026 (PR #1221, archive PNG), accepted as the figure of record at review on 3 Dec 2026 (see "Maintainer review of the second pass" at the end); before it 144 of 152 (0.947) from 1 Dec 2026, and 140 of 152 (0.921) before four о-for-е slips were corrected as transcription errors on Daniel Bourdeau's decision (issue #1061). The page, ledgers and write-up are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done).
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic): Claude Fable 5.2 the solver session, Claude Opus 5.5 the strict judge and the assembly of this folder.
 
@@ -160,18 +160,22 @@ Checked by a model session for the project (an AI agent, not a person) on the pu
 
 ## Remaining gaps
 
-- Better image - blocker: needs-physical-access; only a 713x1020 re-encoded thumbnail was read; the Commons original (HTTP 429) and the archive's PNG (unreachable) were not obtained. A full image from GAAO would settle the doubtful sign pairs and the slips.
-- The о/е slips, 2 of the 10 (подтворждаютца l.2, порсицкимъ l.3) - blocker: illegible; S03 (three minims, о) and S04 (two minims, е) are hard to tell apart at this resolution; a blind human check (28 Nov 2026) saw е at both, the project's check (24 Nov 2026) a clear three-minim sign at both, on the same 714 x 1021 image; not emended (decision by Daniel Bourdeau, 1 Dec 2026). The other four о/е places (случае, имеешъ twice, персицкои) were corrected as transcription errors on 1 Dec 2026.
-- The other 4 slips (которыхъъ, сосланось, разведыъа, констянтинополя) - blocker: illegible; one sign each to be re-read on a better image.
-- Flourishes and marks at line ends: above the line at the ends of lines 8 ({sup. flourish}) and 15 ({sup. y}), and the flourish after line 10 - blocker: illegible; transcribed as marks, not decoded; the sense wants писа[л] and разведыва[ть] (the line 15 mark may be S08 = т written above the line).
-- One illegible sign in line 16 (происходи[...]ъ, т by sense) - blocker: illegible; a blot on the thumbnail.
-- The text continues on an unimaged leaf after line 20 - blocker: needs-physical-access; only l. 21 is on Commons.
+As of the second pass accepted on 3 Dec 2026 (figure of record 148 of 152 words):
+
+- The о/е signs of подтворждаютца (l.2) and порсицкимъ (l.3) - blocker: illegible; not settled on the archive's 798 x 1200 PNG either (second pass); the blind human check (28 Nov 2026) saw е, the project's check (24 Nov 2026) a three-minim sign; held as holes. A full-resolution scan from GAAO would settle them (needs-physical-access).
+- сосланось (l.13, н for л) and констянтинополя (l.17, я for а) - the clerk's slips, clear on the PNG; held as holes, nothing to settle.
+- The text continues on an unimaged leaf after line 20 - blocker: needs-physical-access; only l. 21 is imaged.
 - Weak key values: S29 ф and S32 щ (one training use each), S28 от (two uses, set by hand) - blocker: too-short.
 - Prior-art gaps: the exhibition caption (Prizmic's paper quotes the archive's 2017 exhibition describing d. 11 as "Шифрованное письмо с расшифровкой", a cipher letter with its decipherment: a contemporary decipherment is reported in the file, not seen by Prizmic or by us), Soboleva at page level, AVPRI f. 77, the 1739 rescripts with "дешифрант" in SPbII RAN f. 178 op. 3 - blocker: needs-physical-access (unreachable from the sandbox, in print or not online).
+- No person has checked the five second-pass sign calls against the image - not a blocker; the image is public (Wayback copy of the archive PNG), a blind human check would be welcome.
+
+Settled by the second pass (3 Dec 2026 review): которыхъ (l.5, one S16), писал (l.8, raised S17), разведыват (l.15, S18 and raised S08), происходитъ (l.16, the blot an inked S08); the better-image gap (the archive's PNG was obtained through its Wayback copy).
 
 Not a gap in the text, but open: the repository's statistical validation (`docs/_validate.py`) has not run, because `lang/` has no Russian model; a corpus and model would have to be added there.
 
 ## Transcription doubts
+
+Second pass (4 Dec 2026, archive PNG; `second_pass_2026-12-04/SECOND_PASS_OBS.md`), accepted 3 Dec 2026: S16? (l.5) - read: deleted, one S16; checked: image, decode. [...] (l.16) - read: S08 т; checked: image, decode. {sup. flourish} (l.8) - read: S17 л; checked: image, decode. {sup. y} (l.15) - read: S08 т; checked: image, decode, transcription (Prizmic's reading has разведывать). S16 (l.15 g5 s8) - read: S18 в; checked: image, decode, transcription (Prizmic). S03 (l.2, l.3) - unsettled on the PNG; holes. S08?/S09? (l.8 end) - a closed full-height 8, S09. The lines below are the first pass's list.
 
 Doubts were not settled against the image after the decode: by the freeze rule no sign was changed. Each is listed with what the frozen key gives. None was checked on the image after the decode, and there is no second transcription.
 
@@ -192,7 +196,7 @@ Doubts were not settled against the image after the decode: by the freeze rule n
 - [x] known-keys: no Russian Collegium key of 1737 is held in this repository or was found online (catalogue vetting key_check); none to compare
 - [x] print: web searches in Russian and English, before and after the decode; Soboleva and AVPRI not reachable from here
 - [x] key-rebuild: every sign valued; weak values listed above
-- [ ] retry: a second, independent transcription from a better image is the next step (it would settle the о/е slips, the other slips and the line-end marks); not done under the freeze rule and for want of the image
+- [x] retry: a declared, not blind, second pass on the archive's PNG (4 Dec 2026, PR #1221) settled four words (the extra ъ, the two line-end marks, the blot); the l.2 and l.3 о/е signs stay unsettled on that image (needs a full-resolution scan)
 
 ## Files
 
@@ -272,7 +276,7 @@ Applied by Claude (AI agent) for Daniel Bourdeau:
   констянтинополя) and 3 words with a supplied letter. Still under the 95% bar: **read in part**, no class change.
   The strict judge by letters would be 764/770 if re-scored with the four signs; it is not re-run.
 
-## Second pass on the archive's PNG (4 Dec 2026; declared second pass, not the figure of record)
+## Second pass on the archive's PNG (4 Dec 2026; declared second pass, accepted as the figure of record on 3 Dec 2026)
 
 Made by Claude Opus 5.5 (AI agent) for Malcolm McBratney; not checked by a person. Folder `second_pass_2026-12-04/`.
 The first pass (`TRANSCRIPTION.tsv`, `KEY.tsv`, `DECODE.txt`, the judge) and the 1 Dec 2026 layer are not edited. The
@@ -303,3 +307,25 @@ figure of record stays **144 of 152 (0.947)** unless the maintainers accept this
   If only the two line-end marks named in the gaps are taken (писал, разведыват): 146/152 = 0.961; писал alone: 145/152 = 0.954.
 - Remaining holes: 4 words (l.2, l.3: illegible at this resolution; l.13, l.17: the clerk's slips, clear on the page).
   The continuation leaf and the archive's reported contemporary decipherment are still needs-physical-access.
+
+## Maintainer review of the second pass (3 Dec 2026, review round 5)
+
+By Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); not a person.
+
+- **Accepted as the figure of record: 148 of 152 words (0.974), class read.** Each of the five changes is a re-read of a
+  sign on a better image (lossless archive PNG instead of a re-encoded thumbnail), with its shape compared against sure
+  signs of the same label on the leaf (`SECOND_PASS_OBS.md`); none adds a key value, none supplies a letter, and the
+  layer was frozen before the decode. Under README Conventions a misreading here is corrected in the transcription and
+  needs no rule ("One-digit slips", 14 Nov 2026), and doubts are settled against the image and the decode ("Doubtful
+  signs are checked", 20 Nov 2026). Two of the calls had support before this pass: the project's own check of PR #935
+  read the line 8 and line 15 marks as S17 and S08 and named reading them as signs the next step, and Prizmic's
+  independent reading has разведывать at l.15. The pass left unchanged the two places the image does not settle and the
+  two the image shows to be the clerk's slips.
+- Robustness: the bar is 145 words; any one of the four word changes reaches it (the l.5 deletion alone, of a sign the
+  first pass already marked doubtful, gives 145/152).
+- Re-run here: `decode_secondpass.py` reproduces `DECODE_secondpass.txt` byte for byte; the freeze md5s match the two
+  frozen files; `v10_relabel.measure_text` on `reading_secondpass.md` gives words 152, doubtful 4, share 0.974.
+- Not checked here: the image itself (web.archive.org refused from this sandbox), so the five shape calls rest on the
+  contributor's AI reader; the pass is not blind and no person has checked it.
+- `reading.md`, `DECODE.txt` and the first-pass files stay as they are; `profile.json` now points the text entry at the
+  second-pass decode and reading.
