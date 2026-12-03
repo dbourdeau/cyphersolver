@@ -1,6 +1,6 @@
 # 0629: Monterrey to Villahermosa, 29 June 1674 (folio 188, image 192R)
 
-Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0629.txt` (key v2 decode of blind readers bare_R1 and bare_R4); aligned codes in `reading/W1/0629_aligned.tsv`. No image opened. Key v2 is untested; nothing here was checked against a period decipherment.
+Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0629.txt` (key v2 decode of blind readers bare_R1 and bare_R4); aligned codes in `reading/W1/0629_aligned.tsv`. No image opened. Key v2 was untested when this was written (it passed held-out test H2 on the 27 Sep letter, 3 Dec 2026 UTC; note added at the integration of PR #1199); nothing here was checked against a period decipherment.
 
 | groups | decoded strictly | nulls | not in key | disputed | illegible | strict words (mine) | words with a departure (mine) | unread stretches (mine) |
 |---|---|---|---|---|---|---|---|---|

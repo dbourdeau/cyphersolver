@@ -1,6 +1,6 @@
 # 0916_f176: Monterrey to Villahermosa, Brussels 16 September 1674 (folio 176r faded and 177r fresh-ink copy; images 180R and 181R)
 
-Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0916_f176.txt`. First reader = bare_R4 on the fresh-ink copy (177r, file `bare_R4/0916_181R.tsv`); second reader = bare_R1 on the faded 176r (`bare_R1/0916_180R.tsv`). So the two "readers" here are two readers of two copies, and some disagreements may be real differences between the copies. Aligned codes in `reading/W1/0916_f176_aligned.tsv`. No image opened. Key v2 is untested.
+Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0916_f176.txt`. First reader = bare_R4 on the fresh-ink copy (177r, file `bare_R4/0916_181R.tsv`); second reader = bare_R1 on the faded 176r (`bare_R1/0916_180R.tsv`). So the two "readers" here are two readers of two copies, and some disagreements may be real differences between the copies. Aligned codes in `reading/W1/0916_f176_aligned.tsv`. No image opened. Key v2 was untested when this was written (it passed held-out test H2 on the 27 Sep letter, 3 Dec 2026 UTC; note added at the integration of PR #1199).
 
 | groups | decoded strictly | nulls | not in key | disputed | illegible | strict words (mine) | words with a departure (mine) | unread stretches (mine) |
 |---|---|---|---|---|---|---|---|---|

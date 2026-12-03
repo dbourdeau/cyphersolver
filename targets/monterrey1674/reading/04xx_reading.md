@@ -1,6 +1,6 @@
 # 04xx: Monterrey to Villahermosa, Brussels, April 1674 (folio 336v-337, images 340R, 341L), probably 27 April
 
-Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/04xx.txt` (key v2 decode of blind readers bare_R2 `0427_340R.tsv` and bare_R5 `04xx_340R.tsv`); aligned codes in `reading/W1/04xx_aligned.tsv`. No image opened. Key v2 is untested. Dating: the clear text answers letters of the 24th and 26th "del corriente" and reports that the French king marched on the 19th to the County of Burgundy; the cipher speaks of the imperial army being on this side of the Rhine on "the first day of May" in the future tense; so late April fits.
+Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/04xx.txt` (key v2 decode of blind readers bare_R2 `0427_340R.tsv` and bare_R5 `04xx_340R.tsv`); aligned codes in `reading/W1/04xx_aligned.tsv`. No image opened. Key v2 was untested when this was written (it passed held-out test H2 on the 27 Sep letter, 3 Dec 2026 UTC; note added at the integration of PR #1199). Dating: the clear text answers letters of the 24th and 26th "del corriente" and reports that the French king marched on the 19th to the County of Burgundy; the cipher speaks of the imperial army being on this side of the Rhine on "the first day of May" in the future tense; so late April fits.
 
 | groups | decoded strictly | nulls | not in key | disputed | illegible | strict words (mine) | words with a departure (mine) | unread stretches (mine) |
 |---|---|---|---|---|---|---|---|---|

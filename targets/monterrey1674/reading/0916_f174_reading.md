@@ -1,6 +1,6 @@
 # 0916_f174: Monterrey to Villahermosa, folio 174r-v (images 178R, 179L), probably Brussels 16 September 1674
 
-Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0916_f174.txt` (key v2 decode of blind readers bare_R1 and bare_R4 on `0916_178R.tsv`); aligned codes in `reading/W1/0916_f174_aligned.tsv`. No image opened. Key v2 is untested. The date: the letter has no date line on 174r-v; the clear text says Villahermosa wrote "yesterday" that the enemy had arrived before Oudenaarde (Audenarda), which fits mid-September 1674. Many groups at the right edge of 179L are lost in the gutter (bare_R1 notes), so many lines end with an unread group.
+Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0916_f174.txt` (key v2 decode of blind readers bare_R1 and bare_R4 on `0916_178R.tsv`); aligned codes in `reading/W1/0916_f174_aligned.tsv`. No image opened. Key v2 was untested when this was written (it passed held-out test H2 on the 27 Sep letter, 3 Dec 2026 UTC; note added at the integration of PR #1199). The date: the letter has no date line on 174r-v; the clear text says Villahermosa wrote "yesterday" that the enemy had arrived before Oudenaarde (Audenarda), which fits mid-September 1674. Many groups at the right edge of 179L are lost in the gutter (bare_R1 notes), so many lines end with an unread group.
 
 | groups | decoded strictly | nulls | not in key | disputed | illegible | strict words (mine) | words with a departure (mine) | unread stretches (mine) |
 |---|---|---|---|---|---|---|---|---|
