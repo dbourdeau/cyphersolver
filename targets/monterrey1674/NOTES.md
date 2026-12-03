@@ -114,7 +114,6 @@ Spring and summer 1674: troop moves between Ypres, Nieuwpoort, Dixmude, Bruges, 
 - 16 Sep, f. 176r: the faded copy - blocker: illegible; 29 of its groups are doubtful; the fresh copy f. 177r carries the text
 - the period decipherment of 23 Sep (made "on the 25th", note on f. 261v) - blocker: not-attempted; it is not on images 264-274 (ff. 260-271; images 268-274 hold a long French text and blank leaves), and the rest of the volume has not been paged for it
 - the translation of f. 174 that the Inventario mentions - blocker: not-attempted; it is not on images 176-182 (image 176 R is a copy of a letter of the Marquis of Grana, 20 Sep 1674; image 182 left carries only show-through), and the rest of the volume has not been paged for it
-- English translations of the four letters newly aligned (7 Sep, 6 Sep, both 2 Apr letters) - blocker: not-attempted; their Spanish rests on the translations of the time, in `transcription/raw/` and `verification/reference_source_v3.txt`
 
 ## Escalation
 
@@ -152,6 +151,24 @@ Claude (AI agent) for Daniel Bourdeau:
   three systems are re-issued as leads through `research/issue_leads_2026-12-03_lead2253_split/candidates.json` and
   `merge.py`: 3981 Constable of Castile (Madrid 1673-75), 3982 Monterrey (Madrid/Aranjuez 1675), 3983 Borja (Madrid
   1673/1679).
+
+
+## Maintainer review, round 5 (3 Dec 2026, PR #1219)
+Integrated from PR #1219 (Andrew Beling) by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5):
+
+- **The follow-up asked for on #1199 is delivered.** The translated letters of 2 Apr (both), 6 Sep and 7 Sep are
+  aligned and key v3 (270 codes) is built from seven letters; held-out H3 passed (0.9041 against a best control of
+  0.3342; `tools/holdout/check.py`: valid, three results). The eight bare letters are re-read with key v3: 906 of
+  1,286 words strictly (0.705), recomputed with `scripts/count.py`. Print: a further short search found no edition.
+- **English translations** of the four newly aligned letters were written in review (`translation/0907.md`,
+  `0906.md`, `0402a.md`, `0402b.md`), from the Spanish of the time as transcribed; that gap is closed.
+- **Reading reviews**, by Claude (AI agent) for Daniel Bourdeau: **A** for the four new letters with a text of the time;
+  **B** for the eight bare letters re-read with key v3 (coherent in context, every departure marked, strict shares
+  0.53-0.80). Key v3 gives a few values these letters reject (97 = que, ~47 = que), emended back and marked. An unread
+  stretch counts as one hole word, so where it covers more than one word the strict share is slightly high.
+- **Write-up still held** (Status: in progress): the 1 Sep (?) cipher has not been read as a bare letter, and the rest
+  of the volume has not been paged for the 23 Sep decipherment and the f. 174 translation. Neither has an outside
+  blocker, so "read in part" is not yet a stopping point.
 
 ## Transcription doubts
 
