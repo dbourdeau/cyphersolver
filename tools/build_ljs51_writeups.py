@@ -48,13 +48,38 @@ JOINED = {
 # Catalogue 3939 and 3940 were taken out when they were read.
 EXTERNAL = {
     "12v.8": "The manuscript gives no plaintext: the solver “solved it and wrote nothing on it”. The project found the clear text "
-             "outside the volume: the first verse of a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853), "
+             "outside the volume: the first verse of a two-verse epigram attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/854–5), "
              "whose second verse is cipher 12v.11. A pattern search of a corpus of classical Arabic verse found that second verse; "
              "the line before it has the word lengths of this cipher’s nine groups. One key fits 40 of the 41 signs.",
     "12v.11": "The manuscript gives no plaintext. The project found the clear text outside the volume, the second verse of the "
-              "epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
+              "epigram attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
               "corpus. One key fits all 34 signs (one sign serves for both ت and ث); the cipher stops before the closing repeat of the name Yaḥyā ibn Aktham.",
 }
+# Extra rows of the At a glance box, per cipher: (row label, text)
+GLANCE = {
+    "30v.7": [("What it says", "A short, bawdy piece of rhymed prose about an old shaykh from Najd."),
+              ("Still open", "One sign may be a second sign for د or just a loose form of it. No person has checked the reading."),
+              ("Credit", "Brice Dudout saw from the catchword that the cipher ran on to a lost or displaced leaf.")],
+    "3v.12+49r.1": [("What it says", "Two verses about doves cooing in a tree."),
+                    ("Still open", "Six signs rest on the verse alone. How f. 3 came just before f. 49 is not explained. No person has checked the match.")],
+    "12v.8": [("What it says", "The first verse of an epigram: she asks the poet to humble himself for her glory."),
+              ("Still open", "One sign stands for two letters. The verse has not been checked against a printed edition."),
+              ("Credit", "Brice Dudout reviewed the page and checked the disputed signs blind.")],
+    "12v.11": [("What it says", "The second verse: she tells the poet to ask Yaḥyā ibn Aktham for a favour. He answers: ask his Lord."),
+               ("Still open", "The last words of the translation need an Arabist. The verse has not been checked against a printed edition."),
+               ("Credit", "Brice Dudout reviewed the page. His own solver had found five of the nine words before this result.")],
+    "1r.2": [("What it says", "Verse 1: at the gate of the Commander of the Faithful there is a lion."),
+             ("Still open", "All of verse 2, and one word of verse 1 (“fury”)."),
+             ("Credit", "Brice Dudout reviewed the page. His corrections are in the text.")],
+}
+# people credited on one cipher's page (contributors.json ids, _credits.py roles)
+CREDITED = {
+    "30v.7": [{"who": "dudout", "role": "pointer"}],
+    "12v.8": [{"who": "dudout", "role": "verification"}],
+    "12v.11": [{"who": "dudout", "role": "verification"}],
+    "1r.2": [{"who": "dudout", "role": "verification"}],
+}
+CONTEMPORARY = {"who": "contemporary", "role": "key or decipherment used"}
 DATE = "29 Nov 2026"
 MANUSCRIPT_DATE = "text c. 1330–1361; copy 15th c."
 WRITINGS = DOCS / "ljs51-cipher-images"
@@ -522,18 +547,21 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <body id="top" class="nojs">
 <!-- site:nav -->
 <section class="hero">
-<p class="kicker">Penn LJS 51 · Cipher {escape(identifier)}</p>
+<p class="kicker">Penn LJS 51 · cipher {escape(identifier)} · invented alphabet for Arabic · about 1330–1361</p>
 <h1>{label}</h1>
 <p class="sub">{escape(entry['blurb'])}</p>
+<p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">{entry['stt']}{measure}</span></p>
 <dl>
 {correspondent_rows(exchange)}
+<dt>The document</dt><dd>One cipher in a Mamluk book of ciphers and their answers. The texts date from about 1330–1361; this copy is from the 15th century.</dd>
 <dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 51. {escape(location)}</dd>
+<dt>The cipher</dt><dd>{f"{signs[1]} signs. " if signs else ""}Invented signs stand for Arabic letters.</dd>
 <dt>How the text was obtained</dt><dd>{escape(entry['blurb'])}</dd>
-</dl>
+{"".join(f"<dt>{n}</dt><dd>{escape(v)}</dd>" + chr(10) for n, v in GLANCE.get(identifier, ()))}</dl>
 </div>
 <p><a href="ljs51corpus.html#individual-ciphers">{escape(CASEBOOK_TITLE)} and cipher index</a></p>
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
@@ -554,6 +582,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <li><a href="{RAW}texts/{afile}#{selector}">Arabic transcription and textual evidence</a></li>
 {key_link}
 </ul>
+<p class="muted">Transcriptions, keys and notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ljs51corpus">targets/ljs51corpus</a>.</p>
 </main>
 <!-- site:footer -->
 <script src="site.js" defer></script>
@@ -628,6 +657,9 @@ def main():
                      blurb=description, rights="Manuscript images: University of Pennsylvania Libraries, LJS 51, via OPenn")
         data.append(entry)
         figures = manuscript_crops(slug, location, args.images)
+        first = re.search(r'data-credit="([^"]+)".*?<img src="([^"]+)".*?<figcaption>(.*?)</figcaption>', figures, re.S)
+        entry["lead"] = [first[2], first[3].rstrip("."), first[1]]
+        entry["page_credits"] = CREDITED.get(identifier, []) + ([CONTEMPORARY] if method == methods.DECIPH else [])
         (DOCS / f"{slug}.html").write_text(render(entry, identifier, cipher, arabic, cfile, afile, images,
                                                  figures, translation.get(identifier), location,
                                                  correspondents.get(identifier)),

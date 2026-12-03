@@ -77,9 +77,9 @@ Totals: 40 chains; 39 with a plaintext translated (1r.2 has none). Translation c
 
 **Note:** genre and theme unknown; the lower half of f. 1r (l.10-13 and a heading beginning باب) is faint and not read.
 
-**Technique note (line below the block):** ثم الالف واحدا لعدم اللامة [?] المذكر في ال[?] - "then the alif [written]
-as one [sign], because of the absence of the lāma [?] mentioned in the [...]". المذكر is more likely "mentioned"
-(al-madhkūr) than "masculine"; لامة may stand for lām-alif (the record's own suggestion). The rest of the line is not read.
+**Technique note (end of l.7 and l.8):** وجعل اللام الف [..] واحدا لعدم المامه بالمترجم فحلل[ت..] - "and he made the lam-alif
+one [sign] for lack of acquaintance with ciphers, and I solved [it]" (2 Dec 2026; لعدم as Brice Dudout read it; the
+start of l.8 is worn).
 
 ---
 
@@ -723,16 +723,16 @@ verse in a different pen, to make it harder, and he said: he will solve it. And 
 
 **Translation:**
 
-> She says: "Ask Yaḥyā ibn Aktham for a favour." I said: "Ask him yourself, O lord [of Yaḥyā ibn Aktham]."
+> She says: "Ask Yaḥyā ibn Aktham for a favour." I said: "Ask Him, the Lord [of Yaḥyā ibn Aktham]."
 
 **Metre:** ṭawīl (scanned here).
 
-**Note:** the cipher stops at رب; the verse ends ربَّ يحيى بن أكثما, a repeat of the name in the first hemistich, which
-the cipherer left for the reader to supply (bracketed in the translation). Yaḥyā ibn Aktham (d. 857) was chief judge
-under al-Maʾmūn, accused throughout his career of pederasty (English Wikipedia): the point is that she, not the poet,
-has power over him. Source as for 12v.8.
+**Note:** the cipher stops at رب; the verse ends ربَّ يحيى بن أكثما, a repeat of the name in the first hemistich, which is
+not in the cipher (bracketed in the translation). ربَّ is taken with the pronoun of سليه: ask Him, the Lord of Yaḥyā, that
+is, ask God and not the judge (after Brice Dudout, 2 Dec 2026; not checked by an Arabist). Yaḥyā ibn Aktham (d. 857) was
+chief judge under al-Maʾmūn (English Wikipedia). The source of the verse is the one given for 12v.8.
 
-**Technique note:** as for 12v.8: "They are two verses, each verse in a different pen, to make it harder"; 12v l.11
+**Technique note:** this is the second of the "two verses, each verse in a different pen, to make it harder"; 12v l.11
 "and the second".
 
 ---

@@ -1,6 +1,6 @@
 {
  "chain_id": "1r.2",
- "label": "sign labels on the reviewed boxes of 1 Dec 2026 (76 signs, 30 shapes and one abraded sign); letters for verse 1 from the red letters and the sign shapes",
+ "label": "sign labels on the reviewed boxes of 1 Dec 2026 (76 signs, 29 shapes and one abraded sign); letters for verse 1 from the red letters and the sign shapes",
  "signs": 76,
  "letters": 40,
  "plaintext_words": [
@@ -16,10 +16,10 @@
   "زاير"
  ],
  "cipher_lines": {
-  "1r.2": "S1 S1 S2 S1 | S2 S3 S4 S5 | S2 S6 S3 S7 S3 S8 S4 S8",
+  "1r.2": "S1 S1 S2 S1 | S2 S3 S4 S5 | S2 S6 S3 S7 S3 S8 S4 S8 |",
   "1r.3": "S9 S10 S8 S11 S5 | S12 S7 | S13 S7 S5 S14 | S11 S2 S15",
   "1r.4": "S16 | S17 S6 S4 | S18 S6 | S19 S2 S4 S5 | S20 S16 S4",
-  "1r.5": "S21 S5 S4 S22 | S23 S2 S24 | S1 S2 S6 S3 S25",
+  "1r.5": "S21 S6 S4 S11 | S23 S2 S24 | S1 S2 S6 S3 S25 |",
   "1r.6": "S26 S14 | S16 S27 S4 | S2 S6 S28 S5 S2 S5 S29 |",
   "1r.7": "S29 X1 S2 S1 S8 | S30 S2 S4 S5 |"
  },
@@ -89,7 +89,6 @@
     "3.5",
     "3.10",
     "4.10",
-    "5.2",
     "6.9",
     "6.11",
     "7.9"
@@ -103,6 +102,7 @@
     "2.10",
     "4.3",
     "4.6",
+    "5.2",
     "5.10",
     "6.7"
    ]
@@ -150,7 +150,8 @@
    "letter": "ف",
    "signs": [
     "3.4",
-    "3.12"
+    "3.12",
+    "5.4"
    ]
   },
   {
@@ -232,13 +233,6 @@
    "description": "three bars",
    "signs": [
     "5.1"
-   ]
-  },
-  {
-   "label": "S22",
-   "description": "stem and bowl, close to the stem-and-loop sign",
-   "signs": [
-    "5.4"
    ]
   },
   {
@@ -424,168 +418,168 @@
    1,
    "S9",
    "غ",
-   3
+   4
   ],
   [
    "1r.3",
    2,
    "S10",
    "ض",
-   3
+   4
   ],
   [
    "1r.3",
    3,
    "S8",
    "ن",
-   3
+   4
   ],
   [
    "1r.3",
    4,
    "S11",
    "ف",
-   3
+   4
   ],
   [
    "1r.3",
    5,
    "S5",
    "ر",
-   3
+   4
   ],
   [
    "1r.3",
    6,
    "S12",
    "ذ",
-   4
+   5
   ],
   [
    "1r.3",
    7,
    "S7",
    "و",
-   4
+   5
   ],
   [
    "1r.3",
    8,
    "S13",
    "س",
-   5
+   6
   ],
   [
    "1r.3",
    9,
    "S7",
    "و",
-   5
+   6
   ],
   [
    "1r.3",
    10,
    "S5",
    "ر",
-   5
+   6
   ],
   [
    "1r.3",
    11,
    "S14",
    "ه",
-   5
+   6
   ],
   [
    "1r.3",
    12,
    "S11",
    "ف",
-   6
+   7
   ],
   [
    "1r.3",
    13,
    "S2",
    "ا",
-   6
+   7
   ],
   [
    "1r.3",
    14,
    "S15",
    "ق",
-   6
+   7
   ],
   [
    "1r.4",
    1,
    "S16",
    "ت",
-   6
+   7
   ],
   [
    "1r.4",
    2,
    "S17",
    "ع",
-   7
+   8
   ],
   [
    "1r.4",
    3,
    "S6",
    "ل",
-   7
+   8
   ],
   [
    "1r.4",
    4,
    "S4",
    "ي",
-   7
+   8
   ],
   [
    "1r.4",
    5,
    "S18",
    "ك",
-   8
+   9
   ],
   [
    "1r.4",
    6,
    "S6",
    "ل",
-   8
+   9
   ],
   [
    "1r.4",
    7,
    "S19",
    "ز",
-   9
+   10
   ],
   [
    "1r.4",
    8,
    "S2",
    "ا",
-   9
+   10
   ],
   [
    "1r.4",
    9,
    "S4",
    "ي",
-   9
+   10
   ],
   [
    "1r.4",
    10,
    "S5",
    "ر",
-   9
+   10
   ]
  ],
  "key": {
@@ -651,18 +645,18 @@
   "signs_total": 76,
   "letters_total": 40,
   "aligned_pairs": 40,
-  "shapes": 30,
+  "shapes": 29,
   "frequencies": {
    "S2": 11,
    "S4": 8,
-   "S5": 8,
+   "S5": 7,
    "S1": 5,
-   "S6": 5,
+   "S6": 6,
    "S3": 4,
    "S8": 4,
    "S7": 3,
    "S16": 3,
-   "S11": 2,
+   "S11": 3,
    "S14": 2,
    "S29": 2,
    "S9": 1,
@@ -675,7 +669,6 @@
    "S19": 1,
    "S20": 1,
    "S21": 1,
-   "S22": 1,
    "S23": 1,
    "S24": 1,
    "S25": 1,
@@ -685,10 +678,10 @@
    "X1": 1,
    "S30": 1
   },
-  "singleton_shapes": 19
+  "singleton_shapes": 18
  },
  "verdict": "no plaintext: no written copy; inventory only in the S-labels. Superseded 1 Dec 2026: verse 1 read from the red letters on reviewed boxes, see \"reading\"",
- "notes": "f. 1r, image 0084_0006, segmenter lines 2-7. Labels were renumbered on 1 Dec 2026 from the reviewed boxes (reviewed_boxes.json), in order of first occurrence: they are not the S-labels of the earlier by-eye inventory, which is kept under \"inventory_2026_11\". In that inventory S1 and S2 (zigzag without and with a dot) are one sign, ب, here S1; and S5, S9 and S16 (the crossed loop) are one sign, ر, here S5 (the reviewer joined S9 and S16 to S5 on the review page). The alignment gives letters to verse 1 only (2.1-4.10); a verse 2 sign that carries a verse 1 label is a shape match, and its letter is not asserted. Verse 2 is not read (reading_1r.2.md). On line 4 the reading numbers the faded divider as 4.11, so its signs 4.12-4.14 are the 11th to 13th signs of the line here. ي is written as a flat bowl or as two bars, taken as one sign.",
+ "notes": "f. 1r, image 0084_0006, segmenter lines 2-7. Labels were renumbered on 1 Dec 2026 from the reviewed boxes (reviewed_boxes.json), in order of first occurrence: they are not the S-labels of the earlier by-eye inventory, which is kept under \"inventory_2026_11\". In that inventory S1 and S2 (zigzag without and with a dot) are one sign, ب, here S1; and S5, S9 and S16 (the crossed loop) are one sign, ر, here S5 (the reviewer joined S9 and S16 to S5 on the review page). The alignment gives letters to verse 1 only (2.1-4.10); a verse 2 sign that carries a verse 1 label is a shape match, and its letter is not asserted. Verse 2 is not read (reading_1r.2.md). On line 4 the reading numbers the faded divider as 4.11, so its signs 4.12-4.14 are the 11th to 13th signs of the line here. ي is written as a flat bowl or as two bars, taken as one sign. On 2 Dec 2026, after Brice Dudout's blind shape check, 5.2 was moved from S5 to S6 and 5.4 (S22) to S11, and the divider at the end of line 2 was added. 3.8 (S13) and 4.7 (S19) look like one sign: read س and ز, not settled.",
  "reading": {
   "date": "2026-12-01",
   "numbering": "line.position from the right on the reviewed boxes; 76 signs by line 16, 14, 13, 12, 12, 9 (the S-labels above are the earlier by-eye inventory, which counted 79 and is kept as the corpus record)",
@@ -908,7 +901,8 @@
   "verse_2": {
    "signs": "4.12-7.9",
    "text": "[.]تي شريف حاد بالمط يه تلي ال[.]راري [.]ي[.] ابن ثاير",
-   "state": "not read", "note": "The text is a proposal, 2 Dec 2026 (NOTES.md). Firm: ابن, ثاير, and ش at 5.1 (classifier of the red hand trained on 1,005 letters from the whole manuscript; control on verse 1: 33 of 40). Medium: شريف (5.4 ف or ب), تلي; بالمط | يه: 5.12 is ط by the form of its red letter and 6.1 is ي by its sign, so the letters of بالمطيه stand, but a divider at the end of line 5 falls between ط and ي and is not explained, and [.]تي for word 1 (4.13 is the ت sign). Open: 4.12, 5.5 (ح, ج or ع), 6.8, and word 7, which has three signs. No metre fits the whole line.",
+   "state": "not read",
+   "note": "The text is a proposal, 2 Dec 2026 (NOTES.md). Firm: ابن, ثاير, and ش at 5.1 (classifier of the red hand trained on 1,005 letters from the whole manuscript; control on verse 1: 33 of 40). Medium: شريف (5.4 ف or ب), تلي; بالمط | يه: 5.12 is ط by the form of its red letter and 6.1 is ي by its sign, so the letters of بالمطيه stand, but a divider at the end of line 5 falls between ط and ي and is not explained, and [.]تي for word 1 (4.13 is the ت sign). Open: 4.12, 5.5 (ح, ج or ع), 6.8, and word 7, which has three signs. No metre fits the whole line.",
    "letters": [
     [
      "4.12",
@@ -932,7 +926,7 @@
     ],
     [
      "5.2",
-     "ر",
+     "ل?",
      0
     ],
     [
@@ -942,7 +936,7 @@
     ],
     [
      "5.4",
-     "ف?",
+     "ف",
      0
     ],
     [
