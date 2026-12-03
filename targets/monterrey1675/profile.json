@@ -268,6 +268,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 1265 tokens, 131 types, es-golden-age-nospace order 4: reading -2.086 per letter; random keys -3.553 (z 11.6); key annealed onto shuffled ciphertext best -2.491 (mean -2.502, z 58.6); annealer on the real text -2.39. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Integration of PR #1217 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent. Checked: scripts/check_all.sh reproduces every derived file; tools/holdout/check.py valid (M1 0.7405, best control 0.2321; M2 0.7438, best control 0.1794; manifests match); the 14 Aug count 214 strict of 340 (0.629) recomputed. Fixups: English translations of the four texts written (translation/0424.md, 0925.md, 1120.md, 0814.md); reading reviews A for the three letters with a translation of the time, B for the 14 Aug draft reading. Lead 3982's finder, Brice Dudout (lead 2253), keeps his new cipher credit.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -327,13 +336,15 @@
         "who": "ajbeling",
         "role": "solution",
         "note": "Andrew Beling, with AI agents: key rebuilt from the period translations, two frozen held-out tests passed, the bare 14 Aug 1675 letter read in part",
-        "date": "2026-12-03"
+        "date": "2026-12-03",
+        "source": "PR #1217 (dbourdeau/cyphersolver)"
       },
       {
         "who": "ajbeling",
         "role": "transcription",
         "note": "Andrew Beling, with AI agents: every cipher text and translation read blind by two readers",
-        "date": "2026-12-03"
+        "date": "2026-12-03",
+        "source": "PR #1217 (dbourdeau/cyphersolver)"
       },
       {
         "who": "contemporary",
@@ -381,7 +392,15 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "Monterrey on the danger to the citadel of Liège: unless the inhabitants help the allied troops it will be hard to hold; he has pressed at court that Villahermosa be assisted and that the orders sent him be less malicious, says no minister wishes him ill, that the King's service is deceived, and that bills sent to Flanders are largely uncertain because the President of the Hacienda does not satisfy the bankers.",
-        "note": "The words rest on the translation of the time, not on our key."
+        "note": "The words rest on the translation of the time, not on our key.",
+        "translation": "translation/0424.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time of the two cipher stretches (transcription/0424_translation_cipherparts.txt, settled from two readers) as Spanish sentences and translated it here (translation/0424.md): coherent throughout (the citadel of Liège, the orders sent to Villahermosa, the bills of exchange and the President of the Hacienda), gutter losses supplied in braces. The text is the translation of the time, not a reading made here."
+        }
       },
       {
         "doc": "0925",
@@ -392,7 +411,15 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "On things once ignored at court and still so in government; his sorrow at Villahermosa's troubles, which nobody blames on him; that he would be assisted if the ministers could, but the state is miserable, with the loss of Augusta in Sicily; the Dutch fleet going to Barcelona for Don Juan, and the viceroyalty of Naples given to the Marquis of los Vélez.",
-        "note": "The words rest on the translation of the time."
+        "note": "The words rest on the translation of the time.",
+        "translation": "translation/0925.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time (verification/reference_source_v1.txt, the M1 reference) as Spanish sentences and translated it here (translation/0925.md): four coherent stretches (nobody blames Villahermosa, the ministers cannot assist him, the loss of Augusta, Don Juan and the viceroyalty of Naples for los Vélez). The text is the translation of the time, not a reading made here; the translations were not settled on the image."
+        }
       },
       {
         "doc": "1120",
@@ -403,7 +430,15 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "Court news after Villahermosa left the field: the state of Namur, the need for peace, Fernando de Valenzuela's appointment, Don Juan José, the exile of Ramos del Manzano and the royal confessor, Father Carbonel, and a decree that the Counts of Medellín and Talara not enter the Palace.",
-        "note": "The words rest on the translation of the time; the two cancelled blocks are not in it."
+        "note": "The words rest on the translation of the time; the two cancelled blocks are not in it.",
+        "translation": "translation/1120.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time (verification/reference_source_v2.txt, the M2 reference) as Spanish sentences and translated it here (translation/1120.md): coherent throughout (Namur, peace and Mancera's mission, the court after the King's birthday, Valenzuela, Don Juan, the exile of Ramos del Manzano and the confessor). The text is the translation of the time, not a reading made here; reader A's text, not settled on the image."
+        }
       },
       {
         "doc": "0814",
@@ -420,7 +455,15 @@
         "summary": "Before and after the clear news of the peace plenipotentiaries: persuasions from Madrid, Don Manuel de Lira's part in a consultation and the votes, the Admiral, the Junta, a very bad constellation; what is lacking to conclude a siege, a battle, the risk in not persisting, and the experience of last year.",
         "note": "read_share = strict words 214 / (214 + 83 with a departure + 43 unread stretches); a word broken at a line end counts once per half.",
         "cipher_words": 340,
-        "holes": 126
+        "holes": 126,
+        "translation": "translation/0814.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read reading/0814_reading.md as Spanish sentences and translated it here (translation/0814.md): sentences build in places (\"con que V.E. se halla no tengo consuelo pues no ay hombre ... donde falta la disposicion lograrla\"; \"poco puedo dudar que con la experiencia del año passado ...\"; Don Manuel de Lira, the consultation and votes, the Admiral, the Junta), every departure marked; elsewhere (152L l6-9, l17-24) the words do not build a sentence. Coherent in part and raw; the strict share 0.629 (214 of 340, recomputed with scripts/count_reading.py) counts each unread stretch as one word, so it is if anything high. The transcriptions were not compared with the images here."
+        }
       }
     ],
     "key_file": [
