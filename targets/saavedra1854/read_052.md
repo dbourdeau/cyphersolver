@@ -57,7 +57,7 @@ Running text: con[?] un estos[?] han[?] servido de fundamentos
 | sign | box x | strokes | skeleton | reading | conf. |
 |---|---|---|---|---|---|
 | 4.1 | 240-360 | flag, stem, round turn | p-r | para (alt. pero) | probable |
-| 4.2 | 415-1095 | thick \, second \, rise with round hook, long bar ending in a ring (dash and erasure over it) | d + d-r + -cion | de direccion | guess |
+| 4.2 | 415-1095 | thick \, second \, rise with round hook, long bar ending in a ring (dash and erasure over it) | d + d-r + -cion | de direccion (alt. determinaciones, d-t-r + -cion) | guess |
 | 4.3 | 1150-1365 | \, curl, stem | d-l | del | sure |
 | 4.4 | 1560-1955 | right arc, ring, cup, long rise, 7, loop, exit | g-o-b-r-n-o(s) | gobierno (alt. gobiernos) | probable |
 | 4.5 | 1985-2060 | 2-like curl with a foot | l-a or n-i | [..] (la? a? en?) | unread |
@@ -114,11 +114,11 @@ Running text: [..] - [..] - lo [..] puramente de
 | 8.2 | 595-730 | stem, open ring at the left, long stem down left | con | con | probable |
 | 8.3 | 830-1000 | bar with a down-tick (blot after it) | m-i | mi | sure |
 | 8.4 | 1160-1720 | 7, bar curved back, ring, rise with hook, long bar | n-f-o-r-m | informe | sure |
-| 8.5 | 1695-1995 | stem with a loop at the foot, small hump, rise with short hook | k-o-..-r | [..] | unread |
+| 8.5 | 1695-1995 | stem with a loop at the foot, small hump, rise with short hook | s-o-b-r | sobre | sure (2nd pass: same sign as 047 4.4, 048 8.7, 054 2.5 and 7.6) |
 | 8.6 | 2120-2195 | hooked stem, loop at the foot | l-o | lo | probable |
 | 8.7 | 2240-2710 | /, rise, stem, long rise with a wide hook | s-(k/n)-r | [..] (hacer? sacar?) | unread |
 
-Running text: poder con mi informe [..] lo [..]
+Running text: poder con mi informe sobre lo [..]
 
 ## Line 9 (y 2410-2760)
 
@@ -180,23 +180,23 @@ Running text: deseoso[?] - de reparacion por tantos injuria[?] [..]
 | sign | box x | strokes | skeleton | reading | conf. |
 |---|---|---|---|---|---|
 | 13.1 | 200-390 | dash with two points above | - | - | probable |
-| 13.2 | 435-715 | same sign as 8.5 (tail stained) | k-o-..-r | [..] | unread |
+| 13.2 | 435-715 | same sign as 8.5 (tail stained) | s-o-b-r | sobre | sure (2nd pass: same sign as 047 4.4, 048 8.7, 054 2.5 and 7.6) |
 | 13.3 | 815-985 | hooked \ ending in a ring | t-o-d-o | todo | sure |
-| 13.4 | 1105-1345 | same sign as 8.5 | k-o-..-r | [..] | unread |
+| 13.4 | 1105-1345 | same sign as 8.5 | s-o-b-r | sobre | sure (2nd pass: same sign as 047 4.4, 048 8.7, 054 2.5 and 7.6) |
 | 13.5 | 1405-1590 | + | ? | [..] (a mark) | unread |
 | 13.6 | 1745-1820 | hooked upright stem | l | el | sure |
 | 13.7 | 1920-2325 | bar, ring, \, ring | m-o-d-o | modo | sure |
 | 13.8 | 2410-2675 | 7, long /, rise, notch, thick \, long tail left | n-s-s-t + -ado | necesitado | guess |
 
-Running text: - [..] todo [..] [..] el modo necesitado[?]
+Running text: - sobre todo sobre [+] el modo necesitado[?]
 
 ## Full running text
 
-> [..] por solo - [..] ni[?] una sola se / - ocupado[?] - reprobado[?] corregido o [..] desaprobado / con[?] un estos[?] han[?] servido de fundamentos / para de direccion[?] del gobierno [..] las / cuales se han tomado[?] ([..] [..] / [..] para mi) trata[?] mas [..] / [..] - [..] - lo [..] puramente de / poder con mi informe [..] lo [..] / *[Coan..?]* [..] - *p.a*[?] *[leg..?]* / pues[?] [..] en [..] muy[?] [..] / - las su[?] - [..] [..] [..] - / deseoso[?] - de reparacion por tantos injuria[?] [..] / - [..] todo [..] [..] el modo necesitado[?]
+> [..] por solo - [..] ni[?] una sola se / - ocupado[?] - reprobado[?] corregido o [..] desaprobado / con[?] un estos[?] han[?] servido de fundamentos / para de direccion[?] del gobierno [..] las / cuales se han tomado[?] ([..] [..] / [..] para mi) trata[?] mas [..] / [..] - [..] - lo [..] puramente de / poder con mi informe sobre lo [..] / *[Coan..?]* [..] - *p.a*[?] *[leg..?]* / pues[?] [..] en [..] muy[?] [..] / - las su[?] - [..] [..] [..] - / deseoso[?] - de reparacion por tantos injuria[?] [..] / - sobre todo sobre [+] el modo necesitado[?]
 
 ## Counts
 
-92 signs: sure 16, probable 32, guess 18, unread 26.
+92 signs: sure 19, probable 32, guess 18, unread 23 (first pass: sure 16, unread 26; 8.5, 13.2 and 13.4 are "sobre").
 
 ## New word signs
 

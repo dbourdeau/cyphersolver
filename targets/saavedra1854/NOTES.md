@@ -98,7 +98,10 @@ agents' tables; unchecked except where reading_working.md repeats them). State o
 - C, letter of 8 August: 057 and 058 l.1-6 connected text with gaps; 058 l.6-14 and 060 not read.
 - B, letter of 6 July (055): the frame only.
 - A, letter of 1 July (047-054): first pass of every page, `read_047.md`, `048`, `049` (049/050), `051`, `052`
-  (052/053), `054`. The agents' own grades: 512 signs, 147 sure, 165 probable, 93 guess, 107 unread. Clauses on 047-049;
+  (052/053), `054`. The agents' own grades: 512 signs, 150 sure, 165 probable, 93 guess, 104 unread
+  (first pass 147 and 107; a second look read three signs on 052 as "sobre": l.8 "con mi informe sobre lo", l.13 "sobre todo sobre").
+  `tools/match.py` compares unread signs with read ones by shape: the nearest sign is the same word in 183 of 360 control
+  cases, so it only suggests; its other suggestions were not firm enough to enter. Clauses on 047-049;
   no full sentence on 051, 052/053, 054. Crops of 047 l.9-10 and 049 l.9-10 checked against the photo and agree; the rest is
   unchecked. There is no longhand parallel for this letter.
 

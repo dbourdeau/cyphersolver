@@ -353,6 +353,15 @@
    ],
    "what": "Blind matching test, run and reported by another session on this project (record: blind_test.md; the crops were not re-read here). A separate reader agent of the same model family got crops of three passages (077 items 11 and 12, 074 item 13), the Marti plates and seven texts (the three MS 1424 passages and four decoys; some passages could match none). It chose right 3 of 3 (85%, 90%, 90% stated). Limits: longhand words stayed visible in the crops, three passages only, not an independent human check, and matching a known text does not test the letters. It reported an extra crossed sign before \"aplicacion\", no clear g in \"gran\", and \"disposicion\" and \"ponerse\" not traced in item 13; the first lines of items 11 and 12 were loosely placed. The outcome is unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Unread and guessed signs of letter A compared by shape with signs read elsewhere, by eye and with tools/match.py (control: nearest sign has the same word in 183 of 360 cases). Three unread signs on 052 (8.5, 13.2, 13.4) are 'sobre'; nothing else was firm enough to enter.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -366,6 +375,6 @@
   "verification": [
    "none"
   ],
-  "notes": "Attempted, open. Letter A by the reading agents' own grades: 512 signs, 147 sure, 165 probable, 93 guess, 107 unread. Documents B, C and D were not counted. The gaps are still workable; the write-up records an unfinished attempt."
+  "notes": "Attempted, open. Letter A by the reading agents' own grades, with three signs on 052 corrected to 'sobre': 512 signs, 150 sure, 165 probable, 93 guess, 104 unread. Documents B, C and D were not counted. The gaps are still workable; the write-up records an unfinished attempt."
  }
 }
