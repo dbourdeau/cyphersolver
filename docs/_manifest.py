@@ -4051,7 +4051,7 @@ with Path(__file__).with_name('_ljs51_writeups.json').open(encoding='utf-8') as 
     for entry in json.load(source):
         entry['registered_outcome'] = (entry.pop('method'), entry.pop('extent'))
         PAGES.append(entry)
-        IMAGES[entry['slug']] = None
+        IMAGES[entry['slug']] = tuple(entry.pop('lead')) if entry.get('lead') else None
 
 IMAGES['tsk2423'] = ('tsk2423_inscription.png', 'Two lines of Judeo-Arabic beside the diagram on the reverse, rotated for reading', 'Jewish Theological Seminary, ENA 3211.2, verso')
 IMAGES['cardona1478'] = None

@@ -197,7 +197,7 @@ Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effo
 ## 12v.8 and 12v.11 read from an external text (1 Dec 2026; `solve_12v/REPORT.md`)
 
 The two verses "each in a different pen" that al-ʿAlāʾī "solved and wrote nothing on" (12v l.4-7) are a two-verse
-epigram (ṭawīl) of ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/853), found by isomorph search of the classical
+epigram (ṭawīl) of ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/854–5), found by isomorph search of the classical
 Arabic poetry corpus (`lang` ar-classical-poetry; text and attribution from aldiwan.net via the Ashaar dataset, whose record
 links poetry.dctabudhabi.ae poem 53826 (did not resolve); not checked against a printed edition):
 تكلفني إذلال نفسي لعزها / وهان عليها أن أهان لتكرما — تقول سل المعروف يحيى بن أكثم / فقلت سليه ربَّ يحيى بن أكثما.
@@ -1034,3 +1034,16 @@ few boxes; 106v l.7 (the damaged line) cannot be matched box by box and is left 
 Q W where the transcription has W Q (الاكانف); recheck_2x.md reads it as the scribe's transposition, so it was left as
 transcribed (the box order may come from overlapping boxes). Settled 2 Dec 2026: the page has Q W (re-read at 4x), the transcription is corrected and the transposition withdrawn (targets/ljs51f48r/NOTES.md, Correction). Open: the shape grouping (shapes/page.py) predates the
 companions, so their signs show "not grouped by shape"; a second reader has not checked their boxes.
+
+## Dudout's review of 12v.8, 12v.11 and 1r.2 (PR 1184, 2 Dec 2026)
+
+Brice Dudout's comment was checked against the master images the same day.
+
+- Accepted: 240 AH = 854-5 CE; 12v.11 سليه رب = "ask Him, the Lord of" (not a vocative), and the sentence on her power cut; 1r.2
+  5.2 is the ل sign (S6), 5.4 is the ف sign (S11), a divider ends line 2, لعدم for لعلمه on line 8 (and the next words then read
+  المامه بالمترجم فحلل[ت], read here), the proposed verse 2 is marked rejected, the count of new signs is withdrawn.
+- Already fixed on main when he wrote: the four slipped labels of 12v.11, with their counts.
+- Open: 1r.2 3.8 (س) and 4.7 (ز) look like one sign (زوره?); 6.1; 3.9 is و by shape and red letter; whether 12v.11 S11 and S13 are
+  one sign; a printed edition of the verses; Mrayati vol. 3; the mixed groups in shapes.html (he offers a list).
+- Not changed: the method label of 1r.2 (the red letters stand beside the signs, so "adjacent plaintext" is the nearest of
+  Lasry's categories).

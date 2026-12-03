@@ -32,7 +32,8 @@ NO_TABLE = {"1r.2"}
 # signs re-sorted or added after the shapes were grouped across the book: no claim is made about other ciphers
 NOT_COMPARED = {"30v.7": {"S6", "S10", "S15", "S20", "S21"}, "3v.12+49r.1": {"H5", "T1", "D1", "H1", "A2", "S6b"}}
 # signs of a cipher that have no box in the sign list: said under the key table
-UNBOXED = {"30v.7": " The cipher has 94 signs. Two on f. 4r, line 2 (S11 and S13), are not boxed in the list, so those two counts are one short."}
+UNBOXED = {"12v.11": " The cipher has 34 signs. Two (S1 at the end of line 12 and S13 on line 13) are not boxed in the list, so those two counts are one short.",
+           "30v.7": " The cipher has 94 signs. Two on f. 4r, line 2 (S11 and S13), are not boxed in the list, so those two counts are one short."}
 COMPANIONS = {
     "106v.6": ("qaysarani1350.html", "the key recovered above (the compiler&rsquo;s solution is lost with the end of the "
                                      "volume; the transcription counts 89 signs, and the snippets place those that have a box in the sign list, checked "
@@ -171,7 +172,7 @@ def main():
     done = skipped = 0
     for path in sorted(DOCS.glob("ljs51-cipher-*.html")):
         text = path.read_text(encoding="utf-8")
-        m = re.search(r'Penn LJS 51 · Cipher ([^<]+)</p>', text)
+        m = re.search(r'Penn LJS 51 · [Cc]ipher ([^<·]+?)(?: ·[^<]*)?</p>', text)
         if not m:
             skipped += 1; continue
         chain = m.group(1).strip().replace("&#x27;", "'")
