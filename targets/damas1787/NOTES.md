@@ -76,3 +76,13 @@ remains unresolved in martinique1778 f. 19 in that target's own files; this note
 Count, sure words only (README Conventions, 19 Nov 2026): 285 sure of 302 cipher words = 0.944 (was 281 = 0.930 sure
 only); 3 probable, 10 restored, 4 unresolved. The class stays read in part: the bar needs 287. The images (ANOM IREL)
 carry no licence and are not included.
+
+### Integration check (3 Dec 2026, maintainer review round 5, PR #1211)
+
+`key.tsv`, `decryption.txt` and `reading.md` agree on the three values, and the marks of the cipher part give 3
+probable and 10 restored words, consistent with 285 sure / 3 / 10 / 4 of 302. The three values fit their sentences
+and agree with the context values 208 = j'ai and 762 = tant already used in `targets/martinique1778` (NOTES there).
+Not in this repository: the three pairs (ANOM C8 A 81 f. 55-56 and f. 212-213, C8 A 80 f. 113-115) as transcribed
+and aligned, and the K7/K8 key files with their hashes (23248c6c..., e0763cb1...); the three values rest on the
+contributor's record until those extracts are committed. Not checked on the ANOM images. Two sure words short of the
+bar; still read in part.
