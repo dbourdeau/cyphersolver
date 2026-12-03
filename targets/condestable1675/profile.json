@@ -450,20 +450,13 @@
         "decryption": "decryption/0913.txt",
         "reading": "reading/0913_reading.md",
         "language": "es",
-        "state": "read in part",
+        "state": "decoded, not read",
         "read_share": 0.476,
         "summary": "A deputy and Don Manuel de Lira; a treaty of union and a rupture; despatches seen in the Council; answers and orders concerning the Count of Monterrey, misunderstood or opposed.",
         "note": "read_share = strict words 70 / (70 + 66 with a departure + 11 unread stretches).",
         "cipher_words": 147,
         "holes": 77,
-        "translation": "translation/0913.md",
-        "reading_review": {
-          "grade": "B",
-          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
-          "reader_kind": "model",
-          "date": "2026-12-03",
-          "note": "Read reading/0913_reading.md as Spanish sentences and translated it here (translation/0913.md): the second half builds into sentences in part (\"se vieron en el consejo [los] despachos tocantes a este punto ... por las respuestas que fueron remitidas ... pues se opone tan enteramente a ...\"), the first half (54R l9-14) does not; every departure is marked. Coherent in part and raw, at the edge of 'decoded, not read': 70 of 147 words strict (0.476, recomputed with scripts/count_reading.py), 'Consejo' supplied three times for a code word, and key v2 missed its 1673 test (C2). The 25 Oct 1673 letter, which answers this one, also turns on Monterrey's orders being misread, which fits. The transcriptions were not compared with the images here."
-        }
+        "translation": "translation/0913.md"
       }
     ],
     "key_file": [

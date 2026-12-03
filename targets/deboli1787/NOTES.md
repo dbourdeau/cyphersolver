@@ -1,6 +1,6 @@
 # deboli1787: Deboli and Gołuchowski, St Petersburg, cipher despatches of 1787 in the "older code" (ZbPop 3, key ZbPop 444)
 
-Status: read in part (Brice Dudout, 6 Nov 2026; partial reading explained: 14 pieces read with the key of the time ZbPop 444, 5755 of 7036 words read by sense = 81.8%, no piece at 95%; the key failed our 0.90 test, 0.837 on a held-out pair).
+Status: read in part (Brice Dudout, 6 Nov 2026; partial reading explained: 14 pieces read with the key of the time ZbPop 444, 5499 of 7040 words sure = 78.1% (counting probable words too gives 81.8%; sure only, the 19 Nov 2026 rule, since 3 Dec 2026), no piece at 95%; the key failed our 0.90 test, 0.837 on a held-out pair).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **416** (Deboli 1787, AGAD Zbiór
 Popielów sygn. 3; the status of 416 already records our sorting of the systems, 5 Nov 2026). Related: targets/deboli1788
@@ -90,6 +90,8 @@ with the AKP 269 clears, kept for a later test.
 - [x] print: the IH PAN edition of Deboli's reports (Zielińska and Danilczyk) stops at 1782; Zielińska 2003 cites AKP 269 for 1786; no edition of 1786-87 found
 - [x] key-rebuild: not needed for 444 (key of the time); v2 and v3 re-read on the key image only
 - [x] retry: p07 and g3 decoded again with v3; plates Z3a and Z3G applied (v2 files)
+
+Decision, 3 Dec 2026 (maintainer's delegation): table 9933 is a different key from code 444, so under the one-key-one-entry rule it belongs in its own entry. It stays in this folder for now because only two despatches are read and it has no folder of its own; it is counted apart (0.711 on 2 pieces) and never added to the 78.1% of code 444. It becomes its own target when a validated key or further pieces are read.
 
 ## Table 9933: Z3-48 and Z3-53 (`dudout/9933/`, PR #1207, 3 Dec 2026)
 
