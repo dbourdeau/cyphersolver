@@ -3,7 +3,7 @@
   python tools/lasry_bnf_pages.py import <codex dir>   copy each entry's report text and images into the repository
                                                        (targets/<slug>/lasry_entry.md, docs/<slug>_lasry_p<page>_<n>.png|jpg)
   python tools/lasry_bnf_pages.py build                write docs/<slug>.html for every item, the PAGES entries between the
-                                                       lasry-bnf markers in docs/_build_site.py, and the README links
+                                                       lasry-bnf markers in docs/_build_site.py, and the results.json links
 
 George asked (14 Oct 2026) for each item to read like the other write-ups instead of a link to a NOTES.md. Every page
 is generated from his report entry (metadata, key, plaintext sources, excerpts and translations, his key tables and
@@ -327,13 +327,17 @@ def build():
     if IM_START in s: s = re.sub(re.escape(IM_START) + r'.*?' + re.escape(IM_END), lambda _: iblock, s, flags=re.S)
     else: s = s.replace('\nSURVEYS = (', '\n' + iblock + '\nSURVEYS = (', 1)
     bs.write_text(s, encoding='utf-8')
-    # README rows: the write-up link goes to the item's page
-    rd = ROOT / 'README.md'
-    r = rd.read_text(encoding='utf-8')
-    for m in man:
-        r = re.sub(r'(\[`targets/%s/`\]\(targets/%s/\) · \[write-up\]\(https://(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/)lasry-bnf\.html\)'
-                   % (re.escape(m['slug']), re.escape(m['slug'])), r'\g<1>%s.html)' % m['slug'], r)
-    rd.write_text(r, encoding='utf-8')
+    # results ledger (results.json; the README tables are written from it): the write-up link goes to the item's page
+    sys.path.insert(0, str(ROOT / 'docs'))
+    import _results as R
+    data = R.load()
+    for sec in data['sections']:
+        for row in sec['rows']:
+            for m in man:
+                row['where'] = re.sub(r'(\[`targets/%s/`\]\(targets/%s/\) · \[write-up\]\(https://(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/)lasry-bnf\.html\)'
+                                      % (re.escape(m['slug']), re.escape(m['slug'])), r'\g<1>%s.html)' % m['slug'], row['where'])
+    R.save(data)
+    R.sync_readme(data)
     print(len(man), 'pages')
 
 
