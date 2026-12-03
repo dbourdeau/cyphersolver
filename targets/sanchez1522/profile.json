@@ -797,6 +797,15 @@
       ],
       "what": "Integration check of the second commit of PR #479 (round 4): 13 SHA-256 values match; decodes of R9610, R9614, R9640, R9647 byte-identical to the committed ones, own decoder 127 of 127 lines on R9610; counts of all readings, the pass-2 check (33 of 96, control 3/94), the R9607 re-check (same 625 runs), the R9614 vs R9613 alignment (674 of 785 sure words) and the lot-3 measure (FAIL, beats 75/200; key z 6.18) all reproduce. Strict (sure-only) shares restated. DECODE images not checked (login shell).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "reading",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Brice Dudout (AI agents): R9640 ff. 139r-139v, an independent blind second transcription by Fable (Anthropic API; no key, no first pass, no reading; 54 lines, frozen as dudout/R9640_signs_pass2_fable.txt SHA-256 a30ea56d…c4ff8 before any computation; the run stopped after one request, so ff. 140r-141r were not reached). 19 dagger words move to probable: 11 confirmed by dudout/scripts/pass2_check.py (ellos x9, ello, dolerse: Fable has 9 = l where pass 1 has q) and 8 short \"y\" (Fable has g = (r|y) where pass 1 has 9), the same two splits as the R9614 sign plate 2511. Probable, not sure: an AI settles look-alike signs (rule #917); the pass2_check control on a shifted window was 19.2 %, above its 10 % bar. 15 dagger words where both passes see the same shape (z/d x9, xo/x x3, 3/c x3) are left as they were. Key unchanged; R9640 stays 702 of 1,203 = 58.4 % sure (sure + probable 71.5 % to 73.1 %); places in dudout/R9640_places_fable0312.tsv.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -1085,7 +1094,8 @@
         "doc": "R9640",
         "label": "R9640, Venice, 22 October 1522 (RAH Salazar 9/26 ff. 139r-141r)",
         "transcription": [
-          "dudout/R9640_signs.txt"
+          "dudout/R9640_signs.txt",
+          "dudout/R9640_signs_pass2_fable.txt"
         ],
         "decryption": [
           "dudout/R9640_reading.txt",
@@ -1101,7 +1111,7 @@
           "grade": "B",
           "by": "AI agent for Brice Dudout",
           "date": "2026-11-12",
-          "note": "dudout/R9640_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 702 sure, 158 probable, 104 probable after a label correction, 239 unresolved of 1,203 words: 58.4 % sure only by the README rule (71.5 % in the contributor's sure + probable count). Sentences build but with many holes; the English file is a summary, not a translation."
+          "note": "dudout/R9640_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 702 sure, 158 probable, 104 probable after a label correction, 239 unresolved of 1,203 words: 58.4 % sure only by the README rule (71.5 % in the contributor's sure + probable count). Sentences build but with many holes; the English file is a summary, not a translation. 3 Dec 2026: an independent second reading of ff. 139r-139v by Fable (Anthropic API) moves 19 dagger words to probable: 702 sure, 177 probable, 85 probable after a label correction, 239 unresolved; sure only unchanged at 58.4 %, sure + probable 73.1 %."
         },
         "note": "Key unchanged. No decipherment imaged on the record; not in CSP Spain 2."
       },
