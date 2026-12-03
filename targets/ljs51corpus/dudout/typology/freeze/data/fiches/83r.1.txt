@@ -1,0 +1,22 @@
+# UNITÉ 83r.1
+
+## Record chains_all.json : 83r.1
+- style: "Arabic-letter-like signs with no dotted-stroke dividers: a ra-like hook (= kaf), a dal-like hook (= mim), a round ha with a tail (= the divider letter, after every word), a crossed ha / 8 with a bar (= waw at the word starts), a crossed double bar at the very start (= fa), and in l.3-4 U (= alif), mim-like stems (= lam), ٢ (= ya), ط, و-like, a sin"
+- red_gloss: false
+- technique_note: "82v l.12-13: ومما كتبه لي ايضا في مدح [?] الكمال القاضي امين الدين المذكور اضمارا [?] وجعل فواصله حرفا من جنس الاشكال ('and of what he also wrote for me ... and he made its dividers a letter of the same kind as the signs'). This is visible in the block: the round ha-with-tail sign stands after each word (after فكم, كم, وكم ... and at the end), so the block has no stroke dividers but a divider letter. After the block 83r l.5: فحللته بعد صعوبة عظيمة وهو ('I solved it after great difficulty')."
+- notes: "Sign values from the group structure: ra-hook = kaf, dal-hook = mim, U = alif (يا, هذا, التناسيا), mim-stem = lam (لليل, التناسيا), ٢ = ya. One وكم on l.2 has a 9-like sign in the kaf place and one كم a crossed-8 variant in the kaf place (two forms of kaf, or slips)."
+- fit_check: "fits: 46 letter-signs (60 signs less 14 divider letters) vs 45 letters (47 with the small interlinear كم); 14 word groups vs 15 words. Word by word the cipher reads, with the divider letter as separator: فكم | كم | وكم | كم | وكم | كم | وكم | وكم | وكم | كم | وكم | يالليل (one group of 6, no divider) | هذا | التناسيا (8 signs: the cipher has a ya before the final alif) |. So the cipher has eleven كم-words, the same sequence as the page without the small كم written above the fourth word; the repeated 3-sign unit of l.1-2 is (divider)+كم, i.e. ك م + the divider letter, with و in front where the plaintext has وكم."
+- answered: "yes"
+- plaintext.text: "فكم كم وكم كم [كم] وكم كم وكم وكم وكم كم وكم يا لليل هذا التناسا"
+
+## Ligne keys_eye/REPORT.md
+| 83r.1 | 48 | 48 | 48 | 12 | 6 | 97.6% / 97.6% (42 occ.) | n/a | partly consistent: the four-like sign appears both for و and for ن in the final word. Other repeated shapes take a single value. |
+
+## keys_eye/83r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 48
+- letters: 48
+- measures: {"signs_total": 48, "letters_total": 48, "aligned_pairs": 48, "shapes": 12, "singleton_shapes": 6, "repeated_occurrences": 42, "consistency_letter": 0.9761904761904762, "consistency_skeleton": 0.9761904761904762, "letters_with_two_or_more_shapes": {"ي": ["S5", "S8"]}}
+- verdict: "partly consistent: the four-like sign appears both for و and for ن in the final word. Other repeated shapes take a single value."
+- notes: "The pear with a bent tail serves as the divider in this chain and is shown as |. The first two rows contain twelve كم units including the small كم that the scribe supplied above the other words in the clear text. The fifth كم is visible between two pear dividers in row 1. The final phrase is التناسيا, with ي preceding the last ا. No red gloss."
+- fit_against_record_wording: {"note": "The cipher includes the interlinear كم mentioned in the record and writes التناسيا, against final التناسا in the clear copy."}

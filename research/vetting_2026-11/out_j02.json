@@ -1,0 +1,55 @@
+{
+ "3961": {
+  "unvetted": "Round-2 retry, still blocked. The printed series volumes on archive.org are fragments: Letters from Fort St George 1758 (india.history.resource.93942, 26 KB; tdl.46524, 48 KB text of Tamil-library scan, tamildigitallibrary PDF link now 404) contain no Select Committee letters to Clive, and the full 1759 volume (india.history.resource.93943, 170 KB) was read: it prints only letters to the Fort William President and Council and to the Directors, with no 'cypher' word and refers to the Select Committee in 'a Seperate Letter' not printed; the 27 Jun 1759 news-from-Europe letter is not in it. Web searches (Pigot/Clive 1758 cypher; Mss Eur G37/25/2; Orme India XIII Drake cypher) found only BL catalogue records, no decipherment, no key and no image. Orme India XIII p.3717 unseen. Still needs the BL reading room or a scan order."
+ },
+ "3970": {
+  "date": "2026-12-02",
+  "by": "claude leads review India batch j02",
+  "seen": {
+   "kind": "transcription",
+   "where": "Barbe, Le Nabab Rene Madec (1894), archive.org lenababrenmade00barb djvu text, section headed 'LETTRE DE CHEVALIER' (about lines 6385-6480 of the text), read 2 Dec 2026",
+   "extent": "about 90 lines of printed French text: Chevalier's letter of 12 Feb 1773 from Chandernagor in clear, followed by a certificate of du Jarday for the deciphering",
+   "cipher": "Barbe: \"L'original, en chiffre (avec le dechiffrement par du Jarday), existe au Fonds Madec\", then the letter text, ending \"(Suit un certificat de du Jarday pour dechiffrement conforme)\". The cipher original is not printed, only its decipherment."
+  },
+  "searches": [
+   {
+    "query": "Madec Memoire Chevalier lettre en chiffre 12 fevrier 1773 Sindhia Barbe",
+    "result": "No hit on the letter; pointed to Barbe 1894 (Defense digital library copy) and Vignes/Deloche 1983 as editions."
+   },
+   {
+    "query": "Madec Chevalier Chandernagor \"12 fevrier 1773\" chiffre du Jarday dechiffrement Fonds Madec",
+    "result": "No web page quotes it; led to the archive.org copy of Barbe 1894, whose full text prints it."
+   },
+   {
+    "query": "Madec Mahadji Sindhia Chevalier cipher letter 1773 Gohad Rana decipher",
+    "result": "Only Gohad/Sindhia background (Duff, qdl.qa); nothing on a reading beyond Barbe."
+   }
+  ],
+  "prior_art": {
+   "decode": "known.py (harvested DECODE dump) for Madec and Chevalier: only this lead; no DECODE record.",
+   "tomokiyo": "Not searched on cryptiana beyond the web queries above; no hit on Madec.",
+   "lasry": "Not searched in GL.htm; web queries found nothing.",
+   "edition": "Barbe 1894, Le Nabab Rene Madec, opened in full text: prints the decipherment of this letter (by du Jarday, with certificate), so a decipherment is in print; Sarkar's English translation omits it.",
+   "literature": "Three web searches plus the Barbe text; no cryptologic study."
+  },
+  "key_check": "No key: the cipher original and du Jarday's key are said to be in the Madec family papers (Fonds Madec, private); none seen.",
+  "duplicates": "known.py on Madec and Chevalier: only this lead in leads.json; no catalogue entry or target.",
+  "verdict": "read",
+  "closed": "Barbe, Le Nabab Rene Madec (1894), section 'LETTRE DE CHEVALIER', prints Chevalier's letter of 12 Feb 1773 as deciphered by du Jarday with his certificate, from the Fonds Madec original in cipher; printed decipherment is prior art. Sarkar's omission was only the translator's."
+ },
+ "3973": {
+  "unvetted": "Round-2 retry, still blocked. Three further web searches (Hume/Peerenat/Phenix 1732 cipher; Generale Indische Compagnie Felixarchief Hume cijferschrift; Peerenat Phenix intercepted) found only Ostend Company background (Prims inventories, Crossroads 2015 De Winter, Ghent Esperance journal), nothing on the cipher letter or any enclosure. The lead remains a Dutch report's mention, no ciphertext shown; an enclosure could sit in inv. 8772 bijlagen or in the Felixarchief, neither opened. Not an identifiable cipher document."
+ },
+ "3974": {
+  "unvetted": "Round-2 retry, still blocked. Hatalkar V-VI line 3504 re-read in context: the blanks follow a passage on Nana Fadnavis; editor says only 'blanks in the original, or in cipher or illegible', so cipher is not shown. Hatalkar's volumes give no repository beyond 'C2 163' (Colonies series C2, ANOM); the ANOM catalogue was unreachable by script, and Barbe 1894 does not cover 1783. Web searches (Montigny Baudouin 1783 chiffre ANOM C2 163; Hatalkar French Records Montigny; Montigny Castries cipher) found no French original online and no decipherment. Needs the ANOM volume C2 163 ff.150-151 (Aix) to see whether ciphertext survives."
+ },
+ "3975": {
+  "unvetted": "Round-2 retry, still blocked. Hatalkar V-VI (Montigny to Warnet, Poona 19 Jul 1783, 'C2 163 f.114-115v') prints '........ (in cipher) it will eagerly join its.......' and the editor explicitly marks a cipher passage, but no ciphertext, key or decipherment is printed and the preface cites no other copy. Three web searches (Hatalkar/Montigny/Warnet in cipher ANOM C2 163; Hatalkar French Records original manuscripts; Montigny Castries cipher dispatch) found no French original online and no study of it; the ANOM catalogue could not be reached by script. Needs ANOM C2 163 ff.114-115v to confirm the ciphertext survives."
+ },
+ "3976": {
+  "unvetted": "Round-2 retry, still blocked. Hatalkar I-II (full text re-read around line 14255): the letter is an unnamed Pondicherry writer to 'My Lord' (1777, after St Lubin's arrival), folios 159v-165v, immediately after item 'C2 148' (a Venkatrao letter of 31 May 1777); text ends 'The missing portion is in ciphers' after f.165v, and the preface gives no further source. Three further web searches (Saint-Lubin 1777 letter chiffres C2 148; Saint-Lubin mission study; Hatalkar Anquetil/St Lubin volume) found no French original, edition or decipherment online. Author, date and addressee are unestablished and ciphertext survival is unknown; needs ANOM C2 148 ff.159-166."
+ },
+ "3978": {
+  "unvetted": "Round-2 retry, still blocked. Sedition Committee Report 1918 (IA in.ernet.dli.2015.238999, full text read at lines 5979, 6019-6031, 6165, 6207-6242, 6817, 13172) and Political Trouble in India only describe cipher lists (Pathuriaghata Street, Comilla, Rajshahi names and arms) and never print ciphertext, key or method; the word decipher does not occur in the Report. Three web searches (Report + Pathuriaghata cipher; Bengal cipher lists 1916 deciphered; Ker cipher note-book) found no decipherment and no holder of the originals (West Bengal State Archives / IOR/L/PJ unchecked). A 'cipher codes decoded' passage on Indian Kanoon concerns a different case. Cluster of unlocated lists, no identifiable document."
+ }
+}

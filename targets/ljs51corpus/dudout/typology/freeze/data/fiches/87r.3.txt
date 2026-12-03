@@ -1,0 +1,21 @@
+# UNITÉ 87r.3
+
+## Record chains_all.json : 87r.3
+- style: "upright angular signs on a common baseline: T-bar (= alif), triangle flag (= lam), L (= ha'), arrow-up (= ra'), F (= fa'), box-P (= mim), H (= ta'), hooked T (= 'ayn), Lambda with loop (= qaf), Pi-hook (= ya'), bracket hooks (= dal, waw); one red Arabic letter over every sign"
+- red_gloss: true
+- technique_note: "87r l.2: وكان كتب لي شرف الدين موسى ابن الاجل البريدي ('Sharaf al-Din Musa ibn al-Ajall al-Baridi had written to me'). After the block l.12: فحللته في الحال بحضوره [?] لسهولته وهو ('I solved it at once, in his presence [?], because of its easiness, and it is'). 87v l.4 comments on the verse's source: وهذا القايل اخذ هذا المعنى [من] البيتين المذكورين في المفتاح (من added in the right margin with صح), quoting them on l.5-6 (كم عاقل عاقل اعيت مذاهبه ... / هذا الذي ترك الاوهام حايرة ...), not part of this chain."
+- notes: "Plaintext runs over the page turn: the first verse on 87r l.13-14, the next two on 87v l.1-3, glossed in red to the end of row 9. Correction marks: marginal F-sign with صح (left margin, row 4). Pencil numerals at the foot (33 / 73) are modern."
+- fit_check: "fits when the doubled word is allowed for: 114 signs vs 117 letters; the plaintext doubles قوي (كم من قوي قوي, parallel to وكم ضعيف ضعيف), the cipher has it once: 117 - 3 = 114, exact. 33 groups vs 34 words (the same missing word). Red gloss = plaintext as above; the black signs are consistent with it (T-bar = ا, flag = ل, L = ه, F = ف, H = ت, arrow = ر)."
+- answered: "yes"
+- plaintext.text: "كم من قوي قوي في تقلبه مسدد الراي عنه الرزق / منحرف / وكم ضعيف ضعيف بات في سعة كانه من خليج البحر / يغترف / هذا دليل على ان الاله له في الخلق سر خفي ليس ينكشف"
+
+## Ligne keys_eye/REPORT.md
+| 87r.3 | 117 | 117 | 117 | 24 | 5 | 100.0% / 100.0% (112 occ.) | 114/117 | consistent: all repeated black signs keep their letter, including خ in الخلق; the red gloss differs at three positions. |
+
+## keys_eye/87r.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 117
+- letters: 117
+- measures: {"signs_total": 117, "letters_total": 117, "aligned_pairs": 117, "shapes": 24, "singleton_shapes": 5, "repeated_occurrences": 112, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: all repeated black signs keep their letter, including خ in الخلق; the red gloss differs at three positions."
+- notes: "Both black and red write قوي twice on l.3, for 12 signs. The marginal F with red ف and black صح on l.6 supplies the fourth sign of the first ضعيف. The marginal ه at the right of l.9 opens هذا. The red من on l.7 is clear at 4x; the black signs spell في. The red غ in الغلق sits above the exact angular خ used in خليج and خفي; the black غ in يغترف instead has three diagonal rays. The record omits a قوي group and conflates these shapes."

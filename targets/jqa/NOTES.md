@@ -425,7 +425,7 @@ output equals the code-sheet blocks of the three decryption files. The readings 
 text on each side and the counts recounted (15 of 17, 19 of 23, 50 of 55). `reading_review` grade B is recorded on the three
 texts in profile.json. The film was not looked at in this pass. The page `docs/jqa.html` has the new section 05.
 
-**Page re-read, 24 Nov 2026 (after PR #904; an AI agent for the maintainers, not a person).** `docs/jqa.html` was read against this file and `profile.json`. Section 4.3 (the contributor's) gives the registered miss (0.730) first, then the 0.81 of each blind reading alone, then the filtered 0.853. Changed on the page: the table of contents lists section 05; the glance box credits the 1810 test and names its result a miss; section 4.3 says the order of plan and run rests on local file times, adds 1185 = Sles-wick, that No. 29 is not read and that the 1980 volume was seen only through full-text search; the 1185 line and the 'reel 2 frame 0155' line of "What remains open" (frame 155 is passage C of No. 24, which has a period decipherment); Sources lists reel 2 frames 137-189, Ford vol. 3, the 1980 volume, Cernovodeanu and `beling1810/`. `profile.json`: a verification credit for the 1810 test. Not checked: the witness texts against Ford vol. 3 or the film; the 0.816 and 0.814, which have no output file in the folder.
+**Page re-read, 24 Nov 2026 (after PR #904; an AI agent for the maintainers, not a person).** `docs/jqa.html` was read against this file and `profile.json`. Section 4.3 (the contributor's) gives the registered miss (0.730) first, then the 0.81 of each blind reading alone, then the filtered 0.853. Changed on the page: the table of contents lists section 05; the glance box credits the 1810 test and names its result a miss; section 4.3 says the order of plan and run rests on local file times, adds 1185 = Sles-wick, that No. 29 is not read and that the 1980 volume was seen only through full-text search; the 1185 line and the 'reel 2 frame 0155' line of "What remains open" (frame 155 is passage C of No. 24, which has a period decipherment); Sources lists reel 2 frames 137-189, Ford vol. 3, the 1980 volume, Cernovodeanu and `beling1810/`. `profile.json`: a verification credit for the 1810 test. Not checked: the witness texts against Ford vol. 3 or the film. The 0.816 and 0.814 are reproduced by `beling1810/round2/reader_scores.py` (output `reader_scores.txt`; PR #940, 24 Nov 2026): 0.816 for reading 1 (3,155 groups, 2,920 valued, 2,383 known) and 0.814 for reading 2 (3,179, 2,921, 2,377); the integration review ran it and got the committed output byte for byte. They stay post hoc.
 
 ## Adams's despatches of 1810 (held-out test, 22 Nov 2026)
 
@@ -561,6 +561,18 @@ both have 500. The two crop readers give 500 and 510; one names 570 as its main 
 the middle stroke could be a 7's top bar, though both judge a 7 less likely. The 570 of our first transcription was most
 likely our misreading, but the frame does not exclude 570. It gives no clear second example of 570 for *was*, and the
 open 570 in No. 88 is unaffected.
+
+## Codes 251 and 257 corrected (1 Dec 2026)
+
+Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal (morris1813 PR #200; `../morris1813/NOTES.md`,
+"JQA codes 251 and 257 applied"): `code_table.tsv` 251 u (universally), M -> **son**, H; 257 soon, C -> **speci**, H, from
+the M97 roll 13 code sheet (frames 1056-1057, Beling's transcription in `../morris1813/beling/key/`); both rows added to
+`overrides.tsv`. The old 251 rested on one group at M35 roll 3 frame 0198 that probably reads 451 (u); 1076.251 sea-son
+at 0173 fits son. 257 speci fits speci-al (0190), spec-ulations (0187) and e-speci-ally in Everett and Crawford; "soon"
+at 0103 (257 with the doubling cross) and 0188 (unmarked) stays an anomaly of unproven cause. The frames were not seen
+here (catalog.archives.gov refused by the session's proxy). The readings and counts of this folder do not change. The
+committed decryption files of `../crawford1813` (28L06) and `../everett1825` (A) still print 257=soon inside e-[257]-ally;
+they will read speci when regenerated.
 
 ## Transcription doubts
 

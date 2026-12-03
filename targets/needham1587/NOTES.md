@@ -56,7 +56,7 @@ under the lower-left of their sign; the script slants right.
 
 ## Reading of f. 39v (cipher in italics; clear text paraphrased where not transcribed)
 
-- **A**: "... we had *want of intelligence* these five days last past ..." — the gloss "advise" above the next
+- **A**: "... we had *wan[t] of intell[i]gence* these five days last past ..." — the gloss "advise" above the next
   cipher word: "we could have no *advise* out of the *enemyes campe nor the towne*".
 - **C–D**: "and we were so far from knowing what was meet to be done at that time [that] we *knewe not whether
   there was any bridge or not, or whether there were any at the chanel*".
@@ -69,6 +69,17 @@ state of the town, Count Maurice, Colonel Morgan and Russell; the lower glosses 
 
 The reading agrees with the calendared despatch of the same day, which says the fireship could hardly be brought
 up to "the bridge" across the haven: Parma had closed the channel with a boom of boats.
+
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py needham1587` apply the three-grid pigpen key (decode.py) to `cipher.txt`
+and compare it with the italic cipher text of `texts/f39v_reading.md` (the section above), in the order of the
+letter: run A, the three glossed lines, lines C-D, then F-G-H (line F is written last in cipher.txt). 41 of 43
+cipher words are the key's output (95.3%); one is the unread *b[…]ed*. The other one differed with no mark: line A,
+where the key gives *wanteofintellegence* and the reading *want of intelligence*. Two brackets were added, in this
+file and in texts/f39v_reading.md (*wan[t] of intell[i]gence*: the e the reading leaves out, bracketed beside the
+gap, and i for the cipher's e), with a header note; no letter changed, and the replay now finds every difference
+marked. texts/f39v_decryption.md, the raw decode.py output, is the key's output and is not bracketed.
 
 ## What remains open
 

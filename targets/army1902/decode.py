@@ -26,6 +26,13 @@ REF = {
     'C09122909900': 'カイグンエンシウケンガク',
     'C03020059400': 'シンテイハクジウシレイブ',
 }
+# Added 1 Dec 2026 (decision by Daniel Bourdeau): the two 1901 telegrams in this table, scored against the translation
+# on the form (C09122800900, 隊数ノ … 人) and the contributor's reading of the kana glosses (C09122815900, 勲績調査, 北京駐在).
+# Kept apart from REF so that the seeded control of the first three telegrams gives the same figures as before.
+REF_ADDED = {
+    'C09122800900': 'タイスウノジン',
+    'C09122815900': 'クンセキチヨウサペキンチウザイ',
+}
 
 
 def value(p, rows=(0, 1, 2, 3, 4), cols=tuple(range(10))):
@@ -47,7 +54,7 @@ def load():
         pairs = []
         for l in open(f, encoding='utf8'):
             if l.startswith('#') or l.startswith('=='): continue
-            pairs += l.split()
+            pairs += l.split('|')[0].split()   # text after '|' is clear, not counted
         out[ref] = pairs
     return out
 
@@ -72,12 +79,23 @@ if __name__ == '__main__':
                 s, _ = score(pairs, REF[ref], rows=rows, cols=cols)
                 best = max(best, s); hits += s >= real
             print(f'{ref}: real {real}/{len(REF[ref])}; 1000 shuffled tables: max {best}, at or above real {hits}')
+        random.seed(1901)
+        for ref, R in REF_ADDED.items():
+            real, _ = score(T[ref], R)
+            best = hits = 0
+            for _ in range(1000):
+                rows = list(range(5)); random.shuffle(rows)
+                cols = list(range(10)); random.shuffle(cols)
+                s, _ = score(T[ref], R, rows=rows, cols=cols)
+                best = max(best, s); hits += s >= real
+            print(f'{ref} (added 1 Dec 2026, seed 1901): real {real}/{len(R)}; 1000 shuffled tables: max {best}, at or above real {hits}')
     else:
         for ref, pairs in T.items():
             got = ''.join(value(p) for p in pairs)
             line = f'{ref}: {len(pairs)} pairs  {got}'
-            if ref in REF:
-                s, g = score(pairs, REF[ref])
-                diff = [f'{i}:{p}={x}/{y}' for i, (p, x, y) in enumerate(zip([q for q in pairs if q != '80'], g, REF[ref])) if x != y]
-                line += f'  | agrees {s}/{len(REF[ref])} {" ".join(diff)}'
+            R = REF.get(ref) or REF_ADDED.get(ref)
+            if R:
+                s, g = score(pairs, R)
+                diff = [f'{i}:{p}={x}/{y}' for i, (p, x, y) in enumerate(zip([q for q in pairs if q != '80'], g, R)) if x != y]
+                line += f'  | agrees {s}/{len(R)} {" ".join(diff)}'
             print(line)

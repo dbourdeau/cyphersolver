@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reading rooms · The Library · Cyphersolver</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="index.html?room=mogila">
+<meta http-equiv="refresh" content="0; url=index.html?room=mogila">
+<script>
+  // The Kraków and Cairo rooms now open full page, with the same panels as the Ẓāhirīya; this address forwards there.
+  const p = new URLSearchParams(location.search), u = new URL('index.html', location.href);
+  u.searchParams.set('room', p.get('room') === 'sultanhasan' ? 'sultanhasan' : 'mogila');
+  for (const k of ['book', 'open']) if (p.get(k)) u.searchParams.set(k, p.get(k));
+  location.replace(u.href);
+</script>
+</head>
+<body>
+<p>The reading rooms are now in <a href="index.html?room=mogila">The Library</a>.</p>
+</body>
+</html>

@@ -2,6 +2,48 @@
  "about": "Corrections to what this site has published: date, pages, what changed, who reported it, why. Newest first. Add an entry whenever a published claim, count or reading is corrected or withdrawn (docs/_corrections_page.py builds corrections.html).",
  "corrections": [
   {
+   "date": "2026-12-02",
+   "pages": [
+    "ljs51-cipher-3v-12-49r-1",
+    "ljs51-cipher-30v-7"
+   ],
+   "what": "3v.12+49r.1: a word of the plain Arabic on f. 49r was given as يرجع (\"returns\"); it is برجع (\"with their answering call\"). Two labels for one sign were merged.",
+   "reported_by": "Brice Dudout",
+   "why": "Dudout's review: there is one dot under the letter, not two."
+  },
+  {
+   "date": "2026-12-02",
+   "pages": [
+    "ljs51-cipher-12v-8",
+    "ljs51-cipher-12v-11",
+    "ljs51-cipher-1r-2"
+   ],
+   "what": "12v.11: the last words were translated \"Ask him yourself, O lord\"; they mean \"Ask Him, the Lord of\" (the poet's death date was also a year or so off). 1r.2: two signs of verse 2 were under the wrong label, a divider was missed, and the remark below the cipher says \"for lack of\", not \"because he knew\". The proposed wording of verse 2 is now marked as rejected. The word \"fury\" in verse 1 is now marked as doubtful.",
+   "reported_by": "Brice Dudout",
+   "why": "Dudout's review of the pages, with a blind check of the disputed signs."
+  },
+  {
+   "date": "2026-12-02",
+   "pages": [
+    "ljs51-cipher-30v-7",
+    "ljs51-cipher-3v-12-49r-1",
+    "ljs51-mutarjim",
+    "ljs51corpus"
+   ],
+   "what": "The text on f. 4r, lines 4-7, was given as the answer to the cipher at the foot of f. 3v (3v.12). It is the answer to 30v.7, which ends on f. 4r, lines 1-2. Two of its readings were also wrong: لدن for لا من, and انجى للارداف for ان حوى الارداف. The cipher on f. 3v is the first part of the one on f. 49r, so the pages of 3v.12 and 49r.1 are now one page. The page on 30v.7 had said that the book holds no plaintext for it. The page on al-Mutarjim counted 3v.12 among his ciphers; it now lists 28, not 29.",
+   "reported_by": "found in the project, while 30v.7 was being deciphered",
+   "why": "The leaves are bound out of order: f. 4r now faces f. 3v, but it once followed f. 30."
+  },
+  {
+   "date": "2026-11-24",
+   "pages": [
+    "burr1808"
+   ],
+   "what": "The reading of 10 February 1808 had \"We must submit, submit, submit\" and the counts 969 of 973 cipher numbers. Line A.05 of the sheet has the group 26,19,10,19,1,16 (submit) twice, not three times: the reading is now \"We must submit, submit\", the counts 963 of 967 (99.6%), and the index of coincidence 0.0431 overall and 0.0611 at period 6 (was 0.0435 and 0.0618). The statistical validation was rerun and still passes.",
+   "reported_by": "found in the project, when the line was framed for the Burr film",
+   "why": "A transcription slip repeated the group; a six-letter word leaves the six-place key where it was, so the decryption could not show it."
+  },
+  {
    "date": "2026-11-16",
    "pages": [
     "memoire1560"

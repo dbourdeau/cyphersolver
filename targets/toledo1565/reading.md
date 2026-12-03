@@ -8,7 +8,10 @@ The letter is written in Spanish with every militarily sensitive word replaced b
 1,930 figure groups in all. *Words in italics below stand for figures in the manuscript*; roman text is
 in the clear as the scribe wrote it. Spelling is the manuscript's own (*hauia*, *sennales* = señales,
 *u*/*v* undifferentiated); word division inside a figure run is editorial, since the cipher writes none.
-Square brackets are mine.
+Square brackets are mine. [x] inside an italic word (added 1 Dec 2026, from the key replay, docs/_replay.py)
+marks a letter the reading gives where the key gives another or none (*haze[r]* for the figures' *hazes*); for a
+letter the figures give and the reading leaves out, the letter beside the gap is bracketed (*spant[a]do* for
+*spantaado*). No letter of the reading was changed.
 
 ---
 
@@ -23,7 +26,7 @@ hablar, que *lloraua de plazer*; y tanbien dize que otro dia salio la misma gent
 que *mataron* mas de dozientos, aunque *estas salidas* en ningun *caso queria* que las *hiziese*, y por
 *muchas letras* se lo tengo *scripto* con mucho encarescimiento.
 
-Del *maestre* no tengo *carta*, que estoy *spantado* [ms. *spantaado*] dello, pero no *tengo* por *mala*
+Del *maestre* no tengo *carta*, que estoy *spant[a]do* [ms. *spantaado*] dello, pero no *tengo* por *mala*
 seña olvidarse de mi, aunque no creo que tardara a *dos o tres dias* a venir; y conforme a lo que
 *scriuiere uere de proueer* lo mas *que* por el se *pudiere*.
 
@@ -31,17 +34,17 @@ El estar sin *galeras* me *destruye*, porque se po-
 
 ## f. 1v
 
--drian *hazer* algunos *effetos* en *baxeles* suyos que van y vienen, pero trayendo *las* que aca ay
-*ocupadas* en *iuntar* la gente *no se* puede *proueer a todo*. Si *[u]iniessen las de Spanna* me darian
+-drian *haze[r]* algunos *effetos* en *baxeles* suyos que van y vienen, pero trayendo *las* que aca ay
+*ocupadas* en *iuntar* la gente *no se* puede *prou[e]er a todo*. Si *[ui]niessen las de Spanna* me darian
 *mucha ayuda*.
 
-Las galeras *que yban a entrar por* el puerto *llegaron a quatro* millas del, con *muy* buena *orden* y
+Las galeras *que yban a entra[r] por* el puerto *llegaron a quatro* millas del, con *muy* buena *orden* y
 gran *determinacion*, y aquella *noche*, que sera *lunes*, vna *hora* antes que *amaneciesse*, viniendo
 el *martes*, *entro a* saluamento la *uarqueta* que yo *hauia* embiado para *auisar* al *maestre* de las
 *sennales*, con la qual tuuo *auiso* de lo que hauia *de hazer*; y tornando *las galeras* el *martes* en
 la noche a otras *quatro* millas del *puerto*, el *maestre* les hizo *las sennales* del *fuego*
 *clarissimas* para que no *entrassen*, y ansi lo dize *Mosiur de Lenni* y todos los demas; y dentro de la
-*hora sennalada las* continuo la *segunda* vez, y las *galeras* se *tornaron* a meter a la *mar* por *no*
+*hora sennal[a]da las* continuo la *segunda* vez, y las *galeras* se *tornaron* a meter a la *mar* por *no*
 ser *descubiertas*, y han *llegado* aqui esta *mannana*.
 
 El don Juan Çanoguera, que es el que *las guiaua*, lo *hizo* muy *bien*, y todos los demas. Y este no
@@ -70,7 +73,7 @@ cobrara* alguna quantidad.
 
 Es necessario *poner* luego mano en *comencar a fortificar*, por todo lo que *podria suceder*, la
 *fruente* que *Caragoca* tiene en *tierra firme*, y en *leuantar* vn cavallero *en la mar* que
-*corresponde* —çierto es *secanos* donde *podria* ser *assaltada*. Tanbien es necessario *comencar* al
+*corresponde* —çierto es *seca[n]os* donde *podria* ser *assaltada*. Tanbien es necessario *comencar* al
 fin de *octubre la fortificacion de Augusta*, por que la *ocasion* no mostrasse *a los enemigos* el
 segundo salto. Para estas casas es menester *dinero*, y en *este* reyno *no ay* si no *infinitas deudas*.
 
@@ -92,7 +95,7 @@ galeras* que se *arman* de nueuo, vera V. Mag. que la prouision echa *no basta* 
 yo *pu[e]do* [ms. *puddo*] *sustentar* con ella los *gastos* que V. Mag. apunta en *su carta*, tanto mas
 *si esto* se fuesse nada *alargando*. Y los *quarenta y ocho mil ducados* que venieron para las *galeras*
 ya estaua *comido la mitad*, y otra buena parte *se deue a* la gente. Y *considerado* esto, suplico a V.
-Mag. mande *proueer* como mas se paresciere que conuiene a su seruicio, y en el *gastallos* se terna el
+Mag. mande *prou[e]er* como mas se paresciere que conuiene a su seruicio, y en el *gastallos* se terna el
 miramiento que V. Mag. manda.
 
 Dize este que ha *salido* que todos los *turcos* que estan en *tierra*, demas de los *bastiones* a do

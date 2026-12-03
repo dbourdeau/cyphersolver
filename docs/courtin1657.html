@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courtin to Charles X Gustav, Paris, 29 June 1657 — cipher, key from adjacent plaintext</title><!-- title: Courtin to Charles X Gustav, Paris, 29 June 1657 — Read #7ac158 -->
+<meta name="description" content="The Swedish resident in Paris, Antoine de Courtin, wrote to Charles X Gustav on 29 June 1657 in a French number cipher about Abraham Duquesne&rsquo;s plan to burn the Danish fleet (Riksarkivet&hellip;" data-full="The Swedish resident in Paris, Antoine de Courtin, wrote to Charles X Gustav on 29 June 1657 in a French number cipher about Abraham Duquesne&rsquo;s plan to burn the Danish fleet (Riksarkivet R0003500). A key rebuilt by hand from the clear text of the letter gives 213 of 216 cipher words by sense, 207 sure; its pre-registered held-out test failed, so the key is not validated. Contributed by Brice Dudout.">
+<link rel="stylesheet" href="style.css?v=c498d39b">
+<meta name="date" content="2026-12-02">
+<meta name="last-modified" content="2026-12-02">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/courtin1657.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/courtin1657.html">
+<meta property="og:title" content="Courtin to Charles X Gustav, Paris, 29 June 1657 — cipher, key from adjacent plaintext">
+<meta property="og:description" content="The Swedish resident in Paris, Antoine de Courtin, wrote to Charles X Gustav on 29 June 1657 in a French number cipher about Abraham Duquesne&rsquo;s plan to burn the Danish fleet (Riksarkivet&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657: Duquesne’s plan to burn the Danish fleet","description":"The Swedish resident in Paris, Antoine de Courtin, wrote to Charles X Gustav on 29 June 1657 in a French number cipher about Abraham Duquesne’s plan to burn the Danish fleet (Riksarkivet…","url":"https://cyphersolver.com/courtin1657.html","mainEntityOfPage":"https://cyphersolver.com/courtin1657.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-12-02T19:42:19Z","dateModified":"2026-12-02"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Courtin to Charles X Gustav 1657","item":"https://cyphersolver.com/courtin1657.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+  <div class="cipherstrip" translate="no">55 8&#772; 77&#772; 8&#772; 68&#776; 6 59&#776; 86&#776; 80&#772; 8 4&#772; 84 &rarr; da r me r se c re te ment e n France &nbsp;|&nbsp; 84 = France &middot; 95 = guerre &middot; 8 = e, 8&#772; = r</div>
+  <p class="kicker">Paris &rarr; Charles X Gustav &middot; French nomenclator of marked numbers &middot; 29 June 1657 &middot; key from the clear text, not validated</p>
+  <h1>Courtin to Charles X Gustav, Paris, 29 June 1657</h1>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">The Swedish resident in Paris sent the King of Sweden, in cipher, a French commodore&rsquo;s plan to burn the Danish fleet; a key rebuilt from the clear words of the letter gives almost every cipher word, but its one test failed.</p>
+  <p class="meta">Brice Dudout &middot; posted <time datetime="2026-12-02">2 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#dudout">Brice Dudout</a> (new cipher with solution)</p><!-- /credits -->
+<div class="seal solved" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letter">The letter</a><a href="#cipher">The cipher and the key</a><a href="#test">The test of the key</a><a href="#reading">What the cipher says</a><a href="#r4201">Not the key R4201</a><a href="#open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete</span></p>
+<dl>
+<dt>The letter</dt><dd>Antoine de Courtin, Swedish resident in Paris, to Charles X Gustav, Paris, 29 June 1657: a French letter in clear with about 47 lines of cipher (551 cipher units) set into it, and no decipherment.</dd>
+<dt>Where</dt><dd>Riksarkivet, Stockholm, SE/RA/2105/I/A/11/14 (R0003500), Diplomatica Gallica, ff. 66&ndash;68 (images 068&ndash;070). The only cipher in Courtin&rsquo;s letters to the King of 1657&ndash;1660. No DECODE record found (basic search).</dd>
+<dt>The cipher</dt><dd>One- and two-figure numbers, bare or with a bar, diaeresis or circumflex above; each number with its mark is its own unit, for a letter (8 = e, 8&#772; = r), a syllable (69&#776; = si) or a word (84 = France). 89 different units, no word division.</dd>
+<dt>How the key was found</dt><dd>Brice Dudout&rsquo;s AI agents rebuilt the key by hand from words the clear text calls for (Duquesne, Dannemarc, le Sund, l&rsquo;Elbe&hellip;) on images 068&ndash;069 and froze it. Its pre-registered test on image 070 failed (0.814 against 0.85), so the key is not validated.</dd>
+<dt>What it says</dt><dd>Abraham Duquesne, who had served under Marshal Wrangel against Denmark, proposes &ldquo;d&rsquo;armer secretement en France quelques vaisseaux de guerre et quelques brulots&rdquo; to surprise and burn the Danish fleet in the Elbe or the Sound.</dd>
+<dt>Still open</dt><dd>One word twice (&ldquo;des &lsaquo;19&rsaquo;s&rdquo;) and one noun are not read; the key needs a fresh test on another document in the same cipher. The Riksarkivet key R4201 is a different code.</dd>
+<dt>Credit</dt><dd>Brice Dudout found the letter, set the protocol (two blind transcriptions, a frozen key, a timestamped pre-registration) and answered a blind sign check; AI agents (Claude Opus 5.5) run by him transcribed, built the key, measured and read it (pull request #1164).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>Riksarkivet volume SE/RA/2105/I/A/11/14 holds the letters of Antoine de Courtin, Swedish resident in Paris, to Charles X Gustav for 1657&ndash;1660 (347 images). Brice Dudout&rsquo;s agents looked at every image: the letter dated &ldquo;A Paris le 29 Juin 1657&rdquo; and signed De Courtin (ff. 66&ndash;68) is the only one with cipher. Its cipher runs from the last four lines of image 068 (right page) to the upper half of image 070 (left page), about 47 lines set among the clear. No decipherment is written over it, and the volume has no other cipher to compare: the passages marked &ldquo;c&rdquo; in the margin of the 1658 letters are in clear. The neighbouring volume (R0003501) has no cipher either.</p>
+<p>Two transcription passes were made blind, by agents with no key and no idea of the content, and reconciled on full-resolution crops: 551 units, 89 different. The transcription was frozen (<code translate="no">T-C1657.txt</code>) and split before any key was built: images 068&ndash;069 (449 units) for building the key, image 070 (102 units) held back for the test.</p>
+
+<h2 id="cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>The units are numbers of one or two figures, bare or with a mark above: a bar, a diaeresis, a circumflex, and once a double stroke. A number with a mark is a different unit from the bare number. Units stand for letters (8 = e, 8&#772; = r, 4&#772; = n, 4&#776; = t, 9&#772; = s, 3 = i), syllables (69&#776; = si, 68&#776; = se, 58&#776; = ra, 77&#772; = me, 54 = d&eacute;) and words (59 = du, 56 = de, 52 = dans, 84 = France, 95 = guerre, 27&#776; = pour, 63 = dit). Some letters have several units (53 and 56 are both de; 9&#772; and 9&#776; are both s).</p>
+<p>A hill-climbing solver for homophonic ciphers did not converge on images 068&ndash;069, though it did on a synthetic control; the agents then built the key by hand from words the clear sentence calls for: &ldquo;sieur&rdquo;, &ldquo;en course&rdquo;, &ldquo;en louer&rdquo;, &ldquo;vaisseaux&rdquo;, &ldquo;armeroit&rdquo;, &ldquo;par stratagesme et par surprise&rdquo;, &ldquo;Duquesne&rdquo; (six times), &ldquo;Dannemarc&rdquo;, &ldquo;Danois&rdquo;, &ldquo;le Sund&rdquo;, &ldquo;l&rsquo;Elbe&rdquo;. 78 units were given a value and the key was frozen (<code translate="no">KEY-A-1657.json</code>). Eight more values were proposed later, from the sense of the sentence (seven of them on image 070); they are listed apart in <code translate="no">key_post_freeze.json</code> and none has been tested: 97 = ga in {gardes}, 56&#776; = rupture and 74 = Roy are probable; 10&#770; = vi, 35&#776; = pe, 3&#772; = m, 63&#772; = luy and 45&#776; = qui are counted as sure by sense.</p>
+
+<h2 id="test"><span class="num">03</span> The test of the key</h2>
+<p>Before any unit of image 070 was decoded, the measure was written down and timestamped (pre-registration SHA-256 8b35e501&hellip;5758, RFC 3161 stamp by freetsa.org, 2 December 2026, 00:06:39 GMT). With no decipherment to compare against, it scores how much of the decode is covered by French words: S1, a graded word cover, must reach 0.85, and S2, the cover by words of five letters or more, must beat the best of 200 keys made by permuting the key&rsquo;s values by at least 0.30.</p>
+<table>
+<tr><th></th><th>value</th></tr>
+<tr><td>held-out portion</td><td>image 070, 102 units</td></tr>
+<tr><td>S1 (bar 0.85)</td><td>0.8138</td></tr>
+<tr><td>S2</td><td>0.4069</td></tr>
+<tr><td>200 permuted keys (S2)</td><td>best 0.3745, mean 0.1031</td></tr>
+<tr><td>verdict</td><td><b>fail</b></td></tr>
+<tr><td>the same measure on images 068&ndash;069</td><td>S1 0.906, S2 margin +0.280</td></tr>
+</table>
+<p>The key <b>failed</b> its test, and the held-out page is used up. The test was weak: on its own training pages the key also falls short of the S2 margin. So the test neither refutes the key nor confirms it, and the key is recorded as recovered and not validated. A fresh test needs another document in the same cipher.</p>
+
+<h2 id="reading"><span class="num">04</span> What the cipher says</h2>
+<figure class="creveal" data-src="reveal/courtin1657.json"></figure>
+<p>Decoded with the key, image 070 included, the cipher completes every clear sentence around it. Of 216 cipher words (about 916 letters), 207 are sure, 5 are probable (in braces), 1 has a supplied letter and 3 are not read: 213 of 216 (98.6%) by sense, 207 of 216 (95.8%) sure. Below, the cipher is in bold and the clear text carries the sense.</p>
+<blockquote><p>Ce projet est <b>d&rsquo;armer secretement en France quelques vaisseaux de {guerre} et quelques brulots pour aller surprendre la flotte du Danois, ou dans l&rsquo;Elbe ou dans le Sund, et la brusler, {personne} [ne] se doutant de rien de ce cost&eacute;-cy</b>.</p></blockquote>
+<p>&ldquo;The plan is to arm secretly in France some warships and fireships, to go and surprise the Danish fleet, either in the Elbe or in the Sound, and burn it, nobody suspecting anything from this side.&rdquo;</p>
+<p>Courtin recommends <b>&ldquo;sieur Duquesne, chef d&rsquo;escadre de marine&rdquo;</b>, who had opened his mind to Marshal Wrangel, under whom he served in the last war <b>&ldquo;contre ce Royaume-l&agrave;&rdquo;</b>. Duquesne knows <b>&ldquo;les costes et la disposition de la marine du Dannemarck&rdquo;</b>. Ships could be had from the Court free of charge and armed at the King&rsquo;s cost, or hired from private owners whom <b>&ldquo;ledit Duquesne&rdquo;</b> knows; Duquesne himself is used to fitting out <b>&ldquo;des &lsaquo;19&rsaquo;s&rdquo;</b> to go <b>&ldquo;en course&rdquo;</b>, in which the Cardinal and the great of the kingdom take shares. An estimate of costs is enclosed. The Sound needs as many ships as the memorandum marks, the Elbe fewer. Great strokes are made <b>&ldquo;par stratagesme et par surprise&rdquo;</b>. Duquesne will not leave for Prussia or Pomerania before he knows the King&rsquo;s mind, lest <b>&ldquo;les Danois ne prissent ombrage de luy&rdquo;</b>, for everything depends <b>&ldquo;du secret et de l&rsquo;a[d]resse&rdquo;</b>.</p>
+<p>The reading was reviewed as sentences for the project (grade A: coherent, holes scattered); the contributor&rsquo;s own agents had graded it B. The full reading with its English translation is in the Full texts below.</p>
+
+<h2 id="r4201"><span class="num">05</span> Not the key R4201</h2>
+<p>The one key named as a possible match was DECODE record 4201, Riksarkivet &ldquo;Chifferklaver l&aring;da II 82&rdquo;, dated 1657, four pages, catalogued as a key with simple and homophonic substitution and a nomenclator, and filed with a collection of keys of Axel Oxenstierna&rsquo;s correspondence. The write-up was held until it was checked. Its four page images (DECODE login) were opened on 2 December 2026.</p>
+<p>R4201 is a German memorial addressed on the outside &ldquo;Dienstliches Memoriale an den Herrn Reichs Canzlern etc.&rdquo;, with a postscript signed &ldquo;Cyprianus Bullenkopf&rdquo; (the archive&rsquo;s folder adds &ldquo;C. von Below 1657&rdquo;). It proposes about 25 cover letters, signs and cover names for princes, states and towns: the Emperor A or M, the King of Sweden C or Z, the King of Denmark B or Y, the Elector of Saxony N or &ldquo;der A. J&auml;germeister&rdquo;, the King of Poland H or &ldquo;der Schwager&rdquo;, the Hanse towns P or &ldquo;die Creditores&rdquo;, with Creditor 1 to 6 for L&uuml;beck, Bremen, Hamburg, Rostock, Stralsund and Wismar. It has no French, no letter or syllable values and no number above 6. The only signs it shares with Courtin&rsquo;s key are the numerals 1 to 6, and all six disagree (4 is Rostock there, a in Courtin&rsquo;s key). <b>It is a different key</b>, and says nothing for or against the reading.</p>
+<p>The 1657 on its folder is doubtful: the princes it names (a Duke Hans Albrecht, taken here for Hans Albrecht II of Mecklenburg, who died in 1636; a King of Poland married to two sisters of the House of Austria, taken here for Sigismund III, who died in 1632) point to the years before 1632. (This dating is an inference from the document and was not checked in the literature.)</p>
+
+<h2 id="open"><span class="num">06</span> What remains open</h2>
+<ul>
+<li>&ldquo;des &lsaquo;19&rsaquo;s&rdquo;, twice: unit 19 occurs only in this word; &ldquo;voyages&rdquo;, &ldquo;armemens&rdquo; and &ldquo;ports&rdquo; were tried without proof.</li>
+<li>The noun in &ldquo;sur le pied de la &lsaquo;78&#772; 58&#776; 5&#776; 86&#776;&rsaquo; de France&rdquo;: 78&#772; occurs once.</li>
+<li>Five probable words, each from a unit seen once: {guerre}, {personne}, {gardes}, {rupture}, {Roys}; and the supplied d of &ldquo;a[d]resse&rdquo;, where the unit 7&quot; has no value.</li>
+<li>The key: its one test failed and the eight later values are untested. A fresh test needs another document in the same cipher, for instance the intercepted Schlippenbach and Courtin papers of 1655&ndash;56 at the AGAD in Warsaw (10/300/0/22/300).</li>
+<li>Print: Jal&rsquo;s <i>Abraham Du Quesne et la marine de son temps</i> (1873), checked on 3 December 2026, neither prints nor deciphers this letter. It quotes Du Quesne&rsquo;s letters to Marshal Wrangel of 5 April 1657, which mention &ldquo;expédients&rdquo; proposed to Tott that Jal could not identify (&ldquo;Nous n&rsquo;avons pu savoir en quoi consistaient ces expédients&rdquo;), and of 5 May 1657, which ask about the Danish armament and Danish forces on the Elbe (tome I pp. 214&ndash;215). That fits the plan; that the &ldquo;expédients&rdquo; are this plan is an inference. WAINUT was not checked.</li>
+<li>A blind sign check by Brice Dudout (19 doubtful signs, 3 hidden controls, all 3 right) confirmed 17 signs and corrected 2, without changing the count. He is the contributor, not an independent reader; the transcription was not checked against the images by anyone else.</li>
+</ul>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>29 June 1657, cipher passages of images 068-070</h3>
+<p>Courtin recommends Abraham Duquesne and his secret plan to arm warships and fireships in France, surprise the Danish fleet in the Elbe or the Sound and burn it; ships lent by the Court or hired from private owners known to Duquesne, who himself fits out privateers in which Mazarin and the great of the kingdom take shares; an estimate of costs is enclosed; Duquesne waits for the King&#x27;s orders before travelling to Prussia or Pomerania, lest the Danes take alarm.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/courtin1657/dudout/transcription/T-C1657-v2.txt">T-C1657-v2.txt</a></p><pre translate="no"># v2 (02/12, planche courtin-0312) : v069d.L8 86 → 86: (M2) ; v070g.L9 7: → 7&quot; (S5). T-C1657.txt intact.
+v068d.L1: | 69: 8 5: 8- 59 44: 9- 92- 6 22- 9 54 40 7 59: 53 76- 60: 92-
+v068d.L2: | 56 55 4- 92- 76- 8- 6 69: 8 2- 59- 68:
+v068d.L3: 53 6 58- 59: 4 58- 88 4- |
+v069g.L1: | 43 4- 4: 59: 41 61: 8: 4 5: 77- 58- |
+v069g.L2: 59- 63 69: 8 5: 8- 59 44: 9- 92- |
+v069g.L3: 59- 9- 43 9- 86: 9- 8 4: 58- 57 9- 37: 69: 87: 12: 56 58- 76- 60:
+v069g.L4: 92- 59 55 4- 92- 76- 8- 6 1- |
+v069g.L5: | 67: 4- 9- 44: 59- 9- 55 94- 3 9-
+v069g.L6: 38: 3 9- 68: 4- 4: 68: 4- 54 88 8 8- 8 4- |
+v069g.L7: | 55 8- 77- 8- 68: 6 59: 86: 80- 8 4- 84 44: 2- 44: 9-
+v069g.L8: 98: 3 9- 68: 4 5: 7: 53 95 8 4: 44: 2- 44: 9- 5 62: 61- 4: 9: 27:
+v069g.L9: 4 2- 59- 8- 71: 8- 6- 59: 4- 7 59: 58- 9 61- 4: 86: 59 55 94- 3 9-
+v069g.L10: 5- 5: 52 59- 2- 27 5- 5: 52 59- 71: 4- 7 8 4: 58- 5 62: 9- 59-
+v069g.L11: 8- 47 34^ 92- 68: 58 5: 84: 56 60: 8 4- 53 41 43 9- 86: 42
+v069g.L12: | 71: 8- 68: 9- 97 8-
+v069g.L13: 54 | 55 8- 77- 8- 8 4- 84 |
+v069g.L14: | 8 4- 38: 3 9- 68: 60: 8 4- 9- 40 11^ 3 8- |
+v069g.L15: | 41 59 44: 9- 92- |
+v069g.L16: 54 19 9: | 8 4- 43 5: 8- 68: |
+v069d.L1: | 5- 5 86: 93- 8-
+v069d.L2: 44: 2- 44: 9- 98: 3 9- 68: 4 5: 7: 53 58- 43 5: 8- |
+v069d.L3: | 4 8- 77- 61: 3 4: |
+v069d.L4: | 8 4- 61- 5: 8 8- |
+v069d.L5: | 59- 63 59 44: 9- 92- |
+v069d.L6: | 54
+v069d.L7: 19 9: 53 41 4: 86: 77- 8- |
+v069d.L8: | 58- 78- 58: 5: 86: 56
+v069d.L9: 84 58 4- 4: 34- 36- 3 4- 4: 9: 3 42 5: 92- 43 6- 36: 8 |
+v069d.L10: | 59- 4- 4: 59: 6- 60: 68: 59 71: 4- 7 |
+v069d.L11: 4 5: 84: 56 98: 3 9- 68: 4 5: 7: 46 32- 8 4- 76- 8- 44: 52
+v069d.L12: 74: 77- 79- 3 59: 27: 41 2- 59- 56 59- 2- 27 59- 44: 2-
+v069d.L13: 59- 63 59 44: 9- 92- 71: 6- 37: 68: 44: 59- 55 94- 3 9- 92-
+v069d.L14: 76- 4- 44: 58: |
+v069d.L15: | 28: 9- 4: 58: 85: 98 9- 77-
+v069d.L16: 8 4: 28: 71: 8- 6- 60: 68: | 59 43 9- 86: 53 84
+v069d.L17: | 4 58- 9 61- 86: 55 94- 3 68: 67:
+v069d.L18: 4- 9- 44: 2- 59- 4 8: 4: 60- 8 5: 56 68: 4- 58 5: 86: 8- |
+v069d.L19: | 59 63 69: 8 5: 8- 59 44: 9- 92-
+v070g.L1: | 53 77- 8- 56 35: 4- 56 4- 4:
+v070g.L2: 69: 58- 56: 71: 8- 10^ 8 4- 4: 59: 59- 9- 53 5: 7: 74 9: |
+v070g.L3: | 41 4: 86: 8 4- 4: 59: 6- 60:
+v070g.L4: 68: | 57 42 8 4- 6- 62:
+v070g.L5: 9- 68: 5- 5: 8 4- 37: 77- 58: 93- 8 59- 9- 55 94- 3 9- 92-
+v070g.L6: 6- 60: 9- 68: 4- 4: 5- 3- 5 58: 98 53 63- 45: 2- 9: 43 4- 94- 3
+v070g.L7: 9- 68: 4- 4: |
+v070g.L8: | 74: 43 5: 6- 45: |
+v070g.L9: 68: 6 59: 4: 8 4: 56 58- 7 7&quot; 59: 9- 68: |</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/courtin1657/dudout/decryption.txt">decryption.txt</a></p><pre translate="no"># Courtin to Charles X Gustav, Paris, 29 June 1657 - Riksarkivet SE/RA/2105/I/A/11/14 (R0003500), images 068 (right) to 070 (left)
+# Unedited output of measure/KEY-A-1657.json (SHA-256 3113f2a2...357b, built on images 068-069 only) applied to
+# transcription/T-C1657-v2.txt (the frozen T-C1657.txt with the two plate corrections of 2 Dec 2026).
+# Notation: &#x27;:&#x27; diaeresis, &#x27;-&#x27; bar, &#x27;^&#x27; circumflex, &#x27;&quot;&#x27; double stroke over the number. &#x27;|&#x27; = cipher stretch begins/ends
+# (clear text between). &#x27;?&#x27; = unit not in the frozen key. Lines v070g.* are the held-out portion (measured once, FAIL).
+
+v068d.L1: | 69:=si 8=e 5:=u 8-=r 59=du 44:=que 9-=s 92-=ne 6=c 22-=he 9=f 54=dé 40=ca 7=d 59:=re 53=de 76-=ma 60:=ri 92-=ne
+v068d.L2: | 56=de 55=da 4-=n 92-=ne 76-=ma 8-=r 6=c 69:=si 8=e 2-=l 59-=le 68:=se
+v068d.L3: 53=de 6=c 58-=la 59:=re 4=a 58-=la 88=fi 4-=n |
+v069g.L1: | 43=co 4-=n 4:=t 59:=re 41=ce 61:=ro 8:=y 4=a 5:=u 77-=me 58-=la |
+v069g.L2: 59-=le 63=dit 69:=si 8=e 5:=u 8-=r 59=du 44:=que 9-=s 92-=ne |
+v069g.L3: 59-=le 9-=s 43=co 9-=s 86:=te 9-=s 8=e 4:=t 58-=la 57=di 9-=s 37:=po 69:=si 87:=ti 12:=on 56=de 58-=la 76-=ma 60:=ri
+v069g.L4: 92-=ne 59=du 55=da 4-=n 92-=ne 76-=ma 8-=r 6=c 1-=k |
+v069g.L5: | 67:=sa 4-=n 9-=s 44:=que 59-=le 9-=s 55=da 94-=no 3=i 9-=s
+v069g.L6: 38:=pu 3=i 9-=s 68:=se 4-=n 4:=t 68:=se 4-=n 54=dé 88=fi 8=e 8-=r 8=e 4-=n |
+v069g.L7: | 55=da 8-=r 77-=me 8-=r 68:=se 6=c 59:=re 86:=te 80-=ment 8=e 4-=n 84=france 44:=que 2-=l 44:=que 9-=s
+v069g.L8: 98:=va 3=i 9-=s 68:=se 4=a 5:=u 7:=x 53=de 95=guerre 8=e 4:=t 44:=que 2-=l 44:=que 9-=s 5=b 62:=ru 61-=lo 4:=t 9:=s 27:=pour
+v069g.L9: 4=a 2-=l 59-=le 8-=r 71:=su 8-=r 6-=p 59:=re 4-=n 7=d 59:=re 58-=la 9=f 61-=lo 4:=t 86:=te 59=du 55=da 94-=no 3=i 9-=s
+v069g.L10: 5-=o 5:=u 52=dans 59-=le 2-=l 27=be 5-=o 5:=u 52=dans 59-=le 71:=su 4-=n 7=d 8=e 4:=t 58-=la 5=b 62:=ru 9-=s 59-=le
+v069g.L11: 8-=r 47=per 34^=son 92-=ne 68:=se 58=do 5:=u 84:=tant 56=de 60:=ri 8=e 4-=n 53=de 41=ce 43=co 9-=s 86:=te 42=cy
+v069g.L12: | 71:=su 8-=r 68:=se 9-=s 97=? 8-=r
+v069g.L13: 54=dé | 55=da 8-=r 77-=me 8-=r 8=e 4-=n 84=france |
+v069g.L14: | 8=e 4-=n 38:=pu 3=i 9-=s 68:=se 60:=ri 8=e 4-=n 9-=s 40=ca 11^=vo 3=i 8-=r |
+v069g.L15: | 41=ce 59=du 44:=que 9-=s 92-=ne |
+v069g.L16: 54=dé 19=? 9:=s | 8=e 4-=n 43=co 5:=u 8-=r 68:=se |
+v069d.L1: | 5-=o 5=b 86:=te 93-=ni 8-=r
+v069d.L2: 44:=que 2-=l 44:=que 9-=s 98:=va 3=i 9-=s 68:=se 4=a 5:=u 7:=x 53=de 58-=la 43=co 5:=u 8-=r |
+v069d.L3: | 4=a 8-=r 77-=me 61:=ro 3=i 4:=t |
+v069d.L4: | 8=e 4-=n 61-=lo 5:=u 8=e 8-=r |
+v069d.L5: | 59-=le 63=dit 59=du 44:=que 9-=s 92-=ne |
+v069d.L6: | 54=dé
+v069d.L7: 19=? 9:=s 53=de 41=ce 4:=t 86:=te 77-=me 8-=r |
+v069d.L8: | 58-=la 78-=? 58:=ra 5:=u 86:=te 56=de
+v069d.L9: 84=france 58=do 4-=n 4:=t 34-=ie 36-=jo 3=i 4-=n 4:=t 9:=s 3=i 42=cy 5:=u 92-=ne 43=co 6-=p 36:=i 8=e |
+v069d.L10: | 59-=le 4-=n 4:=t 59:=re 6-=p 60:=ri 68:=se 59=du 71:=su 4-=n 7=d |
+v069d.L11: 4=a 5:=u 84:=tant 56=de 98:=va 3=i 9-=s 68:=se 4=a 5:=u 7:=x 46=qu 32-=il 8=e 4-=n 76-=ma 8-=r 44:=que 52=dans
+v069d.L12: 74:=le 77-=me 79-=mo 3=i 59:=re 27:=pour 41=ce 2-=l 59-=le 56=de 59-=le 2-=l 27=be 59-=le 44:=que 2-=l
+v069d.L13: 59-=le 63=dit 59=du 44:=que 9-=s 92-=ne 71:=su 6-=p 37:=po 68:=se 44:=que 59-=le 55=da 94-=no 3=i 9-=s 92-=ne
+v069d.L14: 76-=ma 4-=n 44:=que 58:=ra |
+v069d.L15: | 28:=par 9-=s 4:=t 58:=ra 85:=ta 98=ge 9-=s 77-=me
+v069d.L16: 8=e 4:=t 28:=par 71:=su 8-=r 6-=p 60:=ri 68:=se | 59=du 43=co 9-=s 86:=te 53=de 84=france
+v069d.L17: | 4=a 58-=la 9=f 61-=lo 86:=te 55=da 94-=no 3=i 68:=se 67:=sa
+v069d.L18: 4-=n 9-=s 44:=que 2-=l 59-=le 4=a 8:=y 4:=t 60-=li 8=e 5:=u 56=de 68:=se 4-=n 58=do 5:=u 86:=te 8-=r |
+v069d.L19: | 59=du 63=dit 69:=si 8=e 5:=u 8-=r 59=du 44:=que 9-=s 92-=ne
+v070g.L1: | 53=de 77-=me 8-=r 56=de 35:=? 4-=n 56=de 4-=n 4:=t
+v070g.L2: 69:=si 58-=la 56:=? 71:=su 8-=r 10^=? 8=e 4-=n 4:=t 59:=re 59-=le 9-=s 53=de 5:=u 7:=x 74=? 9:=s |
+v070g.L3: | 41=ce 4:=t 86:=te 8=e 4-=n 4:=t 59:=re 6-=p 60:=ri
+v070g.L4: 68:=se | 57=di 42=cy 8=e 4-=n 6-=p 62:=ru
+v070g.L5: 9-=s 68:=se 5-=o 5:=u 8=e 4-=n 37:=po 77-=me 58:=ra 93-=ni 8=e 59-=le 9-=s 55=da 94-=no 3=i 9-=s 92-=ne
+v070g.L6: 6-=p 60:=ri 9-=s 68:=se 4-=n 4:=t 5-=o 3-=? 5=b 58:=ra 98=ge 53=de 63-=? 45:=? 2-=l 9:=s 43=co 4-=n 94-=no 3=i
+v070g.L7: 9-=s 68:=se 4-=n 4:=t |
+v070g.L8: | 74:=le 43=co 5:=u 6-=p 45:=? |
+v070g.L9: 68:=se 6=c 59:=re 4:=t 8=e 4:=t 56=de 58-=la 7=d 7&quot;=? 59:=re 9-=s 68:=se |
+
+Run together (one line per manuscript line):
+
+| si e u r du que s ne c he f dé ca d re de ma ri ne
+| de da n ne ma r c si e l le se
+de c la re a la fi n |
+| co n t re ce ro y a u me la |
+le dit si e u r du que s ne |
+le s co s te s e t la di s po si ti on de la ma ri
+ne du da n ne ma r c k |
+| sa n s que le s da no i s
+pu i s se n t se n dé fi e r e n |
+| da r me r se c re te ment e n france que l que s
+va i s se a u x de guerre e t que l que s b ru lo t s pour
+a l le r su r p re n d re la f lo t te du da no i s
+o u dans le l be o u dans le su n d e t la b ru s le
+r per son ne se do u tant de ri e n de ce co s te cy
+| su r se s ? r
+dé | da r me r e n france |
+| e n pu i s se ri e n s ca vo i r |
+| ce du que s ne |
+dé ? s | e n co u r se |
+| o b te ni r
+que l que s va i s se a u x de la co u r |
+| a r me ro i t |
+| e n lo u e r |
+| le dit du que s ne |
+| dé
+? s de ce t te me r |
+| la ? ra u te de
+france do n t ie jo i n t s i cy u ne co p i e |
+| le n t re p ri se du su n d |
+a u tant de va i s se a u x qu il e n ma r que dans
+le me mo i re pour ce l le de le l be le que l
+le dit du que s ne su p po se que le da no i s ne
+ma n que ra |
+| par s t ra ta ge s me
+e t par su r p ri se | du co s te de france
+| a la f lo te da no i se sa
+n s que l le a y t li e u de se n do u te r |
+| du dit si e u r du que s ne
+| de me r de ? n de n t
+si la ? su r ? e n t re le s de u x ? s |
+| ce t te e n t re p ri
+se | di cy e n p ru
+s se o u e n po me ra ni e le s da no i s ne
+p ri s se n t o ? b ra ge de ? ? l s co n no i
+s se n t |
+| le co u p ? |
+se c re t e t de la d ? re s se |</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/courtin1657/dudout/reading_29jun1657.md">reading_29jun1657.md</a></p><pre translate="no"># Reading: Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657 (cipher passages of images 068-070)
+
+Riksarkivet SE/RA/2105/I/A/11/14 (R0003500), Diplomatica Gallica, images 068 (right page, bottom) to 070 (left page),
+ff. 66-68. 551 cipher units in 216 words, inserted in a French letter written in clear. Key: `measure/KEY-A-1657.json`,
+built on images 068-069 only and **not validated** (the pre-registered test on image 070 failed, see `README.md`).
+Raw decode: `decryption.txt`. French reading sheet with the same text: `FICHE-LECTURE.md`.
+
+Marks: the **bold** words are the cipher passages (decrypted); the rest is the clear text of the letter, given only to
+carry the sense. Inside the bold: plain = sure; {word} = probable (a unit seen once, value imposed by the sense);
+[x] = letter supplied; ‹19›, ‹78̄ 58̈ 5̈ 86̈› = unresolved (cipher units kept). `[…]` = clear text left out here.
+
+## Reading (French, spelling of the letter)
+
+Sire, Vostre Majesté a desja entendu parler du zele du **sieur Duquesne, chef d&#x27;escadre de marine**, pour le service de
+V. M. en cas qu&#x27;il luy soit utile en cette guerre **de Dannemarc, si elle se declare a la fin**. Il s&#x27;en est ouvert à
+M. le Mareschal Wrangel, sous lequel il a servy en la derniere guerre **contre ce Royaume-là**, et dont il est beaucoup
+estimé pour les belles actions qu&#x27;il fit. […] Je prens la liberté de luy faire cette lettre en particulier sur ce sujet.
+
+**Ledit sieur Duquesne**, qui connoit parfaitement **les costes et la disposition de la marine du Dannemarck**, soustient
+qu&#x27;il y a deux coups de maistre à faire **sans que les Danois puissent s&#x27;en desfier en** aucune maniere, en les prenant
+comme il en faict le projet.
+
+Ce projet est **d&#x27;armer secretement en France quelques vaisseaux de {guerre} et quelques brulots pour aller surprendre la
+flotte du Danois, ou dans l&#x27;Elbe ou dans le Sund, et la brusler, {personne} ne se doutant de rien de ce costé-cy**.
+
+Il est certain qu&#x27;il ne seroit jamais **sur ses {gardes}**. Or **d&#x27;armer en France**, cela se peut sans que personne
+**en puisse rien sçavoir** […] que **ce Duquesne** mesme a accoustumé de faire **des ‹19›s** pour aller **en course**,
+dans lesquels M. le Cardinal et les plus huppez du Royaume prennent part.
+
+Il dit que nous pourrions **obtenir quelques vaisseaux de la cour** gratuitement, lesquels Vostre Majesté **armeroit**
+apres à ses despens. On pourroit aussy **en louer** d&#x27;autres des particuliers que **ledit Duquesne** connoit &amp; sçait
+estre propres à cette expedition.
+
+Et pour ce sujet, afin qu&#x27;elle ayt une entiere connoissance **des ‹19›s de cette mer**, je luy ay fait faire un estat de
+despence sur le pied de **la ‹78̄ 58̈ 5̈ 86̈› de France, dont je joints icy une copie**.
+
+Pour **l&#x27;entreprise du Sund** il est besoin d&#x27;avoir **autant de vaisseaux qu&#x27;il en marque dans le memoire ; pour celle de
+l&#x27;Elbe, laquelle, dit Duquesne, suppose que le Danois ne manquera** pas de fermer, il en faudroit moins. […]
+
+[…] quand je pense que les grands coups ne se font le plus souvent que **par stratagesme et par surprise** ; que l&#x27;on peut
+**du costé de France** donner aisement l&#x27;avanie **à la flote danoise sans qu&#x27;elle ayt lieu de s&#x27;en douter** ; […]
+
+Pour ce qui est **dudit sieur Duquesne**, cette entreprise luy paroit si possible, à luy qui sçait que toutes les actions
+**de mer dependent** du destin et du hazard, […] d&#x27;aller offrir son service à Vostre Majesté **si la {rupture} survient
+entre les deux {Roys}**.
+
+Il n&#x27;a pas voulu partir que premierement il n&#x27;eust sceu si V. M. embrasseroit **cette entreprise**, de peur que, s&#x27;il
+alloit &amp; venoit **d&#x27;icy en Prusse ou en Pomeranie, les Danois ne prissent ombrage de luy, qu&#x27;ils connoissent**
+particulierement, et qu&#x27;apres ils rompissent **le coup, qui** despend tout à fait du **secret et de l&#x27;a[d]resse**.
+
+## English translation
+
+Sire, Your Majesty has already heard of the zeal of **Monsieur Duquesne, commodore (&quot;chef d&#x27;escadre&quot;) of the navy**, for
+Your Majesty&#x27;s service, should he be of use in this war **with Denmark, if it is declared in the end**. He has opened his
+mind to Marshal Wrangel, under whom he served in the last war **against that kingdom**, and who thinks highly of him for
+the fine deeds he did. [...] I take the liberty of writing this letter to Your Majesty privately on the matter.
+
+**The said Monsieur Duquesne**, who knows perfectly **the coasts and the state of the navy of Denmark**, holds that there
+are two master strokes to be made **without the Danes being able to suspect it** in any way, if they are taken as he
+plans.
+
+The plan is **to arm secretly in France some ships of {war} and some fireships, to go and surprise the Danish fleet,
+either in the Elbe or in the Sound, and burn it, {nobody} suspecting anything from this side**.
+
+It is certain that the Dane would never be **on his {guard}**. And **to arm in France** can be done without anybody
+**being able to know anything of it** [...] since **this Duquesne** himself is used to fitting out **‹19›s** to go
+**privateering**, in which the Cardinal and the greatest of the kingdom take shares.
+
+He says that we could **obtain some ships from the Court** free of charge, which Your Majesty **would arm** afterwards at
+your own cost. Others could also **be hired** from private owners whom **the said Duquesne** knows and knows to be fit
+for this expedition.
+
+And for that purpose, so that Your Majesty may have a full knowledge **of the ‹19›s of this sea**, I have had an estimate
+of costs made on the footing of **the ‹...› of France, of which I enclose a copy here**.
+
+For **the enterprise of the Sound** one needs **as many ships as he marks in the memorandum; for that of the Elbe, which,
+Duquesne says, assumes that the Dane will not fail** to close it, fewer would be needed. [...]
+
+[...] when I think that great strokes are most often made only **by stratagem and by surprise**; that one can easily,
+**from the side of France**, deal a blow **to the Danish fleet without its having any cause to suspect it**; [...]
+
+As for **the said Monsieur Duquesne**, this enterprise seems to him so feasible, to him who knows that all actions **at sea
+depend** on fate and chance, [...] to go and offer his service to Your Majesty **if the {rupture} comes between the two
+{Kings}**.
+
+He would not leave before knowing whether Your Majesty would take up **this enterprise**, for fear that, if he went back
+and forth **from here to Prussia or Pomerania, the Danes, who know him**, would take umbrage at him and afterwards spoil
+**the stroke, which** depends entirely on **secrecy and skill**.
+
+## Count (Daniel Bourdeau&#x27;s rule)
+
+- Cipher passages: **216 words**, about **916 letters** (above the 300-character floor).
+- Unresolved ‹›: 3 words (the word ‹19›s twice, and the noun after &quot;sur le pied de la&quot;). Probable {}: 5 ({guerre},
+  {personne}, {gardes}, {rupture}, {Roys}). Supplied letter []: 1 (a[d]resse).
+- **Read by sense: 213/216 = 98.6 %.** Sure words only (probable and supplied counted as holes): 207/216 = 95.8 %.
+- The blind sign plate of 2 Dec 2026 (`plate-0312/`) changed no word&#x27;s category.
+
+## Why these values
+
+- Sure anchors: &quot;sieur&quot; (69̈ 8 5̈ 8̄), &quot;Duquesne&quot; (59 44̈ 9̄ 92̄, six times), &quot;course&quot;, &quot;louer&quot;, &quot;vaisseaux&quot; (three
+  times), &quot;armeroit&quot;, &quot;par stratagesme et par surprise&quot;, &quot;surprendre&quot;, &quot;Dannemarc(k)&quot; (twice), &quot;Danois&quot; (four times),
+  &quot;Sund&quot; (twice), &quot;l&#x27;Elbe&quot; (twice), &quot;secretement&quot;, &quot;obtenir&quot;, &quot;disposition&quot;, &quot;memoire&quot;, &quot;Prusse&quot;, &quot;Pomeranie&quot;. Every
+  unit of these words recurs elsewhere with the same value.
+- {guerre} = 95 (one occurrence; &quot;vaisseaux de guerre et quelques brulots&quot;; the sense imposes it).
+- {personne} = 47 34̂ (one occurrence; &quot;personne ne se doutant de rien&quot;).
+- {gardes} = 97 (one occurrence; &quot;sur ses gardes&quot;; 8̄ = r and 54 = des are confirmed elsewhere). 97 is not in the frozen
+  key: the value was proposed after it was frozen.
+- {rupture} = 56̈ and {Roys} = 74 (one occurrence each; &quot;si la rupture survient entre les deux Roys&quot;). Both units are in
+  the held-out portion and are not in the frozen key.
+- a[d]resse: the unit 7&quot; (a double stroke, read 7̈ by the first pass, corrected by the plate) has no established value;
+  the word is read by sense.
+- ‹19›: &quot;faire des ‹19›s pour aller en course&quot; / &quot;connoissance des ‹19›s de cette mer&quot;: the same word twice; &quot;voyages&quot;,
+  &quot;armemens&quot; and &quot;ports&quot; were tried without proof.
+- ‹78̄ 58̈ 5̈ 86̈›: &quot;estat de despence sur le pied de la ‹...› de France&quot;: probably a naval term (pay, rate); not read.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/courtin1657/dudout/reading_29jun1657.md">reading_29jun1657.md</a></p><pre translate="no"># Reading: Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657 (cipher passages of images 068-070)
+
+Riksarkivet SE/RA/2105/I/A/11/14 (R0003500), Diplomatica Gallica, images 068 (right page, bottom) to 070 (left page),
+ff. 66-68. 551 cipher units in 216 words, inserted in a French letter written in clear. Key: `measure/KEY-A-1657.json`,
+built on images 068-069 only and **not validated** (the pre-registered test on image 070 failed, see `README.md`).
+Raw decode: `decryption.txt`. French reading sheet with the same text: `FICHE-LECTURE.md`.
+
+Marks: the **bold** words are the cipher passages (decrypted); the rest is the clear text of the letter, given only to
+carry the sense. Inside the bold: plain = sure; {word} = probable (a unit seen once, value imposed by the sense);
+[x] = letter supplied; ‹19›, ‹78̄ 58̈ 5̈ 86̈› = unresolved (cipher units kept). `[…]` = clear text left out here.
+
+## Reading (French, spelling of the letter)
+
+Sire, Vostre Majesté a desja entendu parler du zele du **sieur Duquesne, chef d&#x27;escadre de marine**, pour le service de
+V. M. en cas qu&#x27;il luy soit utile en cette guerre **de Dannemarc, si elle se declare a la fin**. Il s&#x27;en est ouvert à
+M. le Mareschal Wrangel, sous lequel il a servy en la derniere guerre **contre ce Royaume-là**, et dont il est beaucoup
+estimé pour les belles actions qu&#x27;il fit. […] Je prens la liberté de luy faire cette lettre en particulier sur ce sujet.
+
+**Ledit sieur Duquesne**, qui connoit parfaitement **les costes et la disposition de la marine du Dannemarck**, soustient
+qu&#x27;il y a deux coups de maistre à faire **sans que les Danois puissent s&#x27;en desfier en** aucune maniere, en les prenant
+comme il en faict le projet.
+
+Ce projet est **d&#x27;armer secretement en France quelques vaisseaux de {guerre} et quelques brulots pour aller surprendre la
+flotte du Danois, ou dans l&#x27;Elbe ou dans le Sund, et la brusler, {personne} ne se doutant de rien de ce costé-cy**.
+
+Il est certain qu&#x27;il ne seroit jamais **sur ses {gardes}**. Or **d&#x27;armer en France**, cela se peut sans que personne
+**en puisse rien sçavoir** […] que **ce Duquesne** mesme a accoustumé de faire **des ‹19›s** pour aller **en course**,
+dans lesquels M. le Cardinal et les plus huppez du Royaume prennent part.
+
+Il dit que nous pourrions **obtenir quelques vaisseaux de la cour** gratuitement, lesquels Vostre Majesté **armeroit**
+apres à ses despens. On pourroit aussy **en louer** d&#x27;autres des particuliers que **ledit Duquesne** connoit &amp; sçait
+estre propres à cette expedition.
+
+Et pour ce sujet, afin qu&#x27;elle ayt une entiere connoissance **des ‹19›s de cette mer**, je luy ay fait faire un estat de
+despence sur le pied de **la ‹78̄ 58̈ 5̈ 86̈› de France, dont je joints icy une copie**.
+
+Pour **l&#x27;entreprise du Sund** il est besoin d&#x27;avoir **autant de vaisseaux qu&#x27;il en marque dans le memoire ; pour celle de
+l&#x27;Elbe, laquelle, dit Duquesne, suppose que le Danois ne manquera** pas de fermer, il en faudroit moins. […]
+
+[…] quand je pense que les grands coups ne se font le plus souvent que **par stratagesme et par surprise** ; que l&#x27;on peut
+**du costé de France** donner aisement l&#x27;avanie **à la flote danoise sans qu&#x27;elle ayt lieu de s&#x27;en douter** ; […]
+
+Pour ce qui est **dudit sieur Duquesne**, cette entreprise luy paroit si possible, à luy qui sçait que toutes les actions
+**de mer dependent** du destin et du hazard, […] d&#x27;aller offrir son service à Vostre Majesté **si la {rupture} survient
+entre les deux {Roys}**.
+
+Il n&#x27;a pas voulu partir que premierement il n&#x27;eust sceu si V. M. embrasseroit **cette entreprise**, de peur que, s&#x27;il
+alloit &amp; venoit **d&#x27;icy en Prusse ou en Pomeranie, les Danois ne prissent ombrage de luy, qu&#x27;ils connoissent**
+particulierement, et qu&#x27;apres ils rompissent **le coup, qui** despend tout à fait du **secret et de l&#x27;a[d]resse**.
+
+## English translation
+
+Sire, Your Majesty has already heard of the zeal of **Monsieur Duquesne, commodore (&quot;chef d&#x27;escadre&quot;) of the navy**, for
+Your Majesty&#x27;s service, should he be of use in this war **with Denmark, if it is declared in the end**. He has opened his
+mind to Marshal Wrangel, under whom he served in the last war **against that kingdom**, and who thinks highly of him for
+the fine deeds he did. [...] I take the liberty of writing this letter to Your Majesty privately on the matter.
+
+**The said Monsieur Duquesne**, who knows perfectly **the coasts and the state of the navy of Denmark**, holds that there
+are two master strokes to be made **without the Danes being able to suspect it** in any way, if they are taken as he
+plans.
+
+The plan is **to arm secretly in France some ships of {war} and some fireships, to go and surprise the Danish fleet,
+either in the Elbe or in the Sound, and burn it, {nobody} suspecting anything from this side**.
+
+It is certain that the Dane would never be **on his {guard}**. And **to arm in France** can be done without anybody
+**being able to know anything of it** [...] since **this Duquesne** himself is used to fitting out **‹19›s** to go
+**privateering**, in which the Cardinal and the greatest of the kingdom take shares.
+
+He says that we could **obtain some ships from the Court** free of charge, which Your Majesty **would arm** afterwards at
+your own cost. Others could also **be hired** from private owners whom **the said Duquesne** knows and knows to be fit
+for this expedition.
+
+And for that purpose, so that Your Majesty may have a full knowledge **of the ‹19›s of this sea**, I have had an estimate
+of costs made on the footing of **the ‹...› of France, of which I enclose a copy here**.
+
+For **the enterprise of the Sound** one needs **as many ships as he marks in the memorandum; for that of the Elbe, which,
+Duquesne says, assumes that the Dane will not fail** to close it, fewer would be needed. [...]
+
+[...] when I think that great strokes are most often made only **by stratagem and by surprise**; that one can easily,
+**from the side of France**, deal a blow **to the Danish fleet without its having any cause to suspect it**; [...]
+
+As for **the said Monsieur Duquesne**, this enterprise seems to him so feasible, to him who knows that all actions **at sea
+depend** on fate and chance, [...] to go and offer his service to Your Majesty **if the {rupture} comes between the two
+{Kings}**.
+
+He would not leave before knowing whether Your Majesty would take up **this enterprise**, for fear that, if he went back
+and forth **from here to Prussia or Pomerania, the Danes, who know him**, would take umbrage at him and afterwards spoil
+**the stroke, which** depends entirely on **secrecy and skill**.
+
+## Count (Daniel Bourdeau&#x27;s rule)
+
+- Cipher passages: **216 words**, about **916 letters** (above the 300-character floor).
+- Unresolved ‹›: 3 words (the word ‹19›s twice, and the noun after &quot;sur le pied de la&quot;). Probable {}: 5 ({guerre},
+  {personne}, {gardes}, {rupture}, {Roys}). Supplied letter []: 1 (a[d]resse).
+- **Read by sense: 213/216 = 98.6 %.** Sure words only (probable and supplied counted as holes): 207/216 = 95.8 %.
+- The blind sign plate of 2 Dec 2026 (`plate-0312/`) changed no word&#x27;s category.
+
+## Why these values
+
+- Sure anchors: &quot;sieur&quot; (69̈ 8 5̈ 8̄), &quot;Duquesne&quot; (59 44̈ 9̄ 92̄, six times), &quot;course&quot;, &quot;louer&quot;, &quot;vaisseaux&quot; (three
+  times), &quot;armeroit&quot;, &quot;par stratagesme et par surprise&quot;, &quot;surprendre&quot;, &quot;Dannemarc(k)&quot; (twice), &quot;Danois&quot; (four times),
+  &quot;Sund&quot; (twice), &quot;l&#x27;Elbe&quot; (twice), &quot;secretement&quot;, &quot;obtenir&quot;, &quot;disposition&quot;, &quot;memoire&quot;, &quot;Prusse&quot;, &quot;Pomeranie&quot;. Every
+  unit of these words recurs elsewhere with the same value.
+- {guerre} = 95 (one occurrence; &quot;vaisseaux de guerre et quelques brulots&quot;; the sense imposes it).
+- {personne} = 47 34̂ (one occurrence; &quot;personne ne se doutant de rien&quot;).
+- {gardes} = 97 (one occurrence; &quot;sur ses gardes&quot;; 8̄ = r and 54 = des are confirmed elsewhere). 97 is not in the frozen
+  key: the value was proposed after it was frozen.
+- {rupture} = 56̈ and {Roys} = 74 (one occurrence each; &quot;si la rupture survient entre les deux Roys&quot;). Both units are in
+  the held-out portion and are not in the frozen key.
+- a[d]resse: the unit 7&quot; (a double stroke, read 7̈ by the first pass, corrected by the plate) has no established value;
+  the word is read by sense.
+- ‹19›: &quot;faire des ‹19›s pour aller en course&quot; / &quot;connoissance des ‹19›s de cette mer&quot;: the same word twice; &quot;voyages&quot;,
+  &quot;armemens&quot; and &quot;ports&quot; were tried without proof.
+- ‹78̄ 58̈ 5̈ 86̈›: &quot;estat de despence sur le pied de la ‹...› de France&quot;: probably a naval term (pay, rate); not read.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/courtin1657/dudout/measure/KEY-A-1657.json">KEY-A-1657.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/courtin1657/key_post_freeze.json">key_post_freeze.json</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/courtin1657.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Riksarkivet, Stockholm, SE/RA/2105/I/A/11/14 (R0003500), Diplomatica Gallica, letters of Antoine de Courtin to Charles X Gustav 1657&ndash;1660, images <a href="https://lbiiif.riksarkivet.se/arkis!R0003500_00068/full/max/0/default.jpg">068</a>, <a href="https://lbiiif.riksarkivet.se/arkis!R0003500_00069/full/max/0/default.jpg">069</a> and <a href="https://lbiiif.riksarkivet.se/arkis!R0003500_00070/full/max/0/default.jpg">070</a>.</li>
+<li>Contributor&rsquo;s pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/1164">#1164</a> (Brice Dudout, with AI agents), and his site <a href="https://bdudout.github.io/europe-chiffree/">Europe chiffr&eacute;e</a>.</li>
+<li>DECODE record 4201, Riksarkivet &ldquo;Chifferklaver l&aring;da II 82&rdquo; (login required): checked, a different key.</li>
+<li>The same Abraham Duquesne 24 years later, in another correspondence and cipher: Duquesne to Seignelay, 1681, <a href="duquesne1681.html">duquesne1681</a>.</li>
+</ul>
+<p class="muted">Blind transcriptions, frozen key, later values, pre-registration and measure, reading, sign check and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/courtin1657">targets/courtin1657/</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Brice Dudout, “Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657: Duquesne’s plan to burn the Danish fleet”, Cyphersolver, posted 2 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/courtin1657.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout, “Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657: Duquesne’s plan to burn the Danish fleet”, Cyphersolver, posted 2 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/courtin1657.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-courtin1657,
+  author = {Brice Dudout},
+  title = {Antoine de Courtin to Charles X Gustav, Paris, 29 June 1657: Duquesne’s plan to burn the Danish fleet},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 2 December 2026, repository commit 891b4ec42d},
+  url = {https://cyphersolver.com/courtin1657.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Brice Dudout, December 2026 &middot; Text released under CC BY 4.0 &middot; Riksarkivet, Stockholm, SE/RA/2105/I/A/11/14 (R0003500)</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="sehested1657.html" rel="prev">&larr; Sehested in Vienna 1657 1657</a><a href="hyde.html" rel="next">Hyde 1659&ndash;60 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+courtin1657&amp;page=https%3A%2F%2Fcyphersolver.com%2Fcourtin1657.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=c498d39b" defer></script>
+<script src="site.js?v=c498d39b"></script>
+</body>
+</html>

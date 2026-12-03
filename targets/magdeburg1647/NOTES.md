@@ -536,3 +536,37 @@ f.6 recto stays decoded, not read: its 19 unvalued name signs and 19 unconfirmed
 **Profile.** `outcome.class` stays read in part and `outcome.method` stays "read with known key" (owner's decision). `fraction_read` 0.3814 → 0.0432, re-measured as cipher words of the documents that read / all cipher words filed: (54 + 82 + 34) / 3,935 (f.5, f.6 100, f.7 82, f.101 34, f.102 84, f.104 100, f.204 52, Beling annexes 3,429). The old figure was the strict share of single words on the five held-out slips at first pass; those per-slip figures are unchanged in the table of counts above. `documents[]`: f101 read, f6 not read.
 
 **Not done.** f.102, f.104, f.204 (no clear draft found) and the Beling annexes were not re-read; f.210 and f.212 have clear copies in Nr. 540 and a source-assisted edition by the contributor, and were left at the state the integration check of 14 Nov set. The R5 transcriptions have no second reader.
+
+## 24 Nov 2026 - No. 29, view 244: three blind sign-shape sheets (Brice Dudout, with Claude), `dudout/no29_fr244_sign_check/`
+
+A new pass on view 244 only. It builds on McBratney's blind16 transcription and judge and on Beling's prior work, and
+changes none of their files. The figure of record (77.4% on views 244-245) is unchanged and No. 29 stays decoded, not
+read. No image or derivative is filed (LASA licence).
+
+- **Sheet A (g/q).** 10 words read.
+- **Sheet B (g/q, g/y).** 10 words read. Two of them are {probable}: cuius, from a distinct capital form "G-maj"
+  valued c by sense, and erclaret.
+- **Sheet C (t/l, d/e/c, final f/n).** All 8 decided targets confirm the transcription: the scribe left these letters
+  in clear (n for f, e for d, l for t). 9 words read that way, all {probable}.
+- **Extension.** The sheet C rule applied mechanically to the rest of the view, not checked by eye, reads 29 more
+  {probable} words.
+- **View 244 words read:** **206 of 432 sure (47.7%)**, the count under the sure-words rule (integration, 24 Nov 2026). With
+  the {probable} words, including the 29 of the unchecked extension: 188 -> 198 -> 208 -> 217 -> 246 of 432 (56.9%).
+  S letters 1961 -> 2024 of 2438.
+- **Controls.** Sheet A: 2 valid controls, both passed (C2 was boxed on the wrong sign). Sheet B: 2 valid, both passed.
+  Sheet C: 3/3 passed. Recorded as `outcome.sign_check`.
+- **25 Nov 2026: sheets D and E (PR #988).** Same folder, same reader, sheets built and scored by Claude.
+  - **Sheet D (g/q/y, 12 targets, controls 3/3).** 11 targets seen as a different form (9 g->q, one of them y->q;
+    2 q->g); L26 "urdsdhyif" y as transcribed. 10 words read sure, among them the two badly boxed places of sheet B
+    (L18 asked again gives mochte; L26 stays as transcribed). "comen" (judge "komen", c for k) is {probable}.
+    Recorded as `outcome.sign_check`.
+  - **Sheet E (last g/q places, 4 targets, controls 3/3).** L40 and both letters of L7 q, L22 g as transcribed. 2 words
+    read sure. Under the schema minimum of 8 signs, so here and in a solution step only, not in `outcome.sign_check`.
+    Its three controls are places the same reader re-read on sheet D: they show he sees the same sign the same way
+    twice, not a reading of a sign whose form was never in doubt.
+  - **Counts of view 244, before -> after.** Sure: 206 -> 216 (D) -> 218 (E) of 432 (50.5%). With {probable}:
+    246 -> 257 -> 259 (60.0%). S letters 2024 -> 2035 -> 2038 of 2438. g and q stay two signs.
+  - The figure of record (77.4%, views 244-245) and the class are unchanged: No. 29 stays decoded, not read.
+  - Rule, key and answers are in one commit, so their order rests on the contributor's record. The key files were
+    redacted before publication; the original hash is given for sheet D only. Not checked: the glyphs on view 244.
+- **Next.** An eye check of the extension family by family, then view 245.

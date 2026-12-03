@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "oxenstierna1633",
- "title": "Swedish letters to Axel Oxenstierna, June 1633 (Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4338-R4341; from catalogue item 207)",
+ "title": "Swedish letters to Axel Oxenstierna, June-August 1633 (Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4338-R4340; from catalogue item 207)",
  "documents": [
   {
    "id": "R4338",
    "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4338 (Oxenstiernska_samlingen_E_708-1)",
+   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708 A, DECODE R4338 (Oxenstiernska_samlingen_E_708-1)",
    "date": "8/18 June 1633",
    "year": 1633,
-   "country": "Holy Roman Empire",
-   "route": "probably Johan Adler Salvius (Riksarkivet files E 708 under his name; not checked on the hand) -> Axel Oxenstierna",
+   "country": "Sweden",
+   "route": "Johan Adler Salvius (Hamburg, signed JAS monogram) -> Axel Oxenstierna",
    "language": "Swedish",
    "pages": 3,
    "cleartext_in_document": "mostly clear",
@@ -18,7 +18,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Interlinear decipherments written at the time over some code groups (e.g. 1504 = garnisonerne? on R4338 image 1); not transcribed.",
+    "source": "Contemporary interlinear glosses on P1 (ll. 23-26) and P2 (ll. 29-34), transcribed in glosses_r4338_r4340.tsv.",
     "partial": true
    },
    "length": {
@@ -26,41 +26,53 @@
     "unit": "code groups",
     "measured": false
    },
-   "transcription": "unknown"
+   "transcription": {
+    "by": "human (project)",
+    "source": "glosses_r4338_r4340.tsv (glossed rows of P1 and P2 from DECODE images)",
+    "image_quality": "good",
+    "notes": "Glossed passages on P1 and P2 transcribed; full clear text of R4338 not yet transcribed."
+   }
   },
   {
    "id": "R4339",
    "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4339 (Oxenstiernska_samlingen_E_708-2)",
-   "date": "June 1633",
+   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708 A, DECODE R4339 (Oxenstiernska_samlingen_E_708-2)",
+   "date": "27 June 1633 (OS)",
    "year": 1633,
-   "country": "Holy Roman Empire",
-   "route": "probably Johan Adler Salvius (Riksarkivet files E 708 under his name; not checked on the hand) -> Axel Oxenstierna",
+   "country": "Sweden",
+   "route": "Johan Adler Salvius (Lubeck, signed JAS) -> Axel Oxenstierna",
    "language": "Swedish",
    "pages": 4,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "interlinear"
+     "none"
     ],
-    "source": "Interlinear decipherments written at the time over some code groups (e.g. 1504 = garnisonerne? on R4338 image 1); not transcribed.",
-    "partial": true
+    "source": "Completely unglossed in DECODE R4339; whether printed in full or summarized in AOSB II:14 (2012) is not yet checked.",
+    "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 106,
+    "distinct": 67,
     "unit": "code groups",
-    "measured": false
+    "measured": true,
+    "file": "transcription_r4339.txt"
    },
-   "transcription": "unknown"
+   "transcription": {
+    "by": "human (project)",
+    "source": "transcription_r4339.txt (P1, P2 and P3 Postscriptum, Prabal Gupta, 25 Nov 2026) and transcription_r4339_additions.txt (salutation line 1 and f. 29r, 3 Dec 2026, from the four DECODE images)",
+    "image_quality": "good",
+    "notes": "106 cipher groups (15 two-digit alphabetical runs totaling 139 two-digit tokens, plus 91 nomenclator/function code occurrences; 230 individual cipher tokens total). 3 Dec 2026: the pieces outside the earlier crops (salutation line 1; f. 29r with the closing, dateline and subscription) hold no cipher group; the text the catchword 'motte' leads into is on no DECODE image (under the pasted postscript slip on f. 28r, or on f. 28v, not photographed)."
+   }
   },
   {
    "id": "R4340",
    "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4340 (Oxenstiernska_samlingen_E_708-3)",
-   "date": "June 1633",
+   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708 A, DECODE R4340 (Oxenstiernska_samlingen_E_708-3)",
+   "date": "15 August 1633",
    "year": 1633,
-   "country": "Holy Roman Empire",
-   "route": "probably Johan Adler Salvius (Riksarkivet files E 708 under his name; not checked on the hand) -> Axel Oxenstierna",
+   "country": "Sweden",
+   "route": "Johan Adler Salvius (Hamburg, signed JASalvius) -> Axel Oxenstierna",
    "language": "Swedish",
    "pages": 3,
    "cleartext_in_document": "mostly clear",
@@ -68,7 +80,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Interlinear decipherments written at the time over some code groups (e.g. 1504 = garnisonerne? on R4338 image 1); not transcribed.",
+    "source": "Contemporary interlinear glosses on P3 transcribed in glosses_r4338_r4340.tsv; P1 and P2 not in local scan crops.",
     "partial": true
    },
    "length": {
@@ -76,82 +88,81 @@
     "unit": "code groups",
     "measured": false
    },
-   "transcription": "unknown"
-  },
-  {
-   "id": "R4341",
-   "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4341 (Oxenstiernska_samlingen_E_708-4)",
-   "date": "June 1633",
-   "year": 1633,
-   "country": "Holy Roman Empire",
-   "route": "probably Johan Adler Salvius (Riksarkivet files E 708 under his name; not checked on the hand) -> Axel Oxenstierna",
-   "language": "Swedish",
-   "pages": 2,
-   "cleartext_in_document": "mostly clear",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Interlinear decipherments written at the time over some code groups (e.g. 1504 = garnisonerne? on R4338 image 1); not transcribed.",
-    "partial": true
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "code groups",
-    "measured": false
-   },
-   "transcription": "unknown"
+   "transcription": {
+    "by": "human (project)",
+    "source": "glosses_r4338_r4340.tsv (glossed rows of P3 from local DECODE scan crops)",
+    "image_quality": "good",
+    "notes": "P3 glossed rows transcribed; P1 and P2 not in local scan crops."
+   }
   }
  ],
  "system": {
   "types": [
+   "homophonic",
    "nomenclator"
   ],
-  "summary": "Clear Swedish with two-digit letter codes, four-digit nomenclator codes (1328, 1504, 3143, 3192, 3319 ...) and letter-pair codes (rr, mm, aa, tt); some groups glossed between the lines at the time.",
-  "symbol_kind": "digits",
+  "summary": "Clear Swedish and Latin with a 1633 two-digit homophonic alphabet in contiguous 2-to-3-code blocks (12-82), a null block in 84-99 (12 null codes in key.tsv), letter-pair function codes (aa., c., ee., ll., mm., rr., t., tt., u., uu.), and a German-alphabetical 3-to-4-digit nomenclator (up to ~3841); R4341 (1635), with a different nomenclator, is now targets/salvius1635.",
+  "symbol_kind": "digits and letters",
   "digit_groups": {
    "width": "2-4",
-   "separation": "spaces"
+   "separation": "mixed"
   },
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 153,
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "Superscript grammatical endings (e.g. ^r, ^t, ^e, ^erat, ^is, ^m) and fractional halves (119 1/2, 2066 1/2, 2170 1/2, 2278 1/2) on nomenclator numbers."
   },
   "homophones": {
-   "used": "unknown"
+   "used": true,
+   "max_per_vowel": 3,
+   "max_per_consonant": 3
   },
   "nomenclator": {
-   "present": true
+   "present": true,
+   "entries": 92,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "phrases"
+   ],
+   "unread_groups": 37
   },
   "nulls": {
-   "present": "unknown"
+   "present": true,
+   "count": 12
   },
-  "key_order": "unknown",
+  "key_order": "partly alphabetical",
   "word_division": "kept",
-  "doubled_letters": "unknown",
+  "doubled_letters": "written twice",
   "sibling_key": "none",
-  "notes": "Whether the four letters share one code is not established. The key collection lists a key 'Oxenstierna and Lars Nilsson Tungel (1633)', not identified among the 70 key records fetched. DECODE dates the records 1646; the leaves are dated 8/18 and 27 June 1633. Split on 14 Oct 2026 from riksarkivet1628 (catalogue 207). 14 Nov 2026: the writer is probably Johan Adler Salvius (Riksarkivet catalogues E 708 A, 1613-1634, and E 708 B, 1635-1646, under 'Salvius, Johan Adler'); Tungel has his own volume (E 744), so the Tungel 1633 key need not be this code."
+  "notes": "R4338 (8/18 June 1633), R4339 (27 June 1633 OS) and R4340 (15 August 1633) share one 1633 key: non-alphabetical contiguous homophonic letter blocks (12-82) + null block (84-99) + German-alphabetical nomenclator (~100-3841) + letter-pair function codes. R4341 (1/11 Feb 1635) is shown from P2 glosses (glosses_r4341.tsv, check.md) to use a separate 1635 nomenclator extending past 5178 and is now targets/salvius1635. The archive's key list names a Tungel 1633 key, not needed here because E 708 is Salvius's volume (Brice Dudout, 14 Nov 2026; confirmed by JAS/JASalvius signatures on the leaves, 25 Nov 2026)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
+   "where": "AOSB Series II, Vol. 14: Brev fran Johan Adler Salvius (ed. Per-Gunnar Ottosson and Helmut Backhaus, Stockholm, 2012, ISBN 978-91-7402-411-1) prints or summarizes all 234 surviving Salvius-to-Oxenstierna letters (1613-1646); offline monograph not consulted here.",
    "found": "not found",
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "cleartext context"
   ],
-  "attack": "none",
+  "attack": "known plaintext",
   "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
-  "tools": [],
+  "tools": [
+   "scripts/decode_r4339.py",
+   "scripts/validate_key.py"
+  ],
   "models": [
    "claude-opus-5",
    "claude-opus-5-5"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-09-21",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-03"
  },
  "solution": [
   {
@@ -177,31 +188,149 @@
    "kind": "verification",
    "what": "Integration check of the 14 Nov literature step: the two Riksarkivet records re-fetched as JSON-LD (data.riksarkivet.se/archive/<id>.jsonld): both named 'Salvius, Johan Adler', reference codes E 708 A and E 708 B in series SE/RA/720701/II/01/B/I, instantiation Analog; date ranges E 708 A 1613-1634, E 708 B 1635-1646 (so the June 1633 leaves fall in E 708 A by date). E 744 'Tungel-Törnsköld' confirmed in the records API (uFzydVoaGf5iqAIHHtCyq3). Writer kept as probable: hand and signatures not compared.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "transcription",
+   "what": "Confirmed JAS / JASalvius signatures on R4338, R4340, and R4341; transcribed all contemporary gloss rows of R4338 (P1-P2) and R4340 (P3) into glosses_r4338_r4340.tsv (9 two-digit words, 10 function codes, 45 individual nomenclator entries plus 3 multi-code phrases) and all scanned pages of unglossed R4339 (P1, P2, P3 Postscriptum: clear text and all 106 cipher groups) into transcription_r4339.txt.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Reconstructed the 1633 key in key.tsv (116 unique codes) from R4338 and R4340 glosses (29 glossed letters, 4 glossed nulls, 55 glossed nomenclator/function codes marked 'glossed'; 20 block-inferred letters and 8 unglossed nulls in 84-99 marked 'inferred').",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "reading",
+   "what": "Applied key.tsv mechanically to transcription_r4339.txt via scripts/decode_r4339.py -> decode_r4339.txt (separate from reading.md). Across all 106 cipher groups in R4339: 62/106 (58.5%) mechanically complete (14/15 two-digit runs, 16 glossed nomenclator, 32 glossed function occurrences) and 44 holes (43 unvalued code occurrences across 37 distinct codes + 1 partial run 73.62.32.26.19.20.18 -> auremm[?18]); 59/106 (55.7%) and 47 holes/uncertainties when also flagging 3 syntactically awkward occurrences of tt. (war). Filed honestly as decoded, not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "literature search",
+   "what": "Searched printed Oxenstierna correspondence (Series II) and Riksarkivet's Oxenstierna portal (check.md): identified AOSB Avd. 2, Bd 14: Brev fran Johan Adler Salvius (ed. Per-Gunnar Ottosson and Helmut Backhaus, Stockholm, 2012, 508 pp., ISBN 978-91-7402-411-1, 234 letters 1613-1646, 146 in full text). No open-access PDF found and automated queries to sok.riksarkivet.se/oxenstierna returned no individual letter texts; zero printed text consulted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran reproducible scripts/validate_key.py using lang/lexicons/la.json.gz and sv.json.gz on all 15 two-digit runs of R4339 (139 tokens; 93/139 = 66.9% directly glossed in R4338+R4340): auto-blind +/-2 rule scores -2.1492 vs 1,000 letter-permutation nulls -4.2524 +/- 0.3249 (Z = +6.47, 1,000/1,000 beaten); full 1633 key scores -2.0422 vs -4.2442 +/- 0.3107 (Z = +7.09, 1,000/1,000 beaten). Also transcribed R4341 P2 glosses (glosses_r4341.tsv, 31 distinct codes): 0 numeric overlaps and 6 direct concept-to-code contradictions with 1633 plus incompatible alphabetical bands (codes to 5178), proving R4341 uses a separate 1635 nomenclator.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "R4339: the four DECODE images (I26004-I26007) fetched with the project login and read by one AI reader for the pieces outside Prabal Gupta's crops. I26004 = f. 27r (salutation line 1 'Hoghwalborne Herre,', clear); I26005 = f. 27v (ends with catchword 'motte'); I26006 = f. 28r, Postscriptum on a pasted slip, JAS monogram below; I26007 = f. 29r, Swedish closing 'Credijt ar har platt [?lijtet] mehr ...', dateline 'Datum Lubeck den 27. Junij Stil. vet. A.o 1633', subscription and JAS monogram. No cipher group in any added piece (transcription_r4339_additions.txt; transcription_r4339.txt not changed). The text after 'motte' is on no image. Cipher runs of P1 l. 7-8 and P3 l. 11-13 spot-checked against the image: as transcribed. Recount: 106 cipher groups, 62 complete (0.585), unchanged; R4339 stays decoded, not read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "R4341 split into targets/salvius1635/ under the one-key rule, on the evidence of check.md section 4 (Prabal Gupta, 25 Nov 2026): 0 code numbers shared with 1633, 6 words with different codes, non-matching alphabetical bands. glosses_r4341.tsv moved unchanged; the R4341 document entry and its gaps removed from this profile.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Second reader's review of the page applied: test described as a character 4-gram model from a Latin word list; R4339 summary corrected to what the reading supports (a jealous party drawing Holstein into a balance; a refusal by a party in code to condole); null block stated as 12 codes in 84-99, as in key.tsv; key.tsv linked in docs/keys.json.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Surveyed only: the four letters were opened and their code noted, but the codes and the interlinear decipherments were not transcribed or used.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "1633 two-digit homophonic alphabet, null block, and 55 nomenclator/function codes (10 function, 45 nomenclator) rebuilt from contemporary interlinear glosses on sibling letters R4338 and R4340; R4339 remains decoded, not read because 43 unvalued nomenclator/letter code occurrences (37 distinct codes) and trailing 20.18 on P3_L12 remain open.",
   "contribution": [
+   "transcription",
+   "key recovered",
    "catalogue correction",
    "sender or date identified"
   ],
   "class": "not read",
-  "key": "none",
-  "fraction_read": 0,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "No transcription; no group read here (some glossed at the time).",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "fraction_read": 0.585,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/decode_r4339.py on transcription_r4339.txt: 62 of 106 cipher groups complete mechanically (59/106 = 0.557 flagging 3 tt. occurrences); 186 of 230 individual cipher tokens (0.809) valued.",
+  "codes_open": {
+   "open": 37,
+   "total": 52,
+   "tokens_open": 43
+  },
   "verification": [
-   "none"
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Contemporary interlinear glosses on DECODE R4338 (P1-P2) and R4340 (P3)"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "PR #569: Riksarkivet E 708 catalogue records identifying probable writer Johan Adler Salvius",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/569"
+   },
+   {
+    "who": "prabal",
+    "role": "transcription",
+    "note": "Issue #922: full scanned-page transcription of R4339, R4338/R4340/R4341 gloss tables, 1633 key table, mechanical decode, AOSB II:14 search, and R4341 separation proof; the R4341 gloss table and its proof moved with R4341 to targets/salvius1635/ (3 Dec 2026)",
+    "date": "2026-11-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/922"
+   }
   ],
   "grades": "unknown",
   "gaps": [
    {
-    "item": "R4338-R4341, the code groups",
+    "item": "R4339, 37 unvalued nomenclator and letter codes (43 occurrences) plus trailing 20.18 on P3_L12",
+    "blocker": "open-codes",
+    "detail": "Do not occur among the glossed passages transcribed from R4338 (P1-P2) and R4340 (P3); leaves 44/106 cipher groups as mechanical holes (47/106 flagging 3 tt. occurrences)."
+   },
+   {
+    "item": "R4339, the text between the catchword \"motte\" (end of f. 27v) and \"Credijt\" (head of f. 29r)",
+    "blocker": "needs-physical-access",
+    "detail": "On none of DECODE's four images: under the Postscriptum slip pasted on f. 28r, or on f. 28v, which was not photographed; E 708 is analog only at Riksarkivet. Whether it holds cipher groups is unknown."
+   },
+   {
+    "item": "R4340, pages 1-2",
     "blocker": "not-attempted",
-    "detail": "surveyed only; the interlinear decipherments of the time are unused; the Tungel 1633 key not identified among the 70 fetched key records; writer probably Salvius (archive filing), not checked on the hand; a Salvius code not yet searched among the key records"
+    "detail": "Not in the crops transcribed on 25 Nov 2026; may hold further contemporary glosses for the open R4339 codes."
+   },
+   {
+    "item": "AOSB II:14 (2012) printed edition check",
+    "blocker": "needs-physical-access",
+    "detail": "Offline monograph (ISBN 978-91-7402-411-1) not open-access; automated queries to sok.riksarkivet.se/oxenstierna did not return letter texts."
    }
   ],
-  "notes": "Split on 14 Oct 2026 from riksarkivet1628. In progress: not yet worked; the interlinear glosses are the obvious start."
+  "texts": [
+   {
+    "doc": "R4339",
+    "label": "R4339, Lubeck, 27 June 1633 OS (scanned pages: P1, P2, P3 Postscriptum)",
+    "transcription": "transcription_r4339.txt",
+    "decryption": "decode_r4339.txt",
+    "reading": "reading.md",
+    "state": "decoded, not read",
+    "language": "sv",
+    "cipher_words": 106,
+    "holes": 44,
+    "read_share": 0.585,
+    "summary": "Johan Adler Salvius reports from Lubeck on 27 June 1633 OS to Axel Oxenstierna on his negotiations with the Lubeck council, their evasive delay, a jealous party's moves to draw Holstein into a balance against Sweden, a refusal (by a party in code) to offer condolences on Gustavus Adolphus's death, and Saxon envoy Friedrich Lebzelter's arrival urging separation from Sweden (37 nomenclator/letter codes remain open).",
+    "note": "3 Dec 2026: the pieces outside the 25 Nov crops (salutation line 1, f. 29r with the closing and dateline) are in transcription_r4339_additions.txt; they hold no cipher, so the count is unchanged. The passage after the catchword 'motte' is on no DECODE image."
+   }
+  ],
+  "notes": "Split on 14 Oct 2026 from riksarkivet1628. Updated 25 Nov 2026 (Issue #922): 1633 homophonic alphabet, null block, and 55 nomenclator/function codes (116 rows total in key.tsv) recovered from R4338/R4340 glosses; R4339 transcribed across all scanned pages and mechanically decoded (62/106 cipher groups complete, 44 holes -> decoded, not read); R4341 proven to use a separate 1635 nomenclator. 3 Dec 2026: R4341 (1/11 Feb 1635, separate 1635 nomenclator) split into targets/salvius1635/; R4339's missing pieces (salutation line 1, f. 29r) read on the DECODE images: no cipher group, count unchanged (62/106)."
  }
 }

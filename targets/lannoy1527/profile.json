@@ -233,6 +233,12 @@
    "kind": "verification",
    "what": "Partial-reading check: re-ran solve/kwic.py on the 14 unvalued code groups (lax pax, zaz, giq, xup, fub, gas, lex, tri, tmi, lir, rez, riz, bel, ten). Each occurs once or twice; the contexts give at most a candidate resting on one occurrence (tri = otr in entre otros; a person, place or title for lir, riz, rez), none adopted. Gap blockers in NOTES and outcome.gaps changed from open-codes to too-short for the code groups and for the doubtful words (one occurrence each). Reading, key and counts unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.tsv applied to solve/tokens.txt run by run, against reading_aligned.txt, with solve/measure.py's rules (frame marks 11, -o-, ny left out; g# read as ha; polyvalent signs and the word value esta/este declared as polyphony). 744 of 781 words of the reading are the key's output (95.3%; 97.3% with the declared polyphony). The differences the reading had not marked (a d read de, a dropped doubled s, a sign read with another letter such as Z as u in nueue, an unvalued sign read f in efecto) were bracketed in reading_aligned.txt, 34 marks; none changes a word of the reading. solve/measure.py now ignores those brackets, so the measure is unchanged (2332 of 2441 tokens). reading.md, the polished prose, is not marked (it already departs from reading_aligned.txt in places). docs/_replay.py: a declared alternative for a multi-letter value (esta/este) now counts as polyphony.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -319,6 +325,15 @@
    {
     "item": "doubtful words 9v L02, L08, L12-13, 10r L12, 10v L02, 11r L07-08",
     "blocker": "too-short"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "lead row 15 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1562 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
+    "date": "2026-10-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
    }
   ]
  }

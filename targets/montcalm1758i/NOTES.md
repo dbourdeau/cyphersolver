@@ -91,7 +91,7 @@ its key as "volume ... No. I". So the 1758 code was used by both ministries with
 - The volume: ANOM COL C11E 10 ff.285-290v, "Chiffre ou code de Montcalm et de Vaudreuil au cours des deux années 1757
   et 1758" (New France Archives record 15213), was pointed to as a key lead by the repository's own sweep
   (`research/canada_lac/README.md`, "Key leads"). Brice Dudout transcribed and validated the Vaudreuil table on sheet
-  e001295274 (pull request #268, files in `targets/vaudreuil1759a/dudout/`), as did the repository's `vaudreuil1760`.
+  e001295274 (pull request #268, files now in `targets/vaudreuil1760/cat1388/dudout/`, formerly `targets/vaudreuil1759a/dudout/`), as did the repository's `vaudreuil1760`.
 - Sheet 272 upstream, quoted exactly. `targets/vaudreuil1760/NOTES.md`: "The 10 images hold two tables for
   Vaudreuil/the Marine (1757, two sheets) and the Montcalm table (1758), each as an alphabetical list and a numerical
   list. The numerical sheet that decodes this letter is e001295274 (the second numerical sheet; the first, e001295272,
@@ -269,6 +269,11 @@ ANOM checked again, 14 Nov 2026, in the built-in browser (its bot check passed b
 finding aids returns 4 records for "Montcalm" (none in F3) and nothing for "COL F3 15"; F3 is not in its online
 inventories or its "Autres fonds numérisés". FranceArchives (record 03740afc...) still describes F3 15 as not
 digitised. So the cipher of f.194 is not online.
+
+Later (23-24 Nov 2026): ANOM's viewer now serves the microfilm of F3 15, and Brice Dudout's agents transcribed the
+311 groups of f.194 and ran test (1) blind with the frozen table: 0.8465 agreement with the interlinear decipherment
+against 0.85 fixed in advance (best shuffled table 0.2325), so not confirmed under that protocol; 0.891 with the
+Lévis readings, exploratory. See `targets/montcalm1758c/` and its write-up, docs/montcalm1758c.html (1 Dec 2026).
 
 ## Remaining gaps
 
