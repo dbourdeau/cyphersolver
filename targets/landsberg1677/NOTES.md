@@ -1,6 +1,6 @@
 # landsberg1677: Dietrich von Landsberg to the Westphalian envoys at Vienna, January-March 1677 (lead 1696)
 
-Status: read in part. Key lookup: the key is in the same volume (image 133). It was applied unchanged to every cipher passage in the volume. This is not a held-out test of anything; the key is the writer's own and no value was rebuilt. 80 of 85 cipher words read (0.941), under the 95% bar: 39 words in letter cipher (3 holes) and 46 code numbers (2 holes, both the code 111, whose key word is not settled).
+Status: read in part. Key lookup: the key is in the same volume (image 133). It was applied unchanged to every cipher passage in the volume. This is not a held-out test of anything; the key is the writer's own and no value was rebuilt. 80 of 85 cipher words read (0.941), under the 95% bar: 39 words in letter cipher (3 holes) and 46 code numbers (2 holes, both the code 111, whose key word is not settled). [Recounted 3 Dec 2026 under the sure-words rule, decision by Daniel Bourdeau: code 115, the probable [?Düren], is a third code hole, so 79 of 85 (0.929); see "Maintainer review".]
 
 AI agents did all of this work on Wednesday 2 Dec 2026, from about 17:54 to 18:55 Eastern time. No person has checked any of it: not the transcriptions, the key, the reading or the counts.
 - A lead agent (Claude Opus 5.5) settled the differences on the images, applied the key, read the passages and wrote this folder.
@@ -147,8 +147,9 @@ Claude (AI agent) for Daniel Bourdeau:
   listed under the rule of 14 Nov 2026. Not checked here: any figure against the images (not reachable from the
   review's session).
 - **Code 115.** The reading writes the key word of 115 as [?Düren], a probable reading of the key sheet. Under the rule
-  of 19 Nov 2026 (only sure words count) a probable word is a hole, which would give 79/85 (0.929); the class is the
-  same. The figure of record stays 80/85 as decided; the point is raised with the maintainer.
+  of 19 Nov 2026 (only sure words count) a probable word is a hole. **Decision by Daniel Bourdeau, 3 Dec 2026: the
+  sure-words rule applies, so 115 counts as a hole: 79/85 (0.929)**, class read in part. The contributor's
+  `scripts/count_words.py` counts it as read (80/85); the profile carries 79/85.
 - **Reading review: grade B**, by Claude (AI agent) for Daniel Bourdeau: the cipher pieces read coherently inside the
   German and every hole is marked, but the clear German frame rests on one model reader, with many [?word] marks. The
   contributor's cold check, run by his own model, stays an author note (above).

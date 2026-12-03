@@ -158,6 +158,15 @@
    ],
    "what": "Integration of PR #1198 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent, no conflict. Our own decode of transcription_landsberg1677.tsv with key.tsv (their script not run) gives decryption_landsberg1677.txt at all 74 items (28 runs, 46 codes). Count 80/85 = 0.941 confirmed by hand (39 words in the runs, 46 codes; holes R04, R20, |NEUBOURQ|, 111 twice), class read in part. R20: one-figure insertions and deletions tried; the only all-alphabet result, WEGE (dropping the 5), does not fit the sentence. Fixups: outcome.key recovered -> partial (code 111 and the pair 86 have no value); the NEUBOURQ gap detail says writer's error, clear on the image (blocker kept as the nearest enum). Reading review B recorded. Written up as read in part, with the 1675 sibling volume under Escalation; lead 1696 given outcome and writeup fields.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Recount under the sure-words rule (decision by Daniel Bourdeau, 3 Dec 2026): code 115, read [?Düren] (a probable reading of the key sheet's wording), counts as a hole: 79 of 85 cipher words (0.929), was 80 (0.941). Class unchanged (read in part).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -169,12 +178,12 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count_words.py: 80 of 85 cipher words (39 letter-cipher words, 3 holes; 46 code numbers, 2 holes); one-figure slips seen on the image counted as read (README Conventions, 14 Nov 2026).",
-  "fraction_read": 0.941,
+  "fraction_read_source": "Counted by hand at the integration of PR #1198 (decision by Daniel Bourdeau, 3 Dec 2026, sure-words rule of 19 Nov 2026): 79 of 85 cipher words (39 letter-cipher words, 3 holes; 46 code numbers, 3 holes: code 111 twice, whose key word is not settled, and code 115, the probable [?Düren]); one-figure slips seen on the image counted as read (README Conventions, 14 Nov 2026). The contributor's scripts/count_words.py gives 80 of 85, counting 115 as read.",
+  "fraction_read": 0.929,
   "codes_open": {
    "open": 1,
    "total": 22,
-   "tokens_open": 2
+   "tokens_open": 3
   },
   "verification": [
    "contemporary decipherment",
@@ -247,9 +256,9 @@
     "translation": "translation_landsberg1677.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.941,
+    "read_share": 0.929,
     "cipher_words": 85,
-    "holes": 5,
+    "holes": 6,
     "summary": "Landsberg, Landdrost of the Duchy of Westphalia, writes to the estates' envoys at the imperial court. The cipher hides the names and the sensitive points: the Fürstenberg brothers (the Bishop of Strasbourg and Prince Wilhelm, the Emperor's prisoner) lose their revenues, put under arrest by the Emperor, and their Cologne and Hildesheim provostships may go to Neuburg; Nijmegen reports them left out of the treaties; the Cologne garrison has had no money for nine months; the Elector of Cologne and his neighbours are hostile to the estates; the Vienna ministers are to be kept as friends.",
     "note": "read_share = scripts/count_words.py over cipher words only; clear numerals are written out in words in the reading.",
     "reading_review": {
