@@ -17,6 +17,15 @@ Method: known key applied (the printed code book). See reading.md and key.tsv. A
 hear from you. Wrote to you by this morning's post. Am quite well, and writing by post. Weather very fine, sea quite
 smooth. [Put me £1,000 to win on —] Bert." Six of six code words read (100% of code tokens; Bert is clear text).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py bell1900` apply key.tsv (the 1896 phrase-book entries) to the token order of
+`transcription.txt` (Roboro Diallage Siquando Adalligo Signinus Promulgo, with Bell's Signinus for the struck Sigma)
+and compare it with the Plaintext paragraph of `reading.md`. The clear name Bert is left out on both sides, and the
+reading's "[Promulgo: '...']" is taken as a gloss on a valued word, not an emendation. 6 of 6 code words give the
+reading's phrase exactly (100%); nothing to mark, no file of the reading changed. The check is weak: key.tsv and the
+reading are both copied from the same printed entries, so it only shows that the reading quotes every entry in order.
+
 ## Remaining gaps
 - Promulgo reads as a betting phrase, which the letter does not explain. The printed value is certain on the page image
   (1896 ed., p. 78); only why Bell sent it is open. No outside blocker; no other edition is online (below).

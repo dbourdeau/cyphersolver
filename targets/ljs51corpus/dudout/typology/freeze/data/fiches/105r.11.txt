@@ -1,0 +1,22 @@
+# UNITÉ 105r.11
+
+## Record chains_all.json : 105r.11
+- style: "small numeral- and letter-like glyphs: inverted V ٨ (= alif), V (= qaf), small circle o (= ba'), flag on a stem ᑭ (= lam; a variant for waw), C (= fa'; ha'/ta marbuta), ɔ (= ta'), 6-loop (= dal), barred circle ɵ (= nun), S (= ya'), ϱ 2-loop (= ra', jim), ʒ (= kha'), 8-loop (= sad); divider = dotted alif stroke"
+- red_gloss: false
+- technique_note: "105r l.10 (introduction), exactly: وكتب لي الشيخ شمس الدين ابن الشيخ علا الدين بن لقمان ('al-Shaykh Shams al-Din, son of al-Shaykh 'Ala' al-Din b. Luqman, wrote to me'; علا written without hamza; ابن the first time, بن before لقمان; no formula after the name). 105v l.2: فحللته في الحال بحضوره وهو كان وكان ('I solved it at once in his presence, and it is a kan-wa-kan', the strophic popular verse form)."
+- notes: "Clean; stain at the top of 105v. The plaintext is a kan-wa-kan in antitheses."
+- fit_check: "fits exactly: 52 signs = 52 letters; 12 groups = 12 words, group by group 4,4,6,4,4,6,3,4,5,3,4,5. فقلت is enciphered four times identically (C V ᑭ ɔ). The cipher's form differs by one letter in two words, recorded: the cipher has الجنة and النار (alif-lam, ٨ ᑭ ...), the page للجنة and للنار (same counts)."
+- answered: "yes"
+- plaintext.text: "اقبل فقلت الدنيا ادبر فقلت الاخره وصل فقلت للجنة / هجر فقلت للنار"
+
+## Ligne keys_eye/REPORT.md
+| 105r.11 | 52 | 52 | 52 | 15 | 4 | 100.0% / 100.0% (48 occ.) | n/a | consistent: each of the four فقلت groups uses the same crescent, V, flag and short hook. |
+
+## keys_eye/105r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 52
+- letters: 52
+- measures: {"signs_total": 52, "letters_total": 52, "aligned_pairs": 52, "shapes": 15, "singleton_shapes": 4, "repeated_occurrences": 48, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each of the four فقلت groups uses the same crescent, V, flag and short hook."
+- notes: "The groups الجنة and النار open with plain angular roof then triangular flag, the alif and lām of الدنيا. The written copy has للجنة and للنار in those positions."
+- fit_against_record_wording: "52 signs. الجنة and النار each have an initial alif for the first lām in the written copy."

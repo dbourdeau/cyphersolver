@@ -198,7 +198,16 @@
    "what": "Paged C13A 41 (1,010 images) and C13A 42 (638 images) at thumbnail crops for further cipher pages and duplicate copies: none of nos. 206, 207, 215; C13A 42 ff. 42-47 is the first copy of no. 228, already deciphered in its second copy.",
    "result": "failed"
   },
-  {"date": "2026-11-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1065 tokens, 247 types, fr-modern order 4: reading -1.976 per letter; random keys -3.377 (z 11.5); key annealed onto shuffled ciphertext best -2.3 (mean -2.322, z 18.3); annealer on the real text -2.283. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1065 tokens, 247 types, fr-modern order 4: reading -1.976 per letter; random keys -3.377 (z 11.5); key annealed onto shuffled ciphertext best -2.3 (mean -2.322, z 18.3); annealer on the real text -2.283. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-11-14",
    "kind": "verification",
@@ -241,20 +250,42 @@
    "kind": "verification",
    "what": "Integration review of 24 Nov 2026 (AI agent, for the maintainers): write-up held. No. 206 is at 278-279 of 295 cipher words (under 95%); codes 107 and 209 (both in no. 206) are open-codes that the untranscribed glossed despatches in C13A 39-43 (online, plain-curl IIIF) may settle, so the gaps are workable and the folder stays in progress. Catalogue 829 and 830 checked against this folder: consistent, left open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-15",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Andrew Beling (PR #655 thread after the merge, 15 Nov 2026): nine words of the readings are restored across gutter losses by sense (sévè[re]s, long[u]es, [pas]ser, mili[t]aire, éparg[ne]r, [m]oi, pruden[te], cet[te] in no. 206 f. 81v; [mo]ment in no. 215 f. 111v), plus chif[f]re (no. 206 l. 4-5); bracketed as holes they give no. 206 271/295 (91.9%; 270 with chiffre), no. 207 100/103, no. 215 178/187 (95.2%). Checked here on 1 Dec 2026 from the files only: reading_fr_206.txt prints longues, passer, épargner, moi, cette, chiffre unbracketed. Reading files, measurements and profile shares not changed (left to the maintainer).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations (PR #655 thread, 15 Nov 2026) bracketed as supplied text in reading_fr_206.txt, reading_fr_215.txt and readings/no206_1759-07-03.md, no215_1759-09-17.md: chif[f]re, sévè[re]s, long[u]es, [pas]ser, mili[t]aire, éparg[ne]r, [m]oi, pruden[te], cet[te] (no. 206) and [mo]ment (no. 215). Each of the ten was unbracketed and counted read before, and none was among the slip restorations already counted as holes, so the strict count over the coded text drops by ten: before 558/585 (206 279/295, 207 100/103, 215 179/187), after 548/585 = 0.937 (206 270/295 = 0.915, 207 100/103, 215 178/187 = 0.952). The decision's expected 549/585 is Andrew Beling's nine-word figure (206 271 without chiffre); with chif[f]re, the tenth restoration the decision names, it is 548. measure_reading.py (clear lines included): 718/743 -> 708/743 (206 371 -> 362 of 387, 215 218 -> 217 of 223; reading_measurements.json regenerated). Class unchanged (read in part, already under the read bar).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "verification": ["statistical test", "contemporary decipherment", "historical consistency"],
+  "verification": [
+   "statistical test",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
   "provenance": "contributed",
   "credits": [
    {
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-11-13",
-    "note": "Andrew Beling, with AI agents: transcriptions, key tied to manuscript pairs, held-out test, first full text of the three despatches. Reading with a known key, not an independent solution."
+    "note": "Andrew Beling, with AI agents: transcriptions, key tied to manuscript pairs, held-out test, first full text of the three despatches. Reading with a known key, not an independent solution. Also the ten gutter restorations identified on the PR #655 thread (15 Nov 2026), bracketed as supplied text by decision of Daniel Bourdeau, 1 Dec 2026."
    },
    {
     "who": "contemporary",
@@ -291,8 +322,8 @@
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
     },
-    "read_share": 0.9424,
-    "note": "Share of words in reading_fr carrying no uncertainty mark (reading_measurements.json); not cipher-group coverage. Integration check, 14 Nov 2026: read_share is the strict count over the coded text only, 278 of 295 words; the clear opening and closing lines and editorial identifications are left out, and words restored over an encoding slip count as holes."
+    "read_share": 0.9153,
+    "note": "Strict count over the coded text only: 270 of 295 words (decision by Daniel Bourdeau, 1 Dec 2026: the ten gutter restorations bracketed as holes; 279 of 295 before). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 362 of 387 (reading_measurements.json)."
    },
    {
     "doc": "207",
@@ -311,7 +342,7 @@
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
     },
     "read_share": 0.9709,
-    "note": "Share of words in reading_fr carrying no uncertainty mark (reading_measurements.json); not cipher-group coverage. Integration check, 14 Nov 2026: read_share is the strict count over the coded text only, 100 of 103 words; the clear opening and closing lines and editorial identifications are left out, and words restored over an encoding slip count as holes."
+    "note": "Strict count over the coded text only: 100 of 103 words (unchanged by the decision of 1 Dec 2026). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 129 of 133 (reading_measurements.json)."
    },
    {
     "doc": "215",
@@ -329,8 +360,8 @@
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
     },
-    "read_share": 0.9572,
-    "note": "Share of words in reading_fr carrying no uncertainty mark (reading_measurements.json); not cipher-group coverage. Integration check, 14 Nov 2026: read_share is the strict count over the coded text only, 179 of 187 words; the clear opening and closing lines and editorial identifications are left out, and words restored over an encoding slip count as holes."
+    "read_share": 0.9519,
+    "note": "Strict count over the coded text only: 178 of 187 words (decision by Daniel Bourdeau, 1 Dec 2026: [mo]ment bracketed as a gutter restoration; 179 of 187 before). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 217 of 223 (reading_measurements.json)."
    }
   ],
   "gaps": [
@@ -367,9 +398,38 @@
    }
   ],
   "notes": "Lead 1207. First full text and translation of three Kerlérec cipher despatches of 1759 that carry no period decipherment; Pusch 2008 summarised the content of nos. 206 and 207 but printed no text. After the follow-up of 14 Nov 2026 (ten more glossed despatches), 1,057 of 1,068 groups decode with values attested in the clerks' glosses; 11 rest on Pusch's values alone.",
-  "validation": {"date": "2026-11-14", "model": "fr-modern", "file": "validation.tsv", "tokens": 1065, "types": 247, "tokens_per_type": 4.31, "score": -1.976, "nulls": {"random keys": {"n": 200, "mean": -3.377, "sd": 0.122, "max": -3.035, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.322, "sd": 0.019, "max": -2.3, "z": 18.3, "p": 0.1429}}, "power": -2.283, "verdict": "pass", "notes": "claimed per-occurrence score -1.976; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.283"},
-  "fraction_read": 0.9538,
+  "validation": {
+   "date": "2026-11-14",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 1065,
+   "types": 247,
+   "tokens_per_type": 4.31,
+   "score": -1.976,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.377,
+     "sd": 0.122,
+     "max": -3.035,
+     "z": 11.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.322,
+     "sd": 0.019,
+     "max": -2.3,
+     "z": 18.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.283,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.976; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.283"
+  },
+  "fraction_read": 0.9368,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743."
+  "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743. Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations bracketed as supplied text and counted as holes: 548 of 585 (206: 270/295, 207: 100/103, 215: 178/187); measure_reading.py 708 of 743."
  }
 }

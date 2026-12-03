@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) — Read in part</title>
+<meta name="description" content="A fourteenth-century cryptologist's first-person book of about two hundred cipher verses and prose pieces, most with a surviving solution (University of Pennsylvania, LJS 51), very probably compiled&hellip;" data-full="A fourteenth-century cryptologist's first-person book of about two hundred cipher verses and prose pieces, most with a surviving solution (University of Pennsylvania, LJS 51), very probably compiled by the&hellip;">
+<link rel="stylesheet" href="style.css?v=c498d39b">
+<link rel="stylesheet" href="pg-ljs51corpus.css?v=48537e72">
+<meta name="date" content="2026-11-27">
+<meta name="last-modified" content="2026-12-03">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/ljs51corpus.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/ljs51corpus.html">
+<meta property="og:title" content="Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) — Read in part">
+<meta property="og:description" content="A fourteenth-century cryptologist's first-person book of about two hundred cipher verses and prose pieces, most with a surviving solution (University of Pennsylvania, LJS 51), very probably compiled&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/ljs51corpus_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="ljs51corpus_lead.jpg" width="1100" height="1171" decoding="async" srcset="thumbs/ljs51corpus_lead-480.webp 480w, thumbs/ljs51corpus_lead-800.webp 800w, ljs51corpus_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt=""></div><!-- /hero-ms -->
+  <div class="cipherstrip" aria-hidden="true" translate="no"><span>S1 S2 S3 | S4 S5 S6 S6 | S7 S8</span><span dir="rtl" lang="ar" translate="no">على وجهه ما</span><span>S1 = ع &middot; S6 = ه &middot; S8 = ا</span></div>
+  <p class="kicker">Correspondents &rarr; the compiler &middot; about two hundred sign alphabets for Arabic &middot; c. 1330&ndash;1361 &middot; the compiler&rsquo;s own solutions, with keys rebuilt</p>
+  <h1>Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)</h1>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">A fourteenth-century cryptologist&rsquo;s own record of the ciphers he and his patron exchanged with their colleagues, most followed by a solution: all of them transcribed, and the alphabets rebuilt from his answers.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-27">27 November 2026</time> &middot; updated <time datetime="2026-12-03">3 December 2026</time></p>
+<p class="credits">Credits &middot; <a href="contributors.html#dudout">Brice Dudout</a> (verification for 12v.8, 12v.11, 1r.2, 30v.7 and 3v.12+49r.1) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#individual-cipher-write-ups">Individual cipher write-ups</a><a href="#book">The book</a><a href="#compiler">The compiler and his circle</a><a href="#systems">The ciphers</a><a href="#keys">How the keys were rebuilt</a><a href="#trees">The tree script</a><a href="#say">What the texts say</a><a href="#quires">Leaves bound out of place</a><a href="#open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<!-- ljs51-index:start -->
+<section id="individual-ciphers"><h2 id="individual-cipher-write-ups">Individual cipher write-ups</h2>
+<p>This casebook is an overview. The results ledger counts the individual ciphers, including the two separate encipherments on folio 63v. The corpus totals below describe the underlying transcription.</p>
+<p>From and To describe the exchange recorded in the manuscript. Some names and directions are provisional.</p>
+<details><summary>Browse all 208 ciphers by folio</summary>
+<ul>
+<li><a href="ljs51-cipher-1r-2.html">Cipher 1r.2</a> · key from adjacent plaintext &middot; partial</li>
+<li><a href="ljs51-cipher-1v-3.html">Cipher 1v.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-2r-4.html">Cipher 2r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-2v-3.html">Cipher 2v.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-3r-7.html">Cipher 3r.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-3v-12-49r-1.html">Cipher 3v.12+49r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-4r-9.html">Cipher 4r.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-4v-4.html">Cipher 4v.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-4v-8.html">Cipher 4v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-5r-12.html">Cipher 5r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-6r-11.html">Cipher 6r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-6v-11.html">Cipher 6v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-7r-5.html">Cipher 7r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-7r-12.html">Cipher 7r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-7v-12.html">Cipher 7v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-8r-11.html">Cipher 8r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-8v-10.html">Cipher 8v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-9r-7.html">Cipher 9r.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-9v-3.html">Cipher 9v.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-10r-2.html">Cipher 10r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-10v-1.html">Cipher 10v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-10v-13.html">Cipher 10v.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-11r-5.html">Cipher 11r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-11r-10.html">Cipher 11r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-11v-11.html">Cipher 11v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-12r-8.html">Cipher 12r.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-12v-8.html">Cipher 12v.8</a> · key from external plaintext</li>
+<li><a href="ljs51-cipher-12v-11.html">Cipher 12v.11</a> · key from external plaintext</li>
+<li><a href="ljs51-cipher-13r-11.html">Cipher 13r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-13v-10.html">Cipher 13v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-14v-7.html">Cipher 14v.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-18r-11.html">Cipher 18r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-19r-7.html">Cipher 19r.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-20r-8-47r-1.html">Cipher 20r.8+47r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-22r-1.html">Cipher 22r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-22v-9.html">Cipher 22v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-23r-9.html">Cipher 23r.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-23v-12.html">Cipher 23v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-24r-7.html">Cipher 24r.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-24v-6.html">Cipher 24v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-25r-4.html">Cipher 25r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-25v-4.html">Cipher 25v.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-26r-1.html">Cipher 26r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-26r-12.html">Cipher 26r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-26v-11.html">Cipher 26v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-27r-10.html">Cipher 27r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-27v-3.html">Cipher 27v.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-28r-2.html">Cipher 28r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-28v-1.html">Cipher 28v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-29r-4.html">Cipher 29r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-29v-2.html">Cipher 29v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-30r-4.html">Cipher 30r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-30v-7.html">Cipher 30v.7</a> · key from adjacent plaintext</li>
+<li><a href="ljs51-cipher-31r-2.html">Cipher 31r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-31r-11.html">Cipher 31r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-31v-11.html">Cipher 31v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-32v-3.html">Cipher 32v.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-33r-4.html">Cipher 33r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-33v-6.html">Cipher 33v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-33v-12.html">Cipher 33v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-34r-8.html">Cipher 34r.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-34v-6.html">Cipher 34v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-35r-6.html">Cipher 35r.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-35v-8.html">Cipher 35v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-36r-11.html">Cipher 36r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-37r-1.html">Cipher 37r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-37r-11.html">Cipher 37r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-37v-12.html">Cipher 37v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-38v-10.html">Cipher 38v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-39r-10.html">Cipher 39r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-39v-12.html">Cipher 39v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-40v-5.html">Cipher 40v.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-41r-3.html">Cipher 41r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-41v-8.html">Cipher 41v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-42r-2.html">Cipher 42r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-42v-3.html">Cipher 42v.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-43r-1.html">Cipher 43r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-43r-6.html">Cipher 43r.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-43r-11.html">Cipher 43r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-43v-11.html">Cipher 43v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-44r-10.html">Cipher 44r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-44v-9.html">Cipher 44v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-45r-2.html">Cipher 45r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-45r-11.html">Cipher 45r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-45v-13.html">Cipher 45v.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-46r-11.html">Cipher 46r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-46v-11-13r-1.html">Cipher 46v.11+13r.1</a> · existing decipherment</li>
+<li><a href="ljs51f48r.html">Cipher 48r.8</a> · ciphertext-only break</li>
+<li><a href="ljs51-cipher-49v-2.html">Cipher 49v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-50v-1.html">Cipher 50v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-51r-5.html">Cipher 51r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-51r-10.html">Cipher 51r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-51v-9.html">Cipher 51v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-52v-4.html">Cipher 52v.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-53r-3.html">Cipher 53r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-53v-6.html">Cipher 53v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-54r-2.html">Cipher 54r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-54v-1.html">Cipher 54v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-54v-9.html">Cipher 54v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-55r-7.html">Cipher 55r.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-55v-5.html">Cipher 55v.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-56r-4.html">Cipher 56r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-56r-13.html">Cipher 56r.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-56v-8.html">Cipher 56v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-57r-2.html">Cipher 57r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-57v-4.html">Cipher 57v.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-58r-11.html">Cipher 58r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-59r-2.html">Cipher 59r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-59v-7.html">Cipher 59v.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-60r-5.html">Cipher 60r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-60v-2.html">Cipher 60v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-61r-3.html">Cipher 61r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-62r-3.html">Cipher 62r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-62v-10.html">Cipher 62v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-63v-1.html">Cipher 63v.1</a> · existing decipherment</li>
+<li><a href="ljs51-tree-script.html">Cipher 63v.trees</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-64r-3.html">Cipher 64r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-65r-5.html">Cipher 65r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-65v-2.html">Cipher 65v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-65v-13.html">Cipher 65v.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-66r-10.html">Cipher 66r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-66v-11.html">Cipher 66v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-67r-8.html">Cipher 67r.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-67v-9.html">Cipher 67v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-68r-6.html">Cipher 68r.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-68v-2.html">Cipher 68v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-68v-13.html">Cipher 68v.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-69r-12.html">Cipher 69r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-69v-11.html">Cipher 69v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-70r-11.html">Cipher 70r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-70v-11.html">Cipher 70v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-71r-10.html">Cipher 71r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-72r-12.html">Cipher 72r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-72v-9.html">Cipher 72v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-73r-5.html">Cipher 73r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-73v-8.html">Cipher 73v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-74r-3.html">Cipher 74r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-75r-1.html">Cipher 75r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-76r-4.html">Cipher 76r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-76v-6.html">Cipher 76v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-77r-3.html">Cipher 77r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-77r-10.html">Cipher 77r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-77v-9.html">Cipher 77v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-78r-12.html">Cipher 78r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-78v-13.html">Cipher 78v.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-79r-5.html">Cipher 79r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-79v-1.html">Cipher 79v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-79v-10.html">Cipher 79v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-80r-9.html">Cipher 80r.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-80v-9.html">Cipher 80v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-81r-5.html">Cipher 81r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-81v-6.html">Cipher 81v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-82r-9.html">Cipher 82r.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-82v-7.html">Cipher 82v.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-83r-1.html">Cipher 83r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-83r-13.html">Cipher 83r.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-83v-12.html">Cipher 83v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-84r-12.html">Cipher 84r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-85r-5.html">Cipher 85r.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-85r-10.html">Cipher 85r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-85v-8.html">Cipher 85v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-86r-4.html">Cipher 86r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-86r-9.html">Cipher 86r.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-86v-9.html">Cipher 86v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-87r-3.html">Cipher 87r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-87v-8.html">Cipher 87v.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-88r-12.html">Cipher 88r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-88v-10.html">Cipher 88v.10</a> · key from adjacent plaintext &middot; partial</li>
+<li><a href="ljs51-cipher-89r-4.html">Cipher 89r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-89v-4.html">Cipher 89v.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-90r-4.html">Cipher 90r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-90v-1.html">Cipher 90v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-90v-12.html">Cipher 90v.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-91r-12.html">Cipher 91r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-91v-10.html">Cipher 91v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-92r-10.html">Cipher 92r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-92v-9.html">Cipher 92v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-93v-1.html">Cipher 93v.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-93v-7.html">Cipher 93v.7</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-94r-3.html">Cipher 94r.3</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-94v-5.html">Cipher 94v.5</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-95r-10.html">Cipher 95r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-95v-10.html">Cipher 95v.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-96r-2.html">Cipher 96r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-97r-1.html">Cipher 97r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-97v-2.html">Cipher 97v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-97v-9.html">Cipher 97v.9</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-98r-2.html">Cipher 98r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-98r-13.html">Cipher 98r.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-98v-10.html">Cipher 98v.10</a> · not solved</li>
+<li><a href="ljs51-cipher-99r-10.html">Cipher 99r.10</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-99v-13.html">Cipher 99v.13</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-100r-8.html">Cipher 100r.8</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-100v-6.html">Cipher 100v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-101r-2.html">Cipher 101r.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-101v-2.html">Cipher 101v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-102r-1.html">Cipher 102r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-102r-12.html">Cipher 102r.12</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-102v-11.html">Cipher 102v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-103r-4.html">Cipher 103r.4</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-103v-2.html">Cipher 103v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-103v-11.html">Cipher 103v.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-104v-2.html">Cipher 104v.2</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-105r-1.html">Cipher 105r.1</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-105r-11.html">Cipher 105r.11</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-105v-6.html">Cipher 105v.6</a> · existing decipherment</li>
+<li><a href="ljs51-cipher-106r-11.html">Cipher 106r.11</a> · existing decipherment</li>
+<li><a href="qaysarani1350.html">Cipher 106v.6</a> · key from adjacent plaintext · partial</li>
+</ul></details></section>
+<!-- ljs51-index:end -->
+<div class="pagefilm" id="film">
+<p class="pf-head"><strong>Can you read a tree?</strong> &middot; 3 min 55 s, narrated, with captions</p>
+<figure class="herovid muted" data-wait data-key="ljs51-casebook-played-page" data-term-ok>
+    <div class="hv-frame">
+      <video muted playsinline controls preload="none" poster="ljs51casebook-poster.jpg?v=4" aria-label="Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)">
+        <source src="ljs51casebook.mp4?v=5" type="video/mp4">
+        <track kind="captions" src="ljs51casebook.vtt?v=5" srclang="en" label="English" default>
+      </video>
+      <button class="hv-sound" type="button"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3.5v11L5 10H2z" fill="currentColor"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.5 6.5 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="hv-long">Play from the start, with sound</span><span class="hv-short">From the start, with sound</span></button>
+      <div class="hv-ctl">
+        <button class="hv-mute" type="button" aria-label="Turn the sound on" aria-pressed="true"><svg class="i-on" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3.5v11L5 10H2z" fill="currentColor"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.5 6.5 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><svg class="i-off" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3.5v11L5 10H2z" fill="currentColor"/><path d="M11 6l4 4M15 6l-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+        <button class="hv-toggle" type="button" aria-label="Pause the video" aria-pressed="false"><svg class="i-pause" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/></svg><svg class="i-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+    <figcaption>
+      <div class="hv-ch" role="group" aria-label="Video chapters"><button type="button" data-t="0" style="--w:60">Read a tree</button><button type="button" data-t="60" style="--w:11">The book</button><button type="button" data-t="71" style="--w:37">Why it matters</button><button type="button" data-t="108" style="--w:31">The compiler</button><button type="button" data-t="139" style="--w:17">The keys</button><button type="button" data-t="156" style="--w:19">The riddle</button><button type="button" data-t="175" style="--w:38">The last leaf</button><button type="button" data-t="213" style="--w:22">Still open</button></div>
+      <p class="hv-credit">Manuscript images: University of Pennsylvania Libraries, Kislak Center, LJS 51, via OPenn (public domain). 3D model and readings: Cyphersolver. Synthetic voice: Kokoro. Original score.</p>
+    </figcaption>
+  </figure>
+</div>
+
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Existing decipherment &middot; partial (98% of cipher tokens valued, not the word count)</span></p>
+<dl>
+  <dt>The book</dt><dd>A first-person account, in Arabic, of about two hundred cipher verses and prose pieces sent between the compiler, his patron and their colleagues, each followed (with a few exceptions) by its solution. The text is of about 1330&ndash;1361; Penn dates the copy to the 15th century.</dd>
+  <dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 51, 106 leaves, beginning and end lost; images on OPenn. Not on DECODE. The last cipher (f. 106v) and the cipher on ff. 48r&ndash;48v have pages of their own.</dd>
+  <dt>The compiler</dt><dd>Very probably Tāj al-Dīn Ibn al-Durayhim (1312&ndash;1361), the cryptologist: he calls the <i>Miftāḥ al-kunūz</i> &ldquo;my book&rdquo; and gives al-Durayhim as the name of his ancestor. He never names himself.</dd>
+  <dt>The ciphers</dt><dd>The sign alphabets compared so far differ between pieces. Most use one invented sign per letter and a dotted stroke between words. Other systems include an alphabet of undotted letter shapes (<i>taṣḥīfī</i>), a letter-reordering text (<i>maqlūb</i>), and a tree script.</dd>
+  <dt>What was done</dt><dd>We transcribed the ciphers and their surviving solutions from Penn&rsquo;s master images, rebuilt sign alphabets from the compiler&rsquo;s plaintext and checked individual letters against the red glosses where legible. The <a href="ljs51-signs/index.html">master list of all signs</a> shows every occurrence of every sign, grouped by cipher and by sign.</dd>
+  <dt>Still open</dt><dd>Three ciphers are not fully read. The <a href="#open">folio list</a> gives the evidence for each. A physical check at Penn is needed to confirm the proposed order of the quires.</dd>
+</dl>
+</div>
+
+<h2 id="book"><span class="num">01</span> The book</h2>
+<p>LJS 51 is a small Arabic manuscript of 106 leaves, thirteen lines to the page, that has lost its beginning and its end.
+Penn describes it as a collection of encrypted correspondence &ldquo;in approximately 150 alphabets, accompanied by
+transcriptions of the letters in Arabic&rdquo;, possibly written in Syria in the 15th century, and names no compiler. It is
+more than a collection: it is a running narrative in the first person. The compiler tells who sent him each cipher, or to whom
+he sent one, copies the cipher, says who solved it and how quickly (&ldquo;I solved it at once, straight from the pen, for its
+ease&rdquo;), and writes out the solution. Between the pieces he comments on the craft: why a word was changed to make a cipher
+harder, why a lām-alif was written as one sign, what kind of cipher a visitor used to try to catch him out.</p>
+<p>The project&rsquo;s survey of the book counts 211 cipher records (&ldquo;chains&rdquo;) on ff. 1r&ndash;106v. Three pairs of them
+turned out to be single ciphers split by leaves bound out of place (section 07), and two ciphers have pages of their own: the last one in
+the volume, on f. 106v, <a href="qaysarani1350.html">a different cipher with its own page</a>, and the block on ff. 48r&ndash;48v,
+<a href="ljs51f48r.html">another cipher in the same volume, with its own page</a>. That leaves 206 ciphers on this page, with
+15,200 signs in the current counts. Counts come from the line crops where a key was rebuilt and otherwise from the chain records, which include estimates.</p>
+<figure data-credit="University of Pennsylvania, Kislak Center, LJS 51, f. 57v, via OPenn (image 0084_0119)"><img src="ljs51corpus_gloss.jpg" width="1100" height="1146" alt="Seven lines of invented signs with a small red Arabic letter over each sign, then three lines of Arabic script" loading="lazy"><figcaption>F. 57v, lines 4&ndash;13: the compiler&rsquo;s own two verses in a sign alphabet, with a red letter over each of the 80 signs, then &ldquo;he solved it quickly and sent it, and preferred <span lang="ar" dir="rtl" translate="no">حققت</span> in place of <span lang="ar" dir="rtl" translate="no">رددت</span>&rdquo; and the verses in clear. The page reads from right to left. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 51, f. 57v, via OPenn (image 0084_0119).</span></figcaption></figure>
+<figure class="book3d" data-credit="University of Pennsylvania, Kislak Center, LJS 51, every page image and the spine, via OPenn"><iframe src="library/index.html?embed&amp;open=66" loading="lazy" title="LJS 51 as a 3D book you can turn, open at ff. 63v-64r" allow="fullscreen"></iframe><figcaption>The whole of LJS 51 as a book you can turn, opened at ff. 63v&ndash;64r. F. 63v carries the couplet in signs, the same couplet in the tree script (section 05) and the couplet in clear in the margin. An Arabic codex is turned from left to right. Drag or click a page to turn it, use the slider or the arrow keys, and drag the background to look around. The pages are OPenn&rsquo;s photographs, cropped to the leaf; the boards and spine are modelled from the cover photographs, not measured. <a href="library/index.html?open=66" target="_blank" rel="noopener">Open it full screen</a>. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 51, every page image and the spine, via OPenn.</span></figcaption></figure>
+<p>The compiler gives full answers for 201 ciphers. For one of them, 30v.7, the project had already recovered the key before it
+found his answer on a misplaced leaf. Two more, the pieces on f. 12v that the solver &ldquo;solved and wrote
+nothing on&rdquo;, were read by this project from a text found outside the volume (section 08). Together the 203 read ciphers
+cover 15,029 signs (98.9% of the corpus on this page). Two others have partial answers. One, 1r.2, has no surviving answer, and
+its first verse was read from red letters over the signs. The percentage counts only signs in pieces read in full.</p>
+
+<h2 id="compiler"><span class="num">02</span> The compiler and his circle</h2>
+<p>The compiler never gives his name, but the book points to one man. On f. 102v he says that a visitor, Tāj al-Dīn (the name is written twice, perhaps &ldquo;son of Tāj al-Dīn&rdquo;), the
+overseer of Qaṭyā, wrote him a cipher of a kind &ldquo;set out in my book <i>Miftāḥ al-kunūz fī ḥall al-marmūz</i>, from the
+chapter of <i>al-maqlūb</i>&rdquo;, expecting him to take it for the chapter of <i>al-ibdāl</i>. The cryptologist Tāj al-Dīn
+ʿAlī b. Muḥammad Ibn al-Durayhim (1312&ndash;1361) wrote a <i>Miftāḥ al-kunūz</i>: its one surviving copy, edited by Mrayati,
+Mīr ʿĀlam and al-Ṭayyān in 1987, is titled <i>fī īḍāḥ al-marmūz</i>, and his contemporary al-Ṣafadī and the copy&rsquo;s contents
+leaf give it as <i>fī ḥall al-rumūz</i>; its kinds of encipherment begin with <i>al-maqlūb</i> and continue with <i>ibdāl</i>.
+Read on the master images:</p>
+<ul>
+<li>f. 50r: defending the name &ldquo;Ibn Durayhim&rdquo; in a cipher verse of his own, against a correspondent who preferred
+&ldquo;Ibn Dunaynir&rdquo;, the compiler writes that &ldquo;the laqab of the remote ancestor is al-Durayhim, in the
+diminutive&rdquo; (<span lang="ar" dir="rtl" translate="no">ان لقب الجد الاعلى الدريهم مصغرا</span>). Al-Ṣafadī played the same dinar-and-dirham pun
+on Ibn Dunaynir and Ibn al-Durayhim.</li>
+<li>f. 49r: &ldquo;I think myself skilled in it, and I have written works on it&rdquo; (<span lang="ar" dir="rtl" translate="no">ولي تصانيف فيه</span>).</li>
+<li>f. 38v&ndash;39r: Badr al-Dīn al-Jawlānī sends the compiler a cipher of his own verse in praise of &ldquo;the learned Tāj
+al-Dīn, scion of al-Durayhim&rdquo;, whom God granted &ldquo;the solving of the enciphered&rdquo;.</li>
+<li>ff. 80r&ndash;80v: a piece whose solution, and a qasida with its answer, are &ldquo;recorded in the <i>Kitāb al-Ajwiba al-Shāmiyya</i>&rdquo;, a title on al-Ṣafadī&rsquo;s
+list of Ibn al-Durayhim&rsquo;s works (the compiler does not call it his own here).</li>
+<li>f. 63v: the tree script, whose rule is described among the treatise authors the editors studied only in Ibn al-Durayhim&rsquo;s
+<i>Miftāḥ</i> (section 05).</li>
+</ul>
+<p>So the compiler is very probably Ibn al-Durayhim, though this rests on the book&rsquo;s first-person statements and not on a name.
+Two things in the book are not in his biographies: he says he was called to take up the vizierate of al-Shām and refused unless the
+<i>mukūs</i> (non-canonical taxes) were abolished (ff. 45v&ndash;46r), and he improvised verses on entering Alexandria (f. 99r).</p>
+<p>The patron who solves most of the pieces, &ldquo;the master&rdquo; (<i>al-makhdūm</i>, at f. 83r &ldquo;the master al-ʿAlāʾī&rdquo;), is
+ʿAlāʾ al-Dīn ʿAlī b. Yaḥyā Ibn Faḍl Allāh, head of the chancery (<i>kātib al-sirr</i>) in Cairo. The evidence is f. 62r, where a
+cipher of his comes &ldquo;after the death of his brother the emir Ṣalāḥ al-Dīn&rdquo;: al-Ṣafadī records that ʿAlāʾ al-Dīn&rsquo;s
+brother, the emir Ṣalāḥ al-Dīn Mūsā, died in Ṣafar 760 (early 1359). That dates the piece to 1359 or just after, in Ibn
+al-Durayhim&rsquo;s last stay in Egypt; he died at Qūs in Ṣafar 762 (December 1360 or January 1361) on a mission to Abyssinia. The main correspondent is
+Shihāb al-Dīn Aḥmad al-Mutarjim al-Baghdādī (f. 59r gives his <i>ism</i>, Aḥmad), whom al-Ṣafadī calls the best solver of ciphers of
+his age, and who moved from Damascus to Cairo after 745 (1344&ndash;45). Others in the book include Badr al-Dīn al-Jawlānī, Amīn
+al-Dīn, &ldquo;today qāḍī of Hama&rdquo;, the khaṭīb of al-Ṣāliḥiyya in Damascus, and a grandson of a Shihāb al-Dīn Maḥmūd (probably the chancery head of that name; not checked). Pieces were enciphered for the compiler in Damascus and by him in Aleppo, and he writes of his return to Syria.</p>
+
+<h2 id="systems"><span class="num">03</span> The ciphers</h2>
+<p>No two ciphers compared share an alphabet. In the first five that were keyed, a shape like the numeral ٨ stands for ل in one,
+ف in another and ع in a third; a small ring is ل in one and ي in another. Where two agree it is a single letter, and it looks
+like a habit of drawing a sign from the plain letter&rsquo;s own shape (a ط-like sign for ط, teeth for س), not a shared key. The
+kinds of system:</p>
+<ul>
+<li><strong>Substitution alphabets.</strong> Most pieces: one invented sign for each Arabic letter, written right to left, with a
+dotted stroke between words. Dots are not enciphered. A few alphabets give one letter two shapes (ل in 31r.2 and 13r.11, ص in
+63v.1), and some write lām-alif as one sign, which the compiler mentions (f. 22r). The signs are drawn from numerals (٢, ٣, ٦,
+٨), letter shapes, arches, triangles, combs and ladders.</li>
+<li><strong>The <i>taṣḥīfī</i>.</strong> On f. 14v the compiler sends an answer &ldquo;in a kind called the <i>taṣḥīfī</i>: one
+makes a single form for a letter shape and what resembles it&rdquo;, so ب ت ث ن ي share one sign, ج ح خ another. The run (14v.7)
+has 778 signs over ff. 14v&ndash;16v, and his two poems on ff. 16v&ndash;17v are its whole plaintext: 15 sign classes for the 15
+undotted letter shapes, 722 of 756 aligned signs in their class.</li>
+<li><strong>The <i>maqlūb</i>.</strong> The visitor&rsquo;s cipher of f. 102v is written in ordinary letters: each word is
+written as its letters in even places, then those in odd places in reverse, and the words are run together and re-spaced so
+that it looks like a substitution.</li>
+<li><strong>The tree script</strong> (<i>al-qalam al-mushajjar</i>) of f. 63v: section 05.</li>
+<li><strong>Other devices.</strong> On f. 83r a pear-shaped sign with a bent tail separates words. The compiler calls it a letter of the same kind as the other signs. On f. 94v two pairs of groups are
+optional (&ldquo;if he wishes, he leaves it out&rdquo;); on f. 95r two verses are enciphered in reverse order; one verse is
+enciphered twice in two pens (ff. 76v&ndash;77r), and so is the couplet of f. 63v.</li>
+<li>On f. 105v the riddle runs left to right. Its opening groups restore
+<span lang="ar" dir="rtl" translate="no">كم قد حللت من الالغاز معجمة</span> where a repair obscures the clear copy on f. 106r.
+An isolated mark on the heading line may be a prefix or part of the heading. Its value is uncertain.</li>
+</ul>
+
+<h2 id="keys"><span class="num">04</span> How the keys were rebuilt</h2>
+<p><a href="ljs51-signs/index.html"><strong>See every sign, grouped</strong></a>: the master list puts all 14,124 lettered signs of the casebook side by side, one row per sign of each cipher&rsquo;s alphabet, so a sign that does not match its row stands out. It was checked by eye in four rounds, each finding confirmed by a second reader; the two companion ciphers, on f.&nbsp;48r and f.&nbsp;106v, were added afterwards and checked by one reader. Each cipher&rsquo;s own page carries its key table, with links into the list; start with <a href="ljs51-signs/index.html#57v.4">cipher 57v.4</a>.</p>
+<figure class="creveal" data-src="reveal/ljs51corpus.json"></figure>
+<p>The compiler&rsquo;s solutions give the text; the keys are not written anywhere. For each sign-alphabet cipher keyed so far (the <i>taṣḥīfī</i> run and the trees were keyed otherwise, below), the signs were
+labelled on line crops of the master images, one label per distinct shape, and aligned word by word with the compiler&rsquo;s
+plaintext, using the word dividers. The key is the table of labels and letters; it is checked by asking whether every repeated
+shape takes one letter. Where the cipher spells a word differently from the written copy, the key follows the cipher, and the
+difference is recorded (in many keyed ciphers the cipher corrects the copy as first read; interlinear &ldquo;variants&rdquo; turn
+out to be part of the enciphered text).</p>
+<p>On f. 49v the second verse ends <span dir="rtl" lang="ar" translate="no">من ابن دنينير او ابن دريهم</span>, naming Ibn Dunaynir and Ibn al-Durayhim.
+The chain record already names Ibn Dunaynir. The cipher supplies the second name, Ibn al-Durayhim. On f. 51r the signs of 51r.5 include <span dir="rtl" lang="ar" translate="no">لي</span>,
+also present in the reply. The second piece on that page leaves out two final alifs that appear in the clear copy.
+The <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/REPORT.md">folio-by-folio report</a>
+explains the doubtful readings. The <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/record_comparisons.md">comparison with the chain records</a>
+lists the count and wording differences in the new key tables.</p>
+<ul>
+<li><strong>The tables cover 202 ciphers.</strong> The by-eye reports classify 164 letter keys as consistent and 36 as partly consistent.
+The two remaining tables give the 15 classes of the <i>taṣḥīfī</i> run and the tree-script rule. The letter keys were reconstructed from the
+compiler&rsquo;s plaintext and await independent confirmation. Three were not: 12v.8 and 12v.11 come from an outside text, and 30v.7
+from a line in clear on its page, which the compiler&rsquo;s answer then confirmed (section 08).</li>
+<li><strong>Red letters as a check.</strong> Twenty-three of the ciphers carry a small red Arabic letter over their signs. On f.
+64v the compiler describes how the patron solved a piece without writing it out, putting a few letters over their signs as hints.
+Across 21 sign alphabets, 1,291 of 1,296 compared signs agree with the red letter. At 37r.1 one red <span lang="ar" dir="rtl" translate="no">ب</span>
+stands over a sign aligned with <span lang="ar" dir="rtl" translate="no">ي</span>. The letters share a skeleton but differ in their dots.
+On f. 87r, line 7, the gloss spells <span lang="ar" dir="rtl" translate="no">من</span> above black signs that give <span lang="ar" dir="rtl" translate="no">في</span>.
+On line 10 a red <span lang="ar" dir="rtl" translate="no">غ</span> stands over the same black sign that writes <span lang="ar" dir="rtl" translate="no">خ</span>
+in two other words. The tree-script comparison is reported separately below.</li>
+<li><strong>Four ciphers have no key table.</strong> 1r.2 is read only in its first verse. At 22v.9 the letter-shaped signs fit the written plaintext at 40%.
+Neither written version at 98v.10 yields a substitution key.
+The ordinary Arabic letters at 102v.11 follow the <i>maqlūb</i> rule described above.</li>
+</ul>
+
+<h3 id="chance-test">How the keys score against chance</h3>
+<p>All nine folio groups passed the same Arabic language-model test. Together they cover all 14,035 aligned sign occurrences from the 200 letter keys. Each cipher stays in the group where it begins, including ciphers that continue on another leaf. Each verdict applies to the group as a whole.</p>
+<p>Within each cipher the key gives each sign its most frequent letter in the compiler&rsquo;s plaintext. The model scores sequences of four Arabic letters, stopping at gaps and cipher boundaries. Higher scores indicate a closer fit to the model. In each group, the validator compared the reconstructed keys with 200 random assignments of values and with keys fitted to six shuffled versions of the signs. The controls pool the ciphers in each group. The table shows the strongest of the six shuffled fits.</p>
+<div class="tw"><table class="ct"><caption>Chance tests grouped by starting folio. Scores are mean log probabilities per letter.</caption>
+<thead><tr><th scope="col">Folios</th><th scope="col">Ciphers</th><th scope="col">Aligned signs</th><th scope="col">Reconstructed keys</th><th scope="col">Random keys, mean</th><th scope="col">Shuffled signs, best fit</th></tr></thead>
+<tbody>
+<tr><th scope="row">1&ndash;12</th><td>27</td><td>1,769</td><td>&minus;2.699</td><td>&minus;4.703</td><td>&minus;3.017</td></tr>
+<tr><th scope="row">13&ndash;24</th><td>10</td><td>1,204</td><td>&minus;2.741</td><td>&minus;4.850</td><td>&minus;2.855</td></tr>
+<tr><th scope="row">25&ndash;36</th><td>25</td><td>1,792</td><td>&minus;2.667</td><td>&minus;4.797</td><td>&minus;3.038</td></tr>
+<tr><th scope="row">37&ndash;48</th><td>22</td><td>1,551</td><td>&minus;2.733</td><td>&minus;4.806</td><td>&minus;3.044</td></tr>
+<tr><th scope="row">49&ndash;60</th><td>23</td><td>1,290</td><td>&minus;2.727</td><td>&minus;4.783</td><td>&minus;2.979</td></tr>
+<tr><th scope="row">61&ndash;72</th><td>22</td><td>1,541</td><td>&minus;2.945</td><td>&minus;5.088</td><td>&minus;3.195</td></tr>
+<tr><th scope="row">73&ndash;84</th><td>24</td><td>1,708</td><td>&minus;2.762</td><td>&minus;4.904</td><td>&minus;3.051</td></tr>
+<tr><th scope="row">85&ndash;96</th><td>26</td><td>1,860</td><td>&minus;2.637</td><td>&minus;4.858</td><td>&minus;3.144</td></tr>
+<tr><th scope="row">97&ndash;106</th><td>21</td><td>1,320</td><td>&minus;2.752</td><td>&minus;4.824</td><td>&minus;3.000</td></tr>
+</tbody></table></div>
+<p>The branch counts of the 79 trees on f. 63v give too short a text for the validator on their own. Adding their rule-derived letters to the ff. 61&ndash;72 group gave a score of &minus;2.940, above the best shuffled fit of &minus;3.225 The pooled group passed. The same couplet also appears in that group in an ordinary sign alphabet. For the separate comparison with the manuscript&rsquo;s red letters, see <a href="#trees">the tree script</a>.</p>
+<p>At f. 14v one sign stands for a class of undotted letters. On the earlier pilot alignment, 26.4% of aligned letters differed from their sign cluster&rsquo;s most frequent letter, above the validator&rsquo;s 10% limit. In the separate check on the class table, 722 of 756 aligned signs match their undotted letter class.</p>
+<p>The two ciphers with their own pages also passed individually. Those runs covered all 290 signs of <a href="ljs51f48r.html">f. 48r with its f. 21r continuation</a>, and 89 aligned signs of <a href="qaysarani1350.html">f. 106v</a>. They are counted separately from the folio groups above. The <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/validation_batches.json">full results</a> give the cipher IDs, scores and controls for each run. The <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/validate_batches.py">batch script</a> reproduces the tests.</p>
+
+<h2 id="trees"><span class="num">05</span> The tree script</h2>
+<p>On f. 63v the compiler copies a couplet sent in a sign cipher, then writes: &ldquo;I solved it, and I have written it in the tree
+script (<span lang="ar" dir="rtl" translate="no">بالقلم المشجر</span>) so that whoever knows it may read it.&rdquo; Below stand 79 little trees in five
+rows, with a red letter over each, and the couplet in clear runs up the right margin.</p>
+<p><a href="ljs51-tree-script.html">Read the standalone write-up on the tree script</a> for the earlier treatises, a worked example of the branch counts and a 3D view open to this folio.</p>
+<figure data-credit="University of Pennsylvania, Kislak Center, LJS 51, f. 63v, via OPenn (image 0084_0131)"><img src="ljs51corpus_trees.jpg" srcset="thumbs/ljs51corpus_trees-480.webp 480w, thumbs/ljs51corpus_trees-800.webp 800w, ljs51corpus_trees.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" width="1100" height="762" alt="Five rows of small drawn trees with branches on both sides of a stem, a red Arabic letter over each, and two lines of Arabic running up the right margin" loading="lazy"><figcaption>F. 63v: the end of the sign cipher, the compiler&rsquo;s line naming the tree script, the 79 trees with their red letters (read right to left, rows top to bottom), and the couplet in the right margin. The first tree, at the top right, is a Y fork: ا. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 51, f. 63v, via OPenn (image 0084_0131).</span></figcaption></figure>
+<p>Each tree is one letter, written by the abjad words (<span lang="ar" dir="rtl" translate="no">ابجد هوز حطي كلمن سعفص قرشت ثخذ ضظغ</span>). The
+number of branches on the viewer&rsquo;s right gives the word (1 to 8); the number on the left gives the letter&rsquo;s place in that
+word. So ا is a Y fork, one branch each side; ب is 2 left and 1 right; ي (third letter of the third word) is 3 and 3; ر is 2 left,
+6 right; غ is 3 left, 8 right. The rule fits 78 of the 79 trees; the exception (row 3, tree 15) has its crown torn. The order is
+the Eastern abjad except that ص counts as the first letter of the fifth word, in both its trees. Other rules were tested and fail:
+the abjad numeral value (19 of 79), and alphabetical grids (10 to 28 of 79). Branch arrangement, stem height and the arcs that
+group the trees carry no letter.</p>
+<table>
+<thead><tr><th>Left / right</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>ا</td><td>ه</td><td>ح</td><td>ك</td><td>ص</td><td>ق</td><td></td><td></td></tr>
+<tr><td>2</td><td>ب</td><td>و</td><td>ط</td><td>ل</td><td>ع</td><td>ر</td><td></td><td></td></tr>
+<tr><td>3</td><td>ج</td><td>ز</td><td>ي</td><td></td><td>ف</td><td>ش</td><td>ذ</td><td>غ</td></tr>
+<tr><td>4</td><td>د</td><td></td><td></td><td>ن</td><td></td><td>ت</td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>The table gives the letters attested in the 79 trees (left branches down, right branches across); م, س, ث, خ, ض and ظ do not
+occur in the couplet. Ibn al-Durayhim gives the same rule in the <i>Miftāḥ al-kunūz</i> (Mrayati et al., vol. 1, p. 335).
+Lisa Fagin Davis had already identified the manuscript’s tree script with the alphabet illustrated in the <i>Shawq al-mustahām</i>.
+<a href="https://www.voynich.ninja/showthread.php?mode=threaded&amp;pid=78477&amp;tid=4685">Davis’s manuscript description</a>.</p>
+<p>The two ciphers of the page, read each on its own, correct the first reading of the couplet in four words
+(<span lang="ar" dir="rtl" translate="no">ايري</span>, <span lang="ar" dir="rtl" translate="no">لا يجوز</span>, <span lang="ar" dir="rtl" translate="no">يجوز</span>,
+<span lang="ar" dir="rtl" translate="no">فنكته</span>): the red letters already said so. It is a bawdy couplet, sent by Shihāb al-Dīn
+al-Mutarjim.</p>
+
+<h2 id="say"><span class="num">06</span> What the texts say</h2>
+<p>Most pieces are short verses, one or two lines: love poetry, praise of the patron, riddles, petitions, and replies on the same
+rhyme. A few are rhymed prose. Some examples, in the project&rsquo;s translations:</p>
+<ul>
+<li>f. 57v, the compiler&rsquo;s own verses: &ldquo;On his face the water of beauty shimmers, growing in lustre each time you turn
+your gaze back to it&rdquo;. He says on f. 58r that he changed a word to make the wordplay at the end harder to solve.</li>
+<li>ff. 46v and 13r, on the vizierate he refused: &ldquo;I said to my soul, when it leaned towards the vizierate of al-Shām and the
+doing of sins: Where is reason, where is piety? Are you content that they should say, &lsquo;This is the vizier of
+al-Shām&rsquo;?&rdquo;</li>
+<li>ff. 38v&ndash;39r, al-Jawlānī to the compiler: &ldquo;You who ask me about a lord and son of a lord, one whom God has granted the
+solving of the enciphered, and whom God has clothed in beauty and splendour: he is the learned Tāj al-Dīn, scion of
+al-Durayhim.&rdquo;</li>
+<li>ff. 3v and 49r: two verses on cooing doves, in a cipher that begins on one leaf and ends on the other. The compiler says it &ldquo;would not come apart
+except after much toil&rdquo;, and compares himself, unfavourably, with the patron, who had solved two harder verses quickly.</li>
+</ul>
+<p>The full texts below give every surviving plaintext recorded in this survey in Arabic; for keyed ciphers it follows the cipher where
+the cipher and the written copy differ, and the differences are listed in the key files. The English translations follow the
+written copies as first read; a supplement covers the pieces the main translations miss and the corrected couplet of f. 63v. Of
+the 131 suspected errors of the first reading checked again on the masters, 32 were misreadings and have been corrected, 56 are the
+page&rsquo;s own forms, and 43 could not be settled and keep their mark.</p>
+
+<h2 id="quires"><span class="num">07</span> Leaves bound out of place</h2>
+<p>Three breaks in the text show that quire 3 (ff. 13&ndash;20) is bound out of place, and belongs between ff. 46 and 47:</p>
+<ul>
+<li>f. 46v ends with three lines of cipher and no solution; f. 13r opens, with no heading, with four lines in the same alphabet and
+then the two verses they encipher. The text is split inside a word (<span lang="ar" dir="rtl" translate="no">ا|لاثام</span>): one cipher of 77 signs.</li>
+<li>f. 20r announces &ldquo;the third of the enciphered pieces&rdquo; and gives 19 lines of cipher; f. 47r opens with no heading
+and eleven more. They are one cipher in one key, 336 signs, of al-Jawlānī&rsquo;s eight-verse riddle (verses 1&ndash;5 on 20r&ndash;20v,
+6&ndash;8 on 47r), which the compiler writes out on ff. 47r&ndash;47v.</li>
+<li>&ldquo;The fourth of them&rdquo; then follows on f. 48r: the cipher with <a href="ljs51f48r.html">its own page</a>, whose last five
+lines are at the top of f. 21r, placing f. 21r after f. 48v. Quire 4 (ff. 21&ndash;28) probably stood here. What followed f. 12v remains to be checked.</li>
+</ul>
+<p>Two more joins were found on 2 December 2026, again because a text runs on. The cipher at the foot of f. 30v
+(<a href="ljs51-cipher-30v-7.html">30v.7</a>) ends on the first two lines of f. 4r, where the compiler&rsquo;s answer follows. The cipher at
+the foot of f. 3v ends on the first four lines of f. 49r (<a href="ljs51-cipher-3v-12-49r-1.html">3v.12 + 49r.1</a>). So the text runs on from f. 30 to f. 4,
+and from f. 3 to f. 49. How f. 3 came just before f. 49 is not explained: by Penn&rsquo;s count it is the first leaf of its gathering. Brice Dudout&rsquo;s study of the leaf order (28 Nov 2026) had already seen from the catchword of f. 30v that its
+cipher ran on to a leaf lost or displaced.</p>
+<p>Penn&rsquo;s collation gives quires 6 and 7 as four and six leaves, which straddles the place where quire 3 belongs, and a
+quire mark on f. 46r does not fit it either: a physical check of the binding is still owed.</p>
+
+<h2 id="open"><span class="num">08</span> What remains open</h2>
+<p>Two pieces left this list on 2 December 2026. <a href="ljs51-cipher-30v-7.html">30v.7</a> was read from a line in clear on its own
+page, and the compiler&rsquo;s answer was then found on f. 4r: it is the same text, word for word.
+<a href="ljs51-cipher-3v-12-49r-1.html">3v.12</a> proved to be the first part of 49r.1. The text once taken for its answer, on f. 4r, is the answer to 30v.7.</p>
+<p>Two pieces once on this list were read on 1 December 2026. <a href="ljs51-cipher-12v-8.html">12v.8</a> and
+<a href="ljs51-cipher-12v-11.html">12v.11</a> are the two verses &ldquo;each in a different pen&rdquo; that the solver &ldquo;solved
+and wrote nothing on&rdquo;. A search of a corpus of classical Arabic verse for the pattern of repeated signs found the second, and the line before it in the
+corpus is the first: a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853) naming the judge Yaḥyā ibn Aktham. One key fits 40 of the 41 signs of the first and
+all 34 of the second (one sign serving for both ت and ث), which stops before the closing repeat of the judge&rsquo;s name. The text and attribution come from one online verse
+collection (aldiwan.net, via the Ashaar dataset) and were not checked against a printed edition.</p>
+<ul>
+<li><strong>1r.2, second verse</strong> (f. 1r, 36 of the cipher&rsquo;s 76 signs; <a href="solve/3938.html">catalogue 3938</a>): the first verse was read from the red letters over the signs (<a href="ljs51-cipher-1r-2.html">its page</a>). The second has no written plaintext, and too many of its red letters are lost.</li>
+<li><strong>88v.10</strong>: the key gives 43 of 44 signs, including the words at the damaged second line. The remaining dotted cup occurs once, at f. 88v, line 12, position 9. A hole in the clear copy on f. 89r removes the corresponding letter of <span lang="ar" dir="rtl" translate="no">ليلة الـ؟ـار</span>. The undotted cup writes <span lang="ar" dir="rtl" translate="no">ع</span>. A reading of <span lang="ar" dir="rtl" translate="no">غ</span> for its dotted form remains conjectural.</li>
+<li><strong>98v.10</strong> (51 signs; <a href="solve/3942.html">catalogue 3942</a>): the five-sign group at the end of line 10 recurs at the end of line 13.
+Neither the full nor the shortened verse on f. 99r repeats a word. Allowing one surplus sign in every possible position, the best substitution for the shortened verse
+matches 24 of its 50 letters. Shuffling the same letters reached that score or better in 187 of 500 trials.</li>
+<li>All readings and translations are a model&rsquo;s, checked on the master images; no human Arabist has checked them.</li>
+</ul>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Images 0006-0053 (ff. 1r-16v), 40 ciphers <span class="st partial">read in part</span></h3>
+<p>Ff. 1r-24v: love, praise and riddle verses that the compiler, the patron and their correspondents send each other in cipher, each followed by its solution; among them a verse petition for allowances on the compiler&#x27;s return to Syria (13v), the tashifi run of two poems (14v-16v) and the first five verses of al-Jawlani&#x27;s eight-verse riddle (20r-20v, continued on f. 47r across the misbound quire). The first cipher (1r) lost its written plaintext to damage; its first verse, on a lion at the caliph&#x27;s gate, was read from the red letters over the signs and its second is open; the two pieces on 12v carry none and were read from a verse found outside the volume (12v.8, 12v.11).</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (98% of words read sure here); the holes are marked in the reading.</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0006_0053.md">cipher_0006_0053.md</a></p>
+<p class="ftext">Decryption: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0006_0053.md">arabic_0006_0053.md</a></p>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0006_0053.md">translation_0006_0053.md</a></p>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_supplement.md">translation_supplement.md</a></p><pre translate="no"># LJS 51: English for the ciphers that the eight translation files do not cover
+
+Made at write-up time (27 Nov 2026) by the model, from the plaintexts in `keys_eye/20r.8+47r.1.json`,
+`keys_eye/46v.11+13r.1.json` and `keys_eye/3v.12+49r.1.json`. Not checked by a human Arabist.
+Translation confidence is given per verse. The eight `translation_*.md` files translate the written copies as the chain
+records gave them on 27 Nov; where a by-eye key shows that the cipher spells a word differently, the decryption files
+(`texts/arabic_*.md`) follow the cipher and the key files list the differences.
+
+Note on `translation_0006_0053.md`, section 20r.8: that section translates the rhymed prose of f. 21r. The later key
+work showed that this prose is the plaintext of the cipher on ff. 48r-48v (with 21r l.1-5), which has its own page
+(`targets/ljs51f48r`), and that 20r.8 enciphers riddle verses 1-5 instead (below).
+
+## 20r.8+47r.1 (cipher 20r l.8-20v l.13 and 47r l.1-11; the riddle in clear 47r l.13-47v l.7)
+
+One cipher of al-Jawlani&#x27;s eight-verse riddle, split by the misbound quire 3. Verses 6-8 (the 47r part) are translated
+in `translation_0078_0101.md`, section 47r.1. Verses 1-5 as enciphered:
+
+فما وليد ربا في شهر مولده وعاد فيه قديم السن قد نحلا / وما ثياب وقد خيطت بلا ابر وما ادير لها سلك ولا فتلا /
+وما فتى ان تهيا هيب جانبه ولا يهاب اذا في الملبس انتعلا / وما جبان لما عان في شرف ان ابطا ساعه مبناهما بطلا /
+وما مساكن ترتاح القلوب لها يريدها القوم قد كانت لهم حللا
+
+1. What is a newborn that grew up within the month of its birth, and in that month turned old in years and wasted
+   away? (confidence medium; the new moon would answer it, not checked against the compiler&#x27;s answer-verses)
+2. And what are garments that were sewn without needles, with no thread passed through them and none twisted?
+   (medium)
+3. And what is a youth whose side is feared when he makes ready, but who is not feared when, dressed, he puts on his
+   sandals? (low)
+4. And what is a coward who, when he toils in a high place, if he is slow for an hour, their building is undone?
+   (low; the syntax is a guess)
+5. And what are dwellings in which hearts find rest, which the people seek, though they were once their garments (or:
+   their halting places)? (low)
+
+Metre: basit, as verses 6-8 (not scanned line by line here).
+
+## 46v.11+13r.1 (cipher 46v l.11-13 and 13r l.1-4; plaintext 13r l.5-7)
+
+قلت لنفسي حين مالت الى وزاره الشام وفعل الاثام / اين الحجى اين التقى تقنعي بقولهم هذا وزير الشام
+
+I said to my soul, when it leaned towards the vizierate of al-Sham and the doing of sins: / Where is reason, where is
+piety? Are you content that they should say, &quot;This is the vizier of al-Sham&quot;? (confidence high)
+
+The compiler&#x27;s note on 13r l.8-9 defends تقنعي for تقنعيني (the dropped nun is allowed). The theme is the vizierate he
+was called to and refused (45v l.10-12; `identity_readings.md` section 6).
+
+## 3v.12+49r.1 (cipher 3v l.12-13 and 49r l.1-4; the verses in clear 49r l.6-7)
+
+One cipher on two leaves that are now far apart: 3v l.12-13 enciphers the first eight words of the two verses, and
+49r l.1-4 the last twelve (`keys_eye/3v.12+49r.1.json`, 2 Dec 2026).
+
+هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
+
+At forenoon the cooing doves called on the ban-trees of Sal&#x27; - how many a grieving man have they consoled with their
+answering call! / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
+(confidence medium; the part on 49r begins at شج برجع; برجع as Brice Dudout read it, 2 Dec 2026)
+
+The compiler says it &quot;would not come apart except after much toil, because of its difficulty&quot; (49r l.4-5).
+
+## 63v.1 and 63v.trees (f. 63v; the couplet in the right margin), as corrected
+
+`translation_0126_0149.md` translates the record&#x27;s earlier reading (ابري ... الاحور ... بحور وثلثه). The sign cipher, the
+tree script and the red letters over the trees all give four other words (`keys_eye/63v.1.json`, `63v.trees.json`):
+
+ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
+
+My member is big, and the little one says to me, “Pierce my insides with it and be a hero.” / I cried, “This isn’t
+permitted.” He told me, “As far as I’m concerned, it is.” So I had sex with him, taking his word for it.
+
+The referent of *al-ṣaghīr* (“the little one”) is implicit. The rendering of *taqlīdan* is tentative. Al-Jurjānī’s
+*Taʿrīfāt* defines *taqlīd* as following another’s word or deed without examining the proof. The repeated *yajūz*
+suggests a joke about doing something on the strength of the other person’s ruling. The earlier rendering was “by way
+of imitation.”
+
+## 1r.2 (cipher f. 1r l.2-7; no written copy, red letters over the signs)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not deciphered.]
+
+(confidence: medium for verse 1; not checked by an Arabist.) The word &quot;fury&quot; is in doubt: its first sign looks like the ز of زاير, which would give زوره, perhaps &quot;a visit&quot;. Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as &quot;roaring&quot;, said of a lion (from زأر, to roar); its commoner sense, from زار, is &quot;visitor&quot;, which would give &quot;whose fury surpasses every visitor&quot;. For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).</pre></details>
+<h3>Images 0054-0077 (ff. 25r-36v), 25 ciphers</h3>
+<p>Ff. 25r-36r: verses, riddles and rhymed prose exchanged with the patron, including the red-glossed piece on f. 31r. The cipher on f. 30v (30v.7) was read from a line in clear on its page; its end and the answer are on f. 4r.</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0054_0077.md">cipher_0054_0077.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0054_0077.md">arabic_0054_0077.md</a></p><pre translate="no"># Penn LJS 51, images 0054-0077: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0054_0077.md.
+
+## 25r.4
+
+والله ما ندري اذا ما فاتنا طلب اليك من الذي نتطلب ولقد ضربنا في البلاد فلم نجد احدا سواك الي المكارم ينسب
+
+(as enciphered, from the by-eye key in keys_eye/25r.4.json; written copy 25v l.1-3 (l.3 is the overflow word ينسب); answered in full)
+
+## 25v.4
+
+قصدتك حين ضاق الامر لما رايت الدهر انشب مخلبيه علمت بان غيرك ليس يرجي وانك كهف من ياوي اليه
+
+(as enciphered, from the by-eye key in keys_eye/25v.4.json; written copy 25v l.12-13; answered in full)
+
+## 26r.1
+
+لعبدك وعد قد تقدم ذكره فاوله اجر واخره شكر وقد جمعت فيك المكارم كلها فما لك عن تاخير مكرمه عذر
+
+(as enciphered, from the by-eye key in keys_eye/26r.1.json; written copy 26r l.9-10; answered in full)
+
+## 26r.12
+
+ما دون بابك لي باب الوذ به ولا سواك لنا مثوي ولا طلب يا خير من سمعت اذن به ورات عين ومن وفدت ابوابه العرب
+
+(as enciphered, from the by-eye key in keys_eye/26r.12.json; written copy 26v l.7-9 (l.8 is the overflow word طلب on a line of its own); answered in full)
+
+## 26v.11
+
+ولقد نذرت لين رايتك سالما لاصوم لله الكريم شهورا حذرا عليك من الزمان وصرفه حتي تعود مويدا منصورا
+
+(as enciphered, from the by-eye key in keys_eye/26v.11.json; written copy 27r l.7-8 (شهورا is written above l.8 as the overflow of l.7: it carries the rhyme -ura); answered in full)
+
+## 27r.10
+
+شويخ البحر كلني وعلقني بسني
+
+(as enciphered, from the by-eye key in keys_eye/27r.10.json; written copy 27v l.1 (ends with a stop mark of dots); answered in full)
+
+## 27v.3
+
+يا نفس ذا الكبر يا من اين الست من مخرج السبيلين ابوك بالامس كان من حماء وجيفه انت بعد يومين
+
+(as enciphered, from the by-eye key in keys_eye/27v.3.json; written copy 27v l.12-13; answered in full)
+
+## 28r.2
+
+دع الاعتراض فما الامر لك وليس بحكمك يجري الفلك ولا تشرك بالله في حكمه فمن خاض لجه بحر هلك
+
+(as enciphered, from the by-eye key in keys_eye/28r.2.json; written copy 28r l.11-12; answered in full)
+
+## 28v.1
+
+اذا دكت جبال الصبر دكا تري مني فوادا مستقرا سوا عندنا يوماك دهري فكن خلا واما شيت خمرا
+
+(as enciphered, from the by-eye key in keys_eye/28v.1.json; written copy 29r l.1-2 (the two ciphered verses; 28v l.9-12 are the four opening verses of the qasida, quoted for context, not the cipher text); answered in full)
+
+## 29r.4
+
+ما ثم الا ما يريد فدع همومك واطرح واترك خواطرك التي شغلت فوادك تنشرح
+
+(as enciphered, from the by-eye key in keys_eye/29r.4.json; written copy 29r l.11-12; answered in full)
+
+## 29v.2
+
+اري سرج الجزيره من بعيد كالحاظ تغازل من تغازل كان كواكب الجوزا حطت وافرغت المنازل في المنازل
+
+(as enciphered, from the by-eye key in keys_eye/29v.2.json; written copy 29v l.12-13; answered in full)
+
+## 30r.4
+
+وجاريه حسبناها غلاما بفتره مقله ونشاط قد راها الشيخ فانبعثت قواه وعاد الي الشباب المستجد واتبع ردفها نظرا فقالت اظن الشيخ من اكناف نجد
+
+(as enciphered, from the by-eye key in keys_eye/30r.4.json; written copy 30r l.13, 30v l.1-2; answered in full)
+
+## 30v.7
+
+الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف
+
+(as enciphered, from the by-eye key in keys_eye/30v.7.json; written copy 4r l.4-7 (the compiler&#x27;s solution; f. 4 followed f. 30). Groups 1-7 are also the clear line of 30v l.5 without مولانا; answered in full)
+
+## 31r.2
+
+واني لارجو الله حتي كانني اري بجميل الظن ما الله صانع
+
+(as enciphered, from the by-eye key in keys_eye/31r.2.json; written copy 31r l.7-8 (صانع alone on l.8); answered in full)
+
+## 31r.11
+
+مرضت لله قوم ما فيهم من جفاني عادوا وعادوا وعادوا علي اختلاف المعاني
+
+(as enciphered, from the by-eye key in keys_eye/31r.11.json; written copy 31v l.5-6; answered in full)
+
+## 31v.11
+
+قد قد قد حبيبي حبل صبري كسر وسلسل الريق سلسل اذ اسرني اسر ولولو الثغر بسامه حصر بي حصر فهل سبيل الي ورده وضم الخصر
+
+(as enciphered, from the by-eye key in keys_eye/31v.11.json; written copy 32r l.10-13 (the short lines سلسل اذ اسرني اسر and وضم الخصر are the second halves, written on lines of their own); answered in full)
+
+## 32v.3
+
+جز بوادي عقيق دمعي وسايل فهو جار علي الخدود وسايل انا في بابهم فقير وسايل فبهم للاله خير وسايل
+
+(as enciphered, from the by-eye key in keys_eye/32v.3.json; written copy 32v l.11-12; answered in full)
+
+## 33r.4
+
+منشور فضلك بين الناس مشهور ولفظك الدر منظوم ومنثور ان كنت وافيت مصرا والعراق فجي بمثل قول الحاجري النوم منكور
+
+(as enciphered, from the by-eye key in keys_eye/33r.4.json; written copy 33r l.13-14 and 33v l.1-2 (ومنثور and النوم منكور are the line ends written on lines of their own); answered in full)
+
+## 33v.6
+
+حلي علمك حقا لكل سمع تشنف فخد ونظر مقابلي في عاشق حال عنف
+
+(as enciphered, from the by-eye key in keys_eye/33v.6.json; written copy 33v l.10-11; answered in full)
+
+## 33v.12
+
+من ذا يلوم كيما اذا سلا او تخنف ارقي السلاليم اهوي فما عساي اصنف
+
+(as enciphered, from the by-eye key in keys_eye/33v.12.json; written copy 34r l.4-5; answered in full)
+
+## 34r.8
+
+هيات كميتنا لكوب ولجام ليست بكميت لركوب ولجام كم سام سياها بما عملك سام هذا ولكم حام علي ذلك حام
+
+(as enciphered, from the by-eye key in keys_eye/34r.8.json; written copy 34v l.3-4; answered in full)
+
+## 34v.6
+
+احييت باحسانك من كان ضعيف يا من بمنيف بابه الناس تطيف من لطفك قد شرفني كل ظريف مولاي مني يكتب توقيع شريف
+
+(as enciphered, from the by-eye key in keys_eye/34v.6.json; written copy 35r l.1-4 (تطيف and شريف are the line ends written on lines of their own); answered in full)
+
+## 35r.6
+
+سل قلبك فهو بالنبا خبير يخبرك فكم بان ضمير لضمير اني لك مثلما نشا مجتهد في قصدك والنجح علي الرب يسير
+
+(as enciphered, from the by-eye key in keys_eye/35r.6.json; written copy 35v l.2-3; answered in full)
+
+## 35v.8
+
+اي من لطراز ملك مصر حلا كم رمز مترجم اتاه حلا تشريفك لي لمر عيشي حلا ما حل بان تذكرني ما حلا
+
+(as enciphered, from the by-eye key in keys_eye/35v.8.json; written copy 36r l.8-9; answered in full)
+
+## 36r.11
+
+احنو عليك وفي فوادي لوعه واصد عنك ووجه ودي مقبل ومتي هممت بوصل يرك ردني وله اليك وشافع لك اول
+
+(as enciphered, from the by-eye key in keys_eye/36r.11.json; written copy 36v l.11-12; answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0054_0077.md">translation_0054_0077.md</a></p>
+<h3>Images 0078-0101 (ff. 37r-13r), 22 ciphers</h3>
+<p>Ff. 37r-48r: al-Jawlani&#x27;s verse praising &#x27;Taj al-Din, scion of al-Durayhim&#x27; for solving ciphers (38v-39r), his verse praising Ibn Fadl Allah (39r-39v), a cant text in the qalam qummi (37v), the compiler&#x27;s verses on being excused from the vizierate of al-Sham (45v-46r, and 46v continued on the misbound f. 13r) and the last three verses of the riddle (47r).</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0078_0101.md">cipher_0078_0101.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0078_0101.md">arabic_0078_0101.md</a></p><pre translate="no"># Penn LJS 51, images 0078-0101: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0078_0101.md and translation_supplement.md.
+
+## 37r.1
+
+النهار قد طلبه فاقبل العبد نحوكم عجلا فلم يجدكم فقبل العشيه
+
+(as enciphered, from the by-eye key in keys_eye/37r.1.json; written copy 37r l.6-7; answered in full)
+
+## 37r.11
+
+بزجاجتين قطعت عمري وعليهما عولت دهري فزجاجه ملئت بحبر وزجاجه ملئت بخمر فبذي ابث حكمتي وبذي ازيل هموم صدري
+
+(as enciphered, from the by-eye key in keys_eye/37r.11.json; written copy 37v l.7-9; answered in full)
+
+## 37v.12
+
+ركشذ زوهشوثول هفهل سزاو رهنف اغوس ففع طخفخف ابغراو سهنف اوغطفذ نفدف كبيذ غون زو شهنف هو خف ومخ اهو وبيذ اهو وهنف
+
+(as enciphered, from the by-eye key in keys_eye/37v.12.json; written copy 38r l.8-11 (two verses, four hemistichs rhyming in -hnf, in the Sasanian cant); answered in full)
+
+## 38v.10
+
+ايا سايلي عن سيد وابن سيد ومن قد حباه الله حل المترجم ومن قد كساه الله حسنا وبهجه هو الحبر تاج الدين نجل الدريهم
+
+(as enciphered, from the by-eye key in keys_eye/38v.10.json; written copy 39r l.7-8; the last word is split: الد at the end of l.8 and رهم (with a tooth, = ريهم) in the left margin; answered in full)
+
+## 39r.10
+
+جذبت دواعي النفس عن طلب المني وقلت لها كفي عن الطلب المر فان ابن فضل الله صار بكفه مدار حيا بالرزق دايبه تجري
+
+(as enciphered, from the by-eye key in keys_eye/39r.10.json; written copy 39v l.7-10 (l.8 and l.10 are the short ends of the two hemistich lines, centred); answered in full)
+
+## 39v.12
+
+حياه المنازل سكانها هم روحها وهي جسمانها اضات بمن حلها بهجه كما حل بالعين انسانها وللظاعنين عن الديار كان الاحبه اوطانها
+
+(as enciphered, from the by-eye key in keys_eye/39v.12.json; written copy 40r l.12-13 and 40v l.1 (the third verse runs over to the top of the next page); answered in full)
+
+## 40v.5
+
+زدت عزا وزدت فضلا عميما وراينا عدوك المهموما ثم لا زلت في نعيم وسعد من اله ما زال برا رحيما
+
+(as enciphered, from the by-eye key in keys_eye/40v.5.json; written copy 40v l.12-13; answered in full)
+
+## 41r.3
+
+من صب في خد يه دمعه فانها من قلبه تقطر لان سحب العين سياره لكنها من بحره تمطر
+
+(as enciphered, from the by-eye key in keys_eye/41r.3.json; written copy 41r l.10-11; answered in full)
+
+## 41v.8
+
+اذا قلت ما بي يا بثينه قاتلي من الوجد قالت ثابت ويزيد
+
+(as enciphered, from the by-eye key in keys_eye/41v.8.json; written copy 41v l.13 (one verse; 42r l.1 is a new heading, nothing runs over); answered in full)
+
+## 42r.2
+
+اتتني تؤنبني بالبكا فاهلا بها وبتانيبها وقالت وفي قولها حكمه اتبكي بعين تراني بها فقلت لو استحسنت غيركم امرت السهاد بتعذيبها
+
+(as enciphered, from the by-eye key in keys_eye/42r.2.json; written copy 42r l.11-13; answered in full)
+
+## 42v.3
+
+سالت خطا بالقبول يبين عن حظي لديك فزدت في هجراني فغدوت محزونا اذوب صبابه ثكﻻن قد قصت العدي بهواني
+
+(as enciphered, from the by-eye key in keys_eye/42v.3.json; written copy 42v l.11-12; answered in full)
+
+## 43r.1
+
+كل من مد للوري خير باع زاده الله بالمكارم طولا
+
+(as enciphered, from the by-eye key in keys_eye/43r.1.json; written copy 43r l.4; answered in full)
+
+## 43r.6
+
+سالت زمانا هل بيك جود فقال نعم ولكن القليل
+
+(as enciphered, from the by-eye key in keys_eye/43r.6.json; written copy 43r l.9; answered in full)
+
+## 43r.11
+
+سقوني وقالوا لا تغن ولو سقوا جبال حنين ما سقوني لغنت
+
+(as enciphered, from the by-eye key in keys_eye/43r.11.json; written copy 43v l.1-2 (runs over the page; l.2 is the single word لغنت); answered in full)
+
+## 43v.11
+
+اذا افتر من جون الغمائم بارقه بكا الورق من خبت الاناعم وادقه بدمع كان الريح تنثر لولوا علي خد روض سندسي حدايقه
+
+(as enciphered, from the by-eye key in keys_eye/43v.11.json; written copy 44r l.5-8 (l.6 and l.8 are the centred ends of the two verses); answered in full)
+
+## 44r.10
+
+واذا صفا لك من زمانك واحد فهو المراد واين ذاك الواحد واذا رايت من الزمان مسره فاغنم فان هوي الزمان معاند
+
+(as enciphered, from the by-eye key in keys_eye/44r.10.json; written copy 44v l.4-7; لك is written in the right margin of l.4 as an insertion; answered in full)
+
+## 44v.9
+
+وفينا فلم نفلح وخانوا فافلحوا فوا عجبا من محسن ومسي
+
+(as enciphered, from the by-eye key in keys_eye/44v.9.json; written copy 44v l.13 (45r l.1 is commentary, nothing runs over); answered in full)
+
+## 45r.2
+
+رب ورقا هتوف بالضحي ذات شجو صدحت في فنن فبكاي ربما ارقها وبكاها ربما ارقني
+
+(as enciphered, from the by-eye key in keys_eye/45r.2.json; written copy 45r l.8-9 (l.9&#x27;s last word is stretched: ار ـــــ قني); answered in full)
+
+## 45r.11
+
+شكري لفضلك يا ابن يحيي خالد فقت الاولي ومدايح المداح ولقد تساوي ظاهرا وسريره متسربلا بردي تقي وصلاح
+
+(as enciphered, from the by-eye key in keys_eye/45r.11.json; written copy 45v l.6-9 (l.7 and l.9 are the centred ends of the two verses); answered in full)
+
+## 45v.13
+
+كم حاز مولاي باعفاي من وزاره الشام من الاجر اعظم بها لكن مشقاتها مشتقه حقا من الوزر
+
+(as enciphered, from the by-eye key in keys_eye/45v.13.json; written copy 46r l.8-9; answered in full)
+
+## 46r.11
+
+اقول لهم لما طلبت لان الي وزاره شام قول غير مدلس لقد هزلت حتي بدا من هزالها كلاها وحتي سامها كل مفلس
+
+(as enciphered, from the by-eye key in keys_eye/46r.11.json; written copy 46v l.6-9 (l.7 and l.9 are the centred ends of the verses); answered in full)
+
+## 46v.11+13r.1
+
+قلت لنفسي حين مالت الي وزاره الشام وفعل الاثام اين الحجي اين التقي تقنعي بقولهم هذا وزير الشام
+
+(as enciphered (keys_eye/46v.11+13r.1.json); the clear copy differs in a few words, see that file; answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0078_0101.md">translation_0078_0101.md</a></p>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_supplement.md">translation_supplement.md</a></p><pre translate="no"># LJS 51: English for the ciphers that the eight translation files do not cover
+
+Made at write-up time (27 Nov 2026) by the model, from the plaintexts in `keys_eye/20r.8+47r.1.json`,
+`keys_eye/46v.11+13r.1.json` and `keys_eye/3v.12+49r.1.json`. Not checked by a human Arabist.
+Translation confidence is given per verse. The eight `translation_*.md` files translate the written copies as the chain
+records gave them on 27 Nov; where a by-eye key shows that the cipher spells a word differently, the decryption files
+(`texts/arabic_*.md`) follow the cipher and the key files list the differences.
+
+Note on `translation_0006_0053.md`, section 20r.8: that section translates the rhymed prose of f. 21r. The later key
+work showed that this prose is the plaintext of the cipher on ff. 48r-48v (with 21r l.1-5), which has its own page
+(`targets/ljs51f48r`), and that 20r.8 enciphers riddle verses 1-5 instead (below).
+
+## 20r.8+47r.1 (cipher 20r l.8-20v l.13 and 47r l.1-11; the riddle in clear 47r l.13-47v l.7)
+
+One cipher of al-Jawlani&#x27;s eight-verse riddle, split by the misbound quire 3. Verses 6-8 (the 47r part) are translated
+in `translation_0078_0101.md`, section 47r.1. Verses 1-5 as enciphered:
+
+فما وليد ربا في شهر مولده وعاد فيه قديم السن قد نحلا / وما ثياب وقد خيطت بلا ابر وما ادير لها سلك ولا فتلا /
+وما فتى ان تهيا هيب جانبه ولا يهاب اذا في الملبس انتعلا / وما جبان لما عان في شرف ان ابطا ساعه مبناهما بطلا /
+وما مساكن ترتاح القلوب لها يريدها القوم قد كانت لهم حللا
+
+1. What is a newborn that grew up within the month of its birth, and in that month turned old in years and wasted
+   away? (confidence medium; the new moon would answer it, not checked against the compiler&#x27;s answer-verses)
+2. And what are garments that were sewn without needles, with no thread passed through them and none twisted?
+   (medium)
+3. And what is a youth whose side is feared when he makes ready, but who is not feared when, dressed, he puts on his
+   sandals? (low)
+4. And what is a coward who, when he toils in a high place, if he is slow for an hour, their building is undone?
+   (low; the syntax is a guess)
+5. And what are dwellings in which hearts find rest, which the people seek, though they were once their garments (or:
+   their halting places)? (low)
+
+Metre: basit, as verses 6-8 (not scanned line by line here).
+
+## 46v.11+13r.1 (cipher 46v l.11-13 and 13r l.1-4; plaintext 13r l.5-7)
+
+قلت لنفسي حين مالت الى وزاره الشام وفعل الاثام / اين الحجى اين التقى تقنعي بقولهم هذا وزير الشام
+
+I said to my soul, when it leaned towards the vizierate of al-Sham and the doing of sins: / Where is reason, where is
+piety? Are you content that they should say, &quot;This is the vizier of al-Sham&quot;? (confidence high)
+
+The compiler&#x27;s note on 13r l.8-9 defends تقنعي for تقنعيني (the dropped nun is allowed). The theme is the vizierate he
+was called to and refused (45v l.10-12; `identity_readings.md` section 6).
+
+## 3v.12+49r.1 (cipher 3v l.12-13 and 49r l.1-4; the verses in clear 49r l.6-7)
+
+One cipher on two leaves that are now far apart: 3v l.12-13 enciphers the first eight words of the two verses, and
+49r l.1-4 the last twelve (`keys_eye/3v.12+49r.1.json`, 2 Dec 2026).
+
+هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
+
+At forenoon the cooing doves called on the ban-trees of Sal&#x27; - how many a grieving man have they consoled with their
+answering call! / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
+(confidence medium; the part on 49r begins at شج برجع; برجع as Brice Dudout read it, 2 Dec 2026)
+
+The compiler says it &quot;would not come apart except after much toil, because of its difficulty&quot; (49r l.4-5).
+
+## 63v.1 and 63v.trees (f. 63v; the couplet in the right margin), as corrected
+
+`translation_0126_0149.md` translates the record&#x27;s earlier reading (ابري ... الاحور ... بحور وثلثه). The sign cipher, the
+tree script and the red letters over the trees all give four other words (`keys_eye/63v.1.json`, `63v.trees.json`):
+
+ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
+
+My member is big, and the little one says to me, “Pierce my insides with it and be a hero.” / I cried, “This isn’t
+permitted.” He told me, “As far as I’m concerned, it is.” So I had sex with him, taking his word for it.
+
+The referent of *al-ṣaghīr* (“the little one”) is implicit. The rendering of *taqlīdan* is tentative. Al-Jurjānī’s
+*Taʿrīfāt* defines *taqlīd* as following another’s word or deed without examining the proof. The repeated *yajūz*
+suggests a joke about doing something on the strength of the other person’s ruling. The earlier rendering was “by way
+of imitation.”
+
+## 1r.2 (cipher f. 1r l.2-7; no written copy, red letters over the signs)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not deciphered.]
+
+(confidence: medium for verse 1; not checked by an Arabist.) The word &quot;fury&quot; is in doubt: its first sign looks like the ز of زاير, which would give زوره, perhaps &quot;a visit&quot;. Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as &quot;roaring&quot;, said of a lion (from زأر, to roar); its commoner sense, from زار, is &quot;visitor&quot;, which would give &quot;whose fury surpasses every visitor&quot;. For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).</pre></details>
+<h3>Images 0102-0125 (ff. 49v-60v), 23 ciphers</h3>
+<p>Ff. 49r-60v: an exchange of short cipher verses between the compiler and the patron, with a few brought by others: the verses on 49r solved only &#x27;after much toil&#x27;, the compiler&#x27;s own verse with the name Ibn Durayhim and his defence of it (49v-50r), and seven red-glossed pieces (51v-59v).</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0102_0125.md">cipher_0102_0125.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0102_0125.md">arabic_0102_0125.md</a></p><pre translate="no"># Penn LJS 51, images 0102-0125: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0102_0125.md and translation_supplement.md.
+
+## 49v.2
+
+تحققت اني عند حرك قطره وكنت اراني اوحدا في المترجم اذا عرض المرموز فانحل جوهرا من ابن دنينير او ابن دريهم
+
+(as enciphered, from the by-eye key in keys_eye/49v.2.json; written copy 49v l.10-11 (the last word المترجم written small under l.10 as l.11) and l.12; answered in full)
+
+## 50v.1
+
+رسايلكم انس لنا فتصدقوا وعودوا بها ان الكريم يعود ولا تقطعوا وصلا سوي من جزازه تمنوا بارسال لها وتجودوا
+
+(as enciphered, from the by-eye key in keys_eye/50v.1.json; written copy 51r l.3-4 (next page, after &#x27;وهما&#x27; at the end of 51r l.2); answered in full)
+
+## 51r.5
+
+لست اشكو الزمان اذ جاد لي منك بدر من بحر علم تدفق
+
+(as enciphered, from the by-eye key in keys_eye/51r.5.json; written copy 51v l.7 (next page, after the plaintext of the following chain); answered in full)
+
+## 51r.10
+
+احين علمت انك نور عيني واني لا اري حتي اراك جعلت مغيب شخصك عن عياني يغيب كل مخلوق سواك
+
+(as enciphered, from the by-eye key in keys_eye/51r.10.json; written copy 51v l.4-5; each verse ends with a detached alif written apart in the left margin (اراك ا / سواك ا), the itlaq alif the compiler says he dropped from the cipher; not counted in the text; answered in full)
+
+## 51v.9
+
+كيف لا اشكر دهرا جاد لي منك بحبر يقذف الدر كبحر زاخر من لج حبر
+
+(as enciphered, from the by-eye key in keys_eye/51v.9.json; written copy 52r l.1-2 (next page); answered in full)
+
+## 52v.4
+
+يا ربيعا فوق وصف جامعا من غير حصر نسبتي صححت منه قابل الكسر بجبر
+
+(as enciphered, from the by-eye key in keys_eye/52v.4.json; written copy 52v l.9-10; answered in full)
+
+## 53r.3
+
+قيد ودي لديك مطلق ما اوليتني يا ولي كل علي
+
+(as enciphered, from the by-eye key in keys_eye/53r.3.json; written copy 53r l.7 (one verse; ما written above مطلق); answered in full)
+
+## 53v.6
+
+حمدك والمدح داب ذي ادب يقوم منه ببعض ما يجب
+
+(as enciphered, from the by-eye key in keys_eye/53v.6.json; written copy 53v l.13 (after &#x27;والبيت&#x27; at the end of l.12); answered in full)
+
+## 54r.2
+
+كم ساحه شرفت غداه حللتها وقضيه قد اشكلت فحللتها
+
+(as enciphered, from the by-eye key in keys_eye/54r.2.json; written copy 54r l.8-9 (فحللتها alone on l.9); answered in full)
+
+## 54v.1
+
+جزيل علم وحجي ذو منطق محجاج جعلت نهجي مدحه وما له من هاج
+
+(as enciphered, from the by-eye key in keys_eye/54v.1.json; written copy 54v l.6-7 (the rhyme letter of محجاج is written apart at the left end of l.6: محجا ... ج); answered in full)
+
+## 54v.9
+
+نديمي قم فاسقني بكاس كبير هني ودع كاسنا اطلسا ولا تسقني مع دني
+
+(as enciphered, from the by-eye key in keys_eye/54v.9.json; written copy 55r l.2-3 (next page); answered in full)
+
+## 55r.7
+
+فعلام تعتمدين قتل متيم افما نهاك يا سعاد نهاك حللت قتلي وهو غير محلل فبطرفك الفتاك من افتاك
+
+(as enciphered, from the by-eye key in keys_eye/55r.7.json; written copy 55v l.1-2 (next page); answered in full)
+
+## 55v.5
+
+شهود ودي تودي وهي صادقه وحاكم القلب يدري ما به حكما هب انني مدع قد غاب شاهده اما ضميرك يقضي في ما علما
+
+(as enciphered, from the by-eye key in keys_eye/55v.5.json; written copy 55v l.12-13 (كمابه حكما alone on l.13) and 56r l.1 (next page); answered in full)
+
+## 56r.4
+
+ولا حسن الا سماع حديثكم مشافهه يملي علي فانقلي وامري موقوف عليك وليس لي علي احد الا عليك معول
+
+(as enciphered, from the by-eye key in keys_eye/56r.4.json; written copy 56r l.10-11; answered in full)
+
+## 56r.13
+
+ارض لمن غاب عنك غيبته فذاك ذنب عقابه فيه
+
+(as enciphered, from the by-eye key in keys_eye/56r.13.json; written copy 56v l.5; answered in full)
+
+## 56v.8
+
+نديمك في كل وقت جذل ومستنصر بك ما ان خذل
+
+(as enciphered, from the by-eye key in keys_eye/56v.8.json; written copy 56v l.12 (l.13 glosses جذل: الجذل الفرح والجذلان مثل فرحان); answered in full)
+
+## 57r.2
+
+حاشاك ان يثنيك عني كاشح فبصدق وعدك يطمين ضميري
+
+(as enciphered, from the by-eye key in keys_eye/57r.2.json; written copy 57r l.8-9 (ضميري alone on l.9); answered in full)
+
+## 57v.4
+
+علي وجهه ما الجمال مرقرق يزيد اذا رددت طرفك رونقا تبدي فاخفي صبر عشاقه وكم عيون بدمع حين اشرق اشرقا
+
+(as enciphered, from the by-eye key in keys_eye/57v.4.json; written copy 57v l.12-13 and 58r l.1-2 (next page; اشرقا alone on 58r l.2, written اشر  قا); answered in full)
+
+## 58r.11
+
+مولي سمي جدوده ونجوده كالليث في وثباته وثباته ذو راحه وكفت ندي وكفت ردي فقضت بهلك عداته وعداته
+
+(as enciphered, from the by-eye key in keys_eye/58r.11.json; written copy 58v l.8-9 (next page); answered in full)
+
+## 59r.2
+
+كم حرقه لي في الحشا من ولد لي قد نشا كنا ءشا رشده فما نشا كما نشا
+
+(as enciphered, from the by-eye key in keys_eye/59r.2.json; written copy 59r l.8-9; answered in full)
+
+## 59v.7
+
+مودته تدوم لكل هول وهل كل مودته تدوم
+
+(as enciphered, from the by-eye key in keys_eye/59v.7.json; written copy 60r l.1 (next page; the last word spread out as تد و م); answered in full)
+
+## 60r.5
+
+اه وا شوقا لمن قد بدلوا صفو عيشي بعدهم بالكدر كلما اشتقت تمنيتهم ضاع عمري في المني واعمري
+
+(as enciphered, from the by-eye key in keys_eye/60r.5.json; written copy 60r l.12-13; answered in full)
+
+## 60v.2
+
+ان كنت تريدنا فدع لذاتك لا يخطر غير ذكرنا في ذاتك ضيعت بطول هجرنا اوقاتك كم فاتك من وصالنا كم فاتك
+
+(as enciphered, from the by-eye key in keys_eye/60v.2.json; written copy 60v l.11-12; answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0102_0125.md">translation_0102_0125.md</a></p>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_supplement.md">translation_supplement.md</a></p><pre translate="no"># LJS 51: English for the ciphers that the eight translation files do not cover
+
+Made at write-up time (27 Nov 2026) by the model, from the plaintexts in `keys_eye/20r.8+47r.1.json`,
+`keys_eye/46v.11+13r.1.json` and `keys_eye/3v.12+49r.1.json`. Not checked by a human Arabist.
+Translation confidence is given per verse. The eight `translation_*.md` files translate the written copies as the chain
+records gave them on 27 Nov; where a by-eye key shows that the cipher spells a word differently, the decryption files
+(`texts/arabic_*.md`) follow the cipher and the key files list the differences.
+
+Note on `translation_0006_0053.md`, section 20r.8: that section translates the rhymed prose of f. 21r. The later key
+work showed that this prose is the plaintext of the cipher on ff. 48r-48v (with 21r l.1-5), which has its own page
+(`targets/ljs51f48r`), and that 20r.8 enciphers riddle verses 1-5 instead (below).
+
+## 20r.8+47r.1 (cipher 20r l.8-20v l.13 and 47r l.1-11; the riddle in clear 47r l.13-47v l.7)
+
+One cipher of al-Jawlani&#x27;s eight-verse riddle, split by the misbound quire 3. Verses 6-8 (the 47r part) are translated
+in `translation_0078_0101.md`, section 47r.1. Verses 1-5 as enciphered:
+
+فما وليد ربا في شهر مولده وعاد فيه قديم السن قد نحلا / وما ثياب وقد خيطت بلا ابر وما ادير لها سلك ولا فتلا /
+وما فتى ان تهيا هيب جانبه ولا يهاب اذا في الملبس انتعلا / وما جبان لما عان في شرف ان ابطا ساعه مبناهما بطلا /
+وما مساكن ترتاح القلوب لها يريدها القوم قد كانت لهم حللا
+
+1. What is a newborn that grew up within the month of its birth, and in that month turned old in years and wasted
+   away? (confidence medium; the new moon would answer it, not checked against the compiler&#x27;s answer-verses)
+2. And what are garments that were sewn without needles, with no thread passed through them and none twisted?
+   (medium)
+3. And what is a youth whose side is feared when he makes ready, but who is not feared when, dressed, he puts on his
+   sandals? (low)
+4. And what is a coward who, when he toils in a high place, if he is slow for an hour, their building is undone?
+   (low; the syntax is a guess)
+5. And what are dwellings in which hearts find rest, which the people seek, though they were once their garments (or:
+   their halting places)? (low)
+
+Metre: basit, as verses 6-8 (not scanned line by line here).
+
+## 46v.11+13r.1 (cipher 46v l.11-13 and 13r l.1-4; plaintext 13r l.5-7)
+
+قلت لنفسي حين مالت الى وزاره الشام وفعل الاثام / اين الحجى اين التقى تقنعي بقولهم هذا وزير الشام
+
+I said to my soul, when it leaned towards the vizierate of al-Sham and the doing of sins: / Where is reason, where is
+piety? Are you content that they should say, &quot;This is the vizier of al-Sham&quot;? (confidence high)
+
+The compiler&#x27;s note on 13r l.8-9 defends تقنعي for تقنعيني (the dropped nun is allowed). The theme is the vizierate he
+was called to and refused (45v l.10-12; `identity_readings.md` section 6).
+
+## 3v.12+49r.1 (cipher 3v l.12-13 and 49r l.1-4; the verses in clear 49r l.6-7)
+
+One cipher on two leaves that are now far apart: 3v l.12-13 enciphers the first eight words of the two verses, and
+49r l.1-4 the last twelve (`keys_eye/3v.12+49r.1.json`, 2 Dec 2026).
+
+هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
+
+At forenoon the cooing doves called on the ban-trees of Sal&#x27; - how many a grieving man have they consoled with their
+answering call! / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
+(confidence medium; the part on 49r begins at شج برجع; برجع as Brice Dudout read it, 2 Dec 2026)
+
+The compiler says it &quot;would not come apart except after much toil, because of its difficulty&quot; (49r l.4-5).
+
+## 63v.1 and 63v.trees (f. 63v; the couplet in the right margin), as corrected
+
+`translation_0126_0149.md` translates the record&#x27;s earlier reading (ابري ... الاحور ... بحور وثلثه). The sign cipher, the
+tree script and the red letters over the trees all give four other words (`keys_eye/63v.1.json`, `63v.trees.json`):
+
+ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
+
+My member is big, and the little one says to me, “Pierce my insides with it and be a hero.” / I cried, “This isn’t
+permitted.” He told me, “As far as I’m concerned, it is.” So I had sex with him, taking his word for it.
+
+The referent of *al-ṣaghīr* (“the little one”) is implicit. The rendering of *taqlīdan* is tentative. Al-Jurjānī’s
+*Taʿrīfāt* defines *taqlīd* as following another’s word or deed without examining the proof. The repeated *yajūz*
+suggests a joke about doing something on the strength of the other person’s ruling. The earlier rendering was “by way
+of imitation.”
+
+## 1r.2 (cipher f. 1r l.2-7; no written copy, red letters over the signs)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not deciphered.]
+
+(confidence: medium for verse 1; not checked by an Arabist.) The word &quot;fury&quot; is in doubt: its first sign looks like the ز of زاير, which would give زوره, perhaps &quot;a visit&quot;. Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as &quot;roaring&quot;, said of a lion (from زأر, to roar); its commoner sense, from زار, is &quot;visitor&quot;, which would give &quot;whose fury surpasses every visitor&quot;. For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).</pre></details>
+<h3>Images 0126-0149 (ff. 61r-73r), 23 ciphers</h3>
+<p>Ff. 61r-72v: a riddle of opposite imperatives (61r), the patron&#x27;s verse sent after his brother&#x27;s death (62r), a bawdy couplet enciphered twice on f. 63v, in signs and in the tree script, ciphers from and to Shihab al-Din al-Mutarjim, and one from Amin al-Din, qadi of Hama.</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0126_0149.md">cipher_0126_0149.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0126_0149.md">arabic_0126_0149.md</a></p><pre translate="no"># Penn LJS 51, images 0126-0149: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0126_0149.md and translation_supplement.md.
+
+## 61r.3
+
+صل اقطع مر انه انفع ضر ابك اضحك اسر بع صل اهجر رح اغد افن ابق شر خر زد انقص خذ اعط اشحط ادن اعل اسفل اشف امرض ابد عد خن اوف اغدر اجمل هزل جد اضلل اخلص
+
+(as enciphered, from the by-eye key in keys_eye/61r.3.json; written copy 61v l.1-4; answered in full)
+
+## 62r.3
+
+يخوتا شحطت دياركم فعسي تخصونا بطيف كري
+
+(as enciphered, from the by-eye key in keys_eye/62r.3.json; written copy 62v l.8 (after والبيت at the end of l.7); answered in full)
+
+## 62v.10
+
+واذا ما رياح جودك هبت صار قول العذال فيها هبا
+
+(as enciphered, from the by-eye key in keys_eye/62v.10.json; written copy 63r l.1; answered in full)
+
+## 63v.1
+
+ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
+
+(as enciphered, from the by-eye key in keys_eye/63v.1.json; written copy 63v right margin, 2 lines turned 90 degrees (a short word above them, read by the pilot as والبسيط, not part of the text); answered in full)
+
+## 63v.trees
+
+ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
+
+(as enciphered, from the tree-script rule in keys_eye/63v.trees.json; written copy 63v right margin (same couplet as chain 63v.1); answered in full)
+
+## 64r.3
+
+ولها اذا رفع الازار مكلثم كالقعب كب لحاجه لم يدفع فاذا طعنت يعض عضه مشفق واذا سللت يمص مصه مرضع
+
+(as enciphered, from the by-eye key in keys_eye/64r.3.json; written copy 64r l.10-11; answered in full)
+
+## 65r.5
+
+ذات هن فيه خصال ثمان لي اليه تشوق وحنين ابيض ناعم عريض سمين صلب ناشف سخين
+
+(as enciphered, from the by-eye key in keys_eye/65r.5.json; written copy 65r l.12-13; answered in full)
+
+## 65v.2
+
+تزوجت بصبي امرد يناسبها تخرج ويخرج ويسعوا في سباسبها ترجع ويرجع وقد حازوا مكاسبها تحاسبه مثلما يقعد يحاسبها
+
+(as enciphered, from the by-eye key in keys_eye/65v.2.json; written copy 65v l.9-10; answered in full)
+
+## 65v.13
+
+قالت لترب معها منكره لوقفتي هذا الذي نراه من قالت فتي متم يشكو الجوي قالت بمن قالت بمن قالت بمن
+
+(as enciphered, from the by-eye key in keys_eye/65v.13.json; written copy 66r l.7-8; answered in full)
+
+## 66r.10
+
+ما اطيب ما يكون من تهواه في حضنك والنعاس قد غشاه اوصيك اذا تذبلت عيناه امتص لسانه وقبل فاه
+
+(as enciphered, from the by-eye key in keys_eye/66r.10.json; written copy 66v l.8-9; answered in full)
+
+## 66v.11
+
+ما قولك فيمن ظفرت كفاه بالقهوه والحب وما يهواه هل يغتنم اللذه من دنياه ام يحجم خوف كاشح يغشاه
+
+(as enciphered, from the by-eye key in keys_eye/66v.11.json; written copy 67r l.4-5; answered in full)
+
+## 67r.8
+
+من تحرز كافات الشتا كفاه مع حسن عطيته بمن ينشاه سلمت اموره الي مولاه لا امره بها ولا انهاه
+
+(as enciphered, from the by-eye key in keys_eye/67r.8.json; written copy 67v l.1-2; answered in full)
+
+## 67v.9
+
+ما احسن ما مشي الي الشمع وقط ما انعم خده وما انعم قط قد خط عذاره وما يعرف خط ما اعشقني فيه اذا نام وخط
+
+(as enciphered, from the by-eye key in keys_eye/67v.9.json; written copy 68r l.3-4; answered in full)
+
+## 68r.6
+
+وكان محمر الشقيق اذا تصوب او تصعد اعلام ياقوت نشرن علي رماح من زبرجد
+
+(as enciphered, from the by-eye key in keys_eye/68r.6.json; written copy 68r l.12-13; answered in full)
+
+## 68v.2
+
+يا هادمي ها دمي رقه وخلصني اخير مما تعذبني وتمغصني تصل وترجع بهجرانك تنغصني بسي عسل وزنابيسه ت
+
+(as enciphered, from the by-eye key in keys_eye/68v.2.json; written copy 68v l.8-9; answered in full)
+
+## 68v.13
+
+ثنغبت فتنتني غبث في غيبي غنث خفيف بجنبي خففت جيبي تجنبتني جفتني ضجث في خيبي فتنث ذبث غزتني بينث شيبي
+
+(as enciphered, from the by-eye key in keys_eye/68v.13.json; written copy 69r l.7-10 (each verse ends with a short word on its own line: جبي, شبيي); answered in full)
+
+## 69r.12
+
+والصب قد ظل عنه هواه يمنا تاره يجوب وشاما فهو نضو الوف غارب نضو قد اري كل مطلع منه نجما
+
+(as enciphered, from the by-eye key in keys_eye/69r.12.json; written copy 69v l.6-7; answered in full)
+
+## 69v.11
+
+فرقادي سطا عليه سهادي ودموعي كوابل غيداق ان رضوا مدمعي وسهدي فهذا منهم محمول علي الاحداق
+
+(as enciphered, from the by-eye key in keys_eye/69v.11.json; written copy 70r l.8-9; answered in full)
+
+## 70r.11
+
+زر حي سعدي فقد نامت عيون عدي وساعدتك كما تهوي دياجير ولا تضع فرصه عنت فاحزمنا مبادر فاز لا يثنيه تاخير
+
+(as enciphered, from the by-eye key in keys_eye/70r.11.json; written copy 70v l.5-7; answered in full)
+
+## 70v.11
+
+كم قلت لصاحبي بنجد لا تبع خيامهم فتقتل فيها رشا اذا تثني من قامته الغصون تخجل
+
+(as enciphered, from the by-eye key in keys_eye/70v.11.json; written copy 71r l.5-6; answered in full)
+
+## 71r.10
+
+انه الدولاب دلت انه في فرط حزن كان يسقي ويغني صار يسقي ويغني
+
+(as enciphered, from the by-eye key in keys_eye/71r.10.json; written copy 72r l.4-5 (cipher form: انه in place of حالة, per 72r l.9-10); answered in full)
+
+## 72r.12
+
+يا مسعدي رقمك زهر ونثر الدر ما فهت به لافظا ما ذل من كنت له ناصرا او ضاع من كنت له حافظا
+
+(as enciphered, from the by-eye key in keys_eye/72r.12.json; written copy 72v l.6-7; answered in full)
+
+## 72v.9
+
+غيث جود همي وغوث جود كم حمي لاجيا وحيي عديما فهو ذخر لقاصديه وفخر ظاعنا كان دهره او مقيما
+
+(as enciphered, from the by-eye key in keys_eye/72v.9.json; written copy 73r l.2-3; answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0126_0149.md">translation_0126_0149.md</a></p>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_supplement.md">translation_supplement.md</a></p><pre translate="no"># LJS 51: English for the ciphers that the eight translation files do not cover
+
+Made at write-up time (27 Nov 2026) by the model, from the plaintexts in `keys_eye/20r.8+47r.1.json`,
+`keys_eye/46v.11+13r.1.json` and `keys_eye/3v.12+49r.1.json`. Not checked by a human Arabist.
+Translation confidence is given per verse. The eight `translation_*.md` files translate the written copies as the chain
+records gave them on 27 Nov; where a by-eye key shows that the cipher spells a word differently, the decryption files
+(`texts/arabic_*.md`) follow the cipher and the key files list the differences.
+
+Note on `translation_0006_0053.md`, section 20r.8: that section translates the rhymed prose of f. 21r. The later key
+work showed that this prose is the plaintext of the cipher on ff. 48r-48v (with 21r l.1-5), which has its own page
+(`targets/ljs51f48r`), and that 20r.8 enciphers riddle verses 1-5 instead (below).
+
+## 20r.8+47r.1 (cipher 20r l.8-20v l.13 and 47r l.1-11; the riddle in clear 47r l.13-47v l.7)
+
+One cipher of al-Jawlani&#x27;s eight-verse riddle, split by the misbound quire 3. Verses 6-8 (the 47r part) are translated
+in `translation_0078_0101.md`, section 47r.1. Verses 1-5 as enciphered:
+
+فما وليد ربا في شهر مولده وعاد فيه قديم السن قد نحلا / وما ثياب وقد خيطت بلا ابر وما ادير لها سلك ولا فتلا /
+وما فتى ان تهيا هيب جانبه ولا يهاب اذا في الملبس انتعلا / وما جبان لما عان في شرف ان ابطا ساعه مبناهما بطلا /
+وما مساكن ترتاح القلوب لها يريدها القوم قد كانت لهم حللا
+
+1. What is a newborn that grew up within the month of its birth, and in that month turned old in years and wasted
+   away? (confidence medium; the new moon would answer it, not checked against the compiler&#x27;s answer-verses)
+2. And what are garments that were sewn without needles, with no thread passed through them and none twisted?
+   (medium)
+3. And what is a youth whose side is feared when he makes ready, but who is not feared when, dressed, he puts on his
+   sandals? (low)
+4. And what is a coward who, when he toils in a high place, if he is slow for an hour, their building is undone?
+   (low; the syntax is a guess)
+5. And what are dwellings in which hearts find rest, which the people seek, though they were once their garments (or:
+   their halting places)? (low)
+
+Metre: basit, as verses 6-8 (not scanned line by line here).
+
+## 46v.11+13r.1 (cipher 46v l.11-13 and 13r l.1-4; plaintext 13r l.5-7)
+
+قلت لنفسي حين مالت الى وزاره الشام وفعل الاثام / اين الحجى اين التقى تقنعي بقولهم هذا وزير الشام
+
+I said to my soul, when it leaned towards the vizierate of al-Sham and the doing of sins: / Where is reason, where is
+piety? Are you content that they should say, &quot;This is the vizier of al-Sham&quot;? (confidence high)
+
+The compiler&#x27;s note on 13r l.8-9 defends تقنعي for تقنعيني (the dropped nun is allowed). The theme is the vizierate he
+was called to and refused (45v l.10-12; `identity_readings.md` section 6).
+
+## 3v.12+49r.1 (cipher 3v l.12-13 and 49r l.1-4; the verses in clear 49r l.6-7)
+
+One cipher on two leaves that are now far apart: 3v l.12-13 enciphers the first eight words of the two verses, and
+49r l.1-4 the last twelve (`keys_eye/3v.12+49r.1.json`, 2 Dec 2026).
+
+هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
+
+At forenoon the cooing doves called on the ban-trees of Sal&#x27; - how many a grieving man have they consoled with their
+answering call! / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
+(confidence medium; the part on 49r begins at شج برجع; برجع as Brice Dudout read it, 2 Dec 2026)
+
+The compiler says it &quot;would not come apart except after much toil, because of its difficulty&quot; (49r l.4-5).
+
+## 63v.1 and 63v.trees (f. 63v; the couplet in the right margin), as corrected
+
+`translation_0126_0149.md` translates the record&#x27;s earlier reading (ابري ... الاحور ... بحور وثلثه). The sign cipher, the
+tree script and the red letters over the trees all give four other words (`keys_eye/63v.1.json`, `63v.trees.json`):
+
+ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته تقليدا
+
+My member is big, and the little one says to me, “Pierce my insides with it and be a hero.” / I cried, “This isn’t
+permitted.” He told me, “As far as I’m concerned, it is.” So I had sex with him, taking his word for it.
+
+The referent of *al-ṣaghīr* (“the little one”) is implicit. The rendering of *taqlīdan* is tentative. Al-Jurjānī’s
+*Taʿrīfāt* defines *taqlīd* as following another’s word or deed without examining the proof. The repeated *yajūz*
+suggests a joke about doing something on the strength of the other person’s ruling. The earlier rendering was “by way
+of imitation.”
+
+## 1r.2 (cipher f. 1r l.2-7; no written copy, red letters over the signs)
+
+بباب امير المومنين غضنفر ذو سوره فاقت علي كل زاير
+
+At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not deciphered.]
+
+(confidence: medium for verse 1; not checked by an Arabist.) The word &quot;fury&quot; is in doubt: its first sign looks like the ز of زاير, which would give زوره, perhaps &quot;a visit&quot;. Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as &quot;roaring&quot;, said of a lion (from زأر, to roar); its commoner sense, from زار, is &quot;visitor&quot;, which would give &quot;whose fury surpasses every visitor&quot;. For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).</pre></details>
+<h3>Images 0150-0173 (ff. 73r-84v), 24 ciphers</h3>
+<p>Ff. 73r-84r: petitions about a chancery decree (73v-74v), one verse enciphered twice in two pens (76v-77r), verses that allude to the names of scripts and are recorded in the Kitab al-Ajwiba al-Shamiyya (80r-81r), and a cipher whose word dividers are themselves a cipher letter (83r).</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0150_0173.md">cipher_0150_0173.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0150_0173.md">arabic_0150_0173.md</a></p><pre translate="no"># Penn LJS 51, images 0150-0173: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0150_0173.md.
+
+## 73r.5
+
+فتي ما له عز بذله العين حاجب فباب نداه لا يري قط مغلقا حياض سماح مع رياض فضايل فلله ما اندي واذكي واعبقا
+
+(as enciphered, from the by-eye key in keys_eye/73r.5.json; written copy 73r l.12-13; answered in full)
+
+## 73v.8
+
+يقبل الارض وينهي باني جا توقيعي في بهدله شكرا لاحسانك فارسم له سياقه واليا والحمدله
+
+(as enciphered, from the by-eye key in keys_eye/73v.8.json; written copy 74v l.6-7; answered in full)
+
+## 74r.3
+
+ايا بحرا يجود بلا مغيض ويا بدرا يضي بلا محاق تصدق بالسياقه ان نفسي تناهت في السياق الي التراقي
+
+(as enciphered, from the by-eye key in keys_eye/74r.3.json; written copy 74v l.2-3 (one verse, a hemistich per line); answered in full)
+
+## 75r.1
+
+وما انا وحدي قلت ذا الشعر كله ولكن لشعري فيك من نفسه شعر
+
+(as enciphered, from the by-eye key in keys_eye/75r.1.json; written copy 75r l.5; answered in full)
+
+## 76r.4
+
+لنا من نشرها ومن المحيا وقامتها وناظرها السقيم تارج عنبر وضيا بدر ولين اراكه ولحاظ ريم
+
+(as enciphered, from the by-eye key in keys_eye/76r.4.json; written copy 76v l.1-2 (after ومما at the end of 76r l.13); answered in full)
+
+## 76v.6
+
+ظفرت بخط من ظلوم تعاظمت ظواهره للناظر المتيقظ
+
+(as enciphered, from the by-eye key in keys_eye/76v.6.json; written copy 76v l.10; answered in full)
+
+## 77r.3
+
+ظفرت بخط من عظيم تعاظمت ظواهره للناظر المتيقظ
+
+(as enciphered, from the by-eye key in keys_eye/77r.3.json; written copy 77r l.7; answered in full)
+
+## 77r.10
+
+حبيبي علي الدنيا اذا غبت وحشه فيا قمري قل لي متي انت طالع سروري ان تبقي بخير وغبطه واني من الدنيا بذلك قانع
+
+(as enciphered, from the by-eye key in keys_eye/77r.10.json; written copy 77v l.5-6 (the rhyme words طالع and قانع written below the line ends); answered in full)
+
+## 77v.9
+
+تتوق نفسي الي من بالحمي باتت تتلو حديث ليالينا التي فاتت تتيه بالحسن مذ روض الحشي اقتاتت تتلف حياتي وكم نفس بها ماتت
+
+(as enciphered, from the by-eye key in keys_eye/77v.9.json; written copy 78r l.5-6; answered in full)
+
+## 78r.12
+
+اي بدر تم ثقه جودر حوي خدري دع ذكر ريا زهي سولي شفا صدري ضيفي طلع ظبي علي غلو في قدري كم لي معه نوم هم والضد لا يدري
+
+(as enciphered, from the by-eye key in keys_eye/78r.12.json; written copy 78v l.7-10; answered in full)
+
+## 78v.13
+
+فبت الثم عينيها ومن عجب اني اقبل اسيافا سفكن دمي
+
+(as enciphered, from the by-eye key in keys_eye/78v.13.json; written copy 79r l.3; answered in full)
+
+## 79r.5
+
+وكنت متي ارسلت طرفك رايدا لقلبك يوما اتعبتك المناظر رايت الذي لا كله انت قادر عليه ولا عن بعضه انت صابر
+
+(as enciphered, from the by-eye key in keys_eye/79r.5.json; written copy 79r l.11-12; answered in full)
+
+## 79v.1
+
+اري دهري علي ضعفي تعدا وجاوز حد تهذيبي وعدا وصيرني له غرضا معدا وايام تعد علي عدا وحظي من رغايبها يفوت
+
+(as enciphered, from the by-eye key in keys_eye/79v.1.json; written copy 79v l.6-8 (a five-hemistich stanza: two on l.6, one centred on l.7, two on l.8); answered in full)
+
+## 79v.10
+
+كمالي ما به نقص يشين وعلمي كله در ثمين وعند سراتها ودي مبين مكاني من تخصصه مكين وحالي من خصاصتها تموت
+
+(as enciphered, from the by-eye key in keys_eye/79v.10.json; written copy 80r l.3-5 (five hemistichs: two on l.3, one centred on l.4, two on l.5); answered in full)
+
+## 80r.9
+
+غبار ذنوبي في الرقاع محقق بنسخ كرام كاتبين عدول وتوقيع ريحاني رجاي لعفو من يناديك ثلث الليل عند نزول
+
+(as enciphered, from the by-eye key in keys_eye/80r.9.json; written copy 80v l.3-4 (after the word at the end of l.2, read وهي; the draft read ومن and called the lines verse fragments); answered in full)
+
+## 80v.9
+
+نسخ ريحان عارضيك نسيب بحواشي رقاع حسنك ملحق ثلث عمر العذول فيك يقضي في غبار فليت وصلي محقق
+
+(as enciphered, from the by-eye key in keys_eye/80v.9.json; written copy 81r l.2-3; answered in full)
+
+## 81r.5
+
+ان تكن قاتلي بطومار هجر وبشعر العذار قلبي معلق فلقد باح سلوتي عنك توقيع غدا مزوجا وذلك اوثق
+
+(as enciphered, from the by-eye key in keys_eye/81r.5.json; written copy 81r l.12-13; answered in full)
+
+## 81v.6
+
+ضرب في الضريب ام اغريض وابتسام ام در ثغر وميض ضعفت منتي امرض جسمي ودواي طرف ضعيف مريض
+
+(as enciphered, from the by-eye key in keys_eye/81v.6.json; written copy 82r l.1-2; answered in full)
+
+## 82r.9
+
+يا سيدي قد احالوني علي غزه وما حصل من وصولي لا ولا رزه يحتاج من جاهك العالي الي همه عسي يجي ما يوصلني الي غزه
+
+(as enciphered, from the by-eye key in keys_eye/82r.9.json; written copy 82v l.3-4; answered in full)
+
+## 82v.7
+
+اصبحت اشهر شكري من صنايعكم واضمر الود فيكم اي اضمار
+
+(as enciphered, from the by-eye key in keys_eye/82v.7.json; written copy 82v l.11 (اضمارا written small above the left end of l.12, as the end of the verse); answered in full)
+
+## 83r.1
+
+فكم كم وكم كم كم وكم كم وكم وكم وكم كم وكم يا لليل هذا التناسيا
+
+(as enciphered, from the by-eye key in keys_eye/83r.1.json; written copy 83r l.6-7 (the alif of التناسا written at the end of l.6, لتناسا on l.7); [كم] is a small كم written above the fourth word; answered in full)
+
+## 83r.13
+
+يا ليتني اشبه المزي امين الدين لما لحظته بعينك بالرضا واللين قد نال ما ساله في غايه التمكين اما اليمن قد قوي عزمي واما الصين
+
+(as enciphered, from the by-eye key in keys_eye/83r.13.json; written copy 83v l.8-10 (واللين written small above the left end of l.9 as the end of l.8; عزمي واما الصين on the short l.10); answered in full)
+
+## 83v.12
+
+وكنت اظن اني بانتماي اليك انال مل الراحتين وما ذنبي سوي حبي رضاكم فقلت الياس احدي الراحتين
+
+(as enciphered, from the by-eye key in keys_eye/83v.12.json; written copy 84r l.6-7; answered in full)
+
+## 84r.12
+
+حلمك وجودك وبيتك في النهي مشهور ومن يلذ بجنابك لم يزل منصور اني تركت قليبي سيدي مكسور طلبت منك جمل ما اعطيتني عصفور
+
+(as enciphered, from the by-eye key in keys_eye/84r.12.json; written copy 84v l.7-10 (l.8 and l.10 short; the alif of اني stands in the right margin of l.9); answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0150_0173.md">translation_0150_0173.md</a></p>
+<h3>Images 0174-0197 (ff. 85r-96v), 26 ciphers <span class="st partial">read in part</span></h3>
+<p>Ff. 85r-96r: eight red-glossed pieces; exchanges in which the compiler sends a verse of al-Mutanabbi and the patron answers in cipher on the same rhyme (93v, 95r-96r); a cipher with optional words (94v); a line on Alexandria in the 730s AH (86r). The second line of the clear copy of 88v.10 is damaged. The signs recover all but one letter of the piece.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (98% of words read sure here); the holes are marked in the reading.</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0174_0197.md">cipher_0174_0197.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0174_0197.md">arabic_0174_0197.md</a></p><pre translate="no"># Penn LJS 51, images 0174-0197: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0174_0197.md.
+
+## 85r.5
+
+ما ركب الذل في طباعي وليس للذل قط داعي
+
+(as enciphered, from the by-eye key in keys_eye/85r.5.json; written copy 85r l.8; answered in full)
+
+## 85r.10
+
+قد راينا من الزمان عيونا كم قلوب انكت وابكت عيونا اذ عرضنا بمولمات ملمات تمنينا اذ عرضنا المنونا
+
+(as enciphered, from the by-eye key in keys_eye/85r.10.json; written copy 85v l.4-5; answered in full)
+
+## 85v.8
+
+مجال الكلام مجال وسيع وصمت لساني حصن منيع ونفس الشريف اذا ما تهان تعز ولا يعتريها خضوع
+
+(as enciphered, from the by-eye key in keys_eye/85v.8.json; written copy 86r l.1-2; answered in full)
+
+## 86r.4
+
+ان عينا لن تراكم دمعها فيه تراكم
+
+(as enciphered, from the by-eye key in keys_eye/86r.4.json; written copy 86r l.6; answered in full)
+
+## 86r.9
+
+هذي جراحي طريه بالدما تصيح وقاتلي نصب عيني قط ما يبرح فقال خذ لك مداوي قلت ذا يقبح الي جرحني يداويني وذا الاصلح
+
+(as enciphered, from the by-eye key in keys_eye/86r.9.json; written copy 86v l.4-7 (l.5 and l.7 are the short run-over ends of l.4 and l.6); answered in full)
+
+## 86v.9
+
+عقد تسعين ضيق صدري ورزقي واتساع الدنا همومي وفكري
+
+(as enciphered, from the by-eye key in keys_eye/86v.9.json; written copy 86v l.13-14; answered in full)
+
+## 87r.3
+
+كم من قوي قوي في تقلبه مسدد الراي عنه الرزق منحرف وكم ضعيف ضعيف بات في سعه كانه من خليج البحر يغترف هذا دليل علي ان الاله له في الخلق سر خفي ليس ينكشف
+
+(as enciphered, from the by-eye key in keys_eye/87r.3.json; written copy 87r l.13-14 and 87v l.1-3; answered in full)
+
+## 87v.8
+
+كم فاضل فاضل في العلم قد قعدت به الليالي فلا جاه ولا ذهبا وناقص ناقص ذي ثروه كثرت يثني عليه وان لم يكتسب ادبا هذا دليل علي عجز الانام فلا سعي يفيد بل المقدور ما كتبا
+
+(as enciphered, from the by-eye key in keys_eye/87v.8.json; written copy 88r l.5-10; answered in full)
+
+## 88r.12
+
+لا سعيد من ليس يسعده جد سعيد وطاير مامون ولسان مثل الحسام وقلب صادق عزمه وراي رصين
+
+(as enciphered, from the by-eye key in keys_eye/88r.12.json; written copy 88v l.5-6; answered in full)
+
+## 88v.10
+
+مشعوفه بخلافي لو اقول لها يوم العذير لقالت ليله ال?ار
+
+(as enciphered, from the by-eye key in keys_eye/88v.10.json; written copy 89r l.1-2; answered in part: partly consistent: all repeated signs keep one value; the dotted cup in the final word has no second example. The damaged line gives ليلة الـ؟ـار.)
+
+## 89r.4
+
+مستهاما خالي الوفاض من الهم غريب الديار ناي العرين وقطوب الخطوب قد ساورتني وحروب الكروب قد تعريني
+
+(as enciphered, from the by-eye key in keys_eye/89r.4.json; written copy 89r l.13 and 89v l.1; answered in full)
+
+## 89v.4
+
+عندي حدايق جود من نوالكم قد مسها عطش فليسق من غرسا تداركوها وفي اغصانها ورق فلن يعود اخضرار العود ان يبسا
+
+(as enciphered, from the by-eye key in keys_eye/89v.4.json; written copy 89v l.12-13 and 90r l.1-2; answered in full)
+
+## 90r.4
+
+انتم لنا غيث ونحن كروضه تهمي سحايبكم علينا نورق ان تمنعوا عنا فواضل جودكم ونوالكم فبذيل من نتعلق
+
+(as enciphered, from the by-eye key in keys_eye/90r.4.json; written copy 90r l.11-12; answered in full)
+
+## 90v.1
+
+فوا حسرتاه ووا غربتاه ووا وحشتاه ووا اسفاه لقد صنع الدهر بي ما تري فيا ليت شعري اما قد كفاه
+
+(as enciphered, from the by-eye key in keys_eye/90v.1.json; written copy 90v l.8-9; answered in full)
+
+## 90v.12
+
+وكيف يكون حال غريب دار كييب من خطوب تعتريه يكرر في النهار وبالدياجي الا موت يباع فاشتريه
+
+(as enciphered, from the by-eye key in keys_eye/90v.12.json; written copy 91r l.6-7; answered in full)
+
+## 91r.12
+
+بقربكم كنت في صباح وبعدكم بعدكم مسا انت لمن يتقيك دا وانت للمر تجي دوا انت لمن يحتميك نار انت لمن يصطفيك ما
+
+(as enciphered, from the by-eye key in keys_eye/91r.12.json; written copy 91v l.6-8; answered in full)
+
+## 91v.10
+
+وكنت اذا ما جيت قربت مجلسي ووجهك من ما البشاشه يقطر فمن لي بالعين التي كنت سيدي الي بها في سالف الدهر تنظر
+
+(as enciphered, from the by-eye key in keys_eye/91v.10.json; written copy 92r l.4-7 (l.5 and l.7 are the run-over words يقطر and تنظر); answered in full)
+
+## 92r.10
+
+خطوب توالت علي مدنف كييب تثبطه عن خطاب فكم يطلب الموت من ربه ولكن لكل انتها كتاب
+
+(as enciphered, from the by-eye key in keys_eye/92r.10.json; written copy 92v l.4-5 (عن خطاب written at the end of l.4, the last word above the line; faint erased letters precede خطوب at the start of l.4); answered in full)
+
+## 92v.9
+
+يسامي القرن ان قرن تيممه فيعتضده فياخذه فيرفعه فيخفضه فيقتصده فيدمغه فيحطمه فيخضمه فيزدرده
+
+(as enciphered, from the by-eye key in keys_eye/92v.9.json; written copy 93r l.6-8; answered in full)
+
+## 93v.1
+
+ومن تعلق به حمه الافاعي يعش ان فاته اجل عليلا
+
+(as enciphered, from the by-eye key in keys_eye/93v.1.json; written copy 93v l.5; answered in full)
+
+## 93v.7
+
+وفي تقصير انياب الافاعي دليل ان تعيش مدا طويلا
+
+(as enciphered, from the by-eye key in keys_eye/93v.7.json; written copy 93v l.11; answered in full)
+
+## 94r.3
+
+كيف السبيل الي مرضاه من عظمت علي جفوته حتي يعود كما قد ضاقت الارض بي حتي لقد سيمت نفسي الحياه وقد طال الصدود اما
+
+(as enciphered, from the by-eye key in keys_eye/94r.3.json; written copy 94r l.12-14; answered in full)
+
+## 94v.5
+
+يمين عبيد لهم خاضع منيب بعهدهم واثق باني ما حلت عن حبهم وحفظ ودادهم الصادق
+
+(as enciphered, from the by-eye key in keys_eye/94v.5.json; written copy 94v l.12-13 (short form 95r l.2-3: بمن [?] عبيد لهم بعهدهم واثق / باني ما حلت عن ودادهم الصادق); answered in full)
+
+## 95r.10
+
+ربما جاد بالنفيس ضنين مثلما جاد بالنفوس الرجال سمح الطرف بالدما بعد دمع فلهذين في الخدود انهمال
+
+(as enciphered, from the by-eye key in keys_eye/95r.10.json; written copy 95v l.8 then 95v l.6 (cipher order); written on 95v as l.6 &#x27;the second, which is the first&#x27; and l.8 &#x27;the first, which is the second&#x27;; answered in full)
+
+## 95v.10
+
+فلولا الجود ما سادت اناس ولولا الذنب لم يعرف حليم
+
+(as enciphered, from the by-eye key in keys_eye/95v.10.json; written copy 95v l.13; answered in full)
+
+## 96r.2
+
+باي وجه اتلقاكم واي درع اتوقاكم ما لي سوي عفوك يا سيدي فليس للمذنب الاكم خلاصه الجوهر كنتم لذا من در بحر اتنقاكم فلا تضيعوا عبدكم وارحموا احياكم الرب وابقاكم
+
+(as enciphered, from the by-eye key in keys_eye/96r.2.json; written copy 96r l.12-13 and 96v l.1-2; answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0174_0197.md">translation_0174_0197.md</a></p>
+<h3>Images 0198-0217 (ff. 97r-106v), 23 ciphers <span class="st partial">read in part</span></h3>
+<p>Ff. 97r-106r: three red-glossed pieces, the maqlub (letter-reordering) cipher of the nazir of Qatya with the compiler&#x27;s mention of &#x27;my book Miftah al-kunuz&#x27; (102v-103r), and a riddle in deliberately odd words (105v); neither candidate for 98v.10 fits its repeated groups, and no substitution key was recovered. The last cipher in the volume (106v) has its own page.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (96% of words read sure here); the holes are marked in the reading.</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/cipher_0198_0217.md">cipher_0198_0217.md</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/texts/arabic_0198_0217.md">arabic_0198_0217.md</a></p><pre translate="no"># Penn LJS 51, images 0198-0217: the compiler&#x27;s decipherments
+
+The plaintext the compiler writes after each cipher (his own solution, or the solution of the patron or the
+correspondent that he copies), read on the OPenn master TIFFs by a model and not checked by a human Arabist.
+[?] marks a doubtful word. English translation: translation_0198_0217.md.
+
+## 97r.1
+
+دع الذنب والعذر في جانب وكن صاحبا بالصفا والصلف فلو كان ذنب كمثل الجبال لقلنا عفا الله عما سلف
+
+(as enciphered, from the by-eye key in keys_eye/97r.1.json; written copy 97r l.8-11 (l.9 and l.11 are run-over words); answered in full)
+
+## 97v.2
+
+شكر الاله نعمه موجبه لشكره فكيف شكري بره وشكره من بره
+
+(as enciphered, from the by-eye key in keys_eye/97v.2.json; written copy 97v l.6-7; answered in full)
+
+## 97v.9
+
+ذهاب المال في حمد واجر ذهاب لا يقال له ذهاب
+
+(as enciphered, from the by-eye key in keys_eye/97v.9.json; written copy 97v l.13; answered in full)
+
+## 98r.2
+
+عيد يعاد عليك من بركاته وزكا صنيعك دايما كزكاته شرفتني وذكرتني بمسمن نحرت عداك كنحره وذكاته
+
+(as enciphered, from the by-eye key in keys_eye/98r.2.json; written copy 98r l.10-11; answered in full)
+
+## 98r.13
+
+بني بني معاويه ابن عمرو وكان ابوك برا وفيا فاوصيكم بضيف او بجار يجاوركم فقيرا او غنيا
+
+(as enciphered, from the by-eye key in keys_eye/98r.13.json; written copy 98v l.7-8; answered in full)
+
+## 98v.10
+
+full (99r l.2-3): حديث قديم زوى نشر اريج شذا مندل عاطر / فحرك لي ساكنا كامنا خفوق على قلبي الطاير ; shortened (99r l.5-6): حديث قديم زوى شذا المندل العاطر / فحرك لي ساكنا على قلبي الطاير
+
+(99r l.2-3 and l.5-6; certainty medium-high (كامنا خفوق read on the master, the draft&#x27;s &#x27;كان مخفوقا&#x27; is not what is written; خفوق may carry tanwin); answered in part: not keyed: the two written forms on f. 99r do not fit the observed groups under ordinary letter substitution. Catalogue 3942 remains open.)
+
+## 99r.10
+
+لين شاد هذا الثغر اسكندر الوري وفضله فوق الذي كان يملك فانت سليمان الزمان وليته فلم يبق فيه للشياطين مسلك
+
+(as enciphered, from the by-eye key in keys_eye/99r.10.json; written copy 99v l.5-8 (l.6 and l.8 are run-over words); answered in full)
+
+## 99v.13
+
+ليس بالاسكندريه غير اسماك طريه
+
+(as enciphered, from the by-eye key in keys_eye/99v.13.json; written copy 100r l.4; answered in full)
+
+## 100r.8
+
+غامزته بناظري ولم افه بكلمه جاوبني حاجبه لكن بنون العظمه
+
+(as enciphered, from the by-eye key in keys_eye/100r.8.json; written copy 100v l.2-3; answered in full)
+
+## 100v.6
+
+يا ليل طل او لا تطل لا بد لي ان اسهرك لو بات عندي قمري ما بت ارعي قمرك
+
+(as enciphered, from the by-eye key in keys_eye/100v.6.json; written copy 100v l.12-13; answered in full)
+
+## 101r.2
+
+يا غصن نقا قوامه مياد ايام رضاك كلها اعياد ما اكتم حزني عندما تهجرني الا حذرا ان تشمت الحساد
+
+(as enciphered, from the by-eye key in keys_eye/101r.2.json; written copy 101r l.9-10; answered in full)
+
+## 101v.2
+
+رمي حر قلبي بلحظ له رشا ما دري قدر ما قد رمي وقد كان قدم احسانه ولكنه قد ما قدما
+
+(as enciphered, from the by-eye key in keys_eye/101v.2.json; written copy 101v l.9-10; answered in full)
+
+## 102r.1
+
+رايت قويقا اذ تجاوز حده له زجل في جريه وضجيج وكان ثعال جالسا بشفيره فشبهته بحرا لديه خليج
+
+(as enciphered, from the by-eye key in keys_eye/102r.1.json; written copy 102r l.8-9; answered in full)
+
+## 102r.12
+
+خمر ودر وورد ريق وثغر وخد ليل وبدر وغصن شعر ووجه وقد
+
+(as enciphered, from the by-eye key in keys_eye/102r.12.json; written copy 102v l.4-5; answered in full)
+
+## 102v.11
+
+دامت لك النعماء سابغة وبقيت طرد الدجى الفجر / يا من اذا ذكرت مناقبه رقص الزمان وصفق الدهر
+
+(103r l.1-2; certainty high; answered in full)
+
+## 103r.4
+
+اكتم هوانا ان اردت رضانا واحذر تبيح بسرنا لسوانا نحن الكرام فمن اتانا قاصدا نال السعاده عندما يلقانا
+
+(as enciphered, from the by-eye key in keys_eye/103r.4.json; written copy 103r l.11-13 (l.12 and the last line are run-over words); answered in full)
+
+## 103v.2
+
+كل كمال له انتقاص كل تمام له سرار ما دام شي فكن قنوعا سمحا فما هنا القرار
+
+(as enciphered, from the by-eye key in keys_eye/103v.2.json; written copy 103v l.8-9; answered in full)
+
+## 103v.11
+
+هون الامر تعش في راحه قلما هونت الا سيهون ربما قرت عيون بشجي مرمض قد سخنت منه عيون
+
+(as enciphered, from the by-eye key in keys_eye/103v.11.json; written copy 104r l.10-11; answered in full)
+
+## 104v.2
+
+اذا جادت الدنيا عليك فجد بها علي الناس طرا انها تتقلب فلا الجود يفنيها اذا هي اقبلت ولا البخل يبقيها اذا هي تذهب
+
+(as enciphered, from the by-eye key in keys_eye/104v.2.json; written copy 104v l.11-12; answered in full)
+
+## 105r.1
+
+شاكلته بناظري ولم افه بكلمه اجابني حاجبه لكن بنون العظمه
+
+(as enciphered, from the by-eye key in keys_eye/105r.1.json; written copy 105r l.8-9; answered in full)
+
+## 105r.11
+
+اقبل فقلت الدنيا ادبر فقلت الاخره وصل فقلت الجنه هجر فقلت النار
+
+(as enciphered, from the by-eye key in keys_eye/105r.11.json; written copy 105v l.3-4; answered in full)
+
+## 105v.6
+
+كم قد حللت من الالغاز معجمه وكم اضحت لهم ما كان قد كتموا من كل عيص عويصه بها التجمت افواه نطق عن اللغز الذي نظموا فهاك مني قولا لست ادركه طرطاش طرطش من درديه العكروا
+
+(as enciphered, from the by-eye key in keys_eye/105v.6.json; written copy 106r l.7-9; answered in full)
+
+## 106r.11
+
+احتج خصمي واحتججت بحجتي افلحت في حججي وخاب المحتجج
+
+(as enciphered, from the by-eye key in keys_eye/106r.11.json; written copy 106v l.2; answered in full)</pre></details>
+<p class="ftext">Translation: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/translation_0198_0217.md">translation_0198_0217.md</a></p>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys.tsv">keys.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/ljs51corpus.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">09</span> Sources</h2>
+<ul>
+<li>University of Pennsylvania, Kislak Center, LJS 51: <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">OPenn record and images</a> (master TIFFs 0084_0006 to 0084_0217; f. 57v is image 0084_0119, f. 63v image 0084_0131); <a href="https://search.digital-scriptorium.org/catalog/DS738">Digital Scriptorium DS738</a>; Schoenberg Database SDBM_MS_15170.</li>
+<li>M. Mrayati, Y. Mīr ʿĀlam and M. H. al-Ṭayyān, <i>ʿIlm al-taʿmiya wa-istikhrāj al-muʿammā ʿinda al-ʿArab</i>, vol. 1 (Damascus, 1987): Ibn al-Durayhim&rsquo;s biography pp. 100&ndash;104, the <i>Miftāḥ al-kunūz</i> pp. 163&ndash;187 and 309 ff., the tree script p. 335 (<a href="https://archive.org/details/origins_of_ancient_arab_criptography_and_criptanalysis">Internet Archive</a>).</li>
+<li>al-Ṣafadī, <i>Aʿyān al-ʿaṣr</i>, vol. 3 pp. 519&ndash;526 (Ibn al-Durayhim) and vol. 5 pp. 490&ndash;491 (Mūsā b. Yaḥyā Ibn Faḍl Allāh); <i>al-Wāfī bi-l-wafayāt</i>, vol. 22 pp. 44&ndash;46 (Ibn al-Durayhim) and vol. 7 pp. 94&ndash;95 (al-Mutarjim al-Baghdādī), read in the OpenITI and Shamela texts; Ibn Ḥajar, <i>al-Durar al-kāmina</i>, vol. 4 pp. 125&ndash;128.</li>
+<li>Y. Mīr ʿĀlam, <i>Muʿjam aʿlām al-taʿmiya</i> (Kuwait, 2018), entries 11 and 51; J. Hammer, <i>Ancient Alphabets and Hieroglyphic Characters Explained</i> (London, 1806), Arabic p. 38.</li>
+<li>Yıldırım and Aydın, &ldquo;Muʿammâyı Çöz&rdquo;, <i>GTTAD</i> 8/18 (2026), pp. 1013&ndash;1028, which led to al-Mutarjim&rsquo;s entry in al-Ṣafadī.</li>
+<li>Lisa Fagin Davis, description of LJS 51 for Lawrence Schoenberg, <a href="https://www.voynich.ninja/showthread.php?mode=threaded&amp;pid=78477&amp;tid=4685">reposted 30 January 2026</a>, identifying the tree script with the <i>Shawq al-mustahām</i> alphabet.</li>
+</ul>
+<p class="muted">The chain records, transcriptions, by-eye keys, translations, identity and codicology notes are in the repository (<code translate="no">targets/ljs51corpus/</code>; the page pass in <code translate="no">research/ljs51_pass/</code>). Manuscript images: University of Pennsylvania Libraries, public domain, via OPenn.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Daniel Bourdeau and Brice Dudout, “Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)”, Cyphersolver, posted 27 November 2026, updated 3 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/ljs51corpus.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau and Brice Dudout, “Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)”, Cyphersolver, posted 27 November 2026, updated 3 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/ljs51corpus.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-ljs51corpus,
+  author = {Daniel Bourdeau and Brice Dudout},
+  title = {Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 27 November 2026, updated 3 December 2026, repository commit 891b4ec42d},
+  url = {https://cyphersolver.com/ljs51corpus.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Images: University of Pennsylvania Libraries, LJS 51, public domain, via OPenn</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="ljs51f48r.html" rel="prev">&larr; The fourth cipher riddle c. 1325&ndash;60</a><a href="ljs51-tree-script.html" rel="next">The tree script in Penn LJS 51 c. 1330&ndash;61 &rarr;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="herovid.js?v=1de060c2" defer></script>
+<script src="solve-replay.js?v=c498d39b" defer></script>
+<script src="zoom.js?v=c498d39b" defer></script>
+<script src="site.js?v=c498d39b"></script>
+</body>
+</html>

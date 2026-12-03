@@ -1,0 +1,102 @@
+# 413 c. 625v, slot-by-slot count of the round-3 reading (nucci_round3/reading_413_625v_round3.txt), NOT FROZEN, made after the tests by the packaging AI agent (Claude Opus 5.5), 28 Nov 2026.
+# A slot is a word as the reading divides it; inside an unread stretch every fragment the reading shows is one slot (an estimate: the true number of words there is not known).
+# read = every letter straight from the round-3 key, or a word sign of the key (che, per); hole = anything else. Spelling as written (h dropped, single for double) is not a departure.
+# Open figures (strict rule, added after the cold check of 28 Nov 2026): a slot is also a hole if any of its letters rests on a figure the settling helper left open ([a/b] in nucci/transcripts/S_413_625v.txt), directly or because the other alternative would cut the following figures differently (scripts/word_counts.py shows those letters in capitals in word_counts.txt).
+# Totals: 96 slots, 39 read, 57 holes. Aside, before the open-figure rule: 41 read, 55 holes. Not checked by a person.
+line	slot	as_read	status	why
+L01	1	di	read	
+L01	2	poi	read	
+L01	3	molte	read	
+L01	4	di[s]pute	hole	supplied or changed letter
+L01	5	che	read	
+L01	6	anno	read	
+L01	7	fato	read	
+L01	8	{?}	hole	dot-above sign not in the table
+L01	9	u	hole	in an unread stretch or a fragment with no sense
+L01	10	{?}	hole	dot-above sign not in the table
+L01	11	{?}	hole	dot-above sign not in the table
+L01	12	{?}	hole	dot-above sign not in the table
+L01	13	per	read	
+L01	14	uole[r]	hole	supplied or changed letter
+L02	1	mandar	read	
+L02	2	uno	read	
+L02	3	loro	read	
+L02	4	segretario	read	
+L02	5	di	read	
+L02	6	costa	read	
+L02	7	a	read	
+L02	8	{?}	hole	dot-above sign not in the table
+L02	9	t-	hole	in an unread stretch or a fragment with no sense
+L03	1	e	read	
+L03	2	[c]osi(?)	hole	supplied or changed letter
+L03	3	d	hole	in an unread stretch or a fragment with no sense
+L03	4	{?}	hole	dot-above sign not in the table
+L03	5	u	hole	in an unread stretch or a fragment with no sense
+L03	6	a	hole	in an unread stretch or a fragment with no sense
+L03	7	p	hole	in an unread stretch or a fragment with no sense
+L03	8	{?}	hole	dot-above sign not in the table
+L03	9	an	hole	rests on the open figure [8/9] before it (with 9 the cut shifts and the a is lost)
+L03	10	fato	read	
+L03	11	niente	read	
+L03	12	perche	read	
+L03	13	diceuano	read	
+L03	14	che	read	
+L03	15	{?}	hole	dot-above sign not in the table
+L03	16	p	hole	in an unread stretch or a fragment with no sense
+L03	17	?	hole	unsettled figure or unknown symbol
+L04	1	ndandc	hole	in an unread stretch or a fragment with no sense
+L04	2	per	hole	in an unread stretch or a fragment with no sense
+L04	3	o	hole	in an unread stretch or a fragment with no sense
+L04	4	che	hole	in an unread stretch or a fragment with no sense
+L04	5	?	hole	unsettled figure or unknown symbol
+L04	6	co	hole	in an unread stretch or a fragment with no sense
+L04	7	e	hole	in an unread stretch or a fragment with no sense
+L04	8	to	hole	in an unread stretch or a fragment with no sense
+L04	9	d	hole	in an unread stretch or a fragment with no sense
+L04	10	tuer	hole	in an unread stretch or a fragment with no sense
+L04	11	???	hole	unsettled figure or unknown symbol
+L04	12	a	hole	in an unread stretch or a fragment with no sense
+L04	13	a	hole	in an unread stretch or a fragment with no sense
+L04	14	o	hole	in an unread stretch or a fragment with no sense
+L04	15	ri	hole	in an unread stretch or a fragment with no sense
+L04	16	{?}	hole	dot-above sign not in the table
+L04	17	era	read	
+L05	1	necesita	hole	rests on the open figure [3/7] (decoded 3; with 7 the word breaks)
+L05	2	mandar	read	
+L05	3	a	read	
+L05	4	e	read	
+L05	5	un{?}	hole	dot-above sign not in the table
+L05	6	de	hole	in an unread stretch or a fragment with no sense
+L05	7	nod	hole	in an unread stretch or a fragment with no sense
+L05	8	per	hole	in an unread stretch or a fragment with no sense
+L05	9	oino	hole	in an unread stretch or a fragment with no sense
+L05	10	{?}	hole	dot-above sign not in the table
+L05	11	{?}	hole	dot-above sign not in the table
+L05	12	e	read	
+L06	1	[c]osi	hole	supplied or changed letter
+L06	2	e	read	
+L06	3	rimasto	read	
+L06	4	la	read	
+L06	5	{?}osa	hole	dot-above sign not in the table
+L06	6	i	hole	in an unread stretch or a fragment with no sense
+L06	7	e	hole	in an unread stretch or a fragment with no sense
+L06	8	pendente	read	
+L06	9	per	read	
+L06	10	fino	read	
+L06	11	a	read	
+L07	1	{?}	hole	dot-above sign not in the table
+L07	2	udie	hole	in an unread stretch or a fragment with no sense
+L07	3	pe	hole	in an unread stretch or a fragment with no sense
+L07	4	per	hole	in an unread stretch or a fragment with no sense
+L07	5	per	hole	in an unread stretch or a fragment with no sense
+L07	6	{?}	hole	dot-above sign not in the table
+L07	7	{?}	hole	dot-above sign not in the table
+L07	8	io	read	
+L07	9	trouo	read	
+L07	10	ne	read	
+L07	11	an	read	
+L07	12	poca	read	
+L07	13	uoglia	read	
+L07	14	d[i]	hole	supplied or changed letter
+L08	1	andarne	read	
+L08	2	ni[ss]uno	hole	supplied or changed letter

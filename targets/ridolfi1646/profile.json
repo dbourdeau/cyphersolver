@@ -182,6 +182,15 @@
    "kind": "verification",
    "what": "Decrypt audit, repair: in reading.md the 12 words that follow a digit confirmed at the blind re-reading of 11 Nov 2026, and not the published transcription v1, are marked with square brackets round the letters concerned (12 places, no letter changed); header states the convention, that they stay counted as certain, and the decrypt forms of {spiagge} and {doppiar}. Page table row for the certain words qualified. Transcription, key and counts unchanged. v2_score hole rate 0.153 before, 0.177 after; decrypt audit 33 of 390 words departing (41 before).",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Issue #421 after the close: Brice Dudout (23 Nov 2026) gives the geographic and 1646 context for 107 = Gran Duca (twelve miles from Forlì is the Tuscan Romagna; Naples' help and the Franco-Spanish contest for the Grand Duke's neutrality before Talamone) and announces his article on the letter (L'Europe chiffrée, rome-1646); Malcolm McBratney (24 Nov 2026) withdraws his 'Duca di Modena?' and accepts the Grand Duke, so the two independent readers agree on 107. Still a value given by the sense; no count changes. Contributors' reports, not checked here.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -244,7 +253,7 @@
    {
     "who": "mcbratney",
     "role": "verification",
-    "note": "independent recovery of the same letter, working with Claude (Anthropic): own transcription of the six images and own key from the ciphertext alone, by his record on 11 Nov 2026 without knowledge of PR #403. Compared here: all 71 letter and syllable values identical to key.tsv; 1,393 of 1,412 tokens agree. Open points: 107 (his Duca di Modena?, here Gran Duca) and confino / confine at 1.22. The independence timeline is not checkable from the repository",
+    "note": "independent recovery of the same letter, working with Claude (Anthropic): own transcription of the six images and own key from the ciphertext alone, by his record on 11 Nov 2026 without knowledge of PR #403. Compared here: all 71 letter and syllable values identical to key.tsv; 1,393 of 1,412 tokens agree. Open points: 107 (his Duca di Modena?, here Gran Duca; he accepted Gran Duca on 24 Nov 2026) and confino / confine at 1.22. The independence timeline is not checkable from the repository",
     "date": "2026-11-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/421"
    },

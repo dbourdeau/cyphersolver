@@ -1,0 +1,22 @@
+# UNITÉ 92r.10
+
+## Record chains_all.json : 92r.10
+- style: "cursive hooked signs: kha-like loop pair, angle-loop, w, m-comb, b-hook, C with a dot, pin-loop, Lambda, bowtie triangle, d-hook, ayn-like flat hook"
+- red_gloss: false
+- technique_note: "92r l.8-9: وكتبت / له اسبغ الله ظلاله. After the block, 92v l.2-3: فحله وجهزه وذلك بعد ان كتب لي اسبغ الله ظلاله / ما اي ذكر[ت] في غاية الصعوبة ولما قدر على حله ('he solved it and dispatched it; that was after he, may God extend his shade, had written to me [something] of extreme difficulty, and when he was able to solve it ...'), then the verse l.4-5, then l.6-8: كنت نظمت ولامر كان انتهاء [?] مطال ثم غيرتها والبيتان / العويصان الذين كان ترجمهما المخدومي العلاي اسبغ / الله ظلاله وارسلهما مما ('I had composed [it] ... then changed it; and the two knotty verses which al-Makhdumi al-'Ala'i, may God extend his shade, had enciphered and sent are ...') introducing the next block."
+- notes: "The plaintext is identified by length and by its place (after 'he solved it and dispatched it'); the verse rhymes خطاب/كتاب. The draft's 'no plaintext for the lower block on 92r' is superseded."
+- fit_check: "fits exactly in total: 64 signs = 64 letters (30 + 34, hamza of انتهاء counted). Group-by-group check done only for 92r l.10 (خطوب 4, توالت 5, على 3)."
+- answered: "yes"
+- plaintext.text: "خطوب توالت على مدنف كيف تثبطه عن خطاب / فكم يطلب الموت من ربه ولكن لكل انتهاء كتاب"
+
+## Ligne keys_eye/REPORT.md
+| 92r.10 | 64 | 64 | 64 | 17 | 3 | 100.0% / 100.0% (61 occ.) | n/a | partly consistent: the group after مدنف reads كييب by recurrent shapes, against كيف in the verse. |
+
+## keys_eye/92r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 64
+- letters: 64
+- measures: {"signs_total": 64, "letters_total": 64, "aligned_pairs": 64, "shapes": 17, "singleton_shapes": 3, "repeated_occurrences": 61, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: the group after مدنف reads كييب by recurrent shapes, against كيف in the verse."
+- notes: "The disputed group visibly contains a ring, two identically oriented stemmed loops, and a double arch. The ring is kāf in فكم and كتاب, the stemmed loop is yāʾ in على and يطلب, and the double arch is bāʾ in خطاب and كتاب. The usual fāʾ is a plain peak in مدنف and فكم. The last hamza in انتهاء lacks its own sign. The two differences compensate in the overall count."
+- fit_against_record_wording: "64 signs; the four-sign group in place of كيف has one extra position, and انتها has no terminal hamza. The resulting 64:64 total masks a substantive discrepancy."

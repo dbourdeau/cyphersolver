@@ -205,7 +205,16 @@
    "what": "HathiTrust full text, Google Books, Internet Archive, NH Historical Society catalogue, Southern Campaigns pension statements, genealogy sites; NH State Papers rolls and Lord's Hopkinton history read for context: no prior transcription or mention of the cipher.",
    "result": "worked"
   },
-  {"date": "2026-11-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1494 tokens, 21 types, en-modern order 4: reading -1.743 per letter; random keys -7.027 (z 8.6); key annealed onto shuffled ciphertext best -4.779 (mean -4.824, z 55.4); annealer on the real text -1.743. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-11-15",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1494 tokens, 21 types, en-modern order 4: reading -1.743 per letter; random keys -7.027 (z 8.6); key annealed onto shuffled ciphertext best -4.779 (mean -4.824, z 55.4); annealer on the real text -1.743. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-11-14",
    "kind": "verification",
@@ -217,13 +226,93 @@
    "what": "A second AI agent solved system A from the images before seeing the key (all 21 letters agree), compared 45 words read by both (43 agree), and reran both held-out tests and _validate.py with identical results. Its corrections applied: eyes (not soul), again, dress'd up in a silk gown, yesterday, to bed; alphabet line described as signs with values inferred from order; Polly evidence restated.",
    "result": "worked"
   },
-  {"date": "2026-11-15", "kind": "access", "technique": ["other"], "what": "Better images sought: the National Archives Catalog IIIF service gives 2064 x 2689 pixels at full/max, pixel for pixel the same as the JPG already held (image 16 checked); Fold3's viewer shows the same scan, no sharper. Lower-case letters stay about 15 pixels high.", "result": "failed"},
-  {"date": "2026-11-15", "kind": "transcription", "technique": ["manual reconstruction"], "what": "Blind second reading: eight Opus agents, given only the sign chart and 235 line crops in shuffled order (no earlier reading), transcribed every cipher word sign by sign (plan written and hashed first: output/long1779_accuracy_2026-11-15/TEST_PLAN_blind.md). Sign for sign they agreed with 399 of 721 earlier confident words (55%); with 29 of a fixed sample of 60 (48%, against a pass mark of 95%); with 4 of 24 probable and 8 of 60 doubtful words. Where lengths matched, 86% of signs agreed in the first alphabet and 75% in the second.", "result": "partial"},
-  {"date": "2026-11-15", "kind": "verification", "technique": ["manual reconstruction", "contextual inference"], "what": "Every disagreement and every weak word (663 items) judged on the image by eight further Opus agents, shown the two readings in random order; the worker then checked the private passages and every name on the image. Rules: confident only if two readings agree sign for sign, or the signs are individually clear, and the word fits; otherwise probable, doubtful or unread. Result: 513 confident, 262 probable, 60 doubtful, 206 unread of 1,041. Changed: 'sentinel' is 'century' (sentry); 'mother' and 'married' (6 Oct) are not on the signs; 'whipt' (22 Aug) is not on the image, the man had to 'run the [gantlet??] through the company'; on 16R the name is not Polly on the signs; Kimball's first sign is the s sign; 'Hannah' read on 16L. A curl sign in 'ink' and 'silk' is probably the first alphabet's k.", "result": "partial"},
-  {"date": "2026-11-23", "kind": "verification", "technique": ["manual reconstruction"], "what": "Blind sign-shape sheet on the system B look-alike pairs (images 16, 17, 25): one boxed sign per question, numbered shapes from the alphabet Long wrote on 16R, no reading shown; rule written and hashed first; three controls from certain words passed. Brice Dudout answered, Claude built the sheet and applied the rule. Four words M -> H in second_reading/second_reading.tsv (W0720 love, W0763 my, W0769 me, W0943 which), each read whole by key_systemB_frozen.json; W0710 more kept M (r/s sign read by context); r and s answered as one form in this hand (W0961, W0966 unchanged). Record: second_reading/sign_check_2311/.", "result": "worked"}
+  {
+   "date": "2026-11-15",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Better images sought: the National Archives Catalog IIIF service gives 2064 x 2689 pixels at full/max, pixel for pixel the same as the JPG already held (image 16 checked); Fold3's viewer shows the same scan, no sharper. Lower-case letters stay about 15 pixels high.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-15",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Blind second reading: eight Opus agents, given only the sign chart and 235 line crops in shuffled order (no earlier reading), transcribed every cipher word sign by sign (plan written and hashed first: output/long1779_accuracy_2026-11-15/TEST_PLAN_blind.md). Sign for sign they agreed with 399 of 721 earlier confident words (55%); with 29 of a fixed sample of 60 (48%, against a pass mark of 95%); with 4 of 24 probable and 8 of 60 doubtful words. Where lengths matched, 86% of signs agreed in the first alphabet and 75% in the second.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "Every disagreement and every weak word (663 items) judged on the image by eight further Opus agents, shown the two readings in random order; the worker then checked the private passages and every name on the image. Rules: confident only if two readings agree sign for sign, or the signs are individually clear, and the word fits; otherwise probable, doubtful or unread. Result: 513 confident, 262 probable, 60 doubtful, 206 unread of 1,041. Changed: 'sentinel' is 'century' (sentry); 'mother' and 'married' (6 Oct) are not on the signs; 'whipt' (22 Aug) is not on the image, the man had to 'run the [gantlet??] through the company'; on 16R the name is not Polly on the signs; Kimball's first sign is the s sign; 'Hannah' read on 16L. A curl sign in 'ink' and 'silk' is probably the first alphabet's k.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Blind sign-shape sheet on the system B look-alike pairs (images 16, 17, 25): one boxed sign per question, numbered shapes from the alphabet Long wrote on 16R, no reading shown; rule written and hashed first; three controls from certain words passed. Brice Dudout answered, Claude built the sheet and applied the rule. Four words M -> H in second_reading/second_reading.tsv (W0720 love, W0763 my, W0769 me, W0943 which), each read whole by key_systemB_frozen.json; W0710 more kept M (r/s sign read by context); r and s answered as one form in this hand (W0961, W0966 unchanged). Record: second_reading/sign_check_2311/.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Andrew Beling (PR #965 thread after the merge, 25 Nov 2026): keeps W0710 'more' probable, since its third sign (r/s) and fourth (e/n) are decided by context only, the signs also allow 'morn', and W0707 and W0709 are unread; accepts Brice Dudout's four words, certain count 517 of 1,041 once carried into reconciled_transcription.tsv (not yet rebuilt).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: the four words of Brice Dudout's sign check of 23 Nov 2026 (second_reading/sign_check_2311/) carried from probable to confident in reconciled_source.txt (the authority; header note added): W0720 love (16R l16), W0763 my (17L l03), W0769 me (17L l05), W0943 which (25L l03). W0710 stays probable (Andrew Beling, PR #965, 25 Nov 2026). reconciled_transcription.tsv rebuilt with scripts/build_reconciled.py, journal_as_written.md and journal_modernized.md with scripts/build_journal.py; validation.tsv rebuilt and unchanged (system A only; the four words are system B). Counts: confident 513 -> 517 of 1,041 (49.3% -> 49.7%), probable 262 -> 258; doubtful 60 and unread 206 unchanged; journal outside the recipe 491 -> 495 of 1,019 (48.2% -> 48.6%). Class and states unchanged (read in part; journal decoded, not read).",
+   "result": "worked"
+  }
  ],
  "outcome": {
-  "validation": {"date": "2026-11-15", "model": "en-modern", "file": "validation.tsv", "tokens": 1494, "types": 21, "tokens_per_type": 71.14, "score": -1.743, "nulls": {"random keys": {"n": 200, "mean": -7.027, "sd": 0.613, "max": -5.175, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.824, "sd": 0.056, "max": -4.779, "z": 55.4, "p": 0.1429}}, "power": -1.743, "verdict": "pass", "notes": "claimed per-occurrence score -1.743; polyphony 0.0; 214 unread tokens left out; annealer on the real text from random keys reached -1.743"},
+  "validation": {
+   "date": "2026-11-15",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 1494,
+   "types": 21,
+   "tokens_per_type": 71.14,
+   "score": -1.743,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.027,
+     "sd": 0.613,
+     "max": -5.175,
+     "z": 8.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.824,
+     "sd": 0.056,
+     "max": -4.779,
+     "z": 55.4,
+     "p": 0.1429
+    }
+   },
+   "power": -1.743,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.743; polyphony 0.0; 214 unread tokens left out; annealer on the real text from random keys reached -1.743"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -252,10 +341,14 @@
     "basis": "reconciled_transcription.tsv"
    }
   ],
-  "fraction_read": 0.493,
+  "fraction_read": 0.497,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reconciled_transcription.tsv after the blind second reading of 15 Nov 2026, cipher words: 513 of 1,041 read with confidence (49.3%); 262 probable (25.2%), 60 doubtful and 206 unread counted as not read. Our earlier figure, confident and probable together: 775 of 1,041 (0.744). Upper bound: unread stretches may hide more words; the margin column of image 11 (about 30 signs) is not counted. Before the second reading: 743 confident and 24 probable of 1,039.",
-  "verification": ["statistical test", "historical consistency", "independent verification"],
+  "fraction_read_source": "reconciled_transcription.tsv after the blind second reading of 15 Nov 2026 and Brice Dudout's sign check of 23 Nov 2026 (carried over 1 Dec 2026 by decision of Daniel Bourdeau), cipher words: 517 of 1,041 read with confidence (49.7%); 258 probable (24.8%), 60 doubtful and 206 unread counted as not read. Before the sign check was carried over: 513 confident, 262 probable. Our earlier figure, confident and probable together: 775 of 1,041 (0.744). Upper bound: unread stretches may hide more words; the margin column of image 11 (about 30 signs) is not counted. Before the second reading: 743 confident and 24 probable of 1,039.",
+  "verification": [
+   "statistical test",
+   "historical consistency",
+   "independent verification"
+  ],
   "credits": [
    {
     "who": "ajbeling",
@@ -272,7 +365,7 @@
    {
     "who": "dudout",
     "role": "verification",
-    "note": "Brice Dudout (human reviewer), with Claude: blind sign-shape sheet on system B, 23 Nov 2026; four probable words raised to certain (second_reading/sign_check_2311/)",
+    "note": "Brice Dudout (human reviewer), with Claude: blind sign-shape sheet on system B, 23 Nov 2026; four probable words raised to certain (second_reading/sign_check_2311/); carried into reconciled_source.txt and reconciled_transcription.tsv on 1 Dec 2026 by decision of Daniel Bourdeau",
     "date": "2026-11-23"
    }
   ],
@@ -329,8 +422,8 @@
     "reading": "journal_modernized.md",
     "state": "decoded, not read",
     "language": "en",
-    "read_share": 0.482,
-    "note": "read_share: cipher words read with confidence outside the ink recipe, 491 of 1,019 (48.2%); for the whole journal, recipe included, 513 of 1,041 (49.3%). Our earlier read_share for the whole journal, 0.752, was 1 - the hole rate of research/reading_audit/v2_score.py on journal_modernized.md (0.248; journal_as_written.md 0.240), every probable [word?] and doubtful [word??] counted as a hole and the file's plain text included. Holes are counted by words: [...] one unread cipher word, [... n] n in a row, from the '?' tokens of reconciled_source.txt (206 words under 156 marks); bare [...] in plain text, the struck heading of image 19 left and the margin column of image 11 are extent unknown. The journal files include the recipe's lines, which are the separate entry above. Marked decoded, not read after Daniel Bourdeau's review of PR #670: the failed blind check (48% of a sample of confident words reproduced, mark 95%) leaves the reading short of sentences a reviewer can grade. All readings by AI agents; no person has checked them against the images."
+    "read_share": 0.486,
+    "note": "read_share: cipher words read with confidence outside the ink recipe, 495 of 1,019 (48.6%); for the whole journal, recipe included, 517 of 1,041 (49.7%) (1 Dec 2026, Brice Dudout's four sign-check words carried over by decision of Daniel Bourdeau; 491 and 513 before). Our earlier read_share for the whole journal, 0.752, was 1 - the hole rate of research/reading_audit/v2_score.py on journal_modernized.md (0.248; journal_as_written.md 0.240), every probable [word?] and doubtful [word??] counted as a hole and the file's plain text included. Holes are counted by words: [...] one unread cipher word, [... n] n in a row, from the '?' tokens of reconciled_source.txt (206 words under 156 marks); bare [...] in plain text, the struck heading of image 19 left and the margin column of image 11 are extent unknown. The journal files include the recipe's lines, which are the separate entry above. Marked decoded, not read after Daniel Bourdeau's review of PR #670: the failed blind check (48% of a sample of confident words reproduced, mark 95%) leaves the reading short of sentences a reviewer can grade. All readings by AI agents; no person has checked them against the images."
    }
   ],
   "key_file": "key_systemA_frozen.json"

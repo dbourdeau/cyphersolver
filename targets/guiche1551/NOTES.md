@@ -60,6 +60,23 @@ marginal decipherment of the time) is now `../noailles1558/`; Seure's six Lisbon
 39-44, homophonic with numeral codes) are `../seure1558/`. Each is a different cipher with its own page. This entry
 is La Guiche's letter only.
 
+## Blind shape plate guiche1551-2911 (Brice Dudout, 29 Nov 2026; files in `dudout/plate_2911/`)
+
+The transcription is "llm from images" with no human review. Ten signs where one look-alike blocks or bends a word were
+put on a blind shape plate (shapes only, no value shown), with three hidden controls. The selection rule and the
+integration criteria (`dudout/plate_2911/REGLE-SELECTION.md`, sha256 ec0d32aa..., 29 Nov 2026) were hashed before any
+thumbnail was cut and before the answers; one amendment tightened five boxes before the answers. Answers: 3/3 controls.
+
+- Recoded, key unchanged, in recoded copies `dudout/guiche_ct.txt` (transcription), `dudout/reading_raw.txt` (decode) and
+  `dudout/reading.md` (reading); `guiche_ct.txt`, `reading_raw.txt` and `texts/laguiche1551_reading.md` are left as they
+  were. L0 9th sign Q -> g, "fit" (the frozen rule calls it the 8th sign, a miscount: erratum in `dudout/plate_2911/RESULTAT.md`); a pale e
+  after "cest", "ceste"; L1 "5" is a 3 (e), the word stays obscure; L4 F -> f, "Dom"; L6 X -> W, "facilement";
+  L6 4 -> Q, "reduiroit"; L6 last 8 -> P, "roy"; L10 p -> g, "informer". The "slips" of section 1 for incormer and
+  facigement were reading errors of the first pass, not the writer's.
+- Open: L1 "croy q?e" and L10 "ser?ice" were answered "none / other" with the remark "a 9 or a g": the same tailed 9
+  at both places, perhaps a u/v homophone outside the key (not applied; "serfice" is still read "service").
+- Read share: `texts/laguiche1551_reading.md` 0.887 (165 words read, 21 holes); `dudout/reading.md` 0.898 (168, 19). Still read in part.
+
 ## Files
 
 - `guiche_ct.txt`: La Guiche transcription. `reading_raw.txt`: decryption per line with the key above.

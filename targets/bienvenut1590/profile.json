@@ -218,6 +218,12 @@
    ],
    "what": "Integration check of PR #559 (14 Nov 2026): own script resolves the 26 codes of texts/n23_transcription.md on key.txt, same order as codes.txt, one for one with the 26 names of texts/n23_decryption.md; f. 35r codes (15) seen on Gallica canvas 79 as transcribed; v10_relabel.share 963 words, 0 holes, 4 doubtful, 0.996, as recorded.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.txt (slip f. 36r) applied to the 26 code numbers of texts/n23_transcription.md, against texts/n23_decryption.md as one run, clear text as anchors ('&' as 'et'); dual entries 15 and 17: first name the value, second declared polyphony. 58 of 68 words on the codes are the slip's output (85.3%; 20 of 26 codes exact); nine differ inside the reading's code brackets (article dropped, Monsieur for Monsr, the second name of 15/17); one was unmarked, 'au [Roy d'Espaigne]' for 'a 1.' (35r.10): bracket widened to '[au Roy d'Espaigne]', header note added, no letter changed; read-share measure unchanged (963 words, 0 holes, 4 doubtful). Now every difference is marked (replay: reproduces).",
+   "result": "worked"
   }
  ],
  "outcome": {

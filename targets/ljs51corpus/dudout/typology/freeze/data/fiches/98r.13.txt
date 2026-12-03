@@ -1,0 +1,22 @@
+# UNITÉ 98r.13
+
+## Record chains_all.json : 98r.13
+- style: "cursive letter-like hooks: open bowl (= alif), sin-like w (= nun), w with tail (= ya'), V on a bar (= waw), inverted V (= ra'), open ya-curves (= ba'/mim, look-alikes), big kaf-like K (= fa'), ta-like box on a stem (= jim), toothed sin (= dad), 'ayn-loop (= 'ayn/ghayn), // (= ta marbuta); divider = dotted alif stroke; no red gloss"
+- red_gloss: false
+- technique_note: "98r l.12 (introduction): ثم كتب لي امتع[?] الله الاسلام والمسلمين حياته ('then he wrote to me - may God let Islam and the Muslims enjoy his life'; the verb read امتع, the draft's اسبغ does not fit the strokes; بحياته expected, the ب not seen). 98v l.6: فحللته وارسلته وهو ('I solved it and sent it, and it is'). No technique stated."
+- notes: "Clean; a stain on 98v l.1 left. The cipher form agrees with the page text (او بجار يجاوركم, فقيرا) once the page is read on the master."
+- fit_check: "fits (69 signs vs 70 letters; 16 groups vs 17 words). Group by group every word fits (3,3,6 / 3,4,4 / ... / 7,4 / 2,4,7 / 5,2,4) except ابوكم + برا, which are one group of 7 signs for 8 letters running over the line end 98v l.1-2 (4 signs on l.1, 3 on l.2, no divider between): one letter of ابوكم برا is not enciphered (most likely the ba' of برا or the mim of ابوكم). Read-through checks: bowl = ا, V-on-bar = و (عمرو, وكان, ابوكم, وفيا, او x2, يجاوركم), inverted V = ر (عمرو, برا, بجار, يجاوركم, فقيرا), w with tail = ي (بني x2, معاوية, وفيا, فاوصيكم, بضيف, يجاوركم, فقيرا, غنيا)."
+- answered: "yes"
+- plaintext.text: "بني بني معاوية ابن عمرو وكان ابوكم برا وفيا / فاوصيكم بضيف او بجار يجاوركم فقيرا او غنيا"
+
+## Ligne keys_eye/REPORT.md
+| 98r.13 | 69 | 70 | 69 | 16 | 5 | 100.0% / 100.0% (64 occ.) | n/a | consistent: 69 signs align to 70 letters, identifying the absent mīm of أبوكم. |
+
+## keys_eye/98r.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 69
+- letters: 70
+- measures: {"signs_total": 69, "letters_total": 70, "aligned_pairs": 69, "shapes": 16, "singleton_shapes": 5, "repeated_occurrences": 64, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 69 signs align to 70 letters, identifying the absent mīm of أبوكم."
+- notes: "The end of 98v l.1 gives bowl, low stroke, V on base and curved zigzag (ا ب و ك). The margin beyond the zigzag has no further sign. Line 2 begins low stroke, roof and bowl (ب ر ا) before a divider. Compare mīm’s long base in معاوية and فاوصيكم; it is absent here. The two words share one group with a line break."
+- fit_against_record_wording: "69 signs for 70 letters; the missing sign is the final mīm in أبوكم, not the bāʾ of برا."

@@ -9,12 +9,12 @@ which carries a plain-text task to hand an agent with one URL (same pattern as t
 Called from _build_site.py: build_html(PAGES) before the pages are processed (so further.html gets the nav and
 footer like any page), build_pages(PAGES) after (the per-reading pages copy that shell from the built further.html).
 """
-import html, pathlib, re
+import html, json, pathlib, re
 from urllib.parse import urlencode
 import _check_writeup as CW
 
 HERE = pathlib.Path(__file__).parent
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
+SITE = 'https://cyphersolver.com/'
 REPO = 'https://github.com/dbourdeau/cyphersolver'
 # blocker types as a contributor would put them; the first three can be done now from what is online, the rest need a new source
 GAP_LABEL = {'open-codes': 'code groups open', 'not-attempted': 'not yet tried', 'left-open': 'left open',
@@ -70,6 +70,13 @@ def entries(pages):
         out.append(dict(p=p, folders=fs, gaps=gaps, frac=frac, work=sum(b in WORKABLE for _, _, b in gaps),
                         esc=[(f,) + x for f in fs for x in escalation_of(f)]))
     return sorted(out, key=lambda e: (e['work'] == 0, -(e['frac'] or 0), e['p']['slug']))
+
+
+def sitemap_items(pages):
+    """{slug: the data further/<slug>.html is written from}, for the sitemap's dates (_feeds.sub_dates)."""
+    flat = lambda t: ' '.join(str(t).split())       # line ends and wrapping are not a change
+    return {e['p']['slug']: {'gaps': [[f, flat(t), b] for f, t, b in e['gaps']],
+                             'esc': [[f, d, k, flat(t)] for f, d, k, t in e['esc']], 'frac': e['frac']} for e in entries(pages)}
 
 
 def href(e):
@@ -301,6 +308,11 @@ def one_page(e, shell):
 </main>
 '''
     title = plain(p['title'])
+    desc = f"A cipher read in part ({pct(e).replace('&ndash;', 'not measured')}), with its open gaps and instructions for an AI agent to take it further."
+    crumbs = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': n, 'name': name, 'item': item} for n, (name, item) in enumerate(
+            (('Cyphersolver', SITE), ('Read Further', SITE + 'further.html'), (plain(p['label']), url)), 1)]},
+        ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -308,7 +320,16 @@ def one_page(e, shell):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
 <title>{esc(title)} — read it further</title>
-<meta name="description" content="A cipher read in part ({pct(e).replace('&ndash;', 'not measured')}), with its open gaps and instructions for an AI agent to take it further.">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{html.escape(title, quote=True)} — read it further">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{SITE}hero_poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="{desc}">
+<script type="application/ld+json">{crumbs}</script>
 {shell["head"]}
 </head>
 <body id="top" class="pg-solve pg-further1">

@@ -1,0 +1,21 @@
+# UNITÉ 36r.11
+
+## Record chains_all.json : 36r.11
+- style: "arch-and-hook signs: Π (very frequent), sin-alif (ﺳﺎ, frequent), open bracket '(', ha (ح), V-bar with loop, 9, triangle, double triangle, sin curl, '<', long bar; dotted stem dividers; faint brown ruling through the 36r lines"
+- red_gloss: false
+- technique_note: "36r l.10: thumma kataba l-jawab bi-baytayn qadimayn li-l-'Arab = 'then he wrote the answer in two old verses of the Arabs'; 36v l.7-10: fa-lam yanhall illa ba'da su'uba 'azima li-gharabat alfazihi wa-qillat alifatihi wa-kathrat wawatihi khususan akhir al-kalima al-ula wa-huwa nadir al-wuqu' akhir al-kalimat wa-takrarihi fi wa-wajh wa-takrar al-mim [fi] hamamtu ila ghayr dhalika = 'it was solved only with great difficulty, because of its strange words, its few alifs and its many waws, especially at the end of the first word, which is rare at word end, its doubling in wa-wajh, and the doubled mim in hamamtu, and other things' (frequency reasoning)"
+- notes: "The compiler's remarks fit the plaintext: few alifs, many waws (word-final waw in احوم? - he says the end of the first word; written احوم ends in mim, so the cipher's first word may be read احو or the remark refers to another word), the doubled waw in ووجه and the doubled mim in هممت. 36v l.13: fa-katabtuha wa-arsaltuha ila bayna yadayhi wa-katabtu hallaha l-jawab introduces the red-glossed block at the top of 37r, which starts on 37r and is not part of this set."
+- fit_check: "fits: 74 signs (36v l.1-6, by eye, agreeing with the segmenter's 76 less two split boxes) vs 75 letters; about 21 dividers vs 20 words. 36r l.11-13 (44 signs) are the same sign sequence as 36v l.1-3 (checked group by group; two signs differ in shape), so the block was begun at the foot of 36r and written again in full on 36v; with both copies the count would be 118, which does not fit."
+- answered: "yes"
+- plaintext.text: "احنو عليك وفي فوادي لوعة واصد عنك ووجه ودي مقبل / ومتى هممت بوصل غيرك ردني وله اليك وشافع لك اول"
+
+## Ligne keys_eye/REPORT.md
+| 36r.11 | 74 | 75 | 74 | 18 | 4 | 95.7% / 98.6% (70 occ.) | n/a | partly consistent: the long-sin sign writes ن, ب and ش; غ of غيرك not written; keyed once on 36v |
+
+## keys_eye/36r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 74
+- letters: 75
+- measures: {"signs_total": 74, "letters_total": 75, "words": 20, "groups": 20, "aligned_pairs": 74, "surplus_signs": 0, "dropped_letters": 1, "shapes": 18, "singleton_shapes": 4, "singletons": ["S13", "S15", "S16", "S2"], "repeated_occurrences": 70, "consistency_letter": 0.957, "consistency_skeleton": 0.986, "letters_with_two_or_more_shapes": {"م": ["S14", "S16"]}}
+- verdict: "partly consistent: 74 signs for 75 letters, 67/70 repeated occurrences (95.7%; skeleton 98.6%); 17 of 18 shapes take one letter, but the long sin stroke writes ن (3), ب (2) and ش (1); غ of غيرك not written; م has a second shape once. The compiler's remarks fit: many waws (Π, 13 times) including word-final (احنو) and doubled (ووجه), doubled م in هممت, few alifs (6)."
+- notes: ["Keyed once, on 36v l.1-6 (74 signs; record by eye 74); 36r l.11-13 repeats 36v l.1-3 and was not keyed separately (the record compared them group by group).", "Text as enciphered = the record's (with its احنو correction): احنو عليك وفي فوادي لوعة واصد عنك ووجه ودي مقبل / ومتى هممت بوصل [غ]يرك ردني وله اليك وشافع لك اول. غيرك is three signs (ي ر ك), the غ not written.", "Counts by eye: 16, 15, 14, 12, 14, 3 = 74. 19 dividers for the 19 word ends inside the text plus one at the end."]

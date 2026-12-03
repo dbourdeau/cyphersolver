@@ -133,6 +133,12 @@
     "kind": "transcription",
     "what": "Fetched Gallica image f36 (openapi.bnf.fr IIIF, full size) and transcribed the 11 cipher lines sign by sign, each sign named by the cell of Lasry's table it matches (texts/fr3083_no8_cipher_signs.txt). Decoding the labels gives the reading of fr3083_no8_langeac.md, with these differences on the page: RECHER SON (no second CHER), RVIN DES, a 7-shaped sign for the N of EMPRINSE(S) twice, no clear S sign in TOVS, an extra T after TROP; in consentement the N is the ordinary N sign.",
     "result": "worked"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "control",
+    "what": "Key replay added (replay.py, docs/_replay.py): Lasry's table (cell letter = value; LL, SS, E2~ = en; Unknown-row signs, a lone '?' and the three unidentified signs of l. 7 open) applied to texts/fr3083_no8_cipher_signs.txt, against the Reading section of fr3083_no8_langeac.md, the cipher block as one run, clear words as anchors. Weak check: the transcription names each sign by its key cell, and chose between the look-alike A2 and V2 by context. 85 of 92 words are the key's output (92.4%); of 429 valued signs, 423 (98.6%). The differences were unmarked: the M-shaped sign read N in EMPRI[N]SES and L'EMPRI[N]SE, the Unknown-row sign in V[O]LV, the C-sign read Y in CRO[Y], no sign for the S of TOV[S], the macron's n in ARG[Ē]T, the extra T before [D]ANGEREVSE, and RECHER[CHER] (the alignment needed the old bracket widened to R[ECHERCHER]). 7 brackets added and 1 widened, with a header note; no letter changed. Now every difference is marked (replay: reproduces).",
+    "result": "worked"
   }
  ],
  "outcome": {

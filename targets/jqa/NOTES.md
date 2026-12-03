@@ -562,6 +562,18 @@ the middle stroke could be a 7's top bar, though both judge a 7 less likely. The
 likely our misreading, but the frame does not exclude 570. It gives no clear second example of 570 for *was*, and the
 open 570 in No. 88 is unaffected.
 
+## Codes 251 and 257 corrected (1 Dec 2026)
+
+Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal (morris1813 PR #200; `../morris1813/NOTES.md`,
+"JQA codes 251 and 257 applied"): `code_table.tsv` 251 u (universally), M -> **son**, H; 257 soon, C -> **speci**, H, from
+the M97 roll 13 code sheet (frames 1056-1057, Beling's transcription in `../morris1813/beling/key/`); both rows added to
+`overrides.tsv`. The old 251 rested on one group at M35 roll 3 frame 0198 that probably reads 451 (u); 1076.251 sea-son
+at 0173 fits son. 257 speci fits speci-al (0190), spec-ulations (0187) and e-speci-ally in Everett and Crawford; "soon"
+at 0103 (257 with the doubling cross) and 0188 (unmarked) stays an anomaly of unproven cause. The frames were not seen
+here (catalog.archives.gov refused by the session's proxy). The readings and counts of this folder do not change. The
+committed decryption files of `../crawford1813` (28L06) and `../everett1825` (A) still print 257=soon inside e-[257]-ally;
+they will read speci when regenerated.
+
 ## Transcription doubts
 
 For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sections on the image checks above.

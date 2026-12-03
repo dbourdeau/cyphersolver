@@ -1,6 +1,6 @@
 # ostermann1737: A. I. Ostermann in the Empress's name to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (O.S.), GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247)
 
-Status: in progress. Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, 140 of 152 words read as sense (0.921) with the one-letter slips counted as holes, so the target is filed read in part. The page, ledgers, DECODE queue and catalogue edit are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done; the page and ledgers wait for the write-up).
+Status: in progress. Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, 144 of 152 words read as sense (0.947) since 1 Dec 2026 (140 of 152, 0.921, before four о-for-е slips were corrected as transcription errors on Daniel Bourdeau's decision, issue #1061), with the other one-letter slips counted as holes, so the target is filed read in part. The page, ledgers, DECODE queue and catalogue edit are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done; the page and ledgers wait for the write-up).
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic): Claude Fable 5.2 the solver session, Claude Opus 5.5 the strict judge and the assembly of this folder.
 
@@ -98,7 +98,7 @@ The judge's 10 E (one-letter slips), none emended:
 
 The judge scored "писа" (l.8) and "происходи[...]ъ" (l.16) as sense; the reading counts both as holes (below).
 
-Read share by words, the README read bar (`reading.md`) [measured with `research/reading_audit/v10_relabel.measure_text`]: 152 words; holes are the 9 one-letter slip words, marked `(?)` (the 10 judged slips less хъъ, which joins которы into one word), and 3 words with a letter not in the cipher (писа[л], разведыъа[ть], происходи[т]ъ). **Read share 140/152 = 0.921**; 149/152 = 0.980 if the slips were counted as read. The slip rule of README Conventions applies only to a surviving period key, and this key is rebuilt, so the slips are holes. The text builds coherent sentences throughout, so it is **read in part**. Word division in `reading.md` is today's (prepositions split off, line-end breaks joined); the count on the clerk's own gaps was not made.
+Read share by words, the README read bar (`reading.md`) [measured with `research/reading_audit/v10_relabel.measure_text`]: 152 words; holes are the 9 one-letter slip words, marked `(?)` (the 10 judged slips less хъъ, which joins которы into one word), and 3 words with a letter not in the cipher (писа[л], разведыъа[ть], происходи[т]ъ). **Read share 140/152 = 0.921** (24 Nov 2026); 149/152 = 0.980 if the slips were counted as read. **Since 1 Dec 2026: 144/152 = 0.947** (four о-for-е slips corrected as transcription errors; see the section on the blind shape check), still under the 95% bar. The slip rule of README Conventions applies only to a surviving period key, and this key is rebuilt, so the slips are holes. The text builds coherent sentences throughout, so it is **read in part**. Word division in `reading.md` is today's (prepositions split off, line-end breaks joined); the count on the clerk's own gaps was not made.
 
 Shuffle control (`shuffle_out.txt`) [measured]:
 
@@ -130,7 +130,7 @@ The names and the historical setting (Nadir's embassy to Constantinople, the Tur
 
 Flag: the SPbII RAN finding aid for f. 178 op. 3 (Astrakhan prikaznaya palata) lists 1739 rescripts to Kalushkin as "Шифр и дешифрант" and "Частично зашифрован, и дешифрант" (units 178-3-6, -7, -10): other documents, two years later, unpublished, with no key listed; whether they use the same alphabet is unknown [sourced through a fetch summary, unverified at page level].
 
-Not checked: the Astrakhan archive's virtual exhibition page and caption (unreachable: whether it prints a reading is unknown); Soboleva, Тайнопись в истории России / История шифровального дела в России, at page level; AVPRI f. 77 "Сношения России с Персией" (the Collegium's clear draft of this rescript should be there); HathiTrust and Google Books full text. For the prior-art sheet: "бденно смотрѣть и прилѣжно развѣдывать", "Абдулъ Бакы ханъ", "Калушкину" 1737.
+Not checked: the Astrakhan archive's virtual exhibition page and caption (unreachable; Prizmic's paper of 14 Nov 2026 quotes it as describing d. 11 as a cipher letter "с расшифровкой", with its decipherment, so a contemporary decipherment is reported in the file but has not been seen); Soboleva, Тайнопись в истории России / История шифровального дела в России, at page level; AVPRI f. 77 "Сношения России с Персией" (the Collegium's clear draft of this rescript should be there); HathiTrust and Google Books full text. For the prior-art sheet: "бденно смотрѣть и прилѣжно развѣдывать", "Абдулъ Бакы ханъ", "Калушкину" 1737.
 
 ## Catalogue corrections for 1247 (not edited here)
 
@@ -161,13 +161,13 @@ Checked by a model session for the project (an AI agent, not a person) on the pu
 ## Remaining gaps
 
 - Better image - blocker: needs-physical-access; only a 713x1020 re-encoded thumbnail was read; the Commons original (HTTP 429) and the archive's PNG (unreachable) were not obtained. A full image from GAAO would settle the doubtful sign pairs and the slips.
-- The о/е slips, 6 of the 10 (подтворждаютца, порсицкимъ, случао, имоешъ twice, порсицкои) - blocker: illegible; S03 (three minims, о) and S04 (two minims, е) are hard to tell apart at this resolution; a misreading here or a key-cell confusion by the clerk; not emended.
+- The о/е slips, 2 of the 10 (подтворждаютца l.2, порсицкимъ l.3) - blocker: illegible; S03 (three minims, о) and S04 (two minims, е) are hard to tell apart at this resolution; a blind human check (28 Nov 2026) saw е at both, the project's check (24 Nov 2026) a clear three-minim sign at both, on the same 714 x 1021 image; not emended (decision by Daniel Bourdeau, 1 Dec 2026). The other four о/е places (случае, имеешъ twice, персицкои) were corrected as transcription errors on 1 Dec 2026.
 - The other 4 slips (которыхъъ, сосланось, разведыъа, констянтинополя) - blocker: illegible; one sign each to be re-read on a better image.
 - Flourishes and marks at line ends: above the line at the ends of lines 8 ({sup. flourish}) and 15 ({sup. y}), and the flourish after line 10 - blocker: illegible; transcribed as marks, not decoded; the sense wants писа[л] and разведыва[ть] (the line 15 mark may be S08 = т written above the line).
 - One illegible sign in line 16 (происходи[...]ъ, т by sense) - blocker: illegible; a blot on the thumbnail.
 - The text continues on an unimaged leaf after line 20 - blocker: needs-physical-access; only l. 21 is on Commons.
 - Weak key values: S29 ф and S32 щ (one training use each), S28 от (two uses, set by hand) - blocker: too-short.
-- Prior-art gaps: the exhibition caption, Soboleva at page level, AVPRI f. 77, the 1739 rescripts with "дешифрант" in SPbII RAN f. 178 op. 3 - blocker: needs-physical-access (unreachable from the sandbox, in print or not online).
+- Prior-art gaps: the exhibition caption (Prizmic's paper quotes the archive's 2017 exhibition describing d. 11 as "Шифрованное письмо с расшифровкой", a cipher letter with its decipherment: a contemporary decipherment is reported in the file, not seen by Prizmic or by us), Soboleva at page level, AVPRI f. 77, the 1739 rescripts with "дешифрант" in SPbII RAN f. 178 op. 3 - blocker: needs-physical-access (unreachable from the sandbox, in print or not online).
 
 Not a gap in the text, but open: the repository's statistical validation (`docs/_validate.py`) has not run, because `lang/` has no Russian model; a corpus and model would have to be added there.
 
@@ -226,3 +226,48 @@ Made here (24 Nov 2026): `transcription_l21.txt` (the 20 rows of `TRANSCRIPTION.
 - The held-out block is 148 letters on the same leaf as the training lines, and was seen as an image before the key was frozen.
 - The judge was a model session scoring sense by its own lights.
 - The reading, the translation and the historical setting are unchecked.
+
+
+## Later prior art (27 Nov 2026): an earlier independent solution exists
+
+[sourced] Mark Vladimir Prizmic (Anaheim, CA) published "An independent solution of Vice-Chancellor A. I. Ostermann's cipher rescript to I. P. Kalushkin, Russian resident in Persia, 17 April 1737" as a Zenodo working paper on **14 Nov 2026** (v1, CC BY 4.0, https://doi.org/10.5281/zenodo.24234135). Its record says it works from the public web image, identifies a monoalphabetic substitution with a few homophones and a line-end continuation mark, gives the key and reads all 144 cipher words; it discloses AI assistance (Claude) and says the archive's file includes a decipherment the author has not seen.
+
+[derived] That is ten days before this project's reading (key frozen 24 Nov 2026 10:55Z; Sectigo and FreeTSA stamps 24 Nov 11:01:35Z). **This entry is therefore not the first solution.** Our 24 Nov prior-art search covered Cyphersolver, DECODE, the Commons page and web searches but not Zenodo; that was a gap, and the paper was found on 27 Nov by a search for later work. It was not seen or used before or during our reading, so the two solutions are independent of each other.
+
+Credit for the first solution goes to Prizmic; this entry stays as an independent second reading with its frozen files, controls and stamps. The two keys were compared on 27 Nov (below).
+
+The checks were done with AI tools and no person checked each record by hand.
+
+## Key comparison with Prizmic (27 Nov 2026)
+
+[derived] Prizmic's paper (Zenodo 10.5281/zenodo.24234135, v1, 14 Nov 2026) was read on 27 Nov and compared with our frozen KEY.tsv, TRANSCRIPTION.tsv and DECODE.txt (hashes unchanged). His sign labels differ from ours, so the mapping was made by aligning his raw sign-by-sign decode with our 787 transcribed tokens (same sign count on 14 of 20 lines, within one on the rest) [measured].
+
+- [derived] Same system (monoalphabetic substitution, invented signs and digits, word division kept, final ъ). 29 of our 31 letter signs have the same value in both keys. Differences: S28 (2 tokens) ours ѿ "от", his у ("у себя", "управить"); S22 ours ю, his key и/й (his text prints ю in 3 of its 5 places).
+- [derived] He merges look-alike pairs we keep apart (S01/S02, S08/S09, S30/S31, S27/S28), has two м signs where we have one, and treats our S26 as the conjunction и inside a line and as a hyphen-like continuation mark at line ends; he reads our S33 as и in 3 of 5 places. We read S26 and S33 as non-letter marks.
+- [derived] About 20 of 787 sign tokens (2.5%) are read differently, in 16 places; most come from S26/S33. Examples: L01 "иного" (ours) against "и того"; L15 "разведыъа" (ours) against "разведывать" (his is the better sense there). None changes the content of the rescript.
+- [unverified] Neither reading has been checked by a Russian reader or against the archive's decipherment (GAAO f. 394, op. 1 dop., d. 11). Credit for the first solution stays with Prizmic; the comparison corroborates both solutions.
+
+The checks were done with AI tools and no person checked each record by hand.
+
+## Blind human shape check of 28 Nov 2026 (issue #1061, Brice Dudout with Claude)
+
+Source: one of five plates, each showing only the framed sign and reference shapes with no reading or gloss and 3 hidden controls (all controls passed on all five plates). The selection rule and what each answer would change were hashed before the thumbnails were made; the answers are kept unedited with their SHA-256 (the hashes are with the contributor, not in the repo). The plates were made by Claude; the shape answers are by Brice Dudout. This only settles what the sign looks like. It is not a validation of a key, and whether to change a reading is the maintainers' decision, so the reading, key and counts below were NOT changed by this entry.
+
+- Result: the six 'о for е' slips (подтвержд... l.2, спе... l.3, случае l.6, имеешъ l.6 and l.13, перс... l.7) are **е** on the page, not о; all six signs were judged the same way. So these look like transcription errors (the S03/S04 minim count), not encipherer's slips, and the six words would read without any fault (+6 words of about 152 by our count; the issue says about 144).
+- Caution: the Wikimedia Commons image used is only 714 x 1021, so the signs are 10-15 px; no 'blurred' remark was made.
+- Open for the maintainers: whether to re-transcribe S03/S04 on those six signs and re-run the frozen decode (the frozen decode was not re-run). The target has no page yet.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061).** Only the four о-for-е places that the project's own look did not
+contest are taken: случае (l.6), имеешъ (l.6), персицкои (l.7) and имеешъ (l.13) are read with е, as transcription
+errors (S03 written for S04 here, not the clerk's slip). The two places where the check of PR #935 saw a clear
+three-minim sign on the same thumbnail, подтв-о-рждаютца (l.2) and сп-о-рсицкимъ (l.3), stay as doubts and holes.
+Applied by Claude (AI agent) for Daniel Bourdeau:
+- `transcription_corrections_2026-12-01.tsv`: the four signs (line, group, sign, S03 -> S04), a layer over the frozen
+  `TRANSCRIPTION.tsv`, which is not edited; `DECODE.txt` and the judge are frozen and not re-run (with the four signs
+  as S04 the key gives е there, S04 = е in `KEY.tsv`).
+- `reading.md`: the four words without their `(?)` mark and with е; the reading now departs from `DECODE.txt` at those
+  four letters only, as its header says.
+- Recount with `research/reading_audit/v10_relabel.measure_text` on `reading.md`: **144 of 152 words (0.947)**, before
+  140 of 152 (0.921); holes now 5 one-letter slip words (подтворждаютца, порсицкимъ, которыхъъ, сосланось,
+  констянтинополя) and 3 words with a supplied letter. Still under the 95% bar: **read in part**, no class change.
+  The strict judge by letters would be 764/770 if re-scored with the four signs; it is not re-run.

@@ -1,0 +1,22 @@
+# UNITÉ 99v.13
+
+## Record chains_all.json : 99v.13
+- style: "large slanted glyphs: looped hook with a crossbar (several variants), 9-hook (= ya'), H (= sin), H with a tail, 8-shaped box, triple-tooth sin-shape, long slash, a circle on a long stroke; divider = dotted alif stroke; no red gloss"
+- red_gloss: false
+- technique_note: "99v l.11-12 (introduction): وكتبت له ايضا مع ذلك بيتا من ابيات كنت نظمتها / باسكندرية ('and I also wrote to him with it a line from verses I had composed in Alexandria'). 100r l.3: فحله مع نقص وقلة حروفه وهذا من العجب العجاب وهو ('he solved it despite a deficiency and the fewness of its letters, and this is a great wonder, and it is'); the نقص may be the letter missing from the line of signs (see fit_check)."
+- notes: "The plaintext is one hemistich (the introduction says 'a line', بيتا). 99v l.13 is not recognised as cipher by the segmenter. Stain at the top of 100r touches l.1 left (the last sign and divider), legible."
+- fit_check: "signs < letters by one in the line (25 vs 26), fits exactly with the sign written under the divider (26 = 26); 5 groups = 5 words, 3,10(+1),3,5,4: only بالاسكندرية (11 letters) is short, by the one sign that stands under the divider at its start (an insertion mark for a forgotten letter, probably its ba'). The compiler's 'مع نقص' may refer to this."
+- answered: "yes"
+- plaintext.text: "ليس بالاسكندرية غير اسماك طرية"
+
+## Ligne keys_eye/REPORT.md
+| 99v.13 | 26 | 26 | 26 | 13 | 6 | 100.0% / 100.0% (20 occ.) | n/a | consistent: 26 signs when the sublinear insertion is counted. |
+
+## keys_eye/99v.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 26
+- letters: 26
+- measures: {"signs_total": 26, "letters_total": 26, "aligned_pairs": 26, "shapes": 13, "singleton_shapes": 6, "repeated_occurrences": 20, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 26 signs when the sublinear insertion is counted."
+- notes: "The square bracket with interior dot lies directly below the separator between ليس and the following word, ahead of the small crossed alif sign. Assign it bāʾ from position; it is a singleton. The first sīn and the second sīn agree as H."
+- fit_against_record_wording: "11+1 (sublinear), 10, 4 signs. The sublinear sign supplies the initial bāʾ of بالاسكندرية."

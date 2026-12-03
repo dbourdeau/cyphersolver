@@ -17,7 +17,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment, clear copy or edition found (vetting 3 Nov 2026, web search 5 Nov 2026, archive.org full-text search 24 Nov 2026); ANOM COL F3 16 copy and the LAC C11A transcript reels not opened.",
+    "source": "No decipherment, clear copy or edition found (vetting 3 Nov 2026, web search 5 Nov 2026, archive.org full-text search 24 Nov 2026); ANOM COL F3 16 copy and the LAC C11A transcript reels not opened. Correction, 1 Dec 2026: F3 16 f.115, seen on the ANOM IREL images on 23 Nov 2026 (targets/vaudreuil1760b), is a different letter, of 29 Aug 1760, not a copy of this one.",
     "partial": false
    },
    "length": {
@@ -580,8 +580,14 @@
   {
    "date": "2026-11-24",
    "kind": "literature search",
-   "what": "Print step: archive.org full-text search (fts) for phrases and dates of the four letters. Parkman, Montcalm and Wolfe (1884) vol. 2 ch. 23 cites 'Vaudreuil au Ministre, 8 Avril, 1759' (census of a little over 13,000 men; a translated passage matching cat. 1388 f.62r-62v, 'If the English attack Quebec ...') and '10 Avril, 1759' (matching cat. 1389 f.69r); his other quotation of 8 Apr ('infamous conduct ... his recall') is not in cat. 1388 and must be from another letter. Nothing found for 16 Apr 1759 or 13 Aug 1760, nor for the French phrases. Casgrain's Lévis collection, the RAPQ and ANOM F3 16 not read (no full text reached); Canadiana phrase search: no results.",
+   "what": "Print step: archive.org full-text search (fts) for phrases and dates of the four letters. Parkman, Montcalm and Wolfe (1884) vol. 2 ch. 23 cites 'Vaudreuil au Ministre, 8 Avril, 1759' (census of a little over 13,000 men; a translated passage matching cat. 1388 f.62r-62v, 'If the English attack Quebec ...') and '10 Avril, 1759' (matching cat. 1389 f.69r); his other quotation of 8 Apr ('infamous conduct ... his recall') is not in cat. 1388 and must be from another letter. Nothing found for 16 Apr 1759 or 13 Aug 1760, nor for the French phrases. Casgrain's Lévis collection, the RAPQ and ANOM F3 16 not read (no full text reached); Canadiana phrase search: no results. Correction, 1 Dec 2026: ANOM F3 16 f.115 was later seen (23 Nov 2026, targets/vaudreuil1760b) and is a different letter of 29 Aug 1760.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1031), applied by Claude (AI agent) for him: Chen-Yu Chu's twelve gutter supplements for cat. 1391 adopted as a bracketed supplement layer (supplements_1391_chu_2026-12-01.json; transcription and restored.json unchanged), each supplied part bracketed in reading.md and counted as a hole (ten of the words had stood unmarked); f.150v.23 642 473 55 read 'de [?la] Colonie' as a marked conjecture (473 for 673), gaps.json f150v.23 2-3 -> 3. Recount with v10_relabel.measure_text on the body: 1,374 of 1,483 (0.927), was 1,383 (0.933); tools/stats.py 2,352 groups giving sense, 25 legible unread. Class read in part unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -600,7 +606,7 @@
   ],
   "fraction_read": 0.983,
   "fraction_read_method": "measured",
-  "fraction_read_source": "cipher groups over the four letters: cat. 1391 2326 of 2424 (tools/stats.py, gutter-restored groups not counted), cat. 1388 3610 of 3633, cat. 1389 1211 of 1221, cat. 1390 352 of 354 (reading_notes.md of each); 7499 of 7632. The class follows the word measure per letter (outcome.texts read_share).",
+  "fraction_read_source": "cipher groups over the four letters: cat. 1391 2327 of 2424 (2326 before 1 Dec 2026) (tools/stats.py, gutter-restored groups not counted), cat. 1388 3610 of 3633, cat. 1389 1211 of 1221, cat. 1390 352 of 354 (reading_notes.md of each); 7500 of 7632. The class follows the word measure per letter (outcome.texts read_share).",
   "codes_open": {
    "open": 21,
    "total": 21,
@@ -614,10 +620,10 @@
    {
     "item": "47 groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost)",
     "blocker": "illegible",
-    "detail": "microfilm image; a clear copy would restore them"
+    "detail": "microfilm image; a clear copy would restore them; 12 carry a bracketed supplement (Chen-Yu Chu, issue #1031, adopted 1 Dec 2026), still counted as holes"
    },
    {
-    "item": "26 legible groups in 9 places (gaps.json): f.147v.4/9/24-25, 148r.13-14, 148v.17, 149v.17-18, 150v.24, 151v.6, 151v.19-20",
+    "item": "25 legible groups in 9 places (gaps.json): f.147v.4/9/24-25, 148r.13-14, 148v.17, 149v.17-18, 150v.23 (473, read as a marked conjecture), 151v.6, 151v.19-20",
     "blocker": "open-codes",
     "detail": "cells confirmed on the alphabetical sheet where checked; the words are not identified; scattered, none leaves a sentence unreadable"
    },
@@ -649,8 +655,8 @@
     "state": "read in part",
     "summary": "Vaudreuil reports to the minister on the eve of the capitulation: three ships and troops bound for Restigouche under d'Angeac, the frigate Machault (La Giraudais) to run the British blockade, the lake Champlain and Ontario flotillas lost, no powder or food, Amherst, Murray and the British fleet converging on Montréal, Murray's circular letter against the paper money, and a request that the King be told the colony will fall only at the last extremity.",
     "language": "fr",
-    "read_share": 0.933,
-    "note": "read_share is the README word measure on the reading body (ff.147r-152r): 1383 words, 100 holes (supplied, restored and unread), 0.933 (14 Nov 2026). The former 0.96 was the share of groups (2326 of 2424, tools/stats.py), which stays in fraction_read. research/reading_audit/v10_relabel.measure on the whole file, preamble included, gives 0.936 (Brice Dudout, PR #565: 0.937 before the f.152r emendation was marked).",
+    "read_share": 0.927,
+    "note": "read_share is the README word measure on the reading body (ff.147r-152r): 1,374 words read, 109 holes (supplied, restored and unread), 0.927 (1 Dec 2026, after the twelve gutter supplements of Chen-Yu Chu were marked as bracketed holes and f.150v.23 read 'de [?la] Colonie' as a conjecture; 14 Nov 2026: 1,383 and 100, 0.933). The former 0.96 was the share of groups (tools/stats.py), which stays in fraction_read.",
     "translation": "reading_en.md",
     "reading": "reading.md",
     "reading_review": {
@@ -750,6 +756,13 @@
     "note": "separate readings of the three April 1759 letters from the images (transcription, decryption, French reading, English translation: cat1388/dudout/, cat1389/dudout/, cat1390/dudout/), with his own transcription of the 1757 table validated on a held-out glossed letter (0.972 vs 0.185); PR #268",
     "date": "2026-11-04",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/268"
+   },
+   {
+    "who": "chu",
+    "role": "solution",
+    "date": "2026-11-28",
+    "note": "twelve numeric supplements for gutter losses of cat. 1391 and the conjectural emendation 473 -> 673 at f.150v.23, from parallels in cat. 1388, 1391 and the glossed letters of 28 June and 29 Aug 1760, with AI agents (Codex); adopted 1 Dec 2026 as bracketed supplements (holes in the strict count)",
+    "source": "issue #1031 (dbourdeau/cyphersolver)"
    }
   ]
  }

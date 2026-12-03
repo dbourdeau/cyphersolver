@@ -1,0 +1,153 @@
+{
+ "schema_version": 1,
+ "target": "salvius1635",
+ "title": "Johan Adler Salvius to Axel Oxenstierna, Stockholm, 1/11 February 1635 (Riksarkivet, Oxenstiernska samlingen E 708 B, DECODE R4341)",
+ "documents": [
+  {
+   "id": "R4341",
+   "read": "not read",
+   "shelfmark": "Riksarkivet, Oxenstiernska samlingen E 708 B, DECODE R4341 (Oxenstiernska_samlingen_E_708-4)",
+   "date": "1/11 February 1635",
+   "year": 1635,
+   "country": "Sweden",
+   "route": "Johan Adler Salvius (Stockholm, signed JAS monogram) -> Axel Oxenstierna",
+   "language": "Swedish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear glosses on page 1 (DECODE image 2) transcribed in glosses_r4341.tsv (31 distinct codes); 4327 glossed 'Stockholm' in the dateline on page 2 (image 1).",
+    "partial": true
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "human (project)",
+    "source": "glosses_r4341.tsv (glossed passage of page 1 only, Prabal Gupta, 25 Nov 2026)",
+    "image_quality": "good",
+    "notes": "33 code occurrences (31 distinct) of the glossed passage; the full clear text and the other code groups of pages 1 and 2 are not transcribed. Page order checked 3 Dec 2026: DECODE image 2 is page 1, image 1 is page 2."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Clear Swedish with 3- and 4-digit nomenclator codes (glossed values from 233 to 5178, in German alphabetical order: 2653 Hoffnung/hoppning, 2904 Konigin/Drottning, 3140 Macht), letter-number codes (p. 39, L. 11., Z. 48.) and superscript endings (5178^t); a different code from the 1633 one of R4338-R4340 (targets/oxenstierna1633).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "superscript grammatical ending on a code number (5178^t)"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "sibling_key": "none",
+  "notes": "Split from oxenstierna1633 on 3 Dec 2026 (one key per target). Whether a two-digit letter alphabet is used, as in 1633, is not known: none was seen in the glossed passage."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "AOSB Series II, Vol. 14: Brev fran Johan Adler Salvius (ed. Per-Gunnar Ottosson and Helmut Backhaus, Stockholm, 2012) prints or summarises Salvius letters to Oxenstierna 1613-1646; not consulted. Contemporary interlinear glosses on the letter.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+  "models": [
+   "claude-opus-5",
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-09-21",
+  "last_date": "2026-12-03"
+ },
+ "solution": [
+  {
+   "date": "2026-09-21",
+   "kind": "access",
+   "what": "Fetched with the 14 DECODE records of catalogue 207 (R4338-R4341, Oxenstiernska samlingen E 708); surveyed only (step recorded in targets/oxenstierna1633/profile.json).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "transcription",
+   "what": "Prabal Gupta (issue #922): glossed passage of R4341 transcribed (glosses_r4341.tsv, 33 occurrences, 31 distinct codes) and compared with the 1633 key of R4338-R4340 (oxenstierna1633/check.md section 4): 0 shared code numbers, 6 words with different codes, 1635 codes up to 5178 against a 1633 ceiling near 3841. A separate 1635 nomenclator.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Split from oxenstierna1633 into this folder. Both DECODE images viewed: image 2 (I26015) is page 1 (salutation, the glossed passage), image 1 (I26014) is page 2 (closing, '4327 [gloss: Stockholm] den 1/11 febr. A.o 1635', JAS monogram). Groups not in glosses_r4341.tsv noted in NOTES: 4327 Stockholm; Z. 48. (gloss read 'krig') and 4025. (gloss read 'Reo'?) on page 1, and a gloss over 633. p. 39. 3342. (read 'allerwart grannar', doubtful). No transcription or decode yet.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Only the 31 glossed code values are known; no transcription of the whole letter, no decode, no key work beyond the glosses.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "class": "not read",
+  "key": "partial",
+  "fraction_read": "unknown",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Contemporary interlinear glosses on DECODE R4341"
+   },
+   {
+    "who": "prabal",
+    "role": "transcription",
+    "note": "Issue #922: transcription of the glossed passage of R4341 (glosses_r4341.tsv) and the proof that its 1635 nomenclator differs from the 1633 code",
+    "date": "2026-11-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/922"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "PR #569: Riksarkivet E 708 catalogue records (E 708 B, Salvius, 1635-1646)",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/569"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "R4341 pages 1 and 2, full transcription",
+    "blocker": "not-attempted",
+    "detail": "the DECODE images are good enough"
+   },
+   {
+    "item": "the 1635 nomenclator beyond the 31 glossed codes",
+    "blocker": "no-key-material",
+    "detail": "no 1635 Salvius key found among the Chifferklaver records fetched (R4259-R4329); AOSB II:14 not consulted"
+   }
+  ],
+  "notes": "Split on 3 Dec 2026 from oxenstierna1633 (R4338-R4340, 1633 code). In progress: not transcribed in full, not decoded."
+ }
+}

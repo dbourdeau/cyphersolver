@@ -164,6 +164,8 @@ img{max-width:100%}
 .hero-cta .btn{padding:.7rem 1.15rem;font-size:var(--fs-ui)}
 .hero-cta .btn.alt{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}
 .hero-cta .btn.alt:hover{background:var(--amber-bg);color:var(--head)}
+.hero-cta .icelink{font-family:var(--ui);font-size:var(--fs-ui);color:var(--ink2);border:0;border-bottom:1px solid var(--rule);padding:.15rem 0;margin-left:.35rem}
+.hero-cta .icelink:hover{color:var(--gold2);border-bottom-color:var(--gold)}
 .hero-cta .randbtn{background:transparent;border-color:transparent;color:var(--muted);padding:.7rem .4rem;font-size:var(--fs-ui)}
 .hero-cta .randbtn:hover{color:var(--gold2);transform:none;box-shadow:none}
 @media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:1.4rem}.hero:has(.wordmark) .cipherstrip{display:none}}
@@ -218,6 +220,11 @@ hr{border:0;border-top:1px solid var(--rule);margin:2.4rem 0}
 .glance dt{font:600 var(--fs-sm)/1.9 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .glance dd{margin:0;line-height:1.5}
 @media (max-width:640px){.glance dl{grid-template-columns:1fr;gap:0}.glance dt{margin-top:.75rem;line-height:1.4}.glance dt:first-child{margin-top:0}}
+/* Section facts on a generated page (LJS 51 ciphers): the same labelled rows as the glance box, without the box */
+dl.facts{display:grid;grid-template-columns:10rem 1fr;gap:.65rem 1.2rem;margin:1.2rem 0}
+dl.facts dt{font:600 var(--fs-sm)/1.9 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+dl.facts dd{margin:0;line-height:1.5;overflow-wrap:anywhere}
+@media (max-width:640px){dl.facts{grid-template-columns:1fr;gap:0}dl.facts dt{margin-top:.75rem;line-height:1.4}dl.facts dt:first-child{margin-top:0}}
 blockquote{margin:1.2rem 0;padding:1rem 1.3rem;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 var(--radius) var(--radius) 0;line-height:1.7}
 blockquote.big{font-family:var(--display);font-size:var(--fs-2xl);font-weight:400;line-height:1.5;font-variation-settings:"opsz" 40}
 blockquote .c{color:var(--red);font-weight:600;background:var(--red-bg);padding:0 .25em;border-radius:4px}
@@ -563,6 +570,7 @@ ul.findings b{color:var(--head)}
 
 /* ---------------------------------------------------------------- write-ups menu (compact) and index page */
 .nav .panel.wp{width:min(640px,calc(100vw - 2rem));grid-template-columns:1.35fr 1fr}
+.nav .panel.wp .wp-companion{grid-column:1/-1}
 .nav .panel .foot{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:.7rem;margin-top:.1rem;display:flex;justify-content:space-between;gap:.6rem 1.2rem;flex-wrap:wrap;font-size:var(--fs-ui)}
 .nav .panel .foot a{border:0;color:var(--gold2)}
 .nav .panel.ex{width:min(640px,calc(100vw - 2rem));grid-template-columns:1fr 1fr;gap:.9rem 1.2rem}
@@ -1482,6 +1490,7 @@ html.fs-lock{overflow:hidden}
 .sm-only{display:none}
 .sb-big i.lg-only{font-style:normal}
 .tlwrap[data-src]{min-height:4rem}
+.tl-expand{display:none}
 .tl-mini{display:none;gap:.35rem;margin:.5rem 0 0}
 .tl-mini a{flex:1;min-width:0;display:flex;flex-direction:column;border:0;text-decoration:none;text-align:center;font:500 var(--fs-xs)/1.2 var(--ui);color:var(--muted)}
 .tl-mini .tmb{flex:1;display:flex;flex-direction:column;justify-content:flex-end}
@@ -1540,6 +1549,9 @@ html.fs-lock{overflow:hidden}
   .sb-big details{margin-top:0}
   .sb-methods{margin:.2rem 0 .4rem}
   .tlwrap[data-src]{display:none}
+  .tl-expand.jsonly{display:inline-block}
+  .tlwrap[data-src].full-timeline{display:block;overflow-x:auto}
+  .tlwrap.full-timeline .tl{min-width:800px}
   .tl-mini{display:flex}
   .sb-foot{font-size:var(--fs-xs)}
   /* latest findings: the head line and two lines of the story */

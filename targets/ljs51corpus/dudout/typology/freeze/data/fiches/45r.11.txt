@@ -1,0 +1,22 @@
+# UNITÉ 45r.11
+
+## Record chains_all.json : 45r.11
+- style: "cursive hooked signs: ha-hooks of several kinds, triangle (inverted), open c/kaf-angle, T-bar, curled sin, 5-loop, S-curl, la-like angle, double triangle, m with a bar over it (one sign), long dash, waw-tail; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 45r l.10: وكتبت له بسط الله ظلاله من قصيدة امتدحته بها ('I wrote to him ... from a qasida in which I praised him'); after it 45v l.5: فحله وهو"
+- notes: "The 'm with a bar' sign is one sign (the segmenter boxes the bar separately: 45r l.12-13, 45v l.1, l.4). Page-pass draft 'يا ابن عمي' is يا ابن يحيى on the master. After the plaintext, 45v l.10-12: وكتبت له بعد ان طلبت لاباشر وزارة الشام فابيت / الان بطل المكوس واستعفيت ودخلت على احسانه / الى ان سد الامر بين يدي المواقف الشريفة خلد الله سلطانها (intro to the next chain; reading medium)."
+- fit_check: "fits: 82 signs by eye vs 81 letters; 18 groups = 18 words, every group equal to its word length (4,5,2,3,4,4,3,_,6,6 / 4,5,5,6,7,4,3,5) except the 8th: 6 signs where the master reads الاولى (5): the enciphered text has الاوايل ('you surpassed the ancients'), which gives 82 = 82."
+- answered: "yes"
+- plaintext.text: "شكري لفضلك يا ابن يحيى خالد فقت الاولى ومدايح / المداح / ولقد تساوى ظاهرا وسريرة متسربلا بردي تقى / وصلاح"
+
+## Ligne keys_eye/REPORT.md
+| 45r.11 | 82 | 82 | 82 | 21 | 6 | 98.7% / 98.7% (76 occ.) | n/a | consistent; الاولى as on the master (record's الاوايل not enciphered; 82 = 82 with الاولى); one break (٣-loop writes ح x4 and ض once); و two shapes |
+
+## keys_eye/45r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 82
+- measures: {"signs_total": 82, "letters_total": 82, "words": 18, "groups": 18, "aligned_pairs": 82, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S1", "S10", "S11", "S18", "S20", "S21"], "repeated_occurrences": 76, "consistency_letter": 0.987, "consistency_skeleton": 0.987, "letters_with_two_or_more_shapes": {"و": ["S15", "S20"]}}
+- verdict: "consistent: 82 signs = 82 letters, 18 groups = 18 words with الاولى as the master and the clear text read (the record's الاوايل is not enciphered: its group is ا ل ا و ل ى, 6 signs); 98.7% / 98.7% over 76 repeated occurrences; one break: the ٣-loop writes ح x4 and the ض of لفضلك; و has a second shape in وصلاح"
+- notes: ["Rows 11-13 of image 0084_0094 (11 + 11 + 12) and rows 1-5 of 0084_0095 (13 + 10 + 11 + 9 + 5) = 82, as the record.", "The record made the totals fit by reading الاوايل (6 letters for the 6-sign group) against the master's الاولى; but the master's text has 82 letters with الاولى too (the record's 81 is a miscount), and the group's 5th sign is the ل-sign (as in لفضلك, خالد), not ا + ي. So the cipher has الاولى.", "يحيى is enciphered with four signs ي ح ي ى (ዖ ٣-loop ዖ ዖ), as the clear text (written حيى with dots).", "The ب of متسربلا is the hooked L-angle (z3L.png), as in ابن and بردي, and its س the notched ٥ as in تساوى and وسريرة: the word is consistent."]
+- fit_against_record_wording: {"signs_total": 82, "letters_total": 83, "words": 18, "groups": 18, "aligned_pairs": 82, "surplus_signs": 0, "dropped_letters": 1, "shapes": 21, "singleton_shapes": 6, "singletons": ["S1", "S10", "S11", "S18", "S20", "S21"], "repeated_occurrences": 76, "consistency_letter": 0.974, "consistency_skeleton": 0.974, "letters_with_two_or_more_shapes": {"و": ["S15", "S20"]}}
