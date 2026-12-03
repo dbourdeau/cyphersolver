@@ -60,7 +60,7 @@
     <dt>Place</dt><dd>Wolfenbüttel, Germany (repository)</dd>
     <dt>Language</dt><dd>Italian and Latin (clear context)</dd>
     <dt>Held at</dt><dd>Herzog August Bibliothek, Cod. Guelf. 63 Aug. 8°, f. 32r, scan 00075 · One run of cipher signs after the abbreviated title in the first line of the recto. The remaining lines are clear Latin and the reverse is blank.</dd>
-    <dt>Images</dt><dd><a href="https://diglib.hab.de/mss/63-aug-8f/00075.jpg" rel="noopener">HAB cipher scan</a> · <a href="https://diglib.hab.de/?catalog=Heinemann&db=mss&id=63-aug-8f&list=ms&mode=print" rel="noopener">HAB holding catalogue</a></dd>
+    <dt>Images</dt><dd><a href="https://diglib.hab.de/mss/63-aug-8f/00075.jpg" rel="noopener">HAB cipher scan</a> · <a href="https://diglib.hab.de/?catalog=Heinemann&db=mss&id=63-aug-8f&list=ms&mode=print" rel="noopener">HAB holding catalogue</a> · <a href="https://diglib.hab.de/mss/63-aug-8f/00158.jpg" rel="noopener">HAB scan 00158: period table a-t, not the key of f. 32r (Brice Dudout's test)</a></dd>
   </dl>
 </section>
 
@@ -84,9 +84,10 @@ THE CIPHER
   Images/records:
     - HAB cipher scan: https://diglib.hab.de/mss/63-aug-8f/00075.jpg
     - HAB holding catalogue: https://diglib.hab.de/?catalog=Heinemann&amp;db=mss&amp;id=63-aug-8f&amp;list=ms&amp;mode=print
+    - HAB scan 00158: period table a-t, not the key of f. 32r (Brice Dudout's test): https://diglib.hab.de/mss/63-aug-8f/00158.jpg
 
 WHAT IS KNOWN
-  Status: The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading.
+  Status: The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00158 has a period table a-t; tested on the f. 32r name by form coverage, 4 of 16 = 0.25 against his bar of 0.80, so it is not the key of the name. The entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).
   Outcome so far: not yet attempted by the project
   Check first: Transcribe the sign run after the abbreviated title. Look for a parallel witness of Scalglion’s tract and check any proposed name against the geographic reference.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
@@ -156,7 +157,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading.</p>
+<p><b>Status and prior art.</b> The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00158 has a period table a-t; tested on the f. 32r name by form coverage, 4 of 16 = 0.25 against his bar of 0.80, so it is not the key of the name. The entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Transcribe the sign run after the abbreviated title. Look for a parallel witness of Scalglion’s tract and check any proposed name against the geographic reference.</p>
 
@@ -182,7 +183,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=e5055cdc"></script>
+<script src="catalogue-data.js?v=d0bdf967"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>

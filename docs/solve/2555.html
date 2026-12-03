@@ -92,15 +92,16 @@ WHAT IS KNOWN
   Prior-art check: open as far as checked (13 Nov 2026): DECODE live search 'Capponi' 0 records; Tomokiyo italian.htm nothing; Vito 2025 deciphers no letter; Pontieri prints only the glossed docs.
   Check first: Transcribe doc. 10 at 1272 px; test the doc 6/13 gloss key and Vito's Capponi key; check the Dieci di Balia Responsive 37 (Capponi's parallel public letters) for overlap.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/florence1429/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/florence1429/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/florence1429/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -140,7 +141,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/florence1429/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2555&amp;target=catalogue+2555
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,7 +162,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> Bare on the images viewed 13 Nov 2026 (no interlinear, marginal or foot decipherment). Filza XLIII holds the Capponi camp letters of 1486: docs 6 and 13 are glossed between the lines and were printed from their glosses by Pontieri; doc 4 carries a partial gloss and is not included. Date: date read on the leaf by trackB sweep5 (11 Nov 2026). Hold before promotion to catalogue.json (R4 check, 12 Nov 2026): the notes of the printed Lettere di Lorenzo VII-IX (ed. Fubini, Rubinstein, Mallett, Butters), which cite incoming MAP letters, were not reachable, so the edition and prior-art claim is not complete until they are checked.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (13 Nov 2026): DECODE live search 'Capponi' 0 records; Tomokiyo italian.htm nothing; Vito 2025 deciphers no letter; Pontieri prints only the glossed docs..</p>
 <p><b>Check first.</b> Transcribe doc. 10 at 1272 px; test the doc 6/13 gloss key and Vito's Capponi key; check the Dieci di Balia Responsive 37 (Capponi's parallel public letters) for overlap.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/florence1429/NOTES.md" rel="noopener">targets/florence1429/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/florence1429" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -184,7 +185,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=e5055cdc"></script>
+<script src="catalogue-data.js?v=d0bdf967"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>

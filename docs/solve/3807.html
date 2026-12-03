@@ -60,7 +60,7 @@
     <dt>Place</dt><dd>Wolfenbüttel, Germany (repository)</dd>
     <dt>Language</dt><dd>German and Latin (clear context)</dd>
     <dt>Held at</dt><dd>Herzog August Bibliothek, Cod. Guelf. 123 Blank., f. 59v, scan 00120 · One densely written page with repeated cipher groups and clear prose. Butzmann also reports some cipher earlier in the volume, which needs separate inspection.</dd>
-    <dt>Images</dt><dd><a href="https://diglib.hab.de/mss/123-blank/00120.jpg" rel="noopener">HAB cipher scan</a> · <a href="https://diglib.hab.de/mss/123-blank/00119.jpg" rel="noopener">HAB recipe index scan</a> · <a href="https://diglib.hab.de/?catalog=Butzmann&db=mss&id=123-blank&list=ms&mode=print" rel="noopener">HAB holding catalogue</a></dd>
+    <dt>Images</dt><dd><a href="https://diglib.hab.de/mss/123-blank/00120.jpg" rel="noopener">HAB cipher scan</a> · <a href="https://diglib.hab.de/mss/123-blank/00119.jpg" rel="noopener">HAB recipe index scan</a> · <a href="https://diglib.hab.de/?catalog=Butzmann&db=mss&id=123-blank&list=ms&mode=print" rel="noopener">HAB holding catalogue</a> · <a href="https://diglib.hab.de/mss/123-blank/00096.jpg" rel="noopener">HAB scan 00096 (f. ~47v): reciprocal period table, not the key of f. 59v (Brice Dudout's test)</a> · <a href="https://diglib.hab.de/mss/123-blank/00098.jpg" rel="noopener">HAB scans 00098-00100: more of the f. 59v cipher (Brice Dudout's report); 00098</a> · <a href="https://diglib.hab.de/mss/123-blank/00100.jpg" rel="noopener">HAB scan 00100</a></dd>
   </dl>
 </section>
 
@@ -85,9 +85,12 @@ THE CIPHER
     - HAB cipher scan: https://diglib.hab.de/mss/123-blank/00120.jpg
     - HAB recipe index scan: https://diglib.hab.de/mss/123-blank/00119.jpg
     - HAB holding catalogue: https://diglib.hab.de/?catalog=Butzmann&amp;db=mss&amp;id=123-blank&amp;list=ms&amp;mode=print
+    - HAB scan 00096 (f. ~47v): reciprocal period table, not the key of f. 59v (Brice Dudout's test): https://diglib.hab.de/mss/123-blank/00096.jpg
+    - HAB scans 00098-00100: more of the f. 59v cipher (Brice Dudout's report); 00098: https://diglib.hab.de/mss/123-blank/00098.jpg
+    - HAB scan 00100: https://diglib.hab.de/mss/123-blank/00100.jpg
 
 WHAT IS KNOWN
-  Status: The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located.
+  Status: The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00096 (f. ~47v) carries a reciprocal period table (a-h, b-p, c-q, d-t, e-i, f-s, g-y, l-r, m-n, o-u), which he tested once against his frozen 59v reading: 0.096 against 0.367 for the best random table, so it is not the key of 59v and the volume has at least two systems; scans 00098-00100 carry much more of the 59v cipher (his post hoc, non-blind look: 49 groups, among them sal armoniacum, oleum vitrioli, lac virginis, sanguis draconis). No reading claimed; the entry stays open. PR #1027 (his target hab123blank) stays closed until he pushes its open points (decision by Daniel Bourdeau, 3 Dec 2026).
   Outcome so far: not yet attempted by the project
   Check first: Transcribe the cipher and clear words on scan 00120 as distinct layers. Compare repeated groups and the terms in the preceding recipe index.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
@@ -157,7 +160,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located.</p>
+<p><b>Status and prior art.</b> The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00096 (f. ~47v) carries a reciprocal period table (a-h, b-p, c-q, d-t, e-i, f-s, g-y, l-r, m-n, o-u), which he tested once against his frozen 59v reading: 0.096 against 0.367 for the best random table, so it is not the key of 59v and the volume has at least two systems; scans 00098-00100 carry much more of the 59v cipher (his post hoc, non-blind look: 49 groups, among them sal armoniacum, oleum vitrioli, lac virginis, sanguis draconis). No reading claimed; the entry stays open. PR #1027 (his target hab123blank) stays closed until he pushes its open points (decision by Daniel Bourdeau, 3 Dec 2026).</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Transcribe the cipher and clear words on scan 00120 as distinct layers. Compare repeated groups and the terms in the preceding recipe index.</p>
 
@@ -183,7 +186,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=e5055cdc"></script>
+<script src="catalogue-data.js?v=d0bdf967"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>
