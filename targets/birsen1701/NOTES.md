@@ -61,6 +61,65 @@ Brice Dudout with Claude (Opus 5.5 agents), 1 Dec 2026. Status: **read in part**
   as written (slips for 287 "biß" and 799 "theil" kept); both "9" signs of 254R-L16/L17 = barred ♀ = Y (keinerley, Parthey sure);
   630/600 not decided ("cannot tell", remark: badly framed) — no second plate on the same target. No count was changed (one measure only).
 
+## Count of image 259 (our count)
+Image 259 (L01-L28: § 7 and the beginning of § 8) is the only counted portion: chosen in the pre-registration before the key
+corrections, but its raw decoding had been seen, so it is not blind. 176 words, about 1,250 letters of clear text. Word by word
+in texts/a2_reading.md. Two counts, both by Claude agents:
+
+| count | sure | probable | restored | unresolved | sure share | read by sense |
+|---|---|---|---|---|---|---|
+| reader (with the 3 image re-readings of 259) | 160 | 11 | 4 | 1 | 0.909 | 175/176 = 0.994 |
+| independent reviewer, from the raw decoding, values decided with A2 context excluded | 149 | 22 | 3 | 2 | 0.847 | 174/176 = 0.989 |
+| the same, the strict rule applied to the 21 cipher signs too | 109 | 62 | 3 | 2 | 0.619 | 0.989 |
+
+- Reader: probable (11) nichts, erkennen, anzuwenden, aller, überlassen, gemachet, disseits, Abreise, haben (152), dar immer,
+  nachgelebet; restored (4) [Est]land, [glück]licher, [als], [in]; unresolved (1) ‹Armistitium› (248: no sense here);
+  Careelen* counted sure. Sensitivity (not a new count): Hauptkriegsrecht and Careelen as probable → 158/176 = 0.898.
+- Independent reviewer, differences from the reader (12 words): nichts (2) unresolved (607 "nichts?" doubtful in the key,
+  against the sense); Crohn (31), habenden (60), haben (124), abzuhalten (127), zuzulassen (135) probable (357, 486, 487, 555
+  decided with A2 context); ihre (63), Operationes (123) probable (groups `*` or `?` at the freeze); Republic (68), Feldzugs (150),
+  vertrauliche (174) probable (image re-readings of 259 made after the print was seen, not applied by decode.py); Hauptkriegsrecht
+  (145) probable ("Kriegsrath" expected); [Est]land (52) probable instead of restored (the raw decoding already gives e-st-land).
+- The profile carries the independent count (0.847), with the reader's 0.909 beside it (Daniel's decision, 1 Dec 2026). Neither
+  reaches 95 % of sure words: read in part either way. Kurrent key values of status probable are admitted as sure in both counts
+  (excluding them too: 27/176 sure). Images 254R-256 and 260 are not counted (key partly fitted on them).
+
+## Remaining gaps
+- Codes 470 ("geheim"; "vorigen" expected), 300 ("berichte?"; "aufbrechen" expected), 534, 883 - blocker: open-codes; Kurrent
+  words of key S not read with certainty; they need a reader of Kurrent (324 of the 989 code values are Kurrent readings marked
+  probable).
+- 256-L20 "6?0" in § 6 (630 "oder" or 600 "meldung") - blocker: illegible; re-read 630 only after the print was seen; on the blind
+  plate the thumbnail was badly framed and the answer was "cannot tell"; the rule allows no second plate on the same target.
+- Date in § 10 - blocker: needs-physical-access; the copy reads "den sechsten Martii st. n. 1701" (code 213, its digit
+  confirmed on the blind plate), the print 9 March n.s.; the gap is in the copy, not in our reading; only the German original or another
+  copy (Dresden, Moscow) can show whether the Copenhagen copyist or the print is wrong. "9 read as 6 in the draft" is a hypothesis only.
+- Omitted clause in § 9 - blocker: needs-physical-access; the print adds that the King's electoral and hereditary lands in
+  Germany would then be included, the copy goes on with no gap visible on the image (260G-L19/20); explained as an eye-skip of the
+  copyist, which is only plausible; another copy of the German text would settle it.
+- Sign ♀ and "9" and the mediator 158* in the frozen transcription - blocker: open-codes; at 255D-L06 (twice), 255D-L16,
+  254R-L16/L17 and 260G-L21; settled on the blind plate (♀ with one bar = Y, two bars = Z; 153 = Brandenburg), but the frozen transcription does
+  not carry them, so decode.py still prints `♀=z?`, `9=C` and `158=[Chur-]Cöllnisch*`; they are applied in the reading only, like
+  every image re-reading.
+- Images 254R-256 and 260 (§§ 1-6, 8-10) - blocker: no-key-material; read by sense, not counted: 12 key values (357, 407, 486,
+  487, 540, 555, 562, 705, 737, 866, 884, 883 doubtful) and the sign values were decided with the help of these pages, and no text
+  outside A2 in key S is known to us to test them independently; only image 259 was held out.
+- A German print of the treaty - blocker: needs-physical-access; not found in the open-access collections (Lünig, Lamberty,
+  Dumont, Theatrum Europaeum, Google Books); the Dresden archive and Danish and Russian collections in German (Bantyš-Kamenskij)
+  not seen. "New" holds only for the sources we could search and for this catalogue.
+
+## Escalation
+- [x] siblings: unit 260610 worked through (with the biermann1675 keyhunt): 254-256 and 259-260 are one text in 10 sections;
+  254 left page = a copy of the name list 251-253; 257 = a Danish page in clear; 258 = another key; key S = images 230-232.
+- [x] clear-pages: image 257 (Danish clear) is not a decipherment of A2; no contemporary decipherment of A2 found in the unit.
+- [x] known-keys: five candidate keys of the volume tried under a pre-registered rule, all failed at the coverage step
+  (Kapt. A. Tuxen's reconstruction, images 087/088/091: 40.9 % of the frequent codes; images 303-304: 58.6 %); key S fits.
+- [x] print: the Russian text (Pis'ma i bumagi Petra Velikogo vol. 1, 1887, no. 365 = Ustrjalov IV/2) compared article by
+  article (10 articles identified; 7 without a gap, 3 with one: mediator, omitted clause, date); German print not found (above).
+- [x] key-rebuild: key S transcribed (1041 code rows + 23 sign rows) and corrected in 49 places after a first pass; the 12
+  values decided with A2 context are flagged in key.tsv.
+- [x] retry: the doubtful groups and signs retried on the blind shape plate birsen-0112 (10 targets + 3 hidden controls,
+  controls 3/3; results under "Transcription doubts"); 630/600 stays open.
+
 ## Review
 - Independent text review (1 Dec 2026) by a Claude agent that had not made the reading: reading_review grade **B** (profile.json).
   Two counts of image 259 (176 words): reader 160 sure = 0.909, by sense 175 = 0.994 (with the 3 image re-readings of 259); independent

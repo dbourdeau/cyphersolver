@@ -196,8 +196,28 @@
    },
    {
     "item": "date in § 10 (213 sechs)",
-    "blocker": "illegible",
-    "detail": "copy reads 'sechsten' (digit 3 confirmed on the blind plate), print 9 March n.s.; the gap stays; '9 read as 6 in the draft' is a hypothesis only"
+    "blocker": "needs-physical-access",
+    "detail": "copy reads 'sechsten' (digit 3 confirmed on the blind plate), print 9 March n.s.; the gap is in the copy; only the German original or another copy (Dresden, Moscow) can settle it; '9 read as 6 in the draft' is a hypothesis only"
+   },
+   {
+    "item": "omitted clause in § 9 (260G-L19/20)",
+    "blocker": "needs-physical-access",
+    "detail": "the print adds the King's electoral and hereditary lands; explained as an eye-skip of the copyist, only plausible; another copy of the German text would settle it"
+   },
+   {
+    "item": "♀, '9' and 158* in the frozen transcription",
+    "blocker": "open-codes",
+    "detail": "settled on the blind plate (♀ one bar = Y, two bars = Z; 153 = Brandenburg) and applied in the reading only; decode.py still prints ♀=z?, 9=C and 158"
+   },
+   {
+    "item": "images 254R-256 and 260 not counted",
+    "blocker": "no-key-material",
+    "detail": "read by sense; 12 key values and the sign values were decided with these pages, and no text outside A2 in key S is known to us to test them independently; only image 259 was held out"
+   },
+   {
+    "item": "German print of the treaty",
+    "blocker": "needs-physical-access",
+    "detail": "not found in open-access collections (Lünig, Lamberty, Dumont, Theatrum Europaeum, Google Books); Dresden and Danish/Russian collections in German not seen"
    }
   ],
   "notes": "The key was partly corrected with the text it is used to read (12 code values, 21 sign values); only image 259 was held out. Restorations from the Russian print are in [ ] and said so in the reading. Independent text review done (grade B). Blind plate answered on 1 Dec 2026 (controls 3/3): the mediator is Brandenburg in the cipher (153), keinerley/Parthey use the barred ♀ = Y, 435 ohngefehr read; 630/600 undecided; no count changed. Open codes: 470, 300, 534, 883 (Kurrent word readings in the key); 33 empty. Not gaps of the reading (moved from gaps): clause of § 9 missing from the copy: present in the print (King's electoral lands); probably dropped by eye-skip; images 254R-256, 260: read but not counted: 12 key values and the 21 cipher-sign values were decided with their help. Kapt. A. Tuxen's key reconstruction in the unit (images 087/088/091) was tested and does not fit A2 (negative result, solution step 2; not credited as used). Verification is against the printed Russian text (PBP 1 no. 365), a translation of the treaty, not a clear copy of this German copy. Contribution in the project's words: transcription of the cipher and of key S, decipherment, identification of the text as the treaty of Birsen (March 1701).",
