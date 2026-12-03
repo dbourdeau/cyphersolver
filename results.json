@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**A. I. Ostermann (vice-chancellor, in the Empress's name) → I. P. Kalushkin, Russian resident in Persia**, rescript, St Petersburg → Persia, GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247; contributed by Malcolm McBratney, PR #935 and #1221)",
+     "date": "17 Apr 1737 (O.S.)",
+     "landed": "24 Nov 2026",
+     "extent": "complete (148 of 152 words, second pass)",
+     "result": "**Key recovered from the ciphertext alone** (Malcolm McBratney, with Claude): a one-to-one substitution of 31 signs for Russian letters, fitted by annealing with a Russian 5-gram model on cipher lines 1-16 only, frozen, then one decode of all 20 lines; one hand edit (S28 = the ligature от). Held-out lines 17-20: 147 of 148 letters sense by a separate strict judge (all lines 760 of 770); 0 of 5,000 shuffled keys at or above the real one. **Read: 148 of 152 words (0.974) on a second pass on the archive's own PNG, declared as not blind and not checked by a person (five sign calls); the figure of record. First pass 144 of 152.** The former decrees stand, the conference protocols are enclosed, the vice-chancellor's letter to the Shah is to be forwarded and the Shah and the Turks watched. Not the first solution: M. V. Prizmic's independent Zenodo paper of 14 Nov 2026 is ten days older (not used). Open: the о/е signs of l.2 and l.3, two clerk's slips, the next leaf, the Russian and translation unchecked by a person; statistical validation not run (no Russian model).",
+     "where": "[`targets/ostermann1737/`](targets/ostermann1737/) · [write-up](https://cyphersolver.com/ostermann1737.html)"
+    },
+    {
      "target": "Peter H. Musty's diary, Greensburg, Stark County, Ohio, Clements Library, Peter H. Musty papers (M-4646.1), 21 coded entries, figure code 1-9 = a e i o u l m n r (catalogue 765, class C; contributed by Andrew Beling, PR #1200)",
      "date": "25 June - 16 Sept 1864",
      "landed": "2 Dec 2026",
