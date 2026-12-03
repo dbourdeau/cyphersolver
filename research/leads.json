@@ -61248,6 +61248,172 @@
    "access_note": "online: Rigsarkivet Arkivalieronline, unit 261380 (free)",
    "ark": "",
    "scored": "sweep"
+  },
+  {
+   "id": 3953,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1816,
+   "date": "Chaitra Sudi 13, 1873 V.S. (catalogued as 1816)",
+   "title": "Letter of Rao Raja Lachhman Singh of Sikar, partly in code, about a loan for Nawab Amir Khan",
+   "correspondents": "Rao Raja Lachhman Singh to Purohit Ram Chandra",
+   "place": "Sikar, Rajasthan",
+   "language": "Rajasthani (not stated)",
+   "period": "1801-1900",
+   "shelfmark": "Collection of Purohit Swarup Narain, Sikar (owner read from OCR); National Register of Private Records no. 1, part III, item 1203",
+   "folio_note": "Sibling letters 1202, 1204, 1205 are listed without any mention of code. Present location of the collection not checked.",
+   "status": "The 1972 register says: \"A portion of the letter is in code language which could not be deciphered\".",
+   "why": "The only Indian item found that its own cataloguer calls undeciphered. Earlier Jaipur letters use simple letter swaps or number tables, so those are the first tests.",
+   "solvability": 3,
+   "difficulty": 2,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "Find where the collection is now; see the letter; measure the length of the code.",
+   "links": [
+    {
+     "href": "https://archive.org/details/mpl.352.387.54.nat.6058",
+     "label": "National Register of Private Records no. 1, part III (1972)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude India vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "National Register of Private Records no. 1, part III, item 1203 (archive.org full text, OCR read)",
+     "extent": "unknown: \"a portion of the letter\"",
+     "cipher": "Register: \"A portion of the letter is in code language which could not be deciphered\"; no decipherment mentioned. The present location of the collection was not found."
+    },
+    "prior_art": {
+     "decode": "No hit in the local DECODE dump of 19 Sept 2026 (summary list plus about 2,400 full records) for the shelfmark or names, nor in a web search. The live database was not queried, so newer records are not covered.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for the names, Sikar, Jaipur, Madras, Bengal, India: none.",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for the same words: none.",
+     "edition": "The 1972 register gives only a summary. Archive.org full-text search on the names found no print of the letter.",
+     "literature": "Two web searches (names; Purohit archive, code, Sikar) found nothing."
+    },
+    "key_check": "No key held for this letter. Earlier Jaipur letter-swap and number tables (key_leads.json) are only first tests.",
+    "duplicates": "known.py on Sikar, Purohit, Jaipur: only this lead.",
+    "verdict": "open"
+   }
+  },
+  {
+   "id": 3954,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1781,
+   "date": "1781-1784",
+   "title": "Letters to David Anderson, partly in cipher, during the Maratha embassy",
+   "correspondents": "Edward Wheler, George Macartney, Sir John Macpherson, Morgan Williams, Alexander Davidson, Anthony Sadleir to David Anderson",
+   "place": "India",
+   "language": "English",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Add MS 45417 (Anderson Papers vol. I)",
+   "folio_note": "Wheler ff. 21-218 passim; Macpherson ff. 85-249 passim; Macartney and Williams ff. 102, 103; Davidson ff. 102, 175; Sadleir ff. 102-105. From the catalogue. Add MS 45435 ff. 62, 92 holds more Macpherson letters to Anderson, \"Partly cypher\" (1782-84).",
+   "status": "Catalogue: \"Partly cipher\" for these letters. It does not say whether decipherments are filed.",
+   "why": "Named English correspondents and a dated embassy (Treaty of Salbai, 1782). Not shown to be unread.",
+   "solvability": 3,
+   "difficulty": 3,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "Check for decipherments in the volume and for a key in the other Anderson Papers.",
+   "links": [
+    {
+     "href": "https://searcharchives.bl.uk/catalog/040-002018168",
+     "label": "British Library catalogue"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude India vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "British Library catalogue, Add MS 45417; no digitised-content link in the record",
+     "extent": "Wheler ff. 21-218 passim; Macpherson ff. 85-249 passim; Macartney and Williams ff. 102, 103; Davidson ff. 102, 175; Sadleir ff. 102-105; amount of cipher unknown",
+     "cipher": "Catalogue: \"Partly cipher\" / \"Partly cypher\", with no word of decipherment. The same catalogue does say \"partly in cypher (deciphered)\" for Chapman in Add MS 45425; that is a hint, not proof, that these are not deciphered."
+    },
+    "prior_art": {
+     "decode": "No hit in the local DECODE dump of 19 Sept 2026 (summary list plus about 2,400 full records) for the shelfmark or names, nor in a web search. The live database was not queried, so newer records are not covered.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for the names, Sikar, Jaipur, Madras, Bengal, India: none.",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for the same words: none.",
+     "edition": "Dodwell, Warren Hastings' Letters to Sir John Macpherson (1927), Forrest, and Fort William-India House Correspondence XV: OCR grepped for cipher/cypher; mentions of Company cyphers, none matched to these letters. Macartney's own correspondence (Davies 1950) not seen.",
+     "literature": "Two web searches on Company ciphers and these correspondents: nothing."
+    },
+    "key_check": "No key held. Not tried or seen: Add MS 45425 ff. 1-50 (Chapman, deciphered, 1782-83); IOR/H/168 (Admiral Hughes, partial key, 1783); Mss Eur C149 (Plowden, explanation of a cypher); NAI Home Misc. 88 (Cypher Code Book, 1777). None is shown to be the same cipher.",
+    "duplicates": "known.py on 45417, Anderson, Wheler, Macartney, Macpherson: only this lead. Catalogue 832 (Macartney archive, Huntington) is a different set.",
+    "verdict": "open"
+   }
+  },
+  {
+   "id": 3955,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1781,
+   "date": "undated; neighbouring extract [?1781]",
+   "title": "Paul Benfield papers: an untranslated letter in cipher, with key",
+   "correspondents": "Paul Benfield papers; writer and addressee not noted",
+   "place": "Madras (not stated)",
+   "language": "English (not stated)",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Mss Eur C307/2",
+   "folio_note": "The letter is undated (Nd); [?1781] is the date of two separate extracts on shipbuilding and indigo in the same file, one partly in cipher, one followed by its translation into cipher.",
+   "status": "Catalogue: an untranslated letter in cipher \"with key\".",
+   "why": "Key is said to be with the letter, so a known-key reading rather than a break.",
+   "solvability": 4,
+   "difficulty": 1,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "See the letter and key.",
+   "links": [
+    {
+     "href": "https://searcharchives.bl.uk/?search_field=all_fields&q=Mss+Eur+C307%2F2",
+     "label": "British Library catalogue search"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude India vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "British Library catalogue, Mss Eur C307/2; no digitised-content link in the record",
+     "extent": "one undated letter, length unknown",
+     "cipher": "Catalogue: \"Untranslated letter in cipher, with key. Nd\". Also \"Unidentified extract from letter, partly in cipher, about shipbuilding and the indigo trade. Another on the same subject, followed by its translation into cipher [?1781]\"."
+    },
+    "prior_art": {
+     "decode": "No hit in the local DECODE dump of 19 Sept 2026 (summary list plus about 2,400 full records) for the shelfmark or names, nor in a web search. The live database was not queried, so newer records are not covered.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for the names, Sikar, Jaipur, Madras, Bengal, India: none.",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for the same words: none.",
+     "edition": "Archive.org full-text search on Benfield and cypher: nothing.",
+     "literature": "One web search with Benfield's name: nothing. No Benfield-only search in print was made."
+    },
+    "key_check": "Key said to be with the letter; not seen, not tested. A known-key reading, not a break.",
+    "duplicates": "known.py on Benfield: only this lead; C307 hit is an unrelated image name.",
+    "verdict": "open",
+    "key_in_volume": "Catalogue: \"with key\" (not seen)"
+   }
   }
  ]
 }

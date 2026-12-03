@@ -475,3 +475,7 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 ## Mrayati series, Arabic edition (27 Nov 2026, `sweep_2026-11-27_muslimheritage_cryptology`)
 - **Swept, closed negative, 0 leads:** all 936 pages of *'Ilm al-ta'miya wa-istikhraj al-mu'amma 'ind al-'arab* vols 1-2 (archive.org `BBib-Alex-03259`, `-03260`): every worked cryptogram (Ibn al-Durayhim's two sign ciphers, Ibn 'Adlan's bird-name cipher, Ibn Dunaynir, Ibn Tabataba, Adab al-shu'ara', al-Gurhumi, the Maqalatan example) is solved on the page; no editor's note leaves one open. The KACST files and the English volumes were not opened (host down).
 - **Not done:** vol. 3 (old alphabets, *al-aqlam*; unpublished per the deck); al-Kindi's last facsimile page read only as a table.
+
+## India secret writing (2 Dec 2026, `sweep_2026-12-02_india`)
+- **Swept, 3 leads (unvetted), 8 key leads:** Internet Archive full text (88 phrases and the Rajasthan books), OPenn Indic TEI, Wellcome, British Library catalogue terms, EAP023 Mahanubhava volumes 479 and 480 (sampled; 479 has sakala, known key), Metzger's Jaipur letters (read).
+- **Not done:** Rajasthan State Archives kharitas, BORI/Deccan, BISM, Patan, Koba (no working search), IGNCA, vHMML; NGMCP (155,013 records; the script query is invalid, as even "tantra" gave 0); EAP and BL hit lists mostly unread; CUDL terms beyond `cipher` (WAF).
