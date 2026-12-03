@@ -80,10 +80,11 @@
   ],
   "attack": "published key",
   "first_date": "2026-10-29",
-  "last_date": "2026-10-29",
+  "last_date": "2026-12-03",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Fable 5.2 (Anthropic API), independent reading of the unresolved words, run by Brice Dudout"
   ]
  },
  "solution": [
@@ -113,6 +114,15 @@
    ],
    "what": "Integration review (pull request #377): key.tsv compared with targets/sega1590/key.tsv (values identical); lines 1-4 of f. 49v re-decoded sign by sign with key 65 and matched decryption.txt; marks in reading.md recounted (205 probable, 3 restored, 224-225 unresolved, consistent with the contributor's final count).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Independent reading by Fable (Anthropic API, run of 11 Nov 2026, no images, key 65 unchanged) of the 225 unresolved words: 47 readings applied as probable (che for a bare 6 x25, stray digits dropped x8, omega = in x2, long s = il x5, barred 4 = gli, word divisions); 1,143 of 1,324 words read in their sense (86.3%).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -123,9 +133,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.827,
+  "fraction_read": 0.863,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: enciphered words of ff. 49v-54v, 1,319 words: 886 certain + 205 probable read in their sense (1,091), 3 restored and 225 unresolved counted unread.",
+  "fraction_read_source": "reading.md: enciphered words of ff. 49v-54v, 1,324 words: 885 certain + 258 probable read in their sense (1,143), 3 restored and 178 unresolved counted unread (update of 3 Dec 2026 with Fable's independent reading; 1,091/1,319 = 0.827 before).",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -135,7 +145,7 @@
    {
     "who": "dudout",
     "role": "new cipher with solution",
-    "note": "duplicate of early Jan 1591 (Francia 32 ff. 49v-54v, DECODE R5615) transcribed in 88 frozen blocks and read in part with Meister key 65 (82.7%); English translation",
+    "note": "duplicate of early Jan 1591 (Francia 32 ff. 49v-54v, DECODE R5615) transcribed in 88 frozen blocks and read in part with Meister key 65 (82.7%; 86.3% after the update of 3 Dec 2026); English translation",
     "date": "2026-11-10"
    },
    {
@@ -178,14 +188,14 @@
   ],
   "gaps": [
    {
-    "item": "225 unresolved words, mostly ff. 51v-54r",
+    "item": "178 unresolved words, mostly ff. 51v-54r",
     "blocker": "needs-physical-access",
     "detail": "pale ink and show-through on the DECODE study images; a better image or the original at the AAV is needed"
    },
    {
-    "item": "signs absent from Meister's printed key (long s with a crook x6, delta at the head of a clause, single marks)",
+    "item": "signs absent from Meister's printed key (long s with a crook x7, read il in 5 places; delta or bare 6 at the head of a clause, read che in 25 places; single marks)",
     "blocker": "open-codes",
-    "detail": "kept unresolved rather than guessed"
+    "detail": "readings by sense kept at best probable; remaining cases kept unresolved rather than guessed"
    },
    {
     "item": "end of the letter (copy stops at the foot of f. 54v)",
