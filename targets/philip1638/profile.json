@@ -149,6 +149,15 @@
    ],
    "what": "Reading N9: the independent reading by Fable (Anthropic API, 11 Nov 2026: nomenclator zones, two-digit syllable grid, about 65 values) integrated, its values counted probable; 31 transcription doubts looked at on the image, ten signs read otherwise (their words probable). 851 words: 544 sure, 241 probable, 50 restored, 16 unresolved.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Maintainer review round 5 of PR #1205: count_words.py reproduces 851/544/241/50/16; every word that became unmarked since N8 checked against decryption.txt and key_K3k.tsv (none rests on a Fable value or on a sign corrected on the image); transcription.txt, decryption.txt and both keys unchanged. Reading review renewed for N9 (grade B).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -179,8 +188,9 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "reading N9: Fable's independent reading (Anthropic API) integrated, transcription doubts checked on the image",
-    "date": "2026-12-03"
+    "note": "reading N9: Fable's independent reading (Anthropic API) integrated, transcription doubts checked on the image (PR #1205)",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1205"
    }
   ],
   "gaps": [
@@ -214,10 +224,12 @@
     "cipher_words": 851,
     "holes": 307,
     "reading_review": {
+     "reader_kind": "model",
+     "independent": false,
      "grade": "B",
-     "by": "integration review of PR #1024 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-28",
-     "note": "royal instructions read as Spanish sentences over most lines; L12-13, L24-27, L47, L57, L63-64 build no sentence; 561 of 868 words sure (0.646) after the round-14 recount, 138 words resting on post-test key values counted probable; images not compared"
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "date": "2026-12-03",
+     "note": "reading.md N9 (PR #1205) read as Spanish sentences: the royal instructions build over most lines (thanks to the Republic, ports and passes for Milan, the squadrons of galleys, Finale, Galeazo Justiniano); still doubtful: L12 '‹A̲›[t]odo', L36 'haciendo se casual la junta', L44 'me conforma', L45 'hechos estos ligas', L64 'la mani‹pul› liga'. count_words.py reproduces 851 words: 544 sure, 241 probable, 50 restored, 16 unresolved (0.639 sure). Words newly unmarked against N8 rest on K3k values (del estado, en segundo, bisagüelo, libró, irés ...); every value from Fable alone and every word on a sign corrected on the image is braced. Images not compared by this reviewer."
     }
    }
   ],
