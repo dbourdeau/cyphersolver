@@ -60,8 +60,8 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Jakob Dopp, Clements Library blog, 14 Feb 2018: the system ('numbers 1 through 9 corresponded to letters') and two words of a letter of 1863 (Mary Ernsburger, mother), giving 7 of the 9 values; not the diary. Catalogue 765 links the post; read in the Internet Archive copy of 16 Sep 2024, after the key had been recovered.",
-   "found": "after reading",
+   "where": "Jakob Dopp, Clements Library blog, 14 Feb 2018: the system ('numbers 1 through 9 corresponded to letters') and two words of a letter of 1863 (Mary Ernsburger, mother), giving 7 of the 9 values; not the diary. Catalogue 765 links the post and quotes the system and five values (1=a, 2=e, 4=o, 7=m, 9=r); our collision check read that catalogue row before the solve. The post itself was read in the Internet Archive copy of 16 Sep 2024, after the key had been recovered.",
+   "found": "before attempt",
    "used": false
   },
   "inputs": [
@@ -138,7 +138,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The nine figure values were hill-climbed from the agreed blind transcription against an English word list, with no source used; they agree with the seven values the Clements Library published in 2018 from Musty's letters, and a key recovered from June-July alone read the August-September entries (held-out test H1).",
+  "method_basis": "The nine figure values were hill-climbed from the agreed blind transcription against an English word list, with no values given to the solver (the system and five values were already quoted in catalogue 765, which our collision check read before the solve); they agree with the seven values the Clements Library published in 2018 from Musty's letters, and a key recovered from June-July alone read the August-September entries (held-out test H1).",
   "contribution": [
    "key recovered",
    "transcription"

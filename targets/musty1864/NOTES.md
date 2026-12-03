@@ -46,7 +46,10 @@ readers gave the same first reading, and hill-climbs a letter for each figure 1-
 decoded words found in an English word list (/usr/share/dict/words, Webster's Second, "web2"). All 40 random starts
 reach the same key, with 527 of 591 words in the list. Giving any one figure its best other letter costs 22 to 149
 words (1 = a: 443 with i; 2 = e: 378 with o; 3 = i: 483; 4 = o: 474; 5 = u: 481; 6 = l: 498; 7 = m: 505;
-8 = n: 438; 9 = r: 448). The key was not taken from any source; the blog post was read after it was found.
+8 = n: 438; 9 = r: 448). The hill-climb was given no values. The system was not unknown beforehand, though: catalogue
+765 already quotes the blog's system and five of its values, and our collision check read that catalogue row before
+the solve; whether the agent that ran the solve saw those values is not recorded. The blog post itself was read after
+the key was found.
 
 **Confirmed by an independent source.** Jakob Dopp's post decodes "719y 298sb59829" as Mary Ernsburger and "74th29"
 as mother, from Musty's letters of 1863. Those two words give 1 a, 2 e, 4 o, 5 u, 7 m, 8 n, 9 r; our key has the
@@ -183,7 +186,8 @@ doubts; each is a name, a single word or an hour, and each could be settled by a
   corresponded to letters of the alphabet" in his letters, and decodes two words of a letter of 1863. It does not
   discuss the diary.
 - Catalogue 765 (Daniel Bourdeau's Clements Library sweep, `research/us_clements/`, October 2026) records the diary
-  from the finding aid ("No decipherment noted") and links the blog post.
+  from the finding aid ("No decipherment noted"), links the blog post, and quotes in its vetting block the system and
+  five values (1 = a, 2 = e, 4 = o, 7 = m, 9 = r).
 - No other decipherment of the diary was found.
 
 ## Images
