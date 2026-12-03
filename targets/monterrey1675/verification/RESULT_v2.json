@@ -1,0 +1,69 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "monterrey1675 M2: key v2 (24 Apr + 25 Sep 1675) on the held-out letter of 20 Nov 1675 (Mss/2410 ff. 239-240)",
+ "measured_at": "2026-12-03T07:18:26Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "ba2c465d6f56874402b05565ea4d67a82a88038311f221c79b746db67028aa99",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "8ee2b8a3e1c785ad771590a608936325fae512dd8464177d6751f7a9f0220ee6",
+  "PROTOCOL_v2.md": "04b40139074d381a77518cfcaaed0580e94a46bdadf41737266ff479de7b4af0",
+  "PROTOCOL_v2_ADDENDUM.md": "45909584427aeb604121dd55fb082d3e5d0a5d1be0ed018f70606dbc0a940737",
+  "key_v2.tsv": "ade3b7286cffba72188e7de676f2ffe2cd52002e371ba0cd989a3796b7b651f8",
+  "MANIFEST_key_v2.sha256": "93c1a8da26b51c79fcff27bca50f4f79939889dbbda9ece55e5d7c0269b446c9",
+  "MANIFEST_key_v2.sha256.tsr": "53b3988107a985adb61befb2175c438992200fe2ef7fc4d1294e25534ac533d5",
+  "holdout_v2.txt": "c3f9b6ea4faf1d740758d9bc78b2f4d73c53eba65eecdb3805b8ee79071f1f23",
+  "reference_v2.txt": "08be87bf03b5f8245b6324941675f4e80c47a625f376960ebf060d5b3d071aca",
+  "reference_source_v2.txt": "c6825bb783b20b581ceff70448af35feb18194ec488d909f1018566e96f9e40c",
+  "heldout_settled_v2.tsv": "c073f1f7700b831b193d4ba0742f6959426ae3122c5bc30f6736ae9440843d0b",
+  "heldout_settled_raw_v2.txt": "4eb698c25d1418e22e47595fc920b4c612830bec1ad406929c2285a96c2ede40",
+  "heldout_disputes_v2.tsv": "010d3d3287432bd152a9bfe5093b094cb37e4c4ea867a4ccc8fbc998b735b19e",
+  "heldout_decisions_v2.tsv": "fbcaa002fdb666fd9ad7e8b5dd10102e5784ab64b1bd3e307ee4579f1a3aa996",
+  "settler_notes.md": "ba990edf31f2f576df1884de0d5c6dbd5a4e1a7b0dc64048ae02c1265db5dfb2",
+  "apply_settler.py": "8170fb0481e71d6ce5d79400bd9ca2726bd0ddab0409c5c7a7ce383d60ca5d50",
+  "prep_tokens.py": "8e1432da3733da3beccceb0e7c42f121d774014c7652e3862bf7ac91c57a983c",
+  "prep_reference.py": "00668071c759a54550eb0e245af93d79d4ba9ec94a33138e2f8a00334d13ca8c",
+  "heldout2_readings/reader_A_h2m_cipher.tsv": "7c9574b0e02a29d06d87fe670845cd051b955ecf6e54ee030ecca298d8351e36",
+  "heldout2_readings/reader_A_h2m_trans.tsv": "3d3b5384b59f72b13ae12ba322404d40f200015c63c08ccf59cdb42d2598550d",
+  "heldout2_readings/reader_B_h2m_cipher.tsv": "e3ccdfd9365256e52eae76e97f6c356a881e35a42d32f9e8bc08399e4c1004fb",
+  "heldout2_readings/reader_B_h2m_trans.tsv": "daefc588bcc99e812d7510bed1911803320237a6efc62fc0e69d851b8a2aee65"
+ },
+ "git": {
+  "manifest_commit": "f33f7cb573c0e4d0d9e9cf79da16b528567db35e",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-03T07:17:54Z"
+  },
+  "head_at_measure": "f33f7cb573c0e4d0d9e9cf79da16b528567db35e"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 1361,
+ "coverage": 0.9295,
+ "score": 0.7438,
+ "controls": {
+  "n": 200,
+  "seed": 16751120,
+  "best": 0.1794,
+  "p95": 0.1524,
+  "mean": 0.1086,
+  "sd": 0.0294,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 21.64,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}
