@@ -7,16 +7,16 @@ ciphertext, frozen and validated once on a held-out passage (lex 0.8533 against 
 and that measure are unchanged.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
-Photographs: taken in the Stadtarchiv Darmstadt reading room by a volunteer (name withheld until the credit is confirmed).
+Photographs: **Werner Neidhardt (HfV, Hessische familiengeschichtliche Vereinigung)**, volunteer.
 
 ## Source and images
 Stadtarchiv Darmstadt, Bestand 45/57 (Landsberg, Erika), Nr. 23. Finding aid (Archivportal-D
 https://www.archivportal-d.de/item/ZRO6NRWGV5FM4G2AZKCBPPO3RF5BYSDX): "Marie Becker, geb. Maurer (1828-1897) an sonstige
 Bekannte - 1 Brief. Enthält: Brief in Geheimschrift". Not digitised.
-Two photographs (right page and left page of one bifolium) taken in the Stadtarchiv reading room by a volunteer
-and sent to Brice Dudout on 30 Nov 2026. No written conditions came with them; their reuse for this item has not
-yet been confirmed with him, so **no image or derivative is included in this repository**. Cite the piece as
-"Stadtarchiv Darmstadt, Best. 45/57 (Landsberg) Nr. 23".
+Two photographs (right page and left page of one bifolium) taken in the Stadtarchiv reading room by Werner Neidhardt
+(HfV) and sent to Brice Dudout on 30 Nov 2026. No written conditions came with them; the reuse of the images of this
+item has not yet been confirmed with him, so **no image or derivative is included in this repository**. Cite the piece as
+"Stadtarchiv Darmstadt, Best. 45/57 (Landsberg) Nr. 23; photographs Werner Neidhardt (HfV)".
 
 ## What the document is (catalogue correction)
 Not a letter: the playful **statutes ("Statuten") of a schoolgirls' club**, §§ 1-6, followed by the names of its
@@ -65,7 +65,8 @@ arbiter against transcriber B's t). Brice Dudout re-read them blind on a plate o
 shown cut from the photograph without the reading; options were shapes of the same hand taken from other places on the
 page (t, T, looped l), never a target; three hidden controls of certain value were mixed in. The selection rule, the
 targets, the controls and the counting were written and hashed before the cut-outs were made (SHA-256 6fc0ca4a...adbf
-for the final rule, held by the contributor) and the plate was used once. Images stay private: no cut-out is in this
+for the final rule; the rule, the plate specification, the exported answers and the revealed key with its box
+coordinates are in `dudout/sign_check_0112/`) and the plate was used once. Images stay private: no cut-out is in this
 repository.
 
 - Controls: 3 of 3 right, so the plate counts.
