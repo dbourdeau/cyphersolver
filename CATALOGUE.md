@@ -12,7 +12,7 @@ the catalogue was refilled from DECODE (de-crypt.org), through its JSON API with
 records listed, full metadata fetched for the 1,187 ciphertext records marked *Non-decrypted* (802) or *Partially
 decrypted* (385), grouped by archive series, sender, recipient and half-century, and merged where one sender wrote
 from one series. Groups were dropped when they are already a target here (Sessa, Buda, Del Vasto, Gramont, Sormano,
-Brèves, Moray, du Croc…) or already solved (Villeroi 1577 by Ryabov, Catherine of Aragon 1509 by the Bosbachs,
+Brèves, Moray, du Croc…) or already solved (Villeroi 1577 by Lasry, Catherine of Aragon 1509 by the Bosbachs,
 Sabran 1636 here); 27 groups in all, listed with reasons in `research/catalogue_harvest/decode/excluded.json`. The 238 entries
 that remain were **scored by rule** from the metadata (a key cited in DECODE's notes or on the leaf → class A; a key
 record from the same archive series → A within ten years, else B; length, language and cipher type → solvability and
