@@ -10,7 +10,7 @@
    "date": "23 June 1944 (sheet)",
    "year": 1944,
    "country": "France",
-   "route": "'Lombard' (radio operator of the Vercors maquis; Jean Cendral according to Albertelli as cited by Thomas) -> FF Section, London, via 'Renaissance violet'",
+   "route": "'Lombard' (radio operator of the Vercors maquis; Jean Cendral by the Vercors veterans' bulletin no. 94 of 1996 and by Albertelli as cited by Thomas; a note by A. Darier on p. 11 of the same bulletin calls Lombard unknown, by Brice Dudout's report) -> FF Section, London, via 'Renaissance violet'",
    "language": "French",
    "cleartext_in_document": "none",
    "plaintext": {
@@ -142,6 +142,12 @@
     "plaintext matching",
     "contextual inference"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Brice Dudout's corrections (PR #1118 comment, 2 Dec 2026): TWo's comment 2 reads 'Free French section of SOE' (RF Section), not F Section; p. 11 of the Vercors bulletin no. 94 has A. Darier's note 'Lombard : celui-ci est inconnu'. Both sources were to be read first; scienceblogs.de, www.vercors-resistance.fr and web.archive.org were refused by the session's network on 3 Dec 2026, so both rest on his quotation. Applied with credit to him (decision by Daniel Bourdeau, 3 Dec 2026): TWo's credit note, the decrypt.py docstring (now 'FF Section', as the typed sheet says), the route and the NOTES Context give Cendral as the sources' identification with Darier's note beside it; prereg/PREREG.md is frozen and not edited. No key, reading or count change.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -228,7 +234,7 @@
    {
     "who": "two_cb",
     "role": "pointer",
-    "note": "FF = SOE French Section; Lysander and Hudson are aircraft (comment 2)",
+    "note": "FF = the Free French section of SOE (RF Section), in TWo's words as Brice Dudout quotes them (PR #1118, 2 Dec 2026; earlier noted here as SOE French Section); Lysander and Hudson are aircraft (comment 2)",
     "date": "2022-01-14",
     "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/01/14/eine-verschluesselte-nachricht-der-resistance-aus-dem-zweiten-weltkrieg/"
    },
