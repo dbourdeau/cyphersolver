@@ -68,6 +68,40 @@ spec sha256 747d6aa0...; v2 at 13:04 CET, before any answer: one example of the 
   thumbnails, built the sheet and scored the answers. The targets are doubtful signs (diagnostic, not a sample). It checks shapes,
   not the key or the reading.
 
+## Remaining gaps
+- The whole text - blocker: too-short; the cipher is about 110 letters (17 words, 111 signs), read in full (17/17 words by
+  sense, 14/17 sure, letter signs 105/110 sure), but under the 300-letter bar of the README, so the 95 % rule cannot apply and the
+  class is a partial reading explained. No other text in this key is known: 4978 is one sheet, and 1938 and 2041 hold keys only.
+- Three probable words: e{h}elich (first h), F{r}anck{r}eic{h} on page line 8, {w}ir on page line 12 - blocker: illegible; the
+  first h of ehelich is joined to the sign before it and could not be boxed; the r, r and h of the repeated Franckreich were the
+  plate's own examples of the long bar, so not plated; the first sign of "wir" was picked on the blind plate as the key's f
+  (A with a bar), so "fir" by the letters and "wir" by sense only (the same formula is in clear on line 1). One measurement only:
+  no second plate on the same targets.
+- a / r choices - blocker: illegible; the two signs (short-barred pi = a, long-barred pi = r) are fused in the frozen
+  transcription (code `w`), so decode.py prints (a|r) and all 18 cases were chosen by sense: 8 r, 10 a. On the blind plate the
+  6 r that carry a word were all picked as the long bar (now sure); the other 2 r (repeated Franckreich, above) stay probable;
+  the 10 a were not plated one by one (one a, in "lande", was a hidden control and was picked as the short bar). Only the
+  photographs of the paid order exist; no better image.
+- Date and addressee - blocker: needs-physical-access; the postscript ends "Dat. etc.": the date was in the main letter, which is
+  not in file 4978. Internal bounds give 1598 or 1603 (signed "Churfürst", so after 8 Jan 1598; Turkish war in Hungary still on,
+  so before Nov 1606; the addressee's councillors at an Imperial Diet in Regensburg, 1597/98 or 1603). The addressee, "Oheim und
+  Schwager", a prince with lands, a principality and councillors at the Diet, about to marry in France, is not named; the file
+  does not prove the Duke of Jülich (the 1599 Johann Wilhelm hypothesis is weakened: wedding not in France, no Diet in 1599).
+  Only the main letter, or the chancery's registers of Brandenburg or Jülich-Berg, can name him and date the piece.
+
+## Escalation
+- [x] siblings: the file is one sheet (verso: a modern pencil regest only); the two key files named in the finding aid opened
+  in full (1938, 19 views; 2041, 6 views).
+- [x] clear-pages: no contemporary decipherment on 4978 or in 1938 / 2041; the clear text of the postscript is the context, not
+  a decipherment.
+- [x] known-keys: every key sheet of 1938 inventoried and transcribed, the key chosen by a pre-registered rule (sign-type
+  coverage: Bl. 13 17 of 19, the others 9 or fewer); 2041 is a numerical code with no sign in common with 4978.
+- [x] print: two web searches (1 Dec 2026): no edition or decipherment of this postscript or of the Cleves keys found.
+- [n/a] key-rebuild: the key sheet Bl. 13 gives every value used except h (matched by shape to the key's struck m) and one
+  null; every cipher word reads, so there is nothing left to rebuild.
+- [x] retry: the doubtful signs (6 r, 4 h, 2 fragile signs) retried on the blind shape plate brandebourg-0112 (controls 3/3);
+  results above and under "Blind shape plate".
+
 ## Review
 `reading_review` = **B** (1 Dec 2026, independent Claude agent that had not made the reading): decode.py reproduces the decryption; the reading follows it word for word; independent count 14/17 cipher words sure (17/17 by sense). Reserves in profile.json.
 
