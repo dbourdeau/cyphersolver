@@ -109,5 +109,14 @@ Mevius.
 
 - Key of the time: Swedish chancery (Riksarkivet, Pommeranica vol. 149).
 - Images: Riksarkivet, samples supplied by the archive (J. Mispelaere), 24 Nov 2026; none committed.
-- Transcription, decoding and reading: Claude (Opus 5.5) for Brice Dudout.
+- Transcription, decoding and reading: Claude for Brice Dudout.
 - Blind reader of the sign forms: Brice Dudout.
+
+## Maintainer review, round 5 (3 Dec 2026, PR #960)
+
+The four points of our 25 Nov review are answered: the six crossed ei/ie words and the three DM words are {probable};
+"(20)" is not counted as a cipher word; block 1 is 55 words; `Status: in progress` until the printed editions are
+searched. Recounted from `reading.md`: block 1 33 sure, 12 probable, 3 restored, 7 unresolved; block 2 4/2/0/6; the
+letter 37 of 67 sure (0.552), as stated. Fixed here: `documents[0].year` 1712 (the date is 1712 or 1714, not 1713;
+the folder keeps its name), the credit source (PR #960), and the reading_review (grade B, recorded by the maintainer
+review; the contributor's own review kept as an author note).

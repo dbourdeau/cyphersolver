@@ -8,7 +8,7 @@
    "read": "read in part",
    "shelfmark": "Riksarkivet, Pommeranica, Skrivelser till Kungl. Maj:t från myndigheter: Generalguvernörer, vol. 149 (SE/RA/2404/I A 2/149), sample view 20261113_143535",
    "date": "15 January 1712 or 1714 (\"d. 15 Januarij\"; archivist's pencil \"1712 el. 1714?\")",
-   "year": 1713,
+   "year": 1712,
    "country": "Sweden",
    "route": "Johan August Meyerfeldt (probably) -> Charles XII",
    "language": "German",
@@ -29,7 +29,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Claude (Opus 5.5) for Brice Dudout, 24 Nov 2026, by eye on straightened copies enlarged 2-3x; k / l / m forms settled by Brice Dudout's blind sign sheet (sign_check/)",
+    "source": "Claude for Brice Dudout, 24 Nov 2026, by eye on straightened copies enlarged 2-3x; k / l / m forms settled by Brice Dudout's blind sign sheet (sign_check/)",
     "image_quality": "good",
     "notes": "Not blind: the joined forms were identified with the key while a working reading went on (NOTES.md). Blots at L1-L2, L4, L8 and in block 2. 272 cipher letters in block 1 and 54 in block 2."
    }
@@ -120,6 +120,12 @@
    "kind": "literature search",
    "what": "Repository catalogue (entry 451, open), research/leads.json, targets/ and DECODE: no decipherment. Printed Swedish editions not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "result": "partial",
+   "what": "Recount after the maintainer review of 25 Nov (Brice Dudout, PR #960): the figures '(20)' are not a cipher word (block 1 has 55 words); the six words with the crossed ei/ie sign and the three with DM = m become probable. Sure words of 143535: 41 of 68 before, 37 of 67 after (0.552); read_share and fraction_read 0.552. Checked at the maintainer review (round 5): the tally of reading.md is 33/12/3/7 in block 1 and 4/2/0/6 in block 2."
   }
  ],
  "outcome": {
@@ -177,10 +183,12 @@
     "read_share": 0.552,
     "reading_review": {
      "grade": "B",
-     "by": "Claude (Opus 5.5), contributor's own",
-     "date": "2026-11-24",
-     "note": "Key of the time; one reader for the transcription (not blind) and a blind sign sheet by Brice Dudout for the doubtful forms; read in part, 37 of 67 cipher words sure (corrected 3 Dec 2026)."
-    }
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading.md as German sentences against decryption.txt and the English translation: block 1 lines 4-10 run as coherent chancery German (deserters sent to Sweden, the rest distributed among the regiments so that they do not eat the bread uselessly, until they can be sent safely to Sweden); lines 1-3 have holes (the blot after '(20)', a..., e..., wengen, lehgen) and their construction is uncertain; block 2 gives only 'er lamentiret sehr, das ...', its line 11 unread. B: coherent with holes and probables (37 of 67 cipher words sure; the six crossed ei/ie words and the three DM words probable). Images not seen by the reviewer."
+    },
+    "note": "Author note (the contributor's own review, replaced 3 Dec 2026 at the maintainer review; not the reviewer's): grade B by Claude for Brice Dudout, 2026-11-24: Key of the time; one reader for the transcription (not blind) and a blind sign sheet by Brice Dudout for the doubtful forms; read in part, 37 of 67 cipher words sure (corrected 3 Dec 2026)."
    }
   ],
   "key_file": [
@@ -192,7 +200,7 @@
     "role": "solution",
     "note": "Samples obtained from the Riksarkivet, key of the time found in the volume and transcribed, letter 143535 transcribed, decoded and read in part (Claude for Brice Dudout); blind sign sheet by Brice Dudout. Images: Riksarkivet, samples supplied by the archive (J. Mispelaere), none committed.",
     "date": "2026-11-24",
-    "source": "this folder"
+    "source": "PR #960"
    }
   ]
  }
