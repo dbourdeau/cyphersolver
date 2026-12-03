@@ -94,9 +94,10 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 - **English translations** written in review (`translation/0911.md`, `1009.md`, `1025.md` from the translations of the
   time; `translation/0913.md` from the draft reading).
 - **Reading reviews**, by Claude (AI agent) for Daniel Bourdeau: **A** for 11 Sep 1675, 9 Oct 1675 and 25 Oct 1673
-  (texts of the time); **B** for the 13 Sep 1673 draft reading, at the edge of "decoded, not read": its second half
-  builds in part ("se vieron en el consejo [los] despachos tocantes a este punto ... pues se opone tan enteramente
-  a ..."), its first half does not, and it rests on key v2, which missed its 1673 test.
+  (texts of the time). The 13 Sep 1673 draft reading is **decoded, not read** (decided 3 Dec 2026, maintainer's delegation): its
+  second half builds in part ("se vieron en el consejo [los] despachos tocantes a este punto ... pues se opone tan enteramente
+  a ..."), its first half does not, 70 of 147 words read strictly (0.476), and it rests on key v2, which missed its 1673 test. It
+  gets no reading review and is not counted as a reading.
 - **Credit.** Brice Dudout keeps the `new cipher` credit as finder of lead 2253 (issue #254), re-issued as lead 3981.
 - **Write-up held** (Status: in progress): the 1673 code comparison, the Constable's other translated letters and the
   bare letters are untried and have no outside blocker.
