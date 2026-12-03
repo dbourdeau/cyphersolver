@@ -45,7 +45,7 @@ Follow-up done on 13 November 2026 by one of our AI agents (not yet rechecked by
 
 - A clean held-out test of the extended table needs code W figures it has never seen. The ones known to exist are Montcalm's letters at Vincennes: SHD GR A1 3498 (23 Feb 1758, with the memoir on the limits "en chiffre") and GR A1 3540 (12 Apr 1759, piece 40; the LAC copy gives only the clear between brackets) - blocker: needs-physical-access (SHD order or visit).
 
-Outside the declared units, and not counted as gaps in them: the clear text of the covering letter and a fuller prior-publication check (RAPQ 1924–1927 searched on 14 November 2026; other printed collections not exhausted). The full Lévis 1759 sequence is now transcribed (follow-up of 3 December 2026); its 209-group passage on copy pp. 308-310 that the period clear text does not render is decoded in part only (25 groups without a value, one tentative reading of ours), and the next steps there are a blind second interpretation and a full-resolution reading of the original page (ANOM COL F3 15, image 645 in the ANOM viewer).
+Outside the declared units, and not counted as gaps in them: the clear text of the covering letter and a fuller prior-publication check (RAPQ 1924–1927 searched on 14 November 2026; other printed collections not exhausted). The full Lévis 1759 sequence is now transcribed (follow-up of 3 December 2026); its 200-group passage on Vaudreuil (copy pp. 308-310, ANOM original p. 373) that the period interlinear French does not render is decoded in part: on the original, 164 of 200 groups are read with their value unchanged, 12 otherwise and 21 supplied, 3 digits unsettled (follow-up of 3 December 2026). What would close it: more code W text with a decipherment, for the 22 groups without a value.
 
 ## Escalation
 
@@ -232,18 +232,33 @@ tables averaging 0.129, best 0.195 (200 controls; `results/posthoc_whole_text.js
 the failure. It supports, but does not show, that the letter is in code W.
 
 **A passage the French does not render.** The drift has a cause. From copy p. 308 line 13 group 4 to p. 310 line 5
-group 2 (200 groups) the figures decode with the 1757 index to a passage on Vaudreuil ("j'ai toujours été tre bien avec
-luy ... ces intention-s sont bon[nes] ... sans talents pour la guerre ..."); the groups on either side are letterbook
-text ("conjointement avec M. de Vaudreuil" before, "je ferai certainement tous mes efforts" after). The French
-under the passage goes on with the letterbook text ("en attendant les secours ... Je compte être bien secondé par
-M. de Bourlamaque"). The original agrees: in the ANOM viewer (F3 15, image 645, original p. 373, seen at screen
-resolution in Chrome on 3 Dec 2026) the clerk's French above these figure lines is the letterbook text. So the
-interlinear French renders the clear despatch, not these figures, and Casgrain's text has no such passage. Whether the
-ministry deciphered them elsewhere (a separate sheet, another copy) was not checked. Our decode and a tentative,
-unsettled reading are in `support/levis1759/PASSAGE_308-310.md`: 177 of the 200 groups have a value (159 from the
-1757 index). A cold-check agent made a blind second interpretation from the decode alone; it agrees on the core (Lévis's
-good relations with Vaudreuil, his good intentions, no talent for war, no firmness) and differs in several clauses
-(listed in PASSAGE). The reading is not claimed as read.
+group 2 (200 groups; on the original, ANOM F3 15 p. 373, viewer image 645, figure lines 1.6 to 18.4) the figures decode
+with the 1757 index to a passage on Vaudreuil, while the French over them, on the original and in the copy, goes on
+with the letterbook text ("en attendant les secours ... Je compte être bien secondé par M. de Bourlamaque"). So the
+interlinear French renders the clear despatch, not these figures; whether the ministry deciphered them elsewhere was
+not checked. The groups on either side are letterbook text.
+
+**The passage on the original (`support/levis1759/original_2026-12-03/`).** We froze code W v2 as it stood (1757
+index plus `key/W_v2_levis1759.tsv`) with a protocol and a FreeTSA stamp (11:41:07 UTC, 3 Dec 2026) before opening the
+original at full resolution. A fresh blind AI reader (reader C), who had seen neither the key, our readings nor the
+LAC transcription, transcribed the 19 figure lines of p. 373 from ANOM's full-resolution images; we settled every
+group on the image. Over the same 222 groups the LAC copy differs from the settled original in 6 (the copyist read
+this clerk's 5 as 4 three times, his open 3 as 0 twice, an 8 as 6 once), the original settles 2 groups the copy left
+uncertain, and 3 digits stay unsettled. Decoded with
+the frozen table, 178 of the 200 groups have a value. **164 of 200 (0.82) are read with their value unchanged, 12 are
+read otherwise (each listed), 21 are supplied and 3 are not read** (`reading_annotation.txt`). The valued groups spell
+the judgement: "j'ai toujours été très bien avec luy ... mais par la place que j'o[cu]pe je ne puis, Mon[s]eigneur, me
+dis[pens]er de vous faire [connaî]tre le [car]actère du gouvern[eur] ... [ses] intentions [sont] bonnes, mais [il] est
+sans talents pour la guerre, sans [ferme]té ..., et peu de portée dans l'esprit ... il n'y [a] [rien] que je ne fasse au
+monde pour le porter à agir pour le bien [de la] colonie". The text, the English and every departure are in
+`support/levis1759/PASSAGE_308-310.md`. This is decoded in part, not read: the supplied words are guesses and no
+person has checked the reading.
+
+**Print.** The passage, or its substance in Lévis's words, was not found in print (Casgrain I-XII, his *Montcalm et
+Lévis* of 1891, the 1887 and 1899 calendars, RAPQ 1920-42, NYCD X, Doughty, the Dictionary of Canadian Biography,
+Internet Archive full text; RAPQ after 1942, Google Books and Gallica not searched). No clear text by Lévis gives a crib
+for its critical clauses; partial parallels and Bougainville's cipher "M. de Vaudreuil, connu sans talent" (18 Mar
+1759, Casgrain III p. 104) are in `support/levis1759/CHECKS_2026-12-03.md`.
 
 **Code W v2 (`key/W_v2_levis1759.tsv`).** The letter's figures were aligned with the French as one text (banded dynamic
 programming seeded with the 1757 index, `scripts/align_w2.py`), leaving out lines 308.14-310.4 (193 groups; the
@@ -275,3 +290,7 @@ settle them):
   311.5.1 `?85` (A ?85, B 185); 313.5.1 `?49` (A 549, B ?49); 314.4.9 `5?0` (A 5?0, B 580); 316.3.6 `10?` (A 105,
   B 103); 316.7.7 `42?` (A 422, B 423).
 - The looped glyph read as 5 by rule in 169 places (see "Transcription").
+- On the ANOM original (`support/levis1759/original_2026-12-03/figures_original_settled.tsv`, image 645, settled by
+  eye on the image, reader C's blind transcription beside it): 3.7 `77?` (copy 777, reader C 774; a dot between the
+  second 7 and the last digit); 8.10 `2?8` (copy 278, reader C 218); 13.4 `88?` (copy 880, reader C 8?2; ink blot).
+  The original settles the copy's 309.3.3 as 523 and 309.3.6 as 737.

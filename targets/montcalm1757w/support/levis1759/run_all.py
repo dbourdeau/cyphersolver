@@ -16,6 +16,8 @@ Steps
 5. Grading (grade_w2.py) and selection (select_v2.py): results/W_v2_additions.tsv, results/W_v2_unsettled.tsv.
 6. Code W v2 additions merged with key/W_sibling_values.tsv: ../../key/W_v2_levis1759.tsv; and the decode of the
    passage 308.12-310.7 with that table: results/passage_308-310_decode.txt.
+7. The passage on the ANOM original, decoded with the same table: original_2026-12-03/decode_original.tsv and .txt.
+   (The table was frozen and stamped before the original was read: original_2026-12-03/freeze/.)
 """
 import subprocess, sys, os, json, shutil
 
@@ -69,5 +71,7 @@ run(["scripts/build_v2.py", KEY, SIB, "results/W_v2_additions.tsv", FIG, "result
     "results/passage_308-310_decode.txt")
 shutil.copyfile("results/v2/W_v2_table_additions.tsv", "../../key/W_v2_levis1759.tsv")
 shutil.rmtree("results/v2")
+run(["original_2026-12-03/decode_original.py", "../../key", "original_2026-12-03/figures_original_settled.tsv",
+     "original_2026-12-03/decode_original.tsv"], "original_2026-12-03/decode_original.txt")
 print("done:", json.load(open("results/heldout_rerun.json"))["score"], "(registered, FAILED vs 0.55);",
       json.load(open("results/posthoc_whole_text.json"))["score"], "(post hoc)")

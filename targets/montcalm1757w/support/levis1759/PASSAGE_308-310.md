@@ -1,111 +1,99 @@
 # Lévis to Berryer, 10 Nov 1759: the cipher passage the interlinear French does not render
 
-Copy p. 308 line 13 group 4 to p. 310 line 5 group 2 (LAC transcript of ANOM COL F3 15, reel C-10523, frames
-0346-0349): 200 figure groups. Status: decoded in part; two readings, neither settled.
+ANOM COL F3 15, original p. 373 (viewer image 645), lines 1.6 to 18.4 of the figure lines there; LAC copy p. 308 line
+13 group 4 to p. 310 line 5 group 2: 200 figure groups. **Status: decoded in part. 164 of 200 groups (0.82) are read
+with their code W value unchanged; 12 are read otherwise, 21 are supplied, 3 are not read.** No person has checked it.
 
 ## What was found
 
-- On these lines the French written under the figures in the LAC copy is not their content. With the 1757 code W
-  index the figures decode to a passage on Vaudreuil: 159 of the 200 groups have a 1757 value, 177 with the additions
-  in `key/W_v2_levis1759.tsv`. The French under them is the next part of the letterbook text ("en attendant les
-  secours qu'il plaira à Sa Majesté de nous envoyer ... Je compte être bien secondé par M. de Bourlamaque ...").
-  The groups just before (308.13 groups 1-3, "-nt avec M. de Vaudreuil") and just after (310.5 from group 3, "je
-  ferai certainement tous mes efforts pour soutenir cet hiver ...") are letterbook text.
-- The original agrees. In the ANOM viewer, F3 15 image 645 of 653 (Lévis's despatch, original page 373), seen in
-  Chrome on 3 Dec 2026 at screen resolution, the clerk's interlinear French above the figure lines of this passage
-  reads "de cette malheureuse colonie en / attendant les secours qu'il plaira / à S. M. de nous envoyer / dans les
-  1ers jours de may / je compte être bien secondé par ...". So the interlinear French renders the clear despatch,
-  not these figures. Whether the ministry deciphered them elsewhere (a separate sheet, another copy) was not
-  checked. The figures on the original were not read group by group at that resolution.
-- Casgrain, *Lettres du chevalier de Lévis* (1889), pp. 244-245, prints the letterbook text (to Belle-Isle, 1 Nov
-  1759, "Semblable lettre à M. Berryer"), which goes straight from "conjointement avec M. de Vaudreuil" to "pour
-  soutenir cet hiver". Phrase searches of the OCR of Casgrain I-XII and of NYCD X found none of the decoded phrases
-  (3 Dec 2026). That is a search of OCR, not proof that the passage was never printed.
+- With the 1757 code W index the figures of these lines decode to a passage on Vaudreuil. The French written over
+  them, on the original and in the LAC copy, is the next part of the letterbook text ("de cette malheureuse colonie
+  en attendant les secours qu'il plaira à S. M. de nous envoyer dans les 1ers jours de may je compte être bien
+  secondé par M. de Bourlamaque ..."). So the interlinear French renders the clear despatch, not these figures.
+  Whether the ministry deciphered them elsewhere (a separate sheet, another copy) was not checked.
+- The groups just before (copy 308.13 groups 1-3, "-nt avec M. de Vaudreuil") and just after ("je ferai certainement
+  tous mes efforts pour soutenir cet hiver ...") are letterbook text.
+- **Print.** Not found printed (search of 3 Dec 2026, `CHECKS_2026-12-03.md`): Casgrain, *Lettres du chevalier de
+  Lévis* (1889), pp. 239-249 prints the letterbook text, which goes straight from "conjointement avec M. de Vaudreuil"
+  to "pour soutenir cet hiver"; no other letter of Lévis of Nov-Dec 1759 in that volume judges Vaudreuil. The
+  calendar summaries of the letter (Richard 1899 for F3 15 f. 370; the 1887 C11A list) do not mention the passage,
+  nor do the RAPQ volumes 1920-42, NYCD X, Doughty's *Siege of Quebec*, Casgrain's *Montcalm et Lévis* (1891) or the
+  Dictionary of Canadian Biography. RAPQ after 1942, Google Books and Gallica were not searched. The nearest printed
+  judgement is Bougainville's, in cipher, to Montcalm, 18 Mar 1759: "M. de Vaudreuil, connu sans talent" (Casgrain
+  III p. 104).
 
-## Decode (results/passage_308-310_decode.txt, lines 308.13-310.5)
+## Figures, decode and method
 
-Groups in brackets have no value; a degree sign marks a value that is not in the 1757 index (Lévis 1759 additions
-or the 1756-58 sibling values). Values are syllables, letters or words, as the code has them.
+`original_2026-12-03/`: a fresh blind transcription of the original (reader C), settled group by group on the image
+(14 differences from the LAC copy settled, listed in its README; 3 digits unsettled); the decode with code W v2 frozen
+before the images were opened (FreeTSA 11:41:07 UTC, 3 Dec 2026); and `reading_annotation.txt`, which gives every
+group a status: U value used unchanged, D value read otherwise, S no value and supplied, X no value and not read,
+Q value kept but its word not identified.
+
+Decode (degree sign = value from the 1759 additions or the 1756-58 sibling values; brackets = no value):
 
 ```
-308 13 nt° avec mdevaudreuil je fer y de mon
-308 14 mieux en me [668]° se nt di fe
-308 15 ra ment a cet [875]° pour ne pas°
-308 16 tous m° be r dans cet [268]° jai
-309  1 toujours ete tre° bien avec luy e fer
-309  2 y tous mon possible° pour que cela° con ti
-309  3 nu e [?23]° par la [7?7]° que jo [607]°
-309  4 pe je ne puis° mon se i [823]° ne
-309  5 ur° me dis [248]° er de vous fer [815]°
-309  6 tre° le [860]° ac te re du gouvernement° eurs
-309  7 avec qui jai [409]° ces intention° s sont° bon
-309  8 ne s [520]° [381]° es t sans ta le
-309  9 ns pour la guerre° sans [411]° te pour
-309 10 le [99]° ment e t peu de port e
-309 11 dans les pri t vous [216]° chemin par
-309 12 la comme bi en il est difficile riviere
-309 13 bi en [42]° er les [423]° mais il
-309 14 ni a deffendre que je ne nous° ce
-309 15 au mon de pour le port r a
-309 16 a gi° r pour le bien colonie° es
-310  1 t jo se [141]° que vous vous [224]°
-310  2 s bien repon au roy pour moi riviere
-310  3 la [224]° u re de [280]° intention° s e
-310  4 t de mon [479]° pour le bien de
-310  5 sont° ser° je fer y [522]° [255]° ent
+ 1 je fer y de mon mieux en
+ 2 me [668] se nt di fe ra ment a cet [875] pour
+ 3 ne pas° tous m° be r [77?] cet [268] jai toujours ete
+ 4 tre° bien avec luy e fer y tous mon possible° pour que
+ 5 cela° con ti nu e mais par la place que jo [607]
+ 6 pe je ne puis° mon se i [823] ne ur° me dis [248]
+ 7 er de vous fer [815] tre° le [860] ac te re du
+ 8 gouvernement° eurs avec qui jai [409] ces intention° s [2?8] bon ne
+ 9 s mais [381] es t sans ta le ns pour la guerre°
+10 sans [411] te pour le [99] ment e t peu de port
+11 e dans les pri t vous [216] chemin par la comme
+12 bi en il est difficile de bi en [42] er les [423]
+13 mais il ni [88?] deffendre que je ne fa ce au mon
+14 de pour le port r a a gi° r pour le
+15 bien colonie° es t jo se [141] que vous vous [224]
+16 s bien repon au roy pour moi de la [224] u re
+17 de meme intention° s e t de mon [479] pour le
+18 bien de sont° ser°
 ```
 
-## Two readings
+## Reading
 
-Reading 1 was made by the agent that built the package. Reading 2 (`BLIND_READING_2.md`) was made by a second AI agent
-from the decode alone, before it saw reading 1. Words in braces or brackets are supplied.
+Supplied words in braces, groups read otherwise in square brackets, unread groups as [..].
 
-Reading 1:
-> ... avec M. de Vaudreuil. Je ferai de mon mieux en me {conformant à ses} sentiments, différemment à cet {égard},
-> pour ne pas ... J'ai toujours été très bien avec lui, et ferai tout mon possible pour que cela continue ... Je ne
-> puis, Monseigneur, me dis{simul}er de vous faire {connaî}tre le {..} caractère du gouverneur, avec qui j'ai {..} :
-> ses intentions sont bonnes, {mais il} est sans talents pour la guerre, sans {ferme}té pour le {comman}dement, et
-> peu de portée dans les {..} ... il est difficile ... il n'y a {rien à} défendre que je ne {fasse} au monde pour le
-> porter à agir pour le bien de la colonie. J'ose {espérer} que vous vous {..} bien {de moi}; je réponds au roi pour
-> moi de {la droiture de} mes intentions et de mon {zèle} pour le bien de {son service}.
+> [... conjointement avec M. de Vaudreuil,] je ferai de mon mieux en me [..] se nt, différemment à cet {égard}, pour
+> ne pas [to]mber {dans} cet {inconvénient}. J'ai toujours été très bien avec luy, et ferai [tout] mon possible pour
+> que cela continue ; mais par la place que j'o{cu}pe je ne puis, Mon{s}eigneur, me dis{pens}er de vous faire
+> {connaî}tre le {car}actère du [gouverneur] avec qui j'ai {affaire}. [Ses] intentions {sont} bonnes, mais {il} est
+> sans talents pour la guerre, sans {ferme}té pour le {comman}dement, et peu de portée dans l'esprit. Vous {jugerez}
+> [..] par là [com]bien il est difficile de bien {ménag}er les {esprits} ; mais il n'y {a} [rien] que je ne fasse au
+> monde pour le porter à agir pour le bien {de la} colonie, et j'ose {espérer} que vous [vou]{drez} [..] bien
+> répon{dre} au roy pour moi de la {droit}ure de [mes] intentions et de mon {zèle} pour le bien de [son] ser{vice}.
 
-Reading 2:
-> ... avec M. de Vaudreuil, je ferai de mon mieux en me [conduisant] différemment à cet [égard] pour ne pas tomber
-> dans cet [inconvénient]. J'ai toujours été très bien avec lui et ferai tout mon possible pour que cela continue
-> [encore] par la [place] que j'occupe. Je ne puis, Monseigneur, me dis[pens]er de vous faire [connaî]tre le
-> [car]actère du gouverneur avec qui j'ai [affaire]. Ses intentions sont bonnes, [mais il] est sans talents pour la
-> guerre, sans [fermeté] pour le [gouverne]ment, et peu de portée dans l'esprit. Vous [jugerez] [aisément] par là
-> combien il est difficile [de] bien [ménag]er les [esprits]; mais il n'y a [rien] que je ne [fasse] au monde pour le
-> porter à agir pour le bien [de la] colonie. Et j'ose [espérer] que vous [voudrez] bien répon[dre] au roi pour moi
-> [de] la [droit]ure de [mes] intentions et de mon [zèle] pour le bien du [service] ...
+English: "... I shall do my best ... differently in this respect, so as not to fall into that difficulty. I have always
+been on very good terms with him, and shall do all I can for that to continue; but by the post I hold I cannot, my
+lord, excuse myself from making known to you the character of the governor with whom I have to deal. His intentions
+are good, but he has no talent for war, no firmness in command, and little reach of mind. You will judge from this how
+hard it is to manage minds well; but there is nothing in the world I would not do to bring him to act for the good of
+the colony, and I dare hope that you will be pleased to answer to the King for me, for the uprightness of my
+intentions and my zeal for the good of the service."
 
-**Where they agree, and the groups spell it** (values in the decode, no supplied word): "j'ai toujours été très bien
-avec luy et ferai tout mon possible pour que cela conti-nue"; "je ne puis, Monseigneur"; "... ac-te-re du
-gouvern..."; "ses intention-s sont bon-nes"; "sans ta-le-ns pour la guerre"; "peu de port-ée"; "combien il est
-difficile"; "pour le port-er à a-gi-r pour le bien [de la] colonie"; "j'o-se ... que vous ... bien répon... au roy pour
-moi"; "... intention-s et de mon ... pour le bien de". So the core of the passage, Lévis's account of Vaudreuil
-(good relations, good intentions, no talent for war, little reach), rests on valued groups in both readings.
+**What rests on the groups, and what does not.** The judgement itself is spelled by valued groups: "j'ai toujours été
+très bien avec luy", "par la place que j'o-[..]-pe", "je ne puis, Mon-se-i-[..]-ne-ur", "le [..] ac-te-re du gouvern...",
+"intention-s ... bon-ne-s, mais [..] es-t sans ta-le-ns pour la guerre", "peu de port-e dans les-pri-t", "il est
+difficile de bien [..]-er les [..]", "que je ne fa-ce au monde pour le port-r-a a-gi-r pour le bien colonie",
+"répon ... au roy pour moi de la [..]-u-re de ... intention-s e-t de mon [..] pour le bien de". "Fermeté",
+"commandement", "il", "sont", "espérer", "droiture" and "zèle" are guesses for groups without a value; 411 has no
+value because it is in conflict ("fer" in this letter, "ferme" in May 1758).
 
-**Where they differ, or both guess:** "conformant à ses sentiments" against "conduisant" (the groups give only "se
-nt"); "tomber" (to-m-be-r, reading 2) against a gap; "par la place que j'occupe" (reading 2; it needs 737 = "place"
-at 309.3.6, which reader B read and reader A read as 757; marked uncertain); "dissimuler" against "dispenser" (only
-"me dispenser de vous faire connaître" is idiomatic with "de"; reading 2 is the better one); "caractère" with [860] as
-"car" (reading 2; 860 aligns with "r" after "ca" at 316.8.5); "dans l'esprit" (les-pri-t, reading 2); "par là
-combien ... bien ménager les esprits" (reading 2, spelled in part by "par la comme bi en" and "bi en [42] er les");
-"je réponds" against "voudrez bien répondre" (the groups give "repon" with no "je"; reading 2 needs fewer supplied
-words). Every supplied word is a guess, in particular "mais il", "fermeté" (411 is in conflict: "fer" here, "ferme"
-in May 1758), "commandement"/"gouvernement", "rien", "fasse", "espérer", "droiture", "zèle", "service".
+## Earlier readings (from the LAC copy)
+
+`BLIND_READING_2.md` (the cold checker's blind reading) and the first reading of this file (git history) were made
+from the LAC copy. The original changes three of their points: 737 = "place" (copy unsettled), 523 = "mais" twice
+(copy ?23 and 520), and 295 = "fa" (copy 294: "que je ne fa-ce", i.e. "fasse"); 283 = "meme" (copy 280) gives "de
+meme intentions", read here as "de mes intentions".
 
 ## Weak points
 
-- Two readings by AI agents, both from the same decode; no person has read the passage.
-- 23 of the 200 groups have no value. "riviere" (309.12 and 310.2), "chemin" (309.11) and "deffendre" (309.14) are
-  1757 values that make no sense here, so either the values differ in Lévis's use or the readings of those
-  stretches are wrong.
-- 309.6 "gouvernement eurs": 85 = "gouvernement" has several witnesses (here, p. 312, and the 9 Sep 1758 sibling); both
-  readings take "gouverneur", which the groups do not spell.
-- 224 has two anchored occurrences elsewhere in the letter that disagree ("droitu" at 308.6.5, in "la droiture de ses
-  intentions", and "droit" at 314.16.3, in "il faudroit"), so it is unsettled; both support "droit-" weakly at 310.3.
-  216 and 141 align, unanchored, with "juge..." (316.11.4) and "espérer" (307.8.4): weak evidence only.
-- The figures were settled from two blind transcriptions of the LAC copy (see NOTES, "Transcription doubts"). The
-  original was seen only at screen resolution.
+- The reading is by AI agents only; reader C's transcription was settled by the agent that made the reading.
+- 3 digits unsettled on the original (3.7, 8.10, 13.4).
+- "chemin" (11.8) and "deffendre" (13.5) are 1757 values that make no sense here (the copy's two "riviere" were
+  copying errors: the original has 586 = "de" for the copy's 486); either Lévis's table differs in places or the
+  reading of those stretches is wrong.
+- The original was read from the ANOM microfilm images (black and white), not from the paper.
