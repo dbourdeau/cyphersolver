@@ -117,11 +117,37 @@ repeated.
   joined across line ends and the L03 slip (two words). Ten of the probable words rest only on
   values read off the glosses after the test (m_ = f at six places, 2 = h at four, gx = s at two, qbar = b at one: fil,
   ferli, fet, fer, ha twice, hauer, stat, ab, florins); they stay probable until a new text tests the values.
+  (Checked at integration, 3 Dec 2026: the tally counts sign places in `transcription/reader1_transcription.txt`,
+  not words. m_ occurs six times: the five words fil, ferli, fet, fer, florins and the unread L06 "o_ici"; 2 occurs
+  four times: ha twice, hauer, and the end of the unread L07 "_rrec_" (carrech). The ten words listed are the
+  probable ones among them. torgar and comensat rest on dl = a and 8 pdd = e, listed under "Values proposed after the
+  test".)
 - **Tried, not settled.** L06 "de so l ofici" (gloss "de son offi.."): sign b gives l three times elsewhere (al, mil,
   alguns); L06-L07 "gra_ ca_rrech" (b6, L07 #1); tloop at L10 and L15 (a shape of its own, new reader); the end of L15;
   L09 "ame" (new reader also sees gbar at L09 #2).
 - **Checks.** `docs/_validate.py` could not be rerun on 2 Dec 2026 (Project Gutenberg answered 503); `validation.tsv` and
   every value of the tested key are unchanged.
+
+## Integration of PR #1196 (3 Dec 2026)
+
+Linear copy of Andrew Beling's commit (authorship kept), then this fixup by an AI agent (Claude) for Daniel Bourdeau;
+decisions by Daniel Bourdeau, 3 Dec 2026.
+
+- **Recount** of `reading_words.tsv`: R 71, P 18, H 10 of 99 cipher words (0.717), as the PR says. No file in
+  `verification/` or `plan/` is touched (hashed), nor the key, the transcriptions or the two decryption files.
+- **Camarata** (decision by Daniel Bourdeau, 3 Dec 2026): the reading and the page give the name as the tested key
+  gives it; both unchanged decryption files have "camarata" at L12, L14 and L17 and "pactat" at L07. The glosses write
+  Ramacara, never Camarasa. The identification with Cammarata in Sicily stays marked as inferred.
+- **Values** dl = a and 8 pdd = e added to "Values proposed after the test"; line 2 of `reading_words.tsv` now names
+  gx = s and those two values. The "six places / four" tally checks as sign places (note under "Counts" above).
+- **Reading review** (maintainer review, recorded in the profile): the reading was read as sentences against both
+  decryption files and the translation. L01-L04 now give one connected report (the baron's son tortured to make him
+  say who was with him; he has begun to confess and name some), with probable words marked; L05, L07-L08 and L11-L17
+  are coherent clauses (Don Gismundo's provision; the agreement with the lord of Camarata at three thousand florins;
+  the great justice of the lord of Camarata; Don Gismundo poor; the charge and shame). L06, L09-L10 and the end of
+  L15 keep unread words. Grade B. The PR's own checks were made by Andrew Beling's agents and stay an author note.
+- Not changed here: the blocker "no-key-material" on L06 (son, offici, gran, carrec), where the signs "do not fit
+  here" (perhaps merged signs), is a reading problem rather than missing key material; it predates the PR.
 
 ## Remaining gaps
 
@@ -135,6 +161,11 @@ repeated.
 m_ = f (fill), fbar = v (Castellví), gx = e, qbar = b (ab), 2 = h (ha). (2 Dec 2026: gx = s in place of gx = e; see
 "Further reading, 2 Dec 2026".) They make the head gloss and the decode
 agree, but they were set after the measurement and need a new passage to be tested (#1014, point 6).
+
+Added at the integration of PR #1196 (3 Dec 2026, decision by Daniel Bourdeau): the further reading of 2 Dec 2026 also
+rests on two more values proposed after the test, both from one place each: **dl = a** (L04 #8, "torgar", proposed
+from context) and **8 pdd read as one pen figure = e** (L03 #31-32, "comensat", proposed from the head gloss
+"comensar"). Both words are probable and stay so until a new text tests the values.
 
 ## Transcription doubts
 
@@ -151,7 +182,7 @@ b/b6 and 7/7bar may be one sign each; L12 u against v in the same run elsewhere.
 - [x] clear-pages: the recto carries the glosses and the verso the address and docket.
 - [x] known-keys: the comparable 0024 letter uses a different system, as documented below.
 - [x] print: the prior-work search and the distinction from the published 0024 reading are recorded below.
-- [x] key-rebuild: five additional values proposed after the test are listed above.
+- [x] key-rebuild: seven additional values proposed after the test are listed above (five of 28 Nov, gx changed on 2 Dec; dl and 8 pdd added at the integration of PR #1196).
 - [x] retry: the cold check traced supplied letters and disputed signs back to the decode and revised the word ledger.
 
 The values after the test, and the holes in L01-L08, would be settled by a better image or by another letter of
