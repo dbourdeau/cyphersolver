@@ -229,7 +229,7 @@
   {
    "date": "2026-12-04",
    "kind": "transcription",
-   "what": "Declared second pass, not blind, by Claude Opus 5.5 on the archive PNG (second_pass_2026-12-04/): five sign changes in a layer over the frozen TRANSCRIPTION.tsv and the 1 Dec layer, frozen and time-stamped before the decode (FREEZE_SECONDPASS.txt): l.5 S16 S16? -> one S16 (которыхъ); l.8 the mark above the line read as S17 = л (писал); l.15 S16 -> S18 (two legs, not three) and the mark above the line read as S08 = т (разведыват, ь unwritten after a raised letter); l.16 the blot read as a heavily inked S08 = т (происходитъ). Not changed: the о/е signs of l.2 and l.3 (not settled on this image), сосланось and констянтинополя (the clerk's н and я are clear on the page). Decoded with the frozen KEY.tsv (DECODE_secondpass.txt, 772 letter signs) and recounted with v10_relabel.measure_text: 148 of 152 words = 0.974 (second pass; the first pass of record stays 144/152 = 0.947 unless the maintainers accept this one).",
+   "what": "Declared second pass, not blind, by Claude Opus 5.5 on the archive PNG (second_pass_2026-12-04/): five sign changes in a layer over the frozen TRANSCRIPTION.tsv and the 1 Dec layer, frozen before the decode (FREEZE_SECONDPASS.txt, clock 2026-12-03T14:28:56Z; decode freeze 14:30:55Z; md5/sha256 lists, no external time-stamp token; the files name the pass 4 Dec 2026, discrepancy with the clock unresolved): l.5 S16 S16? -> one S16 (которыхъ); l.8 the mark above the line read as S17 = л (писал); l.15 S16 -> S18 (two legs, not three) and the mark above the line read as S08 = т (разведыват, ь unwritten after a raised letter); l.16 the blot read as a heavily inked S08 = т (происходитъ). Not changed: the о/е signs of l.2 and l.3 (not settled on this image), сосланось and констянтинополя (the clerk's н and я are clear on the page). Decoded with the frozen KEY.tsv (DECODE_secondpass.txt, 772 letter signs) and recounted with v10_relabel.measure_text: 148 of 152 words = 0.974 (second pass; the first pass of record stays 144/152 = 0.947 unless the maintainers accept this one).",
    "result": "worked"
   },
   {
@@ -341,7 +341,7 @@
     "read_share": 0.974,
     "reading_review": {
      "grade": "B",
-     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); a separate session from the reader; PR #1221 integrated through PR #1225",
      "reader_kind": "model",
      "date": "2026-12-03",
      "note": "Read reading_secondpass.md as sentences: one continuous passage of chancery Russian (former decrees stand; conference protocols sent; the vice-chancellor's letter to the Shah to be forwarded; Kalushkin to watch the Shah and the Turks and Abdul Baki Khan's return from Constantinople), coherent from end to end, breaking off at line 20 on the unimaged leaf. 152 words, 148 sure (0.974): the second pass gives писал (l.8) and разведыват (l.15), which the sense wants, and которыхъ and происходитъ. Doubtful: the four holes (подтворждаютца and порсицкимъ, о/е sign not settled; сосланось and констянтинополя, clerk's slips) and the five second-pass shape calls, not checked by a person. Grade B, not A: no period clear or decipherment to read against (one is reported in the file but not seen)."
