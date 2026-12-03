@@ -133,7 +133,7 @@
   {
    "date": "2026-12-01",
    "kind": "reading",
-   "what": "16 words: 12 sure, 1 probable, 2 restored, 1 unresolved; 15/16 read by sense, about 90 letters; below the 300-character floor of the 95 % rule.",
+   "what": "16 words: 12 sure, 1 probable, 2 restored, 1 unresolved; 15/16 read by sense, about 90 letters; 12 of 16 sure (4 holes), so the short-text floor of the 19 Nov 2026 rule (at most 2 holes under 40 cipher words) does not apply.",
    "result": "partial",
    "technique": [
     "contextual inference"
@@ -172,6 +172,11 @@
     "detail": "48 groups only; no gloss on this letter and no second copy found in the volume"
    },
    {
+    "item": "The probable 'derer' and the restored de[m] and Kayser[lichen]: the cipher gives d-e-r-e-r (taken by sense), d-e and the name code KAYSER only",
+    "blocker": "too-short",
+    "detail": "the letters supplied are not in the cipher; a 48-group passage with no gloss gives no second occurrence to settle 'derer' (added in maintainer review, 3 Dec 2026)"
+   },
+   {
     "item": "Pre-registered key test failed (S = 0.739 < 0.85); the passage is too short to test the table again",
     "blocker": "too-short",
     "detail": "A fresh test needs a longer portion in the same code, e.g. Wachschlager 1700 (R0003744, images 083-085, about 600 groups)"
@@ -192,11 +197,11 @@
     "note": "Short passage: 16 words, about 90 letters. 12 sure, 1 probable ([?derer]), 2 restored (de[m], Kayser[lichen]), 1 unresolved ([...] for 10 112: 10 is a null in the original key, 112 = ne makes no word); 15/16 by sense, 12/16 sure. The pre-registered key test on it failed (S = 0.739 < 0.85).",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
      "reader_kind": "model",
-     "independent": false,
-     "date": "2026-12-02",
-     "note": "Read as German sentences 2 Dec 2026: one coherent clause continuing the clear sentence before it; one unread pair of groups, one probable and two restored words. Recorded by the agent that wrote the folder; not independent. The other maintainer may regrade."
+     "independent": true,
+     "date": "2026-12-03",
+     "note": "Read reading_27feb1699.md against decryption.txt and T-W1699.txt: one coherent German clause continuing the clear sentence before it ('und [?derer] Confidence [...] mit dem Hofe nicht wenig suspect und de[m] Kayser[lichen] Envoyé gefährlich ist'); the decryption reproduces the reading group by group. Re-checked the original-key comparison: research/dudout_dorffler1773/original_key/key_original.json values 45 of the 48 group occurrences (36 distinct), all as TABLE-C06; 3 (twice) and 10 are nulls. Doubtful: the single group 112 (ne) after 'Confidence' makes no word (12, a null, in pass B); 'derer' is probable by sense although the key gives d-e-r-e-r; de[m] and Kayser[lichen] supply letters the cipher does not carry. 12 of 16 words sure. B: coherent with holes. Replaces the review recorded on 2 Dec 2026 by the agent that wrote the folder (not independent). Images not seen by the reviewer."
     }
    }
   ],
