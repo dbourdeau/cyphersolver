@@ -60,3 +60,9 @@ Denis Fachard (ed.), *Legazioni, commissarie, scritti di governo*, VI (2011), pr
 - [V/125, document 276, pp. 505–507](https://www.portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/#np-4533)
 
 The 17 November decode was made before the edition was identified. A later comparison reported in PR #753 found 59% of letters in agreeing runs of at least three, against at most 7% in shuffled decodes. The printed text gives che where the provisional decode had come, and 300 where it proposed an unspecified number of thousands.
+
+## V/125 check of 3 December 2026 (catalogue 2910)
+- The leaf is BNCF Carte Machiavelli V/125, c. 252r, Teca image `idr=BNCF0003856940` (909 x 1266 px; no larger size offered by the viewer): clear heading "Summario di lra d'18 di", 14 cipher lines, then four lines ending "Bn valn Ex Palatio Florentie die 22 Augusti 1510".
+- Printed text: Fachard (2011), document 276, fetched from portalemachiavelli.it: the Dieci's summary of their letter of the 18th (thanks to the King, Pierfrancesco Tosinghi sent as orator to Rome on 14 August, the reply to Chaumont's herald on the troops for Lombardy, the Ferrara campaign, doubts about the Pope). This settles the open question in section 5: the summary is the letter of 18 August, and it is already published.
+- Opening checked by eye on the 3x crop: theta (la), rr (so), y (ma), aa (di), 9 (qua) agree with "La somma di quanto". This is not a measurement; no transcription of the page was made.
+- Not done: a full transcription and a scored comparison. Blocker: the 909 px image (the two earlier blind passes on V/131 agreed on 0.64 of signs); a higher-resolution copy from BNCF or Internet Culturale would be needed. The catalogue entry 2910 still lists the leaf as undeciphered and should be corrected to point to Fachard document 276.
