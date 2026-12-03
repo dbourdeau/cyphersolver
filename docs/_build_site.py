@@ -904,7 +904,9 @@ def readme_notes():
 def iceberg_counts(s):
     """iceberg.html: the write-up and open-catalogue counts in its last tier and closing line."""
     import _catalogue_page as C
-    n = {'open': sum(1 for e in C.DATA['entries'] if C.is_open(e)), 'pages': sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS)}
+    import _iceberg_page as IB
+    n = {'open': sum(1 for e in C.DATA['entries'] if C.is_open(e)), 'pages': sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS),
+         'leads': IB.lead_count(), 'entries': len(IB.entries(IB.load()))}
     return re.sub(r'<span data-ib="(\w+)">[\d,]+</span>', lambda m: f'<span data-ib="{m.group(1)}">{n[m.group(1)]:,}</span>' if m.group(1) in n else m.group(0), s)
 
 def readme_glance():
@@ -1411,6 +1413,7 @@ def share_image(slug, s):
     """The picture a shared link shows: the page's lead image, else its first figure, else the site's."""
     im = IMAGES.get(slug)
     if im: return im[0]
+    if slug == 'iceberg' and (HERE / 'iceberg_poster.png').is_file(): return 'iceberg_poster.png'   # _iceberg_page.py --poster
     m = re.search(r'<figure[^>]*>\s*(?:<a[^>]*>\s*)?<img\b[^>]*?\bsrc="([^"#?]+)"', s)
     return m.group(1) if m and not re.match(r'(?:https?:|data:|//)', m.group(1)) else 'hero_poster.png'
 
@@ -1640,7 +1643,7 @@ def process(path):
     s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '</head>', 1)
     # page scripts carry a hash of their own content, so an edit reaches browsers without a VERSION bump
-    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|catalogue-data|iceberg)\.js(?:\?[^"]*)?"',
+    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|catalogue-data|iceberg-try|iceberg)\.js(?:\?[^"]*)?"',
                lambda m: f'<script src="{m.group(1)}.js?v={hashlib.sha1((HERE / (m.group(1) + ".js")).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]}"', s)
     s = re.sub(r'<script src="site.js[^"]*"></script>\s*', '', s)
     s = s.replace('</body>', f'<script src="site.js?v={VERSION}"></script>\n</body>', 1)
@@ -1648,7 +1651,8 @@ def process(path):
     if slug in PAGE_STYLED and f'pg-{slug}' not in s.split('</head>')[-1][:200]:
         s = re.sub(r'<body([^>]*?)(?: class="([^"]*)")?>', lambda m: f'<body{m.group(1)} class="{(m.group(2) + " " if m.group(2) else "")}pg-{slug}">', s, count=1)
     if slug == 'iceberg':
-        s = iceberg_counts(s)
+        import _iceberg_page as IB               # its tier sections come from iceberg.json
+        s = iceberg_counts(IB.render(s, IMAGES))
     if slug == 'findings':
         s = list_findings(s)
     if slug == 'index':
@@ -1865,6 +1869,8 @@ if __name__ == '__main__':
                                         contrib=CONTRIB, author=shared_author('corrections')), 'curated entries')
     import _contributors_page as CP
     (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
+    import _iceberg_page as IB          # iceberg.html: a point for every write-up and open cipher, before the page takes their hash
+    print('iceberg: %d write-ups, %d open ciphers, %d leads counted, %d snips' % IB.build_data([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], PROFILES, IMAGES))
     done =[process(p) for p in sorted(HERE.glob('*.html'))]
     build_library()
     C.build_solve_pages()                       # docs/solve/<id>.html take the nav and footer from the built catalogue.html

@@ -1,5 +1,6 @@
 // The cipher iceberg (iceberg.html). A wide shot of a berg at sunset, then a red line runs down the iceberg whose
-// tiers hold the entries of the page. Everything is drawn here: no models, no images, no audio files.
+// tiers hold the entries of the page. The scene is drawn here, with no models and no audio files; the write-ups and
+// open ciphers of the site are points in the ice (iceberg-data.json), some with their cipher snip.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -23,7 +24,7 @@ tiers.forEach(t => t.lis.forEach((li, i) => items.push({
   title: $('summary b', li).innerHTML, yr: ($('summary .yr', li) || {}).textContent || '',
   body: $('.ib-body', li)
 })));
-const openN = (() => { const e = $('[data-ib="open"]'); return e ? parseInt(e.textContent.replace(/\D/g, ''), 10) || 1000 : 1000; })();
+const leadN = (() => { const e = $('[data-ib="leads"]'); return e ? parseInt(e.textContent.replace(/\D/g, ''), 10) || 300 : 300; })();
 
 try { localStorage.removeItem('ib-list'); } catch (e) {}   // the list switch was removed on 27 Nov 2026; forget a stored choice
 main: {
@@ -509,7 +510,7 @@ const letters = new THREE.Group(); scene.add(letters);
 }
 // tier 5: the leaf of Penn LJS 51, kept flat and readable
 leaf.userData.calm = true; leaf.scale.setScalar(1.35); placeProp(leaf, LEAF_Y, 0.12, 30);
-// the sea floor and one light for every open cipher
+// the sea floor and one light for every lead that sweeps have found and nobody has vetted yet
 const FLOOR = -140;
 {
   const g = new THREE.PlaneGeometry(900, 900, 90, 90); const p = g.attributes.position;
@@ -520,7 +521,7 @@ const FLOOR = -140;
   f.rotation.x = -Math.PI / 2; f.position.y = FLOOR; scene.add(f);
 }
 const lights = (() => {
-  const n = clamp(openN, 50, 4000), pos = new Float32Array(n * 3), seed = new Float32Array(n);
+  const n = clamp(leadN, 50, 4000), pos = new Float32Array(n * 3), seed = new Float32Array(n);
   for (let i = 0; i < n; i++) { const a = Math.random() * Math.PI * 2, r = 16 + Math.pow(Math.random(), 0.7) * 150;
     const x = Math.cos(a) * r, z = Math.sin(a) * r; pos.set([x, FLOOR + fbm(x * 0.012, -z * 0.012, 2.2, 3) * 9 + 0.6, z], i * 3); seed[i] = Math.random(); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('seed', new THREE.BufferAttribute(seed, 1));
@@ -595,6 +596,191 @@ const gulls = (() => {
   return { l, pos, b };
 })();
 
+/* ------------------------------------------------------------------ the dive log: what this browser has opened */
+const LOGK = 'ib-log', log = { e: [], w: [], o: [] };
+try { const s = JSON.parse(localStorage.getItem(LOGK) || '{}'); for (const k in log) if (Array.isArray(s[k])) log[k] = s[k].map(String); } catch (e) {}
+function logShow() { const n = $('#ib-logn'); if (n) n.textContent = `${items.filter(it => log.e.includes(it.id)).length}/${items.length}`; }
+function logAdd(k, id) { id = String(id); if (log[k].includes(id)) return; log[k].push(id); try { localStorage.setItem(LOGK, JSON.stringify(log)); } catch (e) {} logShow(); }
+logShow();
+
+/* ------------------------------------------------------------------ the corpus: every write-up and open cipher, in the ice */
+// iceberg-data.json (docs/_iceberg_page.py) has one record for each write-up and each open catalogue entry. Each is a
+// point on the ice: warm where the text was deciphered, cold where it was not. "Depth by" re-sorts them: by the tier of
+// the story, by year, by outcome method or by archive. Bands are sized by surface area, so the density is even.
+const TAU = Math.PI * 2, stageEl = $('#ib-stage'), tipEl = $('#ib-tip');
+const AREA = (() => { const ys = [], as = []; let acc = 0; for (let y = 9; y >= -116; y -= 0.5) { ys.push(y); as.push(acc); acc += avgR(y - 0.25) * 0.5; } return { ys, as }; })();
+function areaAt(y) { const i = clamp((9 - y) / 0.5, 0, AREA.ys.length - 1), k = Math.floor(i); return lerp(AREA.as[k], AREA.as[Math.min(k + 1, AREA.as.length - 1)], i - k); }
+function yAtArea(a) { let lo = 0, hi = AREA.as.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (AREA.as[m] <= a) lo = m; else hi = m; }
+  return lerp(AREA.ys[lo], AREA.ys[hi], clamp((a - AREA.as[lo]) / Math.max(1e-6, AREA.as[hi] - AREA.as[lo]), 0, 1)); }
+const hash = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const LIT = { ct: 1, extpt: 1, adjpt: 1, extkey: 1, known: 1, deciph: 1, na: 0.35, notsolved: 0 };
+const OUTCOMES = ['ct', 'extpt', 'adjpt', 'extkey', 'known', 'deciph', 'na', 'notsolved', 'open'];
+const MODES = ['story', 'year', 'outcome', 'archive'];
+const corpus = { recs: [], groups: [], byY: [], mode: 'story', tween: 1, ready: false, geo: null, mat: null, methods: {}, repos: [], snips: {} };
+const coarse = matchMedia('(pointer: coarse)').matches;
+
+function seat(r, a, y) {                 // put a record on the ice at angle a, height y
+  if (y > 0) y = Math.min(y, colH(a) * 0.8);
+  const R = surfR(a, y) + 0.5, x = Math.cos(a) * R, z = Math.sin(a) * R, P = corpus.geo.attributes.position.array;
+  r.p.set(x, y, z); r.ca = a; P[r.i * 3] = x; P[r.i * 3 + 1] = y; P[r.i * 3 + 2] = z;
+  if (r.slab) { const m = r.slab.mesh, c = Math.cos(a), s = Math.sin(a); m.position.set(x + c * 0.5, y, z + s * 0.5); m.lookAt(x + c * 9, y, z + s * 9); }
+}
+function fill(list, ya, yb) {            // spread a list evenly over the band of ice between two heights
+  const A0 = areaAt(ya), A1 = areaAt(yb), n = list.length;
+  list.forEach((r, i) => { r.ty = yAtArea(lerp(A0, A1, (i + 0.5 + (r.h - 0.5) * 0.9) / n)); r.ta = (i * 2.399963 + r.h2 * 0.9) % TAU; });
+}
+function layout(mode, animate = true) {
+  const R = corpus.recs, groups = [], rnd = (a, b) => a.h - b.h;
+  if (mode === 'story') {
+    tiers.forEach(t => { const l = R.filter(r => r.tier === t.n).sort(rnd); if (!l.length) return;
+      fill(l, t.y0 > 1 ? 6 : Math.min(t.y0, 0) - 0.8, t.y1 + 0.6); groups.push({ label: `Tier ${t.n}, ${t.name.toLowerCase()}`, list: l }); });
+  } else {
+    let parts = [];
+    if (mode === 'year') parts = [['', R.slice().sort((a, b) => (b.year || -1e9) - (a.year || -1e9) || a.h - b.h)]];
+    else if (mode === 'outcome') parts = OUTCOMES.map(m => [m === 'open' ? 'Open in the catalogue' : (corpus.methods[m] || m).replace(/^./, c => c.toUpperCase()), R.filter(r => r.m === m).sort(rnd)]);
+    else {
+      const tot = {}; R.forEach(r => { tot[r.repo] = (tot[r.repo] || 0) + 1; });
+      const other = corpus.repos.findIndex(x => x[0] === 'unidentified');
+      const top = Object.keys(tot).map(Number).filter(k => k !== other).sort((a, b) => tot[b] - tot[a]).slice(0, 9);
+      const byLit = (a, b) => b.lit - a.lit || a.h - b.h;       // the deciphered ones first: each archive shows how much of it is lit
+      parts = top.map(k => [corpus.repos[k][1], R.filter(r => r.repo === k).sort(byLit)]);
+      parts.push(['Other archives', R.filter(r => !top.includes(r.repo)).sort(byLit)]);
+    }
+    const n = R.length, A0 = areaAt(-1.5), A1 = areaAt(-115); let acc = 0;
+    parts.forEach(([label, l]) => { if (!l.length) return;
+      fill(l, yAtArea(lerp(A0, A1, acc / n)), yAtArea(lerp(A0, A1, (acc + l.length) / n))); acc += l.length; groups.push({ label, list: l }); });
+  }
+  groups.forEach(g => { g.n = g.list.length; g.lit = g.list.filter(r => r.lit >= 0.6).length; g.y0 = Math.max(...g.list.map(r => r.ty)); g.y1 = Math.min(...g.list.map(r => r.ty)); });
+  corpus.groups = groups; corpus.mode = mode; corpus.byY = R.slice().sort((a, b) => b.ty - a.ty);
+  R.forEach(r => { r.fa = r.a === undefined ? r.ta : r.a; r.fy = r.y === undefined ? r.ty : r.y; });
+  corpus.tween = animate && !REDUCE ? 0 : 1;
+  if (corpus.tween === 1) { R.forEach(r => { r.a = r.ta; r.y = r.ty; seat(r, r.a, r.y); }); corpus.geo.attributes.position.needsUpdate = true; }
+}
+
+/* cipher snips frozen in the ice: the lead image of a write-up, loaded when the camera comes near */
+const slabs = [], slabGeo = new THREE.PlaneGeometry(1, 1), texLoader = new THREE.TextureLoader();
+function slabOBC(sh) {
+  fogOBC(sh);
+  sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', `#include <map_fragment>
+  #ifdef USE_MAP
+  { vec2 q = vMapUv; float e = smoothstep(0.0, 0.07, q.x) * smoothstep(1.0, 0.93, q.x) * smoothstep(0.0, 0.1, q.y) * smoothstep(1.0, 0.9, q.y);
+    diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.62, 0.86, 1.0), 0.05 + 0.4 * (1.0 - e)); diffuseColor.a *= e; }
+  #endif`);
+}
+function initSlabs() {
+  const have = corpus.recs.filter(r => r.k === 'w' && r.img && corpus.snips[r.id]);
+  const pick = have.filter(r => r.tier < 5), rest = have.filter(r => r.tier >= 5), want = Math.max(0, (SMALL ? 10 : 22) - pick.length);
+  for (let k = 0; k < want && rest.length; k++) pick.push(rest[Math.floor((k + 0.5) * rest.length / want)]);     // every so-manieth, in the order of the years
+  pick.forEach(r => {
+    const mat = new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, depthWrite: false, color: 0xf2f8fc, opacity: 0 });
+    mat.onBeforeCompile = slabOBC;
+    const mesh = new THREE.Mesh(slabGeo, mat); mesh.visible = false; mesh.renderOrder = 4; scene.add(mesh);
+    r.slab = { mesh, mat, state: 0 }; slabs.push(r);
+  });
+}
+function loadSlab(r) {
+  r.slab.state = 1;
+  texLoader.load(corpus.snips[r.id][0], tex => {
+    tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+    const asp = tex.image.width / Math.max(1, tex.image.height); let h = 15 / asp, w = 15; if (h > 9) { h = 9; w = h * asp; }
+    r.slab.mesh.scale.set(w, h, 1); r.slab.mat.map = tex; r.slab.mat.needsUpdate = true; r.slab.mesh.visible = true; r.slab.state = 2;
+  }, undefined, () => { r.slab.state = 3; });
+}
+
+function initCorpus(d, snips) {
+  corpus.methods = d.methods || {}; corpus.repos = d.repos || []; corpus.snips = snips || {};
+  d.w.forEach(([id, title, year, m, part, tier, repo, img]) => corpus.recs.push({ k: 'w', id, title, year, m, part, tier, repo, img, lit: LIT[m] === 1 && part ? 0.6 : (LIT[m] || 0) }));
+  d.o.forEach(([id, year, title, repo]) => corpus.recs.push({ k: 'o', id, title, year, m: 'open', tier: 7, repo, lit: 0 }));
+  const n = corpus.recs.length, lit = new Float32Array(n), seed = new Float32Array(n), idx = new Float32Array(n);
+  corpus.recs.forEach((r, i) => { r.i = i; r.h = hash(i + 1); r.h2 = hash(i * 3 + 7); r.p = new THREE.Vector3(); lit[i] = r.lit; seed[i] = r.h2; idx[i] = i; });
+  const g = corpus.geo = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3)); g.setAttribute('aLit', new THREE.BufferAttribute(lit, 1));
+  g.setAttribute('aSeed', new THREE.BufferAttribute(seed, 1)); g.setAttribute('aIdx', new THREE.BufferAttribute(idx, 1));
+  corpus.mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    uniforms: { ...U, uPx: { value: renderer.getPixelRatio() }, uHot: { value: -1 }, uSel: { value: -1 }, uShow: { value: 0 } },
+    vertexShader: /* glsl */`attribute float aLit, aSeed, aIdx; uniform float uTime, uPx, uHot, uSel, uShow, uFogDen; varying vec3 vC; varying float vA;
+      void main(){
+        vec4 mv = modelViewMatrix * vec4(position, 1.0); float d = length(mv.xyz);
+        mv.xyz *= 1.0 - min(0.5, 1.4 / d);                    // towards the eye, clear of the facets of the ice
+        gl_Position = projectionMatrix * mv;
+        float facing = dot(normalize(vec3(position.x, 0.0, position.z)), normalize(cameraPosition - position));
+        float hot = min(1.0, step(abs(aIdx - uHot), 0.5) + step(abs(aIdx - uSel), 0.5));
+        float tw = 0.82 + 0.18 * sin(uTime * (0.8 + aSeed * 1.6) + aSeed * 50.0);
+        vec3 c = vec3(0.26, 0.56, 1.0) * 0.6;                                             // unread: cold
+        if (aLit > 0.5) c = vec3(1.0, 0.72, 0.34) * (0.35 + 0.85 * aLit) * tw;              // deciphered, or in part: warm
+        else if (aLit > 0.2) c = vec3(0.8, 0.86, 0.92) * 0.45;                            // not a cipher after all: pale
+        vC = mix(c, vec3(1.0, 0.3, 0.24) * 1.8, hot);
+        float fog = cameraPosition.y < 0.0 ? exp(-d * uFogDen * 1.1) : (position.y < 0.0 ? 0.3 : 0.9);
+        vA = smoothstep(-0.05, 0.3, facing) * fog * uShow;
+        gl_PointSize = uPx * (aLit > 0.5 ? 560.0 : 400.0) * (1.0 + hot * 0.9) / d;
+      }`,
+    fragmentShader: /* glsl */`varying vec3 vC; varying float vA;
+      void main(){ float d = length(gl_PointCoord - 0.5); float core = smoothstep(0.16, 0.05, d), halo = smoothstep(0.5, 0.0, d);
+        gl_FragColor = vec4(vC * (core * 1.3 + halo * halo * 0.6) * vA, 1.0); }` });
+  const pts = new THREE.Points(g, corpus.mat); pts.frustumCulled = false; pts.renderOrder = 3; scene.add(pts);
+  initSlabs();
+  const by = new URLSearchParams(location.search).get('by');
+  layout(MODES.includes(by) ? by : 'story', false);
+  modeBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === corpus.mode)));
+  corpus.ready = true; body.classList.add('ib-corpus');
+  fromHash();
+}
+const modeBtns = $$('#ib-modes button');
+function setMode(m) {
+  if (!corpus.ready || !MODES.includes(m) || m === corpus.mode) return;
+  layout(m); modeBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === m)));
+  const q = new URLSearchParams(location.search); if (m === 'story') q.delete('by'); else q.set('by', m);
+  history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash); lensKey = null; sound.tick();
+}
+modeBtns.forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+
+/* pointing at a record */
+let ptr = null, hotRec = null, lensKey = null, lensN = 0; const pv = new THREE.Vector3();
+function pick(x, y) {
+  let best = null, bd = 1e9; const c = camera.position;
+  for (const r of corpus.recs) {
+    if (Math.abs(r.p.y - c.y) > 32 || r.p.x * (c.x - r.p.x) + r.p.z * (c.z - r.p.z) < 0) continue;
+    pv.copy(r.p).project(camera); if (pv.z > 1) continue;
+    const dx = (pv.x * 0.5 + 0.5) * W - x, dy = (-pv.y * 0.5 + 0.5) * H - y, d = dx * dx + dy * dy;
+    if (d < (r.slab && r.slab.state === 2 ? 1500 : coarse ? 520 : 200) && d < bd) { bd = d; best = r; }
+  }
+  return best;
+}
+const recKind = r => r.k === 'w' ? (corpus.methods[r.m] || 'write-up') + (r.part ? ', in part' : '') : 'open, unread';
+function setHot(r) {
+  if (r === hotRec) return; hotRec = r; corpus.mat.uniforms.uHot.value = r ? r.i : -1; canvas.style.cursor = r ? 'pointer' : '';
+  tipEl.hidden = !r; if (!r) return;
+  tipEl.textContent = ''; const s = document.createElement('small'); s.textContent = (r.year ? Math.floor(r.year) + ' · ' : '') + recKind(r); tipEl.append(s, r.title); sound.tick();
+}
+addEventListener('pointermove', e => { ptr = e.target === canvas && e.pointerType !== 'touch' ? [e.clientX, e.clientY] : null; });
+canvas.addEventListener('pointerleave', () => { ptr = null; });
+canvas.addEventListener('click', e => { if (!corpus.ready) return; const r = pick(e.clientX, e.clientY); if (r) openRec(r); });
+
+function lens(cy) {                     // what the ice holds at the camera's depth
+  const yp = cy - 2.5; let s = '';
+  if (yp < 0 && corpus.mode === 'year') { const a = corpus.byY; let lo = 0, hi = a.length - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (a[m].ty > yp) lo = m + 1; else hi = m; }
+    s = a[lo] ? (a[lo].year ? `Letters of about ${Math.floor(a[lo].year)}` : 'Undated') : ''; }
+  else if (yp < 8) { const g = corpus.groups.find(g => yp <= g.y0 + 0.8 && yp >= g.y1 - 0.8);
+    if (g) s = `${g.label}: ${g.n.toLocaleString('en')} in the ice, ${g.lit.toLocaleString('en')} deciphered`; }
+  if (s !== lensKey) { lensKey = s; $('#ib-lens-t').textContent = s; $('#ib-lens').classList.toggle('on', !!s); }
+}
+function corpusFrame(dt, cy, vis) {
+  if (!corpus.ready) return;
+  if (corpus.tween < 1) {                // records glide over the ice to their new places
+    corpus.tween = Math.min(1, corpus.tween + dt / 1.6); const e = smooth(0, 1, corpus.tween);
+    corpus.recs.forEach(r => { r.a = r.fa + angD(r.ta, r.fa) * e; r.y = lerp(r.fy, r.ty, e); seat(r, r.a, r.y); });
+    if (corpus.tween === 1) corpus.recs.forEach(r => { r.a = r.ta; r.y = r.ty; });
+    corpus.geo.attributes.position.needsUpdate = true;
+  }
+  corpus.mat.uniforms.uShow.value = vis;
+  if (ptr && vis > 0.5) { setHot(pick(ptr[0], ptr[1])); if (hotRec) tipEl.style.transform = `translate(${Math.min(ptr[0] + 14, W - 260)}px,${ptr[1] + 16}px)`; } else setHot(null);
+  slabs.forEach(r => { const s = r.slab; if (!s.state && Math.abs(r.p.y - cy) < 30 && vis > 0.3) loadSlab(r);
+    if (s.state === 2) s.mat.opacity += (vis * 0.96 - s.mat.opacity) * Math.min(1, dt * 3); });
+  if (++lensN % 8 === 0) lens(cy);
+}
+if (stageEl.dataset.corpus) Promise.all([fetch(stageEl.dataset.corpus).then(r => r.json()), fetch(stageEl.dataset.snips).then(r => r.json()).catch(() => ({}))])
+  .then(([d, s]) => initCorpus(d, s)).catch(() => {});
+
 /* ------------------------------------------------------------------ labels */
 const labLayer = $('#ib-labels'), leads = $('#ib-leads');
 const SVGNS = 'http://www.w3.org/2000/svg';
@@ -608,6 +794,7 @@ items.forEach(it => {
   it.p = surfP(it.a, y, 0.3); it.n = new THREE.Vector3(Math.cos(it.a), 0, Math.sin(it.a));
   const b = document.createElement('button'); b.type = 'button'; b.className = 'ib-lab' + (y > 0 ? ' above' : ''); b.tabIndex = -1;
   b.innerHTML = `<small>${it.yr}</small>${it.title}`; b.addEventListener('click', () => openCard(it));
+  if (log.e.includes(it.id)) { it.seen = true; b.classList.add('seen'); }
   b.addEventListener('mouseenter', () => { it.hot = true; sound.tick(); }); b.addEventListener('mouseleave', () => { it.hot = false; });
   labLayer.appendChild(b); it.el = b;
   it.ln = document.createElementNS(SVGNS, 'line'); it.dot = document.createElementNS(SVGNS, 'circle'); it.dot.setAttribute('r', '3');
@@ -621,24 +808,69 @@ items.forEach(it => {
 /* ------------------------------------------------------------------ card */
 const card = $('#ib-card');
 let cur = null;
+function cardOpen(kind, k, title, asHtml) {          // an empty card of one kind: entry, rec (a point in the ice), try, log
+  card.dataset.kind = kind; cur = null; if (corpus.mat) corpus.mat.uniforms.uSel.value = -1;
+  $('#ib-card-k').textContent = k; const t = $('#ib-card-t'); if (asHtml) t.innerHTML = title; else t.textContent = title;
+  const b = $('#ib-card-b'); b.textContent = ''; b.className = ''; card.hidden = false; card.scrollTop = 0; $('#ib-share').textContent = 'Copy link';
+  return b;
+}
 function openCard(it, push = true) {
-  cur = it; it.seen = true; it.el.classList.add('seen');
-  $('#ib-card-k').textContent = `Tier ${it.t.n} · ${it.t.name} · ${it.yr}`;
-  $('#ib-card-t').innerHTML = it.title;
-  $('#ib-card-b').innerHTML = it.body.innerHTML;
+  const b = cardOpen('entry', `Tier ${it.t.n} · ${it.t.name} · ${it.yr}`, it.title, true);
+  cur = it; it.seen = true; it.el.classList.add('seen'); logAdd('e', it.id);
+  b.innerHTML = it.body.innerHTML;
   const k = items.indexOf(it); $('#ib-prev').disabled = k === 0; $('#ib-next').disabled = k === items.length - 1;
-  card.hidden = false; card.scrollTop = 0;
-  if (push) history.replaceState(null, '', '#' + it.id);
+  if (push) history.replaceState(null, '', location.pathname + location.search + '#' + it.id);
   sound.chime(it.t.n);
 }
-function closeCard() { card.hidden = true; cur = null; history.replaceState(null, '', location.pathname + location.search); }
+const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const link = (href, text) => { const a = mk('a', '', text); a.href = href; return a; };
+function openRec(r, push = true) {                    // a write-up or an open cipher, from its point in the ice
+  const b = cardOpen('rec', (r.k === 'w' ? 'Write-up' : 'Open cipher') + (r.year ? ' · ' + Math.floor(r.year) : ''), r.title);
+  corpus.mat.uniforms.uSel.value = r.i;
+  const repo = corpus.repos[r.repo] || [], where = !repo[1] || repo[0] === 'unidentified' ? '' : repo[1] + (repo[2] && !repo[1].includes(repo[2]) ? ', ' + repo[2] : '');
+  if (r.k === 'w') {
+    const sn = corpus.snips[r.id];
+    if (sn) { const f = mk('figure', 'ib-fig'), a = link(r.id + '.html', ''), im = new Image(); im.src = sn[0]; im.alt = sn[1]; a.append(im); f.append(a, mk('figcaption', '', sn[1] + '. ' + sn[2])); b.append(f); }
+    b.append(mk('p', '', `Outcome: ${recKind(r)}.` + (where ? ` Archive: ${where}.` : '')));
+    const p = mk('p', 'ib-site'); p.append(link(r.id + '.html', 'On this site: the full write-up')); b.append(p);
+  } else {
+    b.append(mk('p', '', 'No reading of this one is known. It is in the catalogue of open ciphers' + (where ? `, and the original is at ${where}` : '') + '.'));
+    const p = mk('p', 'ib-site'); p.append(link(`solve/${r.id}.html`, 'On this site: what is known about it, and where the images are')); b.append(p);
+    const q = mk('p', 'ib-site'); q.append(link('contribute.html', 'Send a reading, or part of one')); b.append(q);
+  }
+  if (push) history.replaceState(null, '', location.pathname + location.search + '#' + (r.k === 'w' ? 'w-' : 'c-') + r.id);
+  logAdd(r.k === 'w' ? 'w' : 'o', r.id); sound.chime(r.tier || 5);
+}
+function openTry(d) {                                 // the hands-on stop of a tier (iceberg-try.js)
+  const t = tiers.find(t => t.sec.contains(d)), label = $('summary', d).textContent.replace(/^\s*Try it\s*/, '');
+  const b = cardOpen('try', `Tier ${t.n} · Try it`, label.replace(/^./, c => c.toUpperCase()));
+  window.ibTry.mount(d.dataset.try, b); sound.chime(t.n);
+}
+$$('details.ib-try').forEach(d => $('summary', d).addEventListener('click', e => { if (!window.ibTry) return; e.preventDefault(); openTry(d); }));
+function openLog() {
+  const seen = items.filter(it => log.e.includes(it.id)).length;
+  const b = cardOpen('log', 'Dive log', `${seen} of ${items.length} entries opened`);
+  b.append(mk('p', '', `In the ice you have opened ${log.w.length} write-up${log.w.length === 1 ? '' : 's'} and ${log.o.length} open cipher${log.o.length === 1 ? '' : 's'}. The log is kept in this browser only.`));
+  tiers.forEach(t => { const its = items.filter(it => it.t === t);
+    b.append(mk('h4', 'ib-log-h', `Tier ${t.n} · ${t.name} · ${its.filter(it => log.e.includes(it.id)).length}/${its.length}`));
+    const ul = mk('ul', 'ib-log'); its.forEach(it => { const li = mk('li', log.e.includes(it.id) ? 'seen' : ''), bt = mk('button'); bt.type = 'button'; bt.innerHTML = it.title;
+      bt.addEventListener('click', () => { openCard(it); scrollToU(it.u); }); li.append(bt); ul.append(li); }); b.append(ul); });
+  const fg = mk('button', 'ib-forget', 'Forget my log'); fg.type = 'button';
+  fg.addEventListener('click', () => { log.e = []; log.w = []; log.o = []; try { localStorage.removeItem(LOGK); } catch (e) {} items.forEach(it => { it.seen = false; it.el.classList.remove('seen'); }); logShow(); openLog(); });
+  b.append(fg);
+}
+$('#ib-logbtn').addEventListener('click', openLog);
+$('#ib-share').addEventListener('click', e => { const bt = e.currentTarget, done = () => { bt.textContent = 'Link copied'; };
+  if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, () => { bt.textContent = location.href; }); else bt.textContent = location.href; });
+function closeCard() { card.hidden = true; cur = null; if (corpus.mat) corpus.mat.uniforms.uSel.value = -1; history.replaceState(null, '', location.pathname + location.search); }
 $('#ib-card-x').onclick = closeCard;
 $('#ib-prev').onclick = () => { const it = items[items.indexOf(cur) - 1]; if (it) { openCard(it); scrollToU(it.u); } };
 $('#ib-next').onclick = () => { const it = items[items.indexOf(cur) + 1]; if (it) { openCard(it); scrollToU(it.u); } };
 addEventListener('keydown', e => {
   if (card.hidden) return;
-  if (e.key === 'Escape') closeCard();
-  else if (e.key === 'ArrowRight' && !$('#ib-next').disabled) $('#ib-next').click();
+  if (e.key === 'Escape') { closeCard(); return; }
+  if (!cur || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;      // the arrows belong to a field being typed in
+  if (e.key === 'ArrowRight' && !$('#ib-next').disabled) $('#ib-next').click();
   else if (e.key === 'ArrowLeft' && !$('#ib-prev').disabled) $('#ib-prev').click();
 });
 function scrollToU(u) { scrollTo({ top: yOfU(u), behavior: REDUCE ? 'auto' : 'smooth' }); }
@@ -791,6 +1023,7 @@ function frame(now) {
     gp.set([x + px * w, y + fl, z + pz * w, x + px * 0.25, y - 0.05, z + pz * 0.25, x - px * 0.25, y - 0.05, z - pz * 0.25, x - px * w, y + fl, z - pz * w], i * 12); });
   gulls.l.geometry.attributes.position.needsUpdate = true; gulls.l.visible = !under;
   rings.forEach(r => { r.line.material.opacity = 0.18 + 0.5 * (1 - smooth(4, 20, Math.abs(r.y - cy))); });
+  corpusFrame(dt, cy, b3);
 
   renderer.render(scene, camera);
   labels(u, cy, b3);
@@ -851,6 +1084,11 @@ requestAnimationFrame(frame);
 
 // a link to one entry opens it
 function fromHash() { const id = location.hash.slice(1); const it = items.find(x => x.id === id);
-  if (it) { measure(); scrollTo({ top: yOfU(it.u), behavior: 'auto' }); uS = it.u; setTimeout(() => openCard(it, false), 400); } }
+  if (it) { measure(); scrollTo({ top: yOfU(it.u), behavior: 'auto' }); uS = it.u; setTimeout(() => openCard(it, false), 400); return; }
+  if (!corpus.ready || !/^[wc]-/.test(id)) return;       // a write-up (#w-slug) or an open cipher (#c-id) in the ice
+  const r = corpus.recs.find(r => r.k === (id[0] === 'w' ? 'w' : 'o') && String(r.id) === id.slice(2)); if (!r || hashRec === r) return;
+  measure(); const u = uOfY(clamp(r.ty + 2, -110, 8)); r.a = r.ta = theta(u) + 0.3; r.y = r.ty; seat(r, r.a, r.y); corpus.geo.attributes.position.needsUpdate = true;
+  scrollTo({ top: yOfU(u), behavior: 'auto' }); uS = u; hashRec = r; setTimeout(() => openRec(r, false), 400); }
+let hashRec = null;
 addEventListener('load', fromHash); addEventListener('hashchange', fromHash);
 }
