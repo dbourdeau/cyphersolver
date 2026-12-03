@@ -1,10 +1,17 @@
-# Stenbock's petition, group-by-group reading (C04, 27 Oct 2026), aligned on petition_transcription.txt.
+# Stenbock's petition, group-by-group reading, version 2 (3 Dec 2026), aligned on petition_transcription.txt.
+# v2 = the C04 reading of 27 Oct 2026 (filed in PR #645) + the proposals of an independent reading by Fable (Anthropic API, run of
+#   11 Nov 2026) + p. 705 as read after the second proposal measured once on that held-out page (evidence/fable_lot5/).
+#   Every reading or value that rests on Fable alone is P (probable) and says so in the support column: "independent reading by
+#   Fable (Anthropic API), not checked by a person". Fable had received our C04 reading, so nothing was promoted to S because Fable
+#   repeats it. 91 of 494 rows differ from C04; the rest are unchanged.
 # Columns: line <TAB> groups (in the order of the N line) <TAB> reading <TAB> status <TAB> support
 # Status of the word (applied to all its groups): S = sure (value established by >= 2 independent words, or by Erlund's gloss,
 #   or by the Malmström 1901 crib, AND the whole word attested); P = probable (one context only, or a value corrected from a
-#   copying slip, or alphabetical interval + sense); U = unresolved. A group followed by "!" is downgraded S -> P.
-# Support: E = Erlund's gloss; M = Malmström 1901 quotation; K = clear context; α = alphabetical order of the one-part code.
-# Counts (petition_counts.txt): all pages 974/1,192 groups S+P = 81.7%; outside the held-out p. 705, 844/1,014 = 83.2%.
+#   copying slip, or alphabetical interval + sense, or Fable alone); R = restored from the sense only; U = unresolved.
+#   MIX:a,b,... = status group by group. A group followed by "!" is downgraded S -> P.
+# Support: E = Erlund's gloss; M = Malmström 1901 quotation; K = clear context; α = alphabetical order of the one-part code;
+#   grid = the ba-wu consonant x vowel grid of groups 99-182 (Fable's proposal).
+# Counts (petition_counts.txt), sure first: all pages 720/1,192 groups sure (60.4%); sure + probable 1,087/1,192 (91.2%).
 698.1	694	Major	S	E
 698.1	170 45 40 179 80 53 153 52 164	Silfwersparre	S	E “Sylverspare”; K
 698.2	655 87	krigs	S	E
@@ -25,20 +32,20 @@
 698.7	175	ti-	S	E “tienst”
 699.1	39 47 91	-enst	S	E; copy “4791” = 47·91 (Brice)
 699.1	121 29 263!	giöra	S	E; 263 for 163 (Brice: 263 written)
-699.2	608	‹608›	U	α (hertog 597 – hunger 611)
-699.2	129 274 59	-ialigt	P	K
+699.2	608	hug-	P	independent reading by Fable (Anthropic API), not checked by a person: α hertog597<hug<hunger611; cf. 707.5 hug-nad
+699.2	129 274 59	-{ne}ligt	P	independent reading by Fable (Anthropic API), not checked by a person: “något hugneligt”; 129 for 149 (ne); E “‹fingerligt›”
 699.2	100 80 82! 59	berä{t}t	P	E “brattia”; 82 only
-699.3	373 48	{wor}o	P	context “remonstrationer … woro fåfänge”; E “är”
+699.3	373 48	äro	P	independent reading by Fable (Anthropic API), not checked by a person: E “är”; α at366<är<barn384
 699.3	40 33 74 66 47 75 39	fåfänge	S	K (all values established)
 699.3	547 73 59	folket	S	E
-699.4	921 45 267	{stäl}ling	P	E “Stilling”; α (skrif 920 – still 956)
+699.4	921 45 267	{skil}ling	P	independent reading by Fable (Anthropic API), not checked by a person: E “Stilling”; α: possible inversion (skrif920)
 699.4	997	til	S	E
 699.4	60	u-	S	K
 699.5	49 154 42 66 45 139	-ppehälle	S	K (139 = le: behållen, förledet)
 699.5	473	danske	S	E
 699.5	‹x›	‹x›	U	not read
-699.6	125 72	‹he·d›	U	E “fünd”; not read
-699.6	40 79 66 81 41 216	‹fländ›ande	U	E “slängande”
+699.6	125 72	{hu}d-	P	independent reading by Fable (Anthropic API), not checked by a person: 125 for 128 (hu, grid)
+699.6	40 79 66 81 41 216	-flängande	P	independent reading by Fable (Anthropic API), not checked by a person: hudflängande; E “…slängande”
 699.6	611	hunger	S	E
 699.6	40 32 47	fän-	S	E “fängsel”
 699.7	41 243	-gsel	S	E
@@ -47,7 +54,7 @@
 699.8	764	och	S	E
 699.8	1002 177 164 80	tortuer	S	E “Tortuer”
 699.8	59 108 47 47 75 149	‹t·108·n·n·g·ne›	U	E “främingen”
-699.9	982	‹982›	U	α (still 956 – tal 983) : {taga} ?
+699.9	982	{taga}	P	independent reading by Fable (Anthropic API), not checked by a person: E “tage”; α still956<taga<tal983
 699.9	175 39 81 57	tienst	S	E
 699.9	618	iag	S	E
 699.9	907	sielf	S	E
@@ -65,17 +72,17 @@
 700.2	48! 140 59	-llit	P	48 for 45 (l) probable
 700.2	618	iag	S	E
 700.2	121 29 163	giöra	S	E
-700.3	557	fruktan	S	E
-700.3	220	{för}	P	E “för”; 220 obscure elsewhere
-700.3	710	{mig}	P	α (med 705 – mig 712); E “min”
+700.3	557	frukt-	S	independent reading by Fable (Anthropic API), not checked by a person: E; α
+700.3	220	-an	P	independent reading by Fable (Anthropic API), not checked by a person: 220 = an (cf. 700.4)
+700.3	710	{mehr}	P	independent reading by Fable (Anthropic API), not checked by a person: α med705<…<mig712; E “större än”; weak
 700.3	802	persohn	P	α; E “‹kr›ohn”
 700.4	59 97 163 81 150 294	tyranniske	S	E
-700.4	220	‹220›	U	E “animosité”
-700.5	43 140 170 300	‹i·li·si·300›	U	not read
+700.4	220	an-	P	independent reading by Fable (Anthropic API), not checked by a person: E “animosité”
+700.5	43 140 170 300	-i-{mo}-si-tet	P	independent reading by Fable (Anthropic API), not checked by a person: E “animosité”; 140 for 146 (mo); 300 = tet (α)
 700.5	717	min	S	E
 700.5	60 53 138	usla	P	K
 700.6	40 33 81 260 293	fångenskap	S	E
-700.6	39 93	ei	P	K
+700.6	39 93	-et	P	independent reading by Fable (Anthropic API), not checked by a person: 93 = t
 700.6	319	af	S	E
 700.6	30	Ch-	S	E; Brice 30
 700.7	65 41 165 81	-agrin	S	E “Chagrin”
@@ -98,31 +105,31 @@
 700.13	93	i	S	E
 700.13	nn	Finland	S	E
 700.13	764	och	S	E
-700.13	99 373	‹ba·373›	U	E “Kommeren” (Pommern ?)
+700.13	99 373	[Pommern] är	MIX:R,P	independent reading by Fable (Anthropic API), not checked by a person: E “Kommeren är handt”; “99” = letter code misread?; 373 = är
 700.13	70 32 47 72 59	händt	S	E
 700.13	583	Gud	S	E; M
 700.13	57	st-	S	M “Gud stäcke”
 700.14	66 35 132 39	-äcke	S	M (132 = k)
 700.14	550 320 301	föraktlig-	P	M “föraktliga” (320, 301 only)
 700.14	42 30 75	hög-	S	M “högmod”
-701.0	724	{mot}	P	α (mit 721 – mun 731)
+701.0	724	mod	P	independent reading by Fable (Anthropic API), not checked by a person: M “högmod”; α mit721<mod<mun731
 701.1	43	i	S	E
 701.1	eee	Holstein	S	E
 701.1	1010	troup-	S	E “Trouppen”
-701.2	43 910 149 93	i sinne i	P	K
+701.2	43 910 149 93	i sinnet	P	independent reading by Fable (Anthropic API), not checked by a person: 93 = t; cf. 704.14
 701.3	531 54 261	falskhet	S	K
 701.4	113 45 179!	{ful}l-	P	E “fülgiort”; 179 for 79 (l)
 701.4	121 48 80 38 59	-giordt	S	E
 701.5	614	hwad	S	E (end of 701.4); α
-701.5	588	hafwer	S	K
+701.5	588	han	P	independent reading by Fable (Anthropic API), not checked by a person: E “hand”; α haft586<han<hand589
 701.5	49 166 145 59 73 251	promitterat	S	E
 701.5	997	til	S	E
-701.5	61 33 79 29	‹wålö›-	U	E “wärlden”
-701.6	169 81	-‹sen›	U
+701.5	61 33 79 29	[wår] lö-	R	independent reading by Fable (Anthropic API), not checked by a person: as written “wålö”; sensee: (fånge)lösen
+701.6	169 81	-sen	R	independent reading by Fable (Anthropic API), not checked by a person: lösen
 701.6	764	och	S	E
 701.6	547 39 59 64	folkets	S	E
 701.6	456	conserv-	S	E “Conservation”
-701.7	47 164 57 261	‹nesthet›	U
+701.7	47 164 57 261	{p}rest{erat}	P	independent reading by Fable (Anthropic API), not checked by a person: E “presterat”; 47 for 49, 261 for 251
 701.7	1024	ut	S	E
 701.7	699	march	S	E
 701.8	473	danske	S	E
@@ -130,15 +137,15 @@
 701.8	61 66 47 38 282	wändning	S	E “förwending”
 701.9	547	folk	S	E
 701.9	178 288	warit	S	E
-701.9	805	redan	P	α; E “se dan”
-701.9	52 210	‹r·210›	U
+701.9	805	{räd}-	P	independent reading by Fable (Anthropic API), not checked by a person: E “wedad”; α persohn802<räd<rik880
+701.9	52 210	-{d}ad	P	independent reading by Fable (Anthropic API), not checked by a person: 52 for 72 (d); 210 = ad
 701.9	ggg	Swerige	S	E
 701.10	604	{honom}	P	α (hertog 597 – hugnad 608); E “hannem”
-701.11	‹…› 439	‹…›	U
+701.11	‹…› 439	{compagnie}	P	independent reading by Fable (Anthropic API), not checked by a person: E “Compagnie” (campaign?); α bref404<c…<conserv456
 701.11	319	af	S	E
-701.11	40 230 149 87 666 39 93	f‹ä›dernesland-e-i	P	E “Landet”; K
+701.11	40 230 149 87 666 39 93	f(ä)derneslandet	P	independent reading by Fable (Anthropic API), not checked by a person: E “Landet”; 93 = t
 702.1	907	sielf	S	E
-702.1	323	‹323›	U	E “allderlis”
+702.1	323	{aldeles}	P	independent reading by Fable (Anthropic API), not checked by a person: E “allderlis”; α akt320<aldeles<aldr328
 702.1	550 41 66 174 81	förgäten	S	E
 702.1	583	Gud	S	E
 702.2	717	min	S	E
@@ -167,7 +174,7 @@
 702.9	40 165 38 165 35 44 87	Friderichs	S	E
 702.10	764	och	S	E
 702.10	AAA	Schleswig	S	E
-702.10	334 139 46 280	‹334›le m öfwer	U	E “allernast kombinad”
+702.10	334 139 46 280	{allenast} lemnad	P	independent reading by Fable (Anthropic API), not checked by a person: E “allernast”; α af319<…<armée; 280 = nad (3 occurrences)
 702.11	319 121 30 80 216	afgiörande	S	E
 702.11	618	iag	S	E
 702.12	43	i	S	E
@@ -185,12 +192,12 @@
 702.15	40 66 57 282 39 81 53	fästningens	S	E
 702.15	124 232	hade	S	K
 702.16	43 81 57 31 177	in statu	S	E “in statu quo”
-702.17	161	‹161›	U
+702.17	161	quo	P	independent reading by Fable (Anthropic API), not checked by a person: E “in statu quo”; grid 161 = quo
 702.17	100 42 33 45 139 47	behållen	S	E “beholden”
 702.17	764	och	S	E
 702.17	550	för	S	E
-702.17	475	{den}	P	α (danske 473 – derav 480)
-702.18	320 266 221	‹320·266·221›	U	E “Lustig”
+702.17	475	-{del}-	P	independent reading by Fable (Anthropic API), not checked by a person: α danske473<del<deras480
+702.18	320 266 221	-{aktigare}	P	independent reading by Fable (Anthropic API), not checked by a person: fördelaktigare wilkohr; α akt320, ig266, are221
 702.18	180 79 130 42 86	wilkohr	S	E “wilkohr”
 702.18	1024 59! 33	utstå	P	E “ütstaga”; 59 for st
 703.1	119	‹119›	U
@@ -203,7 +210,7 @@
 703.3	CCC	Stettin	S	E
 703.4	42 66 47 230 149	händerne	S	E
 703.4	366	at	S	E
-703.4	948 31	{stäl}la	P	α (skrif 920 – still 956); E “‹s›krla”
+703.4	948 31	{spel}a	P	independent reading by Fable (Anthropic API), not checked by a person: α slut928<spel<still956; E “‹s›krla”
 703.5	621	ifrån	S	E
 703.5	900 245	senaten	S	E
 703.5	124 80	har	S	E
@@ -216,7 +223,7 @@
 703.6	366	at	S	E
 703.6	171 47 110 163	sondera	S	171 = so (segerwisor, M); E “fondera”
 703.6	769	om	S	K
-703.6	66	‹66›	U
+703.6	66	{Danmark}	P	independent reading by Fable (Anthropic API), not checked by a person: 3rd occurrence of isolated “66” (702.6, 703.17)
 703.7	121 32! 163	giöra	S	E; 32 for ö
 703.7	552	fred	S	M “tigga fred”; α (för 550 – fruktan 557)
 703.8	175 41 119	tigga	S	M “tigga fred”
@@ -224,18 +231,18 @@
 703.8	149 39 87 274	nesli(g)-	S	M “nesligt”
 703.8	43 59	‹i·t›	U	M “och detta” (not found)
 703.8	592 309	hofwet	P	M “detta hofvet”; same two groups 699 T, 705.3; order: 592 before hertog 597 (anomaly)
-703.9	550 57 48 79 93!	(allt)för stolt	P	M “alltför stolt”; 93 for t
+703.9	550 57 48 79 93!	för stolt	P	independent reading by Fable (Anthropic API), not checked by a person: M; 93 = t
 703.9	997	til	S	M “till dato”
 703.9	169! 176 232	{dato}	P	M
-703.10	329	‹329›	U
+703.10	329	{aldrig}	P	independent reading by Fable (Anthropic API), not checked by a person: E; α aldeles323<aldrig<ali330
 703.10	621	ifrån	S	E
 703.10	480	derav	S	E
-703.10	330 59 80 32 109	{af}träda	P	E “aftrikat”; 330 = af (homophone of 319)
-703.10	550 45 33 173 81	förlå{ta}n	P	173 = ta ?
-703.11	237	‹237›	U
+703.10	330 59 80 32 109	{alier(ade)} träda	P	independent reading by Fable (Anthropic API), not checked by a person: E “allierad”; α
+703.10	550 45 33 173 81	förlåtan-	P	independent reading by Fable (Anthropic API), not checked by a person: 173 = ta (grid)
+703.11	237	-{des}	P	independent reading by Fable (Anthropic API), not checked by a person: α der236<des<det238
 703.11	480	derav	S	E
 703.11	983	tal	S	E
-703.11	880 31 357	‹rika·357›	U	E “ryska Armée”
+703.11	880 31 357	-rika {armée}	P	independent reading by Fable (Anthropic API), not checked by a person: E “Armée”; α allierade336<armée<at366; “talrika”
 703.12	618	iag	S	E
 703.12	49 166 53 175 177 248	prostituera	S	E; M
 703.13	41 121! 43 164	gloire	P	M “gloire”; 121 for lo ?
@@ -260,9 +267,9 @@
 703.17	66	Danmark	P	E “Dänemark”; cf. 702.6
 704.1	721	mit	S	E
 704.1	47 30 41 72	nögd	S	K; E “nögat”
-704.1	336	‹336›	U
+704.1	336	{allierade}	P	independent reading by Fable (Anthropic API), not checked by a person: E “med sine Allierda”; α
 704.2	712	mig	S	E
-704.3	40 163 81 53 311 65	Frans{ös}a	P	E “Frantzöske”; 311 only
+704.3	40 163 81 53 311 65	Frans{ösk}a	P	independent reading by Fable (Anthropic API), not checked by a person: E; 311 = ösk
 704.3	720	minister	S	E
 704.3	712 714	mig ‹mig›	P	doublon
 704.4	31 45	all	S	E
@@ -275,49 +282,49 @@
 704.5	110 176 52 35	de Torc-	S	E “de Torcis”; M
 704.6	97 87	-ys	S	E
 704.6	404	bref	S	E
-704.6	615	hwar	P	E; α
-704.6	1026	utinnan	S	E
-704.6	47 148 81	‹n·na·n›	U	E “hand”
-704.6	588	hafwer	S	K
+704.6	615	hwar-	P	independent reading by Fable (Anthropic API), not checked by a person: E; α
+704.6	1026	-uti-	S	independent reading by Fable (Anthropic API), not checked by a person: α ut1024<uti
+704.6	47 148 81	-nnan	P	independent reading by Fable (Anthropic API), not checked by a person: hwarutinnan; 148 = na (grid)
+704.6	588	han	P	independent reading by Fable (Anthropic API), not checked by a person: E “hand”
 704.6	550	för-	P
 704.7	1055 31 86	-wisar	P	α (willia 1050 – Wismar 1064)
 704.7	366	at	S	E
 704.7	653	konung	S	E
 704.7	319	af	S	E
 704.7	ff	Frankrike	S	E
-704.8	130 52 93 330 908	‹ko·r·i·330› sig	U	E “secondere”
+704.8	130 52 93 330 908	kort {alier(ar)} sig	P	independent reading by Fable (Anthropic API), not checked by a person: E “kort”; 93 = t; 130 lu for 136
 704.9	584 220 932	‹584·220·932›	U
 704.9	52 66 42	‹r·ä·h›	U
 704.10	618	iag	S	E
 704.10	769	om	S	E
-704.10	800	particulier	S	E
-704.10	43 108 140 253	‹i·108·li·253›	U
+704.10	800	parti-	S	independent reading by Fable (Anthropic API), not checked by a person: E “particulier”; α om769<parti<persohn802
+704.10	43 108 140 253	-i-cu-li-{ere}	P	independent reading by Fable (Anthropic API), not checked by a person: grid 108 = cu; 253 single occurrence
 704.10	552	fred	P	M “separatfred” (paraphrase)
 704.11	995 39 86	tiger	S	E
 704.11	956 31	stilla	S	E
 704.12	ff	Frankrike	S	E
 704.12	630	in-	P	E “interesse”
-704.12	176 42 45 328 39	‹to·h·l·328·e›	U
+704.12	176 42 45 328 39	[tohl aldrig]	R	independent reading by Fable (Anthropic API), not checked by a person: sense; 328 α aldeles323<…<aldrig329
 704.13	63	ey	S	E
 704.13	366	at	S	E
 704.13	ggg	Swerige	S	E
 704.13	1021	under	S	E
 704.13	137 40 178 87	kufwas	S	E
 704.14	540 39 86	fiender	P	K; E “hinder”
-704.14	43 170 47 149 93	i sinne i	P	cf. 701.2
-704.14	144 40 178	‹me·f·wa›	U	E “hafwa”
+704.14	43 170 47 149 93	i sinnet	P	independent reading by Fable (Anthropic API), not checked by a person: 93 = t
+704.14	144 40 178	{ha}fwa	P	independent reading by Fable (Anthropic API), not checked by a person: E “hafwa”; 144 for 124
 704.14	583	Gud	S	E
 704.15	39 81 120 45 294	Engelske	S	E
 704.15	127 79 138 81 294	Hollandske	S	E
 704.16	764	och	S	E
-704.16	345	‹345›	U
+704.16	345	{andra}	P	independent reading by Fable (Anthropic API), not checked by a person: E “och andra”; α allierade336<andra<armée357
 704.16	61 32 70 45	wähl	S	E
 704.16	170 47	sin	S	E
-704.16	280 39	‹öfwer·e›	U	E “fred”
-704.17	62 66 86	‹62›är	U
+704.16	280 39	-nade	P	independent reading by Fable (Anthropic API), not checked by a person: sinnade; 280 = nad
+704.17	62 66 86	{h}är	P	independent reading by Fable (Anthropic API), not checked by a person: 62 for 42
 704.17	550	för	S	E
 704.17	56 29 52 130 86	spör‹ko›r	P	E “sporrer”; 56 = sp
-704.17	373 234 39	‹373·234·e›	U
+704.17	373 234 39	är {den} E-	P	independent reading by Fable (Anthropic API), not checked by a person: 373 = är; 234 α
 704.18	47 120 45 294	-ngelske	S	E
 704.18	764	och	S	E
 704.18	473	danske	S	E
@@ -329,27 +336,27 @@
 705.1	49 33	på	S	E
 705.1	ggg	Swerige	S	E
 705.1	66 86	är	P	K
-705.2	114 52	‹fa·r›	U
+705.2	114 52	[far]	R	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.2	158	‹158›	U
 705.2	124 40 179 53	hafwes	S	E “hafwat”
 705.2	764	och	S	E
 705.2	121	gi-	P	E “gior”
-705.3	39 86	-er	P	E
+705.3	39 86	-or	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.3	890	så	P	E; α
 705.3	231	‹231›	U
 705.3	59 42 86 80 83	‹t·h·r·r·83›	U
 705.3	592 309	hofwet	P	cf. 703.8 (M)
 705.4	180 72	wid	S	180 = wi (wilkohr 702.18, segerwisor M); predicted before the check 705.16
 705.4	589 245	handen	P	α
-705.4	914 274	skadelig	P	E “skadeligt”; α; 914 = skad (706.4)
+705.4	914 274	skadelig	S	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.4	695	man	S	E (validation C03)
 705.4	366	at	S	E
 705.5	86 76 32	‹r·76·ä›	U
 705.5	707	{men}	P	α (med 705 – mig 712)
 705.5	473	danske	S	E
-705.5	397 43 170 148 33 72	‹397·i·si·na·å·d›	U
-705.6	166 52 32 81 39 47	‹ro·r·ä·n·e·n›	U
-705.6	120 45 54 93	‹ge·l·sk·i›	U
+705.5	397 43 170 148 33 72	{blod} {i} {sina} {åd-}	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.6	166 52 32 81 39 47	{-ror} {än}	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.6	120 45 54 93	{engelskt}	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.6	618	iag	S	E
 705.7	366 232	at de	S	E
 705.7	473	danske	S	E
@@ -358,37 +365,37 @@
 705.7	41 33	gå	S	E
 705.7	49 22	p‹22›	P	E “på”
 705.8	480	derav	S	E
-705.8	258 124 40 178 81 110 53 97	‹gen›hafwandes y	P	E “förrahafwande”
-705.9	40! 997	{på}	U	E “på”; 997 = til
+705.8	258 124 40 178 81 110 53 97	‹258›{hafwandes} ‹y›	MIX:U,P,P,P,P,P,P,U	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.9	40! 997	‹f› {til}	MIX:U,P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.9	1064	Wismar	S	E
 705.9	764	och	S	E
 705.9	CCC	Stettin	P	E “Stralsund” (CCC = Stettin elsewhere)
 705.9	890	så	P	E
 705.9	40 163 49	fra(mt)	P	E “framt”
-705.10	93 110	i de	P
+705.10	93 110	‹t de›	U	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.10	39 40	‹e·f›	U
 705.10	395	bli	P	E “bliswar”
-705.10	93 182 47	‹i·taga·n›	U
+705.10	93 182 47	‹t·vu·n›	U	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.10	21 149	‹21·ne›	U
 705.10	366	at	S	E
 705.10	75 33 72 39	gå de	P	E “gar … de”
-705.11	20 73 81 170 40 59	{de}fensift	P	20 only; cf. 707.1
+705.11	20 73 81 170 40 59	[de]{fensift}	MIX:R,P,P,P,P,P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.11	eee	Holstein	S	E
 705.11	366	at	S	E
-705.11	100 59 32 35 135 65	betäcka	P	135 = k (likkista 706.8)
+705.11	100 59 32 35 135 65	{betäckia}	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.12	35 64 222	‹c·s·222›	U
 705.12	803	penningar	P	E; contradicts α (802 persohn)
-705.12	39 60 47 38 892	e und-sätt-	P	E “undsättias”
-705.13	86 890	‹r› så	P	E “så”
-705.13	232 49 33	‹de·på›	U	E “dät ga”
+705.12	39 60 47 38 892	{ey} {undsätt}[ias]	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.13	86 890	‹r› {så}	MIX:U,P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.13	232 49 33	{de} {på}	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.13	337	‹337›	U
-705.13	677 31	lida	S	E “bide”
+705.13	677 31	[lida]	R	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.13	81 30 72	nöd	S	E
-705.14	220 892 130 87	‹220›sätt‹ko›s	U	E “undsättias” (130 for 129 ?)
+705.14	220 892 130 87	[und]sätt[ie]s	MIX:R,S,R,S	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.15	550 1008 274	förtrolig	P
 705.15	583	Gud	P
 705.15	764	och	S	E
-705.15	100 86 32 59 173 93	berät{ta}i	P	E “beträttat”
+705.15	100 86 32 59 173 93	berättat	S	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.15	473	danske	S	E
 705.16	81 63 65	nya	S	E
 705.16	36 43 104 281	Chicaner	S	E; Brice 36
@@ -399,7 +406,7 @@
 705.17	618	iag	S	E
 705.17	366	at	S	E
 705.17	145	mi-	P
-705.18	59 93	-t i	P
+705.18	59 93	-{tt}	P	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
 705.18	40 33 81 260 293	fångenskap	S	E
 705.18	395	bli	P	E “bliswa”
 706.1	79 33 47 41 178 287 59	långwarigt	S	E
@@ -412,13 +419,13 @@
 706.3	1019 40 79 97 30! 59	undanflykt	S	E; M “min undanflykt”; 30 = k
 706.3	1002 110	torde	S	E; M
 706.3	500	Eders	S	E; M
-706.3	86 32	rä(tt)	P	M “E. K. M:s rätt”
-706.4	54 93	‹sk·i›	U	M “i” ?
+706.3	86 32	rä-	P	independent reading by Fable (Anthropic API), not checked by a person: M “rätt”
+706.4	54 93	-{t}t	P	independent reading by Fable (Anthropic API), not checked by a person: 54 for 59; 93 = t
 706.4	759	något	S	M “i något mål”; E “nögat”
 706.4	46 33 70 45	måhl	S	M; E “mehl”
 706.4	914 65	skada	S	M “skada”
 706.4	618	iag	S	E; M
-706.4	580	‹580›	U	M “med tålamod” ?
+706.4	580	{gierna}	P	independent reading by Fable (Anthropic API), not checked by a person: α frukt557<gierna<grund581
 706.5	618	iag	S	E; M
 706.5	169 86	ser	S	M “jag ser”
 706.5	145 59	mit	S	M “mitt”
@@ -433,9 +440,9 @@
 706.8	685	lik-	S	M “min likkista” (E “lyfs”); α (lid 677 – major 694)
 706.8	135 295	-kista	S	M
 706.9	712	mig	S	E
-706.9	715	{mig}	P	α (homophone 712/714)
-706.9	39 275 59 32	‹e·275·t·ä›	U
-706.10	69 134 53	‹69›les	U	E “tackes”
+706.9	715	{mild}-	P	independent reading by Fable (Anthropic API), not checked by a person: α mig714<mild<min717
+706.9	39 275 59 32	-e-{ligen} tä-	P	independent reading by Fable (Anthropic API), not checked by a person: 275 = ligen (α; 707.3)
+706.10	69 134 53	-{c}kes	P	independent reading by Fable (Anthropic API), not checked by a person: E “tackes”; 69 = c; 134 = ke (grid)
 706.10	500	Eders	S	E
 706.10	47 33 239 31	nådiga	S	E
 706.10	100 531 282	befalning	S	E
@@ -444,14 +451,14 @@
 706.11	38 165 40 310	drif{wit}	P	E “dröfwit”
 706.11	618	iag	S	E
 706.12	54 86 30 154 274	skröplig	S	K; E “strögelig”
-706.12	68 52 66 87 274	‹68›räslig	U
+706.12	68 52 66 87 274	{b}rä{ck}lig	P	independent reading by Fable (Anthropic API), not checked by a person: E “bröckman”; 87 for 37?
 706.12	695	man	P	cf. 705.4
 706.13	714	mig	S	E
 706.13	1019 493	undandragit	S	E
-706.14	66! 49 53 33	{u}psåt	P	66 for 60 (u) as 702.12
-706.14	93 42	‹i·h›	U
+706.14	66! 49 53 33	{u}psåt-	P	independent reading by Fable (Anthropic API), not checked by a person: 66 for 60; 93 = t (next line)
+706.14	93 42	-t ‹h›	MIX:P,U	independent reading by Fable (Anthropic API), not checked by a person: 93 = t : upsåt
 706.14	45 33 173	lå{ta}	P	E “lata”
-706.14	165 81 148	‹ri·n·na›	U	E “rimna”
+706.14	165 81 148	rinna	P	independent reading by Fable (Anthropic API), not checked by a person: E “rimna”; grid
 706.15	717	min	S	E
 706.15	911 65	sista	S	E
 706.15	397 64	blods	S	E
@@ -462,24 +469,24 @@
 706.16	73 139 81 238	elendet	S	K; E “flundert”
 706.16	647 31 59	kastat	S	E
 706.17	714	mig	S	E
-706.17	39 93 59	ei t	P	E “it”
+706.17	39 93 59	ett	P	independent reading by Fable (Anthropic API), not checked by a person: E “it”; 93 = t
 706.17	72 30 110 274	dödelig	S	E “dödeligt”
 706.17	43 53 54 48	‹i·s·sk·o›	U
 706.18	59 93 32 245	‹t·i·ä·en›	U
-706.18	537 39 93	feldtei	P	E “Feldtet”
+706.18	537 39 93	feldtet	P	independent reading by Fable (Anthropic API), not checked by a person: E; 93 = t
 706.18	960 168	‹960›sa	U	E “Strandt”
-706.19	59 290 129	‹t·290·ia›	U
-706.19	141 60 106 39 81	‹141›ube·en	U	E “Jalousien”
+706.19	59 290 129	-t {samt} Ia-	P	independent reading by Fable (Anthropic API), not checked by a person: E “sat · samt”; α sam289<samt<ska292
+706.19	141 60 106 39 81	-lo-u-ci-e-n	P	independent reading by Fable (Anthropic API), not checked by a person: E “Jalousien”; grid 141 = lo, 106 = ci
 706.19	124 40	haf-	P	E “hafde”
-707.1	110 45 63 35 133	‹de·l›ycka	P
+707.1	110 45 63 35 133	(haf)de lycka	P	independent reading by Fable (Anthropic API), not checked by a person: K
 707.1	110 115 81 170 40 59	defensift	S	E “defensiv”
 707.1	65 120 163 47	agera-n-	S	E
 707.2	110	-de	S	E
 707.2	43 81 52 33 72 59	inrådt	P	E “Radt”
-707.2	31 45 247 42 29	al{dra}hö-	P	E “aldrahögste”
-707.3	75 297	‹g·297›	U
+707.2	31 45 247 42 29	al{er}hö-	P	independent reading by Fable (Anthropic API), not checked by a person: E “aldrahögste”; α en245<er<era248
+707.3	75 297	-g{ste}	P	independent reading by Fable (Anthropic API), not checked by a person: α sta295<ste<tet300
 707.3	583	Gud	S	E
-707.3	245 152	‹en·152›	U
+707.3	245 152	{ännu}	P	independent reading by Fable (Anthropic API), not checked by a person: grid 152 = nu
 707.3	764	och	S	E
 707.3	180 47 281	‹wi·n·ner›	U
 707.3	275	‹275›	U
@@ -494,7 +501,7 @@
 707.6	183	‹183›	U
 707.6	714	mig	S	E
 707.6	114 59 175 120	fattige	S	K
-707.6	128 87 59 161	‹128·s·t·161›	U
+707.6	128 87 59 161	hust{ru}	P	independent reading by Fable (Anthropic API), not checked by a person: E “hustru”; grid 128 = hu; 161 for 167
 707.6	764	och	S	E
 707.7	384 87 48 66 139 149 53	‹384›soälenes	U
 707.7	100 38	bed-	S	E

@@ -1,5 +1,8 @@
 # Stenbock to Charles XII, petition "Stormäktigste Konung" (Copenhagen, [1 May] 1714): established Swedish text (C04, 27 Oct 2026)
 
+> 3 Dec 2026: this is the C04 state. The current reading is v2 (`petition_groups.tsv`, `petition_reading_v2.md`):
+> decoded, not read, 720 of 1,192 groups sure (60.4%), sure + probable 91.2%.
+
 Source: Erlund's copy of the seized draft, Riksarkivet SE/RA/760004/42, R0000422 images 305-309, pp. 698-707. Date from
 O. Malmström, *Magnus Stenbock i fångenskapen* (1901), who quotes four passages of the same letter as "1 maj 1714".
 

@@ -1,0 +1,35 @@
+=== H1 (groupes >= 450, notes A+B, pages hors 705) ===
+H1 variante a: n=44 rho=1.000 p=0.00010 nul: moy=-0.000 max=0.527 ; paires inversées=0
+H1 variante b: n=44 rho=1.000 p=0.00010 nul: moy=-0.000 max=0.543 ; paires inversées=1
+variante retenue (entraînement) : a
+=== H2 (groupes < 450, valeurs lettres/syllabes) ===
+H2 variante a: n=42 rho=0.203 p=0.10479 nul: moy=0.011 max=0.603 ; paires inversées=346
+=== positifs synthétiques (lexique du clair : 202 mots, n=44) ===
+bruit  0 % : rho médiane=1.000  [2,5 %=1.000 ; 97,5 %=1.000]
+bruit 15 % : rho médiane=0.940  [2,5 %=0.756 ; 97,5 %=1.000]
+bruit 30 % : rho médiane=0.865  [2,5 %=0.670 ; 97,5 %=0.976]
+=== validation page tenue à l'écart (p. 705) ===
+  705.1     910 Erlund « sin » : IDENTIQUE à la table
+  705.1     465 Erlund « danske » : dans [— ; 473 danske]
+  705.7     473 Erlund « danske » : IDENTIQUE à la table
+  705.15    473 Erlund « danska » : IDENTIQUE à la table
+  705.7     482 Erlund « dessein » : dans [480 derav ; 493 dragit]
+  705.9    1064 Erlund « wismar » : dans [1026 utinnan ; —]
+  705.17   1024 Erlund « ut » : IDENTIQUE à la table
+  705.4     695 Erlund « mann » : dans [694 major ; 699 march]
+  705.6     618 Erlund « jagh » : IDENTIQUE à la table
+  705.2     764 Erlund « och » : IDENTIQUE à la table
+  705.9     764 Erlund « och » : IDENTIQUE à la table
+  705.9     997 Erlund « på » : CONTREDIT table (til)
+  705.9     890 Erlund « så » : dans [802 persohn ; 892 sätt]
+  705.13    890 Erlund « så » : dans [802 persohn ; 892 sätt]
+  705.12    803 Erlund « penningar » : HORS [802 persohn ; 892 sätt]
+  705.12    892 Erlund « sättias » : IDENTIQUE à la table
+score (a) = 0.875 (n=16) ; témoin permuté : moy=0.112, 97,5 %=0.312
+  (b) 705.17 [45, 29, 87, 282] attendu « lösning » décodé « lösning »
+  (b) 705.18 [40, 33, 81] attendu « fän » décodé « fän »
+  (b) 705.7 [366, 232] attendu « atde » décodé « at‹232› »
+  (b) 705.11 [366] attendu « at » décodé « at »
+  (b) 705.10 [366] attendu « at » décodé « at »
+score (b) = 14/14 lettres (empans entièrement connus)
+témoin (b) table décalée = 0/14

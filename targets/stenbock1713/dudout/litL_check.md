@@ -14,3 +14,7 @@ board").
 
 This is a **verification** of a period decipherment on a small sample (two lines), not a new reading. The transcription
 was not blind (Erlund's text was visible under the cipher). The rest of Lit. L was not re-checked sign by sign.
+
+**Files (added 3 Dec 2026).** `evidence/litL/`: the protocol as written before decoding (`PROTOCOL_fr.md`, French), the two
+cipher lines with Erlund's words (`transcr_litL_p377.txt`), the script and its output (`decode.py` -> `decode_c01.out`;
+`python3 -I decode.py ../../key_litF.json transcr_litL_p377.txt`). The protocol was frozen on our machine only.
