@@ -2,6 +2,8 @@
 
 **Status: read in part, 12 of 38 cipher words read by sense = 32% (7 sure, 5 probable, 5 restored, 21 unresolved)** — below the 95% rule; the class of the document is unchanged (decoded, not read). Text only: no DECODE image or crop is published here (cite "DECODE R8495").
 
+**3 Dec 2026:** 13 of 38 = 34% (7 sure, 6 probable, 5 restored, 20 unresolved), counting R07 as {letters}, probable, from the independent reading by Fable (Anthropic API), not checked by a person (`fable_0212_en.md`). Our frozen row is unchanged; the two shape plates did not settle R07 (`plate_0212_en.md`).
+
 Method (frozen before decoding, `frozen/PREREG-B-R8492-R8495-R8496.md`): every cipher passage transcribed sign by sign in two independent blind passes, arbitrated on the 7,200 px image, and the arbitrated file (`frozen/R8495_chiffre.tsv`) hashed before any decoding (`frozen/PREREG-B.addendum-B1-R8495.md`). Raw decoding with the frozen f. 78r key (`key_R8489_f78r.tsv`, held-out test 0.917 vs 0.284) plus the declared R8490 values, by `frozen/decode_cle_gelee.py`; new sign values only as declared derived values (`frozen/` derived-key files, grade A/B/C) . Choices within each sign's value set and every reading are justified word by word in the French worksheet `frozen/LECTURE-R8495.md`.
 
 Grades: sure = from the key with no change; probable {x} = one derived or set value, sense clear; restored [x] = two or more signs changed; unresolved ‹…›.
@@ -20,7 +22,7 @@ Grades: sure = from the key with no change; probable {x} = one derived or set va
 | R05 | 8 h c V X | c h o/a/e r x/c/i | ‹…› | unresolved |
 | R06 | T O A n P N L 7 X A | t d t ? p n l e x t | ‹…› | unresolved |
 | R06 | L + F A T N U N A | l b f t t n a n t | [leftenant] | restored |
-| R07 | L 7 A n · E B V A | l/p e s/t ? · e b r s/t | ‹…› | unresolved |
+| R07 | L 7 A n · E B V A | l/p e s/t ? · e b r s/t | ‹…› (3 Dec: {letters}, Fable, if B is the foot of the E) | unresolved (3 Dec: probable) |
 | R08 | R N Y | o n r/y | ‹…› | unresolved |
 | R08 | d N v 7 | o n a e | ‹…› | unresolved |
 | R08 | {+\|X} L c A n | b/x l o s/t ? | ‹…lost ?› | unresolved |
