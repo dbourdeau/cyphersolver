@@ -356,7 +356,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Key: S. Tomokiyo, Cryptiana (nevers.htm, 'Nevers-Birago Cipher (1572)'), reconstructed from the decipherment of the time attached to no. 87 (BnF fr. 3251 f. 179r). No. 87: that decipherment (slip pasted on f. 179r). Nos. 77 and 82: anonymous modern partial decipherments on loose slips (Gallica views 154, 164). No reading of nos. 71, 73, 85, 86, 90 or f. 166 found (Tomokiyo lists them as unsolved). Sibling: G. Lasry's reading of Birago 5 Apr 1571 (fr. 3252, targets/birago1571), other cipher (Ceppo-Nevers).",
+   "where": "Key: S. Tomokiyo, Cryptiana (nevers.htm, 'Nevers-Birago Cipher (1572)'), reconstructed from the decipherment of the time attached to no. 87 (BnF fr. 3251 f. 179r). No. 87: that decipherment (slip pasted on f. 179r). Nos. 77 and 82: anonymous modern partial decipherments on loose slips (Gallica views 154, 164). No published reading of nos. 71, 73, 85, 86, 90 or f. 166 found; Tomokiyo does not list them as unsolved: his unsolved list says ‘Some letters from Lodovico Birago to the Duke of Nevers from 1570-1572 preserved in BnF fr. 3251 can be deciphered by using keys reconstructed from already deciphered materials’ and lists only the 1571 numeric paragraph (targets/birago). Lead 2724 (research/leads.json, closed as key_lookup 16 Nov 2026). Sibling: G. Lasry's reading of Birago 5 Apr 1571 (fr. 3252, targets/birago1571), other cipher (Ceppo-Nevers).",
    "found": "before attempt",
    "used": true
   },
@@ -473,7 +473,7 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "with Claude Opus 5.5 agents: transcription and readings of nos. 71, 77, 82, 85, 86, 90 and f. 166 (none read before) with Tomokiyo's key, corrected here (o-sign = o, double cross e/n, barred b e/p, new word signs)",
+    "note": "with Claude Opus 5.5 agents: transcription and readings of nos. 71, 85, 86, 90 and f. 166 (no published reading found) and of nos. 77 and 82 (partly deciphered by anonymous modern slips; our readings fill them) with Tomokiyo's key",
     "date": "2026-11-30"
    },
    {
@@ -481,6 +481,12 @@
     "role": "verification",
     "note": "no. 87: key checked against the decipherment of the time",
     "date": "2026-11-30"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "corrections to Tomokiyo's Nevers-Birago key (1572): o-sign = o, not i; double cross thin = e, thick = n; barred b round = p, flat-headed = e/et; new word signs (NOTES.md, Corrections to Tomokiyo's key)",
+    "date": "2026-12-01"
    }
   ],
   "gaps": [
@@ -491,8 +497,8 @@
    },
    {
     "item": "7 doubtful signs in nos. 86 and 90",
-    "blocker": "illegible",
-    "detail": "blind review sheet prepared (NOTES.md); answers would move a few [?] marks"
+    "blocker": "not-attempted",
+    "detail": "plates 161 and 162 answered (30 Nov and 1 Dec 2026); the signs still open are listed in NOTES.md (Remaining gaps)"
    },
    {
     "item": "no. 73",
@@ -503,6 +509,26 @@
     "item": "line ends of nos. 71 and 85",
     "blocker": "illegible",
     "detail": "in the gutter of the bound volume"
+   },
+   {
+    "item": "no. 71: l. 2 sign 14 (cross with four dots)",
+    "blocker": "no-key-material",
+    "detail": "one occurrence, outside Tomokiyo's table and the no. 87 slip"
+   },
+   {
+    "item": "nos. 71, 85, 86: unread groups and doubtful letters not in the gutter",
+    "blocker": "not-attempted",
+    "detail": "listed in NOTES.md; next retry on the images after the double-cross sort"
+   },
+   {
+    "item": "no. 86: letters hidden in the gutter",
+    "blocker": "illegible",
+    "detail": "in the binding of the volume"
+   },
+   {
+    "item": "196 double crosses coded #? (e|n)",
+    "blocker": "not-attempted",
+    "detail": "plate 162 (8 of 8) justifies the sort on the images; both values are the key's, so the read share would not move"
    }
   ],
   "texts": [
@@ -683,6 +709,6 @@
     "note": "Six short cipher runs in a passage on Reformed preaching in the val Maira: only 'col mezzo di', 'giudice di Dragonero', 'per [47]' come out; many signs outside the 1572 table (perhaps a small nomenclator of this letter). Shown for others to improve."
    }
   ],
-  "notes": "The key is Tomokiyo's (cited, not ours); key.tsv records each of its values and our corrections with their source. The Ceppo-Nevers letters of 1570-71 in the same volume (nos. 6, 11, 18, 45) were also worked with Tomokiyo's and Lasry's key and are not in this pull request (read in part, 40-81%)."
+  "notes": "The key is Tomokiyo's (cited, not ours); key.tsv records each of its values and our corrections with their source. The Ceppo-Nevers letters of 1570-71 in the same volume (nos. 6, 11, 18, 45) were also worked with Tomokiyo's and Lasry's key and are not in this pull request (read in part, 40-81%). Lead 2724 (research/leads.json, Birago letters of fr. 3251-3252, closed as key_lookup on 16 Nov 2026) points to this target for the 1572 letters."
  }
 }

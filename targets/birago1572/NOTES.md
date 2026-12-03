@@ -30,7 +30,13 @@ Before the 19 Nov 2026 rule, counting probable words as read ("by sense"), no. 8
 - **Nos. 77 and 82:** anonymous modern slips loose in the volume (squared paper, Gallica views 154 and 164) decipher these passages in part.
   - The no. 77 slip leaves dots for the signs it did not identify; our reading fills those gaps.
   - The no. 82 slip reads "S. Andrea" where the cipher spells Sanfrè.
-- **Nos. 71, 73, 85, 86, 90 and f. 166:** no reading found (Tomokiyo lists them as unsolved, checked 30 Nov 2026).
+- **Nos. 71, 73, 85, 86, 90 and f. 166:** no published reading found (checked 30 Nov 2026). They are **not** listed as unsolved by
+  Tomokiyo: his unsolved list (cryptiana code/unsolved.htm, as quoted in lead 2724 of `research/leads.json`, fetched 15 Nov 2026) says
+  'Some letters from Lodovico Birago to the Duke of Nevers from 1570-1572 preserved in BnF fr. 3251 can be deciphered by using keys reconstructed from already deciphered materials', and lists only the numeric paragraph of 13 Nov 1571 (`targets/birago`) as unsolved; his nevers.htm gives the
+  key rebuilt from no. 87's decipherment for ff. 138-184. So the claim here is "no reading found", not "listed as unsolved".
+  (Corrected 3 Dec 2026; the first version of this note said "Tomokiyo lists them as unsolved".)
+- **Lead 2724** (`research/leads.json`, closed as key_lookup on 16 Nov 2026: the Birago letters of fr. 3251 and fr. 3252) is the lead
+  this target answers for the 1572 letters.
 - **Siblings in the repository:**
   - `targets/birago`: f. 119, 13 Nov 1571, numeric, unsolved; a different system.
   - `targets/birago1571`: G. Lasry's reading of 5 Apr 1571, fr. 3252, with the Ceppo-Nevers key.
@@ -97,6 +103,35 @@ Sign forms: a full inventory of the forms used in the nine letters (100 forms, e
 - Double cross, 8 cases drawn at random (seed 1122572; 4 in no. 86, 4 in no. 90), options thin double cross (e in no. 87), thick double cross (n in no. 87), double gallows (decoy). The shape chosen agreed with the value the sense asks for (fixed before the plate) in **8 of 8** cases, none "cannot tell". By the plate's rule the thin/thick split holds outside no. 87; a full sort of the 196 `#?` signs on the images is now justified (not done yet). Both values are in the key, so the read share does not move.
 - Inventory identifications, all **confirmed** (the shape of the inventory was chosen each time): flat-headed Ƃ = e/et (no. 86 V14, no. 90 B3), round б = p (no. 86 V2 "pratica"), fork ψ = si (no. 86 V21), hooked h (no. 90 f. 184r "Cenchio"), double gallows = di under the two "qual" of no. 71 (l3, l4), dotted delta = questo (no. 85 f. 168r l2). The readings of commit 4408d68feb stand unchanged; figures above are unchanged.
 - One measure only: no second plate on the same signs. Gallica images ("Source gallica.bnf.fr / BnF"); none included.
+
+## Corrections to Tomokiyo's key (credited to Brice Dudout, with Claude)
+
+Recorded as corrections to S. Tomokiyo's Nevers-Birago key (1572), each with its evidence above (`## System and key`):
+- the o-sign ɳ is o, not i (10 cases in no. 87; the slip of the time read i, and the key took that value from the slip);
+- the double cross has two forms: thin = e, thick = n (12 cases at full size in no. 87; blind plate 162: 8 of 8 outside no. 87);
+- barred b has two forms: round б = p (64 cases), flat-headed Ƃ = e/et (13 cases; plate 162 confirmed);
+- additions: dotted delta = questo, fork ψ = si (probable), = sign = f, looped cross and p with a loop = a, m with a tilde = ll.
+
+## Remaining gaps
+- no. 71 (0.780; 11 holes in 50 measured words): the ends of lines 1, 2, 3 and 5 in the gutter (tengh[...], fa[...], co[se] [...]) - blocker: illegible; hidden in the binding, a photograph of the opened volume or the leaf at the BnF would be needed
+- no. 71: l. 2 sign 14, a cross with four dots, outside the key ([... 2] da 47) - blocker: no-key-material; one occurrence in the nine letters, no value in Tomokiyo's table or on the no. 87 slip
+- no. 71: [...] after "cercare" and the doubtful letters tu[?t]to, natur[?a], fa[?ci] - blocker: not-attempted; to be retried on the image with the corrected key (double cross sorted)
+- no. 85 (0.784; 8 holes in 37 measured words): `+ R # t +` and `ae u L 4 il ni` ("ruinio"?) on f. 168v - blocker: not-attempted; the double crosses are coded `#?` (e|n) and the 4 is g or t: the sort of the double cross and a look at the 4 may give the words
+- no. 85: si[...][?a], avan[z]ato (blot), line ends - blocker: illegible; a blot and the gutter
+- no. 86 (0.834; 36 holes in 217 measured words): seven unread groups ("pceti", "poluti", the lordship after Cordero `R Lk # il #`, "niabenni" = [da] bene?, "nen", the turned barred A on f. 175v, the rubbed sign "poiuti") - blocker: not-attempted; four were on plate 161 and gave no word; the double-cross sort is the next retry
+- no. 86: letters hidden in the gutter ([?res[o]], p[a]tire, gi[un]ta, capitan[i], co[se], mo[do], c[on], pen[a]) - blocker: illegible; in the binding
+- the 196 double crosses coded `#?` (e|n) in all letters except no. 87 - blocker: not-attempted; plate 162 (8 of 8) justifies sorting them on the images; both values are the key's, so the sort would not move the read share
+- no. 73 - blocker: no-key-material; many signs outside the 1572 table
+- codes 53, 58, 67 (no. 90) - blocker: open-codes; not in Tomokiyo's table nor on the no. 87 slip
+
+## Escalation
+- [x] siblings: no. 87 (decipherment of the time) used to check the key; the Ceppo-Nevers letters of 1570-71 of the same volume (nos. 6, 11, 18, 45) worked with Tomokiyo's and Lasry's key (read in part, not in this PR); `targets/birago1571` (Lasry) and `targets/birago` (numeric, other system) compared; lead 2724 linked
+- [x] clear-pages: the clear text around each cipher passage read; "Conte da Coconato" in clear in the same volume
+- [x] known-keys: Tomokiyo's Nevers-Birago key (1572) applied; Lasry's and Tomokiyo's Ceppo keys checked on the 1570-71 letters (a different cipher)
+- [x] print: no edition of these letters found; Tomokiyo's and Lasry's lists checked (see Earlier work)
+- [x] key-rebuild: key corrected (o-sign, double cross, barred b, new word signs; section above), each from occurrences in the letters
+- [x] retry: nos. 71, 85, 86 re-read after the inventory of forms (1 Dec 2026) and blind plates 161 and 162; the readings above are the result
+- [ ] retry: the sort of the 196 double crosses on the images, and a new look at the holes listed as not-attempted above
 
 ## Review
 
