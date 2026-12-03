@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "landsberg1677",
- "title": "Dietrich von Landsberg (Arnsberg) to the Westphalian envoys at Vienna, January-March 1677 (lead 1696): short cipher passages in five letters, read in part with the key kept in the same volume",
+ "title": "Dietrich von Landsberg (Arnsberg) to the Westphalian envoys at Vienna, January-March 1677 (lead 1696): short cipher passages in four letters and a postscript, read in part with the key kept in the same volume",
  "documents": [
   {
    "id": "landsberg1677",
@@ -156,7 +156,7 @@
    "technique": [
     "other"
    ],
-   "what": "Integration of PR #1198 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent, no conflict. Our own decode of transcription_landsberg1677.tsv with key.tsv (their script not run) gives decryption_landsberg1677.txt at all 74 items (28 runs, 46 codes). Count 80/85 = 0.941 confirmed by hand (39 words in the runs, 46 codes; holes R04, R20, |NEUBOURQ|, 111 twice), class read in part. R20: one-figure insertions and deletions tried; the only all-alphabet result, WEGE (dropping the 5), does not fit the sentence. Fixups: outcome.key recovered -> partial (code 111 and the pair 86 have no value); the NEUBOURQ gap detail says writer's error, clear on the image (blocker kept as the nearest enum). Reading review B recorded. Written up as read in part, with the 1675 sibling volume under Escalation; lead 1696 given outcome and writeup fields.",
+   "what": "Integration of PR #1198 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent, no conflict. Our own decode of transcription_landsberg1677.tsv with key.tsv (their script not run) gives decryption_landsberg1677.txt at all 74 items (28 runs, 46 codes). Count 80/85 = 0.941 confirmed by hand (superseded the same day by the sure-words recount, next step: 79/85) (39 words in the runs, 46 codes; holes R04, R20, |NEUBOURQ|, 111 twice), class read in part. R20: one-figure insertions and deletions tried; the only all-alphabet result, WEGE (dropping the 5), does not fit the sentence. Fixups: outcome.key recovered -> partial (code 111 and the pair 86 have no value); the NEUBOURQ gap detail says writer's error, clear on the image (blocker kept as the nearest enum). Reading review B recorded. Written up as read in part, with the 1675 sibling volume under Escalation; lead 1696 given outcome and writeup fields.",
    "result": "worked"
   },
   {
@@ -181,7 +181,7 @@
   "fraction_read_source": "Counted by hand at the integration of PR #1198 (decision by Daniel Bourdeau, 3 Dec 2026, sure-words rule of 19 Nov 2026): 79 of 85 cipher words (39 letter-cipher words, 3 holes; 46 code numbers, 3 holes: code 111 twice, whose key word is not settled, and code 115, the probable [?Düren]); one-figure slips seen on the image counted as read (README Conventions, 14 Nov 2026). The contributor's scripts/count_words.py gives 80 of 85, counting 115 as read.",
   "fraction_read": 0.929,
   "codes_open": {
-   "open": 1,
+   "open": 2,
    "total": 22,
    "tokens_open": 3
   },
