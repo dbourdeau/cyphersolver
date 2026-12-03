@@ -172,7 +172,8 @@
     {"date": "2026-12-03", "kind": "sibling key", "technique": ["other"], "what": "Levis papers on Heritage (LAC MG18 K8, reels C-362 to C-365 and C-929, 4,155 frames) paged for cipher: only three Marine letters to Montcalm in code I (C-363 frames 768-773, 799-801), printed by Casgrain III; no further code W text.", "result": "ruled out"},
     {"date": "2026-12-03", "kind": "transcription", "technique": ["other"], "what": "The 200-group Vaudreuil passage on the ANOM original (F3 15 p. 373, viewer image 645, full-resolution IIIF tiles): fresh blind AI reader C (no key, no reading, no LAC transcription seen) transcribed the 19 figure lines (222 groups); every group settled on the image by the reading agent, who knew the key and the copy's reading. The LAC copy differs from the settled original in 6 groups (5 read as 4 three times, open 3 as 0 twice, 8 as 6 once); the original settles 2 groups the copy left uncertain; 3 digits unsettled (support/levis1759/original_2026-12-03/).", "result": "worked"},
     {"date": "2026-12-03", "kind": "reading", "technique": ["other"], "what": "Code W v2 frozen (1757 index + key/W_v2_levis1759.tsv; FreeTSA 11:41:07 UTC) before the original was opened; decode of the settled original figures: 178 of 200 groups valued. Group-by-group reading: 156 of 200 (0.78) read with their value unchanged, 8 as spelling or sound variants, 12 read otherwise, 20 supplied, 4 not read. The valued groups spell Levis's judgement of Vaudreuil (good relations; good intentions, no talent for war, little reach of mind). Decoded in part, not read; no person has checked.", "result": "partial"},
-    {"date": "2026-12-03", "kind": "literature search", "technique": ["other"], "what": "Print check for the passage: Casgrain I-XII (every Levis letter of Nov-Dec 1759 in vol. II), Montcalm et Levis (1891, 1898), the 1887 and 1899 calendars, RAPQ 1920-42, NYCD X, Doughty, DCB, Internet Archive full text: not found; no clear crib for its critical clauses; nearest print is Bougainville's cipher 'M. de Vaudreuil, connu sans talent' (18 Mar 1759, Casgrain III p. 104). RAPQ after 1942, Google Books and Gallica not searched.", "result": "failed"}
+    {"date": "2026-12-03", "kind": "literature search", "technique": ["other"], "what": "Print check for the passage: Casgrain I-XII (every Levis letter of Nov-Dec 1759 in vol. II), Montcalm et Levis (1891, 1898), the 1887 and 1899 calendars, RAPQ 1920-42, NYCD X, Doughty, DCB, Internet Archive full text: not found; no clear crib for its critical clauses; nearest print is Bougainville's cipher 'M. de Vaudreuil, connu sans talent' (18 Mar 1759, Casgrain III p. 104). RAPQ after 1942, Google Books and Gallica not searched.", "result": "failed"},
+    {"date": "2026-12-03", "kind": "verification", "technique": ["other"], "what": "Integration of PR #1220 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent. Checked: support/levis1759/run_all.py reproduces the registered result (0.2997, failed against 0.55) and the post hoc 0.639 and leaves tracked files unchanged; the passage statuses in original_2026-12-03/reading_annotation.txt count 156 U, 8 P, 12 D, 20 S, 2 X, 2 Q (the 4 not read are the X and Q groups), as stated; the declared units 179 and 180, their readings and key/W_1757_attestations.tsv are unchanged. Fixup: Andrew Beling's credit for this follow-up added with the PR as source. The page docs/montcalm1757w.html needs re-review against the new NOTES section.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -188,6 +189,13 @@
         "role": "solution",
         "date": "2026-11-12",
         "note": "Andrew Beling, with AI agents; partial code reconstruction, transcription and qualified reading, not a ciphertext-only solution."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key corrected",
+        "note": "Andrew Beling, with AI agents: Lévis to Berryer, 10 Nov 1759 (support/levis1759/): the 1,454 figure groups transcribed blind twice, a registered held-out test of the 1757 index (failed, a fault of the measure), code W additions (key/W_v2_levis1759.tsv), and the 200-group passage on Vaudreuil decoded in part on the ANOM original",
+        "date": "2026-12-03",
+        "source": "PR #1220 (dbourdeau/cyphersolver)"
       },
       {
         "who": "contemporary",
