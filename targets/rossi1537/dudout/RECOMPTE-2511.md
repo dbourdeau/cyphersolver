@@ -77,3 +77,13 @@ Both portions asked for pass 95 % read by sense, each well over 300 characters: 
   → "non mi lassa viver di com‹…›gie"; "[?vedeti] che principii" → "vedeti che principii" (letters seen on the image; t at B12 u45 by context).
 - Letter A: no word changes. Plate b confirms nine emendations of the first transcription by shape (S for 8 six times, P for l three times)
   and leaves one, *raguagliato*, resting on sense.
+
+## 8. Correction, 3 Dec 2026 (after the maintainer's review of 27 Nov, PR #995)
+- The read shares in `profile.json` are back on sure words by the README word rule; the read-by-sense and unit figures above are kept
+  in `fraction_read_source` under their own label only.
+- Section 7 is now applied to `reading_B.md`, `translation_B.md` and `holes.md`, except *vedeti*: its letters were seen on the image by a
+  model (plate a q10 was a d/t twin question), so it stays `[?vedeti]`, a hole. *valli* becomes `[?uarli]` (still a hole), *meglio* stays
+  doubtful, *viver di* is read.
+- Letter B by the README word rule is therefore 156 of 166 = 0.940, not 157 (0.946) as in section 5; letter A stays 344 of 367 = 0.937;
+  both 500 of 533 = 0.938.
+- Plate a (3 conclusive targets) has no `sign_check` record; it is a solution step. Plate b (10 targets, controls 3 of 3) has one.
