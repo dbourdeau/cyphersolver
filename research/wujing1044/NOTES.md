@@ -1,7 +1,7 @@
 # Wujing zongyao (武經總要), 1044: the 字驗 code of forty agreed messages, and the Liu Tao's eight secret tallies (陰符)
 
-Status: in progress (key source only, from printed treatises; no ciphertext known; no write-up until the owner decides
-whether key-only sources belong in the repository). Filed so that a future find (a Song or later field
+Status: key source only, from printed treatises; no ciphertext known. Kept under `research/` without a profile (owner's
+decision on PR #1147, 2 Dec 2026), with an entry in the key library; a target is opened if a message in either code turns up. Filed so that a future find (a Song or later field
 letter carrying a lone character under a seal) can be matched against it.
 
 Contributed by Brice Dudout (Europe chiffrée / Wenmi), 1 Dec 2026. Not in the catalogue. Transcribed by an AI agent
