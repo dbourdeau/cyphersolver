@@ -600,23 +600,31 @@ def replace_block(text, start, end, content):
 
 
 def update_readme(rows):
-    path = ROOT / "README.md"
-    text = path.read_text(encoding="utf-8")
-    text = re.sub(rf"^\| \*\*(?:The cipher casebook in Penn LJS 51|{re.escape(CASEBOOK_TITLE)})\*\*.*\n", "", text, flags=re.M)
-    text = text.replace("the same Arabic couplet in two encipherments, along with its plaintext",
-                        "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
-    text = text.replace("Both encipherments are counted here, outside the casebook tally.",
-                        "This row counts the tree-script encipherment. The letter-sign version has its own result.")
-    # every generated cipher row, whatever its label (rows labelled by correspondent used to survive and be re-added)
-    text = re.sub(r"^\| \*\*.*?\]\([^)\s]*ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
+    """Replace the generated LJS 51 records in the results ledger (results.json), then rewrite the README tables
+    from it. rows: {outcome method: [README table rows]}; they go at the head of their method's section."""
+    sys.path.insert(0, str(ROOT / "docs"))
+    import _results
+    data = _results.load()
+    casebook = re.compile(rf"^\*\*(?:The cipher casebook in Penn LJS 51|{re.escape(CASEBOOK_TITLE)})\*\*")
+    for section in data["sections"]:
+        # every generated cipher row, whatever its label (rows labelled by correspondent used to survive and be re-added)
+        section["rows"] = [row for row in section["rows"] if not casebook.match(row["target"])
+                           and not (row["target"].startswith("**") and re.search(r"\]\([^)\s]*ljs51-cipher-[\w-]+\.html\)$", row["where"]))]
+        for row in section["rows"]:
+            for field, value in row.items():
+                value = value.replace("the same Arabic couplet in two encipherments, along with its plaintext",
+                                      "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
+                row[field] = value.replace("Both encipherments are counted here, outside the casebook tally.",
+                                           "This row counts the tree-script encipherment. The letter-sign version has its own result.")
     for method, items in rows.items():
-        index = text.index(methods.SECTION[method])
-        first_row = re.search(r"^\|[-: |]+\|\n", text[index:], re.M)
-        if not first_row:
-            raise ValueError(f"No results table for {method}")
-        pos = index + first_row.end()
-        text = text[:pos] + "".join(items) + text[pos:]
-    path.write_text(text, encoding="utf-8", newline="\n")
+        section = _results.section(data, methods.KEY[method])
+        names = _results.fields(section["columns"])
+        records = [dict(zip(names, (cell.strip() for cell in item.strip().strip("|").split("|")))) for item in items]
+        if any(len(record) != len(names) for record in records):
+            raise ValueError(f"A generated row for {method} does not fit its table")
+        section["rows"][:0] = records
+    _results.save(data)
+    _results.sync_readme(data)
 
 
 def main():

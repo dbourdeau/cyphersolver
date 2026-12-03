@@ -28,7 +28,7 @@ reader could check against the folder. Rules:
    one). Documents that the project never had in hand do not get an entry.
 5. **Prior solution is the contamination field.** Record whether a reading existed anywhere before this project
    read it (archive decipherment, print, online), when it was found relative to the attempt, and whether the
-   reading used it. Check NOTES' prior-work section and the README row.
+   reading used it. Check NOTES' prior-work section and the `results.json` record.
 6. **Solution steps in order, failures included.** One step per distinct move: access, transcription,
    statistics, hypothesis, crib, solver, control, sibling key, key from source, prediction, reading,
    verification, literature search. Dates where the notes or git give them. Steps of kind solver, hypothesis
