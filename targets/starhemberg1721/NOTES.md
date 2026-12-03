@@ -22,7 +22,9 @@ content fits Conrad Sigmund von Starhemberg ("il mio ritorno in Inghilterra ... 
 
 Sums: 30 + 93 + 249 = 372 of 33 + 104 + 289 = 426; without a gloss 10 + 31 + 97 = 138 of 13 + 36 + 110 = 159.
 Per-line sums: `counts.txt`. Images: Estense IIIF, `https://edl-jarvis.cultura.gov.it/meta/iiif/<record id>/manifest`;
-short record ids from our logs: ab7fcc2d (31 May 1721), 4f2940f8 (14 Jun 1721), 7667c7b4 (21 Dec 1720). Not in git.
+record ids: ab7fcc2d-90cb-4218-be0a-54a04a68f40d (31 May 1721, cc. 17-18), 4f2940f8-efe8-423f-add5-bdb1bc9ae895
+(14 Jun 1721, cc. 1-2), 7667c7b4-5601-4fdd-accd-b7eb68426022 (21 Dec 1720, cc. 13-14; catalogue date 21-12-1720).
+Image service ids per page: `second_pass/IDS_v1.0_4Dec2026.md`. Not in git.
 The 14 Jun 1721 and 21 Dec 1720 records carry no cipher tag in the library's catalogue.
 
 ## The system and the key
@@ -65,13 +67,39 @@ ziffere, notizia, nazione). This is derived, not seen in a key sheet, and no cou
 3. The comment said the 21 Dec letter was "READ"; at 90.9% it is read in part.
 4. "20 = e or a slip of the writer" (issue): replaced by the table-order explanation above, still unproved.
 
+## Second pass (4 Dec 2026): counts in words, glosses transcribed
+
+Not the figure of record: the frozen files, `key.tsv`, `units.tsv` and `counts.txt` are unchanged. Files in `second_pass/`
+(`SECOND_PASS_v1.0_4Dec2026.md` gives the rules, emendations, readings and arithmetic). Made by Claude (Anthropic) for
+Malcolm McBratney from the full-resolution Estense images (one reader, not blind).
+
+- The glosses of 14 Jun and 21 Dec 1720 and the foot gloss of 31 May are transcribed diplomatically
+  (`GLOSSES_diplomatic_v1.0_4Dec2026.md`); code values with their evidence in `CODE_VALUES_v1.0_4Dec2026.tsv`.
+- Counted in cipher words, as the README bar is (`words_v1.0_4Dec2026.tsv`, `count_words.py`, `COUNTS_WORDS_v1.0_4Dec2026.txt`;
+  a word given by a period gloss counts as read). W0 is the record as it stands; W1 adds rules R1-R5, each needing
+  the maintainer's acceptance: R1 the double stroke doubles the consonant; R2 20 = q as well as e (gloss "qui" over 20 5 3,
+  1v.L1, and table order); R3 code values from a gloss apply where the same code stands unglossed (89 che, 80 quest-, 108
+  Hoffman, 11 b); R4 24 = z (gloss "nazione"); R5 the cross + = h ("suo parecchio", one place, by sense).
+
+| letter | words | W0 (record, in words) | W1 (second pass) | bar |
+|---|---|---|---|---|
+| 21 Dec 1720 | 6 | 4 + 2 holes = 6 | 6 + 0 = 6 | under 40 words, at most 2 holes: read in W0 and W1 |
+| 31 May 1721 | 21 | 16 + 5 = 21 (76.19%) | 20 + 1 = 21 (95.24%) | under 40 words: read in W1 (needs R1 and R3) |
+| 14 Jun 1721 | 80 | 66 + 14 = 80 (82.50%) | 71 + 9 = 80 (88.75%) | need ceil(0.95 x 80) = 76: not read, short by 5 |
+
+- Open in 14 Jun: codes 59, 9, 236, 62, 85, 301 (no gloss, no value) and three writer's slips (servi[r]ò, Sap[o]orin, d[e]l).
+- Full scale also settles: the `#` of 1r.L12 is a cross, `+`; 1r.L16:4 is 21; 1r.L18:13 is 22 (retraced); 1r.L19:10 is 2
+  (a slip, not 21); 1v.L2:8 is 63; 1v.L4:14 is 62; 1v.L1:11 is 236.
+- The 15 Jan 1721 letter of the same file (cc. 15-16, record 325f68c5-9581-4362-ba67-dde5b6e268aa) was looked at on the
+  1,036-px images: clear text only, no cipher.
+
 ## Remaining gaps
 
-- every 20 re-read at full scale (20 = e in "verso", "essempi"; q in "quelli", "qui"); "acquistati" (31 May, 17r.L6-L7), where the table-order reading of 20 as q leaves 23 to be u in one place and t in the others - blocker: illegible; the 1,400-px image shows clean figures but no separate sign for the two values of 20, and no key sheet of the writer is known
-- codes 59, 9, 62, 85, 236, 301 and four places of the 14 Jun 1721 letter (`holes.md`) - blocker: open-codes; each occurs once or twice with no context that decides it
-- the glosses of 14 Jun 1721 and 21 Dec 1720 are not transcribed diplomatically, and the clear text of the letters mostly not - blocker: needs-physical-access; the full record ids of these two letters are known only as short ids (4f2940f8, 7667c7b4), the short-id manifests give 404 and the library's catalogue pages were not reachable, so the images could not be fetched at integration
+- every 20 re-read at full scale (20 = e in "verso", "essempi"; q in "quelli", "qui"); "acquistati" (31 May, 17r.L6-L7), where the table-order reading of 20 as q leaves 23 to be u in one place and t in the others - blocker: illegible; the 1,400-px image shows clean figures but no separate sign for the two values of 20, and no key sheet of the writer is known. Since 4 Dec 2026: the period gloss "qui" over 20 5 3 (1v.L1) shows the decipherer of the time read 20 as q; the stroke question is still not checked at full scale
+- codes 59, 9, 62, 85, 236, 301 and four places of the 14 Jun 1721 letter (`holes.md`) - blocker: open-codes; each occurs once or twice with no context that decides it. Second pass (4 Dec 2026): with the slips servi[r]ò, Sap[o]orin and d[e]l these leave 14 Jun at 71 of 80 words
+- the clear text of the letters is mostly not transcribed (the glosses are, since 4 Dec 2026, one reader, `second_pass/`) - blocker: needs-physical-access; not needed for the cipher count, and the clear hand of 21 Dec is faint; left for a second reader with the images
 - Lindgren 2016 not seen - blocker: needs-physical-access; Il Saggiatore musicale 23/2, pp. 277-374, paywalled, a library copy is needed; the Borosini passage of 14 Jun 1721 is the most exposed
-- cc. 3-12 and 15-16 of the Starhemberg file, not examined for more of this cipher - blocker: needs-physical-access; not reachable from here
+- cc. 3-12 of the Starhemberg file, not examined for more of this cipher (cc. 15-16, 15 Jan 1721, looked at 4 Dec 2026: no cipher; per our catalogue enumeration cc. 3-4 are 14 Jan 1726 in French, cc. 5-8 and 9-10 the glossed 1726 letters of the Riva table, `targets/riva1722`, cc. 11-12 13 Mar 1726) - blocker: needs-physical-access; not reachable from here at integration
 
 ## Further work (outside this target's texts)
 
