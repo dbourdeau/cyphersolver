@@ -51,7 +51,7 @@
    "width": "1-3",
    "separation": "spaces"
   },
-  "distinct_symbols": 394,
+  "distinct_symbols": 188,
   "diacritics": {
    "used": false
   },
@@ -69,7 +69,7 @@
     "names",
     "places"
    ],
-   "unread_groups": 77
+   "unread_groups": 0
   },
   "nulls": {
    "present": "unknown"
@@ -77,7 +77,7 @@
   "key_order": "random",
   "word_division": "none",
   "sibling_key": "The same 1757 table reads cat. 1388 (8 Apr 1759), 1389 (10 Apr 1759) and 1390 (16 Apr 1759) of C11A 104 in full; cat. 1392 (Trémais) uses another code. Sheet e001295272 of the same volume does not fit.",
-  "notes": "Table in numerical order only on the sheet used (the alphabetical sheets e001295267/69 give the same entries by word)."
+  "notes": "Table in numerical order only on the sheet used (the alphabetical sheets e001295267/69 give the same entries by word). Measured on ff.115r-v (write-up, 1 Dec 2026): 561 groups, 188 distinct; every transcribed group has a value in the table (0 unvalued); 9 further groups cut at the right edge of the images are not transcribed, and the period decipherment supplies them. The earlier figures (394 distinct, 77 unread) were not reproduced from these files."
  },
  "conditions": {
   "prior_solution": {
@@ -91,12 +91,12 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Brice Dudout downloaded the ANOM images (IREL, 23 Nov 2026) and set the rules (protocol hashed before any computation, key frozen by its upstream SHA-256, one measurement); AI agents transcribed, measured and wrote up. No person has checked the transcription.",
+  "human_role": "Brice Dudout downloaded the ANOM images (IREL, 23 Nov 2026) and set the rules (protocol hashed before any computation, key frozen by its upstream SHA-256, one measurement); AI agents transcribed, measured and wrote up. No person has checked the transcription. Contributed in PR #916 (dbourdeau/cyphersolver, by bdudout, \"ANOM 1758-1780: three glossed letters checked on the images\"), merged 24 Nov 2026.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-11-23",
-  "last_date": "2026-11-23"
+  "last_date": "2026-12-01"
  },
  "solution": [
   {
@@ -117,6 +117,24 @@
    ],
    "what": "Frozen 1757 Vaudreuil table (targets/vaudreuil1760/cat1388/dudout/key.tsv, the key of the 1759 Vaudreuil records under targets/vaudreuil1760; same values as our local KEY_v2.tsv, SHA-256 7b5aecb2..., which differs only by its English header) on ff.115r-v vs the gloss: 0.9739 characters vs best of 200 shuffled tables 0.2221 (mean 0.142); criterion >= 0.85 and >= best + 0.30.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up (site page vaudreuil1760b.html): the 1757 table applied group by group to cipher_ff115.txt (decryption_ff115.txt, no value missing) and aligned with the gloss for the reveal; the 9 edge-cut groups and the groups where key and gloss differ listed in NOTES (Transcription doubts); English translation of the gloss made (translation_en.txt); distinct_symbols corrected to 188 and unread_groups to 0 from the files; lead 1208 linked to the page. The page images could not be fetched for a crop (recherche-anom.culture.gouv.fr refused by the session's network proxy).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Claims review of the page: group numbers corrected in NOTES (394 = entre, 352 = et), the 294/318 word figure marked as not reproduced, the calendar attributed to Édouard Richard, transcription credited to the AI agents run by Brice Dudout, PR #916 recorded, Andrew Beling's pointer credited.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -129,7 +147,7 @@
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "gloss_ff115.txt: The entire filed gloss of ff.115r-v is legible. The scorer counts 294/318 words (92.5%) as supported letter for letter by the table. ff.116-119 not counted.",
+  "fraction_read_source": "gloss_ff115.txt: The entire filed gloss of ff.115r-v is legible. The scorer counts 294/318 words (92.5%) as supported letter for letter by the table (the contributor's figure; measure.py and result.txt do not print it, not reproduced here). ff.116-119 not counted.",
   "first_break": false,
   "verification": [
    "contemporary decipherment",
@@ -152,8 +170,39 @@
     "role": "verification",
     "date": "2026-11-23",
     "note": "ff.115r-v transcribed from the ANOM images; the 1757 table validated on them"
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "date": "2026-11-14",
+    "note": "vetting of lead 1208: confirmed from Richard's calendar of F3 that the despatch is in cipher and named the 1757 Vaudreuil table as the likely key (credit decided by Daniel Bourdeau, 1 Dec 2026)",
+    "source": "research/vetting_2026-11-14_ajbeling/README.md"
    }
   ],
-  "provenance": "mixed"
+  "provenance": "mixed",
+  "texts": [
+   {
+    "doc": "A",
+    "label": "ANOM COL F3 16 ff.115r-v, Vaudreuil to Berryer, Montréal, 29 Aug 1760 (the first two of nine pages)",
+    "transcription": "cipher_ff115.txt",
+    "decryption": "decryption_ff115.txt",
+    "contemporary": "gloss_ff115.txt",
+    "reading": "gloss_ff115.txt",
+    "translation": "translation_en.txt",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (AI agent), write-up session for the maintainers; not a person",
+     "date": "2026-12-01",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read gloss_ff115.txt (the period decipherment) as French sentences against translation_en.txt and against decryption_ff115.txt (the 1757 table applied unchanged): the two pages build one continuous text with no hole, breaking off at 'Toutes choses' at the foot of f.115v. The key output agrees with the gloss except at the 9 groups cut at the image edge and the few groups listed under Transcription doubts in NOTES.md."
+    },
+    "summary": "From Montréal at the end of August 1760, Vaudreuil recalls his cipher letters on the colony's plight and the British forces closing in by water and land, and asks that the King be told of the Canadians' conduct at the battle of 28 April and the siege of Québec, which one or two frigates might have saved. Murray burning the houses of those who resist, he has decreed death for Canadians who surrender their arms or desert, and the burning of the houses of those who do not join the army; the Canadians, he writes, stay loyal.",
+    "note": "read_share 1.0: the period decipherment of ff.115r-v is legible throughout and has no hole. The figure is for the two pages filed here; ff.116-119 are outside this entry."
+   }
+  ]
  }
 }

@@ -1,0 +1,22 @@
+# UNITÉ 19r.7
+
+## Record chains_all.json : 19r.7
+- style: "invented geometric signs: crossed X-man, hourglass/diamond over bars, ring and C-hook, H-like double bar, small numerals-like 3/5/7; dotted stem dividers (2-3 per line, 6 on one line)"
+- red_gloss: false
+- technique_note: "19r l.6: wa-thaniha = 'and the second of them' (introduces this block); 19v l.8: fa-halaltuhu sari'an fa-wajadtuhu = 'I solved it quickly and found it' [followed by the verse]; 19v l.13 heading: wa-katabna l-jawab = 'and we wrote the answer'. 20r l.5-7 comments on the verse (qubayl al-fajr wa-ba'd al-'asr = ihham, wajhuhu qamar = isti'ara)"
+- notes: "Block is 14 lines (19r l.7-13, 19v l.1-7), after 'wa-thaniha'. The segmenter classes 19r l.8 and 19v l.7 as Arabic; forced as cipher they hold 10 signs/4 dividers and 12 signs/3 dividers (included). The 19r l.2-6 verse is the answer to the previous cipher (18r.11 chain), not this one. 19v l.7 is the last cipher line, the compiler's fa-halaltuhu starts l.8. Plaintext is a four-line love-riddle verse read clearly on the master."
+- fit_check: "signs > letters (163 vs 145, ratio 1.12); word groups 38 vs plaintext words 35 (+3). No two-sign-per-letter rule is stated. Hypotheses: segmenter splits of two-part signs (hourglass, double-bar and dotted forms), and the text being a name riddle ('half the name ... extend, double a letter, drop the fourth') so that the plaintext on the page may not be the whole written text. Not forced."
+- answered: "yes"
+- plaintext.text: "حبيبي وجهه قمر اذا ما تبدى خلته بدرا تماما / دعا نصف اسمه لي ثم ابدى الى نصفه الثاني ملاما / ومد شددت ثانيه وحذف لرابعه نفى عني المناما / واكسبني قبيل الفجر هما وبعد العصر اعطاني ذماما"
+
+## Ligne keys_eye/REPORT.md
+| 19r.7 | 145 | 145 | 145 | 26 | 7 | 98.6% / 100.0% (138 occ.) | n/a | consistent: 145 = 145 (record 163 was the segmenter); U-loop sign writes د and ذ |
+
+## keys_eye/19r.7.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 145
+- letters: 145
+- measures: {"signs_total": 145, "letters_total": 145, "words": 35, "groups": 35, "aligned_pairs": 145, "surplus_signs": 0, "dropped_letters": 0, "shapes": 26, "singleton_shapes": 7, "singletons": ["Ee", "Eo", "Etd", "Lam", "SS", "Tk", "Ts"], "repeated_occurrences": 138, "consistency_letter": 0.986, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["Et", "Ee"], "د": ["Ul", "Eo"]}}
+- verdict: "key consistent: 145 signs = 145 letters, 35 groups = 35 words with every group length equal to its word; 136 of 138 repeated-shape occurrences on their majority letter (98.6%, skeleton 100%). The two breaks are the U-loop sign (د) also writing ذ in بحذف and ذماما. The record's 163 signs and its name-riddle hypothesis are not needed: the count was the segmenter's."
+- notes: ["Text as enciphered: حبيبي وجهه قمر اذا ما تبدا خلته بدرا تماما / دعا نصف اسمه لي ثم ابدا الى بنصفه الثاني ملاما / ومد شددت ثانيه بحذف لرابعه نفا عني المناما / واكسبني قبيل الفجر هما وبعد العصر اعطاني ذماما.", "Spelling: the cipher writes final alif maqsura with the alif sign in تبدى, ابدى, نفى (but the ya sign in الى); it has بنصفه (an extra ب; the clear text on 19v l.10 may read بنصفه too) and بحذف for وحذف. Against the record's wording (normalised ى -> ي) the fit is 95.6% / 97.1%.", "Counts by eye: 19r l.7-13 = 11, 11, 11, 11, 10, 10, 10; 19v l.1-7 = 11, 10, 11, 12, 10, 9, 10 (145). Dividers one per word end (35 groups).", "Homophones: ا has Et and Ee (Ee once, المناما); د has Ul and Eo (Eo once, ومد); E8 at the end of حبيبي is blotted solid. Etd (Et with a dot) is ذ once (اذا)."]
+- fit_against_record_wording: {"signs_total": 145, "letters_total": 144, "words": 35, "groups": 35, "aligned_pairs": 144, "surplus_signs": 1, "dropped_letters": 0, "shapes": 26, "singleton_shapes": 7, "singletons": ["Ee", "Eo", "Etd", "Lam", "SS", "Tk", "Ts"], "repeated_occurrences": 137, "consistency_letter": 0.956, "consistency_skeleton": 0.971, "letters_with_two_or_more_shapes": {"ا": ["Et", "Ee"], "د": ["Ul", "Eo"]}}

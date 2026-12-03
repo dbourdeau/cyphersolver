@@ -2,127 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51) in 3D</title>
-<style>
-  :root { --ink:#efe6d4; --dim:#a99f8c; --panel:rgba(20,17,14,.78); --line:rgba(239,230,212,.16); --accent:#d9a65a; }
-  * { box-sizing:border-box; }
-  html,body { margin:0; height:100%; background:#14110e; color:var(--ink);
-    font:14px/1.4 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; overflow:hidden; }
-  canvas { display:block; touch-action:none; }
-  header { position:fixed; top:14px; left:16px; right:16px; display:flex; justify-content:space-between;
-    align-items:flex-start; gap:16px; pointer-events:none; }
-  header { padding:10px 13px; border-radius:6px; background:linear-gradient(90deg,rgba(19,16,13,.88),rgba(19,16,13,.64)); }
-  details { margin-top:4px; max-width:540px; } summary { cursor:pointer; }
-  header .t { pointer-events:auto; min-width:0; max-height:calc(100dvh - 180px); overflow-y:auto; }
-  .setting-title { margin-top:5px; font-size:14px; }
-  #archive summary { color:var(--accent); }
-  #manuscripts a[aria-current] { color:var(--accent); text-decoration:none; font-weight:600; }
-  #archive p { margin:8px 0; }
-  .sources { list-style:none; padding:0; margin:8px 0; }
-  .sources li { display:flex; flex-wrap:wrap; align-items:center; gap:3px 10px; margin:4px 0; }
-  .sources button { font-size:12.5px; padding:3px 8px; }
-  h1 { margin:0; font-size:17px; font-weight:600; letter-spacing:.01em; }
-  .sub { color:var(--dim); font-size:12.5px; margin-top:2px; }
-  .sub a { color:var(--dim); }
-  .help { color:var(--dim); font-size:12px; text-align:right; pointer-events:auto; max-width:300px; }
-  #bar { position:fixed; left:50%; bottom:16px; transform:translateX(-50%); width:min(760px,calc(100% - 24px));
-    background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 14px 12px;
-    backdrop-filter:blur(8px); }
-  #labels { display:flex; justify-content:space-between; font-size:13px; margin-bottom:8px; min-height:18px; }
-  #labels span { color:var(--ink); } #labels em { color:var(--dim); font-style:normal; }
-  .row { display:flex; align-items:center; gap:10px; }
-  button { font:inherit; font-size:13px; color:var(--ink); background:rgba(239,230,212,.07);
-    border:1px solid var(--line); border-radius:8px; padding:6px 11px; cursor:pointer; white-space:nowrap; }
-  button:hover { background:rgba(239,230,212,.14); } button:disabled { opacity:.35; cursor:default; }
-  input[type=range] { min-width:24px; flex:1; accent-color:var(--accent); }
-  #loading { position:fixed; inset:0; display:grid; place-items:center; color:var(--dim); pointer-events:none;
-    transition:opacity .5s; }
-  .ez { display:none; }
-  body.embed header, body.embed #libraryView { display:none; }
-  body.reading-desk #libraryView { display:inline-block; }
-  body.embed #fly, body.embed #flyHints { display:none; }
-  body.mogila #libraryView, body.mogila #fly { display:inline-block; }
-  body.mogila #flyHints:not([hidden]) { display:block; }
-  #gothicViewport { position:absolute; inset:0; }
-  #room-load-status { margin:.35rem 0 0; color:var(--dim); }
-  @media (max-width:640px) {
-    body.mogila.embed { display:flex; flex-direction:column; }
-    body.mogila.embed #gothicViewport { position:relative; flex:1; min-height:0; }
-    body.mogila.embed #bar { position:relative; left:auto; bottom:auto; transform:none;
-      width:100%; border-radius:0; flex:0 0 auto; }
-  }
-  #fly[aria-pressed=true] { border-color:var(--accent); }
-  #flyHints { position:fixed;bottom:110px;left:50%;transform:translateX(-50%);max-width:calc(100% - 32px);
-    padding:10px 15px;border:1px solid var(--line);border-radius:8px;background:var(--panel);
-    color:var(--ink);font-size:14px;text-align:center;pointer-events:none; }
-  #flyHints[hidden] { display:none; }
-  @media(max-width:800px){#bar .row{flex-wrap:wrap}#flyHints{bottom:150px}}
-  body.embed .ez { display:inline-block; }
-  body.embed #bar { bottom:10px; padding:8px 10px 10px; }
-  #translation-notice, #translation-status { margin:.35rem 0 0; color:var(--ink); font-size:13px; }
-  #translation-notice { color:var(--accent); }
-  .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
-    clip-path:inset(50%); white-space:nowrap; border:0; }
-  #translation-toggle[aria-pressed="true"] { color:#1d160d; background:var(--accent); border-color:var(--accent); }
-  @media (max-width:640px){ .help{display:none} #labels{font-size:12px} button{padding:6px 8px} }
-</style>
-<script type="importmap">
-{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/" } }
-</script>
+<title>The Library has moved · Cyphersolver</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="../library/index.html">
+<meta http-equiv="refresh" content="0; url=../library/index.html">
+<script>location.replace('../library/index.html' + location.search + location.hash);</script>
 </head>
 <body>
-<div id="gothicViewport" hidden></div>
-<header>
-  <div class="t">
-    <h1 id="bookTitle">Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)</h1>
-    <nav class="sub" id="manuscripts" aria-label="Choose a manuscript">Read:
-      <a id="pickLjs51" href="index.html">Ibn al-Durayhim, LJS 51</a> ·
-      <a id="pickVoynich" href="index.html?book=voynich">The Voynich manuscript, MS 408</a></nav>
-    <div class="sub" id="bookCredit">Arabic manuscript, read right to left · photographs:
-      <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html" target="_blank" rel="noopener">University of Pennsylvania Libraries, OPenn</a> (public domain)</div>
-    <nav class="sub" aria-label="Reading rooms"><a id="otherRooms" href="rooms.html">Explore other reading rooms</a></nav>
-    <section id="setting" hidden aria-label="Library reconstruction">
-      <div class="setting-title">Damascus · The Ẓāhirīya Library, circa 1900</div>
-      <details class="sub" id="archive"><summary>Compare the room from three archival viewpoints</summary>
-        <p>Follow the glass cases from the arched cupboard to the prayer niche. The cabinet rails, striped arches and carved crest give each photograph a point of comparison in the model.</p>
-        <ul class="sources">
-          <li><button type="button" data-angle="figure5">Arched cupboard</button><a href="https://www.opendata.uni-halle.de/bitstream/1981185920/110586/1/BTS_140_Damascus_Fragments.pdf#page=113" target="_blank" rel="noopener">1899 photograph · Figure 5</a></li>
-          <li><button type="button" data-angle="saxon">Prayer niche</button><a href="https://www.saw-leipzig.de/de/forschung/projekte/bibliotheca-arabica" target="_blank" rel="noopener">Oppenheim archive · Saxon Academy</a></li>
-          <li><button type="button" data-angle="figure21b">Carved cabinet end</button><a href="https://ejournal.uin-malang.ac.id/index.php/JIA/article/download/28801/pdf#page=17" target="_blank" rel="noopener">Awad · Figure 21B</a></li>
-        </ul>
-        <p>The floor plan fixes the wall openings. Colors and furnishings beyond the photographs are interpretations. <span id="placedNote">LJS 51 is placed here for reading.</span> <a href="https://syrie-medievale.com/Fiches-Damas/DMS_madrasa_Zahiriya.htm" target="_blank" rel="noopener">Architectural survey and interior photographs</a></p>
-      </details>
-    </section>
-  </div>
-  <div class="help">In reading view, click or drag a page to turn it. In orbit mode, drag to rotate and scroll to zoom.
-    <span id="keyHelp">Keys: ← forward, → back.</span></div>
-</header>
-<div id="loading">Loading the book…</div>
-<div id="flyHints" hidden>WASD move · Drag to look or click for mouse look · E / Space up · Q / C down · Shift faster · Esc exit</div>
-<div id="bar">
-  <div id="labels"><em id="lblL"></em><span id="lblMid"></span><em id="lblR"></em></div>
-  <div class="row">
-    <button id="fwd" title="Turn the left page (← key)">← Forward</button>
-    <input id="slider" type="range" min="0" max="112" step="1" value="0" dir="rtl" aria-label="Opening">
-    <button id="back" title="Turn the right page back (→ key)">Back →</button>
-    <button id="zout" class="ez" title="Zoom out" aria-label="Zoom out">&minus;</button>
-    <button id="translation-toggle" type="button" aria-label="English translation" aria-pressed="false"
-      aria-controls="translation-text" aria-describedby="translation-notice">English</button>
-    <button id="zin" class="ez" title="Zoom in" aria-label="Zoom in">+</button>
-    <button id="unfold" hidden title="Unfold the folded sheet on this opening">Unfold</button>
-    <button id="shelfView" hidden title="Go to the shelf and choose a book">Shelf</button>
-    <button id="libraryView">Library view</button>
-    <button id="fly" aria-pressed="false" title="Explore the library with WASD and mouse look">Fly around</button>
-    <button id="reset" title="Reset the camera">Reset</button>
-  </div>
-  <p id="room-load-status" role="status" hidden>Loading the Gothic library…</p>
-  <p id="translation-notice" hidden>AI translations · Draft · May contain errors</p>
-  <p id="translation-status" role="status" hidden></p>
-</div>
-<div id="translation-text" class="sr-only" role="region" aria-label="English text of the open pages" lang="en" hidden></div>
-
-<script type="module" src="book.js?v=dc374543"></script>
-<script type="module" src="tools.js?v=dc374543"></script>
+<p>The reading room is now <a href="../library/index.html">The Library</a>.</p>
 </body>
 </html>

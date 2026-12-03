@@ -167,6 +167,12 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): AJ's token transcription with its decode (dec118.py output, texts/R118_tokens_decode.md) and the project's r118_cipher.txt; reading copied from NOTES to texts/R118_decryption.md; key in ../ormanetto1573/key_cifra_ordinaria.txt",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): the cifra ordinaria (../ormanetto1573/dec_aj.py KEY and CODES, dec118.py's tok_letter rule and code names) applied to A. Devadas's token list (texts/R118_tokens_decode.md), against texts/R118_decryption.md as one run, the six final nulls left out on both sides. 46 of 46 words and 175 of 175 signs are the key's output (100%); no bracket added. Weak check: the token list and the plaintext come from the same reader as the key, and lines 4 and 6 were not compared with the scan.",
+   "result": "worked"
   }
  ],
  "outcome": {

@@ -58,7 +58,7 @@ def changed_files():
     if time.monotonic() - files_cache["time"] < 10:
         return files_cache["files"]
     result = subprocess.run(["git", "-C", str(TREE), "status", "--porcelain=v1",
-        "--untracked-files=normal", "--", "docs/ljs51-book", "tools/benchmark_ljs51_room.py",
+        "--untracked-files=normal", "--", "docs/library", "tools/benchmark_ljs51_room.py",
         "tools/library_command_post.py", "tools/library_command_post_state.py",
         "tools/library-command-post"], capture_output=True, text=True, timeout=10)
     files = [{"status": line[:2].strip(), "path": line[3:]}
@@ -121,7 +121,7 @@ class Handler(BaseHTTPRequestHandler):
         if url.path == "/api/file":
             relative = parse_qs(url.query).get("path", [""])[0]
             path = (TREE / relative).resolve()
-            allowed = path.is_relative_to(TREE / "docs" / "ljs51-book") or path.is_relative_to(TREE / "tools")
+            allowed = path.is_relative_to(TREE / "docs" / "library") or path.is_relative_to(TREE / "tools")
             if allowed and path.is_file() and path.suffix in (".js", ".py", ".html", ".json", ".css"):
                 if path.stat().st_size < 240000:
                     return self.respond(json.dumps({"path": relative,

@@ -2,7 +2,7 @@
 
 Catalogue 1388, 1389, 1390 and 1391. Class: **read in part** (24 Nov 2026), method: read after matching with a key from
 external sources. The three April 1759 letters are each read (README word bar: 0.983, 0.983, 0.979); the 13 Aug 1760 letter is
-read in part (0.933). Over the four letters 7499 of 7632 cipher groups are read as written (0.983).
+read in part (0.927 since 1 Dec 2026; 0.933 before). Over the four letters 7500 of 7632 cipher groups are read as written (0.983).
 
 ## The merge (24 Nov 2026)
 
@@ -19,10 +19,10 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 | B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3633 | 23 | 2154 | 38 | 0.983 | read |
 | C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 10 | 804 | 14 | 0.983 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 2 | 325 | 7 | 0.979 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 26 legible + 47 gutter | 1383 (body) | 100 | 0.933 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 25 legible + 47 gutter (12 supplemented) | 1374 (body) | 109 | 0.927 | read in part |
 
 The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md` (24 Nov 2026 for the 1759 letters;
-14 Nov 2026 for 1391, body only). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
+14 Nov 2026 for 1391, body only; recounted 1 Dec 2026, below). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
 The three 1759 letters: 1388 reports on the winter and the defence plan (famine, the census of the three governments, the four
 points to defend, the plan to fight at Québec, requests for battalions, munitions and provisions); 1389 sends Montcalm's letter of
 27 February and complains that his opinions have gone round the colony; 1390 asks that the munitionnaire's correspondents replace
@@ -78,6 +78,7 @@ tables for Vaudreuil/the Marine (1757, two sheets) and the Montcalm table (1758)
 numerical list. The numerical sheet that decodes this letter is e001295274 (the second numerical sheet; the first, e001295272, does
 not fit). Transcribed here in full: `key/key274.json` (700 entries; `?` marks doubtful cells) and `key/overrides.json` (32 cells
 corrected from the letter, each with its reason). The table was not previously connected with this letter.
+Correction (1 Dec 2026): e001295272 is not a Vaudreuil sheet; targets/montcalm1758i identifies it as the Marine ministry's deciphering table for Montcalm, 1758 (code I, covering sheet e001295271), filed in the same volume as Vaudreuil's table (sheet 274).
 
 ## The reading
 
@@ -110,14 +111,45 @@ holes): 1383 words, 100 holes, **0.933**; his figure with `v10_relabel.measure` 
 marked; the whole file counts the preamble too). Under 0.95, so the class moves from read to **read in part** (profile, page and ledgers
 changed the same day). The gaps below all keep an outside blocker; nothing in the reading changed except the mark.
 
+## Gutter supplements and the f.150v.23 conjecture (Chen-Yu Chu, issue #1031; decision of 1 Dec 2026)
+
+Chen-Yu Chu (poplolioi11), working with AI agents (Codex), proposed numeric supplements at 12 of the 47 gutter losses of
+cat. 1391 and an emendation at f.150v.23, from parallel sequences in cat. 1391 itself, cat. 1388 and the glossed letters of
+28 June and 29 Aug 1760 (issue #1031, 28 Nov 2026). Our check of 28 Nov 2026 (draft reply on #1031) found every position at a
+gutter marker in `transcription.txt` with the flanking groups he gives, none of them in `restored.json`, and the cat. 1391
+and cat. 1388 parallels where he cites them (two more in cat. 1388: 642 673 55 at f.63r.19; 445 610 535 608 235 at f.56v.20
+and f.63v.22). The 28 June and 29 Aug parallels, his masked-group controls (66 of 71; 252 of 511) and the images were not
+checked here.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026.** Applied by Claude (AI agent) for him:
+- The twelve groups are adopted as a **bracketed supplement layer**, `supplements_1391_chu_2026-12-01.json` (position,
+  what the transcription shows, group, value, reading, parallels). `transcription.txt` keeps its gutter markers;
+  `restored.json` is not changed. In `reading.md` each supplied part is bracketed: suiv[re] (f.147v.6, 674), opini[â]treté
+  (f.147v.11, 163), [don]né (f.147v.21, 428) and [dé]cidé (f.147v.22, 642), both already bracketed, [un]e (f.148v.12, 494),
+  An[g]lois (f.148v.21, 260), [Colonie?] (f.148v.26, 55~ taken as a whole 55), force[s] (f.149v.5, 2~ as 235),
+  Canadi[en]s (f.149v.10, 608), [ne] peut (f.149v.19, 328), com[p]let (f.150v.6, 527), pay[é] (f.151v.4, 471). Each word
+  counts as a **hole** in the strict count. Ten of these words stood unmarked in the reading before (written from the
+  sense across the gutter); they are now marked.
+- f.150v.23: the written 642 473 55 ("de moyen Colonie") is read **"de [?la] Colonie"**, a marked conjecture that 473
+  stands for 673 here (642 673 55 three times in this letter; 473 = moyen is a real cell, glossed "de moyens" in the
+  28 June letter). The transcription keeps 473; `gaps.json` now lists only group 3 (473) there, as 642 = de reads.
+  `reading_en.md`: "in the interior of [?the] Colony".
+- **Recount** (`research/reading_audit/v10_relabel.measure_text` on the reading body, ff.147r-152r): 1,483 word places,
+  **1,374 read, 109 holes: 0.927** (14 Nov 2026: 1,383 and 100, 0.933): ten newly marked words, less "de" at f.150v.23.
+  `tools/stats.py`: 2,352 groups giving sense (2,327 as written + 25 restored), 25 legible unread in 9 places (was 26),
+  47 at the gutter. The letter stays **read in part**; the target's class is unchanged.
+- Other gutter words may also stand unmarked in the reading where the sense crossed the binding (for example the
+  restored f.149v.11 "z[èle]" reads "zèle"); they were not reviewed here. Credit: Chen-Yu Chu (`chu`, solution role, for
+  the supplements and the conjecture).
+
 ## Remaining gaps
-- groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost) - blocker: illegible; microfilm image, a clear copy would restore them
+- groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
 - f.147v.4 "et i" after "tiennent ce poste" and f.147v.9 "mais son se le pour-ra-t" (8 groups: 2 at f.147v.4 and 6 at f.147v.9, as in gaps.json) - blocker: open-codes; cells confirmed on the alphabetical sheet, the words are not identified
 - f.147v.24-25 "au pre[..] / i si un instant favorable" (3 groups) - blocker: open-codes; the order given for the Machault, words not identified
 - f.148r.13-14 "fin-i-ra bateau campagne" (5 groups) - blocker: open-codes; the officer Villemont, "fin i ra" and "bateau" confirmed, the phrase is not
 - f.148v.17 "de b l[..]" (2 groups) after "quinze diverses charges du" - blocker: open-codes; the word is not identified
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
-- f.150v.24 "de moyen" (2 groups) and f.151v.6 "nt s" (2 groups) and f.151v.19-20 "je vous ent[..] e" (2 groups) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
+- f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.6 "nt s" (2 groups) and f.151v.19-20 "je vous ent[..] e" (2 groups) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
 - cat. 1388 f.64r "toutes les s u tu r es des s u l in s" (10 groups) - blocker: open-codes; the groups do not spell the word the sense wants (Dudout reads "toutes les moutures des moulins", not checked on the image); no sentence is lost
 - cat. 1388 f.60v "des ap se e ment" (4), f.59v "la sur co" (2), f.66r "point d i que" (2) and 5 single groups (f.56v 389, f.58r 84, f.61r 235, f.63r 65, f.63v 686) - blocker: open-codes; scattered, none leaves a sentence unread
 - cat. 1389 f.68v "de l diver m es re ment e c es" (8 groups) and f.70v "les [?] [?] de la douceur" (2) - blocker: open-codes; cells 139 and 431 do not give the words; Dudout's transcription of f.68v differs, a side-by-side look at the image is owed
@@ -127,7 +159,7 @@ changed the same day). The gaps below all keep an outside blocker; nothing in th
 - [x] siblings: neighbouring records of C11A 105 (ff.136-146, 153-155: clear letters of 7 and 13 Aug 1760) opened, they confirm the names and facts; the four cipher letters of the same hand and office (cat. 1388, 1389, 1390 of April 1759 and 1392 of Nov 1759, C11A 104) fetched and tested with the same table: 1390 (354 groups) decodes as French in full with it, 1389 and 1388 use the same groups (1389 sample f.68v-69v reads: "j'ai l'honneur de vous envoyer ci-joint copie de la lettre que M. le marquis de Montcalm m'écrivit ... février dernier"); 1392 (Trémais, 6 Nov 1759) does not: its numbers are a different, smaller code mixed with clear French
 - [x] clear-pages: ff.142-146 (lake Champlain, movements of the enemy, 7 Aug) and the cover letters ff.153-154 (13 Aug) checked; none is a decipherment
 - [x] known-keys: both numerical sheets 272 and 274 of C11E 10 tried; 274 fits and reads the letter (the third numerical sheet, e001295276, not tried)
-- [x] print: web searches (FR/EN, 5 Nov) for the letter, the cipher and the correspondents, and NY Colonial Documents vol. 10 (vetting): nothing; Tomokiyo's and Lasry's pages were searched, not opened. 24 Nov 2026, all four letters: archive.org full-text search (fts) on dates and phrases found Parkman, Montcalm and Wolfe (1884) ch. 23, with translated excerpts of the 8 and 10 Apr 1759 letters that agree with cat. 1388 and 1389 (above); nothing for 16 Apr 1759 or 13 Aug 1760; Canadiana phrase search: no results. Brice Dudout's NY Col. Docs X 974-975 abstract of 7 June 1759 (10 and 16 Apr letters summarised) not re-checked. Casgrain's Lévis collection (letters to Lévis, not to the minister), the RAPQ and ANOM F3 16 (calames "Vaudreuil à Berryer lui annonçant en chiffres la perte de la colonie", probably a copy of 1391) not reached as full text: a clear copy of 1391 in F3 16 would close the gutter gaps and is the one print/copy lead left (blocker: ANOM F3 16 not found online in this pass)
+- [x] print: web searches (FR/EN, 5 Nov) for the letter, the cipher and the correspondents, and NY Colonial Documents vol. 10 (vetting): nothing; Tomokiyo's and Lasry's pages were searched, not opened. 24 Nov 2026, all four letters: archive.org full-text search (fts) on dates and phrases found Parkman, Montcalm and Wolfe (1884) ch. 23, with translated excerpts of the 8 and 10 Apr 1759 letters that agree with cat. 1388 and 1389 (above); nothing for 16 Apr 1759 or 13 Aug 1760; Canadiana phrase search: no results. Brice Dudout's NY Col. Docs X 974-975 abstract of 7 June 1759 (10 and 16 Apr letters summarised) not re-checked. Casgrain's Lévis collection (letters to Lévis, not to the minister), the RAPQ and ANOM F3 16 (calames "Vaudreuil à Berryer lui annonçant en chiffres la perte de la colonie", probably a copy of 1391) not reached as full text: a clear copy of 1391 in F3 16 would close the gutter gaps and is the one print/copy lead left (blocker: ANOM F3 16 not found online in this pass). Correction, 1 Dec 2026: F3 16 f.115 was seen on the ANOM IREL images (23 Nov 2026, targets/vaudreuil1760b): it is not a copy of 1391 but a different cipher letter of 29 Aug 1760, which acknowledges 1391, with its period decipherment; no clear copy of 1391 was found there
 - [x] key-rebuild: 33 table cells corrected from the letter and the images (key/overrides.json); the alphabetical sheet e001295269 (rotated 90 degrees, readable at 5x) used to confirm cells 473 moyen, 152 ton, 671 bateau and to correct cell 2 (campagne)
 - [x] retry: the unread groups were re-run with the corrected key and the alphabetical sheet; 9 places remain (listed above)
 

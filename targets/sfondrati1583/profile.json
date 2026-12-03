@@ -189,6 +189,36 @@
    "kind": "reading",
    "what": "Unedited mechanical decryptions (decryption_2077.txt 92.23%, decryption_2518.txt 89.16%) and post-audit strict cipher-words-only reading audit (word_audit.py and v10_relabel.py match identically with clear_markup=⟨⟩ after restoring Item 21 p. 2 L26-27 to p. 3 L01 and bracketing all repairs, absorbed open signs, and Grade-3 singletons): #2077 1,272/1,768 sure cipher words (0.719, 496 holes); #2518 128/196 sure cipher words (0.653, 68 holes); combined 1,400/1,964 (0.713) -> read in part.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "verification",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout (with Claude), #1017 comment after the merge, 29 Nov 2026; contributor's report, files not in the repository: two signs missing from key.tsv found on MSS 518 f. 3 item 6 (blind shape sheet, planche 2911, 3/3 controls: a cursive N, 4/4 places, and a large looped l, 2/2); proposed N + vowel = m + vowel, bare N = me, l-loop = d (probable). Held-out test on MSS 771 item 15 (transcribed 3 Nov, before the key; values, script, lexicon, decoder frozen by SHA-256, run once; criterion fixed before: >= 60% of N-words read by sense and >= 30 points over N = n): 18 of 24 N-words with N = m (0.75) against 0 with N = n; real values rank 1 of 201 shuffles (seed 2077): passed. l-loop = d reads 3 of 4 only through restorations: probable. His readings: MSS 518 item 6 65.0% -> 75.2%, MSS 771 item 15 68.7% -> 74.5%. key.tsv not changed here."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "verification",
+   "result": "failed",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout (same thread, second comment after the merge; contributor's report): frozen test of the small loop sign 'o' = n on all cipher passages of MSS 771 items 7, 13, 18 (448 tokens, chosen by rule and hashed; manifest RFC 3161-timestamped by FreeTSA 29 Nov 2026 08:26:34 UTC before the run): the sign occurs 0 times, so the test has no power and is not conclusive; nothing changed. Mechanical coverage of the three letters with key.tsv: 89.7%, 90.2%, 93.9% (not read)."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "transcription",
+   "result": "partial",
+   "what": "Brice Dudout (same comment): second blind shape sheet (12 questions, 3/3 hidden controls, image-crop options, rule hashed first): the loop is a sign of its own (3 of 4 item 15 loops; the fourth 'an o+'), the 'Delta.' tokens of MSS 771 item 9 p. 2 L05/L09 are the same loop, the accented l of item 15 p. 1 L3-L4 is the large looped l, the '16°' of item 13 p. 2 L02 is the loop with a small circle; the loop carries several marks (o+, o-, o°, o-^, o., oe), each to be transcribed as its own token."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "result": "worked",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Brice Dudout's cursive N = m (held-out 18/24), bare N = me and looped l (written as Unicode ℓ) = d (graded probable) added to the key as key_addendum_2026-12-01.tsv (key.tsv left as tested in #1023); tttzqw's two decrypt.py notes from #1017 applied (decrypt.py loads the addendum; the letter-base exception now covers every letter base in c_map, so Ne, Ne^, Ne, decode as me, mes, mer while xe, Si, Co stay open). Regenerated: decryption_2077.txt and decryption_2518.txt are byte-identical (2,874/3,116 and 288/323 mapped), because the filed transcripts of items 6, 16, 19, 21, 26 and MSS 518 f. 3 item 2 contain no N or ℓ token. Recount (word_audit.py, docs/_check_reading.py): before 1,272/1,768 = 0.719 and 128/196 = 0.653, after the same (combined 1,400/1,964 = 0.713); class unchanged (read in part). The new rows matter for Dudout's follow-up transcriptions (MSS 518 item 6, MSS 771 items 9 and 15), which are not in the repository."
   }
  ],
  "outcome": {
@@ -255,6 +285,13 @@
     "role": "solution",
     "note": "Gemini 4 Carbon (Google DeepMind), orchestrating Gemini 4 Neon and Hydrogen worker agents, with pre-PR adversarial verification via OpenAI Codex (gpt-6.2-astra); compute and PRs via @tttzqw",
     "date": "2026-11-26"
+   },
+   {
+    "date": "2026-11-29",
+    "note": "cursive N = m found and passed a pre-registered held-out test on MSS 771 item 15 (18/24); bare N = me; looped l = d probable; added to the key as key_addendum_2026-12-01.tsv (decision by Daniel Bourdeau, 1 Dec 2026); small loop sign tested without power",
+    "role": "key corrected",
+    "who": "dudout",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1017"
    }
   ],
   "key_file": "key.tsv",
@@ -268,6 +305,11 @@
     "item": "Three bleached water-stain lacunae on #2518 p. 1 L01-L03 ([stain]) and ambiguous cursive strokes / graphic collisions (268 repaired words + 30 uncertain spans)",
     "blocker": "illegible",
     "detail": "Ink is bleached out across 2-3 tokens per line at the three #2518 stain spots, and contextual graphic alternatives (21=da, 16=bu, 26=du, 34 vs 32+=pli), cursive 11+/11| vs 14+/14| disambiguations, Grade-3 singletons, absorbed open signs, and slips are explicitly bracketed in reading_2077.md and reading_2518.md."
+   },
+   {
+    "item": "The small loop sign (o) and its marked forms (o+, o-, o°, o-^, o., oe) untested; looped l = d only probable",
+    "blocker": "open-codes",
+    "detail": "Brice Dudout's frozen test of o = n on MSS 771 items 7, 13, 18 (29 Nov 2026) had no power (0 occurrences); looped l = d is in key_addendum_2026-12-01.tsv graded probable (3 of 4 through restorations). N = m (18/24 on held-out item 15) and bare N = me are in the key since 1 Dec 2026."
    }
   ],
   "texts": [

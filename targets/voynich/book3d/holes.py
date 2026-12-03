@@ -1,7 +1,7 @@
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import cv2,numpy as np,json
 from faces import L
-OUT='../../../docs/ljs51-book/voynich/pages/'
+OUT='../../../docs/library/voynich/pages/'
 def detect(img_bgr,mask450):
     im=cv2.resize(img_bgr,(450,650),interpolation=cv2.INTER_AREA)
     hsv=cv2.cvtColor(cv2.GaussianBlur(im,(3,3),0),cv2.COLOR_BGR2HSV)

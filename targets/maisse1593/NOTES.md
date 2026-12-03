@@ -225,3 +225,7 @@ Source: one of five plates, each showing only the framed sign and reference shap
 - Transcription `beling/transcription/round2/f410v_cipher.tsv` (Gallica, BnF fr. 16093, f. 410v). Confirmed: l.12 rank 6 and l.16 rank 11 are **a~**; l.29 rank 41, at the binding, is **uy**.
 - Not settled: both '4?' of l.5 (ranks 23 and 37) match none of 4, a~ or +; the struck one may be a deletion stroke.
 - The gain is marginal (3 signs of 6,238). The point is that a human eye can separate a~ from c and 4, and uy from y and yy, on this page. The transcription file was not edited here.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): no change.** The three confirmed signs agree with the transcription as it
+stands; the two "4?" of l.5 stay open. Transcription, reading and counts unchanged. Recorded by Claude (AI agent) for Daniel
+Bourdeau.

@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "target": "villeneuve1737maurepas",
+  "title": "Villeneuve (Constantinople) to Maurepas, 18 Feb and 2 Apr 1737: the two undeciphered cipher letters of Archives nationales AE/B/I/414 (catalogue 538), decoded, not read, with a key from the volume's own period decipherments (contributed by Brice Dudout)",
+  "documents": [
+    {
+      "id": "T1",
+      "read": "not read",
+      "shelfmark": "Archives nationales, AE/B/I/414 (images 0060-0062)",
+      "date": "18 Feb 1737",
+      "year": 1737,
+      "country": "Ottoman Empire",
+      "route": "Louis-Sauveur, marquis de Villeneuve (Constantinople) -> Jean-Frédéric Phélypeaux, comte de Maurepas",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "AN inventory: '[Lettre chiffrée] - Lettre non déchiffrée'; no decipherment on the pages. Read with key K2 from the period decipherments of the letters of 9 and 29 Jul 1737 in the same volume."
+      },
+      "length": {
+        "tokens": 350,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Archives nationales reproduction (private JPEG, not distributed)",
+        "image_quality": "good",
+        "notes": "Two blind passes (A, B) and a blind arbiter on 62 places; see blind/."
+      }
+    },
+    {
+      "id": "T2",
+      "read": "not read",
+      "shelfmark": "Archives nationales, AE/B/I/414 (images 0092-0096)",
+      "date": "2 Apr 1737",
+      "year": 1737,
+      "country": "Ottoman Empire",
+      "route": "Louis-Sauveur, marquis de Villeneuve (Constantinople) -> Jean-Frédéric Phélypeaux, comte de Maurepas",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "AN inventory: '[Lettre partiellement chiffrée, non transcrite]'; no decipherment on the pages. Read with key K2 from the period decipherments of the letters of 9 and 29 Jul 1737 in the same volume."
+      },
+      "length": {
+        "tokens": 1194,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Archives nationales reproduction (private JPEG, not distributed)",
+        "image_quality": "good",
+        "notes": "Two blind passes (A, B) and a blind arbiter on 62 places; see blind/."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Numeric nomenclator 1-499: letters with homophones, many syllables, some words; 318 frequent, used as a null. Not the Villeneuve -> Otter key of 1737 (targets/villeneuve1737).",
+    "symbol_kind": "digits",
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "word_division": "none",
+    "distinct_symbols": 322,
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Inventory FRAN_IR_057640 marks both pieces as not deciphered / not transcribed; no edition found (Vandal 1887 checked); the period decipherments of 9 and 29 Jul 1737 (same volume) were used as key source only.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Brice Dudout ordered and paid the reproduction (Archives nationales) and set the protocol; AI agents transcribed (blind passes, arbiter, gloss re-reading), built the key, measured and read.",
+    "models": [
+      "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+    ],
+    "first_date": "2026-11-20",
+    "last_date": "2026-11-23"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Glossed letters of 9 and 29 Jul 1737 transcribed with their interlinear decipherment; the two undeciphered letters transcribed in two blind passes plus a blind arbiter.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Key K1 fitted on the training glosses (coordinate ascent on edit distance, hard-EM, manual curation), frozen; pre-registered held-out test on frames 0200-0202: 0.661 vs best of 200 controls 0.263, below the 0.85 bar (fail).",
+      "result": "partial"
+    },
+    {
+      "kind": "reading",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Both letters decoded with K2 (all glossed frames), frozen before decoding; counted by the rule of #728.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "verification",
+      "what": "Blind sign sheet V on nine doubtful digits (three controls, 3 of 3), chosen by a rule with a written integration clause, hashed before the thumbnails (sign_check/sheet-V-rule.md). Brice Dudout answered; an AI model wrote the rule, cut the thumbnails, built the sheet and scored it. All nine targets confirmed the shape that makes the word. Sure words T1 106 -> 108 of 255, T2 348 -> 355 of 841 (0.415 -> 0.422).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Otter-key test asked by catalogue 538: page 1 of George Lasry's Villeneuve -> Otter key of 1737 (targets/villeneuve1737, key_1.png, 144 codes typed) compared code by code with K2 (otter_test/). 69 codes valued in both: 2 agree (10 = e, 24 = al), 1 of the 42 status-S codes; best of 200 random re-pairings 2. Agreement at chance level: not the Otter key. Pages 2-3 not typed. Not pre-registered.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Integration of PR #913 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1-2 Dec 2026): points 2-7 of the review of 24 Nov checked at the contributor's commit of 2 Dec (class decoded, not read; 0.422 called an upper bound of a mechanical count; 186 absent codes against K2; NOTES sections; Otter-key test, compare.py read, 2 of 69 codes agree, the same as the best random re-pairing; blind/merged_cipher.json hashes to the value in prereg/SHA256SUMS.txt). Fixed at the merge: the leftover '234 groups' in the sign-check limits (now 186 against K2); the OpenAI Codex grades of 28 Nov on T1 and T2 moved out of reading_review into author notes, since a text decoded but not read takes no reading review. The contributor's scripts (count728.py, decode_targets.py) not rerun here; the typing of Lasry's page 1 and the transcription not compared with the images. Class unchanged (not read).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Write-up (Claude, AI agent, for Daniel Bourdeau): docs/villeneuve1737maurepas.html as decoded, not read, with the failed held-out test; outcome.method_basis, contribution and fraction_read_unit (words) added; the Otter-key gap mirrored into outcome.gaps; catalogue 538 kept, set to attempted, open; DECODE queue: not on DECODE (skip with reason). The reveal on the page was decoded by our own code from key.tsv and transcription.txt (frame 0060, lines 3-10, 79 groups), matching decryption.txt group for group.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Claims review of docs/villeneuve1737maurepas.html by a separate reader (all numbers hold); fixes applied: edition gap (Kuneralp not checked) added to page, NOTES and profile; the 62 arbitrated places split as 19 target and 43 witness items (blind/arbiter_items.txt); '[la Co]uronne' marked as partly restored; hero strip shows 440 as *440?; catalogue 538 status and verify brought up to date.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-11-23",
+      "verdict": "fail",
+      "notes": "Pre-registered held-out test on frames 0200-0202 (598 groups): 0.661, best of 200 shuffled-key controls 0.263; criterion >= 0.85 and >= control + 0.30 -> not met (absolute bar). Portion burnt; key not validated at the standard bar."
+    },
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key K2 (key.tsv) fitted on the period interlinear decipherments of two other letters of Villeneuve in the same volume (9 and 29 Jul 1737, frames 0197-0202 and 0230-0231) and applied to the two undeciphered letters; its forerunner K1 failed the pre-registered held-out test (0.661 against a bar of 0.85), and the decode does not build sentences beyond the opening clauses, so the text is not read.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.422,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Upper bound of a mechanical count, not a share of text read: rule of #728 on the decode (count728_detail.txt), 463 'sure' words of 1,096 cipher words (T1 108/255, T2 355/841), after the blind sign check of 23 Nov 2026. The counter takes syllables for words: 318 of the 463 have one or two letters, 75 four or more. Weak values, absent codes and gutter losses are holes.",
+    "first_break": true,
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "Reproduction ordered from the Archives nationales; key from the volume's period decipherments; two undeciphered letters decoded, not read",
+        "date": "2026-11-23",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/913"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "unresolved code groups",
+        "blocker": "open-codes",
+        "detail": "186 target groups use codes absent from key K2 (234 against K1); 99 key values weak (209 target groups)"
+      },
+      {
+        "item": "gutter losses",
+        "blocker": "illegible",
+        "detail": "line ends lost in the binding on 0061 L, 0062 L, 0093-0096 L"
+      },
+      {
+        "item": "validation",
+        "blocker": "needs-physical-access",
+        "detail": "other glossed 1737 letters of AE/B/I/414 not ordered"
+      },
+      {
+        "item": "pages 2 and 3 of George Lasry's Villeneuve -> Otter key",
+        "blocker": "not-attempted",
+        "detail": "not typed or compared; page 1 already gives agreement at chance level (2 of 69 codes), so the key is a different one (otter_test/)"
+      },
+      {
+        "item": "print: Kuneralp's edition of Villeneuve's reports",
+        "blocker": "not-attempted",
+        "detail": "whether it prints the two letters was not checked (named in the catalogue 538 vetting); Vandal 1887 checked, nothing"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "T1",
+        "label": "T1, 18 Feb 1737",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "Decoded, not read: fragments only (the opening clause reads). Mechanical count 108 of 255 cipher words, an upper bound.",
+        "translation": "translation_T1_en.md",
+        "note": "Author note (the contributor's own model review for PR #913, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not a reading review, since the text is decoded, not read): grade B by OpenAI Codex (AI text review), 2026-11-28: Read the 0060 opening alongside T1 in reading.md. The Porte, king, commerce and navigation are identifiable across lines, with broken syntax between them. Clear text supplies the explicit warning about French trade. Retain 108/255 sure. Reviewed repository texts only; no manuscript image check."
+      },
+      {
+        "doc": "T2",
+        "label": "T2, 2 Apr 1737",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "Decoded, not read: fragments only (the opening clause and a few clauses read). Mechanical count 355 of 841 cipher words, an upper bound.",
+        "translation": "translation_T2_en.md",
+        "note": "Author note (the contributor's own model review for PR #913, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not a reading review, since the text is decoded, not read): grade B by OpenAI Codex (AI text review), 2026-11-28: The February dispatch is recalled in clear. T2 recovers phrases about a conference, consuls, the maritime powers and Naples. Intervening subjects and clauses are frequently lost. Retain 355/841 sure and the failed 0.661 key test. Reviewed repository texts only; no manuscript image check."
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+f21r	R E2 C H E1 R	recher	R[ECHERCHER]	marked
+f21r	V1 U4? L V1	v{U4?}lv	V[O]LV	marked
+f21r	R V1 I1 N	rvin	RVIN[E]	marked
+f21r	E2 M P1 R I1 M? S1 E1 S1	emprimses	[EN]EMPRI[N]SES.	marked
+f21r	L E2 M P1 R? I1 M? S1 E2	lemprimse	L'EMPRI[N]SE	marked
+f21r	C R O1 C	croc	CRO[Y]	marked
+f21r	l7-unidentified	{l7-unidentified}	#	no-value
+f21r	T O1 V1 ?	tov{?}	TOV[S]	marked
+f21r	U3?	{U3?}	#	no-value

@@ -72,6 +72,7 @@ No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 
 
 - **Unglossed semantic nomenclators and literal numerals (`91` open types: `242` mechanical tokens in `#2077`, `35` mechanical tokens in `#2518`, total `277`)** - blocker: open-codes; Tier-A/Tier-B codes (`{sim?}`, `{hom?}`, `{him?}`, `{58=?}`, `{cem?}`, `{ful?}`, `{sa?}`, `{95?}`, `{Si?}`, `{xol?}`, `{hol?}`, `{Co?}`, `{71=^?}`, `{21=?}`, `{38=?}`, `{48=?}`, etc.) and overbarred numerals require an archival key sheet or a contemporary decipherment (such as `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, or DECODE `R9318`) to fix exact Spanish headwords.
 - **Three bleached water-stain lacunae on `#2518 p. 1 L01-L03` (`[stain]`) and ambiguous cursive strokes / graphic collisions (`268` repaired words + `30` uncertain spans)** - blocker: illegible; ink is bleached out at the three `#2518` stain spots on the scan, and cross-bearing `11+/11|` vs. `14+/14|`, `32+` vs. `34`, graphic collisions (`21`, `16`, `26`), and Grade-3 singletons stay bracketed in `reading_2077.md` and `reading_2518.md`.
+- **The small loop sign ("o") and its marked forms (o+, o-, o°, o-^, o., oe) untested; the large looped ℓ = d only probable** - blocker: open-codes; Brice Dudout's frozen test of "o" = n on MSS 771 items 7, 13, 18 (29 Nov 2026) had no power (0 occurrences), ℓ = d is in the key graded probable only (3 of 4 through restorations); the next step he names is to count each form on unread letters, freeze, and measure once. N = m (18/24 on held-out item 15) and bare N = me are in the key since 1 Dec 2026 (`key_addendum_2026-12-01.tsv`).
 
 ## Catalogue 2077 follow-up
 
@@ -81,6 +82,66 @@ This edition covers MSS 771 items 6, 16 and 21, the cipher in item 19, item 26 p
 - MSS 771 items 9, 12 and 14 await a filed reading. Brice Dudout reported separate applications of the unchanged key in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Those transcriptions were made with the key in hand.
 - MSS 771 item 25 awaits a filed reading. Its two cipher blocks on p. 2 passed Dudout’s [frozen blind key test](https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7241295424). The key mapped 329 of 369 tokens, with lexical coverage 0.829 against 0.515 for the best of 200 shuffled controls.
 
+## Signs missing from the key: Brice Dudout's tests after the merge (29 Nov 2026)
+
+Brice Dudout (with Claude), two comments on PR #1017 after the merge (29 Nov 2026,
+https://github.com/dbourdeau/cyphersolver/issues/1017). [contributor's report, not checked here: his transcriptions,
+manifests and scripts (`followup_dudout/`) are not in the repository. The N, bare N and ℓ rows were added to the key on
+1 Dec 2026 (next section); the decryptions and readings of this target did not change.]
+
+- **Cursive N = m (held-out test passed).** MSS 518 f. 3 item 6 read badly because of two signs `key.tsv` does not
+  list. On a blind shape sheet (planche 2911, 3/3 hidden controls) Brice Dudout rejected every offered sign (11, Δ, 2,
+  ∂, the e-hook ...) and named them himself: a cursive **N** (4/4 places), distinct from 11, Δ and 2, and a large **l
+  with a tilde-like loop** (ℓ, 2/2). Found by template matching and checked by eye: MSS 518 item 6 has 8 N and 4 ℓ;
+  items 1, 25, 27, 30 none; N is common in MSS 771 (item 9 about 36 on pp. 1-2, item 15 25), where his 28 Nov
+  transcriptions wrote it `11e`/`11+`, which may be why some `11e` in this target's transcripts need a contextual "me".
+  The N takes all five vowel marks (Ne, N., N+, N|, N@), so it is not a null, a fixed syllable or a code word. Proposed:
+  N + vowel = m + vowel (a second m beside 22), bare N = me, ℓ = d (probable), `1+e` = ne (probable). Held-out test on
+  MSS 771 item 15 (2 Sep 1583; transcribed 3 Nov, before the key existed, with N already kept apart), values,
+  conversion script, lexicon and decoder frozen in a SHA-256 manifest, run once; criterion fixed before: of the words
+  containing N, at least 60% read by sense with N's letter unchanged and at least 30 points more than with N = n.
+  Result: **18 of 24 N-words (0.75) with N = m, 0 with N = n**; real values rank 1 of 201 shuffled assignments (seed
+  2077): **passed** for N = m. ℓ = d reads 3 of 4, only through restorations: kept probable. Effect on his readings:
+  MSS 518 item 6 65.0% → 75.2%, MSS 771 item 15 68.7% → 74.5% of words read by sense.
+- **Small loop "o" = n: frozen test without power.** Held-out portion: all cipher passages of MSS 771 items 7, 13
+  and 18 (448 tokens), chosen by rule (letters never transcribed or decoded) and hashed first; criterion: at least 8
+  words with the sign, then at least 60% read with n and n in the top 10 of 201 values. Manifest RFC 3161-timestamped by
+  FreeTSA (29 Nov 2026 08:26:34 UTC) before the single run. **The three letters contain the sign 0 times: not
+  conclusive**, nothing changed (the portion was fixed before the sign was counted in it). Mechanical coverage of
+  the three new letters with `key.tsv`: item 7 89.7%, item 13 90.2%, item 18 93.9% (not read word by word). Recount
+  with N = m: MSS 518 item 6 75.2%, MSS 771 item 15 74.5%, item 9 73.4% (unchanged); none reaches 95%.
+- **Second blind shape sheet (29 Nov 2026; 12 questions, 3 hidden controls, all right; options were image crops, no
+  values; rule hashed first):** the loop is a sign of its own (3 of 4 item 15 loops matched to it, not to 6, the 0 of
+  "10" or Δ; the fourth answered "an o+"); the "Δ." tokens of MSS 771 item 9 p. 2 L05 and L09 are the same loop, not
+  the triangle Δ of MSS 518 item 6 (so "Δ + vowel" tokens in item 9 are probably this sign); the accented ℓ of item 15
+  p. 1 L3-L4 is the large looped l of MSS 518 item 6 (ℓ = d stays probable); the "16°" of item 13 p. 2 L02 is the loop
+  with a small circle above. The loop carries several marks (o+, o-, o°, o-^, o., oe), so "o" = n may hold for some
+  forms only; each form is to be transcribed as its own token.
+- The key's author (tttzqw, 29 Nov 2026, same thread) accepted the N, bare N and ℓ rows for `key.tsv`, to be added
+  with Brice Dudout's follow-up files, and noted two `decrypt.py` points: write ℓ (Unicode), not `l~` (line 61 reserves
+  `~` for numeral overbars), and generalize the line 68 exception so that `Ne`, `Ne^`, `Ne,` and `oe` are not taken
+  for Latin nomenclator codes. (Applied 1 Dec 2026: see the next section.)
+
+## Key addendum of 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026)
+
+- **What was added.** Brice Dudout's cursive N = m (held-out MSS 771 item 15, 18/24 N-words), bare N = me, and the large
+  looped l, written `ℓ` (Unicode, not `l~`), = d graded probable, as `key_addendum_2026-12-01.tsv`. Bare `ℓ` has its own
+  row (*merced*), as bare `15` = x has. `key.tsv` itself is unchanged, so the version Dudout froze for the item 25 test
+  in #1023 (blob `8d83fa7d`) stays reproducible. **The key now in force is `key.tsv` plus `key_addendum_2026-12-01.tsv`**,
+  which `decrypt.py` loads in that order. `validate.py` still reads `key.tsv` alone; its figures are unaffected, because
+  no filed transcript has an N or ℓ token.
+- **`decrypt.py`: tttzqw's two notes applied.** The addendum uses `ℓ`, so the `~` numeral guard is not hit. The letter-base
+  exception to the Latin-nomenclator guard now covers every letter base in the key (`D`, `N`) followed by a vowel mark,
+  so `Ne`, `Ne^`, `Ne,` decode as *me*, *mes*, *mer*; multi-letter codes (`xe`, `Si`, `Co`, `quol`) behave as before.
+- **Regenerated and recounted.** `decryption_2077.txt` and `decryption_2518.txt` came out byte-identical (2,874/3,116 and
+  288/323 tokens mapped), because the filed transcripts (MSS 771 items 6, 16, 19, 21, 26 p. 1, and MSS 518 f. 3 item 2)
+  contain no N or ℓ token: where an N may have been written `11e` (the "contextual me" Dudout points to), the
+  transcription was not changed here, since nobody has re-read those signs on the images. Recount with `word_audit.py`
+  and `docs/_check_reading.py`: before 1,272/1,768 = 0.719 (#2077) and 128/196 = 0.653 (#2518); after the same; combined
+  1,400/1,964 = 0.713. Class unchanged: read in part.
+- The new rows matter for Dudout's follow-up transcriptions (MSS 518 item 6, MSS 771 items 9 and 15), which are not in the
+  repository. Credit: Brice Dudout (key corrected); tttzqw (decrypt.py notes).
+
 ## Escalation
 
 - [x] siblings: identified companion Cat. `#2518` (`BYU Vault MSS 518 f. 3 item 2`) as an exact same-system witness; compared 1570s-1590s Philip II ciphers in `cyphersolver_repo` and Cryptiana (`https://cryptiana.web.fc2.com/code/spanish3.htm`; `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, noted for follow-up).
@@ -89,3 +150,5 @@ This edition covers MSS 771 items 6, 16 and 21, the cipher in item 19, item 26 p
 - [x] print: checked Tomokiyo's `spanish3.htm` summary, Joan Davies (*Historical Journal*, `AGS Estado 1258 ff. 165-166`), Ricci's chronicle (15 July 1583), DECODE, and Lasry; no prior edition of the BYU letters found.
 - [x] key-rebuild: recovered the factored syllabary (`key.tsv`, `92.23%` of `#2077` tokens / `88.54%` pre-revision transfer / `89.16%` revised joint on `#2518`) via assisted SA on the cipher stream alone (`f=e` seeded) and manual/4x-zoom refinement; validated with unboosted order-5 200-shuffle controls (`z_LM = +9.13/+53.42` on `#2077`, `+8.54/+17.05` pre-revision `#2518`, `+8.54/+17.36` revised `#2518`, `p = 0.0050`), Cyphersolver standard order-4 refitting test (`#2077` PASS `-2.074` vs `-2.385`; short `#2518` UNDERDETERMINED `-2.178` vs `-1.980`), and dual mutated-key negative controls (`'e'` and `'a'`, both FAIL exit `1`).
 - [x] retry: applied pre-PR adversarial audit fixes (OpenAI Codex `gpt-6.2-astra`): separated pre-revision transfer from revised joint `#2518`, fixed `clm.norm` character dropping in `validate.py`, restored Item 21 p. 2 L26-27 to p. 3 L01, bracketed all unmarked repairs/absorbed open signs/Grade-3 singletons, fixed `word_audit.py` to match `v10_relabel.py` identically (`1,272/1,768 = 0.719` and `128/196 = 0.653`), corrected `V2_CORRECTIONS.md` rows #6 and #11, and packaged recovery/control scripts under `scripts/`.
+- [x] key-rebuild (1 Dec 2026): Brice Dudout's N = m, bare N = me and ℓ = d (probable) added as `key_addendum_2026-12-01.tsv` with tttzqw's two `decrypt.py` fixes (decision by Daniel Bourdeau, 1 Dec 2026); decryptions regenerated (byte-identical) and recounted (unchanged, 0.719 / 0.653).
+- [ ] key-rebuild: test the marked forms of the small loop sign on a portion where they occur; re-check on the images the `11e` tokens that need a contextual *me* (possible N).

@@ -1,6 +1,6 @@
 import sys
 from playwright.sync_api import sync_playwright
-B='http://localhost:8766/ljs51-book/'
+B='http://localhost:8766/library/'
 with sync_playwright() as p:
     b = p.chromium.launch(channel='msedge', args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
     pg = b.new_page(viewport={'width': 1300, 'height': 850})

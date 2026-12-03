@@ -96,6 +96,24 @@ in `READING.md` now say it is not the output of the key and name the three words
 beaucoups). The same sentence on `docs/swieten1759.html` was corrected. `v2_score.py` hole rate: `READING.md` 0.076 before,
 0.096 after; `R957_reading.md` 0.012 before and after.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py swieten1759` apply `key.json` to the R956 figures (dec.py's rule: one value per
+group) and compare them with the reading: run *n* of `cipher/R956.txt` against the *n*-th passage in «…» of
+`READING.md`'s R956 section (19 runs, 19 passages); the clear text between them is left out on both sides. A hole that
+names its groups (`[290 313 316 313 373]`) is given the length of their key output, so the alignment does not slide past it.
+R957 is not replayed: its reading is the contemporary decipherer's text, left unmarked by the 16 Nov choice, and its
+header already names the three words where it and the figures part (*les*, *Supposition*, *beaucoups*).
+
+111 of 127 words of the R956 cipher passages are the key's output (87.4%), 327 of 343 groups (95.3%). Seven differences
+had no mark: *Gueldre* (run 5 ends at 258 *gu*: the rest is clear text the reading keeps inside the guillemets),
+*officier* (the bracket was on the wrong f), *armée* (one e in the figures), the second e of *du de e broglio* that the
+reading drops, *Camille* (key *camilis*), *plaintes* (figures *plainttes*) and an alignment tie at the unread group before
+*q[u]'on*. Brackets added in `READING.md`, no letter changed: *Gu[eldre]*, *arm[ée]*, *[de]*, *Camil[le]*, *plain[t]es*,
+and *of[f]icier* widened to *o[ff]icier*. The replay now finds every difference marked: 14 words differ with a mark, 2 are
+the unread name groups. v2_score hole rate of `READING.md`: 0.096 to 0.104 (explicit-hole score 1.0, unchanged). The copy
+of R957 inside `READING.md` is not bracketed.
+
 ## Remaining gaps
 - codes 147 100 126 148 (R956), the prince's name - blocker: no-key-material; a name group, single occurrence, no decipherment of R956
 - codes 290 313 316 313 373 (R956), the one marshal "qu'on estime" - blocker: illegible; digit division uncertain in the scan

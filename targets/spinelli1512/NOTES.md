@@ -1,6 +1,6 @@
 # spinelli1512: Giovanni Battista Spinelli, Count of Cariati, to Pedro de Urrea, Venice, 16 April 1512, two letters (catalogue 2865)
 
-Status: read in part (letter A 62 of 83 cipher words sure, 0.747; letter B 70 of 81, 0.864; recounted in the cold check after the test). Key recovered from the period glosses of letter B; a held-out test on letter A's glossed lines, frozen and stamped by FreeTSA before it was run, passed.
+Status: read in part (letter A 65 of 83 cipher words sure, 0.783; letter B 71 of 81, 0.877, after the further reading of 2 Dec 2026 below; 62 of 83 and 70 of 81 in the cold check of 28 Nov). Key recovered from the period glosses of letter B; a held-out test on letter A's glossed lines, frozen and stamped by FreeTSA before it was run, passed.
 
 AI agents (Claude Opus 5.5) did all of this work on 28 Nov 2026 between 04:08 and 05:05 UTC: a lead agent and two
 helper agents, each of which transcribed the cipher blind. No person has checked the transcription, the key or the
@@ -84,18 +84,83 @@ and does not change it.
   key; the words of B3.05 (se acordaria con re de francia), soperiore, piu and tornare have no gloss word in `glosses.md`. No word is
   counted as read from a gloss alone.
 
+## Further reading, 2 Dec 2026
+
+By an AI agent (Claude Opus 5.5), after the maintainers listed the letter for further reading. Nothing in the tested
+key changed and no new test was run.
+
+- **New blind reader (checked on the image).** One more helper agent (Claude Opus 5.5, 22:05-22:29 UTC), given only the
+  page images and the sign names (no values, no reading, no earlier transcription), read every gloss of both letters
+  letter by letter and transcribed the hole lines (A1.01-A1.03, A2.04-A3.01, B1.01, B1.04, B2.01, B3.01-B3.04).
+  Its gloss readings agree with `glosses.md` over the places below. Its sign readings were used only to see which reader
+  it sides with where the first two differ.
+- **Words now read (the tested key gives every letter; the signs are read alike by the readers):**
+  - A1.02 "lo" (per levare li lo timore, to take the fear from them). The 28 Nov division "lotimo + e" followed the
+    second reader's barred h at A1.02 #26. The first reader, the 28 Nov check helper and the new reader see a plain h
+    (r), which gives "timore": probable, because the sign is disputed.
+  - A2.04-05 "dare" (g c | h rc: dare animo, to give heart). The gloss reads "la S. de Venetia ad dare", but the cipher
+    has "la", one sign g (d) and "dare": the "S." is the glosser's, and the lone d stays a hole.
+  - A2.09 "li" (li quaranta milia ducati). The 28 Nov "le spagnoli" is "se pagheno li": "se" rests on hxA, a looped hx
+    seen once and disputed (probable); "pagheno" decodes "paghfno" with sign 3 (f everywhere else), so it stays a hole.
+    The gloss has "se pag.eno li".
+  - Not counted: B1.04 "che e soperiore" (because it is superior). Sign a (e) is read alike by all three readers, but
+    the readers differ on the signs before it ("che": 3, eps or r3 c), so both words are probable. The 28 Nov "le"
+    took the gloss word.
+  - B3.03-04 "lle" (per non lle restituire): 5slash rc, read alike by both readers, written as the key gives it, as
+    "lle" in A1.01; the gloss has "la".
+- **Counts.** Letter A 65 sure, 3 probable, 15 holes of 83 (was 62, 2, 19 of 83); letter B 71, 3, 7 of 81 (was 70, 1,
+  10 of 81). Two words of 28 Nov became one in A2.04-05 and one became two in A2.09.
+- **Glosses over the open signs, read a second time blind.** The new reader reads "papa" over Nplus at A2.05, A2.06
+  and A2.10; "nostre" and "rosi." (cosi) over the hbar words; "confortato" over A2.04; "dubitando" (A1.02), "dubito" (A2.01)
+  and "delibera" (A2.10-A3.01) over the o-for-b words; "tutto" over B2.01. These values (Nplus = papa, hbar = s,
+  fbar = r, o = b in A, lamf = t) were read off the glosses after the test; they stay probable until a new text tests
+  them. If they were accepted, 9 more words of letter A and 1 of letter B would be read.
+- **Shapes (checked on the image by the new reader).** lamf (B2.01 #10, with a foot) is a separate shape from lam, as
+  the first reader had it. No second form of o at dubitando or dubito; the o of delibera (A3.01 #5) is the only one
+  without a tail, which is not enough to make it another sign. q, qbar, g and dot3 are four shapes; p, pbar, ptop, pf
+  are four, but bars at gloss level cannot always be told from gloss strokes (A1.02 #3, #12, #18, #20).
+- **Inferred, not counted.** A2.07 "coe" may be "cioe"; B3.02-03 "al cunntnr ..." may be "alcuna terra" (the gloss has
+  "al ..ma terra"); B3.01-02 "contrario" with the new reader's fbar at B3.02 #3 would decode "contrarrio".
+- **Checks.** `docs/_validate.py` could not be rerun on 2 Dec 2026 (Project Gutenberg answered 503); `validation.tsv` and
+  every value of the tested key are unchanged.
+
+## Integration of PR #1197 (3 Dec 2026)
+
+Linear copy of Andrew Beling's commit (authorship kept), then this fixup by an AI agent (Claude) for Daniel Bourdeau;
+decisions by Daniel Bourdeau, 3 Dec 2026.
+
+- **Recount** of `reading_words.tsv`: letter A R 65, P 3, H 15 of 83; letter B R 71, P 3, H 7 of 81; together 136 of 164
+  (0.829), as the PR says. No file in `verification/` or `plan/` (hashed) is touched, nor the key, the transcriptions
+  or the decryption files.
+- **New words** (A1.02 "lo", A2.04-05 "dare", A2.09 "li", B3.03-04 "lle"): each comes with its signs and the tested
+  key's values in the tsv notes, and the readers agree on those signs; the disputed words (timore, se, che, e) are kept
+  probable.
+- **Values**: lamf = t added to "Values proposed after the test"; hxA and eps explained there as forms of known signs.
+  "confortata" in Remaining gaps corrected to confortato.
+- **Reading reviews** (maintainer review, recorded in the profile): both readings read as sentences against both
+  decryption files and the translation. Letter A: A1 and A2.01-03 run as sentences ("per levare li lo timore ... che
+  no tornasero alle pratiche con francisi"; the Council of Ten held yesterday with the Giunta); A2.04-05 and
+  A2.06-A3.01 give clauses ("dare animo a ...", "li dece [...] fanti spagnioli, soplendo de fanti italiani", "li quaranta
+  milia ducati") with holes where the open codes (papa, the Signoria) stand. Letter B: B1 runs as sentences (Naples,
+  Prospero with three hundred men at arms), B2 in clauses (the royal train in the hands of peasants, many of our
+  principal men dead), B3 is broken over the Milan clause. Grade B for each. The PR's own checks were made by Andrew
+  Beling's agents and stay an author note.
+
 ## Remaining gaps
 
-- blocker: no-key-material; Sign o gives c in letter B (con, campo) but b is wanted in letter A (dubito, dubitando, delibera): perhaps two
-  shapes the readers merged. 3 holes.
-- blocker: open-codes; Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortato), Nplus (code for "papa"), q in
-  B1.01; and lam/lamf (s or t) in tutto.
-- blocker: illegible; A2.04-05 "la S. ad dare", A2.07 milia (sign under an ink blot), A2.09 "le spagnoli", A2.10 "la S.",
-  B3.02-04 "al ... del stato ... la restituire": decode garbled over a few signs.
+- blocker: no-key-material; Sign o gives c in letter B (con, campo) and in most of letter A (fici, cose, como, che), but b is wanted in letter A at dubito, dubitando, delibera, where the glosses of the time write those words (read again blind on 2 Dec 2026). 3 holes.
+- blocker: open-codes; Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortato; the decode gives confo_tata), Nplus (papa, under the gloss papa at all three places), q in B1.01; lamf (t in tutto) is a shape of its own. Values read off the glosses after the test, probable until tested on a new text.
+- blocker: illegible; A2.04 one sign g (d) in "la [d] dare"; A2.07 milia (sign under an ink blot); A2.09 "se pagheno" (sign 3 gives f for e); A2.10 "la S." (one sign p); B3.02-04 contrario, "al ...", stato, restituire: decode garbled over a few signs.
 
 ## Values proposed after the test (not covered by it)
 
 hbar = s, fbar = r, Nplus = (lo) papa, o = b in letter A. They need a new passage for a test (#1014, point 6).
+
+Added at the integration of PR #1197 (3 Dec 2026, decision by Daniel Bourdeau): lamf = t (B2.01, "tutto", read off the
+gloss after the test; listed under "Further reading, 2 Dec 2026" but missing here). The two signs behind the probable
+words "se" (A2.09) and "che" (B1.04) are not new values: eps = h is in the tested key (`key.tsv`), and the dispute is
+only over which sign the readers see; hxA is read as a looped form of hx, which the tested key gives as s, seen once
+and disputed. Both words stay probable, so no count changes.
 
 ## Transcription doubts
 

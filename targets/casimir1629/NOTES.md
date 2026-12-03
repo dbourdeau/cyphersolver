@@ -64,6 +64,10 @@ Unglossed groups on the scans read (Daniel's count): 4 non-null groups, 1 certai
 - Not opened: F. H. Schubert, *Ludwig Camerarius* (1955; 2nd ed. 2013), and Stålhane 1934 (the "Camerarius key" cited by
   Waldispühl and Kopal). If either prints this key, it should be credited and our role lowered.
 
+## The same table in 1627 (cross-reference)
+
+Brice Dudout reports (https://github.com/dbourdeau/cyphersolver/pull/549#issuecomment-7358264169, 2 Dec 2026; not checked here) that this `key.tsv`, frozen as published, decodes Ludwig Camerarius's letter of 6/16 Jan 1627 in the Swedish correspondence (Riksarkivet R0003234, bare copy images 60-64, glossed original 66-70) at 0.900 of 271 gloss letters against 0.380 for shuffled keys. So the table was used beyond Johann Casimir's letters. Recorded in `../camerarius1630/NOTES.md` (decision by Daniel Bourdeau, 3 Dec 2026); nothing changes here.
+
 ## Limits
 
 - One reader (an agent), on a microfilm 1334 px wide; 3/5, 4/9 and 23/24 are easy to confuse. No human palaeographic check.

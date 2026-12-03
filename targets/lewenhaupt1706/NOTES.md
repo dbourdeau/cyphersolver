@@ -191,6 +191,36 @@ Two later letters of Charles XII to Lewenhaupt in F 470 use the same table. File
   not filed as a reading here and is not a document of this target.
 - No fresh portion of this cipher is left in F 470 for a further measurement.
 
+## Independent key measured on the gloss of letter 108 (19 Nov 2026, after the merge of #747)
+
+Brice Dudout, comment on #747 after the merge (19 Nov 2026, https://github.com/dbourdeau/cyphersolver/issues/747),
+comment only, no file pushed. [contributor's report, not checked here: none of the files named below is in the
+repository.]
+
+- **Second key, rebuilt blind.** A separate model run (Fable 5.2, one API run, 3.00 USD) rebuilt a class-A key from
+  the ciphertexts of L1-L4 and no. 119, the decipherment of the time of L1, the interlinear gloss of L2, a description
+  of the system with no values and a Swedish corpus. It did not see K/K2/K3, the readings or anything from letter 108.
+  Pre-registration frozen before the run (SHA-256 `71b08445…`), key frozen on receipt (`00b3fa98…`).
+- **Measurement.** One measurement against the interlinear gloss of letter 108 (446 glossed groups, 729 letters):
+  character agreement **0.947**; 200 permuted keys, mean 0.043, max 0.111; thresholds 0.85 and max + 0.30 fixed
+  beforehand: **passed**. The contributor states that the 108 gloss had been seen on 18 Nov (T108 compared with K3), so
+  K3's own 0.903 on 108 is not blind; the 0.947 applies to the Fable key only. Letter 108 is now burned as a test portion.
+- **Refuted values.** The 108 gloss refutes three Fable values: 544 = fram (not fort), 511 = det (not deras), 85 = la
+  (not ca). (K4 and K5 in the repository have 544 fram and 511 det; 85 has no value in K5.)
+- **A working key "K5" of 19 Nov (not the K5 filed here).** K3 + the sure T108 glosses + the Fable values accepted by
+  a rule written before the measurement ("sure" or "probable" in Fable with at least one occurrence; structure-only
+  values not taken); conflicts settled in a fixed order (108 gloss, then K3 spelling, then a Fable "sure" value from
+  the L1 alignment or the L2 gloss, else K3 kept and the code marked doubtful). 12 codes doubtful: 10, 52, 180, 227,
+  267, 508, 565, 597, 601, 642, 678 and partly 672. That key is not in the repository; the K5 filed here
+  (`key/key_K5_after_minutes.json`, 29 Nov) was built from K4 and the Riksregistraturet minutes, and it sets four of
+  those doubtful codes from the minutes (180 jä, 565 hos, 642 regementer, 672 troupper; 52 is listed there as a slip).
+- **Recount with that key** (#728 rule, sure words only, word division of the Fable reading): L3 253/308 = 82.1%,
+  L4 102/120 = 85.0%, no. 119 110/145 = 75.9%; together 465/573 = 81.2% (was 74.4% on L3+L4). The contributor gave
+  the status as read in part. These figures are his; they are superseded in the files by the K5-after-minutes counts
+  above, and the class stays as filed ("not read", 18 Nov).
+- The pre-registration, the Fable key and its reading are not in the repository; the order of events is by the
+  contributor's record.
+
 ## Riksregistraturet minutes (29 Nov 2026)
 
 - **Source.** Riksarkivet, Riksregistraturet 1706 (January-September), reference code SE/RA/1112.1/B/640, 743 images,
@@ -270,3 +300,5 @@ Two later letters of Charles XII to Lewenhaupt in F 470 use the same table. File
   study only, not reproduced here.
 - Transcription, key, measurements and readings: Brice Dudout's agents (Claude Opus 5.5), 17 and 18 Nov 2026;
   transcription of the minutes, key K5 and readings redone, 29 Nov 2026.
+- Independent blind key (Fable 5.2 run) and its measurement on the letter 108 gloss: Brice Dudout, 19 Nov 2026
+  (#747 comment after the merge; contributor's report, files not in the repository).

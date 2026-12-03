@@ -22,3 +22,17 @@ al don Gismundo (L10); no grecare de recordar ... excellentissimo la gran justic
 Ramacara [= Camarasa] (L11); de lo s. de Ramacara (L15-L16); ne reportaria / com per esser la justicia de lo senyor de
 Camarasa (L16-L17). These were read while the key was built and are given here as read, without a separate frozen
 transcription.
+
+## Second reading, 2 Dec 2026
+
+Read blind by a second AI agent (Claude Opus 5.5) from the image, with no key and no reading. Where it differs from the
+first reading or settles a doubt:
+- Head, line 1: "yo he [h?]uy tur[m?]etar lo fill . del baro dè c[r?]astel[l?]c[?]y[t?]zano q ha fera lamor[t?] p
+  fer[a?] dir [g?]uines star abell eguilley[g?]o ." Line 2: "fer fer ell ha comen[s?]ar a aro[z?]gar ca__o[n?]ie[n?]ar
+  a[l?]e[g?][u?]n[n?]s . delle[s?]".
+- Over L05-L08: "de son offi[n?]", "gran carrer[e?] per", "ha[n?]er yo p[?]g[?]otar ablo senyor de rama[c?]ara a tres
+  mil f[l?]orins".
+- The lord's name is written "rama[c?]ara" (L07), "rama[x?]ara" (L11), "ramaza.." (L13) and "ramacara" (L16), never
+  Camarasa; "[= Camarasa]" above was the first reader's gloss on the gloss. The cipher gives camarata.
+- Over L09: "a[m?]e mo[l?][t?]s" (low confidence). The glosses above L10 and the right half above L16 may be in the
+  main hand.
