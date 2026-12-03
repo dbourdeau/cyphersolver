@@ -342,12 +342,13 @@ control, the 9 March 1808 passage). Key v5 is used as it stands and is not chang
   aside there); in "ten thousand [?dollar]s", the number is key values, but "ten" (1340) is a weak single fit in key v5 (grade S1)
   and the plural "s" (800) is grade S2; "dollars" and "presents" are guesses; Tri and first are
   fixed by their other occurrences, "follow" and "struggle" are guesses; the nation "at present not wel(l) [?dis][?pos]ed toward
-  us" is Britain by context only, and "urged" and "disposed" are partly guessed.
+  us" is Britain by context only, and "urged" and "disposed" are partly guessed (since 3 Dec 2026, issue #1138: "urged" is a key value
+  plus the local value 1324 ged, and the verb reads "[?af]fected", 180 = fect a local value and 1477 = af a conjecture).
 
 What the passages say (key values and local values; guesses marked in the readings; "ten" is a weak key value, S1; as read since
 the issue #1138 values of 3 Dec 2026): Lear was [?oblig]ed to [?make presents] of ten thousand
 [?dollar]s [?among] the [?principal] men which effected the thing; he had reason to think the Algerines would be urged on by the
-representa[?tions] of a nation at present not well [?dispos]ed toward us; the English consul has done all in his power to [?hur]t
+representa[?tions] of a nation at present not well [?af]fected toward us; the English consul has done all in his power to [?hur]t
 us; this [?sy]stem of [?pira]cy cannot last long, Tripoli will quit it first, and here there will be a strou[?ggle]; he found so
 much secret [?work]ing to involve the United States in war; notwithstanding all this the Dey dreads the [?breach] of peace among the powers of Europe,
 knowing that one nation at [?least] will [?call] him (the Dey, from context) to an account, and there is no [?dou]bt a latent flame in this country,
