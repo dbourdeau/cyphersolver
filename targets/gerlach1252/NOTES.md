@@ -271,6 +271,13 @@ words move to sure. Both pages stay **read in part**. The readings are a model's
 against the Wellcome images by a person is still owed (the maintainers' session cannot reach the images), and until then the
 maintainers may file pp.194 and 204 as "decoded, not read". The other pages of pp.188-207 are decoded, not read.
 
+Integration (review round 5, 3 Dec 2026, Claude (AI agent) for Daniel Bourdeau): pp.194 and 204 are filed **decoded, not read**
+until a person checks three sentences of each page against the images, as decided on PR #1165 on 2 Dec. Both read as
+coherent sentences (German, Italian). Recounted from the reading files as committed: 98 of 125 and 118 of 137 words carry no
+mark (216 of 262 = 0.824). The stated 100 and 122 also count six plate-confirmed words (oder, aneinander; oglio, flegma,
+argento, untzia) that the readings still mark as restored and that the transcription and decryption still give with the
+blind reader's label; they count as sure once the transcription is corrected and re-decoded.
+
 ## Remaining gaps
 - 89 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7; 96 until Brice Dudout's sign plate of pp.8-13, 26 Nov 2026, applied 2 Dec 2026: figure-4 24 -> 17) - blocker: illegible; assigned partly from context
 - p.9 lines 21-25 and two lines of p.10 - blocker: illegible; stained or damaged in the scan
@@ -286,6 +293,7 @@ maintainers may file pp.194 and 204 as "decoded, not read". The other pages of p
 - the scribe's page numbers (57 then 68; 100a and no 101; two pages 175 and a 174a) - blocker: needs-physical-access; not compared with the Wellcome foliation or the volume
 - signs of Kohn's sheet not seen in pp.7-19 (e GT, x 4X and LX, y II and UPA, z ZH) - blocker: too-short; their values are untested; in the blind pass of pp.20-178 LX, II, UPA, ZH (and 4C) do occur, not yet checked on the images (Transcription doubts)
 - pp.188-207: the pre-registered held-out test of the blind transcription with key_v2 failed (S = 0.755 < 0.85 on pp.202-207; controls max 0.384; no Italian in the frozen lexicon) - blocker: not-attempted; Q3 is spent, a fresh test needs new held-out pages or a second independent transcription
+- pp.194 and 204: the model's readings are not yet checked against the images by a person, so filed decoded, not read; the six plate-confirmed words still marked restored want the transcription corrected and re-decoded - blocker: needs-physical-access; this session cannot reach iiif.wellcomecollection.org
 - pp.188-207 except 194 and 204: decoded, not read - blocker: not-attempted; readings to follow page by page once the transcription doubts are settled on the images
 
 ## Escalation
