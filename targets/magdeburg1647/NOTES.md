@@ -570,3 +570,56 @@ read. No image or derivative is filed (LASA licence).
   - Rule, key and answers are in one commit, so their order rests on the contributor's record. The key files were
     redacted before publication; the original hash is given for sheet D only. Not checked: the glyphs on view 244.
 - **Next.** An eye check of the extension family by family, then view 245.
+
+## 4 Dec 2026: second pass (SP2) on f.5 and f.6v, name signs valued (Malcolm McBratney, with Claude)
+
+To append to NOTES.md. By an AI agent (Claude) for Malcolm McBratney; not checked by a person who reads seventeenth-century German.
+No existing file changed except `profile.json` (notes of f5 and f7, two file entries, one solution step). **The figures below are a
+second pass, not the figures of record**: f.5 46/54 and f.7 (= f.6v) 70/82 of 14 Nov stay of record unless the maintainer accepts these.
+
+**What was done.**
+- **Name signs** (`gloss/name_signs_SP2.tsv`): the four-page Catalogus booklet of the envoys (Nr. 530 frames 3, 4, 5, 6; frame 3 is
+  the page the earlier work used, frames 4-6 were not yet used) values 13 of the 14 signs of f.5 and f.6v, and the Nr. 529 drafts
+  agree for 11 of them: Frankreich and Schweden (frame 3), legatus (frame 3, a single hook; the doubled hook of the slip is read as
+  the plural, by inference), Imperator (frame 3), Oxenstierna and Salvius (frame 4), Conte d'Avaux, Secretarius, Cammer-Secretarius
+  (frame 5), Servien and Longueville (frame 6). The house-with-M sign of f.5 is valued from the draft only ("Graf Trautmansdorff").
+  Frame 278 was looked at, not used. Nr. 543 (Krull's draft reports), 537, 538, 540 and 546 were not opened.
+- **Blind second transcription of frame 11** (`transcriptions/f7_frame11_R6_blind.txt`, reader R6): made before any earlier f.7
+  transcription, decode or reading was opened, frozen (md5 ea0ca1fc..., 2026-12-03T14:25:34Z) and stamped (Sectigo and FreeTSA
+  RFC 3161 14:25:39 GMT, `openssl ts -verify` OK; OpenTimestamps submitted; `timestamps/SP2_4Dec2026/s2a_f6v_blind_freeze/`). It knew
+  the key and the draft words quoted in this file. Alignment with R3 (`agreement_R6_R3.txt`, `scripts/align_R6_R3.py`): 43 of R6's
+  80 words identical; the rest are the known look-alikes and line-end divisions, plus R6's own word-seeking letters. No blind reader
+  was possible for frame 8 (this reader had seen R5 first).
+- **The drafts read again** (Nr. 529 frame 875 right, fol. 801r; frame 882 left, fol. 807v), including what the 13 Nov pair files
+  did not use: on fol. 801r the margin insertion "+: undt dieses zwar in originali ... communiciret:", the interlinear "lieffe" (doubtful)
+  and "daraus erkennen könte"; on fol. 807v the words before the gutter ("niemals da|zu gelangen können", "exem|plo",
+  "Por|tugiesischen", "nach Schweden gehe[n]") and the margin note "gleichsamb wie der Duc de Longueville zwischen dem Conte d'Avaux
+  undt Mons. Servien". The slip carries an insertion mark (a dot and a long stroke) where the draft has its insertion sign, before
+  `hnel` on f.5 and before `otdrqu` on f.6v; R5 and R3 had read that mark as cipher f.
+- **Image checks** (frame 8): `erdnfd` begins with t, not e (`trdnfd`); `digdf` has y, not g, as its third letter.
+
+**Counts** (cipher words, R5 / R3 division; `counts_SP2.txt`, `scripts/count_SP2.py`, ledgers `units/f5_ledger_SP2.tsv`, `units/f7_ledger_SP2.tsv`):
+
+| doc | 14 Nov | gained (draft gives the word) | SP2 | bar ceil(0.95 n) | without the probable gain | with name signs as units |
+|---|---|---|---|---|---|---|
+| f.5 | 46/54 = 0.8519 | 7 (1 probable: lieffe) | 53/54 = 0.9815 | 52 | 52/54 = 0.9630 | (53 + 4)/(54 + 4) = 57/58 = 0.9828 |
+| f.6v | 70/82 = 0.8537 | 8 (1 probable: gleich) | 78/82 = 0.9512 | 78 | 77/82 = 0.9390 | (78 + 10)/(82 + 10) = 88/92 = 0.9565 |
+
+f.5 passes the read bar on the second pass, with one word to spare without the probable gain. f.6v passes by exactly one word, and
+only with the probable "gleich". The 14 Nov table counted 5 signs on f.5 and 9 on f.6v; this pass counts 4 (the "{|:}" is clear
+punctuation) and 10 (the Longueville sign the 14 Nov transcription marked after a deletion).
+
+## Remaining gaps (SP2)
+- f.5 `bre` (= sid, [?sie]; the draft has "die") - blocker: not-attempted (a second reader on frame 8 line 11).
+- f.6v `apdefl` ([?zweene]), `cerltd` ([?dritte]; the draft has the numeral 3), the second `qgfdn` ([?cönen]; the draft "könte"),
+  `ugf` (a name after "Gustaf"; the draft is cut at the gutter after "H. Gu") - blocker: not-attempted for the first three (a person's
+  check of frame 11); externally blocked for `ugf` (the gutter of Nr. 529 fol. 807v; a flat photograph or the original is needed).
+- The f.5 house-with-M sign has no Catalogus entry found in frames 3-6 (draft only) - blocker: not-attempted (frame 278, other key volumes).
+- The probable gains (lieffe, gleich) rest on one reader's reading of the draft and of the insertion mark - blocker: not-attempted
+  (a person who reads the hand).
+
+## Escalation (SP2)
+- [x] clear-pages: Nr. 529 frames 875 and 882 read again in full, margins and gutter included
+- [x] known-keys: the Catalogus booklet (frames 3-6) used for the name signs
+- [x] retry: blind second transcription of frame 11
+- [ ] siblings and other volumes: Nr. 543, 537, 538, 540, 546 not opened in this pass
