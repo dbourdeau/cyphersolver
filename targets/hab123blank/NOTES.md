@@ -71,3 +71,14 @@ From the two blind passes and the arbiter (`prereg/frozen/transcription/ARBITREE
 - x against barred t in fx (L10, L17, L18) - read: x (ex), the u not shifted; probable
 - r against t after f; j against i against y - read: by shape where clear, else by sense (probable)
 - grouped sigil fh / fk (weights) and isolated barred B - read: clear sigils, not counted
+
+## Maintainer review, round 5 (3 Dec 2026, PR #1027)
+
+The points of our 28 Nov review are answered: the sixteen arbiter-settled words are probable, *compositionis* and
+*capellarum* are one word each and *viginti* is probable (recounted from `reading.tsv`: 106 sure, 38 probable,
+9 restored, 16 unresolved of 169, 0.627); NOTES has `Status: in progress`, `## Remaining gaps` with blockers,
+`## Escalation` and `## Transcription doubts`; the contributor's own reading_review is removed; steps are dated,
+`outcome.key` is partial, the country is Austria (Salzburg?), and Butzmann is credited for the identification. Added
+here: the reading_review (grade B, recorded by the maintainer review; the key failed its held-out measure, so the sense
+of the post hoc reading is the only evidence), `holes` 63, the credit source. The 2 Dec test of the 00096 table is
+reported on PR #1027 only, not in these files. Not checked: the transcription against scan 00120.
