@@ -59,4 +59,15 @@ Command run once for v2: `python3 -I tools/v2/run_f188.py <ms437> mesure-f188/RE
 - `ADDENDUM-PLANCHE-0212.md` (+ `.sha256`): results. Controls 4/4; the 9 target digits all as transcribed; nothing
   changes.
 
-The Fable 5.2 proposals made after the measure are summarised in `../NOTES.md`; they were not adopted into any key file.
+## Key v3, decoder v3 and reading sheet v3 (3 Dec 2026; no measure)
+- `cle/KEY-SYSA-v3.json`: key v2 plus the proposals of an independent reading by Fable (Anthropic API; 70 = la, 72 = da,
+  78 = gli, 71 = a, 62 = men, 338 = Cardinal S. Honofrio, 282 = Ambasciatore, 341 and 314 = Signor), built by
+  `tools/v3/build_key3.py`. UNVALIDATED and never measured.
+- `tools/v3/m4.py` (decoder v3: character trigram model learnt on 93r, 88r, 174v only, as a ratio to the unigram model;
+  62 read on the raw stream), `tools/v3/fiche3.py` (same classes as v2; a letter given only by a Fable value is
+  {probable}), `tools/v3/dev3.py` (indicative in-sample comparison; it uses `tools/v2/data.py`, whose `SCR` constant
+  points at our scratch copy of `fiche/stream-f92-v1.txt`), `tools/v3/LISEZMOI-v3.md` (method note in French, written
+  before computing, with the one declared deviation).
+- `fiche/LECTURE-notee-v3.md`, `.json` and `DECODE-v3.txt`. From this folder:
+  `python3 -I tools/v3/fiche3.py . out.md out.json` reproduces the JSON byte for byte.
+- Read by sense: 79.4 % (v2: 72.8 %); see `../NOTES.md` and `../reading.md`.

@@ -1,6 +1,6 @@
 # Cardinal Francesco Barberini to Mario Filonardi, nuncio in Poland, 1637: papal cipher, system A (Carpentras, Inguimbertine, Ms 437)
 
-Status: already solved, key UNVALIDATED (Brice Dudout, 2 Dec 2026). Every letter carries its contemporary decipherment, so the content is existing. Our key v2 FAILED its one pre-registered held-out test (character agreement 0.693 < 0.85; margin over the best of 200 controls +0.294 < +0.30). It is recorded as an **unvalidated reading**, at Brice Dudout's request: 72.8 % of the letters of the cipher runs are read by sense (held-out f. 188: 70.0 %), under the 95 % rule. System B (ff. 200-201r, 219-221r) is not read.
+Status: already solved, key UNVALIDATED (Brice Dudout, 2 Dec 2026). Every letter carries its contemporary decipherment, so the content is existing. Our key v2 FAILED its one pre-registered held-out test (character agreement 0.693 < 0.85; margin over the best of 200 controls +0.294 < +0.30). It is recorded as an **unvalidated reading**, at Brice Dudout's request. Reading sheet v3 (3 Dec 2026: key v2 plus the proposals of an independent reading by Fable, Anthropic API, and decoder v3; no new measure): **79.4 %** of the letters of the cipher runs are read by sense (v2: 72.8 %; spent f. 188: 80.9 %, v2 70.0 %), under the 95 % rule. System B (ff. 200-201r, 219-221r) is not read.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Bibliothèque-musée Inguimbertine, Carpentras.** Working photographs were ordered from the library (order
@@ -74,7 +74,40 @@ The controls are high because long nomenclator codes ("cardinalantonio", "uostra
 **No untouched system-A pair is left** in the photographs, so no further independent test is possible here. Brice
 Dudout decided to record the result as an unvalidated reading rather than run anything else.
 
-## Reading sheet (after the measure) and Daniel Bourdeau's 95 % rule
+## Reading sheet v3 (3 Dec 2026): Fable's proposals integrated, decoder v3 (no new measure)
+At Brice Dudout's request (3 Dec 2026), the proposals of the independent reading by Fable (Anthropic API, run of
+2 Dec 2026, below) are taken as inputs and integrated wherever they improve the reading, without a new measure and
+without changing the status. Letters that only a Fable value gives are classed **{probable}**, never sure ("independent
+reading by Fable (Anthropic API), not checked by a person"). Files: `dudout/cle/KEY-SYSA-v3.json`, `dudout/tools/v3/`
+(`m4.py` decoder, `fiche3.py` sheet, `build_key3.py`, `LISEZMOI-v3.md` method note written before computing, with one
+declared deviation), `dudout/fiche/LECTURE-notee-v3.md`, `.json`, `dudout/DECODE-v3.txt`.
+
+- **Key v3** = key v2 + 70 = la, 72 = da, 78 = gli, 71 = a (weak), 62 = men (the 6 is not a null before this 2),
+  338 = Cardinal S. Honofrio (spelling of 174v), 282 = Ambasciatore, and **both** 341 and 314 = Signor.
+- **Set aside**: Fable's view that one of the two Signor transcriptions (341 / 314) must be wrong. The blind plate
+  (4/4 controls) confirmed both as transcribed, so both codes get the value (a writer's slip). Nothing else contradicts a
+  sure sign or a contemporary gloss.
+- **Decoder v3**: the stream was already continuous across lines; the fault was the parity choice. Decoder v3 adds a
+  character trigram model (as a ratio to the unigram model, λ = 1, beam 40) learnt on the contemporary decipherments of
+  the construction pages only (93r, 88r, 174v; not 188v), and reads 62 on the raw stream. Declared deviation: the first
+  try with the raw trigram score lowered coverage (it favoured nulls); one fix (ratio form), no other variant tried.
+  Fixed: 853 taken for 338, Signor, Ambasciatore, syllables 70/72/78. Still wrong: 337 inside "evento" (174r.12-13),
+  477 not taken in "richiesta", 339 taken inside "Cappelle Regie", 62 read "men" where the clear has "bene" (f. 188).
+
+| page | role | letters | read by sense v3 (by a Fable value alone) | v2 |
+|---|---|---|---|---|
+| ff. 92r-92v → 93r | construction | 1,813 | 82.0 % (35 letters) | 77.6 % |
+| ff. 87r-87v → 88r | construction; abridged reference | 1,997 | 73.6 % (55) | 67.6 % |
+| f. 174r → 174v | construction | 904 | 85.5 % (71) | 77.0 % |
+| f. 188r → 188v | held out in v2, spent | 807 | 80.9 % (47) | 70.0 % |
+| all | | 5,521 | **4,381 = 79.4 %** (208) | 72.8 % |
+
+Words fully read: 797/1,141 = 69.9 % (v2 60.1 %). No page reaches 95 %; the key stays UNVALIDATED. f. 188 is outside
+key v2 and the language model but already spent, and 282 (and 72 through "Danimarca") come from it: its figure is no
+evidence. Indicative character agreement on f. 188 (not a measure): 0.693 (v2) → 0.722 (decoder v3, key v2) → 0.787
+(decoder v3, key v3).
+
+## Reading sheet v2 (after the measure) and Daniel Bourdeau's 95 % rule
 `reading.md` (from `dudout/fiche/LECTURE-notee-v2.md`, rules fixed before counting): each letter of the contemporary
 decipherment over the cipher runs is classed sure / {probable} / [restored] / ‹unresolved› by how key v2 reads the
 cipher. ‹unresolved› text comes only from the contemporary decipherment.
@@ -91,11 +124,11 @@ No page reaches 95 %. Construction pages are in-sample, so optimistic. Most loss
 rebuilt nomenclator (Nostro Signore, Gnesna, Ambasciatore, Ministri, Congregatione, Sant'Onofrio, Santa Sede), rare
 tokens without value, and segmentation drift after a doubtful digit.
 
-## After the measure: Fable proposals (NOT adopted, NOT measured)
+## After the measure: Fable proposals (2 Dec 2026; integrated in sheet v3 on 3 Dec, NOT measured)
 One advisory run of Claude Fable 5.2 by API ("advanced image analysis" module), 2 Dec 2026, on the system-A texts and
 16 private thumbnails of ff. 174r and 188r (system B not sent; no held-out text exists any more). Its image analysis was
-very partial; its input is mostly textual alignment. **These are proposals only; key v2 is unchanged and the status is
-unchanged.**
+very partial; its input is mostly textual alignment. Key v2 and its measure are unchanged; the proposals are integrated in key v3 and sheet v3
+(above), as probable readings; the status is unchanged.
 
 | value | proposal | support given by Fable | strength |
 |---|---|---|---|
@@ -123,7 +156,8 @@ sure readings of the same hand; one boxed digit per question; no value or readin
 - Result: **all 9 as transcribed**. Signor is spelt 341 once and 314 once (a writer's slip), so the plate does not
   decide between them; the 5 and the 4 are real (null or writer's error); the 6 of each "6 2" has the same shape as the
   null 6, which neither supports nor refutes "62 = men".
-- **Nothing changes**: the sheet stays at 72.8 %, the status stays unvalidated.
+- **Nothing changes** on the plate's own account: the v2 sheet stays at 72.8 %, the status stays unvalidated (sheet v3,
+  above, is a separate step).
 
 ## Transcription doubts
 - 174r.01 ranks 39-40 and 174r.04 ranks 55-56 (14/41) - read: as transcribed; checked: blind plate (above); two real
@@ -136,10 +170,11 @@ sure readings of the same hand; one boxed digit per question; no value or readin
 ## Remaining gaps
 - Key v2 failed its one test and no untouched system-A pair is left - blocker: no-key-material; a new system-A letter
   of this nunciature with its decipherment would allow one new pre-registered test.
-- Nomenclator names and titles, rare tokens 41, 01, 51, 91, 19 - blocker: open-codes; Fable's proposals listed above.
+- Nomenclator names and titles (Nostro Signore, Gnesna, Ministri, Congregatione, Santa Sede), rare tokens 41, 01, 51,
+  91, 19 - blocker: open-codes; Fable's proposals now in key v3 as probable values.
 - System B (ff. 200-201r, 219-221r; decipherments probably on 201r and 221r) - blocker: not-attempted.
-- Decoder v3 (continuous stream across lines, weights for three-digit codes) - blocker: not-attempted; a reading aid,
-  not a test.
+- Decoder v3 done (3 Dec 2026, reading aid, not a test); left: 337 in "evento", 477 in "richiesta", 339 in
+  "Cappelle Regie" - blocker: not-attempted.
 
 ## Escalation
 - [x] siblings: `ceva1632` (same Secretariat, 1632-34) checked; its key does not read system A as it is.
@@ -154,4 +189,5 @@ Bibliothèque-musée Inguimbertine, Carpentras (photographs ordered and paid for
 Contemporary decipherments on the pieces. Brice Dudout chose the target, set the rules (blind transcription, key frozen
 and stamped before a single measure, Daniel Bourdeau's 95 % rule, images kept private), decided to record the failed key
 as an unvalidated reading, and answered the blind plate; the transcription, keys, measures, reading sheet and write-up
-were done by Claude Opus 5.5 agents; one advisory Claude Fable 5.2 run gave the proposals above.
+were done by Claude Opus 5.5 agents; an independent reading by Fable (Anthropic API, one run) gave the proposals above,
+integrated as probable readings in sheet v3.
