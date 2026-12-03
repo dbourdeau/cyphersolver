@@ -245,6 +245,32 @@ pp.8-13 (Brice Dudout's blind sign plate gerlach1252-2511, 26 Nov 2026, PR #1143
 
 Not on the plate (Dudout's list, RECOUNT section 5): 13 more doubtful figure-4 signs outside stains (p.7 *rur?et*; p.10 *mi?rr?ha*, *m?er?*; p.16 *n?u?r?*; p.107 *l?angk*; p.112 *anderthal?be*, *al?le*, *u?nd* twice, *dr?eisi[g]?*, *stu?nden*; p.115 *fl?ussigck*; p.177 *drau?f*) and the stained or cut *all?er*, *d?e?r?*, *z?ehen*, *w?an*, *einem?*, *nim?*.
 
+- pp.188-207: 195 doubt-marked signs (mostly the figure-4 shapes, the s-signs and m/n), 36 `#` (sign not on the label sheet) - read: by the blind readers' first choice, `?` kept in `decryption_p188-207.txt`; checked: decode only, not compared with the images except the 22 plate targets
+- pp.188-207, batches Q1-Q2: ARW written by the blind reader for SIG+SEVEN "de" - read: de (restored where not on the plate); checked: image, plate gerlach-p188-0312 (9 targets, 0 of 9 came back ARW)
+- pp.202-207, batch Q3: SIG+SEVEN "de" written for the ARW-shaped g - read: g (restored where not on the plate: ni[g]rum, fran[g]ibile, [g]aratti, vi[g]inti); checked: image, plate (4 targets, 0 of 4 came back SIG+SEVEN)
+- p.194 L07, L10, p.197: the k of *kolben* / *erkalten*, an "anchor" shape close to ARW, neither the heart sign nor g - read: k (restored); checked: image, plate (4 targets answered "none / other shape"); not settled
+
+## pp.188-207: blind pass with key_v2, pre-registered test FAILED; pp.194 and 204 read in part (Brice Dudout, 2 Dec 2026)
+Files: `dudout/p188-207/` (its `README.md` has the method, the frozen files and the plate). Three blind batches by separate
+Claude Opus 5.5 sessions without the key (Q1 pp.188-196, Q2 pp.197-201, Q3 pp.202-207; 403 lines, 8,282 signs, 195 doubt-marked,
+36 `#`), one decode with `key_v2.tsv` unchanged, one pre-registered measure on Q3 (RFC 3161 stamp 2 Dec 2026 11:44:52 UTC):
+S = 0.755 against 0.85, best control 0.384: **FAIL** (pp.203-207 are Italian and the frozen lexicon had none; post hoc with
+Italian 0.862, not decisive). Kohn's key is not in question.
+
+Reading of pp.194 (German) and 204 (Italian), sure words only:
+
+| page | words | sure before the plate | sure after the plate | probable | restored | unresolved |
+|---|---|---|---|---|---|---|
+| 194 | 125 | 91 (0.728) | **100 (0.800)** | 13 | 11 | 1 |
+| 204 | 137 | 116 (0.847) | **122 (0.891)** | 7 | 6 | 2 |
+| both | 262 | 207 (0.790) | **222 (0.847)** | 20 | 17 | 3 |
+
+Plate gerlach-p188-0312 (`dudout/p188-207/plate-0312/`; rule hashed before the vignettes; answered by Brice Dudout, the
+contributor, 2 Dec 2026): 26 questions, 22 targets and 4 hidden controls, controls 4/4; 18 targets confirm the reading and 15
+words move to sure. Both pages stay **read in part**. The readings are a model's; the check of three sentences of each page
+against the Wellcome images by a person is still owed (the maintainers' session cannot reach the images), and until then the
+maintainers may file pp.194 and 204 as "decoded, not read". The other pages of pp.188-207 are decoded, not read.
+
 ## Remaining gaps
 - 89 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7; 96 until Brice Dudout's sign plate of pp.8-13, 26 Nov 2026, applied 2 Dec 2026: figure-4 24 -> 17) - blocker: illegible; assigned partly from context
 - p.9 lines 21-25 and two lines of p.10 - blocker: illegible; stained or damaged in the scan
@@ -259,6 +285,8 @@ Not on the plate (Dudout's list, RECOUNT section 5): 13 more doubtful figure-4 s
 - pp.20-123 and 161-178: no reading_review, so the twelve entries stay "decoded, not read" although a German reading and an English translation are filed - blocker: not-attempted; needs a reviewer (maintainers)
 - the scribe's page numbers (57 then 68; 100a and no 101; two pages 175 and a 174a) - blocker: needs-physical-access; not compared with the Wellcome foliation or the volume
 - signs of Kohn's sheet not seen in pp.7-19 (e GT, x 4X and LX, y II and UPA, z ZH) - blocker: too-short; their values are untested; in the blind pass of pp.20-178 LX, II, UPA, ZH (and 4C) do occur, not yet checked on the images (Transcription doubts)
+- pp.188-207: the pre-registered held-out test of the blind transcription with key_v2 failed (S = 0.755 < 0.85 on pp.202-207; controls max 0.384; no Italian in the frozen lexicon) - blocker: not-attempted; Q3 is spent, a fresh test needs new held-out pages or a second independent transcription
+- pp.188-207 except 194 and 204: decoded, not read - blocker: not-attempted; readings to follow page by page once the transcription doubts are settled on the images
 
 ## Escalation
 - [x] siblings: pp.124-137 (the folios the margin of p.19 points to) decoded blind with the frozen key, 16 Nov 2026: 92.9% strict, shuffle 0/5,000 at two seeds; pp.138, 139, 140, 150 decoded blind with key_v2, 16 Nov 2026: 95.2% strict, shuffle 0/5,000 at two seeds; pp.141-149, 151-155, 157, 148a-157a, 158-160 decoded blind with key_v2 in three batches, 24 Nov 2026: 99.2%, 97.5%, 98.95% strict, shuffle 0/5,000 at two seeds each; pp.20-123 and 161-178 decoded blind with key_v2 in twelve batches, 27-28 Nov 2026: 96.0% strict overall (88.8% to 97.9% per batch), shuffle 0/5,000 at two seeds each, with a German reading and English translation awaiting review; pp.179-180 have no cipher; so every cipher page of pp.7-178 now has a transcription and decode except pp.11-12 (no scan) and p.156 (opening only); no sibling manuscript seen
