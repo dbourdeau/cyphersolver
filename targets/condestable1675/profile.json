@@ -268,6 +268,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 1014 tokens, 77 types, es-golden-age-nospace order 4: reading -2.146 per letter; random keys -3.375 (z 7.2); key annealed onto shuffled ciphertext best -2.368 (mean -2.399, z 9.2); annealer on the real text -2.176. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Integration of PR #1218 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent, after PR #1217. Checked: scripts/check_all.sh reproduces every derived file; tools/holdout/check.py valid (C1 0.7599 pass; C2 0.6134 against the 0.70 bar, reported as a miss first in NOTES); the 13 Sep 1673 count 70 strict of 147 (0.476) recomputed. Fixups: English translations of the four texts written (translation/0911.md, 1009.md, 1025.md, 0913.md); reading reviews A for the three letters with a translation of the time, B for the 13 Sep 1673 draft reading, noted as at the edge of decoded, not read. Lead 3981's finder, Brice Dudout (lead 2253), keeps his new cipher credit.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -327,13 +336,15 @@
         "who": "ajbeling",
         "role": "solution",
         "note": "Andrew Beling, with AI agents: key rebuilt from the period translations; one frozen held-out test missed (1673) and one passed (1675); the bare 13 Sep 1673 letter read in part",
-        "date": "2026-12-03"
+        "date": "2026-12-03",
+        "source": "PR #1218 (dbourdeau/cyphersolver)"
       },
       {
         "who": "ajbeling",
         "role": "transcription",
         "note": "Andrew Beling, with AI agents: every cipher text and translation read blind by two readers",
-        "date": "2026-12-03"
+        "date": "2026-12-03",
+        "source": "PR #1218 (dbourdeau/cyphersolver)"
       },
       {
         "who": "contemporary",
@@ -381,7 +392,15 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "The Constable tells Villahermosa that, whatever lies he hears of favourites since the forming of the King's household, there is none: only the Queen is, should be and will be; he says so that Villahermosa may take his measures.",
-        "note": "The words rest on the translation of the time, not on our key."
+        "note": "The words rest on the translation of the time, not on our key.",
+        "translation": "translation/0911.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time of the cipher part (transcription/0911_translation_cipherpart.txt, settled from two readers) as Spanish sentences and translated it here (translation/0911.md): coherent throughout (no favourite since the forming of the King's household; only the Queen is, must be and will be). The text is the translation of the time, not a reading made here."
+        }
       },
       {
         "doc": "1009",
@@ -392,7 +411,15 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "On Villahermosa's proposal that a minister with northern experience direct the payment of bills: proper, but the treasury is exhausted; the Constable asks to be excused; the officials left from the previous governor; thanks for raising 60,000 reales for two months' pay to the Princes of Brunswick, who will stay in Jülich and add 2,000 horse.",
-        "note": "The words rest on the translation of the time."
+        "note": "The words rest on the translation of the time.",
+        "translation": "translation/1009.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time (verification/reference_source_v1.txt, the C1 reference) as Spanish sentences and translated it here (translation/1009.md): coherent throughout (the direction of the bills of exchange, the exhausted treasury, the Constable's excuse in the Council, his predecessor's men, the 60,000 reales for the Princes of Brunswick). The text is the translation of the time, not a reading made here; not settled on the image."
+        }
       },
       {
         "doc": "1025",
@@ -403,7 +430,15 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "Opinions at court on the rupture with France and the Queen's view; Monterrey's orders; Turenne; the Count of Monterrey's goods; a request to report what Villahermosa hears of it.",
-        "note": "The words rest on the translation of the time; key v2 missed its test on this letter."
+        "note": "The words rest on the translation of the time; key v2 missed its test on this letter.",
+        "translation": "translation/1025.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time (verification/reference_source_v2.txt, the C2 reference, reader A) as Spanish sentences and translated it here (translation/1025.md): coherent (opinions on the rupture, Monterrey's conditional orders, Turenne, the cattle raids, the bales of Monterrey's goods sent to San Sebastián), with one unclear clause ('à no poder escusar') and the readers' differences unsettled. The text is the translation of the time, not a reading made here; key v2 missed its test on this letter, which does not affect this text."
+        }
       },
       {
         "doc": "0913",
@@ -420,7 +455,15 @@
         "summary": "A deputy and Don Manuel de Lira; a treaty of union and a rupture; despatches seen in the Council; answers and orders concerning the Count of Monterrey, misunderstood or opposed.",
         "note": "read_share = strict words 70 / (70 + 66 with a departure + 11 unread stretches).",
         "cipher_words": 147,
-        "holes": 77
+        "holes": 77,
+        "translation": "translation/0913.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read reading/0913_reading.md as Spanish sentences and translated it here (translation/0913.md): the second half builds into sentences in part (\"se vieron en el consejo [los] despachos tocantes a este punto ... por las respuestas que fueron remitidas ... pues se opone tan enteramente a ...\"), the first half (54R l9-14) does not; every departure is marked. Coherent in part and raw, at the edge of 'decoded, not read': 70 of 147 words strict (0.476, recomputed with scripts/count_reading.py), 'Consejo' supplied three times for a code word, and key v2 missed its 1673 test (C2). The 25 Oct 1673 letter, which answers this one, also turns on Monterrey's orders being misread, which fits. The transcriptions were not compared with the images here."
+        }
       }
     ],
     "key_file": [

@@ -84,6 +84,23 @@ The C2 miss does not rule the key out for 1673: the score is far above every con
 - 11 unread stretches in the 13 Sep reading (open-codes).
 - A separate undated cipher page in this style, Mss/2409 f. 119r (vol. 2 image 123 R); the cipher letters with no clear named in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs); and bare 1675 letters Mss/2410 ff. 77, 169, 304: not transcribed (not attempted).
 
+## Maintainer review, round 5 (3 Dec 2026, PR #1218)
+Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) for Daniel Bourdeau, maintainer review
+(round 5):
+
+- **Checked.** `sh scripts/check_all.sh` reproduces every derived file; `tools/holdout/check.py`: valid (C1 passed,
+  C2 missed, the miss stated first above); the 13 Sep 1673 count (70 strict words of 147, 0.476) recomputed with
+  `scripts/count_reading.py`; `_check_profile.py`: valid.
+- **English translations** written in review (`translation/0911.md`, `1009.md`, `1025.md` from the translations of the
+  time; `translation/0913.md` from the draft reading).
+- **Reading reviews**, by Claude (AI agent) for Daniel Bourdeau: **A** for 11 Sep 1675, 9 Oct 1675 and 25 Oct 1673
+  (texts of the time); **B** for the 13 Sep 1673 draft reading, at the edge of "decoded, not read": its second half
+  builds in part ("se vieron en el consejo [los] despachos tocantes a este punto ... pues se opone tan enteramente
+  a ..."), its first half does not, and it rests on key v2, which missed its 1673 test.
+- **Credit.** Brice Dudout keeps the `new cipher` credit as finder of lead 2253 (issue #254), re-issued as lead 3981.
+- **Write-up held** (Status: in progress): the 1673 code comparison, the Constable's other translated letters and the
+  bare letters are untried and have no outside blocker.
+
 ## Transcription doubts
 
 - Reader A writes marks above i-groups (`ip^`, `id^`); the C2 settler found them to be the ordinary i-dot. Marks above are dropped throughout.
