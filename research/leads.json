@@ -17478,7 +17478,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori: Lettera G, Gosellini, Giuliano, cc. 11-14",
    "folio_note": "08-05-1555: Lettera G, Gosellini, Giuliano, cc. 11-14 (not flagged as cipher in the Estense record). Four short numeric passages, 123 digits in all, three on 12v and one on 13r, inside clear sentences. The record flagged 'Lettera parzialmente cifrata' is cc. 7-10 (4 Apr 1555), which is in clear.",
    "cls": "B",
-   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): Lettera parzialmente cifrata. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py on the names: no hits). Narrowed and returned to the leads 12 Nov 2026: this entry held five letters. The two Rossi di San Secondo letters of 4 and 8 Nov 1537 (cc. 31-34, issue #428, targets/rossi1537/) and the two Muzio letters of 11 and 12 Jan 1550 (cc. 3-6, issue #405, targets/muzio1550/) are read in part, each in its own cipher, and left this entry. The Gosellini letter was NOT viewed in the vetting of 29 Oct 2026 and was not looked at since; the contributor's first manifest (11 Nov 2026) lists a file with Gosellini in its name that was not sent. Deciphered Italian siblings in the fonds: Francesco d'Este → Ferrante, 13 Apr 1546 (Lettera E, cc. 42-45, interlinear). Update 2026-12-01 (issue #1125, Brice Dudout with Claude, 30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026): the cipher is not in cc. 7-10. All eight images of cc. 7-10 (Milan, 4 Apr 1555; manifest 271052f1-dae2-4862-9c25-f7075a7a1cb9, 7r-10v) are clear Italian, 9r-10r blank, 10v address and a clear endorsement: the Estense flag 'Lettera parzialmente cifrata' seems misplaced. The cipher is in the next letter, cc. 11-14, Milan, 8 May 1555, which the catalogue does not flag: four short numeric passages, 123 digits, three on 12v and one on 13r, names or short phrases inside clear sentences (e.g. \"ch'egli per <14 digits>, che fu ammazzato\"), no period decipherment; Gosellini says the matter is safe 'per esser in cifra'. The other Gosellini letters to Ferrante in the series (cc. 15-39, 31 May 1555 to 21 Apr 1556) show no cipher at thumbnail level. Key test (contributor's report, unverified; no pre-registration on file here): the Capilupi 1545-1546 key (capilupi1546, PR #497) does not read the passages. Not read; at 123 digits probably too short for a key recovery without a sibling or a clear copy. Images seen by the contributor's AI agent, not by a person or by the project.",
+   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): Lettera parzialmente cifrata. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py on the names: no hits). Narrowed and returned to the leads 12 Nov 2026: this entry held five letters. The two Rossi di San Secondo letters of 4 and 8 Nov 1537 (cc. 31-34, issue #428, targets/rossi1537/) and the two Muzio letters of 11 and 12 Jan 1550 (cc. 3-6, issue #405, targets/muzio1550/) are read in part, each in its own cipher, and left this entry. The Gosellini letter was NOT viewed in the vetting of 29 Oct 2026 and was not looked at since; the contributor's first manifest (11 Nov 2026) lists a file with Gosellini in its name that was not sent. Deciphered Italian siblings in the fonds: Francesco d'Este → Ferrante, 13 Apr 1546 (Lettera E, cc. 42-45, interlinear). Update 2026-12-01 (issue #1125, Brice Dudout with Claude, 30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026): the cipher is not in cc. 7-10. All eight images of cc. 7-10 (Milan, 4 Apr 1555; manifest 271052f1-dae2-4862-9c25-f7075a7a1cb9, 7r-10v) are clear Italian, 9r-10r blank, 10v address and a clear endorsement: the Estense flag 'Lettera parzialmente cifrata' seems misplaced. The cipher is in the next letter, cc. 11-14, Milan, 8 May 1555, which the catalogue does not flag: four short numeric passages, 123 digits, three on 12v and one on 13r, names or short phrases inside clear sentences (e.g. \"ch'egli per <14 digits>, che fu ammazzato\"), no period decipherment; Gosellini says the matter is safe 'per esser in cifra'. The other Gosellini letters to Ferrante in the series (cc. 15-39, 31 May 1555 to 21 Apr 1556) show no cipher at thumbnail level. Key test (contributor's report, unverified; no pre-registration on file here): the Capilupi 1545-1546 key (capilupi1546, PR #497) does not read the passages. Not read; at 123 digits probably too short for a key recovery without a sibling or a clear copy. Images seen by the contributor's AI agent, not by a person or by the project. Update 2026-12-03 (PR #1178, Malcolm McBratney with Claude, 24 Nov 2026; decision by Daniel Bourdeau, 3 Dec 2026) [contributor's report, not checked here]: the digits of 12v and 13r, transcribed and frozen before the key was opened (research/vetting_2026-12-02_mcbratney_loose_ends/gosellini1564_cc12v-13r_digits.tsv), decoded once with the Muzio household key (targets/muzio1550/key.tsv): 65 of 115 digits valued (0, 1, 7 and 9 have no value), not Italian; 2,808 and 2,785 of 5,000 shuffles score as well or better. The Muzio key does not read it. Their count is 115 digits against 123 in #1125, not reconciled; their reading of the clear word after P2 is 'amalato' where #1125 has 'ammazzato'. Shuffle figures not rerun here (scripts not filed).",
    "why": "Ferrante's Italian network in cipher: Gosellini as his secretary in 1555; a short numeric cipher of his circle.",
    "importance": 3,
    "solvability": 4,
@@ -17504,7 +17504,7 @@
    "ark": "",
    "scored": "sweep",
    "repository": "estense",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-03"
   },
   {
    "id": 1568,
@@ -42127,22 +42127,22 @@
    "difficulty": 3,
    "source": "France departmental archives sweep (ARCSI/Tant list, AD Gironde Ligeo), Nov 2026",
    "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "score_note": "Scored from a one-line archive description during the departmental-archives sweep, 9 Nov 2026; not viewed",
-   "access_note": "no images found online; consult the departmental archives (reading room or scan order)",
+   "needs_archive_scan": "no",
+   "score_note": "Scored from a one-line archive description during the departmental-archives sweep, 9 Nov 2026; description updated 3 Dec 2026 from Brice Dudout's report on privately held photographs (issue #1188); not viewed by the project",
+   "access_note": "no images online; photographs held privately by the contributor's source (S. Haguette), not ours to publish; a scan for the project would come from AD Ardennes (reading room or scan order)",
    "year": 1592,
    "date": "22 Oct 1592",
-   "title": "Letter of Henri de la Tour d'Auvergne (Turenne) to the prince of Anhalt on his successes against the Lorrains at Beaumont and Attigny",
-   "correspondents": "Henri de la Tour d'Auvergne, vicomte de Turenne -> Christian I, prince of Anhalt",
-   "place": "Sedan area / Ardennes",
+   "title": "Henri de La Tour d'Auvergne, duc de Bouillon (vicomte de Turenne), to the prince of Anhalt, Sedan, 22 Oct 1592: clear letter with 14 cipher passages and an interlinear decipherment in another hand (his successes against the Lorrains)",
+   "correspondents": "Henri de La Tour d'Auvergne, duc de Bouillon -> 'Monsieur le prince d'Anhalt' (probably Christian I of Anhalt-Bernburg)",
+   "place": "Sedan",
    "period": "1589-1598",
-   "shelfmark": "AD Ardennes, 1 J 252",
-   "folio_note": "one letter (cote and summary as given by Tant)",
-   "status": "Listed by D. Tant among cipher items; the summary does not say which part is ciphered. No decipherment mentioned.",
+   "shelfmark": "AD Ardennes, 1 J 252, p. 70",
+   "folio_note": "p. 70: one letter, 'A Sedan ce 22 octob. 1592'; 14 cipher passages inserted in the clear text, mostly in the second half of f. 1r; about 136 cipher tokens and about 130 clear letters (Brice Dudout's count, issue #1188). The file also holds Georges Haumont's notes (biography of Bouillon, a seal matrix, catalogue references 3297-3299), with no transcription of the cipher.",
+   "status": "Listed by D. Tant among cipher items; the AD Ardennes notice says 'Lettre partiellement chiffrée et déchiffrée' (Chrome pass 9 Nov 2026), so the lead was closed partly_read on 9 Nov 2026. [contributor's report, not checked here] Brice Dudout with Claude (AI agent; no person checked the images), issue #1188, 2 Dec 2026, from photographs of the whole piece sent privately by Sébastien Haguette (Société d'histoire et d'archéologie du Sedanais), which the project has not seen and may not publish: the letter is from Bouillon to 'Monsieur le prince d'Anhalt', Sedan, 22 Oct 1592, clear French with 14 ciphered passages; a different hand in darker ink wrote the decipherment between the lines. Key described: numerical homophonic substitution on a 22-letter alphabet written in reverse (e = 0/22, d = 1, c = 2, b = 3, a = 4, z = 5, y = 6, x = 7, u = 8, t = 9, s = 10, r = 11, q = 12, p = 13, o = 14, n = 15, m = 16, l = 17, i = 18, h = 19, g = 20, f = 21), homophones at +22, +44 and +66, a few signs and a small nomenclator (3 canon, 2 munition, 4 gens de pied, 9 la Lorraine, 13 Allemagne, 21 messieurs de Strasbourg, 34 hommes, 52 envoyer), the small numbers doubling as letters; 97 of 102 alignable tokens follow the rule (a description, not a validation). No printed edition found (Ritter, Briefe und Acten, starts in 1598); Berger de Xivrey, Lettres missives III, and the Anhalt correspondence at LASA Dessau (Z 44) not checked. Whether all 14 passages carry the interlinear decipherment is not stated; the verdict stays partly_read until the contributor confirms it (decision by Daniel Bourdeau, 3 Dec 2026). No transcription or key file is filed here.",
    "why": "Huguenot-German correspondence of 1592 (Anhalt was Henri IV's ally); Turenne letters of this year exist in other collections that could supply cribs.",
    "importance": 3,
    "solvability": 2,
-   "verify": "Open the 1 J finding aid at AD Ardennes (archives.cd08.fr) and confirm that the letter carries cipher; Anhalt letters at LHASA Dessau (Anhalt) may hold the other side.",
+   "verify": "Ask the contributor whether all 14 passages carry the interlinear decipherment (then verdict read), and whether his transcription and key, without the images, may be filed here; check Berger de Xivrey III and LASA Dessau Z 44.",
    "links": [
     {
      "href": "https://www.arcsi.fr/doc/Tant/420.pdf",
@@ -42158,7 +42158,8 @@
     "verdict": "partly_read",
     "closed": "AD Ardennes notice: 'Lettre partiellement chiffrée et déchiffrée' with Haumont's notes (Chrome pass 9 Nov 2026), so a decipherment is filed with it",
     "date": "2026-11-09"
-   }
+   },
+   "as_of": "2026-12-03"
   },
   {
    "id": 2420,
