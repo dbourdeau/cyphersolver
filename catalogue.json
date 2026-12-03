@@ -118964,7 +118964,7 @@
    "difficulty": 4,
    "folio_note": "One densely written page with repeated cipher groups and clear prose. Butzmann also reports some cipher earlier in the volume, which needs separate inspection.",
    "why": "Long cipher runs, recurrent symbol groups and clear text on the same leaf provide more evidence than an isolated name or short note.",
-   "status": "The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located.",
+   "status": "The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00096 (f. ~47v) carries a reciprocal period table (a-h, b-p, c-q, d-t, e-i, f-s, g-y, l-r, m-n, o-u), which he tested once against his frozen 59v reading: 0.096 against 0.367 for the best random table, so it is not the key of 59v and the volume has at least two systems; scans 00098-00100 carry much more of the 59v cipher (his post hoc, non-blind look: 49 groups, among them sal armoniacum, oleum vitrioli, lac virginis, sanguis draconis). No reading claimed; the entry stays open. PR #1027 (his target hab123blank) stays closed until he pushes its open points (decision by Daniel Bourdeau, 3 Dec 2026).",
    "verify": "Transcribe the cipher and clear words on scan 00120 as distinct layers. Compare repeated groups and the terms in the preceding recipe index.",
    "score_note": "Provisional scores based on the evidence cited for this specific passage.",
    "links": [
@@ -118979,6 +118979,18 @@
     {
      "label": "HAB holding catalogue",
      "href": "https://diglib.hab.de/?catalog=Butzmann&db=mss&id=123-blank&list=ms&mode=print"
+    },
+    {
+     "label": "HAB scan 00096 (f. ~47v): reciprocal period table, not the key of f. 59v (Brice Dudout's test)",
+     "href": "https://diglib.hab.de/mss/123-blank/00096.jpg"
+    },
+    {
+     "label": "HAB scans 00098-00100: more of the f. 59v cipher (Brice Dudout's report); 00098",
+     "href": "https://diglib.hab.de/mss/123-blank/00098.jpg"
+    },
+    {
+     "label": "HAB scan 00100",
+     "href": "https://diglib.hab.de/mss/123-blank/00100.jpg"
     }
    ],
    "vetting": {
@@ -119040,7 +119052,7 @@
    "difficulty": 4,
    "folio_note": "One run of cipher signs after the abbreviated title in the first line of the recto. The remaining lines are clear Latin and the reverse is blank.",
    "why": "The clear attribution links the person named in cipher with a pharmacist in Hall in the Inn Valley. A parallel copy could supply an independent check.",
-   "status": "The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading.",
+   "status": "The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00158 has a period table a-t; tested on the f. 32r name by form coverage, 4 of 16 = 0.25 against his bar of 0.80, so it is not the key of the name. The entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).",
    "verify": "Transcribe the sign run after the abbreviated title. Look for a parallel witness of Scalglion’s tract and check any proposed name against the geographic reference.",
    "score_note": "Provisional scores based on the evidence cited for this specific passage.",
    "links": [
@@ -119051,6 +119063,10 @@
     {
      "label": "HAB holding catalogue",
      "href": "https://diglib.hab.de/?catalog=Heinemann&db=mss&id=63-aug-8f&list=ms&mode=print"
+    },
+    {
+     "label": "HAB scan 00158: period table a-t, not the key of f. 32r (Brice Dudout's test)",
+     "href": "https://diglib.hab.de/mss/63-aug-8f/00158.jpg"
     }
    ],
    "vetting": {
@@ -122070,7 +122086,7 @@
    "shelfmark": "Wellcome Collection, MS.105, f. 101v, column 2; recipe continuations on f. 102r, column 1",
    "folio_note": "Several short groups embedded in the right-hand column of 101v. The recipe section continues in the first column of 102r.",
    "cls": "B",
-   "status": "The Wellcome catalogue identifies cipher in this section. Several groups of distinct signs are plainly visible on 101v. No passage-specific expansion located.",
+   "status": "The Wellcome catalogue identifies cipher in this section. Several groups of distinct signs are plainly visible on 101v. No passage-specific expansion located. 3 Dec 2026: the front flyleaf (scan 0004, looked at here) has, at the upper right after a clear line, two lines of about twenty invented signs. Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here beyond that look): they share six forms with 101v, are probably a sign inventory rather than a message, and 36 a-z orderings give nothing. Not a reading; the entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).",
    "why": "The forms recur among legible recipe instructions and beside the Aqua optima heading. The surrounding text provides grammatical context.",
    "verify": "Start at f. 101v, column 2. Compare the recurring signs with the scribe’s abbreviations before assigning values. The date applies to the host volume.",
    "links": [
@@ -122085,6 +122101,10 @@
     {
      "label": "Folio 102r",
      "href": "https://iiif.wellcomecollection.org/image/b32892378_0206.jp2/full/1450,/0/default.jpg"
+    },
+    {
+     "label": "Front flyleaf, scan 0004: about twenty invented signs, the 101v repertoire (probably an inventory, not a message)",
+     "href": "https://iiif.wellcomecollection.org/image/b32892378_0004.jp2/full/1450,/0/default.jpg"
     }
    ],
    "seen": "image",
