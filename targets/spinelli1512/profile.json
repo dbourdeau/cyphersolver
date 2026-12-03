@@ -194,6 +194,12 @@
    ],
    "what": "Further reading: one more blind helper agent (Claude Opus 5.5) read the glosses and the hole lines from the images (no key, no reading). The decode was re-divided where the 28 Nov reading had taken gloss words: lo, dare, li and lle are now read (every letter from the tested key, signs read alike). A 65 of 83, B 71 of 81 sure. No key value changed; the values read off the glosses after the test (Nplus, hbar, fbar, o = b, lamf) stay probable.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "result": "worked",
+   "what": "PR #1197 (Andrew Beling's further reading of 2 Dec 2026) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Recount of reading_words.tsv: A R 65, P 3, H 15 of 83; B R 71, P 3, H 7 of 81; 136 of 164 (0.829), as claimed; no hashed file in verification/ or plan/ touched. The four new words rest on signs the readers agree on, with the tested key's values. lamf = t added to the values proposed after the test; hxA (looped hx = s) and eps (= h, in the tested key) recorded as forms of known signs; 'confortata' corrected to confortato in Remaining gaps. New reading reviews recorded for both letters (grade B each, maintainer review) after reading the decryptions as sentences."
   }
  ],
  "outcome": {
@@ -236,9 +242,11 @@
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "Letter A supports the council of ten and dealings with the French. Holes interrupt the troop and money clauses. Retain the disputed sign as uncertain in the revised count. Reviewed repository texts only; no manuscript image check."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-03",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in reading_A.md against decryption_reader1.txt, decryption_reader2.txt and translation.md (the further reading of 2 Dec 2026, PR #1197): A1 and A2.01-03 run as sentences ('per levare li lo timore ... che no tornasero alle pratiche con francisi'; the Council of Ten held yesterday with the Giunta); A2.04-05 and A2.06-A3.01 give clauses ('dare animo a ...', 'li dece [...] fanti spagnioli, soplendo de fanti italiani', 'li quaranta milia ducati', 'So certo che ... llo fara') with holes where the open codes (papa, the Signoria) and the o-for-b words stand. B: coherent but raw unspaced decode, divided and normalised in the reading, with holes in the troop, money and Pope clauses. Images not seen by the reviewer. The PR's own checks by Andrew Beling's agents are an author note. Earlier review (of the reading before this change): grade B, OpenAI Codex (AI text review), 2026-11-28: Letter A supports the council of ten and dealings with the French. Holes interrupt the troop and money clauses. Retain the disputed sign as uncertain in the revised count. Reviewed repository texts only; no manuscript image check."
     }
    },
    {
@@ -256,9 +264,11 @@
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "Letter B supports the journey to Naples, Prospero’s men-at-arms and losses among the principals. Gaps remain around the Milan passage. The shared key does not supply the missing connective words. Reviewed repository texts only; no manuscript image check."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-03",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in reading_B.md against decryption_reader1.txt, decryption_reader2.txt and translation.md (the further reading of 2 Dec 2026, PR #1197): B1 runs as sentences (he must go to Naples to hold him and bring him back to the field; lord Prospero coming with three hundred men at arms), with 'che e' probable; B2 gives clauses (the royal train fallen into the hands of peasants; many of our principal men dead); B3 holds its frame ('Quando pigliasero ... del [...] de Milano, per non lle [...] alla Maesta Cesarea, se acordaria con Re de Francia') but is broken over the Milan clause. B: coherent but raw unspaced decode, divided and normalised in the reading, holes in B3. Images not seen by the reviewer. The PR's own checks by Andrew Beling's agents are an author note. Earlier review (of the reading before this change): grade B, OpenAI Codex (AI text review), 2026-11-28: Letter B supports the journey to Naples, Prospero’s men-at-arms and losses among the principals. Gaps remain around the Milan passage. The shared key does not supply the missing connective words. Reviewed repository texts only; no manuscript image check."
     }
    }
   ],

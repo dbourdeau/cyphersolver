@@ -124,15 +124,43 @@ key changed and no new test was run.
 - **Checks.** `docs/_validate.py` could not be rerun on 2 Dec 2026 (Project Gutenberg answered 503); `validation.tsv` and
   every value of the tested key are unchanged.
 
+## Integration of PR #1197 (3 Dec 2026)
+
+Linear copy of Andrew Beling's commit (authorship kept), then this fixup by an AI agent (Claude) for Daniel Bourdeau;
+decisions by Daniel Bourdeau, 3 Dec 2026.
+
+- **Recount** of `reading_words.tsv`: letter A R 65, P 3, H 15 of 83; letter B R 71, P 3, H 7 of 81; together 136 of 164
+  (0.829), as the PR says. No file in `verification/` or `plan/` (hashed) is touched, nor the key, the transcriptions
+  or the decryption files.
+- **New words** (A1.02 "lo", A2.04-05 "dare", A2.09 "li", B3.03-04 "lle"): each comes with its signs and the tested
+  key's values in the tsv notes, and the readers agree on those signs; the disputed words (timore, se, che, e) are kept
+  probable.
+- **Values**: lamf = t added to "Values proposed after the test"; hxA and eps explained there as forms of known signs.
+  "confortata" in Remaining gaps corrected to confortato.
+- **Reading reviews** (maintainer review, recorded in the profile): both readings read as sentences against both
+  decryption files and the translation. Letter A: A1 and A2.01-03 run as sentences ("per levare li lo timore ... che
+  no tornasero alle pratiche con francisi"; the Council of Ten held yesterday with the Giunta); A2.04-05 and
+  A2.06-A3.01 give clauses ("dare animo a ...", "li dece [...] fanti spagnioli, soplendo de fanti italiani", "li quaranta
+  milia ducati") with holes where the open codes (papa, the Signoria) stand. Letter B: B1 runs as sentences (Naples,
+  Prospero with three hundred men at arms), B2 in clauses (the royal train in the hands of peasants, many of our
+  principal men dead), B3 is broken over the Milan clause. Grade B for each. The PR's own checks were made by Andrew
+  Beling's agents and stay an author note.
+
 ## Remaining gaps
 
 - blocker: no-key-material; Sign o gives c in letter B (con, campo) and in most of letter A (fici, cose, como, che), but b is wanted in letter A at dubito, dubitando, delibera, where the glosses of the time write those words (read again blind on 2 Dec 2026). 3 holes.
-- blocker: open-codes; Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortata), Nplus (papa, under the gloss papa at all three places), q in B1.01; lamf (t in tutto) is a shape of its own. Values read off the glosses after the test, probable until tested on a new text.
+- blocker: open-codes; Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortato; the decode gives confo_tata), Nplus (papa, under the gloss papa at all three places), q in B1.01; lamf (t in tutto) is a shape of its own. Values read off the glosses after the test, probable until tested on a new text.
 - blocker: illegible; A2.04 one sign g (d) in "la [d] dare"; A2.07 milia (sign under an ink blot); A2.09 "se pagheno" (sign 3 gives f for e); A2.10 "la S." (one sign p); B3.02-04 contrario, "al ...", stato, restituire: decode garbled over a few signs.
 
 ## Values proposed after the test (not covered by it)
 
 hbar = s, fbar = r, Nplus = (lo) papa, o = b in letter A. They need a new passage for a test (#1014, point 6).
+
+Added at the integration of PR #1197 (3 Dec 2026, decision by Daniel Bourdeau): lamf = t (B2.01, "tutto", read off the
+gloss after the test; listed under "Further reading, 2 Dec 2026" but missing here). The two signs behind the probable
+words "se" (A2.09) and "che" (B1.04) are not new values: eps = h is in the tested key (`key.tsv`), and the dispute is
+only over which sign the readers see; hxA is read as a looped form of hx, which the tested key gives as s, seen once
+and disputed. Both words stay probable, so no count changes.
 
 ## Transcription doubts
 
