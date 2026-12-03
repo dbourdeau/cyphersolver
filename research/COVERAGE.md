@@ -222,6 +222,10 @@ reaches some hosts the earlier one did not and the reverse; each README has its 
   All but 261380 are deciphered between the lines (no rows), keys rebuilt in `dudout_tkua_copenhagen_2026-12/` and
   `dudout_tkua_haye_2026-12/`. Not opened in these two folders: 262112 (first film; sampled in `tkua_paging_4`), 262115, 262117 (noted "deciphered between the
   lines" in `tkua_paging_4`), 262120, 262123.
+  Then, by Brice Dudout's report of 2 Dec 2026 (PR #1163 comments; not checked here; `dudout_tkua_copenhagen_2026-12/ADDENDUM_2026-12-03.md`):
+  262128 (Stöcken, The Hague 1709, 574 images) viewed, every cipher passage glossed; 260790 (Ahlefeldt, Berlin 1705-06) viewed, all 14
+  cipher half-pages glossed; both deciphered at the time (no rows), and his key tests on them failed. 261381 image 524 (German
+  postscript, 4 Apr 1656) transcribed blind, not keyed (gloss-alphabet test failed); the rest of 261381 not reported.
 - **Dutch round 2** (`dutch_2`): archieven.nl site search, about 80 terms; 8 leads, the Culemborg 1257 and Ewsum 595 leaf lists.
 - **Paused 11 Nov, unfinished, rows not merged:** `mnl_2` (MNL databases round 2; 5 draft rows in its `candidates.json`),
   `bellievre_2` (fr. 15894, 15897, 15898, 15890: fetch scripts only), `alvin_waller` (paging Waller letters on Alvin by image: scripts
