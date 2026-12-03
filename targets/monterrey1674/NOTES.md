@@ -1,6 +1,6 @@
 # monterrey1674: the Count of Monterrey to the Duke of Villahermosa, Brussels 1674 (BNE Mss/2408, lead 2253)
 
-Status: read in part. The key was recovered from the period decipherments in the same volume ("key recovered based on adjacent plaintext") and passed two frozen held-out tests on letters it was not built from. Eight further letters with no clear text were read with it in draft: 848 of 1,288 words read strictly (0.658), counting every emended, supplied or disputed word and every unread stretch as a hole.
+Status: in progress. The write-up is held (decision by Daniel Bourdeau, 3 Dec 2026, at the integration of PR #1199) until the translated letters of 2 Apr and 1, 6 and 7 Sep are aligned and the bare letters re-decoded, or those gaps are given outside blockers; see "Maintainer review". Read in part as it stands: the key was recovered from the period decipherments in the same volume ("key recovered based on adjacent plaintext") and passed two frozen held-out tests on letters it was not built from. Eight further letters with no clear text were read with it in draft: 848 of 1,288 words read strictly (0.658), counting every emended, supplied or disputed word and every unread stretch as a hole.
 
 AI agents did all of this work on 2 Dec 2026, from about 17:54 to about 22:10 Eastern time (about 03:10 UTC on 3 Dec). Times of the stamps and tests are given in UTC, so some fall on 3 Dec. No person has checked any of it: not the transcriptions, the key, the tests, the readings or the translations.
 - A lead agent (Claude Opus 5.5) built the keys, wrote the protocols, settled the reader differences on the images, ran the tests, and wrote this folder.
@@ -44,7 +44,7 @@ The images relied on are pages 194-199, 253-254, 257-258, 275-278 (training and 
 
 ## Method
 
-1. **Upstream check.** Lead 2253 was found by Brice Dudout (4 Nov 2026; issue #254) and vetted upstream on 6 Nov (`research/vetting_2026-11/leads_2253_2254.md`, verdict open). On 2 Dec (17:54 EST) and again before packaging (about 21:40 EST): no target folder, claim or pull request on lead 2253, Mss/2408, Monterrey 1674 or Villahermosa; nothing on it in issue #542.
+1. **Upstream check.** Lead 2253 was found by Brice Dudout (4 Nov 2026; issue #254) and vetted upstream on 6 Nov (`research/vetting_2026-11/leads_2253_2254.md`, verdict open). [Corrected at the integration, 3 Dec 2026: "open" was the provisional verdict of that file. On main the lead's vetting verdict is `partly_read`, closed with the note that by the one-key rule the rest should go back as four leads, one per system; the three systems other than this one are re-issued as leads 3980-3982.] On 2 Dec (17:54 EST) and again before packaging (about 21:40 EST): no target folder, claim or pull request on lead 2253, Mss/2408, Monterrey 1674 or Villahermosa; nothing on it in issue #542.
 2. **Transcription.** Cipher groups transcribed by blind AI readers under one set of conventions and a sign chart of shapes only (`verification/SIGN_CHART.md`). 30 Mar: two readers on each of the two cipher copies, settled position by position (`verification/consensus2.py` -> `transcription/0330_cipher_settled.tsv`). The Duke's decipherment: two readers, settled by the lead agent; letters hidden in the gutter are supplied in braces (`transcription/0330_decipherment_cipherparts.txt`).
 3. **Key v1** (153 codes, 13 nulls; `verification/key_v1.tsv`): monotone EM alignment of the settled 30 Mar cipher to the decipherment (`scripts/em_align.py`, about 15 hand anchors); each code's value is its majority segment.
 4. **Held-out test H1** (2 Dec): key v1 frozen and stamped by FreeTSA (RFC 3161) at 23:47:30 UTC before any held-out text was read; scored once with upstream `tools/holdout/measure.py` on the 8 Apr letter.
@@ -98,6 +98,9 @@ Spring and summer 1674: troop moves between Ypres, Nieuwpoort, Dixmude, Bruges, 
 - 16 Sep, f. 176r: the faded copy - blocker: illegible; 29 of its groups are doubtful; the fresh copy f. 177r carries the text
 - the rest of the fragment on image 343 R, which runs on to image 344 - blocker: not-attempted; image 344 was not fetched
 - the period decipherment of 23 Sep (made "on the 25th", note on f. 261v) and the translation of f. 174 that the Inventario mentions - blocker: not-attempted; not on the pages held (images 268-274 and others were not fetched)
+- the translated letters of 2 Apr (ff. 303 and 333) and 1, 6 and 7 Sep (ff. 283-297) - blocker: not-attempted; their images are held (pages 287-310, 337-340) but they have not been aligned with their cipher, so they have not extended key v2 (recorded separately at the integration of PR #1199, 3 Dec 2026)
+- the eight bare letters re-decoded with a key that includes the 27 Sep letter and the aligned translated letters - blocker: not-attempted (Escalation "retry"; recorded at the integration of PR #1199)
+- printed editions beyond the upstream vetting of 6 Nov and the Inventario - blocker: not-attempted (Escalation "print"; recorded at the integration of PR #1199)
 
 ## Escalation
 
@@ -107,6 +110,34 @@ Spring and summer 1674: troop moves between Ypres, Nieuwpoort, Dixmude, Bruges, 
 - [ ] print: no edition searched beyond the upstream vetting of 6 Nov and the Inventario
 - [x] key-rebuild: EM alignment on two letters (key v2), tested on a third; the 27 Sep letter and the translated letters of 2 Apr and 1, 6, 7 Sep not yet added
 - [ ] retry: the bare letters have not been re-decoded with a key that includes 27 Sep
+
+## Maintainer review (3 Dec 2026, PR #1199)
+Integrated from PR #1199 (Andrew Beling) with these fixups, each a decision by Daniel Bourdeau, 3 Dec 2026, applied by
+Claude (AI agent) for Daniel Bourdeau:
+
+- **Reading reviews**, by Claude (AI agent) for Daniel Bourdeau: **A** for the three letters with a period clear (30 Mar
+  from the Duke's decipherment, 8 Apr and 27 Sep from the clear copies of the time), whose text is that of the period;
+  **B** for the eight bare letters read with key v2: coherent sentences in context (for example 29 Jun continues the
+  clear sentence on Marignian's regiment, "marche azia la Villa de «Diesmude»"), every departure marked in place, but
+  heavy with supplied values and settled disputes (strict read shares 0.51-0.73). The readings were read as sentences
+  against their translations; the transcriptions were not compared with the images here.
+- **Held-out tests.** H1 0.775 against a best control of 0.250 and H2 0.791 against 0.227, each against a bar of 0.70
+  fixed in its protocol beforehand. Neither freeze was posted to the freeze registry (issue #1023), so under
+  CONTRIBUTING both freezes count as notices; the FreeTSA (RFC 3161) stamps show the time independently.
+- **Headers.** `key.tsv` and five reading files (04xx, 0509, 0629, 0916_f174, 0916_f176) called key v2 "untested"; they
+  were written before H2 and now say that key v2 passed H2. The frozen copies (`verification/key_v2.tsv` and the
+  manifests) are unchanged.
+- **Method step 1** corrected: lead 2253's verdict is `partly_read` (see the bracketed note there).
+- **Credit.** The `new cipher` credit for lead 2253 now names issue #254, where the lead was reported, beside issue
+  #969, the rule for finders' credits.
+- **Write-up held**: Status is in progress. The gaps on the translated letters, the re-decode, image 344, the 23 Sep
+  decipherment images and print have no outside blocker, so under the stopping rule "read in part" is not yet a
+  stopping point; they are listed under Remaining gaps as not-attempted, and Andrew Beling is asked on the pull request
+  whether he plans to align the translated letters and re-decode.
+- **Lead 2253** stays closed (`partly_read`), its note amended through `docs/_check_catalogue.py --close`; the other
+  three systems are re-issued as leads through `research/issue_leads_2026-12-03_lead2253_split/candidates.json` and
+  `merge.py`: 3980 Constable of Castile (Madrid 1673-75), 3981 Monterrey (Madrid/Aranjuez 1675), 3982 Borja (Madrid
+  1673/1679).
 
 ## Transcription doubts
 

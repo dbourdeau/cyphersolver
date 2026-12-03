@@ -519,6 +519,15 @@
    "kind": "verification",
    "what": "Cold check by an independent AI agent of ours (Claude Opus 5.5, did none of the work), from the commit alone: all checks pass, counts, scores and stamp order recompute, five places checked on the images match; four faults (April strict words 112 -> 90, H2 settling counts, missing .gitattributes, unrecorded check) and two folio slips corrected.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1199 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent. Reading reviews recorded: A for the three letters with a period clear (30 Mar, 8 Apr, 27 Sep), B for the eight bare letters read with key v2 (coherent, every departure marked, heavy with supplied values). Held-out tests H1 (0.775 vs 0.250) and H2 (0.791 vs 0.227) accepted against the 0.70 bar fixed in their protocols; the freezes were not posted to issue #1023, so they count as notices, the FreeTSA stamps showing the time. key.tsv and five reading headers updated to say key v2 passed H2 (frozen copies unchanged); NOTES method step 1 corrected to lead 2253's verdict partly_read; the dudout credit note names issue #254. Write-up held (Status: in progress): the translated letters, the re-decode and print recorded as not-attempted gaps. Lead 2253's other three systems re-issued as leads 3980-3982 via research/issue_leads_2026-12-03_lead2253_split and merge.py; lead 2253's note amended through _check_catalogue.py --close. Class unchanged (read in part).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -597,7 +606,7 @@
    {
     "who": "dudout",
     "role": "new cipher",
-    "note": "lead 2253 (BNE Mss/2408-2409, letters to Villahermosa), found 4 Nov 2026; the folder's documents are in that lead (issue #969)",
+    "note": "lead 2253 (BNE Mss/2408-2409, letters to Villahermosa), found 4 Nov 2026 and reported in issue #254; the folder's documents are in that lead (finder's credit under the rule of issue #969)",
     "date": "2026-11-04",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/254"
    }
@@ -627,6 +636,21 @@
     "item": "period decipherment of 23 Sep (note on f. 261v) and the translation of f. 174 named in the Inventario",
     "blocker": "not-attempted",
     "detail": "not on the pages held; images 268-274 and others not fetched"
+   },
+   {
+    "item": "translated letters of 2 Apr (ff. 303, 333) and 1, 6, 7 Sep (ff. 283-297)",
+    "blocker": "not-attempted",
+    "detail": "images held (pages 287-310, 337-340), not aligned with their cipher, so key v2 is not extended from them"
+   },
+   {
+    "item": "the eight bare letters re-decoded with a key including the 27 Sep letter and the aligned translated letters",
+    "blocker": "not-attempted",
+    "detail": "Escalation retry, unticked"
+   },
+   {
+    "item": "printed editions beyond the upstream vetting of 6 Nov and the Inventario",
+    "blocker": "not-attempted",
+    "detail": "Escalation print, unticked"
    }
   ],
   "texts": [
@@ -640,7 +664,14 @@
     "state": "read",
     "read_share": 1.0,
     "summary": "Monterrey agrees to move the whole regiment of Bornonvila and four companies of the tercio of Havré from Nieuwpoort to Ypres. He orders Dutch regiments, as they arrive, into Nieuwpoort, Dixmude and Bruges, with good quarters and forage. In the second part he tells Villahermosa to reassure Bruges that its troops are provisional, and to make the garrison change only when the Dutch arrive. The march to Ypres is to be secret and sudden, handed to the Marquis of Conflans and Don Miguel Juan, and met by the Baron of Rocca with the Ypres cavalry. He cannot replace the Aldao companies at Ghent, nor spare other troops for Bruges.",
-    "note": "The words rest on the clear of the time, not on our key."
+    "note": "The words rest on the clear of the time, not on our key.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read the Duke of Villahermosa's period decipherment of the enciphered parts (transcription/0330_decipherment_cipherparts.txt) as Spanish sentences against translation/0330.md: coherent throughout (the regiment of Bornonvila and the Havré companies to Ypres, the Dutch regiments to Nieuwpoort, Dixmude and Bruges, the secret march), the letters lost at the gutter supplied in braces; one phrase ('a poder a') unclear. The text is the period decipherment, not a reading made here."
+    }
    },
    {
     "doc": "0408",
@@ -652,7 +683,14 @@
     "state": "read",
     "read_share": 1.0,
     "summary": "Monterrey sees no enemy movement that calls for sending men to Ypres before the Dutch regiments arrive, which are already on their way. Don Francisco Marcos(?) is to be held at Ypres and then carry out his own march with the cavalry. A maestre de campo of Burgundians is to be escorted to Ypres and quartered. Munitions and match are to be stored in the King's magazines against receipts, and Villahermosa is to send a statement of the munitions there. The second stretch: Commissary Van Ophem is to send two hundred \"mu[..]rines?\", and their passage to Ghent is to be arranged with the Cavalier(?) Villanueba.",
-    "note": "The words rest on the clear of the time, not on our key."
+    "note": "The words rest on the clear of the time, not on our key.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read the period clear copy (verification/reference_source_v1.txt) as Spanish sentences against translation/0408.md: coherent throughout, gutter losses marked. The text is the clear copy of the time, not a reading made here."
+    }
    },
    {
     "doc": "0927",
@@ -668,7 +706,14 @@
     "read_share": 1.0,
     "summary": "Monterrey did not write the day before because he had gone to Dendermonde to confer with the Prince of Orange, who is going back to the army instead of going to Grave. He passes over what was said, given the Prince's piqued humour. He sends a copy of a letter of the Prince, so that Villahermosa and the Baron of Hoensbroeck, as eyewitnesses, can tell him in strict secrecy whether it fits the facts. He pities Villahermosa for having to deal with such men. He had withdrawn from them on everyone's advice, not because he thought it would cure the ills, but to show the world and these peoples that he had left nothing undone; the end of this sentence is broken at the gutter.",
     "note": "The words rest on the clear of the time, not on our key.",
-    "decryption": "decryption/0927_heldout.txt"
+    "decryption": "decryption/0927_heldout.txt",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read the period clear copy (verification/reference_source_v2.txt) as Spanish sentences against translation/0927.md: coherent throughout (Monterrey's visit to the Prince of Orange at Dendermonde, the copy of the Prince's letter sent for Villahermosa and Hoensbroeck to check in secret), gutter losses marked. The text is the clear copy of the time, not a reading made here."
+    }
    },
    {
     "doc": "0509",
@@ -686,7 +731,14 @@
     "summary": "The Prince of Condé has reached Tournai with a large force and is camping towards a \"bridge of stone\", threatening every side. So Monterrey has sent a Dutch regiment to Ghent and the cavalry to this town, and asks Villahermosa to come and command it. Villahermosa is to make the Viscount of Cibourg and the Marquis of Conflans, and all the governors of the province, keep good correspondence and help one another. Further blocks report Marshal Bellefonds moving to Maastricht, and news from Alveyda: Vaudémont commands at Besançon, Enghien has taken posts, and the King is expected at Dijon. They also say the trenches would not be opened before the 4th, so Monterrey hopes the Duke of Lorraine has time to enter the province.",
     "note": "read_share = strict words 153 / (153 strict + 79 with a departure + 9 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 241,
-    "holes": 88
+    "holes": 88,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/0509_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.635). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "0629",
@@ -704,7 +756,14 @@
     "summary": "The clear text says the enemy has marched to quarter at Cambron, and Monterrey has agreed with the Prince of Orange that Marignian's regiment at Ghent shall march towards a town. The cipher continues that the town is Dixmude, and that the regiment now there goes to Ypres. Marignian's regiment is to be replaced by the regiment at Dendermonde, where the Prince will put another of his army, and Villahermosa is to order a Count \"of Anape\" to receive and quarter it. The clear text then resumes about four more companies the Prince will send to Ghent.",
     "note": "read_share = strict words 30 / (30 strict + 14 with a departure + 1 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 45,
-    "holes": 15
+    "holes": 15,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/0629_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.667). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "0916_f174",
@@ -722,7 +781,14 @@
     "summary": "The treasurer general Desmotes has also gone to Ghent with orders to help with whatever may be offered and to send on news. Since someone has no cipher, Don Francisco Pardo and the cavalier(?) \"Bilneuf\" can make up that lack. Monterrey considers the convoys, artillery, pioneers and other preparations that depended on him to be already in the camp. He has only to watch whether the enemy heads for Artois, as the enclosed letters show; if the Prince of Condé draws near that side, Villahermosa is to press the Prince of Orange to make up his mind. Several lines have gaps at the gutter.",
     "note": "read_share = strict words 94 / (94 strict + 60 with a departure + 17 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 171,
-    "holes": 77
+    "holes": 77,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/0916_f174_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.55). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "0916_f176",
@@ -740,7 +806,14 @@
     "summary": "The detachment that is to cover \"our [...]s\" should be made up of our own troops, under a commander of ours. This is both for the best success, and so that they do not do the harm they would cause in the lands of [...], Germans and Dutch. The clear closing dates the letter at Brussels, 16 September 1674.",
     "note": "read_share = strict words 25 / (25 strict + 22 with a departure + 2 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 49,
-    "holes": 24
+    "holes": 24,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/0916_f176_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.51). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "04xx",
@@ -758,7 +831,14 @@
     "summary": "After clear news that the French King has marched into the County of Burgundy and that Besançon is said to be besieged, the cipher says Monterrey dispatched couriers four ways last night. They were to urge someone on (name unread) and to tell the Prince [...] of the favour of General of the Cavalry. Alveyda is named maestre de campo general and \"Bourgomane\" general de batalla, to encourage a vigorous defence. The imperial army will be on this side of the Rhine on 1 May under General Souches; Grana will come tomorrow to settle rations; the Prince of Orange will soon be at Mechelen, his troops arriving daily. A regiment has marched to Mons, and the last line breaks down.",
     "note": "read_share = strict words 90 / (90 strict + 31 with a departure + 12 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 133,
-    "holes": 43
+    "holes": 43,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/04xx_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.677). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "09xx_f247",
@@ -776,7 +856,14 @@
     "summary": "Monterrey has just received two letters from someone whose title is in an unread code, and forwards them. A newsletter shows the Prince of Condé at Tournai, and his quick movement makes Monterrey fear a design on a stronghold of Flanders, above all Ypres. He regrets that the Prince of Orange, as he offered to the Baron of Hoensbroeck, has not detached the thousands of men he spoke of for a flying camp there. Villahermosa is to press the Prince to keep his first resolution and to hurry the men assigned. A cavalier who is to bring the troops has been warned to be ready. The second letter concerns soldiers in that town; Villahermosa should get the Prince of Orange to say what he means to do with these men.",
     "note": "read_share = strict words 197 / (197 strict + 74 with a departure + 22 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 293,
-    "holes": 96
+    "holes": 96,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/09xx_f247_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.672). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "0923",
@@ -801,7 +888,14 @@
     "summary": "Monterrey answers Villahermosa's report of the extraordinary accidents. Unless the allies mean to besiege a place or seek out the enemy, the five infantry tercios must be taken from the army, as they are badly needed in Flanders and Brabant. If they are released, Montalto's and another stay at Ghent, Espinosa's goes to Brabant, and Aldao's and Havré's go to Bruges for Monterrey to distribute. If they must stay with the army, Villahermosa must manage everything, since Monterrey has not one man and Brabant is threatened; letters of credence will make the towns of Flanders and Artois obey Villahermosa's orders. In the postscript, after Villahermosa's latest letter, he notes how little is to be expected from \"those gentlemen\" and awaits further news.",
     "note": "read_share = strict words 232 / (232 strict + 66 with a departure + 19 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 317,
-    "holes": 85
+    "holes": 85,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/0923_copy2_reading.md and reading/0923_copy1_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.732). The transcriptions were not compared with the images here."
+    }
    },
    {
     "doc": "undated_343R",
@@ -816,7 +910,14 @@
     "summary": "The Marquis of Grana arrived last night, sent by the Emperor to settle the operations of this campaign. Monterrey has sent a courier to \"Salinas\" to ask the Prince of Orange to tell him the fixed day of his coming. The text runs on to a folio not held here.",
     "note": "read_share = strict words 27 / (27 strict + 11 with a departure + 1 unread stretches, each one word); departures (emended, supplied or disputed words) counted as holes.",
     "cipher_words": 39,
-    "holes": 12
+    "holes": 12,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading/undated_343R_reading.md as Spanish sentences against its translation: the sentences build in context, every departure (settled dispute, emended key value, supplied value) is marked in place and every unread stretch is marked [?: ...]; coherent but raw and heavy with supplied values (strict read share 0.692). The transcriptions were not compared with the images here."
+    }
    }
   ],
   "key_file": [

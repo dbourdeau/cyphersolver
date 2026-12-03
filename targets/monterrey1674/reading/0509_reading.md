@@ -1,6 +1,6 @@
 # 0509: Monterrey to Villahermosa, Brussels 9 May 1674 (folio 156r-157r, images 160R, 161L, 161R)
 
-Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0509.txt` (key v2 decode of blind readers bare_R1 and bare_R4); aligned codes in `reading/W1/0509_aligned.tsv` (made by `align.py`, same alignment as `scripts/decode_bare.py`). No image opened. This is a reading of a machine decode with an untested key (key v2); nothing here was checked against a period decipherment.
+Reader W1 (Claude, AI agent), 2 Dec 2026. Input: `reading/0509.txt` (key v2 decode of blind readers bare_R1 and bare_R4); aligned codes in `reading/W1/0509_aligned.tsv` (made by `align.py`, same alignment as `scripts/decode_bare.py`). No image opened. This is a reading of a machine decode with key v2, untested when this was written (it passed held-out test H2 on the 27 Sep letter, 3 Dec 2026 UTC; note added at the integration of PR #1199); nothing here was checked against a period decipherment.
 
 | groups | decoded strictly | nulls | not in key | disputed | illegible | strict words (mine) | words with a departure (mine) | unread stretches (mine) |
 |---|---|---|---|---|---|---|---|---|
