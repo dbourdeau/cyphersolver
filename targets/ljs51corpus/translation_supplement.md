@@ -47,11 +47,11 @@ was called to and refused (45v l.10-12; `identity_readings.md` section 6).
 One cipher on two leaves that are now far apart: 3v l.12-13 enciphers the first eight words of the two verses, and
 49r l.1-4 the last twelve (`keys_eye/3v.12+49r.1.json`, 2 Dec 2026).
 
-هتفن ضحى على بان بسلع سواجع كم سلين شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
+هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
 
-At forenoon the cooing doves called on the ban-trees of Sal' - how often have they consoled a grieving man, who [then]
-returns [to grief]? / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
-(confidence medium; the part on 49r begins at شج يرجع)
+At forenoon the cooing doves called on the ban-trees of Sal' - how many a grieving man have they consoled with their
+answering call! / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
+(confidence medium; the part on 49r begins at شج برجع; برجع as Brice Dudout read it, 2 Dec 2026)
 
 The compiler says it "would not come apart except after much toil, because of its difficulty" (49r l.4-5).
 

@@ -30,7 +30,7 @@ NO_TABLE = {"1r.2"}
 # companion ciphers written up on pages of their own (tools/build_ljs51_writeups.py EXISTING): page, and where the key
 # came from, for the table's opening sentence
 # signs re-sorted or added after the shapes were grouped across the book: no claim is made about other ciphers
-NOT_COMPARED = {"30v.7": {"S6", "S10", "S15", "S20", "S21"}, "3v.12+49r.1": {"H5", "T1", "D1", "H1", "A2", "S6b"}}
+NOT_COMPARED = {"30v.7": {"S6", "S10", "S15", "S20", "S21"}, "3v.12+49r.1": {"H5", "T1", "D1", "H1", "A2", "S6b", "S12"}}
 # signs of a cipher that have no box in the sign list: said under the key table
 UNBOXED = {"12v.11": " The cipher has 34 signs. Two (S1 at the end of line 12 and S13 on line 13) are not boxed in the list, so those two counts are one short.",
            "30v.7": " The cipher has 94 signs. Two on f. 4r, line 2 (S11 and S13), are not boxed in the list, so those two counts are one short."}

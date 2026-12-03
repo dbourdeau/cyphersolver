@@ -78,7 +78,7 @@ last 12 words of the two verses written on 49r l.6-7. The first eight words of t
 هتفن ضحى على بان بسلع سواجع كم سلين (28 letters, lengths 4 3 3 3 4 5 2 4), are the eight groups of 3v l.12-13, and
 with the 49r.1 values the signs agree: ن the ٨ (ends هتفن, بان, سلين), ي the loop with a tail (ends ضحى, على), ع the loop
 on a base (على, بسلع, سواجع), ل the ٤ shape, س the ط shape, ج the 6, ك the double triangle, م the crossed ع, ف the hook
-with a tall stem; the ب of بان and بسلع and the ي of سلين are one sign (the tooth letters are not told apart). Read
+with a tall stem; the ب of بان, بسلع and (49r) برجع and the ي of سلين are one sign. Read
 by eye on the master; the joint key is `keys_eye/3v.12+49r.1.json` (`write_join.py`): 70 signs, 20 groups, S3 the only
 sign with two letters. A second reader (a separate model session, shown both pages with no letters) matched every 3v
 sign to the 49r sign the key gives it and found no 49r counterpart for the same six shapes. The 3v introduction ("then he wrote, on the same theme, from his own verse") and the
@@ -98,13 +98,14 @@ So f. 49 followed f. 3.
 
 ## What is not settled
 
-- 30v.7: nothing in the text. The sign S15 (once, in ويدعي) may be a loose S10 or a second sign for د. On 4r l.1 the
-  ن is a double hook, not the 3 of f. 30v.
+- 30v.7: nothing in the text. The sign S15 (once, in ويدعي) is probably a loose S10 (Dudout's plates, twice). On 4r l.1 the
+  ن has an extra hook; Dudout's plate matched it with the 3 of f. 30v.
 - The re-read of the five ayn-like shapes was made after the candidate text was known; the blind grouping in step 5
   and the compiler's solution are the checks on it.
 - يري دخول جهنم: read as يرى "he deems"; "he would go to Hell for it" is an interpretation.
 - The leaf order: 30v→4r and 3v→49r are joins of text. Dudout studied the quires on the images (`dudout/codicology/`); the
-  volume has not been checked. By Penn's collation f. 3 opens its quire, so how it stood before f. 49 is not explained.
+  volume has not been checked. By Penn's collation f. 3 opens its present quire; for the text to run on it would have closed the quire before "the third".
+  The catchword of 30v is no support for 30v→4r (Dudout's plate matched it with the v-shape, not with S6).
 
 ## Why the earlier searches missed it
 

@@ -58,10 +58,11 @@ EXTERNAL = {
 # Extra rows of the At a glance box, per cipher: (row label, text)
 GLANCE = {
     "30v.7": [("What it says", "A short, bawdy piece of rhymed prose about an old shaykh from Najd."),
-              ("Still open", "One sign may be a second sign for د or just a loose form of it. No person has checked the reading."),
-              ("Credit", "Brice Dudout saw from the catchword that the cipher ran on to a lost or displaced leaf.")],
+              ("Still open", "One sign may be a second sign for د or just a loose form of it. No Arabist has checked the reading."),
+              ("Credit", "Brice Dudout saw that the cipher ran on to a lost or displaced leaf, and reviewed the page.")],
     "3v.12+49r.1": [("What it says", "Two verses about doves cooing in a tree."),
-                    ("Still open", "Six signs rest on the verse alone. How f. 3 came just before f. 49 is not explained. No person has checked the match.")],
+                    ("Still open", "Six signs rest on the verse alone. How f. 3 came just before f. 49 is not explained. No Arabist has checked the text."),
+                    ("Credit", "Brice Dudout rebuilt the key from a separate transcription and corrected one word.")],
     "12v.8": [("What it says", "The first verse of an epigram: she asks the poet to humble himself for her glory."),
               ("Still open", "One sign stands for two letters. The verse has not been checked against a printed edition."),
               ("Credit", "Brice Dudout reviewed the page and checked the disputed signs blind.")],
@@ -74,7 +75,8 @@ GLANCE = {
 }
 # people credited on one cipher's page (contributors.json ids, _credits.py roles)
 CREDITED = {
-    "30v.7": [{"who": "dudout", "role": "pointer"}],
+    "30v.7": [{"who": "dudout", "role": "verification"}],
+    "3v.12+49r.1": [{"who": "dudout", "role": "verification"}],
     "12v.8": [{"who": "dudout", "role": "verification"}],
     "12v.11": [{"who": "dudout", "role": "verification"}],
     "1r.2": [{"who": "dudout", "role": "verification"}],
@@ -410,7 +412,8 @@ def aligned_details(identifier, cipher):
     if identifier in ADJACENT.keys() | JOINED.keys():          # labels the reviewed list joined ("merges")
         relabels = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))
         rename.update({r["frm"]: r["to"] for r in relabels["merges"] if r.get("chain") == identifier})
-    merged = sorted(rename.items())
+    in_key = {a[2] for a in keys["alignment"]}        # a merge the key record already carries is not news
+    merged = sorted((a, b) for a, b in rename.items() if a in in_key)
     letters = {(row, pos): (rename.get(label, label), letter) for row, pos, label, letter, _ in keys["alignment"]}
     record = {}
     for line in cipher.splitlines():

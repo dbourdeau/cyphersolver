@@ -1047,3 +1047,12 @@ Brice Dudout's comment was checked against the master images the same day.
   one sign; a printed edition of the verses; Mrayati vol. 3; the mixed groups in shapes.html (he offers a list).
 - Not changed: the method label of 1r.2 (the red letters stand beside the signs, so "adjacent plaintext" is the nearest of
   Lasry's categories).
+
+## Dudout's review of 30v.7 and 3v.12+49r.1 (PR 1184, second comment, 2 Dec 2026)
+
+Dudout could not break either reading. Dudout's own transcription of 30v (27 Nov) and blind shape classes (29 Nov, hashed only locally)
+read our text with no conflict, and Dudout rebuilt the joint key from their own transcription. Checked against the master images:
+
+- Accepted: 49r l.6 برجع for يرجع; S15 = S12 in the joint key (23 shapes); the catchword of 30v is no evidence for the join.
+- Probable: 30v.7 S15 = S10 (label kept); the ن of 4r l.1 is the 3 shape.
+- Open: S6b = S6 (Dudout's plate) or not (the earlier model reader); how f. 3 closed a quire; no Arabist.
