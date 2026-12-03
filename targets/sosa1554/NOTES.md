@@ -6,7 +6,8 @@ review"); the changes made after it are listed there.
 
 Status: in progress (not written up). Letter 1 is **decoded, not read**: the key is rebuilt from the clear copy and
 validated on held-out paragraphs, but the mechanical text does not build clean sentences. Letter 2 is an attempt on its
-heading only; letters 3-5 are not started.
+heading only; letters 3-5 are not started here (Brice Dudout's frozen-key test on letters 2-5, 2 Dec 2026, failed; his report,
+section "Letters 2-5" below).
 
 ## Documents
 
@@ -113,6 +114,20 @@ not finished: see Escalation and Remaining gaps).
   copy, signs without a value, letter 2, letters 3-5, Lohmann Villena), and a page needs a cipher snip from the scans.
   Catalogue 2192 stays an open lead.
 
+## Letters 2-5: frozen-key test by Brice Dudout, 2 Dec 2026 [contributor's report, not checked here]
+
+Brice Dudout, in https://github.com/dbourdeau/cyphersolver/pull/468#issuecomment-7358725438 (2 Dec 2026, 21:03 UTC), tested
+WAINUT's `key_frozen.tsv` unchanged, with its dot rules, on letters 2-5 of catalogue 2192 (PARES 300401 images 6, 10, 13 and
+18; the first 7-9 lines of each; 1,354 tokens; four blind AI transcriptions; FreeTSA stamp 2 Dec 2026 15:09:07 GMT).
+Lexical share 0.118, against 0.092 for the best of 200 shuffled keys; his bar was 0.85 and a margin of 0.30, so the test
+**fails**. Seen after the measure (post hoc): letter 5 (image 18, an account) shows sense in about 40 of 81 words (Rodrigo de
+Avila, tesorero don Francisco, pesos, marcos, herederos de Baltasar, Juan Lopez). He puts the failure mostly on his readers'
+sign naming (the 2-shape as k or z; B / D / N) and on the vowel dots at the 864 px PARES maximum, and asks for no change.
+
+Not checked here: his frozen files (pre-registration, transcriptions, scorer, timestamp files) are on his side and were not
+pushed, so the stamp and the figures rest on his statement; the PARES images were not looked at. Recorded as his report
+(decision by Daniel Bourdeau, 3 Dec 2026); WAINUT's key and letter 1 do not change.
+
 ## Remaining gaps
 
 - Sign readings at 864 px, letter 1 - blocker: illegible; dots above and below are hard to see, and lines 1.01-1.28 and
@@ -127,9 +142,12 @@ not finished: see Escalation and Remaining gaps).
 - Shapes without a value (`2`, `b`, `d`, `e`, `p`; 49 tokens) and 7 unidentified tokens - blocker: not-attempted; rare
   in letter 1.
 - The "mil" of the sum in P4 - blocker: illegible; rests on a partly unread word.
-- Letter 2 (images 5-6) - blocker: not-attempted; everything after line 8 of image 5, all of image 6, a second pass, and
-  the second hand's sign values.
-- Letters 3-5 (images 9-11, 13-15, 17-26) - blocker: not-attempted; not transcribed.
+- Letter 2 (images 5-6) - blocker: illegible; everything after line 8 of image 5 and the second hand's sign values; Brice
+  Dudout's frozen-key test on the first lines of image 6 (2 Dec 2026, his report) failed at 0.118, which he puts on the
+  transcription conventions and the vowel dots at 864 px.
+- Letters 3-5 (images 9-11, 13-15, 17-26) - blocker: illegible; attempted only in Brice Dudout's frozen-key test on the first
+  7-9 lines of images 10, 13 and 18 (2 Dec 2026, his report): failed at 0.118 against 0.092 for shuffled keys; sign naming
+  and the vowel dots at the 864 px PARES maximum.
 - Prior art: Lohmann Villena, "Cifras y claves indianas" (1954) - blocker: not-attempted; may print this key or a
   related one.
 
@@ -141,6 +159,8 @@ not finished: see Escalation and Remaining gaps).
 - [ ] print: one web search only; Lohmann Villena (1954) not checked
 - [ ] key-rebuild: the five shapes without a value and the second hand's values not rebuilt
 - [ ] retry: doubtful signs not retried against the second cipher copy (Panama 29 images 8-9)
+- [ ] siblings (letters 2-5): Brice Dudout's frozen-key test of 2 Dec 2026 failed (0.118, his report); next a shape table shared
+  by all readers (the 2-shape, B / D / N, the dots), then fresh lines transcribed blind with it and the key tested again
 
 ## Prior art (checked 12 Nov 2026)
 
