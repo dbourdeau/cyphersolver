@@ -134,6 +134,24 @@ reading, not a measurement; `key.tsv`, `decryption.txt` and `reading_30oct1632.m
   19 agree (the three differences are the badly formed 7s). Same family of table; identity not shown.
 - Codes 17, 44, 66, 67, 83, 23, 61 are frequent in Grubbe and absent from Salvius.
 
+## Maintainer review (3 Dec 2026, PR #1187)
+Integrated from PR #1187 (Brice Dudout) as sent, with these records, each a decision by Daniel Bourdeau, 3 Dec 2026:
+
+- **Reading reviews**, by Claude (AI agent) for Daniel Bourdeau, after reading both readings as Swedish sentences
+  against their translations: the independent reading (`dudout/reading_30oct1632.md`) **B**, coherent but raw, every
+  unresolved word marked; the reading after the sheet (`dudout/reading_after_sheet.md`) **A**, coherent sentences with
+  two holes (9987, aa), every word taken from the sheet marked °. The authoring agent's own grades (B and B, Claude
+  Opus 5.5 for Brice Dudout, not independent) are kept as author notes in the review notes of `profile.json`.
+- **Lead 2569** amended through `docs/_check_catalogue.py --close` (it stays closed, verdict `read`): the print in
+  Arkiv II holds for the other letters of the run (nos. 847, 850, 854, 855), not for this letter of 30 Oct 1632
+  (images 259-261), which is unprinted; its decipherment is the archive's sheet on images 262-264, found by Brice
+  Dudout on 3 Dec 2026. Our sweep row of 13 Nov had seen the letters over the numbers on 262-263 without recognising
+  them as this letter's decipherment. The pencil "N:o 850" on image 256 (Wittenberg, 22 Oct) against the printed
+  no. 850 (Torgau, 28 Oct) is noted in the lead as unresolved. The sentence in the status paragraph above ("Catalogue
+  lead 2569 stays as it is") is the contributor's, written before this amendment.
+- **Status stays in progress** until the end of the letter on image 261 is read (key plus sheet, marked like
+  `reading_after_sheet.md`); then the folder is written up.
+
 ## Transcription doubts
 Line numbers are those of `dudout/transcription_260.txt` (L01-L38); "259 row n" counts 259's own cipher rows.
 - 85, 45 (259 glossed rows 1 and 2, where 260 has 75) - read: 75 (g); checked: image, decode, transcription of 260, blind sign plate (D1, D2: the 7 form chosen); the glosses then attest 75 = g twice.

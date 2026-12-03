@@ -189,6 +189,15 @@
    ],
    "what": "Our reading of 260 compared word by word with the later decipherment sheet (images 262-263, transcribed in two passes; groups aligned by script: 762 identical, 9 differences, which confirm the two blind-plate answers 25 and 57). Of the 141 words we read, 134 agree (spelling apart), 6 were our word-division or restoration slips (skul[l]e = skola, dagars = dagar sijn, förwaras i = förwara sijna, tilbaka = tilbakars, starck = starcka), 1 cannot be checked; the sheet reads 15 of our 17 unresolved words. Not a measurement. A corrected reading after the sheet is added as a separate file (dudout/reading_after_sheet.md), every word taken from the sheet marked; our independent reading is unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1187 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent, no conflict. Both readings read as sentences by the reviewer: the independent reading graded B (coherent, raw, holes marked), the reading after the archive's sheet graded A (coherent, two holes, words from the sheet marked); the authoring agent's grades (B, B) kept as author notes. Lead 2569 amended through docs/_check_catalogue.py --close: it stays closed (verdict read), but for the letter of 30 Oct 1632 (images 259-261) the reason is the archive's decipherment sheet on images 262-264, not Arkiv II, which does not print this letter; the pencil 'N:o 850' on image 256 against the printed no. 850 (Torgau, 28 Oct) noted as unresolved. Status stays in progress until the end of the letter on image 261 is read (key plus sheet, marked like reading_after_sheet.md).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -273,11 +282,10 @@
     "note": "Our reading of 260 (before the sheet was found): 158 cipher words, about 805 letters: 114 sure, 23 probable, 4 restored, 17 unresolved; 141/158 = 89.2 % by sense. With 1253 = E. M:t(s) (sheet, gloss on 254, Arkiv II no. 847) the three 1253 become read: 144/158 = 91.1 %. Compared with the archive's decipherment sheet (3 Dec 2026): 134 of our 141 read words confirmed, 6 wrong (word division or restoration), 1 not checkable. Left as it was; the corrected reading is the next entry.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
      "reader_kind": "model",
-     "independent": false,
-     "date": "2026-12-02",
-     "note": "decryption.txt read line by line as Swedish sentences: the five sentences construe (raw cipher spelling, no word division), normalised and translated in reading_30oct1632.md, holes marked in place; the two words read through the blind sign plate are counted probable. Recorded by the agent that wrote the folder; not independent. The maintainers may regrade."
+     "date": "2026-12-03",
+     "note": "Read dudout/decryption.txt and reading_30oct1632.md as Swedish sentences against the English translation: the five sentences construe (troops to assemble at Magdeburg, the Brunswick foot, 4,000 foot and 2,000 horse, the Elector's counsels, the expected 1,600 horse and 2,000 foot), raw cipher spelling, every unresolved word marked in place with its raw decode; coherent but raw, read in part (read_share 0.722, sure words only). Author note (the authoring agent's own review for PR #1187, kept 3 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Claude Opus 5.5 (for Brice Dudout), 2026-12-02: decryption.txt read line by line as Swedish sentences: the five sentences construe (raw cipher spelling, no word division), normalised and translated in reading_30oct1632.md, holes marked in place; the two words read through the blind sign plate are counted probable. Recorded by the agent that wrote the folder; not independent. The maintainers may regrade."
     }
    },
    {
@@ -292,12 +300,11 @@
     "summary": "The same letter, completed from the decipherment sheet: Grubbe reports that Your Majesty's troops that can be spared from the garrisons are to assemble at Magdeburg and that the general rendezvous there is about eight days off; he hopes to bring 4,000 foot and 2,000 horse. The Elector of Saxony's counsels aim at keeping his passes and leaving his land to plunder, his own retreat towards Moravia and the King's march towards Bohemia, to join at Königgrätz.",
     "read_share": 0.976,
     "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
      "reader_kind": "model",
-     "independent": false,
      "date": "2026-12-03",
-     "note": "Read as sentences after the later decipherment sheet (images 262-264), which is the prior solution (Riksarkivet). Not an independent reading: every word whose value, division or restoration comes from the sheet is marked ° (24 of 159). Left open: 9987 (not read on the sheet) and aa (the sheet has 'nach', the Salvius word code aa. = medh fits better; not settled). read_share = 1 - hole rate of research/reading_audit/v2_score.py (0.024). Recorded by the agent that wrote the folder; the maintainers may regrade."
+     "note": "Read reading_after_sheet.md as Swedish sentences against its translation: coherent sentences throughout (the rendezvous at Magdeburg about eight days off, the retreat towards Moravia and the King's march towards Bohemia to join at Königgrätz), with two holes (9987, aa); the 24 words taken from the archive's sheet are marked °, so the text is the sheet's reading checked against the key, not an independent one. Author note (the authoring agent's own review for PR #1187, kept 3 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Claude Opus 5.5 (for Brice Dudout), 2026-12-03: Read as sentences after the later decipherment sheet (images 262-264), which is the prior solution (Riksarkivet). Not an independent reading: every word whose value, division or restoration comes from the sheet is marked ° (24 of 159). Left open: 9987 (not read on the sheet) and aa (the sheet has 'nach', the Salvius word code aa. = medh fits better; not settled). read_share = 1 - hole rate of research/reading_audit/v2_score.py (0.024). Recorded by the agent that wrote the folder; the maintainers may regrade."
     },
     "note": "After the sheet, not ours: 157/159 words read by sense (98.7 %), 24 of them taken from the sheet. Our own count is the previous entry (141/158, 144/158 with 1253). Clear passages copied by the sheet are quoted but not rechecked on 259/260."
    }
