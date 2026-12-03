@@ -1,9 +1,9 @@
-"""Scoreboard for index.html, computed from the result tables in ../README.md.
+"""Scoreboard for index.html, computed from the results ledger, ../results.json (read through _results.py).
 
 Run  python _build_stats.py  from docs/ (then _build_site.py as usual). Idempotent: rewrites the block between
 <!-- stats:start --> and <!-- stats:end -->, inserting it after <main> the first time, and adds the jump link.
 
-Categories are the README's own sections, one per outcome method (docs/_methods.py, George Lasry's categories):
+Categories are the ledger's own sections, one per outcome method (docs/_methods.py, George Lasry's categories):
   ct, extpt, adjpt   the key recovered here: ciphertext-only, from external plaintext, from adjacent plaintext
   extkey, known      an existing key applied: one matched here from elsewhere, or one already identified
   deciph             an existing complete decipherment transcribed and checked
@@ -13,9 +13,9 @@ Every number on the page is derived here, nothing is typed in. The Extent column
 Overrides: rows whose target text matches OVERRIDE are moved (none at present).
 """
 import json, re, pathlib, html, datetime, hashlib
+from bisect import bisect_right
 
 HERE = pathlib.Path(__file__).parent
-README = HERE.parent / 'README.md'
 INDEX = HERE / 'index.html'
 YEAR_NOW = datetime.date.today().year
 
@@ -25,7 +25,7 @@ SECTIONS = [(M.KEY[m], M.SECTION[m]) for m in M.METHODS] + [('active', '### In p
 # Rows whose date carries no year but can be bracketed: placed at the latest possible year. Egmond: to the grand maître (Montmorency, from 1526); Charles died June 1538.
 YEAR_BRACKET = {'Charles of Egmond': 1537}
 OFF_TIMELINE = ('Kaliningrad bottle post',)  # counted in the ledger, not drawn on the timeline (BC/BCE rows are left off by parse_year)
-OVERRIDE = {}  # README row text -> category, for rows filed in a table that does not match their outcome
+OVERRIDE = {}  # ledger row text -> category, for rows filed in a table that does not match their outcome
 LABEL = {M.KEY[m]: M.LABEL[m] for m in M.METHODS}
 LABEL.update(na='not a cipher or not reachable', active='in progress')
 COLOR = {  # CSS variables from style.css
@@ -74,36 +74,24 @@ def strip_md(s):
     return html.unescape(s).strip()
 
 def load():
-    text = README.read_text(encoding='utf-8')
+    import _results as R
     items = []
     for cat, head in SECTIONS:
-        i = text.find(head)
-        if i < 0:
-            continue
-        j = text.find('\n### ', i + 1); j = len(text) if j < 0 else j
-        k = text.find('\n## ', i + 1)
-        if 0 <= k < j: j = k
-        cols = []
-        for line in text[i:j].splitlines():
-            if line.startswith('| Target'):
-                cols = [c.strip() for c in line.strip().strip('|').split('|')]
+        for r in R.rows():
+            if r['key'] != cat:
                 continue
-            if not line.startswith('| ') or line.startswith('|---'):
-                continue
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            if len(cells) < 2:
-                continue
+            cols, cells = r['columns'], r['cells']
             name, date = strip_md(cells[0]), cells[1]
             c = cat
             for key, dest in OVERRIDE.items():
                 if key in name:
                     c = dest
-            m = re.search(r'write-up\]\((?:https://dbourdeau\.github\.io/cyphersolver/)?([\w.-]+\.html)\)', cells[-1])
+            m = re.search(r'write-up\]\((?:https://(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/)?([\w.-]+\.html)\)', cells[-1])   # either address of the site
             note = strip_md(cells[-2]) if len(cells) >= 4 else ''
             head2 = cols[-2] if len(cols) >= 4 else ''
             when = strip_md(cells[2]) if len(cells) >= 5 else ''
             ext = strip_md(cells[cols.index('Extent')]) if 'Extent' in cols and len(cells) == len(cols) else ''
-            folders = re.findall(r'targets/([\w.-]+)/', cells[-1])
+            folders = r['folders']
             items.append(dict(ext=ext, name=name, folders=folders, outside=outside(folders), date=date.strip(), year=parse_year(date) or next((y for k, y in YEAR_BRACKET.items() if name.startswith(k)), None), cat=c, note=note,
                               notehead=head2, when=when, whenhead=cols[2] if len(cols) >= 5 else '',
                               href=m.group(1) if m else ''))
@@ -111,6 +99,15 @@ def load():
 
 def timeline_svg(items):
     dated = [it for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
+    companions = {'ljs51-tree-script.html': '63v.trees', 'ljs51f48r.html': '48r.8',
+                  'qaysarani1350.html': '106v.6'}
+    def folio_order(item):
+        folio = companions.get(item['href'], item['href'].removeprefix('ljs51-cipher-'))
+        number, side, entry = re.match(r'(\d+)([rv])[.-](\d+|trees)', folio).groups()
+        return int(number), side, int(entry) if entry.isdigit() else float('inf')
+    corpus = sorted((it for it in dated if it['href'].startswith('ljs51-cipher-')
+                     or it['href'] in companions), key=folio_order)
+    regular = [it for it in dated if it not in corpus]
     x0, x1 = min(1480, min(it['year'] for it in dated) // 50 * 50 - 10), 2000
     c0 = (x0 // 100 + 1) * 100          # first century line on the axis
     W, top, r = 800, 34, 4.6      # 800 units across the text column: the dots draw larger and the mounds stand taller than at 1000
@@ -120,12 +117,22 @@ def timeline_svg(items):
     edges = list(range(x0 // 50 * 50, x1 + 1, 50))
     # a floor of 8 per half-century keeps the sparse early centuries wide enough to show their few dots apart from the
     # edge (the c. 1350 qaysarani1350 dot was pressed against the left end with the 13th-c. swords, 16 Nov 2026)
-    wts = [max(8, 1 + sum(1 for it in dated if a <= it['year'] < a + 50) ** .85) for a in edges[:-1]]
+    wts = [max(8, 1 + sum(1 for it in regular if a <= it['year'] < a + 50) ** .85) for a in edges[:-1]]
+    if corpus:
+        # The range belongs to the collection. Horizontal offsets within it
+        # show folio order and do not assign dates to individual ciphers.
+        cuts = sorted(set(edges + [1330, 1361]))
+        densities = [(wts[bisect_right(edges,a)-1] / 50) * (b-a)
+                     for a,b in zip(cuts, cuts[1:])]
+        ordinary = sum(w for a,w in zip(cuts,densities) if not 1330 <= a < 1361)
+        wts = [(b-a)*192/31 if 1330 <= a < 1361 else w*(W-60-192)/ordinary
+               for a,b,w in zip(cuts,cuts[1:],densities)]
+        edges = cuts
     acc = [0.0]
     for w in wts: acc.append(acc[-1] + w)
     def X(y):
-        y = min(max(y, edges[0]), edges[-1]); k = min(int((y - edges[0]) // 50), len(wts) - 1)
-        f = (acc[k] + (y - edges[k]) / 50 * wts[k]) / acc[-1]
+        y = min(max(y, edges[0]), edges[-1]); k = min(bisect_right(edges,y)-1, len(wts)-1)
+        f = (acc[k] + (y - edges[k]) / (edges[k+1]-edges[k]) * wts[k]) / acc[-1]
         return 30 + f * (W - 60)
     # beeswarm: each dot drops to the lowest height where it clears every dot already placed (2-D distance), so
     # neighbouring stacks interlock instead of each 11-px window building its own column
@@ -137,16 +144,42 @@ def timeline_svg(items):
         for cand in sorted({0.0} | {h0 + ((gap ** 2 - (px - x) ** 2) ** .5) for px, h0 in near}):
             if all((px - x) ** 2 + (h0 - cand) ** 2 >= gap ** 2 - 1e-6 for px, h0 in near):
                 return cand
-    for it in sorted(dated, key=lambda d: d['year']):
+    band_left, band_right = X(1330), X(1361)
+    for it in sorted(regular, key=lambda d: d['year']):
         x0_ = X(it['year'])
         best = min(((lowest(x0_ + d) + 1.5 * abs(d), x0_ + d) for d in (k * gap / 4 for k in range(-12, 13))
-                    if 30 <= x0_ + d <= W - 30))
+                    if 30 <= x0_ + d <= W - 30
+                    and (not corpus or not band_left-r < x0_+d < band_right+r)),
+                   default=None)
+        if best is None:
+            x = band_left-r if it['year'] < 1345 else band_right+r
+            placed.append((it, x, lowest(x)))
+            continue
         x = best[1]; h = lowest(x)
         placed.append((it, x, h))
+    swarm_height = 0
+    if corpus:
+        # An uneven mound, not a lattice (29 Nov 2026): column heights follow a lumpy bump, and each dot gets a small
+        # offset from a hash of its page, so the layout is the same on every build. Folio order still runs left to right.
+        import math, zlib
+        columns, pitch, n_all = 24, 7.5, len(corpus)
+        jit = lambda it, salt: (zlib.crc32((it['href'] + salt).encode()) % 1000) / 1000 - .5     # -0.5 .. 0.5, fixed per page
+        bump = [math.sin(math.pi * (c + .5) / columns) ** 1.4 * (1 + .7 * jit({'href': 'col%d' % c}, 'h')) for c in range(columns)]
+        counts = [max(1, round(n_all * b / sum(bump))) for b in bump]
+        counts[bump.index(max(bump))] += n_all - sum(counts)          # rounding goes to the tallest column
+        n = 0
+        for col, k in enumerate(counts):
+            for row in range(k):
+                it = corpus[n]; n += 1
+                x = band_left + 7 + pitch * (col + .5) + 2.6 * jit(it, 'x') + (pitch * .25 if row % 2 else -pitch * .25)
+                x = min(max(x, band_left + 4), band_right - 4)
+                h = row * pitch * .8 + 1.6 * jit(it, 'y') + 1.2
+                placed.append((it, x, max(h, 0)))
+        swarm_height = max(h for it_, x_, h in placed[-n_all:])
     hmax = max(h for _, _, h in placed)
     base = top + hmax + 2 * r + 12
     H = round(base + 30)
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" class="tl" viewBox="0 0 {W} {H}" role="img" aria-label="Every target placed by date and coloured by outcome" preserveAspectRatio="xMidYMid meet">']
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" class="tl" viewBox="0 0 {W} {H}" role="group" aria-label="Timeline of linked ciphers, coloured by outcome" preserveAspectRatio="xMidYMid meet">']
     out.append('<defs><filter id="tlglow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.2"/></filter>'
                '<linearGradient id="tlfade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity="0"/>'
                '<stop offset="1" stop-color="currentColor" stop-opacity=".07"/></linearGradient></defs>')
@@ -154,12 +187,17 @@ def timeline_svg(items):
         a, b = max(30, X(c)), X(c + 100)
         if k % 2 == 0:
             out.append(f'<rect class="band" x="{a:.1f}" y="{top-18}" width="{b-a:.1f}" height="{base-top+18}" fill="url(#tlfade)"/>')
-        if b - a >= 56:                                    # compressed centuries are too narrow for a label
+        if b - a >= 56 and not (corpus and c == 1300):       # the manuscript range has its own label
             out.append(f'<text class="era" x="{(a+b)/2:.1f}" y="{top-6}" text-anchor="middle">{c//100+1}th c.</text>')
     for c in range(c0 - 50, 2001, 50):
         x = X(c)
         if x < 30: continue
         out.append(f'<line x1="{x:.1f}" y1="{top-2}" x2="{x:.1f}" y2="{base}" class="grid{" major" if c % 100 == 0 else ""}"/>')
+    if corpus:
+        band_top = base - 16 - swarm_height
+        out.append(f'<g pointer-events="none"><title>LJS 51. Folio order within a shared date range.</title>'
+                   f'<rect x="{band_left:.1f}" y="{band_top:.1f}" width="{band_right-band_left:.1f}" height="{base-band_top:.1f}" rx="5" fill="currentColor" opacity=".055"/>'
+                   f'<text class="era" x="{(band_left+band_right)/2:.1f}" y="{band_top-6:.1f}" text-anchor="middle">LJS 51 · c. 1330–1361</text></g>')
     out.append(f'<line x1="30" y1="{base}" x2="{W-30}" y2="{base}" class="axis"/>')
     for c in range(c0, 2001, 100):
         x = X(c)
@@ -173,13 +211,19 @@ def timeline_svg(items):
         y = round(base - 9 - h, 1)
         e = lambda v: html.escape(v, quote=True)
         title = e(f"{it['name']} ({it['date']}): {LABEL[it['cat']]}")
-        attrs = f' data-i="{n}" data-year="{it["year"]}" data-cat="{it["cat"]}"'
+        cluster = it in corpus
+        radius = 3.35 if cluster else r
+        year = '1330–1361' if cluster else it["year"]
+        attrs = f' data-i="{n}" data-year="{year}" data-cat="{it["cat"]}"'
+        if cluster:
+            attrs += ' data-swarm="ljs51"'
         tip_data.append({'name': it['name'][:130], 'date': it['date'], 'note': it['note'][:230], 'notehead': it['notehead'], 'when': it['when'], 'whenhead': it['whenhead'], 'label': LABEL[it['cat']]})
-        dot = (f'<circle class="halo" cx="{x:.1f}" cy="{y}" r="{r+2.5}" fill="{COLOR[it["cat"]]}" filter="url(#tlglow)"/>'
-               f'<circle class="core" cx="{x:.1f}" cy="{y}" r="{r}" fill="{COLOR[it["cat"]]}"/>')
+        dot = (f'<circle class="halo" cx="{x:.1f}" cy="{y}" r="{radius+2.5}" fill="{COLOR[it["cat"]]}" pointer-events="none" filter="url(#tlglow)"/>'
+               f'<circle class="core" cx="{x:.1f}" cy="{y}" r="{radius}" fill="{COLOR[it["cat"]]}"/>')
         style = f' style="--i:{n};--dy:{base - y}px"'
         if it['href']:
-            out.append(f'<a class="pt {it["cat"]}" href="{it["href"]}" aria-label="{title}"{attrs}{style}>{dot}</a>')
+            href = 'ljs51-tree-script.html#letter-sign-cipher' if it['href'] == 'ljs51-cipher-63v-1.html' else it['href']
+            out.append(f'<a class="pt {it["cat"]}" href="{href}" aria-label="{title}"{attrs}{style}>{dot}</a>')
         else:
             out.append(f'<g class="pt {it["cat"]}" tabindex="0" aria-label="{title}"{attrs}{style}>{dot}</g>')
     (pathlib.Path(__file__).parent / 'timeline.json').write_text(json.dumps(tip_data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
@@ -189,7 +233,8 @@ def timeline_svg(items):
     svg = '\n'.join(out)
     (pathlib.Path(__file__).parent / 'timeline.svg').write_text(svg, encoding='utf-8', newline='\n')
     stamp = hashlib.sha1(svg.encode('utf-8')).hexdigest()[:8]
-    return (f'<div class="tlwrap" data-src="timeline.svg?v={stamp}" style="aspect-ratio:{W}/{H}"><div class="tltip" role="tooltip" hidden></div></div>\n'
+    return ('<button type="button" class="tl-expand jsonly" aria-expanded="false" aria-controls="linked-timeline">Show clickable timeline</button>'
+            f'<div id="linked-timeline" class="tlwrap" data-src="timeline.svg?v={stamp}" style="aspect-ratio:{W}/{H}"><div class="tltip" role="tooltip" hidden></div></div>\n'
             '<noscript><style>.tlwrap{display:none}.tl-mini{display:flex}</style></noscript>')
 
 FAMILIES = [(('ct', 'extpt', 'adjpt'), 'var(--green)', 'keys recovered'), (('extkey', 'known', 'deciph'), 'var(--violet)', 'with an existing key or decipherment'),

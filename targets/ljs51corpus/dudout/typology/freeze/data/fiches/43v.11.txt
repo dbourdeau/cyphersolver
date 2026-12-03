@@ -1,0 +1,22 @@
+# UNITÉ 43v.11
+
+## Record chains_all.json : 43v.11
+- style: "angular signs: '<' (commonest), triangle-loop, Lambda, H, H-box, star/cross-with-legs, long ha-stroke, p-loop, figure-8, small ring, triple bracket, w, bowl-Y, ladder, I-beam, a short stroke with a dot (a sign, not a divider); dividers bare three-dot clusters"
+- red_gloss: false
+- technique_note: "intro 43v l.8-10: واحضر لي الشيخ ابو بكر الدمشقي سفر جمان [?] / قد كتبت للمخدوم المشار اليه بسط الله ظله له وحلها / وكتب ذلك بخطه السعيد تحتها فمن ذلك ما صفته ('the shaykh Abu Bakr al-Dimashqi brought me a volume [?] (of ciphers) that had been written for the master, who solved them and wrote the solution in his own fortunate hand beneath them; of these is the following'). No sentence between cipher and plaintext."
+- notes: "The sign alphabet does not decode cleanly as one-to-one from the reading (e.g. the group for الغمام does not repeat mim), so homophones or reading errors in l.5 are possible; the count fit is exact. Segmenter undercounts 43v l.11 and l.13 (marks the dotted short stroke as a divider) and overcounts 44r l.4."
+- fit_check: "fits exactly on the total: 88 signs by eye = 88 letters as read. Word groups 21 vs 22 words: groups equal their word lengths for the first nine words (3,4,2,3,6,5,3,5,2) and the last nine (4,3,5,4,5,3,2,3, then 11 = سندسي+حدايقه with no divider at the line turn 44r l.3/l.4); at the doubtful place the cipher has 4+6 where the reading has جبت(3)+الاناعم(7), so the word division there is likely جبتـ.../ ... (one letter belongs to the first word). Not forced."
+- answered: "yes"
+- plaintext.text: "اذا افتر من جون الغمام بارقه بكا الورق من جبت [?] / الاناعم [?] وادقه / بدمع كان الريح تنثر لولوا على خد روض سندسي / حدايقه"
+
+## Ligne keys_eye/REPORT.md
+| 43v.11 | 89 | 89 | 89 | 23 | 6 | 98.8% / 100.0% (83 occ.) | n/a | consistent; 89 signs (margin < on 43v l.11 counts); الغمائم (record الغمام) and خبت (record جبت [?]); الاناعم, وادقه confirmed |
+
+## keys_eye/43v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 89
+- letters: 89
+- measures: {"signs_total": 89, "letters_total": 89, "words": 22, "groups": 22, "aligned_pairs": 89, "surplus_signs": 0, "dropped_letters": 0, "shapes": 23, "singleton_shapes": 6, "singletons": ["S11", "S2", "S21", "S22", "S3", "S8"], "repeated_occurrences": 83, "consistency_letter": 0.988, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 89 signs = 89 letters, 22 groups = 22 words; one letter per shape, one shape per letter (the ring writes ي and the ئ of الغمائم); read from the cipher, verse 1 is اذا افتر من جون الغمائم بارقه بكا الورق من خبت الاناعم وادقه (record الغمام, جبت [?])"
+- notes: ["Rows 11-13 of image 0084_0091 (13 + 14 + 15) and rows 1-4 of 0084_0092 (11 + 17 + 12 + 7) = 89. The record has 12 on 43v l.11: the angle < in the left margin of l.11 (as on l.13) is the first ا of الغمائم; l.12 opens with a divider in the margin.", "الغمائم: the group is < | ◁ I(three dots) Λ < o Λ, 7 signs, with the ring o (ي in الريح, على, سندسي, حدايقه) as the hamza seat; the record's الغمام has 6. The three dots above the I-beam belong to the sign (غ), not a divider; the plain I-beam with upturned ends is س (سندسي).", "خبت: its first sign is the ⊏-with-stem that writes خ in خد (cmp_jkh.png), and the clear text on 44r l.5 is dotted خبت (clear5L.png); the record's جبت [?] is a misreading. الاناعم and وادقه are confirmed letter for letter (ا ل ا ن ا ع م; و ا د ق ه).", "Two flag signs: ◁ on a slanting stem = ل (7), flag with a tail bar = ب (4); two hooks: ق is a long bar with a hook (4), ح the open ha (2); the star is د (5), the bowl-Y و (6). The record's note that the الغمام group 'does not repeat mim' is explained: its 4th and 7th signs are both Λ = م, with ا and ئ between.", "A divider stands at the start of 44r l.4 (after سندسي), so سندسي and حدايقه are separate groups; the record's 21 groups counted them as one."]
+- fit_against_record_wording: {"signs_total": 89, "letters_total": 88, "words": 22, "groups": 22, "aligned_pairs": 88, "surplus_signs": 1, "dropped_letters": 0, "shapes": 23, "singleton_shapes": 6, "singletons": ["S11", "S2", "S21", "S22", "S3", "S8"], "repeated_occurrences": 82, "consistency_letter": 0.988, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ج": ["S8", "S17"]}}

@@ -26,7 +26,8 @@ wrote the kana beside the digits. What is new is the reconstruction of the table
 | C09122724200 | 0325 | 23 Feb 1901, Taku: Lt.-Gen. Yamaguchi -> General Staff | build | 14 | 14 (three digits re-read with the table) |
 | C09122796200 | 0071 | 8 Mar 1901, Chungking: Capt. Idogawa -> Fukushima | test | 10 | 10 |
 | C09122806100 | 0245-0246 | 18 Feb 1901, Hiroshima: Maj.-Gen. Manabe -> Tamura (kana telegram) | test | 14 | 11 |
-| total | | | | 80 | 77 |
+| C09122810200 | 0353 (translation 0350-0351) | 8 Mar 1901, Taku: Lt.-Gen. Yamaguchi -> Chief of the General Staff, gogai | later test (added 1 Dec 2026) | 4 | 4 |
+| total | | | | 84 | 81 (80 and 77 before 1 Dec 2026) |
 
 C09122806100 was listed as unread in `targets/army1902/` (the 1902-04 table does not read it). With this table:
 45 67 18 65 28 = テンシヨク (translation 転任, transfer; the digits say 転職), 67 20 14 = ンチワ (任地ハ), 34 28 37 = フクム (服務).
@@ -60,15 +61,58 @@ with its access-restriction page (アクセス制限のお知らせ) to two requ
 alone. The telegram is therefore not added to the table of telegrams or to the 77 of 80 count; it is a test waiting for
 an image check and for the rest of the telegram's digits (only one run was sent).
 
-## Remaining gaps
-- C09122806100 values 91 (twice) and 69 - blocker: no-key-material; outside the table, 91 apparently a code for ニ就キ; no code list found
-- C09122724200 three digits re-read with the table in hand (first readings 72542, 45075, 02948) - blocker: illegible; poor image, and JACAR was not reachable from this session to look again
+## 11 Nov 2026: the contributor's follow-up on the open points (issue #371, after close)
 
-- C09122810200 (8 Mar 1901, Yamaguchi), one run キミツヒ 4 of 4 by Brice Dudout's transcription (issue #611) - blocker: needs-physical-access; the image has not been seen here (JACAR access-restriction page, 14 Nov 2026), and only one run of the telegram was sent
+Harumi-Matsuba, comment of 11 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/371 (his repository
+`kagigo1901-public`, `docs/READING1901C.en.md` and `docs/OPEN.en.md` §1) [contributor's report, not checked here]:
+
+- 69 and 91: the General Staff draft C09122813500 (31 May 1901, to Lt.-Gen. Yamaguchi), written with this serial table, has
+  68 for the numeral 一 in 立花小一郎 (Tachibana Koichirō), 54 68 66 27; the JACAR catalogue transcription (五四六八六六二七,
+  glossed コーロウ), his first reading and a blind Codex reading (686627) agree. So values from 68 up seem to be codes for
+  numerals or words, and 69 = 二 would give the ニ of 任地 in C09122806100 (conjecture, one occurrence). 91 is not settled.
+- The three re-read groups of C09122724200, looked at again on the PDF rendered at full resolution: 25427 is preceded by a
+  separate "7" and its last figure is a 2 overwritten with 7 (Codex read "7 25427" twice); 02748 agrees with the image and
+  with Codex; the third digit of 45676 looks like 0 to both readers, so its 6 stays a conjecture from the table.
+- Image check: these are AI checks (his reading and blind Codex readings); no human has compared the digits with the images.
+
+## 21 Nov 2026: C09122810200 transcribed in full by the contributor (issue #611, after close)
+
+Harumi-Matsuba, comment of 21 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/611 (commit 12d2730 of
+`kagigo1901-public`: row `later` of `data/telegrams1901.tsv`, last section of `docs/READING1901.en.md`) [contributor's
+report, not checked here]: the whole of C09122810200 (8 Mar 1901, frame 0353) transcribed from the JACAR image:
+`Googai 16253 222 / ichimanyen saranizoka arit(a)si / yamaguchi`. The run is the only cipher in the telegram, so Brice
+Dudout's run is the whole of it: 16 25 32 22 = キミツヒ (機密費), 4 of 4; with 1,000 random rearrangements of the table's 68
+kana none gave all four. The 8 digits agree in his first reading (Claude Fable 5.2), in a Claude Sonnet 5.5 reading given
+neither the answer nor the table, and in Brice Dudout's transcription of 28 Oct 2026. Codex was not used; no human has
+checked the digits. The contributor keeps it out of his build/test counts. Checked here (1 Dec 2026), from the
+contributor's file only: the digits of his row match Brice Dudout's, and `decode.py`'s table gives キミツヒ. The image was
+not looked at here. Whether to take the telegram into the table of telegrams and the 77 of 80 count is left open
+(the condition named on #611, the full digit run, is now met; the project has still not seen the frame).
+
+## 1 Dec 2026: C09122810200 taken into the telegrams (decision by Daniel Bourdeau, 1 Dec 2026)
+
+Decision: take the fully transcribed telegram C09122810200 into the telegram table and the counts. The condition named on
+#611 (the full digit run in the contributor's data) is met: the contributor's row `later` of `data/telegrams1901.tsv`
+(commit 12d2730, fetched and read 1 Dec 2026) has `16253 222`, the telegram's only cipher, the same digits as Brice
+Dudout's transcription of 28 Oct 2026. New file `ct_C09122810200.txt` (digits from that row), reading and English in
+`texts/`. `decode.py` re-run (`decode_out.txt`): 16 25 32 22 = キミツヒ (機密費), 4 of 4 against the filed translation
+号外 機密費一万円更ニ増加アリタシ. It is a test of the table, not a build telegram: the table was fixed before it was seen,
+by the contributor's record and Brice Dudout's. The shuffled-table control (`control_out.txt`) is unchanged; it covers the
+two original test telegrams only. The contributor's own control on it: none of 1,000 rearrangements gives all four.
+
+Recount: before 77 of 80 pairs agree (0.9625), 7 telegrams; after 81 of 84 (0.964), 8 telegrams. C09122806100 is still
+read in part (91, 91, 69), so the class stays read in part. The image has not been seen here (JACAR access restriction,
+14 Nov 2026); the digits rest on the contributor's and Brice Dudout's AI-assisted transcriptions.
+
+## Remaining gaps
+- C09122806100 values 91 (twice) and 69 - blocker: no-key-material; outside the table, 91 apparently a code for ニ就キ; 69 = 二 is the contributor's conjecture from 68 = 一 in C09122813500 (11 Nov 2026), one occurrence; no code list found
+- C09122724200 three digits re-read with the table in hand (first readings 72542, 45075, 02948) - blocker: illegible; poor image; the contributor's full-resolution look (11 Nov 2026) finds 25427 a 2 overwritten with 7 after a separate 7, 02748 as on the image, and a 0 where the table needs the 6 of 45676; JACAR was not reachable from this session to look again
+- C09122810200 (8 Mar 1901, Yamaguchi), in the count since 1 Dec 2026 (4 of 4) - blocker: needs-physical-access; its digits were not checked against the image here (JACAR access-restriction page, 14 Nov 2026)
 
 ## Escalation
 - [x] siblings: the contributor viewed the 1901 telegram files; the outgoing drafts of the same months use another table (army1901)
 - [x] siblings, 14 Nov 2026: C09122810200 reported by Brice Dudout (issue #611) as an eighth telegram in this table, one run 4 of 4 by his digits; image not seen here
+- [x] siblings, 11 and 21 Nov 2026 (contributor): C09122813500 (31 May 1901, General Staff to Yamaguchi) written with this table, 68 = 一; C09122810200 transcribed in full from the image
 - [x] clear-pages: the filed translations of all seven telegrams used as cribs or checks
 - [x] known-keys: the 1902-04 table (army1902) does not read C09122806100 (army1902 NOTES); the outgoing grid (army1901) is a different arrangement, not tried on these
 - [x] print: contributor's prior-work list (PRIOR_CHECK.en.md); Cryptiana pages; nothing found
@@ -76,5 +120,5 @@ an image check and for the rest of the telegram's digits (only one run was sent)
 - [x] retry: every telegram re-decoded here with the completed table; 69 and 91 stay off the table
 
 ## Files
-- `ct_<JACAR>.txt`: digit runs with the translation's kana (contributor's `data/telegrams1901.tsv`)
+- `ct_<JACAR>.txt`: digit runs with the translation's kana (contributor's `data/telegrams1901.tsv`; `ct_C09122810200.txt` from commit 12d2730, added 1 Dec 2026)
 - `decode.py`, `decode_out.txt`, `control_out.txt`; `texts/<JACAR>_reading.md`, `_en.md`, `texts/key.md`

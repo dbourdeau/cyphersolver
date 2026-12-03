@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse 2: which known sign is it? · 1r.2</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --green:#2e7d32; --blue:#1f5fa8; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.4 system-ui,sans-serif; display:flex; flex-direction:column; }
+.top { display:flex; align-items:center; gap:12px; padding:8px 16px; background:#efeadf; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.top h1 { font:normal 1.2rem Georgia,serif; margin:0; }
+.top .prog { flex:1; min-width:160px; height:10px; background:#e2dccf; border-radius:5px; overflow:hidden; }
+.top .prog i { display:block; height:100%; background:var(--green); width:0; }
+.top button { font:inherit; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.top button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+.hint { color:var(--muted); font-size:.8rem; }
+#verse { padding:6px 16px; border-bottom:1px solid var(--line); background:#fff; }
+#verse .v1 { font:1.35rem/1.6 "Amiri","Noto Naskh Arabic",serif; direction:rtl; color:var(--green); }
+#chips { display:flex; flex-wrap:wrap; gap:3px; padding:6px 16px; border-bottom:1px solid var(--line); direction:rtl; }
+#chips b { direction:ltr; font:600 .72rem system-ui; min-width:44px; padding:2px 3px; text-align:center; border-radius:4px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+#chips b span { display:block; font:1rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+#chips b.same { background:#e8f5e9; border-color:#9ccc9f; } #chips b.new { background:#e3edf9; border-color:#90b4e0; } #chips b.cant { background:#fff4dc; border-color:#e5c07b; }
+#chips b.cur { outline:3px solid var(--acc); }
+.main { flex:1; display:grid; grid-template-columns:minmax(360px,36%) 1fr; min-height:0; }
+.left { padding:10px 16px; overflow:auto; border-right:1px solid var(--line); }
+.left h2 { font:normal 1.4rem Georgia,serif; margin:0 0 6px; }
+.left .ctx { max-width:100%; border:1px solid var(--line); border-radius:6px; display:block; margin-bottom:8px; }
+.big { display:flex; gap:8px; flex-wrap:wrap; } .big figure { margin:0; } .big img { height:200px; border:1px solid var(--line); border-radius:6px; background:#fff; display:block; }
+.big figcaption { font-size:.75rem; color:var(--muted); }
+.right { padding:10px 16px; overflow:auto; }
+.cands { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:8px; }
+.cand { border:1px solid var(--line); border-radius:10px; background:#fff; padding:5px; cursor:pointer; position:relative; text-align:center; }
+.cand:hover { outline:2px solid var(--blue); } .cand.on { outline:3px solid var(--green); background:#e8f5e9; }
+.cand .L { font:2.2rem/1.1 "Amiri","Noto Naskh Arabic",serif; color:var(--green); }
+.cand .pics { display:flex; gap:3px; justify-content:center; flex-wrap:wrap; } .cand .pics img { width:66px; height:66px; border:1px solid #eee; border-radius:4px; }
+.cand .meta { font-size:.7rem; color:var(--muted); }
+.cand kbd { position:absolute; top:3px; left:5px; font:.7rem ui-monospace,monospace; color:var(--muted); }
+.alt { display:flex; gap:8px; margin:10px 0; } .alt button { flex:1; font:inherit; padding:9px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.alt .new { background:#e3edf9; } .alt .cant { background:#fff4dc; } .alt button.on { outline:3px solid var(--acc); }
+.nav { display:flex; gap:8px; } .nav button { flex:1; font:inherit; padding:8px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+#help { display:none; position:fixed; inset:0; background:#0007; z-index:20; align-items:center; justify-content:center; } #help.on { display:flex; }
+#help div { background:#fff; border-radius:10px; padding:16px 20px; max-width:680px; }
+</style></head>
+<body>
+<div class="top"><h1>Verse 2: which known sign is it?</h1><div class="prog"><i id="bar"></i></div><span id="count" class="hint"></span>
+<label class="hint">show <select id="view"><option value="t">tracings</option><option value="s">ink</option></select></label>
+<button id="helpb">How</button><button class="primary" id="dl">Download</button></div>
+<div id="verse"><span class="hint">Verse 1, read:</span> <span class="v1" lang="ar">ببابِ أميرِ المؤمنينَ غضنفرٌ · ذو سَورةٍ فاقت على كلِّ زائرِ</span></div>
+<div id="chips"></div>
+<div class="main">
+<div class="left"><h2 id="title"></h2><img class="ctx" id="ctx" alt="">
+<div class="big"><figure><img id="bt" alt=""><figcaption>your tracing</figcaption></figure><figure><img id="bs" alt=""><figcaption>the ink</figcaption></figure><figure><img id="bd" alt=""><figcaption>colours separated</figcaption></figure></div></div>
+<div class="right"><p style="margin:0 0 8px"><b>Is this the same sign as one of verse 1's signs?</b> Each card is a sign whose letter is now certain, with the places it occurs in verse 1; the closest by shape come first. Click the card if it is the same sign.</p>
+<div class="cands" id="cands"></div>
+<div class="alt"><button class="new" id="bnew">None of these: a sign verse 1 does not have <kbd>N</kbd></button><button class="cant" id="bcant">Can't tell <kbd>?</kbd></button></div>
+<div class="nav"><button id="prev">← back</button><button id="next">next →</button></div>
+<p class="hint">Keys: <b>N</b> a new sign · <b>?</b> can't tell · <b>←/→</b> move. Be strict: a different loop, hook or dot makes it a different sign.</p></div>
+</div>
+<div id="help"><div><h3 style="margin-top:0">What this is</h3>
+<p>Verse 1 of the cipher is read. That fixes the letter of 20 sign shapes. Verse 2 uses the same key, so every verse 2 sign that is one of those shapes takes its letter with no guessing.</p>
+<p>For each verse 2 sign (left: in its line, your tracing, the ink), click the verse 1 sign it is the same as. If it is a shape verse 1 does not have, press <b>N</b>; that is useful too, because it tells me the sign is a new letter. If you cannot tell, press <b>?</b>.</p>
+<p>Saved as you go. Download and send the file to Claude.</p><button onclick="document.getElementById('help').classList.remove('on')">OK</button></div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-1r2-v2key-' + DATA.stamp;
+let st = JSON.parse(localStorage.getItem(KEY) || '{}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const $ = id => document.getElementById(id);
+const U = DATA.signs, K = DATA.key; let i = 0;
+const pic = id => `../group/img/${id}_${$('view').value}.png`;
+function chips() {
+  $('chips').innerHTML = U.map((u, k) => { const a = st[u.id]; const cls = a === undefined ? '' : a === 'new' ? 'new' : a === 'cant' ? 'cant' : 'same'; return `<b class="${cls}${k === i ? ' cur' : ''}" data-k="${k}">${u.id}<span lang="ar">${typeof a === 'number' ? K[a].letter : a === 'new' ? '+' : '·'}</span></b>`; }).join('');
+  const n = U.filter(u => st[u.id] !== undefined).length; $('bar').style.width = (100 * n / U.length) + '%'; $('count').textContent = `${n} of ${U.length} answered`;
+}
+function show() {
+  const u = U[i], a = st[u.id];
+  $('title').textContent = `Sign ${u.id}`;
+  $('ctx').src = `../gloss/img/${u.id}_ctx.png`; $('bt').src = `../group/img/${u.id}_${u.traced ? 't' : 's'}.png`; $('bs').src = `../group/img/${u.id}_s.png`; $('bd').src = `../gloss/img/${u.id}_dc.png`;
+  $('cands').innerHTML = u.order.map(k => `<div class="cand${a === k ? ' on' : ''}" data-k="${k}">${u.mine === k ? '<div style="font-size:.7rem;font-weight:700;color:#1f5fa8">Claude&#39;s match</div>' : ''}<div class="L" lang="ar">${K[k].letter}</div><div class="pics">` +
+    K[k].ex.slice(0, 4).map(e => `<img src="${pic(e)}" onerror="this.onerror=null;this.src='../group/img/${e}_s.png'" alt="" title="${e}">`).join('') +
+    `</div><div class="meta">${K[k].desc ? K[k].desc + ' · ' : ''}${K[k].ex.join(', ')}</div></div>`).join('');
+  $('bnew').innerHTML = (u.mine === 'new' ? '<b style="color:#1f5fa8">Claude thinks: </b>' : '') + 'None of these: a sign verse 1 does not have <kbd>N</kbd>';
+  $('bnew').classList.toggle('on', a === 'new'); $('bcant').classList.toggle('on', a === 'cant');
+  chips();
+}
+function answer(v) { st[U[i].id] = v; save(); show(); setTimeout(() => { if (i < U.length - 1) { i++; show(); document.querySelector('.right').scrollTop = 0; } }, 200); }
+$('cands').onclick = e => { const c = e.target.closest('.cand'); if (c) answer(+c.dataset.k); };
+$('bnew').onclick = () => answer('new'); $('bcant').onclick = () => answer('cant');
+$('prev').onclick = () => { if (i > 0) { i--; show(); } }; $('next').onclick = () => { if (i < U.length - 1) { i++; show(); } };
+$('chips').onclick = e => { const b = e.target.closest('b[data-k]'); if (b) { i = +b.dataset.k; show(); } };
+$('view').onchange = show; $('helpb').onclick = () => $('help').classList.add('on');
+addEventListener('keydown', e => { if (e.key === 'n' || e.key === 'N') answer('new'); else if (e.key === '?' || e.key === '/') answer('cant'); else if (e.key === 'ArrowRight') $('next').click(); else if (e.key === 'ArrowLeft') $('prev').click(); });
+$('dl').onclick = () => {
+  const out = { what: '1r.2 verse 2: each sign matched to the key of verse 1 by the reader', build: DATA.stamp, saved: new Date().toISOString(),
+    signs: U.map(u => { const a = st[u.id]; return { id: u.id, answer: a === undefined ? null : typeof a === 'number' ? 'same' : a, letter: typeof a === 'number' ? K[a].letter : null, same_as: typeof a === 'number' ? K[a].ex : null }; }) };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const x = document.createElement('a'); x.href = URL.createObjectURL(b); x.download = 'ljs51-1r2-verse2-key.json'; x.click(); setTimeout(() => URL.revokeObjectURL(x.href), 2000);
+};
+if (!Object.keys(st).length) $('help').classList.add('on');
+show();
+</script>
+</body></html>

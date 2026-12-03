@@ -1,0 +1,55 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "eustis1812 H1: Paris legation 1700 code key (barlow1812/key.tsv as merged upstream 24 Nov 2026) on Eustis to Barlow, 25 Sep 1812, against the period interlinear decipherment",
+ "measured_at": "2026-12-02T22:07:49Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "9223b3cae1140f612868e5e9af215a5a5443bc9bf284046d3826096d6d7fd609",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "d4e8b7b0b0ba0e090b3a3dd3480b299211164033fa722d03b1cd711a708dbaec",
+  "PROTOCOL_v1.md": "6f338285e6d32e7303dd0b81fe459d6551bfbec1a521fba42e0cbe07d502209b",
+  "key_v1.tsv": "f5207d6fafdf45c0465e5ea4387cd8c9c9c8ca7bb5f845b6e8ec20f666b4e75a",
+  "holdout_v1.txt": "3c7e57d32a232c713639c20590d43c529448ad761c28985f5979246b3e554544",
+  "reference_v1.txt": "c518e1557c306ffc694cfe49ee845b7ec5e595714e1d49b95cbbbe0f52c49b7c",
+  "settled_groups_v1.tsv": "4e2dd5fd95c777d10377d73111a715fb855b0f8c879339a9186cd671b9e0c3ee",
+  "score_detail.py": "b804517765b06f48cd50361af448b2bc9afd5418c390086876269bbce3114b6b"
+ },
+ "git": {
+  "manifest_commit": "bcc4e55a004d56c20834a4e0f9362c9e8c9d573b",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-02T22:07:44Z"
+  },
+  "head_at_measure": "bcc4e55a004d56c20834a4e0f9362c9e8c9d573b"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "group",
+ "groups": 88,
+ "coverage": 0.8182,
+ "score": 0.7209,
+ "controls": {
+  "n": 200,
+  "seed": 18120925,
+  "best": 0.0814,
+  "p95": 0.0465,
+  "mean": 0.0138,
+  "sd": 0.0158,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 44.7,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

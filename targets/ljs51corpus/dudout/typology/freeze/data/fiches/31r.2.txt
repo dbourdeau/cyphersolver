@@ -1,0 +1,21 @@
+# UNITÉ 31r.2
+
+## Record chains_all.json : 31r.2
+- style: "numeral- and letter-like signs: long ya-barree (ے) for alif, small ring 5 for lam, lam-alif shape for nun, ayn for ya, 3 for mim, 4-ayn for ha, 6 for waw/ta, ka-ha ligature for jim, a solid dot, '%' sign; dotted stem dividers"
+- red_gloss: true
+- technique_note: "31r l.1: wa-ahdara li huwa wa-Amin al-Din hadha l-bayt qad tarjamahu insa[n] = 'he and Amin al-Din brought me this verse, which someone had ciphered'; 31r l.6: fa-halaltuhu sari'an bi-sabab ma fihi l-jalalatayn wa-huwa = 'I solved it quickly because of the two (names of) majesty (Allah) in it, and it is' - the word Allah, occurring twice, gave the break (compare 35v l.6-7)"
+- notes: "The red letters were read on the master at 2x; they are the plaintext, written over the signs. Key visible from gloss: ے = ا (7 times), small ring = ل (6), lam-alif shape = ن (4), ayn = ى (5), 3 = م, ka-ha = ج, 4-ayn = ه, 2 = ر; the two الله are written ے ٥ ٥ ٤ both times. The page-pass draft's reading (وان لا ارجو الله خيرى ... مانع) is corrected: the verse is the known line wa-inni la-arju llaha hatta ka-annani ara bi-jamili l-zanni ma llahu sani'."
+- fit_check: "fits exactly: 43 signs by eye = 43 letters, and the red gloss gives one letter per sign that spells the same verse (l.2-4 = واني لارجو الله حتى كانني ارى بجميل الظن ما الله; the 4 unglossed signs of l.5 are صانع). Word groups 10 vs 11 words (ما is written in the same group as الظن). Segmenter 44 (one extra box on l.4)."
+- answered: "yes"
+- plaintext.text: "واني لارجو الله حتى كانني اري بجميل الظن ما الله / صانع"
+
+## Ligne keys_eye/REPORT.md
+| 31r.2 | 43 | 43 | 43 | 17 | 8 | 100.0% / 100.0% (35 occ.) | 39/39 | consistent: one letter per shape, 39/39 red agree; ل has two shapes (ring, dot) |
+
+## keys_eye/31r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 43
+- letters: 43
+- measures: {"signs_total": 43, "letters_total": 43, "aligned_pairs": 43, "surplus_signs": 0, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 8, "singletons": ["S5", "S10", "S11", "S12", "S13", "S15", "S16", "S17"], "repeated_occurrences": 35, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ل": ["S5", "S8"]}}
+- verdict: "key consistent: every repeated shape takes one letter, the red gloss agrees on all 39 glossed signs, and signs = letters = 43 with no surplus or drop. The only multi-shape letter is ل (S8 ring five times plus S5 solid dot once, in لارجو)."
+- notes: "Rows 2-5 of image 0084_0066. Signs by eye 13+12+14+4 = 43 (segmenter 44: on row 3 it boxes the S4 ayn as two pieces and the two lam-alifs as one box; on row 4 it agrees). Word groups: الظن and ما are written as one group of six signs (row 4, as the record says), and بجميل is split by the line end (ب alone after the last divider of row 3); otherwise one group per word. S2 is drawn with one tooth (most) or two teeth (row 2 sign 10, row 4 sign 11) or an upturned head (row 5 sign 2): taken as one shape because every instance is ا and the drawing varies continuously. S1 (و) and S11 (ت) both look like a 6 but differ in kind (S1 a large open loop, S11 a small hook on a straight stem); kept apart."

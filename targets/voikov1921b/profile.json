@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "target": "voikov1921b",
-  "title": "Voikov to Stomoniakov, numbers 01135-35283, Moscow to Berlin, 1 June 1921 (NARA M316 roll 42, frame 1272)",
+  "title": "Voikov to Stomoniakov, numbers 01135-35283, Moscow to Berlin, 1 June 1921 (NARA M316 roll 42, frame 1272): matched to the 24-column Nr 1883 key (keyA3) across a 130-letter interference gap",
   "documents": [
     {
       "id": "cont",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, microfilm M316, frame 042-1272",
       "date": "1 Jun 1921",
       "year": 1921,
@@ -14,7 +15,7 @@
         "from": "Moscow",
         "to": "Berlin"
       },
-      "language": "ru",
+      "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -24,17 +25,18 @@
         "source": "No decipherment in the file; Bristol reports none."
       },
       "length": {
-        "tokens": 398,
-        "distinct": "unknown",
+        "tokens": 393,
+        "distinct": 24,
         "unit": "letters",
         "measured": true,
-        "file": "msgB2.txt"
+        "file": "msgB_all.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
+        "source": "NARA M316 frame 042-1272 (RG 64 digital copy), re-checked group by group on 28 Nov 2026 (4 LLM misreads corrected: MEMMN->MRMMN, JEACK->JNACK, LSOKA->LSOEA, CUCHE->CUCNE; 2-char smudge before LEOVS marked PHA??)",
+        "corrections": 5,
         "image_quality": "good",
-        "notes": "Two parts around an interference gap of about 42 letters."
+        "notes": "Two parts (80 groups: 125 positions in msgB1.txt + 273 positions in msgB2.txt = 398 surviving positions: 393 legible letters + 5 '?' marks) separated by a 130-letter interference gap inferred from the decode (528 = 24 x 22)."
       }
     }
   ],
@@ -42,9 +44,9 @@
     "types": [
       "transposition"
     ],
-    "summary": "A columnar transposition of Russian in Latin letters: frequencies are Russian with no substitution, and the recovered key gives Russian text. Q is the soft or hard sign; punctuation is spelled out.",
+    "summary": "Complete 24-column transposition of Latin-transliterated Russian using the exact same column key (voikov1921/keyA3.json) as same-day sibling message 01135-26205 (528 = 24 x 22 across a 130-letter interference gap); Q is the soft/hard sign and punctuation is spelled out.",
     "symbol_kind": "letters",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 24,
     "diacritics": {
       "used": false
     },
@@ -52,39 +54,42 @@
       "used": false
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": false
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
-    "key_order": "unknown",
-    "word_division": "unknown",
-    "doubled_letters": "unknown",
-    "sibling_key": "unknown"
+    "key_order": "not applicable",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "sibling_key": "Fits the stored 24-column key (targets/voikov1921/keyA3.json) of Voikov's Nr 1883/1188/S (01135-26205, 1 June 1921, M316-042-1273) across all 19 surviving columns (on 01135-35283 alone, the 5! = 120 reorderings of the five wholly erased columns 16, 13, 7, 18, 19 yield identical grids)."
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "where": "GC&CS read other Soviet links in 1921 (Tiltman); HW 12 and RG 457 6707N not seen; no reading of this message found",
+      "exists": "no",
+      "where": "No outside reading found on 28 Nov 2026 (this ledger's 2 Nov 2026 entry had already identified the continuation and published a 22-row partial 20-column decode recognizing prod, vosemq, uzkie, dliatochkip?l, dlinoi, plotni, pily; checked pangoleen/cipher-readings, GitHub, Cryptiana, Tiltman, online OCR of DVP SSSR IV and Sovetsko-germanskie otnosheniya vol. 2, and Russian/English web search; TNA HW 12 and NARA RG 457 6707N unchecked).",
       "found": "not found",
       "used": false
     },
     "inputs": [
-      "images"
+      "images",
+      "transcription",
+      "sibling key"
     ],
-    "attack": "ciphertext-only",
-    "human_role": "Named the catalogue entry and asked to keep attacking the letter traffic.",
+    "attack": "sibling key",
+    "human_role": "Project-level on 2 Nov 2026 (transcribed msgB1/msgB2, published the 20-column partial decode, and tested keyA3 over gaps 0..120). On 28 Nov 2026, Gemini 4 Carbon (via @tttzqw) extended the gap scan past 120 to find the exact 24x22 match at gap = 130 under voikov1921/keyA3.json, corrected 5 tokens from the 042-1272 scan, ran fixed-gap and joint gap-optimized controls, and revised the package following an adversarial audit by OpenAI Codex (gpt-6.2-astra).",
     "tools": [
-      "NARA catalogue OCR and images",
-      "simulated annealing",
-      "lang engine with a Russian corpus from ru.wikipedia"
+      "NARA M316 frame 042-1272 scan",
+      "decrypt_voikov1921b.py and targets/stomoniakov1921/verify_stomoniakov.py (zero-free-key-parameter transfer of voikov1921/keyA3.json at interference_gap = 130, 2,000-random-key fixed-gap control, and 200-random-key joint max-over-gaps 0..200 control)"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "Gemini 4 Carbon (Google DeepMind; compute and PR via @tttzqw)",
+      "OpenAI Codex (gpt-6.2-astra, adversarial audit)"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-11-02",
-    "last_date": "2026-11-02"
+    "last_date": "2026-11-28"
   },
   "solution": [
     {
@@ -95,43 +100,90 @@
     },
     {
       "date": "2026-11-02",
-      "kind": "statistics",
-      "what": "The letter traffic to Stomoniakov (2,310 letters, OCR) has Russian letter frequencies with no substitution.",
-      "result": "worked",
-      "technique": [
-        "frequency analysis"
-      ]
-    },
-    {
-      "date": "2026-11-02",
       "kind": "hypothesis",
-      "what": "Same indicator as Nr 1883, so same key: every gap from 0 to 120 scored -4.97 at best, near random keys.",
-      "result": "ruled out",
+      "what": "Tested Nr 1883's 24-column key (keyA3.json) across interference gaps 0..120 only (testB.py): best -4.97 (-4.6615 at gap 116 on the re-checked text under the frozen Wikipedia 4-gram model), near random keys, because the true gap is 130.",
+      "result": "failed",
       "technique": [
-        "key-structure hypothesis"
+        "key-structure hypothesis",
+        "key matching"
       ]
     },
     {
       "date": "2026-11-02",
       "kind": "solver",
-      "what": "Own key at width 20, gap about 42: -3.09; opens prod, same vocabulary, some columns still misplaced.",
+      "what": "Annealed a separate 20-column key at gap ~42 (keyB.json, -3.09): opened prod and surfaced vocabulary (vosemq, uzkie, dliatochkip?l, dlinoi, plotni, pily), while leaving several columns misplaced.",
       "result": "partial",
       "technique": [
         "simulated annealing",
         "language-model scoring"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "sibling key",
+      "what": "Extended the interference-gap scan under voikov1921/keyA3.json (zero free key parameters) to 0..200 and re-checked frame 042-1272 (fixing MEMMN->MRMMN, JEACK->JNACK, LSOKA->LSOEA, CUCHE->CUCNE, PHAN?->PHA??): isolated a sharp peak at interference_gap = 130 (125 + 130 + 273 = 528 = 24 x 22 exact rows; frozen Wikipedia 4-gram score -2.8623 vs -4.6615 best in 0..120; fixed-gap z = 8.4 vs 2,000 random keys; joint max-over-gaps 0..200 z = 12.0 vs 200 random keys).",
+      "result": "worked",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ]
     }
   ],
   "outcome": {
-    "method": "not solved",
-    "method_basis": "Key partly recovered; the decode does not yet form sentences.",
+    "validation": {
+      "date": "2026-11-28",
+      "verdict": "not applicable",
+      "notes": "Sibling columnar transposition key transfer (targets/voikov1921/keyA3.json, 0 free key parameters) at interference_gap = 130 (528 = 24 x 22): frozen Wikipedia 4-gram score -2.8623 over 161 intact windows vs -4.6615 best in 0..120 (gap 116), z = 8.4 vs 2,000 random keys at fixed gap 130, and z = 12.0 vs 200 random keys when optimizing the gap over 0..200 (>=80 windows) for every random key (targets/stomoniakov1921/verify_stomoniakov.py)."
+    },
+    "method": "read after matching with key from external sources",
+    "method_basis": "Matched to the 24-column key of same-day sibling message 01135-26205 (targets/voikov1921/keyA3.json) with zero free key parameters once the radio-interference gap is set to 130 letters (528 = 24 x 22; joint gap-optimized z = 12.0; note that on 01135-35283 alone all 120 permutations of the 5 wholly erased columns give the same grid). Because the 130-letter gap touches 7 of the 24 columns (5 completely, 2 partially) and places vertical gaps in every sentence, the text stays classed 'not read' ('decoded, not read').",
     "contribution": [
-      "transcription"
+      "transcription",
+      "key recovered"
     ],
+    "provenance": "mixed",
     "class": "not read",
-    "fraction_read": 0,
-    "key": "partial",
-    "verification": [],
-    "notes": "Continuation of voikov1921 by its opening, with a different key."
+    "key": "recovered",
+    "fraction_read": 0.744,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "decryption.txt: surviving-letter cell coverage — 393 of 528 grid cells (0.744) carry legible decrypted letters under keyA3.json (130 lost in the radio-interference gap touching 5 full + 2 partial columns, plus 5 smudged/dotted '?' positions on 042-1272); kept 'decoded, not read' because every sentence crosses the lost columns.",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "historical consistency"
+    ],
+    "key_file": "keyA3_gap130.json",
+    "credits": [
+      {
+        "who": "gemini4carbon",
+        "role": "solution",
+        "note": "matched 01135-35283 to voikov1921/keyA3.json (24x22 = 528) at interference_gap = 130 (building on the project's 2 Nov 2026 partial decode), corrected 5 tokens from the 042-1272 scan, and ran fixed-gap and joint gap-optimized controls",
+        "date": "2026-11-28"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "cont",
+        "label": "01135-35283, Voikov to Stomoniakov, 1 June 1921 (continuation of Nr 1883)",
+        "transcription": [
+          "msgB1.txt",
+          "msgB2.txt"
+        ],
+        "decryption": "decryption.txt",
+        "language": "ru",
+        "state": "decoded, not read",
+        "summary": "Continuation of Voikov's 1 June 1921 hardware buying order (Nr 1883): bow saws in narrow, medium, and wide widths, locks with keys, carpenters' items and hammers, plane irons, and triangular saw files, closing with an urgent request to ascertain prices, quantities, payment/delivery terms, and send offers with samples by special courier.",
+        "note": "Exact 24x22 decode under voikov1921/keyA3.json at interference_gap = 130 (393/528 surviving letters); kept 'decoded, not read' because the 130-letter interference gap touches 7 columns (5 completely, 2 partially) across all 22 rows."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "130-letter radio-interference gap between YKIMO and JNACK (removing 5 columns completely and 2 columns partially) plus 5 blotted/dotted characters on frame 042-1272",
+        "blocker": "illegible",
+        "detail": "lost in radio reception at Constantinople in June 1921, placing vertical gaps across all 22 rows"
+      }
+    ],
+    "notes": "Status: no write-up. Matched to the exact 24-column keyA3.json of voikov1921 (01135-26205) at interference_gap = 130 (528 = 24 x 22), building on the project's 2 Nov 2026 identification and partial decode."
   }
 }

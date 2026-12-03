@@ -1,0 +1,112 @@
+[
+ {
+  "id": 3954,
+  "counted": true,
+  "region": "Other",
+  "cls": "A",
+  "importance": 2,
+  "source": "sweep_2026-12-02_india",
+  "needs_archive_scan": "yes",
+  "seen": "catalogue description only",
+  "score_note": "Description-only scoring, 2 Dec 2026",
+  "year": 1781,
+  "date": "1781-1784",
+  "title": "Letters to David Anderson, partly in cipher, during the Maratha embassy",
+  "correspondents": "Edward Wheler, George Macartney, Sir John Macpherson, Morgan Williams, Alexander Davidson, Anthony Sadleir to David Anderson",
+  "place": "India",
+  "language": "English",
+  "period": "1701-1800",
+  "shelfmark": "British Library, Add MS 45417 (Anderson Papers vol. I)",
+  "folio_note": "Wheler ff. 21-218 passim; Macpherson ff. 85-249 passim; Macartney and Williams ff. 102, 103; Davidson ff. 102, 175; Sadleir ff. 102-105. From the catalogue. Add MS 45435 ff. 62, 92 holds more Macpherson letters to Anderson, \"Partly cypher\" (1782-84).",
+  "status": "Catalogue: \"Partly cipher\" for these letters. It does not say whether decipherments are filed.",
+  "why": "Named English correspondents and a dated embassy (Treaty of Salbai, 1782). Not shown to be unread.",
+  "solvability": 3,
+  "difficulty": 3,
+  "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+  "verify": "Check for decipherments in the volume and for a key in the other Anderson Papers.",
+  "links": [
+   {
+    "href": "https://searcharchives.bl.uk/catalog/040-002018168",
+    "label": "British Library catalogue"
+   }
+  ],
+  "ark": "",
+  "access": "archive",
+  "scored": "sweep",
+  "vetting_note": "Cluster, not one document: Add MS 45417 describes runs of letters \"passim\" (Wheler ff. 21-218, Macpherson ff. 85-249, Macartney and Williams ff. 102-103, Davidson, Sadleir ff. 102-105) as \"Partly cipher\" without naming any single letter, folio or extent as cipher. The vetting brief keeps such a cluster unvetted until a folio-level list or a look at the volume names a cipher document; Davies on Macartney (1950) is also unopened. Needs the reading room or a folio list."
+ },
+ {
+  "id": 3958,
+  "counted": true,
+  "region": "Other",
+  "source": "sweep_2026-12-02_india2",
+  "seen": "catalogue description only",
+  "score_note": "Scored from the BL catalogue record during the 2 Dec 2026 India pass 3 sweep (research/sweep_2026-12-02_india2/a_british_library/); not viewed",
+  "needs_archive_scan": "yes",
+  "access_note": "Not digitised on searcharchives.bl.uk (Digitised Content field empty, 2 Dec 2026); reading room or scan order.",
+  "year": 1777,
+  "date": "1775-1802 (First Maratha War 1775-82)",
+  "title": "Hornby, Mostyn and Lewis letters, partly written in code (Bombay and Poona)",
+  "correspondents": "William Hornby, Thomas Mostyn, William Lewis (and Warren Hastings)",
+  "place": "Bombay / Poona",
+  "language": "English",
+  "period": "1701-1800",
+  "shelfmark": "British Library, Mss Eur C221 (William Hornby papers, 7 files: C221/1 Hastings-Lewis; /2 Hornby to Lewis at Poona; /3 Lewis to Hornby; /4 Mostyn to Lewis; /5-/7 not read)",
+  "folio_note": "Which files carry code is not stated; Purchased 20 May 1969",
+  "cls": "C",
+  "status": "Fonds description: 'Collection of letters, partly written in code ... relating to the first Maratha War.' No key or decipherment mentioned.",
+  "why": "Governor of Bombay and his Poona agents during the Raghunath Rao affair; Mostyn's diary is edited, his coded letters apparently not.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "verify": "Open the C221 sub-file descriptions on the BL catalogue; order the Mostyn files; check Forrest's Selections and the Mostyn diary for printed plain text of the same dispatches.",
+  "links": [
+   {
+    "label": "BL catalogue Mss Eur C221",
+    "href": "https://searcharchives.bl.uk/catalog/032-002265520"
+   }
+  ],
+  "prior_art": "none found in a web search (2 Dec 2026: Hornby, Mostyn, Lewis, C221, cipher); known.py no hit; DECODE, Tomokiyo, Lasry not searched",
+  "ark": "",
+  "access": "archive",
+  "scored": "sweep",
+  "vetting_note": "Collection-level mention only: the Mss Eur C221 fonds description says \"partly written in code\" but none of the seven sub-files (C221/1-7) is described as in code and which carries it is unknown; no identifiable cipher document or ciphertext shown, no key. Editions that would cover it were not opened: Gense and Banaji, Third English Embassy to Poona (1934, Mostyn) and Forrest, Bombay Secretariat selections. Needs the sub-file records or a reading-room view."
+ },
+ {
+  "id": 3971,
+  "counted": true,
+  "year": 1803,
+  "date": "Dec 1803 (storm of Gawilghur, 15 Dec 1803)",
+  "title": "Mountstuart Elphinstone -> a friend (Strachey, to be checked): letter with 13 words in number groups, 'I use your own cypher'",
+  "correspondents": "Mountstuart Elphinstone -> unknown in the passage (probably Edward Strachey)",
+  "place": "Gawilghur / Berar",
+  "language": "English",
+  "period": "1801-1900",
+  "shelfmark": "Colebrooke, Life of Mountstuart Elphinstone vol. I (1884), pp. 106-107; original probably Elphinstone papers, BL Mss Eur F88 (not checked)",
+  "folio_note": "Printed groups: 21, 43, 78, 88, 116, 98, 15 ... 32, 31, 86, 118, 18, 88. Two short strings in a letter otherwise in clear.",
+  "cls": "C",
+  "status": "Biographer prints the groups and does not decode them (transcription of OCR).",
+  "why": "Elphinstone's private numeric code with a friend, at the date he was Wellesley's political assistant; too short to solve alone.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 4,
+  "score_note": "Scored from the printed biography during the Dec 2026 India pass 3, part b_printed_english; not viewed",
+  "verify": "Check the page image; find the original letter and the Strachey correspondence in the BL for the key.",
+  "links": [
+   {
+    "label": "Life of Elphinstone vol. I (IA in.ernet.dli.2015.210621)",
+    "href": "https://archive.org/details/in.ernet.dli.2015.210621"
+   }
+  ],
+  "seen": "transcription",
+  "prior_art": "none found: no web search made for this passage",
+  "needs_archive_scan": "yes",
+  "access_note": "Original not located.",
+  "region": "Other",
+  "source": "sweep_2026-12-02_india2",
+  "ark": "",
+  "access": "archive",
+  "scored": "sweep",
+  "vetting_note": "Original's holding not stated, so no archive can be asked: Colebrooke, Life of Mountstuart Elphinstone vol. I (IA in.ernet.dli.2015.210621) p. 106-107 prints, in a letter to E. Strachey of 18 Dec 1803 (after Gawilghur), only 13 groups: 'go over 21, 43, 78, 88, 116, 98, 15 - like a 32, 31, 86, 118, 18, 88. I use your own cypher.' The biographer does not decode them, and the letters came from Lord Elphinstone in 1884 with no present location given (BL Mss Eur F88 is a guess, not checked). Too short to treat as an open cipher without the original."
+ }
+]

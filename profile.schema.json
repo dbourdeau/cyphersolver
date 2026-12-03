@@ -189,6 +189,7 @@
     "fraction_read_source": {"type": "string", "description": "File(s) and unit counted, e.g. 'reading.txt: cipher tokens, [..]/? counted unread'."},
     "codes_open": {"type": "object", "description": "Nomenclator/code groups still without a value, counted separately from fraction_read (field practice calls a letter deciphered with scattered code gaps).",
      "properties": {"open": {"type": "integer", "minimum": 0}, "total": {"type": "integer", "minimum": 0}, "tokens_open": {"type": "integer", "minimum": 0}}},
+    "fraction_read_unit": {"type": "string", "enum": ["tokens", "words"], "description": "What fraction_read counts: tokens (cipher signs or letters given a value; the default) or words (cipher words read as sure). The site chip names the unit, so a word share is not shown as a sign share (26 Nov 2026)."},
     "fraction_read": {"type": "number", "minimum": 0, "maximum": 1, "description": "Share of enciphered tokens given a value (unit: cipher tokens; see fraction_read_method)."},
     "fraction_coherent": {"type": "number", "minimum": 0, "maximum": 1, "description": "Share of the enciphered text whose reading makes sense, when it differs materially from fraction_read (e.g. a complete key over a noisy transcription)."},
     "grades": {"type": "object", "properties": {"H": {"type": "integer"}, "C": {"type": "integer"}, "M": {"type": "integer"}, "I": {"type": "integer"}},
@@ -205,7 +206,8 @@
       "note": {"type": "string", "description": "What exactly, in a few words: 'GL.htm §2 key', 'Rommel 1846 key', 'PR #24'."},
       "date": {"type": "string", "description": "When: YYYY, YYYY-MM or YYYY-MM-DD."},
       "source": {"type": "string", "description": "A URL or citation for the contribution (a PR, an issue, a publication, an email)."},
-      "published": {"type": "boolean", "description": "False for a private or unpublished result (shown only as 'unpublished')."}}}},
+      "published": {"type": "boolean", "description": "False for a private or unpublished result (shown only as 'unpublished')."},
+      "covers": {"type": "string", "description": "The document this credit covers when it is not the whole target, in a few words ('the 13 Oct 1798 letter'); the page shows it after the role ('solution for the 13 Oct 1798 letter')."}}}},
     "human_check": {
           "type": "object",
           "required": ["date", "by", "passage", "result"],
@@ -220,7 +222,7 @@
         },
         "sign_check": {
           "type": "array",
-          "description": "Verification level 'AI decipherment, human-checked on a sample of signs' (method page, 18 Nov 2026). A person picked, blind, the shape they see for signs chosen by a rule written before the sheet: one boxed sign per question, options cut from the same document plus 'none / other shape', 'illegible' and 'not a sign', no gloss, reading, value or place shown, and known-answer controls mixed in. The signs are chosen because they are doubtful: a diagnostic, not a random sample. It checks sign shapes, not the key or the reading, and it never changes class, state or read_share. Not a human_check: a model may have built or scored the sheet, and model_roles says so. Minimum for the level: controls >= 2, all passed (an answer 'none / other' on a control is a failure); signs_checked >= 8 after removing answers a faulty thumbnail touched; the rule in NOTES dated before the answers.",
+          "description": "Verification level 'AI decipherment, human-checked on a sample of signs' (method page, 18 Nov 2026). A person picked, blind, the shape they see for signs chosen by a rule written before the sheet: one boxed sign per question, options cut from the same document plus 'none / other shape', 'illegible' and 'not a sign', no gloss, reading, value or place shown, and known-answer controls mixed in. The signs are chosen because they are doubtful: a diagnostic, not a random sample. It checks sign shapes, not the key or the reading. It never changes class or state (class still follows the read bar); it may move read_share only where a blind human call on a glyph's shape removes a [?] mark, and then NOTES and the solution step give the read counts before and after (owner's rule, 25 Nov 2026). A sheet with fewer than 8 target signs does not get a sign_check record: it goes to NOTES and a solution step only. Not a human_check: a model may have built or scored the sheet, and model_roles says so. Minimum for the level: controls >= 2, all passed (an answer 'none / other' on a control is a failure); signs_checked >= 8 after removing answers a faulty thumbnail touched; the rule in NOTES dated before the answers.",
           "items": {
             "type": "object",
             "required": ["date", "checker", "checker_kind", "model_roles", "signs_checked", "controls", "controls_passed", "rule"],

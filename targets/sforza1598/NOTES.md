@@ -412,6 +412,10 @@ Whole lines holding the open words cropped and read by eye (`L0-L6.png`, git-ign
 - "mamiglio", "mas…sano", "canteera", "sevala", "Miser Andremto": the line crops are legible but my token sequence for these spots
   does not align closely enough with the image to say which sign is wrong; a box-level transcription of these lines is the fix.
 
+## 15 Nov 2026: family B split off and written up
+Family B (catalogue 2629) has its own key, so it moved to `targets/sarzana1477` (one key, one entry) with its own NOTES, profile
+and write-up (`docs/sarzana1477.html`); catalogue 2629 removed. This folder keeps the work log and family C (still in progress).
+
 ## 20 Nov 2026: PR #825 integrated (36 pages of 30 records, keys and decodes; prabal-rje)
 Files: `outside_prabal-rje_2026-11-19/` (rows, key tables, decodes, frozen reads, record pages, `check.md`), the contributor's files unchanged. His nested `profile.json` is folded into `profile.json` here and removed from the folder (no checker reads a nested profile; git history keeps his, commit 5b535700b6): 30 documents, 11 parts (one per catalogue entry), 30 texts, his two credits (transcription, solution), his three steps and one step for our review; provenance "mixed".
 Everything is decoded, not read: no word division, no reading in sentences, cipher words not counted. Family A (2628) is decoded with the archive's key sheet R5347 (cart. 1597 no. 47), which he matched to it; families Z (2645), C (2630), K (2638), G (2634), E (2632), P (2643), O (2642), F (2633), L (2639) and N (2641) with keys he recovered from the ciphertext alone. R5504 p. 1 and R5505 p. 2 are his own key for family C, made independently of ours: a second key for 2630.

@@ -1,0 +1,22 @@
+# UNITÉ 49r.1
+
+## Record chains_all.json : 49r.1
+- style: "cursive Arabic-letter-like signs (sin-ha, 6-loop, ayn shapes, 9 and 4 shapes, small eight, double triangle, lam hooks); dotted-stem dividers; black ink, no red. A different alphabet from 48r.8 (which ends at the foot of 48v)"
+- red_gloss: false
+- technique_note: "49r l.4-5 right after the block: فلم تنحل الا بعد تعب كثير / لصعوبتها وفيها شيخ[?] على تلك اللغز[?] ومما ('it would not come apart except after much toil because of its difficulty ...'), then the two verses l.6-7; l.8-13: فلما نظرت حالي معه في الحل مع ظني انني فيه بارع ولي تصانيف فيه وما احللت هذه الا بعد جهد وانه حل البيتين المتقدمين مع انهما اصعب من هذه سريعا ... كما فعله ابن دنينير في مصنفه وغيره ('I solved this only with effort, while he solved the two preceding verses, harder than this, quickly ...; Ibn Dunaynir recorded easier pairs of verses in his book')."
+- notes: "The block begins mid-verse at the top of the page, and 48r.8 on the facing 48v breaks off mid-text (at ربها جملته of the 20r.8 saj'): both point to a leaf lost (or displaced) between ff. 48 and 49, which would have held the rest of 48r.8, its solution remark, the introduction of this piece and the cipher of هتفن ... سلين. The sentence 'not solved except after much toil' (49r l.4-5) refers to this block. 49r l.5 word after وفيها read شيخ[?] (perhaps شبه)."
+- fit_check: "fits exactly for the enciphered part: 42 signs = 42 letters and 12 groups = 12 words, group lengths 2,4,4,3,3,5,4,3,5,4,2,3 equal to the word lengths of شج يرجع سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع; no sign takes two letters (ر = W 4 times, ا = E 4 times, م = Z 3 times, ن = N8 3 times, و = L 3 times, ج = B6 twice, ع = A3 twice, ش = SH2 twice); ي has three signs (HM, C, SHy) and د three (Q, Q2, Hd) - homophones or variant forms. Rows 2 and 3 repeat (وما يدرين شوقا / ولا يدرين يوما). The first eight words of verse 1 (هتفن ضحى على بان بسلع سواجع كم سلين, 28 letters) have no cipher on 49r; the 70-letter, 20-word pair does not fit 42 signs. The earlier tie of these verses to 48r.8 is wrong (48r.8 is answered by 21r, see recheck file)."
+- answered: "yes"
+- plaintext.text: "هتفن ضحى على بان بسلع سواجع كم سلين شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع"
+
+## Ligne keys_eye/REPORT.md
+| 49r.1 | 42 | 42 | 42 | 18 | 7 | 100.0% / 100.0% (35 occ.) | n/a | consistent: 42 = 42, 12 groups = 12 words; ي three shapes, د two; record transcription confirmed (its Q/Q2 one shape) |
+
+## keys_eye/49r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 42
+- measures: {"signs_total": 42, "letters_total": 42, "aligned_pairs": 42, "surplus_signs": 0, "dropped_letters": [], "shapes": 18, "singleton_shapes": 7, "singletons": ["S3", "S6", "S7", "S8", "S16", "S17", "S18"], "repeated_occurrences": 35, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ي": ["S3", "S12", "S15"], "د": ["S10", "S18"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 42 signs = 42 letters, 12 groups = 12 words; one letter per shape; ي has three shapes (HM, SHy, C) and د two (Q, Hd)"
+- notes: "Rows 1-4 of image 0084_0102 (13 + 12 + 12 + 5). Plain 1x line crops and 1.6-2x zooms. The record transcription is confirmed sign for sign; its Q and Q2 are one shape (loop with a stem up-left and a tail down) and are merged here. Group and word ends coincide throughout; rows 2 and 3 have the same structure (وما يدرين شوقا / ولا يدرين يوما) with the second يدرين using Hd for د where the first has Q, and the ي of يدرين is SHy both times while يرجع has HM and دمي / يدرين (last letter) C: ي has three shapes by position (initial HM/SHy, final-ish C)."
+- fit_against_record_wording: {"record_text": "شج يرجع سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع", "record_letters": 42, "cipher_form_letters": 42, "letters_matching_in_order": 42, "differences_cipher_vs_record": [], "record_words": 12}

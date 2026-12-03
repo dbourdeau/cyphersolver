@@ -167,6 +167,12 @@
    "kind": "reading",
    "what": "R16_reading.md and R16_en.md written on the figures (words divided, v for the key's u|v, the clerk's spelling kept); word check: 428 words all carried (b24_bg_check.py). _check_reading.py on the body 0.757 (28/37); before 0.00. Set read, grade B.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key_ragazzoni_meister_full.txt applied to R16_transcription_corrected.txt, against R16_reading.md as one run. The division of the digit stream into codes is taken from the trace of the b24 decode (R16_decode_b24.txt), checked against the transcription token by token; every code is looked up in the key file afresh. In two places the adapter follows the division the reading states instead of the trace: 70 + 18 (Ambasciatore di Duca di Ferrara) and futu + a dotted 3 and 9 (the trace reads 98 Spagna). Declared second values: 29 et/che, hooked 26 che/chi. 422 of 426 words are the key's output (99.1%), 1,782 of 1,791 units; three differ by chi for che; [?futurum] was already marked. Two differences had no mark: code 70 gives 'Ambasciatore di' where the reading twice writes 'Ambasciatore'; now Ambasciator[e] (2 brackets and a header line added, no letter changed). Now every difference is marked (replay: reproduces). Limits: the transcription already carries the 16 corrected labels and the five look-alike digits, chosen with the key in hand, and the division into codes is the decode's own.",
+   "result": "worked"
   }
  ],
  "outcome": {
