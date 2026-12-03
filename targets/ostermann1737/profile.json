@@ -237,9 +237,20 @@
    "kind": "verification",
    "what": "Maintainer review (round 5) of the declared second pass (PR #1221): decode_secondpass.py re-run reproduces DECODE_secondpass.txt; freeze hashes match; v10_relabel on reading_secondpass.md gives 152 words, 4 doubtful, 0.974. The five changes are sign re-reads on a better image with shape evidence, no new key value and no supplied letter, frozen before the decode; two had support beforehand (PR #935 check, Prizmic's разведывать). Accepted as the figure of record: 148/152 = 0.974, class read in part -> read. Image not re-checked here (web.archive.org refused from the sandbox).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Write-up pass by Claude (AI agent): the four first-pass doubts the second pass did not re-examine (S06? l.4, S02? l.6, S04? l.14, S01? l.20) looked at on the Commons thumbnail enlarged x5, each read as the key has it (shape calls at 10 to 15 px, no person); replay.py written and run: the frozen key on the transcription with both layers reproduces reading_secondpass.md at 772 of 772 sign units; statistical validation recorded as not applicable (lang/ has no Russian model). No change to the reading, the key or the counts.",
+   "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-03",
+   "verdict": "not applicable",
+   "notes": "lang/ has no Russian model, so the repository's statistical validation cannot run; the held-out test (lines 17-20, 147 of 148 letters) and the shuffle control (0 of 5,000) are in the solution steps; validation.tsv is ready for a run once a Russian model exists"
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",

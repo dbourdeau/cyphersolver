@@ -1,6 +1,6 @@
 # ostermann1737: A. I. Ostermann in the Empress's name to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (O.S.), GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247)
 
-Status: in progress (write-up owed; the class is **read** since the maintainer review of 3 Dec 2026). Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, **148 of 152 words read as sense (0.974)** on the declared second pass of 4 Dec 2026 (PR #1221, archive PNG), accepted as the figure of record at review on 3 Dec 2026 (see "Maintainer review of the second pass" at the end); before it 144 of 152 (0.947) from 1 Dec 2026, and 140 of 152 (0.921) before four о-for-е slips were corrected as transcription errors on Daniel Bourdeau's decision (issue #1061). The page, ledgers and write-up are left to the maintainers (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit are done).
+Status: written up (3 Dec 2026; page `docs/ostermann1737.html`; the class is **read** since the maintainer review of 3 Dec 2026). Contributed by pull request: the key was recovered from cipher lines 1-16 alone, frozen, and used for one decode of all 20 cipher lines (strict judge 760 of 770 letters, 98.7%; held-out lines 17-20 147 of 148, 99.3%). By the README read bar, counted in words, **148 of 152 words read as sense (0.974)** on the declared second pass of 4 Dec 2026 (PR #1221, archive PNG), accepted as the figure of record at review on 3 Dec 2026 (see "Maintainer review of the second pass" at the end); before it 144 of 152 (0.947) from 1 Dec 2026, and 140 of 152 (0.921) before four о-for-е slips were corrected as transcription errors on Daniel Bourdeau's decision (issue #1061). The page, the ledgers and the catalogue removal were done on 3 Dec 2026 (24 Nov 2026: the DECODE queue entry, a held skip, and the catalogue 1247 edit).
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic): Claude Fable 5.2 the solver session, Claude Opus 5.5 the strict judge and the assembly of this folder.
 
@@ -175,19 +175,21 @@ Not a gap in the text, but open: the repository's statistical validation (`docs/
 
 ## Transcription doubts
 
-Second pass (4 Dec 2026, archive PNG; `second_pass_2026-12-04/SECOND_PASS_OBS.md`), accepted 3 Dec 2026: S16? (l.5) - read: deleted, one S16; checked: image, decode. [...] (l.16) - read: S08 т; checked: image, decode. {sup. flourish} (l.8) - read: S17 л; checked: image, decode. {sup. y} (l.15) - read: S08 т; checked: image, decode, transcription (Prizmic's reading has разведывать). S16 (l.15 g5 s8) - read: S18 в; checked: image, decode, transcription (Prizmic). S03 (l.2, l.3) - unsettled on the PNG; holes. S08?/S09? (l.8 end) - a closed full-height 8, S09. The lines below are the first pass's list.
+Each doubt of the first pass, with what settled it. Where: the second pass on the archive PNG (4 Dec 2026, not blind, an AI reader, `second_pass_2026-12-04/SECOND_PASS_OBS.md`), or, for the four it did not re-examine, a look at the Commons thumbnail enlarged x5 by Claude (AI agent) at the write-up of 3 Dec 2026, with no overlay and no person involved; the thumbnail is 713 x 1020 and these are shape calls at 10 to 15 px.
 
-Doubts were not settled against the image after the decode: by the freeze rule no sign was changed. Each is listed with what the frozen key gives. None was checked on the image after the decode, and there is no second transcription.
-
-- S06? (l.4) - read: S06 = н; checked: decode; gives "вконференцияхъ" (judge S). Image not rechecked.
-- S16? (l.5 end) - read: S16 = ъ; checked: decode; gives "хъъ", the judge's extra-ъ slip (которыхъъ): the doubtful sign is the likely cause. Image not rechecked.
-- S02? (l.6) - read: S02 = п; checked: decode; gives "впотребномъ" (judge S). Image not rechecked.
-- S09? (l.8 end) - read: S09 = и; checked: decode; gives "писа" (judge S; the reading supplies [л] from the mark above the line). Image not rechecked.
-- S04? (l.14) - read: S04 = е; checked: decode; gives "оное" (judge S). Image not rechecked.
-- S01? (l.17) - read: S01 = к; checked: decode; gives "изконстянтино" (the slip is the я, not this sign). Image not rechecked.
-- S01? (l.20) - read: S01 = к; checked: decode; gives "всячески" (judge S). Image not rechecked.
-- [...] (l.16) - illegible sign (blot); checked: decode; the sense wants т ("происходитъ"). Image not rechecked.
-- The doubtful pairs named in `SIGNS.md` (W/U, V/b, 8/y, x/X, D/A, p/n, q/Y) were not marked sign by sign; the six о-for-е slips fall on the W/U pair.
+- S16? (l.5 end) - read: one S16, the doubled sign deleted; checked: image (archive PNG), decode; three legs under one bar running on to the divider, so которыхъ, not хъъ.
+- S09? (l.8 end) - read: S09 = и, a closed full-height 8; checked: image (archive PNG), decode; gives писа, to which the mark above the line adds л.
+- {sup. flourish} (l.8) - read: S17 = л, raised, with a trailing flourish; checked: image (archive PNG), decode; same shape as the S17 at the end of l.7.
+- S16 (l.15 g5 s8) - read: S18 = в (two legs, not three); checked: image (archive PNG), decode, transcription (Prizmic has разведывать).
+- {sup. y} (l.15) - read: S08 = т, raised; checked: image (archive PNG), decode, transcription (Prizmic has разведывать); the ь is the scribal convention, not a sign.
+- [...] (l.16) - read: S08 = т, a heavily inked sign; checked: image (archive PNG), decode; gives происходитъ.
+- S03 (l.2 подтв-о-рждаютца and l.3 сп-о-рсицкимъ) - read: unsettled, held as holes; checked: image (Commons thumbnail and archive PNG), decode; a minim sign on a base bar, neither a clear three-leg S03 nor the narrower S04; the blind human check of 28 Nov 2026 saw е, the project's check of 24 Nov a three-minim sign.
+- S06? (l.4) - read: S06 = н; checked: image (Commons thumbnail x5, write-up look), decode; a two-hump w-shaped sign like the clear S06 in the same group; gives вконференцияхъ.
+- S02? (l.6) - read: S02 = п; checked: image (Commons thumbnail x5, write-up look), decode; the open-bowled б-shape, not the closed bowl of S01; gives впотребномъ.
+- S04? (l.14) - read: S04 = е; checked: image (Commons thumbnail x5, write-up look), decode; two minims on a base bar, the S04 shape; gives оное.
+- S01? (l.17) - read: S01 = к; checked: image (archive PNG, second pass: dark filled bowl, S01 or S02 by shape), decode; к gives изконстянтинополя (the slip in that word is the я, not this sign).
+- S01? (l.20) - read: S01 = к; checked: image (Commons thumbnail x5, write-up look), decode; a closed-bowl sign before the final и; gives всячески.
+- Pairs W/U, V/b, 8/y, x/X, D/A, p/n, q/Y (`SIGNS.md`) - read: not marked sign by sign in the first pass; checked: image, decode; the six о-for-е places on W/U were each examined (four corrected on 1 Dec 2026 after the blind human check, two unsettled above); the other pairs gave no word that does not read, and the second pass compared each changed sign with sure signs of its label on the same leaf.
 
 ## Escalation
 
