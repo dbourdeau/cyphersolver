@@ -26,8 +26,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 RANGES = [(6, 53), (54, 77), (78, 101), (102, 125), (126, 149), (150, 173), (174, 197), (198, 217)]
 OWN_PAGE = {'48r.8': 'ljs51f48r', '106v.6': 'qaysarani1350'}
-MERGE = {'46v.11': '46v.11+13r.1', '13r.1': '46v.11+13r.1', '20r.8': '20r.8+47r.1', '47r.1': '20r.8+47r.1'}
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
+EXTERNAL = {'12v.8', '12v.11'}  # plaintext not in the volume, found outside it (solve_12v/REPORT.md, 1 Dec 2026)
+MERGE = {'46v.11': '46v.11+13r.1', '13r.1': '46v.11+13r.1', '20r.8': '20r.8+47r.1', '47r.1': '20r.8+47r.1',
+         '3v.12': '3v.12+49r.1', '49r.1': '3v.12+49r.1'}
+SITE = 'https://cyphersolver.com/'
 
 
 def img(r):
@@ -79,11 +81,11 @@ for r in recs:
         signs, how = int(kd['signs']), f'by-eye record keys_eye/{did}.json'
     else:
         signs, how = sum(int(x['signs_total']) for x in rr), 'chain record (by-eye count on the master)'
-    if did == '30v.7': signs, how = 81, 'by-eye recount in recheck_unanswered.jsonl (the record total 95 was the segmenter count)'
     if did == '20r.8+47r.1': how += ' (the record of 20r.8 counted 21r l.1-5, which belong to 48r.8)'
     ans = rr[0]['answered']
     if did == '46v.11+13r.1': ans = 'yes'
     if did == '20r.8+47r.1': ans = 'yes'
+    if did == '3v.12+49r.1': ans = 'yes'
     state = {'yes': 'read', 'partial': 'read in part', 'no': 'not read'}[ans.split()[0]]
     # a by-eye key that aligns the cipher with the plaintext (at least 95% of the signs) shows the plaintext answers it
     # in full, whatever the record's first fit check said (2r.4, 7r.5, 7v.12, 10v.1, 12r.8 ...)
@@ -317,14 +319,22 @@ for d in docs:
     pl = ['separate paragraph'] + (['interlinear'] if d['red'] else [])
     if d['state'] == 'not read': pl = ['interlinear'] if d['red'] else ['none']
     pt, src = plaintext(d)
+    if d['id'] in EXTERNAL:
+        # no plaintext in the volume; the clear text was found outside it (solve_12v/REPORT.md)
+        pl = ['unrelated source']
+        src_text = ('No plaintext in the volume (the compiler: "he solved it and wrote nothing on it"). The clear text, '
+                    'a verse of Abd al-Samad ibn al-Muadhdhal (d. c. 240/853), was found by this project in a poetry '
+                    'corpus (solve_12v/REPORT.md); ' + src[:160])
+    else:
+        src_text = ("The compiler's plaintext after the cipher: " + src[:240]) if pt else None
     PD.append({
         'id': d['id'], 'read': d['state'],
         'shelfmark': 'University of Pennsylvania, Kislak Center, LJS 51, ' + ', '.join('f. ' + f for f in d['folios']) + f" (OPenn image 0084_{d['image']:04d})",
         'date': 'text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: "14--")',
         'year': 1350, 'country': 'Egypt or Syria (Mamluk sultanate)', 'language': 'Arabic', 'pages': len(d['folios']),
-        'cleartext_in_document': 'separate passages',
+        'cleartext_in_document': 'none' if d['id'] in EXTERNAL else 'separate passages',
         'plaintext': {'location': pl, 'partial': d['state'] != 'read',
-                      'source': ("The compiler's plaintext after the cipher: " + src[:240]) if pt else ('No plaintext in the volume' + (' (a red gloss survives, mostly unread)' if d['red'] else '') + '.')},
+                      'source': src_text if src_text else ('No plaintext in the volume' + (' (a red gloss survives, mostly unread)' if d['red'] else '') + '.')},
         'length': {'tokens': d['signs'], 'unit': 'symbols', 'measured': False},
         'transcription': {'by': 'llm from images', 'source': 'OPenn master TIFF, 2339 x 2959 px; texts/cipher_%s.md' % d['range'],
                           'image_quality': 'poor' if d['id'] == '1r.2' else 'good',

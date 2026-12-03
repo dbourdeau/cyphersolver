@@ -560,6 +560,15 @@
    ],
    "what": "Integration review of PR #885 (AI agent, for the maintainers; not a person): the three No. 85 texts decoded again from the M97 sheet transcription with a separate lookup (key_we028_no85.tsv agrees with the sheet on all 90 rows; the output equals the code-sheet blocks of the three decryption files), the readings read as sentences against Ford's clear text on each side, the word counts recounted (15 of 17, 19 of 23, 50 of 55). reading_review grade B recorded on the three texts. The film was not looked at in this pass; frame 0196 has not been checked by anyone but the contributor's agents.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (Andrew Beling's proposal, morris1813 PR #200): code_table.tsv 251 u (universally), M -> son, H; 257 soon, C -> speci, H, from the M97 roll 13 code sheet (frames 1056-1057, Beling's transcription in ../morris1813/beling/key/); added to overrides.tsv. 251 u rested on one group at M35 roll 3 frame 0198 that probably reads 451; 1076.251 sea-son at 0173 fits son. 257 speci fits speci-al (0190), spec-ulations (0187) and e-speci-ally in Everett and Crawford; 'soon' at 0103 (257 with the doubling cross: son -> soon written with a 7?) and 0188 (unmarked) is an anomaly of unproven cause. Frames not seen here (catalog.archives.gov refused by the session proxy, 1 Dec 2026). The jqa readings and counts are not re-derived from the table and do not change; the decryption files of crawford1813 and everett1825 still print 257=soon in e-[257]-ally and will read speci when regenerated.",
+   "result": "worked"
   }
  ],
  "outcome": {

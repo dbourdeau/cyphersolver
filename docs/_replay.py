@@ -152,6 +152,9 @@ def compare(label, words, text, poly, divided):
         u = units[cu[mi]]
         if u['b'] - u['a'] == 1 and y in polyset.get(u['unit'], ()):
             return 'poly'
+        if u['b'] - u['a'] > 1 and any(len(alt) == u['b'] - u['a'] and alt[mi - u['a']] == y   # a word value: esta/este
+                                       for alt in polyset.get(u['unit'], ())):
+            return 'poly'
         return 'sub'
     mk = [kind(i) for i in range(len(mech))]
     changed = True                      # a deleted run next to a hole is part of the hole
@@ -285,6 +288,7 @@ def compare(label, words, text, poly, divided):
 
 def run(folder, write=True):
     tdir = os.path.join(ROOT, 'targets', folder)
+    forget_target_modules()
     spec = importlib.util.spec_from_file_location('replay_' + folder, os.path.join(tdir, 'replay.py'))
     ad = importlib.util.module_from_spec(spec); sys.path.insert(0, tdir); spec.loader.exec_module(ad)
     sys.path.pop(0)
@@ -337,6 +341,16 @@ def run(folder, write=True):
     with open(os.path.join(tdir, 'replay.json'), 'w', encoding='utf8', newline='\n') as f:
         json.dump(summary, f, ensure_ascii=False, indent=1); f.write('\n')
     return summary, rows
+
+
+def forget_target_modules():
+    """Drop modules imported from targets/ folders (decode.py, decrypt.py ...): several targets have a module of the
+    same name, and a run over many targets must not hand one target's module to the next."""
+    tdirs = os.path.join(ROOT, 'targets') + os.sep
+    for name, mod in list(sys.modules.items()):
+        f = getattr(mod, '__file__', None) or ''
+        if os.path.abspath(f).startswith(tdirs):
+            del sys.modules[name]
 
 
 def has_adapter(folder):

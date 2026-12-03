@@ -162,6 +162,12 @@
    "kind": "access",
    "what": "Integration of PR #831: CMXV.15.1430.3-3 filed here (one key, one entry); its files stay in ../duron1911/siblings/ and are referenced; own decode from key.tsv repeated, equal to the filed decryption. The four other Hernández-card telegrams of PR #831 (1420.5-6, 10 sure words of 19; 1420.6-6, 1432.3-4 and 1447.1-3, decoded, not read) are not filed here: they would make this target read in part, and that is the owner's decision.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "sibling key",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1087), applied by Claude (AI agent) for him: Ashton Allen's readings of three outgoing González Garza documents with this card (CMXV.15.1432.4-4, 29 Mar: 1 of 2 coded words sure, hombr{e}s a hole; 15.1437.1, 30 Mar: 7 of 7; 17.1672.2-2, 1 Apr: 2 of 2) held with the sibling telegrams in ../duron1911/siblings/allen/ (transcriptions copied from his linked file, decode.py, decryption, readings), not filed in this profile; class read unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -203,6 +209,13 @@
     "note": "the pencil decipherment of the time at the head of CMXV.15.1430.3-3 ('Total 160 h - Diga si viene refuerzo y')",
     "date": "1911",
     "published": false
+   },
+   {
+    "who": "allen",
+    "role": "solution",
+    "date": "2026-11-29",
+    "note": "readings of three outgoing González Garza documents with the Hernández card (CMXV.15.1432.4-4, 15.1437.1, 17.1672.2-2; 1 of 2, 7 of 7 and 2 of 2 coded words sure), with OpenAI Codex; held with the sibling telegrams in ../duron1911/siblings/allen/, not filed in this profile (decision of 1 Dec 2026)",
+    "source": "issue #1087 (dbourdeau/cyphersolver)"
    }
   ],
   "gaps": [

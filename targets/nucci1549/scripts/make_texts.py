@@ -17,6 +17,26 @@ TARGET = HERE.parent
 sys.path.insert(0, str(TARGET / 'nucci_round3' / 'scripts'))
 import r3_decode as D  # noqa: E402
 
+# Addendum of 1 Dec 2026 (decision by Daniel Bourdeau): pairs added on top of the frozen round-3 table, which
+# stays unchanged. table_addendum_2026-12-01.json holds 4^ 0 = non (supported 2 of 2 on a held-out portion, #1070).
+import json as _json  # noqa: E402
+ADDENDUM = TARGET / 'table_addendum_2026-12-01.json'
+_frozen_load = D.load
+
+
+def _load_with_addendum(fn=None):
+    table, rules = _frozen_load(fn)
+    table, rules = dict(table), dict(rules)
+    if ADDENDUM.exists():
+        add = _json.load(open(ADDENDUM, encoding='utf-8'))
+        table.update(add.get('table', {}))
+        rules.update(add.get('pair_rules', {}))
+    return table, rules
+
+
+D.load = _load_with_addendum
+D.EXP.setdefault('NON', 'non')
+
 PAGES = [
     ('S_394A_1150r', 'ASF MdP 394 A c. 1150r (to Pagni, Venice, 23 Oct 1549); decipherment of the time on c. 1151r; build page of both tables'),
     ('S_394A_1152r', 'ASF MdP 394 A c. 1152r (to Pagni, Venice, 23 Oct 1549); decipherment of the time on c. 1153r; build page of both tables'),
@@ -32,8 +52,8 @@ def main():
     out_dir.mkdir(exist_ok=True)
     for page, label in PAGES:
         rows = ['# ' + label,
-                '# Decoded with nucci_round3/table_r3_frozen.json (round 3, frozen 21:24:44 UTC 28 Nov 2026) by make_texts.py.',
-                '# Plain letters from the table; [che] [per] [vs] word signs (vs = the title V.S. / S. Ex. / V. Ecc.a); ? = symbol not in the table.',
+                '# Decoded with nucci_round3/table_r3_frozen.json (round 3, frozen 21:24:44 UTC 28 Nov 2026) plus table_addendum_2026-12-01.json (4^ 0 = non) by make_texts.py.',
+                '# Plain letters from the table; [che] [per] [non] [vs] word signs (vs = the title V.S. / S. Ex. / V. Ecc.a); ? = symbol not in the table.',
                 '# Not checked by a person.']
         for ln, toks in D.line_tokens(page):
             u = D.units(toks, table, rules)
@@ -48,7 +68,7 @@ def write_validation():
     """validation.tsv for docs/_validate.py: every token of the five pages with its round-3 table value
     ('?' for a symbol not in the table; the pair 4^ 5 = per is written on its first token, the 5 as a null '-')."""
     table, rules = D.load()
-    exp = {'CHE': 'che', 'PER': 'per', 'VS': 'vs', 'SEX': 'vs'}
+    exp = {'CHE': 'che', 'PER': 'per', 'VS': 'vs', 'SEX': 'vs', 'NON': 'non'}
     rows = ['# model: it-cinquecento',
             '# source: round-3 frozen table (nucci_round3/table_r3_frozen.json) applied to the settled transcriptions of the five pages',
             '# note: made by scripts/make_texts.py after both held-out tests; 394 A cc. 1150r, 1152r and 395 c. 130r are build pages']

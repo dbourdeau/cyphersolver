@@ -6,7 +6,7 @@ from shapely.geometry import Polygon,Point,LineString
 from shapely.prepared import prep
 from PIL import Image,ImageFilter
 from faces import L
-OUT='../../../docs/ljs51-book/voynich'
+OUT='../../../docs/library/voynich'
 BW,BH=450,650
 HOLE_LEAVES={'v129b'}   # the only see-through holes found: f72r1 (and f72v1 behind it)
 def loops(mask450x2):

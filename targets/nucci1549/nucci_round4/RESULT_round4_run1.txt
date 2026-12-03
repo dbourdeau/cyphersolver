@@ -1,0 +1,29 @@
+lines 40 | seen part L01-L16 symbols 524 | held-out symbols 767 | reference letters (whole) 1578
+split: r3 decode of L01-L16 ends at reference letter 580 of 1578; held-out reference starts at 520 (1058 letters)
+reported only: S(r3) on L01-L16 against the whole reference = 0.873 (Brice reported 0.821 with his own transcription and reading)
+
+held-out decode, round-4 table:
+ootalcosachecomesugugendpmicheotobnoeprimapermorirsidifamechemaisiadialodperafanoasiacheimperialechepoperimamoriadiuperamecheuoleoibeneficidafranzesiecheetuo?ouoltoavsoiolointerogatosopredicioconchefonoamentoegliabiin?otantasperanperaemparispstoelditotuteleuoltiche??abiotobuonoaopreoodiseeamicienosooiuaoalicomevsooaopariafareuenendodi?o?pocaoionicheoiaotpeoanvsosipotriafarepatronedigenouacheotto??psinpenooiochesapivsoeaouelocheioodperoaocopereoosiulteoperanavsoancochescipionecomemosodperinonsenecontenoareeooioopoopoperacheotperanpereelodicerensafondamenooancochevsoigisaediimbasciatorepl?pascan?speoperanpereioootutonnenienteetute?ilorocomeloromedeoimieueeioaoaiio?eouisoo??vso?gliamandaoaineperisoadiunao?adeluoleopersiopacifica?folvsecheeooriaperfinolooopaciopasa?oeuascreuerquestoloooprateni?oandoppoperacioaueredascriueree?uemaperancoranonolenoitoaltro
+
+held-out decode, round-3 table:
+ootalcosachecomesugugendpmicheotobnoeprimapermorirsidifamechemaisiadialodperafanoasiacheimperialechepoperimamoriadiuperamecheuoleoibeneficida?echeetuo?ouoltoavsoiolointerogatosopredicioconchefonoamentoegliabiin?otantasperanperaemparispstoelditotuteleuoltiche??abiotobuonoaopreoodiseeamicienosooiuaoalicomevsooaopariafareuenendodi?o?pocaoionicheoiaotpeoanvsosipotriafarepatronedigenouacheotto??psinpenooiochesapivsoeaouelocheioodperoaocopereoosiulteoperanavsoancochescipionecomemosodperichepsenecontenoareeooioopoopoperacheotperanpereelodicerensafondamenooancochevsoigisaedi?pl?pascan?speoperanpereioootutonnenienteetute?ilorocomeloromedeoimieueeioaoaiio?eouisoo??vso?gliamandaoaineperisoadiunao?adeluoleopersiopacifica?folvsecheeooriaperfinolooopaciopasa?oeuascreuerquestoloooprateni?oandoppoperacioaueredascriueree?uemaperancorachepolenoitoaltro
+
+held-out reference:
+odisuopugnoglihamandatoeconnissunosuoaltroamicosoiochenonhadettotalcosachecomesoggiugnendomicheottobonoprimapermorirsidifamechemaisiadialtrafantasiacheimperialecheprimamorriadifamecheuolessibenefitiidafranzesietchetuttouoltoauostraeccellentiaiolhointerrogatosopradiciconchefondamentoeglihabbiinquellatantasperanzaetmiharispostoeldittotutteleuoltecheilducadifiorenzahabbiottobonoappressodiseetamiciemiuassallicomesuaeccellentiasaperiafareuenendoliquelleoccasionichesiaspettanosuaeccellentiasipotriafarepadronedigenouachetuttoquellochepossinopensoiochesapiuostraeccellentiaeaquellocheiotrouocredosiuolteuanoauostraeccellentiaancorchescipioneconmemostrinonsenecontentareesoiosoprachesperanzeelodicesenzafondamentoancorchecardinalidighisaetdiferraralopascessinodisperanzeiosotuttoetnonnienteettuttifattilorocomeloromedesimietueggioassailorolettereethouistoquellacheuostraeccellentiaglihamandatainrispostadunasuadeluolersipacificarecolsignordomenicodoriaperfinolospacciopassatoloscriuerequestoiloropratichepensandosopracichanchedauerpimaperancoranonhosentitoaltro
+
+S(r4) = 0.767; its controls max 0.304, mean 0.262
+S(r3) = 0.766; its controls max 0.298, mean 0.252 (reported only)
+S(r4) - S(r3) = +0.001 (reported only)
+RULE 1 (S(r4) >= 0.70 and above all 1000 controls): PASS
+Brice's rule (S >= 0.85 and S >= best control + 0.30), reported only: fail
+
+RULE 2, per proposal (hit: aligned reference span within floor(len/3) edits of the expansion):
+  4^ 0   occurrences 2, hits 2 -> supported
+    unit 435: 4^ 0 -> 'non' | aligned reference 'non' | hit | context 'necomemosodperinonsenecontenoaree'
+    unit 748: 4^ 0 -> 'non' | aligned reference 'non' | hit | context 'e?uemaperancoranonolenoitoaltro'
+  6^ 5   occurrences 0, hits 0 -> not met (no occurrence)
+  2^     occurrences 1, hits 0 -> not settled
+    unit 510: 2^ -> 'imbasciatore' | aligned reference 'isaetdiferrar' | miss | context 'ochevsoigisaediimbasciatorepl?pascan?speop'
+  16^    occurrences 1, hits 1 -> not settled
+    unit 121: 16^ -> 'franzesi' | aligned reference 'franzesi' | hit | context 'oleoibeneficidafranzesiecheetuo?ouolto'
+  82^    occurrences 0, hits 0 -> not met (no occurrence)

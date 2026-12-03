@@ -34,6 +34,26 @@ TARGET = HERE.parent
 sys.path.insert(0, str(TARGET / 'nucci_round3' / 'scripts'))
 import r3_decode as D  # noqa: E402
 
+# Addendum of 1 Dec 2026 (decision by Daniel Bourdeau): pairs added on top of the frozen round-3 table, which
+# stays unchanged. table_addendum_2026-12-01.json holds 4^ 0 = non (supported 2 of 2 on a held-out portion, #1070).
+import json as _json  # noqa: E402
+ADDENDUM = TARGET / 'table_addendum_2026-12-01.json'
+_frozen_load = D.load
+
+
+def _load_with_addendum(fn=None):
+    table, rules = _frozen_load(fn)
+    table, rules = dict(table), dict(rules)
+    if ADDENDUM.exists():
+        add = _json.load(open(ADDENDUM, encoding='utf-8'))
+        table.update(add.get('table', {}))
+        rules.update(add.get('pair_rules', {}))
+    return table, rules
+
+
+D.load = _load_with_addendum
+D.EXP.setdefault('NON', 'non')
+
 SPLIT_WORD = 'tornare'  # 130r ends at "ci uole|re"; 130v begins "re tornare" (nucci_round3/PROTOCOL_round3.md)
 
 PAGES = [

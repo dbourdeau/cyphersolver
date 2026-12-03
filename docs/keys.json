@@ -4689,11 +4689,11 @@
   },
   {
    "id": "k-vaudreuil1757-272",
-   "label": "Vaudreuil's first numerical sheet of 1757 (ANOM COL C11E 10, sheet e001295272)",
+   "label": "The Marine ministry's deciphering table for Montcalm, 1758 (code I), ANOM COL C11E 10 f.288, LAC e001295272",
    "kind": "archive key",
-   "by": "Vaudreuil (governor of New France)",
-   "year": 1757,
-   "note": "The other numerical sheet of the 1757 pair; it gives nonsense on the letter of August 1760."
+   "by": "the Marine ministry",
+   "year": 1758,
+   "note": "Identified and transcribed in targets/montcalm1758i (covering sheet e001295271: \"Canada 1758 / Chiffre avec M. le Mis de Montcalm ... Déchiffrant\"); filed in the same volume as Vaudreuil's table. Tried on vaudreuil1760's letter of August 1760 and rejected; tested blind on montcalm1758c, not confirmed."
   },
   {
    "id": "k-tomokiyo-este",
@@ -4701,7 +4701,7 @@
    "kind": "scholar's key",
    "by": "Satoshi Tomokiyo (Cryptiana)",
    "year": 1584,
-   "note": "Homophonic symbol alphabet with nulls and a few code words (Roy, le pape, qui, Monsieur), reconstructed by Tomokiyo from Luigi d'Este's letters to Villeroy in fr. 16041-16042 (Cryptiana henryiii.htm). Applied by Brice Dudout to Colbert 338 pp. 523, 517, 518 and 513 and to fr. 16041 f. 271 with new shape names and a few changes (targets/este1585/key.tsv, key-p517.tsv, key-p518-513.tsv, key-f16041-271.tsv). The code word y = Spain is given by the margin decipherment of Colbert 338 p. 513 and the clear copy on p. 515."
+   "note": "Homophonic symbol alphabet with nulls and a few code words (Roy, le pape, qui, Monsieur), reconstructed by Tomokiyo from Luigi d'Este's letters to Villeroy in fr. 16041-16042 (Cryptiana henryiii.htm). Applied by Brice Dudout to Colbert 338 pp. 523, 517, 518 and 513 and to fr. 16041 ff. 271, 272 r and 272 v with new shape names and a few changes (targets/este1585/key.tsv, key-p517.tsv, key-p518-513.tsv, key-f16041-271.tsv, key-f16041-272r.tsv, key-f16041-272v.tsv). The code word y = Spain is given by the margin decipherment of Colbert 338 p. 513 and the clear copy on p. 515."
   },
   {
    "id": "k-burr1804",
@@ -4894,7 +4894,15 @@
    "kind": "rebuilt here",
    "by": "WAINUT",
    "year": 1912,
-   "note": "21 cipher letters for Spanish, the same in X-1.3.207.1 and X-1.3.239.1; two cipher letters stand for two plain letters (n = t or u, u = n or w). Recovered from the ciphertext by annealing with Spanish 4-grams and finished by hand; frozen on the first telegram it read 58 of the 60 covered letters of the second, none wrong (key partial: values t = z and l = h rest on one or two occurrences)."
+   "note": "21 cipher letters for Spanish, the same in X-1.3.207.1 and X-1.3.239.1; two cipher letters stand for two plain letters (n = t or u, u = n or w). Recovered from the ciphertext by annealing with Spanish 4-grams and finished by hand; frozen on the first telegram it read 58 of the 60 covered letters of the second, none wrong (key partial: values t = z and l = h rest on one or two occurrences in the telegrams; both are on the period key sheet). Confirmed after the solve by the period key sheet CEHM X-1.24.2918.1, sheet 3 (k-cehm-x1-24-2918-3; Brice Dudout, PR #1139)."
+  },
+  {
+   "id": "k-cehm-x1-24-2918-3",
+   "label": "\"Claves para comunicarse\", sheet 3, headed for Ing. Ignacio L. de la Barra (CEHM-Carso X-1.24.2918.1)",
+   "kind": "archive key",
+   "by": "unknown (papers of Francisco León de la Barra)",
+   "year": 1912,
+   "note": "Typed simple-substitution alphabet, plain to cipher, with ch, ll and rr as digits; one of four sheets (for F. I. Madero, Manuel Calero, Ignacio L. de la Barra, Ernesto Madero), undated. Transcribed by Brice Dudout (targets/mundic1912/dudout/key_sheet3.tsv, PR #1139); image not reproduced. Applied mechanically it gives the 150 letters of the Mundic telegrams within the published alternatives: it confirms the key recovered from the ciphertext (found after the solve)."
   },
   {
    "id": "k-delabarra1913",
@@ -5676,6 +5684,143 @@
    "by": "WAINUT; extended by Andrew Aymeloglu",
    "year": 1544,
    "note": "Built by aligning c. 103r with the decipherment on c. 104r, frozen (key_frozen.tsv), tested blind on c. 109r against c. 107 (86.0% letter agreement against a shuffled-table maximum of 40.5%); Andrew Aymeloglu added code values from the register Barb. lat. 5792 (aymeloglu/key.tsv)."
+  },
+  {
+   "id": "k-nucci1549",
+   "label": "Medoro Nucci's figure table of 1549-1551: single-figure vowels, two-figure consonants opened by 1, 3 or 8, dotted word signs, rebuilt by AI agents on a task and rules set by Andrew Beling",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1549,
+   "note": "Rebuilt by alignment from the decipherments of the time on ASF MdP 394 A cc. 1151r, 1153r and 395 c. 131r in two frozen rounds; held-out tests S 0.865 (395 c. 130r lines 1-10) and 0.773 (395 c. 130v), best of 1,000 shuffled tables 0.308 and 0.314; the pair 4^ 0 = non added on 1 Dec 2026 (Brice Dudout's proposal, supported on 401 c. 177); eighteen dotted signs open; key partial (targets/nucci1549/nucci_round3/table_r3_frozen.json)."
+  },
+  {
+   "id": "k-vind1647",
+   "label": "Holger Vind, Copenhagen 1647: reciprocal letter substitution, twelve pairs (recovered by Andrew Beling with AI agents)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling",
+   "year": 1647,
+   "note": "Recovered from the ciphertext alone with a hill-climbing solver and letter 4-gram models; the rare signs set by the reciprocal pairing and the sense. Pairs a-x, b-y, c-z, d-h, e-p, f-o, g-n, i-m, k-l, q-r, t-u, s-w. targets/vind1647/key.tsv."
+  },
+  {
+   "id": "k-fuensalida1688",
+   "label": "Carnero's secretariat cipher to Fuensalida, 1688-1690: nomenclator with syllables and vowel pairs, K5 (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1688,
+   "note": "347 entries learnt from 23 cipher letters of AHNOB FRIAS,C.61 and their translations of the time; not validated at the project's bar. targets/fuensalida1688/K5.tsv."
+  },
+  {
+   "id": "k-binasco1592",
+   "label": "Binasco's cipher, Genoa 1592: numeric syllabary in rows of five with a letter nomenclator (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1592,
+   "note": "Learnt from AGS EST,LEG,1424,78 with its decipherment 1424,79, then 1424,2/1 and 1424,76/77; four codes from the margins of 1424,70; not validated at the project's bar. targets/binasco1592/key_v2.json."
+  },
+  {
+   "id": "k-wellington1922b-nl",
+   "label": "Wellington number-letter key, 1922: one sign per letter (A-N reversed, 24-37 for A-N, 02-09 and 8-1 for O-V, 12 for Y), rebuilt by Andrew Beling with AI agents",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1922,
+   "note": "Rebuilt from the plain-text slips filed with CEHM-Carso DCXXI.6.624.1 and 7.657.2 (cribs), then tested frozen on the held-out DCXXI.7.647.1 against its own slip: 98.8% of 258 signs, best of 1,000 permuted keys 34.9%. Not an independent break. targets/wellington1922b/key_v1.tsv."
+  },
+  {
+   "id": "k-wellington1922b-red",
+   "label": "Shift key 4-3-2 over the 27-letter Spanish alphabet, red runs of the Wellington letter of 7 Nov 1922, rebuilt by Andrew Beling with AI agents",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1922,
+   "note": "Plain = cipher shifted back 4, 3, 2 repeating, the cycle starting at each run. Fitted on four red runs of DCXXI.7.657.2 paired with names of its slip, tested frozen on the other 15 runs: 80.0% of 165 letters, next best triple 60.6%. The family of Narváez's key 313, another key."
+  },
+  {
+   "id": "k-grassebouille1779-k8",
+   "label": "Bouillé's cipher of 1778-1782, key K8 (K6 extended from three cipher/plain pairs and a held-out pair)",
+   "kind": "rebuilt here",
+   "by": "cyphersolver (Brice Dudout)",
+   "year": 1778,
+   "note": "K6 extended by aligning three contemporary cipher/plain pairs of ANOM C8 A 79-81 (K7, 509 values, frozen), validated on the held-out 'Mémoire sur la campagne prochaine' of 14 Sept 1781 (0.889 of characters, controls at most 0.089), then completed with that pair as K8 (targets/grassebouille1779/key.tsv)."
+  },
+  {
+   "id": "k-gustavian1790",
+   "label": "Gustavian code of 1790: three- and four-figure code in alphabetical series, partial key rebuilt by Brice Dudout",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1790,
+   "note": "161 values learnt from the contemporary decipherment of Uppsala UB F 508 view 823 and the glosses of F 493 no. 106 (Cazal, 1790); frozen before one held-out measurement (issue #1023). targets/armfelt1791/dudout/frozen/gel/KEY-v1.tsv."
+  },
+  {
+   "id": "k-flak1940-houtrouw",
+   "label": "Luftgaukommando VII and Flak Command Black Forest double transposition, nineteen days 9 April to 1 June 1940: daily key pairs of 17 to 29 columns (recovered by Jacob Houtrouw)",
+   "kind": "rebuilt here",
+   "by": "Jacob Houtrouw, with AI models",
+   "year": 1940,
+   "note": "Recovered by known-plaintext search with the clear copy of each message on the reel as the crib (issue #602); the project decoder gives his plain texts on all nineteen days. targets/flak1940/houtrouw/keys.txt."
+  },
+  {
+   "id": "k-flak1940-las7",
+   "label": "Luftgaukommando VII double transposition, 28 May 1940 (26 and 23 columns) and second message of 9 April 1940 (21 and 18 columns) (recovered by Seiji Sakurai)",
+   "kind": "rebuilt here",
+   "by": "Seiji Sakurai (GitHub las7), with Claude",
+   "year": 1940,
+   "note": "Recovered by known-plaintext search on the recipient clear copies, frames 0906 and 1120 (issues #1152, #1153); the project decoder gives both decryptions with 0 differences. targets/flak1940/las7/keys.txt."
+  },
+  {
+   "id": "k-eugenie1859-apples",
+   "label": "Napoleon III / Empress Eugenie code E: key of 232 groups (Jimmy Apples)",
+   "kind": "scholar's key",
+   "by": "Jimmy Apples, with GPT 6 Astra and Opus 5.5",
+   "year": 1859,
+   "found": 2026,
+   "note": "Another decipherment of the same code from the ciphertext alone, by his statement, published on X on 5 Oct 2026 (issue #1157); 211 of the 228 groups shared with Lasry key agree. targets/eugenie1859/apples/key.tsv."
+  },
+  {
+   "id": "k-dudout-villeneuve1737maurepas-k2",
+   "label": "Villeneuve's nomenclator to Maurepas, 1737 (key K2), rebuilt by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1737,
+   "note": "Numeric nomenclator 1-499 (letters with homophones, syllables, some words; 318 a null), fitted on the period interlinear decipherments of Villeneuve's letters of 9 and 29 Jul 1737 in Archives nationales AE/B/I/414. Not validated: the held-out test of its forerunner K1 failed (0.661 against a bar of 0.85)."
+  },
+  {
+   "id": "k-dudout-heinsberg1469",
+   "label": "Heinsberg sign alphabet, 1469, recovered by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1469,
+   "note": "Simple substitution of about 21 invented signs for German letters, word division kept; one stroke sign read d or b, one h or ch, one u or v. Recovered from letter 1 (Landesarchiv NRW AA 0582 B 2 fol. 120) by frequent words, frozen and tested on letter 2 (fol. 121): lexical coverage 0.580 / 0.548 against at most 0.073 for 200 permuted keys, pre-registered verdict partial."
+  },
+  {
+   "id": "k-dudout-courtin1657",
+   "label": "Courtin's nomenclator to Charles X Gustav, 1657, rebuilt by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1657,
+   "note": "French nomenclator of one- and two-figure numbers with or without a mark above (letters, syllables, words); 78 values rebuilt by hand from cribs in the clear text of images 068-069 of Riksarkivet R0003500 and frozen, 8 more added after the freeze. Not validated: the pre-registered held-out test on image 070 failed (S1 0.814 against 0.85)."
+  },
+  {
+   "id": "k-decode-r4201",
+   "label": "Riksarkivet Chifferklaver låda II 82 (DECODE R4201), cover names of Cyprianus Bullenkopf",
+   "kind": "DECODE key record",
+   "by": "'Cyprianus Bullenkopf' (folder: C. von Below)",
+   "year": null,
+   "note": "German memorial to the Reichs-Canzler proposing about 25 cover letters, signs and cover names for princes, states and the Hanse towns (Creditor 1-6 = Lübeck ... Wismar). Dated 1657 on the archive folder; the princes named point to before 1632 (Sigismund III d. 1632; Hans Albrecht II d. 1636; inference, not checked in the literature)."
+  },
+  {
+   "id": "k-salvius1633",
+   "label": "Johan Adler Salvius to Oxenstierna, 1633: two-digit alphabet, nulls and nomenclator, partial table from the glosses of the time",
+   "kind": "rebuilt here",
+   "by": "Prabal Gupta, with AI agents",
+   "year": 1633,
+   "note": "116 rows rebuilt from the contemporary interlinear glosses on R4338 (pp. 1-2) and R4340 (p. 3): 29 letters and 4 nulls glossed, 20 letters and 8 nulls inferred from their blocks, 55 glossed codes. targets/oxenstierna1633/key.tsv."
+  },
+  {
+   "id": "k-landsberg1677",
+   "label": "Key of Landsberg's letters to the Westphalian envoys at Vienna, 1677: letter-number alphabet and 101 numbered words",
+   "kind": "contemporary key",
+   "by": "",
+   "year": 1677,
+   "note": "Key sheet bound in the same volume, Landesarchiv NRW Abt. Westfalen W 004 (Msc. VI) Nr. 119, image 133: one two-figure number per letter (A 10 ... Z 56), 101 numbered word codes (2-126), four word signs and six nulls. Transcribed twice by AI agents (Andrew Beling, PR #1198); the wording of code 111 is not settled and 115 (Düren) is probable."
   }
  ],
  "links": [
@@ -8530,10 +8675,16 @@
    "note": "Same volume as the key lead; 700 cells transcribed from the images and 33 corrected from the letters and the alphabetical sheet; reads the four letters of the target (cat. 1388-1391, the three of April 1759 merged in on 25 Nov 2026): 7,499 of 7,632 groups, 96.0% of the 1760 letter's."
   },
   {
+   "key": "k-vaudreuil1757",
+   "target": "vaudreuil1760b",
+   "how": "read unchanged",
+   "note": "Applied unchanged (targets/vaudreuil1760/cat1388/dudout/key.tsv) to the 561 groups of ff.115r-v of the despatch of 29 Aug 1760, against the period decipherment: 0.9739 of characters agree, best of 200 shuffled tables 0.2221 (Brice Dudout, protocol hashed first, 23 Nov 2026). The text itself is the clerk's decipherment."
+  },
+  {
    "key": "k-tomokiyo-este",
    "target": "este1585",
    "how": "adapted",
-   "note": "Tomokiyo's table applied to Colbert 338 p. 523 with our shape names, alpha with a tail = f, the large looped rho = a, the barred dumbbell = e (a null in his table, left open) and newt = nn added by reading (p. 523: 146 of 200 words sure, held-out M5 0.457, partial); K-C02 adds sig = m and the code word fait (p. 517: 203 of 231 words sure, held-out M5 0.509 against a bar of 0.45, passed); K-C03.1 adds y = Spain, the Venus sign = o, the barred dumbbell as a null and four shapes of p. 518 (p. 518: 87 of 108, p. 513: 39 of 47; held-out M5 0.451 against a bar of 0.45 on fr. 16041 f. 271, passed by 0.001; f. 271: 136 of 160)."
+   "note": "Tomokiyo's table applied to Colbert 338 p. 523 with our shape names, alpha with a tail = f, the large looped rho = a, the barred dumbbell = e (a null in his table, left open) and newt = nn added by reading (p. 523: 146 of 200 words sure, held-out M5 0.457, partial); K-C02 adds sig = m and the code word fait (p. 517: 203 of 231 words sure, held-out M5 0.509 against a bar of 0.45, passed); K-C03.1 adds y = Spain, the Venus sign = o, the barred dumbbell as a null and five shapes of p. 518 (p. 518: 87 of 108, p. 513: 39 of 47; held-out M5 0.451 against a bar of 0.45 on fr. 16041 f. 271, passed by 0.001; f. 271: 136 of 160); K-C04 adds two values from f. 271 (held-out M5 0.414 against 0.097 on f. 272 r, partial; f. 272 r: 125 of 179) and K-C05 five values from f. 272 r (M5 0.391 against 0.095 on f. 272 v, failed by 0.004; f. 272 v: 79 of 120)."
   },
   {
    "key": "k-burr1804",
@@ -8704,6 +8855,12 @@
    "note": "recovered from the ciphertext of both telegrams, frozen on X-1.3.207.1 and tested on X-1.3.239.1"
   },
   {
+   "key": "k-cehm-x1-24-2918-3",
+   "target": "mundic1912",
+   "how": "read unchanged",
+   "note": "confirming source found after the solve: applied mechanically, 150 of 150 letters within the published alternatives (necesario: the sheet gives w, an encipherer's slip)"
+  },
+  {
    "key": "k-delabarra1913",
    "target": "delabarra1913",
    "how": "rebuilt from",
@@ -8857,7 +9014,7 @@
    "key": "k-kohn-ms309",
    "target": "gerlach1252",
    "how": "adapted",
-   "note": "Kohn's sheet carries signs without letters; the contributor read the order of the groups as letters and moved the u, t and s groups one step; about 90% of the words of 17 pages read"
+   "note": "Kohn's sheet carries signs without letters; the contributor read the order of the groups as letters and moved the u, t and s groups one step; about 91% of the 1,394 words of 17 pages read"
   },
   {
    "key": "k-frankenthal1646",
@@ -9242,6 +9399,102 @@
    "target": "ercole1544",
    "how": "rebuilt from",
    "note": "table from the July 1544 pairs applied unchanged to the letters of 4 May 1544 and 9 January 1544 and to catalogue 1554"
+  },
+  {
+   "key": "k-nucci1549",
+   "target": "nucci1549",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherments of the time filed beside the cipher pages; 459 of 787 words of the paired pages, the bare page 413 c. 625v decoded in part"
+  },
+  {
+   "key": "k-vind1647",
+   "target": "vind1647",
+   "how": "rebuilt from",
+   "note": "recovered from the twelve cipher lines of the leaf alone; 65 of 74 cipher words read (87.8%), nine holes"
+  },
+  {
+   "key": "k-fuensalida1688",
+   "target": "fuensalida1688",
+   "how": "rebuilt from",
+   "note": "rebuilt from the bundle's own translations of the time; the letter of 25 Nov 1688, 54 of 62 words sure"
+  },
+  {
+   "key": "k-binasco1592",
+   "target": "binasco1592",
+   "how": "rebuilt from",
+   "note": "learnt from sibling letters of the same hand and their decipherments; 1424,43, 342 of 399 words sure"
+  },
+  {
+   "key": "k-wellington1922b-nl",
+   "target": "wellington1922b",
+   "how": "rebuilt from",
+   "note": "key rebuilt from the slips filed with two of the letters and tested frozen on the third"
+  },
+  {
+   "key": "k-wellington1922b-red",
+   "target": "wellington1922b",
+   "how": "rebuilt from",
+   "note": "shift 4-3-2 fitted on four red runs paired with slip names, tested frozen on the other fifteen"
+  },
+  {
+   "key": "k-grassebouille1779-k8",
+   "target": "bouille1780",
+   "how": "read unchanged",
+   "note": "frozen K8 applied unchanged to the two cipher passages of letter no. 398: 0.9483 of characters against the modern archivist's translation, best of 200 shuffled keys 0.2550"
+  },
+  {
+   "key": "k-gustavian1790",
+   "target": "armfelt1791",
+   "how": "rebuilt from",
+   "note": "frozen partial key; 34 of 83 cipher words sure, 72 with probable words (86.7 %), on the held-out runs of views 834R-835"
+  },
+  {
+   "key": "k-flak1940-houtrouw",
+   "target": "flak1940",
+   "how": "rebuilt from",
+   "note": "recovered by the contributor from the clear copies on the reel; the project re-decrypted all nineteen days"
+  },
+  {
+   "key": "k-flak1940-las7",
+   "target": "flak1940",
+   "how": "rebuilt from",
+   "note": "recovered by the contributor from the clear copies on frames 0906 and 1120; the project re-decrypted both messages"
+  },
+  {
+   "key": "k-eugenie1859-apples",
+   "target": "eugenie1859",
+   "how": "partial",
+   "note": "another decipherment, recorded beside Lasry key in apples/; not used for the reading on the page"
+  },
+  {
+   "key": "k-dudout-villeneuve1737maurepas-k2",
+   "target": "villeneuve1737maurepas",
+   "how": "partial",
+   "note": "fitted on the volume's glossed letters and applied to the two undeciphered letters of 18 Feb and 2 Apr 1737: decoded, not read (186 target groups use codes absent from the key)"
+  },
+  {
+   "key": "k-dudout-heinsberg1469",
+   "target": "heinsberg1469",
+   "how": "rebuilt from",
+   "note": "recovered from letter 1 ciphertext-only, frozen, tested on the held-out letter 2; both letters read in part on the strict count"
+  },
+  {
+   "key": "k-dudout-courtin1657",
+   "target": "courtin1657",
+   "how": "rebuilt from",
+   "note": "rebuilt from cribs in the clear text of the letter; 213 of 216 cipher words read by sense, 207 sure; held-out test failed, key not validated"
+  },
+  {
+   "key": "k-salvius1633",
+   "target": "oxenstierna1633",
+   "how": "rebuilt from",
+   "note": "rebuilt from the glosses on R4338 and R4340; applied to the unglossed R4339: 62 of 106 cipher groups, decoded, not read"
+  },
+  {
+   "key": "k-landsberg1677",
+   "target": "landsberg1677",
+   "how": "read unchanged",
+   "note": "applied unchanged to every cipher passage of Landsberg's letters of 5 Jan - 5 Mar 1677: 79 of 85 cipher words read"
   }
  ],
  "sources": [
@@ -10553,6 +10806,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-cehm-x1-24-2918-3"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-delabarra1913"
   },
   {
@@ -10806,9 +11063,54 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ercole1544-wainut"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-nucci1549"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vind1647"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-fuensalida1688"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-binasco1592"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wellington1922b-nl"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wellington1922b-red"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-grassebouille1779-k8"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gustavian1790"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-flak1940-houtrouw"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-flak1940-las7"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-salvius1633"
   }
  ],
  "unlinked": {
+  "saavedra1854": "No key: a printed shorthand system (Marti 1813), and the text is not read.",
   "trinityo422": "Not a cipher: a table of the Paschal full moon in Greek numerals; there is no key.",
   "legation1788": "Read from Jefferson's interlinear decoding and the Jefferson Papers editors' printed decodings; no key sheet of Code No. 10 or Code No. 13 is known, and key.tsv only lists the 171 values Jefferson wrote over Short's groups. Code No. 16, linked here until 11 Nov 2026, is on pinckney1793.",
   "witham1250": "Not solved: no key exists (an initials / abbreviation invocation); the sibling blades' published readings (Wagner et al. 2009) were used only to measure family membership (letter order), not to read it.",
@@ -10855,7 +11157,6 @@
   "brulart1615": "read from Satoshi Tomokiyo's reading with his reconstructed key (DECODE, 2021); key not re-applied here",
   "riksarkivet4284": "not solved: no key fits and none was rebuilt; nothing deciphered",
   "rusdorff1628": "surveyed only: no key identified or rebuilt; nothing deciphered",
-  "oxenstierna1633": "surveyed only: no key identified or rebuilt; the glosses of the time are not yet used",
   "mniszech1714": "not solved: no key fits and none was rebuilt; nothing deciphered",
   "sp106r722": "not solved: the codebreaker's partial key (tried) and cribs fix a few values; the code is not rebuilt and nothing is deciphered",
   "sp106r704": "not yet worked: no key identified, nothing deciphered",
@@ -10907,7 +11208,8 @@
   "esterhazy1744": "not deciphered: no key known; only 176 groups of a code of about 2,000 values are online",
   "urquhart": "No cipher key: a rule-based word puzzle, read by applying the stated rule (see the write-up).",
   "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried.",
-  "tsk2423": "The source is Bohak’s printed key for this booklet."
+  "tsk2423": "The source is Bohak’s printed key for this booklet.",
+  "montcalm1758c": "Read from the period decipherment written between the lines; no key was used to read it and no values were rebuilt. The Marine code I table (sheet e001295272, node k-vaudreuil1757-272) was only tested on the figures, and the pre-registered test did not confirm it (see tried)."
  },
  "tried": [
   {
@@ -12028,7 +12330,7 @@
   {
    "key": "k-vaudreuil1757-272",
    "target": "vaudreuil1760",
-   "note": "the first numerical sheet of the pair; the commonest groups (235, 661, 642, 309) give nonsense"
+   "note": "sheet e001295272, filed in the same volume as Vaudreuil's table (the Marine table for Montcalm, 1758); the commonest groups (235, 661, 642, 309) give nonsense"
   },
   {
    "key": "k-alfonso1576",
@@ -12289,6 +12591,31 @@
    "key": "k-extra3-murguia1914",
    "target": "dieguez1914",
    "note": "Clave Extra 3 has the same layout but another key: it agrees on 0 of 28 shared groups"
+  },
+  {
+   "key": "k-vaudreuil1757-272",
+   "target": "montcalm1758c",
+   "note": "the Marine table for Montcalm of 1758 (sheet e001295272, frozen copy in targets/montcalm1758i), tested blind on the 311 groups of F3 15 f.194: 0.8465 agreement with the period decipherment against 0.2325 for the best of 200 shuffled tables; the margin was met but not the 0.85 fixed in advance, so not confirmed (23 Nov 2026)"
+  },
+  {
+   "key": "k-narvaez313",
+   "target": "wellington1922b",
+   "note": "key 313 misses on all three letters in the registered test of pull request #1033; the red runs are its family with shifts 4-3-2"
+  },
+  {
+   "key": "k-narvaez-argumedo",
+   "target": "wellington1922b",
+   "note": "Argumedo's two-digit table is a different table from the Wellington number-letter key"
+  },
+  {
+   "key": "k-villeneuve1737-lasry",
+   "target": "villeneuve1737maurepas",
+   "note": "page 1 of Lasry's Otter key (144 codes) against K2: 2 of 69 shared codes agree, as many as the best of 200 random re-pairings; a different key (2 Dec 2026)"
+  },
+  {
+   "key": "k-decode-r4201",
+   "target": "courtin1657",
+   "note": "a German cover-name code with no letter values and no number above 6; the six numerals it shares with Courtin's key all conflict: a different key (2 Dec 2026)"
   }
  ]
 }

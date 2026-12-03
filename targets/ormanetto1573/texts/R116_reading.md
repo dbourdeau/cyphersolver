@@ -12,12 +12,15 @@ and AJ's guesses 84 *bene*, 422 *ancora* are marked `[?word]`, as are words that
 the scan (*entri*, *particular*, *desidera*) or on Meister's *mente* sign (*particolarmente*). `[…]` = an open code
 (32, 2̇88, 3̇22 where *Italia* does not fit, 53). The lone 3 is *et*. Final nulls (r s d b t) left out.
 The first paragraph is passage A (f. 303r, the King's point 4), the second passage B (f. 304r).
+Plain [x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none, or beside a
+sign the reading leaves out: *l'[o]*, where the key gives *la o* (python docs/_replay.py ormanetto1573 lists each
+difference against the key; `[?word]` and `[…]` are as above).
 
 ## Reading
 
 Quanto al far officii et lo Imperatore mio fratelo [?perche] [?entri] nela
 noua lega proposta da [S.S.ta], mandando io persona espresa [?perche] trati questo negotio, io o ordinato che si facino
-sopra questo [?particular] quello boni officii che mi sono parsi conuenienti; et se ben dal [?canto] mio l'o […] de la
+sopra questo [?particular] quello boni officii che mi sono parsi conuenienti; et se ben dal [?canto] mio l'[o] […] de la
 bona […] auta, non dimeno dala parte mia si andarano facendo col Imperatore tutto li boni officii che se intenderano
 [?essere] piu a proposito, come in negotio che e di tanto seruitio di dio et tanto desiderato da [?tutta] [?Italia].
 Sara [?bene] che [S.S.ta] [?ancora] dala parte sua facia il medesimo, come uoi dite che si oferisce.

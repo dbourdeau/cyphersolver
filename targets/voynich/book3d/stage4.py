@@ -1,7 +1,7 @@
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import json,glob,cv2,numpy as np
 from faces import L,SPINE
-OUT='../../../docs/ljs51-book/voynich'
+OUT='../../../docs/library/voynich'
 B=json.load(open('boxes.json')); A=json.load(open('boxes_auto.json')); OV=json.load(open('boxes_override.json'))
 LEAFW=2544.0   # median measured leaf width in master px at the standard scale
 SCALE={129:2760/3528}

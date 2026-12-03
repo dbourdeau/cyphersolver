@@ -259,7 +259,8 @@
    "result": "worked",
    "technique": ["manual reconstruction", "statistical test"]
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): dec_aj.py decode() (Devadas's KEY and CODES) applied to r116_cipher_v2.txt with the two rules NOTES states and dec_aj.py lacks (lone 3 = et; dotted 5.2.2 / 7.2.2 = qua / qui) and 3.22 = Italia only after tutta, against texts/R116_reading.md, one run per passage; final nulls left out, [...] holes, [?word] counted as marks. 181 of 186 reading words are the key's output (97.3%; 599 of 611 valued signs); two words marked ([?particular], [?particolarmente], where the code matcher fires inside the word), three holes (open codes 32, 2.88, 53). One unmarked difference, l'o where the key gives la o: bracket added (l'[o]), no letter changed, with a dated note in the reading. Now every difference is marked (replay: reproduces).", "result": "worked"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",

@@ -1,0 +1,21 @@
+# UNITÉ 13r.11
+
+## Record chains_all.json : 13r.11
+- style: "round hooked signs (s-like loops, bars, a 3/m-like form), dotted divider stem; 11-12 signs a line"
+- red_gloss: false
+- technique_note: "13v l.2-6: fa-halla-hu wa-hadha min as'ab ma kutiba lahu ... fa-inna l-bashar fi nafs al-amr sab' kalimat mutashabiha gharibat al-tarkib = 'he solved it, and this is one of the hardest things written to him ... the whole text is seven similar words of strange build'; the block was written for the patron (al-makhdum al-mushar ilayhi) 13r l.9-10"
+- notes: "Block is 3 lines on 13r plus one line on 13v (4 lines). Water stain on 13r upper half does not touch these lines. Plaintext is a 4-hemistich saj-style verse of look-alike words (ba-kuwa / kabwa, sabwa, nabwa), read clearly on the master."
+- fit_check: "signs > letters (43 vs 40, ratio 1.08); word groups 12 = plaintext words 12: the word structure fits, the 3 surplus signs are most likely segmenter splits of two-part signs (or 3 plain extras), not a different text. Not forced."
+- answered: "yes"
+- plaintext.text: "لكل طرف بكوه لكل طرف كبوه / لكل نفس صبوه لكل سيف نبوه"
+
+## Ligne keys_eye/REPORT.md
+| 13r.11 | 40 | 40 | 40 | 12 | 2 | 97.4% / 100.0% (38 occ.) | n/a | consistent: 40 signs = 40 letters; ب and ي share S6 (skeleton cipher there); ل has a second shape S9 |
+
+## keys_eye/13r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 40
+- letters: 40
+- measures: {"signs_total": 40, "letters_total": 40, "aligned_pairs": 40, "surplus_signs": 0, "dropped_letters": 0, "shapes": 12, "singleton_shapes": 2, "singletons": ["S9", "S12"], "repeated_occurrences": 38, "consistency_letter": 0.974, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ل": ["S1", "S9"]}}
+- verdict: "key consistent: signs = letters = 40 with the twelve word groups matching the twelve words exactly; every repeated shape takes one letter except S6, which is ب four times and ي once (سيف), the same skeleton; ل is written S1 seven times and S9 once. The record's 43 was the segmenter's (it counted the row-12 divider stem as a sign and split two signs)."
+- notes: "Rows 11-13 of image 0084_0030 and row 1 of image 0084_0031 (13v l.1), recorded here as line 14. Signs by eye 11+11+9+9 = 40 = letters; no surplus, no drop, so the record's 3 surplus signs are segmenter artefacts (on row 12 the divider stem with its dots is boxed as sign 10). Word groups by three-dot dividers: 3|3|4|3(over the line end)|3|4|3(over the line end)|3|4|3(over the line end)|3|4, i.e. exactly the words. The verse repeats لكل four times and طرف twice, so the table is well tested for those letters: لكل is S1 S2 S1 three times and S9 S2 S1 once. S6 for ي in سيف (otherwise ب) fits the compiler's remark that the text is 'seven similar words of strange build': the encipherer may have keyed by letter skeleton for this letter, or slipped; one instance only."

@@ -2,7 +2,7 @@
 
 Source: `chains_0054_0077.jsonl` only (master-TIFF readings). The coordinating session's corrections are applied:
 28v.1 = the two verses on 29r l.1-2 (as the record gives them); 33r.4 = 33r l.13-14 plus the al-Hajiri verse on
-33v l.1-2 (as the record gives them); 31r.2 = the red-gloss reading; 30v.7 has no plaintext.
+33v l.1-2 (as the record gives them); 31r.2 = the red-gloss reading; 30v.7 = the reading of 2 Dec 2026, which equals the compiler's solution on 4r l.4-7.
 
 The Arabic is copied as it stands in the record. A slash (/) in the Arabic is the record's own line division. The
 hemistich division in the English is mine, made from the metre and rhyme. [?] marks a word the record flags as
@@ -23,7 +23,7 @@ the record's plaintext certainty.
 | 29r.4 | 29r | high | high |
 | 29v.2 | 29v | high | high |
 | 30r.4 | 30r (plaintext 30r-30v) | high | high |
-| 30v.7 | 30v | low (not found) | no plaintext |
+| 30v.7 | 30v, 4r | high | medium |
 | 31r.2 | 31r | high | high |
 | 31r.11 | 31r-31v | high | high |
 | 31v.11 | 31v-32r | high | low |
@@ -242,9 +242,22 @@ the record's plaintext certainty.
 
 **Technique note:** 30r l.1-3: "shaykh Shihab al-Din the cipherer also wrote two rhymed pieces, one for me and the other for his excellency al-Ala'i"; 30r l.12: "I solved that in his presence, quickly because of its ease, and it is"; 30v l.3-6: "as for my lord al-Ala'i, he did not write out the verses; the cipherer wrote for us in his hand 'our lord the shaykh is from the middle of Najd, not from its outskirts', and so it was known that he had solved it".
 
-## 30v.7 (cipher 30v l.7-13)
+## 30v.7 (cipher 30v l.7-13 and 4r l.1-2; the compiler's solution 4r l.4-7)
 
-No plaintext. The record finds no solution after the block, and nothing is translated. The technique note (30v l.6): "then he (the cipherer Shihab al-Din) wrote to him (al-Ala'i) after that"; nothing more is said about the block.
+**Arabic (as enciphered; the solution on 4r has يرى, حوى and جملة):**
+الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف
+
+**English:**
+- The shaykh is from the middle of Najd, not from its edges,
+- and in lewdness he is versatile, perfect in his qualities;
+- he thinks entering Hell [worth it] if he gets hold of the hindquarters,
+- and claims that this is among the favours (of God).
+
+**Metre:** rhymed prose (sajʿ) on -āf, four members.
+
+**Note:** bawdy sajʿ that carries on the joke of the verses before it (30r.4), where the old man is taken to be "from the edges of Najd"; the first seven words are the line in clear on 30v l.5, which the cipherer wrote out and which showed that al-ʿAlāʾī had solved the verses. يرى is read as "he deems"; "[worth it]" is supplied. Sender by context: Shihāb al-Dīn the cipherer, to al-ʿAlāʾī (30v l.6); the author is not stated. Read on 2 Dec 2026 from the signs; the compiler's solution was found afterwards on the displaced leaf f. 4r and agrees word for word.
+
+**Technique note:** 30v l.6: "then he (the cipherer Shihab al-Din) wrote to him (al-Ala'i) after that". 4r l.2-3: "Shaykh Shihab al-Din brought it to me and I solved it quickly; it is".
 
 ## 31r.2 (cipher 31r l.2-5, red gloss; plaintext 31r l.7-8)
 

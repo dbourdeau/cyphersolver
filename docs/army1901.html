@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>General Staff drafts to Fukushima, 1901 — Read in part</title>
-<meta name="description" content="Five drafts of 1901 from the Japanese Army General Staff (Maj.-Gen. Tamura) to Maj.-Gen. Fukushima in Peking (JACAR C09122808300 ff., catalogue 715): romanised telegrams whose sensitive words are&hellip;" data-full="Five drafts of 1901 from the Japanese Army General Staff (Maj.-Gen. Tamura) to Maj.-Gen. Fukushima in Peking (JACAR C09122808300 ff., catalogue 715): romanised telegrams whose sensitive words are two-digit kana on a grid table. Harumi-Matsuba rebuilt the table from words guessed from the clear romaji; 130 of 148 pairs read, checked here with an independent decoder.">
-<link rel="stylesheet" href="style.css?v=18cbf6a4">
+<title>General Staff drafts to Fukushima, 1901 — cipher, key from adjacent plaintext, partial</title><!-- title: General Staff drafts to Fukushima, 1901 — Read in part #20c463 -->
+<meta name="description" content="Five drafts of 1901 from the Japanese Army General Staff (Maj.-Gen. Tamura) to Maj.-Gen. Fukushima in Peking (JACAR C09122808300 ff., catalogue 715): romanised telegrams whose sensitive words are&hellip;" data-full="Five drafts of 1901 from the Japanese Army General Staff (Maj.-Gen. Tamura) to Maj.-Gen. Fukushima in Peking (JACAR C09122808300 ff., catalogue 715): romanised telegrams whose sensitive words are two-digit kana on a grid table. Harumi-Matsuba rebuilt the table from words guessed from the clear romaji; 137 of 148 pairs read, checked here with an independent decoder.">
+<link rel="stylesheet" href="style.css?v=c498d39b">
 <meta name="date" content="2026-11-10">
-<meta name="last-modified" content="2026-11-14">
+<meta name="last-modified" content="2026-12-01">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,10 +17,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/army1901.html">
-<meta property="og:title" content="General Staff drafts to Fukushima, 1901 — Read in part">
+<meta property="og:title" content="General Staff drafts to Fukushima, 1901 — cipher, key from adjacent plaintext, partial">
 <meta property="og:description" content="Five drafts of 1901 from the Japanese Army General Staff (Maj.-Gen. Tamura) to Maj.-Gen. Fukushima in Peking (JACAR C09122808300 ff., catalogue 715): romanised telegrams whose sensitive words are&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"General Staff drafts to Fukushima, 1901","description":"Five drafts of 1901 from the Japanese Army General Staff (Maj.-Gen. Tamura) to Maj.-Gen. Fukushima in Peking (JACAR C09122808300 ff., catalogue 715): romanised telegrams whose sensitive words are…","url":"https://cyphersolver.com/army1901.html","mainEntityOfPage":"https://cyphersolver.com/army1901.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Harumi-Matsuba"},{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-11-10T14:14:41Z","dateModified":"2026-12-01"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"General Staff to Fukushima","item":"https://cyphersolver.com/army1901.html"}]}</script>
 <!-- social:end -->
 </head>
 <body id="top">
@@ -31,7 +33,7 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
     <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
@@ -58,8 +60,8 @@
   <h1>General Staff drafts to Fukushima, 1901</h1>
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">Five telegram drafts from the Japanese Army General Staff to Major-General Fukushima in Peking, with their key words in digits; Harumi-Matsuba rebuilt the table from the clear romaji around them; two drafts are deciphered completely and three in part.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-10">10 November 2026</time> &middot; updated <time datetime="2026-11-14">14 November 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: partial (88% of cipher tokens valued, not the word count) &middot; <a href="atlas.html#slug=army1901">On the map</a></p><!-- /outcome -->
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-10">10 November 2026</time> &middot; updated <time datetime="2026-12-01">1 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: partial (93% of cipher tokens valued, not the word count) &middot; <a href="atlas.html#slug=army1901">On the map</a></p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#harumi-matsuba">Harumi-Matsuba</a> (solution, transcription) and <a href="contributors.html#dudout">Brice Dudout</a> (verification)</p><!-- /credits -->
 <div class="seal partial" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
 </section>
@@ -67,15 +69,15 @@
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#drafts">The five drafts</a><a href="#table">The table</a><a href="#method">How the table was found</a><a href="#reading">The reading</a><a href="#checks">What was checked here</a><a href="#open">Still open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial (88% of cipher tokens valued, not the word count)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial (93% of cipher tokens valued, not the word count)</span></p>
 <dl>
   <dt>The drafts</dt><dd>Five drafts of telegrams from the Army General Staff in Tokyo (Maj.-Gen. Tamura) to Major-General Fukushima in Peking, February to May 1901.</dd>
   <dt>Where</dt><dd>National Institute for Defense Studies, file 参謀本部 雑, 通報綴 (January&ndash;June 1901), via JACAR: C09122808300, C09122808400, C09122809400, C09122810100, C09122812300. Catalogue entry 715.</dd>
-  <dt>The cipher</dt><dd>The telegrams are plain romanised Japanese; only the sensitive words are in digits, two per kana, on a grid where the tens digit gives the vowel and the units digit the consonant. Five values lie outside the grid.</dd>
+  <dt>The cipher</dt><dd>The telegrams are plain romanised Japanese; only the sensitive words are in digits, two per kana, on a grid where the tens digit gives the vowel and the units digit the consonant. Five values lie outside the grid: word codes, three of them read from context (Russia, China, minister).</dd>
   <dt>How it was solved</dt><dd>No contemporary translation was found. Three words guessed from the romaji right after the digits (ノゾミヲ before <i>mitasigatasi</i>, オオシマノ, リコウシヨウ) fixed 13 values, and the grid rule gave the rest.</dd>
   <dt>Credit</dt><dd>Harumi-Matsuba, with Claude, Codex and Sonnet (<a href="https://github.com/dbourdeau/cyphersolver/issues/371" rel="noopener">issue #371</a>, <a href="https://github.com/dbourdeau/cyphersolver/issues/374" rel="noopener">issue #374</a>, <a href="https://github.com/Harumi-Matsuba/kagigo1901-public" rel="noopener">kagigo1901-public</a>, November 2026).</dd>
   <dt>What it says</dt><dd>Moves of officers (Kamio, Ōshima, Kusunose, Shiba); Li Hongzhang, Zhang Zhidong and a secret agreement; a visit to Japan by &ldquo;the Field Marshal&rdquo; from Kiaochow Bay; relief troops.</dd>
-  <dt>Still open</dt><dd>Five off-grid values (ten occurrences), a handful of doubtful digits and kana, and the rest of the file. The digits rest on AI transcriptions; no person has compared them with the images, and the images could not be reached from here.</dd>
+  <dt>Still open</dt><dd>Two word codes (59 and 89, three occurrences), a handful of doubtful digits and kana, and the rest of the file. The digits rest on AI transcriptions; no person has compared them with the images, and the images could not be reached from here.</dd>
 </dl>
 </div>
 
@@ -85,11 +87,12 @@
 <tr><th>JACAR</th><th>Frames</th><th>Date</th><th>Pairs</th><th>In the table</th><th>Counted as read</th></tr>
 <tr><td>C09122808300</td><td>0306&ndash;0307</td><td>February 1901</td><td>11</td><td>11</td><td>10</td></tr>
 <tr><td>C09122808400</td><td>0308&ndash;0309</td><td>14 February 1901</td><td>15</td><td>15</td><td>15</td></tr>
-<tr><td>C09122809400</td><td>0331&ndash;0332</td><td>2 March 1901</td><td>59</td><td>52</td><td>48</td></tr>
-<tr><td>C09122810100</td><td>0348&ndash;0350</td><td>8 March 1901</td><td>42</td><td>40</td><td>37</td></tr>
-<tr><td>C09122812300</td><td>0412&ndash;0414</td><td>1 May 1901</td><td>21</td><td>20</td><td>20</td></tr>
-<tr><td colspan="3">Total</td><td>148</td><td>138</td><td>130</td></tr>
+<tr><td>C09122809400</td><td>0331&ndash;0332</td><td>2 March 1901</td><td>59</td><td>52</td><td>53</td></tr>
+<tr><td>C09122810100</td><td>0348&ndash;0350</td><td>8 March 1901</td><td>42</td><td>40</td><td>38</td></tr>
+<tr><td>C09122812300</td><td>0412&ndash;0414</td><td>1 May 1901</td><td>21</td><td>20</td><td>21</td></tr>
+<tr><td colspan="3">Total</td><td>148</td><td>138</td><td>137</td></tr>
 </table>
+<p>&ldquo;Counted as read&rdquo; leaves out doubtful kana and the off-grid values not read. Since 1 December 2026 it includes the word codes 99, 60 and 80 (seven occurrences), read from context; without them it is 130 of 148, the figure first published here.</p>
 <p>The images could not be fetched from this session, so no crop is shown.</p>
 
 <h2 id="table"><span class="num">02</span> The table</h2>
@@ -105,20 +108,22 @@
 <p>Digits in code type, the kana from the table, and the clear romaji in italics. [nn] is a value outside the table, 〔 〕 a doubtful kana. Translations are Harumi-Matsuba&rsquo;s.</p>
 <p><b>C09122808300, February 1901.</b> <code translate="no">02624 14832 4221</code> カミオノ〔ケ〕コウ <i>yurusazu</i> <code translate="no">1982 1518</code> ヒメジニ <i>yarutumori</i>. &ldquo;Kamio&rsquo;s 〔&hellip;〕 is not permitted; we intend to send him to Himeji.&rdquo;</p>
 <p><b>C09122808400, 14 February 1901, No. 21.</b> オオシマノ <i>kotowa ima soodantiu, mosi ikeneba</i> クスノセハ <i>ikaga</i> シバハトニ <i>kaku kaesu. Tamura</i>. &ldquo;The matter of Ōshima is under discussion now. If he cannot go, how about Kusunose? Shiba will be sent back in any case.&rdquo;</p>
-<p><b>C09122809400, 2 March 1901.</b> The longest: Li Hongzhang&rsquo;s answer to Japanese advice that a secret agreement was disadvantageous (&ldquo;the advice is hard to accept&rdquo;), Zhang Zhidong&rsquo;s request &ldquo;that this treaty should not come into being&rdquo;, and &ldquo;a telegram of the same meaning has come from Xi&rsquo;an&rdquo;. Four of the five off-grid values stand here.</p>
-<p><b>C09122810100, 8 March 1901.</b> ゲンスイハコウシウワンヨリニホンニ <i>kitaru nozomi a&hellip;</i> &ldquo;The Field Marshal wishes to come to Japan from Kiaochow Bay &hellip;. We are sounding out how 〔&hellip;〕[89][80] would be placed to receive him. If it looks as though we shall receive him suitably, recommend the 〔pleasure〕 trip to him.&rdquo; The contributor takes the Field Marshal to be Count Waldersee.</p>
-<p><b>C09122812300, 1 May 1901.</b> キテウスル <i>yooni &hellip; nareri; mata</i> コウタイヘイノスウハ[80]ガ <i>kimarazareba</i> ノゾミオ <i>mitasigatasi. Tamura</i>. &ldquo;&hellip; is to return home. Also, the number of relief troops: unless [80] is settled, the wish is hard to meet.&rdquo;</p>
+<p><b>C09122809400, 2 March 1901.</b> The longest: Li Hongzhang&rsquo;s answer to Japanese advice that a secret agreement was disadvantageous (&ldquo;the advice is hard to accept&rdquo;), Zhang Zhidong&rsquo;s request &ldquo;that this treaty should not come into being&rdquo;, and &ldquo;a telegram of the same meaning has come from Xi&rsquo;an&rdquo;. Four of the five off-grid values stand here; three are read as word codes from the context (see below), 59 is not.</p>
+<p><b>C09122810100, 8 March 1901.</b> ゲンスイハコウシウワンヨリニホンニ <i>kitaru nozomi a&hellip;</i> &ldquo;The Field Marshal wishes to come to Japan from Kiaochow Bay &hellip;. We are sounding out how the 〔&hellip;〕[89] minister would be placed to receive him. If it looks as though we shall receive him suitably, recommend the 〔pleasure〕 trip to him.&rdquo; The contributor takes the Field Marshal to be Count Waldersee.</p>
+<p><b>C09122812300, 1 May 1901.</b> キテウスル <i>yooni &hellip; nareri; mata</i> コウタイヘイノスウハ{公使}ガ <i>kimarazareba</i> ノゾミオ <i>mitasigatasi. Tamura</i>. &ldquo;&hellip; is to return home. Also, the number of relief troops: unless the minister &hellip;, the wish is hard to meet.&rdquo; The contributor has withdrawn the romaji <i>kimarazareba</i> (his readers disagree), so the verb is open.</p>
 <p>Two checks against content, from the contributor: Fukushima&rsquo;s own telegram of 22 April 1901 (C09122801000, read with the incoming table) says the Field Marshal has received the Emperor&rsquo;s permission to go to Japan, and his telegram of 25 February (C09122805900) says Shiba is to leave at the beginning of the next month. Not re-checked here.</p>
 
 <h2 id="checks"><span class="num">05</span> What was checked here</h2>
 <p>A decoder was written here from the stated rule alone, without the contributor&rsquo;s code. Over the first transcription (made before the table was known) it finds 23 runs, none of odd length, 148 pairs, 136 of them in the table; The contributor&rsquo;s four re-read digits bring it to 138: two that the blind second reader also has (42291&rarr;42211, 94427&rarr;94421, which change kana but not the count) and two it does not (43962&rarr;43162, 16598&rarr;16593, the doubtful 〔チ〕 and 〔ヨ〕), which bring the out-of-table pairs 96 and 98 into the table. Every kana string agrees with the contributor&rsquo;s. The incoming table, decoded beside it, gives nothing. The JACAR images could not be reached from this session, so no digit was checked against them, and the dictionary control was not re-run (there is no Japanese model in the project&rsquo;s language library).</p>
 
+<p><b>Word codes, 1 December 2026.</b> The five values outside the grid are word codes. Harumi-Matsuba proposed 99 = 露 (Russia), 60 = 清 (China) and 80 = 公使 (minister) from their contexts and from the Foreign Ministry&rsquo;s minutes of the Chinese Minister&rsquo;s call of 1 March 1901 (<a href="https://github.com/dbourdeau/cyphersolver/issues/374" rel="noopener">issue #374</a>). Daniel Bourdeau decided on 1 December 2026 to accept each one that the drafts&rsquo; own context supports, and each does: [99]&hellip;ミツ&hellip;ク, the secret agreement Japan advised against, and [99][60]ゼウ, the Russo-Chinese articles; リコウシヨウハ[60][80]ヲシテ, Li Hongzhang &ldquo;had the Chinese minister&rdquo; tell Tokyo; [89][80]ノ都合, how a minister is placed to receive the Field Marshal. The third 80, in C09122812300, only fits. The minutes were not seen here. With the three codes, 137 of the 148 pairs count as read (by draft 10, 15, 53, 38 and 21), up from 130; that is still under 95% of the cipher giving sense, so the extent stays partial.</p>
+
 <h2 id="open"><span class="num">06</span> Still open</h2>
 <ul>
-<li>Values 59, 60, 80, 89, 99, ten occurrences, outside the grid. They look like word codes (the contributor suggests countries or offices: Russia, China, Germany, a minister), but nothing confirms them.</li>
+<li>Values 59 and 89, three occurrences, outside the grid: word codes. The contributor reads 89 as 独 (Germany) and 59 as 政府 (government) as guesses; the context does not fix them, and he found no further record (<a href="https://github.com/dbourdeau/cyphersolver/issues/374" rel="noopener">issue #374</a>, 10 and 11 November 2026). Not counted.</li>
 <li>C09122809400: the first group (99506, or 77306 for the second reader, or 99606 in Brice Dudout&rsquo;s transcription, <a href="https://github.com/dbourdeau/cyphersolver/issues/611" rel="noopener">issue #611</a>); 22652, which gives マ where ヤ would make ミツヤク, 密約; two digits re-read with the table in hand that the blind reader did not confirm (〔チ〕, 〔ヨ〕).</li>
 <li>C09122810100: 09626 gives ミ where マ would make マンユウ, 漫遊; 〔モチ〕. C09122808300: 〔ケ〕コウ, word not identified.</li>
-<li>The rest of the file after C09122810000 has not been viewed; which officers Kamio, Ōshima, Kusunose and Shiba are has not been checked.</li>
+<li>The rest of the file after C09122810000 has not been viewed here. The contributor has since viewed the three drafts that follow the Fukushima drafts (C09122813500, C09122814000, C09122815900, 11 November 2026): they use other tables, the serial table of the <a href="army1901in.html">incoming telegrams</a> and the <a href="army1902.html">1902&ndash;04 table</a>, not this grid. Which officers Kamio, Ōshima, Kusunose and Shiba are has not been checked.</li>
 <li>The transcriptions are AI work (Claude first, Codex blind second); no person has compared them with the images.</li>
 </ul>
 
@@ -197,7 +202,7 @@ The matter of Ōshima is under discussion now. If he cannot go, how about Kusuno
 
 (Translation after Harumi-Matsuba, READING1901B.en.md; [nn] = value not in the table.)</pre></details>
 <h3>2 March 1901</h3>
-<p>Tamura to Fukushima, 2 Mar 1901: Li Hongzhang&#x27;s answer to Japanese advice against a secret agreement, Zhang Zhidong&#x27;s request that the treaty should not come into being, and a telegram of the same sense from Xi&#x27;an; four word codes unread.</p>
+<p>Tamura to Fukushima, 2 Mar 1901: Li Hongzhang&#x27;s answer to Japanese advice against a secret agreement, Zhang Zhidong&#x27;s request that the treaty should not come into being, and a telegram of the same sense from Xi&#x27;an; word codes 99 (Russia), 60 (China), 80 (minister) read from context; 59 unread.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/ct_C09122809400.txt">ct_C09122809400.txt</a></p><pre translate="no"># C09122809400 (2 Mar 1901) - digit runs from ct_outgoing1901.txt (first transcription), one run per line
 99506226522248
 5503
@@ -215,45 +220,45 @@ Digits as in ct_outgoing1901.txt (re-read groups as noted), kana from decode.py 
 and the reading in kanji-kana. [nn] = value not in the table; 〔 〕 = doubtful kana. Reading and kanji forms after
 Harumi-Matsuba, kagigo1901-public docs/READING1901B.en.md (commit 9d53bd6); kana checked here with decode.py.
 
-- `99506 22652 2248` [99]〔ボ〕ミツ〔マ〕クノ | furiekinaru | [99]〔ボ〕ミツ〔マ〕クノ不利益ナル
+- `99506 22652 2248` {露}〔ボ〕ミツ〔マ〕クノ | furiekinaru | {露}〔ボ〕ミツ〔マ〕クノ不利益ナル
 - `5503` ワガ | tiukokuni taisi | 我ガ忠告ニ対シ
-- `64422 11493 2109 6080` リコウシヨウハ[60][80] | osite | 李鴻章ハ[60][80]ヲシテ
+- `64422 11493 2109 6080` リコウシヨウハ{清}{公使} | osite | 李鴻章ハ{清}{公使}ヲシテ
 - `5918` [59]ニ | tugesasuruni | [59]ニ告ゲサスルニ
-- `99603 52109` [99][60]ゼウハ | motukano ... riekito kangoureba | [99][60]ゼウハ目下ノ…利益ト考フレバ
+- `99603 52109` {露}{清}ゼウハ | motukano ... riekito kangoureba | {露}{清}ゼウハ目下ノ…利益ト考フレバ
 - `43962 14222 09118 40306` ゴ〔チ〕ウコクハイレガタ | ki i o motte ...; mata waga | ゴ〔チ〕ウコクハイレガタキ意ヲ以テ…、又我ガ
 - `5918 36211 44721` [59]ニテウシドウ | yori kono | [59]ニ張之洞ヨリ此ノ
 - `35215 32248` ゼウヤクノ | naritatanu yoo nito tanomi kitareri; mata | 条約ノ成リ立タヌ様ニト頼ミ来レリ。又
 - `34110 16598 6492` セイアン〔ヨ〕リモ | onadi imino | 西安〔ヨ〕リモ同ジ意味ノ
 - `37659 12112` デンポウキ | tari. Tamura | 電報来タリ。田村
 
-Japanese: [99]〔ボ〕ミツ〔マ〕クノ不利益ナル我ガ忠告ニ対シ李鴻章ハ[60][80]ヲシテ[59]ニ告ゲサスルニ[99][60]ゼウハ目下ノ…利益ト考フレバゴ〔チ〕ウコクハイレガタキ意ヲ以テ…、又我ガ[59]ニ張之洞ヨリ此ノ条約ノ成リ立タヌ様ニト頼ミ来レリ。又西安〔ヨ〕リモ同ジ意味ノ電報来タリ。田村
+Japanese: {露}〔ボ〕ミツ〔マ〕クノ不利益ナル我ガ忠告ニ対シ李鴻章ハ{清}{公使}ヲシテ[59]ニ告ゲサスルニ{露}{清}ゼウハ目下ノ…利益ト考フレバゴ〔チ〕ウコクハイレガタキ意ヲ以テ…、又我ガ[59]ニ張之洞ヨリ此ノ条約ノ成リ立タヌ様ニト頼ミ来レリ。又西安〔ヨ〕リモ同ジ意味ノ電報来タリ。田村
 
-Holes: First group 99506 (second reader 77306) not settled; 22652 gives マ where ヤ (53) would give 密約; 〔チ〕 and 〔ヨ〕 rest on digits re-read with the table in hand (43962-&gt;43162, 16598-&gt;16593), not confirmed by the blind second reader. [59] [60] [80] [99] are values outside the table. The romaji of the first transcription is partly unread (motukano..., ki i o motte...).</pre></details>
+Holes: First group 99506 (second reader 77306) not settled; 22652 gives マ where ヤ (53) would give 密約; 〔チ〕 and 〔ヨ〕 rest on digits re-read with the table in hand (43962-&gt;43162, 16598-&gt;16593), not confirmed by the blind second reader. [59] is a value outside the table (政府 conjectured, not counted). {露} {清} {公使} = word codes 99, 60, 80 (Harumi-Matsuba, issue #374, commit dcba1ec), accepted on the drafts&#x27; context 1 Dec 2026 (decision by Daniel Bourdeau; word_codes_2026-12-01.tsv); [59] and [89] stay holes. The romaji of the first transcription is partly unread (motukano..., ki i o motte...).</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/C09122809400_reading.md">C09122809400_reading.md</a></p><pre translate="no"># C09122809400 (2 March 1901, frames 0331-0332): reading
 
 Digits as in ct_outgoing1901.txt (re-read groups as noted), kana from decode.py (grid table), romaji clear text after each run,
 and the reading in kanji-kana. [nn] = value not in the table; 〔 〕 = doubtful kana. Reading and kanji forms after
 Harumi-Matsuba, kagigo1901-public docs/READING1901B.en.md (commit 9d53bd6); kana checked here with decode.py.
 
-- `99506 22652 2248` [99]〔ボ〕ミツ〔マ〕クノ | furiekinaru | [99]〔ボ〕ミツ〔マ〕クノ不利益ナル
+- `99506 22652 2248` {露}〔ボ〕ミツ〔マ〕クノ | furiekinaru | {露}〔ボ〕ミツ〔マ〕クノ不利益ナル
 - `5503` ワガ | tiukokuni taisi | 我ガ忠告ニ対シ
-- `64422 11493 2109 6080` リコウシヨウハ[60][80] | osite | 李鴻章ハ[60][80]ヲシテ
+- `64422 11493 2109 6080` リコウシヨウハ{清}{公使} | osite | 李鴻章ハ{清}{公使}ヲシテ
 - `5918` [59]ニ | tugesasuruni | [59]ニ告ゲサスルニ
-- `99603 52109` [99][60]ゼウハ | motukano ... riekito kangoureba | [99][60]ゼウハ目下ノ…利益ト考フレバ
+- `99603 52109` {露}{清}ゼウハ | motukano ... riekito kangoureba | {露}{清}ゼウハ目下ノ…利益ト考フレバ
 - `43962 14222 09118 40306` ゴ〔チ〕ウコクハイレガタ | ki i o motte ...; mata waga | ゴ〔チ〕ウコクハイレガタキ意ヲ以テ…、又我ガ
 - `5918 36211 44721` [59]ニテウシドウ | yori kono | [59]ニ張之洞ヨリ此ノ
 - `35215 32248` ゼウヤクノ | naritatanu yoo nito tanomi kitareri; mata | 条約ノ成リ立タヌ様ニト頼ミ来レリ。又
 - `34110 16598 6492` セイアン〔ヨ〕リモ | onadi imino | 西安〔ヨ〕リモ同ジ意味ノ
 - `37659 12112` デンポウキ | tari. Tamura | 電報来タリ。田村
 
-Japanese: [99]〔ボ〕ミツ〔マ〕クノ不利益ナル我ガ忠告ニ対シ李鴻章ハ[60][80]ヲシテ[59]ニ告ゲサスルニ[99][60]ゼウハ目下ノ…利益ト考フレバゴ〔チ〕ウコクハイレガタキ意ヲ以テ…、又我ガ[59]ニ張之洞ヨリ此ノ条約ノ成リ立タヌ様ニト頼ミ来レリ。又西安〔ヨ〕リモ同ジ意味ノ電報来タリ。田村
+Japanese: {露}〔ボ〕ミツ〔マ〕クノ不利益ナル我ガ忠告ニ対シ李鴻章ハ{清}{公使}ヲシテ[59]ニ告ゲサスルニ{露}{清}ゼウハ目下ノ…利益ト考フレバゴ〔チ〕ウコクハイレガタキ意ヲ以テ…、又我ガ[59]ニ張之洞ヨリ此ノ条約ノ成リ立タヌ様ニト頼ミ来レリ。又西安〔ヨ〕リモ同ジ意味ノ電報来タリ。田村
 
-Holes: First group 99506 (second reader 77306) not settled; 22652 gives マ where ヤ (53) would give 密約; 〔チ〕 and 〔ヨ〕 rest on digits re-read with the table in hand (43962-&gt;43162, 16598-&gt;16593), not confirmed by the blind second reader. [59] [60] [80] [99] are values outside the table. The romaji of the first transcription is partly unread (motukano..., ki i o motte...).</pre></details>
+Holes: First group 99506 (second reader 77306) not settled; 22652 gives マ where ヤ (53) would give 密約; 〔チ〕 and 〔ヨ〕 rest on digits re-read with the table in hand (43962-&gt;43162, 16598-&gt;16593), not confirmed by the blind second reader. [59] is a value outside the table (政府 conjectured, not counted). {露} {清} {公使} = word codes 99, 60, 80 (Harumi-Matsuba, issue #374, commit dcba1ec), accepted on the drafts&#x27; context 1 Dec 2026 (decision by Daniel Bourdeau; word_codes_2026-12-01.tsv); [59] and [89] stay holes. The romaji of the first transcription is partly unread (motukano..., ki i o motte...).</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/C09122809400_en.md">C09122809400_en.md</a></p><pre translate="no"># C09122809400: English
 
-... to our advice that the ... secret agreement is disadvantageous, Li Hongzhang had [60][80] tell [59] that, [99][60] ... considering it advantageous at present ..., the advice is hard to accept .... Also, Zhang Zhidong has asked our [59] that this treaty should not come into being. Also a telegram of the same meaning has come from Xi&#x27;an. Tamura.
+... to our advice that the Russian ... secret agreement is disadvantageous, Li Hongzhang had the Chinese minister tell [59] that the Russo-Chinese [articles] ... considering it advantageous at present ..., the advice is hard to accept .... Also, Zhang Zhidong has asked our [59] that this treaty should not come into being. Also a telegram of the same meaning has come from Xi&#x27;an. Tamura.
 
-(Translation after Harumi-Matsuba, READING1901B.en.md; [nn] = value not in the table.)</pre></details>
+(Translation after Harumi-Matsuba, READING1901B.en.md; [nn] = value not in the table; Russia, China and minister are the word codes 99, 60, 80, accepted 1 Dec 2026.)</pre></details>
 <h3>8 March 1901</h3>
 <p>Tamura to Fukushima, 8 Mar 1901: the Field Marshal (Waldersee, per the contributor) wishes to come to Japan from Kiaochow Bay; Tokyo is sounding out how he would be received and asks Fukushima to recommend the trip if it looks favourable.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/ct_C09122810100.txt">ct_C09122810100.txt</a></p><pre translate="no"># C09122810100 (8 Mar 1901) - digit runs from ct_outgoing1901.txt (first transcription), one run per line
@@ -269,14 +274,14 @@ and the reading in kanji-kana. [nn] = value not in the table; 〔 〕 = doubtful
 Harumi-Matsuba, kagigo1901-public docs/READING1901B.en.md (commit 9d53bd6); kana checked here with decode.py.
 
 - `33652 41109 42211 42155 65936 41849 6518` ゲンスイハコウシウワンヨリニホンニ | kitaru nozomi a... | 元帥ハ膠州湾ヨリ日本ニ来タル望ミア…
-- `92168 98048` 〔モチ〕[89][80]ノ | tugoo ikani | 〔モチ〕[89][80]ノ都合如何ニ
+- `92168 98048` 〔モチ〕[89]{公使}ノ | tugoo ikani | 〔モチ〕[89]{公使}ノ都合如何ニ
 - `02844 11912` カレオヒキ | ukurukao saguritiunari | 彼ヲ引キ受クルカヲ探リ中ナリ
 - `55840 94421` ワレハソウ | tooni hikiukuru | 我ハ相当ニ引キ受クル
 - `93212 40884 09626 57321` ヨウスナレハ〔ミ〕ンユウ | wo susumerareyo. Tamura | ヨウスナレバ〔ミ〕ンユウヲ勧メラレヨ。田村
 
-Japanese: 元帥ハ膠州湾ヨリ日本ニ来タル望ミア…〔モチ〕[89][80]ノ都合如何ニ彼ヲ引キ受クルカヲ探リ中ナリ我ハ相当ニ引キ受クルヨウスナレバ〔ミ〕ンユウヲ勧メラレヨ。田村
+Japanese: 元帥ハ膠州湾ヨリ日本ニ来タル望ミア…〔モチ〕[89]{公使}ノ都合如何ニ彼ヲ引キ受クルカヲ探リ中ナリ我ハ相当ニ引キ受クルヨウスナレバ〔ミ〕ンユウヲ勧メラレヨ。田村
 
-Holes: 42291 and 94427 of the first transcription read 42211 and 94421 (re-read with the table, and so read by the blind second reader). 09626 gives ミ where マ (52) would give 漫遊. [89] [80] outside the table; 〔モチ〕 doubtful.</pre></details>
+Holes: 42291 and 94427 of the first transcription read 42211 and 94421 (re-read with the table, and so read by the blind second reader). 09626 gives ミ where マ (52) would give 漫遊. [89] outside the table (独 conjectured, not counted); 〔モチ〕 doubtful. {露} {清} {公使} = word codes 99, 60, 80 (Harumi-Matsuba, issue #374, commit dcba1ec), accepted on the drafts&#x27; context 1 Dec 2026 (decision by Daniel Bourdeau; word_codes_2026-12-01.tsv); [59] and [89] stay holes.</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/C09122810100_reading.md">C09122810100_reading.md</a></p><pre translate="no"># C09122810100 (8 March 1901, frames 0348-0350): reading
 
 Digits as in ct_outgoing1901.txt (re-read groups as noted), kana from decode.py (grid table), romaji clear text after each run,
@@ -284,21 +289,21 @@ and the reading in kanji-kana. [nn] = value not in the table; 〔 〕 = doubtful
 Harumi-Matsuba, kagigo1901-public docs/READING1901B.en.md (commit 9d53bd6); kana checked here with decode.py.
 
 - `33652 41109 42211 42155 65936 41849 6518` ゲンスイハコウシウワンヨリニホンニ | kitaru nozomi a... | 元帥ハ膠州湾ヨリ日本ニ来タル望ミア…
-- `92168 98048` 〔モチ〕[89][80]ノ | tugoo ikani | 〔モチ〕[89][80]ノ都合如何ニ
+- `92168 98048` 〔モチ〕[89]{公使}ノ | tugoo ikani | 〔モチ〕[89]{公使}ノ都合如何ニ
 - `02844 11912` カレオヒキ | ukurukao saguritiunari | 彼ヲ引キ受クルカヲ探リ中ナリ
 - `55840 94421` ワレハソウ | tooni hikiukuru | 我ハ相当ニ引キ受クル
 - `93212 40884 09626 57321` ヨウスナレハ〔ミ〕ンユウ | wo susumerareyo. Tamura | ヨウスナレバ〔ミ〕ンユウヲ勧メラレヨ。田村
 
-Japanese: 元帥ハ膠州湾ヨリ日本ニ来タル望ミア…〔モチ〕[89][80]ノ都合如何ニ彼ヲ引キ受クルカヲ探リ中ナリ我ハ相当ニ引キ受クルヨウスナレバ〔ミ〕ンユウヲ勧メラレヨ。田村
+Japanese: 元帥ハ膠州湾ヨリ日本ニ来タル望ミア…〔モチ〕[89]{公使}ノ都合如何ニ彼ヲ引キ受クルカヲ探リ中ナリ我ハ相当ニ引キ受クルヨウスナレバ〔ミ〕ンユウヲ勧メラレヨ。田村
 
-Holes: 42291 and 94427 of the first transcription read 42211 and 94421 (re-read with the table, and so read by the blind second reader). 09626 gives ミ where マ (52) would give 漫遊. [89] [80] outside the table; 〔モチ〕 doubtful.</pre></details>
+Holes: 42291 and 94427 of the first transcription read 42211 and 94421 (re-read with the table, and so read by the blind second reader). 09626 gives ミ where マ (52) would give 漫遊. [89] outside the table (独 conjectured, not counted); 〔モチ〕 doubtful. {露} {清} {公使} = word codes 99, 60, 80 (Harumi-Matsuba, issue #374, commit dcba1ec), accepted on the drafts&#x27; context 1 Dec 2026 (decision by Daniel Bourdeau; word_codes_2026-12-01.tsv); [59] and [89] stay holes.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/C09122810100_en.md">C09122810100_en.md</a></p><pre translate="no"># C09122810100: English
 
-The Field Marshal wishes to come to Japan from Kiaochow Bay .... We are sounding out how 〔...〕[89][80] would be placed to receive him. If it looks as though we shall receive him suitably, recommend the 〔pleasure〕 trip to him. Tamura.
+The Field Marshal wishes to come to Japan from Kiaochow Bay .... We are sounding out how the 〔...〕[89] minister would be placed to receive him. If it looks as though we shall receive him suitably, recommend the 〔pleasure〕 trip to him. Tamura.
 
-(Translation after Harumi-Matsuba, READING1901B.en.md; [nn] = value not in the table.)</pre></details>
+(Translation after Harumi-Matsuba, READING1901B.en.md; [nn] = value not in the table; minister is the word code 80, accepted 1 Dec 2026.)</pre></details>
 <h3>1 May 1901</h3>
-<p>Tamura to Fukushima, 1 May 1901: someone is to return home; the number of relief troops cannot be met until a matter (word code 80) is settled.</p>
+<p>Tamura to Fukushima, 1 May 1901: someone is to return home; the number of relief troops cannot be met unless the minister (word code 80) ... (the verb is not settled).</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/ct_C09122812300.txt">ct_C09122812300.txt</a></p><pre translate="no"># C09122812300 (1 May 1901) - digit runs from ct_outgoing1901.txt (first transcription), one run per line
 1236212474
 422106113911482421098003
@@ -310,12 +315,12 @@ and the reading in kanji-kana. [nn] = value not in the table; 〔 〕 = doubtful
 Harumi-Matsuba, kagigo1901-public docs/READING1901B.en.md (commit 9d53bd6); kana checked here with decode.py.
 
 - `12362 12474` キテウスル | yooni ... nareri; mata | 帰朝スル様ニ…ナレリ。又
-- `42210 61139 11482 42109 8003` コウタイヘイノスウハ[80]ガ | kimarazareba | 交代兵ノ数ハ[80]ガ決マラザレバ
+- `42210 61139 11482 42109 8003` コウタイヘイノスウハ{公使}ガ | kimarazareba (withdrawn) | 交代兵ノ数ハ{公使}ガ〔決マラザレバ〕
 - `48456 241` ノゾミオ | mitasigatasi. Tamura | 望ミヲ充タシ難シ。田村
 
-Japanese: 帰朝スル様ニ…ナレリ。又交代兵ノ数ハ[80]ガ決マラザレバ望ミヲ充タシ難シ。田村
+Japanese: 帰朝スル様ニ…ナレリ。又交代兵ノ数ハ{公使}ガ〔決マラザレバ〕望ミヲ充タシ難シ。田村
 
-Holes: [80] outside the table; a few romaji letters of the first line unread (yooni ... nareri).</pre></details>
+Holes: {露} {清} {公使} = word codes 99, 60, 80 (Harumi-Matsuba, issue #374, commit dcba1ec), accepted on the drafts&#x27; context 1 Dec 2026 (decision by Daniel Bourdeau; word_codes_2026-12-01.tsv); [59] and [89] stay holes. The romaji kimarazareba (決マラザレバ) after {公使}ガ was withdrawn by the contributor (10 Nov 2026: the readers disagree, Kibarazareba / Kikarazareba); left open; a few romaji letters of the first line unread (yooni ... nareri).</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/C09122812300_reading.md">C09122812300_reading.md</a></p><pre translate="no"># C09122812300 (1 May 1901, frames 0412-0414): reading
 
 Digits as in ct_outgoing1901.txt (re-read groups as noted), kana from decode.py (grid table), romaji clear text after each run,
@@ -323,17 +328,17 @@ and the reading in kanji-kana. [nn] = value not in the table; 〔 〕 = doubtful
 Harumi-Matsuba, kagigo1901-public docs/READING1901B.en.md (commit 9d53bd6); kana checked here with decode.py.
 
 - `12362 12474` キテウスル | yooni ... nareri; mata | 帰朝スル様ニ…ナレリ。又
-- `42210 61139 11482 42109 8003` コウタイヘイノスウハ[80]ガ | kimarazareba | 交代兵ノ数ハ[80]ガ決マラザレバ
+- `42210 61139 11482 42109 8003` コウタイヘイノスウハ{公使}ガ | kimarazareba (withdrawn) | 交代兵ノ数ハ{公使}ガ〔決マラザレバ〕
 - `48456 241` ノゾミオ | mitasigatasi. Tamura | 望ミヲ充タシ難シ。田村
 
-Japanese: 帰朝スル様ニ…ナレリ。又交代兵ノ数ハ[80]ガ決マラザレバ望ミヲ充タシ難シ。田村
+Japanese: 帰朝スル様ニ…ナレリ。又交代兵ノ数ハ{公使}ガ〔決マラザレバ〕望ミヲ充タシ難シ。田村
 
-Holes: [80] outside the table; a few romaji letters of the first line unread (yooni ... nareri).</pre></details>
+Holes: {露} {清} {公使} = word codes 99, 60, 80 (Harumi-Matsuba, issue #374, commit dcba1ec), accepted on the drafts&#x27; context 1 Dec 2026 (decision by Daniel Bourdeau; word_codes_2026-12-01.tsv); [59] and [89] stay holes. The romaji kimarazareba (決マラザレバ) after {公使}ガ was withdrawn by the contributor (10 Nov 2026: the readers disagree, Kibarazareba / Kikarazareba); left open; a few romaji letters of the first line unread (yooni ... nareri).</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/C09122812300_en.md">C09122812300_en.md</a></p><pre translate="no"># C09122812300: English
 
-... is to return home. Also, the number of relief troops: unless [80] is settled, the wish is hard to meet. Tamura.
+... is to return home. Also, the number of relief troops: unless the minister ... (romaji not settled), the wish is hard to meet. Tamura.
 
-(Translation after Harumi-Matsuba, READING1901B.en.md; [nn] = value not in the table.)</pre></details>
+(Translation after Harumi-Matsuba, READING1901B.en.md; minister is the word code 80, accepted 1 Dec 2026.)</pre></details>
 <p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/army1901/texts/key.md">key.md</a></p>
 <!-- texts:end -->
 <!-- replay:start -->
@@ -348,13 +353,13 @@ Holes: [80] outside the table; a few romaji letters of the first line unread (yo
 <p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/army1901">targets/army1901/</a> (transcription, decoder, readings).</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Harumi-Matsuba, Brice Dudout and Daniel Bourdeau, “General Staff drafts to Fukushima, 1901”, Cyphersolver, posted 10 November 2026, updated 14 November 2026, repository commit 4f3881cc0f, https://cyphersolver.com/army1901.html.</p>
-<p class="citebtns"><button type="button" data-copy="Harumi-Matsuba, Brice Dudout and Daniel Bourdeau, “General Staff drafts to Fukushima, 1901”, Cyphersolver, posted 10 November 2026, updated 14 November 2026, repository commit 4f3881cc0f, https://cyphersolver.com/army1901.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-army1901,
-  author = {Harumi-Matsuba and Brice Dudout and Daniel Bourdeau},
+<p class="citetext">Harumi-Matsuba and Brice Dudout, “General Staff drafts to Fukushima, 1901”, Cyphersolver, posted 10 November 2026, updated 1 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/army1901.html.</p>
+<p class="citebtns"><button type="button" data-copy="Harumi-Matsuba and Brice Dudout, “General Staff drafts to Fukushima, 1901”, Cyphersolver, posted 10 November 2026, updated 1 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/army1901.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-army1901,
+  author = {Harumi-Matsuba and Brice Dudout},
   title = {General Staff drafts to Fukushima, 1901},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 10 November 2026, updated 14 November 2026, repository commit 4f3881cc0f},
+  note = {posted 10 November 2026, updated 1 December 2026, repository commit 891b4ec42d},
   url = {https://cyphersolver.com/army1901.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -362,10 +367,10 @@ Holes: [80] outside the table; a few romaji letters of the first line unread (yo
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, November 2026 &middot; Text released under CC BY 4.0 &middot; Draft images: National Institute for Defense Studies, via JACAR; readings &copy; Harumi-Matsuba, CC BY 4.0</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="army1901in.html" rel="prev">&larr; Japanese Army kana table, 1901 1901</a><a href="army1902.html" rel="next">Japanese Army kana cipher 1902&ndash;04 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+army1901&amp;page=https%3A%2F%2Fcyphersolver.com%2Farmy1901.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="army1901in.html" rel="prev">&larr; Japanese Army kana table, 1901 1901</a><a href="army1902.html" rel="next">Japanese Army kana cipher 1901&ndash;04 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+army1901&amp;page=https%3A%2F%2Fcyphersolver.com%2Farmy1901.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=18cbf6a4" defer></script>
-<script src="site.js?v=18cbf6a4"></script>
+<script src="solve-replay.js?v=c498d39b" defer></script>
+<script src="site.js?v=c498d39b"></script>
 </body>
 </html>

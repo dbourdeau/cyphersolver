@@ -215,6 +215,17 @@ reaches some hosts the earlier one did not and the reverse; each README has its 
   catalogue entries (2520, 2527, 2528, 2530, 2540-2543, 2553); every cipher leaf opened from 1659 on is
   deciphered between the lines. Not done: most 18th-century units of the 236, six enumerated series, 68 sheets made and not viewed, the
   "Chiffer 1670-1709" key volume (unit 260610).
+  Since then (Brice Dudout, PRs #1163 and #1167, merged into the leads 2 Dec 2026): unit 261380 (Buchwaldt, The Hague 1660)
+  inventoried images 1-315 (1-199 on reduced contact sheets only), 1 lead (3950); 262113 (Stöcken 1699-1700) seen beyond images
+  1-77 and 262199 (1702) at images 107, 459-497; 260783 (Ahlefeldt, Berlin 1699, from the `tkua_paging_4` queue) viewed; 262116
+  (1704), 262118 and 262119 (1705) viewed through TAMIS (25, 13 and 57 glossed views; the sieve missed at least 262119 image 244).
+  All but 261380 are deciphered between the lines (no rows), keys rebuilt in `dudout_tkua_copenhagen_2026-12/` and
+  `dudout_tkua_haye_2026-12/`. Not opened in these two folders: 262112 (first film; sampled in `tkua_paging_4`), 262115, 262117 (noted "deciphered between the
+  lines" in `tkua_paging_4`), 262120, 262123.
+  Then, by Brice Dudout's report of 2 Dec 2026 (PR #1163 comments; not checked here; `dudout_tkua_copenhagen_2026-12/ADDENDUM_2026-12-03.md`):
+  262128 (Stöcken, The Hague 1709, 574 images) viewed, every cipher passage glossed; 260790 (Ahlefeldt, Berlin 1705-06) viewed, all 14
+  cipher half-pages glossed; both deciphered at the time (no rows), and his key tests on them failed. 261381 image 524 (German
+  postscript, 4 Apr 1656) transcribed blind, not keyed (gloss-alphabet test failed); the rest of 261381 not reported.
 - **Dutch round 2** (`dutch_2`): archieven.nl site search, about 80 terms; 8 leads, the Culemborg 1257 and Ewsum 595 leaf lists.
 - **Paused 11 Nov, unfinished, rows not merged:** `mnl_2` (MNL databases round 2; 5 draft rows in its `candidates.json`),
   `bellievre_2` (fr. 15894, 15897, 15898, 15890: fetch scripts only), `alvin_waller` (paging Waller letters on Alvin by image: scripts
@@ -413,7 +424,7 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 
 
 ## Arabic treatises and Eastern Christian secret scripts (24 Nov 2026, `sweep_2026-11-24_arabic_treatises`)
-- **Swept:** vHMML Reading Room by keyword (Chrome, typed into the page's search box; record JSON and Unregistered IIIF images by plain curl); YEK catalogue for the Ibn al-Durayhim, Ibn Dunaynir and Ibn 'Adlan witnesses (Bursa Genel 4808; Süleymaniye Esad Efendi 3558-006, Fatih 5300-003/-004); Wright BM Syriac vols 1-3, Wright BM Ethiopic, Conybeare BM Armenian, Bodleian Armenian (archive.org text). 4 catalogue-only rows (BL Add. 21580 and Add. 14471 Syriac secret-character notes; USJ 2/980; ÖNB N.F. 303), none vetted; ÖNB N.F. 90a-d closed (not cipher).
+- **Swept:** vHMML Reading Room by keyword (Chrome, typed into the page's search box; record JSON and Unregistered IIIF images by plain curl); YEK catalogue for the Ibn al-Durayhim, Ibn Dunaynir and Ibn 'Adlan witnesses (Bursa Genel 4808; Süleymaniye Esad Efendi 3558-006, Fatih 5300-003/-004); Wright BM Syriac vols 1-3, Wright BM Ethiopic, Conybeare BM Armenian, Bodleian Armenian (archive.org text). 4 catalogue-only rows (BL Add. 21580 and Add. 14471 Syriac secret-character notes; USJ 2/980; ÖNB N.F. 303, closed 1 Dec 2026 as read in Elmore 1998), none vetted; ÖNB N.F. 90a-d closed (not cipher).
 - **Blocked:** Qalamos (connection reset in curl and Chrome); YEK and vHMML "Registered" images need an account; Gallica SRU and QDL 403 to curl (not retried in Chrome).
 - **YEK, second pass (signed in):** about 70 terms in Turkish transliteration and Arabic script, each paged to the end (except rumûz, الرموز and قلم, first 100 rows only). Images screened: Esad Efendi 3558-006, Bursa Genel 4808, Fatih 5300 (to image 93), Arkeoloji 01652 and 01660, Erünsal 35. No ciphertext. Ottoman key books noted: Arkeoloji 01652, Millet Ali Emiri Müteferrik 6001, Beyazıt BM11616.
 - **Still unswept:** Qalqashandi and the Mamluk chancery manuals in manuscript; Payne Smith, Zotenberg, Assemani, Scher, Vööbus (Syriac); Zotenberg, Dillmann (Ethiopic); Matenadaran, Jerusalem and Mekhitarist catalogues (Armenian).
@@ -468,3 +479,11 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 ## Mrayati series, Arabic edition (27 Nov 2026, `sweep_2026-11-27_muslimheritage_cryptology`)
 - **Swept, closed negative, 0 leads:** all 936 pages of *'Ilm al-ta'miya wa-istikhraj al-mu'amma 'ind al-'arab* vols 1-2 (archive.org `BBib-Alex-03259`, `-03260`): every worked cryptogram (Ibn al-Durayhim's two sign ciphers, Ibn 'Adlan's bird-name cipher, Ibn Dunaynir, Ibn Tabataba, Adab al-shu'ara', al-Gurhumi, the Maqalatan example) is solved on the page; no editor's note leaves one open. The KACST files and the English volumes were not opened (host down).
 - **Not done:** vol. 3 (old alphabets, *al-aqlam*; unpublished per the deck); al-Kindi's last facsimile page read only as a table.
+
+## India secret writing (2 Dec 2026, `sweep_2026-12-02_india`)
+- **Swept, 3 leads (unvetted), 8 key leads:** Internet Archive full text (88 phrases and the Rajasthan books), OPenn Indic TEI, Wellcome, British Library catalogue terms, EAP023 Mahanubhava volumes 479 and 480 (sampled; 479 has sakala, known key), Metzger's Jaipur letters (read).
+- **Not done:** Rajasthan State Archives kharitas, BORI/Deccan, BISM, Patan, Koba (no working search), IGNCA, vHMML; NGMCP (155,013 records; the script query is invalid, as even "tantra" gave 0); EAP and BL hit lists mostly unread; CUDL terms beyond `cipher` (WAF).
+
+## India ciphertext correspondence, pass 3 (2 Dec 2026, `sweep_2026-12-02_india2`)
+- **Swept, 24 leads (3956-3979), 25 key leads:** BL catalogue (every cypher/cipher hit), about 550 printed-volume texts, Dutch VOC index, Hatalkar and other printed French and Maratha sources, Persian and Rajasthani catalogues, Abhilekh Patal keyword lists (partly), NGMCP titles. Vetted: 3957, 3959, 3966.
+- **Not done:** EAP and QDL (human check, needs the user in Chrome), Abhilekh Patal `keywords=cipher` p. 41+, ANOM/BnF/FranceArchives, Sri Lanka, Rigsarkivet Tranquebar, Rajasthan State Archives, Poona Residency originals; see the folder README.

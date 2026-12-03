@@ -1,0 +1,22 @@
+# UNITÉ 28r.2
+
+## Record chains_all.json : 28r.2
+- style: "triple-bar E signs with a hook, triangle with stem, Π, 'ka-ha' long ligature-like sign (aS), r-with-ball (like 2), I-box and comb-T, heart (3 times), arrow-heart, m; dotted stem dividers"
+- red_gloss: false
+- technique_note: "28r l.1: wa-l-thani minhuma = 'and the second of the two' (the second of the two ciphered pieces of Nur al-Din al-Baghdadi announced on 27v l.2); 28r l.10: fa-halaltuhu sari'an li-suhulatihi wa-huwa = 'I solved it quickly because of its ease, and it is'"
+- notes: "signs_per_line: ll.2-3 by eye, ll.4-9 from the segmenter (its lines 4-9). The 'aS' long sign is taken as one sign, as the segmenter boxes it. بحكمك could be لحكمك (one letter either way)."
+- fit_check: "fits: 70 signs by eye vs 70 letters; 19 dividers (about 19-20 groups) vs 19 words. Segmenter: its line 1 is the heading والثاني منهما (5 'signs', not cipher) and it classes page ll.2-3 as Arabic; ll.2-3 counted by eye (10, 9); on l.6 one dotted divider counted as a sign and on l.9 a speck counted as a sign."
+- answered: "yes"
+- plaintext.text: "دع الاعتراض فما الامر لك وليس بحكمك جرى الفلك / ولا تشرك بالله في حكمه فمن خاض لجة بحر هلك"
+
+## Ligne keys_eye/REPORT.md
+| 28r.2 | 70 | 71 | 70 | 22 | 7 | 96.8% / 96.8% (63 occ.) | n/a | partly consistent: breaks in ه (three shapes, one also ن, one also ت); يجري for جرى |
+
+## keys_eye/28r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 70
+- letters: 71
+- measures: {"signs_total": 70, "letters_total": 71, "words": 19, "groups": 19, "aligned_pairs": 70, "surplus_signs": 0, "dropped_letters": 1, "shapes": 22, "singleton_shapes": 7, "singletons": ["S1", "S10", "S14", "S16", "S18", "S20", "S22"], "repeated_occurrences": 63, "consistency_letter": 0.968, "consistency_skeleton": 0.968, "letters_with_two_or_more_shapes": {"ر": ["S6", "S10"], "ح": ["S16", "S19"], "ه": ["S20", "S21"]}}
+- verdict: "partly consistent: 70 signs for 71 letters as enciphered (يجري for the record's جرى; ب of بالله not written), 61/63 repeated occurrences (96.8%); breaks in ه: the heart is ه in لجة and هلك but ن in فمن, the Π-with-T is ت in الاعتراض and تشرك but ه in الله, and حكمه has a third ه shape (8); ر and ح have two shapes each."
+- notes: ["Text as enciphered: دع الاعتراض فما الامر لك وليس بحكمك يجري الفلك / ولا تشرك [ب]الله في حكمه فمن خاض لجه بحر هلك. The 8th group has four signs ي ج ر ي (Tb IO Ib Tb, with the ي, ج and ر signs used elsewhere): يجري for the clear text's جرى. بالله is enciphered الله (KH Pi Pi | Hb across the line end).", "Against the record's wording (جرى): 70 signs vs 70 letters, with one surplus and one dropped.", "Counts by eye: 10, 9, 10, 9, 10, 10, 9, 3 = 70 (record by eye 70). 19 groups for 19 words.", "Look-alike pairs separated on 2x zooms (cmp_lv_w.png): د (V looped at the top) vs خ (V looped at the foot with an upturned bar); ض (m, arches open at the bottom) vs ب (ш, open at the top)."]
+- fit_against_record_wording: {"signs_total": 70, "letters_total": 70, "words": 19, "groups": 19, "aligned_pairs": 69, "surplus_signs": 1, "dropped_letters": 1, "shapes": 22, "singleton_shapes": 7, "singletons": ["S1", "S10", "S14", "S16", "S18", "S20", "S22"], "repeated_occurrences": 62, "consistency_letter": 0.968, "consistency_skeleton": 0.968, "letters_with_two_or_more_shapes": {"ر": ["S6", "S10"], "ح": ["S16", "S19"], "ه": ["S20", "S21"]}}

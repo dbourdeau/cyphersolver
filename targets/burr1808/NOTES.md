@@ -110,6 +110,20 @@ was seen when the line was framed for the Burr film. The group is removed from `
 `numbers_10feb1808.txt` and `validation.tsv`; `reading_numbers.txt` regenerated (`decrypt.py --measure`); counts and the
 index of coincidence recomputed; `docs/_validate.py` rerun (pass). The control in `control.py` keeps its 341 letters.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py burr1808` apply the six shifts of `key.txt` to `transcription.txt` (decrypt.py's
+rule and its own parser: the key runs through the letters and restarts at each section, `[om]` moves it on, `[key -1]`
+moves it back) and compare the result with `reading.md`, one run per section of the reading (img1.B and img1.C together
+as section 2). The cipher divides words: 219 of 226 cipher words are the key's output (96.9%), 958 of 967 numbers. Six
+words differ, all marked: *in[?]* (key *ix*), *Have[?]* (*hase*), *detains[?]* (*deoains*), *be[s]t* (the letter Burr left
+out), and the two words with a number torn after its 2, where the key gives *impuacticable* and *fov*. These two had no
+mark in `reading.md` and are now *imp[r]acticable* and *fo[r]* (2 brackets added, with a header line; no letter changed).
+The seventh word is the rubbed group, a hole in the reading (the key gives *teia* on the numbers as transcribed). The
+replay now finds every difference marked. `reading_numbers.txt` is `decrypt.py`'s own output and is not bracketed: it
+prints the two torn words from decrypt.py's NOTES table. The check is independent of that table, but not of the
+transcription, whose `[om]` and `[key -1]` marks were placed with the key in hand.
+
 ## Remaining gaps
 
 - img2.02 group {2?,11?,1,23} (four numbers) - blocker: illegible; the middle number is rubbed on a fold in the only image (Hamilton Education Program PNG); the Google Arts & Culture zoom or the original may show it

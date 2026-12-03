@@ -144,6 +144,22 @@ have arrived *a mal tienpo*; he held them waiting for the *respuesta del Maestre
 ponelle mas gente por* land, but La Valette *pide mas de la que yo agora le puedo dar*, so the galleys *partiran
 mañana*. Signed autograph *criado y vasallo de V. M. … don Garcia de Toledo*.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py toledo1565` apply the key (decode.py's KEY = key.json, plus θ = ll and
+μ = r for no. 249) to `transcription.txt` and `transcription_249.txt` with decode.py's own run pattern, and compare
+it with the italic (figure) words of `reading.md` (page by page: PARES p1-p4 = ff. 1r-2v, p5 the end of f. 2v) and
+of `read_249.md`. Clear text is left out on both sides; seven clear words that the readings print inside an italic
+span (no. 247 *a iuntar*; no. 249 *con la*, *la*, *del*, *de*, *más*, *le*) are listed in the adapter and left out
+of the reading's side too. 371 of 381 words of the readings are the key's output (97.4%; 2,076 of 2,084 figures).
+Two differences were already marked (*que[r]ido*, *pu[e]do*). Ten were not: letters supplied (*haze[r]* for the
+figures' *hazes*, *entra[r]* for *entras*, *prou[e]er* twice for *prouer*, *sennal[a]da* for *sennalda*), letters
+the reading leaves out (*spant[a]do* for *spantaado*, already noted [ms.], and *seca[n]os* for *secannos*), *[ui]niessen*
+(the bracket widened: the figures give the struck u then *eniessen*), and in no. 249 *tie[m]po* for *tienpo*
+and *[(H)]elas* for *elas*. Nine brackets were added (seven in reading.md, two in read_249.md) and one widened, with
+a note under each file's conventions; no letter changed, and the replay now finds every difference marked.
+reading_raw.md (the key's output, line by line) is not bracketed.
+
 ## Remaining gaps
 
 Both letters are read; nothing below blocks the reading. Each gap names its blocker.

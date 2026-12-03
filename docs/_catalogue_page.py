@@ -56,27 +56,25 @@ def fmt_day(iso):
 
 
 # ---------- what has left the catalogue ----------
-# The README result tables are the ledger of finished targets; a row that cites "catalogue N" says that catalogue
+# results.json is the ledger of finished targets (docs/_results.py); a row that cites "catalogue N" says that catalogue
 # number (or part of it) has an outcome. Read them so a reader holding an old catalogue number can see where it went.
 CAT_RE = re.compile(r'catalogue(?: items?| nos?\.)? (\d+(?:\s*(?:\+|,|and|&)\s*\d+)*)')
 OPEN_SECTIONS = {'Not solved', 'Not applicable', 'In progress', 'Surveys'}
 
 
 def solved_map():
-    """{catalogue id: [(target, method, landed, slug or None, part)]} from README.md's Results tables."""
-    out, sec = {}, None
-    for line in (ROOT / 'README.md').read_text(encoding='utf-8').splitlines():
-        if line.startswith('## '): sec = None
-        if line.startswith('### '): sec = line[4:].strip()
-        if not sec or sec in OPEN_SECTIONS or not line.startswith('| ') or line.startswith('| Target') or line.startswith('|---'): continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 5: continue
+    """{catalogue id: [(target, method, landed, slug or None, part)]} from the results ledger (results.json)."""
+    import _results as R
+    out = {}
+    for r in R.rows():
+        sec, cells, line = r['section'], r['cells'], r['line']
+        if sec in OPEN_SECTIONS or len(cells) < 5: continue
         ms = list(CAT_RE.finditer(cells[0]))      # every "catalogue N" of the row: a folded row names two (159 and 160)
         if not ms: continue
         ids = list(dict.fromkeys(int(x) for m in ms for x in re.findall(r'\d+', m.group(1))))
         name = re.sub(r'\*\*|\[|\]\([^)]*\)', '', cells[0])
         name = re.sub(r'\s*\((?:[^()]|\([^()]*\))*(?:catalogue|DECODE)(?:[^()]|\([^()]*\))*\)\s*$', '', name).strip()
-        slug = re.search(r'dbourdeau\.github\.io/cyphersolver/([\w-]+)\.html', line)
+        slug = re.search(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([\w-]+)\.html', line)   # either address of the site
         part = bool(re.search(r'catalogue(?: item)? \d+[^)]*?\bpart\b|split \d|from catalogue', cells[0]))
         for i in ids:
             out.setdefault(i, []).append((name, sec, cells[2], slug.group(1) if slug else None, part))
@@ -1210,6 +1208,10 @@ def solve_page(e, shell):
 def solve_document(e, shell, body, description):
     title = esc(e['title'])
     url = SITE + solve_href(e)
+    crumbs = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': n, 'name': name, 'item': item} for n, (name, item) in enumerate(
+            (('Cyphersolver', SITE), ('The Unsolved Catalogue', SITE + 'catalogue.html'), (f'No. {e["id"]}', url)), 1)]},
+        separators=(',', ':'))
     return (f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1223,7 +1225,10 @@ def solve_document(e, shell, body, description):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="No. {e["id"]}: {title.replace(chr(34), '&quot;')}">
 <meta property="og:image" content="{SITE}hero_poster.png">
+<meta property="og:description" content="{html.escape(description, quote=True)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="{html.escape(description, quote=True)}">
+<script type="application/ld+json">{crumbs}</script>
 {shell["head"]}
 </head>
 <body id="top" class="pg-solve">

@@ -28,7 +28,7 @@ reader could check against the folder. Rules:
    one). Documents that the project never had in hand do not get an entry.
 5. **Prior solution is the contamination field.** Record whether a reading existed anywhere before this project
    read it (archive decipherment, print, online), when it was found relative to the attempt, and whether the
-   reading used it. Check NOTES' prior-work section and the README row.
+   reading used it. Check NOTES' prior-work section and the `results.json` record.
 6. **Solution steps in order, failures included.** One step per distinct move: access, transcription,
    statistics, hypothesis, crib, solver, control, sibling key, key from source, prediction, reading,
    verification, literature search. Dates where the notes or git give them. Steps of kind solver, hypothesis
@@ -62,7 +62,9 @@ reader could check against the folder. Rules:
    `--na "reason"`. Never edit the reading to make it pass; a weak or fail verdict is a finding.
 
 9. **Credits and provenance.** `outcome.credits` names everyone outside the project who contributed, one item per
-   person and role: `{"who": <contributors.json id>, "role": ..., "note", "date", "source", "published"}`. Roles:
+   person and role: `{"who": <contributors.json id>, "role": ..., "note", "date", "source", "published", "covers"}`
+   (`covers`: the one document a credit is for when it is not the whole target, e.g. "the 13 Oct 1798 letter"; the
+   page's credits line then reads "solution for the 13 Oct 1798 letter"). Roles:
    solution, new cipher, new cipher with solution, verification (George Lasry's four kinds of contribution), key or
    decipherment used (whose key, table, decipherment or edition was applied; `contemporary` for one made at the time,
    `decode` for an unattributed DECODE key), prior solution (`published: false` when unpublished), key corrected,

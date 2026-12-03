@@ -217,9 +217,32 @@ UNSOLVED = [
              P('src/cat2891/v058.jpg', 'f. 55v', ar % ('f. 55v', 58), half='R')]),
 ]
 
+# Special collection: the whole volume, not excerpts (build.py SPECIAL)
+SOLVED.append(dict(id='naf11355', slug='eugenie1859',
+      title='Ciphered dispatches between Napoleon III and the Empress Eugénie, 1859: the complete volume',
+      shortTitle='NAF 11355, complete', date='1859', place='Italy and Paris',
+      shelf='BnF, nouv. acq. fr. 11355 (the whole volume, Gallica views 1–78)',
+      outcome=next(b['outcome'] for b in SOLVED if b['id'] == 'eugenie1859'),
+      cover=dict(style='leather', color='#3a2a1e', gilt=True), paper='paper', heightMm=310,
+      credit='Bibliothèque nationale de France, NAF 11355, via Gallica (btv1b52517729k)',
+      pages=[P('src/naf11355/v%03d.jpg' % v, 'Binding (front)' if v == 1 else 'Gallica view %d' % v, eug % v)
+             for v in range(1, 79)],
+      # the whole volume is photographed, binding to binding: build it as itself (build.py volume_book), with the
+      # real boards, endpapers and spine, each view a page edge to edge; nothing generated, no caption.
+      # Gallica views: 1 front board, 2 its pastedown, 3-74 the 36 leaves recto/verso, 75 back pastedown,
+      # 76 back board, 77 spine (78, the spine from the other side, is not used).
+      volume=dict(front=1, front_inside=2, leaves=(3, 74), back_inside=75, back=76, spine=77)))
+
 for b in SOLVED:
     b['kind'] = 'solved'
 for b in UNSOLVED:
     b['kind'] = 'unsolved'
     b['outcome'] = 'Unsolved — in the Cyphersolver catalogue (id %d)' % b['catalogueId']
-BOOKS = SOLVED + UNSOLVED
+# More finished targets, chosen and described by auto.py from their write-ups (figures, captions and credits as
+# published there); see auto_books.json.
+AUTO = []
+_auto = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'auto_books.json')
+if os.path.exists(_auto):
+    import json as _json
+    AUTO = [dict(b, kind='solved') for b in _json.load(open(_auto, encoding='utf8'))]
+BOOKS = SOLVED + AUTO + UNSOLVED

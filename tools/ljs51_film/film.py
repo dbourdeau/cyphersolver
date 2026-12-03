@@ -510,6 +510,21 @@ SCENES = {
 
 # ---------------------------------------------------------------- voice + timeline
 
+def rise(a, sr, tail=0.55, semis=4.0):
+    """Questions: bend the pitch of the last word up (WORLD vocoder), so the line ends asking."""
+    import pyworld as pw
+    x = a.astype(np.float64)
+    f0, t = pw.harvest(x, sr, frame_period=5.0)
+    sp = pw.cheaptrick(x, f0, t, sr)
+    ap = pw.d4c(x, f0, t, sr)
+    voiced = np.nonzero(f0 > 0)[0]
+    end = t[voiced[-1]] if len(voiced) else t[-1]
+    u = np.clip((t - (end - tail)) / tail, 0, 1)
+    f0 = f0 * 2 ** (semis * u ** 1.6 / 12)
+    y = pw.synthesize(f0, sp, ap, sr, frame_period=5.0)[:len(a)]
+    return y.astype(np.float32)
+
+
 def voice(lines, vname):
     VO.mkdir(exist_ok=True)
     pipe = None
@@ -529,6 +544,8 @@ def voice(lines, vname):
         import soundfile as sf
         a, sr = sf.read(p, dtype='float32')
         assert sr == SR
+        if ln['text'].rstrip().endswith('?'):
+            a = rise(a, SR)
         out[ln['id']] = a
     return out
 

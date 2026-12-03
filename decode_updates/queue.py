@@ -12,7 +12,7 @@ import json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 Q = os.path.join(ROOT, 'decode_updates', 'queue.json')
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
+SITE = 'https://cyphersolver.com/'
 STATUS = {'1': 'Decrypted', '2': 'Non-decrypted', '3': 'Partially decrypted', '4': 'N/A'}
 
 
