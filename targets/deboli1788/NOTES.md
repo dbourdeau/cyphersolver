@@ -174,3 +174,14 @@ The class stays **read in part**; the lying loop (1886^, 1001^) was not asked ag
 Sheet N has 4 target signs, under the minimum of 8 for an `outcome.sign_check` record, so it is recorded here and in a solution
 step only. Rule, answers, results and the sheet's hidden key (`sign_check/planche-N-key.json`, boxes and option mapping only,
 SHA-256 ecc98931…) are in `sign_check/`; no image is committed.
+
+## Maintainer review, round 5 (3 Dec 2026, PR #964)
+
+The six points of our 25 Nov review are answered: sheet D is out of `outcome.human_check` and, with no rule hashed
+before it, recorded in NOTES and a step with its key and answers (hashes 88ec198c... and f1c3ae85... check); sheet N
+(4 signs) is in NOTES and a step, its key committed (ecc98931... checks), no `sign_check_pending.json`; three dated
+steps; `fraction_read` and `read_share` 0.671 on sure words; the reading header gives the recount. Recounted here:
+483 words, 324 sure. Fixed here: the reading_review (grade B, recorded by the maintainer review; the earlier one kept
+as an author note) and the dudout credit (both sheets, source PR #964). Open, as before, for Daniel: `1886^` written
+while the check left it open, and three words counted sure from a 4-sign sheet. The page (`docs/deboli1788.html`) still
+gives 0.862 and needs updating.

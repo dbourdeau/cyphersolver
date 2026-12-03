@@ -214,12 +214,13 @@
     "state": "read in part",
     "read_share": 0.671,
     "summary": "Dinner for the famous privateer lately taken into Russian service (very probably John Paul Jones); talk with Stackelberg on the King of Prussia's designs, the alliance project for the Diet ('to turn into a Confederation'), Russian aid 'when needed', Gdańsk.",
-    "note": "Key K4 = deboli1789 key_pass.tsv + 1788 additions. read_share = sure words of the marked reading, 324 of 483 after sheet N of 23 Nov 2026 (0.683 with probable words); the 0.862 used before was the key's held-out measure (outcome.validation).",
+    "note": "Key K4 = deboli1789 key_pass.tsv + 1788 additions. read_share = sure words of the marked reading, 324 of 483 after sheet N of 23 Nov 2026 (0.683 with probable words); the 0.862 used before was the key's held-out measure (outcome.validation). Author note (the contributor's earlier review, replaced 3 Dec 2026 at the maintainer review; not the reviewer's): grade B by Claude for Brice Dudout, 2026-10-31: Read as sentences 31 Oct 2026 (Polish, read in part; read_share 0.676 since the decrypt audit of 18 Nov 2026, every letter supplied by the reader now marked): the first two thirds build a coherent account (dinner, John Paul Jones, Stackelberg on the Prussian threat, the project to be finalised at the Sejm turned into a confederation, Osterman, the two impressions); the last part has unread groups and [...] in most sentences, which is why the entry stays read in part. Raw old spelling, normalised in the translation.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-10-31",
-     "note": "Read as sentences 31 Oct 2026 (Polish, read in part; read_share 0.676 since the decrypt audit of 18 Nov 2026, every letter supplied by the reader now marked): the first two thirds build a coherent account (dinner, John Paul Jones, Stackelberg on the Prussian threat, the project to be finalised at the Sejm turned into a confederation, Osterman, the two impressions); the last part has unread groups and [...] in most sentences, which is why the entry stays read in part. Raw old spelling, normalised in the translation."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read the marked Polish reading (reading/c038_1788-05-13.txt) as sentences against the English translation: the first two thirds are a coherent account (the dinner for the newly engaged privateer, very probably Paul Jones; Stackelberg on the King of Prussia's designs; the project to be finished at the Diet, to be turned into a Confederation; 'Essencyonalna rzecz iest, abyśmy mogli przyiść wam na pomoc'; the reasoning put to Ostermann); from 'Dwa one we mnie zostawiła wrażenia' on, most sentences have unread groups or [...], and the Gdańsk passage breaks off. B: coherent but with holes, many endings supplied by the reader ([x]). Recount of the file: 483 words, 324 sure (0.671). Images not seen by the reviewer."
     }
    }
   ],
@@ -246,8 +247,9 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Brice Dudout, blind check of 10 doubtful digits on the images: k.75v.08/6 corrected to 2085; departures marked in the reading",
-    "date": "2026-11-18"
+    "note": "Brice Dudout, blind checks of doubtful digits on the images (sheet D, 18 Nov: k.75v.08/6 corrected to 2085; sheet N, 23 Nov: 1116->1110, 1167->1117, 293->295, 2044->2004); departures marked in the reading",
+    "date": "2026-11-18",
+    "source": "PR #964"
    }
   ],
   "provenance": "contributed"
