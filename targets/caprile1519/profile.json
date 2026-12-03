@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "DECODE image IMG_R1128_I5713_P1, column transcription (upper sign/base sign, bracket codes) in t1519.txt",
     "image_quality": "good",
-    "notes": "Nine lines, 183 columns of 78 types, 39 of them bracket-L code words; counted from t1519.txt by script (lines R1128)."
+    "notes": "Nine lines, 183 columns of 78 types, 39 of them bracket-L code words; counted from t1519.txt by script (lines R1128). The 183 and the 78 types come from that first transcription (Daniel Bourdeau, t1519.txt); the full transcription dudout/R1128_transcription.txt (Brice Dudout, 3 Dec 2026) has 286 columns, and length.tokens was not updated."
    },
    "read": "read in part"
   }
@@ -230,6 +230,7 @@
   "key": "partial",
   "fraction_read": 0.302,
   "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
   "fraction_read_source": "dudout/R1128_reading.md (as amended in maintainer review, 3 Dec 2026): sure words only, 51 of about 169 words of the whole letter (word count of the faded zone estimated from column length); readable left part 51/75 = 0.680; read by sense 65/169, about 0.385.",
   "verification": [],
   "notes": "Read in part (3 Dec 2026, PR #1208, Brice Dudout): the readable left part is read with the K08 syllabary, 51 of 75 words sure; the faded right half (lines 1-8) is traces only and needs a UV or raking-light photograph. Earlier attempts (21 Sept, 2 Oct 2026) with the 1519 tables gave no signal. Split 14 Oct 2026 from caprile1519, which also held the 1520-21 sign cipher (now caprile1520) and Cistarelli's figures (now cistarelli1520).",
