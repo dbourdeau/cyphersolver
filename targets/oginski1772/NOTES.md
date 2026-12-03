@@ -10,7 +10,7 @@ Outcome method: read after matching with key from external sources (the cabinet'
 - Key: ZbPop 454 scan 13, "Cyfra z Dworem, z JmPanem Ogińskim w Wiedniu y z JmPanem Burzyńskim w Angliy y Hollandyi", with its tables on scans 14-21 (a partial second copy on scans 19-21). A one-part Polish code of 1,652 entries in key/KEY.tsv (key_v3), each with its evidence.
 - It fits the Polish series of the book ("Prześwietne Ministerium", p.l.m.), 1772 and 1774. It does not fit the French "p.l.r." series (letters to the King); that key was not found in ZbPop 445-454.
 - Held-out result of record (blind AI judge, strict): TEST3 letter T3-1 (scan 165R) 78/107 = 72.9%, controls rank 1 in all four runs: passes. Every other held-out letter failed (table below).
-- No person has checked the transcription, the key or the reading (HUMAN_CHECK.md).
+- No person has checked the transcription, the key or the reading (HUMAN_CHECK.md). Brice Dudout has independently checked part of the key card (below).
 - The envoy: Michał Kazimierz Ogiński (the hetman) is ruled out (a Bar confederate émigré in 1771-76). The envoy was most probably Andrzej Ignacy Ogiński (1740-1787). Not confirmed from a source.
 
 ## System (key/key_v1_RULES.md, from the card's "Obserwacye", 454 scan 13)
@@ -43,9 +43,17 @@ Pooled figures are shown only for disclosure, not as a result: TEST2 judge 145/3
 8. The 1774 hand B: the upper block of s197R first gave no sense because of misread digits. The glyph rule (an undotted loop is 3, a dotted one is 5) was fixed afterwards from that hand's own anchors and frozen.
 9. One AI agent did the transcription, key work, decoding and first-pass ledgers. The three blind judges were separate AI sessions, given decoded values only.
 
+## Independent check by Brice Dudout (PR #1228, 4 Dec 2026) and key_v4
+- Agreement: he confirms 11 key entries against the card: a 44-47, ą 49-51, b 52-54, c 55-57, d 59-60, ba 200, ca 223, ka 306, ne 360, Duchowni 1133, dziękuię W.K.Mci 1145 (21 codes), plus the Obserwacye null ranges. All 21 codes agree with KEY.tsv (key_v3) and key_v4. Count: 4+3+3+3+2+1+1+1+1+1+1 = 21.
+- Card number: the first copy (454 hash 14, scan 13) carries "54" in large figures under the title. The table is card N. 54.
+- Second copy: as he pointed out, a second copy of card N. 54 follows the Psarski Spa key in ZbPop 454, at pencil folios 31, 32, 33 and 35 (list positions hash 28-31, i.e. scans 27-30; his image numbers are one off from the list positions). Its Obserwacye repeat the null rules and add "Cyfra kończy się na liczbie 5327". Notes: key/pages/COPY2_NOTES.md.
+- key_v4 (key/key_v4.tsv, md5 bc1c53b1ef5359d3e43293e54995e6b8, frozen and stamped 2026-12-03T22:31:07Z) uses the second copy where the first copy was torn or doubtful. 71 changes (key/KEY_V4_CHANGES.tsv): 38 value changes (mostly torn first letters restored on h17, e.g. [p]rzez -> przez, and 1161 "eh" -> "ego", 1307 iałowity -> iadowity, 1775 ? -> Pułk, 1792 [?]yrada -> retyrada, 2026 zęby -> żeby, 1790 [ra]da -> Rada) and 33 status changes. Status counts: v3 S 1256 / P 358 / N 38; v4 S 1325 / P 296 / N 31; total 1652.
+- KEY.tsv stays key_v3, the key of the TEST3 figure of record; key_v4 is the current best key. Secondary re-decode only: results/secondary_v4/SECONDARY_v4.md (6 groups in T3-1 and T3-2 change value; no new judge).
+- Still open: copy 2 entries 995-1132 (folios 31-32) not yet compared entry by entry; folio 34 not seen; the 5327 end rule versus copy 1's persons list to 5400.
+
 ## Remaining gaps
 - The French p.l.r. series (scans ~4-158, 285-294) has no key. The French tables in ZbPop 453/454 were checked at full size on seven scans and as thumbnails on the rest. Blocker: key not found.
-- Key: 358 P and 38 N entries. Pages h16-h18 rest on one copy; the card's fold is torn on h17. Blocker: no second copy.
+- Key: key_v4 has 296 P and 31 N entries. The second copy (folios 31-35) now covers the torn fold and 1133-1350; 995-1132 and places 4125-4255 are not yet compared against it.
 - The contemporary clear copies implied by the unit title are not located. Blocker: archive search outside the scans (AKP, Czartoryski Library).
 - No person has checked anything. Image login test not done.
 - Hand B (1774) digits are often doubtful.

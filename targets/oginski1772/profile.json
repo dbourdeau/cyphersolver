@@ -320,7 +320,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "sibling_key": "ZbPop 454 scans 20-22 (second copy, persons and extra list only)"
+  "sibling_key": "Second copy of card N. 54 in ZbPop 454 folios 31-35 (list positions hash 28-31), ending at 5327; copy 1 hash 20-22 partial copy of persons and extra list"
  },
  "conditions": {
   "prior_solution": {
@@ -435,6 +435,12 @@
    "kind": "verification",
    "what": "TEST3 (pre-registered; scans 165R, 167R No 6, 285R): first pass 64.5/70.4/0%; J controls: T3-1 rank 1 x4, T3-2 ct rank 6, T3-3 rank 5001; blind judge 72.9/72.2/0%. T3-1 passes; T3-2 and T3-3 fail.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "key from source",
+   "what": "Second copy of card N. 54 (ZbPop 454 folios 31-35, pointed out by Brice Dudout) read at full size: key_v4 (71 changes: 38 values, 33 status), settling the torn fold of copy 1 (1676-1794½) and single-copy values in 1133-1350 (e.g. 1161 \"ego\" not \"eh\"). TEST3 on key_v3 stays the figure of record; secondary re-decode only.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -495,6 +501,12 @@
     "who": "mcbratney",
     "role": "solution",
     "note": "ZbPop 317: key card matched and transcribed, held-out tests TEST1-3, one letter passing, with Claude agents",
+    "date": "2026-12-04"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "independent check of the key card in PR #1228: 11 entries confirmed (a 44-47, ą 49-51, b 52-54, c 55-57, d 59-60, ba 200, ca 223, ka 306, ne 360, Duchowni 1133, dziękuię W.K.Mci 1145) and the null ranges; card number 54; pointed out the second copy at folios 31-35",
     "date": "2026-12-04"
    }
   ],
