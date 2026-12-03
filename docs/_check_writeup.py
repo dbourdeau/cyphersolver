@@ -872,26 +872,32 @@ def audit(brief=False):
     print(f'F. Read bar (README Conventions): read in part but meeting the bar: {len(ready)}; classed read but below it: {len(below)}')
     for d in ready: print(f'   reclass to read?  {d}/')
     for d, why in below: print(f'   below the bar     {d}/  ({"; ".join(why)})')
-    # 7. outcome method (README Conventions): every classified target sits in the README section of its method, and
+    # 7. outcome method (README Conventions): every classified target sits in the results.json section of its method, and
     # every page whose target has a profile carries a method (the badge is derived from it by _build_site.py)
     import _methods as M
     paths = M.profile_paths()
     drift = []
-    for r in readme_rows():
-        want = M.section_of(r['section'])
-        if not want or len(r['dirs']) != 1: continue
-        folder = next(iter(r['dirs'])).split('/')[-1].lower()
+    # A record is compared when it links one folder. Until 2 Dec 2026 this loop never fired: it tested the heading
+    # without its "### " against M.SECTION, which has it. A folder that holds several items (napoleon: the letter
+    # read with the known key, and two it could not attack) passes when one of its records sits in the profile's section.
+    import _results as R
+    filed = {}
+    for r in R.rows():
+        if r['method'] and len(r['dirs']) == 1: filed.setdefault(next(iter(r['dirs'])).split('/')[-1].lower(), []).append(r)
+    for folder, recs in filed.items():
         prof = M.load(paths[folder]) if folder in paths else None
         out = (prof or {}).get('outcome') or {}
-        got = out.get('method')
-        if prof and want != got and want not in {x.get('method') for x in out.get('parts') or []}:
-            drift.append(f'{key_words(r["target"])}: results.json section "{want}" but profile method is {got!r}')
+        got = {out.get('method')} | {x.get('method') for x in out.get('parts') or []}
+        if not prof or any(r['method'] == out.get('method') for r in recs): continue
+        for r in recs:
+            if r['method'] not in got:
+                drift.append(f'{key_words(r["target"])}: results.json section "{r["section"]}" but profile method is {out.get("method")!r}')
     for s in sorted(pages):
         if s in SURVEYS or s in FAMOUS: continue
         prof = M.load(paths[s]) if s in paths else None
         if prof and ((prof.get('outcome') or {}).get('method') not in M.METHODS):
             drift.append(f'{s}.html: profile.json has no outcome.method (run docs/_classify_outcomes.py)')
-    print(f'G. Outcome method (README Conventions): README section or page without a matching profile method: {len(drift)}')
+    print(f'G. Outcome method (README Conventions): results.json section or page without a matching profile method: {len(drift)}')
     for x in drift: print('   ' + x)
     # 8. images: every figure credited to its own source; a snip of the cipher on every page (informational)
     try: skip = json.loads(read(HERE / '_explore_skip.json') or '{}')

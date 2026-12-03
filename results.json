@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "Regent Moray → John Wood, Add MS 32091 f. 213 (134 groups, 32 symbols)",
+     "date": "1568",
+     "landed": "—",
+     "extent": "partial (27 of 35 words, 77%)",
+     "result": "**Read in part with a contributed key; the glyph splits it rests on are not yet checked on the image** (14 Nov 2026). Homophonic alphabet in Scots on the face of it, and a 5-gram Scots annealer reads 5 of 6 matched 134-letter controls, but the project's attempt of 15 Sept 2026 on Tomokiyo's transcription gave no reading in Scots, English, French or Latin. **14 Nov 2026 (issue #553, aaymeloglu): read in part with the contributor's key, recovered from the ciphertext alone on his own transcription from DECODE R8345**: 27 of 35 words (77%) by the strict count. Moray tells Wood that letting the Queen remain at Carlisle and sending Lord Fleming home has done great harm; the last word is unresolved. The September attempt failed because Tomokiyo's symbol 19 carries both *the* and *m*. Not checked here: the five glyph splits the reading rests on (R8345 is private on DECODE, login needed). In progress, no page yet",
+     "where": "[`targets/moray/`](targets/moray/)"
+    },
+    {
+     "target": "Józef Wandalin Mniszech (Grand Marshal of the Crown) → Jakub Dunin, Dukla, Archiwum Sanguszków, ASang_teka_290/6 (DECODE R7524, dated 16 Mar 1714 there; catalogue 280, C)",
+     "date": "18 Mar 1714",
+     "landed": "23 Sept 2026",
+     "extent": "complete",
+     "result": "**Key recovered from ciphertext-only; contributed by Marcin Ś. (`@nylonW`) with Gemini 4 Neon and OpenAI Codex (29 Nov 2026).** The key maps all 232 cipher figures and 77 distinct signs: a non-homophonic, strictly alphabetical two-part numerical table (12–39 single letters, 42–157 syllables). The reading covers 52 of 53 cipher words (98.1%) without supplying letters; one word carries a supplied letter. Earlier work here (23 Sept–14 Oct 2026): homophonic annealing gave no stable key, and Sanguszko key records R7515, R7460, R7461 and Potocka's alphabet were ruled out. **Split entry (14 Oct 2026)** from potocka1714, whose nine letters are another cipher.",
+     "where": "[`targets/mniszech1714/`](targets/mniszech1714/) · [write-up](https://cyphersolver.com/mniszech1714.html)"
+    },
+    {
      "target": "**Isḥāq the Jew's cipher sheet, Cairo Geniza**, Judaeo-Arabic jottings in an invented sign alphabet, Cambridge University Library T-S NS J479 (Princeton Geniza Project 8804; not in the catalogue; signs first mapped, unpublished, by Alan Elbaum)",
      "date": "c. 1400–1650 (no year survives)",
      "landed": "20 Nov 2026",
@@ -670,14 +686,6 @@
      "where": "[`targets/labbe1582/`](targets/labbe1582/) · [write-up](https://cyphersolver.com/labbe1582.html)"
     },
     {
-     "target": "**George W. Erving → James Madison**, Madrid, private No. 24 \"Duplicate\", \"In Mr Pinkneys Cypher, the Cypher of ye Legation\", NARA RG 59 Despatches from US Ministers to Spain vol. 10 = M31 reel 12 frames 0362–0367 (NAID 188605361; Founders Madison/99-01-02-1993, early access; not in the catalogue or on DECODE; sibling of [`targets/erving1807/`](targets/erving1807/))",
-     "date": "10 Aug 1807",
-     "landed": "4 Oct 2026",
-     "extent": "complete",
-     "result": "**Key recovered from the Founders text and the code of the NARA duplicate; contributed by Feyseel Nur (PR #21), with Claude Opus 5.5 subagents; adversarial review by OpenAI Codex.** Founders prints the letter decoded, with ten blank gaps and without the groups; the duplicate on the film has the groups and no decode. 1,145 groups transcribed and aligned with the Founders text: Pinckney's legation code rebuilt to 414 rows, partly alphabetical (870–880 *their … thing*, 1340/1341/1343 *an/ance/and*). Checked against Jacob Wagner's 1803 decode of Pinckney's own despatch (M31 reel 7 frame 0348): 45 of 47 shared groups agree, 584 and 943 undecided. 1,125 of 1,145 groups (98.3%) give sense without the 11 conjectures (1,136 with them); Codex: confirmed but overstated, 716 groups (62.5%) have outside support (Wagner, the March letter), 908 (79.3%) recurrence or outside support, 0 digit errors in 53 sampled groups, and a conservative count without hidden-digit restorations and emendations of 1,081/1,147 (94.25%). Six of Founders' gaps filled from the code (*that government*, *and*, *hostile*, *resort*, *to Hanover and*, *these*), *expectations* plausible, *past* and *pride* guesses; three disagreements (*very [?] authority* for \"best informed persons\", *the vast [3 groups] Spain by the war* for \"costs brought about\", no *with*). Godoy paid for the Hanover bargain \"out of his own funds\", is \"deceived and furious\", and \"as a dernier resort he will make an alliance of some sort with England!\". Open: 633; 632, 455, 1482; 767, 679, 378; one group in the binding; 916 in the postscript; two uncertain positions on frame 0367.",
-     "where": "[`targets/erving1807aug/`](targets/erving1807aug/) · [write-up](https://cyphersolver.com/erving1807aug.html)"
-    },
-    {
      "target": "**Archduke Leopold Wilhelm → the abbé (baron) de Mercy**, instruction in cipher from the camp at Barneton, BnF Espagnol 144 f. 22r–v (Gallica btv1b10035717h; finding-aid item 11; not in the catalogue, GitHub issue 16 by NoAutopilot)",
      "date": "6 Jun 1648",
      "landed": "1 Oct 2026",
@@ -1141,6 +1149,14 @@
    ],
    "rows": [
     {
+     "target": "**George W. Erving → James Madison**, Madrid, private No. 24 \"Duplicate\", \"In Mr Pinkneys Cypher, the Cypher of ye Legation\", NARA RG 59 Despatches from US Ministers to Spain vol. 10 = M31 reel 12 frames 0362–0367 (NAID 188605361; Founders Madison/99-01-02-1993, early access; not in the catalogue or on DECODE; sibling of [`targets/erving1807/`](targets/erving1807/))",
+     "date": "10 Aug 1807",
+     "landed": "4 Oct 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the Founders text and the code of the NARA duplicate; contributed by Feyseel Nur (PR #21), with Claude Opus 5.5 subagents; adversarial review by OpenAI Codex.** Founders prints the letter decoded, with ten blank gaps and without the groups; the duplicate on the film has the groups and no decode. 1,145 groups transcribed and aligned with the Founders text: Pinckney's legation code rebuilt to 414 rows, partly alphabetical (870–880 *their … thing*, 1340/1341/1343 *an/ance/and*). Checked against Jacob Wagner's 1803 decode of Pinckney's own despatch (M31 reel 7 frame 0348): 45 of 47 shared groups agree, 584 and 943 undecided. 1,125 of 1,145 groups (98.3%) give sense without the 11 conjectures (1,136 with them); Codex: confirmed but overstated, 716 groups (62.5%) have outside support (Wagner, the March letter), 908 (79.3%) recurrence or outside support, 0 digit errors in 53 sampled groups, and a conservative count without hidden-digit restorations and emendations of 1,081/1,147 (94.25%). Six of Founders' gaps filled from the code (*that government*, *and*, *hostile*, *resort*, *to Hanover and*, *these*), *expectations* plausible, *past* and *pride* guesses; three disagreements (*very [?] authority* for \"best informed persons\", *the vast [3 groups] Spain by the war* for \"costs brought about\", no *with*). Godoy paid for the Hanover bargain \"out of his own funds\", is \"deceived and furious\", and \"as a dernier resort he will make an alliance of some sort with England!\". Open: 633; 632, 455, 1482; 767, 679, 378; one group in the binding; 916 in the postscript; two uncertain positions on frame 0367.",
+     "where": "[`targets/erving1807aug/`](targets/erving1807aug/) · [write-up](https://cyphersolver.com/erving1807aug.html)"
+    },
+    {
      "target": "**Shihāb al-Dīn Aḥmad al-Mutarjim → Al-ʿAlāʾī, the patron · cipher 12v.8**",
      "date": "text c. 1330–1361; copy 15th c.",
      "landed": "1 Dec 2026",
@@ -1395,6 +1411,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "Johan Adler Salvius (signatures on the leaves; the archive files E 708 under his name) → Axel Oxenstierna, three letters, Riksarkivet, Oxenstiernska samlingen E 708 (DECODE R4338–R4340, dated 1646 there; from catalogue 207, A)",
+     "date": "8/18 June, 27 June and 15 Aug 1633",
+     "landed": "21 Sept 2026",
+     "extent": "none (key obtained in part, text not read)",
+     "result": "**In progress; key in part from adjacent plaintext, text not read.** Clear Swedish with a two-digit alphabet, nulls, letter-pair function codes and a German-alphabetical nomenclator; 116-row key from the glosses of the time on R4338 and R4340 (Prabal Gupta, 25 Nov 2026); the unglossed R4339 decoded, not read (62 of 106 cipher groups, 37 codes open). R4341 (1635, another code) split into `targets/salvius1635/` on 3 Dec 2026. **Split entry (14 Oct 2026)** from riksarkivet1628",
+     "where": "[`targets/oxenstierna1633/`](targets/oxenstierna1633/) · [write-up](https://cyphersolver.com/oxenstierna1633.html)"
+    },
     {
      "target": "**\"Lombard\" (radio operator of the Vercors maquis) → FF Section, London**, radio message via Renaissance Violet, SHD BCRA radio traffic (exact shelfmark not found; two sheets shown by the Musée de la résistance en ligne and Klaus Schmeh, Cipherbrain, 14 Jan 2022; contributed by Brice Dudout, PR #1082)",
      "date": "23 Jun 1944",
@@ -2787,6 +2811,14 @@
    ],
    "rows": [
     {
+     "target": "Benedetto Fantini (DECODE \"Jantini\") → the Este court, Buda and Eger, ASMo Ambasciatori Ungheria b. 4, Fantini nos. 5–6 (DECODE R1126, R1127; catalogue item 156, class B)",
+     "date": "1517–1518",
+     "landed": "21–22 Sept 2026",
+     "extent": "partial",
+     "result": "Writer is Benedetto Fantini (Vestigia 1846–1852), not \"Jantini\". **Read in part with the Caprile 1519 key, matched by Brice Dudout (28 Oct 2026)**: R1126 pp. 3–4 are a period clear copy of the ciphered passage, and 415 of 492 words of R1126 pp. 1–2 are read (84.3%, strict recount 5 Nov 2026). The first attempt (21–22 Sept 2026) found no decipherment or key and closed unread. Two-tier sign cipher of the Caprile 1519 family, shown syllabic from Caprile R1130 against its 1882 decipherment 4c (upper = consonant, base = vowel, bracket = syllable). R1126's 1,370 columns transcribed; a syllabary annealer that recovers a same-size control (also at 10% noise) gave no Italian. Open: 77 words of R1126 (54 restored from the clear copy, 23 unresolved); R1127, which gives no Italian under that key (tried 14 Nov 2026 on a single transcription)",
+     "where": "[`targets/jantini1517/`](targets/jantini1517/) · [write-up](https://cyphersolver.com/jantini1517.html)"
+    },
+    {
      "target": "**Ornelas to González Garza**, Ciudad Juárez",
      "date": "1914",
      "landed": "28 Nov 2026",
@@ -3107,22 +3139,6 @@
      "where": "[`targets/gilino1527/`](targets/gilino1527/) · [write-up](https://cyphersolver.com/gilino1527.html)"
     },
     {
-     "target": "**Michel Le Tellier** → Pierre de Marca, Paris, BnF Baluze 103 f. 50r–v (DECODE R2742), Le Tellier–Marca cipher of 1644 (contributed, issue #54)",
-     "date": "26 Apr 1644",
-     "landed": "21 Oct 2026",
-     "extent": "partial",
-     "result": "**Contributed by Harumi-Matsuba** (AI-only: Claude transcription, Codex cross-check; no human check): Tomokiyo's 1644 table, extended on the sister letter f. 230r against its decipherment f. 232r, applied to all 32 cipher lines. Their figures: 0/1,000 shuffled keys, Codex agreement 90.7%, blind calibration on f. 171r 91.3% of signs, 93.6% of letters. Measured here: 600 of 619 signs keep their key value; bare decode −2.49/char on fr-1600-letters against a best of −4.50 for 200 shuffled keys; 9 lines (167 signs) checked on the image, no disagreement beyond 6/σ. No decipherment of f. 50 in the volume. Marca's host was chosen by a friend of Marshal de La Motte to spy on him; the Catalans' packets are opened. Open: seven signs or code groups, 18 lines that lean on context. Earlier partial draft: NoAutopilot/cipher-lab (13 Oct 2026)",
-     "where": "[`targets/letellier1644/`](targets/letellier1644/) · [write-up](https://cyphersolver.com/letellier1644.html)"
-    },
-    {
-     "target": "**Guillaume Ancel**, French resident at the Imperial court, Vienna → \"Monseigneur\", BnF Cinq Cents de Colbert 398 pp. 524–526, 539, 561–563, 565 (four letters; contributed, issue #53)",
-     "date": "22 Oct – 21 Dec 1577",
-     "landed": "21 Oct 2026",
-     "extent": "partial",
-     "result": "**Contributed by Harumi-Matsuba** (AI-only transcription; no human check): Tomokiyo's reconstructed Vulcob–Ancel key (Cryptiana frencheastern.htm) applied to the cipher passages that have no margin decipherment: Archduke Matthias's flight to the Low Countries, the Emperor [saturnus] denying any part in it, Varambon's request to levy troops for Don John, the Emperor waiting on the King of Spain [Juno]. Their figures: shuffled-key control 0/1,000 on every page, Codex agreement 95.2%, blind calibration 85.9%. Measured here: 4,385 tokens, 98.4% valued, fr-1530-despatches −1.8 to −2.3/char against −6.3 to −6.6 for shuffled keys; calibration recomputed 84.9%; three lines (126 signs) agree with the images. Open: most code words, 29 of 125 lines marked conjectural, a human check",
-     "where": "[`targets/ancel1577/`](targets/ancel1577/) · [write-up](https://cyphersolver.com/ancel1577.html)"
-    },
-    {
      "target": "**F.G. van Dedem (Constantinople) → Grand Pensionary L.P. van de Spiegel**, R2122 (\"Duplicaat\", Pera 15 Jan 1789) and R2131 (Pera 9 Feb 1793), NA 3.01.26 inv. 212 (catalogue 225, C; split 23 Oct 2026)",
      "date": "15 Jan 1789, 9 Feb 1793",
      "landed": "23 Oct 2026",
@@ -3217,6 +3233,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Guillaume Ancel**, French resident at the Imperial court, Vienna → \"Monseigneur\", BnF Cinq Cents de Colbert 398 pp. 524–526, 539, 561–563, 565 (four letters; contributed, issue #53)",
+     "date": "22 Oct – 21 Dec 1577",
+     "landed": "21 Oct 2026",
+     "extent": "partial",
+     "result": "**Contributed by Harumi-Matsuba** (AI-only transcription; no human check): Tomokiyo's reconstructed Vulcob–Ancel key (Cryptiana frencheastern.htm) applied to the cipher passages that have no margin decipherment: Archduke Matthias's flight to the Low Countries, the Emperor [saturnus] denying any part in it, Varambon's request to levy troops for Don John, the Emperor waiting on the King of Spain [Juno]. Their figures: shuffled-key control 0/1,000 on every page, Codex agreement 95.2%, blind calibration 85.9%. Measured here: 4,385 tokens, 98.4% valued, fr-1530-despatches −1.8 to −2.3/char against −6.3 to −6.6 for shuffled keys; calibration recomputed 84.9%; three lines (126 signs) agree with the images. Open: most code words, 29 of 125 lines marked conjectural, a human check",
+     "where": "[`targets/ancel1577/`](targets/ancel1577/) · [write-up](https://cyphersolver.com/ancel1577.html)"
+    },
+    {
+     "target": "**Michel Le Tellier** → Pierre de Marca, Paris, BnF Baluze 103 f. 50r–v (DECODE R2742), Le Tellier–Marca cipher of 1644 (contributed, issue #54)",
+     "date": "26 Apr 1644",
+     "landed": "21 Oct 2026",
+     "extent": "partial",
+     "result": "**Contributed by Harumi-Matsuba** (AI-only: Claude transcription, Codex cross-check; no human check): Tomokiyo's 1644 table, extended on the sister letter f. 230r against its decipherment f. 232r, applied to all 32 cipher lines. Their figures: 0/1,000 shuffled keys, Codex agreement 90.7%, blind calibration on f. 171r 91.3% of signs, 93.6% of letters. Measured here: 600 of 619 signs keep their key value; bare decode −2.49/char on fr-1600-letters against a best of −4.50 for 200 shuffled keys; 9 lines (167 signs) checked on the image, no disagreement beyond 6/σ. No decipherment of f. 50 in the volume. Marca's host was chosen by a friend of Marshal de La Motte to spy on him; the Catalans' packets are opened. Open: seven signs or code groups, 18 lines that lean on context. Earlier partial draft: NoAutopilot/cipher-lab (13 Oct 2026)",
+     "where": "[`targets/letellier1644/`](targets/letellier1644/) · [write-up](https://cyphersolver.com/letellier1644.html)"
+    },
     {
      "target": "**Unnamed sender to the compiler of Penn LJS 51**, the fourth cipher riddle, **the ending on f. 21r l.1–5**",
      "date": "correspondence c. 1325–1360; copy probably 15th c.",
@@ -4360,6 +4392,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "Lorenzo Suárez de Figueroa (Venice) → the Catholic Monarchs, BnF **Espagnol 318** no. 93, f. 118r–v (catalogue item 9, class C; split 14 Oct 2026 from esp318; no. 94 split off 21 Oct 2026)",
+     "date": "24 Feb 1504",
+     "landed": "17 Sept 2026",
+     "extent": "none (key obtained in part, text not read)",
+     "result": "**Read from existing decipherment, partial key; decoded, not read** (28-30 Nov 2026, PR #1075). Paolo Rosson published a reading online on 9-11 Oct 2026 (pangoleen/cipher-readings); tttzqw with Gemini 4 Carbon then rebuilt a partial key on Brackx's transcription v3, not blind to it (joint annealer, 104 scan corrections): 54 sign labels and 23 code groups (`gto` = t and `gt` = e are letters, not code words); 55 rare code groups (86 tokens) and 2 signs open, 5 of 40 sentences clean. The October attempts (letter-run anneal, Brackx's joint solver) had failed; no. 94's key and Bergenroth's *Gran cifra* list do not fit",
+     "where": "[`targets/esp318no93/`](targets/esp318no93/) · [write-up](https://cyphersolver.com/esp318no93.html)"
+    },
     {
      "target": "**Ibn al-Durayhim → Al-ʿAlāʾī, the patron · cipher 1v.3**",
      "date": "text c. 1330–1361; copy 15th c.",
@@ -7096,14 +7136,6 @@
      "where": "[`targets/siena21/`](targets/siena21/) · [write-up](https://cyphersolver.com/siena21.html)"
     },
     {
-     "target": "Lorenzo Suárez de Figueroa (Venice) → the Catholic Monarchs, BnF **Espagnol 318** no. 93, f. 118r–v (catalogue item 9, class C; split 14 Oct 2026 from esp318; no. 94 split off 21 Oct 2026)",
-     "date": "24 Feb 1504",
-     "landed": "17 Sept 2026",
-     "extent": "&mdash;",
-     "result": "**Read from existing decipherment, partial key; decoded, not read** (28-30 Nov 2026, PR #1075). Paolo Rosson published a reading online on 9-11 Oct 2026 (pangoleen/cipher-readings); tttzqw with Gemini 4 Carbon then rebuilt a partial key on Brackx's transcription v3, not blind to it (joint annealer, 104 scan corrections): 54 sign labels and 23 code groups (`gto` = t and `gt` = e are letters, not code words); 55 rare code groups (86 tokens) and 2 signs open, 5 of 40 sentences clean. The October attempts (letter-run anneal, Brackx's joint solver) had failed; no. 94's key and Bergenroth's *Gran cifra* list do not fit",
-     "where": "[`targets/esp318no93/`](targets/esp318no93/) · [write-up](https://cyphersolver.com/esp318no93.html)"
-    },
-    {
      "target": "J. J. von Rusdorff → Axel Oxenstierna, The Hague, three letters, Riksarkivet (DECODE R4333–R4335; from catalogue 207, A)",
      "date": "1628",
      "landed": "21 Sept 2026",
@@ -7112,28 +7144,12 @@
      "where": "[`targets/rusdorff1628/`](targets/rusdorff1628/) · [write-up](https://cyphersolver.com/rusdorff1628.html)"
     },
     {
-     "target": "Johan Adler Salvius (signatures on the leaves; the archive files E 708 under his name) → Axel Oxenstierna, three letters, Riksarkivet, Oxenstiernska samlingen E 708 (DECODE R4338–R4340, dated 1646 there; from catalogue 207, A)",
-     "date": "8/18 June, 27 June and 15 Aug 1633",
-     "landed": "21 Sept 2026",
-     "extent": "&mdash;",
-     "result": "**In progress; key in part from adjacent plaintext, text not read.** Clear Swedish with a two-digit alphabet, nulls, letter-pair function codes and a German-alphabetical nomenclator; 116-row key from the glosses of the time on R4338 and R4340 (Prabal Gupta, 25 Nov 2026); the unglossed R4339 decoded, not read (62 of 106 cipher groups, 37 codes open). R4341 (1635, another code) split into `targets/salvius1635/` on 3 Dec 2026. **Split entry (14 Oct 2026)** from riksarkivet1628",
-     "where": "[`targets/oxenstierna1633/`](targets/oxenstierna1633/) · [write-up](https://cyphersolver.com/oxenstierna1633.html)"
-    },
-    {
      "target": "Comte d'Affry (French ambassador, The Hague) → the Marquis de Stainville (Choiseul), ambassador at Vienna, intercepted code letter, KHA The Hague, Prins Willem V inv. 192 (DECODE R1071, \"non-decrypted\"; catalogue item 213, class C, narrowed to it 14 Oct 2026; split from affry1757)",
      "date": "4 or 7 Aug 1757",
      "landed": "19 Sept 2026",
      "extent": "&mdash;",
      "result": "Attempted, not solved: 761 groups (357 distinct, to 1198) in a code of its own (code C). The 651-group key rebuilt for d'Affry's letters to Paris gives nonsense; no decipherment among the images; no key on DECODE. Lyonet's decipherments (Nationaal Archief 1.01.50 inv. 223) not digitised.",
      "where": "[`targets/affry1757c/`](targets/affry1757c/) · [write-up](https://cyphersolver.com/affry1757c.html)"
-    },
-    {
-     "target": "Józef Wandalin Mniszech (Grand Marshal of the Crown) → Jakub Dunin, Dukla, Archiwum Sanguszków, ASang_teka_290/6 (DECODE R7524, dated 16 Mar 1714 there; catalogue 280, C)",
-     "date": "18 Mar 1714",
-     "landed": "23 Sept 2026",
-     "extent": "&mdash;",
-     "result": "Transcribed: 232 cipher figures, 77 values, word-divided (53 words), between clear Polish and Latin. Homophonic annealing (flat, cribs, nulls, word-boundary, period Polish model, dictionary words) gave no stable key; a matched 232-token synthetic control was recovered only to 21.1%, so the failure is inconclusive. Sanguszko key records R7515, R7460, R7461 and Potocka's alphabet ruled out. **Split entry (14 Oct 2026)** from potocka1714, whose nine letters are another cipher.",
-     "where": "[`targets/mniszech1714/`](targets/mniszech1714/) · [write-up](https://cyphersolver.com/mniszech1714.html)"
     },
     {
      "target": "The SP 106/10 codebreaker's key sheet \"Alphabet of Letters and Wordes\" for a two-figure Italian nomenclator, TNA SP 106/10 ff. 202–203, 205 (DECODE R725, catalogued as a key) with his worksheets ff. 128–138 (R657); split 14 Oct 2026 from sp106box10",
@@ -7312,14 +7328,6 @@
      "where": "[`targets/r8361/`](targets/r8361/) · [write-up](https://cyphersolver.com/r8361.html)"
     },
     {
-     "target": "Benedetto Fantini (DECODE \"Jantini\") → the Este court, Buda and Eger, ASMo Ambasciatori Ungheria b. 4, Fantini nos. 5–6 (DECODE R1126, R1127; catalogue item 156, class B)",
-     "date": "1517–1518",
-     "landed": "21–22 Sept 2026",
-     "extent": "&mdash;",
-     "result": "Writer is Benedetto Fantini (Vestigia 1846–1852), not \"Jantini\". **Read in part with the Caprile 1519 key, matched by Brice Dudout (28 Oct 2026)**: R1126 pp. 3–4 are a period clear copy of the ciphered passage, and 415 of 492 words of R1126 pp. 1–2 are read (84.3%, strict recount 5 Nov 2026). The first attempt (21–22 Sept 2026) found no decipherment or key and closed unread. Two-tier sign cipher of the Caprile 1519 family, shown syllabic from Caprile R1130 against its 1882 decipherment 4c (upper = consonant, base = vowel, bracket = syllable). R1126's 1,370 columns transcribed; a syllabary annealer that recovers a same-size control (also at 10% noise) gave no Italian. Open: 77 words of R1126 (54 restored from the clear copy, 23 unresolved); R1127, which gives no Italian under that key (tried 14 Nov 2026 on a single transcription)",
-     "where": "[`targets/jantini1517/`](targets/jantini1517/) · [write-up](https://cyphersolver.com/jantini1517.html)"
-    },
-    {
      "target": "János Pápai → Ferenc Rákóczi II, Landor Fejérvár (Belgrade), MNL OL G15 Caps. H Fasc. 226, pp. 31–33 (DECODE R731; catalogue item 46, class B)",
      "date": "6 Mar 1710",
      "landed": "21 Sept 2026",
@@ -7430,14 +7438,6 @@
      "extent": "&mdash;",
      "result": "Symbol ciphers of the Paris-Rheims exile network in Tomokiyo's glyph-label transcription, 507 and 644 groups. Second session: the two letters share one key (10 of the 20 commonest symbols in common, 2.9 expected), so they pool to 1151 tokens; third session: a numba pipeline now reads clean 507- and 1151-token controls (and a 507-token control with word-signs), yet no. 78 shows no language basin in English, French, Latin, Italian or Spanish, no. 79 sits at random level, and pooling scores worse than either letter, so the same-key claim is withdrawn; a nulls-plus-nomenclator control is not read at this length, so that design stays open. f. 52 (84 tokens) is below unicity. Needs the images and the SP 53/22 keys",
      "where": "[`targets/sp53/`](targets/sp53/)"
-    },
-    {
-     "target": "Regent Moray → John Wood, Add MS 32091 f. 213 (134 groups, 32 symbols)",
-     "date": "1568",
-     "landed": "—",
-     "extent": "&mdash;",
-     "result": "**Read in part with a contributed key; the glyph splits it rests on are not yet checked on the image** (14 Nov 2026). Homophonic alphabet in Scots on the face of it, and a 5-gram Scots annealer reads 5 of 6 matched 134-letter controls, but the project's attempt of 15 Sept 2026 on Tomokiyo's transcription gave no reading in Scots, English, French or Latin. **14 Nov 2026 (issue #553, aaymeloglu): read in part with the contributor's key, recovered from the ciphertext alone on his own transcription from DECODE R8345**: 27 of 35 words (77%) by the strict count. Moray tells Wood that letting the Queen remain at Carlisle and sending Lord Fleming home has done great harm; the last word is unresolved. The September attempt failed because Tomokiyo's symbol 19 carries both *the* and *m*. Not checked here: the five glyph splits the reading rests on (R8345 is private on DECODE, login needed). In progress, no page yet",
-     "where": "[`targets/moray/`](targets/moray/)"
     },
     {
      "target": "Louis XIV → duc de Chaulnes, Rome (300-group one-part code)",
