@@ -1,8 +1,9 @@
 # Lévis to Berryer, 10 Nov 1759: the cipher passage the interlinear French does not render
 
 ANOM COL F3 15, original p. 373 (viewer image 645), lines 1.6 to 18.4 of the figure lines there; LAC copy p. 308 line
-13 group 4 to p. 310 line 5 group 2: 200 figure groups. **Status: decoded in part. 164 of 200 groups (0.82) are read
-with their code W value unchanged; 12 are read otherwise, 21 are supplied, 3 are not read.** No person has checked it.
+13 group 4 to p. 310 line 5 group 2: 200 figure groups. **Status: decoded in part. 156 of 200 groups (0.78) are read
+with their code W value unchanged; 8 more as spelling or sound variants ("fer y" = ferai); 12 are read otherwise, 20
+are supplied, 4 are not read.** No person has checked it.
 
 ## What was found
 
@@ -27,8 +28,8 @@ with their code W value unchanged; 12 are read otherwise, 21 are supplied, 3 are
 `original_2026-12-03/`: a fresh blind transcription of the original (reader C), settled group by group on the image
 (14 differences from the LAC copy settled, listed in its README; 3 digits unsettled); the decode with code W v2 frozen
 before the images were opened (FreeTSA 11:41:07 UTC, 3 Dec 2026); and `reading_annotation.txt`, which gives every
-group a status: U value used unchanged, D value read otherwise, S no value and supplied, X no value and not read,
-Q value kept but its word not identified.
+group a status: U value used unchanged, P value read as a spelling or sound variant, D value read otherwise, S no
+value and supplied, X no value and not read, Q value kept but its word not identified.
 
 Decode (degree sign = value from the 1759 additions or the 1756-58 sibling values; brackets = no value):
 
@@ -55,15 +56,16 @@ Decode (degree sign = value from the 1759 additions or the 1756-58 sibling value
 
 ## Reading
 
-Supplied words in braces, groups read otherwise in square brackets, unread groups as [..].
+In the reading below, braces mark supplied words or letters, square brackets mark groups read otherwise, [..] an
+unread group. (In the decode block above, square brackets mark groups with no value.)
 
 > [... conjointement avec M. de Vaudreuil,] je ferai de mon mieux en me [..] se nt, différemment à cet {égard}, pour
 > ne pas [to]mber {dans} cet {inconvénient}. J'ai toujours été très bien avec luy, et ferai [tout] mon possible pour
-> que cela continue ; mais par la place que j'o{cu}pe je ne puis, Mon{s}eigneur, me dis{pens}er de vous faire
+> que cela continue ; mais par la place que j'o{cu}pe je ne puis, Monsei{g}neur, me dis{pens}er de vous faire
 > {connaî}tre le {car}actère du [gouverneur] avec qui j'ai {affaire}. [Ses] intentions {sont} bonnes, mais {il} est
 > sans talents pour la guerre, sans {ferme}té pour le {comman}dement, et peu de portée dans l'esprit. Vous {jugerez}
 > [..] par là [com]bien il est difficile de bien {ménag}er les {esprits} ; mais il n'y {a} [rien] que je ne fasse au
-> monde pour le porter à agir pour le bien {de la} colonie, et j'ose {espérer} que vous [vou]{drez} [..] bien
+> monde pour le porter à agir pour le bien {de la} colonie, et j'ose {espérer} que vous [vou]{..} [..] bien
 > répon{dre} au roy pour moi de la {droit}ure de [mes] intentions et de mon {zèle} pour le bien de [son] ser{vice}.
 
 English: "... I shall do my best ... differently in this respect, so as not to fall into that difficulty. I have always
@@ -85,7 +87,7 @@ value because it is in conflict ("fer" in this letter, "ferme" in May 1758).
 ## Earlier readings (from the LAC copy)
 
 `BLIND_READING_2.md` (the cold checker's blind reading) and the first reading of this file (git history) were made
-from the LAC copy. The original changes three of their points: 737 = "place" (copy unsettled), 523 = "mais" twice
+from the LAC copy. The original changes four of their points: 737 = "place" (copy unsettled), 523 = "mais" twice
 (copy ?23 and 520), and 295 = "fa" (copy 294: "que je ne fa-ce", i.e. "fasse"); 283 = "meme" (copy 280) gives "de
 meme intentions", read here as "de mes intentions".
 
@@ -93,6 +95,11 @@ meme intentions", read here as "de mes intentions".
 
 - The reading is by AI agents only; reader C's transcription was settled by the agent that made the reading.
 - 3 digits unsettled on the original (3.7, 8.10, 13.4).
+- The agent that settled the original's groups knew the key and the copy's reading; reader C's blind transcription is
+  kept beside it, and 5.2 and 11.5 were settled against reader C.
+- 224 is unsettled: two anchored occurrences elsewhere in the letter disagree ("droitu" at copy 308.6.5, in "la
+  droiture de ses intentions", and "droit" at 314.16.3, in "il faudroit"). It is supplied as "droit" at 16.10 and
+  left unread at 15.11; 216 and 141 align, unanchored, with "juge..." and "espérer" elsewhere: weak evidence only.
 - "chemin" (11.8) and "deffendre" (13.5) are 1757 values that make no sense here (the copy's two "riviere" were
   copying errors: the original has 586 = "de" for the copy's 486); either Lévis's table differs in places or the
   reading of those stretches is wrong.

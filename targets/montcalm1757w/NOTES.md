@@ -45,7 +45,7 @@ Follow-up done on 13 November 2026 by one of our AI agents (not yet rechecked by
 
 - A clean held-out test of the extended table needs code W figures it has never seen. The ones known to exist are Montcalm's letters at Vincennes: SHD GR A1 3498 (23 Feb 1758, with the memoir on the limits "en chiffre") and GR A1 3540 (12 Apr 1759, piece 40; the LAC copy gives only the clear between brackets) - blocker: needs-physical-access (SHD order or visit).
 
-Outside the declared units, and not counted as gaps in them: the clear text of the covering letter and a fuller prior-publication check (RAPQ 1924–1927 searched on 14 November 2026; other printed collections not exhausted). The full Lévis 1759 sequence is now transcribed (follow-up of 3 December 2026); its 200-group passage on Vaudreuil (copy pp. 308-310, ANOM original p. 373) that the period interlinear French does not render is decoded in part: on the original, 164 of 200 groups are read with their value unchanged, 12 otherwise and 21 supplied, 3 digits unsettled (follow-up of 3 December 2026). What would close it: more code W text with a decipherment, for the 22 groups without a value.
+Outside the declared units, and not counted as gaps in them: the clear text of the covering letter and a fuller prior-publication check (RAPQ 1924–1927 searched on 14 November 2026; other printed collections not exhausted). The full Lévis 1759 sequence is now transcribed (follow-up of 3 December 2026); its 200-group passage on Vaudreuil (copy pp. 308-310, ANOM original p. 373) that the period interlinear French does not render is decoded in part: on the original, 156 of 200 groups are read with their value unchanged, 8 as spelling variants, 12 otherwise, 20 supplied and 4 not read (follow-up of 3 December 2026). What would close it: more code W text with a decipherment, for the 22 groups without a value.
 
 ## Escalation
 
@@ -241,13 +241,13 @@ not checked. The groups on either side are letterbook text.
 **The passage on the original (`support/levis1759/original_2026-12-03/`).** We froze code W v2 as it stood (1757
 index plus `key/W_v2_levis1759.tsv`) with a protocol and a FreeTSA stamp (11:41:07 UTC, 3 Dec 2026) before opening the
 original at full resolution. A fresh blind AI reader (reader C), who had seen neither the key, our readings nor the
-LAC transcription, transcribed the 19 figure lines of p. 373 from ANOM's full-resolution images; we settled every
-group on the image. Over the same 222 groups the LAC copy differs from the settled original in 6 (the copyist read
+LAC transcription, transcribed the 19 figure lines of p. 373 from ANOM's full-resolution images; the agent that knew the key settled every
+group on the image, with reader C's transcription kept beside it. Over the same 222 groups the LAC copy differs from the settled original in 6 (the copyist read
 this clerk's 5 as 4 three times, his open 3 as 0 twice, an 8 as 6 once), the original settles 2 groups the copy left
 uncertain, and 3 digits stay unsettled. Decoded with
-the frozen table, 178 of the 200 groups have a value. **164 of 200 (0.82) are read with their value unchanged, 12 are
-read otherwise (each listed), 21 are supplied and 3 are not read** (`reading_annotation.txt`). The valued groups spell
-the judgement: "j'ai toujours été très bien avec luy ... mais par la place que j'o[cu]pe je ne puis, Mon[s]eigneur, me
+the frozen table, 178 of the 200 groups have a value. **156 of 200 (0.78) are read with their value unchanged, 8 more as
+spelling or sound variants, 12 are read otherwise (each listed), 20 are supplied and 4 are not read** (`reading_annotation.txt`). The valued groups spell
+the judgement: "j'ai toujours été très bien avec luy ... mais par la place que j'o[cu]pe je ne puis, Monsei[g]neur, me
 dis[pens]er de vous faire [connaî]tre le [car]actère du gouvern[eur] ... [ses] intentions [sont] bonnes, mais [il] est
 sans talents pour la guerre, sans [ferme]té ..., et peu de portée dans l'esprit ... il n'y [a] [rien] que je ne fasse au
 monde pour le porter à agir pour le bien [de la] colonie". The text, the English and every departure are in

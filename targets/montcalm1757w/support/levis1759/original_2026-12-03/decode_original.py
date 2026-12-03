@@ -1,5 +1,6 @@
-"""Decode the settled original figures of the passage with the frozen code W v2 table (r3/freeze).
-Usage: python3 -I decode_r3.py FREEZE_DIR FIGURES OUT.tsv
+"""Decode the settled original figures of the passage with code W v2 (the tables hashed in freeze/MANIFEST.sha256).
+Usage: python3 -I decode_original.py KEY_DIR FIGURES OUT.tsv
+KEY_DIR holds W_1757_attestations.tsv and W_v2_levis1759.tsv (from support/levis1759/: ../../key)
 Passage = line 1 group 6 to line 18 group 4 (the groups the interlinear French does not render)."""
 import sys, re, unicodedata
 fd, figp, outp = sys.argv[1:4]
