@@ -15,18 +15,18 @@ Block 1 (lines 1-10 of the manuscript):
 |---|---|---|
 | 1 | diemos?ko(v\|w)itschedeserteurssosi{20}ch‹…› | Die {moskowitsche} Deserteurs, so sich (20) ‹…› |
 | 2 | gehr(v\|w)enigeunduberaletzliche‹…› | {sehr} wenige, und über a‹…› letzlich e‹…› |
-| 3 | s(ei\|ie)nmochtenhabe(v\|w)engenlehgenh(ei\|ie)r | sein möchten, {habe} ‹wengen› ‹lehgen› hier |
+| 3 | s(ei\|ie)nmochtenhabe(v\|w)engenlehgenh(ei\|ie)r | {sein} {möchten}, {habe} ‹wengen› ‹lehgen› {hier} |
 | 4 | ge(v\|w)esennachsch(v\|w)edengse‹…›ntauchch | gewesen, nach Schweden [gesant], auch ‹ch› |
-| 5 | d(ei\|ie)sonicht(v\|w)egkrigenkonnenzu | die so nicht wegkrigen können, zu |
-| 6 | besserersicherh(ei\|ie)tundaufrichtunget‹…› | besserer Sicherheit und Aufrichtung ‹et…› |
-| 7 | d(ei\|ie)regimenter(v\|w)ert(ei\|ie)⟨k?⟩letsodass(ei\|ie) | die Regimenter {verteilet}, so dass sie |
+| 5 | d(ei\|ie)sonicht(v\|w)egkrigenkonnenzu | {die} so nicht wegkrigen können, zu |
+| 6 | besserersicherh(ei\|ie)tundaufrichtunget‹…› | besserer {Sicherheit} und Aufrichtung ‹et…› |
+| 7 | d(ei\|ie)regimenter(v\|w)ert(ei\|ie)⟨k?⟩letsodass(ei\|ie) | {die} {Regimenter} {verteilet}, so dass {sie} |
 | 8 | nichtnnutzdasbrotessenbsim‹…› | nicht [u]nnütz das Brot essen, bis m[an] |
 | 9 | sienachsch(v\|w)edensichersenden | sie nach Schweden sicher senden |
 | 10 | kan | kan. |
 
-> Die {moskowitsche} Deserteurs, so sich (20) ‹…› {sehr} wenige, und über a‹…› letzlich e‹…› sein möchten,
-> {habe} ‹wengen› ‹lehgen› hier gewesen, nach Schweden [gesant], auch ‹ch› die so nicht wegkrigen können, zu
-> besserer Sicherheit und Aufrichtung ‹et…› die Regimenter {verteilet}, so dass sie nicht [u]nnütz das Brot essen,
+> Die {moskowitsche} Deserteurs, so sich (20) ‹…› {sehr} wenige, und über a‹…› letzlich e‹…› {sein} {möchten},
+> {habe} ‹wengen› ‹lehgen› {hier} gewesen, nach Schweden [gesant], auch ‹ch› {die} so nicht wegkrigen können, zu
+> besserer {Sicherheit} und Aufrichtung ‹et…› {die} {Regimenter} {verteilet}, so dass {sie} nicht [u]nnütz das Brot essen,
 > bis m[an] sie nach Schweden sicher senden kan.
 
 Clear passage (not cipher; working reading, not checked letter by letter):
@@ -37,7 +37,7 @@ Block 2 (2 lines after the clear passage):
 
 | L | decode | reading |
 |---|---|---|
-| 10 | erlamentiretsehrdas‹…›dasoso(v\|w)on | er lamentiret sehr, das ‹…› ‹daso› so {von} |
+| 10 | erlamentiretsehrdas‹…›dasoso(v\|w)on | er {lamentiret} sehr, das ‹…› ‹daso› so {von} |
 | 11 | c?cresunndgelrdentclos?et | ‹…› (about 4 words; not read) |
 
 ## Translation (English)
@@ -54,18 +54,23 @@ Block 2 (2 lines after the clear passage):
 Words in brackets in the translation ("those who") are links taken from the general sense, not from the cipher; the
 exact construction of lines 2-4 depends on the unresolved words.
 
-## Count (Daniel's word rule; one measure, 24 Nov 2026)
+## Count (Daniel's word rule; one measure, 24 Nov 2026; corrected 3 Dec 2026 after the maintainer's review of 25 Nov)
 
 | portion | cipher letters | words | sure | probable | restored | unresolved | read (sure + probable + restored) |
 |---|---|---|---|---|---|---|---|
-| block 1 | 272 | 56 | 42 | 4 | 3 | 7 | 49 (87.5%) |
-| block 2 | 54 | 12 | 5 | 1 | 0 | 6 | 6 (50%) |
-| letter 143535 | 326 | 68 | **47 (69%)** | 5 | 3 | 13 | 55 (81%) |
+| block 1 | 272 | 55 | 33 | 12 | 3 | 7 | 48 (87.3%) |
+| block 2 | 54 | 12 | 4 | 2 | 0 | 6 | 6 (50%) |
+| letter 143535 | 326 | 67 | **37 (55.2%)** | 14 | 3 | 13 | 54 (80.6%) |
 
-Before the blind sheet (v1): 41 sure of 68; the read share (81%) is unchanged. The letter is under the 95% bar:
+Corrections of 3 Dec 2026 (PR #960 review): (1) the figures "(20)" written in line 1 are not a cipher word: block 1 has
+55 words, 41 of them sure before (2)-(3), not 56 and 42; (2) the crossed ei/ie sign XB has no readable order, so *sein*,
+*hier* (L3), *die* (L5), *Sicherheit* (L6), *die* and *sie* (L7) take their order from the sense: {probable};
+(3) the three m answers of sheet 2411 were "none / other form"; by clause 4 of the frozen rule that form (DM) gets a
+new label without a value until a new sheet offers it, so *möchten*, *Regimenter* and *lamentiret* are {probable}.
+Before the blind sheet (v1): 41 sure of 68 as then counted (with "(20)"). The letter is under the 95% bar:
 **read in part**.
 
-Probable: *moskowitsche* (k and m now sure; one small loop XX not read), *sehr* (the first sign is g by its shape;
+Probable: *moskowitsche* (k sure, m by DM; one small loop XX not read), the six XB words and the three DM words above, *sehr* (the first sign is g by its shape;
 "gehr" is no word), *habe* (the stroke under the line is nearly upright: a rather than e), *verteilet* (an extra slanting
 H between ei and l, no value adopted), *von* (the "house" is v or w).
 Restored: *gesant* (a blot hides one or two signs), *unnütz* (the first u is missing or merged with the humps),

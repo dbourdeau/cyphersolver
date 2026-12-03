@@ -1,6 +1,6 @@
 # meyerfeldt1713: J. A. Meyerfeldt to the King, Pommeranica vol. 149 (catalogue 451), letter 143535 read in part with the key of the time
 
-Status: read in part (Brice Dudout with Claude, 24 Nov 2026; letter 143535, 47 of 68 cipher words sure, 55 read with probable and restored words; under the 95% bar).
+Status: in progress (read in part; Brice Dudout with Claude, 24 Nov 2026, corrected 3 Dec 2026; letter 143535, 37 of 67 cipher words sure, 54 read with probable and restored words; under the 95% bar. The printed editions are not yet searched.)
 
 ## Source
 
@@ -55,8 +55,10 @@ sheet (`sheet-2411-key.json`, boxes only) was opened after the answers were expo
   the isolated m of 143443, described by the reader as "the reverse of form 2"; **LH** (large loop then small) = l.
   The joined m of 143346 is struck through (the reader's remark at q02) and is not used.
 - g (L2, first sign) and t (L6 end) confirmed by the shape; a "slanting H" at L7 (new code HP) gets no value.
-- Effect: möchten, wegkrigen, können, Regimenter (and lamentiret in block 2) become sure; a small a-stroke seen at L10
-  gives "kan". Sure words 41 -> **47 of 68**; the read share is unchanged (81%). Results: `sheet-2411-results.tsv`.
+- Effect: wegkrigen and können become sure (DK = k); a small a-stroke seen at L10 gives "kan". The three m answers were
+  "none / other form": by clause 4 of the frozen rule, DM is a new label without a value until a new sheet offers it as an
+  option, so möchten, Regimenter and lamentiret stay {probable} (corrected 3 Dec 2026; as first filed they were counted
+  sure, 47 of 68). Results: `sheet-2411-results.tsv`.
 
 ## Files
 
@@ -71,8 +73,9 @@ sheet (`sheet-2411-key.json`, boxes only) was opened after the answers were expo
 
 ## Reading and count
 
-See `reading.md`. Letter 143535: 68 cipher words, **47 sure** (69%), 5 probable, 3 restored, 13 unresolved; 55 read
-(81%). Block 1 alone: 49 of 56 read (87.5%). Under the 95% bar: **read in part**. The reading, in German: Muscovite
+See `reading.md`. Letter 143535: 67 cipher words, **37 sure** (55.2%), 14 probable, 3 restored, 13 unresolved; 54 read
+(80.6%). Block 1 alone: 48 of 55 read (87.3%). Corrected 3 Dec 2026: "(20)" is figures, not a cipher word; the order of the
+crossed ei/ie sign (XB) comes from the sense (six words {probable}); DM = m is not yet validated (three words {probable}). Under the 95% bar: **read in part**. The reading, in German: Muscovite
 deserters, very few; some sent to Sweden, the others distributed among the regiments "so that they do not eat the
 bread uselessly" until they can be sent safely to Sweden; then, in clear, letters from Stralsund from Major General
 Mevius.
@@ -94,7 +97,7 @@ Mevius.
 
 ## Transcription doubts
 
-- double loop k / m / l (143535 L1, L3, L5, L7, L10; block 2 L10) - read: DK = k, DM = m, LH = l; checked: image, decode, blind sheet 2411 q01-q10 (controls 3/3)
+- double loop k / m / l (143535 L1, L3, L5, L7, L10; block 2 L10) - read: DK = k, DM = m (a form the sheet did not offer: words with DM stay {probable} until a new sheet), LH = l; checked: image, decode, blind sheet 2411 q01-q10 (controls 3/3)
 - first sign of L2 (143535) - read: g (DS); checked: image, decode, blind sheet q13; "gehr" is no word, so the word stays {sehr}
 - slanting H between ei and l (143535 L7) - read: HP, no value; checked: image, decode, blind sheet q12; the word stays {verteilet}
 - slanting loop at the end of L6 (143535) - read: t (LN); checked: image, decode, blind sheet q11; the run after it stays unresolved
