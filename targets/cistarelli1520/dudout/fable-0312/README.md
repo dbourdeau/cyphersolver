@@ -1,5 +1,5 @@
-Status: read in part (Brice Dudout, with Claude, 3 Dec 2026). R1137 P2: 87 of 162 cipher words sure (53.7 %, the
-README rule), 145 sure + probable (89.5 %); the key beyond the step-of-five spine is not validated on unseen text.
+Status: read in part (Brice Dudout, with Claude, 3 Dec 2026). R1137 P2: 86 of 162 cipher words sure (53.1 %, the
+README rule; 87 before the maintainer review of 3 Dec 2026 moved circa to probable), 145 sure + probable (89.5 %); the key beyond the step-of-five spine is not validated on unseen text.
 
 # Cistarelli 1520: a fuller reading on Orakwue's step-of-five key (Brice Dudout, with Claude)
 
@@ -77,8 +77,11 @@ line 27 "gl 0" for "80". The existing file was right on line 27 "20" and line 7 
 
 | | sure | probable | restored | unresolved | sure (README rule) | sure + probable |
 |---|---|---|---|---|---|---|
-| R1137 P2, 162 cipher words | 87 | 58 | 2 | 15 | 53.7 % | 89.5 % |
+| R1137 P2, 162 cipher words | 86 | 59 | 2 | 15 | 53.1 % | 89.5 % |
 | V1908 l. 7 and 27, 7 words | 0 | 7 | 0 | 0 | 0 % | 100 % |
+
+circa (L16) uses m = c, a value proposed by Fable alone: it was counted sure in the contributed count (87) and is
+probable since the maintainer review of 3 Dec 2026. FICHE-LECTURE-v2.md keeps the contributed count.
 
 The 15 unresolved words (L02-L06, all of L08, L10, L19) depend on the digits, not on the key; only a better image of
 R1137 P2 can settle them.
