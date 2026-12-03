@@ -219,6 +219,18 @@
    "kind": "transcription",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061), applied by Claude (AI agent) for him: of the six о-for-е places judged е by Brice Dudout's blind human shape check (28 Nov 2026), only the four the project's check had not contested are taken as transcription errors (S03 -> S04): случае l.6, имеешъ l.6 and l.13, персицкои l.7, in a correction layer transcription_corrections_2026-12-01.tsv over the frozen TRANSCRIPTION.tsv; подтворждаютца l.2 and порсицкимъ l.3 stay doubts (a clear three-minim sign seen there on the same image, check of PR #935). reading.md updated; recount with v10_relabel.measure_text 144/152 = 0.947 (was 140/152 = 0.921), under the 95% bar: class read in part unchanged. DECODE.txt and the judge not re-run.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Better image: the Astrakhan archive's own PNG of l. 21 (archive.astrobl.ru .../300-let/f-394-op-1-dop-d-11-l-21.png) fetched through its Wayback copy of 2 Aug 2021 in a Chrome tab (the sandbox's curl to both hosts was reset): 798 x 1200 px, lossless PNG, 1,360,238 bytes, sha256 ec57c80508574ed4b587489259e2e6cefc8ee22de5784896342e8ca928711eb2. About 1.12 x the width of the Commons thumbnail read in the first pass; not committed (hashed in the browser).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Declared second pass, not blind, by Claude Opus 5.5 on the archive PNG (second_pass_2026-12-04/): five sign changes in a layer over the frozen TRANSCRIPTION.tsv and the 1 Dec layer, frozen and time-stamped before the decode (FREEZE_SECONDPASS.txt): l.5 S16 S16? -> one S16 (которыхъ); l.8 the mark above the line read as S17 = л (писал); l.15 S16 -> S18 (two legs, not three) and the mark above the line read as S08 = т (разведыват, ь unwritten after a raised letter); l.16 the blot read as a heavily inked S08 = т (происходитъ). Not changed: the о/е signs of l.2 and l.3 (not settled on this image), сосланось and констянтинополя (the clerk's н and я are clear on the page). Decoded with the frozen KEY.tsv (DECODE_secondpass.txt, 772 letter signs) and recounted with v10_relabel.measure_text: 148 of 152 words = 0.974 (second pass; the first pass of record stays 144/152 = 0.947 unless the maintainers accept this one).",
+   "result": "worked"
   }
  ],
  "outcome": {

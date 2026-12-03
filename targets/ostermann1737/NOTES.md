@@ -271,3 +271,35 @@ Applied by Claude (AI agent) for Daniel Bourdeau:
   140 of 152 (0.921); holes now 5 one-letter slip words (подтворждаютца, порсицкимъ, которыхъъ, сосланось,
   констянтинополя) and 3 words with a supplied letter. Still under the 95% bar: **read in part**, no class change.
   The strict judge by letters would be 764/770 if re-scored with the four signs; it is not re-run.
+
+## Second pass on the archive's PNG (4 Dec 2026; declared second pass, not the figure of record)
+
+Made by Claude Opus 5.5 (AI agent) for Malcolm McBratney; not checked by a person. Folder `second_pass_2026-12-04/`.
+The first pass (`TRANSCRIPTION.tsv`, `KEY.tsv`, `DECODE.txt`, the judge) and the 1 Dec 2026 layer are not edited. The
+figure of record stays **144 of 152 (0.947)** unless the maintainers accept this pass.
+
+- Image [measured]: the Astrakhan archive's own PNG of l. 21, through its Wayback copy of 2 Aug 2021
+  (`web.archive.org/web/20210802062718id_/https://archive.astrobl.ru/sites/archive.astrobl.ru/files/300-let/f-394-op-1-dop-d-11-l-21.png`),
+  fetched in a Chrome tab (curl from the sandbox was reset at both hosts): 798 x 1200 px, lossless PNG, 1,360,238 bytes,
+  sha256 ec57c80508574ed4b587489259e2e6cefc8ee22de5784896342e8ca928711eb2. Hashed in the browser; not committed.
+- The pass is **not blind**: the reader knew the key, decode and reading. Each change is a shape judgement against clear
+  signs of the same label on the leaf (`SECOND_PASS_OBS.md`), written as a layer
+  (`transcription_corrections_2026-12-04_secondpass.tsv`) and frozen and time-stamped before the decode
+  (`FREEZE_SECONDPASS.txt`, 2026-12-03T14:28:56Z; RFC 3161 Sectigo and FreeTSA).
+- Changes (5 signs, 4 words):
+  - l.5 `S16 S16?` is one S16 (three legs under one bar): которыхъ.
+  - l.8 the mark above the line end is S17 (the а-shaped л), with a trailing flourish: писал.
+  - l.15 group 5 sign 8 is S18 (п, two legs), not S16 (т, three legs); the mark above the line end is S08 = т: разведыват
+    (a letter raised at a word end stands for it with its ь or ъ in this hand; the ь is not written).
+  - l.16 the blot is a heavily inked S08 = т: происходитъ.
+- Not changed: подтв-о-рждаютца (l.2) and сп-о-рсицкимъ (l.3), the о/е signs are not settled at this resolution;
+  сосланось (l.13, S06 н for л) and констянтинополя (l.17, S27 я for а) are clear on the page, so they are the clerk's
+  slips and stay holes.
+- Decode [measured]: `decode_secondpass.py` (frozen `KEY.tsv`, both layers) -> `DECODE_secondpass.txt`, 772 letter signs
+  (770 - 1 deleted + 2 raised letters + 1 blot now read); it differs from `DECODE.txt` at exactly the 4 + 5 layered places.
+- Count [measured]: `reading_secondpass.md` with `research/reading_audit/v10_relabel.measure_text`: words 152, holes 0,
+  doubtful 4, share 0.974. Per word (`WORD_LEDGER.tsv`, 152 rows; the 774 letters of the reading, the ligature от as two,
+  equal the second-pass decode in order): 152 - 4 = **148 of 152 = 0.974**. Bar: 0.95 x 152 = 144.4, so 145 needed.
+  If only the two line-end marks named in the gaps are taken (писал, разведыват): 146/152 = 0.961; писал alone: 145/152 = 0.954.
+- Remaining holes: 4 words (l.2, l.3: illegible at this resolution; l.13, l.17: the clerk's slips, clear on the page).
+  The continuation leaf and the archive's reported contemporary decipherment are still needs-physical-access.
