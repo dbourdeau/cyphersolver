@@ -28,7 +28,7 @@ L12 ⟨Tomo vaivoda⟩ {su} {le} [int#ade] {il} {preccio} {per} quanto
 L13 se poteria tore li ducati e oro, dico {da} pinci
 L14 {doddese} {in} {zo} seria ben {tolti}. ⟨per et al pagamento non se trovano⟩
 L15 a mancho de {co} {dese}, {e} cun {fatica}. {E} a la {fierra}
-L16 {pasata} ne feci cambiare circa dua milla, li qua-
+L16 {pasata} ne feci cambiare {circa} dua milla, li qua-
 L17 -li per megio de mesiere {antonio} ueneciano mi
 L18 {costorno} {pinci} {cento} {ondese} {e} {mezo}, li quali
 L19 {so} apreso di me {e} {portaroli} ⟨pi(u) m(ente) ... indio⟩ a la <n> {uenu-
@@ -40,9 +40,9 @@ L24 a questa altra fiera {si} faca a li oto de set-
 L25 -enbre. ⟨per bisogno havia subito. risposta di questo. se haverà a fare.⟩
 ```
 
-Count (cipher words only, a word split over two lines = 1): 87 sure, 58 probable, 2 restored, 15 unresolved.
-Read share by the README rule (sure words only): **87 / 162 = 53.7 %**. With the probable words: 145 / 162 = 89.5 %.
-With the two restored words too: 147 / 162 = 90.7 %. Read in part either way (under 95 %).
+Count (cipher words only, a word split over two lines = 1): 86 sure, 59 probable, 2 restored, 15 unresolved.
+Read share by the README rule (sure words only): **86 / 162 = 53.1 %**. With the probable words: 145 / 162 = 89.5 %.
+With the two restored words too: 147 / 162 = 90.7 %. Read in part either way (under 95 %). Maintainer review, 3 Dec 2026: circa (L16) uses m = c, a value proposed by Fable alone, so it is probable, not sure. (The contributor's count was 87 sure, 58 probable.)
 
 ### English translation (same holes; probable words in braces)
 
@@ -53,7 +53,7 @@ to change into gold at {this} <...>. ⟨I have held back, having seen what ...�
 {thousand}, but a {thousand} always <...> {the} <...>. ⟨not wanted; but there remain from you⟩ letters for the two
 {thousand}. ⟨Tomo the voivode⟩ {On} {the} [revenues?] {the} {price} {for} which the ducats and gold could be taken: I say
 that {from} {twelve} pinci {down} they would be well {taken}; ⟨and for the payment they are not found⟩ at less than {a
-hundred} {ten}, {and} with {difficulty}. {And} at the {last} {fair} I had about two thousand changed, which through
+hundred} {ten}, {and} with {difficulty}. {And} at the {last} {fair} I had {about} two thousand changed, which through
 messer {Antonio}, a Venetian, {cost} me {a} {hundred} {eleven} {and} {a half} {pinci}; these {are} with me {and} I {will bring
 them} ⟨...⟩ at the <...> of my {coming}; {and} these others I would also have {changed} by exchange ⟨...⟩, and {much} better.
 ⟨...⟩ They could {not} {then} be {changed} except at this other fair, which {is} held on the eighth of September.
