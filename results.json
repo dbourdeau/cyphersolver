@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Pier Maria Rossi di San Secondo → Ferrante Gonzaga, viceroy of Sicily**, two letters in symbol cipher, Biblioteca Estense, Autografoteca Campori, Lettera R, Rossi, cc. 31-34 (part of catalogue 1564, entry narrowed to the Gosellini letter; contributed by Malcolm McBratney, PR #451 and issue #428; no DECODE record)",
+     "date": "4 and 8 Nov 1537",
+     "landed": "12 Nov 2026",
+     "extent": "partial (0.934)",
+     "result": "**Key recovered from ciphertext-only** (Malcolm McBratney, with AI agents, 11 Nov 2026): an annealer with Italian quadgrams on a transcription frozen before decoding gave continuous Italian with no crib; the rare letters were completed by reading. Simple substitution on twenty symbols with homophones, no nulls or codes; **one sign (P) stands for both d and t**, told apart from context (a blind shape test agrees with a second look on 82.8%). 2,368 cipher units. **By the README word rule 0.938 is read** (letter A 0.937, letter B 0.940 after Brice Dudout's blind sign plates of 25 Nov 2026, 0.928 before), under the 95% bar; by units 93.07% with the blind d/t classes and 94.89% with a non-blind look (the contributor's). Shuffled keys 0 of 5,000; blind second transcription 95.09% agreement; `_validate.py` underdetermined (an annealer on the real text reaches the reading's score). Two jocular letters mocking the retreat of \"Astolfo\" before the French in Piedmont (identification as the marchese del Vasto unverified), Pinerolo and Turin relieved, a raid from Mirandola on the Cremonese. Open: d/t by context, 73 unread units, three signs without a value, the persons. The Muzio letters of the same catalogue entry are another cipher: [muzio1550](https://cyphersolver.com/muzio1550.html)",
+     "where": "[`targets/rossi1537/`](targets/rossi1537/) · [write-up](https://cyphersolver.com/rossi1537.html)"
+    },
+    {
      "target": "Regent Moray → John Wood, Add MS 32091 f. 213 (134 groups, 32 symbols)",
      "date": "1568",
      "landed": "—",
@@ -132,14 +140,6 @@
      "extent": "partial (0.726)",
      "result": "**Key recovered from ciphertext-only** (Malcolm McBratney, with AI agents, 11 Nov 2026): an annealer with Italian quadgrams on the first transcription gave Italian with no crib; the key was completed by reading and frozen. 25 letter-like signs for 19 letters inside a clear letter; the codes I., PP., 25. and .50. and the sign & have no value. **Cipher words only, 16 Nov 2026** (the read share counts the words written in cipher): read in part; 82 of the 113 cipher words read (72.6%), under 95%, with the codes (.50. included), the & sign and every word with a supplied or emended letter as holes (whole letter with the clear text, not the measure: 0.849 by the README word rule); by cipher units the strict count is 537 of 587 (91.5%) and **the issue's 94.0% is withdrawn**. The decode also uses two renamed labels, a split of the rounded u made after decoding (8 units) and 13 overrides by coordinate, all listed. Shuffled keys 0 of 5,000; `_validate.py` pass; order of events by the contributor's record. A report on a negotiation over fiefs: a letter of the Provost got by cunning, advice to keep on guard. Three words read from the image by Daniel Bourdeau (ingano, astutia, scritura). Open: the codes for persons, the parties, the postscript's names and place, one unit in the gutter.",
      "where": "[`targets/augustoni1612/`](targets/augustoni1612/) · [write-up](https://cyphersolver.com/augustoni1612.html)"
-    },
-    {
-     "target": "**Pier Maria Rossi di San Secondo → Ferrante Gonzaga, viceroy of Sicily**, two letters in symbol cipher, Biblioteca Estense, Autografoteca Campori, Lettera R, Rossi, cc. 31-34 (part of catalogue 1564, entry narrowed to the Gosellini letter; contributed by Malcolm McBratney, PR #451 and issue #428; no DECODE record)",
-     "date": "4 and 8 Nov 1537",
-     "landed": "12 Nov 2026",
-     "extent": "partial (0.934)",
-     "result": "**Key recovered from ciphertext-only** (Malcolm McBratney, with AI agents, 11 Nov 2026): an annealer with Italian quadgrams on a transcription frozen before decoding gave continuous Italian with no crib; the rare letters were completed by reading. Simple substitution on twenty symbols with homophones, no nulls or codes; **one sign (P) stands for both d and t**, told apart from context (a blind shape test agrees with a second look on 82.8%). 2,368 cipher units. **By the README word rule 0.934 is read** (letter A 0.937, letter B 0.928), under the 95% bar; by units 93.07% with the blind d/t classes and 94.89% with a non-blind look (the contributor's). Shuffled keys 0 of 5,000; blind second transcription 95.09% agreement; `_validate.py` underdetermined (an annealer on the real text reaches the reading's score). Two jocular letters mocking the retreat of \"Astolfo\" before the French in Piedmont (identification as the marchese del Vasto unverified), Pinerolo and Turin relieved, a raid from Mirandola on the Cremonese. Open: d/t by context, 73 unread units, three signs without a value, the persons. The Muzio letters of the same catalogue entry are another cipher: [muzio1550](https://cyphersolver.com/muzio1550.html)",
-     "where": "[`targets/rossi1537/`](targets/rossi1537/) · [write-up](https://cyphersolver.com/rossi1537.html)"
     },
     {
      "target": "**Anonymous (place and writer not given) → Cristiano Pagni, secretary of Cosimo I, Florence**, a leaf of cipher on Franco-papal dealings, Archivio di Stato di Firenze, Mediceo del Principato 444, c. 315r-v (catalogue 2348, class A, removed; contributed by Malcolm McBratney, PR #454, issue #426)",
