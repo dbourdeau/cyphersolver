@@ -361,6 +361,15 @@
       ],
       "what": "Issue #1145 checked on the image by one AI reader (Claude, AI agent, for Daniel Bourdeau): JACAR B03050087700 PDF fetched (55 images); image 5 (frame 0225) is the 9 Mar 1915 form, 6.20 pm, Tokio -> Laisaosang Shanghai, No. 1030, 'Words 30/26', six lines of three groups plus a continuation form ('2') of two lines: 24 groups, as reported; '30' is a header figure, not the body length. Image 2 (frame 0222) holds the 6 and 7 Mar forms. Willy Nilsson's transcription fits the image (no letter contradicted; his '?' positions indistinct here too; group 13 letter 4 looks like e, as his proposal needs); added as ciphertext_9mar1915.txt, decoded unchanged to texts/check_9mar1915.txt. Partial reading of groups 7-14 recorded in NOTES, graded probable / open / conjectural; no sure word; page reading (Dudout's) unchanged pending his comment.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Integration of PR #1180 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): Brice Dudout's commit copied, both solution steps kept, his NOTES section trimmed of the location bullet and the points main had already done. The key of decipher.py applied to every column of dudout/1915-1145/groups-9mar-g7-g14.tsv: each cipher_required decodes to the proposal. His new 9 Mar row applied with his grades (group 9 sure; 10, 11, 12 'Iwas, one for' and 14 probable; 7 and 13 supplied; 8 unread). 9 Mar by the read bar: 34 of 47 sure (72.3%); his read-as-sense figure 46/47 (97.9%) given beside it, labelled. Gap entry and fraction_read_source reworded. Class unchanged (read in part).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -403,7 +412,7 @@
     ],
     "fraction_read": "unknown",
     "fraction_read_method": "estimated",
-    "fraction_read_source": "No per-letter reading file in the contributor's public repository. Unread: eight words of 9 Mar 1915, one word of 25 Feb 1915, one group of 7 Jul 1915; the 9 Mar telegram has 24 cipher groups (header \"Words 30/26\"; checked on the image 3 Dec 2026).",
+    "fraction_read_source": "No per-letter reading file in the contributor's public repository. Unread: one group (group 8) of 9 Mar 1915, whose middle (groups 7-14) is graded by Brice Dudout (PR #1180: 34 of 47 sure, 72.3%; 46/47 read as sense, his count), one word of 25 Feb 1915, one group of 7 Jul 1915; the 9 Mar telegram has 24 cipher groups (header \"Words 30/26\"; checked on the image 3 Dec 2026).",
     "codes_open": {
       "open": 0,
       "total": 0,
@@ -417,9 +426,9 @@
     ],
     "gaps": [
       {
-        "item": "9 Mar 1915, groups 7-14 of the 24-group telegram",
+        "item": "9 Mar 1915, group 8 of the 24-group telegram, and the letters supplied or probable in groups 7 and 10-14",
         "blocker": "illegible",
-        "detail": "The form is JACAR B03050087700 image 5 (frame 0225), seen here 3 Dec 2026, as issue #1145 reported; ciphertext in ciphertext_9mar1915.txt. Groups 7, 9, 11, 13 give probable words, group 8 is open, groups 10, 12, 14 rest on context (conjectural); the cursive copy does not settle the indistinct letters. Page reading (Brice Dudout) unchanged pending his comment."
+        "detail": "The form is JACAR B03050087700 image 5 (frame 0225), seen here 3 Dec 2026, as issue #1145 reported; ciphertext in ciphertext_9mar1915.txt. By Brice Dudout's grading (PR #1180, applied 3 Dec 2026): group 9 sure, groups 10, 11, 12 and 14 probable, groups 7 and 13 supplied, group 8 unread; 9 Mar is 34 of 47 sure (72.3%), 46/47 (97.9%) read as sense by his count. The cursive copy does not settle the indistinct letters."
       },
       {
         "item": "25 Feb 1915, one word after 'throw of[f]', and the end of 'de[vou]t'",
