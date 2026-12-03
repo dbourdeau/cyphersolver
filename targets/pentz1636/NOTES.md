@@ -16,7 +16,7 @@ Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic). No
 |---|---|---|
 | archive | Rigsarkivet, TKUA Kejseren, Gesandtskabsrelationer 1630-58, unit 260651, images 37 right (lines 01-16) and 38 left (lines 17-18) | Rigsarkivet, Tyske Kancelli, SHLK A IV 89, "Relationer fra guvernør i Glückstadt Christian Pentz" 1629-45, unit 274999, image 2 (recto, ref 52788770); archive note at foot "Ny kgl. Saml. Fol. 616c" |
 | catalogue | 2543 (sweep of 11 Nov 2026) | not in the catalogue |
-| text | German clear text with short cipher runs | a whole page of figures, no clear text; continues on the verso (image 3, not transcribed) |
+| text | German clear text with short cipher runs | a whole page of figures, no clear text; continues on the verso (image 3: one reading, b193, filed in `b193_glueckstadt_fable/`; not checked here) |
 | transcription | b106, one reader, not blind (the key was found while transcribing), frozen 12 Nov 2026 04:11:09 UTC, md5 953fd409 | b157, one reader, **not blind** (he had applied table 1 to line 1 in his head before the freeze; disclosed in his log), frozen 12 Nov 2026 13:30:55 UTC, md5 1e70795f |
 | second transcription | none: one reader, not blind | none: one reader, not blind |
 | decode | once, b106 (`scripts/original/b106_dec_pentz.py`) | once, b157, key v1 table 1 unchanged (`scripts/original/b157_dec_once.py`) |
@@ -228,17 +228,71 @@ record.
 - **Date note (unverified, the contributor's).** The leaf may date to Feb 1644 rather than c.1629-30 (Bricka & Fridericia
   vol. V, letter 381; another citation gives vol. 2, no. 214, p. 234). Not checked here; the date stays "c.1629-30, uncertain".
 
+## Second Glückstadt reading and the verso (comment of 13 Nov 2026)
+
+[Contributor's report, not checked here.] On 13 Nov 2026, after PR #522 was merged, Malcolm McBratney reported on the
+thread (https://github.com/dbourdeau/cyphersolver/pull/522, comment of 13 Nov 2026, 11:34 UTC) a second reading of the
+Glückstadt letter, made blind to the earlier transcription and frozen and stamped 13 Nov 2026 10:40 GMT, with the
+tables unchanged: image 2 (recto) 27/68 = 39.71 %, and the verso (image 3, held out) 19/51 = 37.25 %; 0 of 5,000
+shuffled keys reach either, at both seeds. Both are under the contributor's 65 % line and are not filed as readings.
+The same comment gives the 28 = o withdrawal and the Feb 1644 date note recorded in the section above (later filed as
+`CORRECTION_2026-11-14_figure28.md`, PR #558). The second reading's files are now in
+`b193_glueckstadt_fable/` (filed by the contributor, PR of 3 Dec 2026, in answer to the request on #522 of 1 Dec 2026).
+Note that `CORRECTION_2026-11-14_figure28.md` says the b193 re-read of the three figures was not blind to the suspicion.
+No figure of record changes.
+
+**Files (contributor's PR of 3 Dec 2026; not checked here).** `b193_glueckstadt_fable/`, kept as written on 13 Nov 2026:
+`tx/pentz_pz002_fable.txt` (recto) and `tx/pentz_pz003_fable.txt` (verso, held out), frozen 10:40:26 UTC;
+`tx/pentz_pz003_fable_R2.txt` (verso with the 28s re-examined by the hooked-1 rule, secondary) and `key/KEY_pentz_v3.py`,
+frozen 10:46:45 UTC before any verso decode; `work/` decodes run once, unit ledgers, tallies, shuffle controls and the
+comparison with b157; `READING.md`, `PRIOR_ART.md`, `LOG.md`. The SHA-256 of each file matches the contributor's stamp
+manifests of 13 Nov 2026 (`..._freeze`, `..._KEYv3`, `..._results`, 10:52:00 UTC), except `LOG.md`, whose last line
+(10:52:06 UTC, "READING.md written; results stamped") was added after the results stamp: without that line its hash
+matches. `work/KEY_pentz1636_T1T2.py` is in no manifest; its md5 (8306f733) is the one `LOG.md` records.
+- **The 10:40 reading is b193** (`LOG.md`, `READING.md`): the same reader whose comparison with b157 (10:46) gave the
+  hooked-1 finding, made after the freeze. Blind to b157's transcription, but **not blind to the rough key shape**: the
+  reader saw b157's log lines on the number range and table 1 and that line 1 decodes to "al gndigster herr ich", and
+  knew of the 28 = o suspicion (disclosed in `LOG.md`).
+- **"KEY_pentz_v3" here is b193's own name** for the 1636 tables 1 and 2 unchanged (as `KEY_pentz1636_T1T2.py`); it
+  is not Brice Dudout's key v3 of documents 3-4.
+- **Figures (first pass, strict):** recto 27/68 = 39.71 %; verso (held out) 19/51 = 37.25 % (R2, secondary,
+  20/51 = 39.22 %). 0 of 5,000 shuffled keys at seeds 20261112 and 7 for each. Both below the contributor's 65 % line;
+  one AI reader, no person checked each figure.
+
+## Archival key sheet (25 Nov 2026)
+
+Files in `keysheet_260610_150/` (`SOURCE.md`, `sheet150_transcription.tsv`, `COMPARISON.tsv`, `COMPARISON.md`, `crops.tsv`, `make_crops.py`; crop images not filed, re-cut from the archive's image). Linked by Malcolm McBratney with Claude, 25 Nov 2026. Tags: [sourced] [measured] [derived] [unverified].
+
+A key sheet of this cipher is in the chancery's own key file: Rigsarkivet, TKUA Almindelig del 3 nr. 112 "Chiffer", unit 260610, image 150 (`https://api.rigsarkivet.dk/ao/v1/images/48691625`, fetched 24 Nov 2026). A sister sheet with other numbers is image 149. [sourced] The sheet names no user and no date; it was matched to Pentz by its letter values. [measured]
+
+- **It confirms Brice Dudout's key v3 (PR #545): the index layer and the tables.** Index numbers: 9 of 9 agree (62 63 64 table 1; 13 12 11 table 2; 8 9 10 table 3), including 63, 12 and 9, which he had taken from key v2. Letters: 70 of 72 agree with key v3 (table 1: 24 of 24; table 2: 24 of 24; table 3: 22 of 24). All 38 values of key v1 agree. [measured: `COMPARISON.tsv`]
+- **The two differences are e and g in table 3.** The sheet has e = 33, g = 35; Dudout's glossed 1644 values are g = 33, e = 35, which is the row on the sister sheet (image 149). His values are the attested ones for the 1644-45 letters and stand. No table-3 e or g occurs in documents 1 and 2. [measured; image 149 at overview scale only]
+- **Nulls rule.** The sheet says 65-80 and every number above 247 are nulls; the sister sheet says above 178. Dudout's 251 = null fits. His 301 = the Archbishop (contemporary marginal decipherment, 1645) breaks the rule of both sheets, so the rule is this sheet's edition, not every letter's. [measured; derived]
+- **No new letter reading.** Mark Vladimir Prizmic (working paper, Zenodo 10.5281/zenodo.24212497) has read every letter run of the Vienna letter with Dudout's key v3, "dan" included. The sheet adds an archival source for that key and no word. [sourced: Prizmic's paper]
+- **The sheet's name list does not fit Prizmic's word values. The conflict is noted, not resolved.** Sheet: 168 Rubens, 226 Minden, 165 [envoy] of the Hanse towns, 85 King of France. Prizmic, from the sense of the Vienna letter: 168 Bremen (strong), 226 Frieden (probable), 165 the English ambassador (probable as a role), 85 open. Prizmic's values fit the letter and the sheet's do not; the 1636 mission probably had its own word list, not found. [sourced; derived] On the Glückstadt recto the sheet's names do not fit either (220 220 would be "Speir Speir"). No name from the sheet is counted as read.
+- **Figures of record unchanged:** Vienna 17/33 = 51.52%, Glückstadt 25/68 = 36.76% (first pass), and the strict figures of the integration check. No file of documents 1-9 was changed, and no key file was changed.
+- **Limits.** The sheet was transcribed by one reader, not blind; no second transcription. Tomokiyo, Lasry and GitHub after 24 Nov 2026 were not searched for an earlier link between this sheet and Pentz. [unverified] No repository script or checker was run.
+
+Integration of PR #974 (27 Nov 2026, AI agent, for the maintainers): squashed into one commit so the seven crop PNGs of
+the first commit stay out of main's history. Key state at the merge: the letter tables and the index layer of key v3 are
+confirmed by the chancery sheet (70 of 72 letters, 9 of 9 index numbers; the table-3 e/g pair follows the 1644 gloss); the
+word list of the 1636 mission is not found. `outcome.key` stays "partial"; no class, share or figure of record changes,
+and nothing beyond what the sheet gives is recorded. The first Remaining gaps line now treats Vienna 64, 63, 12, 11, 8 and 9
+as index numbers. The key-sheet find is Malcolm McBratney's (credit added). Not checked in the review: image 149, the
+other names on the sheet, Prizmic's paper, prior art for the sheet.
+
 ## Remaining gaps
 
-- Codes: Vienna 168 (3x), 226 (2x), 85, 64, 63, 12 (2x), 11, 8, 9, and 165 (key v3 of documents 3-4 reads 64, 63, 12, 11, 9, 8 as index numbers: see Documents 3-4); Glückstadt 182, 220 (2x), 232, 260 (2x), 280 (2x), 730, 767 - blocker: open-codes; no code list found; some Vienna low numbers may be index numbers (key v2).
+- Codes: Vienna 168 (3x), 226 (2x), 85 and 165 (names: see the code-names line below); Glückstadt 182, 220 (2x), 232, 260 (2x), 280 (2x), 730, 767 - blocker: open-codes; no code list found. Vienna 64, 63, 12 (2x), 11, 8 and 9 are not codes: the chancery sheet (unit 260610, image 150) gives them as index numbers (62 63 64 table 1, 13 12 11 table 2, 8 9 10 table 3), as key v3 of documents 3-4 reads them (edited at the merge of PR #974, 27 Nov 2026). The Vienna count of record still lists them as codes until the separately counted key-v3 pass is made.
 - Glückstadt letter, the three figures once suspected as 28 = o (andwzrt, bekzme, anherkzmen): withdrawn as 18 with a hooked 1 (PR #558); a blind, shuffled digit-crop test is still to do - blocker: not-attempted; the frozen transcription and its counts are unchanged.
 - Glückstadt letter date (c.1629-30, or Feb 1644 by the contributor's unverified note) - blocker: not-attempted; Bricka & Fridericia vol. V letter 381 and vol. 2 no. 214 not checked.
-- Glückstadt verso (image 3) - blocker: not-attempted; the letter runs on there and is not transcribed.
+- Glückstadt verso (image 3) - blocker: not-attempted; one transcription only (b193, one AI reader, not blind to the rough key shape; held-out decode 19/51 = 37.25 %), filed in `b193_glueckstadt_fable/` and not checked here; lines 14-17 not read; a second reader is wanted.
 - Second, blind transcription of both letters (including Vienna line 4 figure 8, 25 or 15, wowen / wolen, seen on the image at integration, and code 165) - blocker: not-attempted; one reader each, neither blind.
 - Vienna clear text - blocker: not-attempted; transcribed only next to the cipher runs.
 - Ny kgl. Saml. Fol. 616c, Fridericia's Bremen Nr. 29, 30 a, TKUA Kejseren 14 - blocker: needs-physical-access; may hold copies or decipherments.
 - Short texts (Vienna 20 letter words) - blocker: too-short; the shuffle test is weak on its own.
 - The Glückstadt letter was lead 2565 and is now catalogue entry 2565 (promoted 13 Nov 2026, PR #527); it is worked in this folder - blocker: not-attempted; narrow or remove entry 2565 at write-up.
+- Code names, Vienna 85, 165, 168, 226: the chancery sheet (unit 260610, image 150) gives King of France, Hanse towns' envoy, Rubens, Minden; Prizmic's values from the sense are Bremen (168), Frieden (226), the English ambassador (165) - blocker: open-codes; the conflict is not resolved; the word list of the 1636 mission is not found (see "Archival key sheet").
 - Documents 3-4, codes 560 and 756 (image 425) - blocker: open-codes; no gloss on either; the untranscribed 1644-45 letters may give them.
 - Documents 3-4, image 425 group 29 33 28 20 (T1 i e z q) - blocker: not-attempted; perhaps a misread 23 (ietzt); the margin has "sich", which does not fit.
 - Documents 3-4, image 322 "Revellin" third figure (39 or 35) and the struck figure - blocker: not-attempted; a second look at the original or a better image.

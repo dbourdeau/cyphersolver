@@ -20,7 +20,7 @@ r05 | questa il [?858] mi comete «gle nererlichi»
 r06 | «per e[71] come nestar par[?2387645]» in Montalcino non ci si sennte
 r07 | novità, sì che la mia polizi{[?222]/a} al medico an-
 r08 | dò bene et ne stiamo di buona vogla.
-r09 | Quanto al negozio «del orladino si sofe[?74533]i»
+r09 | Quanto al negozio «del orladino» si so fermi
 r10 | li homini et al Milandrone è stato
 r11 | promeso venia et tratenimento da
 r12 | Franzesi; ha acetato et sì per que{[78]/s}to non in-
@@ -31,11 +31,11 @@ r16 | tere fa{[?74843]/re} tratato in Siena {[?1182543]/et si è} orde-
 r17 | nato venga con testimoni loro a
 r18 | riconoscere una parte di mura, che
 r19 | non si raguardata, et q{[36]/u}esto causarà che
-r20 | si saprà i loro in «chi[?65345][?47222]no» et si tratera
-v01 | di modo che non «riesen[?477]o la» del medico.
-v02 | Subito si fugì{[?72423]/} in Montalcino per paura de-
-v03 | tratato. Si sc{[?722]/o}prì [?74222] in Siena, et
-v04 | racolti li dieci ho{[83]/m}ini che sta[?3]
+r20 | si saprà i loro in chi fi{[?47222]/}{+da}no et si tratera
+v01 | di modo che non riesen{[?477]/}{+d}o la del medico,
+v02 | subito si fugirà in Montalcino per paura de-
+v03 | tratato. Si sc{[?722]/}{+o}pri{[?74222]/}{+rà} in Siena, et
+v04 | racolti li dieci ho{[83]/m}ini che sta{[?3]/n}
 v05 | la per noi in Montalcino s{[88]/u}bito si farà
 ```
 
@@ -44,12 +44,12 @@ v05 | la per noi in Montalcino s{[88]/u}bito si farà
 Del due de l'istante per comisione di [86] scrisi a V. Ecc. che quanto più presto commettete se al Poggio Imperiale
 fusero date le scale et le trombe di fuoco; et per questa il [?858] mi commette «gle nererlichi» «per e[71] come nestar
 par[...]» in Montalcino non ci si sente novità, sì che la mia polizza al medico andò bene et ne stiamo di buona voglia.
-Quanto al negozio «del orladino si sofe[...]i» li homini, et al Milandrone è stato promesso venia et trattenimento da
+Quanto al negozio «del orladino» si so[no] fermi li homini, et al Milandrone è stato promesso venia et trattenimento da
 Franzesi; ha accettato, et sì per questo non impedisca l'altro. Si è ordinato facci prima di ritrarre da loro i
 confidenti [che] hanno in Siena, mostrando loro di potere fare trattato in Siena, et si è ordinato venga con testimoni
-loro a riconoscere una parte di mura che non si [è] riguardata, et questo causerà che si saprà i loro in «chi[...]no»
-et si tratterà di modo che non «riesen[...]o la» del medico. Subito si fuggì in Montalcino per paura del trattato. Si
-scoprì [...] in Siena, et raccolti li dieci huomini che sta[nno] là per noi in Montalcino subito si farà
+loro a riconoscere una parte di mura che non si [è] riguardata, et questo causerà che si saprà i loro in chi fidano
+et si tratterà di modo che, non riuscendo la del medico, subito si fuggirà in Montalcino per paura del trattato. Si
+scoprirà in Siena, et raccolti li dieci huomini che stan là per noi in Montalcino subito si farà
 (the cipher ends here; the clear close follows on c. 315v: "che per questa non havendo altro ...").
 
 ## English

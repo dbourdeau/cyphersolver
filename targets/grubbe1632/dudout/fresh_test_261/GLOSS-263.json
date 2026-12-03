@@ -1,0 +1,70 @@
+{
+ "source": "R0000791_00263 right page (pencil '75b'), lower part, and R0000791_00264 left page top: a later decipherment sheet (19th-century hand, not Grubbe's; heading on 262 right '75a': 'Torgau d. 30 Oktober 1632') that copies the cipher groups of the letter and writes one plaintext letter under each group. Only the part that matches the cipher of 261 (after '...74,30,50,44,74' = last groups of 260) is taken here.",
+ "made": "2026-12-03 ~01:00 CET, agent Opus 5.5, from crops of the full-resolution images, after TRANS-261 was frozen (freetsa 23:03:38 GMT) and before any key was applied to 261.",
+ "rule": "P = the letters the decipherer wrote under letter groups, in order. Excluded: words written under nomenclators and word codes (E.M:t, och, till, zu); letters with a parenthesised alternative or correction (h(o), t(e), (d)); letters inserted in parentheses not under a group ((e) in Dr(e)sden); illegible or ambiguous letters (the 'et' under 74 in row 4, the crossed letter under 57 in row 9). Letters as written (å, ä, ö kept here; normalised in the measure). The decipherer's own group numbers are NOT used for the cipher (cipher = TRANS-261); they are recorded in 'under' only to locate the rows.",
+ "rows": [
+  {
+   "under": "70,25,17,24,82,79,57,78,75,74,30,99",
+   "letters": "besetningar"
+  },
+  {
+   "under": "1253,44,74,79,22,74,82,83,74,25,27,22,57,73,79,79,65,75,65",
+   "letters": "kanfattaelfwannog",
+   "excluded": "E.M:t under 1253; h(o) under the last 65"
+  },
+  {
+   "under": "30,15,82,25,46,24,15,66,74,30,64,54,55,25",
+   "letters": "rstedeshäroppe"
+  },
+  {
+   "under": "1253,44,60,79,46,25,75,74,73,66,83,74,27,83,79,70,60,30",
+   "letters": "kundegååhtlnbur",
+   "excluded": "E.M:t; 'et' under 74; t(e) under 83"
+  },
+  {
+   "under": "75,rr,15,74,y,46,31,17,47,25,79",
+   "letters": "gsådrsden",
+   "excluded": "och (rr), till (y), inserted (e)"
+  },
+  {
+   "under": "1252,44,74,79,22,74,66,73",
+   "letters": "kanfåhå",
+   "excluded": "E.M:t under 1252"
+  },
+  {
+   "under": "31,57,51,46,66,65,82,83,74,81,60,15,25,79,46,24,19,72,78",
+   "letters": "rwidhottatusendeman"
+  },
+  {
+   "under": "dg,17,60,50,49,61,30,17,47,60,82,66,51,57,74,30,19,74,30",
+   "letters": "succursathiwårmar",
+   "excluded": "zu under dg; (d) under 47"
+  },
+  {
+   "under": "50,66,25,22,65,27,28,51,74,57,52,51,25,27,28,51,25,15,82",
+   "letters": "chefölliaijelliest",
+   "excluded": "crossed letter under 57"
+  },
+  {
+   "under": "1253,65,30,46,31,25,74,82,83,72,75,74,82,66,25,79,17,74",
+   "letters": "ordreattagathenså",
+   "excluded": "E.M:t under 1253"
+  },
+  {
+   "under": "44,30,74,15,82,25,60,74,75,25,79,15,65,19 (264 left)",
+   "letters": "krastewägensom"
+  },
+  {
+   "under": "1253,70,25,22,74,27,72,46,82,66,74,22,57,25,30 (264 left)",
+   "letters": "befaladthafwer",
+   "excluded": "E.M:t(s) under 1253"
+  }
+ ],
+ "word_codes_seen": {
+  "1253": "E.M:t (5 times on this sheet, incl. 'E.M:ts')",
+  "1252": "E.M:t",
+  "rr": "och",
+  "y": "till",
+  "dg": "zu"
+ }
+}

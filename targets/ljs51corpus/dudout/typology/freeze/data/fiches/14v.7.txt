@@ -1,0 +1,23 @@
+# UNITÉ 14v.7
+
+## Record chains_all.json : 14v.7
+- style: "tashifi: one invented sign per undotted letter shape (about 15 classes: alif, ba/ta/tha/nun/ya, jim/ha/kha, dal/dhal, ra/za, sin/shin, sad/dad, ta/za, ayn/ghayn, fa/qaf, kaf, lam, mim, ha, waw); angular K-shaped, hook, three-stroke, sad-like and comma-hook signs; dotted stem dividers"
+- red_gloss: false
+- technique_note: "14v l.2-6: fa-katabtu al-jawab mutarjiman bi-naw' yusamma al-tashifi wa-huwa an yuj'ala li-l-shakl wa-ma mithlahu min al-huruf fi l-'arabi sura wahida fa-yuj'ala al-ba' wa-l-ta' wa-l-tha' wa-l-nun wa-l-ya' sura wahida wa-l-jim wa-l-ha' wa-l-kha' sura wahida wa-l-dal wa-l-dhal kadhalika ila akhir al-huruf = 'I wrote the answer in cipher of the kind called tashifi: one makes a single form for a letter shape and what resembles it, so ba/ta/tha/nun/ya one form, jim/ha/kha one form, dal/dhal likewise, to the end of the letters'. 16v l.6: fa-halaha wa-kataba minha ma dhukira = 'he solved it and wrote from it what is mentioned'. 17r l.1-3 remark (kataba ila huna ... wa-baqiyyat al-alhan wa-l-fasl ma'lum idh qad halla hadha l-qadr al-kafi) not secure"
+- notes: "Sign counts from segment.py: 14v 107, 15r 191 (13 lines), 15v 204 (14 lines), 16r 199, 16v 77 = 778. The page pass counted 12 lines on 15r and 13 on 15v: the master has 13 and 14. The plaintext is the compiler's own two poems quoted after the run (the whole plaintext, not an extract). The run starts at the first line of the cipher after the tashifi note on 14v and ends on 16v l.6 where the compiler writes fa-halaha. The riddle that this answers is on 14r l.7-14v l.1 (a separate item)."
+- fit_check: "fits: 778 signs (segmenter) vs 770 plaintext letters (diff 8, 1 percent; the pilot's own count is also 778 incl. the one sign on 16v l.6); word groups 185 (184 dividers) vs 185 plaintext words: fits. Pilot alignment: 754 of 770 letters aligned, 24 surplus signs, 16 dropped letters (mostly hamza and the alif of the article); rasm purity 93.6 percent against 24.3 percent for shuffled text. No hypothesis needed."
+- answered: "yes"
+- plaintext.text: "NOT re-transcribed here: one record only, see research/ljs51_pass/vet_tashifi.md (section 3, two poems: 16v l.7-13 and 17r l.4-17v l.4, 770 letters, 185 words) and targets/ljs51corpus/keys/f14v_tashifi.json (pilot key). Re-read on the master, the words the pilot flagged: 17v l.1 ends قويم (qaf with two dots above the first letter, ya with two dots below, broken over the line end as قو / يم); 17r l.7 للملك (no dot under the first letter, so not بالملك); 16v l.12 ظله (not ظلمه); 17r l.6 قلايد (two dots above the first letter, so not فلايد); 17r l.11 قاصديه (ending ديه with the ya dotted below, not قاصده). لدنيا kept as written (the ي/ن order is the same sign class)."
+
+## Ligne keys_eye/REPORT.md
+| 14v.7 | 778 | 770 | 756 | 15 classes | - | 95.5% (class level, 756 aligned) | n/a | summary only (tashifi, keyed in research/ljs51_pass/vet_tashifi.md): 15 sign classes = 15 skeleton classes, 722/756 in class |
+
+## keys_eye/14v.7.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- status: "summary only: keyed earlier, not re-keyed by eye in this run"
+- system: "tashifi (the compiler's own description, 14v l.2-6): one invented sign per undotted letter shape; 15 sign classes + a dotted-stem word divider"
+- signs: 778
+- letters: 770
+- measures: {"signs_total": 778, "signs_segmentation_vet": 766, "letters_total": 770, "words": 185, "groups": 185, "aligned_identical_class": 722, "class_mismatches": 34, "surplus_glyphs": 28, "dropped_letters": 14, "consistency_skeleton_class": 0.955, "pilot_rasm_purity": 0.936, "pilot_control_rasm": 0.243, "note": "class-level figures (a tashifi sign IS a skeleton class, so letter-level consistency does not apply); from the segmentation-based alignment, not a hand-keyed sign-by-sign transcription"}
+- verdict: "key consistent at skeleton-class level: 15 sign classes = 15 undotted skeleton classes, 722 of 756 aligned signs in their class (95.5%); the whole plaintext (two poems, 16v l.7-13 and 17r l.4-17v l.4) is enciphered, first sign on the first letter and last sign (16v l.6) on the last."
+- notes: ["Not re-transcribed in this run, by instruction: the open items are those of vet_tashifi.md section (4): a hand pass over the 34 mismatches and 28 surplus glyphs, hamza (no sign) and lam-alif (lam + alif, two signs, few cases)."]

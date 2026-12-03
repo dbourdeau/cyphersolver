@@ -7,7 +7,8 @@ Two letters of the American minister in Paris carry short passages in the legati
 and no decipherment: his despatch to the Secretary of State of 25 September 1812 and the copy of his note of
 25 October 1812 to the French foreign minister. No key sheet for this code is known. We rebuilt 623 numbers of it
 (and met 21 more inside words we could not divide) from ten other letters in the same code that were deciphered
-at the time, and read the two passages with that table: 59 of 64 numbers in the first, 42 of 46 and 44 of 47 in
+at the time (fifteen more values, from an eleventh letter, were added on 2 Dec 2026 and change no reading; a held-out
+test of the key on that letter missed its mark, 0.721 against 0.85; section 11), and read the two passages with that table: 59 of 64 numbers in the first, 42 of 46 and 44 of 47 in
 the two copies of the second. Seven words are completed from the sense and marked, an eighth is marked doubtful
 because its number is miswritten, and one number is left unread.
 
@@ -32,7 +33,8 @@ clear.
   [0240](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M34/M34-016/M34-016-0240.jpg),
   [0246](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M34/M34-016/M34-016-0246.jpg).
 - The ten letters the key rests on are listed in `key.md` with their repositories. Four are outside M34: three at
-  the Library of Congress (free images on loc.gov) and one known from a sale photograph of its last page.
+  the Library of Congress (free images on loc.gov) and one known from a sale photograph of its last page. An eleventh,
+  Eustis to Barlow at the Clements Library, adds fifteen values (section 11).
 - No images are in this folder.
 
 ## 3. The system and the key
@@ -42,8 +44,9 @@ number (the 1700, of 631, and 513, to 494, in 1114); other words are spelt from 
 re/fu/sal, ma/i/est/y). I and J are one letter, U and V one letter. Several syllables have more than one number.
 In the September letter a comma joins the numbers of one word and a dash separates words.
 
-`key.tsv` has 644 numbers: 623 with a value and a grade that says how the value is known (`key.md`), and 21 seen
-only inside a word we could not divide. `key_evidence.tsv` lists every occurrence behind them (2,323 lines). The values are those of decipherers of 1811-1813 and nothing
+`key.tsv` has 659 numbers: 638 with a value and a grade that says how the value is known (`key.md`), and 21 seen
+only inside a word we could not divide. `key_evidence.tsv` lists every occurrence behind them (2,339 lines). Fifteen of
+the values, added on 2 Dec 2026, come from an eleventh letter, Eustis to Barlow of 25 September 1812 (section 11). The values are those of decipherers of 1811-1813 and nothing
 else. Where one of the two passages uses a number that has no such value, our suggestion is in `proposals.tsv`
 (eight of the nine such numbers) and is marked `?` in the decryption and `[?word]` in the reading.
 
@@ -328,6 +331,91 @@ None of these steps changes a reading or the read count.
   `targets/barlow1807` is not related: it is Sir George Barlow at Fort William in 1807 (catalogue 1245), another
   writer and another cipher.
 
+## 11. Eustis to Barlow, 25 September 1812: a held-out test and fifteen more values (2 Dec 2026)
+
+Added by Andrew Beling, with AI agents. No person has read the numbers or the gloss against the image.
+
+**The letter.** William Eustis, Secretary of War, to Joel Barlow, War Department, 25 September 1812: 88 numbers in
+this code, with a decipherment written above every number but one (177, under "United S."). The hand of the decipherment
+is not identified or dated; the readers describe it as a lighter-ink hand. William L. Clements Library, University of Michigan, War of 1812 collection
+(catalogue 770); scans supplied by the library. No images are in this folder.
+
+What the gloss says: Mr Henry Wilson of Baltimore intends to set himself up at Ostend and to export small arms and
+flints to the United States; any proper aid or facilities in Barlow's power, to him or any other enterprising
+citizen in such an undertaking on their own account, will be acceptable to the government. This is a reading from
+the decipherment of the time, not ours.
+
+**Transcription.** Two AI readers worked blind, without the key and without each other's files. They agree on all
+88 numbers. Alternatives they noted (1554/1354, 1052/1032, 177/197, 143/1143, 1630/1620) were looked at on the
+image and the agreed readings kept. Their glosses agree on 86 numbers; they divide "United S." differently over 256
+and 177, so those two are not counted. The per-number record is `verification/settled_groups_v1.tsv`.
+
+**Held-out test (registered result first: not validated).** The key was public before the letter was imaged, and
+this letter is in none of the ten key sources. The protocol (`verification/PROTOCOL_v1.md`, `.json`) was written
+before any key value was compared with the letter. `verification/key_v1.tsv` is `key.tsv` exactly as merged on
+24 Nov 2026 (sha256 f5207d6f...4e75a), without the rows added below. The manifest `verification/MANIFEST_v1.sha256`
+(sha256 9223b3ca...d609) was frozen at 22:07:39 UTC on 2 Dec 2026 and its hash stamped by FreeTSA (RFC 3161) at
+22:07:44 UTC (`MANIFEST_v1.sha256.tsr`). One run of `tools/holdout/measure.py`, metric "group", pass mark 0.85,
+margin 0.30, 200 shuffled controls:
+
+- score 0.721: **not validated** at the 0.85 mark. Best shuffled control 0.081, mean 0.014, z = 44.7; no control
+  reached the score (`verification/RESULT_v1.json`).
+- Of the 86 counted numbers, 62 agree with the decipherment of the time, 16 are not in the key and 8 disagree
+  (`verification/detail_v1.txt`, from `verification/score_detail.py`). Of the 70 counted numbers the key covers, 62
+  agree.
+- The 8 disagreements (key against gloss): 249 will/wil, 1562 inter/inte, 540 arm/arms, 1166 net/nts, 864 se/s,
+  1693 take/tak, 1223 ac/acc (glossed "ac" earlier in the same letter, where it agrees), 1692 t/ta. On our reading,
+  not scored, each differs from the gloss by a letter or by the division (with the key's values the text gives
+  Willson, internds, small arm, flinet, enterpriseing, undertakeing, aceptable, acceptble); none gives another word
+  in its place.
+- The decipherer put a caret or a small diamond under eight numbers: 1400, 249, 1562, 1166, 864, the second 1223,
+  1581 and 1231. Five of them (249, 1562, 1166, 864, 1223) are among the 8 disagreements; none is among the 62
+  agreements; the other three are new values (1400, 1581, 1231). Both readers also saw a small raised mark after 540
+  and after 1166 (arm/arms, net/nts), perhaps a suffix sign. The marks look like his signs of trouble; that is our
+  inference and is not tested.
+- The miss comes from coverage. It does not rule the key out.
+
+**Fifteen values added to `key.tsv`.** The 16 numbers not in the key are 15 different numbers (520 twice). Each now
+has a row in `key.tsv`, witness `Eus-Sep`: grade P (the decipherer wrote the value above that number alone), or L
+for the three numbers he marked, whose value may be his own adjustment, and one row per occurrence in `key_evidence.tsv` (line and group in the letter):
+
+| number | value | in the letter |
+|---|---|---|
+| 1400 | nr (grade L) | he/nr/y, "Henry"; marked: "n" stands over "14" and "r" over the caret-marked digit |
+| 1043 | bal | Bal/ti/more |
+| 145 | who | Baltimore who intends |
+| 438 | ost | Ost/end |
+| 1696 | temp | con/temp/lation |
+| 1570 | lation | con/temp/lation |
+| 1581 | small (grade L) | small arms; marked |
+| 986 | fli | fli/nts |
+| 520 | any | any proper aid; any other (twice) |
+| 580 | proper | any proper aid |
+| 913 | fac | fac/ilities |
+| 1544 | ilities | fac/ilities |
+| 1231 | aff (grade L) | aff/ord him; marked |
+| 4 | citizen | enterprising citizen |
+| 192 | such | in such an undertaking |
+
+These values add key coverage only. None of the 15 numbers occurs in Barlow's two passages, and none of the open
+numbers of those passages (815, 1567, 1404, 624, 706, 103, 163, 531/537) occurs in the Eustis letter, so no reading
+of Barlow's text changes: `decode.py` and `mk_validation.py` give the same files as before. `we028_structure.tsv`
+and section 10 record the key of 24 Nov (623 values) and are left as they were; rerun on the present key,
+`we028_structure.py` gives the control 44 of 48 (0.917, was 43 of 47) and no change for the nine open numbers. The test above was made
+with the key before these rows were added; the rows are not covered by any test. The 62 agreeing and 8 differing
+occurrences are not added to `key_evidence.tsv`; they are listed in `verification/detail_v1.txt`.
+
+Rerun from the repository root: `python tools/holdout/check.py barlow1812`, and
+`python targets/barlow1812/verification/score_detail.py tools/holdout targets/barlow1812/verification targets/barlow1812/verification/settled_groups_v1.tsv`
+(prints `detail_v1.txt`). The files under `verification/` are frozen and are not edited; `PROTOCOL_v1.md` names the
+working folders of the day it was written.
+
+Follow-up after the merge of PR #1201 (3 Dec 2026, an AI agent for Daniel Bourdeau; decision by Daniel Bourdeau,
+3 Dec 2026): catalogue 770 (this letter) has left `catalogue.json` as resolved, found deciphered at the time, and is
+listed in CATALOGUE.md under "Read or resolved here, and removed"; archive request ar-354 (its scan) is closed as
+fulfilled by the scans above; the page was re-read against this section and updated (659 numbers, 638 valued, the
+held-out test stated as not validated, the letter seen).
+
 ## Transcription doubts
 
 Every code number that is blotted, or on which one of the AI readings differed. "transcription" below means the
@@ -374,8 +462,9 @@ readings of each number in these letters, six with the verifier and the reviewer
 sources), and so is our own review of the readings; no person has read the numbers or the readings against the images. Frames 291 and 293 of the key's
 sources are poor film; values that rest on them alone are graded L. The note as Bassano received it (Archives du
 ministère des Affaires étrangères, Correspondance politique, États-Unis, vol. 69 f. 350, not digitised) would
-test the whole reading of the second letter; Eustis to Barlow, 25 September 1812 (catalogue 770), and the
-Princeton copy of Monroe to Barlow, 16 June 1812 (lead 1279), would add occurrences.
+test the whole reading of the second letter; the Princeton copy of Monroe to Barlow, 16 June 1812 (lead 1279),
+would add occurrences. Eustis to Barlow, 25 September 1812 (catalogue 770), has now been seen (section 11): none of
+the open numbers occurs in it.
 
 ## Escalation
 
@@ -393,3 +482,4 @@ Princeton copy of Monroe to Barlow, 16 June 1812 (lead 1279), would add occurren
 `collation_copyB.md`, `decryption_1812-09-25.txt`, `decryption_1812-10-25_A.txt`, `decryption_1812-10-25_B.txt`,
 `reading_1812-09-25.md`, `reading_1812-10-25.md`. Added by the maintainers on 24 Nov 2026: `mk_validation.py`,
 `validation.tsv` (section 9); `we028_structure_plan.md`, `we028_structure.py`, `we028_structure.tsv` (section 10).
+Added 2 Dec 2026: `verification/` (the held-out test on Eustis to Barlow, section 11).

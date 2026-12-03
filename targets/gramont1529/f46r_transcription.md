@@ -30,15 +30,20 @@ The aliases below are the ones fed to `decode.py`. Where a glyph read against th
 
 ## Line by line
 
+Marks added 1 Dec 2026: in the reading column, [x] is a letter or word the reading gives where the key gives other
+letters or none (`no[s]tre` where the key gives *novstre*, `[f]antasie` for *iantasie*), or the letter beside one the
+key gives and the reading leaves out (`qu[e] avecques` for *qvee avecqves*). `python docs/_replay.py gramont1529`
+lists each against the key. No letter of the reading was changed.
+
 Lnn | aliases | decoded | word-divided French reading
 ---|---|---|---
 L01 | `l n Y W s d r R ! g B l 4 G W v H r s R s ? C 7 A P i t r R s` | lviestre?obligeparses?chappitres | luy estre [!] obligé par ses [?] chappitres
 L02 | `o C R b e L k q n s ~ f s C A n W y | T b k 4 l F n s d | c s d` | aceqvevovsscavez&qvilfvstconst | a ce que vous [null?] scavez & qu'il fust const-
-L03 | `r H 4 8 C t | v X n r g B s W r e R r | + ? L k l z | + R F o 4 r W` | rainctpovrobserverd?evlxdefaire | -raint pour observer d[?]eulx (?) de faire
+L03 | `r H 4 8 C t | v X n r g B s W r e R r | + ? L k l z | + R F o 4 r W` | rainctpovrobserverd?evlxdefaire | -rain[t] pour observer d[?]eulx (?) de faire
 L04 | `k R 8 4 r ) l L s + i C d s H = J R y | A W 8 d 4 R r L r W s t J` | venirlesdictsalliezaentiereresti | venir les dicts alliez a entiere resti-
 L05 | `d n t 4 g 8 | X n H k l d r W # R 8 d | l L e r F H 4 r R l A` | tvtionovavltrementlevrfairela | -tution ou aultrement leur faire la
 L06 | `G n W U R 4 l F H C R B g N L # i 8 L | A k c # o 8 C R # L 8` | gverreilfacebonnemineavconmancemen | guerre. Il face bonne mine au commancemen-
-L07 | `d | s 4 k i R 8 + r H ) 4 l o C W b n R | 4 L n g n s + i C t y` | tsiviendrailaceqveievovsdictz | -t, s'il viendra; il a ce que je vous dictz;
+L07 | `d | s 4 k i R 8 + r H ) 4 l o C W b n R | 4 L n g n s + i C t y` | tsiviendrailaceqveievovsdictz | -t, s'i[l] viendra; il a ce que je vous dictz;
 L08 | `+ L b n X Y 4 H Y A + n W r d J # X 8 + i C d s 4 R n r` | deqvoiiaiadvertimondictsievr | de quoy j'ay adverty mondict sieur
 L09 | `l H + # 4 r o l | H F F i 8 b e R | + W l g 8 G n R # H 4 8 | J l` | ladmiralaffinqvedelongvemainil | l'admiral, affin que de longue main il
 L10 | `r W G H r + R | A c + n 4 r R | s o | C 7 H r G W | T b n 4 l 8 R` | regardeacondviresacharge&qvilne | regarde a conduire sa charge & qu'il ne
@@ -46,15 +51,15 @@ L11 | `l H 4 S W + R e L 8 4 r | s J | H k o 8 d | b n 4 l | v g e U H` | laisse
 L12 | `A k W C b k R s l L + 4 C d | ! H n z o n l d r R s | C 7 g s R` | avecqvesledict?avxavltreschose | avecques ledict [!] aux aultres chose-
 L13 | `s v H 8 C o 8 t d r X n k W r + i F J C n l d R W 8 C R s t` | spancanttrovverdificvlteencest | -s, pancant (pensant) trouver dificulté en cest-
 L14 | `R C 4 ? T + A k o 8 d H G W l e Y H Y W s C r 4 v d b e R` | eci?&davantagelviaiescriptqve | -eci [sign ?]. & davantage luy ay escript que,
-L15 | `s 4 l d r g n k X i t B q 8 b n R 8 g e s d r R + 4 C d` | siltrovvoitbonqvenovstredict | s'il trouvoit bon que nostre dict
-L16 | `s H J 8 C t v R r W # H + ? A 8 C A s | X k | + R l H Y H s d` | sainctperemad?ancasovdelaiast | sainct pere m'a d[it?] (?), en cas ou [il] delaiast
+L15 | `s 4 l d r g n k X i t B q 8 b n R 8 g e s d r R + 4 C d` | siltrovvoitbonqvenovstredict | s'il trouvoit bon que no[s]tre dict
+L16 | `s H J 8 C t v R r W # H + ? A 8 C A s | X k | + R l H Y H s d` | sainctperemad?ancasovdelaiast | sainct pere m'a d[it?] (?), [e]n cas ou [il] delaiast
 L17 | `s X 8 C 7 W # 4 8 q n B 4 W 8 b n R + n d g e t 4 l F R 4 s d` | soncheminovbienqvedvtovtilfeist | son chemin, ou bien que du tout il feist
 L18 | `l W # A = o + R W 8 b n R l b e L k 4 = R 4 l R s t q J d` | lemalladeenqvelqvevilleilestoit | le mallade en quelque ville [ou] il estoit,
 L19 | `v r R s d H t g n d F H 4 r R T H 4 A c # o 8 C W H C L` | prestatovtfaire&aiaconmanceace | prest a tout faire; & a ja commancé a ce (se)
 L20 | `v l H 4 8 + r R | H F F 4 8 | b n R | s 4 l | L s d g J d | B R s g J 8` | plaindreaffinqvesilestoitbesoin | plaindre, affin que, s'il estoit besoin-
 L21 | `G | l H C 7 X s W | 8 L s R # B l H s d | s 4 s X e B + o 4 8 R` | glachosenesemblastsisovbdaine | -g, la chose ne semblast si soubdaine.
 L22 | `J l | F H i C d | t g n d | l W v X S 4 B l R | d H 8 t | + W v H r g = R` | ilfaicttovtlepossibletantdeparolle | Il faict tout le possible, tant de parolle
-L23 | `b e L | v o r s W | # 4 8 i s d r R s | c B J R 8 | b n 4 l y | s q J R 8 d` | qveparseministresconbienqvilzsoient | que par ses ministres, combien qu'ilz soient
+L23 | `b e L | v o r s W | # 4 8 i s d r R s | c B J R 8 | b n 4 l y | s q J R 8 d` | qveparseministresconbienqvilzsoient | que par se[s] ministres, combien qu'ilz soient
 L24 | `W 8 | v W n | + W | 8 g # B r R | W 8 | b n 4 | J l | s R F 4 W | v g n r | # R` | enpevdenombreenqviilsefiepovrme | en peu de nombre, en qui il se fie, pour me
 L25 | `W 8 d r R t L 8 J r | # W v r 4 H 8 d | l R k X e l g 4 r | d R 8 4 r` | entretenirmepriantlevovloirtenir | entretenir, me priant le vouloir tenir
 L26 | `L 8 | l H B g N L | G r A C R | + n | & | ~ ? ~ | T s 4 | J W k R g 4 H` | enlabonnegracedv<P>?&siieveoia | en la bonne grace du [heart = person] [sign ?]; & si je veoia-

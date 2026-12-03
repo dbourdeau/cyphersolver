@@ -12,6 +12,7 @@ Called from _build_site.py before the pages are processed, like further.html, so
 import html, json, pathlib, re
 from urllib.parse import urlencode
 
+import urllib.parse
 HERE = pathlib.Path(__file__).parent
 LEDGER = HERE.parent / 'archive_requests.json'
 REPO = 'https://github.com/dbourdeau/cyphersolver'
@@ -199,6 +200,7 @@ def target_link(r, bypage):
 
 
 def row(r, bypage):
+    cov = f' · <a class="cov" href="coverage.html#q={attr(urllib.parse.quote(r["_cov"]))}">what has been searched in this volume</a>' if r.get('_cov') else ''
     k = r['kind']
     issue = f' · <a href="{REPO}/issues/{r["issue"]}" rel="noopener">issue #{r["issue"]}</a>' if r.get('issue') else ''
     act = (f'<a class="take" href="{attr(issue_url(r))}" rel="noopener">I can do this</a>' if r['status'] == 'open' else
@@ -215,7 +217,7 @@ def row(r, bypage):
             f'data-pri="{pri(r)}"{tgt}>'
             f'<div class="hd"><span class="id">{r["id"]}</span><span class="kd kd-{k}">{KIND[k][0]}</span>{target_link(r, bypage)}{flag}</div>'
             f'<p class="nd">{esc(r["need"])}</p>{shelf}{why}'
-            f'<div class="ft">{act}{who(r)}{issue}</div></li>')
+            f'<div class="ft">{act}{who(r)}{issue}{cov}</div></li>')
 
 
 def groups(reqs):
@@ -337,6 +339,18 @@ def build_html(pages):
     nk = {k: sum(r['kind'] == k for r in live) for k in KIND}
     ncat = sum(is_cat(r) for r in live)
     ngap = len(live) - ncat
+    import _coverage_page as VP
+    BC, cov = VP.built_data()
+    marks = {v['id']: v['mark'] for v in cov['volumes']}
+    for r in live:
+        hit = [k for k in BC.keys_of(f'{r["archive"]}, {r.get("shelfmark") or ""}') if k in marks]
+        if len(hit) == 1: r['_cov'] = marks[hit[0]]
+    names_cov = {n: a for a, n in VP.REQ_NAME.items()}
+
+    def home(a):
+        n = VP.home_count(cov['volumes'], names_cov[a]) if a in names_cov else 0
+        return (f'<p class="home"><b>From home:</b> {n:,} volumes of this archive are online and not fully searched. '
+                f'<a href="coverage.html#archive={names_cov[a]}&amp;show=worth">Search one for cipher</a></p>') if n else ''
     G = groups(live)
     places = len({a for (a, _), _ in G if a not in ('A library or database', 'unknown')})
     toc = ''.join(f'<li><a href="#{gid(a)}">{esc(a)}</a>{f" <span>{esc(c)}</span>" if c else ""} <b>{len(rs)}</b></li>' for (a, c), rs in G)
@@ -344,7 +358,7 @@ def build_html(pages):
         f'<details class="arch" id="{gid(a)}"{" open" if i < OPEN_FIRST else ""}{" data-last=1" if a in ("A library or database", "unknown") else ""} data-name="{attr(a)}"><summary>'
         f'<h3>{esc("Archive not yet identified" if a == "unknown" else a)}{f" <span class=city>{esc(c)}</span>" if c else ""}</h3>'
         f'<span class="mix">{mix(rs)}</span><span class="n">{len(rs)}</span></summary>'
-        f'<ul class="rqs">{"".join(row(r, bypage) for r in sorted(rs, key=lambda r: (r["status"] != "open", -pri(r), r["id"])))}</ul></details>'
+        f'{home(a)}<ul class="rqs">{"".join(row(r, bypage) for r in sorted(rs, key=lambda r: (r["status"] != "open", -pri(r), r["id"])))}</ul></details>'
         for i, ((a, c), rs) in enumerate(G))
     done = [r for r in reqs if r['status'] not in LIVE]
     done_html = (f'<ul class="rqs done">{"".join(row(r, bypage) for r in sorted(done, key=lambda r: r["history"][-1]["date"], reverse=True))}</ul>'
@@ -374,6 +388,7 @@ def build_html(pages):
   </div>
   <ol class="steps"><li><b>1</b>find an archive you can reach</li><li><b>2</b>click &ldquo;I can do this&rdquo;</li><li><b>3</b>look, photograph or order</li><li><b>4</b>send the images; you are credited</li></ol>
 </section>
+{VP.tabs('archives')}
 
 <main>
 <ul class="kinds" aria-label="Filter by kind of request">{kinds}</ul>

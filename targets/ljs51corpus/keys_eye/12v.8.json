@@ -1,0 +1,543 @@
+{
+ "chain_id": "12v.8",
+ "label": "by-eye key from an external plaintext (the verse found in the poetry corpus), not independently confirmed",
+ "signs": 41,
+ "letters": 41,
+ "cipher_lines": {
+  "12v.8": "S1 S2 S3 S4 S5 S6 | S7 S8 S3 S7 S3 | S5 S4 S9 S6 |",
+  "12v.9": "S3 S10 S11 S12 S7 | S13 S12 S7 S5 | S10 S3 S6 S12 S7",
+  "12v.10": "| S7 S5 | S14 S12 S15 S5 | S15 S1 S2 S16 S17 S7 |"
+ },
+ "shapes": [
+  {
+   "label": "S1",
+   "description": "U: two uprights joined at the foot (right one taller)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v8R.png (right sign)"
+  },
+  {
+   "label": "S2",
+   "description": "toothed head (two horns) on a short stem with a foot turned to the LEFT",
+   "crop": "output/ljs51/crops/eye_12v.8/cmp_sheet.png (A1, K)"
+  },
+  {
+   "label": "S3",
+   "description": "numeral ٨ chevron",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v8R.png (third from right)"
+  },
+  {
+   "label": "S4",
+   "description": "tall stem with a small loop at its foot on the left (d-like)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v8R.png (fourth from right)"
+  },
+  {
+   "label": "S5",
+   "description": "loop with a long diagonal stroke rising to the upper right and a tail down-left (slanting ف-like)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v10R.png (second from right)"
+  },
+  {
+   "label": "S6",
+   "description": "zigzag ٤ / ک with three bends",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v8R.png (before the first divider)"
+  },
+  {
+   "label": "S7",
+   "description": "numeral ٧ (V)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v10R.png (right of second divider)"
+  },
+  {
+   "label": "S8",
+   "description": "٧ whose apex is a closed loop (لا-like)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v8R.png (left sign)"
+  },
+  {
+   "label": "S9",
+   "description": "open C with two small teeth on its base at the right",
+   "crop": "output/ljs51/crops/eye_12v.8/cmp_sheet.png (C8)"
+  },
+  {
+   "label": "S10",
+   "description": "toothed head curving down to a long flat foot running RIGHT (ص/ض-like)",
+   "crop": "output/ljs51/crops/eye_12v.8/cmp_sheet.png (B, C9)"
+  },
+  {
+   "label": "S11",
+   "description": "as S5 (loop with diagonal) but with a dot at its right",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v9R.png (third from right)"
+  },
+  {
+   "label": "S12",
+   "description": "د hook",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v9R.png"
+  },
+  {
+   "label": "S13",
+   "description": "open bowl with two dots above (ق/ت-like bowl)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v9R.png (second from left)"
+  },
+  {
+   "label": "S14",
+   "description": "٧ with a long left leg bending to a foot (asymmetric V)",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v10R.png (middle)"
+  },
+  {
+   "label": "S15",
+   "description": "open bowl with three dots above (ش-like); may be S13 with a third dot",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v10R.png; z_v10L.png (right)"
+  },
+  {
+   "label": "S16",
+   "description": "و-like: loop at the right with a tail sweeping down-left",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v10L.png (fifth from right)"
+  },
+  {
+   "label": "S17",
+   "description": "loop with its stem descending on the left (mirrored ٩ / P), no tail",
+   "crop": "output/ljs51/crops/eye_12v.8/z_v10L.png (sixth from right)"
+  }
+ ],
+ "inventory": {
+  "signs_total": 41,
+  "dividers": 9,
+  "groups": 9,
+  "group_lengths": [
+   6,
+   5,
+   4,
+   5,
+   4,
+   5,
+   2,
+   4,
+   6
+  ],
+  "shapes": 17,
+  "singleton_shapes": 7,
+  "frequencies": {
+   "S7": 7,
+   "S3": 5,
+   "S5": 5,
+   "S12": 4,
+   "S6": 3,
+   "S1": 2,
+   "S2": 2,
+   "S4": 2,
+   "S10": 2,
+   "S15": 2,
+   "S8": 1,
+   "S9": 1,
+   "S11": 1,
+   "S13": 1,
+   "S14": 1,
+   "S16": 1,
+   "S17": 1
+  },
+  "per_row": {
+   "12v.8": 15,
+   "12v.9": 14,
+   "12v.10": 12
+  }
+ },
+ "red_check": null,
+ "verdict": "consistent: 41 signs = 41 letters, 9 groups = 9 words (lengths 6,5,4,5,4,5,2,4,6 equal); one key for 40 of 41 signs; S15 (bowl with three dots) is alif in اهان and lam in لتكرما, one slip or a second value; alif has three signs (S7, S14, S15)",
+ "notes": "Plaintext not in the manuscript (12v l.4-7: al-ʿAlāʾī \"solved it and wrote nothing on it\"). Found 1 Dec 2026 by isomorph search against the classical Arabic poetry corpus (solve_12v/poetry_search.py, tolerant.py): the first verse of a two-verse piece by ʿAbd al-Ṣamad ibn al-Muʿadhdhal; 12v.11 is its second verse. Transcription re-read on the master 1 Dec 2026 (crops output/ljs51/crops/v12/), agreeing sign for sign with the earlier inventory. The catalogue review merged S14 (10.3) into S7, so the published key has 16 signs; this file keeps the 17 labels of the by-eye inventory.",
+ "plaintext_cipher_form": "تكلفني اذلال نفسي لعزها وهان عليها ان اهان لتكرما",
+ "plaintext_record": "تكلفني إذلال نفسي لعزها / وهان عليها أن أهان لتكرما",
+ "plaintext_source": "Ashaar corpus (aldiwan.net via arbml/Ashaar_dataset), poem of two verses by Abd al-Samad ibn al-Muadhdhal (Abbasid, Basra, d. c. 240/854–5), also https://poetry.dctabudhabi.ae/diwan/poem/53826",
+ "answered": "yes (by the project, from an external source: the manuscript has no plaintext)",
+ "corrections": [],
+ "plaintext_words": [
+  "تكلفني",
+  "اذلال",
+  "نفسي",
+  "لعزها",
+  "وهان",
+  "عليها",
+  "ان",
+  "اهان",
+  "لتكرما"
+ ],
+ "alignment": [
+  [
+   "12v.8",
+   1,
+   "S1",
+   "ت",
+   1
+  ],
+  [
+   "12v.8",
+   2,
+   "S2",
+   "ك",
+   1
+  ],
+  [
+   "12v.8",
+   3,
+   "S3",
+   "ل",
+   1
+  ],
+  [
+   "12v.8",
+   4,
+   "S4",
+   "ف",
+   1
+  ],
+  [
+   "12v.8",
+   5,
+   "S5",
+   "ن",
+   1
+  ],
+  [
+   "12v.8",
+   6,
+   "S6",
+   "ي",
+   1
+  ],
+  [
+   "12v.8",
+   7,
+   "S7",
+   "ا",
+   2
+  ],
+  [
+   "12v.8",
+   8,
+   "S8",
+   "ذ",
+   2
+  ],
+  [
+   "12v.8",
+   9,
+   "S3",
+   "ل",
+   2
+  ],
+  [
+   "12v.8",
+   10,
+   "S7",
+   "ا",
+   2
+  ],
+  [
+   "12v.8",
+   11,
+   "S3",
+   "ل",
+   2
+  ],
+  [
+   "12v.8",
+   12,
+   "S5",
+   "ن",
+   3
+  ],
+  [
+   "12v.8",
+   13,
+   "S4",
+   "ف",
+   3
+  ],
+  [
+   "12v.8",
+   14,
+   "S9",
+   "س",
+   3
+  ],
+  [
+   "12v.8",
+   15,
+   "S6",
+   "ي",
+   3
+  ],
+  [
+   "12v.9",
+   1,
+   "S3",
+   "ل",
+   4
+  ],
+  [
+   "12v.9",
+   2,
+   "S10",
+   "ع",
+   4
+  ],
+  [
+   "12v.9",
+   3,
+   "S11",
+   "ز",
+   4
+  ],
+  [
+   "12v.9",
+   4,
+   "S12",
+   "ه",
+   4
+  ],
+  [
+   "12v.9",
+   5,
+   "S7",
+   "ا",
+   4
+  ],
+  [
+   "12v.9",
+   6,
+   "S13",
+   "و",
+   5
+  ],
+  [
+   "12v.9",
+   7,
+   "S12",
+   "ه",
+   5
+  ],
+  [
+   "12v.9",
+   8,
+   "S7",
+   "ا",
+   5
+  ],
+  [
+   "12v.9",
+   9,
+   "S5",
+   "ن",
+   5
+  ],
+  [
+   "12v.9",
+   10,
+   "S10",
+   "ع",
+   6
+  ],
+  [
+   "12v.9",
+   11,
+   "S3",
+   "ل",
+   6
+  ],
+  [
+   "12v.9",
+   12,
+   "S6",
+   "ي",
+   6
+  ],
+  [
+   "12v.9",
+   13,
+   "S12",
+   "ه",
+   6
+  ],
+  [
+   "12v.9",
+   14,
+   "S7",
+   "ا",
+   6
+  ],
+  [
+   "12v.10",
+   1,
+   "S7",
+   "ا",
+   7
+  ],
+  [
+   "12v.10",
+   2,
+   "S5",
+   "ن",
+   7
+  ],
+  [
+   "12v.10",
+   3,
+   "S14",
+   "ا",
+   8
+  ],
+  [
+   "12v.10",
+   4,
+   "S12",
+   "ه",
+   8
+  ],
+  [
+   "12v.10",
+   5,
+   "S15",
+   "ا",
+   8
+  ],
+  [
+   "12v.10",
+   6,
+   "S5",
+   "ن",
+   8
+  ],
+  [
+   "12v.10",
+   7,
+   "S15",
+   "ل",
+   9
+  ],
+  [
+   "12v.10",
+   8,
+   "S1",
+   "ت",
+   9
+  ],
+  [
+   "12v.10",
+   9,
+   "S2",
+   "ك",
+   9
+  ],
+  [
+   "12v.10",
+   10,
+   "S16",
+   "ر",
+   9
+  ],
+  [
+   "12v.10",
+   11,
+   "S17",
+   "م",
+   9
+  ],
+  [
+   "12v.10",
+   12,
+   "S7",
+   "ا",
+   9
+  ]
+ ],
+ "key": {
+  "S1": {
+   "ت": 2
+  },
+  "S2": {
+   "ك": 2
+  },
+  "S3": {
+   "ل": 5
+  },
+  "S4": {
+   "ف": 2
+  },
+  "S5": {
+   "ن": 5
+  },
+  "S6": {
+   "ي": 3
+  },
+  "S7": {
+   "ا": 7
+  },
+  "S8": {
+   "ذ": 1
+  },
+  "S9": {
+   "س": 1
+  },
+  "S10": {
+   "ع": 2
+  },
+  "S11": {
+   "ز": 1
+  },
+  "S12": {
+   "ه": 4
+  },
+  "S13": {
+   "و": 1
+  },
+  "S14": {
+   "ا": 1
+  },
+  "S15": {
+   "ا": 1,
+   "ل": 1
+  },
+  "S16": {
+   "ر": 1
+  },
+  "S17": {
+   "م": 1
+  }
+ },
+ "measures": {
+  "signs_total": 41,
+  "letters_total": 41,
+  "aligned_pairs": 41,
+  "surplus_signs": 0,
+  "dropped_letters": 0,
+  "shapes": 17,
+  "singleton_shapes": 7,
+  "singletons": [
+   "S8",
+   "S9",
+   "S11",
+   "S13",
+   "S14",
+   "S16",
+   "S17"
+  ],
+  "repeated_occurrences": 34,
+  "consistency_letter": 0.971,
+  "consistency_skeleton": 0.971,
+  "shapes_with_two_or_more_letters": {
+   "S15": {
+    "ا": 1,
+    "ل": 1
+   }
+  },
+  "letters_with_two_or_more_shapes": {
+   "ل": [
+    "S3",
+    "S15"
+   ],
+   "ا": [
+    "S7",
+    "S14",
+    "S15"
+   ]
+  },
+  "dividers": 9,
+  "groups": 9,
+  "words": 9
+ }
+}

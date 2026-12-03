@@ -21,7 +21,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "The State Department's period decipherment of all six coded parts of the Notes, M31 roll 27 frames 0110 (right page, parts 1-4) and 0111 (parts 4-6), writer and date unknown; found by Andrew Beling on 22 Nov 2026, transcribed in beling/period_decipherment.txt by one AI reader with no second reader. Manning III (1925) doc. 1134 p. 2062 prints passage A as '[Here follow six lines in cipher, without decodification.]'; passages B and C are not printed."
+    "source": "The State Department's period decipherment of all six coded parts of the Notes, M31 roll 27 frames 0110 (right page, parts 1-4) and 0111 (parts 4-6), writer and date unknown; found by Andrew Beling on 22 Nov 2026, transcribed in beling/period_decipherment.txt by one AI reader; a second transcription by Brice Dudout (1 Dec 2026, issue #1134; person or AI not stated) agrees except at six places. Location and six-part structure confirmed by David A. Langbart, National Archives at College Park (1 Dec 2026; reported by Brice Dudout, not checked here); first found by Andrew Beling (22 Nov 2026). Manning III (1925) doc. 1134 p. 2062 prints passage A as '[Here follow six lines in cipher, without decodification.]'; passages B and C are not printed."
    },
    "length": {
     "tokens": 1201,
@@ -83,7 +83,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The State Department's decipherment of the time of all six coded parts, M31 roll 27 frames 0110-0111, just before the Notes on the same reel; found on 22 Nov 2026 by Andrew Beling, after the two first readings here (27 Oct 2026) were made. It is the first decipherment of all six parts. No word of the reading of record was taken from it: every word counted as read is given by the code sheet; it was one of the grounds for choosing between transcriptions at nine places (628, 458, 845, 1081, 1564, 880, 1057?/1257, 1383?/1388 and 1385/1345 at 114R.03.6, where the film check went against Dudout's files or was split), and it is quoted beside each hole. The part split of 23 Nov 2026 (pp. 1-6 read from existing decipherment) was decided before the code sheet was applied and was withdrawn on 24 Nov 2026: with the sheet both parts are read with the known key. Earlier record: Manning III (1925) doc. 1134 p. 2062 prints passage A as '[Here follow six lines in cipher, without decodification.]' and omits B and C; one web search found no decipherment. Not checked: another copy of the Notes, a separate State Department file, the Clay Papers. A pencil note 'Decyphered' stands at the foot of MS p. 4 (frame 0114). Brice Dudout's parallel reading of all the cipher was published the same day as WAINUT's (Europe chiffrée, 27 Oct 2026); neither used the other.",
+   "where": "The State Department's decipherment of the time of all six coded parts, M31 roll 27 frames 0110-0111, just before the Notes on the same reel; found on 22 Nov 2026 by Andrew Beling (location and six-part structure confirmed by David A. Langbart, National Archives at College Park, 1 Dec 2026, by Brice Dudout's report, issue #1134), after the two first readings here (27 Oct 2026) were made. It is the first decipherment of all six parts. No word of the reading of record was taken from it: every word counted as read is given by the code sheet; it was one of the grounds for choosing between transcriptions at nine places (628, 458, 845, 1081, 1564, 880, 1057?/1257, 1383?/1388 and 1385/1345 at 114R.03.6, where the film check went against Dudout's files or was split), and it is quoted beside each hole. The part split of 23 Nov 2026 (pp. 1-6 read from existing decipherment) was decided before the code sheet was applied and was withdrawn on 24 Nov 2026: with the sheet both parts are read with the known key. Earlier record: Manning III (1925) doc. 1134 p. 2062 prints passage A as '[Here follow six lines in cipher, without decodification.]' and omits B and C; one web search found no decipherment. Not checked: another copy of the Notes, a separate State Department file, the Clay Papers. A pencil note 'Decyphered' stands at the foot of MS p. 4 (frame 0114). Brice Dudout's parallel reading of all the cipher was published the same day as WAINUT's (Europe chiffrée, 27 Oct 2026); neither used the other.",
    "found": "after reading",
    "used": true
   },
@@ -242,6 +242,15 @@
    "kind": "reading",
    "what": "The claims review applied (maintainers' decisions): [the], des{+cri}b[i]ng and ind[u]strious marked as holes in everett1825_collated_reading.md. Recount (python we028.py count, and the reviewer's counter): 844 cipher words, 26 holes, 818 read, 0.969; MS pp. 1-6 570 of 587 (0.971), MS pp. 14-18 248 of 257 (0.965), MS p. 5 the lowest page at 0.954. The class depends on counting 17 words as read under the README rules for spellings and one-digit slips (13 spellings, 4 slips): as holes the whole would be 801 of 844 (0.949). The part split of 23 Nov 2026 (pp. 1-6 read from existing decipherment), decided before the code sheet was applied, withdrawn: outcome.parts removed, one method (read with known key) for all six parts; the clerk's decipherment stays the first decipherment.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout (issue #1134): a second transcription of the State Department's period decipherment (frames 0110-0111), made without Beling's file by his report; it differs from beling/period_decipherment.txt at six places (supposes/suppose, get/gal, country/county, 'seems to me be'/'seems to [struck u] be', ouvil/Ouvril, 'venture to risk'/'venture risk'), the Beling column checked against the file on 2 Dec 2026. He reports David A. Langbart's (NARA) confirmation of the location and six parts. Recorded 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau (decision by Daniel Bourdeau, 2 Dec 2026): no change to the reading (818 of 844), class or method; his file not yet in the repository.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -321,6 +330,14 @@
     "role": "key or decipherment used",
     "date": "2026-10-31",
     "note": "his transcription of the State Department code sheet (NARA M97 roll 13, in targets/morris1813/beling/key), the key of the reading of record"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "second transcription of the State Department's period decipherment (six differences from Beling's) and David A. Langbart's NARA confirmation of its location",
+    "date": "2026-12-01",
+    "source": "issue #1134",
+    "covers": "the period decipherment"
    }
   ],
   "gaps": [
