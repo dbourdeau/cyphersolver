@@ -20,6 +20,8 @@ Credits
 - Malcolm McBratney (Brisbane), working with Claude (Anthropic): Spa key match in ZbPop 454, transcription, decode,
   controls, blind judging.
 - The key: contemporary (King's cabinet, 12 Aug 1774), AGAD.
+- Brice Dudout: independent identification of the Spa key for these letters on 1 Dec 2026 (not posted; he stopped his
+  parallel reading when PR #1227 appeared), and a cross-check of our key and transcription on 4 Dec 2026 (PR #1227 comment).
 
 Addressee: Psarski at Spa. Clear opening of s586R: "Odebrałem drugi List WMPana pod datą w Spa 12 Octobr."; the key's title.
 Letters: No 1 Warsaw 8 Oct 1774 (s584), No 2 Warsaw 5 Nov 1774 (s586-587), No 3 23 Nov 1774 (s588, clear), s589, s582 (date
@@ -99,3 +101,14 @@ key/ (v1-v4 TSV with evidence, rules, freezes, P-row comparison, v4 changes, the
 r4, fit, crops_v2); scripts/; decode/ (heldout, post_judge, working, r4); prereg/ (R1 and R4); judge/ (r2_heldout, r4 in/out/scripts);
 READING (decode/heldout/READING_heldout.md, decode/working/READING_*.md, READING_R4_PL.md, READING_R4_EN.md); PRIOR_ART.md;
 ADJACENT_SEARCH.md; SURVEY.md; HELDOUT_DRAW.txt; timestamps/ (RFC 3161 and OpenTimestamps for every freeze and result).
+
+## Follow-up after PR #1227: Brice Dudout's cross-check (5 Dec 2026; after the judge and the PR)
+Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crops in
+transcription/r5/crops/. Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
+498, 504, 581, 646); not settled 1 (190: original og/oz, copy oi). 3 + 10 + 1 = 14. Found during the check: 17 al -> ał, 474 czynem ->
+czytam, 475 dać -> daie. Key v5 (md5 2d3489944916dc5884c7e0ac094338ca) and s584 transcription v2 (L06, L10: 580? -> 500, as he read)
+frozen 22:32:27Z (3 Dec UTC clock), stamped before decoding.
+s584 L13: 1019 is clearly written 1019 (Moskwa as written); his "francuskiego" would need 1009. Not changed.
+SECONDARY decode only (post-judge, post-PR, exposed to his reading; not re-judged): decode/r5/. Of the v5 changes only 660 occurs on the
+R4 pages; with tx v2 three s584 lines change: L06 "wie dzie c" (wiedzieć), L10 "Praw dzi wy m" (prawdziwym), L13 "do posła". s587R,
+s582L and s582R decode identically. The R4 figures of record above are unchanged.
