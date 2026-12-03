@@ -22,10 +22,10 @@
 
   // ---------------------------------------------------------------- the letters and their routes
   const letters=atlas.letters.map((l,i)=>({...l,i,pg:page[l.slug]})).filter(l=>atlas.places[l.from]&&atlas.places[l.to]).sort((x,y)=>x.year-y.year);
-  const byRoute=new Map(); const label=l=>l.pg?l.pg.label:l.label;
+  const byRoute=new Map(); const label=l=>l.illus||!l.pg?l.label:l.pg.label, rt=l=>l.ring?l.from+' · inferred setting':l.from+' → '+l.to;
   for(const l of letters){
-    l.who=l.who||(l.pg&&l.pg.people)||[]; l.fam=FAM[l.pg&&l.pg.m]||'na'; l.route=l.from+' → '+l.to; l.key=l.slug+'~'+l.doc;
-    if(!byRoute.has(l.route)) byRoute.set(l.route,{id:l.route,from:l.from,to:l.to,all:[],v:[],pc:-1,pf:''});
+    l.who=l.who||(l.pg&&l.pg.people)||[]; l.fam=FAM[l.pg&&l.pg.m]||'na'; l.route=l.ring?l.from+' · inferred setting':l.from+' → '+l.to; l.key=l.slug+'~'+l.doc;
+    if(!byRoute.has(l.route)) byRoute.set(l.route,{id:l.route,from:l.from,to:l.to,loop:l.from===l.to,all:[],v:[],pc:-1,pf:''});
     byRoute.get(l.route).all.push(l);
   }
   const routes=[...byRoute.values()].sort((a,b)=>b.all.length-a.all.length);
@@ -66,11 +66,11 @@
   const fEls=gFlow.selectAll('path').data(routes).join('path').attr('class','flow').attr('vector-effect','non-scaling-stroke').each(function(r){ r.fl=this; });
   const hEls=gHits.selectAll('path').data(routes).join('path').attr('class','rt hit').attr('vector-effect','non-scaling-stroke').each(function(r){ r.hit=this; });
   const curve=r=>{ const [x0,y0]=r.a,[x1,y1]=r.b, dx=x1-x0, dy=y1-y0, d=Math.hypot(dx,dy)||1;
-    if(d<3) return `M${x0},${y0}m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0`;
+    if(d<3){ const q=r.loop?11:4; return `M${x0},${y0}m${-q},0a${q},${q} 0 1,0 ${2*q},0a${q},${q} 0 1,0 ${-2*q},0`; }
     const k=Math.min(.3,34/d+.1), mx=(x0+x1)/2-dy*k, my=(y0+y1)/2+dx*k; return `M${x0},${y0}Q${mx},${my} ${x1},${y1}`; };
 
   // cities: drawn from the first letter on, labelled by what they carry now
-  const cnt=new Map(); letters.forEach(l=>{ for(const n of [l.from,l.to]) { if(!cnt.has(n)) cnt.set(n,{n,first:l.year,c:0,v:0}); cnt.get(n).c++; } });
+  const cnt=new Map(); letters.forEach(l=>{ for(const n of new Set([l.from,l.to])) { if(!cnt.has(n)) cnt.set(n,{n,first:l.year,c:0,v:0}); cnt.get(n).c++; } });
   const cities=[...cnt.values()].sort((a,b)=>a.c-b.c);   // the busiest last, so their labels stay on top
   const radius=v=>2+Math.min(phone.matches?7:10,Math.sqrt(v)*(phone.matches?.65:.85));
   const cg=gCities.selectAll('g').data(cities).join('g').attr('class','city').each(function(d){ d.el=this; });
@@ -137,11 +137,11 @@
     else { S.hide.has(f)?S.hide.delete(f):S.hide.add(f); b.setAttribute('aria-pressed',!S.hide.has(f)); }
     leaveCover(); changed(); });
 
-  const YMIN=1395,YMAX=1945, hist=d3.select('#ahist').attr('viewBox',`0 0 ${YMAX-YMIN} 38`);
-  const bins=d3.range(1390,1950,10).map(y=>({y,n:letters.filter(l=>l.year>=y&&l.year<y+10).length}));
+  const YMIN=1345,YMAX=1945, hist=d3.select('#ahist').attr('viewBox',`0 0 ${YMAX-YMIN} 38`);
+  const bins=d3.range(1340,1950,10).map(y=>({y,n:letters.filter(l=>l.year>=y&&l.year<y+10).length}));
   const hy=d3.scaleSqrt().domain([0,d3.max(bins,b=>b.n)]).range([0,36]);
   const bars=hist.selectAll('rect').data(bins).join('rect').attr('x',b=>Math.max(0,b.y-YMIN)+.5).attr('width',9).attr('y',b=>38-hy(b.n)).attr('height',b=>hy(b.n));
-  $('aticks').innerHTML=[1400,1500,1600,1700,1800,1900].map(y=>`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`).join('');
+  $('aticks').innerHTML=[1350,1400,1500,1600,1700,1800,1900].map(y=>`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`).join('');
 
   // ---------------------------------------------------------------- drawing
   const tip=$('atip'), slider=$('aslider'), yearEl=$('ayear'), countEl=$('acount'), feed=$('afeed'), worldBtn=$('aworld');
@@ -152,18 +152,18 @@
     for(const l of letters){
       const c0=cnt.get(l.from), c1=cnt.get(l.to);
       if(l.year<lo&&matches(l)&&!S.hide.has(l.fam)){ c0.was=c1.was=true; }
-      if(l.year>=lo&&l.year<hi&&!S.hide.has(l.fam)&&matches(l)){ l.r.v.push(l); c0.v++; c1.v++; n++; }
+      if(l.year>=lo&&l.year<hi&&!S.hide.has(l.fam)&&matches(l)){ l.r.v.push(l); c0.v++; if(c1!==c0) c1.v++; n++; }
     }
     const live=routes.filter(r=>r.v.length).sort((a,b)=>b.v.length-a.v.length), flow=new Set(still?[]:live.slice(0,28));
     const open1=stack.at(-1), hot=open1&&open1.k==='letter'?open1.l.r:null;
     if(hot&&!still) flow.add(hot);
     for(const r of routes){
       const c=r.v.length;
-      if(c!==r.pc){ const w=c?Math.min(9,1+Math.sqrt(c)*.85):0;
+      if(c!==r.pc){ const w=c?(r.loop?Math.min(2.4,1+Math.sqrt(c)*.12):Math.min(9,1+Math.sqrt(c)*.85)):0;
         r.el.style.strokeWidth=w; r.fl.style.strokeWidth=Math.max(2.2,w*.7); r.hit.style.display=c?'':'none'; r.el.classList.toggle('off',!c); r.pc=c; }
       if(c){ const tally={}; for(const l of r.v) tally[l.fam]=(tally[l.fam]||0)+1;
         const f=Object.keys(tally).sort((a,b)=>tally[b]-tally[a])[0];
-        if(f!==r.pf){ r.el.setAttribute('class',`rt ${f}${r.top?' top':''}${c?'':' off'}`); r.fl.setAttribute('class','flow '+f); r.pf=f; } }
+        if(f!==r.pf){ r.el.setAttribute('class',`rt ${f}${r.top?' top':''}${r.loop?' loop':''}${c?'':' off'}`); r.fl.setAttribute('class','flow '+f); r.pf=f; } }
       r.fl.style.display=c&&flow.has(r)?'':'none';
       r.el.classList.toggle('hot',r===hot);
     }
@@ -244,7 +244,7 @@
   const paras=t=>t.split(/\n\s*\n/).map(x=>`<p>${esc(x).replace(/\n/g,' ')}</p>`).join('');
   const parties=l=>{ const ps=[...l.who].sort((a,b)=>(a.role!=='sender')-(b.role!=='sender')); return ps.map(p=>`<span class="pty">${face(p)}<small>${({sender:'from',recipient:'to'})[p.role]||'with'}</small> ${esc(p.name)}</span>`).join(''); };
   const dot=l=>`<i class="fd" style="background:var(--${FAMS[l.fam][1]})" aria-hidden="true"></i>`;
-  const row=l=>`<button type="button" class="a-l" data-l="${l.i}"><span class="d">${dot(l)}${esc(l.date||Math.floor(l.year))}</span><b>${esc(label(l))}</b><span class="m">${esc(l.from)} → ${esc(l.to)}</span></button>`;
+  const row=l=>`<button type="button" class="a-l" data-l="${l.i}"><span class="d">${dot(l)}${esc(l.date||Math.floor(l.year))}</span><b>${esc(label(l))}</b><span class="m">${esc(rt(l))}</span></button>`;
   const byIdx=new Map(letters.map(l=>[l.i,l]));
 
   // ---------------------------------------------------------------- the panel's sheet
@@ -298,14 +298,15 @@
   function letterView(v){
     const l=v.l, ctx=v.ctx||[], i=ctx.indexOf(l), prev=ctx[i-1], next=ctx[i+1];
     const nav=ctx.length>1?`<nav class="a-pn" aria-label="Other letters here"><button type="button" ${prev?`data-l="${prev.i}" data-keep="1"`:'disabled'}>‹ Earlier</button><span>${i+1} of ${ctx.length}</span><button type="button" ${next?`data-l="${next.i}" data-keep="1"`:'disabled'}>Later ›</button></nav>`:'';
-    return `<article class="a-letter"><p class="a-kick">${dot(l)}${esc(l.pg?l.pg.stt:FAMS[l.fam][0])}</p>
+    return `<article class="a-letter"><p class="a-kick">${dot(l)}${esc(l.ring?'inferred setting':l.illus?'illustrative placing':l.pg?l.pg.stt:FAMS[l.fam][0])}</p>
       <h3 tabindex="-1">${esc(label(l))}</h3>
-      <p class="a-sub">${esc(l.date||Math.floor(l.year))} · ${esc(l.from)} → ${esc(l.to)}</p>
+      <p class="a-sub">${esc(l.date||Math.floor(l.year))} · ${esc(rt(l))}</p>
       <div class="a-pty">${parties(l)}</div>
       <div id="atext" class="a-text"><p class="a-hint">Opening the letter…</p></div>
       <p class="a-go"><a href="${esc(l.slug)}.html">Full write-up &rarr;</a> <button type="button" class="linky" data-act="copy">Copy link</button></p></article>${nav}`;
   }
   async function fillLetter(v){
+    if(v.l.illus){ const b=$('atext'); if(b) b.innerHTML=`<p class="a-sum">${esc(v.l.note)}</p><p class="a-hint">${v.l.ring?'An illustration, not a record: the ring marks where the book seems to be set, not a journey. ':'An illustration, not a record: the letter is placed where the words of the book itself point, and a place is marked as inferred where it is. '}The book gives no dates, so these letters sit at about 1350 on the timeline. The write-up has the reading.</p>`; return; }
     const rec=await load(v.l.slug); if(stack.at(-1)!==v) return;
     const box=$('atext'); if(!box) return;
     const e=entryOf(rec,v.l); let h='';
@@ -326,7 +327,7 @@
     const s=v.s, i=chapterIdx(s), prev=stories[i-1], next=stories[i+1];
     const ls=(s.letters||[]).map(x=>letterOf(x.slug+'~'+x.doc)).filter(Boolean);
     return `<div class="a-story"><p class="a-kick">Chapter ${i+1} of ${stories.length} · ${span(s.y0,s.y1)}</p><h3 tabindex="-1">${esc(s.title)}</h3>${s.text.map(t=>`<p>${esc(t)}</p>`).join('')}
-      <h4>Open a letter</h4><div class="a-ls spot" id="aspot">${ls.map(l=>`<button type="button" class="a-l" data-l="${l.i}" data-ctx="story"><span class="d">${dot(l)}${esc(l.date||Math.floor(l.year))}</span><b>${esc(label(l))}</b><span class="m" data-sum="${esc(l.key)}">${esc(l.from)} → ${esc(l.to)}</span></button>`).join('')}</div>
+      <h4>Open a letter</h4><div class="a-ls spot" id="aspot">${ls.map(l=>`<button type="button" class="a-l" data-l="${l.i}" data-ctx="story"><span class="d">${dot(l)}${esc(l.date||Math.floor(l.year))}</span><b>${esc(label(l))}</b><span class="m" data-sum="${esc(l.key)}">${esc(rt(l))}</span></button>`).join('')}</div>
       <nav class="a-pn ch" aria-label="Chapters">${prev?`<button type="button" data-story="${esc(prev.id)}">‹ ${esc(prev.title)}</button>`:'<span></span>'}${next?`<button type="button" class="pri" data-story="${esc(next.id)}">${esc(next.title)} ›</button>`:'<button type="button" class="pri" data-act="close">Explore the whole map</button>'}</nav></div>`;
   }
   async function fillStory(v){
@@ -431,7 +432,7 @@
     const busy=letters.some(l=>l.year>prev&&l.year<prev+6&&matches(l));   // slow down where the letters are, hurry through empty years
     S.T=Math.min(prev+dt*(busy?13:60),YMAX); update();
     let newest=null; for(const l of letters){ if(l.year>S.T) break; if(l.year>prev&&!S.hide.has(l.fam)&&matches(l)){ newest=l; pulse(l); } }
-    if(newest) feed.innerHTML=`<b>${esc(newest.date||Math.floor(newest.year))}</b> · ${esc(newest.from)} → ${esc(newest.to)} · <button type="button" class="linky" data-l="${newest.i}">${esc(label(newest))}</button>`;
+    if(newest) feed.innerHTML=`<b>${esc(newest.date||Math.floor(newest.year))}</b> · ${esc(rt(newest))} · <button type="button" class="linky" data-l="${newest.i}">${esc(label(newest))}</button>`;
     if(S.T>=YMAX) return stopPlay(); raf=requestAnimationFrame(step); }
   btn.addEventListener('click',()=>{ if(raf) return stopPlay();
     if(S.T==null||S.T>=YMAX-1||S.range) S.T=YMIN;

@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.join(HERE, '..', '..'))
 from lang import lm
 
 MINC = 3
-NOT = {'f'}  # corpus abbreviations that are not words here
+NOT = {'f', 'u'}  # corpus abbreviations / single letters that are not words here
 OK = {  # word -> reason, for sense words missing from (or rare in) the corpus
  'esendo': 'essendo, writer drops double consonants (clear text: acaduto, satisfato)',
  'oferte': 'offerte, single consonant as above',
@@ -26,12 +26,12 @@ OK = {  # word -> reason, for sense words missing from (or rare in) the corpus
 
 PASSAGES = {
  'A1-A5a': (['A1', 'A2', 'A3', 'A4', 'A5a'],
-   "l fa instantia ?e de uen{i}re al serui cio loro ? le mie malissimo satisfato di lui ha mandato a dirlo "
+   "l fa instantia ?p de uen{i}re al serui cio loro ? le mie malissimo satisfato di lui ha mandato a dirlo "
    "al {s}ignore cesare {e} farli grande oferte"),
- 'A5b-A6': (['A5b', 'A6'], "esendo seguito la ?icon puorano atenderui"),
+ 'A5b-A6': (['A5b', 'A6'], "esendo seguito la ?ison puorano atenderui"),
  'B1': (['B1'], "il fre.goso"),
  'B2-B5': (['B2', 'B3', 'B4', 'B5'],
-   "tolse fare la cosa de ?en mai piu olse r{u}i{n}a le cose ben disposte in casa e hara il f da rouiare "
+   "tolse fare la cosa de ?en mai piu olse r{u}i{n}a le cose ben disposte in casa e hara il {u} da rouiare "
    "e ho una pratica di lei mi dispiacera"),
 }
 

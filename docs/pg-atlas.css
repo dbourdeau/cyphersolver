@@ -24,6 +24,7 @@ body.pg-atlas .atlas .rt.applied,body.pg-atlas .atlas .flow.applied{stroke:var(-
 body.pg-atlas .atlas .rt.prior,body.pg-atlas .atlas .flow.prior{stroke:var(--m-deciph)}
 body.pg-atlas .atlas .rt.none,body.pg-atlas .atlas .flow.none{stroke:var(--fam-no)}
 body.pg-atlas .atlas .rt.na,body.pg-atlas .atlas .flow.na{stroke:var(--muted)}
+body.pg-atlas .atlas .rt.loop{stroke-dasharray:3 3}
 body.pg-atlas .atlas .rt.hit{stroke-width:14;stroke:transparent;opacity:1;cursor:pointer;transition:none}
 body.pg-atlas .atlas .flow{fill:none;stroke-linecap:round;stroke-dasharray:0 26;animation:aflow 1.7s linear infinite;pointer-events:none;filter:brightness(1.45)}
 body.pg-atlas .atlas svg.cover .rt:not(.top):not(.hit){opacity:.13}

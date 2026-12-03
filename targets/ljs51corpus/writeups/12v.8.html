@@ -1,0 +1,90 @@
+<h3 id="context-12v8">Two verses &ldquo;each in a different pen&rdquo;</h3>
+<p>The compiler introduces the cipher on f. 12v, lines 4&ndash;7: &ldquo;And of what Shaykh Shihāb al-Dīn al-Mutarjim
+brought, saying that he wrote it for the most noble master al-ʿAlāʾī, may God extend his shade; he solved it and wrote
+nothing on it. They are two verses, each verse in a different pen, to make it harder, and he said: he will solve it.
+And the first:&rdquo; This cipher, lines 8&ndash;10, is that first verse. Line 11 says &ldquo;and the second&rdquo;, and
+the second verse follows on lines 11&ndash;13 as cipher <a href="ljs51-cipher-12v-11.html">12v.11</a>. A
+&ldquo;pen&rdquo; here is a set of signs: this verse uses angular and numeral-like shapes, combs and loops, while
+many of the signs of 12v.11 are Arabic letter shapes used for other letters. Because the solution was never written
+down, the volume gives no help with either verse.</p>
+<p>Together the two ciphers carry a two-verse epigram in the metre ṭawīl, attributed to ʿAbd al-Ṣamad ibn
+al-Muʿadhdhal of Basra (d. c. 240/854–5, the date from Arabic Wikipedia). The cipher of the second verse stops before the verse&rsquo;s last words, a
+repeat of the name in its first half, which are left in brackets below:</p>
+<blockquote lang="ar" dir="rtl" translate="no">تكلفني إذلال نفسي لعزها / وهان عليها أن أهان لتكرما<br>تقول سل المعروف يحيى بن أكثم / فقلت سليه [ربَّ يحيى بن أكثما]</blockquote>
+<blockquote><p>She charges me with humbling myself for her glory, and it weighs lightly on her that I be humbled so that
+she may be honoured.<br>She says: &ldquo;Ask Yaḥyā ibn Aktham for a favour.&rdquo; I said: &ldquo;Ask Him, the Lord
+[of Yaḥyā ibn Aktham].&rdquo;</p></blockquote>
+<p>Yaḥyā ibn Aktham (d. 857) was chief judge under the caliph al-Maʾmūn (English Wikipedia, not checked further); the point of the second verse is explained on
+<a href="ljs51-cipher-12v-11.html">the 12v.11 page</a>.</p>
+
+<h3 id="how-found">How the verse was found</h3>
+<p>With no written solution, the plaintext had to come from outside the volume. Three searches failed first:</p>
+<ul>
+<li>The verses on f. 13r, lines 5&ndash;7, on the same theme and for the same al-ʿAlāʾī, were once taken for the answer.
+Their word lengths (3,5,3,5,6,6,3,5,5) and their pattern of repeated letters fit neither 12v cipher; they are the
+plaintext of the cipher <a href="ljs51-cipher-46v-11-13r-1.html">46v.11 + 13r.1</a>.</li>
+<li>No run of words in the casebook&rsquo;s own Arabic (3,929 passages, 59,098 words) fits the cipher&rsquo;s word
+lengths within one letter per word.</li>
+<li>A search of a corpus of classical Arabic verse for the same word lengths and the same repeats found nothing,
+because the corpus file drops many initial alifs and hamzas: it has ذلال for إذلال and ن for أن.</li>
+</ul>
+<p>What worked was to ignore the word breaks. The signs of each cipher were slid along the corpus as one continuous
+stream of letters (788,143 verses, 30.1 million letters, and four Mamluk corpora), and at every position the program
+counted the broken constraints: one sign standing for two letters, or two signs for one letter. A test with a cipher
+whose plaintext is known, 46v.11 + 13r.1, planted in the stream, came out at 12 broken constraints against 46 for the
+next best position. The second verse, 12v.11, came out at 5 against 11 for the next position, all five in the name
+بن أكثم, where one sign at the gutter had been missed. This verse gave no clean hit, because of the dropped alifs; but
+the line before the 12v.11 verse in the corpus is this one, and written with its alifs its nine words have 6, 5, 4, 5,
+4, 5, 2, 4 and 6 letters, the lengths of the cipher&rsquo;s nine groups.</p>
+
+<h3 id="sign-by-sign">The verse sign by sign</h3>
+<p>The cipher has 41 signs, one for each letter of the verse as the encipherer spelled it, with plain alif for hamza
+(اذلال, ان, اهان), and a divider after every word. Signs are numbered line.position from the right: 9.3 is the third
+sign of line 9 of the page.</p>
+<table>
+<thead><tr><th>Word</th><th>Signs</th><th>Sign labels</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td lang="ar" dir="rtl">تكلفني</td><td>8.1&ndash;8.6</td><td>S1 S2 S3 S4 S5 S6</td><td>she charges me with</td></tr>
+<tr><td lang="ar" dir="rtl">اذلال</td><td>8.7&ndash;8.11</td><td>S7 S8 S3 S7 S3</td><td>the humbling of</td></tr>
+<tr><td lang="ar" dir="rtl">نفسي</td><td>8.12&ndash;8.15</td><td>S5 S4 S9 S6</td><td>myself</td></tr>
+<tr><td lang="ar" dir="rtl">لعزها</td><td>9.1&ndash;9.5</td><td>S3 S10 S11 S12 S7</td><td>for her glory</td></tr>
+<tr><td lang="ar" dir="rtl">وهان</td><td>9.6&ndash;9.9</td><td>S13 S12 S7 S5</td><td>and it weighs lightly</td></tr>
+<tr><td lang="ar" dir="rtl">عليها</td><td>9.10&ndash;9.14</td><td>S10 S3 S6 S12 S7</td><td>on her</td></tr>
+<tr><td lang="ar" dir="rtl">ان</td><td>10.1&ndash;10.2</td><td>S7 S5</td><td>that</td></tr>
+<tr><td lang="ar" dir="rtl">اهان</td><td>10.3&ndash;10.6</td><td>S7 S12 S15 S5</td><td>I be humbled</td></tr>
+<tr><td lang="ar" dir="rtl">لتكرما</td><td>10.7&ndash;10.12</td><td>S15 S1 S2 S16 S17 S7</td><td>so that she be honoured</td></tr>
+</tbody>
+</table>
+<p>The word dividers fall where the words end, except that the divider closing عليها stands at the start of line 10
+rather than at the end of line 9. Vocalised, the verse is <span lang="ar" dir="rtl">تُكَلِّفُني إذلالَ نفسي لِعِزِّها /
+وهانَ عليها أن أُهانَ لِتُكْرَما</span>, and it scans as regular ṭawīl (scanned here; the metre is not marked in the
+source):</p>
+<table>
+<thead><tr><th>Half</th><th>Syllables</th><th>Feet</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>tu-kal-li | fu-nī-ʾidh-lā | la-naf-sī | li-ʿiz-zi-hā</td><td>faʿūlu mafāʿīlun faʿūlun mafāʿilun</td></tr>
+<tr><td>2</td><td>wa-hā-na | ʿa-lay-hā-ʾan | ʾu-hā-na | li-tuk-ra-mā</td><td>faʿūlu mafāʿīlun faʿūlu mafāʿilun</td></tr>
+</tbody>
+</table>
+
+<h3 id="fit">How well the key fits, and what does not</h3>
+<p>The test of a key rebuilt from an outside text is whether each sign keeps one letter wherever it recurs. Here 35
+of the 41 signs belong to the ten signs that occur more than once, and every one of them keeps its letter except S15,
+a bowl with three dots above. S15 occurs twice, as the alif of اهان (10.5) and as the lām of لتكرما (10.7), two letters
+that already have their own signs (S7 and S3). That is either one slip of the encipherer&rsquo;s pen or a second
+value; the by-eye record notes that S15 may be S13 (و) with a third dot. The other six signs occur once each.</p>
+<p>The first by-eye inventory gave the cipher 17 signs, with alif written by three of them. The catalogue review that built the <a href="ljs51-signs/index.html#12v.8">master list of signs</a> found that S14, at
+10.3, is a thin form of S7, and merged the two. The key below therefore has 16 signs for 15 letters: alif has S7 and
+S15, lām has S3 and S15, and every other letter has one sign.</p>
+
+<h3 id="open-12v8">What is still open</h3>
+<ul>
+<li>The text and its attribution come from one online collection, aldiwan.net (by way of the Ashaar dataset), whose
+record links the Abu Dhabi diwan site (poem 53826); that site did not open on 1 Dec 2026. The verse has not been checked
+against a printed edition.</li>
+<li>The value of S15, and whether its second occurrence is a slip.</li>
+<li>The key rests on this one verse: the six signs that occur once are fixed by nothing else.</li>
+</ul>
+<p>No study of LJS 51 prints a reading of this cipher, and the manuscript has none: the verse itself was known, but
+no reading of the cipher was found in the studies of LJS 51 checked, and the match was made on 1 Dec 2026. The searches and checks are in
+<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/solve_12v/REPORT.md">solve_12v/REPORT.md</a>.</p>

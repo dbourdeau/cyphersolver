@@ -155,3 +155,15 @@ partial reading; no document of the target reads (class not read, method not sol
 - [x] retry: f. 168's doubtful figures re-scored with segscore.py over alternative null placements; not settled
 - [x] retry (22 Oct 2026): f. 168 re-read figure by figure on the IIIF image; bars and segmentation corrected, five more clauses read; corrupt groups tested against candidate words (texts/f168_reread_log.md)
 - [x] retry (23 Oct 2026): f. 209 passage 1 re-checked on the IIIF image; print search for the Mémoires de Nevers (1665); not settled
+
+## Blind shape plate, recount and a held-out test (Brice Dudout, 28-29 Nov 2026; files in `dudout/`)
+
+Six doubtful figures of the two letters were put on a blind shape plate (answered by Brice Dudout, 3/3 controls):
+f. 168 line 7 "51" is 57 (*a Gondi*), line 2 the figure after 82̄ is a barred 7 (still no word), 27̄ ("ou non") and "10"
+are as written; f. 209 "61" is 65 (*alat*, nothing supplied) and "11" is 15 (*volont[é]*). The corrected transcriptions
+(`dudout/ct_3986_f168_r3.txt`, `dudout/ct_3985_f209_r2.txt`) decode with `key46.txt` unchanged. Sure cipher words:
+f. 209 27 of 36 (75.0%, was 26), f. 168 90 of 109 (82.6%, was 89); neither reaches 95%, both build sentences with holes
+(`dudout/README.md`, `dudout/count_words_2911.tsv`). The files and classes above are not changed.
+Four letters from Pisany to Nevers in key no. 46 carry the office's interlinear decipherment (BnF fr. 3983 nos. 3-4 and 81,
+fr. 3646 nos. 17 and 30; listed by Tomokiyo): a source of the clerk's habits. A frozen held-out test of key no. 46 on
+fr. 3983 f. 13r (#1023) failed its criterion (S = 0.613, best control 0.276; `dudout/heldout_f13r/`).

@@ -1,6 +1,6 @@
 # Mountflorence → Madison, Paris, 18 March 1801 (catalogue 480)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 12 of 16 words, 75.0%; was read, counted over code groups)
+Status: read in part (16 Nov 2026, recounted over cipher words: 12 of 16 words, 75.0%; was read, counted over code groups). Since 1 Dec 2026 the folder also holds a second letter in the same code, Mountflorence to C. C. Pinckney, 13 Oct 1798 (found by Andrew Beling, issue #1038), counted on its own: 6 of 40 cipher words sure (0.15), read in part; the 1801 letter's class is unchanged.
 
 ## Result: key recovered from the ciphertext alone; all 39 code groups decoded (26 Oct 2026, one session)
 
@@ -100,7 +100,10 @@ The measure cannot be declared: the reading file sets the coded words inside cle
 
 ## Remaining gaps
 
-- 521 (Mississippi), 249 (but), 228 (at), 688 (the) - blocker: too-short; each occurs once in a 39-group message in a one-part code of some 600 numbers, only the alphabetical slot and the sense fix them, and no second message in this code has been found
+- 521 (Mississippi), 249 (but), 228 (at), 688 (the) - blocker: too-short; each occurs once in a 39-group message in a one-part code of some 600 numbers, only the alphabetical slot and the sense fix them. The second message in this code (13 Oct 1798, below) does not settle them: 521 and 688 do not occur in it, and 228 and 249 occur once each, next to a group that is not read (524) or only proposed (642, Paris)
+- 1798 letter: 501 (twice) and 524 - blocker: too-short; one-part code, no value fixed by spelling or slot (the Pinckney edition's McHenry for 501 fits only if the code files Mc as Mac)
+- 1798 letter: 66[?] in DANDRIGE, [?]64 in SEAMEN and 472 in MAKE - blocker: needs-physical-access; digits hidden in the binding gutter of the bound volume, filmed as a black bar; Pinckney's received copy (if it survives) or the volume opened at the gutter would settle them
+- 1798 letter: the 25 word values proposed from position and sense (448 Hague, 522 Mr, 667 secretary, 668 Secretary of State, 642 Paris ...) - blocker: too-short; each fits its alphabetical slot and the sense, which is how they were chosen, so the order is no evidence for them
 
 ## Escalation
 
@@ -111,4 +114,41 @@ The measure cannot be declared: the reading file sets the coded words inside cle
   State key is ruled out by his 1801 letter
 - [x] print: Madison Papers SS 1 and Founders: undecoded; nothing else found
 - [x] key-rebuild: whole key rebuilt from the four spelled names and the alphabetical order
-- [n/a] retry: nothing to retry the four weak word values against, since each occurs once and no second message in this code exists; all 39 groups have a value
+- [x] retry: the four weak word values were retried against the second message in this code (13 Oct 1798, Andrew Beling, issue #1038): 521 and 688 do not occur in it; 228 and 249 fit their new contexts but stand next to groups not read (524) or only proposed (642), so nothing is settled
+- [ ] lead, not tried: the part of a cipher Pinckney sent Pickering on 22 June 1799 (Massachusetts Historical Society; calendared in the Pinckney Statesmen edition), after Pinckney's letter of 18 June 1799 (PNKY-01-03-02-0001-0062) said the cipher of an enclosed Mountflorence letter was one he had made for his letters with Murray at Paris; probably a key, perhaps of this code
+
+## Second letter in this code: Mountflorence to C. C. Pinckney, 13 Oct 1798 (issue #1038; decision of 1 Dec 2026)
+
+Andrew Beling (ajbeling), with AI agents, found a second letter in this code (issue #1038, 28 Nov 2026): Mountflorence to
+C. C. Pinckney, [The Hague], 13 Oct 1798, NARA RG 59, Despatches from U.S. Ministers to the Netherlands vol. 3, microfilm
+M42 reel 4, frames 0282 (right-hand page) and 0283 (naId 188770022). `targets/murray1801/scan/vol3_codes.md` had listed
+these frames as "possibly different code". With `key.tsv` unchanged, MURRAY and ME spell with no new value; LOGAN needs
+one new letter, G = 438; MAKE needs K = 472, a group at the edge of the binding; DANDRIGE (so spelled) and SEAMEN each
+need a digit hidden in the binding. 62 code groups, 40 cipher words ("Secretary of State" counted as three). Two of his
+AI readers transcribed the frames separately (60 of 62 groups agreeing; the other two are the binding digits); Brice
+Dudout's agent re-transcribed them from full-resolution crops (29 Nov 2026: all 62 agree, same two holes).
+
+Brice Dudout's frozen test (29 Nov 2026; key at d51449e7, transcription, word list and script hashed before the run):
+L = 1.000 on 26 known letters in 6 spelled words, against a best of 0.538 for 200 shuffled keys (mean 0.089): pass, but
+weak: the run was not blind (the decode had been read), the wildcard matching is loose (DAND?I?E is "covered" by
+*dandyize*), and 26 letters are far below 300 characters. It supports the key's letter values on this letter; it does not
+validate the key. M42 reel 4 frames 0276-0300 and T1 roll 1 frames 49-84 checked by him: no other page in this code.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026.** Applied by Claude (AI agent) for him:
+- The letter is filed here as a **second document**, counted strictly with Brice Dudout's count: `transcription_1798.tsv`
+  (one row per cipher word, from the issue; not compared with the frames here), `decode_1798.py` and its output
+  `decryption_1798.txt`, `reading_1798.md`. **6 sure** (France, to, MURRAY, ME, M&c&c&c&c, M&c&c&c&cY), **31 probable**
+  (LOGAN, MAKE, DANDRIGE, SEAMEN; at and but beside groups not read or only proposed; 25 word values from position and sense), **3
+  unresolved** (501 twice, 524): **6 of 40, 0.15**, 92.5% by sense; read in part. Counted by hand from the decryption.
+- **438 = G (grade S, fixed by LOGAN, also in DANDRIGE) and 472 = K (grade U, uncertain: the group ends at the binding)**
+  go into `key_addendum_1798.tsv`. `key.tsv` is left as it was (Brice Dudout's test froze it). The 25 proposed word
+  values are not key values; they stay `[?word]` in the reading.
+- The 1801 letter's class, counts and page text about it are unchanged (12 of 16, 0.75; `outcome.fraction_read` stays
+  the 1801 figure). The four place-fixed groups of 1801 stay as they were (Remaining gaps).
+- Prior reading of the 1798 letter: the Pinckney Statesmen Digital Edition (ed. C. B. Schulz, Rotunda, 2016,
+  PNKY-01-02-02-0007-0175; subscription, not seen here) reads the spelled names (Murray, "make me his secretary",
+  Dandrige, King's secretary, Logan, Seamen) and gives McHenry for 501, per Andrew Beling; it guessed Gerry for 434 and
+  "with France" for 749-220, where the key gives France and "with America" is proposed. Recorded in `profile.json`.
+- `targets/murray1801/scan/vol3_codes.md`: the entry for frames 0282-0283 now says that they are in this code.
+- Credit: Andrew Beling (ajbeling), with AI agents: the find, the transcription, the decode and the reading of the 1798
+  letter; Brice Dudout (with Claude): the re-transcription, the frozen test and the strict count.

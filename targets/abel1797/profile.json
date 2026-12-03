@@ -102,7 +102,7 @@
     "by": "llm from images",
     "source": "Landesarchiv Baden-Wuerttemberg viewer, Public Domain Mark 1.0",
     "image_quality": "good",
-    "notes": "rows glimpsed during triage before the protocol (declared in AVENANT-C03.md)"
+    "notes": "rows glimpsed during triage before the protocol (declared in AVENANT-C03.md); codes checked against glosses of the time in Bue 700-701 on 17 Nov 2026 (glossed_codes.tsv)"
    }
   }
  ],
@@ -155,7 +155,7 @@
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28"
+  "last_date": "2026-11-17"
  },
  "solution": [
   {
@@ -217,6 +217,21 @@
    "kind": "verification",
    "what": "Full-texts pass: bu696 and bu702 had no outcome.texts entry. bu702: its ciphered words and glosses were in the folder (frozen/train_k3_b702_16_v2.tsv, held-out block of transcription.txt); decoded word by word with key.tsv by a decoder written for the purpose (decode_k3.py -> bu702_decryption.txt; 38 of 54 words agree with the gloss letter for letter with doubles collapsed), glosses set out in bu702_gloss.txt; listed as 'not prose' (a word list). bu696: neither tokens nor glosses are in the folder (only the hashes of the contributor's files); the Landesarchiv image request failed with a database-connection error; listed with transcription_missing and a note file bu696_held.md.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The contributor matched sw, ka, ld, 33, ps, vf and oi to glosses of the time in Bü 700–701. The Bild 157 cipher group needed for ld and 33 remains ambiguous. No new unglossed material or held-out result.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "reading",
+   "what": "Recounted the unglossed extracts with 18 of 24 cipher words secure. Nach, Geist and wollte remain probable pending a second check of the Bild 157 group and confirmation of the sense of vf in this clause.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -239,9 +254,9 @@
    "contemporary decipherment",
    "statistical test"
   ],
-  "fraction_read": 0.583,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: 24 words of the unglossed passages, strict count 14 sure (0.583); with 6 probable 20 (0.833); the glossed passages are read from their decipherments of the time.",
+  "fraction_read_source": "reading.md: the unglossed extracts contain 18 secure words of 24 (75%), five probable and one unresolved. The glossed extracts are covered by their period decipherments.",
   "provenance": "project",
   "credits": [
    {
@@ -259,20 +274,25 @@
   ],
   "gaps": [
    {
-    "item": "codes oi, ut, ps, vf (Bü 699 Bild 75) unresolved; glossed occurrences in Bü 700-701 not searched",
+    "item": "code ut (Bue 699 Bild 75) not found glossed in Bue 699-702; hb ('hier') and the ending of oi ('sicher-') probable only",
     "blocker": "not-attempted"
    },
    {
-    "item": "six probable words (sw x2, ka, ld, hb, 33 = s) not confirmed by a gloss",
+    "item": "Bue 701 Bild 1-34 only partly examined at reading size (C03); Bue 706 (Normann 1801, another table) and the 1798 second system not read",
     "blocker": "not-attempted"
    },
    {
-    "item": "Bü 701 Bild 35-173, Bü 706 and the 1798 second system not examined",
-    "blocker": "not-attempted"
+    "item": "no unglossed passage of 300 signs or more found in Bue 696-702: no second held-out test of K3 possible on unglossed text",
+    "blocker": "no-key-material"
    },
    {
     "item": "the chancery's original keys (A 11 Bü 66, L 6 Bü 1392, A 74 i Bü 24) not online",
     "blocker": "no-key-material"
+   },
+   {
+    "item": "Bü 701 Bild 157, 01 or σ, and the sense of vf in the Bild 75 clause",
+    "blocker": "illegible",
+    "detail": "The Bild 157 group affects ld = nach and the value 33 = s for Geist. The gloss for vf = wollte is in a main clause and the order of the words here leaves its sense uncertain."
    }
   ],
   "texts": [
@@ -285,13 +305,13 @@
     "translation": "reading.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.583,
-    "summary": "Fragments of a report from Paris: according to what the writer knows, one believes that the spirit of the Revolution is kept ... in ...; Talleyrand; after Barras's motion.",
+    "read_share": 0.75,
+    "summary": "Fragments of a report from Paris: according to what the writer knows from a sure [source?], one believes that from here one wanted the spirit of the Revolution kept up in Germany; Talleyrand; after Barras's motion.",
     "reading_review": {
      "grade": "B",
-     "by": "Brice Dudout (with Claude)",
-     "date": "2026-11-14",
-     "note": "14/24 words sure, 6 probable, 4 codes unresolved; passages glimpsed during triage before the protocol (declared)"
+     "by": "Codex (independent text review)",
+     "date": "2026-11-29",
+     "note": "Compared the short German extracts and the filed translation. The German connects the author’s source of knowledge to a report about the spirit of the Revolution in Germany, although a missing noun and the position of wollte leave the clause tentative. The words Nach, Geist and wollte remain probable pending the stated image and context checks."
     }
    },
    {
@@ -319,7 +339,7 @@
     "note": "bu696_held.md is not a text of the passages: it lists what the folder records about them (the frozen file names and hashes, the two failed tests of the 1797 keys, the Georgi/albert remark on Bild 50). Neither the cipher tokens nor the glosses of Bue 696 are in the folder."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": "key_K4.tsv",
   "notes": "No image is reproduced (Public Domain Mark 1.0 would allow it; kept out of the repository). Content existing for all glossed passages."
  }
 }

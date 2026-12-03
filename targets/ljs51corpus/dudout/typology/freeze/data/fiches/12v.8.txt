@@ -1,0 +1,20 @@
+# UNITÉ 12v.8
+
+## Record chains_all.json : 12v.8
+- style: "first pen: angular/lam-alif-like 'ᴧ' and 'ᴊ' shapes, 'ص'-like combs, boxes, small circles; dotted-alif dividers; black ink, no red. Differs from the second pen (12v l.11-13: Arabic-letter-like و ح ط ع ب ك م) and from the third (13r l.1-4: triangles, T and ladder shapes)"
+- red_gloss: false
+- technique_note: "12v l.4-7: 'ومما احضره الشيخ شهاب الدين المترجم وذكر انه كتبه للمقر الاشرف المخدومي العلائي بسط الله ظلاله فحله ولم يكتب عليه وهما بيتان كل بيت بقلم غير الاخر تصعيبا وقال يحله والاول' (and what Shaykh Shihab al-Din the cipherer brought, saying he wrote it for the noble master al-Ala'i; he solved it and wrote nothing on it; they are two verses, each in a different pen to make it harder, and he said he solves it ... the first ...). 13r l.5-10 (after the cipher rows): a note on a verse: 'الاصل تقنعني وليس يلحن فلا توهمه منهم فان حذف النون جائز على التقدير' (the original is 'تقنعيني' and it is not a mistake; do not suspect them, dropping the nun is permissible by implication)"
+- notes: "No plaintext on 12v itself; the two lines at the top of 13r after a third (different) cipher block are the only candidates."
+- fit_check: "fits, if the candidate is right: 40 signs vs 40 letters for 13r l.7-8 (equal); against the 36 letters of 13r l.5-6 it would be +4. Dividers+1 = 13 groups vs 10 words (+3). Which 13r line answers which 12v block (and in which order) is not settled; the compiler gives no 'فحللته وهو' line. Not forced."
+- answered: "no"
+- plaintext.text: ""
+
+## Ligne keys_eye/REPORT.md
+| 12v.8 | 41 | - | - | 17 | 7 | - | n/a | no plaintext: inventory only; 9 dividers, 9 groups (6,5,4,5,4,5,2,4,6) |
+
+## keys_eye/12v.8.json (extraits)
+- label: "by-eye sign inventory, no plaintext; not independently confirmed"
+- signs: 41
+- letters: null
+- verdict: "no plaintext: inventory only (the 13r l.5-8 candidates were withdrawn)"
+- notes: "First pen (12v, after 'والاول' at the end of l.7). Rows = segmenter lines 8-10 of image 0084_0029 (record line numbers). By eye 15+14+12 = 41 signs (record 14,14,12 = 40) and 9 dividers (record 12): three-dot dividers stand after sign 6 and 11 and at the left end of row 8, twice in row 9, and at the start, twice inside, and at the end of row 10. 9 groups of 6,5,4,5,4,5,2,4,6 signs (record expected 13 groups). A brown stain at the middle of row 9 (between S11 and S12) is not a sign; a golden spot on the last S7 of row 9 is a paper flaw. Look-alike pairs checked at 3x: S2 (foot left) vs S10 (foot right) differ consistently; S9 (teeth at the base) differs from both; S13 (2 dots) vs S15 (3 dots) kept apart. 17 shapes for 41 signs; dividers present but no plaintext, so the sign values are not known."

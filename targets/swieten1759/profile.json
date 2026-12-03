@@ -264,7 +264,8 @@
    "kind": "verification",
    "what": "Decrypt audit, marking: 11 places bracketed in the R956 section of READING.md; 2 dropped letters (plaintes, duc de) left unmarked and listed in NOTES; R957 headers and the page sentence now name the three words where the figures differ from the decipherment (supposition, les, beaucoups). No letter changed. v2_score hole rate READING.md 0.076 -> 0.096, R957_reading.md 0.012 unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): key.json applied to cipher/R956.txt, run n against the n-th passage in guillemets of READING.md's R956 section (clear text left out), dec.py's rule, one value per group. R957 not replayed: its reading is the contemporary decipherer's text, left unmarked (16 Nov choice); its header names the three words where it differs from the figures. 111 of 127 words (87.4%), 327 of 343 groups. Seven unmarked differences found and bracketed in READING.md, no letter changed: Gu[eldre], arm[ée], [de], Camil[le], plain[t]es, of[f]icier widened to o[ff]icier, plus an alignment tie at the unread group before q[u]'on (settled by giving a named hole the length of its key output). Now 14 words differ with a mark, 2 unread name groups; replay: reproduces. v2_score hole rate READING.md 0.096 -> 0.104 (explicit-hole score 1.0 unchanged). One sentence on the marks added to docs/swieten1759.html.", "result": "worked"}
  ],
  "outcome": {
   "validation": {

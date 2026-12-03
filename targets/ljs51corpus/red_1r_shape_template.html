@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which sign is it? · 1r.2 (f. 1r)</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --green:#2e7d32; --amber:#b7791f; --blue:#1f5fa8; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.4 system-ui,sans-serif; display:flex; flex-direction:column; }
+.top { display:flex; align-items:center; gap:12px; padding:8px 16px; background:#efeadf; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.top h1 { font:normal 1.25rem Georgia,serif; margin:0; }
+.tabs button { font:inherit; padding:5px 12px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+.tabs button:first-child { border-radius:6px 0 0 6px; } .tabs button:last-child { border-radius:0 6px 6px 0; }
+.tabs button.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+.top .prog { flex:1; min-width:160px; height:10px; background:#e2dccf; border-radius:5px; overflow:hidden; }
+.top .prog i { display:block; height:100%; background:var(--green); width:0; }
+.top .btn { font:inherit; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.top .btn.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+.hint { color:var(--muted); font-size:.8rem; }
+#chips { display:flex; flex-wrap:wrap; gap:3px; padding:6px 16px; border-bottom:1px solid var(--line); }
+#chips b { font:600 .75rem system-ui; min-width:40px; padding:3px 4px; text-align:center; border-radius:4px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+#chips b.same { background:#e8f5e9; border-color:#9ccc9f; } #chips b.none { background:#fde8e6; border-color:#e9a39b; } #chips b.cant { background:#fff4dc; border-color:#e5c07b; }
+#chips b.cur { outline:3px solid var(--acc); }
+/* one sign at a time */
+#one { flex:1; display:grid; grid-template-columns:minmax(380px,40%) 1fr; min-height:0; }
+.left { padding:12px 16px; overflow:auto; border-right:1px solid var(--line); }
+.left h2 { font:normal 1.5rem Georgia,serif; margin:0 0 6px; }
+.left .ctx { max-width:100%; border:1px solid var(--line); border-radius:6px; display:block; margin-bottom:8px; }
+.big { display:flex; gap:8px; flex-wrap:wrap; }
+.big figure { margin:0; } .big img { height:190px; border:1px solid var(--line); border-radius:6px; background:#fff; display:block; }
+.big figcaption { font-size:.75rem; color:var(--muted); }
+.right { padding:12px 16px; overflow:auto; }
+.right .q { margin:0 0 8px; }
+.cands { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+.cand { border:1px solid var(--line); border-radius:10px; background:#fff; padding:6px; cursor:pointer; text-align:center; position:relative; }
+.cand:hover { outline:2px solid var(--blue); }
+.cand.on { outline:3px solid var(--green); background:#e8f5e9; }
+.cand .pics { display:flex; gap:4px; justify-content:center; }
+.cand .pics img { width:88px; height:88px; border:1px solid #eee; border-radius:4px; }
+.cand .L { font:2.4rem/1.1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+.cand .meta { font-size:.75rem; color:var(--muted); }
+.cand kbd { position:absolute; top:4px; left:6px; font:.75rem ui-monospace,monospace; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 5px; background:#f7f5ef; }
+.alt { display:flex; gap:8px; margin:12px 0; }
+.alt button { flex:1; font:inherit; padding:9px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.alt .no { background:#fde8e6; } .alt .cant { background:#fff4dc; }
+.alt button.on { outline:3px solid var(--acc); }
+.nav { display:flex; gap:8px; } .nav button { flex:1; font:inherit; padding:8px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+/* groups */
+#grp { flex:1; overflow:auto; padding:10px 16px 60px; display:none; }
+.g { border:1px solid var(--line); border-radius:8px; background:#fff; padding:8px; margin-bottom:10px; }
+.g h3 { margin:0 0 6px; font:normal 1.05rem Georgia,serif; }
+.g .row { display:flex; flex-wrap:wrap; gap:6px; }
+.m { width:112px; border:1px solid var(--line); border-radius:8px; padding:4px; text-align:center; cursor:pointer; position:relative; background:#fff; }
+.m img { width:100px; height:100px; display:block; margin:0 auto; }
+.m .cap { font-size:.7rem; color:var(--muted); }
+.m .L { font:1.3rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); min-height:1.3rem; }
+.m.sus { border-color:var(--amber); box-shadow:inset 0 0 0 2px #f1d08a; }
+.m.sus::before { content:"odd one?"; position:absolute; top:2px; left:4px; font-size:.6rem; color:var(--amber); font-weight:700; }
+.m.flag { border:2px solid var(--red); background:#fde8e6; }
+.m.flag::after { content:"✕ not this sign"; position:absolute; bottom:-1px; left:0; right:0; font-size:.6rem; color:var(--red); font-weight:700; background:#fde8e6; }
+#help { display:none; position:fixed; inset:0; background:#0007; z-index:20; align-items:center; justify-content:center; }
+#help.on { display:flex; } #help div { background:#fff; border-radius:10px; padding:16px 20px; max-width:660px; }
+</style></head>
+<body>
+<div class="top"><h1>Which sign is it? · 1r.2</h1>
+<span class="tabs"><button id="t1" class="on">Unread signs</button><button id="t2">Groups and odd ones out</button></span>
+<div class="prog"><i id="bar"></i></div><span id="count" class="hint"></span>
+<label class="hint">show <select id="view"><option value="t">your tracing</option><option value="s">the ink</option></select></label>
+<button class="btn" id="helpb">How</button><button class="btn primary" id="dl">Download</button></div>
+<div id="chips"></div>
+<div id="one">
+<div class="left"><h2 id="title"></h2><img class="ctx" id="ctx" alt="">
+<div class="big"><figure><img id="bt" alt=""><figcaption>your tracing</figcaption></figure><figure><img id="bs" alt=""><figcaption>the ink</figcaption></figure><figure><img id="bd" alt=""><figcaption>colours separated (red ink pink)</figcaption></figure></div></div>
+<div class="right"><p class="q"><b>This sign has no red letter you could read.</b> Below are the signs with a read red letter that look most like it, closest first. <b>If one of them is the same sign</b> (same strokes, same loops and hooks, not just similar), click it: the unread sign takes its letter.</p>
+<div class="cands" id="cands"></div>
+<div class="alt"><button class="no" id="bno">None of these is the same sign <kbd>N</kbd></button><button class="cant" id="bcant">Can't tell <kbd>?</kbd></button></div>
+<div class="nav"><button id="prev">← back</button><button id="next">next →</button></div>
+<p class="hint">Keys: <b>1–6</b> same sign as that one · <b>N</b> none · <b>?</b> can't tell · <b>←/→</b> move.</p></div>
+</div>
+<div id="grp"><p class="hint">Each group is the signs I put together by your tracings, the worst fit first; amber = probably the odd one out. Click a sign that is <b>not</b> the same sign as the rest to flag it (click again to unflag).</p><div id="glist"></div></div>
+<div id="help"><div><h3 style="margin-top:0">What this does</h3>
+<p>Within one cipher the same sign always stands for the same letter. So an unread sign that is the <b>same sign</b> as one whose red letter we read takes that letter.</p>
+<p><b>Unread signs</b> (one at a time): for each sign without a read red letter you see the read signs that look most like it. Click the one that is the same sign, or press N if none is.</p>
+<p><b>Groups and odd ones out</b>: the groups by shape; flag any sign that does not belong in its group.</p>
+<p>Be strict: two signs that differ by a loop, a hook or a dot are different signs, and may be different letters (2.12 and 3.9 look alike but their red letters are و and ر). Saved as you go; Download and send the file to Claude.</p>
+<button onclick="document.getElementById('help').classList.remove('on')">OK</button></div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-1r2-shapes-' + DATA.stamp;
+let st = JSON.parse(localStorage.getItem(KEY) || '{"same":{},"flag":{}}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const $ = id => document.getElementById(id);
+const U = DATA.unread; let i = 0;
+const pic = id => $('view').value === 't' ? `../group/img/${id}_t.png` : `../group/img/${id}_s.png`;
+const cls = a => !a ? '' : a === 'none' ? 'none' : a === 'cant' ? 'cant' : 'same';
+function prog() {
+  const n = U.filter(u => st.same[u.id]).length;
+  $('bar').style.width = (100 * n / U.length) + '%';
+  $('count').textContent = `${n} of ${U.length} unread signs answered · ${Object.keys(st.flag).length} flagged in groups`;
+}
+function chips() { $('chips').innerHTML = U.map((u, k) => `<b class="${cls(st.same[u.id])}${k === i ? ' cur' : ''}" data-k="${k}">${u.id}</b>`).join(''); prog(); }
+function show() {
+  const u = U[i], a = st.same[u.id];
+  $('title').textContent = `Sign ${u.id}` + (u.traced ? '' : ' (not traced)');
+  $('ctx').src = `../gloss/img/${u.id}_ctx.png`; $('bt').src = `../group/img/${u.id}_${u.traced ? 't' : 's'}.png`; $('bs').src = `../group/img/${u.id}_s.png`; $('bd').src = `../gloss/img/${u.id}_dc.png`;
+  $('cands').innerHTML = u.near.map((c, k) => `<div class="cand${a === c.id ? ' on' : ''}" data-c="${c.id}"><kbd>${k + 1}</kbd><div class="L" lang="ar">${c.letter}</div>` +
+    `<div class="pics"><img src="${pic(c.id)}" alt="" onerror="this.onerror=null;this.src=this.src.replace('_t.png','_s.png')"><img src="../group/img/${c.id}_s.png" alt=""></div><div class="meta">sign ${c.id} · distance ${c.d}</div></div>`).join('');
+  $('bno').classList.toggle('on', a === 'none'); $('bcant').classList.toggle('on', a === 'cant');
+  chips();
+}
+function answer(v) { st.same[U[i].id] = v; save(); show(); setTimeout(() => { if (i < U.length - 1) { i++; show(); } }, 200); }
+$('cands').onclick = e => { const c = e.target.closest('.cand'); if (c) answer(c.dataset.c); };
+$('bno').onclick = () => answer('none'); $('bcant').onclick = () => answer('cant');
+$('prev').onclick = () => { if (i > 0) { i--; show(); } }; $('next').onclick = () => { if (i < U.length - 1) { i++; show(); } };
+$('chips').onclick = e => { const b = e.target.closest('b[data-k]'); if (b) { i = +b.dataset.k; show(); } };
+function groups() {
+  $('glist').innerHTML = DATA.groups.map(g => `<div class="g"><h3>Group ${g.n}: ${g.name} <span class="hint">${g.items.length} signs</span></h3><div class="row">` +
+    g.items.map(it => `<div class="m${it.out ? ' sus' : ''}${st.flag[it.id] ? ' flag' : ''}" data-id="${it.id}"><img src="${it.traced ? pic(it.id) : `../group/img/${it.id}_s.png`}" alt=""><div class="L" lang="ar">${it.letter || ''}</div><div class="cap">${it.id} · fit ${it.fit}</div></div>`).join('') + `</div></div>`).join('');
+  prog();
+}
+$('glist').onclick = e => { const m = e.target.closest('.m'); if (!m) return; const id = m.dataset.id; if (st.flag[id]) delete st.flag[id]; else st.flag[id] = 1; save(); groups(); };
+function tab(n) { $('t1').classList.toggle('on', n === 1); $('t2').classList.toggle('on', n === 2); $('one').style.display = n === 1 ? 'grid' : 'none'; $('chips').style.display = n === 1 ? 'flex' : 'none'; $('grp').style.display = n === 2 ? 'block' : 'none'; if (n === 2) groups(); else show(); }
+$('t1').onclick = () => tab(1); $('t2').onclick = () => tab(2);
+$('view').onchange = () => { show(); if ($('grp').style.display === 'block') groups(); };
+$('helpb').onclick = () => $('help').classList.add('on');
+addEventListener('keydown', e => {
+  if ($('one').style.display === 'none') return;
+  const u = U[i];
+  if (/^[1-9]$/.test(e.key) && u.near[+e.key - 1]) answer(u.near[+e.key - 1].id);
+  else if (e.key === 'n' || e.key === 'N') answer('none');
+  else if (e.key === '?' || e.key === '/') answer('cant');
+  else if (e.key === 'ArrowRight') $('next').click(); else if (e.key === 'ArrowLeft') $('prev').click();
+});
+$('dl').onclick = () => {
+  const out = { what: '1r.2 (f. 1r): unread signs matched to read signs by shape, and group outliers, by the reader', build: DATA.stamp, saved: new Date().toISOString(),
+    same: U.map(u => { const a = st.same[u.id]; const c = u.near.find(c => c.id === a); return { id: u.id, answer: a || null, same_as: c ? c.id : null, letter: c ? c.letter : null }; }),
+    flagged: Object.keys(st.flag) };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const x = document.createElement('a'); x.href = URL.createObjectURL(b); x.download = 'ljs51-1r2-shapes.json'; x.click(); setTimeout(() => URL.revokeObjectURL(x.href), 2000);
+};
+if (!Object.keys(st.same).length && !Object.keys(st.flag).length) $('help').classList.add('on');
+tab(1);
+</script>
+</body></html>

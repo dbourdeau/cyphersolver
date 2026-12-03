@@ -47,10 +47,17 @@ TARGETS = ROOT / 'targets'          # one folder per cipher target
 def tdir(folder):
     """A target's folder: targets/<name>, or a nested research folder named from the root (research/gallica_sweep/x)."""
     return TARGETS / folder if (TARGETS / folder).is_dir() or not (ROOT / folder).is_dir() else ROOT / folder
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
-SURVEYS = {'solved', 'highlights', 'top25'}
+SITE = 'https://cyphersolver.com/'
+# The site was at dbourdeau.github.io/cyphersolver/ until 3 Nov 2026, and every address there redirects to the same
+# page on cyphersolver.com. Ledger rows are written with SITE; a row from an older branch may still carry the old
+# address, so anything that reads a write-up link out of a row accepts both (SITE_RE, then the page's slug).
+SITE_RE = r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/'
+SURVEYS ={'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
-TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections'}   # interactive and reference pages, not write-ups
+TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'coverage', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
+# Research notes on a lead, kept out of the write-ups on purpose: Ibn Ezra's 1139 letter stays lead 2885 in
+# research/ibnezra1139, not a catalogue entry or target (owner's decision, 26 Nov 2026). Still term-checked.
+NOTE_PAGES = {'ibnezra1139'}
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
 # profile.json and stay out of the LLM-performance paper data (owner's rule, 23 Sept 2026).
 FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
@@ -71,36 +78,24 @@ def uncommented(s):
 
 
 def manifest():
-    """slug -> st for every PAGES entry, and the IMAGES keys, from _manifest.py (read as text)."""
-    # commented-out entries (unpublished pages) are not in the manifest
-    s = uncommented(read(HERE / '_manifest.py'))
-    pages = {m.group(1): m.group(2) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'.*?st='([a-z]+)'", s)}
-    im = re.search(r'^IMAGES = \{(.*)\}\s*$', s, re.M)
-    images = {}
-    if im:
-        for m in re.finditer(r"'([a-z0-9]+)': (\(|None)", im.group(1)): images[m.group(1)] = m.group(2) == '('
-    for m in re.finditer(r"^IMAGES\['([a-z0-9]+)'\] = (\(|None)", s, re.M): images[m.group(1)] = m.group(2) == '('
-    version = re.search(r"^VERSION = '([^']+)'", s, re.M)
+    """Return the published slugs and image declarations used by the site."""
+    from _manifest import PAGES, IMAGES
+    pages = {entry['slug']: entry['st'] for entry in PAGES}
+    images = {slug: image is not None for slug, image in IMAGES.items()}
+    version = re.search(r"^VERSION = '([^']+)'", read(HERE / '_manifest.py'), re.M)
     return pages, images, version.group(1) if version else ''
 
 def dates():
     try: return json.loads(read(HERE / '_dates.json')).get('pages', {})
     except json.JSONDecodeError: return {}
 
-def readme_rows():
-    """Rows of README's Results tables: section, target cell, where cell, linked slugs, linked repo dirs."""
-    rows, sect = [], None
-    for line in read(ROOT / 'README.md').splitlines():
-        if line.startswith('## '): sect = None
-        if line.startswith('### '): sect = line[4:].strip(); continue
-        if not sect or not line.startswith('| ') or line.startswith('| Target') or line.startswith('|---'): continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 4: continue
-        where = cells[-1]
-        rows.append(dict(section=sect, target=cells[0], where=where, line=line,
-                         slugs=set(re.findall(r'cyphersolver/([a-z0-9]+)\.html', where)),
-                         dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
-    return rows
+def results_rows():
+    """Records of the results ledger (results.json, read through docs/_results.py): section, target cell, where
+    cell, the row as the README shows it, linked slugs, linked repo dirs."""
+    import _results as R
+    return [dict(section=r['section'], target=r['target'], where=r['where'], line=r['line'], slugs=r['slugs'], dirs=r['dirs'])
+            for r in R.rows()]
+readme_rows = results_rows      # the name before 2 Dec 2026, when the rows were parsed out of README.md
 
 def catalogue():
     try:
@@ -267,7 +262,7 @@ def page_on_main(slug):
     return False
 
 def key_words(target_cell):
-    """The name to look for in the ranking and catalogue tables: the README target cell up to the first comma."""
+    """The name to look for in the ranking and catalogue tables: the ledger's target cell up to the first comma."""
     t = re.sub(r'[*`\[\]]', '', target_cell).split(',')[0].split(' → ')[0].strip()
     return t[:40]
 
@@ -303,15 +298,9 @@ def _toks(s):
     return set(re.findall(r'[a-z]{4,}|\d{4}', s))
 
 def manifest_titles():
-    """slug -> 'title label' of its PAGES entry (the text the page head must agree with)."""
-    s = uncommented(read(HERE / '_manifest.py'))
-    starts = [(m.start(), m.group(1)) for m in re.finditer(r"dict\(slug='([a-z0-9]+)'", s)]
-    out = {}
-    for i, (a, slug) in enumerate(starts):
-        entry = s[a:starts[i + 1][0] if i + 1 < len(starts) else len(s)]
-        bits = [m.group(1) for m in re.finditer(r"\b(?:title|label)='((?:[^'\\]|\\.)*)'", entry[:2500])]
-        out[slug] = ' '.join(bits)
-    return out
+    """Return the title and label for every page in the published manifest."""
+    from _manifest import PAGES
+    return {entry['slug']: ' '.join((entry.get('title') or '', entry.get('label') or '')) for entry in PAGES}
 
 def page_heads():
     """slug -> (<title>, <h1>, page) of every docs/*.html page."""
@@ -610,7 +599,7 @@ def check_slug(slug):
     item(slug in images, 'IMAGES entry in docs/_manifest.py (None is allowed, a lead figure is better)')
     item(slug in dates(), 'docs/_dates.json has the page (created by the first build)')
     mine = [r for r in rows if slug in r['slugs']]
-    item(bool(mine), f'README.md results row links {SITE}{slug}.html')
+    item(bool(mine), f'results.json record links {SITE}{slug}.html')
     findings = read(HERE / 'findings.html')
     reg = re.search(r'<h2 id="recent">.*?(?=\n<h2|\n<!-- |\Z)', findings, re.S)
     item(bool(reg) and f'href="{slug}.html"' in reg.group(0), 'findings.html has a <li> linking the page')
@@ -798,10 +787,10 @@ def check_slug(slug):
 # the audit
 
 def _html_slugs():
-    return {p.stem for p in HERE.glob('*.html')} - {'index', 'catalogue', 'writeups'} - TOOL_PAGES
+    return {p.stem for p in HERE.glob('*.html')} - {'index', 'catalogue', 'writeups'} - TOOL_PAGES - NOTE_PAGES
 
 def finished_unwritten(pages=None, rows=None, dirs=None, html_slugs=None):
-    """(gaps, on_main): targets finished in their notes with no README row and no page, as (folder, why); and those
+    """(gaps, on_main): targets finished in their notes with no results.json record and no page, as (folder, why); and those
     whose page exists on main only. The shared checkout is often on a stale branch, so a page that exists on main
     counts as written up and is only mentioned. Audit section A, and all the Stop hook needs of the audit."""
     pages = manifest()[0] if pages is None else pages
@@ -827,15 +816,15 @@ def audit(brief=False):
 
     # 1. finished in the notes, nowhere else
     gaps, on_main = finished_unwritten(pages, rows, dirs, html_slugs)
-    print(f'A. Finished in NOTES.md, no README row and no site page: {len(gaps)}')
+    print(f'A. Finished in NOTES.md, no results.json record and no site page: {len(gaps)}')
     for d, why in gaps: print(f'   {d}/   (notes say: "{why}")')
     if on_main: print(f'   (written up on main, not in this checkout: {", ".join(on_main)})')
     problems += len(gaps)
 
-    # 2. README rows with a repo link but no write-up page
+    # 2. results.json records with a repo link but no write-up page
     notes_only = [r for r in rows if not r['slugs'] and r['dirs']
                   and r['section'].split(' ')[0] in ('Solved:', 'Read', 'Explained:', 'Partly', 'Found')]
-    print(f'B. README results rows with no write-up page (notes only): {len(notes_only)}')
+    print(f'B. results.json records with no write-up page (notes only): {len(notes_only)}')
     if not brief:
         for r in notes_only: print(f'   [{r["section"][:22]}] {key_words(r["target"])}  ->  {", ".join(sorted(r["dirs"]))}/')
 
@@ -845,15 +834,18 @@ def audit(brief=False):
     for e in cat: print(f'   #{e.get("id")} {str(e.get("title", ""))[:60]}  (outcome: {e.get("outcome")})')
     problems += len(cat)
 
-    # 4. site pages / README / manifest drift
+    # 4. site pages / results.json / manifest drift, and the README tables written from results.json
     drift = []
-    for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but README has no row linking it')
+    for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but results.json has no record linking it')
     # a 'This page has moved' stub left where a target was split or renamed is not a write-up
     moved = {s for s in html_slugs - set(pages) if '<title>Moved: ' in (HERE / f'{s}.html').read_text(encoding='utf-8', errors='replace')[:600]}
     for s in sorted(html_slugs - set(pages) - SURVEYS - INDEX_PAGES - moved): drift.append(f'docs/{s}.html exists but has no PAGES entry in _manifest.py')
-    for s in sorted(listed_slugs - html_slugs): drift.append(f'README links {s}.html, which does not exist in docs/')
+    for s in sorted(listed_slugs - html_slugs): drift.append(f'results.json links {s}.html, which does not exist in docs/')
     for s in sorted(set(pages) - set(images) - SURVEYS): drift.append(f'{s} has no IMAGES entry (add one, or None)')
-    print(f'D. Manifest / README / docs drift: {len(drift)}')
+    import _results as R
+    drift += [f'results.json: {x}' for x in R.problems()]
+    if R.sync_readme(check=True): drift.append('README.md Results tables differ from results.json: run python docs/_results.py')
+    print(f'D. Manifest / results.json / README / docs drift: {len(drift)}')
     for x in drift: print('   ' + x)
     problems += len(drift)
 
@@ -880,26 +872,32 @@ def audit(brief=False):
     print(f'F. Read bar (README Conventions): read in part but meeting the bar: {len(ready)}; classed read but below it: {len(below)}')
     for d in ready: print(f'   reclass to read?  {d}/')
     for d, why in below: print(f'   below the bar     {d}/  ({"; ".join(why)})')
-    # 7. outcome method (README Conventions): every classified target sits in the README section of its method, and
+    # 7. outcome method (README Conventions): every classified target sits in the results.json section of its method, and
     # every page whose target has a profile carries a method (the badge is derived from it by _build_site.py)
     import _methods as M
     paths = M.profile_paths()
     drift = []
-    for r in readme_rows():
-        want = M.section_of(r['section'])
-        if not want or len(r['dirs']) != 1: continue
-        folder = next(iter(r['dirs'])).split('/')[-1].lower()
+    # A record is compared when it links one folder. Until 2 Dec 2026 this loop never fired: it tested the heading
+    # without its "### " against M.SECTION, which has it. A folder that holds several items (napoleon: the letter
+    # read with the known key, and two it could not attack) passes when one of its records sits in the profile's section.
+    import _results as R
+    filed = {}
+    for r in R.rows():
+        if r['method'] and len(r['dirs']) == 1: filed.setdefault(next(iter(r['dirs'])).split('/')[-1].lower(), []).append(r)
+    for folder, recs in filed.items():
         prof = M.load(paths[folder]) if folder in paths else None
         out = (prof or {}).get('outcome') or {}
-        got = out.get('method')
-        if prof and want != got and want not in {x.get('method') for x in out.get('parts') or []}:
-            drift.append(f'{key_words(r["target"])}: README section "{want}" but profile method is {got!r}')
+        got = {out.get('method')} | {x.get('method') for x in out.get('parts') or []}
+        if not prof or any(r['method'] == out.get('method') for r in recs): continue
+        for r in recs:
+            if r['method'] not in got:
+                drift.append(f'{key_words(r["target"])}: results.json section "{r["section"]}" but profile method is {out.get("method")!r}')
     for s in sorted(pages):
         if s in SURVEYS or s in FAMOUS: continue
         prof = M.load(paths[s]) if s in paths else None
         if prof and ((prof.get('outcome') or {}).get('method') not in M.METHODS):
             drift.append(f'{s}.html: profile.json has no outcome.method (run docs/_classify_outcomes.py)')
-    print(f'G. Outcome method (README Conventions): README section or page without a matching profile method: {len(drift)}')
+    print(f'G. Outcome method (README Conventions): results.json section or page without a matching profile method: {len(drift)}')
     for x in drift: print('   ' + x)
     # 8. images: every figure credited to its own source; a snip of the cipher on every page (informational)
     try: skip = json.loads(read(HERE / '_explore_skip.json') or '{}')
@@ -1119,7 +1117,7 @@ def hook_stop():
     mine = [(d, why) for d, why in gaps if touched(d)]
     if mine:
         names = ', '.join(d for d, _ in mine)
-        reason = (f'Write-up check: {names} reads as finished in NOTES.md ("{mine[0][1]}") but has no README results row '
+        reason = (f'Write-up check: {names} reads as finished in NOTES.md ("{mine[0][1]}") but has no results.json record '
                   f'and no site page. Before stopping, either run the /writeup skill for it now (every surface, then '
                   f'`python docs/_check_writeup.py {mine[0][0]}` must print "complete"), or, if it is not finished, put '
                   f'"Status: in progress" at the top of targets/{mine[0][0]}/NOTES.md so the check stops asking.')
@@ -1167,7 +1165,7 @@ if __name__ == '__main__':
             sys.exit(gate(write_baseline='--write-baseline' in args))
         elif args[:1] == ['--reviewed'] and len(args) > 1:
             sys.exit(mark_reviewed(args[1:]))
-        elif len(args) == 1 and re.fullmatch(r'[a-z0-9]+', args[0]):
+        elif len(args) == 1 and re.fullmatch(r'[a-z0-9-]+', args[0]):
             sys.exit(0 if check_slug(args[0]) else 1)
         else:
             print(__doc__); sys.exit(2)

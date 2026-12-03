@@ -144,6 +144,23 @@ flagged words in lower case, eight unresolved ones as [?word], open nomenclator 
 explicit-hole (58/90 sentences, hole rate 0.124), plain 0.311. Keeps read, marginally: the open nomenclator groups
 (<414>, <122>, <416> ...) fall in many sentences; identifying them would lift it. English translation still to do.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py ferdinand1619` apply key.txt to `transcription.txt` (decode.py's rule with
+solve.py's parse(): two-digit numbers are letters, z and c end a word, the line-end sign carries a word over, any other
+group is a nomenclator group and stays open) and compare it with `R9426_reading.md`. The letter is one run, because the
+reading joins the manuscript lines; clear text is left out on both sides; words are counted over cipher words (the
+cipher marks word division). 353 cipher words of letters, 106 open nomenclator words (132 groups; 248 = und is printed
+<248> in the reading and counted open here). 352 of the 353 words are the key's output as printed, the eight [?word]
+included (*mererm*, *tarceen*, *paroicular*, *territaroa* ...). The one difference had no mark: the last word of the
+transcription, *zzthun* (58 58 52 32 54 40, P9.14, followed by the line-end sign with no further page), is not in the
+reading, which ends at *religion*. One bracket was added to `R9426_reading.md` (*religio[n]*, the letter beside the
+gap) with a sentence in its header; no letter changed, and the replay now finds every difference marked (351 exact, 2
+marked: the engine counts *religion* and the dropped word). Limits of the check: `R9426_reading.md` was joined by
+script from `reading.txt`, the decoder's own output, so agreement is expected. R9425 is not replayed: `r9425/reading.md`
+is a normalised rendering (Herrn for the key's *hern*, angelegenen for *anglegenen*, geliebten for *gliebten*, capitals,
+nulls left out), not the key's letters; `r9425/decoded.txt` is the decoder's output.
+
 ## Remaining gaps
 
 Each gap carries its blocker. R9426:

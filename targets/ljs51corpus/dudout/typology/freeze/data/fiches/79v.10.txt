@@ -1,0 +1,22 @@
+# UNITÉ 79v.10
+
+## Record chains_all.json : 79v.10
+- style: "Arabic-cursive-like signs: sin-shapes with and without a long tail (the most frequent), dal, waw, 'ayn (some with a slash), ta' (ط, one crossed), ha (a loop), ε with a dot, a double-lam, a 3-shape; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "79v l.9: ومن ذلك منها ('and of that, from them [the same takhmis]'), after the stanza of 79v.1. After the block 80r l.2: وهو. No solver named."
+- notes: "Small worm hole on 79v l.13 inside a sign (no loss)."
+- fit_check: "fits: 80 signs vs 81 letters; 21 groups vs 20 words. From وعلمي to the end the groups equal the words (5,3,2,4 | 4+6 for وعندي سراتها 5+5 | 3,4 | 5,2,5,[3 for مكين 4],5,2,7,4), the last group being the four signs the segmenter missed (تفوت). The first 16 letters (كمالي بما ينقص يشين, 5,3,4,4) are grouped 4,2,2,3,5 in the cipher: the same total with the dividers elsewhere (the start of l.10 is the least certain part of the count)."
+- answered: "yes"
+- plaintext.text: "كمالي بما ينقص يشين [?] وعلمي كله در ثمين / وعندي سراتها [?] ودي مبين / مكاني من خصيصه مكين وحالي من خصاصتها تفوت [?]"
+
+## Ligne keys_eye/REPORT.md
+| 79v.10 | 81 | 81 | 81 | 24 | 10 | 98.6% / 100.0% (71 occ.) | n/a | partly consistent: the dotted crescent gives ت five times and ب once. Other repeated shapes have one value each. |
+
+## keys_eye/79v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 81
+- letters: 81
+- measures: {"signs_total": 81, "letters_total": 81, "aligned_pairs": 81, "shapes": 24, "singleton_shapes": 10, "repeated_occurrences": 71, "consistency_letter": 0.9859154929577465, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["S3", "S20", "S24"], "ي": ["S5", "S11"], "ب": ["S6", "S19"], "ص": ["S10", "S22"]}}
+- verdict: "partly consistent: the dotted crescent gives ت five times and ب once. Other repeated shapes have one value each."
+- notes: "The clear copy at 80r reads ما به نقص in the opening, وعند without a final ي, and تموت at the end. The five signs between من and مكين give تخصصه if the dotted crescent takes ت here; the two crossed curves are consecutive, identical ص signs. The dotted crescent also supplies ب in مبين. The raised initial-line ayn shape and ordinary zig both supply ي. No interlinear red key."
+- fit_against_record_wording: {"note": "Read against the clear copy and cipher word breaks. The supplied words بما ينقص, وعندي, خصيصه and تفوت differ."}

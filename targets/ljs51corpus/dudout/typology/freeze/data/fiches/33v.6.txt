@@ -1,0 +1,22 @@
+# UNITÉ 33v.6
+
+## Record chains_all.json : 33v.6
+- style: "numeral- and letter-like hooks: ayn-hook, inverted U, T, 8-hook, small 8/7 chevrons, B, ha-loop, double triangle, a slashed '//' sign with a bar, triangle on stem, V-bar; dotted stem dividers"
+- red_gloss: false
+- technique_note: "33v l.4-5: thumma kataba ilayya l-makhdum al-'Ala'i al-mushar ilayhi ba'da dhalika uhjiyya mutarjama aydan = 'then my lord al-Ala'i wrote me after that a riddle (uhjiyya), also in cipher'; 33v l.9: fa-halaltuha sari'an wa-halaltu l-uhjiyya wa-katabtuha wa-jawabaha = 'I solved it quickly, solved the riddle, and wrote it and its answer' (the answer is the next cipher, 33v.12)"
+- notes: "The riddle text is clearly written but its sense is not secure (حلي/حلى, فخد/فخذ unpointed); the answer and the compiler's discussion of variant readings (takhannuf / bi-'unf) are on 34r l.2-6."
+- fit_check: "fits: 43 signs by eye vs 45 letters; 12 dividers (about 13 groups) vs 13 words. The segmenter's 46 counts the slashed '//' signs as two boxes (l.6 once, l.8 twice)."
+- answered: "yes"
+- plaintext.text: "حلي عملك حقا لكل سمع تشنف / فخد ونظر مقابلي في عاشق حال عنف"
+
+## Ligne keys_eye/REPORT.md
+| 33v.6 | 44 | 45 | 44 | 19 | 8 | 100.0% / 100.0% (36 occ.) | n/a | consistent; علمك (record عملك); ب of مقابلي not written |
+
+## keys_eye/33v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 44
+- letters: 45
+- measures: {"signs_total": 44, "letters_total": 45, "words": 13, "groups": 12, "aligned_pairs": 44, "surplus_signs": 0, "dropped_letters": 1, "shapes": 19, "singleton_shapes": 8, "singletons": ["S10", "S11", "S15", "S16", "S17", "S18", "S19", "S9"], "repeated_occurrences": 36, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ع": ["S4", "S10"]}}
+- verdict: "key consistent: 44 signs for 45 letters with علمك as enciphered, 36/36 repeated occurrences; ع has a second shape once (سمع); the ب of مقابلي is not written."
+- notes: ["Text as enciphered: حلي علمك حقا لكل سمع تشنف / فخد ونظر مقا[ب]لي في عاشق حال عنف. The second word is ع ل م ك (the small Λ is ل in حلي, لكل twice, حال): علمك, not the record's عملك. Against the record's wording: 34/36 (94.4%).", "مقابلي: T Ar Cu | Hat SB across the line end, five signs, ب not written.", "Counts by eye: 16, 14, 14 = 44 (record by eye 43). 11 of the 12 word ends inside the text have a divider (none at the l.6-7 join, سمع | تشنف), plus one at the end."]
+- fit_against_record_wording: {"signs_total": 44, "letters_total": 45, "words": 13, "groups": 12, "aligned_pairs": 44, "surplus_signs": 0, "dropped_letters": 1, "shapes": 19, "singleton_shapes": 8, "singletons": ["S10", "S11", "S15", "S16", "S17", "S18", "S19", "S9"], "repeated_occurrences": 36, "consistency_letter": 0.944, "consistency_skeleton": 0.944, "letters_with_two_or_more_shapes": {"ع": ["S4", "S10"]}}

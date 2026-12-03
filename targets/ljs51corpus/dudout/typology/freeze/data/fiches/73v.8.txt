@@ -1,0 +1,22 @@
+# UNITÉ 73v.8
+
+## Record chains_all.json : 73v.8
+- style: "invented angular glyphs: K (= alif, at the alif places of الارض, جا, لاحسانك), 3 (= lam), b/w-shapes (shin-like 'ш', frequent: ya), Ч with and without bar, H, Pi, arrow, ∂, Λ, ε, X on a bar; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "intro 73v l.1-7: a chancery story (the compiler's request for the renewal of an office; the muwaqqi' wrote al-majlis al-sami without ba and without al-hamdu lillah and the siyaqa); l.7: فكتبت للمشار اليه عظم الله شانه (wording of the first word not certain: فكتبت المشار/للمشار). After the block 73v l.13 + 74r l.1-2: ثم نظمت شيا اخر في طريق القلعة وترجمتهما في طبقة القاضي ناصر الدين ابن الشاتي [?] موقع الدست الشريف على عجله وارسلتهما اليه ('then I composed something else on the road to the Citadel, enciphered both [pieces] ... the qadi Nasir al-Din ibn al-Shati [?], muwaqqi' al-dast al-sharif, in haste, and sent both to him'). The answer: 74v l.5 ثم كتب البيتين الاولين وهما ('then he wrote the first two verses, and they are'); the end of l.5 is وهما, not ومما as in the draft."
+- notes: "The answer is on the next opening (74v), written by the solver qadi Nasir al-Din (muwaqqi' al-dast); the compiler first gives the solver's answer to the second piece (74v l.2-3), then 'the first two verses' (l.6-7). Rhyme بهدله / الحمدله. No damage."
+- fit_check: "fits: 69 signs vs 68 letters; 15 groups vs 15 words, group by group equal (4,5,5,4,2,[6 vs 5],2,5,4,7,5,2,5,5,8). Cipher form: توقيع has 6 signs, the last one the ya-sign (cipher توقيعي, or a two-part sign). Sign values consistent across the block: K = alif in الارض, باني, جا, لاحسانك (twice), فارسم; 3 = lam in يقبل, الارض, لاحسانك; Λ = fa in في and فارسم. This is the plaintext earlier waves did not find: 74v l.6-7 (the two lines introduced by 'then he wrote the first two verses, and they are'), not 74v l.2 (that verse answers 74r.3). The compiler's comment l.8-11 discusses its words فارسم له and الشكر."
+- answered: "yes"
+- plaintext.text: "يقبل الارض ويهنى باني [?] جا توقيع في بهدله / شكرا لاحسانك فارسم له سياقة والبا والحمدله"
+
+## Ligne keys_eye/REPORT.md
+| 73v.8 | 69 | 69 | 69 | 20 | 5 | 100.0% / 100.0% (64 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/73v.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 69
+- letters: 69
+- measures: {"signs_total": 69, "letters_total": 69, "aligned_pairs": 69, "shapes": 20, "singleton_shapes": 5, "repeated_occurrences": 64, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The 74v clear verse and the 73v cipher were compared; the comb then K at the beginning of 73v l.12 spell يا, completing واليا. The six-sign group on l.9 ends in the comb, ي. The first verse has وينهي (crook then V on a baseline); the record interchanges these consonants."
+- fit_against_record_wording: {"notes": "Record ويهنى reverses the crook and based V; توقيع leaves a final comb unmapped; والبا assigns ب to the same comb used throughout for ي."}

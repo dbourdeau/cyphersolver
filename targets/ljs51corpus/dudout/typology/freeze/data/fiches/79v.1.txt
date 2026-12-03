@@ -1,0 +1,21 @@
+# UNITÉ 79v.1
+
+## Record chains_all.json : 79v.1
+- style: "square/Hebrew-like letters: K (= alif in ارى, وايام, عدا), Pi (= ra), Pi with a dot, U, Γ, a waw-like loop (= ya), lam-alif-like pairs, 3, b with dots, Lambda; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "heading 79r l.13: ومن ذلك من تخميس خمسته [?] من ابياتي [?] الى اسحق الصابي ('and of that, from a takhmis (five-line stanza) ... to Ishaq al-Sabi'; words before الى doubtful). No solver line; 79v l.5 ends وهو and the five hemistichs follow. 79v l.9 ومن ذلك منها introduces the next block (79v.10)."
+- notes: "Clean page; the two marginal signs at the left of l.1-2 are unexplained."
+- fit_check: "fits: 82 signs vs 82 letters; 20 groups vs 21 words. Group by group equal for ارى دهري على (3,4,3), وجاوز حد تهذيبي وعدا (5,2,6,4), وصيرني له (6,2), وايام تعد علي عدا (5,3,3,3), من رغايبها يفوت (2,7,4); differences: ضعفي 3 signs (4 letters) with تعدا 4; غرضا معدا one group of 8 (no divider); وحظي 5 signs (4 letters). The cipher's word lengths at ضعفي and وحظي depend on the uncertain segmentation of l.1 and l.4."
+- answered: "yes"
+- plaintext.text: "اري دهري على ضعفي تعدا وجاوز حد تهذيبي وعدا / وصيرني له غرضا معدا / وايام تعد علي عدا وحظي من رغايبها يفوت"
+
+## Ligne keys_eye/REPORT.md
+| 79v.1 | 82 | 82 | 82 | 25 | 9 | 100.0% / 100.0% (73 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/79v.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 82
+- measures: {"signs_total": 82, "letters_total": 82, "aligned_pairs": 82, "shapes": 25, "singleton_shapes": 9, "repeated_occurrences": 73, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ر": ["S2", "S6"], "ع": ["S7", "S10"], "ف": ["S11", "S25"], "و": ["S13", "S23"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The opposite corners of حد on l.2 have only one upright apiece. The gate of ه in تهذيبي has a separate left leg below the left end of the cap, visible at 2×. The small filled bowl for ف in يفوت has no evident upper dot unlike the sign in ضعفي. On l.4 وايام and وحظي begin with ١, whereas وجاوز and وصيرني begin with a tall crook. The last cluster precedes the divider before clear وهو."

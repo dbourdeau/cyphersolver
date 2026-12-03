@@ -177,6 +177,12 @@
    "kind": "verification",
    "what": "Verification 5 (plain-bar rows): both letters had been scored on the shared reading.md (German clear text, translations, notes). Readings written out per letter: feb26_reading.md (French cipher run, plain 0.727, explicit 1.0) and mar29_reading.md (German sentence with three French runs, explicit 1.0, judged as a reader). Both keep read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key1743/decode_*.tsv applied to ciphertext_feb26.txt and ciphertext_mar29.txt (decode1743.py's rule; blank numbers null, 101 cancels the group before it, 453 repeats it, 75? open), against feb26_reading.md and mar29_reading.md, each letter one run, clear text left out. Entries that list several forms (au, x; bon, ne, s; general, aux) give the listed form nearest the reading (53 of 223 groups have a choice, 23 take a form other than the first), which weakens the check on endings; the key files' '? sort' notes are declared as polyphony. 142 of 152 words are the table's output (93.4%; 95.4% with i/y and the declared fort/sort). 14 unmarked differences bracketed, no letter changed: ra[p]port, au[s]si twice, subsist[a]nce, fere[z], [mê]me, envoy[é]e, D[u]/d[u] three times (172 is Duc), dout[o]it, q[u]'il, d'[ê]tre, d[e]s trouppes (the repeat group 453). Replay: reproduces. reading.md is not bracketed.",
+   "result": "worked"
   }
  ],
  "outcome": {

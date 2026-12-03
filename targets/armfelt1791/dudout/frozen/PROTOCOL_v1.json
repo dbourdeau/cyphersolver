@@ -1,0 +1,14 @@
+{
+ "target": "armfelt1791 (Uppsala UB, Alvin F 508, alvin-record:581329)",
+ "test": "single reading of the cipher groups of Armfelt's mixed letter of 29 July 1791 (views 834 right page + 835) with a key built only on training material",
+ "prereg": "PREREG.md",
+ "key": "gel/KEY-v1.tsv",
+ "training": ["gel/TRAIN-v823.txt (F 508 view 823, contemporary decipherment on p. 3)", "F 493 no. 106 (Cazal 1790) glosses, transcription in dossier gustave3-apostilles-1772-1786"],
+ "holdout": "gel/CT-test.txt",
+ "segmentation": "group starting with 9 = 4 digits, otherwise 3 digits (tools/segment.py)",
+ "command": "python3 -I tools/decode.py gel/KEY-v1.tsv gel/CT-test.txt",
+ "metric": "Daniel's rule: share of words of the decoded portion read by sense; sure / {probable} / [restored] / <unresolved>, each justified",
+ "threshold": ">= 95% read by sense on >= 300 characters of new text",
+ "out_of_scope": "views 836-840 (fully enciphered letter): different 4-digit system, not attacked by this key",
+ "images": "Uppsala UB, Alvin F 508 - research only, never republished (no crops in any repository)"
+}

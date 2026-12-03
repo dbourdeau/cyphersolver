@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Letters to Oxenstierna (1633) — Attempted</title>
-<meta name="description" content="Four Swedish letters to Axel Oxenstierna of June 1633, mostly clear with two- and four-digit code numbers, some glossed between the lines at the time (Riksarkivet, Oxenstierna collection E 708&hellip;" data-full="Four Swedish letters to Axel Oxenstierna of June 1633, mostly clear with two- and four-digit code numbers, some glossed between the lines at the time (Riksarkivet, Oxenstierna collection E 708, DECODE R4338&ndash;R4341; DECODE dates them 1646). Surveyed only: the codes and glosses are not yet transcribed. Not solved.">
-<link rel="stylesheet" href="style.css?v=18ff2458">
+<title>Letters to Oxenstierna (1633) — cipher, key recovered from adjacent plaintext, text not read</title><!-- title: Letters to Oxenstierna (1633) — Attempted #4f9b19 -->
+<meta name="description" content="Three letters of Johan Adler Salvius to Axel Oxenstierna, June to August 1633, mostly clear Swedish with code numbers, two of them glossed between the lines at the time (Riksarkivet, Oxenstierna&hellip;" data-full="Three letters of Johan Adler Salvius to Axel Oxenstierna, June to August 1633, mostly clear Swedish with code numbers, two of them glossed between the lines at the time (Riksarkivet, Oxenstierna collection E 708, DECODE R4338&ndash;R4340). Part of the 1633 code was rebuilt from the glosses; the unglossed letter of 27 June 1633 is decoded, not read: 62 of its 106 cipher groups.">
+<link rel="stylesheet" href="style.css?v=c498d39b">
 <meta name="date" content="2026-10-15">
-<meta name="last-modified" content="2026-11-14">
+<meta name="last-modified" content="2026-12-02">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,10 +17,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/oxenstierna1633.html">
-<meta property="og:title" content="Letters to Oxenstierna (1633) — Attempted">
-<meta property="og:description" content="Four Swedish letters to Axel Oxenstierna of June 1633, mostly clear with two- and four-digit code numbers, some glossed between the lines at the time (Riksarkivet, Oxenstierna collection E 708&hellip;">
+<meta property="og:title" content="Letters to Oxenstierna (1633) — cipher, key recovered from adjacent plaintext, text not read">
+<meta property="og:description" content="Three letters of Johan Adler Salvius to Axel Oxenstierna, June to August 1633, mostly clear Swedish with code numbers, two of them glossed between the lines at the time (Riksarkivet, Oxenstierna&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/oxenstierna1633_lead.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Swedish letters to Oxenstierna, June–August 1633","description":"Three letters of Johan Adler Salvius to Axel Oxenstierna, June to August 1633, mostly clear Swedish with code numbers, two of them glossed between the lines at the time (Riksarkivet, Oxenstierna…","url":"https://cyphersolver.com/oxenstierna1633.html","mainEntityOfPage":"https://cyphersolver.com/oxenstierna1633.html","inLanguage":"en","image":["https://cyphersolver.com/oxenstierna1633_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Prabal Gupta"},{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-10-15T05:03:25Z","dateModified":"2026-12-02"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Letters to Oxenstierna 1633","item":"https://cyphersolver.com/oxenstierna1633.html"}]}</script>
 <!-- social:end -->
 </head>
 <body id="top">
@@ -31,7 +33,7 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
     <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
@@ -55,58 +57,386 @@
 <section class="hero">
 <div class="hero-ms" aria-hidden="true" style="--fl:0.96;--fd:0.65"><img src="oxenstierna1633_lead.jpg" width="1100" height="280" decoding="async" srcset="thumbs/oxenstierna1633_lead-480.webp 480w, thumbs/oxenstierna1633_lead-800.webp 800w, oxenstierna1633_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt=""></div><!-- /hero-ms -->
   <div class="cipherstrip" translate="no">1328 &middot; 3192 &middot; 3105 &middot; 1564 &middot; 2337 &middot; 1523 &middot; 3597 &middot; 3143<br>? &middot; ? &middot; ? &middot; ? &middot; ? &middot; ? &middot; ? &middot; ?</div>
-  <p class="kicker">Germany &rarr; Axel Oxenstierna &middot; code numbers inside clear Swedish &middot; June 1633 &middot; surveyed, not solved</p>
-  <h1>Swedish letters to Oxenstierna, June 1633</h1>
+  <p class="kicker">Hamburg and L&uuml;beck &rarr; Axel Oxenstierna &middot; code numbers inside clear Swedish &middot; June&ndash;August 1633 &middot; key in part from the glosses, text not read</p>
+  <h1>Swedish letters to Oxenstierna, June&ndash;August 1633</h1>
 <div class="parties"><figure class="party recipient"><img src="portrait_axel-oxenstierna.jpg" width="192" height="192" decoding="async" alt="Axel Oxenstierna" title="Axel Oxenstierna: Portrait, After Michiel Jansz. van Mierevelt. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Axel Oxenstierna</figcaption></figure></div><!-- /parties -->
-  <p class="sub">Four reports to the Swedish chancellor, mostly in clear Swedish with the names and places in code numbers, part glossed at the time; they have only been opened and dated.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2026-11-14">14 November 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#notsolved" title="not solved">not solved</a> &middot; Extent: text not obtained</p><!-- /outcome -->
-<div class="seal stuck" aria-hidden="true"><span>not solved</span></div>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">Three reports to the Swedish chancellor from his resident at Hamburg, mostly in clear Swedish with code numbers. The glosses written over two of them give part of the code; the remaining one, unglossed, decodes only in part.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2026-12-02">2 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: none (key obtained, text not read)</p><!-- /outcome -->
+<p class="credits">With <a href="contributors.html#prabal">Prabal Gupta</a> (transcription) and <a href="contributors.html#dudout">Brice Dudout</a> (identification) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<div class="seal stuck" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
 </section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters</a><a href="#gaps">What remains</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters</a><a href="#gaps">What remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Not solved &middot; text not obtained</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; none (key obtained, text not read)</span></p>
 <dl>
-  <dt>The letters</dt><dd>Four Swedish letters to Axel Oxenstierna (&ldquo;H&ouml;ghw&auml;lborne Herre, gunstige patron&rdquo;), dated 8/18 June and 27 June 1633 on the leaves. The writer is probably Johan Adler Salvius: the archive files volume E 708 under his name. His hand and signature have not been compared.</dd>
-  <dt>Where</dt><dd>Riksarkivet, Stockholm, Oxenstierna collection E 708; DECODE R4338&ndash;R4341, &ldquo;Oxenstiernska_samlingen_E_708-1&rdquo; to &ldquo;-4&rdquo;, dated 1646, with no decipherment recorded. Formerly part of catalogue item 207.</dd>
-  <dt>The cipher</dt><dd>Two-digit letter codes, four-digit codes for names and places, and letter pairs (rr, mm, aa, tt). Some groups have their meaning written above them in a hand of the time. Whether all four letters use one code is not known.</dd>
-  <dt>How it was tried</dt><dd>Not yet: the letters were opened on 21 September 2026, dated and set aside.</dd>
-  <dt>Still open</dt><dd>Everything: the codes, the glosses, a check of the writer on the images, and a key the archive&rsquo;s key list names for 1633 but which was not found among the key records fetched.</dd>
+  <dt>The letters</dt><dd>Three Swedish letters to Axel Oxenstierna (&ldquo;H&ouml;ghw&auml;lborne Herre, gunstige patron&rdquo;) from Johan Adler Salvius: Hamburg, 8/18 June 1633 (R4338), L&uuml;beck, 27 June 1633 old style (R4339), and Hamburg, 15 August 1633 (R4340), signed with his JAS monogram or &ldquo;JASalvius&rdquo;. A fourth letter filed with them, of 1/11 February 1635 (R4341), is in another code and has its own folder since 3 December 2026.</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, Oxenstierna collection E 708 A; DECODE R4338&ndash;R4340, &ldquo;Oxenstiernska_samlingen_E_708-1&rdquo; to &ldquo;-3&rdquo;, dated 1646 there, with no decipherment recorded. Formerly part of catalogue item 207.</dd>
+  <dt>The cipher</dt><dd>One code for the three letters: a two-digit alphabet with two or three numbers per letter, a block of nulls (84&ndash;99), letter pairs for common words (rr. <i>och</i>, aa. <i>medh</i>, ee. <i>intet</i>) and a nomenclator of three- and four-digit numbers in German alphabetical order, up to about 3841.</dd>
+  <dt>How it was tried</dt><dd>Prabal Gupta transcribed the glosses of the time on R4338 and R4340 and built a key of 116 rows from them (29 letters and 4 nulls glossed, 20 letters and 8 nulls inferred from their blocks, 55 glossed codes), then transcribed the unglossed R4339 and decoded it mechanically (25 November 2026).</dd>
+  <dt>Still open</dt><dd>37 codes of R4339 (43 occurrences) with no value, so that 44 of its 106 cipher groups are holes; a passage of R4339 that is on no DECODE image; pages 1&ndash;2 of R4340; the printed edition of Salvius&rsquo;s letters (2012), not consulted.</dd>
 </dl>
 </div>
 <p>These letters were filed on this site until 14 October 2026 with ten other Riksarkivet records of catalogue item 207. They are different ciphers, each with its own page: the <a href="riksarkivet1628.html">archbishop of Bremen&rsquo;s letters of 1631</a> (deciphered), <a href="decode4282.html">R4282</a> (deciphered by George Lasry), <a href="riksarkivet4284.html">R4284</a>, <a href="sweden4306.html">R4306</a> (deciphered in part by George Lasry) and <a href="rusdorff1628.html">Rusdorff&rsquo;s letters of 1628</a>.</p>
 
 <h2 id="letters"><span class="num">01</span>The letters</h2>
 <figure data-credit="Riksarkivet, Stockholm, Oxenstiernska samlingen E 708, letter of 8/18 June 1633, f. 20, via DECODE R4338"><img src="oxenstierna1633_lead.jpg" width="1100" height="280" decoding="async" srcset="thumbs/oxenstierna1633_lead-480.webp 480w, thumbs/oxenstierna1633_lead-800.webp 800w, oxenstierna1633_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt="Swedish handwriting with four-digit numbers 1504, 1473, 1328, 3192, 3105, 1564, 2337, 1523, 3597 and 3143, several with small words written above them" loading="lazy"><figcaption>The lower part of the letter of 8/18 June 1633: four-digit codes inside the clear Swedish, several with a gloss written above. <span class="credit">Image: Riksarkivet, Stockholm, Oxenstiernska samlingen E 708, letter of 8/18 June 1633, f. 20, via DECODE R4338.</span></figcaption></figure>
-<p>The first letter, headed &ldquo;8/18 Juni 1633&rdquo; and foliated 20, seems from its clear words to deal with money, contributions and garrisons (Berlin, Hamburg and Wolgast are named in clear); it has not been studied closely. (This content is not recorded in the notes or profile and was not checked here.) The code numbers stand mostly for names and places, and the glosses of the time cover part of them. DECODE&rsquo;s date of 1646 is wrong for these leaves.</p>
-<p>The writer is probably Johan Adler Salvius. Riksarkivet files Oxenstierna&rsquo;s incoming letters by writer, and both parts of volume E 708 are catalogued under &ldquo;Salvius, Johan Adler&rdquo;: E 708 A covers 1613&ndash;1634 and E 708 B 1635&ndash;1646, so by date the June 1633 leaves belong to E 708 A. Brice Dudout found the catalogue records, and they were fetched again for this page. The hand and the signatures on the DECODE photographs have not been compared with Salvius&rsquo;s. Both volumes exist only on paper at Riksarkivet, so the DECODE photographs are the only images.</p>
-<p>The archive&rsquo;s list of keys names one for &ldquo;Oxenstierna and Lars Nilsson Tungel (1633)&rdquo;, and Tungel was first taken as the likely writer. He has his own volume in the same series (E 744, &ldquo;Tungel-T&ouml;rnsk&ouml;ld&rdquo;), so that key need not be this code. It was not among the seventy key records fetched from the same boxes.</p>
+<p>The first letter is dated &ldquo;Hamburg den 8/18 Junij A&deg; 1633&rdquo; and ends with an intertwined JAS monogram; the third, of 15 August 1633, is signed &ldquo;JASalvius&rdquo;, and a gloss on its third page reads &ldquo;Salvius ahr har&rdquo; over the groups 3319. ar 203. The second, from L&uuml;beck, is dated &ldquo;Datum Lubeck den 27. Junij Stil. vet. A&deg; 1633&rdquo; and signed with the same monogram. DECODE&rsquo;s date of 1646 is wrong for these leaves.</p>
+<p>The writer is Johan Adler Salvius. Riksarkivet files Oxenstierna&rsquo;s incoming letters by writer, and both parts of volume E 708 are catalogued under &ldquo;Salvius, Johan Adler&rdquo;: E 708 A covers 1613&ndash;1634 and E 708 B 1635&ndash;1646, so by date the 1633 leaves belong to E 708 A. Brice Dudout found the catalogue records, and Prabal Gupta found the signatures on the DECODE photographs. Both volumes exist only on paper at Riksarkivet, so the DECODE photographs are the only images.</p>
+<p>The code of the three 1633 letters was rebuilt from the glosses of the time on R4338 (pages 1 and 2) and R4340 (page 3): nine glossed words in the two-digit alphabet and 55 glossed codes give 116 rows in <code translate="no">key.tsv</code>, each marked as glossed or inferred. Applied to the 106 cipher groups of the unglossed letter of 27 June, the key gives 62 groups whole (0.585; 59 if three doubtful uses of tt. are not counted), and 37 codes, 43 occurrences, have no value. The letter is published as decoded, not read: Salvius reports on his exchanges with the L&uuml;beck council and their wish to put the matter off to a general assembly of the circle, but too many codes are open for its sentences to be read through. A separate statistical test on the two-digit runs (a character 4-gram model built from a Latin word list, against 1,000 permutations of the letters) puts the key well above chance, which says the alphabet is right, not that the text makes sense.</p>
+<p>On 3 December 2026 the four images of R4339 were looked at for the parts that were not in the crops first transcribed. The salutation line and the last leaf (f. 29r: the closing, the date and the signature) hold no code. The leaf with the Latin postscript (f. 28r) is covered by a pasted slip, and the text that the catchword at the foot of f. 27v leads into is on none of the four images: it is under the slip or on the back of the leaf, which was not photographed. The count of R4339 is unchanged.</p>
+<p>The letter of 1/11 February 1635 (R4341), filed with these three, is glossed too, but its 31 glossed codes share no number with the 1633 code and six words have different codes in the two years (for example <i>Drottning</i>, 2103 in 1633 and 2904 in 1635). It has been a separate target since 3 December 2026.</p>
+<p>The archive&rsquo;s list of keys names one for &ldquo;Oxenstierna and Lars Nilsson Tungel (1633)&rdquo;, and Tungel was first taken as the likely writer. He has his own volume in the same series (E 744, &ldquo;Tungel-T&ouml;rnsk&ouml;ld&rdquo;), so that key need not be this code. It is not among the seventy key records fetched (R4259&ndash;R4329).</p>
 
 <h2 id="gaps"><span class="num">02</span>What remains</h2>
 <ul>
-<li>The code groups of all four letters. They have not been transcribed.</li>
-<li>To do: transcribe the letters with their glosses and rebuild the code from the glossed groups; check the writer on the hand and signatures; look for a Salvius code among the archive&rsquo;s key records; search the printed correspondence (<i>Rikskanslern Axel Oxenstiernas skrifter och brefvexling</i>, series II).</li>
+<li>R4339: 37 codes with no value (43 occurrences), and the final 20.18 of one run; 44 of 106 cipher groups are holes. They do not occur among the glossed groups of R4338 and R4340.</li>
+<li>R4339: the text between the catchword at the foot of f. 27v and the closing on f. 29r is on no DECODE image (under the pasted postscript slip on f. 28r, or on f. 28v); it needs the archive.</li>
+<li>R4340, pages 1 and 2: not yet transcribed; they may carry glosses for some of the open codes.</li>
+<li>The printed edition, <i>Rikskanslern Axel Oxenstiernas skrifter och brefv&auml;xling</i> series II vol. 14 (<i>Brev fr&aring;n Johan Adler Salvius</i>, 2012), which may print these letters, has not been consulted; nor has a Salvius key of 1633 been found among the archive&rsquo;s key records.</li>
 </ul>
 
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>R4339, Lubeck, 27 June 1633 OS (scanned pages: P1, P2, P3 Postscriptum) <span class="st stuck">decoded, not read</span></h3>
+<p>Johan Adler Salvius reports from Lubeck on 27 June 1633 OS to Axel Oxenstierna on his negotiations with the Lubeck council, their evasive delay, a jealous party&#x27;s moves to draw Holstein into a balance against Sweden, a refusal (by a party in code) to offer condolences on Gustavus Adolphus&#x27;s death, and Saxon envoy Friedrich Lebzelter&#x27;s arrival urging separation from Sweden (37 nomenclator/letter codes remain open).</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oxenstierna1633/transcription_r4339.txt">transcription_r4339.txt</a></p><pre translate="no"># Full transcription of DECODE R4339 (Riksarkivet, Stockholm, Oxenstiernska samlingen E 708-2;
+# Johan Adler Salvius to Axel Oxenstierna, Lubeck, 27 June 1633 OS, signed JAS; completely unglossed).
+#
+# Coverage of local scan crops (DECODE R4339 holds 4 PDF images total):
+#   - Page 1 (P1_L01 to P1_L35): complete body from salutation line 2 (&quot;gunstige patron:&quot;) to bottom; top salutation line 1 (&quot;Hoghwelborne Herre,&quot;) lies above the top crop.
+#   - Page 2 (P2_L01 to P2_L36 + catchword &quot;motto&quot;): complete body; right crop trims 1 to 3 final letters of several clear words at the right margin (supplied in square brackets) and trims the right edge of &quot;30&quot; on P2_L02.
+#   - Page 3 (P3_L01 to P3_L16): complete Latin Postscriptum (&quot;Postscriptum.&quot; heading partially visible above P3_L01).
+#   - NOT present in the local scan crops and NOT transcribed here: the upper Swedish closing of Page 3 (continuing from catchword &quot;motto&quot; to the dateline &quot;Datum Lubeck den 27. Junij Stil. vet. Ao 1633&quot; and JAS monogram) and Page 4 (wrapper/address or blank leaf).
+#
+# Markup conventions:
+#   - Every cipher group (two-digit homophonic run, 2-to-4-digit nomenclator code, or letter-pair/letter-digit function code) is enclosed in &lt;&lt;...&gt;&gt;.
+#   - Clear item numbers (1. to 9.), dates (21/31.), and clear words remain outside &lt;&lt;...&gt;&gt;.
+#   - Line-wrapped two-digit runs use &lt;&lt;- at line end and -&gt;&gt; at next line start so mechanical decoding joins them as one cipher word while preserving exact manuscript line breaks.
+#   - Superscript grammatical endings attached to nomenclator codes are written with ^ (e.g., &lt;&lt;2082^r&gt;&gt;, &lt;&lt;794^erat&gt;&gt;, &lt;&lt;828^is&gt;&gt;, &lt;&lt;2523^m&gt;&gt;).
+# No DECODE image is included.
+
+== PAGE 1 ==
+P1_SAL  [cropped: Hoghwelborne Herre,] / gunstige patron:
+P1_L01  Aff den 21/31. Junij malte E. Exc: Jagh korteligen, hwadh Jagh har
+P1_L02  i Lubeck muntligh proponerade, och hwadh the migh muntligen swarade,
+P1_L03  och att iagh sadant skrifftligh begarandes worde. Sadana Radsens
+P1_L04  skrifftlige resolution hafwer Jagh nu sedhan bekommet, sasom den
+P1_L05  lydher sub lit. A. Aff hwilken oachtadt Jagh ringa hopp sagh, repli-
+P1_L06  cerade iagh lijkwist ther opa (icke uthan betanckiande) skrifftligen,
+P1_L07  at bekomma nagot mehr &lt;&lt;29.51.59.16.93&gt;&gt; &lt;&lt;t.&gt;&gt; desse, ut mihi videtur,
+P1_L08  &lt;&lt;64.71.15.50.60.30.25&gt;&gt; &lt;&lt;rr.&gt;&gt; &lt;&lt;73.19.69.52.75.62.26.86&gt;&gt; saker, sasom Copian
+P1_L09  aff mijn replica sub lit. B. uthwijser. Hwaropa iagh fuller ingen wij-
+P1_L10  dare skrifftligh swar begarede, Lijkwist brachte the migh effter
+P1_L11  twa dagars efterblifwande, innelagde andtlige resolution sub litt. C.
+P1_L12  och onskede migh thermedh lycka pa reesan. Hwadh nu ther at
+P1_L13  ar, warder E. E. alrabast domendes. The syne fuller theruthin-
+P1_L14  nan hafwa en godh meningh, att the skiuta saken pa een general, dett
+P1_L15  Heilbrunniske Beslutet lijkmatigh, Creissverfassung. &lt;&lt;119 1/2&gt;&gt; Jagh
+P1_L16  hafwer theruthinnan desse betanckiande, 1. forlata the oss nu
+P1_L17  dessemellan aldeles, och Hamburg follier theres Exempell. 2. &lt;&lt;57.51.-
+P1_L18  -47.26.80.82.62.31&gt;&gt; mehr sokia denne &lt;&lt;47.53.28.73.81.51.65.79.87.95&gt;&gt;
+P1_L19  att skona sigh, winna tidh, see, hwart uth saken hwalfwer, pa thet
+P1_L20  the kunna sigh desto batter och tijt lanckia: an att the holla thz sa bast
+P1_L21  wara for oss och caa [causa] communi. Ty &lt;&lt;3319&gt;&gt; &lt;&lt;2082^r&gt;&gt; nu fuller tamme-
+P1_L22  ligen desse &lt;&lt;298^r&gt;&gt; &lt;&lt;1564&gt;&gt;: &lt;&lt;mm.&gt;&gt; &lt;&lt;2792&gt;&gt; altidh &lt;&lt;232&gt;&gt; orsaker, an &lt;&lt;mm.&gt;&gt; &lt;&lt;t.&gt;&gt; &lt;&lt;1823&gt;&gt;
+P1_L23  hafwa. 3. Ty the &lt;&lt;2365&gt;&gt; &lt;&lt;q.&gt;&gt; &lt;&lt;752&gt;&gt; ther &lt;&lt;aa.&gt;&gt; an &lt;&lt;3143&gt;&gt;. Ty &lt;&lt;O.&gt;&gt; &lt;&lt;u.&gt;&gt; ofwer
+P1_L24  &lt;&lt;tt.&gt;&gt; machtog jaloux, &lt;&lt;rr.&gt;&gt; arnar giora &lt;&lt;Oo.&gt;&gt; &lt;&lt;1917&gt;&gt; &lt;&lt;rr.&gt;&gt; desse &lt;&lt;880&gt;&gt; &lt;&lt;rr.&gt;&gt; &lt;&lt;881&gt;&gt;
+P1_L25  tillijka medh &lt;&lt;3185&gt;&gt; till een &lt;&lt;71.72.27.73.78.49.25.93.85.87&gt;&gt; &lt;&lt;b.7.&gt;&gt; &lt;&lt;3143&gt;&gt;.
+P1_L26  4. ar iagh adverterat forr an iagh hijt kom, att &lt;&lt;2888&gt;&gt; hafwer &lt;&lt;936^t&gt;&gt;
+P1_L27  om &lt;&lt;mm.&gt;&gt; skulle widh &lt;&lt;3319&gt;&gt; &lt;&lt;250&gt;&gt; &lt;&lt;50.64.80.45.63.29.25.32.74&gt;&gt; H. Kon.
+P1_L28  M^ts salige &lt;&lt;3376&gt;&gt;: &lt;&lt;rr.&gt;&gt; ar &lt;&lt;794^erat&gt;&gt; quod &lt;&lt;ee.&gt;&gt; att the &lt;&lt;ee.&gt;&gt; &lt;&lt;46.24.79.53.76.-
+P1_L29  -30.26.31.73.86&gt;&gt; &lt;&lt;3185&gt;&gt; wijdare hoos &lt;&lt;2066 1/2&gt;&gt; thet &lt;&lt;3319&gt;&gt; och sedhan
+P1_L30  befann, ty ther offwer giordes icke den ringeste signification.
+P1_L31  5. wele &lt;&lt;mm.&gt;&gt; &lt;&lt;ee.&gt;&gt; saja &lt;&lt;r.&gt;&gt; &lt;&lt;2031&gt;&gt; &lt;&lt;uu.&gt;&gt; the har till [del: och] efter H. K. M^ts
+P1_L32  dodh forde consilier och anstalte Verfassung. 6. Saja the
+P1_L33  sigh icke wele undraga sigh thz algemaine Evangelische welwasende
+P1_L34  och den tydske frijheten: &lt;&lt;119 1/2&gt;&gt; det &lt;&lt;u.&gt;&gt; &lt;&lt;73.20.89.70.51.77.60.62.19.89&gt;&gt;
+P1_L35  &lt;&lt;rr.&gt;&gt; sa snart emot &lt;&lt;b.7.&gt;&gt; &lt;&lt;tt.&gt;&gt; som &lt;&lt;aa.&gt;&gt; &lt;&lt;3143&gt;&gt;. Ty the sprangia denne
+
+== PAGE 2 ==
+P2_L01  maximen uth, Man moste sa undflij den &lt;&lt;2633&gt;&gt; &lt;&lt;3180&gt;&gt; att &lt;&lt;2320&gt;&gt; &lt;&lt;ee.&gt;&gt; rak[a]
+P2_L02  &lt;&lt;55&gt;&gt; den &lt;&lt;3144^e&gt;&gt;. Hwilke allestads are &lt;&lt;87.27.26.69.12.24.28.82.25.30.-
+P2_L03  -95.15.84&gt;&gt; &lt;&lt;3841&gt;&gt;. Effter som (pro. 7.) E. E. icke skole mangestade[s]
+P2_L04  finna, at the nambna &lt;&lt;849&gt;&gt; &lt;&lt;3143&gt;&gt; eller att the &lt;&lt;aa.&gt;&gt; &lt;&lt;tt.&gt;&gt; &lt;&lt;rr.&gt;&gt; &lt;&lt;3143&gt;&gt; myk[et]
+P2_L05  hafwa till att gore: uthan blifwa allenast in terminis generalissim[is]
+P2_L06  och nampna sa myket then Fransosische ambassadeurn (snart sagt)
+P2_L07  som E. E. och doch alle badhe, efter the tydske Standerne.
+P2_L08  8. hafwer iagh aff fornambe mans mun, at fornemlige &lt;&lt;2887&gt;&gt;
+P2_L09  &lt;&lt;1807&gt;&gt; &lt;&lt;203&gt;&gt; hafwer sagt till them &lt;&lt;t.&gt;&gt; &lt;&lt;3162&gt;&gt; the holla aldeles ther fore
+P2_L10  at keijsaren larer beholla offwerhanden: pa hwilket fall the
+P2_L11  meena, at hwadh the hartill dags hafwa oss contribuerat, thet kun[ne]
+P2_L12  the fuller excusera, sigh hafwa giordt praesente exercitu coacti, ut
+P2_L13  Indi Diabolo, ne noceat: Men har effter moste the sij huru the keijs[a-]
+P2_L14  ren icke wijdare offendera. 9. Ser E. E. huru hogt the ex-
+P2_L15  mutza the licent gravamina i Ostersion: Och hwadh mehra sadant
+P2_L16  wore, thz fuller particularius opteknas kunde, om nodigt wore.
+P2_L17  E. E. warder alrabast sielf ther aff besinnande, quam vim sada[nt]
+P2_L18  betanckiande hafwer. Skall iagh for min person inter duo mala
+P2_L19  uthwalia ettdera, Sa will iagh heller hoos E. E. i denne saken
+P2_L20  synes formyket &lt;&lt;304&gt;&gt;... an &lt;&lt;90.51.80.50.60.30.53.64.16.62.16.86&gt;&gt;
+P2_L21  Gudh gifwe, iagh funne migh andtligen theruthinnan bedragen.
+P2_L22  Doch hoppas Jagh, om E. E. kunde sielff komma hijt i Creissen, hol[la]
+P2_L23  conventen, och personligen drijfwa warcket, (hwilket iagh de[t]
+P2_L24  endeste och baste remedium holler) att thz annu fuller in commun[i]
+P2_L25  skall ga for sigh; Doch ar tidhen thet fornembste, i acht till att
+P2_L26  taga, Gudh gifwe E. E. sa wist affkomma kunde, att &lt;&lt;2320&gt;&gt; m[a]
+P2_L27  &lt;&lt;92.56.32.25.58.24.79.51.32.26&gt;&gt; &lt;&lt;Oo.&gt;&gt; &lt;&lt;rr.&gt;&gt; &lt;&lt;O.&gt;&gt; Jagh holler intz rads[amt]
+P2_L28  nagot skrifftligen mehr medh dem at communicera, uthan warder
+P2_L29  them personligen besokiande, och rycker thermedh, pa H. Gabriel
+P2_L30  Oxenstiernas begaran, i dagh genom Mechelburg at Wolgast.
+P2_L31  Hwadh medell iagh nu i medler tidh hafwer att contentera
+P2_L32  the manga wexslar pa migh dragna are, thz later iagh E. E[xc.]
+P2_L33  gunsteligen besinna, Koparmyntet ar mast obligerat, och
+P2_L34  guarnisonerna, sa wal som Magazinerna fordra inthz lijtet.
+P2_L35  Beder fordenskuldh pa det hogste, om nagon antsatt aff th[e]
+P2_L36  Fransosische, Englische eller Hollandische subsidierna komma
+P2_CW   motte
+
+== PAGE 3 (POSTSCRIPTUM) ==
+# Upper closing of Page 3 (Swedish closing, dateline &quot;Datum Lubeck den 27. Junij Stil. vet. Ao 1633&quot;, JAS monogram)
+# and Page 4 (wrapper/address or blank leaf) are not present in the local scan crops.
+P3_L01  Illustrissime Domine, si videor fortasse nimium indulsisse &lt;&lt;304&gt;&gt;:
+P3_L02  obsecro, tribuat id benigne &lt;&lt;3218&gt;&gt; meae. Si sincere sentiunt quod
+P3_L03  scribunt; tolerari forte poterunt. Sin minus; vel pacem interim
+P3_L04  sperant, vel rerum conversionem, vel certe Electorem Saxoniae foederi
+P3_L05  Heilbrunnensi non accessurum: atq[ue] ita se quoq[ue] excusatos fore.
+P3_L06  Conventus universalis animos intentionesq[ue] propius aperiet.
+P3_L07  Rex Daniae nondum e Dania redijt. Hamela hic tandem pactis
+P3_L08  capta creditur. Kniphusius lentam obsidionem, bono Evangelicoru[m]
+P3_L09  hostiumq[ue] damno, excusat. Loquaculum vulgus non ita hic
+P3_L10  intelligit. Quod negocia mea non parum remoratur.
+P3_L11  Lebzelter hodie Hamburgo huc venit; &lt;&lt;75.25.80.24.30&gt;&gt; hujus melioris
+P3_L12  &lt;&lt;828^is&gt;&gt; &lt;&lt;t.&gt;&gt; &lt;&lt;73.62.32.26.19.20.18&gt;&gt; mihi dixit, petere pecuniam, suadere
+P3_L13  totalem &lt;&lt;uu.&gt;&gt; &lt;&lt;3143&gt;&gt; &lt;&lt;16.26.56.73.30.74.95.81.51.64.87.80.24.20.88&gt;&gt; vel
+P3_L14  saltem &lt;&lt;2523^m&gt;&gt; sed ex ore &lt;&lt;828^is&gt;&gt; &lt;&lt;ee.&gt;&gt; obtenturum certo putavit.
+P3_L15  Potissima arg[umen]ta persuadentia hoc loco sunt &lt;&lt;1545&gt;&gt; &lt;&lt;rr.&gt;&gt; &lt;&lt;1548&gt;&gt; tam pro
+P3_L16  me, quam illo.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oxenstierna1633/decode_r4339.txt">decode_r4339.txt</a></p><pre translate="no"># Unedited mechanical decode of DECODE R4339 (27 June 1633 OS, Lubeck).
+# Generated strictly by scripts/decode_r4339.py applying key.tsv to transcription_r4339.txt.
+# Zero manual edits, zero forced nomenclator guesses. Conventions:
+#   {word}     = cipher group decoded mechanically from key.tsv (nulls dropped; (v/w) marks homophone value v/w).
+#   [?code]    = cipher code or two-digit token with no entry in key.tsv (counted as a hole).
+#   [cont.]    = line wrap point where a hyphen-split two-digit run was joined on the preceding line.
+
+
+== PAGE 1 ==
+P1_SAL  [cropped: Hoghwelborne Herre,] / gunstige patron:
+P1_L01  Aff den 21/31. Junij malte E. Exc: Jagh korteligen, hwadh Jagh har
+P1_L02  i Lubeck muntligh proponerade, och hwadh the migh muntligen swarade,
+P1_L03  och att iagh sadant skrifftligh begarandes worde. Sadana Radsens
+P1_L04  skrifftlige resolution hafwer Jagh nu sedhan bekommet, sasom den
+P1_L05  lydher sub lit. A. Aff hwilken oachtadt Jagh ringa hopp sagh, repli-
+P1_L06  cerade iagh lijkwist ther opa (icke uthan betanckiande) skrifftligen,
+P1_L07  at bekomma nagot mehr {li(v/w)s} {i} desse, ut mihi videtur,
+P1_L08  {obscure} {och} {ambigue} saker, sasom Copian
+P1_L09  aff mijn replica sub lit. B. uthwijser. Hwaropa iagh fuller ingen wij-
+P1_L10  dare skrifftligh swar begarede, Lijkwist brachte the migh effter
+P1_L11  twa dagars efterblifwande, innelagde andtlige resolution sub litt. C.
+P1_L12  och onskede migh thermedh lycka pa reesan. Hwadh nu ther at
+P1_L13  ar, warder E. E. alrabast domendes. The syne fuller theruthin-
+P1_L14  nan hafwa en godh meningh, att the skiuta saken pa een general, dett
+P1_L15  Heilbrunniske Beslutet lijkmatigh, Creissverfassung. {Men} Jagh
+P1_L16  hafwer theruthinnan desse betanckiande, 1. forlata the oss nu
+P1_L17  dessemellan aldeles, och Hamburg follier theres Exempell. 2. {(v/w)identur}
+P1_L18  [cont.] mehr sokia denne {dilation}
+P1_L19  att skona sigh, winna tidh, see, hwart uth saken hwalfwer, pa thet
+P1_L20  the kunna sigh desto batter och tijt lanckia: an att the holla thz sa bast
+P1_L21  wara for oss och caa [causa] communi. Ty {Salvius} [?2082]^r nu fuller tamme-
+P1_L22  ligen desse [?298]^r {gemuther}: {de/dem} [?2792] altidh [?232] orsaker, an {de/dem} {i} [?1823]
+P1_L23  hafwa. 3. Ty the [?2365] [?q.] [?752] ther {medh} an {Swerige}. Ty [?O.] {ar} ofwer
+P1_L24  {war} machtog jaloux, {och} arnar giora [?Oo.] {Holsten} {och} desse [?880] {och} [?881]
+P1_L25  tillijka medh {sigh} till een {balance} [?b.7.] {Swerige}.
+P1_L26  4. ar iagh adverterat forr an iagh hijt kom, att [?2888] hafwer [?936]^t
+P1_L27  om {de/dem} skulle widh {Salvius} [?250] {condolera} H. Kon.
+P1_L28  M^ts salige [?3376]: {och} ar [?794]^erat quod {intet} att the {intet} {denigrera}
+P1_L29  [cont.] {sigh} wijdare hoos [?2066 1/2] thet {Salvius} och sedhan
+P1_L30  befann, ty ther offwer giordes icke den ringeste signification.
+P1_L31  5. wele {de/dem} {intet} saja [?r.] [?2031] {af} the har till [del: och] efter H. K. M^ts
+P1_L32  dodh forde consilier och anstalte Verfassung. 6. Saja the
+P1_L33  sigh icke wele undraga sigh thz algemaine Evangelische welwasende
+P1_L34  och den tydske frijheten: {Men} det {ar} {ambiguum}
+P1_L35  {och} sa snart emot [?b.7.] {war} som {medh} {Swerige}. Ty the sprangia denne
+
+== PAGE 2 ==
+P2_L01  maximen uth, Man moste sa undflij den [?2633] [?3180] att [?2320] {intet} rak[a]
+P2_L02  [?55] den [?3144]^e. Hwilke allestads are {lebzelters}
+P2_L03  [cont.] [?3841]. Effter som (pro. 7.) E. E. icke skole mangestade[s]
+P2_L04  finna, at the nambna [?849] {Swerige} eller att the {medh} {war} {och} {Swerige} myk[et]
+P2_L05  hafwa till att gore: uthan blifwa allenast in terminis generalissim[is]
+P2_L06  och nampna sa myket then Fransosische ambassadeurn (snart sagt)
+P2_L07  som E. E. och doch alle badhe, efter the tydske Standerne.
+P2_L08  8. hafwer iagh aff fornambe mans mun, at fornemlige [?2887]
+P2_L09  [?1807] {har} hafwer sagt till them {i} [?3162] the holla aldeles ther fore
+P2_L10  at keijsaren larer beholla offwerhanden: pa hwilket fall the
+P2_L11  meena, at hwadh the hartill dags hafwa oss contribuerat, thet kun[ne]
+P2_L12  the fuller excusera, sigh hafwa giordt praesente exercitu coacti, ut
+P2_L13  Indi Diabolo, ne noceat: Men har effter moste the sij huru the keijs[a-]
+P2_L14  ren icke wijdare offendera. 9. Ser E. E. huru hogt the ex-
+P2_L15  mutza the licent gravamina i Ostersion: Och hwadh mehra sadant
+P2_L16  wore, thz fuller particularius opteknas kunde, om nodigt wore.
+P2_L17  E. E. warder alrabast sielf ther aff besinnande, quam vim sada[nt]
+P2_L18  betanckiande hafwer. Skall iagh for min person inter duo mala
+P2_L19  uthwalia ettdera, Sa will iagh heller hoos E. E. i denne saken
+P2_L20  synes formyket [?304]... an {incuriosus}
+P2_L21  Gudh gifwe, iagh funne migh andtligen theruthinnan bedragen.
+P2_L22  Doch hoppas Jagh, om E. E. kunde sielff komma hijt i Creissen, hol[la]
+P2_L23  conventen, och personligen drijfwa warcket, (hwilket iagh de[t]
+P2_L24  endeste och baste remedium holler) att thz annu fuller in commun[i]
+P2_L25  skall ga for sigh; Doch ar tidhen thet fornembste, i acht till att
+P2_L26  taga, Gudh gifwe E. E. sa wist affkomma kunde, att [?2320] m[a]
+P2_L27  {pre(v/w)enire} [?Oo.] {och} [?O.] Jagh holler intz rads[amt]
+P2_L28  nagot skrifftligen mehr medh dem at communicera, uthan warder
+P2_L29  them personligen besokiande, och rycker thermedh, pa H. Gabriel
+P2_L30  Oxenstiernas begaran, i dagh genom Mechelburg at Wolgast.
+P2_L31  Hwadh medell iagh nu i medler tidh hafwer att contentera
+P2_L32  the manga wexslar pa migh dragna are, thz later iagh E. E[xc.]
+P2_L33  gunsteligen besinna, Koparmyntet ar mast obligerat, och
+P2_L34  guarnisonerna, sa wal som Magazinerna fordra inthz lijtet.
+P2_L35  Beder fordenskuldh pa det hogste, om nagon antsatt aff th[e]
+P2_L36  Fransosische, Englische eller Hollandische subsidierna komma
+P2_CW   motte
+
+== PAGE 3 (POSTSCRIPTUM) ==
+P3_L01  Illustrissime Domine, si videor fortasse nimium indulsisse [?304]:
+P3_L02  obsecro, tribuat id benigne [?3218] meae. Si sincere sentiunt quod
+P3_L03  scribunt; tolerari forte poterunt. Sin minus; vel pacem interim
+P3_L04  sperant, vel rerum conversionem, vel certe Electorem Saxoniae foederi
+P3_L05  Heilbrunnensi non accessurum: atq[ue] ita se quoq[ue] excusatos fore.
+P3_L06  Conventus universalis animos intentionesq[ue] propius aperiet.
+P3_L07  Rex Daniae nondum e Dania redijt. Hamela hic tandem pactis
+P3_L08  capta creditur. Kniphusius lentam obsidionem, bono Evangelicoru[m]
+P3_L09  hostiumq[ue] damno, excusat. Loquaculum vulgus non ita hic
+P3_L10  intelligit. Quod negocia mea non parum remoratur.
+P3_L11  Lebzelter hodie Hamburgo huc venit; {gener} hujus melioris
+P3_L12  [?828]^is {i} {auremm[?18]} mihi dixit, petere pecuniam, suadere
+P3_L13  totalem {af} {Swerige} {separationem} vel
+P3_L14  saltem [?2523]^m sed ex ore [?828]^is {intet} obtenturum certo putavit.
+P3_L15  Potissima arg[umen]ta persuadentia hoc loco sunt [?1545] {och} [?1548] tam pro
+P3_L16  me, quam illo.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oxenstierna1633/reading.md">reading.md</a></p><pre translate="no"># Reading of DECODE R4339 (Johan Adler Salvius to Axel Oxenstierna, Lubeck, 27 June 1633 OS)
+
+**State:** decoded, not read (see exact cipher-word and hole counts below; `decode_r4339.txt` holds the separate unedited mechanical output of `scripts/decode_r4339.py` applying `key.tsv` to `transcription_r4339.txt`).
+
+**Coverage:** Complete text of all local scan crops of `DECODE R4339` (Page 1 from salutation line 2 to bottom, Page 2 complete with slight right-margin trim of 1 to 3 letters on some clear words marked in brackets, and Page 3 full Latin Postscriptum). The top salutation line of Page 1, the upper Swedish closing of Page 3 (continuing from catchword `motte` to the dateline &quot;Datum Lubeck den 27. Junij Stil. vet. Ao 1633&quot; and `JAS` monogram), and Page 4 (wrapper/address or blank leaf) are not present in the local scan crops and are not transcribed here.
+
+## Markup and departure conventions
+
+- `**word**`: cipher word decoded from `key.tsv` (two-digit homophonic run, glossed nomenclator code, or glossed function code).
+- `[?code]`: unvalued cipher group left open (every `[?code]` is counted as a hole).
+- Every departure from the unedited mechanical output of `decode_r4339.txt` is explicitly marked inline and listed in the Departure Register below.
+
+## Automated counts across all cipher words in R4339
+
+Produced directly by `python3 targets/oxenstierna1633/scripts/decode_r4339.py`:
+
+| Measure | Count | Share |
+| --- | --- | --- |
+| Total cipher words / groups in scanned pages (P1, P2, P3 Postscriptum) | 106 | 100.0% |
+| Two-digit alphabetical runs decoded cleanly by `key.tsv` | 14 of 15 | 13.2% |
+| Two-digit alphabetical runs with unvalued token / departure (`73.62.32.26.19.20.18`) | 1 of 15 | 0.9% |
+| Glossed nomenclator occurrences resolved from `R4338`/`R4340` (7 distinct codes) | 16 | 15.1% |
+| Glossed function-code occurrences resolved from `R4338`/`R4340` (8 distinct codes) | 32 | 30.2% |
+| Unvalued nomenclator / letter-code occurrences (37 distinct codes) | 43 | 40.6% |
+| **Sure cipher words (mechanical full key, zero `[?...]` in group)** | **62 / 106** | **58.5%** |
+| **Holes (mechanical full key: 43 unvalued codes + 1 partial run)** | **44 / 106** | **41.5%** |
+| **Strict sure cipher words (also flagging 3 syntactically uncertain `tt.` occurrences)** | **59 / 106** | **55.7%** |
+| **Strict holes/uncertainties (43 unvalued + 1 partial run + 3 `tt.`)** | **47 / 106** | **44.3%** |
+| Directly glossed-only subset (zero `R4339` letter/null inference: `gener` + 16 nom. + 32 func.) | 49 / 106 | 46.2% |
+| Two-digit tokens inside the 15 runs (glossed / inferred / unvalued) | 93 / 45 / 1 (of 139) | 66.9% glossed |
+| All individual cipher tokens across R4339 (valued / total) | 186 / 230 | 80.9% |
+
+Because 44 of 106 cipher groups (47 counting the 3 syntactically uncertain `tt.` occurrences) are holes distributed across nearly every cipher-bearing sentence on Pages 1 to 3, `R4339` does not meet the CypherSolver read bar (0.95) and stays filed as **decoded, not read**.
+
+## Full reading in manuscript order
+
+### Page 1
+
+[cropped: Hoghwelborne Herre,] gunstige patron:
+
+Aff den 21/31. Junij malte E. Exc: Jagh korteligen, hwadh Jagh har i Lubeck muntligh proponerade, och hwadh the migh muntligen swarade, och att iagh sadant skrifftligh begarandes worde. Sadana Radsens skrifftlige resolution hafwer Jagh nu sedhan bekommet, sasom den lydher sub lit. A. Aff hwilken oachtadt Jagh ringa hopp sagh, replicerade iagh lijkwist ther opa (icke uthan betanckiande) skrifftligen, at bekomma nagot mehr **liws** [mech: `li(v/w)s`] **i** desse, ut mihi videtur, **obscure** **och** **ambigue** saker, sasom Copian aff mijn replica sub lit. B. uthwijser. Hwaropa iagh fuller ingen wijdare skrifftligh swar begarede, Lijkwist brachte the migh effter twa dagars efterblifwande, innelagde andtlige resolution sub litt. C. och onskede migh thermedh lycka pa reesan.
+
+Hwadh nu ther at ar, warder E. E. alrabast domendes. The syne fuller theruthinnan hafwa en godh meningh, att the skiuta saken pa een general, dett Heilbrunniske Beslutet lijkmatigh, Creissverfassung. **Men** Jagh hafwer theruthinnan desse betanckiande,
+
+1. forlata the oss nu dessemellan aldeles, och Hamburg follier theres Exempell.
+2. **videntur** [mech: `(v/w)identur`] mehr sokia denne **dilation** att skona sigh, winna tidh, see, hwart uth saken hwalfwer, pa thet the kunna sigh desto batter och tijt lanckia: an att the holla thz sa bast wara for oss och caa [causa] communi. Ty **Salvius** [?2082]^r nu fuller tammeligen desse [?298]^r **gemuther**: **de/dem** [?2792] altidh [?232] orsaker, an **de/dem** **i** [?1823] hafwa.
+3. Ty the [?2365] [?q.] [?752] ther **medh** an **Swerige**. Ty [?O.] **ar** ofwer **war** [?tt. syntax uncertain] machtog jaloux, **och** arnar giora [?Oo.] **Holsten** **och** desse [?880] **och** [?881] tillijka medh **sigh** till een **balance** [?b.7.] **Swerige**.
+4. ar iagh adverterat forr an iagh hijt kom, att [?2888] hafwer [?936]^t om **de/dem** skulle widh **Salvius** [?250] **condolera** H. Kon. M^ts salige [?3376]: **och** ar [?794]^erat quod **intet** att the **intet** **denigrera** **sigh** wijdare hoos [?2066 1/2] thet **Salvius** och sedhan befann, ty ther offwer giordes icke den ringeste signification.
+5. wele **de/dem** **intet** saja [?r.] [?2031] **af** the har till [del: och] efter H. K. M^ts dodh forde consilier och anstalte Verfassung.
+6. Saja the sigh icke wele undraga sigh thz algemaine Evangelische welwasende och den tydske frijheten: **Men** det **ar** **ambiguum** **och** sa snart emot [?b.7.] **war** [?tt. syntax uncertain] som **medh** **Swerige**. Ty the sprangia denne
+
+### Page 2
+
+maximen uth, Man moste sa undflij den [?2633] [?3180] att [?2320] **intet** rak[a] [?55] den [?3144]^e. Hwilke allestads are **Lebzelters** [?3841].
+
+Effter som (pro. 7.) E. E. icke skole mangestade[s] finna, at the nambna [?849] **Swerige** eller att the **medh** **war** [?tt. syntax uncertain] **och** **Swerige** myk[et] hafwa till att gore: uthan blifwa allenast in terminis generalissim[is] och nampna sa myket then Fransosische ambassadeurn (snart sagt) som E. E. och doch alle badhe, efter the tydske Standerne.
+
+8. hafwer iagh aff fornambe mans mun, at fornemlige [?2887] [?1807] **har** hafwer sagt till them **i** [?3162] the holla aldeles ther fore at keijsaren larer beholla offwerhanden: pa hwilket fall the meena, at hwadh the hartill dags hafwa oss contribuerat, thet kun[ne] the fuller excusera, sigh hafwa giordt praesente exercitu coacti, ut Indi Diabolo, ne noceat: Men har effter moste the sij huru the keijs[a]ren icke wijdare offendera.
+9. Ser E. E. huru hogt the exmutza the licent gravamina i Ostersion: Och hwadh mehra sadant wore, thz fuller particularius opteknas kunde, om nodigt wore. E. E. warder alrabast sielf ther aff besinnande, quam vim sada[nt] betanckiande hafwer. Skall iagh for min person inter duo mala uthwalia ettdera, Sa will iagh heller hoos E. E. i denne saken synes formyket [?304]... an **incuriosus**. Gudh gifwe, iagh funne migh andtligen theruthinnan bedragen.
+
+Doch hoppas Jagh, om E. E. kunde sielff komma hijt i Creissen, hol[la] conventen, och personligen drijfwa warcket, (hwilket iagh de[t] endeste och baste remedium holler) att thz annu fuller in commun[i] skall ga for sigh; Doch ar tidhen thet fornembste, i acht till att taga, Gudh gifwe E. E. sa wist affkomma kunde, att [?2320] m[a] **prevenire** [mech: `pre(v/w)enire`] [?Oo.] **och** [?O.]. Jagh holler intz rads[amt] nagot skrifftligen mehr medh dem at communicera, uthan warder them personligen besokiande, och rycker thermedh, pa H. Gabriel Oxenstiernas begaran, i dagh genom Mechelburg at Wolgast. Hwadh medell iagh nu i medler tidh hafwer att contentera the manga wexslar pa migh dragna are, thz later iagh E. E[xc.] gunsteligen besinna, Koparmyntet ar mast obligerat, och guarnisonerna, sa wal som Magazinerna fordra inthz lijtet. Beder fordenskuldh pa det hogste, om nagon antsatt aff th[e] Fransosische, Englische eller Hollandische subsidierna komma [catchword: motte]
+
+### Page 3 (Postscriptum)
+
+Illustrissime Domine, si videor fortasse nimium indulsisse [?304]: obsecro, tribuat id benigne [?3218] meae. Si sincere sentiunt quod scribunt; tolerari forte poterunt. Sin minus; vel pacem interim sperant, vel rerum conversionem, vel certe Electorem Saxoniae foederi Heilbrunnensi non accessurum: atq[ue] ita se quoq[ue] excusatos fore. Conventus universalis animos intentionesq[ue] propius aperiet. Rex Daniae nondum e Dania redijt. Hamela hic tandem pactis capta creditur. Kniphusius lentam obsidionem, bono Evangelicoru[m] hostiumq[ue] damno, excusat. Loquaculum vulgus non ita hic intelligit. Quod negocia mea non parum remoratur.
+
+Lebzelter hodie Hamburgo huc venit; **gener** hujus melioris [?828]^is **i** **aurem** [mech: `auremm[?18]`; trailing `20.18` open] mihi dixit, petere pecuniam, suadere totalem **af** **Swerige** **separationem** vel saltem [?2523]^m sed ex ore [?828]^is **intet** obtenturum certo putavit. Potissima arg[umen]ta persuadentia hoc loco sunt [?1545] **och** [?1548] tam pro me, quam illo.
+
+## All 15 two-digit alphabetical runs in R4339
+
+| Place | Cipher sequence | Mechanical decode (`key.tsv`) | Reading | Status |
+| --- | --- | --- | --- | --- |
+| `P1_L07` | `29.51.59.16.93` | `li(v/w)s` | `liws` (*ljus*, light) | complete (uses inferred `93=null`) |
+| `P1_L08` | `64.71.15.50.60.30.25` | `obscure` | `obscure` | complete (uses inferred `15=s`) |
+| `P1_L08` | `73.19.69.52.75.62.26.86` | `ambigue` | `ambigue` | complete (uses inferred `52=i, 62=u, 86=null`) |
+| `P1_L17-18` | `57.51.47.26.80.82.62.31` | `(v/w)identur` | `videntur` | complete (uses inferred `57=v/w, 47=d, 62=u`) |
+| `P1_L18` | `47.53.28.73.81.51.65.79.87.95` | `dilation` | `dilation` | complete (uses inferred `47=d, 53=i, 28=l, 65=o`) |
+| `P1_L25` | `71.72.27.73.78.49.25.93.85.87` | `balance` | `balance` | complete (uses inferred `27=l, 78=n, 49=c, 93/85=null`) |
+| `P1_L27` | `50.64.80.45.63.29.25.32.74` | `condolera` | `condolera` | complete (uses inferred `45=d, 63=o, 74=a`) |
+| `P1_L28-29` | `46.24.79.53.76.30.26.31.73.86` | `denigrera` | `denigrera` | complete (uses inferred `46=d, 53=i, 86=null`) |
+| `P1_L34` | `73.20.89.70.51.77.60.62.19.89` | `ambiguum` | `ambiguum` | complete (uses inferred `20=m, 70=b, 77=g, 62=u, 89=null`) |
+| `P2_L02-03` | `87.27.26.69.12.24.28.82.25.30.95.15.84` | `lebzelters` | `Lebzelters` | complete (uses inferred `27/28=l, 12=z, 15=s, 84=null`) |
+| `P2_L20` | `90.51.80.50.60.30.53.64.16.62.16.86` | `incuriosus` | `incuriosus` | complete (uses inferred `53=i, 62=u, 90/86=null`) |
+| `P2_L27` | `92.56.32.25.58.24.79.51.32.26` | `pre(v/w)enire` | `prevenire` | complete (uses inferred `58=v/w, 92=null`) |
+| `P3_L11` | `75.25.80.24.30` | `gener` | `gener` | complete (100% glossed letters) |
+| `P3_L12` | `73.62.32.26.19.20.18` | `auremm[?18]` | `aurem` + `[?20.18]` | **hole/departure** (`18` unvalued; extra `20=m` after `19=m`) |
+| `P3_L13` | `16.26.56.73.30.74.95.81.51.64.87.80.24.20.88` | `separationem` | `separationem` | complete (uses inferred `74=a, 20=m, 88=null`) |
+
+## Departure register (every difference between mechanical `decode_r4339.txt` and this reading)
+
+1. **`P3_L12` (`73.62.32.26.19.20.18`):** Mechanical output is `auremm[?18]` because `key.tsv` maps `19=m`, `20=m`, and has no entry for `18`. The Latin context (`i ... mihi dixit`, matching Salvius&#x27;s own clear phrase `sadhe migh in aurem` on `R4338 P2 l. 31`) strongly indicates `aurem` for `73.62.32.26.19`, leaving trailing `20.18` unexplained (possible scribal slip or separate two-code group). Counted as a hole in all tallies.
+2. **Allograph selection `(v/w)` on `P1_L07`, `P1_L17`, `P2_L27`:** `key.tsv` encodes the `57-59` block as `v/w` (`59` is glossed `w` in `Bulow`). The reading selects `w` in Swedish `liws` (`P1_L07`) and `v` in Latin `videntur` (`P1_L17`) and `prevenire` (`P2_L27`).
+3. **Capitalization on `P2_L02` (`lebzelters` -&gt; `Lebzelters`):** Proper name of Saxon envoy Friedrich Lebzelter (named in clear on `P3_L11`).
+4. **Syntactic flag on `tt.` (`P1_L24`, `P1_L35`, `P2_L04`):** `key.tsv` carries the literal `R4340 P3 l. 13` gloss `war` (`them tt. 2103:` = `them war Drottning`). In `R4339`, `tt.` stands in standalone noun-phrase slots (`ofwer tt. machtog jaloux`, `emot [?b.7.] tt. som medh Swerige`, `medh tt. och Swerige`), suggesting a first-person plural / Swedish-side pronoun or title rather than simple possessive `war`. Flagged in the strict count (`59/106`, `47` holes/uncertainties).
+5. **Unvalued nomenclator and letter codes (43 occurrences across 37 distinct codes):** Every one is left bracketed as `[?code]` without guessing, even where German alphabetical order in the 1633 nomenclator suggests a semantic neighborhood (for example `2082^r` near `2080 kein`/`2086 Kindt`, `2523^m` next to `2522 Neustadt`, `3376` in the `T`-band after `M^ts salige`, `828^is` in the `C`-band).
+
+## Summary of partial content recovered (with holes marked)
+
+Seven months after King Gustavus Adolphus&#x27;s death at Lutzen, Salvius writes from Lubeck on 27 June 1633 (OS) summarizing his written exchanges (enclosures A, B, and C) with the Lubeck council, which seeks to defer action to a general circle assembly. He lists nine numbered reservations (with many nomenclator codes still open): Lubeck and Hamburg appear to seek **delay** (`dilation`) to watch how the war turns; `[?O.]` is intensely jealous and aims to draw **Holstein** and `[?880]`, `[?881]` into a **balance** against **Sweden**; an insider tip warned Salvius that `[?2888]` debated whether to **condole** (`condolera`) with **Salvius** on the King&#x27;s late `[?3376]` and voted **no** so as not to **compromise/blacken** (`denigrera`) themselves with `[?2066 1/2]`; their pledge to the Evangelical cause is **ambiguous** (`ambiguum`); everywhere are **Lebzelters** `[?3841]`; Salvius would rather appear too `[?304]` than **negligent** (`incuriosus`) and urges Oxenstierna to come personally to **forestall** (`prevenire`) `[?Oo.]` and `[?O.]`. In the Latin Postscriptum, Salvius reports that Hameln is believed taken on terms (with Kniphausen defending the slow siege) and that Friedrich Lebzelter arrived that day from Hamburg; the **son-in-law** (`gener`) of this better `[?828]^is` told him in his **ear** (`aurem [?20.18]`) that Lebzelter is seeking money and urging a total **separation** (`separationem`) from **Sweden** or at least `[?2523]^m`, though he judged from `[?828]^is`&#x27;s mouth that he would **not** obtain it.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oxenstierna1633/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/oxenstierna1633.json"></figure>
 <!-- replay:end -->
 <h2 id="sources"><span class="num">03</span>Sources</h2>
 <ul>
-<li>Riksarkivet, Stockholm, Oxenstiernska samlingen E 708: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/4338">R4338</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4339">R4339</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4340">R4340</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4341">R4341</a>.</li>
+<li>Riksarkivet, Stockholm, Oxenstiernska samlingen E 708: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/4338">R4338</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4339">R4339</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4340">R4340</a> (and <a href="https://de-crypt.org/decrypt-web/RecordsView/4341">R4341</a>, now a separate target, <code translate="no">targets/salvius1635/</code>).</li>
 <li>Riksarkivet catalogue records: <a href="https://data.riksarkivet.se/archive/ucDQuPya1QLMUpVXdAiro7">E 708 A</a> and <a href="https://data.riksarkivet.se/archive/2hhZg3ZsE4zMgKbE9OaND7">E 708 B</a> (&ldquo;Salvius, Johan Adler&rdquo;); <a href="https://data.riksarkivet.se/archive/uFzydVoaGf5iqAIHHtCyq3">E 744</a> (&ldquo;Tungel-T&ouml;rnsk&ouml;ld&rdquo;).</li>
 </ul>
 <p class="muted">Notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/oxenstierna1633">targets/oxenstierna1633/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Swedish letters to Oxenstierna, June 1633”, Cyphersolver, posted 15 October 2026, updated 14 November 2026, repository commit ead75ee22c, https://cyphersolver.com/oxenstierna1633.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Swedish letters to Oxenstierna, June 1633”, Cyphersolver, posted 15 October 2026, updated 14 November 2026, repository commit ead75ee22c, https://cyphersolver.com/oxenstierna1633.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-oxenstierna1633,
-  author = {Daniel Bourdeau},
-  title = {Swedish letters to Oxenstierna, June 1633},
+<p class="citetext">Prabal Gupta and Brice Dudout, “Swedish letters to Oxenstierna, June–August 1633”, Cyphersolver, posted 15 October 2026, updated 2 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/oxenstierna1633.html.</p>
+<p class="citebtns"><button type="button" data-copy="Prabal Gupta and Brice Dudout, “Swedish letters to Oxenstierna, June–August 1633”, Cyphersolver, posted 15 October 2026, updated 2 December 2026, repository commit 891b4ec42d, https://cyphersolver.com/oxenstierna1633.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-oxenstierna1633,
+  author = {Prabal Gupta and Brice Dudout},
+  title = {Swedish letters to Oxenstierna, June–August 1633},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 October 2026, updated 14 November 2026, repository commit ead75ee22c},
+  note = {posted 15 October 2026, updated 2 December 2026, repository commit 891b4ec42d},
   url = {https://cyphersolver.com/oxenstierna1633.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -116,8 +446,8 @@
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Manuscript rights: Riksarkivet, Stockholm, via DECODE</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="smolensk1633.html" rel="prev">&larr; Besieged Smolensk to Radziwi&#322;&#322; 1633 1633</a><a href="geleen1633.html" rel="next">Electors to Geleen 1633 1633 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+oxenstierna1633&amp;page=https%3A%2F%2Fcyphersolver.com%2Foxenstierna1633.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="solve-replay.js?v=18ff2458" defer></script>
-<script src="zoom.js?v=18ff2458" defer></script>
-<script src="site.js?v=18ff2458"></script>
+<script src="solve-replay.js?v=c498d39b" defer></script>
+<script src="zoom.js?v=c498d39b" defer></script>
+<script src="site.js?v=c498d39b"></script>
 </body>
 </html>

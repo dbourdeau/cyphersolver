@@ -1,0 +1,281 @@
+# babbi1555: Francesco Babbi's figure cipher, Ferrara to Cosimo I, 1551-55 (lead 2347)
+
+Status: not read. Key partly recovered from the decipherments of the time (445 cc. 367/368, 444 cc. 126/127) and
+tested twice under plans frozen and stamped by FreeTSA before each run. The first test passed its rule only thinly.
+The second test's rule was chosen after round 1's result had been seen, and it uses a different measure (slip
+similarity); under it the second test passed clearly. The two bare pages, 445 c. 386 and 402 A c. 675, decode into
+Italian phrases with holes in most lines: decoded, not read.
+
+AI agents (Claude Opus 5.5) did all of this work on 28 Nov 2026. One lead agent, three helper agents and one
+independent AI reviewer of ours (below) worked between about 17:00 and 20:10 UTC; the packaging agent's marking pass
+of the readings and its recount ran until about 23:10 UTC; a second AI agent applied the fixes of a cold check
+(another AI agent of ours) from about 23:30 UTC. **No person has checked any of it**: not the
+transcriptions, the slip readings, the alignments, the tables, the decodes, the readings or the dating argument.
+Nothing here was published before this folder. Times are UTC; the lead agent's notes were kept in Eastern time
+(UTC-5).
+
+## Results, in the order they were registered
+
+1. **Round 1, plan frozen and stamped by FreeTSA at 18:25:47 UTC** (`freeze/babbi/PROTOCOL_babbi.md`, manifest
+   `freeze/babbi/MANIFEST_babbi_freeze.txt`, 26 files, SHA-256
+   `9dd9456ef887ffed6502a135d592814f3d6c5a198bf5dc2c53df90a13ac62e29`). Table built from 445 c. 368 against its
+   decipherment slip c. 367; held-out page 444 c. 127.
+   - The pass rule was a word measure: W, the share of decoded letters that fall in Italian words of the upstream
+     list `lang/lexicons/it.json.gz`, at least 0.70 and above the best of 1,000 shuffled tables.
+   - **It passed only thinly: W = 0.938 against a control best of 0.923** (mean 0.695). The measure barely separates
+     the real table from shuffled ones: with this large word list, short words are easy to find in any string.
+   - Reported, but not part of the rule: the similarity of the decode to the reading of the slip 444 c. 126r (a
+     difflib character ratio) was **0.707 against a control best of 0.282** (mean 0.158)
+     (`freeze/babbi/step_test_444_127.txt`).
+2. **Round 2, plan frozen and stamped by FreeTSA at 19:36:28 UTC** (`freeze/babbi/round2/PROTOCOL_babbi_round2.md`,
+   manifest `freeze/babbi/round2/MANIFEST_babbi_round2.txt`, 20 files, SHA-256
+   `74c78ada53c78c35762dc614402133fa2ebb77e19f2af4606d3be2c30109ce32`; the round-2 token stamps the manifest's
+   SHA-512, `3fb3b3992e44a80c...`, not this SHA-256; the round-1 token stamps the SHA-256 above). Table extended with
+   the 444 cc. 127/126 pair; held-out page 444 c. 113, whose figures had never been decoded, against the interlinear
+   words written over them. The 113 gloss shares a few phrases with the 126 slip used in the build ("buona soma di
+   danari", "questo Duca", "a quello che habbino a servire"); the two are separate documents, so this is not a leak,
+   but such shared phrases help the score.
+   - The pass rule was the slip similarity S (matched letters over decoded letters, edit-distance alignment), at least
+     0.50 and above the best of 1,000 shuffled tables. This rule was chosen after round 1's thin result had been
+     seen. S is a different measure from round 1's reported 0.707, which is a difflib ratio, so the two figures are
+     not comparable.
+   - **It passed: S = 0.648 against a control best of 0.364** (mean 0.267) (`freeze/babbi/round2/step_test_444_113.txt`).
+3. **Also reported in round 2, not in its rule:** a stricter word measure (letters inside words of four or more
+   letters) **does not separate the real table at all on this page: 0.533 against a control best of 0.680**. Slip
+   similarity is the only usable score for this cipher.
+4. **The round-2 extension added only one symbol, 67 = u**, and its votes are tied (o 2, u 2; the value was taken by
+   vote order). The round-2 decode equals the round-1 decode on 402 A c. 675 and differs in one place on 445 c. 386.
+5. **Two symbols of the round-2 table are tied 2 to 2** and were kept by vote order: 67 = u (o 2, u 2) and y. = b
+   (b 2, r 2; in the round-1 table y. had b 2 and no rival, and the 127/126 votes added r 2). Every word they decide on the bare pages is counted as a hole:
+   67's one place, 445 c. 386 L01, is `[?u]`; y. decides "obstante" (386 L01) and "bene" (675 L09), now `[?obstante]`
+   and `[?bene]`, and the cut word `[?be-]` at the end of 386 L01, already a hole.
+
+The order of plan and run rests on the two FreeTSA tokens: the manifests, which hash the protocols, tables, scripts,
+transcriptions and the slip readings used as references, were stamped before each test. The decode scripts
+(`freeze/scripts/babbi_decode_bare.py`, `freeze/babbi/round2/b2_decode.py`) are not in the manifests; `rerun.py`
+reruns them and their outputs come out byte-identical. Everything else about timing
+rests on local file times and the lead agent's notes only:
+- the held-out pages were opened before the stamps, but only as figures: 444 c. 127 and 444 c. 113 were transcribed
+  blind by the helpers from about 17:12 UTC; the lead agent first read the slip 444 c. 126r at about 18:20 UTC and the
+  113 gloss shortly before 19:36 UTC (the gloss file says "about 14:38 EST", but it is in the manifest stamped at
+  19:36:28 UTC, so it was written before that); the lead's vetting text, read during the claim check, quotes phrases
+  of the 126 slip;
+- each test was run once, at about 18:26 and 19:36 UTC;
+- the round-2 protocol's header says "about 14:45 EST"; it was written before the stamp, 14:36:28 EST (19:36:28 UTC).
+  The file is hashed and was not edited.
+
+## The documents
+
+Archivio di Stato di Firenze (ASF), Mediceo del Principato, Carteggio universale di Cosimo I. The images are public on
+the archive's PAD viewer (no login); links are by carta. Images were fetched by curl on 28 Nov 2026 at 2000 px and kept
+locally with SHA-256 sums; none is in this folder.
+
+| Page | What it is | Used for | PAD image |
+|---|---|---|---|
+| 445 c. 368r | Babbi avviso in figures, 9 lines (inventory note 52) | round-1 build | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=604332&ua=445 |
+| 445 c. 367r | its clear decipherment slip, 6 lines | round-1 build | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=604330&ua=445 |
+| 444 c. 127r | avviso in figures, 17 lines, filed with Babbi's letters of 18-19 Mar 1555 | round-1 test, round-2 build | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=603167&ua=444 |
+| 444 c. 126r | its clear decipherment slip, 14 lines (identified in the vetting of lead 2347) | round-1 reference, round-2 build | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=603165&ua=444 |
+| 444 c. 113r | Babbi, Ferrara, 28 Mar 1555, 4 lines of figures with small interlinear words of the time | round-2 test | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=603139&ua=444 (lead 2347 gives 18 Mar 1555; 28 Mar is as read on the page by the lead agent, not checked by a person) |
+| 445 c. 386r | "Avviso in cifra di [Francesco Babbi]", 14 lines, filed inside his letter of 14 Apr 1555 (cc. 385, 387) | bare page, decoded | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=604368&ua=445 |
+| 402 A c. 675r | undated page of figures, 18 lines, filed with letters of 9 May 1551; dark | bare page, decoded | https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=540096&ua=991 |
+
+Versos: 386v blank (https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=604369&ua=445); 675v show-through only, no endorsement or date (https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=540097&ua=991).
+
+Figure counts of the settled transcriptions (`python3 targets/babbi1555/count_words.py`): 386r 626 figures in 14
+lines, 675r 822 in 18, 368r 369 in 9, 127r 731 in 17, 113r 145 in 4.
+
+## The system (as far as the two pairs show it)
+
+- A figure with a dot below is a one-figure symbol: 0. a, 1. e, 2. i, 3. o, 4. s, 5. t, 6. u/v, 8. d, 9. s, y. b.
+- Undotted figures pair into two-figure symbols, in alphabetical order: 10 c, 12 g, 13 h, 14 l, 15 m, 16 n, 17 p,
+  19 r (and 1y r). 18 is not in the tables; "cinquanta" on 675 needs 18 = q, which fits the series.
+- Homophones: 20 e, 21 a, 24 l, u m, y r.
+- Word signs: 92 che, 5y di, 66 questo.
+- The writer does not always dot correctly, so the decoder (`freeze/scripts/babbi_lib.py`, a deterministic dynamic
+  programme with no language model) lets an undotted figure stand alone at a cost.
+- `y` and `u` are the settler's labels for two written shapes not settled as digits (`freeze/transcripts/S_GLYPHS.md`).
+- Seen in the 127 alignment but not in either table, because the decoder gives each symbol one value: the dotted
+  figures 3. 8. (with 4) for "non" (5 places), a dotted 2 sometimes for "per". The readings mark "non" as a departure.
+
+Tables: `freeze/babbi/table_frozen.json` (round 1, 27 symbols: 24 letter symbols for 17 letters, and 3 word signs;
+the frozen protocol, written before the build, says "21 letter values, 3 word values", which matches neither count;
+the hashed protocol was not edited) and `freeze/babbi/round2/table_round2.json` (round 2,
+28 symbols), both with their votes. `key.tsv` lists the round-2 table with its votes.
+
+## Who did what
+
+- **Transcription.** Helpers A and B (Claude Opus helper agents, about 17:12-17:50 UTC) transcribed the five cipher
+  pages blind and independently, figure by figure with dots, under `freeze/helper_brief/TRANSCRIBE_BRIEF.md`. Neither
+  saw a slip. By helper C's own counts (the `COUNT:` line of each `S_*.txt`) they disagreed in 49, 108, 28, 69 and 97
+  places (368, 127, 113, 386, 675): 351 in all, many of them one shape given different digit names. The machine
+  difference files `freeze/transcripts/DIFF_*.txt` have 104, 180, 56, 158 and 208 lines (706); a line there is a
+  character difference, not a disagreement, and one disagreement often spans several lines. The interlinear words on 444 c. 113 were visible on that
+  image; all three helpers say they did not use them.
+- **Settling.** Helper C (Claude Opus, about 17:55-18:22 UTC) ruled on the disagreements on the images and fixed one
+  label per shape (`freeze/transcripts/S_*.txt`, `S_GLYPHS.md`): 317 of the 351 disagreements settled, 34 still open
+  (3, 6, 5, 6 and 14).
+- **Everything else** was done by the lead agent (Claude Opus 5.5): reading the slips and the 113 gloss, working out
+  the system, the hand alignment of the 445 pair, both protocols, the builds, the tests and the readings.
+- **Independent AI check.** An AI agent of ours, Claude Opus 5.5, which did none of the work above, checked it on
+  28 Nov 2026, 19:42-20:07 UTC (14:42-15:07 EST). It read the slips from the images before opening the agent's
+  readings, spot-checked 20 figures on each bare page against the images (seeds 1555 and 1551: 20 of 20 agree on each)
+  and decoded the Corsica passage by hand. Its draw was 4 lines per page, then 5 figures in each: 445 c. 386 lines 1, 6,
+  11 and 12; 402 A c. 675 lines 2, 5, 13 and 18. Its report gives the token positions only for the places it was less
+  sure of (386 L11 token 1; 675 L05 token 35, L18 tokens 3 and 27); the other positions were not recorded. Its findings are applied below, in new files only. It is not a person.
+
+## Readings of the bare pages
+
+`reading/reading_445_386.md` and `reading/reading_402A_675.md`: the round-2 readings of the lead agent (one model
+reader), written again in this repository's marks by the packaging agent after checking each word against the round-2
+decode. Every departure from the key is marked; nothing was re-read from the image.
+
+- **Measured count of the rewritten files** (`python3 targets/babbi1555/count_words.py`; all words, a word cut at the
+  line end counted once, an undivided stretch counted as one hole of unknown extent; a word with a supplied or changed
+  letter, or one decided by a tied symbol, is a hole):
+  - 445 c. 386: 120 words, 75 straight from the key (49 of three or more letters), 45 holes (12 of them stretches);
+    share from the key 0.625;
+  - 402 A c. 675: 175 words, 109 straight from the key (52 of three or more letters), 66 holes (29 of them
+    stretches); share from the key 0.623.
+  These replace the packaging agent's first recount (123/78/45 and 177/112/65), which had two faults found by the cold
+  check: `count_words.py` did not join a bracketed cut word such as `[?be-]` to the start of the next line, so some
+  continuations counted as words straight from the key (fixed in the script; corrected to 120/76/44 and 175/110/65),
+  and "obstante" and "bene", decided by the tied y., were counted as clean (now holes).
+- Aside, superseded: the registered round-2 hand count (by hand, words of three or more letters, including some
+  fragments split at line ends) was about 60 words straight from the key and 20 holes on 386, about 60 and 24 on 675.
+  It is higher than the measured count because the marking pass found departures the round-2 files did not
+  mark: on 386 ha{+bb}i twice, ma{+g}gior, de{+l} mondo, stat{+o}, racc{+a}pitusato, r{+a}ro; on 675 {+q}ueste (found by
+  the independent check), cin{+q}uanta in L06, ac{+c}orsi, te{+m}-.
+- Holes stand in almost every line, so both pages are **decoded, not read**.
+- **445 c. 386, sense with all doubts:** its phrases suggest that, notwithstanding what the writer wrote yesterday,
+  the news of "la creatione de{+l} nuouo" was received with great displeasure ("ma{+g}gior dispiacere", itself a
+  hole); "molta participatione"; "doppo la creatione"; "cose
+  di[s]perate"; "gli premeno"; "l'anima". This fits the covering letter of 14 Apr 1555 and the election of Marcellus II
+  on 9 Apr 1555, but the word "papa" is not in the decode.
+- **402 A c. 675, sense with all doubts:** "impresa di Cor-sica" straight from the frozen key, with no departure
+  (confirmed by the independent check, which decoded the figures by hand and checked them on the image);
+  "cin{+q}uanta mi{+l}ia scudi" twice; "io mi ac{+c}orsi che costui se lui ua"; "tanto caute che un pas-"; "se puo cosi
+  [?bene] a posta se ne indiuinare"; "alla notitia di questo"; "pensassi po-o{+t}er se nuocere".
+
+**"cinquanta milia scudi".** The 14-figure string `1 0 2. 1 6 1 8 6. 0. 1 6 5. 0. u 2. 4 2. 0.` stands twice,
+identically (L03 and the end of L06), and L07 opens with `9. 1 0 6. 8 2.` = s c u d i. With the frozen key it gives "ci
+n [1 8] u a n t a m i [4] i a". It needs two values the table lacks: 18 = q (fits the series) and an l from the lone
+undotted 4. The exact repeat is strong support that it is one real phrase; the two values are still supplied.
+
+**Dating of 402 A c. 675: 1553-55 most likely, medium confidence.** It rests on these points only:
+- the decoded "impresa di Corsica", which comes straight from the key, and "cinquanta milia scudi", which needs the
+  two supplied values above;
+- the French and Ottoman attack on Corsica began in August 1553 (general history, not from the sources here);
+- Babbi's letters run only to 1555 (as the independent check notes);
+- the ASF unit gives no item description (filza 402 A is "Lettere dal 4 maggio 1551 al 31 maggio 1551"), and the
+  verso has no endorsement or date.
+Talk of a Corsica plan a little before August 1553 cannot be ruled out, so no fixed year is claimed. If the decode is
+right, the page is misfiled under May 1551. No outside source confirms it.
+
+## Slip readings, with the independent check's fixes
+
+The frozen slip readings stay as they were hashed. New, unfrozen files in `slips/` carry the fixes:
+- `slips/gloss_444_113r.txt`: "a q[ue]llo habbino a seruire", not "a questo" (the round-2 test used the frozen
+  reading and was not rerun);
+- `slips/slip_445_367r.txt`: "di quello Cesare", not "di questo"; "presi" came from the cipher, not the slip. So the one
+  round-1 vote for 66 = questo was wrong; round 2 keeps 66 = questo on three votes from the 127/126 pair;
+- `slips/slip_444_126r.txt`: "mercè" possible for "mentre" (low to medium confidence), with small spelling points.
+None of them changes how the tables were built beyond the 66 vote above.
+
+## Which readings rest on one model reader
+
+- The readings of the three slips and of the 113 gloss: the lead agent, then checked once by the independent AI
+  reviewer (same model family).
+- The readings of 445 c. 386 and 402 A c. 675: the lead agent only. The packaging agent checked them against the
+  decode, not against the image, and added no word.
+- Ambiguous: every `[?...]` word; "non" for 3. 8.; the words decided by the two tied symbols ("u" in 386 L01 by 67;
+  "obstante" in 386 L01 and "bene" in 675 L09 by y.); the sense "pope" on 386; the date of 675.
+
+## Prior work
+
+- Lead 2347 (Daniel Bourdeau, ASF Florence sweep, 6 Nov 2026) found the pages, the key material at 445 cc. 367/368 and
+  444 c. 113, and, in its vetting the same day, that 444 c. 126 is the decipherment of c. 127.
+- `targets/pagni444` (`timestamps/stamped/KEY_COMPARATOR.md`) compared Babbi's 444 cc. 113, 126, 127 with the Pagni
+  key and found a different system; it noted the interlinear "questa notte" over the figures "1 8 6 1 9 5 0 1 6 3".
+  That fits 18 = q, but it was not used here.
+- Catalogue entry 2564's `key_check` mentions a "Babbi KEY_v2" held by the maintainers' project (trackB b150,
+  12 Nov 2026). It is not in this repository; we have not seen it and did not compare it. We learned of it only in
+  the upstream recheck of about 22:45 UTC on 28 Nov 2026, after both tests (18:26 and 19:36 UTC), so the tables here
+  were built without it. `key.tsv` can be set beside it by whoever holds it.
+- No edition of Babbi's letters or study of his cipher was found in the lead's prior-art search.
+
+## Remaining gaps
+
+- 445 c. 386 and 402 A c. 675: the holes in `reading/` (45 and 66 words) - blocker: needs-physical-access; the two pairs
+  give no value for several symbols (77, 87, 7. and one doubtful pair on 675; 77 and 27 on 386) and leave word signs ("non", "per") out of the
+  table; the key register that would settle them (ASF, Cifrari, "Chiavi delle cifre del Carteggio di Cosimo I", F. III) is not online and needs a visit or an order. The "Babbi KEY_v2" named in catalogue 2564 is untried (see Untried).
+- 402 A c. 675: 14 places still open in the settled transcription - blocker: illegible; dark page, spread ink, no
+  other image.
+- 402 A c. 675: the date - blocker: no-key-material; rests on two decoded phrases, no outside source found.
+
+## Escalation
+
+- [x] siblings: the three cipher pages with decipherments in filze 444-445 used (368/367, 127/126, 113); 402 A cc.
+  674 and 676 are by other writers (lead 2347 vetting).
+- [x] clear-pages: 444 c. 126 is the slip of c. 127 (lead vetting, confirmed by the test); 445 cc. 385 and 387 are
+  Babbi's covering letter, clear.
+- [ ] known-keys: not tried. The ASF Cifrari register F. III is not online; the "Babbi KEY_v2" named in catalogue
+  2564 is not in the repository.
+- [ ] print: no edition found in the lead's search; not searched again.
+- [x] key-rebuild: round 2 extended the table with the 127/126 pair (one new symbol). The values 18 = q, "non" and
+  "per" are seen but not tested.
+- [ ] retry: not done. A third frozen plan with 18 = q, "non" and "per", tested on a page not yet used, would be the
+  next step; there is no unused glossed page left in the filze checked.
+
+## Untried
+
+- The small brown-ink notes in the right margin of the 402 A c. 675 image ("Ca", "80", "850", "2272" and others). They
+  may be on another sheet showing past the edge. Nobody has looked at them.
+- 402 A c. 845, the Babbi insert sent "via il Sarto" named in the lead's `verify` field (not on the PAD carte 845-846).
+- The ASF key register, Cifrari, F. III (not online).
+- The "Babbi KEY_v2" named in catalogue 2564 (not in the repository).
+- 444 c. 113v and the rest of filze 444-445 beyond the carte listed above.
+
+## Transcription doubts
+
+- 402 A c. 675, 14 places (`[a/b]` and `[?]` in `freeze/transcripts/S_402A_675.txt`) - read: open; checked: image (helper
+  C), decode; dark page with spread ink. The independent check drew 20 figures (seed 1551) and agreed on 20, three of
+  them only medium sure (L05 token 35, L18 tokens 3 and 27).
+- 445 c. 386, 6 places - read: open; checked: image (helper C), decode; the independent check drew 20 figures (seed
+  1555), 20 agree.
+- 445 c. 368, 3 places; 444 c. 127, 6; 444 c. 113, 5 - read: open; checked: image (helper C), transcription (A and B).
+- The shapes `y` and `u` - read: kept as labels, not digits; checked: image (helper C), both transcriptions; see
+  `S_GLYPHS.md`.
+- Dots: several attachments on 675 (L02, L04, L08, L17) were judged from blurred crops; a dot above the 1 before the
+  dotted 7 on L02 is taken as the 1's own i-dot.
+
+## Checks
+
+- `python3 targets/babbi1555/rerun.py` copies `freeze/` to a temporary folder, checks both manifests (26 of 26 and 20
+  of 20 files match; the lexicon is the repository's `lang/lexicons/it.json.gz`, byte-identical to the scratch copy
+  that was hashed), and reruns the round-1 build, test and decodes and the round-2 build, test and decodes. All eight
+  outputs are byte-identical to the stored ones. With `--tsa-certs <folder>` (FreeTSA's `cacert.pem` and `tsa.crt`,
+  from https://freetsa.org) it also checks both tokens: "Verification: OK" four times, stamp times 18:25:47 and
+  19:36:28 UTC.
+- `docs/_validate.py` was not run: the readings are decoded, not read, and the held-out tests above are the checks.
+- `docs/_check_reading.py babbi1555` (28 Nov 2026, after the cold-check fixes): `reading/reading_445_386.md`
+  "marginal", score 0.585 (31 of 53 sentences), holes 0.172; `reading/reading_402A_675.md` "not a reading", score 0.321 (17 of 53 sentences), holes 0.281; both decodes "not a reading"; every text is
+  "decoded, not read".
+
+## Files
+
+- `freeze/`: the work folder's frozen files at the paths their manifests name (paths relative to `freeze/`), plus the
+  outputs of each run: `babbi/` (round 1: protocol, manifest, FreeTSA query and reply, hand alignment, table, slip
+  126 reading, test output, decodes, first readings), `babbi/round2/` (round 2: protocol, manifest, FreeTSA query and
+  reply, scripts `b2_*.py`, 127 alignment, table, 113 gloss reading, test output, decodes, readings), `scripts/`
+  (round-1 scripts), `nucci/scripts/` (the alignment and scoring code that round 2 imports, from the sister work on
+  Medoro Nucci), `transcripts/` (A, B and settled transcriptions, differences, glyph table), `helper_brief/`.
+  `scratch_upstream/lang/lexicons/it.json.gz` in the manifests is the repository's `lang/lexicons/it.json.gz`.
+  `.gitattributes` (`* -text`) keeps the hashes on a Windows checkout.
+- The manifest headers give paths relative to the original work folder (`output/florence_ciphers_2026-11-28/...`,
+  on Andrew Beling's machine); the entries themselves are relative and check from the folder here. The briefs in
+  `freeze/helper_brief/` quote local folder and image paths on that machine (four lines). Neither was edited, because the manifests hash them.
+- `reading/`: the two readings in the repository's marks (not frozen).
+- `slips/`: the slip readings with the independent check's fixes (not frozen).
+- `key.tsv`: the round-2 table with votes.
+- `count_words.py` (not frozen; its cut-word join was fixed after the cold check of 28 Nov 2026), `rerun.py`.

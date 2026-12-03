@@ -195,6 +195,24 @@
    "kind": "verification",
    "what": "Existing text files registered in outcome.texts for the clear letter of 15 June 1807 (jun15): transcription_15jun1807.txt, decryption_15jun1807.txt (states that there is no cipher) and reading_15jun1807.md. No new transcription or reading was made.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Harumi-Matsuba (issue #253, comment after close; his repository commit 9f8722f): the 75 places where his and this folder's transcriptions differ (77 questions) judged on crops of the Cleveland images by Claude Sonnet and OpenAI Codex, blind to the source of each value, with 80 sampled shared numbers and 10 planted errors (caught 10/10 by both). Both readers support his transcription at 24 places, this folder's at 20, disagree at 30, read something else at 3 (recounted here from data/image_check_wainut.tsv). He applied the 14 one-to-one places on this folder's side (mostly writer's slips; his per-token share 96.3% -> 96.2%, per word 92.4% -> 91.4%); 4 numbers only this folder has were confirmed by both readers but not yet put in. The 101 reading differences sorted by script: 20 transcription, 15 key, 39 spelling/division/choice, 15 words only here, 12 clear text. AI readers only; not checked here, and nothing applied to this folder's transcription.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: the 24 places where both of Harumi-Matsuba's image readers side with his transcription (matsuba/data/image_check_wainut.tsv) adopted as a dated corrections layer, corrections_2026-12-01.tsv, located by aligning his tr1.txt with trans_final/; 14 affected words re-marked in WAINUT's conventions; WAINUT's and his files untouched. Recount with scripts/corrections_2026-12-01.py: 1192 -> 1196 of 1379 words with no letter changed (0.864 -> 0.867); clean 315 -> 317, drops only 164 -> 166, changed 119 -> 116, doubtful 68 -> 67; read as sense 1311 -> 1312. Class unchanged (read in part). Images not looked at here.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -206,9 +224,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.864,
+  "fraction_read": 0.867,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/check_marks.py over images 1-19 of the letter of 12 Feb 1807: 1192 of 1379 words (713 clear, 666 cipher) read with no letter changed; dropped nulls and supplied omitted letters allowed. Code groups are outside the 1379. 1311 (95.1%) are read only if the 119 words with a letter changed from context are counted.",
+  "fraction_read_source": "scripts/corrections_2026-12-01.py over images 1-19 of the letter of 12 Feb 1807, with the corrections layer corrections_2026-12-01.tsv (24 places of Harumi-Matsuba's image check, 1 Dec 2026): 1196 of 1379 words (713 clear, 666 cipher) read with no letter changed; dropped nulls and supplied omitted letters allowed. Code groups are outside the 1379. 1312 (95.1%) only if the 116 words with a letter changed from context are counted. Before the layer (WAINUT, 3 Nov 2026, check_marks.py): 1192 (0.864) and 1311.",
   "verification": [
    "independent verification",
    "historical consistency"
@@ -236,8 +254,16 @@
    {
     "who": "harumi-matsuba",
     "role": "verification",
-    "note": "a separate transcription, key and reading of the letter of 12 Feb 1807, made without sight of this one, recorded beside it in matsuba/ (issue #253); reproduces the result and adds a reading of p03 and of the holes of p08 and p18; 101 differences in the reading and 21 of 79 shared key signs differ, not judged",
+    "note": "a separate transcription, key and reading of the letter of 12 Feb 1807, made without sight of this one, recorded beside it in matsuba/ (issue #253); reproduces the result and adds a reading of p03 and of the holes of p08 and p18; 101 differences in the reading and 21 of 79 shared key signs differ, not judged; on 10 Nov 2026 he judged the 75 transcription differences on the images with two blind AI readers (24 for his, 20 for this folder's, 30 split, 3 neither; commit 9f8722f)",
     "date": "2026-11-08"
+   },
+   {
+    "who": "harumi-matsuba",
+    "role": "transcription",
+    "note": "his transcription adopted at the 24 places where both of his blind image readers side with it, as the corrections layer corrections_2026-12-01.tsv (1 Dec 2026)",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/253",
+    "published": true
    }
   ],
   "texts": [
@@ -312,6 +338,11 @@
     "item": "Prior art",
     "blocker": "not-attempted",
     "detail": "The Dropmore (Grenville) papers and the India Office records were not searched; a clear copy may exist."
+   },
+   {
+    "item": "24 places of Harumi-Matsuba's image check, applied 1 Dec 2026 (corrections_2026-12-01.tsv)",
+    "blocker": "needs-physical-access",
+    "detail": "two AI readers' judgments, not a human check; the images were not looked at here; the 30 split and 3 neither places are open"
    }
   ]
  }

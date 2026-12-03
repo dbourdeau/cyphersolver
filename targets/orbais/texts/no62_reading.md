@@ -9,7 +9,9 @@ NOTES.md). No contemporary decipherment, copy or edition is known.
 Conventions: plain = clear text, or a cipher run read with the key; `[?word]` partly carried; `[word]` supplied; `[…]`
 unread; `[τ]`, `[Ƃ]`, `[ʃ]` = a code sign with no known value. Spelling as written; *vre*, *Mons.r*, *S.te* expanded
 (*vostre*, *Monsieur*, *Sainteté*), other abbreviations expanded in the period form (*po.r* = *pour*, *extraord.re* =
-*extraordinaire*). Cipher runs are marked in the Notes, not in the text.
+*extraordinaire*). Cipher runs are marked in the Notes, not in the text. [x] in a cipher run (added 1 Dec 2026, key
+replay) marks letters the reading gives where the key gives none: Ca[s]sin (the signs give casin), M[onsieu]r (the
+code sign gives Mr). No letter of the reading was changed.
 
 ## Reading
 
@@ -36,12 +38,12 @@ d'Aoust.
 
 Avec vostre permission vostre treshumble serviteur Baron presente ses treshumbles recommandations à vostre bonne grace,
 et vous supplie l'excuser s'il ne s'acquitte mieux de son debvoir à vous escrire, estant si accablé d'affaires pour
-estre son aisné, de mesme charge, Monsieur Cassin, detenu d'une fiebvre dès il y a quinze jours. Maintenant que vous
+estre son aisné, de mesme charge, Monsieur Ca[s]sin, detenu d'une fiebvre dès il y a quinze jours. Maintenant que vous
 serez à vostre […] si l'histoire est vraye, il vous plaira, Monsieur, n'esloigner de vostre souvenance le moindre de
 vos serviteurs, mais le plus fidel et devot que pourrés jamais avoir, dont il vous fera à toutes heures bonne preuve
 quand il vous plaira, et sera tousiours prompt à aller executer vos commandemens sur les lieux, si vous luy faictes
 cest honneur de luy departir, et qu'il vous plaise l'avoir en vostre protection, de quoy il vous supplie treshumblement,
-et ne l'oublier aux occasions. Depuis que Monsieur le [τ] mon maistre a esté retiré, j'ay veu ung advis qui confirme
+et ne l'oublier aux occasions. Depuis que M[onsieu]r le [τ] mon maistre a esté retiré, j'ay veu ung advis qui confirme
 plus particulierement que nul aultre. [?P.] A bien viene touts.
 
 ## Notes
