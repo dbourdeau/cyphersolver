@@ -9,7 +9,7 @@
    "shelfmark": "Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 123 Blank., f. 59v (scan 00120)",
    "date": "mid-16th century (manuscript after 1529)",
    "year": 1550,
-   "country": "unknown",
+   "country": "Austria (Salzburg?)",
    "route": "unknown (recipe book; writer or compiler unidentified)",
    "language": "Latin and German",
    "cleartext_in_document": "interspersed",
@@ -20,9 +20,9 @@
     "source": "Butzmann, Die Blankenburger Handschriften, p. 131, notes the cipher without a reading; no decipherment found (catalogue 3807 vetting, 23 Nov 2026; DECODE, Tomokiyo, Lasry checked)."
    },
    "length": {
-    "tokens": 171,
-    "distinct": 131,
-    "unit": "letters",
+    "tokens": 933,
+    "distinct": 27,
+    "unit": "symbols",
     "measured": true,
     "file": "ciphertext.txt"
    },
@@ -31,7 +31,7 @@
     "source": "HAB digital library, diglib.hab.de/mss/123-blank (full-resolution files; licence not confirmed, no image in this folder)",
     "corrections": 38,
     "image_quality": "good",
-    "notes": "Two blind passes (blind/PASS-A.txt, PASS-B.txt) and a blind arbiter who had not seen the key on 38 discrepancies (prereg/frozen/transcription/ARBITREE.txt). 171 cipher words, about 930 signs; tokens counted are words."
+    "notes": "Two blind passes (blind/PASS-A.txt, PASS-B.txt) and a blind arbiter who had not seen the key on 38 discrepancies (prereg/frozen/transcription/ARBITREE.txt). 169 cipher words (the read share is counted in words); length counts the signs of ciphertext.txt."
    }
   }
  ],
@@ -78,21 +78,25 @@
  },
  "solution": [
   {
+   "date": "2026-11-27",
    "kind": "literature search",
    "what": "Catalogue, leads, open pull requests and issues, our own folders, DECODE/Tomokiyo/Lasry (via the catalogue vetting): no earlier reading or reservation.",
    "result": "worked"
   },
   {
+   "date": "2026-11-27",
    "kind": "access",
    "what": "HAB full-resolution scans of 00119-00120 fetched for study (not distributed).",
    "result": "worked"
   },
   {
+   "date": "2026-11-27",
    "kind": "transcription",
    "what": "Two blind passes by separate agents with no key hypothesis, then a blind arbiter on 38 discrepancies; raw agreement 0.654 by letters.",
    "result": "worked"
   },
   {
+   "date": "2026-11-27",
    "kind": "hypothesis",
    "technique": [
     "repeat/pattern analysis",
@@ -103,6 +107,7 @@
    "result": "worked"
   },
   {
+   "date": "2026-11-27",
    "kind": "verification",
    "technique": [
     "statistical test"
@@ -111,11 +116,21 @@
    "result": "failed"
   },
   {
+   "date": "2026-11-27",
    "kind": "reading",
    "technique": [
     "contextual inference"
    ],
-   "what": "Whole page read by sense with K1 after the measure (reading.md, reading.tsv): 125 of 171 cipher words sure, 21 probable, 9 restored, 16 unresolved. The held-out lines read as Latin and German (pro centenario viginti octo librae; treibscherben lavare; vitri), a post hoc observation, not a validation.",
+   "what": "Whole page read by sense with K1 after the measure (reading.md, reading.tsv): 125 of 171 cipher words sure as first counted (106 of 169 after the recount of 3 Dec 2026), 21 probable, 9 restored, 16 unresolved. The held-out lines read as Latin and German (pro centenario viginti octo librae; treibscherben lavare; vitri), a post hoc observation, not a validation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Recount after the maintainer's review of PR #1027: sixteen words holding a place the AI arbiter settled between look-alike shapes moved from sure to probable; compositionis (L09-L10) and capellarum (L10-L11) counted as one word each; viginti (L19, followed by an illegible sign) probable. Sure words before 125 of 171 (0.731), after 106 of 169 (0.627).",
    "result": "partial"
   }
  ],
@@ -126,17 +141,17 @@
    "notes": "Pre-registered held-out test (freeze be7b18a1, issue #1023): 0.406 < 0.503, best control 0.035. Groups double-counted by a bug in the frozen groups.py (declared after the measure). Portion burnt; key not validated."
   },
   "class": "read in part",
-  "key": "recovered",
+  "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key rebuilt from the cipher of the page itself, with the clear Latin and German around it as context; no key, gloss or clear copy found.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.731,
+  "fraction_read": 0.627,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.tsv: 125 sure of 171 cipher words; with probables 146 (0.854), with restorations 155 (0.906). Weight sigils and clear cursive words not counted.",
+  "fraction_read_source": "reading.tsv: 106 sure of 169 cipher words (recounted 3 Dec 2026 after the review of PR #1027: words with a place the AI arbiter settled between look-alike shapes are probable; compositionis and capellarum one word each; viginti probable); with probables 144 (0.852), with restorations 153 (0.905). Weight sigils and clear cursive words not counted.",
   "first_break": true,
   "verification": [
    "historical consistency"
@@ -148,6 +163,12 @@
     "role": "solution",
     "note": "Two blind transcriptions and a blind arbiter; key recovered; held-out test failed; page read in part",
     "date": "2026-11-27"
+   },
+   {
+    "who": "butzmann",
+    "role": "identification",
+    "note": "Die Blankenburger Handschriften (HAB catalogue), p. 131: reports the cipher on the last verso and in earlier recipes (ff. 23v-45r), without a reading",
+    "date": "1966"
    }
   ],
   "gaps": [
@@ -177,17 +198,10 @@
     "translation": "translation.md",
     "language": "la",
     "state": "read in part",
-    "read_share": 0.731,
-    "cipher_words": 171,
+    "read_share": 0.627,
+    "cipher_words": 169,
     "holes": 46,
-    "summary": "A metallurgical recipe: silver (luna) refined with lead (saturnus), antimony, copper and iron scale, cupels and cupellation shards (Treibscherben), litharge and glass; a yield per hundredweight (twenty-eight pounds and four lot); wash only the shards and keep the slag. 125 of 171 cipher words sure.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5 agent for Brice Dudout (project); not a person",
-     "reader_kind": "model",
-     "date": "2026-11-27",
-     "note": "Decryption made from key.tsv and the arbitrated transcription; read as sentences in reading.md and translation.md. Latin with German words, consistent vocabulary across the page (saturnus 9, luna 9, anthimonium 6, rex 6). Grade B: read in part, several abbreviations and 16 unresolved words; the key failed the pre-registered held-out bar (0.406 < 0.503). Not checked by a person."
-    }
+    "summary": "A metallurgical recipe: silver (luna) refined with lead (saturnus), antimony, copper and iron scale, cupels and cupellation shards (Treibscherben), litharge and glass; a yield per hundredweight (twenty-eight pounds and four lot); wash only the shards and keep the slag. 106 of 169 cipher words sure (recounted 3 Dec 2026)."
    }
   ],
   "key_file": "key.tsv"
