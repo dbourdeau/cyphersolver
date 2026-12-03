@@ -149,11 +149,20 @@
    "kind": "verification",
    "what": "Cold check by an independent AI reviewer of ours (Claude Opus 5.5, did none of the work): key alphabet and the code words used, 22 runs and 30 code numbers checked on the images, all matching; decrypt.py rerun identical; six faults in the files (agreement counts, the R11 mark, bracket use, a key flag, one translation clause) corrected.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1198 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent, no conflict. Our own decode of transcription_landsberg1677.tsv with key.tsv (their script not run) gives decryption_landsberg1677.txt at all 74 items (28 runs, 46 codes). Count 80/85 = 0.941 confirmed by hand (39 words in the runs, 46 codes; holes R04, R20, |NEUBOURQ|, 111 twice), class read in part. R20: one-figure insertions and deletions tried; the only all-alphabet result, WEGE (dropping the 5), does not fit the sentence. Fixups: outcome.key recovered -> partial (code 111 and the pair 86 have no value); the NEUBOURQ gap detail says writer's error, clear on the image (blocker kept as the nearest enum). Reading review B recorded. Written up as read in part, with the 1675 sibling volume under Escalation; lead 1696 given outcome and writeup fields.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "key": "recovered",
+  "key": "partial",
   "method": "read with known key",
   "method_basis": "The writer's key sheet in the same volume (image 133), applied unchanged; two code words (111, 115) not settled or probable on the key sheet itself.",
   "contribution": [
@@ -220,7 +229,7 @@
    {
     "item": "R11 NEUBOURQ (053 L 3-4): 42 (Q) where G is wanted",
     "blocker": "illegible",
-    "detail": "clear 42 on the image; a writer's slip of more than one figure, counted as a hole"
+    "detail": "writer's error, clear on the image: the run ends 42 (Q), plainly written, where the sense wants G (17); not a one-figure slip, so it counts as a hole. 'illegible' is kept as the nearest outside blocker: the enum has no value for a writer's error"
    },
    {
     "item": "code 111 (two uses, 111 R 19 and 125 R 1)",
@@ -242,7 +251,14 @@
     "cipher_words": 85,
     "holes": 5,
     "summary": "Landsberg, Landdrost of the Duchy of Westphalia, writes to the estates' envoys at the imperial court. The cipher hides the names and the sensitive points: the Fürstenberg brothers (the Bishop of Strasbourg and Prince Wilhelm, the Emperor's prisoner) lose their revenues, put under arrest by the Emperor, and their Cologne and Hildesheim provostships may go to Neuburg; Nijmegen reports them left out of the treaties; the Cologne garrison has had no money for nine months; the Elector of Cologne and his neighbours are hostile to the estates; the Vienna ministers are to be kept as friends.",
-    "note": "read_share = scripts/count_words.py over cipher words only; clear numerals are written out in words in the reading."
+    "note": "read_share = scripts/count_words.py over cipher words only; clear numerals are written out in words in the reading.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading_landsberg1677.md as German sentences against translation_landsberg1677.md, after checking that an independent decode of transcription_landsberg1677.tsv with key.tsv gives decryption_landsberg1677.txt at every item: the cipher pieces sit inside coherent German and the translation matches (e.g. 053 L 4-8, whether Prince Guillaume von Fürstenberg 'nach LEBBET [oder] TODT sei'; 125 R 1-3, the ministers 'vor unsere freunde zu conserviren'); every hole is marked and the two one-figure slips are marked and listed. Coherent but raw: the clear German frame rests on one model reader, with many [?word] marks in the clear text."
+    }
    }
   ],
   "key_file": "key.tsv",

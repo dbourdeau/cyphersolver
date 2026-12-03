@@ -95,18 +95,27 @@ The identifications in round brackets above and in the translation are ours and 
 - The clear German around the passages (helper 4 alone; the lead agent checked it only where it touched a cipher item).
 - C01 (021 R 5, "Lovigni an 26"): the code 26 rests on helper 2 alone, and it could be a plain number. 26 stands as a plain count six lines lower ("26 granadischen Compagnien").
 - The settlements of R06, R08, R11, R12 and R27 listed below (lead agent on the image).
+- 022 R 3 and 5, 021 L 5: a single 5-like sign standing alone in the clear text, read as the letter s, not a code, on the transcriptions only; not counted. (Moved here from `## Transcription doubts` at the review, 3 Dec 2026: it is a sign of the clear text, not of the counted cipher, and was not checked on the image or the decode.)
 
 ## Remaining gaps
 
-- R04 (023 L 14-15), one word, "sein [...] verlihren". The figures 1822301386166010 64181936 give RODI<86>CHAVREN. The 8 is darker, over another figure, and 86 is not in the key. Not read.
-- R20 (111 R 17), one word: nine figures 461951719 before "sich WOL VERSTEEN". Both readers have the same figures; an odd count, so it cannot be divided. Not read.
-- R11 NEUBOURQ (053 L 3-4): last pair 42 for G; counted as a hole.
-- Code 111 (111 R 19, 125 R 1): the key word on image 133 is not settled (Priester or Fürster). The context, a list of Vienna ministers, wants a person. Two holes.
+- R04 (023 L 14-15), one word, "sein [...] verlihren" - blocker: illegible; the figures 1822301386166010 64181936 give RODI<86>CHAVREN. The 8 is darker, over another figure, and 86 is not in the key. Not read.
+- R20 (111 R 17), one word: nine figures 461951719 before "sich WOL VERSTEEN" - blocker: illegible; both readers have the same figures; an odd count, so it cannot be divided. Not read. One-figure insertions and deletions were tried at the review (3 Dec 2026): the only result all in the alphabet, WEGE (dropping the 5), does not fit the sentence.
+- R11 NEUBOURQ (053 L 3-4) - blocker: illegible (the nearest value: the figures are clear, a writer's error); last pair 42 for G, clear on the image; not a one-figure slip, so counted as a hole.
+- Code 111 (111 R 19, 125 R 1) - blocker: open-codes; the key word on image 133 is not settled (Priester or Fürster). The context, a list of Vienna ministers, wants a person. Two holes. A reader of Kurrent, or a use in the 1675 sibling volume, could settle it.
 
 ## Escalation
 
 - A person who reads Kurrent could settle the key word of 111 and the figure under the dark stroke in R04 on images 133 and 023.
 - The sibling volume of 1675 (Landsberg's correspondence with the same envoys, Archivportal-D record BL2TYBUQFRZUJFKJFNRAVE5YXTDODW5W) may hold more letters in this key and further uses of 111. It is not checked.
+
+Checklist (added at the integration of PR #1198, 3 Dec 2026, from the notes above):
+- [x] siblings: images 001-132 of the volume swept by two readers, no cipher outside the pages listed; the envoys' ciphered replies are not in the volume; the 1675 sibling volume (Archivportal-D BL2TYBUQFRZUJFKJFNRAVE5YXTDODW5W) is not checked (Archivportal-D refused the maintainer's session, proxy 403, 3 Dec 2026)
+- [x] clear-pages: no decipherment of the time in the volume apart from the two later glosses on 052 R (Käiser, renten), which agree with the key
+- [n/a] known-keys: the writer's own key sheet is in the volume and reads every passage; no other key of this correspondence is known
+- [x] print: Internet Archive metadata and web searches (2 Dec), a further web search at the review (3 Dec: Landsberg, Schmidtman, Fürstenberg, Wien 1677, Westfalen, Chiffre) and the upstream searches of 5 and 16 Nov: no edition; Google Books and HathiTrust full text not searched; Spiegel (1936) not seen
+- [n/a] key-rebuild: the key is the period sheet, applied unchanged; 111 is a question of reading the sheet's own wording, and the pair 86 is not on it
+- [x] retry: every unread item retried: R20 with one-figure insertions and deletions (no word fits), R04 and 111 on the images (not settled; they need a reader of Kurrent)
 
 ## Untried
 
@@ -119,14 +128,38 @@ The identifications in round brackets above and in the translation are ours and 
 - R04 (023 L 14): 18223013[8]6166010 - read: 1386; checked: image (4x), decode, both transcriptions; the 8 is darker, over another figure; left as 86, not in the key.
 - R06 (052 R 20): 451019[15]1918 - read: 15; checked: image, decode, both transcriptions (A 1[5/8], B [9/8?]); a pale 15 under a dark 8/S stroke; the gloss "Käiser" fits KAESER.
 - R08 (053 L 1): 10181819[blot]1544 - read: 101818191544; checked: image, decode, both transcriptions; the blot lies on the 1 of 15 and covers no figure.
-- R11 (053 L 4): 12226418[42] - read: 42; checked: image, both transcriptions; clear 42.
+- R11 (053 L 4): 12226418[42] - read: 42; checked: image, decode, both transcriptions; clear 42; the decode NEVBOVRQ wants G (17) for the last pair, so the word stays a hole (decode added to this line at the review, 3 Dec 2026).
 - R12 (053 L 5): 16221030136444221813[19] - read: 19; checked: image, decode, both transcriptions (A 1[4/9], B 1[9/4]); an open 9.
 - R27 (125 R 4): 4[6]22505019 - read: 46; checked: image, decode, both transcriptions; a correction loop over the 6.
-- C20 (023 L 16): [9?]57 - read: 57; checked: image, transcriptions; reader B's hook is the end of "Colnische".
-- C25 and C39 (052 R 21, 111 R 21): [9/5]7 and [9/4]7 - read: 97; checked: image; open 9.
-- C31-C32 (111 R 16): 114 △ + 8 115 - read: 114, nulls, 115; checked: image, key; the "8" is the key's null of two stacked hooks.
-- 111 R 20: ● ∘∘∘ before 15191336 - read: nulls; checked: image, key.
-- 022 R 3 and 5, 021 L 5: a single 5-like sign standing alone - read: the letter s, not a code; checked: transcriptions only; not counted.
+- C20 (023 L 16): [9?]57 - read: 57; checked: image, decode, transcriptions; reader B's hook is the end of "Colnische"; 57 = garnison fits "Die Chur Colnische [garnison] leide grosse noth" (decode added at the review).
+- C25 and C39 (052 R 21, 111 R 21): [9/5]7 and [9/4]7 - read: 97; checked: image, decode; open 9; 97 = undt joins two names in both places (decode added at the review).
+- C31-C32 (111 R 16): 114 △ + 8 115 - read: 114, nulls, 115; checked: image, decode, key; the "8" is the key's null of two stacked hooks; read so, "ehr [Commissarius] [?Düren] VOR dem [Caplirs]" construes (decode added at the review).
+- 111 R 20: ● ∘∘∘ before 15191336 - read: nulls; checked: image, decode, key; with the signs as nulls the run reads SEIN WI{s→r} in the sentence (decode added at the review).
+
+## Maintainer review (3 Dec 2026, PR #1198)
+Integrated from PR #1198 (Andrew Beling) with these fixups, each a decision by Daniel Bourdeau, 3 Dec 2026, applied by
+Claude (AI agent) for Daniel Bourdeau:
+
+- **Checked here.** An independent decode of `transcription_landsberg1677.tsv` with `key.tsv` (the folder's scripts
+  were not run) gives `decryption_landsberg1677.txt` at all 74 items (28 runs, 46 codes). The count of 85 cipher words
+  (39 in the runs, 46 codes) and its five holes (R04, R20, |NEUBOURQ|, 111 twice) were recounted by hand: 80/85 =
+  0.941, read in part, one word short of the 95% bar. The two one-figure slips (wi{s→r}, no{g→c}h) are marked and
+  listed under the rule of 14 Nov 2026. Not checked here: any figure against the images (not reachable from the
+  review's session).
+- **Code 115.** The reading writes the key word of 115 as [?Düren], a probable reading of the key sheet. Under the rule
+  of 19 Nov 2026 (only sure words count) a probable word is a hole, which would give 79/85 (0.929); the class is the
+  same. The figure of record stays 80/85 as decided; the point is raised with the maintainer.
+- **Reading review: grade B**, by Claude (AI agent) for Daniel Bourdeau: the cipher pieces read coherently inside the
+  German and every hole is marked, but the clear German frame rests on one model reader, with many [?word] marks. The
+  contributor's cold check, run by his own model, stays an author note (above).
+- **Profile.** `outcome.key` set to `partial` (code 111 and the pair 86 have no value). The NEUBOURQ gap now says it is
+  a writer's error, clear on the image; `illegible` is kept as the nearest blocker value. In NOTES the four gaps carry
+  their blockers, the Escalation section has the checklist form, five transcription doubts record the decode check,
+  and the 5-like sign of the clear text is moved out of the doubts (it is not a cipher sign).
+- **Lead 1696** gets `outcome` and `writeup` fields pointing at this folder and its page. It stays closed
+  (`key_lookup`); the method "read with known key" agrees with that verdict.
+- **Write-up now**, as read in part, with the 1675 sibling volume under Escalation: R04 and R20 have outside blockers,
+  and 111 needs a reader of Kurrent or the sibling volume.
 
 ## Prior work
 
