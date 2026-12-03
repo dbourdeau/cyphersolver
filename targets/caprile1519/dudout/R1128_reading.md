@@ -9,14 +9,14 @@ their extent in words is unknown line by line (see the count below for the estim
 
 | l. | decryption (abridged: faded runs shown as …) | reading |
 |---|---|---|
-| 1 | me se r io s nn i bo r na mi ss a no mi na to de ra … a · l qua le … ro s … mi and … tra | meser [Ioanni] {Bornamissa} nominato de ‹ra…› [...] quale [...] {et} {contra} |
+| 1 | me se r io s nn i bo r na mi ss a no mi na to de ra … a · l qua le … ro s … mi and … tra | meser [Ioanni] {Bornamissa} nominato de ‹ra…› [...] {quale} [...] {et} {contra} |
 | 2 | u no a l tro pe r i l c he no n mi e pa r so te · po d … s ta co … pe … mo · ve … pa pe la | uno altro, per il che non mi è parso [tempo] [...] |
 | 3 | ma se da ti c he si a no a l qua · to fa ro pro qua n pa ho di … pro ro d la pri … d · · c vos · | ma se {dati} che sia {no(n)} [alquanto], {farò} ‹pro quan pa ho› [...] |
 | 4 | io mi ho la ss a to tra n s co rr e re pi u i n lo n m … ho … c ci … o re … re … m … do pa llo dat … | io mi ho lassato transcorrere più in ‹lonm…› [...] |
 | 5 | co se c he a me so no o cc · n se pe n pi u i m po m ta n se et … c … a avi nn e r ge · | cose che a me sono ‹occ·nse› ‹pen› più ‹impo m ta…› [...] |
 | 6 | i s ca pa n te a l cu na de que s ta mi a li tt e so a pro pa m … pe i … io di g … s di tt i | ‹i scapante› alcuna de questa mia {lite} ‹so a pro pa…› [...] |
 | 7 | da que l ve ro et de vo te ss i mo su o no mi l se r vi to re … ho ci io li se he … ma · i · … s · | da quel vero et devotissimo suo [humil] servitore [...] |
-| 8 | o i n a l tro c he la si de g ni co ma n da r mi c he n … m qua · … te ro se m pre | o in altro che la si degni comandarmi, che [...] sempre |
+| 8 | o i n a l tro c he la si de g ni co ma n da r mi c he n … m qua · … te ro se m pre | o in altro che la si degni comandarmi, che [...] {sempre} |
 | 9 | pe r o ci di r la et se r pi r la | {però} ‹ci› dirla et ‹ser pir la› |
 
 Line 1, end: `{et} {contra}` comes from Fable's pass F alone (see below); the decryption of our fused transcription there gives
@@ -39,9 +39,11 @@ and "l'adversario mio" there fit "mia {lite}" (l. 6) and "{et} {contra} uno altr
 subscription formula (l. 7) and an offer of service (l. 8).
 
 ## What each class rests on
-- **Sure**: every column decoded by the key, in a word the sense confirms. Line 1 *quale* and line 8 *sempre* are sure since
-  3 Dec: all their columns are read alike by two independent blind readers (Opus pass B and Fable pass F; for *sempre* the first
-  column was also confirmed by Brice on sign sheet 2511).
+- **Sure**: every column decoded by the key, in a word the sense confirms. Line 1 {quale} and line 8 {sempre} were moved to
+  sure on 3 Dec because all their columns are read alike by Opus pass B and Fable pass F (for *sempre* the first column was
+  also confirmed by Brice on sign sheet 2511). Maintainer review, 3 Dec 2026: an agreement of two model passes is not a blind
+  human call on the shapes (README Conventions, 25 Nov 2026), and a reading by Fable never moves a word to sure, so both stay
+  **probable**.
 - **Probable**: {Bornamissa} (decoded as is; a name, the Italian spelling of Bornemisza; identification with János Bornemisza
   not checked in a source); {dati}, {no(n)} (decoded, sense of the clause uncertain); {lite} (n/m m/q s/7 = li tt e; could be the
   start of "littere"); {però} (x/7 doubtful sign); {farò} (9/n = fa from the ASMo 19th-c. key sheet, Cifrario b. 8 fasc. 4,
@@ -55,10 +57,14 @@ subscription formula (l. 7) and an offer of service (l. 8).
   but both Brice and Fable doubt it; read as u it gives [longo] (variant, not adopted).
 
 ## Count (95 % rule, words read by sense)
-| part | sure | {probable} | [restored] | ‹unresolved› | read | % |
+| part | sure | {probable} | [restored] | ‹unresolved› | sure only (read share) | read by sense |
 |---|---|---|---|---|---|---|
-| readable left part (75 words) | 51 | 6 | 4 | 14 | 61 | 81.3 % |
-| whole letter (about 169 words, estimate) | 53 | 8 | 4 | about 104 | 65 | about 38.5 % |
+| readable left part (75 words) | 51 | 6 | 4 | 14 | **68.0 %** | 61 = 81.3 % |
+| whole letter (about 169 words, estimate) | 51 | 10 | 4 | about 104 | **about 30.2 %** | 65 = about 38.5 % |
+
+Maintainer review, 3 Dec 2026: under the 19 Nov 2026 rule only sure words count as read, so the read share is the "sure
+only" column; "read by sense" (sure + probable + restored) is given for comparison. *quale* and *sempre* are counted
+probable (see above), which changes the whole-letter row only.
 
 The whole-letter word count is an estimate from the length of the faded zone (columns per word in the readable part). The `[...]`
 holes in the table are "extent unknown" line by line; together they hold about 104 words. Variant u at line 4 would add [longo]:

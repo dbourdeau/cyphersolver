@@ -1,8 +1,8 @@
 # caprile1519 / dudout: R1128 (9 Mar 1519) read in part (Brice Dudout, 3 Dec 2026)
 
 Contributed folder. Daniel Bourdeau's `NOTES.md`, `profile.json` and files of this target, and Michael Brackx's `brackx/`
-folder, are not changed. Status proposed for R1128: **read in part** (81.3 % of the readable part, about 38.5 % of the whole
-letter; 95 % bar not met).
+folder, are not changed. Status proposed for R1128: **read in part** (sure words only: 68.0 % of the readable part, about 30.2 % of the whole
+letter; read by sense 81.3 % and about 38.5 %; 95 % bar not met; counts as amended in maintainer review, 3 Dec 2026).
 
 ## Files
 | file | what |
