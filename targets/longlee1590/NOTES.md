@@ -1,6 +1,6 @@
 # Longlée to Henri IV, duplicate of a dispatch from Madrid [December 1589 - February 1590] (BNE Mss/994, ff. 67r-67v)
 
-Status: in progress. Read in part (20 Nov 2026, after blind sign sheets J and J2, the marking of the decrypt-audit places and the review of #820: 479 cipher words, 305 certain, 120 probable, 9 restored, 45 unresolved; sure words only 305/479 = 63.7%, certain + probable 88.7%; see Review of #820, 20 Nov 2026. 19 Nov 2026: 308 certain, 118 probable, 8 restored, 45 unresolved, 308/479 = 64.3%. Brice Dudout, 11 Nov 2026, after three blind re-reading plates; 478 cipher words: 310 certain, 107 probable, 8 restored, 53 unresolved (estimated); 87.2% read, below the 95% rule. 2 Nov 2026: 481 words, 86.3%).
+Status: in progress. Read in part (3 Dec 2026, after blind sign sheet longlee-fable-0212 and the integration of an independent reading by a model, Fable: 475 cipher words, 305 certain, 130 probable, 10 restored, 30 unresolved; sure words only 305/475 = 64.2%, certain + probable 91.6% (f. 67r 95.4%, f. 67v 84.5%); see the two sections of 3 Dec 2026 at the end. 20 Nov 2026, after blind sign sheets J and J2, the marking of the decrypt-audit places and the review of #820: 479 cipher words, 305 certain, 120 probable, 9 restored, 45 unresolved; sure words only 305/479 = 63.7%, certain + probable 88.7%; see Review of #820, 20 Nov 2026. 19 Nov 2026: 308 certain, 118 probable, 8 restored, 45 unresolved, 308/479 = 64.3%. Brice Dudout, 11 Nov 2026, after three blind re-reading plates; 478 cipher words: 310 certain, 107 probable, 8 restored, 53 unresolved (estimated); 87.2% read, below the 95% rule. 2 Nov 2026: 481 words, 86.3%).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Published there as an explained partial reading:
 https://bdudout.github.io/europe-chiffree/en/documents.html#longlee-1590
@@ -28,7 +28,7 @@ letter against Mousset: characters 0.874 against at best 0.361 for 200 shuffled-
 
 ## Reading
 
-Partial reading, explained; unpublished to our knowledge. Rule applied: Daniel Bourdeau’s, 95% of words read for sense to publish a decipherment. On 19 Nov 2026, after blind sign sheet J and the marking of the decrypt-audit places, of 479 cipher words: 308 certain (64.3%), 118 probable (24.6%), 8 restored (1.7%), 45 unresolved (9.4%); certain + probable 426 / 479 = 88.9% (Sign check J, 19 Nov 2026). Before (count of 11 Nov 2026), of 478 cipher words: 310 certain (64.9%), 107 probable {x} (22.4%), 8 restored [x] (1.7%), 53 unresolved ‹…› (11.1%, the number of words estimated for each segment); certain + probable: 417 / 478 = 87.2% (88.9% counting the restored ones). The count of 2 Nov 2026 on the same letter was 481 words, 313 / 102 / 8 / 58 = 86.3%; the total moved from 481 to 478 because five passages are now segmented differently (`reading.md`). Below the 95% threshold: this is not a complete decipherment. Words are simply missing: each unresolved one stays visible in place, with the letters the key gives. F. 67r reads at 89.7%, f. 67v at 82.6% (11 Nov 2026). On 20 Nov 2026, after the review of #820 (prisse and duc probable, [de] restored): 305 certain (63.7%), 120 probable, 9 restored, 45 unresolved; certain + probable 425 / 479 = 88.7%; f. 67r 91.0%, f. 67v 84.5%.
+Partial reading, explained; unpublished to our knowledge. Rule applied: Daniel Bourdeau’s, 95% of words read for sense to publish a decipherment. On 19 Nov 2026, after blind sign sheet J and the marking of the decrypt-audit places, of 479 cipher words: 308 certain (64.3%), 118 probable (24.6%), 8 restored (1.7%), 45 unresolved (9.4%); certain + probable 426 / 479 = 88.9% (Sign check J, 19 Nov 2026). Before (count of 11 Nov 2026), of 478 cipher words: 310 certain (64.9%), 107 probable {x} (22.4%), 8 restored [x] (1.7%), 53 unresolved ‹…› (11.1%, the number of words estimated for each segment); certain + probable: 417 / 478 = 87.2% (88.9% counting the restored ones). The count of 2 Nov 2026 on the same letter was 481 words, 313 / 102 / 8 / 58 = 86.3%; the total moved from 481 to 478 because five passages are now segmented differently (`reading.md`). Below the 95% threshold: this is not a complete decipherment. Words are simply missing: each unresolved one stays visible in place, with the letters the key gives. F. 67r reads at 89.7%, f. 67v at 82.6% (11 Nov 2026). On 20 Nov 2026, after the review of #820 (prisse and duc probable, [de] restored): 305 certain (63.7%), 120 probable, 9 restored, 45 unresolved; certain + probable 425 / 479 = 88.7%; f. 67r 91.0%, f. 67v 84.5%. On 3 Dec 2026, after blind sign sheet longlee-fable-0212 and Fable's independent reading taken as input: 475 words, 305 certain (64.2%), 130 probable, 10 restored, 30 unresolved; certain + probable 435 / 475 = 91.6%; f. 67r 95.4%, f. 67v 84.5%. The letter as a whole stays below 95%.
 Files: `transcription.txt` (sign labels), `decryption.txt` (K4, mechanical), `reading.md` (French, tagged, with the
 count), `translation.md` (English summary), `key_K4.tsv`, `validation.txt`, `BLIND-REREADING.md` (the plates of 11 Nov 2026).
 
@@ -215,3 +215,56 @@ changed.
 Count on `reading.md` (sure words only, rule of #728): 308/479 = 64.3% -> **305/479 = 63.7%** (f. 67r 203/311, f. 67v
 102/168); probable 118 -> 120, restored 8 -> 9, unresolved 45; certain + probable 426/479 = 88.9% -> 425/479 = 88.7%.
 Still read in part.
+
+## Integration of #820, 20 Nov 2026
+
+Done at the integration of PR #820 (maintainer session, an AI agent; nothing here was checked on the DECODE images).
+- `profile.json`: the `reading_review` is now the reviewer's (grade B), in place of the contributor-side entry of 11 Nov
+  2026. The summary of the text gives the count of 20 Nov 2026 (63.7% certain, 88.7% with the probable words), and
+  `outcome.gaps` gives 45 unresolved words. Recounted from `reading.md`: 25 of them are on f. 67r (of 311 words) and 20 on
+  f. 67v (of 168), so f. 67v has the higher share, not the higher number.
+- An untested suggestion from the review, not part of the reading and not counted: lines 29 to 30 of f. 67r, decrypted
+  `sleducdeportugalmeconltinlera ... augoulernee / mentdespaibbas`, may read "le duc de Parme continuera encor quelque
+  temps au gouuernement des pais bas". It needs three sign shapes looked at on the image: f67r-29 position 9 (the sign
+  labelled N_PORTUGAL, seen once) and the two INF at positions 19 and 41 (positions counted from 0).
+- The target stays in progress, with no page.
+
+## Blind sign sheet longlee-fable-0212, 3 Dec 2026
+
+Shapes proposed by a model (Fable, Anthropic API) from the DECODE R2253 images were put to Brice Dudout on one blind sheet
+(rule written, hashed and timestamped before the thumbnails; effects of each answer written in advance; 3 hidden controls,
+3/3 passed). Details were posted on #820 (comment of 3 Dec 2026). Changes to `transcription.txt` (positions from 0):
+f67r-29#9 N_PORTUGAL -> NEW_GAM (the flat-barred 8 of the two certain "par"), so "le duc de **Parme**" is certain and
+"Portugal" no longer stands; f67r-29#15 DELTA removed (lead-in hook of the next ʃ); f67r-23#45-46 "? OA" -> NEW_ZB
+("{i'ossasse} {affermar}"); f67r-30#46-47 QB ZO -> ZR ("{pour}"); f67r-10#46-47 TS C8 -> MK ("{par} {estant}");
+f67r-11#9 "?" -> E3; f67v-09#0 DIA -> XO. Unchanged: f67r-29#46 {X|ZG} and f67r-04#1 FU (no offered shape chosen).
+Count: 479 -> 477 words, 305 certain, 125 probable, 9 restored, 38 unresolved; certain + probable 88.7% -> 90.1%.
+
+## Independent reading by Fable taken as input, 3 Dec 2026
+
+Brice Dudout's instruction of 3 Dec 2026: readings by Fable (Anthropic API, run of 2 Dec 2026 on the DECODE R2253 images)
+are independent readings, to be taken as input wherever they improve the reading, without a further sheet. A word that
+rests on Fable alone is at best **probable** ("independent reading by Fable, not checked by a person"). Brice's own
+answers on the shape of a sign come first: nothing below goes against them. Key K4 unchanged.
+
+Taken (positions from 0 in the current `transcription.txt`):
+- f67r-04#1 FU removed: Fable sees no ⊔ between θ and the barred q (tail of the θ and bar of the q); on the sheet of
+  3 Dec Brice chose none of the offered shapes and remarked "a piece of a larger character". Decrypt "aiachemine…":
+  "i'en {ay} {acheminé}".
+- f67r-06#36 R4 -> {QB|R4} (Fable, low confidence: closed loop of a q rather than an open 4). Decrypt "…quiidicts…":
+  "{que} [i'ay] {dicts} par mes precedents" ("i'a" restored).
+- f67r-24#3 OA -> {OBAR|OA} (Fable, low confidence: barred θ, e): "{affermer}" for "{affermar}"; spelling only.
+- f67r-29, "{continuera}" and "{au} {gouuernement}" (the reading suggested independently by the review of #820 as well):
+  **the decrypt is not changed.** Fable read both ∞ (#18 and #40, formerly #19 and #41) as ◇∞ (u); Brice saw a plain ∞
+  (l) at both places on the blind sheet of 11 Nov 2026 (crossed-o plate, questions U2 and U1), and that answer stands, so
+  the decrypt keeps "continlera" and "goulernee". The two words are read from the sense, with the cipher slip ∞ (l) for
+  ◇∞ (u) noted, as already for "{fault}" (decrypt "fallt", f67r-19). In "gouuernement" the last sign of f67r-29 (#45,
+  {X|ZG}; on 3 Dec Brice saw neither an x nor the ⊐ null) is left out as a line-end mark, as Fable proposed.
+  Both words are probable, not certain.
+
+Set aside: f67v-16#7 ∴ -> point (gives "alaqualee", still no word); a σ∘ that Fable thought it saw at the cut right edge of
+f67v-04 (not on the band it was sent; f. 67v needs wider strips); the "small underlined x" (no value proposed).
+
+Count on `reading.md` (same counting as above): 477 -> **475 words, 305 certain (64.2%), 130 probable, 10 restored,
+30 unresolved; certain + probable 435/475 = 91.6%** (f. 67r 307 words, 203 certain, 90 probable, 95.4%; f. 67v 168 words,
+84.5%, unchanged). Still read in part.
