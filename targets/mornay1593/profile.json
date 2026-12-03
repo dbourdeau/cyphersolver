@@ -594,6 +594,12 @@
    "kind": "verification",
    "what": "Integration of PR #1044 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 Dec 2026): the branch's two merges of main replaced by a linear copy of its three commits. Both readings (grening/lomenie1595_reading.md, grening/duplessis1597_reading.md) read as sentences by the reviewer against their English and the decryption files: grade A each, recorded as reading_review. Lomenie stays read in part (33 of 35 cipher words, 0.943; the short-text floor is not applied, decision by Daniel Bourdeau). fraction_read recounted from the decryption and transcription files: 257 of 553 groups, 0.481 -> 0.465 (NOTES step 12).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "result": "worked",
+   "what": "PR #1195 (Andrew Beling) integrated by decision of Daniel Bourdeau, 3 Dec 2026: beling/transcription/v8_p183.tsv, the vol. 8 p. 183 run (Angers 16 Mar 1598, M16-M19, 6 figure groups in 4 runs), checked against Brice Dudout's blind transcription T12-T15 (same groups, same clear words). The 6 unread groups counted in the denominator (decision by Daniel Bourdeau, 3 Dec 2026): fraction_read 0.465 (257/553) -> 0.460 (257/559); class unchanged. v7v8_figures.tsv (hashed) unchanged."
   }
  ],
  "outcome": {
@@ -683,7 +689,7 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/449"
    }
   ],
-  "fraction_read": 0.465,
+  "fraction_read": 0.46,
   "texts": [
    {
     "doc": "DuMaurier-1593-06",
@@ -781,8 +787,11 @@
    },
    {
     "doc": "Duplessis-1597-1598",
-    "label": "Duplessis-Mornay to his wife, Sep 1597 - Apr 1598: cipher runs M1-M15",
-    "transcription": "beling/transcription/v7v8_figures.tsv",
+    "label": "Duplessis-Mornay to his wife, Sep 1597 - Apr 1598: cipher runs M1-M15, and M16-M19 (vol. 8 p. 183, 16 Mar 1598)",
+    "transcription": [
+     "beling/transcription/v7v8_figures.tsv",
+     "beling/transcription/v8_p183.tsv"
+    ],
     "decryption": "beling/results/mechanical.txt",
     "language": "fr",
     "state": "decoded, not read",
@@ -824,6 +833,6 @@
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "12 Nov 2026 integration recount, strict (README read bar: guessed, inferred and name-code letter values are holes): 534 code groups in all (1593: 93; Lomenie 1595: 95; Duplessis Jan 1597: 90; Rohan 1597: 50; Duplessis 1597-98: 79; Duplessis 1599: 30; Rohan 1599: 4; Rohan 1611-12: 84; unsigned 1612: 9). Read as sense: the 93 groups of 1593 (Dudout's key) and 4 of the 50 Rohan 1597 groups, the key's own values with no inference (10 = le roy in R10, R13, R15; 11 = Madame in R12); 97/534 = 0.182. The other Rohan 1597 groups that take a value are letters of names that read only with the inferred values 672, 134, 160, 38 (R2, R7, R19), the word-code half of 'le [672]' (R5, R8), or single figures that Beling's own table says are name codes (R3, R4, R6, R11, R14, R16, R17, R18). The contributor's own figure, 0.247 (132/534: every group that takes a value, 39 of the 50 Rohan 1597 groups), is not a read share. Before: 93/278 = 0.335, before vols. 7-12 were transcribed. 27 Nov 2026 (grening/): Lomenie 1595 adds 92 of its 95 groups (not the last group of L8, nor 100 and 76 of L15): 189/534 = 0.354, the contributor's count, to be recounted at integration. 28 Nov 2026 (grening/): Duplessis to Cargroy Jan 1597 adds the 68 groups of C2, C3, C4, C6, C7 and C8: 257/534 = 0.481, the contributor's count, to be recounted at integration. 1 Dec 2026 integration recount of PR #1044 (Claude, AI agent, for Daniel Bourdeau): Lomenie 91 of 95 groups (85 in the exact passages, 87 of L8, the five groups of querelles in L15; 410 of L8 is part of the doubtful word [?roy]), Cargroy 69 of 79 (68 in C2-C4 and C6-C8, and 105 'du' of C1); numerator 93 + 4 + 91 + 69 = 257. Denominator recounted from the files: 553 figure groups (ciphertext.txt 93; lomenie1595.txt 106 = L 95, N1 1, D1 10; duplessis1597.txt 98 = C 79, W 19; v7v8_figures.tsv R 50, M 79; v9v12_figures.tsv D 30, R20-R62 88, U 9); the 12 Nov list had 95 and 90 for the two 1595-97 files. 257/553 = 0.465 (was 0.481, 257/534). The vol. 8 p. 183 run of PR #1126 is in no transcription file here and is not counted."
+  "fraction_read_source": "12 Nov 2026 integration recount, strict (README read bar: guessed, inferred and name-code letter values are holes): 534 code groups in all (1593: 93; Lomenie 1595: 95; Duplessis Jan 1597: 90; Rohan 1597: 50; Duplessis 1597-98: 79; Duplessis 1599: 30; Rohan 1599: 4; Rohan 1611-12: 84; unsigned 1612: 9). Read as sense: the 93 groups of 1593 (Dudout's key) and 4 of the 50 Rohan 1597 groups, the key's own values with no inference (10 = le roy in R10, R13, R15; 11 = Madame in R12); 97/534 = 0.182. The other Rohan 1597 groups that take a value are letters of names that read only with the inferred values 672, 134, 160, 38 (R2, R7, R19), the word-code half of 'le [672]' (R5, R8), or single figures that Beling's own table says are name codes (R3, R4, R6, R11, R14, R16, R17, R18). The contributor's own figure, 0.247 (132/534: every group that takes a value, 39 of the 50 Rohan 1597 groups), is not a read share. Before: 93/278 = 0.335, before vols. 7-12 were transcribed. 27 Nov 2026 (grening/): Lomenie 1595 adds 92 of its 95 groups (not the last group of L8, nor 100 and 76 of L15): 189/534 = 0.354, the contributor's count, to be recounted at integration. 28 Nov 2026 (grening/): Duplessis to Cargroy Jan 1597 adds the 68 groups of C2, C3, C4, C6, C7 and C8: 257/534 = 0.481, the contributor's count, to be recounted at integration. 1 Dec 2026 integration recount of PR #1044 (Claude, AI agent, for Daniel Bourdeau): Lomenie 91 of 95 groups (85 in the exact passages, 87 of L8, the five groups of querelles in L15; 410 of L8 is part of the doubtful word [?roy]), Cargroy 69 of 79 (68 in C2-C4 and C6-C8, and 105 'du' of C1); numerator 93 + 4 + 91 + 69 = 257. Denominator recounted from the files: 553 figure groups (ciphertext.txt 93; lomenie1595.txt 106 = L 95, N1 1, D1 10; duplessis1597.txt 98 = C 79, W 19; v7v8_figures.tsv R 50, M 79; v9v12_figures.tsv D 30, R20-R62 88, U 9); the 12 Nov list had 95 and 90 for the two 1595-97 files. 257/553 = 0.465 (was 0.481, 257/534). The vol. 8 p. 183 run of PR #1126 was then in no transcription file here and was not counted. 3 Dec 2026 integration of PR #1195 (Andrew Beling; decision by Daniel Bourdeau, 3 Dec 2026): the run is now in beling/transcription/v8_p183.tsv (M16-M19, 6 figure groups, unread), counted in the denominator: 257/559 = 0.460."
  }
 }
