@@ -1,0 +1,10 @@
+f.5: base 46/54 = 0.8519; need ceil(0.95 x 54) = ceil(51.30) = 52
+  ledger rows 8 = 54-46; draft-given now 7 (of which probable 1), still open 1
+  second pass: 46 + 7 = 53/54 = 0.9815 -> PASS
+  without the probable ones: 46 + 6 = 52/54 = 0.9630 -> PASS
+f.6v: base 70/82 = 0.8537; need ceil(0.95 x 82) = ceil(77.90) = 78
+  ledger rows 12 = 82-70; draft-given now 8 (of which probable 1), still open 4
+  second pass: 70 + 8 = 78/82 = 0.9512 -> PASS
+  without the probable ones: 70 + 7 = 77/82 = 0.9390 -> below
+f.5 with name signs as units (all 4 valued): (53 + 4) / (54 + 4) = 57/58 = 0.9828; need 56
+f.6v with name signs as units (all 10 valued): (78 + 10) / (82 + 10) = 88/92 = 0.9565; need 88
