@@ -129,9 +129,43 @@
    "technique": [
     "plaintext matching"
    ]
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Decrypt audit of PR #710 reproduced (research/decrypt_audit/audit.py at f8c51fa): 86 of 426 compared words depart from the key without a mark; sorted by cause (9 possibly misread digits, 12 lettered groups absent from the key, 24 abbreviated or missing key values, 37 reader's choices, 4 alignment artefacts). Every departure except the 4 artefacts is now marked in the reading ([x], {-x}); audit.py then finds 4 of 412. Count on our copy: sure 322 of 485 (0.664); the read share moved from the key's held-out 0.862 to the reading's own count.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Sheet D: forced choice between sign shapes on the AGAD images for 10 doubtful digits and 2 known-answer controls, by Brice Dudout (contributor), sheet built and scored by an AI agent, no rule hashed before it (so no sign_check record). Controls 2/2; 7 digits as transcribed; k.75v.08/6 is 2085 (cy), not 2065; 1886^ at k.74v.10/8 and k.74v.27/2 left open (the 'closed 0' reference was cut from an ambiguous group). Sure words before and after: 322 of 485, unchanged. Key and answers in sign_check/planche-D-*.json.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Sheet N: rule hashed before any thumbnail (sign_check/planche-N-rule.md, SHA-256 007e5abf...), 4 targets and 3 controls, by Brice Dudout (contributor), sheet built and scored by an AI agent. Controls 3/3; four digits read: 1116 -> 1110 (proiekt), 1167 -> 1117 (przystąpili), 293 -> 295 (hetmana), 2044 -> 2004 (będzie). Under 8 targets, so NOTES and this step, no sign_check record. Sure words before 321 of 485, after 324 of 483 (maintainer's recount, Za{2169} a hole): read_share 0.671. Re-answered 29 Nov 2026 with the same 7 choices.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-11-04", "file": "validation/", "tokens": 341, "verdict": "not applicable", "notes": "Held-out measure of the KEY, not of the despatch read (18 Nov 2026: no longer used as fraction_read or read_share). The key was validated in the target's own pre-registered held-out test on the pair of 11 Nov 1788 (341 groups): 0.862 of groups read as sense against a best of 0.199 for 200 shuffled keys; 0.750 of words and 0.882 of characters. docs/_validate.py was not run: the Polish letter model cannot judge a key that writes syllables and stems."}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-11-04",
+   "file": "validation/",
+   "tokens": 341,
+   "verdict": "not applicable",
+   "notes": "Held-out measure of the KEY, not of the despatch read (18 Nov 2026: no longer used as fraction_read or read_share). The key was validated in the target's own pre-registered held-out test on the pair of 11 Nov 1788 (341 groups): 0.862 of groups read as sense against a best of 0.199 for 200 shuffled keys; 0.750 of words and 0.882 of characters. docs/_validate.py was not run: the Polish letter model cannot judge a key that writes syllables and stems."
+  },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -142,8 +176,8 @@
    "catalogue correction"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading/c038_1788-05-13.txt: words; sure or probable ({word}, or followed by [?]) counted read; [x] letters supplied or changed, {-x} letters dropped, {group} and [...] counted unread: 331 of 483 (23 Nov 2026 after sheet N; 328 of 485 on 18 Nov 2026; measured on our copy, to be recounted on the repository). 911 of 943 groups have a key value (decoded file).",
-  "fraction_read": 0.685,
+  "fraction_read_source": "reading/c038_1788-05-13.txt, sure words only: 324 of 483 (maintainer's recount on PR #964, after sheet N of 23 Nov 2026; Za{2169} holds an unread group and is a hole). Sure or probable ({word}, or followed by [?]) 330 of 483 = 0.683. [x] letters supplied or changed, {-x} letters dropped, {group} and [...] count as unread. 911 of 943 groups have a key value (decoded file).",
+  "fraction_read": 0.671,
   "codes_open": {
    "open": "unknown",
    "total": "unknown",
@@ -169,13 +203,6 @@
     "detail": "the blind check's reference sample for the closed 0 was itself ambiguous (1001^ at k.74v.28/4); a new check needs a clean 0"
    }
   ],
-  "human_check": {
-   "date": "2026-11-18",
-   "by": "Brice Dudout",
-   "passage": "c038_1788-05-13: 10 doubtful digits (k.74r-75v) and 2 known-answer controls, forced choice between sign shapes on the AGAD images, expected answers hidden",
-   "result": "corrected",
-   "note": "Controls 2/2. 7 digits as transcribed; k.75v.08/6 is 2085, not 2065; 1886^ at k.74v.10/8 and k.74v.27/2 left open (wide lying loop read as an elongated 8). One reviewer; one faulty reference sample (the closed 0 cut from 1001^); the check adds no sure word to the reading."
-  },
   "texts": [
    {
     "doc": "c038_1788-05-13",
@@ -185,9 +212,9 @@
     "reading": "reading/c038_1788-05-13.txt",
     "translation": "reading/c038_1788-05-13_en.md",
     "state": "read in part",
-    "read_share": 0.685,
+    "read_share": 0.671,
     "summary": "Dinner for the famous privateer lately taken into Russian service (very probably John Paul Jones); talk with Stackelberg on the King of Prussia's designs, the alliance project for the Diet ('to turn into a Confederation'), Russian aid 'when needed', Gdańsk.",
-    "note": "Key K4 = deboli1789 key_pass.tsv + 1788 additions. read_share (18 Nov 2026) = sure or probable words of the marked reading, 331 of 483 after sheet N of 23 Nov 2026 (328 of 485 before), measured on our copy; the 0.862 used before was the key's held-out measure (outcome.validation).",
+    "note": "Key K4 = deboli1789 key_pass.tsv + 1788 additions. read_share = sure words of the marked reading, 324 of 483 after sheet N of 23 Nov 2026 (0.683 with probable words); the 0.862 used before was the key's held-out measure (outcome.validation).",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",

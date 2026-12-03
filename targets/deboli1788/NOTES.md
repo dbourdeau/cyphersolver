@@ -1,5 +1,5 @@
 # Deboli → Stanisław August, St Petersburg cipher despatches, 1788 (Unsolved Catalogue 417)
-Status: read in part, written up (4 Nov 2026). Contributor's status: read in part (Brice Dudout, 18 Nov 2026; no. 038 of 13 May 1788, 328 of 485 words sure or probable as measured on our copy after the decrypt audit; the key reads 0.862 of groups as sense on a held-out pair, a measure of the key, not of this despatch).
+Status: read in part, written up (4 Nov 2026). Contributor's status: read in part (Brice Dudout, 18 Nov 2026, recounted 3 Dec 2026; no. 038 of 13 May 1788, 324 of 483 words sure (0.671), 330 sure or probable (0.683), after the decrypt audit and sheet N; the key reads 0.862 of groups as sense on a held-out pair, a measure of the key, not of this despatch).
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 The key is Daniel Bourdeau's 1789 key (`targets/deboli1789/key_pass.tsv`), completed on 1788 pairs.
@@ -125,8 +125,11 @@ the reading departing from the key without a mark. Reproduced with the same scri
 
 The lettered groups are guesses: in the 1789 key, 339 of 373 lettered groups have a value different from their plain group.
 
-**Blind check (planche D).** Brice Dudout compared 10 doubtful digits and 2 known-answer controls on the AGAD images by
-forced choice between sign shapes, without the expected answers. Controls 2/2.
+**Blind check (sheet D, 18 Nov 2026).** Brice Dudout compared 10 doubtful digits and 2 known-answer controls on the AGAD images by
+forced choice between sign shapes, without the expected answers. Controls 2/2. The sheet was built and scored by an AI agent
+(it is not a human_check), and no selection rule was written and hashed before it, so it gets no `sign_check` record: it is
+recorded here and in a solution step. Its hidden key (`sign_check/planche-D-key.json`, boxes and option mapping only, no image;
+SHA-256 88ec198c…) and the exported answers (`sign_check/planche-D-answers.json`, SHA-256 f1c3ae85…) are committed byte for byte.
 - 7 digits are written as transcribed (2065 at k.75r.28/5 and k.74r.10/7, 1048, 365, 1693, 2082, 1385): those departures
   are the reader's emendations, now marked.
 - 1 transcription error: k.75v.08/6 is **2085** (cy), not 2065. Corrected in the transcription.
@@ -145,9 +148,9 @@ letters supplied or changed by the reader in `[ ]` inside the word, key letters 
 lettered groups as guesses in `[ ]`. Only the 4 alignment artefacts are left unmarked; `audit.py` then finds 4 of 412
 words departing. The decoding file follows the corrected transcription.
 
-Count measured on our copy (the owner recounts on the repository): 485 words, 322 sure, 6 probable (`{word}`, or followed by
-`[?]`), 109 with supplied or dropped letters, 48 unread (`{group}`, `[...]`). Sure and probable: 328 of 485 (67.6%).
-`outcome.fraction_read` and `read_share` now carry this share; the key's held-out measure (0.862 of groups read as sense on
+Count measured on our copy on 18 Nov 2026: 485 words, 322 sure, 6 probable (`{word}`, or followed by
+`[?]`), 109 with supplied or dropped letters, 48 unread (`{group}`, `[...]`); for the count after sheet N, see below.
+The read share counts sure words only; the key's held-out measure (0.862 of groups read as sense on
 11 Nov 1788) stays in `outcome.validation`, as a measure of the key, not of this despatch.
 
 **Possible effect on 1789.** If 1886 = al is right here, the two occurrences counted as "p" for 1886 in the 1789 pairs
@@ -163,8 +166,11 @@ integration clause as written:
 - k.75v.30/5 `293` -> **`295`** (5): 295 = hetmana (3/8 in the pairs).
 - k.74v.23/5 `2044` -> **`2004`** (0): 2004 = bedzie (31/75).
 These four groups are marked `!` in the transcription (read at the sheet). Each word is now fully given by the key and
-counted sure: proiekt, przystąpili (which absorbs the former `{1167}` and `stąpili`), hetmana, będzie. Count on our copy:
-483 words (two merged), 325 sure, 6 probable, 108 with supplied or dropped letters, 44 unread; sure and probable 331 of 483
-(68.5%, was 328 of 485). `outcome.fraction_read` and `read_share` carry 0.685. The class stays **read in part**; the lying loop
-(1886^, 1001^) was not asked again (same homograph as on sheet D). One reviewer. Answers, results and rule are in `sign_check/`;
-no image is committed. The entry `sign_check_pending.json` follows the convention of the other targets (the schema has no field yet).
+counted sure: proiekt, przystąpili (which absorbs the former `{1167}` and `stąpili`), hetmana, będzie. Count (the maintainer's
+recount, PR #964, 25 Nov 2026): 483 words (two merged), **324 sure**, 6 probable, 108 with supplied or dropped letters, 44 unread,
+and `Za{2169}`, which holds an unread group and is a hole (our first count had it sure: 325). Sure words before sheet N 321 of 485,
+after 324 of 483: `outcome.fraction_read` and `read_share` are **0.671** (sure only); sure or probable 330 of 483 = 0.683.
+The class stays **read in part**; the lying loop (1886^, 1001^) was not asked again (same homograph as on sheet D). One reviewer.
+Sheet N has 4 target signs, under the minimum of 8 for an `outcome.sign_check` record, so it is recorded here and in a solution
+step only. Rule, answers, results and the sheet's hidden key (`sign_check/planche-N-key.json`, boxes and option mapping only,
+SHA-256 ecc98931…) are in `sign_check/`; no image is committed.
