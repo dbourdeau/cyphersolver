@@ -1,4 +1,4 @@
-"""Decrypt the Lombard radio message (Vercors -> SOE F Section, 23 June 1944) with the two recovered keys.
+"""Decrypt the Lombard radio message (Vercors -> FF Section, 23 June 1944) with the two recovered keys.
 
 Usage: python decrypt.py            (prints the unedited decryption of transcription.txt)
 Double columnar transposition, irregular grids (long columns on the left), ties in a keyword read left to right.

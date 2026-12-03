@@ -81,6 +81,16 @@ GENERATED = [
     r'<link rel="stylesheet" href="pg-[a-z0-9-]+\.css[^"]*">\n?', r'\n?<p class="readjump">.*?</p><!-- /readjump -->',r'<!-- cite:start -->.*?<!-- cite:end -->\n?', r'<!-- social:start -->.*?<!-- social:end -->\n?',
 ]
 
+# A write-up's <title> may be rewritten by the build (write_up_title): the title the page was written with is then
+# kept in a comment after it, with a short hash of the title the build wrote.  When the hash still matches, the
+# written title is the page's content; when it does not, someone has edited the <title> since and that edit is.
+TITLE_RE = re.compile(r'<title>(.*?)</title>(?:<!-- title: (.*?) #([0-9a-f]{6}) -->)?', re.S)
+def title_stamp(t):
+    return hashlib.sha1(t.encode('utf-8')).hexdigest()[:6]
+def own_title(m):
+    """The title as written, from a TITLE_RE match."""
+    return m.group(2) if m.group(2) is not None and title_stamp(m.group(1)) == m.group(3) else m.group(1)
+
 def normalise(s):
     """The page as content: everything this script generates removed, whitespace flattened."""
     def fold(m):        # the findings list is re-split on every build; compare the entries alone
@@ -98,6 +108,7 @@ def normalise(s):
     s = re.sub(r' ?<span class="credit">[^<]*</span>| data-credit="[^"]*"', '', s)   # figure credits, added flush
     s = IMG.ADDED.sub('', s)                   # image sizes and srcset (_images.py), added flush
     s = re.sub(r'(<meta name="description" content=")[^"]*" data-full="([^"]*)">', r'\1\2">', s)   # the hand-written description is the content
+    s = TITLE_RE.sub(lambda m: f'<title>{own_title(m)}</title>', s, count=1)   # likewise the title the page was written with
     for pat in GENERATED: s = re.sub(pat, ' ', s, flags=re.S)
     return re.sub(r'\s+', ' ', s).strip()
 
@@ -434,9 +445,18 @@ def lasry_report_html(page):
     return (f'{LR_START}\n<section class="lreport">\n<h2 id="lasry-report">George Lasry&rsquo;s decipherment</h2>\n'
             + '\n'.join(out) + f'\n</section>\n{LR_END}\n')
 
+def lead_contributors(p, order=None):
+    """The people the hero names after 'Contributed by' (provenance contributed) or 'With' (mixed), in display order."""
+    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    if order is None:
+        order = sorted(dict.fromkeys(c['who'] for c in cs),
+                       key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
+    return [w for w in order if p.get('provenance') in ('contributed', 'mixed') and CONTRIB[w]['kind'] == 'person'
+            and any(c['who'] == w and c['role'] not in ('pointer', 'prior solution') for c in cs)]
+
 def credits_html(p):
     """The hero's credits line: everyone credited on the page's target(s), grouped by person, linked to contributors.html."""
-    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    cs = [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
     if not cs: return ''
     people = {}
     for c in cs:
@@ -453,8 +473,7 @@ def credits_html(p):
     order = sorted(people, key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
     bit = lambda w: f'<a href="contributors.html#{w}">{html.escape(CONTRIB[w]["name"])}</a> ({roles_text(w)})'
     # a contributed or mixed result names its contributors first, then everyone else credited
-    outside = [w for w in order if p.get('provenance') in ('contributed', 'mixed') and CONTRIB[w]['kind'] == 'person'
-               and any(c['who'] == w and c['role'] not in ('pointer', 'prior solution') for c in cs)]
+    outside = lead_contributors(p, order)
     rest = [w for w in order if w not in outside]
     parts = []
     if outside: parts.append(('Contributed by ' if p['provenance'] == 'contributed' else 'With ') + ' and '.join(bit(w) for w in outside))
@@ -472,7 +491,8 @@ EXPLORE_GROUPS = [
                     ('top25', 'Top 25 unsolved ciphers', 'Twenty-five ciphers with no accepted reading, ranked'),
                     ('iceberg', 'The cipher iceberg', 'From Caesar at the tip to the letters no one has read, in 3D')]),
     ('Maps and patterns', [('atlas', 'Atlas', 'Every letter drawn on the map, five centuries of it'),
-                           ('key-evolution', 'How keys changed', 'Kinds of key, their signs and their size, 1400 to 1950'),
+                           ('key-evolution', 'How keys changed', 'Six centuries of keys in charts, from an Arabic casebook to code books'),
+                           ('coverage', 'Sweep coverage', 'Which archive volumes hold cipher, and which nobody has searched'),
                            ('keys', 'Key web', 'Which key opened which letter')]),
     ('Try and take part', [('secret', 'Write a secret letter', 'Seal a message in a real historical cipher'),
                            ('contribute', 'Contribute', 'Send a solution, a new cipher or a check of a reading')]),
@@ -535,7 +555,7 @@ def nav_html(current):
         f'    <span class="navlab">Help</span>\n'
         f'    <a class="navcat" href="catalogue.html"{cur("catalogue")}>Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>\n'
         f'    <a class="navcat" href="further.html"{cur("further")}>Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>\n'
-        f'    <a class="navcat" href="archives.html"{cur("archives")}>To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>\n'
+        f'    <a class="navcat" href="archives.html"{cur("archives") or cur("coverage")}>To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>\n'
         f'    <a href="contributors.html"{cur("contributors")}>Contributors</a>\n'
         f'    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>\n'
         f'    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>\n'
@@ -579,7 +599,7 @@ def refresh_shelf():
     profile.json (outcome.method and class) and its 'added' date from _dates.json, in books/index.json and the
     book's config.json. Finished targets that could have a book (targets/_bookshelf/auto.py rules) but have none
     are listed; making their page images stays a local step (auto.py, then build.py)."""
-    shelf = HERE / 'ljs51-book' / 'books'
+    shelf = HERE / 'library' / 'books'
     try: idx = json.loads((shelf / 'index.json').read_text(encoding='utf-8'))
     except (OSError, ValueError): return
     dates = json.loads((HERE / '_dates.json').read_text(encoding='utf-8')).get('pages', {}) if (HERE / '_dates.json').exists() else {}
@@ -632,11 +652,84 @@ def _figure_count(page):
         if img and not img.group(1).startswith('portrait_') and 'class="credit"' in m.group(2): n += 1
     return n
 
+def write_facets(slugs):
+    """books/facets.json: what the catalogue filters on, per book, read from each target's profile.json: the
+    languages of its documents, its cipher system's types and its outcome method (Lasry's categories). Nothing is
+    inferred: a field the profile leaves unknown is left out."""
+    def lang(v):
+        v = re.sub(r'\s*\(.*?\)', '', str(v or '')).strip()
+        v = {'fr': 'French', 'ru': 'Russian', 'en': 'English', 'de': 'German', 'it': 'Italian', 'es': 'Spanish', 'la': 'Latin'}.get(v, v)
+        return '' if not v or v.lower() in ('unknown', 'none', 'n/a', 'undetermined', 'mixed') else v
+    profs = {}
+    for slug in dict.fromkeys(x for x in slugs if x):
+        try: profs[slug] = json.loads((HERE.parent / 'targets' / slug / 'profile.json').read_text(encoding='utf-8'))
+        except (OSError, ValueError): pass
+    docs = lambda prof: [d for d in prof.get('documents') or [] if isinstance(d, dict)]
+    # a language name is one some profile gives on its own ("French"), so fragments of longer notes are not listed
+    names = {lang(d.get('language')) for prof in profs.values() for d in docs(prof)} - {''}
+    books = {}
+    for slug, prof in profs.items():
+        langs = []
+        for d in docs(prof):
+            for part in re.split(r'\s*(?:,|;|/|\band\b|\bwith\b|\+)\s*', re.sub(r'\s*\(.*?\)', '', str(d.get('language') or ''))):
+                l = lang(part)
+                if l in names and l not in langs: langs.append(l)
+        types = [t for t in ((prof.get('system') or {}).get('types') or []) if isinstance(t, str) and t not in ('unknown', 'undetermined', 'other')]
+        method = (prof.get('outcome') or {}).get('method')
+        books[slug] = [langs[:4], types, M.KEY.get(method, '')]
+    out = {'methods': {M.KEY[m]: M.LABEL[m] for m in M.METHODS}, 'books': books}
+    path = HERE / 'library' / 'books' / 'facets.json'
+    text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+    if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
+
+def write_fulltext(slugs):
+    """books/fulltext.json: the words the catalogue's "in the texts" search looks through, per write-up slug: each
+    document of the page's Full texts section (its <h3>) with its readings and translations (the <details> whose
+    summary names a decryption, decipherment, reading, plaintext or translation), line by line, as the reader sees
+    them in Read along (reading.js readWriteup: the file's own # notes and <!-- --> blocks left out). Transcriptions
+    are left out: the search is for words, not ciphertext. {slug: [[document title, [[kind, part no., [lines]]]]]},
+    the part number being the position of that <details> among the document's texts, as Read along counts them."""
+    keep = re.compile(r'decr|decip|reading|plain|transl', re.I)
+    plain = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t))
+    out = {}
+    for slug in dict.fromkeys(x for x in slugs if x):
+        f = HERE / f'{slug}.html'
+        if not f.exists(): continue
+        page = f.read_text(encoding='utf-8')
+        a = page.find('<h2 id="texts"')
+        if a < 0: continue
+        b = page.find('<h2', a + 5)
+        seg = page[a:b if b > 0 else len(page)]
+        docs = []
+        for m in re.finditer(r'<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|$)', seg, re.S):
+            title, body = re.sub(r'\s+', ' ', plain(m.group(1))).strip(), m.group(2)
+            parts = []
+            k = -1                                  # counted as Read along counts them: the <details> that hold a <pre>
+            for d in re.finditer(r'<details[^>]*>(.*?)</details>', body, re.S):
+                summ = re.search(r'<summary>(.*?)</summary>', d.group(1), re.S)
+                pre = re.search(r'<pre[^>]*>(.*?)</pre>', d.group(1), re.S)
+                if not pre: continue
+                k += 1
+                if not summ: continue
+                kind = plain(summ.group(1)).strip()
+                if not keep.search(kind) or re.search(r'transcri', kind, re.I): continue
+                text = re.sub(r'<!--[\s\S]*?-->', '', plain(pre.group(1)))
+                lines = [l.rstrip() for l in re.sub(r'^\s*\n', '', text).split('\n') if not re.match(r'\s*#', l)]
+                while lines and not lines[-1].strip(): lines.pop()
+                if any(l.strip() for l in lines): parts.append([kind, k, lines])
+            if parts: docs.append([title, parts])
+        if docs: out[slug] = docs
+    path = HERE / 'library' / 'books' / 'fulltext.json'
+    text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+    if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
+    return len(out)
+
+
 def write_stacks(idx, dates):
     have = {b.get('slug') for b in idx}
     plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', str(t or '')))).strip()
     out = []
-    try: aligned = set(json.loads((HERE / 'ljs51-book' / 'books' / 'align' / 'auto.json').read_text(encoding='utf-8')))
+    try: aligned = set(json.loads((HERE / 'library' / 'books' / 'align' / 'auto.json').read_text(encoding='utf-8')))
     except (OSError, ValueError): aligned = set()
     aligned |= {d.name for d in (HERE.parent / 'targets').iterdir() if (d / 'replay.py').exists()}
     for p in PAGES:
@@ -662,30 +755,63 @@ def write_stacks(idx, dates):
                     'shortTitle': plain(p.get('label') or slug)[:40], 'date': plain(p.get('year')), 'place': plain(p.get('place')),
                     'outcome': outcome, 'shelf': shelf, 'kind': 'unsolved' if method == M.NOT else 'solved',
                     'added': dates.get(slug, {}).get('first'), 'figures': n, **(letter_form(slug) if n else {})})   # a letter with no figure would open on blank paper
-    path = HERE / 'ljs51-book' / 'books' / 'writeups.json'
+    path = HERE / 'library' / 'books' / 'writeups.json'
     text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     if not path.exists() or path.read_text(encoding='utf-8') != text: path.write_text(text, encoding='utf-8')
     print(f'reading room stacks: {len(out)} write-ups the viewer can make into books')
+    write_facets([b.get('slug') for b in idx] + [b['slug'] for b in out])
+    write_fulltext([b.get('slug') for b in idx] + [b['slug'] for b in out])
     try:
         import _align_export
         _align_export.write()
     except Exception as e:   # the table's Decipher view is an extra; a failure must not stop the site build
         print('reading room alignments: not written:', repr(e)[:200])
 
+def pack_leaf_meshes():
+    """Each book's leaf-meshes.json (the cut-out leaves' outlines, made by the book scripts) is also written as
+    leaf-meshes.bin + leaf-meshes.meta.json, which book.js loads instead: the vertices as hundredths in Uint16 and the
+    indices as Uint16, the rest (borders, creases, flaps) in the small JSON. A book whose numbers do not fit exactly
+    (more than two decimals, outside 0-655.35, or 65,536 vertices on one leaf) keeps only its JSON."""
+    import array
+    lib = HERE / 'library'
+    for src in [lib / 'leaf-meshes.json', *sorted(lib.glob('*/leaf-meshes.json')), *sorted(lib.glob('books/*/leaf-meshes.json'))]:
+        binf, meta = src.with_suffix('.bin'), src.with_name('leaf-meshes.meta.json')
+        if binf.exists() and meta.exists() and binf.stat().st_mtime >= src.stat().st_mtime and meta.stat().st_mtime >= src.stat().st_mtime:
+            continue
+        try: d = json.loads(src.read_text(encoding='utf-8'))
+        except (OSError, ValueError): continue
+        verts, idx, leaves, ok = array.array('H'), array.array('H'), [], isinstance(d, dict)
+        for key, m in (d.items() if ok else []):
+            vs, ix = m.get('vertices') or [], m.get('indices') or []
+            if len(vs) > 65535 or any(len(v) != 4 for v in vs) or any(not 0 <= i < 65536 for i in ix): ok = False; break
+            q = [round(c * 100) for v in vs for c in v]
+            if any(not 0 <= n <= 65535 or abs(n - c * 100) > 1e-6 for n, c in zip(q, (c for v in vs for c in v))): ok = False; break
+            verts.extend(q); idx.extend(ix)
+            leaves.append([key, len(vs), len(ix), {k: v for k, v in m.items() if k not in ('vertices', 'indices')}])
+        if not ok:
+            for f in (binf, meta):
+                if f.exists(): f.unlink()
+            continue
+        if array.array('H', [1]).tobytes() != b'\x01\x00': verts.byteswap(); idx.byteswap()   # little-endian on disk
+        binf.write_bytes(verts.tobytes() + idx.tobytes())
+        meta.write_text(json.dumps({'v': len(verts) // 4, 'i': len(idx), 'leaves': leaves}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+
 def build_library():
     refresh_shelf()
-    path = HERE / 'ljs51-book' / 'index.html'
-    s = site_navigation(path.read_text(encoding='utf-8'), 'ljs51-book')
+    pack_leaf_meshes()
+    path = HERE / 'library' / 'index.html'
+    s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
-    assets = ('book.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'translations.json', 'tools.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
-    files = [path.parent / name for name in assets] + sorted((HERE / 'ljs51-book' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json', HERE / 'ljs51-signs' / 'shape_of.json']
+    assets = ('book.js', 'frontdoor.js', 'library.js', 'shelf.js', 'catalogue.js', 'wordmark-sign.js', 'mogila/scene.js', 'genbook.js', 'reading.js', 'letter.js', 'tour.js', 'tours.json', 'books/align/index.json', 'books/writeups.json', 'books/facets.json', 'translations.json', 'tools.js', 'dropdown.js', 'atmosphere.js', 'stage.js', 'props.js', 'sound.js', 'materials.js', 'sultanhasan/scene.js', 'chains.json', 'signs.json', 'decipher.json', 'families.json', 'books/index.json')
+    files = [path.parent / name for name in assets] + sorted((HERE / 'library' / 'glyphs').glob('*')) + [HERE / 'ljs51-signs' / 'catalogue.json', HERE / 'ljs51-signs' / 'shape_of.json']
     version = hashlib.sha1(b''.join(f.read_bytes().replace(b'\r\n', b'\n') for f in files if f.exists())).hexdigest()[:8]
-    s = re.sub(r'src="(book|tools)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
+    s = re.sub(r'src="(book|tools|frontdoor|dropdown)\.js(?:\?v=[^"]*)?"', rf'src="\1.js?v={version}"', s)
     path.write_text(s, encoding='utf-8')
+    # rooms.html only forwards to index.html?room=..., where Kraków and Cairo open full page: nothing to stamp
 
 # ---------------------------------------------------------------------------
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.
-# The second list is read from ../README.md, whose Results tables are the ledger every session keeps: a row whose
+# The second list is read from ../results.json (through _results.py), the ledger every session keeps: a row whose
 # "Where" column links to a site page is a write-up (checked against PAGES), any other row is notes only.
 # century keys are the ones the catalogue.html Century facet uses, so a #century=1600s link works on both pages
 CENTURIES = [('early', 'before 1400')] + [(f'{c}00s', f'{c}00s') for c in range(14, 20)] + [('undated', 'undated')]
@@ -742,25 +868,20 @@ def year_of(date):
     return int(m.group(1)) * 100 - 50 if m else 0
 
 def readme_notes():
-    """Rows of the README results tables that have no site page: target, date, result, link, status."""
-    try: text = (HERE.parent / 'README.md').read_text(encoding='utf-8')
-    except FileNotFoundError: return []
+    """Records of the results ledger (results.json) that have no site page: target, date, result, link, status."""
+    import _results as R
     slugs = {p['slug'] for p in PAGES}
     PATHS = M.profile_paths()
-    notes, seen_pages, st = [], set(), None
-    for line in text.splitlines():
-        if line.startswith('## '): st = None
-        if line.startswith('### '):
-            st = next(((k, t) for h, k, t in README_SECTIONS if line.startswith(h)), None); continue
-        if not st or not line.startswith('| ') or line.startswith('| Target') or line.startswith('|---'): continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 4: continue
+    notes, seen_pages = [], set()
+    status = {h[4:]: (k, t) for h, k, t in README_SECTIONS}
+    for r in R.rows():
+        st, cells = status[r['section']], r['cells']
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
-        pages = re.findall(r'cyphersolver/([a-z0-9-]+)\.html', where)
+        pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
-                else: print(f'  note: README links {slug}.html, which is not in the manifest')
+                else: print(f'  note: results.json links {slug}.html, which is not in the manifest')
             continue
         links = re.findall(r'\]\(([^)\s]+)\)', where)
         if not links: continue
@@ -777,7 +898,7 @@ def readme_notes():
             notes[-1].update(kind=M.KEY[out['method']], extent=ext, st=M.status_class(out['method'], ext),
                              stt=M.badge(out['method'], ext, out.get('class')))
     for slug in sorted(slugs - seen_pages - set(SURVEYS)):
-        print(f'  note: {slug}.html has no README row')
+        print(f'  note: {slug}.html has no results.json record')
     return notes
 
 def iceberg_counts(s):
@@ -787,22 +908,15 @@ def iceberg_counts(s):
     return re.sub(r'<span data-ib="(\w+)">[\d,]+</span>', lambda m: f'<span data-ib="{m.group(1)}">{n[m.group(1)]:,}</span>' if m.group(1) in n else m.group(0), s)
 
 def readme_glance():
-    """Rewrite the "At a glance" counts in ../README.md from its own Results tables and ../catalogue.json."""
+    """Write the README's Results tables and its "At a glance" counts from ../results.json and ../catalogue.json."""
+    import _results as R
+    data = R.load()
+    R.sync_readme(data)
     p = HERE.parent / 'README.md'
     text = p.read_text(encoding='utf-8')
     if '<!-- glance:start -->' not in text: return None
-    counts, sec, in_results = [], None, False
-    for line in text.splitlines():
-        if line.startswith('## '): in_results = line.strip() == '## Results'; sec = None; continue
-        if in_results and line.startswith('### '):
-            sec = line[4:].strip()
-            if sec == 'Surveys': sec = None
-            else: counts.append([sec, 0, 0])
-            continue
-        if sec and line.startswith('| ') and not line.startswith('| Target') and not line.startswith('|---'):
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            counts[-1][1] += 1
-            counts[-1][2] += len(cells) > 3 and cells[3].startswith('complete')
+    counts = [[s['heading'], len(s['rows']), sum(r.get('extent', '').startswith('complete') for r in s['rows'])]
+              for s in data['sections']]
     import _catalogue_page as C
     open_n = sum(1 for e in C.DATA['entries'] if C.is_open(e))
     pages = sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS)
@@ -883,7 +997,7 @@ def writeups_html():
         '<ul class="list wl wi">\n' + '\n'.join(rows) + '\n</ul>\n</section>\n\n'
         '<section class="wsec" id="notes">\n<h2 id="only-in-the-notes"><span class="num">02</span> Only in the notes</h2>\n'
         f'<p>Results recorded in the repository <a href="{REPO}#results" rel="noopener">README</a> that have no page here yet. '
-        'Each row links to the folder with the notes, transcriptions and code. The rows are read from the README at build time, '
+        'Each row links to the folder with the notes, transcriptions and code. The rows are read from the repository&rsquo;s <code>results.json</code> at build time, '
         'so a result lands here as soon as it is logged there.</p>\n'
         '<ul class="list wl wi">\n' + '\n'.join(nrows) + '\n</ul>\n</section>\n\n</main>\n<!-- site:footer -->\n</body>\n</html>\n')
 
@@ -951,9 +1065,9 @@ def footer_html(current):
 
 # the write-ups with letters on the Atlas, for the "On the map" link in their outcome line
 ATLAS_SLUGS = {l['slug'] for l in json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))['letters']}
-# write-ups with a book on the reading-room shelf (ljs51-book/books/index.json): the outcome line links to it
+# write-ups with a book on the reading-room shelf (library/books/index.json): the outcome line links to it
 def _shelf_books():
-    try: idx = json.loads((HERE / 'ljs51-book' / 'books' / 'index.json').read_text(encoding='utf-8'))
+    try: idx = json.loads((HERE / 'library' / 'books' / 'index.json').read_text(encoding='utf-8'))
     except (OSError, ValueError): return {}
     return {b['slug']: b['id'] for b in idx if b.get('slug') and b.get('kind') != 'unsolved'}
 SHELF_BOOKS = _shelf_books()
@@ -1148,7 +1262,7 @@ def browse_html():
 # The larger of them keep their rules in a sheet of their own, docs/pg-<slug>.css, linked after style.css on that page
 # alone (slug -> a hash of the file); the rest, and pg-solve, stay in style.css.
 PAGE_CSS = {f.stem[3:]: hashlib.sha1(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8] for f in sorted(HERE.glob('pg-*.css'))}
-PAGE_STYLED = {'archives', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg'}
+PAGE_STYLED = {'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg'}
 SHARED_INLINE = ('.why', '.w-yes', '.w-no', '.w-lang', '.w-otp', '.w-short', '.w-fake', '.w-open', '.item', '.item h3', '.item .meta2', '.ct', '.callout', '.callout h3', '.tw')
 
 def credit_figures(s):
@@ -1182,8 +1296,43 @@ def protect_text(s):
 BASE_URL = 'https://cyphersolver.com/'
 DESC_MAX = 200
 
+# words whose full stop does not end a sentence: folio and shelfmark abbreviations, titles, and single initials
+DESC_ABBR = {'no', 'nos', 'nr', 'n', 'f', 'ff', 'fo', 'fol', 'fols', 'fr', 'ms', 'mss', 'vol', 'vols', 'cat', 'p', 'pp', 'c', 'ca',
+             'cf', 'fasc', 'leg', 'lib', 'cod', 'inv', 'art', 'ed', 'eds', 'ch', 'col', 'cols', 'l', 'll', 'r', 'v', 'b', 'bd',
+             'ital', 'lat', 'esp', 'ibid', 'st', 'ste', 'sr', 'dr', 'mr', 'mrs', 'mgr', 'mme', 'mlle', 'fl', 'd', 'r', 'sig', 'cart',
+             'reg', 'ser', 'sez', 'b', 'cc', 'nn', 'e.g', 'i.e', 'viz', 'vs', 'approx', 'jr', 'esq', 'nat', 'suppl', 'add', 'nouv', 'acq'}
+
+def sentences(full):
+    """The sentences of a description. A full stop ends one only where a sentence can end: not after an abbreviation or an
+    initial (BnF fr. 3091 no. 23, f. 45r, J. Smith), not before a small letter or a figure, and not inside brackets."""
+    out, start = [], 0
+    for m in re.finditer(r'[.!?](?:&rdquo;|&rsquo;|&raquo;|[)\]"”’»])*\s+', full):
+        head, rest = full[start:m.start()], full[m.end():]
+        if full[m.start()] == '.':
+            word = re.search(r"([A-Za-z][A-Za-z.]*)$", head)
+            w = word.group(1) if word else ''
+            if w.lower() in DESC_ABBR or len(w) == 1: continue
+            if re.match(r'[a-z]', rest) or (w and len(w) <= 5 and re.match(r'\d', rest)): continue   # "Kt. 13", "Bd. 4": a short word before a figure
+        text = full[start:m.end()]
+        if text.count('(') > text.count(')') or text.count('[') > text.count(']'): continue
+        out.append(text.strip()); start = m.end()
+    if full[start:].strip(): out.append(full[start:].strip())
+    return out
+
 def short_desc(full):
     """The first sentences of a description that fit what search results and share cards show."""
+    if len(full) <= DESC_MAX: return full
+    out = ''
+    for sent in sentences(full):
+        if len(out) + len(sent) + 1 > DESC_MAX: break
+        out = (out + ' ' + sent).strip()
+    if len(out) >= 90: return out
+    return full[:DESC_MAX - 1].rsplit(' ', 1)[0].rstrip(' ,;:&(') + '&hellip;'
+
+def short_desc_before_dec2026(full):
+    """short_desc() as it was until 2 Dec 2026, when it ended a description at 'f.' or 'no.'. head_tags() uses it only to
+    recognise a description that the older build cut, so that the hand-written one in data-full is kept. Do not remove it
+    while a page or a branch built before that day can still arrive."""
     if len(full) <= DESC_MAX: return full
     out = ''
     for sent in re.split(r'(?<=[.!?])\s+', full):
@@ -1192,6 +1341,72 @@ def short_desc(full):
     if len(out) >= 90: return out
     return full[:DESC_MAX - 1].rsplit(' ', 1)[0].rstrip(' ,;:&') + '&hellip;'
 
+# A write-up's <title>.  Search results show the title first, and most hand-written ones name the letter and say
+# "Read" without a word that says the page is about a cipher.  Where the title has no such word and the target's
+# outcome says a key or a decipherment exists, the build ends the title with the outcome badge (the one name an
+# outcome has on the site, _methods.py) in place of a bare status word.  Everything else is left as written.
+TITLE_CIPHER_WORD = re.compile(r'cipher|cypher|crypt|\bcod(?:e|es|ed|ebook|ebooks)\b|decod|nomenclator|chiffr|cifra', re.I)
+TITLE_BARE_STATUS = re.compile(r'(?:read|attempted|not read|already (?:read|in print))\b[^|]{0,60}', re.I)   # replaced by the badge
+TITLE_KEY_STATUS = re.compile(r'(?:key|external key|known key)\b', re.I)       # says how the key was had: kept, "cipher" put before it
+TITLE_DASH = re.compile(r'\s+(?:—|&mdash;|–|&ndash;)\s+')
+
+def write_up_title(page, own):
+    """The <title> the build writes for a write-up whose own title is `own`; `own` itself when nothing is to be added."""
+    if not page or page['slug'] in SURVEYS or '--' in own: return own
+    method = page.get('method')
+    if method not in M.KEY_METHODS and method != M.DECIPH: return own
+    stem = re.sub(r'\s*\|\s*Cyphersolver\s*$', '', own.strip())        # the site's name is not a word for a cipher
+    if TITLE_CIPHER_WORD.search(plain(stem)): return own
+    cuts = list(TITLE_DASH.finditer(stem))
+    last = stem[cuts[-1].end():] if cuts else ''
+    if last and TITLE_KEY_STATUS.match(plain(last)):
+        return f'{stem[:cuts[-1].end()]}cipher, {last[0].lower()}{last[1:]}'
+    if last and TITLE_BARE_STATUS.fullmatch(plain(last)): stem = stem[:cuts[-1].start()]
+    tail = plain(M.badge(method, page.get('extent'))).replace(' · ', ', ')
+    if not TITLE_CIPHER_WORD.search(tail): tail = 'cipher, ' + tail
+    return f'{stem} — {tail}'
+
+def jsonld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+
+SITE_NODE = {'@type': 'WebSite', 'name': SITE, 'url': BASE_URL}
+
+def structured_data(slug, s, page, rec, desc, image):
+    """schema.org records for search engines, as JSON-LD: the site on the home page, an article and its place in the
+    site on a write-up, the dataset on the catalogue, each film on films.html. Only what the build already knows."""
+    url = BASE_URL if slug == 'index' else f'{BASE_URL}{slug}.html'
+    lang = (re.search(r'<html[^>]*\blang="([^"]+)"', s) or [None, 'en'])[1]
+    text = plain(desc)
+    crumb = lambda *steps: {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(steps, 1)]}
+    if slug == 'index':
+        return [jsonld({'@context': 'https://schema.org', **SITE_NODE, 'alternateName': 'cyphersolver.com', 'description': text, 'inLanguage': lang})]
+    if page and slug not in SURVEYS:
+        people = {plain(c['name']): c.get('kind') for c in CONTRIB.values()}
+        art = {'@context': 'https://schema.org', '@type': 'Article', 'headline': plain(page['title']), 'description': text,
+               'url': url, 'mainEntityOfPage': url, 'inLanguage': lang, 'image': [BASE_URL + image], 'isPartOf': SITE_NODE,
+               'author': [{'@type': 'Person' if people.get(n, 'person') == 'person' else 'Organization', 'name': n} for n in cite_authors(page)]}
+        if rec: art.update(datePublished=rec.get('posted') or rec['first'], dateModified=rec['updated'])
+        return [jsonld(art), jsonld(crumb(('Cyphersolver', BASE_URL), ('Write-ups', BASE_URL + 'writeups.html'), (plain(page['label']), url)))]
+    if slug == 'catalogue':
+        import _catalogue_page as C
+        data = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'The Unsolved Catalogue of historical ciphers',
+                'description': text, 'url': url, 'inLanguage': lang, 'isAccessibleForFree': True,
+                'license': 'https://opensource.org/licenses/MIT', 'creator': {'@type': 'Person', 'name': shared_author(slug)},
+                'isPartOf': SITE_NODE, 'keywords': ['historical ciphers', 'undeciphered ciphers', 'cryptology', 'archives'],
+                'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json',
+                                  'contentUrl': C.REPO.replace('github.com', 'raw.githubusercontent.com') + '/main/catalogue.json'}]}
+        if rec: data['dateModified'] = rec['updated']
+        return [jsonld(data)]
+    if slug == 'films':
+        import _films_page as FI
+        return [jsonld({'@context': 'https://schema.org', '@type': 'VideoObject', 'name': f['title'], 'description': f['about'],
+                        'thumbnailUrl': [BASE_URL + f['poster'].split('?')[0]], 'contentUrl': BASE_URL + f['src'].split('?')[0],
+                        'uploadDate': f['added'], 'duration': f'PT{f["secs"] // 60}M{f["secs"] % 60}S',
+                        'url': f'{url}#{f["id"]}', 'inLanguage': lang})
+                for f in FI.FILMS if f.get('added')]
+    return []
+
 def share_image(slug, s):
     """The picture a shared link shows: the page's lead image, else its first figure, else the site's."""
     im = IMAGES.get(slug)
@@ -1199,19 +1414,28 @@ def share_image(slug, s):
     m = re.search(r'<figure[^>]*>\s*(?:<a[^>]*>\s*)?<img\b[^>]*?\bsrc="([^"#?]+)"', s)
     return m.group(1) if m and not re.match(r'(?:https?:|data:|//)', m.group(1)) else 'hero_poster.png'
 
-def head_tags(slug, s):
-    """The short description, and the canonical address, share card and feed link of a page. Moved-page stubs keep theirs."""
+def head_tags(slug, s, page=None, rec=None):
+    """The title of a write-up, the short description, and the canonical address, share card, feed link and structured
+    data of a page. Moved-page stubs keep theirs."""
     s = re.sub(r'<!-- social:start -->.*?<!-- social:end -->\n?', '', s, flags=re.S)
-    if slug == '404' or re.search(r'<meta name="robots" content="noindex"', s): return s
+    stub = slug == '404' or bool(re.search(r'<meta name="robots" content="noindex"', s))
+    t = TITLE_RE.search(s)
+    if t:           # back to the title as written, then forward to the one the build writes (the same, for most pages)
+        own = own_title(t)
+        new = own if stub else write_up_title(page, own)
+        s = s[:t.start()] + f'<title>{new}</title>' + (f'<!-- title: {own} #{title_stamp(new)} -->' if new != own else '') + s[t.end():]
+    if stub: return s
     m = re.search(r'<meta name="description" content="([^"]*)"(?: data-full="([^"]*)")?>', s)
     desc = ''
     if m:
-        full = m.group(2) if m.group(2) and m.group(1) == short_desc(m.group(2)) else m.group(1)   # an edited content wins
+        built = m.group(2) and m.group(1) in (short_desc(m.group(2)), short_desc_before_dec2026(m.group(2)))
+        full = m.group(2) if built else m.group(1)   # an edited content wins
         desc = short_desc(full)
         new = f'<meta name="description" content="{desc}"' + (f' data-full="{full}">' if desc != full else '>')
         s = s[:m.start()] + new + s[m.end():]
     url = BASE_URL if slug == 'index' else f'{BASE_URL}{slug}.html'
-    tags = [f'<link rel="canonical" href="{url}">', f'<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="{BASE_URL}feed.xml">']
+    tags = [] if 'rel="canonical"' in s[:s.find('</head>')] else [f'<link rel="canonical" href="{url}">']      # the home page has its own
+    tags.append(f'<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="{BASE_URL}feed.xml">')
     if 'property="og:title"' not in s:      # the home page has its own
         t = re.search(r'<title>(.*?)</title>', s, re.S)
         title = t.group(1).strip() if t else SITE
@@ -1219,6 +1443,7 @@ def head_tags(slug, s):
         tags += [f'<meta property="og:type" content="{kind}">', f'<meta property="og:site_name" content="{SITE}">', f'<meta property="og:url" content="{url}">',
                  f'<meta property="og:title" content="{title.replace(chr(34), "&quot;")}">', f'<meta property="og:description" content="{desc}">',
                  f'<meta property="og:image" content="{BASE_URL}{share_image(slug, s)}">', '<meta name="twitter:card" content="summary_large_image">']
+    tags += structured_data(slug, s, page, rec, desc, share_image(slug, s))
     return s.replace('</head>', '<!-- social:start -->\n' + '\n'.join(tags) + '\n<!-- social:end -->\n</head>', 1)
 
 def readjump_html(page, lr, tb):
@@ -1231,8 +1456,13 @@ def readjump_html(page, lr, tb):
 
 CITE_ROLES = [r for r in CR.DIRECT if r != 'pointer']      # a pointer to a source, or a key used, is credited, not cited
 def cite_authors(page):
-    """The authors a citation names: the page's author and every person who contributed directly to its target(s).
-    A contributed result names its contributors first."""
+    """The authors a citation names. A contributed or mixed result names only the people on the hero's
+    'Contributed by' / 'With' line who have a citable role (the page's author only if named there, user's rule
+    1 Dec 2026). Otherwise the page's author and every person who contributed directly to its target(s)."""
+    lead = lead_contributors(page)
+    if lead:
+        cited = [w for w in lead if any(c.get('who') == w and c.get('role') in CITE_ROLES for c in page.get('credits') or [])] or lead
+        return list(dict.fromkeys(plain(CONTRIB[w]['name']) for w in cited))
     own = plain(page.get('author', 'Daniel Bourdeau'))
     cs = [c for c in page.get('credits') or [] if c.get('role') in CITE_ROLES and CONTRIB.get(c.get('who'), {}).get('kind') == 'person']
     order = sorted({c['who'] for c in cs}, key=lambda w: (min(CITE_ROLES.index(c['role']) for c in cs if c['who'] == w), CONTRIB[w]['name']))
@@ -1332,7 +1562,7 @@ def process(path):
         onmap = f' &middot; <a href="atlas.html#slug={slug}">On the map</a></p><!-- /outcome -->' if slug in ATLAS_SLUGS else '</p><!-- /outcome -->'
         if slug in SHELF_BOOKS:
             bid = SHELF_BOOKS[slug]
-            room = 'ljs51-book/index.html?view=book' if bid == 'ljs51' else f'ljs51-book/index.html?book={bid}&amp;view=book'
+            room = 'library/index.html?view=book' if bid == 'ljs51' else f'library/index.html?book={bid}&amp;view=book'
             onmap = f' &middot; <a href="{room}">In the reading room</a>' + onmap
         s = re.sub(r'(<section class="hero">.*?<p class="meta">.*?</p>)', lambda m: m.group(1) + '\n' + oc.replace('</p><!-- /outcome -->', onmap), s, count=1, flags=re.S)
     # the At a glance badge follows the profile: method label and extent as the outcome line gives them, so the two cannot disagree
@@ -1454,7 +1684,7 @@ def process(path):
     # how to cite the page, at the end of the body
     s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->\n?', '', s, flags=re.S)
     if page and '</main>' in s: s = s.replace('</main>', cite_html(page, rec) + '</main>', 1)
-    s = head_tags(slug, s)
+    s = head_tags(slug, s, page, rec)
     s = IMG.annotate(s)
     s = protect_text(s)
     after = content_hash(s)
@@ -1608,12 +1838,14 @@ if __name__ == '__main__':
     if shared_checkout_note(): print(shared_checkout_note())
     print('findings moved from index.html to findings.html:', absorb_findings())
     print('solution replays:', write_steps())
-    import _catalogue_page as C                 # catalogue.html reads README results and open PRs too: rebuilt every time
+    import _catalogue_page as C                 # catalogue.html reads results.json and open PRs too: rebuilt every time
     C.build_html()
     import _further_page as F                   # further.html: the readings left partial, from each NOTES.md Remaining gaps
     print('further: %d partial readings' % F.build_html(PAGES))
     import _archives_page as AR                 # archives.html: requests for archives and libraries, from archive_requests.json
     print('archives: %d open requests' % AR.build_html(PAGES))
+    import _coverage_page as VP                 # coverage.html: sweep coverage by volume (tools/build_coverage.py, sweep_coverage.json)
+    print('coverage: %d volumes' % VP.build_html(PAGES))
     import _method_page as MP                   # method.html and method-fr.html: the review figures, counted from the profiles
     mp = MP.build_html(PAGES, PROFILES)
     print(f"method: {mp['rr']} graded entries, {mp['kinds']['model']} by a model")
@@ -1641,7 +1873,10 @@ if __name__ == '__main__':
     print('search index:', write_search_index(), 'entries')
     write_menu()
     import _feeds as FD
-    print('feed:', FD.write_feed([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], DATES['pages'], plain), 'entries; sitemap:', FD.write_sitemap(DATES['pages']), 'urls')
+    # the entries as the file has them, not C.DATA (which the catalogue build may add to): _seed_subpage_dates.py hashes the same
+    raw = json.loads((HERE.parent / 'catalogue.json').read_text(encoding='utf-8'))['entries']
+    sub = FD.sub_dates({'solve': {str(e['id']): e for e in raw}, 'further': F.sitemap_items(PAGES)}, TODAY)
+    print('feed:', FD.write_feed([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], DATES['pages'], plain), 'entries; sitemap:', FD.write_sitemap(DATES['pages'], sub), 'urls')
     readme_glance()
     # pages.json: label, year and outcome of every write-up, for the atlas and the key web
     meta = [dict(slug=p['slug'], label=plain(p['label']), title=plain(p['title']), y=p['y'], st=p['st'], stt=plain(p['stt']),

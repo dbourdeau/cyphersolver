@@ -255,28 +255,6 @@
    "round": 1
   },
   {
-   "chain": "1r.2",
-   "image": "0084_0006",
-   "line": 2,
-   "k": 5,
-   "label": "S3",
-   "to": null,
-   "why": "not-a-sign: dark blob; sheet very degraded, row mixes ain/lam/kaf-like shapes",
-   "confidence": "high",
-   "round": 1
-  },
-  {
-   "chain": "1r.2",
-   "image": "0084_0006",
-   "line": 3,
-   "k": 9,
-   "label": "S9",
-   "to": "S8",
-   "why": "belongs:S8: 2-like stroke as S8 n1, not the ha-blob of row",
-   "confidence": "high",
-   "round": 1
-  },
-  {
    "chain": "1v.3",
    "image": "0084_0007",
    "line": 8,
@@ -567,17 +545,6 @@
    "label": "S19",
    "to": "S16",
    "why": "belongs:S16: same double-triangle shape as S16 (both qaf)",
-   "confidence": "high",
-   "round": 1
-  },
-  {
-   "chain": "30v.7",
-   "image": "0084_0065",
-   "line": 12,
-   "k": 8,
-   "label": "S10",
-   "to": "S15",
-   "why": "belongs:S15: ain-shape as S15; n1 is a different looped sign",
    "confidence": "high",
    "round": 1
   },
@@ -3060,17 +3027,6 @@
    "round": 2
   },
   {
-   "chain": "1r.2",
-   "image": "0084_0006",
-   "line": 5,
-   "k": 11,
-   "label": "S8",
-   "to": null,
-   "why": "unknown-shape: round blot, unlike the 2-shaped n1-n2",
-   "confidence": "high",
-   "round": 2
-  },
-  {
    "chain": "1v.3",
    "image": "0084_0007",
    "line": 9,
@@ -3238,7 +3194,7 @@
    "round": 4
   },
   {
-   "chain": "49r.1",
+   "chain": "3v.12+49r.1",
    "image": "0084_0102",
    "line": 4,
    "k": 3,
@@ -3679,28 +3635,6 @@
    "round": 4
   },
   {
-   "chain": "1r.2",
-   "image": "0084_0006",
-   "line": 5,
-   "k": 10,
-   "label": "S21",
-   "to": "S34",
-   "why": "belongs:S34: plain open curve like S34, unlike the blotted shapes n1-n2 [round 3: verified by Claude]",
-   "confidence": "high",
-   "round": 3
-  },
-  {
-   "chain": "1r.2",
-   "image": "0084_0006",
-   "line": 3,
-   "k": 7,
-   "label": "S16",
-   "to": null,
-   "why": "not-a-sign: two separate blots, not the looped triangle of n2-n3; stain or fragment [round 3: verified by Claude]",
-   "confidence": "high",
-   "round": 3
-  },
-  {
    "chain": "1v.3",
    "image": "0084_0007",
    "line": 9,
@@ -3982,17 +3916,6 @@
    "round": 3
   },
   {
-   "chain": "1r.2",
-   "image": "0084_0006",
-   "line": 2,
-   "k": 4,
-   "label": "S3",
-   "to": "S34",
-   "why": "belongs:S34: open L-shaped curve like S34, not the ayn-like S3 sign [round 4: verified by Claude]",
-   "confidence": "high",
-   "round": 4
-  },
-  {
    "chain": "97v.2",
    "image": "0084_0199",
    "line": 4,
@@ -4082,6 +4005,435 @@
    "round": 5,
    "letter": "ن",
    "letter_note": "1 Dec 2026: same off-key use of S12 for ن as at l.6 k=0"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 2,
+   "label": "D",
+   "to": "K",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 3,
+   "label": "O",
+   "to": "D",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 4,
+   "label": "J",
+   "to": "E",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 5,
+   "label": "Y",
+   "to": "O",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 6,
+   "label": "B",
+   "to": "J",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 7,
+   "label": "K",
+   "to": "Y",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 8,
+   "label": "T",
+   "to": "B",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the segmenter missed the K T after B (one box for both); the alignment dropped two signs at the start instead",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 9,
+   "k": 1,
+   "label": "H",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: run shifted by one: a 6-shaped stroke before the H and a fragment before N K Y",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 9,
+   "k": 12,
+   "label": "N",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: run shifted by one: a 6-shaped stroke before the H and a fragment before N K Y",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 9,
+   "k": 13,
+   "label": "K",
+   "to": "N",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: run shifted by one: a 6-shaped stroke before the H and a fragment before N K Y",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 9,
+   "k": 14,
+   "label": "Y",
+   "to": "K",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: run shifted by one: a 6-shaped stroke before the H and a fragment before N K Y",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 11,
+   "k": 9,
+   "label": "G",
+   "to": "E",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the broken last sign R is cut in two boxes; G E H shifted by one",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 11,
+   "k": 10,
+   "label": "E",
+   "to": "H",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the broken last sign R is cut in two boxes; G E H shifted by one",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 11,
+   "k": 11,
+   "label": "H",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the broken last sign R is cut in two boxes; G E H shifted by one",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 12,
+   "k": 11,
+   "label": "R",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: R sits in the unlettered box before a stray stroke",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 0,
+   "label": "Y",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 1,
+   "label": "D",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 2,
+   "label": "M",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 3,
+   "label": "K",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 4,
+   "label": "M",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 5,
+   "label": "H",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 6,
+   "label": "N",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 7,
+   "label": "K",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 8,
+   "label": "M",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 9,
+   "label": "H",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 10,
+   "label": "K",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 11,
+   "label": "Z",
+   "to": null,
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: damaged line (the unread group (M) H (K)): the boxes cannot be matched to the transcription with confidence; left unlettered",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0101",
+   "line": 2,
+   "k": 8,
+   "label": "W",
+   "to": "X",
+   "why": "1 Dec 2026: f. 48v l.2 boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/48r.8.webp) and the transcription (targets/ljs51f48r); one reader: the W after the divider has no box of its own, so the alignment shifted X OM KF O8 by one; the last box is a stroke",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0101",
+   "line": 2,
+   "k": 9,
+   "label": "X",
+   "to": "OM",
+   "why": "1 Dec 2026: f. 48v l.2 boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/48r.8.webp) and the transcription (targets/ljs51f48r); one reader: the W after the divider has no box of its own, so the alignment shifted X OM KF O8 by one; the last box is a stroke",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0101",
+   "line": 2,
+   "k": 10,
+   "label": "OM",
+   "to": "KF",
+   "why": "1 Dec 2026: f. 48v l.2 boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/48r.8.webp) and the transcription (targets/ljs51f48r); one reader: the W after the divider has no box of its own, so the alignment shifted X OM KF O8 by one; the last box is a stroke",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0101",
+   "line": 2,
+   "k": 11,
+   "label": "KF",
+   "to": "O8",
+   "why": "1 Dec 2026: f. 48v l.2 boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/48r.8.webp) and the transcription (targets/ljs51f48r); one reader: the W after the divider has no box of its own, so the alignment shifted X OM KF O8 by one; the last box is a stroke",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0101",
+   "line": 2,
+   "k": 12,
+   "label": "O8",
+   "to": null,
+   "why": "1 Dec 2026: f. 48v l.2 boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/48r.8.webp) and the transcription (targets/ljs51f48r); one reader: the W after the divider has no box of its own, so the alignment shifted X OM KF O8 by one; the last box is a stroke",
+   "confidence": "medium",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "12v.11",
+   "image": "0084_0029",
+   "line": 12,
+   "k": 12,
+   "label": "S16",
+   "to": "S6",
+   "why": "2 Dec 2026, 12v.11 write-up: boxes drawn on the page image; the box is the ک sign S6 (alif of اكثم); S16, the stem with one dot, is the next box",
+   "confidence": "high",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "12v.11",
+   "image": "0084_0029",
+   "line": 12,
+   "k": 13,
+   "label": "S1",
+   "to": "S16",
+   "why": "2 Dec 2026, 12v.11 write-up: boxes drawn on the page image; the box is the stem with one dot, S16 (kaf of اكثم); S1, the ring at the gutter, has no box",
+   "confidence": "high",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "12v.11",
+   "image": "0084_0029",
+   "line": 13,
+   "k": 5,
+   "label": "S4",
+   "to": "S5",
+   "why": "2 Dec 2026, 12v.11 write-up: boxes drawn on the page image; the box is the comb S5 (sin of سليه); the run was shifted by one",
+   "confidence": "high",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "12v.11",
+   "image": "0084_0029",
+   "line": 13,
+   "k": 6,
+   "label": "S13",
+   "to": "S4",
+   "why": "2 Dec 2026, 12v.11 write-up: boxes drawn on the page image; the box is the ص-shape S4 (lam of سليه); S13, the faint small ring after it, has no box",
+   "confidence": "high",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 6,
+   "k": 6,
+   "label": "J",
+   "to": null,
+   "why": "2 Dec 2026, boxes drawn on image 0217: this box is the small plain alif written above the line before the lam-alif sign (transcription.txt: not a cipher sign); the lam-alif sign itself has no box",
+   "confidence": "high",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0100",
+   "line": 9,
+   "k": 9,
+   "label": "W",
+   "to": "Q",
+   "why": "2 Dec 2026: re-read at 4x on image 0100, the signs before CR are Q then W (right to left); the transcription had W Q, now corrected (targets/ljs51f48r/NOTES.md, Correction)",
+   "confidence": "high",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "48r.8",
+   "image": "0084_0100",
+   "line": 9,
+   "k": 10,
+   "label": "Q",
+   "to": "W",
+   "why": "2 Dec 2026: re-read at 4x on image 0100, the signs before CR are Q then W (right to left); the transcription had W Q, now corrected (targets/ljs51f48r/NOTES.md, Correction)",
+   "confidence": "high",
+   "round": "2026-12-02"
   }
  ],
  "merges": [
@@ -4307,7 +4659,7 @@
    "round": 3
   },
   {
-   "chain": "49r.1",
+   "chain": "3v.12+49r.1",
    "frm": "S15",
    "to": "S12",
    "letter": "ي",
@@ -4562,7 +4914,7 @@
    "round": 4
   },
   {
-   "chain": "49r.1",
+   "chain": "3v.12+49r.1",
    "image": "0084_0102",
    "line": 4,
    "k": 2,
@@ -4623,6 +4975,112 @@
    "to": "S12",
    "why": "1 Dec 2026, shapes review follow-up: من is k=8, k=9 after the divider at 8d; k=8 is unlettered and has the shape of S12 (م in the key), so it is the م (the run was shifted by one)",
    "round": 5
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 9,
+   "k": 2,
+   "to": "H",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: run shifted by one: a 6-shaped stroke before the H and a fragment before N K Y",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 9,
+   "k": 15,
+   "to": "Y",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: run shifted by one: a 6-shaped stroke before the H and a fragment before N K Y",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 11,
+   "k": 8,
+   "to": "G",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: the broken last sign R is cut in two boxes; G E H shifted by one",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 12,
+   "k": 10,
+   "to": "R",
+   "why": "1 Dec 2026: f. 106v boxes checked by eye against the companion study's sign samples (docs/ljs51-keys/sheets/106v.6.webp) and the transcription (targets/qaysarani1350); one reader: R sits in the unlettered box before a stray stroke",
+   "round": "companion 1 Dec 2026"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 0,
+   "to": "K",
+   "letter": "ا",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is K; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 1,
+   "to": "M",
+   "letter": "ل",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is M; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 3,
+   "to": "H",
+   "letter": "ه",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is H; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 4,
+   "to": "N",
+   "letter": "و",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is N; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 5,
+   "to": "K",
+   "letter": "ا",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is K; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 8,
+   "to": "H",
+   "letter": "ه",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is H; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
+  },
+  {
+   "chain": "106v.6",
+   "image": "0084_0217",
+   "line": 7,
+   "k": 11,
+   "to": "Z",
+   "letter": "م",
+   "why": "2 Dec 2026, boxes drawn on image 0217: line 2 of the cipher (Y D M | K M H N K | (M) H (K) [|] Z) had no lettered box; this box is Z; boxes on the divider and the damaged patch left unlettered, and Y D M at the right end have no box",
+   "round": "2026-12-02"
   }
  ]
 }

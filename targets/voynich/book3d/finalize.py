@@ -1,6 +1,6 @@
 import sys,os,json; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from faces import L,SPINE
-OUT='../../../docs/ljs51-book/voynich/'
+OUT='../../../docs/library/voynich/'
 pages=[]
 def face(f): return {'id':f['id'],'label':f['label']}
 for l in L:

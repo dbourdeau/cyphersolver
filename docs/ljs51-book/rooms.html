@@ -1,86 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reading rooms · Cyphersolver</title>
-  <style>
-    :root { color-scheme: dark; color: #efe6d4; background: #14110e; font: 16px/1.45 Georgia, serif; }
-    * { box-sizing: border-box; }
-    body { margin: 0; }
-    main { min-height: 100dvh; display: grid; grid-template-rows: auto auto 1fr; }
-    header, nav { padding: 12px clamp(14px, 3vw, 32px); }
-    header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 20px; flex-wrap: wrap; }
-    h1 { font-size: 1.5rem; margin: 0; }
-    p { margin: 0; }
-    a { color: #ead2a8; text-underline-offset: .18em; }
-    nav { display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid #594b38; }
-    nav a, button { border: 1px solid #77654b; border-radius: 6px; padding: 5px 10px; }
-    nav a { text-decoration: none; }
-    nav a[aria-current="page"], button[aria-pressed="true"] { background: #ead2a8; color: #241b11; }
-    #manuscripts { border: 0; padding: 0; align-items: center; }
-    #manuscripts a[aria-current="true"] { background: #ead2a8; color: #241b11; }
-    button { font: inherit; cursor: pointer; color: inherit; background: #2b2119; }
-    section { display: grid; grid-template-rows: minmax(19rem, 1fr) auto; }
-    [hidden] { display: none !important; }
-    #model { width: 100%; height: 100%; border: 0; display: block; }
-    @media (max-width:640px) {
-      #mogilaRoom, #sultanHasanRoom { grid-template-rows: minmax(78dvh, 1fr) auto; }
-      header { padding: 8px 12px; } h1 { font-size: 1.15rem; } header .collection { font-size: 13px; line-height: 1.35; }
-      nav { padding: 6px 12px; gap: 6px; } nav a, button { padding: 4px 8px; font-size: 14px; }
-      #manuscripts { font-size: 14px; }
-    }
-    .room-footer { display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; padding: 12px clamp(14px, 3vw, 32px); }
-    .room-footer p:first-child { flex: 1 1 26rem; }
-    #desk { width: min(920px, calc(100vw - 16px)); height: min(780px, calc(100dvh - 16px));
-      padding: 0; border: 1px solid #77654b; border-radius: 8px; color: inherit; background: #14110e; }
-    #desk[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
-    #desk::backdrop { background: #0c0908bf; }
-    #desk h2 { font-size: 1.2rem; margin: 0; }
-    #deskBook { width: 100%; height: 100%; border: 0; display: block; }
-  </style>
-  <script type="importmap">
-    { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/" } }
-  </script>
+<meta charset="utf-8">
+<title>The Library has moved · Cyphersolver</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="../library/rooms.html">
+<meta http-equiv="refresh" content="0; url=../library/rooms.html">
+<script>location.replace('../library/rooms.html' + location.search + location.hash);</script>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Reading rooms</h1>
-    <p class="collection">Sixty-three books stand on the shelves: the two manuscripts and a complete dispatch volume, finished Cyphersolver targets made from their write-ups, and open ciphers from the catalogue. Point at one to see what it is, or use the Catalogue in the room.</p>
-    <nav aria-label="Choose a manuscript" id="manuscripts">Read:
-      <a id="pickLjs51" href="rooms.html">Ibn al-Durayhim, LJS 51</a>
-      <a id="pickVoynich" href="rooms.html?book=voynich">The Voynich manuscript, MS 408</a>
-    </nav>
-    <button id="openDesk" type="button" aria-haspopup="dialog" hidden>Read LJS 51 at the table</button>
-  </header>
-  <nav aria-label="Choose a reading room">
-    <a id="damascusLink" href="index.html">Ẓāhirīya Library</a>
-    <a id="mogilaLink" href="?room=mogila" aria-current="page">Mogiła Abbey</a>
-    <a id="sultanHasanLink" href="?room=sultanhasan">Sultan Hasan complex</a>
-  </nav>
-  <section id="mogilaRoom" aria-label="Mogiła Abbey Gothic Library">
-    <div id="mogilaView"></div>
-    <div class="room-footer">
-      <p>Historic library interior in Kraków, Poland. 3D model by Paweł Szelest for Virtual Museums of Małopolska, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The scan was adapted for the web with the manuscripts, and with a table and chairs photo-scanned by <a href="https://polyhaven.com">Poly Haven</a> (CC0).</p>
-      <a href="https://sketchfab.com/3d-models/gothic-library-abf15eb87b85435d9ace290b84d8d856">View on Sketchfab</a>
-    </div>
-  </section>
-  <section id="sultanHasanRoom" aria-label="Sultan Hasan complex, Cairo" hidden>
-    <div id="sultanHasanView"></div>
-    <div class="room-footer">
-      <p>The mosque-madrasa-mausoleum of Sultan Hasan, Cairo (1356&ndash;63), built for this project from Pascal Coste&rsquo;s measured plates (1818&ndash;26) and a 1908 plan, both public domain in MIT Dome. Heights are read from the plates; the portal, windows, tomb and minarets are partly approximated, and no library is reconstructed. See the <code>sultanhasan</code> folder in the repository for sources and limits.</p>
-    </div>
-  </section>
-  <noscript><p>Enable JavaScript to explore the room models.</p></noscript>
-</main>
-<dialog id="desk" aria-labelledby="deskTitle">
-  <header>
-    <h2 id="deskTitle">LJS 51 reading table</h2>
-    <form method="dialog"><button type="submit" autofocus>Back to room</button></form>
-  </header>
-  <iframe id="deskBook" title="Turn the pages of LJS 51 at the reading table"></iframe>
-</dialog>
-<script type="module" src="rooms.js?v=voynich1"></script>
+<p>The reading room is now <a href="../library/rooms.html">The Library</a>.</p>
 </body>
 </html>

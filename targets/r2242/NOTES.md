@@ -259,6 +259,24 @@ Page 1's entry pointed at the unspaced `decrypt_p1.txt`, which the v4 sweep coul
 (+ `p1_en.md`) gives it word-divided, the word signs written as the words the clear Dutch under the cipher gives them.
 v2_score: explicit holes 1.00 (4/4), no holes; plain 0.25 (1795 spelling). Keeps read, grade B.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r2242` apply `apply.py`'s `tokens()` (R1892's square `K` and the word signs
+`SIGNS`, all grades) to the three transcriptions and compare the result with `texts/p1_reading.md` (page 1) and
+`texts/p3_p4_reading.md` (pages 3 and 4 as one run). The interlinear line of p. 4 is a run of its own, since the
+reading places it after *gesonden*. A pair written against a note (`43(bottom 3 underlined)`, p. 3 line 11) is split
+from it; `apply.py`'s pattern takes the two as one note, which is why `decrypt_p3.txt` has no *a* there. The three
+pairs *fen* after *die* (p. 3 line 7), which the reading leaves out as `[…]`, are a hole on both sides. `[?word]`
+counts as a mark. Words are counted over the reading.
+
+253 of 256 reading words are the key's output (98.8%; 1,010 of 1,014 valued signs); 25 signs with no value are not
+counted. Four differences had no mark: *hebt* where the pairs give *hebf* (p. 1; stated in the header, not marked),
+*antwoort* where they give *yntwoort* (the 1-for-4 slip noted above), *de Sitter* where the interlinear line has no
+sign for *de*, and an *r* after *zelve* (p. 3 line 15, by the bold bottom) that the reading leaves out. Brackets added,
+no letter changed: *heb[t]*, *[a]ntwoort*, *[de] Sitter*, *zelve [n]og*, with a dated note in both readings' headers.
+The replay now finds every difference marked. The check is fair for the digit pairs (the square was recovered from
+R1892, not from this letter) and weak for the word signs, whose M and I values come from this letter's context.
+
 ## Remaining gaps
 - signs that occur twice (plain Δ: p3 l11 and p4 l1; %: p3 l10 and p4 l4; crossed diamond, value voor at I only) - blocker: no-key-material; no value fits both occurrences, retried 2 and 3 Oct 2026
 - nineteen signs that occur once (T-bar, S-stroke, square bracket, H with P, dagger, V-with-cross, C-hook, crossed o, vertical bracket, x mark, Δ with tail, H with loop, ψ, P.S. S / crossed ø / ⊖, and X, &, + whose context-only values weinig / Engeland / mogelyk are counted unread) - blocker: no-key-material; a single context cannot fix a word sign, none occurs in R1892, no key sheet, not in print

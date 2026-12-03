@@ -71,6 +71,16 @@ the plain text on the page). Reading file: `reading.txt` (6 of 6 cipher tokens r
 1004/264/1136/1175 against the vol. 3 decodes, the hypothesis *armed*, then a search of the remaining vol. 3 frames
 for 406, which found it decoded three times.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py murray1801` apply `pairs.tsv` to the postscript lines of `transcription.txt`
+(one group, one value, the groups of a word joined) and compare it with `plaintext.txt`. The clear words of the
+postscript anchor both sides; the hyphens of the syllable values ("-ed", "-i-") are dropped, and the second value
+pairs.tsv gives for 1175 ("-ty, -y") is declared as polyphony (not needed here). Result: 3 of 3 words (*the*, *armed*,
+*neutrality*) and 6 of 6 groups are the key's output; nothing differs, no bracket was needed. The check is as small as
+the passage: six groups, and pairs.tsv lists only those six, so it shows that the posted pairs give the posted
+sentence and no more.
+
 ## Remaining gaps
 
 None. Every token is read from an attested value.

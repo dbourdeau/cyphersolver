@@ -95,6 +95,25 @@ the unknown words are the writer's Lombard spellings and the names, not noise. T
 misere Iulio ("sifione", "mali ere", "dongari"). Keeps read; the profile entry points `reading` at the new file. An
 English translation is still to be written.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py bizozola1520` apply `decode.py`'s own table `M` to `codes.txt` and compare the
+result with `texts/f156_reading.md`. The letter is one run (the reading's paragraphs do not follow the lines) and the
+postscript (249_ps1-2) is moved to the end, where the reading places it. The line-end filler ꝏ (w) carries no letter;
+the date-line signs X, the illegible ?, a stray `i` in 247_17 and the stretches of `doubtful.txt` are open. The key's
+homophones from the table above are declared polyphony: ʒ (3) a and u/v, long s (f) f and s, the cross (+) p and e.
+Words are counted over the reading, since the cipher spaces do not always fall at word ends.
+
+Of 432 reading words, 402 are exactly the key's output (93.1%), 18 more differ only by the declared homophones (97.2%),
+and 12 differ with a mark (the reading's own [?word] and discorc[i], and the 8 new marks below); 6 fall on open codes;
+none differ without a mark. Units: 1,816 of 1,845 valued signs exact (98.4%). Eight differences had no mark: a letter
+the key does not give (di*ss*e for *dise*, *duca* for *duc*, q*u*atro for *qatro*, coss*i* over the stray `i`), a sign
+the reading leaves out (*una* for *uana*, *qua* for *quaa*), *fare* where the sign ɗ gives *sare*, and the *e* the
+reading gives in the doubtful stretch `Xq` (249_09). Brackets added in `texts/f156_reading.md`, no letter changed:
+di[ss]e, [f]are, duc[a], coss[i], u[n]a, qu[a], [e] ne altro, q[u]atro, with a line on the new [x] marks in its rules.
+The replay now finds every difference marked. The check is fair rather than strong: the homophones were added to
+Lasry's table from this same letter, and the [?word] readings rest on the tall/small cross look-alike.
+
 ## Remaining gaps
 
 - f. 157v ll. 9-10, the date numerals after "Bologna quatro del" (two words and three Lasry-unknown signs before "novembre") - blocker: too-short; the signs occur nowhere else in the letter.

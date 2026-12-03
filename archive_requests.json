@@ -9057,7 +9057,7 @@
    "imp": 3,
    "solv": 1,
    "region": "Americas",
-   "status": "open",
+   "status": "closed",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -9065,6 +9065,12 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-03",
+     "status": "closed",
+     "who": "Andrew Beling (PR #1201), Claude agents; decision by Daniel Bourdeau",
+     "note": "scans supplied by the Clements Library; the letter carries a decipherment of the time above every number but one (targets/barlow1812 section 11); catalogue entry 770 has left catalogue.json (found deciphered at the time)"
     }
    ]
   },
@@ -10677,7 +10683,7 @@
    "imp": 1,
    "solv": 2,
    "region": "Other",
-   "status": "open",
+   "status": "received",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -10685,6 +10691,11 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-02",
+     "status": "received",
+     "note": "photographed at the Newberry; photographs kept off the repository (permission not recorded)"
     }
    ]
   },
@@ -14807,7 +14818,7 @@
    "imp": 3,
    "solv": 4,
    "region": "Poland-Lithuania",
-   "status": "open",
+   "status": "closed",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -14815,6 +14826,12 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-02",
+     "status": "closed",
+     "who": "Brice Dudout (issue #1135), Claude agents",
+     "note": "H 258 t. 4 and bis 1 are online on Foli@ (Folia 3642, 3648); catalogue 1169 narrowed to its unglossed letters"
     }
    ]
   },
@@ -14833,7 +14850,7 @@
    "imp": 3,
    "solv": 3,
    "region": "Poland-Lithuania",
-   "status": "open",
+   "status": "closed",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -14841,6 +14858,12 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-02",
+     "status": "closed",
+     "who": "Brice Dudout (issue #1135), Claude agents",
+     "note": "catalogue entry 1170 has left catalogue.json (found deciphered at the time: clear copy f. 169, glosses on 11 of 12 runs); H 258 online on Foli@"
     }
    ]
   },
@@ -14859,7 +14882,7 @@
    "imp": 3,
    "solv": 2,
    "region": "Scandinavia",
-   "status": "open",
+   "status": "closed",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -14867,6 +14890,12 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-02",
+     "status": "closed",
+     "who": "Brice Dudout (issue #1135), Claude agents",
+     "note": "H 258 t. 9 and t. 10 are online on Foli@ (Folia 3647, 3634); catalogue 1172"
     }
    ]
   },
@@ -17728,7 +17757,7 @@
   },
   {
    "id": "ar-684",
-   "target": null,
+   "target": "williamson1805",
    "catalogue": 1544,
    "kind": "order",
    "archive": "Newberry Library",
@@ -17741,7 +17770,7 @@
    "imp": 4,
    "solv": 2,
    "region": "Americas",
-   "status": "open",
+   "status": "received",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -17749,6 +17778,11 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-02",
+     "status": "received",
+     "note": "photographed at the Newberry; photographs kept off the repository (permission not recorded)"
     }
    ]
   },
@@ -27299,6 +27333,28 @@
      "date": "2026-11-22",
      "status": "requested",
      "note": "Enquiry sent to Bodleian Special Collections about existing material."
+    }
+   ]
+  },
+  {
+   "id": "ar-1058",
+   "target": "williamson1805",
+   "kind": "visit",
+   "archive": "University of Chicago Library",
+   "city": "Chicago",
+   "shelfmark": "Regenstein, 3rd floor Microforms, microfm E354 c.1 (Papers of Aaron Burr, reels 1-12)",
+   "need": "Scan three Burr cipher keys from the microfilm: reel 6 no. 160 (1806) first, then reel 6 no. 498 (1808-1811) and reel 4 no. 876 (1801). Copy the filmed note saying who owns each original.",
+   "why": "The keys may help with the coded Williamson sheet of about 1805 (not proved). The 1806 key may be the one at the New Jersey Historical Society (MG 34, box 1, folder 7), for which no scan was found. Ask about visitor access and scanning before going.",
+   "year": 1806,
+   "region": "Americas",
+   "status": "open",
+   "volunteer": null,
+   "issue": null,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "status": "open",
+     "note": "Library catalogue lists reels 1-12 as available. Reel numbers from the printed guide to the microfilm."
     }
    ]
   }

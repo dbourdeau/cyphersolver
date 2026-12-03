@@ -138,13 +138,22 @@
    "technique": [
     "contextual inference"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "TABLE-C06 compared with Mike German's transcription of the original key ('Clavis Positiva et Resolutiva mit Resident Dörfler', Riksarkivet, Chifferklaver vol. 3, III:20; research/dudout_dorffler1773/original_key/key_original.json) on the 48 groups of the passage: the same value for all 45 groups the original key values (36 distinct); 3 (twice) and 10 are nulls ('Mutae ... a No. 1 usque ad 13'), where C06 gave 10 = e. The reading is unchanged; the unresolved place is the single group 112. Read counts before and after: 12 of 16 words sure.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
-  "method": "read with known key",
-  "method_basis": "Dörffler's numeric table (TABLE-C06, rebuilt from the contemporary decryptions of Dörffler's letters of 1686-89 and extended by Mike German) applied unchanged.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Dörffler's numeric table (TABLE-C06, rebuilt from the contemporary decryptions of Dörffler's letters of 1686-89 and extended by Mike German), a key of another correspondent's letters, applied unchanged to Wachschlager's passage. Mike German's transcription of the original key (Chifferklaver vol. 3, III:20) agrees on all 45 valued groups (36 distinct) of the passage and makes 3 and 10 nulls (compared 3 Dec 2026).",
   "contribution": [
    "transcription"
   ],
@@ -158,7 +167,7 @@
   "key_file": "../../research/dudout_dorffler1773/c06/TABLE-C06.json",
   "gaps": [
    {
-    "item": "Image 077: the two groups 10 112 (e ne; 112 may be 12) after 'Confidence' do not make a word",
+    "item": "Image 077: the group 112 (ne; 112 may be 12) after 'Confidence' does not make a word; 10 before it is a null in the original key",
     "blocker": "too-short",
     "detail": "48 groups only; no gloss on this letter and no second copy found in the volume"
    },
@@ -180,7 +189,7 @@
     "state": "read in part",
     "read_share": 0.75,
     "summary": "Wachschlager reports that Brandenburg's agents in Warsaw, who negotiate under cover of other business, have dealings with the Polish Court that are highly suspect and dangerous to the Imperial envoy (the Elbing affair, early 1699).",
-    "note": "Short passage: 16 words, about 90 letters. 12 sure, 1 probable ([?derer]), 2 restored (de[m], Kayser[lichen]), 1 unresolved ([...] for 'e ne'); 15/16 by sense, 12/16 sure. The pre-registered key test on it failed (S = 0.739 < 0.85).",
+    "note": "Short passage: 16 words, about 90 letters. 12 sure, 1 probable ([?derer]), 2 restored (de[m], Kayser[lichen]), 1 unresolved ([...] for 10 112: 10 is a null in the original key, 112 = ne makes no word); 15/16 by sense, 12/16 sure. The pre-registered key test on it failed (S = 0.739 < 0.85).",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -205,7 +214,7 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/567"
    },
    {
-    "who": "mikegerman",
+    "who": "mgerman",
     "role": "key or decipherment used",
     "note": "Additions to the table (15 fills, 6 weaker values) taken into TABLE-C06",
     "date": "2026-11",

@@ -1029,6 +1029,8 @@ docs/search-b/
 docs/feed.xml
 docs/sitemap.xml
 docs/menu.json
+# the Library catalogue's "in the texts" search (docs/_build_site.py write_fulltext, ~16 MB): built at deploy, 1 Dec 2026
+docs/library/books/fulltext.json
 
 # 14 Nov 2026: Koc Ottoman deep sweep working images (CC BY-NC-ND), not committed
 research/sweep_2026-11-14_koc_ottoman_deep/img/
@@ -1075,3 +1077,10 @@ targets/voynich/book3d/s*.log
 targets/voynich/book3d/manifest.json
 targets/voynich/book3d/*.png
 targets/voynich/book3d/stage*.json
+# Newberry visit photographs (2 Dec 2026): publication permission not recorded
+research/newberry_visit_2026-12-02/[0-9]_*/
+
+# India sweep working data (2 Dec 2026): raw downloads stay local
+research/sweep_2026-12-02_india/raw/
+research/sweep_2026-12-02_india2/*/raw/
+**/__pycache__/

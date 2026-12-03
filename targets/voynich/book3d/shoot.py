@@ -10,7 +10,7 @@ with sync_playwright() as p:
     logs = []
     pg.on('console', lambda m: logs.append(m.text) if m.type in ('error', 'warning') or 'VDBG' in m.text else None)
     pg.on('pageerror', lambda e: logs.append('PAGEERROR ' + str(e)))
-    pg.goto('http://localhost:8766/ljs51-book/index.html?' + q + '&dbg', wait_until='load', timeout=120000)
+    pg.goto('http://localhost:8766/library/index.html?' + q + '&dbg', wait_until='load', timeout=120000)
     pg.wait_for_timeout(int(wait * 1000))
     if js:
         r = pg.evaluate(js)

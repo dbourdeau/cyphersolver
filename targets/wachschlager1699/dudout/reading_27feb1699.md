@@ -30,7 +30,7 @@ whose dealings with the [Polish] Court are highly suspect and dangerous to the E
 | und | 215 | sure | 215 = und in the table (word code; also glossed "und" in Wachschlager's letter of 1700, R0003744 image 083) |
 | derer | 156 18 32 | probable | der-e-r decodes cleanly; "derer" as relative genitive plural (referring to "denen ...") is the probable sense |
 | Confidence | 16 29 54 83 / 77 28 16 44 | sure | c-o-n-fi / de-n-c-e; the word runs across the line end |
-| [...] | 10 112 | unresolved | e ne (112 may be 12, not in the table): an ending or a word not understood, perhaps a cipher clerk's slip |
+| [...] | 10 112 | unresolved | 10 is a null in the original key ("Mutae ... 1 usque ad 13"; TABLE-C06 gave e), so the hole is the single group 112 (ne in both keys), which makes no word here; read as 12 (pass B), it would be a null too |
 | mit | 3 108 60 | sure | mi-t; group 3 (outside the table, which starts at 10) taken as a null |
 | dem | 77 27 | sure | de-m |
 | Hofe | 94 82 | sure | ho-fe; 82 doubtful against 32 (= r), the sense wants fe |
@@ -49,4 +49,6 @@ Sure only: 12 / 16 (75 %). About 90 letters of plaintext. Counted by the README 
 words as holes, it is 12 / 16 (75 %); the short-text floor (at most 2 holes under 40 cipher words) is not met either
 (4 holes). The key test on it failed (see `README.md`). It is recorded as **read in part**, not as read.
 
-Group 3 occurs twice, once inside a word (su-3-spect): a null is the simplest account.
+Group 3 occurs twice, once inside a word (su-3-spect): it is a null, as the original key says (nulls 1-13).
+
+**Original key (3 Dec 2026).** Mike German's transcription of the original key ("Clavis Positiva et Resolutiva mit Resident Dörfler", Riksarkivet, Chifferklaver vol. 3, III:20; `research/dudout_dorffler1773/original_key/key_original.json`) gives the same value as TABLE-C06 for all 45 groups of the passage that it values (36 distinct), and makes 3 (twice) and 10 nulls. No word of the reading changes; the counts are unchanged.

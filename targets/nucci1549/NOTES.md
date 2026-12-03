@@ -116,6 +116,16 @@ used for every decode below; `key_file` in the profile).
   `MANIFEST_round3.txt`, which also hashes four round-2 files by `../nucci/` paths. `freeze_round3.tsq` and `.tsr`
   are the stamp. `step_test_395_130v.txt`, `decode_395_130v_round3_after_test.txt`, `decode_413_625v_round3.txt`
   and `reading_413_625v_round3.txt` are outputs made after the test.
+- Round 4, `nucci_round4/` (added 2 Dec 2026): the files of the held-out test of 29 Nov 2026 on 401 c. 177 (section
+  "Tests on 401 cc. 177-178 and 427 c. 38", part 2). `MANIFEST_round4.txt` hashes them and three earlier files by
+  `../` paths; `freeze_round4.tsq` and `.tsr` are the stamp; the folder's `README.md` says who did what, what the
+  order of work rests on, and how to check and rerun it.
+  Checked at integration (PR #1194, 3 Dec 2026, an AI agent working for Daniel Bourdeau, with its own commands; the
+  contributor's scripts were not run): all 22 manifest entries match their files by sha256 (the three earlier-round
+  files included); the manifest hashes to `85ba043a...88a7a717`; `openssl ts -reply -text` on `freeze_round4.tsr`
+  gives status Granted, that imprint and the time 29 Nov 2026 16:22:04 GMT (the signature chain against FreeTSA's
+  certificates was not verified). The run was not repeated; the figures in `RESULT_round4_run1.txt` are the ones in
+  the section below. Integrated by decision of Daniel Bourdeau, 3 Dec 2026.
 - The manifest headers give paths relative to the original work folder (`output/florence_ciphers_2026-11-28/...`,
   on Andrew Beling's machine); the entries themselves are relative and check from the two folders here. The briefs
   quote local image paths on that machine. Neither was edited, because the manifests hash them.
@@ -273,8 +283,8 @@ Python 3.9 on our machine it fails inside `write_text` (its `newline` argument n
 ## Tests on 401 cc. 177-178 and 427 c. 38 (29 Nov 2026)
 
 Two comments on #1070, both of 29 Nov 2026 (https://github.com/dbourdeau/cyphersolver/issues/1070). [reports of the
-contributors, not checked here: none of their files (protocols, manifests and stamps, transcriptions, readings, score
-outputs) is in the repository; the frozen table files of this target are unchanged; 4^ 0 = non was added on 1 Dec
+contributors, not checked here: Dudout's files (protocols, manifests and stamps, transcriptions, readings, score
+outputs) are not in the repository; Andrew Beling's were added in `nucci_round4/` on 2 Dec 2026; the frozen table files of this target are unchanged; 4^ 0 = non was added on 1 Dec
 2026 as an addendum, see the next section.] AI agents (Claude Opus 5.5) did all of
 it; no person checked any of it.
 
@@ -327,7 +337,7 @@ least 2 hits that are more than half its occurrences.
 
 So the round-3 table passed a third held-out portion (401 c. 177r line 17 - 177v) at the target's rule, and a fourth
 portion (177r lines 1-16) at that rule by Dudout's run; neither reaches 0.85. 401 cc. 177-178 is a pair with a
-decipherment of the time, so these are key tests, not new readings; no file of them is in the repository, and the
+decipherment of the time, so these are key tests, not new readings; only the files of the second are in the repository (`nucci_round4/`), and the
 target's figures and class are unchanged.
 
 ## Table addendum of 1 Dec 2026: 4^ 0 = non (decision by Daniel Bourdeau, 1 Dec 2026)
@@ -345,7 +355,7 @@ target's figures and class are unchanged.
   followed by 0), so `decryption/`, `ciphertext/`, `validation.tsv`, `word_counts.tsv` and `word_counts.txt` came out
   identical apart from the header line of the decryption files naming the addendum. Word counts before: 459 of 787
   (0.583; 154/233, 142/232, 129/233, 34/89); after: the same. 413 c. 625v: 39 of 96 slots, unchanged. Class unchanged
-  (read in part). The pair matters for 401 cc. 177-178, whose files are not in the repository.
+  (read in part). The pair matters for 401 cc. 177-178, whose round-4 files are in `nucci_round4/`.
 - Credit: Brice Dudout (key corrected: proposed the value); Andrew Beling (held-out test that supported it).
 
 ## Remaining gaps
@@ -367,7 +377,7 @@ target's figures and class are unchanged.
 ## Untried
 
 Material of the same series that was not compared, so the gaps above are not "no key material":
-- 401 cc. 177-178 (13 Jan 1551, cipher and decipherment headed "Deciferato"): images on disk; tested on 29 Nov 2026 (section "Tests on 401 cc. 177-178 and 427 c. 38"), the transcriptions and readings are not in the repository;
+- 401 cc. 177-178 (13 Jan 1551, cipher and decipherment headed "Deciferato"): images on disk; tested on 29 Nov 2026 (section "Tests on 401 cc. 177-178 and 427 c. 38"), the transcriptions and reading of the second test are in `nucci_round4/`;
 - 427 cc. 37-38 (c. 38 figures, c. 37 decipherment): images on disk; lines 1-2 of c. 38 probed on 29 Nov 2026, the table does not fit (another hand, dotted figures);
 - 413 c. 624 (first leaf of the letter of 9 Feb 1552/3): not fetched; ten attempts on 28 Nov 2026 14:43-15:44 EST
   all timed out;

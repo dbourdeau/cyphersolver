@@ -10,6 +10,7 @@
         "2r.4",
         "2v.3",
         "3r.7",
+        "3v.12+49r.1",
         "4r.9",
         "4v.4",
         "4v.8",
@@ -29,40 +30,42 @@
         "11r.5",
         "11r.10",
         "11v.11",
-        "12r.8"
+        "12r.8",
+        "12v.8",
+        "12v.11"
       ],
-      "input_sha256": "603b50533b59b9c6ad1bc8cd62033f056433ff0ceeac5f5a4b065e56d6d4929c",
+      "input_sha256": "d55f9204db2f2b70a292ab115017d4e5151bb98edb20de2f972d7f9911ccfba6",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "1-12.tsv",
-        "tokens": 1624,
-        "unread": 28,
-        "types": 502,
-        "tokens_per_type": 3.24,
-        "letters": 1546,
-        "polyphony": 0.011,
-        "score": -2.677,
-        "claimed_score": -2.658,
+        "tokens": 1769,
+        "unread": 31,
+        "types": 559,
+        "tokens_per_type": 3.16,
+        "letters": 1682,
+        "polyphony": 0.012,
+        "score": -2.699,
+        "claimed_score": -2.683,
         "nulls": {
           "random keys": {
             "n": 200,
-            "mean": -4.754,
-            "sd": 0.09,
-            "max": -4.478,
-            "z": 23.2,
+            "mean": -4.703,
+            "sd": 0.088,
+            "max": -4.491,
+            "z": 22.7,
             "p": 0.005
           },
           "shuffled refit": {
             "n": 6,
-            "mean": -3.049,
-            "sd": 0.029,
-            "max": -3.007,
-            "z": 12.9,
+            "mean": -3.048,
+            "sd": 0.031,
+            "max": -3.017,
+            "z": 11.1,
             "p": 0.1429
           }
         },
-        "power": -3.012,
+        "power": -3.039,
         "verdict": "pass"
       }
     },
@@ -82,7 +85,7 @@
       ],
       "input_sha256": "0e6eef27de92f01b6b7fbaf468b09b1e7fd29d5e88263a61c6a74243e1528b2c",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "13-24.tsv",
         "tokens": 1204,
@@ -130,6 +133,7 @@
         "29r.4",
         "29v.2",
         "30r.4",
+        "30v.7",
         "31r.2",
         "31r.11",
         "31v.11",
@@ -143,38 +147,38 @@
         "35v.8",
         "36r.11"
       ],
-      "input_sha256": "6ba32f8f36fc3b081dac84184fdce3e5b87f7c19294ce790dddb530793ae9c5e",
+      "input_sha256": "936befe98857d32e8be06bb83632b78eafa1f8e8b6e4953b376bbe657c34f862",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "25-36.tsv",
-        "tokens": 1698,
-        "unread": 27,
-        "types": 487,
-        "tokens_per_type": 3.49,
-        "letters": 1620,
+        "tokens": 1792,
+        "unread": 28,
+        "types": 508,
+        "tokens_per_type": 3.53,
+        "letters": 1711,
         "polyphony": 0.011,
-        "score": -2.66,
-        "claimed_score": -2.636,
+        "score": -2.667,
+        "claimed_score": -2.644,
         "nulls": {
           "random keys": {
             "n": 200,
-            "mean": -4.798,
-            "sd": 0.09,
-            "max": -4.588,
-            "z": 23.9,
+            "mean": -4.797,
+            "sd": 0.088,
+            "max": -4.554,
+            "z": 24.3,
             "p": 0.005
           },
           "shuffled refit": {
             "n": 6,
             "mean": -3.087,
-            "sd": 0.015,
-            "max": -3.07,
-            "z": 27.7,
+            "sd": 0.032,
+            "max": -3.038,
+            "z": 13.1,
             "p": 0.1429
           }
         },
-        "power": -3.025,
+        "power": -3.024,
         "verdict": "pass"
       }
     },
@@ -206,7 +210,7 @@
       ],
       "input_sha256": "351cb8a4b87ec9e27a4676e50caa47913114db8005c19bb410a73f3a0e04329f",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "37-48.tsv",
         "tokens": 1551,
@@ -242,7 +246,6 @@
     {
       "batch": "49-60",
       "chains": [
-        "49r.1",
         "49v.2",
         "50v.1",
         "51r.5",
@@ -267,38 +270,38 @@
         "60r.5",
         "60v.2"
       ],
-      "input_sha256": "40cefe4a9ba426ad0ca1899eadf8f7d81db2bc54f71984be4d0572176c7d36e1",
+      "input_sha256": "33fd58ec312d72af0250b5cd1c466c114c38de4891a8feae64354bf8a9a941ad",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "49-60.tsv",
-        "tokens": 1332,
-        "unread": 25,
-        "types": 438,
-        "tokens_per_type": 3.04,
-        "letters": 1256,
+        "tokens": 1290,
+        "unread": 24,
+        "types": 420,
+        "tokens_per_type": 3.07,
+        "letters": 1217,
         "polyphony": 0.006,
-        "score": -2.735,
-        "claimed_score": -2.716,
+        "score": -2.727,
+        "claimed_score": -2.707,
         "nulls": {
           "random keys": {
             "n": 200,
-            "mean": -4.749,
-            "sd": 0.095,
-            "max": -4.506,
-            "z": 21.1,
+            "mean": -4.783,
+            "sd": 0.096,
+            "max": -4.545,
+            "z": 21.4,
             "p": 0.005
           },
           "shuffled refit": {
             "n": 6,
-            "mean": -3.05,
-            "sd": 0.025,
-            "max": -3.007,
-            "z": 12.6,
+            "mean": -3.022,
+            "sd": 0.028,
+            "max": -2.979,
+            "z": 10.6,
             "p": 0.1429
           }
         },
-        "power": -3.049,
+        "power": -3.024,
         "verdict": "pass"
       }
     },
@@ -330,7 +333,7 @@
       ],
       "input_sha256": "dbd672276a2c4f80735e34b79ce7c54031fbe15eb80ca9c38c6407403dd26a13",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "61-72.tsv",
         "tokens": 1541,
@@ -393,7 +396,7 @@
       ],
       "input_sha256": "87086a6b19452d32db161f446d52688c5e96b53dfd354a87e591d809cccb7ca5",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "73-84.tsv",
         "tokens": 1708,
@@ -458,7 +461,7 @@
       ],
       "input_sha256": "5f0e118613473a2f4331086128053b034bfb4ad503a29d8548e2c1cb5312abb4",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "85-96.tsv",
         "tokens": 1860,
@@ -518,7 +521,7 @@
       ],
       "input_sha256": "948a0ca738851db48d931db9b5b82904fdfd3597d39a108364c3374a73ca4ef7",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "97-106.tsv",
         "tokens": 1320,
@@ -558,7 +561,7 @@
       ],
       "input_sha256": "de1fde6ecefb2dfe9bc46bca6bf6089ab33277cef883a70cc5bc17d1cf830c83",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "undotted-pilot.tsv",
         "tokens": 754,
@@ -581,7 +584,7 @@
       ],
       "input_sha256": "55f0467952421cba690a88a7469939956419c899c6dcada42d6ce7b1478df783",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "trees.tsv",
         "tokens": 79,
@@ -625,7 +628,7 @@
       ],
       "input_sha256": "839636bdc754b64bacfcd5ab08418b5f9a8d63ff5608e44f1245ab3424fe588e",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "61-72-with-trees.tsv",
         "tokens": 1620,
@@ -663,9 +666,9 @@
       "chains": [
         "48r.8"
       ],
-      "input_sha256": "5fa52625897ee2fe71b10a832a2e3092abaa169deb5343f5e35259637d70eaaa",
+      "input_sha256": "ee1a390d694f207b8acaa1a9768f399f46b4b663baf4de27825bb4d32be9536d",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "48r-with-21r.tsv",
         "tokens": 290,
@@ -674,27 +677,27 @@
         "tokens_per_type": 10.0,
         "letters": 287,
         "polyphony": 0.003,
-        "score": -2.62,
-        "claimed_score": -2.595,
+        "score": -2.611,
+        "claimed_score": -2.586,
         "nulls": {
           "random keys": {
             "n": 200,
-            "mean": -5.091,
-            "sd": 0.47,
+            "mean": -5.09,
+            "sd": 0.472,
             "max": -3.96,
             "z": 5.3,
             "p": 0.005
           },
           "shuffled refit": {
             "n": 6,
-            "mean": -2.92,
-            "sd": 0.054,
-            "max": -2.871,
-            "z": 5.6,
+            "mean": -2.934,
+            "sd": 0.059,
+            "max": -2.828,
+            "z": 5.5,
             "p": 0.1429
           }
         },
-        "power": -2.657,
+        "power": -2.693,
         "verdict": "pass"
       }
     },
@@ -705,7 +708,7 @@
       ],
       "input_sha256": "8848fee0df5e593959690dcab5dbc981d5ad493d7aca348eef2f4a24c1053142",
       "validation": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "model": "ar-mamluk",
         "file": "106v.tsv",
         "tokens": 89,

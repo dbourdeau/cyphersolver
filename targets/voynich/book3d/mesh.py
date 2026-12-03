@@ -4,7 +4,7 @@ from scipy.spatial import Delaunay
 from shapely.geometry import Polygon,Point
 from shapely.prepared import prep
 from faces import L
-OUT='../../../docs/ljs51-book/voynich'
+OUT='../../../docs/library/voynich'
 BW,BH=450,650
 def load(i):
     im=cv2.imread(f'{OUT}/pages/{i}.jpg',cv2.IMREAD_GRAYSCALE)

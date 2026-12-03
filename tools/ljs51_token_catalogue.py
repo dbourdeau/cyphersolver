@@ -2,7 +2,7 @@
 
     python tools/ljs51_token_catalogue.py --images output/ljs51 [--signs signs_v3] [--out output/ljs51/token-catalogue]
 
-Reads docs/ljs51-book/decipher.json and signs.json (which sign box carries which label of which chain) and the
+Reads docs/library/decipher.json and signs.json (which sign box carries which label of which chain) and the
 64-px crops of <signs>/<image>/. Writes:
   targets/ljs51corpus/sign_catalogue.json  every (chain, label): letter(s), count, and each instance (image, line, k
                                            counted from the right, letter, how placed, similarity to its label);
@@ -22,7 +22,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-BOOK = ROOT / "docs" / "ljs51-book"
+BOOK = ROOT / "docs" / "library"
 CORPUS = ROOT / "targets" / "ljs51corpus"
 
 

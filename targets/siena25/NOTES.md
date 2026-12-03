@@ -52,6 +52,16 @@ not PHI. So 'senza altra presa fare' stands ('without making any further halt').
 `mk_validation.py` (split from siena1421's combined script on 14 Oct 2026) writes `validation.tsv` for no. 25 alone;
 `docs/_validate.py siena25 --write`: pass (see profile.json outcome.validation).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py siena25` apply `keys/no25_key.txt` to `transcripts/no25.txt` (rev. 2) line by
+line, one sign one letter, with the cipher's own word division by points, and compare it with the PER LINE section of
+`transcripts/no25_reading.txt`. TH has no key value (an open code); PHI's second value b (the reading's key line) is
+declared as polyphony but never used, since the reading writes u (*sauato*). 62 of 64 cipher words are the key's output
+(96.9%) and all 495 valued signs agree. The two others are letters the reading already supplies in round brackets,
+*chonpr(e)so* and *magnificie(n)za*, which the adapter reads as marked. No bracket was added. The check is weak: the key
+was recovered from this text and the reading was written from that key.
+
 ## Remaining gaps
 - two unclear words ('s'hadra', 'o chon grediamo', 18 signs) and the code sign TH - blocker: too-short; each occurs once, no context or sibling fixes them
 

@@ -4,7 +4,7 @@ from pathlib import Path
 
 D = Path(__file__).resolve().parents[2] / 'docs'
 cat = json.loads((D / 'ljs51-signs/catalogue.json').read_text(encoding='utf-8'))
-signs = json.loads((D / 'ljs51-book/signs.json').read_text(encoding='utf-8'))
+signs = json.loads((D / 'library/signs.json').read_text(encoding='utf-8'))
 
 TR = {'alif': 'ا', 'ba': 'ب', "ba'": 'ب', 'ta': 'ت', "ta'": 'ت', 'tha': 'ث', "tha'": 'ث', 'jim': 'ج', 'ha': 'ه', "ha'": 'ه',
       'kha': 'خ', "kha'": 'خ', 'dal': 'د', 'dhal': 'ذ', 'ra': 'ر', "ra'": 'ر', 'za': 'ز', 'zay': 'ز', 'sin': 'س', 'shin': 'ش',
@@ -48,7 +48,7 @@ _cache = {}
 def sprite(img):
     from PIL import Image
     if img not in _cache:
-        _cache[img] = Image.open(D / 'ljs51-book/glyphs' / f'{img}.jpg').convert('RGB')
+        _cache[img] = Image.open(D / 'library/glyphs' / f'{img}.jpg').convert('RGB')
     return _cache[img]
 
 

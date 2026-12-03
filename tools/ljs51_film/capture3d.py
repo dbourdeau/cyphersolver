@@ -2,7 +2,7 @@
 
     python tools/ljs51_film/capture3d.py [shot ...]
 
-Each shot loads the live viewer (cyphersolver.com/ljs51-book/), freezes its clock, then for every output frame
+Each shot loads the live viewer (cyphersolver.com/library/), freezes its clock, then for every output frame
 advances the clock by 1/30 s, applies that frame's camera input (pointer drags and wheel steps that OrbitControls
 reads) and takes a screenshot. Frames go to output/ljs51_film/shot_<name>/NNNN.jpg.
 """
@@ -15,7 +15,7 @@ from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'output/ljs51_film'
-URL = 'https://cyphersolver.com/ljs51-book/'
+URL = 'https://cyphersolver.com/library/'
 FPS = 30
 
 CLOCK = """

@@ -57,8 +57,10 @@ cover of other business. Context (not checked against a reference history): Bran
 the affair was settled in 1700.
 
 ## Transcription doubts
-- 112 (L2, group 6) - read: 112 (ne); checked: image, decode, transcription; pass A 112, pass B 12; two strokes of 1
-  then a Z-shaped 2, as in 117 on L3; 12 is not in the table; the pair 10 112 stays unread either way.
+- 112 (L2, group 6) - read: 112 (ne); checked: image, decode, transcription, original key; pass A 112, pass B 12; two strokes of 1
+  then a Z-shaped 2, as in 117 on L3. Group 10 before it is a null in the original key, so the unresolved place is the
+  single group 112: "ne" makes no word after "Confidence"; read as 12 it would be a null (original key: nulls 1-13), and
+  the hole would close, but the arbitration of the two blind passes kept 112.
 - 82 (L2, group 13) - read: 82 (fe); checked: image, decode, transcription; first figure overwritten (8 over 3 or the
   reverse); 32 = r gives "hor", 82 gives "Hofe"; both passes noted the doubt.
 - 44 (L3, group 12) - read: 44 (e); checked: image, decode, transcription; first 4 retouched or blotted; 14 = a would
@@ -68,13 +70,13 @@ the affair was settled in 1700.
 - 33 (L4, group 11) - read: 33 (s); checked: image, decode, transcription; pass A noted 23 as possible; "i-s-t".
 
 ## Remaining gaps
-- Image 077: the pair 10 112 (e ne, or e + 12 not in the table) after "Confidence" does not make a word - blocker: too-short; 48 groups, no gloss, no second copy in the volume.
+- Image 077: the group 112 (ne; 10 before it is a null) after "Confidence" does not make a word - blocker: too-short; 48 groups, no gloss, no second copy in the volume.
 - The pre-registered key test failed and the passage cannot be tested again - blocker: too-short; a fresh test needs a longer portion in the same code, such as Wachschlager 1700 (R0003744, images 083-085, about 600 groups, partly glossed), pre-registered before it is read further.
 
 ## Escalation
 - [x] siblings: images 070-085 of R0003743 opened at full resolution and all 448 images at 640 px; Wachschlager 1700 (R0003744) identified as the same code.
 - [x] clear-pages: no decipherment of this passage on the neighbouring images (letters of 20 Feb, 6 and 21 Mar 1699 are in clear); R0003744's glosses belong to other letters.
-- [x] known-keys: Dörffler's TABLE-C06 applied unchanged.
+- [x] known-keys: Dörffler's TABLE-C06 applied unchanged. Compared on 3 Dec 2026 with Mike German's transcription of the original key ("Clavis Positiva et Resolutiva mit Resident Dörfler", Riksarkivet, Chifferklaver vol. 3, III:20; `research/dudout_dorffler1773/original_key/key_original.json`): the same value for all 45 groups of the passage that it values (36 distinct); 3 (twice) and 10 are nulls ("Mutae ... a No. 1 usque ad 13"), where TABLE-C06 gave 10 = e and had no value for 3. The unresolved place is the single group 112.
 - [x] print: no edition of Wachschlager's dispatches known to us; DECODE basic search (0 records), Rosson's cipher-readings and a web search found nothing. WAINUT not checked.
 - [n/a] key-rebuild: the table is deliberately left unchanged; it was built on Dörffler's glossed letters and is not refitted to a 48-group passage.
 - [n/a] retry: the held-out portion is spent; a new version of the table needs a fresh, longer portion (Wachschlager 1700).

@@ -23,7 +23,7 @@ DOCS = HERE.parents[2] / 'docs'
 def main():
     data = json.loads((DOCS / 'ljs51-signs/shapes.json').read_text(encoding='utf-8'))
     occ = json.loads((OUT / 'occ.json').read_text(encoding='utf-8'))
-    signs = json.loads((DOCS / 'ljs51-book/signs.json').read_text(encoding='utf-8'))
+    signs = json.loads((DOCS / 'library/signs.json').read_text(encoding='utf-8'))
     F = np.load(OUT / 'feat_cnn.npy')
     start = {}
     for img, lines in signs.items():

@@ -1294,7 +1294,7 @@
     },
     {
      "label": "write-up",
-     "href": "https://dbourdeau.github.io/cyphersolver/r8361.html"
+     "href": "https://cyphersolver.com/r8361.html"
     }
    ],
    "seen": "viewed",
@@ -1360,7 +1360,7 @@
     },
     {
      "label": "write-up",
-     "href": "https://dbourdeau.github.io/cyphersolver/r8358.html"
+     "href": "https://cyphersolver.com/r8358.html"
     }
    ],
    "seen": "viewed",
@@ -3442,7 +3442,7 @@
     },
     {
      "label": "write-up",
-     "href": "https://dbourdeau.github.io/cyphersolver/waldeck1744.html"
+     "href": "https://cyphersolver.com/waldeck1744.html"
     }
    ],
    "outcome": "attempted, open",
@@ -10454,13 +10454,13 @@
    "shelfmark": "HHStA Wien, RK Maximiliana 42-1-9-3 (H. Moronus, fol. 452; AIS ID 4697527), the one unglossed item of file 42-1-9",
    "folio_note": "fol. 445-461; digitised",
    "cls": "B",
-   "status": "AIS file 'Chiffrierte Schreiben' with items marked 'Chiffriertes Schreiben'; no decipherment noted. Same correspondents as the glossed 1510-1511 reports. || Brackx, issue #175 (28 Oct 2026): Items on the HHStA AIS: 42-1-9-1 (Veit von Fürst 1511) cipher glossed, read at the time; 42-1-9-2 clear Italian, not a cipher; 42-1-9-3 'H. Moronus', one page of signs with Latin cover words, different system, not attempted; 42-1-9-4 (de Burgo, Milan 18 Jan 1514) and 42-1-9-5 are in de Burgo's cipher (targets/maximiliana1510/key_deburgo.md), unglossed, read in part with new sign values (Brackx's table, not yet checked here).",
+   "status": "AIS file 'Chiffrierte Schreiben' with items marked 'Chiffriertes Schreiben'; no decipherment noted. Same correspondents as the glossed 1510-1511 reports. || Brackx, issue #175 (28 Oct 2026): Items on the HHStA AIS: 42-1-9-1 (Veit von Fürst 1511) cipher glossed, read at the time; 42-1-9-2 clear Italian, not a cipher; 42-1-9-3 'H. Moronus', one page of signs with Latin cover words, different system, not attempted; 42-1-9-4 (de Burgo, Milan 18 Jan 1514) and 42-1-9-5 are in de Burgo's cipher (targets/maximiliana1510/key_deburgo.md), unglossed, read in part with new sign values (Brackx's table, not yet checked here). || [contributor's report, not checked here] Malcolm McBratney with Claude (PR #1178; AIS images seen by his agent 24 Nov 2026): the slip 42-1-9-2 (fol. 451, AIS ID 4697526, 'Notiz betreffend die Überlassung von oberitalienischen Städten an Maximilian', Italian) is photographed lying on fol. 452 in the same hand and is the clear text of this cipher: cipher lines 1-11 follow it word for word where both survive, with Latin cover words for places (silua = Modena, formosus = Regio, fallax = Parma, juxta = Piasenza, aget = Ces. M.ta); one cipher page of 15 lines (image 2 is the verso with the docket '22 Martij'); plaintext Italian, cover words Latin; 'H. Moronus' a later pencil note, not a signature. Their key from lines 1-11 applied to lines 12-15 scored 58.6% strict (separate judge), under their 65% line. Transcription of fol. 451: research/vetting_2026-12-02_mcbratney_loose_ends/moronus496_fol451_clear_tx.txt. Decision by Daniel Bourdeau, 3 Dec 2026: close the entry as plaintext extant if the AIS images confirm the slip is the clear of fol. 452. Not yet done: on 3 Dec 2026 the maintainer's agent could not open the AIS (archivinformationssystem.at refused by the session's network, no Chrome session), so title, language and folio note are unchanged and the verdict stays open until the images are looked at.",
    "why": "Separately filed ciphers from Maximilian's Italian wars; the Morone item may belong to Milanese diplomacy.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from the archive description during the Oct 2026 Austrian State Archives (HHStA/FHKA) sweep (research/central_archives/); not viewed",
-   "verify": "Check items 4-5 against key_deburgo.md and the sign table in the issue.",
+   "verify": "Open AIS 42-1-9-2 (ID 4697526) and 42-1-9-3 (ID 4697527): if fol. 451 is the clear text of fol. 452, close the entry (plaintext extant) and correct title, language and folio_note. Check items 4-5 against key_deburgo.md and the sign table in the issue.",
    "links": [
     {
      "label": "AIS 42-1-9",
@@ -12722,13 +12722,14 @@
    "shelfmark": "Archives nationales, AE/B/I/414",
    "folio_note": "2 letters",
    "cls": "B",
-   "status": "AN inventory: '[Lettre chiffrée] - Lettre non déchiffrée'; '[Lettre partiellement chiffrée, non transcrite]'. The repo read Villeneuve's 1737 letters to Jean Otter (villeneuve1737, BnF Français 22225) — same year and writer. Lasry read Villeneuve's 1737 letters to Otter (targets/villeneuve1737); try that key first.",
+   "status": "Attempted 20 Nov - 2 Dec 2026 (targets/villeneuve1737maurepas/, contributed by Brice Dudout, PR #913; write-up villeneuve1737maurepas.html): decoded, not read. Key K2 rebuilt from the period interlinear decipherments of Villeneuve's letters of 9 and 29 Jul 1737 in the same volume; the pre-registered held-out test of its forerunner K1 failed (0.661 against a bar of 0.85), and outside the opening clauses the decode does not build sentences (186 target groups use codes absent from K2). George Lasry's Villeneuve -> Otter key of 1737 (his reading, targets/villeneuve1737) was tried on 2 Dec 2026 and ruled out: 2 of 69 shared codes agree, chance level. Open: a fresh held-out portion from other glossed 1737 letters of AE/B/I/414 (not ordered). AN inventory: '[Lettre chiffrée] - Lettre non déchiffrée'; '[Lettre partiellement chiffrée, non transcrite]'.",
+   "outcome": "attempted, open",
    "why": "Villeneuve's Ottoman diplomacy in the run-up to the 1737-39 war and the Treaty of Belgrade.",
    "importance": 4,
    "solvability": 2,
    "difficulty": 2,
    "score_note": "Scored from the archive description during the Oct 2026 FranceArchives / Archives nationales sweep (research/central_archives/); not viewed",
-   "verify": "Consult AE/B/I/414; test the villeneuve1737 key.",
+   "verify": "Order more glossed 1737 letters of AE/B/I/414 for a fresh held-out test.",
    "links": [
     {
      "label": "FranceArchives 18 Feb 1737",
@@ -12762,7 +12763,7 @@
      "edition": "Kuneralp's edition of Villeneuve's reports (Isis Press, 1728-41) exists but is from other fonds; whether it prints these two letters unchecked",
      "literature": "3 web searches (Villeneuve Maurepas 1737; AE/B/I/414; Kuneralp rapports) found no decipherment of these letters"
     },
-    "key_check": "Lasry's Villeneuve-Otter key (323 codes, targets/villeneuve1737) is the key to try first, but it is for another recipient and was not tested because the leaf is not accessible.",
+    "key_check": "Lasry's Villeneuve-Otter key (323 codes, targets/villeneuve1737) is the key to try first, but it is for another recipient and was not tested because the leaf is not accessible. Update 2 Dec 2026 (PR #913, targets/villeneuve1737maurepas/otter_test/): page 1 of Lasry's Otter key compared with key K2 rebuilt from the volume's glossed letters: 2 of 69 shared codes agree, chance level; ruled out.",
     "duplicates": "known.py run on the shelfmark and correspondents (2 Nov 2026): only this entry's own rows in catalogue.json/CATALOGUE.md/candidates.json; no other catalogue id or target folder covers it. villeneuve1737 covers Francais 22225 only.",
     "verdict": "open"
    },
@@ -17422,7 +17423,7 @@
    "shelfmark": "NARA RG 59, Decimal File 763.72/11631, 11654, 11668 and enclosures of Stockholm despatches 1421 (4 Oct 1918), 1426 (8 Oct 1918), 1475 (6 Nov 1918); microfilm M367 rolls 108, 114, 122, 141",
    "folio_note": "Telegraph-form copies with full German headers (w-numbers, word counts, dates): M367 roll 114 frames 0415-0418 (desp. 1421: nos. 1-3), roll 141 frames 1255-1265 (desp. 1426: ten telegrams, incl. 017 733 405, 017 435 437 693, 017 149 405, 017 963 405, 017 556 405, 010 018 406), roll 122 frames 0154-0155 (desp. 1475: 017 119 943). The same texts re-cabled by Chargé Schoenfeld from Christiania as legation telegrams 1214, 1233-1237 (5-11 Oct 1918): roll 108 frames 0450, 0511-0515, 0578, 0690-0754. About 12 telegrams, each 30-120 groups of 3-5 digits (values up to ~33000, many repeats such as 4435 9405 2837 10953 23456 21890).",
    "cls": "B",
-   "status": "2 Nov 2026 (targets/stockholm1918/): transcribed, 938 groups in four numeric systems, not deciphered. 13040, 5950, 26040, the 18470 family, slider no. 1 and Bernstorff's 1917 code ruled out. Heads decoded with the Dreinummerheft (Mendelsohn 1937): Nr. 923-925 of about 2 July, Nr. 1010-1015 of 26-27 July. Needs a code book, an MI-8 or Room 40 decode, or the Berlin drafts by those numbers.",
+   "status": "2 Nov 2026 (targets/stockholm1918/): transcribed, 938 groups in four numeric systems, not deciphered. 13040, 5950, 26040, the 18470 family, slider no. 1 and Bernstorff's 1917 code ruled out. Heads decoded with the Dreinummerheft (Mendelsohn 1937): Nr. 923-925 of about 2 July, Nr. 1010-1015 of 26-27 July. Needs a code book, an MI-8 or Room 40 decode, or the Berlin drafts by those numbers. 2 Dec 2026: System A identified as code 97/9700 with additive (indicator 1219; van Kampen & Lasry 2026), matched by Willy Nilsson (issue #1161); same telegrams as imported entries 2961-2963 (not counted twice). Archive lead: the 1945 SSA report cites IR 4763 (reconstruction of 9700, instructions for 1219), IR 4764 (encoding table), IR 4765 (worksheets); NARA record of the report naId 2809899, container 1029; current shelfmarks not located.",
    "why": "German Foreign Office instructions to its Stockholm legation in the last months of the war (July 1918), obtained by US diplomats; content unknown.",
    "importance": 4,
    "solvability": 3,
@@ -17445,17 +17446,29 @@
     {
      "label": "M367 roll 108 (763.72/11561-11720), naId 27128808",
      "href": "https://catalog.archives.gov/id/27128808"
+    },
+    {
+     "label": "Catalogue 2961 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/2961.html"
+    },
+    {
+     "label": "Catalogue 2962 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/2962.html"
+    },
+    {
+     "label": "Catalogue 2963 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/2963.html"
     }
    ],
    "seen": "catalogue",
    "source": "NARA catalogue bulk-scan triage (RG 59 1906-1950)",
-   "prior_art": "open as far as checked (2 Nov 2026: Mendelsohn 1937 read for this traffic, not mentioned; Zeman 1958; web); FRUS 1918 not checked page by page; an MI-8 decode may exist in RG 165 or RG 457",
+   "prior_art": "open as far as checked (2 Nov 2026: Mendelsohn 1937 read for this traffic, not mentioned; Zeman 1958; web); FRUS 1918 not checked page by page; an MI-8 decode may exist in RG 165 or RG 457; 2 Dec 2026: van Kampen & Lasry (2026) identify the system of indicator 1219 as code 97/9700 with additive and Lasry's WWI Cipher Repository lists w735, w763, w765 (catalogue 2961-2963) as undeciphered (Willy Nilsson, issue #1161)",
    "ark": "",
    "scored": "sweep",
    "access": "online",
    "access_note": "NARA catalogue file digitised (naId 27158076: 1324 images; naId 27133946: 796 images; naId 27140577: 839 images; naId 27128808: 798 images) (checked 28 Oct 2026)",
    "outcome": "attempted, open",
-   "known": "2 Nov 2026 (targets/stockholm1918, stockholm1918.html, not read): the telegrams transcribed, 938 groups in four numeric systems, none deciphered (0 groups read). Ruled out: 13040, 5950, 26040, the 18470 family, 12444, 1777, 2310, slider no. 1 and Bernstorff's 1917 code. Heads decoded with the Dreinummerheft (Mendelsohn 1937): Nr. 923-925 of about 2 July and Nr. 1010-1015 of 26-27 July 1918. The Ludendorff and legation telegrams of the same batches were split off as targets/ludendorff1918.",
+   "known": "2 Nov 2026 (targets/stockholm1918, stockholm1918.html, not read): the telegrams transcribed, 938 groups in four numeric systems, none deciphered (0 groups read). Ruled out: 13040, 5950, 26040, the 18470 family, 12444, 1777, 2310, slider no. 1 and Bernstorff's 1917 code. Heads decoded with the Dreinummerheft (Mendelsohn 1937): Nr. 923-925 of about 2 July and Nr. 1010-1015 of 26-27 July 1918. The Ludendorff and legation telegrams of the same batches were split off as targets/ludendorff1918. 2 Dec 2026 (Willy Nilsson, issue #1161): System A (w765, w763, w735, w2635; indicator 1219) is the German diplomatic code 97/9700 with an additive, identified in print by Florentijn van Kampen and George Lasry (van Kampen & Lasry (2026), Cryptologia, doi 10.1080/01611194.2026.2638191, sect. 6.4.8, fig. 66, n. 146; George Lasry's WWI Cipher Repository records nara-rg59-m367-r141-1256-97, -1262-97 and -1265-97); Lasry's three records are w735, w763 and w765, imported here as 2961-2963 and now counted under 654 only. No plaintext and no additive key: still open.",
    "open": "All four systems, 938 groups: blocked, no key material (no code book or skeleton reached; too few repeats for a ciphertext-only attack). w752, the last 47 of 120 groups: missing from both American copies. Any MI-8 or Room 40 decode (RG 165 MID 10xxx, RG 457, TNA HW 7): needs physical access. The Berlin drafts by number in the Politisches Archiv: not asked for. FRUS 1918 not checked page by page.",
    "as_of": "2026-11-27",
    "frame_check": {
@@ -17595,6 +17608,22 @@
     {
      "label": "M367 roll 108, naId 27128808",
      "href": "https://catalog.archives.gov/id/27128808"
+    },
+    {
+     "label": "Catalogue 3410 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3410.html"
+    },
+    {
+     "label": "Catalogue 3411 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3411.html"
+    },
+    {
+     "label": "Catalogue 3412 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3412.html"
+    },
+    {
+     "label": "Catalogue 3413 (WWI import, same telegram)",
+     "href": "https://cyphersolver.com/solve/3413.html"
     }
    ],
    "seen": "catalogue",
@@ -17605,7 +17634,7 @@
    "access": "online",
    "access_note": "NARA catalogue file digitised (naId 27158076: 1324 images; naId 27140577: 839 images; naId 27128808: 798 images) (checked 28 Oct 2026)",
    "outcome": "attempted, open",
-   "known": "targets/ludendorff1918/ (2 Nov 2026; page ludendorff1918.html), class not read, method not solved: six telegrams, 328 five-figure groups transcribed; figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/), also not deciphered.",
+   "known": "targets/ludendorff1918/ (2 Nov 2026; page ludendorff1918.html), class not read, method not solved: six telegrams, 328 five-figure groups transcribed; figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/), also not deciphered. 2 Dec 2026: four of its telegrams (w769, w716, w592, w791; roll 141 ff. 1257, 1258, 1260, 1264) are also imported from Lasry's WWI Cipher Repository as catalogue 3410-3413 ('unidentified'); those are now counted under 656 only.",
    "open": "All six telegrams, 328 groups: blocker no key material (needs the key or a clear copy). Any MI-8 or Room 40 decode: blocker needs physical access.",
    "as_of": "2026-11-27",
    "frame_check": {
@@ -20047,7 +20076,7 @@
    "shelfmark": "NARA RG 242, T405 (German Air Force Records of the Luftgaukommandos, Flak ...), roll 9 (NAID 332033680)",
    "folio_note": "c. 70 Funkspruch forms in five-letter groups, frames 863-867 (one message in 5 parts, 'Un 1.Tl-179' ... '5.Tl-204'), 889-901, 917-936, 947-948, 964-1003, 1010-1011, 1025-1056, 1069-1105, 1113 (plus 565, 9); most messages are multi-part ('1.Tl', '2.Tl' ...) of 160-250 letters. Frame 349: an exercise Fernschreiben of 25.2.1939 (221 letters) to Luftverteidigungskommando Berlin; frame 350: its key card 'Annahme: Luftgauschlüssel für den 25.2.1939', two transposition keys a (21) and b (19), Kenngruppen qli vzn fks puc.",
    "cls": "B",
-   "status": "Viewed 2 Nov 2026: frame 863 ciphertext is clean handwriting in five-letter groups; frame 862 holds a clear typed Fernschreiben of 4 June 1940 that is a possible crib for the double transposition of the 1940 Funksprueche. 9 Nov 2026: the key of 17 May 1940 (24 and 28 columns) and two messages of that day (frames 0993 and 1025-1027) were read by Harumi-Matsuba (issue #364, targets/flak1940/); the other days of the reel, each with its own key, stay open. 14 Nov 2026: with the key of 4 June (Harumi-Matsuba; Brice Dudout, PR #435) and the keys of nineteen more days found by Jacob Houtrouw (issue #602: 9 April first message, 2, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 23, 24, 26, 29 May, 1 June), twenty-one days are done in targets/flak1940/. Still open: 3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906), each tried by Jacob Houtrouw without a key, and any other day of the reel not listed here.",
+   "status": "Viewed 2 Nov 2026: frame 863 ciphertext is clean handwriting in five-letter groups; frame 862 holds a clear typed Fernschreiben of 4 June 1940 that is a possible crib for the double transposition of the 1940 Funksprueche. 9 Nov 2026: the key of 17 May 1940 (24 and 28 columns) and two messages of that day (frames 0993 and 1025-1027) were read by Harumi-Matsuba (issue #364, targets/flak1940/); the other days of the reel, each with its own key, stay open. 14 Nov 2026: with the key of 4 June (Harumi-Matsuba; Brice Dudout, PR #435) and the keys of nineteen more days found by Jacob Houtrouw (issue #602: 9 April first message, 2, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 23, 24, 26, 29 May, 1 June), twenty-one days are done in targets/flak1940/. 2 Dec 2026: the keys of 28 May (frame 0905; 26 and 23 columns) and of the second message of 9 April (frame 1121; 21 and 18 columns, not the day's published key), both missed by Jacob Houtrouw, were sent by Seiji Sakurai (GitHub las7; issues #1152, #1153) and checked against the transcriptions in targets/flak1940/las7/. Still open: 3 May (frames 1100-1105), tried by Jacob Houtrouw and Harumi-Matsuba without a key, and any other day of the reel not listed here.",
    "why": "A large, dated file of German hand-cipher (Doppelwürfel) radio traffic from 1940, with the system and one key proven from the same reel: a ready test bed for double-transposition hill-climbing and possibly cribbed by the clear Fernschreiben filed beside it.",
    "importance": 2,
    "solvability": 3,
@@ -20097,9 +20126,9 @@
    },
    "repository": "nara",
    "outcome": "attempted, open",
-   "known": "targets/flak1940 (written up, docs/flak1940.html; class read, 15,074 of 15,174 letters, 99.3%): the keys and messages of twenty-one days, 17 May 1940 (Harumi-Matsuba, issue #364), 4 June (Harumi-Matsuba; Brice Dudout, PR #435) and nineteen days by Jacob Houtrouw (issue #602: 9 April first message, 2, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 23, 24, 26, 29 May, 1 June). Each day has its own key; the rule linking the key to the indicator group is not known.",
-   "open": "3 May (frames 1100-1105), the second message of 9 April (frames 1120-1121) and 28 May (frames 905-906): two sealed attempts each with the clear copies as cribs found no key (no key material so far). Any other day of the reel not among the twenty-one.",
-   "as_of": "2026-11-27"
+   "known": "targets/flak1940 (written up, docs/flak1940.html; class read, 15,445 of 15,547 letters, 99.3%): the keys and messages of twenty-two days and of a second message of 9 April, 17 May 1940 (Harumi-Matsuba, issue #364), 4 June (Harumi-Matsuba; Brice Dudout, PR #435) and nineteen days by Jacob Houtrouw (issue #602: 9 April first message, 2, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 23, 24, 26, 29 May, 1 June) and 28 May and the second message of 9 April by Seiji Sakurai (GitHub las7; issues #1152, #1153). Each day has its own key; the rule linking the key to the indicator group is not known.",
+   "open": "3 May (frames 1100-1105): two sealed attempts by Jacob Houtrouw with the clear copy as crib, and one by Harumi-Matsuba, found no key (no key material so far). Any other day of the reel not among the twenty-two.",
+   "as_of": "2026-12-02"
   },
   {
    "id": 705,
@@ -22315,41 +22344,6 @@
     "duplicates": "known.py run for the shelfmark, correspondents and names (output in scratch_L24/known.txt): only the entry's own catalogue.json/CATALOGUE.md rows, no other record, DECODE id or ledger hit.",
     "verdict": "open"
    },
-   "repository": "clements"
-  },
-  {
-   "id": 770,
-   "counted": true,
-   "score_note": "Scored from the archive description during the Oct 2026 Clements Library sweep (research/us_clements/); not viewed",
-   "seen": "catalogue",
-   "source": "Clements Library sweep",
-   "year": 1812,
-   "date": "25 Sept 1812",
-   "title": "William Eustis (Secretary of War) → Joel Barlow, letter in code on Henry Wilson's secret arms export from Ostend",
-   "correspondents": "William Eustis → Joel Barlow (US minister to France)",
-   "place": "Washington, War Department",
-   "language": "English",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "William L. Clements Library, War of 1812 collection, 1806-1860 (M-855), Box 2, 1812 Sept 25",
-   "folio_note": "2 pages, LS, described as \"In code\"",
-   "cls": "B",
-   "status": "Finding aid: \"In code [directs Joel Barlow, an American agent abroad, to assist Henry Wilson. Wilson will secretly export arms to the United States from Ostend in Belgium]\". The bracketed summary may come from a docket or a clear passage; no decipherment noted. Barlow left Paris for Vilna in Oct 1812 and died 26 Dec 1812, so the letter may never have been read. Not in the repo; not on DECODE.",
-   "why": "A War Department order for covert arms purchases in Europe in the first months of the War of 1812, probably in the State Department code issued to Barlow.",
-   "importance": 3,
-   "solvability": 1,
-   "difficulty": 2,
-   "verify": "Request the 2-page scan; test the Barlow 1811 code, whose interlinear decipherment is at NARA M34 vol. 16 fr. 0011 (research/nara_triage_a/README.md), and the Monroe/Pinkney State Department codes; check the Eustis letter book (NARA RG 107, M6) for a clear file copy.",
-   "links": [
-    {
-     "label": "Clements finding aid item",
-     "href": "https://findingaids.lib.umich.edu/catalog/umich-wcl-M-855war_al_41482e41cbc610b6b9b1a32260e4d9e8a90a2576"
-    }
-   ],
-   "prior_art": "open (checked 28 Oct 2026: web search Eustis/Barlow/Henry Wilson/Ostend; Founders Online Madison 1812 letters - not found)",
-   "ark": "",
-   "scored": "sweep",
-   "access": "archive",
    "repository": "clements"
   },
   {
@@ -25530,7 +25524,7 @@
    "shelfmark": "Newberry Library, Edward E. Ayer Manuscript Collection, Ayer MS 1297 (Butler 1297; Lietz, Calendar of Philippine docs, 242)",
    "folio_note": "[16] leaves; some sections and one tipped-in folded leaf in 'shorthand or code' (Newberry); may be shorthand rather than cipher; acquired 1904 from Pedro Vindel, Madrid",
    "cls": "C",
-   "status": "Catalogue record note: 'Some sections appear to be in shorthand or code. Tipped in: 1 folded leaf containing note in shorthand or code.' No decipherment noted; may be shorthand rather than cipher. Not on DECODE; known.py: no hit.",
+   "status": "Seen in photographs 2 Dec 2026 (39 photos, not published); parts and the folded slip are shorthand-like, no solving attempted. Catalogue record note: 'Some sections appear to be in shorthand or code. Tipped in: 1 folded leaf containing note in shorthand or code.' No decipherment noted; may be shorthand rather than cipher. Not on DECODE; known.py: no hit.",
    "why": "A private code or shorthand in a mid-19th-century Philippines notebook; low historical weight unless it hides the compiler's identity or sources.",
    "importance": 1,
    "solvability": 2,
@@ -25550,7 +25544,7 @@
    "access": "archive",
    "source": "Newberry Library sweep",
    "score_note": "Scored from the Newberry catalogue record during the Oct 2026 Newberry sweep (research/chi_newberry/); not viewed",
-   "seen": "catalogue",
+   "seen": "image",
    "ark": "",
    "scored": "sweep",
    "vetting": {
@@ -37742,7 +37736,7 @@
    "language": "French",
    "region": "Poland-Lithuania",
    "cls": "A",
-   "seen": "catalogue",
+   "seen": "image",
    "source": "Calames/Biblissima/FranceArchives sweep",
    "score_note": "Scored from the catalogue description during the Oct 2026 Calames/Biblissima/FranceArchives sweep (research/calames_biblissima/); not viewed",
    "prior_art": "open (checked 28 Oct 2026: Calames notice, web search for published decipherment found nothing, repo ledgers/DECODE via known.py) Printed edition: partly in print (Arckenholtz, Mémoires concernant Christine reine de Suède, t. III (Amsterdam 1759), section on the Polish election (pp. ~340-390): extracts and paraphrases of Père Prieur Hacki's despatches and Christina's instruction to him, from 'Negoziati di Polonia'; the dated Hacki letters (31 Oct 1668-19 Apr 1669) are not printed in full).",
@@ -37754,34 +37748,46 @@
     {
      "label": "Calames notice, 20 Feb 1669",
      "href": "https://calames.abes.fr/pub/ms/Calames-2019118911243425"
+    },
+    {
+     "label": "Foli@ H 258 t. 4",
+     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3642"
+    },
+    {
+     "label": "Foli@ H 258 bis vol. 1",
+     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3648"
+    },
+    {
+     "label": "Foli@ H 258 t. 9",
+     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3647"
     }
    ],
    "year": 1669,
-   "date": "31 Oct 1668 - 19 Apr 1669",
-   "title": "Père Hacki (Jesuit agent in Poland) → Queen Christina of Sweden, c. 18 ciphered letters on the Polish election",
+   "date": "31 Oct 1668 - 19 Apr 1669 (unglossed letters: 31 Oct, 14, 16, 21 Nov, 7 Dec 1668; 8, 31 Jan, 13, 20 Feb, 19 Apr 1669)",
+   "title": "Père Hacki (Jesuit agent in Poland) → Queen Christina of Sweden: the ciphered letters on the Polish election that carry no period decipherment (about ten of c. 18)",
    "correspondents": "Père Hacki → Christine de Suède",
    "place": "Warsaw, Thorn, Danzig, Breslau, Kalisz, Petricovie",
    "period": "1651-1700",
    "shelfmark": "Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 228-234, 236, 240, 241, 246, 248, 250-252 and the 'lettres manquantes' (copies in H 258 bis 1 ff. 55-60)",
-   "folio_note": "each a short autograph sheet 'Lettre chiffrée sur les affaires de Pologne' (ff. 312-352); no. 228 (Petricovie, 28 Feb 1669) has the figures glossed above each group by another hand",
-   "status": "Catalogue: 'Lettre chiffrée sur les affaires de Pologne'. Eight neighbouring sheets are 'Mise en clair d'une dépêche chiffrée' (nos. 237-239, 242, 244, 245, 249, 253), i.e. clear versions of Hacki's own cipher letters, plus the glossed no. 228: the key can be rebuilt from them. No decipherment of the ciphered sheets themselves is noted. Not on DECODE (known.py, 28 Oct 2026). Checked 28 Oct 2026: 28 Oct 2026 verify: Calames confirms no. 234 (16 Nov 1668) as 'Lettre chiffrée sur les affaires de Pologne'; no images online, no published decipherment found. Neighbouring clear 'mise en clair' sheets remain the route to a key. Printed-edition check, 28 Oct 2026: Partly in print. Arckenholtz, Mémoires concernant Christine reine de Suède, t. III (Amsterdam 1759), section on the Polish election (pp. ~340-390): extracts and paraphrases of Père Prieur Hacki's despatches and Christina's instruction to him, from 'Negoziati di Polonia'; the dated Hacki letters (31 Oct 1668-19 Apr 1669) are not printed in full Arckenholtz notes that he holds Christina's ciphers (four kinds, from Rome) and that some of her ciphered letters are undeciphered in print. His source is a Roman/Neapolitan collection, not shown to be Montpellier H 258. Extracts give context and some cribs (nuncio, Neubourg, Moscovite) but not the letters.",
+   "folio_note": "Narrowed 2 Dec 2026 to the letters with no decipherment of the time: by the contributor's list, 31 Oct 1668 (t. 4 f. 324v), 14, 16 and 21 Nov, 7 Dec 1668, 8 and 31 Jan, 13 and 20 Feb, 19 Apr 1669 (about 9-10 letters; folios of the others to be given). The letters glossed between the lines at the time (t. 4 ff. 313, 316-317, 323-326, 338-339, 344; H 258 bis 1 ff. 55-57; no. 228, Petricovie, 28 Feb 1669) are out of the entry. Earlier note: each a short autograph sheet 'Lettre chiffrée sur les affaires de Pologne' (ff. 312-352).",
+   "status": "Catalogue: 'Lettre chiffrée sur les affaires de Pologne'. Eight neighbouring sheets are 'Mise en clair d'une dépêche chiffrée' (nos. 237-239, 242, 244, 245, 249, 253), i.e. clear versions of Hacki's own cipher letters, plus the glossed no. 228: the key can be rebuilt from them. No decipherment of the ciphered sheets themselves is noted. Not on DECODE (known.py, 28 Oct 2026). Checked 28 Oct 2026: 28 Oct 2026 verify: Calames confirms no. 234 (16 Nov 1668) as 'Lettre chiffrée sur les affaires de Pologne'; no images online, no published decipherment found. Neighbouring clear 'mise en clair' sheets remain the route to a key. Printed-edition check, 28 Oct 2026: Partly in print. Arckenholtz, Mémoires concernant Christine reine de Suède, t. III (Amsterdam 1759), section on the Polish election (pp. ~340-390): extracts and paraphrases of Père Prieur Hacki's despatches and Christina's instruction to him, from 'Negoziati di Polonia'; the dated Hacki letters (31 Oct 1668-19 Apr 1669) are not printed in full Arckenholtz notes that he holds Christina's ciphers (four kinds, from Rome) and that some of her ciphered letters are undeciphered in print. His source is a Roman/Neapolitan collection, not shown to be Montpellier H 258. Extracts give context and some cribs (nuncio, Neubourg, Moscovite) but not the letters. Update 2 Dec 2026: H 258 is online on Foli@ (t. 4, bis 1 and t. 9). By Brice Dudout's report (issue #1135), many of the cipher letters themselves carry a period interlinear decipherment, not only no. 228; the entry is narrowed to the about ten letters that have none. System by his report: French text with digit runs; 2-digit homophonic codes for letters, syllables and small words, 3-digit codes for names in alphabetical order, often followed by a null (3 or 80-88). A key rebuilt from the glosses (88 codes) failed two held-out tests frozen by RFC 3161 time-stamps (author's notes, not entries in the freeze registry #1023): 0.709 and 0.764 letter accuracy against the 0.85 bar (best of 200 shuffled keys 0.316 and 0.295); nothing is read or claimed. Missing: the name codes. Arckenholtz t. III does not print the Oct 1668 - Apr 1669 despatches. H 258 t. 9 ('Negoziati della Regina per salire al trono di Polonia') holds clear copies of four summer-1668 Hacki letters. Images: BU historique de médecine, Université de Montpellier (Foli@); finds by Brice Dudout (with Claude Opus 5.5 agents), issue #1135, 1 Dec 2026 [contributor's report, not checked here: the Folia host was not reachable from the maintainers' session on 2 Dec 2026]. Decision by Daniel Bourdeau, 2 Dec 2026.",
    "why": "Christina's own campaign for the Polish crown in 1668-69 (Jean Casimir's abdication), told by her agent in cipher.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 2,
-   "verify": "Request Montpellier BIU images of H 258 nos. 228-254 and rebuild key from the mise-en-clair pairs.",
+   "verify": "Open the unglossed letters on Foli@ (t. 4, Folia 3642; bis 1, Folia 3648); rebuild the name codes from the glossed letters and the t. 9 clear copies.",
    "ark": "",
    "scored": "vetted",
-   "access": "archive",
-   "access_note": "not online (backfilled 28 Oct 2026 from the entry: ...Nov 1668) as 'Lettre chiffrée sur les affaires de Pologne'; no images online, no published decipherment found. Neighbouring clear...)",
+   "access": "online",
+   "access_note": "online on Foli@ (Montpellier), IIIF, public domain per the manifests; Calames says reproduction needs authorisation, so images are linked, not committed (issue #1135)",
    "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 06",
+    "date": "2026-12-02",
+    "by": "claude vetting batch 06; updated 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau from issue #1135",
     "seen": {
-     "kind": "not online",
-     "where": "Calames notice https://calames.abes.fr/pub/ms/Calames-201911891124348 (WebFetch 29 Oct 2026: no. 234, Pere Hacki to Christine, 16 Nov 1668, f. 328, 'Lettre chiffree sur les affaires de Pologne'; images not stated).",
-     "extent": "About 18 short sheets, nos. 228-252, ff. 312-352, 31 Oct 1668 - 19 Apr 1669; no. 228 glossed above the groups; eight neighbouring 'mise en clair' sheets.",
-     "cipher": "Archive description: 'Lettre chiffree sur les affaires de Pologne'; no scan seen, so the cipher type is unknown."
+     "kind": "scan",
+     "where": "Foli@ H 258 t. 4 (https://folia.scdi-montpellier.fr/recherche-folia/3642) and bis vol. 1 (https://folia.scdi-montpellier.fr/recherche-folia/3648), viewed by Brice Dudout (issue #1135, 1 Dec 2026); not opened by the maintainers (Folia host refused from this session, 2 Dec 2026).",
+     "extent": "About ten unglossed letters of 31 Oct 1668 - 19 Apr 1669 (list in folio_note), out of c. 18 Hacki cipher letters, nos. 228-252, ff. 312-352.",
+     "cipher": "By the contributor's report: French text with runs of 2-digit homophonic codes and 3-digit name codes with nulls; the letters kept in the entry have no decipherment written on or with them; the others carry a period interlinear decipherment and are left out."
     },
     "prior_art": {
      "decode": "Searched the DECODE dumps in the repo via known.py (Christine de Suede, H 258, Hacki, Montpellier): no record; not on DECODE.",
@@ -37790,69 +37796,10 @@
      "edition": "Arckenholtz, Memoires concernant Christine, t. III (Amsterdam 1759) paraphrases the Polish negotiations but the sheets are not printed in full; no printed decipherment of the Hacki sheets found.",
      "literature": "Web search (French) on Hacki, Christine de Suede, lettres chiffrees, Pologne, H 258 returned only kingkristina.blogspot.com transcriptions of clear letters; no cipher study. H 258 is credited as a digitised Montpellier collection (Collections Universite de Montpellier) on kingkristina.blogspot.com, which transcribes other H 258 letters; the lead says images of these sheets are not online, which I could not confirm either way."
     },
-    "key_check": "Key not held; the neighbouring 'mise en clair' sheets (nos. 237-239, 242, 244, 245, 249, 253) and glossed no. 228 could rebuild it but were not seen.",
+    "key_check": "No key held. A key rebuilt by Brice Dudout from the period glosses on the other Hacki letters (88 codes) failed two frozen held-out tests (0.709 and 0.764 against 0.85; issue #1135, 1 Dec 2026); the five period tables of t. 10 ff. 257-261 (lead 1173) do not fit this cipher by his report.",
     "duplicates": "known.py on 'Christine de Suede', 'H 258' and 'Hacki': hits only the sibling Montpellier leads 1169-1173 and research/calames_biblissima/candidates.json; no catalogue entry or target covers H 258.",
-    "verdict": "open"
-   },
-   "repository": "montpellier"
-  },
-  {
-   "id": 1170,
-   "counted": true,
-   "language": "French",
-   "region": "Poland-Lithuania",
-   "cls": "A",
-   "seen": "catalogue",
-   "source": "Calames/Biblissima/FranceArchives sweep",
-   "score_note": "Scored from the catalogue description during the Oct 2026 Calames/Biblissima/FranceArchives sweep (research/calames_biblissima/); not viewed",
-   "prior_art": "open (checked 28 Oct 2026: Calames notice, web search for published decipherment found nothing, repo ledgers/DECODE via known.py) Printed edition: partly in print (Arckenholtz t. III, same section, reports the nuncio's views by paraphrase; the two nuncio despatches of 21 Nov 1668 and 1 May 1669 are not identified as printed).",
-   "links": [
-    {
-     "label": "Calames notice, 21 Nov 1668",
-     "href": "https://calames.abes.fr/pub/ms/Calames-20191161611227338"
-    },
-    {
-     "label": "Calames notice, 1 May 1669",
-     "href": "https://calames.abes.fr/pub/ms/Calames-201911617112493925"
-    }
-   ],
-   "year": 1669,
-   "date": "21 Nov 1668 and 1 May 1669",
-   "title": "Archbishop of Corinth (nuncio) → Queen Christina of Sweden, two ciphered despatches on Polish affairs",
-   "correspondents": "Archevêque de Corinthe → Christine de Suède",
-   "place": "Warsaw",
-   "period": "1651-1700",
-   "shelfmark": "Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 132 (f. 168) and 148 (f. 184)",
-   "folio_note": "two single sheets 'Dépêche chiffrée sur affaires de Pologne'",
-   "status": "Catalogue: 'Dépêche chiffrée'. The same volume holds the nuncio's 'mise en clair' of other despatches (nos. 23, 54, 57), so a key may be reconstructible. No decipherment of these two noted. Checked 28 Oct 2026: 28 Oct 2026 verify: Calames confirms no. 132 (Warsaw, 21 Nov 1668, f. 168) 'Dépêche chiffrée sur affaires de Pologne'; no images online; no published decipherment found. Printed-edition check, 28 Oct 2026: Partly in print. Arckenholtz t. III, same section, reports the nuncio's views by paraphrase; the two nuncio despatches of 21 Nov 1668 and 1 May 1669 are not identified as printed Weak: paraphrase only. Åkerman and published Vatican correspondence not searched.",
-   "why": "Papal nuncio's reports on the Polish election, in the Christina archive.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 2,
-   "verify": "Request images; test the Hacki key and the nuncio's mise-en-clair of nos. 23/54/57.",
-   "ark": "",
-   "scored": "vetted",
-   "access": "archive",
-   "access_note": "not online (backfilled 28 Oct 2026 from the entry: ...v 1668, f. 168) 'Dépêche chiffrée sur affaires de Pologne'; no images online; no published decipherment found. Request images; te...)",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 06",
-    "seen": {
-     "kind": "not online",
-     "where": "Calames notice https://calames.abes.fr/pub/ms/Calames-20191161611227338 (lead record; the sibling notice 1169 fetched 29 Oct 2026 showed catalogue text only).",
-     "extent": "Two single sheets, nos. 132 (f. 168, 21 Nov 1668) and 148 (f. 184, 1 May 1669).",
-     "cipher": "Archive description: 'Depeche chiffree sur affaires de Pologne'; no scan seen."
-    },
-    "prior_art": {
-     "decode": "Searched the DECODE dumps in the repo via known.py (Christine de Suede, H 258, Hacki, Montpellier): no record; not on DECODE.",
-     "tomokiyo": "Tomokiyo's cryptiana: no page on Queen Christina's Montpellier H 258 ciphers found by known.py or web search.",
-     "lasry": "No Lasry paper or GL.htm entry on Christina's Montpellier papers found by known.py or web search.",
-     "edition": "Arckenholtz t. III reports the nuncio's views by paraphrase only; the two despatches are not identified as printed; Akerman and published Vatican correspondence not searched.",
-     "literature": "Web search (French) on Hacki, Christine de Suede, lettres chiffrees, Pologne, H 258 returned only kingkristina.blogspot.com transcriptions of clear letters; no cipher study. H 258 is credited as a digitised Montpellier collection (Collections Universite de Montpellier) on kingkristina.blogspot.com, which transcribes other H 258 letters; the lead says images of these sheets are not online, which I could not confirm either way."
-    },
-    "key_check": "No key held; the nuncio's 'mise en clair' of nos. 23, 54, 57 in the same volume and the Hacki key could be tried but were not seen.",
-    "duplicates": "known.py on 'Christine de Suede', 'H 258' and 'Hacki': hits only the sibling Montpellier leads 1169-1173 and research/calames_biblissima/candidates.json; no catalogue entry or target covers H 258.",
-    "verdict": "open"
+    "verdict": "open",
+    "key_in_volume": "Period interlinear decipherments of the other Hacki letters in t. 4 and bis 1 (a key can be rebuilt from them; the contributor's rebuild failed its held-out tests, name codes missing)."
    },
    "repository": "montpellier"
   },
@@ -37862,7 +37809,7 @@
    "language": "French",
    "region": "Scandinavia",
    "cls": "C",
-   "seen": "catalogue",
+   "seen": "image",
    "source": "Calames/Biblissima/FranceArchives sweep",
    "score_note": "Scored from the catalogue description during the Oct 2026 Calames/Biblissima/FranceArchives sweep (research/calames_biblissima/); not viewed",
    "prior_art": "open (checked 28 Oct 2026: Calames notice, web search for published decipherment found nothing, repo ledgers/DECODE via known.py) Printed edition: not found in the printed edition checked (Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text).",
@@ -37870,6 +37817,14 @@
     {
      "label": "Calames notice, 1 Oct 1672",
      "href": "https://calames.abes.fr/pub/ms/Calames-201912315123998119"
+    },
+    {
+     "label": "Foli@ H 258 t. 9",
+     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3647"
+    },
+    {
+     "label": "Foli@ H 258 t. 10 (period tables ff. 257-261)",
+     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3634"
     }
    ],
    "year": 1672,
@@ -37880,24 +37835,24 @@
    "period": "1651-1700",
    "shelfmark": "Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 87 (f. 110), 90 (f. 113), 100 (ff. 130-131), 102 (f. 133)",
    "folio_note": "'Lettre en partie chiffrée', originals with red wax seal; 87 and 102 concern Norrköping and the diet",
-   "status": "Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only.",
+   "status": "Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only. Update 2 Dec 2026: online on Foli@ (t. 9 ff. 110, 113, 130v, 133; t. 10 holds the period tables). By Brice Dudout's report (issue #1135, follow-up of 1 Dec 2026), the period table of t. 10 f. 261 with the nomenclator of f. 259 reads the four letters: 29 cipher runs, 467 digits (transcribed by a reader who did not have the table), about 380 characters, 70 units, 63 sure, 5 probable, 2 unresolved ('97% read by sense'); every nomenclator code followed by a null 80-88 or 3; content on Christina's jewels (to the internuncio at Brussels, via Antwerp), 'turbolenze nella Fiandra', Texeira, the French ambassador's visit. His lexical-coverage test failed (0.505 against 0.567); two digit corrections were made after the measurement by a reader who was not blind. Not counted as read here: the read bar decides it, and the reading is expected as a target folder by PR with the unresolved and probable units in Remaining gaps and a reading review by someone other than the contributor's agents. Images: BU historique de médecine, Université de Montpellier (Foli@); finds by Brice Dudout (with Claude Opus 5.5 agents), issue #1135, 1 Dec 2026 [contributor's report, not checked here: the Folia host was not reachable from the maintainers' session on 2 Dec 2026]. Decision by Daniel Bourdeau, 2 Dec 2026.",
    "why": "The ex-queen's own cipher in her Roman years, instructing her Swedish agent.",
    "importance": 3,
    "solvability": 2,
    "difficulty": 3,
-   "verify": "Request images; compare with the Hacki/nuncio key.",
+   "verify": "Check the contributor's PR (target folder): apply t. 10 ff. 261 + 259 to the four letters, list the 2 unresolved and 5 probable units, reading review.",
    "ark": "",
    "scored": "vetted",
-   "access": "archive",
-   "access_note": "not online (backfilled 28 Oct 2026 from the entry: ...rify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Request images; compare with...)",
+   "access": "online",
+   "access_note": "online on Foli@ (Montpellier), IIIF, public domain per the manifests; Calames says reproduction needs authorisation, so images are linked, not committed (issue #1135)",
    "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 06",
+    "date": "2026-12-02",
+    "by": "claude vetting batch 06; updated 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau from issue #1135",
     "seen": {
-     "kind": "not online",
-     "where": "Calames notice https://calames.abes.fr/pub/ms/Calames-201912315123998119 (lead record; catalogue text only).",
-     "extent": "Four letters, nos. 87 (f. 110), 90 (f. 113), 100 (ff. 130-131), 102 (f. 133), 16 Jul - 8 Oct 1672, originals with seals.",
-     "cipher": "Archive description: 'Lettre en partie chiffree'; no scan seen."
+     "kind": "scan",
+     "where": "Foli@ H 258 t. 9 (https://folia.scdi-montpellier.fr/recherche-folia/3647) ff. 110, 113, 130v, 133, viewed by Brice Dudout (issue #1135, 1 Dec 2026); not opened by the maintainers (Folia host refused from this session, 2 Dec 2026).",
+     "extent": "Four partly ciphered letters, 16 Jul - 8 Oct 1672: 29 cipher runs, 467 digits (contributor's count).",
+     "cipher": "By the contributor's report: Italian 2-digit letter and syllable codes with an alphabetical nomenclator, each name code followed by a null; no decipherment of the time is on or with the letters and no clear copy was found."
     },
     "prior_art": {
      "decode": "Searched the DECODE dumps in the repo via known.py (Christine de Suede, H 258, Hacki, Montpellier): no record; not on DECODE.",
@@ -37906,9 +37861,10 @@
      "edition": "Arckenholtz t. III prints Christina's 1672 instruction for del Monte but the four letters were not found in t. III or t. IV by OCR search.",
      "literature": "Web search (French) on Hacki, Christine de Suede, lettres chiffrees, Pologne, H 258 returned only kingkristina.blogspot.com transcriptions of clear letters; no cipher study. H 258 is credited as a digitised Montpellier collection (Collections Universite de Montpellier) on kingkristina.blogspot.com, which transcribes other H 258 letters; the lead says images of these sheets are not online, which I could not confirm either way."
     },
-    "key_check": "No key held; the Hacki/nuncio material of H 258 and the key sheet 1173 are untested because not seen.",
+    "key_check": "Period tables in t. 10 ff. 257-261 (lead 1173): f. 261 + f. 259 fit by the contributor's report; not tested here (images not opened).",
     "duplicates": "known.py on 'Christine de Suede', 'H 258' and 'Hacki': hits only the sibling Montpellier leads 1169-1173 and research/calames_biblissima/candidates.json; no catalogue entry or target covers H 258.",
-    "verdict": "open"
+    "verdict": "open",
+    "key_in_volume": "H 258 t. 10 ff. 261 (small Italian table: a 21/24 ... z 67, syllables al 00 ... to 25, nulls 3 and 80-88) and 259 (alphabetical Italian nomenclator 101-552): by Brice Dudout's report (issue #1135) they read the four letters (70 units, 63 sure); not tested here."
    },
    "repository": "montpellier"
   },
@@ -44529,13 +44485,13 @@
    "year": 1911,
    "date": "20 Jun 1911; 25 Nov 1913",
    "title": "Francisco León de la Barra papers: the coded 1911 letter with person numbers, and the clear telegram of Nov 1913",
-   "correspondents": "unknown → León de la Barra (20 Jun 1911, part in numbers); Norberto Domínguez → Fidel Rodríguez Parra (San Francisco 25 Nov 1913)",
+   "correspondents": "Manuel de Zamacona? → León de la Barra (20 Jun 1911, part in numbers); Norberto Domínguez → Fidel Rodríguez Parra (San Francisco 25 Nov 1913)",
    "place": "New York, San Francisco",
    "language": "Spanish",
    "region": "Americas",
    "period": "1901-1950",
    "shelfmark": "CEHM-Carso, Fondo X-1 (Manuscritos de Francisco León de la Barra), X-1.1.94.1, X-1.4.380.1; key sheet X-1.5.466.1",
-   "folio_note": "X-1.1.94.1 is a clear typed letter of 20 Jun 1911 using numbers 1-12 for persons, with no key sheet in the file; X-1.4.380.1 is clear. Narrowed 12 Nov 2026: X-1.3.207.1 and X-1.3.239.1 are read in part on mundic1912 and X-1.4.310.1 on delabarra1913 (three different keys from one key sheet X-1.5.466.1 that fits none of them).",
+   "folio_note": "X-1.1.94.1 is a clear typed letter of 20 Jun 1911 using numbers 1-12 for persons, with no key sheet in the file; X-1.4.380.1 is clear. Narrowed 12 Nov 2026: X-1.3.207.1 and X-1.3.239.1 are read in part on mundic1912 and X-1.4.310.1 on delabarra1913 (three different keys from one key sheet X-1.5.466.1 that fits none of them). Update 2 Dec 2026 (Brice Dudout, issue #1137; decision by Daniel Bourdeau, 2 Dec 2026): X-1.1.94.1 is signed, it seems, by Manuel de Zamacona (ambassador in Washington); the 'volante sin mi firma' with the number-name table is not in X-1.1.94.1 nor in X-1.1.93 and X-1.1.95-98 (searched by the contributor). Suggestions from context only, not a reading: 2 = the Mexican government, 3 = the United States, 8 = Southern Pacific, 10 = Colorado River levee works, 11 = Magdalena Bay, 12 = Panama Canal; 4-7 open [contributor's report, not checked here: the CEHM image was not viewed]. X-1.3.207.1 and X-1.3.239.1 (mundic1912): their key is the period key sheet X-1.24.2918.1, sheet 3 (PR #1139).",
    "cls": "A",
    "status": "CEHM records \"En clave\" with no translation for these; the three letter-substitution telegrams are read in part (mundic1912, delabarra1913). The 1911 letter is a name-number nomenclator whose key is not found; the 1913 item seen is clear text.",
    "why": "De la Barra's 1911 interim presidency (Baja California magonista invasion, US troop transit) and his 1913 Huerta-government mission to Wilson and Bryan and to Japan.",
@@ -48227,26 +48183,26 @@
    "title": "Charles Williamson papers: document written in code (content unknown), ca. 1805",
    "correspondents": "unknown (Charles Williamson papers; Williamson was the British agent Burr used as go-between with the British government, 1804-06)",
    "place": "unknown",
-   "language": "unknown",
+   "language": "English",
    "region": "Americas",
    "period": "1801-1900",
    "shelfmark": "Newberry Library, Charles Williamson papers, VAULT Ayer MS 1006, Series 2: Documents, Box 10, Folder 794",
-   "folio_note": "one folder; extent of code text unknown",
+   "folio_note": "one leaf, coded on one side; photographed 2 Dec 2026",
    "cls": "C",
-   "status": "Finding aid calls it 'Document written in code (content unknown), ca. 1805'; no decipherment noted. Not digitised (no digital object on the record). Not in DECODE or the repo (known.py: 'Ayer MS 1006', 'Charles Williamson': no hits).",
+   "status": "Seen in photographs 2 Dec 2026 and transcribed (targets/williamson1805): 86 page^entry groups, letters and a few clear words. Attempted, unread: the dictionary is not identified; about 1,600 archive.org scans and the HathiTrust and Google Books lists tested or screened. Finding aid calls it 'Document written in code (content unknown), ca. 1805'; no decipherment noted. Not digitised (no digital object on the record). Not in DECODE or the repo (known.py: 'Ayer MS 1006', 'Charles Williamson': no hits).",
    "why": "Williamson carried Burr's 1804-05 overtures to Pitt's government through Merry and Melville; a coded paper from that year could bear on the British side of the Burr conspiracy.",
    "importance": 4,
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Scored from the archive description during the Oct 2026 Chicago finding-aid pass in Chrome (research/chi_chrome_pass/); not viewed",
-   "verify": "Order a scan of Box 10 f. 794 from Newberry Special Collections; compare with the Burr-Wilkinson cypher (Newberry Graff 4668 key) and Burr's 1804-05 dictionary codes before treating it as new.",
+   "verify": "Find the dictionary: an alphabetical book, about 600 pages if W is near 591, with up to 55 entries a page. Compare with Burr's cipher keys, not yet seen: microfilm Papers of Aaron Burr, 1756-1836 (guide: 1801, 4:876; 1806, 6:160; 1808-11, 6:498) and New Jersey Historical Society MG 34, Box 1, Folder 7 (1806). See the Cox notes at the Newberry (Box 11, Folder 837). Books already tested: targets/williamson1805/NOTES.md. A link to Burr's keys is a guess.",
    "links": [
     {
      "label": "Newberry finding aid item",
      "href": "https://archives.newberry.org/repositories/2/archival_objects/133179"
     }
    ],
-   "seen": "catalogue",
+   "seen": "image",
    "source": "Newberry ArchivesSpace (Chrome pass) sweep",
    "prior_art": "open (checked 28 Oct 2026: web search Williamson 1805 cipher/code; no published reading found; Burr conspiracy literature mentions Williamson's mission, not a coded paper)",
    "needs_archive_scan": "yes",
@@ -50370,8 +50326,8 @@
    "id": 1616,
    "counted": true,
    "year": 1764,
-   "date": "1764 (104R-105L: 15 May 1764; 90R-93L and 87-89 undated)",
-   "title": "Lovisa Ulrika correspondence, Chiffer n:o 1: Düben's letters with no decipherment of the time found (90R-93L; 104R-105L, 15 May 1764; 87-89)",
+   "date": "1764 (90R-93L and 87-89 undated)",
+   "title": "Lovisa Ulrika correspondence, Chiffer n:o 1: Düben's letters with no decipherment of the time found (90R-93L; 87-89)",
    "correspondents": "C.W. von Düben / N.P. Gyldenstolpe → Queen Lovisa Ulrika (and each other)",
    "place": "Stockholm / St Petersburg?",
    "language": "French",
@@ -50380,7 +50336,7 @@
    "shelfmark": "Riksarkivet, Kungliga arkiv, Drottning Lovisa Ulrika, Utgångna skrivelser, SE/RA/710003/02/008/b/K 259, images 87-89, 90R-93L, 104R-105L",
    "folio_note": "223 images online (IIIF A0073297). Image 107: a full page of 3-digit numeric cipher (groups 17-720, dot-separated) facing a French clear page mentioning the Empress, Saldern; several more all-cipher pages around images 60-125 in a sampled contact sheet; images ~216-220 a folder \"Chiffernycklar\" and three key tables.",
    "cls": "A",
-   "status": "Catalogue: \"Drottning Lovisa Ulrikas hemliga korrespondens. Brev från C.W. von Düben till N.P. Gyldenstolpe och Lovisa Ulrika 1764-1765 ... Chiffernycklar.\" Not on DECODE (no Lovisa Ulrika record), not in the repo. No decipherment seen on the sampled pages; interlinear decipherment not checked page by page. The 24 Oct Riksarkivet sweep listed K 259 as keys only; the 26 Oct sample (image 107) shows a full page of numeric cipher. 27 Oct 2026, Brice Dudout (email): Frederick II's letter of 3 March 1765 in this group is printed in the Politische Correspondenz, vol. 24, no. 15458 (one letter; Düben's code letters unaffected; targets/duben1764/). Narrowed to the unread part and restored 2 Nov 2026. 12 Nov 2026: Brice Dudout reports (issue #437) that both system A letters were deciphered at the time (the gloss of 15 Nov 1765 runs ahead of the cipher by one to three lines; the clear 102R-103R is the decipherment of 6 Mar 1764) and that one fixed key (key_c01, 217 values) reads both. NOT verified: the key, his transcription of 101 d and his scripts are not in the repository; status unchanged. A key-free check on the repository's transcriptions finds 540 = que and 218 = de as the best-matching group/word pairs through the 15 Nov 1765 letter (fixed values), as the issue says. 14 Nov 2026 (PR #566, checked): the key, the transcriptions and the scripts are now in targets/duben1764/dudout/system_a/. The figures reproduce (0.545 against controls max 0.061 for 15 Nov 1765; 0.261 against 0.043 for 6 Mar 1764); a held-out check on 101R, which the key never saw, gives 0.767 of known groups against permuted keys 0.224-0.254, and an independent decode of 101R follows the clear on 102R. Both system A letters were deciphered at the time (clear 102R-103R; a complete interlinear gloss that runs ahead of the cipher). Key partial; strict counts and translations not yet made. 14 Nov 2026 (PR #582, checked): key_c01, unchanged, was tested once more on a letter it never saw, 15 June 1764 (images 108R-109L), against the decipherment of the time on 109R-110L, with the measure and the bar written down beforehand (by the contributor's record): 0.383 against 0.057 for the best of 200 permuted keys, a pass; that letter is read through its decipherment (337 of 342 words sure). The script behind the 101R check is now filed and gives 175 of 228 known groups (0.768). An inventory of Chiffer n:o 1 (images 85-117) is in dudout/system_a/INVENTORY_chiffer1.md. See targets/duben1764/NOTES.md. Narrowed 27 Nov 2026 (PR #1009, Brice Dudout, checked at the merge; PR #759): the two titled letters, 6 Mar 1764 and 15 Nov 1765, are read from existing decipherment (their decipherments of the time) and leave the entry: over cipher words only, 321/321 and 359/360; key_c01 gives 0.452 and 0.464 of the cipher words (sure groups only), 0.548 and 0.586 with 38 values imposed by the same two letters (sysA_1616/close1616/). The rest of the 6 Mar clear (103L.08 on) has no cipher in the volume. Of the other Chiffer n:o 1 letters named in the entry's needs: 15/4 May 1764 (105R-108L) is read through its clear 106R-107L (415 of 418 words sure) after key_c02 passed a pre-registered test there (0.916 vs controls max 0.077); 20/31 Aug 1764 is deciphered by its clear 116-117 (key_c02 failed its pre-registered test there, 0.831 at a 0.85 bar; no strict count yet); 100R is the end of letter 96. What stays open, and this entry now covers: 90R-93L and 104R-105L (system A, no decipherment of the time found), read in part with key_c02, and 87-89 (not system A), unread.",
+   "status": "Catalogue: \"Drottning Lovisa Ulrikas hemliga korrespondens. Brev från C.W. von Düben till N.P. Gyldenstolpe och Lovisa Ulrika 1764-1765 ... Chiffernycklar.\" Not on DECODE (no Lovisa Ulrika record), not in the repo. No decipherment seen on the sampled pages; interlinear decipherment not checked page by page. The 24 Oct Riksarkivet sweep listed K 259 as keys only; the 26 Oct sample (image 107) shows a full page of numeric cipher. 27 Oct 2026, Brice Dudout (email): Frederick II's letter of 3 March 1765 in this group is printed in the Politische Correspondenz, vol. 24, no. 15458 (one letter; Düben's code letters unaffected; targets/duben1764/). Narrowed to the unread part and restored 2 Nov 2026. 12 Nov 2026: Brice Dudout reports (issue #437) that both system A letters were deciphered at the time (the gloss of 15 Nov 1765 runs ahead of the cipher by one to three lines; the clear 102R-103R is the decipherment of 6 Mar 1764) and that one fixed key (key_c01, 217 values) reads both. NOT verified: the key, his transcription of 101 d and his scripts are not in the repository; status unchanged. A key-free check on the repository's transcriptions finds 540 = que and 218 = de as the best-matching group/word pairs through the 15 Nov 1765 letter (fixed values), as the issue says. 14 Nov 2026 (PR #566, checked): the key, the transcriptions and the scripts are now in targets/duben1764/dudout/system_a/. The figures reproduce (0.545 against controls max 0.061 for 15 Nov 1765; 0.261 against 0.043 for 6 Mar 1764); a held-out check on 101R, which the key never saw, gives 0.767 of known groups against permuted keys 0.224-0.254, and an independent decode of 101R follows the clear on 102R. Both system A letters were deciphered at the time (clear 102R-103R; a complete interlinear gloss that runs ahead of the cipher). Key partial; strict counts and translations not yet made. 14 Nov 2026 (PR #582, checked): key_c01, unchanged, was tested once more on a letter it never saw, 15 June 1764 (images 108R-109L), against the decipherment of the time on 109R-110L, with the measure and the bar written down beforehand (by the contributor's record): 0.383 against 0.057 for the best of 200 permuted keys, a pass; that letter is read through its decipherment (337 of 342 words sure). The script behind the 101R check is now filed and gives 175 of 228 known groups (0.768). An inventory of Chiffer n:o 1 (images 85-117) is in dudout/system_a/INVENTORY_chiffer1.md. See targets/duben1764/NOTES.md. Narrowed 27 Nov 2026 (PR #1009, Brice Dudout, checked at the merge; PR #759): the two titled letters, 6 Mar 1764 and 15 Nov 1765, are read from existing decipherment (their decipherments of the time) and leave the entry: over cipher words only, 321/321 and 359/360; key_c01 gives 0.452 and 0.464 of the cipher words (sure groups only), 0.548 and 0.586 with 38 values imposed by the same two letters (sysA_1616/close1616/). The rest of the 6 Mar clear (103L.08 on) has no cipher in the volume [withdrawn 2 Dec 2026: it is 104R-105L, below]. Of the other Chiffer n:o 1 letters named in the entry's needs: 15/4 May 1764 (105R-108L) is read through its clear 106R-107L (415 of 418 words sure) after key_c02 passed a pre-registered test there (0.916 vs controls max 0.077); 20/31 Aug 1764 is deciphered by its clear 116-117 (key_c02 failed its pre-registered test there, 0.831 at a 0.85 bar; no strict count yet); 100R is the end of letter 96. What stays open, and this entry now covers: 90R-93L and 104R-105L (system A, no decipherment of the time found), read in part with key_c02, and 87-89 (not system A), unread. Narrowed again 2 Dec 2026 (issue #1160, Willy Nilsson, with AI agents; decision by Daniel Bourdeau, 2 Dec 2026): 104R-105L is not a second letter of 15 May 1764 but the cipher of the 6 Mar 1764 clear from 103L.08 ('cet ocasion') to 103R.13 ('Ses promesses'), so it is read from existing decipherment and leaves the entry: the key_c02 reading runs word for word with the clear, 304 of 304 words given by key or clear, key_c02 alone 232 sure (0.763); the 'ce 15 de May 1764' heading seen on 104R is the 15/4 May letter on 105R showing through (image check by an AI agent; targets/duben1764/NOTES.md, section of 2 Dec 2026). What stays open: 90R-93L (system A, no decipherment of the time found, read in part with key_c02) and 87-89 (not system A), unread.",
    "why": "The queen's private cipher channel during the 1764-66 Hat/Cap crisis and her dealings with Russia and Prussia; the keys sit in the same volume, so it should read quickly.",
    "importance": 4,
    "solvability": 5,
@@ -50406,7 +50362,7 @@
    "prior_art": "existing: contemporary decipherments of both letters, the interlinear gloss of 15 Nov 1765 (images 124R-126, viewed 2 Nov 2026; complete, running ahead of the cipher) and the clear 102R-103R of 6 Mar 1764 (shown by key_c01, PR #566, 14 Nov 2026); Frederick II letter of 3 Mar 1765 printed in PC 24 no. 15458 (Dudout)",
    "ark": "",
    "scored": "vetted",
-   "as_of": "2026-11-27",
+   "as_of": "2026-12-02",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: seen: image)",
    "vetting": {
@@ -50450,90 +50406,11 @@
     "note": "Scope: the 6 Mar 1764 letter and the 11 unglossed lines of 15 Nov 1765; the glossed lines of 15 Nov 1765 already have a decipherment on the leaf. Narrowed 27 Nov 2026 to 90R-93L, 104R-105L and 87-89: their ciphertext is seen and transcribed from the IIIF images A0073297_00087-00093 and _00104-00105 (targets/duben1764/sysA_1616/letter90/, letter104/; NOTES 17 Nov 2026); no decipherment of the time was found for them in the volume."
    },
    "restored_from": "removed_2026-11-02 #450",
-   "known": "targets/duben1764 (Brice Dudout, in progress, no page): key_c01 and key_c02 rebuilt on system A of Chiffer n:o 1 against the decipherments of the time and checked on held-out letters. Read from existing decipherment and removed from this entry (27 Nov 2026, PR #1009): 6 Mar 1764 and 15 Nov 1765 (321 of 321 and 359 of 360 cipher words). Also read through their clears: 15/4 May 1764 (105R-108L; 415 of 418 words sure) and 20/31 Aug 1764 (clear 116-117); 15 June 1764 (108R-109L) read through its decipherment (337 of 342 words sure). 100R is the end of letter 96.",
-   "open": "90R-93L: 641 sure + 93 probable of about 858 words with key_c02 (sure 0.747), no period clear (the 30 Jan clear on 94-95 is not it). 104R-105L (15 May 1764, a second letter of that date): 239 sure + 46 probable + 10 unresolved of about 295 words (sure 0.810; 0.966 with probable), no period clear; five spans read 27 Nov 2026 (PR #1022) through the period clears of other system A letters, all probable. Both rest on key_c02 values read by sense and on conjectured values for missing groups. 87-89: not system A (key_c01 and key_c02 give no French on 87L; other hand), no clear identified, unread.",
-   "needs": "For 90R-93L and 104R-105L: a decipherment of the time, or the open key_c02 values confirmed in another clear. For 87-89: its key (the tables at 218-220 are range-checked only) or its clear (94-95 may belong to it).",
+   "known": "targets/duben1764 (Brice Dudout, in progress, no page): key_c01 and key_c02 rebuilt on system A of Chiffer n:o 1 against the decipherments of the time and checked on held-out letters. Read from existing decipherment and removed from this entry (27 Nov 2026, PR #1009): 6 Mar 1764 and 15 Nov 1765 (321 of 321 and 359 of 360 cipher words). Also read through their clears: 15/4 May 1764 (105R-108L; 415 of 418 words sure) and 20/31 Aug 1764 (clear 116-117); 15 June 1764 (108R-109L) read through its decipherment (337 of 342 words sure). 100R is the end of letter 96. 6 Mar 1764 part 2 (104R-105L, until 2 Dec 2026 taken for a letter of 15 May 1764) is the cipher of the 6 Mar clear 103L.08-103R.13, read from existing decipherment: 304 of 304 words given by key_c02 or the clear, key_c02 alone 232 sure (issue #1160, Willy Nilsson).",
+   "open": "90R-93L: 641 sure + 93 probable of about 858 words with key_c02 (sure 0.747), no period clear (the 30 Jan clear on 94-95 is not it); rests on key_c02 values read by sense and on conjectured values for missing groups. 87-89: not system A (key_c01 and key_c02 give no French on 87L; other hand), no clear identified, unread.",
+   "needs": "For 90R-93L: a decipherment of the time, or the open key_c02 values confirmed in another clear. For 87-89: its key (the tables at 218-220 are range-checked only) or its clear (94-95 may belong to it).",
    "repository": "riksarkivet",
    "outcome": "attempted, open"
-  },
-  {
-   "id": 1618,
-   "counted": true,
-   "year": 1469,
-   "date": "1460-1469",
-   "title": "Heinsberg lordship letters: two chiffrierte Briefe to Count Johann (Heinsberg, 1469)",
-   "correspondents": "unknown (to Count Johann of Loon-Heinsberg)",
-   "place": "Heinsberg",
-   "language": "German / Middle Dutch",
-   "region": "Germany",
-   "period": "15th century",
-   "shelfmark": "Landesarchiv NRW Abt. Rheinland, AA 0582 (Herrschaft Heinsberg, Akten), B 2 Nr. 798 (partly?) and Nr. 12",
-   "folio_note": "two ciphered letters in a bundle of 1460-1469 correspondence",
-   "cls": "C",
-   "status": "Finding aid: 'Zwei chiffrierte Briefe an Graf Johann. Schuldensachen.' No key noted.",
-   "why": "Two ciphered letters of a small Rhineland lordship in 1469, earlier than almost anything in the repo from the Empire.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored from the archive description during the Nov 2026 Archivportal-D sweep with new terms (research/sweep_2026-11_archivportal_more/); not viewed",
-   "verify": "Order copies; the shelfmark in the aid is ambiguous (Nr. 798 or Nr. 12); check which item holds the pair.",
-   "links": [
-    {
-     "label": "AA 0582 B 2",
-     "href": "https://www.archivportal-d.de/item/UJLW7MMPUZ24XGKIJM24QCU76GDW6KIF"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Archivportal-D sweep (more terms)",
-   "prior_art": "open as far as checked (2 Nov 2026: known.py on shelfmark and correspondents; Tomokiyo, Lasry, DECODE and the edition literature not searched)",
-   "needs_archive_scan": "yes",
-   "access_note": "Catalogue record only; no digitisation flagged on Archivportal-D, copy order needed",
-   "ark": "",
-   "access": "archive",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-03",
-    "by": "claude leads review batch b15; audited claude review r01 3 Nov 2026",
-    "seen": {
-     "kind": "not online",
-     "where": "DDB Solr API record UJLW7MMPUZ24XGKIJM24QCU76GDW6KIF, read 3 Nov 2026 (same object as https://www.archivportal-d.de/item/UJLW7MMPUZ24XGKIJM24QCU76GDW6KIF, which now shows a bot wall to scripts); Landesarchiv NRW AA 0582 B 2, 'Nr. 798; (zum Teil ?) Nr. 12', Sachakte, 1460-1469",
-     "extent": "two letters in a Sachakte of 1460-1469 letters on the Lordship of Heinsberg; no folio numbers given",
-     "cipher": "Archive description, last lines of a year-by-year contents list: 'Brief an Johann von Alensberg und Johann Hucking ... (1469). Zwei chiffrierte Briefe an Graf Johann. Schuldensachen.' The letters follow the 1469 entry and carry no year of their own, so the date is 1469 or undated within the file of 1460-1469. The record shows no scan link and no decipherment."
-    },
-    "prior_art": {
-     "decode": "known.py (searches the harvested DECODE dump) on 'AA 0582', 'Heinsberg', 'Loon': only this lead and its sweep file; no DECODE record.",
-     "tomokiyo": "Web search 'Johann von Loon-Heinsberg 1469 cipher letters' and 'Heinsberg 1469 chiffrierte Briefe' returned no Tomokiyo or cryptiana page; local cryptiana copies have no Heinsberg entry.",
-     "lasry": "Searches for Heinsberg/Loon 1469 cipher found no Lasry or DECRYPT paper; the DECRYPT hits concern 16th-17th c. diplomatic letters, none from Heinsberg.",
-     "edition": "Search for the Heinsberg file's contents (Simon Mulart, Merode-Frankenberg, Femgericht) found no printed regest edition of AA 0582 B 2; only the archive's own summary exists.",
-     "literature": "No HistoCrypt or Cryptologia item on a 15th-century Rhineland lordship cipher turned up; Koeppen/Jozwiak literature on early ciphers concerns the Teutonic Order, not Heinsberg."
-    },
-    "searches": [
-     {
-      "query": "Heinsberg 1469 \"chiffrierte Briefe\" Graf Johann Loon Heinsberg Briefwechsel AA 0582 Geheimschrift",
-      "result": "Nothing on these letters; only unrelated AA 0582 charters and 17th-c. cipher articles."
-     },
-     {
-      "query": "Johann von Loon-Heinsberg 1469 cipher letters Herrschaft Heinsberg Merode Frankenberg decipherment",
-      "result": "No hit on Heinsberg; results were other DECRYPT letters (Maximilian II, Chodkiewicz)."
-     },
-     {
-      "query": "Heinsberg Femgericht Simon Mulart Dekan Kurie Johann von Merode Frankenberg Regesten Urkunden Heinsberg Edition",
-      "result": "No edition of this file; only archive finding-aid pages for other Heinsberg holdings."
-     },
-     {
-      "query": "DDB API q=AA 0582 Heinsberg chiffrierte Briefe, reading the full description",
-      "result": "One record; wording confirmed, two ciphered letters to Count Johann, no Auflösung and no Druck note."
-     },
-     {
-      "query": "archive.org full-text search Heinsberg \"chiffrierte Briefe\" 1469",
-      "result": "Four hits, none on this file (a 1906 Archivalische Zeitschrift inventory of another archive, poetry bibliographies)."
-     }
-    ],
-    "key_check": "No key is listed with the file and none is held here; nothing to test. Shelfmark ambiguity (Nr. 798 vs Nr. 12) must be settled by the archive.",
-    "duplicates": "known.py on 'AA 0582', 'Heinsberg', 'Loon' hit only this lead and the sweep candidates; no catalogue entry or target for the same file.",
-    "verdict": "open"
-   },
-   "repository": "lanrw-r"
   },
   {
    "id": 1625,
@@ -54977,7 +54854,7 @@
     "key_check": "Original Dorffler key at Riksarkivet (Chifferklaver vol. 3, III:20; found and transcribed by Mike German, PR #742, 24 Nov 2026, see key_held); none on DECODE (checked 2 Nov 2026); Chifferklaver keys on DECODE (R4282-R4341) are 17th-century Oxenstierna/Bremen, unrelated. Sibling volume 19/102 (lead 1773) is the same hand and cipher style.",
     "duplicates": "known.py on 'Diplomatica Polonica' and Dorffler: only this sweep's candidates rows (19/100 and 19/102 are two volumes, different years, not duplicates); no catalogue entry.",
     "verdict": "open",
-    "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Tested by him on 19/100-103 (held-out half 75.8% against 73.9% for TABLE-C04 + fills); his figures, not checked here."
+    "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Copied here with his permission (CC BY 4.0, his commit 5916c9a; PR #742, 1 Dec 2026): research/dudout_dorffler1773/original_key/key_original.json. Tested on 19/100-103: held-out half 75.8% against 73.9% for TABLE-C04 + fills (best of 200 shuffled keys 17.4%), his figures rerun here 2 Dec 2026 (original_key/evaluation_2026-12-02.txt). No reading made with it yet."
    },
    "access": "online",
    "repository": "riksarkivet"
@@ -55047,7 +54924,7 @@
     "key_check": "Original Dorffler key at Riksarkivet (Chifferklaver vol. 3, III:20; found and transcribed by Mike German, PR #742, 24 Nov 2026, see key_held); none on DECODE (checked 2 Nov 2026); the clear German context around each numeric run gives cribs; sibling 19/100 (lead 1772) is the same cipher style. Chifferklaver keys on DECODE do not apply (17th-century, other correspondents).",
     "duplicates": "known.py on 'Diplomatica Polonica' and Dorffler: only this sweep's candidates rows; separate volume from lead 1772; no catalogue entry.",
     "verdict": "open",
-    "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Tested by him on 19/100-103 (held-out half 75.8% against 73.9% for TABLE-C04 + fills); his figures, not checked here."
+    "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Copied here with his permission (CC BY 4.0, his commit 5916c9a; PR #742, 1 Dec 2026): research/dudout_dorffler1773/original_key/key_original.json. Tested on 19/100-103: held-out half 75.8% against 73.9% for TABLE-C04 + fills (best of 200 shuffled keys 17.4%), his figures rerun here 2 Dec 2026 (original_key/evaluation_2026-12-02.txt). No reading made with it yet."
    },
    "access": "online",
    "repository": "riksarkivet"
@@ -73843,10 +73720,10 @@
    "region": "Italy",
    "period": "1497-1559",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, docs. 620 (c. 628 bis), 621 (c. 629, copy of 620), 622 (c. 630, copy of 623), 623 (c. 631 bis), 627 (c. 635?), 628 (copy of 627), 633 (c. 641, copy)",
-   "folio_note": "620 (Valladolid 27 Oct 1513): about 16 cipher lines in two blocks on c. 628 bis r, one on the verso; 621: \"Copia di lettera de 27 oct. 1513 da Vagliadulit\", the same cipher text (about 18 lines); 622: copy of 623 (\"Copia di l(ette)ra delli xvi di 9[bre?]\", about 11 lines); 623 (dated \"xvi ... 1513\", st. fior. = early 1514): about 22 lines in four blocks; 627 (Madrid, 25? Dec 1513): about 7 lines; 628: \"Copia\" of 627 with an added clear paragraph; 633 (\"Copia\", Madrid 9? Apr 1514): about 15 lines. Signs are lower-case letters (a, b, d, e, f, g, k, m, o, t, x, y, z) and digits 3-9 with superscript indices, some code groups (R, gg, aba, 1519, 1814) and repeated whole groups between clear words.",
+   "folio_note": "620 (Valladolid 27 Oct 1513): about 16 cipher lines in two blocks on c. 628 bis r, one on the verso; 621: \"Copia di lettera de 27 oct. 1513 da Vagliadulit\", the same cipher text (about 18 lines); 622: copy of 623 (\"Copia di l(ette)ra delli xvi di 9[bre?]\", about 11 lines); 623 (16 Nov 1513, verso \"In Madrilli(?) xvj nobr. 1513\"): about 22 lines in four blocks; 627 (Madrid, 25? Dec 1513): about 4.5 cipher lines, with a contemporary five-line decipherment below the signature in another hand; 628: \"Copia\" of 627 with an added clear paragraph; 633 (\"Copia\", Madrid 9? Apr 1514): about 15 lines. Signs are lower-case letters (a, b, d, e, f, g, k, m, o, t, x, y, z) and digits 3-9 with superscript indices, some code groups (R, gg, aba, 1519, 1814) and repeated whole groups between clear words.",
    "cls": "A",
    "status": "Doc 627 is not bare: it carries a contemporary five-line decipherment below the signature, in another hand (found 10 Nov 2026 by Malcolm McBratney, seen on the image 16 Nov 2026); the key of targets/corsi1513 was built from it. Docs 620, 623 and 633 are decoded with that key, not read (in progress, no write-up page yet). Docs 620, 621, 622, 623, 628 and 633 carry no decipherment of the time (the copies repeat the cipher, they do not decipher it).",
-   "why": "A run of cipher despatches from the Florentine embassy to Spain in 1513-14 (the Holy League, the Swiss, the truce with France), with duplicate ciphertexts (620/621, 627/628) for checking a transcription; about 90 cipher lines in all. The same superscript-index style is glossed in CXXXVII 626 and 636 (keys.json) and in the 1513-15 MAP LXXII pairs (Acciaiuoli, Pandolfini).",
+   "why": "A run of cipher despatches from the Florentine embassy to Spain in 1513-14 (the Holy League, the Swiss, the truce with France), with duplicate ciphertexts (620/621, 622/623, 627/628) for checking a transcription; about 90 cipher lines in all. The same superscript-index style is glossed in CXXXVII 626 and 636 (keys.json) and in the 1513-15 MAP LXXII pairs (Acciaiuoli, Pandolfini).",
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
@@ -73988,7 +73865,7 @@
      "kind": "scan",
      "where": "ASF MAP CXXXVII at the server maximum (1272 px), 6 Nov 2026: 620 c. 628r/v and 628 bis https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001327.ptif, A0001328, A0001329; 621 A0001331; 622 A0001335; 623 A0001339-1341; 627 A0001353; 628 A0001355; 633 A0001367",
      "extent": "620 c. 628 bis r: about 16 cipher lines in two blocks; 621 (\"Copia di l(ette)ra de 27 d'ott. 1513 da Vagliadulit\") repeats it; 627 (Madrid, late Dec 1513, signed \"Joannes Cursius or. apud Cathol.cam M.tem\"): 6 lines, and 628 (\"Copie\") the same 6 lines; 633 (\"Copie\", Madrid 9 Apr 1514, \"Giovanni Corsi\"): about 13 lines in two blocks; 622 and 623 (c. 631r clear) were not opened at full size here; the sweep counts about 11 and 22 cipher lines.",
-     "cipher": "Letter-and-figure cipher: lower-case letters (a, b, d, e, g, k, m, o, q, t, x, y, z) and digits with superscript figures and code groups (aba, gg, 1519, 1814), between clear words (620: \"Apresso non vedo ordine a quello mene paia\", \"Ancora non pareva\"; 627: \"In particular solo ho a far intender a V. M.\"). No interlinear or marginal decipherment on any leaf; the copies duplicate the cipher, they do not decipher it. Correction 16 Nov 2026: doc 627 (A0001353) does carry a five-line decipherment of its cipher block below the signature, in another hand, missed in the 6 Nov pass; its cipher is about 4.5 lines, not 6. Doc 622 is a copy of 623 ('Copia di l(ette)ra delli xvi di 9[bre?]'), not of a letter of 29 Jan 1514."
+     "cipher": "Letter-and-figure cipher: lower-case letters (a, b, d, e, g, k, m, o, q, t, x, y, z) and digits with superscript figures and code groups (aba, gg, 1519, 1814), between clear words (620: \"Apresso non vedo ordine a quello mene paia\", \"Ancora non pareva\"; 627: \"In particular solo ho a far intender a V. M.\"). Docs 620, 621, 622, 623, 628 and 633 carry no interlinear or marginal decipherment; the copies duplicate the cipher, they do not decipher it. Doc 627 (A0001353) carries a five-line decipherment of its cipher block below the signature, in another hand, and its cipher is about 4.5 lines (found 10 Nov 2026, seen on the image 16 Nov 2026; the 6 Nov pass missed it and counted 6 lines). Doc 622 is a copy of 623 ('Copia di l(ette)ra delli xvi di 9[bre?]'), not of a letter of 29 Jan 1514 (integration check, 16 Nov 2026)."
     },
     "prior_art": {
      "decode": "known.py on \"CXXXVII, docs. 620\", \"Giovanni Corsi\", \"Cursius\": only this lead and its sweep; no DECODE record.",
@@ -74015,8 +73892,8 @@
       "result": "Wikipedia on Giovanni di Bardo Corsi; nothing on his cipher"
      }
     ],
-    "key_check": "No key tried. Candidate key material: the glossed CXXXVII 626 and 636 (same superscript-index style, sweep keys.json) and the 1513-15 MAP LXXII pairs; and the joint letter of 27 Oct 1513 (printed) gives clear context for 620. No reading of these letters is on record.",
-    "key_in_volume": "MAP CXXXVII 626 (Zurich, Dec 1513) and 636 (May 1514): letter/figure cipher with interlinear decipherment, sweep keys.json; not tested.",
+    "key_check": "Key in the volume: the contemporary decipherment at the foot of doc 627 (c. 635r); the key of targets/corsi1513 was built from it and extended by the syllabary rule and by context. With it, 620, 623 and 633 are decoded, not read (targets/corsi1513/NOTES.md). The glossed CXXXVII 626 and 636 are other writers in other ciphers (targets/corsi1513/PRIOR_ART.md, row 6). No decipherment of the time is known for 620, 621, 622, 623, 628 or 633.",
+    "key_in_volume": "MAP CXXXVII 627 (c. 635r): five-line contemporary decipherment below the signature, the source of the key of targets/corsi1513. MAP CXXXVII 626 (Zurich, Dec 1513) and 636 (May 1514): letter/figure cipher with interlinear decipherment, sweep keys.json; other writers, other ciphers.",
     "duplicates": "known.py on \"CXXXVII, docs. 620\", \"Giovanni Corsi\", \"Cursius\": no catalogue entry, other lead or target.",
     "verdict": "open"
    },
@@ -74297,9 +74174,9 @@
    "region": "Italy",
    "period": "1497-1559",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, docs. 733 (c. 741) and 734 (c. 742)",
-   "folio_note": "733 c. 741r: after \"Ven. nobis dilect.\", a whole page (about 28 lines) of geometric signs (squares, crosses, T-shapes, circles, loops, dotted and double-dotted signs) evenly spaced; c. 741v: about 14 more lines, then clear closing, date and signature. 734 c. 742r: after \"Mag.ce vir amice mi char.me\", about 14 lines of a different alphabet (3, x, D, φ, square, U, B, 6, 8, z-like signs), \"Ben valete Floren. xv Maij MDXX.\", signature; address on c. 742 bis v to Galeotto de' Medici in Rome.",
+   "folio_note": "733 c. 741r: after \"Ven. nobis dilect.\", a whole page (about 28 lines) of geometric signs (squares, crosses, T-shapes, circles, loops, dotted and double-dotted signs) evenly spaced; c. 741v: about 14 more lines, then clear closing, date and signature. 734 c. 742r: after \"Mag.ce vir amice mi char.me\", 12 lines of a different alphabet (corrected 2 Dec 2026, issue #1159; was \"about 14\") (3, x, D, φ, square, U, B, 6, 8, z-like signs), \"Ben valete Floren. xv Maij MDXX.\", signature; address on c. 742 bis v to Galeotto de' Medici in Rome.",
    "cls": "A",
-   "status": "Bare (1272 px on both rectos; 800 px on the versos). Neighbours 732 and 735 are clear letters; no decipherment filed beside them.",
+   "status": "Bare (1272 px on both rectos; 800 px on the versos). Neighbours 732 and 735 are clear letters; no decipherment filed beside them. 2 Dec 2026: narrowed to doc. 733. Doc. 734 (c. 742r, 12 cipher lines) has a decipherment reported in issue #1159 (Willy Nilsson with OpenAI ChatGPT / GPT-6 Astra Pro, from the ciphertext alone: \"Nicolo Martelli pe[?r] lettere sue intercepte non è partito di costì ...\"), checked here only on the opening (about 20 letters, \"Nicolo Martelli ... lettere\", consistent signs on the scan); the dossier waits for the contributor's pull request. Doc. 733, a different sign cipher, stays open.",
    "why": "Outgoing cipher of Cardinal Giulio, who ran Florence and the Medici foreign policy for Leo X, to the family's orator in Rome, in the year of the imperial alliance (May 1521). About 55 lines in two systems, enough for a ciphertext-only attack on each; 734 is a plain-looking simple-substitution alphabet of about 20 signs.",
    "importance": 4,
    "solvability": 4,
@@ -74351,6 +74228,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
+   "as_of": "2026-12-02",
+   "open": "Doc. 733 (c. 741r-v): about 43 lines in a different sign cipher, no reading on record.",
+   "known": "Doc. 734 (c. 742r): decipherment reported in issue #1159 (2 Dec 2026, Willy Nilsson with OpenAI ChatGPT / GPT-6 Astra Pro; key, transcription, decryption and reading in his repository WillyNilsson/open-math-agents), opening checked on the scan, the rest not yet reviewed; no target yet. 2 Dec 2026: Brice Dudout's own transcription of doc. 734, dated by him 6 Nov 2026 (259 signs, not in the repository), gives Willy Nilsson's letter at 250 of 259 signs under his key, the 9 others shapes Brice had merged (issue #1159; his report, not checked here; recorded by decision of Daniel Bourdeau, 3 Dec 2026).",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -74361,8 +74241,8 @@
     "seen": {
      "kind": "scan",
      "where": "ASF MAP CXXXVII at the server maximum (1272 px), 6 Nov 2026: 733 c. 741r https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001669.ptif, c. 741v A0001670; 734 c. 742r A0001673, verso A0001674",
-     "extent": "733: about 30 lines of cipher on c. 741r and about 13 more on c. 741v, then 12 clear lines; 734: 15 lines of cipher on c. 742r.",
-     "cipher": "733: after \"Ven. nobis dilect.\", rows of small geometric signs (crosses, T-shapes, circles, squares, signs with one or two dots or bars above) in two full pages, then clear \"El R.mo Sedunen. ... mille ducati\" and \"Haviamo pensato un modo ...\". 734: after \"Mag.ce vir amice mi char.me\", 15 lines of a different alphabet (3, x, D, phi, square, U, B, 6, 8, z-like and hash signs), \"Ben valete Floren. xv Maij MDXXI\", autograph \"V. Jul. vicecancell.\". No decipherment written on either leaf; neighbours 732 and 735 are clear."
+     "extent": "733: about 30 lines of cipher on c. 741r and about 13 more on c. 741v, then 12 clear lines; 734: 12 lines of cipher on c. 742r (corrected 2 Dec 2026, issue #1159 and the scan; first recorded here as 15).",
+     "cipher": "733: after \"Ven. nobis dilect.\", rows of small geometric signs (crosses, T-shapes, circles, squares, signs with one or two dots or bars above) in two full pages, then clear \"El R.mo Sedunen. ... mille ducati\" and \"Haviamo pensato un modo ...\". 734: after \"Mag.ce vir amice mi char.me\", 12 lines (corrected 2 Dec 2026; first recorded as 15) of a different alphabet (3, x, D, phi, square, U, B, 6, 8, z-like and hash signs), \"Ben valete Floren. xv Maij MDXXI\", autograph \"V. Jul. vicecancell.\". No decipherment written on either leaf; neighbours 732 and 735 are clear."
     },
     "prior_art": {
      "decode": "known.py on \"CXXXVII, docs. 733\", \"Giulio de' Medici\", \"Clement VII\": only this lead and its sweep; Clement VII hits are other documents (catalogue 614, 1524); no DECODE record.",
@@ -79326,7 +79206,7 @@
    "region": "Scandinavia",
    "period": "1651-1700",
    "shelfmark": "Rigsarkivet (Copenhagen), Tyske Kancelli, Udenrigske Afdeling (TKUA), Speciel del, England: Gesandtskabsrelationer, til dels med bilag og andre beretninger, A III 52: 1653-66, Gesandtskabsrelationer fra Simon de Petkum",
-   "folio_note": "Arkivalieronline epid 19852633, unit 261267 (657 images). No cipher seen on images 1-333 (1653-64). Cipher on the sampled images 337, 341, 345, 353, 369, 377, 381, 385, 389, 401, 405, 409, 421, 429, 437, 441, 445, 449, 461, 469, 473, 477, 481, 485, 489, 501, 505, 513, 517, 537, 541, 553, 561, 565, 569, 573, 581, 597, 625, 633, 641 (every 4th image was sampled, so about four times as many). Without decipherment, seen at full size: 573 right (22 cipher lines), 641 left (18), 597 right (9), 569 right (3), 625 (3), 633 (3), 445 right (two groups). Deciphered between the lines (letters headed 'Sire'): 377 right (27 Jan 1665), 401, 477, 561, 565 left, 581. Correction 11 Nov 2026 (research/sweep_2026-11-11_tkua_paging_3/petkum_leaves.json, every image 337-657 viewed): most letters to Biermann are also glossed between the lines; undeciphered are 30 pages, about 209 lines, mainly 23 Nov 1665 to April 1666, plus one relation to the king (image 634).",
+   "folio_note": "Arkivalieronline epid 19852633, unit 261267 (657 images). Correction 3 Dec 2026: the cipher starts at image 289 left (a letter of 9 Sept 1664 as Brice Dudout dates it); image 289 was looked at (code groups in the French text, nothing written over them), and by his report of 2 Dec 2026 (PR #776) images 289-336 hold 19 pages in the same system, glossed 299R-303L, 306R-307, 322R, 334R-336L and bare 289L, 304R, 308R, 312R, 315L, 324L and lower 336L (the other 18 pages not looked at here); the earlier 'no cipher seen on images 1-333 (1653-64)' was wrong from image 289 on. Cipher on the sampled images 337, 341, 345, 353, 369, 377, 381, 385, 389, 401, 405, 409, 421, 429, 437, 441, 445, 449, 461, 469, 473, 477, 481, 485, 489, 501, 505, 513, 517, 537, 541, 553, 561, 565, 569, 573, 581, 597, 625, 633, 641 (every 4th image was sampled, so about four times as many). Without decipherment, seen at full size: 573 right (22 cipher lines), 641 left (18), 597 right (9), 569 right (3), 625 (3), 633 (3), 445 right (two groups). Deciphered between the lines (letters headed 'Sire'): 377 right (27 Jan 1665), 401, 477, 561, 565 left, 581. Correction 11 Nov 2026 (research/sweep_2026-11-11_tkua_paging_3/petkum_leaves.json, every image 337-657 viewed): most letters to Biermann are also glossed between the lines; undeciphered are 30 pages, about 209 lines, mainly 23 Nov 1665 to April 1666, plus one relation to the king (image 634).",
    "cls": "A",
    "status": "Viewed 11 Nov 2026: every 4th image of the unit on contact sheets; 15 frames at full size. Clear French with code passages: numbers 14-389 separated by full stops, mixed with signs (theta, lambda, beta, psi, a looped 'll', 'ct', a '4'-like sign, m with a tail, y, x, b, g). In the relations to the king the chancery wrote the French over the groups (image 377: 14 = 'a', 222.100.215 = 'faire et executer', 201 = 'de', 266.236 = 'la garentye', 96 = 'M. le Chancelier', 120 = 'la Suede', 389.288 = 'Votre Majeste'). The letters to 'Monsieur' in the same code carry nothing over the groups. Not on DECODE; no edition of the relations found.",
    "why": "Petkum's private reports during the Bergen affair of 1665 and the slide into the Anglo-Danish war of 1666; the passages he hid from the clerks are the ones left unread, and the king's letters give several hundred group values.",
@@ -80363,7 +80243,8 @@
       "query": "wave33 (11 Nov 2026) Google Books probes 'filza 43' with the carte of doc. 8 and its date",
       "result": "no hit; only cc. 3, 14, 23, 29, 34 (glossed) cited by Pontieri"
      }
-    ]
+    ],
+    "key_held": "Gabbrielli key 21 (ASF, Gabbrielli, key volume of the Dieci di Balia vol. 1, Ilardi reel 58 frame 58-25, Yale Dataverse doi:10.60600/YU/XKVOWE; heading 'Victorius filius Petrus? comm.', 1486, filze 36-37, as in targets/florence1429/gabbrielli_vol1_headings.tsv row for key 21). [contributor's report, not checked here] Malcolm McBratney (PR #1178, 25 Nov 2026): key 21 matches the key he rebuilt from the glosses of docs 3 and 6 (25 of 37 signs same, 3 same letter, 1 not comparable, 8 his only, no contradiction, by eye); his decode of doc 8 scored 54.3% strict (591/1,088, separate judge, 14 Nov 2026), under the 65% line: not read. A held key does not block the entry (rule of 3 Nov 2026); verdict stays open. Recorded 3 Dec 2026, decision by Daniel Bourdeau."
    },
    "ark": "",
    "scored": "vetted",
@@ -80445,7 +80326,8 @@
       "query": "wave33 (11 Nov 2026) Google Books probes 'filza 43' with the carte of doc. 10 and its date",
       "result": "no hit; only cc. 3, 14, 23, 29, 34 (glossed) cited by Pontieri"
      }
-    ]
+    ],
+    "key_held": "Probably Gabbrielli key 24 'Capponius Petrus' (Ilardi reel 58 frame 58-28; 1486, filza 37; row for key 24 in targets/florence1429/gabbrielli_vol1_headings.tsv). [contributor's report, not checked here] Malcolm McBratney (PR #1178): with key 24, 2,210 of 2,980 tokens of docs 10 and 12 (74.2%) valued and 0 of 200 shuffled-value keys reach its 4-gram score; no separate judge, no held-out test, so a fit, not a reading. Verdict stays open (rule of 3 Nov 2026). Recorded 3 Dec 2026, decision by Daniel Bourdeau."
    },
    "ark": "",
    "scored": "vetted",
@@ -80527,7 +80409,8 @@
       "query": "wave33 (11 Nov 2026) Google Books probes 'filza 43' with the carte of doc. 12 and its date",
       "result": "no hit; only cc. 3, 14, 23, 29, 34 (glossed) cited by Pontieri"
      }
-    ]
+    ],
+    "key_held": "Probably Gabbrielli key 24 'Capponius Petrus' (Ilardi reel 58 frame 58-28; 1486, filza 37; row for key 24 in targets/florence1429/gabbrielli_vol1_headings.tsv). [contributor's report, not checked here] Malcolm McBratney (PR #1178): with key 24, 2,210 of 2,980 tokens of docs 10 and 12 (74.2%) valued and 0 of 200 shuffled-value keys reach its 4-gram score; no separate judge, no held-out test, so a fit, not a reading. Verdict stays open (rule of 3 Nov 2026). Recorded 3 Dec 2026, decision by Daniel Bourdeau."
    },
    "ark": "",
    "scored": "vetted",
@@ -84589,7 +84472,7 @@
    "counted": true,
    "language": "French",
    "region": "Scandinavia",
-   "period": "1560-1589",
+   "period": "1497-1559",
    "source": "Omont et al., Catalogue general des manuscrits francais (Paris, 1895-1918), OCR at archive.org (NAF II/III/IV, Ancien Saint-Germain III, Anciens petits fonds I-III), 15 Nov 2026",
    "seen": "image",
    "needs_archive_scan": "no",
@@ -84605,40 +84488,40 @@
     }
    ],
    "cls": "B",
-   "score_note": "Scored from the printed Omont entry (OCR) on 15 Nov 2026; the leaf itself not viewed. The OCR heading number was checked against Gallica's title where a Gallica record is named.",
-   "year": 1562,
-   "date": "1557-1567",
-   "title": "Charles de Danzay, ambassador in Denmark: correspondence 'originale et en partie chiffree', 1557-1567 (Francais 20140 f. 16)",
-   "correspondents": "Charles de Danzay (French envoy in Copenhagen) -> the French court",
+   "score_note": "Scored from the printed Omont entry (OCR) on 15 Nov 2026; narrowed 3 Dec 2026 to ff. 35r-36r after a leaf survey of the volume (scores not changed)",
+   "year": 1557,
+   "date": "27 Jan 1557",
+   "title": "Charles de Danzay, French envoy in Denmark, to the Cardinal of Lorraine, 27 Jan 1557: the one cipher letter of BnF fr. 20140 with no decipherment of the time (ff. 35r-36r)",
+   "correspondents": "Charles de Danzay (French envoy in Copenhagen) -> Charles, Cardinal of Lorraine",
    "place": "Copenhagen",
-   "shelfmark": "BnF, Manuscrits, Francais 20140 (Recueil de pieces relatives a la Suede et au Danemark, 1557-1706), f. 16 ff.",
-   "folio_note": "fr. 20140 (Gaignieres 679): Danzay correspondence from f. 16 (view 31, letter of 10 Jan 1557); cipher pages ff. 20-23 and later; Omont's folio is correct here.",
-   "status": "Cipher pages seen on Gallica (openapi IIIF views 35-38, 51-54, 61-66 of fr. 20140; view 36 at full size): symbol cipher with plain words interleaved, no decipherment on the pages. Folios = views minus 15.",
-   "why": "Early Danzay cipher letters of the 1550s-60s; a sibling of the 1574 Danzay cipher on Tomokiyo's list, so the change of cipher can be dated and a key may carry over.",
+   "shelfmark": "BnF, Manuscrits, Francais 20140 (Recueil de pieces relatives a la Suede et au Danemark, 1557-1706), ff. 35r-36r (Gallica btv1b52521512h views 69-71; address f. 36v, view 72)",
+   "folio_note": "ff. 35r-36r: Danzay to the Cardinal of Lorraine, 27 Jan 1557 (marginal date on f. 35r, signed 'Dantzay' at Copenhagen on f. 36r): cipher runs on 35r (mostly the lower half) and 35v (f. 35 has 37 lines by Turner's count) and 4 lines on 36r; symbol cipher with clear words between. The three other cipher letters of the volume (ff. 16-20, 24-28, 30-34, Jan 1557) carry decipherments of the time and are left out of this entry (narrowed 3 Dec 2026).",
+   "status": "Leaf survey of the whole volume, 3 Dec 2026 (Claude (AI agent) for Daniel Bourdeau, maintainer review): all 115 page images of Gallica btv1b52521512h (views 5-119, openapi.bnf.fr IIIF, 500 px), with views 41, 49, 51, 61, 69-71 and 77 at 1,000-1,400 px. The IIIF manifest labels each view as a page (view 31 = f. 16r, view 62 = f. 31v), so the earlier 'folios = views minus 15' was wrong. The volume holds four cipher letters of Danzay, all of January 1557, and no other cipher: (1) 10 Jan 1557 to Henry II, ff. 16-20, cipher on ff. 18r-19v: its decipherment is on separate sheets, ff. 21r-22v, headed 'Dechiffrement' and docketed 'X Jan. 1557' ('Le conte de Bure ... Roy de Dannemarch ... Henry Sanson lieutenant pour le Roy de Dannemarch au duche de Holstein'); (2) 10 Jan 1557 to the Cardinal of Lorraine, ff. 24-28, cipher on ff. 24v-27v: decipherment in the margin beside the cipher runs (seen on ff. 25r, 26r, 27r-v); (3) 27 Jan 1557 to Henry II, ff. 30-34, cipher on ff. 30v-34r: decipherment in the margin (seen on ff. 31r, 31v, 32r-34r); (4) 27 Jan 1557 to the Cardinal of Lorraine, ff. 35r-36r (address f. 36v): cipher runs between clear words on 35r (mostly the lower half) and 35v and 4 cipher lines on 36r (f. 35 has 37 lines by Turner's count), with no decipherment on or beside it (one interlinear word on 35v). The rest is printed treaties (ff. 1-8), the 'Estat present de la Suede' (1695) and later Swedish relations (ff. 9-15), clear Danzay letters of 1557-1558 (ff. 37-50, including a clear minute of 17 Nov 1558 on f. 39r) and clear Latin letters and drafts (ff. 40-56): no cipher. Entry narrowed to letter (4), decision by Daniel Bourdeau, 3 Dec 2026 (PR #1178, Malcolm McBratney: the vetting of 15 Nov 2026 missed Tomokiyo's 1557 key and the decipherments of the time).",
+   "why": "The one unglossed letter of Danzay's 1557 cipher, with three deciphered sister letters in the same volume to complete the key from; an early sibling of the 1574 Danzay cipher (Ryabov 2025).",
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
-   "verify": "Open Gallica btv1b52521512h from f. 16; compare the nomenclator with the Danzay 1574 entry (Cryptoole cryptiana:Danzay to Henry III (1574)).",
+   "verify": "Rebuild the 1557 key from the decipherments on ff. 21-22, 24-27 and 30-34, then fill the unkeyed signs of ff. 35r-36r; compare with Tomokiyo's table and Turner's reading.",
    "folio_gallica": "digitised: btv1b52521512h and btv1b10782904z (title checked: Recueil de pieces relatives a la Suede et au Danemark. (1557-1706))",
    "region_note": "Denmark",
    "ark": "",
    "scored": "vetted",
    "access": "online",
    "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Omont NAF sweep vetting",
+    "date": "2026-12-03",
+    "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review, 3 Dec 2026 (re-vetting after PR #1178; the first vetting was a Claude Sonnet 5.5 session, 15 Nov 2026)",
     "seen": {
      "kind": "scan",
-     "where": "openapi.bnf.fr IIIF images of Gallica ark btv1b52521512h (BnF fr. 20140, 'Recueil de pieces relatives a la Suede et au Danemark (1557-1706)'), views 1-68 as thumbnails, views 31 and 36 full size, 15 Nov 2026. The shelfmark is confirmed by the '20.140' label on the cover (view 2), and the Gallica title (SRU, Chrome tab, 15 Nov 2026) matches Omont. Omont's f. 16 is right here: view 31 is stamped 16, headed 'Danemark', dated 10 Jan 1557 (old style) on the left margin, a plain letter, so views = folios + 15.",
-     "extent": "Full pages of symbol cipher on views 35-38 (ff. 20-23), 51-54 and 61-66 on the thumbnails, with partly ciphered pages beside them (views 47-48, 60); about 15 cipher pages in all, from the Danzay letters of 1557 onwards. View 36 (f. 21) read at full size: about 20 lines of Greek-like and numeral-like symbols run together, with plain French words and names interleaved ('pour le grand', 'par plus amplement', 'Andreas'), written in one 16th-century hand.",
-     "cipher": "Monoalphabetic-looking symbol cipher with plain-text words left in the line, and no interlinear, marginal or facing decipherment on the pages seen (a few pages carry short marginal notes, not opened). The volume's other items are printed treaties, the 'Estat present de la Suede' and 17th-century Swedish despatches in plain French."
+     "where": "openapi.bnf.fr IIIF images of Gallica btv1b52521512h (BnF fr. 20140), all page views 5-119 at 500 px and views 41, 49, 51, 61, 69-71, 77 at 1,000-1,400 px, 3 Dec 2026; manifest labels checked (view 31 = f. 16r, view 69 = f. 35r). The alternative digitisation btv1b10782904z was not opened.",
+     "extent": "ff. 35r-36r: cipher runs on 35r (lower half) and 35v, 4 lines on 36r; Turner counts 37 lines on f. 35, 638 cipher tokens on f. 35 and 67 on f. 36r.",
+     "cipher": "Symbol cipher (Greek-like and numeral-like signs, run together) with clear French words between the runs, one hand; no interlinear, marginal or separate decipherment on or with ff. 35-36 (one interlinear word on 35v). The other three cipher letters of the volume carry decipherments of the time: ff. 21-22 'Dechiffrement' of the 10 Jan 1557 letter to Henry II, and marginal decipherments on the 10 Jan 1557 letter to the Cardinal (ff. 24v-27v) and the 27 Jan 1557 letter to Henry II (ff. 30v-34r). Leaf survey of the whole volume, 3 Dec 2026 (Claude (AI agent) for Daniel Bourdeau, maintainer review): all 115 page images of Gallica btv1b52521512h (views 5-119, openapi.bnf.fr IIIF, 500 px), with views 41, 49, 51, 61, 69-71 and 77 at 1,000-1,400 px. The IIIF manifest labels each view as a page (view 31 = f. 16r, view 62 = f. 31v), so the earlier 'folios = views minus 15' was wrong. The volume holds four cipher letters of Danzay, all of January 1557, and no other cipher: (1) 10 Jan 1557 to Henry II, ff. 16-20, cipher on ff. 18r-19v: its decipherment is on separate sheets, ff. 21r-22v, headed 'Dechiffrement' and docketed 'X Jan. 1557' ('Le conte de Bure ... Roy de Dannemarch ... Henry Sanson lieutenant pour le Roy de Dannemarch au duche de Holstein'); (2) 10 Jan 1557 to the Cardinal of Lorraine, ff. 24-28, cipher on ff. 24v-27v: decipherment in the margin beside the cipher runs (seen on ff. 25r, 26r, 27r-v); (3) 27 Jan 1557 to Henry II, ff. 30-34, cipher on ff. 30v-34r: decipherment in the margin (seen on ff. 31r, 31v, 32r-34r); (4) 27 Jan 1557 to the Cardinal of Lorraine, ff. 35r-36r (address f. 36v): cipher runs between clear words on 35r (mostly the lower half) and 35v and 4 cipher lines on 36r (f. 35 has 37 lines by Turner's count), with no decipherment on or beside it (one interlinear word on 35v). The rest is printed treaties (ff. 1-8), the 'Estat present de la Suede' (1695) and later Swedish relations (ff. 9-15), clear Danzay letters of 1557-1558 (ff. 37-50, including a clear minute of 17 Nov 1558 on f. 39r) and clear Latin letters and drafts (ff. 40-56): no cipher."
     },
     "prior_art": {
      "decode": "known.py on the Cryptoole/DECODE snapshot, 15 Nov 2026: no DECODE record for fr. 20140 and none for Danzay except Tomokiyo's 'Danzay to Henry III (1574)' (cryptiana, status solved in the snapshot).",
-     "tomokiyo": "Tomokiyo's Cryptiana lists only the 1574 Danzay to Henry III cipher (code/unsolved.htm, i.e. no contemporary decipherment), a different letter and period; fr. 20140 is not named.",
+     "tomokiyo": "Cryptiana 'Danzay's Ciphers' (first posted 22 Feb 2026), section 'An Earlier Cipher (1557)': fr. 20140 ff. 16, 24, 30 deciphered at the time, f. 35 'not deciphered', and a reconstructed 1557 key (quoted from PR #1178 and Turner's AUDIT.md; cryptiana.web.fc2.com not reachable from this session). The 1574 cipher (BnF fr. 4736 f. 87) is on code/unsolved.htm as solved by Ryabov in 2025.",
      "lasry": "Not named in the GL.htm copy held in targets/gramont1529 (no Danzay or fr. 20140 hit); Lasry's AI-assisted list (sect. 4) is not held locally, so a reading there is not excluded.",
      "edition": "Danzay's correspondence is studied in a 2015 article (Un diplomate huguenot au service de la couronne de France: Charles de Danzay, ambassadeur au Danemark 1548-1589) said to rest on Danish archives; no decipherment of this volume found. Not read in full.",
-     "literature": "Web search 15 Nov 2026 (Danzay cipher, fr. 20140): nothing on a decipherment."
+     "literature": "Ryabov, S. (2025), 'Secrets of the Foreign Policy of the Last Valois in Northern Europe: The Diplomatic Cipher of Charles de Danzay', Quaestio Rossica 13(4), pp. 1487-1508, doi:10.15826/qr.2025.4.1034 (the 1574-1578 cipher, a later system). Ryan Turner, github NoAutopilot/cipher-lab, ciphers/fr20140-danzay-1557/AUDIT.md (24 Sept 2026): f. 35 and f. 36r read in part with Tomokiyo's key; his search of Danzay editions, state-paper series and Danish regesta found no printed decipherment (Delavaud 1911 and Cuisiat 1998 seen only as snippets). Web search 15 Nov 2026: nothing more."
     },
     "searches": [
      {
@@ -84650,11 +84533,15 @@
       "result": "nothing on this volume"
      }
     ],
-    "key_check": "No key in the volume or held. Tomokiyo's Danzay 1574 cipher could be compared for shared signs; not tested.",
-    "duplicates": "known.py 'Danzay', '20140' (15 Nov 2026): this lead and its sweep row only.",
-    "verdict": "open"
+    "key_check": "Tomokiyo's 1557 key (reconstructed from ff. 16, 24 and 30) reads f. 35 in part by Turner's report (about 23 of 37 lines); not tested here. The decipherments of the time on ff. 21-22, 24v-27v and 30v-34r are key material in the volume for the unkeyed signs. The 1574 Danzay cipher (Ryabov) is a different system. No reading of the whole letter is on record.",
+    "duplicates": "known.py 'Danzay', '20140' (15 Nov 2026): this entry and its sweep row only; no DECODE record. Leaf survey 3 Dec 2026: no other copy of the 27 Jan 1557 letter in fr. 20140.",
+    "verdict": "open",
+    "key_in_volume": "Three deciphered letters of the same cipher, Jan 1557: ff. 18r-19v with the decipherment on ff. 21r-22v; ff. 24v-27v and 30v-34r with marginal decipherments. Not tested here.",
+    "key_held": "Tomokiyo, Cryptiana 'Danzay's Ciphers', 'The reconstructed cipher' (1557), in print online; applied to f. 35 by Ryan Turner (partial reading, AUDIT.md 24 Sept 2026). A held key does not block the entry (rule of 3 Nov 2026)."
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Tomokiyo, Cryptiana 'Danzay's Ciphers' (first posted 22 Feb 2026), section 'An Earlier Cipher (1557)', names fr. 20140 ff. 16, 24, 30 (deciphered on separate sheets or in the margin) and f. 35 ('not deciphered'), and prints a 1557 key reconstructed from the three deciphered letters (as quoted by the contributor and by Turner; the page was not reachable from this session). Ryan Turner (github NoAutopilot/cipher-lab, ciphers/fr20140-danzay-1557/AUDIT.md, 24 Sept 2026; the AUDIT read 3 Dec 2026, the reading itself not checked here) applied that key to f. 35: 509 of 638 cipher tokens at his grade H, about 23 of 37 lines continuous French, 70 signs unkeyed; f. 36r: 37 of 67 tokens at grade H, three stretches and the join with f. 35v unread. So the letter is read in part with a published key, by someone outside the project.",
+   "open": "About 14 of the 37 lines of f. 35 and three stretches of f. 36r (Turner's count): unkeyed and doubtful signs of the 1557 key; Turner's transcription rests on one reconciled reading. No outside blocker: the images are online and the key's source letters are in the volume."
   },
   {
    "id": 2750,
@@ -86433,8 +86320,8 @@
    "solvability": 4,
    "difficulty": 2,
    "date": "March 1584",
-   "title": "Hautefort to Bellievre (Grenoble, March 1584): cipher letters with a clear closing, BnF fr. 15567 ff. 158-164",
-   "correspondents": "Hautefort (per Omont and Tomokiyo, who identifies him with Jean de Bellievre) -> Pomponne de Bellievre",
+   "title": "Hautefort to Villeroy (Grenoble, March 1584): cipher letters with a clear closing, BnF fr. 15567 ff. 158-164",
+   "correspondents": "Hautefort (per Omont and Tomokiyo, who identifies him with Jean de Bellievre) -> Nicolas de Neufville, seigneur de Villeroy (address on f. 159v, seen on the image 3 Dec 2026; was Pomponne de Bellievre)",
    "place": "Grenoble",
    "shelfmark": "BnF, Manuscrits, Francais 15567 ff. 158-164 (Gallica ark btv1b90639282, views 164-170)",
    "folio_note": "ff. 158-161 are wholly or mostly cipher (full pages, two sign alphabets), with a clear closing \"de Grenoble ... mars 1584\"; ff. 162-164 mix clear text with cipher passages; about six pages of cipher in all",
@@ -86473,7 +86360,8 @@
     "duplicates": "known.py \"15566\", \"15567\", \"15568\", \"15571\", \"Bellievre\", \"Hautefort\" (15 Nov 2026): the folios are in no ledger; fr. 15571/15572 hits are other leaves (Matignon Cipher-3 f. 179, Mayenne-Forget, Camus etc., catalogue item 12), and the 1580 Bellievre items are fr. 15906. Same cipher as lead 2841 (fr. 15568 ff. 207-208) per Tomokiyo: kept separate (different volume and pages).",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "as_of": "2026-12-03"
   },
   {
    "id": 2840,
@@ -86546,6 +86434,7 @@
    "cls": "A",
    "source": "Gallica SRU in Chrome (arks), openapi.bnf.fr IIIF images viewed, 15 Nov 2026 (research/sweep_2026-11-15_gallica_omont_wave6/)",
    "seen": "image",
+   "as_of": "2026-12-03",
    "needs_archive_scan": "no",
    "access": "online",
    "ark": "",
@@ -86555,12 +86444,12 @@
    "solvability": 4,
    "difficulty": 2,
    "date": "Apr-Dec 1584 (day not read)",
-   "title": "Letter in Hautefort's cipher (per Tomokiyo), two full pages of cipher, BnF fr. 15568 ff. 207-208",
-   "correspondents": "Hautefort (per Omont and Tomokiyo) -> Pomponne de Bellievre",
+   "title": "Letter in Hautefort's cipher (per Tomokiyo), six pages of cipher, BnF fr. 15568 ff. 207r-209v",
+   "correspondents": "Hautefort (per Omont and Tomokiyo) -> Nicolas de Neufville, seigneur de Villeroy (address on f. 210v, seen on the image 3 Dec 2026; was Pomponne de Bellievre)",
    "place": "unknown",
-   "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 207-208 (Gallica ark btv1b9063927n, views 215-216)",
-   "folio_note": "f. 207 (label 207/254) and f. 208: about 36 lines per page entirely in cipher, no clear text on the leaves",
-   "status": "Seen on the images: two full pages of sign cipher; Tomokiyo says f. 207 uses Hautefort's Cipher, no reading given.",
+   "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 207r-209v (Gallica ark btv1b9063927n, views 215-218; f. 210v, view 219, address)",
+   "folio_note": "ff. 207r-209r (views 215-217): five pages entirely in cipher, about 25 lines each (26, 26, 25 and 25 lines on ff. 207r, 208r, 208v and 209r in targets/hautefort1584/f207-209/), no clear text on the leaves; f. 209v (view 218 left): nine more cipher lines, the end of the letter (\"pl|us\" across the turn); f. 210r blank but for faint notes; f. 210v (view 219 left): the address, upside down, \"A Monsieur. / Monsieur de Villeroy Con[seill]er du Roy / en son Conseil d'Estat et premier / Secret[ai]re de ses comandements\", with seal marks (reported in issue #1162; seen on the IIIF image 3 Dec 2026). Corrected 2 Dec 2026 (was \"ff. 207-208, views 215-216, two full pages\"; targets/hautefort1584 NOTES, Catalogue corrections, 27 Nov 2026).",
+   "status": "Seen on the images: two full pages of sign cipher; Tomokiyo says f. 207 uses Hautefort's Cipher, no reading given. 2 Dec 2026: the letter runs to f. 209v (targets/hautefort1584, read in part, status in progress); issue #1162 reports a transcription and reading of f. 209v and an address on f. 210v to \"Monsieur de Villeroy ... premier Secretaire de ses comandemens\". 3 Dec 2026: the address on f. 210v was seen on the IIIF image (view 219) and reads to Villeroy; the recipient is corrected to Villeroy (decision by Daniel Bourdeau, issue #1162); the nine lines of f. 209v were seen and fit the reported reading line by line (targets/hautefort1584 NOTES).",
    "why": "Two full pages in a cipher whose table is reconstructed on Tomokiyo's page: a direct test of that table.",
    "verify": "Test the Hautefort table (fr. 15567 ff. 158, 160) on these pages.",
    "links": [
@@ -90696,7 +90585,7 @@
   },
   {
    "id": 2961,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1262, July 26, 1918",
@@ -90716,6 +90605,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1262-97"
+    },
+    {
+     "label": "Catalogue 654 (same telegram)",
+     "href": "https://cyphersolver.com/solve/654.html"
     }
    ],
    "ww1": {
@@ -90726,11 +90619,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 1219 – codebook 97 with additive has a layered system; the source index lists 0 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 1219 – codebook 97 with additive has a layered system; the source index lists 0 deciphered messages under that system.",
+   "note": "Same telegram as catalogue 654 (w735, roll 141 frame 1262; targets/stockholm1918): not counted separately (issue #1161, decision by Daniel Bourdeau, 2 Dec 2026); kept so that the WWI import stays traceable to Lasry's list. System A of stockholm1918: code 97/9700 with additive, indicator 1219."
   },
   {
    "id": 2962,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 27, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1256, July 27, 1918",
@@ -90750,6 +90644,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1256-97"
+    },
+    {
+     "label": "Catalogue 654 (same telegram)",
+     "href": "https://cyphersolver.com/solve/654.html"
     }
    ],
    "ww1": {
@@ -90760,11 +90658,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 1219 – codebook 97 with additive has a layered system; the source index lists 0 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 1219 – codebook 97 with additive has a layered system; the source index lists 0 deciphered messages under that system.",
+   "note": "Same telegram as catalogue 654 (w763, roll 141 frame 1256; targets/stockholm1918): not counted separately (issue #1161, decision by Daniel Bourdeau, 2 Dec 2026); kept so that the WWI import stays traceable to Lasry's list. System A of stockholm1918: code 97/9700 with additive, indicator 1219."
   },
   {
    "id": 2963,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 27, 1918",
    "title": "NARA, RG 59, M367, roll 141, frames 1265–1266, July 27, 1918",
@@ -90784,6 +90683,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1265-97"
+    },
+    {
+     "label": "Catalogue 654 (same telegram)",
+     "href": "https://cyphersolver.com/solve/654.html"
     }
    ],
    "ww1": {
@@ -90794,7 +90697,8 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 1219 – codebook 97 with additive has a layered system; the source index lists 0 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 1219 – codebook 97 with additive has a layered system; the source index lists 0 deciphered messages under that system.",
+   "note": "Same telegram as catalogue 654 (w765, roll 141 frames 1265-1266; targets/stockholm1918): not counted separately (issue #1161, decision by Daniel Bourdeau, 2 Dec 2026); kept so that the WWI import stays traceable to Lasry's list. System A of stockholm1918: code 97/9700 with additive, indicator 1219."
   },
   {
    "id": 2964,
@@ -105937,7 +105841,7 @@
   },
   {
    "id": 3410,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1257, July 26, 1918",
@@ -105957,6 +105861,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1257-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -105967,11 +105875,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w769, roll 141 frame 1257; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3411,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1258, July 26, 1918",
@@ -105991,6 +105900,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1258-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -106001,11 +105914,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w716, roll 141 frame 1258; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3412,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1260, July 26, 1918",
@@ -106025,6 +105939,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1260-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -106035,11 +105953,12 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w592, roll 141 frame 1260; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3413,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "July 26, 1918",
    "title": "NARA, RG 59, M367, roll 141, frame 1264, July 26, 1918",
@@ -106059,6 +105978,10 @@
     {
      "label": "WWI Cipher Repository",
      "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1264-unidentified"
+    },
+    {
+     "label": "Catalogue 656 (same telegram)",
+     "href": "https://cyphersolver.com/solve/656.html"
     }
    ],
    "ww1": {
@@ -106069,7 +105992,8 @@
    "solvability": 2,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
+   "note": "Same telegram as catalogue 656 (w791, roll 141 frame 1264; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3414,
@@ -119040,7 +118964,7 @@
    "difficulty": 4,
    "folio_note": "One densely written page with repeated cipher groups and clear prose. Butzmann also reports some cipher earlier in the volume, which needs separate inspection.",
    "why": "Long cipher runs, recurrent symbol groups and clear text on the same leaf provide more evidence than an isolated name or short note.",
-   "status": "The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located.",
+   "status": "The final page is digitized. The adjacent opening is a recipe index. No decipherment of the last leaf was located. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00096 (f. ~47v) carries a reciprocal period table (a-h, b-p, c-q, d-t, e-i, f-s, g-y, l-r, m-n, o-u), which he tested once against his frozen 59v reading: 0.096 against 0.367 for the best random table, so it is not the key of 59v and the volume has at least two systems; scans 00098-00100 carry much more of the 59v cipher (his post hoc, non-blind look: 49 groups, among them sal armoniacum, oleum vitrioli, lac virginis, sanguis draconis). No reading claimed; the entry stays open. PR #1027 (his target hab123blank) stays closed until he pushes its open points (decision by Daniel Bourdeau, 3 Dec 2026).",
    "verify": "Transcribe the cipher and clear words on scan 00120 as distinct layers. Compare repeated groups and the terms in the preceding recipe index.",
    "score_note": "Provisional scores based on the evidence cited for this specific passage.",
    "links": [
@@ -119055,6 +118979,18 @@
     {
      "label": "HAB holding catalogue",
      "href": "https://diglib.hab.de/?catalog=Butzmann&db=mss&id=123-blank&list=ms&mode=print"
+    },
+    {
+     "label": "HAB scan 00096 (f. ~47v): reciprocal period table, not the key of f. 59v (Brice Dudout's test)",
+     "href": "https://diglib.hab.de/mss/123-blank/00096.jpg"
+    },
+    {
+     "label": "HAB scans 00098-00100: more of the f. 59v cipher (Brice Dudout's report); 00098",
+     "href": "https://diglib.hab.de/mss/123-blank/00098.jpg"
+    },
+    {
+     "label": "HAB scan 00100",
+     "href": "https://diglib.hab.de/mss/123-blank/00100.jpg"
     }
    ],
    "vetting": {
@@ -119116,7 +119052,7 @@
    "difficulty": 4,
    "folio_note": "One run of cipher signs after the abbreviated title in the first line of the recto. The remaining lines are clear Latin and the reverse is blank.",
    "why": "The clear attribution links the person named in cipher with a pharmacist in Hall in the Inn Valley. A parallel copy could supply an independent check.",
-   "status": "The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading.",
+   "status": "The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00158 has a period table a-t; tested on the f. 32r name by form coverage, 4 of 16 = 0.25 against his bar of 0.80, so it is not the key of the name. The entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).",
    "verify": "Transcribe the sign run after the abbreviated title. Look for a parallel witness of Scalglion’s tract and check any proposed name against the geographic reference.",
    "score_note": "Provisional scores based on the evidence cited for this specific passage.",
    "links": [
@@ -119127,6 +119063,10 @@
     {
      "label": "HAB holding catalogue",
      "href": "https://diglib.hab.de/?catalog=Heinemann&db=mss&id=63-aug-8f&list=ms&mode=print"
+    },
+    {
+     "label": "HAB scan 00158: period table a-t, not the key of f. 32r (Brice Dudout's test)",
+     "href": "https://diglib.hab.de/mss/63-aug-8f/00158.jpg"
     }
    ],
    "vetting": {
@@ -122146,7 +122086,7 @@
    "shelfmark": "Wellcome Collection, MS.105, f. 101v, column 2; recipe continuations on f. 102r, column 1",
    "folio_note": "Several short groups embedded in the right-hand column of 101v. The recipe section continues in the first column of 102r.",
    "cls": "B",
-   "status": "The Wellcome catalogue identifies cipher in this section. Several groups of distinct signs are plainly visible on 101v. No passage-specific expansion located.",
+   "status": "The Wellcome catalogue identifies cipher in this section. Several groups of distinct signs are plainly visible on 101v. No passage-specific expansion located. 3 Dec 2026: the front flyleaf (scan 0004, looked at here) has, at the upper right after a clear line, two lines of about twenty invented signs. Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here beyond that look): they share six forms with 101v, are probably a sign inventory rather than a message, and 36 a-z orderings give nothing. Not a reading; the entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).",
    "why": "The forms recur among legible recipe instructions and beside the Aqua optima heading. The surrounding text provides grammatical context.",
    "verify": "Start at f. 101v, column 2. Compare the recurring signs with the scribe’s abbreviations before assigning values. The date applies to the host volume.",
    "links": [
@@ -122161,6 +122101,10 @@
     {
      "label": "Folio 102r",
      "href": "https://iiif.wellcomecollection.org/image/b32892378_0206.jp2/full/1450,/0/default.jpg"
+    },
+    {
+     "label": "Front flyleaf, scan 0004: about twenty invented signs, the 101v repertoire (probably an inventory, not a message)",
+     "href": "https://iiif.wellcomecollection.org/image/b32892378_0004.jp2/full/1450,/0/default.jpg"
     }
    ],
    "seen": "image",
@@ -124070,22 +124014,22 @@
    "counted": true,
    "year": 1360,
    "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Unknown correspondent to the compiler of Penn LJS 51 (very probably Ibn al-Durayhim): seven-line cipher on the damaged first leaf, its solution lost",
+   "title": "Unknown correspondent to the compiler of Penn LJS 51 (very probably Ibn al-Durayhim): the second verse of the cipher on the damaged first leaf, unread",
    "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
    "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
    "language": "Arabic",
    "region": "Other",
    "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 1r l.2-8 (OPenn image 0084_0006)",
-   "folio_note": "f. 1r, lines 2-8: 79 invented signs in 19 word groups (18 dividers), with faint red letters over the signs; the lower half of the leaf (l.9-13) is torn, pasted over and illegible, so the compiler's solution is lost.",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 1r l.2-7 (OPenn image 0084_0006)",
+   "folio_note": "f. 1r, lines 2-7: two verses in 76 invented signs, with a later reader's red letters over the signs. Verse 1 (40 signs) was read on 1 Dec 2026 (write-up ljs51-cipher-1r-2). Open: verse 2, 36 signs in 9 word groups on l.4-7; the lower half of the leaf is torn and pasted over, so no written solution survives.",
    "cls": "B",
-   "status": "Unanswered: no plaintext on f. 1r or at the head of f. 1v (master TIFF read 27-28 Nov 2026).",
-   "why": "The opening cipher of the casebook; the compiler's red gloss survives only in part (about 40 letters legible, few certain, not forming words) and the plaintext is gone. A single-use alphabet.",
+   "status": "Verse 1 read here on 1 Dec 2026 (\"At the gate of the Commander of the Faithful is a lion ...\"). Verse 2 attempted and open: it ends in ابن ثائر, and عاد and بالم... stand in its first half, but the red letters over about a quarter of its signs are gone and no wording scans.",
+   "why": "The opening cipher of the casebook. Verse 1 gives the signs of 19 letters; verse 2 uses nine or ten further shapes whose red letters are faint or lost, so it needs the faded red letters read by someone at home in the hand, or a better image.",
    "importance": 2,
    "solvability": 1,
    "difficulty": 5,
    "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
+   "verify": "Read the red letters over lines 5-7 of f. 1r on the master TIFF (signs 5.1, 5.4, 5.12, 6.1, 6.8, 6.12, 7.1, 7.2 first); the line must scan as tawil and rhyme in -āʾir.",
    "links": [
     {
      "label": "OPenn LJS 51",
@@ -124116,187 +124060,14 @@
      "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
      "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
     },
-    "key_check": "No key read it: each cipher in LJS 51 has its own alphabet (no two keyed chains share one); the legible red letters do not form words.",
+    "key_check": "Verse 1 read from the red gloss and the sign shapes (1 Dec 2026); its 19-letter key leaves nine or ten verse-2 signs without a letter. No other key of the volume reads it (sibling 42v.3: same sign set, different key).",
     "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once.",
-    "key_in_volume": "The red gloss over the signs is a partial key in the volume; about 40 red letters are legible, few certain, and they do not form words (targets/ljs51corpus/keys_eye/1r.2.json)."
+    "key_in_volume": "The red letters over the signs are a partial key in the volume: legible enough over verse 1, largely lost over verse 2 (targets/ljs51corpus/reading_1r.2.md)."
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "penn"
-  },
-  {
-   "id": 3939,
-   "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Two verses \"each in a different pen\", first cipher: Penn LJS 51, f. 12v lines 8-10",
-   "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 12v l.8-10 (OPenn image 0084_0029)",
-   "folio_note": "f. 12v, lines 8-10: 41 signs in 10 word groups (6,5,4,5,4,5,2,4,6), first of two verses the compiler says are each in a different pen.",
-   "cls": "B",
-   "status": "Unanswered after a recheck of ff. 12v-13v and a group-length search over the whole volume.",
-   "why": "The two lines on f. 13r once taken for its answer belong to another cipher (46v.11 + 13r.1, a misbound quire); no plaintext remains. Very short, single-use alphabet.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
-   "links": [
-    {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
-    },
-    {
-     "label": "f. 12v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0029.tif"
-    }
-   ],
-   "seen": "image",
-   "source": "Penn LJS 51 corpus work, targets/ljs51corpus/ (28 Nov 2026)",
-   "access": "online",
-   "vetting": {
-    "date": "2026-11-28",
-    "by": "Claude (cyphersolver session, LJS 51 corpus work in targets/ljs51corpus/)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "OPenn master TIFF https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0029.tif (2339 x 2959 px), read at 2-3x",
-     "extent": "f. 12v, lines 8-10: 41 signs in 10 word groups (6,5,4,5,4,5,2,4,6), first of two verses the compiler says are each in a different pen.",
-     "cipher": "Angular, lam-alif-like signs, combs and boxes, with dotted dividers; no decipherment on or with it."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
-     "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
-    },
-    "key_check": "No key in the volume or in print reads it; each cipher in LJS 51 has its own alphabet.",
-    "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "penn"
-  },
-  {
-   "id": 3940,
-   "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Two verses \"each in a different pen\", second cipher: Penn LJS 51, f. 12v lines 11-13",
-   "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 12v l.11-13 (OPenn image 0084_0029)",
-   "folio_note": "f. 12v, lines 11-13: 33 signs in 10 word groups (4,2,7,4,3,3,4,4,2), the second verse in a different pen (Arabic-letter-like and numeral-like signs).",
-   "cls": "B",
-   "status": "Unanswered after a recheck of ff. 12v-13v and a group-length search over the whole volume.",
-   "why": "Its supposed answer on f. 13r answers another cipher; no plaintext remains. Very short, single-use alphabet.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
-   "links": [
-    {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
-    },
-    {
-     "label": "f. 12v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0029.tif"
-    }
-   ],
-   "seen": "image",
-   "source": "Penn LJS 51 corpus work, targets/ljs51corpus/ (28 Nov 2026)",
-   "access": "online",
-   "vetting": {
-    "date": "2026-11-28",
-    "by": "Claude (cyphersolver session, LJS 51 corpus work in targets/ljs51corpus/)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "OPenn master TIFF https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0029.tif (2339 x 2959 px), read at 2-3x",
-     "extent": "f. 12v, lines 11-13: 33 signs in 10 word groups (4,2,7,4,3,3,4,4,2), the second verse in a different pen (Arabic-letter-like and numeral-like signs).",
-     "cipher": "Arabic-letter-like signs and numeral-like signs with dotted dividers; no decipherment on or with it."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
-     "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
-    },
-    "key_check": "No key in the volume or in print reads it; each cipher in LJS 51 has its own alphabet.",
-    "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "penn"
-  },
-  {
-   "id": 3941,
-   "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Cipher whose stated solution does not fit: Penn LJS 51, f. 3v l.12 to f. 4r l.2",
-   "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 3v l.12-13 and f. 4r l.1-2 (OPenn image 0084_0011)",
-   "folio_note": "f. 3v, lines 12-13 and f. 4r, lines 1-2: 42 signs; the compiler gives two verses on f. 4r l.4-7 as the plaintext, but neither verse fits the signs as a simple substitution (best fit 25 of 42 signs, chance level).",
-   "cls": "B",
-   "status": "Answered only in name: the plaintext written after it does not fit (targets/ljs51corpus/keys_eye/3v.12.json).",
-   "why": "The compiler's own plaintext does not decode it, so the cipher is not read: either the plaintext is another text or the system is not simple substitution. Short, single-use alphabet.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
-   "links": [
-    {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
-    },
-    {
-     "label": "f. 3v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0011.tif"
-    }
-   ],
-   "seen": "image",
-   "source": "Penn LJS 51 corpus work, targets/ljs51corpus/ (28 Nov 2026)",
-   "access": "online",
-   "vetting": {
-    "date": "2026-11-28",
-    "by": "Claude (cyphersolver session, LJS 51 corpus work in targets/ljs51corpus/)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "OPenn master TIFF https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0011.tif (2339 x 2959 px), read at 2-3x",
-     "extent": "f. 3v, lines 12-13 and f. 4r, lines 1-2: 42 signs; the compiler gives two verses on f. 4r l.4-7 as the plaintext, but neither verse fits the signs as a simple substitution (best fit 25 of 42 signs, chance level).",
-     "cipher": "Invented-sign alphabet with dividers; the plaintext offered on f. 4r does not fit as simple substitution."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
-     "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
-    },
-    "key_check": "The compiler's plaintext was tried as a known-plaintext key and fails (25 of 42 at best, chance level); no other key known.",
-    "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "penn"
+   "repository": "penn",
+   "outcome": "attempted, open"
   },
   {
    "id": 3942,
@@ -124357,69 +124128,492 @@
    "repository": "penn"
   },
   {
+   "id": 3951,
    "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
    "region": "Other",
-   "period": "unknown",
-   "cls": "B",
-   "importance": 2,
-   "access": "online",
-   "repository": "penn",
-   "id": 3943,
-   "title": "Seven-line cipher without a surviving answer, Penn LJS 51, f. 30v, lines 7–13",
-   "correspondents": "Shihāb al-Dīn to al-ʿAlāʾī, as identified in the corpus reading of the preceding line",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 30v, lines 7–13 (OPenn image 0084_0065)",
-   "folio_note": "Seven lines with 81 signs in 20 word groups, counted by eye on the master image.",
-   "status": "Open. The next leaf begins a different cipher with its own answer.",
-   "why": "A search of 1,034 passages in the volume found no plaintext matching the word groups. The closest candidate differs in nine of the twenty group lengths.",
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Short text with an inventory of 19 sign shapes and no matching plaintext or usable key.",
-   "verify": "Compare the sign inventory with the master and test candidate texts against the word groups and repeated signs.",
-   "source": "Penn LJS 51 corpus, chain 30v.7, master-image transcription and neighbouring-key test (27 Nov 2026).",
+   "cls": "C",
+   "seen": "image",
+   "source": "Newberry Library visit, 2 Dec 2026 (photographs)",
+   "access": "archive",
+   "year": 1854,
+   "date": "28 June - 9 Aug 1854",
+   "title": "Saavedra and the Philippine survey: draft papers of July-August 1854, parts in shorthand",
+   "correspondents": "Saavedra; Fortuny; Acha; Morata (names in the papers)",
+   "place": "Madrid",
+   "language": "Spanish",
+   "period": "1801-1900",
+   "shelfmark": "Newberry Library, Edward E. Ayer Manuscript Collection, VAULT Ayer MS 1425",
+   "folio_note": "Photographed 2 Dec 2026 (41 photos, kept off the repository): shorthand of 1 July, 6 July and 8 August, notes partly in shorthand, other papers plain; the backs of three leaves may be missing from the download",
+   "status": "Attempted 2 Dec 2026, open: the shorthand is Martí's printed system. The notes 072-077 follow Ayer MS 1424; the letters of 1 July, 6 July and 8 August are not read (phrases only). Not solved; gaps workable.",
+   "outcome": "attempted, open",
+   "why": "Same subject and period as Ayer MS 1297 (catalogue 848). Whether the writing system is the same is not checked.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from photographs, no solving attempted",
+   "verify": "Compare the 1 and 6 July shorthand with the report of 7 July 1854 (Ayer MS 1426) and the 8 August shorthand with the plain papers of 9 August; compare the signs with Ayer MS 1297.",
+   "prior_art": "open (checked 2 Dec 2026: no published reading of the shorthand found)",
    "links": [
     {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
+     "label": "Photo index, research/newberry_visit_2026-12-02/INDEX.md",
+     "href": "https://github.com/dbourdeau/cypher/blob/main/research/newberry_visit_2026-12-02/INDEX.md"
     },
     {
-     "label": "f. 30v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0065.tif"
-    },
-    {
-     "label": "Corpus study and open ciphers",
-     "href": "https://cyphersolver.com/ljs51corpus.html#open"
-    },
-    {
-     "label": "Sign inventory and f. 30r key test",
-     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/keys_eye/30v.7.json"
+     "label": "Newberry catalogue record (Alma 991329168805867)",
+     "href": "https://i-share-nby.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991329168805867&vid=01CARLI_NBY:CARLI_NBY"
     }
    ],
+   "ark": "",
+   "scored": "vetted",
    "vetting": {
-    "date": "2026-11-27",
-    "by": "Codex, from the deposited Penn LJS 51 corpus transcription and key comparison",
-    "verdict": "open",
+    "date": "2026-12-02",
+    "by": "claude session (Newberry visit)",
     "seen": {
      "kind": "scan",
-     "where": "OPenn master TIFF 0084_0065, f. 30v, transcribed in targets/ljs51corpus/chains_all.json and keys_eye/30v.7.json.",
-     "extent": "Seven lines with 81 signs in 20 word groups, counted by eye on the master image.",
-     "cipher": "Letter-like curls, zigzags, hooks and double strokes, separated by dotted stems."
+     "where": "Photographs by Daniel Bourdeau at the Newberry, 2 Dec 2026, photos 039-079 (local, not published)",
+     "extent": "Shorthand of 1 July (photos 047-054), 6 July (055) and 8 August (057-058, 060), notes partly in shorthand (071-077); backs of three leaves may be missing",
+     "cipher": "Shorthand-like writing among plain Spanish papers; no decipherment seen written with it in the photographs. May be ordinary Spanish shorthand rather than cipher."
     },
     "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "The corpus bibliography records the Penn descriptions and the edition of Ibn al-Durayhim’s Miftāḥ. It identifies no published decipherment of f. 30v.",
-     "literature": "The volume-wide searches documented in targets/ljs51corpus/prior_art_2.md and research/ljs51_pass/prior_art.md identified no reading for f. 30v."
+     "decode": "Not found on DECODE: record list read by API 2 Dec 2026, no Newberry, Philippine, Filipinas, Manila or Saavedra in the listed fields",
+     "tomokiyo": "Cryptiana crypto.htm page and blog search (Filipinas, Philippine), 2 Dec 2026: nothing found",
+     "lasry": "GL.htm searched 2 Dec 2026 for Philippine, Filipinas and Saavedra: nothing; web search nothing",
+     "edition": "No edition found. Newberry record cites Butler 1425 and Blair and Robertson 53, p. 387 (neither entry read). Related reports Ayer MS 1424 and 1426 are in digitised collections (Newberry, AM Digital); not compared",
+     "literature": "Web searches 2 Dec 2026 (title, shorthand, Ayer, HistoCrypt, Cryptologia): nothing on the shorthand"
     },
-    "key_check": "The key of 30r.4 was tested on the nine shared shapes. It yields no verified reading. No plaintext was identified in the corpus recheck.",
-    "duplicates": "Checked the catalogue and leads for LJS 51 and f. 30v. Entries 3938–3942 cover other passages. Chain 30v.7 is a distinct seven-line block."
+    "key_check": "No key held; no Spanish shorthand manual tested. Possible clear text in Ayer MS 1424/1426 and the 9 August papers, untested",
+    "duplicates": "known.py on the shelfmark, Saavedra, Fortuny and the commission: only this lead and the visit notes; catalogue 848 (Ayer MS 1297) is a different manuscript",
+    "verdict": "open"
    },
+   "repository": "newberry"
+  },
+  {
+   "id": 3952,
+   "counted": true,
+   "region": "England",
+   "cls": "C",
+   "seen": "image",
+   "source": "Newberry Library visit, 2 Dec 2026 (photographs)",
+   "access": "archive",
+   "year": 1600,
+   "date": "undated (16th or 17th century assumed; year used for sorting only)",
+   "title": "Augustine on the Psalms: owner's note 'in cipher' written backwards (Richard Cabel), f. 125r",
+   "correspondents": "Richard Cabel (owner)",
+   "place": "unknown",
+   "language": "unknown (English likely)",
+   "period": "1501-1600",
+   "shelfmark": "Newberry Library, VAULT folio Case MS 13, f. 125r",
+   "folio_note": "Three lines, about 50 signs, at the foot of f. 125r; photographed whole 2 Dec 2026 (photos not published); date not established",
+   "status": "Attempted 2 Dec 2026, unread (targets/cabel_case13): the writing is reversed; 'is on a' can be made out and fits English, the rest is not established. Smears hide several letters. The Newberry calls it an inscription in cipher; it may prove to be plain English written backwards.",
+   "why": "A short private note in cipher by a named owner of a medieval book.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from photographs, no solving attempted",
+   "verify": "Compare the signs with Cabel's inscriptions on ff. 72-73; see targets/cabel_case13/PLAN.md.",
+   "prior_art": "open (checked 2 Dec 2026: no published reading found)",
+   "links": [
+    {
+     "label": "Photo index, research/newberry_visit_2026-12-02/INDEX.md",
+     "href": "https://github.com/dbourdeau/cypher/blob/main/research/newberry_visit_2026-12-02/INDEX.md"
+    },
+    {
+     "label": "Digital Scriptorium DS18245",
+     "href": "https://search.digital-scriptorium.org/catalog/DS18245"
+    }
+   ],
+   "ark": "",
    "scored": "vetted",
-   "seen": "image"
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude session (Newberry visit)",
+    "seen": {
+     "kind": "scan",
+     "where": "Photographs by Daniel Bourdeau at the Newberry, 2 Dec 2026, photos 080-084 and 105-110 (local, not published)",
+     "extent": "Three lines, about 50 signs, f. 125r, with the show-through on the verso",
+     "cipher": "Reversed letters, some unclear or smeared; no decipherment seen on the photographed pages. Newberry: 'inscription in cipher by Cabel on f. 125'. May be plain mirror writing."
+    },
+    "prior_art": {
+     "decode": "Not found on DECODE: record list read by API 2 Dec 2026, no Newberry, Cabel or Cabil in the listed fields; older full records also without a hit",
+     "tomokiyo": "Cryptiana crypto.htm and site index, and blog search for Newberry and Cabell, 2 Dec 2026: nothing found",
+     "lasry": "GL.htm searched 2 Dec 2026 for Newberry, Cabel and Cabell: nothing; web search found nothing",
+     "edition": "Saenger 1989 (Newberry catalogue), Google Books excerpt: 'inscription in cipher by Cabel on f. 125', no reading in the excerpt; full entry not seen. Digital Scriptorium DS18245 the same",
+     "literature": "Web searches (HistoCrypt, Cryptologia, Forde Abbey manuscripts) and Crossref, 2 Dec 2026: no reading found"
+    },
+    "key_check": "No key held or known; Cabel's inscriptions on ff. 72-73 not yet compared sign by sign",
+    "duplicates": "known.py on 'Case MS 13', Cabel, Cabell, Ry Cabil, Newberry: only this lead and its sweep notes",
+    "verdict": "open"
+   },
+   "repository": "newberry",
+   "outcome": "attempted, open"
+  },
+  {
+   "id": 3953,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1816,
+   "date": "Chaitra Sudi 13, 1873 V.S. (catalogued as 1816)",
+   "title": "Letter of Rao Raja Lachhman Singh of Sikar, partly in code, about a loan for Nawab Amir Khan",
+   "correspondents": "Rao Raja Lachhman Singh to Purohit Ram Chandra",
+   "place": "Sikar, Rajasthan",
+   "language": "Rajasthani (not stated)",
+   "period": "1801-1900",
+   "shelfmark": "Collection of Purohit Swarup Narain, Sikar (owner read from OCR); National Register of Private Records no. 1, part III, item 1203",
+   "folio_note": "Sibling letters 1202, 1204, 1205 are listed without any mention of code. Present location of the collection not checked.",
+   "status": "The 1972 register says: \"A portion of the letter is in code language which could not be deciphered\".",
+   "why": "The only Indian item found that its own cataloguer calls undeciphered. Earlier Jaipur letters use simple letter swaps or number tables, so those are the first tests.",
+   "solvability": 3,
+   "difficulty": 2,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "Find where the collection is now; see the letter; measure the length of the code.",
+   "links": [
+    {
+     "href": "https://archive.org/details/mpl.352.387.54.nat.6058",
+     "label": "National Register of Private Records no. 1, part III (1972)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i01",
+    "seen": {
+     "kind": "not online",
+     "where": "National Register of Private Records no. 1, part III (1972), item 1203, read in the archive.org full text (mpl.352.387.54.nat.6058); the letter itself was not found online",
+     "extent": "unknown: the register says only \"a portion of the letter\"; the collection (Purohit Swarup Narain, Sikar) was not located",
+     "cipher": "Register item 1203: \"A portion of the letter is in code language which could not be deciphered\"; no decipherment is mentioned. Neighbouring items 1202, 1204 and 1205 carry no mention of code."
+    },
+    "searches": [
+     {
+      "query": "\"Rao Raja Lachhman Singh\" Sikar Amir Khan loan letter code deciphered Purohit Ram Chandra",
+      "result": "Only background on Lachhman Singh of Sikar and Amir Khan of Tonk (Amirnamah, Rajasthan History Congress); nothing on this letter, its code or a reading."
+     },
+     {
+      "query": "Rajasthan Sikar Shekhawati letters secret code language cipher Jaipur Maratha Pindari Amir Khan 1816 decipherment",
+      "result": "Background on Amir Khan only (Dawn, Leiden thesis, Jignasa article on the Amirnamah); no hit on any cipher or code in Shekhawati letters."
+     },
+     {
+      "query": "National Register of Private Records Rajasthan \"Purohit Swarup Narain\" Sikar collection letters Rao Raja Lachhman Singh",
+      "result": "The register entry itself is not indexed; only Tod and unrelated BL Khetri/Sikar files. No present location for the collection found."
+     }
+    ],
+    "prior_art": {
+     "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched Sikar, Lachhman Singh, Amir Khan, Purohit and the register item: only this lead and its sweep notes match.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Sikar, Lachhman, Amir Khan, Rajasthan, Pindari: no line matches, so the page does not list it. ",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Sikar, Lachhman, Amir Khan, Rajasthan, Jaipur: no line matches. ",
+     "edition": "The register is the only calendar of the collection and I read item 1203 and its neighbours (1198-1209) in full: it summarises the letter and states the code was not deciphered; it prints no text. No other edition of the Purohit papers found.",
+     "literature": "Three web searches (names; Sikar/Shekhawati code; the register) found no study or reading of a code in these letters."
+    },
+    "key_check": "No key anywhere: none held here, none on DECODE, none mentioned in the register. The earlier Jaipur letter-swap and number tables in the sweep key_leads.json are only first tests, not shown to apply. The letter could not be looked at.",
+    "duplicates": "known.py on Sikar, Lachhman Singh, Amir Khan: only this lead and the sweep notes; no catalogue entry or target for the Purohit collection.",
+    "verdict": "open"
+   },
+   "repository": "unidentified"
+  },
+  {
+   "id": 3955,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1781,
+   "date": "undated; neighbouring extract [?1781]",
+   "title": "Paul Benfield papers: an untranslated letter in cipher, with key",
+   "correspondents": "Paul Benfield papers; writer and addressee not noted",
+   "place": "Madras (not stated)",
+   "language": "English (not stated)",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Mss Eur C307/2",
+   "folio_note": "The letter is undated (Nd); [?1781] is the date of two separate extracts on shipbuilding and indigo in the same file, one partly in cipher, one followed by its translation into cipher.",
+   "status": "Catalogue: an untranslated letter in cipher \"with key\".",
+   "why": "Key is said to be with the letter, so a known-key reading rather than a break.",
+   "solvability": 4,
+   "difficulty": 1,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "See the letter and key.",
+   "links": [
+    {
+     "href": "https://searcharchives.bl.uk/?search_field=all_fields&q=Mss+Eur+C307%2F2",
+     "label": "British Library catalogue search"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i01",
+    "seen": {
+     "kind": "not online",
+     "where": "British Library catalogue record Mss Eur C307/2 (040-002265744), read by curl 2 Dec 2026; no digitised content",
+     "extent": "one undated letter, plus two [?1781] extracts on shipbuilding and indigo; length not stated",
+     "cipher": "Catalogue: \"Untranslated letter in cipher, with key. Nd\"; also \"Unidentified extract from letter, partly in cipher, about shipbuilding and the indigo trade. Another on the same subject, followed by its translation into cipher. [?1781]\"."
+    },
+    "searches": [
+     {
+      "query": "Paul Benfield papers \"Mss Eur C307\" cipher letter key Nawab of Arcot Macartney 1781",
+      "result": "Only the National Archives shelfmark line (letters to Benfield and Wraxall) and unrelated cipher pages; nothing on this cipher or a key."
+     },
+     {
+      "query": "Macartney Madras 1782 cipher Nawab Walajah Umdat-ul-Umara secret letter cypher deciphered Benfield Pigot",
+      "result": "Returned the same BL record and Macartney correspondence entries; no one is named as having deciphered the letter."
+     },
+     {
+      "query": "Paul Benfield Madras 1780s letter in cipher Nawab of Arcot Umdat ul Umara secret correspondence code deciphered historian",
+      "result": "No mention of Benfield or of this letter; general cipher articles only."
+     }
+    ],
+    "prior_art": {
+     "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched Benfield and C307: only this lead; the C307 hit is an unrelated image name.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Benfield, Madras, Macartney, Arcot, India: no line matches, so the page does not list it. ",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Benfield, Madras, Macartney, Arcot, India: no line matches. ",
+     "edition": "No calendar of the Benfield papers found. The Macartney correspondence of 1781-85 (Davies; Camden) could print copies of the Nawab correspondence in this file, but the letter is unidentified and undated, so it cannot be tied to an edition; not opened.",
+     "literature": "Three web searches (Benfield with C307; Macartney and the Nawab; Benfield and cipher): no study or decipherment."
+    },
+    "key_check": "Catalogue says the letter is \"with key\" in the same file; I could not look at it, so it was not tested. The file also holds an extract followed by its translation into cipher, a plaintext/ciphertext pair that is a crib if it can be seen.",
+    "duplicates": "known.py on Benfield, C307: only this lead. Lead 3954 (Anderson papers) is a different archive; the Macartney links are by period only.",
+    "verdict": "open",
+    "key_in_volume": "Mss Eur C307/2 \"with key\" (catalogue wording); not seen, not tested."
+   },
+   "repository": "bl"
+  },
+  {
+   "id": 3956,
+   "counted": true,
+   "region": "Other",
+   "source": "sweep_2026-12-02_india2",
+   "seen": "catalogue description only",
+   "score_note": "Scored from the BL catalogue record during the 2 Dec 2026 India pass 3 sweep (research/sweep_2026-12-02_india2/a_british_library/); not viewed",
+   "needs_archive_scan": "yes",
+   "access_note": "Not digitised on searcharchives.bl.uk (Digitised Content field empty, 2 Dec 2026); reading room or scan order.",
+   "year": 1768,
+   "date": "Aug-Nov 1768",
+   "title": "Bengal-Bombay Government correspondence, 'mostly in cypher' (IOR/H/332 pp. 665-7)",
+   "correspondents": "Bengal Government <-> Bombay Government",
+   "place": "Calcutta / Bombay",
+   "language": "English (presumed)",
+   "period": "1701-1800",
+   "shelfmark": "British Library, IOR/H/332 (Home Miscellaneous, 'Papers concerning Bombay', 2 vols), item (13) pp. 665-7",
+   "folio_note": "pp. 665-7 (3 pp.); whole volume 1708-1768",
+   "cls": "C",
+   "status": "Catalogue: '(13) pp. 665-7, Correspondence between Bengal and Bombay Governments, August to November 1768, Mostly in Cypher.' No decipherment or key mentioned in the record.",
+   "why": "Inter-presidency cipher traffic of the late Clive/Verelst period (Hyder Ali and Maratha affairs); no other 1768 inter-presidency cipher is known.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "verify": "Order IOR/H/332 pp. 665-7; look for the 1768 Company cypher (compare Mss Eur G37/7/20 lists of 1757 and IOR/Z/E/4/35/D136 'Cypher to be used in matters of consequence' 1768-83).",
+   "links": [
+    {
+     "label": "BL catalogue IOR/H/332",
+     "href": "https://searcharchives.bl.uk/catalog/040-000004385"
+    }
+   ],
+   "prior_art": "none found in BL catalogue full-text queries 'cypher' (2 Dec 2026); web search not run for this row; DECODE, Tomokiyo, Lasry not searched",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i01",
+    "seen": {
+     "kind": "not online",
+     "where": "British Library catalogue record IOR/H/332 (040-000004385), read by curl 2 Dec 2026; the lead notes the Digitised Content field is empty",
+     "extent": "pp. 665-7 (3 pages) of a two-volume Home Miscellaneous set; letters of Aug-Nov 1768",
+     "cipher": "Catalogue: \"(13) pp. 665-7, Correspondence between Bengal and Bombay Governments, August to November 1768, Mostly in Cypher.\""
+    },
+    "searches": [
+     {
+      "query": "Bengal Bombay Government correspondence 1768 \"in cypher\" IOR/H/332 Home Miscellaneous Papers concerning Bombay",
+      "result": "Only the catalogue record itself; no other description, calendar or study of the item."
+     },
+     {
+      "query": "East India Company cypher 1768 Bengal Select Committee Bombay Verelst Hyder Ali secret correspondence cipher key Fort William India House Correspondence 1767-1769",
+      "result": "No Company cipher key or study for 1768; related Hyder Ali entries and a BL index entry only."
+     },
+     {
+      "query": "Bombay Secret Consultations 1768 Bengal Select Committee letter in cypher Hyder Ali Marathas Bombay Government Bengal cipher decyphered 1768 Spencer Verelst",
+      "result": "Nothing on a decyphering; the BL Bombay Select Committee volumes for 1764-67 are noted as missing, nothing for 1768 cypher."
+     }
+    ],
+    "prior_art": {
+     "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched IOR/H/332, Bengal, Bombay, 1768: only this lead and the sweep notes.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Bengal, Bombay, 1768, Company, India: no line matches, so the page does not list it. ",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Bengal, Bombay, 1768, Company, India: no line matches. ",
+     "edition": "No printed calendar of IOR/H/332 found; the volume is a miscellany of Bombay papers and the 3-page item is only catalogued. Bombay Secret Proceedings and Forrest-type selections for 1768 may hold plain copies of the same letters; not opened.",
+     "literature": "Three web searches on the item, the 1768 Company cypher and the Bombay secret proceedings: no literature on this item or its decipherment."
+    },
+    "key_check": "No key seen. IOR/Z/E/4/35/D136 \"Despatches and Letters, Cypher to be used in matters of consequence\" (1768-83, one entry, not digitised; found by BL search 2 Dec 2026) is an index entry that points to the Company cypher of that date; its content was not seen, so it was not tested.",
+    "duplicates": "known.py on IOR/H/332, Bombay, Bengal, 1768: only this lead and sweep notes; no catalogue entry for the same item.",
+    "verdict": "open"
+   },
+   "repository": "bl"
+  },
+  {
+   "id": 3960,
+   "counted": true,
+   "region": "Other",
+   "source": "sweep_2026-12-02_india2",
+   "seen": "catalogue description only",
+   "score_note": "Scored from the BL catalogue record during the 2 Dec 2026 India pass 3 sweep (research/sweep_2026-12-02_india2/a_british_library/); not viewed",
+   "needs_archive_scan": "yes",
+   "access_note": "Not digitised on searcharchives.bl.uk (Digitised Content field empty, 2 Dec 2026); reading room or scan order.",
+   "year": 1757,
+   "date": "29 Oct 1757",
+   "title": "Luke Scrafton (Murshidabad) to Clive, payment of the troops, partly in cypher (Clive Collection)",
+   "correspondents": "Luke Scrafton -> Robert Clive (probably)",
+   "place": "Murshidabad",
+   "language": "English",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Mss Eur G37/23/3 ff.71-72",
+   "folio_note": "2 folios, 'Partly in cypher'",
+   "cls": "B",
+   "status": "Catalogue: 'Dated at Moorshedabad, concerning payment of the troops. Partly in cypher.' No decipherment noted. Sibling items in G37/8/4 are leads 1608 and 1939; the 1757 cypher lists are in G37/7/20.",
+   "why": "Same cipher family as the Plassey-period Watts letters; the G37/7/20 lists and the Watts cipher/translation pairs (G37/8/4 ff.2-53) can supply cribs.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 2,
+   "verify": "View G37/23/3 ff.71-72; compare cipher groups with G37/8/4 ff.2-53.",
+   "links": [
+    {
+     "label": "BL catalogue Mss Eur G37/23/3 ff.71-72",
+     "href": "https://searcharchives.bl.uk/catalog/041-000801905"
+    }
+   ],
+   "prior_art": "known.py: G37 siblings are catalogue 1608/1609 and lead 1939 (this folio not listed in them); web search not run for this item; DECODE, Tomokiyo, Lasry not searched",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i02",
+    "seen": {
+     "kind": "not online",
+     "where": "https://searcharchives.bl.uk/catalog/041-000801905 (Mss Eur G37/23/3 ff.71-72), read by curl 2 Dec 2026; Digitised Content field empty",
+     "extent": "2 folios, one letter, dated 29 Oct 1757; the share in cypher is not stated",
+     "cipher": "BL item record: 'Letter from Luke Scrafton ... Dated at Moorshedabad, concerning payment of the troops. Partly in cypher.' No images online (reading room only); no decipherment is mentioned in the record."
+    },
+    "prior_art": {
+     "decode": "known.py (searches the harvested DECODE dump and the repo) on 'G37', 'Scrafton', 'Clive': hits only catalogue 1608/1609 (other folios: G37/8/4, G37/9/1) and lead 1939 (duplicate of 1608); no DECODE record for G37/23/3.",
+     "tomokiyo": "unsolved.htm fetched and grepped 2 Dec 2026 for Clive, Scrafton, Plassey, Pigot, Madras, Persia: no match.",
+     "lasry": "GL.htm fetched and grepped 2 Dec 2026 for Clive, Scrafton, Plassey, Madras, Wellesley, Dundas, Harford Jones: no match (only an unrelated Persia item).",
+     "edition": "Opened on Internet Archive: Hill, Bengal in 1756-57 vols 2 and 3 (prints Watts and Scrafton letters to Apr-Jun 1757; no letter of 29 Oct 1757; doc 106 prints the key), Forrest Life of Lord Clive vol 2 (Scrafton letters of Jul and Oct 1757/1758 quoted, none of 29 Oct 1757 with cypher) and Malcolm Life of Clive: none prints this letter or a decipherment. No Clive correspondence calendar found online.",
+     "literature": "Web searches (Scrafton Clive Oct 1757 cipher; G37 + decipher) returned only BL/Archives Hub catalogue records; no study of the Scrafton cypher of Oct 1757 found."
+    },
+    "key_check": "A key for the Murshidabad Watts-Scrafton cypher is in print: Hill, Bengal in 1756-57 vol 3, doc 106 (from Orme India xiii p.3717) gives a number for each letter (a=19, b=15 ... z=36, &=21), 4 for a double letter, extra figures as nulls, and names as capitals A-G. G37/7/20 holds lists of numbered cyphers. Not tested: the images of G37/23/3 cannot be seen from here, and the Oct 1757 letter may use a later cypher.",
+    "key_held": "Hill 1905 vol 3 doc 106 (archive.org bengalin175657se03hilluoft), a monoalphabetic figure key for Watts/Scrafton at Murshidabad; not tested against this letter (no images).",
+    "key_in_volume": "Mss Eur G37/7/20 ff.1-13 (lists of cyphers) and G37/8/4 ff.2-53 (cipher/translation pairs for Watts) per catalogue 1608; not opened here.",
+    "duplicates": "known.py 'G37', 'Scrafton': catalogue 1608 covers G37/8/4 ff.54-67, 73-74 (Scrafton, one in cypher, Apr-Jun 1757) and 1609 covers G37/9/1; G37/23/3 ff.71-72 is a different letter (Oct 1757, payment of the troops). Not a duplicate.",
+    "searches": [
+     {
+      "query": "Scrafton Clive October 1757 Murshidabad letter cipher decipher payment of troops",
+      "result": "Only BL and Archives Hub catalogue records of G37 (including G37/8/4 ff.73-74 and G37/23/5 f.52); no decipherment or edition of the 29 Oct 1757 letter."
+     },
+     {
+      "query": "Hill Bengal in 1756-57 djvu text grep cypher/cipher for Scrafton",
+      "result": "Hill vol 3 doc 106 prints the Watts-Scrafton figure key; vols 2 and 3 print no Scrafton letter of Oct 1757 and no decipherment of any later one."
+     },
+     {
+      "query": "Forrest Life of Lord Clive vol 2 and Malcolm Life of Clive grep Scrafton cypher 1757",
+      "result": "Forrest quotes Scrafton letters of Jul 1757 and Oct 1758 but none partly in cypher of 29 Oct 1757; Malcolm vols 1 and 3 mention cyphers only in generic sentences."
+     },
+     {
+      "query": "cryptiana unsolved.htm and GL.htm grep Clive Scrafton Plassey",
+      "result": "No match in Tomokiyo's list or Lasry's GL list."
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "bl"
+  },
+  {
+   "id": 3966,
+   "counted": true,
+   "year": 1806,
+   "date": "1 Dec 1806",
+   "title": "Lord William Bentinck (Governor of Madras) -> Thomas Grenville, long letter in numerical code (one of at least half a dozen coded letters in a set of 12)",
+   "correspondents": "Lord William Bentinck -> Rt Hon Thomas Grenville",
+   "place": "Madras (Fort St George), as the paper has it; not stated in the specimen",
+   "language": "English (plaintext language of the specimen)",
+   "period": "1801-1900",
+   "shelfmark": "Imperial Library, Calcutta (now National Library of India, Kolkata), collection of twelve autograph Bentinck letters 1800-1828 to Grenville, Tierney and Lord Melville, 'got from London'; item shelfmark not stated. The 1 Dec 1806 item is called a copy that bears Bentinck's autograph. Present location not checked.",
+   "folio_note": "'Very long letter'; the paper prints one specimen of about 40 groups with clear words between them: 9, 59, 54, 67, 66, 9, 87, 74, 102, 112, 86, 37, 85, 9, 99, 76, 40, 100, 111, 120, 37, 55, 74, 54, 85, 9, 90, 66, 8, [clear: the last despatch which sailed from here on the 18th of October will have acquainted you with the] 53, 70, 85, 47, 79, 50, 84, 90, 37, 100. Groups run 8-120, so a nomenclator or word code; 9 recurs. 'Several pages in print' if reproduced. OCR digits not checked against the page.",
+   "cls": "C",
+   "status": "Printed in IHRC Proceedings of Meetings vol. XVIII (18th meeting, Mysore; IA metadata year 1942), paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', p. 114ff. Bhatnagar says half a dozen letters are in code, asks whether a key exists, and appeals to whoever works on Bentinck's private papers (then with Mr Philip Morrell in England; now at Nottingham). No decipherment printed. Not in DECODE/leads/catalogue by the repo's known.py (no hit for Bentinck+Grenville). Possibly related: Sir George Barlow -> Grenville 12 Feb 1807 numeric cipher (targets/barlow1807, catalogue 1245).",
+   "why": "Governor of Madras's private cipher letters to a former Foreign Secretary, written in the year of the Vellore mutiny; a second Grenville numeric code to compare with Barlow 1807.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the printed paper during the Dec 2026 India pass 3, part b_printed_english (research/sweep_2026-12-02_india2/b_printed_english); only a 40-group printed specimen seen, no images",
+   "verify": "Find the 12-letter set (Imperial Library, now National Library of India; ask whether the Bentinck letters survive there), and check the Bentinck papers at Nottingham (Pw Jb, Madras 1803-07) and Grenville's papers at the BL (Dropmore) for a key or a clear copy. Compare the specimen's groups with the Barlow 1807 key in targets/barlow1807. Test the printed specimen against the Barlow-to-Grenville 1807 scans (catalogue 1245).",
+   "links": [
+    {
+     "label": "IHRC Proceedings vol. XVIII, full text (IA, in.ernet.dli.2015.281556), search 'peculiar code'",
+     "href": "https://archive.org/details/in.ernet.dli.2015.281556"
+    },
+    {
+     "label": "Barlow to Grenville 1807 target in this repo (related Grenville numeric cipher)",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/231"
+    }
+   ],
+   "seen": "transcription",
+   "prior_art": "none found in web search of 2 Dec 2026 (Bentinck Grenville 1806 cipher, Dropmore papers, Bhatnagar); the HMC Dropmore volumes and the Nottingham catalogue were not searched.",
+   "needs_archive_scan": "yes",
+   "access_note": "Only the specimen is in print; the originals are in a library in Kolkata (not checked) and nothing is known to be online.",
+   "region": "Other",
+   "source": "sweep_2026-12-02_india2",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i03",
+    "seen": {
+     "kind": "transcription",
+     "where": "IHRC Proceedings of Meetings vol. XVIII, paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', archive.org in.ernet.dli.2015.281556, djvu text (offset about 388,000-390,100) read in context 2 Dec 2026",
+     "extent": "One specimen of about 40 number groups (9, 59, 54, 67, 66 ... 53, 70, 85, 47, 79, 50, 84, 90, 37, 100) is printed, with a clear-text run between the two blocks. Bhatnagar says the Bentinck-to-Grenville letter of 1 Dec 1806 is very long, 'goes on merely in figures', and that at least half a dozen letters of the twelve are in code.",
+     "cipher": "Editor's words: the letter 'has been written in peculiar code, a specimen of which is as follows'; the letter is a copy that bears Bentinck's autograph. The specimen mixes numbers 8-120 with the clear words 'the last despatch which sailed from here on the 18th of October will have acquainted you with the'. Bhatnagar did not decipher it: he asks whether a key exists and appeals to those with Bentinck's private papers. No decipherment is printed. The original (Imperial Library, Calcutta, now National Library of India) was not seen; only the printed specimen was. I decoded the specimen with the repo's Barlow 1807 key (targets/barlow1807/key.tsv, with 58=m, 80=c, 99=b) and got gibberish (vtavsvie..., vnrortuna), so it is not the same table."
+    },
+    "prior_art": {
+     "decode": "known.py run on Bentinck, Grenville, Madras (the harvested DECODE dump that known.py searches): no DECODE record for Bentinck to Grenville; the only Grenville hit is catalogue 1245 (Barlow 1807). The live DECODE site was not queried.",
+     "tomokiyo": "Web searches (3 on 2 Dec 2026) for Bentinck, Grenville and cipher turned up no cryptiana page on a Bentinck cipher letter; the earlier grep of cryptiana unsolved.htm for the names also found none.",
+     "lasry": "No Bentinck or Grenville item in Lasry's GL.htm list (earlier grep, 2 Dec 2026) and no Lasry paper on Madras Governor ciphers turned up in the web searches.",
+     "edition": "Opened the printed paper itself (no decipherment). Also opened HMC Dropmore (Grenville papers) vols VII, VIII, IX, X full text from archive.org and grepped Bentinck, Barlow and cipher: no 1806 Bentinck letter to Grenville is calendared and no decipherment appears. Not opened: Nottingham University Library catalogue for the Bentinck papers (Pw Jb, Governor of Madras 1803-07, 763 items), an archive catalogue not an edition.",
+     "literature": "Web searches: 'Bentinck Grenville 1806 Madras letter in cipher Bhatnagar Imperial Library', 'Bentinck papers Nottingham Pw Jb Madras 1806 cipher key Grenville Dropmore', 'Lord William Bentinck Thomas Grenville correspondence numerical code deciphered': no reading or study found; results were only catalogue records."
+    },
+    "key_check": "No key held. Barlow 1807's key (catalogue 1245, targets/barlow1807) was tested on the printed specimen and reads gibberish, so it is a different table, and the number range differs (8-120 here, 2-99 plus 4-digit groups in Barlow). A key or clear copy may be among the Bentinck papers at Nottingham (Pw Jb) or the Grenville papers at the BL; those catalogues were not opened and cannot be consulted from here.",
+    "duplicates": "known.py on Bentinck and Grenville: only catalogue 1245 (Barlow to Grenville 12 Feb 1807, scans on Commons), a different writer, date and cipher table (tested above), so not a duplicate; the other Bentinck hits are the Dutch Bentinck family.",
+    "searches": [
+     {
+      "query": "Bentinck Grenville 1806 Madras letter in cipher code Bhatnagar Imperial Library",
+      "result": "No page on Bhatnagar's letters or on a Bentinck cipher; only East India Company abstracts of Madras letters 1801-06 (login) and a Commons record of Barlow 1807."
+     },
+     {
+      "query": "Bentinck papers Nottingham Pw Jb Madras 1806 cipher key Grenville Dropmore",
+      "result": "Confirms Pw Jb holds Bentinck's Madras period (763 items, Nottingham); no mention of a cipher key or of Grenville letters in code."
+     },
+     {
+      "query": "Lord William Bentinck Thomas Grenville correspondence numerical code deciphered",
+      "result": "Nothing on Bentinck and Grenville ciphers or a decipherment; unrelated BL catalogue records of Grenville letters 1808-26."
+     },
+     {
+      "query": "HMC Dropmore vols VII-X full text (archive.org) grep Bentinck, cipher",
+      "result": "No 1806 Bentinck-to-Grenville letter calendared; Bentinck appears only in political passing mentions; no decipherment."
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "bl"
   }
  ]
 }

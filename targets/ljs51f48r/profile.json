@@ -203,6 +203,15 @@
    "kind": "verification",
    "what": "Identified the 62-sign continuation on f. 21r l.1–5. The original key assigns 59 occurrences; the two additional shapes account for three more. The corpus comparison found 44 positional matches at the end of the clear prose and at most 11 at any other offset.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "48r l.9 re-read on the OPenn image at 4x with the sign-list boxes drawn: the two signs before CR are Q W on the page (the crossed Q right of the W), not W Q. The cipher writes al-aknaf as the clear copy; the transposition slip of recheck_2x.md is withdrawn. ff. 48r-48v: 221 of 228 signs give the riddle's letter (96.9%), 2 surplus, 6 dropped; validation.tsv ar-mamluk -2.627 -> -2.615 per letter (null not rerun). Also: every lettered box of the 23 lines in the sign list checked against the transcription on the scan.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -234,12 +243,26 @@
    },
    "power": -2.715,
    "verdict": "pass",
-   "notes": "Ff. 48r–48v only. claimed per-occurrence score -2.627; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.715; blind-vs-blind rerun (null_blind.json): shuffled n = 60, mean -2.992, max -2.856; real blind best -2.658, descriptive z 4.5; 0 of 60 shuffle maxima reached the real maximum. The unequal restart budgets preclude a permutation p-value"
+   "notes": "Ff. 48r–48v only. claimed per-occurrence score -2.627; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.715; blind-vs-blind rerun (null_blind.json): shuffled n = 60, mean -2.992, max -2.856; real blind best -2.658, descriptive z 4.5; 0 of 60 shuffle maxima reached the real maximum. The unequal restart budgets preclude a permutation p-value 2 Dec 2026: Score -2.627 computed on the transcription before the 48r l.9 correction; with the corrected order validation.tsv scores -2.615 (docs/_validate.py Scorer); the random-key comparison was not rerun."
   },
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The annealer, given only the signs and an Arabic letter model, reached the text of the riddle; the clear copy on f. 21r was matched to it afterwards and the signs were aligned with that text to refine the letter assignments.",
+  "method_basis": "Primary part (ff. 48r–48v): the annealer, given only the signs and an Arabic letter model, reached the text of the riddle; the clear copy on f. 21r was matched to it afterwards and the signs were aligned with that text to refine the letter assignments. The 62-sign ending on f. 21r l.1–5 was read with that key and is a separate part (outcome.parts).",
+  "parts": [
+   {
+    "label": "ff. 48r–48v, the first 228 signs",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Annealing from random keys with the ar-mamluk letter model and no plaintext gave recognizable Arabic (one of 6 restarts); Brice Dudout's independent blind re-run reached the riddle in 7 of 11 restarts. The compiler's clear copy on f. 21r was identified from that output and then used: the final key and the 221-of-228 figure come from aligning the signs with the clear copy."
+   },
+   {
+    "label": "f. 21r l.1–5, the last 62 signs",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Read with the key recovered on ff. 48r–48v, which gives 59 of the 62 letters; the block was placed by a positional comparison with the end of the clear copy (44 matches there, at most 11 at any other offset), and the two added shapes W2 and EK take their values from the clear copy. No blind attack was run on these lines."
+   }
+  ],
   "contribution": [
    "transcription",
    "key recovered"
@@ -254,7 +277,7 @@
    "statistical test",
    "independent verification"
   ],
-  "notes": "The clear copy is the compiler’s solution of this cipher. The 220/228 alignment and the statistical validation cover ff. 48r–48v only. The continuation differs from the written copy in the closing clauses (reading.md).",
+  "notes": "The clear copy is the compiler’s solution of this cipher. The 221/228 alignment (220/228 before the 48r l.9 correction of 2 Dec 2026) and the statistical validation cover ff. 48r–48v only. The continuation differs from the written copy in the closing clauses (reading.md).",
   "key_file": "key.json",
   "texts": [
    {
@@ -271,7 +294,7 @@
      "by": "Claude (write-up session, a model's review, not a person's)",
      "reader_kind": "model",
      "date": "2026-11-27",
-     "note": "Review of the ff. 48r–48v portion only. Read as sentences against the clear copy on f. 21r (chain 20r.8) and its translation: every rhymed-prose clause builds; the seven slips are emended in [ ] from the clear copy, and three places follow the cipher against the record of the clear copy. Re-checked 27 Nov 2026 against the f. 21r image after Brice Dudout's review: the record misread ترميها, تحمد and جمّلها; the jammalaha emendation dropped. No Arabist has checked the reading yet."
+     "note": "Review of the ff. 48r–48v portion only. Read as sentences against the clear copy on f. 21r (chain 20r.8) and its translation: every rhymed-prose clause builds; the seven slips are emended in [ ] from the clear copy, and three places follow the cipher against the record of the clear copy. Re-checked 27 Nov 2026 against the f. 21r image after Brice Dudout's review: the record misread ترميها, تحمد and جمّلها; the jammalaha emendation dropped. No Arabist has checked the reading yet. [Superseded 2 Dec 2026: the الاكانف slip is withdrawn (48r l.9 reads Q W on the page), so six slips are emended; NOTES.md, Correction.]"
     },
     "summary": "A riddle in rhymed prose (the fourth enciphered piece of the series), which the compiler writes in clear on f. 21r: something soft of sides and wide of flanks that visits at night and leaves at dawn, counted among the bliss of Paradise and spread out 'by a permitted contract'. The compiler gives the answer as the raised couches (furush marfūʿa) of Sūrat al-Wāqiʿa. It closes by telling the reader to give thanks on settling there."
    }
