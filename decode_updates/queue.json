@@ -3921,7 +3921,7 @@
     "R8495": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Partly deciphered with the key of the glossed Cobham letters in the same volume (alphabet from the R8489 f. 78r gloss; Brice Dudout, 13 Nov 2026): every cipher word transcribed sign by sign, 7 of 38 cipher words sure (5 more probable, 5 restored). Transcription targets/cobham1588/dudout/frozen/R8495_chiffre.tsv (letter notation, see its header).",
+     "note": "Partly deciphered with the key of the glossed Cobham letters in the same volume (alphabet from the R8489 f. 78r gloss; Brice Dudout, 13 Nov 2026): every cipher word transcribed sign by sign, 7 of 38 cipher words sure (5 more probable, 5 restored). Transcription targets/cobham1588/dudout/frozen/R8495_chiffre.tsv (letter notation, see its header). 3 Dec 2026: an independent reading by Fable (Anthropic API) reads run R07 as 'letters' (probable): 13 of 38 by sense, sure unchanged at 7.",
      "reading": [
       {
        "file": "targets/cobham1588/READING.md",
@@ -3936,7 +3936,7 @@
     "R8496": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Partly deciphered with the key of the glossed Cobham letters in the same volume (alphabet from the R8489 f. 78r gloss; Brice Dudout, 13 Nov 2026): every cipher word transcribed sign by sign, 7 of 30 cipher words sure (11 more probable, 1 restored). Transcription targets/cobham1588/dudout/frozen/R8496_chiffre.tsv (letter notation, see its header).",
+     "note": "Partly deciphered with the key of the glossed Cobham letters in the same volume (alphabet from the R8489 f. 78r gloss; Brice Dudout, 13 Nov 2026, recounted 3 Dec 2026 after his adjudication of PR #1140 and a blind shape plate): every cipher word of f. 96v transcribed sign by sign, 10 of 32 cipher words sure (16 more probable, 1 restored, 5 unresolved; 7 of 30 on 13 Nov). New sure words: Ihon, Ladi, Roper (clear postscript 'w^t hym comyth one roper'). f. 97r is blank. Transcription targets/cobham1588/dudout/frozen/R8496_chiffre.tsv (letter notation, see its header); f. 96r (clear) not transcribed.",
      "reading": [
       {
        "file": "targets/cobham1588/READING.md",
@@ -11483,7 +11483,9 @@
   "cistarelli1520": {
    "writeup": "https://cyphersolver.com/cistarelli1520.html",
    "key": {
-    "none": "no numeric key of the Este chancery 1490-1550 on DECODE or in print; a ciphertext-only anneal gives fragments only"
+    "file": "targets/cistarelli1520/dudout/fable-0312/key.tsv",
+    "lang": "Italian",
+    "how": "step-of-five table of Chimdindu Denalex Orakwue (issue #843, 21 Nov 2026), extended by values from an independent reading by Fable (probable only); not validated on unseen text"
    },
    "fields": {},
    "records": {
@@ -11494,11 +11496,10 @@
       "cipher_type": "two-digit figure cipher (homophonic), mixed with clear text",
       "city": "Eger"
      },
-     "note": "Alfonso Cistarelli to Cardinal Ippolito I d'Este, Eger, 25 Jul 1520 (ASMo Ungheria b. 4/26 no. 3; Vestigia 1904). P1 and P3 clear, P4 address; cipher on P2: 584 two-digit groups (mostly ending in 5 or 0) and 83 other signs. 'Partially' reflects the clear text only. Ciphertext-only anneal beats a shuffled control but gives fragments; cribs do not land; a second reading disagrees on 13 of 92 groups. Attempted 21 Sept and 2 Oct 2026, not read; transcription attached.",
-     "reading": null,
-     "reading_not_needed": true,
+     "note": "Alfonso Cistarelli to Cardinal Ippolito I d'Este, Eger, 25 Jul 1520 (ASMo Ungheria b. 4/26 no. 3; Vestigia 1904). P1 and P3 clear, P4 address; cipher on P2: 584 two-digit groups (mostly ending in 5 or 0) and 83 other signs. Key: the letters are numbered in steps of five (a = 5 ... t = 95; Orakwue, issue #843). Read in part (Brice Dudout, with Claude, 3 Dec 2026, PR #1212): 86 of 162 cipher words sure (53.1%), 59 probable (values beyond the table from an independent reading by Fable, not checked on the image), 2 restored, 15 unresolved: Cistarelli holds about 2,000 ducats in coin to change into gold at the fair. A second letter in the same cipher, V1908 (Krakow, 14 Oct 1520, to Alfonso I, not on DECODE), gives 7 probable words on two lines. Transcription T5 attached (r1137_transcription.txt is the 2 Oct version).",
+     "reading": "decryptions/R1137.txt",
      "transcription": [
-      "targets/cistarelli1520/r1137_transcription.txt"
+      "targets/cistarelli1520/dudout/fable-0312/T5.txt"
      ],
      "sent": false
     }
@@ -16584,6 +16585,9 @@
   },
   "saavedra1854": {
    "skip": "Not a DECODE record: Newberry shorthand manuscript, no DECODE entry involved"
+  },
+  "ercole1544": {
+   "skip": "Not on DECODE: the letters are in the Biblioteca Estense (Autografoteca Campori), with no DECODE record to correct; nothing to send"
   }
  }
 }
