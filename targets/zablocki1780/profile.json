@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "target": "zablocki1780",
+ "title": "Bernard Zabłocki (Berlin) to King Stanisław August, cipher despatches 1780-1794 (catalogue 422-427)",
+ "documents": [
+  {
+   "id": "zabpop-despatches",
+   "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 13, 14, 19, 20, 21, 423",
+   "date": "1780-1794",
+   "year": 1787,
+   "country": "Poland",
+   "route": "Berlin -> Warsaw",
+   "language": "unknown",
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": ["unknown"],
+    "source": "Contributor reports Warsaw chancery clear copies in Zbiór Popielów 372-373 (NOTES.md); not filed here."
+   },
+   "length": {"tokens": "unknown", "distinct": "unknown", "unit": "unknown", "measured": false},
+   "transcription": {"by": "unknown", "source": "none filed in this folder", "image_quality": "unknown", "notes": "No transcription is filed yet; the folder is a hold (PR #1216)."}
+  }
+ ],
+ "system": {
+  "types": ["unknown"],
+  "summary": "Numerical code of the Polish minister-resident in Berlin (per NOTES.md); structure not documented in this folder.",
+  "symbol_kind": "digits",
+  "distinct_symbols": "unknown",
+  "diacritics": {"used": "unknown"},
+  "homophones": {"used": "unknown"},
+  "nomenclator": {"present": "unknown"},
+  "nulls": {"present": "unknown"},
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "unknown",
+  "notes": "Keys in the same fonds per the catalogue entries: ZbPop 445/452, 453-454 (not tested here)."
+ },
+ "conditions": {
+  "prior_solution": {"exists": "unknown", "where": "Szachno solved 14 keys of the Stanisław August period in 1937 (Archeion 16, p. 156), not itemised in print; AGAD and the Czartoryski Library asked by the contributor on 3 Dec 2026.", "found": "unknown", "used": "unknown"},
+  "inputs": [],
+  "attack": "unknown",
+  "human_role": "unknown",
+  "models": ["unknown"],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03"
+ },
+ "solution": [
+  {"kind": "access", "date": "2026-12-03", "what": "Hold filed by Malcolm McBratney (PR #1216): NOTES.md only. Contributor reports a key recovered in part from adjacent plaintext and tested on held-out despatches, with evidence in a restricted Zenodo deposit (doi 10.5281/zenodo.24784602); no key, transcription or figure is filed here, so nothing is checked.", "result": "unknown"}
+ ],
+ "outcome": {
+  "method": "unknown",
+  "method_basis": "Nothing filed in this folder to check; the contributor's claim (key recovered in part from adjacent plaintext) awaits the full filing.",
+  "contribution": ["unknown"],
+  "class": "not read",
+  "fraction_read": "unknown",
+  "verification": ["none"],
+  "credits": [
+   {"who": "mcbratney", "role": "solution", "note": "Hold only; claims a partial key from the Warsaw clear copies, not yet filed or checked.", "date": "2026-12-03", "source": "PR #1216", "published": false}
+  ],
+  "notes": "Status: in progress (NOTES.md). Minimal profile written at review (round 5) from NOTES.md; every value not in the folder is unknown."
+ }
+}
