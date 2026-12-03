@@ -479,3 +479,7 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 ## India secret writing (2 Dec 2026, `sweep_2026-12-02_india`)
 - **Swept, 3 leads (unvetted), 8 key leads:** Internet Archive full text (88 phrases and the Rajasthan books), OPenn Indic TEI, Wellcome, British Library catalogue terms, EAP023 Mahanubhava volumes 479 and 480 (sampled; 479 has sakala, known key), Metzger's Jaipur letters (read).
 - **Not done:** Rajasthan State Archives kharitas, BORI/Deccan, BISM, Patan, Koba (no working search), IGNCA, vHMML; NGMCP (155,013 records; the script query is invalid, as even "tantra" gave 0); EAP and BL hit lists mostly unread; CUDL terms beyond `cipher` (WAF).
+
+## India ciphertext correspondence, pass 3 (2 Dec 2026, `sweep_2026-12-02_india2`)
+- **Swept, 24 leads (3956-3979), 25 key leads:** BL catalogue (every cypher/cipher hit), about 550 printed-volume texts, Dutch VOC index, Hatalkar and other printed French and Maratha sources, Persian and Rajasthani catalogues, Abhilekh Patal keyword lists (partly), NGMCP titles. Vetted: 3957, 3959, 3966.
+- **Not done:** EAP and QDL (human check, needs the user in Chrome), Abhilekh Patal `keywords=cipher` p. 41+, ANOM/BnF/FranceArchives, Sri Lanka, Rigsarkivet Tranquebar, Rajasthan State Archives, Poona Residency originals; see the folder README.

@@ -57,7 +57,7 @@ OVERRIDE = {
     'reading_audit': 'analysis', 'routes': 'analysis',
     'central_archives': CROSS, 'chrome_pass_2026-11': CROSS, 'founders_emlo': CROSS,
     'browser_pass_oenb_basel_geneva': DE, 'swiss_austrian': DE, 'nara_military': US,
-    'sweep_2026-12-02_india': ASIA, 'sweep_2026-11_A_halfdone': CROSS, 'sweep_2026-11_B_unswept_south': CROSS, 'sweep_2026-11_D_east_north': CROSS,
+    'sweep_2026-12-02_india': ASIA, 'sweep_2026-12-02_india2': ASIA, 'sweep_2026-11_A_halfdone': CROSS, 'sweep_2026-11_B_unswept_south': CROSS, 'sweep_2026-11_D_east_north': CROSS,
     'sweep_2026-11_malta_nordic_baltic': SC, 'sweep_2026-11_baltic_hungary_chrome': CROSS,
     'sweep_2026-11_turin_genoa_naples': IT, 'sweep_2026-11_africa_us_remainder': CROSS,
     'sweep_2026-11-11_us_uk_leftovers': CROSS, 'sweep_2026-11_hab_swiss_german_libs': DE,

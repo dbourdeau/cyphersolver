@@ -124254,6 +124254,374 @@
    },
    "repository": "newberry",
    "outcome": "attempted, open"
+  },
+  {
+   "id": 3953,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1816,
+   "date": "Chaitra Sudi 13, 1873 V.S. (catalogued as 1816)",
+   "title": "Letter of Rao Raja Lachhman Singh of Sikar, partly in code, about a loan for Nawab Amir Khan",
+   "correspondents": "Rao Raja Lachhman Singh to Purohit Ram Chandra",
+   "place": "Sikar, Rajasthan",
+   "language": "Rajasthani (not stated)",
+   "period": "1801-1900",
+   "shelfmark": "Collection of Purohit Swarup Narain, Sikar (owner read from OCR); National Register of Private Records no. 1, part III, item 1203",
+   "folio_note": "Sibling letters 1202, 1204, 1205 are listed without any mention of code. Present location of the collection not checked.",
+   "status": "The 1972 register says: \"A portion of the letter is in code language which could not be deciphered\".",
+   "why": "The only Indian item found that its own cataloguer calls undeciphered. Earlier Jaipur letters use simple letter swaps or number tables, so those are the first tests.",
+   "solvability": 3,
+   "difficulty": 2,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "Find where the collection is now; see the letter; measure the length of the code.",
+   "links": [
+    {
+     "href": "https://archive.org/details/mpl.352.387.54.nat.6058",
+     "label": "National Register of Private Records no. 1, part III (1972)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i01",
+    "seen": {
+     "kind": "not online",
+     "where": "National Register of Private Records no. 1, part III (1972), item 1203, read in the archive.org full text (mpl.352.387.54.nat.6058); the letter itself was not found online",
+     "extent": "unknown: the register says only \"a portion of the letter\"; the collection (Purohit Swarup Narain, Sikar) was not located",
+     "cipher": "Register item 1203: \"A portion of the letter is in code language which could not be deciphered\"; no decipherment is mentioned. Neighbouring items 1202, 1204 and 1205 carry no mention of code."
+    },
+    "searches": [
+     {
+      "query": "\"Rao Raja Lachhman Singh\" Sikar Amir Khan loan letter code deciphered Purohit Ram Chandra",
+      "result": "Only background on Lachhman Singh of Sikar and Amir Khan of Tonk (Amirnamah, Rajasthan History Congress); nothing on this letter, its code or a reading."
+     },
+     {
+      "query": "Rajasthan Sikar Shekhawati letters secret code language cipher Jaipur Maratha Pindari Amir Khan 1816 decipherment",
+      "result": "Background on Amir Khan only (Dawn, Leiden thesis, Jignasa article on the Amirnamah); no hit on any cipher or code in Shekhawati letters."
+     },
+     {
+      "query": "National Register of Private Records Rajasthan \"Purohit Swarup Narain\" Sikar collection letters Rao Raja Lachhman Singh",
+      "result": "The register entry itself is not indexed; only Tod and unrelated BL Khetri/Sikar files. No present location for the collection found."
+     }
+    ],
+    "prior_art": {
+     "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched Sikar, Lachhman Singh, Amir Khan, Purohit and the register item: only this lead and its sweep notes match.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Sikar, Lachhman, Amir Khan, Rajasthan, Pindari: no line matches, so the page does not list it. ",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Sikar, Lachhman, Amir Khan, Rajasthan, Jaipur: no line matches. ",
+     "edition": "The register is the only calendar of the collection and I read item 1203 and its neighbours (1198-1209) in full: it summarises the letter and states the code was not deciphered; it prints no text. No other edition of the Purohit papers found.",
+     "literature": "Three web searches (names; Sikar/Shekhawati code; the register) found no study or reading of a code in these letters."
+    },
+    "key_check": "No key anywhere: none held here, none on DECODE, none mentioned in the register. The earlier Jaipur letter-swap and number tables in the sweep key_leads.json are only first tests, not shown to apply. The letter could not be looked at.",
+    "duplicates": "known.py on Sikar, Lachhman Singh, Amir Khan: only this lead and the sweep notes; no catalogue entry or target for the Purohit collection.",
+    "verdict": "open"
+   },
+   "repository": "unidentified"
+  },
+  {
+   "id": 3955,
+   "counted": true,
+   "region": "Other",
+   "cls": "A",
+   "importance": 2,
+   "source": "sweep_2026-12-02_india",
+   "needs_archive_scan": "yes",
+   "seen": "catalogue description only",
+   "score_note": "Description-only scoring, 2 Dec 2026",
+   "year": 1781,
+   "date": "undated; neighbouring extract [?1781]",
+   "title": "Paul Benfield papers: an untranslated letter in cipher, with key",
+   "correspondents": "Paul Benfield papers; writer and addressee not noted",
+   "place": "Madras (not stated)",
+   "language": "English (not stated)",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Mss Eur C307/2",
+   "folio_note": "The letter is undated (Nd); [?1781] is the date of two separate extracts on shipbuilding and indigo in the same file, one partly in cipher, one followed by its translation into cipher.",
+   "status": "Catalogue: an untranslated letter in cipher \"with key\".",
+   "why": "Key is said to be with the letter, so a known-key reading rather than a break.",
+   "solvability": 4,
+   "difficulty": 1,
+   "prior_art": "Vetted 2 Dec 2026: see vetting block.",
+   "verify": "See the letter and key.",
+   "links": [
+    {
+     "href": "https://searcharchives.bl.uk/?search_field=all_fields&q=Mss+Eur+C307%2F2",
+     "label": "British Library catalogue search"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i01",
+    "seen": {
+     "kind": "not online",
+     "where": "British Library catalogue record Mss Eur C307/2 (040-002265744), read by curl 2 Dec 2026; no digitised content",
+     "extent": "one undated letter, plus two [?1781] extracts on shipbuilding and indigo; length not stated",
+     "cipher": "Catalogue: \"Untranslated letter in cipher, with key. Nd\"; also \"Unidentified extract from letter, partly in cipher, about shipbuilding and the indigo trade. Another on the same subject, followed by its translation into cipher. [?1781]\"."
+    },
+    "searches": [
+     {
+      "query": "Paul Benfield papers \"Mss Eur C307\" cipher letter key Nawab of Arcot Macartney 1781",
+      "result": "Only the National Archives shelfmark line (letters to Benfield and Wraxall) and unrelated cipher pages; nothing on this cipher or a key."
+     },
+     {
+      "query": "Macartney Madras 1782 cipher Nawab Walajah Umdat-ul-Umara secret letter cypher deciphered Benfield Pigot",
+      "result": "Returned the same BL record and Macartney correspondence entries; no one is named as having deciphered the letter."
+     },
+     {
+      "query": "Paul Benfield Madras 1780s letter in cipher Nawab of Arcot Umdat ul Umara secret correspondence code deciphered historian",
+      "result": "No mention of Benfield or of this letter; general cipher articles only."
+     }
+    ],
+    "prior_art": {
+     "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched Benfield and C307: only this lead; the C307 hit is an unrelated image name.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Benfield, Madras, Macartney, Arcot, India: no line matches, so the page does not list it. ",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Benfield, Madras, Macartney, Arcot, India: no line matches. ",
+     "edition": "No calendar of the Benfield papers found. The Macartney correspondence of 1781-85 (Davies; Camden) could print copies of the Nawab correspondence in this file, but the letter is unidentified and undated, so it cannot be tied to an edition; not opened.",
+     "literature": "Three web searches (Benfield with C307; Macartney and the Nawab; Benfield and cipher): no study or decipherment."
+    },
+    "key_check": "Catalogue says the letter is \"with key\" in the same file; I could not look at it, so it was not tested. The file also holds an extract followed by its translation into cipher, a plaintext/ciphertext pair that is a crib if it can be seen.",
+    "duplicates": "known.py on Benfield, C307: only this lead. Lead 3954 (Anderson papers) is a different archive; the Macartney links are by period only.",
+    "verdict": "open",
+    "key_in_volume": "Mss Eur C307/2 \"with key\" (catalogue wording); not seen, not tested."
+   },
+   "repository": "bl"
+  },
+  {
+   "id": 3956,
+   "counted": true,
+   "region": "Other",
+   "source": "sweep_2026-12-02_india2",
+   "seen": "catalogue description only",
+   "score_note": "Scored from the BL catalogue record during the 2 Dec 2026 India pass 3 sweep (research/sweep_2026-12-02_india2/a_british_library/); not viewed",
+   "needs_archive_scan": "yes",
+   "access_note": "Not digitised on searcharchives.bl.uk (Digitised Content field empty, 2 Dec 2026); reading room or scan order.",
+   "year": 1768,
+   "date": "Aug-Nov 1768",
+   "title": "Bengal-Bombay Government correspondence, 'mostly in cypher' (IOR/H/332 pp. 665-7)",
+   "correspondents": "Bengal Government <-> Bombay Government",
+   "place": "Calcutta / Bombay",
+   "language": "English (presumed)",
+   "period": "1701-1800",
+   "shelfmark": "British Library, IOR/H/332 (Home Miscellaneous, 'Papers concerning Bombay', 2 vols), item (13) pp. 665-7",
+   "folio_note": "pp. 665-7 (3 pp.); whole volume 1708-1768",
+   "cls": "C",
+   "status": "Catalogue: '(13) pp. 665-7, Correspondence between Bengal and Bombay Governments, August to November 1768, Mostly in Cypher.' No decipherment or key mentioned in the record.",
+   "why": "Inter-presidency cipher traffic of the late Clive/Verelst period (Hyder Ali and Maratha affairs); no other 1768 inter-presidency cipher is known.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "verify": "Order IOR/H/332 pp. 665-7; look for the 1768 Company cypher (compare Mss Eur G37/7/20 lists of 1757 and IOR/Z/E/4/35/D136 'Cypher to be used in matters of consequence' 1768-83).",
+   "links": [
+    {
+     "label": "BL catalogue IOR/H/332",
+     "href": "https://searcharchives.bl.uk/catalog/040-000004385"
+    }
+   ],
+   "prior_art": "none found in BL catalogue full-text queries 'cypher' (2 Dec 2026); web search not run for this row; DECODE, Tomokiyo, Lasry not searched",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i01",
+    "seen": {
+     "kind": "not online",
+     "where": "British Library catalogue record IOR/H/332 (040-000004385), read by curl 2 Dec 2026; the lead notes the Digitised Content field is empty",
+     "extent": "pp. 665-7 (3 pages) of a two-volume Home Miscellaneous set; letters of Aug-Nov 1768",
+     "cipher": "Catalogue: \"(13) pp. 665-7, Correspondence between Bengal and Bombay Governments, August to November 1768, Mostly in Cypher.\""
+    },
+    "searches": [
+     {
+      "query": "Bengal Bombay Government correspondence 1768 \"in cypher\" IOR/H/332 Home Miscellaneous Papers concerning Bombay",
+      "result": "Only the catalogue record itself; no other description, calendar or study of the item."
+     },
+     {
+      "query": "East India Company cypher 1768 Bengal Select Committee Bombay Verelst Hyder Ali secret correspondence cipher key Fort William India House Correspondence 1767-1769",
+      "result": "No Company cipher key or study for 1768; related Hyder Ali entries and a BL index entry only."
+     },
+     {
+      "query": "Bombay Secret Consultations 1768 Bengal Select Committee letter in cypher Hyder Ali Marathas Bombay Government Bengal cipher decyphered 1768 Spencer Verelst",
+      "result": "Nothing on a decyphering; the BL Bombay Select Committee volumes for 1764-67 are noted as missing, nothing for 1768 cypher."
+     }
+    ],
+    "prior_art": {
+     "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched IOR/H/332, Bengal, Bombay, 1768: only this lead and the sweep notes.",
+     "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Bengal, Bombay, 1768, Company, India: no line matches, so the page does not list it. ",
+     "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Bengal, Bombay, 1768, Company, India: no line matches. ",
+     "edition": "No printed calendar of IOR/H/332 found; the volume is a miscellany of Bombay papers and the 3-page item is only catalogued. Bombay Secret Proceedings and Forrest-type selections for 1768 may hold plain copies of the same letters; not opened.",
+     "literature": "Three web searches on the item, the 1768 Company cypher and the Bombay secret proceedings: no literature on this item or its decipherment."
+    },
+    "key_check": "No key seen. IOR/Z/E/4/35/D136 \"Despatches and Letters, Cypher to be used in matters of consequence\" (1768-83, one entry, not digitised; found by BL search 2 Dec 2026) is an index entry that points to the Company cypher of that date; its content was not seen, so it was not tested.",
+    "duplicates": "known.py on IOR/H/332, Bombay, Bengal, 1768: only this lead and sweep notes; no catalogue entry for the same item.",
+    "verdict": "open"
+   },
+   "repository": "bl"
+  },
+  {
+   "id": 3960,
+   "counted": true,
+   "region": "Other",
+   "source": "sweep_2026-12-02_india2",
+   "seen": "catalogue description only",
+   "score_note": "Scored from the BL catalogue record during the 2 Dec 2026 India pass 3 sweep (research/sweep_2026-12-02_india2/a_british_library/); not viewed",
+   "needs_archive_scan": "yes",
+   "access_note": "Not digitised on searcharchives.bl.uk (Digitised Content field empty, 2 Dec 2026); reading room or scan order.",
+   "year": 1757,
+   "date": "29 Oct 1757",
+   "title": "Luke Scrafton (Murshidabad) to Clive, payment of the troops, partly in cypher (Clive Collection)",
+   "correspondents": "Luke Scrafton -> Robert Clive (probably)",
+   "place": "Murshidabad",
+   "language": "English",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Mss Eur G37/23/3 ff.71-72",
+   "folio_note": "2 folios, 'Partly in cypher'",
+   "cls": "B",
+   "status": "Catalogue: 'Dated at Moorshedabad, concerning payment of the troops. Partly in cypher.' No decipherment noted. Sibling items in G37/8/4 are leads 1608 and 1939; the 1757 cypher lists are in G37/7/20.",
+   "why": "Same cipher family as the Plassey-period Watts letters; the G37/7/20 lists and the Watts cipher/translation pairs (G37/8/4 ff.2-53) can supply cribs.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 2,
+   "verify": "View G37/23/3 ff.71-72; compare cipher groups with G37/8/4 ff.2-53.",
+   "links": [
+    {
+     "label": "BL catalogue Mss Eur G37/23/3 ff.71-72",
+     "href": "https://searcharchives.bl.uk/catalog/041-000801905"
+    }
+   ],
+   "prior_art": "known.py: G37 siblings are catalogue 1608/1609 and lead 1939 (this folio not listed in them); web search not run for this item; DECODE, Tomokiyo, Lasry not searched",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i02",
+    "seen": {
+     "kind": "not online",
+     "where": "https://searcharchives.bl.uk/catalog/041-000801905 (Mss Eur G37/23/3 ff.71-72), read by curl 2 Dec 2026; Digitised Content field empty",
+     "extent": "2 folios, one letter, dated 29 Oct 1757; the share in cypher is not stated",
+     "cipher": "BL item record: 'Letter from Luke Scrafton ... Dated at Moorshedabad, concerning payment of the troops. Partly in cypher.' No images online (reading room only); no decipherment is mentioned in the record."
+    },
+    "prior_art": {
+     "decode": "known.py (searches the harvested DECODE dump and the repo) on 'G37', 'Scrafton', 'Clive': hits only catalogue 1608/1609 (other folios: G37/8/4, G37/9/1) and lead 1939 (duplicate of 1608); no DECODE record for G37/23/3.",
+     "tomokiyo": "unsolved.htm fetched and grepped 2 Dec 2026 for Clive, Scrafton, Plassey, Pigot, Madras, Persia: no match.",
+     "lasry": "GL.htm fetched and grepped 2 Dec 2026 for Clive, Scrafton, Plassey, Madras, Wellesley, Dundas, Harford Jones: no match (only an unrelated Persia item).",
+     "edition": "Opened on Internet Archive: Hill, Bengal in 1756-57 vols 2 and 3 (prints Watts and Scrafton letters to Apr-Jun 1757; no letter of 29 Oct 1757; doc 106 prints the key), Forrest Life of Lord Clive vol 2 (Scrafton letters of Jul and Oct 1757/1758 quoted, none of 29 Oct 1757 with cypher) and Malcolm Life of Clive: none prints this letter or a decipherment. No Clive correspondence calendar found online.",
+     "literature": "Web searches (Scrafton Clive Oct 1757 cipher; G37 + decipher) returned only BL/Archives Hub catalogue records; no study of the Scrafton cypher of Oct 1757 found."
+    },
+    "key_check": "A key for the Murshidabad Watts-Scrafton cypher is in print: Hill, Bengal in 1756-57 vol 3, doc 106 (from Orme India xiii p.3717) gives a number for each letter (a=19, b=15 ... z=36, &=21), 4 for a double letter, extra figures as nulls, and names as capitals A-G. G37/7/20 holds lists of numbered cyphers. Not tested: the images of G37/23/3 cannot be seen from here, and the Oct 1757 letter may use a later cypher.",
+    "key_held": "Hill 1905 vol 3 doc 106 (archive.org bengalin175657se03hilluoft), a monoalphabetic figure key for Watts/Scrafton at Murshidabad; not tested against this letter (no images).",
+    "key_in_volume": "Mss Eur G37/7/20 ff.1-13 (lists of cyphers) and G37/8/4 ff.2-53 (cipher/translation pairs for Watts) per catalogue 1608; not opened here.",
+    "duplicates": "known.py 'G37', 'Scrafton': catalogue 1608 covers G37/8/4 ff.54-67, 73-74 (Scrafton, one in cypher, Apr-Jun 1757) and 1609 covers G37/9/1; G37/23/3 ff.71-72 is a different letter (Oct 1757, payment of the troops). Not a duplicate.",
+    "searches": [
+     {
+      "query": "Scrafton Clive October 1757 Murshidabad letter cipher decipher payment of troops",
+      "result": "Only BL and Archives Hub catalogue records of G37 (including G37/8/4 ff.73-74 and G37/23/5 f.52); no decipherment or edition of the 29 Oct 1757 letter."
+     },
+     {
+      "query": "Hill Bengal in 1756-57 djvu text grep cypher/cipher for Scrafton",
+      "result": "Hill vol 3 doc 106 prints the Watts-Scrafton figure key; vols 2 and 3 print no Scrafton letter of Oct 1757 and no decipherment of any later one."
+     },
+     {
+      "query": "Forrest Life of Lord Clive vol 2 and Malcolm Life of Clive grep Scrafton cypher 1757",
+      "result": "Forrest quotes Scrafton letters of Jul 1757 and Oct 1758 but none partly in cypher of 29 Oct 1757; Malcolm vols 1 and 3 mention cyphers only in generic sentences."
+     },
+     {
+      "query": "cryptiana unsolved.htm and GL.htm grep Clive Scrafton Plassey",
+      "result": "No match in Tomokiyo's list or Lasry's GL list."
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "bl"
+  },
+  {
+   "id": 3966,
+   "counted": true,
+   "year": 1806,
+   "date": "1 Dec 1806",
+   "title": "Lord William Bentinck (Governor of Madras) -> Thomas Grenville, long letter in numerical code (one of at least half a dozen coded letters in a set of 12)",
+   "correspondents": "Lord William Bentinck -> Rt Hon Thomas Grenville",
+   "place": "Madras (Fort St George), as the paper has it; not stated in the specimen",
+   "language": "English (plaintext language of the specimen)",
+   "period": "1801-1900",
+   "shelfmark": "Imperial Library, Calcutta (now National Library of India, Kolkata), collection of twelve autograph Bentinck letters 1800-1828 to Grenville, Tierney and Lord Melville, 'got from London'; item shelfmark not stated. The 1 Dec 1806 item is called a copy that bears Bentinck's autograph. Present location not checked.",
+   "folio_note": "'Very long letter'; the paper prints one specimen of about 40 groups with clear words between them: 9, 59, 54, 67, 66, 9, 87, 74, 102, 112, 86, 37, 85, 9, 99, 76, 40, 100, 111, 120, 37, 55, 74, 54, 85, 9, 90, 66, 8, [clear: the last despatch which sailed from here on the 18th of October will have acquainted you with the] 53, 70, 85, 47, 79, 50, 84, 90, 37, 100. Groups run 8-120, so a nomenclator or word code; 9 recurs. 'Several pages in print' if reproduced. OCR digits not checked against the page.",
+   "cls": "C",
+   "status": "Printed in IHRC Proceedings of Meetings vol. XVIII (18th meeting, Mysore; IA metadata year 1942), paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', p. 114ff. Bhatnagar says half a dozen letters are in code, asks whether a key exists, and appeals to whoever works on Bentinck's private papers (then with Mr Philip Morrell in England; now at Nottingham). No decipherment printed. Not in DECODE/leads/catalogue by the repo's known.py (no hit for Bentinck+Grenville). Possibly related: Sir George Barlow -> Grenville 12 Feb 1807 numeric cipher (targets/barlow1807, catalogue 1245).",
+   "why": "Governor of Madras's private cipher letters to a former Foreign Secretary, written in the year of the Vellore mutiny; a second Grenville numeric code to compare with Barlow 1807.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the printed paper during the Dec 2026 India pass 3, part b_printed_english (research/sweep_2026-12-02_india2/b_printed_english); only a 40-group printed specimen seen, no images",
+   "verify": "Find the 12-letter set (Imperial Library, now National Library of India; ask whether the Bentinck letters survive there), and check the Bentinck papers at Nottingham (Pw Jb, Madras 1803-07) and Grenville's papers at the BL (Dropmore) for a key or a clear copy. Compare the specimen's groups with the Barlow 1807 key in targets/barlow1807. Test the printed specimen against the Barlow-to-Grenville 1807 scans (catalogue 1245).",
+   "links": [
+    {
+     "label": "IHRC Proceedings vol. XVIII, full text (IA, in.ernet.dli.2015.281556), search 'peculiar code'",
+     "href": "https://archive.org/details/in.ernet.dli.2015.281556"
+    },
+    {
+     "label": "Barlow to Grenville 1807 target in this repo (related Grenville numeric cipher)",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/231"
+    }
+   ],
+   "seen": "transcription",
+   "prior_art": "none found in web search of 2 Dec 2026 (Bentinck Grenville 1806 cipher, Dropmore papers, Bhatnagar); the HMC Dropmore volumes and the Nottingham catalogue were not searched.",
+   "needs_archive_scan": "yes",
+   "access_note": "Only the specimen is in print; the originals are in a library in Kolkata (not checked) and nothing is known to be online.",
+   "region": "Other",
+   "source": "sweep_2026-12-02_india2",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-02",
+    "by": "claude leads review India batch i03",
+    "seen": {
+     "kind": "transcription",
+     "where": "IHRC Proceedings of Meetings vol. XVIII, paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', archive.org in.ernet.dli.2015.281556, djvu text (offset about 388,000-390,100) read in context 2 Dec 2026",
+     "extent": "One specimen of about 40 number groups (9, 59, 54, 67, 66 ... 53, 70, 85, 47, 79, 50, 84, 90, 37, 100) is printed, with a clear-text run between the two blocks. Bhatnagar says the Bentinck-to-Grenville letter of 1 Dec 1806 is very long, 'goes on merely in figures', and that at least half a dozen letters of the twelve are in code.",
+     "cipher": "Editor's words: the letter 'has been written in peculiar code, a specimen of which is as follows'; the letter is a copy that bears Bentinck's autograph. The specimen mixes numbers 8-120 with the clear words 'the last despatch which sailed from here on the 18th of October will have acquainted you with the'. Bhatnagar did not decipher it: he asks whether a key exists and appeals to those with Bentinck's private papers. No decipherment is printed. The original (Imperial Library, Calcutta, now National Library of India) was not seen; only the printed specimen was. I decoded the specimen with the repo's Barlow 1807 key (targets/barlow1807/key.tsv, with 58=m, 80=c, 99=b) and got gibberish (vtavsvie..., vnrortuna), so it is not the same table."
+    },
+    "prior_art": {
+     "decode": "known.py run on Bentinck, Grenville, Madras (the harvested DECODE dump that known.py searches): no DECODE record for Bentinck to Grenville; the only Grenville hit is catalogue 1245 (Barlow 1807). The live DECODE site was not queried.",
+     "tomokiyo": "Web searches (3 on 2 Dec 2026) for Bentinck, Grenville and cipher turned up no cryptiana page on a Bentinck cipher letter; the earlier grep of cryptiana unsolved.htm for the names also found none.",
+     "lasry": "No Bentinck or Grenville item in Lasry's GL.htm list (earlier grep, 2 Dec 2026) and no Lasry paper on Madras Governor ciphers turned up in the web searches.",
+     "edition": "Opened the printed paper itself (no decipherment). Also opened HMC Dropmore (Grenville papers) vols VII, VIII, IX, X full text from archive.org and grepped Bentinck, Barlow and cipher: no 1806 Bentinck letter to Grenville is calendared and no decipherment appears. Not opened: Nottingham University Library catalogue for the Bentinck papers (Pw Jb, Governor of Madras 1803-07, 763 items), an archive catalogue not an edition.",
+     "literature": "Web searches: 'Bentinck Grenville 1806 Madras letter in cipher Bhatnagar Imperial Library', 'Bentinck papers Nottingham Pw Jb Madras 1806 cipher key Grenville Dropmore', 'Lord William Bentinck Thomas Grenville correspondence numerical code deciphered': no reading or study found; results were only catalogue records."
+    },
+    "key_check": "No key held. Barlow 1807's key (catalogue 1245, targets/barlow1807) was tested on the printed specimen and reads gibberish, so it is a different table, and the number range differs (8-120 here, 2-99 plus 4-digit groups in Barlow). A key or clear copy may be among the Bentinck papers at Nottingham (Pw Jb) or the Grenville papers at the BL; those catalogues were not opened and cannot be consulted from here.",
+    "duplicates": "known.py on Bentinck and Grenville: only catalogue 1245 (Barlow to Grenville 12 Feb 1807, scans on Commons), a different writer, date and cipher table (tested above), so not a duplicate; the other Bentinck hits are the Dutch Bentinck family.",
+    "searches": [
+     {
+      "query": "Bentinck Grenville 1806 Madras letter in cipher code Bhatnagar Imperial Library",
+      "result": "No page on Bhatnagar's letters or on a Bentinck cipher; only East India Company abstracts of Madras letters 1801-06 (login) and a Commons record of Barlow 1807."
+     },
+     {
+      "query": "Bentinck papers Nottingham Pw Jb Madras 1806 cipher key Grenville Dropmore",
+      "result": "Confirms Pw Jb holds Bentinck's Madras period (763 items, Nottingham); no mention of a cipher key or of Grenville letters in code."
+     },
+     {
+      "query": "Lord William Bentinck Thomas Grenville correspondence numerical code deciphered",
+      "result": "Nothing on Bentinck and Grenville ciphers or a decipherment; unrelated BL catalogue records of Grenville letters 1808-26."
+     },
+     {
+      "query": "HMC Dropmore vols VII-X full text (archive.org) grep Bentinck, cipher",
+      "result": "No 1806 Bentinck-to-Grenville letter calendared; Bentinck appears only in political passing mentions; no decipherment."
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "bl"
   }
  ]
 }
