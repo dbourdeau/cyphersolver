@@ -5829,6 +5829,14 @@
    "by": "Zeng Gongliang, Ding Du and others (Wujing zongyao); the Liu Tao; transcribed by Brice Dudout, with AI agents",
    "year": 1044,
    "note": "Key source only: no message in either code is known. 字驗: character n of a poem shared by general and officer stands for message n (request bows, arrows, grain, reinforcements; enemy numerous, besieged, great victory ...); the treatise fixes the list, not the poem. 陰符: eight messages carried by the length of a tally, 1 chi (great victory) down to 3 cun (men lost). Transcribed with variants from the Siku quanshu and punctuated Wikisource texts (1 Dec 2026), not collated with a Ming edition. research/wujing1044/ (PR #1147); a target is opened if a message turns up."
+  },
+  {
+   "id": "k-musty1864",
+   "label": "Peter H. Musty's figure code, 1864: the figures 1-9 for a e i o u l m n r, every other letter plain",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1864,
+   "note": "Nine values recovered from the ciphertext of the diary by hill-climbing against an English word list, with no values given to the solver, and tested on held-out entries. Seven of the nine (not 3 or 6) agree with the two words of a letter of 1863 that the Clements Library blog decoded in 2018. targets/musty1864/key.tsv."
   }
  ],
  "links": [
@@ -9503,6 +9511,12 @@
    "target": "landsberg1677",
    "how": "read unchanged",
    "note": "applied unchanged to every cipher passage of Landsberg's letters of 5 Jan - 5 Mar 1677: 79 of 85 cipher words read"
+  },
+  {
+   "key": "k-musty1864",
+   "target": "musty1864",
+   "how": "rebuilt from",
+   "note": "hill-climbed from the 591 agreed words of the blind double transcription; all 40 random starts reach the same key; a key from June-July alone read the August-September entries (held-out test H1)"
   }
  ],
  "sources": [
@@ -11115,6 +11129,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-salvius1633"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-musty1864"
   }
  ],
  "unlinked": {
