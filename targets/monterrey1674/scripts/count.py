@@ -7,9 +7,9 @@ def key(p):
         if l.startswith('#') or not l.strip(): continue
         c, v = l.rstrip('\n').split('\t')[:2]; k[c] = v
     return k
-k1, k2 = key('verification/key_v1.tsv'), key('key.tsv')
-print(f'key v1: {len(k1)} codes, {sum(1 for v in k1.values() if v == "")} nulls; key v2: {len(k2)} codes, {sum(1 for v in k2.values() if v == "")} nulls')
-for t, k, n in (('H1', k1, 'v1'), ('H2', k2, 'v2')):
+k1, k2, k3 = key('verification/key_v1.tsv'), key('verification/key_v2.tsv'), key('key.tsv')
+print(f'key v1: {len(k1)} codes, {sum(1 for v in k1.values() if v == "")} nulls; key v2: {len(k2)} codes, {sum(1 for v in k2.values() if v == "")} nulls; key v3 (key.tsv): {len(k3)} codes, {sum(1 for v in k3.values() if v == "")} nulls')
+for t, k, n in (('H1', k1, 'v1'), ('H2', k2, 'v2'), ('H3', k3, 'v3')):
     g = [x for x in open(f'verification/holdout_{n}.txt').read().split() if x != '|']
     ink = [x for x in g if x in k]
     nik = [x for x in g if x != '?' and x not in k]
@@ -20,7 +20,7 @@ for t, k, n in (('H1', k1, 'v1'), ('H2', k2, 'v2')):
           f'mean {R["controls"]["mean"]}, z {R["z"]}, {R["verdict"]}')
 rows = [('9 May', '0509'), ('29 Jun', '0629'), ('about 16 Sep, f. 174', '0916_f174'), ('16 Sep, ff. 176-177', '0916_f176'),
         ('April, probably 27th', '04xx'), ('September, day lost, f. 247', '09xx_f247'), ('23 Sep, copy 2 (f. 262)', '0923_copy2'),
-        ('undated fragment, image 343R', 'undated_343R')]
+        ('29 Apr, end of the letter, image 343R', 'undated_343R')]
 tot = dict(groups=0, decoded=0, strict=0, dep=0, unread=0)
 print('letter | groups | strict decode | strict words | words with a departure | unread stretches | read share')
 for label, f in rows:
