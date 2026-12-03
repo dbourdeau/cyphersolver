@@ -91,3 +91,13 @@ The R1137 anneal key on line 7 gives "adlmodegmo?racentogseti?tipodtare". A join
 ## Contributed arithmetic key hypothesis
 
 Chimdindu Denalex Orakwue's [step-of-five key](orakwue-step5/README.md) and [literal output](orakwue-step5/literal.txt) reproduce 675 assigned positions out of 708 on the two stored transcriptions. Several lines remain unread.
+
+## Fuller reading on the step-of-five key (Brice Dudout, with Claude, 3 Dec 2026)
+
+[`dudout/fable-0312/`](dudout/fable-0312/README.md) builds on Orakwue's spine and an independent reading by Fable
+(Anthropic API, 11 Nov 2026, transcription only). R1137 P2: 87 of 162 cipher words sure (53.7 %, the README rule),
+145 sure + probable (89.5 %), 2 restored, 15 unresolved; read in part. Agrees with Orakwue on y = n, x = m, h = r,
+u = l; reads 84 = e (Orakwue r) and the isolated 5 = i (spine a). Adds gl = p, 97 = s, 99 = z, n = d, m = c, c = u,
+nine digit emendations by Fable (probable, not checked on the image) and a proposed transcription of V1908 lines 7
+and 27 ("quello meglioramento che poti portare", "mando per"). Key not validated: V1908 lines 28-32 are too faded to
+transcribe. The 15 unresolved words need a better image of R1137 P2.
