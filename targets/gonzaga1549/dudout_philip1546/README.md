@@ -1,6 +1,6 @@
 # Philip to Ferrante Gonzaga, 25 Jun 1546 (catalogue 1561): two independent readings
 
-Status: read in part (Brice Dudout with Claude, 3 Dec 2026; 169 of 185 words sure, 91.4%, sure words only)
+Status: read in part (Brice Dudout with Claude, 3 Dec 2026; 172 of 185 words sure, 93.0%, sure words only, after Brice Dudout's blind plate)
 
 Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Felipe II, rey de España, sfasc. II, cc. 5r-5v
 (document `ph1546` of this entry). Prince Philip to Ferrante Gonzaga, governor of Milan, Madrid, 25 June 1546. The cipher
@@ -54,16 +54,24 @@ Zj = ju, pi = z, Jo = tro and D = bu (the 6 joined on the right is the u vowel m
 
 ## Count
 
-169 of 185 words sure (91.4%); 755 of 839 letters (90.0%). Probable 13, restored 1, unresolved 2. Under 95%: read in part.
+172 of 185 words sure (93.0%); 764 of 839 letters (91.1%). Probable 10, restored 1, unresolved 2. Under 95%: read in part.
+Before the plate of 3 Dec 2026: 169 sure (91.4%), probable 13.
 The words and their reasons are in `25jun1546_reading.md` and `25jun1546_words.tsv`.
 
 ## Open, and what would move it
 
-Seven more sure words would pass 95% (176 of 185). Candidates: 7 = y (l. 11), plain e = i (infantes), the L with an
-overbar (manda), the crossed double stem (sabe), g-o = ho (hechos), the small u with a dot below (ya, twice), the b with a
-circumflex (havría), and ceet = reyno (two places; to be looked for in 1553, the letter catalogued 1563, or WAINUT's
-letters). A letter-by-letter plate on the seven remaining signs is with Brice Dudout now; if it settles them, this letter
-may pass 95%.
+Brice Dudout answered a blind letter-by-letter plate on these signs on 3 Dec 2026 (12 questions: 8 doubtful places and 4
+hidden controls; options are shapes from sure signs of the same letter, no value or sense shown; the rule, its effects and
+the option order were hashed before he answered). Controls: 4 of 4 right. Effects, as written down beforehand:
+- manda (l. 5): the first sign is the dotted L (ma in the key): sure.
+- Ya (l. 13) and ya (l. 16): the mark under the small u is one isolated dot, not the two cancel dots: both sure.
+- infantes (l. 15): the first sign is the small dotted e (ha in the key), against the sense: unresolved.
+- 7 used for y (l. 11), g-o (hechos), the crossed double stem (sabe) and b̂ (havría): shapes confirmed or a shape of
+  their own; classes unchanged. The plate is not repeated on these places.
+
+Four more sure words would pass 95% (176 of 185). What is left is a question of key values, not of shapes: ceet = reyno
+(two places; to be looked for in 1553, the letter catalogued 1563, or WAINUT's letters), 7 = y, g-o = ho, and the values
+of the crossed double stem and of b̂, from another letter in the same hand.
 
 ## Files
 
@@ -74,4 +82,4 @@ may pass 95%.
 - `sign_corrections_1546.tsv`: the sign corrections made at the image.
 
 Credits: key and first decoding, WAINUT; reading A, Fable (Anthropic API); reading B and the comparison, Claude Opus 5.5;
-Brice Dudout directed the work and is reviewing the plate.
+Brice Dudout directed the work and answered the blind plate.
