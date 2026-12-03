@@ -100,7 +100,7 @@ pp.203-207 (another lapis, multiplicatio, proiectio, *oleum vitrioli*). The othe
   blind transcription and of the key on these later pages (other languages), and it failed.
 - The frozen files stay byte for byte, so the pre-registration is in French and the prompts and two scripts keep local paths.
 - The blind readers did not zoom on every figure-4 sign (their reports say so). No sign was compared with the image after
-  the decode; the reading of the two pages is a model's, recorded with its reading review by the same agent (not independent).
+  the decode; the reading of the two pages is a model's; the same agent's check of it is in the profile's note, not recorded as a reading_review (a reviewer other than the author records the review). A person's check of three sentences of each page against the images is still owed.
 - The sign plate (next section) was answered by the contributor himself, not by an outside reader.
 
 ## Sign plate gerlach-p188-0312 (`plate-0312/`)

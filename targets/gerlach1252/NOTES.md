@@ -141,6 +141,27 @@ Checked by a model session for the project (an AI agent, not a person) on the pu
 - Find passed on to the contributor (a model's reading of the decode and one image, not a reading of record): the "Jupiter-like" sign, a 2-like curve crossed by a stem, is written `#` six times in batch B (p.151 L24; p.152 L01, L02, L09: fi#; p.155 L14: bora#; p.150a L20: bi#e) and `4L` once in batch A (p.141 L03, e[l]empel; seen so on the image). The sense wants x all seven times (fix, borax, bixe, exempel). Kohn's sheet has two x signs (4X, LX) that `key_v2.tsv` marks as not yet seen in the text; not compared with his sheet here. It belongs in a later key table, not in this decode of record.
 - Not checked: the other 27 scans, the 191 doubt-marked signs one by one, the slips on the images, the times in the freeze files, Kohn's sheet (scans 0265-0266).
 
+## pp.188-207: blind pass with key_v2, pre-registered test FAILED; pp.194 and 204 read in part (Brice Dudout, 2 Dec 2026)
+Files: `dudout/p188-207/` (its `README.md` has the method, the frozen files and the plate). Three blind batches by separate
+Claude Opus 5.5 sessions without the key (Q1 pp.188-196, Q2 pp.197-201, Q3 pp.202-207; 403 lines, 8,282 signs, 195 doubt-marked,
+36 `#`), one decode with `key_v2.tsv` unchanged, one pre-registered measure on Q3 (RFC 3161 stamp 2 Dec 2026 11:44:52 UTC):
+S = 0.755 against 0.85, best control 0.384: **FAIL** (pp.203-207 are Italian and the frozen lexicon had none; post hoc with
+Italian 0.862, not decisive). Kohn's key is not in question.
+
+Reading of pp.194 (German) and 204 (Italian), sure words only:
+
+| page | words | sure before the plate | sure after the plate | probable | restored | unresolved |
+|---|---|---|---|---|---|---|
+| 194 | 125 | 91 (0.728) | **100 (0.800)** | 13 | 11 | 1 |
+| 204 | 137 | 116 (0.847) | **122 (0.891)** | 7 | 6 | 2 |
+| both | 262 | 207 (0.790) | **222 (0.847)** | 20 | 17 | 3 |
+
+Plate gerlach-p188-0312 (`dudout/p188-207/plate-0312/`; rule hashed before the vignettes; answered by Brice Dudout, the
+contributor, 2 Dec 2026): 26 questions, 22 targets and 4 hidden controls, controls 4/4; 18 targets confirm the reading and 15
+words move to sure. Both pages stay **read in part**. The readings are a model's; the check of three sentences of each page
+against the Wellcome images by a person is still owed (the maintainers' session cannot reach the images), and until then the
+maintainers may file pp.194 and 204 as "decoded, not read". The other pages of pp.188-207 are decoded, not read.
+
 ## Remaining gaps
 - 96 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7) - blocker: illegible; assigned partly from context
 - p.9 lines 21-25 and two lines of p.10 - blocker: illegible; stained or damaged in the scan
@@ -151,6 +172,8 @@ Checked by a model session for the project (an AI agent, not a person) on the pu
 - pp.141-160 (24 Nov 2026): the slips of the first pass (A 31 E; B 83 E, 15 N, of them 34 r for u/v and 12 f for long s; C 41 E, 1 N) stay in the decode of record; pp.161-170 (scans 0164-0173) not done - blocker: not-attempted; a re-read of the slipped signs on the images, and a fourth batch for pp.161-170, are the next steps; the page label of scan 0150 (p.157, written 157a by the blind reader) wants a check on the volume
 - pp.124-137: the sign-off B A M D (5 times) and 12 other N letters - blocker: too-short; clear initials or isolated signs with no value in the key
 - signs of Kohn's sheet not yet seen in the text (e GT, x 4X and LX, y II and UPA, z ZH) - blocker: too-short; they do not occur in the pages read
+- pp.188-207: the pre-registered held-out test of the blind transcription with key_v2 failed (S = 0.755 < 0.85 on pp.202-207; controls max 0.384; no Italian in the frozen lexicon) - blocker: not-attempted; Q3 is spent, a fresh test needs new held-out pages or a second independent transcription
+- pp.188-207 except 194 and 204: decoded, not read - blocker: not-attempted; readings to follow page by page once the transcription doubts are settled on the images
 
 ## Escalation
 - [x] siblings: pp.124-137 (the folios the margin of p.19 points to) decoded blind with the frozen key, 16 Nov 2026: 92.9% strict, shuffle 0/5,000 at two seeds; pp.138, 139, 140, 150 decoded blind with key_v2, 16 Nov 2026: 95.2% strict, shuffle 0/5,000 at two seeds; pp.141-149, 151-155, 157, 148a-157a, 158-160 decoded blind with key_v2 in three batches, 24 Nov 2026: 99.2%, 97.5%, 98.95% strict, shuffle 0/5,000 at two seeds each; the rest of MS.309 (pp.20-178, 179-207) is the unread remainder, kept as catalogue 1252 narrowed; no sibling manuscript seen
@@ -159,6 +182,12 @@ Checked by a model session for the project (an AI agent, not a person) on the pu
 - [x] print: the contributor searched online 10-11 Nov 2026: no published reading found; German specialist literature, Kohn's papers and Wellcome files not checked
 - [x] key-rebuild: Kohn's key not rebuilt; its groups were re-aligned (u, t, s) as above; key_v2 (16 Nov 2026) adds the two signs of Kohn's sheet that key.tsv left out (k OAR, l 4C), no value changed
 - [n/a] retry: the doubtful signs were decoded in context as marked; no further values are open on the pages read
+
+## Transcription doubts
+- pp.188-207: 195 doubt-marked signs (mostly the figure-4 shapes, the s-signs and m/n), 36 `#` (sign not on the label sheet) - read: by the blind readers' first choice, `?` kept in `decryption_p188-207.txt`; checked: decode only, not compared with the images except the 22 plate targets
+- pp.188-207, batches Q1-Q2: ARW written by the blind reader for SIG+SEVEN "de" - read: de (restored where not on the plate); checked: image, plate gerlach-p188-0312 (9 targets, 0 of 9 came back ARW)
+- pp.202-207, batch Q3: SIG+SEVEN "de" written for the ARW-shaped g - read: g (restored where not on the plate: ni[g]rum, fran[g]ibile, [g]aratti, vi[g]inti); checked: image, plate (4 targets, 0 of 4 came back SIG+SEVEN)
+- p.194 L07, L10, p.197: the k of *kolben* / *erkalten*, an "anchor" shape close to ARW, neither the heart sign nor g - read: k (restored); checked: image, plate (4 targets answered "none / other shape"); not settled
 
 ## Spot-check of PR #1047 against the images (1 Dec 2026): not done, images not reachable
 The maintainers promised on PR #1047 (30 Nov 2026) to spot-check a few pages of Malcolm McBratney's blind pass of pp.20-123 and 161-178 against the Wellcome images (decision by Daniel Bourdeau, 1 Dec 2026: three pages, the result recorded here either way). On 1 Dec 2026 the session doing it (Claude, AI agent, for Daniel Bourdeau) could not reach the images: `iiif.wellcomecollection.org` (the URLs in the PR's `PACKET_INDEX.txt` files, e.g. `b19695561_0083.jp2`, p.90) was refused by the session's network proxy (HTTP 403 from the proxy, not from the Wellcome). No sign of the PR was compared with an image. The check stays owed; the merge of #1047 also waits for the `## Transcription doubts` section asked of Malcolm McBratney.
