@@ -203,9 +203,9 @@ its reading file.
 | Letter | Date | To | Cipher | Result |
 |---|---|---|---|---|
 | cc. 73-74 | 2 Feb 1636 | Ottavio Bolognesi | 716 signs | **same key** |
-| c. 53 | 22 Jul 1634 | Paolo Francesco Forni | about 570 signs in 17 lines | separate key, not solved |
-| c. 54 | 25 Jul 1634 | Forni to the duke, reply | clear and cipher | not transcribed; mixed Latin-like signs |
-| c. 72 | 1 Feb 1636 | Forni | about 4 lines | not transcribed; looks like the c. 53 signs |
+| c. 53 | 22 Jul 1634 | Paolo Francesco Forni | about 570 signs in 17 lines | separate key, read in part (17 Nov) |
+| c. 54 | 25 Jul 1634 | Forni to the duke, reply | clear and cipher | period clear rendering on leaf, read in part (17 Nov) |
+| c. 72 | 1 Feb 1636 | Forni | about 4 lines | same cipher as c. 53, read in part (17 Nov) |
 | c. 4 | 25 Oct 1642 | Francesco Ottonelli | digits and letters | not transcribed; not this system by eye |
 | cc. 5-6 | 25 Oct 1647 | Ottonelli | digits and letters | not transcribed; not this system by eye |
 
@@ -221,7 +221,9 @@ c. 53 is a separate key: other shapes (phi, epsilon, xi, omega). A key-free copy
 looked like a simple substitution, so a ciphertext-only attack was run: annealing against Italian trigrams, 40 restarts. It gave no
 Italian. A control on 573 letters of known Italian with a shuffled key and the same solver recovered 429 letters and was plainly
 readable. So either the copy is too rough or c. 53 is not a plain substitution. The copy has a flat frequency profile, hardly any
-doubled signs and small marks over the signs that were ignored. Treat c. 53 as unsolved. Next step would be a full-resolution copy.
+doubled signs and small marks over the signs that were ignored. The 2 November attempt on c. 53 was unsuccessful. See the 17 November update below.
+
+**Update 17 Nov 2026 (Brice Dudout, `dudout/forni/`): the Forni letters are read in part.** WAINUT's diagnosis that the letters use a separate key holds. The way in was c. 54r, Forni's own reply (Florence, 25 July 1634). It has clear words between its cipher passages and, at the head of the page, a period clear rendering of the cipher. Aligning the two gave `dudout/forni/key_forni.tsv`, a homophonic table of about 37 signs. Two dots (in 1636 a caret) over a sign double the letter, and one tau-like sign serves for both f and z. The marks WAINUT ignored are therefore meaningful, and the homophones explain the flat profile. The key was frozen before c. 53 was opened. A preregistered test on all of c. 53r (566 signs, two blind passes) gave lexical coverage of 0.884 against 0.422 for the best of 200 permuted keys, so it passes. The secure word counts are 115/125 for c. 53r, 116/130 for c. 54r (the training leaf) and 12/16 for c. 72r, a three-line postscript of 1 Feb 1636. Including probable readings gives 123/125, 128/130 and 16/16, respectively. The subject is the "Cioli business": Andrea Cioli, the Tuscan secretary of state, sounded Forni and the duke told him to refer everything to Modena. Ottonelli c. 4 and cc. 5-6 remain open.
 
 Other leaves checked, no cipher: Lettera T cc. 5-6, 8, 10, 12, 17, 18-19, 21, 24, 27-28. Marks on c. 7v and c. 11v are show-through.
 Lettera F cc. 5-6 is a different item from Lettera T cc. 5-6. The catalogue's vetting note needs correcting: the versos are not blank,
@@ -301,8 +303,6 @@ every transcription and was not done. Nothing remains unexplained.
 ## Remaining gaps
 
 - Rest of c. 13r, c. 13v and the cipher of c. 14r - blocker: not-attempted; workable: the images are good, the later clear copy c. 15 covers them, and the whole letter is printed as Doglio no. 210 (Parenti 1843), so this is a transcription job with two outside texts to check it against.
-- c. 53 (22 Jul 1634, to Forni) - blocker: no-key-material; a separate key; annealing on a rough copy gave no Italian; a full-resolution copy is the next step.
-- c. 54 and c. 72 (1634, 1636, Forni) - blocker: not-attempted; they may share the c. 53 table.
 - c. 4 and cc. 5-6 (1642, 1647, Ottonelli) - blocker: not-attempted; digits and letters, not this system by eye.
 - c. 7r l. 14 `[?compiamo]`, c. 9v l. 8 `[?roliet]`, c. 16v l. 2 `[?coni]` and the clear `[?Inviato predetto]` (c. 16v) - blocker: not-attempted; settled by the print found on 17 Nov, after the reading: Doglio has compiangiamo, "Roli et", così and all'Interprete (`dudout/README.md`). The reading files are not changed (the print was not used for the reading), so the marks stay; adopting the four words would make them read from existing decipherment, to be decided at the write-up.
 - c. 74r `[?prometterci]` - blocker: too-short; occurs once; signs read, sense not settled; the 1636 letter is not in Doglio and Parenti was not opened.

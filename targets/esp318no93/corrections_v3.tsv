@@ -1,0 +1,106 @@
+# Replay order: apply whole-line span rewrites (Lnn) in row order on each 1-based line of transcription_v3.txt, then apply 1-based token-index edits (Lnn[k]).
+location	v3_token	recheck_token	evidence
+L01	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L01[6]	Q	QH	2-legged q-pi ligature (QH = ll) in 'Ayer llego aqui'
+L01[11]	4	4q	open-topped 4-sign (4q = q) before Q m ('aqui')
+L02	P o Z3	poz	3-letter Latin code group poz on f. 118r l. 2
+L02	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L02[22]	X	Xt	4-dotted cross (Xt = t) in 'tregua'
+L03	z i 8	zig	3-letter Latin code group zig on f. 118r l. 3
+L03	H o	HO	joined pi-o ligature (HO = o, 6x)
+L03[26]	gto	gt	f. 118r l. 3 shows gt (= e, no right o-loop), matching L12 'tiene' twice
+L04[31]	e	E	curly e-sign (E = l) in 'enbiaron lu|ego'
+L05	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L05[11]	X	Xf	plain x-sign (Xf = f) in 'notificarmelo'
+L05[17]	4	4e	post-consonantal e-sign (4e = e) after Y in 'notificarmelo'
+L06	t f	TF	crossed double-stem s-sign (TF = s, 2x: les di a entender L06, replicalles L09)
+L06[7]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'plazer'
+L07	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L07[2]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'creya'
+L08	H o	HO	joined pi-o ligature (HO = o, 6x)
+L08	H o	HO	joined pi-o ligature (HO = o, 6x)
+L08[24]	d	t	hooked h-sign (t = h) in 'hasta', matching L42
+L09	t f	TF	crossed double-stem s-sign (TF = s, 2x: les di a entender L06, replicalles L09)
+L09[17]	p	E	curly e-sign (E = l) after C in 'no replicalles' (cf. C E p 'plazer' L06)
+L09[21]	Q	QH	2-legged q-pi ligature (QH = ll) before A TF in 'no replicalles'
+L10	pif + 4 Q m A M m m Q	pif 4q Q m A M muq	f. 118r l. 10 end shows pif (crossbar of f, no separate +) + 4q Q m A M ('de qualquier') + 3-letter Latin group muq
+L10	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L10[11]	X	Xt	4-dotted cross (Xt = t) in 'la tregua'
+L12[14]	X	Xf	plain x-sign (Xf = f) in 'afirmo'
+L13[3]	M	Zc	scribal cancellation (M struck through with two vertical strokes in 'espiriencia')
+L13[4]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'espiriencia'
+L15	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L15[21]	E	y	curled y-sign (y = y) after + in 'y de ayer' (matching L01 '+ Z y A M' = 'Ayer')
+L16	p e t	PTF	al-unit / ligature before MF Q mat ('alguno', L16)
+L16	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L16	H o	HO	joined pi-o ligature (HO = o, 6x)
+L16[6]	X	Xf	plain x-sign (Xf = f) in 'sinifycado'
+L19[4]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'restituyr'
+L19[7]	X	Xf	plain x-sign (Xf = f) in 'Faenca'
+L19[16]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'ni a Rimyno' [Rimini]
+L20	f i j	fij	3-letter Latin code group fij on f. 118r l. 20
+L20	Q H	QH	2-legged q-pi ligature (QH = ll)
+L22	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L22[6]	4	4e	post-consonantal e-sign (4e = e) after Y in 'me escriuio'
+L22[11]	y	Yu	figure-8 u/v-sign (Yu = u) in 'escriuio'
+L22[13]	U	O	looped oo-sign (O = o) at end of 'escriuio'
+L22[18]	y	Yu	figure-8 u/v-sign (Yu = u) in 'breue'
+L23	p e t	PTF	al-unit / ligature before MF HO ('algo', L23)
+L23	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L23	H o	HO	joined pi-o ligature (HO = o, 6x)
+L23	H o	HO	joined pi-o ligature (HO = o, 6x)
+L23[4]	4	4e	post-consonantal e-sign (4e = e) after Y in 'gradeciendome'
+L23[13]	4	4q	open-topped 4-sign (4q = q) before Q m ('aqui')
+L24	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L25	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L25	Q H	QH	2-legged q-pi ligature (QH = ll)
+L25[14]	X	Xt	4-dotted cross (Xt = t) in 'ynterponga'
+L26[11]	4	4e	post-consonantal e-sign (4e = e) after Y in 'si me conbidan'
+L26[22]	F	/	diagonal slash :/ (/ = s) in 'hasta uer'
+L28	Q H	QH	2-legged q-pi ligature (QH = ll)
+L28[15]	4	4e	post-consonantal e-sign (4e = e) after Y in 'me parece'
+L28[21]	4	4e	post-consonantal e-sign (4e = e) after d in 'me parece'
+L29	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L29[16]	4	4e	post-consonantal e-sign (4e = e) after Y in 'medianero'
+L30[13]	4	4q	open-topped 4-sign (4q = q) before Q m in 'esquisitas'
+L30[23]	m	M	3-minim r-sign (M = r) in 'de traba|jar' across L30-31
+L31	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L31[3]	R	Pj	crossed-descender j-sign (Pj = i/j, matching aconsejado L41) in 'de traba|jar'
+L32[13]	X	Xf	plain x-sign (Xf = f) in 'diferencia'
+L34	p t f	PTF	al-unit / ligature (PTF = al, 7x incl. L16/L23)
+L34[19]	X	Xf	plain x-sign (Xf = f) in 'manifyesta'
+L34[20]	n	U	flat-barred double-minim y-sign (U = y) before hug in 'se manifyesta'
+L35	n z	nez	3-letter Latin code group nez on f. 118v l. 2 (matches L03, L25)
+L37[1]	gie	gie2	overstroked gie (gie2 = del) before 'reame', distinct from plain gie
+L37[6]	4	4e	post-consonantal e-sign (4e = e) after Y in 'reame'
+L37[18]	4	4q	open-topped 4-sign (4q = q) before Q m ('aqui')
+L38	4 Q m A t	4q Q A P	f. 118v l. 5 col. 1-4 shows 4q Q A P ('a|quel' before 'Luys', P = tall l-stem as in cunplir L21)
+L39[1]	me	mie	un-macroned 4-minim group mie, distinct from macroned me = por
+L39[3]	gie	gie2	overstroked gie (gie2 = del) before 'Soldan', distinct from plain gie
+L40	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L40	p t f	PTF	al-unit / ligature (PTF = al, 7x incl. L16/L23)
+L40[10]	me	mie	un-macroned 4-minim group mie, distinct from macroned me = por
+L41[8]	Px	Pj	looped j-descender (Pj = i/j) in 'aconsejado'
+L41[14]	4	4q	open-topped 4-sign (4q = q) before Q m ('aqui')
+L41[23]	X	Xt	4-dotted cross (Xt = t) in 'mostrar'
+L43	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L43	p t f	PTF	al-unit / ligature (PTF = al, 7x incl. L16/L23)
+L43[8]	4	4e	post-consonantal e-sign (4e = e) after Y in 'menospreciando'
+L44	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L44	p t f	PTF	al-unit / ligature (PTF = al, 7x incl. L16/L23)
+L44[18]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'poder durar'
+L45	p t f	PTF	al-unit / ligature (PTF = al, 7x incl. L16/L23)
+L45[17]	X	Xf	plain x-sign (Xf = f) in 'esforcar'
+L45[22]	X	Xr	crossed gamma-loop r-sign (Xr = r) in 'esforcar'
+L46	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L46[17]	X	Xf	plain x-sign (Xf = f) in 'confusion'
+L47[7]	gie	gie2	overstroked gie (gie2 = del) before 'especieria' on f. 118v l. 14
+L48	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L48[8]	E	Ex	looped x-like sign on f. 118v l. 15 (left open)
+L49	zas f	zarf	4-letter Latin code group zarf on f. 118v l. 16
+L49	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L49	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L49[4]	X	Xf	plain x-sign (Xf = f) in 'Go Fernandez'
+L49[12]	U	Uz	z-tailed sign (Uz = z) at end of 'Go Fernandez'
+L50	m f	MF	continuous 3-minim ligature with crossed final stem (MF = g, 21x)
+L50[12]	e	E	open c/e-shaped stroke (same label E = l as elsewhere; emended in brackets to sa[b]ido in reading)

@@ -264,6 +264,12 @@
    "kind": "verification",
    "what": "Marks only, no letter changed, in tx/R1862_reading.md: 10 supplied letters and the 8 clerk's slips read through put in [ ], the cipher 'e' moved out of the clear-passage marks, and the header sentence 'Letters as the decipherment gives them' completed with these exceptions; the l left out in Spa[gna] cannot be bracketed and is stated in the header. Hole rate by research/reading_audit/v2_score.py 0.051 before, 0.070 after (868 words); read_share, state and class not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): decode.py's effective key (../r1874/key2.json + key_over.json, minus _open) applied to tx/groups.txt, the clerk's slips replayed as written, against the Reading section of tx/R1862_reading.md as one run; clear passages left out on both sides, the first 13 groups of P2 L22 (the reading's […]) a hole. 502 of 529 reading words are the key's output (94.9%; 1,246 of 1,255 valued groups); the other 25 words differ and all are marked (the 8 slips and the supplied letters of 16 Nov). Four marks did not cover the letter where the key differs and were widened or moved, no letter changed: e[cc]elso, spre[zz]o, segrete[zz]a (the key gives the consonant once) and Sp[agna] (the key gives spla; the l is now marked beside the gap); a dated note added to the reading's header. Now every difference is marked (replay: reproduces). Weak point: the key was rebuilt partly from this letter (key_over.json).",
+   "result": "worked"
   }
  ],
  "outcome": {

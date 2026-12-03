@@ -32,8 +32,8 @@ The lexicon (`LEXIQUE-FR-EARLY.txt`, 49,486 forms) is ours and not committed; `m
 Rule: sure = the key gives the word from the transcription as it stands (choosing within each digit's set is the reading), or with a digit settled on the image by a blind sign plate with all controls right; probable `{x}` = one or two digits differ from the transcription, or a reading by sense not yet checked by a reader; supplied `[x]`; unread `‹…›` (`‹… n›` = n words).
 | Doc | Words | Sure | Probable | Supplied | Unread | Sure share |
 |---|---|---|---|---|---|---|
-| A | 487 | 427 | 30 | 2 | 28 | 0.877 |
-| B | 256 | 228 | 13 | 3 | 12 | 0.891 |
+| A | 487 | 425 | 32 | 2 | 28 | 0.873 |
+| B | 256 | 224 | 18 | 2 | 12 | 0.875 |
 Read in part. On three portions of letter A over 300 characters, the share read by sense (sure + probable + supplied) is 0.991, 0.960 and 0.975; on the whole letter 0.943. Letter B, after the blind sign plate of 27 Nov 2026 (`blind/planche-2711/ANSWERS.md`: 3/3 controls, 4 digits settled on the image, croire, liure, quinse, iours) and five readings by sense kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour): 0.953 by sense on the whole letter (244/256).
 
 ## Solution step: blind sign plate on letter B (27 Nov 2026)
@@ -42,6 +42,7 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 - before the plate: 254 words, 224 sure, 5 probable, 3 supplied, 22 unread (0.882 sure, 0.913 by sense);
 - the plate alone (4 digits settled: croire, liure, quinse, iours; p2.06 [8/3] answered 8, no word): 254 / 228 / 5 / 3 / 18 (0.898 sure);
 - with the five readings by sense kept probable, no digit changed: 256 / 228 / 13 / 3 / 12 (0.891 sure, 0.953 by sense).
+- recount of 3 Dec 2026 (maintainer's review of PR #1006: words counted sure that the digits do not give): 256 / 224 / 18 / 2 / 12 (0.875 sure, 0.953 by sense); letter A 487 / 425 / 32 / 2 / 28 (0.873 sure); the cipher's spelling kept in A (visite, voit, grase, j'attent). Details in the readings' count lines.
 
 ## Content and context
 - **A** (26 May 1726, to M. de Boissiran, address « [conseiller ?] à la table royalle, à Saintes »; what the « table royale » of Saintes was is not known to us). The writer, who signs « votre très humble servante Poussard », denounces a woman she does not name, « hipocrite », « une femme si dangereuse », who repeats outside what happens in the house (« le logis »), went « dimanche dernier » to speak to two gentlemen, and boasts of her power over Boissiran's mind; the writer keeps to her room, speaks of « mes pauure enfans » and writes « je {j'abandonneray} jamais mon sang » (verb probable). Then estate business: the metayer wants the terms of the metairie and whether to mow the meadows, two calves; « {Son} pere », recently dead (probably the metayer's father), had stood « {caution} » for a miller who set fire to a mill, a loss of 2,000 livres.
@@ -60,6 +61,7 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 
 ## Remaining gaps
 - Letter C, line starts of p. 1 (left half, 17 lines) and p. 3 (top, 6 lines) - blocker: illegible; out of focus on the photographs and p. 3 is holed; sharp photographs asked for through the volunteer.
+- Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top) - blocker: not-attempted; decoded, not yet read as sentences.
 - Probable words of A (30) - blocker: not-attempted; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes on the photographs is open and workable.
 - Hole of B at p2.06 g3 `[8/3]89` - blocker: illegible; the only hole of B on the blind plate of 27 Nov, answered 8 (barred and struck through on the image), which gives no word.
 - The other 11 holes of B - blocker: not-attempted; they were not on the plate and are not yet checked on the photographs.

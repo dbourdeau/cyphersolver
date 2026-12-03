@@ -159,6 +159,15 @@
    ],
    "what": "Integration check (12 Nov 2026) by a reader who took no part: em.py re-run (training 1124/1408, held out 447/587 = 76.1%, P4 against the copy as written 400/535) and check_marks.py (39 lines, 0 failures) reproduce the figures; the transcription could not be compared with the PARES scans (HTTP 429 twice). No page written: escalation open, five gaps not-attempted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout's report (PR #468 comment, 2 Dec 2026), not checked here: WAINUT's key_frozen.tsv, unchanged, tested on the first 7-9 lines of letters 2-5 (PARES 300401 images 6, 10, 13, 18; 1,354 tokens; four blind AI transcriptions; FreeTSA stamp 2 Dec 2026): lexical share 0.118 against 0.092 for the best of 200 shuffled keys, bar 0.85 and +0.30: fail. Letter 5 names (Rodrigo de Avila, pesos, marcos ...) seen after the measure. He puts the failure on sign naming and on the vowel dots at 864 px. Frozen files not pushed. Recorded in NOTES as his report (decision by Daniel Bourdeau, 3 Dec 2026); no change to the key or letter 1.",
+   "result": "failed"
   }
  ],
  "outcome": {

@@ -1,0 +1,22 @@
+# UNITÉ 81v.6
+
+## Record chains_all.json : 81v.6
+- style: "digit-like and angular signs: V, Lambda, a small circle, 8, a curl (ra-like), Pi, H, H on a bar, X on a bar, a hook '<', a bowl ᑌ, a sin-like sign with a descender; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "81v l.1-5: ولما رايته قد تمرن في هذا الامر ولم يصعب عليه صعب ولم تعسر عليه عسر انتقيت له بيتين من نظم ابن الرومي غريبة الالفاظ كثيرة الضادات [?] قليلة الالفات [?] عويصة وظننتها يعسر حلها وربما تقعد في حلها ايام لان فيها [?] قلة الاستعمال للام [?] وترجمتها ('when I saw he had become practised ... I chose for him two verses by Ibn al-Rumi with strange words, many dads, few alifs [?], abstruse; I thought they would be hard to solve and might take days ... and their cipher:'). After the block l.11-13: فحله سريعا فيا لله العجب اشهد بالله انه لو كتب هذا المنجم [?] لجماعة [?] من اصحاب التصانيف المقدم ذكرهم لعجزوا عنه ... ('he solved it quickly ... had this been written for the authors of treatises mentioned earlier they would have failed'). Plaintext on 82r after the catchword وهو."
+- notes: "82r l.3-4 glosses the rare words (الضرب العسل الابيض والضريب الجليد ... والاغريض الطلع); not part of the cipher."
+- fit_check: "fits: 68 signs vs 69 letters; 18 groups vs 18 words, group by group equal except وامرض, 4 signs against 5 letters (the cipher's word lacks a letter, e.g. امرض). Seven of the words begin with or contain dad (ضرب الضريب اغريض وميض ضعفت وامرض ضعيف مريض), as the heading says."
+- answered: "yes"
+- plaintext.text: "ضرب في الضريب ام اغريض وابتسام ام در ثغر وميض / ضعفت منتي وامرض جسمي ودواي طرف ضعيف مريض"
+
+## Ligne keys_eye/REPORT.md
+| 81v.6 | 68 | 68 | 68 | 19 | 6 | 100.0% / 100.0% (62 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/81v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 68
+- letters: 68
+- measures: {"signs_total": 68, "letters_total": 68, "aligned_pairs": 68, "shapes": 19, "singleton_shapes": 6, "repeated_occurrences": 62, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["S6", "S13"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The cipher has امرض without the conjunction و supplied in the record: four shapes, bounded by both dividers. The single-eyed staff in وابتسام lacks the lower eye of the ordinary ا shape. The first sign of اغريض is at the far left of row 6. Final row 10 ends with a full divider. No red gloss."
+- fit_against_record_wording: {"note": "The record وامرض has one more letter than the four signs امرض."}

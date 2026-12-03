@@ -1,0 +1,21 @@
+# UNITÉ 12r.8
+
+## Record chains_all.json : 12r.8
+- style: "geometric simple signs: 'ع'/'ك'/'م' letter-like hooks, bars, boxes, small circles; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "12r l.15: 'فحللتها في الحال حين احضرها الشيخ شهاب الدين' (I solved it on the spot when Shaykh Shihab al-Din brought it) and 12v l.1: 'لسهولتها وتعجب من حسن نظمها البديع وجزاه الله والبيتان' (because of its ease; and he/I marvelled at the beauty of its fine composition, God reward him; and the two verses [are])"
+- notes: "Two verses as announced ('البيتان'); each line holds 35 letters, shorter than a full bayt of the usual meters (about 50-60), so the lines may be hemistichs and the other halves missing."
+- fit_check: "signs > letters: 98 signs vs 70 letters (ratio 1.4, +28); dividers+1 = 25 groups vs 17 words. Mismatch is large: the two lines of verse are about 35 letters each; either the compiler gives only part of the plaintext (two hemistichs of four?), or some of the 98 signs are nulls/two-sign letters. Not forced."
+- answered: "partial"
+- plaintext.text: "لكمال حسنك لا ابتخت بالسر المصون اصاب فينا / لما هتفت نجبت من قاف الورى بجماله وضحت عليك"
+
+## Ligne keys_eye/REPORT.md
+| 12r.8 | 82 | 82 | 82 | 23 | 9 | 91.8% / 97.3% (73 occ.) | n/a | consistent at skeleton level once corrected: S10 = ي x6 and ص x2; the interlinear القايل and دلايل are enciphered; answered in full |
+
+## keys_eye/12r.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 82
+- measures: {"signs_total": 82, "letters_total": 82, "aligned_pairs": 82, "surplus_signs": 0, "dropped_letters": 0, "shapes": 23, "singleton_shapes": 9, "singletons": ["S1", "S8", "S13", "S18", "S19", "S20", "S21", "S22", "S23"], "repeated_occurrences": 73, "consistency_letter": 0.918, "consistency_skeleton": 0.973, "shapes_with_two_or_more_letters": {"S6": {"ح": 3, "ج": 1}, "S10": {"ي": 6, "ص": 2}, "S11": {"ب": 5, "ن": 1}, "S15": {"ف": 2, "ق": 1}, "S16": {"ق": 1, "ف": 1}}, "letters_with_two_or_more_shapes": {"ل": ["S1", "S5"], "ج": ["S6", "S19"], "ن": ["S8", "S9", "S11"], "ت": ["S12", "S21"], "ر": ["S13", "S18"], "ف": ["S15", "S16"], "ق": ["S15", "S16"]}, "dividers": 20, "groups": 20, "words": 20}
+- verdict: "key consistent once the plaintext is corrected: 82 signs = 82 letters, 20 groups = 20 words; one shape (S10) takes ي six times and ص twice, and ف/ق share two shapes (S15, S16); the rest one letter per shape"
+- notes: "Rows: folio lines 12r l.8-14 = segmenter lines 6-12 of image 0084_0028 (row labels here are folio lines). 14+11+11+14+10+11+11 = 82 signs (record 98), 20 dividers (record 24); row 12r.12 opens and row 12r.14 ends with a divider. The record's 'partial' fit (98 vs 70) comes from a sign over-count and two words left out: the cipher ends verse 1 with 'القايل' (6 signs, between 'فينا' and 'لما') and verse 2 with 'دلايل' (5 signs, after 'عليك'); these are the interlinear words on 12v (above l.3: read 'القابر' by the record, and below l.3 at the left), which complete the two lines. Other record errors: 'لا ابتخت' -> 'لا لاني بحت' (groups S5 S4 | S5 S4 S9 S10 | S11 S6 S12 = لا | لاني | بحت; 12v l.2 can be read 'لا لانى بحت'); 'نجبت' -> 'نجب' (3 signs, S11 S6 S11; S11 is ب five times and S6 ح three times elsewhere, so the signs would also read 'بحب' with no mixed shape; the 12v copy is dotted نجب, kept here). Reading as enciphered: 'لكمال حسنك لا لاني بحت بالسر المصون اصاب فينا القايل / لما هتفت نجب من قاف الورى بجماله وضحت عليك دلايل'. S10 is ي in لاني, فينا, القايل, الورى, عليك, دلايل but ص in المصون and اصاب: no visible difference at 3-4x (P_sheet.png), so either the cipher uses one sign for both or two look-alikes were not separated. S15 is ف in هتفت, فينا and ق in قاف; S16 is ق in القايل and ف in قاف (ف/ق skeleton). ن has three shapes (S8 cup-topped in حسنك, S9 open hook, S11 in نجب, which also gives ب), ت two (S12, S21), ه one (S17), ا one (S4). S1 (C) may be a rounder S5 (both ل). All signs keyed; none left over."

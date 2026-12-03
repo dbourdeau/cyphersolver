@@ -10,9 +10,9 @@
    "date": "26 May 1726 (in cipher)",
    "year": 1726,
    "country": "France",
-   "route": "Poussard (unplaced) -> M. de Boissiran, conseiller à la table royale, Saintes",
+   "route": "Poussard (unplaced) -> M. de Boissiran, Saintes (address in clear: '[conseiller ?] à la table royalle, à Saintes'; the office is not established)",
    "language": "French",
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "none"
@@ -21,7 +21,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Photographs taken in the AD17 reading room on 26 Nov 2026 by a volunteer of the Cercle généalogique d'Aunis (CGAunis), private study only: no image, crop or derivative distributed until the volunteer and the AD17 agree",
+    "source": "Photographs taken in the AD17 reading room on 26 Nov 2026 by a volunteer of the Cercle Généalogique de l'Aunis (La Rochelle), private study only: no image, crop or derivative distributed until the volunteer and the AD17 agree",
     "image_quality": "good",
     "notes": "Two blind passes (agents without the key) and a blind arbiter; see blind/."
    },
@@ -41,7 +41,7 @@
    "country": "France",
    "route": "Poussard, Bordeaux -> M. de Boissiran, at Boissiran (relation not established)",
    "language": "French",
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "none"
@@ -50,7 +50,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Photographs taken in the AD17 reading room on 26 Nov 2026 by a volunteer of the Cercle généalogique d'Aunis (CGAunis), private study only: no image, crop or derivative distributed until the volunteer and the AD17 agree",
+    "source": "Photographs taken in the AD17 reading room on 26 Nov 2026 by a volunteer of the Cercle Généalogique de l'Aunis (La Rochelle), private study only: no image, crop or derivative distributed until the volunteer and the AD17 agree",
     "image_quality": "good",
     "notes": "Two blind passes (agents without the key) and a blind arbiter; see blind/."
    },
@@ -70,7 +70,7 @@
    "country": "France",
    "route": "Poussard, Bordeaux -> M. de Boissiran, at Boissiran near Royan",
    "language": "French",
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "none"
@@ -79,7 +79,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Photographs taken in the AD17 reading room on 26 Nov 2026 by a volunteer of the Cercle généalogique d'Aunis (CGAunis), private study only: no image, crop or derivative distributed until the volunteer and the AD17 agree",
+    "source": "Photographs taken in the AD17 reading room on 26 Nov 2026 by a volunteer of the Cercle Généalogique de l'Aunis (La Rochelle), private study only: no image, crop or derivative distributed until the volunteer and the AD17 agree",
     "image_quality": "fair",
     "notes": "Two blind passes (agents without the key) and a blind arbiter; see blind/."
    },
@@ -124,7 +124,7 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Brice Dudout set the protocol; a volunteer of the CGAunis photographed the bundle at the AD17; AI agents transcribed (two blind passes and a blind arbiter per letter, none of them shown the key), froze the key, ran the pre-registered measures and read.",
+  "human_role": "Brice Dudout set the protocol; a volunteer of the Cercle Généalogique de l'Aunis (La Rochelle) photographed the bundle at the AD17; AI agents transcribed (two blind passes and a blind arbiter per letter, none of them shown the key), froze the key, ran the pre-registered measures and read.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
@@ -168,7 +168,7 @@
   },
   {
    "kind": "reading",
-   "what": "Letter chosen in each digit's set by sense; A read in part (0.877 sure, 0.943 with probable words), B 0.891 sure, 0.953 with probable words after a blind sign plate; C decoded, not read (out-of-focus line starts).",
+   "what": "Letter chosen in each digit's set by sense; A read in part (0.873 sure after the recount of 3 Dec 2026, 0.943 with probable words), B 0.875 sure after that recount (0.891 before), 0.953 with probable words after a blind sign plate; C decoded, not read (out-of-focus line starts).",
    "result": "partial",
    "technique": [
     "contextual inference"
@@ -182,6 +182,15 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Recount after the maintainer's review of PR #1006: words counted sure that the digits do not give made probable (A: d'hier, and parle for 'prie'; B: qui, du, avant, que, tien[s]); the cipher's spelling kept in A (visite, voit, grase, j'attent). A 427 -> 425 of 487 sure (0.877 -> 0.873); B 228 -> 224 of 256 (0.891 -> 0.875); read by sense unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -193,10 +202,10 @@
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "fraction_read": 0.882,
+  "fraction_read": 0.873,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "sure words over cipher words of A and B (427 + 228 of 487 + 256 = 0.882); probable {x}, supplied [x] and unread ‹…› are holes. C is not counted (decoded, not read).",
+  "fraction_read_source": "sure words over cipher words of A and B (425 + 224 of 487 + 256 = 0.873, recounted 3 Dec 2026 after the review of PR #1006); probable {x}, supplied [x] and unread ‹…› are holes. C is not counted (decoded, not read).",
   "first_break": true,
   "verification": [
    "key confirms",
@@ -207,8 +216,8 @@
   "credits": [
    {
     "who": "cgaunis",
-    "role": "transcription",
-    "note": "Cercle généalogique d'Aunis (CGAunis): a volunteer photographed 4 J 1524 at the AD17 on 26 Nov 2026; images for private study, not distributed",
+    "role": "pointer",
+    "note": "Cercle Généalogique de l'Aunis (La Rochelle): a volunteer (who asked not to be named) photographed 4 J 1524 at the AD17 on 26 Nov 2026; images for private study, not distributed",
     "date": "2026-11"
    },
    {
@@ -220,9 +229,14 @@
   ],
   "gaps": [
    {
-    "item": "Letter C",
+    "item": "Letter C, line starts of p. 1 and top of p. 3",
     "blocker": "illegible",
     "detail": "p. 1 left half (17 line starts) and p. 3 top (6 lines) out of focus on the photographs, p. 3 holed; sharp photographs asked for through the volunteer"
+   },
+   {
+    "item": "Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top)",
+    "blocker": "not-attempted",
+    "detail": "decoded with the key sheet, not yet read as sentences"
    },
    {
     "item": "Probable words of A",
@@ -259,7 +273,7 @@
     "reading": "reading_A.md",
     "language": "fr",
     "state": "read in part",
-    "summary": "427 of 487 cipher words sure (0.877); with probable words 0.943. A woman's complaint against a 'dangerous' hypocrite who repeats what happens in the house, then estate business: the metayer, the metairie, a miller who burnt a mill (2,000 livres).",
+    "summary": "425 of 487 cipher words sure (0.873); with probable words 0.943. A woman's complaint against a 'dangerous' hypocrite who repeats what happens in the house, then estate business: the metayer, the metairie, a miller who burnt a mill (2,000 livres).",
     "translation": "translation_A.md"
    },
    {
@@ -270,7 +284,7 @@
     "reading": "reading_B.md",
     "language": "fr",
     "state": "read in part",
-    "summary": "228 of 256 cipher words sure (0.891); 0.953 read by sense after a blind sign plate (4 digits settled, 3/3 controls). Intimate letter ('mon cher fils', 'mon cher ami'; relation not established): a ship to Marennes, a maidservant, cabbages and shoes, his procureur.",
+    "summary": "224 of 256 cipher words sure (0.875); 0.953 read by sense after a blind sign plate (4 digits settled, 3/3 controls). Intimate letter ('mon cher fils', 'mon cher ami'; relation not established): a ship to Marennes, a maidservant, cabbages and shoes, his procureur.",
     "translation": "translation_B.md"
    },
    {

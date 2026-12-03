@@ -12,6 +12,19 @@
    "note": "Recovered and applied a partial key to two 1914 Pancho Villa telegrams."
   },
   {
+   "id": "chu",
+   "name": "Chen-Yu Chu",
+   "kind": "person",
+   "url": "https://github.com/poplolioi11",
+   "github": [
+    "poplolioi11"
+   ],
+   "aliases": [
+    "曲宸宇"
+   ],
+   "note": "Proposed twelve gutter supplements and a conjectural emendation for Vaudreuil's letter of 13 Aug 1760 (issue #1031)."
+  },
+  {
    "id": "project",
    "name": "Daniel Bourdeau, with Claude",
    "kind": "project",
@@ -2025,6 +2038,17 @@
    "note": "Coeditor of the Munkács dispatches (2012)."
   },
   {
+   "id": "hatfield",
+   "name": "Hatfield House Archives (Cecil Papers)",
+   "kind": "archive",
+   "url": "https://www.hatfield-house.co.uk/",
+   "aliases": [
+    "Hatfield House",
+    "Cecil Papers"
+   ],
+   "note": "Holds the Cecil Papers; supplied the shelfmarks CP 150/143 and CP 168/10 and a study copy of CP 150/143 in November 2026 (holbeck1551, issue #712). Images for private study only, not to be republished."
+  },
+  {
    "id": "hhstaw",
    "name": "Hessisches Hauptstaatsarchiv Wiesbaden",
    "kind": "archive",
@@ -2058,18 +2082,18 @@
    "note": "Holds the Joel R. Poinsett Papers (Gilpin collection, not digitised); its staff sent study photographs of the 1811 despatches in November 2026, used for poinsett1813."
   },
   {
-    "id": "gemini4carbon",
-    "name": "Gemini 4 Carbon (via @tttzqw)",
-    "kind": "person",
-    "github": [
-      "tttzqw"
-    ],
-    "url": "https://github.com/tttzqw",
-    "aliases": [
-      "Gemini 4 Carbon",
-      "tttzqw"
-    ],
-    "note": "Autonomous historical cipher solutions led by Gemini 4 Carbon (Google DeepMind) orchestrating Gemini 4 Neon and Hydrogen worker agents, with independent adversarial pre-PR verification via OpenAI Codex (gpt-6.2-astra); compute sponsored and pull requests filed by @tttzqw."
+   "id": "gemini4carbon",
+   "name": "tttzqw (with Gemini 4 Carbon)",
+   "kind": "person",
+   "github": [
+    "tttzqw"
+   ],
+   "url": "https://github.com/tttzqw",
+   "aliases": [
+    "Gemini 4 Carbon",
+    "tttzqw"
+   ],
+   "note": "Autonomous historical cipher solutions led by Gemini 4 Carbon (Google DeepMind) orchestrating Gemini 4 Neon and Hydrogen worker agents, with independent adversarial pre-PR verification via OpenAI Codex (gpt-6.2-astra); compute sponsored and pull requests filed by @tttzqw."
   },
   {
    "id": "brianson",
@@ -2088,10 +2112,226 @@
    "note": "Société historique et archéologique du Périgord; volunteer photographs of AD Dordogne 2 E 1841/18 (Nov 2026, ar-589), credited with her agreement."
   },
   {
+   "id": "lasaar",
+   "name": "Landesarchiv Saarland",
+   "kind": "archive",
+   "aliases": [
+    "Landesarchiv Saarbrücken"
+   ],
+   "note": "State archive of the Saarland, Saarbrücken. Holds Bestand Nassau-Saarbrücken II, with the cipher correspondence of 1673-74 on the captivity of Count Gustav Adolf (Nr. 4683); it pointed out the file and supplied its images."
+  },
+  {
+   "id": "paczynska",
+   "name": "I. Paczyńska",
+   "kind": "person",
+   "aliases": [
+    "Paczyńska",
+    "I. Paczyńska"
+   ],
+   "note": "Editor of Grypsy z Konzentrationslager Auschwitz Józefa Cyrankiewicza i Stanisława Kłodzińskiego (Kraków, WUJ, 2013), which prints the clandestine messages decoded (auschwitz1944: p. 439)."
+  },
+  {
+   "id": "sadzikowska",
+   "name": "L. Sadzikowska",
+   "kind": "person",
+   "aliases": [
+    "Sadzikowska",
+    "L. Sadzikowska"
+   ],
+   "note": "Identität und Fremdheit (V&R unipress 2022, open access, DOI 10.14220/9783737015165); p. 120 and note 240 quote the 4 Sept 1944 gryps with the Paczyńska reference (auschwitz1944)."
+  },
+  {
+   "id": "auschwitzmuseum",
+   "name": "Auschwitz-Birkenau State Museum",
+   "kind": "archive",
+   "aliases": [
+    "Auschwitz-Birkenau State Museum"
+   ],
+   "note": "Holds the clandestine message of 4 Sept 1944 and publishes it on Google Arts & Culture (auschwitz1944)."
+  },
+  {
+   "id": "larragan",
+   "name": "Mikel García Larragan",
+   "kind": "person",
+   "url": "https://mikelgarcialarragan.blogspot.com/",
+   "aliases": [
+    "García Larragan",
+    "M. García Larragan"
+   ],
+   "note": "Author of El blog de García Larragan y Cía; published Spanish historical cipher reconstructions and readings, including Ferdinand II of Aragon's cipher letter of 9 June 1478 (AHPZ C_CRAR/000001/0024, post CCCLXXXIV, 16 July 2026)."
+  },
+  {
+   "id": "marcin-s",
+   "name": "Marcin Ś.",
+   "kind": "person",
+   "url": "https://github.com/nylonW",
+   "github": [
+    "nylonW"
+   ],
+   "note": "Recovered the alphabetical 12-157 letter+CV-syllabary key and full Polish-Latin reading of Józef Mniszech's 18 March 1714 letter (mniszech1714, DECODE R7524) using Gemini 4 Neon (Antigravity) and OpenAI Codex (gpt-6.2-astra)."
+  },
+  {
+   "id": "gideon-bohak",
+   "name": "Gideon Bohak",
+   "kind": "person",
+   "url": "https://albert.ias.edu/bitstreams/b463280e-28c4-4605-b811-75bfa57ddc38/download",
+   "note": "Published the cipher key and identified the ophthalmia heading and urgency formulas."
+  },
+  {
+   "id": "anom",
+   "name": "Archives nationales d'outre-mer (ANOM), Aix-en-Provence",
+   "kind": "archive",
+   "note": "Images of the colonial series (C8 A, C13 A, F3) via IREL; free reuse with the mention « Archives nationales d'outre-mer (France) » (decision 2018-1)."
+  },
+  {
+   "id": "thomas_cb",
+   "name": "Thomas (Cipherbrain)",
+   "kind": "person",
+   "aliases": [
+    "Thomas"
+   ],
+   "note": "Commenter on Klaus Schmeh's Cipherbrain blog (14 Jan 2022, the Lombard message, comments 4, 5, 7, 9): the SOE/BCRA double transposition and Albertelli's 29-letter poem key, in corrected form (lombard1944)."
+  },
+  {
+   "id": "shadowwolf",
+   "name": "ShadowWolf",
+   "kind": "person",
+   "aliases": [
+    "ShadowWolf"
+   ],
+   "note": "Commenter on Klaus Schmeh's Cipherbrain blog; transposition and a transcription of the Lombard message, 14 Jan 2022 (lombard1944)."
+  },
+  {
+   "id": "dooley",
+   "name": "Dooley",
+   "kind": "person",
+   "aliases": [
+    "Dooley"
+   ],
+   "note": "Commenter on Klaus Schmeh's Cipherbrain blog (Galesburg, IL); first to see that the Lombard message is a transposition, 14 Jan 2022 (lombard1944)."
+  },
+  {
+   "id": "two_cb",
+   "name": "TWo (Cipherbrain)",
+   "kind": "person",
+   "aliases": [
+    "TWo"
+   ],
+   "note": "Commenter on Klaus Schmeh's Cipherbrain blog; identified FF as the SOE French Section and Lysander and Hudson as aircraft, 14 Jan 2022 (lombard1944)."
+  },
+  {
+   "id": "albertelli",
+   "name": "Sébastien Albertelli",
+   "kind": "person",
+   "aliases": [
+    "Albertelli",
+    "S. Albertelli"
+   ],
+   "note": "Historian; Les services secrets de la France libre, p. 177 (as cited by Thomas on Cipherbrain, 14 Jan 2022; the page not seen here): the Lombard message of 23 June 1944 used a double transposition with a 29-letter key from a poem (lombard1944)."
+  },
+  {
+   "id": "shd",
+   "name": "Service historique de la Défense (SHD), Vincennes",
+   "kind": "archive",
+   "aliases": [
+    "SHD",
+    "Service historique de la Défense"
+   ],
+   "note": "French defence archives; holds the BCRA radio traffic, including the Lombard message of 23 June 1944 and its decipherment of the time (lombard1944)."
+  },
+  {
+   "id": "grening",
+   "name": "Shawn Grening",
+   "kind": "person",
+   "url": "https://github.com/sgrening",
+   "github": [
+    "sgrening"
+   ],
+   "note": "Read Loménie's cipher letter of 24 Feb 1595 (mornay1593) from Andrew Beling's two cribs, with a ten-figure folded letter key (27 Nov 2026); working with Claude (Anthropic)."
+  },
+  {
+   "id": "schinkel",
+   "name": "Berndt von Schinkel and C. W. Bergman",
+   "kind": "historical",
+   "aliases": [
+    "Schinkel",
+    "Bergman"
+   ],
+   "note": "Minnen ur Sveriges nyare historia (1852-), letters of the Gustavian period printed in Swedish translation."
+  },
+  {
+   "id": "tegner",
+   "name": "Elof Tegnér",
+   "kind": "historical",
+   "aliases": [
+    "Tegnér"
+   ]
+  },
+  {
+   "id": "mgerman",
+   "name": "Mike German (Steps Ventures)",
+   "kind": "person",
+   "url": "https://github.com/steps-re/dorffler-cipher",
+   "github": [
+    "steps-re"
+   ],
+   "aliases": [
+    "Mike German",
+    "Steps Ventures"
+   ],
+   "note": "Found and transcribed the original key of Simon Dörffler's despatches, 'Clavis Positiva et Resolutiva mit Resident Dörfler' (Riksarkivet, Chifferklaver vol. 3, III:20), CC BY 4.0, copied here with his permission (PR #742, 1 Dec 2026; research/dudout_dorffler1773/original_key/); tested TABLE-C04 on a strip transcription of 19/100-103 and proposed additions (PR #742, Nov 2026). Works with AI agents (Gemini, Claude)."
+  },
+  {
+   "id": "nilsson",
+   "name": "Willy Nilsson",
+   "kind": "person",
+   "url": "https://github.com/WillyNilsson",
+   "github": [
+    "WillyNilsson"
+   ],
+   "note": "Directed and coordinated AI agents (OpenAI ChatGPT / GPT-6 Astra Pro and collaborating agents) that found that Düben's cipher on 104R-105L of K 259 is the cipher of the 6 March 1764 clear (issue #1160, 2 Dec 2026) and matched the Stockholm 1918 telegrams of catalogue 654 to Lasry's code 97/9700 records, with a header check (issue #1161, 2 Dec 2026). GitHub contributor (issue #1145, 1 Dec 2026): located the 9 March 1915 Rosamonde telegram in JACAR B03050087700 and proposed a partial reading of its middle groups, with OpenAI Codex (GPT-6.2 Astra, Ultra) and a second Codex agent checking the handwriting; credit as asked in the issue. GitHub contributor working with OpenAI Codex (GPT-6.2 Astra): \"project initiator and submission coordinator\" for Codex's archival comparisons and proposed readings, Dec 2026 (issues #1138, #1144, #1146, #1159). Identified Román Galán in the Coahuila telegram T35 of 25 Jun 1906 (coahuila1906, issue #1146).",
+   "aliases": []
+  },
+  {
+   "id": "impossiblebearclaw",
+   "name": "impossiblebearclaw",
+   "kind": "person",
+   "url": "https://github.com/impossiblebearclaw",
+   "github": [
+    "impossiblebearclaw"
+   ],
+   "aliases": [],
+   "note": "GitHub contributor (issue #1162, 2 Dec 2026): a transcription and reading of f. 209v, the last page of the Hautefort letter in BnF fr. 15568 (hautefort1584, catalogue 2841), and the address on f. 210v; recorded as a contributor's report. The issue gives no credit line, so the account name is used."
+  },
+  {
+   "id": "las7",
+   "name": "Seiji Sakurai",
+   "kind": "person",
+   "url": "https://github.com/las7",
+   "github": [
+    "las7"
+   ],
+   "aliases": [],
+   "note": "GitHub contributor (issues #1152 and #1153, 1 Dec 2026): the double-transposition keys of 28 May 1940 and of the second message of 9 April 1940 of the Flak radio messages (flak1940), found with an own known-plaintext search written and run with Claude. Credit name confirmed by the author from this account on #1152 and #1153 on 2 Dec 2026 (\"please credit as Seiji Sakurai\"); credited as Seiji Sakurai with the GitHub account las7 (decision by Daniel Bourdeau, 3 Dec 2026)."
+  },
+  {
+   "id": "apples",
+   "name": "Jimmy Apples",
+   "kind": "person",
+   "url": "https://github.com/Jcode1956/1859-Napoleon-Code-E",
+   "github": [
+    "Jcode1956"
+   ],
+   "aliases": [
+    "apples_jimmy"
+   ],
+   "note": "His own decipherment (from the ciphertext alone, by his statement) of code E, the 1859 telegrams between Napoleon III and Empress Eugénie (BnF NAF 11355), \"with the help of GPT 6 Astra and a little bit of help from Opus 5.5\": published on X on 5 Oct 2026 (by the contributor), repository Jcode1956/1859-Napoleon-Code-E (CC0), sent as issue #1157 (2 Dec 2026); recorded in eugenie1859 as prior art beside George Lasry's decipherment."
+  },
+  {
    "id": "cgaunis",
    "name": "Cercle Généalogique de l'Aunis (La Rochelle)",
    "kind": "person",
    "note": "Genealogical society of La Rochelle: a volunteer (who asked not to be named) photographed the Boissiran bundle (AD Charente-Maritime 4 J 1524) in the reading room on 26 Nov 2026, for private study; images not distributed."
   }
-]
+ ]
 }

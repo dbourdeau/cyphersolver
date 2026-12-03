@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All cipher signs, grouped · Penn LJS 51</title>
+<meta name="description" content="Every cipher sign on the pages of Penn LJS 51, grouped by cipher and by sign, with the letter each stands for. Click a sign to see it on the page.">
+<link rel="stylesheet" href="keys.css">
+<link rel="stylesheet" href="signs.css">
+</head>
+<body><a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to the signs</a>
+<header><div class="wrap"><a href="../ljs51corpus.html#keys">← Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)</a>
+<h1>All cipher signs, grouped</h1>
+<p id="summary">Every cipher sign on the pages, grouped by cipher and by sign: each row is one sign of that cipher&rsquo;s alphabet, with the Arabic letter the key gives it and every place it occurs. Click a sign to open the page in the 3D book with the sign marked. <a href="story.html">How the signs are used and shared, and the strangest of them →</a> · <a href="shapes.html">The signs grouped by shape, across ciphers →</a></p></div></header>
+<div class="layout wrap"><aside aria-label="Ciphers"><label for="find">Find a cipher or folio</label>
+<input id="find" type="search" placeholder="e.g. 57v.4 or 37r" autocomplete="off">
+<p class="hint">Ciphers in folio order.</p><nav id="list" aria-label="Ciphers"></nav></aside>
+<main id="main" tabindex="-1"><p id="loading" role="status">Loading the sign catalogue…</p><article id="article" hidden>
+<nav class="paging" aria-label="Adjacent ciphers"><a id="prev"></a><a id="next"></a></nav>
+<h2 id="title"></h2><p class="meta" id="meta"></p><div id="rows"></div></article>
+<section class="about"><h2>How this list was made</h2>
+<p>The signs were cut from Penn&rsquo;s master images by a segmenter and re-cut, line by line, against the transcription of each cipher; red glosses are left out. Each sign carries the label the transcription gives it and the letter of the key rebuilt from the compiler&rsquo;s plaintext.
+The list was then checked by eye in four rounds: a reader went through every row looking for signs that are not the row&rsquo;s sign, and a second reader confirmed each finding before it was applied
+(findings per round 384, 107, 56, 3). 194 signs were moved to the sign they are, 163 boxes that are no single sign of their cipher (a word divider, a fragment, two signs, a shape the key lacks) lost their letter, and 55 labels that were the same sign under the same letter were merged. A fifth check (1 December 2026, from the review of the shapes) found five more boxes that are the three dots of a word divider (7r.5 S10, 43r.1 S4, 43r.6 S14, 44r.10 S16, 103v.2 S9); they lost their letter, and the letter the plaintext needs went to the unlettered box beside each, where the run had been shifted by one.
+Cipher 22v.9 is shown as doubtful as a whole: its own record finds its key inconsistent. Near-ties between two similar signs were left as transcribed.
+The corrections are in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/sign_relabels.json">sign_relabels.json</a>, the whole list in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs51corpus/sign_catalogue.json">sign_catalogue.json</a>.</p></section>
+</main></div>
+<footer class="wrap">Manuscript images: University of Pennsylvania, Kislak Center, LJS 51, via <a href="https://openn.library.upenn.edu/Data/0001/html/ljs51.html">OPenn</a>. See also the <a href="../library/index.html">3D book</a>.</footer>
+<script src="signs.js" defer></script>
+</body></html>

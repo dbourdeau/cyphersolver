@@ -44,3 +44,5 @@ their key letter (96.5%; v1 218 of 229, 95.2%), 3 surplus, 7 dropped. The remain
 readings (توهمها, وخمد, العسي) and the scribal slips above; against ترميها / يحمد / القسي the only true
 disagreements left are the slips (الاكانف, وطيها, تتجافاها, اصلاح, وجهها, جملها) and the omitted ها-ا in منه ما.
 Note: `verify.py` crashes on a cp1252 console after its first line (run with PYTHONUTF8=1).
+
+**Correction, 2 Dec 2026.** 2 Dec 2026: the signs of 48r l.9 before CR are Q W on the page, not W Q (re-read on the OPenn image at 4x, boxes drawn: the crossed Q stands right of the W). The cipher writes الاكناف, with no transposition. The الاكانف transposition above is withdrawn (NOTES.md, Correction).

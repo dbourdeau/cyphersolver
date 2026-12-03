@@ -1,8 +1,20 @@
 # Blind sign plate boissiran-lettreB-2711 (letter B) — answers and result
 
-Rule `REGLE-SELECTION.md` (SHA-256 033239a3…9a9d) hashed on 27 Nov 2026 01:28:59 with the box file, before any vignette. Answers `reponses-boissiran-lettreB-2711.json` (SHA-256 7a359358…e8cd), exported by Brice Dudout on 27 Nov 2026 11:39 UTC, copied byte for byte. Question key revealed after the export: `key-revealed-boissiran-lettreB-2711.json` (SHA-256 99b70d00…9537, as in the plate's SHA256SUMS). No vignette, crop or image is committed: the AD17 photographs are private.
+Rule `REGLE-SELECTION.md` (SHA-256 033239a3…9a9d) hashed on 27 Nov 2026 01:28:59 with the box file, before any vignette. Answers `reponses-boissiran-lettreB-2711.json` (SHA-256 7a359358…e8cd), exported by Brice Dudout on 27 Nov 2026 11:39 UTC, copied byte for byte. Question key revealed after the export: `key-revealed-boissiran-lettreB-2711.json` (see the hashes below). No vignette, crop or image is committed: the AD17 photographs are private.
 
 One digit per question, three shapes of the same hand as options, two sure examples per shape, no value and no word shown.
+
+## Hashes: original and redacted copies (3 Dec 2026)
+The rule and the revealed key named the volunteer photographer on one line each. She asked not to be named, so on 28 Nov
+2026 that name alone was replaced in both files (rule, line 11: "une bénévole du Cercle Généalogique de l'Aunis (La Rochelle)";
+revealed key, `source`); nothing else was changed. The originals are kept privately.
+
+| file | original (hashed before the plate / in the plate's SHA256SUMS) | redacted copy committed here |
+|---|---|---|
+| `REGLE-SELECTION.md` | `033239a3fcccb57e14a70bc05b83def075d3f76e9849541a6229663560779a9d` (in `REGLE-SELECTION.sha256`, 27 Nov 2026 01:28:59) | `7b3a4e4a9fa1313489a9eeef69a3d7f863250f8867c07bd554e11971a392fa68` |
+| `key-revealed-boissiran-lettreB-2711.json` | `99b70d00e2b2cfc27c59d6519e8589be145e8c8c555313606a6c403e34307be5` (the private key file, in the plate's SHA256SUMS) | `b7a12bb888d8d9685781814a3d970d6e8c95c050678fb15ef266418fd49d8972` |
+
+(The short form "99b70d00…9537" given here before was wrong in its tail; the full hash above is the one in the plate's SHA256SUMS.)
 
 ## Controls (3/3)
 | q | Control | Expected | Answer |

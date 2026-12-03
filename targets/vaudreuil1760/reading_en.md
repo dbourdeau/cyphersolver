@@ -1,6 +1,7 @@
 # English rendering: Vaudreuil to the minister, Montréal, 13 Aug 1760 (ANOM COL C11A 105 ff.147-152)
 
-Working translation of `reading.md`. `[...]` = lost in the gutter; `[?]` = legible in the cipher but not read.
+Working translation of `reading.md`. `[...]` = lost in the gutter; `[?]` = legible in the cipher but not read. `[?the]` (f.150v.23)
+= a conjecture (473 read as 673, la), 1 Dec 2026. The twelve gutter supplements of 1 Dec 2026 are not marked in the English.
 
 I have dealt by ordinary letters with what has happened in the various parts of the Colony since the last accounts I had the honour
 of giving you. I have kept for this enciphered letter the particulars which it would be dangerous for the enemy to learn at this
@@ -46,7 +47,7 @@ defence of the Colony. It is going to be attacked briskly on every side; the Eng
 them? Battalions of which the fullest is not half [...] what it should be, militia and Indian nations, the latter [grow] weary of our extreme destitution; it needs
 nothing less than my care and their attachment to set in motion the smallest of armies. The enemy will be infinitely superior to all our
 forces united, far from having a single man over the number of our battalions; most of the militia and Indians have no part in the design.
-We have only ten [...] thousand pounds of powder in the interior [?] Colony; it will soon be [used up] if we have to use our artillery.
+We have only ten [...] thousand pounds of powder in the interior of [?the] Colony; it will soon be [used up] if we have to use our artillery.
 
 We are no better off for provisions, although the Canadians hasten to supply all they have. General Amherst, who knows our extreme distress,
 seizes the urgent moment of our harvests to make his greatest efforts. The circular letter that M. Bigot wrote jointly with me to the militia

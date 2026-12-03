@@ -332,6 +332,12 @@
    "kind": "verification",
    "what": "Checked the files while preparing a HistoCrypt submission: the heading of transcription.txt (and its copy on the page) named the sender as Ferdinand II and the place as Wien; the letter is from Ferdinand of Bavaria, Elector of Cologne, written at Bonn, as the NOTES say. Corrected the heading. Also checked mechanically that each of the 352 letter words (words of two-digit tokens) decodes with key.txt to a word of the matching line of reading.txt (0 missing; check_decode.py in the deposit), and re-ran count_r9425.py (1524 of 1567 = 97.3%). Key, transcription and readings unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.txt applied to transcription.txt (decode.py's rule with solve.py's parse(): two-digit numbers are letters, z and c end a word, the line-end sign carries a word over, other groups are nomenclator groups and stay open), against R9426_reading.md as one run; clear text left out on both sides; counted over cipher words. 353 letter words, 106 open nomenclator words. 352 of 353 words are the key's output as printed, the eight [?word] included. The one difference was unmarked: the last transcribed word, zzthun (P9.14, cut off by the line-end sign), is not in the reading, which ends at religion. One bracket added to R9426_reading.md (religio[n], the letter beside the gap) with a header sentence; no letter changed. Now every difference is marked (replay: reproduces; 351 exact, 2 marked). R9426_reading.md was joined by script from reading.txt, the decoder's output, so agreement is expected. R9425 is not replayed: r9425/reading.md is a normalised rendering (Herrn for hern, geliebten for gliebten), not the key's letters.",
+   "result": "worked"
   }
  ],
  "outcome": {

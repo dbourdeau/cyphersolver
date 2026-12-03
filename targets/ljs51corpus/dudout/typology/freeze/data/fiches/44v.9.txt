@@ -1,0 +1,22 @@
+# UNITÉ 44v.9
+
+## Record chains_all.json : 44v.9
+- style: "H (fa, the commonest), stroke-with-bar (alif), small ring (nun), 3/m-box (lam), 8-like (mim), 9 (ha), long ya-tail and L-shapes (waw), 6-hook (ya), dotted ring, double box, dash (sin); dividers bare three-dot clusters"
+- red_gloss: false
+- technique_note: "heading 44v l.8: ومن ذلك; after the plaintext 45r l.1: وهذا البيت ايضا حله عجب ('this verse too, its solution is a marvel')"
+- notes: "An ink blot at the left end of l.9 covers a divider; the segmenter counts a stroke in it as a sign (16 on l.9). Last line holds 4 signs (ومسي)."
+- fit_check: "fits exactly: 42 signs by eye = 42 letters; 10 groups vs 9 words because the cipher writes فوا | عجبا as two groups; with that, every group equals its word length (5,3,4,6,7,3+4,2,4,4). Substitution consistent (fa = H in all five fa's, nun = ring, lam = 3-box, alif = barred stroke)."
+- answered: "yes"
+- plaintext.text: "وفينا فلم نفلح وخانوا فافلحوا فواعجبا من محسن ومسيء"
+
+## Ligne keys_eye/REPORT.md
+| 44v.9 | 42 | 42 | 42 | 13 | 4 | 100.0% / 100.0% (38 occ.) | n/a | consistent: one letter per shape, one shape per letter; فوا / عجبا two groups; ومسي without hamza |
+
+## keys_eye/44v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 42
+- measures: {"signs_total": 42, "letters_total": 42, "words": 10, "groups": 9, "aligned_pairs": 42, "surplus_signs": 0, "dropped_letters": 0, "shapes": 13, "singleton_shapes": 4, "singletons": ["S10", "S11", "S12", "S9"], "repeated_occurrences": 38, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 42 signs = 42 letters, 10 groups (فوا | عجبا written as two groups) for 9 words; one letter per shape, one shape per letter; hamza of مسيء not written (ومسي, 4 signs); record transcription confirmed"
+- notes: ["Rows 9-12 of image 0084_0093: 13 + 13 + 12 + 4 = 42, as the record. The ink blot at the left end of l.9 covers the divider after نفلح; the waw sign after it opens وخانوا.", "و is one sign throughout (six times), a hook turning into a long tail; the record's 'long ya-tail and L-shapes' are this one shape (cmp_waw.png)."]
+- fit_against_record_wording: {"signs_total": 42, "letters_total": 43, "words": 9, "groups": 9, "aligned_pairs": 42, "surplus_signs": 0, "dropped_letters": 1, "shapes": 13, "singleton_shapes": 4, "singletons": ["S10", "S11", "S12", "S9"], "repeated_occurrences": 38, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}

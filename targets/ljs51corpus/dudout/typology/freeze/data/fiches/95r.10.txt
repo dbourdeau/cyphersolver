@@ -1,0 +1,22 @@
+# UNITÉ 95r.10
+
+## Record chains_all.json : 95r.10
+- style: "Arabic-letter shapes used as signs (they do not stand for themselves): H (= alif, very frequent), lam-alif shape (= lam), sin-shape (= jim), w (= ba'), loops, 8, a dotted stroke (= nun), a long dash (= kha')"
+- red_gloss: false
+- technique_note: "95r l.4-9: ولكنه كتب عوض خاضع ضارع وهي اتم المعنى وابلغ / واحسن وهذا من اغرب الاتفاق لانه لم يتكرر فيه الخا والضاد / وليس فيه را ثم كتب له الشيخ شهاب الدين المترجم ستا [?] / اعني اقتضى ذلك فارسله من سرياقس قبل حله فوقفت / عليه وحللته على اقل من ثلاث درج مع الهم العظيم من / نسخته ('then al-Shaykh Shihab al-Din al-Mutarjim wrote to him ... and sent it from Siryaqus before solving it; I came upon it and solved it in less than three daraj, despite the great worry, from his copy'). After the block 95r l.13: فكتبت عرفته حله وانه من قصيدة قبله; 95v l.4-9: وكتبت بعد ذلك ما ذكر [?] فحل الجميع وارسله / فالثاني وهو الاول / [verse] / والاول وهو الثاني / [verse] / الضنين البخيل الشحيح والذي كتبته ارتجالا منه. The labels match the cipher: it enciphers 'the first' (ربما جاد ...) first, then 'the second' (سمح الطرف ...)."
+- notes: "The draft's 'two long lines whose middle stretches are identical' explained by the repeated words. The plaintext is introduced only by the labels الثاني/الاول on 95v."
+- fit_check: "fits exactly: 79 signs = 79 letters (39 + 40); 17 groups = 17 words, group by group. The repeated words show the key: جاد (sin-shape H lam) twice, بال in بالنفيس/بالنفوس/بالدمع (w H lam-alif), H = ا in every word (ربما, جاد x2, بالنفيس, مثلما, بالنفوس, الرجال x2, الطرف, بالدمع, الخدود, انهمال). The middles of 95r l.10 and l.11 look identical because they are جاد بالنف... in both verses."
+- answered: "yes"
+- plaintext.text: "ربما جاد بالنفيس ضنين مثلما جاد بالنفوس الرجال / سمح الطرف بالدمع بعد دمع فهذين في الخدود انهمال"
+
+## Ligne keys_eye/REPORT.md
+| 95r.10 | 79 | 79 | 79 | 21 | 7 | 100.0% / 100.0% (72 occ.) | n/a | consistent: the second verse gives بالدما and فلهذين. |
+
+## keys_eye/95r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 79
+- letters: 79
+- measures: {"signs_total": 79, "letters_total": 79, "aligned_pairs": 79, "shapes": 21, "singleton_shapes": 7, "repeated_occurrences": 72, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ر": ["S1", "S15"]}}
+- verdict: "consistent: the second verse gives بالدما and فلهذين."
+- notes: "The end of بالدما is unmistakably H (alif); compare the different ʿayn in بعد and دمع. The crossed form after fāʾ in فلهذين is lām, as in the repeated بالـ sequence. Its following loop occurs as hāʾ in انهمال. The two r-forms vary in curvature; the spelling of دما without hamza fits the copy."
+- fit_against_record_wording: "79 signs = 79 aligned letters. The record has بالدمع for بالدما and omits the lām of فلهذين; the by-eye count on 95v l.2 is 15, including the lām."
