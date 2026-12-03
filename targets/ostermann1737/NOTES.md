@@ -290,8 +290,10 @@ figure of record stays **144 of 152 (0.947)** unless the maintainers accept this
   sha256 ec57c80508574ed4b587489259e2e6cefc8ee22de5784896342e8ca928711eb2. Hashed in the browser; not committed.
 - The pass is **not blind**: the reader knew the key, decode and reading. Each change is a shape judgement against clear
   signs of the same label on the leaf (`SECOND_PASS_OBS.md`), written as a layer
-  (`transcription_corrections_2026-12-04_secondpass.tsv`) and frozen and time-stamped before the decode
-  (`FREEZE_SECONDPASS.txt`, 2026-12-03T14:28:56Z; RFC 3161 Sectigo and FreeTSA).
+  (`transcription_corrections_2026-12-04_secondpass.tsv`) and frozen before the decode
+  (`FREEZE_SECONDPASS.txt`, clock 2026-12-03T14:28:56Z; `FREEZE_SECONDPASS_DECODE.txt`, 2026-12-03T14:30:55Z; md5 and sha256 lists
+  with a clock line, no RFC 3161 token or other external time-stamp for this pass). The files name the pass 4 Dec 2026 but the
+  freeze clocks read 3 Dec 2026; the discrepancy is unresolved (probably a date typed in the files against the clock).
 - Changes (5 signs, 4 words):
   - l.5 `S16 S16?` is one S16 (three legs under one bar): которыхъ.
   - l.8 the mark above the line end is S17 (the а-shaped л), with a trailing flourish: писал.
@@ -312,7 +314,8 @@ figure of record stays **144 of 152 (0.947)** unless the maintainers accept this
 
 ## Maintainer review of the second pass (3 Dec 2026, review round 5)
 
-By Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); not a person.
+By Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); not a person. The pass (PR #1221) was integrated through PR #1225.
+The two figures on the page are crops from the Commons image; the crop source (thumbnail or original) is not recorded, no md5 or script for them.
 
 - **Accepted as the figure of record: 148 of 152 words (0.974), class read.** Each of the five changes is a re-read of a
   sign on a better image (lossless archive PNG instead of a re-encoded thumbnail), with its shape compared against sure
