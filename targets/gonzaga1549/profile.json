@@ -277,7 +277,7 @@
   },
   {
    "id": "ph1546",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Felipe II, rey de España, sfasc. II, cc. 5-6",
    "date": "25 Jun 1546",
    "year": 1546,
@@ -306,7 +306,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF images",
     "image_quality": "good",
-    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group A of the file)."
+    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group A of the file). Read in part on 3 Dec 2026 from Brice Dudout's arbitrated shape transcription (two blind readers and a shape-only arbiter, 27 Nov 2026), corrected at the image at the places listed in dudout_philip1546/sign_corrections_1546.tsv."
    }
   },
   {
@@ -538,7 +538,8 @@
   "models": [
    "claude-sonnet-5-5",
    "claude-opus-5-5",
-   "OpenAI Codex (GPT-6, Beling review and replay; individual reader model IDs unrecorded)"
+   "OpenAI Codex (GPT-6, Beling review and replay; individual reader model IDs unrecorded)",
+   "claude-fable-5-2 (Anthropic API; reading A of 25 Jun 1546, dudout_philip1546)"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-02",
@@ -1043,6 +1044,12 @@
    "kind": "verification",
    "what": "Issue #618: Brice Dudout's second, non-blind pass over the 23 places of 14 Nov 1549 (2 Dec 2026) agrees with the 22 settled on 1 Dec; his description of the sign at 60v B22 favours hallarnos as probable. Decision by Daniel Bourdeau, 3 Dec 2026: no change, since the look was not blind and his blind shape check of 28 Nov was already weighed; hallarse / hallarnos stays open until a blind comparison by a second reader. His D11.22 note agrees with the change already made (g-1dot ra). Recorded in NOTES and comparison_14nov1549.tsv; no reading, count or class change.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "25 Jun 1546 (ph1546, dudout_philip1546): two independent readings with WAINUT's key from Brice Dudout's arbitrated shape transcription: A by Fable (Anthropic API, claude-fable-5-2), B by Claude Opus 5.5 written blind to A and hashed (SHA-256 ec1eee2f...). Same word at 182 of 185 places; the same corrections made at the image by both (crossed x with two dots = pri, barred o = ge, y with two dots = si, q = u); seven-2dots = bi and ys-1dot = ua replace the crosswalk of PR #1012. Sure = both agree and every sign has a key value or one confirmed in two contexts: 169 of 185 words (91.4%), 13 probable, 1 restored, 2 unresolved. Reservation: B's reader had seen a summary of A's theme and eight of A's value corrections. Read in part.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1124,9 +1131,14 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "Philip 25 Jun 1546, 14 Mar 1553 and the letter catalogued 16 Jun 1563: decoded from one rough blind pass, not read",
+    "item": "Philip 14 Mar 1553 and the letter catalogued 16 Jun 1563: decoded from one rough blind pass, not read here (25 Jun 1546 is now read in part, see the next gap)",
     "blocker": "not-attempted",
     "detail": "need a pass in a named sign set; the 14 March 1553 Spanish sheet on cc. 37r–38r supplies six reference passages for a sign-by-sign check"
+   },
+   {
+    "item": "Philip 25 Jun 1546: 16 of 185 words not sure (13 probable, 1 restored, 2 unresolved); 7 more sure words would pass 95%",
+    "blocker": "open-codes",
+    "detail": "signs without a key value or against it: 7 used for y (l. 11), plain e = i (infantes), L with an overbar (manda), crossed double stem (sabe), g-o = ho (hechos), small u with a dot below (ya, twice), b with a circumflex (havria), code ceet = reyno (twice); a letter-by-letter plate on these signs is with Brice Dudout (3 Dec 2026)"
    },
    {
     "item": "Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzon, 6 Oct 1552): full cipher transcriptions open",
@@ -1236,6 +1248,12 @@
     "note": "With AI agents, compared the disputed signs of the 14 Nov 1549 letter on the Estense images and proposed a reading at eleven of the 23 places where the two readings differ (beling_nov1549/); proposals, not applied.",
     "date": "2026-11-18",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/833"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "25 Jun 1546 (ph1546) read in part, 169 of 185 words sure (91.4%), from two independent readings with WAINUT's key: Fable (Anthropic API) and Claude Opus 5.5 written blind and hashed; sign corrections at the image (dudout_philip1546)",
+    "date": "2026-12-03"
    }
   ],
   "texts": [
@@ -1413,6 +1431,24 @@
      "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
      "date": "2026-11-03",
      "note": "Read as sentences 3 Nov 2026. This is the weakest of the four, but it is just coherent. The first sentence starts mid-thought, leaves the destination of the 'baxada' unread ('[T]'), and keeps 'condision' in the Spanish while the English renders it 'provision', a mismatch the reading does not explain. In the second sentence, the subject 'copia de la minuta del priuilegio del vicariato' is four stacked proposals from 'capaa', 'misuta', 'disulerio' and 'uicaraato'. 'priuilegio' is the shakiest of them. The rest of that sentence (thanks, 'embiarla', 'scriuo al obispo de Arras') reads well."
+    }
+   },
+   {
+    "doc": "ph1546",
+    "label": "Brice Dudout's reading: Philip to Ferrante Gonzaga, Madrid, 25 Jun 1546, cc. 5r-5v",
+    "transcription": "dudout_philip1546/25jun1546_words.tsv",
+    "decryption": "dudout_philip1546/25jun1546_decryption.txt",
+    "reading": "dudout_philip1546/25jun1546_reading.md",
+    "translation": "dudout_philip1546/25jun1546_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.914,
+    "summary": "Reports say the prince of Albret is gathering artillery and munitions at Navarrens, which he has fortified, to attempt something against Navarre, but he is not known to have foreign troops. Two thousand foot raised for Lombardy wait at Tortosa for the galleys of the Prince (Doria) and of Sicily.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (AI agent, for Brice Dudout; a model reading, not a person), as reader B, blind to reader A (Fable, Anthropic API)",
+     "date": "2026-12-03",
+     "note": "Read as sentences 3 Dec 2026. Both paragraphs read throughout as coherent Spanish of the 1540s; the two readings give the same word at 182 of 185 places. Read in part: 169 of 185 words sure (91.4%), counted on sure words only; 13 probable, 1 restored, 2 unresolved, each with its reason in the reading. Weakest: 'y de [lo] que' (l. 11), 'estan ‹ya› hechos', 'lo ‹havria› de veer', 'navios mancos'. Reader B had seen a summary of A's theme and eight of A's value corrections before reading."
     }
    },
    {
