@@ -71,10 +71,20 @@ def build_html(pages):
         out.append(o)
     (HERE / 'coverage-data.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
     n = collections.Counter(r['status'] for r in d)
+    import build_sweeps as BS                       # tools/ is on the path since built_data()
+    L = BS.build({r['archive'] for r in d})
+    for a in L['archives']:
+        k = next((c for c, rid in BS.COVERAGE_ARCHIVES.items() if rid == a['id']), None)
+        if k:
+            c = collections.Counter(r['status'] for r in d if r['archive'] == k)
+            a['cov'] = k; a['vol'] = [c[x] for x, *_ in STATUS]
+    (HERE / 'coverage-sweeps.json').write_text(json.dumps(L, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
+    views = [('archives', 'Archives', len(L['archives'])), ('sweeps', 'Sweeps', len(L['sweeps'])), ('gaps', 'Open gaps', len(L['gaps'])), ('shelves', 'Shelves', len(d))]
+    vsw = ''.join(f'<button type="button" class="vview" data-view="{k}" aria-pressed="{"true" if k == "archives" else "false"}">{lab} <b>{c:,}</b></button>' for k, lab, c in views)
     chips = ''.join(f'<button type="button" class="vchip s-{k}" data-s="{k}" aria-pressed="false" title="{html.escape(desc)}"><span class="vm" aria-hidden="true">{m}</span>{lab} <b>{n[k]:,}</b></button>'
                     for k, m, lab, desc in STATUS)
     legend = ''.join(f'<dt class="s-{k}"><span class="vm" aria-hidden="true">{m}</span> {lab}</dt><dd>{html.escape(desc)}</dd>' for k, m, lab, desc in STATUS)
-    meta = json.dumps({'status': {k: [m, lab] for k, m, lab, _ in STATUS}, 'archives': arch, 'labels': LABELS, 'inv': built['inventory'], 'req': req, 'next': [r['id'] for r in BC.next_up(built, 20)]}, ensure_ascii=False)
+    meta = json.dumps({'status': {k: [m, lab] for k, m, lab, _ in STATUS}, 'archives': arch, 'labels': LABELS, 'inv': built['inventory'], 'req': req, 'next': [r['id'] for r in BC.next_up(built, 20)], 'repo': REPO}, ensure_ascii=False)
     old = sum(bool(r.get('older')) for r in d)
     worth = home_count(d); easy = sum(bool(r.get('easy')) for r in d)
     E = html.escape
@@ -113,22 +123,30 @@ def build_html(pages):
 
 <section class="hero">
   <h1>Sweep coverage</h1>
-  <p class="sub">Which old volumes contain secret writing? Every spine on these shelves is one volume. Most have not been fully searched, and anyone can search one from home.</p>
+  <p class="sub">Where has the project looked for secret writing, and how closely? {len(L['archives'])} archives, {len(L['sweeps'])} sweeps, and {len(d):,} volumes followed one by one. Most volumes have not been fully searched, and anyone can search one from home.</p>
   <p class="vcta"><button type="button" class="vgo" id="vdice">Pick a volume for me</button> <a href="#next">or see the {len(items)} best to search next</a></p>
 </section>
 {tabs('coverage')}
 
 <main class="wrap">
 <div class="vtool" id="vtool">
-<div class="vbar"><input type="search" id="vq" placeholder="Search a shelfmark, name or date" aria-label="Search the volumes">
+<div class="vviews" role="group" aria-label="What to show">{vsw}</div>
+<div class="vset" data-set="ledger"><div class="vbar"><input type="search" id="lq" placeholder="Search an archive, a city, a country or a sweep" aria-label="Search the archives and sweeps"><span class="vcount" id="lc" aria-live="polite"></span></div>
+<div class="vchips" id="lchips" role="group" aria-label="Filters"></div></div>
+<div class="vset" data-set="shelves" hidden><div class="vbar"><input type="search" id="vq" placeholder="Search a shelfmark, name or date" aria-label="Search the volumes">
 <select id="va" aria-label="Archive"><option value="">All archives</option>{''.join(f'<option value="{k}">{html.escape(v[0])}</option>' for k, v in arch.items())}</select>
 <span class="vcount" id="vc" aria-live="polite"></span><button type="button" class="vchip vflag" id="vr" hidden>Clear filters</button></div>
 <div class="vchips" role="group" aria-label="Filters">{chips}<span class="vsep" aria-hidden="true"></span><button type="button" class="vchip vflag" id="vworth" aria-pressed="false">Still worth searching ({worth:,})</button><button type="button" class="vchip vflag" id="veasy" aria-pressed="false" title="Unread cipher beside solved cipher">Easy start ({easy})</button>{again}</div>
 </div>
-<p class="vnote">Spines stand in shelf order. Pick a series name to list its volumes. <b>Red does not mean &ldquo;no cipher&rdquo;:</b> one search, with one method, found nothing.</p>
+</div>
+<p class="vnote" data-note="archives">Depth is the closest search on record for an archive. <b>A catalogue search cannot show that an archive holds no cipher:</b> catalogues rarely note it.</p>
+<p class="vnote" data-note="sweeps" hidden>Every sweep in the research notes, newest first within its area. &ldquo;Finds&rdquo; are the leads a sweep kept: 0 means it searched and kept nothing, a dash means it kept its finds elsewhere.</p>
+<p class="vnote" data-note="gaps" hidden>From the project&rsquo;s coverage notes, as each sweep recorded it. No archive was contacted to write them, so a block may have lifted since.</p>
+<p class="vnote" data-note="shelves" hidden>Spines stand in shelf order. Pick a series name to list its volumes. <b>Red does not mean &ldquo;no cipher&rdquo;:</b> one search, with one method, found nothing.</p>
 <div class="vx2">
-<div id="vols"><p>Loading the volumes&hellip;</p></div>
-<aside class="vpane" id="vpane" aria-label="The volume you picked"></aside>
+<div id="led"><p>Loading the archives&hellip;</p></div>
+<div id="vols" hidden></div>
+<aside class="vpane" id="vpane" aria-label="What you picked"></aside>
 </div>
 <div class="vtip" id="vtip" hidden></div>
 <noscript><p>This list needs JavaScript. The search records are in <a href="{REPO}/blob/main/sweep_coverage.json">sweep_coverage.json</a>.</p></noscript>
@@ -150,7 +168,8 @@ def build_html(pages):
 <p>These numbers are small, so read them as a first measure. To test a method fairly, run it on the {bench} volumes where the cipher images are already known and compare. <a href="{REPO}/blob/main/research/COVERAGE_SWEEP.md">How to do that, and how to add your own search</a>.</p>
 
 <h2 id="about">About this list</h2>
-<p>This is a trial. For Riksarkivet, 18 series (the Diplomatica series and Skrivelser till konungen) are counted against the archive&rsquo;s own list of volumes: each of those series shows how many volumes the archive holds and how many have images online. Everything else, and all of the BnF, lists only volumes the project has listed, searched or worked on. It comes from the <a href="catalogue.html">catalogue</a>, the write-ups, the project&rsquo;s search notes and <a href="{REPO}/blob/main/sweep_coverage.json">the search records</a>. Some volumes are left out on purpose.</p>
+<p>The archives, sweeps and open gaps are drawn from the project&rsquo;s research notes: one folder per sweep, its list of finds, and <a href="{REPO}/blob/main/research/COVERAGE.md">the coverage notes</a>. Each find is matched to its holding archive by its shelfmark, so a find with an unusual shelfmark may be missing from its archive&rsquo;s count.</p>
+<p>The shelves are a trial. For Riksarkivet, 18 series (the Diplomatica series and Skrivelser till konungen) are counted against the archive&rsquo;s own list of volumes: each of those series shows how many volumes the archive holds and how many have images online. Everything else, and all of the BnF, lists only volumes the project has listed, searched or worked on. It comes from the <a href="catalogue.html">catalogue</a>, the write-ups, the project&rsquo;s search notes and <a href="{REPO}/blob/main/sweep_coverage.json">the search records</a>. Some volumes are left out on purpose.</p>
 <p>A volume keeps every search made of it. A new search is added beside the old ones. When a find is not in the catalogue yet, the list says only that cipher was found. Found a mistake? <a href="contribute.html">Tell us</a>.</p>
 </main>
 <!-- site:footer -->
@@ -169,7 +188,7 @@ JS = r'''
 var M=JSON.parse(document.getElementById('vmeta').textContent),S=M.status,ORD=Object.keys(S),D=[],byId={};
 function $(i){return document.getElementById(i);}
 var box=$('vols'),q=$('vq'),sel=$('va'),rst=$('vr'),cnt=$('vc'),pane=$('vpane'),tip=$('vtip'),tool=$('vtool'),vworth=$('vworth'),veasy=$('veasy'),vold=$('vold'),
- chips=[].slice.call(document.querySelectorAll('.vchip[data-s]')),pick='',old=false,worth=false,easy=false,cur=null,seq=[],shown=null,openSer={},LIST=60;
+ chips=[].slice.call(document.querySelectorAll('.vchip[data-s]')),view='archives',L=null,lsel=null,lpick='',led=$('led'),lq=$('lq'),lc=$('lc'),lch=$('lchips'),pick='',old=false,worth=false,easy=false,cur=null,seq=[],shown=null,openSer={},LIST=60;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function btn(c,x,f){var b=el('button',c,x);b.type='button';if(f)b.addEventListener('click',f);return b;}
 function link(h,x){var a=el('a','',x);a.href=h;if(/^https?:/.test(h))a.rel='noopener';return a;}
@@ -222,19 +241,24 @@ function empty(){var d=el('div','vempty');d.append(el('h3','','Pick a spine'),el
  if(nx.length){d.append(el('h4','','Good ones to start with'));var u=el('ul','vl');nx.forEach(function(r){u.append(lrow(r));});
   u.addEventListener('click',function(e){var t=e.target.closest('[data-i]');if(t)goTo(D[t.dataset.i]);});d.append(u);}
  return d;}
-function paint(){pane.textContent='';pane.append(cur?detail(cur):empty());pane.scrollTop=0;}
+function paint(){pane.textContent='';pane.append(view==='shelves'?(cur?detail(cur):empty()):lsel?(lsel.t==='a'?aslip(L.aBy[lsel.id]):sslip(L.sBy[lsel.id])):lempty());pane.scrollTop=0;document.body.classList.toggle('v-open',!!(view==='shelves'?cur:lsel));}
 function mark(){[].forEach.call(box.querySelectorAll('.sel'),function(e){e.classList.remove('sel');});if(!cur)return null;var t=box.querySelector('[data-i="'+cur._i+'"]');if(t)t.classList.add('sel');return t;}
 function choose(r,where){cur=r||null;paint();var t=mark();document.body.classList.toggle('v-open',!!cur);save();if(t&&where)t.scrollIntoView({block:where});}
 function step(d){var n=seq[seq.indexOf(cur)+d];if(n)choose(n,'nearest');}
 function clear(){pick='';old=worth=easy=false;q.value='';sel.value='';}
 function goTo(r){if(!shown||!shown.has(r)){clear();render();}choose(r,'center');}
-function dice(){var on=pick||q.value.trim()||old||worth||easy||sel.value,pool=on?seq.filter(function(r){return r.worth&&r.online;}):(M.next||[]).map(function(i){return byId[i];}).filter(Boolean);
+function dice(){if(view!=='shelves'){show('shelves',dice);return;}var on=pick||q.value.trim()||old||worth||easy||sel.value,pool=on?seq.filter(function(r){return r.worth&&r.online;}):(M.next||[]).map(function(i){return byId[i];}).filter(Boolean);
  if(!pool.length)pool=seq;if(!pool.length)return;var r;do{r=pool[Math.floor(Math.random()*pool.length)];}while(pool.length>1&&r===cur);goTo(r);}
 
-function save(){var p=[];if(pick)p.push('color='+pick);if(worth)p.push('show=worth');else if(easy)p.push('show=easy');if(sel.value)p.push('archive='+sel.value);if(q.value.trim())p.push('q='+encodeURIComponent(q.value.trim()));if(cur)p.push('v='+encodeURIComponent(cur.id));
+function save(){var p=[];
+ if(view==='shelves'){p.push('view=shelves');if(pick)p.push('color='+pick);if(worth)p.push('show=worth');else if(easy)p.push('show=easy');if(sel.value)p.push('archive='+sel.value);if(q.value.trim())p.push('q='+encodeURIComponent(q.value.trim()));if(cur)p.push('v='+encodeURIComponent(cur.id));}
+ else{if(view!=='archives')p.push('view='+view);if(lpick)p.push('f='+lpick);if(lq.value.trim())p.push('find='+encodeURIComponent(lq.value.trim()));if(lsel)p.push(lsel.t+'='+encodeURIComponent(lsel.id));}
  try{history.replaceState(null,'',p.length?'#'+p.join('&'):location.pathname+location.search);}catch(x){}}
-function load(){var h=location.hash.slice(1),v=null;if(h.indexOf('=')<0)return v;h.split('&').forEach(function(kv){var i=kv.indexOf('='),k=kv.slice(0,i),x=kv.slice(i+1);try{x=decodeURIComponent(x);}catch(e){}
- if(k==='color'&&S[x])pick=x;if(k==='show'){worth=x==='worth';easy=x==='easy';}if(k==='archive'&&M.archives[x])sel.value=x;if(k==='q')q.value=x;if(k==='v')v=byId[x]||null;});return v;}
+var want=null;
+function load(){var h=location.hash.slice(1);if(h.indexOf('=')<0)return;h.split('&').forEach(function(kv){var i=kv.indexOf('='),k=kv.slice(0,i),x=kv.slice(i+1);try{x=decodeURIComponent(x);}catch(e){}
+ if(k==='view'&&/^(archives|sweeps|gaps|shelves)$/.test(x))view=x;
+ if(k==='color'&&S[x]){pick=x;view='shelves';}if(k==='show'){worth=x==='worth';easy=x==='easy';view='shelves';}if(k==='archive'&&M.archives[x]){sel.value=x;view='shelves';}if(k==='q'){q.value=x;view='shelves';}if(k==='v'){want=x;view='shelves';}
+ if(k==='f')lpick=x;if(k==='find')lq.value=x;if(k==='a'||k==='s')lsel={t:k,id:x};});}
 function txt(r){return r._t||(r._t=[r.mark,r.series,r.title,r.date,M.archives[r.archive].join(' ')].concat((r.items||[]).map(function(i){return i.t;})).join(' ').toLowerCase());}
 function known(rs){return rs.filter(function(r){return r.status!=='grey'||r.label==='part';}).length;}
 function nvol(n){return n.toLocaleString('en')+' volume'+(n===1?'':'s');}
@@ -264,7 +288,7 @@ box.addEventListener('click',function(e){var t=e.target.closest('[data-i]');if(t
 box.addEventListener('mouseover',function(e){var t=e.target.closest('i[data-i]');if(!t){tip.hidden=true;return;}var r=D[t.dataset.i],b=t.getBoundingClientRect();tip.textContent='';tip.append(el('b','',r.mark),el('span','',label(r)));tip.hidden=false;
  tip.style.left=Math.max(8,Math.min(b.left-12,innerWidth-tip.offsetWidth-8))+'px';tip.style.top=(b.top-tip.offsetHeight-8)+'px';});
 box.addEventListener('mouseleave',function(){tip.hidden=true;});addEventListener('scroll',function(){tip.hidden=true;},{passive:true});
-document.addEventListener('keydown',function(e){if(!cur||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();step(1);}else if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}else if(e.key==='Escape')choose(null);});
+document.addEventListener('keydown',function(e){if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;if(view!=='shelves'){if(e.key==='Escape'&&lsel)lpickSel(null);return;}if(!cur)return;if(e.key==='ArrowRight'){e.preventDefault();step(1);}else if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}else if(e.key==='Escape')choose(null);});
 chips.forEach(function(c){c.addEventListener('click',function(){pick=pick===c.dataset.s?'':c.dataset.s;render();});});
 var tm=0;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(render,120);});sel.addEventListener('change',render);
 vworth.addEventListener('click',function(){worth=!worth;if(worth)easy=false;render();});veasy.addEventListener('click',function(){easy=!easy;if(easy)worth=false;render();});
@@ -272,6 +296,83 @@ rst.addEventListener('click',function(){clear();render();});
 if(vold)vold.addEventListener('click',function(){old=!old;render();});
 $('vdice').addEventListener('click',dice);
 if('ResizeObserver' in window)new ResizeObserver(function(){document.body.style.setProperty('--vtb',tool.offsetHeight+'px');}).observe(tool);
-fetch('coverage-data.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){D=j;D.forEach(function(r,i){r._i=i;byId[r.id]=r;});var v=load();if(v){cur=v;document.body.classList.add('v-open');}render();if(v){var t=mark();if(t)t.scrollIntoView({block:'center'});}}).catch(function(){box.textContent='The list could not be loaded. Please reload the page.';});
+
+/* the ledger: archives, sweeps and open gaps, from coverage-sweeps.json */
+var DEPTH={volumes:['Volume by volume',3],paged:['Paged through',2],catalogue:['Catalogue searched',1],none:['No sweep on record',0]},LEVEL={paged:'Page by page',catalogue:'Catalogue or portal'},
+ GAP={never:'Never swept',blocked:'Tried and blocked',reachable:'Reachable, not looked at',unfinished:'Started, not finished'},MON='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+function when(d){if(!d)return '';var x=d.split('-');return (x[2]!=='00'?+x[2]+' ':'')+MON[+x[1]-1]+' '+x[0];}
+function meter(k){var m=el('span','lm');m.setAttribute('aria-hidden','true');for(var i=1;i<=3;i++)m.append(el('i',i<=DEPTH[k][1]?'on':''));return m;}
+function num(n,l){var x=el('span','lnum',n==null?'–':n.toLocaleString('en'));x.dataset.l=l;return x;}
+function arow(a){var b=btn('lrow la'),n=el('span','ln'),d=el('span','ldp');b.dataset.a=a.id;n.append(el('b','',a.name),el('span','',[a.city,a.kind!=='archive'&&a.kind!=='unknown'?a.kind:''].filter(Boolean).join(' · ')));d.append(meter(a.depth),DEPTH[a.depth][0]);
+ b.append(n,d,num(a.sweeps.length,'sweeps'),num(a.leads,'leads waiting'),num(a.catalogue,'in the catalogue'));return b;}
+function srow(s,slim,k){var b=btn('lrow ls'+(slim?' slim':'')),n=el('span','ln');b.dataset.s=s.folder;n.append(el('b','',s.title));
+ b.append(el('span','ld',when(s.date)),n);if(!slim)b.append(el('span','ldp',LEVEL[s.level]+(s.blocked?' · blocked':'')));b.append(num(slim?k||null:s.rows,'finds'));return b;}
+function head(cols,c){var h=el('div','lhead '+c);h.setAttribute('aria-hidden','true');cols.forEach(function(x){h.append(el('span','',x));});return h;}
+function chipset(defs,base,test){lch.textContent='';defs.forEach(function(d){var b=btn('vchip vflag','',function(){lpick=lpick===d[0]?'':d[0];lrender();});b.append(d[1]+' ',el('b','',base.filter(function(x){return test(x,d[0]);}).length.toLocaleString('en')));b.setAttribute('aria-pressed',lpick===d[0]?'true':'false');lch.append(b);});}
+function count(n,all,w){lc.textContent=(n<all?n.toLocaleString('en')+' of ':'')+all.toLocaleString('en')+' '+w;}
+function sect(t,n){var sec=el('section','varch'),h=el('h3','',t);h.append(el('span','vn',n));sec.append(h);return sec;}
+function lrender(){
+ var s=lq.value.trim().toLowerCase();led.textContent='';
+ function has(){return !s||[].slice.call(arguments).join(' ').toLowerCase().indexOf(s)>=0;}
+ if(view==='archives'){
+  var base=L.archives.filter(function(a){return has(a.name,a.short,a.city,a.country,a.id);}),t=function(a,k){return a.depth===k;},f=base.filter(function(a){return !lpick||t(a,lpick);}),g={};
+  chipset(Object.keys(DEPTH).map(function(k){return [k,DEPTH[k][0]];}),base,t);count(f.length,L.archives.length,'archives');
+  f.forEach(function(a){(g[a.country]=g[a.country]||[]).push(a);});
+  function w(k){return g[k].reduce(function(x,a){return x+a.sweeps.length;},0);}
+  Object.keys(g).sort(function(x,y){return w(y)-w(x)||(x<y?-1:1);}).forEach(function(k){var sec=sect(k,g[k].length+' archive'+(g[k].length===1?'':'s'));sec.append(head(['Archive','Closest search','Sweeps','Leads waiting','In the catalogue'],'la'));
+   g[k].sort(function(x,y){return DEPTH[y.depth][1]-DEPTH[x.depth][1]||y.sweeps.length-x.sweeps.length||y.catalogue-x.catalogue;}).forEach(function(a){sec.append(arow(a));});led.append(sec);});
+  if(!f.length)led.append(el('p','vnone','No archive matches. Try fewer filters.'));
+ }else if(view==='sweeps'){
+  var base=L.sweeps.filter(function(x){return has(x.title,x.folder,x.area);}),t=function(x,k){return k==='zero'?x.rows===0:k==='blocked'?x.blocked:x.level===k;},f=base.filter(function(x){return !lpick||t(x,lpick);});
+  chipset([['paged','Page by page'],['catalogue','Catalogue or portal'],['zero','Kept nothing'],['blocked','Blocked']],base,t);count(f.length,L.sweeps.length,'sweeps');
+  L.areas.forEach(function(k){var rs=f.filter(function(x){return x.area===k;});if(!rs.length)return;var sec=sect(k,rs.length+' sweep'+(rs.length===1?'':'s'));sec.append(head(['Date','Sweep','How','Finds'],'ls'));
+   rs.sort(function(x,y){return x.date<y.date?1:x.date>y.date?-1:0;}).forEach(function(x){sec.append(srow(x));});led.append(sec);});
+  if(!f.length)led.append(el('p','vnone','No sweep matches. Try fewer filters.'));
+ }else{
+  var base=L.gaps.filter(function(x){return has(x.source,x.note,x.sweeps.join(' '));}),t=function(x,k){return x.kind===k;},f=base.filter(function(x){return !lpick||t(x,lpick);});
+  chipset(Object.keys(GAP).map(function(k){return [k,GAP[k]];}),base,t);count(f.length,L.gaps.length,'open gaps');
+  Object.keys(GAP).forEach(function(k){var rs=f.filter(function(x){return x.kind===k;});if(!rs.length)return;var sec=sect(GAP[k],rs.length+' row'+(rs.length===1?'':'s'));
+   rs.forEach(function(x){var d=el('div','lgap');d.append(el('b','',x.source),el('p','',x.note));if(x.sweeps.length){var c=el('p','lgs','Recorded by ');x.sweeps.forEach(function(f){if(L.sBy[f]){var b=btn('lchip',when(L.sBy[f].date)||f);b.dataset.s=f;b.title=L.sBy[f].title;c.append(b);}});if(c.children.length)d.append(c);}sec.append(d);});led.append(sec);});
+  if(!f.length)led.append(el('p','vnone','No gap matches. Try fewer filters.'));
+ }
+ paint();lmark();save();}
+function lmark(){[].forEach.call(led.querySelectorAll('.sel'),function(e){e.classList.remove('sel');});if(!lsel)return;var t=led.querySelector('.lrow[data-'+lsel.t+'="'+(window.CSS&&CSS.escape?CSS.escape(lsel.id):lsel.id)+'"]');if(t)t.classList.add('sel');}
+function lpickSel(x){lsel=x&&(x.t==='a'?L.aBy[x.id]:L.sBy[x.id])?x:null;paint();lmark();save();}
+function lempty(){var d=el('div','vempty');d.append(el('h3','','Pick a row'),el('p','','Pick an archive to see every sweep that touched it and what is still open there. Pick a sweep to see what it searched and where its finds are held.'));
+ var k=el('dl','lkey');Object.keys(DEPTH).forEach(function(x){var t=el('dt');t.append(meter(x),DEPTH[x][0]);k.append(t,el('dd','',{volumes:'Each volume is followed on the shelves.',paged:'A sweep went through volumes or images page by page.',catalogue:'A catalogue, a portal or a printed finding aid was searched.',none:'Known from the catalogue alone.'}[x]));});d.append(k);return d;}
+function shut(){var x=btn('vx','×',function(){lpickSel(null);});x.setAttribute('aria-label','Close');return x;}
+function aslip(a){var d=el('div','vd lda'),t=el('p','vtag');t.append(meter(a.depth),DEPTH[a.depth][0]);d.append(shut(),t,el('h3','lname',a.name),el('p','vwhere',[a.city,a.country,a.kind].filter(Boolean).join(' · ')));
+ d.append(el('p','vfacts',[a.sweeps.length+' sweep'+(a.sweeps.length===1?'':'s'),a.finds+' find'+(a.finds===1?'':'s')+' kept',a.leads+' lead'+(a.leads===1?'':'s')+' waiting',a.catalogue+' in the catalogue'].join(' · ')));
+ if(a.vol){var b=el('span','vmini');ORD.forEach(function(s,i){if(a.vol[i]){var x=el('i','s-'+s);x.style.flexGrow=a.vol[i];b.append(x);}});var tot=a.vol.reduce(function(x,y){return x+y;},0);
+  d.append(b,el('p','vfacts',tot.toLocaleString('en')+' volumes on the shelves, '+a.vol[3].toLocaleString('en')+' not fully searched'));var go=btn('vgo','Open its shelves',function(){clear();sel.value=a.cov;show('shelves');});var ap=el('p','vact');ap.append(go);d.append(ap);}
+ var l=el('p','llinks');if(a.catalogue)l.append(link('catalogue.html#arch='+a.id+'&status=all','Its catalogue entries'));if(a.url)l.append(link(a.url,'Archive website'));if(l.children.length)d.append(l);
+ d.append(el('h4','','Sweeps, with the finds each kept here'));if(a.sweeps.length){var u=el('div','lsl');a.sweeps.forEach(function(f){u.append(srow(L.sBy[f],1,L.sBy[f].found[a.id]));});d.append(u);}else d.append(el('p','vfacts','No sweep is recorded here. The archive is known from the catalogue.'));
+ if(a.gaps.length){d.append(el('h4','','Still open here'));var g=el('ul','vwhyl');a.gaps.forEach(function(i){var x=el('li'),y=L.gaps[i];x.append(el('b','',GAP[y.kind]+': '),y.note||y.source);g.append(x);});d.append(g);}
+ return d;}
+function sslip(s){var d=el('div','vd lda'),t=el('p','vtag',LEVEL[s.level]+(s.blocked?' · blocked':''));d.append(shut(),t,el('h3','lname',s.title),el('p','vwhere',[when(s.date),s.area].filter(Boolean).join(' · ')));
+ d.append(el('p','vfacts',s.rows==null?'This sweep kept its finds elsewhere. Its notes say where.':s.rows===0?'It searched and kept no finds.':s.rows+' find'+(s.rows===1?'':'s')+' kept'+(s.images?' · images seen for '+s.images:' · none seen as images')));
+ var go=link(M.repo+'/tree/main/research/'+s.folder,'Read the sweep notes');go.className='vgo';var ap=el('p','vact');ap.append(go);d.append(ap);
+ var ids=Object.keys(s.found).filter(function(k){return k!=='unidentified'&&L.aBy[k];}),nm=s.named.filter(function(k){return L.aBy[k];});
+ function alist(h,ks,n){d.append(el('h4','',h));var u=el('div','lsl');ks.forEach(function(k){var b=btn('lrow slim'),x=el('span','ln');b.dataset.a=k;x.append(el('b','',L.aBy[k].name));b.append(x);if(n)b.append(num(s.found[k],'finds'));u.append(b);});d.append(u);}
+ if(ids.length)alist('Where its finds are held',ids,1);if(s.found.unidentified)d.append(el('p','vfacts',s.found.unidentified+' find'+(s.found.unidentified===1?'':'s')+' with no archive matched yet.'));
+ if(nm.length)alist('Archives it names',nm,0);
+ var gs=L.gaps.filter(function(g){return g.sweeps.indexOf(s.folder)>=0;});if(gs.length){d.append(el('h4','','Gaps it recorded'));var g=el('ul','vwhyl');gs.forEach(function(y){var x=el('li');x.append(el('b','',y.source+': '),y.note||GAP[y.kind]);g.append(x);});d.append(g);}
+ return d;}
+function pickFrom(e){var t=e.target.closest('[data-a],[data-s]');if(!t||t.dataset.i)return;lpickSel(t.dataset.a?{t:'a',id:t.dataset.a}:{t:'s',id:t.dataset.s});}
+led.addEventListener('click',pickFrom);pane.addEventListener('click',function(e){if(view!=='shelves')pickFrom(e);});
+var lt=0;lq.addEventListener('input',function(){clearTimeout(lt);lt=setTimeout(lrender,120);});
+function getL(){return L?Promise.resolve():fetch('coverage-sweeps.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){L=j;L.aBy={};L.sBy={};L.archives.forEach(function(a){L.aBy[a.id]=a;});L.sweeps.forEach(function(x){L.sBy[x.folder]=x;});if(lsel&&!(lsel.t==='a'?L.aBy[lsel.id]:L.sBy[lsel.id]))lsel=null;});}
+function getD(){return D.length?Promise.resolve():fetch('coverage-data.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){D=j;D.forEach(function(r,i){r._i=i;byId[r.id]=r;});});}
+var views=[].slice.call(document.querySelectorAll('.vview'));
+function show(v,then){if(v!==view){lpick='';lsel=null;}view=v;var sh=v==='shelves';
+ views.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.view===v?'true':'false');});
+ [].forEach.call(document.querySelectorAll('.vset'),function(x){x.hidden=(x.dataset.set==='shelves')!==sh;});
+ [].forEach.call(document.querySelectorAll('.vnote[data-note]'),function(x){x.hidden=x.dataset.note!==v;});
+ led.hidden=sh;box.hidden=!sh;
+ getL().then(function(){return sh?getD():null;}).then(function(){
+  if(sh){if(want){cur=byId[want]||null;want=null;render();var t=mark();if(t)t.scrollIntoView({block:'center'});}else render();}else lrender();
+  if(then)then();}).catch(function(){(sh?box:led).textContent='The list could not be loaded. Please reload the page.';});}
+views.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.view);});});
+load();show(view);window.addEventListener('hashchange',function(){lsel=null;lpick='';cur=null;view='archives';load();show(view);});
 })();
 '''
