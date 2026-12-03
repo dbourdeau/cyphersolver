@@ -1,10 +1,9 @@
 // shared behaviour: theme, menu, active link, contents strip, card glow, interlinear tiles, queue filter
 (function(){
-  // theme: stored choice wins, otherwise follow the OS
+  // theme: dark by default; a choice made with the toggle is stored and wins
   const root=document.documentElement;
   let stored=null; try{ stored=localStorage.getItem('theme'); }catch(e){}
-  const prefersLight=matchMedia('(prefers-color-scheme: light)').matches;
-  root.dataset.theme = stored || (prefersLight ? 'light' : 'dark');
+  root.dataset.theme = stored==='light' ? 'light' : 'dark';
   document.querySelectorAll('.nav .theme').forEach(b=>b.addEventListener('click',()=>{
     root.dataset.theme = root.dataset.theme==='dark' ? 'light' : 'dark';
     try{ localStorage.setItem('theme', root.dataset.theme); }catch(e){}
