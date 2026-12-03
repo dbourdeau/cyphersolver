@@ -131,6 +131,15 @@
    ],
    "what": "Web search (7 Nov 2026) for a printed or online decipherment of the governor Damas's cipher letter of 2 November 1787 (ANOM COL C8 B 16 no. 61): nothing found; the only Damas hits concern 1790-91 (Hamilton College collection, a letter of La Luzerne of 12 June 1790).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Three open numbers given values from cipher/clear pairs of the time in Bouillé's code B (key K8, frozen 28 Oct 2026): 208 = j'ai (ANOM C8 A 81 f. 55-56), 762 = tant (C8 A 81 f. 212-213), 493 = chacun (C8 A 80 f. 113-115 and its decipherment of the time). Corrects the key-rebuild note of 7 Nov 2026. Recount, sure words only: 285 of 302 = 0.944, still read in part.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -142,9 +151,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.944,
   "fraction_read_method": "measured",
-  "fraction_read_source": "298/302 words read in their sense (281 certain, 5 probable, 12 restored, 4 unresolved). Recount of 5 Nov 2026: words restored from the sense are not counted as read, so 286 of 302 = 94.7% (certain + probable; 98.7% with the restored words). Earlier value: 0.987.",
+  "fraction_read_source": "Recount of 3 Dec 2026, sure words only (README Conventions, 19 Nov 2026): 285 of 302 cipher words sure (3 probable, 10 restored, 4 unresolved) = 0.944, after 208, 762 and 493 were taken from cipher/clear pairs of the time (NOTES). Earlier: 0.947 on 5 Nov 2026 (281 certain + 5 probable), 0.987 before.",
   "first_break": true,
   "verification": [
    "statistical test",
@@ -172,7 +181,7 @@
     "translation": "translation.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.947,
+    "read_share": 0.944,
     "summary": "If war with England came, Dominica should be seized; Damas lacks siege and field artillery, orders and funds; garrisons of the Windward Islands.",
     "reading_review": {
      "grade": "A",
@@ -191,7 +200,7 @@
     "detail": "not glossed in K6; no sibling key, print or DECODE record attests it (searched 7 Nov 2026), and a number that occurs once cannot be rebuilt from the text"
    },
    {
-    "item": "12 words restored from the sense",
+    "item": "10 words restored from the sense and 3 probable words",
     "blocker": "no-key-material",
     "detail": "numbers not attested in K6, forced by the syntax; no sibling key, print or DECODE record attests it (searched 7 Nov 2026), and a number that occurs once cannot be rebuilt from the text"
    }
