@@ -648,4 +648,13 @@ to be told.
   date) ... no period clear found", and the catalogue's "104R-105L: 15 May 1764". The 6 Mar 1764 letter is now complete:
   101R-102L (321 words) + 104R-105L (304 words) against the clear 102R.01-103R.13. Class of the target unchanged (in progress: 90R-93L and 87-89 open).
 - **Credit**: the identification to Willy Nilsson (with AI agents, as he asks); the key, the transcription and the earlier
-  reading of 104R-105L stay Brice Dudout's, and the clear and its translation arya's (#437, #566, #641, #1022).
+  reading of 104R-105L stay Brice Dudout's. The transcription of the clear (`tx/p1764-03-06.txt`) has been in this target since
+  its first commit (26 Oct 2026); its count and translation are arya's (#641). (Corrected 3 Dec 2026 on Brice Dudout's note in
+  issue #1160: this line first said "the clear and its translation arya's (#437, #566, #641, #1022)", but the clear did not come
+  from #437, his own issue.)
+- **Brice Dudout's comparison** (issue #1160, 2 Dec 2026, https://github.com/dbourdeau/cyphersolver/issues/1160#issuecomment-7357296691)
+  [contributor's report, not checked here]: his earlier reading of 104R-105L (27 Nov) against the clear 103L.08-103R.13 matches
+  exactly at 220 of 249 sure words and 38 of 47 probable words; his six unresolved spans are what the clear gives, and his five
+  values of 27 Nov (479 occasion, 434 mettre, 287 fin, 259 entre, 439 ministère) are confirmed by it. He withdraws the date
+  "15 May" and "no contemporary decipherment" for 104R-105L. Recorded with the two wording fixes he offered (decision by Daniel
+  Bourdeau, 3 Dec 2026); no reading, count or class changes.
