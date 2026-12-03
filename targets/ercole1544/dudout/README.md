@@ -115,8 +115,9 @@ used privately (CC BY-NC-SA); no image, crop or derivative is included.
   `key.tsv`, unchanged.
 
 **Reading.** `reading_0175r.md` (Italian, with the marks and a justification for every non-sure word) and
-`translation_0175r.md`. 340 words: 293 sure (86.2%), 36 probable, 3 restored, 8 unresolved; **read by sense 97.6%**
-on about 1,450 letters, so c. 175r meets Daniel's rule (95%). Of the 36 probables, 4 are the context-only code
+`translation_0175r.md`. As first filed: 340 words, 293 sure (86.2%), 36 probable, 3 restored, 8 unresolved, read by sense
+97.6% on about 1,450 letters. Since 19 Nov only sure words count, so c. 175r is **read in part** (after the plate and the
+recount of 3 Dec 2026: 290 of 340 sure, 0.853; see the end of this section). Of the 36 probables, 4 are the context-only code
 `L^o` (imperatore) and 1 the code `55` (bene); most others are one-sign slips of the p/r, a/n, s/g kind. The page now
 reads: Farnese's plan for a marriage alliance, the Pope's design to get Milan for money with the king's consent and
 then the Emperor's, "li dissegni del papa", a copy of a letter of Pier Luigi Farnese's wife, and what is said in Rome
@@ -134,5 +135,12 @@ controls went on a blind shape plate for Brice Dudout. The rule was hashed befor
 or thumbnail is included. Controls 3/3. Nine signs are settled and applied in `transcription_0175r_plate2711.txt`
 (first choices and decryption beside it). F09 `{b|h}` stays open: the remark says the two options looked the same.
 F26 `{h|t}` also stays open, because its t and h examples were faulty.
-Four probables become sure: **297 of 340 sure (87.4%)**, read by sense unchanged at 97.6%. Details, with two plate
+Four probables become sure: 297 of 340 sure (87.4%). Details, with two plate
 defects noted, are at the end of `reading_0175r.md` and in `results.tsv`.
+
+**Recount and register (3 Dec 2026, after the maintainer's reviews of PR #1011).** Seven words where the arbiter chose
+between look-alike signs by sense, not settled by the plate (*inclinatione*, *aiuto*, *conditioni*, *questi*, *quali*,
+*questa*, *quella*), are now probable. Ercole's register copy of the letter (Biblioteca Apostolica Vaticana, Barb. lat.
+5792, ff. 5v-8v, 9 Jan 1544; `../aymeloglu/vatican-register.md`) gives the code `96` as *guerra*, not *impresa* as we
+proposed: the two words are probable. **c. 175r: 290 of 340 sure (0.853), read in part**; 41 probable, 3 restored,
+6 unresolved. Where our reading and the register agree, and F08 against the reading of PR #979: end of `reading_0175r.md`.

@@ -18,8 +18,8 @@ but I {do} believe that he has dealings as close with the king as {perhaps} with
 Excellency} will see from the copy of a {letter} of the wife of Pier Luigi written to her [brother], which [came]
 into my hands by a very good way and will be with this one, together with a few items of news from France. As to
 what you say you so much wish to {know}, what {is said} in Rome of your journey to {England}: I tell you that the
-same man writes to me that the Pope {is} informed that Your Excellency was {sent} to give account of the ‹[96]›,
-and this king will say that if the {Emperor} had had money he would have followed up the ‹[96]›; and so he {begs}
+same man writes to me that the Pope {is} informed that Your Excellency was {sent} to give account of the {war},
+and this king will say that if the {Emperor} had had money he would have followed up the {war}; and so he {begs}
 His Majesty to prepare to help him with money and {troops}, or with money ‹...›
 
 Notes. "Pier Luigi" is Pier Luigi Farnese, the Pope's son; his wife was Gerolama Orsini, whose brother is not

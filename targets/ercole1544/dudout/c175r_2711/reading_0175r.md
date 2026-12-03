@@ -18,38 +18,42 @@ context-only values of `key.tsv` and are therefore counted as probable.
 e certo che po più guadagnar che a [Perpignano] o in Fiandra, massimamente havendo l'armata turchesca, il {timor}
 della quale importa un mondo; et {queste} lettre dice che sono state {gratissime} al re, et che ha {risposto} che si
 portara di modo che fara {noto} a tutto il mondo presto presto quanto sia la grandezza et il poter suo, et che
-mandara a far {genti} alla {Mirandola}. Mi ha scritto costui sempre che l'animo et l'inclinatione del papa et il core
+mandara a far {genti} alla {Mirandola}. Mi ha scritto costui sempre che l'animo et l'{inclinatione} del papa et il core
 sono volti al re, et che con lo {imperatore} va doppiamente; et che Farnese ‹[#2]de› ito con animo di far il
 parentado, et a ‹fordarsi› nel secreto con ‹ello› ‹le› al {qual} il papa crede persuader con {ragioni} tanto che
-s'habbia a {contentar} che ei pigli con sua bona gratia Milano, promettendogli dar l'adito et l'aiuto alle cose di
+s'habbia a {contentar} che ei pigli con sua bona gratia Milano, promettendogli dar l'adito et l'{aiuto} alle cose di
 Toscana et del {regno}; et che se Farnese po appuntar questo col re, verra poi al imperatore et {accettara} Milano
-pagando denari con tutte le conditioni che gliel vora dar lo {imperatore}, {ben} tentara prima d'haverlo {libero}
-‹da›, non potendolo {pigliar} in ogni guisa, con speranza di {liberarselo} poi con l'aiuto di Francia. Et questi mi
-dice esser li dissegni del papa, li quali non finisco di creder in tutto, ma credo {bene} che habbia cosi strette
+pagando denari con tutte le {conditioni} che gliel vora dar lo {imperatore}, {ben} tentara prima d'haverlo {libero}
+‹da›, non potendolo {pigliar} in ogni guisa, con speranza di {liberarselo} poi con l'aiuto di Francia. Et {questi} mi
+dice esser li dissegni del papa, li {quali} non finisco di creder in tutto, ma credo {bene} che habbia cosi strette
 pratiche con il re quanto {forsi} con lo {imperatore}, come {ella} vedera per la copia d'una {lettera} della
-moglie di Pierluigi scritta al [fratello], [pervenutami] in mano per ottima via, quale sara con questa, et ancor certi
+moglie di Pierluigi scritta al [fratello], [pervenutami] in mano per ottima via, quale sara con {questa}, et ancor certi
 {pochi} avisi di Francia. Di questo che ella dice desiderar tanto di {sapere}, che se {dica} a Roma della sua ita in
 {Inghilterra}, le dico che il medemo mi scrive che il papa {è} avisato che Vostra Excellentia è stata {mandata} per
-dar conto della ‹[96]› et dira questo re che se l'{imperatore} haveva denari haveria seguitata la ‹[96]›, che pero
-{prega} quella maesta a prepararsi di aiutarlo de denari et {genti} o de denari ‹al…›
+dar conto della {guerra} et dira questo re che se l'{imperatore} haveva denari haveria seguitata la {guerra}, che pero
+{prega} {quella} maesta a prepararsi di aiutarlo de denari et {genti} o de denari ‹al…›
 
-## Count (Daniel's rule: words read by sense)
+## Count (sure words; corrected 3 Dec 2026 after the maintainer's reviews of 27 and 28 Nov, PR #1011)
 
 Words are counted after splitting at apostrophes (`l'animo` = 2) and with each code as one word.
 
 | | words | share |
 |---|---|---|
-| sure (verbatim) | 297 | 87.4% |
-| probable `{}` | 32 | 9.4% |
+| sure (verbatim) | 290 | 85.3% |
+| probable `{}` | 41 | 12.1% |
 | restored `[]` | 3 | 0.9% |
-| unresolved `‹›` | 8 | 2.4% |
+| unresolved `‹›` | 6 | 1.8% |
 | **all** | **340** | |
-| **read by sense** (sure + probable + restored) | **332** | **97.6%** |
+| read by sense (sure + probable + restored), for comparison only | 334 | 98.2% |
 
-About 1,450 plain letters (over 300). By Daniel's rule (95% of words read by sense) c. 175r passes, with 87.4% sure (86.2% before the plate of 27 Nov).
-The 8 unresolved: `[#2]de` (F08), `fordarsi`, `ello`, `le` (F08-F09), `da` (F15), the code `96` twice (F24, F25),
-and `al…` (F26, runs on to c. 175v). Context suggests `96` = *impresa* ("dar conto della impresa"; "haveria seguitata
-la impresa"); not counted.
+About 1,450 plain letters (over 300). Since 19 Nov only sure words count for the class: 290 of 340 = 0.853, under 95%,
+so c. 175r is **read in part**. Changes of 3 Dec 2026: (1) seven words where the arbiter chose between look-alike signs
+by sense, and the plate of 27 Nov did not settle the sign, were counted sure and are now probable: *inclinatione* (F06),
+*aiuto* (F11), *conditioni* (F13), *questi* (F16), *quali* (F17), *questa* (F21), *quella* (F25) (297 → 290 sure);
+(2) the code `96` (F24, F25) is *guerra* by Ercole's register copy of this letter (Biblioteca Apostolica Vaticana,
+Barb. lat. 5792, ff. 5v-8v, 9 January 1544; `../aymeloglu/vatican-register.md`), not *impresa* as proposed here
+before; a code valued from the register is probable, so the two words move from unresolved to probable.
+The 6 unresolved: `[#2]de` (F08), `fordarsi`, `ello`, `le` (F08-F09), `da` (F15) and `al…` (F26, runs on to c. 175v).
 
 Signs left out of the reading (the check below shows them): F07 an `s` after "al re"; F12 an `L` (et) inside
 "col re"; F15 an `a` after "pigliar"; F23 an `s` in "è s avisato". They are read as slips; none of them is
@@ -93,6 +97,11 @@ counted as read.
 | F24 | mandala | {mandata} | l for t |
 | F24 | [L^o] | {imperatore} | context-only code |
 | F25 | presa | {prega} | s for g |
+| F06 | inclin… | l'{inclinatione} | the arbiter chose y (shape d) for F06 u43 by sense; not settled by the plate |
+| F11 | aiuto | l'{aiuto} | F11 u36 {h\|r}: h by sense |
+| F13 | conditioni | {conditioni} | F13 u47: a long stroke left out by sense |
+| F16, F17, F21, F25 | questi, quali, questa, quella | {questi}, {quali}, {questa}, {quella} | d (q) against y (l): the shapes are one, the arbiter chose d by sense |
+| F24, F25 | [96] | {guerra} | code valued from Ercole's register (Barb. lat. 5792, f. 7v), not from the key |
 | F26 | uentio | {genti} o | the arbiter marks {h|t}: with t the signs give "genti o" verbatim. The plate answer was t, but its t and h examples were faulty (see below), so the word stays probable |
 
 ## Check
@@ -122,3 +131,20 @@ h examples looked like b (q01), and one t example also held an f (q12). F26 (`{h
 examples. Its answer was t, but because of these faulty examples it is not applied: the sign stays `{h|t}` and
 *genti* stays probable. Brice Dudout's answers give an opinion on shape, not a reading. The key and the readings of the other
 leaves are LcCompany/WAINUT's.
+
+## Ercole's register (Barb. lat. 5792, ff. 5v-8v) and F08 (3 Dec 2026)
+
+Ercole Gonzaga's register copy of this letter (Biblioteca Apostolica Vaticana, Barb. lat. 5792, ff. 5v-8v, dated Mantua,
+9 January 1544), found by the reading of PR #979 and described in `../aymeloglu/vatican-register.md`, runs through
+c. 175r. So the note that this page has no clear copy no longer holds. The register often words the same matter
+differently, so it can confirm sense and codes, not cipher letters.
+- **Where they agree.** f. 7r: the Pope's heart inclines to the king and *con l'Imperatore va doppiamente* (our F06-F07:
+  "l'animo et l'{inclinatione} del papa et il core sono volti al re, et che con lo {imperatore} va doppiamente").
+  f. 7v: the letter of Pier Luigi's wife was written *a suo fratello* (our F20 [fratello], restored), and the passage on
+  Ferrante's mission names the war (our F24-F25: `96` = {guerra}).
+- **F08.** The register's wording at this point is not transcribed in `vatican-register.md`, and we did not read the
+  Vatican image, so we cannot say letter by letter where our F08 agrees with the register. Against the reading of
+  PR #979 (`../aymeloglu/reading_0174_0175.md`): we agree on "Farnese … ito con animo di far il parentado, et … nel secreto
+  con …"; we differ where we leave holes: `[#2]de` where it reads *e*; "a `fordarsi`" where it reads *accordarsi* (cc
+  against our f, a look-alike); `ello` where it reads *esso*; `le` where it reads *re*. Its readings there are its
+  editor's, marked probable in its own count. We leave these four holes as they are.
