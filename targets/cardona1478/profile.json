@@ -154,6 +154,12 @@
    ],
    "what": "Further reading: one more blind helper agent (Claude Opus 5.5) read the glosses and L01-L09 from the image (no key, no reading). Camarata is read as the tested key gives it (the glosses write Ramacara, not Camarasa); pactat (L07) and e (L04) are read; castelvitran?o and comensat are single words across line ends. 71 of 99 sure. No key value changed; gx = s replaces the untested gx = e; the values set after the test stay probable.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "result": "worked",
+   "what": "PR #1196 (Andrew Beling's further reading of 2 Dec 2026) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Recount of reading_words.tsv: R 71, P 18, H 10 of 99 (0.717), as claimed; no hashed file in verification/ or plan/ touched. Camarata accepted as the tested key gives it (decision by Daniel Bourdeau, 3 Dec 2026): both decryption files give camarata at L12, L14, L17 and pactat at L07; Cammarata stays inferred. dl = a (torgar) and 8 pdd = e (comensat) added to the values proposed after the test; the 'six places / four' tally checks as sign places in the reader-1 transcription (m_ 6, 2 4). New reading review recorded (grade B, maintainer review) after reading the decryption as sentences."
   }
  ],
  "outcome": {
@@ -195,9 +201,11 @@
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "The Don Gismundo clause and the appeal to Your Excellency for justice are intelligible. The opening identification, sums and names depend on glosses or restorations. Keep probable and supplied words outside the sure total. Reviewed repository texts only; no manuscript image check."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-03",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in reading.md against decryption_reader1.txt, decryption_reader2.txt and translation.md (the further reading of 2 Dec 2026, PR #1196): L01-L04 now run as one report (the baron's son tortured to make him say who was with him and who had it done; he has begun to confess and to name some), with probable words marked; L05, L07-L08 and L11-L17 are coherent clauses (Don Gismundo's provision; 'per hauer yo pactat ab lo senyor de Camarata a tres mil florins'; the great justice of the lord of Camarata; Don Gismundo poor; the charge and shame). L06, L09-L10 and the end of L15 keep unread words. B: coherent but raw unspaced decode, divided and normalised in the reading, with holes in three passages. Images not seen by the reviewer. The PR's own checks by Andrew Beling's agents are an author note. Earlier review (of the reading before this change): grade B, OpenAI Codex (AI text review), 2026-11-28: The Don Gismundo clause and the appeal to Your Excellency for justice are intelligible. The opening identification, sums and names depend on glosses or restorations. Keep probable and supplied words outside the sure total. Reviewed repository texts only; no manuscript image check."
     }
    }
   ],
