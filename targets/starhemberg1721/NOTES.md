@@ -1,7 +1,9 @@
 # Starhemberg to Giuseppe Riva, 1720-1721: three letters in a letter-number cipher (Biblioteca Estense, Autografoteca Campori, Starhemberg; lead 1568)
 
 Status: read in part, contributed. Most of the cipher was deciphered at the time between the lines; what is new is the
-part that carries no gloss. No claim of a first reading (see Prior art).
+part that carries no gloss. No claim of a first reading (see Prior art). Since the maintainer review of 3 Dec 2026
+(PR #1222, "Maintainer review of the second pass" below) the figures of record are counted in cipher words: 21 Dec 1720
+6 of 6 and 31 May 1721 20 of 21 are read; 14 Jun 1721 70 of 80 (87.5%) is read in part, so the target stays read in part.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic). Issue #432 and its comment; reviewed by
 Daniel Bourdeau on 12 Nov 2026, who asked for this cipher to have its own entry, apart from the Riva table
@@ -96,8 +98,9 @@ Malcolm McBratney from the full-resolution Estense images (one reader, not blind
 ## Remaining gaps
 
 - every 20 re-read at full scale (20 = e in "verso", "essempi"; q in "quelli", "qui"); "acquistati" (31 May, 17r.L6-L7), where the table-order reading of 20 as q leaves 23 to be u in one place and t in the others - blocker: illegible; the 1,400-px image shows clean figures but no separate sign for the two values of 20, and no key sheet of the writer is known. Since 4 Dec 2026: the period gloss "qui" over 20 5 3 (1v.L1) shows the decipherer of the time read 20 as q; the stroke question is still not checked at full scale
-- codes 59, 9, 62, 85, 236, 301 and four places of the 14 Jun 1721 letter (`holes.md`) - blocker: open-codes; each occurs once or twice with no context that decides it. Second pass (4 Dec 2026): with the slips servi[r]ò, Sap[o]orin and d[e]l these leave 14 Jun at 71 of 80 words
+- codes 59, 9, 62, 85, 236, 301 and four places of the 14 Jun 1721 letter (`holes.md`) - blocker: open-codes; each occurs once or twice with no context that decides it. Since the 3 Dec 2026 review: with the slips servi[r]ò, Sap[o]orin and d[e]l and parecchio (below) these leave 14 Jun at 70 of 80 words, 6 short of the 76 the bar needs
 - the clear text of the letters is mostly not transcribed (the glosses are, since 4 Dec 2026, one reader, `second_pass/`) - blocker: needs-physical-access; not needed for the cipher count, and the clear hand of 21 Dec is faint; left for a second reader with the images
+- parecchio (14 Jun, 1r.L12): the cross `+` read as h (R5) by sense only, one occurrence - blocker: too-short; kept as a proposal at the 3 Dec 2026 review, counted as a hole; a second use of the sign or a gloss would settle it
 - Lindgren 2016 not seen - blocker: needs-physical-access; Il Saggiatore musicale 23/2, pp. 277-374, paywalled, a library copy is needed; the Borosini passage of 14 Jun 1721 is the most exposed
 - cc. 3-12 of the Starhemberg file, not examined for more of this cipher (cc. 15-16, 15 Jan 1721, looked at 4 Dec 2026: no cipher; per our catalogue enumeration cc. 3-4 are 14 Jan 1726 in French, cc. 5-8 and 9-10 the glossed 1726 letters of the Riva table, `targets/riva1722`, cc. 11-12 13 Mar 1726) - blocker: needs-physical-access; not reachable from here at integration
 
@@ -133,7 +136,7 @@ Malcolm McBratney from the full-resolution Estense images (one reader, not blind
 - [x] clear-pages: the foot gloss of c. 17r is the contemporary decipherment of the first half of the 31 May letter and the key's only source; the glosses of 14 Jun and 21 Dec read between the lines
 - [x] known-keys: the Riva table K3 (597 and 3,435 of 5,000 shuffled keys as good, per the contributor's note: it does not read these letters) and the 1719 table of `selvatico1719` (r s t z differ) tried
 - [x] print: Lindgren and Timms 2003 searched in an open copy (no cipher); Lindgren 2016 not seen (paywalled), recorded as a gap
-- [x] key-rebuild: K21 is the gloss values only (22 letters, one code); the table-order structure (b c d f g l m n p q r s t z from 11, vowels again at 10 to 50) explains the second value of 20 and is not used for any count
+- [x] key-rebuild: K21 is the gloss values only (22 letters, one code); since the 3 Dec 2026 review the figures of record use K21b (`second_pass/key_K21b_pass2_v1.0_4Dec2026.tsv`): the doubling mark, 20 = q, 24 = z and the code values 11, 63, 80, 84, 86, 87, 89, 94, 96, 97, 98, 108, all from the period glosses of the three letters; the cross = h (R5) stays a proposal
 - [x] retry: every unit not read is in `units.tsv` with its reason; the places of the 14 Jun letter and the 20s are listed in `holes.md`
 
 ## Prior art (checked 11-12 Nov 2026): priority not established
@@ -163,3 +166,40 @@ An independent reader checked the page against this folder. Changed:
 - Order of events: the stamps show only that the key files existed at 22:07, 23:09 and 23:29; "fixed before the other two letters were transcribed" is by the contributor's record.
 - The glance box now says that 14 Jun and 21 Dec carry glosses too and that they were not used to build the key.
 - Dropped "on the two letters tried" (the notes give only 597 and 3,435 of 5,000); the gloss quoted as "e vel:"; numbers "mostly from 80 up"; the 21 Dec card no longer claims the earliest use in the file (cc. 3-12 and 15-16 not examined); the Borosini 1724-25 remark is marked not checked; the image check is named as an AI reader's.
+
+## Maintainer review of the second pass (3 Dec 2026, review round 5)
+
+By Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); not a person.
+
+Decision on the rules of `second_pass/SECOND_PASS_v1.0_4Dec2026.md`:
+
+- **R1 (the double stroke doubles the consonant): accepted.** The rule was already stated in "The system and the key"
+  above; six of nine glossed words with the mark show the double letter, and every place wants it.
+- **R2 (20 = q as well as e): accepted.** The period decipherer wrote "qui" over 20 5 3 (1v.L1; the unit was already
+  marked "glossed" in `units.tsv` before this pass), and the table order puts q at 20. Not decisive for any verdict:
+  31 May stays read without it (2 holes, within the short-text floor).
+- **R3 (code values from a period gloss apply where the same code stands unglossed): accepted.** 89 che, 80 quest-,
+  108 Hoffman and 11 b were already listed as gloss values in the header of `key.tsv` and in "The system and the key";
+  K21 itself is a key from a gloss applied to unglossed text. This is key recovery from adjacent plaintext, not sense.
+- **R4 (24 = z as well as t): accepted** (gloss "nazione"; t/z is an Italian spelling variant in -tione). Not decisive:
+  21 Dec is read without it.
+- **R5 (the cross + = h): not accepted; kept as a proposal.** By sense only, one occurrence, no gloss. parecchio stays a
+  hole. It decides no verdict either way (14 Jun is under the bar with or without it).
+- **R6 (transcription doubts settled at full scale): accepted;** it changes no word count.
+
+Figures of record, in cipher words (`second_pass/pass2_units_accepted_2026-12-03.tsv`, which is the PR's unit list
+without the R5 row; `count_words.py` output in `second_pass/COUNTS_WORDS_accepted_2026-12-03.txt`):
+
+| letter | words | read | holes | verdict |
+|---|---|---|---|---|
+| 21 Dec 1720 | 6 | 6 | 0 | read (100%) |
+| 31 May 1721 | 21 | 20 | 1 (acquistati, the writer's slip) | read (20/21 = 95.2%, over the bar without the floor) |
+| 14 Jun 1721 | 80 | 70 | 10 | read in part (87.5%; 76 needed) |
+
+Sensitivity: 31 May without R2 has 2 holes (19/21 = 90.5%), read by the short-text floor; without R1 or R3 it has
+3 holes, not read. The unit counts of `counts.txt` (372 of 426) are kept as a unit-level figure, not the class.
+
+Checked here: `count_words.py` re-run reproduces the PR's `COUNTS_WORDS_v1.0_4Dec2026.txt` byte for byte and covers
+all 426 units once each; without R5 it gives 70/80 for 14 Jun, as the PR states. Not checked here: the gloss
+transcription and the full-scale readings against the images (the Estense IIIF host refused from this sandbox); one AI
+reader, not blind, no person.
