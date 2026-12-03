@@ -85,6 +85,22 @@ Both are below the README example's 0.85.
 - The two cancelled blocks of 20 Nov 1675 (illegible in part: cancelled by the writer, some groups still legible; left out of M2).
 - Bare letters of 11 Sep (Mss/2410 f. 127) and 9 Oct 1675 (f. 233): images seen, not transcribed (not attempted).
 
+## Maintainer review, round 5 (3 Dec 2026, PR #1217)
+Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5):
+
+- **Checked.** `sh scripts/check_all.sh` reproduces every derived file; `tools/holdout/check.py`: valid (two results,
+  manifests match, stamps before the results); the 14 Aug count (214 strict words of 340, 0.629) recomputed with
+  `scripts/count_reading.py`; `_check_profile.py`: valid.
+- **English translations** written in review (`translation/0424.md`, `0925.md`, `1120.md` from the translations of the
+  time; `translation/0814.md` from the draft reading).
+- **Reading reviews**, by Claude (AI agent) for Daniel Bourdeau: **A** for 24 Apr, 25 Sep and 20 Nov (texts of the
+  time); **B** for the 14 Aug draft reading, which builds sentences in places (Don Manuel de Lira and the consultation,
+  "no tengo consuelo", "la experiencia del año passado") but not throughout (152L l6-9 and l17-24 do not build). Each
+  unread stretch counts as one hole word, so the strict share is if anything high.
+- **Credit.** Brice Dudout keeps the `new cipher` credit as finder of lead 2253 (issue #254), re-issued as lead 3982.
+- **Write-up held** (Status: in progress): the marginal clear of 8 May 1675, the translated letters of Mss/2411-2414 and
+  the bare letters of 11 Sep and 9 Oct 1675 are untried and have no outside blocker.
+
 ## Transcription doubts
 
 - Monterrey's 5 and s look alike before o (50 / so); the image settler told them apart by shape in M2 (12 to reader A, 9 to reader B); in the training letter they stand as reader A read them.
