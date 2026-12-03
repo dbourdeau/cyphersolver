@@ -1,6 +1,6 @@
 # Sega 1591b: Filippo Sega, Bishop of Piacenza, Paris, early January 1591, duplicate (AAV Francia 32, ff. 49v-54v), read in part with Meister key 65
 
-Status: read in part (Brice Dudout, 29 Oct 2026, submitted 10 Nov 2026; updated 3 Dec 2026 with an independent reading by Fable (Anthropic API): 1,324 enciphered words, 1,143 read in their sense = 86.3%: 885 certain, 258 probable, 3 restored, 178 unresolved; below Daniel Bourdeau's 95% rule; the copy is incomplete).
+Status: read in part (Brice Dudout, 29 Oct 2026, submitted 10 Nov 2026; updated 3 Dec 2026 with an independent reading by Fable (Anthropic API): 1,324 enciphered words, 1,143 read in their sense = 86.3%; sure words only (README rule) 885/1,324 = 66.8%: 885 certain, 258 probable, 3 restored, 178 unresolved; below Daniel Bourdeau's 95% rule; the copy is incomplete).
 
 Contributed by Brice Dudout (Europe chiffrée), 10 Nov 2026. Not in the catalogue (it belongs to the withdrawn no. 881, "Sega, Francia 32"); submitted as a new cipher with solution, read in part.
 Published write-up (partial reading, unresolved words shown in place): https://bdudout.github.io/europe-chiffree/en/documents.html#sega1591-dupl
@@ -58,3 +58,11 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 ## Update of 3 Dec 2026: independent reading by Fable
 
 Independent reading by Fable (Anthropic API, 3 Dec 2026 update), applied at best as probable, not reviewed by a person: a bare 6 that the key gives as u, where the sense calls for che, is read {che} (code b; the b/6 confusion is declared in the transcription headers) in 25 places; 8 stray bare digits are dropped or rejoined as duplicates of the strip joins (generale, causa, le, perdite, l'ultimo, particolar, protetione, queli; one lone "a" between "sono" and "state" removed); omega = in (2); the long s with a crook = il (5); barred 4 = gli (1); word divisions duranti, dala trascuragine, caduta di, leuati ("le uati" in the first count). Nineteen other sense readings suggested by Fable (e.g. difenderli, Lenoncort, sono, pretesti) would change a digit as read without a declared confusion and stay unresolved. The 47 readings were proposed by Fable from the frozen transcription, the per-block readings and the key (no images); of the 8 dropped digits, 7 pass Fable's word-level control (7 against 0.06 on average, at most 1, under permuted keys). None is promoted to certain: nothing was checked again on the images. Count: 1,091/1,319 (82.7%) -> 1,143/1,324 (86.3%); the word total changes because some unresolved strings now split into several words and two strings merge. Fable's own estimate of the ceiling without better images is about 88%.
+
+### Integration check (3 Dec 2026, maintainer review round 5, PR #1209)
+
+`reading.md` recounted line by line against main: among certain words the only change is the double-counted "le" of
+f. 54v removed (886 -> 885); probable +53 and unresolved -47, consistent with the PR's 885 / 258 / 3 / 178 of 1,324.
+No word became certain on Fable's reading. The figure of record is the sure-word share, **885 / 1,324 = 66.8 %**
+(`profile.json` `fraction_read` 0.668; the 0.827 left on main from before the 19 Nov rule and the PR's 0.863 counted
+probable words). Read in part. The 47 readings were read in their sentences and fit; not checked on the images.
