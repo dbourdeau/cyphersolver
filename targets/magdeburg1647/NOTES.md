@@ -573,7 +573,7 @@ read. No image or derivative is filed (LASA licence).
 
 ## 4 Dec 2026: second pass (SP2) on f.5 and f.6v, name signs valued (Malcolm McBratney, with Claude)
 
-To append to NOTES.md. By an AI agent (Claude) for Malcolm McBratney; not checked by a person who reads seventeenth-century German.
+By an AI agent (Claude) for Malcolm McBratney; not checked by a person who reads seventeenth-century German.
 No existing file changed except `profile.json` (notes of f5 and f7, two file entries, one solution step). **The figures below are a
 second pass, not the figures of record**: f.5 46/54 and f.7 (= f.6v) 70/82 of 14 Nov stay of record unless the maintainer accepts these.
 
@@ -609,7 +609,7 @@ f.5 passes the read bar on the second pass, with one word to spare without the p
 only with the probable "gleich". The 14 Nov table counted 5 signs on f.5 and 9 on f.6v; this pass counts 4 (the "{|:}" is clear
 punctuation) and 10 (the Longueville sign the 14 Nov transcription marked after a deletion).
 
-## Remaining gaps (SP2)
+### Remaining gaps (SP2)
 - f.5 `bre` (= sid, [?sie]; the draft has "die") - blocker: not-attempted (a second reader on frame 8 line 11).
 - f.6v `apdefl` ([?zweene]), `cerltd` ([?dritte]; the draft has the numeral 3), the second `qgfdn` ([?cönen]; the draft "könte"),
   `ugf` (a name after "Gustaf"; the draft is cut at the gutter after "H. Gu") - blocker: not-attempted for the first three (a person's
@@ -618,8 +618,41 @@ punctuation) and 10 (the Longueville sign the 14 Nov transcription marked after 
 - The probable gains (lieffe, gleich) rest on one reader's reading of the draft and of the insertion mark - blocker: not-attempted
   (a person who reads the hand).
 
-## Escalation (SP2)
+### Escalation (SP2)
 - [x] clear-pages: Nr. 529 frames 875 and 882 read again in full, margins and gutter included
 - [x] known-keys: the Catalogus booklet (frames 3-6) used for the name signs
 - [x] retry: blind second transcription of frame 11
 - [ ] siblings and other volumes: Nr. 543, 537, 538, 540, 546 not opened in this pass
+
+## Maintainer review of the second pass (3 Dec 2026, review round 5)
+
+By Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); not a person.
+
+- **Accepted:** the words the re-read Nr. 529 drafts give (the margin insertion of fol. 801r, the gutter words and margin
+  note of fol. 807v), on the same footing as the 14 Nov 2026 figures of record (a repair the clear draft confirms counts as
+  read); the 13 Catalogus-valued name signs and the Trautmansdorff sign from the draft; the f.5 sign count of 4, since the
+  `{|:}` ... `{:|` of `transcriptions/f5_frame8_R5.txt` is the period's bracket pair inside clear text, not a name sign.
+  The image re-reads `trdnfd` and `diydf` are taken as transcription corrections.
+- **Not accepted as sure:** the reading of a leading glyph as an insertion mark. The PR grades it probable for `fotdrqu`
+  (gleich, f.6v) but counts the same reading as sure for `fhnel` (undt, f.5), where it needs an f/n repair as well. Both
+  are graded alike here: probable, so holes under the 19 Nov 2026 rule. The case for the mark is good (at both places the
+  slip has a stray leading glyph exactly where the draft has its insertion sign, and dropping it gives the draft's word),
+  but it rests on one AI reader's look at two glyphs, not blind; a person's check of those two glyphs on frames 8 and 11
+  would settle it.
+- **lieffe** stays probable (the draft word itself is doubtful), as the PR has it.
+
+Figures of record (sure words only; units = cipher words plus name signs, the convention of the 14 Nov read shares):
+
+| doc | cipher words | with name signs as units | bar (units) | state |
+|---|---|---|---|---|
+| f.5 | 46 + 5 = 51/54 = 0.9444 | (51 + 4)/(54 + 4) = 55/58 = 0.9483 | 56 | read in part, one unit short |
+| f.6v ("f.7") | 70 + 7 = 77/82 = 0.9390 | (77 + 10)/(82 + 10) = 87/92 = 0.9457 | 88 | read in part, one unit short |
+
+If both insertion-mark words are confirmed, f.5 reaches 56/58 (0.9655) and f.6v 88/92 (0.9565), both read; with lieffe too
+f.5 57/58. The target stays in progress and read in part either way (the other slips are far below the bar).
+
+Re-run here: `scripts/count_SP2.py` reproduces `counts_SP2.txt`; the ledgers, name-sign table and readings agree with the
+counts. Not checked here: the images (LASA licence; none filed) and the draft readings; one AI reader, not a person.
+Note for the write-up: these read shares count draft-confirmed letter repairs as read (the 14 Nov convention of this
+folder, also behind f.101's 0.973); under the 16 Nov 2026 rule a corrected letter is a hole, so that convention should be
+stated on the page.
