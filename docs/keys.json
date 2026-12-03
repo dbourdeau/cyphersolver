@@ -5831,6 +5831,14 @@
    "note": "Key source only: no message in either code is known. 字驗: character n of a poem shared by general and officer stands for message n (request bows, arrows, grain, reinforcements; enemy numerous, besieged, great victory ...); the treatise fixes the list, not the poem. 陰符: eight messages carried by the length of a tally, 1 chi (great victory) down to 3 cun (men lost). Transcribed with variants from the Siku quanshu and punctuated Wikisource texts (1 Dec 2026), not collated with a Ming edition. research/wujing1044/ (PR #1147); a target is opened if a message turns up."
   },
   {
+   "id": "k-dorffler-c06",
+   "label": "Dörffler's numeric nomenclator (TABLE-C06), the Swedish residency in Poland, 1686-1700",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout and Daniel Bourdeau, with Mike German's additions",
+   "year": 1686,
+   "note": "Numeric table (14-65 two a-z sets, 66-145 consonant-vowel syllables, 146-231 common words, 255 and up names and titles) rebuilt from Simon Dörffler's letters of 1686-89 and their contemporary decryptions (research/dudout_dorffler1773, PR #567), with Mike German's 15 fills and 6 weaker values (PR #742), frozen as TABLE-C06 (PR #761). Its pre-registered measures on Dörffler's own pages failed or were not run. On 3 Dec 2026 compared with Mike German's transcription of the original key (Chifferklaver vol. 3, III:20): the same value for all 45 valued groups of the Wachschlager passage; the original key makes 1-13 nulls, where C06 gave 10 = e."
+  },
+  {
    "id": "k-musty1864",
    "label": "Peter H. Musty's figure code, 1864: the figures 1-9 for a e i o u l m n r, every other letter plain",
    "kind": "rebuilt here",
@@ -9513,6 +9521,12 @@
    "note": "applied unchanged to every cipher passage of Landsberg's letters of 5 Jan - 5 Mar 1677: 79 of 85 cipher words read"
   },
   {
+   "key": "k-dorffler-c06",
+   "target": "wachschlager1699",
+   "how": "read unchanged",
+   "note": "applied unchanged to the 48-group passage of 27 Feb 1699 (Wachschlager says in 1700 he uses the cipher of the resident Storren); the pre-registered test on lines 2-4 failed (S 0.739 against 0.85), so the reading is partial"
+  },
+  {
    "key": "k-musty1864",
    "target": "musty1864",
    "how": "rebuilt from",
@@ -11129,6 +11143,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-salvius1633"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-dorffler-c06"
   },
   {
    "source": "s-cyphersolver",
