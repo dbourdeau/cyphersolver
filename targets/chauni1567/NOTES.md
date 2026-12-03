@@ -1,6 +1,6 @@
 # Informer's report "advertissement donné par Chauni", September 1567: a slow-poisoning plot overheard at an inn (Château de Pau, P.65.27.1)
 
-Status: read in part (Brice Dudout, 2 Dec 2026; about 91 % of about 280 cipher words read by sense, under the 95 % rule; the letter's own pre-registered key test failed; values from the family key validated on fourquevaux1568, read-only).
+Status: read in part (Brice Dudout, 2 Dec 2026; about 91 % of about 277 cipher words read by sense, under the 95 % rule; the letter's own pre-registered key test failed; values from the family key validated on fourquevaux1568, read-only).
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Musée national et domaine du château de Pau; photographs B. Lécussan.** The photographs were sent for private
@@ -73,7 +73,7 @@ There is no unused portion of this letter left, so the letter cannot test a key 
 family key validated on fourquevaux1568.
 
 ## Reading (`reading.md`)
-About 280 cipher words, about 25 unresolved: **about 91 % read by sense** (about 255/280, counted by hand, not measured), under the
+About 277 cipher words, about 24 unresolved: **about 91 % read by sense** (about 253/277, 91.3 %, counted by hand, not measured), under the
 95 % rule, so **read in part**. The block R33-R43 (about 700 letters) reads at about 97 %, but it was not fixed in
 advance and is not used for the status.
 
@@ -96,8 +96,16 @@ advance and is not used for the status.
   "disoit"); V07-V09 the servants answer ("Je demanda a leurs seruiteurs … dont estoient leurs maistres": "ce‹…›luy du
   vieil me dist qu'il estoit gentilhomme…"), so the restored "[le maistre]" is dropped; checked: our own hostile
   re-reading (Opus), then one blind Fable 5.2 pass on cut-outs of V04-V09 (read first without our proposals; it gives
-  the same three readings). Fable also proposed "au presche", "ministre" with an interlinear r, and "Ilz" before
-  "fermerent" in V04: not applied, not checked. Count unchanged (about 255/280).
+  the same three readings). Count unchanged then (about 255/280).
+- V04, V06-V07 - read (3 Dec 2026, integrated as probable on Brice Dudout's instruction, **Fable proposals (API), not
+  re-read by a person**): V04 "au {presche}" (`wb m / C lam w 3pt / 8 c w`: only the word division changes, the
+  restored z is dropped; V05-V06 "a la presc|he" agrees); "le {ministre}" (`n o 4 o 3pt z w` plus an interlinear `lam`
+  seen by Fable, one sign more than the transcription, none changed); V04 end `Hz?` / `dl hz` (doubtful in both passes,
+  read "{du}") is a clear "{Ilz}" before the clear plural "fermerent"; V06 clear "{Icelle faicte, monterent a cheual}"
+  (transcribed "Jacle? faicte monteure arsenal"); V07 clear "{ainsy que ilz bridoient leurs cheuaulx}" (transcribed
+  "Ami? / z? Q? hz / bradouin leurs …": the doubtful group is abbreviated clear, ꝙ = que). Checked against the frozen
+  transcription, KEY-v1 and the family values: no sure sign is contradicted; none rejected. No new measure. Count: about
+  253/277 (91.3 %), about 24 unresolved.
 - R28-R29, V01-V07, V12 - read: unresolved stretches as marked in reading.md; checked: two blind passes; no single
   sign decides a word there (see `dudout/planche-0212/REGLE-SELECTION.md`).
 

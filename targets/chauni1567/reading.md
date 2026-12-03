@@ -32,8 +32,9 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
   aultre occasion de sa mort que nature luy sera defaillie à faulte d'avoir pris goust et nourriture ou [v]iandes.
   Apres le vieil luy dist : « nous avons quatre mil florins, que nous ne despendrons sans avoir faict ».
 - **Verso**: V01 « …nous serons » … « nous ferions » ‹out› prendre d'aultre ; V02 ‹?› le vieil luy dist ; V04 dist le
-  plus jeune : allons au pres che[z] … le minist[r]e, ‹pase› {du} ; V06 *… et allerent disner* à {Noyon} ; V06-V07 *Je demanda
-  a leurs seruiteurs … dont estoient leurs maistres* ; V07-V09 ce‹…›luy du vieil me dist qu'il estoit gentilhomme de deux
+  plus jeune : allons au {presche}¹ « voyre la » le {ministre}¹, ‹pase›. « {Ilz}¹ fermerent lad. chambre a la clef et appellerent
+  leurs seruiteurs po[ur] aller auec eulx » … ; V06 « {Icelle faicte, monterent a cheual}¹ et allerent disner » à {Noyon} ;
+  V06-V07 « Je demanda a leurs seruiteurs, {ainsy que ilz bridoient leurs cheuaulx}¹, dont estoient leurs maistres » ; V07-V09 ce‹…›luy du vieil me dist qu'il estoit gentilhomme de deux
   lieues pres de Bruxelles ; celuy du jeune me dist que son maistre estoit d'entre Mons en Haynault et Valenciennes ; V12 ‹ei ne s› ‹caurons› pens[é] ; V13 que {leurs} desseings ‹B› sur la personne du
   [Roy ?] (the end is struck through).
 
@@ -54,14 +55,21 @@ values of the validated family key (`../fourquevaux1568/dudout/KEY-v2.json`), ma
   four months, and no medicine will keep him from dying; if they open his body, they will find no other cause of death
   than that nature failed him for want of taste and nourishment. Then the elder said: "We have four thousand florins,
   which we will not spend until it is done."
-- Verso: the younger said: "Let us go near the minister's house" (uncertain); they went to dine at Noyon. The informer
-  asked their servants where their masters came from: the elder's servant said his master was a gentleman from two
+- Verso: the younger said: "Let us go to the sermon (presche), see, there is the minister ‹…›" (probable, ¹); they locked
+  the room, called their servants and, that done, mounted their horses and went to dine at Noyon. While the servants were
+  bridling the horses, the informer asked them where their masters came from: the elder's servant said his master was a gentleman from two
   leagues near Brussels; the younger's, that his master was from between Mons in Hainault and Valenciennes. The masters
   are the two young men themselves; "…their
   designs on the person of the [King?]" (struck through).
 
+¹ Proposal of the blind Fable 5.2 pass (API) of 3 Dec 2026 on cut-outs of V04-V09, integrated as probable on Brice
+Dudout's instruction; **not re-read by a person**. Each was checked against the frozen transcription, KEY-v1 and the
+family values: none contradicts a sure sign (details in NOTES.md).
+
 ## Count (Daniel Bourdeau's 95 % rule)
-About 280 cipher words; about 25 unresolved → **about 91 % read by sense** (about 255/280), counted by hand, not
-measured. A blind sign plate (`dudout/planche-0212/`, 3/3 hidden controls) settled R31 ("brusler vif") and R34
+About 277 cipher words; about 24 unresolved → **about 91 % read by sense** (about 253/277, 91.3 %), counted by hand, not
+measured. The Fable proposals of 3 Dec 2026 change the word division and the clear, not the unresolved cipher: "au
+pres che[z]" becomes "au presche" (one word less), and the groups `dl hz` (V04 end, read "du") and `z? Q? hz` (V07, never
+read) are read as abbreviated clear ("Ilz", "que ilz"), so they leave the cipher count. A blind sign plate (`dudout/planche-0212/`, 3/3 hidden controls) settled R31 ("brusler vif") and R34
 ("bi[en]"): 3 words gained. The block R33-R43 alone (about 700 letters) is about 97 %, but it was not fixed in advance, so it is not
 used for the status. The whole piece is under 95 %: **read in part**.
