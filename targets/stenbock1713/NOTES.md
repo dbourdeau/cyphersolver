@@ -99,3 +99,16 @@ independent reading by Fable (Anthropic API), not checked by a person (`dudout/p
 the held-out p. 705 test, the Malmström crib and the Lit. L check are in `dudout/evidence/`. Malmström (1901) quotes about
 12% of the petition from the Danish copy; a complete Danish decipherment probably exists in Copenhagen, not seen. Write-up:
 https://bdudout.github.io/europe-chiffree/en/copenhague-1714.html
+
+### Maintainer review, round 5 (3 Dec 2026, PR #645)
+
+Both open points of our 15/19 Nov review are answered: the petition is stated as decoded, not read, sure first, and the
+files behind the held-out p. 705 test, the Malmström crib and the Lit. L check are filed in `dudout/evidence/` (all 26
+lines of `evidence/SHA256SUMS` and the 6 of `PREREG-FABLE-LOT5.sha256` check; frozen on the contributor's machine only,
+so "by his record"). Recounted from `petition_groups.tsv`: 720 S, 367 P, 19 R, 86 U of 1,192 groups, as stated. Fable's
+proposals enter as probable; the three S rows that cite Fable outside p. 705 also rest on Erlund's gloss. One reservation:
+on the held-out p. 705, 8 groups (705.4 skadelig, 705.14 [und]sätt[ie]s, 705.15 berättat) went from probable or
+unresolved in C04 to sure in v2 on the values of Fable's second proposal, with Erlund's gloss as before. We count them
+probable: 712 of 1,192 sure (59.7%), the figure in `profile.json`. The class does not change. Lit. L is filed as "read
+from existing decipherment" (verification) and the petition as "key recovered based on adjacent plaintext", partial
+(`outcome.parts`). The scripts were checked by reading and by their committed outputs, not re-run here.
