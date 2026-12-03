@@ -435,3 +435,15 @@ These are the doubts of the second transcription (`aymeloglu/transcription_*.txt
 ## Integration, 30 Nov 2026 (PR #979 linear copy)
 
 The three commits of PR #979 were cherry-picked onto main (the merge commit left out; the profile.json credit lists kept on both sides). The two aymeloglu readings (4 May 1544, cc. 78r-79r; 9 Jan 1544, cc. 174r-175v) carry a `reading_review` recorded by an AI agent for the maintainers (grade B, read in part; not a person): the weak sentences of the May reading (62% clean in the write-up checker's warning) are those with several marked holes. The shares 0.772 and 0.747 are the contributor's recount of 29 Nov (made with Claude, disclosed), not recounted here. WAINUT (PR #221) is the first solver; `prior_solution.used` is true. Still not written up: no page and no README row.
+
+## c. 175r: Brice Dudout's blind passes, arbitration and plate (PR #1011; maintainer review, round 5, 3 Dec 2026)
+
+`dudout/c175r_2711/` (see `dudout/README.md`, last sections): two blind transcriptions by AI agents (blind to the
+existing transcriptions, not to the table), an arbitration, and Brice Dudout's blind shape plate of 27 Nov 2026
+(controls 3/3, nine signs settled), read with WAINUT's `key.tsv` unchanged. c. 175r: 290 of 340 words sure (0.853),
+41 probable, 3 restored, 6 unresolved: read in part (`outcome.texts`, its own entry beside WAINUT's decoded-only one).
+The three points of our 27-28 Nov reviews are answered: the class is stated on sure words; the seven words the arbiter
+settled by sense between look-alikes are probable; the register Barb. lat. 5792 ff. 5v-8v is cited, `96` = guerra
+replaces the *impresa* proposal, and F08 is compared with the PR #979 reading (four holes kept: `[#2]de`, `fordarsi`,
+`ello`, `le`, read there as e, accordarsi, esso, re). Recounted here: 290/41/3/6. All 25 lines of `dudout/SHA256SUMS`
+check. Catalogue 1556 as a whole stays read in part. Not checked: the signs on the Estense image, the register at F08.
