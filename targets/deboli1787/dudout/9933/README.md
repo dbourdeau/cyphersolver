@@ -3,8 +3,8 @@
 Brice Dudout, 3 Dec 2026. Catalogue 416 (AGAD Zbiór Popielów 3), the pieces in table 9933. This folder sits beside the older-code
 reading of `targets/deboli1787` and changes none of its files. Table 3865 is in `targets/deboli1786` (PR #372, then #381).
 
-**Status: read in part.** Sure + probable 85.4 % of 2,183 words (96.2 % with restored words), under the 95 % bar. The key is
-PARTIAL, not validated.
+**Status: read in part.** Sure words 1,553 of 2,183 = 71.1 %, the read share under the 19 Nov 2026 rule (only sure words
+count); sure + probable 85.4 % and 96.2 % with restored words, given for comparison only. The key is PARTIAL, not validated.
 
 ## The documents
 | piece | AGAD ZbPop 3 | date | groups | words of the clear of the time |
