@@ -1,0 +1,53 @@
+<workdir>/zablocki_scorer/dry_run/key_loo_v5only.tsv: 512 codes {'T': 314, 'S': 111, 'P': 42, 'N': 45}
+<workdir>/zablocki_scorer/dry_run/key_loo_v5+No200.tsv: 671 codes {'T': 386, 'S': 165, 'P': 81, 'N': 39}
+<workdir>/zablocki_scorer/dry_run/key_loo_v5+No201.tsv: 579 codes {'T': 354, 'S': 121, 'P': 63, 'N': 41}
+controls for No201_key_v5+No200: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No201_key_v5+No200   (key <workdir>/zablocki_scorer/dry_run/key_loo_v5+No200.tsv; cipher <workdir>/zablocki_scorer/dry_run/cipher_No201_from_align.txt; clear <workdir>/zablocki1780/transcription/clear_373_No201_p1_v6.txt)
+groups: 295 scored, 19 stops/marks counted only {'3378': 15, '3377': 3, '3381': 1}; unsure 1; wavy 0; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 174 / 295 = 59.0%   65% line: NOT MET
+K (A7): S+P precision, short values out = 0.9540; A7 shuffle max = 0.2020 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   295   182   174    515 |   95.6%   61.7%   59.0%   46.1%
+controls for No200_key_v5+No201: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No200_key_v5+No201   (key <workdir>/zablocki_scorer/dry_run/key_loo_v5+No201.tsv; cipher <workdir>/zablocki_scorer/dry_run/cipher_No200_from_align.txt; clear <workdir>/zablocki1780/transcription/clear_373_No200_v6.txt)
+groups: 799 scored, 55 stops/marks counted only {'3371': 3, '3377': 4, '3378': 31, '3380': 5, '3381': 6, '3382': 1, '3373': 2, '3383': 1, '3374': 1, '3375': 1}; unsure 2; wavy 0; A11 cut leaves out 8 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 434 / 799 = 54.3%   65% line: NOT MET
+K (A7): S+P precision, short values out = 0.9507; A7 shuffle max = 0.2296 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   799   452   434   1208 |   96.0%   56.6%   54.3%   41.5%
+scorer A report: No200_key_v5only   (key <workdir>/zablocki_scorer/dry_run/key_loo_v5only.tsv; cipher <workdir>/zablocki_scorer/dry_run/cipher_No200_from_align.txt; clear <workdir>/zablocki1780/transcription/clear_373_No200_v6.txt)
+groups: 799 scored, 55 stops/marks counted only {'3371': 3, '3377': 4, '3378': 31, '3380': 5, '3381': 6, '3382': 1, '3373': 2, '3383': 1, '3374': 1, '3375': 1}; unsure 2; wavy 0; A11 cut leaves out 8 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 401 / 799 = 50.2%   65% line: NOT MET
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   799   417   401   1067 |   96.2%   52.2%   50.2%   36.7%
+full        SP    strict              no  in    without |   580   198   189    696 |   95.5%   34.1%   32.6%   23.9%
+scorer A report: No201_key_v5only   (key <workdir>/zablocki_scorer/dry_run/key_loo_v5only.tsv; cipher <workdir>/zablocki_scorer/dry_run/cipher_No201_from_align.txt; clear <workdir>/zablocki1780/transcription/clear_373_No201_p1_v6.txt)
+groups: 295 scored, 19 stops/marks counted only {'3378': 15, '3377': 3, '3381': 1}; unsure 1; wavy 0; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 141 / 295 = 47.8%   65% line: NOT MET
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   295   148   141    384 |   95.3%   50.2%   47.8%   34.4%
+full        SP    strict              no  in    without |   211    64    61    251 |   95.3%   30.3%   28.9%   22.4%
+Adviser token-level method, reproduced (ADVICE.md A1 table):
+key        test     groups    S/P cov      hits of all precision
+v5+No200   No 201      295      61.7%    169 =  57.3%     92.9%
+v5+No201   No 200      799      56.6%    430 =  53.8%     95.1%
+v5only     No 200      799      52.2%    395 =  49.4%     94.7%
+v5only     No 201      295      50.2%    135 =  45.8%     91.2%

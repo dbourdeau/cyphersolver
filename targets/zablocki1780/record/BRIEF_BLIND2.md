@@ -1,0 +1,7 @@
+# Brief: blind second cipher transcription (Zabłocki, Berlin), 3 Dec 2026
+- You are a blind second reader. Work ONLY in your folder <workdir>/zab_b2r_<No>/. Do not open, list or read any other folder under <workdir>/ (no key, no clear copy, no other transcription). You may read this brief. python3 -I only; no network; nothing sent or filed.
+- img/ holds the scans (open double pages; L/R = left/right page). Transcribe only the pages named in your task.
+- File CIPHER2_No<No>.txt: '#' header (number, place, date as written; pages), then one line per manuscript line `s417R01 g g g ...` (scan number as in the image file name, without leading zeros unless the file has them). Conventions: `_a` under-letter (letter seen); `^` PREFIX for a straight underline; `~` wavy; `?` right after a doubtful digit; clear words in a cipher line as one braced token like {clear}; catchword line `s417RCW g`; a dash in the line is NOT a group (do not write it).
+- Hand: 5 = 3-shaped body with a detached flag/dot at top right (an ink blob at lower left of a 3 is not the flag); 4 open-topped (4 v 11); 1 v 7; no digit 9 is used, so a 9-shaped final is a doubtful 5.
+- Read every line on tiles at 3x or more; check the line count against an overview; zoom doubtful digits (montages under 2000 px). Delete scratch crops at the end.
+- Freeze with ONE command: (md5sum CIPHER2_No<No>.txt; date -u) > FREEZE_BLIND2.txt. Report lines, groups, doubtful (by script), problems. Compare with nothing.

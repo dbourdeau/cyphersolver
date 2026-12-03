@@ -1,0 +1,30 @@
+FREEZE v4: later-1789 code, key v4, scoring rules declared BEFORE transcribing the two held-out pages.
+Held-out pages (chosen before transcription; no decipherment of the time exists for either as far as checked):
+  HA = ZbPop 13 scan 389 (leaf 299), right page, the cipher block after the clear passage (all its lines), Nov 1789.
+  HB = ZbPop 13 scan 401 (leaf 304?), page lines 1-10, Dec 1789 (bare full-cipher page).
+  Why: the only later-code pages in fresh volumes I opened at full size; glossed fresh pages were not found (GLOSSED_PAGES.tsv).
+Key v4 = same evidence as v3 (no new glossed page); status rule changed: S/P only with >=2 agreeing contexts, one context = T.
+  Counts: S 117, P 38, T 320, N 45 (520 types). Source: own 520, cabinet 0.
+RULES (binding):
+R1 Unit = every group as written; subscript letter stripped for lookup, kept in transcription.
+R2 Closing formula 1781 2212 1010 3381 2500 3088 (any 4+ consecutive of it): scored N, kept in the denominator.
+R3 Wavy-underlined groups ARE nulls per ZbPop 453 scan 41 rule 3: decoded as null, excluded from the denominator,
+   counted and reported separately. (Declared now; differs from v3, where none were declared.)
+R4 S/E by sense judgement (no reference), same agent as key builder (not blind): S = value fits a grammatical French
+   reading with its valued neighbours; E = cannot fit; N = no value. Tentative (T) values are scored like the rest, and
+   figures are ALSO reported excluding T values (T counted as N) as the conservative figure.
+R5 Scorer C (objective): adjacent decoded value pairs found in key/scorerC_pairs_v4.json; 5,000 key shuffles and
+   5,000 ciphertext shuffles at seeds 20261112 and 7; rank reported.
+R6 First pass is the figure of record; emendations listed, not folded in.
+R7 If both pages reach 65% (S share), report; otherwise no claim of a reading.
+2026-12-03T06:31:45Z
+c69decb4b271465f6a45f248ada56b50  key/key_v4.tsv
+4781a5ee84842f7c4ae36b74c6c64fd4  key/scorerC_pairs_v4.json
+80748e64922c768a58e6a34ffead1ce0  scripts/build_key_v4.py
+held-out HA/HB transcriptions
+2026-12-03T06:32:30Z
+6b7acbbe744ecbeb71f26d38b58ab3d4  transcription/A_HA_z13s389_v4.txt
+422c71fb31975ed16d855006a01dd96c  transcription/A_HB_z13s401_v4.txt
+2026-12-03T06:32:30Z
+cee1954b6733461df7497058c7709132  decode/decode_HA_z13s389_v4_pass1_raw.txt
+15cceefda2b6a95739741ec689ae3254  decode/decode_HB_z13s401_v4_pass1_raw.txt
