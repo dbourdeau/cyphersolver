@@ -1,6 +1,6 @@
 # Cardinal Francesco Barberini to Mario Filonardi, nuncio in Poland, 1637: papal cipher, system A (Carpentras, Inguimbertine, Ms 437)
 
-Status: already solved, key UNVALIDATED (Brice Dudout, 2 Dec 2026). Every letter carries its contemporary decipherment, so the content is existing. Our key v2 FAILED its one pre-registered held-out test (character agreement 0.693 < 0.85; margin over the best of 200 controls +0.294 < +0.30). It is recorded as an **unvalidated reading**, at Brice Dudout's request. Reading sheet v3 (3 Dec 2026: key v2 plus the proposals of an independent reading by Fable, Anthropic API, and decoder v3; no new measure): **79.4 %** of the letters of the cipher runs are read by sense (v2: 72.8 %; spent f. 188: 80.9 %, v2 70.0 %), under the 95 % rule. System B (ff. 200-201r, 219-221r) is not read.
+Status: already solved, key UNVALIDATED (Brice Dudout, 2 Dec 2026). Every letter carries its contemporary decipherment, so the content is existing. Our key v2 FAILED its one pre-registered held-out test (character agreement 0.693 < 0.85; margin over the best of 200 controls +0.294 < +0.30). It is recorded as an **unvalidated reading**, at Brice Dudout's request. Reading sheet v3 (3 Dec 2026: key v2 plus the proposals of an independent reading by Fable, Anthropic API, and decoder v3; no new measure): **57.3 % of the cipher words are sure** (654/1,141; v2 55.6 %; spent f. 188: 60.5 %), under the 95 % rule. For reference only, sure + probable letters: 79.4 % (v2 72.8 %). System B (ff. 200-201r, 219-221r) is not read.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Bibliothèque-musée Inguimbertine, Carpentras.** Working photographs were ordered from the library (order
@@ -94,15 +94,18 @@ declared deviation), `dudout/fiche/LECTURE-notee-v3.md`, `.json`, `dudout/DECODE
   Fixed: 853 taken for 338, Signor, Ambasciatore, syllables 70/72/78. Still wrong: 337 inside "evento" (174r.12-13),
   477 not taken in "richiesta", 339 taken inside "Cappelle Regie", 62 read "men" where the clear has "bene" (f. 188).
 
-| page | role | letters | read by sense v3 (by a Fable value alone) | v2 |
-|---|---|---|---|---|
-| ff. 92r-92v → 93r | construction | 1,813 | 82.0 % (35 letters) | 77.6 % |
-| ff. 87r-87v → 88r | construction; abridged reference | 1,997 | 73.6 % (55) | 67.6 % |
-| f. 174r → 174v | construction | 904 | 85.5 % (71) | 77.0 % |
-| f. 188r → 188v | held out in v2, spent | 807 | 80.9 % (47) | 70.0 % |
-| all | | 5,521 | **4,381 = 79.4 %** (208) | 72.8 % |
+Counted by the owner's rule of 19 Nov 2026 (a probable word is a hole; `dudout/tools/v3/mots_surs.py`,
+`dudout/fiche/MOTS-SURS-v3.json`):
 
-Words fully read: 797/1,141 = 69.9 % (v2 60.1 %). No page reaches 95 %; the key stays UNVALIDATED. f. 188 is outside
+| page | role | cipher words | **sure words v3** | sure words v2 | for reference only: sure + probable letters v3 (by a Fable value alone) |
+|---|---|---|---|---|---|
+| ff. 92r-92v → 93r | construction | 369 | **222 = 60.2 %** | 217 | 82.0 % (35 letters) |
+| ff. 87r-87v → 88r | construction; abridged reference | 418 | **215 = 51.4 %** | 202 | 73.6 % (55) |
+| f. 174r → 174v | construction | 187 | **116 = 62.0 %** | 120 | 85.5 % (71) |
+| f. 188r → 188v | held out in v2, spent | 167 | **101 = 60.5 %** | 95 | 80.9 % (47) |
+| all | | 1,141 | **654 = 57.3 %** | 634 = 55.6 % | 4,381/5,521 = 79.4 % (208) |
+
+Sure letters: 3,976/5,521 = 72.0 %. On f. 174 the sure words drop (120 → 116): letters now given only by a Fable value count as probable. No page reaches 95 %; the key stays UNVALIDATED. f. 188 is outside
 key v2 and the language model but already spent, and 282 (and 72 through "Danimarca") come from it: its figure is no
 evidence. Indicative character agreement on f. 188 (not a measure): 0.693 (v2) → 0.722 (decoder v3, key v2) → 0.787
 (decoder v3, key v3).

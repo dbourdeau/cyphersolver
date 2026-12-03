@@ -258,7 +258,7 @@
   {
    "date": "2026-12-03",
    "kind": "reading",
-   "what": "Sheet v3 at Brice Dudout's request: the proposals of the independent Fable reading integrated into key v3 (70 = la, 72 = da, 78 = gli, 71 = a, 62 = men, 338 = Cardinal S. Honofrio, 282 = Ambasciatore, 341 and 314 = Signor; Fable's view that one Signor spelling is a misreading set aside after the plate) and decoder v3 (character trigram model on the construction decipherments, continuous stream). Letters given only by a Fable value are probable. Read by sense 4,381/5,521 = 79.4 % (v2 72.8 %); spent f. 188 80.9 %. No new measure; status unchanged.",
+   "what": "Sheet v3 at Brice Dudout's request: the proposals of the independent Fable reading integrated into key v3 (70 = la, 72 = da, 78 = gli, 71 = a, 62 = men, 338 = Cardinal S. Honofrio, 282 = Ambasciatore, 341 and 314 = Signor; Fable's view that one Signor spelling is a misreading set aside after the plate) and decoder v3 (character trigram model on the construction decipherments, continuous stream). Letters given only by a Fable value are probable. Sure words 654/1,141 = 57.3 % (v2 55.6 %; owner's rule: probable = hole); spent f. 188 101/167 = 60.5 %. Sure + probable letters, labelled, for reference: 79.4 % (v2 72.8 %). No new measure; status unchanged.",
    "result": "partial",
    "technique": [
     "plaintext matching",
@@ -286,10 +286,10 @@
    "file": "dudout/mesure-f188/RESULTAT-f188-v2.md",
    "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): character agreement 0.693 on f. 188 vs best of 200 permuted keys 0.399 (mean 0.313); margin +0.294; bar >= 0.85 and >= max + 0.30: FAIL on both counts. Earlier v1 on f. 87: 0.564 vs 0.219, FAIL. No system-A pair is left untouched in the photographs, so no further independent test is possible."
   },
-  "fraction_read": 0.794,
+  "fraction_read": 0.573,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "dudout/fiche/LECTURE-notee-v3.json (sheet v3, 3 Dec 2026): letters of the contemporary decipherment over the cipher runs of the four letters, classed from the key v3 decode (key v2 plus the proposals of an independent reading by Fable, Anthropic API; decoder v3); sure 3,976 + probable 405 (208 of them given only by a Fable value) = 4,381 of 5,521 (79.4 %). Spent f. 188: 653/807 = 80.9 %. Whole words fully read: 797/1,141 = 69.9 %. Sheet v2 (dudout/fiche/LECTURE-notee-v2.json): 72.8 %. Construction pages are in-sample, so optimistic; no new measure.",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "dudout/fiche/MOTS-SURS-v3.json (tools/v3/mots_surs.py over sheet v3, 3 Dec 2026), owner's rule of 19 Nov 2026: only SURE words count; a word with any probable, restored or unresolved letter is a hole. Sure words 654/1,141 = 57.3 % (sheet v2: 634/1,141 = 55.6 %); spent f. 188: 101/167 = 60.5 %. For reference only, labelled: sure + probable words 797/1,141 = 69.9 %; sure letters 3,976/5,521 = 72.0 %; sure + probable letters 4,381/5,521 = 79.4 %. Key v3 = key v2 plus the proposals of an independent reading by Fable (Anthropic API); letters given only by a Fable value are probable. Construction pages are in-sample, so optimistic; no new measure.",
   "key_file": "dudout/cle/KEY-SYSA-v3.json",
   "sign_check": [
    {
@@ -351,9 +351,9 @@
     "translation": "reading.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.721,
+    "read_share": 0.602,
     "summary": "The King of Poland's request that the Archbishop of Gniezno be made a cardinal to bless his wedding: only five legatine deputations for royal weddings are found in the Secretariat of Briefs; no cardinal was ever created for it; the Archbishop as primate can bless it himself.",
-    "note": "Construction page (in-sample): sheet v3 1,486/1,813 letters read by sense = 82.0 % (35 given only by a Fable value, probable); words fully read 266/369. Sheet v2: 1,407/1,813 letters read by sense = 77.6 %; words fully read 236/369.",
+    "note": "Construction page (in-sample): sure words 222/369 = 60.2 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 1,486/1,813 letters read by sense = 82.0 % (35 given only by a Fable value, probable); sure + probable words 266/369. Sheet v2: 1,407/1,813 letters read by sense = 77.6 %; words fully read 236/369.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -377,9 +377,9 @@
     "translation": "reading.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.622,
+    "read_share": 0.514,
     "summary": "Dispensation asked in Spain for the King's marriage to a sister of the Emperor-elect; Rome will not create a cardinal expressly to bless the wedding; the nuncio is to stay uncommitted on a legate.",
-    "note": "Construction page (in-sample) and the contemporary decipherment is abridged: sheet v3 1,469/1,997 letters read by sense = 73.6 % (55 given only by a Fable value, probable); words fully read 260/418. Sheet v2: 1,350/1,997 letters read by sense = 67.6 %; words fully read 217/418; first cipher run only.",
+    "note": "Construction page (in-sample) and the contemporary decipherment is abridged: sure words 215/418 = 51.4 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 1,469/1,997 letters read by sense = 73.6 % (55 given only by a Fable value, probable); sure + probable words 260/418. Sheet v2: 1,350/1,997 letters read by sense = 67.6 %; words fully read 217/418; first cipher run only.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -402,9 +402,9 @@
     "translation": "reading.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.781,
+    "read_share": 0.62,
     "summary": "The protectorship of Sweden, vacant after Cardinal Magalotti's death: if Cardinal Antonio has not asked for it, Barberini puts forward Cardinal Sant'Onofrio, his uncle.",
-    "note": "Construction page (in-sample): sheet v3 773/904 letters read by sense = 85.5 % (71 given only by a Fable value, probable); words fully read 146/187. Sheet v2: 696/904 letters read by sense = 77.0 %; words fully read 131/187.",
+    "note": "Construction page (in-sample): sure words 116/187 = 62.0 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 773/904 letters read by sense = 85.5 % (71 given only by a Fable value, probable); sure + probable words 146/187. Sheet v2: 696/904 letters read by sense = 77.0 %; words fully read 131/187.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -427,9 +427,9 @@
     "translation": "reading.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.749,
+    "read_share": 0.605,
     "summary": "The nuncios' claim to precede the King's brothers, citing what was granted to the Danish ambassador: Filonardi may sound out the ministers without a formal negotiation; the request to keep heretics out of the royal chapels is with the Holy Office.",
-    "note": "Held-out page, read only after the failed measure: sheet v3 653/807 letters read by sense = 80.9 % (47 given only by a Fable value, probable); words fully read 125/167. Sheet v2: 565/807 letters read by sense = 70.0 % (545 sure, 20 probable, 80 restored, 162 unresolved); words fully read 102/167.",
+    "note": "Held-out page, read only after the failed measure: sure words 101/167 = 60.5 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 653/807 letters read by sense = 80.9 % (47 given only by a Fable value, probable); sure + probable words 125/167. Sheet v2: 565/807 letters read by sense = 70.0 % (545 sure, 20 probable, 80 restored, 162 unresolved); words fully read 102/167.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
@@ -462,6 +462,6 @@
    }
   ],
   "provenance": "mixed",
-  "notes": "UNVALIDATED: the key failed the pre-registered one-shot test (0.693 < 0.85; margin +0.294 < +0.30). No new text is claimed: every letter carries its contemporary decipherment. Recorded at Brice Dudout's request as an unvalidated reading (sheet v3 of 3 Dec 2026, with Fable's proposals as probable readings: 79.4 % of the letters read by sense, spent f. 188 80.9 %; sheet v2: 72.8 %, f. 188 70.0 %). Key v3 was never measured. System B not read. No images: the Inguimbertine reuse form is not signed."
+  "notes": "UNVALIDATED: the key failed the pre-registered one-shot test (0.693 < 0.85; margin +0.294 < +0.30). No new text is claimed: every letter carries its contemporary decipherment. Recorded at Brice Dudout's request as an unvalidated reading (sheet v3 of 3 Dec 2026, with Fable's proposals as probable readings: 57.3 % of the cipher words sure, spent f. 188 60.5 %; sure + probable letters 79.4 %, labelled, for reference; sheet v2: 55.6 % sure words). Key v3 was never measured. System B not read. No images: the Inguimbertine reuse form is not signed."
  }
 }

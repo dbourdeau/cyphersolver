@@ -10,17 +10,19 @@ How it was made, **version 3 (3 Dec 2026)** (`dudout/tools/v3/fiche3.py`, same r
 - ‹x› = **unresolved**: a gap of six letters or more; the cipher is not readable with key v3 here, and **the text inside ‹ › is the contemporary decipherment, not a reading by our key**;
 - «x» = clear written inside the cipher, not counted.
 
-Read by sense = sure + probable. Abbreviations of the contemporary decipherment are expanded without brackets. Italian spelling as in the contemporary decipherment. The v2 sheet (`dudout/fiche/LECTURE-notee-v2.md`) is kept unchanged.
+Read = sure only (owner's rule); sure + probable is given once, labelled, for reference. Abbreviations of the contemporary decipherment are expanded without brackets. Italian spelling as in the contemporary decipherment. The v2 sheet (`dudout/fiche/LECTURE-notee-v2.md`) is kept unchanged.
 
-| page | role | letters | read by sense, v3 (of which by a Fable value alone) | v2 | words fully read, v3 |
+Counted by the owner's rule of 19 Nov 2026: **only sure words are read**; a word with any {probable}, [restored] or ‹unresolved› letter is a hole (`dudout/tools/v3/mots_surs.py`, output `dudout/fiche/MOTS-SURS-v3.json`).
+
+| page | role | cipher words | **sure words, v3** | sure words, v2 | for reference only: sure + probable letters, v3 (of which by a Fable value alone) |
 |---|---|---|---|---|---|
-| f. 92r-92v → 93r (16 May 1637) | construction | 1,813 | 1,486 = 82.0 % (35) | 77.6 % | 266/369 |
-| f. 87r-87v → 88r (12 May 1637) | construction; abridged reference | 1,997 | 1,469 = 73.6 % (55) | 67.6 % | 260/418 |
-| f. 174r → 174v (10 Oct. 1637) | construction | 904 | 773 = 85.5 % (71) | 77.0 % | 146/187 |
-| f. 188r → 188v (7 Nov. 1637) | held out in v2, now spent | 807 | 653 = 80.9 % (47) | 70.0 % | 125/167 |
-| all | | 5,521 | **4,381 = 79.4 %** (208) | 72.8 % | 797/1,141 |
+| f. 92r-92v → 93r (16 May 1637) | construction | 369 | **222 = 60.2 %** | 217 | 1,486/1,813 = 82.0 % (35) |
+| f. 87r-87v → 88r (12 May 1637) | construction; abridged reference | 418 | **215 = 51.4 %** | 202 | 1,469/1,997 = 73.6 % (55) |
+| f. 174r → 174v (10 Oct. 1637) | construction | 187 | **116 = 62.0 %** | 120 | 773/904 = 85.5 % (71) |
+| f. 188r → 188v (7 Nov. 1637) | held out in v2, now spent | 167 | **101 = 60.5 %** | 95 | 653/807 = 80.9 % (47) |
+| all | | 1,141 | **654 = 57.3 %** | 634 = 55.6 % | 4,381/5,521 = 79.4 % (208) |
 
-No page reaches Daniel Bourdeau's 95 % rule (best: f. 174, 85.5 %). No new measure was made: v3 is a reading aid, the key stays UNVALIDATED. The construction pages are in-sample (key and decoder language model fitted on them), so their figures are optimistic. f. 188 is outside key v2 and the language model, but it was already spent and two Fable values (282, and 72 through "Danimarca") come from it, so its figure is no evidence either.
+No page reaches Daniel Bourdeau's 95 % rule (best: f. 174, 62.0 % sure words). On f. 174 the sure words drop from 120 to 116 because letters now given only by a Fable value count as probable. No new measure was made: v3 is a reading aid, the key stays UNVALIDATED. The construction pages are in-sample (key and decoder language model fitted on them), so their figures are optimistic. f. 188 is outside key v2 and the language model, but it was already spent and two Fable values (282, and 72 through "Danimarca") come from it, so its figure is no evidence either.
 
 ## 7 November 1637, f. 188r → 188v. HELD OUT for v2: frozen before key v2, measured once (FAIL), read only afterwards; spent
 

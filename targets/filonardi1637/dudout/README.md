@@ -70,4 +70,6 @@ Command run once for v2: `python3 -I tools/v2/run_f188.py <ms437> mesure-f188/RE
   before computing, with the one declared deviation).
 - `fiche/LECTURE-notee-v3.md`, `.json` and `DECODE-v3.txt`. From this folder:
   `python3 -I tools/v3/fiche3.py . out.md out.json` reproduces the JSON byte for byte.
-- Read by sense: 79.4 % (v2: 72.8 %); see `../NOTES.md` and `../reading.md`.
+- Sure words (owner's rule of 19 Nov 2026, probable = hole): 654/1,141 = 57.3 % (v2: 55.6 %), by `tools/v3/mots_surs.py`
+  into `fiche/MOTS-SURS-v3.json`. For reference only, sure + probable letters: 79.4 % (v2: 72.8 %). See `../NOTES.md`
+  and `../reading.md`.
