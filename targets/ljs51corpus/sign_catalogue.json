@@ -25104,10 +25104,10 @@
     ]
    },
    "S5": {
-    "count": 8,
+    "count": 7,
     "letters": {
      "ر": 4,
-     "null": 4
+     "null": 3
     },
     "instances": [
      {
@@ -25129,7 +25129,7 @@
       "k": 4,
       "letter": "ر",
       "how": "exact",
-      "own": 0.876,
+      "own": 0.878,
       "flag": null
      },
      {
@@ -25140,7 +25140,7 @@
       "k": 9,
       "letter": "ر",
       "how": "exact",
-      "own": 0.888,
+      "own": 0.875,
       "flag": null
      },
      {
@@ -25151,44 +25151,33 @@
       "k": 9,
       "letter": "ر",
       "how": "exact",
-      "own": 0.826,
+      "own": 0.825,
       "flag": "relabel?"
      },
      {
       "n": 5,
       "image": "0084_0006",
       "folio": "1r",
-      "line": 5,
-      "k": 1,
+      "line": 6,
+      "k": 8,
       "letter": null,
       "how": "exact",
-      "own": 0.805,
-      "flag": "relabel?"
+      "own": 0.876,
+      "flag": null
      },
      {
       "n": 6,
       "image": "0084_0006",
       "folio": "1r",
       "line": 6,
-      "k": 8,
+      "k": 10,
       "letter": null,
       "how": "exact",
-      "own": 0.879,
+      "own": 0.866,
       "flag": null
      },
      {
       "n": 7,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 6,
-      "k": 10,
-      "letter": null,
-      "how": "exact",
-      "own": 0.86,
-      "flag": null
-     },
-     {
-      "n": 8,
       "image": "0084_0006",
       "folio": "1r",
       "line": 7,
@@ -25201,10 +25190,10 @@
     ]
    },
    "S6": {
-    "count": 5,
+    "count": 6,
     "letters": {
      "ل": 3,
-     "null": 2
+     "null": 3
     },
     "instances": [
      {
@@ -25215,7 +25204,7 @@
       "k": 9,
       "letter": "ل",
       "how": "exact",
-      "own": 0.685,
+      "own": 0.696,
       "flag": "relabel?"
      },
      {
@@ -25226,7 +25215,7 @@
       "k": 2,
       "letter": "ل",
       "how": "exact",
-      "own": 0.845,
+      "own": 0.846,
       "flag": null
      },
      {
@@ -25237,7 +25226,7 @@
       "k": 5,
       "letter": "ل",
       "how": "exact",
-      "own": 0.877,
+      "own": 0.882,
       "flag": null
      },
      {
@@ -25245,21 +25234,32 @@
       "image": "0084_0006",
       "folio": "1r",
       "line": 5,
-      "k": 9,
+      "k": 1,
       "letter": null,
       "how": "exact",
-      "own": 0.881,
+      "own": 0.874,
       "flag": null
      },
      {
       "n": 5,
       "image": "0084_0006",
       "folio": "1r",
+      "line": 5,
+      "k": 9,
+      "letter": null,
+      "how": "exact",
+      "own": 0.891,
+      "flag": null
+     },
+     {
+      "n": 6,
+      "image": "0084_0006",
+      "folio": "1r",
       "line": 6,
       "k": 6,
       "letter": null,
       "how": "exact",
-      "own": 0.875,
+      "own": 0.889,
       "flag": null
      }
     ]
@@ -25397,9 +25397,10 @@
     ]
    },
    "S11": {
-    "count": 2,
+    "count": 3,
     "letters": {
-     "ف": 2
+     "ف": 2,
+     "null": 1
     },
     "instances": [
      {
@@ -25410,7 +25411,7 @@
       "k": 3,
       "letter": "ف",
       "how": "exact",
-      "own": 0.739,
+      "own": 0.756,
       "flag": "relabel?"
      },
      {
@@ -25421,7 +25422,18 @@
       "k": 11,
       "letter": "ف",
       "how": "exact",
-      "own": 0.739,
+      "own": 0.859,
+      "flag": null
+     },
+     {
+      "n": 3,
+      "image": "0084_0006",
+      "folio": "1r",
+      "line": 5,
+      "k": 3,
+      "letter": null,
+      "how": "exact",
+      "own": 0.84,
       "flag": "relabel?"
      }
     ]
@@ -25644,25 +25656,6 @@
       "folio": "1r",
       "line": 5,
       "k": 0,
-      "letter": null,
-      "how": "exact",
-      "own": null,
-      "flag": null
-     }
-    ]
-   },
-   "S22": {
-    "count": 1,
-    "letters": {
-     "null": 1
-    },
-    "instances": [
-     {
-      "n": 1,
-      "image": "0084_0006",
-      "folio": "1r",
-      "line": 5,
-      "k": 3,
       "letter": null,
       "how": "exact",
       "own": null,
@@ -189760,7 +189753,7 @@
    "how": "exact",
    "own": 0.83,
    "best_label": "S6",
-   "best": 0.889,
+   "best": 0.896,
    "kind": "relabel?",
    "folio": "1r"
   },
@@ -189773,7 +189766,7 @@
    "letter": null,
    "how": "exact",
    "own": 0.789,
-   "best_label": "S8",
+   "best_label": "S6",
    "best": 0.875,
    "kind": "relabel?",
    "folio": "1r"
@@ -189788,7 +189781,7 @@
    "how": "exact",
    "own": 0.775,
    "best_label": "S6",
-   "best": 0.879,
+   "best": 0.883,
    "kind": "relabel?",
    "folio": "1r"
   },
@@ -189800,23 +189793,9 @@
    "k": 9,
    "letter": "ر",
    "how": "exact",
-   "own": 0.826,
+   "own": 0.825,
    "best_label": "S4",
    "best": 0.873,
-   "kind": "relabel?",
-   "folio": "1r"
-  },
-  {
-   "chain": "1r.2",
-   "label": "S5",
-   "image": "0084_0006",
-   "line": 5,
-   "k": 1,
-   "letter": null,
-   "how": "exact",
-   "own": 0.805,
-   "best_label": "S6",
-   "best": 0.874,
    "kind": "relabel?",
    "folio": "1r"
   },
@@ -189828,7 +189807,7 @@
    "k": 9,
    "letter": "ل",
    "how": "exact",
-   "own": 0.685,
+   "own": 0.696,
    "best_label": "S7",
    "best": 0.797,
    "kind": "relabel?",
@@ -189858,7 +189837,7 @@
    "how": "exact",
    "own": 0.734,
    "best_label": "S6",
-   "best": 0.899,
+   "best": 0.902,
    "kind": "relabel?",
    "folio": "1r"
   },
@@ -189870,7 +189849,7 @@
    "k": 3,
    "letter": "ف",
    "how": "exact",
-   "own": 0.739,
+   "own": 0.756,
    "best_label": "S4",
    "best": 0.845,
    "kind": "relabel?",
@@ -189880,13 +189859,13 @@
    "chain": "1r.2",
    "label": "S11",
    "image": "0084_0006",
-   "line": 3,
-   "k": 11,
-   "letter": "ف",
+   "line": 5,
+   "k": 3,
+   "letter": null,
    "how": "exact",
-   "own": 0.739,
+   "own": 0.84,
    "best_label": "S5",
-   "best": 0.873,
+   "best": 0.88,
    "kind": "relabel?",
    "folio": "1r"
   },
@@ -189899,7 +189878,7 @@
    "letter": "ه",
    "how": "exact",
    "own": 0.821,
-   "best_label": "S5",
+   "best_label": "S2",
    "best": 0.898,
    "kind": "relabel?",
    "folio": "1r"
@@ -189928,7 +189907,7 @@
    "how": "exact",
    "own": 0.793,
    "best_label": "S5",
-   "best": 0.861,
+   "best": 0.858,
    "kind": "relabel?",
    "folio": "1r"
   },

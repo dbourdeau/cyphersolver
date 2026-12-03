@@ -456,7 +456,7 @@ def lead_contributors(p, order=None):
 
 def credits_html(p):
     """The hero's credits line: everyone credited on the page's target(s), grouped by person, linked to contributors.html."""
-    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    cs = [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
     if not cs: return ''
     people = {}
     for c in cs:
