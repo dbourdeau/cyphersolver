@@ -22,8 +22,9 @@ clear copy, and the first readings of them. The readings are being finished: the
   keys and shuffled ciphertext at two seeds. All eleven are below, with the blind reruns beside them.
 - **The 37 despatches of 1792** (No 248, Nos 258-300 with gaps) are transcribed and decrypted. Their working readings
   give 1 - 3,111 / 17,516 = **0.822** of cipher words read (holes counted by words, only sure words counted). None reaches
-  95%. By the project's sentence check 3 of the 37 build at least 0.60 clean sentences and are filed as `read in part`;
-  34 are filed as *decoded, not read*, each with its working reading and English translation attached.
+  95%. All 37 (and the two attached pieces) are filed as `decoded, not read`, each with its working reading and English
+  translation attached: 34 build fewer than 0.60 clean sentences (`docs/_check_reading.py`), and none has had an
+  independent reading review. The target's class is `not read` (key obtained; the text does not yet reach the bar).
 - No person has checked any passage against the images yet. Everything here is AI work.
 
 ## Scope and claim
@@ -145,7 +146,8 @@ Files per piece: transcription (`transcriptions/targets_1792/SOURCES.tsv`), uned
 reading was made from, `decryptions/V6_3_CITED.tsv`) and with v6.4 (`decryptions/v6_4_frozen/`), reading
 `readings/No<n>.fr.md`, translation `readings/No<n>.en.md`, working reading as frozen `readings/working/`.
 
-Read share = 1 - holes / cipher words, counted by `research/reading_audit/v10_relabel.py` (measure_text) on the reading
+State: every piece is `decoded, not read` until a reader who is not the author records a `reading_review` (CI reading
+check, PR #1237, 4 Dec 2026). Read share = 1 - holes / cipher words, counted by `research/reading_audit/v10_relabel.py` (measure_text) on the reading
 file. Holes: every reader's guess, every T (tentative) value, every value that gives no word, every unvalued or doubtful
 group, every supplied letter or word, by words. Clear passages are not transcribed and stand as comments, so the count is
 over cipher words only. Opening and closing groups are counted as holes. Clean sentences: `docs/_check_reading.py`.
@@ -153,7 +155,7 @@ over cipher words only. Opening and closing groups are counted as holes. Clean s
 | piece | date | groups | S/P at v6.4 | cipher words | holes | read share | clean sentences | state |
 |---|---|---|---|---|---|---|---|---|
 | No 248 | Berlin, 4 Feb 1792 | 989 | 834/904=92.3% | 734 | 105 | 0.857 | 24/72 = 0.333 | `decoded, not read` |
-| Annex to No 249 | no date on the sheet; follows No 248 (4 Feb 1792) | 172 | 144/159=90.6% | 143 | 20 | 0.860 | 13/21 = 0.619 | `read in part` |
+| Annex to No 249 | no date on the sheet; follows No 248 (4 Feb 1792) | 172 | 144/159=90.6% | 143 | 20 | 0.860 | 13/21 = 0.619 | `decoded, not read` |
 | No 258 | Berlin, 5 May 1792 | 509 | 433/475=91.2% | 399 | 65 | 0.837 | 17/44 = 0.386 | `decoded, not read` |
 | No 259 | Berlin, 26 May 1792 | 838 | 702/778=90.2% | 659 | 103 | 0.844 | 27/66 = 0.409 | `decoded, not read` |
 | No 260 | Berlin, 2 Jun 1792 | 1291 | 1100/1190=92.4% | 952 | 132 | 0.861 | 35/84 = 0.417 | `decoded, not read` |
@@ -161,9 +163,9 @@ over cipher words only. Opening and closing groups are counted as holes. Clean s
 | No 262 | Berlin, 9 Jun 1792 | 698 | 594/652=91.1% | 528 | 88 | 0.833 | 22/56 = 0.393 | `decoded, not read` |
 | No 263 | Berlin, 16 Jun 1792 | 1001 | 860/933=92.2% | 785 | 102 | 0.870 | 31/76 = 0.408 | `decoded, not read` |
 | No 264 | Berlin, 19 Jun 1792 | 951 | 815/886=92.0% | 716 | 98 | 0.863 | 30/70 = 0.429 | `decoded, not read` |
-| No 265 | Berlin, 23 Jun 1792 | 424 | 364/390=93.3% | 334 | 45 | 0.865 | 25/39 = 0.641 | `read in part` |
+| No 265 | Berlin, 23 Jun 1792 | 424 | 364/390=93.3% | 334 | 45 | 0.865 | 25/39 = 0.641 | `decoded, not read` |
 | No 266 | Berlin, 30 Jun 1792 | 689 | 587/635=92.4% | 482 | 81 | 0.832 | 22/53 = 0.415 | `decoded, not read` |
-| No 267 | Berlin, 3 Jul 1792 | 302 | 262/283=92.6% | 234 | 28 | 0.880 | 20/31 = 0.645 | `read in part` |
+| No 267 | Berlin, 3 Jul 1792 | 302 | 262/283=92.6% | 234 | 28 | 0.880 | 20/31 = 0.645 | `decoded, not read` |
 | No 268 | Berlin, 7 Jul 1792 | 578 | 506/532=95.1% | 422 | 48 | 0.886 | 21/46 = 0.457 | `decoded, not read` |
 | No 269 | Berlin, 10 Jul 1792 | 435 | 384/407=94.3% | 313 | 49 | 0.843 | 14/36 = 0.389 | `decoded, not read` |
 | No 270 | Berlin, 14 Jul 1792 | 560 | 479/525=91.2% | 441 | 73 | 0.834 | 18/45 = 0.400 | `decoded, not read` |
@@ -174,7 +176,7 @@ over cipher words only. Opening and closing groups are counted as holes. Clean s
 | No 275 | Berlin, 31 Jul 1792 | 575 | 473/529=89.4% | 438 | 84 | 0.808 | 19/49 = 0.388 | `decoded, not read` |
 | No 279 | Berlin, 14 Aug 1792 | 814 | 671/755=88.9% | 633 | 119 | 0.812 | 22/62 = 0.355 | `decoded, not read` |
 | No 280 | Berlin, 18 Aug 1792 | 797 | 681/738=92.3% | 604 | 101 | 0.833 | 29/64 = 0.453 | `decoded, not read` |
-| No 282 | Berlin, 25 Aug 1792 | 68 | 61/65=93.8% | 52 | 8 | 0.846 | 11/16 = 0.688 | `read in part` |
+| No 282 | Berlin, 25 Aug 1792 | 68 | 61/65=93.8% | 52 | 8 | 0.846 | 11/16 = 0.688 | `decoded, not read` |
 | No 284 | Berlin, 4 Sep 1792 | 307 | 256/285=89.8% | 238 | 50 | 0.790 | 15/32 = 0.469 | `decoded, not read` |
 | No 285 | Berlin, 8 Sep 1792 | 377 | 303/353=85.8% | 309 | 75 | 0.757 | 13/34 = 0.382 | `decoded, not read` |
 | No 286 | Berlin, 11 Sep 1792 | 608 | 500/573=87.3% | 450 | 132 | 0.707 | 14/51 = 0.275 | `decoded, not read` |
@@ -189,7 +191,7 @@ over cipher words only. Opening and closing groups are counted as holes. Clean s
 | No 297 | Berlin, 4 Dec 1792 | 375 | 324/351=92.3% | 283 | 59 | 0.792 | 14/35 = 0.400 | `decoded, not read` |
 | 8 Dec 1792 (file 298a) | Berlin, 8 Dec 1792 | 1007 | 864/941=91.8% | 781 | 148 | 0.810 | 33/79 = 0.418 | `decoded, not read` |
 | No 298 (file 298b) | Berlin, 11 Dec 1792 | 508 | 436/475=91.8% | 383 | 80 | 0.791 | 20/47 = 0.426 | `decoded, not read` |
-| slip of 8 Dec (file 298slip) | no place, 8 Dec 1792 | 54 | 43/49=87.8% | 40 | 7 | 0.825 | 9/15 = 0.600 | `read in part` |
+| slip of 8 Dec (file 298slip) | no place, 8 Dec 1792 | 54 | 43/49=87.8% | 40 | 7 | 0.825 | 9/15 = 0.600 | `decoded, not read` |
 | No 300 | Berlin, 18 Dec 1792 | 307 | 242/282=85.8% | 241 | 65 | 0.730 | 19/37 = 0.514 | `decoded, not read` |
 
 37 despatches (the annex and the slip left out): words 734 + 399 + 659 + 952 + 330 + 528 + 785 + 716 + 334 + 482 + 234 +
@@ -225,7 +227,7 @@ Open doubts:
 Every gap below is open; most have no outside blocker yet, which is why the target is in progress.
 
 - Holes in the 37 readings: 3,111 of 17,516 cipher words (per despatch in the table) - blocker: open-codes; T 929 and N 100 codes at v6.4, the 140 guess-based values, and readers' guesses still to settle.
-- Sentence quality: 34 of the 37 build fewer than 0.60 clean sentences - blocker: open-codes; the holes above.
+- Sentence quality and review: 34 of the 37 build fewer than 0.60 clean sentences, and no independent reader has reviewed any of them (`reading_review`), so all 37 are filed as `decoded, not read` - blocker: open-codes; the holes above, then a review by a reader who is not the author.
 - 390 doubtful digits in the 1792 transcriptions, and 90 blind-reading differences - blocker: not-attempted; not yet checked on the image. The scans of the training pairs were deleted after their freezes (hashes and URLs in `IMAGES.md`), so they must be fetched again for any check.
 - Second transcriptions for 34 of the 37 despatches - blocker: not-attempted; not made.
 - The 140 guess-based values in key v6.4 - blocker: open-codes; untested outside six groups of No 301 (all six hit).
