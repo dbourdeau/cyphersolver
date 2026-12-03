@@ -1047,6 +1047,33 @@
    ],
    "what": "Batch L re-decoded with key_v3.1 (no rule fires on L after the image check: same letters as key_v2) and read on the first-pass word breaks: 919 of 955 cipher words read as sense = 96.23% (need ceil(907.25) = 908), against 887 of 955 = 92.88% on the first-pass reading's own marks. Per page 93.4% (p.118, 99/106) to 99.1% (p.112); pp.117 (94/99) and 118 (99/106) under 95%. Strict alternative counting 7 words with a letter left out by the hand as holes: 912/955 = 95.50%. 36 holes listed in L/reading_L_pass2.md; English with holes marked in L/translation_L_pass2.md. Second pass, not the figure of record; no person has checked it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Batch O (pp.171-178) second pass: all 47 doubt-marked signs checked on the full-size Wellcome images (scans 0174-0183) by one AI reader (Claude), labels known: 33 confirmed, 7 changed, 7 undecided; 1 slip sign changed. Re-decoded with key_v3.1 (no rule fires). 750 of 832 cipher words = 90.14% (need 791), against 742/832 = 89.18% on the first-pass marks; judged slips not marked doubtful were not checked on the images. Second pass, not the figure of record.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Batch O slip check (second pass v1.1): every sign inside a judged slip still open after the doubt check was viewed at native resolution on the Wellcome images by one AI reader (Claude), labels known (not blind): 82 rows, 52 changed, 3 changed with a moderate call, 14 confirmed as written, 13 undecided; 55 tokens edited (SLIPCHECK_O.tsv, crops in O/zoom/). Shape calls: closed printed 4 = u, open 4 = l; o with a rising pointed hook = k (OAR), against o + flat 7 = g, both in the same words; circle with a free dot = DOT, with a bar across = THE.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch O re-decoded with key_v3.1 (no rule fires) and read on the first-pass word breaks: 800 of 832 cipher words = 96.15% (need ceil(790.4) = 791); 7 of 10 pages pass (175b, 176, 177 do not). Without the 17 words resting on the o-with-hook = k call: 783/832 = 94.11%. English with 32 holes marked. Second pass, not the figure of record; no person has checked it.",
+   "result": "partial"
   }
  ],
  "outcome": {
