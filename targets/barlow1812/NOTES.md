@@ -410,6 +410,12 @@ Rerun from the repository root: `python tools/holdout/check.py barlow1812`, and
 (prints `detail_v1.txt`). The files under `verification/` are frozen and are not edited; `PROTOCOL_v1.md` names the
 working folders of the day it was written.
 
+Follow-up after the merge of PR #1201 (3 Dec 2026, an AI agent for Daniel Bourdeau; decision by Daniel Bourdeau,
+3 Dec 2026): catalogue 770 (this letter) has left `catalogue.json` as resolved, found deciphered at the time, and is
+listed in CATALOGUE.md under "Read or resolved here, and removed"; archive request ar-354 (its scan) is closed as
+fulfilled by the scans above; the page was re-read against this section and updated (659 numbers, 638 valued, the
+held-out test stated as not validated, the letter seen).
+
 ## Transcription doubts
 
 Every code number that is blotted, or on which one of the AI readings differed. "transcription" below means the
