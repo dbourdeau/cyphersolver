@@ -1,5 +1,5 @@
 #!/bin/sh
-# Regenerate decryption/*.txt: key v2 (key.tsv) applied unchanged to the blind transcriptions of the bare letters.
+# Regenerate decryption/*.txt: key v3 (key.tsv; key v2 until 3 Dec 2026) applied unchanged to the blind transcriptions of the bare letters.
 # Run from the target folder: sh scripts/decode_all.sh   (first reader first; one-reader letters have one file)
 R=transcription/raw
 d() { python3 -I scripts/decode.py key.tsv decryption/$1.txt $2 $3; }

@@ -1,4 +1,4 @@
-"""Decode a bare letter with key v2 from two blind readings (or one). Output per run the decoded string with
+"""Decode a bare letter with a key (key.tsv = key v3 since 3 Dec 2026; key v2 before) from two blind readings (or one). Output per run the decoded string with
 markers: '·' between groups; [code?] code not in key; {A|B} readers disagree (both decoded); nulls dropped but counted.
 Usage (from the target folder): python3 -I scripts/decode.py KEY OUT READING_A.tsv [READING_B.tsv]"""
 import sys, os, re, difflib, collections
