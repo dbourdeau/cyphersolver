@@ -56,21 +56,19 @@ def fmt_day(iso):
 
 
 # ---------- what has left the catalogue ----------
-# The README result tables are the ledger of finished targets; a row that cites "catalogue N" says that catalogue
+# results.json is the ledger of finished targets (docs/_results.py); a row that cites "catalogue N" says that catalogue
 # number (or part of it) has an outcome. Read them so a reader holding an old catalogue number can see where it went.
 CAT_RE = re.compile(r'catalogue(?: items?| nos?\.)? (\d+(?:\s*(?:\+|,|and|&)\s*\d+)*)')
 OPEN_SECTIONS = {'Not solved', 'Not applicable', 'In progress', 'Surveys'}
 
 
 def solved_map():
-    """{catalogue id: [(target, method, landed, slug or None, part)]} from README.md's Results tables."""
-    out, sec = {}, None
-    for line in (ROOT / 'README.md').read_text(encoding='utf-8').splitlines():
-        if line.startswith('## '): sec = None
-        if line.startswith('### '): sec = line[4:].strip()
-        if not sec or sec in OPEN_SECTIONS or not line.startswith('| ') or line.startswith('| Target') or line.startswith('|---'): continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 5: continue
+    """{catalogue id: [(target, method, landed, slug or None, part)]} from the results ledger (results.json)."""
+    import _results as R
+    out = {}
+    for r in R.rows():
+        sec, cells, line = r['section'], r['cells'], r['line']
+        if sec in OPEN_SECTIONS or len(cells) < 5: continue
         ms = list(CAT_RE.finditer(cells[0]))      # every "catalogue N" of the row: a folded row names two (159 and 160)
         if not ms: continue
         ids = list(dict.fromkeys(int(x) for m in ms for x in re.findall(r'\d+', m.group(1))))

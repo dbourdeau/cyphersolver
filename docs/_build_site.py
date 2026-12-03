@@ -811,7 +811,7 @@ def build_library():
 
 # ---------------------------------------------------------------------------
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.
-# The second list is read from ../README.md, whose Results tables are the ledger every session keeps: a row whose
+# The second list is read from ../results.json (through _results.py), the ledger every session keeps: a row whose
 # "Where" column links to a site page is a write-up (checked against PAGES), any other row is notes only.
 # century keys are the ones the catalogue.html Century facet uses, so a #century=1600s link works on both pages
 CENTURIES = [('early', 'before 1400')] + [(f'{c}00s', f'{c}00s') for c in range(14, 20)] + [('undated', 'undated')]
@@ -868,25 +868,20 @@ def year_of(date):
     return int(m.group(1)) * 100 - 50 if m else 0
 
 def readme_notes():
-    """Rows of the README results tables that have no site page: target, date, result, link, status."""
-    try: text = (HERE.parent / 'README.md').read_text(encoding='utf-8')
-    except FileNotFoundError: return []
+    """Records of the results ledger (results.json) that have no site page: target, date, result, link, status."""
+    import _results as R
     slugs = {p['slug'] for p in PAGES}
     PATHS = M.profile_paths()
-    notes, seen_pages, st = [], set(), None
-    for line in text.splitlines():
-        if line.startswith('## '): st = None
-        if line.startswith('### '):
-            st = next(((k, t) for h, k, t in README_SECTIONS if line.startswith(h)), None); continue
-        if not st or not line.startswith('| ') or line.startswith('| Target') or line.startswith('|---'): continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 4: continue
+    notes, seen_pages = [], set()
+    status = {h[4:]: (k, t) for h, k, t in README_SECTIONS}
+    for r in R.rows():
+        st, cells = status[r['section']], r['cells']
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
         pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
-                else: print(f'  note: README links {slug}.html, which is not in the manifest')
+                else: print(f'  note: results.json links {slug}.html, which is not in the manifest')
             continue
         links = re.findall(r'\]\(([^)\s]+)\)', where)
         if not links: continue
@@ -903,7 +898,7 @@ def readme_notes():
             notes[-1].update(kind=M.KEY[out['method']], extent=ext, st=M.status_class(out['method'], ext),
                              stt=M.badge(out['method'], ext, out.get('class')))
     for slug in sorted(slugs - seen_pages - set(SURVEYS)):
-        print(f'  note: {slug}.html has no README row')
+        print(f'  note: {slug}.html has no results.json record')
     return notes
 
 def iceberg_counts(s):
@@ -915,22 +910,15 @@ def iceberg_counts(s):
     return re.sub(r'<span data-ib="(\w+)">[\d,]+</span>', lambda m: f'<span data-ib="{m.group(1)}">{n[m.group(1)]:,}</span>' if m.group(1) in n else m.group(0), s)
 
 def readme_glance():
-    """Rewrite the "At a glance" counts in ../README.md from its own Results tables and ../catalogue.json."""
+    """Write the README's Results tables and its "At a glance" counts from ../results.json and ../catalogue.json."""
+    import _results as R
+    data = R.load()
+    R.sync_readme(data)
     p = HERE.parent / 'README.md'
     text = p.read_text(encoding='utf-8')
     if '<!-- glance:start -->' not in text: return None
-    counts, sec, in_results = [], None, False
-    for line in text.splitlines():
-        if line.startswith('## '): in_results = line.strip() == '## Results'; sec = None; continue
-        if in_results and line.startswith('### '):
-            sec = line[4:].strip()
-            if sec == 'Surveys': sec = None
-            else: counts.append([sec, 0, 0])
-            continue
-        if sec and line.startswith('| ') and not line.startswith('| Target') and not line.startswith('|---'):
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            counts[-1][1] += 1
-            counts[-1][2] += len(cells) > 3 and cells[3].startswith('complete')
+    counts = [[s['heading'], len(s['rows']), sum(r.get('extent', '').startswith('complete') for r in s['rows'])]
+              for s in data['sections']]
     import _catalogue_page as C
     open_n = sum(1 for e in C.DATA['entries'] if C.is_open(e))
     pages = sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS)
@@ -1011,7 +999,7 @@ def writeups_html():
         '<ul class="list wl wi">\n' + '\n'.join(rows) + '\n</ul>\n</section>\n\n'
         '<section class="wsec" id="notes">\n<h2 id="only-in-the-notes"><span class="num">02</span> Only in the notes</h2>\n'
         f'<p>Results recorded in the repository <a href="{REPO}#results" rel="noopener">README</a> that have no page here yet. '
-        'Each row links to the folder with the notes, transcriptions and code. The rows are read from the README at build time, '
+        'Each row links to the folder with the notes, transcriptions and code. The rows are read from the repository&rsquo;s <code>results.json</code> at build time, '
         'so a result lands here as soon as it is logged there.</p>\n'
         '<ul class="list wl wi">\n' + '\n'.join(nrows) + '\n</ul>\n</section>\n\n</main>\n<!-- site:footer -->\n</body>\n</html>\n')
 
@@ -1854,7 +1842,7 @@ if __name__ == '__main__':
     if shared_checkout_note(): print(shared_checkout_note())
     print('findings moved from index.html to findings.html:', absorb_findings())
     print('solution replays:', write_steps())
-    import _catalogue_page as C                 # catalogue.html reads README results and open PRs too: rebuilt every time
+    import _catalogue_page as C                 # catalogue.html reads results.json and open PRs too: rebuilt every time
     C.build_html()
     import _further_page as F                   # further.html: the readings left partial, from each NOTES.md Remaining gaps
     print('further: %d partial readings' % F.build_html(PAGES))
