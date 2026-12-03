@@ -120,6 +120,12 @@ used for every decode below; `key_file` in the profile).
   "Tests on 401 cc. 177-178 and 427 c. 38", part 2). `MANIFEST_round4.txt` hashes them and three earlier files by
   `../` paths; `freeze_round4.tsq` and `.tsr` are the stamp; the folder's `README.md` says who did what, what the
   order of work rests on, and how to check and rerun it.
+  Checked at integration (PR #1194, 3 Dec 2026, an AI agent working for Daniel Bourdeau, with its own commands; the
+  contributor's scripts were not run): all 22 manifest entries match their files by sha256 (the three earlier-round
+  files included); the manifest hashes to `85ba043a...88a7a717`; `openssl ts -reply -text` on `freeze_round4.tsr`
+  gives status Granted, that imprint and the time 29 Nov 2026 16:22:04 GMT (the signature chain against FreeTSA's
+  certificates was not verified). The run was not repeated; the figures in `RESULT_round4_run1.txt` are the ones in
+  the section below. Integrated by decision of Daniel Bourdeau, 3 Dec 2026.
 - The manifest headers give paths relative to the original work folder (`output/florence_ciphers_2026-11-28/...`,
   on Andrew Beling's machine); the entries themselves are relative and check from the two folders here. The briefs
   quote local image paths on that machine. Neither was edited, because the manifests hash them.
