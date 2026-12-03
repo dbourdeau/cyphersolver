@@ -18,7 +18,7 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 | Malta | The Order's archive, National Library | One passing mention in sweep notes, no entries |
 | Balkans | Dubrovnik/Ragusa, Croatia, Slovenia, Serbia, Bulgaria, Greece | No entries |
 | Russia | RGADA, AVPRI | No sweep notes or shelfmarks match |
-| Ottoman | Istanbul state archives (BOA) | No sweep notes or shelfmarks match |
+| Ottoman | Istanbul state archives (BOA) | Catalogue itself still unswept (login with an arithmetic CAPTCHA; the user could not sign in 2 Dec 2026). Open routes swept 2 Dec 2026 (`sweep_2026-12-02_boa`): Open Jerusalem DH.ŞFR copy (420 items, read), the literature (1 lead: Örs 1964 Persian scroll). Needs a signed-in session |
 | Rome | Jesuit archive (ARSI), Propaganda Fide | No sweep notes or shelfmarks match |
 | Northern and eastern Europe | Finland, Norway, Iceland, the Baltics, Ukraine, Belarus | Almost nothing |
 | Romania | Cluj, Sibiu | Only the DECODE-sourced shelfmarks |
