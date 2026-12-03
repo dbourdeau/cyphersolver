@@ -132,6 +132,12 @@
    ],
    "what": "Recount after the maintainer's review of PR #1027: sixteen words holding a place the AI arbiter settled between look-alike shapes moved from sure to probable; compositionis (L09-L10) and capellarum (L10-L11) counted as one word each; viginti (L19, followed by an illegible sign) probable. Sure words before 125 of 171 (0.731), after 106 of 169 (0.627).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Maintainer review, round 5 (PR #1027): reading.tsv recounted (106 S, 38 P, 9 R, 16 U of 169 words, as stated; the sixteen arbiter-settled words named in the 28 Nov review are all P); reading.md read as sentences and given a reading_review (grade B); holes field corrected to 63 (every non-sure word).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -162,7 +168,8 @@
     "who": "dudout",
     "role": "solution",
     "note": "Two blind transcriptions and a blind arbiter; key recovered; held-out test failed; page read in part",
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "source": "PR #1027"
    },
    {
     "who": "butzmann",
@@ -200,7 +207,14 @@
     "state": "read in part",
     "read_share": 0.627,
     "cipher_words": 169,
-    "holes": 46,
+    "holes": 63,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading.md (passages 1-14) as Latin with German words against translation.md: an assay of silver (luna) with lead (saturnus), antimony, copper and iron scale; 'si storias sigillum capellam den treib scherben simul inbiberem in saturno ... quia non ingrediebatur in saturnum', 'lavatura sigillorum et treibscherben ... ingrediebatur libenter; sed lunam non omnem inveni', 'pro centenario viginti octo librae et quatuor lottones', 'solum die treibscherben lavare, eius loturam abicere und den ... schlacken behalten' run as coherent recipe sentences, and the same words recur consistently across the page, the held-out lines included. Holes in most passages: 16 unresolved groups, 38 probable and 9 restored words, and the clear text is outlined, not read. B: coherent but with holes. The key K1 failed its held-out lexicon measure (0.406 against a bar of 0.503); the sense of the post hoc reading is the evidence here, not a validation. Scan 00120 not seen by the reviewer."
+    },
     "summary": "A metallurgical recipe: silver (luna) refined with lead (saturnus), antimony, copper and iron scale, cupels and cupellation shards (Treibscherben), litharge and glass; a yield per hundredweight (twenty-eight pounds and four lot); wash only the shards and keep the slag. 106 of 169 cipher words sure (recounted 3 Dec 2026)."
    }
   ],
