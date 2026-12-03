@@ -491,7 +491,7 @@ EXPLORE_GROUPS = [
                     ('top25', 'Top 25 unsolved ciphers', 'Twenty-five ciphers with no accepted reading, ranked'),
                     ('iceberg', 'The cipher iceberg', 'From Caesar at the tip to the letters no one has read, in 3D')]),
     ('Maps and patterns', [('atlas', 'Atlas', 'Every letter drawn on the map, five centuries of it'),
-                           ('key-evolution', 'How keys changed', 'Kinds of key, their signs and their size, 1400 to 1950'),
+                           ('key-evolution', 'How keys changed', 'Six centuries of keys in charts, from an Arabic casebook to code books'),
                            ('coverage', 'Sweep coverage', 'Which archive volumes hold cipher, and which nobody has searched'),
                            ('keys', 'Key web', 'Which key opened which letter')]),
     ('Try and take part', [('secret', 'Write a secret letter', 'Seal a message in a real historical cipher'),
