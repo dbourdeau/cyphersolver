@@ -5831,6 +5831,14 @@
    "note": "Key source only: no message in either code is known. 字驗: character n of a poem shared by general and officer stands for message n (request bows, arrows, grain, reinforcements; enemy numerous, besieged, great victory ...); the treatise fixes the list, not the poem. 陰符: eight messages carried by the length of a tally, 1 chi (great victory) down to 3 cun (men lost). Transcribed with variants from the Siku quanshu and punctuated Wikisource texts (1 Dec 2026), not collated with a Ming edition. research/wujing1044/ (PR #1147); a target is opened if a message turns up."
   },
   {
+   "id": "k-ostermann1737",
+   "label": "Ostermann's rescript alphabet, 1737: 31 signs for Russian letters (rebuilt here)",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney with Claude",
+   "year": 1737,
+   "note": "One-to-one substitution of Cyrillic look-alike letters, digits and marks for Russian letters (one ligature, S28 = от), in GAAO f. 394 op. 1 dop. d. 11 l. 21; annealed on cipher lines 1-16 with a Russian 5-gram model built from 1700-1749 decrees, frozen, then used for one decode of all 20 lines; S28 set by hand from two training contexts. No surviving key sheet."
+  },
+  {
    "id": "k-dorffler-c06",
    "label": "Dörffler's numeric nomenclator (TABLE-C06), the Swedish residency in Poland, 1686-1700",
    "kind": "rebuilt here",
@@ -9521,6 +9529,12 @@
    "note": "applied unchanged to every cipher passage of Landsberg's letters of 5 Jan - 5 Mar 1677: 79 of 85 cipher words read"
   },
   {
+   "key": "k-ostermann1737",
+   "target": "ostermann1737",
+   "how": "rebuilt from",
+   "note": "recovered from cipher lines 1-16 of the leaf alone, frozen, and decoded held-out lines 17-20 on the first pass (147 of 148 letters); one hand edit (S28)"
+  },
+  {
    "key": "k-dorffler-c06",
    "target": "wachschlager1699",
    "how": "read unchanged",
@@ -11143,6 +11157,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-salvius1633"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ostermann1737"
   },
   {
    "source": "s-cyphersolver",
