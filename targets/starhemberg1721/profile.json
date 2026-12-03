@@ -255,6 +255,26 @@
       "kind": "verification",
       "what": "Limits found at integration: the glossed groups of 31 May are the key's own source; the 14 Jun and 21 Dec transcriptions were not compared with any image (only short record ids known); the value of 20 and the group 23 in 'acquistati' are unsettled.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "access",
+      "technique": [
+        "other"
+      ],
+      "what": "Full Estense record ids of the 14 Jun 1721 and 21 Dec 1720 letters found in our catalogue enumeration of 15 Nov 2026 (4f2940f8-efe8-423f-add5-bdb1bc9ae895, 7667c7b4-5601-4fdd-accd-b7eb68426022); manifests and full-resolution regions fetched by plain GET. The glosses of all three letters transcribed diplomatically (one reader, not blind); code values recorded with their evidence (second_pass/). The 15 Jan 1721 letter of the same file has no cipher.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "reading",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Declared second pass, counted in cipher words (second_pass/count_words.py): rules R1 doubling mark, R2 20 = q (gloss 'qui' over 20 5 3), R3 glossed code values applied where unglossed (89, 80, 108, 11), R4 24 = z (gloss 'nazione'), R5 + = h (parecchio, by sense). Words read W0 (record) to W1: 21 Dec 4/6 to 6/6; 31 May 16/21 to 20/21; 14 Jun 66/80 to 71/80 (need 76). Rules await the maintainer; the record figures are unchanged.",
+      "result": "partial"
     }
   ],
   "outcome": {
