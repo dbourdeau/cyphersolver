@@ -1,0 +1,29 @@
+## Z3-48
+v1 (clé figée, reproduit) : mots 618 ; sûrs 448 ; probables 74 ; restitués 78 ; irrésolus 18 ; S+P 0.8447
+clé v2 : 1760 valeurs (base 1513, -large 247, K3 0) ; couverture 0.914 (v1 0.888)
+occurrences des nouvelles valeurs : lues (statuts 2-4) {'large': 9} ; fausses (statut 1) {'large': 4}
+v2 : sûrs 448 ; probables 87 ; restitués 66 ; irrésolus 17 ; S+P 0.8657 ; + restitués 0.9725
+passages : {'ecart base': 1, 'ecart large': 3, 'restitue->{probable}': 12, 'irresolu->{probable}': 1, 'ecart base+large': 1}
+mots restitués v1 où une nouvelle valeur contredit le clair d'époque (écartée, reste [restitué]) : 5
+ex. nouveaux {probable} : requisition ignore poursuiuitil executer interet resultat heure qu il est teres sens poursuiuit
+ex. écartés : requis deferer eux amene amener
+groupes nouveaux sous les mots gagnés (par origine) : {'large': 12}
+### détail des mots passés à {probable} (mot du clair : groupe=valeur[origine,statut])
+  x deferer : 1241=cather[large,1]
+  + requisition (restitue) : 3372=requisitionmi[large,4]
+  + ignore (restitue) : 2061=igno[large,4]
+  + poursuiuitil (restitue) : 3127=poursuiuit[large,3] 2062=il[base,3]
+  + executer (restitue) : 1678=execut[large,4]
+  + interet (restitue) : 2310=inte[base,4]
+  + resultat (irresolu) : 3388=resultat[large,3]
+  x eux : 1671=ej[large,1]
+  + heure (restitue) : 777=alheurequilest[large,3]
+  + qu (restitue) : 777=alheurequilest[large,3]
+  + il (restitue) : 777=alheurequilest[large,3]
+  + est (restitue) : 777=alheurequilest[large,3]
+  + teres (restitue) : 343=tere[large,2]
+  + sens (restitue) : 167=sensqu[large,4]
+  + poursuiuit (restitue) : 3127=poursuiuit[large,3]
+  x amene : 828=ans[large,1] 2711=ne[base,3]
+  x amener : 1924=gne[base,1] 828=ans[large,1] 2732=er[base,3]
+mots sûrs/probables v1 que l'alignement v2 ne lirait plus : 2 (classe v1 gardée : alignement mesuré)
