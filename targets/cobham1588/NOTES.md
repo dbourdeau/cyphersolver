@@ -212,7 +212,7 @@ CSP Foreign vol. 21 pt 4 calendars Cobham letters of 1, 4, 9, 13, 24, 29 May and
 - R8490 (ff. 80r-80v), decoded, not read: runs c∪ǂǂ8ϕ, WLϕΛ, Xd+c:·87, ∞7γǂǂcL and the 22/27 passage of ll. 31-34; codes 22, 27 and the square - blocker: no-key-material; W, the square, 22 and 27 are glossed in no sibling (R8481, R8488, R8489, R8493); the hostages passage and the f. 80v run now read (b13)
 - R8492 (f. 88r), decoded, not read: 48 of 55 cipher words not sure after the 13 Nov 2026 pass (13 probable, 3 restored, 32 unresolved), among them the name after 'captain' and the words after 'haven of' - blocker: no-key-material; signs K, ɔ/Q, upsilon, rho glossed nowhere; polyphonic signs leave several readings with nothing to choose between them
 - R8495 (f. 92r), decoded, not read: 31 of 38 cipher words not sure after the 13 Nov 2026 pass (5 probable, 5 restored, 21 unresolved) - blocker: no-key-material; same signs; solver finds no word with two edits
-- R8496 (f. 96v), decoded, not read: 23 of 30 cipher words not sure after the 13 Nov 2026 pass (11 probable, 1 restored, 11 unresolved; "Earle of [Westmorland]" restored with three signs changed) - blocker: no-key-material; same signs; f. 97r is blank
+- R8496 (f. 96v), decoded, not read: 22 of 32 cipher words not sure after the 3 Dec 2026 recount (16 probable, 1 restored, 5 unresolved; 23 of 30 after the 13 Nov pass) - blocker: no-key-material; same signs; f. 97r is blank
 - R8492 clear text at ll. 3, 7, 8, 21: the 22 Oct and 13 Nov passes differ (texts/R8492_reading.md, last section) - blocker: needs-physical-access (DECODE full images need a login, refused on 14 Nov 2026)
 - Clear text of f. 96r (R8496) and the bracketed secretary-hand words of ff. 80, 88, 92, 96v - blocker: not-attempted; outside the cipher, not transcribed on 22 Oct 2026
 
@@ -254,3 +254,19 @@ four clear-text differences of R8492 (ll. 3, 7, 8, 21) were not checked on the i
 each in `texts/R8492_reading.md` (l. 3 no change; ll. 7, 8, 21 open). The new readings that agree with ours (the
 haven, Italians, Antonio, divers, number of; R8495 Bruges, ancient of Newport; R8496 France, servant, priest) are not
 fully independent: the PREREG declares that NOTES.md and runs.txt were seen before transcription.
+
+## 3 Dec 2026: Brice Dudout's follow-up to PR #1140 (PR #1210)
+
+Prabal Gupta's PR #1140 (an addendum beside `dudout/frozen/`, not merged) lists 36 places where his scan-checked rows
+differ from Brice Dudout's frozen transcriptions. Brice checked each on the images (`dudout/adjudication_PR1140_en.md`;
+French reference hashed, `dudout/frozen/ADDENDUM-ARBITRAGE-PR1140.md`): 6 for his rows, 12 for Prabal's, 18 undecided.
+A blind shape plate he answered on 2 Dec (3/3 controls; `dudout/plate_0212_en.md`) keeps his `{7|I}` at R8492 E18a pos. 2,
+leaves E14, E24b, R07 and R14 undecidable by shape, and makes *Ihon* and *Ladi* in R8496 sure. A second plate passed 1 of
+2 controls and was not applied. The frozen files of 9 and 13 Nov are unchanged.
+
+R8496 recount (`dudout/reading_R8496.md`): with Γ = e the run C06 divides as *for / the / Ladi / ‹…›* (30 to 32 words, no
+sign changed); the clear postscript "w^t hym comyth one roper" makes *Roper* sure. Sure words: **10 of 32 = 31%** (before:
+7 of 30 = 23% on 13 Nov; 8 of 32 before the plate); 26 of 32 = 81% by sense (10 sure, 16 probable, 1 restored, 5
+unresolved). The document stays decoded, not read. An independent reading by Fable (Anthropic API) gives R8495 R07 as
+{letters} (probable; R8495 13/38 by sense, sure unchanged at 7/38). The unedited decode of R8496 was re-made in maintainer
+review (`dudout/R8496_decodage_cle_gelee.txt`).

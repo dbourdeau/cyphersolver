@@ -1,4 +1,4 @@
-Status: in progress (Brice Dudout, 3 Dec 2026). All four letters are read in part, below the 95% bar: R8490 35/43 = 81%; R8492 20/55 = 36%; R8495 12/38 = 32% (13/38 = 34% counting the independent Fable reading of R07, probable); R8496 26/32 = 81% (revised from 18/30, see `reading_R8496.md`). The documents stay "decoded, not read". Follow-up to PR #1140: `adjudication_PR1140_en.md`, `plate_0212_en.md`, `fable_0212_en.md`.
+Status: in progress (Brice Dudout, 3 Dec 2026). All four letters are read in part, below the 95% bar: R8490 35/43 = 81%; R8492 20/55 = 36%; R8495 12/38 = 32% (13/38 = 34% counting the independent Fable reading of R07, probable); R8496 26/32 = 81% (revised from 18/30, see `reading_R8496.md`). These shares count sure and probable words; by the README rule of 19 Nov 2026 (sure words only) R8496 is 10/32 = 31%. The documents stay "decoded, not read". Follow-up to PR #1140: `adjudication_PR1140_en.md`, `plate_0212_en.md`, `fable_0212_en.md`.
 
 # Cobham 1588: an independent check of the key, and four codes (Brice Dudout, with Claude)
 

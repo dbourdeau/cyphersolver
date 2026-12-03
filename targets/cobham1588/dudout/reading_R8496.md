@@ -1,8 +1,10 @@
 # R8496: f. 96v, Lord Cobham to Walsingham, Bourbourg, 9 June 1588 — cipher words re-read (Brice Dudout, with Claude; revised 3 Dec 2026)
 
 **Status: read in part. 26 of 32 cipher words read by sense = 81% (10 sure, 16 probable, 1 restored, 5 unresolved).**
-This is below the 95% bar, and all the cipher of R8496 is only 159 signs (under 300 characters). The document stays
-"decoded, not read"; 81% is the share of cipher words read by sense. Text only: no DECODE image or crop is published here
+This is below the 95% bar (the cipher of R8496 is 159 signs in all). The document stays "decoded, not read"; 81% is the
+share of cipher words read by sense. Counted by the README rule of 19 Nov 2026 (only sure words are read): **10 of 32 =
+31%** (7 of 30 = 23% before 3 Dec 2026). Maintainer review, 3 Dec 2026: the "300 characters" floor cited here earlier is not
+a rule of the repository; the short-text floor (under 40 cipher words, at most 2 holes) does not apply with 22 holes. Text only: no DECODE image or crop is published here
 (cite "DECODE R8496").
 
 The first version (13 Nov 2026) gave 18 of 30 = 60% (7 sure, 11 probable, 1 restored, 11 unresolved). It is kept in git history
