@@ -2,6 +2,8 @@
 
 Reader: W2 (AI agent, Claude), 2 Dec 2026. Input: `reading/0923_copy1.txt` (machine decode with key v2 of one blind transcription, R3, `bare_R3/0923_264R.tsv`). Read after copy 2 and used as a second witness to it; the comparison is at the end. No images opened. One reader, so there are no reader disputes in this decode.
 
+**Note, 3 Dec 2026 (follow-up):** this reading was made with key v2 and was not redone with key v3 (copy 2, `0923_copy2_reading.md`, carries the text). `decryption/0923_copy1.txt` now holds the key v3 decode; the key v2 decode is in the git history.
+
 | item | count |
 |---|---|
 | decode header (copied) | `{'groups': 722, 'null': 39, 'decoded': 627, 'not_in_key': 48, 'illegible': 8, 'clear': 3}` |
