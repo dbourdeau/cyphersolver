@@ -116,6 +116,19 @@ Open: P1 l1-8 (the opening: Imperialists, separation of England from France, con
 - Prior solution: none for R8613 (L&P: "undeciphered"); the summary of the original (L&P 3291) was known before
   the attempt and was used as a context check; the Latin plaintext of the cipher passages is new.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py ghinucci1527` apply key.tsv to `r8613_tokens.txt` line by line (decode.py's
+rule; '-' is a null) and compare it with `r8613_reading.txt`. The clear text serves only as an anchor. A reading line
+with no transcription line (P2 l. 14, all clear) joins the line before it. key.tsv's own note on p+ ("also 'a' in
+aut/amicitiam?") is declared as polyphony. 161 of 204 words of the reading are the key's output (78.9%). The other 43
+differed with no mark. They are emendations the header announces ("the cipher often drops a doubled consonant") but did
+not bracket: *mi[l]liones*, *co[m]mi[s]sionis*, *mi[t]titu(r)*; case endings of the code words (*Caesar[is]*,
+*Pontific[is]*, *Majestate[m]*, *Galli[cana]*); final letters the cipher drops (*spe[s]*, *fratri[s]*); and a few
+corrections (*al[iu]d* for the key's *aliquid*). 51 brackets were added to `r8613_reading.txt` and carried into
+`R8613_reading.md`. No word changed, and the replay now finds every difference marked. The read count (797 of 814 tokens) is
+unchanged.
+
 ## Remaining gaps
 
 - R8613 P1 l1 "[..1] habere cupere, ho[..2]" (c; b t7) - blocker: no-key-material; single occurrences, no sibling letter has these tokens and the original (Vit. B IX f.127) is mutilated and not imaged.
@@ -156,3 +169,15 @@ out that the two have nothing in common but superscript numbers: different write
 George Lasry's contributed edition moved to `targets/gilino1527/` with their own page (`docs/gilino1527.html`); this
 folder became `targets/ghinucci1527/` (`docs/ghinucci1527.html`). `docs/superscript.html` now only points to both.
 `mk_validation.py` and `validation.tsv` were rebuilt for R8613 alone, scored with the Latin model `la`.
+
+## 14 Nov 2026: full-texts pass, R8590 listed
+
+`outcome.texts` had no entry for R8590 (key source, Vesp. C IV f.315). The folder holds no file of its cipher: on
+9 Oct the first cipher line was read against the interlinear decipherment and only the values were kept (ten
+`key.tsv` rows cite R8590). The DECODE full image could not be fetched in this session: without the login the file
+server returns a placeholder ("Insufficient permissions to see the full image"); `img/` is git-ignored and absent.
+
+Done: L&P iv 5300 opened on British History Online (vol4/pp2313-2332) and its entry saved as `r8590_lp5300.md`
+(the calendar quotes the deciphered Latin, ciphered words in italics), with the `key.tsv` rows that cite the letter.
+R8590 is listed in `outcome.texts` as `not prose` (key source) with `transcription_missing`. Open: a token
+transcription of R8590 (blocker: image behind the DECODE login). Nothing in the R8613 reading changes.

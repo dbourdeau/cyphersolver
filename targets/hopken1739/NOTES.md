@@ -6,6 +6,11 @@ Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582, 568 images
 WAINUT. Scope was deliberately narrow: four images with interlinear French (255, 256, 257, 260) and one bare cipher
 postscript (263), out of a volume with well over a hundred pages of numbers.
 
+Two later additions (Prabal Gupta, issue #924 and PR #1142; see the addenda at the end): the 11 unglossed Swedish pages
+114R-120R (Relation No. 5) duplicate the glossed "Douppelt" Relation No. 6 on images 029R-035R of the same volume; and
+six of the values below are corrected from the Swedish glosses, applied to the 255-260 reading as a dated addendum of
+2 Dec 2026 (`addendum_2026-12-02/`), WAINUT's files unchanged.
+
 ## Outcome
 
 | Document | Images | Cipher words | Status |
@@ -185,3 +190,48 @@ moved from 61% to 59% only because the word total is now counted correctly.
 
 Candidate for later: on the 260 right page (not transcribed as runs) "entamé nos" stands over 1652 1115 1415 1121 1089,
 which suggests 1415 = me. Not used.
+
+## Addendum: 11 unglossed pages and Swedish gloss key extension (24 Nov 2026, Prabal Gupta, Issue #924)
+
+All new files live under `prabal_addendum/`; WAINUT's `key.tsv`, transcriptions, readings, scripts, and credits above are unchanged. Full verification details, conflict witnesses, and the archival comparison appear in `prabal_addendum/check.md`.
+
+1. **11 unglossed pages as filed and supralinear diacritics:** `prabal_addendum/transcription.txt` holds the 11 unglossed Swedish pages (`R0003582` images `114R` to `118R` and `120L` to `120R`, **1,610 four-digit groups**, 241 distinct) as filed on Issue #924 (no archive image included). Inspection of all 11 scans shows that the marks written above cipher groups (ring, two strokes, and cursive single stroke) are Swedish vowel diacritics applied directly to `a`- and `o`-bearing groups: a ring (`°`) modifies `a` to `å` (`1740°` = `så`, `1267°` = `lå`, `1363°` = `frå`), and two strokes (`¨`) or a fast cursive single stroke (`´`/`ˇ`) mark umlaut `ä`/`ö` (`1511¨` = `fö`, `1305¨` = `wä`, `1601¨` = `strä`, `1608¨` = `är`). This explains the superscript `o` over `1363` noted by WAINUT in `bare_263.tsv` (`p02`: `1363°` = `frå` in `at förfråga sig`). Marks are stripped from the 4-digit keys in `transcription.txt` and catalogued group-by-group in `prabal_addendum/diacritics.tsv` (**110 marked groups**, verified against `transcription.txt`).
+2. **Swedish gloss rows of images 18, 34, and 50:** `prabal_addendum/gloss_18_34_50.tsv` records all 36 interlinear Swedish gloss runs (725 four-digit groups, 188 distinct) across `R0003582` images `018L`/`018R`, `034L`/`034R`, and `050L` (`050R`, folio 24, is clear Swedish prose with zero cipher runs). All three images belong to one single general relation: **Relation No. 6** (`Douppelt`, received in Stockholm 25 June 1739, `p005R` to `p056R`, dated **Pera i Constantinopel, 1/12 April 1739**, signed C. F. v. Höpken and E. Carlson).
+3. **Separate Swedish key extension and six conflicts with WAINUT:** `prabal_addendum/key_swedish.tsv` sits beside WAINUT's untouched `key.tsv` and holds Prabal's 207 entries (`157` `swedish_gloss` + `50` `bare_inferred`, with source and grade; 4 of the 157 `swedish_gloss` entries (`1530`, `1563`, `1575`, `1616`) have 0 occurrences in `gloss_18_34_50.tsv` and are graded `carried_from_wainut`).
+   - **Corrected Tier-1 count:** strict Tier-1 = **243 groups** (`157` `swedish_gloss` + `86` non-overridden WAINUT groups, strictly excluding `bare_inferred` `1462` and `1601`), decoding **1,509 of 1,610 groups (93.7%)** across the 11 pages (**1,431** from `swedish_gloss` + **78** from WAINUT `key.tsv`; or 1,416 from images 18/34/50 + 93 from WAINUT if the 4 `carried_from_wainut` entries are counted under WAINUT). Tier 1+2 (293 groups) decodes **1,604 of 1,610 groups (99.6%)**, leaving 6 single-occurrence tokens unvalued (`1113`, `1475`, `1195`, `1492`, `1186`, `1726`).
+   - **Six conflicts against WAINUT's `confirmed` values** (full witnesses on both sides in `prabal_addendum/check.md`): WAINUT's values hold on **`1220` (`e`, not `a`)**, **`1352` (`se`, not `s`; `p018R` reads *senare*, not *snara*)**, and **`1742` (`des`, not `de`; `p018R` reads *giordes*)**; the Swedish/re-segmented values hold on **`1624` (`ku` vs WAINUT `ble`, where `1524 = ble` and `5`/`6` confused)**, **`1462` (`nce` with `1143 = pri`, confirmed by `261 r09` *surprise*)**, and **`1601` (`stra` with umlaut `1601¨` in *strängel:* vs `1501 = s`)**. Additionally, `1021` (WAINUT hand-set `fensive`) is `f` (`1020 1021` = `def:`), `1675 1457 1615:` is `Am-ba-ss:` (`1675 = am`, `1457 = ba`), and speaker tag `1529` is `b` (`Am-b:`, `B: Sinclair`).
+4. **Unedited mechanical decodes, full 11-page Swedish reading, and automated word counts:** `prabal_addendum/scripts/decode.py` reproduces both `prabal_addendum/decryption_frozen.txt` (Tier-1 243 groups, 93.7%) and `prabal_addendum/decryption_expanded.txt` (Tier 1+2 293 groups, 99.6%) byte-identically. `prabal_addendum/reading_sv.md` and `prabal_addendum/reading_en.md` give the full Swedish reading and English translation of all 11 pages with every inferred, unvalued, or Tier-1-departing piece marked in `[brackets]`. `prabal_addendum/scripts/verify_reading.py` checks `decode.py --check`, `diacritics.tsv`, and walks all 1,610 groups in `prabal_addendum/reading_aligned.md` letter-by-letter against the strict 243-group Tier-1 key with zero unmarked departures: **478 of 643 cipher words (74.3%)** are sure from Tier-1 glossed groups alone (plus 84 Tier-2 words, 76 Tier-1 departure/normalization words, and 5 words with unvalued groups).
+5. **No pre-bare-page freeze claimed:** In `prabal-rje/branicki-1757`, `hopken-1739/key.tsv` (`SHA-256 0ecff0eef88e9f0cd09dc57a7298f1f4d0a46c1844776434d18e29a8412e0395`) and `transcription.txt` were committed together in commit `b647718bcd3a8b373ccdddecad6a2e6afee02811` (`2026-11-23 22:19:06 -0500` / `2026-11-24 03:19:06 UTC`). No earlier timestamped Tier-1 freeze exists, so zero leakage is not claimed.
+6. **Duplicate-despatch discovery, printed-edition search, and ledger status:** Checking the surrounding openings of `R0003582` established that **all 11 unglossed pages (`p114R` to `p118R`, `p120L` to `p120R`, plus `p119L` to `p119R`) duplicate the interlinearly glossed copy (`Douppelt`, Relation No. 6, received 25 June 1739) bound earlier in the same volume at `p029R` to `p035R`**. The unglossed copy (`p087R` to `p141R`, marked `N:o 5.`, received 28 Sept. 1739, stamped *Från Dublettsamlingen 1907*) is the later-arriving first fair copy (*Första utskriften*) of the same 1/12 April 1739 relation; its November-December dates belong to **1738**, not 1739. Because the 23 Nov decode had not opened `p029` to `p033` or `p035`, the glossed twin provides an independent chancery audit (summarized in `prabal_addendum/check.md`, resolving all 6 open tokens and correcting `1173` from `ra` to `ny` in *nyttan*). Five English and Swedish web searches on 24 Nov 2026 found no printed edition of Relation No. 5/6. The 11 pages are filed in `profile.json` as `decoded, not read` (`documents[].read = "not read"`) pending maintainer review, leaving `outcome.class` (`read in part`) and WAINUT's credits unchanged.
+
+## Addendum: Prabal Gupta's value corrections applied to images 255-260 (2 Dec 2026)
+
+Decision by Daniel Bourdeau, 2 Dec 2026 (review of PR #1142, merged 2 Dec 2026). The six corrections of
+`prabal_addendum/check.md` are applied to WAINUT's reading in `addendum_2026-12-02/`, made by
+`addendum_2026-12-02/rebuild.py`: it writes `key_corrected.tsv` (WAINUT's `key.tsv` with the corrections), then runs
+WAINUT's own `decode.py`, `make_reading.py` and `check_marks.py`, unchanged, on a temporary copy of the inputs with that
+key, and copies back the decryptions, the readings and `counts.txt`. WAINUT's `key.tsv`, decryptions, readings and the
+frozen held-out key (`FROZEN.sha256`) are not changed; the held-out result (111 of 164 groups, frozen key) is unaffected.
+
+| Group | WAINUT (3 Nov) | Corrected | Effect on 255-260 |
+|---|---|---|---|
+| 1462 | rince (confirmed 2/3) | nce, with 1143 = pri (which the 1462 correction implies; WAINUT's own 261 r09 *surprise*) | 256 r29 *Puissances* and 256 r15 *instances* now follow the key; 260 h08/h10 *Prince* unchanged (pri-nce) |
+| 1021 | fensive (hand-set) | f | 260 h04 *def:* now follows the key; 257 r38 *defensive*: the gloss writes out the abbreviation, so "ensive" is now marked as resting on the gloss |
+| 1601 | s (confirmed 2/2) | stra | both French places depart and are marked: 255 r06 *tems*, 260 h11 *pas* (already "1601?"); 256 r16 *Turcs* (X run) too. Prabal Gupta reads them as 1501 misread (5/6); not checked on the images here |
+| 1624 | ble (confirmed 2/2) | ku | both places depart and are marked: 255 r07 *honorable*, 256 r32 *redoutable* ("1624?"). Read by Prabal Gupta as 1524 = ble misread; not checked on the images here |
+| 1529 | [B] (speaker tag) | b | the margin tag "B 1529" is the code for the letter B; not in the runs, no count change |
+| 1173 | (not in the key) | ny | does not occur in 255-260 |
+
+Recount (check_marks.py, "OK: no unmarked departure"), 316 glossed words as before:
+
+| | confirmed key values | single/mixed | gloss alone |
+|---|---|---|---|
+| WAINUT, 3 Nov 2026 | 186 (58.9%) | 49 (15.5%) | 81 (25.6%) |
+| with the corrections, 2 Dec 2026 | 183 (57.9%) | 47 (14.9%) | 86 (27.2%) |
+
+Per document: 255-257 dialogue 140 / 39 / 55 of 234 (was 143 / 41 / 50); 257 "N 2" 5 / 2 / 7 of 14 (unchanged); 260
+38 / 6 / 24 of 68 (unchanged: *def:* gains, *pas* loses). The share from the key falls slightly because 1601 and 1624
+lose their French places; if the four places are 1501 and 1524 misread, as Prabal Gupta proposes, the transcription
+changes there, not the key, and those words return to the key count. That needs a look at the images (255 r06, 255 r07,
+256 r32, 260 h11), not done here. Class unchanged (read in part, through the gloss); the 263 postscript decodes `1021=f`
+in place of `fensive` and stays decoded, not read. Credit: Prabal Gupta, key corrected (issue #924, PR #1142).

@@ -250,6 +250,99 @@
     "notes": "One key-free reader; 17 corrections on enlarged strips, logged. A third hand. Read provisionally: B count 147 of 154, no margin."
    },
    "pages": 3
+  },
+  {
+   "id": "f53",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 53r",
+   "date": "22 July 1634",
+   "year": 1634,
+   "country": "Italy",
+   "route": "Modena -> Paolo Francesco Forni, Florence",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy in the file."
+   },
+   "length": {
+    "tokens": 566,
+    "unit": "symbols",
+    "measured": false,
+    "file": "dudout/forni/transcription_c53r_1634-07-22.txt",
+    "distinct": 29
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Lodovico IIIF images, full resolution",
+    "image_quality": "good",
+    "notes": "Two passes, the second without the first, arbitrated on the image (dudout/forni). Held-out text of the 17 Nov 2026 measure; counted by script, not by _check_profile --measure."
+   },
+   "pages": 1
+  },
+  {
+   "id": "f54",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 54r",
+   "date": "25 July 1634",
+   "year": 1634,
+   "country": "Italy",
+   "route": "Paolo Francesco Forni, Florence -> Modena",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "A period clear rendering in another hand fills the head of c. 54r."
+   },
+   "length": {
+    "tokens": 435,
+    "unit": "symbols",
+    "measured": false,
+    "file": "dudout/forni/transcription_c54r_1634-07-25.txt",
+    "distinct": 44
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Lodovico IIIF images, full resolution",
+    "image_quality": "good",
+    "notes": "Two passes (dudout/forni). Training text of key_forni.tsv."
+   },
+   "pages": 1
+  },
+  {
+   "id": "f72",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 72r",
+   "date": "1 February 1636",
+   "year": 1636,
+   "country": "Italy",
+   "route": "Modena -> Paolo Francesco Forni",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy in the file."
+   },
+   "length": {
+    "tokens": 81,
+    "unit": "symbols",
+    "measured": false,
+    "file": "dudout/forni/transcription_c72r_1636-02-01.txt",
+    "distinct": 20
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Lodovico IIIF images, full resolution",
+    "image_quality": "good",
+    "notes": "Three-line cipher postscript with word gaps; one pass, after the measure."
+   },
+   "pages": 1
   }
  ],
  "system": {
@@ -279,10 +372,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "Later clear copies at c. 15 and c. 22 of Lettera T cover c. 13-14 and c. 23r; the writer could read this cipher. For the other letters nothing is settled: Doglio's edition (1967), the Reggio Emilia inventory, the 1843 Memorie and Raviola (2014) were not opened (3 Nov 2026).",
-   "found": "before attempt",
-   "used": true
+   "exists": "in print",
+   "where": "Later clear copies at c. 15 and c. 22 of Lettera T cover c. 13-14 and c. 23r; the writer could read this cipher. All seven 1630 letters are printed in clear: M. Parenti, Lettere inedite di Fulvio Testi, Memorie di religione, di morale e di letteratura, ser. II, XIII (1842) and XV (1843), and M. L. Doglio, Fulvio Testi, Lettere, vol. 1 (Laterza 1967), nos. 205-207, 210, 211, 213, 216 (found 17 Nov 2026, after the reading; see dudout/README.md). The 1636 letter and the Forni and Ottonelli letters are not in Doglio. Nothing in the readings was taken from the print (integration review of PR #752, 27 Nov 2026).",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images",
@@ -373,12 +466,41 @@
    "kind": "literature search",
    "what": "Doglio, the Reggio inventory, the 1843 Memorie and Raviola 2014 identified but not opened.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "verification",
+   "what": "Decrypt audit (research/decrypt_audit): 116 of 719 words flagged in six texts. Cause found in the audit script, not the records: the key row for p has the sign code '#', which the audit parser skips as a comment line; line labels were tokenised as signs on two texts; clear words inside cipher lines counted as reading-only. Own check: key.tsv with all 20 rows reproduces the eight decryption files letter for letter, and every letter of the eight readings that the signs do not give is inside square brackets (23 places). No file of the key, transcriptions or readings changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "literature search",
+   "what": "Prior-art check by Brice Dudout's side (PR #752): Doglio, Lettere vol. 1 (1967), opened in the Internet Archive OCR (SHA-256 157a93f4...d72f56); the seven 1630 letters are printed in clear as nos. 205-207, 210, 211, 213, 216, from Parenti 1842-43. dudout/compare_doglio.py: 93.2-99.7% of the cipher letters of each decryption found in order in its printed letter, 23.1-60.7% for the best other letter. The print settles four doubtful words (compiangiamo, Roli et, così, all'Interprete), not adopted in the reading files. The 1636 letter is not in Doglio; Parenti not opened. Rerun by the maintainers' integration review (27 Nov 2026): output identical.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Forni's reply c. 54r aligned with the period clear rendering at the head of the page and the clear words between the cipher passages; key_forni.tsv (about 37 signs, homophonic, dots or caret double a letter) built from c. 54r alone and frozen by SHA-256 (dudout, dudout/forni).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "verification",
+   "what": "Preregistered held-out test on all the cipher of c. 53r (566 signs, two blind passes): lexical coverage with Doglio's Testi letters as lexicon, car 0.884 against the best of 200 permuted keys 0.422 (margin 0.462); thresholds 0.85 and +0.30 met. c. 72r then decoded (dudout/forni/MEASURE.txt).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
+  "first_break": false,
   "method_basis": "Key built by aligning the cipher of c. 23r with c. 22, a later clear copy in the same file; not by cryptanalysis. Tested on held-out c. 13r against c. 15r.",
   "contribution": [
    "transcription",
@@ -387,7 +509,7 @@
   ],
   "fraction_read": 0.7,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "4860 sign positions in the 7 letters read and the 8 lines of c. 13r. The unread cipher is not counted: c. 53 is about 570 signs, and the rest of cc. 13-14, c. 54, c. 72, c. 4 and cc. 5-6 are not measured, so the share is a rough guess. Per letter, words reading as sense are in NOTES.md and in read_share (count B).",
+  "fraction_read_source": "The historical target-wide estimate covers seven Bolognesi letters and eight lines of c. 13r (4,860 sign positions) and predates the Forni work. It is retained provisionally because the unread material lacks a full count. The three Forni leaves separately contain 243 secure words of 271 (89.7%).",
   "verification": [
    "independent clear copy",
    "independent verification",
@@ -396,6 +518,24 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "parenti",
+    "role": "prior solution",
+    "note": "Lettere inedite di Fulvio Testi, in Memorie di religione, di morale e di letteratura, ser. II, XIII (1842) and XV (1843): the seven 1630 letters in clear (not opened here; known through Doglio's index)",
+    "date": "1842-1843"
+   },
+   {
+    "who": "doglio",
+    "role": "prior solution",
+    "note": "Fulvio Testi, Lettere, vol. 1 (Bari, Laterza 1967), nos. 205-207, 210, 211, 213, 216: the seven 1630 letters in clear; compared with the decryptions by Brice Dudout's side, 17 Nov 2026",
+    "date": "1967"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "found the 1630 letters in Doglio 1967 and Parenti 1843 and compared WAINUT's decryptions with the print (93-99.7% of cipher letters in order, controls 23-61%); four doubtful words settled by the print; see dudout/README.md",
+    "date": "2026-11-17"
+   },
    {
     "who": "lccompany",
     "role": "solution",
@@ -413,6 +553,19 @@
     "role": "verification",
     "note": "two independent AI readers; no human palaeographer",
     "date": "2026-11-03"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "lead row 20 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1567 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
+    "date": "2026-10-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Forni cipher (cc. 53, 54, 72): key from c. 54r, preregistered held-out test on c. 53r (0.884 vs 0.422), the three letters read; see dudout/forni/README.md",
+    "date": "2026-11-17"
    }
   ],
   "gaps": [
@@ -420,16 +573,6 @@
     "item": "Rest of c. 13r, c. 13v and the cipher of c. 14r",
     "blocker": "not-attempted",
     "detail": "The images are good and c. 15 covers them, so this is a transcription job."
-   },
-   {
-    "item": "c. 53 (22 Jul 1634, to Paolo Francesco Forni), Lettera F, Francesco I, duca di Modena",
-    "blocker": "no-key-material",
-    "detail": "A separate key; annealing on a rough copy gave no Italian; a full-resolution copy is the next step."
-   },
-   {
-    "item": "c. 54 (25 Jul 1634, Forni to the duke) and c. 72 (1 Feb 1636, Forni), Lettera F, Francesco I, duca di Modena",
-    "blocker": "not-attempted",
-    "detail": "They may share the c. 53 table."
    },
    {
     "item": "c. 4 (25 Oct 1642) and cc. 5-6 (25 Oct 1647), to Francesco Ottonelli, Lettera F, Francesco I, duca di Modena",
@@ -445,13 +588,24 @@
     "item": "Clear passages, a first transcription; persons not identified",
     "blocker": "not-attempted",
     "detail": "Need a palaeographer and a historian."
+   },
+   {
+    "item": "Forni letters c. 53r, c. 54r, c. 72r: words left open",
+    "blocker": "too-short",
+    "detail": "Read 17 Nov 2026 (dudout/forni). Open: [diuete] and the sign H at the end of c. 53r, [dimorato] and the name [qurequi] in c. 54r; each occurs once."
    }
   ],
+  "notes": "first_break false for the seven 1630 letters: printed in clear by M. Parenti (Memorie di religione, di morale e di letteratura, ser. II, XIII 1842 and XV 1843) and M. L. Doglio (Lettere, vol. 1, 1967), found 17 Nov 2026 after the reading and not used for it. cc. 73-74 (1636) stays apart: not in Doglio, Parenti not opened, so whether it was printed is not known. The class does not change through PR #752; it follows the sure-word counts, settled at the write-up.",
   "texts": [
    {
     "doc": "c7r",
     "label": "c. 7r, 7 Feb 1630",
-    "reading_review": {"grade": "A", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. The cipher reads as connected Italian sentences: the prince of Correggio is held by the Germans and ordered to Sabbioneta, and the agent is told to act first and then serve Modena. The decryption matches the reading line for line. There is one real hole, the doubtful \"compiamo\" (translated as \"feel for\" as a guess), plus three letters restored at a tear or edge."},
+    "reading_review": {
+     "grade": "A",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. The cipher reads as connected Italian sentences: the prince of Correggio is held by the Germans and ordered to Sabbioneta, and the agent is told to act first and then serve Modena. The decryption matches the reading line for line. There is one real hole, the doubtful \"compiamo\" (translated as \"feel for\" as a guess), plus three letters restored at a tear or edge."
+    },
     "transcription": "transcription_cc07r_1630-02-07.txt",
     "decryption": "decryption_cc07r_1630-02-07.txt",
     "reading": "reading_cc07r_1630-02-07.md",
@@ -465,7 +619,12 @@
    {
     "doc": "c9",
     "label": "cc. 9r-9v, 15 Feb 1630",
-    "reading_review": {"grade": "A", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. About 250 words of cipher that run as coherent Italian prose, and the English follows it closely, including the Correggio and Castiglione proposal and the warning about Mirandola. There are scattered holes: \"roliet\" is unresolved and leaves the clause after \"Non vi scordate di\" unclear, the clear word \"Feudo\" is doubtful, and about six signs were changed or restored by the editor (aongiunture, oaulato, confidenui, risul[u]zione, n[o]i, nego[z]io)."},
+    "reading_review": {
+     "grade": "A",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. About 250 words of cipher that run as coherent Italian prose, and the English follows it closely, including the Correggio and Castiglione proposal and the warning about Mirandola. There are scattered holes: \"roliet\" is unresolved and leaves the clause after \"Non vi scordate di\" unclear, the clear word \"Feudo\" is doubtful, and about six signs were changed or restored by the editor (aongiunture, oaulato, confidenui, risul[u]zione, n[o]i, nego[z]io)."
+    },
     "transcription": "transcription_cc09_1630-02-15.txt",
     "decryption": "decryption_cc09_1630-02-15.txt",
     "reading": "reading_cc09_1630-02-15.md",
@@ -479,7 +638,12 @@
    {
     "doc": "c11",
     "label": "c. 11r, 15 Feb 1630",
-    "reading_review": {"grade": "A", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. A short passage that reads as complete, grammatical Italian about the duke of Mirandola's risk and the order to enlarge the danger to His Excellency, and it matches the decryption. The only editorial change is \"proaessi\" to processi. \"Qualco\" is kept as the writer wrote it. Who \"Sua Eccellenza\" refers to is not identified."},
+    "reading_review": {
+     "grade": "A",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. A short passage that reads as complete, grammatical Italian about the duke of Mirandola's risk and the order to enlarge the danger to His Excellency, and it matches the decryption. The only editorial change is \"proaessi\" to processi. \"Qualco\" is kept as the writer wrote it. Who \"Sua Eccellenza\" refers to is not identified."
+    },
     "transcription": "transcription_cc11r_1630-02-15.txt",
     "decryption": "decryption_cc11r_1630-02-15.txt",
     "reading": "reading_cc11r_1630-02-15.md",
@@ -493,7 +657,12 @@
    {
     "doc": "c13",
     "label": "c. 13r, 22 Feb 1630, first 8 cipher lines",
-    "reading_review": {"grade": "A", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. Only eight cipher lines were read, and they make coherent Italian about the marchese's offer of fifteen thousand foot and four hundred horse. The passage begins and ends mid-sentence because it is an extract. There are two weak spots: two lost signs restored as \"fi[n g]iunto\" and the doubtful clear word \"fermo\". The decryption file does not mark where the clear words \"Supponiamo che\" fall, but the reading places them correctly."},
+    "reading_review": {
+     "grade": "A",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. Only eight cipher lines were read, and they make coherent Italian about the marchese's offer of fifteen thousand foot and four hundred horse. The passage begins and ends mid-sentence because it is an extract. There are two weak spots: two lost signs restored as \"fi[n g]iunto\" and the doubtful clear word \"fermo\". The decryption file does not mark where the clear words \"Supponiamo che\" fall, but the reading places them correctly."
+    },
     "transcription": "transcription_cc13r_1630-02-22_lines1-8.txt",
     "decryption": "decryption_cc13r_1630-02-22_lines1-8.txt",
     "reading": "reading_cc13r_1630-02-22_lines1-8.md",
@@ -507,7 +676,12 @@
    {
     "doc": "c16",
     "label": "cc. 16r-16v, 22 Feb 1630",
-    "reading_review": {"grade": "A", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. A long passage that reads as coherent prose: arguments for refusing munitions and money, and renewing the hope of a match with Princess Margarita. The English is faithful. It has more damage than the 1630 letters before it: about eight places restored from stains or tears (Ita[lia], d[i a]ver, giustissi[ma ge]losia, qua[tt]rocento, no[str]a, ne[go]zio), \"call\" changed to [d]all, and \"coni\" left doubtful where the sense needs così. Whose son is meant depends on a doubtful clear word."},
+    "reading_review": {
+     "grade": "A",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. A long passage that reads as coherent prose: arguments for refusing munitions and money, and renewing the hope of a match with Princess Margarita. The English is faithful. It has more damage than the 1630 letters before it: about eight places restored from stains or tears (Ita[lia], d[i a]ver, giustissi[ma ge]losia, qua[tt]rocento, no[str]a, ne[go]zio), \"call\" changed to [d]all, and \"coni\" left doubtful where the sense needs così. Whose son is meant depends on a doubtful clear word."
+    },
     "transcription": "transcription_cc16_1630-02-22.txt",
     "decryption": "decryption_cc16_1630-02-22.txt",
     "reading": "reading_cc16_1630-02-22.md",
@@ -521,7 +695,12 @@
    {
     "doc": "c20",
     "label": "cc. 20r-20v, 1 Mar 1630",
-    "reading_review": {"grade": "B", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. The cipher is only about 50 words in four short pieces inside clear text. Once normalised, each piece reads coherently with the clear text around it. As decrypted, though, it is raw: \"quclificati\", \"circontanze\", \"qrincipe\" and \"crepcnti dc nostri cicscuno\" all needed editor changes, and \"del principe del principe\" is a repetition kept from the writer. That is about seven departures in 50 words, so the readable sense rests on the editor's normalisation."},
+    "reading_review": {
+     "grade": "B",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. The cipher is only about 50 words in four short pieces inside clear text. Once normalised, each piece reads coherently with the clear text around it. As decrypted, though, it is raw: \"quclificati\", \"circontanze\", \"qrincipe\" and \"crepcnti dc nostri cicscuno\" all needed editor changes, and \"del principe del principe\" is a repetition kept from the writer. That is about seven departures in 50 words, so the readable sense rests on the editor's normalisation."
+    },
     "transcription": "transcription_cc20_1630-03-01.txt",
     "decryption": "decryption_cc20_1630-03-01.txt",
     "reading": "reading_cc20_1630-03-01.md",
@@ -535,7 +714,12 @@
    {
     "doc": "c23",
     "label": "c. 23r, 14 Mar 1630",
-    "reading_review": {"grade": "A", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. Fully coherent Italian with no holes. The decryption matches the reading letter for letter. This letter is the source of the key, and a later clear copy (c. 22) exists, so it is not an independent test of the key."},
+    "reading_review": {
+     "grade": "A",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. Fully coherent Italian with no holes. The decryption matches the reading letter for letter. This letter is the source of the key, and a later clear copy (c. 22) exists, so it is not an independent test of the key."
+    },
     "transcription": "transcription_cc23r_1630-03-14.txt",
     "decryption": "decryption_cc23r_1630-03-14.txt",
     "reading": "reading_cc23r_1630-03-14.md",
@@ -549,7 +733,12 @@
    {
     "doc": "f73",
     "label": "cc. 73r-74r, 2 Feb 1636",
-    "reading_review": {"grade": "B", "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver", "date": "2026-11-03", "note": "Read as sentences 3 Nov 2026. The cipher part (resolve to show the front, hold the strongholds, troops sent to Milan) and the two postscripts (His Majesty and Italy; 200,000 scudi at Bologna, Barberini expected) read as coherent Italian, but only after many editor changes. The raw decryption has \"nof\", \"campcgnc\", \"io questa\", \"neceuita\", \"noutro\" and \"snfriuano\", and about a dozen signs under blots were restored. The main cipher sentence ends in a hole: \"[?prometterci]\" leaves \"they suffered in ...\" unresolved, and the \"sì per\" construction there is never completed. Much of the surrounding clear text has doubtful place names and phrases."},
+    "reading_review": {
+     "grade": "B",
+     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
+     "date": "2026-11-03",
+     "note": "Read as sentences 3 Nov 2026. The cipher part (resolve to show the front, hold the strongholds, troops sent to Milan) and the two postscripts (His Majesty and Italy; 200,000 scudi at Bologna, Barberini expected) read as coherent Italian, but only after many editor changes. The raw decryption has \"nof\", \"campcgnc\", \"io questa\", \"neceuita\", \"noutro\" and \"snfriuano\", and about a dozen signs under blots were restored. The main cipher sentence ends in a hole: \"[?prometterci]\" leaves \"they suffered in ...\" unresolved, and the \"sì per\" construction there is never completed. Much of the surrounding clear text has doubtful place names and phrases."
+    },
     "transcription": "transcription_cc73-74_1636-02-02.txt",
     "decryption": "decryption_cc73-74_1636-02-02.txt",
     "reading": "reading_cc73-74_1636-02-02.md",
@@ -558,7 +747,64 @@
     "state": "read",
     "read_share": 0.955,
     "summary": "French and Savoyard troops enter Modenese land while their envoys are still in the city. The duke will show his front and hold the main strongholds. Postscripts: His Majesty must attend to Italy; 200,000 scudi have reached the legate at Bologna, and Cardinal Antonio Barberini is expected there.",
-    "note": "Words 154: A 153, B 147, C 136. Read, provisional: no margin on B, and C is 88.3%."
+    "note": "Words 154: A 153, B 147, C 136. Read, provisional: no margin on B, and C is 88.3%. Not in Doglio and Parenti not opened, so first_break false (set for the seven 1630 letters, printed in clear in 1842-43 and 1967) is not known to hold for this letter."
+   },
+   {
+    "doc": "f53",
+    "label": "c. 53r, 22 Jul 1634",
+    "reading_review": {
+     "grade": "B",
+     "by": "AI language-model agent (for dudout; a model reading, not a person), independent of the solver: given only the raw decryptions, blind to the solver's reading",
+     "date": "2026-11-17",
+     "note": "Coherent instructions to Forni on the Cioli matter; 8 sign corrections, one doubtful verb ([diuete]) and a truncated end (sign H). Words 125: sure 115, probable 8, irresolved 2."
+    },
+    "transcription": "dudout/forni/transcription_c53r_1634-07-22.txt",
+    "decryption": "dudout/forni/decryption_c53r_1634-07-22.txt",
+    "reading": "dudout/forni/reading_c53r_1634-07-22.md",
+    "translation": "dudout/forni/translation_c53r_1634-07-22.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.92,
+    "summary": "Secretary Cioli sounded Forni on an unnamed matter. The duke approves Forni's answer that he had no instructions, tells him to say the same again and refer to Modena, and not to raise the subject himself.",
+    "note": "115/125 secure words; 123/125 including probable readings. Held-out text."
+   },
+   {
+    "doc": "f54",
+    "label": "c. 54r, 25 Jul 1634 (Forni)",
+    "reading_review": {
+     "grade": "B",
+     "by": "AI language-model agent (for dudout; a model reading, not a person), independent of the solver: given only the raw decryptions, blind to the solver's reading",
+     "date": "2026-11-17",
+     "note": "Coherent reply; 12 small corrections, a name ([qurequi]) and one doubtful verb ([dimorato]). Words 130: sure 116, probable 12, irresolved 2."
+    },
+    "transcription": "dudout/forni/transcription_c54r_1634-07-25.txt",
+    "decryption": "dudout/forni/decryption_c54r_1634-07-25.txt",
+    "reading": "dudout/forni/reading_c54r_1634-07-25.md",
+    "translation": "dudout/forni/translation_c54r_1634-07-25.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.892,
+    "summary": "Forni has told no one of the Cioli business and would not have entered it without orders; letters in his own hand are known only to him and the person he dealt with.",
+    "note": "116/130 secure words; 128/130 including probable readings. A period clear rendering on the page supplied the training text."
+   },
+   {
+    "doc": "f72",
+    "label": "c. 72r, 1 Feb 1636, postscript",
+    "reading_review": {
+     "grade": "B",
+     "by": "AI language-model agent (for dudout; a model reading, not a person), independent of the solver: given only the raw decryptions, blind to the solver's reading",
+     "date": "2026-11-17",
+     "note": "Short coherent fragment; 4 corrections in 16 words."
+    },
+    "transcription": "dudout/forni/transcription_c72r_1636-02-01.txt",
+    "decryption": "dudout/forni/decryption_c72r_1636-02-01.txt",
+    "reading": "dudout/forni/reading_c72r_1636-02-01.md",
+    "translation": "dudout/forni/reading_c72r_1636-02-01.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.75,
+    "summary": "Forni is to report His Highness's mind in detail, using the cipher where needed.",
+    "note": "12/16 secure words; 16/16 including probable readings. Decoded after the test. The reading file includes the translation."
    }
   ],
   "key_file": "key.tsv",

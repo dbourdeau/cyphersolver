@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CACHE = os.path.join(HERE, 'cache')
 D = 0.75
+ARABIC = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوية'   # the 28 letters and ta marbuta (norm scheme 'arabic')
 
 # ---------------------------------------------------------------- normalisation
 
@@ -36,7 +37,24 @@ def norm(text, scheme='modern', spaces=True):
     early    early-modern spelling merged as the cipher clerks wrote it: j->i, v->u (and w kept)
     latin    as early, plus k->c, y->i, w->u (classical/humanist Latin)
     enigma   German in Enigma conventions: umlauts ae/oe/ue, sz, ch/ck -> q, x for space
+    arabic   Arabic script, reduced to what a letter cipher writes: vowel signs, shadda, sukun and tatweel dropped;
+             hamza dropped (alif with hamza or madda and alif wasla -> alif, waw/ya with hamza -> waw/ya, bare
+             hamza removed); alif maqsura -> alif; ta marbuta kept. Alphabet: 29 letters (ARABIC).
+    arabic28 the 28 consonant letters (AR_LETTERS): vowel signs dropped, hamza seats folded to their carrier, ta marbuta -> ha;
+             see norm_arabic
     """
+    if scheme == 'arabic28':
+        return norm_arabic(text, spaces)
+    if scheme == 'hebrew':
+        return norm_hebrew(text, spaces)
+    if scheme == 'ja':
+        return norm_ja(text, spaces)
+    if scheme == 'arabic':
+        t = re.sub('[ً-ٰٟـ]', '', text)
+        t = re.sub('[أإآٱ]', 'ا', t)
+        t = t.replace('ى', 'ا').replace('ؤ', 'و').replace('ئ', 'ي').replace('ء', '')
+        t = re.sub('[^' + ARABIC + ']+', ' ', t).strip()
+        return t if spaces else t.replace(' ', '')
     t = text.lower()
     if scheme == 'enigma':
         t = t.replace('ä', 'ae').replace('ö', 'oe').replace('ü', 'ue').replace('ß', 'sz')
@@ -49,7 +67,50 @@ def norm(text, scheme='modern', spaces=True):
     t = re.sub(r'[^a-z]+', ' ', t).strip()
     return t if spaces else t.replace(' ', '')
 
+AR_LETTERS = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي'   # the 28 letters of the abjad, in alphabetical (hija'i) order
+_AR_FOLD = {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ؤ': 'و', 'ئ': 'ي', 'ى': 'ي', 'ة': 'ه', 'ک': 'ك', 'ی': 'ي'}
+
+
+def norm_arabic(text, spaces=True):
+    """Arabic reduced to the 28 consonant letters, as a medieval cipher alphabet writes them: vowel signs, shadda and
+    tatweel dropped; hamza seats folded to their carrier (أإآٱ->ا, ؤ->و, ئ->ي), bare hamza dropped; alif maqsura ى->ي;
+    ta marbuta ة->ه; Persian kaf/ya folded."""
+    t = ''.join(_AR_FOLD.get(c, c) for c in unicodedata.normalize('NFC', text))
+    t = re.sub('[\u064b-\u065f\u0670\u0640]', '', t)          # vowel signs, shadda, sukun, dagger alif, tatweel: dropped, not spaced
+    t = ''.join(c if c in AR_LETTERS else ' ' for c in t)
+    t = re.sub(r' +', ' ', t).strip()
+    return t if spaces else t.replace(' ', '')
+
+
+HE_LETTERS = 'אבגדהוזחטיכלמנסעפצקרשת'   # the 22 letters; final forms folded to the medial form
+_HE_FOLD = {'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ'}
+# Judaeo-Arabic reading of Arabic letters in Hebrew script (plain mapping: th->t, dh->d, kh->h, dad->tsade, za->tet, ghayn->ayin)
+_AR2HE = dict(zip('ابتثجحخدذرزسشصضطظعغفقكلمنهوي',
+                  'אבתתגחחדדרזסשצצטטעעפקכלמנהוי'))
+
+
+def norm_hebrew(text, spaces=True):
+    """Hebrew script reduced to the 22 consonants: points, cantillation and maqqef dropped, final forms folded."""
+    t = ''.join(_HE_FOLD.get(c, c) for c in unicodedata.normalize('NFC', text))
+    t = ''.join(c if c in HE_LETTERS else (' ' if c.isspace() or c == '\u05be' else '') for c in t)
+    t = re.sub(r' +', ' ', t).strip()
+    return t if spaces else t.replace(' ', '')
+
+
+def norm_ja(text, spaces=True):
+    """Arabic-script text read as Judaeo-Arabic in Hebrew letters (22-letter alphabet): reduced as in norm_arabic, then
+    each letter replaced by its usual Hebrew-script equivalent (28 Arabic letters merge into 22)."""
+    t = norm_arabic(text, spaces)
+    return ''.join(_AR2HE.get(c, c) for c in t)
+
+
 def alphabet(scheme='modern', spaces=True):
+    if scheme in ('hebrew', 'ja'):
+        return (' ' if spaces else '') + HE_LETTERS
+    if scheme == 'arabic28':
+        return (' ' if spaces else '') + AR_LETTERS
+    if scheme == 'arabic':
+        return (' ' if spaces else '') + ARABIC
     drop = {'early': 'jv', 'latin': 'jvkyw'}.get(scheme, '')
     return (' ' if spaces else '') + ''.join(c for c in 'abcdefghijklmnopqrstuvwxyz' if c not in drop)
 

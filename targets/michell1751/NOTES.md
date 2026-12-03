@@ -170,7 +170,8 @@ the reading of `ct.txt` in 2: 2439 *savoir* ("votre savoir faire", where we read
 
 ### Residual risks
 - The time order of the blind test rests on our own records (file times, hashes and a commit in our private research
-  repository); there is no third-party timestamp.
+  repository); there is no third-party timestamp. (Maintainer's note, 1 Dec 2026: on 12 Oct WAINUT cited the commits
+  94b33c9 and 05efda1 and GitHub's push log, 14:14:30Z and 19:29:51Z; private, see the integration check below.)
 - The per-group blind figures are partly circular (see above), and v2 has had no held-out test.
 - The R1955 values come from two letters ten months apart; changed or homophone values could mislead, and 26% gives
   fragments only. The envoy table depends on DECODE's transcription of the decipherments, which we did not check
@@ -206,6 +207,17 @@ Reviewed and merged with Claude Opus 5.5. Checks re-run here:
 - The LF hash of `key_cabinet_v1_frozen.tsv` matches `frozen_keys.sha256`. That v1 was fixed before R1957 was
   transcribed rests on WAINUT's frozen hash and their private commit history (16:07 and 21:29, 11 Oct), which is not
   public; the PR arrived as one commit.
+- **WAINUT's commit record (comment of 12 Oct 2026).** Asked on merge to cite the two commits, LcCompany (for WAINUT)
+  replied on the thread (https://github.com/dbourdeau/cyphersolver/pull/29, comment of 12 Oct 2026, 18:01 UTC):
+  commit 94b33c9 (11 Oct, 16:07 CEST) adds the King-to-Michell table `michell_code_partial.tsv`, built from the six
+  Fagel 5177 letters and their PC 8 concepts, with no R1957 file or transcription; commit 05efda1 (11 Oct, 21:29 CEST)
+  adds the first R1957 transcription, the blind decode and `key_cabinet_v1_frozen.tsv`; the key is the same file in
+  both, git blob `62c26a80066b588934dc978a3bdd89e04bf4c417`; GitHub's push log records 94b33c9 arriving at
+  2026-10-11T14:14:30Z and 05efda1 at 19:29:51Z. The repository is private, so these times cannot be checked from
+  outside; WAINUT propose the wording "blind according to WAINUT's GitHub push log". Checked here (1 Dec 2026): `git
+  hash-object` of `key1751/key_cabinet_v1_frozen.tsv` in this repository gives
+  62c26a80066b588934dc978a3bdd89e04bf4c417, the blob they cite. The commits and the push log themselves are not
+  checked [contributor's report].
 - Spot checks: Fagel 100R (3 Dec) decoded with v2 follows PC 5227 in order ("savoir exactement si le roi de Sardaigne
   entre ... entre les cours de Vienne et de Madrid ... afin d'en être bien ..."); 099R (7 Dec) follows PC 5231 ("ainsi
   que vous marquez que la ... à Londres que le roi de Sardaigne entre comme ... dans la négociation qui se traite").
@@ -222,3 +234,11 @@ group *le roi de Sardaigne*.
 
 Outcome: R1957 stays read from existing decipherment (the print), complete; the cabinet key is a partial key recovered
 from external plaintext (WAINUT). R1955 (read in part, 26.4%) is now `targets/r1955/`.
+
+## 14 Nov 2026: the printed text copied and translated (audit section J)
+
+- `texts/R1957_pc5263.md`: PC 8 (1882) no. 5263, pp. 576-577, copied from the archive.org text of the volume and
+  corrected against the page images. Printed "Nach dem Concept".
+- `texts/R1957_en.md`: English translation of that printed text, sentence for sentence.
+- Nothing changes for the cipher: the project's decode of R1957 still does not build sentences; the reading and its
+  translation rest on the print, as recorded in `outcome.texts` and `fraction_read_source`.

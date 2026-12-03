@@ -2,14 +2,17 @@
 
 Status: in progress (no site page yet; target files and checks only)
 
-Class: read in part (read with known key). The key is the Marine ministry clerks' own decipherments of two other
-Kerlérec despatches, cut into code-and-word pairs with the help of Pusch's printed code book, and completed from that
-code book where the clerks' pages give no pair. This is not an independent solution.
+Next step (integration review, 24 Nov 2026): not written up yet, because the open pieces are still workable online. No. 206 stands at 270 of 295 cipher words (91.5%) since the ten gutter restorations were bracketed as holes (decision of 1 Dec 2026, section "Gutter restorations" below; 279 before), under the 95% bar; codes 107 and 209, both in no. 206, would add two words (272, 92.2%), and the rest needs the gutter groups (microfilm or the leaves). Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758, 247, 256, 263, 277, 279, 284, 308, 332; C13A 39-43, plain-curl IIIF route below) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
+
+Class: read in part (read with known key). The key is the Marine ministry clerks' own decipherments of twelve other
+Kerlérec despatches (two in the first round, ten more in the follow-up of 14 November 2026, below), cut into
+code-and-word pairs, and completed from Pusch's printed code book for the 9 codes (11 groups) the clerks' pages
+transcribed so far do not give. This is not an independent solution.
 
 **Who read what.** The ministry's clerks deciphered nos. 194 (1759) and 228 (1760) on receipt, between the lines; those
 glosses are the source of our pairs. They left nos. 206, 207 and 215 bare, and no period plaintext of them is known.
-Donald E. Pusch, "Kerlérec's Cipher: The Code Book of Louisiana's Last French Governor", *Louisiana History* 49 (2008)
-463-480, rebuilt the code book (Table 2, 547 of 700 entries) and says the three despatches "for which no plaintext
+Donald E. Pusch, "Kerlérec's Cipher: The Code Book of Louisiana's Last French Governor", *Louisiana History* 49:4 (Fall
+2008), pp. 463-480 (JSTOR stable URL https://www.jstor.org/stable/25478601, checked 15 Nov 2026), rebuilt the code book (Table 2, 547 of 700 entries) and says the three despatches "for which no plaintext
 versions are extant" could be decoded with it (p. 468 and n. 13). He summarises the content of no. 206 (pp. 474-475:
 devoted to Rochemore and those loyal to him, asks for their recall to France, sent by a Spanish priest bound for
 Havana) and of no. 207 (p. 475: the Balize stripped of all cannon but two for signalling, its commander directed to
@@ -58,12 +61,16 @@ decoded with the full key and with the clerks' values only, so a reader sees whi
   and the Alabamas report the traders on the march; a Choctaw war is feared that the colony cannot sustain; the
   garrison is short of nearly 900 men of 2,000; powder is nearly gone.
 
-**Words that rest on Pusch's values alone** (220 of 1,068 groups, 124 codes): in no. 206 *infâme cabale*,
+**Words that rested on Pusch's values alone** in the first round (220 of 1,068 groups, 124 codes; since the follow-up
+of 14 November only 11 groups, see below): in no. 206 *infâme cabale*,
 *indépendance*, *forte frégate*, *troupes*, and the *-ville* of d'Orville, d'Erneville and Mandeville and the *che*
 of Rochemore; in no. 207 *évacuer*, *ordres*, *canon*, *tant bons que mauvais*; in no. 215 *traiteurs*, *hommes*,
 *poudre*, *guerre*, *grand danger*. Without them those sentences are unreadable. Belle-Isle, Grondel, d'Autrive,
 *Estrenan*, *suisse*, *révolte*, *deux*, *trente*, the Choctaw, the English, the Alabamas, *neuf cens* and 2000 are read
-from the clerks' values alone.
+from the clerks' values alone. After the follow-up every one of the words listed here has a clerk's pair (all from
+clerks' evidence alone except *danger*, cut with Pusch's table as dictionary); the 11 groups still on Pusch alone are
+*vie* (twice), *heure*, *libre* (no. 206), *doute* (twice), *ab*(solument), *lors*, *difficulté* (no. 207), *fer[mer]*
+and *frappe[r]* (no. 215).
 
 ## History and significance
 
@@ -126,7 +133,10 @@ carries Pusch's whole table), key from the clerks' glosses `87f8ad9bc2d2a2e6ab0b
 | merged | 243/253 = 96.0% | 10.8% / 17.8% |
 | from the clerks' glosses (segmented with Pusch's table) | 198/253 = 78.3% | 16.4% / 24.1% |
 
-Pass rule (merged key at least 85% and above every shuffle): passed. Caveat: Pusch's table was built partly from no.
+Pass rule (merged key at least 85% and above every shuffle): passed. The merged key of this first test was built
+from Pusch's full printed Table 2, which is not in this folder, so the 96.0% cannot be re-run from it; the committed key
+files together give 232/253 = 91.7%, and the follow-up clerks-only key 93.7% (section "Follow-up";
+`scripts/reproduce_figures.py` re-runs every figure). Caveat: Pusch's table was built partly from no.
 228, so the merged key is not independent of the held-out despatch. Villiers 1904 p. 108 quotes the ministry's plaintext
 of the same held-out lines, which agrees with our transcription of the gloss. Statistical validation of the reading
 (`validation.tsv`, `docs/_validate.py`): pass (recorded in profile.json).
@@ -176,24 +186,209 @@ Checked when pull request #586 was integrated (round 13).
 - One key, one entry: the Kerlérec code book is not one of the Canada codes (`targets/montcalm1757w`,
   `targets/montcalm1758i`, `targets/vaudreuil1760`); no target in the repository uses it. Catalogue entries 829 and 830
   (Kerlérec despatches of 1756-57 in the Loudoun papers, not seen) should be in the same code book by Pusch's account
-  of its use from 1755 to 1762; that has not been tested.
+  of its use from 1755 to 1762. Update, 24 Nov 2026 (issue #894, Andrew Beling with AI agents): by writer and date
+  829 is probably despatch no. 135 of 28 Jan 1757 (ANOM COL C13A 40 ff. 27r-28r, transcribed here) and 830 no. 127 of
+  12 Dec 1756 (C13A 39 ff. 190r-191). No. 127's first line shares 105 299 = "toutes" with no. 135: same code. The
+  Huntington sheets themselves are still not seen and their numbers are not compared, so both entries stay open,
+  narrowed.
 - Why the folder stays `Status: in progress`: two things can still be worked. Pusch counts 30
   glossed despatches; only nos. 194 and 228 are transcribed here, so the 124 codes taken from his table alone, and
   perhaps the three open codes, could be tied to clerks' pairs from the others. And lead 1207 is being vetted in
   pull request #580; the lead is closed or narrowed there, not here.
 
+## Follow-up (14 Nov 2026): clerks' pairs from ten more glossed despatches
+
+Done because about a fifth of the decode rested on Pusch's values alone, and the first round's "clerks' key" had been
+cut into pieces with his table. Andrew Beling, with AI agents.
+
+**Despatches added.** Pusch's Table 1 (p. 476) lists the despatches he worked from; ten with the clerk's decipherment
+written above the code lines were transcribed from the ANOM images (IIIF server, one request every six seconds; the
+images are kept locally, not committed), group by group with folio and line, without any key in view:
+
+| no. | date | ANOM COL C13A, folios | code groups | file |
+|---|---|---|---|---|
+| 72 | 24 June 1755 | 39, ff. 104r-105r (ff. 105v-106v not done) | 384 | `transcriptions/glossed_more/glossed_no072_1755-06-24.txt` |
+| 86 | 9 Oct 1755 | 39, ff. 60r-62r | 525 | `glossed_no086_1755-10-09.txt` |
+| 87 | 10 Oct 1755 | 39, ff. 63r-64r | 243 | `glossed_no087_1755-10-10.txt` |
+| 91 | 18 Oct 1755 | 39, ff. 69r-70v | 487 | `glossed_no091_1755-10-18.txt` |
+| 103 | 1 Apr 1756 | 39, ff. 146r-148r | 472 | `glossed_no103_1756-04-01.txt` |
+| 135 | 28 Jan 1757 | 40, ff. 27r-28r | 365 | `glossed_no135_1757-01-28.txt` |
+| 145 | 28 Aug 1757 | 40, ff. 34r-35v | 586 | `glossed_no145_1757-08-28.txt` |
+| 226 | 8 Dec 1759 | 41, ff. 147r-149v | 778 | `glossed_no226_1759-12-08.txt` |
+| 236 | 30 Mar 1760 | 42, ff. 10r-11v | 414 | `glossed_no236_1760-03-30.txt` |
+| 245 | 21 Dec 1760 | 42, ff. 83r-85v | 747 | `glossed_no245_1760-12-21.txt` |
+
+5,001 code groups in all. Each page had one full reading and a second zoomed check of every group containing a 3, 5
+or 7 (the hands' 3 and 5 are the main risk); doubtful digits are marked `?` and commented in the files. Not yet
+transcribed from Pusch's list: nos. 117, 127, 138, 141, 143, 144, 146, 150, the despatch of 12 and 23 August 1758,
+nos. 247, 256, 263, 277, 279, 284, 308 and 332 (C13A 39-43).
+
+No. 127 located, 24 Nov 2026 (issue #894): 12 Dec 1756, ANOM COL C13A 39 ff. 190-191, images 0378-0380, headed
+"N.o 127. / Troisième", addressed "Monseigneur". Only its first line is read: `105 299 232 299 222 207 (49 above) 310
+139 230 (180 above) 197 60 260`, under "Toutes mes lettres sont remplies de"; the rest is not transcribed. That line
+was read twice by the contributor's AI agents and once at integration by an AI agent; no person has checked it. Image
+route (plain curl works, no bot check):
+`https://recherche-anom.culture.gouv.fr/iiif/pool2/anom-rediffusion/MINISTERES/SEM/C13/C13A_39/FRANOM50_C13A_39_0378/FOND.TIF/full/max/0/default.jpg`
+(no. 135, f. 27r: `.../C13A_40/FRANOM50_C13A_40_0054/FOND.TIF/full/max/0/default.jpg`).
+
+**Segmenting without Pusch's table** (`scripts/clerks_segment.py`). The clerk's running plaintext is aligned with the
+code stream using only values already established from clerks' glosses (to start, the 164 codes of
+`key/key_manuscript.tsv`). A code not yet known is assigned when it stands between two groups that matched known values
+and the clerk's text between them is exactly the piece left over: the pieces must tile the clerk's word. The values so
+forced are added and the alignment repeated until nothing changes; a consistency pass then withdrew 10 forced values
+that the clerk's text at the code's other occurrences contradicts as often as it supports (233, 620, 128, 227, 532,
+103, 192, 293, 155, 420). Codes still unknown were aligned with Pusch's table as dictionary. Every pair carries its
+basis in `key/pairs_more.tsv` (one row per group) and `key/clerks_values.tsv` (one row per code):
+
+- (a) from clerks' evidence alone: 257 new codes, 1,011 group pairs;
+- (b) cut with Pusch's table as dictionary (the plaintext is still the clerk's): 44 codes, 61 pairs;
+- seed codes confirmed again: 3,994 group pairs agree with the 164 values of nos. 194 and 228.
+
+Pusch's table (Louisiana History 49:4, 2008, Table 2, pp. 477-480) was not used to derive (a), only to check it afterwards: 213 of the 257 (a) values equal his entry (248
+have one; `scripts/compare_a_with_pusch.py --pusch <table>` with our local copy of his table, which is not in this
+folder; against the 106 of his values that are here, `key/pusch_values_used.tsv`, 99 agree); most
+of the rest differ by a plural s, a spelling (*tems*, *ainsy*, *incessament*) or the clerk's abbreviation (378 written
+*M.* for *monsieur*); a few are alignment artefacts at a clerk's spelling (47 forced as *chat* from "Isle aux Chatts",
+33 as *sguerrier*) or misread digits in the new transcriptions, which the consistency pass does not always catch. The
+same method tests the first round's seed: removing each of the 164 seed codes in turn and realigning the new pages
+re-derives 145 of them with the same value; most of the others differ by a plural or spelling, and 198 comes out as
+*considérable* (two pairs) against the seed's one pair *pre*, which supports Pusch over that pair (the first round
+already called it a probable slip for 190). So the seed key, cut with Pusch's help, is now confirmed by pieces cut
+without it, with that one exception.
+
+**Keys, frozen before scoring** (`test/TEST_PLAN_followup.md`, hashes in `test/TEST_PLAN_followup.sha256`):
+`key/key_clerks_only_frozen.tsv` (seed + a, 421 codes, sha256 `ae4bea1a…2a80`) and `key/key_clerks_enlarged_frozen.tsv`
+(+ b, 465 codes, `b4aac5da…521e`). The working copies `key_clerks_only.tsv` and `key_clerks_enlarged.tsv` are identical.
+
+**Effect on nos. 206, 207 and 215** (`scripts/compare_decodes.py`). Of the 220 groups that rested on Pusch alone, 197
+now have a clerk's value from evidence alone, 12 a clerk's piece cut with his table, and 11 still rest on him alone
+(no. 206: 93 / 4 / 4; no. 207: 46 / 5 / 5; no. 215: 58 / 3 / 2). With the seed, 1,057 of the 1,068 groups decode with
+values attested in the clerks' glosses (`key/key_used_1759_followup.tsv`; `readings/no*_side_by_side.txt` regenerated).
+Headline words now on clerks' evidence alone: *frégate* (477, no. 226 f. 147r l. 3, "la fregate l'Opalle"), *troupes*
+(138), *infâme cabale* (482 *fa*, 619 *ba*), *indépendance* (337 *dépen*), the *-ville* names (433), *che* of Rochemore
+(95), *or* of d'Orville (582), *forte* (218 *for*), *évacuer* (479 *va*, 208 *cu*), *ordres* (247), *canon* (485), *tant
+bons que mauvais* (90, 229, 635), *traiteurs* (294 *trai*), *hommes* (42), *poudre* (641, ten pairs), *guerre* (569),
+*grand* (589), *manque* (558 *ma*), *quant aux* (675, 344). *Danger* (420) has one clerk's piece cut with Pusch's table
+(no. 236 f. 10r l. 8) and one doubtful contrary pair (no. 245 f. 83v l. 11, the digit overwritten, perhaps 450).
+*Aucune* (233) has four clerks' pieces *aucun* (basis b) against the one held-out pair *-tien* noted by the verifier.
+
+**Readings changed** (every value change, group by group, is listed by `compare_decodes.py`): one word. Code 591, open
+in the first round, is *autorité* in the clerk's gloss of no. 245 (f. 85r l. 7, "l'autorité du Roy sera bien vangée",
+checked on the image): no. 206 now reads *renvoyer les rebelles à son autorité* ("send back those who rebel against
+his authority"); one pair. The other eight value changes are spellings or alignment artefacts and change no word of the
+readings: 577 *façon* (now three clerks' pairs; the oddity of *par façon* in no. 206 f. 81v l. 1 stays), 138
+*troupes*, 593 *incessament*, 378 *M.*, 594 *tems*, 47 *chat* (artefact; *changement* in no. 207 needs *cha*), 293
+*bâtiment*, 33 *sguerrier* (artefact).
+
+**Open codes and the "300".** 107 and 209 occur in none of the ten despatches: still open. 591 settled (above). Code
+300 is *France* in five clerks' pairs (nos. 87, 103, 145, 226); plain numerals also stand among the code groups (5, 15,
+23, 40, 600, each followed by a clear word), so the group at no. 206 f. 81v l. 8, before a gutter loss and *troupes
+suisses*, stays undecided between the number and *France*.
+
+**Held-out test, same pages as before** (no. 228 ff. 48v-49r, 253 groups, 200 shuffled keys, `scripts/heldout_test.py`):
+
+| key | held-out | shuffles mean / max |
+|---|---|---|
+| clerks' key of 13 Nov (164 codes, `key_manuscript_frozen.tsv`) | 198/253 = 78.3% | 16.4% / 24.1% |
+| the two committed key files together (`key_manuscript.tsv` + `pusch_values_used.tsv`) | 232/253 = 91.7% | 14.5% / 23.3% |
+| follow-up clerks-only key (no value from Pusch's table) | 237/253 = 93.7% | 12.7% / 18.6% |
+| follow-up enlarged clerks' key (+ pieces cut with his table) | 238/253 = 94.1% | 12.2% / 18.2% |
+
+The 96.0% of 13 Nov was scored with a merged key built from Pusch's full printed Table 2 (547 entries; Donald E. Pusch, "Kerlérec's Cipher: The Code Book of Louisiana's Last French Governor", *Louisiana History* 49:4 (Fall 2008), pp. 463-480, Table 2 on pp. 477-480 (JSTOR, https://www.jstor.org/stable/25478601)). That key is
+held locally, not committed, because it reproduces his published table (sha256
+`b54686fb9b253cd0f1d089539fe0e4ace3ea4f0f0f949e6550ecc2c4b85cba89`, as frozen in `test/TEST_PLAN.md`). Re-run on
+15 Nov 2026 from the local file it gives 243 of 253 again. Anyone with Pusch's article can re-run it:
+`scripts/rebuild_merged_key.py <table.tsv>` builds the key from `key/pairs_build.tsv` and a table of his entries the
+user supplies (`scripts/build_key.py`, unchanged), checks the sha256 and scores the held-out pages; with our local
+extraction it gives the frozen hash and 243/253 = 96.0% (shuffles max 17.8%). The figure for the committed keys
+alone is 91.7%, as the maintainer found. Caveat as before: the held-out despatch no. 228 was among those Pusch used, so his
+values are not independent of it; the clerks-only key does not use them.
+
+**Reproducing the figures.** `python3 -I targets/kerlerec1759/scripts/reproduce_figures.py` re-runs from files in this
+folder: the hash checks, the four held-out figures above and the coverage and change list for nos. 206, 207 and 215
+(output kept in `test/reproduce_figures_output.txt`). `scripts/make_followup_keys.py` rebuilds the two keys from
+`key/clerks_values.tsv`. `scripts/clerks_segment.py` rebuilds the pairs: basis (a) needs only the transcriptions and
+`key/key_manuscript.tsv` (run without `--pusch`); basis (b) needs Pusch's Table 2 as a local file, which
+is not here. `measure_reading.py` gives the word counts (no. 206 now 371 of 387).
+
+### Using Pusch's table
+
+The merged key of the first test (548 codes: 164 from the clerks' pairs, 384 from Pusch alone) is not in this folder
+because it reproduces most of his published table: Donald E. Pusch, "Kerlérec's Cipher: The Code Book of Louisiana's Last French Governor", *Louisiana History* 49:4 (Fall 2008), pp. 463-480, Table 2 on pp. 477-480 (JSTOR, https://www.jstor.org/stable/25478601). Its sha256 is
+`b54686fb9b253cd0f1d089539fe0e4ace3ea4f0f0f949e6550ecc2c4b85cba89`; on our local copy it scores 243 of 253 on the
+held-out pages (96.0%; 200 shuffled keys, at most 17.8%). To rebuild and re-run it:
+
+1. Transcribe his Table 2 (pp. 477-480) into a plain tab-separated file, one row per code: the code number, a tab, his
+   value as printed (several values on one row separated by commas). No header, no comment lines, no blank lines
+   (`scripts/build_key.py` reads every line as a row). Keep it outside the repository.
+2. Run `python3 -I targets/kerlerec1759/scripts/rebuild_merged_key.py <your_table.tsv>`. It builds the key with
+   `scripts/build_key.py` from `key/pairs_build.tsv` and your table (clerk's value where a clerk's pair exists, Pusch's
+   value elsewhere), prints its sha256 against the frozen value, and runs the held-out test of `test/TEST_PLAN.md`.
+3. Compare the hash. Our table was an OCR extraction in which accented letters print as `?` and code 208 reads *eu* (his
+   prose, p. 469, gives *cu*; we corrected it only after the test). A table typed afresh, with *cu* for 208 or other
+   spelling differences, gives a different hash and may move the score by a group or two; the hash matches only for
+   the same values.
+4. Cite Pusch for every value marked `P` (Pusch only) or `M+P` in the key, and say the key was rebuilt from his table.
+
+`scripts/compare_a_with_pusch.py --pusch <your_table.tsv>` gives the check of the clerks' basis (a) values against his
+table (213 of 257 equal with our copy). Do not commit the table, the merged key or any extracted text of the article.
+
+## Gutter restorations counted as holes (Andrew Beling, 15 Nov 2026, PR #655 thread; applied 1 Dec 2026)
+
+[Contributor's report; the figures are not re-measured here.] After PR #655 was merged, Andrew Beling (with AI agents)
+wrote on the thread (https://github.com/dbourdeau/cyphersolver/pull/655, comment of 15 Nov 2026) that nine words of
+the readings are restorations: each joins letters decoded on two lines across groups lost in the gutter (no. 206
+f. 81v; *moment*, no. 215 f. 111v), the missing piece supplied by sense: sévè[re]s, long[u]es, [pas]ser, mili[t]aire,
+éparg[ne]r, [m]oi, pruden[te], cet[te], [mo]ment. For *longues* and *passer* the digits visible at the line end (25...,
+20) fit the supplied groups (258 u, 20 pas), but neither group is whole. A tenth, chif[f]re (no. 206 l. 4-5), is joined
+the same way. Bracketed and counted as holes on the integration base, he gives: no. 206 271 of 295 (91.9 %; 270 with
+*chiffre*), no. 207 100 of 103 (unchanged), no. 215 178 of 187 (95.2 %). The reading files were not changed by him.
+
+Checked here (1 Dec 2026), files only: `reading_fr_206.txt` prints *longues*, *passer*, *épargner*, *moi*, *cette* and
+*chiffre* without brackets, so these restorations are counted as read in the strict count of record (no. 206 279 of
+295 after 591, no. 215 179 of 187). Not changed here: `reading_fr_*.txt`, `readings/*.md`, `reading_measurements.json`
+and the profile shares stay as they are; bracketing the ten restorations and re-measuring is left to the maintainer and
+the contributor (proposed share change: 206 279 -> 271 or 270, 215 179 -> 178; total 558 -> 549 or 548 of 585).
+
+**Applied, 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026).** The ten restorations are now bracketed as supplied
+text in `reading_fr_206.txt`, `reading_fr_215.txt`, `readings/no206_1759-07-03.md` and `readings/no215_1759-09-17.md`
+(section 2): chif[f]re, sévè[re]s, long[u]es, [pas]ser (the second *passer*, f. 81v l. 13-14), mili[t]aire,
+éparg[ne]r, [m]oi (*comme moi*), pruden[te], cet[te] in no. 206, and [mo]ment in no. 215. The decoded files and the
+English translations are unchanged (the decodes already show the losses as [??]). The reading files are authoritative
+for these words. Recount:
+
+| count | no. 206 | no. 207 | no. 215 | total |
+|---|---|---|---|---|
+| strict count of record, before | 279/295 | 100/103 | 179/187 | 558/585 (0.954) |
+| strict count of record, after | 270/295 (0.915) | 100/103 | 178/187 (0.952) | 548/585 (0.937) |
+| `measure_reading.py`, before | 371/387 | 129/133 | 218/223 | 718/743 |
+| `measure_reading.py`, after | 362/387 | 129/133 | 217/223 | 708/743 |
+
+The strict count is the integration count of 14 Nov (its parser is not in the folder); the after figure is that count
+less the ten words, each of which was unbracketed and counted read, and none of which was among the slip restorations
+already counted as holes (`readings/DOUBTS.md`). `measure_reading.py` (clear lines included) was re-run and
+`reading_measurements.json` regenerated; it moves by nine in no. 206 and one in no. 215, as expected. The decision expected 549/585 (0.938): that is the contributor's nine-word figure, with *chiffre* left
+unbracketed; with chif[f]re, the tenth restoration the decision names, the count is 548/585 (0.937). Class unchanged:
+read in part (it was already under the read bar). Credit: Andrew Beling, with AI agents.
+
 ## Remaining gaps
 
 - Groups lost in the binding gutter at the line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7) - blocker:
   needs-physical-access; no second copy in C13A 41-42; the Library of Congress microfilm (Louisiana Colonial Records
-  Project, reel 48) or the leaves themselves would restore them.
-- Codes 107, 209 and 591 in no. 206 have no value in the clerks' pairs or in Pusch's table - blocker: open-codes;
-  context suggests *surpris*, *ô(ter)* and *retour*/*bord* (`readings/DOUBTS.md`); left as holes.
-- The 124 codes read from Pusch's table alone have no manuscript pair here - blocker: not-attempted; the other
-  glossed Kerlérec despatches that Pusch used (series C13A) are not transcribed here; C13A 41 and 42 are online, the
-  other volumes were not checked.
-- The group 300 at the end of no. 206 f. 81v l. 8 (small, cramped, fully visible) may be the numeral 300 or a code
-  group - blocker: open-codes; numerals and codes cannot be told apart by form in this series.
+  Project, reel 48) or the leaves themselves would restore them. Ten words bridging these losses are restored by sense
+  (Andrew Beling, 15 Nov 2026) and, since 1 Dec 2026, bracketed in the readings and counted as holes (no. 206 270 of
+  295, no. 215 178 of 187; section above).
+- Codes 107 and 209 in no. 206 have no value in the clerks' pairs of twelve glossed despatches or in Pusch's table -
+  blocker: open-codes; context suggests *surpris* and *ô(ter)* (`readings/DOUBTS.md`); left as holes. (591 was settled
+  in the follow-up: *autorité*.)
+- 9 codes (11 groups) of the three despatches still rest on Pusch's table alone (61, 225, 253, 368, 486, 513, 540,
+  580, 666) - blocker: not-attempted; none occurs in the ten glossed despatches transcribed in the follow-up; about 18
+  more glossed despatches listed by Pusch (C13A 39-43, listed in "Follow-up" above) are online and not transcribed.
+- The group 300 at the end of no. 206 f. 81v l. 8 (small, cramped, fully visible) may be the numeral 300 or code 300
+  (*France*, now attested five times in the clerks' glosses) - blocker: open-codes; numerals are also written plainly
+  among the code groups in these letters (5, 15, 23, 40, 600, each followed by a clear word), so form does not decide.
+- No. 72 (C13A 39 ff. 105v-106v) only half transcribed; the follow-up transcriptions had one full pass plus a digit
+  check on every 3/5/7, not two independent passes - blocker: not-attempted.
 
 ## Escalation
 
@@ -202,4 +397,7 @@ Checked when pull request #586 was integrated (round 13).
 - [x] known-keys: Pusch 2008 Table 2 compared code by code with the clerks' pairs and used for the remaining codes.
 - [ ] print: Pusch 2008, Villiers 1904 and the MPA vol. 5 calendar checked; Gourmelon 2003/2004 not read.
 - [x] key-rebuild: 452 group pairs, 164 codes, from the clerks' glosses; held-out test passed.
-- [ ] retry: the three unknown codes and the gutter losses need another source (microfilm or the leaves).
+- [x] key-rebuild, follow-up: ten more glossed despatches (5,001 groups), pieces cut from clerks' evidence alone;
+  1,057 of 1,068 groups now on clerks' values; held-out 93.7% with no value from Pusch's table.
+- [ ] retry: codes 107 and 209 and the gutter losses need another source (more glossed despatches, microfilm or the
+  leaves).

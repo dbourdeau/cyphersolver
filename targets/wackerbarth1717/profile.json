@@ -127,7 +127,7 @@
   "diacritics": {
    "used": false
   },
-  "key_order": "unknown",
+  "key_order": "partly alphabetical",
   "notes": "One key in both volumes: key c (glosses of Loc. 00713/01) and K1715 (glosses of Loc. 00712/05) agree on 43 of their 47 common numbers by the verifier's comparison (the contributor counted 47 of 50), share 150, 168 and 700, and each reads the other volume's letter (verification, 12 Nov 2026). The four that differ: 20 (ee / b; b is right), 71 (y / i; the training glosses have y in all 8 cases, so s15_key.tsv's 'i' is a slip), 77 (ss / s), 97 (m / la). Key c's 103 = 'les' reads 'le' in Relation XXII ('le comte de Sinzendorf'). S1 is not the Flemming key K0 (Loc. 00675/10, view 0080), nor its shifted variant, nor Wackerbarth's 1703 key (contributor's comparison). The volume's Nov.-Dec. 1717 letters use another key (S2 = K0); they are outside this entry. By the contributor's report of A.-S. Rous's paper (not opened here), she describes the 1717 system as substitution in 1-3 digit numbers, mostly 2, with 355 and 1000 in the nomenclator."
  },
  "conditions": {
@@ -453,12 +453,29 @@
    "total": 127,
    "tokens_open": 116
   },
-  "human_check": {
-   "date": "2026-11-11",
-   "by": "Brice Dudout",
-   "passage": "letter of 20 Nov. 1715: nine doubtful digits on views 0380-0387 (blind plate W1 of digit shapes, two controls)",
-   "result": "corrected",
-   "note": "shapes of digits only, not words or key values: three digits corrected (28 to 25 twice, 16/26 to 66), six first readings confirmed, both controls passed; by the contributor's record. No person has read a passage of the readings against the scans."
-  }
+  "sign_check": [
+   {
+    "date": "2026-11-11",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring"
+    ],
+    "signs_checked": 9,
+    "controls": 2,
+    "controls_passed": 2,
+    "as_transcribed": 6,
+    "corrected": 3,
+    "unresolved": 0,
+    "not_counted": 0,
+    "rule": "NOTES, Sign check W1 (letter of 20 November 1715); sign_check/sheet-W1-rule.md, written and hashed 11 Nov 2026 before the sheet was built",
+    "rule_hash": "463ae30674278151f9b0acee6fb8fb5fc541545c21862027ad12f3f7dcf16402",
+    "sheet_faults": "one frame re-set before any answer was exported; no thumbnail found faulty",
+    "note": "Sheet W1, letter of 20 November 1715 only. Digits whose answer changes the class of a word. The checker is the contributor of the reading. Answers: sign_check/sheet-W1-answers.json (exported 2026-11-11T21:50:19Z); results: sign_check/sheet-W1-results.tsv. Three digits corrected (embrasser, mal, beaucoup now sure). Recorded until 19 Nov 2026 as outcome.human_check; moved here because an AI model built and scored the sheet."
+   }
+  ]
  }
 }

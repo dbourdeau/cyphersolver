@@ -60,6 +60,17 @@ after the 1766 riots and the Jesuit expulsion of April 1767.
 
 Full letter text: `READING.md`.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py lucini1767` apply the key as `decrypt.py` uses it (Lasry's DECODE key file
+with the five values changed or added here: 63 = se, 03 = chi, 8061 = qual, 8099 = zion, 8700 = anno) to `cipher.txt`,
+with decrypt.py's parse (5 a null, four digits after an 8, otherwise two), and compare it with the cipher passage of
+`READING.md` (the sentence in italics). The clear text of the letter is left out on both sides. Result: all 20 words
+of the passage that the key covers are the key's output, letter for letter (61 of 61 valued groups); the one other
+word is the open code 8107, a hole in the reading. No bracket was needed and `READING.md` is unchanged. The check is
+a weak one here: the passage is 62 groups long, and five of the key's values were fixed on this same passage, so it
+shows that the reading adds nothing to the key's output, not that the key is right.
+
 ## Sources and files
 
 - `decode/`: DECODE record pages and metadata for R120 and R121, MEG's transcription (`DOC_R120_D2343`), Lasry's key
@@ -76,4 +87,15 @@ Contamination: Lasry's key was public on DECODE (logged-in attachment) and was u
 R120 passage, the code identifications and the corrections are new here.
 
 **23 Oct 2026, verification 5 (plain bar; research/reading_audit/VERIFY5_BRIEF.md)**: the sweep had scored decrypt_output.txt, the raw group decode. READING.md is the reading; a '## Reading' heading now marks its body (clear text from MEG's transcription with the deciphered closing passage): plain 0.771, explicit 0.914. 8107 stays open; the sentence runs on to a leaf not imaged. Rescored with research/reading_audit/v2_score.py (plain word-list share and explicit-hole share); both figures are in each entry's reading_review note. Keeps read.
+
+## Read share over cipher words only (16 Nov 2026)
+
+README Conventions (16 Nov 2026): the read share counts the words written in cipher only. The cipher is the one
+passage set in *italics* in `READING.md` (the last sentence, *tumulti interni … in diversi*); the clear Italian of
+pp. 1-4 is left out.
+
+- R120: 0.99 -> **0.952** (20 of 21 cipher words). The one hole is code 8107. The `[…]` after the passage is the rest
+  of the sentence on the next leaf, which DECODE did not image: it is not on this document's pages and stays out of the
+  count (reading it would need the next leaf from the archive; see Result above). Whole letter, clear included, not the measure: 0.99.
+- Class unchanged: **read** (20/21 meets the 95% bar). The token figure, 81 of 82, is unchanged.
 

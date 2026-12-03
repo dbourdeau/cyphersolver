@@ -1,16 +1,16 @@
 # Contributing
 
 This repository is a shared ledger of historical ciphers: what has been deciphered, by whom, and how. The site is
-<https://dbourdeau.github.io/cyphersolver/>; the page for contributors is
-[contribute.html](https://dbourdeau.github.io/cyphersolver/contribute.html), and everyone credited so far is on
-[contributors.html](https://dbourdeau.github.io/cyphersolver/contributors.html).
+<https://cyphersolver.com/>; the page for contributors is
+[contribute.html](https://cyphersolver.com/contribute.html), and everyone credited so far is on
+[contributors.html](https://cyphersolver.com/contributors.html).
 
 ## Six kinds of contribution
 
 | Kind | What to send | Issue form |
 |---|---|---|
 | A solution to a cipher in the ledger | target, documents covered, key, decipherment against the ciphertext, how the key was obtained, prior publication | [Solution](https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml) |
-| A fuller reading of a partial one | the write-up and the gap (from its NOTES.md `## Remaining gaps` or [contributors.html#further](https://dbourdeau.github.io/cyphersolver/contributors.html#further)), the value or reading you propose, the evidence for it | [Fuller reading](https://github.com/dbourdeau/cyphersolver/issues/new?template=further-reading.yml) |
+| A fuller reading of a partial one | the write-up and the gap (from its NOTES.md `## Remaining gaps` or [contributors.html#further](https://cyphersolver.com/contributors.html#further)), the value or reading you propose, the evidence for it | [Fuller reading](https://github.com/dbourdeau/cyphersolver/issues/new?template=further-reading.yml) |
 | A new unsolved cipher | archive, shelfmark, folio, image link, date and correspondents if known, what you know of its status | [New cipher](https://github.com/dbourdeau/cyphersolver/issues/new?template=new-cipher.yml) |
 | A new cipher with its solution | both of the above; say whether an unpublished result may be shown in full | [New cipher with solution](https://github.com/dbourdeau/cyphersolver/issues/new?template=new-cipher-solved.yml) |
 | New ciphers found and vetted by your AI | the sweep folder your agent wrote from `research/SWEEP.md` (what it searched, each ciphered item found; an empty search counts), or the vetting file it wrote from `research/VET.md` (a verdict with its evidence for each lead) | [Leads from an archive](https://github.com/dbourdeau/cyphersolver/issues/new?template=lead-sweep.yml) |
@@ -31,7 +31,7 @@ reading is accepted, it must show for each document (George Lasry, 22 Oct 2026):
    place (`[...]`, `[?word]`, `[47]` for an unidentified code). A few holes are fine; holes in almost every sentence
    are not, and mean the transcription or the key needs another pass against the images.
 2. **An English translation** of those sentences, with the same holes. Not needed if the plaintext is English.
-3. The decryption itself, line by line against the transcription, so the reading can be checked.
+3. The decryption itself, line by line against the transcription, so the reading can be checked. It is the unedited output of the key; anything the reading changes or supplies beyond it is marked in the reading (README Conventions, 16 Nov 2026).
 
 A document counts as read only when 95% of its words read as sense (the README read bar); one that builds coherent
 sentences under that is marked "read in part". Holes are counted by words: `[...]` is one unread word, and a hole that
@@ -53,6 +53,39 @@ language. Then look at where the result stops making sense: those places often r
 in the key. Check them against the images, correct the labels or the key, decrypt again and repeat until the
 sentences hold. Mark every value the model proposed from context alone as doubtful (`[?word]`) until it holds at every
 occurrence or a contemporary text confirms it. Record each round, failures included, as a solution step.
+
+**Doubtful signs are checked, not carried (20 Nov 2026).** Write down every sign you were unsure of while
+transcribing. If a model made the first pass, ask it to list its doubts: in our first CTTS pilot (Bordeaux 1653) every
+error left after correction was one the model had flagged and nobody had checked. Settle each doubt against the sign
+enlarged with no overlay, against the decoded text, and against an independent transcription where one exists. List
+them in the target's NOTES.md under `## Transcription doubts`
+(`- <sign> (<where>) - read: <reading>; checked: image, decode[, transcription]; <evidence>`, or `- none: <why>`). A
+doubt that stays unresolved keeps its mark (`?52'`, `[4]`). Editing boxes in a tool such as CTTS gives a usable file;
+the checks are what make the transcription accurate (README Conventions).
+
+## Held-out tests and the freeze registry
+
+A held-out test means something only if its files were fixed before the measurement (`tools/holdout/README.md`). Issue
+[#1023](https://github.com/dbourdeau/cyphersolver/issues/1023) is the project's freeze registry. A comment
+carrying a manifest hash, posted and never edited before the result, shows from GitHub's own time that the files were
+fixed before the result was public; with rebase merges, which rewrite every commit, it is the one route that survives a
+merge for contributors. It cannot exclude a trial run before the freeze, and a local manifest is only a notice until its
+files land in a pull request. The rule (decision by Daniel Bourdeau, 28 Nov 2026, written here 1 Dec 2026):
+
+- **One freeze per comment, never edited.** Each result links its freeze by the comment's URL, so two freezes in one
+  comment would share one link. `check.py --online` reads edits from GitHub's edit history: a comment edited at or after
+  the result leaves the order unverified.
+- **Posted before the run**, with the committed manifest path (`targets/<t>/verification/MANIFEST_vN.sha256`) and the
+  manifest's full SHA-256. Before a target folder exists, name the path once the folder is in a pull request.
+- **Say what will be run**: the exact command, and the hashes of the script and of the input. A manifest that replaces
+  an earlier one keeps the superseded manifest and names it inside the new one.
+- **Results go in the pull request, not in the registry**: the result, the manifest and every file it names are committed
+  with the pull request that reports it, and the registry gets at most one line linking that pull request. That keeps
+  the registry easy to scan.
+- **Format.** A freeze made with `tools/holdout/freeze.py`, with its `PROTOCOL_vN.json` and the committed manifest
+  path, is checked by `python tools/holdout/check.py --online`; pass the comment's URL to the measurement with
+  `measure.py PROTOCOL_vN.json --issue-comment=<URL>`. Entries in another format (a manifest listing, `shasum`, a
+  contributor's own kit) are welcome as notices: `check.py` can verify them once they come in the `tools/holdout` format.
 
 ## Searching an archive with your AI
 
@@ -111,6 +144,16 @@ Conventions). In short:
   transcription and decryption file of every document, and the key file, in `profile.json` `outcome.texts` /
   `outcome.key_file` (see `docs/_texts.py`); the site shows them in a "Full texts" section.
 - Large images stay out of git; link them (Gallica, DECODE, the archive's viewer) or describe where they are.
+- **Conditions of use of the images.** Read the conditions that came with the images before you give them to an AI
+  assistant. Reproductions ordered from an archive or its photographer often carry conditions, and an image whose
+  reuse terms you have not confirmed is linked, not committed. Say in the pull request what conditions came with the
+  images and who agreed to them. Two cases reported to us (issue #754): the Archivio Apostolico Vaticano's reproduction
+  office, asked on 17 Nov 2026 whether copies ordered from it could be analysed with an AI assistant, quoted § 6 of its
+  order form, which forbids using the reproductions "per processi di elaborazione, analisi o archiviazione tramite
+  sistemi di Intelligenza Artificiale", not only for training (this is the wording of its e-mail of 17 Nov 2026; the form
+  itself has not been seen, and AAV images reached through DECODE come under DECODE's own terms, which have not been
+  checked); and a Casanatense reproduction ordered from the library's photographer, "for private study only" and not to
+  be republished, where whether AI reading is within that was not asked.
 - Leave the generated files alone (`docs/*.html` built by `docs/_build_site.py`, `docs/search.json`,
   `docs/pages.json`, `docs/writeups.html`). They are rebuilt when the contribution is merged.
 - Say in the description how you want to be credited (full name, initials or a handle, and a link if you like).
@@ -143,7 +186,11 @@ Each target's `profile.json` carries `outcome.credits`: who contributed and in w
 cipher with solution, verification, key or decipherment used, prior solution, key corrected, transcription,
 identification, pointer). The ids are in [contributors.json](contributors.json). `outcome.provenance` says whose result
 it is: `project`, `contributed` or `mixed`. The write-up's credits line, the contributors page and the front page's
-top contributors are all built from these fields. `docs/_check_profile.py` checks them.
+top contributors are all built from these fields. `docs/_check_profile.py` checks them. When a folder comes from
+someone's lead (its documents are in the lead row, shelfmark and folios, and the lead is older than the folder), the
+person writing the folder adds the finder's `new cipher` credit, and the maintainers check it at the merge; there is
+no such credit when those documents were already in DECODE, the catalogue, a lead or a target, or deciphered in print
+or on Cryptiana, before the lead (issue #969).
 
 Results contributed from outside are marked as such and are kept out of the figures for the study of how language
 models perform against historical ciphers (`docs/_export_profiles.py` leaves out `contributed`, flags `mixed`).

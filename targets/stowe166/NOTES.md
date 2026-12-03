@@ -132,9 +132,16 @@ Then in clear: "The King hath a disposition to geue him the Gouernment of Prouen
   were not seen. So the originals in the State Papers carried a decipherment that Love could read.
 - HMC, *Calendar of the Salisbury MSS at Hatfield*, part IV (1892; archive.org `11576077bsb`). pp. 559–560 print a
   different Edmondes letter, "From the Camp before Laon, 9 July 1594" (unsigned, endorsed "Mr. Edmunds"). Its cipher is
-  printed undeciphered, as letter strings and numbers ("fxxw bfza blhk…", "4S", "300", "800", "26"). That is not
+  printed undeciphered, as letter strings and numbers ("fxxw bfza blhk…", "4S", "300" twice, "26"; an earlier state of
+  this note had "800" for the second 300, corrected 15 Nov 2026 on the page image). That is not
   the sign alphabet of Stowe 166, so it is not one of our six letters. p. 371 (Fontainebleau, 18 Sept 1593) and
-  pp. 620–622 (Sept 1594) are other Edmondes letters. None of our passages is in the volume.
+  pp. 620–622 (Sept 1594) are other Edmondes letters. None of our passages is in the volume. That letter is now
+  [`targets/edmondes1594/`](../edmondes1594/) (Andrew Beling, with AI agents, pull request #666): a letter cipher of shifted
+  alphabets, read in part from the print.
+- Pointer, not verified here (Andrew Beling, comment on pull request #666, 15 Nov 2026): TNA SP 78/33 f. 349v, the
+  received original of the despatch of 13 July 1594, carries a decipherment of 1594 between the lines of its cipher
+  passage (our R7774). Seen in passing by the contributor's AI agents in State Papers Online (licensed, saved at the
+  Library of Congress); not collated with our reading. It would be an outside check of R7774.
 - *List and Analysis of State Papers Foreign* (HMSO, vols 3-5, 1591-94) calendars SP 78, where Edmondes's originals may sit (Stowe 166 holds his own papers). It is in copyright, not on archive.org, and BHO carries it only as premium content. Not grepped.
 - No decipherment on the leaves: no interlinear readings and no key filed with the volume.
 
@@ -203,6 +210,22 @@ Re-checked against re-fetched DECODE images (R7774, R7775; `img/`, git-ignored):
   Birch 1749 print no decipherment that names them; CSP Foreign / List and Analysis 1592-94 is in copyright and not
   online; Butler's pages (which would show his readings) are blocked here.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py stowe166` apply the key table of `texts/key.md` to `f59_r7772.txt` (one sign,
+one letter, word division kept) and compare it with the "R7772 f. 59" line of `reading.txt`. Only f. 59 is replayed:
+it is the one passage written down sign by sign (see "14 Nov 2026: full-texts audit" below for the other five). The
+second values the key table gives are declared as polyphony: б "g (also a)", ш "d, u/v". Result: all 26 cipher words
+and all 126 signs are the key's output once those two declared second values are allowed; 17 words (65.4%) and 115
+signs (91.3%) are the first value. The nine words that need a second value are *and*, *consequence*, *nourished*,
+*appertaine*, *place*, *constable*, *haue*, *gouerment*, *younge*. No difference is left unmarked, and no bracket was
+added to `reading.txt`. Two things the replay shows. In this passage б is a six times (*and*, *appertaine* twice, *place*, *constable*,
+*haue*) and g three times (*pretending*, *gouerment*, *younge*), and the key's first sign for a, δ, does not occur: on
+f. 59 "also a" is the commoner value of б. And ш is u five times (*consequence*, *nourished*, *haue*, *gouerment*,
+*younge*) against d three times (*and*, *nourished*, *pretending*). The check is weak in one
+respect: the transcription was made with the key in hand, so it tests the three files against each other, not the
+reading of the signs on the image.
+
 ## Remaining gaps
 - person code signs 9, n, 4̇, £/£2, o (11 signs) and the sign "3:" on f. 109v - blocker: no-key-material; no key with a name table survives (known keys checked), the context fixes only "Soissons?", "Montpensier?", "Guise?", "the King?"; Butler 1913's page text, which would give his reading of them, is blocked here (HathiTrust IP block; a browser elsewhere can read seq 94, 104, 198)
 
@@ -213,3 +236,16 @@ Re-checked against re-fetched DECODE images (R7774, R7775; `img/`, git-ignored):
 - [x] print: done 2026-09-30. Butler 1913 prints R7770, R7771, R7772, R7773 and R7775 with the cipher deciphered (nos. XVIII, XXI–XXIII, LXVI; shown from HathiTrust's page-level word data, page text not seen), but not R7774. Love 2001 quotes the f. 50 and f. 60v passages from the letters as received. Birch 1749 (three texts) and HMC Salisbury IV have none of them. List and Analysis vols 3–5 remain unseen (in copyright). (2026-09-21: blocked; HathiTrust Cloudflare 403, Google Books captcha)
 - [x] key-rebuild: substitution key rebuilt from the/of/to and long words across the six records
 - [x] retry: 3 Oct 2026, R7774 and R7775 re-read from the images (line 1-2 of f. 109v added, "carryinge"); 2 Oct 2026. R7772 images re-fetched from DECODE; f. 59 re-read with the full key and read in full (one new sign, | = q); the person signs regraded: f. 59 has none, the lone "9:" before f. 58v stays a mark or Soissons (Butler p. 56 has no "Soissons")
+
+## 14 Nov 2026: full-texts audit, the missing transcription
+
+R7770, R7771, R7773, R7774 and R7775 were listed without a transcription. In order: (1) the folder has
+a sign-by-sign file only for f. 59 of R7772 (`f59_r7772.txt`); `reading.txt` is plaintext and `validation.tsv` is
+the f. 59 pairs; (2) the five DECODE records (public API and record pages) carry images only; (3) the images could
+not be fetched: DECODE serves the images of this record only to a signed-in session (an anonymous request to `decrypt-custom/filesrv` returned the `forbidden.png` placeholder, 17,947 bytes; the 200 px thumbnails are public and useless for signs). No DECODE session is available in this checkout and the images an earlier session fetched were git-ignored and are gone. The cipher lines were not rebuilt from `reading.txt` with the key: that would be a
+re-encipherment, not the cipher as written (the key has homophones and variant forms). So `transcription_missing`
+is recorded on the five entries. What unblocks it: the images through a DECODE account; the signs are those of
+`texts/key.md`, so each passage can be transcribed and checked by decoding against `reading.txt`.
+
+This matters more here than for the sibling targets: the key was recovered from the ciphertext, and five of the six
+records still show no ciphertext in the repository.

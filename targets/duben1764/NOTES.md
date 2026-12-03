@@ -1,6 +1,7 @@
 # duben1764: C.W. von Düben's code letters to Gyldenstolpe and Lovisa Ulrika, 1764-1765
 
-Status: in progress
+Status: in progress (no write-up page yet: the target is not finished, see Remaining gaps; catalogue 1616 narrowed on
+27 Nov 2026 to the Chiffer n:o 1 letters with no period decipherment found; a page will be owed when the target is closed)
 
 Unsolved Catalogue no. 450. Riksarkivet, Kungliga arkiv, Drottning Lovisa Ulrika, Utgångna skrivelser,
 SE/RA/710003/02/008/b/K 259 ("Lovisa Ulrikas hemliga korr. m.m.", 1752-1773 spridda år), 223 images,
@@ -140,31 +141,75 @@ Catalogue 450: Frederick II's letter of 3 March 1765 in this group is printed in
 vol. 24, no. 15458. That covers one letter only. Düben's own code letters (systems A and B above) are not affected. Next:
 identify which K 259 images hold the 3 March 1765 letter and compare them with the PC text as a crib for its system.
 
+## Decrypt audit, 16 Nov 2026
+
+The audit (`research/decrypt_audit/`) applied the system B key to the two system B transcriptions and compared the letters with the text listed as the reading: 5 Oct 1764, 74 of 358 words depart (21%); 31 Dec 1764, 40 of 501 (8%); together 114 of 859. The system A texts and the 1771 fragments were not compared by the script. Each gap was traced to its groups with a snippet that decodes whole groups with `dudout/c04/key_systemB_c04.json` (the key the script itself chose as the best fit for both texts).
+
+- What is compared is not a reading made from the key. For both letters the profile's `reading` is the transcription of the clear of the time (`tx/p1764-10-05.final.txt`, image 120; `dudout/c04/frozen/127-128_final.txt`, images 127-128), and the key was rebuilt from those clears. A departure therefore marks a place where the partial key does not regenerate the clear; nothing in the clear was changed to fit a decode, and no letter was found changed without a mark.
+- Audit artefact. For 5 Oct the script used "longest match" on the characters: a group that the key lacks was cut into shorter signs (644 became 6, 4, 4 = "res os os"; 333 became 3, 3, 3 = "ne ne ne") and the line labels "119L.01" were read as groups (119 = "r"). For 31 Dec it split on spaces and dropped every group written with a mark (774' = "roi", 724' = "tion", 514?). With whole groups and the marks removed the figures are 76 of 358 (44 gaps) and 28 of 501 (19 gaps).
+- Key partial, as recorded. Of the 44 gaps of 5 Oct, 18 touch a group with no value in key c04 (644, 180, 36, 734, 333 three times, 145, 209, 635, 566 twice, 397, 349, 728, 562, 552, 413, 438; 25 of the 821 groups have no value), e.g. 119L.06 "con 333 el" under "façon dont elle". Of the 19 gaps of 31 Dec, 2 do (481 150 761 under "Novembre"; 236).
+- Key value shorter than or different from the clear: 9 gaps of 5 Oct and 4 of 31 Dec touch a group whose key value is empty, and 12 and 11 a group with a value that does not give the clear's letters. Examples: 387 = "on" where the clear has "l'honneur" (three times); 24 = "" where the clear has "be" (besoin, absorbe, beaucoup twice); 398 320 510 = "effi fi a" under "efficace". Some are the cipher and the clear differing in wording, as `dudout/c04/README.md` already says: 122L.04 the cipher gives "pro cu re[r]", the clear "accorder"; 118.03 the cipher repeats "pro pre".
+- Transcription doubt: 5 gaps of 5 Oct and 2 of 31 Dec touch a group marked "?" in the transcription and no group without a value (118.01 "501?" under "jus[tice]").
+
+Nothing was changed in the key files. The values that the clears suggest for 24, 333, 387 and 566 are in no file of this folder (the alignment table `dudout/c04/align_121-124L_to_127-128.json` gives 24 as empty and 333 as null), so they were not added. The figures are the same after as before. The file listed as the decryption of 5 Oct, `dudout/decode_1764-10-05.txt`, is the decode under the frozen key c03 of 12 Nov; no decode of that letter under c04 is in the folder. `outcome.method_basis` in the profile still describes only the 1771 fragments. Not checked: the system A texts, the transcriptions against the images, and which of the "value" gaps are key errors and which are differences between the cipher and the draft.
+
+Marked on 16 Nov 2026: nothing. Both published texts are the clears of the time, so no word was marked inside them, and the four values the clears suggest (24, 333, 387, 566) were not added to any key. The one-line header saying that each file is a contemporary clear and not the output of the key was not added either: `tx/p1764-10-05.final.txt` and `dudout/c04/frozen/127-128_final.txt` are both listed with their SHA-256 in the pre-registration lists (`dudout/frozen/SHA256SUMS-PREREG`, `dudout/c04/frozen/SHA256SUMS-PREREG`), their hashes match today, and a header line would break that match. What each file is stands here and in the profile labels instead: the key's own output is `dudout/decode_1764-10-05.txt` (key c03) for 5 Oct 1764 and `dudout/c04/decode_121-124L_key_c04.txt` (key c04) for 31 Dec 1764. There is no write-up page.
+
 ## Remaining gaps
 
-- System A (6 Mar 1764, 15 Nov 1765): both letters were deciphered at the time and key_c01 decodes both (14 Nov section). Open,
-  all workable: the strict word count and English translation of each period decipherment (the 102R-103L.08 part of the clear
-  for 6 Mar; the gloss for 15 Nov, rearranged to the cipher's order with key_c01), then `outcome.texts` entries; locating the cipher
-  of the rest of the 6 Mar clear (103L.08 on: 100R-101L is a candidate); key_c01 is partial (197 groups with a value; 58 of the
-  169 group types of 101R have none) and some values are mis-cut by the alignment ("kie" = je, "limp", "sama", "ontje");
-  two group readings doubtful on the images (101 L09 last group 187 or 184; 96 L02 409 or 609). Identify the writer "C. F." of
-  15 Nov 1765.
-- System B: done for the two letters of the Chiffer n:o 2 folder (key rebuilt and tested on 12 Nov, re-tested and
-  completed on 13 Nov against the clear on 127-128; see the 12 and 13 Nov sections below). Open: the 12 key tokens with no
-  value (dates, 236, 339, 55, 234) and the single-occurrence values of key c04, which no further text tests.
-- Chiffer n:o 1, 15 June 1764 (108R-110R): done through its clear 109R-110L (14 Nov, PR #582; strict 337 of 342 words). Open,
-  workable: the end of the cipher on 110R is not in the frozen transcription; 74 groups differ between the two passes.
-- The other letters of Chiffer n:o 1 (inventory in `dudout/system_a/INVENTORY_chiffer1.md`), workable from the online images:
-  15 May 1764 (104R or 105R-108L; clear 106R-107L), 20/31 Aug 1764 (110R-115; clear 116-117), 100R (perhaps the rest of
-  6 Mar), and the two without an identified clear, 87-89 (value profile unlike system A) and 90R-93L (94-95, a clear
-  letter of 30 Jan, may belong to one of them).
-- Read the other clear pages for any that is a true decipherment (no compositional corrections).
+Each line names its blocker (README Conventions; types in `docs/_check_writeup.py`). Rewritten 27 Nov 2026 at the merge of
+PR #759, from the sections below; nothing in it is new evidence.
+
+- *Closed 2 Dec 2026 (issue #1160): the cipher of 6 Mar 1764 after 103L.08 is in this volume, on 104R-105L (section of 2 Dec
+  2026 at the end). Until then this line said it was not in the volume ("104R opens a letter of its own"), which was wrong.*
+  Both system A letters of the old catalogue 1616 are read through their decipherments of the time: 6 Mar 1764 in full
+  (101R-102L, 321 of 321 cipher words, and 104R-105L, 304 of 304 words of the clear), 15 Nov 1765 359 of 360.
+- System A, 15 Nov 1765, the writer "C. F.?" - blocker: needs-physical-access; the monogram does not identify him and no other
+  source in this volume names him, so it needs another source.
+- System A key (key_c01 and key_c02) - blocker: open-codes; both letters of catalogue 1616 read through their period
+  decipherments, only key values stay open. key_c01 gives 0.452 / 0.464 of their cipher words (sure groups only), 0.548 /
+  0.586 with the 38 values of `sysA_1616/close1616/key_c01_plus_1616.json`; key_c01 is partial (197 groups with a value)
+  and values recur that are not unanimous (448 on, 351 kie, 581 sama, 423 mes, 106 aj, 396 limp, 352 ontje, 397 lo, 494 so).
+  Not settled: 125R.13 (seven groups no gloss covers and the key does not read), 126.12 (533 and 212 no value), group 400
+  (dropped as empty in key_c01; key_c02 reads it "la"); two group readings doubtful on the images (101 L09 last group 187 or
+  184; 96 L02 409 or 609).
+- System B, 5 Oct and 31 Dec 1764 - blocker: open-codes; both letters are read through their clears, only key values stay
+  open. Done for the two letters of the Chiffer n:o 2 folder (key rebuilt and tested on 12 Nov, re-tested and completed on
+  13 Nov against the clear on 127-128; see the 12 and 13 Nov sections below). Open: the 12 key tokens with no value (dates,
+  236, 339, 55, 234) and the single-occurrence values of key c04, which no further text tests.
+- Chiffer n:o 1, 15 June 1764 (108R-110R) - blocker: not-attempted; workable from the online images. Done through its clear
+  109R-110L (14 Nov, PR #582; strict 337 of 342 words). Open: the end of the cipher on 110R is not in the frozen
+  transcription; 74 groups differ between the two passes.
+- Chiffer n:o 1, 15/4 May 1764 (105R, 106L, 107R, 108L line 1) - blocker: open-codes; the text is read, only key values and
+  doubtful groups stay open. Done through its contemporary decipherment 106R-107L (17 Nov, `sysA_1616/may1764/`; 415 of 418
+  words sure, 0.993), after key_c02 passed its pre-registered test there. Open: 58 cipher groups stay marked doubtful;
+  key_c02 decodes about 0.80 of the clear's letters.
+- Chiffer n:o 1, 104R-105L: the second part of the 6 Mar 1764 letter (not a letter of 15 May; 2 Dec 2026, issue #1160) -
+  blocker: open-codes; the text is read through its period clear 103L.08-103R.13 (304 of 304 words), only key values and
+  doubtful groups stay open: key_c02 gives 232 of the 304 words sure (0.763; `maint_2026-12-02/`); 24 of 557 groups have no
+  value in key_c02 (e.g. 429, 539, 603); 105L05 g1-g8 and 105L07 blotted and overwritten; the Swedish text below 105L.14
+  and the margin of 105L are not transcribed.
+- Chiffer n:o 1, 90R-93L (undated) - blocker: open-codes; the letter reads, and the open values are still workable (a period
+  clear would settle most of them). Read in part with key_c02, no period clear found (`sysA_1616/letter90/check_c02/`; 641
+  sure and 93 probable of about 858 words, sure 0.747). Open: words on values read by sense here and never met in a clear, on
+  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment.
+- Chiffer n:o 1, 20/31 Aug 1764 (cipher 112L, 114R, 115, 112R top) - blocker: not-attempted; workable from the files in the
+  folder. The contemporary decipherment 116-117 is transcribed twice and key_c02 was tested on it (FAIL at the 0.85 bar,
+  `sysA_1616/aug1764/`). English translation of the clear made from its transcription at the PR #1022 integration (27 Nov
+  2026, `sysA_1616/aug1764/translation_116-117_en.md`; no image check). Open: no strict count or summary of the letter through
+  its clear.
+- Chiffer n:o 1, 87-89 - blocker: not-attempted; workable from the online images. Not system A (key_c01 and key_c02 give no
+  French on 87L; other hand); no clear identified (94-95 may belong to it); the tables at 218-220 are range-checked only.
+- Other clear pages of the volume - blocker: not-attempted. Read them for any that is a true decipherment (no compositional
+  corrections).
 
 ## Escalation
 
 - Siblings: the clear pages filed with the ciphers are decipherments for 96 (97R-99L), 6 Mar 1764 (102R-103R), 5 Oct
   1764 (120) and 31 Dec 1764 (127-128); the earlier "no fit" for 6 Mar and 5 Oct is withdrawn. 109R-110L is the decipherment of
-  15 June 1764 (PR #582). The other clear pages (106R-107L, 116-117, 94-95) are not yet checked.
+  15 June 1764 (PR #582). The other clear pages (106R-107L, 116-117, 94-95) are not yet checked. *27 Nov 2026 (merge of
+  PR #759): since then 106R-107L was shown to be the decipherment of 15/4 May 1764 and 116-117 that of 20/31 Aug 1764
+  (17 Nov sections); 94-95 is not the decipherment of 90R-93L; whether it belongs to 87-89 is open.*
 - Known keys: the three tables at 218-220 were checked by value range only; a group-by-group test is
   still to do once some values are known.
 - Print: no edition found (web search 26 Oct 2026); check Svenska Akademiens Handlingar 29 and the
@@ -393,3 +438,223 @@ Checked by the project on the merged files; the contributor's section above is u
 The target stays **Status: in progress**: the strict counts and translations of the 6 Mar 1764 and 15 Nov 1765
 decipherments, the letters of Chiffer n:o 1 with a filed clear (15 May, 20/31 Aug 1764, 100R) and the two without one
 (87-89, 90R-93L) are all workable from the online images. No page yet.
+
+## 14 Nov 2026 (third contribution) — catalogue 1616: the two system A decipherments counted and translated; 100R is the end of letter 96 (Arya Sanketbhai Patel)
+
+Files in `sysA_1616/` (README there). Images used: Riksarkivet IIIF A0073297_00100-00103, _00124-00126 at full size;
+_00087, _00090, _00104 at 1800 px.
+
+- **Prior art** (web search 14 Nov 2026: Düben / Gyldenstolpe / Panin / Lovisa Ulrika / cipher 1764, cryptiana, DECODE):
+  no printed edition or calendar of either letter found; nothing on cryptiana. Same result as 26 Oct.
+- **6 Mar 1764 read through its clear of the time** (`sysA_1616/reading_1764-03-06.md`): the clear 102R-103R compared
+  with the images line by line, agrees with `tx/p1764-03-06.txt`. Strict count 622 words, one doubtful ("la", 103R.03,
+  overwritten): read share 0.998. English translation and summary there. key_c01 places all 33 number lines of
+  101R-102L in order against the clear, from 102R.01 to 103L.08 "Il reitera a" (`decode_1764-03-06_key_c01.txt`).
+- **The cipher of the rest of the 6 Mar letter (103L.08-103R.13, 304 of the 622 words) is not in the volume as far as
+  checked.** 102L ends mid-sentence with blank paper below. 100R, the candidate named above, is not it (next point);
+  87, 90R and 104R each open a letter of their own. That part survives in its clear only.
+- **100R is the end of letter 96** (the training letter of key_c01): new transcription `sysA_1616/c100R_letter96_end.txt`
+  (11 lines, 197 groups, one pass). 97L ends "...453.630.497" and 100R begins "453.630.498" (the last groups repeated at
+  the head of the page). Decoded with key_c01, 100R reads as the last 98 words of the L096 clear in order ("[ni trop] peu,
+  et justement ce qu'il faut pour ne pas donner de l'ombrage aux autres Ministres ... realiser les promesses de Fersen et
+  de Hermanson, il ne faut qu'un mot pour me mettre au fait ... que des fausses demarches"). check2.py (seed 1616):
+  0.529 against that tail, 200 permuted keys max 0.094; against the 6 Mar clear after 103L.08 0.038 (controls max 0.040).
+  The tail was part of the clear the key was aligned to; the 100R groups were not. No bar set beforehand; run after the
+  decode was read.
+- **15 Nov 1765 read through its gloss** (`sysA_1616/reading_1765-11-15.md`): the gloss compared with the images
+  (124R.06-14, 125L.01-11, 125R.01-15, 126.06-12). One misreading corrected in `tx/g1765-11-15.txt`: 126.06G "en honneur"
+  is "en homme" ("en homme d'honneur"); `tx/g_p.txt` and `tx/g_pall.txt` are left as they were measured. Strict count:
+  letter 610 words, gloss 367, no hole: read share 1.000. English translation and summary there.
+- Method for both letters: read from existing decipherment. key_c01 unchanged; nothing here adds to it.
+
+Remaining for catalogue 1616, after this: no workable gap in the two letters' text. Open and blocked from outside: the
+cipher of 103L.08-103R.13 (not in the volume; needs another file or is lost), so that part of the 6 Mar text cannot be
+checked against a cipher; the writer "C. F.?" of 15 Nov 1765. Not done here: a reviewer's `reading_review`; a second
+reading of the 100R transcription.
+
+## 14 Nov 2026: 5 Oct 1764 strict count, and a raw key_c01 decode of 15/4 May 1764
+
+From the files in the folder (no image opened). A parallel pass of the same day also set out and translated the two
+system A letters (6 Mar 1764, 15 Nov 1765); the section above did that work against the images and is the one kept,
+and the parallel reading files were not merged.
+
+- **5 Oct 1764 (system B).** Strict count of the clear (`tx/p1764-10-05.final.txt`): 365 word tokens, 5 marked
+  doubtful, 0.986 (`read_share` in `outcome.texts`). Counts are whitespace word tokens; a token carrying `[?` is a hole.
+- **15/4 May 1764 (105R-108L).** `tx/d1764-05_key_c01.txt`: key_c01, unchanged, on Payne's preliminary transcription:
+  615 of 838 groups of 100 or more get a value (0.734). It opens "jai ra avoi ec ... con no is sama n" where the clear
+  on 106R is reported to begin "J'ai reçu ..." (inventory), but no sentence holds and nothing was measured against a
+  clear. State: decoded, not read. No control was run; this is not a test of the key.
+- `documents[]`: the 5 Oct 1764 document still said "not read ... does not fit the cipher in order", withdrawn on
+  12 Nov; corrected.
+
+## 17 Nov 2026 (Brice Dudout, Europe chiffrée; Claude agent): Chiffer n:o 1, the letter on 90R-93L
+
+Files in `sysA_1616/letter90/` (README there). Images: Riksarkivet IIIF A0073297_00087-00095, _00104-00107, _00112-00117
+at full size (fetched by curl on 27 Oct, re-read 17 Nov).
+
+- **90R-93L is a system A letter without a contemporary decipherment found.** Transcribed twice (1,585 groups of 100 or
+  above; 36 disagreements settled on the image; the scribe writes 3 open, so 370/420/580 are 373/423/583). key_c01,
+  unchanged, knows 80 % of the groups and the decode is French from the first line ("il seroit difficile, mon cher Comte,
+  de ..."). The 30 Jan clear on 94-95 is not its decipherment.
+- **Read in part** (Daniel's rule): 349 sure + 32 probable words of about 876, read share about 0.44. Content: Düben
+  defends his zeal for Her Majesty's service, says he gave the Empress the assurances of the King's friendship and pressed
+  her, that "the unhappy turn of affairs" prevented success ("it is assuredly not my fault"), that Panin doubts the
+  sincerity of the Swedish court and its predilection for one party, that the election of the Marshal of the Diet made the
+  same ideas useless, and the Empress acts in concert with the King [of Prussia]. Summary and limits in the README.
+  No new key value is frozen and no measure was run (no clear).
+- **87L-89R is not system A** (key_c01 gives no French on 87L; other hand). Whether 94-95 is its clear is open.
+- **No interlinear decipherment** on 87-93, 104-107 or 112-115; the decipherments of this file are separate clear pages.
+
+Next: complete the key on 90R-93L, freeze it, and test it once on a letter with a clear never used (20/31 Aug 1764,
+110R-115 with the clear 116-117), with the bar written down first.
+
+## 17 Nov 2026 (later): key_c02 and the one test on 20/31 Aug 1764 (Brice Dudout's session, Claude Opus 5.5)
+Files: `sysA_1616/keyc02/` (key, change log, scripts, README) and `sysA_1616/aug1764/` (PREREG, transcriptions, measure, README).
+- **key_c02**: 324 groups, 306 with a value (key_c01 217 / 197), SHA-256 1813621c87e8...; built by a monotone alignment of
+  the four system A letters with a clear (letter 96 + 100R, 6 Mar 1764, 15 June 1764, 15 Nov 1765), 48 values read by sense
+  in 90R-93L and checked against the alphabetical order of this one-part code, and 16 single-occurrence values; every
+  change in `key_c02_changes.json`. Frozen in a PREREG before any transcription or decode of the August letter.
+- **20/31 Aug 1764** (111R clear opening; cipher 112L + top of 112R + 114R + 115, 1,019 groups; contemporary clear 116-117,
+  2,279 letters): never transcribed or measured before. Two transcription passes (second blind). Pre-registered bar CA >= 0.85
+  and >= controls max + 0.30. Result: **CA 0.831 vs controls max 0.078: FAIL** (misses 0.85 by 0.019). Portion burnt.
+  After the result: the text runs 112L -> 114R -> 115 -> 112R (the six lines on 112R end the decipherment); the PREREG fixed
+  the binding order. In the text order the same key gives 0.938 (not a test). 114R-115 is part of this letter.
+- **90R-93L** with key_c02: 94 % of groups known (80 % with key_c01); strict reading 698 sure + 23 probable of about 895
+  words (0.78): still "read in part". `sysA_1616/letter90/reading_90R-93L_key_c02_tagged.txt`, `decode_90R-93L_key_c02.txt`.
+Next: a test of key_c02 needs a new held-out letter with a clear (15 May 1764, 105R-108L / clear 106R-107L, Payne's
+preliminary transcription), with the reading order fixed in the PREREG.
+
+## 17 Nov 2026 (evening): key_c02, unchanged, passes a second pre-registered test on 15/4 May 1764 (Brice Dudout's session, Claude Opus 5.5)
+Files: `sysA_1616/may1764/` (PREREG-C02b, transcriptions, measure, reading, README).
+- **Reading order fixed first, from material evidence only** (the clear was not read): 105R has the date "ce 15/4 de May 1764"
+  and "Mon cher Comte"; that header shows through, mirrored, on 106L (same leaf); the first number line of 107R shows through on
+  108L (same leaf); 108L ends the letter (one number line, a clear paragraph, the subscription). Order 105R, 106L, 107R, 108L
+  line 1. PREREG-C02b pushed (62abb40f6) before any transcription; transcriptions frozen and pushed (c21ae6291) before the measure.
+- **Prior state**: Payne (PR #185) had transcribed this cipher once and compared it only with the tables 218-220; the clear
+  106R-107L had never been transcribed; no key had been applied to these pages. Two new passes (second blind; 32 substantive
+  differences settled on zooms); Payne's file not used.
+- **Result, run once**: 835 groups, key coverage 92.7 %, clear 1,900 letters (r 2.275, precondition 1.8-2.8 met).
+  **CA 0.916 against 200 permuted-key controls max 0.077: PASS** (bar 0.85 and controls + 0.30). M 0.803; page-wise CA 0.916.
+  Portion burnt. The August FAIL stands; key_c02 now has one failed and one passed held-out test.
+- **15/4 May 1764 read** through its contemporary decipherment: 418 words, 415 sure, 3 probable: 0.993 (method: existing
+  decipherment). English translation and summary in `sysA_1616/may1764/reading_1764-05-15.md` (Panin's assurances, Catherine held
+  back by Frederick II, Saldern and Stakejeff, pressing Panin if the Diet is called early).
+- Still open in Chiffer n:o 1: 104R-105L (another letter, not transcribed), 87-89, and 90R-93L (strict 0.78 with key_c02).
+
+## 26 Nov 2026: review points of PR #759 (Brice Dudout's session, Claude Opus 5.5)
+
+No new measure; key_c02, the transcriptions and the frozen files are unchanged.
+- **90R-93L**: four key_c02 values had been counted as confirmed by a period clear, though the clears give as many or more
+  mismatching emissions as matches (252 eil 2/4, 355 ig 2/2, 360 jo 1/4, 405 leursma 1/2). The words on them are now probable:
+  **641 sure + 93 probable of about 858 words (sure 0.747; sure + probable 0.855): read in part**
+  (`sysA_1616/letter90/check_c02/`). None of the four occurs in 104R-105L, whose count is unchanged (0.808 / 0.948).
+- `sysA_1616/letter90/reading_90R-93L_key_c02_tagged.txt` is marked superseded. It counted the sense values as sure on the
+  ground that key_c02 had passed on 20/31 Aug 1764; that test failed.
+- The blind digit sheet of 17 Nov (23 questions, 4 controls), with the answers as exported and their SHA-256, is in
+  `sysA_1616/blind_digit_sheet_1711/`. The page itself is not added, because it embeds image crops.
+- 15/4 May 1764 stays worded as read through its contemporary decipherment, not by the key: the 415 of 418 sure words are the
+  words of the period clear, and key_c02 decodes about 0.80 of the clear's letters.
+
+## 27 Nov 2026: catalogue 1616, the two system A letters counted over cipher words (PR #1009, Brice Dudout's session, Claude Opus 5.5)
+
+Files in `sysA_1616/close1616/` (README there). No image committed; images 101-103 and 124-126 looked at for two checks only.
+
+- **What was done.** The 14 Nov counts (6 Mar 1764 0.998, 15 Nov 1765 1.000) counted the period decipherments over the whole
+  letters. This recount follows the later rules: cipher words only, sure words only, the decryption the unedited key output.
+  `scripts/strict_align.py` aligns the key values of the groups with the letters of the period decipherment (monotone dynamic
+  programming) and classes each word: sure (the key gives every letter), probable (a group gives other letters), restored (no
+  value or no group under part of the word), irresolved. Nothing is read by sense.
+- **6 Mar 1764** (101R-102L against the clear 102R.01-103L.08): 321 cipher words, all given by the key or the period clear:
+  1.000. key_c01 gives 154 (0.480), with the 38 added values 188 (0.586). The 304 words after 103L.08 are outside the count.
+- **15 Nov 1765** (C lines against the gloss): 360 cipher words (359 of the gloss and one irresolved stretch at 125R.13):
+  0.997. key_c01 gives 169 (0.469), with the additions 216 (0.600). The clear passages (about 250 words) are not counted.
+- **38 key values** imposed by the two letters (`key_c01_additions_1616.json`; `key_c01_plus_1616.json` is a new file,
+  key_c01.json is untouched): 29 new, 9 replacing key_c01 values that never match here. They come from the same two letters
+  they help to count, and 101R (the held-out page of the earlier key_c01 check) is among their sources: no held-out claim.
+- Annotated translations of both letters: `reading_1764-03-06_strict.md`, `reading_1765-11-15_strict.md`. 125L.13 `365?`
+  is 265 (et) on the image; the transcription file is left as filed.
+- Method for both letters: read from existing decipherment. By the key alone they are read in part.
+
+### Integration check (27 Nov 2026, PR #1009)
+
+`strict_align.py` re-run (key_c01 alone, then with the additions) and the tables rebuilt: both `strict_*.tsv` files
+byte-identical, counts as above. An independent decoder gives both decode files on all 80 lines. `key_c01_plus_1616.json`
+is key_c01 plus exactly the 38 values. Switching off the two stated conventions (de for d', y = i) removes 14 sure words. On
+image 125, lines 11, 13 and 14 of 125L agree with the transcription and the group at 125L.13 is 265. Not done: `make_tables.py`
+(it starts a subprocess) and a re-derivation of the 38 values with `local_fit.py`; 124R.06 checked only against the README.
+The four review points, settled here at the merge (the contributor's files are not changed):
+1. 12 sure words (6 Mar) and 5 (15 Nov) rest on a group marked `?`; in PR #759 such words count as probable. With sure groups
+   only, the key shares are **0.452 / 0.548 (6 Mar) and 0.464 / 0.586 (15 Nov)**, key_c01 alone / with the additions. The
+   figures 0.480 / 0.586 and 0.469 / 0.600 count those words.
+2. 37 of the 38 values equal key_c02 (none for 592). key_c02 was built partly from these same two letters (17 Nov section),
+   so that agreement is not independent evidence for the values.
+3. Group 400 is on the page (125L.11, 125L.14) and key_c02 reads it "la". The alignment drops it because key_c01 gives it an
+   empty value, so the four "la" words over it count as restored, not as words with no group in the cipher.
+4. "du bruit": the cipher is at 101R.14, the clear at 102R.12 (the close1616 README names only 102R.12).
+
+Catalogue 1616 at the merge: its two titled letters (6 Mar 1764, 15 Nov 1765) are read from existing decipherment and leave
+the entry. Its `needs` also named the other Chiffer n:o 1 letters (PR #759): 15/4 May 1764 is read through its clear, 20/31
+Aug 1764 is deciphered by its clear 116-117 with no strict count yet, 100R is the end of letter 96; 90R-93L and 104R-105L are
+read in part with no period decipherment found, and 87-89 is unread. So the entry is **narrowed**, not deleted, to 90R-93L,
+104R-105L and 87-89 (`"outcome": "attempted, open"`). No write-up page: the target is still in progress.
+
+## 27 Nov 2026: 104R-105L, five unresolved spans read through the period clears of other letters (Brice Dudout's session, Claude Opus 5.5)
+
+key_c02, the transcriptions and every hashed file are unchanged; no new measure. Five groups that the 18 Nov reading left
+unresolved are deciphered at the time in other system A letters, often in the same group sequence: 179.479 "cette occasion"
+(May 1764, 107R16), 555.434 "re-mettre" (106L07), 107.287 "afin" (107R16), 259.614.372 "entretenir" (letter 101 L06; 15 June
+1764, 109L.11), 401.439 "le Ministère" (letter 101 L13; 15 June 1764, 108R.03; letter 96 L10 gives 439 "op", so 439 is
+contested). Each value fits the group's place in the one-part code. 105L05 now reads "afin d'entretenir le ministère d'ici
+dans l'idée que le roi ne cherche et ne s'attend à d'autre soutien qu'à celui de la Russie".
+The new words are probable, not sure: the values are absent from key_c02 or differ there, and a new key would need a test on a
+clear not yet used, of which Chiffer n:o 1 has none left. Count (`count_words.py`): 239 sure + 46 probable + 10 unresolved of
+about 295 words, sure 0.810, sure + probable 0.966. Files: `sysA_1616/letter104/reading_104R-105L_key_c02_tagged_clears2711.txt`,
+`clear_values_2711.tsv`, README section of 27 Nov.
+
+## 2 Dec 2026: 104R-105L is the cipher of the rest of the 6 Mar 1764 letter (Willy Nilsson, issue #1160)
+
+Recorded by Claude (AI agent) for Daniel Bourdeau; **decision by Daniel Bourdeau, 2 Dec 2026**: record the identification, close the "not in this volume"
+gap, narrow catalogue 1616 to 90R-93L and 87-89, credit the contributor as he asks. Brice Dudout, whose target this is, is
+to be told.
+
+- **The claim** (issue #1160, 2 Dec 2026; manuscript comparison, alignment and verification by OpenAI ChatGPT / GPT-6 Astra
+  Pro and collaborating AI agents, directed and coordinated by Willy Nilsson): the cipher on 104R-105L continues the cipher
+  of 101R-102L, which stops at "Il reitera a" (103L.08 of the clear); it opens with "cet ocasion les assuranses les plus
+  fortes ..." and runs in order to "Ses promesses" (103R.13). His dossier (WillyNilsson/open-math-agents, commit de663d4)
+  was not opened here.
+- **Confirmed from this folder's own files.** Our reading of 104R-105L with key_c02
+  (`sysA_1616/letter104/reading_104R-105L_key_c02_tagged_clears2711.txt`) runs word for word with the clear
+  `tx/p1764-03-06.txt` from 103L.08 on: "104R01 Cette {occasion} les {assurances} les plus fortes sur {l'intention} ..."
+  to "105L13 ... si cette Princesse tar- / 105L14 de trop a réaliser ses promesses". The five spans filled on 27 Nov 2026
+  from other letters' clears (105L05 "afin d'entretenir le ministère d'ici dans l'idée que le roi ne cherche et ne s'attend
+  à d'autre soutien qu'à celui de la Russie") are this clear's 103R.06-07; the 27 Nov session did not see that.
+- **Strict count, as for 101R-102L** (`maint_2026-12-02/strict_104R-105L.py`, which reuses the functions of
+  `sysA_1616/close1616/scripts/strict_align.py` unchanged; output `strict_104R-105L.json`): cipher
+  `c104R-105L_merged.txt`, 557 groups of 100 or above with a value or none in key_c02 (24 without a value); witness the
+  clear from "cet" (103L.08) to "promesses" (103R.13), **304 words, 1,331 letters**, the whole witness aligned. Every word
+  is given by the key or by the period decipherment: **304 of 304 (1.000)**, read from existing decipherment. key_c02 alone:
+  **232 sure (0.763)**, 29 probable (most are spellings, e.g. cet/cette, ocasion, assuranses), 43 restored. The 1,331
+  letters agree with the issue's figure for the clear; his exact-run figures (1,076 of 1,331, 80.84%; 76.03% with doubtful
+  numerals masked; best of 200 shuffled keys 9.24%) were not rerun.
+- **Date.** The 6 Mar letter answers "votre lettre du 7 fevr"; the Swedish marginal note on 105L ("26 Jan., 7 Febr.",
+  `c104R-105L_merged.txt` header) fits. Image check of 2 Dec 2026 (Claude, AI agent, IIIF images A0073297_00104 and _00105,
+  not committed): the heading "ce 15/4 de May 1764" and "Mon cher Comte" that our transcription put at the top of 104R are
+  faint and grey against the dark ink of the groups, with the number lines of the next leaf showing through beside them;
+  the same heading and salutation stand in full ink at the same places on 105R. So they are the opening of the 15/4 May
+  letter on the leaf behind, as the issue says; 104R has no heading of its own. One AI reader, at 1400 px and on a crop of
+  the top of 104R; no person has looked.
+- **What changes.** The old statements are withdrawn: "the cipher of 103L.08-103R.13 is not in this volume ... 104R opens a
+  letter of its own" (Remaining gaps and the sections of 14 and 27 Nov 2026), "104R-105L (15 May 1764, a second letter of that
+  date) ... no period clear found", and the catalogue's "104R-105L: 15 May 1764". The 6 Mar 1764 letter is now complete:
+  101R-102L (321 words) + 104R-105L (304 words) against the clear 102R.01-103R.13. Class of the target unchanged (in progress: 90R-93L and 87-89 open).
+- **Credit**: the identification to Willy Nilsson (with AI agents, as he asks); the key, the transcription and the earlier
+  reading of 104R-105L stay Brice Dudout's. The transcription of the clear (`tx/p1764-03-06.txt`) has been in this target since
+  its first commit (26 Oct 2026); its count and translation are arya's (#641). (Corrected 3 Dec 2026 on Brice Dudout's note in
+  issue #1160: this line first said "the clear and its translation arya's (#437, #566, #641, #1022)", but the clear did not come
+  from #437, his own issue.)
+- **Brice Dudout's comparison** (issue #1160, 2 Dec 2026, https://github.com/dbourdeau/cyphersolver/issues/1160#issuecomment-7357296691)
+  [contributor's report, not checked here]: his earlier reading of 104R-105L (27 Nov) against the clear 103L.08-103R.13 matches
+  exactly at 220 of 249 sure words and 38 of 47 probable words; his six unresolved spans are what the clear gives, and his five
+  values of 27 Nov (479 occasion, 434 mettre, 287 fin, 259 entre, 439 ministère) are confirmed by it. He withdraws the date
+  "15 May" and "no contemporary decipherment" for 104R-105L. Recorded with the two wording fixes he offered (decision by Daniel
+  Bourdeau, 3 Dec 2026); no reading, count or class changes.

@@ -9,7 +9,7 @@ letter (t|u, n|w) is read as either value without a mark; that is a property of 
 
 ```marked
 L1 | Aplaudo resue{+l}vas regresar.
-L2 | Embajad{i/o}r Wilson considera
+L2 | Embajador Wilson considera
 L3 | necesario vue{d/l}vas pronto
 L4 | ayudar. Mundic.
 ```
@@ -18,12 +18,15 @@ Spanish, normalised: Aplaudo resuelvas regresar. Embajador Wilson considera nece
 
 Notes
 - resue{+l}vas: the group hfmnfdxm has no letter for l (r-e-s-u-e-v-a-s). The encoder or the telegraph dropped it.
-- Embajad{i/o}r: the group fvyxpxeoh has o, which is i everywhere else in this key (8 times); here it must be o.
-  The independent blind review (12 Nov 2026) found that this sign may be the b of this hand (b = o), which would make
-  the word verbatim; it could not settle it, so the repair stays marked (transcription_207.txt header).
+- Embajador: until 1 Dec 2026 the group was transcribed fvyxpxeoh, with o, which is i everywhere else in this key
+  (8 times), and read with the marked repair Embajad{i/o}r. The independent blind review (12 Nov 2026) found that the
+  sign may be the b of this hand (b = o); Brice Dudout's blind human shape check (28 Nov 2026) judged it b, and on
+  1 Dec 2026 (decision by Daniel Bourdeau, issue #1061) it is transcribed b (fvyxpxebh), so the word comes from the key
+  as written (transcription_207.txt header).
 - vue{d/l}vas: the group dnfedxm has e (= d in aplaudo, considera, ayudar); l is r elsewhere (aplaudo, Wilson).
 - "Embajador Wilson" is Henry Lane Wilson, United States ambassador in Mexico 1910-1913.
 - Telegraphic style: "Aplaudo [que] resuelvas regresar", "considera necesario [que] vuelvas pronto [a] ayudar".
 
-Words from the cipher: 10: 7 verbatim, 3 with a marked one-letter repair, 0 guesses, 0 holes, 0 from a gloss; plus the
-clear signature (scripts/check_marks.py counts it, so it prints 11 with 8 verbatim).
+Words from the cipher (1 Dec 2026): 10: 8 verbatim, 2 with a marked one-letter repair, 0 guesses, 0 holes, 0 from a
+gloss; plus the clear signature (scripts/check_marks.py counts it, so it prints 11 with 9 verbatim). Before: 7 verbatim,
+3 repairs.

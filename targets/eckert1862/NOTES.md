@@ -82,6 +82,20 @@ from context for the rest. The Received ledgers of the same months may also hold
 telegrams (adjacent plaintext). Neither has been done: the archive.org and eHistory OR texts did not come through
 from this machine on 27 Oct.
 
+## Read share over cipher words only (16 Nov 2026)
+
+Recount for the rule that the read share counts cipher words only. Each reading file (`reading/mssEC19_p1-7.md`,
+`addition_2026-11-12/reading/{U1,U2,U3,McPhail,Grant}.md`) holds the telegram text alone: the ledger's operator heading
+and the check words after the signature are already outside the body (see each `_notes.md`), and the heading line
+inside a telegram ("Washington, February fifth ... For Colonel McCallum"), the addressee, the forwarded message in
+McPhail and the signature are code words read with the keys, so they are cipher. There is no clear text in the
+measured body. Recounted by hand: T1-T11 665 words, 0 holes (1.0); U1 34/0 (1.0); U2 25 words, 1 hole [?unity]
+(0.962); U3 35 words, 6 holes (0.854); McPhail 261 words, 3 holes (0.989); Grant 58/0 (1.0). Nothing changes: no figure,
+no state, no class; `v10_relabel.py` already gives these figures from the whole body ("not split" in its tsv means
+there is no marked clear text, not that clear words are counted). The one-line headings the reading gives each
+telegram in `reading/mssEC19_p1-7.md` ("To Sheldon, Fort Monroe, twenty-seventh January") are the ledger's own and
+carry no hole, so they would not change the figure either way.
+
 ## Remaining gaps
 
 - Corpus: harvest of the 67 items still running at the time of writing; telegram counts per ledger in
@@ -294,3 +308,33 @@ Verified from the files by the integrating reader (an AI reader, not a person).
   none holds mssEC 19 pp. 4-10. The Kanawha telegrams (`kanawha1863`) use a different route and word list.
 - **Status.** Still in progress, no page: U3 waits on Cipher Book No. 10 (blocker: no key material), and the rest of
   the ledger is not attempted, which is workable.
+
+### Follow-up on the PR #576 notes (15 Nov 2026, Andrew Beling, with AI agents)
+
+Looked at by one AI reader (Claude), not by a person.
+
+- **Page 26 (Allen = 1).** Book No. 2, back fly leaf recto, page numbered 26 and headed "Numerals" (Huntington IIIF
+  `p16003coll11:588`, 2000 px; sha256 `2b994137...6bd74`, the file listed in
+  `addition_2026-11-12/source_records/SOURCE_URLS.tsv` as `book2_backrecto.jpg`). Read on the whole page and on an
+  enlarged crop of the first rows: the first row is "Allen | 1 | Brown", then "Arnold 2 Brooks", "Austin 3 Benton". So
+  Allen = 1, as the merged decoder uses. The printed text agrees: Official Records, series I, vol. 32, part 2, p. 394
+  (Internet Archive `warofrebellion013202rootrich`), McPhail to Sharpe, Baltimore, 14 February 1864, has "Lee one month
+  ago had 46,000", where the ledger has "Lee had Allen month ago had ...".
+- **Two stale sentences in hashed files.** `addition_2026-11-12/REVIEW.md` (the "Other numbers" row: "Alton = 1 is clear
+  in the key; the source word represented as Allen on p9 is not silently repaired") and
+  `addition_2026-11-12/McPhail_reading.md` ("Lee had [one?; ledger Allen] month ago") were written before the 13 Nov
+  correction. The counted reading `addition_2026-11-12/reading/McPhail.md` already has "Lee had one month ago", and
+  `key_book2_selected.tsv` has Allen = 1. The two files are left unchanged because `SHA256SUMS` covers them; this note
+  supersedes those two sentences. No count changes.
+- **Cipher Book No. 10 (U3).** Searched further on 12 Nov 2026 (not in the merged folder): the George C. Marshall
+  Foundation holds *Federal Army Cipher Books*, William F. Friedman Papers, Item 187 (catalogue record 15289,
+  https://library.marshallfoundation.org/Portal/Default/en-US/RecordView/Index/15289), six colour PDF sections, 248 pages,
+  public. Sections 1, 3, 4, 5 and 6 carry printed titles No. 1, No. 4, No. 5, No. 9 and No. 12. Section 2 has no title
+  page; an attached slip reads "#10" and "I think this must be the 3d of the series No 12, 9, 10." It fails the No. 10
+  test from Plum, *The Military Telegraph during the Civil War* (1882), vol. 1 p. 52 (Adam/Asia = McClellan in the red
+  No. 10 layer): on section 2 p. 10, the "Rivers" table, read on the page image on 15 Nov 2026, Adam = Arkansas and
+  Asia = Alabama, Abel = Aquia Creek and Austria = Big Sandy. (The 12 Nov worksheet had Asia = Havana and Abel = Squirrel
+  Creek; the image gives Alabama and Aquia Creek. Neither is McClellan, so the verdict stands.) Its other entries for the
+  six U3 words (Pauline, Quarrel, Ink, Rodneyed, Abel, Viola) were recorded as a rejected test and are not entered in any
+  key. U3 still has no key: the six words stay holes.
+- **Official Records pages and the Stager register.** Nothing new beyond the 12-13 Nov checks already recorded above.

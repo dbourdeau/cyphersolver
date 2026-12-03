@@ -58,7 +58,7 @@
    "present": false,
    "count": 0
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "kept",
   "doubled_letters": "written twice (niewinne, panienki)",
   "sibling_key": "none used",
@@ -219,6 +219,12 @@
     "language-model scoring"
    ],
    "what": "Statistical validation (docs/_validate.py): 1763 tokens, 24 types, pl-1790 order 4: reading -2.521 per letter; random keys -5.747 (z 7.6); key annealed onto shuffled ciphertext best -4.154 (mean -4.171, z 86.1); annealer on the real text -3.339. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.tsv applied to transcription.txt (decipher.py's rule, the first value of each sign, D = X.), against the cipher part of reading.md as one run (it joins the broken words; its lines do not follow the cipher lines), words counted over cipher words, clear heading and close left out. 238 of 316 cipher words are the key's output (75.3%), 64 more differ only by i/y (the key gives i for sign 4; 95.6%), one by the declared u/w of t0/+0. The 13 other differences were all unmarked before: signs the reading drops (cz[ę]sto for czeęsto, [r]zetelnie for srzetelnie, cię[ż]kie for cieszkie, pomoc[y] for pomoci i), corrected signs (W.X.[M]. for the p-sign, [i]akob[y] for takobt, iaw[ne] for iawen, pew[ne]y for peweni, zgini[e]nia, godzin[ę], wielkie[y], pańskie[y]) and one expansion (Mci[wemu] for mci). 13 brackets added to reading.md, with a header note; no letter of the reading changed. Now every difference is marked (replay: reproduces).",
    "result": "worked"
   }
  ],

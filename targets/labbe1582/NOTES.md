@@ -38,7 +38,7 @@ vowels; consonants are two-figure groups ending in 1, 3, 5 (or 8/9 for b, h, q, 
   *reau[l]me*) restored from context, 534 read = 99.6%. Every word is French sense or a name that the clear text
   confirms (*Wastauicio* is written in clear near the cipher *uuarsauicio*).
 - Historical consistency: *mondeui* = Vincenzo Lauro, bishop of Mondovì, nuncio in Poland (clear context *Monsieur
-  le Nonce*); *sboroschi* = Zborowski; *uuarsauicio* = probably Krzysztof Warszewicki (identification not checked); *dansqui* = Danzig; *batori* =
+  le Nonce*); *sboroschi* = Zborowski; *uuarsauicio* = probably Krzysztof Warszewicki (Angus Robinson's identification, 9 Oct 2026; not checked); *dansqui* = Danzig; *batori* =
   Báthory; *uueber*, *trautzen* = Weber and Trautson, both named in clear in the May letter.
 - Prior reading: none found. Cryptiana, DECODE and web searches on 23 Sept found nothing; a web search on
   7 Oct found nothing either. No DECODE record is known for BnF fr. 3198 nos. 30/37/38.
@@ -48,6 +48,37 @@ vowels; consonants are two-figure groups ending in 1, 3, 5 (or 8/9 for b, h, q, 
 diuises, monstrent bon uisage au batori, aux coeurs est le contraire* ... *de nouuelle election*. Breslau,
 2 May, after Weber "suivra encore la Court le temps de deux ans pour estre receu aux affaires d'icelle": *mais
 plusieurs ne pleureroient s'il n'y retournoit jamais*.
+
+## Angus Robinson's notes on his corrections (comment of 9 Oct 2026)
+
+On 9 Oct 2026, after PR #20 was merged, Angus Robinson answered on the thread
+(https://github.com/dbourdeau/cyphersolver/pull/20, comment of 9 Oct 2026):
+
+- *uuarsauicio* is "almost certainly a Latinisation of" Krzysztof Warszewicki, who he thinks was at the court at the
+  time [contributor's identification, not checked here].
+- His starting point was this project's September transcription (`runs_dots.txt`). He changed the eleven fragments
+  below; some changes were made with the benefit of the key, which he judges no real circularity risk given how simple
+  the key is, and he thinks all are plausible in the manuscript.
+
+| fragment | runs_dots.txt (23 Sept) | PR #20 |
+|---|---|---|
+| f64r04 | `0315434316.25043553331` | `0315434316.250435523231` |
+| f64r05 | `45113314319356.91902354502913011315` | `45113314319356.919023545029301135` |
+| f64r06 | `25519356.953356.0316.51351151911356.331511436.071911` | `25519356.953356.0316.5535151911356.33151311436.071911` |
+| f64r07 | `0304434507936.450210103350304454514355` | `0304434507936.4502010115350304454514355` |
+| f64r09 | `1990435450291301315` | `19904354502191301315` |
+| f65r01 | `0319031302556.1990245021993011315` | `0319031301556.1990245021993011315` |
+| f65r02 | `259134545116.25351430335146.211333316.1436.0954331531` | `259134545116.25351430335116.211333316.1436.09543313531` |
+| f65r08 | `021911133562502318` | `02191513356.2502318` |
+| f65r11 | `4541543556.0313191345145` | `4515435560313191345145` |
+| f66v02 | `03116.43891911232316.112310155131543` | `03116.431591911232316.112310155131543` |
+| breslau2 | `4316.2523119351351531143556.453236.43136.5315551935431514556.130433021345.` | `4316.2523119351351531143556.453236.43136.3515551935431513556.130433021345.` |
+
+Checked here (1 Dec 2026) against the files only, not the images: each left-hand string occurs as a line of
+`runs_dots.txt`, and each right-hand string, dots removed, equals the figure line of that fragment in
+`KEY_AND_DECRYPTION.txt`. So the table is the full list of differences he states, and it matches the files. Which of the
+eleven were made with the help of the key is not stated per fragment; a check of these fragments on the Gallica images
+is open (only five lines were re-checked on 7 Oct).
 
 ## Independent solution by George Lasry (10 Oct 2026)
 
@@ -64,6 +95,7 @@ Each of his other BnF results has its own page; see his card on [contributors.ht
 ## Remaining gaps
 - f64r03 and f64r08, one figure each under a blot - blocker: illegible; restored from context as *orgueil* and *reaulme*, grade C
 - f64r06 *trouer* for *trouver* - blocker: illegible; a writing slip in the cipher, not an unread token (no figure is unread)
+- The eleven fragments Angus Robinson corrected from the 23 Sept transcription (list of 9 Oct 2026, above) - blocker: not-attempted; not yet checked on the Gallica images (a check of the transcription, not an unread token)
 
 ## Escalation
 - [x] siblings: no. 38 (f79) is the second witness of May and fixes f77's 53/35 slip
@@ -123,3 +155,11 @@ Earlier claim that the writeup skill was absent: corrected. The attempted/unread
 ## George Lasry's report PDF (24 Oct 2026)
 
 Lasry sent his own report on Français 3198 as a PDF, extracted with `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/`. It is an independent reading beside Angus Robinson's (PR #20), which stays the reading of record and keeps the method. Measured: whole text 0.994 (v10_relabel.measure), deciphered passages 0.982. His status: 7/7 pages transcribed; 6/6 cipher pages deciphered. Added as a second outcome.texts entry, state read.
+
+## 14 Nov 2026: decryption listed in outcome.texts
+
+The full-texts check (`docs/_texts.py`) reported "no decryption file" for George Lasry's entry: his Readable text by folio
+(`lasry/report/readable.md`, extracted unedited from his report PDF of 24 Oct 2026; see `lasry/report/ATTRIBUTION.md`) was listed
+only as the reading. It is now also listed as the entry's decryption. No text was changed and nothing was re-deciphered here.
+His report status: 7/7 pages transcribed; 6/6 cipher pages deciphered. Still open: the transcription of the cipher itself, which is not in the
+PDF or in this folder; it has been requested from George Lasry (`research/reading_audit/TRANSCRIPTIONS_WANTED.md`).

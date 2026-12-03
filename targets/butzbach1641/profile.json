@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "butzbach1641",
+ "title": "Numeric cipher sheet on the relief of Philippsburg in HStAD D 4 Nr. 76/6 (Landgraf Philipp of Hesse-Butzbach, \"Varia\"), read with the key strip of the same file",
+ "documents": [
+  {
+   "id": "view13",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 76/6 (Arcinsys he:v5549727), view 13 (film frame 0416)",
+   "date": "1641 (file), 1633/34 suggested by Brice Dudout, not checked",
+   "year": 1641,
+   "country": "Holy Roman Empire",
+   "route": "unnamed writer -> unnamed addressee (relief of Philippsburg)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet; the key strip is on view 11 of the same file.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 682,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/digits_arbitrated.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.5) for Brice Dudout, 17 Nov 2026: two passes on different crops by the same reader, arbitrated on the image",
+    "image_quality": "fair",
+    "notes": "Digitised microfilm (DDB / Archivportal-D IIIF, region crops at 3500 px). Blot and hole on lines 1, 7-8, 20, 24, 26-28. Pass differences: transcription/pass_differences.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters, a=11 ... z=34 in alphabetical order (24 letters), written contiguously with dots between words; 38 and 39 as second o and u; overbar doubles a letter.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 1
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "notes": "The key strip on view 11 gives 11-34; 38 and 39 are deduced from the sheet. One number 398 on a slip is off the key."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Key strip on view 11 of the same file; no reading found in the repository or in print",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout chose the file from the German portals sweep and set the rules; Claude found the key strip, transcribed, decoded and read.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ],
+  "sessions": 3,
+  "first_date": "2026-11-16",
+  "last_date": "2026-11-25"
+ },
+ "solution": [
+  {
+   "date": "2026-11-16",
+   "kind": "access",
+   "what": "68 views of D 4 Nr. 76/6 fetched from the DDB IIIF server; region crops of view 13 at full resolution.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "key from source",
+   "what": "Key strip a=11 ... z=34 found on view 11 of the same file.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "transcription",
+   "what": "Two passes on different crops, arbitrated on the image (transcription/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied to the whole sheet: 667 of 682 numbers in 11-34; 38 and 39 deduced as o and u from 14 contexts; continuous German.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "reading",
+   "what": "124 words: 95 sure, 18 probable or restored, 11 unresolved (reading.md as of 17 Nov 2026).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "literature search",
+   "what": "Repository (Arcinsys record only), quick web search and own folders: no reading or edition found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "what": "Blind shape check of 15 boxed numbers on the microfilm (12 targets, 3 controls, 3 of 3 as expected), answered by Brice Dudout (blind_check/, sheet of 17 Nov 2026). gräfliche and dapffer made sure (97 sure, 16 probable or restored, 11 unresolved of 124); the last number of entsetzung seen as 27 (r), not 17 (g), so the word stays probable; the end of gesch... seen as 27 ... 22, no word; tag, mittwoch and also left open by the remarks. No selection rule hashed before the answers, so not outcome.sign_check.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "what": "Second blind shape check of 9 boxed numbers (6 targets, 3 hidden controls, 3 of 3 as expected), answered by Brice Dudout on a new colour scan sent by HStA Darmstadt for private study (not seen here). mittwoch made sure (98 sure, 15 probable or restored, 11 unresolved of 124). The answers support geschossen (l. 24) and the spelling Hagenaw on the new scan, as reported by Brice Dudout; not counted here, since neither word is in this folder's transcription. decembris written decemmris (stays probable); the sign after it unresolved, no year read. 6 target signs, under the outcome.sign_check minimum.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "read with known key",
+  "method_basis": "Key strip on view 11 of the same file.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.79,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md: 98 sure of 124 words (97 after the blind check of 18 Nov 2026, 95 before; mittwoch made sure by the blind check of 25 Nov 2026) (repository rule, sure words only); with probable words 113/124 = 0.91, letter body lines 1-25 105/109 = 0.96",
+  "key": "recovered",
+  "gaps": [
+   {
+    "item": "9 of the 11 unresolved places (reading.md)",
+    "blocker": "illegible",
+    "detail": "blot, hole, crossing-out and cut slip on lines 7-8, 20, 24, 26-28 and slip S1"
+   },
+   {
+    "item": "the number 398 and the group sammigerku... on slip S2",
+    "blocker": "no-key-material",
+    "detail": "legible; 398 is off the key (three digits, read the same in both passes) and the decode of sammigerku... gives no sense"
+   }
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "notes": "Microfilm images (black and white) for the reading counted here. HStA Darmstadt sent a new colour scan of view 13 and its verso on 25 Nov 2026 for private study (not public, not included, not seen here); the re-reading on it, reported by Brice Dudout, comes in a separate pull request.",
+  "texts": [
+   {
+    "doc": "view13",
+    "label": "Letter on the relief of Philippsburg (HStAD D 4 Nr. 76/6, view 13)",
+    "transcription": [
+     "transcription/digits_arbitrated.txt",
+     "transcription/pass1.txt",
+     "transcription/pass2.txt"
+    ],
+    "decryption": [
+     "decryption.txt"
+    ],
+    "language": "de",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "summary": "The writer has been at Zabern pressing the Imperial and Spanish commanders for the relief of Philippsburg; regiments are on the march; officers and soldiers are to be encouraged to hold until New Year; their money is ready.",
+    "state": "read in part",
+    "read_share": 0.79,
+    "reading_review": {
+     "grade": "B",
+     "by": "integration review of PR #781 (AI agent, for the maintainers); not a person",
+     "date": "2026-11-25",
+     "note": "Known key from the same file; decryption reproduced from digits_arbitrated.txt (682 numbers, 667 in 11-34). Count recounted from reading.md: 124 words, 98 sure, 15 probable or restored, 11 unresolved (0.79). Blind shape checks answered by Brice Dudout (contributor): 18 Nov, 15 questions, 3 of 3 controls; 25 Nov on a private colour scan, 9 questions, 3 of 3 controls. Neither meets the outcome.sign_check minimum (no pre-hashed rule; 6 signs). Not a second reading against the image: the doubtful places on the public microfilm could not be settled by the reviewer, and the private scan was not seen."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key strip found in the file, transcription, decoding and reading (Claude for Brice Dudout). Images: Hessisches Staatsarchiv Darmstadt, via Deutsche Digitale Bibliothek / Archivportal-D.",
+    "date": "2026-11-17",
+    "source": "this folder"
+   }
+  ]
+ }
+}

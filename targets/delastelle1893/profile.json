@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "delastelle1893",
+ "title": "Delastelle, Cryptographie nouvelle (1893), final challenge: a trifid with two key rounds, sentence 2 read from the sentence-1 crib",
+ "documents": [
+  {
+   "id": "delastelle1893-p56-challenge",
+   "read": "read",
+   "shelfmark": "F.-M. Delastelle, Cryptographie nouvelle (Paris, P. Dubreuil, 1893), p. 56-57; Bibliothèque Sainte-Geneviève copy, archive.org BR43743 (images BSG_BR43743_080-081)",
+   "date": "1893",
+   "year": 1893,
+   "country": "France",
+   "route": "Delastelle -> readers (printed challenge)",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Sentence 1 is printed in clear by Delastelle as the crib; sentence 2 has no published plaintext (Tablettes du chercheur 1893-1894 checked by OCR)"
+   },
+   "length": {
+    "tokens": 215,
+    "distinct": 27,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "archive.org BR43743, BSG_BR43743_080.jpg (1200 px), crops enlarged 2.6x in images/",
+    "image_quality": "good",
+    "notes": "One pass by one AI agent; printed text, no doubtful sign; not checked by a person. Sentence 1: 111 signs, sentence 2: 104."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polygraphic",
+   "transposition",
+   "superencipherment"
+  ],
+  "summary": "Delastelle's trifid of 1893: 27 signs (+ A-Z W), each three digits 1-3; in blocks, the digits are written in columns, read along the rows and regrouped by three. Two key rounds with the same alphabet: blocks 5,4 alternating, then 7.",
+  "symbol_kind": "letters and symbols",
+  "word_division": "separator symbol",
+  "distinct_symbols": 27,
+  "key_order": "random",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No published solution found: this repository (no entry, no PR), web search, Géraud-Steward & Naccache 'On the tracks of Félix-Marie Delastelle'; Les Tablettes du chercheur 1893 (Gallica bpt6k5816309t, first publication of the challenge, only sentence 1 translated) and 1894 (bpt6k5409250b) checked by full-text OCR on 29 Nov 2026; 1895-1896 not checked.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (transcription, method and pre-registration frozen by SHA-256 before sentence 2 was decoded). AI agents transcribed, recovered the key and read. No person has read the page images.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-11-28",
+  "last_date": "2026-11-29"
+ },
+ "solution": [
+  {
+   "date": "2026-11-28",
+   "kind": "literature search",
+   "what": "Repository, web, Tartu study of Delastelle; then Les Tablettes du chercheur 1893-1894 on Gallica (OCR): no solution of sentence 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Method checked on the book's worked example (p. 32) and exercises 1, 2, 6, 7, which decode with their printed keys; exercise 8 only in part.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "crib testing"
+   ],
+   "what": "p. 28 alphabet and all decimated alphabets of the book x uniform, alternating and 3-cycle groupings, meet in the middle on sentence 1; also S1+S2 as one stream.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "solver",
+   "technique": [
+    "SAT/constraint solving",
+    "exhaustive search",
+    "crib testing"
+   ],
+   "what": "Alphabet-free attack: two rounds are a fixed digit permutation; crib equalities merged by union-find for 241,081 grouping pairs; one pair without code collision (5,4 then 7), alphabet fixed up to digit renaming, sentence 1 re-enciphered exactly (111/111).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "reading",
+   "what": "Sentence 2 decoded once after the freeze: 'La cryptographie nouvelle me semble donner un démenti à cette assertion de l'auteur du Scarabée d'or', 18 of 18 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Sentence 1, printed in clear by Delastelle, is enciphered with the same key: its crib fixes the groupings and the whole alphabet.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-11-29",
+   "verdict": "pass",
+   "file": "tests/PREREGISTRATION.md",
+   "notes": "Pre-registered: the key must re-encipher sentence 1 exactly (111/111) and sentence 2 must read as French (>= 95% of words). Both met. Text under 300 characters, stated in advance."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 18 of 18 cipher words of sentence 2 certain.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "Brice Dudout, with AI agents (Claude): transcription, key recovered from the sentence-1 crib, sentence 2 read (AI reading, not checked by a person)",
+    "date": "2026-11-29"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "delastelle1893-p56-challenge",
+    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The second sentence gives coherent French and follows the unedited decode through the reference to The Gold-Bug. The first sentence is Delastelle's supplied crib. The unused final separator may be padding. Compared filed texts without rechecking the original printing."},
+    "label": "Final challenge, p. 56: sentence 2 (sentence 1 as control)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 18,
+    "holes": 0,
+    "summary": "Sentence 1 (given): Poe said that human ingenuity can hide nothing that human ingenuity cannot discover. Sentence 2 (read): Delastelle's 'new cryptography' gives the lie to this assertion of the author of The Gold-Bug."
+   }
+  ],
+  "notes": "AI reading: no person has read the page images. Images are public domain (archive.org BR43743, Bibliothèque Sainte-Geneviève); three crops of p. 56 are included. First published in Les Tablettes du chercheur, 1893."
+ }
+}

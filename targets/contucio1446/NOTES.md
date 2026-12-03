@@ -69,6 +69,19 @@ Venetian victory at Casalmaggiore (Sept 1446) is the "prosperous victories" the 
 Pasquale [Malipiero] was named Venetian ambassador to Sforza (f. 148r, f. 152). Cosimo de' Medici advising the
 envoys' wording at Venice is new detail.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py contucio1446` apply the "Sign labels" table of key.md to `transcription.txt`
+(decode.py's rule: one label, one value; `null` gives nothing; `utinam` open) and compare it with the bold cipher
+passages of `reading.md`. The three passages are three runs (f148r.26, f148r.50, f148v.6), because the reading is prose
+and does not keep the page's lines; clear text is left out on both sides. 225 valued signs, 1 open code. Before any
+mark, 62 of 66 words were the key's output (93.9%) and the one difference, twice, had no mark: the key's label for
+*stat* is *lo Duca de Milano*, so *d e l* + *stat* is *del lo Duca de Milano* by the key, and the reading prints *del
+Duca de Milano* (r. 26 and r. 30). Two brackets were added to `reading.md` (*de[l] Duca de Milano*, twice) with a
+header line; no letter changed, and the replay now finds every difference marked (64 of 64 words exact, 4 of 225 signs
+marked). Limit of the check: transcription.txt names each sign by its key value (a1, a2 = a), so the replay tests the
+reading against the labels, not the labels against the page.
+
 ## Remaining gaps
 - code word *utinam* (written *vtinã*), f. 148r line 28, "la pace con [utinam]" - blocker: open-codes; once only, not on the 18th-c. key copy (whose code column has four unlabelled entries), and the sense (a power to make peace with so that the King of Aragon matters little) does not fix it
 - two uncertain sign shapes (last sign of *Ragona*, f. 148r 29; first sign of *parve*, f. 148r 50, under the stamp) - blocker: illegible; binarized microfilm scan; the sense fixes both
@@ -80,6 +93,20 @@ envoys' wording at Venice is new detail.
 - [x] print: Mazzatinti 1883; web search on the correspondents and embassy; no edition of the letter found
 - [x] key-rebuild: *pec* added from the gloss; *utinam* tested for a sense value: none fixed
 - [n/a] retry: one code word open, nothing else unread
+
+## Read share over cipher words only (16 Nov 2026)
+
+README Conventions, 16 Nov 2026: the read share counts the words written in cipher.
+
+| document | before | after | state |
+|---|---|---|---|
+| R7911, f. 148r-v | 0.9956 (the token share, 225 of 226 signs) | 0.954 (62 of 65 cipher words) | read, unchanged |
+
+- How the cipher was separated: `reading.md` sets the cipher in **bold** inside the clear Italian; the seven bold
+  passages were counted and the clear text and the English blocks left out.
+- Holes: the code word [utinam], and *Ragona*[?] and *parve*[?], where one sign's shape is uncertain (sure words only;
+  the sense fixes both, and with them accepted the share is 64 of 65, 0.985).
+- The token figure (225 of 226, 99.6%) on the page and in the README is unchanged.
 
 ## Sources
 

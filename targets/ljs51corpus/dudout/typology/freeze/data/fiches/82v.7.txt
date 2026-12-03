@@ -1,0 +1,22 @@
+# UNITÉ 82v.7
+
+## Record chains_all.json : 82v.7
+- style: "Arabic-letter-like and digit-like signs, widely spaced: ٥ (a small circle, frequent), ع, a ه-loop with a stem, لا, ك-with-loop, '<', ≡ (three bars), V, ٢; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "82v l.5-6: ومما كتبه لي امين الدين قاضي حماه فحللته بحضوره [?] وارسلته الى المخدوم المشار [اليه] بعد ذلك فحله هذا البيت ('and of what Amin al-Din, qadi of Hama, wrote for me: I solved it in his presence and afterwards sent it to the aforementioned master, who solved it; this verse')."
+- notes: "A crack at the left of 82v l.11-13. 82v l.12-13 (وجعل فواصله حرفا من جنس الاشكال) introduces the next chain (83r.1), not this one."
+- fit_check: "fits: 42 signs vs 41 letters; 10 groups vs 10 words. Equal for اصبحت اشهر شكري من (5,4,4,2) and واضمر الود (5,4); رضاكم has 7 signs (5 letters), the end فكم راى اضمارا (3,3,6) is grouped 4,2,5. Without اضمارا the verse (35 letters, 9 words) would be 7 signs and a group short, so the marginal word belongs to it."
+- answered: "yes"
+- plaintext.text: "اصبحت اشهر شكري من رضاكم واضمر الود فكم راى [?] اضمارا [?]"
+
+## Ligne keys_eye/REPORT.md
+| 82v.7 | 42 | 42 | 42 | 20 | 9 | 100.0% / 100.0% (33 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/82v.7.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 42
+- measures: {"signs_total": 42, "letters_total": 42, "aligned_pairs": 42, "shapes": 20, "singleton_shapes": 9, "repeated_occurrences": 33, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ك": ["S9", "S14"], "ي": ["S10", "S20"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The seven-sign word after من reads صنايعكم using the same ص and ن signs that occur in اصبحت and من. The following groups yield فيكم اي اضمار; the clear copy includes a final alif in اضمارا and the letters before it remain difficult. The loopstaff used for ي in فيكم and اي is a smooth-stemmed variant of the more complex ي form in شكري and صنايعكم. The rising tip on the two-toothed flag in الود distinguishes it from ه of اشهر. No red gloss."
+- fit_against_record_wording: {"note": "The record reads رضاكم and gives tentative فكم راى اضمارا; the cipher group lengths and repeated signs support صنايعكم and the tentative ending in this file."}

@@ -9,7 +9,9 @@ reversal and frame 0039; Andrew Beling, PR #200 and PR #415: the key sheet and t
 added at the integration of 12 Nov 2026. The state of each text, the counts and the corrections are in
 "Integration check (12 Nov 2026)" below; that section is the latest word where it differs from the older ones.
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
-punctuation: the figures in force are in "The sign 370 on the image (14 Nov 2026)".
+punctuation: the figures in force are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
+one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
+floor; "Integration of PR #901" at the end of that section).
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -360,6 +362,37 @@ codes; king1797 tested the WE028 sheet of this folder against its own code in bo
 **Catalogue.** Entry 650 had been narrowed on 3 Nov 2026 to No. 18, No. 28 and the despatch on frames 0220-0221. All
 three are read here, so the entry leaves the catalogue.
 
+## Contributor's answer of 2 Nov 2026 (PR #200, after the merge)
+
+[Contributor's report, not checked here, except where said.] Andrew Beling answered the merge comment on 2 Nov 2026
+(https://github.com/dbourdeau/cyphersolver/pull/200, comment of 2 Nov 2026):
+
+- **Clean share, 0.679 against 0.965.** They measure different things. 0.965 is a word count over the `## Reading`
+  section of frame 0039 only (13 of 371 tokens carry a bracket). `_check_reading.py` counts sentences or 12-word chunks
+  over the whole file, notes and intro included, and treats names and figures outside its lexicon as holes: with
+  `--file` it gives 0.679 on the whole file (53 of 78) and, by his run, 0.811 on the Reading section alone (30 of 37).
+  All follow non-blind rereads, so he does not claim the 95 % read bar. He notes `read_share` held his 0.965, not a
+  `v2_score.py` figure (the old 0.678 was `v2_score.py` on the first reading and is not comparable). The counts of record
+  are now the integration figures above (12, 14 and 22 Nov 2026); this note only explains the PR #200 figures.
+- **JQA codes 251 and 257** (the question in the merge comment). M97 roll 13 frames 1056-1057 give 250 some, 251 son,
+  252 sor, 253 sort, 254 sp, 255 spa, 256 Spain, 257 speci, 258 spi (1056 clear, 1057 faint at 255-258; the order is
+  alphabetical). His proposals for `../jqa/code_table.tsv`: **251 = son** (the table's u rests on one group,
+  "universally" at M35 roll 3 frame 0198, right page, line 5, which looks like 451, read with 451 in mind; frame 0173
+  has 1076.251 sea-son, Ford "season"; Morris's Jeffer-son and Madi-son move to 1351 in the rereads); **257 = speci**
+  (the key; frame 0190 line 20 speci-al, frame 0187 spec-ulations, Everett's e-speci-ally), with "soon" at frame 0103
+  (Ford 4:115; 257 with a cross under the middle figure, which by the printed rule doubles the penultimate letter: son
+  -> soon, so son written with a 7) and frame 0188 ("very soon", 257 unmarked) noted as an anomaly of unproven cause.
+  Checked here (1 Dec 2026), files only: `beling/key/` gives the same values; `../jqa/code_table.tsv` has 251 "u
+  (universally)", grade M, and 257 "soon", grade C. **Applied 1 Dec 2026** (decision by Daniel Bourdeau, 1 Dec 2026;
+  section "JQA codes 251 and 257 applied" below).
+- **The 27 Oct digits.** He sent `morris1813_transcription.txt` with all the rereads of `beling/frame39/frame0039_rereads.md`
+  applied (none blind; L20 keeps 652.655.657.654, frame 55 has 652.658.657.654). Filed as
+  `beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, verbatim; the 27 Oct file is left as it is, since
+  the page's mechanical decode of frame 0039 is the 27 Oct one and `decode.py` draws on the JQA table (he advised
+  regenerating the decryption only after the 251/257 decision). Compared here with the 27 Oct file: 24 of the 26 lines
+  differ (lines 3 and 9 identical).
+- He also supplied draft text for the write-up; the page (12 Nov 2026) was written from the integration record instead.
+
 ## Proposed table changes (for `../jqa/code_table.tsv`, not applied)
 
 None is proposed from this page alone. Candidates to test on more Morris text: 670 Florida(s) (JQA 970), 1566
@@ -374,6 +407,26 @@ in the table (a slot inference); it fits here (democratic).
 - The mechanical decode of frame 0039 shown on the page is the first one, of 27 October, made with the rebuilt Adams
   table; the letter decodes use the code sheet file.
 - The mark example on the page corrected: dispose with one stroke, then -it-ion (140 = it).
+
+## JQA codes 251 and 257 applied (1 Dec 2026)
+
+Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal above. `../jqa/code_table.tsv` now has **251 = son**
+and **257 = speci**, both grade H from the M97 roll 13 code sheet (Beling's transcription, `beling/key/`), and the two
+rows are also in `../jqa/overrides.tsv` so that `consolidate.py` keeps them. The table is not hash-frozen, so it was
+edited in place; `consolidate.py` was not re-run, because on today's sources it does not reproduce the committed table
+exactly (five unrelated rows change spelling). The NARA frames (M97 roll 13 1056-1057, M35 roll 3 0198) were **not
+seen**: catalog.archives.gov was refused by this session's network proxy (403); the values rest on Beling's reading of
+the sheet and on the fits listed above.
+
+`morris1813_decryption.txt` was regenerated with `decode.py`, this time from
+`beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, the digits the reading rests on (Daniel Bourdeau asked
+on #200 that the decryption match the reading); `morris1813_transcription.txt` (27 Oct) is kept unchanged, and
+`decode.py` now writes its input file into the header. Groups with a table value: 506 of 554 (0.913, 27 Oct digits, old
+table) -> 514 of 557 (0.923). With the 27 Oct digits the new table also gives 506 of 554. Morris 1351/1357 now decode
+ie-fer-son (Jefferson), [904]-i-son (Madison) and "as son as" (soon, by the doubling hook) where the old file had soon.
+Word counts are unchanged: `word_share.py` prints the same figures before and after (the letter readings use the key
+sheet file, which already had 251 son and 257 speci), and frame 0039's reading was not changed (350 words, 10 holes):
+all thirteen texts 2,609 words, 62 holes, 0.976. Class unchanged. Credit: Andrew Beling (key correction, PR #200).
 
 ## Independent verification by Brice Dudout (PR #570, 14 Nov 2026)
 
@@ -505,6 +558,40 @@ project has not looked at the three places on the frames for this rule, so the r
 counted as holes. Next step: look at the three places on the frames. If they are confirmed: No. 13 72 of 72, No. 24
 128 of 130 (0.985), 62 holes in 2,609 words (0.976); the class does not change (No. 17 stays at 0.941).
 
+**The three places looked at on the film (Andrew Beling, with AI agents, 22 Nov 2026; `beling/slips_2026-11-22/`).**
+The page has the transcription's number in all three places, on every copy: No. 13 has 510 and 146 on frame 0084
+(coded lines 1 and 2) and on the left leaf of frame 0088; No. 24 has 593 on frames 0220, 0205 and 0196. In 510 the last
+figure is a small oval like the 0s of 1190 and 1060 on the same line, where this hand's 6 has a tall stem (76, 766,
+1060); in 146 the last figure has that stem; in 593 the last figure is an open two-lobed 3 like the 3 of 813 next to it,
+not a closed 8. Second reading blind: a helper agent given only the crops and the question "what number is written"
+read 146 and 146, and 593 on all three copies; on the two tight crops of 510 it read 576 (0084) and 570 (0088), taking
+the middle stroke for a 7, and a second blind helper given the line strips (H and J), which keep the
+comparison figures, read 510 on both copies with high confidence. So 510 rests on one blind reading, of the line strips. On 0196 the clerk's decipherment begins "I am
+inform[ed]" over 101 and has nothing over 593.813.367 (view K). So these are the writer's
+slips, not misreadings here, and the one-digit rule applies: `sour{+ce}`, `vis{+it}`, `{+Si}r` in the readings.
+Recounted with `word_share.py`: No. 13 72 of 72 (1.000), No. 24 128 of 130 (0.985); the thirteen texts 2,609 words,
+62 holes, **0.976** (the twelve letters 2,259 words and 52 holes, frame 0039 by hand 350 and 10, unchanged). The class
+does not change: No. 17 stays at 0.941 and the target stays read in part.
+
+**Integration of PR #901 (maintainers, 24 Nov 2026; owner's decision of 23 Nov 2026).**
+
+- *No. 17 is read under the short-text floor.* It has 34 cipher words and 2 holes ([?present], [?prudent]), 0.941.
+  README Conventions (19 Nov 2026): a text of fewer than 40 cipher words is read when its holes are at most 5% or at
+  most 2 words. Recorded in `profile.json` on its `outcome.texts` entry (`floor_used`, `cipher_words` 34, `holes` 2).
+  The sentences above that say No. 17 "stays read in part" are the state before this decision. The two words stay
+  marked in the reading and stay in the gaps.
+- *The target stays read in part.* Open: which mark 370 is, and the group 575.1060 in No. 19 (both in Remaining gaps).
+  Frame 0039 also stays read in part, as a fragment reread with the clear copies in view.
+- *Figures in force:* 2,609 coded words, 62 holes, 0.976. The 62 are 5 unread or unsettled groups and 57 words guessed
+  or with letters supplied (24 in the PR #200 letters, 23 in the other seven, 10 on frame 0039).
+- *Our own look at the three places.* In round 4 of the review of PR #901 an AI agent for the maintainers (not a
+  person) fetched NARA M31 roll 14 frames 0084, 0088, 0196 and 0220 and cropped them itself: 510 and 146 are on
+  frames 0084 and 0088 as written, 593 is clear on 0220 and less clear on the dark frame 0196. Frame 0205 was not
+  opened, and the rest of the texts was not re-read. This line is added to the `reading_review` notes of Nos. 13 and
+  24, where the sentence of 22 Nov is now marked as the contributor's.
+- *Page and ledgers.* `docs/morris1813.html` re-read against this file and the profile and corrected (No. 17, the
+  hole counts of section 07, the credit for PR #901). The README row now reads 97.6%.
+
 **Credit.** The observation is Brice Dudout's (PR #570). The image check, the count and the change are the
 project's. Andrew Beling's transcription of the sheet and WAINUT's block reversal are as before.
 
@@ -517,7 +604,7 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 - 575.1060 in No. 19, an adverb before "guards" - blocker: open-codes; se with two strokes + ti gives no word, and the
   three copies agree.
 - Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (No. 24, No. 26), 593.813 for Sir (No. 24), 145 with a stroke for relative and
+  1569 for United States (No. 24, No. 26), 145 with a stroke for relative and
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13, 1150 and 572.1101 (No. 19), 1351, 681, 1450, 1037,
   1167 and 1060.1046 (Cevallos note), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
@@ -557,6 +644,12 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 ## Checks not made
 
 These are not gaps in the reading (12 Nov 2026):
+
+- JQA table codes 251 and 257 (Andrew Beling's proposal of 2 Nov 2026: 251 = son, 257 = speci, "soon" at JQA frames
+  0103 and 0188 an anomaly): applied to `../jqa/code_table.tsv` on 1 Dec 2026 by decision of Daniel Bourdeau, and
+  `morris1813_decryption.txt` regenerated from the 1 Nov digits; but the M97 roll 13 frame 1056-1057 entries and M35
+  roll 3 frame 0198 are still not seen on the images by the project (catalog.archives.gov refused by the session's
+  proxy, 1 Dec 2026).
 
 - Frames 0036-0038 and 0050-0057 are further coded copies of the letter of 4 January 1814 and its proposal, whose text
   is known from the clear copies (section 1). Their numerals are not in the repository (working numerals for 0050 and
@@ -603,6 +696,8 @@ These are not gaps in the reading (12 Nov 2026):
 - `beling/letters/1814-11-20_Cevallos/` and `beling/letters/1814-06-21_No17/` (added at integration, 12 Nov 2026):
   `transcription.txt`, `line_by_line_decode.txt`, `reading.txt`; the first also `translation.txt`
 - `word_share.py`, `word_share.txt`: the share of coded words read in each letter reading, by one rule
+- `beling/slips_2026-11-22/` (22 Nov 2026): the image check of the three one-digit places, `README.md`,
+  `readings.tsv` with the frame links and pixel boxes the two blind readings were cut from (the crops are not committed)
 - `claiborne/` (folded in on 14 Nov 2026 from `targets/claiborne1806`, PR #564 and PR #581, Brice Dudout): `transcription.txt`
   (the groups of the three letters lined up with Wagner's words), `transcription_corrections.tsv` (three corrections seen on
   the images), `we028_check.py` (the code sheet under the block reversal, unchanged, against Wagner's words), `key.tsv` (the

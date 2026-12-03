@@ -28,7 +28,7 @@ reader could check against the folder. Rules:
    one). Documents that the project never had in hand do not get an entry.
 5. **Prior solution is the contamination field.** Record whether a reading existed anywhere before this project
    read it (archive decipherment, print, online), when it was found relative to the attempt, and whether the
-   reading used it. Check NOTES' prior-work section and the README row.
+   reading used it. Check NOTES' prior-work section and the `results.json` record.
 6. **Solution steps in order, failures included.** One step per distinct move: access, transcription,
    statistics, hypothesis, crib, solver, control, sibling key, key from source, prediction, reading,
    verification, literature search. Dates where the notes or git give them. Steps of kind solver, hypothesis
@@ -62,7 +62,9 @@ reader could check against the folder. Rules:
    `--na "reason"`. Never edit the reading to make it pass; a weak or fail verdict is a finding.
 
 9. **Credits and provenance.** `outcome.credits` names everyone outside the project who contributed, one item per
-   person and role: `{"who": <contributors.json id>, "role": ..., "note", "date", "source", "published"}`. Roles:
+   person and role: `{"who": <contributors.json id>, "role": ..., "note", "date", "source", "published", "covers"}`
+   (`covers`: the one document a credit is for when it is not the whole target, e.g. "the 13 Oct 1798 letter"; the
+   page's credits line then reads "solution for the 13 Oct 1798 letter"). Roles:
    solution, new cipher, new cipher with solution, verification (George Lasry's four kinds of contribution), key or
    decipherment used (whose key, table, decipherment or edition was applied; `contemporary` for one made at the time,
    `decode` for an unattributed DECODE key), prior solution (`published: false` when unpublished), key corrected,
@@ -72,7 +74,12 @@ reader could check against the folder. Rules:
    contributor produced the result and the project only checked it, `mixed` when one extended the other, omitted for
    the project's own work. `contributed` results are left out of the paper data. From 13 Oct 2026 a target whose
    method applied an existing key or decipherment must credit its owner (`_check_profile.py`). An outside check of
-   the reading adds a `verification` credit and "independent verification" to `outcome.verification`. Never credit
+   the reading adds a `verification` credit and "independent verification" to `outcome.verification`. A folder that
+   comes from someone's lead (its documents are in their lead row, shelfmark and folios, and the lead is older than
+   the folder) gets the finder's `new cipher` credit with the lead or entry number in `note`, added by whoever writes
+   the folder (one `new cipher with solution` credit if the finder also read it); none if those documents were
+   already in DECODE, the catalogue, a lead or a target, or deciphered in print or on Cryptiana, before the lead
+   (issue #969). Never credit
    the withheld fr. 3029 / fr. 3092 targets.
 
 Keep `system.summary` to one sentence. Put prose in the `notes` fields, and keep those short: NOTES.md stays

@@ -1,0 +1,130 @@
+{
+ "schema_version": 1,
+ "target": "cabel_case13",
+ "title": "Richard Cabel's mirror-written note, Newberry Case MS 13, f. 125r (catalogue 3952)",
+ "documents": [
+  {
+   "id": "f125r",
+   "read": "read in part",
+   "shelfmark": "Newberry Library, VAULT folio Case MS 13, f. 125r",
+   "date": "unknown",
+   "year": "unknown",
+   "country": "unknown",
+   "route": "unknown",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "user photographs, 2 Dec 2026",
+    "corrections": 0,
+    "image_quality": "poor",
+    "notes": "Blotted; several letters assumed"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Reversed writing; whether the result is plain English is unproved.",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false,
+   "note": "Dot over y only"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "DECODE, Cryptiana, GL.htm, Digital Scriptorium, Saenger 1989 excerpt, web: none found",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "none",
+  "human_role": "Photographed the leaf and posed the target.",
+  "tools": [
+   "python (image flipping)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Newberry catalogue, Digital Scriptorium, web: no reading found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Images flipped and enlarged; three lines, blots in lines 2 and 3.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Mirror writing in English: line 1 gives 'a pigen an ye hils'; line 2 only in pieces.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Colour-channel and background-removed enhancement, front and show-through; M/N before INGS, 'bird' withdrawn.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "what": "Blind second reading of the enhanced images by a separate model instance: clear letters agree, line 1 words not found independently.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Reversed writing recognised; wording not established.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": "unknown",
+  "grades": "unknown",
+  "verification": [],
+  "notes": "Tentative, read in part.",
+  "class": "unknown"
+ }
+}

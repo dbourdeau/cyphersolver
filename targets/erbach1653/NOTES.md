@@ -86,12 +86,57 @@ Letter 004 is undated. No. 2 (27 Apr 1666) says Erbach has already sent "meine r
 will find them "relevant genug" and not accuse him of inconstancy; with the shared cipher and subject (the division
 of property) this makes 004 the reasons letter, written before 27 April 1666.
 
+## Read share over cipher words only (16 Nov 2026)
+
+README Conventions now measure the read bar over the words written in cipher only. In the readings the deciphered
+text is in plain type and the clear frame in *italics*. The plain words were counted and the italics left out. Holes
+were counted by words with the v2_score rules, one hole per word.
+
+| letter | recorded | cipher words only | holes / words read | state |
+|---|---|---|---|---|
+| 004 | none (state read) | 0.914 | 11 / 117 | read -> read in part |
+| No. 1 (003) | none | 1.0 | 0 / 3 | stays read |
+| No. 2 (006) | none | 1.0 | 0 / 2 | stays read |
+
+Letter 004 has 128 cipher words: 117 read and 11 holes. The eleven holes:
+
+- four letters the writer left out: *folgende[n]*, *nich[t]*, *statu[s]*, *[ru]m*
+- five places marked [X] (ink blot or deletion on the film): *co⟨n⟩[X]ventum*, *sche[X]rts[X]s*, *elector[X]um*, *fidelita[X]tis*, and the [X] after *fratribus*
+- one word with both: *urs[X]ache[n]*
+- the *[..]* before *itum* after *resolution*, where the reading supposes a lost syllable (ct_004.txt has no pair missing there)
+
+The neighbouring-cell slips marked ⟨x⟩ count as read, as before. Letter 004 carried state read with no read_share,
+and its whole reading body, clear frame included, was already 0.856. **The change of letter 004 to read in part,
+and of the class from read to read in part, therefore comes from the read bar as it stood before 16 Nov 2026, not
+from the cipher-words rule.** The pair count (591 of 610, 96.9%) is unchanged.
+
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py erbach1653` apply key.txt to `ct_003.txt`, `ct_004.txt` and `ct_006.txt` with
+decode.py's rule (pair a,b = letter b of key line a) and compare the output with `reading_004.md` and
+`reading_003_006.md`, each letter as one run. Clear text is left out on both sides (the readings carry clear German
+that the transcriptions shorten to "..."); [X] blots are holes on both sides; the reading's ⟨x⟩ slip marks count as
+marked emendations. Of 610 pairs, 589 give the reading's letter, 19 differ with a mark and 2 sit under a blot. Over the
+99 words of the reading in the cipher passages: 70 are the key's output (70.7%), 21 differ with a mark (the writer's
+slips and dropped letters), 8 are unread (blots). The word share is low because one slip or one blot spoils a long
+Latin word; per pair it is 96.6%. Before the marks, seven words differed with no mark: the ⟨x⟩ marks of
+*consci⟨e⟩n⟨t⟩iam* and *consi⟨l⟩iis* stood beside the slips (the key gives *connciertiam*, *consrliis*), and
+*mutatio⟨n⟩es* left the e (key *mutationns*) unmarked; the slip 2,12 r in *et* (key *rt*) had no mark; and *soll*,
+*subditorum* and *befahren* carry a letter no pair gives (key *sol*, *subditorurum*, *befaren*). Three marks were
+widened (*con⟨s⟩ci⟨ent⟩iam*, *cons⟨il⟩iis*, *mutatio⟨ne⟩s*), and *⟨e⟩t*, *so[ll]*, *subditoru[m]* and *befa[h]ren*
+added, with ⟨ ⟩ used for the key slips as the reading's convention has it, so that they still count as read for the
+read share; the three [ ] marks are writer's omissions and count as holes (letter 004: 14 of 128 cipher words, was 11).
+No letter of the reading changed; a note in each reading file's conventions lists the marks. The replay now finds
+every difference marked. Weakness: the key verse was rebuilt from this same text (cribs from the Latin outline), so
+the replay checks consistency between key, transcription and reading, not the key independently.
+
 ## Remaining gaps
 
-- words in the clear German frame of the three letters (not cipher), marked [?] and [..] in clear_text.md -
-  blocker: illegible; microfilm frame, Kurrent at about 25 px per line; the archive holds only this film
-- pair 11 of letter No. 2 (read 7,7, sense needs an s) and the clause p1.11 "nich wie sche[X]rts[X]s" (blots in
-  the manuscript) - blocker: illegible; ink blots over the cipher, same on both filmings
+- words in the clear German frame of the three letters (not cipher), marked [?] and [..] in clear_text.md - blocker: illegible; microfilm frame, Kurrent at about 25 px per line; the archive holds only this film
+- pair 11 of letter No. 2 (read 7,7, sense needs an s) and the clause p1.11 "nich wie sche[X]rts[X]s" (blots in the manuscript) - blocker: illegible; ink blots over the cipher, same on both filmings
+- letter 004: the places marked [X] in ct_004.txt inside the words co⟨n⟩[X]ventum (p1.05), urs[X]ache[n] (p1.10), elector[X]um (p1.19-20), fidelita[X]tis (p2.02) and after fratribus (p1.34): the transcription's mark for "ink blot or deliberate deletion covering one or more pairs" on the film (the overview of image 004 shows black blots on page 1); counted as holes in the read share - blocker: illegible; covered on the film from which ct_004.txt was transcribed
+
+Not listed as open pieces, though counted as holes in the read share by the README rule: in letter 004 the words folgende[n] (p1.10), urs[X]ache[n] (p1.10), nich[t] (p1.11), statu[s] (p1.17) and [ru]m (p. 2) carry a letter for which ct_004.txt has no pair. The pairs run on there with no gap, divider or [X], and the reading marks these letters as ones the writer dropped. That is the transcription's evidence for a writer's omission; it was not re-checked on the film for this purpose. The piece before *itum* (p1.14) follows the writer's word divider "|" directly in ct_004.txt, with no pair between, so the transcription shows nothing missing there; the reading's [..] is the editor's guess that a syllable is lost. These words are otherwise read from the cipher.
 
 ## Escalation
 

@@ -12,6 +12,11 @@ belongs to the line whose baseline it starts from.
 
 The page starts mid-sentence, continuing from f. 46r, and ends mid-sentence ("qu'il"), continuing on f. 47r.
 
+Marks added 1 Dec 2026: in the reading column, [x] is a letter or word the reading gives where the key gives other
+letters or none (`no[s]tre` where the key gives *novstre*, `[f]antasie` for *iantasie*), or the letter beside one the
+key gives and the reading leaves out (`qu[e] avecques` for *qvee avecqves*). `python docs/_replay.py gramont1529`
+lists each against the key. No letter of the reading was changed.
+
 | L | aliases | decoded | reading |
 |---|---|---|---|
 | 01 | `T b e W + R d q n t R s C 7 X s W s b n R 4 L l e Y + R # o 8 + R` | &qvedetovteschosesqveielvidemande | et que de toutes choses que je luy demande |
@@ -38,12 +43,12 @@ The page starts mid-sentence, continuing from f. 46r, and ends mid-sentence ("qu
 | 22 | `+ o n H 8 d o G W ~ f l H 8 n 4 C d o e o 8 d b n 4 l` | davantagelanvictavantqvil | davantage, la nuict avant qu'il |
 | 23 | `v H r t 4 s d + R C W s d R k 4 = R i l F R 4 s t k 8 G` | partistdecestevilleilfeistvng | partist de ceste ville il feist ung |
 | 24 | `s q 8 G W b e R 4 L k X e s W 8 n q Y R l R b n L l ~ l H` | songeqveievovsenvoieleqvella | songe, que je vous envoie, lequel l'a |
-| 25 | `# Y s W 8 # W r k R 4 = R e s L # R 8 t G r H 8 + R J o 8 d o s 4 R` | misenmerveillevsementgrandeiantasie | mis en merveilleusement grande fantasie (1st glyph read as J, see notes) |
+| 25 | `# Y s W 8 # W r k R 4 = R e s L # R 8 t G r H 8 + R J o 8 d o s 4 R` | misenmerveillevsementgrandeiantasie | mis en merveilleusement grande [f]antasie (1st glyph read as J, see notes) |
 | 26 | `+ A n l d H 8 t b e 4 l + i C d b n i l ~ l W s X 8` | davltantqvildictqvilleson | d'aultant qu'il dict qu'il le son- |
 | 27 | `G W H R 8 7 W e r R b n 4 l H s q 8 G R + o n l d r R s` | geaenhevreqvilasongedavltres | gea en heure qu'il a songé d'aultres |
 | 28 | `F g i s v l e s 4 W k r s C 7 q s W s b n W l k Y s q 8 t` | foisplvsievrschosesqvelvisont | fois plusieurs choses que luy sont |
-| 29 | `H k W 8 e R s T 8 R s L s d + W C l A r R + n + i C d s q 8 G` | avenves&nesestdeclaredvdictsong | advenues; et ne s'est declaré du dict song- |
-| 30 | `W H k R C b n R s G r H 8 + L + 4 F J + W 8 C R + L 8 R 8 + 4 r W` | eavecqvesgrandedifidencedenendire | e avecques grande diffidence de n'en dire |
+| 29 | `H k W 8 e R s T 8 R s L s d + W C l A r R + n + i C d s q 8 G` | avenves&nesestdeclaredvdictsong | a[d]venues; et ne s'est declaré du dict song- |
+| 30 | `W H k R C b n R s G r H 8 + L + 4 F J + W 8 C R + L 8 R 8 + 4 r W` | eavecqvesgrandedifidencedenendire | e avecques grande di[f]fidence de n'en dire |
 | 31 | `H k C e 8 R C 7 X s W b n R H n 8 G 7 X M W s R n l ~ f` | avcvnechoseqveavnghommesevl | aucune chose que a ung homme seul. |
 | 32 | `A C W s d R C H k s W 4 R e q k s s n P l 4 R b e i l` | acestecavseievovssvpplieqvil | A ceste cause je vous supplie qu'il [cont. f. 47r] |
 

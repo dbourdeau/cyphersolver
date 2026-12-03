@@ -117,17 +117,20 @@ German with Latin phrases, reports from the envoys at Osnabrück in 1647. Holes 
 - Clear drafts for f.102, f.104 and f.204 - blocker: not-attempted; Nr. 529 searched only in the frames listed in `nr529/README.md`; Nr. 543 (Krull's draft reports), 537, 538, 540, 546 not checked.
 - Frame 278 of Nr. 530 ("Signatura catalogi sive clavis": a sign table and a long cipher passage with interlinear glosses) and frames 5, 6 - blocker: not-attempted; 23 gloss pairs of frame 278 now agree with the worksheet key (146/153 letters, PR #578, not blind), but its cipher passage is not read as a text and its signs are not used for the name signs; frames 5, 6 not compared.
 - The 1645 annexes Nos. 31 and 32 (f.210-212): delta lines, the Elbe clause, zeta, the 27/72 year, the secretary's surname - blocker: not-attempted; 16 items in `nr540/f210_gaps.tsv`, the clear copies are in Nr. 540 Bd. 1.
-- Nos. 20, 21, 22, 23 gamma (frames 250-259) and Nos. 3, 20 (frames 161-162): holes and marked repairs in most lines, strict 54-57% on the three with a word ledger - blocker: not-attempted; the hand again, and clear copies in Nr. 540 or drafts in Nr. 529 not yet searched for them. No. 29 (frames 244-245) and the cipher in the letters of frames 15-28, 186, 203, 252, 281, 283 are not filed.
+- Nos. 20, 21, 22, 23 gamma (frames 250-259) and Nos. 3, 20 (frames 161-162): holes and marked repairs in most lines, strict 54-57% on the three with a word ledger - blocker: not-attempted; the hand again, and clear copies in Nr. 540 or drafts in Nr. 529 not yet searched for them. No. 29 (frames 244-245) and the cipher in the letters of frames 186, 203, 252, 281 are filed as blind decodes of 16 Nov 2026 (below); frames 15-28 and 283 are not filed.
 - Name signs (Catalogus, frames 3 and 278) left as holes ('|') - blocker: not-attempted.
-- f.101 is short (35 cipher words, one reader) - blocker: too-short for its own control; its clear draft is in Nr. 529 frame 532.
+- f.101 is short (35 cipher words) - blocker: too-short for its own control. Read on 14 Nov 2026 with its clear draft (Nr. 529 frame 532, transcribed in `readings/f101_R5.md`); the R5 transcription and the draft reading are one AI reader's, not checked by a person - blocker: not-attempted (a second reader).
+- f.5 and f.7 (= f.6 verso) are read in part, f.6 recto is decoded, not read (14 Nov 2026 section at the end): 2, 4 and 4 cipher words unread, 6, 8 and 15 repairs the Nr. 529 drafts do not carry, and the name signs unvalued (5, 9 and 19) - blocker: not-attempted; the letters R5 could not settle need a second reader on the image, the clear German of the slips between the cipher runs is only partly transcribed, and the name signs wait on the Catalogus (line below).
+- Blind sibling decodes of 16 Nov 2026 (`blind16/`): No. 29 (77.4%), frame 281 (87.8%), frame 203 (70.9%) and frame 186 (66.1%, 62 letters) pass the strict letter judge and the shuffle control but read as sentences only in part (`_check_reading`: not readable), so all four are 'decoded, not read'; frame 252 fails at 53.8% (recorded only) - blocker: not-attempted; the hand (recurring o/c, f/n, q/d, t/l, k/o slips, `blind16/JUDGE_NOTES.txt`) and 147 drawn name signs in No. 29; a second blind transcription, the Catalogus name signs and a search of Nr. 529 / Nr. 540 for clear copies are workable.
 
 ## Escalation
 
-- [x] siblings: the five bare slips and the two training slips of Nr. 530 found and decoded; frame 278: 23 gloss pairs checked against the key (PR #578), passage unread; eight more annexes (frames 161-162, 240-243, 250-259) decoded by Andrew Beling, 14 Nov 2026 (open)
+- [x] siblings: the five bare slips and the two training slips of Nr. 530 found and decoded; frame 278: 23 gloss pairs checked against the key (PR #578), passage unread; eight more annexes (frames 161-162, 240-243, 250-259) decoded by Andrew Beling, 14 Nov 2026; No. 29 and the letters of frames 186, 203, 252, 281 transcribed blind and decoded 16 Nov 2026 (`blind16/`), crediting Beling's hold (open)
 - [x] clear-pages: Nr. 529 clear drafts found for f.5, f.6, f.7 and f.101 (frames 875, 881-882, 532); not for f.102, f.104, f.204 in the frames searched; Nr. 540 Bd. 1 holds the clear copies of the 1645 annexes Nos. 31 and 32 (frames 633-634, 648-650; PR #578), not yet searched for the other annexes (open)
 - [x] known-keys: the envoys' own key (frame 168, AMPHICTYONES) equals KEY_v2 in all 12 pairs; decoding the slips with it gives the same letters
 - [ ] print: Acta Pacis Westphalicae and older Magdeburg histories not searched page by page
 - [x] key-rebuild: not needed (the key is complete)
+- [x] retry on the four slips with a clear draft (14 Nov 2026): f.5, f.6 recto and f.101 transcribed again from the image (R5, not blind) and read against the Nr. 529 drafts, f.7 read from R3 and its draft: f.101 read, f.5 and f.7 read in part, f.6 recto still decoded, not read
 - [ ] retry: f.102, f.104 and f.204 re-transcribed by a third reader (R3, non-blind, 13 Nov 2026, `NOTES_R3.md`); f.7 also, as a check against its draft; f.101 not; blind fourth reader b198 (13 Nov 2026, `blind4_b198/`) on f.102, f.104, f.204: 26-42% strict, now the figures of record; still below 65% (open)
 
 ## How to reproduce (standard-library Python, no network)
@@ -423,3 +426,147 @@ Checked by an AI agent at integration; the contributor's section above is left a
   Nr. 540 copies). The key and the first readings are Malcolm McBratney's. Two parts overlap work Malcolm McBratney has
   announced (frames 226-259 against the Nr. 529 diary; frame 278); both contributors' files stay side by side.
 
+## Addition of 16 Nov 2026 (Malcolm McBratney, with Claude): blind sibling decodes, crediting Beling's hold
+
+**Credit first.** Andrew Beling's addition (PR #578, "Not added (held)" above) held No. 29 (frames 244-245) and the
+cipher in the letters of frames 15-28, 186, 203, 252, 281 and 283. These files are filed with that hold credited: the
+texts were identified in his addition, and his notes (77 of 118 No. 29 records low-confidence; the letters fragmentary)
+are the earlier look at them. Nothing below uses his transcriptions or readings; they were not opened for this work.
+
+**What was done** (`blind16/`, one folder per text, everything frozen before the decode):
+- Key frozen first: `blind16/FREEZE/key_upstream.tsv` = upstream `key.tsv` of commit 89e25ef, sha256 c734821e... (`blind16/FREEZE.txt`).
+- Blind transcription: one AI reader (Claude) per text, given only the image crops (`blind16/IMAGES_SHA256.txt`,
+  `blind16/FETCH_LOG.txt`; LASA viewer, no bot check) and a shape-label sheet (`<doc>/blind_packet/`): no key, no earlier
+  transcription, no web. Each `BLIND.tsv` hashed before the decode (`<doc>/FREEZE_blind.txt`; the path in that file is
+  where it was made).
+- One mechanical decode (`blind16/decode_once.py`, upstream `decode.py` dec_word unchanged): `<doc>/decode_once.txt`,
+  `<doc>/DECODE_RUN.txt`. Copies under `transcriptions/*_blind16.tsv` and `decryptions/*_blind16.txt`.
+- A strict one-pass judge per letter unit, no edits (`blind16/JUDGE_NOTES.txt`, `<doc>/judge.tsv`).
+- Shuffled-key control (`blind16/shuffle.py`, `blind16/shuffle_out.txt`): key values permuted among the cipher signs,
+  5,000 per seed, scored with `lang` model de-1640s (mean log-prob per character). Pass bar fixed before the run:
+  fewer than 5 of 5,000 at or above the real score at both seeds.
+- Readings: the judge's segmented text unchanged, holes marked (`blind16/build_reading.py`, `readings/*_blind16.md`);
+  English by Claude, unchecked (`translations/*_blind16.md`).
+
+| text | cipher words / letters | strict judge (letters) | shuffle, seed 20261112 / 7: >= real of 5,000 (real; max) | _check_reading | filed as |
+|---|---|---|---|---|---|
+| No. 29, frames 244-245 | 1,065 / 6,611 | 5233/6765 = 77.4% | 0 / 0 (-3.4806; -6.7911, -6.7034) | 0.094 not a reading | decoded, not read |
+| slip, frame 281 | 60 / 438 | 388/442 = 87.8% | 0 / 0 (-3.0187; -6.8349, -6.6625) | 0.391 not a reading | decoded, not read |
+| letter, frame 203 | 30 / 186 | 134/189 = 70.9% | 0 / 0 (-4.2821; -6.1099, -6.1810) | 0.455 marginal | decoded, not read |
+| letter, frame 186 | 11 / 62 | 41/62 = 66.1% (short) | 0 / 0 (-4.0527; -6.2476, -6.2979) | 0.533 marginal | decoded, not read |
+| letter, frame 252 | 14 / 92 | 57/106 = 53.8% | 0 / 0 (-5.2187; -6.5033, -6.7975) | not run | failed our 65% line: recorded only, no reading |
+
+Counts of words and letters are from `DECODE_RUN.txt` (script-written). The judge unit is a cipher letter (plus [S],
+[blot] and '?' units as N), not a cipher word, so these shares are not comparable with `fraction_read` (cipher words)
+and do not enter it. Missing letters are not penalised (the one lenient rule, listed in the judge notes).
+
+**Class.** With all entries "decoded, not read" (the four above and every earlier one), `outcome.class` is set to
+"not read", as `docs/_texts.py` reading_problems requires; the method stays "read with known key".
+
+**Not claimed.** No text here is read: the strict letter shares pass our own 65% line for four texts, but none builds
+sentences with few holes. No content is claimed first: Nr. 529 and Nr. 540 were not searched for clear copies of these
+texts, and the contemporaries had the key.
+
+
+## Integration check, PR #688 (16 Nov 2026): the blind sibling decodes reproduce; all stay decoded, not read
+
+Checked by an AI agent at integration; the contributor's section above is left as filed. No person has checked the
+transcriptions, the readings or the English of these five texts.
+
+| claim | filed | here | how |
+|---|---|---|---|
+| key frozen = `key.tsv` | sha256 c734821e... | the same for `blind16/FREEZE/key_upstream.tsv`, `key.tsv` of 89e25ef and `key.tsv` on main | `git show`, sha256 |
+| five `BLIND.tsv` hashes | `FREEZE_blind.txt` | 5 of 5 match | sha256 |
+| one decode each | `decode_once.txt` | byte for byte on a rerun; a decoder written here from `key.tsv`: 0 differing rows of 1,354 | `decode_once.py` on copies; own script |
+| strict letter judge | 5233/6765, 388/442, 134/189, 41/62, 57/106 | the same, from the marks column | recount of `judge.tsv` |
+| shuffled keys | 0 of 5,000 in ten runs | the same, every figure of `shuffle_out.txt` | `shuffle.py` on a copy |
+| `_check_reading` clean share | 0.094, 0.391, 0.455, 0.533 | 0.092, 0.346, 0.400, 0.444 (No. 29, 281, 203, 186): all "not a reading" | `python docs/_check_reading.py magdeburg1647` on the filed readings |
+
+- **Images** (LASA viewer, max jpg, no bot check): frame 281, all 60 cipher words, and frame 245 left, lines 1-5 (49
+  rows: 44 cipher words, 4 drawn signs, one struck word), agree with the blind transcriptions word for word at the size seen here; g/q and c/e cannot
+  be told apart at that size, which is where the judge's E letters sit. The hashes in `blind16/IMAGES_SHA256.txt` cannot
+  be rechecked: the viewer re-encodes the jpg on each request (two fetches of frame 281 gave two hashes).
+- **Blind, by the contributor's record.** The packets (`blind_packet/PROMPT.txt`, `SHEET.md`) hold shape labels and no
+  values, and the hashes show the decoded files are the frozen ones. The order (key frozen 01:39 UTC, transcriptions
+  finished 01:44-01:50, hashed, decoded 01:51) is from the files' own times: one commit, no outside stamp.
+- **By words.** The filed shares count letters. By the README rule (holes are counted by words), cipher words with
+  every letter S and no letter supplied: No. 29 531 of 1,212 judged rows (0.438), frame 281 35 of 60 (0.583), frame 203
+  10 of 33, frame 186 4 of 11, frame 252 4 of 28. "Decoded, not read" is the right state for the four; frame 252 is a
+  failed result and has no reading. None enters `fraction_read`.
+- **"Beling's hold".** The line "Not added (held)" in the Beling section says which texts Andrew Beling left out of his
+  own addition (PR #578). It is not a reservation: catalogue 1639 has no `reserved` field, and `research/SWEEP.md`
+  ("Reserving a lead", "Claiming a catalogue entry you did not find") knows no other kind. His files for these texts
+  were never in this folder, so nothing of his was used or replaced; he is credited in `profile.json` for the pointer.
+- **Class.** `outcome.class` "not read" follows from the texts list on main (every entry "decoded, not read") and
+  clears the reading check, which was failing on main for this folder. A pull request that files a text as read or
+  read in part (PR #635: f.101, f.5, f.7) has to set the class back when it merges; the two do not touch the same texts.
+- **No reading review** is recorded: nothing here is offered as a reading.
+
+**Class after the merge with the 14 Nov readings (16 Nov 2026).** This addition and the section below were made on
+separate branches. With f.101 read and f.5 and f.7 read in part (next section), not every entry is "decoded, not read",
+so `outcome.class` is "read in part" again; the four blind decodes above stay "decoded, not read".
+
+## 14 Nov 2026: full texts and readings of the four slips with a clear draft (audit sections I and J)
+
+By Claude (session of 14 Nov 2026). No existing file was changed except `profile.json` and this file; every figure of record above stays as filed.
+
+**Section I.** `outcome.texts` had no entry for f.5 and f.6, although their transcriptions and decodes were in the folder (the training files). Both are now listed. `outcome.key_file` was missing: now `key.tsv`, `gloss/KEY_lasa_v2.txt`, `gloss/worksheet_frame168.txt`. The f.7 entry now also lists the R3 transcription and decode, which were in the folder and not listed.
+
+**Section J: what was tried.** Every entry was "decoded, not read". The four slips whose text survives in clear in Nr. 529 were taken through the re-reading loop (a contemporary clear text exists, so the reading follows the figures and the draft together); f.102, f.104, f.204 and the eight Beling annexes were not touched.
+
+- Images fetched from the LASA viewer (max jpg, one at a time): Nr. 530 frames 8, 10, 11, 117 and Nr. 529 frame 532. Frame 11 was fetched and not used.
+- New transcriptions R5 of f.5, f.6 recto and f.101 (`transcriptions/*_R5.txt`): one AI reader, **not blind** (key, earlier transcriptions, decodes and the Nr. 529 draft pairs known), not checked by a person. Where the image at 2x-3x did not settle a letter, the earlier reader's letter is kept and the word is marked `?`. They carry the clear text of the slip in braces as far as it could be read. Decodes `decryptions/*_R5.txt` (the frame-168 table, cipher=plain per word).
+- Found on the images: on f.6 the letter R1 wrote y in `udydf` (twice) is a double i, so the word is `udiidf` = herren; f.5 `sdk-dodi` = "beyeger" is one word over a line end, read "bey Eger"; f.5 `wir-nzl` (R1 took `wir` for clear text and has `nzl` = fat) = prifat; f.101 `hdifgxdf` = vernomen, `rfbodbzxsl` = insgesambt, `qgfbrtrz` = consilia.
+- The clear draft of f.101, Nr. 529 frame 532 right (fol. 484r), was opened and transcribed (it was only located before): it gives the whole passage and names the three signs of the slip (Schweden, H. Salvius, die Cathol.). The cipher has "vernomen" where the draft has "nachricht erlanget".
+- Readings and English: `readings/f5_R5.md`, `f6_R5.md`, `f101_R5.md`, `f7_R3_reading.md`; `translations/f5_R5.md`, `f6_R5.md`, `f101_R5.md`, `f7_R3_en.md`. In them a word is plain if the decode gives it as it stands or if the draft confirms a repaired word; `[?word]` if repaired without the draft; left as decoded in brackets if not read. f.7 was read from R3 (frozen before its decode and before its reader opened the draft) and `nr529/f7_R3_vs_frame882_pairs.tsv`, with no image.
+
+| slip | cipher words | stand as decoded | repairs the draft confirms | repairs it does not carry | not read | words read / words | with unvalued name signs as holes | `_check_reading`, reading body | state (was decoded, not read) |
+|---|---|---|---|---|---|---|---|---|---|
+| f.101 | 34 | 22 | 9 (+ the 3 signs named) | 1 (`ci`) | 0 | 33/34 = 0.971 | 36/37 = 0.973 | 1.000 | **read** |
+| f.5 | 54 | 29 | 17 | 6 | 2 | 46/54 = 0.852 | 46/59 = 0.780 | 0.714 | **read in part** |
+| f.7 = f.6v (R3) | 82 | 50 | 20 | 8 | 4 | 70/82 = 0.854 | 70/91 = 0.769 | 0.625 | **read in part** |
+| f.6 recto | 100 | 58 | 23 | 15 | 4 | 81/100 = 0.810 | 81/119 = 0.681 | 0.462 (0.591 with the signs taken as names) | decoded, not read (partial reading kept) |
+
+f.6 recto stays decoded, not read: its 19 unvalued name signs and 19 unconfirmed or unread words fall in nearly every sentence, and the body is under the bar of about 0.60 clean sentences.
+
+**What the three say.** f.101 (Dec 1646): in Sweden they were not altogether content that Salvius stayed so long at Münster, so "der Alte" began to grow quieter, the more so as intercepted letters showed what designs the Catholics and the Venetian had. f.5 (Aug 1647): letters lately sent over, among them Father Mulman's to his confessor, were communicated in the original as intercepted near Eger; something in them against the preliminaries; a letter of Schröder almost worse. f.7: it is not always good when two envoys of equal authority serve together; praise of the understanding and moderation of a man said to be coming out in another's place.
+
+**None of this is first for content** (all four are in clear in Nr. 529), and f.5 and f.6 are the key's training text, so they test nothing about the key.
+
+**Profile.** `outcome.class` stays read in part and `outcome.method` stays "read with known key" (owner's decision). `fraction_read` 0.3814 → 0.0432, re-measured as cipher words of the documents that read / all cipher words filed: (54 + 82 + 34) / 3,935 (f.5, f.6 100, f.7 82, f.101 34, f.102 84, f.104 100, f.204 52, Beling annexes 3,429). The old figure was the strict share of single words on the five held-out slips at first pass; those per-slip figures are unchanged in the table of counts above. `documents[]`: f101 read, f6 not read.
+
+**Not done.** f.102, f.104, f.204 (no clear draft found) and the Beling annexes were not re-read; f.210 and f.212 have clear copies in Nr. 540 and a source-assisted edition by the contributor, and were left at the state the integration check of 14 Nov set. The R5 transcriptions have no second reader.
+
+## 24 Nov 2026 - No. 29, view 244: three blind sign-shape sheets (Brice Dudout, with Claude), `dudout/no29_fr244_sign_check/`
+
+A new pass on view 244 only. It builds on McBratney's blind16 transcription and judge and on Beling's prior work, and
+changes none of their files. The figure of record (77.4% on views 244-245) is unchanged and No. 29 stays decoded, not
+read. No image or derivative is filed (LASA licence).
+
+- **Sheet A (g/q).** 10 words read.
+- **Sheet B (g/q, g/y).** 10 words read. Two of them are {probable}: cuius, from a distinct capital form "G-maj"
+  valued c by sense, and erclaret.
+- **Sheet C (t/l, d/e/c, final f/n).** All 8 decided targets confirm the transcription: the scribe left these letters
+  in clear (n for f, e for d, l for t). 9 words read that way, all {probable}.
+- **Extension.** The sheet C rule applied mechanically to the rest of the view, not checked by eye, reads 29 more
+  {probable} words.
+- **View 244 words read:** **206 of 432 sure (47.7%)**, the count under the sure-words rule (integration, 24 Nov 2026). With
+  the {probable} words, including the 29 of the unchecked extension: 188 -> 198 -> 208 -> 217 -> 246 of 432 (56.9%).
+  S letters 1961 -> 2024 of 2438.
+- **Controls.** Sheet A: 2 valid controls, both passed (C2 was boxed on the wrong sign). Sheet B: 2 valid, both passed.
+  Sheet C: 3/3 passed. Recorded as `outcome.sign_check`.
+- **25 Nov 2026: sheets D and E (PR #988).** Same folder, same reader, sheets built and scored by Claude.
+  - **Sheet D (g/q/y, 12 targets, controls 3/3).** 11 targets seen as a different form (9 g->q, one of them y->q;
+    2 q->g); L26 "urdsdhyif" y as transcribed. 10 words read sure, among them the two badly boxed places of sheet B
+    (L18 asked again gives mochte; L26 stays as transcribed). "comen" (judge "komen", c for k) is {probable}.
+    Recorded as `outcome.sign_check`.
+  - **Sheet E (last g/q places, 4 targets, controls 3/3).** L40 and both letters of L7 q, L22 g as transcribed. 2 words
+    read sure. Under the schema minimum of 8 signs, so here and in a solution step only, not in `outcome.sign_check`.
+    Its three controls are places the same reader re-read on sheet D: they show he sees the same sign the same way
+    twice, not a reading of a sign whose form was never in doubt.
+  - **Counts of view 244, before -> after.** Sure: 206 -> 216 (D) -> 218 (E) of 432 (50.5%). With {probable}:
+    246 -> 257 -> 259 (60.0%). S letters 2024 -> 2035 -> 2038 of 2438. g and q stay two signs.
+  - The figure of record (77.4%, views 244-245) and the class are unchanged: No. 29 stays decoded, not read.
+  - Rule, key and answers are in one commit, so their order rests on the contributor's record. The key files were
+    redacted before publication; the original hash is given for sheet D only. Not checked: the glyphs on view 244.
+- **Next.** An eye check of the extension family by family, then view 245.

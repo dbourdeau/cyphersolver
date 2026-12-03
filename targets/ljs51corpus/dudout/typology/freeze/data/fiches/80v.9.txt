@@ -1,0 +1,22 @@
+# UNITÉ 80v.9
+
+## Record chains_all.json : 80v.9
+- style: "the same family as 80r.9: cursive forms with loops, bowls, small circles, a long boat-shaped bowl, Pi, a box, H on a bar, Lambda pairs; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "heading 80v l.5-8: ثم كتبت له ما ترجم لي الشيخ ناصر الدين [بن?] سلار بدمشق ايضا لما راى حل هذا المذكور وجوابه مع قصيدة مذكورة في الاجوبة الشامية وجوابها وورى فيه بخمسة عشر نوعا من الكتابة في اربعة ابيات منها ('then I wrote for him what the shaykh Nasir al-Din [ibn?] Sallar in Damascus enciphered for me, when he saw the solution of the above and its answer, with a qasida recorded in the Ajwiba al-Shamiyya and its answer; he alluded in it to fifteen kinds of writing in four verses, of which:'). After the block 81r l.1: فحله في اسرع وقت وارسله وهو."
+- notes: "Repair thread across the left end of l.11-13 on 80v; the segmenter loses the last word of l.13 there."
+- fit_check: "signs > letters (76 vs 73, ratio 1.04); 18 groups vs 18 words. Group by group equal except three words one sign longer in the cipher: ريحان 6 (5), نسيب 5 (4), في 3 (2). The verse names scripts (naskh, rayhan, hawashi, riqa', thuluth, ghubar, muhaqqaq, mulahhaq [?]), the first of the four verses with fifteen kinds of writing."
+- answered: "yes"
+- plaintext.text: "نسخ ريحان عارضيك نسيب بحواشي رقاع حسنك ملحق / ثلث عمر العذول فيك يقضى في غبار فليت وصلي محقق"
+- style de la chaîne citée 80r.9: "cursive Arabic-like forms with loops, bowls and small dotted circles (ε with a dot, m-shape, ك-like, a long ب bowl, 2/٢, Lambda, V, a triangle pair): signs drawn from several scripts, as the heading says (seven pens); dividers a stroke with three dots above"
+
+## Ligne keys_eye/REPORT.md
+| 80v.9 | 73 | 73 | 73 | 22 | 5 | 98.5% / 100.0% (68 occ.) | n/a | partly consistent: the open crossed loop covers ي and ت, which share a skeleton. Other repeated shapes remain consistent. |
+
+## keys_eye/80v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 73
+- letters: 73
+- measures: {"signs_total": 73, "letters_total": 73, "aligned_pairs": 73, "shapes": 22, "singleton_shapes": 5, "repeated_occurrences": 68, "consistency_letter": 0.9852941176470589, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ي": ["S5", "S20"]}}
+- verdict: "partly consistent: the open crossed loop covers ي and ت, which share a skeleton. Other repeated shapes remain consistent."
+- notes: "The copy at 81r.3 dots initial ي of يقضى below. Its cipher sign is the open crossed loop also used for final ت in فليت; final ى is normalized as ي. The tear reaches the last ladder in في but both sides of it are visible. Both final pointed roofs in محقق have their own dot; a divider follows the two signs. No red gloss."

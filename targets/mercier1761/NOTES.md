@@ -117,6 +117,20 @@ Unsolved Catalogue no. 542 (research/central_archives sweep, Oct 2026).
 Web search (26 Oct 2026: shelfmark, correspondents, date, "chiffre" + Martinique 1761) found no published
 decipherment. Not on DECODE. Not on cryptiana.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py mercier1761` apply key1761.tsv to `transcription.txt` (apply_key.py's rule: one
+value per group, a '?' group open) and compare it with `decipherment.txt`. The letter is one run, because the line
+breaks of decipherment.txt do not follow the cipher lines. Clear text is left out on both sides, since decipherment.txt
+shortens the long clear passages with '…'. 356 of 384 words of the reading are the key's output (92.7%). The other 28
+differed with no mark: doubled consonants the cipher writes once (*mi[ll]e*, *parei[l]le*, *bari[l]s*), endings
+supplied (*baril[s]*, *lation[s]*, *moin[s]*, *ri[en]*), corrections (*puissen[t]* for *puissend*, *te[z]*, *aupr[è]s* for
+*aupris*, *[t]rois* for *rrois*, *à [de]mi* for *a a mi*) and letters the reading leaves out (*farin[e]* for the key's
+*farines*, *livr[e]* for *livres*). 22 brackets were added to `decipherment.txt` and three existing ones widened to cover
+the difference (*el[le]* to *[elle]*, *t[r]ois* to *[t]rois*, *que[nce?]* to *con[séquence?]*). No word changed, and the
+replay now finds every difference marked. `reading.txt` (the prose version) is not bracketed. Note: the header's
+"spelling as enciphered" example *longeur* is printed *longueur* in the text; it is now *long[u]eur*.
+
 ## Remaining gaps
 
 - About 40 single-use word codes (47 of 818 tokens): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 100 and 511 ("l'[100]ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; each occurs once, in a context that admits several words, and the 1761 key is not online (sibling and context exhausted)

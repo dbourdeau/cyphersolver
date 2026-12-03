@@ -9,7 +9,7 @@ Pisany are in Nevers's numerical cipher no. 46 and stay in `targets/nevers1593/`
 with its own page. This entry is the Court symbol cipher no. 60 (Tomokiyo's numbering; BnF fr. 3995 ff. 108-111,
 "Chiffre baillé à Monsieur de Nevers, Montereau, aoust 1593") and the letters of Nevers to Louis de Revol, secretary of
 state, written in it: fr. 3985 f. 88 (21 Aug), f. 115 (27 Aug, one line), f. 176 (2 Sept, no. 88 with duplicate
-no. 94), fr. 3986 f. 146v (7 Oct), f. 157v (Coire 9 Oct, no. 75), f. 198 (Desenzano 23 Oct, no. 101).
+no. 94; the contributor reports that no. 94 is an Italian print, not a copy: see "Issue #32, follow-up of 13 Oct 2026"), fr. 3986 f. 146v (7 Oct), f. 157v (Coire 9 Oct, no. 75), f. 198 (Desenzano 23 Oct, no. 101).
 
 **22 Oct 2026, reading audit** (George Lasry's test: can a reader build coherent sentences and translate them?):
 ff. 88r, 146v and 157v are **decoded, not read**: token-by-token decoder output with a few anchors and nothing between
@@ -41,7 +41,7 @@ corrections), `decode60.py`, `atlas60.md` (the copyist's forms), `ct_3986_f146v.
 * fr. 3986 no. 75, Coire 9 Oct 1593, ff. 156–157v (c. 306–309): clear copy with about 90 symbols of cipher no. 60 in
   the first lines of f. 157v (letters, Roman numerals, crosses, digits). Full-resolution page and crops kept in the
   session scratch of 17 Sept (`revol/B309*.jpg`, not kept), not yet read.
-* fr. 3986 no. 68 (Vese 7 Oct), fr. 3985 no. 88 (2 Sept, with its duplicate no. 94) and fr. 3986 no. 101 (Desenzano
+* fr. 3986 no. 68 (Vese 7 Oct), fr. 3985 no. 88 (2 Sept, with its duplicate no. 94 per the BnF catalogue; disputed, see "Issue #32, follow-up of 13 Oct 2026") and fr. 3986 no. 101 (Desenzano
   23 Oct) were not located on the image: the downloader was throttled (HTTP 429, two other sessions on Gallica) and
   stopped at fr. 3985 c. 320 and fr. 3986 c. 388.
 * Key no. 60 (fr. 3995 ff. 108–110, c. 208–211, full-resolution images fetched) is a symbol alphabet with about five
@@ -129,13 +129,55 @@ worked).
 * f. 88v: 116 units transcribed by the contributor; no reading under key no. 60 (he also tried keys 65, 66, 76).
   Not re-checked symbol by symbol here.
 
+## Issue #32, follow-up of 13 Oct 2026 (tunarob, after the issue was closed)
+
+[Contributor's report, not checked here, except where said.] Robert Węglarek posted two comments on 13 Oct 2026
+(https://github.com/dbourdeau/cyphersolver/issues/32):
+
+- **Files.** A zip (`nevers-f88-iiif-scripts.zip`, attached to the issue comment): `iiif-regions.tsv` (363 IIIF regions
+  recorded for the case, with a URL template; 54 rows from two run manifests have no description) and `scripts/`
+  (`score_v2.py` with unit tests, the f. 88r v3 and f. 88v v5 transcriptions, and our `instruction_31aug_print.txt` as
+  the lexicon; standard library; expected output f. 88r P = 0.065, f. 88v P = 0.159). The attachment could not be
+  fetched from this session (1 Dec 2026, the GitHub attachment URL is refused here); only the pointer is recorded.
+- **Correction to his report.** The map he called "key-only" also used values from the glossed Instruction of 31 Aug
+  (view 264), not only the key images.
+- **No. 12 withdrawn.** At 3-7x the f. 111 col. 1 compounds f++, Ⱡ++, 2++ and ++C have two stems and one crossbar
+  that runs through the letter (f++ at f. 111 region 400,5150,120,85); the bar inside Θ belongs to the Θ. Our labels
+  (kept on 12 Oct) stand; no value changes.
+- **No. 7 (be), two forms.** In the table (f. 110v col. 4) be is a plain d, as in `key60.txt`; on the sheet (f. 109,
+  syllabary, region 3570,2080,200,130) he still sees a y shape (two arms open at the top, a long heavy tail down-left,
+  no bowl, no ascender). So the key may give be in two forms, and a long-tailed y on f. 88 may be be rather than s.
+  The value is not in dispute.
+- **Shuffle control replicated.** With our `stat()`, K map, KEY from `decode60.py` (c60e6dd891) and our f. 88 tokens,
+  and the Instruction print alone as lexicon (`fr-henri4.txt` is git-ignored; 251 words of 6+ letters seen twice or
+  more), f. 88r gives *absolution*, 0/5000, P = 0.0002, as ours. Two limits: it depends on 8 = t from the table (with
+  8 = f from the sheet the word disappears); and on f. 88v (v5, first variants) and fr. 3986 f. 198 (23 Oct, 35 tokens)
+  every shuffle scores 6, because the single sign + = *nostre* is a 6-letter word, so both give P = 1: the test only
+  says there is no lexicon word of 7+ letters under key no. 60 there.
+- **R6 candidate "pretexte qu'il a".** Taking the dotless pair x x as the single sign xx = t,
+  `10 E q 4 xx ur f++ ∂` = p re te x t e qu'il a (10 = p, E = re, q = te, 4 = x, ur = e from the key). Open: whether the
+  pair is the ·x·x· sign (not settled on the microfilm). "pretexte" occurs twice in the Instruction print. Found by eye
+  after our *qu'il*: a candidate, not a reading.
+- **f. 115r** (view 231, 27 Aug): one cipher line of about 13 units, `++ –ꝺ? 12 –e e ij? y Ⱡ T ·x? 20 q 4?`; it does not
+  read (at most "son").
+- **f. 176r** (view 353, 2 Sept): about 150 units in eight or more stretches; about 68 transcribed roughly; no reading
+  beyond the codes oo+ = le Roy and f++ = qu'il.
+- **No. 94 is not a second copy.** The BnF catalogue says no. 94 has "même contenu que la pièce portée sous le n° 88",
+  but no. 94 (ff. 181-182) is an Italian print signed by Carlo Emanuele, to the Savoy ambassador, of the same date; so
+  there is no second witness for f. 176. Not checked here on the images; the "duplicate" statements above are marked.
+
+The f. 115 and f. 176 transcriptions, `iiif-regions.tsv` and the scripts are not in the repository.
+
 ## Remaining gaps
 - ff. 88r, 146v, 157v decoded, not read (one line per passage below) - blocker: illegible; see the lines below
 - fr. 3986 f. 146v, Revol 7 Oct 1593 (nine cipher lines, key no. 60) - blocker: not-attempted; re-read at full resolution 23 Oct 2026, anchors hold, copyist's forms map to two or three table entries; finish the glyph atlas from the interlined Instruction (fr. 3985 c. 264-268) and re-transcribe
 - fr. 3986 f. 157v, Revol 9 Oct 1593 - blocker: illegible; faded; clear cursive and cipher run together, cipher extent not yet segmented
 - fr. 3985 f. 88r (21 Aug) - read in part (de absolution, le Roy, qu'il); rest of R3-R6 - blocker: not-attempted; re-transcribe against the finished atlas; bitonal microfilm copy in the copyist's cursive, the contributor's transcription has variant readings at about one sign in six and no colour scan exists
 - fr. 3985 f. 88v (21 Aug) - blocker: not-attempted; transcribed by the contributor (116 units, issue #32), no reading under key no. 60; not re-transcribed here
-- fr. 3985 f. 115 (27 Aug, one line), f. 176 (2 Sept, no. 88/94), fr. 3986 f. 198 (23 Oct, no. 101) - blocker: not-attempted; located and cut but never transcribed; key no. 60 is fully in hand
+- fr. 3985 f. 115 (27 Aug, one line), f. 176 (2 Sept, no. 88), fr. 3986 f. 198 (23 Oct, no. 101) - blocker: not-attempted; located and cut but not transcribed here; key no. 60 is fully in hand. The contributor reported (13 Oct 2026) a transcription of f. 115's line (about 13 units, no reading) and a rough partial one of f. 176 (about 68 of 150 units, only oo+ and f++), files not filed; no. 94 is, by his report, not a second witness for f. 176
+- fr. 3985 f. 88r R6, candidate "pretexte qu'il a" (tunarob, 13 Oct 2026) - blocker: not-attempted; needs the dotless x x pair settled as the ·x·x· sign on the image
+- key no. 60, be in two forms (plain d in the table, y-shape on the f. 109 sheet, tunarob 13 Oct 2026) - blocker: not-attempted; f. 109 region 3570,2080,200,130 not re-checked here
+- issue #32 follow-up files (iiif-regions.tsv, score_v2.py, f. 115/176 transcriptions) - blocker: not-attempted; attachment not fetchable from the 1 Dec 2026 session, ask the contributor or download by hand
 
 ## Escalation
 - [x] siblings: the King's interlined letters fr. 3986 f. 151/152 (7 Oct 1593) and the interlined Instruction of 31 Aug (fr. 3985 c. 264-268) used as cribs in the copyist's hand

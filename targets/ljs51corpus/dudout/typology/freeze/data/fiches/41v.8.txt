@@ -1,0 +1,21 @@
+# UNITÉ 41v.8
+
+## Record chains_all.json : 41v.8
+- style: "numeral- and letter-like signs: inverted T (alif), V (ba), 3-ayn (ya), shin-like triangle, double box (tha), Lambda (lam), sin stroke (ta), u-curl (qaf), 9/4 (mim), T-3 (nun), plain stroke (waw), H, U; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 41v l.7: وكتب الشيخ شهاب الدين للمخدوم المشار اليه بسط الله ظلاله; after it l.12: فحله مع قلته وغرابته وهو = 'he solved it in spite of its shortness and strangeness, and it is'"
+- notes: "Above the cipher, 41v l.1-6 (no cipher, transcribed as asked): l.1-2 صنف بيتين جميع الفاظهما ثنائيات وارسلهما / صحبته فضيعهما فصنفت في الحال (the end of the sentence from 41r l.13: 'the master had composed two verses all of whose words are of two letters and sent them with him, but he lost them, so I composed on the spot:'); l.3 قد قل عز شح اذ مر بي قد مذ رف [?] خذ نو [?] ما عز لي / l.4 صد / l.5 دع كل من نم في خل له ود صل جب [?] حر به يا بر / l.6 لا بد (the compiler's two verses of two-letter words, shaddas written on قل عز شح مر قد نم خل ود حر بر; the sequence after قد in l.3 reads مذ, then ر, a dotted و/ف, خذ, نو: word division there not secure; l.4 and l.6 are the centred ends of the two verses). Page-pass draft corrected (يا بر, not بر; صل جب [?] حر)."
+- fit_check: "fits exactly: 42 signs by eye = 42 letters; 12 word groups = 12 words, every group equal to its word length (3,3,2,2,2,5,5,2,5,4,4,5); consistent simple substitution (alif the same sign in every word, ya the same 3-like sign in بي يا بثينة قاتلي ويزيد)."
+- answered: "yes"
+- plaintext.text: "اذا قلت ما بي يا بثينة قاتلي من الوجد قالت ثابت ويزيد"
+
+## Ligne keys_eye/REPORT.md
+| 41v.8 | 42 | 42 | 42 | 15 | 4 | 100.0% / 100.0% (38 occ.) | n/a | consistent, one letter per shape; record text confirmed |
+
+## keys_eye/41v.8.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 42
+- measures: {"signs_total": 42, "letters_total": 42, "words": 12, "groups": 12, "aligned_pairs": 42, "surplus_signs": 0, "dropped_letters": 0, "shapes": 15, "singleton_shapes": 4, "singletons": ["S11", "S13", "S15", "S2"], "repeated_occurrences": 38, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 42 signs = 42 letters, 12 groups = 12 words, one letter per shape over all 38 repeated occurrences (100% / 100%), no homophones; record text and key confirmed."
+- notes: ["Counts by eye 12, 10, 11, 9 = 42, as the record; 41v l.9 and l.11 open with a divider.", "The و sign is a plain stroke with ONE dot above; the divider is a stroke with three dots: told apart by the dots (l.10 الوجد, l.11 ويزيد)."]

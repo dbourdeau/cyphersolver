@@ -1,0 +1,22 @@
+# UNITÉ 25r.4
+
+## Record chains_all.json : 25r.4
+- style: "invented hooked signs: a very frequent ring-and-hook glyph (like ligature 'mh'), arches/brackets (n, inverted U with stem), V/W, figure-8, small circle, '//' double stroke (line start and mid-line); dotted stem dividers"
+- red_gloss: false
+- technique_note: "25r l.3: wa-kataba insan min ahl al-Ramla [or al-Rahba, ?] yusamma [blank left in the line] ... minha [the word before minha read marjan or mutarjaman, ?] = 'and a man from the people of al-Ramla/al-Rahba, called [blank], wrote (in cipher) ...'; 25r l.12: fa-halaltuha sari'an li-suhulatiha wa-hiya = 'I solved it quickly because of its ease, and it is'"
+- notes: "Page has 12 lines (3 Arabic, 8 cipher, formula). The segmenter counts the overflow word الاقاليم over l.2 as its line 2 (2 'signs'), so its line numbers are page line +1. Each cipher line ends at left with a dotted divider; ll.9-10 also begin with one. Name in l.3 written small at the left, read uncertainly."
+- fit_check: "signs > letters: segmenter 86 vs 81 letters (1.06); by eye 84 (two dotted dividers, l.7 seg 8 and l.10 seg 10, were counted as signs) vs 81 (1.04). Dividers by eye 22, word groups about 22 = 22 plaintext words: word structure fits. The 3 surplus signs: four small circles (l.5, l.8, l.9 and a larger ring on l.7) may be nulls or one letter; 'تطلب' carries a three-dot cluster that could be نتطلب (+1 letter). Not forced."
+- answered: "yes"
+- plaintext.text: "والله ما ندري اذا ما فاتنا طلب لك من الذي نتطلب [?] / ولقد ضربنا في البلاد فلم نجد احدا سواك الى المكارم ينسب"
+
+## Ligne keys_eye/REPORT.md
+| 25r.4 | 84 | 84 | 84 | 20 | 5 | 98.7% / 100.0% (79 occ.) | n/a | consistent; needs اليك for the record's لك |
+
+## keys_eye/25r.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 84
+- letters: 84
+- measures: {"signs_total": 84, "letters_total": 84, "words": 22, "groups": 22, "aligned_pairs": 84, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 5, "singletons": ["S17", "S18", "S19", "S4", "S5"], "repeated_occurrences": 79, "consistency_letter": 0.987, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"م": ["S5", "S11"]}}
+- verdict: "key consistent: 84 signs = 84 letters, one letter per shape except o (ف 3, ق 1; one skeleton class), 78/79 repeated occurrences; needs اليك for the record's لك (the known verse reads طلب اليك); م has two shapes (V once, N five times)."
+- notes: ["Text as enciphered: والله ما ندري اذا ما فاتنا طلب اليك من الذي نتطلب / ولقد ضربنا في البلاد فلم نجد احدا سواك الى المكارم ينسب. The cipher's 8th group is 4 signs, ا ل ي ك, with the same ا, ل, ي and ك signs as elsewhere: the record's لك is اليك (the verse as usually quoted). Against the record's wording: 84 signs vs 81 letters.", "Counts by eye on plain 1x line crops and 1.5x zooms: 11, 10, 12, 12, 11, 10, 10, 8 = 84 (record 84 by eye; its per-line list 86). 22 groups = 22 words. The small rings the record took for possible nulls are ف (فاتنا, في, فلم) and ق (ولقد).", "Dividers: every line ends with one except l.6 and l.7, which end mid-word (الذي, ضربنا run on); l.9 and l.10 begin with one."]
+- fit_against_record_wording: {"signs_total": 84, "letters_total": 82, "words": 22, "groups": 22, "aligned_pairs": 82, "surplus_signs": 2, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 5, "singletons": ["S17", "S18", "S19", "S4", "S5"], "repeated_occurrences": 77, "consistency_letter": 0.987, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"م": ["S5", "S11"]}}

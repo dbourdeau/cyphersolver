@@ -1,6 +1,6 @@
 # Jean de Saint-Mauris to Ferrante Gonzaga, 1547-1548: cipher letters (Biblioteca Estense, Autografoteca Campori)
 
-Status: in progress. Not yet written up: no site page or README row. Read in part, with escalation steps still open (see Remaining gaps and Escalation). The status below is the contributor's.
+Status: in progress (26 Nov 2026: no page yet. The letters of 1547 and 12 Mar 1548 are now transcribed blind and decoded with key.tsv by Brice Dudout with AI agents (PR #983, `dudout/`): four preregistered held-out tests, all failed on his bars; the O5 pages (cc. 6v-8r) read by two AI readers at 0.850 and 0.824 by sense, sure 0.700 and 0.693 after the shape sheets, upper bounds. These stay solution steps, not counted readings; see "Held-out tests O2-O5 and shape sheets" below. Measured share of the two counted letters 340/435 = 78.2% verbatim, below the bar.)
 
 Status, 3 Nov 2026: **read in part.** The table is a homophonic substitution: one sign for one letter, and a few signs
 for a doubled letter. Two letters are read in part; two are not transcribed. No contemporary decipherment of these
@@ -15,8 +15,8 @@ filled in from context; they are not "read".
 |---|---|---|---|---|---|---|---|---|---|
 | 10 Jan 1548 | `l2` | 3r-4r | **read in part** | `key.tsv` (built on this letter) | 256 | 208 (81.2%) | 238 (93.0%) | 4 | 14 |
 | 2 Aug 1548 | `l4` | 9r-9v | **read in part** (held out) | `key_frozen.tsv`, unchanged | 179 | 132 (73.7%) | 173 (96.6%) | 2 | 4 |
-| 1547 | | 1r-2r | not transcribed | | | | | | |
-| 12 Mar 1548 | | 5r-8v (cipher blocks) | not transcribed | | | | | | |
+| 1547 | `dudout/o2-2311`, `o3-2511` | 1r-2r | transcribed blind, decoded, not counted | `key.tsv` | | | | | |
+| 12 Mar 1548 | `dudout/o4-2511`, `o5-2511` | 5r-8r (cipher blocks; 8v has none) | transcribed blind, decoded, not counted | `key.tsv` | | | | | |
 
 `l2` and `l4` are the second and fourth letters of the file. Counts come from `scripts/check_marks.py`. It rebuilds each
 decryption from the transcription and the key, walks the French reading letter by letter and exits 1 on any unmarked
@@ -151,15 +151,26 @@ solve. Their values rest on the earlier solve, the gloss and the reading.
 **Historical notes not verified.** Dorsey, the Pignatelli identification, the La Rochelle to Scotland sailing and the
 defensive league are checked only in outline. They must be verified before anything is published.
 
-## Open
+## Remaining gaps
 
 - A second blind reading of 9r L17-L18 and all of 9v.
 - Holes: 14 in 10 Jan, 4 in 2 Aug. Signs with no value: `N19` (3 places), `L1` (1). The 2 Aug values set after the test
   (`N12`-`N18`, `N20`, `yg`, `Lo`) have not been tested on a further letter.
 - `x` against h, and 3v L08, on better crops or the full-size images.
-- Letters of 1547 (cc. 1r-2r, glosses on 1r, 1v and 2r) and of 12 Mar 1548 (cipher blocks on 5r-8v, with a clear note
-  in the margin of 5r): not transcribed. They are the natural next test of the table.
+- Letters of 1547 (cc. 1r-2r) and of 12 Mar 1548 (cc. 5r-8r): transcribed blind and decoded (PR #983), but the four
+  held-out tests failed and no reading of them is counted. Open: a preregistered test on another letter with
+  `dudout/SIGNS-ajout-2511.md` folded into its frozen shape list; group I (the two-ring shape, 95 tokens) re-asked on a
+  sheet without a twin option; a non-author review of the O5 readings.
 - cc. 12-21 not checked at full size.
+
+## Escalation
+
+- [x] siblings: the letters of 1547 (cc. 1r-2r) and 12 Mar 1548 (cc. 5r-8r) transcribed blind and decoded with key.tsv (PR #983); held-out tests O2-O5 failed; not counted
+- [x] clear-pages: the reader's gloss over about six rows of c. 3r used as seeds (gloss_seeds.tsv)
+- [ ] known-keys: no other Saint-Mauris or Gonzaga table of 1547-1548 searched or tried
+- [x] print: prior art searched (see Prior art); none found
+- [x] key-rebuild: table built on 10 Jan, held-out test on 2 Aug with the frozen table
+- [ ] retry: second blind reading of 9r L17-L18 and 9v, and `x` against h on full-size images, not done
 
 ## Prior art (3 Nov 2026)
 
@@ -179,3 +190,75 @@ text; not opened.
 (`fetch.py`, `bands.py`, `lines.py`, `ruler.py`, `compare.py`, `merge.py`, `ngram.py`, `solve.py`, `read.py`,
 `show.py`, `heldout.py`, `check_marks.py`). `model/quad.npy` is rebuilt by `ngram.py` and is not in git. No images are
 included.
+
+## 14 Nov 2026 full-texts audit
+
+The full-texts check reports the letters of 1547 (cc. 1r-2r) and of 12 Mar 1548 (cc. 5r-8v) as documents without texts. That is true and stays so after this pass: neither has a sign transcription, so there is nothing to decode with `key.tsv`. The Estense manifest of cc. 1-2 was requested once and answers (HTTP 200), so the images are reachable with `scripts/fetch.py`; the blocker is the work, not access. The cipher is graphic signs (about 50 shape classes, `SIGNS.md`); the two letters that are read each took two blind passes and a merge (`merge_log.tsv`), and a single unchecked pass over 11 more pages would not be a faithful transcription. No entry was added to `outcome.texts` for them, so that the list does not point at files that do not exist. What closes it: two passes of cc. 1r-2r and of the cipher blocks of cc. 5r-8v with the names of `SIGNS.md`, then `scripts/read.py` with the frozen table; the glosses on 1r, 1v and 2r typed as the contemporary decipherment.
+
+## Decrypt audit, 16 Nov 2026
+
+`research/decrypt_audit/audit.py` re-applies the key file named in the profile to each transcription and compares the
+letters with the reading. It flagged this target: 26 of 232 compared words depart in 10 Jan and 35 of 169 in 2 Aug
+(61 of 401). Nearly every departure was a letter n in the reading that its decrypt did not give (12 of 15 unmarked
+gaps in 10 Jan, 10 of 13 in 2 Aug).
+
+Causes, checked on the files:
+
+- **Audit artefact, the sign `#`.** The key files hold the row `#<TAB>n` (the double-barred cross of `SIGNS.md`). The
+  audit script drops every line that begins with `#` as a comment, so it had no value for that sign: 31 places in
+  10 Jan and 36 in 2 Aug. Example: the signs give "tun pure represaille" (3r L04), the script's decrypt gave "tu pure".
+  The scripts of this folder skip only lines that begin with `# ` (hash and a space) and do read the row; so do
+  `decryption_l2.txt`, `decryption_l4.txt` and `decryption_l4_current_key.txt`, which hold the n.
+- **Audit artefact, the doubt suffix.** 9 tokens of the transcriptions carry a `?` (`N15?`, `eo?`, `Le?` twice, `L1?`,
+  `N4?`, `3o?`, `N20?`, `x3?`). The loader of this folder strips it; the audit script does not, and finds no value.
+  Example: `N4?` (9r L09) is m in "Piedmont".
+- **Audit artefact, the key of 2 Aug.** The profile named only `key.tsv`. The reading of 2 Aug is marked against
+  `key_frozen.tsv`, with `Lo` and `L1` taking the frozen value of `Le` and `N20` that of `R` (a rule that is in
+  `scripts/check_marks.py` and in "Fixes after the independent check" above, not in a key file).
+- **No unmarked emendation was found.** An own snippet (not a script of this folder) rebuilt the three decryptions
+  from the transcriptions and the key files: all three equal the files. It then walked the `## French` section of each
+  reading letter by letter: 10 Jan against `key.tsv`, 1,286 letters, 0 unmarked departures (12 `{r/s}`, 7 `{+r}`,
+  15 `{-s}`, 4 proposed words, 14 holes); 2 Aug against `key_frozen.tsv` with the parent classes, 830 letters,
+  0 unmarked departures (47 `{r/s}`, 3 `{+r}`, 3 `{-s}`, 2 proposed, 4 holes).
+
+Changed: `profile.json` `outcome.key_file` now lists `key.tsv` and `key_frozen.tsv` (both already in the folder; the
+second is the key of the 2 Aug reading); one comment line added to `key.tsv` saying that the row `#` is a sign, not a
+comment. No key value was added or changed, and no reading, decryption or transcription was touched.
+`key_frozen.tsv` is unchanged.
+
+After: the audit script still prints 26 of 232 and 35 of 169, because it still skips the `#` row; that needs a change
+in the script, which is outside this folder. With the row read and nothing else changed, the same comparison gives
+1 of 234 words (10 Jan: "quelque", 4r L10, token `eo?`) and 5 of 170 (2 Aug, `key.tsv`: tokens `L1?`, `N4?`, `3o?`,
+`N20?`, `x3?`), all from the doubt suffix.
+
+Not checked: the signs against the images, and whether any marked repair is right. The parent-class rule for the
+frozen values of `Lo`, `L1` and `N20` is still not recorded in a key file.
+
+## Held-out tests O2-O5 and shape sheets (Brice Dudout with AI agents, PR #983, integrated 26 Nov 2026)
+
+Files in `dudout/` (README, SHA256SUMS; all 119 hashes checked at the review). Each test was preregistered and frozen by
+SHA-256 before transcription and decoded once with `key.tsv` (b9e69238...e034), not `key_frozen.tsv`.
+
+- **O2** (1547, c. 1r): M 0.718 < 0.85, margin over the best of 200 controls 0.280 < 0.30. Failed.
+- **O3** (1547, cc. 1v-2r): M 0.784 < 0.85, margin 0.393. Failed on the 0.85 bar.
+- **O4** (12 Mar 1548, cc. 5r-6r): M 0.780 < 0.85, margin 0.365. Failed on the 0.85 bar.
+- **O5** (12 Mar 1548, cc. 6v-8r): two AI readers who saw only the decode read 0.850 and 0.826 by sense (< 0.95),
+  restored 0.092 and 0.074, margin 0.251 < 0.30. Failed. Both read the same continuous French (Scotland, Piedmont,
+  d'Andelot, Guyenne).
+- **c. 5r margin.** A clear note in the left margin of c. 5r, masked from the transcribers, is a period decipherment of
+  5r L01-L03. The O4 decode matches it word for word apart from spelling, a ct/e and one unresolved sign: an outside
+  check of the key on about 40 letters (`dudout/o4-2511/NOTE-MARGE-5r.md`; compared as text, not on the image).
+- **Shape sheets.** Sheet 2511, group I (the barless two-ring shape, ∞): 5 of 7 answered ∞, 2 of 7 w, and control K1
+  (a known w) answered ∞, so by the sheet's hashed rule nothing was integrated. Brice then named the 95 ∞ tokens w (o)
+  from his remarks that the two options are one shape (`INTEGRATION-2511.md`); sheet 2511b did not ask that group
+  again. Sheet 2511b (controls 3/3): 'ox' = vt (4/4), the looped small sign = N4 (4/4, value m), the Piemont place = w.
+  With these names, O5 sure words go 193 -> 266 of 380 (L1) and 201 -> 271 of 391 (L2), sure share 0.700 and 0.693;
+  read by sense 0.850 and 0.824.
+
+**How these count (owner decisions of 24-25 Nov, applied 26 Nov).** The 95 ∞ tokens named w stay **probable**: the
+naming is the contributor's decision after a sheet whose rule said not to integrate, and no later sheet re-asked it.
+Of the 250 O5 disputes, 139 were settled by the arbitrating agent alone; places settled between look-alike signs by an
+agent are probable. So 266 and 271 are upper bounds on the house count of sure words. The O5 readings are AI readings
+with no non-author review, and O2-O4 have decodes and lexical measures only. All of this stays in solution steps; none
+of it enters `outcome.texts`, and the target stays **in progress**. The transcriptions are held from DECODE until Brice
+agrees. Not checked: the Estense images, the A/B passes, the arbitration and the control runs.

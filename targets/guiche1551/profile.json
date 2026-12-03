@@ -45,7 +45,7 @@
    "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
    "present": false
@@ -203,7 +203,8 @@
    "result": "partial",
    "technique": ["statistical test"]
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-11-29", "kind": "transcription", "technique": ["manual reconstruction"], "what": "Blind shape plate guiche1551-2911 on ten doubtful signs of f. 60v (answered by Brice Dudout 29 Nov 2026, 3/3 controls; rule hashed before the sheet, dudout/plate_2911/). Eight answers recode the transcription, in recoded copies dudout/guiche_ct.txt, dudout/reading_raw.txt and dudout/reading.md (the original files are left as they were): L0 9th sign Q -> g ('fit'), an e added after 'cest' ('ceste'), L1 5 -> 3 (e, word still obscure), L4 F -> f ('Dom'), L6 X -> W ('facilement'), 4 -> Q ('reduiroit'), 8 -> P ('roy'), L10 p -> g ('informer' by the key). L1 'croy q?e' and L10 'ser?ice' answered 'none / other' ('a 9 or a g'): left as they were. Key unchanged. Read share 0.887 (texts/laguiche1551_reading.md, 165 words read, 21 holes) -> 0.898 (dudout/reading.md, 168 read, 19 holes); still under the 95% bar, class and state unchanged.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -264,7 +265,12 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "Reading audit 22 Oct 2026: tokens in the lines that read as sentences, L2-L12 = 350 of 431 (guiche_ct.txt); the struck-through lines L0-L1 (81 tokens) read only in fragments. Withdrawn as a reading figure: 0.995 = every token has a value but the four-dot code sign (::) and sign 5 (L1). Earlier by-eye figure: about 352 of 406 first-pass signs read as sense (21 Sept), hence fraction_coherent.",
   "key": "partial",
-  "credits": [],
+  "credits": [
+   {"who": "dudout", "role": "verification", "note": "Blind shape plate guiche1551-2911 on ten doubtful signs (29 Nov 2026, 3/3 controls): eight signs recoded (fit, ceste, Dom, facilement, reduiroit, roy, informer by the key; the struck sign 5 is a 3), two left open; read share 0.887 -> 0.898. Recoded transcription, decryption and reading in dudout/, plate files in dudout/plate_2911/.", "date": "2026-11-29"}
+  ],
+  "sign_check": [
+   {"date": "2026-11-29", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 10, "controls": 3, "controls_passed": 3, "as_transcribed": 0, "corrected": 8, "unresolved": 2, "not_counted": 0, "rule": "NOTES.md, Blind shape plate guiche1551-2911 (29 Nov 2026): dudout/plate_2911/REGLE-SELECTION.md, hashed 29 Nov 2026 before any thumbnail and before the answers; cadres amended once before the answers (AVENANT-1-cadres.md)", "rule_hash": "ec0d32aa06fb8db7bb14739003cd36b5ca92cbb315384bb5340689cbe0966204", "sheet_faults": "Erratum to the frozen rule: G2 is the 9th sign of L0 (the rule labels it 8th, a miscount; its box and its effect are on the 9th sign). No thumbnail fault found. The '9 with a tail' shape of G4/G11 was not offered as an option of its own.", "note": "Sheet guiche1551-2911 (plate 128): 10 target signs plus 3 hidden controls (3, #, Q), all passed. 8 answers recode the transcription (results.tsv); 2 answers 'none / other' with the remark 'a 9 or a g' (L1 'croy q?e', L10 'ser?ice') leave those signs open. A model wrote the rule, cut the thumbnails, built the sheet, scored the answers and read the remarks."}
+  ],
   "fraction_coherent": 0.87,
   "texts": [
    {
@@ -288,7 +294,8 @@
     "read_share": 0.887,
     "state": "read in part",
     "note": "24 Oct 2026: 88.7% of the words of texts/laguiche1551_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
-   }
+   },
+   {"doc": "laguiche1551", "label": "La Guiche to Montmorency: transcription recoded after blind shape plate 128 (Brice Dudout, 29 Nov 2026)", "language": "fr", "transcription": "dudout/guiche_ct.txt", "decryption": "dudout/reading_raw.txt", "reading": "dudout/reading.md", "translation": "texts/laguiche1551_en.md", "read_share": 0.898, "state": "read in part", "summary": "Claude de la Guiche, in Rome, reports to Montmorency that the Sienese envoy has left Rome with Dom Diego (Diego Hurtado de Mendoza, imperial ambassador and master of Siena) and that the Count of Santa Fiora is discontented and would readily come over to the king's service on conditions. The first two struck-through lines read only in part.", "note": "Recoded copies of guiche_ct.txt, reading_raw.txt and texts/laguiche1551_reading.md (left as they were), after blind shape plate guiche1551-2911: eight signs recoded with the key unchanged. 0.898 of the words read as sense (168 words read, 19 holes; the original reading: 165, 21, 0.887). Still under the 95% read bar, so read in part.", "reading_review": {"grade": "B", "by": "Brice Dudout", "reader_kind": "person", "date": "2026-11-29", "note": "Blind shape plate guiche1551-2911 (plate 128): ten doubtful signs shown as shapes only, no value, rule hashed before the sheet, hidden controls 3/3; eight recoded, two left open. Only the signs on the plate were checked by the reviewer; the rest of the transcription is the first pass. The translation texts/laguiche1551_en.md is not updated (it already reads 'informer', 'facilement', 'reduiroit', 'roy')."}}
   ],
   "key_file": "texts/key.md"
  }

@@ -1,0 +1,22 @@
+# UNITÉ 54v.9
+
+## Record chains_all.json : 54v.9
+- style: "ornamental signs: flat bar with raised arms (nun), m-arch pair 'ﻫﻬ' (mim), mim-ya hook (ya), kite/rhombus (kaf), V on a bar (alif), bow-tie (lam), double-lam 'لل' (qaf), sin-ayn (sin), D (waw), 8-loop (dal); dividers a dotted stem"
+- red_gloss: true
+- technique_note: "intro 54v l.8: ثم كتب ان عظم الله شانه (the correspondent's cipher); after it the catchword and 55r l.1: فحللته سريعا وارسلته وهو = 'I solved it quickly and sent it, and it is'"
+- notes: "Segmenter surplus +21 is all its own splitting of multi-stroke signs. Stain/worm trace over l.9."
+- fit_check: "fits exactly: 50 signs by eye = 50 letters = 50 red letters; 13 words, group lengths equal word lengths with two words split over line ends. Segmenter 71: it splits the ornamental signs (bar-with-arms, double arches, لل) into several boxes."
+- answered: "yes"
+- plaintext.text: "نديمي قم فاسقني بكاس كبير هني / ودع كاسنا اطلسا ولا تسقني مع دني"
+
+## Ligne keys_eye/REPORT.md
+| 54v.9 | 50 | 50 | 50 | 17 | 5 | 100.0% / 100.0% (45 occ.) | 50/50 | consistent: 50 = 50 = 50 red, 13 words (two over line ends); one letter per shape, one shape per letter; ف / ت near-twin signs kept apart by bowl size (and by the red dots) |
+
+## keys_eye/54v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 50
+- letters: 50
+- measures: {"signs_total": 50, "letters_total": 50, "aligned_pairs": 50, "surplus_signs": 0, "dropped_letters": [], "shapes": 17, "singleton_shapes": 5, "singletons": ["S6", "S11", "S12", "S15", "S17"], "repeated_occurrences": 45, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 50 signs = 50 letters = 50 red letters, 13 words (فاسقني and تسقني over the line ends); red 50/50; one letter per shape and one shape per letter; ف and ت are near-twin signs (large vs small bowl)"
+- notes: "Rows 9-13 of image 0084_0113: 11 + 10 + 11 + 11 + 7 = 50, as the record. The ornamental signs (Ψ on a bar, bowtie, kite, double loops) are single signs; the segmenter's 71 split them. ف (Fb) and ت (Tb) are the same design drawn with a large and a small bowl; if read as one shape it would write ف once and ت once (skeleton break), and the red letters keep them apart. ط (triangle over a large loop), د (∇ over a small loop) and ك (kite) are separate shapes (m_dal.png)."
+- fit_against_record_wording: {"record_text": "نديمي قم فاسقني بكاس كبير هني ودع كاسنا اطلسا ولا تسقني مع دني", "record_letters": 50, "cipher_form_letters": 50, "letters_matching_in_order": 50, "differences_cipher_vs_record": [], "record_words": 13}

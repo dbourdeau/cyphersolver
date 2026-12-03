@@ -16,8 +16,8 @@ Lit. A's gloss (`key_1741.tsv`). (4) Lit. B, volume I/9/29 images 81 right and 8
 (section "Lit. B of volume I/9/29" below). (5) The Khan of Crimea's letter to the King of Sweden, volume I/9/28 images 227-229
 (catalogue 2244, WAINUT, PR #503, filed first as `hopken1742` and folded in here at the integration of 13 Nov 2026: it applies
 `key_1741.tsv` byte for byte): a glossed French extract, read from its contemporary gloss and tested against the frozen key
-(section "The Khan of Crimea's letter" below); like Lit. A it is a glossed document and is not counted in the headline. **Headline share: the three bare documents only, 301 of 386 words (78.0%)**:
-188 of 217 (86.6%) for the two French documents of 1741 and 113 of 169 (66.9%) for Lit. B; the glossed pages are where
+(section "The Khan of Crimea's letter" below); like Lit. A it is a glossed document and is not counted in the headline. **Headline share: the three bare documents only, 1,092 of 1,260 words (86.7%)**:
+79 of 94 (84.0%) for the Castellane letter, 900 of 997 (90.3%) for the reply with its continuation and 113 of 169 (66.9%) for Lit. B; the glossed pages are where
 the key comes from and are not counted in it.
 
 Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582). Two copies of the same despatch, both marked
@@ -84,6 +84,7 @@ Riksarkivet volumes of Diplomatica Turcica were paged from the images the catalo
 |---|---|---|---|---|
 | I/9/26 (R0003635), catalogue 2247 | 147 | "Lit. A", French memorandum on the last Russo-Ottoman treaty, enclosure to the despatch of 24 Feb / 4 Mar 1741; glossed | 282 | read (contemporary gloss, checked against the frozen key) |
 | I/9/27 (R0003636), catalogue 2248 | 49, 50 (left page) | Cipher copy of a letter of the comte de Castellane, French ambassador, and the start of Höpken and Carlson's reply; received 2 Oct 1741; bare, no gloss | 205 + 269 | letter and reply: read in part |
+| I/9/27 (R0003636), catalogue 2248 | 50 (right page), 51-54 | Continuation of the reply to Castellane to its closing ("ce 15 de Juillet"); bare, no gloss; transcribed and read by Tommy Marshment-Howell (lccompany), integrated 16 Nov 2026 | 1,961 | read in part (not scored by check_marks.py) |
 
 Both are in the code of the despatch above (four-digit groups 1006-1915). These are the first French texts read in that code and
 the first bare passages read with it outside volume I/9/21.
@@ -123,7 +124,7 @@ original letter, and the reply as received, may survive in clear in the Nantes s
   runs (second code). Image 147: Lit. A, worked (Lit. A, below).
 - **I/9/27 (R0003636, Jul-Dec 1741, catalogue 2248).** Image 8: glossed Swedish runs. Images 49-52: the bare French
   copy of the exchange with Castellane, about 2,000 groups over seven pages; 49 and the left page of 50 worked
-  (the Castellane exchange, below). Image 93: bare pages. Image 135: partly glossed.
+  here, the right page of 50 and 51-54 contributed (the Castellane exchange, below). Image 93: bare pages. Image 135: partly glossed.
 - Catalogue 2241 and 2244 (volumes I/9/23, I/9/28) were not opened in this survey; 2242 (I/9/29) was opened later
   for Lit. B (section "Lit. B of volume I/9/29" below).
 
@@ -169,6 +170,7 @@ original letter, and the reply as received, may survive in clear in the Nantes s
 | Lit. A (against the frozen key) | 122 | 84 (68.9%) | 3 | 35 from the gloss (not guesses) | 0 |
 | Castellane letter (key_1741.tsv) | 94 | 79 (84.0%) | 2 | 13 | 0 |
 | Reply, to foot of 50 left (key_1741.tsv) | 123 | 109 (88.6%) | 3 | 10 | 1 |
+| Reply, continued: 50 right to 54 right (key_1741.tsv, marked_reply_oct1741_cont.txt) | 874 | 791 (90.5%) | 19 | 60 | 4 |
 
 Word codes rendered in French (grefwen = comte, storviziren = Grand Vizir, ottporten = Porte, hof = Cour, swerige =
 Suède, ryssland = Russie, frankrike = France, fred = paix, tractat = traité) are counted as verbatim. Lit. A: all 122
@@ -472,6 +474,78 @@ were identical to this folder's). Rebuild from this folder (standard library onl
     python scripts/check_marks.py key_1741.tsv transcription_khan1742.txt marked_khan1742.txt
     python scripts/heldout.py key_1741.tsv transcription_khan1742_blind.txt gloss_khan1742.tsv 300
 
+## Decrypt audit, 16 Nov 2026
+
+The decrypt audit (`research/decrypt_audit/`) applied the key files to each transcription and compared the letters
+with the published text (case, accents, u/v and i/j/y folded). Its figures, words departing of words compared: the
+despatch of 1740 621 of 1,795; Lit. A 17 of 128; the Castellane letter 9 of 83; the reply 19 of 109; Lit. B 16 of
+161; the Khan's letter 88 of 279; together 770 of 2,555. No key, transcription or reading file was changed, so the
+figures are the same after. The causes were checked file by file with read-only snippets (no script of this
+folder was run).
+
+**The despatch of 1740.** `reading_sv.txt` is not the key applied to the groups: it is the chancery decipherer's
+Swedish, the gloss column of the word pairs, and `key.tsv` holds one value per group, the most frequent piece
+(section "Key and tests"). Rebuilding `transcription.txt`, `decryption.txt` and `reading_sv.txt` from the
+`wordpairs_*.tsv` files and `key.tsv` gives the three files byte for byte (first line apart), so nothing in the
+reading was altered after the pairing. Of the 1,387 confident cipher words (K lines), 1,092 are letter for letter
+what `key.tsv` gives and 295 are not:
+
+- 172 where the pieces of the pairing are the key values and the clerk's spelling differs: 58 by a doubled letter
+  only (1372 1125 ti-l, gloss "till"), 11 by a/e only (1173 1251 go-de, gloss "goda"), 103 otherwise (1450 alliance,
+  gloss "alliancen"; 1251 1578 1633 1066 de-fe-ns-iv, gloss "defensive"). The code does not write doubled
+  consonants or separate a/ä/å/e, as the headers of the pairs say.
+- 116 where the piece paired at that place is not the key's majority value (176 group occurrences; the commonest:
+  1825 paired "at" 37 times, key "att"; 1441 "m", key "mm"; 1159 "gen", key "gon"). The `other` column of `key.tsv`
+  carries these variants; the audit reads the value column only.
+- 7 where both differ (326 r01 1415 1253 si-ste, gloss "sidsta").
+
+The rest of the audit's figure comes from the 224 clear-text units and the 11 bracketed doubtful words that
+`reading_sv.txt` interleaves with the cipher words, which its alignment cannot always set apart. Five group
+occurrences are not in the key, as already recorded. No letter was changed without a mark; the reading is the
+contemporary decipherment, as its first line says.
+
+**The five documents of 1741-1742.** Each has a `marked_*.txt` that gives every piece group by group. Compared here
+with the transcription and `key_1741.tsv` (`key.tsv` for Lit. A): every piece written plain is the key value of its
+group, every other piece is marked `{x/y}`, `[?y]`, `{+y}` or `[1234]`. The audit's departures are of these kinds:
+
+- Word codes rendered in the language of the text (`{ottporten/Porte}`, `{tractat/traité}`, `{grefwen/comte}`,
+  `{swerige/Suède}`): stated in "Word counts" above, marked in the `marked_*.txt` files, printed without a mark in
+  the `reading_*.md` files.
+- Values guessed from the sense (`[?eu]`, `[?qua]`), kept out of the key files on purpose and marked in the readings
+  of the three bare documents.
+- Clear passages («...») and the stroke `'` after a group, which the audit's tokeniser does not know (it reports the
+  key as covering 78-81% of the tokens; of the groups, `key_1741.tsv` lacks 0 of 282 in Lit. A, 14 of 205, 11 of 269
+  and 47 of 493 in the bare documents, and `key_1742.tsv` lacks 7 of 614 in the Khan's letter).
+- Spelling normalised in `reading_*.md` against the marked file, with no mark, about 28 words: a doubled consonant
+  (ex-ce-l-en-ti printed "Excellentia" six times in Lit. B; in-su-po-r-ta-ble-s "insupportables"; ca-ste-la-ne
+  "Castellane"; ac-co-mo-de "accommodement"; di-f-er-e-ns "différens"), a dropped one (att-ten-da-nt "attendant"),
+  in-te-re-st-s printed "intérêts" twice, che-s "chez", dro-gue-ma-n "drogman", pre-skrif-re "prescrire".
+  `about_reading_khan1742.txt` says "spelling as in the cipher, accents added", which these few words contradict
+  (vo-lo-nt'-s "volontés", pre-sse-s "pressées").
+- In `reading_khan1742.md` the repairs are not marked in the text: 18 words carry 21 changed values (`{el/fâ}`cheuse,
+  `{ur/fr}{n/on}`ti`{ig/è}{es/res}` "frontières", do`{ga/nt}`, no`{ra/tre}`, `{cke/mai}`) that only
+  `marked_khan1742.txt` shows; seven are in the notes of `about_reading_khan1742.txt`. At A11 the marked file has
+  `{re/im}`puter and the reading prints "réputer", the cipher's value. `reading_lita_1741.md` likewise prints the
+  35 gloss-valued words without a mark; those values are in `key_1741.tsv`.
+
+Changed: nothing but this section and one step in `profile.json`. Not checked: the digits against the images, the
+gloss column of the pairs against the images, and the word counts of `scripts/check_marks.py` (not run).
+**Marked on 16 Nov 2026.** `reading_khan1742.md`: 28 marks in 23 words, each checked against the transcription,
+`key_1742.tsv` and `marked_khan1742.txt`: 21 changed values in 16 words written `{x/y}` (the earlier count of 18 words
+took "frontières" twice and included "réputer", which the reading prints as the cipher has it) and 7 values of groups
+that are not in `key_1742.tsv` written `[?y]`, one word each (1122 ce, 1822 and 1224 x in "aux", 1826 com, 1226 V and
+comm, 1224 is). No letter changed (the file with the marks stripped equals the file before). A header paragraph was
+added to `reading_khan1742.md`, `reading_lita_1741.md`, `reading_castellane_oct1741.md` and `reading_reply_oct1741.md`
+and a sentence to the Marks line of `reading_litB.md`: each states the marks, the word codes rendered in French or
+Latin, the editorial accents and punctuation, and names the respelt words, which stay unmarked (6, 3, 6, 7 and 6
+words, 28 in all, each verified against the marked file). The first line of `reading_sv.txt` now says that it is the
+chancery decipherer's text and not the output of `key.tsv`, and names `decryption.txt`; nothing is marked inside it.
+`about_reading_khan1742.txt`: "spelling as in the cipher, accents added" now names the six exceptions. The five places
+where 1324 is read "et" are not marked: `key_1742.tsv` holds that value as a correction. `scripts/make_texts.py`
+rewrites the first line of `reading_sv.txt` if it is run again. Hole rate of `reading_khan1742.md`
+(`research/reading_audit/v2_score.py`, fr): 0.003 before, 0.029 after (the new header paragraph is scored with the
+text). On the page, "3 have a marked repair" and "23 carry a marked repair" now name the marked files.
+
 ## Remaining gaps
 
 - 7 words with a value conflict (322 r15 i, 324 l01 Ryska gränsen, 325 l14 bewijs, 326 l01 slutande, 328 r08 försäkra, 328 l09 aldrahögstes, 328 l18 allernådigst) - blocker: open-codes; both copies agree on the digits, the word reads from the gloss, probably slips of the encipherer or a homophone not separated
@@ -503,10 +577,13 @@ were identical to this folder's). Rebuild from this folder (standard library onl
 - Khan's letter: 22 verbatim words rest on pass-3 re-reads of the looped 8 (key-assisted), which a reader could not always tell from a looped 2 - blocker: illegible
 - Khan's letter: one agent made both passes, every reader so far was an AI agent - blocker: needs-physical-access
 - Group 1286 (gloss Sa in the Khan's letter, one place) disagrees with the sense guess V[otre] at three places of the reply (M02, M08, M15, each before a point and 1465) and with the Lit. B guess [?ig] (C04): the guesses stay guesses and the 1286 of the reply is not confirmed - blocker: open-codes
+- Reply continuation (50 right to 54 right, contributed 16 Nov 2026): 63 groups with no key value, most read as marked context guesses, three groups unread (1194, 1096 twice, 1428 in "d[1428]s"), about 20 new guessed values (1000, 1047, 1168, 1223, 1383, 1456, 1519, 1586, 1634, 1746, 1791 and others) - blocker: open-codes; from the sense only; 1083 = fle and 1605 = ou are read from the glossed continuation of Lit. A (R0003635 image 149 right), 1083 and 1678 = ve at two places each, but key_1741.tsv still marks 1678 as mixed (ve 1, we 1)
+- Reply continuation: places that do not give the expected word (tecon and insiconer: 1778 con where tenue and insinuer need 1774 nu, digits clear, twice; la l'accommodement), two doubtful digits read by sense (51L-04 g1, 52L-03 g11), 16 doubtful groups (51R-07 g3 1500? over 1300) - blocker: open-codes; misread digits or slips of the encipherer; "mal ha" now reads malgre with 1496 = gre
+- Reply continuation: the human check is self-reported and covers eight rows of 157 (50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17, 54R-04); no second reader of the rest, and not run through _check_reading.py (checker share 0.56 earlier, shape reading) - blocker: needs-physical-access
 
 ## Not part of this target (not worked)
 
-The following were surveyed or left aside and are not unread pieces of the documents above: the rest of the Castellane exchange (the right page of image 50, images 51 and 52, about 1,500 bare groups in the same code; the reply read here breaks off at the foot of the left page, and the remainder is a document of its own that is not transcribed); the first-code pages of I/9/24 (images 40, 106 glossed, 139 bare; image 40 would be a held-out page for the hopken1739 key) and the glossed second-code runs of I/9/25-27 (images 8, 54, 100, 240, 286, 329, 135), which are the material that would confirm the context values above; the three-digit number code of I/9/25 image 99 (a different system); the continuation of Lit. A beyond image 147; catalogue 2241 (volume I/9/23, not opened) and the rest of 2244 (volume I/9/28 beyond images 227-229: bare runs at 198, 246, 342 and others, glossed passages at 29, 86, 114, 397, 539, not opened; image 482 is in another code); in I/9/29 (catalogue 2242), the pages around Lit. B: images 78-80 (French cipher with clear words; image 79 right headed "2. Lit. [?]"), 82 right (headed "Doublette") and 83-85 (further bare pages), none transcribed, and image 56 (a small-number cipher with a Swedish gloss, another system), not worked. The original (non-duplicate) copy of Lit. B, and any Lit. A beside it, was not looked for beyond images 78-86 of I/9/29; a second copy would be a separate witness that could settle the doubtful digits of Lit. B.
+The following were surveyed or left aside and are not unread pieces of the documents above: (the rest of the Castellane exchange, image 50 right page and images 51-54, is no longer listed here: contributed and integrated on 16 Nov 2026, see the continuation below); the first-code pages of I/9/24 (images 40, 106 glossed, 139 bare; image 40 would be a held-out page for the hopken1739 key) and the glossed second-code runs of I/9/25-27 (images 8, 54, 100, 240, 286, 329, 135), which are the material that would confirm the context values above; the three-digit number code of I/9/25 image 99 (a different system); the continuation of Lit. A beyond image 147; catalogue 2241 (volume I/9/23, not opened) and the rest of 2244 (volume I/9/28 beyond images 227-229: bare runs at 198, 246, 342 and others, glossed passages at 29, 86, 114, 397, 539, not opened; image 482 is in another code); in I/9/29 (catalogue 2242), the pages around Lit. B: images 78-80 (French cipher with clear words; image 79 right headed "2. Lit. [?]"), 82 right (headed "Doublette") and 83-85 (further bare pages), none transcribed, and image 56 (a small-number cipher with a Swedish gloss, another system), not worked. The original (non-duplicate) copy of Lit. B, and any Lit. A beside it, was not looked for beyond images 78-86 of I/9/29; a second copy would be a separate witness that could settle the doubtful digits of Lit. B.
 
 ## Escalation
 
@@ -595,7 +672,7 @@ Done by the integrating session after an independent verification (report R7_nor
 - **Lit. B (PR #506).** Reproduced: check_marks_litB (169 cipher words, 113 verbatim, 13 repaired, 40 guessed, 3 holes), the
   consistency figure (419 of 494, shuffled mean 2.0, maximum 28), own decoder identical on all 30 rows. 44 groups of rows B00,
   B01 and the start of B02 of image 81 compared with the image: 44 of 44 agree. Not compared: the rest of image 81 and image 82.
-- **Counts.** Headline share (strict, the contributor's own): the three bare documents, 301 of 386 words (78.0%): the Castellane
+- **Counts.** Headline share (strict, the contributor's own): the three bare documents, 1,092 of 1,260 words (86.7%; 301 of 386, 78.0%, before the reply's continuation was counted): the Castellane
   letter 79 of 94 (84.0%), the reply 109 of 123 (88.6%), Lit. B 113 of 169 (66.9%). The pooled figure mixes French and Latin and
   three documents of different quality: the page gives the three figures. The Khan's letter and Lit. A are glossed pages and
   are not counted in it. Class read in part (all three below 95%).
@@ -605,3 +682,38 @@ Done by the integrating session after an independent verification (report R7_nor
   blockers are the same kind as before, so `Status: in progress` was not set.
 - **Stale sentences** of docs/hopken1740.html fixed: headline share and extent, "two bare documents", "four documents",
   "catalogue 2241, 2242 and 2244 were not opened", the glance box, the counts section and the sources.
+
+## Reply continuation (contributed 16 Nov 2026)
+
+Tommy Marshment-Howell (lccompany) sent by email a transcription and reading of R0003636 image 50 right page and images 51-54: 1,961 groups,
+running on from "cette dernière puissance es|t très ..." (the foot of image 50 left) to a clear closing on 54 right ("Nous avons l'honneur &c",
+"ce 15 de Juillet", "à 3 heures du matin"; no year or signature visible). The date fits the receipt note of 2 Oct 1741 on image 49
+(a July letter copied for Stockholm), not checked against an edition. Files: transcription_reply_oct1741_cont.txt (digits; 16 doubtful groups with
+alternatives in the header), decryption_reply_oct1741_cont.txt, reading_reply_oct1741_cont.md, translation_reply_oct1741_cont.md,
+marked_reply_oct1741_cont.txt, about_reading_reply_oct1741_cont.txt, notes_reply_oct1741_cont.md (every value used beyond the key, two doubtful digits read by sense, the places that
+do not fit). The contributor's three crops (gloss evidence for 1605, 1083 and 1762) are not committed (*.png is git-ignored here).
+
+A second email the same day sent the marked file, a corrected reading (seven places where the French followed the reading, not the cipher's spelling), an answer on the
+human check and on the gloss, and a recheck of the places that do not fit. At integration the two lines labelled 54R-04 were merged into one in the
+transcription and the decryption (check_marks.py keys rows by label), and 51R-07 g3 was changed from 1300 to 1500? (see below).
+
+Checked at integration: 157 rows, 1,961 groups, 1,894 in key_1741.tsv (unchanged), 67 outside it; with 1605 = ou and 1083 = fle, 63 without value.
+`python scripts/check_marks.py key_1741.tsv transcription_reply_oct1741_cont.txt marked_reply_oct1741_cont.txt`: 874 cipher words, 791 verbatim (90.5%), 19 repaired,
+60 guessed, 4 holes, 15 words with a doubtful digit; verbatim plus repaired 92.7%; no unmarked departure. Together with the first part of the reply the reply is 900 of 997 (90.3%).
+The text reads as French sentences and the splice with reading_reply_oct1741.md is exact. What it says: Sweden and the Porte should act together against Russia now;
+Russia stalls on its treaty with the Porte; France's guarantee can only work through Sweden; the envoys ask Castellane to press the Porte's ministers and offer
+the grand vizier a memorandum.
+
+**The gloss.** 1605 = ou and 1083 = fle are read from R0003635 image 149 right. The contributor says image 149 is the glossed continuation of Lit. A (the gloss on image 147 ends
+"mais pour pouvoir", image 148 left begins "tromper la Porte", the treaty discussion runs on through 149 with no new heading); the page looked at here (images 148-149 fetched
+16 Nov 2026) is the same French gloss on the same treaty, so the wording is "the glossed continuation of Lit. A, R0003635 images 148-149"; the earlier note that Lit. A is image 147 only
+stands for the pages worked here. 1083 = fle stands at two glossed places on image 149 right (under "jusqu'au fleuve Miuss": 1083 1741 1678, and under "fleuve Don": 1083 1741 1678), so 1678 = ve holds there twice; the contributor
+adds 1778 1678 1749 = con+ve+n ("convention") on I/9/27 image 93 (a bare Swedish page, not sent, not seen here) and 1083 in "[1083]re andre" there. 1083 and 1678 are candidates for the next key rebuild (key_1741.tsv left unchanged).
+
+**Places that do not fit, rechecked by the contributor on 2x-3x crops.** 51L-03 "tecon" (1242 1778 1500) and 53L-11 "insiconer" (1254 1415 1778 1282): the digits are clear, and tenue and insinuer each need 1774 (nu) where 1778
+(con) stands, the same swap twice, perhaps a habit of the encipherer. 52R-13 "mal ha": 1013 1125 1496 with 1496 = gre (the value already changed for "congres") reads "malgre", a second place where 1496 = gre fits. 51R-07 g3: a 5 written over a 3;
+read here on the full-size image (R0003636 image 51, row 7: 1248 1227 1500 1408 ...) as 1500 (a), so "le tems a la Russie"; transcribed as 1500? with 1300 (so) kept as the alternative.
+
+**Human check.** The contributor reports having checked eight rows digit by digit against the images, all matching: 50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17 and 54R-04 (self-reported; recorded as outcome.human_check).
+
+Caveats: about 20 values are new guesses; 1428 is [?ee], [?e] or [?e'] by context, so its value is not fixed by this text; the check_marks.py count is the contributor's marking run here, not an independent one.

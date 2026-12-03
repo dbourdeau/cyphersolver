@@ -90,6 +90,26 @@ of the time. Several letters exist in two copies (402/404, 405/407, 409/411, 410
   3143 Werbung / Sueciam). Separate entries; same writer.
 - `_check_reading.py`: decryption_442_v2.txt 25/48 sentences clean (0.521, names and period forms outside the word list).
 
+## R0003234 images 60-111 (1626-27): Brice Dudout's report of 2 Dec 2026 [contributor's report, not checked here]
+
+Brice Dudout, in https://github.com/dbourdeau/cyphersolver/pull/549#issuecomment-7358264169 (2 Dec 2026, 20:45 UTC), on
+earlier leaves of this volume (series R0003234):
+
+1. **Letter of 6/16 Jan 1627, images 60-64 (bare copy) and 66-70 (glossed original).** He decoded the bare duplicate with the
+   casimir1629 `key.tsv` frozen as published and scored it against the original's glosses: 0.900 of 271 gloss letters, against
+   0.380 for the best of 200 shuffled keys; pass. Declared limits: images 60, 66 and 78 were seen at 1,400 px before the
+   pre-registration; one transcription pass. The content is the period gloss (existing); what is new is that Camerarius used the
+   table of casimir1629 (Johann Casimir's two-digit letter cipher, BSB Clm 10382) in his Swedish correspondence too.
+2. **May-August 1627, a second system (images 99, 103, 106-107, 109-111):** a two-digit letter table and a nomenclator of 3-4
+   digit groups. A list of 47 codes built from the ink glosses of 106-107 was tested once on the pencil glosses of 109-111:
+   0.353 against 0.118; fail.
+
+Not checked here: the Riksarkivet images of these leaves; his frozen files are not in the repository, so the order of events
+rests on his statement. Where this lives (decision by Daniel Bourdeau, 3 Dec 2026): the 1627 letter is a note in this target,
+since it is in catalogue 2313's volume and its content is the period gloss; no new target. casimir1629's NOTES carries a
+cross-reference. His third item, BSB Clm 10420 (Rusdorf's letters to Camerarius, 1625-26), went in as lead 3980 through
+`research/issue_leads_2026-12-03/candidates.json` and `merge.py`.
+
 ## Remaining gaps
 
 - Bare letters 432 (Duplicata 13/23 Sept 1630), 460 (19/29 Oct 1630) and the postscript on 454: not read - blocker: not attempted. Their
@@ -99,6 +119,7 @@ of the time. Several letters exist in two copies (402/404, 405/407, 409/411, 410
 - uu has no fixed value (glossed ab, a se, est) - blocker: open-codes.
 - The tests' files (hashes, decoys, judge answers) are not in the repository - order of events by the contributor's record.
 - One AI reader, no human palaeographic check; 3/7, 0/9, 5/8 easy to confuse.
+- R0003234 images 99-111 (May-Aug 1627), the second system (two-digit letter table and 3-4 digit nomenclator) - blocker: no-key-material; the two-digit table is not keyed, and the 47-code list from the ink glosses of 106-107 failed on 109-111 (0.353, Brice Dudout's report of 2 Dec 2026)
 
 ## Escalation
 
@@ -108,3 +129,19 @@ of the time. Several letters exist in two copies (402/404, 405/407, 409/411, 410
 - [ ] print: F. H. Schubert, *Ludwig Camerarius* (1955), and Stålhane 1934 not opened.
 - [x] key rebuild: letter table and code list rebuilt from the glosses and tested (contributor's record).
 - [ ] retry: once originals are found, read 432, 460, 454; a bare letter with no original is the ciphertext-only test of the list.
+
+## 14 Nov 2026: full-texts pass, the glossed letters listed
+
+- **438R-440L and 444R.** Their transcriptions were in the folder but not in `outcome.texts`. `decode_glossed.py`
+  (standard library) replaces each cipher element by its letter (`key.tsv`) or by the gloss of the time recorded for
+  the group on the same image (`codes_438-444.tsv`; otherwise another image, otherwise `codes.tsv`, marked `?`) and
+  writes `decryption_438-440.txt` and `decryption_444R.txt`. The output reads as Latin with the glosses in braces
+  (`_check_reading.py` on 438-440: clean share 0.6, hole rate 0.128), uninflected and unrepaired. Both entries are
+  `decoded, not read`: no reading as sentences and no English translation were written in this pass. The postscript
+  and close of 438-440 are the text already read from the duplicate 442; the first part of the letter (438R) and
+  444R have no reading yet. Next step, with no outside blocker: write `reading_438-440.md`, `reading_444R.md` and
+  their translations from these decodes and the glosses.
+- **402-419 and 498.** Held only as `codes.tsv` (code group, gloss, image): listed together as `not prose`. The
+  running text of those letters, and the spelled passages the letter table was learned from, are not in the folder.
+- `documents[].read` says "read" for 438-440 and 444 (they carry decipherments of the time); the texts entries say
+  what this folder holds of them. Nothing in the reading of 442 or in the figures changed.

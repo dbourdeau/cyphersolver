@@ -50,7 +50,7 @@ function renderTiles(el, items){
   let asked=false;
   const fill=()=>{ if(asked) return; asked=true;
     fetch('menu.json').then(r=>r.ok?r.json():Promise.reject()).then(m=>{
-      panel.insertAdjacentHTML('afterbegin',m.groups);
+      panel.querySelector('.foot').insertAdjacentHTML('beforebegin',m.groups);
       const here=location.href.split('#')[0];
       panel.querySelectorAll('.grp a').forEach(a=>{ if(a.href===here) a.setAttribute('aria-current','page'); });
       const all=panel.querySelector('.foot .all'); if(all) all.textContent=m.all;
@@ -217,6 +217,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
         count=document.getElementById('wcount')||{}, reset=document.getElementById('wreset'),
         dds=[...document.querySelectorAll('.cfilters details.dd')];
   const state={f:{}, q:''};
+  const text=li=>li._q??(li._q=((li.dataset.q||'')+' '+li.textContent).toLowerCase());   // data-q: label and place, not shown in the row
   const vals=(li,k)=>(li.dataset[k]||'').split(' ').filter(Boolean);   // lang and by hold several space-separated ids
   dds.forEach(d=>d.addEventListener('toggle',()=>{ if(!d.open) return; dds.forEach(o=>{ if(o!==d) o.open=false; });
     const p=d.querySelector('.pop'); p.style.left=''; p.style.right='';
@@ -229,7 +230,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
       if(k==='q') state.q=v; else if(k) state.f[k]=v.split(',').filter(Boolean); });
   }
   function match(li,needle,skip){
-    if(needle && !(li.dataset.q||'').includes(needle)) return false;
+    if(needle && !text(li).includes(needle)) return false;
     for(const k in state.f){ const vs=state.f[k]; if(k===skip || !vs.length) continue; const d=vals(li,k); if(!vs.some(v=>d.includes(v))) return false; }
     return true;
   }
@@ -418,16 +419,22 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   if(qm && !document.getElementById('q')){ input.value=decodeURIComponent(qm[1].replace(/\+/g,' ')); open(); }
 })();
 // ledger timeline: drop-in entrance, year cursor, rich tooltip (hover, focus, tap to pin), legend filters
-// The drawing is in timeline.svg (_build_stats.py), fetched only where the screen is wide enough to show it: a phone
-// keeps the century columns beside it and never downloads the dots.
+// A phone shows the century summary first and can open the scrollable timeline.
 (function(){
   const wrap=document.querySelector('.tlwrap[data-src]'); if(!wrap) return;
   const wide=matchMedia('(min-width:761px)');
-  const boot=()=>{ if(!wide.matches || wrap.dataset.on) return; wrap.dataset.on='1';
+  const toggle=document.querySelector('.tl-expand');
+  const boot=()=>{ if((!wide.matches && !wrap.classList.contains('full-timeline')) || wrap.dataset.on) return; wrap.dataset.on='1';
     fetch(wrap.dataset.src).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
       wrap.insertAdjacentHTML('afterbegin',t); wrap.style.aspectRatio=''; init(wrap.querySelector('svg.tl')); })
     .catch(()=>{ wrap.hidden=true; const m=document.querySelector('.tl-mini'); if(m) m.style.display='flex'; }); };
   boot(); wide.addEventListener('change',boot);
+  if(toggle) toggle.addEventListener('click',()=>{
+    const open=wrap.classList.toggle('full-timeline');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent=open?'Hide clickable timeline':'Show clickable timeline';
+    if(open) boot();
+  });
   function init(svg){
   const tip=wrap.querySelector('.tltip'), cur=svg.querySelector('.cursor'), curYr=cur&&cur.querySelector('.cur-yr');
   const pts=[...svg.querySelectorAll('.pt')];
@@ -465,7 +472,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     tip.style.setProperty('--tx',x+'px'); tip.style.setProperty('--ty',y+'px');
     tip.style.setProperty('--ax',(cx-x)+'px'); tip.style.setProperty('--ox',(cx-x)+'px');
     requestAnimationFrame(()=>tip.classList.add('show'));
-    if(cur){ const c=p.querySelector('.core'); cur.setAttribute('transform',`translate(${c.getAttribute('cx')},0)`); curYr.textContent=d.year; cur.classList.add('on'); }
+    if(cur){ const c=p.querySelector('.core'); cur.setAttribute('transform',`translate(${c.getAttribute('cx')},0)`); curYr.textContent=d.swarm?'LJS 51':d.year; cur.classList.add('on'); }
   }
   function hide(){
     if(pinned) return;
@@ -497,7 +504,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     pts.map(p=>{ const c=p.querySelector('.core'); return {p, x:+c.getAttribute('cx'), y:+c.getAttribute('cy'), base:+c.getAttribute('cy')+parseFloat(p.style.getPropertyValue('--dy'))}; })
       .sort((a,b)=>a.x-b.x).forEach(d=>{
         d.p.style.setProperty('--wave',(d.x/1000*260|0)+'ms');
-        if(!on.length || d.p.classList.contains('off')){ d.p.style.removeProperty('--fall'); return; }
+        if(!on.length || d.p.dataset.swarm || d.p.classList.contains('off')){ d.p.style.removeProperty('--fall'); return; }
         let li=lanes.findIndex(last=>d.x-last>=11); if(li<0){ li=lanes.length; lanes.push(0); } lanes[li]=d.x;
         d.p.style.setProperty('--fall',(d.base-9-li*13-d.y)+'px');
       });
