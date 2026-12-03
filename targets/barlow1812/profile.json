@@ -236,6 +236,12 @@
       "kind": "key from source",
       "what": "The 15 numbers of the Eustis letter that the key lacked (1400 nr, 1043 bal, 145 who, 438 ost, 1696 temp, 1570 lation, 1581 small, 986 fli, 520 any, 580 proper, 913 fac, 1544 ilities, 1231 aff, 4 citizen, 192 such) added to key.tsv, witness Eus-Sep, grade P (L for 1400, 1581 and 1231, which the decipherer marked), with 16 occurrences in key_evidence.tsv. Key coverage only: none of the 15 occurs in Barlow's passages and none of their open numbers occurs in the Eustis letter, so no reading changes. Added after the test, so not covered by it.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "result": "worked",
+      "what": "Follow-up to PR #1201 (decision by Daniel Bourdeau, 3 Dec 2026): catalogue 770 (Eustis to Barlow, 25 Sep 1812) removed from catalogue.json as found deciphered at the time and listed in CATALOGUE.md as resolved; archive request ar-354 closed (scans supplied by the Clements Library); page re-read against NOTES section 11 and the profile and updated (659 numbers, 638 valued; the held-out test, 0.721 against 0.85, stated as not validated)."
     }
    ],
   "outcome": {"validation": {"date": "2026-11-23", "model": "en-modern", "file": "validation.tsv", "tokens": 101, "types": 68, "tokens_per_type": 1.49, "score": -2.064, "nulls": {"random keys": {"n": 200, "mean": -2.859, "sd": 0.124, "max": -2.603, "z": 6.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.901, "sd": 0.014, "max": -1.879, "z": -11.6, "p": 1.0}}, "power": -1.827, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.064; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -1.827"}, 
