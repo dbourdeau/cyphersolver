@@ -2591,6 +2591,11 @@ PAGES = [
          blurb='General Joseph E. Johnston&rsquo;s telegram to the Confederate Secretary of War during the siege of Vicksburg has five words in Vigen&egrave;re. The War Department&rsquo;s &ldquo;Translation of Cypher&rdquo; is filed with it, and the text was printed in 1864 and in the Official Records. The five words fit the Confederate key MANCHESTERBLUFF when the key advances by the length of each plaintext word, 26 of 33 positions, the rest being the clerk&rsquo;s slips.',
          quote='&ldquo;Will not this enable us to invade Kentucky?&rdquo;',
          rights='National Archives (NARA), RG 109, War Department Collection of Confederate Records, via the National Archives Catalog'),
+    dict(slug='musty1864', label='Musty diary 1864', year='1864', y=1864.6, place='Greensburg, Ohio (private diary)', st='solved', stt='key from the ciphertext',
+         title='Peter H. Musty&rsquo;s diary, summer 1864',
+         blurb='Twenty-one entries of a young Ohioan&rsquo;s diary, 25 June &ndash; 16 September 1864, in a code where the figures 1&ndash;9 stand for a e i o u l m n r and every other letter is plain. Andrew Beling, with AI agents, had the scans from the Clements Library transcribed twice, blind, and recovered the nine values from the ciphertext alone; a key recovered from the June&ndash;July entries read those of August&ndash;September (held-out test, passed). 819 of 828 coded words are read; nine names or single words are doubtful. The Clements Library blog had published the system and seven values from his letters in 2018, not the diary. He courts Hattie, goes to Massillon on the Fourth of July and notes that the National Guards return from the war. No person has checked the reading.',
+         quote='&ldquo;National Guards return from the war&rdquo;',
+         rights='Scans supplied by the William L. Clements Library, University of Michigan (not reproduced)'),
     dict(slug='hellen1752', label='Hellen 1752–1763', year='1752&ndash;63', y=1752, place='The Hague &rarr; Prussia', st='stuck', stt='unsolved; investigation open',
          title='Hellen&rsquo;s intercepted letters to Frederick II, 1752&ndash;1763',
          blurb='Intercepted despatches of the Prussian envoy at The Hague, in numerical nomenclators. The DECODE transcriptions were audited and corrected; no key was recovered and no enciphered passage was decoded. Fagel 5206, catalogued as digitised decipherments of Hellen letters of 1752&ndash;53, was an untested lead; Brice Dudout reported on 27 October 2026 that it does not hold these letters, so the lead is closed for them.',
@@ -4077,3 +4082,5 @@ IMAGES['lombard1944'] = None
 IMAGES['dieguez1914'] = None
 IMAGES['ercole1544'] = ('ercole1544_cipher.jpg', 'c. 78r, lines 1-3 of the letter of 4 May 1544', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. III c. 78r, via the Lodovico Media Library (CC BY-NC-SA)')
 IMAGES['nucci1549'] = ('nucci1549_lead.jpg', '395 c. 130r, Nucci to Cosimo I, 8 December 1549: the address and the first lines of figures', 'Archivio di Stato di Firenze, Mediceo del Principato 395 c. 130r, via the ASF digital archive')
+
+IMAGES['musty1864'] = None
