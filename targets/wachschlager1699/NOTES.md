@@ -71,6 +71,7 @@ the affair was settled in 1700.
 
 ## Remaining gaps
 - Image 077: the group 112 (ne; 10 before it is a null) after "Confidence" does not make a word - blocker: too-short; 48 groups, no gloss, no second copy in the volume.
+- The probable "derer" and the restored de[m] and Kayser[lichen]: the cipher gives d-e-r-e-r (taken by sense), d-e and the name code KAYSER only; the supplied letters are not in the cipher - blocker: too-short; no gloss and no second occurrence in 48 groups.
 - The pre-registered key test failed and the passage cannot be tested again - blocker: too-short; a fresh test needs a longer portion in the same code, such as Wachschlager 1700 (R0003744, images 083-085, about 600 groups, partly glossed), pre-registered before it is read further.
 
 ## Escalation
