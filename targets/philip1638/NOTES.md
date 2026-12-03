@@ -212,3 +212,14 @@ of 27 Nov and are kept as they were). The PARES images are 963 px wide.
 - [ ] retry: the unread groups were regraded with Fable's values on 3 Dec 2026 (reading N9) but not with a new
   tested key; not yet tried either: the original sent to Genoa and
   Siruela's own papers
+
+### Integration check of reading N9 (3 Dec 2026, maintainer review round 5, PR #1205)
+
+Reproduced: `count_words.py` gives 851 words, 544 sure, 241 probable, 50 restored, 16 unresolved (0.639 sure, 0.922
+sure + probable). Every word that is unmarked in N9 but was not sure in N8 (L01 "del estado", L21 "en segundo ...
+conmigo", L25 "otras", L27 "bisagüelo ... libró", L36 "casual", L57 "su", L60 "irés", ...) was checked against
+`decryption.txt` and `key_K3k.tsv`: each rests on validated K3k values, none on a value from Fable alone or on a sign
+corrected on the image (L07 "uno" is `x ho`, the corrected 43 is in {sido}). The frozen files are unchanged. Still
+doubtful as Spanish: L36 "haciendo se casual la junta", L44 "me conforma", L45 "hechos estos ligas", L64 "la
+mani‹pul› liga". The images were not compared by the reviewer; the ten image corrections rest on one reader (an AI
+agent), as the gap above says.
