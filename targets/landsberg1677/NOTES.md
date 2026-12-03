@@ -1,6 +1,6 @@
 # landsberg1677: Dietrich von Landsberg to the Westphalian envoys at Vienna, January-March 1677 (lead 1696)
 
-Status: read in part. Key lookup: the key is in the same volume (image 133). It was applied unchanged to every cipher passage in the volume. This is not a held-out test of anything; the key is the writer's own and no value was rebuilt. 80 of 85 cipher words read (0.941), under the 95% bar: 39 words in letter cipher (3 holes) and 46 code numbers (2 holes, both the code 111, whose key word is not settled). [Recounted 3 Dec 2026 under the sure-words rule, decision by Daniel Bourdeau: code 115, the probable [?Düren], is a third code hole, so 79 of 85 (0.929); see "Maintainer review".]
+Status: read in part. Key lookup: the key is in the same volume (image 133). It was applied unchanged to every cipher passage in the volume. This is not a held-out test of anything; the key is the writer's own and no value was rebuilt. 79 of 85 cipher words read (0.929), under the 95% bar: 39 words in letter cipher (3 holes) and 46 code numbers (3 holes: code 111 twice, whose key word is not settled, and code 115, the probable [?Düren]). Sure-words rule applied by decision of Daniel Bourdeau, 3 Dec 2026; the contributor counted 80 of 85 (0.941) with 115 as read.
 
 AI agents did all of this work on Wednesday 2 Dec 2026, from about 17:54 to 18:55 Eastern time. No person has checked any of it: not the transcriptions, the key, the reading or the counts.
 - A lead agent (Claude Opus 5.5) settled the differences on the images, applied the key, read the passages and wrote this folder.
@@ -143,7 +143,8 @@ Claude (AI agent) for Daniel Bourdeau:
 - **Checked here.** An independent decode of `transcription_landsberg1677.tsv` with `key.tsv` (the folder's scripts
   were not run) gives `decryption_landsberg1677.txt` at all 74 items (28 runs, 46 codes). The count of 85 cipher words
   (39 in the runs, 46 codes) and its five holes (R04, R20, |NEUBOURQ|, 111 twice) were recounted by hand: 80/85 =
-  0.941, read in part, one word short of the 95% bar. The two one-figure slips (wi{s→r}, no{g→c}h) are marked and
+  0.941 as first counted, one word short of the 95% bar; superseded the same day by the decision on code 115 below
+  (79/85 = 0.929, two words short of the bar). The two one-figure slips (wi{s→r}, no{g→c}h) are marked and
   listed under the rule of 14 Nov 2026. Not checked here: any figure against the images (not reachable from the
   review's session).
 - **Code 115.** The reading writes the key word of 115 as [?Düren], a probable reading of the key sheet. Under the rule
@@ -159,6 +160,8 @@ Claude (AI agent) for Daniel Bourdeau:
   and the 5-like sign of the clear text is moved out of the doubts (it is not a cipher sign).
 - **Lead 1696** gets `outcome` and `writeup` fields pointing at this folder and its page. It stays closed
   (`key_lookup`); the method "read with known key" agrees with that verdict.
+- **Translation, R11.** `translation_landsberg1677.md` (the contributor's file, left as sent) glosses |NEUBOURQ| as
+  "the last letter is a slip"; it is a writer's error of more than one figure, counted as a hole (claims review, 3 Dec 2026).
 - **Write-up now**, as read in part, with the 1675 sibling volume under Escalation: R04 and R20 have outside blockers,
   and 111 needs a reader of Kurrent or the sibling volume.
 
