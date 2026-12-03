@@ -1,55 +1,120 @@
-# Prince Jabłonowski at Berlin → Stanisław August, 1791-1792 (Unsolved Catalogue no. 430)
+# Prince Jabłonowski at Berlin to Stanisław August, 1791-1792 (Cyphersolver catalogue no. 430)
 
-Status: no write-up. Blocked on access: not digitised online (AGAD Zbiór Popielów 63 has no album on agadd2 and no letter list; szukajwarchiwach is behind a bot check).
+Status: in progress (key recovered and tested; write-up page not yet made).
 
-Blocked on images. Nothing below rests on a sight of the letters.
+Made by AI agents (Claude, claude-opus-5-5) on 3-4 Dec 2026. **No person has checked the transcriptions, the key, the
+scores or these notes.**
 
-## The document
+## Summary
 
-- AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 63; old sygn. N. 293, 370, 317. Inventory:
-  https://www.agad.gov.pl/inwentarze/ZbPopiel12.xml
-- Inventory title, in full: "Xżę Jabłonowski w Berlinie 1791 et 1792". Korespondencja polityczna prowadzona przez
-  księcia Jabłonowskiego z Berlina z JKMcią Stanisławem Augustem częściowo szyfrowa (pismo cyfrowe) - pisane
-  wyłącznie po francusku. Description: fascicle of loose papers, 123 pieces, k. 273, k. 152 missing. Language French.
-  No decipherment and no microfilm number are noted.
-- The writer is most likely Stanisław Jabłonowski (1762–1822), Polish envoy at Berlin 1789–1792 (Deutsche
-  Biographie, "Jablonowski, von", https://www.deutsche-biographie.de/sfz36580.html). Not confirmed from the letters.
+- AGAD Warszawa, Zbiór Popielów (zesp. 12) sygn. 63 is online since 2025: szukajwarchiwach unit 17715882, 277 scans
+  (https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17715882). Image ids and md5s: `images/IMAGES_ZbPop63.tsv`.
+  No images are shipped.
+- The cipher is a one-part alphabetical syllabic nomenclator in figures (about 70 to 2160, plus name groups 37xx), with
+  small letters under some groups. The King's draft on scan 183 (Warsaw, 21 March 1792) tells Jabłonowski: "Że zaś
+  osobney cyfry z WPanem nie mam, odsyłam Go do klucza JPana Zabłockiego" ("as I have no separate cipher with you, I
+  refer you to Mr Zabłocki's key"). Despatch No 9 of 11 June 1791 (scan 27) says Zabłocki added codes to the copy of
+  the key he gave Jabłonowski. So this is the legation's earlier code; it is not the later 1789-93 Berlin code.
+- **The content is not new.** Warsaw deciphered every piece on receipt: the 1791 cipher passages carry the decipherment
+  between the lines, and each 1792 cipher despatch is followed in the unit by a Warsaw clear copy. Kucharski and Nawrot
+  (2000) cite the 1791 despatches from this unit (PRIOR_ART.md).
+- **What is new is the key.** It was rebuilt from those decipherments of the time (outcome method: key recovered based
+  on adjacent plaintext) and tested on despatches whose clear copies were transcribed blind.
 
-## Access (checked 28 Oct 2026)
+## Key
 
-- `https://www.agad.gov.pl/inwentarze/ZbPop63.xml` returns a 9-byte empty page: no letter-level list, unlike ZbPop
-  4, 5, 17, 413-421, 428.
-- The AGAD scan server album index `http://agadd2.home.net.pl/metrykalia/12/album/` lists only twelve Popiel units:
-  4, 5, 17, 413, 414, 415, 416, 417, 419, 420, 421, 428 (6,869 images, modified 4 Apr 2025). `.../album/63/...`
-  is 404.
-- Not scanned there either: the Berlin siblings (Zabłocki cipher files ZbPop 13, 14, 20, 21, 423; Zabłocki with the
-  King's replies 372, 373; Ignacy Potocki at Berlin in 392) and the cabinet keys (445/452 Kwilecki, Berlin 1772;
-  451; 453-454).
-- szukajwarchiwach.gov.pl: behind an Imperva checkbox check (research/polish_archives/README.md). Not tried again;
-  solving bot checks is off-limits. A person can open it and look for fonds 1/12 sygn. 63.
-- Not on DECODE; not in the repo before this folder.
+- `key/key_B_v3.tsv`: 560 codes. S 159, P 59, T 295, N 47 (159 + 59 + 295 + 47 = 560). Each row lists every aligned
+  context (`evidence`: passage#position=aligned text); `key/alignment_v3.tsv` is the final alignment.
+- Three values agree with the later Berlin legation code (catalogue 425-427): 433 = que, 2040 = la, 2042 = le. No
+  other code carries the same value in both. The two codes are otherwise different systems.
+- Build (`scripts/em_align_ab.py`, then `scripts/build_key.py`): EM alignment of each passage's groups to the letter
+  stream of the decipherment of the time, then one rule for every code:
+  - S: the modal aligned value seen at 3 or more places in 2 or more passages, share at least 0.6.
+  - P: seen at 2 or more places, share at least 0.5.
+  - T (proposal): one aligned place, or no agreement. T values are never scored.
+  - N: aligned to nothing (null or punctuation candidate).
+  - Alphabetical audit: an S or P value off the longest alphabetical run in its code section becomes T.
+  No value rests on sense alone: every value comes from alignment with a decipherment of the time.
+- The alignment uses a first-letter section table (code ranges for p, q, r, s ...). It was set from an earlier key
+  version. Check on the training pages without the table: 52 of 53 S values fall inside their sections (exception
+  2134 = t).
+- Training: 18 page files (`training/`), all glossed pages of this unit, transcribed by one AI with the gloss visible.
+  Four of them (`spent_*`) were held-out test pages for earlier key versions. Key v3 was frozen before any 1792 pair
+  was transcribed (`stamps/s10_key_v3`).
 
-## Prior art
+## Tests (figures of record)
 
-None found. Web searches on 28 Oct 2026 (Jabłonowski + Berlin 1791/1792 + Stanisław August + szyfr; the IH PAN
-"Korespondencja polityczna Stanisława Augusta" series) found the Vienna volumes only (Wiedeń t. 1 1788-1790, t. 2
-1791-1792, ed. Danilczyk and Jusupović), no Berlin volume. A review in *Niepodległość i Pamięć* 14/1 (2007) of an
-edition of diplomatic reports May 1791 – Aug 1792 from the Merseburg archive is probably the Prussian side
-(Lucchesini); not checked. The 26 Oct sweep also ran known.py with no hit.
+Rule: `python3 -I scripts/scorer_B.py key/key_B_v3.tsv <tx> <out> --controls`; all of them with
+`bash scripts/run_all.sh` (results in `results/`, table by `scripts/summarise.py`, copy in `results/SUMMARY.txt`). A
+group scores when its S or P value equals the clear text at its place on a monotone alignment; groups 70, 75, 78 and
+776-999 are not scored. Controls: 5,000 key shuffles (values permuted within status) and 5,000 ciphertext shuffles, at
+seeds 20261112 and 7.
+
+**Blind pairs, Nos 5, 7, 8, 9, 10 (14 Apr - 12 May 1792).** Cipher transcribed by one isolated AI agent, clear copies by
+another, neither with the key (`tests/pairs_1792/`). The pairs were listed from 800 px headers before transcription
+(`PAIRS_1792.tsv`); key v3 and the join rules (`scripts/build_tx.py`) were frozen before scoring.
+
+| No | strict S+P | rate | values of 3+ letters | rank, both seeds |
+|---|---|---|---|---|
+| 5 | 900/1242 | 72.5% | 324/656 | 1 |
+| 7 | 477/696 | 68.5% | 170/386 | 1 |
+| 8 | 431/630 | 68.4% | 141/339 | 1 |
+| 9 | 195/305 | 63.9% | 63/166 | 1 |
+| 10 | 308/438 | 70.3% | 90/216 | 1 |
+| pooled | (900 + 477 + 431 + 195 + 308) / (1242 + 696 + 630 + 305 + 438) = 2311/3311 | **69.8%** | 788/1763 = 44.7% | 1 |
+
+Best shuffle on No 5: 316 hits (key) and 364 (ciphertext) out of 1242. All shuffle maxima are in `results/`. No 9 alone
+is under 65%; the pooled figure passes the 65% bar.
+
+**No 12 (19 May 1792).** Cipher transcribed by the key builder and decoded with an earlier key before the clear copy
+was found at scans 187-188; clear copy transcribed afterwards (`tests/No12/`). Scan 186 left (5 lines) was transcribed
+after the clear copy was seen and is left out. Key v3: 339/481 = 70.5%; values of 3+ letters 103/236; rank 1 at both
+seeds (best shuffles at seed 20261112: 138 key, 178 ciphertext).
+
+**Training fit, not a test.** The four pages held out for earlier key versions are in the v3 training set. Key v3 on
+them: 206/262, 53/69, 81/122, 49/69 (`results/trainingfit_*`). Their held-out figures under the earlier keys were 56.6%
+and 56.5% (key v1, scans 132R and 36L) and 73.3% and 66.7% (key v2, scans 24L and 216R); a blind re-transcription of
+the digits on 24L and 216R (`tests/heldout_history/*.blinddigits.txt`) gave 72.5% and 68.6% under key v2. Keys v1 and
+v2 are not shipped (they drew on one glossed page outside this unit), so these figures do not reproduce from this
+folder; their score files and timestamps are in `results/history/` and `stamps/`.
+
+## Survey of the unit (800 px, scans 1-192 and parts of 199-252)
+
+- 29 page sides with interlinear decipherment (1791 and early 1792); 63 bare cipher page sides.
+- 1792: cipher despatches Nos 5, 7, 8, 9, 10, 11, 12 to the King, each but No 11 followed by a Warsaw clear copy
+  (`PAIRS_1792.tsv`). No 6 has no cipher.
+- Scans 79-129, 225-250: the King's drafts to Jabłonowski (clear, Polish and French).
 
 ## Remaining gaps
 
-- All 123 pieces: needs-physical-access. Nothing can be transcribed, counted or attacked until the scans are
-  obtained (szukajwarchiwach by a person, or an AGAD reproduction order). The system is undetermined.
+- 295 T and 47 N codes: open codes. More glossed text would raise them; all glossed pages
+  seen have been used.
+- No 11 (15 May 1792, scans 181-182): no Warsaw copy found between scans 146 and 188; not attempted.
+- 1791 bare cipher pages (scans 28-78) and scans 193-277: not surveyed in full; not attempted.
+- The small letters under groups: function not established.
+- Kucharski (2000) not seen (library only); Tomokiyo, Lasry and Zenodo not searched for this code.
 
 ## Escalation
 
-- Siblings: Zabłocki, the legation secretary at Berlin, wrote cipher at the same time (ZbPop 14, 1790-1792; 373 with
-  the King's replies of 1791). The same cabinet cipher is likely. None is online.
-- Clear pages: the file is "partly" in cipher and French; the clear passages may give a crib once imaged.
-- Known keys: the Deboli codes rebuilt in `targets/deboli1791/align/` are Petersburg codes and Polish-language; worth
-  a test against a Berlin page once one is seen, nothing more is expected. Cabinet keys ZbPop 445-454 are not online.
-- Print: the Niepodległość i Pamięć 2007 review and the Merseburg edition may quote Jabłonowski; check.
-- Next step: someone opens szukajwarchiwach (zespół 1/12, sygn. 63) in a normal browser and gets the scans, or
-  orders them from AGAD. Then transcribe, count signs, try the Zabłocki siblings, and only then a ciphertext-only
-  attack with a French 1700s model from `lang/`, with a control at the same length.
+- Siblings: the key is the legation's earlier code. Other legation files of 1789-1791 in that code would add glossed
+  text; none has been worked here.
+- Clear pages: every 1792 despatch with a Warsaw copy can be added to training once scored; the five blind pairs are
+  now spent as tests and could train a v4 to be tested on No 11 and the 1791 bare pages.
+- Known keys: no key table of the time was seen; the cabinet key units ZbPop 445-454 were not searched for this code.
+- Print: Kucharski (2000) pp. 125-128 for the May 1792 despatches.
+- Retry: a second, person check of a sample of transcriptions and of the S values.
+
+## Files
+
+- `NOTES.md`, `PRIOR_ART.md`, `profile.json`, `PAIRS_1792.tsv`
+- `key/`: key with evidence (`key_B_v3.tsv`), the key file exactly as frozen (`key_B_v3_as_frozen.tsv`), final alignment.
+- `training/`: glossed page transcriptions (format: `P` passage, `G` decipherment of the time, `C` cipher groups,
+  `X` groups with no gloss; `_a` = small letter under the group).
+- `tests/pairs_1792/`: blind cipher (`cipher/D1-D5`), blind clear copies (`clear/K1-K5`), joined files (`tx/`) with
+  their freeze record. `python3 -I scripts/build_tx.py Dn Kn out` rebuilds each `tx/pairN.txt` (identical apart from the first line, which names the output file).
+- `tests/No12/`, `tests/heldout_history/`.
+- `scripts/`: `em_align_ab.py`, `build_key.py`, `build_tx.py`, `scorer_B.py`, `run_all.sh`, `summarise.py`.
+- `results/`: score JSON per test (rerun from this folder); `frozen_run_4Dec/` the stamped run on the blind pairs (same figures); `history/` for the earlier keys.
+- `measure/`: group lists measured for profile.json.
+- `stamps/`: RFC 3161 tokens (Sectigo, FreeTSA) and OpenTimestamps receipts for each freeze, with `STAMPS.md`.
+- `images/`: scan ids and md5s; other units consulted.
