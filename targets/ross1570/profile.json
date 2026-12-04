@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ross1570",
- "title": "John Leslie, Bishop of Ross, to the Duke of Norfolk, Chatsworth, 11 October [1570] (BL Cotton MS Caligula C III f. 474, catalogue 933): key recovered by an AI reading and validated once against the contemporary clear copy (M 0.8615, controls 0.0615), read in part (76.8 % of characters sure)",
+ "title": "John Leslie, Bishop of Ross, to the Duke of Norfolk, Chatsworth, 11 October [1570] (BL Cotton MS Caligula C III f. 474, catalogue 933): f. 474 deciphered in the Norfolk cipher (key: Tomokiyo, re-discovered independently), validated against the clear copy f. 102 (M 0.8615, controls 0.0615), read in part (76.8 % of characters sure)",
  "documents": [
   {
    "id": "bl-calig-c3-f474",
@@ -70,13 +70,13 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "sibling_key": "The alphabet appears to agree with Tomokiyo's key for the Mary-Norfolk letters (BL Caligula C II ff. 66/69/75; as quoted in targets/norfolk1570/NOTES.md): compared by hand after the reading, not checked, not used.",
+  "sibling_key": "The Norfolk Cipher key of Tomokiyo (BL Caligula C II ff. 66-75, cryptiana mary.htm, which also names f. 474 as using it). Hand comparison with key.tsv after the reading: 21 of 21 letters agree; of our 14 codes 6 agree, 4 differ or are unclear (me, your, the, Norfolk), 4 are absent from his key (he, quhilk, Queen of Scots, Cecil). Our key was recovered independently (Fable did not know his key); not used.",
   "notes": "distinct_symbols counts the entries of key.tsv (letters, homophones, nulls, codes and open signs)."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in print",
-   "where": "CSP Scotland III (Boyd, 1903) no. 521, pp. 386-387, from the clear copies SP 53/5 and Cotton Caligula C III f. 102 (content only; f. 474 not identified as the cipher original; Planta 1802: 'a cypher not decyphered'). Tomokiyo's key for the Mary-Norfolk letters (cryptiana mary.htm) appears to share the alphabet; not checked.",
+   "exists": "online",
+   "where": "Tomokiyo, https://cryptiana.web.fc2.com/code/mary.htm (section BL Cotton MS Caligula C III, 'no.224 (f.515)'): f. 474 is in the Norfolk Cipher, 'the key is the same as that of C II, f.66-75', 'Undeciphered; partial decryption on the first line'; content printed in Froude, History of England vol. 10 pp. 120-121 (from SP 53/5) and CSP Scotland III (Boyd, 1903) no. 521, from the clear copies SP 53/5 and Calig. C III f. 102.",
    "found": "after reading",
    "used": false
   },
@@ -155,7 +155,7 @@
   {
    "date": "2026-12-04",
    "kind": "literature search",
-   "what": "CSP Scotland III no. 521 (Boyd, 1903) analyses the letter from the clear copies SP 53/5 and Calig. C III f. 102, without identifying f. 474; read after the freeze of the reading. Tomokiyo's key for the Mary-Norfolk letters appears to share the alphabet (hand comparison, not checked). CSP III no. 520 and Wright not checked.",
+   "what": "Tomokiyo's page (cryptiana mary.htm) names f. 474 (his f. 515) as the Norfolk Cipher, same key as Caligula C II ff. 66-75, undeciphered, with Froude vol. 10 pp. 120-121 (from SP 53/5) for the content; CSP Scotland III no. 521 (Boyd, 1903) analyses it from the clear copies. Read after the reading was frozen. Comparison of key.tsv with his key: 21 of 21 letters agree; of 14 codes 6 agree, 4 differ, 4 absent. CSP III no. 520 and Wright not checked.",
    "result": "worked"
   },
   {
@@ -169,11 +169,10 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Alphabet and nomenclator recovered by an AI reading (Fable 5.2) from the cipher transcription, the context of the letter and the partial interlinear decipherment of the time on line 1; the contemporary clear copy was kept out and used only to validate (pre-registered, one measurement).",
+  "method_basis": "Key recovered independently; matches the published key (Tomokiyo's Norfolk Cipher key: 21 of 21 letters agree, found after the reading). Alphabet and nomenclator were recovered by an AI reading (Fable 5.2) from the cipher transcription, the context of the letter and the partial interlinear decipherment of the time on line 1; Fable did not know Tomokiyo's key. The clear copy f. 102 was kept out and used only to validate (pre-registered, one measurement).",
   "contribution": [
    "transcription",
-   "key recovered",
-   "catalogue correction"
+   "key recovered"
   ],
   "fraction_read": 0.768,
   "fraction_read_method": "measured",
@@ -192,21 +191,21 @@
   "provenance": "project",
   "credits": [
    {
-    "who": "dudout",
-    "role": "transcription",
-    "note": "transcription of the cipher in two passes (Claude agents, one blind), the pre-registered validation, the blind sign sheet and the write-up; the key and the reading are Fable 5.2's (independent AI reading, not checked by a person).",
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "https://cryptiana.web.fc2.com/code/mary.htm: identified f. 474 (his f. 515) as the Norfolk Cipher with the same key as Caligula C II ff. 66-75, and noted it undeciphered with a partial decryption on line 1; his key matches ours (found after the reading, not used).",
     "date": "2026-12-04"
    },
    {
     "who": "boyd",
     "role": "prior solution",
-    "note": "no. 521 analyses the content of the letter from the clear copies SP 53/5 and Calig. C III f. 102; f. 474 not identified as the cipher original.",
+    "note": "CSP Scotland III no. 521 analyses the content from the clear copies SP 53/5 and Calig. C III f. 102; f. 474 not identified as the cipher original. Froude, History of England vol. 10 pp. 120-121 (from SP 53/5) prints it too (cited by Tomokiyo, not seen).",
     "date": "1903"
    },
    {
-    "who": "tomokiyo",
-    "role": "key or decipherment used",
-    "note": "his key for the Mary-Norfolk letters appears to share the alphabet; found after the reading, not used and not checked.",
+    "who": "dudout",
+    "role": "transcription",
+    "note": "transcription of the cipher in two passes (Claude agents, one blind), the pre-registered validation, the blind sign sheet and the write-up; the key and the reading are Fable 5.2's (independent AI reading, not checked by a person).",
     "date": "2026-12-04"
    }
   ],
@@ -244,8 +243,8 @@
     "blocker": "illegible"
    },
    {
-    "item": "BL Cotton Caligula C II ff. 69r, 74r, 75r (f. 74r is targets/norfolk1570): same family of signs, not transcribed or read here",
-    "blocker": "not-attempted"
+    "item": "nomenclator signs absent from or differing from Tomokiyo's key (he, quhilk, Queen of Scots, Cecil; me, your, the, Norfolk)",
+    "blocker": "no-key-material"
    }
   ],
   "texts": [
@@ -273,6 +272,6 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image or derivative in the repository: BL images are used privately. Credit: British Library, Cotton MS Caligula C III f. 474 and f. 102. Key and reading by Claude Fable 5.2 (API), transcription and measures by Claude Opus 5.5 agents, not checked by a person. Date of the letter not settled (1570 working date). Key licence CC BY 4.0."
+  "notes": "No image or derivative in the repository: BL images are used privately. Credit: British Library, Cotton MS Caligula C III f. 474 and f. 102. Key and reading by Claude Fable 5.2 (API), transcription and measures by Claude Opus 5.5 agents, not checked by a person. Cipher and key already known (Tomokiyo); content already printed (Froude, Boyd). Date of the letter not settled (1570 working date). Key licence CC BY 4.0."
  }
 }

@@ -1,6 +1,6 @@
 # ross1570: John Leslie, Bishop of Ross, to the Duke of Norfolk, Chatsworth, 11 October [1570] (BL Cotton MS Caligula C III f. 474)
 
-Status: **read in part** (76.8 % of the characters sure, under the 95 % rule). The key was recovered by an AI reading and validated once, in a pre-registered test, against the contemporary clear copy of the same letter: M = 0.8615, best of 200 control keys 0.0615 (passes, with a small margin on the absolute threshold). The content of the letter has been known since 1903 (CSP Scotland III no. 521, from the clear copies). What is new is that f. 474 is the cipher original of that letter, the key, and the validation. Catalogue 933 (Planta 1802 item 224, "a cypher not decyphered").
+Status: **read in part** (76.8 % of the characters sure, under the 95 % rule). **Neither the cipher nor the key is new.** Tomokiyo already identifies this letter (his f. 515) as written in the Norfolk Cipher, with the same key as BL Cotton Caligula C II ff. 66-75 (his words: "Undeciphered; partial decryption on the first line. The key is the same as that of C II (the Norfolk Cipher), f.66-75"), and the content is already printed: Froude, History of England, vol. 10, pp. 120-121 (from SP 53/5) and CSP Scotland III no. 521 (Boyd, 1903). Our key was recovered independently by an AI reading (Fable 5.2, which did not know his key) and matches the published key on all 21 letters. **What we add, modestly:** the first complete decipherment of f. 474 itself, which Tomokiyo notes as undeciphered (an AI reading, read in part); its pre-registered validation against the contemporary clear copy f. 102: M = 0.8615, best of 200 control keys 0.0615 (passes, small margin on the absolute threshold); and four nomenclator codes absent from his key (below). Catalogue 933 (Planta 1802 item 224).
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude agents. **The key and the reading were made by Claude Fable 5.2 through the API, as an independent AI reading, and have not been checked by a person.** A person (Brice Dudout) checked only the shape of some doubtful signs (Sign checks below).
 
@@ -23,8 +23,15 @@ A report from Ross at Chatsworth to Norfolk: Mary has dealt privately with Cecil
 - No word division. Language: Scots English of the 16th century (sal, uas, quhom, fra, ueil).
 - 23 lines, about 1,420 characters.
 
-### Agreement with the Mary-Norfolk key on Tomokiyo's page (comparison made when preparing this PR)
-`targets/norfolk1570/NOTES.md` quotes Tomokiyo's key for the Mary-Norfolk letters (BL Caligula C II ff. 66/69/75, cryptiana mary.htm). Comparing the letter values and shapes by hand, **all 21 letter signs listed there appear to agree with key.tsv** (a omega, b phi, c sha, d, e 8, f 6, g A, h 3, i pi, k crossed, l 4, m +, n a, o square, p 2/z, r, s H, t X, u rho, x crossed circle, y 7), and several word signs as well (and = the E-with-three-bars, but = lambda, to = Z, in = 4-form, I = the pair "9o"/"ɟo", V = Queen of England). The two keys were reached independently: Tomokiyo's page was not available during the work (the first pass could not load it), and Fable received no key. This comparison was made **after** the reading and the measure, by hand, from the folder's text and not from Tomokiyo's page or from images; it has not been checked. If it holds, the alphabet of f. 474 is a re-discovery of a published key, and what is new in key.tsv is the nomenclator of this letter and its validation. The profile therefore records the Tomokiyo key as prior work found after reading (not used).
+### Comparison with Tomokiyo's key (made when preparing this PR, after the reading and the measure)
+Tomokiyo's key for the Norfolk Cipher is quoted in `targets/norfolk1570/NOTES.md` (BL Caligula C II ff. 66-75, cryptiana mary.htm); his page says f. 474 (his f. 515) uses the same key. Hand comparison of our key.tsv with it, by shape and value (his list gives shapes in words, so the matching is by hand and unchecked on the images):
+
+- **Letters: 21 agree, 0 disagree** (a, b, c, d, e, f, g, h, i, k, l, m, n, o, p, r, s, t, u, x, y). One match is softer: his p is the digit 2, ours is a small z. We also have a homophone T = w that he does not list (he has no w).
+- **Nulls:** g agrees. Our W and B are plausibly his "o-circumflex" and barred b nulls, but his barred b is also listed as the word sign "would"; not settled.
+- **Word signs of ours (14 codes): 6 agree** (and, in, to, but, I, the Queen of England V); **4 differ or are unclear** (me = our barred long s, while his barred long s is "you"; your = our reversed E, his "your" is a different sign; the = our heart-shaped sign, his "the" is an X-slashed sign; the Duke of Norfolk = our looped sign, his "Norfolk Rp"); **4 are absent from his key** (he = 5, quhilk = P, the Queen of Scots = D, Cecil = K). M and N (signature) stay unresolved.
+- Word signs of his that we do not have: for, friend, have, is, my, not, our, that, will, with, would, Murray, Bishop of Ross (they do not occur or were not identified in this letter).
+
+So the alphabet of key.tsv is an **independent re-discovery of the published key**. Fable received no key of his, and his page could not be loaded during our first pass. The nomenclator of this letter is partly new (the four absent codes, probable only) and partly in doubt (the four differing signs, which the sign sheet also left open for "me").
 
 ## How the key was obtained
 
@@ -63,20 +70,22 @@ A blind sheet of 20 questions on doubtful signs (4 Dec 2026). **Rule written and
 
 ## Prior work
 
+- **Tomokiyo** (https://cryptiana.web.fc2.com/code/mary.htm, section Caligula C III, "no.224 (f.515)"): f. 474 is in the Norfolk Cipher, same key as C II ff. 66-75, "Undeciphered; partial decryption on the first line"; he points to the printed text in Froude and SP 53/5. The cipher and its key are known (above).
+- **Froude, History of England from the Fall of Wolsey to the Death of Elizabeth, vol. 10, pp. 120-121**, from SP 53/5 (cited by Tomokiyo; not seen by us): the content, dated 1570.
 - **CSP Scotland III (Boyd, 1903) no. 521**, pp. 386-387, "Bishop of Ross to Norfolk, Oct. 11 [1570]": analyses the letter with citations from two clear copies of the time, SP 53/5 and Calig. C III f. 102. It does not identify f. 474 as the cipher original. Planta 1802 describes f. 474 as "a cypher not decyphered". So the content was known and is not a first reading.
-- **Tomokiyo's key** for the Mary-Norfolk letters (above): agreement on the alphabet, not checked.
-- **Not verified**: CSP Scotland III no. 520 (Calig. C II f. 76, Cecil's extracts "out of the lettres in ciphre 1570, 1571", printed in Wright) and Wright's edition may already give period decipherments of the neighbouring ciphers; Murdin (1759) and the Salisbury MSS mention the Chatsworth letter carried by Goodyear's boy. Anteriority for the key is therefore not established beyond Boyd and Tomokiyo.
+- Comparison of key.tsv with Tomokiyo's key: see above.
+- **Not verified**: CSP Scotland III no. 520 (Calig. C II f. 76, Cecil's extracts "out of the lettres in ciphre 1570, 1571", printed in Wright) and Wright's edition may already give period decipherments of neighbouring ciphers; Murdin (1759) and the Salisbury MSS mention the Chatsworth letter carried by Goodyear's boy. Froude was not seen.
 - Catalogue 933 reads "open" (28 Oct 2026); research/leads.json and DECODE: nothing for f. 474.
 
-## Leads, not read (BL Cotton Caligula C II ff. 69r, 74r, 75r, 73r)
+## Other Caligula C II pieces (no new lead)
 
-Looked at once on private zooms, **no measurement, no transcription**: f. 74r is already `targets/norfolk1570` (decoded with Tomokiyo's key, not read). Applying key.tsv unchanged to ff. 69r, 74r and 75r does not give a continuous text, because several signs are new (a barred "d-o" sign, t-like and gamma-like signs, and others). Common stretches seem to read: "desired" (f. 75r l. 1-2), "send" (f. 75r l. 4), "thing" (f. 74r l. 2), "his" (f. 69r l. 7). Because the alphabet agrees with Tomokiyo's key (above), they may be **the same cipher with a different nomenclator**, not another key; not tested. f. 73r, in clear, dated 18 April 1570 like f. 75r, may be the clear copy of f. 75r (only seen at 845 px, not transcribed). A proper test needs a two-pass blind transcription and a new pre-registration, with the key learned by an agent that has not seen f. 73. Nothing is claimed for these pieces.
+The Calig. C II pieces ff. 66-75 are the Norfolk Cipher that Tomokiyo and the project already know: f. 74 is `targets/norfolk1570`, and ff. 66, 69 and 75 served Tomokiyo to build the key. We announce no new lead there. If the comparison above holds, the nomenclator codes of this letter (he, quhilk, D, K, probable only) might help with the nomenclator signs of norfolk1570 that are not in the key; not tested, and our values for them are probable at best.
 
 ## What is open
 
 - Nomenclator values (14 codes) confirmed only in part by the clear copy; a fresh sample (another Ross or Mary letter in this cipher) would test them.
 - Unresolved signs, line ends and the subscription (L23); the unresolved passages in reading.md.
-- The date (1570 or 1571) and anteriority beyond Boyd and Tomokiyo.
+- The date (1570 or 1571) and anteriority beyond Froude, Boyd and Tomokiyo (CSP III no. 520, Wright).
 - A person's check of the key and the reading.
 
 ## Transcription doubts
@@ -93,14 +102,14 @@ Two passes from the BL zooms (A by the main agent, B blind), then Fable's correc
 
 - 14 nomenclator codes classed probable (the clear copy confirms several after the measure, not applied) - blocker: no-key-material; no key of the time found, a fresh sample in the same cipher needed
 - unresolved signs and groups in L03, L04, L09, L12, L16, L17, L22 and the subscription L23 - blocker: illegible; each occurs once or twice, to be re-read on the original
-- BL Cotton Caligula C II ff. 69r, 74r (targets/norfolk1570), 75r (with f. 73r in clear): same family of signs, not transcribed or read here - blocker: not-attempted
+- the nomenclator signs of f. 474 that are absent from or differ from Tomokiyo's key (he, quhilk, D, K; me, your, the, Norfolk) - blocker: no-key-material; a fresh sample in the same cipher needed
 
 ## Escalation
 
-- [x] siblings: BL Cotton Caligula C II ff. 69r, 74r, 75r looked at once (same sign family, no measurement); f. 74r is targets/norfolk1570. Other pieces of Caligula C III: f. 426 is the MB cipher (known), f. 471 another system (our key does not apply), f. 410 is Lethington 1572 (Wright 1838).
+- [x] siblings: the Norfolk Cipher pieces of Caligula C II ff. 66-75 are Tomokiyo's and the project's (f. 74 = targets/norfolk1570); no new lead announced. Other pieces of Caligula C III: f. 426 is the MB cipher (known), f. 471 another system, f. 410 is Lethington 1572 (Wright 1838).
 - [x] clear-pages: the contemporary clear copy f. 102r-v was read in two passes after the freeze and used to validate; SP 53/5 not seen.
-- [x] known-keys: Tomokiyo's Mary-Norfolk key compared by hand after the reading (agrees on the alphabet; not checked on his page); no Ross key found elsewhere (DECODE, leads.json).
-- [x] print: CSP Scotland III no. 521 (Boyd, 1903) read after the freeze of the reading; CSP III no. 520 and Wright not checked.
+- [x] known-keys: Tomokiyo's Norfolk Cipher key compared by hand after the reading: 21 of 21 letters agree; word signs 6 agree, 4 differ, 4 absent from his key (comparison above); no Ross key found elsewhere (DECODE, leads.json).
+- [x] print: Tomokiyo's page read afterwards; CSP Scotland III no. 521 (Boyd, 1903) read after the freeze of the reading; Froude vol. 10 pp. 120-121 cited by Tomokiyo, not seen; CSP III no. 520 and Wright not checked.
 - [x] key-rebuild: key rebuilt twice (v1 by the main agent, failed validation; v3 by Fable 5.2 through the API, validated once).
 - [x] retry: unresolved signs retried by the blind sign sheet; the rest needs the original.
 - Open after this: a person's check of the key and the reading; the date; a fresh sample for the nomenclator.
