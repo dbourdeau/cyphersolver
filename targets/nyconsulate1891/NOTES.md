@@ -65,7 +65,7 @@ python3 scripts/cmp_issue803.py issue803.txt table375_K2.json
 
 ## Status
 
-The result is "decoded, not read", with a partial key recovered from adjacent plaintext, as the
+The result is "not read", with a partial key recovered from adjacent plaintext, as the
 maintainer classed it in #803. 4945, the only letter without a clear, has 3 of 18 words sure with K2.
 Whether the paired letters also count as read from the texts of the time is for the maintainer to
 decide.
