@@ -135,5 +135,6 @@ Nine signs that the reading marks [?word] or [word] were checked by a person on 
 Gallica views 246-249 (rule hashed before any vignette; 3 of 3 hidden controls passed). Five labels of `codes.txt` are
 wrong and the key then gives the word (Iulio, (disco)rendo, Masimiliano, credo, risposto); three labels are confirmed.
 The change is proposed as `dudout/codes-planche-2511.patch` and is not applied; `codes.txt`, the reading and the
-`fraction_read` are unchanged. Recount in `dudout/READING-2511.md`: five words probable -> sure, the read share stays at
-0.93 (read in part). The reader is not independent of the project.
+`fraction_read` are unchanged. Recount in `dudout/READING-2511.md` (re-run on the reading as it stands after the 1 Dec
+brackets): five words probable -> sure, the read share stays at 0.93 (read in part; sure words only 0.896 -> 0.907, 95 %
+needs 429 of 451 words). The reader is not independent of the project.

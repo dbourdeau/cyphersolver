@@ -42,17 +42,22 @@ reading leaves unbracketed but the October audit lists with sifione and mali ere
 
 | | words | sure | {probable} | [restored] | ‹unresolved› | read by sense | sure only |
 |---|---|---|---|---|---|---|---|
-| before the plate | 450 | 411 | 7 | 2 | 30 | 420 = **0.933** | 0.913 |
-| after the plate | 450 | 416 | 1 | 2 | 31 | 419 = **0.931** | 0.924 |
+| before the plate | 451 | 404 | 7 | 9 | 31 | 420 = **0.931** | 0.896 |
+| after the plate | 451 | 409 | 1 | 9 | 32 | 419 = **0.929** | 0.907 |
 
-`profile.json` gives read_share 0.93 (v2_score, explicit holes, 24 Oct). Under the word rule the letter stays at 0.93:
+Counted by the maintainer review (4 Dec 2026) on the reading as it stands on main: the brackets added on 1 Dec 2026 inside
+words (di[ss]e, [f]are, duc[a], coss[i], u[n]a, qu[a], q[u]atro, and [e] ne altro) put seven words into [restored] that
+the first count (411 / 416 sure, 450 words, sure only 0.913 / 0.924) still had as sure. `recount_2511.py` is adjusted to
+run on the present text. The plate's effect is the same: five words probable -> sure, no read word added.
+
+`profile.json` gives read_share 0.93 (v2_score, explicit holes, 24 Oct). Under the word rule the letter stays at 0.93 (sure and probable and restored; sure only 0.907):
 the plate turns five probable words into sure ones but adds no read word, and A5 moves one word from probable to
-unresolved. **The letter stays "read in part"; 95 % would need 428 of 450 words, 9 more.** `profile.json` is not touched.
+unresolved. **The letter stays "read in part"; 95 % would need 429 of 451 words, 10 more (sure words only: 429 against 409).** `profile.json` is not touched.
 
 ## 4. For you to decide (not applied)
 - A5, 247_02 r10: the sign is ꝗ (e), so the word is "regione", not "ragione". The rule says a third-shape answer leaves
   the word not read, and it is counted so. But the writer spells ragionamento "regonamento" (246_17 `Jq2on3eqngo`), so
-  "regione" may be his spelling of ragione ("che di ragione li vene"). If you accept it, 420/450 = 0.933.
+  "regione" may be his spelling of ragione ("che di ragione li vene"). If you accept it, 420/451 = 0.931.
 - "avarne" (247_06, `353Jnq`, ʒ confirmed) could be the same kind of spelling (a for e) for averne.
 - The remaining holes that a shape could settle are listed in our notes as a possible second plate (about six words:
   contentrare, ea, luo, mali ere, fte, t farbar). Even with all of them, 95 % needs words from the doubtful stretches.
