@@ -72,11 +72,20 @@ The widow of the Winter King, Elizabeth Stuart, has written to the King of Denma
 
 These events have not been checked against the literature beyond what is said above.
 
+## Remaining gaps
+
+- f. 83v, 22 words at the line ends, restored from context, lost or cut in the gutter - blocker: needs-physical-access; a flat view of the inner margin has been requested from the BayHStA
+- number 22 without a value, group "14" on f. 83r (perhaps "ad") and group "167" on f. 83v unresolved - blocker: too-short; each occurs once or twice, too little to fix a value
+
 ## Escalation
 
-1. The gutter of f. 83v (22 restored words): a flat view of the inner margin has been requested from the BayHStA.
-2. Validation on a new sample: another letter in this cipher, or Richel's résumé (Geheimer Rat 195; Kschw 5988/3 fol. 15) as a content check, with a new pre-registration.
-3. The value of 22, the group "14" and the identification of Menzel and of "Ambstreitter".
+- [x] siblings: geleen1633 (same correspondent, "Menselius") opened; it uses a different cipher. The enclosure ff. 85-86 is in clear.
+- [x] clear-pages: ff. 85-86 (peace points) are clear text, not a decipherment; no clear copy of the letter found.
+- [x] known-keys: no key of this series known; the geleen1633 key does not apply.
+- [x] print: Bierther N.F. II/8 p. 405 (extracts only, "Aufloesung fehlt"); Richel's resume not seen (Geheimer Rat 195; Kschw 5988/3 fol. 15), recorded as the natural check.
+- [x] key-rebuild: key built by annealing on ff. 83r-83v and corrected from the clear context; the remaining unknowns are 22 and two groups.
+- [x] retry: unresolved groups and probables retried with the final key; the 22 gutter words need the image.
+- Open after this: the key is not validated (the pre-registered measure failed); a new sample, another letter in this cipher or Richel's resume as a content check, needs a new pre-registration. Also, the identification of Menzel and of "Ambstreitter".
 
 ## Files
 
