@@ -1146,6 +1146,15 @@
    ],
    "what": "Batch O re-decoded with key_v3.1 (no rule fires) and read on the first-pass word breaks: 800 of 832 cipher words = 96.15% (need ceil(790.4) = 791); 7 of 10 pages pass (175b, 176, 177 do not). Without the 17 words resting on the o-with-hook = k call: 783/832 = 94.11%. English with 32 holes marked. Second pass, not the figure of record; no person has checked it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review of PRs #1224 and #1226, round 6 (Claude (AI agent) for Daniel Bourdeau, maintainer review): counts re-measured from the reading files (L 919/955 = 96.23%, strict 912/955 = 95.50%; O 800/832 = 96.15%), every plain word found in order in the committed decodes, the ten-page draw re-run (same pages) and the test table re-added (56 fixed, 3 broken). Not blind: the image checks had the labels and the target word, and the slip checks were run after the first count; key_v3.1 itself was not run on fresh pages (R2 dropped after the test, R5 untested). Both batches stay decoded, not read; figures of record unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1231,6 +1240,22 @@
     "role": "transcription",
     "note": "pp.188-207 (cipher pages after p.180, not covered before): blind transcription in three batches, one decode with key_v2, pre-registered held-out test on pp.202-207 (FAIL, S = 0.755 < 0.85), readings of pp.194 and 204 (filed decoded, not read until checked against the images), with Claude Opus 5.5; blind sign plate gerlach-p188-0312 answered by him; PR #1165; dudout/p188-207/README.md",
     "date": "2026-12-02"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1224",
+    "note": "second pass (4 Dec 2026), with Claude: key_v3.1 reading rules tested on ten fresh pages (R1, R3, R4 pass, R2 dropped, R5 untested); batch L (pp.110-119) checked on the full-size images and read, 919/955 words (95.50% strict); PR #1224, integrated with PR #1226",
+    "date": "2026-12-04",
+    "published": false
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1226",
+    "note": "second pass of batch O (pp.171-178), with Claude: doubt-marked signs and judged slips checked on the images, 800/832 words = 96.15%; PR #1226",
+    "date": "2026-12-04",
+    "published": false
    }
   ],
   "gaps": [
