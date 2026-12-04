@@ -4,7 +4,7 @@ Haché (SHA-256) AVANT toute transcription aveugle, tout comptage de fréquences
 
 ## Pièce
 - Stadtarchiv Darmstadt, Bestand 45/57 (Landsberg, Erika), Nr. 23 ; catalogue cyphersolver n° 611 (ar-296), verdict « open ».
-- 2 photos de W. Neidhardt (HfV), reçues le 30/11/2026 : `20261130_093945_recto-1865.jpg` (p. droite : « 1865 », monogramme MB, titre souligné, §1–§5) et `20261130_094027_verso-ou-suite.jpg` (p. gauche : suite de §5, §6, puis 8 lignes finales en retrait). Images privées.
+- 2 photos d'un bénévole, reçues le 30/11/2026 : `20261130_093945_recto-1865.jpg` (p. droite : « 1865 », monogramme MB, titre souligné, §1–§5) et `20261130_094027_verso-ou-suite.jpg` (p. gauche : suite de §5, §6, puis 8 lignes finales en retrait). Images privées.
 - Lignes numérotées R01–R20 (recto ; R01 = titre) et V01–V18 (verso), découpées par `work/scripts_copy/lines2.py` / `lines.py` (SPOF_2).
 
 ## Ce qui a déjà été vu (honnêteté)

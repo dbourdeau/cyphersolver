@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Planche darmstadt-0112 : relecture aveugle de trois signes t/T (StadtA Darmstadt 45/57 Nr. 23, statuts 1865).
-Règle : ../REGLE-SELECTION.md + ../spec.json (hachés avant, REGLE-SELECTION.sha256). Images privées (photos W. Neidhardt, Stadtarchiv Darmstadt) :
+Règle : ../REGLE-SELECTION.md + ../spec.json (hachés avant, REGLE-SELECTION.sha256). Images privées (photos d'un bénévole, Stadtarchiv Darmstadt) :
 sorties sur SPOF_2 + _planches-serve (réseau local) seulement."""
 import os, sys, json, shutil, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE); sys.path.insert(0, HERE)
@@ -23,7 +23,7 @@ for q in SPEC['questions']:
     else: d['reference'] = q['lecture_actuelle']
     Q.append(d)
 assert len(Q) == 6
-pc.FOOTER = 'Stadtarchiv Darmstadt 45/57 Nr. 23 (photos W. Neidhardt) — images privées, usage d’étude local, ne pas diffuser. Planche darmstadt-0112.'
+pc.FOOTER = 'Stadtarchiv Darmstadt 45/57 Nr. 23 (photos d'un bénévole) — images privées, usage d’étude local, ne pas diffuser. Planche darmstadt-0112.'
 n = pc.build(BUILD, IMG, Q, 'darmstadt-0112', 'Planche darmstadt-0112 — trois signes douteux d’un chiffre à symboles (1865)',
              SPEC['seeds']['questions'], SPEC['seeds']['options'], CLAMP, 'StadtA Darmstadt 45/57 Nr. 23, recto')
 key = json.load(open(os.path.join(BUILD, 'cle-PRIVEE.json')))
