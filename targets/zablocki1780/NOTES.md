@@ -20,6 +20,9 @@ clear copy, and the first readings of them. The readings are being finished: the
   pass, figure of record: 64.3% to 86.1% of cipher groups decode to the clear copy's text; nine of eleven meet the line of
   65% set before the first of them, two (Nos 176 and 205, key v6.1) do not. Every real key ranks 1 of 5,001 against shuffled
   keys and shuffled ciphertext at two seeds. All eleven are below, with the blind reruns beside them.
+- **Pre-registered tests of keys v7 and v8** (4 Dec 2026, `tools/holdout` format, manifests posted on #1023 before
+  scoring). Key v7 on H1: six of six pass (R 68.2% to 89.8%). Key v8, the last version allowed, on H2: all six meet
+  the R rule (78.9% to 91.5%); five are VALIDATED and No 243 is SPLIT (measure.py 0.4403, below 0.50).
 - **The 37 despatches of 1792** (No 248, Nos 258-300 with gaps) are transcribed and decrypted. Their working readings
   give 1 - 3,111 / 17,516 = **0.822** of cipher words read (holes counted by words, only sure words counted). None reaches
   95%. All 37 (and the two attached pieces) are filed as `decoded, not read`, each with its working reading and English
@@ -183,7 +186,127 @@ the blind copies in `transcription/blind_T1T2/` and `transcription/blind_H1/`; t
 - Results stamp SHA-256 ce33f4f4... (RFC 3161 2026-12-04T00:08:56Z). Full figures and miss table:
   `verification/H1_RESULTS_v1.0_4Dec2026.md`. Frozen files keep the working machine's paths, because changing them would
   break the manifest hashes the held-out check verifies.
-- **Next:** key v8 from tranches T3 and T4 (and No 255), then H2 once, as pre-registered.
+- **Next (as of H1):** key v8 from tranches T3 and T4 (and No 255), then H2 once, as pre-registered. Done: see the next
+  section. No 255 was not added (found after the pool and the draw were frozen; `TRANCHES.tsv`).
+
+## Key v8 (built and frozen 4 Dec 2026; held-out test H2: five VALIDATED, No 243 SPLIT)
+
+Made by AI agents; no person has checked it. Key, build, scripts and gate are in `key/v8/`; the blind copies in
+`transcription/blind_T3T4/` and `transcription/blind_H2/` (copies, briefs, pack notes and scan hashes; no scans); the H2
+test in `verification/v8_H2/`; stamps in `timestamps/v8_H2/`. Key v8 is the last key version the pre-registration allows
+(cap: v7 and v8). No key v9 is built or proposed.
+
+- **Gate.** The pre-registration allows key v8 only if the H1 miss table shows a fixable cause.
+  `key/v8/gate/V8_GATE_v1.0_4Dec2026.md` was written and stamped (RFC 3161 00:55:24Z) before any v8 alignment or build.
+  Decision: YES. H1 misses 4,154 scored - 3,506 hits = 648. Fixable by more pairs: unseen bare 51 + unseen lettered 38 + 9
+  + T right 72 + T wrong 63 + wrong P 126 = 359. Not fixable that way: wrong S 203 + doubt 62 + mark 24 = 289.
+  359 + 289 = 648; 359/648 = 55.4%. With the 112 misses after a despatch's last hit taken out: 312/536 = 58.2%.
+- **New training pairs (tranches T3 and T4).** 22 despatches of 1790-1791 (Nos 67 72 82 84 85 86 88 97 106 115 117 130
+  149 150 152 153 155 157 210 217 220 234), cipher and clear each transcribed blind by a separate key-naive agent, frozen
+  and stamped (manifest SHA-256 38222b5c..., RFC 3161 00:52:30Z). Header checks
+  (`transcription/blind_T3T4/HEADER_CHECK_T34.tsv`): index Nos 84 and 155 are written "85" and "156" on both sides, with
+  matching dates; the index labels are kept. Two drawn despatches were left out: No 129 (no cipher pack: its first scan,
+  s126, is closed because its left page may hold the end of H2 No 125) and No 156 of 21 Dec 1790 (the clear copy's
+  heading reads 154, so the number check failed).
+- **Alignment.** Scorer A with key v7 as anchor, numbered despatch only (`cut_clear.py` v1.0). Evidence for the 22 in the
+  build report (`key/v8/build/build_stdout.txt`): 13,330 scored groups = 11,272 hits + 899 slots + 385 unsure + 235 N +
+  539 X (11,272 + 899 + 385 + 235 + 539 = 13,330); 888 stops and marks skipped. Hits per pair from 376/469 = 80.2%
+  (No 88) to 499/548 = 91.1% (No 220). These are training pairs, not a test.
+- **Build.** `build_v8.py` = `build_v7.py` with input changes only (G1-G4 in its head); rule unchanged. The H1 ledgers
+  were not entered (gate file, "Fixed choices"). Regression: with the 22 left out it reproduces key v7 (0 differing
+  rows). Command: `key/v8/BUILD_COMMAND.txt`.
+- **Key v8: 2,511 codes = S 407 + P 1,008 + T 818 + N 278** (407 + 1,008 + 818 + 278 = 2,511; v7: 2,205 = 405 + 823 +
+  775 + 202). S+P 1,415, up 1,415 - 1,228 = 187. Against v7: 306 new codes (P 10 + T 199 + N 97 = 306), none gone
+  (2,205 + 306 = 2,511); 199 status changes, 174 of them T to P; 8 S/P values changed (for example 2257 Brunswick/P to
+  Brunsvic/S, 2428 Comte/S to Cte/P; list in `key/v8/build/compare_v7_v8_stdout.txt`).
+- **Frozen** 2026-12-04T00:57:41Z: `key_v8.tsv` SHA-256 f90fb1b2..., `key_v8_SP.tsv` (1,415 S/P codes) SHA-256
+  610fa367...; folder stamp manifest SHA-256 da1f35c4..., RFC 3161 00:57:42Z. Hashes posted on #1023
+  (issuecomment-7397364970) at 00:59:26Z, 69 seconds before the first H2 fetch (01:00:35Z).
+
+### Held-out test H2 (key v8), 4 Dec 2026
+
+- The set was drawn and frozen with H1 under the v7 pre-registration (`prereg_v7/HELDOUT_H1_H2.md`): Nos 239 (31 Dec
+  1791), 243 (14 Jan 1792), 246 (25 Jan 1792), 113 (15 Jun 1790), 125 (3 Aug 1790), 196 (12 May 1791). Header checks
+  passed for all six; no replacement. The draw record had two dates wrong (239: "27?"; 196: "1?"); the headers give the
+  dates above.
+- Packs by a key-naive packer (stamp 5210ca2e..., 01:05:33Z). Cipher and clear copies by separate key-naive agents,
+  frozen and stamped (manifest faded242..., 01:15:19Z). Briefs, pack index, scan hashes and header check:
+  `transcription/blind_H2/`.
+- Inputs frozen by `tools/holdout/freeze.py` in `verification/v8_H2/MANIFEST_v8_H2.sha256` (SHA-256 275c7be2...,
+  66 files, 01:20:41Z; folder stamp 73b53c7b..., RFC 3161 01:20:44Z), posted on #1023 (issuecomment-7397749633) at
+  01:22:17Z; first measurement 01:25:29Z. Handling rules written before scoring (H2-1 to H2-6):
+  `verification/v8_H2/H2_INPUT_RULES_v1.0_4Dec2026.md`.
+- **Where the manifest sits.** The #1023 comment gives the path as `verification/MANIFEST_v8_H2.sha256`. It is filed one
+  level down, in `verification/v8_H2/`, because three frozen files of the H2 manifest (`RULES_WRITTEN.txt`,
+  `CONVERT_LOG.txt`, `src/CUT_LOG.tsv`) share their names with different H1 files in `verification/`. In one folder one
+  of the two manifests would fail. No file or hash changed: `sha256sum -c` passes for both manifests where they are filed.
+- One run per despatch. Binding rule: scorer A R (S+P strict hit rate) >= 65% and rank 1 of 5,001 in all four A14 runs.
+  Verdict (protocol section 5): VALIDATED = binding rule met and measure.py VALIDATED; SPLIT = the two disagree;
+  FAILED = both fail. Never pooled.
+
+| No | R = hits / scored | A14 ranks | measure.py char | bar = max(0.50, best control + 0.25) | measure.py | verdict |
+|---|---|---|---|---|---|---|
+| 239 | 176/195 = 90.3% | 1,1,1,1 | 0.7867 | 0.3433 + 0.25 = 0.5933 | VALIDATED | VALIDATED |
+| 243 | 393/451 = 87.1% | 1,1,1,1 | 0.4403 | 0.1845 + 0.25 = 0.4345, so 0.50 | NOT VALIDATED | **SPLIT** |
+| 246 | 1441/1574 = 91.5% | 1,1,1,1 | 0.8617 | 0.1941 + 0.25 = 0.4441, so 0.50 | VALIDATED | VALIDATED |
+| 113 | 139/176 = 79.0% | 1,1,1,1 | 0.5445 | 0.2903 + 0.25 = 0.5403 | VALIDATED | VALIDATED |
+| 125 | 385/488 = 78.9% | 1,1,1,1 | 0.8065 | 0.2403 + 0.25 = 0.4903, so 0.50 | VALIDATED | VALIDATED |
+| 196 | 381/441 = 86.4% | 1,1,1,1 | 0.8717 | 0.2657 + 0.25 = 0.5157 | VALIDATED | VALIDATED |
+
+- Scored groups = all groups - A8 marks: 239: 212 - 17 = 195; 243: 482 - 31 = 451; 246: 1706 - 132 = 1574; 113:
+  194 - 18 = 176; 125: 527 - 39 = 488; 196: 467 - 26 = 441.
+- In every measure.py run, 0 of 1,000 controls scored at or above the real key (p = 0.001).
+- Outcome: all six meet the binding rule; five are VALIDATED; No 243 is SPLIT; none FAILED.
+- **No 243, why it is split.** Part-way down the left page of scan s305 (after line 12) the cipher copy stops using
+  cipher and goes on in plain French for the rest of s305 (left and right pages). The cipher transcriber summarised that French in note
+  lines. The measure.py reference is the whole clear copy of the despatch, French part included. measure.py compares
+  decoded letters with reference letters, so the reference letters of the French part, which have no cipher against
+  them, pull the char score down (0.4403 against a bar of 0.50). Scorer A counts cipher groups and is not affected:
+  R 87.1%, S+P precision 393/413 = 95.2%. Its clear-coverage figure for No 243 is 42.3%, against 74% to 84% for Nos 239,
+  246, 125 and 196. Rule H2-2 fixed this treatment before any score and named No 243 (with No 113) as the despatch most
+  affected. By the protocol it stays SPLIT. No recount without the French part was made.
+- **No 113, thin margin.** char 0.5445 against a bar of 0.5403: margin 0.5445 - 0.5403 = 0.0042. Its cipher copy opens
+  with six lines of plain French (s107R); that text stays in the reference with nothing decoded against it (H2-2),
+  which lowers the char score (clear coverage 52.5%). Nos 113 and 125 have the lowest R in H2 (79.0%, 78.9%). No 113 has
+  the highest doubt share (11 of 176 groups). It has no A12 spec (s620 blank), so its A12 line equals R.
+- Other flags fixed before scoring (H2-1 to H2-6): the second, unnumbered letter of 14 Jan 1792 on z373 s534 was cut from
+  No 243's clear copy; the clear passages in braces in Nos 239 and 246 stay in the reference (char only); in No 246,
+  `to_holdout.py` cut clear line s544R09 at the scribe's currency sign, losing four words (can only lower No 246); No 125
+  keeps a doubtful interlinear group as placed; on the double-page scans s532, s542, s543 and s544 A12 removes only the
+  left page's first two lines.
+- **Exposure** (`transcription/blind_H2/H2_PACK_NOTES.md`, packer's log; nothing seen was written down): (1) the first
+  header band on ZbPop 14 showed only book edges, so a second band was used; (2) the s124L strip showed the top cipher
+  line of No 123 (H1, spent), and s124L was cut from the pack; (3) the strips of s125R, s305L and s310L showed the top
+  cipher line of Nos 125, 243 and 246 at readable size (s311L and s312L in part); (4) the s305R and s234R strips showed
+  part of one clear line (s234R belongs to No 197, not H2); (5) the z373 s735 strip showed the first line of No 125's
+  clear copy (about eight French words) at readable size, and the s303, s542-s544 and s545 strips fragments of one line;
+  (6) a layout image of the first pages of the six clear copies at 250 px wide has some legible words (a method error: H1
+  used 300 px for cipher volumes only); (7) cipher layout thumbnails at 300 px and the crop check at 150 px: groups not
+  legible; (8) neighbouring scans fetched but not viewed beyond strips and layout. A12 as written does not cover items 3,
+  5 and 6.
+- **Order of events** (UTC, 4 Dec 2026; RFC 3161 times from the stamps; #1023 posting times as recorded by the
+  coordinator, not opened by the filing agent because GitHub API access was not enabled in its session):
+
+| time | event |
+|---|---|
+| 00:52:30 | T3+T4 blind copies stamped (38222b5c...) |
+| 00:55:24 | V8 gate stamped (a0689582...); alignment starts 00:55:44 |
+| 00:57:41 to 00:57:42 | key v8 frozen and stamped (da1f35c4...) |
+| 00:59:26 | key v8 hashes posted on #1023 |
+| 01:00:35 to 01:02:23 | H2 scans fetched |
+| 01:05:33 | H2 packs stamped (5210ca2e...) |
+| 01:15:19 | H2 blind copies stamped (faded242...) |
+| 01:20:41 to 01:20:44 | MANIFEST_v8_H2 frozen (275c7be2...); measure folder stamped (73b53c7b...) |
+| 01:22:17 | manifest hash posted on #1023 |
+| 01:25:29 to 01:48:19 | measure.py runs, once each |
+| 01:35:42 to 02:00:27 | scorer A runs, once each |
+| 02:01:02 | results committed in a local scratch repo; `check.py zablocki1780` result: valid (offline and --online; local git order only) |
+| 02:02:09 | results folder stamped (1126cdc0...) |
+
+- The packer's note "ORDER NOT CONFIRMED" was written when the key v8 posting time was given as "about 01:05Z". The
+  recorded time, 00:59:26Z, is before the first fetch, so no deviation is recorded.
+- Full figures, all other lines and the miss table: `verification/v8_H2/H2_RESULTS_v1.0_4Dec2026.md`. Results stamp
+  SHA-256 1126cdc0... (RFC 3161 02:02:09Z). Frozen files keep the working machine's paths, as in H1.
 
 ## The 37 despatches of 1792
 
@@ -281,6 +404,14 @@ Every gap below is open; most have no outside blocker yet, which is why the targ
 - 390 doubtful digits in the 1792 transcriptions, and 90 blind-reading differences - blocker: not-attempted; not yet checked on the image. The scans of the training pairs were deleted after their freezes (hashes and URLs in `IMAGES.md`), so they must be fetched again for any check.
 - Second transcriptions for 34 of the 37 despatches - blocker: not-attempted; not made.
 - The 140 guess-based values in key v6.4 - blocker: open-codes; untested outside six groups of No 301 (all six hit).
+- Keys v7 and v8 not yet applied to the 37 despatches of 1792 - blocker: not-attempted; the decryptions and readings
+  rest on v6.3 and v6.4. Key v8 is the last version the pre-registration allows, so any later key change has no
+  held-out test of its own.
+- H2: No 243 is SPLIT (measure.py char 0.4403 < 0.50) and No 113 passes measure.py by 0.0042 - blocker: not-attempted;
+  by the protocol the verdicts stand as measured. A recount of No 243 without its French part would be descriptive
+  only and has not been made.
+- H2 exposure: items 3, 5 and 6 of the packer's log (top cipher lines and clear-copy words seen at strip or layout
+  size) are not covered by A12 as written - blocker: not-attempted; logged and disclosed, no figure adjusted.
 - English translations - blocker: not-attempted; they mark guesses and unvalued groups but not T-valued words; the French file is the one measured.
 - Clear copies of 1790 to April 1792 not transcribed (79 unused despatch rows; 38 rows in the barred ranges, kept for a ciphertext-only test) - blocker: not-attempted.
 - Text in this code outside the 37 - blocker: not-attempted; ZbPop 13 s379-428 (Oct to Dec 1789, no clear copy known); ZbPop 21 for 1793-94 (no despatch inventory); missing numbers 276-278, 281, 283, 287, 295, 299 not located.
@@ -293,12 +424,12 @@ Every gap below is open; most have no outside blocker yet, which is why the targ
 
 Steps of the writeup skill, section 0a. `[x]` done, `[ ]` open.
 
-- [ ] siblings: Warsaw clear copies of 1790 to April 1792 used for 18 training and 7 held-out despatches; about 79 more unused. Next: tranches of 1791-92 pairs nearest the 1792 vocabulary (Nos 237-257 first), aligned values only (key v7).
+- [ ] siblings: Warsaw clear copies of 1790 to April 1792 used for 18 training and 7 held-out despatches up to key v6.4, then 24 (T1+T2, key v7) and 22 (T3+T4, key v8) training pairs and 5 (H1) and 6 (H2) held-out despatches: 18 + 24 + 22 = 64 training, 7 + 5 + 6 = 18 held-out (H1 No 312 is of 1793 and has no Warsaw copy). The "about 79 more unused" count predates T1 to T4 and has not been recounted. The v7/v8 protocol allows no further key version.
 - [ ] clear-pages: the clear passages of ZbPop 14 were checked at thumbnail size and are Zabłocki's own prose, not decipherments (RUN_LOG 06:55Z). Still to use: the King's and the cabinet's replies (ZbPop 373 s1-138; ZbPop 21 s253-297 for 1793), which restate what a despatch said and are cribs for names and rare codes.
 - [ ] known-keys: cabinet volumes ZbPop 445-454 sampled, 0 of 13 testable entries agree. Szachno's keys asked for, not yet seen.
 - [x] print: no edition of the Berlin despatches found (`PRIOR_ART.md`); DECODE, Tomokiyo and Lasry searched.
-- [ ] key-rebuild: alphabetical window per gap (the words that fit between neighbouring S values), as grade I proposals; key v7 from aligned evidence only.
-- [ ] retry: image check of the 390 doubts; blind second transcription of the other 34; one new held-out test of key v7 in the `tools/holdout` format, manifest on #1023 before the run.
+- [ ] key-rebuild: alphabetical window per gap (the words that fit between neighbouring S values), as grade I proposals. Done: key v7 and key v8 from aligned evidence only (no reader guesses), each frozen and tested once; still open: the alphabetical window, and decrypting the 37 with v8.
+- [ ] retry: image check of the 390 doubts; blind second transcription of the other 34. Done: held-out tests of key v7 (H1, six of six pass) and key v8 (H2, five VALIDATED, No 243 SPLIT) in the `tools/holdout` format, manifests on #1023 before the runs.
 
 ## Credits
 
@@ -325,7 +456,11 @@ matched to its time-stamp manifest. Nothing else in a frozen file was edited.
 
 ## Folder map
 
-- `key/`: KEY.tsv, frozen keys v6.2, v6.3, v6.4 with evidence, earlier keys.
+- `key/`: KEY.tsv, frozen keys v6.2, v6.3, v6.4 with evidence, earlier keys; `key/v7/` and `key/v8/` (with the v8 gate).
+- `prereg_v7/`: the pre-registration of keys v7 and v8 and of the H1/H2 draw.
+- `transcription/`: blind copies for keys v7 and v8 (`blind_T1T2/`, `blind_T3T4/`) and for H1 and H2 (`blind_H1/`,
+  `blind_H2/` with briefs and pack notes).
+- `verification/`: the H1 test (`tools/holdout` format, manifest `MANIFEST_v7_H1.sha256`); `verification/v8_H2/`: the H2 test.
 - `transcriptions/`: training (glossed pages, pairs), held-out (cipher, clear, blind, adjudication), 1792 targets
   (freezes, blind second), blind comparisons, `DOUBTS_1792.md`.
 - `tests/`: every held-out test (inputs, conversion, outputs with controls, manifests), draws, early tests, results table,
@@ -333,6 +468,6 @@ matched to its time-stamp manifest. Nothing else in a frozen file was edited.
 - `decryptions/`: unedited v6.3 and v6.4 decryptions with their frozen decoders.
 - `readings/`: readings and translations in the project convention, working readings as frozen, read shares.
 - `scripts/`: scorer, decoder, reading converter, key-flag and doubt-list scripts, frozen build and working scripts.
-- `timestamps/`: every RFC 3161 token and OpenTimestamps proof, `INDEX.tsv`.
+- `timestamps/`: every RFC 3161 token and OpenTimestamps proof, `INDEX.tsv`; `v7_H1/` and `v8_H2/` for the v7 and v8 work.
 - `record/`: run log, inventories, prior-art and clear-copy searches, scan lists.
 - `IMAGES.md`, `PRIOR_ART.md`, `CHANGES_FROM_FROZEN.tsv`.

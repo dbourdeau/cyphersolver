@@ -1,0 +1,26 @@
+stage 2 measure.py runs, repo /home/claude/zab_h2_repo HEAD 022a1d2b0438ffe85e0517fbf44d0a0e24d7ac7d, 2026-12-04T01:25:29Z
+== cmd: python3 -I -B tools/holdout/measure.py targets/zablocki1780/verification/PROTOCOL_v8_H2_No239.json --issue-comment=https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7397749633   start 2026-12-04T01:25:29Z
+zablocki1780 key v8, held-out set H2, despatch No 239 (27? Dec 1791): char score 0.7867; controls best 0.3433, mean 0.2007 (z = 12.78); 0/1000 controls at or above; bar 0.5933 -> VALIDATED
+Written RESULT_v8_H2_No239.json. Commit and push it now.
+exit 0
+== cmd: python3 -I -B tools/holdout/measure.py targets/zablocki1780/verification/PROTOCOL_v8_H2_No243.json --issue-comment=https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7397749633   start 2026-12-04T01:25:45Z
+zablocki1780 key v8, held-out set H2, despatch No 243 (14 Jan 1792): char score 0.4403; controls best 0.1845, mean 0.1122 (z = 14.3); 0/1000 controls at or above; bar 0.5 -> NOT VALIDATED
+Written RESULT_v8_H2_No243.json. Commit and push it now.
+exit 0
+== cmd: python3 -I -B tools/holdout/measure.py targets/zablocki1780/verification/PROTOCOL_v8_H2_No246.json --issue-comment=https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7397749633   start 2026-12-04T01:27:54Z
+zablocki1780 key v8, held-out set H2, despatch No 246 (25? Jan 1792): char score 0.8617; controls best 0.1941, mean 0.1041 (z = 29.38); 0/1000 controls at or above; bar 0.5 -> VALIDATED
+Written RESULT_v8_H2_No246.json. Commit and push it now.
+exit 0
+== cmd: python3 -I -B tools/holdout/measure.py targets/zablocki1780/verification/PROTOCOL_v8_H2_No113.json --issue-comment=https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7397749633   start 2026-12-04T01:45:40Z
+zablocki1780 key v8, held-out set H2, despatch No 113 (15 Jun 1790): char score 0.5445; controls best 0.2903, mean 0.1635 (z = 8.75); 0/1000 controls at or above; bar 0.5403 -> VALIDATED
+Written RESULT_v8_H2_No113.json. Commit and push it now.
+exit 0
+== cmd: python3 -I -B tools/holdout/measure.py targets/zablocki1780/verification/PROTOCOL_v8_H2_No125.json --issue-comment=https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7397749633   start 2026-12-04T01:45:50Z
+zablocki1780 key v8, held-out set H2, despatch No 125 (3 Aug 1790): char score 0.8065; controls best 0.2403, mean 0.1286 (z = 15.33); 0/1000 controls at or above; bar 0.5 -> VALIDATED
+Written RESULT_v8_H2_No125.json. Commit and push it now.
+exit 0
+== cmd: python3 -I -B tools/holdout/measure.py targets/zablocki1780/verification/PROTOCOL_v8_H2_No196.json --issue-comment=https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7397749633   start 2026-12-04T01:47:01Z
+zablocki1780 key v8, held-out set H2, despatch No 196 (1? May 1791): char score 0.8717; controls best 0.2657, mean 0.1722 (z = 19.89); 0/1000 controls at or above; bar 0.5157 -> VALIDATED
+Written RESULT_v8_H2_No196.json. Commit and push it now.
+exit 0
+end 2026-12-04T01:48:19Z

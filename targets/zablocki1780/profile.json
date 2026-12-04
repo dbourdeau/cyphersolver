@@ -1603,6 +1603,69 @@
    "kind": "verification",
    "result": "worked",
    "what": "Held-out test H1 of key v7 (Nos 240, 241, 312, 123, 178, 183), blind key-naive copies, inputs frozen in MANIFEST_v7_H1.sha256 (7c4fc672...) and posted on #1023 before any score; one run each. Scorer A R: 240 867/965 = 89.8%, 241 458/521 = 87.9%, 312 341/500 = 68.2%, 123 635/724 = 87.7%, 178 759/909 = 83.5%, 183 446/535 = 83.4%; rank 1 of 5,001 in all four A14 runs for each; measure.py char VALIDATED for all six. Six of six pass the pre-registered rule; not pooled. No 312 weakest (precision 75.1%, K not shown)."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Blind copies of 22 new training pairs (tranches T3 and T4: Nos 67 72 82 84 85 86 88 97 106 115 117 130 149 150 152 153 155 157 210 217 220 234), cipher and clear copy each transcribed by a separate key-naive agent, frozen (md5 FREEZE files) and stamped: manifest SHA-256 38222b5c46907b58f0aee87ea73af75c51fb28acc51fe65af34db8532d24589e, 88 files, RFC 3161 2026-12-04T00:52:30Z. Header checks (HEADER_CHECK_T34.tsv): index Nos 84 and 155 are written 85 and 156 on both sides, dates agree. Two drawn despatches left out: No 129 (cipher pack not made: scan s126 closed, its left page may hold the end of H2 No 125) and No 156 of 21 Dec 1790 (clear copy heading reads 154, number check failed). Copies in transcription/blind_T3T4/."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "statistics",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "V8 gate (PROTOCOL_v7_prereg.md: key v8 only if the v7 miss table shows a fixable cause), written and stamped before any v8 alignment or build (manifest SHA-256 a0689582ab7a8e7cee790ec33a04ec2ee1728d846c5407e2fc0188be1cfcf50a, RFC 3161 00:55:24Z): YES. H1 misses 4154 - 3506 = 648; fixable by more pairs 51 + 38 + 9 + 72 + 63 + 126 = 359; not fixable that way 203 + 62 + 24 = 289; 359/648 = 55.4%; outside the 112 misses after a last hit 312/536 = 58.2%. H1 ledgers not entered in v8 (four reasons in the gate file). key/v8/gate/V8_GATE_v1.0_4Dec2026.md."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "key from source",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The 22 T3+T4 pairs aligned by scorer A with key v7 as anchor (numbered despatch only, cut_clear.py v1.0) and key v8 built by build_v8.py (build_v7.py with input changes G1-G4 only; rule unchanged; --noread). Evidence for the 22 in the build report: 13,330 scored groups = 11,272 hits + 899 slots + 385 unsure + 235 N + 539 X; 888 stops and marks skipped; hits per pair 80.2% (No 88, 376/469) to 91.1% (No 220, 499/548). Regression: with the 22 left out the script reproduces key v7 (0 differing rows). Key v8: 2,511 codes = S 407 + P 1,008 + T 818 + N 278; S+P 1,415 (v7 1,228, +187). Against v7: 306 new codes (P 10, T 199, N 97), none gone, 199 status changes (T to P 174), 8 S/P value changes."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "worked",
+   "what": "Key v8 frozen before any H2 page was fetched: key_v8.tsv SHA-256 f90fb1b2c1577a71cc610aa2164e5175afbe45acda89417d21a38df68f57cf82, key_v8_SP.tsv (export_key.py v1.0, 1,415 S/P codes) SHA-256 610fa367c99219578ab4c3977501157c434e4d347ec1f9e22f15287d94c08fcb, FREEZE_KEY_v8.txt dated 2026-12-04T00:57:41Z; folder stamp manifest SHA-256 da1f35c4f172ff7d8e870f059218a0c336580bef88fb0e22c673df7e1683d53b, RFC 3161 Sectigo and FreeTSA 00:57:42Z, OpenTimestamps submitted. Hashes posted on #1023 (issuecomment-7397364970) at 00:59:26Z per the coordinator's record, before the first H2 fetch (01:00:35Z). Key v8 is the last key version the pre-registration allows."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "result": "worked",
+   "what": "H2 packs (Nos 239 243 246 113 125 196) made by a key-naive packer: 47 scans fetched 01:00:35Z to 01:02:23Z (plain GET, one at a time, none failed; hashes in SHA256_ALL_H2.tsv; scans deleted after packing), header checks passed for all six (dates of 239 and 196 corrected from the draw record), stamped 01:05:33Z (manifest 5210ca2e2cf82216eb7b811eb4a41fed0a0a17dfa0b15faa25dc86748c672314). Exposure beyond bare header strips logged in H2_PACK_NOTES.md (top cipher lines of Nos 125, 243, 246 and one clear line of No 125 at strip size; clear-copy first pages at 250 px); nothing seen was written down."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "H2 blind copies: cipher and clear copy of each of the six transcribed by separate key-naive agents, frozen and stamped (manifest SHA-256 faded2424a525af40d4e683c3ad1dc1babdd6ef15fa395fe5775ca1160d8ccf4, 24 files, RFC 3161 01:15:19Z). transcription/blind_H2/."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "worked",
+   "what": "H2 inputs converted (to_holdout.py, cut_clear.py), handling rules H2-1 to H2-6 written (H2_INPUT_RULES_v1.0_4Dec2026.md) and frozen by tools/holdout/freeze.py in MANIFEST_v8_H2.sha256 (66 files, 01:20:41Z; SHA-256 275c7be234cdfd41457c46d06305b47803512c8516931739d56c3ca80acc92f7; folder stamp 73b53c7bf7dbcc3ce547d73357ea918eda50e8c89a02d43de80c5b19ca2356e8, RFC 3161 01:20:44Z). Hash posted on #1023 (issuecomment-7397749633) at 01:22:17Z per the coordinator's record, before the first measurement (01:25:29Z). Filed in verification/v8_H2/ (not verification/ as the comment says) because three frozen file names clash with H1 files; hashes unchanged."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out test H2 of key v8, one run per despatch, never pooled. Scorer A R: 239 176/195 = 90.3%, 243 393/451 = 87.1%, 246 1441/1574 = 91.5%, 113 139/176 = 79.0%, 125 385/488 = 78.9%, 196 381/441 = 86.4%; rank 1 of 5,001 in all four A14 runs for each, so all six meet the binding rule. measure.py char (bar = max(0.50, best control + 0.25)): 239 0.7867 (bar 0.5933), 243 0.4403 (bar 0.50, NOT VALIDATED), 246 0.8617 (0.50), 113 0.5445 (0.5403, margin 0.0042), 125 0.8065 (0.50), 196 0.8717 (0.5157); 0 of 1,000 controls at or above the real score in each run. Verdicts: five VALIDATED, No 243 SPLIT (its clear French part stays in the reference under rule H2-2, fixed before scoring), none FAILED. check.py result: valid offline and --online in a local scratch repo (git order only; the issue comment was not checked by it). Results stamp 1126cdc080402c9ca5a1780c72f3a4116eeba937c630dc0f80bc224db2733e68 (RFC 3161 02:02:09Z). verification/v8_H2/H2_RESULTS_v1.0_4Dec2026.md."
   }
  ],
  "outcome": {
@@ -1614,7 +1677,7 @@
     "records": "ZbPop 423, 14, 372, 373, 21",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "Key v6.3 from 15,999 aligned tokens; key v6.4 adds 140 guess-based P values (flagged). Eleven held-out despatches: 64.3% to 86.1% of groups matched."
+    "basis": "Key v6.3 from 15,999 aligned tokens; key v6.4 adds 140 guess-based P values (flagged). Eleven held-out despatches: 64.3% to 86.1% of groups matched. Pre-registered tests in the tools/holdout format (4 Dec 2026): key v7 on H1, six of six pass (R 68.2% to 89.8%); key v8 (2,511 codes, S+P 1,415; the last version allowed) on H2, all six meet the R rule (78.9% to 91.5%), five VALIDATED, No 243 SPLIT (measure.py 0.4403 < 0.50)."
    },
    {
     "label": "37 despatches of 1792 with no clear copy (and two attached pieces)",
@@ -1628,7 +1691,7 @@
     "records": "ZbPop 14 with ZbPop 372/373",
     "method": "read from existing decipherment",
     "extent": "partial",
-    "basis": "Clear copies transcribed here only for the 25 despatches used in training or testing (18 training, 7 held-out); by READING_TARGETS.tsv 79 more despatch rows with a clear copy are unused and 38 lie in ranges barred for a later test."
+    "basis": "Clear copies transcribed here only for despatches used in training or testing: 18 training and 7 held-out up to key v6.4, then 24 (T1+T2) and 22 (T3+T4) training and 5 (H1) and 6 (H2) held-out: 18 + 24 + 22 = 64 training, 7 + 5 + 6 = 18 held-out. By READING_TARGETS.tsv 79 more despatch rows with a clear copy were unused before T1 to T4 (not recounted since) and 38 lie in ranges barred for a later test."
    }
   ],
   "contribution": [
@@ -2584,6 +2647,6 @@
    "key/KEY.tsv",
    "key/v6_3/key_v6_3.tsv"
   ],
-  "notes": "Status: in progress. codes_open: open = codes seen without an S or P value from aligned text (2,049 - 880 = 1,169: T 929, N 100, guess-based P 140); tokens_open = word groups of the 37 without an S/P value at v6.4 (21,446 - 19,559 = 1,887; the 140 guess values count as valued there). grades count codes, not readings: C = S/P from aligned text, M = T, I = guess-based P. Held-out tests ran on 3 Dec 2026 before any freeze registry entry (#1023): the order freeze-then-measure rests on RFC 3161 and OpenTimestamps stamps (timestamps/INDEX.tsv), not on GitHub."
+  "notes": "Status: in progress. codes_open: open = codes seen without an S or P value from aligned text (2,049 - 880 = 1,169: T 929, N 100, guess-based P 140); tokens_open = word groups of the 37 without an S/P value at v6.4 (21,446 - 19,559 = 1,887; the 140 guess values count as valued there). grades count codes, not readings: C = S/P from aligned text, M = T, I = guess-based P. Held-out tests ran on 3 Dec 2026 before any freeze registry entry (#1023): the order freeze-then-measure rests on RFC 3161 and OpenTimestamps stamps (timestamps/INDEX.tsv), not on GitHub. Keys v7 and v8 were tested in the tools/holdout format with manifests posted on #1023 before scoring (H1 and H2); the posting times were recorded by the coordinator. codes_open and grades still describe key v6.4, the key the 1792 decryptions use."
  }
 }
