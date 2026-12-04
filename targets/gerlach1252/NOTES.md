@@ -328,3 +328,26 @@ Malcolm McBratney (Brisbane), working with Claude (Anthropic); every step by AI 
 - **Count, by cipher words** (first-pass word breaks; `L/reading_L_pass2.md`): 919 of 955 = 96.23% (need ceil(907.25) = 908), against 887 of 955 = 92.88% on the first-pass reading's own marks. Per page: p.110 94/96, p.111 107/110, p.112 106/107, p.113 100/104, p.114 87/91, p.115 39/41, p.116 92/96, p.117 94/99 (need 95), p.118 99/106 (need 101), p.119 101/105; eight of ten pages at or over 95%. A letter the hand left out costs nothing, as in the first pass; counting the 7 such words (and 'beginmet') as holes gives 912/955 = 95.50%, with pp.115 and 116 then under 95%. English with the 36 holes marked: `L/translation_L_pass2.md` (the first pass's modern glosses taken out).
 - **Stamps**: `stamps/key_v3/` (manifest sha256 0712daf3...09fc, RFC 3161 Sectigo and FreeTSA 2026-12-03 14:29:44 UTC), `stamps/key_v3_1/` (14:31:40), `stamps/work/` (test result, 14:31:31; this run overwrote the first stamp of the test draw at 14:24:04, whose list is also covered by the key_v3 freeze), `stamps/L2/` (batch L, 14:44:51). OpenTimestamps pending or failed as each STAMP_LOG says.
 - **Not done**: no fresh blind judge of the test pages or of batch L (the comparison uses the first-pass judges); batches other than L not re-decoded or checked; no person has checked any of it; the class of batch L stays "decoded, not read" until a reviewer records a reading_review.
+
+## Second pass, batch O (pp.171-178; 4 Dec 2026): judged slips checked on the images, 800 of 832 words = 96.15% (second pass)
+
+Malcolm McBratney (Brisbane), working with Claude (Anthropic). AI sessions only; no person has checked it. Second pass, same method as batch L. The figures of record are unchanged. **The labels were known to the image reader in both checks, so neither check is blind.** Files are in `second_pass_2026-12-04/O/`.
+
+- **Doubt check (v1.0)**: all 47 doubt-marked signs of the frozen `blind/p20-178/O/BLIND.tsv` on the full-size Wellcome images (scans 0174-0183, plain GET; 3386 px is the IIIF ceiling). Result: 33 confirmed, 7 changed, 7 undecided; 1 slip sign changed (`O/IMAGE_CHECK_O.tsv`). Count 750/832 = 90.14%.
+- **Slip check (v1.1)**: every sign inside a judged slip still open after v1.0, viewed at native resolution (`O/SLIPCHECK_O.tsv`: 82 rows, each with its crop in `O/zoom/`). Result: 52 changed, 3 changed with a moderate call, 14 confirmed as written, 13 undecided; 55 tokens edited. The second-pass transcription is `O/BLIND_O_pass3.tsv`. key_v3.1 is unchanged and no rule fires on O.
+- **Three shape calls**, each seen in the same words:
+  - closed printed 4 = u, open 4 = l ('furlage' 171 L15; 'alles' against 'zusamen' 171 L17);
+  - o with a rising pointed hook = k (Kohn's OAR), against the o joined to a flat 7 = g ('wegck' 171 L02 and 173 L02, 'schlagck' 175 L05);
+  - a circle with a free dot or dash = DOT (i), against a bar touching both sides = THE (b).
+  Most slips were blind-reader naming of these signs.
+- **Count** (first-pass word breaks; `O/reading_O_pass3.md`, with the per-page table): 832 - 32 = 800 of 832 = 96.15%; need ceil(790.4) = 791. 7 of 10 pages pass; p.175b (82/87), p.176 (90/97) and p.177 (64/68) do not. First pass on its own marks: 742/832 = 89.18%.
+- **Sensitivity**:
+  - without the 2 moderate k calls: 798/832 = 95.91%, still passes;
+  - without all 17 words that rest on the o-with-hook = k call: 783/832 = 94.11%, does not pass;
+  - without the 6 DOT calls as well: 777/832.
+- **English** with the 32 holes marked: `O/translation_O_pass3.md` (the first pass's modern glosses taken out).
+- **Open**:
+  - 16 words where the hand writes another form: 'carellen' 4 times, 'sparitum', 'filtrarten', 'filtraret', 'hor', 'furr', 'komptt', 'enttzwea', 'uire', 'uitral', 'dbe', 'schoeren', 'klebn';
+  - 16 words on signs still undecided or not seen in a crop.
+  No reading_review: the class stays "decoded, not read" until the maintainers decide.
+- **Stamp**: `stamps/O2/` (manifest sha256 b5f358f732a9d174fc4637bff1f681c6c4375792ffdf31792161fec4c3fddbc0, RFC 3161 Sectigo and FreeTSA 2026-12-03 15:14:05 UTC). The v1.0 stamp (37b6c5af...6380, 15:04:39 UTC) was superseded in that folder; its manifest hash stays in this note.
