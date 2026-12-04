@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "zbpop317-s165R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, scan 165 right (top sheet \"3\", filed with No 17)",
    "date": "9 Sep 1772 (No 17; received 18 Sep)",
    "year": 1772,
@@ -40,7 +40,7 @@
   },
   {
    "id": "zbpop317-s167R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD ZbPop 317, scan 167 right (slip No 6)",
    "date": "10 Jun 1772 (received 20 Jun)",
    "year": 1772,
@@ -110,7 +110,7 @@
   },
   {
    "id": "zbpop317-s221R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD ZbPop 317, scan 221 right (No 4ta)",
    "date": "28 Apr 1772",
    "year": 1772,
@@ -145,7 +145,7 @@
   },
   {
    "id": "zbpop317-s160R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD ZbPop 317, scan 160 right (No 3tio)",
    "date": "25 Apr 1772 (received 5 May)",
    "year": 1772,
@@ -180,7 +180,7 @@
   },
   {
    "id": "zbpop317-s163R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD ZbPop 317, scan 163 right (No 4)",
    "date": "12 May 1772 (received 23 May)",
    "year": 1772,
@@ -215,7 +215,7 @@
   },
   {
    "id": "zbpop317-s164R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD ZbPop 317, scan 164 right (slip No 5to)",
    "date": "23 May 1772 (received 26 Jun)",
    "year": 1772,
@@ -250,7 +250,7 @@
   },
   {
    "id": "zbpop317-s208R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD ZbPop 317, scan 208 right (No 8)",
    "date": "25 May 1774 (received 1 Jun)",
    "year": 1774,
@@ -441,13 +441,19 @@
    "kind": "key from source",
    "what": "Second copy of card N. 54 (ZbPop 454 folios 31-35, pointed out by Brice Dudout) read at full size: key_v4 (71 changes: 38 values, 33 status), settling the torn fold of copy 1 (1676-1794½) and single-copy values in 1133-1350 (e.g. 1161 \"ego\" not \"eh\"). TEST3 on key_v3 stays the figure of record; secondary re-decode only.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Independent audit of PR #1228 (a separate Claude Opus 5.5 session for Malcolm McBratney, read-only, 4 Dec 2026): the TEST3 decodes, the first-pass ledgers and all eight judge counts reproduce; control J not rerun (external corpus). Finding: fraction_read 0.729 was letter T3-1's judge share on 107 groups (78/107), not a read share of the target; 1 of 8 held-out letters passes. Applied: fraction_read set to 'unknown' with a note, class and documents 'read in part' -> 'not read', method_basis gives 1 of 8 and the 58 key_v3 changes (11 from spent letters).",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The cabinet key card ZbPop 454 (1772) was matched to the Polish series of ZbPop 317 and transcribed; a few card values corrected or confirmed from use (key_v2, key_v3). Held-out success on one letter only (T3-1, 72.9% strict by a blind judge, controls rank 1); five other held-out letters fell under the 65% line or failed a control.",
+  "method_basis": "The cabinet key card ZbPop 454 (1772) was matched to the Polish series of ZbPop 317 and transcribed. 1 of 8 held-out letters passes (T3-1, 78/107 = 72.9% strict by a blind judge, controls rank 1); the other seven fail (five under the 65% line, T3-2 on a control, T3-3 a French-series letter). key_v3, the key of the passing test, made 58 changes, 11 of them promotions from use in letters already spent, including the TEST2 letters. The text does not read yet: no letter has a reading that builds sentences at the bar and no read share is measured.",
   "parts": [
    {
     "label": "Polish p.l.m. series 1772",
@@ -476,10 +482,9 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read_method": "measured",
-  "fraction_read_source": "judge/round3/out/JUDGE_READING.md: letter F (T3-1), 78 S of 107 non-null groups",
-  "fraction_read_unit": "tokens",
-  "fraction_read": 0.729,
+  "fraction_read_source": "none: no read share has been measured. The value filed until 4 Dec 2026, 0.729, was the blind judge's strict share on the first 107 non-null groups of one letter (letter F = T3-1, 78 S of 107; judge/round3/out/JUDGE_READING.md), not a read share of the target: the book has 323 scans and seven of the eight tested letters fail. The one reading file, reading/READING_T3-1.md, covers the first 120 groups of T3-1 with guesses and holes and has not been counted by words. The judge figure stays in validation and in the solution steps.",
+  "fraction_read_unit": "words",
+  "fraction_read": "unknown",
   "verification": [
    "statistical test",
    "independent verification"
@@ -515,6 +520,7 @@
    "verdict": "weak",
    "file": "results/test3/CONTROLS_J.txt",
    "notes": "Contributor's pre-registered held-out tests (not docs/_validate.py). Word-level control J (Staszic 1790 lexicon; words built across code values), 5,000 key and 5,000 ciphertext shuffles at seeds 20261112 and 7. TEST3: T3-1 real J 0.3110, rank 1 in all four runs (best shuffle 0.2953) and blind-judge strict 78/107 = 72.9%: pass. T3-2 ciphertext-shuffle rank 6: fail. T3-3 (French series) rank 5001: fail. TEST1 and TEST2 (five letters) failed the 65% line on the judge figure. Weak overall: one passing letter of eight tested."
-  }
+  },
+  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1228 found that the class rested on fraction_read 0.729, one letter's judge share on 107 groups; fraction_read is now 'unknown'. Held-out result: 1 of 8 letters passes (T3-1 78/107 = 72.9%); s221R 60/110 = 54.5%, s160R 72/112 = 64.3%, s163R 59/109 = 54.1%, s164R 44/107 = 41.1%, s208R 42/109 = 38.5% fail the 65% line; T3-2 78/108 = 72.2% fails its ciphertext-shuffle control (rank 6); T3-3 0/28 (French series). Forking paths disclosed in NOTES.md."
  }
 }

@@ -4,12 +4,12 @@ Status: no write-up (contributed folder; the maintainers write the page and thei
 
 AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, "Zbiór samych cyffer iuż decyfrowanych listów do korrespondencyi z JW. Ogińskim Posłem Polskim w Wiedniu należących", 1772-1774. A bound folio book of 323 scans: the cipher texts of the Polish envoy's despatches from Vienna in the First Partition years, with pasted slips lying over one another.
 
-Outcome method: read after matching with key from external sources (the cabinet's own key card, ZbPop 454). Extent: partial. One held-out letter of eight tested meets the pre-registered bar.
+**Held-out result: 1 of 8 letters passes (T3-1, 78/107 = 72.9%). Seven fail.** Outcome method: read after matching with key from external sources (the cabinet's own key card, ZbPop 454; the method of the key). Extent: the text does not read yet (class "not read" since 4 Dec 2026, was "read in part"): no letter has a reading that builds sentences at the bar, and no read share has been measured (fraction_read "unknown"; the 0.729 filed before was T3-1's judge share on 107 groups).
 
 ## Bottom line
 - Key: ZbPop 454 scan 13, "Cyfra z Dworem, z JmPanem Ogińskim w Wiedniu y z JmPanem Burzyńskim w Angliy y Hollandyi", with its tables on scans 14-21 (a partial second copy on scans 19-21). A one-part Polish code of 1,652 entries in key/KEY.tsv (key_v3), each with its evidence.
 - It fits the Polish series of the book ("Prześwietne Ministerium", p.l.m.), 1772 and 1774. It does not fit the French "p.l.r." series (letters to the King); that key was not found in ZbPop 445-454.
-- Held-out result of record (blind AI judge, strict): TEST3 letter T3-1 (scan 165R) 78/107 = 72.9%, controls rank 1 in all four runs: passes. Every other held-out letter failed (table below).
+- Held-out result of record (blind AI judge, strict): **1 of 8 held-out letters passes**: TEST3 letter T3-1 (scan 165R) 78/107 = 72.9%, controls rank 1 in all four runs. The other seven fail: five under the 65% line, T3-2 on its ciphertext-shuffle control, T3-3 a French-series letter (table below).
 - No person has checked the transcription, the key or the reading (HUMAN_CHECK.md). Brice Dudout has independently checked part of the key card (below).
 - The envoy: Michał Kazimierz Ogiński (the hetman) is ruled out (a Bar confederate émigré in 1771-76). The envoy was most probably Andrzej Ignacy Ogiński (1740-1787). Not confirmed from a source.
 
@@ -51,7 +51,30 @@ Pooled figures are shown only for disclosure, not as a result: TEST2 judge 145/3
 - KEY.tsv stays key_v3, the key of the TEST3 figure of record; key_v4 is the current best key. Secondary re-decode only: results/secondary_v4/SECONDARY_v4.md (6 groups in T3-1 and T3-2 change value; no new judge).
 - Still open: copy 2 entries 995-1132 (folios 31-32) not yet compared entry by entry; folio 34 not seen; the 5327 end rule versus copy 1's persons list to 5400.
 
+## Independent audit of PR #1228 (4 Dec 2026): read share and class
+
+A separate, read-only audit session (Claude Opus 5.5, for Malcolm McBratney; AI work, not checked by a person) reran the
+TEST3 decodes (3 of 3 identical), the first-pass ledger counts and all eight judge counts from the branch at 9f7d3aa1, all
+as filed; control J was not rerun (it needs the Wolne Lektury corpus, not in the repository). Its blocking finding, accepted:
+
+- `fraction_read` 0.729 was the blind judge's strict share on the first 107 non-null groups of one letter (T3-1:
+  78/107 = 0.7290). It is not a read share of the target: the book has 323 scans, the README read bar counts words read
+  as sense in a reading file, and `reading/READING_T3-1.md` covers only the first 120 groups of T3-1, with guesses and
+  holes. So `fraction_read` is now "unknown" (no read share measured), `fraction_read_unit` "words", and the class and
+  the documents go from "read in part" to "not read" (key: partial; method unchanged). The 72.9% stays in `validation`
+  and in the solution steps.
+- One pass in eight: 1 of 8 held-out letters passes. Per letter (strict S / (S+P+N), first 120 groups):
+  s221R 60/110 = 54.5%, s160R 72/112 = 64.3%, s163R 59/109 = 54.1%, s164R 44/107 = 41.1%, s208R 42/109 = 38.5%
+  (all under 65%); T3-1 78/107 = 72.9% (pass); T3-2 78/108 = 72.2% (fails the control: ciphertext-shuffle rank 6);
+  T3-3 0/28 = 0% (French series). Pass count: 1; fail count: 5 + 1 + 1 = 7; 1 + 7 = 8.
+- key_v3, the key of TEST3, made 58 changes, 11 of them promotions from use in letters already spent (TEST2 included):
+  now stated in `method_basis`.
+- Not yet answered from the same audit (left open here): no `## Transcription doubts` section; machine paths outside
+  `code/`; the control corpus outside the repository; the held-out tests not in the `tools/holdout` format of 27 Nov 2026;
+  "independent verification" for a check of 21 codes; the envoy's identity not sourced.
+
 ## Remaining gaps
+- No reading that builds sentences, so no read share (fraction_read "unknown"); 7 of 8 held-out letters fail. Blocker: none (blind second transcription of T3-1 and T3-2, key_v4 on fresh held-out letters, then a reading counted by words).
 - The French p.l.r. series (scans ~4-158, 285-294) has no key. The French tables in ZbPop 453/454 were checked at full size on seven scans and as thumbnails on the rest. Blocker: key not found.
 - Key: key_v4 has 296 P and 31 N entries. The second copy (folios 31-35) now covers the torn fold and 1133-1350; 995-1132 and places 4125-4255 are not yet compared against it.
 - The contemporary clear copies implied by the unit title are not located. Blocker: archive search outside the scans (AKP, Czartoryski Library).
