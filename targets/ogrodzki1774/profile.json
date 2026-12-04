@@ -563,6 +563,12 @@
    "kind": "verification",
    "what": "Follow-up to #1239: rebased on upstream main. The round-6 ruling (partial, two of four pre-registered pages miss) keeps class and documents at 'read in part'; the audit's change to 'not read' made on the PR branch after the snapshot is withdrawn here and put to the maintainers as a proposal. fraction_read stays 'unknown' (the 1.0 was key coverage).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 7), PR #1244, by Claude (AI agent) for Daniel Bourdeau: checked that the follow-up leaves the round-6 ruling in place (class and documents 'read in part'), that fraction_read is 'unknown' and not key coverage, and that the per-page judge shares add up (367/495, 90/141, 240/349, 218/352, 389/605, 195/289; R4 pool 1042/1595). The audit's proposal of 'not read' is not applied here; it stays with the maintainers. No reading builds sentences, so no document can pass the read bar; the 'read in part' label rests on the round-6 ruling.",
+   "result": "partial"
   }
  ],
  "outcome": {
