@@ -44,6 +44,25 @@ Not on DECODE, not in the repo, nothing found in print or on the web (catalogue 
 again 26 Oct 2026: Biermann + 1675 + cipher/chiffre, Danish diplomatic ciphers, Rigsarkivet "Chiffer").
 No decipherment in the volume itself.
 
+**Prior art found 3 Dec 2026 (contributor's report, issue #1232; not opened here): Knud Fabricius, "Griffenfeld og
+Fuenmayor", *Historisk Tidsskrift*, 8. række, bd. II (1909-10), part 1 p. 37 and note 2** (tidsskrift.dk article views
+54929 and 54962, not opened here). As Brice Dudout reports it, Fabricius found the **original** orders sent to Henning
+Meyercrone in the Rigsarkiv (Fridericia, 1894, had suggested deciphering "Biermans Ordrer til Mejerkrone"), and the
+first were already deciphered; he found "selve Nøglen til Chifferskriften" and read the rest with it; a few ciphers sent
+to Meyercrone on 3 April 1675 resisted him; for the other dispatches in Biermann's copybook (e.g. to Klingenberg) he
+found no key and none had been deciphered. He narrates Feb-Aug 1675 from "Bierman til Mejerkrone" (pp. 38-59) with
+passages in Danish translation. What this changes here, all from the contributor's report and not checked here:
+
+- The K55 letters to Meyercrone were **not first read** by this project or by Dudout. Our reading of them, and
+  Dudout's independent one, are re-readings from the copybook copies; the first decipherment of their content, from
+  the originals, is Fabricius 1909-10. Whether his key is the image-55 sheet is not known here.
+- The letters to Høeg do not appear in his text as far as the contributor could see (the OCR is imperfect, so not
+  certain). They may still be a first reading; not checked here.
+- Fabricius had no key for Klingenberg, so the reading in `targets/klingenberg1675/` is unaffected.
+- One discrepancy is open against our reading: we read 300,000 écus a year for three years (1 June letter), where
+  Fabricius has 300,000 rdl a year for the duration of the war (p. 54; p. 52 has Terlon's 300,000 daler a year for two
+  years). Not compared here with the page.
+
 ## Key: TKUA "Chiffer" 1670-1709, image 55
 
 The catalogue's key lead is right. The Tyske Kancelli "Chiffer" volume 1670-1709 (Daisy heid 2132747;
