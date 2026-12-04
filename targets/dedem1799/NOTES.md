@@ -1,7 +1,7 @@
 # Van Dedem (Constantinople) to the Burger Agent van der Goes, No. XVIII, 26 Aug 1799 — DECODE R1895
 
-Status: in progress — the system was identified from the images; the code groups have not been transcribed, and no
-key is known.
+Status: in progress — the system was identified from the images; the code groups were transcribed on 1 Dec 2026 (Dudout,
+`dudout/`) and partial tables exist (about 27 % of the groups with a sure or probable value), but R1895 is not read.
 
 Split on 14 Oct 2026 from `../dedem1788/` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue entry 225
 grouped this letter with Van Dedem's 1788–93 despatches to Van de Spiegel (R2120, R2122, R2131), which are in a
@@ -23,15 +23,15 @@ Images: `.worktrees/dedem1788/dedem1788/img/IMG_R1895_I9368_P1.png` … `I9371_P
 (git-ignored; also under `targets/vanreede1787/decode/`). Site figure `docs/dedem1799_p2.jpg` (P2, turned upright).
 
 ## Remaining gaps
-- the code groups of P2 and P4 - blocker: no-key-material; a marked code with no key on DECODE or in the notes; not yet transcribed
+- the code groups of P2 and P4 (385 transcribed; about 27 % have a sure or probable value, about 18 % of the characters, mostly short function syllables) - blocker: no-key-material; the code has about 4-5,000 groups and the Dutch table rests on one plain text (letter of 3 Dec 1798, inv. 346); a second Dutch plain text (Van Dedem's drafts, NA 1.02.20, or a deciphered Dutch copy) is needed
 
 ## Escalation
 - [x] siblings: the Dedem records R2120-R2131 and R1947, R2053 checked: a different code
 - [x] clear-pages: P3 is clear text of the letter, not a decipherment; P1 is an unrelated page
-- [ ] known-keys: not done — the Croiset-style keys of the Batavian period (R1024, R1038 families) not tried
+- [x] known-keys: a period decipherment worksheet (NA 2.01.08 inv. 204A, scan 0240) found for the French part of the same code and used (Dudout, 1 Dec 2026); the Croiset-style keys of the Batavian period (R1024, R1038 families) not tried
 - [ ] print: not done
-- [ ] key-rebuild: not done — not transcribed
-- [ ] retry: not done
+- [x] key-rebuild: partial French (353 entries) and Dutch tables rebuilt from two cipher/clear pairs in inv. 346 (Dudout); the Dutch table is too thin to read R1895
+- [x] retry: R1895 re-applied with the Dutch table v2 (one pre-registered pass each, Dudout, 1 Dec 2026): isolated syllables and one phrase; a second Dutch plain text is the next step
 
 ## Transcription and code tables (Brice Dudout, 1 Dec 2026, `dudout/`)
 
