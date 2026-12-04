@@ -30,3 +30,11 @@ Allowed in the `cyphersolver` environment after the first pass: gallica.bnf.fr, 
 archive.org advancedsearch, title and description queries for cipher/cryptogram/secret writing with Arabic, Ottoman, Persian, Moorish, Mahdist, Sudan and Egypt terms: 2 hits, both textbooks. Arabic-term title queries (`المعمى`, `مفتاح رموز`, `حل الرموز`, `كشف المعمى`) match Quran-recitation audio on *miftah*; useless without a phrase search. No Chrome session was available, so the Chrome-only list in COVERAGE is unchanged.
 
 **Next session, in Chrome:** Digital Bodleian and DigiVatLib searches (ta'miya, mu'amma, rumuz, cipher), Vat. ar. 34 f. 288v, Berlin Ms. or. oct. 3629 f. 1a and f. 72b, Gallica BnF Arabe copies of the *Subh* and *Tathqif*, QDL, HathiTrust, and the Ktiv Turnstile page (the user clears it).
+
+## Addendum 2: PARES by curl (4 Dec 2026)
+`pares.cultura.gob.es/ParesBusquedas20/catalogo/find?nm=&texto=<terms>` answered 200 by curl from the cloud container (earlier sweeps recorded 429/reset). Multi-word queries behave as AND over title and scope text.
+
+Run (11 terms, 4 s apart): "cifra morisca" 0, "carta en arabe cifra" 1, "cifra Marruecos" 0, "cifra Argel" 0, "cifra Berberia" 0, "cifra turca" 1, "cifra sultan" 1, "arabigo cifra" 0, "aljamia cifra" 0, "cifra Fez" 0, "cifra Tunez" 0.
+The three hits are not Arabic cipher: AGI Filipinas 18B R.9 N.132 (letter of the king of Borneo to Tello, written in Arabic, plain); AGI Diversos 50 N.73 (Azanza, Russia, 1784); AGI Filipinas 454 N.29 (letters for the kings of Jolo, 1748). Also seen: AGI MP-ESCRITURA_CIFRA (a series of cipher drawings, 1598-1863; not Arabic).
+
+**Not run:** a second batch ("escrita en arabe", "caracteres arabes", "letra arabe", "cifrada arabe", "cifrado Marruecos", "cifrado Argel", "zifra", "cifra emperador Marruecos"). The first attempt was interrupted by the user and the retry was denied by the session's permission classifier; not retried. Leave for a session where it is allowed, or for Chrome.
