@@ -94,3 +94,10 @@ statement, an archive visit is not expected to yield anything for these superscr
 * vita1721.txt, life1724.txt — archive.org OCR of the two editions.
 * leaf385-490.jpg, c386_all.jpg, c387_all.jpg, c4xx_*.jpg — page scans / crops (key plate, superscription pages).
 * getleaf.py, crop.py, fetch.py, findleaf.py, peek.py — download / crop helpers.
+
+## 4 Dec 2026 — Add MS 4166 f.92-93, Hyde to "Mr Milles", 1 Nov 1659 (catalogue no. 352): attempted, NOT solved
+
+* Fetched the six R4886 images from DECODE (de-crypt.org/decrypt-custom/filesrv, works with the injected login; P4 = f.93r) and transcribed f.93 (f93_transcription.txt).
+* Structure: 5 lines of code groups with clear connecting words ("I pray direct …", "am", "you may use … or the … that … as 670"), then 41 entries "number groups + cover name in clear". Reading: the numbers are a nomenclator spelling of real names/addresses; the cover names are the plaintext Hyde tells the recipient to use. Recurring groups: 670 (before 5 names, also ends L5, probably "Mr"/"Sir"-type), 101, 772.25 (Craft, Holt, L5), 101.953 (L2, Frith 2), 920/925 (L1, Holt).
+* Keys tested: the Hyde–Barwick key (numbers 1–692 only) cannot cover groups up to 966; R4902 (THE=711, to 919: 794=you, 848=L. Sydney, 890=Vogelsang) gives nonsense for the same groups. The other keys in R4887–R4913 are Protectorate keys (Charles Stuart entries) and none reaches 966 with the Royalist name section this letter needs (Kingston 1660, THE=363, names to 925, is the nearest family but its table is not in print). Not tried: R4888–R4913 one by one at full resolution; the Kingston 1660 table from Jermyn's circle.
+* Result: no key, 133 groups unread; with 40 short name entries and no plaintext beyond the cover names this is not a ciphertext-only candidate. Blocker: Hyde's 1659 name-cipher table is not in the volume or in print.
