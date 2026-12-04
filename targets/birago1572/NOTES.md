@@ -79,23 +79,25 @@ Signs the key gives two values (d|s, p|e, g|t, f|s, e|n) appear in the decryptio
 
 Sign forms: a full inventory of the forms used in the nine letters (100 forms, each with 2-3 located examples on the Gallica views) was made on 1 Dec 2026, after the blind plate showed that some forms had no matching option. It is kept with the contributor's working files (images not included). What it changed is listed here.
 
-- ◬ dotted delta (no. 86 f. 174v V16, before "nome"): read [?questo]; checked: image, decode, blind plate 161 (Brice Dudout, q10: dotted delta). Probable by the plate's rule.
-- Dotted delta (no. 90 B5, "che ‹Δ̇› del tutto"): read [?questo]; checked: image, decode, blind plate 161 (q08). Probable.
-- Delta before "particolar" (no. 85 f. 168r l2): read questo; checked: image (inventory: dotted), decode.
-- Barred b, flat-headed (nos. 71 l2, l3 ×2; 77 l3; 86 V3, V11, V14; 90 V2, B3, B6, s3:L1; f. 166 ×2): read e/et; checked: image (inventory), decode. Before: coded P (p|e).
-- "qual" of no. 71 ll. 3-4: the cross-and-bar sign di; checked: image (inventory), decode ("anima e corpo di 47").
-- Cross with four dots (no. 71 l2 sign 14): outside the key; left as a hole.
-- z3 at no. 90 s2:L2: the hooked h (G); read "Cenchio" (Cengio); checked: image (inventory), decode.
-- Fork ψ (no. 90 B1b; no. 86 V21): read [?sì] / si; checked: image (inventory, two cases), decode. On plate 161 (q03) Brice Dudout answered "none of these forms: it is a fork"; the value comes from context.
-- `y` open sign (no. 90 A11, "di lui ‹y› non anche buono"): read [...]; checked: image, plate 161 (q01: "none of these forms", remark "a y"), inventory: one case, outside the key.
-- Rubbed sign (no. 86 V11 end, "po?uti"): the loop with a slanted stroke (`ik`, i, as in V22 "il"); "poiuti" gives no word; plate 161 (q09): none of the offered forms. Left as a hole.
-- Cross of the name "m?nin" (no. 86 V12): plate 161 (q04): looped cross = a ("manin"); no place identified, left as a hole.
-- First sign of `Pk il N8 n9 A` (no. 90 B7): plate 161 (q05): ƚ = l ("li [Re] na"): no word; left unread.
-- Double cross, thin or thick (all letters except no. 87): read by sense as e|n; checked: image (no. 87 at 1:1), decode. Not separated in these transcriptions (196 cases): the next check.
-- `z3` (no. 90 A11 [?soggetto]): read as letters; conflict with the key open.
-- 4 (no. 90 A11 "so4etto", B4 "servitio"): g or t; open.
-- `t pi M~ L H` (no. 87 f. 178v l5): read "mollie" (*la moglie*); checked: image, decode, the slip of the time ("lamossi").
-- Line ends of nos. 71 and 85: in the gutter; left as holes.
+- ◬ dotted delta (no. 86 f. 174v V16, before "nome") - read: [?questo]; checked: image, decode, blind plate 161 (Brice Dudout, q10: dotted delta). Probable by the plate's rule.
+- Dotted delta (no. 90 B5, "che ‹Δ̇› del tutto") - read: [?questo]; checked: image, decode, blind plate 161 (q08). Probable.
+- Delta before "particolar" (no. 85 f. 168r l2) - read: questo; checked: image (inventory: dotted), decode.
+- Barred b, flat-headed (nos. 71 l2, l3 ×2; 77 l3; 86 V3, V11, V14; 90 V2, B3, B6, s3:L1; f. 166 ×2) - read: e/et; checked: image (inventory), decode. Before: coded P (p|e).
+- "qual" of no. 71 ll. 3-4 - read: the cross-and-bar sign is di; checked: image (inventory), decode ("anima e corpo di 47").
+- Cross with four dots (no. 71 l2 sign 14) - read: left as a hole, outside the key; checked: image, decode; no value in Tomokiyo's table or on the slip.
+- z3 at no. 90 s2:L2 (the hooked h, G) - read: "Cenchio" (Cengio); checked: image (inventory), decode.
+- Fork ψ (no. 90 B1b; no. 86 V21) - read: [?sì] / si; checked: image (inventory, two cases), decode. On plate 161 (q03) Brice Dudout answered "none of these forms: it is a fork"; the value comes from context.
+- `y` open sign (no. 90 A11, "di lui ‹y› non anche buono") - read: [...]; checked: image, decode, plate 161 (q01: "none of these forms", remark "a y"), inventory: one case, outside the key.
+- Rubbed sign (no. 86 V11 end, "po?uti") - read: left as a hole (the loop with a slanted stroke `ik` would be i, as in V22 "il", but "poiuti" gives no word); checked: image, decode, plate 161 (q09: none of the offered forms).
+- Cross of the name "m?nin" (no. 86 V12) - read: a ("manin"), no place identified, left as a hole; checked: image, decode, blind plate 161 (q04: looped cross = a).
+- First sign of `Pk il N8 n9 A` (no. 90 B7) - read: l ("li [Re] na"), no word, left unread; checked: image, decode, blind plate 161 (q05: ƚ = l).
+- Double cross, thin or thick (all letters except no. 87, 196 cases) - read: e|n by sense; checked: image (no. 87 at 1:1, 8 of 8 on plate 162), decode; not separated in these transcriptions, the sort of the 196 on the images is the next check.
+- `z3` (no. 90 A11 [?soggetto]) - read: as letters, probable; checked: image, decode; conflict with the key open.
+- 4 (no. 90 A11 "so4etto", B4 "servitio") - read: g or t by sense; checked: image, decode; open.
+- `t pi M~ L H` (no. 87 f. 178v l5) - read: "mollie" (*la moglie*); checked: image, decode, the slip of the time ("lamossi").
+- Line ends of nos. 71 and 85 (in the gutter) - read: left as holes; checked: image, decode; hidden in the binding.
+
+## Blind plates
 
 **Blind plate 161** (Brice Dudout, answered 30 Nov 2026, 23:09 UTC). Seven doubtful signs of nos. 86 and 90 plus 3 hidden controls (π, ∞, θ); rule hashed before the thumbnails (sha256 `1f5fd409…afc31a`); options were forms of the same hand, nearby text blurred. Controls 3/3. Results: q08 and q10 dotted delta = questo (+2 probable words: the read share does not move, by the plate's own rule a single human call gives a probable word); q04 a, q05 l (no word); q01, q03, q09 "none of these forms" (remarks noted, nothing added). Fewer than 8 target signs: no `sign_check` record. Gallica images ("Source gallica.bnf.fr / BnF"); none included.
 

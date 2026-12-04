@@ -5958,6 +5958,22 @@
    "by": "Cleves-Jülich chancery",
    "year": null,
    "note": "Undated sheet in a bundle of keys of the 1530s-40s (the only explicit date in the bundle is 27 March 1537, on Bl. 2); no nomenclator. It covers 17 of the 19 sign types of the postscript Jülich-Berg II 4978, the other alphabets 9 or fewer. LAV NRW Abt. Rheinland, view AA_0031_01938_0014. targets/brandenburg1600/key.tsv."
+  },
+  {
+   "id": "k-boissiran1726-sheet",
+   "label": "Digit key of the Poussard letters to M. de Boissiran, 1725-1726: ten digits for 2-3 letters each, key sheet of AD17 4 J 1524",
+   "kind": "contemporary key",
+   "by": "",
+   "year": 1725,
+   "note": "Key sheet ('mode d'emploi') of the same bundle, photo 20261126_162030, table 3: 0 a/x, 1 d/p, 2 f/r, 3 b/h, 4 m/y, 5 e/l, 6 c/g/u, 7 i/n, 8 q/s, 9 o/t. Transcribed and frozen by SHA-256 on 26 Nov 2026 before any decoding (Brice Dudout); validated by a pre-registered measure on a held-out portion. The photographs are private and not distributed."
+  },
+  {
+   "id": "k-tomokiyo-nevers-birago1572",
+   "label": "Nevers-Birago cipher (1572), Tomokiyo's table rebuilt from the decipherment of no. 87",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1572,
+   "note": "Cryptiana nevers.htm, 'Nevers-Birago Cipher (1572)', reconstructed from the decipherment of the time attached to BnF fr. 3251 no. 87. Corrected and extended on the nine letters of targets/birago1572 (o-sign = o, thin and thick double cross, two barred b forms, new word signs; Brice Dudout, with Claude)."
   }
  ],
  "links": [
@@ -9716,6 +9732,18 @@
    "target": "brandenburg1600",
    "how": "read unchanged",
    "note": "values from the key sheet, except the h (the key's struck m, matched by shape) and one null; picked by a pre-registered sign-coverage rule and applied in one pass"
+  },
+  {
+   "key": "k-boissiran1726-sheet",
+   "target": "boissiran1726",
+   "how": "read unchanged",
+   "note": "the period key sheet of the bundle, applied unchanged to letters A and B; the letter in each digit's set is chosen by sense"
+  },
+  {
+   "key": "k-tomokiyo-nevers-birago1572",
+   "target": "birago1572",
+   "how": "adapted",
+   "note": "Tomokiyo's table applied to eight more letters of 1572 and corrected on them: o-sign = o not i, thin double cross e / thick n, round barred b = p / flat-headed = e or et, plus new word signs"
   }
  ],
  "sources": [
@@ -11364,6 +11392,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-amherst1759"
+  },
+  {
+   "source": "s-tomokiyo",
+   "key": "k-tomokiyo-nevers-birago1572"
   }
  ],
  "unlinked": {

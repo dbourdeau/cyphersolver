@@ -3341,6 +3341,11 @@ PAGES = [
          blurb='Birago reports delayed infantry pay and troop movements, private diplomatic conversations, dealings over Finale and Savona, religious arrests, and a legal dispute.',
          quote="…tempo che io ui dico questo il ? hauendomi riferto l'ho rimandato a Turino per uedere se",
          author='George Lasry'),
+    dict(slug='birago1572', footer_date='December 2026', label='Birago to the Duke of Nevers 1572', year='1572', y=1572.4, place='Saluzzo &rarr; Duke of Nevers', st='partial', stt='read in part',
+         title='Lodovico Birago to the Duke of Nevers, February&ndash;October 1572',
+         blurb='Nine cipher letters from the lieutenant-general at Saluzzo (BnF fr. 3251), read with S. Tomokiyo&rsquo;s published key as corrected here: 721 of 831 measured words read as sure in eight letters, one letter decoded but not read. No. 87 follows the St Bartholomew&rsquo;s Day massacre and checks the key against the decipherment of the time.',
+         quote="&ldquo;il baron des Adres, ancor che se renda ubbidientissimo et trovi bono tutto quello che io gli comando per il servitio dil Re&rdquo; &middot; no. 87, 8 September 1572",
+         rights='Manuscript rights: Biblioth&egrave;que nationale de France (crop via Gallica)'),
     dict(slug='blasco1597', label='Juan Blasco de Aragon to Not&hellip;', year='1597', y=1597.0, place='BnF Français 23054', st='partial', stt='read in part',
          title='Juan Blasco de Aragon to Not established, 2 May 1597',
          blurb='Juan Blasco reports court negotiations, the prospect of coming with the princess, and efforts to obtain royal favors. He discusses a gift for Don Cristóbal and the support of Don Juan, Chinchón and Miranda.',
@@ -3603,6 +3608,11 @@ PAGES = [
          blurb='The Czarina’s disputed will and succession; the Holstein wedding and confidential comments on the duke’s reputation and ability to produce heirs.',
          quote='Veue d’egayer ma lettre, mais parce que je sçais qu’il est important qu’un ministre sache',
          author='George Lasry'),
+    dict(slug='boissiran1726', footer_date='December 2026', label='Poussard to M. de Boissiran 1725', year='1725&ndash;26', y=1725.6, place='Bordeaux &rarr; Boissiran (Saintonge)', st='partial', stt='read in part',
+         title='Poussard letters to M. de Boissiran, 1725&ndash;1726',
+         blurb='Three cipher letters signed Poussard (AD Charente-Maritime 4 J 1524), deciphered with the digit key sheet found in the same bundle: two letters read in part, 0.873 of their words sure, and a third decoded but not yet read. The photographs are private, so the page shows no image.',
+         quote="&ldquo;Je ne t'ecris que ses peu de ligne, mon cher fils&rdquo; &middot; letter B, Bordeaux, 14 August 1725",
+         rights='Manuscript rights: Archives d&eacute;partementales de la Charente-Maritime; photographs not reproduced'),
     dict(slug='villeneuve1737', label='Louis-Sauveur, marquis de Villeneuve to&hellip;', year='1737', y=1737.0, place='BnF Français 22225', st='solved', stt='key from the ciphertext',
          title='Louis-Sauveur, marquis de Villeneuve to Jean Otter, 29 June and 19 August 1737',
          blurb='French commercial and diplomatic plans in Persia, including an approach to Chah Nadir and a consul at Ispahan; reports of Ottoman, Russian and Imperial military affairs. The June letter repeats the commercial instructions and discusses Otter’s journey, oriental languages and political work.',
@@ -4155,3 +4165,5 @@ IMAGES['medici1521'] = ('medici1521_lead.jpg', 'c. 742r, the salutation and the 
 IMAGES['amherst1759'] = None
 IMAGES['menzel1633'] = None
 IMAGES['becker1865'] = None
+IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the cipher of f. 178v (left) and the slip with the decipherment of the time pasted on f. 179r (right)', 'Biblioth&egrave;que nationale de France, fr. 3251 ff. 178v-179r (Gallica view 182), via Gallica')
+IMAGES['boissiran1726'] = None
