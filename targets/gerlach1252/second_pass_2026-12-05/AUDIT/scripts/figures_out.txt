@@ -1,0 +1,44 @@
+D: frozen read 971 / 993 = 97.78%; need 944; pass (+27); pages passing 9/10
+  not-a-word cases as holes: read 971 - 0 = 971 / 993 = 97.78%; need ceil(0.95 x 993) = ceil(943.35) = 944; pass (+27)
+  not-a-word + doubtful as holes: read 971 - 1 = 970 / 993 = 97.68%; need ceil(0.95 x 993) = ceil(943.35) = 944; pass (+26)
+    [not-a-word] pages passing: 9/10
+    [not-a-word + doubtful] p.22: 91 - 1 = 90 / 93; need ceil(0.95 x 93) = 89; frozen pass -> pass (+1)
+    [not-a-word + doubtful] pages passing: 9/10
+E: frozen read 724 / 747 = 96.92%; need 710; pass (+14); pages passing 7/9
+  not-a-word cases as holes: read 724 - 0 = 724 / 747 = 96.92%; need ceil(0.95 x 747) = ceil(709.65) = 710; pass (+14)
+  not-a-word + doubtful as holes: read 724 - 0 = 724 / 747 = 96.92%; need ceil(0.95 x 747) = ceil(709.65) = 710; pass (+14)
+    [not-a-word] pages passing: 7/9
+    [not-a-word + doubtful] pages passing: 7/9
+F: frozen read 796 / 830 = 95.90%; need 789; pass (+7); pages passing 7/10
+  not-a-word cases as holes: read 796 - 0 = 796 / 830 = 95.90%; need ceil(0.95 x 830) = ceil(788.5) = 789; pass (+7)
+  not-a-word + doubtful as holes: read 796 - 0 = 796 / 830 = 95.90%; need ceil(0.95 x 830) = ceil(788.5) = 789; pass (+7)
+    [not-a-word] pages passing: 7/10
+    [not-a-word + doubtful] pages passing: 7/10
+G: frozen read 813 / 857 = 94.87%; need 815; fail (-2); pages passing 5/10
+  not-a-word cases as holes: read 813 - 0 = 813 / 857 = 94.87%; need ceil(0.95 x 857) = ceil(814.15) = 815; fail (-2)
+  not-a-word + doubtful as holes: read 813 - 0 = 813 / 857 = 94.87%; need ceil(0.95 x 857) = ceil(814.15) = 815; fail (-2)
+    [not-a-word] pages passing: 5/10
+    [not-a-word + doubtful] pages passing: 5/10
+H: frozen read 898 / 928 = 96.77%; need 882; pass (+16); pages passing 8/10
+  not-a-word cases as holes: read 898 - 2 = 896 / 928 = 96.55%; need ceil(0.95 x 928) = ceil(881.6) = 882; pass (+14)
+  not-a-word + doubtful as holes: read 898 - 6 = 892 / 928 = 96.12%; need ceil(0.95 x 928) = ceil(881.6) = 882; pass (+10)
+    [not-a-word] p.76: 96 - 1 = 95 / 101; need ceil(0.95 x 101) = 96; frozen pass -> fail (-1)
+    [not-a-word] p.78: 124 - 1 = 123 / 129; need ceil(0.95 x 129) = 123; frozen pass -> pass (+0)
+    [not-a-word] pages passing: 7/10
+    [not-a-word + doubtful] p.73: 74 - 1 = 73 / 75; need ceil(0.95 x 75) = 72; frozen pass -> pass (+1)
+    [not-a-word + doubtful] p.76: 96 - 1 = 95 / 101; need ceil(0.95 x 101) = 96; frozen pass -> fail (-1)
+    [not-a-word + doubtful] p.78: 124 - 4 = 120 / 129; need ceil(0.95 x 129) = 123; frozen pass -> fail (-3)
+    [not-a-word + doubtful] pages passing: 6/10
+J: frozen read 1142 / 1206 = 94.69%; need 1146; fail (-4); pages passing 6/10
+  not-a-word cases as holes: read 1142 - 1 = 1141 / 1206 = 94.61%; need ceil(0.95 x 1206) = ceil(1145.7) = 1146; fail (-5)
+  not-a-word + doubtful as holes: read 1142 - 1 = 1141 / 1206 = 94.61%; need ceil(0.95 x 1206) = ceil(1145.7) = 1146; fail (-5)
+    [not-a-word] p.93: 84 - 1 = 83 / 88; need ceil(0.95 x 88) = 84; frozen pass -> fail (-1)
+    [not-a-word] pages passing: 5/10
+    [not-a-word + doubtful] p.93: 84 - 1 = 83 / 88; need ceil(0.95 x 88) = 84; frozen pass -> fail (-1)
+    [not-a-word + doubtful] pages passing: 5/10
+M: frozen read 403 / 416 = 96.88%; need 396; pass (+7); pages passing 4/4
+  not-a-word cases as holes: read 403 - 0 = 403 / 416 = 96.88%; need ceil(0.95 x 416) = ceil(395.2) = 396; pass (+7)
+  not-a-word + doubtful as holes: read 403 - 0 = 403 / 416 = 96.88%; need ceil(0.95 x 416) = ceil(395.2) = 396; pass (+7)
+    [not-a-word] pages passing: 4/4
+    [not-a-word + doubtful] pages passing: 4/4
+J alt (93.22 'ge' dropped as not a word): read 1142 - 1 = 1141 / 1206 - 1 = 1205 = 94.69%; need ceil(0.95 x 1205) = 1145; fail (-4); p.93: 83 / 87, need 83

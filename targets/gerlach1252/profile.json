@@ -666,7 +666,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-10",
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-05"
  },
  "solution": [
   {
@@ -1199,6 +1199,141 @@
    "date": "2026-12-04",
    "kind": "verification",
    "what": "Maintainer review (round 7), PR #1246, by Claude (AI agent) for Daniel Bourdeau: recomputed the k recheck from the committed answers (per-crop majority, 21/21 disputed judged k, 12/12 g controls, 30/30 easy controls; batch O 783 + 18 = 801/832 = 96.27%, bar 791) and the batch K second pass (843/911 = 92.54%, 23 short); no image crops committed, 58 removed from the tree, 97 more listed by hash only. Class and every document stay 'not read' (decoded, not read) and the target stays 'read in part' (pp.7-19): the recheck met the hold condition on the k call only; it did not cover the DOT/THE calls or the 16 words where the hand writes another form, the judges were AI sessions whose transcripts are not filed, and the reference sheet is built from batch L labels. The page docs/gerlach1252.html is owed a second-pass update.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch D (pp.20-29) second pass (second_pass_2026-12-05/D/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 971 of 993 cipher words = 97.78% (need ceil(943.35) = 944, 27 over); 9 of 10 pages at 95% (p.25 91/96). Under the strict rule applied 5 Dec 2026 (\"nich\", \"abgezogne\" made holes): 969/993 = 97.58%, still passes. Rests on the z call (stem with crossbar and left triangle; 38 words; without it 933/993 = 93.96%). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch E (pp.30-38) second pass (second_pass_2026-12-05/E/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 724 of 747 = 96.92% (need 710, 14 over); 7 of 9 cipher pages at 95% (pp.32, 37 not). Rests on the dagger = z call (36 words; without it 688/747 = 92.10%) and the y call (5). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch F (pp.40-49) second pass (second_pass_2026-12-05/F/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 796 of 830 = 95.90% (need 789, 7 over); 7 of 10 pages at 95% (pp.44, 48, 49 each 1 short). Each of the q (18 words), k (21) and x (10) calls alone, taken away, puts it under 95%; key_v3.1 R3 and R4 fire. Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch G (pp.50-57, 68-69) second pass (second_pass_2026-12-05/G/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 813 of 857 = 94.87% (need 815, 2 short): does not pass; 5 of 10 pages at 95%. 11 holes stand on signs undecided at the IIIF ceiling; any 2 read would pass (needs a new capture or the volume). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch H (pp.70-79) second pass (second_pass_2026-12-05/H/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 898 of 928 = 96.77% (need 882, 16 over; count v1.1, v1.0 899 corrected after its freeze for a word on a sign under a blot); 8 of 10 pages at 95%. Under the strict rule applied 5 Dec 2026 (7 words lacking a letter made holes): 891/928 = 96.01%, still passes, with pp.76 and 78 then under 95%. Rests on key_v3.1 R4 (38 words; without it 860/928 = 92.67%) and the q call (20; 878/928). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch I (pp.80-89) second pass (second_pass_2026-12-05/I/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 1073 of 1133 = 94.70% (need 1077, 4 short; corrected count, the first frozen count 1075 read two non-words): does not pass; 5 of 10 pages at 95%. Rests on SIG + 7 = de (77 words). 19 holes on signs undecided at the IIIF ceiling and 2 on frozen line-start calls a fresh blind look could settle. Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch J (pp.90-99) second pass (second_pass_2026-12-05/J/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 1142 of 1206 = 94.69% (need 1146, 4 short): does not pass; 6 of 10 pages at 95%. Rests on the k call (24 words). 27 holes on signs undecided at the IIIF ceiling; a capture above it or the volume could close the gap. Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch M (pp.120-123) second pass (second_pass_2026-12-05/M/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 403 of 416 = 96.88% (need 396, 7 over); 4 of 4 pages at 95%. Rests on the u call (32 words; 371/416 without it) and the p call (8; 395/416, 1 short, without it). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch N (pp.161-170) second pass (second_pass_2026-12-05/N/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 852 of 893 = 95.41% (need 849, 3 over); 4 of 9 pages at 95%. Filed as PROVISIONAL: key_v3.1 R5 carries 126 read words, was built on N and never tested (without it 726/893 = 81.30%); 30 read-as targets were chosen after the decode was seen (without them 822/893 = 92.05%). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch P1 (pp.124-133) second pass (second_pass_2026-12-05/P1/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 918 of 959 = 95.72% (need 912, 6 over; count v1.1, v1.0 921 corrected after its freeze for three words that do not fit the sense); 5 of 10 pages at 95%. First pass: blind/p124-137 (key v1 letters = key_v2). Rests on the u call (156 words; 762/959 without it); k, de and i calls each sink it. Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch P2 (pp.134-143) second pass (second_pass_2026-12-05/P2/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 963 of 992 = 97.08% (need 943, 20 over); 9 of 10 pages at 95% (p.138 not). First passes blind/p124-137, p138-150, p141-160/A. Rests on the u call (93 words; 870/992 without it). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch P3 (pp.144-153) second pass (second_pass_2026-12-05/P3/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 940 of 969 = 97.01% (need 921, 19 over); 9 of 10 pages at 95% (p.152 not). First passes blind/p141-160/A and B, p138-150 (p.150). Rests on the u call (20 words; 920/969, 1 short, without it). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch P4 (pp.154, 155, 157, 148a-154a) second pass (second_pass_2026-12-05/P4/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 864 of 890 = 97.08% (need 846, 18 over); 8 of 10 pages at 95% (pp.148a, 154a not). First passes blind/p141-160/B and C. Rests on the s call (S3 for MM; 20 words; 844/890, 2 short, without it). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch P5 (pp.155a-157a, 158-160) second pass (second_pass_2026-12-05/P5/): doubt-marked and slipped signs checked on the full-size Wellcome images by one AI reader (Claude), re-decoded with key_v3.1 and read: 504 of 523 = 96.37% (need 497, 7 over); 5 of 6 pages at 95% (p.160 not). First pass blind/p141-160/C. Rests on the s call (21 words; 483/523 without it). Labels known to the image reader (not blind); key_v3.1 frozen and unchanged; read on the first-pass word breaks under the strict rule (a word on an undecided sign, in the hand's other form, or lacking a letter is a hole); transcription and count frozen and stamped (RFC 3161) before the notes. Second pass, not the figure of record; no person has checked it; the entry stays decoded, not read. Blind recheck of the shape calls pending.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second passes of 4 Dec 2026 filed together (second_pass_2026-12-05/SECOND_PASS_SUMMARY.md), with a read-only cross-batch audit (AUDIT/: 2 words in H where the automatic rule took back a first-pass partial correction, already disclosed; no line-start call against the judge's line in 116 rows; no batch changes pass/fail) and the strict rule applied to D and H by Malcolm McBratney's decision of 5 Dec 2026 (a word with a letter the scribe left out is a hole in every batch; strict_DH/): D 969/993 = 97.58%, H 891/928 = 96.01%, neither changes result. Sum of the fourteen sections 11,861 of 12,336 words = 96.15% (11,852 = 96.08% strict); 11 pass, G, I and J fail, N provisional. All 32 stamp manifests checked against the committed files: every frozen file equal. Corrections after a freeze disclosed (H, I, P1). AI sessions only; class unchanged: every entry stays decoded, not read, and the target read in part.",
    "result": "partial"
   }
  ],
