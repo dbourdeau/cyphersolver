@@ -134,6 +134,12 @@
    "kind": "verification",
    "what": "Blind shape plate for Brice Dudout (10 targets + 3 hidden controls, rule hashed beforehand): controls 3/3; mediator 153 Brandenburg read (agrees with the print); 435 ohngefehr read; 776, 213, 289, 798 confirmed as written; keinerley/Parthey sign = barred ♀ = Y; 630/600 not decided.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 9): the profile carried the reader's 0.909; set to the independent reviewer's 0.847 (149 of 176 sure on image 259), with 0.909 kept beside it in fraction_read_source and the reading, as decided on 1 Dec 2026. No word recounted. Class unchanged: read in part.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -147,9 +153,9 @@
    "decipherment with ambiguous key",
    "sender or date identified"
   ],
-  "fraction_read": 0.909,
+  "fraction_read": 0.847,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Image 259 only (held out from key corrections but seen raw before the pre-registration, so not blind), 176 words, two counts. Reader: 160 sure = 0.909, by sense (sure + probable + restored) 175 = 0.994; this count includes 3 image re-readings of 259 made after the print was seen (L10 [?] as a struck-through group, L24 '9' = D, L28 '9' = U), not applied by decode.py; sensitivity with two contestable words downgraded 158/176 = 0.898. Independent reviewer (Claude agent that had not made the reading), from the raw decoding and excluding the key values decided with A2 context (357, 486, 487, 555): 149 sure = 0.847, by sense 174 = 0.989; applying that rule strictly to the 21 cipher signs as well: 109 sure = 0.619. 'Sure' includes key values of status probable (Kurrent). Images 254R-256 and 260 not counted (key partly fitted on them).",
+  "fraction_read_source": "The profile carries the independent reviewer's count, 149 sure of 176 = 0.847 (maintainer decision of 1 Dec 2026), with the reader's own 160/176 = 0.909 beside it. Image 259 only (held out from key corrections but seen raw before the pre-registration, so not blind), 176 words, two counts. Reader: 160 sure = 0.909, by sense (sure + probable + restored) 175 = 0.994; this count includes 3 image re-readings of 259 made after the print was seen (L10 [?] as a struck-through group, L24 '9' = D, L28 '9' = U), not applied by decode.py; sensitivity with two contestable words downgraded 158/176 = 0.898. Independent reviewer (Claude agent that had not made the reading), from the raw decoding and excluding the key values decided with A2 context (357, 486, 487, 555): 149 sure = 0.847, by sense 174 = 0.989; applying that rule strictly to the 21 cipher signs as well: 109 sure = 0.619. 'Sure' includes key values of status probable (Kurrent). Images 254R-256 and 260 not counted (key partly fitted on them).",
   "codes_open": {
    "open": 4,
    "total": 989
@@ -232,9 +238,9 @@
     "language": "de",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.909,
+    "read_share": 0.847,
     "summary": "Alliance treaty: Peter I and Augustus II confirm the alliance of Nov 1699, will carry on the war against Sweden without separate peace; the Tsar sends 15-20,000 infantry with artillery to join the King near Dünaburg, pays for magazines, advances 100,000 lb of powder to Vitebsk and 200,000 Reichsthaler (100,000 roubles) at Smolensk; Livonia and Estonia left to the King and the Republic; council of war before the Tsar leaves; mediation of the Emperor, France, England, Brandenburg and Holland accepted if the Spanish succession war breaks out; the King of Denmark to be informed.",
-    "note": "Measured on image 259 only; see fraction_read_source. Not blind. Two counts: reader 0.909 sure / 0.994 by sense; independent reviewer 0.847 sure / 0.989 by sense (0.619 sure with the strict rule applied to the 21 cipher signs).",
+    "note": "Measured on image 259 only; see fraction_read_source. Not blind. The profile carries the independent reviewer's 0.847 (maintainer decision, 1 Dec 2026). Two counts: reader 0.909 sure / 0.994 by sense; independent reviewer 0.847 sure / 0.989 by sense (0.619 sure with the strict rule applied to the 21 cipher signs).",
     "reading_review": {
      "grade": "B",
      "by": "independent Claude agent that had not made the reading (Claude Opus 5.5, text review, fresh agent; for Brice Dudout)",
