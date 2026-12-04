@@ -280,7 +280,15 @@
     "note": "Read from the decipherment of the time in the margin (104 words); the decode with the rebuilt rule agrees in 84 words, every difference a sign or two (gloss_compare_prideaux_1759-06-08.tsv).",
     "cipher_words": 104,
     "holes": 0,
-    "read_share": 1.0
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 6)",
+     "date": "2026-12-04",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_prideaux_1759-06-08.txt against the margin gloss and the decryption: two coherent English passages (cannon and batteaus to Niagara, two sloops, 300 men at Frontenac, the express taken, howitzers at Fort Stanwix). The reading is the decipherment of the time, so sense is not in doubt; the rebuilt rule decodes 84 of the 104 gloss words exactly (re-run with scripts/compare_gloss.py), the rest a sign or two off. The gloss itself was read from the images by one model reader only and was not checked by a person."
+    }
    },
    {
     "doc": "amherst_1759-06-29",
@@ -294,7 +302,15 @@
     "cipher_words": 203,
     "holes": 23,
     "summary": "Amherst reports his march to Lake George and his preparations to cross the lake; the escape of Captain Stobo and Lieutenant Stevens from Quebec on 1 May, the French fleet that brought Bougainville, the enemy's want of provisions and the concentration of their force at St John's for Quebec, Montreal and Ticonderoga; the siege of Quebec will keep the French from sending a man against Prideaux.",
-    "note": "Holes marked [?word] and [...]; word table words_amherst_1759-06-29.tsv."
+    "note": "Holes marked [?word] and [...]; word table words_amherst_1759-06-29.tsv.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 6)",
+     "date": "2026-12-04",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_amherst_1759-06-29.txt against decryption_amherst_1759-06-29.txt and words_amherst_1759-06-29.tsv. Coherent period English throughout (march to Lake George, Stobo and Stevens, the fleet with Bougainville, St John's, the siege of Quebec) and consistent with Amherst's Journal entries of 21 and 26 June. Counting re-run with scripts/words.py: 203 cipher words, 180 read exactly as decoded, 23 holes; the 19 words one or two signs off are counted as holes, not as read, so 0.887 is a sure-words-only share. Doubtful: the 23 marked places ([?infantry], [?fleet], [?be] and others are supplied from sense and the Journal), the copyist's slips, per-line phase choice (tested against shuffled controls with the same freedom). Frozen tests re-run: RESULT.txt reproduced byte for byte; the FreeTSA stamp of MANIFEST.sha256 (3 Dec 2026 07:10:49 UTC) verifies. Page images not seen by the reviewer."
+    }
    }
   ],
   "key_file": "key.tsv",
