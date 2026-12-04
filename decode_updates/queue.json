@@ -16591,6 +16591,12 @@
   },
   "ercole1544": {
    "skip": "Not on DECODE: the letters are in the Biblioteca Estense (Autografoteca Campori), with no DECODE record to correct; nothing to send"
+  },
+  "ogrodzki1774": {
+   "skip": "Not on DECODE: AGAD Zbiór Popielów 84 (scans 582-590) and the Spa key in Zbiór Popielów 454 have no DECODE record (catalogue 434 vetting, 3 Nov 2026: known.py on the harvested DECODE dump found nothing for sygn. 84 or Ogrodzki); nothing to correct or add there. The correction to catalogue 434 (the cipher is Ogrodzki's 1774 letters from Warsaw to Psarski at Spa, not the 1769-70 Petersburg leaves) is made in catalogue.json, not on DECODE. Transcriptions, decodes and the in-progress reading are in targets/ogrodzki1774/ (Malcolm McBratney with Claude)."
+  },
+  "gotha1160": {
+   "skip": "Not on DECODE: Forschungsbibliothek Gotha Chart. A 40 (catalogue 1160, decode_ids empty; vetting of 3 Nov 2026 and Dudout's check of 4 Dec 2026 found no DECODE record), so there is no status or field to correct; the key table (Bl. 186a), measures and corrections are in research/dudout_gotha_2026-12-04/A_chartA40_cat1160/ (Brice Dudout with Claude; library study photographs, not reproduced). B (Chart. A 142) and D (Chart. A 380) are leads only, with no DECODE record either."
   }
  }
 }
