@@ -130,7 +130,7 @@
     },
     {
       "id": "clinton_1779-10-22",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "British Library Add MS 21807; witness LAC MG21 B.147 pp. 120-122 (fo. 105-106), clear copy pp. 134-135 (reel H-1649 frames 758-760, 772-773)",
       "date": "22 Oct 1779",
       "year": 1779,
@@ -430,6 +430,15 @@
         "key matching",
         "plaintext matching"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Maintainer review of PR #1259 (round 7), Claude (AI agent): test/ and p121/ SHA256SUMS recomputed (all OK); measure2.py rerun on the frozen key gives 0.979 against 0.257 for the best of 200 shuffled keys, as filed; decryption.tsv holds 233 words (82, 91, 60). 14 of 233 words carry a supplied letter, so 219 are sure (94.0%), under the 95% bar of the 19 Nov rule: the document and text are set to read in part, read_share 0.94, grade B (the contributor filed 'read', 1.0).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -514,13 +523,21 @@
         "who": "dudout",
         "role": "solution",
         "note": "Clinton to Haldimand, 22 Oct 1779: transcription of pp. 120 and 122, the 1779 count of the Army List page (lines 1, 6, 9) and the held-out test on p. 122 (0.979 against 0.257), with Claude (claude-opus-5-5); on Andrew Beling's identification of the page.",
-        "date": "2026-11-16"
+        "date": "2026-11-16",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1259 (reopens #703)"
       },
       {
         "who": "contemporary",
         "role": "prior solution",
         "note": "Clinton to Haldimand, 22 Oct 1779: the clear copy kept with the cipher at Quebec, B.147 pp. 134-135.",
         "date": "1779"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "Clinton to Haldimand, 22 Oct 1779, p. 121: two blind transcription passes with an arbitration rule hashed beforehand, decoded on the frozen key, plus a blind review of nine signs (3/3 controls) on 4 Dec 2026, with Claude agents",
+        "date": "2026-12-04",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1259"
       }
     ],
     "gaps": [
@@ -543,6 +560,11 @@
         "item": "The printed word list behind the codes",
         "blocker": "no-key-material",
         "detail": "No candidate book found; DIFFERENCES.md lists the coordinates a candidate must fit."
+      },
+      {
+        "item": "Clinton 22 Oct 1779: 14 words with a letter the key does not give (encoder slips in tha{n}, con{v}oy, {F}rom, {K}nyphausen, e{x}posed and others; key misses in cells unseen on p. 120)",
+        "blocker": "needs-physical-access",
+        "detail": "the cells and slips cannot be settled from the LAC copy; the other pass of the letter (TNA PRO 30/55/19/98, lead 1137) was not seen, and Brymner's calendars were not searched"
       }
     ],
     "texts": [
@@ -623,16 +645,18 @@
         "decryption": "clinton_1779-10-22/decryption.tsv",
         "reading": "clinton_1779-10-22/reading.md",
         "contemporary": "clinton_1779-10-22/CLEAR_COPY.md",
-        "state": "read",
+        "state": "read in part",
         "language": "en",
-        "read_share": 1.0,
+        "read_share": 0.94,
         "summary": "Clinton to Haldimand: no exchange of the Convention Army; the West Indies reinforcement failed and the three regiments sent to Quebec were scattered; Georgia in danger, so a force will go against South Carolina; asks for Indian raids on the Virginia frontier while a fleet acts in the Chesapeake. P.S.: dispatches received by the Defiance.",
-        "note": "read_share over the whole letter (p. 120: 82 words, p. 121: 91, p. 122: 60; 233 cipher words): every word reads. Letters inside 14 words are marked {x} where the key gives another letter or a cell unseen in the frozen key (3 words on p. 120, 6 on p. 121, 5 on p. 122), and three p. 121 words rest on a doubtful sign (reading.md). The cipher lacks eight words of the clear copy ('with the 650 Recruits and Artillery from Europe'): they are not a hole. Strict held-out letter score on p. 122: 0.979; p. 121, after the fact and not pre-registered: 0.987 against 0.254.",
+        "note": "read_share 0.94 = 219 of 233 cipher words sure (p. 120: 82 words, p. 121: 91, p. 122: 60); every word gives sense, but 14 words need a letter the key does not give and count as holes (round-7 review; the contributor filed 1.0 and read in full). Letters inside the 14 words are marked {x} where the key gives another letter or a cell unseen in the frozen key (3 words on p. 120, 6 on p. 121, 5 on p. 122), and three p. 121 words rest on a doubtful sign (reading.md). The cipher lacks eight words of the clear copy ('with the 650 Recruits and Artillery from Europe'): they are not a hole. Strict held-out letter score on p. 122: 0.979; p. 121, after the fact and not pre-registered: 0.987 against 0.254.",
         "reading_review": {
           "grade": "B",
-          "by": "B. Dudout (author; preliminary, review assisted by Claude, claude-opus-5-5)",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7)",
+          "reader_kind": "model",
+          "independent": false,
           "date": "2026-12-04",
-          "note": "Preliminary grade recorded by the author: the reviewer records the grade. Read as English sentences against the clear copy pp. 134-135: coherent on all three cipher pages, the key-miss letters marked. A model's transcription and reading: no person has checked them."
+          "note": "Read the three pages as English sentences against the clear copy pp. 134-135: coherent throughout, no misreading found. 14 of 233 words (3 on p. 120, 6 on p. 121, 5 on p. 122) carry a letter supplied where the key gives another or none, so 219 (94.0%) are sure, under the 95% bar: read in part. The key was learned on p. 120 with the clear copy known and the Army List page as external key, and the transcription and reading are by models; Brice Dudout's blind review of nine signs on p. 121 (3/3 controls) confirmed fleet, missing, demand, Knyphausen and the x of exposed; a person has not checked the rest."
         }
       }
     ],

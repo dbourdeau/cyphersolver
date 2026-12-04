@@ -61,7 +61,7 @@ alignment, no score); the new key uses nothing from p. 122. The reference passag
 ## Reading
 
 `reading.md` (sentences, with the key misses marked) and `decryption.tsv` (every word: groups, decode). The three cipher
-pages read in full against the clear copy: 233 cipher words (p. 120: 82, p. 121: 91, p. 122: 60), every word read;
+pages give sense against the clear copy: 233 cipher words (p. 120: 82, p. 121: 91, p. 122: 60); 14 of them need a letter the key does not give, so 219 are sure (94.0%, round-7 review: read in part, under the 95% bar);
 letters are marked `{x}` in 14 words (3, 6 and 5), and three words of p. 121 rest on a doubtful sign.
 `CLEAR_COPY.md`: our reading of pp. 134-135. A model's transcription and reading: no person has checked them.
 
