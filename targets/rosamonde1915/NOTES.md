@@ -275,6 +275,29 @@ propose "read in part"; the decision is the owner's (compare the May 1916 decisi
   blocker: illegible (copying or transmission confusions)
 - "him" and "the bearer" are not identified; which sister is meant is not said
 
+### Update 4 Dec 2026: plates of 30 Nov - 1 Dec 2026
+
+Brice Dudout read five more pages on the three sheets (rules hashed before the pages, answers, scoring and the list of
+changed groups in `dudout/00304/plates-3011-0112/`; the key is unchanged). Mentions to keep: 150a **contrôles 11/12 ;
+seuil abaissé après coup par le relecteur (Brice Dudout)**; mots-0112 **lecture du relecteur (transcription libre)**;
+elim-0112 **page non aveugle, attendu affiché ; pièges 3/3 rejetés**; l6-0112 **planche aveugle, contrôles 3/3 (C02
+hésitant a/o)**. `reading.md`, `translation.md` and `emendations.tsv` are updated; `transcription.txt` and
+`decryption.txt` are kept as filed, and the letters read since are in `plates-3011-0112/groups-00304-0112.tsv`.
+
+Sheet 2: "… {go with the} bearer* to see Chu ‹…› I cable* him {that your} mother and sister are forcing you to marry*
+one whom you don't [like]; {you asked me} for hel[p], so {I ask him to} consul[t] [t]o [p]lan with you to take you
+[o]ver to" - Sheet 3: "Ja[p]an for me. See him now, {for I want} {you to cable} me [result] of the meeting."
+(* = sure but fragile, u/n/w.)
+
+| | sure | probable | supplied | unread | share |
+|---|---|---|---|---|---|
+| sheet 2 (18) | 8 | 4 | 5 | 1 | 8/18 |
+| sheet 3 (6) | 2 | 2 | 2 | 0 | 2/6 |
+| **both** | **10** | 6 | 7 | 1 | **10/24 = 0.417** (was 5/24) |
+
+With sheet 1 (33/40, `targets/laisaosang1915`), the telegram has 43 of 64 units sure. It stays read in part. The
+sections above are the state of 30 Nov 2026 and are kept as filed.
+
 ## 1915 readings after the blind whole-word plates of 2 Dec 2026 (added 2 Dec 2026)
 
 Contributed by Brice Dudout, with Claude Opus 5.5 agents. Relecture aveugle mots entiers, Brice Dudout, planches

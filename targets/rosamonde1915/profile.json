@@ -370,6 +370,15 @@
       ],
       "what": "Integration of PR #1180 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): Brice Dudout's commit copied, both solution steps kept, his NOTES section trimmed of the location bullet and the points main had already done. The key of decipher.py applied to every column of dudout/1915-1145/groups-9mar-g7-g14.tsv: each cipher_required decodes to the proposal. His new 9 Mar row applied with his grades (group 9 sure; 10, 11, 12 'Iwas, one for' and 14 probable; 7 and 13 supplied; 8 unread). 9 Mar by the read bar: 34 of 47 sure (72.3%); his read-as-sense figure 46/47 (97.9%) given beside it, labelled. Gap entry and fraction_read_source reworded. Class unchanged (read in part).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Telegram 00304, sheets 2 and 3, after the plates of 30 Nov - 1 Dec 2026 read by Brice Dudout (dudout/00304/plates-3011-0112/, rules hashed before the pages; key of decipher.py unchanged): 150a made bearer, cable, marry (fragile u/n/w), mother, one, take and see (11-sign reserve) sure and read 'Chu' in G3; free readings (mots-0112) give {go with the} for G1 and you [o]ver to for G18; elim-0112 sent like and result down to supplied (j and l read). Sheet 2: 8 sure / 4 probable / 5 supplied / 1 unread of 18 cipher words (was 3/9/4/2); sheet 3: 2/2/2/0 of 6 (was 2/3/1/0); sheets 2-3: 10/24 sure. Mentions: 150a 'contrôles 11/12 ; seuil abaissé après coup par le relecteur (Brice Dudout)'; mots-0112 'lecture du relecteur (transcription libre)'; elim-0112 'page non aveugle, attendu affiché ; pièges 3/3 rejetés'; l6-0112 'planche aveugle, contrôles 3/3 (C02 hésitant a/o)'.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -446,9 +455,9 @@
         "detail": "transmission and copying confusions on the Japanese copies (n/v, i/r, y/h, g/p ...), as on the 1915 forms checked here; the copies carry no translation, so no outside text can confirm the emended letters"
       },
       {
-        "item": "1 Jan 1915 (00304, sheets 2-3): the end of the 2nd word and the whole 3rd word of sheet 2, the middle of its last word; 12 probable words (bearer, cable, that, mother, marry, one, like, asked, ask, take; want, cable, result on sheet 3)",
+        "item": "1 Jan 1915 (00304, sheets 2-3), after the plates of 1 Dec 2026: the rest of G3 after 'Chu'; probable: go with the, that your, you asked me, I ask him to (sheet 2), for I want, you to cable (sheet 3); supplied: like, hel[p], consul[t] [t]o, [p]lan, [o]ver, Ja[p]an, result",
         "blocker": "illegible",
-        "detail": "copying and transmission confusions on the Japanese copy; plates 146, 146b and 146c each failed one control (a/o, u/w), so these letters are not decidable on vignettes in this hand; dudout/00304/emendations.tsv lists each departure from the key"
+        "detail": "copying and transmission confusions on the Japanese copy; u/n/w and a/o are not reliably told apart in this hand (bearer, cable, marry are sure but fragile); dudout/00304/emendations.tsv lists each departure from the key"
       }
     ],
     "notes": "The reading, transcription and key are Brice Dudout's, made with Claude (Opus 5.5). The identification of sender and recipient rests on cross-checks; no form names them. 'Laisaosang' and Yung's Chinese name are unidentified; 'Chang Ki' (Zhang Ji?) and 'Tai' (Dai Jitao?) are probable.",
@@ -543,7 +552,7 @@
         "language": "en",
         "state": "read in part",
         "summary": "The oldest telegram in this key found so far (1 Jan 1915, Tokyo, in Tōyama's name, via 'Chu'): her mother and sister are forcing her to marry one whom she does not like; she asked for help, so the sender asks 'him' to plan with her to take her to Japan; 'See him now, for I want you to cable me result of the meeting.' Sheet 1, in Chinese, is in targets/laisaosang1915.",
-        "read_share": 0.208,
+        "read_share": 0.417,
         "reading_review": {
           "grade": "B",
           "by": "Brice Dudout",
@@ -552,7 +561,7 @@
           "date": "2026-11-29",
           "note": "Sheet 2 checked on blind plate 139 (6 letters, one framed per question, same-hand options with no value shown, rule hashed before the vignettes, 3/3 hidden controls); sheet 3 letters re-read on the image (15 Oct 2026) with the variants shown without the sense; plates 146, 146b, 146c (2/3 each) not integrated. Coherent English sentences, raw (unspaced ten-letter groups) and divided in the reading; 12 probable words and 3 unread passages: grade B. Plates built and scored by Claude Opus 5.5 agents; the reader is the contributor, not independent. lecture lettre par lettre, Brice Dudout, planche 139 (rosamonde-f2)."
         },
-        "note": "30 Nov 2026, sure cipher words only: 5 of 24 (0.208); probable words, supplied letters (including the q these forms write for p) and unread passages are holes. 16 of 220 letters differ from the key output, 8 of them look-alikes (3.6%, just over the 3% limit); sheet 1, in another system, confirms the sense. Read in part proposed; see NOTES.md."
+        "note": "30 Nov 2026, sure cipher words only: 5 of 24 (0.208); probable words, supplied letters (including the q these forms write for p) and unread passages are holes. 16 of 220 letters differ from the key output, 8 of them look-alikes (3.6%, just over the 3% limit); sheet 1, in another system, confirms the sense. Read in part proposed; see NOTES.md. Updated 4 Dec 2026 after the plates of 30 Nov - 1 Dec 2026 (dudout/00304/plates-3011-0112/): 10 of 24 sure (0.417); 150a counted with its threshold lowered after the answers (11/12), see NOTES."
       }
     ]
   }
