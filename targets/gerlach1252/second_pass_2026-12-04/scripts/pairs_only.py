@@ -1,6 +1,7 @@
 """pairs(): the reading-note parser of slips.py, as a module."""
 import re, os
-BASE = "/home/claude/gerlach_next"
+# The first-pass batches, relative to this file (was /home/claude/gerlach_next on the working machine; changed 4 Dec 2026).
+BASE = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "blind", "p20-178")
 
 def pairs(b):
     txt = open(os.path.join(BASE, b, "reading.md"), encoding="utf-8").read()
