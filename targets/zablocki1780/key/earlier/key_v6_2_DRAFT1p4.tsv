@@ -1,0 +1,980 @@
+# Key v6.2 (DRAFT1p4), later-1789 Zablocki code (Berlin despatches 1789-1791). Built and audited by scripts/build_v6_2.py from align_A_v5.txt (glossed pages, ZbPop 423), align_v6_2_base.txt, v62parts and the verified P folders (ZbPop 14 against the clear copies in ZbPop 372/373).
+# status: S strong, P probable (both need two or more agreeing contexts), T tentative (one context or no agreement), N seen but no value. source: own = our recovery from adjacent or parallel plaintext of the time; cabinet 0; ciphertext-only 0.
+# Read by AI tools (several AI readers for the pairs); no person has checked each group by hand.
+# After the alphabetical audit (order model syll_init): bare S/P codes on no longest alphabetical run are set to T; column audit = kept / dropped(from S|P) / not_audited.
+code	value	status	n_seen	other_values	source	seen_in	evidence	audit
+1	-h-	P	5	cte	own	own62+v5+v61	423s253:L01/9[?/T] ; 423s243:H01/6[?/N] ; 423s243:H11/5[Cte/P] ; No201:14s243:R12/9[-h-/T] ; No202:14s245:L07/4[H-/T]	kept
+2	?	N	1		own	v5	423s267:D1/3[?/T]	not_audited
+3	He-	P	9	hen|s	own	own62+v5+v61	423s243:H04/9[-s-/T] ; 423s243:H05/2[Hen-/T] ; 423s219:H02/14[?/N] ; No200:14s241:L03/15[?/N] ; No201:14s243:L11/2[He-/T] ; No207:14s252:L01/3[He-/T] ; No202:14s244:L07/3[He-/T] ; No199:14s238:L12/8[He-/P] ; No202:14s245:R07/10[He-/P]	kept
+4	-hi-	T	1		own	v61	No201:14s243:L02/13[-hi-/T]	not_audited
+5	ho-	T	1		own	v61	No207:14s252:L08/5[ho-/T]	not_audited
+6	-chu-	T	2	hum	own	v5+v61	423s243:H17/11[hum-/T] ; No201:14s242:L10/6[-chu-/T]	not_audited
+15	haut-	T	1		own	P188	No188:14s227:R19/9[haut-/P]	not_audited
+18c	He-	T	1		own	own62	No202:14s245:L13/2[He-/T]	not_audited
+20	?	N	1		own	v5	423s253:L07/3[sub][?/T]	not_audited
+20c	He-	P	3		own	v61	No200:14s241:L20/1[He-/T] ; No202:14s244:L01/7[He-/T] ; No202:14s244:L16/2[He-/T]	not_audited
+21	-eu-	T	1		own	v61	No201:14s243:L10/5[-eu-/T]	not_audited
+22	hier	P	3		own	v5+v61	423s253:L01/5[?/T] ; No201:14s242:L01/2[hier/P] ; No201:14s242:L10/1[hier/P]	kept
+24	Hollande	T	1		own	own62	No199:14s238:L15/12[Hollande/T]	not_audited
+28	ho-	T	1		own	v5	423s240:H03/7[ho-/T]	not_audited
+32	hors	P	2		own	v61	No200:14s240:L02/10[hors/T] ; No202:14s244:L20/1[hors/T]	kept
+32b	ho-	T	1		own	v61	No207:14s252:L08/14[ho-/T]	not_audited
+33	J'ai	T	1		own	v5	423s253:L01/1[J'ai/S]	not_audited
+36c	hum-	T	1		own	P188	No188:14s227:R09/10[hum-/P]	not_audited
+40	-i-	P	14	gne|ni|ti	own	own62+v5+v61	423s253:R02/2[-ni-/T] ; 423s253:R05/14[-ti-/T] ; 423s243:H16/2[-gné/T] ; 423s240:H02/8[-ni-/T] ; 423s240:H04/4[?/N] ; 423s219:H06/8[-ni-/T] ; 423s219:H08/5[?/N] ; No200:14s240:L21/12[-i-/P] ; No201:14s242:L08/8[-i-/P] ; No201:14s242:L16/11[-i-/P] ; No201:14s243:L21/8[-i/P] ; No201:14s243:R02/7[-i-/P] ; No202:14s244:L12/4[-i-/P] ; No202:14s245:L16/9[-i-/P]	kept
+41	j'	S	8		own	own62+v5+v61	423s253:L02/14[j'/S] ; 423s253:L09/11[j'/S] ; 423s243:H16/14[j'/P] ; 423s240:H04/11[j'/P] ; 423s219:H01/4[J'/P] ; No200:14s241:L18/15[j'/S] ; No202:14s244:L06/7[j'/S] ; No202:14s245:R16/1[underlined][j'/P]	kept
+42	ici	T	2	ja	own	v5+v61	423s219:H08/8[ici/P] ; No201:14s242:L09/8[Ja-/T]	not_audited
+43	ja-	P	3		own	P188+v61	No202:14s244:L17/4[ja-/T] ; No188:14s227:R01/6[Ja-/P] ; No188:14s227:R13/11[Ja-/P]	kept
+44	je	S	20		own	P188+own62+v5+v61	423s253:L03/7[je/S] ; 423s253:L03/14[je/S] ; 423s253:L11/11[je/S] ; 423s253:R12/2[-an/X] ; 423s267:D2/13[je/S] ; 423s267:D5/12[je/S] ; 423s243:H14/14[je/P] ; No200:14s241:L03/8[je/S] ; No200:14s241:L04/14[je/S] ; No200:14s241:L18/9[je/S] ; No201:14s242:L08/2[je/S] ; No201:14s243:R02/10[je/S] ; No207:14s252:L01/15[je/S] ; No207:14s252:L06/8[je/S] ; No202:14s244:L02/12[je/S] ; No202:14s244:L09/7[je/S] ; No202:14s245:R09/2[je/S] ; No202:14s245:R12/10[je/S] ; No202:14s245:R15/4[underlined][je/S] ; No188:14s227:R08/3[je/S]	kept
+45	-ie	P	5	jean	own	v5+v61	423s219:H07/11[Jean/P] ; No200:14s240:L07/8[-ie/P] ; No200:14s240:L22/2[-ie/P] ; No201:14s242:L03/4[-ie/P] ; No207:14s252:L09/15[-ie/P]	kept
+50	jamais	P	2		own	v61	No201:14s243:R11/9[jamais/T] ; No202:14s244:L09/10[jamais/T]	kept
+53	j'ai	S	4		own	P188+v61	No201:14s243:R14/1[j'ai/T] ; No202:14s244:L18/1[j'ai/T] ; No188:14s227:R05/9[j'ai/S] ; No188:14s227:R09/8[j'ai/S]	kept
+55	ici	P	9		own	v5+v61	423s253:R08/1[?/X] ; 423s253:R12/14[ici/P] ; 423s267:D8/7[ici/T] ; 423s243:H05/9[ici/P] ; 423s243:H14/13[ici/P] ; 423s219:H01/8[ici/P] ; No201:14s243:R14/12[ici/T] ; No202:14s244:L02/10[ici/T] ; No202:14s244:L20/8[ici/T]	kept
+56	idé-	T	1		own	v5	423s267:D9/1[idé-/T]	not_audited
+58	?	N	1		own	v61	No201:14s242:L01/4[?/N]	not_audited
+62	il	S	24		own	own62+v5+v61	423s253:L14/11[il/S] ; 423s253:R08/9[il/S] ; 423s253:R14/10[il/S] ; 423s253:R16/1[il/S] ; 423s254:A1/1[il/S] ; 423s259:C7/6[-il-/S] ; 423s267:D7/2[il/S] ; 423s267:D12/7[il/S] ; 423s243:H05/8[il/P] ; 423s243:H12/6[il/P] ; 423s243:H13/4[il/P] ; 423s240:H01/9[il/P] ; 423s240:H03/2[il/P] ; No200:14s240:L18/8[il/S] ; No200:14s241:L06/11[il/S] ; No200:14s241:L11/1[il/S] ; No201:14s242:L12/6[il/S] ; No201:14s242:L16/9[il/S] ; No201:14s243:R14/13[il/S] ; No207:14s252:L03/15[il/S] ; No202:14s244:L19/11[il/S] ; No202:14s245:L14/11[il/S] ; No202:14s245:L16/13[il/S] ; No202:14s245:R14/5[underlined][il/S]	kept(out of run, protected)
+63	il_a_été	T	2	il	own	v5+v61	423s267:D11/1[il/T] ; No207:14s252:L06/12[il_a_été/T]	not_audited
+63c	il_a	T	1		own	v61	No200:14s241:L12/3[il_a/T]	not_audited
+64	il	T	1		own	v5	423s253:L13/12[il/T]	not_audited
+64c	il_n'a_pas	T	1		own	own62	No202:14s245:R03/12[il_n'a_pas/T]	not_audited
+65	il_est	T	1		own	own62	No202:14s245:L10/13[il_est/T]	not_audited
+66	il_n'est_pas	T	1		own	v61	No201:14s242:L16/1[il_n'est_pas/T]	not_audited
+67c	il_faut	P	3		own	own62+v61	No201:14s243:R18/8[il_faut/T] ; No202:14s244:L09/6[il_faut/T] ; No199:14s238:L04/4[il_faut/T]	not_audited
+68	ils	S	4		own	v5+v61	423s259:C4/8[ils/S] ; 423s259:C8/12[ils/S] ; No200:14s240:L11/12[ils/S] ; No201:14s243:L10/1[ils/S]	kept
+70	Il_y	T	1		own	v5	423s253:L08/13[sub][Il_y/T]	not_audited
+70a	il_y	T	1		own	own62	No202:14s245:R01/10[underlined][il_y/T]	not_audited
+71	il_n'y_a_pas	T	1		own	v61	No201:14s243:R02/14[il_n'y_a_pas/T]	not_audited
+76	Impératrice	S	2		own	P188+v61	No207:14s252:L09/12[Impératrice/T] ; No188:14s227:R11/10[Impératrice/S]	kept
+78	import-	S	3	impor	own	v5+v61	423s253:L11/1[impor-/T] ; No200:14s240:L13/6[import-/S] ; No200:14s241:L21/14[import-/P]	kept
+84	-li-	T	1		own	v5	423s219:H07/5[-li-/T]	not_audited
+88b	indi-	T	1		own	own62	No202:14s245:R13/7[underlined][indi-/T]	not_audited
+104	influ-	P	2		own	v5+v61	423s253:R10/5[influ-/T] ; No200:14s241:L15/11[influ-/T]	kept
+111	insist-	T	2	berg	own	v5+v61	423s243:H04/10[-berg/T] ; No201:14s243:R08/13[insist-/T]	not_audited
+113	instance	T	1		own	v61	No207:14s252:L10/14[instance/T]	not_audited
+114	instrui-	T	1		own	v61	No200:14s241:R05/3[instrui-/T]	not_audited
+114a	instru-	T	1		own	P188	No188:14s227:R13/7[instru-/P]	not_audited
+115	-im	T	1		own	v61	No201:14s243:R12/11[-im/T]	not_audited
+116	in-	T	4	con	own	v5+v61	423s219:H05/16[con-/T] ; No200:14s241:L06/3[in-/T] ; No201:14s243:L06/2[in-/T] ; No201:14s243:L08/9[in-/T]	dropped(from P)
+118	intention	P	3		own	v5+v61	423s253:L11/9[intention/P] ; No200:14s241:L09/7[intention/T] ; No207:14s252:L11/8[intention/T]	kept
+120	intérêt	S	4		own	v61	No200:14s240:L25/9[intérêt/S] ; No200:14s241:L06/9[intérêt/S] ; No201:14s242:L22/7[intérêt/T] ; No207:14s252:L05/6[intérêt/T]	kept
+126	-joint	T	2	inter	own	v5	423s253:R15/11[inter-/T] ; 423s243:H02/6[-joint/T]	not_audited
+127	-ion	S	9	rus|se|tion	own	P188+v5+v61	423s243:H12/1[Rus-/T] ; 423s219:H04/10[-tion/T] ; 423s219:H11/1[se-/T] ; No200:14s240:L05/10[-ion/P] ; No200:14s240:L06/13[-ion/P] ; No200:14s240:L24/13[-ion/P] ; No201:14s242:L06/2[-ion/P] ; No188:14s227:R03/7[-ion/S] ; No188:14s227:R12/1[-ion/S]	kept
+130	jouit	T	1		own	v5	423s219:H04/5[jouit/P]	not_audited
+131	jour	S	10	jours	own	v5+v61	423s253:L16/5[jour/P] ; 423s243:H04/3[-jour/T] ; 423s243:H06/10[jours/P] ; 423s219:H04/11[jour-/T] ; No200:14s240:L03/10[jour/S] ; No200:14s241:R03/6[jour/S] ; No201:14s243:L10/8[jour-/S] ; No207:14s252:L01/13[jour/S] ; No202:14s244:L02/3[jour/S] ; No202:14s244:L12/9[jour/S]	kept
+133	-ire	T	1		own	v61	No201:14s242:L13/7[-ire/T]	not_audited
+134	-ir	P	5	venir	own	v5+v61	423s267:D6/9[-venir/T] ; No200:14s241:L09/9[-ir/P] ; No200:14s241:L21/6[-ir/P] ; No201:14s243:R08/9[-ir/P] ; No201:14s243:R11/7[-ir-/P]	kept(out of run, protected)
+137	-ise	P	2		own	P188+own62	No199:14s238:L20/12[-ise/T] ; No188:14s227:R04/12[-ise/T]	kept
+140	issue	T	3	ssan	own	v5+v61	423s258:B3/6[sub][-ssan-/T] ; No200:14s240:L01/1[?/N] ; No201:14s243:R18/14[issue/T]	not_audited
+141	-it	T	4	tur	own	v5+v61	423s253:R13/2[-it/T] ; 423s219:H05/13[-tur/T] ; No200:14s241:L06/14[-it/P] ; No200:14s241:L11/3[-it/P]	dropped(from P)
+143	-ité	T	1		own	v61	No207:14s252:L10/5[-ité/T]	not_audited
+147	ici	T	2	juillet	own	v5+v61	423s219:H11/6[ici/P] ; No202:14s244:L18/10[Juillet/T]	not_audited
+148a	Jui-	T	1		own	v61	No201:14s243:R12/5[Jui-/T]	not_audited
+168	?	N	1		own	own62	No202:14s245:R20/1[?/N]	not_audited
+170	jusqu'	S	2		own	v5	423s258:B3/12[jusqu'/S] ; 423s259:C2/9[jusqu'/S]	kept
+171	o-	T	1		own	v5	423s219:H05/4[o-/T]	not_audited
+172	jusqu'ici	S	2		own	v61	No200:14s240:L10/2[jusqu'ici/S] ; No200:14s241:R06/8[jusqu'ici/S]	kept
+177	-k-	P	3		own	P188+v5	423s267:D8/3[?/T] ; No188:14s227:R01/8[-k-/P] ; No188:14s227:R13/13[-k-/P]	kept
+178	-lo-	T	1		own	v5	423s243:H10/14[-lo-/T]	not_audited
+181	-kel	T	1		own	v5	423s243:H11/7[-kel/T]	not_audited
+183	-ki	P	3		own	P188+v5+v61	423s243:H18/9[?/N] ; No207:14s252:L12/14[-ki/T] ; No188:14s227:R20/8[-ki/P]	kept
+217	-l-	P	13	la	own	P188+own62+v5+v61	423s259:C3/1[-la-/T] ; 423s267:D8/1[?/T] ; 423s243:H11/8[?/N] ; 423s219:H03/16[?/N] ; No200:14s240:L13/12[-l-/T] ; No201:14s243:L09/7[-l-/T] ; No201:14s243:L10/10[-l-/T] ; No201:14s243:R19/8[?/N] ; No199:14s238:L18/11[-l-/P] ; No202:14s245:L11/8[-l-/P] ; No202:14s245:L19/12[underlined][-l-/P] ; No202:14s245:R04/9[-l-/P] ; No188:14s227:R02/3[-l-/P]	kept
+218	l'	S	66		own	P188+own62+v5+v61	423s253:L10/7[l'/S] ; 423s253:L11/8[l'/S] ; 423s253:L18/1[l'/S] ; 423s253:R15/5[l'/S] ; 423s254:A2/3[l'/S] ; 423s254:A3/9[l'/S] ; 423s254:A5/13[l'/S] ; 423s258:B2/7[l'/S] ; 423s259:C3/6[l'/S] ; 423s267:D8/13[l'/S] ; 423s267:D9/4[l'/S] ; 423s267:D9/12[l'/S] ; 423s267:D13/5[l'/S] ; 423s243:H02/3[l'/P] ; 423s243:H03/9[l'/P] ; 423s243:H14/3[L'/P] ; 423s240:H02/3[l'/P] ; No200:14s240:L02/14[l'/S] ; No200:14s240:L08/4[l'/S] ; No200:14s240:L10/13[l'/S] ; No200:14s240:L12/6[underlined][?/X] ; No200:14s240:L13/1[l'/S] ; No200:14s240:L15/8[l'/S] ; No200:14s240:L21/10[l'/S] ; No200:14s241:L01/14[l'/S] ; No200:14s241:L02/15[l'/S] ; No200:14s241:L05/10[l'/S] ; No200:14s241:L13/4[l'/S] ; No200:14s241:L13/7[l'/S] ; No200:14s241:L20/13[l'/S] ; No200:14s241:L22/3[l'/S] ; No200:14s241:L25/4[l'/S] ; No201:14s242:L02/9[l'/S] ; No201:14s242:L05/6[l'/S] ; No201:14s242:L05/14[l'/S] ; No201:14s242:L10/11[l'/S] ; No201:14s242:L14/1[l'/S] ; No201:14s242:L17/8[l'/S] ; No201:14s242:L19/6[l'/S] ; No201:14s242:L20/10[l'/S] ; No201:14s243:L16/9[l'/S] ; No201:14s243:R05/1[l'/S] ; No201:14s243:R06/1[l'/S] ; No201:14s243:R18/13[l'/S] ; No207:14s252:L07/12[l'/S] ; No207:14s252:L09/11[l'/S] ; No207:14s252:L12/2[l'/S] ; No202:14s244:L05/5[l'/S] ; No202:14s244:L12/11[l'/S] ; No199:14s238:L03/13[l'/S] ; No199:14s238:L07/5[l'/S] ; No199:14s238:L18/7[l'/S] ; No199:14s238:L19/5[l'/S] ; No202:14s245:L02/1[l'/S] ; No202:14s245:L03/3[l'/S] ; No202:14s245:L14/7[l'/S] ; No202:14s245:R06/1[l'/S] ; No202:14s245:R11/2[underlined][l'/S] ; No202:14s245:R13/12[underlined][l'/S] ; No202:14s245:R17/10[l'/S] ; No202:14s245:R17/13[l'/S] ; No188:14s227:R02/1[l'/S] ; No188:14s227:R07/12[l'/S] ; No188:14s227:R11/9[l'/S] ; No188:14s227:R11/13[l'/S] ; No188:14s227:R16/1[l'/S]	kept
+237	?	N	1		own	v61	No201:14s243:R19/14[?/N]	not_audited
+240	la	S	63	lae	own	P188+own62+v5+v61	423s253:L14/3[la/S] ; 423s253:L15/1[la/S] ; 423s253:R02/9[la/S] ; 423s253:R03/13[la/S] ; 423s253:R04/15[la/S] ; 423s253:R08/12[la/S] ; 423s253:R09/10[là/S] ; 423s253:R11/4[la/S] ; 423s254:A4/11[la/S] ; 423s258:B2/3[la/S] ; 423s259:C8/6[la/S] ; 423s259:C8/10[la/S] ; 423s242:F1/1[La/S] ; 423s243:H05/11[la/P] ; 423s243:H07/1[la-/T] ; 423s243:H15/8[la/P] ; 423s240:H02/11[la/P] ; 423s240:H04/13[la/P] ; 423s219:H02/8[la/P] ; 423s219:H07/1[-lae/T] ; 423s219:H09/9[la/P] ; No200:14s240:L08/8[la/S] ; No200:14s240:L22/10[la/S] ; No200:14s241:L14/10[la/S] ; No200:14s241:L14/12[la/S] ; No200:14s241:L16/5[la/S] ; No200:14s241:L18/2[la/S] ; No200:14s241:L18/5[la/S] ; No200:14s241:L19/1[la-/T] ; No201:14s242:L02/2[la/S] ; No201:14s242:L06/7[la/S] ; No201:14s242:L13/6[-la-/T] ; No201:14s242:L18/4[la/S] ; No201:14s243:L06/14[la/S] ; No201:14s243:L11/11[la/S] ; No201:14s243:L12/11[la/S] ; No201:14s243:L14/3[la/S] ; No201:14s243:L17/2[la/S] ; No201:14s243:R04/10[la/S] ; No201:14s243:R17/8[la/S] ; No207:14s252:L03/3[la/S] ; No207:14s252:L09/6[la/S] ; No202:14s244:L08/4[-la-/T] ; No202:14s244:L11/3[la/S] ; No202:14s244:L14/3[la/S] ; No202:14s244:L15/5[la/S] ; No199:14s238:L08/8[?/X] ; No199:14s238:L14/13[la/S] ; No199:14s238:L16/6[la/S] ; No199:14s238:L16/12[la/S] ; No199:14s238:L20/4[la/S] ; No199:14s238:L20/7[la/S] ; No199:14s238:L20/14[la/S] ; No202:14s245:L04/3[la/S] ; No202:14s245:L04/10[la/S] ; No202:14s245:L16/1[la/S] ; No202:14s245:L16/7[la/S] ; No202:14s245:R01/3[underlined][la/S] ; No202:14s245:R05/4[?/X] ; No202:14s245:R06/7[la/S] ; No188:14s227:R03/3[la/S] ; No188:14s227:R06/3[la/S] ; No188:14s227:R06/7[la/S]	kept
+241	le	T	1		own	v61	No201:14s242:L10/3[le/T]	not_audited
+242	le	S	87	l	own	P188+own62+v5+v61	423s253:L12/4[le/S] ; 423s253:L15/15[le/S] ; 423s253:L16/7[Le/S] ; 423s253:L19/1[le/S] ; 423s253:R01/6[-ga-/X] ; 423s253:R05/12[le/S] ; 423s253:R07/3[-lo-/X] ; 423s253:R09/2[le/S] ; 423s253:R14/12[-le-/T] ; 423s254:A5/5[le/S] ; 423s267:D1/7[?/X] ; 423s267:D2/8[le/S] ; 423s267:D4/8[le/S] ; 423s267:D7/7[le/S] ; 423s267:D9/8[le/S] ; 423s267:D13/9[-le/S] ; 423s242:F2/6[le/S] ; 423s243:H04/15[le/P] ; 423s243:H11/3[le/P] ; 423s243:H11/14[le/P] ; 423s243:H17/7[le/P] ; 423s219:H03/8[le/P] ; 423s219:H10/8[le/P] ; 423s219:H10/12[le/P] ; No200:14s240:L01/5[le/S] ; No200:14s240:L01/13[le/S] ; No200:14s240:L03/12[le/S] ; No200:14s240:L04/8[le/S] ; No200:14s240:L06/5[le/S] ; No200:14s240:L13/13[-le/T] ; No200:14s240:L14/13[le/S] ; No200:14s240:L16/14[le/S] ; No200:14s240:L17/14[le/S] ; No200:14s240:L21/3[le/S] ; No200:14s240:L23/5[le/S] ; No200:14s240:L25/6[le/S] ; No200:14s241:L02/5[le/S] ; No200:14s241:L05/13[le/S] ; No200:14s241:L09/3[le/S] ; No200:14s241:L11/11[-le/T] ; No200:14s241:L16/7[le/S] ; No200:14s241:L18/10[le/S] ; No200:14s241:R02/4[le/S] ; No201:14s242:L01/5[le/S] ; No201:14s242:L04/7[le/S] ; No201:14s242:L06/13[le/S] ; No201:14s242:L09/6[le/S] ; No201:14s242:L18/13[le/S] ; No201:14s243:L02/11[le/S] ; No201:14s243:L10/11[-le-/T] ; No201:14s243:L15/3[le/S] ; No201:14s243:L15/12[le/S] ; No201:14s243:L20/3[le/S] ; No201:14s243:R01/12[-le/T] ; No201:14s243:R04/1[le/S] ; No201:14s243:R04/5[-l-/T] ; No201:14s243:R05/3[le/S] ; No201:14s243:R12/4[le/S] ; No201:14s243:R16/4[le/S] ; No201:14s243:R17/4[le/S] ; No207:14s252:L01/1[le/S] ; No207:14s252:L04/9[le/S] ; No207:14s252:L11/7[-le/T] ; No202:14s244:L09/3[le/S] ; No202:14s244:L17/1[le/S] ; No202:14s244:L19/7[-le/X] ; No199:14s238:L01/1[le/S] ; No199:14s238:L01/11[le/S] ; No199:14s238:L02/8[le/S] ; No199:14s238:L11/10[le/S] ; No199:14s238:L18/12[-le/P] ; No202:14s245:L06/7[le/S] ; No202:14s245:L06/12[le/S] ; No202:14s245:L07/2[le/S] ; No202:14s245:L08/2[le/S] ; No202:14s245:L09/5[-le-/P] ; No202:14s245:L09/8[le/S] ; No202:14s245:L11/4[le/S] ; No202:14s245:L14/3[le/S] ; No202:14s245:R01/1[underlined][-le/P] ; No202:14s245:R05/5[le/P] ; No202:14s245:R14/14[underlined][le/S] ; No202:14s245:R15/12[underlined][le/S] ; No202:14s245:R18/5[le/S] ; No188:14s227:R01/1[le/S] ; No188:14s227:R12/8[le/S] ; No188:14s227:R15/5[le/S]	kept
+243	?	N	1		own	v5	423s253:L01/7[?/T]	not_audited
+244	li-	P	3		own	v61	No201:14s243:L08/4[li-/T] ; No202:14s244:L09/13[li-/T] ; No202:14s244:L11/8[li-/T]	kept
+245	-wi-	T	1		own	v5	423s243:H10/15[-wi-/T]	not_audited
+246	les	P	3	lu	own	v5	423s253:L05/10[Lu-/T] ; 423s253:R13/15[les/T] ; 423s219:H02/5[les/P]	kept
+247	?	N	1		own	P188	No188:14s227:R05/3[?/X]	not_audited
+250	laisser	T	1		own	own62	No202:14s245:R04/1[laisser/T]	not_audited
+250b	-lai-	P	2		own	v61	No201:14s242:L02/6[-lai-/P] ; No201:14s242:L08/14[-lai-/P]	not_audited
+252a	-lem-	P	2		own	own62	No202:14s245:L08/6[-lem-/T] ; No202:14s245:L18/3[-lem-/T]	not_audited
+255a	-l-	T	1		own	v61	No201:14s242:L10/7[-l-/T]	not_audited
+256	les	S	36		own	P188+own62+v5+v61	423s253:R10/8[les/S] ; 423s254:A2/12[les/S] ; 423s259:C6/11[Les/S] ; 423s259:C7/4[les/S] ; No200:14s240:L04/14[les/S] ; No200:14s240:L15/1[-les/P] ; No200:14s241:L10/3[les/S] ; No200:14s241:L10/6[-les/P] ; No200:14s241:L19/3[les/S] ; No200:14s241:L20/9[les/S] ; No200:14s241:L25/14[les/S] ; No200:14s241:R03/15[les/S] ; No200:14s241:R05/8[les/S] ; No200:14s241:R05/11[les/S] ; No200:14s241:R06/2[les/S] ; No201:14s242:L22/4[les/S] ; No201:14s243:L07/12[les/S] ; No201:14s243:L09/8[-les/P] ; No201:14s243:L12/7[les/S] ; No201:14s243:L13/7[les/S] ; No201:14s243:L17/11[les/S] ; No202:14s244:L10/10[les/S] ; No202:14s244:L20/12[les/S] ; No199:14s238:L02/3[les/S] ; No199:14s238:L05/4[les/S] ; No199:14s238:L06/7[les/S] ; No202:14s245:L02/5[les/S] ; No202:14s245:L02/9[les/S] ; No202:14s245:L10/6[les/X] ; No202:14s245:L15/3[les/S] ; No202:14s245:R02/9[underlined][les/S] ; No202:14s245:R03/2[underlined][les/S] ; No202:14s245:R05/10[les/S] ; No188:14s227:R05/6[les/S] ; No188:14s227:R13/6[-s/X] ; No188:14s227:R14/3[les/S]	kept
+257	lettre	S	5	lettres	own	P188+own62+v5+v61	423s253:L15/8[lettre/X] ; No201:14s242:L02/3[lettre/S] ; No201:14s242:L13/2[lettre/S] ; No202:14s245:R02/10[underlined][lettres/T] ; No188:14s227:R14/4[lettre/S]	kept
+260	leur	S	10	leurs	own	own62+v5+v61	423s259:C5/6[leurs/S] ; 423s259:C6/4[leurs/S] ; 423s259:C7/10[leurs/S] ; 423s259:C9/4[leurs/S] ; No200:14s241:L06/8[leur/S] ; No200:14s241:R01/10[leur/S] ; No201:14s243:L08/14[leur/S] ; No199:14s238:L05/7[leur/P] ; No199:14s238:L09/4[leur/P] ; No202:14s245:L03/10[leur/T]	kept
+263	libre	T	1		own	v61	No200:14s241:L22/11[libre/T]	not_audited
+264	liberté	T	1		own	v61	No201:14s243:L06/11[liberté/T]	not_audited
+265	-fen	T	1		own	v5	423s267:D1/4[sub][-fen/T]	not_audited
+266	lit-	P	3	li	own	v5+v61	423s259:C7/7[-li-/T] ; No207:14s252:L03/8[lit-/T] ; No202:14s244:L05/9[lit-/T]	kept
+267	lieu	S	12		own	P188+own62+v5+v61	423s267:D1/12[sub][?/N] ; 423s267:D5/7[lieu/P] ; No200:14s240:L16/12[lieu/S] ; No200:14s240:L18/11[lieu/S] ; No200:14s241:L08/14[lieu/S] ; No200:14s241:R03/10[lieu/S] ; No201:14s243:L13/3[lieu/S] ; No199:14s238:L01/10[lieu/S] ; No202:14s245:L07/13[lieu/S] ; No202:14s245:L18/12[lieu/S] ; No202:14s245:R19/2[lieu/S] ; No188:14s227:R14/11[lieu/S]	kept
+276	loin	T	1		own	v5	423s259:C8/4[loin/P]	not_audited
+280	l'on	P	4		own	v61	No200:14s240:L10/11[l'on/T] ; No201:14s243:L21/11[l'on/T] ; No202:14s244:L17/3[l'on/T] ; No202:14s244:L17/7[l'on/T]	kept
+281	Londres	S	3		own	P188	No188:14s227:R07/2[Londres/S] ; No188:14s227:R11/7[Londres/S] ; No188:14s227:R14/13[Londres/S]	kept
+282	long-	T	2	rances	own	v5+v61	423s254:A3/1[-rances/T] ; No201:14s243:R02/15[long-/T]	not_audited
+284	lors-	T	1		own	v61	No200:14s241:L04/12[lors-/T]	not_audited
+284a	Lor-	T	1		own	own62	No199:14s238:L02/9[Lor-/T]	not_audited
+301	lui	S	24		own	own62+v5+v61	423s253:L03/8[lui/S] ; 423s253:L15/11[lui/S] ; 423s253:L16/9[lui/S] ; 423s254:A1/9[lui/S] ; 423s254:A3/3[lui/S] ; 423s254:A5/8[lui/S] ; 423s243:H13/15[lui/P] ; 423s243:H15/4[lui/P] ; 423s243:H16/4[lui/P] ; 423s240:H01/7[lui/P] ; 423s240:H01/10[lui/P] ; No200:14s241:L18/11[lui/S] ; No201:14s242:L22/13[lui/S] ; No201:14s243:L19/9[lui/S] ; No201:14s243:R07/5[lui/S] ; No201:14s243:R08/5[lui/S] ; No202:14s244:L03/5[lui/S] ; No202:14s244:L07/8[lui/S] ; No202:14s244:L19/9[lui/S] ; No202:14s245:L08/9[lui/S] ; No202:14s245:L19/7[lui/S] ; No202:14s245:R02/4[underlined][lui/S] ; No202:14s245:R05/1[lui/S] ; No202:14s245:R11/11[underlined][lui/S]	kept
+301m	?	N	1		own	v61	No201:14s243:R06/10[?/N]	not_audited
+304	que	T	1		own	v5	423s254:A1/6[que/T]	not_audited
+316	-m	T	4	ble|u	own	P188+v5	423s243:H17/12[-ble-/T] ; 423s219:H05/11[u-/T] ; 423s219:H06/15[?/N] ; No188:14s227:R02/7[-m/P]	not_audited
+317	m'	S	8		own	own62+v5+v61	423s253:L02/5[m'/S] ; 423s253:L10/2[m'/S] ; 423s254:A1/2[m'/S] ; 423s259:C2/1[-tal/X] ; No200:14s241:L04/5[m'/S] ; No201:14s242:L08/4[m'/S] ; No201:14s242:L14/9[m'/S] ; No202:14s245:R09/11[m'/T]	kept
+318	ma	S	8		own	P188+own62+v5+v61	423s253:L04/12[ma/S] ; 423s253:R04/7[-ma-/S] ; 423s243:H18/3[ma/P] ; No207:14s252:L10/16[ma/T] ; No202:14s244:L04/6[ma/T] ; No199:14s238:L09/5[ma-/P] ; No188:14s227:R02/5[-ma-/S] ; No188:14s227:R04/6[-ma-/S]	kept
+320	me-	S	17	m|mi	own	P188+own62+v5+v61	423s259:C6/12[me-/T] ; 423s243:H07/10[me-/T] ; 423s243:H09/11[me/P] ; 423s243:H10/12[Mi-/T] ; 423s243:H12/7[me/P] ; 423s219:H03/9[Me-/T] ; No200:14s241:L06/12[me/P] ; No201:14s242:L21/10[me/P] ; No201:14s243:R15/6[-me/P] ; No202:14s244:L04/2[me/P] ; No202:14s244:L11/6[-m-/P] ; No202:14s244:L13/2[me/P] ; No202:14s244:L19/2[mé-/P] ; No202:14s245:R10/7[underlined][me/P] ; No202:14s245:R12/11[me/P] ; No202:14s245:R15/11[underlined][me/P] ; No188:14s227:R15/7[mé-/S]	kept
+321	mi-	P	5	ha	own	v5+v61	423s243:H10/13[-ha-/T] ; 423s240:H02/12[mi-/T] ; 423s219:H10/16[?/N] ; No207:14s252:L07/16[-mi-/T] ; No207:14s252:L11/13[-mi-/T]	kept
+322	mo-	P	3		own	v5+v61	423s243:H10/3[mo-/T] ; 423s219:H03/4[Mo-/T] ; No201:14s243:R03/5[Mo-/T]	kept
+323	mu-	T	2	mum	own	v5+v61	423s219:H05/10[-mum/T] ; No201:14s243:R14/15[mu-/T]	not_audited
+324	Madame	T	1		own	v61	No200:14s240:L21/9[Madame/T]	not_audited
+326	nomm-	T	1		own	v5	423s243:H10/11[nomm-/T]	not_audited
+327	Majesté	P	5	mte	own	v5+v61	423s243:H04/6[Mté/P] ; 423s243:H15/14[Majesté/P] ; 423s243:H18/1[Majesté/P] ; No200:14s240:L04/3[Majesté/T] ; No207:14s252:L09/10[Majesté/T]	kept(out of run, protected)
+328	main	P	4		own	v5+v61	423s259:C8/11[main/P] ; No200:14s240:L22/14[main/P] ; No200:14s241:L19/4[main/P] ; No201:14s242:L04/8[main/P]	kept
+330	?	N	1		own	v5	423s243:H06/7[?/N]	not_audited
+360	mainten-	P	3		own	own62+v61	No200:14s240:L02/5[mainten-/T] ; No201:14s243:L07/8[mainten-/T] ; No202:14s245:L10/4[mainten-/T]	kept
+361	mais	S	13		own	own62+v5+v61	423s253:L13/11[mais/S] ; 423s258:B2/2[mais/S] ; 423s243:H12/5[mais/P] ; No200:14s241:L11/5[mais/S] ; No200:14s241:L14/7[mais/S] ; No200:14s241:L18/8[mais/S] ; No200:14s241:R04/10[mais/S] ; No201:14s243:L03/2[mais/S] ; No207:14s252:L10/7[mais/S] ; No202:14s245:L09/11[mais/S] ; No202:14s245:L15/13[mais/S] ; No202:14s245:R03/11[mais/S] ; No202:14s245:R12/7[underlined][mais/S]	kept
+362	maison	S	5		own	v61	No200:14s240:L08/9[maison/S] ; No200:14s240:L09/8[maison/S] ; No200:14s240:L25/13[maison/S] ; No200:14s241:L14/13[maison/S] ; No200:14s241:L25/15[maison/S]	kept
+363	Maîtres	T	1		own	v5	423s259:C5/7[Maîtres/P]	not_audited
+364	Mai	T	1		own	own62	No202:14s245:L06/1[Mai/T]	not_audited
+365	malheur-	T	1		own	v61	No201:14s243:L10/4[malheur-/T]	not_audited
+366	malgré	P	2		own	v61	No200:14s241:L01/13[malgré/T] ; No201:14s243:R17/3[malgré/T]	kept
+368	mandé	S	4	man	own	P188+own62+v5+v61	423s243:H17/8[man-/T] ; No201:14s243:R14/2[mandé/T] ; No199:14s238:L03/11[mandé/T] ; No188:14s227:R09/9[mandé/S]	kept
+371	manifeste	P	2		own	v61	No201:14s242:L13/11[manifeste/T] ; No202:14s244:L18/13[manifeste/T]	kept
+374	-obé-	T	1		own	v5	423s258:B3/4[-obé-/T]	not_audited
+375	Maréchal	T	1		own	v5	423s253:R12/7[Maréchal/P]	not_audited
+377	mari-	S	6	oient	own	v5+v61	423s259:C5/13[-oient/T] ; No200:14s240:L01/6[mari-/S] ; No200:14s240:L12/3[mari-/S] ; No200:14s240:L20/15[mari-/S] ; No200:14s240:L21/14[Mari-/S] ; No200:14s241:L25/11[mari-/S]	kept
+378b	mari-	T	1		own	v61	No200:14s240:L15/13[mari-/T]	not_audited
+380	marqu-	T	1		own	P188	No188:14s227:R15/1[marqu-/P]	not_audited
+383	-ni-	T	1		own	v5	423s243:H14/7[-ni-/T]	not_audited
+400	médiat-	T	1		own	own62	No199:14s238:L15/2[médiat-/T]	not_audited
+403	meilleur	T	1		own	v61	No201:14s243:L20/4[meilleur/T]	not_audited
+404	mêl-	P	2		own	v61	No201:14s243:L21/1[mêl-/T] ; No202:14s244:L13/8[mêl-/T]	kept
+406	Membre	P	5		own	own62+v5+v61	423s240:H03/6[Membre/P] ; No207:14s252:L02/10[membre/T] ; No207:14s252:L07/3[membre/T] ; No207:14s252:L08/13[membre/T] ; No202:14s245:L02/10[membre/P]	kept
+407	même	S	21		own	own62+v5+v61	423s253:L10/9[même/S] ; 423s253:L16/4[même/S] ; 423s253:R02/10[même/S] ; 423s258:B2/5[même/S] ; 423s243:H01/14[même/P] ; 423s243:H12/10[même/P] ; No200:14s240:L12/14[même/S] ; No200:14s241:L08/2[même/S] ; No200:14s241:L08/16[même/S] ; No200:14s241:L23/3[même/S] ; No200:14s241:L23/8[même/S] ; No201:14s243:L03/13[même/S] ; No201:14s243:L17/9[même/S] ; No201:14s243:R01/6[même/S] ; No201:14s243:R02/1[même/S] ; No202:14s244:L06/4[même/S] ; No202:14s244:L07/9[même/S] ; No202:14s245:L04/4[même/S] ; No202:14s245:L16/2[même/S] ; No202:14s245:R01/9[underlined][même/S] ; No202:14s245:R19/3[même/S]	kept
+410	-ments	T	1		own	own62	No202:14s245:L17/10[-ments/T]	not_audited
+411	-ment	S	41		own	P188+own62+v5+v61	423s253:L12/8[-ment/S] ; 423s253:R06/1[-ment/S] ; 423s253:R09/14[-ment/S] ; 423s253:R14/5[-ment/S] ; 423s253:R15/8[-ment/S] ; 423s254:A6/8[-ment/S] ; 423s267:D2/10[-ment/S] ; 423s243:H10/4[-ment/T] ; 423s243:H16/12[-ment/T] ; 423s243:H17/14[-ment/T] ; 423s219:H10/10[-ment/T] ; No200:14s240:L02/9[-ment/S] ; No200:14s240:L03/14[-ment/S] ; No200:14s240:L14/2[-ment/S] ; No200:14s240:L18/5[-ment/S] ; No200:14s240:L23/8[-ment/S] ; No200:14s241:L02/2[-ment/S] ; No200:14s241:L04/10[-ment/S] ; No200:14s241:L08/1[-ment/S] ; No200:14s241:L12/11[-ment/S] ; No200:14s241:L14/5[-ment/S] ; No200:14s241:L18/1[-ment/S] ; No201:14s242:L07/6[-ment/S] ; No201:14s242:L12/10[-ment/S] ; No201:14s242:L16/3[-ment/S] ; No201:14s242:L18/3[-ment/S] ; No201:14s243:L03/7[-ment/S] ; No201:14s243:L10/7[-ment/S] ; No201:14s243:L10/12[-ment/S] ; No201:14s243:R03/13[-ment/S] ; No201:14s243:R19/3[-ment/S] ; No207:14s252:L10/10[-ment/S] ; No207:14s252:L12/5[-ment/S] ; No202:14s244:L06/11[-ment/S] ; No202:14s244:L17/11[-ment/S] ; No199:14s238:L06/6[-ment/S] ; No199:14s238:L09/13[-ment/S] ; No188:14s227:R06/1[-ment/S] ; No188:14s227:R09/12[-ment/S] ; No188:14s227:R15/4[-ment/S] ; No188:14s227:R15/10[-ment/S]	kept
+412	mèn-	T	1		own	v61	No201:14s243:L07/13[mèn-/T]	not_audited
+413	ménag-	P	2		own	v61	No201:14s243:L14/1[ménag-/T] ; No202:14s244:L07/11[ménag-/T]	kept
+415	-mér-	T	1		own	v61	No207:14s252:L10/4[-mér-/T]	not_audited
+417	mérite	T	1		own	own62	No202:14s245:R06/14[mérite/T]	not_audited
+418	-mes	S	7		own	own62+v5+v61	423s253:L18/14[-mes/S] ; 423s253:R15/10[mes/S] ; 423s219:H01/16[-més/T] ; No200:14s241:L07/2[-mes/T] ; No201:14s242:L15/7[-mes/P] ; No199:14s238:L10/7[mes/T] ; No202:14s245:R10/4[-mes/T]	kept
+422	mesure	T	1		own	v61	No201:14s243:L17/12[mesure/T]	not_audited
+423	-mettre	T	2		own	own62+v5	423s259:C5/2[-mettre/T] ; No199:14s238:L14/4[?/X]	not_audited
+424	-met	S	2		own	P188+v61	No200:14s240:L25/3[-met/T] ; No188:14s227:R03/11[met/S]	kept
+426	mieux	T	3	mie	own	v5+v61	423s267:D9/9[mieux/P] ; 423s240:H04/1[?/N] ; No207:14s252:L02/15[-mie/T]	not_audited
+426b	-mi-	P	2		own	v61	No207:14s252:L05/3[-mi-/T] ; No207:14s252:L07/9[-mi-/T]	not_audited
+428	mille	T	1		own	v61	No202:14s244:L02/8[mille/T]	not_audited
+428a	mill-	P	2		own	v61	No200:14s240:L05/9[mill-/P] ; No200:14s240:L06/12[mill-/P]	not_audited
+430	-miné	T	2	nelle	own	own62+v5	423s243:H09/1[-nelle/T] ; No199:14s238:L10/2[-miné/T]	not_audited
+431	Ministère	S	7		own	own62+v5+v61	423s253:R06/4[Ministère/S] ; 423s253:R09/3[Ministère/S] ; 423s267:D4/9[Ministère/S] ; No201:14s242:L18/14[ministère/T] ; No201:14s243:R16/5[ministère/T] ; No202:14s244:L15/10[ministère/T] ; No199:14s238:L13/1[Ministère/S]	kept
+432	ministre	S	7		own	P188+v5+v61	423s253:L02/4[ministre/S] ; 423s253:L12/12[ministre/S] ; 423s219:H05/1[Ministre/P] ; No201:14s242:L12/14[ministre/S] ; No201:14s243:R06/9[ministre/S] ; No207:14s252:L04/10[ministre/S] ; No188:14s227:R17/8[ministre/S]	kept
+434	mon	T	2		own	v5	423s253:L06/1[mon/S] ; 423s267:D12/11[mon/S]	dropped(from S)
+435	monde	T	2	mis	own	v5	423s253:L09/4[monde/P] ; 423s259:C3/12[mis/P]	not_audited
+436	mission	P	2		own	own62+v61	No200:14s241:R04/5[mission/T] ; No199:14s238:L05/8[mission/T]	kept
+446	Je-	T	1		own	v5	423s253:R12/1[Je-/T]	not_audited
+448	?	N	2		own	v5+v61	423s243:H18/12[?/N] ; No201:14s243:R19/12[?/N]	not_audited
+450	moi	P	2		own	own62	No202:14s245:R08/8[moi/P] ; No202:14s245:R14/10[underlined][moi/P]	kept
+451	moins	P	3	moindre	own	own62+v61	No200:14s240:L23/6[moindre/T] ; No207:14s252:L05/10[moins/T] ; No199:14s238:L04/6[moins/P]	kept
+452	mois	P	2		own	own62+v61	No202:14s244:L05/2[mois/T] ; No202:14s245:L05/11[mois/T]	kept
+453	moment	T	1		own	v61	No200:14s241:L09/12[moment/T]	not_audited
+454	mon	S	4	mo	own	P188+own62+v5+v61	423s219:H10/9[mo-/T] ; No202:14s244:L18/5[mon/T] ; No202:14s245:R08/12[mon/P] ; No188:14s227:R10/1[mon/S]	kept
+456	Mr	S	19		own	P188+own62+v5+v61	423s253:L07/2[?/T] ; 423s253:R07/1[Mr/T] ; 423s243:H01/4[Mr/P] ; 423s243:H09/8[Mr/P] ; 423s240:H02/6[Mr/P] ; No200:14s240:L19/14[Mr/S] ; No200:14s241:L03/14[Mr/S] ; No200:14s241:L19/15[Mr/S] ; No200:14s241:R02/7[Mr/S] ; No201:14s243:L11/1[Mr/S] ; No201:14s243:R03/3[Mr/S] ; No201:14s243:R03/14[Mr/S] ; No202:14s244:L01/6[Mr/S] ; No202:14s244:L07/2[Mr/S] ; No199:14s238:L03/1[Mr/S] ; No199:14s238:L10/10[Mr/S] ; No202:14s245:L08/12[Mr/S] ; No202:14s245:R07/9[Mr/S] ; No188:14s227:R17/1[Mr/S]	kept
+457	mon-	T	1		own	v61	No200:14s240:L05/5[mon-/T]	not_audited
+460	mort	T	1		own	v61	No200:14s240:L16/10[mort/T]	not_audited
+463	moti-	T	1		own	v61	No201:14s242:L06/5[moti-/T]	not_audited
+464	mouvement	S	2		own	P188+v5	423s259:C4/2[mouvement/P] ; No188:14s227:R04/1[mouvement/S]	kept
+466	Mr	T	1		own	v61	No201:14s242:L09/5[Mr/T]	not_audited
+481	-n	P	12	en|te	own	own62+v5+v61	423s254:A6/5[-te-/T] ; 423s267:D2/1[?/N] ; 423s243:H05/3[?/N] ; No201:14s242:L08/6[-en-/P] ; No201:14s242:L10/8[-en-/P] ; No201:14s243:L02/14[-n/X] ; No201:14s243:L08/6[-en-/P] ; No201:14s243:R04/6[-en-/P] ; No199:14s238:L02/13[-n/P] ; No199:14s238:L19/1[underlined][-n-/P] ; No202:14s245:L09/7[-n/P] ; No202:14s245:L11/9[-n-/P]	kept
+482	n'	S	8		own	own62+v5+v61	423s253:L03/15[n'/S] ; 423s267:D5/10[n'/S] ; 423s243:H14/9[n'/P] ; 423s243:H14/15[n'/P] ; No200:14s240:L09/13[n'/S] ; No200:14s240:L22/16[n'/S] ; No202:14s244:L02/13[n'/S] ; No202:14s245:L13/9[n'/S]	kept
+483	-na	P	9	ni|regna	own	v5+v61	423s253:L13/3[-na/T] ; 423s253:R02/3[-na/T] ; 423s259:C7/1[-na-/T] ; 423s267:D8/2[-ni-/T] ; 423s243:H06/2[Re-gna-/T] ; 423s243:H14/8[-na/T] ; 423s240:H02/9[-na/T] ; No201:14s243:L15/6[-na-/T] ; No202:14s244:L12/5[-na/T]	kept
+484	-né	S	32	nee|nou	own	P188+own62+v5+v61	423s253:L01/3[-né/T] ; 423s253:L08/10[nou-/T] ; 423s253:L14/9[-ne/T] ; 423s259:C4/9[ne/X] ; 423s243:H01/3[-né/T] ; 423s243:H07/11[-née/T] ; 423s240:H02/14[-ne/T] ; 423s219:H09/4[ne/P] ; 423s219:H09/14[-né/T] ; No200:14s240:L17/8[underlined][ne/P] ; No200:14s241:L17/12[ne/P] ; No201:14s242:L08/3[ne/S] ; No201:14s242:L11/13[-ne/P] ; No201:14s243:L02/3[-né-/P] ; No201:14s243:L05/4[ne/S] ; No201:14s243:L10/9[-ne-/P] ; No201:14s243:L20/12[ne/S] ; No201:14s243:L21/12[ne/S] ; No201:14s243:R08/11[ne/S] ; No201:14s243:R11/3[ne/S] ; No202:14s244:L07/10[ne/S] ; No202:14s244:L08/11[ne/S] ; No202:14s244:L10/3[ne/S] ; No202:14s244:L13/6[ne/S] ; No202:14s244:L19/12[ne/S] ; No199:14s238:L18/9[ne/S] ; No199:14s238:L20/9[ne/S] ; No202:14s245:L03/5[-ne-/S] ; No202:14s245:L10/1[ne/S] ; No202:14s245:R02/2[underlined][ne/S] ; No202:14s245:R11/10[underlined][ne/S] ; No188:14s227:R08/4[ne/S]	kept
+485	-ni	P	9		own	own62+v5+v61	423s253:L05/13[-ni/T] ; 423s253:L13/2[-ni-/T] ; 423s253:R08/5[-ni-/T] ; 423s254:A3/13[-ni-/T] ; No200:14s240:L14/5[-ni-/P] ; No201:14s243:L07/6[-ni-/P] ; No201:14s243:R15/1[-ni/P] ; No202:14s245:L05/1[-ni-/P] ; No202:14s245:R02/14[underlined][ni/P]	kept
+486	-no-	T	2		own	v5+v61	423s219:H07/10[?/N] ; No207:14s252:L08/6[-no-/T]	not_audited
+487	nu-	S	4		own	own62+v5	423s253:R13/1[nu-/T] ; 423s242:F1/6[-nu-/S] ; 423s242:F2/9[-nu/S] ; No199:14s238:L18/15[underlined][nu-/T]	kept
+488	n'ai	T	1		own	v5	423s267:D2/14[n'ai/T]	not_audited
+501	n'est	T	3	pas	own	P188+v5+v61	423s258:B1/3[pas/T] ; No207:14s252:L10/1[n'est/T] ; No188:14s227:R02/11[n'est/S]	dropped(from S)
+506	Naples	T	1		own	v61	No201:14s242:L04/4[Naples/T]	not_audited
+507	Nation-	S	10		own	P188+v61	No201:14s242:L05/9[Nation-/P] ; No201:14s242:L11/5[Nation-/P] ; No201:14s242:L14/3[Nation-/P] ; No201:14s242:L17/11[Nation-/P] ; No201:14s242:L20/13[Nation-/P] ; No201:14s243:L07/1[Nation/P] ; No201:14s243:L14/4[Nation/P] ; No201:14s243:L16/12[Nation-/P] ; No201:14s243:R06/3[Nation-/P] ; No188:14s227:R15/12[Nation/S]	kept
+508	nature-	P	2		own	v61	No200:14s241:L11/10[nature-/P] ; No200:14s241:L24/7[nature/P]	kept
+510	neanmoins	T	1		own	v5	423s253:L11/10[neanmoins/P]	not_audited
+512	nécessaire	T	1		own	own62	No202:14s245:L17/1[nécessaire/T]	not_audited
+514	négoci-	P	7		own	own62+v61	No200:14s240:L20/12[négoci-/P] ; No200:14s241:R06/3[négoci-/P] ; No201:14s243:R05/10[négoci-/P] ; No199:14s238:L02/5[négoci-/P] ; No199:14s238:L05/10[négoci-/P] ; No199:14s238:L16/13[négoci-/P] ; No199:14s238:L19/10[négoci-/P]	kept
+515	-ner	S	2		own	v5	423s253:L09/8[-ner/S] ; 423s253:L13/9[-ner/S]	kept
+520	-ni	T	1		own	v61	No202:14s244:L14/12[-ni/T]	not_audited
+521	-ir	T	1		own	v61	No200:14s240:L13/3[-ir/T]	not_audited
+526	nom	P	4		own	own62+v5+v61	423s253:R12/10[nom/P] ; 423s219:H01/15[nom-/T] ; No202:14s244:L11/5[-nom-/T] ; No202:14s245:L12/4[nom/T]	kept
+527	nombre	T	1		own	v61	No207:14s252:L09/4[nombre/T]	not_audited
+528	nomm-	T	1		own	own62	No202:14s245:R09/5[nomm-/T]	not_audited
+537a	-now-	T	2	no	own	v61	No201:14s242:L09/10[-now-/T] ; No207:14s252:L08/15[-no-/T]	not_audited
+538	notion	S	3		own	own62+v5	423s267:D3/4[notion/S] ; 423s267:D6/2[?/X] ; No199:14s238:L10/8[notion/T]	kept
+540	notre	T	1		own	P188	No188:14s227:R04/2[notre/S]	not_audited
+543	nouvelle	S	5	velle|velles	own	P188+own62+v5	423s253:L03/3[-velles/P] ; 423s253:L08/11[-velle/S] ; No202:14s245:L04/11[nouvelle/P] ; No188:14s227:R13/5[nouvelle/S] ; No188:14s227:R16/7[nouvelle/S]	kept
+546	-nt	P	6	gnan|t	own	own62+v5+v61	423s259:C6/3[-nt/T] ; 423s243:H06/3[-gnan-/T] ; 423s243:H13/12[-t-/T] ; No201:14s243:L05/8[-nt/T] ; No201:14s243:L15/7[-nt/T] ; No199:14s238:L06/1[-nt/P]	kept(out of run, protected)
+550	?	N	2		own	P188+v61	No201:14s243:R19/13[?/N] ; No188:14s227:R20/4[?/N]	not_audited
+557	?	N	2		own	own62	No202:14s245:R19/13[?/N] ; No202:14s245:R20/4[?/N]	not_audited
+572	-lo-	T	6	o	own	P188+own62+v5+v61	423s267:D4/4[-lo-/T] ; No200:14s241:L15/6[-o-/T] ; No202:14s244:L14/10[-o-/T] ; No199:14s238:L14/3[?/X] ; No199:14s238:L17/5[?/X] ; No188:14s227:R16/3[-lo-/P]	dropped(from P)
+582	-noi-	T	2		own	v5+v61	423s253:L14/8[-noi-/T] ; No200:14s241:L23/6[-noî-/T]	dropped(from P)
+586	-som-	T	2		own	v61	No200:14s240:L17/3[-som-/P] ; No200:14s241:L23/1[-som-/P]	dropped(from P)
+587	on	S	22	possi	own	own62+v5+v61	423s267:D2/4[?/N] ; 423s267:D13/7[possi-/T] ; 423s243:H07/3[?/N] ; 423s219:H09/3[on/P] ; No200:14s240:L13/16[-on/P] ; No200:14s240:L19/9[on/P] ; No200:14s240:L22/12[-on/P] ; No200:14s241:L22/5[?/X] ; No201:14s242:L14/8[on/S] ; No201:14s242:L18/8[on/S] ; No201:14s242:L22/12[on/S] ; No201:14s243:L18/11[-on/P] ; No201:14s243:R11/12[on/S] ; No201:14s243:R13/1[on/S] ; No202:14s244:L13/1[on/S] ; No202:14s244:L15/8[-on/P] ; No199:14s238:L07/9[on/P] ; No199:14s238:L12/5[-on/P] ; No199:14s238:L15/14[on/P] ; No202:14s245:R10/6[underlined][on/P] ; No202:14s245:R14/13[underlined][on/P] ; No202:14s245:R16/10[on/P]	kept
+588	-op-	T	2	pera	own	P188+v5	423s219:H05/5[-pera/T] ; No188:14s227:R08/8[-op-/P]	not_audited
+601	or-	P	3	no	own	own62+v5+v61	423s240:H03/8[-no-/T] ; No201:14s243:L07/4[or-/T] ; No202:14s245:L04/12[or-/T]	kept
+604	ou	S	9		own	v5+v61	423s253:L11/6[ou/S] ; 423s253:R11/10[ou/S] ; 423s259:C1/4[où/S] ; 423s259:C7/9[ou/S] ; 423s219:H10/11[où/P] ; No200:14s241:L18/4[ou/S] ; No201:14s242:L13/8[ou/S] ; No201:14s243:L04/12[ou/S] ; No201:14s243:R01/13[ou/S]	kept
+611	obéi-	T	1		own	v61	No201:14s243:L08/10[obéi-/T]	not_audited
+613	objet	S	4		own	own62+v5+v61	423s253:L10/8[objet/S] ; 423s267:D13/12[objet/S] ; No200:14s241:R04/1[objet/S] ; No199:14s238:L05/5[objet/T]	kept
+615	observer	P	3	ob	own	own62+v5+v61	423s219:H01/5[ob-/T] ; No201:14s243:L01/2[observer/T] ; No202:14s245:L04/8[observer/T]	kept
+617	obten-	P	3	obtenu	own	own62+v61	No200:14s241:L09/8[obten-/P] ; No200:14s241:R01/9[obten-/P] ; No199:14s238:L11/4[obtenu/T]	kept
+618	occasion	S	9		own	own62+v5+v61	423s253:L02/11[occasion/S] ; 423s253:L12/2[occasion/S] ; 423s254:A3/10[occasion/S] ; 423s240:H01/2[occasion/P] ; 423s219:H09/13[occasion-/T] ; No200:14s241:L04/8[occasion/S] ; No201:14s242:L12/5[occasion/S] ; No201:14s243:R05/2[occasion/S] ; No199:14s238:L07/13[occasion/P]	kept
+622	Oel-	T	1		own	v5	423s219:H03/15[Oel-/T]	not_audited
+623	offens-	T	1		own	v61	No201:14s242:L15/10[offens-/T]	not_audited
+625b	offici-	T	1		own	v61	No201:14s243:R03/11[offici-/T]	not_audited
+627	-ois	P	2		own	P188+v61	No200:14s241:L05/2[-ois/T] ; No188:14s227:R08/6[-ois/P]	kept
+630	-oit	S	13	doit|roit|toit	own	own62+v5+v61	423s253:L14/13[-doit/S] ; 423s253:L17/2[-toit/S] ; 423s253:L17/7[-roit/S] ; No200:14s241:L13/15[-oit/S] ; No200:14s241:L16/10[-oit/S] ; No200:14s241:L21/3[-oit/S] ; No201:14s242:L20/8[-oit/S] ; No201:14s242:L21/3[-oit/S] ; No201:14s243:L01/8[-oit/S] ; No201:14s243:L03/5[-oit/S] ; No201:14s243:L20/7[-oit/S] ; No201:14s243:R11/8[-oit/S] ; No202:14s245:R15/8[underlined][-oit/P]	kept
+632	-oient	T	1		own	v5	423s259:C4/11[-oient/T]	not_audited
+635	-o-	T	1		own	v5	423s219:H06/13[-o-/T]	not_audited
+636	ont	S	12		own	own62+v5+v61	423s254:A3/4[ont/S] ; 423s259:C4/4[ont/S] ; 423s219:H02/7[ont/P] ; No200:14s240:L06/1[-ont/P] ; No200:14s241:R06/6[ont/P] ; No200:14s241:R06/12[-ont/P] ; No201:14s243:L10/3[-ont/P] ; No207:14s252:L06/2[-ont/P] ; No199:14s238:L03/9[ont/P] ; No199:14s238:L07/12[ont/P] ; No202:14s245:L01/4[-ont/P] ; No202:14s245:R06/2[ont/P]	kept
+640	opinion	S	3		own	P188+v61	No200:14s240:L10/14[opinion/S] ; No200:14s240:L11/8[opinion/S] ; No188:14s227:R08/12[opinion/S]	kept
+641	opposé	T	1		own	v61	No200:14s241:L01/12[opposé/T]	not_audited
+642	ordinaire	T	1		own	v5	423s219:H03/12[ordinaire/P]	not_audited
+642b	ordina-	T	1		own	v61	No201:14s243:L06/4[ordina-/T]	not_audited
+644	ordre	P	5		own	own62+v61	No201:14s242:L07/2[ordre/T] ; No202:14s244:L04/11[ordre/T] ; No202:14s245:L09/13[ordre/P] ; No202:14s245:L14/8[ordre/P] ; No202:14s245:R01/13[underlined][ordre/P]	kept
+661	ouvert-	T	1		own	own62	No199:14s238:L19/6[ouvert-/T]	not_audited
+673	-p-	T	3	pe	own	v5+v61	423s253:R07/4[-pe-/T] ; 423s267:D1/2[?/T] ; No201:14s243:R12/8[-p-/T]	not_audited
+674	pa-	S	7		own	own62+v61	No200:14s240:L23/11[pa-/S] ; No200:14s241:L10/13[pa-/S] ; No200:14s241:L23/14[pa-/S] ; No201:14s243:R13/10[pa-/S] ; No202:14s245:L15/4[pa-/P] ; No202:14s245:R03/3[underlined][pa-/P] ; No202:14s245:R13/3[underlined][-pa-/P]	kept
+676	-pe-	P	2		own	v5+v61	423s267:D4/5[-pe-/T] ; No200:14s240:L14/3[pé-/T]	kept
+678	-pi-	S	4		own	P188+own62+v61	No201:14s243:R13/11[-pi-/T] ; No202:14s245:L15/5[-pi-/P] ; No202:14s245:R03/4[underlined][-pi-/P] ; No188:14s227:R17/2[Pi-/S]	kept
+680	-po-	T	1		own	own62	No202:14s245:L03/8[-po-/T]	not_audited
+681	pu	T	1		own	v61	No202:14s244:L03/4[pu/T]	not_audited
+684	pli-	P	2		own	v61	No200:14s241:L16/14[pli-/T] ; No201:14s243:L02/2[-pli-/T]	kept
+685	-plo-	S	3		own	P188+v5+v61	423s253:R04/6[-plo-/T] ; No201:14s243:R15/5[-plô-/T] ; No188:14s227:R04/5[-plo-/S]	kept
+688	pré-	T	1		own	own62	No202:14s245:R06/3[pré-/T]	not_audited
+700	pri-	P	2		own	v61	No201:14s243:R15/9[pri-/T] ; No202:14s244:L19/3[pri-/T]	kept
+701	-pro-	P	2		own	own62+v61	No200:14s241:L07/14[-pro-/T] ; No199:14s238:L20/10[pro-/T]	kept
+713	paix	T	1		own	v5	423s253:R11/9[paix/P]	not_audited
+714	par	S	10		own	P188+own62+v5+v61	423s240:H02/2[par/P] ; No200:14s240:L24/14[par/T] ; No201:14s242:L07/1[par/P] ; No201:14s242:L16/7[par/P] ; No201:14s243:L01/3[par/P] ; No202:14s244:L03/2[par/P] ; No199:14s238:L16/1[par/P] ; No199:14s238:L18/6[par/P] ; No202:14s245:L14/13[par/P] ; No188:14s227:R07/11[par/S]	kept
+722	parce_que	T	1		own	v61	No200:14s240:L25/5[parce_que/T]	not_audited
+723	par_ce	T	1		own	v5	423s267:D8/8[par_ce/T]	not_audited
+724	pareil-	T	1		own	v61	No207:14s252:L11/6[pareil-/T]	not_audited
+726	Paris	T	1		own	v61	No201:14s243:R12/3[Paris/T]	not_audited
+727	Parlement	T	1		own	v61	No200:14s240:L04/9[Parlement/T]	not_audited
+728	parle	P	4	parl	own	own62+v5+v61	423s254:A5/9[parl-/T] ; No200:14s240:L18/14[parle/P] ; No201:14s242:L12/7[parle/P] ; No202:14s245:R16/11[parle/P]	kept
+731	paroî-	T	2	qu'il	own	v5+v61	423s267:D8/9[qu'il/T] ; No200:14s241:L02/10[paroî-/T]	not_audited
+732	part	P	5		own	v5+v61	423s253:L05/8[part/P] ; 423s243:H03/7[part/P] ; 423s243:H18/4[part/P] ; No207:14s252:L10/17[part/T] ; No202:14s244:L09/1[part-/T]	kept
+733	parti	S	5		own	P188+v5+v61	423s253:R12/12[parti/P] ; 423s219:H08/14[parti-/T] ; No201:14s242:L21/14[parti/T] ; No201:14s243:L20/5[parti/X] ; No188:14s227:R03/1[parti/S]	kept
+737	particulière-	S	4	particul	own	P188+own62+v61	No201:14s242:L18/2[particulière-/T] ; No202:14s245:L01/1[particulière-/T] ; No202:14s245:R06/8[particul-/T] ; No188:14s227:R14/5[particulière/S]	kept
+740	parvenu	T	2	par	own	own62+v5	423s267:D6/8[par-/T] ; No199:14s238:L09/1[parvenu/T]	not_audited
+741	pas	S	18	un	own	P188+own62+v5+v61	423s258:B1/4[un/T] ; 423s267:D3/1[pas/S] ; 423s267:D5/13[pas/S] ; 423s243:H14/11[pas/P] ; 423s243:H15/2[pas/P] ; No200:14s240:L23/3[pas/T] ; No201:14s242:L08/9[pas/P] ; No201:14s243:L20/13[pas/P] ; No201:14s243:R01/1[pas/P] ; No201:14s243:R08/12[pas/P] ; No207:14s252:L10/2[pas/P] ; No202:14s244:L07/12[pas/P] ; No202:14s244:L08/13[pas/P] ; No202:14s244:L19/14[pas/P] ; No202:14s245:L10/3[pas/S] ; No202:14s245:R02/3[underlined][pas/S] ; No202:14s245:R11/13[underlined][pas/S] ; No188:14s227:R02/12[pas/S]	kept
+742	pass-	P	2		own	v61	No201:14s243:L02/9[pass-/T] ; No202:14s244:L05/3[pass-/T]	kept
+744	promi-	T	1		own	v5	423s253:L15/13[promi-/T]	not_audited
+745	payé	T	1		own	v61	No200:14s240:L06/2[payé/T]	not_audited
+750	-pens-	T	1		own	P188	No188:14s227:R03/6[-pens-/T]	not_audited
+758	personnes	T	2	per	own	v5+v61	423s243:H06/13[per-/T] ; No200:14s241:R04/12[personnes/T]	not_audited
+761	Petersbourg	S	2		own	P188	No188:14s227:R02/9[Petersbourg/S] ; No188:14s227:R06/10[Petersbourg/S]	kept
+763	peu	S	4		own	own62+v61	No200:14s240:L24/7[peu/S] ; No200:14s241:R01/7[peu-/P] ; No200:14s241:R03/4[peu/S] ; No202:14s245:R19/5[peu/S]	kept
+766	peut	S	4		own	v61	No200:14s240:L17/9[peut/S] ; No200:14s241:L08/11[peut/S] ; No200:14s241:L09/15[peut/S] ; No200:14s241:L11/13[peut/S]	kept
+767	Peut-être	P	2		own	v61	No200:14s240:L18/2[Peut-être/T] ; No201:14s243:L01/9[peut-être/T]	kept
+774	place	T	2	plac	own	own62+v61	No202:14s244:L14/4[plac-/T] ; No202:14s245:L14/1[place/T]	not_audited
+780	plaine-	T	1		own	v61	No202:14s244:L06/10[plaine-/T]	not_audited
+784	plus	S	4	plu	own	v5+v61	423s253:L12/6[plus/S] ; 423s259:C4/12[plus/S] ; 423s219:H05/8[plu-/T] ; No200:14s241:L17/9[plus/S]	kept
+784a	plu	T	1		own	v61	No202:14s244:L03/11[plu/T]	not_audited
+787	plutôt	S	2		own	P188+v61	No201:14s243:L13/13[plutôt/T] ; No188:14s227:R09/3[plutôt/S]	kept
+788	point	S	3		own	P188+own62+v61	No200:14s241:L05/4[point/T] ; No202:14s245:L13/11[point/P] ; No188:14s227:R19/7[point/S]	kept
+800	politique	T	1		own	v61	No202:14s244:L13/11[politique/T]	not_audited
+802	Pologne	S	2		own	v5	423s254:A4/12[Pologne/S] ; 423s267:D10/11[Pologne/S]	kept
+804	-pport	T	4	port|porter	own	P188+own62+v61	No200:14s241:L22/2[porter/T] ; No202:14s244:L18/7[-pport/T] ; No202:14s245:R07/6[-port-/T] ; No188:14s227:R10/4[-pport/P]	dropped(from P)
+805	Porte	P	2		own	own62	No199:14s238:L14/14[Porte/P] ; No199:14s238:L20/8[Porte/P]	kept
+806	position	T	1		own	P188	No188:14s227:R06/4[position/S]	not_audited
+811	-b-	T	1		own	v5	423s267:D13/8[-b-/T]	not_audited
+814	pour	S	28		own	P188+own62+v5+v61	423s253:L05/2[pour/S] ; 423s253:L09/9[pour/S] ; 423s253:L11/3[pour/S] ; 423s253:R04/14[pour/S] ; 423s253:R15/4[pour/S] ; 423s267:D9/6[pour-/S] ; 423s267:D13/10[pour/S] ; 423s243:H05/10[pour/P] ; No200:14s240:L04/5[pour/S] ; No200:14s240:L12/15[pour/S] ; No200:14s240:L13/9[pour/S] ; No200:14s241:L02/12[pour/S] ; No200:14s241:L08/7[pour/S] ; No200:14s241:L21/15[pour/S] ; No200:14s241:L22/7[pour/S] ; No207:14s252:L02/16[pour/S] ; No207:14s252:L04/7[pour/S] ; No207:14s252:L05/11[pour/S] ; No207:14s252:L11/1[pour/S] ; No202:14s244:L04/5[pour/S] ; No199:14s238:L03/12[pour/S] ; No199:14s238:L08/10[pour/S] ; No199:14s238:L18/14[underlined][pour/S] ; No202:14s245:L14/2[pour/S] ; No202:14s245:L16/6[pour/S] ; No188:14s227:R02/8[pour/S] ; No188:14s227:R11/8[pour/S] ; No188:14s227:R13/10[pour/S]	kept
+815	pour_ce_qui	T	1		own	v61	No201:14s242:L17/14[pour_ce_qui/T]	not_audited
+817	pourr-	S	3	pour	own	v5+v61	423s253:L17/6[pour-/P] ; No200:14s241:L13/14[pourr-/S] ; No200:14s241:L21/2[pourr-/S]	kept
+820	poursui-	T	1		own	v61	No200:14s241:L11/2[poursui-/T]	not_audited
+821	pourtant	T	1		own	own62	No199:14s238:L17/14[pourtant/T]	not_audited
+822c	pourvu	T	1		own	own62	No199:14s238:L17/13[pourvu/T]	not_audited
+825	pouvoir	T	2	pouv	own	v5	423s253:L06/7[pouvoir/S] ; 423s259:C5/12[pouv-/S]	not_audited
+826	préalable	T	1		own	v5	423s253:R06/2[préalable/T]	not_audited
+830	précisé-	T	1		own	own62	No199:14s238:L06/5[précisé-/T]	not_audited
+832	préjudic-	T	1		own	v61	No201:14s243:R02/6[préjudic-/T]	not_audited
+833	Pce	T	1		own	v5	423s267:D7/10[Pce/P]	not_audited
+834	premier	P	4	premi|premiere	own	own62+v5+v61	423s253:R08/13[premi-/P] ; No207:14s252:L09/7[première/T] ; No202:14s245:L06/13[premier/P] ; No202:14s245:L10/8[premier/P]	kept
+835	prendr-	T	2	pren	own	v61	No201:14s242:L22/1[prendr-/T] ; No201:14s243:L18/2[pren-/T]	not_audited
+838	pré-	T	4	pres	own	v5+v61	423s253:L18/12[-pres/T] ; No200:14s240:L17/2[pré-/P] ; No200:14s241:L22/15[pré-/P] ; No202:14s244:L04/3[pré-/P]	dropped(from P)
+840	present	S	3		own	P188+v5+v61	423s243:H14/12[present/P] ; No200:14s241:L20/10[présent-/T] ; No188:14s227:R19/4[présent/S]	kept
+842a	presqu'	T	1		own	v61	No201:14s242:L15/9[presqu'/T]	not_audited
+844	présum-	T	1		own	v5	423s267:D11/3[présum-/T]	not_audited
+846	préten-	P	7	praeten|pretend|pretent	own	v5+v61	423s259:C9/5[sub][prétent-/T] ; 423s267:D2/5[?/N] ; 423s243:H08/9[prétend/P] ; 423s219:H06/11[praeten-/T] ; No200:14s240:L19/10[préten-/P] ; No200:14s241:R05/5[préten-/P] ; No201:14s242:L18/9[préten-/P]	kept
+848	prévenu	T	1		own	v61	No201:14s242:L14/12[prévenu/T]	not_audited
+850	preuve	P	3		own	v5	423s254:A4/3[preuve/P] ; 423s243:H03/3[preuve/P] ; 423s243:H13/8[preuve/P]	kept
+852	pri-	T	1		own	v5	423s243:H17/1[pri-/T]	not_audited
+853	Prince	S	6	pce	own	v5+v61	423s243:H05/1[Pce/P] ; No200:14s240:L14/14[Prince/S] ; No200:14s240:L21/4[Prince/S] ; No201:14s242:L01/6[Prince/S] ; No201:14s242:L06/14[Prince/S] ; No201:14s242:L09/7[Prince/S]	kept
+854	Princesse	S	3		own	v61	No200:14s240:L01/9[Princesse/S] ; No200:14s240:L07/4[Princesse/S] ; No200:14s240:L09/1[Princesse/S]	kept
+856	-pris	T	1		own	v61	No201:14s242:L21/11[-pris/T]	not_audited
+861d	pro-	T	1		own	own62	No202:14s245:L12/6[pro-/T]	not_audited
+865	pro-	T	1		own	v5	423s253:L18/11[sub][pro-/T]	not_audited
+866	projet	S	6		own	v61	No200:14s240:L19/3[projet/S] ; No200:14s240:L24/1[projet/S] ; No200:14s241:L25/9[projet/S] ; No207:14s252:L03/7[projet/S] ; No202:14s244:L05/8[projet/S] ; No202:14s244:L09/12[projet/S]	kept
+871	propos	T	1		own	v61	No202:14s244:L20/3[propos/T]	not_audited
+878	Prusse	S	15	se	own	P188+own62+v5+v61	423s243:H09/6[-se/T] ; No200:14s240:L06/8[Prusse/S] ; No200:14s240:L21/7[Prusse/S] ; No200:14s241:L02/8[Prusse/S] ; No200:14s241:L06/1[Prusse/S] ; No200:14s241:L09/6[Prusse/S] ; No200:14s241:L13/13[Prusse/S] ; No200:14s241:L21/11[Prusse/S] ; No201:14s242:L07/14[Prusse/S] ; No201:14s243:L16/2[Prusse/S] ; No201:14s243:R16/2[Prusse/S] ; No199:14s238:L11/13[Prusse/S] ; No199:14s238:L15/9[Prusse/S] ; No202:14s245:R18/8[Prusse/S] ; No188:14s227:R12/11[Prusse/S]	kept
+878c	pru-	P	2		own	v61	No201:14s242:L19/11[pru-/T] ; No201:14s243:R18/4[pru-/T]	not_audited
+880	pû	T	1		own	v5	423s267:D6/7[pû/T]	not_audited
+881	publi-	T	1		own	v5	423s253:R10/11[publi-/T]	not_audited
+883	puis	T	1		own	own62	No202:14s245:R09/3[puis/T]	not_audited
+884	puisque	S	4	puisqu'	own	v5+v61	423s253:L14/10[puisqu'/T] ; No200:14s240:L08/13[puisque/S] ; No200:14s240:L19/8[puisque/S] ; No202:14s244:L13/12[puisque/S]	kept
+884b	puis-	T	1		own	v61	No200:14s240:L14/9[puis-/T]	not_audited
+885	puisse	P	2		own	v5+v61	423s240:H01/4[puisse/P] ; No201:14s242:L17/4[puisse/T]	kept
+888	pû	T	3		own	v5	423s253:L09/14[pû/S] ; 423s267:D11/9[pu/S] ; 423s243:H15/3[pû/P]	dropped(from S)
+994	?	N	1		own	own62	No202:14s245:R20/3[?/N]	not_audited
+1010	-cki	T	5		own	v5+v61	423s253:R12/4[-cki/T] ; 423s254:A6/13[?/N] ; 423s240:H05/7[?/N] ; 423s219:H07/13[-cki/T] ; No201:14s243:R19/9[?/N]	dropped(from P)
+1010d	-cki	T	1		own	v61	No200:14s241:R07/8[-cki/T]	not_audited
+1011	Potzdam	T	1		own	v61	No201:14s242:L01/15[Potzdam/T]	not_audited
+1018	qu'	P	9		own	own62+v5+v61	423s259:C4/7[qu'/P] ; No200:14s241:L16/3[qu'/T] ; No201:14s242:L15/14[qu'/P] ; No201:14s243:R02/13[qu'/P] ; No201:14s243:R10/9[qu'/P] ; No201:14s243:R14/7[qu'/P] ; No207:14s252:L06/11[qu'/P] ; No199:14s238:L04/10[qu'/P] ; No199:14s238:L16/4[qu'/P]	kept
+1021	que	S	88		own	P188+own62+v5+v61	423s253:L03/13[que/S] ; 423s253:L04/6[que/S] ; 423s253:L09/10[que/S] ; 423s253:L10/4[-que/S] ; 423s253:R01/14[que/S] ; 423s253:R04/9[-que/S] ; 423s253:R10/12[-que/S] ; 423s253:R13/12[que/S] ; 423s254:A1/7[?/T] ; 423s258:B2/6[que/S] ; 423s259:C5/9[que/S] ; 423s259:C8/5[que/S] ; 423s259:C9/3[que/S] ; 423s267:D7/6[que/S] ; 423s267:D9/3[que/S] ; 423s243:H03/8[que/P] ; 423s243:H10/6[que/P] ; 423s243:H11/2[que/P] ; 423s243:H15/12[que/P] ; 423s240:H01/14[que/P] ; 423s240:H02/10[que/P] ; 423s219:H02/3[que/P] ; 423s219:H03/14[que/P] ; No200:14s240:L01/11[-que/S] ; No200:14s240:L04/13[que/S] ; No200:14s240:L09/9[que/S] ; No200:14s240:L10/6[que/S] ; No200:14s240:L12/1[que/S] ; No200:14s240:L14/12[que/S] ; No200:14s240:L16/7[que/S] ; No200:14s240:L17/13[que/S] ; No200:14s240:L19/13[que/S] ; No200:14s240:L22/9[que/S] ; No200:14s240:L23/15[que/S] ; No200:14s241:L02/4[que/S] ; No200:14s241:L03/13[que/S] ; No200:14s241:L04/13[-que/S] ; No200:14s241:L09/2[que/S] ; No200:14s241:L13/3[que/S] ; No200:14s241:L14/8[que/S] ; No200:14s241:L20/7[que/S] ; No200:14s241:L23/12[que/S] ; No200:14s241:R03/14[que/S] ; No200:14s241:R05/7[que/S] ; No201:14s242:L02/8[que/S] ; No201:14s242:L02/13[-que-/S] ; No201:14s242:L09/4[que/S] ; No201:14s242:L11/1[que/S] ; No201:14s242:L14/13[que/S] ; No201:14s242:L16/6[que/S] ; No201:14s242:L18/12[que/S] ; No201:14s242:L19/5[que/S] ; No201:14s242:L20/9[que/S] ; No201:14s243:L01/11[que/S] ; No201:14s243:L03/11[que/S] ; No201:14s243:L09/9[que/S] ; No201:14s243:L11/10[que/S] ; No201:14s243:L12/10[que/S] ; No201:14s243:L15/11[que/S] ; No201:14s243:L20/2[que/S] ; No201:14s243:R03/2[que/S] ; No201:14s243:R08/2[-que/S] ; No201:14s243:R09/10[-que/S] ; No201:14s243:R16/3[que/S] ; No207:14s252:L10/9[-que-/S] ; No202:14s244:L06/6[que/S] ; No202:14s244:L09/9[que/S] ; No202:14s244:L13/9[que/S] ; No202:14s244:L17/13[que/X] ; No199:14s238:L11/9[que/S] ; No199:14s238:L18/1[que/S] ; No199:14s238:L18/13[underlined][que/S] ; No199:14s238:L19/4[que/S] ; No202:14s245:L02/8[que/S] ; No202:14s245:L10/5[que/S] ; No202:14s245:L11/3[que/S] ; No202:14s245:L13/1[que/S] ; No202:14s245:L19/10[que/S] ; No202:14s245:R01/8[underlined][que/S] ; No202:14s245:R09/1[que/S] ; No202:14s245:R12/9[que/S] ; No188:14s227:R01/5[que/S] ; No188:14s227:R05/8[que/S] ; No188:14s227:R09/7[que/S] ; No188:14s227:R10/10[que/S] ; No188:14s227:R11/12[que/S] ; No188:14s227:R17/6[que/S] ; No188:14s227:R18/12[-que/S]	kept
+1022	qui	S	22		own	P188+own62+v5+v61	423s253:L04/9[qui/S] ; 423s253:L15/9[qui/S] ; 423s253:R03/1[qui/S] ; 423s253:R09/15[qui/S] ; 423s254:A3/2[qui/S] ; 423s219:H09/11[qui/P] ; 423s219:H10/4[qui/P] ; No200:14s240:L05/4[qui/S] ; No200:14s240:L11/4[qui/S] ; No200:14s241:L24/5[qui/S] ; No200:14s241:R04/13[qui/S] ; No200:14s241:R06/5[qui/S] ; No201:14s243:L07/11[qui/S] ; No201:14s243:L19/5[qui/S] ; No207:14s252:L06/1[qui/S] ; No199:14s238:L07/11[qui/S] ; No202:14s245:L06/4[qui/P] ; No202:14s245:R02/11[underlined][qui/S] ; No202:14s245:R05/13[qui/S] ; No202:14s245:R06/12[qui/S] ; No188:14s227:R04/8[-que/X] ; No188:14s227:R17/10[qui/S]	kept
+1026	quand	T	1		own	v61	No200:14s241:L03/7[quand/T]	not_audited
+1033	-r	T	3		own	v5	423s253:L07/4[?/T] ; 423s253:L10/5[-r/T] ; 423s267:D6/12[-r/T]	dropped(from P)
+1034	quel	P	3		own	v61	No201:14s242:L21/13[quel/T] ; No201:14s243:R10/8[quel/X] ; No202:14s244:L17/2[quel/T]	kept
+1035	-quelle	P	4		own	v5+v61	423s243:H07/2[-quelle/T] ; No200:14s240:L09/3[quelle/T] ; No201:14s242:L12/4[quelle/P] ; No201:14s243:R18/11[quelle/P]	kept
+1036	quelqu'	T	1		own	v61	No200:14s240:L17/11[quelqu'/T]	not_audited
+1037	quelque	P	7	re	own	own62+v5+v61	423s253:L18/4[-ré/S] ; No200:14s240:L23/10[quelque/P] ; No200:14s240:L24/6[quelque/P] ; No207:14s252:L02/7[quelque/P] ; No207:14s252:L06/15[quelque/P] ; No202:14s244:L02/2[quelque/P] ; No202:14s245:R13/6[underlined][quelque/P]	kept
+1038	question	T	1		own	v61	No207:14s252:L06/13[question/T]	not_audited
+1040	qu'elle	T	1		own	v5	423s267:D5/4[qu'elle/T]	not_audited
+1041	qu'il	S	24		own	own62+v5+v61	423s253:L08/1[qu'il/T] ; 423s253:L16/14[qu'il/S] ; 423s253:L17/5[qu'il/S] ; 423s253:R03/5[qu'il/S] ; 423s253:R04/11[qu'il/S] ; 423s253:R05/3[qu'il/S] ; 423s254:A2/8[qu'il/S] ; 423s259:C5/11[qu'il/S] ; 423s267:D11/6[qu'il/S] ; 423s243:H08/8[qu'il/P] ; 423s243:H12/12[qu'il/P] ; No200:14s240:L13/10[qu'il/S] ; No200:14s240:L25/1[qu'il/S] ; No200:14s241:L12/6[qu'il/S] ; No200:14s241:L17/11[qu'il/S] ; No201:14s242:L17/3[qu'il/S] ; No201:14s243:L01/6[qu'il/S] ; No201:14s243:L03/3[qu'il/S] ; No202:14s244:L03/9[qu'il/S] ; No202:14s244:L13/5[qu'il/S] ; No202:14s244:L13/13[qu'il/X] ; No202:14s244:L18/11[qu'il/S] ; No199:14s238:L13/9[qu'il/S] ; No202:14s245:R15/6[underlined][qu'il/S]	kept
+1043	qu'il_est	P	2		own	v61	No200:14s240:L14/10[qu'il_est/P] ; No200:14s240:L15/11[qu'il_est/P]	kept
+1044	quoi	P	2		own	v5+v61	423s240:H04/10[quoi/P] ; No201:14s243:R06/7[quoi/T]	kept
+1045	quoique	T	1		own	v61	No201:14s243:R16/12[quoique/T]	not_audited
+1046	quoiqu'il	T	1		own	v5	423s267:D4/12[quoiqu'il/S]	not_audited
+1047	quoiqu'il	T	1		own	v5	423s253:L10/10[quoiqu'il/S]	not_audited
+1051	-é	T	2		own	v61	No200:14s240:L03/7[-é/T] ; No201:14s242:L02/14[-é/T]	dropped(from P)
+1053	-r	P	20	ra|rein	own	own62+v5+v61	423s253:L16/2[-r/T] ; 423s253:R10/2[-ra/S] ; 423s243:H04/8[Rein-/T] ; 423s219:H02/15[?/N] ; 423s219:H05/15[?/N] ; No200:14s241:R02/13[-r-/T] ; No200:14s241:R05/14[-r-/T] ; No201:14s242:L03/14[-r-/P] ; No201:14s243:L02/12[R-/P] ; No207:14s252:L01/4[-r-/P] ; No207:14s252:L05/13[-r/P] ; No202:14s244:L01/8[-r-/P] ; No202:14s244:L16/3[-r-/P] ; No202:14s244:L16/6[-r-/P] ; No199:14s238:L11/1[-r-/P] ; No199:14s238:L12/9[-r-/P] ; No199:14s238:L12/12[-r-/P] ; No202:14s245:L11/11[-r-/P] ; No202:14s245:L13/7[-r-/P] ; No202:14s245:R14/8[underlined][-r/P]	kept
+1054	-r-	P	14	ra	own	own62+v5+v61	423s253:L07/7[?/T] ; 423s219:H08/15[-ra/T] ; No200:14s241:L03/16[?/N] ; No200:14s241:L04/3[?/N] ; No200:14s241:L20/2[-r-/T] ; No201:14s242:L13/4[-r-/T] ; No201:14s243:L11/3[-r-/P] ; No202:14s244:L01/11[-r-/P] ; No202:14s244:L07/4[-r-/P] ; No199:14s238:L08/3[-r-/P] ; No202:14s245:L07/9[-r-/P] ; No202:14s245:L13/3[-r-/P] ; No202:14s245:L18/5[-r-/P] ; No202:14s245:R07/11[-r-/P]	kept
+1055	-ra	S	25		own	P188+own62+v5+v61	423s253:R08/11[-ra/S] ; 423s253:R14/13[-ra/S] ; 423s254:A2/10[-ra/S] ; 423s267:D2/7[-ra/S] ; 423s267:D12/9[-ra/S] ; 423s243:H03/2[-ra/T] ; 423s243:H12/14[-ra/T] ; 423s243:H15/10[-ra-/T] ; No200:14s240:L06/10[-ra/S] ; No200:14s240:L23/12[-ra-/S] ; No200:14s241:L01/9[-ra/S] ; No200:14s241:L07/13[ra-/S] ; No200:14s241:L23/15[-ra-/S] ; No201:14s242:L12/8[-ra/S] ; No201:14s242:L16/12[-ra/S] ; No201:14s243:R05/8[-ra/S] ; No201:14s243:R12/10[-ra-/S] ; No207:14s252:L04/1[-ra/S] ; No207:14s252:L04/12[-ra-/S] ; No202:14s244:L08/6[-ra-/S] ; No202:14s244:L10/5[-ra/S] ; No202:14s244:L18/6[ra-/S] ; No199:14s238:L17/9[-ra/S] ; No202:14s245:R07/5[ra-/S] ; No188:14s227:R10/3[ra-/S]	kept
+1057	-re	S	28	dre|ler	own	own62+v5+v61	423s253:L08/7[-dre/S] ; 423s253:R01/3[-ler/S] ; 423s259:C1/8[-re/T] ; 423s242:F1/4[-re/S] ; 423s243:H11/12[-re-/T] ; 423s240:H03/4[re-/T] ; 423s240:H03/10[-re/T] ; No200:14s240:L14/7[-re/S] ; No200:14s240:L18/13[qu'on/X] ; No200:14s241:L12/14[ré-/S] ; No200:14s241:L19/13[-re/S] ; No200:14s241:R05/12[re-/S] ; No201:14s242:L02/7[-re/S] ; No201:14s242:L08/15[-re/S] ; No201:14s243:L19/1[Re-/S] ; No207:14s252:L01/8[re-/S] ; No207:14s252:L03/11[-re/S] ; No207:14s252:L08/7[-ré/S] ; No207:14s252:L08/17[-re/S] ; No207:14s252:L12/4[-ré-/S] ; No202:14s244:L05/12[-re/S] ; No202:14s244:L10/2[-re/S] ; No202:14s244:L11/4[re-/S] ; No202:14s244:L11/11[-re/S] ; No199:14s238:L04/2[-re/S] ; No199:14s238:L08/1[re-/S] ; No199:14s238:L19/8[-re/S] ; No202:14s245:L04/1[-re/S]	kept
+1060	-ri-	P	13		own	own62+v5+v61	423s253:R04/2[-ri-/T] ; 423s243:H05/4[-ri/T] ; 423s219:H04/1[-ri-/T] ; 423s219:H05/9[-ri-/T] ; No200:14s241:L15/7[-ri-/T] ; No201:14s243:L05/11[-ri-/T] ; No201:14s243:R01/9[ri-/T] ; No201:14s243:R08/1[-ri-/T] ; No201:14s243:R09/9[-ri-/T] ; No199:14s238:L09/7[-ri-/P] ; No199:14s238:L15/3[-ri-/P] ; No202:14s245:R04/11[-ri-/P] ; No202:14s245:R06/10[-ri-/P]	kept
+1062	Ro-	P	2		own	own62+v61	No200:14s240:L22/13[Ro-/T] ; No199:14s238:L05/15[-ro-/T]	kept
+1066	-rai	S	4		own	v5	423s253:L11/14[-rai/S] ; 423s253:R13/6[rai-/S] ; 423s267:D12/4[rai-/S] ; 423s219:H09/10[rai-/T]	kept
+1066c	-rai-	P	6		own	v61	No207:14s252:L03/10[-rai-/T] ; No207:14s252:L08/16[-rai-/T] ; No202:14s244:L05/11[-rai-/T] ; No202:14s244:L06/9[-rai/T] ; No202:14s244:L10/1[-rai-/T] ; No202:14s244:L11/10[-rai-/T]	not_audited
+1075	réalis-	T	1		own	v61	No207:14s252:L03/4[réalis-/T]	not_audited
+1076	réalité	T	1		own	v61	No200:14s241:R01/11[réalité/T]	not_audited
+1088	recon-	S	2		own	v5+v61	423s253:L04/13[recon-/T] ; No200:14s241:L23/5[recon-/S]	kept
+1105	reçu	S	4		own	P188+v61	No200:14s240:L10/1[reçu/T] ; No207:14s252:L08/12[reçu/T] ; No188:14s227:R01/11[reçu/S] ; No188:14s227:R05/10[reçu/S]	kept
+1108	rédui-	P	2		own	own62+v61	No200:14s241:L16/11[rédui-/T] ; No199:14s238:L13/4[rédui-/T]	kept
+1110	réfléchis	T	1		own	v61	No200:14s241:L03/9[réfléchis/T]	not_audited
+1112	réformes	T	1		own	v61	No201:14s242:L16/15[réformes/T]	not_audited
+1114	re-	T	1		own	v5	423s259:C1/10[re-/T]	not_audited
+1115	-ne	T	1		own	v5	423s243:H06/1[-ne/T]	not_audited
+1115b	rég-	T	1		own	v61	No201:14s243:L15/5[rég-/T]	not_audited
+1116	regarde	T	1		own	v61	No201:14s242:L18/1[regarde/T]	not_audited
+1122	Rei-	T	1		own	v5	423s243:H05/15[Rei-/T]	not_audited
+1125	relâ-	T	1		own	v5	423s243:H12/15[relâ-/T]	not_audited
+1126	religi-	T	1		own	v61	No200:14s240:L22/11[religi-/T]	not_audited
+1127	remarque	P	3		own	own62+v61	No201:14s243:R02/11[remarque/T] ; No202:14s244:L18/3[remarque/T] ; No202:14s245:L01/10[remarque/T]	kept
+1128	re-	T	1		own	v5	423s243:H15/5[re-/T]	not_audited
+1130	remis	T	1		own	v61	No201:14s242:L17/6[remis/T]	not_audited
+1132	rempli-	P	2		own	v5+v61	423s259:C10/2[rempli-/P] ; No200:14s241:R04/7[rempli/T]	kept
+1137	rendu	T	1		own	own62	No202:14s245:R13/1[underlined][rendu/T]	not_audited
+1142	renvoy-	T	1		own	own62	No202:14s245:L14/12[renvoy-/T]	not_audited
+1143	répan-	T	1		own	v5	423s258:B3/10[répan-/T]	not_audited
+1145	répon-	S	11		own	v5+v61	423s253:L03/10[répon-/S] ; 423s253:L07/11[répon-/S] ; 423s253:L15/2[répon-/S] ; 423s253:L16/11[répon-/S] ; 423s240:H04/14[répon-/T] ; No200:14s240:L11/13[répon-/S] ; No200:14s241:L06/13[répon-/S] ; No201:14s242:L21/2[répon-/S] ; No201:14s243:L18/7[répon-/S] ; No201:14s243:R07/9[répon-/S] ; No201:14s243:R09/5[répon-/S]	kept
+1145z	?	N	1		own	v61	No201:14s243:R06/12[?/N]	not_audited
+1147	représenté	T	1		own	v61	No201:14s242:L19/1[représenté/T]	not_audited
+1148	reproche	T	1		own	own62	No202:14s245:R10/8[underlined][reproche/T]	not_audited
+1158	-res	T	1		own	own62	No202:14s245:L05/9[-res/T]	not_audited
+1160	respect-	T	1		own	v61	No207:14s252:L10/11[respect-/T]	not_audited
+1161	respecti-	T	2	respec	own	own62+v61	No201:14s243:L02/7[respec-/T] ; No202:14s245:L02/11[respecti-/T]	not_audited
+1166	rester	T	2	reste	own	P188+v5	423s253:L10/11[reste/T] ; No188:14s227:R09/2[rester/S]	not_audited
+1173	retour	P	3	retourn	own	v5+v61	423s219:H11/5[retour/P] ; No200:14s241:R02/5[retour/T] ; No201:14s243:L04/2[retourn-/T]	kept
+1173a	retour	P	2		own	own62	No199:14s238:L01/2[retour/T] ; No202:14s245:R08/13[retour/T]	not_audited
+1174	Stol-	T	1		own	v5	423s219:H10/14[Stol-/T]	not_audited
+1188	?	N	1		own	v5	423s267:D14/5[?/N]	not_audited
+1200	-sons	T	1		own	v5	423s253:R13/7[sub][-sons/T]	not_audited
+1201	réussir	P	2		own	v61	No200:14s241:L10/1[réussir/T] ; No202:14s244:L10/4[réussir/T]	kept
+1201a	Reuss	P	3		own	v61	No201:14s242:L01/7[Reuss/P] ; No201:14s242:L06/15[Reuss/P] ; No201:14s242:L19/3[Reuss/P]	not_audited
+1204	rien	S	3		own	own62+v5	423s259:C1/6[rien/S] ; 423s259:C5/4[rien/S] ; No202:14s245:L15/10[rien/P]	kept
+1204b	-ri-	T	1		own	v61	No201:14s243:L04/9[-ri-/T]	not_audited
+1207	Roi	S	21		own	P188+own62+v5+v61	423s253:L15/5[Roi/S] ; 423s253:L16/8[Roi/S] ; 423s253:R02/13[Roi/S] ; 423s253:R05/7[Roi/S] ; 423s253:R09/7[Roi/S] ; 423s254:A5/6[Roi/S] ; No200:14s240:L06/6[Roi/S] ; No200:14s241:L02/6[Roi/S] ; No200:14s241:L05/14[Roi/S] ; No200:14s241:L09/4[Roi/S] ; No200:14s241:L13/11[Roi/S] ; No200:14s241:L21/9[Roi/S] ; No201:14s242:L01/13[Roi/S] ; No201:14s242:L05/1[Roi/S] ; No201:14s242:L07/12[Roi/S] ; No201:14s243:L15/13[Roi/S] ; No201:14s243:R15/14[Roi/S] ; No199:14s238:L11/11[Roi/S] ; No202:14s245:R01/6[underlined][Roi/S] ; No202:14s245:R18/6[Roi/S] ; No188:14s227:R12/9[Roi/S]	kept
+1208c	Royal	T	1		own	v61	No200:14s240:L21/5[Royal/T]	not_audited
+1211	-roit	S	9		own	v5+v61	423s267:D9/7[-roit/S] ; 423s267:D11/8[-roit/S] ; 423s240:H01/12[-roit/T] ; 423s219:H09/6[-roit/T] ; 423s219:H11/3[-roit/T] ; No200:14s241:L15/2[-roit/P] ; No200:14s241:R03/9[-roit/P] ; No201:14s243:L08/1[-roit/P] ; No207:14s252:L08/4[-roit/P]	kept
+1213	-ro-	T	1		own	v5	423s219:H07/4[-ro-/T]	not_audited
+1217	route	T	1		own	v5	423s253:R03/14[route/P]	not_audited
+1222	Russe	P	5	russ|russie	own	own62+v5+v61	423s243:H10/9[Russe/P] ; 423s243:H12/2[Russe/P] ; No201:14s242:L03/3[Russ-/T] ; No207:14s252:L09/14[Russ-/T] ; No199:14s238:L20/5[Russie/T]	kept
+1228	Rome	T	1		own	v61	No202:14s244:L15/1[Rome/T]	not_audited
+1230	-s	S	46	des	own	P188+own62+v5+v61	423s253:L03/1[des/T] ; 423s253:L04/5[-s/S] ; 423s253:R10/10[-s/S] ; 423s253:R10/13[-s/S] ; 423s253:R14/3[-s/S] ; 423s253:R14/8[-s/S] ; 423s253:R15/13[-s/S] ; 423s254:A4/4[-s/S] ; 423s259:C3/4[-s/S] ; 423s259:C7/8[-s/S] ; 423s259:C8/1[-s/S] ; 423s267:D1/10[?/N] ; 423s267:D3/5[-s/S] ; 423s267:D7/11[S-/X] ; 423s267:D12/5[-s/S] ; 423s267:D13/13[-s/S] ; 423s219:H01/14[-s/T] ; 423s219:H04/3[-s/T] ; 423s219:H06/10[?/N] ; No200:14s240:L05/11[-s/S] ; No200:14s241:L22/13[-s/S] ; No200:14s241:L24/3[-s/S] ; No200:14s241:R02/9[-s-/S] ; No200:14s241:R04/2[-s/S] ; No200:14s241:R04/8[-s/S] ; No200:14s241:R05/16[-s/S] ; No201:14s242:L04/13[-s/S] ; No201:14s242:L15/12[-s/S] ; No201:14s243:R04/3[S-/S] ; No201:14s243:R13/13[-s/S] ; No207:14s252:L06/16[-s/S] ; No207:14s252:L07/4[-s/S] ; No202:14s244:L08/9[-s/S] ; No202:14s244:L19/4[-s/S] ; No199:14s238:L03/3[-s-/S] ; No199:14s238:L08/5[-s/S] ; No199:14s238:L17/2[S-/S] ; No202:14s245:L02/13[-s/S] ; No202:14s245:L08/4[S-/S] ; No202:14s245:L09/4[-s-/S] ; No202:14s245:L15/7[-s/S] ; No202:14s245:L18/1[S-/S] ; No202:14s245:R03/6[underlined][-s/S] ; No202:14s245:R13/8[underlined][-s-/S] ; No188:14s227:R03/5[-s-/P] ; No188:14s227:R07/10[-s/S]	kept
+1231	-s-	P	3		own	own62+v61	No200:14s240:L19/16[-s-/T] ; No199:14s238:L06/10[-s/P] ; No199:14s238:L10/12[-s-/P]	kept
+1232	s'	S	12		own	P188+own62+v5+v61	423s258:B3/8[s'/S] ; 423s267:D3/7[-san-/X] ; 423s267:D6/4[?/X] ; 423s267:D7/1[s'/S] ; 423s240:H01/8[s'/P] ; No200:14s241:L17/3[s'/T] ; No201:14s243:R01/2[s'/T] ; No201:14s243:R11/4[s'/T] ; No207:14s252:L03/16[s'/T] ; No207:14s252:L05/4[s'/T] ; No199:14s238:L05/12[s'/P] ; No188:14s227:R04/9[s'/S]	kept
+1233	sa	S	18		own	own62+v5+v61	423s253:L05/7[sa/S] ; 423s253:L15/7[sa/S] ; 423s243:H04/5[Sa/P] ; 423s243:H15/13[Sa/P] ; 423s243:H17/16[Sa/P] ; No200:14s240:L04/2[sa/S] ; No200:14s240:L07/5[sa/S] ; No200:14s240:L16/9[sa/S] ; No200:14s241:R04/4[sa/S] ; No201:14s242:L03/13[Sa-/T] ; No201:14s243:R11/1[sa/S] ; No201:14s243:R17/14[sa/S] ; No201:14s243:R18/3[sa/S] ; No207:14s252:L09/9[Sa/S] ; No199:14s238:L11/15[?/X] ; No202:14s245:L05/2[-sa-/S] ; No202:14s245:L11/6[S-/X] ; No202:14s245:R08/4[sa/S]	kept
+1235	-se	S	32		own	P188+own62+v5+v61	423s253:L09/13[-se/S] ; 423s253:L15/3[-se/S] ; 423s253:R03/9[se/S] ; 423s258:B2/10[sé-/S] ; 423s259:C3/10[se/S] ; 423s259:C4/13[se/S] ; 423s267:D12/8[se-/S] ; 423s243:H04/2[sé-/T] ; 423s243:H07/5[?/N] ; 423s243:H12/13[se-/T] ; 423s243:H16/11[-se-/T] ; 423s240:H01/11[se-/T] ; 423s240:H05/1[-se/T] ; No200:14s241:L10/15[-se/S] ; No200:14s241:R04/14[se/S] ; No201:14s242:L22/9[?/N] ; No201:14s243:L05/5[se/S] ; No201:14s243:L07/7[-sé/S] ; No201:14s243:L10/6[-se-/S] ; No201:14s243:L14/8[se/S] ; No201:14s243:L20/14[se/S] ; No201:14s243:R07/10[-se/S] ; No201:14s243:R13/2[se/S] ; No201:14s243:R17/13[-sé/S] ; No207:14s252:L08/2[se/S] ; No202:14s244:L13/7[se/S] ; No202:14s244:L17/5[-se/S] ; No202:14s244:L17/9[-se/S] ; No199:14s238:L13/3[se/S] ; No199:14s238:L17/7[se/S] ; No202:14s245:R03/14[se/S] ; No188:14s227:R07/6[se/S]	kept
+1237	si	S	16	sr	own	own62+v5+v61	423s253:L02/13[si/S] ; 423s253:L05/12[-si-/S] ; 423s259:C8/3[si/S] ; 423s219:H06/12[-si-/T] ; 423s219:H08/2[Sr/P] ; No200:14s240:L03/4[si/S] ; No200:14s240:L10/10[si/S] ; No200:14s240:L16/8[si/S] ; No201:14s243:L21/10[si/S] ; No201:14s243:R04/9[si/S] ; No201:14s243:R10/1[si/S] ; No207:14s252:L08/9[si/S] ; No207:14s252:L11/5[si/S] ; No202:14s244:L07/1[si/S] ; No202:14s245:L12/5[si/S] ; No202:14s245:L14/4[si-/P]	kept
+1240	su-	T	1		own	P188	No188:14s227:R03/4[su-/T]	not_audited
+1244	saisi	T	1		own	v61	No201:14s243:R13/4[saisi/T]	not_audited
+1244a	sai-	T	1		own	v61	No207:14s252:L06/9[sai-/T]	not_audited
+1246	sauroit	T	2	savoi	own	v5	423s267:D6/11[savoi-/T] ; 423s219:H09/5[sauroit/P]	not_audited
+1246c	sa-	T	1		own	v61	No207:14s252:L11/2[sa-/T]	not_audited
+1247	?	N	1		own	v5	423s253:R08/3[?/T]	not_audited
+1248	-nois-	T	1		own	v5	423s253:L04/14[-nois-/T]	not_audited
+1250	sans	S	6		own	own62+v5+v61	423s253:L17/3[sans/S] ; 423s259:C1/5[sans/S] ; No200:14s240:L07/13[sans/S] ; No200:14s240:L15/12[sans/S] ; No200:14s241:L12/13[sans/S] ; No202:14s245:L15/9[sans/S]	kept
+1254c	sa-	P	2		own	v61	No200:14s240:L19/11[sa-/T] ; No201:14s242:L18/10[sa-/T]	not_audited
+1255a	sach-	T	1		own	v61	No201:14s242:L09/2[sach-/T]	not_audited
+1256	Sa-	T	1		own	v5	423s219:H01/13[Sa-/T]	not_audited
+1257	saur-	T	2	saura	own	P188+v61	No202:14s244:L08/12[saura/T] ; No188:14s227:R08/5[saur-/P]	not_audited
+1260c	S-	T	1		own	v61	No201:14s242:L10/5[S-/T]	not_audited
+1262	tant	T	2	sci	own	v5+v61	423s240:H04/3[Sci-/T] ; No200:14s241:L15/3[tant/T]	not_audited
+1264	second	T	1		own	own62	No202:14s245:L07/12[second/T]	not_audited
+1266	con-	T	2		own	v5	423s253:L20/1[con-/T] ; 423s253:R01/1[con-/T]	dropped(from P)
+1267	séjour	T	1		own	own62	No199:14s238:L04/13[séjour/T]	not_audited
+1273	semaine	T	1		own	own62	No202:14s245:L10/9[semaine/T]	not_audited
+1275	-sen	T	2	se	own	v5	423s242:F2/2[sub][-se-/T] ; 423s219:H03/6[-sen/T]	not_audited
+1280	sentiment	T	1		own	own62	No202:14s245:R16/6[underlined][sentiment/T]	not_audited
+1281	sent-	P	2		own	own62+v61	No201:14s243:R08/8[sent-/T] ; No202:14s245:L03/9[-sent/T]	kept
+1284	?	N	1		own	v5	423s219:H11/2[?/N]	not_audited
+1287	-ser	T	1		own	v5	423s267:D8/12[-ser/T]	not_audited
+1288	ser-	P	9		own	own62+v61	No200:14s240:L05/14[ser-/P] ; No200:14s241:L16/9[ser-/P] ; No201:14s243:L01/7[ser-/P] ; No201:14s243:L03/4[ser-/P] ; No201:14s243:L20/6[ser-/P] ; No201:14s243:R18/12[ser-/P] ; No207:14s252:L05/8[ser-/P] ; No202:14s244:L19/13[ser-/P] ; No202:14s245:L01/3[ser-/P]	kept
+1302	toujours	T	1		own	v5	423s267:D12/10[toujours/T]	not_audited
+1302a	-serv-	T	1		own	v61	No200:14s241:L12/15[-serv-/T]	not_audited
+1303	ses	P	4		own	own62+v61	No201:14s243:L05/12[ses/T] ; No201:14s243:R13/9[ses/T] ; No202:14s244:L04/9[ses/T] ; No199:14s238:L14/7[ses/T]	kept
+1304	s'est	S	4		own	P188+own62+v61	No201:14s243:R13/3[s'est/T] ; No202:14s244:L18/12[s'est/T] ; No202:14s245:L10/2[s'est/T] ; No188:14s227:R17/11[s'est/S]	kept
+1305	-fus	T	2		own	v5+v61	423s259:C1/11[-fus/T] ; No200:14s240:L18/9[?/N]	not_audited
+1307	-sign-	P	5		own	own62+v61	No201:14s243:R16/10[-sign-/T] ; No202:14s244:L19/5[sign-/T] ; No202:14s245:L03/11[sign-/P] ; No202:14s245:L06/11[sign-/P] ; No202:14s245:L12/2[sign-/P]	kept
+1308	s'il	T	1		own	v61	No201:14s242:L20/6[s'il/T]	not_audited
+1312	simple-	T	2	toute	own	v5+v61	423s267:D13/4[sub][toute/P] ; No200:14s240:L14/1[simple-/T]	not_audited
+1313	sincère-	T	2	sis	own	v5	423s253:R14/4[sincère-/P] ; 423s219:H07/7[-sis/T]	not_audited
+1316	Sire	T	1		own	v61	No207:14s252:L11/16[Sire/T]	not_audited
+1317	-sion	S	2		own	P188+v5	423s253:R11/7[-sion/T] ; No188:14s227:R16/4[-sion/S]	kept
+1322	situ-	T	1		own	P188	No188:14s227:R18/7[situ-/S]	not_audited
+1325	soy-	T	1		own	v5	423s259:C9/7[soy-/T]	not_audited
+1326	soi-	T	2		own	v5	423s253:L16/1[sub][soi-/T] ; 423s253:R14/11[travail-/X]	not_audited
+1327	soit	S	4		own	v5+v61	423s267:D5/1[soit/T] ; No200:14s240:L09/11[soit/S] ; No200:14s240:L24/2[soit/S] ; No201:14s243:L04/6[soit/S]	kept
+1331	très	T	2		own	v5	423s243:H16/7[très/P] ; 423s243:H17/10[très/P]	dropped(from P)
+1335	somme	T	1		own	v61	No200:14s240:L07/11[somme/T]	not_audited
+1336	?	N	1		own	v5	423s253:L09/2[?/T]	not_audited
+1337	son	S	15		own	P188+own62+v5+v61	423s253:L06/11[un/X] ; 423s253:L11/4[son/S] ; 423s253:R15/2[son/S] ; 423s254:A4/6[son/S] ; 423s219:H10/2[son/P] ; No200:14s241:L23/10[son/S] ; No201:14s243:L14/11[son/T] ; No201:14s243:L20/9[son/T] ; No201:14s243:R14/4[son/T] ; No201:14s243:R14/9[son/T] ; No202:14s244:L06/2[son/T] ; No202:14s245:L12/3[son/P] ; No188:14s227:R01/9[-son/S] ; No188:14s227:R03/9[son/S] ; No188:14s227:R14/1[-son/S]	kept
+1342	sont	S	6		own	P188+own62+v5+v61	423s259:C3/11[sont/P] ; No200:14s241:L24/8[sont/P] ; No200:14s241:R04/6[sont/P] ; No199:14s238:L06/4[sont/P] ; No199:14s238:L08/7[?/X] ; No188:14s227:R07/7[sont/S]	kept
+1350	Her-	T	7		own	v5+v61	423s253:L01/11[Her-/T] ; 423s253:L07/5[Her-/T] ; 423s267:D14/2[?/N] ; 423s243:H11/1[?/N] ; 423s243:H18/11[?/N] ; No200:14s240:L01/2[?/N] ; No202:14s244:L01/4[?/N]	dropped(from P)
+1351	très	T	3	du|nant	own	v5	423s253:L16/12[-du/S] ; 423s254:A6/2[très/S] ; 423s243:H08/3[-nant/T]	not_audited
+1357	?	N	1		own	v61	No202:14s244:L01/3[?/N]	not_audited
+1360	sous	P	5	sou|une	own	v5+v61	423s259:C5/1[sou-/T] ; 423s242:F1/7[sous/P] ; 423s243:H06/12[une/P] ; No200:14s241:L10/2[sous/P] ; No200:14s241:R01/12[sous/P]	kept
+1362	usage	T	1		own	v5	423s253:L17/9[usage/T]	not_audited
+1363	souven-	T	1		own	P188	No188:14s227:R18/3[souven-/P]	not_audited
+1364	Souverains	T	1		own	v61	No200:14s241:L08/6[Souverains/T]	not_audited
+1366	Span-	T	1		own	v5	423s243:H07/13[Span-/T]	not_audited
+1368	-s-	T	3	se|ssa	own	P188+v61	No200:14s241:L24/10[-se-/T] ; No201:14s243:L08/11[-ssa-/T] ; No188:14s227:R19/13[-s-/P]	not_audited
+1371	-sse-	T	3		own	own62+v61	No201:14s243:L05/7[-sse-/T] ; No202:14s245:L17/9[-sse-/P] ; No202:14s245:R12/13[-sse/P]	dropped(from P)
+1372	-ssi-	T	2		own	own62+v61	No202:14s244:L15/7[-ssi-/T] ; No199:14s238:L12/4[-ssi-/P]	dropped(from P)
+1374c	?	N	1		own	own62	No199:14s238:L17/4[?/X]	not_audited
+1377d	sub-	P	2		own	v61	No201:14s242:L16/10[sub-/T] ; No201:14s243:L06/3[sub-/T]	not_audited
+1378	subsistés	T	1		own	v61	No200:14s241:R06/7[subsistés/T]	not_audited
+1382	succès	S	5	succe	own	own62+v5+v61	423s253:L06/13[succès/S] ; 423s253:L11/5[succès/S] ; 423s267:D10/4[succe-/T] ; No200:14s240:L16/15[succes-/P] ; No199:14s238:L17/11[succès/T]	kept
+1383	succéd-	T	1		own	v61	No200:14s240:L16/4[succéd-/T]	not_audited
+1384	suffi-	S	3		own	own62+v5	423s267:D3/6[suffi-/S] ; 423s267:D6/3[?/X] ; No202:14s245:R15/9[underlined][suffi/T]	kept
+1385	sujet	S	2		own	v5	423s253:L06/2[sujet/S] ; 423s267:D3/10[sujet/S]	kept
+1386	sui-	T	2		own	v5	423s259:C6/1[sub][sui-/T] ; 423s219:H10/6[sui-/T]	not_audited
+1387	suite	P	2		own	v61	No200:14s241:L14/11[suite/T] ; No201:14s243:R02/4[suite/T]	kept
+1387a	suit	T	1		own	own62	No202:14s245:R06/13[suit/T]	not_audited
+1388	suiv-	T	1		own	own62	No199:14s238:L04/1[suiv-/T]	not_audited
+1401	supé-	T	1		own	v5	423s259:C7/11[supé-/T]	not_audited
+1402	suppos-	P	3		own	own62+v5	423s253:R03/3[suppos-/T] ; No199:14s238:L04/7[suppos-/T] ; No202:14s245:R12/8[underlined][suppos-/T]	kept
+1403	sur	S	14		own	P188+v5+v61	423s253:L10/6[sur/S] ; 423s254:A2/11[sur/S] ; 423s254:A5/11[sur/S] ; 423s240:H04/9[sur/P] ; No200:14s241:L03/10[sur/S] ; No200:14s241:L15/13[sur/S] ; No201:14s242:L08/10[sur/S] ; No201:14s243:L16/8[sur/S] ; No201:14s243:L17/10[sur/S] ; No201:14s243:R06/6[sur/S] ; No201:14s243:R09/3[sur/S] ; No202:14s244:L16/13[sur/S] ; No188:14s227:R06/2[sur/S] ; No188:14s227:R15/13[sur/S]	kept
+1404	sûre	P	3	sonne	own	v5+v61	423s243:H06/14[-sonne/T] ; No200:14s240:L11/10[sûre/P] ; No201:14s242:L12/9[sûre/P]	kept
+1405	sur	T	1		own	v5	423s253:R10/7[sur/S]	not_audited
+1407	surtout	P	2		own	v5+v61	423s219:H04/4[surtout/P] ; No202:14s244:L18/2[surtout/T]	kept
+1412	suspendu	T	1		own	v61	No201:14s242:L05/13[suspendu/T]	not_audited
+1414	Saxe	S	4		own	own62+v5+v61	423s259:C1/2[Saxe/S] ; 423s267:D10/2[Saxe/S] ; No200:14s241:L18/6[Saxe/T] ; No202:14s245:R18/3[Saxe/P]	kept(out of run, protected)
+1425c	-sul-	T	1		own	v61	No201:14s243:L16/6[-sul-/T]	not_audited
+1432	?	N	1		own	v5	423s219:H08/13[?/N]	not_audited
+1433	-t-	T	1		own	v5	423s243:H02/11[-t-/T]	not_audited
+1435	-t-	P	15	joint|schlie|trop	own	P188+own62+v5+v61	423s253:L05/5[?/X] ; 423s253:L09/1[trop/T] ; 423s253:L14/1[?/X] ; 423s259:C3/8[-rat/X] ; 423s267:D1/1[Schlie-/T] ; 423s267:D8/10[paroit/X] ; 423s243:H02/7[-joint/T] ; 423s219:H04/6[?/N] ; No200:14s240:L18/7[-t-/T] ; No207:14s252:L04/13[-t-/T] ; No202:14s244:L08/7[-t-/T] ; No199:14s238:L13/5[-t/T] ; No202:14s245:L13/4[-t-/T] ; No188:14s227:R17/3[-t-/P] ; No188:14s227:R18/4[-t/P]	kept
+1436	-t	T	2		own	P188+own62	No202:14s245:R07/12[-t-/X] ; No188:14s227:R17/4[-t/T]	not_audited
+1437	-ta-	P	4	to	own	own62+v5+v61	423s259:C1/12[to-/T] ; No200:14s241:R05/13[-ta-/T] ; No199:14s238:L08/2[-ta-/P] ; No199:14s238:L14/10[-ta-/P]	kept
+1440	-te-	S	22		own	P188+own62+v5+v61	423s254:A6/7[-te-/S] ; 423s259:C9/11[-té-/S] ; 423s242:F2/8[-te-/S] ; 423s243:H02/12[-te/T] ; 423s243:H05/13[-te/T] ; No200:14s240:L07/2[-te/S] ; No200:14s240:L10/5[-te/S] ; No200:14s241:L15/8[-te/P] ; No200:14s241:L16/12[-te/P] ; No201:14s243:L09/6[te-/P] ; No207:14s252:L03/9[-té-/P] ; No207:14s252:L06/6[-té/P] ; No207:14s252:L10/3[té-/P] ; No202:14s244:L05/10[-té-/P] ; No202:14s244:L09/14[-té-/P] ; No202:14s244:L11/9[-té-/P] ; No199:14s238:L09/8[-té/P] ; No202:14s245:L03/6[-té/P] ; No202:14s245:L19/11[te-/P] ; No202:14s245:R04/10[-té-/P] ; No202:14s245:R06/11[-té/P] ; No188:14s227:R15/9[-te-/P]	kept
+1442	ti-	S	17		own	P188+own62+v5+v61	423s253:L19/2[ti-/S] ; 423s253:R04/8[-ti-/S] ; 423s254:A4/8[-ti-/S] ; 423s242:F1/8[ti-/S] ; No200:14s240:L17/4[-ti-/S] ; No200:14s241:L03/1[-ti-/S] ; No200:14s241:L05/7[-ti-/S] ; No200:14s241:L06/5[-ti-/S] ; No200:14s241:L07/9[-ti-/S] ; No201:14s242:L04/9[-ti-/S] ; No201:14s243:L05/2[-ti-/S] ; No201:14s243:L14/13[-ti-/S] ; No201:14s243:R03/7[-ti-/S] ; No202:14s245:R09/8[-ti-/S] ; No188:14s227:R02/4[-ti-/S] ; No188:14s227:R04/7[-ti-/S] ; No188:14s227:R18/11[-ti-/S]	kept
+1443	-to-	T	2	tol	own	v5+v61	423s267:D7/12[-tol-/T] ; No201:14s243:L04/8[-to-/T]	not_audited
+1444	-tu-	P	4	even	own	P188+own62+v5	423s267:D10/6[éven-/T] ; No199:14s238:L09/6[-tu-/P] ; No202:14s245:L03/13[-tu-/P] ; No188:14s227:R02/6[-tu-/P]	kept
+1447	-tre	S	6		own	v5+v61	423s253:L19/3[-tre/T] ; 423s253:R05/11[-tre/T] ; 423s242:F1/9[-tre/S] ; 423s243:H15/7[-tre/T] ; No200:14s241:L02/11[-tre/S] ; No200:14s241:L23/7[-tre/S]	kept
+1462	tant	S	4		own	P188+v5+v61	423s242:F2/11[tant/P] ; 423s240:H02/1[tant/P] ; No200:14s241:L15/9[tant/T] ; No188:14s227:R10/11[tant/S]	kept
+1463	tantôt	T	1		own	own62	No202:14s245:L10/11[tantôt/T]	not_audited
+1465	témoign-	T	1		own	own62	No202:14s245:R12/1[underlined][témoign-/T]	not_audited
+1466	temps	P	7	tems	own	own62+v5+v61	423s243:H12/11[tems/P] ; No200:14s241:L08/9[temps/T] ; No201:14s243:R01/7[temps/T] ; No201:14s243:R03/1[temps/T] ; No201:14s243:R14/5[temps/T] ; No199:14s238:L16/10[temps/P] ; No202:14s245:R19/7[temps/P]	kept
+1472	ter-	S	8		own	P188+own62+v5+v61	423s253:L18/13[ter-/T] ; No200:14s241:L07/1[ter-/T] ; No201:14s242:L15/6[ter-/P] ; No201:14s243:L16/7[-ter/P] ; No202:14s244:L20/7[-ter/P] ; No199:14s238:L10/1[ter-/P] ; No202:14s245:R10/3[ter-/P] ; No188:14s227:R08/9[-ter/S]	kept
+1473	-ter	T	1		own	v5	423s243:H11/13[-ter/T]	not_audited
+1475	-tes	P	2		own	own62+v61	No200:14s241:R05/4[-tes/T] ; No199:14s238:L14/9[-tes-/T]	kept
+1480	trône	T	1		own	v5	423s267:D10/9[trône/P]	not_audited
+1482	tien-	T	2	ti	own	v5+v61	423s253:R01/11[Ti-/T] ; No200:14s240:L11/5[tien-/T]	not_audited
+1483	-tié	T	1		own	v5	423s243:H03/11[-tié/T]	not_audited
+1484	-tion	S	18	ions|tio|tions	own	P188+own62+v5+v61	423s253:R01/8[-tions/S] ; 423s254:A6/4[sub][-tinc-/X] ; 423s258:B2/12[-tion/S] ; 423s259:C9/6[-ions/S] ; 423s243:H15/11[-tion/T] ; 423s219:H06/7[-tio-/T] ; No200:14s241:L23/2[-tion/S] ; No201:14s242:L07/10[-tion/S] ; No201:14s243:L06/5[-tion/S] ; No201:14s243:L11/13[-tion/S] ; No201:14s243:L17/4[-tion/S] ; No199:14s238:L14/11[-tion/S] ; No202:14s245:L05/3[-tion/S] ; No202:14s245:R03/9[underlined][-tion/S] ; No202:14s245:R04/7[-tion/S] ; No202:14s245:R13/10[underlined][-tion/S] ; No188:14s227:R12/4[-tion/S] ; No188:14s227:R13/9[-tion/S]	kept
+1487	tombe	T	2	b	own	v5+v61	423s267:D8/5[-b-/T] ; No202:14s244:L12/6[tombe/T]	not_audited
+1488	-tow-	T	1		own	v5	423s219:H08/11[-tow-/T]	not_audited
+1502	toujours	S	7		own	own62+v5+v61	423s267:D5/2[toujours/T] ; No200:14s241:L01/10[toujours/S] ; No200:14s241:R07/1[toujours/S] ; No207:14s252:L02/2[toujours/S] ; No202:14s244:L16/10[toujours/S] ; No199:14s238:L19/14[toujours/S] ; No202:14s245:L01/5[toujours/S]	kept
+1505	tous	P	5		own	own62+v5+v61	423s219:H02/4[tous/P] ; No201:14s243:L12/6[tous/T] ; No201:14s243:R13/8[tous/T] ; No202:14s245:L02/4[tous/T] ; No202:14s245:R03/1[underlined][tous/T]	kept
+1506	toute	P	6	tout	own	own62+v61	No200:14s241:L17/7[tout/P] ; No200:14s241:L24/14[tout/P] ; No201:14s243:R16/13[tout/P] ; No199:14s238:L14/5[toute/P] ; No202:14s245:L19/2[toute/P] ; No202:14s245:R02/7[underlined][toute/P]	kept
+1508	tout_ce_que	T	1		own	own62	No199:14s238:L10/9[tout_ce_que/T]	not_audited
+1520	trait	T	2	tra	own	v5+v61	423s259:C2/3[tra-/T] ; No202:14s244:L20/10[trait/T]	not_audited
+1526	travail	T	1		own	v61	No202:14s244:L09/4[travail/T]	not_audited
+1531	très	S	7	tre	own	P188+own62+v5+v61	423s253:R01/12[-tre/T] ; 423s254:A5/1[très/S] ; No200:14s240:L07/15[très/T] ; No201:14s243:R02/5[très/T] ; No202:14s245:R17/2[très/P] ; No188:14s227:R18/9[très/S] ; No188:14s227:R19/11[très/S]	kept
+1534	trois-	T	2	t	own	own62+v5	423s243:H05/7[-t-/T] ; No202:14s245:L16/8[trois-/T]	not_audited
+1536	trop	T	1		own	v61	No200:14s240:L13/5[trop/T]	not_audited
+1536a	Trô-	T	1		own	v61	No201:14s242:L11/12[Trô-/T]	not_audited
+1537	un	T	1		own	v5	423s253:R09/12[un/T]	not_audited
+1538	troupes	P	2		own	v61	No201:14s243:L01/13[troupes/T] ; No201:14s243:L03/14[troupes/T]	kept
+1540	trouve	S	7	trou	own	P188+own62+v5+v61	423s219:H09/7[trou-/T] ; No207:14s252:L01/16[trouve/T] ; No207:14s252:L08/3[trouve-/T] ; No207:14s252:L12/1[trouve/T] ; No202:14s245:L13/12[trouve/P] ; No202:14s245:L16/14[trouve/P] ; No188:14s227:R18/1[trouvé/S]	kept
+1550	-t-	P	11	her	own	own62+v5+v61	423s243:H01/8[Her-/T] ; 423s219:H02/16[Her-/T] ; No200:14s241:L04/1[?/N] ; No200:14s241:L20/3[-t-/T] ; No201:14s243:L11/4[-t-/T] ; No207:14s252:L01/5[-t-/T] ; No202:14s244:L01/9[-t-/T] ; No202:14s244:L07/5[-t-/T] ; No202:14s244:L16/4[-t-/T] ; No199:14s238:L12/10[-t-/P] ; No202:14s245:L07/6[-t-/P]	kept(out of run, protected)
+1551	-u-	P	14	du|in|num	own	P188+own62+v5+v61	423s258:B3/11[-du/S] ; 423s219:H05/14[in/P] ; 423s219:H06/14[-num/T] ; No200:14s241:L10/14[-u-/P] ; No200:14s241:L19/10[-u/P] ; No201:14s242:L15/4[-u/P] ; No201:14s243:L21/7[-u-/P] ; No201:14s243:R03/6[-u-/P] ; No207:14s252:L10/12[-u-/P] ; No199:14s238:L19/7[-u-/P] ; No202:14s245:R04/8[u-/P] ; No188:14s227:R02/2[u-/P] ; No188:14s227:R04/11[-u-/P] ; No188:14s227:R14/7[-ue/X]	kept
+1554	uni-	T	1		own	v61	No207:14s252:L10/8[uni-/T]	not_audited
+1557	un	S	18	bru	own	P188+own62+v5+v61	423s258:B1/5[bru-/T] ; 423s243:H10/8[un/P] ; No200:14s240:L02/7[un/S] ; No200:14s240:L19/1[un/S] ; No200:14s240:L20/14[un/S] ; No200:14s241:L07/12[un/S] ; No200:14s241:L08/8[un/S] ; No200:14s241:L22/10[un/S] ; No200:14s241:L25/8[un/S] ; No201:14s243:R15/3[un/S] ; No202:14s244:L02/7[un/S] ; No202:14s244:L07/13[un/S] ; No202:14s244:L12/8[un/S] ; No202:14s244:L16/11[un/S] ; No202:14s244:L19/1[un/S] ; No202:14s244:L20/9[un/S] ; No199:14s238:L07/1[un/S] ; No188:14s227:R19/6[un/S]	kept
+1558	uns	T	2		own	v61	No207:14s252:L02/8[uns/T] ; No207:14s252:L07/1[uns/T]	dropped(from P)
+1560	une	S	12		own	P188+own62+v5+v61	423s253:L12/1[une/S] ; 423s254:A1/13[une/S] ; No200:14s241:L07/4[une/S] ; No200:14s241:L10/12[une/S] ; No201:14s242:L01/10[une/S] ; No201:14s243:L06/1[une/S] ; No201:14s243:R07/8[une/S] ; No201:14s243:R09/4[une/S] ; No201:14s243:R10/5[une/S] ; No202:14s245:R16/14[une/P] ; No202:14s245:R17/6[une/P] ; No188:14s227:R18/6[une/S]	kept(out of run, protected)
+1561	utile	T	1		own	v61	No200:14s241:L21/7[utile/T]	not_audited
+1562	usage	T	2		own	own62+v61	No200:14s240:L08/5[usage/T] ; No202:14s245:L02/2[usage/T]	dropped(from P)
+1563	-us	T	2	s	own	v5	423s253:R07/6[-s/T] ; 423s267:D4/6[-us/T]	not_audited
+1565	-ti-	T	1		own	v5	423s219:H05/12[-ti-/T]	not_audited
+1577	-ve	P	4		own	own62+v61	No200:14s241:L19/2[-ve/P] ; No201:14s242:L06/6[-ve/P] ; No201:14s243:R15/10[-vé/P] ; No199:14s238:L17/6[-ve/P]	kept
+1583	-vre	T	1		own	v5	423s219:H10/7[-vre/T]	not_audited
+1588	convain-	T	1		own	v5	423s243:H13/10[convain-/T]	not_audited
+1602	-va-	T	1		own	v5	423s259:C6/2[-va-/T]	not_audited
+1602a	vai-	T	1		own	own62	No199:14s238:L18/10[vai-/T]	not_audited
+1611	-ven-	P	2		own	P188+own62	No202:14s245:L09/3[-ven-/T] ; No188:14s227:R14/6[ven-/P]	kept
+1613	-vent	T	2		own	v5+v61	423s243:H08/4[?/N] ; No200:14s241:R01/8[-vent/T]	not_audited
+1614	vérifi-	T	1		own	P188	No188:14s227:R07/8[vérifi-/P]	not_audited
+1615	vérité	T	1		own	v5	423s258:B2/4[vérité/P]	not_audited
+1615a	véri-	T	2	ver	own	v61	No200:14s240:L25/7[véri-/T] ; No201:14s243:L10/2[ver-/T]	not_audited
+1620	-tives	T	1		own	v61	No201:14s243:L02/8[-tives/T]	not_audited
+1621	veut	T	1		own	v61	No201:14s243:L21/13[veut/T]	not_audited
+1622a	vic-	T	1		own	v61	No201:14s243:L04/7[vic-/T]	not_audited
+1623	vient	P	4	vien	own	v5+v61	423s243:H05/5[vien-/T] ; 423s243:H09/10[vient/P] ; No201:14s243:R11/13[vient/T] ; No207:14s252:L01/9[vient/T]	kept
+1637	voir	P	5		own	v61	No200:14s240:L19/12[voir/T] ; No201:14s242:L18/11[voir/P] ; No201:14s243:R18/10[voir/P] ; No207:14s252:L04/5[voir/P] ; No207:14s252:L11/3[voir/P]	kept
+1640	?	N	1		own	v61	No200:14s241:R07/3[?/N]	not_audited
+1686	?	N	4		own	P188+own62+v5	423s267:D14/3[?/N] ; No202:14s245:R19/12[?/N] ; No202:14s245:R20/5[?/N] ; No188:14s227:R20/11[?/N]	not_audited
+1701	voisins	T	1		own	v61	No201:14s243:L12/8[voisins/T]	not_audited
+1703	volonté	P	3	volont	own	own62+v61	No200:14s241:L19/11[volont-/T] ; No207:14s252:L02/5[volonté/T] ; No202:14s245:R01/4[underlined][volonté/T]	kept
+1704	vont	T	1		own	v5	423s259:C8/2[vont/P]	not_audited
+1706	Votre_Majesté	P	8	sa majeste|vmte	own	v5+v61	423s253:L17/14[VMté/S] ; 423s254:A1/8[VMté/S] ; No201:14s242:L12/1[Sa_Majesté/T] ; No207:14s252:L03/13[Votre_Majesté/T] ; No207:14s252:L08/10[Votre_Majesté/T] ; No207:14s252:L12/7[Votre_Majesté/T] ; No202:14s244:L03/13[Votre_Majesté/T] ; No202:14s244:L11/1[Votre_Majesté/T]	kept
+1707	Votre_Excellence	T	2	v. excellence	own	v5	423s243:H17/3[Votre_Excellence/P] ; 423s240:H05/3[V._Excellence/P]	not_audited
+1711	voul-	P	4	vouloir|voulu	own	own62+v5	423s259:C4/10[voul-/T] ; 423s243:H17/5[voul-/T] ; No199:14s238:L13/14[vouloir/T] ; No202:14s245:R03/13[voulu/T]	kept
+1713	voyage	T	1		own	own62	No199:14s238:L06/11[voyage/T]	not_audited
+1715	vrai-	P	3	vrais	own	v5+v61	423s259:C6/5[vrai-/P] ; 423s267:D5/3[vrai/T] ; No200:14s241:L24/13[vrais/T]	kept
+1717	-vue	P	4	vues	own	own62+v61	No201:14s243:L13/8[vues/T] ; No202:14s244:L10/11[vues/T] ; No202:14s245:R17/8[-vue/P] ; No202:14s245:R18/12[-vue/P]	kept
+1720	Varsovie	T	1		own	v5	423s253:L03/5[Varsovie/P]	not_audited
+1727	Vienne	T	3		own	own62+v61	No200:14s241:R03/2[Vienne/T] ; No199:14s238:L01/6[Vienne/P] ; No202:14s245:R11/7[underlined][Vienne/P]	dropped(from P)
+1732	-w-	T	3	ski|sw	own	own62+v5+v61	423s219:H08/12[-ski/T] ; No200:14s240:L20/3[-w-/T] ; No199:14s238:L03/6[-sw-/T]	not_audited
+1735	-we-	P	2		own	own62+v61	No200:14s241:R02/12[-we-/T] ; No199:14s238:L10/15[-we-/T]	kept
+1736	-c	T	1		own	v5	423s243:H10/16[-c/T]	not_audited
+1755	-ski	T	1		own	v61	No201:14s242:L09/11[-ski/T]	not_audited
+1757	-x	S	2		own	v5	423s253:L14/5[-x/S] ; 423s253:L17/12[-x/S]	kept
+1761	-xe	P	2		own	v61	No200:14s240:L23/14[-xe/P] ; No200:14s241:L24/2[-xe/P]	kept
+1766	-y-	S	6		own	own62+v5+v61	423s253:R03/11[-y-/T] ; No200:14s240:L23/1[y/S] ; No200:14s241:L22/1[y/S] ; No201:14s242:L22/6[y/S] ; No207:14s252:L05/5[y/S] ; No199:14s238:L03/14[y/S]	kept
+1776	York	S	2		own	v61	No200:14s240:L02/3[York/S] ; No200:14s240:L17/16[York/S]	kept
+1778	Z-	P	3		own	own62+v5+v61	423s254:A6/10[?/N] ; No200:14s241:R07/5[Z-/T] ; No202:14s245:L13/5[-z-/T]	kept
+1780	?	N	2		own	own62+v61	No201:14s243:R19/5[?/N] ; No202:14s245:R07/13[-z-/X]	not_audited
+1781	Za-	P	4		own	P188+v5+v61	423s243:H18/6[?/N] ; 423s240:H05/5[?/N] ; No207:14s252:L12/11[Za-/T] ; No188:14s227:R20/5[Za-/P]	kept
+1783	-ze-	T	1		own	v5	423s243:H02/10[-ze-/T]	not_audited
+1785	?	N	1		own	own62	No199:14s238:L17/3[?/X]	not_audited
+1806	a	S	107		own	P188+own62+v5+v61	423s253:L02/6[a/S] ; 423s253:L02/9[à/S] ; 423s253:L05/9[à/S] ; 423s253:L05/14[à/S] ; 423s253:L06/6[à/S] ; 423s253:L07/10[a/S] ; 423s253:L09/5[à/S] ; 423s253:L15/6[à/S] ; 423s253:L18/2[a/S] ; 423s253:L18/6[a/S] ; 423s253:R02/4[a/S] ; 423s253:R03/8[à/S] ; 423s253:R04/12[a/S] ; 423s253:R05/4[a/S] ; 423s253:R07/2[A-/S] ; 423s254:A1/10[a/S] ; 423s254:A3/8[à/S] ; 423s254:A5/14[a/S] ; 423s259:C5/3[à/S] ; 423s259:C5/5[à/S] ; 423s259:C8/9[à/S] ; 423s267:D5/5[a/S] ; 423s267:D6/10[à/S] ; 423s267:D11/2[à/S] ; 423s242:F2/10[a/S] ; 423s243:H03/12[a/P] ; 423s243:H07/8[a/P] ; 423s243:H07/12[à/P] ; 423s243:H08/6[à/P] ; 423s243:H11/9[a/P] ; 423s243:H15/15[a/P] ; 423s243:H17/15[à/P] ; 423s219:H05/7[?/N] ; 423s219:H09/12[a/P] ; No200:14s240:L05/7[à/S] ; No200:14s240:L09/14[a/S] ; No200:14s240:L18/6[a/S] ; No200:14s241:L04/6[a/S] ; No200:14s241:L16/4[à/S] ; No200:14s241:L16/13[à/S] ; No200:14s241:L17/2[à/S] ; No200:14s241:L17/6[à/S] ; No200:14s241:R06/13[à/S] ; No200:14s241:R07/6[-a-/S] ; No201:14s242:L01/8[a/S] ; No201:14s242:L01/14[à/S] ; No201:14s242:L05/12[a/S] ; No201:14s242:L06/4[a/S] ; No201:14s242:L07/4[a/S] ; No201:14s242:L09/12[a/S] ; No201:14s242:L11/7[a/S] ; No201:14s242:L12/3[à/S] ; No201:14s242:L14/10[a/S] ; No201:14s242:L17/7[à/S] ; No201:14s242:L18/15[a/S] ; No201:14s242:L22/14[a/S] ; No201:14s243:L03/8[à/S] ; No201:14s243:L05/10[-a-/S] ; No201:14s243:L08/2[à/S] ; No201:14s243:L11/7[a/S] ; No201:14s243:L12/5[à/S] ; No201:14s243:L16/3[a/S] ; No201:14s243:L18/1[à/S] ; No201:14s243:L19/6[à/S] ; No201:14s243:L20/8[à/S] ; No201:14s243:R02/2[à/S] ; No201:14s243:R03/9[a/S] ; No201:14s243:R07/1[a/S] ; No201:14s243:R12/2[à/S] ; No201:14s243:R13/5[à/S] ; No201:14s243:R14/8[à/S] ; No201:14s243:R17/2[-a/S] ; No201:14s243:R17/10[a/S] ; No201:14s243:R19/6[?/N] ; No207:14s252:L02/12[A-/S] ; No207:14s252:L07/6[A-/S] ; No202:14s244:L02/6[à/S] ; No202:14s244:L03/10[a/S] ; No202:14s244:L03/12[à/S] ; No202:14s244:L05/4[à/S] ; No202:14s244:L06/1[à/S] ; No202:14s244:L12/10[à/S] ; No202:14s244:L14/13[à/S] ; No199:14s238:L01/5[à/S] ; No199:14s238:L07/4[à/S] ; No199:14s238:L09/3[à/S] ; No199:14s238:L11/3[a/S] ; No199:14s238:L11/14[a/S] ; No199:14s238:L13/6[à/S] ; No199:14s238:L13/10[a/S] ; No199:14s238:L16/5[à/S] ; No199:14s238:L20/13[à/S] ; No202:14s245:L03/12[-a-/S] ; No202:14s245:L04/6[a/S] ; No202:14s245:L06/5[a/S] ; No202:14s245:L06/10[a/S] ; No202:14s245:L12/1[a/S] ; No202:14s245:L13/10[a/S] ; No202:14s245:R06/9[-a-/S] ; No202:14s245:R09/12[a/S] ; No202:14s245:R11/1[underlined][à/S] ; No202:14s245:R13/11[underlined][à/S] ; No202:14s245:R19/8[à/S] ; No188:14s227:R01/10[a/S] ; No188:14s227:R09/5[à/S] ; No188:14s227:R19/3[à/S] ; No188:14s227:R19/5[à/S]	kept
+1806x	?	N	1		own	v61	No201:14s243:R06/11[?/N]	not_audited
+1808	ab-	P	4		own	v5+v61	423s254:A6/11[?/N] ; 423s243:H14/4[ab-/T] ; No202:14s244:L12/1[Ab-/T] ; No202:14s244:L14/7[Ab-/T]	kept
+1810	Ac-	P	3	aca	own	v5+v61	423s240:H03/12[Aca-/T] ; No207:14s252:L04/16[Ac-/T] ; No207:14s252:L11/10[Ac-/T]	kept
+1811	ad-	S	6	de	own	P188+v5+v61	423s240:H03/13[-dé-/T] ; No200:14s240:L25/2[ad-/T] ; No207:14s252:L05/1[-ad-/T] ; No207:14s252:L07/14[-ad-/T] ; No207:14s252:L11/11[-ad-/T] ; No188:14s227:R08/7[ad-/S]	kept
+1812	Ac-	T	2	u	own	v5+v61	423s253:R07/5[-u-/T] ; No207:14s252:L07/13[Ac-/T]	not_audited
+1813	à	T	2		own	v5	423s259:C2/10[à/T] ; 423s243:H04/7[à/P]	dropped(from P)
+1814	ag-	T	1		own	v61	No207:14s252:L12/3[ag-/T]	not_audited
+1816	ai	S	11	seil	own	own62+v5+v61	423s253:L03/9[ai/S] ; 423s253:L04/2[ai/S] ; 423s253:R01/2[-seil-/T] ; 423s267:D5/11[ai/S] ; 423s267:D9/10[ai-/S] ; 423s243:H15/1[ai/P] ; No200:14s240:L14/6[-ai-/P] ; No200:14s241:L18/12[ai/S] ; No200:14s241:L19/12[-ai-/P] ; No202:14s244:L03/1[ai/S] ; No202:14s245:R16/3[underlined][-ai-/P]	kept
+1818	-ale	P	10	a|al	own	own62+v5+v61	423s267:D4/3[A-/T] ; No201:14s242:L05/10[-ale/P] ; No201:14s242:L11/6[-ale/P] ; No201:14s242:L14/4[-ale/P] ; No201:14s242:L17/12[-ale/P] ; No201:14s242:L21/1[-ale/P] ; No201:14s243:L16/13[-ale/P] ; No201:14s243:R06/4[-ale/P] ; No202:14s244:L19/6[-al-/P] ; No202:14s245:L09/2[Al-/P]	kept(out of run, protected)
+1820	?	N	1		own	v61	No200:14s240:L01/3[?/N]	not_audited
+1826	-rai-	T	1		own	v5	423s240:H03/9[-rai-/T]	not_audited
+1842	ti-	T	1		own	v5	423s253:R05/10[ti-/S]	not_audited
+1884	?	N	1		own	v61	No201:14s242:L06/12[./X]	not_audited
+1968	?	N	1		own	own62	No202:14s245:R20/2[?/N]	not_audited
+2000	?	N	1		own	v61	No201:14s243:R19/11[?/N]	not_audited
+2001	A-	T	1		own	v61	No200:14s240:L21/16[A-/T]	not_audited
+2002	Poto-	T	4	dau	own	v5	423s253:R12/3[Poto-/T] ; 423s253:R13/8[à/X] ; 423s243:H08/1[-dau/T] ; 423s219:H07/12[Poto-/T]	dropped(from P)
+2003	ap-	T	2	a	own	own62+v5	423s253:L16/10[sub][a/T] ; No202:14s245:L03/7[ap-/T]	not_audited
+2004	a	T	1		own	v5	423s254:A1/3[a/T]	not_audited
+2005	ar-	T	1		own	v5	423s243:H11/11[ar-/T]	not_audited
+2007	-at-	T	2	sa	own	own62+v5	423s219:H04/9[-sa-/T] ; No199:14s238:L02/6[-at-/T]	not_audited
+2008	au	S	21		own	own62+v5+v61	423s253:R02/12[au/S] ; 423s253:R05/6[au/S] ; 423s253:R08/10[au-/S] ; 423s253:R10/1[au-/S] ; 423s267:D2/6[au-/S] ; 423s267:D3/9[au/S] ; 423s267:D10/3[à_la/X] ; 423s267:D10/8[au/S] ; 423s267:D11/7[au-/S] ; 423s243:H04/1[au/P] ; 423s219:H01/9[au/P] ; 423s219:H06/16[Au-/T] ; No200:14s241:L21/8[au/S] ; No201:14s242:L07/11[au/S] ; No201:14s242:L21/4[au/S] ; No201:14s243:L13/2[au/S] ; No201:14s243:L18/9[au/S] ; No201:14s243:R01/8[au/S] ; No202:14s244:L10/6[au/S] ; No202:14s245:L05/10[au/S] ; No202:14s245:L18/11[au/S]	kept
+2015	-table	T	2	able	own	v61	No200:14s240:L25/8[-table/T] ; No201:14s243:R02/8[-able/T]	not_audited
+2018	abord	T	1		own	own62	No202:14s245:R08/10[abord/T]	not_audited
+2021	absolu-	T	1		own	own62	No199:14s238:L09/12[absolu-/T]	not_audited
+2024	accommod-	T	1		own	v61	No200:14s241:L17/4[accommod-/T]	not_audited
+2026	accor-	T	1		own	v5	423s243:H16/5[accor-/T]	not_audited
+2035	agréable	T	1		own	v5	423s240:H01/13[agréable/P]	not_audited
+2037	?	N	1		own	v5	423s253:R02/11[lettre/X]	not_audited
+2043	actuel-	S	4		own	P188+v61	No200:14s241:L10/5[actuel-/P] ; No200:14s241:L17/14[actuel-/P] ; No201:14s243:L17/5[actuel-/P] ; No188:14s227:R06/5[actuel-/S]	kept
+2045	affaire	P	6		own	own62+v5+v61	423s253:R10/9[affaire/P] ; No200:14s240:L03/1[affaire/T] ; No201:14s242:L10/12[affaire/P] ; No201:14s242:L19/7[affaire/P] ; No201:14s243:L21/4[affaire/P] ; No202:14s245:L05/7[affaire/P]	kept
+2051	-age	S	8		own	v5+v61	423s259:C3/3[?/T] ; No200:14s240:L01/7[-age/S] ; No200:14s240:L12/4[-age/S] ; No200:14s240:L15/9[-age/X] ; No200:14s240:L15/14[-age/S] ; No200:14s240:L21/1[-age/S] ; No200:14s241:L25/12[-age/S] ; No202:14s244:L09/2[-age/S]	kept
+2052	agi-	P	2		own	own62+v61	No207:14s252:L03/17[agi-/T] ; No202:14s245:R14/7[underlined][agi-/P]	kept
+2060	ainsi	P	2		own	own62	No199:14s238:L08/11[ainsi/P] ; No202:14s245:L08/11[ainsi/T]	kept
+2061	ajout-	S	2		own	P188+v61	No200:14s240:L22/7[ajout-/T] ; No188:14s227:R10/6[ajout-/S]	kept
+2062	aisé	T	1		own	v61	No201:14s243:L01/10[aisé/T]	not_audited
+2068	alors	T	2		own	v5+v61	423s219:H08/4[?/N] ; No201:14s242:L22/3[alors/T]	not_audited
+2071	ami-	S	8		own	v5+v61	423s254:A4/7[ami-/P] ; 423s243:H03/10[ami-/T] ; No200:14s241:L02/16[ami-/S] ; No200:14s241:L05/6[ami-/S] ; No200:14s241:L07/8[ami-/S] ; No200:14s241:L11/7[ami-/P] ; No200:14s241:L13/5[ami-/P] ; No200:14s241:L20/14[ami-/P]	kept
+2076c	ami-	T	1		own	v61	No201:14s243:L14/12[ami-/T]	not_audited
+2081	ancien-	T	1		own	own62	No202:14s245:L03/4[ancien-/T]	not_audited
+2082	-ence	S	9	ce|fiance|rance|rence	own	v5+v61	423s253:R08/16[-rence/S] ; 423s253:R10/6[-ence/S] ; 423s253:R14/2[-rance/S] ; 423s258:B3/7[-ce/S] ; 423s267:D4/1[-rence/S] ; 423s219:H02/10[-fiance/T] ; No200:14s241:L07/6[-ence/T] ; No200:14s241:L15/12[-ence/T] ; No201:14s243:L08/12[-ence/T]	kept(out of run, protected)
+2086	ans	P	2		own	v61	No200:14s240:L22/5[ans/T] ; No201:14s243:L09/4[-ans/T]	kept
+2087	-ant	S	18	tant	own	P188+own62+v5+v61	423s253:L11/2[-tant/S] ; 423s254:A5/10[-ant/S] ; 423s243:H08/5[-ant/T] ; 423s243:H11/16[-ant/T] ; No200:14s240:L02/6[-ant/P] ; No200:14s240:L13/7[-ant/S] ; No200:14s240:L22/8[-ant/S] ; No201:14s242:L04/6[-ant/S] ; No201:14s242:L09/3[-ant/S] ; No201:14s242:L15/11[-ant/S] ; No201:14s243:L04/3[-ant/S] ; No201:14s243:L07/9[-ant/S] ; No201:14s243:R05/5[-ant/S] ; No201:14s243:R08/7[-ant/S] ; No199:14s238:L09/11[-ant/S] ; No202:14s245:L16/5[-ant/S] ; No188:14s227:R10/7[-ant/S] ; No188:14s227:R20/1[-ant/S]	kept
+2102	appar-	T	1		own	v61	No200:14s241:L07/5[appar-/T]	not_audited
+2105	appren-	P	2		own	v5	423s253:L08/6[appren-/T] ; 423s240:H01/5[appren-/T]	kept
+2111	approuvé	T	1		own	v61	No201:14s242:L16/4[approuvé/T]	not_audited
+2113	après	P	6		own	own62+v5	423s253:R13/14[après/T] ; No199:14s238:L10/6[après/P] ; No202:14s245:L03/2[après/P] ; No202:14s245:L08/8[après/P] ; No202:14s245:L10/12[après/P] ; No202:14s245:R08/11[après/P]	kept
+2114	-ge-	T	1		own	v5	423s259:C3/2[-ge-/T]	not_audited
+2115	ar-	T	1		own	v5	423s254:A2/4[ar-/T]	not_audited
+2116	arrange-	S	2		own	v61	No200:14s240:L02/8[arrange-/S] ; No200:14s240:L18/4[arrange-/S]	kept
+2117	arrêter	T	1		own	v61	No201:14s243:R12/1[arrêter/T]	not_audited
+2118	arriv-	P	6	arrive	own	own62+v5+v61	423s219:H08/7[arrivé/P] ; No201:14s242:L20/7[arriv-/T] ; No201:14s243:R17/1[arriv-/T] ; No202:14s245:L10/14[arriv-/P] ; No202:14s245:L16/4[arriv-/P] ; No202:14s245:R02/12[underlined][arriv-/P]	kept
+2122	Assemblée	P	7		own	v61	No201:14s242:L05/7[Assemblée/P] ; No201:14s242:L11/3[Assemblée/P] ; No201:14s242:L14/2[Assemblée/P] ; No201:14s242:L17/9[Assemblée/P] ; No201:14s242:L20/11[Assemblée/P] ; No201:14s243:L16/10[Assemblée/P] ; No201:14s243:R06/2[Assemblée/P]	kept
+2123	assez	S	6	assu	own	P188+own62+v5+v61	423s253:L10/1[assez/P] ; 423s253:R14/1[assu-/T] ; No200:14s241:L12/9[assez/S] ; No200:14s241:L21/13[assez/S] ; No202:14s245:R12/2[underlined][assez/T] ; No188:14s227:R18/2[assez/S]	kept
+2125	?	N	1		own	v5	423s254:A2/13[assu-/X]	not_audited
+2126	-ation	S	12	ations	own	P188+own62+v61	No200:14s241:R06/4[-ations/T] ; No201:14s243:R05/11[-ation/T] ; No207:14s252:L03/5[-ation/T] ; No199:14s238:L05/11[-ation/P] ; No199:14s238:L16/14[-ation/P] ; No199:14s238:L18/4[-ation/P] ; No199:14s238:L19/11[-ation/P] ; No202:14s245:L19/5[-ation/P] ; No202:14s245:R08/6[-ation/P] ; No202:14s245:R12/5[underlined][-ation/P] ; No188:14s227:R11/3[-ation/S] ; No188:14s227:R18/8[-ation/S]	kept
+2130	atten-	S	3	attend	own	v5+v61	423s253:L14/12[atten-/S] ; 423s240:H04/12[atten-/T] ; No200:14s240:L03/8[attend/S]	kept
+2131	attenti-	T	2	attention	own	v5+v61	423s267:D13/6[attention/P] ; No200:14s240:L13/15[attenti-/P]	not_audited
+2132	aucune	P	2		own	own62+v61	No200:14s240:L08/14[aucune/T] ; No202:14s245:R04/4[aucune/P]	kept
+2133	audience	P	3		own	v61	No200:14s241:L22/4[audience/P] ; No201:14s242:L01/11[audience/P] ; No201:14s242:L06/11[audience/P]	kept
+2135	aujourd'hui	T	1		own	v5	423s243:H13/2[aujourd'hui/P]	not_audited
+2136	auprès	S	3		own	v5+v61	423s253:L12/9[auprès/S] ; 423s253:R14/14[auprès/S] ; No201:14s242:L11/10[auprès/P]	kept
+2137	aur-	P	2		own	own62	No202:14s245:R15/7[underlined][aur-/P] ; No202:14s245:R16/2[underlined][aur-/P]	kept
+2138	aussi	S	7		own	v5+v61	423s253:L13/5[aussi/S] ; 423s253:R02/7[aussi/S] ; 423s267:D5/9[aussi/S] ; 423s243:H04/14[aussi/P] ; No200:14s241:L09/16[aussi/S] ; No201:14s242:L09/14[aussi/S] ; No201:14s242:L12/11[aussi/S]	kept
+2141	?	N	3		own	v5+v61	423s219:H01/1[?/N] ; No207:14s252:L12/10[?/N] ; No202:14s244:L01/2[?/N]	not_audited
+2160	?	N	3		own	P188+v5+v61	423s219:H01/2[?/N] ; No200:14s241:R07/11[?/N] ; No188:14s227:R20/3[?/N]	not_audited
+2162	auteur	T	1		own	v5	423s243:H01/15[auteur/P]	not_audited
+2163	autre	S	7		own	P188+own62+v61	No200:14s240:L17/12[autre/S] ; No200:14s240:L19/2[autre/S] ; No200:14s240:L20/8[autre/S] ; No202:14s244:L12/12[autre/S] ; No199:14s238:L07/6[autre/S] ; No202:14s245:L19/3[autre/S] ; No188:14s227:R08/11[autre/S]	kept
+2163a	autr-	T	1		own	v61	No201:14s243:L21/6[autr-/T]	not_audited
+2163b	aut-	T	1		own	v61	No200:14s241:L15/5[aut-/T]	not_audited
+2164	aux	P	3		own	own62+v61	No200:14s241:L22/14[aux/T] ; No201:14s242:L02/15[aux/P] ; No199:14s238:L14/15[aux/P]	kept
+2166	Autriche	S	3		own	v61	No200:14s240:L25/15[Autriche/S] ; No200:14s241:L14/15[Autriche/S] ; No200:14s241:R01/2[Autriche/S]	kept
+2167	avanc-	T	1		own	v61	No200:14s240:L03/6[avanc-/T]	not_audited
+2168	avant	P	6	avan	own	v5+v61	423s253:L01/4[?/T] ; 423s253:R15/6[sub][avan-/T] ; No200:14s240:L15/7[avant/T] ; No201:14s242:L01/1[avant/P] ; No201:14s242:L17/2[avant/P] ; No201:14s243:R09/2[avantage/X]	kept
+2170	avec	S	19		own	P188+own62+v5+v61	423s253:R09/1[avec/S] ; 423s267:D4/7[avec/S] ; No200:14s240:L01/12[avec/S] ; No200:14s241:L06/7[avec/S] ; No200:14s241:L10/11[avec/S] ; No201:14s242:L10/2[avec/S] ; No201:14s242:L12/12[avec/S] ; No201:14s242:L21/9[avec/S] ; No201:14s243:L05/13[avec/S] ; No201:14s243:L06/7[avec/S] ; No201:14s243:R05/14[avec/S] ; No199:14s238:L04/11[avec/S] ; No199:14s238:L14/12[avec/S] ; No199:14s238:L17/10[avec/S] ; No202:14s245:R04/13[avec/S] ; No202:14s245:R08/7[avec/S] ; No202:14s245:R14/9[underlined][avec/S] ; No188:14s227:R01/12[avec/S] ; No188:14s227:R12/7[avec/S]	kept
+2170a	aven-	T	1		own	v61	No200:14s240:L13/2[aven-/T]	not_audited
+2172	ave-	T	1		own	v61	No200:14s241:L19/9[ave-/T]	not_audited
+2174	avis	S	2		own	P188+v61	No201:14s243:L20/10[avis/T] ; No188:14s227:R05/7[avis/S]	kept
+2175	avoir	S	8		own	own62+v5+v61	423s253:L05/3[?/X] ; No200:14s240:L04/11[avoir/S] ; No200:14s241:L08/13[avoir/S] ; No201:14s243:L18/6[avoir/S] ; No199:14s238:L01/8[avoir/S] ; No202:14s245:R10/10[underlined][avoir/S] ; No202:14s245:R11/12[underlined][avoir/S] ; No202:14s245:R19/1[avoir/S]	kept
+2176	avoit	S	9	avois|n'avoit	own	own62+v5+v61	423s253:L02/15[avois/S] ; 423s253:L08/14[avoit/S] ; 423s253:L13/13[n'avoit/T] ; No200:14s240:L16/11[avoit/S] ; No200:14s241:L12/7[avoit/S] ; No201:14s243:L19/10[avoit/S] ; No201:14s243:R16/8[avoit/S] ; No207:14s252:L03/1[appuy-/X] ; No202:14s245:R01/11[underlined][avoit/S]	kept
+2178	ayant	T	1		own	v61	No200:14s241:L10/8[ayant/T]	not_audited
+2186	Angleterre	S	4		own	P188+own62+v61	No200:14s240:L12/8[Angleterre/T] ; No201:14s242:L03/7[Angleterre/P] ; No199:14s238:L15/6[Angleterre/P] ; No188:14s227:R12/6[Angleterre/S]	kept(out of run, protected)
+2187	Anglois	T	1		own	P188	No188:14s227:R01/3[Anglois/S]	not_audited
+2188f	Arch-	T	1		own	v61	No200:14s240:L21/11[Arch-/T]	not_audited
+2202	-b-	T	2		own	own62+v61	No201:14s243:R19/7[?/N] ; No202:14s245:L07/7[-b-/T]	not_audited
+2203	Ba-	T	1		own	v5	423s259:C7/5[Ba-/T]	not_audited
+2204	-be	P	12		own	own62+v5+v61	423s253:L07/6[?/T] ; 423s242:F2/3[-be/T] ; 423s243:H14/5[-bé/T] ; 423s219:H07/3[Be-/T] ; No200:14s241:L04/2[?/N] ; No202:14s244:L01/10[-be-/T] ; No202:14s244:L12/2[-bé/T] ; No202:14s244:L14/8[-bé/T] ; No202:14s244:L16/5[-be-/T] ; No199:14s238:L12/11[-be-/P] ; No202:14s245:L09/6[-be-/P] ; No202:14s245:L13/6[-be-/P]	kept
+2205	Bi-	P	3		own	own62+v61	No200:14s240:L19/15[Bi-/P] ; No200:14s241:R02/8[Bi-/P] ; No199:14s238:L03/2[Bi-/P]	kept
+2206	-bo-	T	1		own	v61	No202:14s244:L08/5[-bo-/T]	not_audited
+2207	-bou-	T	2	bus	own	own62+v5	423s219:H06/9[-bus/T] ; No202:14s245:L18/4[-bou-/T]	not_audited
+2210	-ble	P	4		own	P188+own62+v5+v61	423s243:H17/13[?/N] ; No200:14s241:L06/6[-ble/T] ; No202:14s245:R13/4[underlined][-ble/P] ; No188:14s227:R09/11[-ble-/P]	kept
+2212	-blo-	P	6		own	P188+v5+v61	423s243:H18/7[?/N] ; 423s240:H05/6[?/N] ; No200:14s241:R07/7[-blo-/T] ; No201:14s242:L09/9[-blo-/P] ; No207:14s252:L12/12[-blo-/P] ; No188:14s227:R20/6[-blo-/P]	kept
+2216	Bri-	P	2		own	v5+v61	423s254:A1/14[Bri-/T] ; No202:14s244:L14/1[bri-/T]	kept
+2217	bro-	T	1		own	v5	423s242:F1/2[bro-/P]	not_audited
+2220	Bail-	T	1		own	v5	423s259:C2/12[Bail-/T]	not_audited
+2221	Bal	T	1		own	v5	423s254:A3/15[sub][Bal/P]	not_audited
+2222d	Bar-	T	1		own	v61	No201:14s243:L18/10[Bar-/T]	not_audited
+2223	beau	T	1		own	v5	423s219:H07/15[beau/P]	not_audited
+2226	beaucoup	S	7		own	P188+v5+v61	423s253:L10/13[beaucoup/S] ; 423s253:R10/3[beaucoup/S] ; 423s243:H07/6[beaucoup/P] ; No200:14s241:L17/8[beaucoup/S] ; No201:14s242:L19/9[beaucoup/S] ; No207:14s252:L04/3[beaucoup/S] ; No188:14s227:R03/12[beaucoup/S]	kept
+2231	bien	S	10		own	own62+v5+v61	423s253:R11/3[bien/T] ; 423s243:H17/6[bien/P] ; No200:14s240:L15/6[underlined][bien/S] ; No200:14s241:L08/12[bien/S] ; No200:14s241:L21/4[bien/S] ; No200:14s241:R05/2[bien/S] ; No201:14s243:R17/11[bien/S] ; No199:14s238:L14/1[bien/S] ; No202:14s245:R07/1[bien/S] ; No202:14s245:R09/4[bien/S]	kept
+2233	bon	S	4	bonne	own	v5+v61	423s253:L06/12[bon/S] ; 423s253:L08/9[bonne/S] ; No207:14s252:L02/4[bon/T] ; No202:14s244:L07/14[bon/T]	kept
+2234	?	N	1		own	v5	423s254:A2/1[?/X]	not_audited
+2237	du	T	1		own	v5	423s243:H01/13[du/P]	not_audited
+2242	-it	T	1		own	v5	423s258:B1/6[-it/T]	not_audited
+2245a	-bou-	T	1		own	own62	No202:14s245:L11/10[-bou-/T]	not_audited
+2247	Bavière	T	1		own	v61	No200:14s241:L18/3[Bavière/T]	not_audited
+2250	Berlin	S	11	tz	own	P188+v5+v61	423s253:L01/12[-tz-/T] ; 423s243:H01/9[-tz-/T] ; 423s243:H02/14[Berlin/P] ; 423s243:H04/11[?/N] ; 423s240:H04/8[Berlin/P] ; 423s219:H03/1[-tz-/T] ; No201:14s242:L18/7[Berlin/T] ; No201:14s243:L13/1[Berlin/P] ; No201:14s243:R04/13[Berlin/P] ; No201:14s243:R12/13[Berlin/P] ; No188:14s227:R07/4[Berlin/S]	kept(out of run, protected)
+2250c	-ber-	P	5	z	own	own62+v61	No200:14s241:L20/4[-z-/T] ; No201:14s243:L11/5[-ber-/T] ; No207:14s252:L01/6[-ber-/T] ; No202:14s244:L07/6[-ber-/T] ; No202:14s245:R08/1[-ber-/P]	not_audited
+2252	Brandebourg	S	5		own	v61	No200:14s240:L08/11[Brandebourg/S] ; No200:14s241:L01/3[Brandebourg/S] ; No200:14s241:L16/1[Brandebourg/S] ; No200:14s241:L16/8[Brandebourg/S] ; No200:14s241:R01/5[Brandebourg/S]	kept
+2252f	-bourg	P	3		own	own62+v61	No201:14s242:L10/9[-bourg/T] ; No201:14s243:R04/7[-bourg/T] ; No202:14s245:L08/7[-bourg/P]	not_audited
+2253d	bran-	T	1		own	v61	No200:14s240:L09/4[bran-/T]	not_audited
+2256	Britannique	T	1		own	v61	No200:14s240:L04/4[Britannique/T]	not_audited
+2257	Brunswick	T	1		own	v61	No201:14s243:L15/9[Brunswick/T]	not_audited
+2258	Buchholtz	T	1		own	v5	423s243:H09/9[Buchholtz/P]	not_audited
+2261	c.	T	1		own	own62	No199:14s238:L02/1[c./T]	not_audited
+2262	-c	S	12	deco	own	P188+own62+v5+v61	423s254:A6/6[?/T] ; 423s259:C2/4[-c/T] ; 423s243:H15/9[déco-/T] ; 423s243:H18/8[?/N] ; 423s219:H06/6[?/N] ; No200:14s240:L15/5[underlined][-c/T] ; No207:14s252:L12/13[-c-/T] ; No199:14s238:L19/2[underlined][-c/P] ; No188:14s227:R01/7[-c-/P] ; No188:14s227:R13/8[-c-/S] ; No188:14s227:R13/12[-c-/P] ; No188:14s227:R20/7[-c-/P]	kept
+2263	Ba-	T	1		own	v5	423s219:H08/10[Ba-/T]	not_audited
+2264	ca-	P	5	can	own	own62+v5+v61	423s243:H13/11[-can-/T] ; No200:14s240:L15/3[underlined][ca-/T] ; No201:14s242:L07/9[-ca-/P] ; No207:14s252:L02/13[-ca-/P] ; No202:14s245:R04/6[-ca-/P]	kept
+2266	ce	S	39	sance	own	P188+own62+v5+v61	423s253:L02/3[ce/S] ; 423s253:L05/1[-sance/T] ; 423s253:L09/6[ce/S] ; 423s253:L12/11[ce/S] ; 423s253:R02/15[ce/S] ; 423s253:R05/9[ce/S] ; 423s253:R12/9[ce/S] ; 423s253:R15/7[-ce-/S] ; 423s254:A2/7[Ce/S] ; 423s258:B1/2[n'est/X] ; 423s259:C5/10[ce/S] ; 423s243:H08/7[ce/P] ; 423s243:H10/2[ce/P] ; 423s219:H04/17[ce/P] ; No200:14s240:L09/10[ce/S] ; No200:14s240:L12/2[ce/S] ; No200:14s240:L23/16[ce/S] ; No200:14s241:L03/11[ce/S] ; No200:14s241:L05/3[ce/S] ; No200:14s241:L09/1[ce/S] ; No200:14s241:L09/11[ce/S] ; No201:14s242:L12/13[ce/S] ; No201:14s242:L19/13[-ce/P] ; No201:14s243:L08/5[-ce-/S] ; No201:14s243:L08/7[-ce/S] ; No201:14s243:R06/8[ce/S] ; No201:14s243:R18/6[-ce/P] ; No207:14s252:L09/3[ce/S] ; No207:14s252:L09/17[ce/S] ; No202:14s244:L03/8[ce/S] ; No202:14s244:L09/11[ce/S] ; No199:14s238:L04/12[ce/S] ; No199:14s238:L06/3[ce/S] ; No199:14s238:L13/7[ce/S] ; No199:14s238:L16/9[ce/S] ; No202:14s245:L06/3[ce/S] ; No202:14s245:R06/4[-cé-/P] ; No188:14s227:R09/6[ce/S] ; No188:14s227:R17/7[ce/S]	kept
+2267	-ci-	S	18	fici	own	own62+v5+v61	423s253:R11/6[-ci-/T] ; 423s243:H02/5[ci-/T] ; 423s243:H06/11[-ci/T] ; 423s243:H16/9[-ci-/T] ; 423s219:H01/17[ci/P] ; 423s219:H06/1[-fi-ci-/T] ; No200:14s240:L03/11[-ci/S] ; No200:14s240:L12/12[-ci/S] ; No201:14s242:L13/3[ci-/P] ; No201:14s243:L02/1[-ci-/P] ; No201:14s243:R10/3[-ci/S] ; No207:14s252:L06/5[-ci-/P] ; No202:14s244:L14/9[Ci-/P] ; No202:14s244:L20/6[ci-/P] ; No199:14s238:L05/14[-ci-/P] ; No199:14s238:L16/11[-ci/S] ; No202:14s245:L17/8[-ci-/P] ; No202:14s245:L18/9[-ci/S]	kept
+2270	-çu	P	9	cujus|prus	own	v5+v61	423s243:H09/5[Prus-/T] ; 423s240:H03/5[-çu/T] ; 423s219:H05/3[cujus/P] ; No200:14s240:L14/4[-cu-/T] ; No201:14s242:L02/5[-cu-/P] ; No201:14s242:L08/13[-cu-/P] ; No201:14s242:L13/5[-cu-/P] ; No201:14s243:R01/11[-cu-/P] ; No207:14s252:L04/11[cu-/P]	kept
+2271	cha-	T	2		own	v5	423s267:D1/11[sub][?/N] ; 423s243:H01/1[cha-/T]	not_audited
+2272	-che-	S	6		own	own62+v5+v61	423s253:L11/13[-che-/S] ; 423s253:R03/7[-che/S] ; 423s243:H12/16[-ché/T] ; No200:14s240:L09/5[-che/S] ; No200:14s241:L07/15[-che-/S] ; No202:14s245:L12/7[-che/S]	kept
+2273	-ch-	T	1		own	v5	423s219:H04/2[-ch-/T]	not_audited
+2274	-cho-	P	4		own	own62+v61	No200:14s240:L20/1[-cho-/P] ; No200:14s241:R02/10[-cho-/P] ; No199:14s238:L03/4[-cho-/P] ; No199:14s238:L10/13[-cho-/P]	kept
+2275	-chu-	P	5		own	own62+v5+v61	423s242:F1/3[-chu-/P] ; No201:14s243:R04/4[-chu-/T] ; No202:14s245:L08/5[-chu-/P] ; No202:14s245:L11/7[-chu-/P] ; No202:14s245:L18/2[-chu-/P]	kept
+2283	-cré-	T	1		own	own62	No202:14s245:R13/9[underlined][-cré-/T]	not_audited
+2284	cri-	T	3	crimi|scrire	own	P188+v5+v61	423s243:H08/12[crimi-/T] ; No202:14s244:L04/4[-scrire/T] ; No188:14s227:R18/10[cri-/P]	not_audited
+2287	Cabinet	S	5		own	v5+v61	423s253:R06/6[Cabinet/S] ; 423s253:R09/5[Cabinet/S] ; 423s267:D4/11[Cabinet/S] ; No201:14s243:R16/7[Cabinet/S] ; No202:14s244:L15/12[Cabinet/S]	kept
+2302	campagne	T	1		own	v61	No202:14s244:L02/5[campagne/T]	not_audited
+2305	capable	T	3		own	own62+v5+v61	423s243:H06/6[?/N] ; No200:14s240:L16/2[capable/T] ; No199:14s238:L10/11[Bi-/X]	not_audited
+2305c	capa-	T	1		own	v61	No207:14s252:L06/4[capa-/T]	not_audited
+2308	car-	S	5		own	v5+v61	423s253:R04/1[car-/S] ; 423s254:A5/4[car/S] ; 423s267:D10/12[car/S] ; No201:14s242:L20/5[car/P] ; No201:14s243:R09/12[car/P]	kept
+2308a	-ca-	T	1		own	v61	No207:14s252:L07/7[-ca-/T]	not_audited
+2310	caractéri-	T	1		own	v61	No201:14s243:R17/12[caractéri-/T]	not_audited
+2315f	cat-	P	2		own	v61	No201:14s243:R07/11[cat-/T] ; No201:14s243:R09/6[cat-/T]	not_audited
+2320	ce	T	1		own	v5	423s253:L13/7[ce/T]	not_audited
+2321	cela	S	4		own	v5+v61	423s254:A5/12[cela/P] ; No200:14s240:L04/6[cela/S] ; No200:14s241:L10/10[cela/S] ; No201:14s243:R16/14[cela/S]	kept
+2322	celle	S	5	celles	own	P188+v5+v61	423s253:L04/7[celles/P] ; No200:14s241:L15/14[celle/T] ; No201:14s243:L09/10[celle/T] ; No201:14s243:R10/2[celle/T] ; No188:14s227:R06/12[celle/S]	kept
+2323	celui	P	3		own	own62+v61	No200:14s241:L25/6[celui/T] ; No202:14s245:L12/9[celui/P] ; No202:14s245:L18/8[celui/P]	kept
+2326	cent_mille	T	1		own	v61	No200:14s240:L10/7[cent_mille/T]	not_audited
+2327	cependant	S	4		own	v5+v61	423s253:L15/10[cependant/P] ; No200:14s241:L03/6[cependant/S] ; No201:14s242:L14/11[cependant/S] ; No202:14s244:L06/13[cependant/S]	kept
+2332	certaines	T	2	certaine	own	own62+v61	No200:14s241:R01/14[certaines/T] ; No202:14s245:R17/3[certaine/T]	not_audited
+2334	ces	S	13		own	own62+v5+v61	423s253:L18/10[ces/S] ; 423s259:C7/2[-ces/S] ; 423s267:D13/11[ces/S] ; 423s243:H06/9[Ces/P] ; 423s240:H04/6[-ces/T] ; No200:14s240:L03/9[ces/S] ; No200:14s240:L12/10[ces/S] ; No200:14s240:L25/11[ces/S] ; No200:14s241:L06/16[ces/S] ; No200:14s241:L08/4[ces/S] ; No201:14s243:L03/12[ces/S] ; No199:14s238:L15/4[-ces/P] ; No202:14s245:R10/2[ces/S]	kept
+2335	c'est	P	2		own	v5	423s253:R09/9[c'est/P] ; 423s243:H10/7[c'est/P]	kept
+2335c	c'est	P	2		own	own62	No202:14s245:L01/13[c'est/P] ; No202:14s245:R05/3[c'est/P]	not_audited
+2337	cet	S	9		own	own62+v61	No200:14s240:L18/3[cet/S] ; No200:14s241:L19/8[cet/S] ; No201:14s242:L14/14[cet/S] ; No201:14s242:L21/7[cet/S] ; No201:14s243:L06/8[cet/S] ; No201:14s243:L19/7[cet/S] ; No201:14s243:R19/1[son/X] ; No202:14s245:L09/12[cet/S] ; No202:14s245:R05/7[cet/S]	kept
+2338	cette	S	20		own	P188+own62+v5+v61	423s253:L02/10[cette/S] ; 423s253:L08/8[cette/S] ; 423s253:R12/15[cette/S] ; 423s240:H01/1[cette/P] ; No200:14s240:L07/10[cette/S] ; No200:14s240:L09/7[cette/S] ; No200:14s240:L11/7[cette/S] ; No200:14s240:L19/5[cette/S] ; No200:14s241:L11/6[cette/S] ; No201:14s242:L06/10[cette/S] ; No201:14s242:L08/11[cette/S] ; No201:14s242:L11/2[cette/S] ; No201:14s242:L13/1[cette/S] ; No201:14s243:L08/3[cette/S] ; No201:14s243:R13/6[cette/S] ; No199:14s238:L18/2[cette/S] ; No202:14s245:R14/1[underlined][cette/S] ; No202:14s245:R18/10[cette/S] ; No188:14s227:R10/12[cette/S] ; No188:14s227:R16/6[cette/S]	kept
+2340	ceux	P	2		own	v61	No200:14s240:L11/2[ceux/T] ; No207:14s252:L05/16[ceux/T]	kept
+2345	cha-	T	1		own	v5	423s253:L14/7[cha-/T]	not_audited
+2348	changé	T	1		own	own62	No202:14s245:R16/4[underlined][changé/T]	not_audited
+2350	?	N	1		own	P188	No188:14s227:R20/10[?/N]	not_audited
+2361	autre	T	1		own	v5	423s253:L04/4[autre/P]	not_audited
+2363	autre	T	1		own	v5	423s267:D12/3[autre/T]	not_audited
+2370	?	N	1		own	v5	423s243:H18/13[?/N]	not_audited
+2371	chargé	T	1		own	v61	No200:14s240:L20/10[chargé/T]	not_audited
+2373	charm-	T	1		own	v5	423s253:L08/3[charm-/P]	not_audited
+2374	chass-	T	1		own	v5	423s259:C2/6[chass-/T]	not_audited
+2375	avoir	T	1		own	v5	423s267:D11/11[avoir/P]	not_audited
+2377	Chefs	T	1		own	v61	No201:14s243:L09/1[Chefs/T]	not_audited
+2380	cher-	S	4	che	own	v5+v61	423s253:L05/11[sub][-che-/S] ; 423s253:L11/12[cher-/S] ; 423s253:R03/6[cher-/S] ; No200:14s240:L07/7[cher-/P]	kept
+2383	?	N	1		own	v5	423s253:L01/6[?/T]	not_audited
+2385	frère	T	1		own	v5	423s253:R15/3[frère/T]	not_audited
+2386	choisi-	T	1		own	v61	No207:14s252:L05/12[choisi-/T]	not_audited
+2387	choix	T	1		own	v61	No202:14s244:L08/1[choix/T]	not_audited
+2388	chose	P	3		own	own62	No202:14s245:L04/5[chose/P] ; No202:14s245:L16/3[chose/P] ; No202:14s245:R17/1[chose/P]	kept
+2389	?	N	1		own	v61	No201:14s243:L04/4[?/N]	not_audited
+2402	-cin	T	1		own	v5	423s219:H03/11[-cin/T]	not_audited
+2404	circonspection	P	2		own	v61	No201:14s242:L20/3[circonspection/T] ; No201:14s243:R18/1[circonspection/T]	kept
+2404a	cir-	T	1		own	v61	No201:14s242:L08/12[cir-/T]	not_audited
+2405	circonstances	S	6		own	own62+v61	No200:14s240:L12/11[circonstances/S] ; No200:14s241:L10/4[circonstances/S] ; No200:14s241:L20/12[circonstances/S] ; No200:14s241:R02/1[circonstances/S] ; No202:14s244:L20/13[circonstances/S] ; No202:14s245:R05/11[circonstances/S]	kept
+2405i	cir-	T	1		own	v61	No201:14s242:L02/4[cir-/T]	not_audited
+2410b	Col-	T	1		own	v61	No202:14s244:L08/3[Col-/T]	not_audited
+2411	comme	S	13		own	P188+own62+v5+v61	423s267:D2/3[?/N] ; 423s243:H08/11[comme/P] ; 423s243:H13/3[comme/P] ; No200:14s240:L06/14[comme/S] ; No200:14s240:L11/9[comme/S] ; No200:14s241:L06/2[comme/S] ; No200:14s241:L25/3[comme/S] ; No202:14s244:L09/5[comme/S] ; No202:14s244:L15/4[comme/S] ; No202:14s245:L01/12[comme/S] ; No202:14s245:R14/12[underlined][comme/S] ; No202:14s245:R16/12[comme/S] ; No188:14s227:R05/5[comme/S]	kept
+2413	combien	P	2		own	v61	No207:14s252:L04/8[combien/T] ; No207:14s252:L07/11[combien/T]	kept
+2414	combat	T	2	lie	own	v5+v61	423s219:H04/13[-liè-/T] ; No200:14s240:L10/12[combat/T]	not_audited
+2415	?	N	1		own	v5	423s254:A6/12[sub][?/N]	not_audited
+2417	commission	T	1		own	v61	No201:14s243:R15/12[commission/T]	not_audited
+2418	commende-	T	1		own	v5	423s267:D2/9[commende-/P]	not_audited
+2418c	command-	T	1		own	v61	No201:14s243:L09/3[command-/T]	not_audited
+2420	commence-	S	2		own	P188+v61	No200:14s241:L14/4[commence-/T] ; No188:14s227:R05/12[commence-/S]	kept
+2423	communi-	P	3	communiqu	own	own62+v61	No201:14s242:L02/12[communi-/P] ; No201:14s242:L07/8[communi-/P] ; No202:14s245:R02/5[underlined][communiqu-/T]	kept
+2425c	-compa-	T	1		own	v61	No200:14s241:L06/4[-compa-/T]	not_audited
+2426	com-	T	1		own	own62	No199:14s238:L14/2[com-/T]	not_audited
+2428	Comte	P	15	cte	own	own62+v5+v61	423s253:L01/8[?/T] ; 423s243:H11/4[?/N] ; 423s219:H02/12[Cte/P] ; No201:14s242:L10/4[Comte/T] ; No201:14s243:R04/2[Comte/T] ; No201:14s243:R17/5[Comte/T] ; No207:14s252:L01/2[Comte/T] ; No202:14s244:L16/1[Comte/T] ; No199:14s238:L12/7[Comte/P] ; No202:14s245:L06/8[Comte/P] ; No202:14s245:L07/3[Comte/P] ; No202:14s245:L08/3[Comte/P] ; No202:14s245:L11/5[Comte/P] ; No202:14s245:L12/11[Comte/P] ; No202:14s245:L17/12[Comte/P]	kept
+2431	con-	S	5		own	P188+own62+v5+v61	423s242:F1/5[con-/S] ; 423s242:F2/7[con-/S] ; No201:14s243:L16/5[con-/T] ; No199:14s238:L14/8[con-/T] ; No188:14s227:R15/8[con-/P]	kept
+2433	concern-	T	1		own	v61	No201:14s242:L04/5[concern-/T]	not_audited
+2434	conç-	T	1		own	v61	No201:14s242:L15/3[conç-/T]	not_audited
+2435	des	T	1		own	v5	423s253:R01/4[des/T]	not_audited
+2436	consen-	T	1		own	v5	423s253:R05/13[consen-/T]	not_audited
+2438	conduite	T	1		own	v61	No201:14s243:R17/9[conduite/T]	not_audited
+2440	confé-	S	3	confere	own	v5+v61	423s253:R08/15[confé-/S] ; 423s267:D3/12[confé-/S] ; No201:14s242:L09/13[conféré/T]	kept
+2442	-s	T	3	con	own	v5	423s243:H13/9[-s/T] ; 423s219:H02/9[con-/T] ; 423s219:H05/17[?/N]	not_audited
+2443	confiden-	T	1		own	own62	No202:14s245:R09/7[confiden-/T]	not_audited
+2448	conjecture	T	1		own	P188	No188:14s227:R05/2[conjecture/P]	not_audited
+2452	connu	T	1		own	v61	No200:14s240:L14/11[connu/T]	not_audited
+2455	conseiller	T	1		own	v61	No201:14s243:R15/8[conseiller/T]	not_audited
+2456	consente-	T	2	consen	own	v5+v61	423s253:L17/1[consen-/T] ; No200:14s240:L03/13[consente-/S]	not_audited
+2457	conséquent	P	4		own	own62+v61	No201:14s242:L16/8[conséquent/T] ; No202:14s244:L03/3[conséquent/T] ; No199:14s238:L16/2[conséquent/P] ; No202:14s245:L14/14[conséquent/T]	kept
+2460	considér-	T	1		own	own62	No202:14s245:R12/4[underlined][considér-/T]	not_audited
+2464	constitu-	P	2		own	v61	No201:14s243:L11/12[constitu-/T] ; No201:14s243:L17/3[constitu-/T]	kept
+2467	contenu	T	1		own	v61	No201:14s242:L21/5[contenu/T]	not_audited
+2470	continu-	P	4		own	own62+v5+v61	423s253:L18/7[continu-/T] ; No200:14s241:L12/4[continu-/P] ; No200:14s241:R06/10[continu-/P] ; No199:14s238:L06/8[continu-/P]	kept
+2472	contre	S	8		own	v5+v61	423s243:H13/14[contre/P] ; No200:14s240:L08/3[contre/S] ; No200:14s241:L04/15[contre-/S] ; No200:14s241:L23/9[contre/S] ; No201:14s242:L13/14[contre/S] ; No201:14s243:L08/13[contre/S] ; No201:14s243:R16/9[contre-/S] ; No202:14s244:L19/8[contre/S]	kept
+2474	contre	T	1		own	v5	423s259:C7/3[contre/P]	not_audited
+2478	convenable-	T	1		own	v5	423s253:L12/7[convenable-/P]	not_audited
+2480	conven-	T	1		own	P188	No188:14s227:R12/3[conven-/P]	not_audited
+2481	convers-	T	2	conver	own	own62+v5	423s219:H04/8[conver-/T] ; No202:14s245:R08/5[convers-/T]	not_audited
+2485	correspondance	T	2	cor	own	P188+v5	423s259:C8/7[cor-/T] ; No188:14s227:R04/3[correspondance/S]	not_audited
+2500	?	N	4		own	v5+v61	423s254:A6/15[?/N] ; 423s240:H05/9[?/N] ; No200:14s241:R07/4[?/N] ; No207:14s252:L12/9[?/N]	not_audited
+2701	cour	S	14	cou	own	P188+own62+v5+v61	423s259:C9/10[sub][-cou-/T] ; No200:14s241:L22/12[cour/T] ; No201:14s242:L03/1[cour/P] ; No201:14s242:L18/5[cour/P] ; No201:14s242:L22/5[cour/P] ; No201:14s243:L02/6[cour/P] ; No201:14s243:L12/12[cour/P] ; No201:14s243:R04/11[cour/P] ; No201:14s243:R11/2[cour/P] ; No199:14s238:L15/1[cour/S] ; No202:14s245:R11/5[underlined][cour/S] ; No202:14s245:R14/2[underlined][cour/S] ; No188:14s227:R06/8[cour/S] ; No188:14s227:R11/5[cour/S]	kept
+2701c	cou-	T	1		own	own62	No202:14s245:R13/2[underlined][cou-/T]	not_audited
+2703	Courier	T	1		own	P188	No188:14s227:R01/2[Courier/S]	not_audited
+2706	craindre	P	2		own	v61	No201:14s243:L03/9[craindre/T] ; No202:14s244:L09/8[craindre/T]	kept
+2708	crédit	P	2		own	v5+v61	423s267:D7/8[crédit/P] ; No200:14s240:L24/9[crédit/T]	kept
+2710	croi-	S	7	crois|croy	own	own62+v5+v61	423s253:L14/4[croi-/S] ; 423s253:L17/11[Croi-/S] ; 423s253:R13/9[croi-/S] ; 423s243:H11/15[croy-/T] ; No200:14s241:R03/12[croi-/P] ; No200:14s241:R04/15[croi-/P] ; No202:14s245:R15/5[underlined][crois/T]	kept
+2711	-té-	T	1		own	v5	423s259:C6/8[-té-/T]	not_audited
+2731	-d-	P	5	de	own	own62+v5+v61	423s267:D10/1[de/T] ; No200:14s241:R05/15[-d-/T] ; No199:14s238:L01/13[-d/P] ; No199:14s238:L02/10[-d/P] ; No199:14s238:L08/4[-d-/P]	kept
+2732	d'	S	45		own	P188+own62+v5+v61	423s253:L04/3[d'/S] ; 423s253:L08/5[d'/S] ; 423s253:L10/15[d'/S] ; 423s253:R10/4[d'/S] ; 423s253:R12/13[d'/S] ; 423s253:R13/13[d'/S] ; 423s267:D4/2[d'/S] ; 423s267:D12/2[d'/S] ; 423s267:D13/1[d'/S] ; 423s243:H09/3[?/N] ; No200:14s240:L05/12[d'/S] ; No200:14s240:L18/16[d'/S] ; No200:14s240:L24/11[d'/S] ; No200:14s240:L25/14[d'/S] ; No200:14s241:L07/7[d'/S] ; No200:14s241:L14/14[d'/S] ; No200:14s241:L15/4[d'/S] ; No200:14s241:L15/10[d'/S] ; No200:14s241:L25/7[d'/S] ; No200:14s241:R01/1[d'/S] ; No201:14s242:L03/6[d'/S] ; No201:14s242:L03/9[d'/S] ; No201:14s243:L13/4[d'/S] ; No201:14s243:L21/5[d'/S] ; No201:14s243:R09/1[d'/S] ; No201:14s243:R11/14[d'/S] ; No201:14s243:R14/11[d'/S] ; No201:14s243:R15/2[d'/S] ; No202:14s244:L02/9[d'/S] ; No202:14s244:L12/7[d'/S] ; No202:14s244:L20/4[d'/S] ; No199:14s238:L06/14[d'/S] ; No199:14s238:L09/14[d'/S] ; No199:14s238:L10/5[d'/S] ; No202:14s245:L01/8[d'/S] ; No202:14s245:L03/1[d'/S] ; No202:14s245:L09/1[d'/S] ; No202:14s245:L17/2[d'/S] ; No202:14s245:R07/3[d'/S] ; No202:14s245:R08/9[d'/S] ; No202:14s245:R10/9[underlined][d'/S] ; No202:14s245:R16/13[d'/S] ; No202:14s245:R17/5[d'/S] ; No188:14s227:R08/10[d'/S] ; No188:14s227:R12/5[d'/S]	kept
+2733	ve-	T	2	dai	own	v5	423s243:H08/2[ve-/T] ; 423s243:H16/1[dai-/T]	not_audited
+2734	de	S	143	le	own	P188+own62+v5+v61	423s253:L03/4[de/S] ; 423s253:L05/6[de/S] ; 423s253:L06/4[de/S] ; 423s253:L09/3[de/S] ; 423s253:L12/3[de/S] ; 423s253:L12/10[de/S] ; 423s253:L13/1[De-/S] ; 423s253:L13/6[de/S] ; 423s253:R01/5[Lé-/T] ; 423s253:R05/8[de/S] ; 423s253:R11/5[dé-/T] ; 423s253:R12/8[de/S] ; 423s253:R15/1[de/S] ; 423s253:R15/9[de/S] ; 423s254:A4/5[de/S] ; 423s258:B2/9[de/S] ; 423s258:B3/2[de/S] ; 423s259:C8/8[-de/S] ; 423s267:D1/9[?/N] ; 423s267:D10/10[de/S] ; 423s243:H01/5[?/N] ; 423s243:H02/13[de/P] ; 423s243:H04/4[de/P] ; 423s243:H14/6[De-/T] ; 423s243:H17/4[de/P] ; 423s243:H18/2[de/P] ; 423s240:H01/6[de/P] ; 423s240:H02/5[de/P] ; 423s240:H04/7[de/P] ; 423s240:H05/2[de/P] ; 423s219:H01/11[de/P] ; 423s219:H02/13[de/P] ; 423s219:H03/10[-de-/T] ; 423s219:H04/16[de/P] ; 423s219:H11/4[de/P] ; No200:14s240:L02/2[de/S] ; No200:14s240:L02/11[de/S] ; No200:14s240:L04/1[de/S] ; No200:14s240:L06/7[de/S] ; No200:14s240:L08/10[de/S] ; No200:14s240:L09/2[de/S] ; No200:14s240:L09/6[de/S] ; No200:14s240:L11/1[de/S] ; No200:14s240:L14/15[de/S] ; No200:14s240:L16/3[de/S] ; No200:14s240:L19/4[de/S] ; No200:14s240:L20/11[de/S] ; No200:14s240:L21/6[de/S] ; No200:14s240:L22/3[de/S] ; No200:14s240:L24/8[de/S] ; No200:14s240:L25/10[de/S] ; No200:14s241:L01/2[de/S] ; No200:14s241:L02/7[de/S] ; No200:14s241:L05/15[de/S] ; No200:14s241:L09/5[de/S] ; No200:14s241:L13/6[de/S] ; No200:14s241:L13/12[de/S] ; No200:14s241:L15/15[de/S] ; No200:14s241:L19/14[de/S] ; No200:14s241:L21/10[de/S] ; No200:14s241:L24/6[de/S] ; No200:14s241:R01/4[de/S] ; No200:14s241:R02/6[de/S] ; No200:14s241:R03/1[de/S] ; No200:14s241:R03/5[de/S] ; No200:14s241:R03/11[de/S] ; No200:14s241:R04/3[de/S] ; No201:14s242:L03/2[de/S] ; No201:14s242:L03/12[de/S] ; No201:14s242:L04/3[de/S] ; No201:14s242:L05/2[de/S] ; No201:14s242:L06/9[de/S] ; No201:14s242:L07/13[de/S] ; No201:14s242:L11/14[de/S] ; No201:14s242:L12/15[de/S] ; No201:14s242:L13/10[de/S] ; No201:14s242:L14/5[de/S] ; No201:14s242:L18/6[de/S] ; No201:14s242:L19/10[de/S] ; No201:14s242:L20/2[de/S] ; No201:14s242:L21/6[de/S] ; No201:14s243:L06/10[de/S] ; No201:14s243:L12/13[de/S] ; No201:14s243:L14/7[de/S] ; No201:14s243:L15/8[de/S] ; No201:14s243:L16/1[de/S] ; No201:14s243:L17/6[de/S] ; No201:14s243:L18/12[de/S] ; No201:14s243:L19/3[-de/S] ; No201:14s243:L20/11[de/S] ; No201:14s243:R03/4[de/S] ; No201:14s243:R04/12[de/S] ; No201:14s243:R07/4[de/S] ; No201:14s243:R08/10[de/S] ; No201:14s243:R12/12[de/S] ; No201:14s243:R13/7[de/S] ; No201:14s243:R15/7[de/S] ; No201:14s243:R16/1[de/S] ; No201:14s243:R18/15[de/S] ; No207:14s252:L02/14[-dé-/S] ; No207:14s252:L03/12[de/S] ; No207:14s252:L04/4[de/S] ; No207:14s252:L06/3[de/S] ; No207:14s252:L07/2[de/S] ; No207:14s252:L07/8[-dé-/S] ; No207:14s252:L09/2[de/S] ; No207:14s252:L09/13[de/S] ; No207:14s252:L10/15[de/S] ; No207:14s252:L12/6[de/S] ; No202:14s244:L04/1[de/S] ; No202:14s244:L10/12[de/S] ; No202:14s244:L20/2[de/S] ; No199:14s238:L05/6[de/S] ; No199:14s238:L11/12[de/S] ; No199:14s238:L13/13[de/S] ; No199:14s238:L17/1[de/S] ; No199:14s238:L19/9[de/S] ; No202:14s245:L05/12[de/S] ; No202:14s245:L12/8[de/S] ; No202:14s245:L13/13[de/S] ; No202:14s245:L19/1[de/S] ; No202:14s245:R02/1[underlined][de/S] ; No202:14s245:R05/6[de/S] ; No202:14s245:R06/5[-dé/P] ; No202:14s245:R11/6[underlined][de/S] ; No202:14s245:R11/9[underlined][de/S] ; No202:14s245:R12/3[underlined][de/S] ; No202:14s245:R13/5[underlined][de/S] ; No202:14s245:R13/14[underlined][de/S] ; No202:14s245:R15/10[underlined][de/S] ; No202:14s245:R16/5[underlined][de/S] ; No202:14s245:R18/2[de/S] ; No202:14s245:R18/7[de/S] ; No202:14s245:R19/6[de/S] ; No188:14s227:R03/8[de/S] ; No188:14s227:R06/9[de/S] ; No188:14s227:R07/1[de/S] ; No188:14s227:R11/6[de/S] ; No188:14s227:R12/10[de/S] ; No188:14s227:R14/12[de/S] ; No188:14s227:R16/5[de/S] ; No188:14s227:R16/12[de/S] ; No188:14s227:R19/8[de/S]	kept
+2735	di	S	9		own	P188+v5+v61	423s253:L01/2[di/S] ; 423s253:L09/7[di-/S] ; 423s253:R04/5[Di-/S] ; 423s254:A2/9[di-/S] ; 423s258:B2/11[-di-/S] ; 423s259:C1/7[di-/S] ; No201:14s243:R01/10[-di-/T] ; No201:14s243:R15/4[Di-/T] ; No188:14s227:R04/4[di-/S]	kept
+2736	do-	S	4		own	v61	No200:14s240:L07/1[do-/S] ; No200:14s240:L10/4[do-/S] ; No200:14s240:L23/13[-do-/S] ; No200:14s241:L24/1[-do-/S]	kept
+2737	-du	S	47	duc	own	P188+own62+v5+v61	423s253:L03/11[-du/S] ; 423s253:L07/12[-du/S] ; 423s253:L15/4[du/S] ; 423s253:L16/3[du/S] ; 423s253:L19/4[du/S] ; 423s253:R06/3[du/S] ; 423s253:R06/5[du/S] ; 423s253:R09/4[du/S] ; 423s253:R09/6[du/S] ; 423s253:R12/6[du/S] ; 423s254:A3/11[du/S] ; 423s259:C1/9[du/S] ; 423s259:C2/2[du/S] ; 423s267:D4/10[du/S] ; 423s267:D7/9[du/S] ; 423s219:H02/11[du/P] ; 423s219:H06/5[-duc-/T] ; 423s219:H08/1[du/P] ; No200:14s240:L05/1[du/S] ; No200:14s240:L15/4[underlined][-du-/S] ; No200:14s241:L13/10[du/S] ; No200:14s241:L14/3[du/S] ; No200:14s241:L25/10[du/S] ; No201:14s242:L01/12[du/S] ; No201:14s242:L04/14[du/S] ; No201:14s242:L11/11[du/S] ; No201:14s243:L18/8[-du/S] ; No201:14s243:R15/13[du/S] ; No201:14s243:R16/6[du/S] ; No207:14s252:L03/6[du/S] ; No207:14s252:L05/9[du/S] ; No202:14s244:L04/12[du/S] ; No202:14s244:L05/1[du/S] ; No202:14s244:L05/7[du/S] ; No202:14s244:L15/9[du/S] ; No202:14s244:L15/11[du/S] ; No202:14s244:L15/13[du/S] ; No202:14s244:L18/8[du/S] ; No199:14s238:L04/5[du/S] ; No199:14s238:L12/6[du/S] ; No199:14s238:L12/14[du/S] ; No199:14s238:L20/11[-du-/S] ; No202:14s245:L05/4[du/S] ; No202:14s245:L12/10[du/S] ; No202:14s245:L17/11[du/S] ; No202:14s245:R01/5[underlined][du/S] ; No188:14s227:R05/11[du/S]	kept
+2737o	?	N	1		own	v61	No201:14s243:R06/13[?/N]	not_audited
+2738	-dra	P	4		own	v5+v61	423s253:R11/2[-dra/T] ; 423s243:H05/6[-dra/T] ; No201:14s242:L08/7[-dra-/T] ; No201:14s243:L12/3[-dra/T]	kept
+2740	-dre	T	1		own	v61	No201:14s243:L18/3[-dre/T]	not_audited
+2747	-daigne	T	1		own	v61	No201:14s242:L04/1[-daigne/T]	not_audited
+2751	dans	S	28		own	P188+own62+v5+v61	423s253:L11/7[dans/S] ; 423s253:R02/8[dans/S] ; 423s254:A2/2[dans/S] ; 423s259:C3/5[dans/S] ; 423s243:H10/1[dans/P] ; 423s219:H10/1[dans/P] ; No200:14s240:L08/7[dans/S] ; No200:14s240:L12/9[dans/S] ; No200:14s241:L09/10[dans/S] ; No200:14s241:L20/8[dans/S] ; No200:14s241:R06/1[dans/S] ; No201:14s242:L10/10[dans/S] ; No201:14s243:L13/6[dans/S] ; No201:14s243:R14/3[dans/S] ; No207:14s252:L01/10[dans/S] ; No202:14s244:L04/8[dans/S] ; No202:14s244:L10/9[dans/S] ; No202:14s244:L18/4[dans/S] ; No199:14s238:L08/6[dans/S] ; No199:14s238:L16/8[dans/S] ; No202:14s245:L02/3[dans/S] ; No202:14s245:L04/9[dans/S] ; No202:14s245:L14/6[dans/S] ; No202:14s245:R04/3[dans/S] ; No202:14s245:R05/9[dans/S] ; No202:14s245:R08/3[dans/S] ; No188:14s227:R09/13[dans/S] ; No188:14s227:R18/5[dans/S]	kept
+2754	d'autant	T	1		own	v61	No200:14s240:L24/15[d'autant/T]	not_audited
+2756	de-	T	1		own	v5	423s219:H06/4[de-/T]	not_audited
+2761	déclar-	S	7	declare	own	P188+own62+v5+v61	423s259:C4/5[déclar-/P] ; No200:14s240:L04/12[déclaré/T] ; No200:14s241:L14/9[dans/X] ; No199:14s238:L13/11[déclar-/P] ; No199:14s238:L18/3[déclar-/P] ; No202:14s245:L19/4[déclar-/T] ; No188:14s227:R11/2[déclar-/S]	kept
+2762	déco-	T	1		own	v5	423s253:L18/3[sub][déco-/T]	not_audited
+2766	désir-	T	1		own	v5	423s253:R02/5[désir-/P]	not_audited
+2768	déjà	S	4	de	own	P188+own62+v5+v61	423s253:L14/6[sub][de/T] ; No200:14s240:L03/3[déjà/T] ; No199:14s238:L08/13[déjà/P] ; No188:14s227:R17/12[déjà/S]	kept
+2770	de_la	S	25	de l'	own	P188+own62+v5+v61	423s253:L17/10[de_la/S] ; 423s253:R03/15[de_la/S] ; 423s253:R11/8[de_la/S] ; 423s253:R11/11[de_la/S] ; 423s259:C2/5[de_la/S] ; 423s267:D3/11[de_la/S] ; 423s243:H02/8[de_la/P] ; 423s243:H03/4[de_la/P] ; 423s243:H05/14[de_la/P] ; 423s240:H03/11[de_l'/P] ; 423s219:H04/7[de_la/P] ; No200:14s240:L01/8[de_la/S] ; No200:14s240:L07/3[de_la/S] ; No200:14s240:L12/7[de_la/P] ; No201:14s242:L10/13[de_la/S] ; No201:14s243:L09/11[de_la/S] ; No207:14s252:L02/3[de_la/S] ; No202:14s244:L13/10[de_la/S] ; No199:14s238:L12/2[de_la/S] ; No199:14s238:L15/8[de_la/S] ; No199:14s238:L15/11[de_la/S] ; No202:14s245:R11/4[underlined][de_la/S] ; No188:14s227:R11/4[de_la/S] ; No188:14s227:R12/2[de_la/S] ; No188:14s227:R15/11[de_la/S]	kept
+2770a	de_l'	S	18		own	own62+v61	No200:14s241:L03/3[de_l'/S] ; No200:14s241:L05/5[de_l'/S] ; No200:14s241:L09/13[de_l'/S] ; No200:14s241:L20/15[de_l'/S] ; No201:14s242:L13/12[de_l'/S] ; No201:14s243:L13/9[de_l'/S] ; No207:14s252:L02/11[de_l'/S] ; No207:14s252:L04/15[de_l'/S] ; No207:14s252:L07/5[de_l'/S] ; No207:14s252:L11/9[de_l'/S] ; No202:14s244:L11/12[de_l'/S] ; No202:14s244:L14/6[de_l'/S] ; No199:14s238:L01/3[de_l'/S] ; No199:14s238:L05/1[de_l'/S] ; No199:14s238:L06/12[de_l'/S] ; No199:14s238:L11/5[de_l'/S] ; No199:14s238:L15/5[de_l'/S] ; No202:14s245:R03/7[underlined][de_l'/S]	not_audited
+2771	délai	T	2	delais	own	v5+v61	423s219:H09/16[délai/P] ; No200:14s241:R05/9[délais/T]	not_audited
+2775	demain	T	2		own	v5	423s253:R08/8[demain/X] ; 423s219:H09/1[demain/P]	not_audited
+2775c	dem-	T	1		own	v61	No200:14s241:L01/6[dem-/T]	not_audited
+2776	demande	P	11	deman	own	own62+v5+v61	423s253:L02/7[deman-/S] ; 423s253:L04/10[deman-/S] ; 423s253:R05/1[deman-/S] ; 423s259:C9/1[deman-/S] ; No201:14s242:L06/8[demande/P] ; No201:14s242:L10/14[demande/P] ; No201:14s242:L19/8[demande/P] ; No201:14s243:R03/10[demande/P] ; No201:14s243:R05/4[demande/P] ; No199:14s238:L12/1[demande/P] ; No202:14s245:L17/4[demande/P]	kept
+2778	démi-	P	2		own	own62+v61	No202:14s244:L15/6[démi-/T] ; No199:14s238:L12/3[démi-/T]	kept
+2778a	dem-	T	1		own	v61	No202:14s244:L16/8[dem-/T]	not_audited
+2781	De-	T	2		own	v5	423s253:R02/1[sub][De-/T] ; 423s240:H02/7[De-/T]	not_audited
+2781a	-den-	P	3		own	v61	No201:14s242:L19/12[-den-/T] ; No201:14s243:R18/5[-den-/T] ; No202:14s244:L12/3[-den-/T]	not_audited
+2783	départ	S	4		own	P188+v5+v61	423s219:H10/3[départ/P] ; No201:14s243:R11/6[départ-/T] ; No201:14s243:R14/10[départ-/T] ; No188:14s227:R03/10[départ/S]	kept
+2784	Département	P	2		own	own62	No202:14s245:L02/6[Département/T] ; No202:14s245:L05/5[Département/T]	kept
+2785	dépêché	T	1		own	v61	No201:14s243:L19/12[dépêché/T]	not_audited
+2786	dépend-	T	2	depen	own	P188+v5	423s253:R11/1[dépen-/T] ; No188:14s227:R13/1[dépend-/S]	not_audited
+2788	depuis	P	3		own	own62+v5+v61	423s253:R08/2[?/T] ; No202:14s244:L02/1[depuis/T] ; No199:14s238:L11/8[depuis/T]	kept
+2801	der-	S	7		own	own62+v5+v61	423s253:R08/4[der-/S] ; 423s254:A3/12[der-/S] ; 423s267:D9/11[-der/S] ; No200:14s240:L20/5[-der/P] ; No200:14s241:R02/14[-der/P] ; No199:14s238:L03/8[-der/T] ; No199:14s238:L11/2[-der/T]	kept
+2802	dernier	S	4		own	P188+own62	No202:14s245:L09/9[dernier/P] ; No188:14s227:R10/2[dernier/S] ; No188:14s227:R11/1[dernier/S] ; No188:14s227:R14/10[dernier/S]	kept
+2803	des	S	26		own	P188+own62+v5+v61	423s253:R13/5[des/S] ; 423s254:A4/2[des/S] ; 423s258:B3/3[dés-/S] ; 423s267:D3/3[des/S] ; 423s267:D6/1[?/X] ; 423s243:H13/7[des/P] ; 423s240:H04/2[des/P] ; No200:14s241:L23/13[des/P] ; No200:14s241:R01/13[des/P] ; No200:14s241:R04/11[des/P] ; No201:14s242:L04/11[des/S] ; No201:14s242:L16/14[des/S] ; No201:14s243:L01/12[des/S] ; No201:14s243:L02/5[des/S] ; No201:14s243:L10/13[des/S] ; No201:14s243:L21/3[des/S] ; No201:14s243:R02/3[des/S] ; No201:14s243:R15/11[des/S] ; No207:14s252:L02/9[des/S] ; No202:14s244:L08/2[des/S] ; No199:14s238:L07/14[des/S] ; No202:14s245:L05/6[des/S] ; No202:14s245:L17/6[des/S] ; No202:14s245:R01/12[underlined][des/S] ; No202:14s245:R10/12[underlined][des/S] ; No188:14s227:R13/4[des/S]	kept
+2805	nou-	T	1		own	v5	423s253:L03/2[nou-/T]	not_audited
+2811	dessus	T	1		own	v5	423s219:H02/1[dessus/P]	not_audited
+2812	destin-	T	1		own	v5	423s254:A1/11[destin-/P]	not_audited
+2817	dettes	T	1		own	v61	No200:14s240:L04/15[dettes/T]	not_audited
+2824	deven-	T	1		own	v61	No200:14s241:L21/5[deven-/T]	not_audited
+2825	devien-	T	1		own	v61	No201:14s243:L12/2[devien-/T]	not_audited
+2826	devoit	P	3	devoir	own	v5+v61	423s267:D12/12[devoir/P] ; 423s219:H10/5[devoit/P] ; No201:14s243:L13/12[devoit/T]	kept
+2830	deux	S	8		own	own62+v5+v61	423s219:H01/12[deux/P] ; 423s219:H02/6[deux/P] ; No200:14s240:L06/11[deux/S] ; No200:14s240:L25/12[deux/S] ; No200:14s241:L08/5[deux/S] ; No199:14s238:L02/4[deux/S] ; No202:14s245:L10/7[deux/S] ; No202:14s245:L15/1[deux/S]	kept
+2833	différem-	T	2	differ	own	own62+v61	No202:14s244:L17/10[différem-/T] ; No199:14s238:L20/1[différ-/T]	not_audited
+2835	difficulté	T	1		own	v5	423s253:L17/4[difficulté/P]	not_audited
+2836	digne	T	1		own	own62	No202:14s245:L01/6[digne/T]	not_audited
+2838	dire	P	5		own	own62+v5+v61	423s243:H09/12[dire/P] ; No202:14s244:L03/6[dire/T] ; No199:14s238:L08/12[dire/P] ; No202:14s245:L15/11[dire/P] ; No202:14s245:R15/13[underlined][dire/P]	kept
+2840	directe	T	1		own	v61	No201:14s243:R05/12[directe/T]	not_audited
+2845	dis-	S	6	di	own	P188+v5+v61	423s253:L13/8[di-/T] ; 423s254:A6/3[dis-/T] ; 423s219:H06/3[-dis/T] ; No200:14s241:L05/1[-dis-/T] ; No201:14s243:L01/14[dis-/T] ; No188:14s227:R16/10[dis-/S]	kept
+2847	dit	S	12		own	own62+v5+v61	423s254:A1/4[dit/S] ; 423s254:A6/1[dit/S] ; 423s243:H12/8[dit/P] ; No200:14s241:L04/7[dit/S] ; No200:14s241:L10/9[dit/S] ; No200:14s241:L12/8[dit/S] ; No200:14s241:L18/13[dit/S] ; No201:14s243:L11/8[dit/S] ; No202:14s244:L13/3[dit/S] ; No199:14s238:L07/8[dit/S] ; No202:14s245:L19/8[dit/S] ; No202:14s245:R09/13[dit/S]	kept
+2852	doit	S	6		own	P188+own62+v61	No200:14s240:L04/10[doit/S] ; No200:14s240:L23/2[doit/S] ; No201:14s243:L18/5[doit/S] ; No199:14s238:L01/7[doit/S] ; No202:14s245:R18/13[doit/S] ; No188:14s227:R09/1[doit/S]	kept
+2854	donc	P	2		own	v61	No201:14s243:R18/9[donc/T] ; No207:14s252:L04/2[donc/T]	kept
+2855	donn-	S	7		own	v5+v61	423s253:R14/6[donn-/S] ; 423s267:D11/12[donn-/S] ; No200:14s240:L18/10[donn-/P] ; No200:14s241:L22/8[donn-/P] ; No200:14s241:R03/8[donn-/P] ; No201:14s243:R07/6[donn-/P] ; No201:14s243:R10/7[donn-/P]	kept
+2856	dont	S	10		own	v5+v61	423s253:L17/13[dont/S] ; 423s253:R10/15[dont/S] ; 423s267:D1/6[comme/X] ; 423s242:F2/5[dont/S] ; 423s219:H03/3[dont/P] ; No201:14s242:L05/5[dont/S] ; No201:14s243:L06/13[dont/S] ; No201:14s243:L09/13[dont/S] ; No201:14s243:R17/7[dont/S] ; No202:14s244:L20/11[dont/S]	kept
+2858	doute	S	2		own	v61	No200:14s240:L02/12[doute/S] ; No200:14s240:L07/14[doute/S]	kept
+2863	droit	P	2		own	own62+v61	No201:14s242:L04/12[droit/T] ; No199:14s238:L07/3[-droit/T]	kept
+2864	-oient	T	1		own	v61	No201:14s242:L22/2[-oient/T]	not_audited
+2871	dur-	P	2		own	v61	No200:14s241:L11/15[dur-/P] ; No200:14s241:R06/14[dur-/P]	kept
+2883	Dresde	T	1		own	own62	No202:14s245:R19/9[Dresde/T]	not_audited
+2887	Duc	S	4		own	v61	No200:14s240:L02/1[Duc/S] ; No200:14s240:L05/2[Duc/S] ; No200:14s240:L17/15[Duc/S] ; No201:14s243:L15/4[Duc/S]	kept
+2888	Duchesse	T	1		own	v61	No200:14s240:L21/13[Duchesse/T]	not_audited
+3000	-é	S	53	de|ee|mie|se|serve|te	own	own62+v5+v61	423s253:L02/8[-é/S] ; 423s253:L08/4[-é/S] ; 423s253:L10/12[-é/X] ; 423s253:L15/14[-se/X] ; 423s253:L18/8[-é/S] ; 423s253:R02/6[-é/S] ; 423s253:R05/2[-de/X] ; 423s253:R08/14[-ère/X] ; 423s254:A1/12[-é/S] ; 423s254:A4/9[-é/S] ; 423s258:B3/5[-i-/X] ; 423s259:C2/7[-e/X] ; 423s259:C4/6[-é/S] ; 423s259:C9/9[é-/S] ; 423s267:D7/5[-é/S] ; 423s267:D8/6[-é/S] ; 423s267:D9/2[-e/S] ; 423s267:D11/13[-é/S] ; 423s243:H03/6[-de/T] ; 423s243:H03/14[?/N] ; 423s243:H06/4[-te/T] ; 423s243:H10/10[?/N] ; 423s243:H12/3[?/N] ; 423s243:H13/6[-se/T] ; 423s240:H03/14[-mie/T] ; 423s219:H01/6[-serve/T] ; 423s219:H04/15[?/N] ; 423s219:H07/2[?/N] ; No200:14s240:L21/15[-e/S] ; No200:14s240:L22/15[-e/S] ; No200:14s241:L01/8[-e-/S] ; No200:14s241:L03/2[-é/S] ; No200:14s241:L05/8[-é/S] ; No200:14s241:L07/10[-é/S] ; No200:14s241:L13/1[-e/S] ; No201:14s242:L05/11[?/N] ; No201:14s243:L07/14[-e-/S] ; No201:14s243:L15/1[-é/S] ; No201:14s243:L19/2[-e-/S] ; No201:14s243:R07/3[-é/S] ; No201:14s243:R07/12[-é-/S] ; No201:14s243:R09/7[-é-/S] ; No201:14s243:R12/7[E-/S] ; No207:14s252:L05/2[-é-/S] ; No207:14s252:L07/15[-é-/S] ; No207:14s252:L08/1[-e/S] ; No207:14s252:L11/12[-é-/S] ; No207:14s252:L11/14[-e/S] ; No202:14s244:L11/7[-ée/S] ; No202:14s244:L14/5[-e/S] ; No199:14s238:L13/12[-é/S] ; No202:14s245:L07/8[-e-/S] ; No202:14s245:L11/1[-é/S]	kept
+3005	-ée	P	10	e|mee	own	P188+own62+v5+v61	423s253:R14/7[-ée/T] ; 423s254:A2/5[-mée/T] ; No201:14s242:L05/8[?/N] ; No201:14s242:L11/4[?/N] ; No201:14s242:L17/10[?/N] ; No201:14s242:L20/12[?/N] ; No201:14s243:L16/11[?/N] ; No199:14s238:L20/2[-ée/P] ; No202:14s245:R07/7[-ée/T] ; No188:14s227:R07/9[-é/P]	kept
+3007	-é	T	1		own	v5	423s254:A5/3[sub][-é/T]	not_audited
+3008	-eh-	T	1		own	v5	423s219:H03/5[-eh-/T]	not_audited
+3012	El-	P	4	d'etat|mel	own	own62+v5+v61	423s243:H09/2[d'Etat/P] ; No200:14s240:L22/1[-mél-/T] ; No199:14s238:L02/11[El-/P] ; No199:14s238:L06/9[-el-/P]	kept
+3013	-ème	T	1		own	own62	No202:14s245:L16/10[-ème/T]	not_audited
+3014	en	S	39	hen|nen	own	P188+own62+v5+v61	423s253:L04/1[en/S] ; 423s253:L06/8[en/S] ; 423s253:L18/9[en/X] ; 423s254:A5/7[en/S] ; 423s259:C1/1[en/S] ; 423s259:C4/1[en/S] ; 423s267:D11/10[en/S] ; 423s243:H11/6[Hen-/T] ; 423s243:H12/9[en/P] ; 423s240:H02/13[-en-/T] ; 423s240:H04/5[-en-/T] ; 423s219:H06/2[-en-/T] ; 423s219:H07/6[-nen-/T] ; No200:14s240:L10/3[en/S] ; No200:14s240:L24/3[en/S] ; No200:14s241:L06/15[en/S] ; No200:14s241:L18/16[en/S] ; No200:14s241:R03/3[en/S] ; No201:14s242:L04/10[-en/S] ; No201:14s242:L07/3[en/S] ; No201:14s242:L15/5[en/S] ; No201:14s243:L04/1[en/S] ; No201:14s243:R01/5[en/S] ; No201:14s243:R05/9[en/S] ; No201:14s243:R08/4[en/S] ; No201:14s243:R11/5[en/S] ; No202:14s244:L02/4[en/S] ; No202:14s244:L20/5[en/S] ; No199:14s238:L07/2[en-/S] ; No202:14s245:L07/11[en/S] ; No202:14s245:L14/5[-en/P] ; No202:14s245:L17/3[en/S] ; No202:14s245:R10/1[en/S] ; No202:14s245:R14/6[underlined][en/S] ; No202:14s245:R19/4[en/S] ; No188:14s227:R03/13[en/S] ; No188:14s227:R05/1[en/S] ; No188:14s227:R10/5[en/S] ; No188:14s227:R14/9[en/S]	kept
+3015	ép-	T	1		own	P188	No188:14s227:R04/10[ép-/T]	not_audited
+3017	-er	S	45	de|der|re|ver	own	own62+v5+v61	423s253:L01/10[?/X] ; 423s253:L06/10[-er/S] ; 423s253:L07/9[?/X] ; 423s253:R03/4[-er/S] ; 423s253:R03/12[-er/S] ; 423s253:R04/3[-è-/X] ; 423s253:R08/6[-er/S] ; 423s254:A3/14[-er/S] ; 423s267:D11/4[-er/S] ; 423s267:D13/3[-er/S] ; 423s243:H01/7[?/N] ; 423s243:H16/6[-dé/T] ; 423s243:H17/2[-er/T] ; 423s243:H17/9[-der/T] ; 423s219:H04/14[-re/T] ; 423s219:H05/6[?/N] ; 423s219:H09/8[-ver/T] ; No200:14s240:L16/5[-er/S] ; No200:14s240:L20/4[-er-/S] ; No200:14s240:L20/13[-er/S] ; No200:14s241:L02/14[-er/S] ; No200:14s241:L11/16[-er/S] ; No200:14s241:L14/2[-er/S] ; No200:14s241:L16/15[-er/S] ; No200:14s241:L17/5[-er/S] ; No200:14s241:L22/9[-er/S] ; No200:14s241:R06/11[-er-/S] ; No200:14s241:R06/15[-er/S] ; No201:14s243:L14/2[-er/S] ; No201:14s243:L14/10[-er/S] ; No201:14s243:L21/2[-er/S] ; No201:14s243:R01/4[-er/S] ; No201:14s243:R03/8[-er/S] ; No201:14s243:R07/7[-er/S] ; No201:14s243:R08/14[-er/S] ; No201:14s243:R13/12[-er-/S] ; No207:14s252:L03/2[-er/S] ; No199:14s238:L03/7[-er-/S] ; No199:14s238:L04/8[-er/S] ; No202:14s245:L07/5[-er-/S] ; No202:14s245:L15/6[-er/S] ; No202:14s245:L17/5[-er/S] ; No202:14s245:R02/6[underlined][-er/S] ; No202:14s245:R03/5[underlined][-er/S] ; No202:14s245:R09/6[-er/S]	kept
+3018	-s	S	25	es|tes	own	P188+own62+v5+v61	423s254:A3/7[-es/S] ; 423s259:C6/6[-es/S] ; 423s259:C6/9[-s/S] ; 423s259:C9/12[-es/S] ; 423s259:C10/3[-es/S] ; 423s267:D3/8[-tes/S] ; 423s267:D6/5[?/X] ; 423s243:H13/13[-es/T] ; No200:14s240:L06/3[-s/P] ; No200:14s241:L20/11[-s/P] ; No200:14s241:L24/11[-s/P] ; No201:14s242:L22/8[?/N] ; No201:14s242:L22/10[?/N] ; No201:14s243:L02/4[-s/P] ; No201:14s243:L04/11[-s/P] ; No201:14s243:L17/13[-s/P] ; No201:14s243:R05/13[-s/P] ; No207:14s252:L05/7[-s/P] ; No199:14s238:L09/2[-s/S] ; No199:14s238:L10/3[-s/S] ; No199:14s238:L14/6[-s/S] ; No202:14s245:L01/2[-s/S] ; No202:14s245:L01/7[-s/S] ; No202:14s245:R02/8[underlined][-s/S] ; No188:14s227:R14/8[-s/X]	kept(out of run, protected)
+3020	et	S	74	enfin|mett	own	P188+own62+v5+v61	423s253:L06/3[et/S] ; 423s253:L10/14[et/S] ; 423s253:L18/5[et/S] ; 423s253:R04/10[et/S] ; 423s253:R10/14[et/S] ; 423s253:R15/12[-êt/S] ; 423s254:A4/1[et/S] ; 423s258:B3/1[et/S] ; 423s259:C4/3[et/S] ; 423s259:C10/1[et/S] ; 423s267:D12/6[et/S] ; 423s243:H15/6[-mett-/T] ; 423s243:H16/13[et/P] ; 423s219:H03/13[et/P] ; 423s219:H08/16[enfin/P] ; No200:14s240:L02/13[et/S] ; No200:14s240:L06/4[et/S] ; No200:14s240:L08/2[et/S] ; No200:14s240:L12/5[underlined][?/X] ; No200:14s240:L12/13[et/S] ; No200:14s240:L15/15[et/S] ; No200:14s240:L16/6[et/S] ; No200:14s240:L21/8[et/S] ; No200:14s240:L24/5[et/S] ; No200:14s240:L24/10[et/S] ; No200:14s241:L01/1[et/S] ; No200:14s241:L01/5[et/S] ; No200:14s241:L05/12[et/S] ; No200:14s241:L08/15[et/S] ; No200:14s241:L12/2[et/S] ; No200:14s241:L12/12[et/S] ; No200:14s241:L13/9[et/S] ; No200:14s241:L17/1[et/S] ; No200:14s241:L18/14[et/S] ; No200:14s241:L22/6[et/S] ; No200:14s241:L23/4[et/S] ; No200:14s241:L24/12[et/S] ; No200:14s241:R01/3[et/S] ; No201:14s242:L04/2[et/S] ; No201:14s242:L15/8[et/P] ; No201:14s242:L16/5[et/S] ; No201:14s242:L20/1[et/S] ; No201:14s243:L07/10[et/S] ; No201:14s243:L08/8[et/S] ; No201:14s243:L09/2[et/S] ; No201:14s243:L14/6[et/S] ; No201:14s243:L17/1[et/S] ; No201:14s243:L17/8[et/S] ; No201:14s243:R12/14[et/S] ; No201:14s243:R18/2[et/S] ; No207:14s252:L05/14[et/S] ; No202:14s244:L05/13[et/S] ; No202:14s244:L06/5[et/S] ; No202:14s244:L08/10[et/S] ; No202:14s244:L10/8[et/S] ; No202:14s244:L12/13[et/S] ; No202:14s244:L17/6[et/S] ; No202:14s244:L17/12[et/S] ; No199:14s238:L02/2[et/S] ; No199:14s238:L02/14[et/S] ; No199:14s238:L05/9[et/S] ; No199:14s238:L08/9[?/X] ; No199:14s238:L09/9[et/S] ; No199:14s238:L15/10[et/S] ; No199:14s238:L19/3[et/S] ; No199:14s238:L20/6[et/S] ; No202:14s245:L08/10[et/S] ; No202:14s245:R01/7[underlined][et/S] ; No202:14s245:R15/14[underlined][et/S] ; No202:14s245:R18/4[et/S] ; No188:14s227:R06/11[et/S] ; No188:14s227:R07/3[et/S] ; No188:14s227:R08/13[et/S] ; No188:14s227:R16/9[et/S]	kept
+3021	eu	S	5		own	own62+v5+v61	423s253:R04/13[eu/S] ; 423s267:D5/6[eu/S] ; 423s242:F2/1[Eu-/P] ; No201:14s242:L01/9[eu/S] ; No199:14s238:L01/9[eu/T]	kept
+3031	éclair-	P	2		own	own62	No199:14s238:L05/13[éclair-/P] ; No202:14s245:L17/7[éclair-/T]	kept
+3035	écrit	P	3		own	v5+v61	423s253:L05/4[?/T] ; No201:14s242:L15/1[écrit/P] ; No201:14s242:L21/8[écrit/P]	kept
+3036	écus	P	2		own	v61	No200:14s240:L05/13[écus/P] ; No200:14s240:L10/8[écus/P]	kept
+3041	effet	S	2		own	P188+v61	No200:14s240:L24/4[effet/T] ; No188:14s227:R08/1[effet/S]	kept
+3044	égale-	S	3		own	P188+v61	No201:14s242:L07/5[égale-/T] ; No201:14s243:L03/6[égale-/T] ; No188:14s227:R15/3[égale-/S]	kept
+3045	égard	P	5		own	own62+v61	No201:14s243:L19/8[égard/T] ; No202:14s244:L05/6[égard/T] ; No202:14s244:L06/3[égard/T] ; No202:14s245:R11/3[underlined][égard/P] ; No202:14s245:R13/13[underlined][égard/P]	kept
+3048	Electeur	P	2		own	own62+v5	423s267:D9/13[Electeur/P] ; No202:14s245:R18/1[Électeur/T]	kept
+3051	Electo-	T	1		own	v5	423s259:C3/7[Electo-/T]	not_audited
+3053	elle	P	9	tuelle	own	own62+v5+v61	423s267:D10/7[-tuelle/T] ; 423s240:H01/3[elle/P] ; No200:14s241:L04/9[-elle-/P] ; No200:14s241:L11/9[elle/P] ; No200:14s241:L11/14[elle/P] ; No201:14s243:R03/12[-elle-/P] ; No201:14s243:R10/10[elle/P] ; No199:14s238:L19/13[-elle/P] ; No202:14s245:R09/9[-elle/T]	kept
+3058	empêche-	T	1		own	v61	No200:14s240:L23/7[empêche-/T]	not_audited
+3060	Empereur	S	15		own	own62+v5+v61	423s267:D9/5[Empereur/P] ; No200:14s241:L03/4[Empereur/S] ; No200:14s241:L05/11[Empereur/S] ; No200:14s241:L09/14[Empereur/S] ; No200:14s241:L13/8[Empereur/S] ; No200:14s241:L21/1[Empereur/S] ; No201:14s242:L02/10[Empereur/S] ; No201:14s242:L13/13[Empereur/S] ; No201:14s243:L13/10[Empereur/S] ; No199:14s238:L01/4[Empereur/S] ; No199:14s238:L05/2[Empereur/S] ; No199:14s238:L06/13[Empereur/S] ; No199:14s238:L11/6[Empereur/S] ; No199:14s238:L18/8[Empereur/S] ; No202:14s245:R17/11[Empereur/S]	kept
+3063	encore	S	2		own	v5	423s267:D6/6[encore/T] ; 423s267:D12/1[encore/S]	kept
+3064	empresse-	T	1		own	v61	No200:14s241:L02/1[empresse-/T]	not_audited
+3065	encore	S	17	encor	own	P188+own62+v5+v61	423s253:L14/2[encore/S] ; 423s253:L14/14[encore/S] ; 423s253:R09/11[encore/S] ; 423s267:D3/2[encore/S] ; 423s243:H07/7[encore/P] ; 423s243:H13/1[encore/P] ; 423s219:H01/7[encor/P] ; No200:14s240:L18/15[encore/S] ; No200:14s240:L20/9[encore/S] ; No200:14s241:R06/16[encore/S] ; No201:14s242:L16/13[encore/S] ; No201:14s243:R02/12[encore/S] ; No207:14s252:L02/1[encore/S] ; No202:14s245:R07/2[encore/S] ; No188:14s227:R02/13[encore/S] ; No188:14s227:R10/8[encore/S] ; No188:14s227:R13/3[encore/S]	kept
+3066	encourager	T	1		own	v61	No207:14s252:L05/15[encourager/T]	not_audited
+3068	enfant	T	1		own	v61	No200:14s240:L16/1[enfant/T]	not_audited
+3073	expo-	T	1		own	v5	423s243:H13/5[expo-/T]	not_audited
+3076	ensemble	T	1		own	v61	No200:14s241:L25/1[ensemble/T]	not_audited
+3077	-ent	S	13	dent	own	P188+own62+v5+v61	423s253:L04/11[-dent/S] ; 423s259:C9/2[-dent/S] ; 423s259:C9/8[-ent/S] ; No200:14s240:L05/6[-ent/S] ; No200:14s240:L11/6[-ent/S] ; No200:14s240:L11/14[-ent/S] ; No200:14s241:R05/1[-ent/S] ; No200:14s241:R05/6[-ent/S] ; No201:14s243:L02/10[-ent/S] ; No202:14s245:R02/13[underlined][-ent/S] ; No188:14s227:R13/2[-ent/S] ; No188:14s227:R15/2[-ent/S] ; No188:14s227:R16/11[-ent/S]	kept
+3078	?	N	4		own	own62+v5+v61	423s267:D14/4[?/N] ; No200:14s241:R07/10[?/N] ; No202:14s244:L01/1[?/N] ; No202:14s245:R19/11[?/N]	not_audited
+3088	?	N	2		own	v5	423s240:H05/10[?/N] ; 423s219:H11/9[?/N]	not_audited
+3102	entraîner	T	1		own	own62	No202:14s245:R04/2[entraîner/T]	not_audited
+3103	entre	S	14		own	P188+own62+v61	No200:14s240:L20/7[entre/S] ; No200:14s240:L21/2[entre/S] ; No200:14s241:L05/9[entre/S] ; No200:14s241:L08/3[entre/S] ; No200:14s241:L25/13[entre/S] ; No201:14s243:L13/5[entre/S] ; No201:14s243:R05/7[entre-/S] ; No207:14s252:L02/6[entre/S] ; No207:14s252:L06/14[entre/S] ; No199:14s238:L20/3[entre/S] ; No202:14s245:R17/7[entre-/S] ; No202:14s245:R17/9[entre/S] ; No202:14s245:R18/11[entre-/S] ; No188:14s227:R06/6[entre/S]	kept
+3104	entremise	T	1		own	v5	423s240:H02/4[entremise/P]	not_audited
+3110	envers	T	1		own	v5	423s254:A4/10[envers/P]	not_audited
+3112	environ	T	1		own	v61	No207:14s252:L01/11[environ/T]	not_audited
+3122	Espagne	T	1		own	v61	No201:14s242:L03/10[Espagne/T]	not_audited
+3123	espère	T	2	esper	own	own62+v5	423s253:L06/9[espér-/T] ; No199:14s238:L15/15[espère/T]	not_audited
+3124	espèce	P	2		own	v61	No200:14s240:L19/6[espèce/T] ; No201:14s242:L13/9[espèce/P]	kept
+3125	esprit	P	2		own	v5+v61	423s258:B2/8[esprit/P] ; No201:14s243:L06/9[esprit/T]	kept
+3128	est	S	24		own	P188+v5+v61	423s253:L15/12[est/S] ; 423s253:R07/7[est/S] ; 423s253:R12/11[est/S] ; 423s254:A4/14[est/S] ; 423s258:B3/9[est/S] ; 423s267:D7/3[est/S] ; 423s243:H01/12[est/P] ; 423s219:H03/7[est/P] ; 423s219:H08/6[est/P] ; No200:14s240:L02/4[est/S] ; No200:14s240:L03/2[est/S] ; No200:14s240:L07/12[est/S] ; No200:14s240:L13/4[est/S] ; No200:14s240:L15/2[est/S] ; No200:14s240:L20/6[est/S] ; No200:14s241:L01/4[est/S] ; No200:14s241:L11/8[est/S] ; No200:14s241:L21/12[est/S] ; No200:14s241:L25/5[est/S] ; No201:14s242:L15/2[est/S] ; No201:14s243:L07/3[est/S] ; No207:14s252:L09/5[est/S] ; No202:14s244:L01/12[est/S] ; No188:14s227:R19/2[est/S]	kept
+3131	établie	T	1		own	v61	No200:14s240:L08/6[établie/T]	not_audited
+3132	est	T	1		own	v5	423s243:H14/10[est/P]	not_audited
+3133	de	T	2	etabli	own	own62+v5	423s243:H09/4[de/P] ; No202:14s245:L14/9[établi/T]	not_audited
+3134	été	S	6	et	own	own62+v5+v61	423s254:A3/5[été/P] ; 423s243:H07/9[été/P] ; No201:14s242:L08/5[ét-/T] ; No201:14s243:L19/11[été/T] ; No199:14s238:L03/10[été/S] ; No202:14s245:L04/7[été/S]	kept
+3138	étoit	S	6		own	own62+v5+v61	423s253:L08/2[étoit/S] ; 423s253:L13/4[étoit/S] ; No201:14s243:R10/4[étoit/T] ; No201:14s243:R14/14[étoit/T] ; No207:14s252:L08/11[étoit/T] ; No202:14s245:R01/2[underlined][étoit/P]	kept
+3144	étrange-	T	1		own	own62	No202:14s245:L05/8[étrange-/T]	not_audited
+3145	être	P	5		own	own62+v61	No200:14s240:L17/10[être/T] ; No201:14s242:L17/5[être/P] ; No199:14s238:L09/15[être/T] ; No202:14s245:L01/9[être/T] ; No202:14s245:R07/4[être/T]	kept
+3146	évène-	T	6	evenement|eventuel	own	own62+v5+v61	423s253:R09/13[évène-/S] ; 423s267:D10/5[-ssion/X] ; No200:14s240:L17/6[underlined][éventuel/T] ; No201:14s243:R19/2[événe-/T] ; No202:14s244:L16/12[événe-/T] ; No202:14s245:R05/8[événement/T]	dropped(from S)
+3150	évit-	T	1		own	v61	No201:14s243:R07/2[évit-/T]	not_audited
+3152	-eur	S	9		own	P188+own62+v5+v61	423s259:C7/12[-rieur/X] ; No200:14s240:L17/1[-eur/P] ; No200:14s241:L01/7[-eur-/P] ; No207:14s252:L04/14[-eur/P] ; No202:14s244:L08/8[-eur-/P] ; No202:14s244:L16/9[-eur-/P] ; No199:14s238:L02/7[-eur/P] ; No202:14s245:R04/12[-eur/P] ; No188:14s227:R19/10[-eur/S]	kept
+3153	-euse	P	3	eus	own	v5+v61	423s253:L09/12[eus-/P] ; No201:14s243:L04/10[-euse/T] ; No207:14s252:L10/13[-euse/T]	kept
+3154	-euse-	T	1		own	v5	423s243:H16/10[-euse-/T]	not_audited
+3155	?	N	1		own	v61	No201:14s243:L04/5[?/N]	not_audited
+3162	exécut-	S	4		own	P188+v61	No200:14s240:L24/12[exécut-/T] ; No201:14s242:L06/1[exécut-/P] ; No202:14s244:L06/8[exécut-/P] ; No188:14s227:R11/14[exécut-/S]	kept
+3163	exemple	P	2		own	v61	No201:14s243:L01/4[exemple/T] ; No201:14s243:L10/14[exemple/T]	kept
+3164	exerc-	T	1		own	v5	423s267:D13/2[sub][exerc-/T]	not_audited
+3165	expédi-	T	1		own	own62	No202:14s245:R03/8[underlined][expédi-/T]	not_audited
+3166	exige-	T	1		own	own62	No199:14s238:L09/10[exige-/T]	not_audited
+3171	Ce	T	1		own	v5	423s258:B1/1[Ce/T]	not_audited
+3172	expli-	P	2		own	own62+v5	423s253:L10/3[expli-/T] ; No202:14s245:R04/5[expli-/T]	kept
+3172a	exp-	T	1		own	P188	No188:14s227:R16/2[exp-/P]	not_audited
+3173	expos-	T	1		own	v61	No201:14s243:R01/3[expos-/T]	not_audited
+3177	ex-	T	1		own	v5	423s243:H02/4[ex-/T]	not_audited
+3181	-fs-	T	2	fe	own	own62+v5	423s243:H05/12[fê-/T] ; No199:14s238:L10/14[-fs-/T]	not_audited
+3183	-f	S	6		own	own62+v61	No200:14s240:L17/5[-f/S] ; No200:14s240:L20/2[-f-/S] ; No200:14s241:R02/11[-f-/S] ; No201:14s243:R12/6[-f/S] ; No199:14s238:L03/5[-f-/S] ; No202:14s245:L02/12[-f/S]	kept
+3184	-fa-	T	2	facul	own	v5+v61	423s259:C6/7[facul-/T] ; No202:14s244:L14/11[-fa-/T]	not_audited
+3185	fe-	T	1		own	v5	423s243:H03/1[fe-/T]	not_audited
+3188	fu-	P	2		own	own62+v61	No201:14s243:L05/6[fu-/T] ; No202:14s245:R12/12[fu-/P]	kept
+3205	fra-	T	1		own	v5	423s253:R03/10[fra-/T]	not_audited
+3215	façon	T	1		own	v5	423s253:L06/5[façon/P]	not_audited
+3218	faire	S	5		own	v5+v61	423s253:L12/5[faire/S] ; 423s253:L17/8[faire/S] ; No200:14s240:L13/14[faire/S] ; No200:14s240:L23/4[faire/S] ; No201:14s242:L11/9[faire/S]	kept
+3220	fais-	T	1		own	v61	No201:14s243:R08/6[fais-/T]	not_audited
+3221	fait	S	15		own	own62+v5+v61	423s253:R03/2[fait/S] ; 423s253:R05/5[fait/S] ; 423s254:A3/6[fait-/S] ; 423s243:H11/10[fait/P] ; No200:14s241:L02/9[fait/S] ; No200:14s241:L17/13[fait/S] ; No201:14s242:L02/11[fait/S] ; No201:14s242:L07/7[fait/S] ; No201:14s242:L11/8[fait/S] ; No201:14s243:L01/1[fait/S] ; No201:14s243:L16/4[fait/S] ; No199:14s238:L18/5[fait/S] ; No202:14s245:L06/6[fait/S] ; No202:14s245:R10/11[underlined][fait/S] ; No202:14s245:R15/1[underlined][fait/S]	kept
+3221a	fai-	T	1		own	v61	No200:14s240:L13/11[fai-/T]	not_audited
+3224b	famili-	T	1		own	v61	No201:14s243:L05/9[famili-/T]	not_audited
+3232	favori-	T	1		own	v5	423s267:D8/11[favori-/T]	not_audited
+3233	faute-	T	2	faut	own	own62	No202:14s245:R10/13[underlined][faute-/T] ; No202:14s245:R14/4[underlined][faut/T]	not_audited
+3233a	faus-	T	1		own	v61	No200:14s241:L24/9[faus-/T]	not_audited
+3235	flatt-	T	1		own	v61	No200:14s241:L14/1[flatt-/T]	not_audited
+3242	fidèle	T	1		own	P188	No188:14s227:R09/4[fidèle/S]	not_audited
+3245	fille	T	1		own	v61	No200:14s240:L07/6[fille/T]	not_audited
+3247	fin	P	3		own	own62+v61	No200:14s241:L16/6[fin/T] ; No199:14s238:L16/7[fin/P] ; No199:14s238:L20/15[fin/P]	kept
+3248	fini-	T	1		own	own62	No199:14s238:L17/8[fini-/T]	not_audited
+3253	fixé	T	1		own	own62	No199:14s238:L04/14[fixé/T]	not_audited
+3260	fois	P	3		own	own62+v61	No201:14s243:R10/6[fois/T] ; No202:14s245:L15/2[fois/P] ; No202:14s245:L16/11[fois/P]	kept
+3262	fond-	S	2		own	v5	423s254:A5/2[fond-/S] ; 423s267:D7/4[fond-/S]	kept
+3267	form-	T	1		own	own62	No199:14s238:L19/12[form-/T]	not_audited
+3268	formidable	T	1		own	v61	No201:14s243:L12/4[formidable/T]	not_audited
+3270	fort	S	2		own	v61	No200:14s240:L03/5[fort/S] ; No200:14s241:L01/11[fort/S]	kept
+3274	fourni-	T	1		own	v61	No200:14s240:L06/9[fourni-/T]	not_audited
+3277	France	P	4		own	v61	No201:14s242:L05/3[France/P] ; No201:14s242:L14/6[France/P] ; No201:14s243:L09/12[France/P] ; No201:14s243:L17/7[France/P]	kept
+3278	Françoise	P	3		own	v61	No201:14s243:L07/2[Françoise/T] ; No201:14s243:L12/1[Françoise/T] ; No201:14s243:L14/5[Françoise/T]	kept
+3280	franche-	T	1		own	v61	No200:14s241:L12/10[franche-/T]	not_audited
+3285	frère	P	2		own	v5	423s253:R12/5[frère/T] ; 423s219:H07/16[frère/P]	kept
+3300	fut	P	2		own	v5+v61	423s240:H03/3[fut/P] ; No201:14s243:R10/11[fut/T]	kept
+3300a	fu-	T	1		own	v61	No201:14s243:L04/13[fu-/T]	not_audited
+3302a	Frédéri-	T	1		own	v61	No200:14s240:L01/10[Frédéri-/T]	not_audited
+3303	Finckenstein	T	3		own	own62+v61	No201:14s243:R17/6[Finckenstein/T] ; No202:14s245:L06/9[Finckenstein/P] ; No202:14s245:L12/12[Finckenstein/P]	dropped(from P)
+3304	-g	P	15	berg	own	own62+v5+v61	423s253:L02/1[-berg/T] ; 423s253:L07/8[-berg/T] ; 423s243:H01/10[-berg/T] ; 423s219:H03/2[-berg/T] ; No200:14s241:L04/4[-berg/S] ; No200:14s241:L20/5[-berg/S] ; No201:14s243:L11/6[-g/P] ; No207:14s252:L01/7[-g/P] ; No202:14s244:L07/7[-g/P] ; No202:14s244:L16/7[-g/P] ; No199:14s238:L12/13[-g/P] ; No202:14s245:L07/10[-g/P] ; No202:14s245:L11/12[-g/P] ; No202:14s245:L13/8[-g/P] ; No202:14s245:L18/6[-g/P]	kept
+3305	-ga-	S	6	gade	own	own62+v5+v61	423s253:R01/7[-ga-/S] ; 423s254:A1/15[-gade/S] ; 423s243:H02/9[Ga-/T] ; 423s243:H04/12[?/N] ; No201:14s243:L07/5[-ga-/T] ; No202:14s245:L04/13[-ga-/P]	kept
+3307	-gi-	P	2		own	own62+v61	No201:14s243:L05/1[-gi-/T] ; No199:14s238:L02/12[-gi-/P]	kept
+3308	-go-	P	2		own	v61	No201:14s243:R07/13[-go-/T] ; No201:14s243:R09/8[-go-/T]	kept
+3313	glis-	T	1		own	P188	No188:14s227:R19/12[glis-/P]	not_audited
+3314	glose	T	2	glo	own	v5+v61	423s243:H07/4[glose/P] ; No202:14s244:L17/8[glo-/T]	not_audited
+3317	?	N	1		own	v5	423s243:H16/3[?/N]	not_audited
+3321	?	N	1		own	v5	423s253:R11/14[?/T]	not_audited
+3322	gra-	T	1		own	v5	423s243:H16/8[gra-/T]	not_audited
+3323	gré	P	2		own	v61	No200:14s241:L23/11[gré/T] ; No202:14s244:L10/7[gré/T]	kept
+3324	-gri-	T	1		own	v5	423s243:H01/2[-gri-/T]	not_audited
+3325	espion	T	1		own	v5	423s243:H11/17[espion/P]	not_audited
+3328	tom-	T	1		own	v5	423s267:D8/4[tom-/T]	not_audited
+3330	-gue	T	1		own	v61	No202:14s244:L14/2[-gue/T]	not_audited
+3330b	-g	T	1		own	own62	No202:14s245:R08/2[-g/T]	not_audited
+3334	gagn-	P	2		own	v61	No200:14s241:L02/13[gagn-/P] ; No200:14s241:L15/1[gagn-/P]	kept
+3335	Gal-	T	1		own	v61	No200:14s240:L14/16[Gal-/T]	not_audited
+3338	générale-	T	2		own	v5+v61	423s267:D1/8[?/N] ; No201:14s242:L16/2[générale-/T]	not_audited
+3352	eu	T	1		own	v5	423s243:H03/13[eu/P]	not_audited
+3353	gouverne	T	1		own	v61	No202:14s244:L04/7[gouverne/T]	not_audited
+3355	gracieuses	T	1		own	v61	No202:14s244:L04/10[gracieuses/T]	not_audited
+3356	grand	T	3	gran|grande	own	P188+v5+v61	423s243:H03/5[gran-/T] ; No200:14s240:L08/1[grande/T] ; No188:14s227:R15/6[grand/S]	not_audited
+3361	guerre	S	2		own	P188+v5	423s253:R11/12[guerre/P] ; No188:14s227:R16/8[guerre/S]	kept
+3371	[¶]	P	13	monsieur	own	own62+v5+v61	423s267:D2/12[?/T] ; 423s243:H02/2[?/N] ; 423s243:H06/8[?/N] ; 423s243:H14/2[?/N] ; 423s219:H01/3[?/N] ; 423s219:H07/9[Monsieur/P] ; No200:14s240:L01/4[[¶]/P] ; No200:14s241:L19/7[[¶]/P] ; No200:14s241:R02/3[[¶]/P] ; No201:14s243:R11/11[[¶]/P] ; No202:14s244:L01/5[[¶]/P] ; No202:14s244:L15/3[[¶]/P] ; No202:14s245:R16/9[[¶]/P]	not_audited
+3373	?	N	4		own	own62+v61	No200:14s241:L11/12[?/P] ; No200:14s241:L12/1[?/P] ; No201:14s243:R06/5[?/X] ; No202:14s245:R15/2[underlined][?/N]	not_audited
+3374	/:	T	1		own	v61	No200:14s241:L24/4[/:/T]	not_audited
+3375	:/_	T	2	:	own	v61	No200:14s241:L25/2[:/_/T] ; No201:14s243:R05/6[:/T]	not_audited
+3377	:	S	28		own	P188+own62+v5+v61	423s253:L02/2[:/S] ; 423s253:L07/1[./X] ; 423s253:L16/13[:/S] ; 423s253:R02/14[:/S] ; 423s253:R08/7[:/S] ; 423s253:R09/8[:/S] ; 423s253:R13/3[:/S] ; 423s253:R15/14[:/S] ; No200:14s240:L04/7[:/S] ; No200:14s240:L07/9[:/S] ; No200:14s241:L06/10[:/S] ; No200:14s241:L10/7[:/S] ; No201:14s242:L02/1[:/S] ; No201:14s242:L14/7[:/S] ; No201:14s242:L22/11[:/S] ; No201:14s243:R18/7[:/S] ; No207:14s252:L01/14[:/S] ; No202:14s244:L02/11[:/S] ; No202:14s244:L06/12[:/S] ; No199:14s238:L06/2[:/S] ; No199:14s238:L15/13[:/S] ; No202:14s245:L06/2[:/S] ; No202:14s245:L14/10[:/S] ; No202:14s245:R07/8[:/S] ; No202:14s245:R12/6[underlined][:/X] ; No202:14s245:R18/9[:/S] ; No188:14s227:R03/2[:/S] ; No188:14s227:R05/4[:/S]	not_audited
+3378	,	S	150		own	P188+own62+v5+v61	423s253:L02/12[,/S] ; 423s253:L03/12[,/S] ; 423s253:L04/8[,/S] ; 423s253:L07/13[,/S] ; 423s253:L13/10[,/S] ; 423s253:R01/13[,/S] ; 423s253:R13/11[,/S] ; 423s253:R14/9[,/S] ; 423s254:A1/5[,/X] ; 423s254:A4/13[,/S] ; 423s258:B2/1[,/S] ; 423s259:C1/3[,/S] ; 423s259:C2/8[,/S] ; 423s259:C3/9[,/S] ; 423s259:C5/8[,/S] ; 423s267:D1/5[,/S] ; 423s267:D2/2[,/S] ; 423s267:D6/13[,/S] ; 423s267:D11/5[,/S] ; 423s242:F2/4[,/S] ; 423s243:H01/11[,/P] ; 423s243:H08/10[,/P] ; 423s243:H10/5[?/N] ; 423s240:H03/1[,/P] ; 423s219:H02/2[,/P] ; 423s219:H05/2[,/P] ; 423s219:H07/14[?/N] ; No200:14s240:L05/3[,/S] ; No200:14s240:L08/12[,/S] ; No200:14s240:L09/12[,/S] ; No200:14s240:L11/3[,/S] ; No200:14s240:L11/11[,/S] ; No200:14s240:L11/15[,/S] ; No200:14s240:L13/8[,/S] ; No200:14s240:L15/10[,/S] ; No200:14s240:L16/13[,/S] ; No200:14s240:L17/7[underlined][,/X] ; No200:14s240:L18/12[,/S] ; No200:14s240:L19/7[,/S] ; No200:14s240:L22/6[,/S] ; No200:14s240:L25/4[,/S] ; No200:14s241:L02/3[,/S] ; No200:14s241:L03/12[,/S] ; No200:14s241:L04/11[,/S] ; No200:14s241:L07/11[,/S] ; No200:14s241:L08/10[,/S] ; No200:14s241:L12/5[,/S] ; No200:14s241:L13/2[,/S] ; No200:14s241:L14/6[,/S] ; No200:14s241:L16/2[,/S] ; No200:14s241:L17/10[,/S] ; No200:14s241:L20/6[,/S] ; No200:14s241:R01/6[,/S] ; No200:14s241:R03/7[,/S] ; No200:14s241:R03/13[,/S] ; No200:14s241:R04/9[,/S] ; No200:14s241:R05/10[,/S] ; No200:14s241:R06/9[,/S] ; No201:14s242:L01/3[,/S] ; No201:14s242:L03/5[,/S] ; No201:14s242:L03/8[,/S] ; No201:14s242:L03/11[,/S] ; No201:14s242:L05/4[,/S] ; No201:14s242:L06/3[,/S] ; No201:14s242:L09/1[,/S] ; No201:14s242:L10/15[,/S] ; No201:14s242:L12/2[,/S] ; No201:14s242:L15/13[,/S] ; No201:14s242:L17/1[,/S] ; No201:14s242:L17/13[,/P] ; No201:14s242:L19/4[,/S] ; No201:14s242:L20/4[,/P] ; No201:14s242:L21/12[,/S] ; No201:14s243:L01/5[,/S] ; No201:14s243:L03/1[,/S] ; No201:14s243:L03/10[,/S] ; No201:14s243:L05/3[,/X] ; No201:14s243:L06/6[,/S] ; No201:14s243:L06/12[,/S] ; No201:14s243:L09/5[,/S] ; No201:14s243:L11/9[,/S] ; No201:14s243:L12/9[,/S] ; No201:14s243:L13/11[,/S] ; No201:14s243:L15/10[,/S] ; No201:14s243:L18/4[,/S] ; No201:14s243:L19/4[,/S] ; No201:14s243:L20/1[,/S] ; No201:14s243:L21/9[,/S] ; No201:14s243:R04/8[,/S] ; No201:14s243:R04/14[,/S] ; No201:14s243:R08/3[,/S] ; No201:14s243:R09/11[,/S] ; No201:14s243:R10/12[,/S] ; No201:14s243:R14/6[,/S] ; No201:14s243:R16/11[,/S] ; No207:14s252:L04/6[,/S] ; No207:14s252:L06/10[,/S] ; No207:14s252:L07/10[,/S] ; No207:14s252:L08/8[,/S] ; No207:14s252:L09/8[,/S] ; No207:14s252:L10/6[,/S] ; No207:14s252:L10/18[,/S] ; No207:14s252:L11/4[,/S] ; No207:14s252:L11/15[,/S] ; No207:14s252:L11/17[,/S] ; No202:14s244:L03/7[,/S] ; No202:14s244:L19/10[,/S] ; No199:14s238:L04/9[,/S] ; No199:14s238:L05/3[,/X] ; No199:14s238:L07/7[,/S] ; No199:14s238:L07/10[,/S] ; No199:14s238:L11/7[,/S] ; No199:14s238:L13/2[,/S] ; No199:14s238:L13/8[,/S] ; No199:14s238:L15/7[,/S] ; No199:14s238:L16/3[,/X] ; No199:14s238:L17/12[,/S] ; No202:14s245:L02/7[,/S] ; No202:14s245:L07/1[,/S] ; No202:14s245:L08/1[,/S] ; No202:14s245:L10/10[,/S] ; No202:14s245:L11/2[,/S] ; No202:14s245:L11/13[,/S] ; No202:14s245:L12/13[,/S] ; No202:14s245:L15/8[,/S] ; No202:14s245:L16/12[,/S] ; No202:14s245:L18/7[,/S] ; No202:14s245:L18/10[,/X] ; No202:14s245:L19/6[,/S] ; No202:14s245:L19/9[,/S] ; No202:14s245:R01/14[,/X] ; No202:14s245:R03/10[,/S] ; No202:14s245:R05/12[,/X] ; No202:14s245:R09/10[,/S] ; No202:14s245:R09/14[,/X] ; No202:14s245:R11/8[underlined][,/X] ; No202:14s245:R14/3[underlined][,/S] ; No202:14s245:R14/11[underlined][,/S] ; No202:14s245:R17/4[,/S] ; No202:14s245:R17/12[,/S] ; No188:14s227:R01/4[,/S] ; No188:14s227:R02/10[,/S] ; No188:14s227:R07/5[,/S] ; No188:14s227:R08/2[,/S] ; No188:14s227:R10/9[,/S] ; No188:14s227:R11/11[,/S] ; No188:14s227:R12/12[,/P] ; No188:14s227:R17/5[,/S] ; No188:14s227:R17/9[,/S] ; No188:14s227:R19/1[,/S]	not_audited
+3380	;	S	18	:	own	own62+v5+v61	423s253:L03/6[;/S] ; 423s267:D5/8[;/S] ; 423s242:F1/10[:/P] ; 423s243:H04/13[;/P] ; 423s243:H12/4[;/P] ; 423s219:H09/2[;/P] ; No200:14s240:L10/9[;/S] ; No200:14s240:L14/8[;/S] ; No200:14s241:L03/5[;/S] ; No200:14s241:L11/4[;/S] ; No200:14s241:L18/7[;/S] ; No201:14s243:R13/14[;/S] ; No207:14s252:L03/14[;/S] ; No207:14s252:L09/1[;/S] ; No202:14s244:L11/2[;/S] ; No202:14s245:L04/2[;/S] ; No202:14s245:L09/10[;/S] ; No202:14s245:L15/12[;/S]	not_audited
+3381	.	S	50		own	P188+own62+v5+v61	423s253:L08/12[./S] ; 423s253:L12/13[./S] ; 423s253:L16/6[./S] ; 423s253:R01/9[./S] ; 423s253:R06/7[./S] ; 423s253:R11/13[./S] ; 423s254:A2/6[./S] ; 423s254:A6/9[./S] ; 423s254:A6/14[./N] ; 423s259:C6/10[./S] ; 423s259:C10/4[./S] ; 423s267:D2/11[./S] ; 423s243:H02/1[./P] ; 423s243:H06/5[./P] ; 423s243:H09/7[./P] ; 423s243:H14/1[./P] ; 423s243:H18/5[./P] ; 423s243:H18/10[?/N] ; 423s240:H05/4[./P] ; 423s240:H05/8[?/N] ; 423s219:H07/8[./P] ; 423s219:H08/9[./P] ; 423s219:H11/7[./P] ; No200:14s240:L18/1[./S] ; No200:14s240:L23/9[./S] ; No200:14s241:L19/5[./S] ; No200:14s241:R02/2[./S] ; No200:14s241:R07/2[./S] ; No200:14s241:R07/9[./S] ; No201:14s242:L08/1[./S] ; No201:14s243:L10/15[./S] ; No201:14s243:L15/2[./S] ; No201:14s243:R02/9[./S] ; No201:14s243:R11/10[./S] ; No201:14s243:R19/4[./S] ; No207:14s252:L06/7[./S] ; No207:14s252:L09/16[./S] ; No207:14s252:L12/8[./S] ; No207:14s252:L12/15[./S] ; No202:14s244:L15/2[./S] ; No199:14s238:L04/3[./S] ; No199:14s238:L10/4[./S] ; No202:14s245:L01/11[./S] ; No202:14s245:R05/2[./S] ; No202:14s245:R06/6[./S] ; No202:14s245:R16/8[underlined][./S] ; No202:14s245:R19/10[./S] ; No188:14s227:R14/2[./S] ; No188:14s227:R20/2[./S] ; No188:14s227:R20/9[./P]	not_audited
+3382	:	T	3		own	own62+v5+v61	423s253:R01/10[?/T] ; No200:14s241:L07/3[:/T] ; No202:14s245:R10/5[?/N]	not_audited
+3383	?	N	3		own	own62+v5+v61	423s267:D14/1[?/N] ; No200:14s241:L19/6[[fin]/N] ; No202:14s245:R16/7[underlined][?/N]	not_audited
+3383x	?	N	1		own	own62	No202:14s245:R15/3[underlined][?/N]	not_audited
+3385	?	N	1		own	v5	423s267:D1/13[?/N]	not_audited
+3404	4	T	1		own	v61	No200:14s240:L05/8[4/T]	not_audited
+3407	7	T	1		own	v5	423s259:C2/11[7/T]	not_audited
+3411	dix	T	1		own	v61	No207:14s252:L01/12[dix/T]	not_audited
+3417	16	T	1		own	v61	No202:14s244:L18/9[16/T]	not_audited
+3418	17	T	1		own	own62	No199:14s238:L01/12[17/T]	not_audited
+3423	21	T	1		own	v61	No200:14s240:L22/4[21/T]	not_audited
+3433	30	T	1		own	v61	No202:14s244:L04/13[30/T]	not_audited
+3781	?	N	1		own	v61	No201:14s243:R19/10[?/N]	not_audited
