@@ -5891,7 +5891,21 @@
    "kind": "rebuilt here",
    "by": "Brice Dudout, with Claude",
    "year": 1643,
-   "note": "a, s and t confirmed by two or more glossed words (amnisti, kosten); i, n, o and e from one word each. A different table from that of 15 November (7 = s here, 7 = t there). targets/todenwarth1643b/key.tsv."
+   "note": "a, s and t confirmed by two or more glossed words (amnisti, kosten); i, n, o and e from one word each. A different table from that of 15 November (7 = s here, 7 = t there). targets/todenwarth1643b/key.tsv.",
+   "id": "k-medici1521",
+   "label": "Homophonic key of Cardinal Giulio de' Medici's letter of 15 May 1521 (ASF MAP filza 137, doc. 734)",
+   "kind": "rebuilt here",
+   "by": "Willy Nilsson, with AI research agents",
+   "year": 1521,
+   "note": "Letter-for-sign key with three null signs, recovered from the ciphertext alone by language-model scoring and annealing on a transcription of the 12 cipher lines, then refined on the image; one value (AD = r) is conjectural. Brice Dudout's independent transcription agrees with the key at 250 of 259 active positions. targets/medici1521/KEY.tsv."
+  },
+  {
+   "id": "k-amherst1759",
+   "label": "Amherst's five-alphabet letter cipher, 1759: the 25-sign alphabet in five rows read by columns, slid by 1 to 5",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1759,
+   "note": "Rule rebuilt from the decipherment of the time in the margin of Prideaux's letter of 8 June 1759 (WO 34/46B pp. 253-254), then passed two frozen tests (0.891 on Prideaux's second passage, 0.814 on Amherst's letter of 29 June, phase chosen per line). targets/amherst1759/key.tsv."
   }
  ],
  "links": [
@@ -9611,7 +9625,17 @@
    "key": "k-todenwarth1643b",
    "target": "todenwarth1643b",
    "how": "rebuilt from",
-   "note": "seven values from the glosses of the same letter; supports about 15% of the signs"
+   "note": "seven values from the glosses of the same letter; supports about 15% of the signs",
+   "key": "k-medici1521",
+   "target": "medici1521",
+   "how": "rebuilt from",
+   "note": "recovered from the 259-sign ciphertext of doc. 734 alone, with no plaintext, then compared by Brice Dudout with his independent transcription"
+  },
+  {
+   "key": "k-amherst1759",
+   "target": "amherst1759",
+   "how": "rebuilt from",
+   "note": "rebuilt from the margin decipherment of Prideaux's passage 1 and applied to Amherst's letter of 29 June 1759, with the phase taken per line"
   }
  ],
  "sources": [
@@ -11248,7 +11272,12 @@
   },
   {
    "source": "s-cyphersolver",
-   "key": "k-todenwarth1643b"
+   "key": "k-todenwarth1643b",
+   "key": "k-medici1521"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-amherst1759"
   }
  ],
  "unlinked": {

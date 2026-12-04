@@ -30,6 +30,10 @@
       "transcription": {
         "by": "llm from images",
         "source": "ASF digital image of c. 742r; independent agent reinspection of doubtful shapes. See NOTES.md."
+      },
+      "places": {
+        "from": "Florence",
+        "to": "Rome"
       }
     }
   ],
@@ -95,6 +99,11 @@
     }
   ],
   "outcome": {
+    "validation": {
+      "date": "2026-12-04",
+      "verdict": "not applicable",
+      "notes": "no fixed token-to-letter key test applies: a 28-sign homophonic key from a 259-sign text, checked instead by replay and by Dudout's independent transcription (250 of 259)"
+    },
     "class": "read in part",
     "method": "key recovered from ciphertext-only",
     "provenance": "contributed",
@@ -136,6 +145,33 @@
         "role": "verification",
         "note": "With Claude, compared the key against an independently prepared transcription.",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1159#issuecomment-7355862861"
+      }
+    ],
+    "key": "recovered",
+    "fraction_read": 0.978,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading-it.txt, counted at write-up on 4 Dec 2026: 45 words, 1 bearing a hole mark (pe[?r]), so 44 read; the contributor recorded no read share. The final sign AC and the four struck signs of line 8 are outside the 45 words.",
+    "method_basis": "The key was recovered from the ciphertext alone by language-model scoring and annealing on a transcription from the image, with no plaintext used; Brice Dudout compared it against his independent transcription (250 of 259 active positions agree).",
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "gaps": [
+      {
+        "item": "AD (line 2, position 6), the single conjectural r in pe[?r]",
+        "blocker": "needs-physical-access",
+        "detail": "one occurrence, so no second context tests the value; only a closer look at the original can settle the shape"
+      },
+      {
+        "item": "final sign AC (line 12)",
+        "blocker": "illegible",
+        "detail": "cannot be told from the scan whether it is a cipher null or a clear abbreviation before the farewell"
+      },
+      {
+        "item": "four struck signs on line 8",
+        "blocker": "illegible",
+        "detail": "first sign blotted; the passage is outside the active decryption by design"
       }
     ]
   }

@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Cardinal Giulio de' Medici → Galeotto de' Medici in Rome**, 12 cipher lines on c. 742r, Florence, Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 734 (catalogue 2395, class A, narrowed to doc. 733; contributed by Willy Nilsson, issue #1159 and PR #1234)",
+     "date": "15 May 1521",
+     "landed": "4 Dec 2026",
+     "extent": "partial (no read share recorded by the contributor; 44 of 45 words of the reading carry no hole mark)",
+     "result": "**Key recovered from the ciphertext alone** (Willy Nilsson's AI research agents): a homophonic substitution with three null signs, found by language-model scoring and annealing on a transcription from the image, then refined on the image. It replays on all 259 active positions, and Brice Dudout's independent transcription (with Claude) agrees at 250 of 259. The Italian reads as an order that, according to intercepted letters, Nicolò Martelli has not left and is to be seized with the help of Messer Augustino and Messer Hieronimo, Signor Ascanio acting on Don Giovanni's prompting; reading grade B. Open: one conjectural r (AD), the unresolved final sign (AC), four struck signs on line 8, and who the people named were; no frozen held-out test recorded. Doc. 733, a different cipher, stays open.",
+     "where": "[`targets/medici1521/`](targets/medici1521/) · [write-up](https://cyphersolver.com/medici1521.html)"
+    },
+    {
      "target": "**A. I. Ostermann (vice-chancellor, in the Empress's name) → I. P. Kalushkin, Russian resident in Persia**, rescript, St Petersburg → Persia, GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247; contributed by Malcolm McBratney, PR #935 and #1221)",
      "date": "17 Apr 1737 (O.S.)",
      "landed": "24 Nov 2026",
@@ -1449,7 +1457,13 @@
      "landed": "28 Oct 2026",
      "extent": "none (key partial, text not read)",
      "result": "**Key in part from the clear copies beside six of the seven letters, no letter claimed as read here.** **Andrei Aleksandrov posted the first table of key No. 375** (472 values; issue #803, 19 Nov 2026, with six letters transcribed and decoded; PR #840 closed unmerged 1 Dec 2026, his files not copied here). **Brice Dudout's independent table K2** (with Claude; 680 cells; frozen 28 Oct 2026 by our claim only, no public record, so priority stays open) adds the seventh letter, 5012, and five frame readings that correct the first table, checked on the frames by the maintainer (21 Nov 2026). The tables agree on 464 of 468 shared codes (99.1%), from the same clear copies, so a check on transcription and alignment, not independent evidence. 4945, the one letter with no clear copy, has 3 of 18 words sure. Later circulars of catalogue 756 (1906, 1910 and after) not attempted. Images not committed.",
-     "where": "[`targets/nyconsulate1891/`](targets/nyconsulate1891/) · [write-up](https://cyphersolver.com/nyconsulate1891.html)"
+     "where": "[`targets/nyconsulate1891/`](targets/nyconsulate1891/) · [write-up](https://cyphersolver.com/nyconsulate1891.html)",
+     "target": "**Jeffery Amherst → [Brigadier General John Prideaux]**, Camp at Lake George, 29 June 1759, two cipher passages, TNA WO 34/46B pp. 309-310 (read on LAC microfilm C-12845, images 457-458; no catalogue entry; contributed by Andrew Beling)",
+     "date": "29 June 1759",
+     "landed": "3 Dec 2026",
+     "extent": "partial (180 of 203 cipher words, 0.887)",
+     "result": "**Key recovered from adjacent plaintext** (Andrew Beling, with AI agents): a five-alphabet periodic cipher rebuilt from the decipherment of the time in the margin of Prideaux's letter of 8 June 1759, which is read in full from that margin text. Two frozen tests, stamped by FreeTSA before the run, passed: 0.891 on Prideaux's second passage (pass mark 0.85, best of 1,000 shuffles 0.164) and 0.814 on Amherst's letter (pass mark 0.75, best of 200 shuffles 0.271, phase chosen per line). The letter reads as Amherst's march to Lake George and Stobo and Stevens's escape from Quebec, the French force at St John's and the coming siege. Open: 23 holes (19 words one or two signs off, 4 with no word); no person has checked any of it; not claimed as the first reading, since WO 34/80 was not checked.",
+     "where": "[`targets/amherst1759/`](targets/amherst1759/) · [write-up](https://cyphersolver.com/amherst1759.html)"
     },
     {
      "target": "**Antoni Augustyn Deboli (St Petersburg) → King Stanisław August**, despatch no. 038, AGAD Warszawa, Zbiór Popielów 428 k. 74-75v (catalogue 417; contributed by Brice Dudout)",

@@ -161,7 +161,7 @@ Everything else rests on two blind transcriptions and two blind settlers.
 ## Transcription doubts
 
 - `q | g` (409 l12) - read: q; checked: image (settler, probable), decode (passage 1 margin text unaffected), transcription (readers A q, B g).
-- `& | r` (410 l8) - read: r; checked: image (sure; the sign is a small cross, close to the &), decode (r gives the n of "niaaara", margin "Niagara"; & gives "eiaaara"; the decode is the stronger argument), transcription (A &|r, B r).
+- `& | r` (410 l8) - read: r; checked: image (sure, the sign is a small cross close to the &), decode (r gives the n of "niaaara", margin "Niagara", where & gives "eiaaara", so the decode is the stronger argument), transcription (A &|r, B r).
 - `q | g` (457 l2, twice) - read: g, g; checked: image (sure), decode (both in garbled groups; no word either way), transcription (A q, B g).
 - raised `t` over a colon (457 l2) - read: abbreviation mark, not a sign; checked: image (sure, same form as "21st:" and "&ca:"), decode (it ends a line; the next line reads "of regulars" with or without it, as each line takes its own phase), transcription (A t?, B plain item).
 - `& | x` (457 l5) - read: & ; checked: image (settler x, probable), decode (& gives "secure", x "securo"), transcription (A &, B x).
@@ -173,8 +173,8 @@ Everything else rests on two blind transcriptions and two blind settlers.
 - `t i | h` (458 l6) - read: t i; checked: image (probable), decode (in "tionderoga"), transcription (A t i, B h?).
 - `q | g` (458 l7, twice) - read: q, q; checked: image (sure and probable), decode (the second as g would give "be" for "ye"), transcription (A g, g|q; B q, q).
 - `c | e` (458 l10) - read: e; checked: image (probable), decode (e gives "masters", c "musters"), transcription (A c|e, B e).
-- E1-E29 (`transcriptions/DOUBTS_SECOND.tsv`: 29 signs marked `x?` or `x|y` by a reader, on all four pages) - read: as `transcriptions/SETTLED2.tsv` (7 sure, 22 probable); checked: image (blind settler), transcription (both readers); decode: E18 g (457 l14) moves "nueyec" to "queyec" and E29 & (458 l8) "de&ond" to "de&end", both still one sign from Quebec and defend; at E16 (457 l1, `x|&`) & would give "rangers" and at E19 (457 l17, `c|e`) e would give "saw", but the settler read x and c (probable), so "rangors" and "suw" stay holes; the rest change no word.
-- The 19 one- and two-sign slips under Counts: at two of them (E16, E19) a reader's second choice would remove the slip, as above; at the other 17 no reader offered another sign. Whether they are Amherst's, his secretary's or the copyist's needs the 1759 manuscript.
+- E1-E29 (`transcriptions/DOUBTS_SECOND.tsv`: 29 signs marked `x?` or `x|y` by a reader, on all four pages) - read: as `transcriptions/SETTLED2.tsv` (7 sure, 22 probable); checked: image (blind settler), decode (E18 g at 457 l14 moves "nueyec" to "queyec" and E29 & at 458 l8 "de&ond" to "de&end", both still one sign from Quebec and defend; at E16 457 l1 `x|&`, & would give "rangers" and at E19 457 l17 `c|e`, e would give "saw", but the settler read x and c (probable), so "rangors" and "suw" stay holes; the rest change no word), transcription (both readers).
+- The 19 one- and two-sign slips under Counts (words one or two signs off the word the sense wants) - read: kept as holes, not as words; checked: image (at two of them, E16 and E19, a reader's second choice would remove the slip, as above, and at the other 17 no reader offered another sign), decode (each hole retried at all five phases and with a phase change at every sign, `scripts/retry_phases.py`), transcription (both readers). Whether they are Amherst's, his secretary's or the copyist's needs the 1759 manuscript.
 
 ## Remaining gaps
 
