@@ -229,3 +229,9 @@ here. Its blocking finding, accepted for fraction_read; the class change it asks
 - The audit's other points were answered on 4 Dec 2026 in a second commit: the control chosen after three failed
   (Forking paths 9 and the profile notes), the `tools/holdout` format (Forking paths 8), the Transcription doubts section,
   and the machine paths (Files, "Machine paths").
+
+## Maintainer review (round 7, 4 Dec 2026)
+Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7), PR #1244. Checked: the round-6 ruling (class and documents
+"read in part", two of four pre-registered pages miss) is kept; `fraction_read` is "unknown" and is not key coverage;
+the per-page shares above recompute (367/495, 90/141, 240/349, 218/352, 389/605, 195/289). Open for the maintainers: whether
+"read in part" should stand while no reading builds sentences (the audit proposes "not read"). Not applied here.
