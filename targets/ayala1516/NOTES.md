@@ -55,7 +55,13 @@ dotted A-sign code word, 0003 l.5 "venavente", 0003 l.19 empeñado/engañado, 00
 form of "yo", and 0006 l.17 the dotted 6· person sign. A few short gaps "..." remain on 0004–0006. More key notes:
 hook = j or x (dixo), the dotted ŧ-over-ô = Francia, a curled t variant (Toledo), X· = q inside words (querria, requerile).
 R10024 (the 12 July sibling) carries a Simancas decipherment dated 5 July 1867. The endorsement on R9954 suggests a
-similar 1867 copy, which may be on PARES. PARES returned 503 on 21 Sept, so this is still to check.
+similar 1867 copy, which may be on PARES. PARES returned 503 on 21 Sept, so this was still to check. Closed 3 Dec 2026
+(Brice Dudout's report on issue #1215, note 3; not opened here): R10024 is on PARES, AGS Estado LEG,12,233 (description
+13003786, 8 images; images 1-3 the letter, 4 the address leaf, 5-6 the Simancas copy "Copia descifrada de carta original
+(toda en cifra) de Diego Lopez al Cardenal Gobernador"), and is printed in Gayangos and de la Fuente 1875 as Carta LIII,
+pp. 229-232 ("Bruselas á 12 de Julio", dated 1517 by the editors; Dudout dates it 1516 from the text). He checked lines
+1-10 of image 1 against the copy and Tomokiyo's table reads them unchanged. This is his report, not checked here. It adds
+nothing to the reading of R9954, and the R9954 copy on PARES question stays as written below (no item record found).
 
 ## Found in print (21 Sept 2026, after the reading)
 
