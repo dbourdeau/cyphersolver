@@ -693,3 +693,11 @@ Arithmetic: 51 + 1 = 52, 52 / 54 = 0.96296; 55 + 1 = 56, 56 / 58 = 0.96552; 77 +
 `apdefl`, `cerltd`, the second `qgfdn` and `ugf` on f.6v) and their blockers are unchanged (see "Remaining gaps (SP2)").
 `profile.json` keeps class, states, read_share and reading reviews as the maintainer set them on 3 Dec; one solution step
 records this check. The target stays in progress either way (the other slips are far below the bar).
+
+## Maintainer review of PR #1240 (4 Dec 2026, round 7; Claude (AI agent) for Daniel Bourdeau)
+The check above is integrated as filed and no figure is moved. It is the contributor's own statement, not blind, one chat
+sentence with no description of what the glyphs show and no crop; the folder carries no evidence that he reads
+seventeenth-century German script. So both insertion-mark calls stay probable and holes (f.5 51/54, f.6v 77/82, one unit under
+the bar each), and the targets stay "read in part". The maintainers may accept the check; the table above gives the
+figures if they do. A second reader of the two glyphs (a person who reads the script, or a crop and description filed with
+the statement) would settle it without that question. No docs page exists for this target yet.
