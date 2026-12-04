@@ -1,6 +1,6 @@
 # oginski1772: Ogiński's cipher despatches from Vienna, 1772-1774 (AGAD Zbiór Popielów 317)
 
-Status: no write-up (contributed folder; the maintainers write the page and their own review)
+Status: in progress (contributed folder; the maintainers write the page and their own review; the three letters under 55% - s163R, s164R, s208R - are filed as decoded, not read, round 6)
 
 AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, "Zbiór samych cyffer iuż decyfrowanych listów do korrespondencyi z JW. Ogińskim Posłem Polskim w Wiedniu należących", 1772-1774. A bound folio book of 323 scans: the cipher texts of the Polish envoy's despatches from Vienna in the First Partition years, with pasted slips lying over one another.
 
