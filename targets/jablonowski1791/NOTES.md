@@ -20,6 +20,10 @@ scores or these notes.**
   (2000) cite the 1791 despatches from this unit (PRIOR_ART.md).
 - **What is new is the key.** It was rebuilt from those decipherments of the time (outcome method: key recovered based
   on adjacent plaintext) and tested on despatches whose clear copies were transcribed blind.
+- **Blind test, per despatch (key v3, strict S+P):** No 5 900/1242 = 72.5%, No 7 477/696 = 68.5%, No 8 431/630 =
+  68.4%, **No 9 195/305 = 63.9% (under the 65% line)**, No 10 308/438 = 70.3%. Four of five meet 65%; No 9 does not.
+  Pooled only as a labelled extra: 2311/3311 = 69.8%. Every pair ranks 1 of 5,001 against key and ciphertext shuffles
+  at both seeds. No 12 (339/481 = 70.5%) is a non-blind check, not a held-out test (see Tests).
 
 ## Key
 
@@ -50,6 +54,26 @@ group scores when its S or P value equals the clear text at its place on a monot
 776-999 are not scored. Controls: 5,000 key shuffles (values permuted within status) and 5,000 ciphertext shuffles, at
 seeds 20261112 and 7.
 
+**Where the 65% line was set (added 4 Dec 2026, audit of PR #1238, S1).** No frozen file of this folder states a pass
+line: the freezes of the draw, the key and the join rules carry hashes and times only. The line comes from the common
+brief the project's decode agents worked to, `BRIEF_DECODE_COMMON_v1.0_3Dec2026.md`, step 7: "A pass is >= 65% strict on
+the held-out text and rank 1 at both seeds". That file (SHA-256
+a6dea2f1204383d065dbc0b5cacd64b1e6f734e807a2e224e8ad59ccc2ef5963) is listed in a manifest (SHA-256
+cafbb6c92c315ea47cfe3d0ecffe1c8bb7f42022291dd612458d17633ceed839) stamped by Sectigo and FreeTSA at 15:25:10 UTC on
+3 Dec 2026. That is before the key v3 freeze (15:33:59 UTC), the pair freeze (15:52:32 UTC) and the scores (16:03:19
+UTC). It is the same line as zablocki1780 (R at least 65% per despatch, `key/earlier/FREEZE_v6_1.txt`, frozen 07:52:10
+UTC on 3 Dec 2026). The brief and that stamp are **not in this folder**: the brief holds workspace paths and
+instructions for other targets. So here the order rests on the contributor's record. The brief, its manifest and the
+two tokens can be supplied on request. A reader who does not accept that should read the five rates as measurements
+with no pre-set line. The rates themselves do not change.
+
+**Held-out protocol of 27 Nov 2026 (audit S5).** These tests ran on 3 Dec 2026, after README Conventions "Held-out
+tests are frozen and published before they are measured (27 Nov 2026)" took effect, but they were not run in that
+protocol: there is no `verification/MANIFEST_vN.sha256`, no `tools/holdout/measure.py` run and no `RESULT_vN.json`. The
+order of freeze and score rests on the RFC 3161 stamps in `stamps/` (s09 to s14) and the contributor's record, not on
+the protocol. The next test (a key v4 on No 11 or the 1791 bare pages, see Escalation) is to be run in the
+`tools/holdout` format.
+
 **Blind pairs, Nos 5, 7, 8, 9, 10 (14 Apr - 12 May 1792).** Cipher transcribed by one isolated AI agent, clear copies by
 another, neither with the key (`tests/pairs_1792/`). The pairs were listed from 800 px headers before transcription
 (`PAIRS_1792.tsv`); key v3 and the join rules (`scripts/build_tx.py`) were frozen before scoring.
@@ -59,12 +83,13 @@ another, neither with the key (`tests/pairs_1792/`). The pairs were listed from 
 | 5 | 900/1242 | 72.5% | 324/656 | 1 |
 | 7 | 477/696 | 68.5% | 170/386 | 1 |
 | 8 | 431/630 | 68.4% | 141/339 | 1 |
-| 9 | 195/305 | 63.9% | 63/166 | 1 |
+| 9 | 195/305 | **63.9% (under 65%)** | 63/166 | 1 |
 | 10 | 308/438 | 70.3% | 90/216 | 1 |
-| pooled | (900 + 477 + 431 + 195 + 308) / (1242 + 696 + 630 + 305 + 438) = 2311/3311 | **69.8%** | 788/1763 = 44.7% | 1 |
+| pooled (labelled extra, not a verdict) | (900 + 477 + 431 + 195 + 308) / (1242 + 696 + 630 + 305 + 438) = 2311/3311 | 69.8% | 788/1763 = 44.7% | 1 |
 
-Best shuffle on No 5: 316 hits (key) and 364 (ciphertext) out of 1242. All shuffle maxima are in `results/`. No 9 alone
-is under 65%; the pooled figure passes the 65% bar.
+Best shuffle on No 5: 316 hits (key) and 364 (ciphertext) out of 1242. All shuffle maxima are in `results/`. Each
+pair is judged on its own: four of five meet 65% (Nos 5, 7, 8, 10); No 9 does not (63.9%). The pooled 69.8% is shown
+only as a labelled extra and is not a verdict (changed 4 Dec 2026 after the independent audit of PR #1238).
 
 **No 12 (19 May 1792).** Cipher transcribed by the key builder and decoded with an earlier key before the clear copy
 was found at scans 187-188; clear copy transcribed afterwards (`tests/No12/`). Scan 186 left (5 lines) was transcribed
@@ -85,6 +110,28 @@ folder; their score files and timestamps are in `results/history/` and `stamps/`
   (`PAIRS_1792.tsv`). No 6 has no cipher.
 - Scans 79-129, 225-250: the King's drafts to Jabłonowski (clear, Polish and French).
 
+## Transcription doubts
+
+Added 4 Dec 2026 (audit of PR #1238, S4). README Conventions, "Doubtful signs are checked, not carried (20 Nov 2026)".
+Counts are of tokens carrying a `?` mark, by script over each file (not by eye); `[?]` (illegible) is used nowhere.
+
+| file set | units | `?` marks | state |
+|---|---|---|---|
+| `tests/pairs_1792/cipher/D1`-`D5` (blind cipher) | 1331 + 732 + 676 + 320 + 462 = 3,521 groups | 28 + 9 + 8 + 4 + 3 = 52 | open: not rechecked on the image by a second reader |
+| `tests/pairs_1792/clear/K1`-`K5` (blind clear copies) | 2,569 words (`clear/TRANSCRIPTION_NOTES.md`) | 4 + 2 + 3 + 0 + 1 = 10 | open: listed by word in `clear/TRANSCRIPTION_NOTES.md` |
+| `tests/No12/CIPHER_s183R`-`s185R` | 124 + 107 + 111 + 96 + 59 = 497 groups | 2 (both on s183R: 3753?, 1080?) | open |
+| `tests/heldout_history/*.blind*.txt` | s024L 282, s216R 81 groups | blind 9 and 5; blinddigits 8 and 5 | open (spent pages, training fit only) |
+| `training/` (18 pages) | glossed pages | 1 (s018) | not settled: one AI reader with the gloss in view marked almost no doubts, so the absence of marks does not show the readings are sure |
+
+- How the scorer treats them: a group with `?` gets no value (`scripts/scorer_B.py`, docstring and line 38) and still
+  counts in the denominator, so every doubtful group in D1-D5 that is scored at all counts as a miss. The doubts can only lower the rates
+  of record, not raise them.
+- The cipher transcriber's notes (`cipher/TRANSCRIPTION_NOTES.md`, "Telling digits apart" and "Odd things") give the
+  shapes behind most doubts (3 against 5 under a faint bar, 0 against 8 in blotted groups) and name the struck or
+  overwritten groups.
+- Not done: a second reader checking each `?` group on the image, and a blind second transcription of the training
+  pages. Both are in Escalation ("Retry").
+
 ## Remaining gaps
 
 - 295 T and 47 N codes: open codes. More glossed text would raise them; all glossed pages
@@ -93,6 +140,11 @@ folder; their score files and timestamps are in `results/history/` and `stamps/`
 - 1791 bare cipher pages (scans 28-78) and scans 193-277: not surveyed in full; not attempted.
 - The small letters under groups: function not established.
 - Kucharski (2000) not seen (library only); Tomokiyo, Lasry and Zenodo not searched for this code.
+- Transcription doubts: 52 `?` groups in the blind cipher, 10 `?` words in the blind clear copies, 2 in No 12 and the
+  training pages' unmarked doubts are not rechecked on the image (see Transcription doubts). Blocker: none outside;
+  needs a second reader.
+- The proof that the 65% line came before the tests (the brief and its 3 Dec stamp) is outside this folder (see Tests).
+- The tests are not in the 27 Nov 2026 `tools/holdout` format; the next one is to be.
 
 ## Escalation
 
@@ -102,7 +154,8 @@ folder; their score files and timestamps are in `results/history/` and `stamps/`
   now spent as tests and could train a v4 to be tested on No 11 and the 1791 bare pages.
 - Known keys: no key table of the time was seen; the cabinet key units ZbPop 445-454 were not searched for this code.
 - Print: Kucharski (2000) pp. 125-128 for the May 1792 despatches.
-- Retry: a second, person check of a sample of transcriptions and of the S values.
+- Retry: a second, person check of a sample of transcriptions and of the S values, starting with the `?` groups listed
+  under Transcription doubts.
 
 ## Files
 
@@ -118,3 +171,25 @@ folder; their score files and timestamps are in `results/history/` and `stamps/`
 - `measure/`: group lists measured for profile.json.
 - `stamps/`: RFC 3161 tokens (Sectigo, FreeTSA) and OpenTimestamps receipts for each freeze, with `STAMPS.md`.
 - `images/`: scan ids and md5s; other units consulted.
+
+### Machine paths kept in frozen files
+
+Added 4 Dec 2026 (audit of PR #1238, S3). A grep of every text file in the folder for `/home/`, `/tmp/`, `/Users/` and
+drive letters finds the working path `/home/claude/bb_jablonowski/` on 13 lines in 12 files, all of them frozen and
+listed in a stamped manifest. They are left as they were, because an edit would break the SHA-256 the stamp covers:
+
+| file | line | stamp |
+|---|---|---|
+| `results/frozen_run_4Dec/log1.txt` to `log5.txt` | 2 (`"key"`) | s14_pairs_results |
+| `results/frozen_run_4Dec/res_pair1_score.json` to `res_pair5_score.json` | 2 (`"key"`) | s14_pairs_results |
+| `tests/pairs_1792/tx/FREEZE_PAIRS_SCORE.txt` | 7 and 8 (md5 of the key and the scorer) | s13_pairs_build_frozen |
+| `tests/heldout_history/draw/draw_heldout.py` | 2 (reads `pages_G.txt`) | s01_heldout_draw_v1 |
+
+Read `/home/claude/bb_jablonowski/` as this folder. The files meant and their md5s, checked against the committed
+files on 4 Dec 2026: the key frozen as `key/key_B_v3.tsv` is committed as `key/key_B_v3_as_frozen.tsv`
+(923d13d17690881406479a53f7f7c895; `key/key_B_v3.tsv` is the same rows with the evidence column added);
+`scripts/scorer_B.py` 00f8ce65dc4846bb28bab2212b694ced; `tests/heldout_history/draw/pages_G.txt`
+2bfc5882fe952541975c6c42788b2af8 (as in `FREEZE_HELDOUT.txt`).
+To rerun the draw, run it from `tests/heldout_history/draw/` with that path changed to `pages_G.txt`. The scripts that
+are not frozen (`scripts/*.py`, `scripts/run_all.sh`) carry no machine path and run from the folder as filed; the
+`results/*.json` rerun files name the key by its path relative to the folder.
