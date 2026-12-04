@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  issues: read
 
 jobs:
   holdout:
@@ -40,4 +41,7 @@ jobs:
       - name: Check held-out results
         env:
           PYTHONUTF8: '1'
-        run: python tools/holdout/check.py
+          GH_TOKEN: ${{ github.token }}
+        # --online reads the issue-comment timestamps with `gh api`: results whose manifest commit never reached the
+        # remote (squashed PR history) are ordered by the comment that holds the hash.
+        run: python tools/holdout/check.py --online
