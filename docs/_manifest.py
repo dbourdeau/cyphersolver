@@ -2815,10 +2815,10 @@ PAGES = [
          blurb='The American minister at Madrid coded parts of his despatches Nos. 188 and 214 and a sentence of April 1799 in a one-part code whose key is lost; no decipherment is on the film (NARA M31 roll 5). A table of 686 groups rebuilt from the State Department clerks&rsquo; decipherments of his other despatches passed a held-out test (129 of 135 groups), and reads 224 of 281 cipher words as sure. Humphreys suspects the Spanish minister Yrujo of a share in an exclusive trade, and Urquijo assures him France would never get Louisiana (two words supplied from the context in the reading).',
          quote='&ldquo;I might rest as[sure?]d France {should} {never} get possession of Louisiana&rdquo;',
          rights='Manuscript: National Archives (NARA), RG 59, M31 roll 5, via the National Archives Catalog (public domain)'),
-    dict(slug='dedem1799', label='Van Dedem 1799', year='1799', y=1799.65, place='Constantinople &rarr; The Hague', st='stuck', stt='not solved',
-         title='Van Dedem to the Burger Agent, Constantinople, 26 August 1799',
-         blurb='Van Dedem&rsquo;s despatch No. XVIII to the Batavian Agent of Foreign Affairs Van der Goes (DECODE R1895), split on 14 October 2026 from his 1788&ndash;93 despatches because it uses another cipher: short number groups with marks above and below them, Croiset&rsquo;s style. Brice Dudout, with Claude agents, transcribed the code pages (385 groups, 1 December 2026) and built partial French and Dutch tables from two cipher and clear pairs of 1798&ndash;99 and a period worksheet; 27% of the groups have a sure or probable Dutch value, so the letter is not read.',
-         quote='82. 110. 195. 340. 50. &hellip; &middot; marked groups, partial tables', rights='Nationaal Archief, via DECODE'),
+    dict(slug='dedem1799', label='Van Dedem 1799', year='1799', y=1799.65, place='Constantinople &rarr; The Hague', st='solved', stt='existing decipherment',
+         title='Van Dedem to the Burger Agent, Constantinople, 10 July 1799',
+         blurb='Van Dedem&rsquo;s despatch No. XVIII, written at Pera on 10 July 1799 (DECODE dates the Duplicaat 26 August, the Hague docket), to the Batavian Agent of Foreign Affairs Van der Goes. A Foreign Ministry clerk deciphered it at the time; tttzqw (with Gemini 4 Carbon) collated the two copies and rebuilt a marked Dutch code table from that decipherment and six sibling despatches, 251 of 264 cipher words sure. Brice Dudout had transcribed the groups and identified the code on 1 December 2026.',
+         quote='In groote secretesse dient dat &hellip; &middot; read from the decipherment of 1799', rights='Nationaal Archief, via DECODE'),
     dict(slug='desmarets1710', label='Desmarets 1710', year='1710', y=1710.0, place='Marly', st='partial', stt='read in part',
          title='Nicolas Desmarets to an unnamed correspondent, Marly, 4 June 1710',
          blurb='A letter whose lines of French about the Geertruidenberg peace talks alternate with lines of a numerical code. Issue #28 (yuanyi-350) pointed to Tomokiyo&rsquo;s published 1710 table; read as one stream, 456 of the 471 groups are in it and the letter reads as French. Twelve group types are open.',
@@ -3916,7 +3916,7 @@ IMAGES['exea1408'] = None
 IMAGES['comuel1415'] = None
 IMAGES['comuel1416'] = None
 IMAGES['swieten1759'] = ('swieten1759_r956.jpg', 'R956, f. 344, 4 February 1759: runs of unseparated digits inside the clear French', 'Archives g&eacute;n&eacute;rales du Royaume, Brussels, Secr&eacute;tairerie d&rsquo;&Eacute;tat et de Guerre inv. 1236 f. 344, via DECODE R956')
-IMAGES['dedem1799'] = ('dedem1799_p2.jpg', 'R1895, image 2 (turned upright): the heading XVIII Duplicaat, Burger Agent, and the marked code groups', 'Nationaal Archief, The Hague, 2.01.08 inv. 346, via DECODE R1895')
+IMAGES['dedem1799'] = ('dedem1799_p2.jpg', 'R1895, image 2 (scan 0651 right, turned upright, right margin column and bottom lines cropped off): the heading XVIII Duplicaat, Burger Agent, and the marked code groups', 'Nationaal Archief, The Hague, 2.01.08 inv. 346, via DECODE R1895')
 IMAGES['waddall1656'] = ('waddall1656_tsp5_p337.jpg','The cipher words in Waddall&rsquo;s clear frame', 'Thomas Birch, A Collection of the State Papers of John Thurloe (1742), vol. 5 p. 337, via the Internet Archive')
 IMAGES['johnston1863'] = ('johnston1863_lead.jpg', 'The cipher lines of the telegram: UNIEK &ndash; CXNKVNED, JJTRRK, ISLX &ndash; KFYHJEER', 'National Archives, RG 109, naId 3854726, image 1, via the National Archives Catalog')
 IMAGES['milroy'] = None
