@@ -139,7 +139,12 @@ letters (1927, 1939) and a map fonds also hit. So a hit is a pointer, and every 
   Lope Hurtado de Mendoza al rey" is very likely the cipher letter of catalogue 626 (Paz, Catálogo V no. 189): map it
   there.
 - Key leads (keys or tables, no ciphertext): PTR,LEG,52,191 "Cifra con su clave e instrucción para descifrar" (1502 /
-  1564; already Tomokiyo's Cg.3, 1564); AHNOB LUQUE,C.307,D.113 "Tabla para descifrar determinados documentos"
+  1564; Tomokiyo's Cg.3, 1564 is only its first sheet, images 1-2. Brice Dudout's report of 3 Dec 2026 (issue #1215, note 1;
+  his 40 images, not opened here) adds: images 9-11 "Orden para sacar las cifras", a manuscript instruction on breaking a
+  cipher (T.c.Y.2); image 37, a key of about 1500-1506 with names (Rey de Inglaterra, Sus Altezas, Gonzalo Hernández,
+  Don Pedro de Ayala, Doctor de la Puebla ...); images 15-36, two more keys of the same period (a nomenclator "A verbos /
+  A nombres / A adverbios" and a symbol alphabet with an A/B/C code list). None of the keys has been tested against our
+  ciphertexts); AHNOB LUQUE,C.307,D.113 "Tabla para descifrar determinados documentos"
   (undated); AHN DIVERSOS-COLECCIONES,142,N.29 (1811), report on the blockade of Ciudad Rodrigo "y clave para
   descifrar cartas interceptadas a los franceses", a Peninsular War key for French intercepts, worth pairing with the
   1809-12 rows; AHN telegraph keys 1869-81 (PARES 6051253) and 1882 (ULTRAMAR,5245,Exp.34).
