@@ -102,19 +102,64 @@
    "kind": "verification",
    "what": "Split under the one-key rule (George Lasry, 14 Oct 2026): R1895 (1799) is in a marked system of 2-3-digit groups with superscript marks, not the 1788-93 homophonic word code of R2120/R2122/R2131, so it is its own entry (dedem1799); the 1788-93 letters stay in dedem1788.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Contributor (Brice Dudout, with an AI agent): the three DECODE pages of R1895 transcribed blind (v1, 385 groups with their marks), then v2 checked against the Nationaal Archief scans of the duplicate and the original in inv. 346 (differences in dudout/R1895/R1895-v2-ECARTS.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "A period decipherment worksheet (NA 2.01.08 inv. 204A, scan 0240) belongs to letter no. 24 (Pera, 25 Jan 1799, French), whose cipher and signed clear are in inv. 346. Blind transcription and pre-registration frozen before comparison: 17 of the 20 worksheet pairs fall in order (threshold 12). French table of 353 entries (103 sure, 135 probable).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The Dutch clear next to the cipher of 3 Dec 1798 (inv. 346, scans 0508-0510) tested as that cipher's plain text with pre-registered criteria, read after freezing: confirmed; 16 of 17 sure French groups fall on the same syllable in Dutch (alignment partly circular, declared). Dutch table v1 then v2 (27 changes, each needing two independent contexts); structure found: each mark covers a slice of the alphabet, values rise in cycles of 30-80 (50 of 58 neighbouring pairs rising).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Blind control of Dutch table v2 on letter no. 32 (judgements hashed before the key): 5 coherent of 5 for the true table against 3 of 5 for a permuted one, but fewer than the 8 non-neutral occurrences required, so the pre-declared verdict is mitigated: a good sign, a sample too small to validate.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R1895 v2 with the merged table (one pre-registered pass; its shifted-control measure was judged uninformative by its author) and with Dutch table v2: verdict only a hint, 1 clear Dutch run ('belangen van de Bataafsche Republiek'), 2 possible. 102 of 377 text groups (27.1 %) have a sure or probable Dutch value, about 18 % of the characters, mostly function syllables; not read, nothing claimed. Next: a second Dutch plain text (Van Dedem's drafts, NA 1.02.20).",
+   "result": "partial"
   }
  ],
  "outcome": {
   "method": "not solved",
-  "method_basis": "Identified as a different marked code from the 1788-93 Dedem code; not transcribed, and no key for it is on DECODE or known.",
+  "method_basis": "A marked three-digit code with a French and a Dutch part, partly tabulated by the contributor from a period worksheet and two cipher/clear pairs in inv. 346; R1895 uses the Dutch part, of which about 27 % of its groups have a sure or probable value, so the text is not read.",
   "contribution": [
-   "catalogue correction"
+   "catalogue correction",
+   "transcription"
   ],
   "class": "not read",
-  "key": "none",
+  "key": "partial",
   "fraction_read": 0,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "Nothing transcribed or decoded.",
+  "fraction_read_source": "dudout/R1895/R1895-lecture.md: about 18 % of the characters have a sure or probable Dutch value (estimated, unresolved groups counted at 5 characters); 27.1 % of the groups. Not read; fraction_read kept at 0 until a reading is claimed.",
   "verification": [
    "none"
   ],
@@ -122,10 +167,10 @@
    {
     "item": "R1895 code groups (P2, P4)",
     "blocker": "no-key-material",
-    "detail": "a different marked code; no key on DECODE; not transcribed"
+    "detail": "385 groups transcribed; partial French and Dutch tables (about 27 % of the groups with a sure or probable value); the Dutch table rests on one plain text and a second Dutch plain text is needed"
    }
   ],
-  "notes": "Status: in progress in NOTES.md (not transcribed).",
+  "notes": "Status: in progress in NOTES.md (transcribed 1 Dec 2026, partial tables, not read).",
   "credits": [
    {
     "who": "dudout",
