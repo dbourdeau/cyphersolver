@@ -33,3 +33,6 @@ not found in the inventory under those numbers (blocks elsewhere) and were not o
   manuscrits (blocked here). Needs Chrome: search "chiffre", "écriture secrète", "caractères" and read the hits.
 - Arabe 1176, 2594, 2623, 3187, 2726, 2713, 197, 270 and the unread sheet of 1222.
 - Blind page screening of ~4,000 volumes is not feasible without a text filter: about 200 views a volume.
+
+## Follow-up (4 Dec 2026)
+Arabe 1220 was opened as a target: `targets/arabe1220/` (NOTES.md, profile.json). Observed: seven hayakil sections (ff. 56-64) and about 50 pages of underlined letter/digit lines, with grey glosses under some lines on f. 1-2 that may be Quranic opening letters. Not transcribed, not solved.
