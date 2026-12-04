@@ -1,0 +1,50 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "darmstadt-becker-1865 H1: Stadtarchiv Darmstadt 45/57 Nr. 23 (Marie Becker nee Maurer, 1865), key built on recto R01-R20 + verso V11-V18, held-out verso V01-V10 (end of par. 5 and par. 6)",
+ "measured_at": "2026-11-30T09:47:01Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "d40a0cebf64ca2818d0cb9b132b2bb52054b2c7433e3e376dd094523f8f4ecbf",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "84a218ca122378125cb249b3a73418a9308a30f5b89f727280f035ef1fcf5dcc",
+  "key_v1.tsv": "d1685a642e78343dcdb3714323011dae0a60c6ee4eaf05c08508fa4486d600cf",
+  "holdout_v1.txt": "14227ba182ee7217fff7d1f781fabf7fe0bc648215d0e24c5f1790d4e0e7e9e5",
+  "lexicon_de_v1.txt": "c027f890823183ea8028796909adee6535dad16aae13d1b90eb2121ace6e2b94",
+  "transcription_v1.txt": "70b0f749ce02a89544e24b4d70bb651c569a8367eccd1868cbdc1f1a339a2270"
+ },
+ "git": {
+  "manifest_commit": "9af2df98a55ced097251c6635fd46ee5b191dbb7",
+  "manifest_commit_on_remote": [],
+  "issue_comment": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7274667442",
+  "rfc3161": null,
+  "head_at_measure": "9af2df98a55ced097251c6635fd46ee5b191dbb7"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "lex",
+ "groups": 184,
+ "coverage": 1.0,
+ "score": 0.8533,
+ "controls": {
+  "n": 200,
+  "seed": 18651130,
+  "best": 0.4348,
+  "p95": 0.3804,
+  "mean": 0.2363,
+  "sd": 0.0807,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 7.64,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "VALIDATED"
+}
