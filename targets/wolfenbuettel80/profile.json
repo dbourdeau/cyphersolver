@@ -195,6 +195,22 @@
     "blocker": "too-short",
     "detail": "their values rest on one coin name on image 00155 (pfenni?c?), where they stand on either side of c, while the 1432 spelling weckg has the opposite order; no other occurrence fixes them"
    }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher annotations not in the record (images 00060, 00116, 00159, 00161, 00164, 00203, 00205 and most of 00155): 81 groups, 323 signs, blind, one pass, with the target's sign labels (dudout/transcription/AVEUGLE-A.tsv)",
+    "date": "2026-12-02",
+    "source": "targets/wolfenbuettel80/dudout/README.md"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "one pre-registered, time-stamped holdout test of key.tsv on the new annotations (59 groups, 267 signs): 0.539 against 200 permuted keys max 0.330, not validated by that protocol; the f. 104r alphabet scores 0.019 (not the key). Post hoc reading with key.tsv in dudout/FICHE-LECTURE.md",
+    "date": "2026-12-02",
+    "source": "targets/wolfenbuettel80/dudout/RESULTAT-MESURE.md"
+   }
   ]
  }
 }
