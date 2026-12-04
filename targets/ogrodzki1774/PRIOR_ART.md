@@ -1,7 +1,7 @@
 # PRIOR_ART: AGAD ZbPop 84 (Ogrodzki), checked 2026-12-04 UTC
 | # | Source | Query | Result | URL |
 |---|---|---|---|---|
-| 1 | Cyphersolver catalogue (local copy /home/claude/bigbooks/catalogue.json) | id 434 | Entry "St Petersburg to Ogrodzki, ciphered leaves of 1769-70", outcome not read; vetting 3 Nov 2026 found no DECODE/Tomokiyo/Lasry/edition/literature hit; 30 Nov 2026 update (issue #1098, Aymeloglu): scan 591 key with values, untested | https://github.com/dbourdeau/cyphersolver (docs/solve/434.html) |
+| 1 | Cyphersolver catalogue (local copy of `catalogue.json`) | id 434 | Entry "St Petersburg to Ogrodzki, ciphered leaves of 1769-70", outcome not read; vetting 3 Nov 2026 found no DECODE/Tomokiyo/Lasry/edition/literature hit; 30 Nov 2026 update (issue #1098, Aymeloglu): scan 591 key with values, untested | https://github.com/dbourdeau/cyphersolver (docs/solve/434.html) |
 | 2 | Cyphersolver leads.json (local) | "Ogrodzk", "ZbPop 84" | 0 leads | local |
 | 3 | Upstream repo dbourdeau/cyphersolver, targets/ listing (gh api) | ogrod/popiel/zbpop/petersb | no target folder for sygn. 84 | gh api contents/targets |
 | 4 | Upstream repo code search (gh api search/code) | "Ogrodzki" | only catalogue/vetting/sweep files and one Deboli 1789 clear text; no transcription or decode of sygn. 84 | gh api |
