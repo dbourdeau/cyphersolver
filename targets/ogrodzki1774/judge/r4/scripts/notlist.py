@@ -1,7 +1,7 @@
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from judgments import J
-base='/home/claude/judge_ogrodzki4'
+base=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # judge/r4 (was the working folder's absolute path; changed 4 Dec 2026)
 for p in 'ABCD':
     print(f'\n### page_{p}: groups marked NOT (by line)\n')
     for l in open(f'{base}/in/page_{p}.txt',encoding='utf-8'):
