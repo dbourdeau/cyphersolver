@@ -14,9 +14,9 @@ On 1 December 2026 the research agents transcribed the twelve lines from the arc
 
 ## Transcription doubts
 
-- AD (line 2, active position 6). The double-hook shape differs from L on image reinspection. Its single occurrence fits *r* in *per lettere*. The value is contextual and remains marked.
-- AB (line 8, crossed-out group). The first sign is blotted. The four recorded signs give *?ugu* under the proposed key. The struck passage remains outside the active decryption.
-- AC (line 12, following the three nulls). This could be a cipher sign or a clear abbreviation before the farewell. It remains visible in the transcription, reading and translation.
+- AD (line 2, active position 6) - read: r (conjectural, kept as pe[?r]); checked: image (the double-hook shape differs from L on reinspection), decode (its single occurrence fits r in *per lettere*; no second context can test it), transcription (Dudout's independent transcription is not recorded sign by sign here). The value is contextual and remains marked.
+- AB (line 8, crossed-out group) - read: ? then u g u, outside the active decryption; checked: image (the first sign is blotted), decode (the four recorded signs give ?ugu under the proposed key). The struck passage stays out of the reading.
+- AC (line 12, after the three nulls) - read: unresolved, shown as an angle-bracketed mark; checked: image (could be a cipher sign or a clear abbreviation before the farewell), decode (no letter is needed after *pigliare*). It stays visible in the transcription, reading and translation.
 
 ## Independent comparison and credit
 
@@ -28,11 +28,19 @@ The original contributed transcription, sign labels and key annotations, decrypt
 
 ## Remaining gaps
 
-- AD (line 2, position 6), the single conjectural *r* in *pe[?r]*. Blocker: one occurrence, so no second context can test the value; only a closer look at the original can settle the shape.
-- Final sign AC (line 12). Blocker: it cannot be told from the scan whether it is a cipher null or a clear abbreviation before the farewell; no other letter of this hand to compare.
-- The four struck signs on line 8 (first sign blotted). Blocker: blotted in the image; the passage is outside the active decryption by design.
-- Identity of Nicolò Martelli, Messer Augustino, Messer Hieronimo, Signor Ascanio and Don Giovanni. Blocker: no edition or correspondence found yet that names them in this context (printed editions not exhausted).
+- AD (line 2, position 6), the single conjectural *r* in *pe[?r]* - blocker: needs-physical-access; one occurrence, so no second context can test the value, and only a closer look at the original can settle the shape.
+- Final sign AC (line 12) - blocker: illegible; it cannot be told from the scan whether it is a cipher null or a clear abbreviation before the farewell, and no other letter of this hand is at hand to compare.
+- The four struck signs on line 8 (first sign blotted) - blocker: illegible; blotted in the image, and the passage is outside the active decryption by design.
+
+Not a gap in the text but still open: the identity of Nicolò Martelli, Messer Augustino, Messer Hieronimo, Signor Ascanio and Don Giovanni. No edition or correspondence naming them in this context has been found yet (printed editions not exhausted).
 
 ## Escalation
 
-Tried: the key replayed on the transcription (all 259 positions reproduce); independent comparison with a separate November transcription (Dudout, 250 of 259 agree, 9 differences at merged shapes). Not tried: the original at the archive (only the digitised image was used), a clear copy or reply in the Medici correspondence (filza 137 neighbours, 732 and 735, are clear letters), the sibling document 733 (a different cipher, open in the catalogue). Retry if a better image of c. 742r or an edition of the Medici letters of May 1521 turns up.
+- [x] siblings: the neighbouring documents of filza 137 are known: 732 and 735 are clear letters, 733 is a different cipher and stays open in the catalogue
+- [n/a] clear-pages: no clear copy of 734 or reply to it has been located; only the neighbours 732 and 735 were noted, and the rest of the Medici correspondence was not searched
+- [n/a] known-keys: no other key of this correspondent or decade is known to the project, so none was tried
+- [x] print: the pinned dossier's prior-work search found no earlier reading; printed editions of the Medici letters of May 1521 are not exhausted
+- [x] key-rebuild: the key itself was recovered from the ciphertext by language-model scoring and simulated annealing, then refined on the image (nulls and homophones)
+- [x] retry: the key was replayed on the transcription (all 259 positions reproduce) and compared with Dudout's independent transcription (250 of 259 agree)
+
+Not tried: the original at the archive (only the digitised image was used), a clear copy or reply in the Medici correspondence, the sibling document 733. Retry if a better image of c. 742r or an edition of the Medici letters of May 1521 turns up.

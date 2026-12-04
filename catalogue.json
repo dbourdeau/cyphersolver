@@ -74034,22 +74034,22 @@
    "id": 2395,
    "counted": true,
    "year": 1521,
-   "date": "Florence, 15 May 1521 (734 \"Floren. xv Maij MDXXI\"); 733 May 1520 or 1521, year not re-read",
-   "title": "Cardinal Giulio de' Medici (the future Clement VII) to Galeotto de' Medici in Rome, May 1520/21: two letters wholly in two different sign ciphers, bare",
+   "date": "Florence, May 1520 or 1521 (733; year not re-read)",
+   "title": "Cardinal Giulio de' Medici (the future Clement VII) to Galeotto de' Medici in Rome, May 1520/21: doc. 733, a letter wholly in a sign cipher, bare (doc. 734, in a different cipher, is read in part and written up)",
    "correspondents": "Card. Giulio de' Medici, vice-chancellor (large autograph signature \"V. Jul. vicecancell.\"; the same as on doc. 735, Rome 19 July 1523) -> Galeotto de' Medici, Rome",
    "place": "Florence",
    "language": "Italian (two sign ciphers)",
    "region": "Italy",
    "period": "1497-1559",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, docs. 733 (c. 741) and 734 (c. 742)",
-   "folio_note": "733 c. 741r: after \"Ven. nobis dilect.\", a whole page (about 28 lines) of geometric signs (squares, crosses, T-shapes, circles, loops, dotted and double-dotted signs) evenly spaced; c. 741v: about 14 more lines, then clear closing, date and signature. 734 c. 742r: after \"Mag.ce vir amice mi char.me\", 12 lines of a different alphabet (corrected 2 Dec 2026, issue #1159; was \"about 14\") (3, x, D, φ, square, U, B, 6, 8, z-like signs), \"Ben valete Floren. xv Maij MDXX.\", signature; address on c. 742 bis v to Galeotto de' Medici in Rome.",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, doc. 733 (c. 741)",
+   "folio_note": "733 c. 741r: after \"Ven. nobis dilect.\", a whole page (about 28 lines) of geometric signs (squares, crosses, T-shapes, circles, loops, dotted and double-dotted signs) evenly spaced; c. 741v: about 14 more lines, then clear closing, date and signature. Doc. 734 (c. 742r) is now targets/medici1521.",
    "cls": "A",
-   "status": "Bare (1272 px on both rectos; 800 px on the versos). Neighbours 732 and 735 are clear letters; no decipherment filed beside them. 2 Dec 2026: narrowed to doc. 733. Doc. 734 (c. 742r, 12 cipher lines) has a decipherment reported in issue #1159 (Willy Nilsson with OpenAI ChatGPT / GPT-6 Astra Pro, from the ciphertext alone: \"Nicolo Martelli pe[?r] lettere sue intercepte non è partito di costì ...\"), checked here only on the opening (about 20 letters, \"Nicolo Martelli ... lettere\", consistent signs on the scan); the dossier waits for the contributor's pull request. Doc. 733, a different sign cipher, stays open.",
-   "why": "Outgoing cipher of Cardinal Giulio, who ran Florence and the Medici foreign policy for Leo X, to the family's orator in Rome, in the year of the imperial alliance (May 1521). About 55 lines in two systems, enough for a ciphertext-only attack on each; 734 is a plain-looking simple-substitution alphabet of about 20 signs.",
+   "status": "Bare (1272 px on both rectos; 800 px on the versos). Neighbours 732 and 735 are clear letters; no decipherment filed beside them. Narrowed to doc. 733 on 2 Dec 2026. Doc. 734 (c. 742r, 12 cipher lines, a different sign cipher) is now in the repository with a reading: targets/medici1521, key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234), read in part, written up on 4 Dec 2026. Doc. 733 stays open.",
+   "why": "Outgoing cipher of Cardinal Giulio, who ran Florence and the Medici foreign policy for Leo X, to the family's orator in Rome, in the year of the imperial alliance (May 1521). Doc. 733 is about 43 lines of signs, enough for a ciphertext-only attack; its sibling 734 (a different alphabet) has been read in part.",
    "importance": 4,
    "solvability": 4,
    "difficulty": 2,
-   "verify": "Read the year at full size (Giulio was vice-chancellor until Nov 1523); transcribe 734 first (short alphabet, word spacing absent) and solve as monoalphabetic with homophones; then 733.",
+   "verify": "Read the year of 733 at full size (Giulio was vice-chancellor until Nov 1523); transcribe 733 and solve it as its own system, with the 734 key as a test only.",
    "links": [
     {
      "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=733&c=",
@@ -74072,33 +74072,17 @@
      "label": "image id 134188"
     },
     {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=734&c=",
-     "label": "MAP filza 137, doc. 734"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134189",
-     "label": "image id 134189"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134190",
-     "label": "image id 134190"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134191",
-     "label": "image id 134191"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134192",
-     "label": "image id 134192"
+     "href": "https://cyphersolver.com/medici1521.html",
+     "label": "doc. 734 write-up (read in part)"
     }
    ],
    "source": "ASF Mediceo avanti il Principato (MAP) images, whole-filza paging pass 2 (CXXXVII docs 571-1058), Nov 2026",
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-04",
    "open": "Doc. 733 (c. 741r-v): about 43 lines in a different sign cipher, no reading on record.",
-   "known": "Doc. 734 (c. 742r): decipherment reported in issue #1159 (2 Dec 2026, Willy Nilsson with OpenAI ChatGPT / GPT-6 Astra Pro; key, transcription, decryption and reading in his repository WillyNilsson/open-math-agents), opening checked on the scan, the rest not yet reviewed; no target yet. 2 Dec 2026: Brice Dudout's own transcription of doc. 734, dated by him 6 Nov 2026 (259 signs, not in the repository), gives Willy Nilsson's letter at 250 of 259 signs under his key, the 9 others shapes Brice had merged (issue #1159; his report, not checked here; recorded by decision of Daniel Bourdeau, 3 Dec 2026).",
+   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key.",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
