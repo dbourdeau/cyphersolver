@@ -128,3 +128,12 @@ Lasry's table from this same letter, and the [?word] readings rest on the tall/s
 - [x] key-rebuild: homophones t, a/u, f/s, e-cross and the ꝏ filler added from the text.
 - [x] retry: second pass on the doubtful lines of f. 156v with the corrected key (reading improved from "aolte"/"altime" to volte/ultime, ꝏ resolved).
 - Next: a higher-resolution image or the BnF original for the doubtful lines; Sanuto's Diarii for Nov 1529 to confirm the date and the partition talk.
+
+## Sign plate of 25 Nov 2026 (Brice Dudout, `dudout/`)
+
+Nine signs that the reading marks [?word] or [word] were checked by a person on a blind shape plate made from the public
+Gallica views 246-249 (rule hashed before any vignette; 3 of 3 hidden controls passed). Five labels of `codes.txt` are
+wrong and the key then gives the word (Iulio, (disco)rendo, Masimiliano, credo, risposto); three labels are confirmed.
+The change is proposed as `dudout/codes-planche-2511.patch` and is not applied; `codes.txt`, the reading and the
+`fraction_read` are unchanged. Recount in `dudout/READING-2511.md`: five words probable -> sure, the read share stays at
+0.93 (read in part). The reader is not independent of the project.
