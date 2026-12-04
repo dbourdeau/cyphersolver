@@ -528,6 +528,16 @@ PAGES = [
          blurb='A short cipher letter of Spain&rsquo;s ambassador at Genoa (AGS Estado leg. 3598 no. 44) whose plain original is not online. Brice Dudout learned the 1643 table on other letters of the bundle and tested it on a held-out pair (0.881 of characters, 0.834 of words; a first test fell below the criterion and is reported), then read 135 of 137 words. The Grand Duke of Tuscany answers the request for troops by referring it to his resident in Madrid, which Eraso calls a way of gaining time. Contributed by Brice Dudout.',
          quote='&ldquo;gozar&aacute; del beneficio del tiempo&rdquo;',
          rights='Archivo General de Simancas (PARES); text and translation: Brice Dudout, CC BY 4.0'),
+    dict(slug='todenwarth1643', label='Wolff to Georg II, 15 Nov 1643', year='1643', y=1643.87, place='Vienna &rarr; Darmstadt', st='stuck', stt='key in part, not read',
+         title='Johann Jacob Wolff von Todenwarth to Landgrave Georg II, Vienna, 15 November 1643',
+         blurb='A short letter in clear German with thirteen enciphered words, each glossed between the lines by a second hand at the time (HStAD E 8 A 208/3, Konvolut 143). A partial key built from those glosses reads the letter consistently with them: 8 words sure, 4 probable, 1 unresolved, so no solution is claimed. The finding aid&rsquo;s &ldquo;October 1643&rdquo; is probably a misdating of this letter and its sibling of 22 November. Photographs by a volunteer of the Hessische familiengeschichtliche Vereinigung, Darmstadt; display not authorised.',
+         quote='&ldquo;Gebhardt&rdquo; &middot; Pfandschafft &middot; the 32nd article of the imperial capitulation',
+         rights='Hessisches Staatsarchiv Darmstadt, E 8 A 208/3; photographs by a member of the HfV, Darmstadt, for transcription only (no image shown)'),
+    dict(slug='todenwarth1643b', label='Wolff to Georg II, 22 Nov 1643', year='1643', y=1643.9, place='Vienna &rarr; Darmstadt', st='stuck', stt='key in part, not read',
+         title='Johann Jacob Wolff von Todenwarth to Landgrave Georg II, Vienna, 22 November 1643',
+         blurb='The second ciphered letter of Wolff von Todenwarth in the same file, a week after the first, in another table (7 = s and 8 = t here; 7 = t on 15 November). Most of its 17 enciphered words are glossed at the time; seven values can be set from the glosses and our key supports about 15% of the signs, so no reading of ours is claimed. The glosses speak of the amnesty the Emperor cannot grant.',
+         quote='&ldquo;amnistiam&rdquo; &middot; &ldquo;kosten&rdquo; &middot; Francis I in the hands of Charles V',
+         rights='Hessisches Staatsarchiv Darmstadt, E 8 A 208/3; photographs by a member of the HfV, Darmstadt, for transcription only (no image shown)'),
     dict(slug='piccolomini25054', footer_date='November 2026', label='Piccolomini letter 25054', year='Undated', y=1646, place='Piccolomini archive', st='partial', stt='read in part',
          title='Piccolomini letter 25054', blurb='The letter mixes Italian prose with numerical cipher, including a passage about Piccolomini’s return.', quote='', rights='Archive images linked in Sources'),
     dict(slug='ridolfi1646', footer_date='November 2026', label='Ridolfi to Arcos, Rome 1646', year='1646', y=1646.35, place='Rome &rarr; Naples', st='partial', stt='key from the ciphertext',
@@ -1899,6 +1909,11 @@ PAGES = [
          blurb='A one-page letter with ten short runs of two-digit cipher in clear Spanish. The War Ministry&rsquo;s old key, rebuilt from a translated telegram of December 1885 and frozen, identifies all twelve cipher words, which carry what Reyes really thinks of Garza Gal&aacute;n; two other translated telegrams in the same key read with it without a wrong letter. Five of the twelve words are read from the signs, seven rest on one context letter each.',
          quote='&ldquo;como yo le tengo mas miedo &aacute; un ranchero que &aacute; un politico&rdquo;',
          rights='Images: CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
+    dict(slug='nyconsulate1891', label='Key No. 375, New York consulate 1891&ndash;95', year='1891&ndash;1895', y=1893, place='St Petersburg &rarr; New York', st='stuck', stt='key in part, not read',
+         title='Russian Foreign Ministry circulars to the New York consulate in key No. 375, 1891&ndash;1895',
+         blurb='Seven circulars of 1891&ndash;1895 in one Russian bigram key, No. 375, on a NARA roll that also holds the clerks&rsquo; clear copies of six of them. Andrei Aleksandrov posted the first table of the key (472 values, 19 November 2026); Brice Dudout&rsquo;s independent table adds the seventh letter and corrects five readings, which the maintainer checked on the frames. The two tables agree on 464 of 468 shared codes, but both come from the same clear copies, and the freeze date of the second rests on local files. The key is partial and no letter is claimed as read.',
+         quote='&ldquo;&#1096;&#1080;&#1092;&#1088; 375&rdquo; written on frame 0732 &middot; 464 of 468 shared codes agree &middot; the one letter with no clear copy has 3 of 18 words sure',
+         rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); tables by Andrei Aleksandrov and Brice Dudout'),
     dict(slug='nunez1899', label='N&uacute;&ntilde;ez to Limantour 1899', year='1899', y=1899.65, place='Mexico &rarr; Paris', st='partial', stt='read in part',
          title='Roberto N&uacute;&ntilde;ez to Jos&eacute; Y. Limantour, Mexico, 26 August 1899',
          blurb='A word-code telegram that the archive lists as without translation. The translation is filed as the next two records; a key frozen from three other glossed telegrams of the same code confirms 28 of its 65 code words, and the rest are read through the translation. A loan of 4 millions, a gold deposit at the Bank of England and the printing of bonds in the United States; 93.3% of words read, under the 95% bar.',
@@ -3855,6 +3870,9 @@ IMAGES['saintluc1586'] = ('saintluc1586_lead.jpg', 'The opening lines of f. 43 w
 IMAGES['sweden4306'] = ('sweden4306_lead.jpg', 'The first five cipher lines, mechanically deciphered below; no interlinear plaintext is visible.', 'Riksarkivet, Chifferklaver låda II:133, via DECODE R4306')
 IMAGES['rusdorff1628'] = ('rusdorff1628_lead.jpg', 'R4333 image 1: a German sentence with the figures 120. 65. 47. 83. 56. 103. 61. 77', 'Riksarkivet, Stockholm, Rusdorff to Oxenstierna 1628, letter 1, image 1, via DECODE R4333')
 IMAGES['oxenstierna1633'] = ('oxenstierna1633_lead.jpg', 'E 708 f. 20: four-digit codes inside clear Swedish, several glossed above', 'Riksarkivet, Stockholm, Oxenstiernska samlingen E 708, letter of 8/18 June 1633, f. 20, via DECODE R4338')
+IMAGES['nyconsulate1891'] = None
+IMAGES['todenwarth1643'] = None
+IMAGES['todenwarth1643b'] = None
 IMAGES['sp106r725'] = ('sp106r725_lead.jpg', 'DECODE R725 p. 3 (SP 106/10 f. 205), the codebreaker&rsquo;s fair key: the letter alphabet, the letters that stand for whole words, and the two word-lists selected by a bar or a tick over the figure', 'The National Archives, Kew, SP 106/10 f. 205, via DECODE R725')
 IMAGES['sp106r722'] = ('sp106r722_lead.jpg', 'R722, lines 1&ndash;3: three-figure groups, the clear words una di questi matine, and the codebreaker&rsquo;s struck-out trial syllables', 'The National Archives, Kew, SP 106/10 ff. 193&ndash;195, image p. 2, via DECODE R722')
 IMAGES['sp106r704'] = ('sp106r704_lead.jpg', 'R704: letter-and-figure groups (Z6 n54 m56 g42 &hellip;) with the codebreaker&rsquo;s syllables above', 'The National Archives, Kew, SP 106/10, via DECODE R704 (rotated here)')

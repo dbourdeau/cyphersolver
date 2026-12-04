@@ -5860,7 +5860,38 @@
    "kind": "rebuilt here",
    "by": "Claude Fable 5.2 (Anthropic), one API run, for Brice Dudout; not reviewed by a person",
    "year": 1710,
-   "note": "Numbers 1 to 493, one group per syllable or short word, homophones, a name code (184 = M. le maréchal de Villars). 198 groups valued from the contemporary decipherment written over the cipher: 93 sure, 82 single, 13 uncertain, 7 unresolved, 1 conflict, 2 numbers in clear. Not tested blind: the whole letter was used to build it. targets/luxembourg1710/key.tsv."
+   "note": "Numbers 1 to 493, one group per syllable or short word, homophones, a name code (184 = M. le maréchal de Villars). 198 groups valued from the contemporary decipherment written over the cipher: 93 sure, 82 single, 13 uncertain, 7 unresolved, 1 conflict, 2 numbers in clear. Not tested blind: the whole letter was used to build it. targets/luxembourg1710/key.tsv.",
+   "id": "k-aleksandrov375",
+   "label": "Key No. 375 of the Russian Foreign Ministry, 1891-1895: first posted table by Andrei Aleksandrov (472 values, issue #803)",
+   "kind": "scholar's key",
+   "by": "Andrei Aleksandrov, AI-assisted (OpenAI GPT-6.2 Astra, Google Gemini)",
+   "year": 1891,
+   "found": 2026,
+   "note": "Bigram table in two ranks, 240 values in rank 1 and 232 in rank 2 (285 directly attested, 187 source-aligned), from six letters and their clear copies on NARA M1486 roll 83; posted 19 Nov 2026, PR #840 closed unmerged 1 Dec 2026; his files are not copied here."
+  },
+  {
+   "id": "k-dudout375-k2",
+   "label": "Key No. 375 of the Russian Foreign Ministry, 1891-1895: table K2, 680 cells from six cipher and clear pairs (rebuilt here)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude",
+   "year": 1891,
+   "note": "Built from the clear copies and worksheets beside six of the seven letters (3902, 5012, 5015, 5078, 519, 4166); seven cells with two values; freeze of 28 Oct 2026 rests on local files only. Five readings corrected on the frames (21 Nov 2026). targets/nyconsulate1891/dudout/table375_K2.json."
+  },
+  {
+   "id": "k-todenwarth1643a",
+   "label": "Wolff von Todenwarth to Georg II, 15 November 1643: partial letter table from the interlinear glosses (rebuilt here)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude",
+   "year": 1643,
+   "note": "About 20 letter values from the glossed pairs of the letter itself, most confirmed by two or more glossed words (Gebhardt, Pfandschafft, Capitulation ...); the signs #, alpha and K are unresolved. targets/todenwarth1643/key.tsv."
+  },
+  {
+   "id": "k-todenwarth1643b",
+   "label": "Wolff von Todenwarth to Georg II, 22 November 1643: seven values of table B from the interlinear glosses (rebuilt here)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude",
+   "year": 1643,
+   "note": "a, s and t confirmed by two or more glossed words (amnisti, kosten); i, n, o and e from one word each. A different table from that of 15 November (7 = s here, 7 = t there). targets/todenwarth1643b/key.tsv."
   }
  ],
  "links": [
@@ -9558,7 +9589,29 @@
    "key": "k-luxembourg1710",
    "target": "luxembourg1710",
    "how": "rebuilt from",
-   "note": "rebuilt from the contemporary decipherment aligned on the cipher; applied to the same letter only (in sample, not a validation)"
+   "note": "rebuilt from the contemporary decipherment aligned on the cipher; applied to the same letter only (in sample, not a validation)",
+   "key": "k-aleksandrov375",
+   "target": "nyconsulate1891",
+   "how": "partial",
+   "note": "472 values from six letters; 464 of 468 shared codes agree with K2 (same clear copies, so not independent evidence); five of his readings corrected on the frames"
+  },
+  {
+   "key": "k-dudout375-k2",
+   "target": "nyconsulate1891",
+   "how": "rebuilt from",
+   "note": "rebuilt from six cipher and clear pairs; leave-one-out 851 of 856 decided bigrams correct (in sample for the set); adds the seventh letter 5012"
+  },
+  {
+   "key": "k-todenwarth1643a",
+   "target": "todenwarth1643",
+   "how": "rebuilt from",
+   "note": "rebuilt from the glosses of the same letter; 8 of 13 cipher words sure, 4 probable, 1 unresolved, under the 95% bar"
+  },
+  {
+   "key": "k-todenwarth1643b",
+   "target": "todenwarth1643b",
+   "how": "rebuilt from",
+   "note": "seven values from the glosses of the same letter; supports about 15% of the signs"
   }
  ],
  "sources": [
@@ -11186,7 +11239,16 @@
   },
   {
    "source": "s-cyphersolver",
-   "key": "k-luxembourg1710"
+   "key": "k-luxembourg1710",
+   "key": "k-dudout375-k2"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-todenwarth1643a"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-todenwarth1643b"
   }
  ],
  "unlinked": {
@@ -12696,6 +12758,11 @@
    "key": "k-decode-r4201",
    "target": "courtin1657",
    "note": "a German cover-name code with no letter values and no number above 6; the six numerals it shares with Courtin's key all conflict: a different key (2 Dec 2026)"
+  },
+  {
+   "key": "k-todenwarth1643a",
+   "target": "todenwarth1643b",
+   "note": "table A does not fit the letter of 22 November: 7 = t in A but 7 = s in B"
   }
  ]
 }
