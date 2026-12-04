@@ -7,16 +7,17 @@ ciphertext, frozen and validated once on a held-out passage (lex 0.8533 against 
 and that measure are unchanged.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
-Photographs: **Werner Neidhardt (HfV, Hessische familiengeschichtliche Vereinigung)**, volunteer.
+Photographs: a volunteer photographer, not named here until he has agreed to the credit.
 
 ## Source and images
 Stadtarchiv Darmstadt, Bestand 45/57 (Landsberg, Erika), Nr. 23. Finding aid (Archivportal-D
 https://www.archivportal-d.de/item/ZRO6NRWGV5FM4G2AZKCBPPO3RF5BYSDX): "Marie Becker, geb. Maurer (1828-1897) an sonstige
 Bekannte - 1 Brief. Enthält: Brief in Geheimschrift". Not digitised.
-Two photographs (right page and left page of one bifolium) taken in the Stadtarchiv reading room by Werner Neidhardt
-(HfV) and sent to Brice Dudout on 30 Nov 2026. No written conditions came with them; the reuse of the images of this
+Two photographs (right page and left page of one bifolium) taken in the Stadtarchiv reading room by a volunteer
+and sent to Brice Dudout on 30 Nov 2026. No written conditions came with them; the reuse of the images of this
 item has not yet been confirmed with him, so **no image or derivative is included in this repository**. Cite the piece as
-"Stadtarchiv Darmstadt, Best. 45/57 (Landsberg) Nr. 23; photographs Werner Neidhardt (HfV)".
+"Stadtarchiv Darmstadt, Best. 45/57 (Landsberg) Nr. 23; photographs taken by a volunteer".
+The photographer's name was taken out of the repository files on review (4 Dec 2026) until he agrees; see `dudout/REDACTION.md`.
 
 ## What the document is (catalogue correction)
 Not a letter: the playful **statutes ("Statuten") of a schoolgirls' club**, §§ 1-6, followed by the names of its

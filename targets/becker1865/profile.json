@@ -28,7 +28,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "good",
-    "notes": "Two blind passes by two model agents (A on cut lines, B on the photographs), 95.4 % raw agreement, arbitrated on the image; second blind pass for the o-groups. Photographs by Werner Neidhardt (HfV), not in the repository. After the measure, one sign (R07) was corrected by a blind re-reading on 1 Dec 2026: dudout/transcription_v2.txt, outside the freeze."
+    "notes": "Two blind passes by two model agents (A on cut lines, B on the photographs), 95.4 % raw agreement, arbitrated on the image; second blind pass for the o-groups. Photographs by a volunteer, not in the repository. After the measure, one sign (R07) was corrected by a blind re-reading on 1 Dec 2026: dudout/transcription_v2.txt, outside the freeze."
    },
    "read": "read"
   }
@@ -77,7 +77,7 @@
   "sessions": 2,
   "first_date": "2026-11-30",
   "last_date": "2026-12-01",
-  "human_role": "Brice Dudout chose the target, obtained the photographs through a volunteer (Werner Neidhardt, HfV) and set the rules (prereg hashed before transcription, two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, measured and wrote up.",
+  "human_role": "Brice Dudout chose the target, obtained the photographs through a volunteer photographer and set the rules (prereg hashed before transcription, two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, measured and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ]
@@ -122,6 +122,12 @@
    "date": "2026-12-01",
    "kind": "reading",
    "what": "Blind re-reading of the three doubtful t/T signs on a plate of sign shapes (rule hashed before the cut-outs, 3 hidden controls, 3 of 3 right): R07 corrected T -> t (transcription v2, outside the freeze), großes now sure; R02 and R05 confirmed as frozen, writer's slips. 101 of 106 words sure (95.3 %).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 9): word count recomputed from dudout/decryption_v2.txt and reading.md (106 words, numerals 25 and 50 included, paragraph numbers excluded; 5 differ from the decode: 101 sure = 95.3 %); holdout check run with --online (ok, order shown by the #1023 comment of 2026-11-30T09:46:31Z); the volunteer photographer's name taken out of the repository files until he agrees to the credit.",
    "result": "worked"
   }
  ],
@@ -174,11 +180,11 @@
     "note": "By the README word rule 101 of 106 words are sure (95.3 %): the 4 probable words (leicht and untereinander, a t written for T; als, an r for s; Auguste, a triangle for A) and the 1 restored letter are slips of the writer's pen and count as holes. All 106 read by sense. Was 100 of 106 (94.3 %, read in part) until the blind re-reading of 1 Dec 2026 corrected one sign of the frozen transcription (R07, großes); the decryption shown is that of transcription v2 (dudout/transcription_v2.txt), the frozen one is verification/transcription_v1.txt.",
     "reading_review": {
      "grade": "B",
-     "by": "Brice Dudout",
-     "reader_kind": "person assisted by model",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 9)",
+     "reader_kind": "model",
      "independent": false,
-     "date": "2026-11-30",
-     "note": "Recorded at Brice Dudout's request: coherent German sentences throughout, six marked words. The other maintainer may regrade."
+     "date": "2026-12-04",
+     "note": "Read the decryption line by line as German: coherent statutes (paragraphs 1-6 and the member list) with no misreading found. Not blind: the reader had the author's reading. Doubtful: leicht and untereinander (t written where s is decoded), als (r for s), Auguste (triangle where k is decoded) and the restored s of erscheinen are probable or restored, not sure; the two numerals 25 and 50 count as words (without them 99 of 104, 95.2 %). Replaces the author's own grade B of 2026-11-30."
     }
    }
   ],
@@ -186,20 +192,15 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Brice Dudout, Europe chiffrée (https://bdudout.github.io/europe-chiffree/): transcription, key, pre-registered held-out test, reading (with Claude Opus 5.5 agents). Photographs taken at the Stadtarchiv Darmstadt by Werner Neidhardt (HfV).",
-    "date": "2026-11-30"
+    "note": "Brice Dudout, Europe chiffrée (https://bdudout.github.io/europe-chiffree/): transcription, key, pre-registered held-out test, reading (with Claude Opus 5.5 agents). Photographs taken at the Stadtarchiv Darmstadt by a volunteer.",
+    "date": "2026-11-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1108"
    },
    {
     "who": "bourdeau",
     "role": "new cipher",
     "note": "catalogue 611, found by the Archivportal-D sweep (Oct 2026) and vetted open on 2 Nov 2026",
     "date": "2026-10-26"
-   },
-   {
-    "who": "neidhardt",
-    "role": "pointer",
-    "note": "Werner Neidhardt (HfV, Hessische familiengeschichtliche Vereinigung): volunteer photographs of Stadtarchiv Darmstadt, Best. 45/57 (Landsberg) Nr. 23, taken for the project (30 Nov 2026)",
-    "date": "2026-11-30"
    }
   ],
   "provenance": "contributed"

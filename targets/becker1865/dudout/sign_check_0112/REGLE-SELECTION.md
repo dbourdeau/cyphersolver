@@ -1,6 +1,6 @@
 # Planche darmstadt-0112 — relecture aveugle de trois signes t/T (règle écrite et hachée AVANT les vignettes)
 Brice Dudout with Claude, 2026-12-01. Source : Stadtarchiv Darmstadt 45/57 Nr. 23 (statuts d'un club d'écolières, 1865), recto,
-photo de Werner Neidhardt (HfV) reçue le 30/11. 🔴 Images privées (usage non confirmé par W. Neidhardt) : vignettes seulement dans
+photo d'un bénévole reçue le 30/11. 🔴 Images privées (usage non confirmé par le photographe) : vignettes seulement dans
 `_planches-serve/darmstadt-0112/` (réseau local) et sur SPOF_2 ; jamais publiées (garde-fou de check-public).
 Noyau : planche_core.py copié de montpellier-h258/terlon-1670/planche-0112 (contexte non flouté, marges nettes 1/2 px) ; textes
 « chiffre » → « signe ». Spécification : `spec.json`, hachée avec ce fichier (REGLE-SELECTION.sha256). Correspondance : SPOF_2
