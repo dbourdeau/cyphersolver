@@ -5,7 +5,7 @@ Verdict: **CLEAR as far as checked, with RISK.** No reading, transcription or ke
 | # | Source | Query | Date (UTC) | Result | URL / file |
 |---|---|---|---|---|---|
 | 1 | Cyphersolver catalogue.json + leads.json (fresh copies 3 Dec) | Ogi, Ogiński, Oginski, Popiel, ZbPop 317, Wiede, Stackelberg | 2026-12-04 | 0 hits for Ogiński / ZbPop 317 (only Ogilvy, Ogier, Busbecq; ZbPop hits are other units) | /home/claude/bigbooks/catalogue.json, leads.json |
-| 2 | Local cyphersolver checkout (HEAD a536957, 14 Nov) | grep ogi[nń]ski, ZbPop 317 in *.md, *.json | 2026-12-04 | 0 hits | /home/claude/cyphersolver |
+| 2 | Local cyphersolver checkout (HEAD a536957, 14 Nov) | grep ogi[nń]ski, ZbPop 317 in *.md, *.json | 2026-12-04 | 0 hits | local checkout (path removed 4 Dec 2026) |
 | 3 | Dossier #1 (3 Dec): DECODE public search, Polish web search, Dukwicz/Zielińska 2017 | (sourced) | 2026-12-03 | none; IH PAN 2017 edition covers King-Stackelberg 1773-75, not these letters | /home/claude/bigbooks/TOP10_DOSSIER_v1.0_3Dec2026.md |
 | 4 | WebSearch | Ogiński poseł Wiedeń 1772 1774 depesze szyfr korespondencja Stanisław August | 2026-12-04 | Found the IH PAN series "Korespondencja polityczna Stanisława Augusta: Wiedeń" (Jusupović, Danilczyk) | https://findit.library.nd.edu/Record/004445245 |
 | 5 | RCIN PDF of that series, t. I | fetched (WebFetch, first 100k chars) | 2026-12-04 | t. I covers 1 Jan 1788 - 25 Dec 1790 only; sources ZP 90 and 424; no Ogiński 1772-74. Notes that Vienna letters survive "as originals or decipherments" | https://rcin.org.pl//Content/128045/PDF/WA303_158432_II13912-1_Jusupovic-Danilczyk.pdf |
