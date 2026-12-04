@@ -62,7 +62,7 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 ## Remaining gaps
 - Letter C, line starts of p. 1 (left half, 17 lines) and p. 3 (top, 6 lines) - blocker: illegible; out of focus on the photographs and p. 3 is holed; sharp photographs asked for through the volunteer.
 - Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top) - blocker: not-attempted; decoded, not yet read as sentences.
-- Probable words of A (30) - blocker: not-attempted; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes on the photographs is open and workable.
+- Probable words of A (32) - blocker: not-attempted; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes on the photographs is open and workable.
 - Hole of B at p2.06 g3 `[8/3]89` - blocker: illegible; the only hole of B on the blind plate of 27 Nov, answered 8 (barred and struck through on the image), which gives no word.
 - The other 11 holes of B - blocker: not-attempted; they were not on the plate and are not yet checked on the photographs.
 - The five readings by sense of B kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour) - blocker: not-attempted; no digit changed, waiting for a reader's check.
