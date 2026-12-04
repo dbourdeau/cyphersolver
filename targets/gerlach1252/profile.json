@@ -1155,6 +1155,45 @@
    ],
    "what": "Maintainer review of PRs #1224 and #1226, round 6 (Claude (AI agent) for Daniel Bourdeau, maintainer review): counts re-measured from the reading files (L 919/955 = 96.23%, strict 912/955 = 95.50%; O 800/832 = 96.15%), every plain word found in order in the committed decodes, the ten-page draw re-run (same pages) and the test table re-added (56 fixed, 3 broken). Not blind: the image checks had the labels and the target word, and the slip checks were run after the first count; key_v3.1 itself was not run on fresh pages (R2 dropped after the test, R5 untested). Both batches stay decoded, not read; figures of record unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Batch K (pp.100, 100a, 102-109) second pass, run before batch O and filed after the audit of PR #1226: all 38 doubt-marked signs checked on the full-size Wellcome images (scans 0093-0102, 3393 px) by one AI reader (Claude), labels known: 15 confirmed, 17 changed, 6 undecided; 4 slip signs changed. The crossed 2-like sign (G? here, # in batch B) identified as Kohn's x (4X): fixa, elixir, rex; the barred reversed 3 (ZH?) as Kohn's q: quantitet, quod, ipsumque. IIIF ceiling checked: native 3386 x 5250 px, no larger image served.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch K re-decoded with key_v3.1 (no rule fires: same letters as key_v2) and read on the first-pass word breaks: 911 - 68 holes = 843 of 911 cipher words = 92.54% (need ceil(865.45) = 866, 23 short), against 911 - 89 = 822 = 90.23% on the first-pass marks; only p.107 (69/71) reaches 95%, lowest p.108 49/57 = 86.0%. The hand's k sign and SIG+7 are not separable from l and g at 3393 px (21 holes). Does not pass the 95% bar. Recount with scripts2/make_reading.py K identical. Second pass, not the figure of record; no person has checked it.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Independent audit of PR #1226 (a separate Claude Opus 5.5 session for Malcolm McBratney, read-only): key_v3 test and batch O count 800/832 reproduce; batch O 3 of 10 pages under 95% (175b 82/87, 176 90/97, 177 64/68) and 783/832 = 94.11% without the 17 words on the o-with-hook = k call, made in a non-blind check of failing words only. Decided by Malcolm McBratney: batch O held at read in part until a blind recheck of the k call; the 58 image crops (7,162,188 bytes) dropped from the PR and listed by SHA-256 and IIIF region in CROPS_REFERENCES.md; batch K second pass filed as it came out (843/911 = 92.54%, a fail).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Should-fix items of the first audit of PR #1226 and two points of the second audit (separate Claude sessions, 4 Dec 2026); no figure of record, frozen file or class changed, and every second-pass entry stays decoded, not read. (S5) key_v3 fresh-page test: the automatic classes of scripts/test_v3.py (fixed 51, better 4, broken 6 signs) give 4,549 + 51 - 6 = 4,594 of 4,702 = 97.70%, now beside the final 97.87%, which counts 4 'better' signs as fixed and 2 overrides read after the decode; rerun from the folder with relative paths, test10_changes.tsv identical. (S6) The test-draw stamp of 14:24:04 UTC was overwritten, so the stamps show draw and key frozen together at 14:29:44 UTC; 'drawn before the build' rests on the contributor's record, the draw being reproducible from seed 20261204. (M1) Batch L main figure is now the strict 912/955 = 95.50% (letters the hand left out counted as holes; pp.115 and 116 under 95%), with 919/955 = 96.23% as first filed (step of 2026-12-04 above). (S2) scripts/test_v3.py, pairs_only.py and scripts2/RUNBOOK.txt use paths relative to the folder; the six frozen scripts keep the working paths, mapped in NOTES.md and checked by md5. Second audit: the 58 crops stay in the branch history (commit 5bc27ca4) until a squash merge or a rebuilt branch, which is the owner's call. Result partial: M2 (two tables named key_v3) and the blind recheck of batch O remain open."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind recheck of the batch O o-with-hook = k call (second_pass_2026-12-04/kcheck/), pre-registered and frozen before any crop or judge (PREREG_KCHECK v1.0, hash on #1023 issuecomment-7400792256; crop set v1.1, issuecomment-7401108243; one departure before judging: judge folder names). 63 crops from the public Wellcome images (21 disputed signs, 42 controls from the same pages; not committed, listed by SHA-256 and IIIF region in kcheck/CROPS_KCHECK.md) judged by 3 fresh isolated subagents launched by the main session with only the frozen prompt and their folder, told nothing of the key, language, reading or question (each self-reported reading nothing outside its folder; transcripts not available as files); forced choice of k, g, o, l, h, d against a reference sheet from batch L. Scored by majority: easy controls 30/30 (gate 25), disputed judged k 21/21 (CONFIRMED needs 17), g controls judged g 12/12 (needs 10). Outcome CONFIRMED; 18 words credited (17 on the k call and 'dick'), batch O 783 + 18 = 801/832 = 96.27% (bar 791). pp.175b 82/87, 176 90/97, 177 64/68 still under 95%. Result stamp manifest sha256 01a17a51272d9a3622298c0f620986c936f05d913a8f125687010780749d0df9. The hold condition is met; class not changed (pp.171-178 stay decoded, not read), for the maintainers to rule. Second pass, not the figure of record; no person has checked it.",
+   "result": "worked"
   }
  ],
  "outcome": {
