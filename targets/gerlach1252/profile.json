@@ -1074,6 +1074,30 @@
    ],
    "what": "Batch O re-decoded with key_v3.1 (no rule fires) and read on the first-pass word breaks: 800 of 832 cipher words = 96.15% (need ceil(790.4) = 791); 7 of 10 pages pass (175b, 176, 177 do not). Without the 17 words resting on the o-with-hook = k call: 783/832 = 94.11%. English with 32 holes marked. Second pass, not the figure of record; no person has checked it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Batch K (pp.100, 100a, 102-109) second pass, run before batch O and filed after the audit of PR #1226: all 38 doubt-marked signs checked on the full-size Wellcome images (scans 0093-0102, 3393 px) by one AI reader (Claude), labels known: 15 confirmed, 17 changed, 6 undecided; 4 slip signs changed. The crossed 2-like sign (G? here, # in batch B) identified as Kohn's x (4X): fixa, elixir, rex; the barred reversed 3 (ZH?) as Kohn's q: quantitet, quod, ipsumque. IIIF ceiling checked: native 3386 x 5250 px, no larger image served.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch K re-decoded with key_v3.1 (no rule fires: same letters as key_v2) and read on the first-pass word breaks: 911 - 68 holes = 843 of 911 cipher words = 92.54% (need ceil(865.45) = 866, 23 short), against 911 - 89 = 822 = 90.23% on the first-pass marks; only p.107 (69/71) reaches 95%, lowest p.108 49/57 = 86.0%. The hand's k sign and SIG+7 are not separable from l and g at 3393 px (21 holes). Does not pass the 95% bar. Recount with scripts2/make_reading.py K identical. Second pass, not the figure of record; no person has checked it.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Independent audit of PR #1226 (a separate Claude Opus 5.5 session for Malcolm McBratney, read-only): key_v3 test and batch O count 800/832 reproduce; batch O 3 of 10 pages under 95% (175b 82/87, 176 90/97, 177 64/68) and 783/832 = 94.11% without the 17 words on the o-with-hook = k call, made in a non-blind check of failing words only. Decided by Malcolm McBratney: batch O held at read in part until a blind recheck of the k call; the 58 image crops (7,162,188 bytes) dropped from the PR and listed by SHA-256 and IIIF region in CROPS_REFERENCES.md; batch K second pass filed as it came out (843/911 = 92.54%, a fail).",
+   "result": "partial"
   }
  ],
  "outcome": {
