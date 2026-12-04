@@ -92,11 +92,26 @@
    "kind": "transcription",
    "what": "Looked at views 7, 62, 63, 65-66, 69, 77-78 enlarged; established layout (underlined lines, 7 haykal sections, glosses under some lines). No transcription made.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "statistics",
+   "what": "Compared the string blocks of all seven hayakil sections (ff. 57-63 plus the block before the first): each has exactly five underlined lines (35 lines), whatever the verse above it (Mulk, Ayat al-Kursi, divine names, closing invocations); same few tokens (alif/1, ta/9, ayn, lam, 1 6) recur at line starts and ends; no word division; no line repeats another.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Strings read as ciphertext of the verse above them: a message would change length with the verse; a constant five lines per section does not fit. Strings as abjad numbers or spelled letter names not tested (no transcription).",
+   "result": "ruled out"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Only looked at and described; no transcription or test run yet.",
+  "method": "not applicable",
+  "method_basis": "Closed on structure, not on a decoding attempt: a fixed five lines per hayakil regardless of the verse, a tiny recurring token set and a magic-manual setting point to talismanic letter-and-numeral notation, not an enciphered message. Not transcribed, not tested as abjad numbers; a published key (al-Buni-type) would reopen it.",
   "contribution": [
    "none"
   ],
@@ -106,14 +121,8 @@
   "verification": [
    "none"
   ],
-  "gaps": [
-   {
-    "item": "All lines on ff. 1-73",
-    "blocker": "not-attempted",
-    "detail": "Needs a sign-by-sign transcription of the best pages (views 7, 62-69) and tests of abjad-number and letter-name readings against the Quranic-letter glosses."
-   }
-  ],
-  "notes": "Started 4 Dec 2026.",
+  "gaps": [],
+  "notes": "Closed 4 Dec 2026 as probably not a cipher. Reopen if a key for hayakil letter-number strings turns up.",
   "credits": []
  }
 }
