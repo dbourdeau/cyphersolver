@@ -32,3 +32,11 @@ Images: `.worktrees/dedem1788/dedem1788/img/IMG_R1895_I9368_P1.png` … `I9371_P
 - [ ] print: not done
 - [ ] key-rebuild: not done — not transcribed
 - [ ] retry: not done
+
+## Transcription and code tables (Brice Dudout, 1 Dec 2026, `dudout/`)
+
+The code groups of P2 and P4 are now transcribed (`dudout/R1895/`, blind from the DECODE images, checked against the
+NA scans of the duplicate and the original in inv. 346). The code is one marked three-digit code with French and Dutch
+parts: a period decipherment worksheet (NA 2.01.08 inv. 204A, scan 0240) and two cipher/clear pairs in inv. 346
+(letter no. 24, 25 Jan 1799, French; letter of 3 Dec 1798, Dutch) give partial tables. R1895 uses the Dutch part; with
+the present tables about 27 % of its groups have a value, so it is not read. See `dudout/README.md`.
