@@ -379,6 +379,15 @@
       ],
       "what": "Telegram 00304, sheets 2 and 3, after the plates of 30 Nov - 1 Dec 2026 read by Brice Dudout (dudout/00304/plates-3011-0112/, rules hashed before the pages; key of decipher.py unchanged): 150a made bearer, cable, marry (fragile u/n/w), mother, one, take and see (11-sign reserve) sure and read 'Chu' in G3; free readings (mots-0112) give {go with the} for G1 and you [o]ver to for G18; elim-0112 sent like and result down to supplied (j and l read). Sheet 2: 8 sure / 4 probable / 5 supplied / 1 unread of 18 cipher words (was 3/9/4/2); sheet 3: 2/2/2/0 of 6 (was 2/3/1/0); sheets 2-3: 10/24 sure. Mentions: 150a 'contrôles 11/12 ; seuil abaissé après coup par le relecteur (Brice Dudout)'; mots-0112 'lecture du relecteur (transcription libre)'; elim-0112 'page non aveugle, attendu affiché ; pièges 3/3 rejetés'; l6-0112 'planche aveugle, contrôles 3/3 (C02 hésitant a/o)'.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -489,6 +498,13 @@
         "note": "the 9 March 1915 form located in JACAR B03050087700 image 5 (frame 0225), its 24 groups transcribed and a partial reading of the middle groups proposed, with OpenAI Codex; location and transcription confirmed on the image 3 Dec 2026, reading recorded as probable / conjectural (issue #1145)",
         "date": "2026-12-01",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1145"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "telegram 00304 (1 Jan 1915), sheet 1 and sheets 2-3: five blind or free pages of 30 Nov - 1 Dec 2026 (150a 11/12, l6-0112 3/3, mots-0112 and elim-0112 not blind), rules hashed before the pages; the key and the reader are unchanged, the reader is the contributor, with a threshold lowered after the answers on 150a",
+        "date": "2026-12-01",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1258"
       }
     ],
     "texts": [
