@@ -507,3 +507,17 @@ the scored result).
   the #1023 posts and the judging happened rests on the stamps and the main session's record.
 - **Class**: the hold condition is met. The class of batch O is not changed here: the profile entry for pp.171-178 stays
   "decoded, not read" (first pass of record) and the maintainers rule on it.
+
+## Maintainer review of PR #1246 (4 Dec 2026, round 7; Claude (AI agent) for Daniel Bourdeau)
+
+Integrated on top of the round-6 review above, which is kept unchanged.
+- **Recheck recomputed** from the committed answers: majority of the three judges per crop gives disputed signs judged k 21/21,
+  g controls 12/12, easy controls 30/30; batch O 783 + 18 = 801/832 = 96.27% (bar 791); batch K 843/911 = 92.54%, a fail.
+- **What the recheck shows and does not show**: it settles that the hook-o sign of this hand is separable from l and g on
+  the crops, by three AI judges that were not told the key (their self-report is the only isolation record; their
+  transcripts are not filed). The reference sheet is built from batch L, whose labels carry the same k call. It does not
+  cover the DOT/THE calls (6 words) or the 16 words where the hand writes another form.
+- **Class**: unchanged. Batch O, like every other batch, stays "decoded, not read" (no reading_review by a person); the
+  hold condition on the k call is met, and the count now passes, but the count is a set of words matched to a decode, not a
+  reading against the images. The target stays "read in part" on pp.7-19.
+- **Docs**: `docs/gerlach1252.html` is owed a second-pass section (batches L, K, O, the k recheck) and updated gaps.
