@@ -1,0 +1,37 @@
+# Changements de table-NL-v1 -> table-NL-v2 (01/12/2026, Claude Opus), selon PREREG-NL-attaque.md (1e27feac…). N32 non consulté.
+# statut : nouveau (groupe absent de v1 en sûr/probable), change (valeur différente), promu (même valeur, certitude relevée), hypothese (< 2 contextes : hors mesure).
+# Contextes indépendants : lettre:ligne:rang. « A5 clair » = alignement sur le clair 0509-0510 ; « 0239 » = feuille de déchiffrement d'époque.
+chiffres	marque	valeur	certitude	statut	nb_ctx	sources	raison
+527	=	be	sûr	change	3	A5:a06:13 (clair « belangen ») ; R1895:c04:7 ; R1895:a04:2	suite « 527= 399~ » ×3 = be-langen (A5 clair : de belangen van) ; v1 « belangen » (douteux) scindé ; ordre alphabétique de la section « = » (522 ba < be < 546 cette)
+399	~	lang(en)	sûr	change	4	A5:a06:14 ; R1895:c04:8 ; R1895:a04:3 ; R1895:c11:2 (« 265x 399~ 41~ » {ver-lang-de})	v1 « ver » (probable, A5 a09 « te ver-liesen ») : cette occurrence est isolée et contredit « be-langen » ×3 ; 399" = ver existe (A5 a06/a14) → probable confusion de marque en A5 a09 (non corrigée dans le gel)
+56	~	dien	sûr	change	4	A5:a21:5 (clair « door dien Gezant ») ; A5:a16:7 ; R1895:c02:2 ; N24b:c06:4	« 56~ 240~ 39~ » = dien-t dat (×2) + A5 a16 « Secretes-se dient » ; ordre alphabétique (41 de < 56 dien < 66 door)
+240	~	t	probable	change	3	A5:a16:8 ; R1895:c02:3 ; N24b:c06:5	toujours après 56~ dien (« dient ») ; v1 « dient » (douteux) remplacé
+714	x	Se	sûr	promu	3	A5:a16:4 (clair « Secretesse ») ; R1895:c01:11 ; X0314:i01:6	formule « In groote Secretesse » ; 714x 330~ ×2
+330	~	cre	probable	nouveau	2	R1895:c01:12 ; X0314:i01:7	toujours après 714x Se (Se-cre-…) ; homophone de 404~ cre (A5)
+466	~	In	probable	nouveau	2	R1895:c01:9 (formule A5 « In groote Secretesse ») ; XXIX:e07:1 (« 466~ 502~ » {in Fransch…})	homophone de 655~ In ; section ~ (D-L) compatible
+34	x	moe	sûr	promu	3	A5:a07:16 (clair « te moeten ») ; R1895:c07:9 ; XXV:d06:5	« 740x 34x 219x » = te moe-gen ×2 (graphie « moegen » = mogen)
+171	"	ver	probable	nouveau	3	R1895:a05:7 ; XXV:d06:7 ; N24b:c08:15	toujours après « te » (44" ou 740x/34x 219x) : « te ver-… » ; section " (T-Z) : 158 van < ver < 193 vou
+698	"	zo	sûr	promu	3	A5:a06:8 (clair « Zo ») ; A5:a08:8 (« al zo ») ; N24b:c06:8 (« dat al-zo »)	« 39~ 425= 698" » ×2
+615	=	zal	sûr	change	2	0239 (« 615 zal ») ; A5 clair k19 « Zal zyn »	v1 « om » (douteux, alignement décalé d'un ou deux rangs en a11-a12)
+631	"	zyn	sûr	change	2	0239 (« 631 zyn ») ; A5 clair k19	v1 « ter » (douteux)
+203	x	om	sûr	change	2	0239 (« 203 om ») ; A5 clair k19 « om ter Zyner tyd »	v1 « Zyner » (douteux) ; homophone de 138x om
+65	"	ter	sûr	change	2	0239 (« 65 ter ») ; A5 clair k19	v1 « tyd » (douteux) ; homophone de 52" ter (FR)
+586	=	als	sûr	change	2	0239 (« 586 als ») ; A5 clair k20 « mede als mediateur »	v1 « dia » (douteux) ; homophone de 504= als
+666	=	ver	sûr	change	2	0239 (« 666 ver(maaningen) ») ; A5:a17:2 (clair « vermaaningen »)	v1 « re » (douteux)
+308	x	en	sûr	nouveau	2	0239 (« 308 en ») ; A5:a03:17 (clair « gemaakt, en »)	v1 « Bataafsche » (douteux) remplacé
+558	~	gedaan	sûr	promu	2	0239 ; A5:a18:3 (clair « by de Porte gedaan »)
+770	~	Commer	sûr	promu	2	0239 (« commercie ») ; A5:a10:3
+267	~	natien	sûr	promu	2	0239 ; A5:a11:7
+781	"	by_Zyn_Hoogheid	sûr	promu	2	0239 (« Z. H. ») ; A5:a09:11
+973	x	ten	sûr	promu	2	0239 ; A5:a04:3
+150	~	eenen	sûr	promu	2	0239 ; A5:a04:4
+706	=	zo	sûr	promu	2	0239 (« al zo als ») ; A5:a04:15
+225	x	heeft	probable	promu	3	A5:a20:11 (clair « gedeclareerd heeft ») ; R1895:c12:6 (« 219x 225x ») ; N30:f05:2 (« 658~ 219x 225x » {-ingen heeft})	section x du cycle 210-290 (gen 219 < heeft < lui 234 < mai 240) compatible
+801	~	ik	probable	promu	2	A5:a18:10 (clair « dat ik gereusseerd ») ; R1895:a14:10 (« 801~ 104x » {ik my})
+447	=	be	probable	nouveau	2	0239 (« 447 be », A5 a19, marque non lue) ; section = (445 aussi < be < 467 ce)	A5 transcrit « 447 » sans marque ; valeur portée sur 447= ; contextes R1895 a17, N30 f04, XXIX ×3 non lus → probable seulement
+# --- hypothèses (1 contexte ou contexte non vérifiable) : HORS mesure ---
+865	x	tes(se)	hypothese	hypothese	1	R1895:c01-c02 (In groot Se-cre-[865x] dien-t)	A5 a la même place 789x tes + … ; une seule attestation
+759	=	Bucharest | blyven	hypothese	hypothese	3	R1895:a14:4 (« te 759= ») ; R1895:b02:11 (« te 759= ») ; R1895:c10:9	section = entre 757 bi et 791 con : « Bucharest » et « blyven » y tiennent tous deux ; réponse de l'Agent (inv. 120 vue 0182) : « de Route van Varne over land te neemen naar Bucharest » ; non tranché
+733	"	trek ?	hypothese	hypothese	2	R1895:a05:8 et XXV:d06:8 après 171" ver (« te ver-[733"] »)	9 occurrences ; « vertrek » cohérent avec XVIII/XXV (départ), mais non vérifiable
+415	"	voor ?	hypothese	hypothese	2	R1895:c04:6 ; R1895:a04:1 (« 415" be-langen »)	section " entre 399 ver et 445 vous ; « voor (de) belangen » ? même lettre, contexte identique → pas indépendant
+51	x	naar ?	hypothese	hypothese	1	R1895:a07:4	section x entre 45 gner et 70 on
