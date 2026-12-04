@@ -24,6 +24,9 @@ EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
 PARTIAL_KEY = {"88v.10"}
 UNALIGNED_PLAINTEXT = {"98v.10"}
+# A proposed reading that is not adopted: the outcome stays "not solved", and the HTML fragment in
+# targets/ljs51corpus/writeups/<id>.html (reading_<id>.md has the full account) goes in the Reading section.
+PROPOSED = {"98v.10"}
 # Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
 # HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
 PARTIAL_READ = {"1r.2": (40, 76)}
@@ -69,6 +72,8 @@ GLANCE = {
     "12v.11": [("What it says", "The second verse: she tells the poet to ask Yaḥyā ibn Aktham for a favour. He answers: ask his Lord."),
                ("Still open", "The last words of the translation need an Arabist. The verse has not been checked against a printed edition."),
                ("Credit", "Brice Dudout reviewed the page. His own solver had found five of the nine words before this result.")],
+    "98v.10": [("Proposed reading", "Four lines of short rajaz about an old fur cloak, found by a model-run search and checked by another model session directed by Brice Dudout. Not adopted: no Arabist has checked it."),
+               ("Still open", "Two signs (S15 and S17, the last verb) are unresolved. The result stays not solved.")],
     "1r.2": [("What it says", "Verse 1: at the gate of the Commander of the Faithful there is a lion."),
              ("Still open", "All of verse 2, and one word of verse 1 (“fury”)."),
              ("Credit", "Brice Dudout reviewed the page. His corrections are in the text.")],
@@ -80,6 +85,7 @@ CREDITED = {
     "12v.8": [{"who": "dudout", "role": "verification"}],
     "12v.11": [{"who": "dudout", "role": "verification"}],
     "1r.2": [{"who": "dudout", "role": "verification"}],
+    "98v.10": [{"who": "dudout", "role": "verification"}],
 }
 CONTEMPORARY = {"who": "contemporary", "role": "key or decipherment used"}
 DATE = "29 Nov 2026"
@@ -307,7 +313,7 @@ def classification(identifier, open_states):
     if identifier in PARTIAL_KEY:
         return methods.ADJ_PT, "partial", "A partial manuscript reading supports a consistent key for the surviving signs. One damaged letter group remains open."
     if identifier in UNALIGNED_PLAINTEXT:
-        return methods.NOT, "none", "The manuscript supplies candidate plaintext, but the recorded tests did not establish a consistent alignment with this cipher."
+        return methods.NOT, "none", "The manuscript supplies candidate plaintext, but the recorded tests did not establish a consistent alignment with this cipher. A different four-line verse is proposed, found by a model and checked by another model session, and is not adopted."
     if state == "not read":
         return methods.NOT, "none", "The corpus inventory records the ciphertext, but no reading was established."
     raise ValueError(f"Unreviewed outcome for {identifier}: {state}")
@@ -529,7 +535,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                                    notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
     fragment = ""
     if identifier in PARTIAL_READ or external_fragment or (
-            identifier in ADJACENT.keys() | JOINED.keys() and (CORPUS / "writeups" / f"{identifier}.html").is_file()):
+            identifier in ADJACENT.keys() | JOINED.keys() | PROPOSED and (CORPUS / "writeups" / f"{identifier}.html").is_file()):
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
