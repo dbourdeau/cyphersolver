@@ -9,6 +9,7 @@ passages. Their key is the cabinet key "Cyfra dana JWPanu Psarskiemu odjeżdżaj
 Zbiór Popielów 454, scans 22 (cover and rules), 23 (table), 24-26 (copy). The key on ZbPop 84 scans 591-593 is the 1765
 Petersburg nomenclator; it does not fit these letters.
 
+Result plainly: two of the four pre-registered pages miss the 65 % line (s584, s582L) and two pass; no page is read to the project's read bar.
 Outcome method: read after matching with key from external sources. Extent: partial. Blind strict judges found
 1042/1595 = 65.3 % of groups in sense on four pre-registered pages and 457/636 = 71.9 % on two held-out pages.
 Two of the four pre-registered pages are below the pre-registered 65 % line.
@@ -98,13 +99,13 @@ in the same series) and ZbPop 320 (deciphered Petersburg letters from 13 Jun 177
 
 ## Files
 key/ (v1-v4 TSV with evidence, rules, freezes, P-row comparison, v4 changes, the 1765 key); transcription/ (heldout, working,
-r4, fit, crops_v2); scripts/; decode/ (heldout, post_judge, working, r4); prereg/ (R1 and R4); judge/ (r2_heldout, r4 in/out/scripts);
+r4, fit; crops_v2/ holds only the list of removed AGAD crops by SHA-256); scripts/; decode/ (heldout, post_judge, working, r4); prereg/ (R1 and R4); judge/ (r2_heldout, r4 in/out/scripts);
 READING (decode/heldout/READING_heldout.md, decode/working/READING_*.md, READING_R4_PL.md, READING_R4_EN.md); PRIOR_ART.md;
 ADJACENT_SEARCH.md; SURVEY.md; HELDOUT_DRAW.txt; timestamps/ (RFC 3161 and OpenTimestamps for every freeze and result).
 
-## Follow-up after PR #1227: Brice Dudout's cross-check (5 Dec 2026; after the judge and the PR)
-Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crops in
-transcription/r5/crops/. Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
+## Follow-up after PR #1227: Brice Dudout's cross-check (4 Dec 2026; after the judge and the PR)
+Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crop hashes in
+transcription/r5/crops.sha256 (the crop images are not committed: AGAD reuse terms are not stated). Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
 498, 504, 581, 646); not settled 1 (190: original og/oz, copy oi). 3 + 10 + 1 = 14. Found during the check: 17 al -> ał, 474 czynem ->
 czytam, 475 dać -> daie. Key v5 (md5 2d3489944916dc5884c7e0ac094338ca) and s584 transcription v2 (L06, L10: 580? -> 500, as he read)
 frozen 22:32:27Z (3 Dec UTC clock), stamped before decoding.
