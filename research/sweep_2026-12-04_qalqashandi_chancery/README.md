@@ -13,3 +13,20 @@ Result: **0 leads.** Closed at the printed-edition level; the manuscripts themse
 ## Left (outside blockers)
 - Manuscripts of *Subh al-a'sha* vol. 9 with the cipher chapter, and of *Tathqif al-ta'rif* (Richards's list): need BnF/Gallica, Dar al-Kutub, Suleymaniye, BL, Bodleian. Any marginal cryptogram a copyist added would show only there; no source says one exists.
 - No surviving Mamluk chancery cryptogram is named in Schwartz, Cryptologia 33 (2009), so manuscripts of the manuals are a long shot.
+
+## Addendum: hosts re-probed after the allowlist was widened (4 Dec 2026)
+Allowed in the `cyphersolver` environment after the first pass: gallica.bnf.fr, archivesetmanuscrits.bnf.fr, digi.vatlib.it, digital.bodleian.ox.ac.uk, digital.staatsbibliothek-berlin.de, content.staatsbibliothek-berlin.de, www.loc.gov, tile.loc.gov, www.e-rara.ch, shamela.ws, waqfeya.net, www.qdl.qa, digital.library.upenn.edu, catalog.hathitrust.org, dlib.nyu.edu.
+
+| Host | curl result | Route |
+|---|---|---|
+| gallica.bnf.fr, archivesetmanuscrits.bnf.fr, www.qdl.qa, catalog.hathitrust.org | 403 (site bot check) | Chrome |
+| digi.vatlib.it | 200 on the front page, 403 on `/mss/search` | Chrome |
+| digital.bodleian.ox.ac.uk | 200, but search results are JavaScript-rendered (empty shell) | Chrome |
+| digital.staatsbibliothek-berlin.de | 200, "You must have Javascript enabled" | Chrome (the SBB content server by PPN still works, see sweep_2026-11-16_arabic_2) |
+| www.loc.gov | 429, Cloudflare challenge | Chrome |
+| commons.wikimedia.org API | 429 after a few requests | slow down, or Chrome |
+| shamela.ws, waqfeya.net, www.e-rara.ch, dlib.nyu.edu | 200 | not searched: no ciphertext source expected there |
+
+archive.org advancedsearch, title and description queries for cipher/cryptogram/secret writing with Arabic, Ottoman, Persian, Moorish, Mahdist, Sudan and Egypt terms: 2 hits, both textbooks. Arabic-term title queries (`المعمى`, `مفتاح رموز`, `حل الرموز`, `كشف المعمى`) match Quran-recitation audio on *miftah*; useless without a phrase search. No Chrome session was available, so the Chrome-only list in COVERAGE is unchanged.
+
+**Next session, in Chrome:** Digital Bodleian and DigiVatLib searches (ta'miya, mu'amma, rumuz, cipher), Vat. ar. 34 f. 288v, Berlin Ms. or. oct. 3629 f. 1a and f. 72b, Gallica BnF Arabe copies of the *Subh* and *Tathqif*, QDL, HathiTrust, and the Ktiv Turnstile page (the user clears it).
