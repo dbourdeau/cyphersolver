@@ -453,6 +453,12 @@
    "kind": "verification",
    "result": "partial",
    "what": "Second audit (separate Claude session, 4 Dec 2026) and the should-fix items of the first audit of PR #1228; no key, transcription, decode, judge verdict, figure or class changed. Blocking (second audit): outcome.parts gave extent 'partial' for the two Polish series while the class is 'not read'; extent is how much text was obtained (docs/_methods.py line 5, profile.schema.json), so both are now 'none'. 'independent verification' dropped from verification: the check by Brice Dudout covered 21 codes of 1,652 on the key card, not the reading; credit note reworded. Envoy marked as an inference (no source found). NOTES.md: Transcription doubts section (42 '?' groups in 1,104 groups of the eight held-out files: 3 + 4 + 2 + 1 + 14 + 0 + 1 + 17; none settled on the image), Machine paths (frozen files listed; PRIOR_ART.md path removed; code/README.md declaration extended to results/test1), tools/holdout note (Forking paths 10), key_v3 change count corrected to 46 + 11 + 1 = 58. Control corpus still outside the repository (open). Result partial: doubts counted, not settled."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 7), PR #1245, by Claude (AI agent) for Daniel Bourdeau: checked that the three letters of the round-6 ruling (s163R, s164R, s208R) stay 'not read' and Status stays 'in progress'; that fraction_read is 'unknown' (the 0.729 was one letter's judge share); that the 1-of-8 count adds up (1 pass, 5 under the line, T3-2 control fail, T3-3 French series). The PR also files the other five letters and the class as 'not read' (extent 'none' on the Polish series); accepted as the stricter filing, since no letter has a reading that builds sentences.",
+   "result": "partial"
   }
  ],
  "outcome": {

@@ -141,3 +141,9 @@ frozen (hash in the stamp named) and keep the path, because an edit would break 
 | `results/test1/controlJ.py`, `runJ_s160.py` | 3, 9; 2, 6 | `result_s160` (and `stamp_prereg`, `stamp_prereg2` for controlJ.py) | declared in `code/README.md` |
 
 DECODE: no record for ZbPop 317 or 454 found in the public search. A queue entry (new record: cipher book plus key card) is left for the maintainers.
+
+## Maintainer review (round 7, 4 Dec 2026)
+Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7), PR #1245. Checked: the round-6 filing of s163R, s164R and
+s208R as "not read" and the Status line are kept; `fraction_read` is "unknown"; 1 + 5 + 1 + 1 = 8 letters. The PR files the
+other five letters and the class as "not read" too (extent "none" on the two Polish series); accepted, because no letter has
+a reading that builds sentences (only T3-1 passes the judge, and its reading file covers 120 groups with holes).
