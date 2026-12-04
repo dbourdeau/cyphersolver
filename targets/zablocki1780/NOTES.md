@@ -298,7 +298,7 @@ Steps of the writeup skill, section 0a. `[x]` done, `[ ]` open.
 - [ ] known-keys: cabinet volumes ZbPop 445-454 sampled, 0 of 13 testable entries agree. Szachno's keys asked for, not yet seen.
 - [x] print: no edition of the Berlin despatches found (`PRIOR_ART.md`); DECODE, Tomokiyo and Lasry searched.
 - [ ] key-rebuild: alphabetical window per gap (the words that fit between neighbouring S values), as grade I proposals; key v7 from aligned evidence only.
-- [ ] retry: image check of the 390 doubts; blind second transcription of the other 34; one new held-out test of key v7 in the `tools/holdout` format, manifest on #1023 before the run.
+- [ ] retry: image check of the 390 doubts; blind second transcription of the other 34. The first held-out test of key v7 in the `tools/holdout` format (H1, six of six pass) is done; another fresh test is still open.
 
 ## Credits
 
