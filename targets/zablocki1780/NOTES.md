@@ -135,6 +135,56 @@ transcription was frozen afterwards and the scorer rerun once on it; for set 2 a
   78.2%, K 0.9049, rank 1 of 5,001, controls file byte-identical, ledger and figures identical except the path fields
   (`tests/repro_No309_4Dec2026/`).
 
+## Key v7 (built and frozen 4 Dec 2026; held-out test H1: six of six pass)
+
+Made by AI agents; no person has checked it. Key, build and scripts are in `key/v7/`; the pre-registration in `prereg_v7/`;
+the blind copies in `transcription/blind_T1T2/` and `transcription/blind_H1/`; the H1 test in `verification/`; stamps in `timestamps/v7_H1/`.
+
+- **New training pairs.** 24 despatches of 1791-1792 with clear copies (Nos 172 181 187 189 192 206 208 211 213 215 216
+  218 222 227 228 230 232 235 237 251 253 254 256 257), cipher and clear each transcribed blind by a separate key-naive
+  agent, frozen and stamped (manifest SHA-256 bb30d8a1...). Clear copies cut to the numbered despatch: the second letters of
+  the same date (Nos 187, 215, 227, 228, 237), the annexe of No 235 and a numeral passage with a French note after No 218
+  are left out. Nos 73 81 89 98 105 148 171 (next to barred despatches) stay out; No 255 is a candidate for v8.
+- **Alignment.** Scorer A with key v6.4 as anchor: 14,301 scored groups = 12,748 hits + 865 slots + 90 doubtful + 598
+  without value; 779 sure groups where a v6.4 S/P value was not matched. Key v6.4 aligns 79.8% to 88.1% per pair (training
+  pairs, not a test).
+- **Build.** `build_v7.py` = `build_v6_4.py` with input changes only (F1-F8 in its head): key v6.3 lineage + No 301 +
+  the ledgers of Nos 70 and 309 + the 24 pairs. Per the v7 pre-registration the 140 reader-guess values and 71 hand rows
+  of v6.4 are left out. Regression: without the 27 newer ledgers it reproduces key v6.3 row for row.
+- **Key v7: 2,205 codes = S 405 + P 823 + T 775 + N 202** (v6.4: 2,049 = 392 + 628 + 929 + 100). S+P 1,228, up 208.
+  190 reading-only codes of v6.4 are gone; 346 codes are new. 32 S/P values differ from v6.4; three to check on the
+  scans: 1706 Votre_Majesté became VMté (the clear copies' own abbreviation), 3063 encore (S) became emporté (P), 2840
+  directe (S) became direct- (P).
+- Descriptive only, not a test: of the 629 fixable misses in the miss table, key v7 now hits 293 on the eight spent tests
+  (all in its training).
+- **Frozen** 2026-12-03T23:07:44Z (UTC): `key_v7.tsv` md5 b06def0a9b10b50a91aaf253153e8d39, `key_v7_SP.tsv` (1,228 S/P
+  codes) for scoring; folder stamp manifest SHA-256 716920de...; hashes posted on #1023 at 2026-12-03T23:11:08Z, before the first H1 fetch (23:15:24Z).
+
+### Held-out test H1 (key v7), 4 Dec 2026
+- Pre-registration on #1023 (manifest `prereg_v7/MANIFEST_v7_prereg.sha256`, SHA-256 d5513523...) before key v7 existed.
+- Header checks passed for all six; no replacement. Cipher and clear copies made by separate key-naive agents, frozen and
+  stamped (manifest c3fa3ffb...). Exposure beyond header strips by the packer is logged in `verification/` notes.
+- Inputs frozen by `tools/holdout/freeze.py` in `verification/MANIFEST_v7_H1.sha256` (SHA-256 7c4fc672...), posted on
+  #1023 at 2026-12-03T23:38:52Z; first measurement 23:44:33Z. Handling rules written before scoring:
+  `verification/H1_INPUT_RULES_v1.0_4Dec2026.md`.
+- One run per despatch. Binding rule: scorer A R (S+P strict) >= 65% and rank 1 of 5,001 in all four A14 runs. Never pooled.
+
+| No | R | A14 ranks | measure.py char (best control) | result |
+|---|---|---|---|---|
+| 240 | 867/965 = 89.8% | 1,1,1,1 | 0.7786 (0.2238) VALIDATED | pass |
+| 241 | 458/521 = 87.9% | 1,1,1,1 | 0.6956 (0.2466) VALIDATED | pass |
+| 312 | 341/500 = 68.2% | 1,1,1,1 | 0.8026 (0.2414) VALIDATED | pass |
+| 123 | 635/724 = 87.7% | 1,1,1,1 | 0.7999 (0.2341) VALIDATED | pass |
+| 178 | 759/909 = 83.5% | 1,1,1,1 | 0.8643 (0.2219) VALIDATED | pass |
+| 183 | 446/535 = 83.4% | 1,1,1,1 | 0.5184 (0.2186) VALIDATED | pass |
+
+- Weakest: No 312 (1793), precision 75.1%, K not shown (short values out 0.763 < 0.80), R with short values out 63.8%;
+  its clear sheet stops at a catchword, so later cipher groups count as misses (rule H1-2).
+- Results stamp SHA-256 ce33f4f4... (RFC 3161 2026-12-04T00:08:56Z). Full figures and miss table:
+  `verification/H1_RESULTS_v1.0_4Dec2026.md`. Frozen files keep the working machine's paths, because changing them would
+  break the manifest hashes the held-out check verifies.
+- **Next:** key v8 from tranches T3 and T4 (and No 255), then H2 once, as pre-registered.
+
 ## The 37 despatches of 1792
 
 No clear copy is known for them: ZbPop 373 ends with No 257 (16 Apr 1792); no 1792 volume of clear copies exists in the
