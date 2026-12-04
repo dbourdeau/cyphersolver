@@ -126,6 +126,7 @@ element has a key value of status sure or probable (Kurrent) and the word assemb
 - 176 measured words, about 1,250 letters of clear.
 - Reader: sure 160/176 = **0.909**; probable 11; restored 4 (Estland, glücklicher, als, in); unresolved 1 (Armistitium).
   By sense (sure + probable + restored): 175/176 = 0.994. Not used for the class.
+  The profile carries the independent reviewer's count below (0.847), not this one (maintainer decision, 1 Dec 2026).
 - This count uses three image re-readings of 259 made AFTER the print was seen (not blind; not applied by decode.py): L10 `[?]` read as
   a struck-through group (Republic), L24 "9" = D (Feldzugs), L28 "9" = U (vertrauliche). L13 was re-read too, without effect.
 - Independent reviewer (Claude agent that had not made the reading), from the raw decoding, with the words resting on key values decided
