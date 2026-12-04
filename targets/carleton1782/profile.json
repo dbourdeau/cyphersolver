@@ -130,7 +130,7 @@
     },
     {
       "id": "clinton_1779-10-22",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "British Library Add MS 21807; witness LAC MG21 B.147 pp. 120-122 (fo. 105-106), clear copy pp. 134-135 (reel H-1649 frames 758-760, 772-773)",
       "date": "22 Oct 1779",
       "year": 1779,
@@ -147,7 +147,7 @@
         "partial": false
       },
       "length": {
-        "tokens": 662,
+        "tokens": 1107,
         "unit": "letters",
         "measured": true,
         "file": "clinton_1779-10-22/test/frozen/transcription_758.txt"
@@ -156,7 +156,7 @@
         "by": "llm from images",
         "source": "https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/758",
         "image_quality": "good",
-        "notes": "pp. 120 and 122 transcribed once each on crops on 9 Nov 2026, before the clear copy was read and before any key (hashes in test/SHA256SUMS); 370 + 292 written groups. p. 121 (frame 759, the middle of the letter, about 8 columns) not transcribed. tokens = groups written on pp. 120 and 122 (370 + 292); the file named is p. 120, p. 122 is transcription_760.txt beside it."
+        "notes": "pp. 120 and 122 transcribed once each on crops on 9 Nov 2026, before the clear copy was read and before any key (hashes in test/SHA256SUMS); 370 + 292 written groups. p. 121 (frame 759, the middle of the letter, 8 columns, 445 written groups) transcribed on 4 Dec 2026 in two blind passes by two Claude (claude-opus-5-5) agents shown only the image, 439 of 445 groups identical, the six differences settled on enlarged crops by a rule written beforehand, frozen before decoding (p121/, SHA256SUMS there). tokens = groups written on pp. 120, 121 and 122 (370 + 445 + 292); the file named is p. 120, the others are test/frozen/transcription_760.txt and p121/transcription_759.txt. A model's transcription: no person has checked it."
       }
     }
   ],
@@ -420,6 +420,16 @@
         "key matching",
         "crib testing"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "reading",
+      "what": "Clinton to Haldimand, 22 Oct 1779, p. 121 (frame 759, the middle of the letter): 445 written groups transcribed in two blind passes (two Claude agents, image only; 439 identical, six settled by a rule written beforehand, sha256 76ab169e...8600), frozen (sha256 297430dc...8be5), then decoded on the unchanged frozen key: 91 words, 'would have amounted ... having therefore', joining p. 120 to p. 122. Against the clear copy, after the fact and not pre-registered: 0.987 of 449 letters against 0.254 for the best of 200 keys shuffled within lines. Six letters are key misses or unseen cells; the cipher lacks 'with the 650 Recruits and Artillery from Europe' (clinton_1779-10-22/README.md).",
+      "result": "worked",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ]
     }
   ],
   "outcome": {
@@ -533,11 +543,6 @@
         "item": "The printed word list behind the codes",
         "blocker": "no-key-material",
         "detail": "No candidate book found; DIFFERENCES.md lists the coordinates a candidate must fit."
-      },
-      {
-        "item": "Clinton 22 Oct 1779, p. 121 (frame 759)",
-        "blocker": "not-attempted",
-        "detail": "The middle of the letter (about 8 columns) is not transcribed; its clear text is on p. 134."
       }
     ],
     "texts": [
@@ -618,16 +623,16 @@
         "decryption": "clinton_1779-10-22/decryption.tsv",
         "reading": "clinton_1779-10-22/reading.md",
         "contemporary": "clinton_1779-10-22/CLEAR_COPY.md",
-        "state": "read in part",
+        "state": "read",
         "language": "en",
         "read_share": 1.0,
         "summary": "Clinton to Haldimand: no exchange of the Convention Army; the West Indies reinforcement failed and the three regiments sent to Quebec were scattered; Georgia in danger, so a force will go against South Carolina; asks for Indian raids on the Virginia frontier while a fleet acts in the Chesapeake. P.S.: dispatches received by the Defiance.",
-        "note": "read_share over the two transcribed pages (p. 120: 82 words, p. 122: 60 words): every word reads; six letters inside words are key misses marked {x} (reading.md). 'read in part' because p. 121 is not transcribed. Strict held-out letter score on p. 122: 0.979.",
+        "note": "read_share over the whole letter (p. 120: 82 words, p. 121: 91, p. 122: 60; 233 cipher words): every word reads. Letters inside 14 words are marked {x} where the key gives another letter or a cell unseen in the frozen key (3 words on p. 120, 6 on p. 121, 5 on p. 122), and three p. 121 words rest on a doubtful sign (reading.md). The cipher lacks eight words of the clear copy ('with the 650 Recruits and Artillery from Europe'): they are not a hole. Strict held-out letter score on p. 122: 0.979; p. 121, after the fact and not pre-registered: 0.987 against 0.254.",
         "reading_review": {
           "grade": "B",
-          "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
-          "date": "2026-11-16",
-          "note": "Read as English sentences against the clear copy pp. 134-135: coherent on both transcribed pages, six key-miss letters marked. B, not A: p. 121 is not transcribed, and p. 120 is read on a key partly learned from it. Images of pp. 120 and 122 not re-read for this review."
+          "by": "B. Dudout (author; preliminary, review assisted by Claude, claude-opus-5-5)",
+          "date": "2026-12-04",
+          "note": "Preliminary grade recorded by the author: the reviewer records the grade. Read as English sentences against the clear copy pp. 134-135: coherent on all three cipher pages, the key-miss letters marked. A model's transcription and reading: no person has checked them."
         }
       }
     ],

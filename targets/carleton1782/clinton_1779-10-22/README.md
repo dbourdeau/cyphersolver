@@ -12,7 +12,7 @@ other officers at New York, 1777-1781"), reel H-1649 on Canadiana Héritage
 | page | Canadiana frame | content |
 |---|---|---|
 | p. 120 (fo. 105) | [758](https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/758) | cipher, "Copy", N. York Oct. 22d 1779, opening of the letter; margin "See a decyphered copy ... in p. 134 infra" |
-| p. 121 (fo. 105v) | [759](https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/759) | cipher, middle of the letter: **not transcribed** (about 8 columns) |
+| p. 121 (fo. 105v) | [759](https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/759) | cipher, middle of the letter, 8 columns: transcribed 4 Dec 2026 (`p121/`) |
 | p. 122 (fo. 106) | [760](https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/760) | cipher, end of the letter and P.S., "(Signed) H. Clinton"; endorsed fo. 106v "From Sir Henry Clinton 22d Oct. 1779 Recd [20th or 24th] May 1780 by Express via Niagara" |
 | pp. 134-135 (fo. 113-114v) | [772](https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/772), [773](https://heritage.canadiana.ca/view/oocihm.lac_reel_h1649/773) | clear copy of the whole letter; endorsed "Lettre en Chiffre du Genl Clinton reçue à Quebec par Halifax le 18 janvr 1780" |
 
@@ -60,9 +60,41 @@ alignment, no score); the new key uses nothing from p. 122. The reference passag
 
 ## Reading
 
-`reading.md` (sentences, with the six key misses marked) and `decryption.tsv` (every word: groups, decode). Both cipher
-pages read in full against the clear copy; p. 121 is not transcribed, so the letter is read in part.
-`CLEAR_COPY.md`: our reading of pp. 134-135.
+`reading.md` (sentences, with the key misses marked) and `decryption.tsv` (every word: groups, decode). The three cipher
+pages read in full against the clear copy: 233 cipher words (p. 120: 82, p. 121: 91, p. 122: 60), every word read;
+letters are marked `{x}` in 14 words (3, 6 and 5), and three words of p. 121 rest on a doubtful sign.
+`CLEAR_COPY.md`: our reading of pp. 134-135. A model's transcription and reading: no person has checked them.
+
+## p. 121 (added 4 Dec 2026)
+
+The middle page was not in the test above; it is read on the same frozen key, unchanged. Files in `p121/`:
+
+1. `REGLE-ARBITRAGE.md` (French, sha256 76ab169e...8600): the rule for settling the two transcriptions, written before
+   either pass and before any decoding of p. 121.
+2. Two blind passes, `passeA.txt` and `passeB.txt`: two Claude (claude-opus-5-5) agents each read the image of frame 759
+   alone (one on column crops, the other on its own crops of the full page), with no key, clear copy or other file. Both
+   give 445 written groups in 8 columns, with the same word strokes; 439 groups are identical.
+3. The six differences were settled by the form alone on enlarged crops, before decoding: C1 #42 `"-11` (the other pass
+   offered 14 or 11), C5 #42 1-1, C6 #14 20-34, C7 #52 a group with no line number read as a ditto of line 1 by both,
+   C8 #18 1-88, C8 #47 2-1. Two signs both passes queried stay marked: C3 #25 5-55 and C7 #3 1-88.
+   `transcription_759.txt` (sha256 297430dc...8be5) was frozen then.
+4. `decode759.py` decodes it on `../test/frozen/key2_armylist.tsv` (sha256 d7618ef8...7e37, unchanged): dittos expanded,
+   a doubled place past the end of its line (5-55, 1-88) is a doubled letter as on p. 120. Output `decode_759.txt`.
+5. After the fact, and not pre-registered (the clear copy was known): `controle_p121.py` scores the 449 decoded letters
+   against the clear copy from "would with" to "having therefore" as `measure2.py` does: **0.987**, best of 200
+   within-line shuffled keys **0.254** (`controle_p121.txt`).
+
+What p. 121 adds:
+
+- The cipher has *would have amounted* where the clear copy has "would with the 650 Recruits and Artillery from Europe
+  have amounted". p. 120 ends with *arrived* and p. 121 begins with *would*, so the eight words are not in the cipher: an
+  omission (or an addition of the clear copy), not a hole.
+- Six marked letters: *tha{n}* (1-4 e) and *con{v}oy* (1-15 h) are plain groups, so encoder slips; *{K}nyphausen* is
+  20-34 a where the page has k at 20-36; *{F}rom* is 6-9, n in the frozen key and f in the 1779 count of line 6, as twice
+  on p. 122; *e{x}posed* is a group with no line number and a 2-like second figure, and x is not on line 1; *{h}aving* is
+  1-22, a cell the frozen key leaves unknown (the tied line-1 variants put the H of *Honourable* at 22 or 23).
+- Three words on a doubtful sign: *fleet* (5-55, ee, second 5 perhaps retouched), *missing* (1-88, ss, under the tail of
+  the 7 above; 1-8 would give *mising*) and *demand* (1-11 n; one pass offered 1-14).
 
 ## Prior reading
 
