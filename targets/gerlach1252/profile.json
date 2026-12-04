@@ -1194,6 +1194,12 @@
    ],
    "what": "Blind recheck of the batch O o-with-hook = k call (second_pass_2026-12-04/kcheck/), pre-registered and frozen before any crop or judge (PREREG_KCHECK v1.0, hash on #1023 issuecomment-7400792256; crop set v1.1, issuecomment-7401108243; one departure before judging: judge folder names). 63 crops from the public Wellcome images (21 disputed signs, 42 controls from the same pages; not committed, listed by SHA-256 and IIIF region in kcheck/CROPS_KCHECK.md) judged by 3 fresh isolated subagents launched by the main session with only the frozen prompt and their folder, told nothing of the key, language, reading or question (each self-reported reading nothing outside its folder; transcripts not available as files); forced choice of k, g, o, l, h, d against a reference sheet from batch L. Scored by majority: easy controls 30/30 (gate 25), disputed judged k 21/21 (CONFIRMED needs 17), g controls judged g 12/12 (needs 10). Outcome CONFIRMED; 18 words credited (17 on the k call and 'dick'), batch O 783 + 18 = 801/832 = 96.27% (bar 791). pp.175b 82/87, 176 90/97, 177 64/68 still under 95%. Result stamp manifest sha256 01a17a51272d9a3622298c0f620986c936f05d913a8f125687010780749d0df9. The hold condition is met; class not changed (pp.171-178 stay decoded, not read), for the maintainers to rule. Second pass, not the figure of record; no person has checked it.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 7), PR #1246, by Claude (AI agent) for Daniel Bourdeau: recomputed the k recheck from the committed answers (per-crop majority, 21/21 disputed judged k, 12/12 g controls, 30/30 easy controls; batch O 783 + 18 = 801/832 = 96.27%, bar 791) and the batch K second pass (843/911 = 92.54%, 23 short); no image crops committed, 58 removed from the tree, 97 more listed by hash only. Class and every document stay 'not read' (decoded, not read) and the target stays 'read in part' (pp.7-19): the recheck met the hold condition on the k call only; it did not cover the DOT/THE calls or the 16 words where the hand writes another form, the judges were AI sessions whose transcripts are not filed, and the reference sheet is built from batch L labels. The page docs/gerlach1252.html is owed a second-pass update.",
+   "result": "partial"
   }
  ],
  "outcome": {
