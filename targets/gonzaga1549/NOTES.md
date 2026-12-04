@@ -511,8 +511,9 @@ change; the rest stay doubts. Applied by Claude (AI agent) for him:
 
 ## 25 Jun 1546 read in part: two independent readings (Brice Dudout with Claude, 3 Dec 2026)
 
-Status of this letter (`ph1546`): read in part, 172 of 185 words sure (93.0%), counted on sure words only (169 before
-Brice Dudout's blind plate of 3 Dec 2026, below). Folder
+Status of this letter (`ph1546`): read in part, 156 of 185 words sure (84.3%), counted on sure words only. The author's
+count was 172 (93.0%) after Brice Dudout's blind plate of 3 Dec 2026 (169 before it); the maintainer's review of 4 Dec 2026
+moved 16 words to probable (see the last bullet). Folder
 `dudout_philip1546/` (README, reading, English translation, word table, sign corrections); no image is copied.
 
 - Key: WAINUT's `wainut/key.tsv`, the key confirmed on the held-out portion of 14 Mar 1553 (closed PR #1012). Shapes:
@@ -528,12 +529,18 @@ Brice Dudout's blind plate of 3 Dec 2026, below). Folder
 - Contents: the prince of Albret gathers artillery and munitions at Navarrens, which he has fortified, against Navarre, but
   has no foreign troops known; two thousand foot raised for Lombardy wait at Tortosa for the galleys of the Prince (Doria)
   and of Sicily.
-- Open: 13 probable, 1 restored, 2 unresolved (listed with reasons in the reading). Seven more sure words would pass 95%.
+- Open: see the plate and review bullets below for the current count (156 sure after review round 9).
 - Plate (3 Dec 2026, evening): Brice Dudout answered a blind letter-by-letter plate on the doubtful signs (8 places, 4 hidden
   controls, 4 of 4 right; rule, effects and option order hashed before the answers). manda (dotted L = ma), Ya and ya (one
   isolated dot, not the cancel dots) become sure; infantes goes to unresolved (small dotted e = ha, against the sense); 7 (y),
   g-o (hechos), the crossed double stem (sabe) and b̂ (havría) keep their class. Now 172 sure, 10 probable, 1 restored,
   2 unresolved; four more sure words would pass 95%. No second plate on these places.
+- Review round 9 (4 Dec 2026): the maintainer's request of 3 Dec 2026 was to count as probable the words whose signs an AI
+  reader settled between look-alike shapes at the image (owner rule of #917). The plate did not cover them, so 16 words go
+  from sure to probable: principe x2 (x+: = pri), gente, estrangera, magestad, diligencia (barred o = ge), sin, usado,
+  haureys (q = u etc.), nauarrens, nauarra, lleuarlos x2 (ys-1dot = ua), las (l. 18), and entendido and deste (reader A
+  alone). Now 156 sure (84.3%), 26 probable, 1 restored, 2 unresolved: read in part, 20 words short of 95%. Reading B and
+  reader A's raw output, also asked for on 3 Dec, are not in the folder; the 182 of 185 agreement is unchecked.
 
 ## Remaining gaps
 - 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it
@@ -544,7 +551,7 @@ Brice Dudout's blind plate of 3 Dec 2026, below). Folder
 - 20 Nov 1549, last two lines of c.64r; 30 Sep and 20 Nov not yet editions (reading 1 has the first of seven passages of 30 Sep; WAINUT's blind pass covers all, unrepaired) - blocker: not-attempted; the marginal decipherments give the text, a line-by-line sign pass is owed
 - Philip c. 10r, c. 26r, c. 28r: one primary pass each; the vicariate passage on c. 26r is unsafe - blocker: not-attempted
 - Philip 14 Mar 1553, the letter catalogued 16 Jun 1563: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
-- Philip 25 Jun 1546: read in part (172 of 185 words sure after Brice Dudout's blind plate, 3 Dec 2026, `dudout_philip1546/`); 13 words not sure - blocker: open-codes; key values, not shapes: ceet (reyno, by sense, twice), 7 for y, g-o for ho, small dotted e in infantes, the crossed double stem (sabe), b̂ (havría)
+- Philip 25 Jun 1546: read in part (156 of 185 words sure after the review of 4 Dec 2026; the author's count after the blind plate was 172, `dudout_philip1546/`); 29 words not sure - blocker: not-attempted for the 16 words moved to probable (a blind plate on their shapes), open-codes for the rest; key values, not shapes: ceet (reyno, by sense, twice), 7 for y, g-o for ho, small dotted e in infantes, the crossed double stem (sabe), b̂ (havría)
 - Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzón, 6 Oct 1552): full cipher transcriptions open (issue #615) - blocker: not-attempted; the first is a third pair for the key or a second held-out test. The October sheet on 33r–v and the sampled cipher signs are documented in beling_october1552
 - Bertomeu Masia 2009, Corpus documental de Carlos V vol. III, Druffel, the Simancas minutes (Estado 1196) - blocker: needs-physical-access; not online; whether the 14 Nov letter or its minute is printed is unknown
 - 15 Jul 1549 and 11 Aug 1542 numeric, 1 Jul 1552, cc. 131-132 - blocker: no-key-material; other ciphers, not part of this entry (`gonzaga1542`, `renard1549`)

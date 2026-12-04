@@ -1,6 +1,6 @@
 # Philip to Ferrante Gonzaga, 25 Jun 1546 (catalogue 1561): two independent readings
 
-Status: read in part (Brice Dudout with Claude, 3 Dec 2026; 172 of 185 words sure, 93.0%, sure words only, after Brice Dudout's blind plate)
+Status: read in part (Brice Dudout with Claude, 3 Dec 2026; 156 of 185 words sure, 84.3%, sure words only, after the maintainer's review of 4 Dec 2026; the author's own count was 172, 93.0%)
 
 Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Felipe II, rey de España, sfasc. II, cc. 5r-5v
 (document `ph1546` of this entry). Prince Philip to Ferrante Gonzaga, governor of Milan, Madrid, 25 June 1546. The cipher
@@ -54,8 +54,11 @@ Zj = ju, pi = z, Jo = tro and D = bu (the 6 joined on the right is the u vowel m
 
 ## Count
 
-172 of 185 words sure (93.0%); 764 of 839 letters (91.1%). Probable 10, restored 1, unresolved 2. Under 95%: read in part.
-Before the plate of 3 Dec 2026: 169 sure (91.4%), probable 13.
+156 of 185 words sure (84.3%); 649 of 839 letters (77.4%). Probable 26, restored 1, unresolved 2. Under 95%: read in part.
+The author's count after the plate of 3 Dec 2026 was 172 sure (93.0%), 10 probable; before the plate, 169 sure (91.4%), 13 probable.
+The maintainer's review of 4 Dec 2026 moved 16 words from sure to probable: signs settled by an AI reader at the image
+between look-alike shapes (owner rule of #917) that the plate did not cover, and two words resting on reader A alone;
+list in `25jun1546_reading.md`, "Review round 9".
 The words and their reasons are in `25jun1546_reading.md` and `25jun1546_words.tsv`.
 
 ## Open, and what would move it
@@ -69,7 +72,7 @@ the option order were hashed before he answered). Controls: 4 of 4 right. Effect
 - 7 used for y (l. 11), g-o (hechos), the crossed double stem (sabe) and b̂ (havría): shapes confirmed or a shape of
   their own; classes unchanged. The plate is not repeated on these places.
 
-Four more sure words would pass 95% (176 of 185). What is left is a question of key values, not of shapes: ceet = reyno
+Twenty more sure words would pass 95% (176 of 185); a blind plate on the 16 words of the review would give most of them back. What is left is a question of key values, not of shapes: ceet = reyno
 (two places; to be looked for in 1553, the letter catalogued 1563, or WAINUT's letters), 7 = y, g-o = ho, and the values
 of the crossed double stem and of b̂, from another letter in the same hand.
 
@@ -80,6 +83,9 @@ of the crossed double stem and of b̂, from another letter in the same hand.
 - `25jun1546_reading.md`: the reading (cipher spelling and normalised), with the marks and their reasons.
 - `25jun1546_en.md`: English translation.
 - `sign_corrections_1546.tsv`: the sign corrections made at the image.
+
+Not in the folder (asked for on 3 Dec 2026): reading B (hashed, in French, holds local paths) and reader A's raw output.
+The agreement of 182 of 185 words is the author's statement and could not be checked.
 
 Credits: key and first decoding, WAINUT; reading A, Fable (Anthropic API); reading B and the comparison, Claude Opus 5.5;
 Brice Dudout directed the work and answered the blind plate.
