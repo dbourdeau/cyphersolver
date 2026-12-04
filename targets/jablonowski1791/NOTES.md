@@ -20,6 +20,10 @@ scores or these notes.**
   (2000) cite the 1791 despatches from this unit (PRIOR_ART.md).
 - **What is new is the key.** It was rebuilt from those decipherments of the time (outcome method: key recovered based
   on adjacent plaintext) and tested on despatches whose clear copies were transcribed blind.
+- **Blind test, per despatch (key v3, strict S+P):** No 5 900/1242 = 72.5%, No 7 477/696 = 68.5%, No 8 431/630 =
+  68.4%, **No 9 195/305 = 63.9% (under the 65% line)**, No 10 308/438 = 70.3%. Four of five meet 65%; No 9 does not.
+  Pooled only as a labelled extra: 2311/3311 = 69.8%. Every pair ranks 1 of 5,001 against key and ciphertext shuffles
+  at both seeds. No 12 (339/481 = 70.5%) is a non-blind check, not a held-out test (see Tests).
 
 ## Key
 
@@ -59,12 +63,13 @@ another, neither with the key (`tests/pairs_1792/`). The pairs were listed from 
 | 5 | 900/1242 | 72.5% | 324/656 | 1 |
 | 7 | 477/696 | 68.5% | 170/386 | 1 |
 | 8 | 431/630 | 68.4% | 141/339 | 1 |
-| 9 | 195/305 | 63.9% | 63/166 | 1 |
+| 9 | 195/305 | **63.9% (under 65%)** | 63/166 | 1 |
 | 10 | 308/438 | 70.3% | 90/216 | 1 |
-| pooled | (900 + 477 + 431 + 195 + 308) / (1242 + 696 + 630 + 305 + 438) = 2311/3311 | **69.8%** | 788/1763 = 44.7% | 1 |
+| pooled (labelled extra, not a verdict) | (900 + 477 + 431 + 195 + 308) / (1242 + 696 + 630 + 305 + 438) = 2311/3311 | 69.8% | 788/1763 = 44.7% | 1 |
 
-Best shuffle on No 5: 316 hits (key) and 364 (ciphertext) out of 1242. All shuffle maxima are in `results/`. No 9 alone
-is under 65%; the pooled figure passes the 65% bar.
+Best shuffle on No 5: 316 hits (key) and 364 (ciphertext) out of 1242. All shuffle maxima are in `results/`. Each
+pair is judged on its own: four of five meet 65% (Nos 5, 7, 8, 10); No 9 does not (63.9%). The pooled 69.8% is shown
+only as a labelled extra and is not a verdict (changed 4 Dec 2026 after the independent audit of PR #1238).
 
 **No 12 (19 May 1792).** Cipher transcribed by the key builder and decoded with an earlier key before the clear copy
 was found at scans 187-188; clear copy transcribed afterwards (`tests/No12/`). Scan 186 left (5 lines) was transcribed

@@ -19,5 +19,6 @@ Each folder holds the MANIFEST.sha256 that was stamped, the RFC 3161 query and r
 | s13_pairs_build_frozen | jab_pairs_frz | 9618bb2d8eb930e0 | 7 | 7: FREEZE_PAIRS_SCORE.txt, build_tx.py, pair1.txt, pair2.txt, pair3.txt, pair4.txt, pair5.txt |
 | s14_pairs_results | jab_pairs_results | 97e94e671db224ce | 10 | 10: log1.txt, log2.txt, log3.txt, log4.txt, log5.txt, res_pair1_score.json, res_pair2_score.json, res_pair3_score.json, res_pair4_score.json, res_pair5_score.json |
 | s15_blind_digits_rescore | jab_blind_rescore | 96d1b6a9e9f56656 | 14 | 5: s024L.blind.txt, s024L.blinddigits.txt, s216R.blind.txt, s216R.blinddigits.txt, scorer_B.py |
+| s16_audit_fix_4dec2026 | jablonowski1791 PR #1238 fix-up: per-despatch figures (No 9 63.9 below 65) beside pooled 69.8 in NOTES and profile (4 Dec 2026) | 3cae2f94f12bf0b9 | 2 | 2: NOTES.md, profile.json |
 
 The label of s10 is reworded in the shipped STAMP_LOG (it named the external page left out of key v3); labels are not covered by the tokens. `key/key_B_v3_as_frozen.tsv` is the key as stamped in s10; `key/key_B_v3.tsv` is the same rows with the evidence column added.
