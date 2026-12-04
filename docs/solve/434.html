@@ -51,7 +51,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 434 · class A · priority 6.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 434 · class A · priority 6.0 · in progress</p>
   <h1>St Petersburg to Ogrodzki, ciphered leaves of 1769-70</h1>
   <p class="sub">Early Stanisław August diplomacy in Russia (election aftermath, Repnin, the Bar Confederation years).</p>
   <dl class="facts">
@@ -65,6 +65,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ogrodzki1774/NOTES.md" rel="noopener">targets/ogrodzki1774</a> is working on this cipher (status: in progress). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/434.html</p>
@@ -73,6 +74,10 @@
 This page: https://cyphersolver.com/solve/434.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/ogrodzki1774/NOTES.md  (status: in progress)
 
 THE CIPHER
   Title:          St Petersburg to Ogrodzki, ciphered leaves of 1769-70
@@ -89,19 +94,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Inventory states the 1765 bound volume ends with the cipher key explaining each figure; no scans online (agadd2 has no album for ZbPop 84). Narrowed to the unread part and restored 2 Nov 2026. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Lead, not closed: ZbPop 84 is online (1,186 scans; scans 595-1186 look like a second pass of 1-594). Scans 582-588 are letters signed Ogrodzki, mostly number cipher, from Warsaw, dated 1771 or 1774 (e.g. scan 584); scan 591 is a key with values (a=24, b=23, c=17 ...; au 59, ambassadeur 82, Berlin 76 ...). The 1769-70 St Petersburg leaves this entry is about were not located.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: In progress here, in targets/ogrodzki1774/.
   Prior-art check: open as far as checked (checked 26 Oct 2026: web search, Zielińska &amp; Danilczyk IH PAN edition series, known.py); the IH PAN "Korespondencja polityczna Stanisława Augusta" series has Vienna volumes: check their years
   Check first: Find scans on szukajwarchiwach (fonds 1/12, sygn. 84); check how much is cipher and whether interlinear decipherments exist.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/ogrodzki1774/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/ogrodzki1774/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/ogrodzki1774/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -141,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/ogrodzki1774/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+434&amp;target=catalogue+434
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,9 +166,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> Inventory states the 1765 bound volume ends with the cipher key explaining each figure; no scans online (agadd2 has no album for ZbPop 84). Narrowed to the unread part and restored 2 Nov 2026. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Lead, not closed: ZbPop 84 is online (1,186 scans; scans 595-1186 look like a second pass of 1-594). Scans 582-588 are letters signed Ogrodzki, mostly number cipher, from Warsaw, dated 1771 or 1774 (e.g. scan 584); scan 591 is a key with values (a=24, b=23, c=17 ...; au 59, ambassadeur 82, Berlin 76 ...). The 1769-70 St Petersburg leaves this entry is about were not located.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (checked 26 Oct 2026: web search, Zielińska &amp; Danilczyk IH PAN edition series, known.py); the IH PAN "Korespondencja polityczna Stanisława Augusta" series has Vienna volumes: check their years.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/ogrodzki1774/. Prior-art check: open as far as checked (checked 26 Oct 2026: web search, Zielińska &amp; Danilczyk IH PAN edition series, known.py); the IH PAN "Korespondencja polityczna Stanisława Augusta" series has Vienna volumes: check their years.</p>
 <p><b>Check first.</b> Find scans on szukajwarchiwach (fonds 1/12, sygn. 84); check how much is cipher and whether interlinear decipherments exist.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ogrodzki1774/NOTES.md" rel="noopener">targets/ogrodzki1774/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ogrodzki1774" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -185,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=3d6b5f3a"></script>
+<script src="catalogue-data.js?v=212b0c7e"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>
