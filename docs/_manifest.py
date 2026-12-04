@@ -493,6 +493,11 @@ PAGES = [
          blurb='Three letters of Johan Adler Salvius to Axel Oxenstierna, June to August 1633 (Riksarkivet, Oxenstierna collection E 708, DECODE R4338&ndash;R4340, dated 1646 there), mostly clear Swedish with code numbers, two of them glossed between the lines at the time. Part of the 1633 code rebuilt from the glosses (Prabal Gupta); the unglossed letter of 27 June decoded, not read (62 of 106 cipher groups). The 1635 letter R4341 is a separate target.',
          quote='1328 &middot; 3192 &middot; 3105 &middot; 1564 &middot; undeciphered',
          rights='Manuscript rights: Riksarkivet, Stockholm, via DECODE'),
+    dict(slug='menzel1633', footer_date='December 2026', label='Menzel to Maximilian I 1633', year='23/13 September 1633', y=1633.72, place='Hamburg &rarr; Munich', st='partial', stt='key from ciphertext only &middot; partial',
+         title='Menzel to Maximilian I of Bavaria, Hamburg, 23/13 September 1633',
+         blurb='A report from the Bavarian correspondent at Hamburg to the Elector, mostly in a number cipher with no decipherment filed (Bierther). Brice Dudout, with Claude agents, recovered a letter substitution from ff. 83r&ndash;83v and decoded the whole letter: 382 of 413 cipher words are sure (92.5%, read in part). The key failed its pre-registered test on f. 84r (0.733 against a bar of 0.85), 22 line ends in the gutter are restored, and no person has checked the work. It tells of Danish, English and Swedish money, Oxenstierna&rsquo;s rejection of the peace points and the Landgrave of Hesse&rsquo;s Westphalian fief.',
+         quote='&ldquo;MONATHLICH Zwanzig TAUSENT REICHSTHALER HERZUESCHISSEN UERSPROCHEN&rdquo; &middot; 92.5% of cipher words sure',
+         rights='Bayerisches Hauptstaatsarchiv, Kurbayern &Auml;u&szlig;eres Archiv 2451 (scans for private use, not reproduced)'),
     dict(slug='geleen1633', label='Electors to Geleen 1633', year='1633', y=1633.8, place='Cologne &rarr; Geleen&rsquo;s army', st='partial', stt='key from ciphertext only &middot; partial',
          title='The Electors of Mainz and Cologne to Geleen, 22 October 1633',
          blurb='A letter to the League general Gottfried Huyn von Geleen on the relief of Hildesheim and the army&rsquo;s pay, with the sensitive words in two-digit numbers. Brice Dudout recovered the key from the numbers alone, tested it on five held-out lines (0.656 of letters in German words against at most 0.113 for shuffled keys) and read 186 of 221 cipher words. Nineteen words are lost in the binding of the microfilm, which caps the reading at 91.4%.',
@@ -2626,6 +2631,11 @@ PAGES = [
          blurb='Twenty-one entries of a young Ohioan&rsquo;s diary, 25 June &ndash; 16 September 1864, in a code where the figures 1&ndash;9 stand for a e i o u l m n r and every other letter is plain. Andrew Beling, with AI agents, had the scans from the Clements Library transcribed twice, blind, and recovered the nine values from the ciphertext alone; a key recovered from the June&ndash;July entries read those of August&ndash;September (held-out test, passed). 819 of 828 coded words are read; nine names or single words are doubtful. The Clements Library blog had published the system and seven values from his letters in 2018, not the diary. He courts Hattie, goes to Massillon on the Fourth of July and notes that the National Guards return from the war. No person has checked the reading.',
          quote='&ldquo;National Guards return from the war&rdquo;',
          rights='Scans supplied by the William L. Clements Library, University of Michigan (not reproduced)'),
+    dict(slug='becker1865', footer_date='December 2026', label='Schoolgirls&rsquo; club statutes 1865', year='1865', y=1865.0, place='Darmstadt (Stadtarchiv)', st='solved', stt='key from the ciphertext',
+         title='Statutes of a schoolgirls&rsquo; club, Darmstadt, 1865',
+         blurb='Catalogued as a letter in Geheimschrift, the sheet is the playful statutes of a schoolgirls&rsquo; club, signed by seven members. Brice Dudout, with Claude agents, recovered the private sign alphabet from the ciphertext, froze the key and measured it once on a held-out passage (0.8533 against 0.4348 for the best of 200 controls). 101 of 106 words are sure (95.3%); the five others are slips of the writer&rsquo;s pen. The photographs are not reproduced.',
+         quote='&ldquo;Mord und Diebstahl sind ebenfalls verboten und durch 50 Schl&auml;ge bestraft&rdquo; &middot; 95.3% of words sure',
+         rights='Stadtarchiv Darmstadt, Best. 45/57 Nr. 23 (photographs not reproduced)'),
     dict(slug='hellen1752', label='Hellen 1752–1763', year='1752&ndash;63', y=1752, place='The Hague &rarr; Prussia', st='stuck', stt='unsolved; investigation open',
          title='Hellen&rsquo;s intercepted letters to Frederick II, 1752&ndash;1763',
          blurb='Intercepted despatches of the Prussian envoy at The Hague, in numerical nomenclators. The DECODE transcriptions were audited and corrected; no key was recovered and no enciphered passage was decoded. Fagel 5206, catalogued as digitised decipherments of Hellen letters of 1752&ndash;53, was an untested lead; Brice Dudout reported on 27 October 2026 that it does not hold these letters, so the lead is closed for them.',
@@ -4131,3 +4141,5 @@ IMAGES['nucci1549'] = ('nucci1549_lead.jpg', '395 c. 130r, Nucci to Cosimo I, 8 
 IMAGES['musty1864'] = None
 IMAGES['medici1521'] = ('medici1521_lead.jpg', 'c. 742r, the salutation and the first three lines of the cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, c. 742r, via the archive\'s digital image')
 IMAGES['amherst1759'] = None
+IMAGES['menzel1633'] = None
+IMAGES['becker1865'] = None

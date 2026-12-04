@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "**Menzel (Bavarian correspondent at Hamburg) → Maximilian I, Elector of Bavaria**, report mostly in number cipher, Hamburg → Munich, BayHStA Kurbayern Äußeres Archiv 2451 ff. 83r-84r (catalogue 2191, class C; contributed by Brice Dudout)",
+     "date": "23/13 Sept 1633 (received 22 Oct)",
+     "landed": "4 Dec 2026",
+     "extent": "partial (382 of 413 cipher words sure, 0.925)",
+     "result": "**Key recovered from the ciphertext alone** (Brice Dudout, with Claude agents): a letter substitution by numbers of one or two digits run together inside each word, annealed on ff. 83r-83v with the clear context, frozen and measured once on the 30 cipher words of f. 84r: M = 0.733 against 0.100 for the best of 200 permuted keys (mean 0.011), **below the 0.85 bar, so the key is not validated**; the misses are correct German absent from the frozen lexicon, and the sample is used up. Applied to the whole letter: 382 of 413 cipher words sure, 7 probable, 22 restored (line ends lost in the gutter of f. 83v), 2 unresolved. Bierther says the decipherment is missing. News of Danish, English and Swedish money, Oxenstierna's rejection of the peace points and the Landgrave of Hesse's Westphalian fief. No person has checked the transcription, key or reading; no image is reproduced. Open: the gutter words (a flat view is requested), a new test sample, Richel's résumé.",
+     "where": "[`targets/menzel1633/`](targets/menzel1633/) · [write-up](https://cyphersolver.com/menzel1633.html)"
+    },
+    {
+     "target": "**Statutes of a schoolgirls' club, signed by seven members, in a private sign alphabet**, Darmstadt, Stadtarchiv Darmstadt Best. 45/57 (Landsberg) Nr. 23, catalogued as a letter of Marie Becker née Maurer (catalogue 611, class C; contributed by Brice Dudout, PR #1108)",
+     "date": "1865 (pencilled)",
+     "landed": "30 Nov 2026",
+     "extent": "complete (101 of 106 words sure)",
+     "result": "**Key recovered from the ciphertext alone** (Brice Dudout, with Claude agents): a simple substitution of German letters by about 25 private signs with a few homophones, built on the right page and the names only, frozen, and measured once on the held-out part of the left page: lex 0.8533 against 0.4348 for the best of 200 controls (z = 7.64; bar 0.85), validated; the order is shown by the freeze posted on issue #1023 before the measure. **Read: 101 of 106 words sure (0.953)**, all 106 read by sense; the five others are slips of the writer's pen, probable or restored. A blind re-reading of three t/T signs on 1 Dec 2026 moved one word (großes) to sure. The reading was not blind; no person has checked the transcription against the photographs, which are not reproduced. Open: the sign of 'Kuguste' for Auguste, not looked at enlarged since the test; the seven members are not identified.",
+     "where": "[`targets/becker1865/`](targets/becker1865/) · [write-up](https://cyphersolver.com/becker1865.html)"
+    },
+    {
      "target": "**Cardinal Giulio de' Medici → Galeotto de' Medici in Rome**, 12 cipher lines on c. 742r, Florence, Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 734 (catalogue 2395, class A, narrowed to doc. 733; contributed by Willy Nilsson, issue #1159 and PR #1234)",
      "date": "15 May 1521",
      "landed": "4 Dec 2026",

@@ -110,13 +110,14 @@ agreement 861/903 signs (95.4 %) before arbitration on the image.
 - T/t (R07, "großes") - read: T in the frozen transcription (arbitrated against B's t; decode "grotzes"); checked: image, decode, transcription, blind re-reading (t): corrected in transcription v2, "groszes", reading großes (sure).
 - o-group (V16, "Wilhelmine") - read: "o ooo" (A) against "o ovo" (B); checked: image, decode, transcription; as on V13, the same name.
 - comma mark (V01, "unverproviantirt") - read: one word; checked: image, decode, transcription; a low mark read as a comma by one transcriber.
-- V@ (V17, first two signs of "Auguste") - read: V @ as frozen (decode "kuguste"); checked: decode, transcription (A and B agree); not re-examined on the image after the measure; reading [?Auguste].
-- W fused into Q (several lines) - read: Q (barred square = w); checked: image, transcription; the number of bars varies, no other value is in play.
+- V@ (V17, first two signs of "Auguste") - read: V @ as frozen (decode "kuguste"); checked: image (as transcribed by A and B, who agree, not looked at again enlarged after the measure), decode; reading [?Auguste], probable.
+- W fused into Q (several lines) - read: Q (barred square = w); checked: image, decode (the words read with w), transcription; the number of bars varies, no other value is in play.
 - s omitted (V02, "erscheinen") and r for s (V04, "als") - read: as written; checked: image, decode; writer's slips, not transcription errors.
 
 ## Remaining gaps
-- V17 "Kuguste" for Auguste: whether the triangle stands for A here or is a slip - blocker: not-attempted; a look at the sign enlarged settles it.
-- Identification of the seven members and of the "MB" monogram (Becker, Schleiermacher, Ewald, Locher, von Zabern, Brodrück families, Darmstadt about 1865) - blocker: not-attempted.
+- V17 "Kuguste" for Auguste: whether the triangle stands for A here or is a slip - blocker: needs-physical-access; the photographs are the contributor's and are not in this repository, so the sign has not been looked at enlarged after the measure (one word, probable by sense)
+
+Not reading gaps (open questions about the people, nothing in the text depends on them): the identification of the seven members and of the "MB" monogram (Becker, Schleiermacher, Ewald, Locher, von Zabern, Brodrück families, Darmstadt about 1865).
 
 ## Escalation
 - [x] siblings: the finding aid lists one item; the rest of Bestand 45/57 is not opened.
