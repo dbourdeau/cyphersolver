@@ -1,0 +1,50 @@
+{
+ "key": "/home/claude/bb_jablonowski/key/key_B_v3.tsv",
+ "tx": "pair4.txt",
+ "clear_letters": 1078,
+ "groups_all": 320,
+ "groups_scored": 305,
+ "SP_min1": {
+  "hits": 195,
+  "scored": 305,
+  "R": 0.6393,
+  "matched_letters": 478
+ },
+ "SP_min3": {
+  "hits": 63,
+  "scored": 166,
+  "R": 0.3795,
+  "matched_letters": 264
+ },
+ "SPT_min1": {
+  "hits": 237,
+  "scored": 305,
+  "R": 0.777,
+  "matched_letters": 611
+ },
+ "SPT_min3": {
+  "hits": 84,
+  "scored": 143,
+  "R": 0.5874,
+  "matched_letters": 356
+ },
+ "valued_SP": 207,
+ "controls_seed20261112": {
+  "real_hits": 195,
+  "key_shuffle_max": 78,
+  "key_shuffle_mean": 52.72,
+  "key_rank": 1,
+  "cipher_shuffle_max": 99,
+  "cipher_shuffle_mean": 87.1,
+  "cipher_rank": 1
+ },
+ "controls_seed7": {
+  "real_hits": 195,
+  "key_shuffle_max": 81,
+  "key_shuffle_mean": 52.65,
+  "key_rank": 1,
+  "cipher_shuffle_max": 100,
+  "cipher_shuffle_mean": 87.08,
+  "cipher_rank": 1
+ }
+}

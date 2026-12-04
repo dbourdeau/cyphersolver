@@ -1,0 +1,50 @@
+{
+ "key": "key/key_B_v1.tsv",
+ "tx": "heldout/s132R.txt",
+ "clear_letters": 417,
+ "groups_all": 129,
+ "groups_scored": 122,
+ "SP_min1": {
+  "hits": 69,
+  "scored": 122,
+  "R": 0.5656,
+  "matched_letters": 154
+ },
+ "SP_min3": {
+  "hits": 23,
+  "scored": 72,
+  "R": 0.3194,
+  "matched_letters": 80
+ },
+ "SPT_min1": {
+  "hits": 81,
+  "scored": 122,
+  "R": 0.6639,
+  "matched_letters": 193
+ },
+ "SPT_min3": {
+  "hits": 29,
+  "scored": 64,
+  "R": 0.4531,
+  "matched_letters": 109
+ },
+ "valued_SP": 77,
+ "controls_seed20261112": {
+  "real_hits": 69,
+  "key_shuffle_max": 38,
+  "key_shuffle_mean": 24.15,
+  "key_rank": 1,
+  "cipher_shuffle_max": 43,
+  "cipher_shuffle_mean": 34.74,
+  "cipher_rank": 1
+ },
+ "controls_seed7": {
+  "real_hits": 69,
+  "key_shuffle_max": 36,
+  "key_shuffle_mean": 24.12,
+  "key_rank": 1,
+  "cipher_shuffle_max": 42,
+  "cipher_shuffle_mean": 34.73,
+  "cipher_rank": 1
+ }
+}
