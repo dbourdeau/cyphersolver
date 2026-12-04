@@ -86,12 +86,8 @@ Queued as a `jqa` follow-up for the maintainer (not applied here). The most impo
 ## Remaining gaps
 
 - group 192 (hon-) and the slot-only values of 1088 and 794 - blocker: open-codes; each occurs once in this text and has no clerk decode; Appleton's other despatches on M31 reels 24-27 may repeat them (retry not done).
-- second coded leaf, groups 3447 and 530 (the verb of "those who ... the resolutions") - blocker: open-codes; 3447 lies
-  outside the table's numbering and 530 has no value (slot 529 ed < 530 < 533 either); the Cortes' debate of 4 Aug 1823
-  (Diario de Sesiones) or Manning vol. 3 may give the wording (not consulted).
-- second coded leaf, grade-M and support-column values (resolutions 97, Ultramar, Spanish, point, treat, set, aside, basis,
-  unsuitable 383) - blocker: key-gaps; each is fixed by the sense here but stays a hole under the read bar until the table
-  grades it.
+- second coded leaf, groups 3447 and 530 (the verb of "those who ... the resolutions") - blocker: open-codes; 3447 lies outside the table's numbering and 530 has no value (slot 529 ed < 530 < 533 either); the Cortes' debate of 4 Aug 1823 (Diario de Sesiones) or Manning vol. 3 may give the wording (not consulted).
+- second coded leaf, grade-M and support-column values (resolutions 97, Ultramar, Spanish, point, treat, set, aside, basis, unsuitable 383) - blocker: open-codes; each is fixed by the sense here but stays a hole under the read bar until the table grades it.
 
 ## Escalation
 
@@ -156,24 +152,20 @@ to negotiate with the American governments on a basis of independence; deputies 
 dismember the monarchy. The leaf reports that the Cortes set the resolutions aside as untimely, and that their authors
 had meant to submit the whole question to British mediation. Not found printed in clear (Manning vol. 3 not consulted).
 
-### Transcription doubts
+## Transcription doubts
 
 - 65 (L02 g8) - read: 65 (v1 63); checked: image (review sheet), decode; amer, Amer-ican.
 - 1190 (L04 g7) - read: 1190 (v1 19?, blot); checked: image (review sheet), decode; with.
 - 488 (L04 g10) - read: 488 (v1 468); checked: image (review sheet), decode; upon.
 - 551 (L08 g7) - read: 551 (v1 ?5?, blot); checked: image (review sheet), decode; those.
 - 1179 (L08 g8) - read: 1179 (v1 1479); checked: image (review sheet), decode; who.
-- 3447 (L08 g9) - read: 3447, one group (v1 347); checked: image (review sheet: a clear 4 after "34", no dot); no value.
-- 137~<> (L09 g7) - read: 137, fourth sign struck out, a small ring after the group (v1 1378); checked: image (review
-  sheet and Brice Dudout's remark: "the ring may be a plural, but it is not under the group, it is after it"), decode;
-  137 mit (sub-mit). The plural mark does not fit "was to submit", so submit stays probable.
-- 565 (L10 g4, control) - read: 565; checked: image (review sheet); the middle digit looks like a 6 written over an 8,
-  the 6 the clearer (585 has no value); tion, medi-a-tion.
-- 97<> (L01, L06, L09) - read: 97 + diamond; checked: image (same form three times); the microfilm's 970<> is wrong.
-- unresolved, kept as read: 448 (option 48), 1229 (1228, 1220), 801 (802), 674 (a stroke after it), 435 (433),
-  287 (281), 1392 (1390), 1394 (1324), 479 (474), 383 (385), 1576 in L08 (1596).
+- 3447 (L08 g9) - read: 3447, one group (v1 347); checked: image (review sheet: a clear 4 after "34", no dot), decode; no value.
+- 137~<> (L09 g7) - read: 137, fourth sign struck out, a small ring after the group (v1 1378); checked: image (review sheet and Brice Dudout's remark: "the ring may be a plural, but it is not under the group, it is after it"), decode; 137 mit (sub-mit). The plural mark does not fit "was to submit", so submit stays probable.
+- 565 (L10 g4, control) - read: 565; checked: image (review sheet), decode; the middle digit looks like a 6 written over an 8, the 6 the clearer (585 has no value); tion, medi-a-tion.
+- 97<> (L01, L06, L09) - read: 97 + diamond; checked: image (same form three times), decode; the microfilm's 970<> is wrong.
+- 448, 1229, 801, 674, 435, 287, 1392, 1394, 479, 383, 1576 (L08) - read: as transcribed (alternatives 48, 1228/1220, 802, a stroke after 674, 433, 281, 1390, 1324, 474, 385, 1596); checked: image, decode; unresolved on the scan, kept as read, values from the table.
 
-### Points for `../jqa/code_table.tsv` (proposals, not applied)
+## Points for `../jqa/code_table.tsv` (proposals, not applied)
 
 - 3447: a four-digit group outside the numbering (regular values stop near 1599; isolated 1635-1895 and 7003).
 - 1378 here is 137 with a struck-out fourth sign and a plural ring: not evidence for 1378 "tentions".
