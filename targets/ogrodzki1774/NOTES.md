@@ -9,9 +9,13 @@ passages. Their key is the cabinet key "Cyfra dana JWPanu Psarskiemu odjeżdżaj
 Zbiór Popielów 454, scans 22 (cover and rules), 23 (table), 24-26 (copy). The key on ZbPop 84 scans 591-593 is the 1765
 Petersburg nomenclator; it does not fit these letters.
 
-Outcome method: read after matching with key from external sources. Extent: partial. Blind strict judges found
-1042/1595 = 65.3 % of groups in sense on four pre-registered pages and 457/636 = 71.9 % on two held-out pages.
-Two of the four pre-registered pages are below the pre-registered 65 % line.
+Outcome method: read after matching with key from external sources (the method of the key). Extent: the text does not read
+yet (class "not read" since 4 Dec 2026, was "read in part"): no reading builds sentences and no read share has been measured
+(fraction_read "unknown"; the 1.0 filed before was key coverage, not a read share). Blind strict judges found groups in sense
+on six judged pages. **Three of the six are under the 65 % line: s587L 90/141 = 63.8 %, s584 218/352 = 61.9 %, s582L
+389/605 = 64.3 %.** Three are at or above it: s589L 367/495 = 74.1 %, s587R 240/349 = 68.8 %, s582R 195/289 = 67.5 %.
+Of the four pre-registered R4 pages two pass and two fail. Pooled figures (R4 1042/1595 = 65.3 %, held-out 457/636 = 71.9 %)
+are given below for disclosure only; they are group shares, not word shares.
 
 AI work, not checked by a person.
 
@@ -83,8 +87,10 @@ Corpus for all word scorers: 12 Deboli 1789 Polish despatches, md5-of-md5s 9c415
 
 ## Remaining gaps
 - No person has checked a passage against the images. Blocker: needs a person.
-- s584 and s582L below the 65 % line; the judge's NOT lists point to transcription and dash-rule questions. Blocker: none
-  (re-look the images; any change is post-judge and must be labelled so).
+- s584, s582L and the held-out s587L below the 65 % line; the judge's NOT lists point to transcription and dash-rule
+  questions. Blocker: none (re-look the images; any change is post-judge and must be labelled so).
+- No reading that builds sentences, so no read share (fraction_read "unknown"). Blocker: none (word division and a reading
+  of the passing pages, then a word count by the README read bar and a reading review).
 - 688 and the 18 key rows still doubtful after comparison with the copy. Blocker: image quality; no second copy found.
 - No contemporary decipherment or clear copy found (ADJACENT_SEARCH.md). Blocker: none in AGAD inventory; Psarski family
   papers outside AGAD not searched.
@@ -102,9 +108,9 @@ r4, fit, crops_v2); scripts/; decode/ (heldout, post_judge, working, r4); prereg
 READING (decode/heldout/READING_heldout.md, decode/working/READING_*.md, READING_R4_PL.md, READING_R4_EN.md); PRIOR_ART.md;
 ADJACENT_SEARCH.md; SURVEY.md; HELDOUT_DRAW.txt; timestamps/ (RFC 3161 and OpenTimestamps for every freeze and result).
 
-## Follow-up after PR #1227: Brice Dudout's cross-check (5 Dec 2026; after the judge and the PR)
-Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crops in
-transcription/r5/crops/. Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
+## Follow-up after PR #1227: Brice Dudout's cross-check (4 Dec 2026 Brisbane, 3 Dec UTC; after the judge and the PR)
+Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crops listed
+by SHA-256 in transcription/r5/crops.sha256 (the files were removed from the repository, see transcription/crops_v2/CROPS_REFERENCES.md). Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
 498, 504, 581, 646); not settled 1 (190: original og/oz, copy oi). 3 + 10 + 1 = 14. Found during the check: 17 al -> ał, 474 czynem ->
 czytam, 475 dać -> daie. Key v5 (md5 2d3489944916dc5884c7e0ac094338ca) and s584 transcription v2 (L06, L10: 580? -> 500, as he read)
 frozen 22:32:27Z (3 Dec UTC clock), stamped before decoding.
@@ -112,3 +118,38 @@ s584 L13: 1019 is clearly written 1019 (Moskwa as written); his "francuskiego" w
 SECONDARY decode only (post-judge, post-PR, exposed to his reading; not re-judged): decode/r5/. Of the v5 changes only 660 occurs on the
 R4 pages; with tx v2 three s584 lines change: L06 "wie dzie c" (wiedzieć), L10 "Praw dzi wy m" (prawdziwym), L13 "do posła". s587R,
 s582L and s582R decode identically. The R4 figures of record above are unchanged.
+Date: this follow-up was first dated 5 Dec 2026 here and in the profile. Its freeze (key/FREEZE_R5.txt) reads Thu Dec 3 22:32:27
+UTC 2026 = 4 Dec 2026 08:32 Brisbane, so the dates are corrected to 4 Dec 2026. key/KEY_V5_DUDOUT_CHECK.md still says "5 Dec
+2026" in its first line: it is under the R5 freeze (md5 850f6e91071a6d760a562f2a60ec46c9) and is left as frozen.
+
+## Independent audit of PR #1227 (4 Dec 2026): read share and class
+
+A separate, read-only audit session (Claude Opus 5.5, for Malcolm McBratney; AI work, not checked by a person) reran the
+four R4 decodes, the blind judge's counts and the pooled R4 control from the branch at daa17d3d: all identical to the files
+here. Its blocking finding, accepted:
+
+- `fraction_read` 1.0 was key coverage: 1,595 of 1,595 non-null groups of `decode/r4/dec_*.txt` carry a key value. It is
+  not a read share. The README read bar counts words read as sense in a reading file, and there is no reading here that
+  builds sentences: `READING_R4_PL.md` is the decode with each run of the judge's NOT groups as one hole and no word
+  division restored. So `fraction_read` is now "unknown" (no read share measured), `fraction_read_unit` "words", and the
+  class and every document go from "read in part" to "not read" (key: partial; method unchanged, as profile.schema.json
+  asks for a key obtained over a text that does not read). The judge's pooled R4 share stays as `fraction_coherent`
+  0.6533 = 1042/1595, a share of groups.
+- Per page (blind strict judges; a group counts when marked SENSE):
+
+| page | role | sense / judged | share | 65 % line |
+|---|---|---|---|---|
+| s589L | held-out (R2) | 367/495 | 74.1 % | at or above |
+| s587L | held-out (R2) | 90/141 | 63.8 % | **under** |
+| s587R | R4 page A | 240/349 | 68.8 % | at or above |
+| s584 L2-17 | R4 page B | 218/352 | 61.9 % | **under** |
+| s582L | R4 page C | 389/605 | 64.3 % | **under** |
+| s582R | R4 page D | 195/289 | 67.5 % | at or above |
+
+  Arithmetic: 367/495 = 0.7414; 90/141 = 0.6383; 240/349 = 0.6877; 218/352 = 0.6193; 389/605 = 0.6430; 195/289 = 0.6747.
+  Three of six under 65 %. s587L had no pre-set line in R2, but it is under the same 65 % line as the R4 pages. With the
+  judge's 42 flagged lenient groups marked NOT, s587R (240 - 8)/349 = 66.5 % and s582R (195 - 6)/289 = 65.4 % still pass;
+  pooled R4 (1042 - 42)/1595 = 1000/1595 = 62.7 %.
+- Not yet answered from the same audit (left open here): the stratified R4 control was designed after three controls had
+  failed (see Controls and Forking paths; unstratified rank 12 / 8 pooled); machine paths in the scripts; no
+  `## Transcription doubts` section; the held-out tests are not in the `tools/holdout` format of 27 Nov 2026.

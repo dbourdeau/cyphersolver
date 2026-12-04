@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "s587L",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 587, left page",
    "date": "late 1774 (letter No 2)",
    "year": 1774,
@@ -39,7 +39,7 @@
   },
   {
    "id": "s589L",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 589, left page",
    "date": "late 1774",
    "year": 1774,
@@ -73,7 +73,7 @@
   },
   {
    "id": "s587R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 587, right page",
    "date": "late 1774",
    "year": 1774,
@@ -107,7 +107,7 @@
   },
   {
    "id": "s584",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 584, lines 2-17",
    "date": "8 Oct 1774 (No 1)",
    "year": 1774,
@@ -141,7 +141,7 @@
   },
   {
    "id": "s582L",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 582 (= 585), left page",
    "date": "1774? (clear text cites the 6 Jul 1771 convention; not settled)",
    "year": 1774,
@@ -175,7 +175,7 @@
   },
   {
    "id": "s582R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 582 (= 585), right page",
    "date": "1774? (as s582L)",
    "year": 1774,
@@ -209,7 +209,7 @@
   },
   {
    "id": "s586R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 586, right page",
    "date": "5 Nov 1774 (No 2)",
    "year": 1774,
@@ -243,7 +243,7 @@
   },
   {
    "id": "s589R",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 589, right page",
    "date": "late 1774",
    "year": 1774,
@@ -339,7 +339,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-03",
-  "last_date": "2026-12-05"
+  "last_date": "2026-12-04"
  },
  "solution": [
   {
@@ -529,38 +529,43 @@
    "result": "partial"
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "kind": "key from source",
    "what": "His 14 key readings checked on the original and the copy: 3 changed (436, 455, 660), 10 kept, 1 not settled (190); 17, 474, 475 corrected in passing; key v5 frozen",
    "result": "partial"
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "kind": "transcription",
    "what": "s584 L06 and L10 re-looked: 580? -> 500 (his reading confirmed); L13 1019 as written, not changed; tx v2 frozen",
    "result": "worked"
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "kind": "reading",
    "what": "Secondary decode of the R4 pages with key v5 and s584 tx v2 (post-judge, not re-judged): three s584 lines change, other pages identical",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Independent audit of PR #1227 (a separate Claude Opus 5.5 session for Malcolm McBratney, read-only, 4 Dec 2026): the four R4 decodes, the judge counts and the pooled R4 control reproduce. Finding: fraction_read 1.0 was key coverage (1,595/1,595 non-null groups with a key value), not a read share, and no reading builds sentences; three of six judged pages are under 65% (s587L 90/141 = 63.8%, s584 218/352 = 61.9%, s582L 389/605 = 64.3%) beside three at or above it (s589L 367/495 = 74.1%, s587R 240/349 = 68.8%, s582R 195/289 = 67.5%). Applied: fraction_read set to 'unknown' with a note, class and documents 'read in part' -> 'not read', dates of the Dudout follow-up corrected from 5 to 4 Dec 2026.",
    "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "the cabinet key given to Psarski on 12 Aug 1774, filed in ZbPop 454 (scans 22-26), was matched to Ogrodzki's 1774 letters in ZbPop 84 and applied; blind strict judges found 65.3% of groups in sense on four pre-registered pages and 71.9% on two held-out pages",
+  "method_basis": "the cabinet key given to Psarski on 12 Aug 1774, filed in ZbPop 454 (scans 22-26), was matched to Ogrodzki's 1774 letters in ZbPop 84 and applied; the text does not read yet: blind strict judges found groups in sense on six judged pages, three at or above the 65% line (s589L 367/495 = 74.1%, s587R 240/349 = 68.8%, s582R 195/289 = 67.5%) and three under it (s587L 90/141 = 63.8%, s584 218/352 = 61.9%, s582L 389/605 = 64.3%); no reading builds sentences and no read share is measured",
   "contribution": [
    "transcription",
    "catalogue correction",
    "sender or date identified"
   ],
-  "fraction_read_method": "measured",
-  "fraction_read_source": "decode/r4/dec_*.txt: non-null groups with a key value / non-null groups (1,595 / 1,595)",
-  "fraction_read_unit": "tokens",
-  "fraction_read": 1.0,
+  "fraction_read_source": "none: no read share has been measured. No reading file builds sentences yet (READING_R4_PL.md is the decode with the judge's NOT runs as holes, no word division restored), so there is nothing to count words from. The value filed until 4 Dec 2026, 1.0, was key coverage (1,595 of 1,595 non-null groups of decode/r4/dec_*.txt carry a key value), not a read share; key coverage is in codes_open. The blind judge's group share is fraction_coherent.",
+  "fraction_read_unit": "words",
+  "fraction_read": "unknown",
   "fraction_coherent": 0.6533,
   "codes_open": {
    "open": 1,
@@ -607,7 +612,7 @@
     "source": "PR #1227"
    }
   ],
-  "notes": "AI work, not checked by a person. fraction_coherent = blind judge R4 pooled 1042/1595. Two of the four pre-registered pages fall below the 65% line. Forking paths disclosed in NOTES.md.",
+  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1227 found that the class rested on fraction_read 1.0, which is key coverage, not a read share; fraction_read is now 'unknown'. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md.",
   "first_break": "unpublished prior"
  }
 }
