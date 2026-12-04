@@ -231,6 +231,10 @@ paper folio, both sides covered with jottings in many directions. Lead from the 
     the shape; weaker settles: S2V01_21, S2V01_9, S2V02_17, S2U03_6, S2L20_4, and S2V01_24 and 25 judged one A. **Now 696 boxes in 80
     types, 112 uncertain, 582 certain boxes in 38 table rows.** Agreement with the established readings unchanged (0.841).
 
+- 4 Dec 2026. Re-vetted on a request to vet and solve the CUDL record MS-TS-NS-J-00479 (this target). Prior art
+  unchanged (Elbaum partial and unpublished; no full reading anywhere). The open rows were not retried: the session
+  proxy refused the Cambridge image hosts. Needs the scans, or Elbaum's mapping.
+
 ## Result
 
 Key recovered from the ciphertext: the scribe's own alphabet rows (unlabelled, in Hebrew order) plus the frequent
