@@ -10,9 +10,15 @@ Zbiór Popielów 454, scans 22 (cover and rules), 23 (table), 24-26 (copy). The 
 Petersburg nomenclator; it does not fit these letters.
 
 Result plainly: two of the four pre-registered pages miss the 65 % line (s584, s582L) and two pass; no page is read to the project's read bar.
-Outcome method: read after matching with key from external sources. Extent: partial. Blind strict judges found
-1042/1595 = 65.3 % of groups in sense on four pre-registered pages and 457/636 = 71.9 % on two held-out pages.
-Two of the four pre-registered pages are below the pre-registered 65 % line.
+Outcome method: read after matching with key from external sources (the method of the key). Class: "read in part", as
+ruled in #1239 (review round 6: partial, two of four pre-registered pages miss). The independent audit of PR #1227
+(4 Dec 2026, after that snapshot) proposes "not read": no reading builds sentences and no read share has been measured
+(fraction_read "unknown"; the 1.0 filed before was key coverage, not a read share). The class is left as ruled for the
+maintainers to decide. Blind strict judges found groups in sense
+on six judged pages. **Three of the six are under the 65 % line: s587L 90/141 = 63.8 %, s584 218/352 = 61.9 %, s582L
+389/605 = 64.3 %.** Three are at or above it: s589L 367/495 = 74.1 %, s587R 240/349 = 68.8 %, s582R 195/289 = 67.5 %.
+Of the four pre-registered R4 pages two pass and two fail. Pooled figures (R4 1042/1595 = 65.3 %, held-out 457/636 = 71.9 %)
+are given below for disclosure only; they are group shares, not word shares.
 
 AI work, not checked by a person.
 
@@ -74,6 +80,18 @@ Corpus for all word scorers: 12 Deboli 1789 Polish despatches, md5-of-md5s 9c415
    1-6 were settled with the meaning in view.
 6. Under the R4 rule two pages pass (s587R, s582R) and two fail (s584, s582L).
 7. An early statistical argument against the 1765 key (no 8s, P = 2.9e-10) was wrong (σ read as 0) and was withdrawn.
+8. Protocol (added 4 Dec 2026, audit of PR #1227, S6). The R2 draw (`HELDOUT_DRAW.txt`, seed 20261204) and the R4
+   pre-registration (`prereg/FREEZE_PREREG_R4.txt`) are frozen and stamped (`timestamps/`), but they are not in the
+   `tools/holdout` format of README Conventions "Held-out tests are frozen and published before they are measured
+   (27 Nov 2026)": no `verification/MANIFEST_vN.sha256`, no `tools/holdout` run, no `RESULT_vN.json`. The order rests on
+   the RFC 3161 and OpenTimestamps stamps and the contributor's record, not on that protocol. A next test (key v5 on
+   pages not yet judged, e.g. ZbPop 1) is to be run in that format.
+9. The control that passes was chosen after three that failed (added 4 Dec 2026, audit S2). On key shuffles, scorer v1
+   (rank 4,151 / 4,098), scorer v2 (1,054 / 1,049) and the pre-registered R1 word-coverage control (415 / 389) failed;
+   the R4 control (key shuffles stratified by band) was then designed, pre-registered and passed (rank 1). It shows the key
+   beats shuffles that keep each band's values; it does not show the key beats any shuffle of its values: under
+   unstratified key shuffles the pooled R4 rank is 12 / 8, per page 65/47, 85/70, 11/8, 22/14. The profile's
+   `verification` entry "matched control" means this stratified control, and its notes now say so.
 
 ## Caveats
 - σ: in the hand of the key and of most letters, 8 is a looped σ, easily read as 0; s589 has a plain 8.
@@ -82,14 +100,48 @@ Corpus for all word scorers: 12 Deboli 1789 Polish despatches, md5-of-md5s 9c415
 - 314 decodes "py" where "ra" or "po" fit (s589L L04, L15, L18); the original and the copy agree on 314 py.
 - Sense was judged by model agents. No person has checked a passage against the images.
 
+## Transcription doubts
+
+Added 4 Dec 2026 (audit of PR #1227, S5). README Conventions, "Doubtful signs are checked, not carried (20 Nov 2026)".
+Counts are of groups carrying a `?` mark, by script over each file (not by eye); `[?]` is not used.
+
+| file | role | `?` groups | listed (line:group) |
+|---|---|---|---|
+| `transcription/r4/tx_s587R.txt` | R4 page A | 4 | 08:388? 12:1082?^ 17:388? 17:387? |
+| `transcription/r4/tx_s584.txt` | R4 page B | 8 | L02:88? L05:88? L06:580?_b L06:188? L09:358? L10:580?_c L14:189? L15:184? |
+| `transcription/r4/tx_s582L.txt` | R4 page C | 17 | 02:187? 03:189? 07:189? 07:3782? 08:686? 08:188? 09:38? 09:188? 11:983? 11:319? 12:387? 12:811? 14:687? 17:1003? 17:189? 17:983? 27:385? |
+| `transcription/r4/tx_s582R.txt` | R4 page D | 5 | 03:489? 08:369? 09:498? 10:148? 11:188? |
+| `transcription/heldout/s589L.txt` | held-out (R2) | 18 | 01:29? 04:083? 04:355? 05:123? 06:166? 07:683_f? 08:311? 10:106? 11:1049_b? 12:123? 13:683_f? 16:69? 17:598_c? 18:1079_b? 20:50? 24:345? 24:377? 25:45? |
+| `transcription/heldout/s587L.txt` | held-out (R2) | 9 | 01:388? 01:8162? 01:573_d? 02:608_e? 02:810? 02:687? 03:688? 03:818? 04:188? |
+| `transcription/working/s586R.txt`, `s589R_WORKING.txt` | working pages | 19 and 3 | not listed (not test pages) |
+
+R4 pages 4 + 8 + 17 + 5 = 34; held-out 18 + 9 = 27.
+
+- State: none of these is settled on the image by a second reader. All were frozen as marked and decoded as read: the
+  decoder (`scripts/decode.py`, `decode_line`) gives a `?` group its key value and carries a doubt flag, so a doubt can
+  raise or lower a judged figure.
+- Settled with the meaning in view: while transcribing the held-out pages, the transcriber looked at the meaning of a
+  few groups on s587L lines 1-6 and s589L lines 1-6 to settle σ against 0 and 79 against 29
+  (`decode/heldout/SENSE_LEDGER.md`, caveat). Which groups were settled that way is not recorded group by group; those
+  lines are not blind. The transcriber knew the key on every page (Forking paths 5), so no transcription here is blind.
+- After the judge: `transcription/heldout/TX_V2_CHANGES.tsv` lists 23 changes (s586R 19, s587L 2, s589L 2), 7 of them to
+  groups marked `?`, made after reading the judge's notes; the v2 decodes are secondary only. `transcription/r5/tx_s584_v2.txt`
+  settles s584 L06 and L10 `580?` as 500 (Brice Dudout's reading, checked on the image after the PR; secondary only).
+- Not done: a key-naive second transcription of the R4 and held-out pages, and an image check of each `?` group.
+
 ## Remaining gaps
 - No person has checked a passage against the images. Blocker: needs a person.
-- s584 and s582L below the 65 % line; the judge's NOT lists point to transcription and dash-rule questions. Blocker: none
-  (re-look the images; any change is post-judge and must be labelled so).
+- s584, s582L and the held-out s587L below the 65 % line; the judge's NOT lists point to transcription and dash-rule
+  questions. Blocker: none (re-look the images; any change is post-judge and must be labelled so).
+- No reading that builds sentences, so no read share (fraction_read "unknown"). Blocker: none (word division and a reading
+  of the passing pages, then a word count by the README read bar and a reading review).
 - 688 and the 18 key rows still doubtful after comparison with the copy. Blocker: image quality; no second copy found.
 - No contemporary decipherment or clear copy found (ADJACENT_SEARCH.md). Blocker: none in AGAD inventory; Psarski family
   papers outside AGAD not searched.
 - s582 date. Blocker: none (clear passages).
+- Transcription doubts: 34 `?` groups on the R4 pages and 27 on the held-out pages are not settled on the image, and every
+  transcription was made with the key known (see Transcription doubts). Blocker: none (a key-naive second transcriber).
+- Not in the 27 Nov 2026 `tools/holdout` format (Forking paths 8). Blocker: none (next test).
 
 ## Escalation
 Siblings: all six cipher page-sides in ZbPop 84 have been transcribed and decoded (two held-out, four pre-registered, two working).
@@ -103,9 +155,35 @@ r4, fit; crops_v2/ holds only the list of removed AGAD crops by SHA-256); script
 READING (decode/heldout/READING_heldout.md, decode/working/READING_*.md, READING_R4_PL.md, READING_R4_EN.md); PRIOR_ART.md;
 ADJACENT_SEARCH.md; SURVEY.md; HELDOUT_DRAW.txt; timestamps/ (RFC 3161 and OpenTimestamps for every freeze and result).
 
-## Follow-up after PR #1227: Brice Dudout's cross-check (4 Dec 2026; after the judge and the PR)
-Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crop hashes in
-transcription/r5/crops.sha256 (the crop images are not committed: AGAD reuse terms are not stated). Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
+### Machine paths
+
+Added 4 Dec 2026 (audit of PR #1227, S3). A grep of the folder for `/home/`, `/tmp/`, `/Users/` and drive letters found
+the working paths on 17 lines in 10 files. Three files are not frozen and were fixed on 4 Dec 2026:
+`judge/r4/scripts/score.py` and `notlist.py` (line 4) now find `judge/r4/` from their own location, so they run from the
+folder as filed (rerun from another directory: the four ledgers `JUDGE_page_A-D.tsv` came out identical to the filed ones,
+A 240/349, B 218/352, C 389/605, D 195/289; note that `score.py` rewrites `judge/r4/out/`); `PRIOR_ART.md` line 4 no
+longer names the local path of the catalogue copy. The other seven are frozen (their md5 or SHA-256 is in the freeze or
+stamp named) and keep the working path, because an edit would break that hash:
+
+| file | lines | frozen in | the path means |
+|---|---|---|---|
+| `prereg/CONTROL_PREREG.md` | 8 | `prereg/FREEZE_PREREG.txt`, `timestamps/prereg` | the corpus: `targets/deboli1789/clear/*.txt` of the repository |
+| `scripts/control_prereg.py` | 7 | `prereg/FREEZE_PREREG.txt`, `timestamps/prereg` | the same corpus |
+| `scripts/control_r4.py` | 8 | `prereg/FREEZE_PREREG_R4.txt`, `timestamps/stamp_prereg_r4` | the same corpus |
+| `scripts/controls.py` | 18, 29 | `timestamps/stamp_result_heldout` | `lang/lexicons/pl.json.gz` and `fr.json.gz` of the repository; this folder's `scripts/decode.py` |
+| `scripts/controls_v2.py`, `controls_v3.py` | 26, 37 | `timestamps/stamp_result_heldout` | the corpus; this folder's `scripts/decode.py` |
+| `scripts/make_packet.py` | 2, 3, 10, 24, 26 | `timestamps/stamp_result_r4` | `key/key_spa_v4.tsv`; `scripts/decode.py`; `transcription/r4/tx_*.txt`; `judge/r4/in/page_*.txt`; `decode/r4/PACKET_MAP_PRIVATE.tsv` |
+
+Checked on 4 Dec 2026 by md5 against the working folder: `key/key_spa_v4.tsv` (bb259bf96f98c1f46e87e61c04550999),
+`scripts/decode.py` (300f519e9107d6e007aa0b746b58023b), `decode/r4/PACKET_MAP_PRIVATE.tsv` and the four
+`judge/r4/in/page_*.txt` are the files those paths name. The corpus: the 12 files of `targets/deboli1789/clear/` on
+upstream main of 3 Dec 2026 give the asserted md5-of-md5s 9c41576acdf36f4ca8267b6222b4f8c2; the two lexicons match
+`lang/lexicons/` there by md5 (pl f74910e1a7b57a3278cbcf141270d8a4, fr f1e90185a34e44b7a507f748720fbbfb). To rerun a
+frozen script, copy it and change the path at the line named.
+
+## Follow-up after PR #1227: Brice Dudout's cross-check (4 Dec 2026 Brisbane, 3 Dec UTC; after the judge and the PR)
+Checked each of his 14 differing key readings on the original (454:23) and the copy (454:24-26): key/KEY_V5_DUDOUT_CHECK.md, crops listed
+by SHA-256 in transcription/r5/crops.sha256 (the files were removed from the repository, see transcription/crops_v2/CROPS_REFERENCES.md). Changed 3 (436 bezpieczno, 455 chęć, 660 posłać); kept ours on the evidence 10 (16, 193, 418, 440, 457, 469,
 498, 504, 581, 646); not settled 1 (190: original og/oz, copy oi). 3 + 10 + 1 = 14. Found during the check: 17 al -> ał, 474 czynem ->
 czytam, 475 dać -> daie. Key v5 (md5 2d3489944916dc5884c7e0ac094338ca) and s584 transcription v2 (L06, L10: 580? -> 500, as he read)
 frozen 22:32:27Z (3 Dec UTC clock), stamped before decoding.
@@ -113,3 +191,41 @@ s584 L13: 1019 is clearly written 1019 (Moskwa as written); his "francuskiego" w
 SECONDARY decode only (post-judge, post-PR, exposed to his reading; not re-judged): decode/r5/. Of the v5 changes only 660 occurs on the
 R4 pages; with tx v2 three s584 lines change: L06 "wie dzie c" (wiedzieć), L10 "Praw dzi wy m" (prawdziwym), L13 "do posła". s587R,
 s582L and s582R decode identically. The R4 figures of record above are unchanged.
+Date: this follow-up was first dated 5 Dec 2026 here and in the profile. Its freeze (key/FREEZE_R5.txt) reads Thu Dec 3 22:32:27
+UTC 2026 = 4 Dec 2026 08:32 Brisbane, so the dates are corrected to 4 Dec 2026. key/KEY_V5_DUDOUT_CHECK.md still says "5 Dec
+2026" in its first line: it is under the R5 freeze (md5 850f6e91071a6d760a562f2a60ec46c9) and is left as frozen. So does
+`transcription/r5/tx_s584_v2.txt` line 1 ("v2 (5 Dec 2026, ..."), also under the R5 freeze and left as frozen (added
+4 Dec 2026, second audit of PR #1227, M1).
+
+## Independent audit of PR #1227 (4 Dec 2026): read share and class
+
+A separate, read-only audit session (Claude Opus 5.5, for Malcolm McBratney; AI work, not checked by a person) reran the
+four R4 decodes, the blind judge's counts and the pooled R4 control from the branch at daa17d3d: all identical to the files
+here. Its blocking finding, accepted for fraction_read; the class change it asks for is put to the maintainers:
+
+- `fraction_read` 1.0 was key coverage: 1,595 of 1,595 non-null groups of `decode/r4/dec_*.txt` carry a key value. It is
+  not a read share. The README read bar counts words read as sense in a reading file, and there is no reading here that
+  builds sentences: `READING_R4_PL.md` is the decode with each run of the judge's NOT groups as one hole and no word
+  division restored. So `fraction_read` is now "unknown" (no read share measured), `fraction_read_unit` "words", and the
+  audit proposes that the class and every document go from "read in part" to "not read" (key: partial; method unchanged,
+  as profile.schema.json asks for a key obtained over a text that does not read). Not applied: the round-6 ruling in
+  #1239 keeps "read in part" until the maintainers rule on the proposal. The judge's pooled R4 share stays as `fraction_coherent`
+  0.6533 = 1042/1595, a share of groups.
+- Per page (blind strict judges; a group counts when marked SENSE):
+
+| page | role | sense / judged | share | 65 % line |
+|---|---|---|---|---|
+| s589L | held-out (R2) | 367/495 | 74.1 % | at or above |
+| s587L | held-out (R2) | 90/141 | 63.8 % | **under** |
+| s587R | R4 page A | 240/349 | 68.8 % | at or above |
+| s584 L2-17 | R4 page B | 218/352 | 61.9 % | **under** |
+| s582L | R4 page C | 389/605 | 64.3 % | **under** |
+| s582R | R4 page D | 195/289 | 67.5 % | at or above |
+
+  Arithmetic: 367/495 = 0.7414; 90/141 = 0.6383; 240/349 = 0.6877; 218/352 = 0.6193; 389/605 = 0.6430; 195/289 = 0.6747.
+  Three of six under 65 %. s587L had no pre-set line in R2, but it is under the same 65 % line as the R4 pages. With the
+  judge's 42 flagged lenient groups marked NOT, s587R (240 - 8)/349 = 66.5 % and s582R (195 - 6)/289 = 65.4 % still pass;
+  pooled R4 (1042 - 42)/1595 = 1000/1595 = 62.7 %.
+- The audit's other points were answered on 4 Dec 2026 in a second commit: the control chosen after three failed
+  (Forking paths 9 and the profile notes), the `tools/holdout` format (Forking paths 8), the Transcription doubts section,
+  and the machine paths (Files, "Machine paths").
