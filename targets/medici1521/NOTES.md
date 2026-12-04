@@ -25,3 +25,14 @@ OpenAI ChatGPT / GPT-6 Astra Pro and its collaborating agents carried out the or
 ## Reuse
 
 The original contributed transcription, sign labels and key annotations, decryption, alignment, Italian reading, English translation, and accompanying original notes and metadata in this folder are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cyphersolver may import and adapt these materials with the research and coordination credits above. The archive scans are linked at source. The licence covers our contributions. The original manuscript, the archive’s reproductions and other contributors’ comments retain their respective status.
+
+## Remaining gaps
+
+- AD (line 2, position 6), the single conjectural *r* in *pe[?r]*. Blocker: one occurrence, so no second context can test the value; only a closer look at the original can settle the shape.
+- Final sign AC (line 12). Blocker: it cannot be told from the scan whether it is a cipher null or a clear abbreviation before the farewell; no other letter of this hand to compare.
+- The four struck signs on line 8 (first sign blotted). Blocker: blotted in the image; the passage is outside the active decryption by design.
+- Identity of Nicolò Martelli, Messer Augustino, Messer Hieronimo, Signor Ascanio and Don Giovanni. Blocker: no edition or correspondence found yet that names them in this context (printed editions not exhausted).
+
+## Escalation
+
+Tried: the key replayed on the transcription (all 259 positions reproduce); independent comparison with a separate November transcription (Dudout, 250 of 259 agree, 9 differences at merged shapes). Not tried: the original at the archive (only the digitised image was used), a clear copy or reply in the Medici correspondence (filza 137 neighbours, 732 and 735, are clear letters), the sibling document 733 (a different cipher, open in the catalogue). Retry if a better image of c. 742r or an edition of the Medici letters of May 1521 turns up.
