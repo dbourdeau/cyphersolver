@@ -1,0 +1,431 @@
+{
+ "named": {
+  "despatch": "No200_key_v5only",
+  "R": {
+   "definition": "A5(c) hit rate, S+P only, strict (preamble and closing kept), short values in, whole clear copy, exact lookup; per despatch, never pooled",
+   "value": 0.5019,
+   "line_65": 0.65,
+   "meets_65": false,
+   "hits": 401,
+   "groups": 799
+  },
+  "K": null,
+  "class_I": "no class I values in this key: line not produced",
+  "A8_punctuation_counted": {
+   "3371": 3,
+   "3377": 4,
+   "3378": 31,
+   "3380": 5,
+   "3381": 6,
+   "3382": 1,
+   "3373": 2,
+   "3383": 1,
+   "3374": 1,
+   "3375": 1
+  },
+  "A11_cut_after_group": 791,
+  "A11_groups_after_cut": 8,
+  "A10_wavy_groups": 0,
+  "A13_unsure_groups": 2
+ },
+ "figures": [
+  {
+   "groups_scored": 799,
+   "groups_valued": 417,
+   "hits": 401,
+   "matched_chars": 1067,
+   "stream_chars": 2910,
+   "precision": 0.9616,
+   "group_coverage": 0.5219,
+   "hit_rate": 0.5019,
+   "char_coverage": 0.3667,
+   "per_status": {
+    "S": {
+     "valued": 376,
+     "hits": 363,
+     "precision": 0.9654
+    },
+    "P": {
+     "valued": 41,
+     "hits": 38,
+     "precision": 0.9268
+    }
+   },
+   "a9_groups_left_out": 0,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "strict",
+   "fallback": false,
+   "wavy": "in",
+   "short": "with"
+  },
+  {
+   "groups_scored": 580,
+   "groups_valued": 198,
+   "hits": 189,
+   "matched_chars": 696,
+   "stream_chars": 2910,
+   "precision": 0.9545,
+   "group_coverage": 0.3414,
+   "hit_rate": 0.3259,
+   "char_coverage": 0.2392,
+   "per_status": {
+    "S": {
+     "valued": 170,
+     "hits": 162,
+     "precision": 0.9529
+    },
+    "P": {
+     "valued": 28,
+     "hits": 27,
+     "precision": 0.9643
+    }
+   },
+   "a9_groups_left_out": 0,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "strict",
+   "fallback": false,
+   "wavy": "in",
+   "short": "without"
+  },
+  {
+   "groups_scored": 799,
+   "groups_valued": 425,
+   "hits": 402,
+   "matched_chars": 1071,
+   "stream_chars": 2910,
+   "precision": 0.9459,
+   "group_coverage": 0.5319,
+   "hit_rate": 0.5031,
+   "char_coverage": 0.368,
+   "per_status": {
+    "S": {
+     "valued": 382,
+     "hits": 364,
+     "precision": 0.9529
+    },
+    "P": {
+     "valued": 43,
+     "hits": 38,
+     "precision": 0.8837
+    }
+   },
+   "a9_groups_left_out": 0,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "strict",
+   "fallback": true,
+   "wavy": "in",
+   "short": "with"
+  },
+  {
+   "groups_scored": 580,
+   "groups_valued": 206,
+   "hits": 190,
+   "matched_chars": 700,
+   "stream_chars": 2910,
+   "precision": 0.9223,
+   "group_coverage": 0.3552,
+   "hit_rate": 0.3276,
+   "char_coverage": 0.2405,
+   "per_status": {
+    "S": {
+     "valued": 176,
+     "hits": 163,
+     "precision": 0.9261
+    },
+    "P": {
+     "valued": 30,
+     "hits": 27,
+     "precision": 0.9
+    }
+   },
+   "a9_groups_left_out": 0,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "strict",
+   "fallback": true,
+   "wavy": "in",
+   "short": "without"
+  },
+  {
+   "groups_scored": 788,
+   "groups_valued": 415,
+   "hits": 400,
+   "matched_chars": 1066,
+   "stream_chars": 2910,
+   "precision": 0.9639,
+   "group_coverage": 0.5266,
+   "hit_rate": 0.5076,
+   "char_coverage": 0.3663,
+   "per_status": {
+    "S": {
+     "valued": 375,
+     "hits": 362,
+     "precision": 0.9653
+    },
+    "P": {
+     "valued": 40,
+     "hits": 38,
+     "precision": 0.95
+    }
+   },
+   "a9_groups_left_out": 3,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "A9+A11 second line",
+   "fallback": false,
+   "wavy": "in",
+   "short": "with"
+  },
+  {
+   "groups_scored": 568,
+   "groups_valued": 197,
+   "hits": 189,
+   "matched_chars": 696,
+   "stream_chars": 2910,
+   "precision": 0.9594,
+   "group_coverage": 0.3468,
+   "hit_rate": 0.3327,
+   "char_coverage": 0.2392,
+   "per_status": {
+    "S": {
+     "valued": 170,
+     "hits": 162,
+     "precision": 0.9529
+    },
+    "P": {
+     "valued": 27,
+     "hits": 27,
+     "precision": 1.0
+    }
+   },
+   "a9_groups_left_out": 5,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "A9+A11 second line",
+   "fallback": false,
+   "wavy": "in",
+   "short": "without"
+  },
+  {
+   "groups_scored": 788,
+   "groups_valued": 422,
+   "hits": 400,
+   "matched_chars": 1067,
+   "stream_chars": 2910,
+   "precision": 0.9479,
+   "group_coverage": 0.5355,
+   "hit_rate": 0.5076,
+   "char_coverage": 0.3667,
+   "per_status": {
+    "S": {
+     "valued": 381,
+     "hits": 363,
+     "precision": 0.9528
+    },
+    "P": {
+     "valued": 41,
+     "hits": 37,
+     "precision": 0.9024
+    }
+   },
+   "a9_groups_left_out": 3,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "A9+A11 second line",
+   "fallback": true,
+   "wavy": "in",
+   "short": "with"
+  },
+  {
+   "groups_scored": 568,
+   "groups_valued": 204,
+   "hits": 189,
+   "matched_chars": 697,
+   "stream_chars": 2910,
+   "precision": 0.9265,
+   "group_coverage": 0.3592,
+   "hit_rate": 0.3327,
+   "char_coverage": 0.2395,
+   "per_status": {
+    "S": {
+     "valued": 176,
+     "hits": 163,
+     "precision": 0.9261
+    },
+    "P": {
+     "valued": 28,
+     "hits": 26,
+     "precision": 0.9286
+    }
+   },
+   "a9_groups_left_out": 5,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SP",
+   "trim": "A9+A11 second line",
+   "fallback": true,
+   "wavy": "in",
+   "short": "without"
+  },
+  {
+   "groups_scored": 799,
+   "groups_valued": 559,
+   "hits": 492,
+   "matched_chars": 1464,
+   "stream_chars": 2910,
+   "precision": 0.8801,
+   "group_coverage": 0.6996,
+   "hit_rate": 0.6158,
+   "char_coverage": 0.5031,
+   "per_status": {
+    "S": {
+     "valued": 376,
+     "hits": 361,
+     "precision": 0.9601
+    },
+    "P": {
+     "valued": 41,
+     "hits": 38,
+     "precision": 0.9268
+    },
+    "T": {
+     "valued": 142,
+     "hits": 93,
+     "precision": 0.6549
+    }
+   },
+   "a9_groups_left_out": 0,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SPT",
+   "trim": "strict",
+   "fallback": false,
+   "wavy": "in",
+   "short": "with"
+  },
+  {
+   "groups_scored": 538,
+   "groups_valued": 298,
+   "hits": 256,
+   "matched_chars": 1048,
+   "stream_chars": 2910,
+   "precision": 0.8591,
+   "group_coverage": 0.5539,
+   "hit_rate": 0.4758,
+   "char_coverage": 0.3601,
+   "per_status": {
+    "S": {
+     "valued": 170,
+     "hits": 161,
+     "precision": 0.9471
+    },
+    "P": {
+     "valued": 28,
+     "hits": 27,
+     "precision": 0.9643
+    },
+    "T": {
+     "valued": 100,
+     "hits": 68,
+     "precision": 0.68
+    }
+   },
+   "a9_groups_left_out": 0,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SPT",
+   "trim": "strict",
+   "fallback": false,
+   "wavy": "in",
+   "short": "without"
+  },
+  {
+   "groups_scored": 788,
+   "groups_valued": 556,
+   "hits": 491,
+   "matched_chars": 1463,
+   "stream_chars": 2910,
+   "precision": 0.8831,
+   "group_coverage": 0.7056,
+   "hit_rate": 0.6231,
+   "char_coverage": 0.5027,
+   "per_status": {
+    "S": {
+     "valued": 375,
+     "hits": 360,
+     "precision": 0.96
+    },
+    "P": {
+     "valued": 40,
+     "hits": 38,
+     "precision": 0.95
+    },
+    "T": {
+     "valued": 141,
+     "hits": 93,
+     "precision": 0.6596
+    }
+   },
+   "a9_groups_left_out": 3,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SPT",
+   "trim": "A9+A11 second line",
+   "fallback": false,
+   "wavy": "in",
+   "short": "with"
+  },
+  {
+   "groups_scored": 526,
+   "groups_valued": 295,
+   "hits": 256,
+   "matched_chars": 1048,
+   "stream_chars": 2910,
+   "precision": 0.8678,
+   "group_coverage": 0.5608,
+   "hit_rate": 0.4867,
+   "char_coverage": 0.3601,
+   "per_status": {
+    "S": {
+     "valued": 170,
+     "hits": 161,
+     "precision": 0.9471
+    },
+    "P": {
+     "valued": 27,
+     "hits": 27,
+     "precision": 1.0
+    },
+    "T": {
+     "valued": 98,
+     "hits": 68,
+     "precision": 0.6939
+    }
+   },
+   "a9_groups_left_out": 5,
+   "a12_groups_left_out": 0,
+   "stream": "full",
+   "cls": "SPT",
+   "trim": "A9+A11 second line",
+   "fallback": false,
+   "wavy": "in",
+   "short": "without"
+  }
+ ],
+ "inputs": {
+  "key": "<workdir>/zablocki_scorer/dry_run/key_loo_v5only.tsv",
+  "cipher": "<workdir>/zablocki_scorer/dry_run/cipher_No200_from_align.txt",
+  "clear": "<workdir>/zablocki1780/transcription/clear_373_No200_v6.txt",
+  "glimpse": []
+ }
+}

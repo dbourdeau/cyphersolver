@@ -1,0 +1,111 @@
+# System A (Zabłocki to the King, 1789), alignment of cipher groups with the decipherment of the time.
+# One stream per block; the interlinear French drifts about one line ahead of the numbers, so glosses are matched
+# to groups by running text, with page-foot catchwords as anchors.
+# Format: <scan> <line> | group=value/conf ...
+#   value: French word, syllable (lower case, hyphen = fragment, e.g. -ment), or punctuation; "?" = not aligned.
+#   conf: S = same value in two or more independent places, or a one-word gap between two certain anchors;
+#         P = one clean context; T = split of a multi-group word, or the gloss is unsure; X = gloss and groups disagree.
+# Reader: one reader (Claude agent), from the AGAD _max images. No blind second reader yet.
+# Subscript letters under groups (a, b, c, d) are later marks and are left out of the group.
+
+## scan 253, left page (leaf 328). Gloss: J'ai diné avanthier chez le Cte Hertzberg: ce ministre m'a demandé à cette
+## occasion si j'avois des nouvelles de Varsovie; je lui ai repondû, que je n'en ai d'autres que celles, qui demandent
+## ma reconnoissance, pour avoir écrit de sa part à Luchesini à mon sujet et de façon à pouvoir en esperer un bon succès.
+## Mr Hertzberg m'a repondû, qu'il étoit charmé d'apprendre cette bonne nouvelle. Il y avoit trop de monde à ce diner
+## pour que j'eusse pû assez m'expliquer sur l'objet même quoiqu'il en reste beaucoup et d'important pour son succès
+## ou dans l'intention neanmoins je chercherai une occasion de le faire plus convenablement auprès de ce ministre.
+## Denina étoit aussi de ce diner, mais il n'avoit encore la croix de chanoine, puisqu'il attendoit encore la reponse
+## du Roi à sa lettre qui cependant lui est promise le soir du même jour. Le Roi lui a repondû: qu'il consentoit sans
+## difficulté qu'il pourroit faire usage de la Croix dont VMté l'a decoré, et a continué à ces propres termes:
+## [clear quotation] ... je vous accorde tres volontiers | le titre du conseiller | des Legations
+253 L01 | 33=J'ai/S 2733=di/S 484=-né/T 2468=?/T 22=?/T 2383=?/T 243=?/T 2428=?/T 1=?/T 3017=?/X 1350=Her-/T 2250=-tz-/T
+253 L02 | 3304=-berg/T 3377=:/S 2266=ce/S 432=ministre/S 317=m'/S 1806=a/S 2776=deman-/S 3000=-é/S 1806=à/S 2338=cette/S 618=occasion/S 3378=,/S 1237=si/S 41=j'/S 2126=avois/S
+253 L03 | 1230=des/T 2805=nou-/T 543=-velles/P 2734=de/S 1720=Varsovie/P 3380=;/S 44=je/S 301=lui/S 1806=ai/S 1143=répon-/S 2737=-du/S 3378=,/S 1021=que/S 44=je/S 482=n'/S
+253 L04 | 3014=en/S 1806=ai/S 2732=d'/S 2361=autre/P 1230=-s/S 1021=que/S 2322=celles/P 3378=,/S 1022=qui/S 2776=deman-/S 3077=-dent/S 318=ma/S 1088=recon-/T 1248=-nois-/T
+253 L05 | 2266=-sance/T 814=pour/S 2773=?/X 3035=?/T 1435=?/X 2734=de/S 1233=sa/S 732=part/P 1806=à/S 246=Lu-/T 2380=-che-/S 1237=-si-/S 483=-ni/T 1806=à/S
+253 L06 | 434=mon/S 1383=sujet/S 3020=et/S 2734=de/S 3213=façon/P 1806=à/S 825=pouvoir/S 3014=en/S 3123=espér-/T 3017=-er/S 1337=un/X 2233=bon/S 1382=succès/S
+253 L07 | 3377=./X 456=?/T 20=?/T 1033=?/T 1350=Her-/T 2204=?/T 1054=?/T 3304=-berg/T 3017=?/X 1806=a/S 1145=répon-/S 2737=-du/S 3378=,/S
+253 L08 | 1014=qu'il/T 3138=étoit/S 2373=charm-/P 3000=-é/S 2732=d'/S 2105=appren-/T 1037=-dre/S 2338=cette/S 2233=bonne/S 484=nou-/T 543=-velle/S 3381=./S 70=Il_y/T 2126=avoit/S
+253 L09 | 1433=trop/T 1336=?/T 2734=de/S 433=monde/P 1806=à/S 2266=ce/S 2733=di-/S 515=-ner/S 814=pour/S 1021=que/S 41=j'/S 3153=eus-/P 1235=-se/S 888=pû/S
+253 L10 | 2223=assez/P 317=m'/S 3172=expli-/T 1021=-que/S 1033=-r/T 1403=sur/S 218=l'/S 613=objet/S 407=même/S 1047=quoiqu'il/S 1166=reste/T 3000=-é/X 2226=beaucoup/S 3020=et/S 2732=d'/S
+253 L11 | 78=impor-/T 2087=-tant/S 814=pour/S 1337=son/S 1382=succès/S 604=ou/S 2751=dans/S 218=l'/S 118=intention/P 510=neanmoins/P 44=je/S 2380=cher-/S 2272=-che-/S 1066=-rai/S
+253 L12 | 1560=une/S 618=occasion/S 2734=de/S 242=le/S 3218=faire/S 784=plus/S 2478=convenable-/P 411=-ment/S 2136=auprès/S 2734=de/S 2266=ce/S 432=ministre/S 3381=./S
+253 L13 | 2734=De-/S 485=-ni-/T 483=-na/T 3138=étoit/S 2138=aussi/S 2734=de/S 2320=ce/T 2843=di-/T 515=-ner/S 3378=,/S 361=mais/S 64=il/T 2126=n'avoit/T
+253 L14 | 1435=?/X 3063=encore/S 240=la/S 2710=croi-/S 1737=-x/S 2768=de/T 2343=cha-/T 382=-noi-/T 484=-ne/T 884=puisqu'/T 62=il/S 2130=atten-/S 630=-doit/S 3063=encore/S
+253 L15 | 240=la/S 1145=répon-/S 1235=-se/S 2737=du/S 1207=Roi/S 1806=à/S 1233=sa/S 257=lettre/X 1022=qui/S 2327=cependant/P 301=lui/S 3128=est/S 744=promi-/T 3000=-se/X 242=le/S
+253 L16 | 1326=soi-/T 1033=-r/T 2737=du/S 407=même/S 131=jour/P 3381=./S 242=Le/S 1207=Roi/S 301=lui/S 2003=a/T 1145=répon-/S 1351=-du/S 3377=:/S 1041=qu'il/S
+253 L17 | 2456=consen-/T 630=-toit/S 1250=sans/S 2835=difficulté/P 1041=qu'il/S 817=pour-/P 630=-roit/S 3218=faire/S 1362=usage/T 2770=de_la/S 2710=Croi-/S 1737=-x/S 2856=dont/S 1706=VMté/S
+253 L18 | 218=l'/S 1806=a/S 2762=déco-/T 1037=-ré/S 3020=et/S 1806=a/S 2470=continu-/T 3000=-é/S 3014=en/X 2334=ces/S 863=pro-/T 838=-pres/T 1472=ter-/T 418=-mes/S
+253 L19 | 242=le/S 1442=ti-/S 1424=-tre/T 2737=du/S
+253 L20 | 1266=con-/T
+## scan 253, right page (leaf 329). Gloss: [con]seiller des Legations." Titre, que Denina a desiré aussi dans la même lettre au Roi:
+## ce qui me fait supposer qu'il cherche à se frayer la route de la carrière Diplomatique et qu'il a eu pour la demande
+## qu'il a fait au Roi de ce titre, le consentiment préalable du Ministère du Cabinet.
+253 R01 | 1266=con-/T 1816=-seil-/T 1037=-ler/S 2435=des/T 2734=Lé-/T 242=-ga-/X 3305=-ga-/S 1484=-tions/S 3381=./S 3382=?/T 1482=Ti-/T 1531=-tre/T 3378=,/S 1021=que/S
+253 R02 | 2781=De-/T 40=-ni-/T 483=-na/T 1806=a/S 2766=désir-/P 3000=-é/S 2138=aussi/S 2751=dans/S 240=la/S 407=même/S 2037=lettre/X 2008=au/S 1207=Roi/S 3377=:/S 2266=ce/S
+253 R03 | 1022=qui/S 3221=fait/S 1402=suppos-/T 3017=-er/S 1041=qu'il/S 2380=cher-/S 2272=-che/S 1806=à/S 1235=se/S 3203=fra-/T 1766=-y-/T 3017=-er/S 240=la/S 1217=route/P 2770=de_la/S
+253 R04 | 2308=car-/S 1060=-ri-/T 3017=-è-/X 1037=-re/S 2735=Di-/S 683=-plo-/T 318=-ma-/S 1442=-ti-/S 1021=-que/S 3020=et/S 1041=qu'il/S 1806=a/S 3021=eu/S 814=pour/S 240=la/S
+253 R05 | 2776=deman-/S 3000=-de/X 1041=qu'il/S 1806=a/S 3221=fait/S 2008=au/S 1207=Roi/S 2734=de/S 2266=ce/S 1842=ti-/S 1447=-tre/T 242=le/S 2436=consen-/T 40=-ti-/T
+253 R06 | 411=-ment/S 826=préalable/T 2737=du/S 431=Ministère/S 2737=du/S 2287=Cabinet/S 3381=./S
+## right page lower block. Gloss: Mr Alopeus est ici depuis samedi dernier: demain il aura la premiere conference avec le
+## Ministère du Cabinet du Roi: c'est là encore un evenement qui aura beaucoup d'influence sur les affaires publiques et
+## dont dependra bien la decision de la paix ou de la guerre. Mr Jean Potocki frere du Marechal de ce nom est parti d'ici
+## cette nuit: J'ai des raisons à croire que d'après les assurances sincerement données, il travaillera auprès de son
+## frere pour l'avancement de mes interets: | il m'a dit que VMté lui a destiné une Brigade dans l'armée. Ce qu'il
+253 R07 | 486=Mr/T 1806=A-/S 242=-lo-/X 673=-pe-/T 1812=-u-/T 1363=-s/T 3128=est/S
+253 R08 | 33=?/X 2788=?/T 1247=?/T 2801=der-/S 485=-ni-/T 3017=-er/S 3377=:/S 2773=demain/X 62=il/S 2008=au-/S 1033=-ra/S 240=la/S 834=premi-/P 3000=-ère/X 2440=confé-/S 2082=-rence/S
+253 R09 | 2170=avec/S 242=le/S 431=Ministère/S 2737=du/S 2287=Cabinet/S 2737=du/S 1207=Roi/S 3377=:/S 2333=c'est/P 240=là/S 3063=encore/S 1537=un/T 3146=évène-/S 411=-ment/S 1022=qui/S
+253 R10 | 2008=au-/S 1053=-ra/S 2226=beaucoup/S 2732=d'/S 104=influ-/T 2082=-ence/S 1403=sur/S 256=les/S 2043=affaire/P 1230=-s/S 881=publi-/T 1021=-que/S 1230=-s/S 3020=et/S 2856=dont/S
+253 R11 | 2786=dépen-/T 2738=-dra/T 2231=bien/T 240=la/S 2732=dé-/T 2267=-ci-/T 1317=-sion/T 2770=de_la/S 713=paix/P 604=ou/S 2770=de_la/S 3361=guerre/P 3381=./S 3321=?/T
+253 R12 | 446=Je-/T 44=-an/X 2002=Poto-/T 1010=-cki/T 3285=frère/T 2737=du/S 373=Maréchal/P 2734=de/S 2266=ce/S 326=nom/P 3128=est/S 733=parti/P 2732=d'/S 55=ici/P 2338=cette/S
+253 R13 | 487=nu-/T 141=-it/T 3377=:/S 33=J'ai/S 2803=des/S 1066=rai-/S 1200=-sons/T 2002=à/X 2710=croi-/S 1037=-re/S 3378=,/S 1021=que/S 2732=d'/S 2113=après/T 246=les/T
+253 R14 | 2123=assu-/T 2082=-rance/S 1230=-s/S 1313=sincère-/P 411=-ment/S 2855=donn-/S 3003=-ée/T 1230=-s/S 3378=,/S 62=il/S 1326=travail-/X 242=-le-/T 1053=-ra/S 2136=auprès/S
+253 R15 | 2734=de/S 1337=son/S 2383=frère/T 814=pour/S 218=l'/S 2268=avan-/T 2266=-ce-/S 411=-ment/S 2734=de/S 418=mes/S 126=inter-/T 3020=-êt/S 1230=-s/S 3377=:/S
+253 R16 | 62=il/S
+## scan 254 (leaf 330). Gloss: Ce qu'il dira sur les assurances qui lui ont été faites à l'occasion du dernier Bal et des
+## preuves de son amitié envers la Pologne, est très fondé, car le Roi en lui parlant sur cela, l'a dit très distinctement.
+254 A1 | 62=il/S 317=m'/S 2004=a/T 2847=dit/S 3378=,/X 304=que/T 1020=?/T 1706=VMté/S 301=lui/S 1806=a/S 2812=destin-/P 3000=-é/S 1560=une/S 2216=Bri-/T 3305=-gade/S
+254 A2 | 2234=?/X 2751=dans/S 218=l'/S 2113=ar-/T 3003=-mée/T 3381=./S 2266=Ce/S 1041=qu'il/S 2733=di-/S 1053=-ra/S 1403=sur/S 256=les/S 2126=assu-/X
+254 A3 | 282=-rances/T 1022=qui/S 301=lui/S 636=ont/S 3132=été/P 3221=fait-/S 3018=-es/S 1806=à/S 218=l'/S 618=occasion/S 2737=du/S 2801=der-/S 483=-ni-/T 3017=-er/S 2221=Bal/P
+254 A4 | 3020=et/S 2803=des/S 850=preuve/P 1230=-s/S 2734=de/S 1337=son/S 2071=ami-/P 1442=-ti-/S 3000=-é/S 3110=envers/P 240=la/S 802=Pologne/S 3378=,/S 3128=est/S
+254 A5 | 1331=très/S 3262=fond-/S 3007=-é/T 2308=car/S 242=le/S 1207=Roi/S 3014=en/S 301=lui/S 728=parl-/T 2087=-ant/S 1403=sur/S 2321=cela/P 218=l'/S 1806=a/S
+254 A6 | 2847=dit/S 1331=très/S 2843=dis-/T 1484=-tinc-/X 481=-te-/T 2262=?/T 1440=-te-/S 411=-ment/S 3381=./S 1778=?/N 1808=?/N 2243=?/N 1010=?/N 3381=./N 2500=?/N
+## scan 258 (leaf 335, foot). Gloss: Ce n'est pas un bruit, mais la verité même que l'esprit de sedition et de desobeissance
+## s'est repandu jusqu'en Saxe, où sans
+258 B1 | 3171=Ce/T 2266=n'est/X 501=pas/T 2011=un/T 1357=bru-/T 2242=-it/T
+258 B2 | 3378=,/S 361=mais/S 240=la/S 1615=vérité/P 407=même/S 1021=que/S 218=l'/S 3125=esprit/P 2734=de/S 1235=sé-/S 2735=-di-/S 1484=-tion/S
+258 B3 | 3020=et/S 2734=de/S 2803=dés-/S 374=-obé-/T 3000=-i-/X 140=-ssan-/T 2082=-ce/S 1232=s'/S 3128=est/S 1143=répan-/T 1351=-du/S 170=jusqu'/S
+## scan 259 (leaf 336). Gloss: en Saxe, où sans rien dire du refus total du trac de la chasse jusqu'à 7 Baillages dans
+## l'Electorat, se sont mis en mouvement et ont declaré qu'ils ne vouloient plus se soumettre à rien à leurs Maitres,
+## que ce qu'ils pouvoient suivant leurs vraies facultés. Les menaces contre les Baillis ou leurs superieurs vont si loin,
+## que la corde à la main ils demandent, que leurs pretentions soyent écoutées et remplies.
+259 C1 | 3014=en/S 1414=Saxe/S 3378=,/S 604=où/S 1250=sans/S 1204=rien/S 2733=di-/S 1057=-re/T 2737=du/S 1114=re-/T 1305=-fus/T 1437=to-/T
+259 C2 | 317=-tal/X 2737=du/S 1520=tra-/T 2262=-c/T 2770=de_la/S 2374=chass-/T 3000=-e/X 3378=,/S 170=jusqu'/S 1813=à/T 3407=7/T 2220=Bail-/T
+259 C3 | 217=-la-/T 2114=-ge-/T 2051=?/T 1230=-s/S 2751=dans/S 218=l'/S 3051=Electo-/T 1433=-rat/X 3378=,/S 1235=se/S 1342=sont/P 435=mis/P
+259 C4 | 3014=en/S 464=mouvement/P 3020=et/S 636=ont/S 2761=déclar-/P 3000=-é/S 1018=qu'/P 68=ils/S 484=ne/X 1711=voul-/T 632=-oient/T 784=plus/S 1235=se/S
+259 C5 | 1360=sou-/T 423=-mettre/T 1806=à/S 1204=rien/S 1806=à/S 260=leurs/S 363=Maîtres/P 3378=,/S 1021=que/S 2266=ce/S 1041=qu'il/S 825=pouv-/S 377=-oient/T
+259 C6 | 1386=sui-/T 1602=-va-/T 546=-nt/T 260=leurs/S 1715=vrai-/P 3018=-es/S 3184=facul-/T 2711=-té-/T 3018=-s/S 3381=./S 256=Les/S 320=me-/T
+259 C7 | 483=-na-/T 2334=-ces/S 2474=contre/P 256=les/S 2203=Ba-/T 62=-il-/S 266=-li-/T 1230=-s/S 604=ou/S 260=leurs/S 1401=supé-/T 3132=-rieur/X
+259 C8 | 1230=-s/S 1704=vont/P 1237=si/S 226=loin/P 1021=que/S 240=la/S 2485=cor-/T 2734=-de/S 1806=à/S 240=la/S 328=main/P 68=ils/S
+259 C9 | 2776=deman-/S 3077=-dent/S 1021=que/S 260=leurs/S 846=prétent-/T 1484=-ions/S 1323=soy-/T 3077=-ent/S 3000=é-/S 2701=-cou-/T 1440=-té-/S 3018=-es/S
+259 C10 | 3020=et/S 1132=rempli-/P 3018=-es/S 3381=./S
+## scan 267 (leaf 352). Gloss: Schliefen, comme on pretend, aura le commendement. Je n'ai pas encore des notions suffisantes
+## au sujet de la conference d'Alopeus avec le Ministere du Cabinet quoiqu'il soit toujours vrai qu'elle a eu lieu; aussi
+## n'ai-je pas pû parvenir à savoir, s'il est fondé que le credit du Pce Stolnik est tombé ici, par ce qu'il paroit
+## favoriser l'idée que l'Empereur pourroit le mieux aider l'Electeur de Saxe à la succession eventuelle au trone de
+## Pologne, car il est à presumer, qu'il auroit pu en avoir donné encore d'autres raisons et il sera toujours mon devoir
+## d'exercer toute l'attention possible pour ces objets.
+267 D1 | 1435=Schlie-/T 673=?/T 2=?/T 265=-fen/T 3378=,/S 2856=comme/X 242=?/X 3338=?/N 2734=?/N 1230=?/N 2271=?/N 267=?/N 3385=?/N
+267 D2 | 481=?/N 3378=,/S 2411=?/N 387=?/N 826=?/N 2008=au-/S 1055=-ra/S 242=le/S 2418=commende-/P 411=-ment/S 3381=./S 3371=?/T 44=je/S 488=n'ai/T
+267 D3 | 741=pas/S 3063=encore/S 2803=des/S 338=notion/S 1230=-s/S 1384=suffi-/S 1232=-san-/X 3018=-tes/S 2008=au/S 1385=sujet/S 2770=de_la/S 2440=confé-/S
+267 D4 | 2082=-rence/S 2732=d'/S 1818=A-/T 572=-lo-/T 626=-pe-/T 1563=-us/T 2170=avec/S 242=le/S 431=Ministère/S 2737=du/S 2287=Cabinet/S 1046=quoiqu'il/S
+267 D5 | 1327=soit/T 1502=toujours/T 1713=vrai/T 1040=qu'elle/T 1806=a/S 3021=eu/S 267=lieu/P 3380=;/S 2138=aussi/S 482=n'/S 1816=ai/S 44=je/S 741=pas/S
+267 D6 | 2803=?/X 338=?/X 1384=?/X 1232=?/X 3018=?/X 3063=encore/T 880=pû/T 740=par-/T 134=-venir/T 1806=à/S 1246=savoi-/T 1033=-r/T 3378=,/S
+267 D7 | 1232=s'/S 62=il/S 3128=est/S 3262=fond-/S 3000=-é/S 1021=que/S 242=le/S 2708=crédit/P 2737=du/S 833=Pce/P 1230=S-/X 1443=-tol-/T
+267 D8 | 217=?/T 483=-ni-/T 177=?/T 3328=tom-/T 1487=-b-/T 3000=-é/S 35=ici/T 723=par_ce/T 731=qu'il/T 1435=paroit/X 3232=favori-/T 1287=-ser/T 218=l'/S
+267 D9 | 56=idé-/T 3000=-e/S 1021=que/S 218=l'/S 3060=Empereur/P 814=pour-/S 1211=-roit/S 242=le/S 426=mieux/P 1816=ai-/S 2801=-der/S 218=l'/S 3048=Electeur/P
+267 D10 | 2731=de/T 1414=Saxe/S 2008=à_la/X 1382=succe-/T 3146=-ssion/X 1444=éven-/T 3033=-tuelle/T 2008=au/S 1480=trône/P 2734=de/S 802=Pologne/S 2308=car/S
+267 D11 | 63=il/T 1806=à/S 844=présum-/T 3017=-er/S 3378=,/S 1041=qu'il/S 2008=au-/S 1211=-roit/S 888=pu/S 3014=en/S 2375=avoir/P 2855=donn-/S 3000=-é/S
+267 D12 | 3063=encore/S 2732=d'/S 2363=autre/T 1066=rai-/S 1230=-s/S 3020=et/S 62=il/S 1235=se-/S 1055=-ra/S 1302=toujours/T 434=mon/S 2826=devoir/P
+267 D13 | 2732=d'/S 3164=exerc-/T 3017=-er/S 1312=toute/P 218=l'/S 2131=attention/P 387=possi-/T 811=-b-/T 242=-le/S 814=pour/S 2334=ces/S 613=objet/S 1230=-s/S
+267 D14 | 3383=?/N 1350=?/N 1686=?/N 3078=?/N 1188=?/N

@@ -1,0 +1,96 @@
+== cmd: python3 -I -B scripts/scorer_A.py --key key_v7.tsv --cipher cipher_No240.txt --clear clear_No240.txt --name No240 --out scorerA_No240 --glimpse [s524]:2 --glimpse [s525]:2   start 2026-12-03T23:49:44Z
+controls for No240: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No240   (key key_v7.tsv; cipher cipher_No240.txt; clear clear_No240.txt)
+groups: 965 scored, 91 stops/marks counted only {'3378': 57, '3380': 10, '3374': 2, '3375': 2, '3381': 13, '3382': 2, '3383': 1, '3373': 1, '3371': 3}; unsure 4; wavy 0; A11 cut leaves out 4 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 867 / 965 = 89.8%   65% line: MET
+R with glimpsed lines removed (A12): 824 / 907 = 90.8%   65% line: MET
+K (A7): S+P precision, short values out = 0.9414; A7 shuffle max = 0.1111 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+exit 0 end 2026-12-03T23:54:54Z
+== cmd: python3 -I -B scripts/scorer_A.py --key key_v7.tsv --cipher cipher_No241.txt --clear clear_No241.txt --name No241 --out scorerA_No241 --glimpse [s527]:2 --glimpse [s528]:2   start 2026-12-03T23:54:54Z
+controls for No241: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No241   (key key_v7.tsv; cipher cipher_No241.txt; clear clear_No241.txt)
+groups: 521 scored, 52 stops/marks counted only {'3378': 31, '3381': 10, '3380': 8, '3383': 1, '3371': 2}; unsure 5; wavy 0; A11 cut leaves out 3 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 458 / 521 = 87.9%   65% line: MET
+R with glimpsed lines removed (A12): 433 / 494 = 87.6%   65% line: MET
+K (A7): S+P precision, short values out = 0.9308; A7 shuffle max = 0.1090 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+exit 0 end 2026-12-03T23:56:34Z
+== cmd: python3 -I -B scripts/scorer_A.py --key key_v7.tsv --cipher cipher_No312.txt --clear clear_No312.txt --name No312 --out scorerA_No312 --glimpse [s40]:2   start 2026-12-03T23:56:34Z
+controls for No312: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No312   (key key_v7.tsv; cipher cipher_No312.txt; clear clear_No312.txt)
+groups: 500 scored, 40 stops/marks counted only {'3378': 26, '3380': 6, '3381': 6, '3371': 2}; unsure 6; wavy 0; A11 cut leaves out 4 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 341 / 500 = 68.2%   65% line: MET
+R with glimpsed lines removed (A12): 325 / 478 = 68.0%   65% line: MET
+K (A7): S+P precision, short values out = 0.7627; A7 shuffle max = 0.0932 -> NOT SHOWN
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+exit 0 end 2026-12-03T23:57:38Z
+== cmd: python3 -I -B scripts/scorer_A.py --key key_v7.tsv --cipher cipher_No123.txt --clear clear_No123.txt --name No123 --out scorerA_No123 --glimpse [s719]:2   start 2026-12-03T23:57:38Z
+controls for No123: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No123   (key key_v7.tsv; cipher cipher_No123.txt; clear clear_No123.txt)
+groups: 724 scored, 55 stops/marks counted only {'3371': 4, '3377': 10, '3381': 3, '3378': 38}; unsure 10; wavy 1; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 635 / 724 = 87.7%   65% line: MET
+R with glimpsed lines removed (A12): 607 / 694 = 87.5%   65% line: MET
+K (A7): S+P precision, short values out = 0.9318; A7 shuffle max = 0.1002 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+exit 0 end 2026-12-04T00:00:32Z
+== cmd: python3 -I -B scripts/scorer_A.py --key key_v7.tsv --cipher cipher_No178.txt --clear clear_No178.txt --name No178 --out scorerA_No178 --glimpse [s228]:2 --glimpse [s229]:2   start 2026-12-04T00:00:32Z
+controls for No178: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No178   (key key_v7.tsv; cipher cipher_No178.txt; clear clear_No178.txt)
+groups: 909 scored, 54 stops/marks counted only {'3371': 3, '3378': 35, '3377': 9, '3381': 7}; unsure 16; wavy 0; A11 cut leaves out 6 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 759 / 909 = 83.5%   65% line: MET
+R with glimpsed lines removed (A12): 708 / 851 = 83.2%   65% line: MET
+K (A7): S+P precision, short values out = 0.8873; A7 shuffle max = 0.0958 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+exit 0 end 2026-12-04T00:04:11Z
+== cmd: python3 -I -B scripts/scorer_A.py --key key_v7.tsv --cipher cipher_No183.txt --clear clear_No183.txt --name No183 --out scorerA_No183 --glimpse [s240]:2 --glimpse [s241]:2   start 2026-12-04T00:04:11Z
+controls for No183: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No183   (key key_v7.tsv; cipher cipher_No183.txt; clear clear_No183.txt)
+groups: 535 scored, 47 stops/marks counted only {'3371': 2, '3378': 25, '3377': 6, '3381': 7, '3373': 1, '3382': 1, '3374': 1, '3375': 1, '3383': 1, '3380': 2}; unsure 21; wavy 0; A11 cut leaves out 2 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 446 / 535 = 83.4%   65% line: MET
+R with glimpsed lines removed (A12): 417 / 500 = 83.4%   65% line: MET
+K (A7): S+P precision, short values out = 0.8852; A7 shuffle max = 0.1411 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+exit 0 end 2026-12-04T00:06:03Z

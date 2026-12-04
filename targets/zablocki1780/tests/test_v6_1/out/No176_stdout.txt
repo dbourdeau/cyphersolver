@@ -1,0 +1,14 @@
+controls for No176: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No176   (key <workdir>/zablocki1780/key/key_v6_1.tsv; cipher <workdir>/zablocki_test_v6_1/in/cipher_No176.txt; clear <workdir>/zablocki_test_v6_1/in/clear_No176.txt)
+groups: 874 scored, 63 stops/marks counted only {'3371': 4, '3378': 33, '3377': 11, '3381': 10, '3383': 3, '3373': 1, '3382': 1}; unsure 13; wavy 1; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 562 / 874 = 64.3%   65% line: NOT MET
+R with glimpsed lines removed (A12): 537 / 841 = 63.8%   65% line: NOT MET
+K (A7): S+P precision, short values out = 0.9529; A7 shuffle max = 0.1772 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov

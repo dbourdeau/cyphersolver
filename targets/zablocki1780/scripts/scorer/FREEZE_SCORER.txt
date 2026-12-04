@@ -1,0 +1,41 @@
+FREEZE_SCORER: Zablocki scorer A v1.0 3Dec2026. Written by an AI agent; not checked by a person. Hand to the main chat for stamps/stamp.sh (Sectigo, FreeTSA, OpenTimestamps).
+Scorer built and dry-run on TRAINING data only (Nos 200, 201 p1). No held-out page was opened.
+frozen 2026-12-03T08:03:47Z (date -u)
+6b07ecc2fad06ae9311363f019a2d490  ./README.md
+79483ecd2b15134a8da3f8963d467242  ./alpha_audit.py
+e64efbf9eedf9b6f7d19e0edf2f47fb3  ./audit/alpha_audit_key_v6.tsv
+02b0b668e1d45466b5ce1d8f9beef6db  ./audit/alpha_audit_key_v6_summary.txt
+82fc198ef5c47e9749df65cecaf34c6b  ./build_key_loo.py
+8931196640aac19a5faa0cdcf28f7238  ./dry_run/No200_key_v5+No201_controls.json
+023e9eb8fcb1c0fa1e6bcc952d89bc66  ./dry_run/No200_key_v5+No201_figures.json
+f2216b21065a8ae201ffa0aae82ca51f  ./dry_run/No200_key_v5+No201_ledger.tsv
+dea126163bcfdde4889fd943a48ac36b  ./dry_run/No200_key_v5+No201_report.txt
+116b9c6cea9fcd4cb5469a7b75f7f018  ./dry_run/No200_key_v5only_figures.json
+08f44a04b877b77b31d6812089a1f8b6  ./dry_run/No200_key_v5only_ledger.tsv
+1b6400b9b21e71589d1a03929422cbad  ./dry_run/No200_key_v5only_report.txt
+de42cfff1d433db9c502db83324587ab  ./dry_run/No201_key_v5+No200_controls.json
+04918864e8d0bcd585d7dc1435bae148  ./dry_run/No201_key_v5+No200_figures.json
+3d703cb455dfe4955cc493efde5f5702  ./dry_run/No201_key_v5+No200_ledger.tsv
+e8601528a97038b2ddafd87797096974  ./dry_run/No201_key_v5+No200_report.txt
+6dca6ae958a75e09fe75c92f2dfd4e9c  ./dry_run/No201_key_v5only_figures.json
+e43fbf06c213e8e5849629967bad5e17  ./dry_run/No201_key_v5only_ledger.tsv
+55f6e04670f8aaafb493a51df7e19b33  ./dry_run/No201_key_v5only_report.txt
+b60c9e7dfcc291c6be147caff8856d15  ./dry_run/adviser_method_reproduced.txt
+160352a4bca7f6773bddf22875d94644  ./dry_run/cipher_No200_from_align.txt
+67c2422306ff60b0a4288806754c2949  ./dry_run/cipher_No201_from_align.txt
+ff4cf4abeca7b293cf8641757a1484ab  ./dry_run/key_loo_v5+No200.tsv
+7f99f2fbb6130dc8013224920ddf094d  ./dry_run/key_loo_v5+No201.tsv
+285c851ffdfa9e681d3b217c6a387435  ./dry_run/key_loo_v5only.tsv
+f52f242e0912aa9f0a9552b9d8dfc590  ./dry_run/run_log.txt
+f44f633d61ace721d41cf78f46a3472f  ./loo_dry_run.py
+b2fb1348681acb35c57f05fab8bc572f  ./pool_A.py
+f6159b86220f9c0ecd87148df6452108  ./scorer_A.py
+f8984227495741fd067fc7e9d6a03051  ./test_dp.py
+b54ebd2cccc97072340a043abdc240d1  ./tests/No200_pathtest_figures.json
+ed124c7dd6d3c3f3d94f924bac27d2e9  ./tests/No200_pathtest_ledger.tsv
+befb07b73c7d52ca9b80cf3cd814e603  ./tests/No200_pathtest_report.txt
+84e20afc30752a8532bce948f003c6d5  ./tests/cipher_No200_wavytest.txt
+b019fe3ba4fea08e77acb8963b0bfd69  ./tests/pathtest_log.txt
+fe648d4b7682ce3d9c90141623812893  ./tests/test_dp_log.txt
+bf52f251843ff4228d31a0adaa4e98a6  ./tests/verify_build_log.txt
+25d9573304d72c2ea995f12d47f30295  ./zcommon.py

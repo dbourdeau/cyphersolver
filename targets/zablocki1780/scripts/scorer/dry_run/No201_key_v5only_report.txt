@@ -1,0 +1,22 @@
+scorer A report: No201_key_v5only   (key <workdir>/zablocki_scorer/dry_run/key_loo_v5only.tsv; cipher <workdir>/zablocki_scorer/dry_run/cipher_No201_from_align.txt; clear <workdir>/zablocki1780/transcription/clear_373_No201_p1_v6.txt)
+groups: 295 scored, 19 stops/marks counted only {'3378': 15, '3377': 3, '3381': 1}; unsure 1; wavy 0; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 141 / 295 = 47.8%   65% line: NOT MET
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   295   148   141    384 |   95.3%   50.2%   47.8%   34.4%
+full        SP    strict              no  in    without |   211    64    61    251 |   95.3%   30.3%   28.9%   22.4%
+full        SP    strict              yes in    with    |   295   149   141    384 |   94.6%   50.5%   47.8%   34.4%
+full        SP    strict              yes in    without |   211    65    61    251 |   93.8%   30.8%   28.9%   22.4%
+full        SP    A9+A11 second line  no  in    with    |   292   148   141    384 |   95.3%   50.7%   48.3%   34.4%
+full        SP    A9+A11 second line  no  in    without |   206    64    61    251 |   95.3%   31.1%   29.6%   22.4%
+full        SP    A9+A11 second line  yes in    with    |   292   149   141    384 |   94.6%   51.0%   48.3%   34.4%
+full        SP    A9+A11 second line  yes in    without |   206    65    61    251 |   93.8%   31.6%   29.6%   22.4%
+full        SPT   strict              no  in    with    |   295   203   177    512 |   87.2%   68.8%   60.0%   45.8%
+full        SPT   strict              no  in    without |   191    99    81    353 |   81.8%   51.8%   42.4%   31.6%
+full        SPT   A9+A11 second line  no  in    with    |   295   203   177    512 |   87.2%   68.8%   60.0%   45.8%
+full        SPT   A9+A11 second line  no  in    without |   191    99    81    353 |   81.8%   51.8%   42.4%   31.6%
+
+per-status precision, headline line (S+P strict, short in): {"S": {"valued": 137, "hits": 133, "precision": 0.9708}, "P": {"valued": 11, "hits": 8, "precision": 0.7273}}
+per-status precision, S+P+T strict, short in: {"S": {"valued": 137, "hits": 133, "precision": 0.9708}, "P": {"valued": 11, "hits": 8, "precision": 0.7273}, "T": {"valued": 55, "hits": 36, "precision": 0.6545}}
+class I: no I values in this key, line not produced (never part of R).

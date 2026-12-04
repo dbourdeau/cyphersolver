@@ -1,0 +1,107 @@
+key v6.2 build report, tag DRAFT1p4, order model syll_init, P folders asked: all
+own part transcription/v62parts/No199_p1.txt: ok
+own part transcription/v62parts/No202_p2.txt: ok
+P folders (FREEZE.txt check = md5 of the align file as listed in FREEZE.txt against the file on disk):
+  P66: no align file or no FREEZE.txt yet, skipped
+  P71: no align file or no FREEZE.txt yet, skipped
+  P83: no align file or no FREEZE.txt yet, skipped
+  P111: no align file or no FREEZE.txt yet, skipped
+  P151: no align file or no FREEZE.txt yet, skipped
+  P160: no align file or no FREEZE.txt yet, skipped
+  P180: no align file or no FREEZE.txt yet, skipped
+  P188: FREEZE verifies (md5 38e03c3855ebda2d453f39640c08089b): ok
+  P214: no align file or no FREEZE.txt yet, skipped
+  P224: no align file or no FREEZE.txt yet, skipped
+  P236: no align file or no FREEZE.txt yet, skipped
+token counts by source (lines; tokens; used S/P/T; X left out; N left out; unsure group left out; malformed):
+  v5                     lines  105  tokens  1382  used  1216  X   45  N  110  unsure  11  malformed 0
+  v61                    lines  151  tokens  2167  used  2097  X   19  N   48  unsure   3  malformed 0
+  own62:No199_p1         lines   20  tokens   286  used   274  X   12  N    0  unsure   0  malformed 0
+  own62:No202_p2         lines   39  tokens   506  used   483  X   11  N   12  unsure   0  malformed 0
+  P188                   lines   20  tokens   249  used   240  X    5  N    4  unsure   0  malformed 0
+  TOTAL                  lines  335  tokens  4590  used  4310  X   92  N  174  unsure  14  malformed 0
+PRE-AUDIT codes (types) 975: S 219, P 222, T 482, N 52
+ALPHABETICAL AUDIT: bare S/P codes audited 418; longest run by order model: plain 324, syll 370, syll_ij 377, syll_ij_uv 371, syll_init 372, syll_init_names 355; model used: syll_init; longest run 372; on no longest run: 37; protect threshold 4 (0 = off): kept and flagged 12; dropped to T: 25
+  out of run but kept (7 agreeing contexts) 1818	-ale	P
+  out of run but kept (4 agreeing contexts) 2082	-ence	S
+  out of run but kept (4 agreeing contexts) 2186	Angleterre	S
+  out of run but kept (7 agreeing contexts) 2250	Berlin	S
+  out of run but kept (15 agreeing contexts) 3018	-s	S
+  out of run but kept (24 agreeing contexts) 62	il	S
+  out of run but kept (4 agreeing contexts) 134	-ir	P
+  out of run but kept (4 agreeing contexts) 327	Majesté	P
+  out of run but kept (4 agreeing contexts) 546	-nt	P
+  out of run but kept (4 agreeing contexts) 1414	Saxe	S
+  out of run but kept (8 agreeing contexts) 1550	-t-	P
+  out of run but kept (12 agreeing contexts) 1560	une	S
+  dropped 1813	à	P -> T	(2 contexts)
+  dropped 2002	Poto-	P -> T	(4 contexts)
+  dropped 3146	évène-	S -> T	(6 contexts)
+  dropped 3303	Finckenstein	P -> T	(3 contexts)
+  dropped 116	in-	P -> T	(4 contexts)
+  dropped 141	-it	P -> T	(4 contexts)
+  dropped 434	mon	S -> T	(2 contexts)
+  dropped 501	n'est	S -> T	(3 contexts)
+  dropped 572	-lo-	P -> T	(6 contexts)
+  dropped 582	-noi-	P -> T	(2 contexts)
+  dropped 586	-som-	P -> T	(2 contexts)
+  dropped 804	-pport	P -> T	(4 contexts)
+  dropped 838	pré-	P -> T	(4 contexts)
+  dropped 888	pû	S -> T	(3 contexts)
+  dropped 1010	-cki	P -> T	(5 contexts)
+  dropped 1033	-r	P -> T	(3 contexts)
+  dropped 1051	-é	P -> T	(2 contexts)
+  dropped 1266	con-	P -> T	(2 contexts)
+  dropped 1331	très	P -> T	(2 contexts)
+  dropped 1350	Her-	P -> T	(7 contexts)
+  dropped 1371	-sse-	P -> T	(3 contexts)
+  dropped 1372	-ssi-	P -> T	(2 contexts)
+  dropped 1558	uns	P -> T	(2 contexts)
+  dropped 1562	usage	P -> T	(2 contexts)
+  dropped 1727	Vienne	P -> T	(3 contexts)
+lettered S/P codes 18; outside the initial letter of their neighbours (report only, not changed): 0: 
+KEY AFTER AUDIT codes (types) 975: S 215, P 201, T 507, N 52
+codes by where seen (top 12): v61=270, v5=192, v5+v61=108, own62+v5+v61=90, own62=78, P188+own62+v5+v61=68, own62+v61=59, P188=23, P188+v5+v61=22, own62+v5=20, P188+v61=19, P188+own62+v61=10
+against key v6.1 (871 codes): still present 869, no longer present 2 (1010sub3 2764); new codes 106 (S 3, P 12, T 82, N 9; with a letter under the group 20)
+status changed 104 (raised 95, lowered 9); S/P in v6.1 that are T or N now: 116(P->T) 141(P->T) 434(S->T) 572(P->T) 838(P->T) 888(S->T) 1558(P->T) 1813(P->T) 3146(S->T)
+values changed from v6.1 (normalised value differs): 39, of which S or P in v6.1: 4
+  1	v6.1 Cte/T	-> v6.2 -h-/P	other: cte
+  126	v6.1 inter-/T	-> v6.2 -joint/T	other: inter
+  260	v6.1 leurs/S	-> v6.2 leur/S	other: leurs
+  316	v6.1 -ble-/T	-> v6.2 -m/T	other: ble|u
+  430	v6.1 -nelle/T	-> v6.2 -miné/T	other: nelle
+  451	v6.1 moindre/T	-> v6.2 moins/P	other: moindre
+  481	v6.1 -en-/T	-> v6.2 -n/P	other: en|te
+  543	v6.1 -velle/T	-> v6.2 nouvelle/S	other: velle|velles
+  572	v6.1 -o-/P	-> v6.2 -lo-/T	other: o
+  588	v6.1 -pera/T	-> v6.2 -op-/T	other: pera
+  740	v6.1 par-/T	-> v6.2 parvenu/T	other: par
+  774	v6.1 plac-/T	-> v6.2 place/T	other: plac
+  804	v6.1 porter/T	-> v6.2 -pport/T	other: port|porter
+  834	v6.1 premi-/T	-> v6.2 premier/P	other: premi|premiere
+  1161	v6.1 respec-/T	-> v6.2 respecti-/T	other: respec
+  1166	v6.1 reste/T	-> v6.2 rester/T	other: reste
+  1254c	v6.1 -d/T	-> v6.2 sa-/P	other: 
+  1257	v6.1 saura/T	-> v6.2 saur-/T	other: saura
+  1351	v6.1 -du/T	-> v6.2 très/T	other: du|nant
+  1368	v6.1 -se-/T	-> v6.2 -s-/T	other: se|ssa
+  1444	v6.1 éven-/T	-> v6.2 -tu-/P	other: even
+  1506	v6.1 tout/P	-> v6.2 toute/P	other: tout
+  1534	v6.1 -t-/T	-> v6.2 trois-/T	other: t
+  1563	v6.1 -s/T	-> v6.2 -us/T	other: s
+  1703	v6.1 volont-/T	-> v6.2 volonté/P	other: volont
+  1717	v6.1 vues/P	-> v6.2 -vue/P	other: vues
+  2003	v6.1 a/T	-> v6.2 ap-/T	other: a
+  2007	v6.1 -sa-/T	-> v6.2 -at-/T	other: sa
+  2207	v6.1 -bus/T	-> v6.2 -bou-/T	other: bus
+  2284	v6.1 -scrire/T	-> v6.2 cri-/T	other: crimi|scrire
+  2436	v6.1 concili-/T	-> v6.2 consen-/T	other: 
+  2481	v6.1 conver-/T	-> v6.2 convers-/T	other: conver
+  2485	v6.1 cor-/T	-> v6.2 correspondance/T	other: cor
+  2786	v6.1 dépen-/T	-> v6.2 dépend-/T	other: depen
+  3012	v6.1 d'Etat/T	-> v6.2 El-/P	other: d'etat|mel
+  3123	v6.1 espér-/T	-> v6.2 espère/T	other: esper
+  3181	v6.1 fê-/T	-> v6.2 -fs-/T	other: fe
+  3304	v6.1 -berg/T	-> v6.2 -g/P	other: berg
+  3356	v6.1 grande/T	-> v6.2 grand/T	other: gran|grande
+codes with more than one value seen: 196 (S/P among them: 122)
