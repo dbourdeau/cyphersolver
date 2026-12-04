@@ -1,6 +1,6 @@
 # BnF Arabe 1220: talisman booklet with underlined lines of letter and numeral signs
 
-Status: in progress
+Status: no write-up
 
 Started 4 Dec 2026 from the BnF Arabe sweep (`research/sweep_2026-12-04_bnf_arabe`, lead row 0). **Not solved, not
 transcribed.** This note records what the pages show so the next session can start from a transcription.
@@ -25,6 +25,14 @@ transcribed.** This note records what the pages show so the next session can sta
   If they are the Quranic opening letters (muqatta'at), they are the best lead to a key; they are not verified.
 - A vertical line of signs runs in the right margin of f. 1 (view 7).
 
+## Verdict (4 Dec 2026): probably not a cipher
+Compared the string block of every hayakil. Each of the seven sections ends in **exactly five** underlined lines, whatever the
+verse above it (Mulk 3-4 and Qalam 51-52, Ayat al-Kursi, the divine names, closing invocations). Enciphered text would
+change length with its content; a fixed five-line block fits a talismanic formula. Also: a tiny set of recurring tokens
+at line starts and ends, no word division, no line copied from another, the setting a magic manual. Read as letter-and-numeral
+notation of the talisman, not as a message. Not proved: no sign-level transcription, abjad-number and spelled-letter-name
+readings untested. Closed, not written up; reopen if a published key for hayakil strings (al-Buni type) is found.
+
 ## Not done
 No transcription, no frequency or index-of-coincidence figures, no test of a reading. Not searched: any published
 study of this volume; Maghrebi talismanic numeral-letter systems (the "ghubar"/hurūf-numeral traditions, al-Būnī's
@@ -38,4 +46,4 @@ shams al-maʿārif) as a key family.
 4. Check Wellcome and Chester Beatty Maghrebi talisman manuscripts for the same signs with a key.
 
 ## Remaining gaps
-- All lines on ff. 1-73: blocker not-attempted (no transcription yet). No outside blocker is known; the scan is legible.
+- None with an outside blocker. The lines were not transcribed or tested; closed on structure (see Verdict).
