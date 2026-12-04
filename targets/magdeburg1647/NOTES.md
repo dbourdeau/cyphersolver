@@ -656,3 +656,40 @@ counts. Not checked here: the images (LASA licence; none filed) and the draft re
 Note for the write-up: these read shares count draft-confirmed letter repairs as read (the 14 Nov convention of this
 folder, also behind f.101's 0.973); under the 16 Nov 2026 rule a corrected letter is a hole, so that convention should be
 stated on the page.
+
+## Person's check (4 Dec 2026)
+
+Recorded by Claude (AI agent) for Malcolm McBratney. The person is Malcolm McBratney, project owner and the contributor of
+record of PR #1223; he is not independent of the second pass and his look was not blind. Nothing below changes a figure or
+a class: the maintainer re-grades.
+
+**What was asked.** The maintainer review of 3 Dec 2026 (round 5, merged with PR #1223 via #1225) graded the reading of a
+leading glyph as an insertion mark probable at both places it occurs, and said a person's check of those two glyphs on
+frames 8 and 11 would settle it. The two calls are:
+
+| slip | frame | cipher word | call | word | file |
+|---|---|---|---|---|---|
+| f.5 | 8 (line 3) | `fhnel` | first glyph is the insertion mark (a dot and a long stroke), not cipher f; `hnel` read undt (n for f) | undt | `units/f5_ledger_SP2.tsv`, `readings/f5_SP2.md` |
+| f.6v ("f.7") | 11 left | `fotdrqu` | first glyph is the insertion mark (a dot and a long stroke), not cipher f; `otdrqu` = gleich | gleich | `units/f7_ledger_SP2.tsv`, `readings/f7_SP2.md` |
+
+**What the person said.** Malcolm McBratney, in chat on 4 Dec 2026 at 13:45-13:47 Brisbane time (03:45-03:47 UTC), after
+looking at the two disputed glyphs on frames 8 and 11: "I've read it and they are fine proceed on that basis". That is
+his statement in full; it confirms both calls as made. It does not cover lieffe (f.5), which rests on the Nr. 529 draft,
+not on frames 8 or 11, and stays probable.
+
+**What each page becomes if the maintainer accepts the two calls as sure** (one unit gained on each page; bar = ceil(0.95 n)):
+
+| doc | measure | figure of record (3 Dec) | with the call accepted | bar | against the bar |
+|---|---|---|---|---|---|
+| f.5 | cipher words | 51/54 = 0.9444 | 52/54 = 0.9630 | ceil(0.95 x 54) = ceil(51.3) = 52 | 52 = 52: meets the bar, no unit to spare |
+| f.5 | with 4 name signs as units | 55/58 = 0.9483 | 56/58 = 0.9655 | ceil(0.95 x 58) = ceil(55.1) = 56 | 56 = 56: meets the bar, no unit to spare |
+| f.6v | cipher words | 77/82 = 0.9390 | 78/82 = 0.9512 | ceil(0.95 x 82) = ceil(77.9) = 78 | 78 = 78: meets the bar, no unit to spare |
+| f.6v | with 10 name signs as units | 87/92 = 0.9457 | 88/92 = 0.9565 | ceil(0.95 x 92) = ceil(87.4) = 88 | 88 = 88: meets the bar, no unit to spare |
+
+Arithmetic: 51 + 1 = 52, 52 / 54 = 0.96296; 55 + 1 = 56, 56 / 58 = 0.96552; 77 + 1 = 78, 78 / 82 = 0.95122;
+87 + 1 = 88, 88 / 92 = 0.95652. With lieffe also accepted (not asked here) f.5 would be 57/58.
+
+**What stays as it is.** The share is only one of the read-bar conditions; the other f.5 and f.6v holes (`bre` on f.5;
+`apdefl`, `cerltd`, the second `qgfdn` and `ugf` on f.6v) and their blockers are unchanged (see "Remaining gaps (SP2)").
+`profile.json` keeps class, states, read_share and reading reviews as the maintainer set them on 3 Dec; one solution step
+records this check. The target stays in progress either way (the other slips are far below the bar).
