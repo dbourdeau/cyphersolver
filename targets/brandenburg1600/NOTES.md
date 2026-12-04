@@ -39,11 +39,11 @@ and hashes are in the contributor's working folder (not in this PR).
 - `texts/ps4978_signs.txt`, `texts/ps4978_decryption.txt`, `texts/ps4978_reading.md`.
 
 ## Transcription doubts
-- a / r: fused in the transcription (code `w`); 18 cases chosen by sense (8 r, 10 a). 6 r checked on the blind plate (below).
-- h (`H`, 6 cases): matched to the key by shape after the key was read; 4 checked on the plate.
-- l12b first sign (`A`): fragile; could be the key's w (arrow) or u (arrow with a cross-bar). On the plate: picked as A (the key's f).
-- l03b last sign (`p`): fragile, pi or A. On the plate: picked as pi (m).
-- l01 second sign (`u`): read as the key's null h (not on the plate).
+- a / r (code `w`, 18 cases) - read: 8 r, 10 a, chosen by sense; checked: image, decode; the frozen transcription fused the two signs, so decode.py prints (a|r); 6 r checked on the blind plate (all long bar), one a (in "lande") was a hidden control and passed; the 2 r of the repeated Franckreich and the other a were not plated.
+- h (`H`, 6 cases) - read: the key's h (struck m); checked: image, decode; matched to the key by shape after the key was read, 4 confirmed on the blind plate (ehelich end, Franckreich line 3, anheim, solchs); the first h of ehelich and the h of Franckreich on line 8 were not plated and stay probable.
+- l12b first sign (`A`) - read: "w" of "wir" by sense; checked: image, decode; fragile, the key's w (arrow) or u (arrow with a cross-bar); on the plate it was picked as A (the key's f), so the letters give "fir" and "wir" stays probable by sense.
+- l03b last sign (`p`) - read: m (pi) in "anheim"; checked: image, decode; fragile, pi or A; picked as pi on the blind plate: sure.
+- l01 second sign (`u`) - read: the key's null h (the key lists h among the nulls); checked: image, decode; not on the plate; a null, so no letter depends on it.
 
 ## Blind shape plate brandebourg-0112 (rule written and hashed 1 Dec 2026, 13:01 CET, before the thumbnails and the answers)
 Rule (contributor's working folder, `planche-0112/REGLE-SELECTION.md`, sha256 82d85797f730842df92c8d5c74dfabbc63a57498f3fa7ed74ea78086120d2474;

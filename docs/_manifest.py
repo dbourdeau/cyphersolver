@@ -327,6 +327,11 @@ PAGES = [
          quote='&ldquo;Los de la se&ntilde;ora princesa veo tan bien ataviados que mas no pense ver&rdquo;',
          rights='Archivo General de Simancas, via PARES (Ministerio de Cultura).'),
 
+    dict(slug='brandenburg1600', footer_date='December 2026', label='Joachim Friedrich, postscript', year='1598 or 1603', y=1600, place='Brandenburg &rarr; his uncle and brother-in-law', st='partial', stt='read in part',
+         title='Elector Joachim Friedrich of Brandenburg, a postscript with 17 cipher words (1598 or 1603)',
+         blurb='One sheet in the Jülich-Berg files (Landesarchiv NRW, Jülich-Berg II 4978), catalogued only as a partly ciphered postscript of about 1600. Brice Dudout, with Claude, found its key on a sheet of Cleves-Jülich keys in the same archive (Jülich-Berg II 1938), chosen by a pre-registered rule, and read all 17 cipher words in their German context: the Elector urges his uncle and brother-in-law to leave France after the wedding and have his councillors at Regensburg excuse the journey to the Emperor. Under 300 cipher letters, so a partial reading explained; 14 of 17 words are sure after a blind shape plate. The finding aid&rsquo;s description of the key files was wrong. Contributed by Brice Dudout.',
+         quote='&ldquo;das e. l. nit unterlassen wollen, ihren Rethen, die sie zu Regenspurg haben, bevelch zugeben&rdquo;',
+         rights='Landesarchiv NRW, Abteilung Rheinland, Jülich-Berg II (AA 0031) Nr. 4978; no image reproduced here'),
     dict(slug='aerssen1601', label='Aerssen to Oldenbarnevelt', year='1601', y=1601, place='Paris', st='partial', stt='key from adjacent plaintext · partial',
          title='Aerssen to Oldenbarnevelt, 25 May 1601',
          blurb='Key rebuilt from contemporary sibling decipherments. The 25 May passage has 59 of 61 tokens attested; the 2 June sibling has 9 of 11. Two names in May remain open, one conjecturally Essex. List A now supplies key evidence and is not a clean holdout.',
@@ -1964,6 +1969,11 @@ PAGES = [
          blurb='Twenty-five DECODE records from Sloane MS 3188, catalogued as ciphertexts with no decipherment, are a 17th-century reader&rsquo;s notes on John Dee&rsquo;s spirit diaries and writings. They are in English stroke shorthand with names and dates in longhand. Not a cipher; the shorthand system is not yet identified.',
          quote='&ldquo;Actio 4 &hellip; Uriel als Nariel&rdquo;',
          rights='British Library, via DECODE R8506'),
+    dict(slug='birsen1701', footer_date='December 2026', label='Treaty of Birsen 1701', year='March 1701', y=1701.18, place='Birsen &rarr; Copenhagen (Danish copy)', st='partial', stt='read in part',
+         title='Treaty of Birsen between Peter I and Augustus II, March 1701: the Danish chancery&rsquo;s cipher copy',
+         blurb='A German alliance treaty of Tsar Peter I and King Augustus II against Sweden, copied in ten numbered sections in cipher in the Danish chancery (Rigsarkivet, TKUA unit 260610), read with a nomenclator found in the same unit. Brice Dudout, with Claude, transcribed the cipher and the key, first tried the other keys of the unit under a pre-registered rule, and checked the ten sections against the printed Russian text. One page, image 259, is counted: 149 of 176 words sure on the independent count (85%; the reader&rsquo;s own count of the same page is 91%), and it was not blind. The date of the copy and one clause of &sect; 9 differ from the print. Contributed by Brice Dudout.',
+         quote='&ldquo;alle dero Troupen und Kriegsbereitschafft einig und allein dahin anzuwenden, das der Crohn Schweden &hellip; aller ersinnliche Abbruch geschehen&rdquo; &middot; treaty of Birsen, &sect; 7',
+         rights='Rigsarkivet, Copenhagen, TKUA Alm. del 3 nr. 112; no image reproduced here'),
     dict(slug='prussia1702', label='A lesson in cipher (Blenheim)', year='1702&ndash;23', y=1702, place='Add MS 61575', st='found', stt='not a cipher',
          title='A thank-you note for lessons in cipher',
          blurb='Add MS 61575 f. 95, catalogued on DECODE as a numerical cipher of a Prussian king, holds no numbers. It is seven lines of cleartext French, spelled by ear, thanking someone for teaching the writer to write in cipher. Transcribed in full; writer and recipient unidentified.',
@@ -3761,6 +3771,8 @@ IMAGES['blaufeldt1646'] = ('blaufeldt1646_lead.jpg', 'The cipher lines of inv. 2
 IMAGES['fuensalida1688'] = None
 IMAGES['binasco1592'] = None
 IMAGES['heinsberg1469'] = None
+IMAGES['birsen1701'] = None
+IMAGES['brandenburg1600'] = None
 IMAGES['vind1647'] = ('vind1647_lead.jpg', 'The riddle heading &ldquo;Mitto tibi navem sine prora puppique&rdquo; and the first four cipher lines', 'Rigsarkivet, Copenhagen, TKUA, Almindelig del 3 nr. 112 &ldquo;Chiffer&rdquo;, Arkivalieronline unit 260610, image 126 (right-hand leaf)')
 IMAGES['juel1647'] = ('juel1647_lead.jpg', 'Register p. 5: the first nine lines of the run of numbers in the entry to the chancellor of 20 November 1647', 'Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ekstraktprotokol 1647-49, Arkivalieronline unit 261585, image 5 (p. 5)')
 IMAGES['hopken1740'] = ('hopken1740_lead.jpg', 'The start of the bare cipher copy of the comte de Castellane\'s letter, image 49: the heading row and the first rows', 'Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/27, image 49 (R0003636_00049), via Riksarkivet IIIF')

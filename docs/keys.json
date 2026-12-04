@@ -5926,6 +5926,38 @@
    "by": "Brice Dudout (with Claude)",
    "year": 1865,
    "note": "About 25 private signs for the German letters with a few homophones (e = dot, a = +, t = double-barred T, l = o, n = oo, m = ooo). Recovered from the right page and the names, frozen, and validated once on the held-out part of the left page: lex 0.8533 against a best control of 0.4348 (targets/becker1865/verification/key_v1.tsv)."
+  },
+  {
+   "id": "k-tkua260610-s",
+   "label": "Nomenclator S of the Danish chancery, Rigsarkivet TKUA Alm. del 3 nr. 112 'Chiffer' (unit 260610), key images 230-232",
+   "kind": "archive key",
+   "by": "Danish chancery",
+   "year": null,
+   "note": "German-French nomenclator: codes 2-29 letters, 37-235 names, 236-989 syllables and words, plus two rows of letter signs per letter. Transcribed from the images here (1041 code rows and 23 sign rows) and corrected in 49 places; 12 values were decided with the help of the cipher text of the Birsen copy, and 324 of the 989 code values are Kurrent word readings marked probable. The profile credit dates it c. 1686-1697; not checked here. targets/birsen1701/key.tsv."
+  },
+  {
+   "id": "k-tkua260610-tuxen",
+   "label": "Kapt. A. Tuxen's key reconstruction in TKUA unit 260610 (images 087/088/091)",
+   "kind": "archive key",
+   "by": "Kapt. A. Tuxen",
+   "year": null,
+   "note": "Tried on the Birsen copy under a pre-registered rule and failed at the coverage step (40.9 % of the frequent codes). Negative result kept in targets/birsen1701/."
+  },
+  {
+   "id": "k-tkua260610-303",
+   "label": "Key of TKUA unit 260610, images 303-304",
+   "kind": "archive key",
+   "by": "",
+   "year": null,
+   "note": "Tried on the Birsen copy under the same pre-registered rule and failed at the coverage step (58.6 % of the frequent codes)."
+  },
+  {
+   "id": "k-juelichberg1938-bl13",
+   "label": "Cleves-Jülich chancery alphabet, Jülich-Berg II 1938, Bl. 13 (simple alphabet, duplices, nulls)",
+   "kind": "archive key",
+   "by": "Cleves-Jülich chancery",
+   "year": null,
+   "note": "Undated sheet in a bundle of keys of the 1530s-40s (the only explicit date in the bundle is 27 March 1537, on Bl. 2); no nomenclator. It covers 17 of the 19 sign types of the postscript Jülich-Berg II 4978, the other alphabets 9 or fewer. LAV NRW Abt. Rheinland, view AA_0031_01938_0014. targets/brandenburg1600/key.tsv."
   }
  ],
  "links": [
@@ -9672,6 +9704,18 @@
    "target": "becker1865",
    "how": "rebuilt from",
    "note": "recovered from the training portion of the page and validated once on the held-out passage (0.8533 against a best control of 0.4348)"
+  },
+  {
+   "key": "k-tkua260610-s",
+   "target": "birsen1701",
+   "how": "adapted",
+   "note": "key S transcribed from the images of the same archive unit and corrected in 49 places, 12 of them with the help of the cipher text of the copy; only image 259 was held out"
+  },
+  {
+   "key": "k-juelichberg1938-bl13",
+   "target": "brandenburg1600",
+   "how": "read unchanged",
+   "note": "values from the key sheet, except the h (the key's struck m, matched by shape) and one null; picked by a pre-registered sign-coverage rule and applied in one pass"
   }
  ],
  "sources": [
@@ -12834,6 +12878,16 @@
    "key": "k-todenwarth1643a",
    "target": "todenwarth1643b",
    "note": "table A does not fit the letter of 22 November: 7 = t in A but 7 = s in B"
+  },
+  {
+   "key": "k-tkua260610-tuxen",
+   "target": "birsen1701",
+   "note": "fails the pre-registered coverage step: 40.9 % of the frequent codes"
+  },
+  {
+   "key": "k-tkua260610-303",
+   "target": "birsen1701",
+   "note": "fails the pre-registered coverage step: 58.6 % of the frequent codes"
   }
  ]
 }

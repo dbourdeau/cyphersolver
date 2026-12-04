@@ -43,23 +43,19 @@ Brice Dudout with Claude (Opus 5.5 agents), 1 Dec 2026. Status: **read in part**
   (output of decode.py), texts/a2_reading.md (German reading, English translation, notes, count).
 
 ## Transcription doubts
-- The sign transcribed "9" covers three shapes: the digit 9, a g-like sign, and a barred q (D). 19 isolated "9" re-read on the image:
-  13 barred q, 6 g. In keinerley and Parthey (254R-L16/L17) the sign is not a D but the barred ♀ = Y (blind plate, see below): both words sure.
-- Re-readings made AFTER the printed text was seen, so not blind: 256-L20 "630" (frozen: 600), 254R-L25 "7?6", 260D-L13 "21?", 255D-L27 "43?".
-  Three of them were then settled blind on the plate (below): 254R-L25 = 776 (as frozen), 260D-L13 = 213, 255D-L27 = 435. 256-L20 was not
-  settled (thumbnail badly framed) and stays doubtful: "6?0", 630 "oder" or 600 "meldung".
-- Inside the counted image 259, three re-readings were also made AFTER the print was seen (not blind): 259-L10 the illegible group `[?]`
-  read as a struck-through group (Republic), 259-L24 "9" = D (Feldzugs), 259-L28 "9" = U (vertrauliche); 259-L13 was re-read too, without
-  effect. They make these 3 words "sure" in the reader's count; decode.py does not apply them.
-- Mediator in § 9 (260G-L21): the frozen transcription has 158* (Cologne, doubtful), so decode.py outputs `158=[Chur-]Cöllnisch*`. On the
-  blind plate the third digit was read 3: 153 "[Chur-]Brandenburgisch", as in the print. The reading now has {[Chur-]Brandenburgische} read
-  on the image (probable), no longer a restoration from the print.
-- Digits under stains: 254R-L25, 259 ([Est]land, [glück]licher).
-- Blind shape plate (Brice Dudout, 1 Dec 2026): 10 targets + 3 hidden controls, scoring rule hashed before the thumbnails (our
-  planche-birsen-0112, answers SHA-256 fb63cdf3…). Controls 3/3. Results: 153 (Brandenburg) read; 435 "fe" (ohngefehr, probable) read;
-  776 "secours" (frozen) confirmed; 213 "sechsten" confirmed (the date gap with the print stays); 607 "nichts" stays; 289 and 798 confirmed
-  as written (slips for 287 "biß" and 799 "theil" kept); both "9" signs of 254R-L16/L17 = barred ♀ = Y (keinerley, Parthey sure);
-  630/600 not decided ("cannot tell", remark: badly framed) — no second plate on the same target. No count was changed (one measure only).
+- "9" (19 isolated signs; 254R-L16/L17 and others) - read: 13 barred q (D), 6 g; in keinerley and Parthey (254R-L16/L17) the barred ♀ = Y; checked: image, decode; the 19 were re-read on the image, the two of 254R-L16/L17 settled on the blind plate (decode.py still prints `9=C` there; the reading carries the plate result); no independent transcription; both words sure.
+- 256-L20 "6?0" (§ 6) - read: unresolved, 630 "oder" or 600 "meldung" (frozen: 600); checked: image, decode; the re-reading "630" was made after the printed text was seen (not blind) and the blind plate's thumbnail was badly framed ("cannot tell"); no second plate on the same target; stays doubtful.
+- 254R-L25 "7?6", 260D-L13 "21?", 255D-L27 "43?" - read: 776 "secours", 213 "sechsten", 435 "fe" (ohngefehr, probable); checked: image, decode; re-readings made after the print was seen (not blind), then settled blind on the plate (776 as frozen, 213 and 435 confirmed); the date gap with the print stays.
+- 259-L10 `[?]`, 259-L24 "9", 259-L28 "9" (inside the counted image) - read: a struck-through group (Republic), D (Feldzugs), U (vertrauliche); checked: image, decode; re-readings made after the print was seen (not blind), not applied by decode.py; counted sure in the reader's count and probable in the independent count; 259-L13 was re-read too, without effect.
+- 260G-L21 mediator in § 9 (frozen 158*) - read: 153 "[Chur-]Brandenburgisch"; checked: image, decode; blind plate: the third digit is 3; decode.py still prints `158=[Chur-]Cöllnisch*`; the print also has Brandenburg; probable (read on the image).
+- ♀ (255D-L06 twice, 255D-L16) - read: one bar = Y, two bars = Z; checked: image, decode; blind plate; the frozen transcription writes ♀ without counting the bars, so decode.py prints `♀=z?`; applied in the reading only.
+- digits under stains (254R-L25; 259 [Est]land and [glück]licher) - read: restored or probable, marked [ ] in the reading; checked: image, decode; the stained digits cannot be read, the letters are supplied by sense and the decoded neighbours (the raw decoding of [Est]land already gives e-st-land); stay marked.
+
+Blind shape plate (Brice Dudout, 1 Dec 2026): 10 targets + 3 hidden controls, scoring rule hashed before the thumbnails (our
+planche-birsen-0112, answers SHA-256 fb63cdf3…). Controls 3/3. Results: 153 (Brandenburg) read; 435 "fe" (ohngefehr, probable) read;
+776 "secours" (frozen) confirmed; 213 "sechsten" confirmed (the date gap with the print stays); 607 "nichts" stays; 289 and 798 confirmed
+as written (slips for 287 "biß" and 799 "theil" kept); both "9" signs of 254R-L16/L17 = barred ♀ = Y (keinerley, Parthey sure);
+630/600 not decided ("cannot tell", remark: badly framed) — no second plate on the same target. No count was changed (one measure only).
 
 ## Count of image 259 (our count)
 Image 259 (L01-L28: § 7 and the beginning of § 8) is the only counted portion: chosen in the pre-registration before the key
