@@ -16285,62 +16285,6 @@
    "repository": "viersen"
   },
   {
-   "id": 611,
-   "counted": true,
-   "year": 1864,
-   "date": "ca. 1865",
-   "title": "Marie Becker née Maurer, a letter in Geheimschrift",
-   "correspondents": "Marie Becker → acquaintance",
-   "place": "Darmstadt",
-   "language": "German",
-   "region": "Germany",
-   "period": "1801-1900",
-   "shelfmark": "Stadtarchiv Darmstadt, 45/57 (Landsberg) Nr. 23",
-   "folio_note": "record dates the letter ca. 1865; Marie Becker nee Maurer (1828-1897), Landsberg family papers",
-   "cls": "C",
-   "status": "Finding aid as quoted. Not digitised.",
-   "why": "Private cipher letter.",
-   "importance": 1,
-   "solvability": 2,
-   "difficulty": 2,
-   "score_note": "Scored from the archive description during the Oct 2026 Archivportal-D sweep (research/archivportal_d/); not viewed",
-   "verify": "Ask Stadtarchiv Darmstadt.",
-   "links": [
-    {
-     "label": "45/57 Nr. 23",
-     "href": "https://www.archivportal-d.de/item/ZRO6NRWGV5FM4G2AZKCBPPO3RF5BYSDX"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Archivportal-D sweep",
-   "prior_art": "open (checked 26 Oct 2026: known.py, quick web search).",
-   "ark": "",
-   "scored": "sweep",
-   "access": "archive",
-   "access_note": "not online (backfilled 28 Oct 2026 from the entry: 'Brief in Geheimschrift' Finding aid as quoted. Not digitised. Ask Stadtarchiv Darmstadt. open (checked 26 Oct 2026: kno...)",
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L19",
-    "seen": {
-     "kind": "not online",
-     "where": "Archivportal-D record page opened in Chrome 2 Nov 2026: https://www.archivportal-d.de/item/ZRO6NRWGV5FM4G2AZKCBPPO3RF5BYSDX (Stadtarchiv Darmstadt 45/57 Nr. 23)",
-     "extent": "one letter, ca. 1865; no digital object",
-     "cipher": "Archive's description: 'Marie Becker, geb Maurer (1828-1897) an sonstige Bekannte - 1 Brief. Enthaelt: Brief in Geheimschrift'. Not online."
-    },
-    "prior_art": {
-     "decode": "known.py (repo ledgers incl. the DECODE harvest) has no DECODE record for this shelfmark or these correspondents, and web searches for the series plus decipher found no DECODE page",
-     "tomokiyo": "web searches (series + decipher, correspondents + cipher) returned no Tomokiyo/cryptiana page for these correspondents",
-     "lasry": "no Lasry publication or DECODE key found for this file in the web searches; nothing in the repo ledgers",
-     "edition": "no edition found",
-     "literature": "searches (Marie Becker Maurer Darmstadt Geheimschrift; Erika Landsberg Nachlass) found only the Landsberg family holding; no cipher study"
-    },
-    "key_check": "No key held; a private letter, probably a simple substitution or alphabet; no key described.",
-    "duplicates": "known.py run on the shelfmark and correspondents: hits only this catalogue entry itself (catalogue.json, CATALOGUE.md, research/archivportal_d/candidates.json); no other catalogue row, no DECODE record, no key file for this series",
-    "verdict": "open"
-   },
-   "repository": "stadtda"
-  },
-  {
    "id": 612,
    "counted": true,
    "year": 1942,
@@ -65053,64 +64997,6 @@
     "verdict": "open"
    },
    "repository": "estense"
-  },
-  {
-   "id": 2191,
-   "counted": true,
-   "year": 1633,
-   "date": "23/13 Sept 1633, received 22 Oct",
-   "title": "Menzel → Maximilian I of Bavaria, Hamburg 23/13 Sept 1633, mostly in cipher, 'Auflösung' missing",
-   "correspondents": "Menzel → Maximilian I of Bavaria",
-   "place": "Hamburg",
-   "language": "unknown",
-   "region": "Germany",
-   "period": "1611-1650",
-   "shelfmark": "Cited by Bierther as 'Tom 221 fol. 83-84' (presumably Bayerisches Hauptstaatsarchiv, Munich; 'Tom' is not resolved in the snippets)",
-   "folio_note": "fol. 83-84; the enclosure Bierther discusses is fol. 85-86.",
-   "cls": "C",
-   "status": "Bierther, Briefe und Akten N.F. II/8 (1982), p. 405, a note near Nr. 238, read from Google Books snippets only: 'mit Schreiben Menzels, Hamburg, 23./13. Sept. 1633, präs. 22. Okt. (A. ebenda fol. 83-84, größtenteils in Chiffre, deren Auflösung jedoch fehlt; ein Resümee Richels in Geheimer Rat 195 Konv. ... Kschw 5988/3 fol. 15)'. The enclosure is a list of peace conditions that Bierther matches to the Dresden points. Richel's summary suggests the Munich court could read the letter in 1633. Not the same as lead 2183, though that letter is dated the day this one arrived.",
-   "why": "A mostly enciphered report from Hamburg to Maximilian on peace terms in 1633. The editor found no decipherment with it, but a contemporary summary survives as a check on any reading.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Scored from the Bierther snippets, 4 Nov 2026; ciphertext not seen",
-   "verify": "Open Bierther p. 405 in a library copy, resolve 'Tom 221' and order fol. 83-84 and Richel's summary from the archive. Identify Menzel and look for his cipher in Munich.",
-   "links": [
-    {
-     "label": "Bierther II/8 on Google Books (snippets only)",
-     "href": "https://www.google.com/books?id=eEPWsb6K5vEC"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Found in the Nov 2026 leads review (batch c25, while searching Bierther for lead 2183)",
-   "prior_art": "Bierther (1982) says the decipherment is missing and cites a contemporary summary by Richel; no other search made yet (4 Nov 2026). known.py 'Menzel': no hits",
-   "needs_archive_scan": "yes",
-   "access_note": "Bayerisches Hauptstaatsarchiv, Munich (Kurbayern Äußeres Archiv, Dreißigjähriger Krieg Tom. 221, fol. 83-84, as cited by Bierther; not online). DDB/Archivportal-D, which carries the BayHStA records, answered with a proof-of-work bot check on 16 Nov 2026 (needs Chrome).",
-   "vetting_note": "Ciphertext not seen and Bierther not opened beyond snippets. This pass: books.google.com in-volume search for eEPWsb6K5vEC (Menzels Hamburg Chiffre) was stopped by Google's unusual-traffic CAPTCHA, HathiTrust was a bot check earlier, De Gruyter Brill is purchase-only; three web searches (Menzel Hamburg 1633 with Maximilian and Bierther II/8; Chiffre and Auflosung; 'Tom.' at Hauptstaatsarchiv Munchen) found no identification of Menzel, no resolution of 'Tom 221' and no decipherment or study. The only evidence remains Bierther's note (p. 405: 'groesstenteils in Chiffre, deren Aufloesung jedoch fehlt', Richel's Resumee in Geheimer Rat 195), an editor's description of the original, not a scan or archive record. Unblock: Bierther II/8 p. 405 in a library copy, or a Munich finding aid for the shelfmark.",
-   "ark": "",
-   "access": "archive",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-16",
-    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
-    "seen": {
-     "kind": "not online",
-     "where": "No image and no archive record could be opened. The description is the editor's, in Bierther, Briefe und Akten zur Geschichte des Dreißigjährigen Krieges N.F. II/8 (1982), p. 405, in a note near Nr. 238. It was read in Google Books snippets in an earlier pass (id eEPWsb6K5vEC). On 16 Nov 2026 the Google Books gdata feed (google.com/books/feeds/volumes?q=Menzels+Chiffre+Auflösung) returned both Google copies of the volume, and copy HPIVNCmjZHEC links the hit to pg=PA405. That confirms the page, but the feed gave no snippet text.",
-     "extent": "fol. 83-84, a letter of Menzel from Hamburg, 23/13 Sept 1633, received 22 Oct. Per the editor it is mostly in cipher. Its enclosure (fol. 85-86, a list of peace conditions matched by Bierther to the Dresden points) is discussed by the editor and appears not to be in cipher. The number of cipher groups is unknown.",
-     "cipher": "The editor's description: 'A. ebenda fol. 83-84, größtenteils in Chiffre, deren Auflösung jedoch fehlt; ein Resümee Richels in Geheimer Rat 195'. So the original survives, mostly in cipher, and no decipherment is filed with it. The cipher system is not known."
-    },
-    "prior_art": {
-     "decode": "known.py on 'Menzel', 'Tom 221' and 'Richel' (16 Nov 2026) finds only this lead and its earlier vetting files. Menzel hits elsewhere concern an unrelated Saxon copyist of 1752-56, and Richel hits are all Richelieu. No DECODE record for a Menzel or Hamburg 1633 letter to Maximilian is in the local DECODE dumps.",
-     "tomokiyo": "Tomokiyo's unsolved list (cryptiana unsolved.htm, fetched 15 Nov 2026) was searched for Menzel, Hamburg and 1633. Menzel and Hamburg have no hit; the two 1633 hits are Ferdinand III and Sabran, both unrelated.",
-     "lasry": "Lasry's list (cryptiana GL.htm, fetched 15 Nov 2026) was searched for Menzel, Hamburg and 1633, with no hit for any of them.",
-     "edition": "Bierther's edition (Briefe und Akten N.F. II/8) is the only print. The editor states that the decipherment is missing and points to Richel's résumé in Geheimer Rat 195 (Kschw 5988/3 fol. 15). The edition does not print a decipherment. Whether it prints the résumé's content could not be read: the volume is snippet-only, and De Gruyter Brill sells it.",
-     "literature": "Earlier passes ran three web searches (Menzel Hamburg 1633 Maximilian Bierther; Chiffre Auflösung; 'Tom.' at the Hauptstaatsarchiv) and found nothing. This pass ran a web search on the BayHStA citation 'Dreißigjähriger Krieg Tom.', which showed DDB records of Kurbayern Äußeres Archiv carrying that Zusatzklassifikation with Pars numbers. It found no study or decipherment of the Menzel letter."
-    },
-    "key_check": "No key for Menzel's correspondence with Munich is known in the repo, on DECODE or in print. The ciphers of the Bavarian chancery of 1633 are not in the catalogue. Richel's contemporary résumé (BayHStA Geheimer Rat 195, Kschw 5988/3 fol. 15) can serve as a content crib, and it proves the court could read the letter in 1633.",
-    "duplicates": "known.py on the correspondents, the date and the shelfmark finds no other lead or catalogue entry. Lead 2183 is a different letter, dated the day this one arrived (22 Oct 1633); it is related in time but not a duplicate.",
-    "verdict": "open"
-   },
-   "repository": "bayhsta"
   },
   {
    "id": 2192,

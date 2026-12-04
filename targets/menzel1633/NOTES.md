@@ -72,6 +72,16 @@ The widow of the Winter King, Elizabeth Stuart, has written to the King of Denma
 
 These events have not been checked against the literature beyond what is said above.
 
+## Transcription doubts
+
+Two passes from the scans (A by the main agent, B blind); 5 real disagreements were settled at x2 magnification (validation/ARBITRAGE.tsv). Doubtful digits are marked {x} in transcription.txt.
+- last digit of 27212/27217 (f. 83v L04, word "zu{e}") - read: probable e (2 or 7, the first kept); checked: image (x2, arbitration of A and B), decode (the word reads "zue"); stays probable.
+- one digit in each of 6 more words (bayerisch{e}, {e}rtheilen, di{e}se, {ch}ere, wolt{e}, w{e}serstrom) - read: as decoded, probable; checked: image (both passes read the digits from the scans, the mark is kept where a pass was unsure), decode (each word reads as German with the digit), transcription (pass B blind); not enlarged again after decoding.
+- line ends of f. 83v (22 restored words) - read: restored from the clear context; checked: image (digits lost or cut in the gutter, where pass B read further than A its digits are kept as probable), decode; stay restored, a flat view of the margin is needed.
+- group "14" (f. 83r L21) - read: unresolved (perhaps "ad" in "ad referendum"); checked: image, decode (the key gives no "ad"), transcription (A and B agree on the digits).
+- group "167" (f. 83v L35) - read: unresolved; checked: image, decode (no value fits), transcription.
+- number 22 (a rare unit inside run-together groups) - read: no value; checked: image, decode (no letter fits), transcription; rare unit.
+
 ## Remaining gaps
 
 - f. 83v, 22 words at the line ends, restored from context, lost or cut in the gutter - blocker: needs-physical-access; a flat view of the inner margin has been requested from the BayHStA

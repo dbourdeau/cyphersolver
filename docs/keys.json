@@ -5910,6 +5910,22 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1759,
    "note": "Rule rebuilt from the decipherment of the time in the margin of Prideaux's letter of 8 June 1759 (WO 34/46B pp. 253-254), then passed two frozen tests (0.891 on Prideaux's second passage, 0.814 on Amherst's letter of 29 June, phase chosen per line). targets/amherst1759/key.tsv."
+  },
+  {
+   "id": "k-dudout-menzel1633",
+   "label": "Menzel's number cipher to Maximilian I of Bavaria, 1633, rebuilt by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1633,
+   "note": "Simple letter substitution by numbers of one or two digits run together inside each word (1 or 2 = a, 20 = o, 5 = c, 12 = h, 15 = s, 7 = e, 18 = n; 22 unresolved). Recovered from ff. 83r-83v of BayHStA KAeA 2451 with the clear context, frozen, then measured once on the 30 cipher words of f. 84r: 0.733 against a bar of 0.85, not validated (targets/menzel1633/key.tsv)."
+  },
+  {
+   "id": "k-dudout-becker1865",
+   "label": "Sign alphabet of a schoolgirls' club's statutes, Darmstadt 1865, recovered by Brice Dudout",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude)",
+   "year": 1865,
+   "note": "About 25 private signs for the German letters with a few homophones (e = dot, a = +, t = double-barred T, l = o, n = oo, m = ooo). Recovered from the right page and the names, frozen, and validated once on the held-out part of the left page: lex 0.8533 against a best control of 0.4348 (targets/becker1865/verification/key_v1.tsv)."
   }
  ],
  "links": [
@@ -9644,6 +9660,18 @@
    "target": "amherst1759",
    "how": "rebuilt from",
    "note": "rebuilt from the margin decipherment of Prideaux's passage 1 and applied to Amherst's letter of 29 June 1759, with the phase taken per line"
+  },
+  {
+   "key": "k-dudout-menzel1633",
+   "target": "menzel1633",
+   "how": "rebuilt from",
+   "note": "recovered from the cipher and clear context of ff. 83r-83v; the registered test on f. 84r failed (0.733 < 0.85), so the key is not validated"
+  },
+  {
+   "key": "k-dudout-becker1865",
+   "target": "becker1865",
+   "how": "rebuilt from",
+   "note": "recovered from the training portion of the page and validated once on the held-out passage (0.8533 against a best control of 0.4348)"
   }
  ],
  "sources": [
