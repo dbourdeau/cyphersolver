@@ -38,3 +38,12 @@ Run (11 terms, 4 s apart): "cifra morisca" 0, "carta en arabe cifra" 1, "cifra M
 The three hits are not Arabic cipher: AGI Filipinas 18B R.9 N.132 (letter of the king of Borneo to Tello, written in Arabic, plain); AGI Diversos 50 N.73 (Azanza, Russia, 1784); AGI Filipinas 454 N.29 (letters for the kings of Jolo, 1748). Also seen: AGI MP-ESCRITURA_CIFRA (a series of cipher drawings, 1598-1863; not Arabic).
 
 **Not run:** a second batch ("escrita en arabe", "caracteres arabes", "letra arabe", "cifrada arabe", "cifrado Marruecos", "cifrado Argel", "zifra", "cifra emperador Marruecos"). The first attempt was interrupted by the user and the retry was denied by the session's permission classifier; not retried. Leave for a session where it is allowed, or for Chrome.
+
+## Addendum 3: web searches (4 Dec 2026, WebSearch, standard mode)
+Three searches (undeciphered Arabic cipher letters in Ottoman/Maghrebi/Mahdist context; Arabic-script cryptograms with *mu'amma*; Arabic numerals/abjad codes) and two on Bodleian MS. Thurston 36. No unsolved Arabic-script ciphertext found. Checked with `known.py`:
+- Bodleian MS. Thurston 36 (miniature Qur'an, three pages of cipher symbols): **solved**, English plaintext (praise of Margaret More, 1531), Berthold and Colini, CSMC Hamburg, *Moreana* 60 (2023). Not Arabic ciphertext; no lead.
+- D'Ottone's SOAS MS 12217 and Babur Shah's coded Qur'an (Mashhad): already logged (sweep_2026-11-15_arabic, `read`, article not opened).
+- Zinger's Geniza letter with an alef-prefixed cipher (ENA 4100.7): already in `catalogue.json`.
+- Penn LJS 51: already swept (212 pages).
+- Maghrebi numeral-codification study (Jordan J. of History & Archaeology, 2022, "al-nizam al-numeri ... fi al-Maghrib"; also emarefa BIM-1387044): not in the repo; documentary Maghrebi examples, not yet read. Candidate for a Chrome/PDF pass (jjournals.ju.edu.jo article 2452).
+- TNA Prize Papers: Arabic letters of 1759 "disregarded as unintelligible": plain Arabic, not cipher; not followed up.
