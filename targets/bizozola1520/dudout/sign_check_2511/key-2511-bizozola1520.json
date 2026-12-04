@@ -1,0 +1,395 @@
+{
+ "_note": "Option mapping of the plate, derived from the private key file (opened after the answers). Boxes are pixel boxes on the public Gallica views (full resolution 4153 x 6091, IIIF tiles); no crop is committed.",
+ "plate": "bizozola1520-2511",
+ "private_key_sha256": "9caddf7eb2c04f294ac196dc17b9a6ffd5da2ec618d9ef0af942df247c8a22aa",
+ "rule_sha256": "e850c02712f5412b842d5784083f02c90598a02d993d3f274e7b877ca9d52e5b",
+ "seed_question_order": 2511258,
+ "seed_option_order": 1529,
+ "built": "2026-11-25",
+ "questions": {
+  "q01": {
+   "code": "K1 contrôle +",
+   "place": "249_02 r4 (papa)",
+   "image": "Gallica btv1b90600370 view 249",
+   "box": [
+    1375,
+    669,
+    1500,
+    811
+   ],
+   "control": true,
+   "expected_if_control": "forme 3",
+   "options": {
+    "forme 1": "3 ʒ (a/u)",
+    "forme 2": "q ꝗ (e)",
+    "forme 3": "+ croix haute (p)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_04 r2",
+     "246_13 r2"
+    ],
+    "forme 2": [
+     "246_05 r10",
+     "247_11 r6"
+    ],
+    "forme 3": [
+     "246_01 r1",
+     "246_04 r1"
+    ]
+   }
+  },
+  "q02": {
+   "code": "A6",
+   "place": "247_03 r5 (credo)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    1567,
+    1154,
+    1642,
+    1243
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "+ croix haute (p)",
+    "forme 2": "q ꝗ (e)",
+    "forme 3": "3 ʒ (a/u)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_01 r1",
+     "246_04 r1"
+    ],
+    "forme 2": [
+     "246_05 r10",
+     "247_11 r6"
+    ],
+    "forme 3": [
+     "246_04 r2",
+     "246_13 r2"
+    ]
+   }
+  },
+  "q03": {
+   "code": "K2 contrôle g",
+   "place": "247_11 r21 (questa)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    2999,
+    2934,
+    3073,
+    3096
+   ],
+   "control": true,
+   "expected_if_control": "forme 2",
+   "options": {
+    "forme 1": "e ε (m)",
+    "forme 2": "g longue boucle (t)",
+    "forme 3": "5 (u/v)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_05 r6",
+     "246_13 r5"
+    ],
+    "forme 2": [
+     "246_05 r9",
+     "246_13 r8"
+    ],
+    "forme 3": [
+     "246_04 r12",
+     "247_03 r16"
+    ]
+   }
+  },
+  "q04": {
+   "code": "A8",
+   "place": "247_06 r26 (averne)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    3721,
+    1788,
+    3779,
+    1885
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "+ croix haute (p)",
+    "forme 2": "3 ʒ (a/u)",
+    "forme 3": "q ꝗ (e)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_01 r1",
+     "246_04 r1"
+    ],
+    "forme 2": [
+     "246_04 r2",
+     "246_13 r2"
+    ],
+    "forme 3": [
+     "246_05 r10",
+     "247_11 r6"
+    ]
+   }
+  },
+  "q05": {
+   "code": "A5",
+   "place": "247_02 r10 (ragione)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    1957,
+    876,
+    2054,
+    970
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "3 ʒ (a/u)",
+    "forme 2": "q ꝗ (e)",
+    "forme 3": "+ croix haute (p)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_04 r2",
+     "246_13 r2"
+    ],
+    "forme 2": [
+     "246_05 r10",
+     "247_11 r6"
+    ],
+    "forme 3": [
+     "246_01 r1",
+     "246_04 r1"
+    ]
+   }
+  },
+  "q06": {
+   "code": "A1",
+   "place": "246_03 r20 (Iulio)",
+   "image": "Gallica btv1b90600370 view 246",
+   "box": [
+    2268,
+    1228,
+    2350,
+    1318
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "f ʃ (f/s)",
+    "forme 2": "5 (u/v)",
+    "forme 3": "z ʓ (l)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_13 r1",
+     "247_05 r6"
+    ],
+    "forme 2": [
+     "246_04 r12",
+     "247_03 r16"
+    ],
+    "forme 3": [
+     "246_05 r8",
+     "246_04 r23"
+    ]
+   }
+  },
+  "q07": {
+   "code": "A4",
+   "place": "247_01 r31 (Maximiliano)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    3750,
+    578,
+    3812,
+    635
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "8 (i)",
+    "forme 2": "d ɗ (s)",
+    "forme 3": "o 11 (o)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_04 r9",
+     "247_05 r4"
+    ],
+    "forme 2": [
+     "247_11 r12",
+     "246_13 r18"
+    ],
+    "forme 3": [
+     "246_05 r7",
+     "246_13 r6"
+    ]
+   }
+  },
+  "q08": {
+   "code": "A3",
+   "place": "246_12 r20 (discorendo)",
+   "image": "Gallica btv1b90600370 view 246",
+   "box": [
+    2374,
+    3268,
+    2452,
+    3355
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "q ꝗ (e)",
+    "forme 2": "+ croix haute (p)",
+    "forme 3": "3 ʒ (a/u)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_05 r10",
+     "247_11 r6"
+    ],
+    "forme 2": [
+     "246_01 r1",
+     "246_04 r1"
+    ],
+    "forme 3": [
+     "246_04 r2",
+     "246_13 r2"
+    ]
+   }
+  },
+  "q09": {
+   "code": "A2",
+   "place": "246_07 r29 (rumori)",
+   "image": "Gallica btv1b90600370 view 246",
+   "box": [
+    2986,
+    2100,
+    3046,
+    2249
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "5 (u/v)",
+    "forme 2": "e ε (m)",
+    "forme 3": "g longue boucle (t)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_04 r12",
+     "247_03 r16"
+    ],
+    "forme 2": [
+     "246_05 r6",
+     "246_13 r5"
+    ],
+    "forme 3": [
+     "246_05 r9",
+     "246_13 r8"
+    ]
+   }
+  },
+  "q10": {
+   "code": "K3 contrôle d",
+   "place": "246_16 r18 (sandro)",
+   "image": "Gallica btv1b90600370 view 246",
+   "box": [
+    2154,
+    4131,
+    2256,
+    4322
+   ],
+   "control": true,
+   "expected_if_control": "forme 1",
+   "options": {
+    "forme 1": "d ɗ (s)",
+    "forme 2": "o 11 (o)",
+    "forme 3": "8 (i)"
+   },
+   "examples": {
+    "forme 1": [
+     "247_11 r12",
+     "246_13 r18"
+    ],
+    "forme 2": [
+     "246_05 r7",
+     "246_13 r6"
+    ],
+    "forme 3": [
+     "246_04 r9",
+     "247_05 r4"
+    ]
+   }
+  },
+  "q11": {
+   "code": "A9",
+   "place": "247_08 r25 (rotta)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    3516,
+    2243,
+    3602,
+    2334
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "g longue boucle (t)",
+    "forme 2": "5 (u/v)",
+    "forme 3": "e ε (m)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_05 r9",
+     "246_13 r8"
+    ],
+    "forme 2": [
+     "246_04 r12",
+     "247_03 r16"
+    ],
+    "forme 3": [
+     "246_05 r6",
+     "246_13 r5"
+    ]
+   }
+  },
+  "q12": {
+   "code": "A7",
+   "place": "247_06 r4 (risposto)",
+   "image": "Gallica btv1b90600370 view 247",
+   "box": [
+    1460,
+    1802,
+    1556,
+    1915
+   ],
+   "control": false,
+   "expected_if_control": null,
+   "options": {
+    "forme 1": "q ꝗ (e)",
+    "forme 2": "+ croix haute (p)",
+    "forme 3": "3 ʒ (a/u)"
+   },
+   "examples": {
+    "forme 1": [
+     "246_05 r10",
+     "247_11 r6"
+    ],
+    "forme 2": [
+     "246_01 r1",
+     "246_04 r1"
+    ],
+    "forme 3": [
+     "246_04 r2",
+     "246_13 r2"
+    ]
+   }
+  }
+ }
+}
