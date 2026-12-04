@@ -1,116 +1,260 @@
 {
  "schema_version": 1,
  "target": "jablonowski1791",
- "title": "Prince Jabłonowski at Berlin to Stanisław August, French political letters partly in cipher, 1791-1792 (AGAD Zbiór Popielów 63)",
+ "title": "Prince Stanisław Paweł Jabłonowski at Berlin to Stanisław August, French political letters partly in cipher, 1791-1792 (AGAD Zbiór Popielów 63)",
  "documents": [
   {
    "id": "A",
-   "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 63 (old N. 293, 370, 317)",
-   "date": "1791-1792",
+   "read": "not read",
+   "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 63 (old N. 293, 370, 317); 1791 despatches, cipher passages with interlinear Warsaw decipherments (scans 15-48, 130-133, 216-224 and others; images/IMAGES_ZbPop63.tsv)",
+   "date": "May 1791 - 1792",
    "year": 1791,
    "country": "Poland-Lithuania",
-   "route": "Jabłonowski (Berlin) -> Stanisław August",
+   "route": "Jabłonowski (Berlin) -> Stanisław August (Warsaw)",
    "language": "French",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "interlinear"
     ],
-    "source": "The AGAD inventory notes no decipherment; the file has not been seen.",
+    "source": "Warsaw chancery decipherment written above the cipher lines on 29 page sides (SURVEY in NOTES.md); 18 page files transcribed with it (training/).",
     "partial": false
    },
    "length": {
-    "tokens": 0,
-    "unit": "mixed",
-    "measured": false
+    "tokens": 3815,
+    "unit": "code groups",
+    "measured": true,
+    "file": "measure/groups_1791_glossed_pages.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "image_quality": "no images",
-    "notes": "Not online: no letter list (ZbPop63.xml empty), no agadd2 album (28 Oct 2026); szukajwarchiwach blocked by a bot check. Nothing transcribed. cleartext_in_document is taken from the inventory's 'częściowo szyfrowa'."
+    "image_quality": "good",
+    "notes": "One AI transcriber with the gloss visible (training data). Four of these pages were first transcribed as held-out tests for earlier key versions; two were re-transcribed blind (tests/heldout_history/*.blinddigits.txt)."
+   }
+  },
+  {
+   "id": "B",
+   "read": "not read",
+   "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 63; 1792 despatches Nos 5, 7, 8, 9, 10, 12 in bare cipher (scans 146-186) with Warsaw clear copies (PAIRS_1792.tsv)",
+   "date": "14 Apr - 19 May 1792",
+   "year": 1792,
+   "country": "Poland-Lithuania",
+   "route": "Jabłonowski (Berlin) -> Stanisław August (Warsaw)",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Warsaw chancery clear copy ('No n ... reçu le ...') filed after each cipher despatch in the same unit.",
+    "partial": false
    },
-   "read": "not read"
+   "length": {
+    "tokens": 4018,
+    "unit": "code groups",
+    "measured": true,
+    "file": "measure/groups_1792_paired_despatches.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Nos 5-10: cipher by one isolated AI agent and clear copies by another, neither with the key (tests/pairs_1792/). No 12: cipher by the key builder, frozen before the clear copy was found; clear copy transcribed after the decode."
+   }
   }
  ],
  "system": {
   "types": [
-   "undetermined"
+   "nomenclator",
+   "syllabic",
+   "code"
   ],
-  "summary": "unknown: the letters have not been seen. The inventory says 'pismo cyfrowe' (figures).",
+  "summary": "One-part alphabetical syllabic nomenclator on figures about 70-2160 plus a few 37xx name groups: syllables, word parts, common words and names in alphabetical order of plaintext by code section; small letters written under some groups; punctuation groups 70, 75, 78; groups 776-999 apparently nulls.",
   "symbol_kind": "digits",
-  "distinct_symbols": "unknown",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 701,
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "a small letter (a-g, i) under some groups; its function is not established and the key treats lettered groups as their own codes"
   },
   "homophones": {
    "used": "unknown"
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names"
+   ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
-  "key_order": "not applicable",
-  "notes": "symbol_kind 'digits' rests on the inventory's 'pismo cyfrowe' only; key_order is a placeholder. Nothing else about the system is known."
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols is the distinct groups in document B (measured). The King's draft of 21 Mar 1792 (scan 183) refers Jabłonowski to Mr Zabłocki's key ('do klucza JPana Zabłockiego'); despatch No 9 of 11 Jun 1791 (scan 27) says Zabłocki added codes to the copy of the key he gave Jabłonowski; scans 31-32 list name groups 37xx. The code is therefore the legation's earlier key; no table of it was seen."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "unknown",
-   "found": "not found",
-   "used": false
+   "exists": "in archive",
+   "where": "ZbPop 63 itself: interlinear decipherments (1791) and Warsaw clear copies (1792). The 1791 content is used in print by Kucharski and Nawrot (2000).",
+   "found": "during attempt",
+   "used": true
   },
-  "inputs": [],
-  "attack": "none",
-  "human_role": "Pasted the catalogue task; no other input.",
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "The project owner set the task and approved filing. No person checked the transcriptions, the key, the scores or this write-up.",
   "tools": [
-   "curl (AGAD inventory, agadd2 scan server)",
+   "python (EM alignment, scorer with shuffle controls)",
+   "Claude in Chrome (scan lists on szukajwarchiwach)",
+   "curl (images)",
    "web search"
   ],
   "models": [
    "claude-opus-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28"
+  "last_date": "2026-12-04"
  },
  "solution": [
   {
    "date": "2026-10-28",
    "kind": "access",
-   "what": "AGAD inventory row for ZbPop 63 read; ZbPop63.xml letter list empty; agadd2 album index lists only Popiel units 4, 5, 17, 413-417, 419-421, 428; album 63 404. Not online.",
+   "what": "Earlier session: unit not online at the time (no agadd2 album, szukajwarchiwach behind a bot check).",
    "result": "failed"
   },
   {
-   "date": "2026-10-28",
+   "date": "2026-12-03",
    "kind": "access",
-   "what": "Berlin siblings (Zabłocki ZbPop 13, 14, 20, 21, 372, 373, 423; Potocki 392) and cabinet keys (445, 451-454) checked against the agadd2 album list: none scanned.",
-   "result": "failed"
+   "what": "Scan list of unit 17715882 (277 scans) taken in Chrome; all 277 thumbnails fetched; image ids in images/IMAGES_ZbPop63.tsv.",
+   "result": "worked"
   },
   {
-   "date": "2026-10-28",
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "King's draft on scan 183 (Warsaw 21 Mar 1792) second-read: 'Że zaś osobney cyfry z WPanem nie mam, odsyłam Go do klucza JPana Zabłockiego.'",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Is the code the later (1789-93) Berlin legation code? Group range and frequent groups of No 12 compared: they do not match; the groups match the legation's earlier 1789 code instead.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "statistics",
+   "what": "Survey of scans 1-192 at 800 px: 29 page sides with interlinear decipherment, 63 bare cipher page sides.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "9 glossed page files transcribed at full size (scans 16-23) for training.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "solver",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "Key v1: EM alignment of groups to the gloss letter stream; build rule S/P/T/N. Held-out pages drawn first (seed 20261204): scans 132R and 36L. Strict agreement 69/122 and 39/69 (56.6%, 56.5%), rank 1 of 5,000 key and 5,000 ciphertext shuffles at both seeds. Below the 65% bar. Key v1 used one external glossed page and is not shipped.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "key-structure hypothesis"
+   ],
+   "what": "Key v2: more glossed pages and a first-letter section constraint (one-part alphabetical order). New held-out pages drawn first (seed 20261205): 24L 192/262 = 73.3%, 216R 46/69 = 66.7%, rank 1 at both seeds. Key v2 used the same external page and is not shipped.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "No 12 (19 May 1792, bare) transcribed and decoded with key v2 before any clear copy was known: 249/329 groups with an S or P value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
    "kind": "literature search",
-   "what": "Web searches on Jabłonowski at Berlin 1791-92 and the IH PAN Korespondencja polityczna Stanisława Augusta series: only Vienna volumes; envoy identified as Stanisław Jabłonowski 1762-1822 (Deutsche Biographie). No edition or decipherment found.",
-   "result": "failed"
+   "what": "Kucharski 2000 (not online), Anusik 2003 and 2017, Kucharski and Nawrot 2000 (cite ZbPop 63 for the 1791 despatches), ZbPop 406 regest of the ministerial despatch of 19 May 1792. PRIOR_ART.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Warsaw clear copy of No 12 found at scans 187-188, after the decode was stamped. Key v2 against it: 334/481 = 69.4%, rank 1 at both seeds.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "key-structure hypothesis"
+   ],
+   "what": "Key v3: unit-63 glossed pages only (18 files, training/), same scripts; frozen before any 1792 pair was transcribed. 560 codes: S 159, P 59, T 295, N 47. Check without the section constraint: 52 of 53 S values fall inside their sections.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Blind pairs Nos 5, 7, 8, 9, 10: cipher by one isolated agent, clear copies by another, neither with the key; build rules frozen before scoring. Key v3: 2311/3311 = 69.8%, rank 1 at both seeds for every pair.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "what": "Key v3 rescored on every test from the shipped files with 5,000 key and 5,000 ciphertext shuffles at seeds 20261112 and 7 (results/). Same figures as the frozen run.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "offline only",
-  "key": "none",
-  "method": "not applicable",
-  "verification": [
-   "none"
-  ],
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "first_break": false,
   "contribution": [
-   "none"
+   "key recovered",
+   "transcription",
+   "catalogue correction"
   ],
+  "verification": [
+   "contemporary decipherment",
+   "independent clear copy",
+   "matched control"
+  ],
+  "provenance": "project",
   "gaps": [
    {
-    "item": "all 123 pieces",
-    "blocker": "needs-physical-access"
+    "item": "295 T and 47 N codes of key v3",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "No 11 (15 May 1792, scans 181-182): no Warsaw copy found",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "1791 bare cipher pages (scans 28-78) and scans 193-277 not surveyed in full",
+    "blocker": "not-attempted"
    }
   ],
-  "notes": "Not attempted on the ciphertext: the file could not be reached. Scans from szukajwarchiwach (by a person) or an AGAD reproduction order."
+  "key_file": "key/key_B_v3.tsv",
+  "notes": "Content is not new: the despatches were deciphered in Warsaw on receipt. What is new is the key, rebuilt from those decipherments and tested blind. Figures of record (key v3): five blind pairs 2311/3311 = 69.8%; No 12 339/481 = 70.5%; rank 1 of 5,001 at both seeds on every test. Three values (433 que, 2040 la, 2042 le) agree with the later Berlin legation code (catalogue 425-427)."
  }
 }
