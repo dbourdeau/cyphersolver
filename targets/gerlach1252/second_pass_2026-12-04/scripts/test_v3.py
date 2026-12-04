@@ -11,9 +11,13 @@ Classes per changed sign:
 import os, re, sys, subprocess, difflib, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-BASE = "/home/claude/gerlach_next"
-K3 = "/home/claude/fr_gerlach/key_v3"
+# Paths relative to this folder (changed 4 Dec 2026 from the working machine's /home/claude/gerlach_next and
+# /home/claude/fr_gerlach/key_v3; the logic is unchanged). BASE: the first-pass batches; K3: the key_v3 decoder.
+SP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # second_pass_2026-12-04/
+BASE = os.path.join(os.path.dirname(SP), "blind", "p20-178")
+K3 = os.path.join(SP, "key_v3")
 pages_file, pref = sys.argv[1], sys.argv[2]
+TMP = os.path.join(os.path.dirname(os.path.abspath(pref)), "t3_work")   # was /tmp/t3
 want = collections.defaultdict(set)
 for l in open(pages_file):
     f = l.rstrip("\n").split("\t")
@@ -59,15 +63,15 @@ report = []
 tot = collections.Counter()
 perpage = collections.defaultdict(collections.Counter)
 for b in sorted(want):
-    os.makedirs("/tmp/t3", exist_ok=True)
+    os.makedirs(TMP, exist_ok=True)
     for mode in ("v2", "v3"):
-        dst = f"/tmp/t3/{b}_{mode}.tsv"
+        dst = os.path.join(TMP, f"{b}_{mode}.tsv")
         if os.path.exists(dst):
             os.remove(dst)
-        cmd = ["python3", "-I", f"{K3}/decode_v3.py", b, f"{BASE}/{b}/BLIND.tsv", dst] + (["--v2"] if mode == "v2" else [])
+        cmd = [sys.executable, "-I", f"{K3}/decode_v3.py", b, f"{BASE}/{b}/BLIND.tsv", dst] + (["--v2"] if mode == "v2" else [])
         subprocess.run(cmd, check=True, capture_output=True)
-    w2 = words_of(f"/tmp/t3/{b}_v2.tsv", want[b])
-    w3 = words_of(f"/tmp/t3/{b}_v3.tsv", want[b])
+    w2 = words_of(os.path.join(TMP, f"{b}_v2.tsv"), want[b])
+    w3 = words_of(os.path.join(TMP, f"{b}_v3.tsv"), want[b])
     assert len(w2) == len(w3), (b, len(w2), len(w3))
     pr = collections.defaultdict(list)
     for page, ln, dec, it in pairs(b):
