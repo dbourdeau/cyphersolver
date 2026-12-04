@@ -2804,6 +2804,11 @@ PAGES = [
          blurb='An intercepted letter of the Geertruidenberg peace talks, kept in the Blenheim Papers and endorsed &ldquo;Mr Blencowe cannot decypher them&rdquo;: Torcy to the plenipotentiaries, 3 April 1710, 690 groups of a two-part code of 800 or more values. The code was transcribed and checked against the images, and the clear opening of the letter was transcribed. The keys in the same volume, DECODE R587, Tomokiyo&rsquo;s 1710 Desmarets table and the fr. 6204 keys do not fit; not solved. The French copy is in AE Hollande 223, not online.',
          quote='&ldquo;Les prestres sont traittez bien plus durement en Angleterre&rdquo; &middot; the last clear sentence before the cipher',
          rights='British Library, Add MS 61575, via DECODE R8755'),
+    dict(slug='luxembourg1710', label='Luxembourg 1710', year='1710', y=1710.39, place='Camp before Cambrai &rarr; unknown', st='partial', stt='read in part',
+         title='The chevalier de Luxembourg, camp before Cambrai, 23 May 1710',
+         blurb='A ciphered army letter of the chevalier de Luxembourg, written on the eve of Villars&rsquo;s march to relieve Douai (Cambrai, Le LABO, Ms 49). A decipherment of the whole text was written over the cipher at the time but runs ahead of the numbers; the cipher was transcribed, the decipherment aligned on it and a nomenclator of 198 groups rebuilt from it by one run of an AI model. The key is not tested blind, so by the stricter count about 0.60 of the cipher words are read as sure (the contributor&rsquo;s count is 0.822). No scan is shown: the images are for private use.',
+         quote='&ldquo;Nous marcherons aux ennemis avec 156 bataillons et 234 escadrons&rdquo;',
+         rights='Cambrai, Le LABO, Ms 49 (scans for private use, not reproduced)'),
     dict(slug='villars1710', label='Villars 1710', year='1710', y=1710.42, place='Camp of Arleux &rarr; Geertruidenberg', st='stuck', stt='key not found',
          title='Villars to Polignac, camp of Arleux, 1 June 1710',
          blurb='A copy of the mar&eacute;chal de Villars&rsquo;s letter to the abb&eacute; de Polignac, French plenipotentiary at Geertruidenberg, intercepted and kept in the Blenheim Papers (DECODE R8756, which has sender and receiver reversed). Between a clear opening and close are 173 groups of a code with values to 560, a different code from Torcy&rsquo;s letter in the same volume. Tomokiyo&rsquo;s 1710 Desmarets table and the marquis de Rose&rsquo;s code do not fit, and the letter is too short to attack without a key; not solved.',
@@ -3867,6 +3872,7 @@ IMAGES['r4248'] = ('r4248_f85v_lines.jpg', 'F. 85: cipher runs with the clear li
 IMAGES['navarre1586'] = ('navarre1586_key321.png', 'Tomokiyo&rsquo;s table of the f. 321 key: letters 12&ndash;62, syllables 63&ndash;142, name numbers from 162', 'S. Tomokiyo, Cryptiana (French Ciphers during the Reign of Henry III)')
 IMAGES['segur1583'] = None
 IMAGES['villars1710'] = ('villars1710_f44r.jpg', 'f. 44r: &ldquo;Vous scavez, Monsieur que je suis inform&eacute;&rdquo;, then the Villars code, with group 340 on nearly every line', 'British Library, Add MS 61575 f. 44r, via DECODE R8756')
+IMAGES['luxembourg1710'] = None
 IMAGES['carre1742'] = ('carre1742_f11r.jpg', 'R2968, f. 11r: &ldquo;Anonyme &agrave; Monsr Carr&eacute; en Pellmall &agrave; Londres&rdquo;, March 1742, and the first lines of the code', 'British Library, Add MS 32305 f. 11r, via DECODE R2968')
 IMAGES['thurloe'] = ('thurloe_tsp1_p435.jpg', 'The three cipher passages as Birch printed them, around &ldquo;and do find that at Solebay&rdquo;', 'Thomas Birch, A Collection of the State Papers of John Thurloe (1742), vol. 1 p. 435, via the Internet Archive')
 IMAGES['dugard1656'] = ('dugard1656_tsp5_p79.jpg', 'The new direction, in figures and letters', 'Thomas Birch, A Collection of the State Papers of John Thurloe (1742), vol. 5 p. 79, via the Internet Archive')

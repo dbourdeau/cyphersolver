@@ -5853,6 +5853,14 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1864,
    "note": "Nine values recovered from the ciphertext of the diary by hill-climbing against an English word list, with no values given to the solver, and tested on held-out entries. Seven of the nine (not 3 or 6) agree with the two words of a letter of 1863 that the Clements Library blog decoded in 2018. targets/musty1864/key.tsv."
+  },
+  {
+   "id": "k-luxembourg1710",
+   "label": "Chevalier de Luxembourg's nomenclator, 1710 (rebuilt from the decipherment on the letter)",
+   "kind": "rebuilt here",
+   "by": "Claude Fable 5.2 (Anthropic), one API run, for Brice Dudout; not reviewed by a person",
+   "year": 1710,
+   "note": "Numbers 1 to 493, one group per syllable or short word, homophones, a name code (184 = M. le maréchal de Villars). 198 groups valued from the contemporary decipherment written over the cipher: 93 sure, 82 single, 13 uncertain, 7 unresolved, 1 conflict, 2 numbers in clear. Not tested blind: the whole letter was used to build it. targets/luxembourg1710/key.tsv."
   }
  ],
  "links": [
@@ -9545,6 +9553,12 @@
    "target": "musty1864",
    "how": "rebuilt from",
    "note": "hill-climbed from the 591 agreed words of the blind double transcription; all 40 random starts reach the same key; a key from June-July alone read the August-September entries (held-out test H1)"
+  },
+  {
+   "key": "k-luxembourg1710",
+   "target": "luxembourg1710",
+   "how": "rebuilt from",
+   "note": "rebuilt from the contemporary decipherment aligned on the cipher; applied to the same letter only (in sample, not a validation)"
   }
  ],
  "sources": [
@@ -11169,6 +11183,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-musty1864"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-luxembourg1710"
   }
  ],
  "unlinked": {
