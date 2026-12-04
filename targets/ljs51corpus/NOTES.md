@@ -251,12 +251,14 @@ was measured as a failure with no reading (`dudout/f30v7b/`, 29 Nov). He is aske
 The 3v rows have had a second model reader (blind shape matching) and no person.
 98v.10 tried the same day and not read (solve_30v/REPORT.md): transcription unchanged on a re-check, no text in the
 volume with its repeat pattern, the dictionary search undecided. The stain shared by 98v and 99r shows they have faced
-each other since the stain, not that f. 99 followed f. 98 in the text.
+each other since the stain, not that f. 99 followed f. 98 in the text. On 3 Dec 2026 a letter 5-gram search proposed a
+text for all 51 signs (four lines of rajaz about an old fur cloak); see "98v.10: a proposed reading" below. It is a
+proposal, not a reading: not adopted.
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
 - 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
-- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing
+- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing; 3 Dec 2026: a model search proposed a text for all 51 signs (`reading_98v.10.md`), checked for signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ/ص/س) and S17 (ث/د) unresolved, five single-use shapes, no Arabist, no outside copy known
 
 ## Escalation
 - [x] siblings: the whole volume searched for each open cipher's plaintext (page pass, gap checks, recheck; the 1,034-passage group-length search for 30v.7); the misbound quire found 46v.11+13r.1, 20r.8+47r.1, 48r.8 and 49r.1
@@ -1056,3 +1058,29 @@ read our text with no conflict, and Dudout rebuilt the joint key from their own 
 - Accepted: 49r l.6 برجع for يرجع; S15 = S12 in the joint key (23 shapes); the catchword of 30v is no evidence for the join.
 - Probable: 30v.7 S15 = S10 (label kept); the ن of 4r l.1 is the 3 shape.
 - Open: S6b = S6 (Dudout's plate) or not (the earlier model reader); how f. 3 closed a quire; no Arabist.
+
+## 98v.10: a proposed reading, checked by a model session (3 Dec 2026; `reading_98v.10.md`, `keys_eye/98v.10.json` "proposed_reading")
+
+Status: proposed, not adopted. The class of the target and the outcome of 98v.10 (not solved) do not change.
+
+Daniel Bourdeau put a model-found reading of the 51 signs to Brice Dudout on 3 Dec 2026 (PR 1184): لي فروه لم ارضها طولا جعلت
+عرضها عتيقه خبرتها فاعجب ور?ت ارضها, four lines of short rajaz (a a b a). The scores and controls he gave (best -174.7
+against -178.5 for the best of 100 shuffles; two blind model ratings) are recorded as reported: the scripts (`solve_98v/`) are not
+in the repository and were not re-run here. Dudout's check (a separate Claude session that had not seen the text transcribed the
+lines blind from the 2339 x 2959 px image; he checked every difference himself):
+
+- Confirmed: the same 51 signs and 12 groups (S5 is one sign; S9 in group 7 is the two triangles; no divider at the ends of
+  lines 11 and 12); a word in every group; the rajaz metre and the rhyme; the أرضها pun (verb from رضي, then a noun).
+- Rejected: رثّت (the earlier choice for sense): it makes أرضها the subject and the rhyme vowel changes from fatḥa to ḍamma
+  (iṣrāf). ورثتُ and وردتُ keep the fatḥa.
+- Unresolved: S17 (ث or د), so the last verb; S15 (خ, ص or س: خبرتُها, صبرتُها, سبرتُها all scan). S7, S10, S14, S15 and S17 occur
+  once. One sign per letter is an assumption. His guess that ورثتُ plays on أرض "shivering" (Lisān al-ʿArab) is a guess.
+- No outside copy known: line 9 calls it the compiler's own verse (من نظمي). He advised publishing the last verb as unresolved.
+
+Who has looked: a model found it, a second model session transcribed and checked it, Dudout directed that check and read the
+images. No Arabist and no other person has checked the Arabic, above all line 4. Under the read bar and the 19 Nov rule (sure
+words only) the last verb is not sure, so nothing here is "read". A page, if one says anything, must say "proposed reading,
+unresolved last verb".
+
+Next: publish `solve_98v/`; a poetry-corpus search for the verse (the way 12v.8 and 12v.11 were found); an Arabist for lines 2
+and 4; S15 and S17 are the only places a new image check could help.

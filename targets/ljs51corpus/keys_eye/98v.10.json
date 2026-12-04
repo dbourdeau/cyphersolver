@@ -1,6 +1,6 @@
 {
  "chain_id": "98v.10",
- "label": "by-eye key from the compiler's plaintext, not independently confirmed",
+ "label": "by-eye transcription; a proposed key (not adopted) from a model search, checked by a second model session on 3 Dec 2026",
  "signs": 51,
  "letters": "50 shortened / 62 full",
  "cipher_lines": {
@@ -704,11 +704,78 @@
   }
  },
  "red_check": null,
- "verdict": "not keyed: the two written forms on f. 99r do not fit the observed groups under ordinary letter substitution. Catalogue 3942 remains open.",
+ "verdict": "not keyed (the two written forms on f. 99r do not fit). 3 Dec 2026: a proposed reading of the 51 signs (see proposed_reading and reading_98v.10.md) found by a model search and checked by another model session (Dudout's comment, PR 1184); no Arabist and no person has checked it; S15 and S17 and so the last verb are unresolved; not adopted as the key. Catalogue 3942 remains open.",
  "notes": [
   "Read on the full-width master strips, with 2x zooms at both ends of each line. One loose ink dot before the tall loop in line 10 is separate from the signs. The tiny detached dot beneath the triangles in line 11 has no parallel under the matching group in lines 10 and 13.",
   "The dotted upright is a divider. The group at the end of line 11 continues on line 12 and the last group of line 12 continues on line 13. All twelve word groups end in a divider, including the final group.",
   "Groups 4 and 12 repeat all five shapes. Group 7 differs from both in the first shape alone. Neither written form repeats a word. The red gloss is absent. No letter values in the candidate-fit tests are adopted.",
   "The passage search scanned 12-word windows within each recorded passage, using Arabic letters after removing vocalization, kashida and punctuation. No window exactly matches all 12 lengths. Requiring words 4 and 12 to be identical increases the mismatch. The page-pass drafts are a search aid; this result does not exclude unrecorded wording."
- ]
+ ],
+ "proposed_reading": {
+  "status": "proposed, not adopted; checked by a model session, no Arabist, no person",
+  "date": "2026-12-03",
+  "proposed_by": "Daniel Bourdeau, from a Claude search session; scripts (solve_98v/) not in the repository",
+  "key": {
+   "S1": "ل",
+   "S2": "ي",
+   "S3": "ف",
+   "S4": "ر",
+   "S5": "و",
+   "S6": "ه",
+   "S7": "م",
+   "S8": "ا",
+   "S9": "ض",
+   "S10": "ط",
+   "S11": "ج",
+   "S12": "ع",
+   "S13": "ت",
+   "S14": "ق",
+   "S15": "خ",
+   "S16": "ب",
+   "S17": "ث"
+  },
+  "unresolved": {
+   "S15": [
+    "خ",
+    "ص",
+    "س"
+   ],
+   "S17": [
+    "ث",
+    "د"
+   ]
+  },
+  "words": [
+   "لي",
+   "فروه",
+   "لم",
+   "ارضها",
+   "طولا",
+   "جعلت",
+   "عرضها",
+   "عتيقه",
+   "خبرتها",
+   "فاعجب",
+   "ورثت or وردت",
+   "ارضها"
+  ],
+  "rejected": {
+   "رثت": "fails the rhyme: the rhyme vowel would be damma against fatha in lines 1-2 (iSraf); Dudout, 3 Dec 2026"
+  },
+  "singleton_shapes": [
+   "S7",
+   "S10",
+   "S14",
+   "S15",
+   "S17"
+  ],
+  "check": {
+   "by": "Brice Dudout, with a separate Claude session that transcribed the lines blind",
+   "date": "2026-12-03",
+   "signs_and_groups": "confirmed: 51 signs, 12 groups; S5 one sign, S9 in group 7 two triangles, no divider at the ends of lines 11 and 12",
+   "metre_rhyme": "hold (rajaz; a a b a; the أرضها pun)",
+   "outside_copy": "none known; line 9 calls it the compiler's own verse"
+  },
+  "file": "reading_98v.10.md"
+ }
 }

@@ -7434,6 +7434,42 @@
    ],
    "what": "Outside review of 30v.7 and 3v.12+49r.1 (Brice Dudout, PR 1184): neither reading broken; joint key rebuilt from their own transcription. Checked on the master images: 49r l.6 is برجع, not يرجع; S15 merged into S12; the catchword of 30v dropped as evidence.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "98v.10: letter 5-gram search over the 51 signs (one letter per sign, one sign per letter) by a Claude session for the maintainer; best text لي فروه لم ارضها طولا جعلت عرضها عتيقه خبرتها فاعجب ورثت/وردت ارضها (-174.7). Control: 100 shuffles keeping groups 4, 7 and 12 (60 + 40 runs of 300 searches), none as good (best -178.5 and -178.7); a rival key -175.4, a variant search allowing shared letters put another text first (-176.4). Scores as reported; the scripts (solve_98v/) are not in the repository.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "98v.10: two blind model checks of the proposed text among unlabelled strings: six strings (this one 7 and 6 of 10, others 0-1), then 20 strings, the second designed after the reading was known (real verse 8-10, this reading 6, a rival key 3, best shuffles 1-3; it also found four lines of rajaz, a a b a). Both judges are models.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "98v.10: outside check of the proposed reading (Brice Dudout, PR 1184, with a separate Claude session that transcribed the four lines blind from the 2339 x 2959 px image): the same 51 signs and 12 groups; metre (rajaz) and rhyme hold; رثّت fails (rhyme vowel); S17 (ث or د) and S15 (خ, ص or س) unresolved; no outside copy known. Another model's review: no Arabist, no person has checked the Arabic. The reading is not adopted as the key; the last verb is recorded as unresolved.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "what": "98v.10: the proposal, its evidence and Dudout's check recorded in reading_98v.10.md and keys_eye/98v.10.json (proposed_reading), with the status proposed, not adopted. Class and method of the target unchanged (the read bar is not met: two unresolved shapes, five singletons, no written solution).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -7498,6 +7534,15 @@
     "role": "verification",
     "covers": "12v.8, 12v.11, 1r.2, 30v.7 and 3v.12+49r.1",
     "note": "Review in PR 1184, 2 Dec 2026, with a blind check of disputed sign shapes: corrections to 1r.2 and to the 12v.11 translation; partial independent support for 12v.11. Second comment: 30v.7 and 3v.12+49r.1 reviewed, the joint key rebuilt from their own transcription, 49r l.6 corrected to برجع."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "covers": "98v.10 (proposed reading)",
+    "note": "Check of the proposed reading in PR 1184, 3 Dec 2026, with a separate Claude session that transcribed the four lines blind: signs, groups, metre and rhyme confirmed; رثّت rejected on the rhyme; S15 and S17 left open. Another model's review, no Arabist.",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1184",
+    "published": false
    }
   ],
   "gaps": [
@@ -7514,7 +7559,7 @@
    {
     "item": "98v.10 (f. 98v, 51 signs)",
     "blocker": "no-key-material",
-    "detail": "The verse is given in a full and a shortened form; the cipher fits neither by group lengths (perhaps a rearranged text); single-use alphabet. Catalogue 3942."
+    "detail": "No written solution: the verse is given in a full and a shortened form on f. 99r and the cipher fits neither. A model search proposed a text for all 51 signs (3 Dec 2026, reading_98v.10.md), checked as to signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ, ص or س) and S17 (ث or د) are unresolved, five shapes occur once, the Arabic has had no Arabist, and no outside copy is known. Catalogue 3942."
    }
   ],
   "texts": [
