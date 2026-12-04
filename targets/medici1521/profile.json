@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "target": "medici1521",
+  "title": "Cardinal Giulio de’ Medici to Galeotto de’ Medici, Florence, 15 May 1521, document 734",
+  "documents": [
+    {
+      "id": "MAP137-734",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 734, c. 742r",
+      "date": "1521-05-15",
+      "year": 1521,
+      "country": "Italy",
+      "route": "Cardinal Giulio de’ Medici, Florence, to Galeotto de’ Medici, Rome",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary plaintext of the encrypted body was used. The salutation, farewell and address are in clear."
+      },
+      "length": {
+        "tokens": 259,
+        "distinct": 28,
+        "unit": "symbols",
+        "file": "transcription-revised.txt",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ASF digital image of c. 742r; independent agent reinspection of doubtful shapes. See NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Letter substitution with homophones and three recurring null signs.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 28,
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The searches described in the pinned dossier found no prior reading. Printed editions were not exhausted."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Willy Nilsson initiated and coordinated the investigation.",
+    "models": [
+      "OpenAI ChatGPT / GPT-6 Astra Pro and collaborating research agents"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed twelve lines before recovering the key and rechecked doubtful shapes against the recto.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "An unconstrained search collapsed to one letter. A search on provisionally merged signs over lines 1–9 produced the first coherent reading.",
+      "result": "partial"
+    },
+    {
+      "kind": "reading",
+      "what": "Refined nulls and homophones, preserved doubtful values, and aligned all twelve lines against the fixed key.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Brice Dudout and Claude compared the key against Dudout’s independently prepared transcription. Their report gives 250 matching values at 259 active positions.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "method": "key recovered from ciphertext-only",
+    "provenance": "contributed",
+    "verification": [
+      "independent verification"
+    ],
+    "key_file": "KEY.tsv",
+    "texts": [
+      {
+        "doc": "MAP137-734",
+        "label": "Encrypted body, c. 742r",
+        "state": "read in part",
+        "language": "it",
+        "transcription": "transcription-revised.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-it.txt",
+        "translation": "translation-en.txt",
+        "summary": "Intercepted letters place Nicolò Martelli nearby. The writer asks that a companion be placed close to him to help secure his capture.",
+        "note": "Near-complete candidate; AD has a conjectural value and AC is unresolved. No maintainer reading grade is claimed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "nilsson",
+        "role": "solution",
+        "note": "Willy Nilsson coordinated. OpenAI ChatGPT / GPT-6 Astra Pro and collaborating agents transcribed and deciphered the letter.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1159"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "With Claude, compared the key against an independently prepared transcription.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1159#issuecomment-7355862861"
+      }
+    ]
+  }
+}

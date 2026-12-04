@@ -1,0 +1,27 @@
+# Cardinal Giulio de’ Medici to Galeotto de’ Medici, 15 May 1521
+
+Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, document 734, c. 742r. The twelve lines in cipher describe a plan concerning Nicolò Martelli after the interception of letters. The address sheet names Galeotto de’ Medici in Rome. This folder covers the encrypted body of document 734. The separate document 733 uses another cipher and remains open. [Archive catalogue](https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=734&c=) · [Cipher recto](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001673.ptif/full/full/0/default.jpg) · [Address sheet](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001676.ptif/full/full/0/default.jpg)
+
+## Texts and key
+
+The [sign transcription](transcription-revised.txt) preserves line divisions and marks both excluded passages with brackets. Applying the [key](KEY.tsv) to its 259 active positions gives 238 proposed letters (including one conjectural letter) and 21 nulls. The [raw decryption](decryption.txt) has no editorial word division. The [alignment](decryption-tokens.tsv) records each active sign and value. The [exclusions](excluded-events.json) account for the four struck signs on line 8 and the final sign on line 12.
+
+The [Italian reading](reading-it.txt) supplies spaces, accents, punctuation and capitals. The proposed *r* in *pe[?r]* is marked. The [English translation](translation-en.txt) uses “According to” for the conjectural *per* and preserves the ambiguity of who is to act. The people named in the letter have not been independently identified.
+
+## How the key was recovered
+
+On 1 December 2026 the research agents transcribed the twelve lines from the archive image. The initial search scored sign assignments on the first nine lines with an Italian character four-gram model built from four Machiavelli editions. An unconstrained search collapsed to a repeated letter and was discarded. A search on provisionally merged signs produced the name Nicolo Martelli and the passage about intercepted letters. Further image checks resolved several sign distinctions and identified three null signs. All twelve lines informed the final reading. The [pinned research dossier](https://github.com/WillyNilsson/open-math-agents/tree/de663d414c761e6441ea764252229b3faf9a8b0a/research/historical-2026-12-01/medici-1521) includes the original work log, rejected candidate, decoder, replay instructions, image-use note and prior-work search.
+
+## Transcription doubts
+
+- AD (line 2, active position 6). The double-hook shape differs from L on image reinspection. Its single occurrence fits *r* in *per lettere*. The value is contextual and remains marked.
+- AB (line 8, crossed-out group). The first sign is blotted. The four recorded signs give *?ugu* under the proposed key. The struck passage remains outside the active decryption.
+- AC (line 12, following the three nulls). This could be a cipher sign or a clear abbreviation before the farewell. It remains visible in the transcription, reading and translation.
+
+## Independent comparison and credit
+
+OpenAI ChatGPT / GPT-6 Astra Pro and its collaborating agents carried out the original transcription, decipherment, and checks. Willy Nilsson directed and coordinated the research. Brice Dudout, working with Claude, subsequently applied the key to his independently prepared November transcription. He reported agreement at 250 of 259 active positions, with nine differences at shapes his transcription had merged. The maintainers checked the opening on the scan. The outside comparison is recorded in the issue. Document-wide specialist review and the repository’s reading grade remain for the reviewers. [Original submission](https://github.com/dbourdeau/cyphersolver/issues/1159) · [Dudout’s comparison](https://github.com/dbourdeau/cyphersolver/issues/1159#issuecomment-7355862861) · [Maintainer’s follow-up](https://github.com/dbourdeau/cyphersolver/issues/1159#issuecomment-7369445594)
+
+## Reuse
+
+The original contributed transcription, sign labels and key annotations, decryption, alignment, Italian reading, English translation, and accompanying original notes and metadata in this folder are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cyphersolver may import and adapt these materials with the research and coordination credits above. The archive scans are linked at source. The licence covers our contributions. The original manuscript, the archive’s reproductions and other contributors’ comments retain their respective status.
