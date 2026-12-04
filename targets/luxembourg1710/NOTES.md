@@ -92,3 +92,5 @@ Related targets, not used here: `villars1710` (Villars to Polignac, camp of Arle
 - Claude Opus 5.5 agents: transcription of the groups and of the gloss, the first (failed) attempt, the word-by-word decryption file, the counts and this write-up.
 - Claude Fable 5.2 (Anthropic), one API run of 3 Dec 2026: the continuous alignment, the key, the reading of U1-U10 and the in-sample measures. Independent of the Opus attempt; not reviewed by a person.
 - Le LABO, Cambrai (D. Herbert): scans of Ms 49.
+
+Ruling, 4 Dec 2026 (maintainer's delegation): the Fable key proposal is not an independent check, so the figure of record is the stricter 0.60 (profile `fraction_read`); the contributor's 0.822 stays here as his own count. Class unchanged: read in part.
