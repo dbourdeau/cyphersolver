@@ -282,6 +282,15 @@
    ],
    "what": "00304 sheet 1 after the plates of 30 Nov - 1 Dec 2026 read by Brice Dudout (files in targets/rosamonde1915/dudout/00304/plates-3011-0112/, rules hashed before the pages): 150a (blind, letter by letter) made 女 (fragile u), 願 and 救 sure; a free reading of line 6 (mots-0112) found 10 signs, not 11, in G14, so the alignment holds to the end; l6-0112 (blind, controls 3/3) made 兄 同 來 宋 迫 sure. 設 stays probable (one letter read e gives 計), 法 is supplied from the sense (u read three times gives 洱), 下 and 電 stay probable. Table unchanged. 33 sure / 6 probable / 1 supplied / 0 unread of 40 (was 25 / 6 / 0 / 9). Mentions: 150a 'contrôles 11/12 ; seuil abaissé après coup par le relecteur (Brice Dudout)'; mots-0112 'lecture du relecteur (transcription libre)'; elim-0112 'page non aveugle, attendu affiché ; pièges 3/3 rejetés'; l6-0112 'planche aveugle, contrôles 3/3 (C02 hésitant a/o)'.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -313,6 +322,13 @@
     "role": "solution",
     "note": "telegram 00304, sheet 1 (1 Jan 1915, Tokyo → 'Chu', Shanghai) read with the table unchanged, out-of-sample test preregistered; lecture lettre par lettre, Brice Dudout, planches 145/145b (rosamonde-f1)",
     "date": "2026-11-29"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "telegram 00304, sheet 1: line 6 read to the end and 33 of 40 codes sure after the plates of 30 Nov - 1 Dec 2026 (150a 11/12 with the threshold lowered after the answers, l6-0112 3/3); table unchanged; the reader is the contributor",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1258"
    }
   ],
   "gaps": [

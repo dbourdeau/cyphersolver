@@ -32,7 +32,8 @@ Doubtful letters were re-read on the scans by Brice Dudout in blind panels befor
 
 ## Remaining gaps
 
-- Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
+- Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md` - blocker: illegible (copying and transmission confusions on the Japanese copies).
+- 00304 sheet 1, after 4 Dec 2026: 7 of 40 codes (之 妹, 秘, 設, 法, 下, 電) - blocker: illegible; u/n/w and a/o are not reliably told apart in this copyist's hand, and no image is committed here for a second reader.
 
 ## Read share with sure codes only (18 Nov 2026)
 
@@ -185,3 +186,11 @@ stay probable.
 Reading: 宋女*士{之}{妹} miss rosamonde soong 爲母姊迫*嫁非所願，求我救。今請兄令女子{秘}送下電到宋家，約他見。兄{設}[法]同來。{下}宋{電}。
 Count: **33 sure / 6 probable / 1 supplied / 0 unread of 40** (0.825 sure; was 25 / 6 / 0 / 9). Still read in part.
 The section above is the state of 30 Nov 2026 and is kept as filed.
+
+## Escalation
+- [x] siblings: the other telegrams of the table (0182, 0185, 0186) and the English sheets 2-3 of the same telegram (targets/rosamonde1915) were read with the same key
+- [n/a] clear-pages: the copies carry no translation or decipherment to compare
+- [n/a] known-keys: the table is the only key of this family
+- [x] print: contributor's search of the printed literature on the Soong telegrams found no print of these forms (see targets/rosamonde1915/NOTES.md)
+- [n/a] key-rebuild: the table is unchanged and decodes the sure codes; the open codes fail on copying, not on the key
+- [x] retry: five further pages on 30 Nov - 1 Dec 2026 (PR #1258); line 6 is now read to the end
