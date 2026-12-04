@@ -1082,6 +1082,43 @@
    ],
    "what": "Maintainer review of PR #1165, round 5 (Claude (AI agent) for Daniel Bourdeau): the three changes asked on 2 Dec were checked (authoring agent's grade moved into the notes, NOTES pp.188-207 section with the plate counts, gaps and transcription doubts, the first 'forty' of translation_p204.md unmarked); conflicts with main resolved keeping both sides; pp.194 and 204 read as German and Italian sentences (coherent) and filed 'decoded, not read' pending a person's check against the images, as decided on 2 Dec; words recounted from the reading files: 98/125 and 118/137 carry no mark against the stated 100 and 122 (six plate-confirmed words still marked restored).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "key_v3 (second pass, Malcolm McBratney's project working with Claude): built from build pages only (batches D-K, M-O minus ten held-out pages and minus batch L). The corrected slips of the twelve first-pass readings were tied to their blind labels (1,236 decoded->intended pairs, 1,314 changed letters; scripts/slips.py). Kohn's letter values unchanged (key_v2 table); five reading rules for blind-reader labels, each justified by Kohn's sheet (pp.260-261) and one crop on a build page: R1 QQ not before a u sign = w (barred rhombus); R2 ARW before an n/m sign = de (SIG+SEVEN); R3 batch F 4R = u; R4 batches F, H MM = s; R5 batch N FE not before h/k = r. Frozen 2026-12-03T14:29:44Z (RFC 3161), before any test page was decoded with it. second_pass_2026-12-04/key_v3/.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "key_v3 tested on ten pages drawn before the build (random.Random(20261204).sample of 101 candidate pages): pp.21, 30, 32, 43, 47, 76, 93, 98, 172, 176. Compared with key_v2 on the same blind rows against the first-pass judges' verdicts: 56 signs fixed, 3 broken; strict letters 4,549/4,699 = 96.81% -> 4,602/4,702 = 97.87% (second pass). R1, R3, R4 pass (56 fixed, 0 broken); R2 fails (0 fixed, 3 broken: Latin 'dignis', 'besserung mag', 'gmachten'); R5 untested (no N page drawn). key_v3.1 = key_v3 minus R2, frozen 2026-12-03T14:31:40Z before batch L was decoded.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Batch L (pp.110-119) second pass: all 102 doubt-marked signs and 1 blotted sign of the frozen blind transcription checked on the full-size Wellcome images (scans 0103-0112, 3393 px, plain GET, md5 in L/FETCH_LOG.txt) by one AI reader (Claude), labels known: 72 confirmed, 15 changed, 16 undecided; 27 signs in judged slips changed on the image (mostly the scribe's closed 4 = u read 4L/4R, the crossbar-and-point z sign read DQ, SIG+7 read ARW, o-arrow k read ARW/OL), 5 more slip words zoomed and left as written. Second-pass transcription L/BLIND_L_pass2.tsv; the frozen first-pass files unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Batch L re-decoded with key_v3.1 (no rule fires on L after the image check: same letters as key_v2) and read on the first-pass word breaks: 919 of 955 cipher words read as sense = 96.23% (need ceil(907.25) = 908), against 887 of 955 = 92.88% on the first-pass reading's own marks. Per page 93.4% (p.118, 99/106) to 99.1% (p.112); pp.117 (94/99) and 118 (99/106) under 95%. Strict alternative counting 7 words with a letter left out by the hand as holes: 912/955 = 95.50%. 36 holes listed in L/reading_L_pass2.md; English with holes marked in L/translation_L_pass2.md. Second pass, not the figure of record; no person has checked it.",
+   "result": "partial"
   }
  ],
  "outcome": {
