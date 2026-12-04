@@ -11528,7 +11528,7 @@
   "dedem1799": {
    "writeup": "https://cyphersolver.com/dedem1799.html",
    "key": {
-    "none": "no key on DECODE or known for this marked code; it is not the 1788-93 Dedem code (R2120-R2131)"
+    "none": "no complete key on DECODE or known for this marked code; partial French (353 entries) and Dutch tables only, rebuilt from letter no. 24 and the letter of 3 Dec 1798 in NA 2.01.08 inv. 346; not the 1788-93 Dedem code (R2120-R2131)"
    },
    "cite": null,
    "fields": {},
@@ -11536,9 +11536,12 @@
     "R1895": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Not read. Van Dedem to the Burger Agent (M. van der Goes), No. XVIII, Duplicaat, Constantinople 26 Aug 1799. Two- and three-digit code groups with superscript marks (x, double stroke, bar, tilde) and underlines on images 2 and 4; image 3 is the clear text of the letter. Image 1 is an unrelated clear page signed Schimmelpenninck and does not belong to this record. A different system from Van Dedem's 1788-93 code (R2120, R2122, R2131). Not yet transcribed.",
+     "note": "Not read. Van Dedem to the Burger Agent (M. van der Goes), No. XVIII, Duplicaat, Constantinople 26 Aug 1799 (the original, received 17 Aug 1799, is in NA 2.01.08 inv. 346 scans 0642-0643 and 0645; the duplicate is scans 0651-0653). One marked three-digit code with a French and a Dutch part (marks x, ~, double stroke and =, each covering a slice of the alphabet, groups with no mark being names and key words); image 3 is not another letter, the cipher ends after three lines and the letter goes on in Dutch clear. Image 1 is an unrelated clear page signed Schimmelpenninck and does not belong to this record. A different system from Van Dedem's 1788-93 code (R2120, R2122, R2131). 1 Dec 2026 (Brice Dudout, with Claude agents): the code groups of images 2 and 4 transcribed blind (385 groups with their marks), then checked against the NA scans. Partial tables from a period worksheet (NA 2.01.08 inv. 204A, scan 0240) and two cipher/clear pairs in inv. 346; the Dutch table v2 gives a sure or probable value to 102 of 377 text groups (27.1 %, about 18 % of the characters), mostly short function syllables, so R1895 is not read. A second Dutch plain text (Van Dedem's drafts, NA 1.02.20) is the next step.",
      "reading": null,
      "reading_not_needed": true,
+     "transcription": [
+      "targets/dedem1799/dudout/R1895/R1895-chiffre-v2.txt"
+     ],
      "sent": false
     }
    }
