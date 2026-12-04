@@ -62,6 +62,9 @@ Before any crop was made, a selection rule was written and its SHA-256 recorded
 (`90e1082caa70c724241b7808950a9d21d6dcbf59c0920e74b8ecde5f7bb1136c`). It names the 6 targets, the 3 controls, the shapes
 offered and what each answer would change. An addendum written afterwards, before the sheet was sent, moved only the boxes,
 which had been drawn on too coarse a grid (targets, controls, shapes and rule unchanged), and replaced two example crops.
+The text of both, in French as written, is in `selection_rule_2026-11-25.md` (SHA-256 as above) and
+`selection_rule_addendum_2026-11-25.md` (SHA-256 `b6e9abb3ee51b809f14cfafc85927043d8397c1b6c0f4eb306cd708cd92633f9`). Paths in them
+point to the contributor's own disk.
 
 | file | content |
 |---|---|
@@ -90,3 +93,33 @@ Results (controls q01, q02 and q04: 3 of 3 as expected):
 The rule had estimated "+4 sure, 102 → 106 of 124" on the new-scan reading. Hagenaw is a word that only the new scan shows,
 so it is not among those 124 words: the result there is 104 / 124. In this folder, which still holds the microfilm
 transcription, only mittwoch is counted (98 / 124); see `reading.md`.
+
+# Blind shape check of 26 Nov 2026 (verso, new scan)
+
+Brice Dudout answered a third blind sheet, on the verso of the sheet (private colour scan of 25 Nov 2026, not included), in the same
+format: 8 boxed numbers, 5 targets and 3 hidden controls. The selection rule, naming targets, controls, shapes, examples and what each
+answer changes, was written and hashed before any crop: SHA-256 `2145703d07a218ce0d6547b8df44264aba0f3aa41a58b00022eded163cc8813d`.
+
+| file | content |
+|---|---|
+| `sheet_2026-11-26.json` | the 8 questions: line, box in the flipped scan, boxes and places of the example crops |
+| `answer_key_2026-11-26.json` | which shape was which number; the value that makes each target word sure and the effect of each answer; the expected shape of the 3 controls |
+| `answers_2026-11-26.json` | the answers exactly as exported by the sheet (26 Nov 2026 21:42 UTC), unchanged; no remark |
+| `SHA256SUMS_2026-11-26` | SHA-256 of the three files |
+
+The sheet as answered (HTML with crops of the private scan, not included) hashes to
+`a323dd154cd12e55eec7aedef6cecd1daa0b778a371f281f0e7aa4e4387b54f2`; the private key file it was built with to
+`f43b6f6a5eb05777a63924559a2c5d25efea39654a44d834270f6ba846aefd2e`.
+
+Results (controls q01, q04 and q08: 3 of 3 as expected):
+
+| q | place (verso) | shape seen | effect under the rule |
+|---|---|---|---|
+| q05 | l. 19 decembris, 6th number | 12 | decembris sure |
+| q07 | l. 17 den, last number | 23 | den sure |
+| q06 | l. 4 wochen, 5th number | 25 | "wochpn", stays probable |
+| q03 | l. 12 oder, 2nd number | 13 | "ocer", stays probable |
+| q02 | l. 16 bas|sant, 1st number | 28 | "bassant", stays probable |
+
+The rule's maximum was +5; the result is +2 (80 -> 82 of 113 words on the verso). Not `outcome.sign_check`: 5 target signs, under the
+minimum of 8.
