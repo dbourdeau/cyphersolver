@@ -7651,18 +7651,18 @@
   {
    "id": 434,
    "counted": true,
-   "year": 1769,
-   "date": "1769-1770",
-   "title": "St Petersburg to Ogrodzki, ciphered leaves of 1769-70",
-   "correspondents": "Polish correspondents at St Petersburg → Jacek Ogrodzki (the King's secretary)",
-   "place": "St Petersburg",
+   "year": 1774,
+   "date": "1774",
+   "title": "Jacek Ogrodzki (Warsaw) to Psarski at Spa: ciphered letters of 1774 (AGAD ZbPop 84 scans 582-590), key of 12 Aug 1774 (ZbPop 454 scans 22-26)",
+   "correspondents": "Jacek Ogrodzki (the King's cabinet secretary, Warsaw) → Psarski at Spa",
+   "place": "Warsaw",
    "language": "Polish, French",
    "region": "Poland-Lithuania",
    "period": "1701-1800",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 84",
    "folio_note": "bound 1765 volume k. 1-198 with the cipher key and an explanation of each figure at the end; unbound 1769-70 k. 199-596",
    "cls": "A",
-   "status": "Inventory states the 1765 bound volume ends with the cipher key explaining each figure; no scans online (agadd2 has no album for ZbPop 84). Narrowed to the unread part and restored 2 Nov 2026. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Lead, not closed: ZbPop 84 is online (1,186 scans; scans 595-1186 look like a second pass of 1-594). Scans 582-588 are letters signed Ogrodzki, mostly number cipher, from Warsaw, dated 1771 or 1774 (e.g. scan 584); scan 591 is a key with values (a=24, b=23, c=17 ...; au 59, ambassadeur 82, Berlin 76 ...). The 1769-70 St Petersburg leaves this entry is about were not located.",
+   "status": "Inventory states the 1765 bound volume ends with the cipher key explaining each figure; no scans online (agadd2 has no album for ZbPop 84). Narrowed to the unread part and restored 2 Nov 2026. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Lead, not closed: ZbPop 84 is online (1,186 scans; scans 595-1186 look like a second pass of 1-594). Scans 582-588 are letters signed Ogrodzki, mostly number cipher, from Warsaw, dated 1771 or 1774 (e.g. scan 584); scan 591 is a key with values (a=24, b=23, c=17 ...; au 59, ambassadeur 82, Berlin 76 ...). The 1769-70 St Petersburg leaves this entry is about were not located. Correction 4 Dec 2026 (targets/ogrodzki1774, Malcolm McBratney with Claude; the 1765 key on scans 591-593 was identified by Andrew Aymeloglu, issue #1098): ZbPop 84 scans 2-581 hold the 1765-72 Petersburg letters to Ogrodzki only as French clear copies. The cipher in the unit is Ogrodzki's 1774 letters from Warsaw to Psarski at Spa (scans 582 = 585, 584 + 590, 586, 587, 589), Polish with French passages. Their key is the Spa key of 12 Aug 1774, AGAD Zbiór Popielów 454, scans 22-26 (the key on ZbPop 84 scans 591-593 is the 1765 Petersburg nomenclator and does not fit them). Read in part, in progress: key matched, decoded, blind-judged on six pages (three at or above 65 % of groups in sense, three below; two of four pre-registered pages miss); no page is read to the project's bar, no write-up. The 1769-70 Petersburg leaves this entry was made for are still not located.",
    "why": "Early Stanisław August diplomacy in Russia (election aftermath, Repnin, the Bar Confederation years).",
    "importance": 4,
    "solvability": 3,
@@ -7685,6 +7685,10 @@
     {
      "label": "ZbPop 84, scan 591 (key with values)",
      "href": "https://photos.szukajwarchiwach.gov.pl/8aa73be266cba536c30a36dc994ea178ca00e41bb6de108145b14b8bf4491c09_max"
+    },
+    {
+     "label": "AGAD ZbPop 454, Spa key of 12 Aug 1774 (scans 22-26): see targets/ogrodzki1774/NOTES.md",
+     "href": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/ogrodzki1774"
     }
    ],
    "seen": "catalogue",
@@ -7693,7 +7697,7 @@
    "ark": "",
    "scored": "vetted",
    "access": "online",
-   "access_note": "online: AGAD ZbPop 84, 1,186 scans (checked 29 Nov 2026); the 1769-70 leaves not located",
+   "access_note": "online: AGAD ZbPop 84, 1,186 scans (checked 29 Nov 2026; the cipher letters are scans 582-590) and the Spa key in ZbPop 454, scans 22-26 (targets/ogrodzki1774, 4 Dec 2026); the 1769-70 leaves not located",
    "vetting": {
     "date": "2026-11-03",
     "by": "claude leads review batch b67",
@@ -7735,9 +7739,10 @@
     "key_held": "ZbPop 84 scan 591: a key with values (a=24, b=23, c=17 ...), not tested against the 1769-70 leaves, which are not located."
    },
    "restored_from": "removed_2026-11-02 #434",
-   "open": "The 1769-70 leaves. The 1765 volume carries its own explained key and is a lookup once imaged.",
-   "needs": "Images from AGAD, and a test of the 1765 key on these leaves.",
-   "repository": "agad"
+   "open": "The 1769-70 Petersburg leaves: not located (ZbPop 84 scans 2-581 are French clear copies; scans 595-1186 are a second pass of 1-594). The 1774 Ogrodzki letters to Psarski at Spa (scans 582-590, key ZbPop 454:22-26): read in part under targets/ogrodzki1774, not to the read bar.",
+   "needs": "For the 1769-70 leaves: find where they are (other ZbPop units or other fonds); no cipher is known among the scans of ZbPop 84. For the 1774 letters: a reading to the project's bar (see targets/ogrodzki1774/NOTES.md).",
+   "repository": "agad",
+   "known": "Outside this entry's original target: Ogrodzki's 1774 Spa letters in ZbPop 84 (scans 582 = 585, 584 + 590, 586, 587, 589) are keyed by the Spa key of 12 Aug 1774 (ZbPop 454 scans 22-26) and read in part (targets/ogrodzki1774, in progress, not a finished reading)."
   },
   {
    "id": 435,
@@ -9242,7 +9247,7 @@
    "shelfmark": "Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, \"Conrad Biermanns kopibog over udgående skrivelser til danske ministre i udlandet\" 1675 (Daisy heid 2130515, unit S-1418)",
    "folio_note": "255 images online (Arkivalieronline epid 15552891; image ids from 48573952). Image 109 (pp. 104-105): French letter with long runs of a numeric nomenclator (2-3 digit numbers 10-672) mixed with letters and symbols (X, #, pi-like signs), no interlinear decipherment.",
    "cls": "B",
-   "status": "Daisy (new search): \"En stor del af de indførte skrivelser er i chifre.\" Viewed one opening (image 109): ciphertext copied into the register, clear text around it, no decipherment. Not on DECODE, not in the repo. Key lead: Tyske Kancelli \"Chiffer\" 1670-1709 (heid 2132747, \"a mix of many different cipher keys\"), fully scanned (epid 15553654). 27 Oct 2026, Brice Dudout (email): Copenhagen to Just Høeg at The Hague, 2, 5 and 9 January 1675, read: 841 of 849 groups, key = the untitled sheet at image 55 of the TKUA 'Chiffer' volume 1670-1709, checked on letters to Meyercrone in Paris in the same key. The rest of the copybook not reported. Extended 27 Oct 2026 (Europe chiffrée, documents.html#hoeg-1675, #meyercrone-1675): 37 letters read with key K55, 18 to Høeg (2 Jan-5 June 1675) and 19 to Meyercrone (16 Feb-21 June; 6,103 groups, 99.4%). Still open: the letters to Lilienkron (German, numbers 14-707 with the signs Δ θ), to Gioë and Schröder (K55 family, untested) and the letter of 2 Jan to Meyercrone (another key); see the survey in targets/biermann1675/. Merged 27 Oct 2026 (pull request #133): with the eleven Høeg letters of 2 Jan-9 Feb and the 23 March letter read in targets/biermann1675 on 26 Oct, every image-55 letter to Høeg and Meyercrone is now read there. Narrowed to the unread part and restored 2 Nov 2026. 12 Nov 2026, Malcolm McBratney (PR #455, issue #424): the German letters to Paul von Klingenberg at The Hague (24 in the copybook, 6 Feb - 24 June 1675, and 3 drafts in the Koncepter unit that follows, images 267-280) use a different key from K55, rebuilt from the letters alone (letter signs, syllable table 432-525, 106 word codes) and read in part, 3,648 of 4,709 tokens (77.5%) in eleven letters; see targets/klingenberg1675/. Sheet 94/95 is not that key as it stands.",
+   "status": "Daisy (new search): \"En stor del af de indførte skrivelser er i chifre.\" Viewed one opening (image 109): ciphertext copied into the register, clear text around it, no decipherment. Not on DECODE, not in the repo. Key lead: Tyske Kancelli \"Chiffer\" 1670-1709 (heid 2132747, \"a mix of many different cipher keys\"), fully scanned (epid 15553654). 27 Oct 2026, Brice Dudout (email): Copenhagen to Just Høeg at The Hague, 2, 5 and 9 January 1675, read: 841 of 849 groups, key = the untitled sheet at image 55 of the TKUA 'Chiffer' volume 1670-1709, checked on letters to Meyercrone in Paris in the same key. The rest of the copybook not reported. Extended 27 Oct 2026 (Europe chiffrée, documents.html#hoeg-1675, #meyercrone-1675): 37 letters read with key K55, 18 to Høeg (2 Jan-5 June 1675) and 19 to Meyercrone (16 Feb-21 June; 6,103 groups, 99.4%). Still open: the letters to Lilienkron (German, numbers 14-707 with the signs Δ θ), to Gioë and Schröder (K55 family, untested) and the letter of 2 Jan to Meyercrone (another key); see the survey in targets/biermann1675/. Merged 27 Oct 2026 (pull request #133): with the eleven Høeg letters of 2 Jan-9 Feb and the 23 March letter read in targets/biermann1675 on 26 Oct, every image-55 letter to Høeg and Meyercrone is now read there. Narrowed to the unread part and restored 2 Nov 2026. 12 Nov 2026, Malcolm McBratney (PR #455, issue #424): the German letters to Paul von Klingenberg at The Hague (24 in the copybook, 6 Feb - 24 June 1675, and 3 drafts in the Koncepter unit that follows, images 267-280) use a different key from K55, rebuilt from the letters alone (letter signs, syllable table 432-525, 106 word codes) and read in part, 3,648 of 4,709 tokens (77.5%) in eleven letters; see targets/klingenberg1675/. Sheet 94/95 is not that key as it stands. 3 Dec 2026, issue #1232 (Brice Dudout, contributor's report, not checked here): Knud Fabricius, \"Griffenfeld og Fuenmayor\", Historisk Tidsskrift 8. række II (1909-10), part 1 p. 37 and note 2, deciphered the original orders sent to Meyercrone (found in the Rigsarkiv) with the key found there; a few ciphers of 3 April 1675 resisted him; he found no key for the other dispatches in the copybook (e.g. Klingenberg). The Meyercrone letters read here are therefore a re-reading from the copybook copies, not a first decipherment; the Høeg letters are possibly not in his text (unchecked); the 300,000 écus a year for three years we read (1 June) against his 300,000 rdl a year for the war is open.",
    "why": "Danish foreign policy at the start of the Scanian War (Gottorp, France, Sweden, Niels Brahe's mission) in the chancery's own outgoing ciphers; clear context and probable keys online.",
    "importance": 4,
    "solvability": 5,
@@ -9269,7 +9274,7 @@
    ],
    "seen": "image",
    "source": "Rigsarkivet Daisy sweep",
-   "prior_art": "partial: 37 letters to Høeg and Meyercron read with key K55 (Dudout, Europe chiffrée; targets/biermann1675); image 109 viewed 2 Nov 2026 with no decipherment on the leaf",
+   "prior_art": "partial: 37 letters to Høeg and Meyercron read with key K55 (Dudout, Europe chiffrée; targets/biermann1675), independently of each other; the Meyercrone orders were already deciphered from the originals by Knud Fabricius, Historisk Tidsskrift 8. r. II (1909-10), part 1 p. 37 and note 2 (contributor's report of 3 Dec 2026, issue #1232, not checked here); image 109 viewed 2 Nov 2026 with no decipherment on the leaf",
    "ark": "",
    "scored": "vetted",
    "as_of": "2026-11-27",
@@ -9311,7 +9316,7 @@
     ]
    },
    "restored_from": "removed_2026-11-02 #465",
-   "known": "Under key K55 (image 55 of the TKUA 'Chiffer' volume), outside this entry: every letter to Høeg and Meyercrone is read (targets/biermann1675 and Brice Dudout). Inside this entry: the Gioë letter of 12 Jan 1675 is read in part with K55 (44 of 49 words sure; Tomáš Pavuk, issue #720, targets/biermann1675). Lindenow: key rebuilt from adjacent plaintext on the letter of 22 Feb 1675, read in part (54 of 84 cipher words plain, 64.3%); 11 and 18 Jan and 12 Apr decoded, not read (Tomáš Pavuk, issue #679, targets/lindenow1675, in progress, no page). Klingenberg: key rebuilt from the ciphertext, eleven letters read in part (3,648 of 4,709 tokens, 77.5%; Malcolm McBratney, targets/klingenberg1675, klingenberg1675.html).",
+   "known": "Under key K55 (image 55 of the TKUA 'Chiffer' volume), outside this entry: every letter to Høeg and Meyercrone is read (targets/biermann1675 and Brice Dudout), the Meyercrone orders as re-readings from the copybook copies: Knud Fabricius deciphered the originals in 1909-10 (Historisk Tidsskrift 8. r. II, part 1 p. 37, note 2; contributor's report, issue #1232, not checked here; the Høeg letters possibly not in his text, unchecked). Inside this entry: the Gioë letter of 12 Jan 1675 is read in part with K55 (44 of 49 words sure; Tomáš Pavuk, issue #720, targets/biermann1675). Lindenow: key rebuilt from adjacent plaintext on the letter of 22 Feb 1675, read in part (54 of 84 cipher words plain, 64.3%); 11 and 18 Jan and 12 Apr decoded, not read (Tomáš Pavuk, issue #679, targets/lindenow1675, in progress, no page). Klingenberg: key rebuilt from the ciphertext, eleven letters read in part (3,648 of 4,709 tokens, 77.5%; Malcolm McBratney, targets/klingenberg1675, klingenberg1675.html).",
    "open": "Letters to Lilienkron (German, numbers 14-707 with the signs Δ θ), Reetz, Lincker, Lente, Gioë in Moscow, Meyercrone of 2 Jan and Høeg of 21 June: no key found, not attempted. Gioë in England (other letters) and Schröder: K55 family, not yet tested; the 12 Jan Gioë letter has codes 123 and 488, an open square and 31 open. Lindenow: 11 and 18 Jan and 12 Apr decoded but not read (56 groups without value), 22 Feb has 25 marked words; the draft and Lindenow's reports (TKUA, paper only) not seen. Klingenberg: read in part, open word codes and sixteen key-building letters with no count of record; no longer counted in this entry's open work.",
    "needs": "Whether these are key lookups: the chancery key volume has further keys naming these envoys (images 145-147, 305-308), not fully applied. May be more than one key; split when known. Klingenberg: done in part (targets/klingenberg1675/).",
    "repository": "rigsarkivet",
@@ -37402,7 +37407,7 @@
    "shelfmark": "Forschungsbibliothek Gotha, Chart. A 40, Bl. 186a (key), Bl. 187r-203v (four letters and documents; Bl. 199r/v, 203r/v = letter of 27 May 1567)",
    "folio_note": "key on one leaf 8.6 x 21 cm (Bl. 186a); four letters/documents on Bl. 187r-203v; amount of cipher in each not stated",
    "cls": "A",
-   "status": "Kalliope: \"Schlüssel einer Geheimsprache, die für die vier Briefe und Dokumente in Chart. A 40, Bl. 187r-203v verwendet wird\" (DE-611-HS-3435271); the 27 May 1567 letter (DE-611-HS-3435230) is \"Betr. seine vertraulichen Verhandlungen mit Johann Rosa und die Verwendung einer Geheimsprache\". No digitised images linked. Not on DECODE, not in repo. Possibly a code vocabulary (Deckwörter) rather than a letter cipher: unknown. Checked 28 Oct 2026: Re-checked: no decipherment or edition found; key (Bl. 186a) is catalogued in the same volume as the four letters, so a key-plus-text pair is likely. No images online per Kalliope.",
+   "status": "Kalliope: \"Schlüssel einer Geheimsprache, die für die vier Briefe und Dokumente in Chart. A 40, Bl. 187r-203v verwendet wird\" (DE-611-HS-3435271); the 27 May 1567 letter (DE-611-HS-3435230) is \"Betr. seine vertraulichen Verhandlungen mit Johann Rosa und die Verwendung einer Geheimsprache\". Not on DECODE. Update 4 Dec 2026 (Brice Dudout with Claude, research/dudout_gotha_2026-12-04/, study photographs supplied by the library, contributor's report): key found, partly glossed, not read. It is not a code vocabulary but a reciprocal letter substitution; Bl. 186a gives the table (signed Albrecht Kraus[sen]) and only about 125-135 single words, mostly names and titles, are enciphered in otherwise clear German (Bl. 187r-200v); about 55 words already carry glosses on the document, some in modern pencil and some in brown ink. A pre-registered, time-stamped test on 11 glossed words failed (0.545 against 0.000 for 200 shuffled keys, bar 0.85: a bug in the inverse table and shared misreadings); corrections from a blind review by Dudout fix the transcription only. The ~130 words are not yet settled against the key and the glosses.",
    "why": "Duke Johann Wilhelm's secret dealings in 1567, the year his brother Johann Friedrich II fell at Gotha (Grumbach affair); key and letters survive together.",
    "importance": 3,
    "solvability": 3,
@@ -37416,9 +37421,13 @@
     {
      "label": "Kraus letter 27 May 1567",
      "href": "http://kalliope-verbund.info/DE-611-HS-3435230"
+    },
+    {
+     "label": "Dudout, Gotha study photographs, 4 Dec 2026 (section A)",
+     "href": "https://github.com/dbourdeau/cyphersolver/tree/main/research/dudout_gotha_2026-12-04"
     }
    ],
-   "prior_art": "open (checked 28 Oct 2026: known.py; web search Kraus/Rosa/Chart. A 40, nothing; Kalliope records not fetched)",
+   "prior_art": "partial: the key table (Bl. 186a) and about 55 contemporary glosses on the document itself; no published reading or edition found (Dudout 4 Dec 2026, checked on origin/main 6564001120; our checks of 28 Oct and 3 Nov 2026 found none)",
    "ark": "",
    "scored": "vetted",
    "access": "archive",
@@ -37461,7 +37470,12 @@
      }
     ]
    },
-   "repository": "gotha"
+   "repository": "gotha",
+   "known": "Key found (Bl. 186a, reciprocal letter substitution, transcribed), partly glossed: about 55 of the roughly 125-135 enciphered words carry glosses on the document (modern pencil, brown ink). Pre-registered test failed (0.545 against a best of 0.000 for shuffled keys, 0.85 bar). Brice Dudout with Claude, research/dudout_gotha_2026-12-04/ (section A). Contributor's report, not checked here.",
+   "open": "Settle the enciphered words one by one against the key and the glosses and give a full reading of them in context; the pre-registered test (4 Dec 2026) failed, so no measure is claimed. Not read.",
+   "needs": "The library's study photographs are not published; scans or photographs for checking the transcription (Bl. 186a, 187r-200v) against the key. Whether the glosses are contemporary is not known here.",
+   "access_note": "archive: study photographs supplied to Brice Dudout by the Forschungsbibliothek Gotha (photographs D. Gehrt), not reproduced and not public; no images online per Kalliope",
+   "outcome": "attempted, open: key found and partly glossed (research/dudout_gotha_2026-12-04/); B (Chart. A 142 Lyßmann 1649) and D (Chart. A 380, Johann Friedrich 1549) in the same folder are leads only, not part of this entry"
   },
   {
    "id": 1164,
