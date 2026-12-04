@@ -27,6 +27,13 @@ clear copy, and the first readings of them. The readings are being finished: the
 - **Pre-registered tests of keys v7 and v8** (4 Dec 2026, `tools/holdout` format, manifests posted on #1023 before
   scoring). Key v7 on H1: six of six pass (R 68.2% to 89.8%). Key v8, the last version allowed, on H2: all six meet
   the R rule (78.9% to 91.5%); five are VALIDATED and No 243 is SPLIT (measure.py 0.4403, below 0.50).
+- **Held-out test H3 of key v8** (13 despatches of March to October 1793, pre-registered, manifest posted on #1023
+  before measuring; added 5 Dec 2026): twelve VALIDATED (R 73.1% to 88.0%); No 334 is SPLIT (R 373/653 = 57.1%, under
+  the 65% line, because its clear copy stops partway). All 52 shuffle runs rank 1 of 5,001. Key v8 (System A) holds to
+  at least 15 October 1793. See section Held-out test H3.
+- **The 1792 despatches re-decoded with key v8** on blind second copies (added 5 Dec 2026): first-pass read shares 0.746
+  to 0.922 per piece; none reaches the 0.950 read bar. Profile states are unchanged (`not read`); our proposal is
+  `read in part` per piece, for the maintainer to rule. See section 1792 with key v8.
 - **The 37 despatches of 1792** (No 248, Nos 258-300 with gaps) are transcribed and decrypted. After the review marks
   of 4 Dec 2026 (every supplied ending bracketed and counted as a hole, every other unmarked change and dropped group
   marked), their working readings give 1 - 4,012 / 17,553 = **0.771** of cipher words read, after 34 further marks from a second
@@ -317,6 +324,64 @@ test in `verification/v8_H2/`; stamps in `timestamps/v8_H2/`. Key v8 is the last
   recorded time, 00:59:26Z, is before the first fetch, so no deviation is recorded.
 - Full figures, all other lines and the miss table: `verification/v8_H2/H2_RESULTS_v1.0_4Dec2026.md`. Results stamp
   SHA-256 1126cdc0... (RFC 3161 02:02:09Z). Frozen files keep the working machine's paths, as in H1.
+
+### Held-out test H3 (key v8), 4 Dec 2026 (added 5 Dec 2026)
+
+- Pre-registration: `prereg_v8_H3/PREREG_H3_v8_v1.0_4Dec2026.md` (SHA-256 b6ee3e54..., posted on #1023
+  issuecomment-7401931329 at 05:02:32Z), with the header check (`HEADER_CHECK_H3.tsv`, `H3_HEADER_NOTES.md`), its
+  freeze and stamps. Thirteen despatches of 1793 with Warsaw clear copies in ZbPop 21: Nos 311, 316, 317, 318, 324, 325,
+  328, 334, 337, 338, 339, 340, 344.
+- Blind cipher copies: `transcription/blind_H3/`. Inputs frozen in `verification/v8_H3/MANIFEST_v8_H3.sha256` (SHA-256
+  6e509323..., 129 files, 12:10:08Z; FreeTSA 12:10:16Z, Sectigo 12:10:17Z); hash posted on #1023
+  (issuecomment-7411772934, 12:40:43Z) before the first measurement (13:00:14Z). Measured once, 13:00:14Z to 13:33:41Z
+  (`MEASURE_LOG_H3.txt`). Handling rules written before conversion: `H3_INPUT_RULES_v1.0_4Dec2026.md`. Key v8 unchanged.
+- Rule (prereg section 6): pass = R >= 65% and rank 1 in all four A14 runs. SPLIT = scorer A and measure.py disagree.
+  One row per despatch, never pooled:
+
+| No | date (1793) | R (S+P strict) | A14 ranks | measure.py | verdict |
+|---|---|---|---|---|---|
+| 311 | 2 Mar | 353/409 = 86.3% | 1/1/1/1 | VALIDATED (0.8677) | VALIDATED |
+| 316 | 23 Mar | 513/606 = 84.7% | 1/1/1/1 | VALIDATED (0.7810) | VALIDATED |
+| 317 | 26 Mar | 381/477 = 79.9% | 1/1/1/1 | VALIDATED (0.7087) | VALIDATED |
+| 318 | 30 Mar | 486/570 = 85.3% | 1/1/1/1 | VALIDATED (0.8388) | VALIDATED |
+| 324 | 20 Apr | 910/1034 = 88.0% | 1/1/1/1 | VALIDATED (0.7417) | VALIDATED |
+| 325 | 23 Apr | 389/532 = 73.1% | 1/1/1/1 | VALIDATED (0.8574) | VALIDATED |
+| 328 | 18 May | 401/477 = 84.1% | 1/1/1/1 | VALIDATED (0.8207) | VALIDATED |
+| 334 | 11 Jun | 373/653 = 57.1% | 1/1/1/1 | VALIDATED (0.6551) | **SPLIT** |
+| 337 | 2 Jul | 487/583 = 83.5% | 1/1/1/1 | VALIDATED (0.8389) | VALIDATED |
+| 338 | 16 Jul | 240/304 = 78.9% | 1/1/1/1 | VALIDATED (0.7148) | VALIDATED |
+| 339 | 24 Aug | 558/674 = 82.8% | 1/1/1/1 | VALIDATED (0.8526) | VALIDATED |
+| 340 | Aug (day blank) | 363/445 = 81.6% | 1/1/1/1 | VALIDATED (0.6754) | VALIDATED |
+| 344 | 15 Oct | 491/578 = 84.9% | 1/1/1/1 | VALIDATED (0.8627) | VALIDATED |
+
+- No 334: the clear copy stops partway, so the later cipher pages have nothing to match; the binding R claim fails and it
+  is SPLIT, though it ranks 1 in all four runs.
+- Section 7 of the pre-registration: every despatch ranks 1, so System A (key v8) is in use to at least 15 October 1793;
+  no change of system is claimed.
+- Full figures, other lines (reported, never the claim) and checks: `verification/v8_H3/H3_RESULTS_v1.0_4Dec2026.md`.
+  Frozen files keep the working machine's paths, as in H1 and H2. The result was posted on #1023 on 5 Dec 2026.
+
+### Note on H2 No 113 (added 5 Dec 2026)
+
+A person (the contributor) checked the 13 disputed groups of H2 No 113 against the images on 4 Dec 2026, after
+measurement: his calls agree with copy A at 12 of 13 places and with the measured copy B at 0 of 13. The figure of record
+stays H2's 79.0% (measured once); this is disclosed as a transcription error in the measured copy, not a re-grade.
+
+### 1792 with key v8 (read-bar test, added 5 Dec 2026)
+
+- Inputs frozen (`verification/v8_1792/FREEZE_INPUTS_1792.txt`, SHA-256 1125c076..., posted on #1023 at 03:45:07Z
+  on 4 Dec 2026) before any decode; first pass frozen (`FREEZE_FIRST_PASS_1792.txt`, `FIRST_PASS_HASHES.sha256`
+  ab2f4d17...); folder stamps in `verification/v8_1792/stamps_r1792/` (manifest fa62f475..., FreeTSA, Sectigo, OTS).
+- 39 pieces (37 despatches, the annex to No 249, the slip to No 298), one linted first-pass reading each in
+  `verification/v8_1792/readings/` (8 decoys in `readings/decoys/`), all matching FIRST_PASS_HASHES.
+- Per-piece table: `verification/v8_1792/results_table.md`; arithmetic and deviations (items 1 to 23):
+  `RESULTS_1792 v1.0 4Dec2026.md`, `DEVIATIONS_1792.md`. First-pass read shares 0.746 (No 286) to 0.922 (No 282); none
+  reaches 0.950. The shares there were computed before the 169 open C6 groups were treated as holes; treating them as holes
+  can only lower a share, so no verdict changes.
+- Proposal (contributor's decision): each piece `read in part`, per piece, never pooled. The profile states are left as
+  `not read` for the maintainer to rule.
+- `UNMARKED_1237_36.tsv` lists the 36 unmarked words found by the second audit of #1237 (34 in the despatches, 2 in the
+  annex) with their positions; the 34 are already marked on main (0.771 above).
 
 ## The 37 despatches of 1792
 
