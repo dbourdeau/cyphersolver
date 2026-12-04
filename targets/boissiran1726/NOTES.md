@@ -51,23 +51,23 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 - Signature: the cipher 19688021 (A, B, and C) gives P/D-o-u-s-s-a-r-d; « Toussart » (T = 9) and « Goussart » (G = 6) are excluded. The pencil note on B reads « Anne Poussart ». The family relation of the Poussard writer(s) to Boissiran is to be established.
 
 ## Transcription doubts
-- 3 (tailed ʒ) taken for 7 in seven words of A (chagrin, horreur, a bout, abandonner, j'abandonneray, abuse, humble) - read: 3; checked: decode, transcription (two blind passes, several flagged [3/7]); not yet on the enlarged image, so the words stay probable {x}.
-- 4 (open ч or crossed ϕ) against 6, 7 and 9 in four words of A (n'aye, m'enuoye, escriue, nouuelle) - read: 4, 7 or 5 as the word needs; checked: decode, transcription (both passes flagged [4/9] or [4/7]); not yet on the image, words stay probable.
-- 0 taken for 9 in three words of A (pas, seruante, j'abandonneray) - read: 0; checked: decode, transcription; not yet on the image, words stay probable.
-- 9 taken for 7 in two words of A (croire, caution) - read: 9; checked: decode, transcription; not yet on the image, words stay probable.
-- stain at A p1.19 (« 86119#2952 », supporter) - read: no digit (the word is whole without one); checked: decode, transcription (passes A and B), arbiter on the image.
-- B and C: every doubt of the arbiter is kept as [x/y] in transcription_B.txt and transcription_C.txt and listed with its reason in blind/ARBITRAGE-lettreB.md and blind/ARBITRAGE-lettreC.md - read: as marked; checked: image (arbiter), transcription (two passes).
+- 3 (tailed ʒ) taken for 7 in seven words of A (chagrin, horreur, a bout, abandonner, j'abandonneray, abuse, humble) - read: 3; checked: image not possible here (photographs private, not in the repository), decode, transcription (two blind passes, several flagged [3/7]); unresolved, so the words stay probable {x}.
+- 4 (open ч or crossed ϕ) against 6, 7 and 9 in four words of A (n'aye, m'enuoye, escriue, nouuelle) - read: 4, 7 or 5 as the word needs; checked: image not possible here (private photographs), decode, transcription (both passes flagged [4/9] or [4/7]); unresolved, words stay probable.
+- 0 taken for 9 in three words of A (pas, seruante, j'abandonneray) - read: 0; checked: image not possible here (private photographs), decode, transcription; unresolved, words stay probable.
+- 9 taken for 7 in two words of A (croire, caution) - read: 9; checked: image not possible here (private photographs), decode, transcription; unresolved, words stay probable.
+- stain at A p1.19 (« 86119#2952 », supporter) - read: no digit (the word is whole without one); checked: image (arbiter), decode, transcription (passes A and B).
+- B and C: every doubt of the arbiter is kept as [x/y] in transcription_B.txt and transcription_C.txt and listed with its reason in blind/ARBITRAGE-lettreB.md and blind/ARBITRAGE-lettreC.md - read: as marked; checked: image (arbiter), decode, transcription (two passes).
 - dots over digits - read: not transcribed in the frozen texts; checked: image (both passes noted them), decode (the key table does not use them).
 
 ## Remaining gaps
 - Letter C, line starts of p. 1 (left half, 17 lines) and p. 3 (top, 6 lines) - blocker: illegible; out of focus on the photographs and p. 3 is holed; sharp photographs asked for through the volunteer.
 - Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top) - blocker: not-attempted; decoded, not yet read as sentences.
-- Probable words of A (32) - blocker: not-attempted; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes on the photographs is open and workable.
+- Probable words of A (32) - blocker: needs-physical-access; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes needs the photographs, which are private to the volunteer and the AD17 and are not in the repository; workable by whoever holds them.
 - Hole of B at p2.06 g3 `[8/3]89` - blocker: illegible; the only hole of B on the blind plate of 27 Nov, answered 8 (barred and struck through on the image), which gives no word.
-- The other 11 holes of B - blocker: not-attempted; they were not on the plate and are not yet checked on the photographs.
-- The five readings by sense of B kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour) - blocker: not-attempted; no digit changed, waiting for a reader's check.
-- Names in A (p3.01, p3.05, Caux, Cauerne) and the identity of the Poussard writer(s) - blocker: not-attempted; genealogy not yet established. Leads (web, 27 Nov 2026, not checked on sources): a logis de Boissirand at Saint-Sulpice-de-Royan, lived in by a Samuel Robert until his death in 1740, bought in 1741 by André Bréjon, sieur de Grandchamp (Musée du patrimoine du Pays royannais inventory); the catalogue title « Robert de Boissiran » fits a Robert family; a noble Poussard family is attested in Saintonge, with no link found to the writer.
-- Table 1 of the key sheet (letter cipher) and the short line of photo 162013 - blocker: not-attempted; outside these three letters.
+- The other 11 holes of B - blocker: needs-physical-access; they were not on the plate; checking them needs the photographs (private, not in the repository).
+- The five readings by sense of B kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour) - blocker: needs-physical-access; no digit changed, waiting for a reader's check against the photographs (private, not in the repository).
+- Names in A (p3.01, p3.05, Caux, Cauerne) and the identity of the Poussard writer(s) - blocker: needs-physical-access; the web gave no genealogy (27 Nov 2026), so it would need the family papers and registers at the AD17. Leads (web, 27 Nov 2026, not checked on sources): a logis de Boissirand at Saint-Sulpice-de-Royan, lived in by a Samuel Robert until his death in 1740, bought in 1741 by André Bréjon, sieur de Grandchamp (Musée du patrimoine du Pays royannais inventory); the catalogue title « Robert de Boissiran » fits a Robert family; a noble Poussard family is attested in Saintonge, with no link found to the writer.
+- Table 1 of the key sheet (letter cipher) and the short line of photo 162013 - blocker: needs-physical-access; outside these three letters, and the sheet is only on the private photographs.
 
 ## Escalation
 - [x] siblings: the three letters of the bundle are read with the same key sheet; the other pieces photographed (account of 1664) are in clear. The rest of 4 J 1524 (« plusieurs lettres chiffrées », 1623-1732) was not photographed.
@@ -75,4 +75,4 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 - [x] known-keys: the period key sheet of the bundle, applied unchanged.
 - [x] print: no edition found (web search, 26 Nov 2026).
 - [n/a] key-rebuild: the key is the period sheet; it decodes all three letters.
-- [ ] retry: the probable words of A on the enlarged images (open); B done by the blind plate of 27 Nov 2026 (`blind/planche-2711/`), 12 holes left (see Remaining gaps).
+- [n/a] retry: B was retried by the blind plate of 27 Nov 2026 (`blind/planche-2711/`), 12 holes left; the probable words of A and the other holes need the private photographs, which the write-up session does not have (see Remaining gaps).

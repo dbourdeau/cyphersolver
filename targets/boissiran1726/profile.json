@@ -240,8 +240,8 @@
    },
    {
     "item": "Probable words of A",
-    "blocker": "not-attempted",
-    "detail": "blind sign check of the 3/7, 4/6/9 and 0/9 shapes on the photographs not yet done"
+    "blocker": "needs-physical-access",
+    "detail": "the blind sign check of the 3/7, 4/6/9 and 0/9 shapes needs the photographs, which are private to the volunteer and the AD17 and not in the repository"
    },
    {
     "item": "Letter B, p2.06 g3 [8/3]89",
@@ -250,18 +250,18 @@
    },
    {
     "item": "Letter B, the other 11 holes",
-    "blocker": "not-attempted",
-    "detail": "not on the plate; not yet checked on the photographs"
+    "blocker": "needs-physical-access",
+    "detail": "not on the plate; checking them needs the private photographs, not in the repository"
    },
    {
     "item": "Letter B, five readings by sense kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour)",
-    "blocker": "not-attempted",
-    "detail": "no digit changed; waiting for a reader's check"
+    "blocker": "needs-physical-access",
+    "detail": "no digit changed; waiting for a reader's check against the private photographs"
    },
    {
     "item": "Names in A (p3.01, p3.05, Caux, Cauerne) and the identity of the Poussard writer(s)",
-    "blocker": "not-attempted",
-    "detail": "genealogy of the Boissiran and Poussard families searched on the web (27 Nov 2026), not established; leads in NOTES"
+    "blocker": "needs-physical-access",
+    "detail": "the web gave no genealogy (27 Nov 2026); it would need the family papers and registers at the AD17"
    }
   ],
   "texts": [
@@ -313,6 +313,11 @@
     "summary": "Decoded with the key; not read: line starts out of focus on the photographs."
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": "key.tsv",
+  "method_basis": "The period key sheet of the bundle (AD17 4 J 1524, photo 162030), frozen before any decoding and validated by a pre-registered measure, applied to the blind transcriptions of letters A and B; the letter in each digit's set is chosen by sense.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ]
  }
 }
