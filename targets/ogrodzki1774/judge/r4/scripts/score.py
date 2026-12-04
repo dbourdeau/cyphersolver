@@ -1,7 +1,7 @@
 import sys, os, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from judgments import J
-base='/home/claude/judge_ogrodzki4'
+base=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # judge/r4 (was the working folder's absolute path; changed 4 Dec 2026)
 tot=[0,0]; summary=[]
 for p in 'ABCD':
     rows=[]; idx=0; S=0; nulls=0
