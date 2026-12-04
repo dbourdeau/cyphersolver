@@ -63,14 +63,85 @@ gh issue view 803 -R dbourdeau/cyphersolver --json body -q .body > issue803.txt
 python3 scripts/cmp_issue803.py issue803.txt table375_K2.json
 ```
 
+## Issue #1266 (4 Dec 2026): a clear of 4945 on f.0754, and key No. 381
+
+**impossiblebearclaw** (GitHub account, working with Gemini; no files yet, text only) posted these claims on #1255
+and again as #1266. They say they worked independently on catalogue 756 and had not seen #803 or #1255. That
+account is also the contributor of the Hautefort page (#1162); no link is shown between the two pieces of work.
+
+- **The clear of 4945 is on f.0754**, right after f.0753 (the clear of 3902). It says that key No. 381 enters
+  general use on 1 July 1895 and that keys Nos. 356 and 375 are to be sent back by safe courier or Russian mail.
+  f.0732 would be an incomplete first page whose verso was not filmed: 60 codes = 24 + 24 + 12 at the width W = 24 of
+  transparent Lit. A, with 2 digits («55») left over. Against a 415-code table made without f.0753 and f.0754, they
+  report 31 of 31 clean anchors and 0 conflicts, plus one slip at code 58 (II/404, ва in the table, вы wanted).
+- **Key No. 381** (253 codes, 0 conflicts) from four packets on the roll: the worked examples (f.0790-0792,
+  109 codes), No. 392 (f.0849), No. 6532 (f.0823-0824) and No. 5657 (f.0818-0819, 23 May 1897) with its worksheet
+  on f.0825, whose row B03_R2 is blank. A table made without f.0825 scored 32 of 32 on f.0818-0819. Key 381
+  writes щ as «сч»; key 375 has a single щ. «вступит» in the blank row is a reconstruction.
+- **II/487 in 519** is in ink on f.0733, so it is a slip of the 1895 clerk and not a misread digit. This agrees
+  with what is already recorded here (a slip of the consul's encipherment, ыс on the 5012 worksheet).
+- All 11 bigrams with several codes in their 598-code table begin with е.
+
+**What we could check with this folder's files** (review of 4 Dec 2026, none of it needs the frame):
+- `dudout/working/c4945.txt` has 91 groups, 182 digits, so 60 codes and 2 digits left over. This is what the issue
+  says, and it can be read off the digits.
+- K2 was built without 4945 and fills 45 of its 60 codes. In the 24-column lines they read «ключ триста восемьдесят
+  первый войдет во всеобщее употребление с ... июля ...» and, on the short last line, «ока-__а_овол /
+  ть-с__е_нам-». Of the 18 signs K2 fills there, 17 agree with the «ока-благовол / ть-с-верным-» that the issue
+  quotes from f.0754. The 18th is II/404 = ва at code 58, where the issue's clear has вы; K2 has ва for 404 at rank 2
+  from 5 occurrences in 3902, 5078, 519 and 4166, so the doubt is about that one code in 4945, not about the table.
+- So the opening of 4945 (key No. 381, 1 July) and the end of the first page already follow from K2 and the
+  transcription, with no clear. That is consistent with the issue. It does not show what is on f.0754.
+
+**What we cannot check.** f.0754 is not transcribed in this folder (its SHA-256 is in `dudout/frames.tsv`). The
+issue gives no file, so we cannot see the clear, the list of 31 anchors, how the transparent was aligned, or in
+which order the blind test was done. The count excludes the one slip: with it, 31 of 32. The alignment (width
+24, offset) was chosen against f.0732, so the 31 anchors test the table and the layout together. That would
+count as a held-out check only if the table and the layout were fixed before the transcription of f.0754 was
+compared; the record we have is the author's word. The p-values quoted for key 381 (0.005 and 0.0323) are the
+smallest a test with 200 and with 30 shuffled keys can give (1/201 and 1/31). The key No. 381 table and the claim
+about «е» are untested here. In K2, 19 of the 31 bigrams with several codes begin with е and 12 do not.
+
+**Earlier mentions of f.0754.** In #803 Andrei Aleksandrov already took II/793 лр and II/282 тд from "the Russian
+note on 0754", and the maintainer listed "the contemporary note on 754" among the sources, so f.0754 was known to
+hold text that matches the start of 4945. Whether it is the whole clear was not said; Brice Dudout wrote in
+#803 that 4945 has no contemporary decipherment. The claim that the whole of f.0754 is the clear of 4945 is first
+posted on 4 Dec 2026 (#1255 comment, 14:34 UTC, then #1266); the author gives no earlier dated record. Priority
+of the identification stays open, as for the K2 freeze, and credit does not depend on it.
+
 ## Status
 
 The result is "not read", with a partial key recovered from adjacent plaintext, as the
-maintainer classed it in #803. 4945, the only letter without a clear, has 3 of 18 words sure with K2.
-Whether the paired letters also count as read from the texts of the time is for the maintainer to
-decide.
+maintainer classed it in #803. 4945 has 3 of 18 words sure with K2; the clear claimed on f.0754 (#1266) is not
+counted until it has been transcribed and checked. If it holds, 4945 becomes an eighth pair like the other six, its
+counts are in sample, and the gap for 4945 closes; the class of the target does not change, because no letter is
+claimed as read here. Whether the paired letters also count as read from the texts of the time is for the
+maintainer to decide.
 
-Open: #840 (Andrei Aleksandrov's files); `compare_375.tsv`, from a script both contributors agree on;
-II/487 (яр in 519 by sense, ыс on the 5012 worksheet); Brice Dudout's «23» on 770_L07 (not supported)
-and «17» on 755_L01 (not checked yet); the later circulars of catalogue 756 on the roll (1906, 1910 and
-after).
+## Remaining gaps
+
+- 4945 against the claimed clear on f.0754 - blocker: not-attempted; the frame is not
+  transcribed here and the author's files (clear, anchors, alignment) have not been received
+- 4945, II/793 лр and II/282 тд - blocker: not-attempted; sense values until f.0754 is read
+- II/487 (яр in 519 by sense, ыс on the 5012 worksheet) - blocker: not-attempted; the author of #1266 also finds it
+  in ink on f.0733, which agrees with the slip already recorded
+- «23» on 770_L07 (not supported, the decode favours 33) and «17» on 755_L01 (not checked) - blocker:
+  not-attempted; need the frames
+- `compare_375.tsv`, from a script both contributors agree on, and Andrei Aleksandrov's files (#840) - blocker:
+  not-attempted; they wait on the contributors
+- the later circulars of catalogue 756: key No. 381 (packets f.0790-0792, 0818-0819 with worksheet 0825,
+  0823-0824, 0849) and the 1906 and 1910 circulars - blocker: not-attempted; nothing of the 381 table is in the
+  repository, and these are a different key and should be a folder of their own
+
+## Escalation
+
+- [x] siblings: the leaves next to 4945 (f.0753 clear of 3902; f.0754, claimed clear of 4945 in #1266, only through
+  the issue); the seven letters of key No. 375 are the folder
+- [x] clear-pages: f.0754 claimed as the clear of 4945 (#1266); not transcribed here
+- [x] known-keys: K2 applied to 4945: 45 of 60 codes filled; opening and end of the first page read
+- [n/a] print: no edition of M1486 (catalogue 756 vetting, 3 Nov 2026)
+- [n/a] key-rebuild: wait for the f.0754 transcription; the key is rebuilt from clear copies, not from the cipher
+- [n/a] retry: wait for the f.0754 transcription
+
+Open items for the contributors: #1266 (the f.0754 files and key No. 381); #840 (Andrei Aleksandrov's files);
+`compare_375.tsv`.
