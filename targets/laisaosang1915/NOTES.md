@@ -169,3 +169,19 @@ mother and sister are forcing her to marry one whom she does not like, and that 
 - `jnga` (G4 r3-r6), 儷 觱, six windows of line 6 - blocker: illegible (copying or transmission errors; non-syllable
   windows and an 11-letter word break the four-letter alignment)
 - 女 之 妹 of the opening, 願, 救, 秘 - blocker: illegible (doubtful letters j/y, "sc", r/v, a/o; 秘 is a rare code)
+
+### Update 4 Dec 2026: plates of 30 Nov - 1 Dec 2026
+
+Brice Dudout read five more pages on this sheet and sheets 2-3 (rules, answers and scoring in
+`targets/rosamonde1915/dudout/00304/plates-3011-0112/`, README there; the table is unchanged). On this sheet: plate
+150a (blind, letter by letter; **contrôles 11/12 ; seuil abaissé après coup par le relecteur (Brice Dudout)**) makes
+女 (fragile u), 願 and 救 sure. A free reading of line 6 (mots-0112, **lecture du relecteur (transcription libre)**)
+counts 10 signs, not 11, in G14 (`cobibetofo yabebupaku jocicopubi kohohepuri`), so the alignment holds to the end of
+the line. Plate l6-0112 (**planche aveugle, contrôles 3/3 (C02 hésitant a/o)**) makes 兄 同 來 宋 迫 sure (迫 fragile u).
+設 stays probable and contradicted (one letter read e, which gives 計); 法 is supplied from the sense (設法), the letters
+read (u three times, including elim-0112, **page non aveugle, attendu affiché ; pièges 3/3 rejetés**) give 洱; 下 and 電
+stay probable.
+
+Reading: 宋女*士{之}{妹} miss rosamonde soong 爲母姊迫*嫁非所願，求我救。今請兄令女子{秘}送下電到宋家，約他見。兄{設}[法]同來。{下}宋{電}。
+Count: **33 sure / 6 probable / 1 supplied / 0 unread of 40** (0.825 sure; was 25 / 6 / 0 / 9). Still read in part.
+The section above is the state of 30 Nov 2026 and is kept as filed.
