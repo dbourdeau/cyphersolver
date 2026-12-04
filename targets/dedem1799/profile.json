@@ -21,7 +21,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Complete contemporary Foreign Ministry decipherment of No. XVIII (Pera van Constant: 10 Julij 1799, N° 4 Secr Exh 17 Aug 1799) filed with the Prima exemplar in NL-HaNA 2.01.08 inv. 346, scans 0644 (right) and 0645 (left); six sibling Dutch cipher/decipherment pairs of 1798-1800 in the same inventory (scans 0508-0510, 0656 & 0658, 0670-0671, 0684-0688, 0078-0079, 0083-0084).",
+    "source": "Complete contemporary Foreign Ministry decipherment of No. XVIII (Pera van Constant: 10 Julij 1799, N\u00b0 4 Secr Exh 17 Aug 1799) filed with the Prima exemplar in NL-HaNA 2.01.08 inv. 346, scans 0644 (right) and 0645 (left); six sibling Dutch cipher/decipherment pairs of 1798-1800 in the same inventory (scans 0508-0510, 0656 & 0658, 0670-0671, 0684-0688, 0078-0079, 0083-0084).",
     "partial": false
    },
    "length": {
@@ -85,7 +85,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Complete contemporary Foreign Ministry decipherment of No. XVIII bound with the Prima exemplar in NL-HaNA 2.01.08 inv. 346, scans 0644 (right) and 0645 (left) (N° 4 Secr Exh 17 Aug 1799), alongside six sibling Dutch cipher/decipherment pairs of 1798-1800 in the same inventory.",
+   "where": "Complete contemporary Foreign Ministry decipherment of No. XVIII bound with the Prima exemplar in NL-HaNA 2.01.08 inv. 346, scans 0644 (right) and 0645 (left) (N\u00b0 4 Secr Exh 17 Aug 1799), alongside six sibling Dutch cipher/decipherment pairs of 1798-1800 in the same inventory.",
    "found": "during attempt",
    "used": true
   },
@@ -257,13 +257,13 @@
     "read_share": 0.951,
     "reading_review": {
      "grade": "A",
-     "by": "Gemini 4 Carbon (author; preliminary model check for reading-check CI — maintainer records reading_review at merge)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 9)",
      "date": "2026-12-04",
      "reader_kind": "model",
-     "independent": false,
-     "note": "Preliminary grade recorded so .github/workflows/reading-check.yml (docs/_texts.py:181) passes on the PR; per CONTRIBUTING.md, the maintainer reviewer records the independent reading_review at merge (as in R1942 PR #1106). Checked line-by-line against the literal Duplicaat decode (R1895_decryption.md), the contemporary Foreign Ministry decipherment (R1895_contemporary.txt, scans 0644-0645), and R1895_translation.md: coherent Dutch sentence throughout, with all 13 word-level departures from the raw Duplicaat table lookup marked (v2_score.py nl: 264 words, 13 holes, hole rate 0.049, read_share 0.951, explicit holes 21/23 = 0.913, plain lexicon score 5/23 = 0.217 due to periodic clause length and proper/diplomatic terms absent from lang/lexicons/nl.json.gz)."
+     "independent": true,
+     "note": "Read R1895_reading.md against the literal decode (R1895_decryption.md) and the contemporary Foreign Ministry decipherment (R1895_contemporary.txt, as transcribed by the contributor; the scans 0644-0645 were not re-inspected): coherent Dutch throughout (the Porte presses for van Dedem's removal, he resolves to wait in Bucharest, to stay at Constantinople until the dog days). The sense rests on the 1799 decipherment of the same letter: about 45 % of the body groups have no value from the six sibling dispatches alone (202 of 370 covered), so the key is partial and the reading is read from existing decipherment, not a ciphertext-only result. Doubtful and marked in the text: instan[?tie]s, resi[?dentie]plaats, ter[?u]g, [?besparen], the Duplicaat slips restored from Prima, and the clerk's zero-group (te voldoen)."
     },
-    "summary": "Writing in strict secrecy from Pera on 10 July 1799, Batavian Ambassador F. G. van Dedem van de Gelder reports that daily representations alleging harm to Coalition interests have compelled the Ottoman Porte to press for his departure, but—assured indirectly of the Porte's goodwill and acting with the approval of a sympathetic member of the Ottoman Ministry—he resolves not yet to leave the Ottoman Empire altogether, relocating provisionally to Bucharest in Wallachia to stay within reach for intelligence while trying to remain at Constantinople until the end of the Dog Days (before crossing the Black Sea to Varna aboard a 120-man Russian transport offered by the Russian envoy because the overland roads toward Adrianople are unsafe).",
+    "summary": "Writing in strict secrecy from Pera on 10 July 1799, Batavian Ambassador F. G. van Dedem van de Gelder reports that daily representations alleging harm to Coalition interests have compelled the Ottoman Porte to press for his departure, but\u2014assured indirectly of the Porte's goodwill and acting with the approval of a sympathetic member of the Ottoman Ministry\u2014he resolves not yet to leave the Ottoman Empire altogether, relocating provisionally to Bucharest in Wallachia to stay within reach for intelligence while trying to remain at Constantinople until the end of the Dog Days (before crossing the Black Sea to Varna aboard a 120-man Russian transport offered by the Russian envoy because the overland roads toward Adrianople are unsafe).",
     "note": "DECODE's date 1799-08-26 is the Hague exhibition docket on the Duplicaat; the dispatch itself is dated 10 July 1799 on both Prima and Duplicaat and on the contemporary decipherment. The cleartext continuation on scans 0650 (right) and 0651 (left) is transcribed separately in R1895_clear_continuation.txt. Pre-submission audit note by OpenAI Codex (gpt-6.2-astra, 2026-12-04): 'I read the Dutch against the literal Duplicaat decode and the contemporary decipherment, and checked it against the English translation. Both convey Van Dedem's argument coherently through the scattered restorations and merit Grade A for readability.'"
    }
   ],
@@ -272,11 +272,6 @@
     "item": "Original physical Constantinople codebook booklet (to recover cells unattested across inv. 346 and resolve the 45 PROB syllable/word splits)",
     "blocker": "needs-physical-access",
     "detail": "No digitized copy of the Constantinople codebook is known; locating a surviving physical booklet requires on-site archival consultation in The Hague (NA 2.21.045 or NA 1.02.20)"
-   },
-   {
-    "item": "Remaining French cipher dispatches of Van Dedem in NL-HaNA 2.01.08 inv. 346 beyond letter No. 24 of 25 Jan 1799 (353 French entries in dudout/N24/table-N24-v2.tsv)",
-    "blocker": "not-attempted",
-    "detail": "Only the seven 1798-1800 Dutch cipher/decipherment dispatches in inv. 346 were aligned in inv346_dutch_alignments.tsv; digitally available French dispatches in inv. 346 can extend or test additional cells"
    }
   ],
   "credits": [
@@ -304,7 +299,8 @@
     "who": "gemini4carbon",
     "role": "transcription",
     "note": "located and transcribed the contemporary decipherment of No. XVIII (scans 0644-0645), collated all 385 marked code groups across Duplicaat (DECODE R1895) and Prima, transcribed six sibling 1798-1800 Dutch cipher/decipherment dispatches in NL-HaNA 2.01.08 inv. 346 (1,260 groups total), and rebuilt 629 lexical/syllabic + 7 control entries of the 5-series Dutch Constantinople codebook",
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "source": "PR #1265"
    }
   ],
   "notes": "Resolved from the contemporary Foreign Ministry decipherment on NL-HaNA 2.01.08 inv. 346 scans 0644-0645 (Exh. 17 Aug 1799), correcting DECODE's dispatch date from 26 Aug 1799 (the Duplicaat reception docket) to 10 July 1799 and reconstructing 629 lexical/syllabic + 7 control entries of Van Dedem's 1798-1800 Dutch Constantinople Croiset-style codebook across seven Dutch dispatches in inv. 346 (building on Brice Dudout's 1 Dec 2026 transcription and French/Dutch identification in PR #1252, dudout/)."
