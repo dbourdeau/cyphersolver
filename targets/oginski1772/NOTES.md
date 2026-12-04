@@ -4,6 +4,7 @@ Status: no write-up (contributed folder; the maintainers write the page and thei
 
 AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, "Zbiór samych cyffer iuż decyfrowanych listów do korrespondencyi z JW. Ogińskim Posłem Polskim w Wiedniu należących", 1772-1774. A bound folio book of 323 scans: the cipher texts of the Polish envoy's despatches from Vienna in the First Partition years, with pasted slips lying over one another.
 
+Result plainly: one of eight held-out letters (T3-1, s165R) meets the pre-registered bar; seven miss it or fail a control. No letter is read to the project's read bar.
 Outcome method: read after matching with key from external sources (the cabinet's own key card, ZbPop 454). Extent: partial. One held-out letter of eight tested meets the pre-registered bar.
 
 ## Bottom line
