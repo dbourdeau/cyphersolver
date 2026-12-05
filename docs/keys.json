@@ -6006,6 +6006,22 @@
    "by": "Claude Fable (Anthropic API) agents for Brice Dudout",
    "year": 1570,
    "note": "alphabet of 21 letters plus homophones, nulls and 14 probable nomenclator codes recovered from the cipher transcription of BL Cotton Caligula C III f. 474 by an AI reading; found afterwards to agree with Tomokiyo's Norfolk Cipher key on all 21 letters. targets/ross1570/key.tsv."
+  },
+  {
+   "id": "k-oginski-card54",
+   "label": "The royal cabinet's key card N. 54 for Ogi\u0144ski at Vienna and Burzy\u0144ski in England and Holland, 1772 (AGAD ZbPop 454)",
+   "kind": "archive key",
+   "by": "the Polish royal cabinet",
+   "year": 1772,
+   "note": "A one-part Polish code (letters, syllables, words, numbers, months, places, persons) with null ranges; a second copy follows the Psarski Spa key in the same unit. Matched to the Polish despatches of ZbPop 317 and transcribed as 1,652 entries in targets/oginski1772/key/KEY.tsv (key_v3), with key_v4 from the second copy; it does not fit the French p.l.r. series."
+  },
+  {
+   "id": "k-oginski-plr-fr1",
+   "label": "Ogi\u0144ski's French p.l.r. code, Vienna 1772-1774 (KEY_FR_v1)",
+   "kind": "rebuilt here",
+   "by": "Malcolm McBratney, with Claude agents",
+   "year": 1772,
+   "note": "1,088 codes of a one-part French code recovered from training scans of ZbPop 317 and frozen before the test; the ZbPop 453 word list was a crib on training data. targets/oginski1772/plr/freeze/freeze6/KEY_FR_v1.tsv."
   }
  ],
  "links": [
@@ -9794,6 +9810,18 @@
    "target": "ross1570",
    "how": "rebuilt from",
    "note": "1,091 of 1,421 characters sure (76.8 %); validated once against the contemporary clear copy f. 102 (M 0.8615, best control 0.0615); nomenclator probable only"
+  },
+  {
+   "key": "k-oginski-card54",
+   "target": "oginski1772",
+   "how": "partial",
+   "note": "the cabinet's card matched to the Polish series of ZbPop 317 and transcribed; 1 of 8 held-out Polish letters passes and none reads to the bar"
+  },
+  {
+   "key": "k-oginski-plr-fr1",
+   "target": "oginski1772",
+   "how": "rebuilt from",
+   "note": "the French p.l.r. block s70R passes the pre-registered test (112/120 = 93.3% strict, J rank 1 at both seeds); s76L, s98R and s289L fail"
   }
  ],
  "sources": [
@@ -11458,6 +11486,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ross1570-f474"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-oginski-plr-fr1"
   }
  ],
  "unlinked": {

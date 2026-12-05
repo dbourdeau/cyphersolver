@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Ogiński (Polish envoy) at Vienna → the King and the ministry**, French \"p.l.r.\" and Polish \"p.l.m.\" cipher despatches, AGAD Warsaw, Zbiór Popielów 317 (key card ZbPop 454; contributed by Malcolm McBratney, PR #1228, #1294, #1295)",
+     "date": "1772-1774",
+     "landed": "5 Dec 2026",
+     "extent": "partial (French block s70R only; no read share measured)",
+     "result": "**Key recovered from the ciphertext** (the contributor's label; the ZbPop 453 word list was a crib on training data, so the category is for the paper's reviewers): a one-part French code of 1,088 values built from training scans, frozen, and tested once on four held-out blocks. **1 of 4 blocks passes**: s70R 112/120 = 93.3% strict with word-control rank 1 at both seeds; s76L (79.2%, fails the control), s98R (59.2%) and s289L (61.7%) fail. The s70R reading, written after the test, builds sentences in part (grade B: the salt mines, Kaunitz, Russia). The Polish series, matched to the cabinet's own key card, is not read: 1 of 8 held-out letters passes. AI work; no person has checked the transcriptions, keys or reading, and no image is reproduced. Open: the three failed French blocks, unvalued person codes, the Polish series, the clear copies of the time.",
+     "where": "[`targets/oginski1772/`](targets/oginski1772/) · [write-up](https://cyphersolver.com/oginski1772.html)"
+    },
+    {
      "target": "**Menzel (Bavarian correspondent at Hamburg) → Maximilian I, Elector of Bavaria**, report mostly in number cipher, Hamburg → Munich, BayHStA Kurbayern Äußeres Archiv 2451 ff. 83r-84r (catalogue 2191, class C; contributed by Brice Dudout)",
      "date": "23/13 Sept 1633 (received 22 Oct)",
      "landed": "4 Dec 2026",
