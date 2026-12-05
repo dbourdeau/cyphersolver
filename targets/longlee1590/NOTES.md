@@ -1,6 +1,6 @@
 # Longlée to Henri IV, duplicate of a dispatch from Madrid [December 1589 - February 1590] (BNE Mss/994, ff. 67r-67v)
 
-Status: in progress. Read in part (3 Dec 2026, after blind sign sheet longlee-fable-0212 and the integration of an independent reading by a model, Fable: 475 cipher words, 305 certain, 130 probable, 10 restored, 30 unresolved; sure words only 305/475 = 64.2%, certain + probable 91.6% (f. 67r 95.4%, f. 67v 84.5%); see the two sections of 3 Dec 2026 at the end. 20 Nov 2026, after blind sign sheets J and J2, the marking of the decrypt-audit places and the review of #820: 479 cipher words, 305 certain, 120 probable, 9 restored, 45 unresolved; sure words only 305/479 = 63.7%, certain + probable 88.7%; see Review of #820, 20 Nov 2026. 19 Nov 2026: 308 certain, 118 probable, 8 restored, 45 unresolved, 308/479 = 64.3%. Brice Dudout, 11 Nov 2026, after three blind re-reading plates; 478 cipher words: 310 certain, 107 probable, 8 restored, 53 unresolved (estimated); 87.2% read, below the 95% rule. 2 Nov 2026: 481 words, 86.3%).
+Status: in progress. Read in part (3 Dec 2026, after blind sign sheet longlee-fable-0212 and the integration of an independent reading by a model, Fable: 475 cipher words, 305 certain, 130 probable, 10 restored, 30 unresolved; sure words only 304/475 = 64.0% (305/475 = 64.2% as the author counted, with "Parme" certain; held probable at the review of 5 Dec 2026 until the sheet files are in sign_check/), certain + probable 91.6% (f. 67r 95.4%, f. 67v 84.5%); see the two sections of 3 Dec 2026 at the end. 20 Nov 2026, after blind sign sheets J and J2, the marking of the decrypt-audit places and the review of #820: 479 cipher words, 305 certain, 120 probable, 9 restored, 45 unresolved; sure words only 305/479 = 63.7%, certain + probable 88.7%; see Review of #820, 20 Nov 2026. 19 Nov 2026: 308 certain, 118 probable, 8 restored, 45 unresolved, 308/479 = 64.3%. Brice Dudout, 11 Nov 2026, after three blind re-reading plates; 478 cipher words: 310 certain, 107 probable, 8 restored, 53 unresolved (estimated); 87.2% read, below the 95% rule. 2 Nov 2026: 481 words, 86.3%).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Published there as an explained partial reading:
 https://bdudout.github.io/europe-chiffree/en/documents.html#longlee-1590
@@ -92,7 +92,7 @@ decrypt is `decryption.txt`; the 12 places are in this section), and one note li
 **Marked on 19 Nov 2026 (contributor).** After blind sign sheet J (Sign check J, 19 Nov 2026), the contributor marks the places still unmarked, so that the sure-word count is honest. Of the 12 places: Roisieu and l'argent are now read from the key with no emendation (sheet J: Roisieux, l'argent), and "Vre Mate" on f. 67v is {Vre} {Mate} (sheet J, answer "none / other shape"). The other nine: `partdeduc` {du}, `quelieust` {qu'il}, `accorderhquant` {quant}, `sattendeici` {s'attend}, `dauentaige` {d'auantaige}, `aurematcequi` Vre {Mate}, `chacung` {chacun}, `demandees` {demandes}; `uoulueentendre` needs no new mark, since the extra e sits in {uoulu}, already probable, and "entendre" is read from the key. The first five were looked at for sheet J and left out of it: their sign is clear, so the emendation stays an emendation. That is 8 words moved from certain to probable; certain + probable does not change.
 
 ## Remaining gaps
-- 45 words in unresolved segments (19 and 20 Nov 2026; 53 on 11 Nov), mostly f. 67v (f. 67v is 84.5% read, f. 67r 91.0%, certain + probable, 20 Nov 2026) - blocker: illegible; hesitant or look-alike sign shapes (Ω, 9 and ϱ; small attached loops) in the only images used, the DECODE study images R2253 views 4 and 5. The validated key is not at fault.
+- 30 words in unresolved segments (3 Dec 2026: 10 on f. 67r and 20 on f. 67v; 45 on 20 Nov, 53 on 11 Nov), mostly f. 67v (f. 67v is 84.5% read, f. 67r 95.4%, certain + probable, 475 words) - blocker: illegible; hesitant or look-alike sign shapes (Ω, 9 and ϱ; small attached loops) in the only images used, the DECODE study images R2253 views 4 and 5. The validated key is not at fault.
 
 ## Escalation
 - [x] siblings: the two other letters of the piece (ff. 64-65v, 1 April 1590; ff. 68-69, 3 March 1590) are edited by Mousset (1912) and were used to calibrate and validate the key
@@ -100,7 +100,7 @@ decrypt is `decryption.txt`; the 12 places are in this section), and one note li
 - [x] known-keys: Mousset's printed table (K0) and the keys K1-K3 were tried; K1-K3 failed validation and K4 was adopted
 - [x] print: Mousset 1912 (nothing for 15 Oct 1588 - 3 Mar 1590), Cryptiana, Ruble and the Calendar of State Papers, Foreign 1589-1596 (not read page by page) checked; nothing found
 - [x] key-rebuild: Mousset's table recalibrated on the hand of these copies (K4), validated at 0.874 of characters on a reserved portion of the 1 April letter
-- [ ] retry: two plates of doubtful signs were re-read on 2 November 2026 and the letter re-decoded with K4 unchanged (85.8% to 86.3%); three more blind plates on 11 November 2026 (FL2-L, TS/LS A+B, crossed o = OX), K4 unchanged (86.3% to 87.2%). Not tried: a sharper scan of ff. 67r-67v (BNE Digital was not checked), which could resolve the remaining shapes; blind sign sheet J on 19 November 2026 (9 signs, controls 2 of 2), K4 unchanged (87.2% to 88.9% certain + probable); blind sign sheet J2 on 20 November 2026 (4 omegas, controls 2 of 2), K4 unchanged (88.9%, then 88.7% after the review of #820)
+- [ ] retry: two plates of doubtful signs were re-read on 2 November 2026 and the letter re-decoded with K4 unchanged (85.8% to 86.3%); three more blind plates on 11 November 2026 (FL2-L, TS/LS A+B, crossed o = OX), K4 unchanged (86.3% to 87.2%). Not tried: a sharper scan of ff. 67r-67v (BNE Digital was not checked), which could resolve the remaining shapes; blind sign sheet J on 19 November 2026 (9 signs, controls 2 of 2), K4 unchanged (87.2% to 88.9% certain + probable); blind sign sheet J2 on 20 November 2026 (4 omegas, controls 2 of 2), K4 unchanged (88.9%, then 88.7% after the review of #820); blind sign sheet longlee-fable-0212 on 3 Dec 2026 (7 shapes changed, controls 3 of 3; its rule, answers and hashes are still owed in sign_check/, see sheet-longlee-fable-0212-record.md) and Fable's independent reading taken as input (K4 unchanged, 88.7% to 91.6% certain + probable). Open: the sheet files; a wider-strip look at f. 67v; the two plain l of f67r-29 (#18, #40) that the sense reads as u (continuera, gouuernement)
 
 ## Re-reading of 11 November 2026 (Brice Dudout)
 Follow-up to PR #212. Three blind plates of sign shapes on the DECODE images (no value or gloss shown, controls from the
@@ -268,3 +268,17 @@ f67v-04 (not on the band it was sent; f. 67v needs wider strips); the "small und
 Count on `reading.md` (same counting as above): 477 -> **475 words, 305 certain (64.2%), 130 probable, 10 restored,
 30 unresolved; certain + probable 435/475 = 91.6%** (f. 67r 307 words, 203 certain, 90 probable, 95.4%; f. 67v 168 words,
 84.5%, unchanged). Still read in part.
+
+## Review of PR #1213, 5 Dec 2026 (maintainer review, round 12)
+
+Integrated from the PR's new commit 44cd421ede only (its first three commits are already on main from #820); NOTES.md and
+profile.json merged by hand. Recounted from `reading.md` with a script: 475 words, 305 plain, 130 probable, 10 restored,
+30 unresolved, as the author states. The review of 3 Dec 2026 on the PR asked for three things:
+- the rule, answers, hashes and timestamp of sheet longlee-fable-0212 in `sign_check/`, as for J and J2: **not supplied**.
+  `sign_check/sheet-longlee-fable-0212-record.md` records the author's account from #820. As "Parme" is the one sure word
+  that rests on that sheet, it is held probable in `reading.md` (`{Parme}`): 304/475 = 64.0% sure; certain + probable
+  435/475 = 91.6% is unchanged. It goes back to certain when the files are added.
+- the new transcription, decryption and reading beside the earlier ones: the live files carry the version notes of 3 Dec
+  2026 and the files of 20 Nov 2026 are kept as `transcription_2026-11-20.txt`, `decryption_2026-11-20.txt`, `reading_2026-11-20.md`.
+- Remaining gaps and Escalation at 475 words / 30 unresolved: updated above.
+Still read in part, no page.
