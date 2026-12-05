@@ -1711,6 +1711,15 @@
    "kind": "reading",
    "result": "partial",
    "what": "The 37 despatches of 1792, the annex to No 249 and the slip to No 298 (39 pieces) re-decoded with key v8 on blind second copies, inputs frozen and posted on #1023 before decoding, first pass frozen. First-pass read shares 0.746 (No 286) to 0.922 (No 282), counted as 1 - holes/(words + holes) before the 169 open C6 groups are treated as holes; none reaches the 0.950 read bar. The contributor proposes 'read in part' per piece; the profile states stay 'not read' for the maintainer's ruling. Also disclosed: a person's check of the 13 disputed groups of H2 No 113 agrees with copy A at 12 of 13 and with the measured copy B at 0 of 13; H2's 79.0% stays the figure of record."
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "reading",
+   "result": "partial",
+   "what": "Maintainer review (round 11), PR #1284 (two files, no change to readings, key or profile), by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11): the contributor's per-piece count by the 19 Nov sure-word rule re-checked for arithmetic on the committed table (39 rows: holes = cipher words - sure words; hole causes sum to holes; shares recomputed; 13,969 sure of 17,541 cipher words, 0.796 pooled, for information only): all consistent. Sure shares 0.687 (No 294) to 0.922 (No 282); none reaches 0.95, so no piece is read; No 282 has 51 words, so no floor applies; the slip to No 298 has 37 words and 10 holes, so the TSV's floor_used = yes for it cannot hold (the floor allows 2 holes) and is read as 'floor not met'; its class is unaffected. The counts were not re-run from the readings and the 169 open groups were not re-settled on the images. A sample of the French readings (No 282) reads as sense with holes marked. No state is changed: every piece stays decoded, not read; the contributor's proposal of read in part is a ruling for the maintainers. Second pass, not the figure of record; no person has checked it.",
+   "technique": [
+    "other"
+   ]
   }
  ],
  "outcome": {
@@ -1780,6 +1789,14 @@
     "date": "2026-11-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1098",
     "published": true
+   },
+   {
+    "who": "mcbratney",
+    "role": "verification",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1284",
+    "note": "class proposal and per-piece sure-word count for the 39 pieces of 1792 (read in part proposed for all, none read), with Claude; PR #1284 (integrated in round 11)",
+    "date": "2026-12-05",
+    "published": false
    }
   ],
   "gaps": [
