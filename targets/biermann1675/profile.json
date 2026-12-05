@@ -221,6 +221,37 @@
     "notes": "Doubtful groups are kept as written in the transcription (34?, 365?, blot, sq, 320, 579); see the reading file."
    },
    "read": "read in part"
+  },
+  {
+   "id": "kopibog-1675-06-24-reetz",
+   "shelfmark": "Rigsarkivet, TKUA Almindelig del, Conrad Biermanns kopibog 1675 (S-1418), Daisy 2130515, Arkivalieronline images 250 (right), 251, 252 (ids 48574201-48574203)",
+   "date": "24 June 1675",
+   "year": 1675,
+   "country": "Denmark",
+   "route": "Copenhagen -> George Reetz (Madrid; Biermann for the King)",
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the copybook and no key sheet found for the Spanish family (keyhunt.md). The contributor's working key was rebuilt from repeated groups in the February and March letters to Reetz and a parallel French dispatch to Høeg (the 13 February letter, read with K55); the parallel is another letter of the same copybook, not a copy of this one. The closing paragraph (252 right) is clear French.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 685,
+    "unit": "mixed",
+    "measured": true,
+    "file": "minimumnz/1675-06-24_reetz_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Public Rigsarkivet scans (Arkivalieronline images 250-252), transcribed by an AI model (OpenAI Codex) for minimumnz; fresh AI sessions later froze their own transcriptions of 251 left (30 lines) and 252 left and recovered the half-paid fleet subsidy and the missing ships; not checked against the images by a person, and not checked against the images here.",
+    "image_quality": "fair",
+    "notes": "Doubtful glyphs are kept with a ? in the transcription and listed in minimumnz/1675-06-24_reetz_transcription_doubts.tsv (H02, L08, L14, L15, L16, L23, R05, T12). Length: 685 cipher groups (decode_reetz.py); docs/_check_profile.py --measure gives 855 tokens because it splits the words of the clear phrases in angle brackets."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -268,14 +299,15 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Knud Fabricius, 'Griffenfeld og Fuenmayor', Historisk Tidsskrift 8. r. II (1909-10), part 1 p. 37 and note 2 (contributor's report by Brice Dudout, issue #1232, 3 Dec 2026; not checked here): the original orders sent to Meyercrone, found in the Rigsarkiv, were deciphered with the key found there; a few ciphers of 3 April 1675 resisted him; no key for the other dispatches in the copybook (e.g. Klingenberg). Our reading of the Meyercrone letters is an independent re-reading from the copybook copies; the Høeg letters are possibly not in his text (unchecked). Separately, after the key was found here (26 Oct 2026), Brice Dudout published readings of the image-55 letters to Høeg (eighteen letters) and Meyercrone (nineteen letters; 6,103 groups, 99.4%) on Europe chiffree, 27 Oct 2026, made independently.",
+   "where": "Knud Fabricius, 'Griffenfeld og Fuenmayor', Historisk Tidsskrift 8. r. II (1909-10), part 1 p. 37 and note 2 (contributor's report by Brice Dudout, issue #1232, 3 Dec 2026; not checked here): the original orders sent to Meyercrone, found in the Rigsarkiv, were deciphered with the key found there; a few ciphers of 3 April 1675 resisted him; no key for the other dispatches in the copybook (e.g. Klingenberg). Our reading of the Meyercrone letters is an independent re-reading from the copybook copies; the Høeg letters are possibly not in his text (unchecked). Separately, after the key was found here (26 Oct 2026), Brice Dudout published readings of the image-55 letters to Høeg (eighteen letters) and Meyercrone (nineteen letters; 6,103 groups, 99.4%) on Europe chiffree, 27 Oct 2026, made independently. 5 Dec 2026, issue #1232 follow-up (minimumnz, not opened here): Fabricius's printed p. 54 note 4 cites a bilag (enclosure) to Biermann's 1 June 1675 letter to Meyercrone, and the paragraph above gives 300,000 rixdollars a year for the duration of the war; the copybook covering letter (dudout/texts/1675-06-01_meyercrone_reading.md) has 'trois cent mille escus par an pour l'espace de trois années, au lieu des deux cents dont Pomponne vous a parlé', after saying Terlon is forming a project. The two figures may belong to different documents (the covering letter and the enclosure); the wording of the enclosure stays open until the original is checked. No prior reading is known of the letters to Reetz, Gioë and Schröder (contributor's searches, not repeated here).",
    "found": "after reading",
    "used": false
   },
   "inputs": [
    "images",
    "cleartext context",
-   "key from archive"
+   "key from archive",
+   "crib"
   ],
   "attack": "key from archive",
   "human_role": "Pasted the catalogue task; no other input.",
@@ -475,6 +507,56 @@
    "kind": "literature search",
    "what": "The contributor searched the project, DECODE, Cryptiana and the literature by recipient, date and passage for each of the six letters and found no earlier reading; Fabricius's 1909-10 work on the Meyercrone orders (issue #1232) concerns another correspondence. Not repeated here.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "minimumnz (issue #1303): the letter to George Reetz in Madrid of 24 June 1675 (images 250 right, 251, 252 left) transcribed from the public Rigsarkivet scans by an AI model (OpenAI Codex), 81 lines with groups, 685 groups, clear words kept in angle brackets; the doubtful glyphs listed (H02, L08, L14, L15, L16, L23, R05, T12). Two fresh AI sessions froze their own transcriptions of 251 left and 252 left before seeing the key or the first one and recovered the half-paid fleet subsidy and the missing ships (reported by the contributor; their files are not in the folder). Not checked against the images by a person, and not checked against the images here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "technique": [
+    "repeat/pattern analysis",
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "The Reetz (Spain) family is not K55. The contributor's working key (131 entries after the June additions) was built from repeated groups in the February and March letters to Reetz and a parallel French dispatch to Høeg (the passage on the Swedish ambassador in the 13 February letter, read with K55); the March table unchanged values 624 of the 685 groups of 24 June, 667 with the June additions (the new values PY, 25, 531, 602, ZC, FLY, pbar2, Csup, 21, 20, 600, 740, 463, 534 and the provisional 619, 461, FRAMEDQ, 231). Reported by the contributor and filed as minimumnz/1675-06-24_reetz_key.tsv; the February and March letters are not in this folder, so the construction is not reproduced here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "decode_reetz.py (new, minimumnz/) applies the contributor's key to the transcription and reproduces the contributor's literal output exactly: 685 groups, 667 valued, 9 doubtful, 9 unvalued; no conflicting key entry. No shuffled-key or held-out control was run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "French reading and English translation of the cipher passages (minimumnz/), counted again word by word with count_reetz.py by the rule of 19 Nov 2026 (a corrected digit or letter, a supplied letter, a probable value and an unvalued code are holes): 237 cipher words, 203 sure (0.857), 34 holes; the six values met once and the provisional FRAMEDQ in two subsides are holes here and not in the contributor's count (211 of 238). Read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Proposed meanings for the unvalued groups of the Reetz letter, not adopted in the reading: 241 Hamburg (the Spanish treaty copy as described by Rodríguez Hernández), 137 the States, 201 Spain (the Klingenberg letter of 24 June names Spain and the States in that order), 435 the fleet, 658 18 vaisseaux (nine Dutch ships, Klingenberg 28 June draft), 206 and 54 unknown.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "what": "minimumnz searched the project, DECODE, the issues and pulls (Reetz, Reedz, Reedtz, scan 48574202), the Klingenberg readings and the literature for the 24 June letter and found no earlier reading; the same-day Klingenberg letter, the 28 June draft, Rodríguez Hernández's study of the Spanish treaty and Le Maire's dispatch calendar are parallels, not readings of this letter. Unpublished archives and authenticated DECODE files not searched. Not repeated here. The follow-up on issue #1232 (Fabricius p. 54 note 4, the bilag to the 1 June letter) is recorded in conditions.prior_solution.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -482,7 +564,8 @@
   "method_basis": "The key sheet (TKUA 'Chiffer' 1670-1709, image 55) is filed in a separate key volume and had not been connected with the copybook; it reads document A.",
   "contribution": [
    "transcription",
-   "decipherment with ambiguous key"
+   "decipherment with ambiguous key",
+   "key recovered"
   ],
   "class": "read in part",
   "key": "partial",
@@ -512,8 +595,9 @@
     "detail": "44 of 49 words sure (reading_1675-01-12_gioe.md). new_values.tsv proposes values for three of them, not adopted in the reading; the other Gioë letters to England are the place to confirm them. Mirrors the line in NOTES, Remaining gaps (added at the merge of PR #934, 24 Nov 2026)."
    },
    {
-    "item": "letters without a surviving key (Lilienkron, Gioë Moscow, Reetz, Lindenow, Klingenberg, Lincker, Meyercron 2 Jan, Høeg 21 June, Lente 21 June)",
-    "blocker": "not-attempted"
+    "item": "letters without a surviving key (Lilienkron, Gioë Moscow, Reetz in Spain except 24 June, Lindenow, Klingenberg, Lincker, Meyercrone 2 Jan, Høeg 21 June, Lente 21 June)",
+    "blocker": "not-attempted",
+    "detail": "Reetz, 24 June 1675, is read in part with the contributor's working key (minimumnz/, issue #1303); the other Reetz letters, whose repeated groups gave that key, are not in this folder."
    },
    {
     "item": "document A p105.24: one open-square sign",
@@ -528,9 +612,19 @@
     "item": "person's check of the six minimumnz transcriptions against the scans",
     "blocker": "not-attempted",
     "detail": "The transcriptions are an AI model's from the public scans, checked by a second AI session; no person has looked at them against the images (no human_check recorded)."
+   },
+   {
+    "item": "Reetz, 24 June 1675: groups 206, 241, 54, 658 18, 137, 201 and 435 (no value), the doubtful glyphs, the provisional values 619, 461, FRAMEDQ and 231 and six values met once (PY, Csup, 21, 20, 600, 740)",
+    "blocker": "open-codes",
+    "detail": "203 of 237 cipher words sure (0.857). The proposed meanings (Hamburg for 241, the States for 137, Spain for 201, the fleet for 435) rest on the Spanish treaty study and the Klingenberg letters of 24 and 28 June, not on a second occurrence of the code here; the other letters to Reetz and the Spanish key are the place to confirm them."
+   },
+   {
+    "item": "Reetz key: the contributor's working key is not tested on a letter that did not shape it, and no archive key sheet for the Spanish family is known",
+    "blocker": "no-key-material",
+    "detail": "The March table valued 624 of 685 groups unchanged, the 43 others carry the June additions fitted to this letter; a held-out test (a letter to Reetz of another date) was not made here."
    }
   ],
-  "notes": "In progress. Read with the image-55 key: document A and eleven Høeg letters (2 Jan - 9 Feb 1675) in this folder, 26 further Høeg and Meyercrone letters by Brice Dudout (dudout/). fraction_read is measured on document A only. The eleven Høeg letters read here are not yet listed in documents[] or outcome.texts. The letter to Gioë in England of 12 January 1675 (Tomáš Pavuk, issue #720) is listed in outcome.texts as read in part; it is not in fraction_read. Six letters to Gioë in England and Schröder (23 and 30 January, 6 and 13 February; 19 and 23 January), contributed by minimumnz (issues #1286, #1287, #1289, #1292, #1293, #1296), are read in part with the same key (minimumnz/), 24 of 29 to 63 of 67 cipher words sure; they are not in fraction_read.",
+  "notes": "In progress. Read with the image-55 key: document A and eleven Høeg letters (2 Jan - 9 Feb 1675) in this folder, 26 further Høeg and Meyercrone letters by Brice Dudout (dudout/). fraction_read is measured on document A only. The eleven Høeg letters read here are not yet listed in documents[] or outcome.texts. The letter to Gioë in England of 12 January 1675 (Tomáš Pavuk, issue #720) is listed in outcome.texts as read in part; it is not in fraction_read. Six letters to Gioë in England and Schröder (23 and 30 January, 6 and 13 February; 19 and 23 January), contributed by minimumnz (issues #1286, #1287, #1289, #1292, #1293, #1296), are read in part with the same key (minimumnz/), 24 of 29 to 63 of 67 cipher words sure; they are not in fraction_read. The letter to Reetz in Madrid of 24 June 1675 (minimumnz, issue #1303) is the first of the Spanish family read in part, with the contributor's own rebuilt key (not K55); 203 of 237 cipher words sure; it is not in fraction_read.",
   "credits": [
    {
     "who": "contemporary",
@@ -613,10 +707,21 @@
     "note": "Gioë in England, 13 February 1675, read in part with K55 (27 of 30 sure); 279, 365? and the prefix of infailliblement open",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1296",
     "published": false
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-05",
+    "note": "Reetz in Madrid, 24 June 1675, read in part with the contributor's own working key for the letters to Spain (not K55): 203 of 237 cipher words sure after the recount (211 of 238 claimed); the key, transcription, doubts, word ledger and independent checks are in minimumnz/; prior art searched in the project, issues, Klingenberg readings and the literature, no earlier reading found; worked with OpenAI Codex",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1303",
+    "published": false
    }
   ],
   "provenance": "mixed",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "minimumnz/1675-06-24_reetz_key.tsv"
+  ],
   "texts": [
    {
     "doc": "A",
@@ -1259,6 +1364,29 @@
     },
     "summary": "(Cipher) The Swedes claim to be so sure of England that they expect help in case of need; Count Niels Brahe has put forward nothing further and refers all substantive matters to Terlon, the rest being words that Gioë should handle with care. In clear: the Swedish troop and gun movements towards Norway, the Grand Chancellor's answer on Gioë's wish to visit home.",
     "note": "read_share is by words (rule of 19 Nov 2026): 27 of 30 cipher words sure, counted again at the review from the reading; the decoder was rerun here and reproduces the contributor's output (90 cipher groups). No person has checked the transcription against the images."
+   },
+   {
+    "doc": "kopibog-1675-06-24-reetz",
+    "label": "Copenhagen to Reetz in Madrid, 24 June 1675 (images 250-252, Arkivalieronline ids 48574201-48574203), minimumnz, issue #1303",
+    "transcription": "minimumnz/1675-06-24_reetz_transcription.txt",
+    "decryption": "minimumnz/1675-06-24_reetz_decryption.txt",
+    "reading": "minimumnz/1675-06-24_reetz_reading.md",
+    "translation": "minimumnz/1675-06-24_reetz_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.857,
+    "cipher_words": 237,
+    "holes": 34,
+    "cipher_markup": "**",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 13); reader_kind: model",
+     "reader_kind": "model",
+     "date": "2026-12-05",
+     "note": "Read as sentences: coherent French of 237 cipher words about the subsidies of Spain and the States (half of the fleet money paid, none of the nine ships in the Sound, the 16,000 men, the stipulated payments claimed from 1 June), with 34 holes marked in place: 8 words on a group with no value, 6 on a doubtful glyph, 11 on a provisional or once-met value, 7 with a letter corrected and 2 with a letter supplied. Graded B; 203 of 237 is far under the 95% bar, the key is the contributor's rebuilt one and not an archive key, and the transcription is an AI model's, not checked by a person."
+    },
+    "summary": "(Cipher) Biermann tells Reetz that the Spanish minister Lyra has paid his master's share of the levy money outside Hamburg and without the remittance costs, has paid only half of the fleet subsidy, and that none of the nine ships the States promised has reached the Sound; the King nevertheless presses on, has put 16,000 men in the field, and expects Spain and the States to pay the arrears and the subsidies for the action from the requisition or at least from 1 June. In clear: the Grand Chancellor's talk with the Spanish envoy and the deputies from Gottorp.",
+    "note": "read_share is by words (rule of 19 Nov 2026): 203 of 237 cipher words sure, counted again at the review word by word (count_reetz.py in minimumnz/) with the groups of the four values the contributor calls provisional (619, 461, FRAMEDQ, 231) and the six values met once and fitted to their word (PY, Csup, 21, 20, 600, 740) as holes; the contributor's own count is 211 of 238 and a count without the six once-met values is 209 of 237. Not K55: the key is the contributor's working key for the letters to Reetz (minimumnz/1675-06-24_reetz_key.tsv, 624 of 685 groups valued by the March table unchanged, 667 with the June additions), rebuilt from letters not in this folder; decode_reetz.py rerun here reproduces the contributor's output exactly (685 groups, 667 valued, 9 doubtful, 9 unvalued). No person has checked the transcription against the images."
    }
   ]
  }

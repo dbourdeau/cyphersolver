@@ -143,20 +143,65 @@ the other targets.
   key 394, with 16 of 18 pencil glosses matched in a pre-registered check. All model work, no person has
   re-checked. These are not part of key No. 375 and are not tested here.
 
+## PR #1309 (5 Dec 2026): the author's files, in `impossiblebearclaw/`
+
+The pull request carries what the zips of #1266 could not (author: impossiblebearclaw, with Google Gemini agents;
+no person re-checked every frame digit by digit, by the author's own statement). Filed unchanged: the f.0754
+transcription, the 60-triple alignment, the 415- and 598-code tables, the comparison with K2, the ciphertext and
+clear transcriptions, the timeline and `reproduce_375.py`. The frame itself was not reachable from the review session
+(NARA answers 403), so **f.0754 has not been read by us**. What was re-measured here, with our own script and not the
+contributor's, from the filed files:
+
+- The digits of `bare_0732_ct.txt` are the same 182 digits as `dudout/working/c4945.txt` (60 triples, «55» left).
+- The 415-code table `key375_v2_415.tsv` lists only 5078, 5015 and 5012 as sources (none from 3902 or 4945). Against
+  the filed alignment it gives 31 of 32 anchors, the one miss being II/404 (ва against вы, code 58); K2 gives 44
+  of 45 with the same miss. The author's counts hold.
+- **The aligned "clear" is not the ink of f.0754.** `pair_0754_pt.txt` is the clear laid out in the cipher's own
+  words: «ключ триста восемдесят первый войдет в всеобщее ... с первого июля с.г.», where f.0754 as the author
+  transcribes it (`f0754_diplomatic.txt`) has «Ключъ 381-й войдетъ во всеобщее ... съ Іюля с. г. послѣ перваго
+  пос/лѣ каковаго срока», with a clerk's repetition. The numeral is spelled out, the order «с первого июля» is
+  restored, «какого» replaces «каковаго», and the last row is cut at 12 columns; the author names the last three
+  as settled during the alignment. Measured by a text alignment, 16 of the 32 anchored cells lie on letters that the
+  transcribed ink gives as such (15 hits, and the miss at code 58); the other 16 lie on the spelled-out numeral, on
+  «первого июля» and similar, and all 16 are hits. So 31 of 32 tests the table against the clear as the author
+  expanded it, with the cipher in view for those words. It is a sound check of K2 and the 415-code table; it is
+  not a count of a clear read letter by letter from the frame.
+- The transcription of f.0754 is internally coherent and agrees with what K2 alone gave us on 4 Dec: the opening,
+  key No. 381 from 1 July (of 1895), and the retirement of keys 356 and 375. It adds the closing lines that fall on
+  the verso of f.0732, which was not filmed. That identification is therefore likely, and still rests on a
+  transcription made by a model and not seen by us.
+- **Blind or not.** Not blind in the sense of the holdout rule: the table, layout and cipher were fixed before f.0754
+  was downloaded (19:01 UTC log, local file times only, no external stamp), and f.0754 was then compared. That
+  makes the anchors a test of the table against a clear obtained afterwards, not a blind decipherment, and the
+  timeline cannot be checked here.
+- 4945 stays at 3 of 18 words sure. The clear is not counted until f.0754 is transcribed from the frame by a
+  second reader (one frame, Chrome). If it is, the sure words follow the 19 Nov rule: the spelled-out numerals,
+  the restored word order and «какого»/«каковаго» are holes, not sure words.
+- Code 58 as a slip of the 1895 clerk: the author's audit is of the ink on f.0732 (404 crisp), K2 has 404 = ва five
+  times; consistent, the crop is not here.
+- The `key375_v4_598.tsv` table adds 3902 and 4945 and is checked against K2 by the author (577 of 581 shared cells
+  agree; the four differences are typos or errata in `dudout/working/`). Not independent: same clear copies, and
+  4945 enters v4 through the same aligned clear. K2 stays the table of reference.
+- Priority: the identification of f.0754 as the clear of 4945 is first posted on 4 Dec 2026; the timeline dates it
+  to 2 Dec 2026 by local file times. Andrei Aleksandrov's #803 had already cited "the Russian note on 0754". Open.
+- The author withdraws the rule «every multi-code bigram begins with е» (12 non-е bigrams in K2, 5 genuine
+  homophones); filed as the author's audit, not tested against the frames.
+- Key No. 381 (294 codes) is a separate target, `nyconsulate1895/`, from the same PR.
+
 ## Status
 
 The result is "not read", with a partial key recovered from adjacent plaintext, as the
-maintainer classed it in #803. 4945 has 3 of 18 words sure with K2; the clear claimed on f.0754 (#1266) is not
-counted until it has been transcribed and checked. If it holds, 4945 becomes an eighth pair like the other six, its
+maintainer classed it in #803. 4945 has 3 of 18 words sure with K2; the clear on f.0754 (#1266, files in PR #1309) is
+transcribed by the author but not counted until a second reader has checked it against the frame. If it holds, 4945 becomes an eighth pair like the other six, its
 counts are in sample, and the gap for 4945 closes; the class of the target does not change, because no letter is
 claimed as read here. Whether the paired letters also count as read from the texts of the time is for the
 maintainer to decide.
 
 ## Remaining gaps
 
-- 4945 against the claimed clear on f.0754 - blocker: not-attempted; the frame is not
-  transcribed here and the author's zip (clear, anchors, alignment, 415-code table), attached to #1266 on 4 Dec 2026,
-  could not be downloaded from the review session; a pull request or a file in the issue body would settle it
+- 4945 against the clear on f.0754 - blocker: not-attempted; transcription and alignment received in PR #1309 (31 of 32
+  against the 415-code table, 44 of 45 against K2, re-measured here), but the frame was not reachable here and the
+  transcription was made by a model; a second reader on the frame is needed before it is counted
 - 4945, II/793 лр and II/282 тд - blocker: not-attempted; sense values until f.0754 is read
 - II/487 (яр in 519 by sense, ыс on the 5012 worksheet) - blocker: not-attempted; the author of #1266 also finds it
   in ink on f.0733, which agrees with the slip already recorded
@@ -164,19 +209,17 @@ maintainer to decide.
   not-attempted; need the frames
 - `compare_375.tsv`, from a script both contributors agree on, and Andrei Aleksandrov's files (#840) - blocker:
   not-attempted; they wait on the contributors
-- the later circulars of catalogue 756: key No. 381 (packets f.0790-0792, 0818-0819 with worksheet 0825,
-  0823-0824, 0849) and the 1906 and 1910 circulars - blocker: not-attempted; nothing of the 381 table is in the
-  repository, and these are a different key and should be a folder of their own
+- the 1906 and 1910 circulars of catalogue 756 - blocker: not-attempted; a different key. Key No. 381 is now its
+  own folder, `nyconsulate1895/` (PR #1309)
 
 ## Escalation
 
-- [x] siblings: the leaves next to 4945 (f.0753 clear of 3902; f.0754, claimed clear of 4945 in #1266, only through
-  the issue); the seven letters of key No. 375 are the folder
-- [x] clear-pages: f.0754 claimed as the clear of 4945 (#1266); not transcribed here
+- [x] siblings: the leaves next to 4945 (f.0753 clear of 3902; f.0754, the clear of 4945, transcribed by the author in PR #1309); the seven letters of key No. 375 are the folder
+- [x] clear-pages: f.0754 as the clear of 4945: the author's transcription is filed (PR #1309), not yet checked on the frame by us
 - [x] known-keys: K2 applied to 4945: 45 of 60 codes filled; opening and end of the first page read
 - [n/a] print: no edition of M1486 (catalogue 756 vetting, 3 Nov 2026)
-- [n/a] key-rebuild: wait for the f.0754 transcription; the key is rebuilt from clear copies, not from the cipher
-- [n/a] retry: wait for the f.0754 transcription
+- [n/a] key-rebuild: wait for the check of the f.0754 transcription; the key is rebuilt from clear copies, not from the cipher
+- [n/a] retry: wait for the check of the f.0754 transcription
 
-Open items for the contributors: #1266 (the f.0754 files and key No. 381); #840 (Andrei Aleksandrov's files);
+Open items: a second reading of f.0754 on the frame; #1266 and PR #1309 (answered by the files); #840 (Andrei Aleksandrov's files);
 `compare_375.tsv`.

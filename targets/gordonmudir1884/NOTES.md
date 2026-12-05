@@ -169,3 +169,14 @@ Next, in order:
    `python crib_attack.py` (about 2 minutes).
 4. Ask Durham whether the Sudan Archive holds Khalil Ibrahim's key or a decode (reading room), and for a better image
    of SAD.250/1/81.
+
+## 3 Dec 2026, four additions from Brice Dudout (issue #1215 note 10; his report from the Durham image and printed sources, not checked here)
+
+These do not reopen the closed target; nothing above is changed.
+
+1. **Probable date: 16 Muharram 1302 = 4/5 Nov 1884.** The foot of the sheet reads "١٦ م" under a year he reads ١٣٠٢ (1301 excluded: Gordon was not yet at Khartoum). The steamer *Bordeen* left Khartoum with the mail at dawn on 5 Nov 1884 (Gordon's journal), so the note probably went with it. Compare the "year digits 1300-1302" gap above.
+2. **Address:** "لسعادة مصطفى باشا ياور مدير دنقلة", i.e. Mustafa Pasha *Yawar*, mudir of Dongola; the transcription here has the address without "ياور".
+3. **"بختم غوردون"** ("under Gordon's seal"), in lighter ink on the left, is a scribe's formula, so the sheet is a **copy**: copying errors in the groups are possible.
+4. **Contemporary break.** Slatin's letter to Gordon (Hake, *The Journals of Major-Gen. C. G. Gordon at Kartoum*, App. R, p. 520) says Gordon's scribe wrote a dispatch "half Arabic and half cipher" so badly that they could decipher it; the Mahdi (App. U, p. 528) lists among the seized papers "the cipher dated Sept. 22, 1884, sent to Mustafa Jawer, Mudir of Dongola" (on the rank of Liwa). On that report the mixed system was broken at the time, which suggests a weak system, and "كما سبق التحرير" may point to the 22 Sept letter, which makes "لواء" a crib to test. The Prior work section above says this leaf is probably not the 22 Sept item; both statements stand: the leaf may be a later or a copy of a different letter.
+
+He also reads, in the closing lines, "حال حضورهم لنا" ("on their arrival with us"). Not tested against the groups.

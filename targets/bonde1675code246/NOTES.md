@@ -193,6 +193,38 @@ found. The reading is the chancery's own decipherment of the time, so this is no
 - Daniel Bourdeau checked the `Novembris` line and the reach of the gloss on the images (issue #629).
 - Brice Dudout: identification of the second code and of the letter, transcriptions, gloss reading and draft key,
   with Claude agents (Opus 5.5 for transcription, checks and key; Fable 5.2 for the gloss of G01-G20).
+- Viktor Kvant (issue #1311, with AI agents): the System 2 table (103 values), an independent transcription of 114 left and its decipherment; found as a shifted sibling of the main Bonde grid.
+
+## A second key for the whole code, from issue #1311 (Viktor Kvant, 5 Dec 2026)
+
+Viktor Kvant (GitHub Precatio, with AI agents) filed, on issue #1311, a table for this code, **System 2** (103 values), found
+as a shifted sibling of the main Bonde grid: numbers 9-28 are the main table shifted by +10, 29-159 shifted by +9, with å ä ö
+on 162/163/168/169 and the doubled consonants on 212 (tt), 216 (ll), 220 (mm), 224 (nn), 246 (tt). Files, with his
+transcription of 114 left (603 numbers) and his decode, are in `contributor_kvant/` (Zenodo 10.5281/zenodo.24869545,
+CC BY 4.0, downloaded 5 Dec 2026; the SHA-256 list is kept). His reading of 114 left is not blind to the gloss: the glossed tail
+L25-L32 trains the key (his own figures: SM 0.925 on the tail, held-out pencil gloss of 112R 54 of 54, bare lines L01-L24
+sv17 4.569 bits against 6.79 for 20 nulls, z +19.3; not re-run here).
+
+Replayed here with our own code (`contributor_kvant/replay/replay_sys2.py`, output `replay_sys2.out`), not his script:
+
+- His transcription of 114 left and our pass 3 (Dudout) agree on 587 of 604 numbers (0.972): two independent readings
+  of the same page by different agents.
+- The table applied to either transcription reads as Swedish sentences from L08 to the signature (`är tillsagt thetta hafve
+  iag väll bort ej öfverlöpa Her Cantzlers det ... som iag väll weet hwad han förmår ... hafwer iagh förment mig kunna honom
+  fritt härom anmoda ... om iagh kunde finna någon occasion att wiisa honom ... skall han uti wärcket finna ingen wara mera hans
+  tienare än iag ... Carolus Bonde Paris de[n] novembris`), with holes in L01-L07. Cut into 128 words by an AI agent
+  (`contributor_kvant/replay/114L_sys2_words.md`): **70 sure (54.7%), 41 probable, 17 holes**. Only sure words count, so
+  114 left is **read in part**, not read. The contributor's issue text gives the recipient as Chancellor De la Gardie; the stream
+  has `Her Cantzlers` and the gloss on 113 right `Herr Cantzlirådet`: not settled here.
+- The same table on 113 right L01-L18 (pass 4, Dudout) reads `Her cantzl.. det hafver att`, `på thet flitvänligaste`,
+  `i stockholm`, `affection`, `subs idier`, `tusen`: it explains the first half too, and does so far better than the draft key
+  (0.66). 113 right L19-L33 (301 numbers) is still not transcribed here, so there is no held-out test of our own.
+- Disagreements with the draft key are mostly in the å/ä/ö block (161-169) and the doubled-letter cells, where the draft
+  key's hypotheses were unchecked; this is the place to look first. The table and the draft key both stay on file.
+
+What this does not change: the class of this target (`in progress`, read in part), no page exists, and the first half of
+the letter is still read from the period gloss (Dudout). A new reading of 113 right (and so a full-letter read share) needs
+113R L19-L33 transcribed and the whole letter cut into words.
 
 ## Remaining gaps
 
@@ -203,3 +235,4 @@ found. The reading is the chancery's own decipherment of the time, so this is no
   the present gloss reading (Fable's key included); a better reading of G21-G33 would help more than a new key.
 - The block table and the doubled-letter cells (Fable's hypotheses) are unchecked against new text.
 - The recipient (Hoghusen?) is open. The gloss date is probably 18, not settled (the cipher's 18/28 dates the letter; see The date).
+- 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; 113 right L19-L33 not yet transcribed, so the table has no held-out test of our own

@@ -1959,6 +1959,11 @@ PAGES = [
          blurb='Seven circulars of 1891&ndash;1895 in one Russian bigram key, No. 375, on a NARA roll that also holds the clerks&rsquo; clear copies of six of them. Andrei Aleksandrov posted the first table of the key (472 values, 19 November 2026); Brice Dudout&rsquo;s independent table adds the seventh letter and corrects five readings, which the maintainer checked on the frames. The two tables agree on 464 of 468 shared codes, but both come from the same clear copies, and the freeze date of the second rests on local files. The key is partial and no letter is claimed as read.',
          quote='&ldquo;&#1096;&#1080;&#1092;&#1088; 375&rdquo; written on frame 0732 &middot; 464 of 468 shared codes agree &middot; the one letter with no clear copy has 3 of 18 words sure',
          rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); tables by Andrei Aleksandrov and Brice Dudout'),
+    dict(slug='nyconsulate1895', label='Key No. 381, New York consulate 1895&ndash;1902', year='1895&ndash;1902', y=1898, place='St Petersburg &rarr; New York', st='stuck', stt='key in part, not read',
+         title='Russian Foreign Ministry circulars to the New York consulate in key No. 381, 1895&ndash;1902',
+         blurb='Four circulars of 1897&ndash;1902 and a printed worked example in one Russian bigram key, No. 381, on the same NARA roll as key No. 375, each filed with a clear copy or worksheet. impossiblebearclaw, working with Google Gemini agents, built a table of 294 codes from them (147 in each rank, no conflict); a 190-code table made without the worksheet of the 1897 circular matched 32 of 32 anchors there. No letter is claimed as read: the table is a key recovered from adjacent plaintext, 853 of 1,000 codes per rank are unattested, and the transcriptions were made by models and not re-checked digit by digit.',
+         quote='&ldquo;&#1050;&#1083;&#1102;&#1095;&#1098; 381&rdquo; in pencil on frame 0818 &middot; 190-code table: 32 of 32 anchors on the held-out circular &middot; 294 codes, 853 of 1,000 per rank still unseen',
+         rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); transcriptions and table by impossiblebearclaw with Google Gemini agents'),
     dict(slug='nunez1899', label='N&uacute;&ntilde;ez to Limantour 1899', year='1899', y=1899.65, place='Mexico &rarr; Paris', st='partial', stt='read in part',
          title='Roberto N&uacute;&ntilde;ez to Jos&eacute; Y. Limantour, Mexico, 26 August 1899',
          blurb='A word-code telegram that the archive lists as without translation. The translation is filed as the next two records; a key frozen from three other glossed telegrams of the same code confirms 28 of its 65 code words, and the rest are read through the translation. A loan of 4 millions, a gold deposit at the Bank of England and the printing of bonds in the United States; 93.3% of words read, under the 95% bar.',
@@ -2557,6 +2562,11 @@ PAGES = [
          blurb='A Dutch despatch from the peace talks with Cromwell, intercepted by Thurloe&rsquo;s office and printed by Birch in 1742: three cipher passages, 136 groups, figures 6&ndash;33 for letters and eight three-figure groups from a new word code. Every royalist and Commonwealth key of 1653&ndash;60 on Cryptiana fails, and a hill-climb in Dutch and French finds no reading. A matched control shows the solver would have read a letter cipher of this shape, so the system is not what it seems, or the print is corrupt. Not solved.',
          quote='&ldquo;We are served with the same cypher; but hereafter to express particular words, we will rather make use of the new one&rdquo;',
          rights='Thomas Birch, Thurloe State Papers (1742), via the Internet Archive'),
+    dict(slug='beuningen1653', label='Van Beuningen to De Witt 1653', year='1653', y=1653.9, place='Uppsala &rarr; Johan de Witt', st='partial', stt='key from adjacent plaintext, partial',
+         title='Coenraad van Beuningen to Johan de Witt, Uppsala, 2 December 1653',
+         blurb='Three lines of number cipher in a letter of the Dutch envoy in Sweden, read by Chen-Yu Chu with a table built from the glosses of sibling letters of 1653: an alliance with Poland, that kingdom, an overture Sweden would take badly. Five of the seven cipher words are sure and two contain values proposed from the words themselves (71.4%, below the 95% bar). The images and the 1725 edition were not seen in the review, and no held-out test has been made.',
+         quote='&ldquo;alliancie met Polen&rdquo; &middot; &ldquo;dat Rijck&rdquo; &middot; &ldquo;ouverture soude by Sweden&rdquo;',
+         rights='Nationaal Archief, Archief Johan de Witt 3.01.17, inv. 2011; table and reading by Chen-Yu Chu'),
     dict(slug='comenius1655', label='Comenius to Klobusiczky 1655', year='1655', y=1655.4, place='Leszno &rarr; S&aacute;rospatak', st='partial', stt='existing decipherment, partial',
          title='Comenius to Andreas Klobusiczky, 1655',
          blurb='Comenius, at Leszno during the Swedish invasion of Poland, ended his report of 4 August 1655 to Rákóczi&rsquo;s councillor with one ciphered sentence. Szilágyi printed its decipherment in 1890 and Patera in 1892; the key rebuilt from it is the reciprocal table of Rákóczi&rsquo;s envoys that Szilágyi had printed in 1874, with one letter in conflict. A second cipher passage, of 24 May 1655, does not decipher with that table or as a simple substitution of Latin.',
@@ -3955,6 +3965,8 @@ IMAGES['sweden4306'] = ('sweden4306_lead.jpg', 'The first five cipher lines, mec
 IMAGES['rusdorff1628'] = ('rusdorff1628_lead.jpg', 'R4333 image 1: a German sentence with the figures 120. 65. 47. 83. 56. 103. 61. 77', 'Riksarkivet, Stockholm, Rusdorff to Oxenstierna 1628, letter 1, image 1, via DECODE R4333')
 IMAGES['oxenstierna1633'] = ('oxenstierna1633_lead.jpg', 'E 708 f. 20: four-digit codes inside clear Swedish, several glossed above', 'Riksarkivet, Stockholm, Oxenstiernska samlingen E 708, letter of 8/18 June 1633, f. 20, via DECODE R4338')
 IMAGES['nyconsulate1891'] = None
+IMAGES['nyconsulate1895'] = None
+IMAGES['beuningen1653'] = None
 IMAGES['todenwarth1643'] = None
 IMAGES['todenwarth1643b'] = None
 IMAGES['sp106r725'] = ('sp106r725_lead.jpg', 'DECODE R725 p. 3 (SP 106/10 f. 205), the codebreaker&rsquo;s fair key: the letter alphabet, the letters that stand for whole words, and the two word-lists selected by a bar or a tick over the figure', 'The National Archives, Kew, SP 106/10 f. 205, via DECODE R725')
