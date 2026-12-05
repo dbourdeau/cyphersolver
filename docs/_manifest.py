@@ -2751,6 +2751,11 @@ PAGES = [
          blurb='A letter of the Dutch Asiatic Council to Batavia with its sensitive words in a cipher of stacked digit pairs, filed beside its own clear minute. Brice Dudout rebuilt the letter key from the minute and validated it on two held-out lines (0.933 against at best 0.433 for shuffled keys). The content is the minute&rsquo;s: a second expedition to reinforce Java, to be told to the Governor-General in secrecy. The key is the new part.',
          quote='&ldquo;Heer Gouverneur Generaal zulks in secretesse gelieft te communiceren&rdquo;',
          rights='Letter: Nationaal Archief, The Hague, 2.01.27.02 inv. 209; key by Brice Dudout'),
+    dict(slug='bourdeaux1799', label='Bourdeaux 1799-1800', year='1799&ndash;1800', y=1800.5, place='Berlin &rarr; The Hague', st='stuck', stt='key in part, decoded, not read',
+         title='Bourdeaux to Van der Goes, Berlin 1799&ndash;1800',
+         blurb='Cipher letters of the Batavian charg&eacute; d&rsquo;affaires at Berlin, each with its clear copy bound beside it. Brice Dudout, with Claude agents and Fable, rebuilt a 509-code table from about 19 aligned pairs and tested it four times in advance: three tests failed and the fourth passed barely (0.857, one short letter). Run on the one letter with no clear copy, it decodes a notice about lemon-juice writing and then only scraps: about 9% of the words are sure, so it is decoded, not read.',
+         quote='&hellip; twee binnenzyden zyn met citroen geschreven &hellip;',
+         rights='Letters: Nationaal Archief, The Hague, 2.01.08 inv. 363 (no image shown); key and tests by Brice Dudout'),
     dict(slug='r1944', label='Bourdeaux 1801', year='1801', y=1801.1, place='Berlin &rarr; The Hague', st='found', stt='clear copy found',
          title='Bourdeaux to Van der Goes, Berlin 1801',
          blurb='Dispatch no. 16 of the Batavian charg&eacute; d&rsquo;affaires in Berlin, in a numerical code (DECODE R1944). The ministry&rsquo;s contemporary clear copy was found misfiled under R1946 and transcribed; the code groups were not decoded. It reports that a diplomat&rsquo;s cipher was stolen in St Petersburg.',
@@ -3897,6 +3902,7 @@ IMAGES['randolph1570'] = ('randolph1570_lead.jpg', 'BL Cotton MS Caligula C II f
 IMAGES['hamilton1569'] = ('hamilton1569_lead.jpg', 'BL Add MS 33531 f. 73r, Mary Queen of Scots to Archbishop Hamilton, 18 January 1569: the clear salutation and the first lines of cipher', 'British Library, Add MS 33531 f. 73r, via DECODE R8347')
 IMAGES['throck1569'] = ('throck1569_lead.jpg', 'BL Add MS 33531 f. 79r, Throckmorton to Moray, 20 July 1569: cipher words among the clear text, the interlinear decipherment faded under a water stain', 'British Library, Add MS 33531 f. 79r, via DECODE R8348')
 IMAGES['toulon1803'] = ('toulon1803_lead.jpg', 'R2034, the first five rows of code, each group under its series mark: wave, caret, double stroke, bar or plus', 'Nationaal Archief, The Hague, via DECODE R2034')
+IMAGES['bourdeaux1799'] = None
 IMAGES['mellon29'] = ('mellon29_lead.jpg', 'Mellon MS 29 f. 2v: the twelve zodiac signs, each followed by &ldquo;se chiama&rdquo; and its name in cipher', 'Beinecke Rare Book and Manuscript Library, Yale University, Mellon MS 29 f. 2v, via Yale Digital Collections')
 IMAGES['mellon136'] = ('mellon136_lead.jpg', 'Mellon MS 136 p. 24: the legend to the plates of the &ldquo;magische Machine&rdquo;, the only page wholly in the secret script', 'Beinecke Rare Book and Manuscript Library, Yale University, Mellon MS 136 p. 24, via Yale Digital Collections')
 IMAGES['moncada1524'] = ('moncada1524_lead.jpg', 'Cipher lines 1&ndash;4; line 2 ends with the passage the 1854 print left as dots: <em>me rogaua que le lleuase a Espa&ntilde;a</em>', 'Biblioteca Nacional de Espa&ntilde;a, MSS/20213/12 f. 1r, via DECODE R1191')
