@@ -1,0 +1,63 @@
+# bourdeaux1799: Bourdeaux (Berlin) to Agent Van der Goes, 1799-1800 (Nationaal Archief, 2.01.08, inv. 363)
+
+Status: key rebuilt and validated barely on one letter; the one letter without a clear copy (0224R) is read **in part, about 22 % of words sure. This is not a claim of reading.** Contributed by Brice Dudout (L'Europe chiffrée), 4 Dec 2026.
+
+**The transcriptions, the alignments, the key, the measurements and the reading were made by AI agents (Claude Opus 5.5; Fable 5.2 through the API for the key proposal and the 0224R reading) run by Brice Dudout. No person has checked them.**
+
+## Source
+
+Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 363: letters of Bourdeaux, chargé d'affaires of the Batavian Republic at Berlin, to the Agent Van der Goes, 1799-1800. Almost every cipher letter has its clear copy ("Van den Chargé d'aff. Bourdeaux ... (get.) Bourdeaux") bound next to it, so the plain text is known; the work here is to rebuild the code and to test it. **No image is in this repository**, and no crop: the licence of the scans was not checked on the inventory page.
+
+## The code
+
+A legation nomenclator in two parts. Numbers of 1-3 digits carry a mark above them (= ~ v : + " or none). The mark names an alphabetical section (+ A-C, 0 D, = G-M, ~ M-P, v R-V, : W-Z and countries, " names). Numbers grow roughly with the alphabet inside a section. About 1.3 groups per word, syllables, nulls, several homophones for frequent words.
+
+## Files
+
+- `key.tsv`: the 509-code key used in the R4 test (154 codes from table v3, 355 HIGH codes from Fable 5.2). Not a full code: 0224R is covered at about 27 %.
+- `transcriptions/`: cipher pages (`fusion/`, one file per page, after two blind passes and an arbiter), the letters used in the tests (`L0*-chiffre.txt`, `N09-chiffre.txt`), the two passes (`passeA/`, `passeB/`), the arbitrations and the hashes of each freeze.
+- `clairs/`: transcriptions of the period clear copies (text only), and `alignements/`: group-by-group alignments of cipher and clear copy (training pairs).
+- `validation/`: the four pre-registrations with their `.sha256`, `.tsq`, `.tsr` (freetsa.org), the four results, the frozen tables, the scripts, and the Fable key proposal (`fable-key/`). `validation/verify_hashes.py` checks every hash. The files are in French.
+- `reading-0224R.md`: the partial reading of 0224R.
+- `profile.json`.
+
+## Reproduce the R4 result
+
+From the repository root:
+
+    /usr/bin/python3 -I targets/bourdeaux1799/validation/scripts/mesure_v3.py targets/bourdeaux1799/key.tsv targets/bourdeaux1799/transcriptions/L0198-chiffre.txt targets/bourdeaux1799/clairs/L0198-clair.txt 1799 200
+
+Output: `score=0.8571 mots_decodes=42 groupes=171 mots_clair=309 ctrl_max=0.3947 ctrl_moy=0.2542 ecart=0.4624` (same as the frozen result).
+
+## Pre-registered tests (threshold: score >= 0.85, at least +0.30 over the best of 200 permuted keys, at least 40 decoded words)
+
+| letter | score | best control | gap | words | verdict |
+|---|---|---|---|---|---|
+| N09 (6 Aug 1799) | 0.614 | 0.351 | +0.263 | 57 | failed |
+| L0109 (17 Aug 1799) | 0.698 | 0.302 | +0.397 | 63 | failed |
+| L0127 (31 Aug 1799) | 0.730 | 0.200 | +0.530 | 259 | failed |
+| L0198 = R4 (18 Feb 1800) | 0.857 | 0.395 | +0.462 | 42 | **passed, barely** |
+
+Each rule was hashed and timestamped before the clear copy was opened. R4 used a rule fixed before the Fable proposal came back. One wrong word more on R4 gives 35/42 = 0.833. The 42-word minimum was passed by 2.
+
+## Doubts to keep in mind
+
+- The key is validated on **one short letter** (171 groups). The three earlier letters failed; they show the same code (large gaps over controls) but with too many wrong words.
+- The key mixes codes built by Opus agents from about 19 pairs with HIGH codes proposed by Fable 5.2 (an independent AI reading, not reviewed by a person).
+- The measuring script `outil.groupes` ignores groups with the double-stroke mark ("), about 1-4 groups per letter (3 of 81 in 0224R). This is why 0224R has 81 tokens in the raw file and 78 in the counts. Not changed after the freeze.
+- The Fable run received crops of the 0224R scan; they are not in this repository.
+- Short letters have noisy controls (best control 0.395 on R4, 0.200 on L0127).
+
+## Reading of 0224R (see `reading-0224R.md`)
+
+Berlin, 1 July 1800, "Confidentieel", 78 groups, no clear copy. The first 36 groups read as a notice: the inner faces are written with lemon juice, please hold them to the heat; the figures that follow are of no value. The second part (42 groups) builds no sentence. About 22 % of the words are sure (31 % in the first part). The next scan, 0225, is a letter in French in invisible ink (lemon) naming Lombard and Haugwitz: this fits, **as a hypothesis only**. To check: whether the inner faces of the sheet show browned writing.
+
+## Related codes
+
+- **R1944** (inv. 257, 31 Jan 1801, read by Daniel, `targets/R1944`): in an exploratory comparison (not pre-registered), 7 of 10 shared codes agree. A hint of one Berlin code in 1799-1801, not a proof.
+- **Croiset 34313** (`targets/toulon1803`): 12 shared codes, 0 agree. Different code.
+- **R1941** (Spaen, 1808): no marks, groups 15-1339: another system.
+
+## Prior art
+
+Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 363 in catalogue.json, research/leads.json, targets, or the PRs and issues. See the PR text.
