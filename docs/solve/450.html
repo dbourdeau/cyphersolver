@@ -65,7 +65,7 @@
 </section>
 
 <main>
-<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/NOTES.md" rel="noopener">targets/duben1764</a> is working on this cipher (status: in progress (no write-up page yet: the target is not finished, see Remaining gaps; catalogue 1616 narrowed on). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/NOTES.md" rel="noopener">targets/duben1764</a> is working on this cipher (status: in progress (no write-up page yet: the target is not finished, see Remaining gaps; catalogue 1616 narrowed on). <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/fredrik1765/NOTES.md" rel="noopener">targets/fredrik1765</a> is working on this cipher (status: in progress). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/450.html</p>
@@ -78,6 +78,7 @@ You are helping a public research project read historical cipher letters that no
 START HERE: the project is already working on this cipher. Read these notes before anything else and
 build on them; they record what was transcribed, tried and ruled out, and the next step:
   https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/NOTES.md  (status: in progress (no write-up page yet: the target is not finished, see Remaining gaps; catalogue 1616 narrowed on)
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/fredrik1765/NOTES.md  (status: in progress)
 
 THE CIPHER
   Title:          Düben to Queen Lovisa Ulrika, system B ('Chiffer n:o 2'), 1764
@@ -93,11 +94,12 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Catalogue: "Drottning Lovisa Ulrikas hemliga korrespondens. Brev från C.W. von Düben till N.P. Gyldenstolpe och Lovisa Ulrika 1764-1765 ... Chiffernycklar." Not on DECODE (no Lovisa Ulrika record), not in the repo. No decipherment seen on the sampled pages; interlinear decipherment not checked page by page. The 24 Oct Riksarkivet sweep listed K 259 as keys only; the 26 Oct sample (image 107) shows a full page of numeric cipher. 27 Oct 2026, Brice Dudout (email): Frederick II's letter of 3 March 1765 in this group is printed in the Politische Correspondenz, vol. 24, no. 15458 (one letter; Düben's code letters unaffected; targets/duben1764/). Narrowed to the unread part and restored 2 Nov 2026. 12 Nov 2026 (Brice Dudout, PR #477, checked): system B (images 118-124L) key rebuilt from the contemporary clear of 5 Oct 1764 (image 120, a draft of the same letter) and passed one pre-registered held-out test (0.563 against 400 controls, max 0.083; re-run); the 5 Oct letter is read with that clear, and 121-124L (1,247 groups, no clear) are read in part, 59.4% of word tokens sure by the README rule (about 70% in his count). Open: system A (entry 1616) and the rest of 121-124L. See targets/duben1764/. 13 Nov 2026 (Brice Dudout, PR #541, checked): images 127-128 are the contemporary clear of the 31 Dec 1764 letter 121-124L; the 12 Nov key re-tested once on it (0.5353 against 400 controls, max 0.0593), and the letter is now read through its period clear (612 of 613 words). So system B has no unread letter left in the Chiffer n:o 2 folder; the earlier '59.4%, no clear' line is superseded. Open: system A (entry 1616) and the Chiffer n:o 1 letters.
-  Outcome so far: In progress here, in targets/duben1764/.
+  Outcome so far: In progress here, in targets/duben1764/ and targets/fredrik1765/.
   Prior-art check: partial: interlinear decipherment of the 15 Nov 1765 letter written on the leaf (images 124R-126, viewed 2 Nov 2026); Frederick II letter of 3 Mar 1765 printed in PC 24 no. 15458 (Dudout)
   Check first: Page through the 223 images (bildvisning A0073297), list the cipher pages, check for interlinear decipherments, transcribe the key tables at images ~217-220 and test them on image 107.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/fredrik1765/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -165,9 +167,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> Catalogue: "Drottning Lovisa Ulrikas hemliga korrespondens. Brev från C.W. von Düben till N.P. Gyldenstolpe och Lovisa Ulrika 1764-1765 ... Chiffernycklar." Not on DECODE (no Lovisa Ulrika record), not in the repo. No decipherment seen on the sampled pages; interlinear decipherment not checked page by page. The 24 Oct Riksarkivet sweep listed K 259 as keys only; the 26 Oct sample (image 107) shows a full page of numeric cipher. 27 Oct 2026, Brice Dudout (email): Frederick II's letter of 3 March 1765 in this group is printed in the Politische Correspondenz, vol. 24, no. 15458 (one letter; Düben's code letters unaffected; targets/duben1764/). Narrowed to the unread part and restored 2 Nov 2026. 12 Nov 2026 (Brice Dudout, PR #477, checked): system B (images 118-124L) key rebuilt from the contemporary clear of 5 Oct 1764 (image 120, a draft of the same letter) and passed one pre-registered held-out test (0.563 against 400 controls, max 0.083; re-run); the 5 Oct letter is read with that clear, and 121-124L (1,247 groups, no clear) are read in part, 59.4% of word tokens sure by the README rule (about 70% in his count). Open: system A (entry 1616) and the rest of 121-124L. See targets/duben1764/. 13 Nov 2026 (Brice Dudout, PR #541, checked): images 127-128 are the contemporary clear of the 31 Dec 1764 letter 121-124L; the 12 Nov key re-tested once on it (0.5353 against 400 controls, max 0.0593), and the letter is now read through its period clear (612 of 613 words). So system B has no unread letter left in the Chiffer n:o 2 folder; the earlier '59.4%, no clear' line is superseded. Open: system A (entry 1616) and the Chiffer n:o 1 letters.</p>
-<p><b>Outcome so far.</b> In progress here, in targets/duben1764/. Prior-art check: partial: interlinear decipherment of the 15 Nov 1765 letter written on the leaf (images 124R-126, viewed 2 Nov 2026); Frederick II letter of 3 Mar 1765 printed in PC 24 no. 15458 (Dudout).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/duben1764/ and targets/fredrik1765/. Prior-art check: partial: interlinear decipherment of the 15 Nov 1765 letter written on the leaf (images 124R-126, viewed 2 Nov 2026); Frederick II letter of 3 Mar 1765 printed in PC 24 no. 15458 (Dudout).</p>
 <p><b>Check first.</b> Page through the 223 images (bildvisning A0073297), list the cipher pages, check for interlinear decipherments, transcribe the key tables at images ~217-220 and test them on image 107.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/NOTES.md" rel="noopener">targets/duben1764/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/duben1764" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/NOTES.md" rel="noopener">targets/duben1764/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/duben1764" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/fredrik1765/NOTES.md" rel="noopener">targets/fredrik1765/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fredrik1765" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d93a285d"></script>
+<script src="catalogue-data.js?v=3b34b424"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>
