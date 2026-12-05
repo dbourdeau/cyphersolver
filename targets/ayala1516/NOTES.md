@@ -82,3 +82,7 @@ nu[n]ca), "solo por **tocar** a v. s." (we had otra carta), "después de **oyda*
 "**con juramento** lo comunicásemos". Apart from these and some spelling normalisation by the editors, our reading agrees with the print.
 
 For the paper: the reading was made without the edition (no contamination). The edition was found afterwards and used only for verification.
+
+## 3 Dec 2026, a sign question from R10024 (Brice Dudout, issue #1215; his report, images not seen here)
+
+In R10024 (Ayala to Cisneros, Brussels, 12 July), **m** is the hooked loop-and-stem sign (forman, muy, menester, casamiento); the circle crossed by a vertical stroke occurs there only as the second r of "rr" (Darrada, correo), and the A-shaped sign is d in "Darrada" (Tomokiyo has "cl?"). This bears on the correction "Φ = m" above: the sign read as m in R9954 may be the hooked sign, or Φ may be an r/m homophone. He suggests looking at R9954 "comendador, mucho". Not examined here: the key corrections above stand as written, and this is recorded as an open question, not a change. He also notes that Adrian's own letters of 1520-21 (`adrian1520`, `adrian1521`) use a dotted trigraph code, a different system, and that none of his open files uses this key.

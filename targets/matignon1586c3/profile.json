@@ -229,44 +229,71 @@
    "kind": "verification",
    "what": "Reading audit, per-document pass (George Lasry's sentence test): f. 276 and f. 179 read from SOLUTION.md (A); fr. 15573 ff. 379-381 (Burford v0.5) has a garbled word in nearly every sentence and no translation (C confirmed). Relabelled decoded, not read; class read in part kept; fraction_read 0.9118 -> 0.305.",
    "result": "failed",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "transcription",
-   "technique": ["manual reconstruction"],
+   "technique": [
+    "manual reconstruction"
+   ],
    "what": "fr. 15573 ff. 379-381: Gallica btv1b90618780 views 740-745 fetched at full size (openapi.bnf.fr IIIF); f. 379r ll. 1-3 compared with Burford's sign names (no label changed). No contemporary decipherment, print or DECODE record; no other copy of the Cipher-3 key found.",
    "result": "partial"
   },
   {
    "date": "2026-10-23",
    "kind": "reading",
-   "technique": ["manual reconstruction", "contextual inference"],
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
    "what": "fr. 15573 ff. 379-381: Burford's literal decode divided and punctuated into a partial reading with every departure bracketed (54 [?word]s; new: 'veu la saison qui est proche de l'iuer', 'president [?Brulart]', 'baillant trois cents escus a vostre seur'), English added. b17_score.py (fr): 0.299 (20/67), explicit holes 0.433; Burford's unpunctuated normalised text scores 0.55 only because code word-breaks cut garble into short words. Kept decoded, not read.",
    "result": "failed"
   },
   {
    "date": "2026-10-23",
    "kind": "literature search",
-   "technique": ["other"],
+   "technique": [
+    "other"
+   ],
    "what": "fr. 15573 views 724-757 (ff. 368-387) contact-sheeted and ff. 377-378 read at 1400 px for a clear copy, minute or decipherment of ff. 379-381: none (ff. 377-378 are town petitions to the King; ff. 382-384 blank and address; ff. 385-386 another cipher addressed to Villeroy).",
    "result": "failed"
   },
   {
    "date": "2026-10-23",
    "kind": "hypothesis",
-   "technique": ["beam/DP decoding", "language-model scoring"],
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
    "what": "research/reading_audit/r2j_lattice.py: word lattice over Burford's signs with the Henri IV letters' vocabulary, single-sign substitutions tallied per sign class. Recurring second values kept after a word-by-word check: C = h, p+ = b, b = y, g = o, Lr = n; rejected d = s, z3 = et, 9t = e (value).",
    "result": "partial"
   },
   {
    "date": "2026-10-23",
    "kind": "reading",
-   "technique": ["manual reconstruction", "contextual inference"],
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
    "what": "ff. 379-381 re-read at every break on the full-size IIIF views (four-line bands): f. 379v l. 3 bleed-through p removed ('la dite riuiere'); reading rebuilt with the second values and look-alike alternates (28 letters, 1.2%); unbracketed words checked against the signs with r2j_matignon_carry.py and b30's unsupported words corrected. v2_score fr: explicit holes 0.344 -> 0.590 (36/61), plain 0.279 -> 0.426. Marked read (B), at the edge of the bar.",
    "result": "worked"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "Issue #1215 note 5 (Brice Dudout, 3 Dec 2026), recorded in NOTES: his reading v4 reaches 95.2% by his count only through probable and restored words from an independent model reading; status stays decoded, not read; v3/v4 files not in the repository, nothing counted here.",
+   "result": "partial",
+   "date": "2026-12-05"
+  }
  ],
  "outcome": {
   "method": "read with known key",

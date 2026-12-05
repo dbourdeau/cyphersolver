@@ -295,3 +295,7 @@ others from context would produce a text of the model's making, so none is offer
 - `decode.py`: decryption, span check and controls (standard library only).
 - `align_part2.py`: aligns the known groups of part 2 with a printed text (section 10).
 - No images are kept here; the scans are linked above.
+
+## 3 Dec 2026, groups 429-430: a pencil correction (Brice Dudout, issue #1215; his report, image not seen here)
+
+On the NARA image (RG 59, 763.72111/4443, M367 roll 166, sheet 2, row 10) a contemporary pencil correction "6064 5756" stands above "5965 4003", joined by a brace. `transcription.txt` already records it ("pencil above: 6064", "pencil above: 5756"), but `ciphertext_part2.txt` and `decryption_part2.txt` keep 5965 4003. So the value "erst" given to group 430 (4003) in the second text probably rests on a group the clerk corrected. With the correction the passage reads 5782 4865 6064 5756; 6064 occurs twice elsewhere in the second text (groups 287 and 342, both times before 0029). Checked here against `transcription.txt` only: line 57 has the pencil marks, and 6064 stands in lines 43 and 49. The files are not changed: no reading of the second text is claimed (0 sure words on his side, and here part 2 stays unread beyond the 69 function-word groups), so this is a proposed correction of the transcription, not a result.
