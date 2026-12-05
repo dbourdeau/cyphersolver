@@ -1,4 +1,4 @@
-Status: in progress (alphabet recovered from the headwords; 62 of 110 words of one page read; leaves 5–36 not transcribed, no outside blocker)
+Status: in progress (alphabet recovered from the headwords; leaf 4 read in part, leaves 5–6 transcribed sign by sign, leaves 7–36 not read; stopped 5 Dec 2026 at the user's request, no outside blocker for leaves 11–36)
 
 # NLI Ms. Heb. 8° 2550=28: a Hebrew–English Bible lexicon in a private alphabet (Ribeauvillé, 19th century)
 
