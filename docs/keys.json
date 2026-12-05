@@ -5998,6 +5998,14 @@
    "by": "tttzqw, with Gemini 4 Carbon",
    "year": 1803,
    "note": "The table behind targets/toulon1803; compared with the Berlin key of bourdeaux1799 on 12 shared marked codes, none agrees."
+  },
+  {
+   "id": "k-ross1570-f474",
+   "label": "Ross's cipher, f. 474 (Norfolk Cipher alphabet), 1570",
+   "kind": "rebuilt here",
+   "by": "Claude Fable (Anthropic API) agents for Brice Dudout",
+   "year": 1570,
+   "note": "alphabet of 21 letters plus homophones, nulls and 14 probable nomenclator codes recovered from the cipher transcription of BL Cotton Caligula C III f. 474 by an AI reading; found afterwards to agree with Tomokiyo's Norfolk Cipher key on all 21 letters. targets/ross1570/key.tsv."
   }
  ],
  "links": [
@@ -9780,6 +9788,12 @@
    "target": "bourdeaux1799",
    "how": "rebuilt from",
    "note": "table rebuilt from the clear copies of inv. 363 (154 codes) and extended with 355 proposals from Fable; validated barely on L0198, applied to 0224R, which has no clear copy"
+  },
+  {
+   "key": "k-ross1570-f474",
+   "target": "ross1570",
+   "how": "rebuilt from",
+   "note": "1,091 of 1,421 characters sure (76.8 %); validated once against the contemporary clear copy f. 102 (M 0.8615, best control 0.0615); nomenclator probable only"
   }
  ],
  "sources": [
@@ -11440,6 +11454,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-bourdeaux1799"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ross1570-f474"
   }
  ],
  "unlinked": {
