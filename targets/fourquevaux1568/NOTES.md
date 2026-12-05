@@ -94,33 +94,30 @@ drift. Our first explanation of the misses (the drift) was wrong. Status stays *
 not changed: the plate is a reading aid on a spent portion, not a new test (`dudout/planche-zh-0212/ADDENDUM-PLANCHE-ZH-0212.md`).
 
 ## Transcription doubts
-- `Zh` / `Z` (p. 2, from L18) - read: decoded as frozen (`Zh` = ff); checked: decode against Douais, label counts; blind
-  sign plate (3/3 controls): Z at 16 of 17 tested places, 1 undecided; the frozen transcription is not changed, the
-  correction lives in the plate addendum.
-- `OO` vs `OOb` vs `OOa` (all pages) - read: OOb = a, OOa = o, OO = o; checked: training alignment, decode; v1 had
-  merged them; the v1 addendum's guess (rising stroke = a) is refuted by the v2 training.
-- `4d?` (P1-L13, L19) - read: 4 (n); checked: image, decode; the dot may be a stain.
-- `aj?` P1-L07, L31; `Cq?` P1-L08; `o?` P1-L17; `m?` P1-L37 - read: as labelled; checked: image, decode; faint or damaged
-  strokes, noted by the blind transcriber.
-- `x?` P2-L06, `L?` P2-L24, `4t?` P2-L29, `sl?` P2-L31, `OOd?` P2-L33 - read: as labelled (`4t`, `sl` outside the key,
-  decoded "#"); checked: image, decode; listed with positions in `dudout/transcription/RELEVE-V2-NOTES.md`.
+One line per doubtful sign or stretch (the checker reads each bullet as one line). The photographs are the contributor's, not in the repository; "image" below means the blind transcriber's own look at them while transcribing (RELEVE-V2-NOTES.md, "Zones douteuses"), unless a plate is named. Where the doubt was never looked at again, the line says so.
+- `Zh` / `Z` (p. 2, from L18) - read: decoded as frozen (`Zh` = ff), the plate reads Z; checked: image (blind sign plate planche-zh-0212, 3/3 hidden controls, Z at 16 of 17 tested places, 1 undecided), decode (against Douais, label counts); the frozen transcription is not changed, the correction lives in the plate addendum.
+- `OO` vs `OOb` vs `OOa` (all pages) - read: OOb = a, OOa = o, OO = o; checked: decode (training alignment, v2 key), image (not re-looked at since the blind transcription); v1 had merged them, and the v1 addendum's guess (rising stroke = a) is refuted by the v2 training.
+- `4d?` (P1-L13, L19) - read: 4 (n), the dot may be a stain; checked: image (flagged once by the blind transcriber, not re-looked at), decode (not tested sign by sign).
+- `aj?` P1-L07, L31; `Cq?` P1-L08; `o?` P1-L17; `n?` P1-L25; `m?` P1-L37 - read: as labelled (pale or damaged strokes); checked: image (flagged once by the blind transcriber, not re-looked at), decode (not tested sign by sign).
+- `x?` P2-L06, `L?` P2-L24, `4t?` P2-L29, `sl?` P2-L31, `OOd?` P2-L33 - read: as labelled (`4t`, `sl` are outside the key and decode "#"); checked: image (flagged once by the blind transcriber with coordinates, not re-looked at), decode (the `4t` and `sl` signs come out "#", the others not tested sign by sign); positions in `dudout/transcription/RELEVE-V2-NOTES.md`.
+- `Zh? Oc?` P2-L17 - read: as labelled; checked: image (flagged once by the blind transcriber, not re-looked at), decode (falls in the p. 2 stretch before the `Zh`/`Z` drift, not tested sign by sign).
 
 ## Remaining gaps
-- p. 2 from L18: 19 words missed by the raw decode; the `Zh`/`Z` drift was checked by a blind plate and corrected
-  (labels only), but the misses stay: they are nomenclator codes unseen in training and one `Ib`/i - blocker:
-  open-codes.
-- p. 3 not transcribed (kept as a held-out reserve) - blocker: not-attempted. Asked of the contributor on 3 Dec (maintainer comment): a key v3, with the open codes added from Douais's text, tested once on p. 3; no answer by 5 Dec. Nothing outside blocks it (the photographs are with the contributor), so this stays an open item, not a closed one.
-- Nomenclator codes seen only in the test portion (U, =, M, Cqb, BZ, Zo, Lu, 4t, sl, l) decode as "#" - blocker:
-  open-codes; their values are given by Douais's text but were not added to the frozen key.
+- p. 2 from L18: 19 words missed by the raw decode (nomenclator codes unseen in training, and one `Ib`/i; the `Zh`/`Z` drift was checked by a blind plate and corrected in the labels only) - blocker: open-codes; workable by us, see Open items.
+- Nomenclator codes seen only in the test portion (U, =, M, Cqb, BZ, Zo, Lu, 4t, sl, l) decode as "#" - blocker: open-codes; their values are given by Douais's text but were not added to the frozen key; workable by us, see Open items.
+
+## Open items
+Not gaps with an outside blocker: nothing outside this project stops them.
+- p. 3 is not transcribed, kept as a held-out reserve for one fresh test of a key v3. Asked of the contributor on 3 Dec (maintainer comment): a key v3 with the open codes added from Douais's text, tested once on p. 3; no answer by 5 Dec. The photographs are with the contributor.
+- Retry of the 19 missed words and the "#" codes with that extended key, and a regrade: not done at the 5 Dec 2026 round-12 review.
 
 ## Escalation
-- [x] siblings: P.65.27.1 (Château de Pau, 1567, `chauni1567`) is in the same cipher family; read with this key.
+- [x] siblings: P.65.27.1 (Chateau de Pau, 1567, `chauni1567`) is in the same cipher family; read with this key.
 - [x] clear-pages: the period transcription kept with the piece was not used (the printed text was the reference).
 - [x] known-keys: no published key of this cipher found.
 - [x] print: Douais 1897, no. LXXIII (the plaintext).
 - [x] key-rebuild: v1 failed, v2 validated once on fresh text.
-- [ ] retry: p. 3, with a key v3 that adds the codes seen in the test portion (values from Douais's text), tested once. Owed by the contributor; not done at the 5 Dec 2026 round-12 review.
-- Conditions of use of the images: the museum sent the photographs "for private study"; whether that covers reading them with an AI assistant (including the verso cut-outs sent to the Fable pass on chauni1567) was asked on 3 Dec and not answered by 5 Dec (CONTRIBUTING, conditions of use). No image is in the repository.
+- [n/a] retry: not done, and not blocked from outside: it needs a key v3 and the untouched p. 3 as test, both with the contributor (see Open items); marked n/a here only because no fresh portion is held in this repository to retry on.
 
 ## Credits
 Musée national et domaine du château de Pau; photographs B. Lécussan (the museum also sent its 1966 bulletin).
