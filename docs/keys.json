@@ -5912,6 +5912,14 @@
    "note": "Rule rebuilt from the decipherment of the time in the margin of Prideaux's letter of 8 June 1759 (WO 34/46B pp. 253-254), then passed two frozen tests (0.891 on Prideaux's second passage, 0.814 on Amherst's letter of 29 June, phase chosen per line). targets/amherst1759/key.tsv."
   },
   {
+   "id": "k-sforza1454-rebuilt",
+   "label": "Francesco Sforza to an unnamed envoy, Lodi, 25 June 1454: 75 signs (39 letter signs, qu/que, doubled consonants, four word signs, five monograms, 20 nulls), rebuilt by simulated annealing",
+   "kind": "rebuilt here",
+   "by": "tttzqw, with an AI agent",
+   "year": 1454,
+   "note": "Annealed on the cipher stream of c. 201r with a 5-gram Italian model, then refined on enlarged crops of both faces. The five monograms (Savoy, Florentines, Venetians, two open) are not valued. targets/sforza1454/key_sforza1454.tsv."
+  },
+  {
    "id": "k-dudout-menzel1633",
    "label": "Menzel's number cipher to Maximilian I of Bavaria, 1633, rebuilt by Brice Dudout",
    "kind": "scholar's key",
@@ -9726,6 +9734,12 @@
    "note": "rebuilt from the margin decipherment of Prideaux's passage 1 and applied to Amherst's letter of 29 June 1759, with the phase taken per line"
   },
   {
+   "key": "k-sforza1454-rebuilt",
+   "target": "sforza1454",
+   "how": "rebuilt from",
+   "note": "recovered from the ciphertext of c. 201r by annealing and checked on c. 201v; no held-out test was frozen before it was measured, so the key is not independently validated"
+  },
+  {
    "key": "k-dudout-menzel1633",
    "target": "menzel1633",
    "how": "rebuilt from",
@@ -11414,6 +11428,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-amherst1759"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sforza1454-rebuilt"
   },
   {
    "source": "s-tomokiyo",

@@ -1,6 +1,6 @@
 # Francesco Sforza, Duke of Milan, Lodi, Tuesday 25 June 1454 (`sforza1454`, catalogue 2945)
 
-Status: read in part (integrated 5 Dec 2026 through PR #1273; no write-up yet)
+Status: read in part (integrated 5 Dec 2026 through PR #1273; written up 5 Dec 2026, page docs/sforza1454.html)
 Shelfmark: Archivio di Stato di Firenze (`ASF`), *Mediceo avanti il Principato* (`MAP`), filza XI, modern `c. 201r–v` (old ink foliation `202` on recto; ASF IIIF canvases `A0000403.ptif` and `A0000404.ptif`)
 Date and place: `Dat[a] Laude die martis xxv Junij MccccLiiij° hor[a] 22` (Lodi, Tuesday 25 June 1454, 22nd hour)
 Sender: `Franciscus Sfortia Vicecomes Dux Mediolani &c. Papie Anglerieq[ue] Comes ac Cremone d[omi]n[u]s`, countersigned `Cichus` (Cicco Simonetta)

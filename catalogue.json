@@ -89832,67 +89832,6 @@
    "repository": "sbb"
   },
   {
-   "id": 2945,
-   "counted": true,
-   "source": "ASF MAP contact-sheet scan of filze V and XI (targets/pucci1438/scan_f05*.md, scan_f11*.md), 15 Nov 2026",
-   "score_note": "Scored after viewing the full image, 15 Nov 2026",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "region": "Italy",
-   "year": 1454,
-   "date": "Tuesday 25 June [1454]",
-   "language": "Italian",
-   "period": "before 1497",
-   "title": "Francesco Sforza, Duke of Milan, to Cosimo de' Medici, Lodi, 25 June [1454], countersigned Cichus: two pages largely in cipher",
-   "correspondents": "Francesco Sforza, Duke of Milan (sec. Cicco Simonetta) -> Cosimo de' Medici",
-   "place": "Lodi -> Florence",
-   "shelfmark": "ASF, Mediceo avanti il Principato, filza XI, cc. 201-202",
-   "folio_note": "MAP viewer image(s) 403, 404",
-   "cls": "A",
-   "status": "Two pages, mostly cipher, no decipherment seen. Dated 'Laude die martis xxv junii' (year not written); 25 June fell on a Tuesday in 1454, the summer after the Peace of Lodi (Lake Como, Valle San Martino and 'bona pace' in clear).",
-   "why": "Long ducal cipher from Cicco Simonetta's chancery with clear passages for cribs; misfiled among the 1430s letters.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "Check the Sforza ducal keys of 1450-55 (Cerioni 1970; DECODE Cremona/Milan key records) and work from clear-text cribs.",
-   "links": [
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100011/A0000403.ptif/full/full/0/default.jpg",
-     "label": "ASF IIIF image 403"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100011/A0000404.ptif/full/full/0/default.jpg",
-     "label": "ASF IIIF image 404"
-    }
-   ],
-   "prior_art": "vetted 15 Nov 2026, see vetting block",
-   "access_note": "full images online (ASF IIIF)",
-   "ark": "",
-   "access": "online",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Opus 5.5), vetting of the MAP V/XI side finds of the pucci1438 sibling scan",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF IIIF images https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100011/A0000403.ptif/full/full/0/default.jpg, https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100011/A0000404.ptif/full/full/0/default.jpg (viewed at 1400 px, 15 Nov 2026)",
-     "extent": "about 60 lines on c. 201 almost all cipher, and about 20 cipher lines among Italian on c. 202",
-     "cipher": "Invented-sign substitution (+, =, psi/gamma shapes, infinity-like sign, digits 12-29 probably as codes); no interlinear, marginal or foot decipherment on the leaf."
-    },
-    "prior_art": {
-     "decode": "DECODE list API (all 10,106 records, 15 Nov 2026) filtered for Florence/Milan/Mantua/Urbino holders before 1460 and for 'mediceo'/'medici' shelfmarks: no Mediceo avanti il Principato record at all. Nearest: key records R5691-R5698 (ASFi_SIVol1_5-12, Gabbrielli's 1862 'Alfabeti ... del carteggio dei Dieci di Balia dal 1424 al 1530', 1425-1432, private, images not seen) and the Dieci di Balia Responsive ciphertexts R3753ff.",
-     "tomokiyo": "Tomokiyo's cryptiana index (local copy targets/beatrice1482/sources/cryptiana-index.html) grepped for 1430-1439, Cosimo, Averardo, Sforza, Gonzaga, Montefeltro, Orsini: no page on these letters.",
-     "lasry": "Lasry's GL.htm (local copy targets/rome1536/work_clearcopy/GL.htm) grepped for the same terms: nothing on 1430s Florence; no Lasry paper on 1430s Medici letters known.",
-     "edition": "No edition of MAP V or XI cipher passages known; the ASF MAP inventory (Archivio Mediceo avanti il Principato, Inventario, 1951-63) calendars the filze without decipherments; web search 15 Nov 2026 found none.",
-     "literature": "Web searches 15 Nov 2026 (Sforza-Cosimo 1438-39 lettere cifrate; Gonzaga-Cosimo 1439 cifra; Averardo/Bernardo d'Alamanno 1431 Lorenzana cifra) found only general Medici and Lucca-war literature (Ross 1910, Lives of the early Medici); no study of these cipher passages."
-    },
-    "key_check": "No key held here; Sforza ducal keys of the 1450s are printed in Cerioni, La diplomazia sforzesca (1970) and some are on DECODE (Cremona keys R2853, R9678ff, 1440-80); none tested.",
-    "duplicates": "known.py run on 'Sforza 1454', 'Cichus', 'Simonetta', 'Lodi 1454', 'MAP XI', 'MAP V', 'Mediceo avanti il Principato, V', 'filza XI': no hit in catalogue.json, leads.json, decode_updates or the targets beyond targets/pucci1438 (where they were found; folder not yet on main); unrelated: Guidantonio Vespucci lead 2383, Federico da Montefeltro 1447 lead.",
-    "verdict": "open"
-   },
-   "repository": "asf"
-  },
-  {
    "id": 2946,
    "counted": true,
    "source": "ASF MAP contact-sheet scan of filze V and XI (the pucci1438 sweep: scan_f05*.md, scan_f11*.md), 15 Nov 2026",

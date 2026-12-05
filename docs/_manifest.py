@@ -68,6 +68,11 @@ PAGES = [
          blurb='The last cipher in a Mamluk secretary&rsquo;s book of cipher verses (University of Pennsylvania, LJS 51, f. 106v) lost its solution with the end of the manuscript. Its 22-sign alphabet was recovered from a red gloss over the first five signs, the word for eyelids repeated three times, and the &#7789;aw&#299;l metre. The seven lines are two Arabic love verses; one damaged word is not read. Corrected on 23 November 2026 after Alan Elbaum&rsquo;s review (the sender&rsquo;s name and seven points of reading).',
          quote='I lay awake, though my eyelids are sound, and did not sleep; she slept and did not lie awake, though her eyelids are sick',
          rights='Images: University of Pennsylvania Libraries, LJS 51, public domain, via OPenn'),
+    dict(slug='sforza1454', label='Sforza to an envoy 1454', year='1454', y=1454.48, place='Lodi &rarr; an envoy (not named)', st='partial', stt='key recovered, partial',
+         title='Francesco Sforza to an envoy, Lodi, 25 June 1454',
+         blurb='A secret instruction from Francesco Sforza, Duke of Milan, countersigned Cichus, written at Lodi on 25 June 1454 between the Peace of Lodi and the Italian League, and filed in the Medici papers at Florence. The contributor tttzqw, with AI agents, recovered a 75-sign homophonic key with nomenclator monograms and nulls by annealing and read 442 of 547 cipher words as sure (80.8%). The leaf is one sheet, not two, the year is written on it, and it carries no address, so the entry&rsquo;s &ldquo;to Cosimo de&rsquo; Medici&rdquo; is not supported. Five monograms and a few runs stay open.',
+         quote='&ldquo;lo [?cane] scotato dal aqua calda ha paura dela freda&rdquo;',
+         rights='Transcription, key and reading: tttzqw with AI agents; the Archivio di Stato di Firenze photographs are not reproduced'),
     dict(slug='sforza1597', label='Sforza cipher, cart. 1597', year='1450s&ndash;60s', y=1460.0, place='Milan', st='stuck', stt='attempted, not read',
          title='A Sforza chancery letter in graphic signs (cart. 1597, R5464)',
          blurb='A long Italian letter entirely in about 60 graphic signs from the Sforza chancery box in Milan. Shuffled-token controls give Italian, a sign reader and a key estimated from the ciphertext alone reach 24% dictionary-word coverage, and a hand correction of the sign boxes adds only a point: the DECODE scans are too small (signs 15&ndash;25 px) for a reading. The 115 key sheets in the box are 19th-century reconstructions and do not fit.',
@@ -3873,6 +3878,7 @@ IMAGES['salviati1525'] = None
 IMAGES['scipion1585'] = None
 IMAGES['sega1591'] = None
 IMAGES['sessa1597'] = None
+IMAGES['sforza1454'] = None
 IMAGES['tranchedini1452'] = None
 IMAGES['turenne1528'] = None
 IMAGES['vergier1696'] = None
