@@ -61,3 +61,17 @@ Berlin, 1 July 1800, "Confidentieel", 78 groups, no clear copy. The first 36 gro
 ## Prior art
 
 Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 363 in catalogue.json, research/leads.json, targets, or the PRs and issues. See the PR text.
+
+## Remaining gaps
+
+- 0224R, second part (42 groups) builds no sentence: blocker `too-short` (no clear copy, 78 groups, many codes absent from the key).
+- 0224R sure-word count: the contributor's 22 % counts words that rest on codes proposed by the Fable API (`fable-HIGH` in `key.tsv`) as sure. Review round 10 re-measured: 9 of the 15 sure words depend on such codes, so about 6 of about 67 word units (about 9 %) are sure under the project rule. Blocker: `no-key-material` (an independent check of the Fable codes against more aligned pairs).
+- The key is validated on one short letter (L0198, 171 groups, passed barely); a second held-out letter is untried. No blocker: it needs a further pre-registered test, not yet run.
+- The physical check (do the inner faces of the sheet show browned lemon-juice writing?) needs the original: blocker `physical-access`.
+- The 0224R scan has 3 groups with the double-stroke mark that the measuring script skips (78 counted, 81 in the file).
+
+## Escalation
+
+- Siblings: the other cipher letters of inv. 363 have clear copies and were aligned (about 19 pairs); 0224R is the only one without.
+- Known keys: R1944 (inv. 257, 1801) shares 7 of 10 codes in an exploratory comparison; toulon1803 (Croiset) does not match. Not yet used to extend the key.
+- Retry: a second held-out letter, and an independent re-run of the HIGH codes, are untried.
