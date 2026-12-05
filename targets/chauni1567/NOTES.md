@@ -77,46 +77,27 @@ About 277 cipher words, about 24 unresolved. The contributor's hand count is **a
 advance and is not used for the status.
 
 ## Transcription doubts
-- R01, sign 1 - read: crossing-out, not a letter; checked: second set of photographs, blind re-reading
-  (ADDENDUM-BIS-v1.md); the word starts at the next sign: Chauny.
-- `t` (R30, R32, R33, R38, R39, R41, R42, V06) - read: y (ꝥ, bent cross); checked: photographs, decode, family key;
-  KEY-v1 had n.
-- `e3?` R36, R37 - read: C (p) "perdre", "petite"; checked: second photographs, decode.
-- `4 m` R39 - read: 4i n "quatre"; checked: second photographs, decode.
-- `ow` / `inf` R35, R37 - read: inf (b) "boyre", "belle"; checked: second photographs, family key.
-- `q` R12, R18 - read: faict; checked: decode, family key (KEY-v1 had a).
-- `tt` R18, R40 - read: unresolved in R18, "ne" in R40; checked: decode; not the Fourquevaux "Sa Majesté" sign.
-- R31 n°28, R34 n°5 - read: inf (b): "{brusler} {vif}", "pourra il {bi}[en]"; checked: blind sign plate chauni-0212
-  (3/3 hidden controls; Brice Dudout's notes "variants" pair inf and ow, both b in the family key).
-- R28 n°1 ({Lors}), V02 n°1 (‹?›) - read: unchanged; checked: blind sign plate chauni-0212, answer "none / other
-  form": not confirmed by the plate; no second plate on these positions.
-- V04, V06, V07-V09 - read (corrected 3 Dec 2026): V04 "allons", not "n'allons" (the `4 a3` insertion of the second
-  pass was a crop overlap, already rejected in ADDENDUM-BIS); V06 "allerent disner à {Noyon}" (clear "disner", not
-  "disoit"); V07-V09 the servants answer ("Je demanda a leurs seruiteurs … dont estoient leurs maistres": "ce‹…›luy du
-  vieil me dist qu'il estoit gentilhomme…"), so the restored "[le maistre]" is dropped; checked: our own hostile
-  re-reading (Opus), then one blind Fable 5.2 pass on cut-outs of V04-V09 (read first without our proposals; it gives
-  the same three readings). Count unchanged then (about 255/280).
-- V04, V06-V07 - read (3 Dec 2026, integrated as probable on Brice Dudout's instruction, **Fable proposals (API), not
-  re-read by a person**): V04 "au {presche}" (`wb m / C lam w 3pt / 8 c w`: only the word division changes, the
-  restored z is dropped; V05-V06 "a la presc|he" agrees); "le {ministre}" (`n o 4 o 3pt z w` plus an interlinear `lam`
-  seen by Fable, one sign more than the transcription, none changed); V04 end `Hz?` / `dl hz` (doubtful in both passes,
-  read "{du}") is a clear "{Ilz}" before the clear plural "fermerent"; V06 clear "{Icelle faicte, monterent a cheual}"
-  (transcribed "Jacle? faicte monteure arsenal"); V07 clear "{ainsy que ilz bridoient leurs cheuaulx}" (transcribed
-  "Ami? / z? Q? hz / bradouin leurs …": the doubtful group is abbreviated clear, ꝙ = que). Checked against the frozen
-  transcription, KEY-v1 and the family values: no sure sign is contradicted; none rejected. No new measure. Count: about
-  253/277 (91.3 %), about 24 unresolved.
-- R28-R29, V01-V07, V12 - read: unresolved stretches as marked in reading.md; checked: two blind passes; no single
-  sign decides a word there (see `dudout/planche-0212/REGLE-SELECTION.md`).
+One line per doubtful sign or stretch (the checker reads each bullet as one line). The photographs are the museum's, not in the repository; "image" below means the contributor's own look at them.
+- R01 sign 1 - read: crossing-out, not a letter, the word starts at the next sign: Chauny; checked: image (second set of photographs, blind re-reading, ADDENDUM-BIS-v1.md), decode (Chauny).
+- `t` (R30, R32, R33, R38, R39, R41, R42, V06) - read: y (bent cross, KEY-v1 had n); checked: image (photographs, blind re-reading), decode (luy, moys, troys, Chauny, Noyon read with y), family key (same value).
+- `e3?` (R36, R37) - read: C = p, "perdre", "petite"; checked: image (second photographs), decode (both words come out).
+- `4 m` (R39) - read: 4i n "quatre"; checked: image (second photographs), decode ("quatre moys").
+- `ow` / `inf` (R35, R37) - read: inf = b, "boyre", "belle"; checked: image (second photographs), decode, family key (inf = b).
+- `q` (R12, R18) - read: faict (KEY-v1 had a); checked: image (photographs, blind re-reading), decode (reads better in both places), family key (q = faict).
+- `tt` (R18, R40) - read: unresolved in R18, "ne" in R40; checked: image (photographs), decode (not the Fourquevaux "Sa Majesté" sign, which does not fit R40).
+- R31 n. 28 and R34 n. 5 - read: inf = b, "{brusler} {vif}" and "pourra il {bi}[en]"; checked: image (blind sign plate chauni-0212, 3/3 hidden controls, Dudout's "variants" pair inf and ow, both b in the family key), decode.
+- R28 n. 1 ({Lors}) and V02 n. 1 (‹?›) - read: unchanged; checked: image (blind sign plate chauni-0212 answered "none / other form", so not confirmed, no second plate), decode (stays probable or open).
+- V04, V06, V07-V09 (corrected 3 Dec 2026) - read: V04 "allons" (not "n'allons"; the `4 a3` insertion of the second pass was a crop overlap, already rejected in ADDENDUM-BIS), V06 "allerent disner à {Noyon}" (clear "disner", not "disoit"), V07-V09 the servants answer ("Je demanda a leurs seruiteurs ... dont estoient leurs maistres"), so the restored "[le maistre]" is dropped; checked: image (our own hostile re-reading, then one blind Fable 5.2 pass on cut-outs of V04-V09 gave the same three readings), decode.
+- V04, V06-V07 (3 Dec 2026, Fable proposals by API, probable, not re-read by a person) - read: V04 "au {presche}" (only the word division changes) and "le {ministre}"; V04 end "{Ilz}"; V06 "{Icelle faicte, monterent a cheual}"; V07 "{ainsy que ilz bridoient leurs cheuaulx}" (ꝙ = que); checked: image (Fable's cut-outs, not re-read by a person), decode and the frozen transcription, KEY-v1 and the family values (no sure sign contradicted, none rejected, no new measure).
+- R28-R29, V01-V07, V12 - read: unresolved stretches as marked in reading.md; checked: image (two blind passes, no single sign decides a word, see dudout/planche-0212/REGLE-SELECTION.md), decode (no word forms).
 
 ## Remaining gaps
-- R28-R29 (‹uc›, ‹en oe›, ‹ou d ron ira›) - blocker: illegible; no single sign decides a word (R31 and R34 were
-  settled by the blind sign plate chauni-0212).
+- R28-R29 (‹uc›, ‹en oe›, ‹ou d ron ira›) - blocker: illegible; no single sign decides a word (R31 and R34 were settled by the blind sign plate chauni-0212).
 - Verso V01-V07 and V12 (short broken stretches) - blocker: illegible; same.
-- Signs with no sure match in the family key (ZZ, LAM, pd, d, e3, 6, X*, ss, tt, Q, sq, rho, II, oob, 8b, k, ff, Hz,
-  B, 4b, i) - blocker: open-codes; values kept as probable.
-- No held-out text left to test a key on this letter - blocker: too-short; only another piece of the same cipher with a
-  clear would allow it.
+- Signs with no sure match in the family key (ZZ, LAM, pd, d, e3, 6, X*, ss, tt, Q, sq, rho, II, oob, 8b, k, ff, Hz, B, 4b, i) - blocker: open-codes; values kept as probable.
+- No held-out text left in this letter to test a key on - blocker: too-short; only another piece of the same cipher with a clear would allow it.
 
+## Open items (not gaps in the text)
 - Conditions of use of the images: the museum sent the photographs "for private study"; whether that covers reading them with an AI assistant, including the verso cut-outs sent to the Fable pass, was asked of the contributor on 3 Dec and not answered by 5 Dec (CONTRIBUTING, conditions of use). No image is in the repository.
 - The five probable Fable readings of V04-V07 were not re-read by a person on the photographs: owed by the contributor.
 

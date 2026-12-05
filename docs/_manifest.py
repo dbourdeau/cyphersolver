@@ -250,6 +250,11 @@ PAGES = [
          blurb='Patrick Forbes&rsquo;s copy of the enciphered words of seven despatches of Elizabeth&rsquo;s ambassador in France (DECODE R9251). Tomokiyo&rsquo;s partial reconstruction of the Cecil&ndash;Norris key, from <i>Cabala</i> (1663), was applied; the sibling letters decipher against the Calendar of State Papers, checked with a shuffle control. The 9 March 1568 letter is partial: two of its three items are identified and one four-sign word is open.',
          quote='&ldquo;otherwise Norris much doubts the ruin of the Prince of Cond&eacute; and the Admiral&rdquo;',
          rights='British Library, Add MS 4136, via DECODE; one detail reproduced'),
+    dict(slug='chauni1567', footer_date='December 2026', label='Chauni informer 1567', year='1567', y=1567.74, place='Chauny &rarr; unknown recipient', st='partial', stt='read in part',
+         title='The informer&rsquo;s report &ldquo;given by Chauni&rdquo;, September 1567',
+         blurb='An informer&rsquo;s report on one leaf at the Ch&acirc;teau de Pau (P.65.27.1) hides in cipher what two young men from the Spanish Netherlands said at an inn at Chauny: a slow poison, five or six days to the first loss of appetite, three or four months of languor, an autopsy that would find a natural death, and four thousand florins. Read in part with the values of the sibling Fourquevaux 1568 key: about 82% of the cipher words sure (the contributor counts 91% with the probable ones), while the letter&rsquo;s own pre-registered key test failed. The photographs are private and not shown.',
+         quote='&ldquo;il languira trois ou quatre moys sans que medecine aulcune le puisse {garantir} qu&rsquo;il {ne} meure&rdquo;',
+         rights='Manuscript images: Mus&eacute;e national du ch&acirc;teau de Pau (not reproduced)'),
     dict(slug='sperantio1534', label='King John to Bavaria 1533&ndash;34', year='1533&ndash;1534', y=1534, place='Buda &rarr; Munich', st='partial', stt='read in part',
          title='King John of Hungary and an agent at Buda to the dukes of Bavaria, 1533&ndash;1534',
          blurb='Three letters to the dukes of Bavaria in one homophonic key (system L), two of them filed under Cornelio Sperantio, who received them under cover. The key was recovered from contemporary glosses (adjacent plaintext): first from one word on a Latin letter from King John Z&aacute;polya&rsquo;s side of 18 April 1533 (R9415, 95.8%), then from the full interlinear decipherment of King John&rsquo;s letter of 6 February 1534; it also deciphers a German newsletter from Buda of 8 February on Werb&odblac;czy&rsquo;s peace with the Turk. 1,274 of 1,334 cipher words (95.5%) measured, words supplied from sense counted unread.',
@@ -4201,4 +4206,5 @@ IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the ci
 IMAGES['boissiran1726'] = None
 IMAGES['oginski1772'] = None
 IMAGES['ibarra1560'] = None
+IMAGES['chauni1567'] = None
 IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 8: clear recipe text with the cipher runs of the soporific of henbane', 'Biblioth&egrave;que nationale de France, Arabe 2562 f. 54r (Gallica btv1b100375395 view f56, left page), via the BnF IIIF service')
