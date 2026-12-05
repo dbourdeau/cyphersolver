@@ -138,8 +138,9 @@ this folder, and the readings are a model's readings from images, not the output
 
 ## Remaining gaps
 
-- leaves 5–36 (32 openings of the lexicon) - blocker: not-attempted; only leaf 14 was opened, none transcribed
-- leaf 4, right page - blocker: not-attempted
+- leaves 5–6 (FL79716126, FL79716127) - blocker: open-codes; transcribed sign by sign in `tr/` (137 rows: 23 sure, 75 likely, 39 doubtful), not yet decoded into a continuous reading or counted in words
+- leaves 7–10 (FL79716128–131) - blocker: illegible; two first-pass transcriptions came back with every row doubtful (taped patch, show-through of the next leaf, fast cursive); a redo was stopped, a second attempt needs a better image or a closer look by hand
+- leaves 11–36 (FL79716132–161) - blocker: not-attempted; crops partly downloaded, no transcription
 - leaf 4, left page, 35 unread and 13 doubtful words of 110 - blocker: open-codes; signs are clear, the a/i, u/v/w and s/t groups leave several words open
 - leaf 37, about 21 of 30 entries - blocker: open-codes; looked at, not read
 - index, paragraphs ג to ת and the closing "תח" - blocker: not-attempted
@@ -151,8 +152,8 @@ this folder, and the readings are a model's readings from images, not the output
 - [n/a] clear-pages: the Hebrew headwords are the clear text and were used; no page of English in ordinary script was seen on the pages opened
 - [n/a] known-keys: a private alphabet, no key of the same hand known
 - [x] print: Pike's Compendious Hebrew Lexicon (1766; 1811 printing) found as the model, same roots in the same order with close senses (see above); the 1960 acquisitions list (p. 25, no. 129) still not opened
-- [ ] key-rebuild: separate a from i and u, v, w from each other on a sign-level transcription of one page
-- [ ] retry: re-read leaf 4 and leaf 37 once those are separated, then leaves 5–36
+- [~] key-rebuild: sign-level transcription of leaf 4 and leaves 5–6 done 5 Dec (`tr/`, 172 rows); a/i still one dash only, u/v/w and s/t told apart by size and by sense, not settled; new values in `tr/` footers (Q6 = the, Q7 = an/n, Q10 = th, Q16 = w, Q15 = q) not yet merged into key.md
+- [ ] retry: merge the `tr/` values into key.md, decode and measure leaves 5–6, re-read leaf 37, then leaves 7–36
 
 ## What would finish it
 
@@ -161,3 +162,7 @@ this folder, and the readings are a model's readings from images, not the output
 2. The source lexicon. A Hebrew–English Bible lexicon of the early 19th century with glosses "perished. destroyed",
    "willing. desired", "long winged. wing", "fatted. stall. storehouses" in this order would give every line.
 3. Then leaves 5–36, about 70 pages at 35 lines.
+
+## Sign-level transcription (5 Dec 2026)
+
+Three openings were transcribed sign by sign, one row per ruled line (`tr/FL79716125.tsv` leaf 4, `FL79716126.tsv` leaf 5, `FL79716127.tsv` leaf 6; the right page of leaf 4 is blank). Columns: page, line, headword, signs, decode, Pike, confidence, note; the footers list new signs and evidence on a/i, u/v/w and s/t. Openings FL79716128–131 were tried with parallel agents and came back as skeletons with every row doubtful (taped patch, show-through, cursive); those files are not kept. The work stopped there at the user's request; leaves 7–36 are open.
