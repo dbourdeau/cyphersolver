@@ -165,6 +165,12 @@
    ],
    "what": "verify_ibarra1560.py: verified Pass-1 SHA-256 (337 raw '3' chars), exact 72-line tag sequence and lossless token-to-transcription identity (3,346 tokens, 359 '3' separators), 57/57 adopted key counts, deterministic reproduction of all 72 tagged body lines of ff103r_104r_decryption.md, exact 4,071-letter mechanical alignment of ff103r_104r_reading.md upon reversing the 4 marked encoder slips and 15 marked stem inflections (856/875 = 0.9783 regex; repository scorers: v10_relabel 858/877 = 0.978, v2_score.py it hole rate 0.021 and 69/72 = 0.958 clean sentences), and windowed 4-gram overlap of the 45-symbol alphabetic+function core against ff101r_102v_contemporary_decipherment.md (2,152/3,163 = 68.0% vs 1,000 shuffled keys mean 102.7, SD 48.77, max 312; z = +42.02, p = 0.000999).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Maintainer review (round 11): re-read the reading and translation, re-ran verify_ibarra1560.py (passes) and the reading check (no problems); replaced the contributor's preliminary reading_review with an independent one. The method stays 'key recovered based on adjacent plaintext': the Stage-1 annealing was not frozen before the contemporary decipherment was seen, and the five nomenclators and seven syllabic signs came from collation with ff. 101r-102v.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -212,11 +218,11 @@
     "read_share": 0.978,
     "reading_review": {
      "grade": "A",
-     "by": "Gemini 4 Carbon (preliminary check for reading-check CI; maintainer records independent reading_review before merge per CONTRIBUTING.md)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11)",
      "date": "2026-12-05",
      "reader_kind": "model",
-     "independent": false,
-     "note": "Preliminary grade recorded so .github/workflows/reading-check.yml passes on the PR until the maintainer records an independent review at merge (per CONTRIBUTING.md). Pre-submission read-only audit (OpenAI Codex gpt-6.2-astra) verified that reversing the 4 marked restorations and 15 marked stem inflections in ff103r_104r_reading.md recovers all 4,071 mechanical letters of ff103r_104r_decryption.md in order after punctuation, spacing, and case normalization (v10_relabel 858/877 = 0.978; _check_reading.py clean_share 0.761; v2_score.py it 69/72 = 0.958), and checked ff103r_104r_translation.md against the Italian. Separate cover letter and docket transcribed in f100r_f105v_cover_and_docket.md."
+     "independent": true,
+     "note": "Read the Italian reading and the English translation as sentences against the mechanical decryption: coherent secretarial Italian of 1560 throughout (Vignola, Andrea Vela, Sessa, Novara/Vigevano/Arona), consistent with the contemporary decipherment on ff. 101r-102v. The 19 bracketed departures are the 4 encoder slips and 15 stem inflections of 59/69/85; the sure-word count (858/877 = 0.978) counts only unbracketed words. Doubtful: the English glosses 'la' in 'quello che la auera uisto' as 'Your Lordship [or he]'; the stained 104r.06 token (18/28/8) decodes to o whichever is read."
     },
     "summary": "Writing from Milan on 5 April 1560 (reporting in his postscript that the Duke of Sessa planned to depart within two days for Genoa, where Ibarra intended to attend him), Philip II's military administrator Francisco de Ibarra warns Cardinal Carlo Borromeo that although Andrea Vela asked Sessa on Pope Pius IV's behalf to back granting the State of Novara to Count Federico Borromeo, Sessa privately opposes ceding Novara and has instead proposed Vigevano to Philip II on condition that Federico surrender Arona in exchange; Ibarra reports his own discreet efforts at Court and urges strict secrecy and reliance on loyal servants."
    }
