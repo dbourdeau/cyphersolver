@@ -434,18 +434,44 @@ def read_share(r):
     return {'value': None, 'basis': 'no transcription given (--against): the pairs file may hold only part of the text'}
 
 
+def key_in_use(r):
+    """-> (is the key file compared with the pairs, share of compared tokens that agree)."""
+    k = r.get('key')
+    key_used = bool(k and 'error' not in k and k['key_match'] >= MIN_KEY_MATCH and k['compared'])
+    agree = (k['exact'] + k['i/y'] + k['marked'] + k['inflected']) / k['compared'] if key_used else 0
+    if key_used and agree < MIN_KEY_AGREE and r.get('folder'):
+        # a target's own key files vary in layout: names that line up with values that do not mean another layout.
+        # A submission declares its key, so there the same disagreement counts in full.
+        key_used = False
+    return key_used, agree
+
+
+def routine_problems(r):
+    """What the routine checks flag for a target (docs/_check_writeup.py --audit section T and --gate): a rejected
+    reading, a key file and pairs file that disagree over MAX_DIFFERS with no clean key replay to settle it, and a
+    stored statistical test that is stale. [] = nothing to flag."""
+    if 'error' in r:
+        return []
+    out = []
+    if r['verdict'] == 'rejected':
+        out.append('rejected: ' + (r['reasons'][0] if r['reasons'] else 'no reason given'))
+    k, rp = r.get('key'), r.get('replay')
+    if key_in_use(r)[0] and k['differs_share'] > MAX_DIFFERS and not (rp and not rp['unmarked'] and rp.get('counted')):
+        out.append(f"key file and pairs file disagree: {k['differs']} of {k['compared']} read tokens differ with no "
+                   f"mark ({100 * k['differs_share']:.1f}%), no clean key replay")
+    s = r.get('statistics')
+    if s and s.get('stale'):
+        out.append(f"statistical test is stale: {s['stale']}")
+    return out
+
+
 def verdict(r):
     """-> (verdict, reasons). Reasons come in order: what rejects, what blocks acceptance, then notes."""
     bad, block, note = [], [], []
     poly = r['implied_key']['polyphony']
     implied_ok = poly is not None and poly <= MAX_POLYPHONY
     k = r.get('key')
-    key_used = k and 'error' not in k and k['key_match'] >= MIN_KEY_MATCH and k['compared']
-    agree = (k['exact'] + k['i/y'] + k['marked'] + k['inflected']) / k['compared'] if key_used else 0
-    if key_used and agree < MIN_KEY_AGREE and r.get('folder'):
-        # a target's own key files vary in layout: names that line up with values that do not mean another layout.
-        # A submission declares its key, so there the same disagreement counts in full.
-        key_used = False
+    key_used, agree = key_in_use(r)
     if key_used:
         if k['differs_share'] > MAX_DIFFERS:
             what = (f"{k['differs']} of {k['compared']} read tokens differ from the key file with no mark "

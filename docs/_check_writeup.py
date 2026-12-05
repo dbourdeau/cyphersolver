@@ -8,7 +8,7 @@ Run from anywhere:
 
   python docs/_check_writeup.py <slug>          every surface for one write-up (slug = docs/<slug>.html)
   python docs/_check_writeup.py --audit         finished targets with no write-up, and other drift
-  python docs/_check_writeup.py --gate          CI gate: fail on a head, link or markup violation that is not in the baseline
+  python docs/_check_writeup.py --gate          CI gate: fail on a head, link, markup or reading-verdict violation not in the baseline
                                                 (docs/_audit_baseline.json; --gate --write-baseline refreshes it)
   python docs/_check_writeup.py --reviewed <slug> [<slug> ...] | --all  [--claims-reviewed]
                                                 record that the page was re-read against the current NOTES.md and
@@ -473,6 +473,18 @@ def gate_violations():
                           ('summary', lambda: summary_problems(s))):
             pr = fn()
             if pr: out[check][s] = pr
+    out['readings'] = reading_violations()
+    return out
+
+def reading_violations():
+    """{target folder: [problems]} from docs/_reading_verdict.py: a rejected reading, a key file and pairs file that
+    disagree with no clean key replay, a stale stored statistical test. Audit section T; gated against the baseline,
+    so the cases known on 5 Dec 2026 (research/reading_audit/KEY_PAIRS_2026-12-05.md) pass and a new one fails."""
+    import _reading_verdict as RV
+    out = {}
+    for pp in sorted(TARGETS.glob('*/validation.tsv')):
+        pr = RV.routine_problems(RV.target(pp.parent.name, sentences=False))
+        if pr: out[pp.parent.name] = pr
     return out
 
 def gate(write_baseline=False):
@@ -487,7 +499,7 @@ def gate(write_baseline=False):
     for c, v in cur.items():
         for s, pr in v.items():
             if s in base.get(c, []): continue
-            bad += 1; print(f'GATE {c}: docs/{s}.html: ' + '; '.join(pr))
+            bad += 1; print(f'GATE {c}: ' + (f'targets/{s}/' if c == 'readings' else f'docs/{s}.html') + ': ' + '; '.join(pr))
     ledger, rows = load_ledger(), readme_rows()
     drift = [s for s in sorted(manifest()[0]) if s not in SURVEYS and ledger_problems(s, ledger, rows)]
     print(f'gate: {bad} new violation(s); baseline holds ' + ', '.join(f'{c} {len(base.get(c, []))}' for c in cur)
@@ -1029,6 +1041,18 @@ def audit(brief=False):
     for d, dp in new_bad:
         print(f'   {d}/  ({dp[0][:110]}' + (f'; +{len(dp) - 1} more' if len(dp) > 1 else '') + ')')
     problems += len(new_bad)
+    # 15. reading verdict (docs/_reading_verdict.py, 5 Dec 2026): data files only, ~2-15 s for every target. The cases
+    # in the baseline are known (research/reading_audit/KEY_PAIRS_2026-12-05.md); a new one counts as a problem
+    rv = reading_violations()
+    try: known = set(json.loads(read(BASELINE) or '{}').get('readings', []))
+    except ValueError: known = set()
+    fresh = [d for d in rv if d not in known]
+    print(f'T. Reading verdict (docs/_reading_verdict.py: rejected, key file and pairs file disagreeing with no clean replay, '
+          f'stale statistical test): {len(rv)} targets, {len(fresh)} not in the baseline (fix: rerun the target\'s '
+          f'mk_validation.py or correct the key, then python docs/_validate.py <folder> --write)')
+    for d in (rv if not brief else fresh):
+        print(f'   {d}/  ' + ('NEW  ' if d in fresh else '') + '; '.join(rv[d])[:160])
+    problems += len(fresh)
     return problems, gaps
 
 # ---------------------------------------------------------------------------

@@ -1226,7 +1226,10 @@ the saved key replay, and the read share (the lower of the pairs file's and `fra
 hold only the aligned part). `--pairs F --key K --against T` checks a reading sent from outside against its
 transcription, the way a submission would be screened before anyone reads it; `--audit` runs every target with a
 pairs file in about two seconds and lists where a key file and its pairs disagree, stale tests, and `fraction_read`
-drift. It does not judge whether a reading is right.
+drift. It does not judge whether a reading is right. `python docs/_check_writeup.py --audit` runs it as section T
+(rejected readings, key and pairs files disagreeing with no clean key replay, stale statistical tests), and `--gate`
+fails CI on such a case that is not in `docs/_audit_baseline.json`; the cases known on 5 Dec 2026 are in the baseline
+(the key and pairs disagreements are explained in `research/reading_audit/KEY_PAIRS_2026-12-05.md`).
 
 Credits are data, not prose. Each profile's `outcome.credits` names who contributed what (ids in
 [`contributors.json`](contributors.json); roles in `profile.schema.json`), and `outcome.provenance` says whether the

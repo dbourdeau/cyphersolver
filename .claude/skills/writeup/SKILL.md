@@ -358,6 +358,13 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   `python docs/_replay.py <folder>`. It applies the key to the transcription and lists in `replay.tsv` every word where the reading is not the key's output. The
   checker fails a folder that has a replay with unmarked differences: correct the key or the transcription, or mark the emendation in the reading with [ ].
   Give the page the replay's exact rate, not a rate measured another way.
+  Then the reading verdict: `python docs/_reading_verdict.py <folder>` (needs `targets/<folder>/validation.tsv`). It
+  puts the key files, the pairs file, the stored statistical test and the replay together into one verdict. A verdict
+  of "not established" because "the key file or the pairs file is out of date", or a "statistical test is stale", must
+  be fixed before the write-up is reported done: regenerate `validation.tsv` with the target's `mk_validation.py` (then
+  rerun `python docs/_validate.py <folder> --write`), or correct the key file. A "rejected" verdict is a finding to
+  settle in NOTES.md, not to write up as read. `python docs/_check_writeup.py --audit` lists these cases in section T,
+  and `--gate` fails CI on one that is not in `docs/_audit_baseline.json`.
 - `decode_updates/queue.json` (targets read from DECODE records): queue the DECODE edits so they can be sent once
   the account has write access. `python decode_updates/queue.py add <folder>` pre-fills the records from the
   profile and their current DECODE status; fill each TODO: `proposed` status (Decrypted only if the whole letter
