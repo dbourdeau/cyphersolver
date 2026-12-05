@@ -6030,6 +6030,14 @@
    "by": "Malcolm McBratney, with Claude agents",
    "year": 1772,
    "note": "1,088 codes of a one-part French code recovered from training scans of ZbPop 317 and frozen before the test; the ZbPop 453 word list was a crib on training data. targets/oginski1772/plr/freeze/freeze6/KEY_FR_v1.tsv."
+  },
+  {
+   "id": "k-arabe2562",
+   "label": "Partial key to the numeral, letter and digraph signs of BnF Arabe 2562, ff. 54r-55v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw, with Gemini agents",
+   "year": null,
+   "note": "27 signs, 19 anchored on the first leaf aligned to the parallel in Dawud al-Antaki, Tadhkirat uli al-albab (fasl fi al-maraqid), 8 rare signs open; polyphone sets 7 = d/s/z, 2 = t/th, S = d/s, FH = j/h/kh. targets/arabe2562/impossiblebearclaw/key.tsv."
   }
  ],
  "links": [
@@ -9836,6 +9844,12 @@
    "target": "oginski1772",
    "how": "rebuilt from",
    "note": "the French p.l.r. block s70R passes the pre-registered test (112/120 = 93.3% strict, J rank 1 at both seeds); s76L, s98R and s289L fail"
+  },
+  {
+   "key": "k-arabe2562",
+   "target": "arabe2562",
+   "how": "rebuilt from",
+   "note": "built from the first leaf aligned to the al-Antaki parallel; the decode reads the recipes in part (24 of 58 cipher words sure), the tests are not independent of the al-Antaki text"
   }
  ],
  "sources": [
@@ -11508,6 +11522,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-oginski-plr-fr1"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe2562"
   }
  ],
  "unlinked": {

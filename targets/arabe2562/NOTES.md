@@ -105,18 +105,29 @@ Review of 5 Dec 2026 (Claude, for the maintainer):
 
 ## Remaining gaps
 
-- The 8 open signs (9, D, E, H, L, M, R, T): no parallel text covers the words where they stand (no-key-material).
-- Polyphonic choices (7 = d/s/z, 2 = t/th, S = d/s, FH = j/h/kh) in unparalleled words: only a second text or a gloss
-  would decide (no-key-material).
-- The ruqya passage (ff. 54v-55r) and the invocation: no parallel found outside the recipes (no-key-material).
-- f. 54v line 3 and f. 54r lines 16-18: a sign clipped at the margin (illegible).
-- Not attempted, no outside blocker: a held-out test frozen and published before measuring, a language model without
-  the al-Antaki text run in the repository, a human check of the signs, a second blind transcription.
+- The 8 open signs (9, D, E, H, L, M, R, T): about 5 occurrences or fewer each; no parallel text covers the words where they stand - blocker: no-key-material; only a second text of these recipes would give them a value
+- Polyphonic choices (7 = d/s/z, 2 = t/th, S = d/s, FH = j/h/kh), about 69 of 355 signs, in words with no parallel - blocker: no-key-material; only a second text or a gloss would decide
+- The ruqya passage (ff. 54v-55r) and the invocation: cipher words with no parallel outside the recipes - blocker: no-key-material; read only by the key from the first leaf
+- f. 54v line 3 and f. 54r lines 16-18: a sign clipped at the margin, the lines stay partly open - blocker: illegible; no other image of the leaf
+- No held-out test frozen and published before measuring, no language model without the al-Antaki text run in the repository, no person's check of the signs against the images, no second blind transcription - blocker: open-codes; all four are workable here or by the contributor, and the stated p values rest on a model that contains the source of the key
 
 ## Escalation
 
-Siblings and clear pages: the other recipe leaves of the miscellany carry clear text only (context sweep of f52-f55 and
-f59-f62 by the contributor, not rechecked). Known keys: none. Print: al-Antaki is the printed parallel, used. Key rebuild:
-done from the first leaf. Retry: the not-attempted items above come first (freeze a held-out test on the second leaf and the
-ruqya passage, rerun without the Antaki text, then a human sign check); more parallels (Ibn al-Baytar, al-Qanun) for the
-open signs.
+- [x] siblings: the other leaves of the miscellany (f52-f55 and f59-f62) carry clear text only, by the contributor's context sweep, not rechecked here; the volume has no DECODE record (catalogue 2891: "Not on DECODE")
+- [x] clear-pages: none; no clear copy of the recipes is on the leaves
+- [x] known-keys: none exists for this volume; no key of the series was found
+- [x] print: al-Antaki's Tadhkira (OpenITI, fasl fi al-maraqid) is the printed parallel and was used; Ibn al-Baytar and Ibn Sina's Qanun were searched for the open slots without a hit; Tomokiyo and Lasry were not re-searched here
+- [x] key-rebuild: key built from the first leaf aligned to the al-Antaki parallel (19 signs anchored, 8 open)
+- [n/a] retry: the key is anchored on the first leaf only and the open signs have no parallel to retry against; a held-out test on the second leaf and the ruqya passage comes first
+
+## Transcription doubts
+
+Source of the checks: the contributor's AI agents audited transcription v3 against 3x line strips and a 4x plate (`impossiblebearclaw/v2_to_v3_diff.tsv`, 32 lines changed from v2 to v3, `SIGN-MAP-v3.tsv`). The v2 and v3 passes are by the same agents, so no independent transcription exists, and no person has checked a sign on the image. The mechanical decode was rebuilt line for line from the transcription here, which checks the key's application, not the signs.
+
+- 5 / 5t / N (empty circle, pointed teardrop, dotted circle; f. 54r lines 1, 2, 3, 7, 14, 16-18, f. 54v lines 1, 6, 7, 9, 11, f. 55r lines 1, 2, 6, f. 55v line 10) - read: b / h or ta marbuta / n; checked: image (contributor's 3x strips and 4x plate), decode; v2 had merged them and 5d and 5H; the split is the contributor's and unconfirmed by a second reader
+- FM, HM, FH, EM (cursive digraphs) - read: w, kh, j/h/kh, w; checked: image (contributor), decode; v2 had split each into two signs (F+M, H+M, E+M); the joins are the contributor's judgement, FM versus FH on f. 55r line 16 rests on a descending mim hook
+- 7 against 4 (f. 54r line 9, first cipher word) - read: 7 (d/s/z); checked: image (contributor), decode, transcription v2 (read 1); the same sign as on line 1 by the contributor's comparison
+- 8L against 6 (f. 54r line 16, two signs; f. 55v line 10) - read: 8L (q); checked: image (contributor), decode, transcription v2 (read 6); v3 reads a looped 8
+- 9 (f. 54v line 3, clipped at the margin) - read: 9 (open); checked: image (contributor), decode; clipped, so the sign and the words round it stay open
+- f. 54r lines 16-18 and f. 54v line 3 (application and heading words) - read: as transcribed, partly open; checked: image (contributor, partly clipped), decode; the words do not build, so the signs there are not confirmed by the reading either
+- 8 open signs 9, D, E, H, L, M, R, T - read: as transcribed; checked: image (contributor), decode; the reading gives them no value, so a misread sign here cannot be seen from the decode

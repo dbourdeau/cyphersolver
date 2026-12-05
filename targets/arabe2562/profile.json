@@ -161,7 +161,12 @@
    "date": "2026-12-05"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-05", "verdict": "not applicable", "notes": "Polyphonic signs and digraphs: the transcription is not aligned token by token to the reading (reading.md is bracketed prose), and the contributor's language model includes the source text of the key."}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-05",
+   "verdict": "not applicable",
+   "notes": "Polyphonic signs and digraphs: the transcription is not aligned token by token to the reading (reading.md is bracketed prose), and the contributor's language model includes the source text of the key."
+  },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
@@ -219,8 +224,8 @@
    },
    {
     "item": "No frozen held-out test, no al-Antaki-free language model run in the repository, no human sign check",
-    "blocker": "not-attempted",
-    "detail": "Open to the contributor or to us; the stated p values rest on a model that contains the source of the key."
+    "blocker": "open-codes",
+    "detail": "Workable here or by the contributor; the stated p values rest on a model that contains the source of the key."
    }
   ],
   "key_file": "impossiblebearclaw/key.tsv",
