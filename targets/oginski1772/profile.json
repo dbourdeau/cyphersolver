@@ -720,6 +720,26 @@
    "file": "results/test3/CONTROLS_J.txt",
    "notes": "Contributor's pre-registered held-out tests (not docs/_validate.py). Word-level control J (Staszic 1790 lexicon; words built across code values), 5,000 key and 5,000 ciphertext shuffles at seeds 20261112 and 7. TEST3: T3-1 real J 0.3110, rank 1 in all four runs (best shuffle 0.2953) and blind-judge strict 78/107 = 72.9%: pass. T3-2 ciphertext-shuffle rank 6: fail. T3-3 (French series) rank 5001: fail. TEST1 and TEST2 (five letters) failed the 65% line on the judge figure. Weak overall: one passing letter of eight tested."
   },
-  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1228 found that the class rested on fraction_read 0.729, one letter's judge share on 107 groups; fraction_read is now 'unknown'. Held-out result: 1 of 8 letters passes (T3-1 78/107 = 72.9%); s221R 60/110 = 54.5%, s160R 72/112 = 64.3%, s163R 59/109 = 54.1%, s164R 44/107 = 41.1%, s208R 42/109 = 38.5% fail the 65% line; T3-2 78/108 = 72.2% fails its ciphertext-shuffle control (rank 6); T3-3 0/28 (French series). Forking paths disclosed in NOTES.md. T3-1 without punctuation groups: 72.4% (NOTES.md). Since 4 Dec 2026 (second audit) both Polish parts carry extent 'none': the key is matched, the text does not read. 'independent verification' was dropped from verification: Brice Dudout's check covered 21 codes of the key card, not the reading; his credit says so. The envoy Andrzej Ignacy Ogiński is an inference, not sourced. Class \"read in part\" from 5 Dec 2026 rests on one French-series block (s70R) passing PREREG_H1; the Polish series is unchanged (extent none)."
+  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1228 found that the class rested on fraction_read 0.729, one letter's judge share on 107 groups; fraction_read is now 'unknown'. Held-out result: 1 of 8 letters passes (T3-1 78/107 = 72.9%); s221R 60/110 = 54.5%, s160R 72/112 = 64.3%, s163R 59/109 = 54.1%, s164R 44/107 = 41.1%, s208R 42/109 = 38.5% fail the 65% line; T3-2 78/108 = 72.2% fails its ciphertext-shuffle control (rank 6); T3-3 0/28 (French series). Forking paths disclosed in NOTES.md. T3-1 without punctuation groups: 72.4% (NOTES.md). Since 4 Dec 2026 (second audit) both Polish parts carry extent 'none': the key is matched, the text does not read. 'independent verification' was dropped from verification: Brice Dudout's check covered 21 codes of the key card, not the reading; his credit says so. The envoy Andrzej Ignacy Ogiński is an inference, not sourced. Class \"read in part\" from 5 Dec 2026 rests on one French-series block (s70R) passing PREREG_H1; the Polish series is unchanged (extent none).",
+  "key_file": [
+   "key/KEY.tsv",
+   "plr/freeze/freeze6/KEY_FR_v1.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "zbpop317-s70R",
+    "label": "s70R, No 32, Vienne 8 Août 1772 (French p.l.r. series)",
+    "transcription": "plr/reading/TX_s70R_adjudicated.txt",
+    "decryption": [
+     "plr/reading/DECODE_s70R_slip.tsv",
+     "plr/reading/DECODE_s70R_lower.tsv"
+    ],
+    "reading": "plr/reading/READING_s70R.md",
+    "translation": "plr/reading/READING_s70R.md",
+    "state": "read in part",
+    "language": "fr",
+    "note": "Reading written after the H1 test was scored (Malcolm, 5 Dec 2026), so it carries no test weight. Supplied letters [abc], context values [?word], holes [...], unvalued codes [6031]."
+   }
+  ]
  }
 }
