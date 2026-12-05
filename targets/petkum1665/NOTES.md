@@ -384,3 +384,10 @@ Brice Dudout, in two comments on the closed PR #776 (https://github.com/dbourdea
 His pre-registrations, timestamp files, transcriptions and scripts are local and not pushed, so the order of events and the
 figures rest on his statement. Recorded as his report (decision by Daniel Bourdeau, 3 Dec 2026); nothing in this folder's
 key v7, readings or counts changes.
+
+## 5 Dec 2026: near-miss pass on the seven bare Paulmyer passages (Malcolm McBratney, with Claude)
+
+Three blind readers (Fable; Gemini and GPT-6 Astra via Perplexity, web search off), 2-of-3 consensus, key v7 unchanged, a fresh
+judge, counted in words (issue #1023, plan and word rule declared before scoring). Five of the seven passages reach the 65% line
+at word level; none reaches the 95% read bar, so all stay "decoded, not read". Figures, arithmetic, method and caveats:
+`nearmiss_5Dec2026/RESULT_NEARMISS.md`. No class change is proposed; that is the maintainers' call.
