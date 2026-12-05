@@ -1720,6 +1720,12 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "result": "partial",
+   "what": "Near-miss pass of 6 Dec 2026 on the 39 pieces of 1792 (PR #1318, folder nearmiss_pass_6Dec2026), key v8 unchanged: transcription from three label-blind readers (a token stands where at least 2 agree, else a hole: 23,169 groups agreed, 108 cipher holes), then 8 fresh blind readers, one batch each, with one decoy (a real piece decoded under a permuted key) per batch, counted by measure_1792.py with v10_relabel.measure_text, share = 1 - (holes + doubtful) / (words + holes) per piece, never pooled. Every stage frozen and stamped before the next, trail on #1023. Result: 35 pieces measured, 34 at or above 0.65 (0.745 to 0.922), none at 0.95; the slip to No 298 fails (0.622, 23 words); Nos 271, 272, 289 and 291 fail lint v1.1 and are counted as not read. Decoys reached 0.000 to 0.619 (R13 0.619, R09 0.452, R20 0.468, R38 0.452, the other four 0.000): the share scores an unbracketed word as read, so it overstates understanding and is not 'percent of the despatch understood'. The C5 rule sent batch 3 to a fresh blind reader (Nos 266 to 270: 0.855 to 0.897, decoy 0.000); first figures stay of record. The contributor withdraws the pooled 0.796 (PR #1284) and 0.773 as figures of record and states that the 169 open comparison groups are still not settled on the images. Every piece stays decoded, not read until the maintainers rule; no profile state, class or fraction_read is changed by this step."
   }
  ],
  "outcome": {
@@ -1779,7 +1785,7 @@
     "role": "solution",
     "note": "Key recovered from the clear copies, held-out tests, decryptions and first readings of the 37 despatches of 1792 (AI agents, Claude Opus 5.5); in progress.",
     "date": "2026-12-04",
-    "source": "PR #1216 (hold); PR #1237; PR #1242; PR #1280",
+    "source": "PR #1216 (hold); PR #1237; PR #1242; PR #1280; PR #1318",
     "published": true
    },
    {
