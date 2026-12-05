@@ -10,18 +10,21 @@ Image.MAX_IMAGE_PIXELS = 400_000_000
 P, SRC = sys.argv[1], sys.argv[2]
 arg = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
 Q = arg('--queue'); AVEC_L = '--avec-L' in sys.argv
-idx = {(r['planche'], r['case']): r for r in csv.DictReader(open(P + '/index.tsv'), delimiter='\t')}
+idx = {(r['planche'], r['case']): r for r in csv.DictReader(open(P + '/index.tsv', encoding='utf-8'), delimiter='\t')}
 sel = {}
-for l in open(P + '/crible_sonnet.tsv'):
+for n, l in enumerate(open(P + '/crible_sonnet.tsv', encoding='utf-8'), 1):
     t = l.rstrip('\n').split('\t')
-    if len(t) < 3: continue
+    if len(t) < 4: continue                       # format: planche, case, vue, H|L (further columns are notes, ignored)
     k = (re.sub(r'\D', '', t[0]).lstrip('0'), t[1].strip())
-    if k not in idx: continue
-    conf = 'H' if 'H' in t[-1] else 'L'
-    if conf == 'H' or AVEC_L: sel[idx[k]['vue']] = (idx[k]['fichier'], conf)
+    if k not in idx: sys.exit('STOP crible_sonnet.tsv line %d: no cell %s in index.tsv' % (n, k))
+    row = idx[k]
+    if t[2].strip().lstrip('v') != row['vue']: sys.exit('STOP crible_sonnet.tsv line %d: view %r does not match cell %s (index says %s)' % (n, t[2], k, row['vue']))
+    conf = t[3].strip().upper()
+    if conf not in ('H', 'L'): sys.exit('STOP crible_sonnet.tsv line %d: column 4 must be H or L, got %r' % (n, t[3]))
+    if conf == 'H' or AVEC_L: sel[(row['fichier'], row['vue'])] = conf
 url = {}
 if Q:
-    for l in open(Q):
+    for l in open(Q, encoding='utf-8'):
         u, f = l.rstrip('\n').split('\t')[:2]; url[os.path.basename(f)] = u
 os.makedirs(SRC + '/_loupe', exist_ok=True); O = P + '/loupe'; os.makedirs(O, exist_ok=True)
 def image(f):
@@ -30,21 +33,23 @@ def image(f):
     q = os.path.join(SRC, '_loupe', f)
     if not os.path.exists(q):
         u = re.sub(r'/full/[^/]+/', '/full/1400,/', url[f])
-        c = subprocess.run(['curl', '-s', '-A', 'Mozilla/5.0 (compatible; research-script)', '-o', q, '-w', '%{http_code}', u], capture_output=True, text=True).stdout
+        tmp = q + '.part'      # download to a temporary name, keep it only if complete
+        c = subprocess.run(['curl', '-s', '--max-time', '60', '-A', 'Mozilla/5.0 (compatible; research-script)', '-o', tmp, '-w', '%{http_code}', u], capture_output=True, text=True).stdout
         time.sleep(6)
-        if c != '200':
-            if os.path.exists(q): os.remove(q)
+        if c == '200' and os.path.exists(tmp) and os.path.getsize(tmp) > 0: os.replace(tmp, q)
+        else:
+            if os.path.exists(tmp): os.remove(tmp)
             if c in ('403', '429'): sys.exit('STOP %s %s' % (c, u))
             return im
     return Image.open(q)
 cases = []
-for v, (f, conf) in sorted(sel.items(), key=lambda x: (int(re.sub(r'\D', '', x[0]) or 0), x[0])):
+for (f, v), conf in sorted(sel.items(), key=lambda x: (int(re.sub(r'\D', '', x[0][1]) or 0), x[0][1], x[0][0])):
     im = image(f).convert('L')
     if v.endswith(('g', 'd')) and im.width > 1.15 * im.height:
         h = im.width // 2; im = im.crop((0, 0, h, im.height)) if v.endswith('g') else im.crop((h, 0, im.width, im.height))
     cases.append((v, f, conf, ImageOps.autocontrast(im, cutoff=1)))
 CW, CH = 780, 1050
-with open(O + '/index.tsv', 'w') as ix:
+with open(O + '/index.tsv', 'w', encoding='utf-8') as ix:
     ix.write('planche\tcase\tvue\tfichier\tcrible\n')
     for k in range(0, len(cases), 4):
         S = Image.new('L', (2 * CW, 2 * CH), 255); d = ImageDraw.Draw(S)
