@@ -1,6 +1,6 @@
 # Biermann copybook 1675 (Unsolved Catalogue no. 465)
 
-Status: in progress (every image-55 letter to Høeg and Meyercron read, eleven here and 26 by Brice Dudout in `dudout/`; Gioë in England: 12 January and five more letters read in part, Schröder 19 and 23 January read in part, see `minimumnz/`; the other Gioë and Schröder letters and the letters without a key open)
+Status: in progress (every image-55 letter to Høeg and Meyercron read, eleven here and 26 by Brice Dudout in `dudout/`; Gioë in England: 12 January and five more letters read in part, Schröder 19 and 23 January read in part, and Reetz in Madrid, 24 June, read in part with its own key, see `minimumnz/`; the other Gioë, Schröder and Reetz letters and the letters without a key open)
 
 Conrad Biermann's copybook of outgoing letters from the Danish German Chancery (Tyske Kancelli, Udenrigske
 Afdeling) to Danish envoys abroad, 1675: Rigsarkivet, TKUA Almindelig del, "Conrad Biermanns kopibog over
@@ -62,6 +62,31 @@ passages in Danish translation. What this changes here, all from the contributor
 - One discrepancy is open against our reading: we read 300,000 écus a year for three years (1 June letter), where
   Fabricius has 300,000 rdl a year for the duration of the war (p. 54; p. 52 has Terlon's 300,000 daler a year for two
   years). Not compared here with the page.
+
+**Follow-up on the discrepancy, 5 Dec 2026 (minimumnz, issue #1232; the page at slaegtsbibliotek.dk/937139.pdf was not
+reachable from here, so this is the contributor's report and not checked on the page):** Fabricius's printed p. 54,
+note 4, cites a *bilag* (enclosure) to Biermann's 1 June 1675 letter to Meyercrone; the paragraph above that note gives
+300,000 rixdollars a year for the duration of the war. Our reading of the covering letter
+(`dudout/texts/1675-06-01_meyercrone_reading.md`) says Terlon "est maintenant aprés à former luy-mesme un projet" and
+"offre maintenant trois cent mille escus par an pour l'espace de trois années, au lieu des deux cents dont [Pomponne]
+vous a parlé": the two figures may come from different documents (the covering letter and the enclosure). Both
+attributions stand; the wording of the enclosure stays open until it is checked directly. Not a correction of our
+reading.
+
+**What the prior art changes in the record (`profile.json`, checked 5 Dec 2026).** (1) *Priority:* nothing in this
+target was an original ciphertext-only attempt. The key was found in the key volume and matched (K55), so the work
+falls in the second priority (external-material matches) either way; Fabricius's reading does not move it. (2) *Method
+label:* `outcome.method` stays "read after matching with key from external sources": K55 was an existing key not
+previously tied to the copybook, found here on 26 Oct 2026 independently of Fabricius, whose key (found in the
+Rigsarkiv for the original orders) may or may not be the same sheet, which is not known here. No "adjacent plaintext"
+label applies to K55; the only adjacent-plaintext element is the contributor's Reetz key (below). (3) *Contamination
+field:* `conditions.prior_solution` is "in print", found "after reading", used "false": the Fabricius page was reported
+on 3 Dec 2026, after every K55 reading in this folder was made, and no reading here draws on it. (4) *Novelty:* the
+Meyercrone letters are independent re-readings of the copybook copies, not first readings; the Høeg letters and the
+Gioë, Schröder and Reetz letters have no prior reading known (Fabricius does not seem to treat the Høeg letters; the OCR
+is imperfect, not checked here). `outcome.first_break` is left unset: `false` would be right for the Meyercrone letters
+only, and the profile is per target. The write-up page, when there is one, must not say "first decipherment" of the
+Meyercrone letters.
 
 ## Key: TKUA "Chiffer" 1670-1709, image 55
 
@@ -153,7 +178,9 @@ gap), and a comparison of the twelve letters read on both sides. Catalogue 465 n
 - Codes 123, 163, 273, 419 and 279, `34?` (23 January Gioë, `bien`), `365?` (13 February Gioë), `?C` (6 February Gioë, *changement*) and the open square `sq`, the barred X and the `blot` - blocker: open-codes; probable values are proposed in `new_values.tsv` (123 the King of England, from six places; 163 the States of Holland; 273 the Spaniards; 419 *flotte*; 279 the Swedes) from one or two contexts each and none is on the sheet; the sheet as transcribed here (`key.tsv`) gives 279 as *Traktat? / Vertrag?* and Dudout's table as *Suédois (Svenske ?)*. They need a second source: the originals of the Gioë reports (Rigsarkivet received reports, box 63-57, and the legation copybook, 63-142, named by the contributor and not opened here) or further letters.
 - The six letters of `minimumnz/`: the transcriptions are an AI model's from the public scans, checked by a second AI session (blind in four letters), with no person having looked at the scans; a person's check of the doubtful signs (`34?`, `365?`, `?C`, `sq`, `blot`, the 320 of the 23 January Schröder, the 579 of the 6 February Gioë) is open - blocker: not-attempted; a person has not looked at the scans.
 - Gioë, 12 January 1675: codes 123 and 488, the open square, 31, and an r that is not written in *par* - blocker: open-codes; 44 of 49 words sure. `new_values.tsv` proposes values for three of them; the other Gioë letters to England are the place to confirm them.
-- Letters without a surviving key (Lilienkron, Gioë in Moscow, Reetz in Spain, Lindenow in Sweden, Klingenberg (since read in part with a rebuilt key: `targets/klingenberg1675/`), Lincker, Meyercron 2 Jan, Høeg 21 June, Lente 21 June) - blocker: not-attempted; the whole key volume was swept and nothing fits (keyhunt.md), so the next move is a key rebuild from the ciphertext (large volumes per family) plus the cribs listed above.
+- Reetz in Madrid, 24 June 1675 (`minimumnz/`): the groups 206, 241, 54, 658 18, 137, 201 and 435, the doubtful glyphs, the provisional values 619, 461, FRAMEDQ and 231 and the six values met once (PY, Csup, 21, 20, 600, 740) - blocker: open-codes; 203 of 237 cipher words sure (0.857). The meanings proposed for the unvalued groups (Hamburg, the States, Spain, the fleet, the ships) come from the Spanish treaty study and the Klingenberg letters of 24 and 28 June, not from a second occurrence here; the other letters to Reetz are the place to confirm them.
+- The Reetz key is the contributor's working key (`minimumnz/1675-06-24_reetz_key.tsv`), rebuilt from the February and March letters to Reetz and a parallel dispatch to Høeg; those letters are not in this folder, no archive sheet is known, and no held-out test was made (624 of 685 groups are valued by the March table unchanged, the other 43 by values added for this letter) - blocker: no-key-material.
+- Letters without a surviving key (Lilienkron, Gioë in Moscow, Reetz in Spain (the 24 June letter excepted), Lindenow in Sweden, Klingenberg (since read in part with a rebuilt key: `targets/klingenberg1675/`), Lincker, Meyercron 2 Jan, Høeg 21 June, Lente 21 June) - blocker: not-attempted; the whole key volume was swept and nothing fits (keyhunt.md), so the next move is a key rebuild from the ciphertext (large volumes per family) plus the cribs listed above.
 - 23 March letter to Meyercron, p105.24: one open-square sign, most likely "l" - blocker: open-codes; one occurrence; Dudout's reading of the same letter (`dudout/texts/1675-03-23_meyercrone_reading.md`) and his 19 Paris letters are the retry material.
 
 ## The letter to Gioë in England of 12 January 1675 (contributed by Tomáš Pavuk, issue #720)
@@ -197,6 +224,47 @@ the payers named by the contributor and not checked here), **273** the Spaniards
 (second and third places). None is adopted in a reading: the groups stay holes. #1288 is not a reading: its three
 places are in `dudout/texts/` and the folder's `reading_1675-01-26_hoeg.md`, `reading_1675-01-30_hoeg.md`.
 
+## Reetz in Madrid, 24 June 1675 (minimumnz, issue #1303; round 13, 5 Dec 2026)
+
+Catalogue 465, one dispatch: Biermann to George Reetz (Reedz) in Madrid, scans 250 right to 252 right (ids
+48574201-48574203), 81 lines with groups, French. **Not K55**: the letters to Spain are a separate family (survey), and the
+key used is the contributor's working key for it, `minimumnz/1675-06-24_reetz_key.tsv` (a table of codes and signs with
+syllable, letter and a few word values such as 542 *majesté* and 688 *traitté*), built from repeated groups in the
+February and March letters to Reetz and from the near-parallel Swedish-ambassador passage of the 13 February letter to
+Høeg (read with K55, Dudout). Those letters are not in the folder, so the construction is not reproduced here; what is
+checked here is the application. `decode_reetz.py` reproduces the contributor's literal output exactly: 685 groups, 667
+valued, 9 doubtful, 9 unvalued; no entry of the key conflicts with another. The contributor reports that the March table
+unchanged valued 624 of the 685 groups (the rest by the June additions), and that fresh AI sessions froze transcriptions
+of 251 left and 252 left before seeing the key and recovered the half-paid fleet subsidy and the missing ships; those
+files are not in the folder.
+
+The content: Lyra (the Spanish minister) has paid the levy share in a form and place not those of the treaty, without
+the remittance costs, and half of the fleet subsidy; of the nine ships the States promised none has reached the Sound;
+the King, who has put 16,000 men in the field, expects Spain and the States to pay the arrears and the subsidies from the
+requisition or at least from 1 June. The same-day German letter to Klingenberg (`targets/klingenberg1675/`) names Spain
+and the States in that order and gives the same two dates; the 28 June draft has the nine ships; so the sense is
+corroborated from the same chancery, not independently of it.
+
+Counted again word by word (`minimumnz/count_reetz.py` with `1675-06-24_reetz_words_spec.txt`, holes in
+`1675-06-24_reetz_holes.tsv`) by the rule of 19 Nov 2026 (a corrected digit or letter, a supplied letter, a probable value
+and an unvalued code are holes):
+
+| letter | cipher groups | cipher words | sure | share |
+|---|---|---|---|---|
+| Reetz 24 Jun 1675 (#1303), this count | 685 | 237 | 203 | 0.857 |
+| Reetz 24 Jun 1675 (#1303), contributor | 685 | 238 | 211 | 0.887 |
+
+Read in part. The difference from the contributor: the four values the contributor himself lists as provisional (619
+*quo*, 461 *he*, FRAMEDQ *b*, 231 *r*) are holes in both counts, but FRAMEDQ also stands in two *subsides* that his count
+keeps as sure (two more holes here), and six values met once and fitted to the word they stand in (PY *payement*, Csup
+*escrit*, 21 *neuf*, 20 *obligez*, 600 *pied*, 740 *seize*) are holes here as values taken from context; *d'envoyer* is
+sure here (the letters give it in full) and a hole in his. Counted only with his four provisional values the share is 209
+of 237 (0.882). Every figure is far under the 0.95 bar. Seven words hold a corrected letter (*satisfait*, *toutes*,
+*intentions*, *ceux*, *l'action*, *commencer*, *requisition*) and two a supplied one (*pour*, *effets*). The closing
+paragraph (252 right) is in clear and is not counted; it is the contributor's edition and was not checked here. The
+transcription is an AI model's, not checked against the images by a person or here; the key was not tested on a
+letter that did not shape it, and no shuffled-key control was run.
+
 ## Transcription doubts
 
 For the letter to Gioë in England of 12 January 1675 (`transcription_1675-01-12_gioe.txt`); the earlier letters of this folder predate the rule. The image is Arkivalieronline image 015, right page, enlarged with no overlay; the independent transcription is the second reader's, made without the key.
@@ -228,13 +296,23 @@ For the six letters of `minimumnz/` (issues #1286-#1296; read: as the contributo
 - 579 (Gioë 6 February, p42v.20, group 3) - read: 579 *po*, 576 *pa* wanted (*parlement*); hole p{+a}rlement.
 - 365? (Gioë 13 February, p51v.04) - read: 365 or 363, both readers prefer 365; neither on the sheet; hole.
 
+For the Reetz letter of 24 June 1675 (issue #1303; read: as the contributor transcribed; checked: the contributor's fresh AI sessions on 251 left and 252 left, the contributor's image comparison of 534 and 18, not by a person, and not the images here); the full list is `minimumnz/1675-06-24_reetz_transcription_doubts.tsv`:
+
+- LAM? (H02) - read: lambda, a blot leaves only the lower loop; checked: decode, the contributor's independent reader, not the image; b gives *subsides*; hole.
+- 14/18 (L23) - read: 18 after 658; checked: decode, the contributor's image comparison (closed lower eye of 8, not 14), not the image here; no value; hole with 658.
+- FRAMEDQ/pbar? (R05) - read: pbar? for the a of *aucun*; checked: decode, the contributor's independent reader, not the image; the b value is not applied to this instance; hole.
+- AL? (T12) - read: AL? (t), where *ceux* wants x; checked: decode, the contributor's independent viewer ("loop-h-bar"), not the image; hole.
+- 532/534 (L16) - read: 534 (mo of *moitié*); checked: decode, the contributor's image comparison (angular eye, right-projecting crossbar, low hook), not the image here; 534 stands in three words.
+- pbar/pbar2 (L08, L14) and L2?/pbar? (L15) - read: as the contributor wrote them (double-bar p grouped with L11 and L21); checked: decode, the contributor's independent reader, not the image; L15 *a* of *il n'en a* stays a hole.
+
 ## Escalation
 
 - [x] siblings: the whole copybook surveyed page by page (survey_A/B.tsv); the leaves around images 108-109 opened; the Høeg letter of 2 Jan reads with the same key.
 - [x] clear-pages: no decipherment in the copybook; the clear Meyercron letter of 20 Feb (images 67-70) is a near-parallel of the Lindenow letter of 22 Feb (image 71), noted as a crib, not a decipherment.
 - [x] known-keys: all 309 images of TKUA "Chiffer" 1670-1709 dated and the 1670s keys tested on every family (keyhunt.md); only image 55 reads.
 - [x] print: web searches 26 Oct 2026 (Biermann 1675 cipher; Meyercron 1675 despatches; Just Høeg 1675 letters; Danish diplomatic ciphers): no edition of these letters or their ciphers found. Not on DECODE, Tomokiyo or Lasry.
-- [ ] key-rebuild: not yet (image-55 gaps from use, now with six more letters of Gioë and Schröder read in `minimumnz/`: 123, 163, 273, 419, 279 have contexts in `new_values.tsv`; ciphertext-only rebuild for the keyless families).
+- [x] key-rebuild, Reetz family: done in part by the contributor (minimumnz, issue #1303), whose working key reads the 24 June letter at 203 of 237 sure words; the construction from the February and March letters is not in the folder. Not yet: a key for the other keyless families and a held-out test of the Reetz key on a letter that did not shape it.
+- [ ] key-rebuild: not yet for the other families (image-55 gaps from use, now with six more letters of Gioë and Schröder read in `minimumnz/`: 123, 163, 273, 419, 279 have contexts in `new_values.tsv`; ciphertext-only rebuild for the keyless families).
 - [ ] retry: not yet.
 
 ## Files
@@ -243,6 +321,7 @@ For the six letters of `minimumnz/` (issues #1286-#1296; read: as the contributo
   images are git-ignored.
 - `contact.py`, `crop.py`: contact sheets and crops for reading the scans.
 - `key.tsv`: the image-55 key; `decode.py`: applies it to a transcription.
+- `minimumnz/1675-06-24_reetz_*`: the Reetz letter of 24 June 1675 (transcription, doubts, the contributor's working key, decryption, ledger, reading, translation, holes); `minimumnz/decode_reetz.py` applies that key, `minimumnz/count_reetz.py` recounts the sure words.
 - `transcription_p104-105.txt`, `ct_1675-03-23.txt`: the 23 March cipher; `reading_1675-03-23_meyercron.md`.
 
 ## Readings contributed by Brice Dudout (28 Oct 2026)
