@@ -171,7 +171,7 @@
   ],
   "sessions": 5,
   "first_date": "2026-09-21",
-  "last_date": "2026-11-24"
+  "last_date": "2026-12-05"
  },
  "solution": [
   {
@@ -346,7 +346,7 @@
     "manual reconstruction"
    ],
    "result": "partial",
-   "what": "Addendum in prabal_addendum/ beside untouched dudout/frozen/ files (Prabal Gupta, issue #921, awaiting @bdudout's confirmation on the five sign-label questions): word-by-word glossed witnesses from f. 75r (R8488) and f. 89r (R8493) in glossed_witnesses.tsv (5x T/Gamma = e on f. 89r: entend, proceed, Pretend, be, heer, extending Brice Dudout's R8492/R8495/R8496 values to R8490 C06/C07 tretes/trete; Y/gamma = r,y kept; M/propto = m under its own label; L = l,p crediting cle_R8490_derivee.tsv, R8495_cle_derivee.tsv and harley287/key.tsv; K and .V. open; clear postscript 'w^t hym comyth one roper' confirmed on R8496 f. 96v); explicit 36-entry transcription_diffs.tsv (explaining promisismebd and acbward); unedited mechanical decodes (scripts/decode.py); strict reading and mechanically verified sure cipher-word counts over all 166 slots (scripts/count_sure_words.py): untouched dudout/frozen 57/166 without L (64/166 with L=l/p firm), scan-checked rows 69/166 ultra-strict (88/166 with L=l/p firm). Class unchanged (not read)."
+   "what": "Addendum in prabal_addendum/ beside untouched dudout/frozen/ files (Prabal Gupta, issue #921): word-by-word glossed witnesses from f. 75r (R8488) and f. 89r (R8493) in glossed_witnesses.tsv (5x T/Gamma = e on f. 89r: entend, proceed, Pretend, be, heer, extending Brice Dudout's R8492/R8495/R8496 values to R8490 C06/C07 tretes/trete (not accepted: the sign there is a centred T, not the glossed Gamma); Y/gamma = r,y kept; M/propto = m under its own label (the closed rho of these letters is a different sign: m by sense only, grade B); L = l,p crediting cle_R8490_derivee.tsv, R8495_cle_derivee.tsv and harley287/key.tsv; K and .V. open; clear postscript 'w^t hym comyth one roper' confirmed on R8496 f. 96v); explicit 36-entry transcription_diffs.tsv (explaining promisismebd and acbward); unedited mechanical decodes (scripts/decode.py); strict reading and mechanically verified sure cipher-word counts over all 166 slots (scripts/count_sure_words.py): untouched dudout/frozen 57/166 without L (64/166 with L=l/p firm), scan-checked rows 69/166 ultra-strict (88/166 with L=l/p firm), as the author counted them; superseded on 5 Dec 2026 by the counts after Brice Dudout's adjudication (see the step of 5 Dec 2026). Class unchanged (not read)."
   },
   {
    "date": "2026-11-24",
@@ -356,7 +356,7 @@
     "language-model scoring"
    ],
    "result": "worked",
-   "what": "Reproducible blind statistical checks using committed lang/lexicons/en.json.gz and lang/lm.py (order-5 unspaced early-modern English LM; original frozen branicki-1757 key commit b647718bcd3a8b373ccdddecad6a2e6afee02811, 2026-11-23T22:19:06-05:00, SHA-256 01de18106b3c8b1e1897bbebd0f54b3c68b65637c29f68c87f15d57cf0c75d6a; prabal_addendum/check.md): Test A on untouched dudout/frozen/R849*_chiffre.tsv (863 5-grams, strict key.tsv with Y=r/y kept) -3.2109 (+0.2564 over baseline -3.4673; 1,000 alphabet permutations mean -6.5116 +/- 0.5973, Z = +5.53, 1000/1000 beaten; 200 ciphertext shuffles Z = +19.32); Test B on scan-checked rows (861 5-grams) -2.9025 (1,000 alphabet permutations mean -6.5933 +/- 0.5711, Z = +6.46, 1000/1000 beaten; 200 shuffles Z = +20.92). Class unchanged (not read)."
+   "what": "Reproducible blind statistical checks using committed lang/lexicons/en.json.gz and lang/lm.py (order-5 unspaced early-modern English LM; original frozen branicki-1757 key commit b647718bcd3a8b373ccdddecad6a2e6afee02811, 2026-11-23T22:19:06-05:00, SHA-256 01de18106b3c8b1e1897bbebd0f54b3c68b65637c29f68c87f15d57cf0c75d6a; prabal_addendum/check.md): Test A on untouched dudout/frozen/R849*_chiffre.tsv (863 5-grams, strict key.tsv with Y=r/y kept) -3.2109 (+0.2564 over baseline -3.4673; 1,000 alphabet permutations mean -6.5116 +/- 0.5973, Z = +5.53, 1000/1000 beaten; 200 ciphertext shuffles Z = +19.32); Test B on scan-checked rows (861 5-grams) -2.9025 (1,000 alphabet permutations mean -6.5933 +/- 0.5711, Z = +6.46, 1000/1000 beaten; 200 shuffles Z = +20.92). Class unchanged (not read). Test B ran on rows that differ from the adjudication of 2 Dec 2026 at 6 places; rerun on the adjudicated rows on 5 Dec 2026 (next step)."
   },
   {
    "date": "2026-12-02",
@@ -384,6 +384,16 @@
    ],
    "what": "R8496 recounted (dudout/reading_R8496.md): run C06 re-divided as for / the / Ladi / ‹…› with Γ = e (no sign changed), 32 cipher words: 10 sure, 16 probable, 1 restored, 5 unresolved; 10/32 = 0.31 by the sure-words rule, 26/32 by sense; document stays decoded, not read. Independent reading by Fable (Anthropic API) of E14, E24b, R07, R14, all probable (R8495 R07 = {letters}). Maintainer review: the decryption re-made with frozen/decode_cle_gelee.py (dudout/R8496_decodage_cle_gelee.txt); a '300 characters' floor cited by the contributor is not a rule and was replaced by the 19 Nov wording.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "result": "partial",
+   "what": "Maintainer review (round 12) of PR #1140 against Brice Dudout's adjudication of 2 Dec 2026 (dudout/adjudication_PR1140_en.md). The addendum's scan-checked rows differ from it at the 6 'ours' places (R8490 C05, R8495 R02, R05, R09 pos. 2, R11, R15) and at E18a pos. 2 (back to {7|I}); the closed rho of these letters is not the glossed M, and the centred T of R8490 C06/C07 is not the glossed Gamma. Counts re-made with prabal_addendum/scripts/count_after_review.py (review_overlay.tsv takes 19 words out of the sure class: 3 on both tracks, 16 on the scan-checked track): untouched dudout/frozen 54/166 without L, 61/166 with L=l/p firm; scan-checked rows 58/166 ultra-strict, 69/166 with L=l/p firm (author: 57, 64, 69, 88). Test B rerun on adjudicated rows (prabal_addendum/adjudicated/, scripts/test_b2_adjudicated.py): -3.0175 per character (was -2.9025), Z = +6.26 against 1,000 alphabet permutations, Z = +21.07 against 200 shuffles; Test A unchanged (-3.2109, Z = +5.53). Denominators are Brice's 13 Nov slots (R8496 30, now 32). Class unchanged: decoded, not read."
   }
  ],
  "outcome": {
@@ -475,24 +485,17 @@
    },
    {
     "who": "prabal",
-    "role": "pointer",
-    "note": "the 36 transcription differences, the f. 89r glosses (Γ = e) and the clear postscript 'one roper' on f. 96v (PR #1140, not merged), which Brice Dudout adjudicated on the images for the revised R8496 count",
-    "date": "2026-11-24",
-    "source": "https://github.com/dbourdeau/cyphersolver/pull/1140"
-   },
-   {
-    "who": "prabal",
     "role": "key corrected",
     "date": "2026-11-24",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/921",
-    "note": "f. 75r (R8488) and f. 89r (R8493) glossed witness table (5x T/Gamma = e extending to R8490 tretes/trete; Y/gamma = r,y kept; M/propto = m under own label; K open), R8496 f. 96v postscript 'w^t hym comyth one roper' confirmed, explicit 36-entry diff table beside untouched dudout/frozen/ files, unedited mechanical decodes, and strict mechanically verified sure-word counts (prabal_addendum/); awaiting @bdudout's confirmation on the five sign-label questions; class unchanged"
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1140",
+    "note": "f. 75r (R8488) and f. 89r (R8493) glossed witness table (Gamma = e under entend, Pretend, proceed on f. 89r, checked by Brice Dudout on the image; Y/gamma = r,y kept; the closed rho of these letters is m by sense only; K open), clear postscript 'w^t hym comyth one roper' on R8496 f. 96v, explicit 36-entry diff table beside untouched dudout/frozen/ files (adjudicated by Brice Dudout, 2 Dec 2026: 6 for his rows, 12 for Prabal's, 18 undecided), unedited mechanical decodes and strict sure-word counts (prabal_addendum/, integrated through PR #1140 on 5 Dec 2026; counts re-made after the adjudication); class unchanged"
    },
    {
     "who": "prabal",
     "role": "verification",
     "date": "2026-11-24",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/921",
-    "note": "reproducible order-5 English LM tests on committed lang/lexicons/en.json.gz (prabal_addendum/check.md): Test A on untouched dudout/frozen/ TSVs -3.2109 (+0.2564 gain, Z = +5.53 vs 1,000 alphabet permutations); Test B on scan-checked rows -2.9025 (Z = +6.46)"
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1140",
+    "note": "reproducible order-5 English LM tests on committed lang/lexicons/en.json.gz (prabal_addendum/check.md): Test A on untouched dudout/frozen/ TSVs -3.2109 (+0.2564 gain, Z = +5.53 vs 1,000 alphabet permutations); Test B on scan-checked rows -2.9025 (Z = +6.46); Test B rerun on the adjudicated rows -3.0175 (Z = +6.26)"
    },
    {
     "who": "dudout",
@@ -647,8 +650,8 @@
      "prabal_addendum/decode_dudout_frozen.txt",
      "prabal_addendum/decode_scan_checked.txt"
     ],
-    "summary": "Addendum beside Brice Dudout's untouched dudout/frozen/ files: f. 75r and f. 89r glossed witnesses (5x T/Gamma = e extending to R8490 tretes/trete; Y = r,y kept; M = m under own label; K open), explicit 36-entry diff table, unedited mechanical decodes on both frozen and scan-checked rows, strict marked reading, and reproducible repo-lexicon statistical checks.",
-    "note": "Mechanically verified sure cipher words across all 166 slots (scripts/count_sure_words.py): untouched dudout/frozen + key.tsv 57/166 (0.343) without L polyphony and 64/166 (0.386) with L=l/p firm; scan-checked rows 69/166 (0.416) ultra-strict (L=[l]/[p] counted as hole) and 88/166 (0.530) with L=l/p firm. All four letters stay below 95%, so state is decoded, not read and no reading_review is recorded. Awaiting @bdudout's confirmation on the five sign-label questions on issue #921.",
+    "summary": "Addendum beside Brice Dudout's untouched dudout/frozen/ files: f. 75r and f. 89r glossed witnesses (Gamma = e under entend, Pretend, proceed), explicit 36-entry diff table (adjudicated by Brice Dudout on 2 Dec 2026), unedited mechanical decodes on both frozen and scan-checked rows, strict marked reading, and reproducible repo-lexicon statistical checks. The scan-checked track and its counts predate the adjudication; see prabal_addendum/REVIEW-2026-12-05.md.",
+    "note": "Strict sure cipher words over the 166 slots, as the author counted (scripts/count_sure_words.py): untouched dudout/frozen + key.tsv 57/166 without L polyphony, 64/166 with L=l/p firm; scan-checked rows 69/166 ultra-strict, 88/166 with L=l/p firm. After the adjudication (scripts/count_after_review.py, review_overlay.tsv, 5 Dec 2026): 54/166 (0.325) and 61/166 (0.367) on the frozen rows; 58/166 (0.349) and 69/166 (0.416) on the scan-checked rows. All four letters stay far below 95%, so the state is decoded, not read and no reading_review is recorded.",
     "state": "decoded, not read",
     "language": "en",
     "reading": "prabal_addendum/reading.md"
