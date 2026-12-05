@@ -235,3 +235,13 @@ Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7), PR #1244. Ch
 "read in part", two of four pre-registered pages miss) is kept; `fraction_read` is "unknown" and is not key coverage;
 the per-page shares above recompute (367/495, 90/141, 240/349, 218/352, 389/605, 195/289). Open for the maintainers: whether
 "read in part" should stand while no reading builds sentences (the audit proposes "not read"). Not applied here.
+
+## Near-miss pass (5 Dec 2026)
+A further pass after R4 with only the transcription step changed: three blind readers (Fable; Gemini and GPT-6 Astra via
+Perplexity, web search off), combined 2-of-3 on group and mark, then the frozen R4 key v4, decode.py, judge brief and
+score.py (base path only changed), with a fresh blind strict judge and every ∅ judged NOT (#1023 ruling 1). Group shares:
+s587R 308/355 = 86.76 %, s584 L02-17 334/352 = 94.89 %, s582L 556/607 = 91.60 %, s582R 256/289 = 88.58 %. All four clear
+the 65 % line. None reaches 95 % (s584 is 0.11 points short). These are group shares, not a word read share:
+`fraction_read` stays "unknown", `profile.json` is unchanged, and the R4 figures above stay on record. Full record,
+freezes and stamps: `nearmiss_5Dec2026/` (start at `RESULT_NEARMISS.md`). #1023 plan issuecomment-7438554683,
+declaration 7439124562, result 7439258854. AI work, not checked by a person.
