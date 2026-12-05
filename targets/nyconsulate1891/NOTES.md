@@ -109,6 +109,40 @@ hold text that matches the start of 4945. Whether it is the whole clear was not 
 posted on 4 Dec 2026 (#1255 comment, 14:34 UTC, then #1266); the author gives no earlier dated record. Priority
 of the identification stays open, as for the K2 freeze, and credit does not depend on it.
 
+## Issue #1266, later comments (4 Dec 2026): the zip that we could not open
+
+The author answered our request for files with a comment that lists six deliverables "attached" as
+`russia756_followup_impossiblebearclaw.zip`, and, in a later comment, `f0847_0848_key381_v3.zip`. Both are GitHub
+issue attachments. They could not be fetched from the review session (the download answers 403), so **no file
+has been received and none is filed here**. What follows is the text of the comments only, recorded as claims.
+The author offers to open a pull request; that is the route that lets us keep the files with their author, as for
+the other targets.
+
+- **Checkable here:** the SHA-256 given for `M1486-0083-0754.tif` (80cff132...4ce61d99) is the one in
+  `dudout/frames.tsv` line 13, taken on 28 Oct 2026 by Brice Dudout. So the author and we describe the same frame.
+- **Corrected count (author):** the 31 anchors are 31 of 32 (96.9%) with the code 58 slip, 44 of 45 against K2 with
+  the same single mismatch (II/404). That matches the 31 of 32 we stated.
+- **What was fixed before the comparison (author's account, local file times, not an external time stamp):**
+  the 415-code table, the transcribed ciphertext, W = 24, offset 0 and parity 0 were fixed before `f.0754` was
+  downloaded (18:49 UTC, 2 Dec 2026). The first visual look at f.0754 is dated 19:01 UTC the same day. The words
+  `с.г.`, `какого` against the clear `каковаго` and the 12-column cut of the last row were settled during the
+  alignment. The author says the record is not an external proof, so priority stays open.
+- **Code 58:** the author reads `44 04` on f.0732 L07 as a clear II/404 in ink (a slip of the 1895 clerk, with a crop
+  not seen here). K2 has 404 = ва five times, so the slip is in 4945, not in the table.
+- **Multi-code bigrams (answer to our point):** the author now looks at K2 itself: of the 12 non-е multi-code bigrams of K2, 7 are typos or slips and 5 are real homophones (I/ач 133 and 207,
+  II/яп 129 and 246, II/а- 750 and 804, I/-- 276 and 916, II/-- 483 and 938). So е-initial homophones are enriched
+  (19 against 5) and the rule "only е" is withdrawn. Not tested here against K2.
+- **Key No. 381:** now a separate folder is proposed (`nyconsulate1895`, 253 codes, then 294 with f.0847 and f.0848
+  added). The author reports a test of the 253-code table on f.0847 (circular n 206, 9 Apr 1902)
+  made before f.0848 was fetched: 25 of 69 codes matched, and 24 of 25 against the clear on f.0848, the one
+  difference being `втораго` for `второго` at code 60. This is the author's account; the clear on f.0848 and the
+  table were not seen. Brice Dudout's comment of the same day says the clear on f.0848 announces the Navy key
+  No. 394 and that f.0847 is read as incoming number 603, not a "naval cipher 603".
+- **Other systems on roll 83 (Brice Dudout, same thread, claims):** f.0731 is a covering letter in clear (no key 400
+  table); key 400 could be rebuilt from ff.0706-0708, 0711, 0694, 0709, 0710; letter 530 (f.0842) is in the Navy
+  key 394, with 16 of 18 pencil glosses matched in a pre-registered check. All model work, no person has
+  re-checked. These are not part of key No. 375 and are not tested here.
+
 ## Status
 
 The result is "not read", with a partial key recovered from adjacent plaintext, as the
@@ -121,7 +155,8 @@ maintainer to decide.
 ## Remaining gaps
 
 - 4945 against the claimed clear on f.0754 - blocker: not-attempted; the frame is not
-  transcribed here and the author's files (clear, anchors, alignment) have not been received
+  transcribed here and the author's zip (clear, anchors, alignment, 415-code table), attached to #1266 on 4 Dec 2026,
+  could not be downloaded from the review session; a pull request or a file in the issue body would settle it
 - 4945, II/793 лр and II/282 тд - blocker: not-attempted; sense values until f.0754 is read
 - II/487 (яр in 519 by sense, ыс on the 5012 worksheet) - blocker: not-attempted; the author of #1266 also finds it
   in ink on f.0733, which agrees with the slip already recorded
