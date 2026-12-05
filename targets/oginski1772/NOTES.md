@@ -7,6 +7,8 @@ AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, "Zbiór samych cyffer iuż decyfrowa
 Result plainly: one of eight held-out letters (T3-1, s165R) meets the pre-registered bar; seven miss it or fail a control. No letter is read to the project's read bar.
 **Held-out result: 1 of 8 letters passes (T3-1, 78/107 = 72.9%). Seven fail.** Outcome method: read after matching with key from external sources (the cabinet's own key card, ZbPop 454; the method of the key). Extent: the text does not read yet (class "not read" since 4 Dec 2026, was "read in part"): no letter has a reading that builds sentences at the bar, and no read share has been measured (fraction_read "unknown"; the 0.729 filed before was T3-1's judge share on 107 groups).
 
+**French p.l.r. series (plr/, added 5 Dec 2026): 1 of 4 held-out blocks passes.** A key recovered from the ciphertext (KEY_FR_v1, frozen before the test) reads s70R (No 32, Vienne 8 Août 1772) at 112/120 = 93.3% strict with J rank 1 at both seeds. s76L (79.2%) fails J; s98R (59.2%) and s289L (61.7%) fail. Details in the section "French p.l.r. series: key recovered (plr/)" below.
+
 ## Bottom line
 - Key: ZbPop 454 scan 13, "Cyfra z Dworem, z JmPanem Ogińskim w Wiedniu y z JmPanem Burzyńskim w Angliy y Hollandyi", with its tables on scans 14-21 (a partial second copy on scans 19-21). A one-part Polish code of 1,652 entries in key/KEY.tsv (key_v3), each with its evidence.
 - It fits the Polish series of the book ("Prześwietne Ministerium", p.l.m.), 1772 and 1774. It does not fit the French "p.l.r." series (letters to the King); that key was not found in ZbPop 445-454.
@@ -141,6 +143,26 @@ frozen (hash in the stamp named) and keep the path, because an edit would break 
 | `results/test1/controlJ.py`, `runJ_s160.py` | 3, 9; 2, 6 | `result_s160` (and `stamp_prereg`, `stamp_prereg2` for controlJ.py) | declared in `code/README.md` |
 
 DECODE: no record for ZbPop 317 or 454 found in the public search. A queue entry (new record: cipher book plus key card) is left for the maintainers.
+
+## French p.l.r. series: key recovered (plr/)
+
+Added 5 Dec 2026, contributed by Malcolm McBratney (AI work: Claude running AI readers, solvers and judges; not checked by a person).
+
+- **Result.** Under PREREG_H1 (plr/freeze/freeze1), the single blind test of the frozen key passes on 1 of 4 held-out blocks.
+
+| Held-out block | Strict (blind judge) | J | J rank, seed 20261112 / 7 | Gate |
+|---|---|---|---|---|
+| s70R (No 32, 8 Aug 1772) | 112/120 = 93.3% | 1.000 | 1 / 1 | pass |
+| s76L | 95/120 = 79.2% | 0.989 | 246 / 285 | fail (J) |
+| s98R (No 40, 28 Sep 1772) | 71/120 = 59.2% | 0.987 | 189 / 228 | fail |
+| s289L (1774) | 74/120 = 61.7% | 0.976 | 2335 / 2394 | fail |
+
+- **Order (GitHub time, #1023).** Prereg 7430470102; D2 and D3 7431883677; key freeze and D4 7433932560 (07:10:17Z); result 7434015055 (07:16:41Z). Each folder under plr/freeze/ and plr/test_h1/ carries SHA256SUMS and RFC 3161 tokens (FreeTSA, Sectigo) plus an OpenTimestamps proof.
+- **Key.** plr/freeze/freeze6/KEY_FR_v1.tsv, 1,088 codes, each S or P with its source; decoder dec.py. One-part code: 10-67 letters, 101-198 syllables, 199-216 Polish-name syllables, 401-456 numbers, 475-484 months, 500-999 and 2000-3299 one alphabetical word list, 5000-5139 places, 6000-6135 persons. A digit n after a word code strikes the word's last n letters. Codes ending in 0, and the bands in dec.py, are nulls.
+- **How it was built.** Training scans only (held-out scans 70, 76, 90-101 and 289 excluded whole). AI readers (plr/transcription_train/), then audited AI solver rounds. The No I word list (ZbPop 453) was used as a crib on training data. Values supplied from history rather than read (464 and surnames at 6007, 6031, 6105, 6133) were removed before the freeze.
+- **Forking paths, disclosed.** Four departures (D1-D4), each posted before the step it changes. The J ceiling (rank 1 needs almost every decoded letter in a lexicon word) was stated in D4 before the test. Training-control J ranks at a pilot seed were 610, 5, 1 and 181.
+- **Reading.** The passing block builds sentences ("je connois trop la façon de penser généreuse de l'Impératrice-Reine ... pour vouloir s'approprier cet argent"). Only the 120-entry window is judged; no read share is measured (fraction_read stays "unknown").
+- **Machine paths.** plr/freeze/freeze3/audit_runs.py and match_tables.tar keep the working paths as run; they are frozen under the freeze3 stamp, and an edit would break the hash.
 
 ## Maintainer review (round 7, 4 Dec 2026)
 Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7), PR #1245. Checked: the round-6 filing of s163R, s164R and
