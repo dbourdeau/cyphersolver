@@ -1,6 +1,6 @@
 # Paris, BnF Arabe 2562, ff. 54r-55v (catalogue 2562)
 
-Status: in progress
+Status: read in part (key partial; contributed by impossiblebearclaw, PR #1299, integrated 5 Dec 2026)
 
 Recipe leaves (al-Tibb) with cipher words inside clear Arabic text. No key on the leaves, no gloss.
 Images: Gallica btv1b100375395 f56 (ff. 54v-55r opening), f57; full 3418 px via openapi.bnf.fr IIIF (curl works).
@@ -25,23 +25,6 @@ Images: Gallica btv1b100375395 f56 (ff. 54v-55r opening), f57; full 3418 px via 
   "al-kuhl ... bi-hadha"; "make into pills (aqras)". The cipher stands where drug names and verbs would be.
 - A plain abjad reading of the digit strings (1=a, 5=h, 7=z, 8=h, 10=y) gave non-words on the one run tried
   (8 10 1 5 7 10), so a straight abjad value is not the key.
-
-## Not done / open
-
-- No full transcription of the cipher runs yet (about 10 runs on f. 54v, 4 on f. 55r, f. 54r not transcribed).
-- No frequency or index-of-coincidence run; no word hypothesis tested; no reading.
-- Next: transcribe every run sign by sign from the 3418 px scan into `cipher_tokens.txt`, count signs, test whether the
-  digits are abjad values or arbitrary letters, then crib on "dirham", "ma'" (water), "yawm" and the drug names near
-  clear words.
-
-## Remaining gaps
-
-Whole cipher unread. No outside blocker: the scans are online and readable. Work remains to be done, not blocked.
-
-## Escalation
-
-Siblings/clear pages: other recipe leaves in the same miscellany not yet checked. Known keys: none matched yet.
-Print/key rebuild: not attempted. Retry: transcription first.
 
 ## 30 Nov 2026, third pass (3x strips of f. 54v, native-resolution scan)
 
@@ -95,3 +78,45 @@ Print/key rebuild: not attempted. Retry: transcription first.
   10 ya) on the runs read so far (8 10 1 5 7 10; 10 5 7 1 10; 5 7 5 7; 7 5 7 5; 5 7 10 5 4; 10 1 5 7 1 0), forward and
   reversed. All give non-words (e.g. h-y-a-h-z-y). Negative result; the runs are too uncertain for this to rule the
   hypothesis out, only to show it does not fall out directly.
+
+## 5 Dec 2026, contributed reading (PR #1299, impossiblebearclaw, with Gemini agents)
+
+Files in `impossiblebearclaw/`: `transcription_v3.txt` (47 cipher runs, 355 signs), `key.tsv` (27 symbols: 19 anchored on the
+first leaf, 8 rare ones open), `unedited_decode.txt`, `reading.md` (bracketed reading with English lines), the sign map,
+the v2 to v3 diff and `verify_2891.py`. The key was built from the recipes of the first leaf (f. 54r to f. 54v line 5)
+aligned to a verbatim parallel in Dawud al-Antaki, Tadhkirat uli al-albab, fasl fi al-maraqid (method: key recovered
+based on plaintext from external sources). Folio labels corrected: f56 left = f. 54r, f57 right = f. 54v, f57 left = f. 55r,
+f58 right = f. 55v. The earlier passes above (digits as numerals, abjad ruled out) stand as our own look; the contributor's
+key shows the signs are a mixed numeral, letter and digraph substitution with polyphonic signs.
+
+Review of 5 Dec 2026 (Claude, for the maintainer):
+- `unedited_decode.txt` rebuilds line for line from `key.tsv` and `transcription_v3.txt` (64 of 64 lines, own script;
+  sha256 d8d01d00e48e9b580182c3f66832a6cb9fa23ba65684e8b3040f396dfee4e49b). `verify_2891.py` was not run.
+- Counts: the contributor first gave 38 of 58 cipher words (65.5%) as sure, and then conceded that polyphone and
+  sister-letter choices are holes under the 19 Nov rule: **24 of 58 (41.4%)** is the count that stands, taken from the
+  contributor, not re-derived. 69 of 355 signs belong to a polyphone set. Class: **read in part**, key partial.
+- The p values (0.0001 to 0.0014) come from a language model that includes the al-Antaki text the key was built from:
+  they are not an independent test. An al-Antaki-free run exists only in the PR text; no held-out test was frozen
+  before the measurement (tools/holdout); no person has checked the signs against the images.
+- Read as Arabic, the first leaf makes sense (marqad al-banj, al-zibl al-ratb, "three days until its property comes out",
+  colocynth tablets, "whoever eats one of it falls to the ground at that hour"), as do the second-leaf recipes (opium,
+  white sesame, willow water). The ruqya passage and the invocation are partly clear text and partly bracketed.
+  Reading review grade B (model).
+
+## Remaining gaps
+
+- The 8 open signs (9, D, E, H, L, M, R, T): no parallel text covers the words where they stand (no-key-material).
+- Polyphonic choices (7 = d/s/z, 2 = t/th, S = d/s, FH = j/h/kh) in unparalleled words: only a second text or a gloss
+  would decide (no-key-material).
+- The ruqya passage (ff. 54v-55r) and the invocation: no parallel found outside the recipes (no-key-material).
+- f. 54v line 3 and f. 54r lines 16-18: a sign clipped at the margin (illegible).
+- Not attempted, no outside blocker: a held-out test frozen and published before measuring, a language model without
+  the al-Antaki text run in the repository, a human check of the signs, a second blind transcription.
+
+## Escalation
+
+Siblings and clear pages: the other recipe leaves of the miscellany carry clear text only (context sweep of f52-f55 and
+f59-f62 by the contributor, not rechecked). Known keys: none. Print: al-Antaki is the printed parallel, used. Key rebuild:
+done from the first leaf. Retry: the not-attempted items above come first (freeze a held-out test on the second leaf and the
+ruqya passage, rerun without the Antaki text, then a human sign check); more parallels (Ibn al-Baytar, al-Qanun) for the
+open signs.

@@ -1,3 +1,7 @@
+> Maintainer note, 5 Dec 2026: the strict count below (38/58, 65.5%) was withdrawn by the contributor; under the 19 Nov rule
+> (polyphone and sister-letter choices are holes) it is **24/58 (41.4%)**. The p values rest on a language model that
+> includes the al-Antaki text the key came from. Class: read in part, key partial. See `../NOTES.md`.
+
 # Notes: Cyphersolver Catalogue No. 2891 (BnF Arabe 2562, ff. 54r-55v)
 
 - **Credit**: `impossiblebearclaw` (in collaboration with Gemini Orchestrator and Worker agents).
