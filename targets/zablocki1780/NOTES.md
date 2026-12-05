@@ -605,3 +605,19 @@ the script as filed; on the same 270 files turned to CRLF: 269 MISMATCH, each wi
 - `timestamps/`: every RFC 3161 token and OpenTimestamps proof, `INDEX.tsv`; `v7_H1/` and `v8_H2/` for the v7 and v8 work.
 - `record/`: run log, inventories, prior-art and clear-copy searches, scan lists.
 - `IMAGES.md`, `PRIOR_ART.md`, `CHANGES_FROM_FROZEN.tsv`.
+
+## Class proposal for the 1792 despatches on the sure-word count (5 Dec 2026, PR #1284, round 11; Claude (AI agent) for Daniel Bourdeau, maintainer review)
+
+Files: `z1792/Z1792_CLASS_PROPOSAL.md`, `z1792/Z1792_SURE_WORD_COUNT.tsv` (Malcolm McBratney with Claude; AI work, no person has checked it). Pre-registered on #1023
+(issuecomment-7429435499) before the count. Per piece, never pooled; the 169 open transcription-comparison groups are holes.
+- **Count rule** (19 Nov 2026): a word is sure only when the v8 reading gives it with nothing supplied, the filed (v6.3) reading has the same unmarked word, and none
+  of its groups is one of the 169 open groups; where the two readings differ the v8 word stands only if the key ledger records a sign-level reason.
+- **Result**: sure shares 0.687 (No 294) to 0.922 (No 282); 13,969 of 17,541 cipher words in all (0.796, pooled for information only). Re-added here from the TSV: every row's holes equal
+  cipher words minus sure words, and the hole causes sum to the holes. None reaches 0.95, so no piece is read. The pooled figure is 2.3 points above the review-marks figure of
+  4 Dec 2026 (0.773, above) because the rule differs (a v8 word stands on a ledger reason); the two are not reconciled word by word here.
+- **Class**: the contributor proposes read in part for all 39. Not applied: every `outcome.texts[]` entry stays "decoded, not read" and `outcome.class` stays "not read" until the
+  maintainers rule. The independent review of 4 Dec 2026 graded all 39 B (sentences build, holes not scattered) while the PR lists 28 A and 11 B from its own reviewer; the
+  two gradings are not reconciled, and the reading check's clean share is 0.23 to 0.66 per piece (none at 0.70), the README's warning that it cannot be the verdict applying.
+- **Floor**: the slip to No 298 (37 words, 10 holes) is marked `floor_used = yes` in the TSV; the floor allows 2 holes, so it does not hold. The class is unaffected.
+- **Remaining gaps** (also above): the 169 open groups are not settled on the images (blocker: not-attempted); the readings were made by readers who knew key v8, the filed ones from v6.3.
+- **Docs**: no page exists (`docs/zablocki1780.html`); `Status: in progress` stays.
