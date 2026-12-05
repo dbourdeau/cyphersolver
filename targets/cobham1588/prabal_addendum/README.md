@@ -8,7 +8,7 @@ Addendum to Daniel Bourdeau's target `targets/cobham1588` (BL Harley MS 287, DEC
 - **Brice Dudout** (`targets/cobham1588/dudout/`): held-out f. 78v alphabet test (`0.917` vs `0.284`), codes `22` (Sir James Croft), `26` (Dr Rogers), `27` (Dr Dale), and `square` (the States), two-pass hashed sign transcriptions (`dudout/frozen/R849*_chiffre.tsv`, kept completely unchanged), and prior `L = p` and `T/Gamma = e` derived values (`cle_R8490_derivee.tsv`, `cle_R8492_derivee.tsv`, `R8495_cle_derivee.tsv`, `R8496_cle_derivee.tsv`).
 - **cypher-7e (`targets/harley287/key.tsv`)**: prior separation of `propto = m`, `gamma = y`, short-stem `phi = l`, and long-stem `phi = p`.
 
-All five sign-label questions raised on issue #921 remain open for `@bdudout`'s confirmation; this addendum does not modify any file in `dudout/`.
+Brice Dudout answered the five sign-label questions and adjudicated the 36 differences on 2 Dec 2026; read `REVIEW-2026-12-05.md` first, it lists what changes in this addendum. This addendum does not modify any file in `dudout/`.
 
 ## Summary of findings (addressing all 6 items on issue #921)
 

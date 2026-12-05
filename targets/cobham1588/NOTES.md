@@ -213,6 +213,7 @@ CSP Foreign vol. 21 pt 4 calendars Cobham letters of 1, 4, 9, 13, 24, 29 May and
 - R8492 (f. 88r), decoded, not read: 48 of 55 cipher words not sure after the 13 Nov 2026 pass (13 probable, 3 restored, 32 unresolved), among them the name after 'captain' and the words after 'haven of' - blocker: no-key-material; signs K, ɔ/Q, upsilon, rho glossed nowhere; polyphonic signs leave several readings with nothing to choose between them
 - R8495 (f. 92r), decoded, not read: 31 of 38 cipher words not sure after the 13 Nov 2026 pass (5 probable, 5 restored, 21 unresolved) - blocker: no-key-material; same signs; solver finds no word with two edits
 - R8496 (f. 96v), decoded, not read: 22 of 32 cipher words not sure after the 3 Dec 2026 recount (16 probable, 1 restored, 5 unresolved; 23 of 30 after the 13 Nov pass) - blocker: no-key-material; same signs; f. 97r is blank
+- Sign labels and doubtful places left open by the addendum (PR #1140, 5 Dec 2026) - blocker: needs-physical-access; the closed rho (m by sense only, grade B) and the Gamma (e glossed on f. 89r, a in "France") each need one label across the four letters, and R8492 E14, E18a pos. 2, E24b, R8495 R07 and R14 stay undecidable by shape on the DECODE images
 - R8492 clear text at ll. 3, 7, 8, 21: the 22 Oct and 13 Nov passes differ (texts/R8492_reading.md, last section) - blocker: needs-physical-access (DECODE full images need a login, refused on 14 Nov 2026)
 - Clear text of f. 96r (R8496) and the bracketed secretary-hand words of ff. 80, 88, 92, 96v - blocker: not-attempted; outside the cipher, not transcribed on 22 Oct 2026
 
@@ -257,7 +258,7 @@ fully independent: the PREREG declares that NOTES.md and runs.txt were seen befo
 
 ## Addendum, 24 Nov 2026 (Prabal Gupta, issue #921): glossed witnesses, transcription diff table, mechanical decode, strict sure-word counts and statistical checks
 
-See `prabal_addendum/README.md` (text and scripts only; no image; all files in `dudout/frozen/` remain unchanged and all prior credits to Brice Dudout and Daniel Bourdeau stay intact). Pending `@bdudout`'s confirmation on the five sign-label questions raised on issue #921:
+See `prabal_addendum/README.md` (text and scripts only; no image; all files in `dudout/frozen/` remain unchanged and all prior credits to Brice Dudout and Daniel Bourdeau stay intact). The five sign-label questions of issue #921 were answered by Brice Dudout on 2 Dec 2026 (see the section of 3 Dec 2026 below); the figures of this section are the author's as of 24 Nov 2026 and are superseded where the section "Review of PR #1140, 5 Dec 2026" says so:
 
 - **Glossed witnesses (`prabal_addendum/glossed_witnesses.tsv`)**: word-by-word alignments verified directly on the 7,200 px scans of `DECODE R8488` (`f. 75r`) and `DECODE R8493` (`f. 89r`). On `f. 89r`, right-angled `Gamma` (`T`) stands directly under `e` five times (`entend`, `proceed`, `Pretend`, `be`, `heer`), extending Brice Dudout's grade B/C `T/Gamma = e` values in `R8492`/`R8495`/`R8496` to `R8490` `C06`/`C07` (`tretes`, `trete`). Both `f. 75r` and `f. 89r` confirm `Y (gamma) = r,y` (35/35 on `f. 78r-v`) alongside `M (propto / upright hooked-stem rho) = m` (co-occurring in `from`, `performe`, `may`, `my`, and adjacent `them`/`they`), and `L (phi) = {l,p}` (`play`, `place`, `hoped`, `upon`, `proceed`, `Pretend`, `hope`; `L = p` already in `dudout/frozen/cle_R8490_derivee.tsv`, `R8495_cle_derivee.tsv`, and `targets/harley287/key.tsv`). At the foot of `R8496` `f. 96v` (lower-left postscript under Cobham's signature, line 4), the clear secretary hand reads `"w^t hym comyth one roper"`, corroborating `C03` `V c L 7 V = Roper`.
 - **Key and explicit diff table (`prabal_addendum/key.tsv`, `transcription_diffs.tsv`, `rows_R849*.tsv`)**: `Y (gamma) = r,y` is kept, `M` keeps its own label for `m`, and `K` and `.V.` stay open. All 36 differences from `dudout/frozen/R849*_chiffre.tsv` are tabulated and mechanically verified (`scripts/decode.py`), explicitly explaining why Brice Dudout's untouched rows gave `promisismebd` (`R8492 E18c` genuinely shows `M 7 + O` = `mebd` on the scan, not `made`, kept as a hole) and `acbward` (`R8495 R02a` `v 8 B W v V O` vs 3-sign scan re-reading `7 D W v V O`, kept as a hole). Earlier scan-unsupported readings (`R8492 E09a` "be two", `R8496 C05` "treason") are withdrawn.
@@ -283,3 +284,22 @@ unresolved). The document stays decoded, not read. An independent reading by Fab
 {letters} (probable; R8495 13/38 by sense, sure unchanged at 7/38). The unedited decode of R8496 was re-made in maintainer
 review (`dudout/R8496_decodage_cle_gelee.txt`).
 
+## Review of PR #1140, 5 Dec 2026 (maintainer review, round 12)
+
+Prabal Gupta's addendum (`prabal_addendum/`, 24 Nov 2026) is integrated as his own contribution beside `dudout/frozen/`
+(unchanged). It reached us before Brice Dudout's adjudication of its 36 differences (PR #1210, `dudout/adjudication_PR1140_en.md`),
+and the comments of 2 and 3 Dec 2026 on the PR asked for five changes that the author has not made. What we did ourselves:
+- `prabal_addendum/REVIEW-2026-12-05.md` lists what the adjudication changes in the addendum. The files of 24 Nov stay as
+  the author wrote them, with that file as the reader's guide.
+- Counts re-made without the author: `prabal_addendum/scripts/count_after_review.py` and `review_overlay.tsv` take 19 words out of
+  the sure class (3 on both tracks, 16 on the scan-checked track). Sure cipher words over the 166 slots: untouched frozen rows
+  **54** without L (author 57), **61** with L = l/p (64); scan-checked rows **58** ultra-strict (69), **69** with L = l/p (88).
+  Class unchanged: decoded, not read. The slots are Brice's of 13 Nov (R8496 30 words, 32 since the recount of 3 Dec).
+- Test B rerun on the rows with Brice's frozen reading restored at the six "ours" places and E18a pos. 2 back to {7|I}
+  (`prabal_addendum/adjudicated/`, `scripts/test_b2_adjudicated.py`): -3.0175 per character against -2.9025, Z = +6.26 against
+  1,000 alphabet permutations (was +6.46). Test A is unchanged (-3.2109, Z = +5.53).
+- Not accepted: "tretes"/"trete" (R8490 C06/C07) as sure on the glossed Gamma (the sign there is a centred T, Dudout grade B);
+  "ther" (C05d) as sure on the closed rho read r.
+Left to the author, as asked on the PR: regenerate `rows_R849*.tsv`, `decode_scan_checked.txt`, `word_audit.tsv`, `reading.md`
+and `key.tsv` with the closed rho under its own label (m, grade B), one label for Gamma (value e/a), Brice's reading restored
+at the six places and the 18 undecided places marked doubtful.
