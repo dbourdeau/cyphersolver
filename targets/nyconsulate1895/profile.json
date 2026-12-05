@@ -268,6 +268,15 @@
    ],
    "what": "Downloaded f.0848 ('Au clair', 2026-12-04T17:28:58Z) and scored frozen key381_v2_253.tsv on f.0847 vs f.0848: 24/25 (96.0%) exact matches (9,999-perm null p=0.0001; single -ого/-аго genitive variant at k=59 II/043='то' vs 'та'), expanding to key381_v3_294.tsv (294 codes: 147 Rank 1 + 147 Rank 2, 0 conflicts).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Round-13 review of PR #1309 (impossiblebearclaw, with Google Gemini agents), counts re-measured with our own script from the filed files, not the contributor's: f.0847 against frozen key381_v2_253.tsv and the f.0848 clear gives 24/25 (single miss k=59, II/043 то against та); against key381_pure_190.tsv 18/19; Circular No. 5657 (f.0818-0819 against the f.0825 worksheet) against key381_pure_190.tsv 32/32. The frames were not reachable from the review session (403), so the transcriptions were not checked on the images. The blind order of f.0847 before f.0848 is the author's account, dated by local file times only. The f.0848 alignment writes щ as сч (learned from f.0791 and f.0825), where the clear on f.0848 has щ. The table is a key recovered from adjacent plaintext; no letter is claimed as read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -311,6 +320,14 @@
     "note": "independent transcription and Key No. 381 reconstruction (190-code holdout table and 253-code table) with Google Gemini agents",
     "date": "2026-12-04",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1266",
+    "published": true
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "PR #1309 (5 Dec 2026) filed this folder with the transcriptions, tables 190/253/294 and the verification script; counts re-measured in review",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1309",
     "published": true
    }
   ],
