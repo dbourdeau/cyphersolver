@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "chauni1567",
+ "title": "Informer's report 'advertissement donné par Chauni', September 1567: a slow-poisoning plot overheard at an inn at Chauny (Château de Pau, P.65.27.1)",
+ "documents": [
+  {
+   "id": "pau_P65-27-1_1567",
+   "shelfmark": "Musée national et domaine du château de Pau, P.65.27.1 (CCFr ark:/16871/004b1564485): one leaf, recto and verso, clear with cipher passages; photographs B. Lécussan (private study, not published)",
+   "date": "1567-09-26",
+   "year": 1567,
+   "country": "France",
+   "route": "Catholic informer 'Chauni', Chauny (Picardy) -> unknown recipient",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known; the Bulletin des amis du château de Pau no. 30 (1966), p. 22, quotes only clear passages",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1463,
+    "unit": "symbols",
+    "measured": true,
+    "file": "dudout/transcription/RELEVE.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Blind transcription by an agent with no values (62 labels), frozen; targeted blind re-reading of doubtful lines on a second set of photographs, frozen and stamped, decisions in ADDENDUM-BIS-v1.md."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic symbol substitution of the Charles IX-Fourquevaux family (fourquevaux1568): mostly one sign per letter with homophones for e, a, i, n, l, u, p; a few codes (que, qu, si, comm, par, faict).",
+  "symbol_kind": "symbols",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "word parts"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "notes": "Cipher passages are inserted in a clear letter; date 'Dimanche xxvj sept.bre 1567' (the 26th was a Friday).",
+  "distinct_symbols": 62,
+  "diacritics": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Bulletin de la Société des amis du château de Pau no. 30 (1966), p. 22: summary and clear quotations only; CCFr notice; nothing in this repository",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "tools": [
+   "blind transcription by an agent",
+   "lexical-cover scorer with 200 permuted keys (dudout/tools/mesure.py)"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-02",
+  "human_role": "Brice Dudout obtained the photographs from the Château de Pau, chose the target and set the rules (blind transcription, key frozen and stamped before one measure, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, measured, read and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "CCFr notice, Internet Archive OCR, this repository (catalogue, leads, targets, open pull requests): no reading; the museum's 1966 bulletin quotes only clear passages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Blind transcription, 1,463 cipher signs, 62 labels, frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "what": "KEY-v1 (44 entries) built on the recto from the Fourquevaux 1568 family and the clear context.",
+   "result": "partial",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Pre-registration stamped 12:50:40 GMT; one measure on the verso: lexical cover 0.873 vs 200 permuted keys max 0.787; rule >= 0.85 and >= max + 0.30: FAIL (poorly discriminating metric, declared).",
+   "result": "failed",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Targeted blind re-reading on better photographs (stamped 16:38:49 GMT), decisions stamped 16:40:37 GMT: first sign of R01 a crossing-out; t = y; inf = b.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "what": "Labels matched by shape to the Fourquevaux 1568 key v2, validated on its own held-out text (0.874 vs 0.309): 31 equal values, t = y, inf = b, # = z confirmed, 2pt = par and q = faict new; read-only, no new measure.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "what": "About 277 cipher words, about 24 unresolved: about 91 % read by sense (253/277), under 95 %.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "KEY-v1 built on the recto, then read with the values of the sibling Fourquevaux 1568 key v2, which passed its own pre-registered held-out test; this letter's own test failed.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.91,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: about 277 cipher words, about 24 unresolved, counted by hand (about 253/277 by sense, probable words included; R31 and R34 settled by the blind sign plate chauni-0212, 3/3 controls; V04-V07 Fable proposals of 3 Dec 2026 integrated as probable, not re-read by a person)",
+  "verification": [
+   "statistical test",
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-02",
+   "verdict": "fail",
+   "file": "dudout/RESULTAT.md",
+   "notes": "Contributor's pre-registered test (not docs/_validate.py): lexical cover 0.873 on the verso vs best of 200 permuted keys 0.787: FAIL on the margin; the metric was poorly discriminating (declared). The family key used for the reading passed its own held-out test on fourquevaux1568 (0.874 vs 0.309)."
+  },
+  "key_file": "dudout/KEY-v1.json",
+  "gaps": [
+   {
+    "item": "R28-R29: short unresolved stretches in the conversation",
+    "blocker": "illegible",
+    "detail": "No single sign decides a word; R31 and R34 were settled by the blind sign plate chauni-0212"
+   },
+   {
+    "item": "Verso V01-V07 and V12: short broken stretches",
+    "blocker": "illegible",
+    "detail": "Same"
+   },
+   {
+    "item": "About 20 signs with no sure match in the family key",
+    "blocker": "open-codes",
+    "detail": "ZZ, LAM, pd, d, e3, 6, X*, ss, tt, Q, sq, rho, II, oob, 8b, k, ff, Hz, B, 4b, i; values kept as probable"
+   },
+   {
+    "item": "No held-out text left in this letter to test a key again",
+    "blocker": "too-short",
+    "detail": "Only another piece of the same cipher with its clear would allow a new test"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pau_P65-27-1_1567",
+    "label": "Report of 'Dimanche xxvj sept.bre 1567', cipher passages of recto and verso",
+    "transcription": "dudout/transcription/RELEVE.txt",
+    "decryption": "reading.md",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.91,
+    "summary": "Two young gentlemen from the Spanish Netherlands, overheard at an inn at Chauny, plan a slow poisoning (loss of appetite, three or four months of languor, a death that would look natural at autopsy) against one who 'abuses the royal authority'; they have 4,000 florins.",
+    "note": "About 91 % of about 277 cipher words read by sense (hand count, probable words included), under the 95 % rule. The letter's own key test failed; the values come from the sibling key validated on fourquevaux1568.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-02",
+     "note": "Read as French sentences 2 Dec 2026: the poisoning dialogue R33-R43 reads fluently; R28-R32 and parts of the verso keep unresolved stretches. Recorded by the agent that wrote the folder; not independent. The other maintainer may regrade."
+    }
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "Brice Dudout, Europe chiffrée (https://bdudout.github.io/europe-chiffree/): blind transcription, key, pre-registered measure (failed, declared) and partial reading with the sibling key validated on fourquevaux1568, with Claude Opus 5.5 agents",
+    "date": "2026-12-02"
+   },
+   {
+    "who": "chateau_pau",
+    "role": "pointer",
+    "note": "Study photographs of P.65.27.1 by B. Lécussan, sent in December 2026, with the Bulletin no. 30 (1966) and a check of the inventory date; with thanks; images not reproduced (publication needs the director's written consent)",
+    "date": "2026-12-02"
+   }
+  ],
+  "provenance": "contributed",
+  "notes": "The cipher had not been read before, to our knowledge: the 1966 bulletin quotes only clear passages. Read in part, about 91 %. No images: the Château de Pau photographs are for private study."
+ }
+}
