@@ -1,0 +1,14 @@
+TAMIS v0.1 — stage 2 ("Loupe"). Each sheet (loupe/planche_XX.jpg) shows up to 4 archive pages at about 780 px. Each page carries the label "N  vXXX  (H/L)".
+For each page, decide:
+- C: enciphered passage present (digit groups, invented signs, letters in meaningless groups), not glossed;
+- G: enciphered passage with the plaintext written between the lines or in the margin by a contemporary hand;
+- K: key, nomenclator or cipher table;
+- N: numbers but not cipher (accounts, lists, dates, page numbers, tables of figures);
+- P: plain text only (dense handwriting, bleed-through, printed text).
+For C, G and K, also say:
+- roughly how much cipher there is (a few groups, a few lines, a full page);
+- the language of the surrounding text, if you can tell;
+- any date, place or signature you can read.
+Only open the loupe/planche_*.jpg files you are given.
+Write one line per page to loupe/verdict.tsv: vue<TAB>C|G|K|N|P<TAB>short note.
+Final answer: the list of C, G and K pages with their notes; then the count of N and P pages.
