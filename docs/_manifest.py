@@ -1839,6 +1839,11 @@ PAGES = [
          blurb='Four cipher letters of the Branicki family archive in Warsaw, listed as unsolved: Hetman Branicki&rsquo;s plan of a manifesto (22 March 1757), a field report from the Russian army, a fund of 146,000 francs to buy the Lithuanian dietines, and a bloody dietine at Brest. Prabal Gupta found a reciprocal alphabet of twelve pairs from the ciphertext of the first letter, and the same key reads the others; 98.6% of the cipher words read.',
          quote='&ldquo;Quoique le projet concert&eacute; &agrave; Varsovie rencontre des obstacles&rdquo;',
          rights='Letters: Archiwum G&#322;&oacute;wne Akt Dawnych, Warsaw, zesp. 338, 1/338/0/1/446, 1398, 1399, 1400; key and readings by Prabal Gupta (CC BY 4.0)'),
+    dict(slug='oginski1772', label='Ogi&#324;ski at Vienna 1772&ndash;74', year='1772&ndash;74', y=1772.6, place='Vienna &rarr; Warsaw', st='partial', stt='read in part',
+         title='Ogi&#324;ski&rsquo;s cipher despatches from Vienna, 1772&ndash;1774 (AGAD Zbi&oacute;r Popiel&oacute;w 317)',
+         blurb='The Polish envoy&rsquo;s despatches from Vienna to the King and the ministry, in two series with two codes. A code for the French series was recovered from the ciphertext and frozen; one of four held-out blocks passes and builds sentences in part. The Polish series, matched to the cabinet&rsquo;s key card, is not read.',
+         quote='je connois trop la fa&ccedil;on de penser g&eacute;n&eacute;reuse de l&rsquo;Imp&eacute;ratrice-Reine',
+         rights='Despatches and key card: AGAD Warsaw, Zbi&oacute;r Popiel&oacute;w 1/12/0/-/317 and 454 (images linked, not reproduced); key work and test by Malcolm McBratney with Claude', footer_date='December 2026'),
     dict(slug='dumas1777', label='Dumas to Congress 1776&ndash;81', year='1776&ndash;81', y=1777.6, place='The Hague &rarr; Philadelphia', st='solved', stt='known key applied',
          title='Dumas&rsquo;s key-text cipher in his letters to Congress, 1776&ndash;1781',
          blurb='The American agent at The Hague wrote the secret parts of his letters to the committees of Congress in numbers, each the place of a character in 13 printed lines of his own preface to Vattel. All 21 letters and enclosures with cipher are transcribed twice and deciphered with the key Dumas set out in 1776, which was tested against the letters a decipherer of the time wrote over the numbers (129 of 134): 928 of 948 cipher words. Ten passage groups are not in the editions checked, among them openings with regents of Amsterdam, a channel to Berlin about Emden, and the bare postscript of 1781. Contributed by Andrew Beling, with AI agents.',
@@ -4184,3 +4189,4 @@ IMAGES['menzel1633'] = None
 IMAGES['becker1865'] = None
 IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the cipher of f. 178v (left) and the slip with the decipherment of the time pasted on f. 179r (right)', 'Biblioth&egrave;que nationale de France, fr. 3251 ff. 178v-179r (Gallica view 182), via Gallica')
 IMAGES['boissiran1726'] = None
+IMAGES['oginski1772'] = None

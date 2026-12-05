@@ -1,11 +1,11 @@
 # oginski1772: Ogiński's cipher despatches from Vienna, 1772-1774 (AGAD Zbiór Popielów 317)
 
-Status: in progress (contributed folder; the maintainers write the page and their own review; the three letters under 55% - s163R, s164R, s208R - are filed as not read, round 6)
+Status: read in part (French p.l.r. series, block s70R only; written up 5 Dec 2026, round 11; the Polish series stays not read: the three letters under 55% - s163R, s164R, s208R - were filed as not read in round 6)
 
 AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, "Zbiór samych cyffer iuż decyfrowanych listów do korrespondencyi z JW. Ogińskim Posłem Polskim w Wiedniu należących", 1772-1774. A bound folio book of 323 scans: the cipher texts of the Polish envoy's despatches from Vienna in the First Partition years, with pasted slips lying over one another.
 
-Result plainly: one of eight held-out letters (T3-1, s165R) meets the pre-registered bar; seven miss it or fail a control. No letter is read to the project's read bar.
-**Held-out result: 1 of 8 letters passes (T3-1, 78/107 = 72.9%). Seven fail.** Outcome method: read after matching with key from external sources (the cabinet's own key card, ZbPop 454; the method of the key). Extent: the text does not read yet (class "not read" since 4 Dec 2026, was "read in part"): no letter has a reading that builds sentences at the bar, and no read share has been measured (fraction_read "unknown"; the 0.729 filed before was T3-1's judge share on 107 groups).
+Result plainly: on the Polish series one of eight held-out letters (T3-1, s165R) meets the pre-registered bar and seven miss it or fail a control; on the French series one of four held-out blocks (s70R) passes. No letter is read to the project's read bar; the only passage that builds sentences is s70R (grade B, read in part).
+**Held-out result: 1 of 8 letters passes (T3-1, 78/107 = 72.9%). Seven fail.** Outcome method of the target: key recovered from ciphertext-only (the French p.l.r. key, KEY_FR_v1; the ZbPop 453 word list was a disclosed crib on training data, so whether the key counts as ciphertext-only is for the paper's reviewers); the Polish series keeps read after matching with key from external sources (the cabinet's own key card, ZbPop 454). Extent: the Polish text does not read (class "not read" for it since 4 Dec 2026): no Polish letter has a reading that builds sentences at the bar. The French block s70R is read in part (5 Dec 2026). No read share has been measured (fraction_read "unknown"; the 0.729 filed before was T3-1's judge share on 107 groups).
 
 **French p.l.r. series (plr/, added 5 Dec 2026): 1 of 4 held-out blocks passes.** A key recovered from the ciphertext (KEY_FR_v1, frozen before the test) reads s70R (No 32, Vienne 8 Août 1772) at 112/120 = 93.3% strict with J rank 1 at both seeds. s76L (79.2%) fails J; s98R (59.2%) and s289L (61.7%) fail. Details in the section "French p.l.r. series: key recovered (plr/)" below.
 
@@ -103,28 +103,46 @@ out); the tests scored only the first 120 groups.
 Held-out files: 3 + 4 + 2 + 1 + 14 + 0 + 1 + 17 = 42 `?` groups in 125 + 192 + 161 + 129 + 139 + 135 + 136 + 87 = 1,104
 groups.
 
-- State: none settled on the image by a second reader. The decoders strip the `?` and decode the group as read
-  (`code/portable/dec_tx3.py`, `conv`), so a doubt can raise or lower a figure.
-- Settled after the fact: the hand B glyph rule (Forking paths 8) re-read s197R (12 doubts to 5) and, in a post-test
-  secondary only, s208R (14 to 7; `TX_s208R_v2_secondary.txt` header lists the changes). s221R group A075 was re-read at
-  2x and kept (`TX_s221R_A075_NOTE.md`).
-- The transcriber knew the key throughout (Forking paths 7); there is no blind second transcription. T3-1, the one pass,
-  carries no `?` mark: that is one reader's confidence, not a check.
-- Not done: a key-naive second transcription of T3-1 and T3-2 (Escalation) and an image check of each `?` group.
+- 42 `?` groups in the eight held-out Polish and French test files, counts above (hand B worst: 14 on s208R, 17 on s285R) - read: as transcribed, the decoder strips the mark; checked: no second reader on the image, decode only; not settled, the marks stay in the files and can raise or lower a figure
+- T3-1 (s165R, the one Polish pass) carries no `?` mark - read: as transcribed; checked: image by the transcriber alone, decode; that is one reader's confidence, not a check, and the transcriber knew the key
+- s197R and s208R hand B digits (12 `?` on s197R, then 5; 14 on s208R, then 7 in a post-test secondary only) - read: an undotted loop is 3, a dotted one is 5; checked: image, decode (the glyph rule was fixed from that hand's own anchors and sense returned on s197R); the secondary is not part of the held-out figures
+- s221R group A075 - read: as first read; checked: image at 2x, decode; kept (`TX_s221R_A075_NOTE.md`)
+- French held-out blocks, groups where the two AI readers disagreed (N?: 61 in s70R, 9 in s76L, 47 in s98R, 9 in s289L) - read: not read, judged N; checked: two independent readers per block (A and B) on crops of the image, decode by the frozen decoder; the groups they disagreed on were not re-read on the image, and s98R's crop is faint
+- s70R c01 L1, 2577 (A "2577?", B "25?7") - read: 2577; checked: image, decode ("part"), both transcriptions
+- s70R c02 L1/L5, 892, 246 and 4658 (B doubtful, A the same digits) - read: as A; checked: image, decode, both transcriptions
+- s70R c03 L3, 126 (A 226, B 126) - read: 126; checked: image, decode, both transcriptions
+- s70R c04 L4, 2807 (A 2807, B 2897) - read: 2807; checked: image, decode, both transcriptions
+- s70R c04 L5, the interlinear insertion "2322.2828.1" above 2105/2541 (B took it as a line, A omitted it) - read: inserted after 2105 ("matières seulement"); checked: image, decode
+- s70R c04 L5, 456 (A 486, B 456) - read: 456; checked: image, decode, both transcriptions
+- s70R c05 L3, 598 (A 598, B 596) - read: 598; checked: image, decode, both transcriptions
+- s70R c06 L1, 3997 (A "3197?", B "39?97") - read: 3997; checked: image, decode, both transcriptions
+- s70R c06 L2, 2761 (A 2261, B 2761) - read: 2761; checked: image, decode, both transcriptions
+- s70R c06 L2, the group before 222 (A "821?", B "87?") - read: 841?, doubtful ("conduite"); checked: image, decode; the doubt stays open
+- s70R c06 L4, 26 and 146 (A 26/146, B 25/145) - read: 26, 146; checked: image, decode, both transcriptions
+- s70R c07 L3, 617 and 106 (A 617?/106, B 6?17/108) - read: 617, 106; checked: image, decode, both transcriptions
+- s70R c07 L5, 148 (A 145, B 148) - read: 148; checked: image, decode, both transcriptions
+
+The s70R lines come from `plr/reading/READING_s70R.md` (the adjudication was made by an AI reader on the crops at full scale; no person checked the images).
 
 ## Remaining gaps
-- No reading that builds sentences, so no read share (fraction_read "unknown"); 7 of 8 held-out letters fail. Blocker: none (blind second transcription of T3-1 and T3-2, key_v4 on fresh held-out letters, then a reading counted by words).
-- The French p.l.r. series (scans ~4-158, 285-294): KEY_FR_v1 reads one block (s70R, in part, with holes and context guesses). s76L, s98R and s289L fail their gate, and the person codes 6007, 6031, 6133 and the words 2221, 2223 are unvalued. The ZbPop 453/454 French tables were checked at full size on seven scans only. Blocker: none for a second key round on training scans; an outside key (cabinet French cipher card) is not located.
-- s70R reading: 13 transcription doubts settled on the image by an AI reader, one open (c06 L2 "841?"); the order of the slip and the lower sheet is uncertain. Blocker: none (a second reader, a person to check the images).
-- Key: key_v4 has 296 P and 31 N entries. The second copy (folios 31-35) now covers the torn fold and 1133-1350; 995-1132 and places 4125-4255 are not yet compared against it.
-- The contemporary clear copies implied by the unit title are not located. Blocker: archive search outside the scans (AKP, Czartoryski Library).
-- No person has checked anything. Image login test not done.
-- Hand B (1774) digits are often doubtful: 14 `?` on s208R and 17 on s285R (Transcription doubts). Blocker: none (second reader).
-- Control J needs the Wolne Lektury corpus, which is not in the repository (`code/README.md`), so the one pass (T3-1) cannot be rerun from the repository alone. Blocker: licence check before committing it, or a move to a corpus in `lang/`.
+- Polish series: no reading that builds sentences, so no read share (fraction_read "unknown"); 7 of 8 held-out Polish and French letters fail - blocker: open-codes; a blind second transcription of T3-1 and T3-2, key_v4 on fresh held-out letters, then a reading counted by words, are all workable
+- French p.l.r. series (scans ~4-158, 285-294), blocks s76L, s98R and s289L fail their gate and are not read - blocker: open-codes; a second key round on training scans is workable
+- French p.l.r. series, unvalued codes: person codes 6007, 6031, 6133 and words 2221, 2223 - blocker: open-codes; no context narrows them yet, and the values supplied from history were removed before the freeze
+- French p.l.r. series, an outside key (the cabinet's French cipher card) is not located in ZbPop 445-454 - blocker: no-key-material; the ZbPop 453 and 454 French tables were checked at full size on seven scans only
+- s70R reading: 13 transcription doubts settled on the image by an AI reader, one open (c06 L2 "841?"); the order of the slip and the lower sheet is uncertain - blocker: open-codes; a second reader or a person with the images
+- Polish key: key_v4 has 296 P and 31 N entries; the second copy (folios 31-35) covers the torn fold and 1133-1350, and 995-1132 and places 4125-4255 are not yet compared - blocker: open-codes
+- The contemporary clear copies implied by the unit title are not located - blocker: needs-physical-access; an archive search outside the scans (AKP, Czartoryski Library, RGADA)
+- No person has checked anything; image login test not done - blocker: open-codes; a person with the AGAD images can do it
+- Hand B (1774) digits are often doubtful: 14 `?` on s208R and 17 on s285R (Transcription doubts) - blocker: open-codes; a second reader
+- Control J needs the Wolne Lektury corpus, which is not in the repository (`code/README.md`), so the one Polish pass (T3-1) cannot be rerun from the repository alone - blocker: open-codes; a licence check before committing it, or a move to a corpus in `lang/`
 
 ## Escalation
-- Done: sibling key cards (ZbPop 444-454 and 453 checked), the Spa and Petersburg keys tried, key re-read at full size, three held-out rounds.
-- Next: a second key round for the French series on training scans, then fresh held-out blocks; a blind second transcription of T3-1 and T3-2; a human check by Malcolm McBratney; locate the cabinet's clear copies; search other AGAD fonds for the French p.l.r. key.
+- [x] siblings: the key cards ZbPop 444-454 were opened, 453 and 454 checked at full size; the other leaves of the book were sampled as held-out and training blocks, and no DECODE record for the book was found in the public search
+- [x] clear-pages: none found; the unit title says the letters were deciphered at the time, but no clear copy is in the ZbPop inventory (PRIOR_ART.md row 6)
+- [x] known-keys: the Spa and Petersburg keys tried on the 1774 block; ZbPop 445, 448, 450, 452, 453 and 454 tried or searched for the French series, none fits (plr/PRIOR_ART.md row 1)
+- [x] print: PRIOR_ART.md and plr/PRIOR_ART.md searched the IH PAN editions, the Bajer edition (announced, not found published) and the web; Tomokiyo's and Lasry's pages gave no hit for this code; an RCIN search gave a bot check, and RGADA, HHStA and the Czartoryski catalogue were not checked
+- [x] key-rebuild: KEY_FR_v1 (1,088 codes) recovered from training scans of the French series and frozen before the test; key_v3 and key_v4 rebuilt from the Polish key card
+- [n/a] retry: the French key was frozen and tested once, so a retry with an extended key on the same blocks would not be a test; it waits for new held-out blocks
 
 ## Files
 transcription/ (frozen transcriptions; freezes and timestamp tokens in timestamps/), key/ (KEY.tsv = key_v3; earlier versions, change lists, key-page transcriptions and notes), code/ (decoder, control, scorer; portable/ re-runs TEST3), results/ (ledgers, controls, fit tests), judge/round1-3 (packets and judge outputs), prereg/, reading/READING_T3-1.md, PRIOR_ART.md, IMAGE_ACCESS.md, RUN_RECORD.tsv, profile.json.
