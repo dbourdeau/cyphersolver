@@ -569,6 +569,12 @@
    "kind": "verification",
    "what": "Maintainer review (round 7), PR #1244, by Claude (AI agent) for Daniel Bourdeau: checked that the follow-up leaves the round-6 ruling in place (class and documents 'read in part'), that fraction_read is 'unknown' and not key coverage, and that the per-page judge shares add up (367/495, 90/141, 240/349, 218/352, 389/605, 195/289; R4 pool 1042/1595). The audit's proposal of 'not read' is not applied here; it stays with the maintainers. No reading builds sentences, so no document can pass the read bar; the 'read in part' label rests on the round-6 ruling.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Near-miss pass of 5 Dec 2026 on the four pre-registered judge pages, PR #1298 (McBratney, issue #1023): only the transcription step changed (three blind readers: Fable; Gemini and GPT-6 Astra via Perplexity, web search off; 2-of-3 combine, disagreements as holes judged NOT), then the frozen key_spa_v4, decode.py and judge brief, a fresh blind strict judge. Group shares: s587R 308/355 = 86.76%, s584 L02-17 334/352 = 94.89%, s582L 556/607 = 91.60%, s582R 256/289 = 88.58%; the R4 figures stay on record. Blind-judge group shares, not a word read share: fraction_read stays unknown and the class is unchanged. Counts re-added from the committed JUDGE_page_*.tsv files and agree.",
+   "result": "partial"
   }
  ],
  "outcome": {
