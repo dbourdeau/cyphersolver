@@ -1,6 +1,6 @@
 # Printed editions, calendars and Arcinsys "Chiff*" pass, 19-27 Nov 2026 (Brice Dudout, via Claude)
 
-`candidates.json`: **20 rows** in the format of `research/archive_sweep_2026-10/BRIEF.md`, validated (fields, region,
+`candidates.json`: **8 rows** (20 as sent, 12 removed in maintainer review, round 12: see "Review changes") in the format of `research/archive_sweep_2026-10/BRIEF.md`, validated (fields, region,
 period, cls, needs_archive_scan). None of the originals was viewed (`seen: catalogue`). TNA shelfmarks are inferred
 from the calendars' old references or from the month, and each row says when this is the case.
 
@@ -20,13 +20,32 @@ Cloudflare check passed by hand), or the archive's own catalogue. Every hit was 
 | Kervyn de Lettenhove, *Relations politiques* vol. 1-11 | cipher terms in five languages; number runs | 1 (AGS Estado 812) |
 | Arcinsys Hessen, "Chiff*", 1000-1700 | 116 results, 39 not in `arcinsys_detail.json` | 0 (key and crib leads below) |
 | Birkner, "Eine Plön-Wolfenbütteler Geheimschrift", *ZGSHG* 136 (2011) | the whole article | 1 (LASH Abt. 20 Nr. 40) |
-| *CSP Foreign, Elizabeth* 1575-77 (Crosby, archive.org) | "undeciphered", "in cipher", index | 5 |
+| *CSP Foreign, Elizabeth* 1575-77 (Crosby, archive.org) | "undeciphered", "in cipher", index | see Rows (3 moved to crib leads) |
 | *CSP Foreign, Elizabeth* vols 1-10, 1558-74 (archive.org; vols 2, 4, 6, 8 not there) | same | 3 |
-| *CSP Foreign, Elizabeth* on British History Online, vols 12-23 | BHO search "undeciphered" (pages 1-19), vol. indexes, monthly pages | 10 |
+| *CSP Foreign, Elizabeth* on British History Online, vols 12-23 | BHO search "undeciphered" (pages 1-19), vol. indexes, monthly pages | 1 (9 removed, see below) |
 | Narváez 2015 and 2025 (Mexico), and the 2021 review of Narváez 2019 | printed figures and tables | 0 (update and key leads below) |
 
 The Arcinsys wildcard search was suggested by an archivist in Darmstadt, and the Plön lead came from a volunteer
 historian; both are thanked (names to be added with their agreement).
+
+## Review changes (maintainer review, round 12, 5 Dec 2026; the author's requests of 27 Nov)
+
+- The nine British History Online rows (Cobham 1583, Stafford 1585-88, Middelburg 1585, Palavicino 1586-87) are removed. In
+  Lomas and Butler, "words in italics in cipher, undeciphered" means the words were not deciphered at the time; the editor
+  read them and prints them in italics (for Cobham, 27 Jul 1583, the italics give the sense; Palavicino's roughly 30 cipher
+  letters and Stafford's of 6 Nov 1586 print theirs too; wave 16 dropped these entries for the same reason,
+  `research/sweep_2026-11-15_wave16_printed/README.md`). A row may come back only where the calendar shows that the cipher is
+  not given. Henry Cobham (Paris, 1583) is not William Brooke, Lord Cobham (`targets/cobham1588`); the Stafford key of 1586
+  is `targets/stafford1586`.
+- Paulet (Blois, 1577), Dale (Paris, 1575) and "Affairs in France" (1577) are crib leads, not rows (the calendar gives the
+  sense, and for Paulet no. 1410 is a period decipher): see "Left out under the brief".
+- The Morgan row is corrected: Thomas Morgan, agent of Mary Stuart, to Mendoza (Flanders V f. 12) and to Cardinal Maurescini
+  (f. 14), not Sir Thomas Morgan to Walsingham.
+- The rows have not been checked in DECODE, Tomokiyo or Lasry, which the vetting bar requires before promotion. The author's
+  rows 0, 2, 5 and 9, Birkner's article and Kervyn were not checked against their sources by us.
+- A lead found in the thread (ajbeling, 28 Nov): Dr Junius to Walsingham, Heidelberg, 22 May 1587 (Germany, States V. 51;
+  CSP Foreign vol. 21 part 1, pp. 305-306), "seven lines of an alphabetical cipher" the editor could not work out. Not a row
+  yet: it needs its own row or issue.
 
 ## Rows
 
@@ -34,23 +53,13 @@ historian; both are thanked (names to be added with their agreement).
   sign key and reads about ten extracts of a correspondence of 500-800 letters; the rest is unread. Catalogue 2020
   (NLA Wolfenbüttel 2 Alt Nr. 3565, Rudolf August to Heimburg) may use the same cipher; catalogue 604 names a key in the
   same fonds (Abt. 20 Nr. 37).
-- **Edward Stafford, Paris, 1585-88** (SP 78/13, 16, 17, 18; four rows, cls C). The best is Stafford → Burghley, 6 Nov 1586,
-  12 pp., "cipher words mostly undeciphered". CSP vol. 18 no. 417 (France XI. 25a, 13 Feb 1584) calendars a contemporary
-  decipher sheet of Stafford's ordinary cipher, without printing the table.
-- **Horatio Palavicino, Frankfort, Apr 1586-Apr 1587** (SP 81, Germany, States IV-V; two rows, cls C): Italian letters with
-  the italic words in cipher, sent in duplicate by two routes, so the ciphertext repeats.
 - **Antonio de Guaras → Don John of Austria, 15 Feb 1577** (SP 70/143, cal. no. 1264, cls B): intercepted; Marnix's 1577
   decipherment is printed with gaps by Kervyn (IX no. 3359; X no. 3640); no key in print. Not catalogue 303/1001 (Guaras 1574,
   PRs #743 and #892).
 - **Francisco Giraldi (Portuguese ambassador) → the King of Portugal, London, 4 Jun 1574** (SP 70, cal. no. 1441, cls C):
   "very long letter in cipher", 29 pp.
-- **Amias Paulet, Blois, 28 Apr 1577** (SP 70/144, nos 1408-1410, cls A): "partly in cipher, undeciphered", a copy in a second
-  cipher, and a partial decipherment.
-- **Thomas Morgan → Walsingham, Brussels, Feb 1589** (SP 77, cls C): four passages "in cipher, undeciphered".
-- **Henry Cobham → Walsingham, Paris, 27 Jul and 12/22 Oct 1583** (SP 78/10, two rows, cls C): "in Cobham's cipher,
-  undeciphered". Our key `cobham1588` (PR #343) may be tested on them.
-- Smaller rows: Valentine Dale, Paris, Mar 1575 (SP 70/133, "partly deciphered"); John Smith, 16 Dec 1576 (SP 70/141);
-  "Affairs in France", 5 Jan 1577 (SP 70/142); Middelburg, 14 May 1585 (SP 83); letters taken at the siege of Edinburgh
+- **Thomas Morgan (agent of Mary Stuart) → Mendoza and → Cardinal Maurescini, Brussels, Feb 1589** (SP 77, Flanders V ff. 12, 14, cls C): four passages "in cipher, undeciphered".
+- Smaller rows: John Smith, 16 Dec 1576 (SP 70/141); letters taken at the siege of Edinburgh
   Castle, Jan-Feb 1573 (SP 52, originals to locate; related to, but not the same as, the lead on Killegrew to Burghley,
   17 Mar 1572); "Virtus pro divitiis" → the Lord Admiral, 18 Nov 1558 (SP 70, a short postscript); AGS Estado leg. 812,
   Granvelle → Quadra, 17 Nov 1559 (Kervyn replaces the cipher with dots; not in CSP Spanish vol. 1).
@@ -60,6 +69,10 @@ historian; both are thanked (names to be added with their agreement).
 The brief leaves out an item that carries an attached decipherment or whose clear is printed. These items fall under
 that rule; their value is a key rebuilt from cipher plus clear:
 
+- **Moved from rows in review (round 12)**: Amias Paulet, Blois, 28 Apr 1577 (SP 70/144, CSP nos 1408-1410: no. 1408 partly in
+  cipher, no. 1409 a copy in a second cipher, no. 1410 a period decipher of portions); Valentine Dale, Paris, Mar 1575
+  (SP 70/133, nos 76-77, "partly deciphered"); "Affairs in France", 5 Jan 1577 (SP 70/142, no. 1163, "partly in cipher").
+  The calendar gives the sense in each.
 - **BnF NAF 5170** (Peiresc → Valavez, 1625-26): interlinear decipherment, clear printed by Tamizey (t. VI), no key in print.
 - **BnF fr. 6626 f. 128** (Catherine de Médicis, 20 Nov 1562) and **fr. 6605 ff. 96 ff.** (13 Jun 1562): clear printed by
   La Ferrière (t. X and t. I).
