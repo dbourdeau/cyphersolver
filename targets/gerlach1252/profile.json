@@ -1335,6 +1335,15 @@
    ],
    "what": "Second passes of 4 Dec 2026 filed together (second_pass_2026-12-05/SECOND_PASS_SUMMARY.md), with a read-only cross-batch audit (AUDIT/: 2 words in H where the automatic rule took back a first-pass partial correction, already disclosed; no line-start call against the judge's line in 116 rows; no batch changes pass/fail) and the strict rule applied to D and H by Malcolm McBratney's decision of 5 Dec 2026 (a word with a letter the scribe left out is a hole in every batch; strict_DH/): D 969/993 = 97.58%, H 891/928 = 96.01%, neither changes result. Sum of the fourteen sections 11,861 of 12,336 words = 96.15% (11,852 = 96.08% strict); 11 pass, G, I and J fail, N provisional. All 32 stamp manifests checked against the committed files: every frozen file equal. Corrections after a freeze disclosed (H, I, P1). AI sessions only; class unchanged: every entry stays decoded, not read, and the target read in part.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 10), PR #1278, by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 10): scope checked (1,793 files, all under targets/gerlach1252/; no images; the binaries are 133 RFC 3161 and OpenTimestamps proof files of about 400 KB in all); the per-section 'All' rows of the 14 count files re-summed to 11,861 of 12,336 words (I's frozen first count of 1,075 stays in the file and the corrected 1,073 is the figure, as the PR states); the German and English of section D read as sense (an alchemical recipe text: aqua regis, gold, balneum). No count was re-measured against the images. No word moves to sure: the counts are words matched to a decode on shape calls made by an AI reader who knew the labels, none of them blind-rechecked. Class unchanged: every section stays decoded, not read, and the target stays read in part (pp.7-19). G, I and J fail the 95% bar; N is provisional (R5 untested, 30 read-as targets chosen after the decode). Second pass, not the figure of record; no person has checked it.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1436,6 +1445,13 @@
     "note": "second pass of batch O (pp.171-178), with Claude: doubt-marked signs and judged slips checked on the images, 800/832 words = 96.15%; PR #1226",
     "date": "2026-12-04",
     "published": false
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "second passes of batches D-J, M, N and pp.124-160 (P1-P5), with a read-only cross-batch audit and the strict rule in D and H, with Claude; PR #1278 (integrated in round 10)",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1278"
    }
   ],
   "gaps": [

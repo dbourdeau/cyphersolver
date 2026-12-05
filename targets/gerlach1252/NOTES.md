@@ -558,3 +558,20 @@ Sum: 11,861 of 12,336 words read = 96.15% (11,852 = 96.08% with D and H strict);
 - **Corrected after a freeze** (each kept as made; the correction frozen and stamped on its own): H count v1.0 899 to v1.1 898 (a word on an undecided sign under a blot); I count 1075 to 1073 (two non-words read by the automatic rule); P1 count v1.0 921 to v1.1 918 (three words that do not fit the sense). Display or note fixes with no figure changed: J v1.0a, D and G frozen note guesses.
 - **Stamps**: each section's transcription and count stamps (RFC 3161 Sectigo and FreeTSA, OpenTimestamps pending) are listed in its NOTES; all 32 stamp manifests were checked against the committed files (`MANIFEST_CHECK_5Dec2026.txt`): every frozen file is equal; RUN_RECORD rows added after a freeze and four working files changed later are named there. No image is committed (scans by hash in each `FETCH_LOG.txt`, crops in each `CROPS_<B>.tsv`); machine paths in the scripts are mapped in `MACHINE_PATHS.md`.
 - **Not done**: no blind recheck of any shape call in these sections; R5 untested; no fresh judge of the German; no person has checked any of it.
+
+## Maintainer review of PR #1278 (5 Dec 2026, round 10; Claude (AI agent) for Daniel Bourdeau)
+
+Integrated on top of the round-7 review above, which is kept unchanged.
+- **Scope**: 1,793 files, all under `targets/gerlach1252/`. No images are committed. The binaries are 133 timestamp proofs
+  (67 RFC 3161 `.tsr`, 33 `.tsq`, 33 `.ots`; about 400 KB in all) beside the stamp manifests.
+- **Counts**: the "All" row of each of the 14 count files re-summed: 11,861 of 12,336 words = 96.15%. Batch I's frozen first
+  count (1,075) is still in its count file; the corrected 1,073 (4 short) is the figure, as the PR says. No count was
+  re-measured against the images here.
+- **Reading**: section D read as German and English sentences (an alchemical recipe: aqua regis, gold, balneum) and makes
+  sense; the other sections were not read in full by the reviewer.
+- **What the counts are**: words matched to a decode on shape calls made by one AI reader who knew the labels. Nothing is
+  blind-rechecked, so no word moves to sure and the readings carry no reading_review.
+- **Class**: unchanged. Every section stays "decoded, not read"; the target stays "read in part" on pp.7-19. G, I and J are
+  under the 95% bar, N is provisional (R5 untested, 30 read-as targets chosen after the decode), and the passes of D, E, F,
+  H, M and P1 rest on one or two shape calls each (see `SECOND_PASS_SUMMARY.md`).
+- **Docs**: `docs/gerlach1252.html` is owed a second-pass section (batches L, K, O, the k recheck and now D-J, M, N, P1-P5).
