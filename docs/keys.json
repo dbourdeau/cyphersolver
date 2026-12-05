@@ -6054,6 +6054,22 @@
    "by": "Brice Dudout, with Claude agents",
    "year": 1568,
    "note": "A homophonic substitution with 11 word codes and dot nulls, rebuilt from page 1 lines 1-30 aligned on Douais's printed text (1897) and frozen before the test; one pre-registered test on new text passed (0.874 against 0.309 for the best of 200 permuted keys), after a first key from lines 1-14 failed (0.800). Codes unseen in training decode as #."
+  },
+  {
+   "id": "k-bear381",
+   "label": "Key No. 381 of the Russian Foreign Ministry, 1895-1902: 294 codes from the worked example and the clear copies on NARA M1486 roll 83 (key381_v3_294.tsv, rebuilt here)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw, with Google Gemini agents",
+   "year": 1895,
+   "note": "A bigram table in two ranks (147 codes in each, no conflict) built from the printed worked example (f.0791-0792), Circular No. 392 (f.0849), No. 6532 (f.0823-0824), No. 5657 (f.0818-0819 with the worksheet on f.0825) and No. 206 (f.0847-0848); 853 of 1,000 codes per rank are not attested. targets/nyconsulate1895/key381_v3_294.tsv."
+  },
+  {
+   "id": "k-chu-beuningen1653",
+   "label": "Van Beuningen's cipher to Johan de Witt, 1653: table of 57 groups from the interlinear readings of sibling letters (key.tsv, rebuilt here)",
+   "kind": "rebuilt here",
+   "by": "Chen-Yu Chu",
+   "year": 1653,
+   "note": "Number groups for single letters with several homophones, and three-digit word codes; 36 groups from an earlier table set from the glossed letters of inv. 2010, 12 from other glossed letters, 9 proposed from the words they stand in. Applied to three lines of the letter of 2 Dec 1653 (5 of 7 cipher words sure). targets/beuningen1653/key.tsv."
   }
  ],
  "links": [
@@ -9878,6 +9894,18 @@
    "target": "fourquevaux1568",
    "how": "rebuilt from",
    "note": "built from page 1 lines 1-30 aligned on Douais's printed text and tested once on page 1 lines 31-39 and page 2: 0.874 against a best control of 0.309; 277 of 417 test words exact (66.4%)"
+  },
+  {
+   "key": "k-bear381",
+   "target": "nyconsulate1895",
+   "how": "rebuilt from",
+   "note": "rebuilt from the worked example and the contemporary clear copies and worksheets; the 190-code table matched 32 of 32 anchors of Circular No. 5657 and the 253-code table 24 of 25 on No. 206 (frozen first, order on the author's local file times); no letter is claimed as read"
+  },
+  {
+   "key": "k-chu-beuningen1653",
+   "target": "beuningen1653",
+   "how": "rebuilt from",
+   "note": "rebuilt from the interlinear readings of sibling letters of 1653 (inv. 2010 and 2011); of the 30 groups of the 2 Dec passage 19 are in the earlier table, 7 from other letters, 4 proposed; 5 of 7 cipher words sure, in sample"
   }
  ],
  "sources": [
@@ -11566,6 +11594,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-fourquevaux1568"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-bear381"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chu-beuningen1653"
   }
  ],
  "unlinked": {
