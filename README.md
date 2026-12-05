@@ -1217,6 +1217,17 @@ must reach (page, manifest, `results.json` record, ledgers, catalogue, DECODE qu
 `--audit` lists finished targets with no write-up and the drift between `results.json`, README, manifest and pages.
 `python docs/_check_profile.py <folder>` validates a target's `profile.json` against the schema.
 
+`python docs/_reading_verdict.py <folder>` (5 Dec 2026) gives one verdict on a reading from data files alone, running
+no code from the target: *accepted*, *accepted in part*, *rejected* or *not established*, with the reasons. It puts
+together what the other tools measure (the sentence score of the reading gate `docs/_check_reading.py` is shown as a
+note): the key files against `validation.tsv` token by token, the statistical verdict
+of `docs/_validate.py` (stored in the profile, flagged stale when the pairs file has changed, or rerun with `--stat`),
+the saved key replay, and the read share (the lower of the pairs file's and `fraction_read`, since a pairs file may
+hold only the aligned part). `--pairs F --key K --against T` checks a reading sent from outside against its
+transcription, the way a submission would be screened before anyone reads it; `--audit` runs every target with a
+pairs file in about two seconds and lists where a key file and its pairs disagree, stale tests, and `fraction_read`
+drift. It does not judge whether a reading is right.
+
 Credits are data, not prose. Each profile's `outcome.credits` names who contributed what (ids in
 [`contributors.json`](contributors.json); roles in `profile.schema.json`), and `outcome.provenance` says whether the
 result is the project's, contributed or mixed. [`docs/_credits.py`](docs/_credits.py) reads them; the build prints a
