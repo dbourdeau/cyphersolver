@@ -83,3 +83,7 @@ Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 
 - Siblings: the other cipher letters of inv. 363 have clear copies and were aligned (about 19 pairs); 0224R is the only one without.
 - Known keys: R1944 (inv. 257, 1801) shares 7 of 10 codes in an exploratory comparison; toulon1803 (Croiset) does not match. Not yet used to extend the key.
 - Retry: a second held-out letter, and an independent re-run of the HIGH codes, are untried.
+
+
+## Review note (5 Dec 2026, claims review)
+The `fable-HIGH` label in key.tsv records who proposed a code. The 11 codes behind zyn, met, geschreven, ik, dezelve, te, ter, van and der also stand with the same values in `validation/TABLE-entrainement-v3.tsv` (aligned from the clear copies), so they may not depend on Fable at all. The sure share is therefore between 0.09 (nine words probable) and 0.22 (nine words sure), not settled; profile.json keeps the conservative 0.09. Either way the letter is below the read bar. To settle it, recompute the count with codes absent from v3 treated as probable.
