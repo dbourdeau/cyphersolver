@@ -1,0 +1,46 @@
+recount from body: words 992, holes 29, read 963, need ceil(0.95 x 992) = 943
+read words 963
+u call (4U for 4L/4R): 93 words; without them 963 - 93 = 870 / 992 = 87.70% (fails, 73 short)
+moderate: 50 words; without them 963 - 50 = 913 / 992 = 92.04% (fails, 30 short)
+4L>4U: 47 words; without them 963 - 47 = 916 / 992 = 92.34% (fails, 27 short)
+4R>4U: 46 words; without them 963 - 46 = 917 / 992 = 92.44% (fails, 26 short)
+s call (S3 for MM): 18 words; without them 963 - 18 = 945 / 992 = 95.26% (passes)
+    134.03 ofens; 134.09 disen; 134.16 heisen; 134.16 eisen; 135.02 zurstosen; 135.03 abgegosenen; 135.09 laset; 135.18 gestosenen; 135.22 giset; 136.01 fleisig; 136.13 giset; 136.20 es; 137.02 waser; 137.15 flisendes; 137.17 grose; 137.20 waser; 137.20 grosen; 138.20 grosen
+MM>S3: 18 words; without them 963 - 18 = 945 / 992 = 95.26% (passes)
+    134.03 ofens; 134.09 disen; 134.16 heisen; 134.16 eisen; 135.02 zurstosen; 135.03 abgegosenen; 135.09 laset; 135.18 gestosenen; 135.22 giset; 136.01 fleisig; 136.13 giset; 136.20 es; 137.02 waser; 137.15 flisendes; 137.17 grose; 137.20 waser; 137.20 grosen; 138.20 grosen
+SIG>ARW: 12 words; without them 963 - 12 = 951 / 992 = 95.87% (passes)
+    138.02 angeruret; 138.03 furlage; 138.20 grosen; 139.06 obgemelten; 139.21 regis; 139.21 gut; 139.21 ungerisch; 139.22 golt; 140.06 gar; 140.08 gluhe; 140.12 gantz; 140.13 leget
+SEVEN>-: 12 words; without them 963 - 12 = 951 / 992 = 95.87% (passes)
+    138.02 angeruret; 138.03 furlage; 138.20 grosen; 139.06 obgemelten; 139.15 stercker; 139.21 regis; 139.21 gut; 139.21 ungerisch; 139.22 golt; 140.06 gar; 140.08 gluhe; 140.12 gantz
+k call (OAR): 10 words; without them 963 - 10 = 953 / 992 = 96.07% (passes)
+    134.17 hinwegck; 136.03 kunst; 136.20 keller; 136.22 konnet; 139.01 kolben; 139.13 kule; 139.15 stercker; 141.10 kolben; 141.17 kolben; 142.05 tagck
+4U>4L: 8 words; without them 963 - 8 = 955 / 992 = 96.27% (passes)
+    138.01 also; 138.02 also; 138.06 also; 139.16 also; 139.20 goldes; 140.02 lot; 140.13 leget; 141.06 lot
+ARW>OAR: 6 words; without them 963 - 6 = 957 / 992 = 96.47% (passes)
+    134.17 hinwegck; 136.03 kunst; 136.20 keller; 136.22 konnet; 141.17 kolben; 142.05 tagck
+SEVEN>SEVENX: 3 words; without them 963 - 3 = 960 / 992 = 96.77% (passes)
+    134.19 spiritum; 135.13 putrificiren; 135.16 putrificiren
+p call (SEVENX/SEVEN): 3 words; without them 963 - 3 = 960 / 992 = 96.77% (passes)
+    134.19 spiritum; 135.13 putrificiren; 135.16 putrificiren
+THE>DOT: 2 words; without them 963 - 2 = 961 / 992 = 96.88% (passes)
+    135.23 ein; 137.04 allein
+i call (DOT for THE): 2 words; without them 963 - 2 = 961 / 992 = 96.88% (passes)
+    135.23 ein; 137.04 allein
+OL>OAR: 2 words; without them 963 - 2 = 961 / 992 = 96.88% (passes)
+    139.01 kolben; 141.10 kolben
+SIG>OAR: 2 words; without them 963 - 2 = 961 / 992 = 96.88% (passes)
+    139.13 kule; 139.15 stercker
+4L>4R: 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    134.07 darnach
+de call (SIG SEVEN for ARW): 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    135.07 der
+ARW>SIG SEVEN: 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    135.07 der
+4R>PLUS: 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    135.23 uermachet
+CC>PHI: 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    139.18 auch
+RH>SQ: 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    140.09 das
+4L>4X: 1 words; without them 963 - 1 = 962 / 992 = 96.98% (passes)
+    141.03 exempel
