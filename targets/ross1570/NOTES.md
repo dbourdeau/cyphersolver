@@ -90,13 +90,13 @@ The Calig. C II pieces ff. 66-75 are the Norfolk Cipher that Tomokiyo and the pr
 
 ## Transcription doubts
 
-Two passes from the BL zooms (A by the main agent, B blind), then Fable's corrections and a blind sign sheet (see Sign checks). Doubtful signs are marked `<a|b>` (two readings) or `‹qNN›` (left open) in transcription.txt.
-- sign "5" vs "S" (he / me) at L13 q06 and L21 q02, and the code P at L11 q07 - read: left open or w by the sheet, against Fable's me / quhilk; checked: blind sheet (shape, controls 3/3), decode; the three words were probable, so no sure word changes.
-- L03 `<T|H>` (q10 answered H), `<F|E>` (q15 'none') and L02 `<F|E>` (q04 'none') - read: open or as answered; checked: blind sheet, decode (the words stay probable or open).
-- L01 `<4|H>` ("last", q05 answered 4) and L01 c vs cc ("wryting", q18, the two forms are the same, so the word left the sure list) - checked: blind sheet, decode.
-- L23, signs M ... N and the subscription (q14, q16, q20 'none') - read: unresolved; checked: blind sheet, decode; the clear copy gives "Rosse" as the signature, not applied.
-- L04 "hx" in "quhom" (signs 3 O), L09 "uhi‹ce› they ‹.. 5›ome", L10 "ni{cx}t", L12 "this ‹o.g›", L16 "nou ‹5› is not", L17 "‹ithe›": see "Passages that resist" in reading.md; each stays unresolved or probable.
-- line breaks in the clear copy and the 30 disputed words of its two passes (ARBITRAGE-C.tsv) concern the validation, not the key.
+Two passes from the BL zooms (A by the main agent, B blind), then Fable's corrections and a blind sign sheet (see Sign checks). Doubtful signs are marked `<a|b>` (two readings) or `‹qNN›` (left open) in transcription.txt. "checked: image" below means the shape on the BL zoom, by the two transcription passes and, for the sheet questions, by Brice Dudout's blind choice of shape; no enlargement without overlay was re-cut for this write-up (the BL images are not in the repository).
+- sign "5" vs "S" (he / me) at L13 q06 and L21 q02, and the code P at L11 q07 (L13 and L21 "me", L11 "quhilk") - read: left open (q06, q02 "none of the shapes") or w (q07, by the sheet), against Fable's me / quhilk; checked: image (blind sheet, controls 3 of 3), decode (the three words were probable, no sure word changes)
+- L03 `<T|H>` (q10 answered H), `<F|E>` (q15 'none') and L02 `<F|E>` (q04 'none') - read: H as answered, the two F/E signs open; checked: image (blind sheet), decode (the words stay probable or open)
+- L01 `<4|H>` ("last", q05 answered 4) and L01 c vs cc ("wryting", q18) - read: 4 as answered; for q18 the two forms look the same, so "wryting" left the sure list; checked: image (blind sheet), decode
+- L23, signs M ... N and the subscription (q14, q16, q20 'none') - read: unresolved; checked: image (blind sheet), decode (the clear copy gives "Rosse" as the signature, not applied to the frozen reading)
+- L04 "hx" in "quhom" (signs 3 O), L09 "uhi‹ce› they ‹.. 5›ome", L10 "ni{cx}t", L12 "this ‹o.g›", L16 "nou ‹5› is not", L17 "‹ithe›" - read: left as marked, unresolved or probable (see "Passages that resist" in reading.md); checked: image (the two passes and Fable's 8 thumbnails, not asked on the sheet and not re-checked on an enlargement), decode; the sense asks for quhom, nixt or nicht and so on, no sign settled
+- line breaks in the clear copy and the 30 disputed words of its two passes (ARBITRAGE-C.tsv) - read: B prevailing when the third blind reading matched neither; checked: image (the clear copy f. 102 zooms, three readings), decode; these concern the validation, not the key
 
 ## Remaining gaps
 

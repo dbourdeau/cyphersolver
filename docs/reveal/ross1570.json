@@ -1,0 +1,947 @@
+{
+ "slug": "ross1570",
+ "anchor": "reading",
+ "title": "Chatsworth, 11 October [1570]: the first three lines of f. 474",
+ "caption": "The first three lines of the cipher, sign by sign, decoded with the key recovered here (key.tsv), in the order of the transcription. The key and this reading are an AI reading (Fable, Anthropic API), adopted as it stands and not checked by a person. Grey letters are restored or probable; every nomenclator word (the, Queen of Scots, Cecil, in, he, and, to, quhilk) is probable only. The nulls W and B and the g between doubled letters carry no value; a question mark is an unresolved sign.",
+ "unit": "signs",
+ "key_note": "One sign per letter (8 = e, w = a, H = s, x = t, E = r, n = i, 3 = h, a = n, Q = o, 4 = l, + = m, p = u, 7 = y), a homophone (pw = w), nulls (W, B, g) and a small nomenclator of single signs (Y = the, D = Queen of Scots, K = Cecil, IN = in, 5 = he, & = and, Z = to, P = quhilk). Sign names are the transcription's ASCII stand-ins, not the shapes. The letters agree with Tomokiyo's Norfolk Cipher key, compared afterwards; the nomenclator is probable only.",
+ "tokens": [
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "a",
+   "p": "n"
+  },
+  {
+   "g": "c",
+   "p": "c"
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "+",
+   "p": "m",
+   "w": 1
+  },
+  {
+   "g": "7",
+   "p": "y"
+  },
+  {
+   "g": "4",
+   "p": "l",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "w",
+   "p": "a",
+   "cls": "unc"
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "cls": "unc"
+  },
+  {
+   "g": "c",
+   "p": "t",
+   "cls": "unc"
+  },
+  {
+   "g": "B",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "p",
+   "p": "w",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "E",
+   "p": "r",
+   "cls": "unc"
+  },
+  {
+   "g": "7",
+   "p": "y",
+   "cls": "unc"
+  },
+  {
+   "g": "cc",
+   "p": "t",
+   "cls": "unc"
+  },
+  {
+   "g": "n",
+   "p": "i",
+   "cls": "unc"
+  },
+  {
+   "g": "a",
+   "p": "n",
+   "cls": "unc"
+  },
+  {
+   "g": "A",
+   "p": "g",
+   "cls": "unc"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "6",
+   "p": "?",
+   "cls": "unk",
+   "w": 1
+  },
+  {
+   "g": "pw",
+   "p": "w",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "3",
+   "p": "h"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "A",
+   "p": "g",
+   "w": 1
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "g",
+   "p": "",
+   "cls": "null"
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "L",
+   "p": "d"
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "f",
+   "p": "b",
+   "w": 1
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "7",
+   "p": "y"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "B",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "Y",
+   "p": "the",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "D",
+   "p": "Queen of Scots",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "3",
+   "p": "h",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "L",
+   "p": "d",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "4",
+   "p": "l"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "p",
+   "p": "u",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "3",
+   "p": "h"
+  },
+  {
+   "g": "K",
+   "p": "Cecil",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "z",
+   "p": "p",
+   "w": 1
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "p",
+   "p": "u"
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "4",
+   "p": "l"
+  },
+  {
+   "g": "7",
+   "p": "y"
+  },
+  {
+   "g": "IN",
+   "p": "in",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i",
+   "cls": "unc"
+  },
+  {
+   "g": "c",
+   "p": "c",
+   "cls": "unc"
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "w": 1
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "x",
+   "p": "t",
+   "w": 1
+  },
+  {
+   "g": "3",
+   "p": "h"
+  },
+  {
+   "g": "w",
+   "p": "a"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "5",
+   "p": "he",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "5",
+   "p": "he",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "cls": "unc"
+  },
+  {
+   "g": "z",
+   "p": "p",
+   "w": 1
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "+",
+   "p": "m"
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "x",
+   "p": "t",
+   "w": 1
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "f",
+   "p": "b",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "3",
+   "p": "h",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "6",
+   "p": "f",
+   "w": 1
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "a",
+   "p": "n"
+  },
+  {
+   "g": "L",
+   "p": "d"
+  },
+  {
+   "g": "B",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "g",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "5",
+   "p": "he",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "4",
+   "p": "l",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "7",
+   "p": "y",
+   "cls": "unc"
+  },
+  {
+   "g": "F",
+   "p": "k",
+   "cls": "unc"
+  },
+  {
+   "g": "n",
+   "p": "i",
+   "cls": "unc"
+  },
+  {
+   "g": "p",
+   "p": "u",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "g",
+   "p": "",
+   "cls": "null"
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "w",
+   "p": "a"
+  },
+  {
+   "g": "7",
+   "p": "y"
+  },
+  {
+   "g": "p",
+   "p": "u",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "4",
+   "p": "l"
+  },
+  {
+   "g": "Q",
+   "p": "o",
+   "w": 1
+  },
+  {
+   "g": "6",
+   "p": "f"
+  },
+  {
+   "g": "3",
+   "p": "h",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "a",
+   "p": "?",
+   "cls": "unk",
+   "w": 1
+  },
+  {
+   "g": "w",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "x",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "a",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "p",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "E",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "3",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "&",
+   "p": "and",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "5",
+   "p": "he",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "cls": "unc"
+  },
+  {
+   "g": "c",
+   "p": "c",
+   "cls": "unc",
+   "w": 1
+  },
+  {
+   "g": "Q",
+   "p": "o",
+   "cls": "unc"
+  },
+  {
+   "g": "a",
+   "p": "n",
+   "cls": "unc"
+  },
+  {
+   "g": "6",
+   "p": "f",
+   "cls": "unc"
+  },
+  {
+   "g": "8",
+   "p": "e",
+   "cls": "unc"
+  },
+  {
+   "g": "E",
+   "p": "r",
+   "cls": "unc"
+  },
+  {
+   "g": "+",
+   "p": "m",
+   "cls": "unc"
+  },
+  {
+   "g": "8",
+   "p": "e",
+   "cls": "unc"
+  },
+  {
+   "g": "L",
+   "p": "d",
+   "cls": "unc"
+  },
+  {
+   "g": "3",
+   "p": "h",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "Q",
+   "p": "o",
+   "w": 1
+  },
+  {
+   "g": "z",
+   "p": "p"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "a",
+   "p": "n"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "Q",
+   "p": "o"
+  },
+  {
+   "g": "a",
+   "p": "n"
+  },
+  {
+   "g": "Y",
+   "p": "the",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "D",
+   "p": "Queen of Scots",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "H",
+   "p": "s",
+   "w": 1
+  },
+  {
+   "g": "w",
+   "p": "a"
+  },
+  {
+   "g": "7",
+   "p": "y"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "a",
+   "p": "n"
+  },
+  {
+   "g": "A",
+   "p": "g"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "Z",
+   "p": "to",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "3",
+   "p": "h",
+   "w": 1
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "+",
+   "p": "m"
+  },
+  {
+   "g": "p",
+   "p": "u",
+   "w": 1
+  },
+  {
+   "g": "w",
+   "p": "a"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "x",
+   "p": "t",
+   "w": 1
+  },
+  {
+   "g": "E",
+   "p": "r"
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "p",
+   "p": "u"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "P",
+   "p": "quhilk",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "p",
+   "p": "u",
+   "w": 1
+  },
+  {
+   "g": "w",
+   "p": "a"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "W",
+   "p": "",
+   "cls": "null",
+   "w": 1
+  },
+  {
+   "g": "Y",
+   "p": "the",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "D",
+   "p": "Queen of Scots",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "p",
+   "p": "u",
+   "w": 1
+  },
+  {
+   "g": "w",
+   "p": "a"
+  },
+  {
+   "g": "H",
+   "p": "s"
+  },
+  {
+   "g": "Q",
+   "p": "o",
+   "w": 1
+  },
+  {
+   "g": "6",
+   "p": "f"
+  },
+  {
+   "g": "w",
+   "p": "?",
+   "cls": "unk",
+   "w": 1
+  },
+  {
+   "g": "H",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "H",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "4",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "<?|l>",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "8",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "a",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "x",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "&",
+   "p": "and",
+   "cls": "code",
+   "w": 1
+  },
+  {
+   "g": "A",
+   "p": "g",
+   "w": 1
+  },
+  {
+   "g": "8",
+   "p": "e"
+  },
+  {
+   "g": "a",
+   "p": "n"
+  },
+  {
+   "g": "x",
+   "p": "t"
+  },
+  {
+   "g": "n",
+   "p": "i"
+  },
+  {
+   "g": "4",
+   "p": "l"
+  }
+ ]
+}
