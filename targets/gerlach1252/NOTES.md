@@ -575,3 +575,21 @@ Integrated on top of the round-7 review above, which is kept unchanged.
   under the 95% bar, N is provisional (R5 untested, 30 read-as targets chosen after the decode), and the passes of D, E, F,
   H, M and P1 rest on one or two shape calls each (see `SECOND_PASS_SUMMARY.md`).
 - **Docs**: `docs/gerlach1252.html` is owed a second-pass section (batches L, K, O, the k recheck and now D-J, M, N, P1-P5).
+
+## Blind shape recheck (SIGNCHECK), 5 Dec 2026 (PR #1282, round 11; Claude (AI agent) for Daniel Bourdeau, maintainer review)
+
+Summary only: `blind_recheck_2026-12-05/BLIND_RECHECK_SUMMARY.md` (v1.1, Malcolm McBratney with Claude; AI work, no person has checked it). Pre-registered
+on #1023 with hashes (table in the file); the answers, scorer and judges' folders are in the contributor's archive, not here.
+- **Result**: three blind judges per call, verdict by two of three. y, q, p, s CONFIRMED; z (0 of 20 seen as z, all read r), k (13 of 20, 7 read l),
+  x (controls 6 of 7, needed 7) and u (14 of 20) NOT CONFIRMED.
+- **Counts after the outcome** (words resting on z, k, x or u become holes; word-level union, re-added here): only H 886/928 (need 882) and
+  P5 501/523 (need 497) stay at or over 95% strict; P4 843/890 (need 846) fails by 3; G 809/857 (need 815), I 1075/1133 (1077), J 1143/1206 (1146),
+  K 861/911 (866) fail; D, E, F, M, N (769, or 666 with R5TEST not confirmed), P1-P3 fail. N is filed as a fail.
+- **Class**: unchanged. No section is moved to read: H and P5 clear the strict word count but stay "decoded, not read" (no reading_review by a person;
+  the count is words matched to a decode on shape calls made by AI readers); the target stays read in part (pp.7-19).
+- **Not covered by the summary**: batches K (counted only in the pass table), L and O, and pp.188-207. Its "k not confirmed" is the k call of the
+  second-pass batches D-J and P; the earlier hook-o = k recheck of batch O (801/832, section "Blind k recheck of batch O") is a separate test of a
+  crop set from batch L, and the summary does not say whether the two signs are the same. Open until the contributor states it.
+- **Departures disclosed in the file**: runner tool limits not enforceable (audited afterwards, 20 of 24 SIGNCHECK judges used shell commands in their own
+  folders), one re-run under a Windows path, a scorer id-parsing fix with no rule change, PASS3 and PASS4 crediting 'dn', 'dr', 'wedr' as read.
+- **Docs**: `docs/gerlach1252.html` is owed the SIGNCHECK result (z, k, x, u not confirmed; only H and P5 clear the strict count) next to the second-pass section.

@@ -1344,6 +1344,15 @@
    ],
    "what": "Maintainer review (round 10), PR #1278, by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 10): scope checked (1,793 files, all under targets/gerlach1252/; no images; the binaries are 133 RFC 3161 and OpenTimestamps proof files of about 400 KB in all); the per-section 'All' rows of the 14 count files re-summed to 11,861 of 12,336 words (I's frozen first count of 1,075 stays in the file and the corrected 1,073 is the figure, as the PR states); the German and English of section D read as sense (an alchemical recipe text: aqua regis, gold, balneum). No count was re-measured against the images. No word moves to sure: the counts are words matched to a decode on shape calls made by an AI reader who knew the labels, none of them blind-rechecked. Class unchanged: every section stays decoded, not read, and the target stays read in part (pp.7-19). G, I and J fail the 95% bar; N is provisional (R5 untested, 30 read-as targets chosen after the decode). Second pass, not the figure of record; no person has checked it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 11), PR #1282 (summary file only), by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11): scope checked (one file, no images, no binaries); the section table re-read against the arithmetic (words minus union of lost calls: D 971-42=929 vs 944 needed, H 898-12=886 vs 882, P4 864-21=843 vs 846, P5 504-3=501 vs 497, G 816-7=809 vs 815; all consistent). Nothing re-measured against the images and no blind run repeated; the SIGNCHECK answers, scorer and hashes are in the contributor's archive, not in this repository. No word moves to sure and no state changes: every section stays decoded, not read, and the target stays read in part (pp.7-19). The summary does not cover batches K, L and O or pp.188-207, and its 'k not confirmed' (13 of 20 judged k, 7 read as l) sits beside the 4 Dec 'hook-o = k' recheck of batch O (CONFIRMED, 21 of 21); whether the two k calls are the same sign is not stated. Second pass, not the figure of record; no person has checked it.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1452,6 +1461,14 @@
     "note": "second passes of batches D-J, M, N and pp.124-160 (P1-P5), with a read-only cross-batch audit and the strict rule in D and H, with Claude; PR #1278 (integrated in round 10)",
     "date": "2026-12-05",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1278"
+   },
+   {
+    "who": "mcbratney",
+    "role": "verification",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1282",
+    "note": "blind shape recheck (SIGNCHECK) of eight disputed sign calls: y, q, p, s confirmed; z, k, x, u not confirmed; word-level section counts after the outcome (summary file only), with Claude; PR #1282 (integrated in round 11)",
+    "date": "2026-12-05",
+    "published": false
    }
   ],
   "gaps": [
