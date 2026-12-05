@@ -29,8 +29,11 @@ manuscript pages seen.
 - `python research/archive_sweep_2026-10/known.py "Heb. 8° 2550" "Lehmann" "Ribeauvill"` (4 Dec 2026): no hit for the
   manuscript in the catalogue, the leads or the targets (the Lehmann hits are Heidelberg charters).
 - `unsolved.htm` (the snapshot of Tomokiyo's list) has no Lehmann or Ribeauvillé entry.
-- **Not searched:** DECODE, Cryptiana beyond that snapshot, Lasry's papers, HistoCrypt, and the literature on Alsatian
-  Jewish manuscripts. No reading of the script is known to us; that is a statement about what was searched, not a
+- DECODE (`research/sweep_2026-11-11_german/decode_search.py`, 5 Dec 2026): "Ribeauvill", "Rappoltsweiler", "Hebrew
+  English": 0 records; "Lehmann": 5 records, all postcards of a Fritz Lehmann in Silesia, unrelated. The keyword search
+  is shallow, so this is weak evidence.
+- **Not searched:** Cryptiana beyond the `unsolved.htm` snapshot, Lasry's papers, HistoCrypt, and the literature on
+  Alsatian Jewish manuscripts. No reading of the script is known to us; that is a statement about what was searched, not a
   claim that none exists.
 
 ## Access
@@ -84,6 +87,29 @@ The key therefore comes from plaintext that stands beside the cipher in the same
 10. 4 Dec 2026. Final pass over the left page of leaf 4 at 12% × 8% crops: `reading_leaf4.md`, 35 lines. b confirmed
     in six words. a and i still not separated.
 
+## The printed model: Samuel Pike, *A Compendious Hebrew Lexicon*
+
+Found on 5 Dec 2026 by searching the Internet Archive for Hebrew–English lexicons of 1750–1860 and grepping their OCR
+for the leaf 4 glosses (`fatted`, `storehouses`, `potter`, `stools`, `long winged`, `edge of a sword`).
+
+- Samuel Pike, *A Compendious Hebrew Lexicon, Adapted to the English Language* (preface dated 1766; the copy used is
+  the Cambridge, Mass., 1811 printing, archive.org `acompendiousheb00pikegoog`). It is arranged by root, and its alef
+  section runs in the same order as leaf 4 with the same senses: father; green ears of corn; to desire, consent,
+  willing; to perish, destroy; the point or terror of a sword; melons; mount up; to mourn, mourning, but, yet, verily;
+  a stone, a stool (Exod 1:16, Jer 18:3); fatted, stalled, a stall, a storehouse (Jer 50:26); to wrestle, dust; strong,
+  a wing; a nut; a drop; a lake, a caldron, a rush; a cup, bason; the wing or band of an army; to gather; a letter; a
+  piece of coin (1 Sam 2:36); a charger or bason (Ezra 1:9); a firebrand; concerning; ruddy, red, man; a base or
+  socket, a lord; magnificent; a dram; ah, alas; to love; a tent, to pitch a tent, aloes; or; to desire, long, lust;
+  wo, alas.
+- The glosses on leaf 4 are shorter than Pike's and often use the King James word instead (Pike "a piece of coin",
+  leaf 4 "piece of silver"; Pike "a rush or reed", leaf 4 "bulrush"). So Pike is the model or a close relative of the
+  model, not a text copied word for word. Whether a later abridgement of Pike exists that matches word for word was not
+  searched.
+- Also checked and not the model: Frey, *Hebrew and English Dictionary* (1839; lists every inflected form, not roots),
+  Parkhurst (1813; long discursive entries), Gibbs's Gesenius (1827). Their OCR has the same KJV words in other orders.
+- Use: Pike gives the expected entry and senses for every line of the lexicon, which turns the reading of leaves 5–36
+  into checking signs against a known text. Readings supported only by Pike and not by the signs are marked as such.
+
 ## Result
 
 - `key.md`: 22 letters with values (18 sure or probable from several words; k and y from one word each; a and i share
@@ -124,7 +150,7 @@ this folder, and the readings are a model's readings from images, not the output
 - [n/a] siblings: one volume, no sibling records known; the NLI record names no companion manuscript
 - [n/a] clear-pages: the Hebrew headwords are the clear text and were used; no page of English in ordinary script was seen on the pages opened
 - [n/a] known-keys: a private alphabet, no key of the same hand known
-- [ ] print: the 1960 acquisitions list (p. 25, no. 129) not opened; no search for a Hebrew–English lexicon with the same glosses, which would give the plaintext of every line
+- [x] print: Pike's Compendious Hebrew Lexicon (1766; 1811 printing) found as the model, same roots in the same order with close senses (see above); the 1960 acquisitions list (p. 25, no. 129) still not opened
 - [ ] key-rebuild: separate a from i and u, v, w from each other on a sign-level transcription of one page
 - [ ] retry: re-read leaf 4 and leaf 37 once those are separated, then leaves 5–36
 
