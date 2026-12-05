@@ -1,0 +1,125 @@
+{
+ "_about": "manual decisions on words_P1.tsv (auto status by scripts/words_P.py), each with its reason; keys page|line|pass2_letters. Made after the pass-2 decode and before the count freeze. Every other 'cand' word was read as a real word of the text after a look at every distinct form (lists in RUN_RECORD).",
+ "decisions": {
+  "124|L15|salhtz": [
+   "hand",
+   "PLUS (h) clear between OL and LAM (IMAGE_CHECK 124 L15 t13): the hand writes 'salhtz' for saltz"
+  ],
+  "126|L10|spiratus": [
+   "hand",
+   "SIX (a) where i is wanted (126 L10 t21, moderate)"
+  ],
+  "126|L21|zusdmen": [
+   "hand",
+   "SIG (d) where a is wanted (126 L21 t24, moderate)"
+  ],
+  "126|L24|anleine": [
+   "hand",
+   "H (n) clear where l is wanted (126 L24 t5): 'alleine' wanted"
+  ],
+  "127|L15|efundt": [
+   "hand",
+   "a plain 7 (SEVEN, e) where the p-7 is wanted: 'pfundt' (127 L15 t18)"
+  ],
+  "127|L15|seiritus": [
+   "hand",
+   "line-start sign 127 L16 t0 is a plain 7 at 2x zoom (no mid bar), so the continued word reads 'seiritus' not 'spiritus'"
+  ],
+  "127|L19|tautarum": [
+   "hand",
+   "closed printed 4U (u) where r is wanted: 'tartarum' (127 L19 t5, moderate)"
+  ],
+  "128|L02|gllet": [
+   "hand",
+   "no word: ARW OL 4L ST TRI; the OL is clear (128 L02 t6); sense not found"
+  ],
+  "128|L02|zuuur": [
+   "hand",
+   "both 4s are the closed 4U (128 L02 t15, t17): 'zuuor' wanted"
+  ],
+  "128|L03|llein": [
+   "hand",
+   "OL (o with a crossing arm) clear where k is wanted ('klein'), 128 L03 t21"
+  ],
+  "128|L09|alch": [
+   "hand",
+   "not a word ('auch' wanted); the 4L of 'al-' was not a target (no judge mark, no doubt mark) and was not checked on the image: owed"
+  ],
+  "128|L24|lonnet": [
+   "hand",
+   "OL (o with a crossing arm) where k is wanted ('konnet'), 128 L24 t20, moderate"
+  ],
+  "128|L25|pfeder": [
+   "hand",
+   "SIG SEVEN ('de') after 'pfe': 'pfeder', not a word (with 'kil' the sense is Federkiel); 128 L25 t8-9 moderate"
+  ],
+  "131|L01|darmen": [
+   "hand",
+   "'daumen' wanted (finger oder daumen); the 4R of 'dar-' was not a target and was not checked on the image: owed"
+  ],
+  "131|L02|clden": [
+   "hand",
+   "judged no sense (N); CC and OL confirmed on the image (131 L02 t15-16); the cipher word STAR SQ G CC OL SIG SEVEN H stays without sense"
+  ],
+  "131|L04|kefel": [
+   "hand",
+   "MM (rounded cursive m, f) where s is wanted: 'kesel' (131 L04 t21, moderate)"
+  ],
+  "131|L22|fds": [
+   "hand",
+   "SIG (d) where a is wanted: 'fas' (131 L22 t22, moderate)"
+  ],
+  "132|L07|hacfen": [
+   "hand",
+   "CC (c) clear before the s sign: 'hafen' wanted (132 L07 t19)"
+  ],
+  "132|L19|min": [
+   "hand",
+   "X (n) clear where t is wanted: 'mit' (132 L19 t25)"
+  ],
+  "124|L10|mercuro": [
+   "strict",
+   "a letter the hand left out: 'mercuro' for 'mercurio' (vom mercurio solis)"
+  ],
+  "124|L13|nich": [
+   "strict",
+   "a letter the hand left out: 'nich' for 'nicht' (batch M holed the same form, 123.02)"
+  ],
+  "125|L12|steckesten": [
+   "strict",
+   "a letter the hand left out: 'steckesten' for 'sterckesten' (CC confirmed, 125 L12 t13)"
+  ],
+  "128|L08|nr": [
+   "strict",
+   "a letter the hand left out: 'nr' for 'nur'"
+  ],
+  "128|L11|sic": [
+   "strict",
+   "a letter the hand left out: 'sic' for 'sich' (domit sich der spiritus)"
+  ],
+  "133|L21|uorrictet": [
+   "strict",
+   "a letter the hand left out: 'uorrictet' for 'uorrichtet'"
+  ],
+  "125|L05|luckersten": [
+   "doubtful",
+   "the u is the closed 4U on the image (125 L05 t15); 'lockersten' wanted; 'lucker' as a period form of locker not shown here"
+  ],
+  "126|L01|stuntan": [
+   "doubtful",
+   "LAM (t) clear (126 L01 t23); 'stundan' (stund an) wanted; 'stunt' is a known MHG spelling but 'stuntan' is not shown"
+  ],
+  "127|L25|acuirens": [
+   "doubtful",
+   "'acuiren' + s; no Latin or German form found for 'acuirens' (spiritum uini acuirens)"
+  ],
+  "132|L13|deichte": [
+   "doubtful",
+   "SEVEN (e) clear (132 L13 t15) where 'deuchte' (131.08) is wanted; 'deicht' not shown as a period form here"
+  ],
+  "133|L08|": [
+   "notword",
+   "the first-pass '[...1]' unit is a filled blot with a dash at the line end, a line filler, not a sign (133 L08 t22): removed"
+  ]
+ }
+}

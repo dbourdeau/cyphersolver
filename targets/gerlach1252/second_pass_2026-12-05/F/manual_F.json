@@ -1,0 +1,178 @@
+{
+ "manual": {
+  "40|5|⟨mag⟩": "magck",
+  "40|10|⟨lassen⟩": "lasen",
+  "40|14|drnnst": "kunnst",
+  "40|16|[?]": "zue",
+  "40|20|gerolgett": "geuolgett",
+  "40|21|gr": "der",
+  "40|21|[?]": "wegck",
+  "41|1|⟨esse⟩": "ese",
+  "41|2|⟨esse⟩": "ese",
+  "41|13|⟨auf⟩": "auf",
+  "41|20|rndosten": "unkosten",
+  "42|1|[?]": "quo",
+  "42|7|⟨necessaria⟩": "necesaria",
+  "42|19|[?]": "umb",
+  "42|23|⟨fleissig⟩": "fleisigck",
+  "43|7|dfingcg": "dingck",
+  "43|15|wergcg": "wergck",
+  "44|4|p[?]hilosopho": "philosopho",
+  "44|12|⟨wissen⟩": "wisen",
+  "44|13|⟨du⟩": "du",
+  "44|21|⟨drauf⟩": "draus",
+  "45|3|⟨wissen⟩": "wisen",
+  "45|8|⟨massa⟩": "masa",
+  "45|11|⟨vel⟩": "rex",
+  "45|16|[?]": "qui",
+  "45|25|[?]": "ex",
+  "46|1|⟨subtilissima⟩": "subtilisima",
+  "46|1|⟨clarissima⟩": "clarisima",
+  "46|4|[?]": "fixe",
+  "46|18|nodthalben": "nodthalben",
+  "46|23|[?]": "aus",
+  "48|6|⟨gehorig⟩": "gehorigck",
+  "48|20|⟨weissen⟩": "weisen",
+  "49|5|⟨possunt⟩": "posunt",
+  "49|10|filrm": "fixum",
+  "48|20|⟨[?]ercurio⟩": "mercurio",
+  "40|5|[?]⟨zubeschreiben⟩": "zubeschreiben"
+ },
+ "manual_second": {
+  "45|16|[?]": "quadam"
+ },
+ "groups": {
+  "consonant": [
+   "40|10|⟨lassen⟩",
+   "40|14|drnnst",
+   "40|20|gerolgett",
+   "41|1|⟨esse⟩",
+   "41|2|⟨esse⟩",
+   "42|7|⟨necessaria⟩",
+   "44|12|⟨wissen⟩",
+   "45|3|⟨wissen⟩",
+   "45|8|⟨massa⟩",
+   "46|1|⟨subtilissima⟩",
+   "46|1|⟨clarissima⟩",
+   "48|20|⟨weissen⟩",
+   "49|5|⟨possunt⟩",
+   "42|23|⟨fleissig⟩"
+  ],
+  "gck": [
+   "40|5|⟨mag⟩",
+   "40|21|[?]",
+   "42|23|⟨fleissig⟩",
+   "43|7|dfingcg",
+   "43|15|wergcg",
+   "48|6|⟨gehorig⟩"
+  ],
+  "new_reading": [
+   "40|16|[?]",
+   "40|21|gr",
+   "41|20|rndosten",
+   "42|19|[?]",
+   "44|21|⟨drauf⟩",
+   "45|11|⟨vel⟩",
+   "46|4|[?]",
+   "49|10|filrm",
+   "45|25|[?]",
+   "48|20|⟨[?]ercurio⟩"
+  ]
+ },
+ "manual_why": {
+  "consonant": "the hand writes single for double consonants (and now and then double for single) throughout; the first pass reads mitel, komen, zusamen, dieweill, werdenn as written (reading conventions: period spelling kept, single and double consonants); no letter supplied",
+  "gck": "the hand writes ck after g at a word end (mag-ck, weg-ck, ding-ck, gehorig-ck, fleisig-ck; werck as wer-g-ck), the o-with-rising-arm k seen on the image; read as the hand's spelling, as batch J (bestendigck) and batch O (wegck); no letter supplied",
+  "40|16|[?]": "zue: the 16th-century spelling of zu ('weg zue dem gewunschten ende')",
+  "40|21|gr": "SIG + 7 close (de) seen on the image: 'solches ist der wegck der natur'",
+  "41|13|⟨auf⟩": "left open only because 'arf' occurs inside 'darfst' on the line; the pass-2 decode gives 'auf'",
+  "44|13|⟨du⟩": "left open only because 'dr' occurs on the next line ('drei'); the pass-2 decode gives 'du'",
+  "41|20|rndosten": "one cipher word; o with rising arm (k): 'unkosten' (costs), not 'und kosten'",
+  "42|19|[?]": "the middle sign is # (m): 'umb' + 42.20 'schweif' = umbschweif (circumlocution)",
+  "44|21|⟨drauf⟩": "the last sign is the reader's MM?, read s by R4: 'draus' (= daraus), not drauf",
+  "45|11|⟨vel⟩": "curled 4 (x) seen: 'rex et caput omnium aliorum'",
+  "46|4|[?]": "curled 4 (x) seen: 'fixe et clare tingens'",
+  "49|10|filrm": "curled 4 (x) seen: 'fixum volatile facere'",
+  "45|25|[?]": "7 + curled 4: 'creatum ex substantia'",
+  "46|18|nodthalben": "dt: period spelling, kept (reading conventions)",
+  "42|1|[?]": "barred 3 (q): 'in quo totum magisterium consistit'",
+  "48|20|⟨[?]ercurio⟩": "the blotted sign before 'ercurio' is # (m) under a blot (IMAGE_CHECK_F_unknown.tsv, moderate)",
+  "40|5|[?]⟨zubeschreiben⟩": "the struck-through circle is a deleted sign, not a letter (IMAGE_CHECK_F_unknown.tsv); the decode gives zubesch=reiben"
+ },
+ "strict_holes": {
+  "41|18|rnnatrlichen": [
+   "unnaturlichen",
+   "the hand leaves out a letter: decoded *unnatu=lichen* (no r sign); strict rule"
+  ],
+  "44|13|doc": [
+   "doch",
+   "the hand leaves out a letter: decoded *doc* (no h sign); strict rule"
+  ],
+  "46|15|pralificrter": [
+   "qualificirter",
+   "the hand leaves out a letter: decoded *qualificr=ter* (no i sign); strict rule"
+  ],
+  "46|25|tintrra": [
+   "tinctura",
+   "the hand leaves out a letter: decoded *tintura* (no c sign); strict rule"
+  ]
+ },
+ "scribal": {
+  "40|4|⟨verantwort⟩": "*uoran=twort*: vor- for ver-, the 9 (o) confirmed",
+  "40|7|parobolen": "*parobolen*: o for the second a",
+  "40|11|⟨vermeide⟩": "*uormeide*: vor- for ver-",
+  "41|8|⟨aliquod⟩": "*aliquot*: t for d (lambda confirmed)",
+  "42|4|[?]": "*quot*: t for d ('nisi quod')",
+  "42|18|⟨verstendig⟩": "*uorstendigck*: vor- for ver-",
+  "42|18|gnrcg": "*gnuck*: ck for g (gnug)",
+  "43|11|⟨verenderunge⟩": "*uorende=runge*: vor- for ver-",
+  "44|6|[?]": "*quotque*: t for d (quodque)",
+  "44|7|⟨illud⟩": "*illut*: t for d",
+  "44|11|⟨zu~verendern⟩": "*zuuorendern*: vor- for ver-",
+  "44|16|hott": "*hott*: o for a (hat)",
+  "45|23|⟨aliquid⟩": "*aliquit*: t for d",
+  "46|14|[?]endert": "*uorendert*: vor- for ver-",
+  "48|24|⟨primam⟩": "*pramam*: a 6 (a) for i, confirmed",
+  "49|2|[?]": "*quot*: t for d (quod)",
+  "49|2|⟨omnis⟩": "*omnas*: a 6 (a) for i, confirmed (moderate)",
+  "49|5|⟨reduci⟩": "*reduca*: a 6 (a) for i, confirmed"
+ },
+ "nosense": {
+  "40|23|phwlosophorrm": "decoded *phwlosophorum*: the third sign (THREE?, a 3 with a closed lower bowl) undecided on the strip; illegible at strip scale, a zoom or better capture wanted",
+  "40|24|ygimidrirs": "decoded *yximidrius* (UPA? y, curled 4 x): a Turba speaker's name, not identified (judge's iximidrus unverified)",
+  "41|3|[?]": "decoded *asm*: no sense (sign group after a full stop, merged signs)",
+  "41|14|itzr": "decoded *itzr*: the last sign runs over the margin rule (EUR?, undecided; o wanted)",
+  "43|1|[?]": "decoded *faust*: no sense in 'der faust dich uben'",
+  "45|20|direbta": "decoded *direbta*: THE? (blotted circle, bar or cross) undecided",
+  "45|20|c[?]liditate": "decoded *c[...]liditate*: the sign over the blot undecided (struck out, or a)",
+  "46|22|srrstantialischer": "decoded *surstantialischer*: the third sign (EUR?, loop over a cross) undecided; b wanted",
+  "48|17|⟨sublimation⟩": "decoded *sublimataon*: SIX? (6 or open 8) undecided",
+  "48|18|glantrigen": "decoded *glantr=igen*: the last sign of the line on the margin rule (EUR or epsilon) undecided",
+  "48|24|propinpran": "decoded *propinquan*: the last sign blotted on the margin rule (H or #) undecided"
+ },
+ "plain_sub": {
+  "46|2|parca": "pauca",
+  "49|8|artem": "autem"
+ },
+ "plain_why": "pass 1 printed the key_v2 decode; key_v3.1 R3 (4R = u) gives the Latin the sense wants",
+ "plain_holes": {
+  "48|3|gereiniget": "decoded *geueiniget*: the 4 is a kite 4 with a pointed foot (r by shape, seen on the strip), but key_v3.1 R3 reads every batch F 4R as u and the key is frozen"
+ },
+ "undecided_blocker": [
+  "40|23|phwlosophorrm",
+  "41|14|itzr",
+  "45|20|direbta",
+  "45|20|c[?]liditate",
+  "46|22|srrstantialischer",
+  "48|17|⟨sublimation⟩",
+  "48|18|glantrigen",
+  "48|24|propinpran"
+ ],
+ "not_a_word": [],
+ "skip_pages": [],
+ "hole_show": {
+  "42|4|[?]": "quod",
+  "44|6|[?]": "quodque",
+  "49|2|[?]": "quod",
+  "46|14|[?]endert": "verendert"
+ }
+}
