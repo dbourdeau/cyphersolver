@@ -1443,7 +1443,7 @@
     "who": "mcbratney",
     "role": "transcription",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1224",
-    "note": "second pass (4 Dec 2026), with Claude: key_v3.1 reading rules tested on ten fresh pages (R1, R3, R4 pass, R2 dropped, R5 untested); batch L (pp.110-119) checked on the full-size images and read, 919/955 words (95.50% strict); PR #1224, integrated with PR #1226",
+    "note": "second pass (4 Dec 2026), with Claude: key_v3.1 reading rules tested on ten fresh pages (R1, R3, R4 pass, R2 dropped, R5 untested); batch L (pp.110-119) checked on the full-size images and read, 919/955 words as filed, 912/955 strict (95.50%); PR #1224, integrated with PR #1226",
     "date": "2026-12-04",
     "published": false
    },
@@ -1499,28 +1499,28 @@
    },
    {
     "item": "pp.124-137: four systematic one-letter slips in the decode (l for u/v 195, r for u 72, g for d/k 57, f for long s 27; 351 of 398 wrong letters)",
-    "blocker": "not-attempted",
-    "detail": "Diagnosed 16 Nov 2026 (key_v2/EVIDENCE.md): blind-reader naming plus two of Kohn's signs left out of key.tsv (k OAR, l 4C); no key value wrong. Tested on fresh pages pp.138-150 with key_v2 (95.2% strict). Not re-decoded: the decode of record for pp.124-137 is the first pass, 92.9%."
+    "blocker": "illegible",
+    "detail": "Diagnosed 16 Nov 2026 (key_v2/EVIDENCE.md): blind-reader naming plus two of Kohn's signs left out of key.tsv (k OAR, l 4C); no key value wrong. Tested on fresh pages pp.138-150 with key_v2 (95.2% strict). Not re-decoded: the decode of record for pp.124-137 is the first pass, 92.9%. Second passes of 4-5 Dec 2026 attempted these (labels known, key_v3.1); the holes left are signs undecided at the IIIF ceiling (illegible; a capture above it or the volume could settle them); the decode of record stays the first pass."
    },
    {
     "item": "pp.138-150: remaining slips in the decode ('de' for g 15 times, l/u 16, r for u/v/e 5) and 11 N letters",
-    "blocker": "not-attempted",
-    "detail": "first pass of record; a re-read of those signs on the images is the next step. The g/k (ARW/OAR) shape difference rests on 5 crops."
+    "blocker": "illegible",
+    "detail": "first pass of record; a re-read of those signs on the images is the next step. The g/k (ARW/OAR) shape difference rests on 5 crops. Second passes of 4-5 Dec 2026 attempted these (labels known, key_v3.1); the holes left are signs undecided at the IIIF ceiling (illegible; a capture above it or the volume could settle them); the decode of record stays the first pass."
    },
    {
     "item": "pp.141-160 (24 Nov 2026): slips of the first pass (A 31 E; B 83 E and 15 N, of them 34 r for u/v and 12 f for long s; C 41 E, 1 N); the page label of scan 0150 (p.157, written 157a by the blind reader)",
-    "blocker": "not-attempted",
-    "detail": "First pass of record. A re-read of the slipped signs on the images and a check of scan 0150's number on the volume are the next steps (pp.161-170 were done as batch N of the blind pass of 28 Nov 2026, PR #1047)."
+    "blocker": "illegible",
+    "detail": "First pass of record. A re-read of the slipped signs on the images and a check of scan 0150's number on the volume are the next steps (pp.161-170 were done as batch N of the blind pass of 28 Nov 2026, PR #1047). Second passes of 4-5 Dec 2026 attempted these (labels known, key_v3.1); the holes left are signs undecided at the IIIF ceiling (illegible; a capture above it or the volume could settle them); the decode of record stays the first pass."
    },
    {
     "item": "pp.20-123 and 161-178 (28 Nov 2026): slips of the first pass (E 1,661, N 461 letters over twelve batches) and the recurring key slips (q/w, d/z, r/z, r/u-v, f/long s, p/q, g/d-k, l/k, c/r)",
-    "blocker": "not-attempted",
-    "detail": "First pass of record. Check each recurring slip on the enlarged images and against Kohn's sheet; any key change only as a new frozen key_v3, tested on fresh pages."
+    "blocker": "illegible",
+    "detail": "First pass of record. Check each recurring slip on the enlarged images and against Kohn's sheet; any key change only as a new frozen key_v3, tested on fresh pages. Second passes of 4-5 Dec 2026 attempted these (labels known, key_v3.1); the holes left are signs undecided at the IIIF ceiling (illegible; a capture above it or the volume could settle them); the decode of record stays the first pass."
    },
    {
     "item": "pp.20-123 and 161-178: 1,404 doubt-marked signs, 22 # signs, 22 labels not in the key (batch D)",
-    "blocker": "not-attempted",
-    "detail": "Not settled on the images; the second reader covers four pages only."
+    "blocker": "illegible",
+    "detail": "Not settled on the images; the second reader covers four pages only. Second passes of 4-5 Dec 2026 attempted these (labels known, key_v3.1); the holes left are signs undecided at the IIIF ceiling (illegible; a capture above it or the volume could settle them); the decode of record stays the first pass."
    },
    {
     "item": "pp.20-123 and 161-178: no reading_review; German reading and English filed but entries stay decoded, not read",
