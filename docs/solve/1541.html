@@ -51,7 +51,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 1541 · class B · priority 3.1 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 1541 · class B · priority 3.1 · in progress</p>
   <h1>Robert Walpole (Paris) → Sir John Goodricke (Stockholm), 5-page letter on Franco-British relations and the Corsica affair, with part of the letter in cypher</h1>
   <p class="sub">Cipher passage in a Paris-to-Stockholm letter of 1769 on Anglo-French relations, Corsica and the Canadian Catholics; a short, probably numerical British diplomatic cipher of the Northern Department, whose table could be rebuilt from the Goodricke/State Papers Foreign Sweden and France series.</p>
   <dl class="facts">
@@ -65,6 +65,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walpole1769/NOTES.md" rel="noopener">targets/walpole1769</a> is working on this cipher (status: in progress). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/1541.html</p>
@@ -73,6 +74,10 @@
 This page: https://cyphersolver.com/solve/1541.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/walpole1769/NOTES.md  (status: in progress)
 
 THE CIPHER
   Title:          Robert Walpole (Paris) → Sir John Goodricke (Stockholm), 5-page letter on Franco-British relations and the Corsica affair, with part of the letter in cypher
@@ -86,19 +91,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: CHM catalogue (Alma/Primo) notes 'Cypher for portion of letter'; no decipherment is mentioned. Not on DECODE (known.py: no hits for Walpole 1769/Goodricke 1769). Goodricke's own papers (Bodleian) are reported to hold cypher letters with transliteration, so a decipherment of this exact letter may exist in another set.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: In progress here, in targets/walpole1769/.
   Prior-art check: open (checked 29 Oct 2026: web search Walpole/Goodricke 1769 cipher; CHM Primo; known.py; cryptiana not searched by name; the Bodleian Goodricke finding aid was reached only through a search snippet, its site refused automated access)
   Check first: Ask the CHM Research Center (research@chicagohistory.org) for a scan of CHS MSS Alpha Walpole B0020C; compare the cypher group shapes with the 1769 Walpole-Weymouth cipher letters in TNA SP 78 and the Goodricke papers at the Bodleian.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/walpole1769/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/walpole1769/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/walpole1769/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -138,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/walpole1769/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+1541&amp;target=catalogue+1541
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,9 +164,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> CHM catalogue (Alma/Primo) notes 'Cypher for portion of letter'; no decipherment is mentioned. Not on DECODE (known.py: no hits for Walpole 1769/Goodricke 1769). Goodricke's own papers (Bodleian) are reported to hold cypher letters with transliteration, so a decipherment of this exact letter may exist in another set.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 29 Oct 2026: web search Walpole/Goodricke 1769 cipher; CHM Primo; known.py; cryptiana not searched by name; the Bodleian Goodricke finding aid was reached only through a search snippet, its site refused automated access).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/walpole1769/. Prior-art check: open (checked 29 Oct 2026: web search Walpole/Goodricke 1769 cipher; CHM Primo; known.py; cryptiana not searched by name; the Bodleian Goodricke finding aid was reached only through a search snippet, its site refused automated access).</p>
 <p><b>Check first.</b> Ask the CHM Research Center (research@chicagohistory.org) for a scan of CHS MSS Alpha Walpole B0020C; compare the cypher group shapes with the 1769 Walpole-Weymouth cipher letters in TNA SP 78 and the Goodricke papers at the Bodleian.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walpole1769/NOTES.md" rel="noopener">targets/walpole1769/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/walpole1769" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -183,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=a7db67d5"></script>
+<script src="catalogue-data.js?v=3859a1cc"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>
