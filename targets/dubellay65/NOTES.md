@@ -73,6 +73,19 @@ Folder renamed from the report's slug dubellay1555b (ff. 65–66). The clear tex
 
 Lasry sent his report on this item as a PDF, extracted with `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/` (summary, key image, excerpt and translation, the full Readable text by folio). The page shows it at the top. Measured: whole text 0.909 (v10_relabel.measure), deciphered passages 0.835 (bare ? counted as unread). His status: 4/4 pages transcribed; 1/4 pages deciphered; 3 more in part. Outcome: read in part.
 
+## Blind shape check, questions for George Lasry (issue #1122, plate 153)
+
+Brice Dudout (with Claude) put three doubtful places of f. 65r to a blind shape plate on 30 Nov 2026 (one sign per
+question, thumbnails taken elsewhere in the same hand with no value shown, rule and criteria hashed before the thumbnails,
+three hidden controls, 3 of 3 passed; the plate and hashes are with him, not in the repository). Recorded here by Claude
+(AI agent) for Daniel Bourdeau, 5 Dec 2026, as questions only: no reading, key, count or class changes, and
+`lasry/report/readable.md` is not edited. The shapes and the key image (`lasry_p034_1.png`) were not looked at here.
+Credit, if used: "blind shape check, Brice Dudout, plate dubellay65-3011 (plate 153)".
+
+- "a moy": the plain c is a separate shape from the c with a stroke; the value a of the sign rests on context only.
+- "de France [?]": the double cross is a sign of its own (seen 3 times). Question for George Lasry: what is its value?
+- "[?] des medecins": both signs are the small x, which is not in his table. Question for George Lasry: what is its value?
+
 ## Remaining gaps
 
 - ff65r-66v: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one
