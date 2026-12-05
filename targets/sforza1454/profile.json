@@ -192,9 +192,10 @@
    "kind": "reading",
    "what": "Compiled zero-edit literal decryption (c201r_c201v_decryption.md), zero-brace Italian reading counting every emended word, nomenclator expansion, and sized gap as explicit holes (c201r_c201v_reading.md, v10_relabel share = 0.808, 442 sure / 105 holes across 83 spans -> read in part), and complete English translation (c201r_c201v_translation.md).",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2175 tokens, 70 types, it-renaissance-only order 4: reading -2.325 per letter; random keys -5.203 (z 6.8); key annealed onto shuffled ciphertext best -3.34 (mean -3.378, z 51.8); annealer on the real text -2.782. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-05", "model": "it-renaissance-only", "file": "validation.tsv", "tokens": 2175, "types": 70, "tokens_per_type": 31.07, "score": -2.325, "nulls": {"random keys": {"n": 200, "mean": -5.203, "sd": 0.425, "max": -4.1, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.378, "sd": 0.02, "max": -3.34, "z": 51.8, "p": 0.1429}}, "power": -2.782, "verdict": "pass", "notes": "claimed per-occurrence score -2.325; polyphony 0.0; 23 unread tokens left out; annealer on the real text from random keys reached -2.782"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -204,9 +205,7 @@
    "key recovered",
    "catalogue correction"
   ],
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency", "statistical test"],
   "fraction_read": 0.808,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
