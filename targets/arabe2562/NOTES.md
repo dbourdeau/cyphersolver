@@ -105,7 +105,7 @@ Review of 5 Dec 2026 (Claude, for the maintainer):
 
 ## Remaining gaps
 
-- The 8 open signs (9, D, E, H, L, M, R, T): about 5 occurrences or fewer each; no parallel text covers the words where they stand - blocker: no-key-material; only a second text of these recipes would give them a value
+- The 8 open signs (9, D, E, H, L, M, R, T): about 45 of the 355 signs between them, 3 (D, L, T) to 10 (E) occurrences each; no parallel text covers the words where they stand - blocker: no-key-material; only a second text of these recipes would give them a value
 - Polyphonic choices (7 = d/s/z, 2 = t/th, S = d/s, FH = j/h/kh), about 69 of 355 signs, in words with no parallel - blocker: no-key-material; only a second text or a gloss would decide
 - The ruqya passage (ff. 54v-55r) and the invocation: cipher words with no parallel outside the recipes - blocker: no-key-material; read only by the key from the first leaf
 - f. 54v line 3 and f. 54r lines 16-18: a sign clipped at the margin, the lines stay partly open - blocker: illegible; no other image of the leaf
