@@ -209,7 +209,8 @@
    "kind": "literature search",
    "what": "Jal, Abraham Du Quesne et la marine de son temps (1873), read in full text (Internet Archive: tome I abrahamduquesne02jalgoog and 01jalgoog, tome II 00jalgoog, via archive.org's text view): Courtin's letter of 29 June 1657 and its plan are not printed or deciphered (Courtin appears only in 1665). Jal quotes Du Quesne's letters to Wrangel of 5 April 1657 ('quelques expédients' proposed to Tott; 'Nous n'avons pu savoir en quoi consistaient ces expédients') and 5 May 1657 (the Danish armament, Danish forces on the Elbe), tome I pp. 214-215, which fit the plan; that the expédients are this plan is an inference. Contamination question answered for this book; OCR text only, scans not seen as images.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 547 tokens, 86 types, fr-1600-letters order 4: reading -2.008 per letter; random keys -3.802 (z 10.2); key annealed onto shuffled ciphertext best -2.465 (mean -2.503, z 22.8); annealer on the real text -2.222. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
@@ -224,9 +225,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "dudout/reading_29jun1657.md: 216 cipher words, 207 sure (95.8 %); 213/216 (98.6 %) with probable and supplied words",
   "fraction_read": 0.958,
-  "verification": [
-   "none"
-  ],
+  "verification": ["statistical test"],
   "key_file": [
    "dudout/measure/KEY-A-1657.json",
    "key_post_freeze.json"
@@ -302,10 +301,6 @@
    }
   ],
   "provenance": "contributed",
-  "validation": {
-   "date": "2026-12-02",
-   "verdict": "fail",
-   "notes": "Pre-registered held-out test on image 070 (102 units; PREREG SHA-256 8b35e501...5758, RFC 3161 stamp 2026-12-02 00:06:39 GMT): S1 0.814 against 0.85; S2 0.407 against the best of 200 permuted controls 0.375 + 0.30 required: not met; underpowered (the key's own training portion gave a margin of only +0.280). Portion spent; key not validated. The n-gram test of docs/_validate.py (validation.tsv) has not run yet: corpus not reachable from the session of 2 Dec 2026. DECODE R4201, the one held key named for this letter, is a different key (2 Dec 2026)."
-  }
+  "validation": {"date": "2026-12-05", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 547, "types": 86, "tokens_per_type": 6.36, "score": -2.008, "nulls": {"random keys": {"n": 200, "mean": -3.802, "sd": 0.176, "max": -3.376, "z": 10.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.503, "sd": 0.022, "max": -2.465, "z": 22.8, "p": 0.1429}}, "power": -2.222, "verdict": "pass", "notes": "claimed per-occurrence score -2.008; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.222"}
  }
 }

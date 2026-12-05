@@ -1,11 +1,22 @@
 # Courtin to Charles X Gustav, Paris, 29 June 1657 (Riksarkivet R0003500, images 068-070)
 
-Status: **read, key not validated.** The only cipher letter of Antoine de Courtin's dispatches to Charles X Gustav for
+Status: **read; key not validated on held-out text, n-gram test passed (5 Dec 2026).** The only cipher letter of Antoine de Courtin's dispatches to Charles X Gustav for
 1657-1660: 551 cipher units (216 words, about 916 letters) inserted in a French letter, no gloss. The key was rebuilt by
 hand from cribs in the surrounding clear text; 213 of 216 words are read by sense (98.6 %; 207/216 = 95.8 % sure words
 only). **The single pre-registered test of the key on a held-out portion failed** (S1 = 0.814 against 0.85; the test
 was underpowered, and the key already failed it narrowly on its own training text). A blind sign plate by Brice Dudout
 (controls 3/3) confirmed 17 doubtful signs and corrected 2, with no change to the count.
+
+**5 Dec 2026, n-gram test run (Claude Opus 5.5).** The `docs/_validate.py` test owed since 2 Dec (corpus not reachable
+then; reached now with `SSL_CERT_FILE` set to certifi's bundle) was run on `validation.tsv` (547 read units, 86 types,
+fr-1600-letters, order 4): reading -2.008 per letter; random keys -3.802 (z 10.2); best key annealed onto shuffled
+ciphertext -2.465 (mean -2.503, z 22.8); annealer on the real text from random keys -2.222. **Verdict: pass.** Negative
+control (`--control`, a fake reading fitted to shuffled ciphertext): underdetermined, not pass, so the test separates
+real from fitted on this letter. Recorded with `--write`: outcome.validation now holds this result (the held-out test's
+record stays in its solution step of 2 Dec and in "Measure and reading"). It is not a held-out test and does not replace
+one. Found by `docs/_reading_verdict.py`, whose first audit read the held-out test's "fail" in outcome.validation as an
+n-gram fail and so listed this reading as rejected (checker fixed). The key gives all 538 compared read units of
+`validation.tsv`. Page updated (kicker, summary, glance box, section 03).
 
 The content: Courtin recommends Abraham Duquesne, then a French "chef d'escadre", who had served the Swedes under
 Marshal Wrangel against Denmark, and passes on his secret plan to arm warships and fireships in France, surprise the
@@ -94,7 +105,7 @@ were done by Claude Opus 5.5; the answers are Brice Dudout's.
 
 ## Remaining gaps
 - "des ‹19›s" (twice) and the noun "la ‹78̄ 58̈ 5̈ 86̈› de France" are not read - blocker: too-short; each unit occurs only in these words and no pair or second copy exists in the volume.
-- The key is not validated: the pre-registered test failed and the held-out portion is spent - blocker: no-key-material; a fresh test needs another document in the same cipher, e.g. the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD, 10/300/0/22/300, not online to our knowledge). The Swedish key "Chifferklaver låda II 82" (DECODE R4201) was checked on 2 Dec 2026 and is not this cipher.
+- The key is not validated on held-out text (the n-gram test of the whole reading passes, 5 Dec 2026): the pre-registered test failed and the held-out portion is spent - blocker: no-key-material; a fresh test needs another document in the same cipher, e.g. the intercepted Schlippenbach and Courtin papers of 1655-56 (AGAD, 10/300/0/22/300, not online to our knowledge). The Swedish key "Chifferklaver låda II 82" (DECODE R4201) was checked on 2 Dec 2026 and is not this cipher.
 
 ## Escalation
 - [x] siblings: all 347 images of R0003500 swept; the neighbouring volume 2105/I/A/11/15 (R0003501) swept whole, no cipher; no other volume of the series is online.
