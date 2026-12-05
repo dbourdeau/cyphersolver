@@ -320,6 +320,13 @@ def stored_stat(prof, cov):
     v = ((prof or {}).get('outcome') or {}).get('validation')
     if not isinstance(v, dict) or 'verdict' not in v:
         return None
+    if not ('nulls' in v or 'na' in v or v['verdict'] in ('not applicable', 'too short')
+            or (v.get('model') and isinstance(v.get('tokens'), int))):
+        # another test written into the field by hand (courtin1657 held a pre-registered held-out test there until
+        # 5 Dec 2026): its verdict is not docs/_validate.py's, so it neither passes nor rejects the reading here
+        return {'source': 'profile.json outcome.validation (not a docs/_validate.py record)',
+                'error': f"outcome.validation records another test (verdict {v['verdict']!r}), not docs/_validate.py: "
+                         f"run python docs/_validate.py <folder>"}
     out = {'source': 'profile.json outcome.validation', 'verdict': v['verdict'], 'date': v.get('date'),
            'model': v.get('model'), 'tokens': v.get('tokens')}
     if v['verdict'] != 'not applicable' and isinstance(v.get('tokens'), int) and v['tokens'] != cov['read_as_validate']:

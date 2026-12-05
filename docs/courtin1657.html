@@ -56,10 +56,10 @@
 </div>
 <section class="hero">
   <div class="cipherstrip" translate="no">55 8&#772; 77&#772; 8&#772; 68&#776; 6 59&#776; 86&#776; 80&#772; 8 4&#772; 84 &rarr; da r me r se c re te ment e n France &nbsp;|&nbsp; 84 = France &middot; 95 = guerre &middot; 8 = e, 8&#772; = r</div>
-  <p class="kicker">Paris &rarr; Charles X Gustav &middot; French nomenclator of marked numbers &middot; 29 June 1657 &middot; key from the clear text, not validated</p>
+  <p class="kicker">Paris &rarr; Charles X Gustav &middot; French nomenclator of marked numbers &middot; 29 June 1657 &middot; key from the clear text; held-out test failed, language test passed</p>
   <h1>Courtin to Charles X Gustav, Paris, 29 June 1657</h1>
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-  <p class="sub">The Swedish resident in Paris sent the King of Sweden, in cipher, a French commodore&rsquo;s plan to burn the Danish fleet; a key rebuilt from the clear words of the letter gives almost every cipher word, but its one test failed.</p>
+  <p class="sub">The Swedish resident in Paris sent the King of Sweden, in cipher, a French commodore&rsquo;s plan to burn the Danish fleet; a key rebuilt from the clear words of the letter gives almost every cipher word; its pre-registered test on a held-out page failed, and a later language test of the whole letter passes.</p>
   <p class="meta">Brice Dudout &middot; posted <time datetime="2026-12-02">2 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: complete</p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#dudout">Brice Dudout</a> (new cipher with solution)</p><!-- /credits -->
@@ -73,7 +73,7 @@
 <dt>The letter</dt><dd>Antoine de Courtin, Swedish resident in Paris, to Charles X Gustav, Paris, 29 June 1657: a French letter in clear with about 47 lines of cipher (551 cipher units) set into it, and no decipherment.</dd>
 <dt>Where</dt><dd>Riksarkivet, Stockholm, SE/RA/2105/I/A/11/14 (R0003500), Diplomatica Gallica, ff. 66&ndash;68 (images 068&ndash;070). The only cipher in Courtin&rsquo;s letters to the King of 1657&ndash;1660. No DECODE record found (basic search).</dd>
 <dt>The cipher</dt><dd>One- and two-figure numbers, bare or with a bar, diaeresis or circumflex above; each number with its mark is its own unit, for a letter (8 = e, 8&#772; = r), a syllable (69&#776; = si) or a word (84 = France). 89 different units, no word division.</dd>
-<dt>How the key was found</dt><dd>Brice Dudout&rsquo;s AI agents rebuilt the key by hand from words the clear text calls for (Duquesne, Dannemarc, le Sund, l&rsquo;Elbe&hellip;) on images 068&ndash;069 and froze it. Its pre-registered test on image 070 failed (0.814 against 0.85), so the key is not validated.</dd>
+<dt>How the key was found</dt><dd>Brice Dudout&rsquo;s AI agents rebuilt the key by hand from words the clear text calls for (Duquesne, Dannemarc, le Sund, l&rsquo;Elbe&hellip;) on images 068&ndash;069 and froze it. Its pre-registered test on image 070 failed (0.814 against 0.85), so it is not validated on held-out text. The project&rsquo;s letter-model test of the whole reading (5 December 2026) passes: the reading scores far above keys fitted to shuffled ciphertext.</dd>
 <dt>What it says</dt><dd>Abraham Duquesne, who had served under Marshal Wrangel against Denmark, proposes &ldquo;d&rsquo;armer secretement en France quelques vaisseaux de guerre et quelques brulots&rdquo; to surprise and burn the Danish fleet in the Elbe or the Sound.</dd>
 <dt>Still open</dt><dd>One word twice (&ldquo;des &lsaquo;19&rsaquo;s&rdquo;) and one noun are not read; the key needs a fresh test on another document in the same cipher. The Riksarkivet key R4201 is a different code.</dd>
 <dt>Credit</dt><dd>Brice Dudout found the letter, set the protocol (two blind transcriptions, a frozen key, a timestamped pre-registration) and answered a blind sign check; AI agents (Claude Opus 5.5) run by him transcribed, built the key, measured and read it (pull request #1164).</dd>
@@ -99,7 +99,8 @@
 <tr><td>verdict</td><td><b>fail</b></td></tr>
 <tr><td>the same measure on images 068&ndash;069</td><td>S1 0.906, S2 margin +0.280</td></tr>
 </table>
-<p>The key <b>failed</b> its test, and the held-out page is used up. The test was weak: on its own training pages the key also falls short of the S2 margin. So the test neither refutes the key nor confirms it, and the key is recorded as recovered and not validated. A fresh test needs another document in the same cipher.</p>
+<p>The key <b>failed</b> its test, and the held-out page is used up. The test was weak: on its own training pages the key also falls short of the S2 margin. So the test neither refutes the key nor confirms it, and the key is recorded as recovered and not validated on held-out text. A fresh test of that kind needs another document in the same cipher.</p>
+<p>The project&rsquo;s own statistical test (<code translate="no">docs/_validate.py</code>), which could not run on 2 December because its French corpus was not reachable, was run on 5 December 2026 on all 547 read units. It scores the reading with a letter model of seventeenth-century French letters (order 4, no spaces) and compares it with keys of the same shape. The reading scores &minus;2.008 per letter; keys with the reading&rsquo;s values shuffled among the units score &minus;3.802 on average (z 10.2); and the best key a solver could fit to the ciphertext with its units shuffled, the measure of what overfitting alone gives, scores &minus;2.465 (z 22.8). The same solver started from random keys on the real ciphertext reached &minus;2.222, short of the reading. Verdict: <b>pass</b>. As a negative control, a fake reading fitted to shuffled ciphertext does not pass the same test on this letter (underdetermined). This test is not held out: it says that the reading is far better than what a solver fitting a key to noise produces, but it does not stand in for a test on a page the key has not seen.</p>
 
 <h2 id="reading"><span class="num">04</span> What the cipher says</h2>
 <figure class="creveal" data-src="reveal/courtin1657.json"></figure>
