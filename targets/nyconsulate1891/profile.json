@@ -185,7 +185,10 @@
    "year": 1895,
    "country": "United States",
    "route": "Russian consulate, New York (Olarovsky) -> St Petersburg (Shishkin)",
-   "places": {"from": "New York", "to": "St Petersburg"},
+   "places": {
+    "from": "New York",
+    "to": "St Petersburg"
+   },
    "language": "Russian",
    "cleartext_in_document": "none",
    "plaintext": {
@@ -314,6 +317,12 @@
    "date": "2026-12-04",
    "kind": "verification",
    "what": "Other claims of issue #1266 recorded as claims, not checked (no files received): Key No. 381 table of 253 codes with out-of-sample 32/32 on f.0818-0819 (the p = 0.005 and p = 0.0323 figures are the floors of 200 and 30 shuffled nulls, 1/201 and 1/31); II/487 in 519 is in ink on f.0733 (agrees with the reading already recorded here: a slip of the consul's encipherment, 5012 gives ыс); all 11 multi-code bigrams of the author's 598-code table start with е (in K2, 19 of 31 bigrams with more than one code start with е, 12 do not, so this is not a property of K2).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Round-12 review of the later comments of issue #1266 (impossiblebearclaw's zip attachments, 4 Dec 2026). The attachments (russia756_followup_impossiblebearclaw.zip, f0847_0848_key381_v3.zip) could not be downloaded from the review session (403), so no file was received or filed. Checked from the comment text: the SHA-256 given for M1486-0083-0754.tif equals dudout/frames.tsv line 13. Recorded as the author's claims, not counted: 31/32 (44/45 against K2) anchors with the code 58 slip, a local-file-time record (not an external stamp) that the 415-code table and the layout were fixed before f.0754 was downloaded, the withdrawal of the 'all multi-code bigrams start with е' rule (5 genuine non-е homophones among 12 in K2), the 253- and 294-code key No. 381 tables and the 24/25 check on f.0847/f.0848. A pull request with the files was suggested to the author.",
    "result": "partial"
   }
  ],

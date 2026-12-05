@@ -66,3 +66,29 @@ README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 ciphe
 - an-ae-b-i-226-f92v: 35 cipher words, 2 holes -> **read** (floor used)
 
 Every document is now read: the class is **read** (no change from before the recount of 18 Nov).
+
+## Issue #938 (1 Dec 2026): counting groups, and the replay proposal
+
+Brice Dudout (with Claude, no person has re-read the image for this) answered the replay / Lean proof proposal. Recorded here:
+
+- **Group count.** `transcription.txt` has 10 + 13 + 13 + 15 + 15 + 12 = 78 positions: 77 legible groups and the
+  damaged `4?` at the end of line 1 (42 or 44; the end of the line is lost in the binding). At least one more group
+  is hidden in the binding after `141.96` at the end of line 3 and is not transcribed. Neither 77 nor 78 counts it,
+  so both describe the groups visible on image 097, not the full passage.
+- **Label decided by the maintainer (1 Dec 2026):** "68 of 77 legible, damaged group apart". A damaged group cannot
+  be checked, so it stays out of the denominator; the 78 position figure is not used.
+- **Where the 68 comes from (author's breakdown, not our replay).** The 9 legible groups outside exact passages are
+  the 4 legible groups of dernie{r}, the 2 of déci{dé} whose ending is supplied, and 212 (gi), 106 (comme) and 392
+  (service); the last three are in the published `key.tsv` (SHA-256 675e41bd...a6cc, checked on main) but not in the
+  table frozen on 28 Oct (`key_v1.tsv`, not in the repository). With the published key 71 of 78 would be expected. Which
+  key the maintainer's 68/78 replay used is not recorded in the repository.
+- **Replay proof.** `tools/replay_proof/`, `table_replay.tsv` and `verify_all.py` are not on main, so no proof claim is
+  made. The author's list of what such a proof does not cover (the Python hand-over, the transcription made by an AI
+  agent from the images, how the key was obtained, the language, finiteness) belongs with any report of it.
+
+## Remaining gaps
+
+- the binding group after 141.96 and the damaged 4? (42 or 44) - blocker: illegible; the binding hides them
+- replay with the frozen and with the published key, and whether segmentation is unique - blocker: not-attempted; the
+  replay tool is not committed
+
