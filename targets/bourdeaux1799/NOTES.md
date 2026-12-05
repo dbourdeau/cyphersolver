@@ -62,6 +62,14 @@ Berlin, 1 July 1800, "Confidentieel", 78 groups, no clear copy. The first 36 gro
 
 Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 363 in catalogue.json, research/leads.json, targets, or the PRs and issues. See the PR text.
 
+## Transcription doubts
+
+- 633+ (0224R, group 1) - read: 633 with mark + (marked `633+?` in the transcription); checked: decode only (the reading file asks whether the mark is v or +); no image in the repository, unresolved
+- 927+ (0224R, group 31) - read: 927 with mark + (marked `927+?`); checked: decode only; unresolved
+- 275" (0224R, group 54) - read: 275 with the double-stroke mark; the reading file asks whether the mark belongs to 275 or to 634; checked: decode only, unresolved
+- 27" (0224R, group 41) - read: 27 with the double-stroke mark; checked: decode only, unresolved
+- 459 and 632v (0224R, groups 80-81) - read: as transcribed; flagged for review in the reading file; checked: decode only, unresolved
+
 ## Remaining gaps
 
 - 0224R, second part (42 groups) builds no sentence: blocker `too-short` (no clear copy, 78 groups, many codes absent from the key).

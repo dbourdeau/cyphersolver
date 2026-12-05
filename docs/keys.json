@@ -5974,6 +5974,22 @@
    "by": "Satoshi Tomokiyo",
    "year": 1572,
    "note": "Cryptiana nevers.htm, 'Nevers-Birago Cipher (1572)', reconstructed from the decipherment of the time attached to BnF fr. 3251 no. 87. Corrected and extended on the nine letters of targets/birago1572 (o-sign = o, thin and thick double cross, two barred b forms, new word signs; Brice Dudout, with Claude)."
+  },
+  {
+   "id": "k-bourdeaux1799",
+   "label": "Berlin legation code of Bourdeaux, 1799-1800: 509-code table rebuilt from cipher letters and their clear copies, extended with proposals from Fable",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude agents",
+   "year": 1800,
+   "note": "154 codes aligned group by group from about 19 cipher letters of NA 2.01.08 inv. 363 and the clear copies bound beside them, plus 355 codes proposed by Fable (Anthropic API). Passed one pre-registered held-out test on L0198 (0.857, barely) after three failed tests; the Fable codes count as probable. targets/bourdeaux1799/key.tsv."
+  },
+  {
+   "id": "k-croiset34313-stpetersburg",
+   "label": "Croiset Correspondentiecijffer (NA 2.21.045 inv. 34313), 457 entries rebuilt from St Petersburg dispatches",
+   "kind": "rebuilt here",
+   "by": "tttzqw, with Gemini 4 Carbon",
+   "year": 1803,
+   "note": "The table behind targets/toulon1803; compared with the Berlin key of bourdeaux1799 on 12 shared marked codes, none agrees."
   }
  ],
  "links": [
@@ -9744,6 +9760,12 @@
    "target": "birago1572",
    "how": "adapted",
    "note": "Tomokiyo's table applied to eight more letters of 1572 and corrected on them: o-sign = o not i, thin double cross e / thick n, round barred b = p / flat-headed = e or et, plus new word signs"
+  },
+  {
+   "key": "k-bourdeaux1799",
+   "target": "bourdeaux1799",
+   "how": "rebuilt from",
+   "note": "table rebuilt from the clear copies of inv. 363 (154 codes) and extended with 355 proposals from Fable; validated barely on L0198, applied to 0224R, which has no clear copy"
   }
  ],
  "sources": [
@@ -11396,6 +11418,10 @@
   {
    "source": "s-tomokiyo",
    "key": "k-tomokiyo-nevers-birago1572"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-bourdeaux1799"
   }
  ],
  "unlinked": {
@@ -12920,6 +12946,11 @@
    "key": "k-tkua260610-303",
    "target": "birsen1701",
    "note": "fails the pre-registered coverage step: 58.6 % of the frequent codes"
+  },
+  {
+   "key": "k-croiset34313-stpetersburg",
+   "target": "bourdeaux1799",
+   "note": "12 marked codes shared with the Berlin table, 0 agree: a different code"
   }
  ]
 }
