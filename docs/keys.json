@@ -6070,6 +6070,14 @@
    "by": "Chen-Yu Chu",
    "year": 1653,
    "note": "Number groups for single letters with several homophones, and three-digit word codes; 36 groups from an earlier table set from the glossed letters of inv. 2010, 12 from other glossed letters, 9 proposed from the words they stand in. Applied to three lines of the letter of 2 Dec 1653 (5 of 7 cipher words sure). targets/beuningen1653/key.tsv."
+  },
+  {
+   "id": "k-hpbk1896-systemb",
+   "label": "System B of the Hilmi Pasha telegrams to Yemen, 1896-1901 (key.tsv): reverse-alphabetical letter table 67 = alif to 33 = ya with word and suffix codes",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw, with Gemini agents",
+   "year": 1898,
+   "note": "155 of 249 codes valued, 94 open; built from the receiving clerk's letters over the numerals of the interlined sheets and applied to six bare telegrams and to HPBK 533, 576 and 578. Holdout v2 validated, v1 and v3 not. targets/hpbk1896/impossiblebearclaw/key.tsv."
   }
  ],
  "links": [
@@ -9906,6 +9914,12 @@
    "target": "beuningen1653",
    "how": "rebuilt from",
    "note": "rebuilt from the interlinear readings of sibling letters of 1653 (inv. 2010 and 2011); of the 30 groups of the 2 Dec passage 19 are in the earlier table, 7 from other letters, 4 proposed; 5 of 7 cipher words sure, in sample"
+  },
+  {
+   "key": "k-hpbk1896-systemb",
+   "target": "hpbk1896",
+   "how": "rebuilt from",
+   "note": "built from the clerk's letters on 12 training sheets and refitted on all; 65.6% of words sure on 24 sheets, 62.6% on the six bare telegrams; holdout v2 validated, v1 and v3 not"
   }
  ],
  "sources": [
@@ -11602,6 +11616,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-chu-beuningen1653"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hpbk1896-systemb"
   }
  ],
  "unlinked": {
@@ -13131,6 +13149,11 @@
    "key": "k-croiset34313-stpetersburg",
    "target": "bourdeaux1799",
    "note": "12 marked codes shared with the Berlin table, 0 agree: a different code"
+  },
+  {
+   "key": "k-hpbk1896-systemb",
+   "target": "hpbk1896",
+   "note": "HPBK 688 (cat. 2575): a different rekeyed 2-digit table, no System B code on it, no coherent Ottoman; scored 0 sure words"
   }
  ]
 }

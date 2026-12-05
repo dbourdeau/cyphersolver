@@ -1964,6 +1964,11 @@ PAGES = [
          blurb='Four circulars of 1897&ndash;1902 and a printed worked example in one Russian bigram key, No. 381, on the same NARA roll as key No. 375, each filed with a clear copy or worksheet. impossiblebearclaw, working with Google Gemini agents, built a table of 294 codes from them (147 in each rank, no conflict); a 190-code table made without the worksheet of the 1897 circular matched 32 of 32 anchors there. No letter is claimed as read: the table is a key recovered from adjacent plaintext, 853 of 1,000 codes per rank are unattested, and the transcriptions were made by models and not re-checked digit by digit.',
          quote='&ldquo;&#1050;&#1083;&#1102;&#1095;&#1098; 381&rdquo; in pencil on frame 0818 &middot; 190-code table: 32 of 32 anchors on the held-out circular &middot; 294 codes, 853 of 1,000 per rank still unseen',
          rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); transcriptions and table by impossiblebearclaw with Google Gemini agents'),
+    dict(slug='hpbk1896', label='Hilmi Pasha telegrams, Yemen 1896&ndash;1901', year='1896&ndash;1901', y=1899.0, place='Istanbul &rarr; Yemen', st='partial', stt='read in part',
+         title='Hilmi Pasha telegrams to Yemen, System B (1896&ndash;1901)',
+         blurb='Palace telegrams to the Yemen vilayet in a numeral cipher, with the receiving clerk&rsquo;s letters over many numerals. A key recovered from those letters reads about two thirds of the words of 24 sheets in part; on six bare telegrams it reads 259 of 414 words, and one of three frozen held-out tests is validated. No person has checked the signs.',
+         quote='irade buyurulmustur &middot; rıza-yı hümayun &middot; zerre kadar hüzn ü keder',
+         rights='Images: Ko&ccedil; University Library, Hilmi Pasa Belgeleri Koleksiyonu (HPBK), CC BY-NC-ND 3.0; transcription, key and tests by impossiblebearclaw with Gemini agents (PR #1317).'),
     dict(slug='nunez1899', label='N&uacute;&ntilde;ez to Limantour 1899', year='1899', y=1899.65, place='Mexico &rarr; Paris', st='partial', stt='read in part',
          title='Roberto N&uacute;&ntilde;ez to Jos&eacute; Y. Limantour, Mexico, 26 August 1899',
          blurb='A word-code telegram that the archive lists as without translation. The translation is filed as the next two records; a key frozen from three other glossed telegrams of the same code confirms 28 of its 65 code words, and the rest are read through the translation. A loan of 4 millions, a gold deposit at the Bank of England and the printing of bonds in the United States; 93.3% of words read, under the 95% bar.',
@@ -4222,6 +4227,7 @@ IMAGES['becker1865'] = None
 IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the cipher of f. 178v (left) and the slip with the decipherment of the time pasted on f. 179r (right)', 'Biblioth&egrave;que nationale de France, fr. 3251 ff. 178v-179r (Gallica view 182), via Gallica')
 IMAGES['boissiran1726'] = None
 IMAGES['oginski1772'] = None
+IMAGES['hpbk1896'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 8: clear recipe text with the cipher runs of the soporific of henbane', 'Biblioth&egrave;que nationale de France, Arabe 2562 f. 54r (Gallica btv1b100375395 view f56, left page), via the BnF IIIF service')

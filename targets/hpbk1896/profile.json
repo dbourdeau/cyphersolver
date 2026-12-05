@@ -4,36 +4,6 @@
  "title": "Hilmi Pasha telegrams, palace to Yemen 1896-1902 (Koc University HPBK): systems A and B",
  "documents": [
   {
-   "id": "systemA",
-   "shelfmark": "Koc University HPBK 542, 551, 560, 563, 565, 568, 569, 579, 581, 600, 656, 660",
-   "date": "1898-1902",
-   "year": "unknown",
-   "country": "Ottoman Empire",
-   "route": "Yildiz Palace -> Yemen vilayet",
-   "language": "Ottoman Turkish",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "none found; the black-ink words over some groups are the receiving clerk's partial reading"
-   },
-   "length": {
-    "tokens": 6,
-    "distinct": 6,
-    "unit": "code groups",
-    "measured": true,
-    "file": "tr/hpbk600_sample.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "HPBK 600 at 2054 px, first two lines only",
-    "image_quality": "good",
-    "notes": "6 of about 45 groups on one of 12 sheets; digits approximate."
-   },
-   "read": "not read"
-  },
-  {
    "id": "systemB",
    "shelfmark": "Koc University HPBK 495, 498, 518, 524, 527, 536, 541, 546, 562, 575, 577, 580, 583, 585, 587, 602, 623, 644, 652, 675, 1761 (catalogue 2646); the sibling sheets 533 (cat. 2575), 576 and 578 (cat. 2577) read with the same key; 688 (cat. 2575) is a different table",
    "date": "1896-1901",
@@ -61,14 +31,18 @@
     "image_quality": "poor",
     "notes": "25 sheets (21 of cat. 2646, 533, 576, 578, 688); the length counts all 25. No person has checked them sign by sign. Riq'a 2, 3 and 4 were separated on 3x crops; the calibration was applied after the blind sibling pass."
    },
-   "read": "read in part"
+   "read": "read in part",
+   "places": {
+    "from": "Constantinople",
+    "to": "Sanaa"
+   }
   }
  ],
  "system": {
   "types": [
    "code"
   ],
-  "summary": "Two numeric systems of Yemen telegrams: A five-digit groups with clear words and clerk glosses; B two- and three-digit numerals with clerk letters over them; both unverified.",
+  "summary": "System B of the Yemen telegrams: two- and three-digit numerals, a zero-free reverse-alphabetical letter table with word and suffix codes, with the receiving clerk's Arabic letters written over many numerals. System A (five-digit groups, separate entry) is outside this profile.",
   "symbol_kind": "digits",
   "distinct_symbols": "unknown",
   "diacritics": {
