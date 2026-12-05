@@ -196,16 +196,7 @@
    "what": "R956 run 11 re-read against the alphabetical order of the table, after a slip was reported while quotations were pulled for Lasry's list: 'le major (?) general des Liegeois de Vaut' needed 238 = ge ahead of 239 g and 240 ga; by position 238 = g, 294 = lo (after 293 li), 300 between 299 ma and 303 me, giving 'le m[arechal] general des logis de Vaut' (graded I; digits confirmed on the image). key.json/overrides.json: 238 g, 294 lo, 300 marechal?. Officer probably Francois-Eugene de Vault, not verified.",
    "result": "worked"
   },
-  {
-   "date": "2026-10-11",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 551 tokens, 152 types, fr-1750-nospace order 4: reading -2.122 per letter; random keys -4.404 (z 12.8); key annealed onto shuffled ciphertext best -2.493 (mean -2.518, z 13.1); annealer on the real text -2.494. Verdict: pass.",
-   "result": "worked"
-  },
+  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 553 tokens, 153 types, fr-1750-nospace order 4: reading -2.129 per letter; random keys -4.449 (z 11.9); key annealed onto shuffled ciphertext best -2.519 (mean -2.554, z 14.3); annealer on the real text -2.459. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-10-14",
    "kind": "verification",
@@ -268,36 +259,7 @@
   {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): key.json applied to cipher/R956.txt, run n against the n-th passage in guillemets of READING.md's R956 section (clear text left out), dec.py's rule, one value per group. R957 not replayed: its reading is the contemporary decipherer's text, left unmarked (16 Nov choice); its header names the three words where it differs from the figures. 111 of 127 words (87.4%), 327 of 343 groups. Seven unmarked differences found and bracketed in READING.md, no letter changed: Gu[eldre], arm[ée], [de], Camil[le], plain[t]es, of[f]icier widened to o[ff]icier, plus an alignment tie at the unread group before q[u]'on (settled by giving a named hole the length of its key output). Now 14 words differ with a mark, 2 unread name groups; replay: reproduces. v2_score hole rate READING.md 0.096 -> 0.104 (explicit-hole score 1.0 unchanged). One sentence on the marks added to docs/swieten1759.html.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-10-11",
-   "model": "fr-1750-nospace",
-   "file": "validation.tsv",
-   "tokens": 551,
-   "types": 152,
-   "tokens_per_type": 3.62,
-   "score": -2.122,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -4.404,
-     "sd": 0.179,
-     "max": -3.974,
-     "z": 12.8,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.518,
-     "sd": 0.03,
-     "max": -2.493,
-     "z": 13.1,
-     "p": 0.1429
-    }
-   },
-   "power": -2.494,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.122; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.494"
-  },
+  "validation": {"date": "2026-12-05", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 553, "types": 153, "tokens_per_type": 3.61, "score": -2.129, "nulls": {"random keys": {"n": 200, "mean": -4.449, "sd": 0.195, "max": -3.969, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.554, "sd": 0.03, "max": -2.519, "z": 14.3, "p": 0.1429}}, "power": -2.459, "verdict": "pass", "notes": "claimed per-occurrence score -2.129; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.459"},
   "method": "key recovered from ciphertext-only",
   "method_basis": "The 1759 alphabetical syllabary (R956, R957) was rebuilt by a monotone-map annealer from the ciphertext (seed 5 of 8 gave French), then corrected by hand against the clear French around each run.",
   "contribution": [
@@ -313,10 +275,7 @@
    "tokens_open": 9
   },
   "grades": "unknown",
-  "verification": [
-   "historical consistency",
-   "statistical test"
-  ],
+  "verification": ["historical consistency", "statistical test"],
   "gaps": [
    {
     "blocker": "no-key-material",
