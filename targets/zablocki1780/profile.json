@@ -1699,6 +1699,18 @@
    "kind": "reading",
    "result": "worked",
    "what": "Second audit of PR #1237 (separate Claude session, 4 Dec 2026): a letter-by-letter alignment of each marked reading with its v6.3 decryption found 36 more unmarked changes the first review had missed (34 in the 37 despatches, 2 in the annex to No 249): mostly a feminine e supplied inside a plural (arriv- -s read as arrivées) or an ending supplied before a word that starts with the same letter (donn- est read as donné est), and three words resting on T values. Each is now marked in its reading as the first review's marks were (20 supplied endings bracketed, 16 as [?word]; in the 37 despatches 19 and 15) and listed in readings/REVIEW_MARKS_4Dec2026.tsv with a 7th column naming the second audit. Re-measured with research/reading_audit/v10_relabel.py measure_text: 37 despatches 1 - 4012 / 17553 = 0.771 (was 0.773); No 294, the lowest, 1 - 94 / 274 = 0.657 (was 0.664), still over 0.65; annex 1 - 38 / 143 = 0.734; all 39 pieces 1 - 4060 / 17736 = 0.771. No piece changes state. The 43 larger cuts of key values the audit also lists (its S2) are not marked: whether a word value may stand for its opening syllable is the owner's call."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "worked",
+   "what": "Pre-registered held-out test H3 of key v8 (13 despatches of March to October 1793, Warsaw clear copies in ZbPop 21; prereg and input manifest posted on #1023 before the first measurement; measured once). Twelve VALIDATED (R 73.1% to 88.0%); No 334 SPLIT (R 373/653 = 57.1%, under the 65% line because its clear copy stops partway; measure.py VALIDATED 0.6551). All 52 shuffle runs rank 1 of 5,001. One row per despatch, never pooled. Key v8 is not changed."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "result": "partial",
+   "what": "The 37 despatches of 1792, the annex to No 249 and the slip to No 298 (39 pieces) re-decoded with key v8 on blind second copies, inputs frozen and posted on #1023 before decoding, first pass frozen. First-pass read shares 0.746 (No 286) to 0.922 (No 282), counted as 1 - holes/(words + holes) before the 169 open C6 groups are treated as holes; none reaches the 0.950 read bar. The contributor proposes 'read in part' per piece; the profile states stay 'not read' for the maintainer's ruling. Also disclosed: a person's check of the 13 disputed groups of H2 No 113 agrees with copy A at 12 of 13 and with the measured copy B at 0 of 13; H2's 79.0% stays the figure of record."
   }
  ],
  "outcome": {
@@ -1710,7 +1722,7 @@
     "records": "ZbPop 423, 14, 372, 373, 21",
     "method": "key recovered based on plaintext from external sources",
     "extent": "partial",
-    "basis": "Key v6.3 from 15,999 aligned tokens; key v6.4 adds 140 guess-based P values (flagged). Eleven held-out despatches: 64.3% to 86.1% of groups matched. Pre-registered tests in the tools/holdout format (4 Dec 2026): key v7 on H1, six of six pass (R 68.2% to 89.8%); key v8 (2,511 codes, S+P 1,415; the last version allowed) on H2, all six meet the R rule (78.9% to 91.5%), five VALIDATED, No 243 SPLIT (measure.py 0.4403 < 0.50)."
+    "basis": "Key v6.3 from 15,999 aligned tokens; key v6.4 adds 140 guess-based P values (flagged). Eleven held-out despatches: 64.3% to 86.1% of groups matched. Pre-registered tests in the tools/holdout format (4 Dec 2026): key v7 on H1, six of six pass (R 68.2% to 89.8%); key v8 (2,511 codes, S+P 1,415; the last version allowed) on H2, all six meet the R rule (78.9% to 91.5%), five VALIDATED, No 243 SPLIT (measure.py 0.4403 < 0.50). Held-out test H3 of key v8 (4 Dec 2026, 13 despatches of 1793): twelve VALIDATED (R 73.1% to 88.0%), No 334 SPLIT (R 57.1%, clear copy stops partway); all 52 shuffle runs rank 1."
    },
    {
     "label": "37 despatches of 1792 with no clear copy (and two attached pieces)",
@@ -1758,7 +1770,7 @@
     "role": "solution",
     "note": "Key recovered from the clear copies, held-out tests, decryptions and first readings of the 37 despatches of 1792 (AI agents, Claude Opus 5.5); in progress.",
     "date": "2026-12-04",
-    "source": "PR #1216 (hold); PR #1237; PR #1242",
+    "source": "PR #1216 (hold); PR #1237; PR #1242; PR #1280",
     "published": true
    },
    {

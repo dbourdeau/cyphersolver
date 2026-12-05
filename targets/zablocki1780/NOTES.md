@@ -526,8 +526,9 @@ Every gap below is open; most have no outside blocker yet, which is why the targ
 - 390 doubtful digits in the 1792 transcriptions, and 90 blind-reading differences - blocker: not-attempted; not yet checked on the image. The scans of the training pairs were deleted after their freezes (hashes and URLs in `IMAGES.md`), so they must be fetched again for any check.
 - Second transcriptions for 34 of the 37 despatches - blocker: not-attempted; not made.
 - The 140 guess-based values in key v6.4 - blocker: open-codes; untested outside six groups of No 301 (all six hit).
-- Keys v7 and v8 not yet applied to the 37 despatches of 1792 - blocker: not-attempted; the decryptions and readings
-  rest on v6.3 and v6.4. Key v8 is the last version the pre-registration allows, so any later key change has no
+- The working readings of the 37 despatches of 1792 (0.771 above) still rest on v6.3 and v6.4 - blocker: not-attempted;
+  key v8 was applied to them in the 1792 re-decode of 5 Dec 2026 (first-pass shares 0.746 to 0.922, none at 0.950, see
+  section 1792 with key v8), but those readings are not yet merged into the filed ones and the profile states stay `decoded, not read`. Key v8 is the last version the pre-registration allows, so any later key change has no
   held-out test of its own.
 - H2: No 243 is SPLIT (measure.py char 0.4403 < 0.50) and No 113 passes measure.py by 0.0042 - blocker: not-attempted;
   by the protocol the verdicts stand as measured. A recount of No 243 without its French part would be descriptive
@@ -550,8 +551,8 @@ Steps of the writeup skill, section 0a. `[x]` done, `[ ]` open.
 - [ ] clear-pages: the clear passages of ZbPop 14 were checked at thumbnail size and are Zabłocki's own prose, not decipherments (RUN_LOG 06:55Z). Still to use: the King's and the cabinet's replies (ZbPop 373 s1-138; ZbPop 21 s253-297 for 1793), which restate what a despatch said and are cribs for names and rare codes.
 - [ ] known-keys: cabinet volumes ZbPop 445-454 sampled, 0 of 13 testable entries agree. Szachno's keys asked for, not yet seen.
 - [x] print: no edition of the Berlin despatches found (`PRIOR_ART.md`); DECODE, Tomokiyo and Lasry searched.
-- [ ] key-rebuild: alphabetical window per gap (the words that fit between neighbouring S values), as grade I proposals. Done: key v7 and key v8 from aligned evidence only (no reader guesses), each frozen and tested once; still open: the alphabetical window, and decrypting the 37 with v8.
-- [ ] retry: image check of the 390 doubts; blind second transcription of the other 34. Done: held-out tests of key v7 (H1, six of six pass) and key v8 (H2, five VALIDATED, No 243 SPLIT) in the `tools/holdout` format, manifests on #1023 before the runs.
+- [ ] key-rebuild: alphabetical window per gap (the words that fit between neighbouring S values), as grade I proposals. Done: key v7 and key v8 from aligned evidence only (no reader guesses), each frozen and tested once; still open: the alphabetical window; the 37 are decrypted with v8 (re-decode of 5 Dec 2026) but not yet reconciled with the filed readings.
+- [ ] retry: image check of the 390 doubts; blind second transcription of the other 34. Done: held-out tests of key v7 (H1, six of six pass) and key v8 (H2, five VALIDATED, No 243 SPLIT; H3, twelve VALIDATED, No 334 SPLIT) in the `tools/holdout` format, manifests on #1023 before the runs.
 
 ## Credits
 
