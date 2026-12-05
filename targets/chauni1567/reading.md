@@ -67,8 +67,7 @@ Dudout's instruction; **not re-read by a person**. Each was checked against the 
 family values: none contradicts a sure sign (details in NOTES.md).
 
 ## Count (Daniel Bourdeau's 95 % rule)
-About 277 cipher words; about 24 unresolved → **about 91 % read by sense** (about 253/277, 91.3 %), counted by hand, not
-measured. The Fable proposals of 3 Dec 2026 change the word division and the clear, not the unresolved cipher: "au
+About 277 cipher words; about 24 unresolved → **about 91 % by sense** (about 253/277, 91.3 %), counted by hand and counting the probable words. **Sure words only: about 82 %** (228/277, script on the section "French, as read", round 12 review of 5 Dec 2026; the probable words, 21 in { }, are holes under the 19 Nov rule). The Fable proposals of 3 Dec 2026 change the word division and the clear, not the unresolved cipher: "au
 pres che[z]" becomes "au presche" (one word less), and the groups `dl hz` (V04 end, read "du") and `z? Q? hz` (V07, never
 read) are read as abbreviated clear ("Ilz", "que ilz"), so they leave the cipher count. A blind sign plate (`dudout/planche-0212/`, 3/3 hidden controls) settled R31 ("brusler vif") and R34
 ("bi[en]"): 3 words gained. The block R33-R43 alone (about 700 letters) is about 97 %, but it was not fixed in advance, so it is not

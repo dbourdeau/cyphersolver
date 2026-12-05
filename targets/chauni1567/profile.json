@@ -152,10 +152,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.91,
+  "fraction_read": 0.82,
   "fraction_read_method": "estimated",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: about 277 cipher words, about 24 unresolved, counted by hand (about 253/277 by sense, probable words included; R31 and R34 settled by the blind sign plate chauni-0212, 3/3 controls; V04-V07 Fable proposals of 3 Dec 2026 integrated as probable, not re-read by a person)",
+  "fraction_read_source": "reading.md, 'French, as read' (round 12 review, 5 Dec 2026): sure words only, about 228 of about 277 cipher words (21 probable { } and about 24 unresolved are not counted; the 228 still hold about five [restored] words); the contributor's hand count including probable words is about 253/277 = 91 %. R31 and R34 settled by the blind sign plate chauni-0212 (3/3 controls); V04-V07 Fable proposals of 3 Dec 2026 are probable, not re-read by a person",
   "verification": [
    "statistical test",
    "key confirms",
@@ -167,7 +167,7 @@
    "file": "dudout/RESULTAT.md",
    "notes": "Contributor's pre-registered test (not docs/_validate.py): lexical cover 0.873 on the verso vs best of 200 permuted keys 0.787: FAIL on the margin; the metric was poorly discriminating (declared). The family key used for the reading passed its own held-out test on fourquevaux1568 (0.874 vs 0.309)."
   },
-  "key_file": "dudout/KEY-v1.json",
+  "key_file": "dudout/KEY-FAMILY-v2.json",
   "gaps": [
    {
     "item": "R28-R29: short unresolved stretches in the conversation",
@@ -195,21 +195,21 @@
     "doc": "pau_P65-27-1_1567",
     "label": "Report of 'Dimanche xxvj sept.bre 1567', cipher passages of recto and verso",
     "transcription": "dudout/transcription/RELEVE.txt",
-    "decryption": "reading.md",
+    "decryption": "dudout/DECODE-FAMILY-v2.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.91,
+    "read_share": 0.82,
     "summary": "Two young gentlemen from the Spanish Netherlands, overheard at an inn at Chauny, plan a slow poisoning (loss of appetite, three or four months of languor, a death that would look natural at autopsy) against one who 'abuses the royal authority'; they have 4,000 florins.",
-    "note": "About 91 % of about 277 cipher words read by sense (hand count, probable words included), under the 95 % rule. The letter's own key test failed; the values come from the sibling key validated on fourquevaux1568.",
+    "note": "About 82 % of about 277 cipher words sure (about 91 % by the contributor's hand count, probable words included), under the 95 % rule. The letter's own key test failed; the values come from the sibling key validated on fourquevaux1568. dudout/DECODE-FAMILY-v2.txt is the unedited decode of the frozen transcription with KEY-v1 plus the five family values, derived at the round-12 review.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 12)",
      "reader_kind": "model",
-     "independent": false,
-     "date": "2026-12-02",
-     "note": "Read as French sentences 2 Dec 2026: the poisoning dialogue R33-R43 reads fluently; R28-R32 and parts of the verso keep unresolved stretches. Recorded by the agent that wrote the folder; not independent. The other maintainer may regrade."
+     "independent": true,
+     "date": "2026-12-05",
+     "note": "Read reading.md as French. R33-R43 (the slow-poison dialogue, four thousand florins) reads as coherent early-modern French sentences and its words agree with the mechanical decode DECODE-FAMILY-v2.txt (e.g. 'perdre', 'plus malsentant', 'troys', 'medecine aulcune' (where the re-reading corrected a sign, as in 'quatre', the mechanical decode differs)); R01-R12 and the verso give sense with holes, and R28-R29, V01-V07 and V12 stay unresolved. The five Fable proposals on V04-V07 (presche, ministre, Ilz, two clear stretches) are probable only. There is no clear text for the cipher passages and the letter's own key test failed (poor metric), so the reading rests on context and the sibling key; the 'about 91 %' counts probable words, the sure-only share is about 82 %."
     }
    }
   ],

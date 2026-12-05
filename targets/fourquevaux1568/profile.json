@@ -132,7 +132,7 @@
   {
    "date": "2026-12-02",
    "kind": "reading",
-   "what": "Raw decode of the test portion against Douais's words: 417 words, 277 exact, 117 half or more, 23 missed: 94.5 % by sense on the pre-registered portion (98 % on its first 920 letters, a post-hoc split not used for the status).",
+   "what": "Raw decode of the test portion against Douais's words: 417 words, 277 exact (66.4 % sure), 117 half or more (probable at best), 23 missed: 94.5 % by sense on the pre-registered portion (98 % on its first 920 letters, a post-hoc split not used for the status).",
    "result": "partial",
    "technique": [
     "plaintext matching"
@@ -158,10 +158,10 @@
    "file": "dudout/RESULTAT-v2.md",
    "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): character agreement 0.874 on 1,852 new signs vs best of 200 permuted keys 0.309 (margins 0.024 over 0.85 and 0.566 over the controls). A first test (v1, 0.800) failed and is kept in dudout/."
   },
-  "fraction_read": 0.945,
+  "fraction_read": 0.664,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/MOTS-POSTHOC-v2.txt: 417 words of the pre-registered test portion, 277 exact + 117 with half or more letters right = 394 read by sense; 23 missed. Raw decode, nothing retouched. Corrected 3 Dec 2026: the script counted two isolated semicolons as missed words (first count 419 / 25 / 94.0 %).",
+  "fraction_read_source": "dudout/MOTS-POSTHOC-v2.txt: 417 words of the pre-registered test portion; 277 exact (sure) = 66.4 %, the only figure counted as read (rule of 19 Nov; 284/417 = 68.1 % with the blind plate's u/v labels, a second figure). 117 more words have half or more of their letters right (probable at best) and 23 are missed: the contributor's 394/417 = 94.5 % 'by sense' counts the half-right words and is not used for the status. Raw decode, nothing retouched. Corrected 3 Dec 2026: the script counted two isolated semicolons as missed words (first count 419 / 25 / 94.0 %).",
   "key_file": "dudout/KEY-v2.json",
   "gaps": [
    {
@@ -190,16 +190,16 @@
     "translation": "reading.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.945,
-    "summary": "Charles IX tells Philip II that his peace talks with the Huguenots after the Surprise de Meaux and the siege of Paris were a feint to gain time, arm the Catholics and keep the German Protestant princes from helping the rebels.",
-    "note": "Plaintext existing (Douais 1897 no. LXXIII). 94.5 % of the words read by sense on the pre-registered test portion (394/417; 277 exact), under the 95 % rule. A blind sign plate confirmed a Zh/Z labelling drift at the end of p. 2; corrected, it gives 284 exact words but still 23 misses (94.5 %), which come from nomenclator codes unseen in training.",
+    "read_share": 0.664,
+    "summary": "Charles IX explains, for Philip II's benefit (Fourquevaux is to present it to him), that his peace talks with the Huguenots after the Surprise de Meaux and the siege of Paris were a feint to gain time, arm the Catholics and keep the German Protestant princes from helping the rebels.",
+    "note": "Plaintext existing (Douais 1897 no. LXXIII). 66.4 % of the words exact (277/417, sure) on the pre-registered test portion; 94.5 % (394/417) if the 117 half-right words are counted as read by sense, which the 19 Nov rule does not allow. A blind sign plate confirmed a Zh/Z labelling drift at the end of p. 2; corrected, it gives 284 exact words but still 23 misses (94.5 %), which come from nomenclator codes unseen in training.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 12)",
      "reader_kind": "model",
-     "independent": false,
-     "date": "2026-12-02",
-     "note": "Raw decode read as French sentences against Douais's printed text, 2 Dec 2026: fluent to 'en paix et tranquilite', then broken words where Zh stands for u/v. Recorded by the agent that wrote the folder; not independent. The other maintainer may regrade."
+     "independent": true,
+     "date": "2026-12-05",
+     "note": "Read the raw decode DECODE-TEST-v2.txt against the printed text (REF-V2.txt) and the word table MOTS-POSTHOC-v2.txt. The first 920 letters read as French sentences (conspirateurs armez, siege of Paris, 'en paix et tranquilite'); after that, the u/v sign decoded as ff and a few unseen nomenclator codes break words ('pfblier', 'qfofilz'), so the page reads in places only with the printed text beside it. 277/417 words exact; 117 half-right words are probable at best. The 1,852-sign key test (0.874 vs 0.309) is sound. The plaintext was already known, so this grades the decode, not a new text."
     }
    }
   ],
@@ -230,6 +230,6 @@
    }
   ],
   "provenance": "mixed",
-  "notes": "No new text is claimed: the plaintext is printed and kept in clear with the piece. What is new is the key of this Charles IX-Fourquevaux cipher, validated on held-out text. Status read in part: 94.5 % by sense on the pre-registered portion. No images: the Château de Pau photographs are for private study."
+  "notes": "No new text is claimed: the plaintext is printed and kept in clear with the piece. What is new is the key of this Charles IX-Fourquevaux cipher, validated on held-out text. Status read in part: 277/417 words exact (66.4 % sure; 94.5 % if half-right words are counted by sense) on the pre-registered portion. No images: the Château de Pau photographs are for private study."
  }
 }

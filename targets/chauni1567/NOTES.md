@@ -1,6 +1,6 @@
 # Informer's report "advertissement donné par Chauni", September 1567: a slow-poisoning plot overheard at an inn (Château de Pau, P.65.27.1)
 
-Status: read in part (Brice Dudout, 2 Dec 2026; about 91 % of about 277 cipher words read by sense, under the 95 % rule; the letter's own pre-registered key test failed; values from the family key validated on fourquevaux1568, read-only).
+Status: read in part (Brice Dudout, 2 Dec 2026; about 82 % of about 277 cipher words sure (228), about 91 % with the 21 probable words and counted by hand, under the 95 % rule; the letter's own pre-registered key test failed; values from the family key validated on fourquevaux1568, read-only).
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Musée national et domaine du château de Pau; photographs B. Lécussan.** The photographs were sent for private
@@ -73,8 +73,7 @@ There is no unused portion of this letter left, so the letter cannot test a key 
 family key validated on fourquevaux1568.
 
 ## Reading (`reading.md`)
-About 277 cipher words, about 24 unresolved: **about 91 % read by sense** (about 253/277, 91.3 %, counted by hand, not measured), under the
-95 % rule, so **read in part**. The block R33-R43 (about 700 letters) reads at about 97 %, but it was not fixed in
+About 277 cipher words, about 24 unresolved. The contributor's hand count is **about 91 % read by sense** (about 253/277), which includes the probable words (the Fable proposals among them). **Sure words only** (rule of 19 Nov; round 12 review, 5 Dec 2026): a script run on the "French, as read" section of `reading.md` (clear « » passages and remarks removed) finds 228 words outside { } and ‹ ›, 21 in { } (probable) and 12 ‹› groups, so 228/277 = **about 82 %** sure (the 228 still hold a few [restored] words, about five); under the 95 % rule, so **read in part**. The probable words are holes in the sense of the 19 Nov rule. The block R33-R43 (about 700 letters) reads at about 97 %, but it was not fixed in
 advance and is not used for the status.
 
 ## Transcription doubts
@@ -118,6 +117,9 @@ advance and is not used for the status.
 - No held-out text left to test a key on this letter - blocker: too-short; only another piece of the same cipher with a
   clear would allow it.
 
+- Conditions of use of the images: the museum sent the photographs "for private study"; whether that covers reading them with an AI assistant, including the verso cut-outs sent to the Fable pass, was asked of the contributor on 3 Dec and not answered by 5 Dec (CONTRIBUTING, conditions of use). No image is in the repository.
+- The five probable Fable readings of V04-V07 were not re-read by a person on the photographs: owed by the contributor.
+
 ## Escalation
 - [x] siblings: fourquevaux1568 (same cipher family) validated and used.
 - [x] clear-pages: the clear passages of the letter frame every cipher passage and were used for context.
@@ -125,6 +127,9 @@ advance and is not used for the status.
 - [x] print: Bulletin no. 30 (1966), p. 22: clear quoted, cipher not read.
 - [x] key-rebuild: KEY-v1 built on the recto, tested once on the verso (failed, poorly discriminating metric, declared).
 - [n/a] retry: the verso is spent; no fresh portion in this letter.
+
+## Files added at the round-12 review (5 Dec 2026), not the contributor's
+Asked on 3 Dec and not supplied by the contributor, so derived mechanically from frozen files: `dudout/KEY-FAMILY-v2.json` (KEY-v1, unchanged, plus the five family values of `family-mapping.md`: t = y, inf = b, # = z, 2pt = par, q = faict), `dudout/tools/decode_family.py` and `dudout/DECODE-FAMILY-v2.txt`, the unedited decode of the frozen `RELEVE.txt` with that key, sign by sign, clear passages skipped, unknown signs `#`. It is the raw decode before the re-reading (`RELEVE-BIS`, sign plate, hand corrections), so it differs from `reading.md` where those were applied. It is a read-only reconstruction, not a new measure.
 
 ## Credits
 Musée national et domaine du château de Pau; photographs B. Lécussan (the museum also sent its 1966 bulletin and
