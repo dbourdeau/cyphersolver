@@ -6016,6 +6016,14 @@
    "note": "alphabet of 21 letters plus homophones, nulls and 14 probable nomenclator codes recovered from the cipher transcription of BL Cotton Caligula C III f. 474 by an AI reading; found afterwards to agree with Tomokiyo's Norfolk Cipher key on all 21 letters. targets/ross1570/key.tsv."
   },
   {
+   "id": "k-chauni1567-family-v2",
+   "label": "Chauni's cipher, Pau P.65.27.1, 1567 (Fourquevaux family signs, KEY-v1 plus five family values)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout with Claude Opus 5.5 agents (KEY-v1); the five family values added at the maintainer review",
+   "year": 1567,
+   "note": "Homophonic symbol substitution of 62 labels, KEY-v1 (44 entries, built on the recto from the Fourquevaux 1568 family and the clear context, frozen) plus five values taken by shape from the Fourquevaux 1568 key v2 (t = y, inf = b, # = z, 2pt = par, q = faict). The letter's own pre-registered test failed (lexical cover 0.873 against a best control of 0.787, margin not reached; the metric was poorly chosen) and no held-out text is left in the letter; the values rest on the sibling key, which passed its own test. targets/chauni1567/dudout/KEY-FAMILY-v2.json."
+  },
+  {
    "id": "k-oginski-card54",
    "label": "The royal cabinet's key card N. 54 for Ogi\u0144ski at Vienna and Burzy\u0144ski in England and Holland, 1772 (AGAD ZbPop 454)",
    "kind": "archive key",
@@ -9834,6 +9842,12 @@
    "note": "1,091 of 1,421 characters sure (76.8 %); validated once against the contemporary clear copy f. 102 (M 0.8615, best control 0.0615); nomenclator probable only"
   },
   {
+   "key": "k-chauni1567-family-v2",
+   "target": "chauni1567",
+   "how": "rebuilt from",
+   "note": "KEY-v1 built on the recto, then read with the values of the sibling Fourquevaux 1568 key v2 (31 signs with the same value, five added); about 82 % of the cipher words sure; the letter's own test failed, the family key's passed"
+  },
+  {
    "key": "k-oginski-card54",
    "target": "oginski1772",
    "how": "partial",
@@ -11518,6 +11532,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ross1570-f474"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chauni1567-family-v2"
   },
   {
    "source": "s-cyphersolver",
