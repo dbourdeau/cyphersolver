@@ -114,7 +114,8 @@ groups.
 
 ## Remaining gaps
 - No reading that builds sentences, so no read share (fraction_read "unknown"); 7 of 8 held-out letters fail. Blocker: none (blind second transcription of T3-1 and T3-2, key_v4 on fresh held-out letters, then a reading counted by words).
-- The French p.l.r. series (scans ~4-158, 285-294) has no key. The French tables in ZbPop 453/454 were checked at full size on seven scans and as thumbnails on the rest. Blocker: key not found.
+- The French p.l.r. series (scans ~4-158, 285-294): KEY_FR_v1 reads one block (s70R, in part, with holes and context guesses). s76L, s98R and s289L fail their gate, and the person codes 6007, 6031, 6133 and the words 2221, 2223 are unvalued. The ZbPop 453/454 French tables were checked at full size on seven scans only. Blocker: none for a second key round on training scans; an outside key (cabinet French cipher card) is not located.
+- s70R reading: 13 transcription doubts settled on the image by an AI reader, one open (c06 L2 "841?"); the order of the slip and the lower sheet is uncertain. Blocker: none (a second reader, a person to check the images).
 - Key: key_v4 has 296 P and 31 N entries. The second copy (folios 31-35) now covers the torn fold and 1133-1350; 995-1132 and places 4125-4255 are not yet compared against it.
 - The contemporary clear copies implied by the unit title are not located. Blocker: archive search outside the scans (AKP, Czartoryski Library).
 - No person has checked anything. Image login test not done.
@@ -123,7 +124,7 @@ groups.
 
 ## Escalation
 - Done: sibling key cards (ZbPop 444-454 and 453 checked), the Spa and Petersburg keys tried, key re-read at full size, three held-out rounds.
-- Next: a blind second transcription of T3-1 and T3-2; a human check by Malcolm McBratney; locate the cabinet's clear copies; search other AGAD fonds for the French p.l.r. key.
+- Next: a second key round for the French series on training scans, then fresh held-out blocks; a blind second transcription of T3-1 and T3-2; a human check by Malcolm McBratney; locate the cabinet's clear copies; search other AGAD fonds for the French p.l.r. key.
 
 ## Files
 transcription/ (frozen transcriptions; freezes and timestamp tokens in timestamps/), key/ (KEY.tsv = key_v3; earlier versions, change lists, key-page transcriptions and notes), code/ (decoder, control, scorer; portable/ re-runs TEST3), results/ (ledgers, controls, fit tests), judge/round1-3 (packets and judge outputs), prereg/, reading/READING_T3-1.md, PRIOR_ART.md, IMAGE_ACCESS.md, RUN_RECORD.tsv, profile.json.
@@ -170,3 +171,6 @@ Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7), PR #1245. Ch
 s208R as "not read" and the Status line are kept; `fraction_read` is "unknown"; 1 + 5 + 1 + 1 = 8 letters. The PR files the
 other five letters and the class as "not read" too (extent "none" on the two Polish series); accepted, because no letter has
 a reading that builds sentences (only T3-1 passes the judge, and its reading file covers 120 groups with holes).
+
+## Maintainer review (round 11, 5 Dec 2026)
+Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11), PRs #1294 and #1295 (integrated in number order, one author commit each). Checked: only targets/oginski1772 is touched; the French part is a separate pre-registered test (frozen key, #1023 order); the s70R reading is grade B (coherent in outline, many holes and context guesses, written after the test), document state "read in part". `outcome.class` is "read in part" for the French p.l.r. s70R alone; the Polish series stays not read and fraction_read stays "unknown". `outcome.method` now names the part that reads (key recovered from ciphertext-only; the ZbPop 453 word list was a disclosed crib on training data). Whether the key counts as ciphertext-only despite that crib is for the paper's reviewers. No person has checked the images.

@@ -651,8 +651,8 @@
  "outcome": {
   "class": "read in part",
   "key": "partial",
-  "method": "read after matching with key from external sources",
-  "method_basis": "The cabinet key card ZbPop 454 (1772) was matched to the Polish series of ZbPop 317 and transcribed. 1 of 8 held-out letters passes (T3-1, 78/107 = 72.9% strict by a blind judge, controls rank 1); the other seven fail (five under the 65% line, T3-2 on a control, T3-3 a French-series letter). key_v3, the key of the passing test, made 58 changes, 11 of them promotions from use in letters already spent, including the TEST2 letters. The text does not read yet: no letter has a reading that builds sentences at the bar and no read share is measured. French p.l.r. series (plr/, 5 Dec 2026): a key recovered from the ciphertext (one-part code of about 1,100 values, with the No I word list ZbPop 453 used as a crib on training data) reads 1 of 4 held-out blocks at the pre-registered gate: s70R (No 32, 8 Aug 1772) at 112/120 = 93.3% strict with J rank 1 at both seeds, a reading that builds sentences. The other three blocks fail.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The only passage that reads is s70R of the French p.l.r. series (plr/): a one-part code of 1,088 values recovered from training scans only, frozen before the test; the No I word list ZbPop 453 was used as a crib on training data (disclosed). 1 of 4 held-out blocks passes: s70R 112/120 = 93.3% strict, J rank 1 at both seeds; s76L, s98R and s289L fail. The reading of s70R (read in part, grade B) was written after the test and has holes and context guesses. The Polish series (p.l.m., 1772 and 1774) keeps its own method, read after matching with key from external sources (ZbPop 454 key card), and is not read: 1 of 8 held-out letters passes, no reading builds sentences. No read share is measured (fraction_read unknown).",
   "parts": [
    {
     "label": "Polish p.l.m. series 1772",
@@ -712,6 +712,12 @@
     "role": "verification",
     "note": "independent check of 21 codes of the key card (of 1,652) in PR #1228, not a check of the reading: 11 entries confirmed (a 44-47, ą 49-51, b 52-54, c 55-57, d 59-60, ba 200, ca 223, ka 306, ne 360, Duchowni 1133, dziękuię W.K.Mci 1145) and the null ranges; card number 54; pointed out the second copy at folios 31-35",
     "date": "2026-12-04"
+   },
+   {
+    "who": "mcbratney",
+    "role": "solution",
+    "note": "French p.l.r. series: key recovered from the ciphertext (KEY_FR_v1, frozen before the test), held-out test H1 (s70R passes), reading of s70R, with Claude agents (PR #1294, #1295)",
+    "date": "2026-12-05"
    }
   ],
   "validation": {
@@ -738,7 +744,14 @@
     "translation": "plr/reading/READING_s70R.md",
     "state": "read in part",
     "language": "fr",
-    "note": "Reading written after the H1 test was scored (Malcolm, 5 Dec 2026), so it carries no test weight. Supplied letters [abc], context values [?word], holes [...], unvalued codes [6031]."
+    "note": "Reading written after the H1 test was scored (Malcolm, 5 Dec 2026), so it carries no test weight. Supplied letters [abc], context values [?word], holes [...], unvalued codes [6031].",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11)",
+     "reader_kind": "model",
+     "date": "2026-12-05",
+     "note": "Read plr/reading/READING_s70R.md as French sentences against DECODE_s70R_slip.tsv. The main thread is coherent: the salt mines (Wieliczka, Bochnia) to be restored to the King, a talk with the unnamed [6031] who pleads orders from his court, Kaunitz, Russia, the Confederates. It is not read to the bar: about 85 of 135 sentences are clean by the contributor's own count (the checker finds 41% by its lexicon), many words are context guesses [?...], several codes have no value ([6031], [6133], [6007], [2221], [2223]), and the numbered conclusions 3 and 4 are partly garbled. The lower-sheet fragments and the order of slip and lower sheet are uncertain. Only the 120-entry window carries blind-test weight; the reading was written after the test."
+    }
    }
   ]
  }
