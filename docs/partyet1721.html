@@ -76,7 +76,7 @@
   <dt>The cipher</dt><dd>The Cadiz consulate&rsquo;s numerical table, 1 to 465 in alphabetical order, with syllables first and then words for each initial. Code words are underlined in the dispatch.</dd>
   <dt>How it was deciphered</dt><dd>The table was rebuilt only from the interlinear decipherments of five neighbouring Partyet letters, frozen, and checked on held-out glossed letters of January and February 1721: about 235 numbers covered and no disagreement.</dd>
   <dt>What it says</dt><dd>&ldquo;On dit que ce dernier n&rsquo;agit pas comme il le devroit pour le bien du service&rdquo;: someone is said not to act as he should for the good of the service, and this is to be decided shortly, both sides having written to Madrid.</dd>
-  <dt>Still open</dt><dd>Two endings are lost in the binding (<em>dernie[r]</em>, <em>d&eacute;ci[d&eacute;]</em>), and it is not settled whom &ldquo;the latter&rdquo; names. AI agents transcribed the passage from the Archives nationales image; no person has compared the transcription with the image.</dd>
+  <dt>Still open</dt><dd>Two endings are lost in the binding (<em>dernie[r]</em>, <em>d&eacute;ci[d&eacute;]</em>), at least one further group is hidden in the binding and not transcribed, and it is not settled whom &ldquo;the latter&rdquo; names. AI agents transcribed the passage from the Archives nationales image; no person has compared the transcription with the image.</dd>
   <dt>Credit</dt><dd>Brice Dudout rebuilt the table, read the passage and ran the checks, working with Claude Opus 5.5 agents.</dd>
 </dl>
 </div>
@@ -97,6 +97,9 @@
 <ul>
 <li>Of 35 words, 33 are certain and two are probable: <em>dernie[r]</em>, whose last number is lost in the binding, and <em>d&eacute;ci[d&eacute;]</em>, cut at the edge of the binding.</li>
 <li>Group 392 (<em>service</em>) is now attested in three other glossed letters.</li>
+<li>Group count (issue #938, 1 December 2026; the author&rsquo;s count, with Claude, no person re-read the image for it). The transcription has 78 positions: 77 legible groups and the damaged <em>4?</em> at the end of line 1 (42 or 44; the end of the line is lost in the binding). At least one more group is hidden in the binding after 141.96 at the end of line 3 and is not transcribed, so neither figure counts it: both describe the groups visible on the image, not the whole passage. The maintainer&rsquo;s label for the check of the table is &ldquo;68 of 77 legible, damaged group apart&rdquo;: a damaged group cannot be checked, so it stays out of the denominator.</li>
+<li>The author&rsquo;s breakdown of the 9 legible groups outside exact passages (the 4 legible groups of <em>dernie[r]</em>, the 2 of <em>d&eacute;ci[d&eacute;]</em> whose ending is supplied, and 212, 106 and 392) is his claim, not our replay. The last three are in the published <code>key.tsv</code> but not in the table frozen on 28 October (<code>key_v1.tsv</code>, not in the repository); with the published key he expects 71 of 78. Which key the 68/78 replay used is not recorded in the repository.</li>
+<li>The replay and Lean proof proposed in the issue (<code>tools/replay_proof/</code>, <code>verify_all.py</code>) are not in the repository, so no proof is claimed. Whether the segmentation is unique has not been tested.</li>
 <li>The transcription was made by AI from the Archives nationales images and was not checked by a person against them here.</li>
 </ul>
 
