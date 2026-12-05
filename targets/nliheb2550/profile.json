@@ -230,6 +230,16 @@
    ],
    "what": "Internet Archive search for Hebrew-English lexicons 1750-1860; OCR grepped for the leaf 4 glosses. Samuel Pike's Compendious Hebrew Lexicon (1766; 1811 printing) has the alef roots in the same order with close senses; Frey 1839, Parkhurst 1813 and Gibbs 1827 do not match the order.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Sign-by-sign transcription of leaf 4 and leaves 5-6 (172 rows) by parallel LLM agents from enlarged IIIF crops, with Pike as expected order; openings FL79716128-131 gave all-doubtful skeletons and were discarded.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -251,14 +261,19 @@
   "notes": "In progress. The figure covers one page of about seventy. Leaves 5-36 are not transcribed and nothing outside the session blocks them.",
   "gaps": [
    {
-    "item": "leaves 5-36 (32 openings of the lexicon)",
-    "blocker": "not-attempted",
-    "detail": "Only leaf 14 was opened; none transcribed."
+    "item": "leaves 5-6 (FL79716126, FL79716127), transcribed in tr/, not decoded or counted",
+    "blocker": "open-codes",
+    "detail": "137 rows, 23 sure, 75 likely, 39 doubtful; a/i and u/v/w not separated."
    },
    {
-    "item": "leaf 4, right page",
+    "item": "leaves 7-10 (FL79716128-131)",
+    "blocker": "illegible",
+    "detail": "Two first-pass transcriptions had every row doubtful: taped patch, show-through, fast cursive."
+   },
+   {
+    "item": "leaves 11-36 (FL79716132-161)",
     "blocker": "not-attempted",
-    "detail": "Not read."
+    "detail": "No transcription."
    },
    {
     "item": "leaf 4, left page, 35 unread and 13 doubtful words of 110",
