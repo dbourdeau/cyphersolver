@@ -1,0 +1,21 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person.
+# HELDOUT_H1 v1.0 5Dec2026: held-out draw under PREREG_H1 v1.0 s2 and DEPARTURE_H1_D1 v1.0. Walk order WALK_ORDER_H1.tsv (seed 20261205).
+# Interpretation applied to every side: "at least 120 legible groups" = at least 10 full lines (allowing for nulls, so that 120 non-null groups exist); a side's block is its first top-layer block from the top that meets this.
+# Sheet identity: blockmatch.py (1/4 scale NCC, threshold 0.60), template boxes listed; match tables in match/.
+section	rank	side	decision	reason	template (scan x0,y0,x1,y1)	scans showing the sheet (NCC>=0.60)
+walk	1	s128R	passed over	sheet SEEN: while checking sheet identity I viewed a half-scale crop of this sheet's first lines (s128, s108, s105, s110) in which digits were legible; to keep the held-out text unseen by the key builder, this sheet and the slips seen on s105R and s108R are treated as seen and are NOT held out (breach of the no-reading rule, recorded here)	s128 1800,115,3000,180	s105-s129 (25 scans)
+walk	2	s55R	passed over	sheet SEEN: the Nro 22 sheet of s60 (upstream FIT_TEST)	s60 1780,150,3000,215	s49-s64
+walk	3	s105R	passed over	top slip SEEN in the s128 comparison crop (see rank 1)	-	-
+walk	4	s18R	passed over	header "Annexe od JPa Ogińskiego do listu No de 27 Marty 1772" (Polish-language annex header, D1 item 4)	-	-
+walk	5	s14L	passed over	about 8 full lines plus a short last line: under 10 full lines	-	-
+walk	6	s98R	HELD OUT 1	"No 40 p.l.r. Vienne ce 28 Septembre 1772, reçue le 5 Octobre par Mr Badeni"; block about 26 lines	s98 1800,215,3000,330	s90-s101 (12 scans; next best 0.49)
+walk	7	s121R	passed over	top sheet is the rank-1 sheet (seen)	-	-
+walk	8	s70R	HELD OUT 2	top block: cipher slip below the "No 32 Vienne ce 8 Août 1772" header strip (the header strip itself is on s69-s84, but the cipher slip under it is on s70 only); about 22 lines	s70 1800,205,3000,320; s70 1800,340,3000,440	s70 only (next best 0.39 and 0.42)
+walk	9	s118R	passed over	top sheet is the rank-1 sheet (seen)	-	-
+walk	10	s76L	HELD OUT 3	lower block of the left page (the upper block is under 10 lines); about 27 lines, headerless continuation in scans 5-158	s76 500,1030,1700,1125	s76 only (next best 0.42)
+walk	11	s130L	not judged	slot 4 reserved for 1774: s289L (rank 13) qualifies before rank 30	-	-
+walk	12	s18L	not judged	slot 4 reserved for 1774 (as rank 11)	-	-
+walk	13	s289L	HELD OUT 4 (1774)	left-page block, about 12 dense lines, headerless continuation in scans 285-294	s289 540,1035,1780,1180	s289 only (next best 0.40)
+excluded	-	-	-	scans excluded whole from all key work	-	70 76 90 91 92 93 94 95 96 97 98 99 100 101 289
+md5	-	s98 s70 s76 s289	-	scan image md5 in that order: d122b20d5c8b55459df12c2a436c3a9d 253a9911aa5a632bd1c50c6e1cd84fd3 d33458d94bfa9df71d426432c55bf541 51074bc643201cddfe29516932de8f43 	-	-
+disclosure	-	-	-	the s98R header crop (y 80-190) clipped the tops of the first cipher line at its lower edge; no group was recorded from it. No other held-out line was viewed at a legible scale.	-	-

@@ -85,7 +85,7 @@
     "from": "Vienna",
     "to": "Warsaw"
    },
-   "language": "unknown",
+   "language": "French",
    "pages": 1,
    "cleartext_in_document": "none",
    "plaintext": {
@@ -282,6 +282,146 @@
     "image_quality": "poor",
     "notes": "TEST2 E: judge 42/109 = 38.5%, failed; hand B. measured by docs/_check_profile.py --measure --digits --drop-first (counts digits in clear text too)"
    }
+  },
+  {
+   "id": "zbpop317-s70R",
+   "read": "read in part",
+   "shelfmark": "AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, scan 70 right (French p.l.r. series; \"No 32 Vienne ce 8 Août 1772\" header strip above the cipher slip; slip on scan 70 only)",
+   "date": "8 Aug 1772 (No 32)",
+   "year": 1772,
+   "country": "Austria",
+   "route": "Ogiński -> the King (p.l.r. series)",
+   "places": {
+    "from": "Vienna",
+    "to": "Warsaw"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy located (plr/PRIOR_ART.md)."
+   },
+   "length": {
+    "tokens": 601,
+    "distinct": 288,
+    "unit": "code groups",
+    "measured": true,
+    "file": "plr/transcription_h1/CONSENSUS_H1_s70R.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGAD szukajwarchiwach scans (_max, 3500 px), cropped by the frozen plr/freeze/freeze6/test_chunker.py; images not reproduced, see IMAGE_ACCESS.md",
+    "image_quality": "fair",
+    "notes": "Held-out block of PREREG_H1 (plr/), read blind by two readers; only groups both agree on are kept (N? otherwise). PASSED: blind judge 112/120 = 93.3% strict; J 1.000, rank 1 at seeds 20261112 and 7. Reader A/B consensus: 605 groups agreed, 61 not (judged N). measured by docs/_check_profile.py --measure --digits --drop-first"
+   }
+  },
+  {
+   "id": "zbpop317-s76L",
+   "read": "not read",
+   "shelfmark": "AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, scan 76 left (French p.l.r. series; lower block of the left page, scan 76 only)",
+   "date": "1772 (headerless continuation)",
+   "year": 1772,
+   "country": "Austria",
+   "route": "Ogiński -> the King (p.l.r. series)",
+   "places": {
+    "from": "Vienna",
+    "to": "Warsaw"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy located (plr/PRIOR_ART.md)."
+   },
+   "length": {
+    "tokens": 480,
+    "distinct": 244,
+    "unit": "code groups",
+    "measured": true,
+    "file": "plr/transcription_h1/CONSENSUS_H1_s76L.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGAD szukajwarchiwach scans (_max, 3500 px), cropped by the frozen plr/freeze/freeze6/test_chunker.py; images not reproduced, see IMAGE_ACCESS.md",
+    "image_quality": "fair",
+    "notes": "Held-out block of PREREG_H1 (plr/), read blind by two readers; only groups both agree on are kept (N? otherwise). failed on J: judge 95/120 = 79.2% strict; J 0.989, ranks 246 and 285. Consensus 481 agreed, 9 not. measured by docs/_check_profile.py --measure --digits --drop-first"
+   }
+  },
+  {
+   "id": "zbpop317-s98R",
+   "read": "not read",
+   "shelfmark": "AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, scan 98 right (French p.l.r. series; \"No 40 p.l.r. Vienne ce 28 Septembre 1772\"; sheet on scans 90-101)",
+   "date": "28 Sep 1772 (No 40; received 5 Oct)",
+   "year": 1772,
+   "country": "Austria",
+   "route": "Ogiński -> the King (p.l.r. series)",
+   "places": {
+    "from": "Vienna",
+    "to": "Warsaw"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy located (plr/PRIOR_ART.md)."
+   },
+   "length": {
+    "tokens": 540,
+    "distinct": 293,
+    "unit": "code groups",
+    "measured": true,
+    "file": "plr/transcription_h1/CONSENSUS_H1_s98R.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGAD szukajwarchiwach scans (_max, 3500 px), cropped by the frozen plr/freeze/freeze6/test_chunker.py; images not reproduced, see IMAGE_ACCESS.md",
+    "image_quality": "poor",
+    "notes": "Held-out block of PREREG_H1 (plr/), read blind by two readers; only groups both agree on are kept (N? otherwise). failed: judge 71/120 = 59.2%; J 0.987, ranks 189 and 228. Consensus 546 agreed, 47 not; faint low-resolution crop. measured by docs/_check_profile.py --measure --digits --drop-first"
+   }
+  },
+  {
+   "id": "zbpop317-s289L",
+   "read": "not read",
+   "shelfmark": "AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, scan 289 left (French p.l.r. series; left-page block, scan 289 only)",
+   "date": "1774 (headerless continuation)",
+   "year": 1774,
+   "country": "Austria",
+   "route": "Ogiński -> the King (p.l.r. series)",
+   "places": {
+    "from": "Vienna",
+    "to": "Warsaw"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy located (plr/PRIOR_ART.md)."
+   },
+   "length": {
+    "tokens": 179,
+    "distinct": 111,
+    "unit": "code groups",
+    "measured": true,
+    "file": "plr/transcription_h1/CONSENSUS_H1_s289L.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGAD szukajwarchiwach scans (_max, 3500 px), cropped by the frozen plr/freeze/freeze6/test_chunker.py; images not reproduced, see IMAGE_ACCESS.md",
+    "image_quality": "poor",
+    "notes": "Held-out block of PREREG_H1 (plr/), read blind by two readers; only groups both agree on are kept (N? otherwise). failed: judge 74/120 = 61.7%; J 0.976, ranks 2335 and 2394. Consensus 179 agreed, 9 not; small dense crop cutting the line ends. measured by docs/_check_profile.py --measure --digits --drop-first"
+   }
   }
  ],
  "system": {
@@ -459,13 +599,60 @@
    "kind": "verification",
    "what": "Maintainer review (round 7), PR #1245, by Claude (AI agent) for Daniel Bourdeau: checked that the three letters of the round-6 ruling (s163R, s164R, s208R) stay 'not read' and Status stays 'in progress'; that fraction_read is 'unknown' (the 0.729 was one letter's judge share); that the 1-of-8 count adds up (1 pass, 5 under the line, T3-2 control fail, T3-3 French series). The PR also files the other five letters and the class as 'not read' (extent 'none' on the Polish series); accepted as the stricter filing, since no letter has a reading that builds sentences.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "what": "Prior art for the French p.l.r. series (plr/PRIOR_ART.md): no key, decipherment or published reading found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "PREREG_H1 frozen, stamped and posted on #1023 before any key work (comment 7430470102); four held-out blocks drawn by a seeded walk (HELDOUT_H1.tsv; scans 70, 76, 90-101 and 289 excluded whole). Departures D1-D4 posted before the steps they change (comments 7431883677, 7433932560).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "About 40,000 training groups read from line-strip crops by audited Fable readers over four batches (plr/transcription_train/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis",
+    "key-structure hypothesis",
+    "crib testing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Audited Fable solver rounds F1-F3, G1-G5, H1-H5, K1-K5, L1-L3 on training data only: one-part code (10-67 letters, 101-198 syllables, 500-999 and 2000-3299 one alphabetical word list, 5000s places, 6000s persons); a digit after a word code strikes that many letters from its end; codes ending in 0 are nulls. No I word list (ZbPop 453) used as a crib.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "control",
+   "what": "Four held-back training windows scored by fresh blind judges as the key grew: KEY_r7 75.0/95.0/90.8/89.2% strict (plr/freeze/freeze6/CONTROLS_RESULTS.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Single blind test, run once after the freeze: readers A and B per block, consensus, frozen decode, one blind judge on the 4 x 120 decoded values, J with 5,000 shuffles at seeds 20261112 and 7. s70R passes (93.3%, J rank 1/1); s76L 79.2% fails J (246/285); s98R 59.2% and s289L 61.7% fail. Result stamped and posted on #1023 (comment 7434015055).",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The cabinet key card ZbPop 454 (1772) was matched to the Polish series of ZbPop 317 and transcribed. 1 of 8 held-out letters passes (T3-1, 78/107 = 72.9% strict by a blind judge, controls rank 1); the other seven fail (five under the 65% line, T3-2 on a control, T3-3 a French-series letter). key_v3, the key of the passing test, made 58 changes, 11 of them promotions from use in letters already spent, including the TEST2 letters. The text does not read yet: no letter has a reading that builds sentences at the bar and no read share is measured.",
+  "method_basis": "The cabinet key card ZbPop 454 (1772) was matched to the Polish series of ZbPop 317 and transcribed. 1 of 8 held-out letters passes (T3-1, 78/107 = 72.9% strict by a blind judge, controls rank 1); the other seven fail (five under the 65% line, T3-2 on a control, T3-3 a French-series letter). key_v3, the key of the passing test, made 58 changes, 11 of them promotions from use in letters already spent, including the TEST2 letters. The text does not read yet: no letter has a reading that builds sentences at the bar and no read share is measured. French p.l.r. series (plr/, 5 Dec 2026): a key recovered from the ciphertext (one-part code of about 1,100 values, with the No I word list ZbPop 453 used as a crib on training data) reads 1 of 4 held-out blocks at the pre-registered gate: s70R (No 32, 8 Aug 1772) at 112/120 = 93.3% strict with J rank 1 at both seeds, a reading that builds sentences. The other three blocks fail.",
   "parts": [
    {
     "label": "Polish p.l.m. series 1772",
@@ -484,15 +671,16 @@
    {
     "label": "French p.l.r. series",
     "records": "scans ~4-158, 285-294",
-    "method": "not solved",
-    "extent": "none",
-    "basis": "no key found in ZbPop 445-454"
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "KEY_FR_v1 (1,088 codes) built from training scans only and frozen before the test (#1023 comment 7433932560); 1 of 4 held-out blocks passes (s70R, 93.3% strict, J rank 1 at both seeds); s76L 79.2% fails J; s98R and s289L fail (plr/test_h1/RESULT_H1_v1.0_5Dec2026.md)"
    }
   ],
   "first_break": "unpublished prior",
   "contribution": [
    "transcription",
-   "key extended or corrected"
+   "key extended or corrected",
+   "key recovered"
   ],
   "fraction_read_source": "none: no read share has been measured. The value filed until 4 Dec 2026, 0.729, was the blind judge's strict share on the first 107 non-null groups of one letter (letter F = T3-1, 78 S of 107; judge/round3/out/JUDGE_READING.md), not a read share of the target: the book has 323 scans and seven of the eight tested letters fail. The one reading file, reading/READING_T3-1.md, covers the first 120 groups of T3-1 with guesses and holes and has not been counted by words. The judge figure stays in validation and in the solution steps.",
   "fraction_read_unit": "words",
@@ -532,6 +720,6 @@
    "file": "results/test3/CONTROLS_J.txt",
    "notes": "Contributor's pre-registered held-out tests (not docs/_validate.py). Word-level control J (Staszic 1790 lexicon; words built across code values), 5,000 key and 5,000 ciphertext shuffles at seeds 20261112 and 7. TEST3: T3-1 real J 0.3110, rank 1 in all four runs (best shuffle 0.2953) and blind-judge strict 78/107 = 72.9%: pass. T3-2 ciphertext-shuffle rank 6: fail. T3-3 (French series) rank 5001: fail. TEST1 and TEST2 (five letters) failed the 65% line on the judge figure. Weak overall: one passing letter of eight tested."
   },
-  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1228 found that the class rested on fraction_read 0.729, one letter's judge share on 107 groups; fraction_read is now 'unknown'. Held-out result: 1 of 8 letters passes (T3-1 78/107 = 72.9%); s221R 60/110 = 54.5%, s160R 72/112 = 64.3%, s163R 59/109 = 54.1%, s164R 44/107 = 41.1%, s208R 42/109 = 38.5% fail the 65% line; T3-2 78/108 = 72.2% fails its ciphertext-shuffle control (rank 6); T3-3 0/28 (French series). Forking paths disclosed in NOTES.md. T3-1 without punctuation groups: 72.4% (NOTES.md). Since 4 Dec 2026 (second audit) both Polish parts carry extent 'none': the key is matched, the text does not read. 'independent verification' was dropped from verification: Brice Dudout's check covered 21 codes of the key card, not the reading; his credit says so. The envoy Andrzej Ignacy Ogiński is an inference, not sourced."
+  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1228 found that the class rested on fraction_read 0.729, one letter's judge share on 107 groups; fraction_read is now 'unknown'. Held-out result: 1 of 8 letters passes (T3-1 78/107 = 72.9%); s221R 60/110 = 54.5%, s160R 72/112 = 64.3%, s163R 59/109 = 54.1%, s164R 44/107 = 41.1%, s208R 42/109 = 38.5% fail the 65% line; T3-2 78/108 = 72.2% fails its ciphertext-shuffle control (rank 6); T3-3 0/28 (French series). Forking paths disclosed in NOTES.md. T3-1 without punctuation groups: 72.4% (NOTES.md). Since 4 Dec 2026 (second audit) both Polish parts carry extent 'none': the key is matched, the text does not read. 'independent verification' was dropped from verification: Brice Dudout's check covered 21 codes of the key card, not the reading; his credit says so. The envoy Andrzej Ignacy Ogiński is an inference, not sourced. Class \"read in part\" from 5 Dec 2026 rests on one French-series block (s70R) passing PREREG_H1; the Polish series is unchanged (extent none)."
  }
 }
