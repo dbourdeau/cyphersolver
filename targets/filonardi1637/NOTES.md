@@ -2,6 +2,8 @@
 
 Status: already solved, key UNVALIDATED (Brice Dudout, 2 Dec 2026). Every letter carries its contemporary decipherment, so the content is existing. Our key v2 FAILED its one pre-registered held-out test (character agreement 0.693 < 0.85; margin over the best of 200 controls +0.294 < +0.30). It is recorded as an **unvalidated reading**, at Brice Dudout's request. Reading sheet v3 (3 Dec 2026: key v2 plus the proposals of an independent reading by Fable, Anthropic API, and decoder v3; no new measure): **57.3 % of the cipher words are sure** (654/1,141; v2 55.6 %; spent f. 188: 60.5 %), under the 95 % rule. For reference only, sure + probable letters: 79.4 % (v2 72.8 %). System B (ff. 200-201r, 219-221r) is not read.
 
+Maintainer review (round 12, 5 Dec 2026): filed as **decoded, not read** (class `not read`, key work recorded, unvalidated). The sense of every letter comes from the contemporary decipherments pasted with it, not from a validated key, and 57.3 % of the cipher words are sure (probable words are holes). The conditions of use of the photographs are still unanswered (see Remaining gaps).
+
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Bibliothèque-musée Inguimbertine, Carpentras.** Working photographs were ordered from the library (order
 SBM/26.[261], received 2 Dec 2026, paid by Brice Dudout). The library's reuse form has not been signed, so **no image,
@@ -178,6 +180,17 @@ sure readings of the same hand; one boxed digit per question; no value or readin
 - System B (ff. 200-201r, 219-221r; decipherments probably on 201r and 221r) - blocker: not-attempted.
 - Decoder v3 done (3 Dec 2026, reading aid, not a test); left: 337 in "evento", 477 in "richiesta", 339 in
   "Cappelle Regie" - blocker: not-attempted.
+
+- Conditions of use of the Inguimbertine photographs (order SBM/26.[261]) - blocker: not-attempted. At the 4-day mark
+  (3 Dec 2026) the maintainer had asked, twice, for the conditions that came with the order and whether analysis with an
+  AI service falls within them (CONTRIBUTING, "Conditions of use of the images"), because 16 thumbnails of ff. 174r and
+  188r went to Fable by API while the reuse form is unsigned. No answer was given. No image is in the repository; until
+  the conditions are quoted, no page, image or further API run on these photographs.
+- DECODE and *Acta Nuntiaturae Polonae* XXV (a surviving key or a printed text would change the picture) - blocker:
+  not-attempted; DECODE to be searched by the maintainer before any write-up.
+- Local file paths (`/Users/...`, `/Volumes/...`) remain in frozen, hashed scripts and specs (`tools/segs.py`,
+  `tools/cvit.py`, `tools/v2/data.py`, `planche-0212/`); they were left unedited so that the stamped manifests still
+  verify. They point to files that are not in the repository.
 
 ## Escalation
 - [x] siblings: `ceva1632` (same Secretariat, 1632-34) checked; its key does not read system A as it is.
