@@ -1,0 +1,234 @@
+[
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "Issue #1193",
+    "href": "https://github.com/dbourdeau/cyphersolver/issues/1193"
+   },
+   {
+    "label": "Rigsarkivet Arkivalieronline (unit 261375)",
+    "href": "https://arkivalieronline.rigsarkivet.dk/"
+   }
+  ],
+  "year": 1660,
+  "date": "Jan-Feb 1660",
+  "title": "Danish Hague despatches 1660 in the K3 homophone/nomenclator system: letter B (452 groups) and two bare sheets, with letter A deciphered by a clear copy in the same unit",
+  "correspondents": "Danish German Chancery → envoys at The Hague (Otte Krag, Buchwaldt)",
+  "place": "Copenhagen → The Hague",
+  "language": "Danish / German",
+  "region": "Scandinavia",
+  "period": "1651-1700",
+  "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene 8-27, 'Akter og dokumenter vedr. det politiske forhold til Nederlandene 1660-1665' (Arkivalieronline unit 261375, epid 19852695, 431 images)",
+  "folio_note": "Letter B: no. 12, image 21 right, 40 lines, 452 groups, no clear copy. Slip: image 9 right. Page: image 22 left, 41 lines. Letter A (p. 11, images 7 right to 8) is EXISTING: its clear copy is image 5 right to 7 left, so it is not a lead; v022g is named by the finder as a fresh passage for a K4 test.",
+  "cls": "B",
+  "status": "Reported by Brice Dudout (issue #1193, 3 Dec 2026; AI agents, visual sieve); not seen here. Unit 261375 was in no catalogue entry, lead, target or coverage row before. System: homophones 1-99 for letters with every multiple of 5 a null, plus 3-4-digit codes from a roughly alphabetical nomenclator (acceptation 150 ... wilde 2023); same family as the Danish Hague key of 1659-60 (lead 3947) and Buchwaldt 1660 (unit 261380, PR #1163). Key K3 (about 70 homophone values and about 75 codes, built by aligning letter A with its clear copy). Three pre-registered tests, all FAIL on the 0.85 / +0.30 bar: image 8 right (0.723, +0.243), letter B (0.690 against a best control 0.438, +0.252; transcription frozen and timestamped by FreeTSA 3 Dec 2026 01:21:43 GMT, protocol 01:22:12 GMT) and unit 261383 images v358g, v360d, v361g, v365g (0.755 against 0.427, +0.329, bar 0.85 not reached; 4 of 4 glossed codes match K3). Post hoc, not claimed: letter B decodes to running Danish ('Kongen af Sverrig', 'freden med os ... fundament ... sluttet'); about 50 codes unknown. Letter B and those images are spent for testing; the finder's K3, transcriptions and protocol were not sent (the maintainer asked for a PR with them on 3 and 4 Dec).",
+  "why": "A Danish diplomatic system of 1659-60 whose key is largely rebuilt from a clear copy; letter B (452 groups) and two bare sheets are unread and the key needs about 50 codes more.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 3,
+  "verify": "Wait for the finder's PR (candidates, transcriptions of letters A and B, K3 with evidence counts, protocol and stamps); then test a K4 on a fresh passage (unit 261375 v022g) with the key frozen first (tools/holdout).",
+  "access": "online (Arkivalieronline)",
+  "needs_archive_scan": "no"
+ },
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "PARES record 3911018",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3911018"
+   }
+  ],
+  "year": 1617,
+  "date": "16 Nov 1617 - 1618/19",
+  "title": "Philip III to the 3rd Duke of Osuna, viceroy of Naples: three cipher letters, each with its decipherment of the time (and a second system of 1618/19)",
+  "correspondents": "Philip III → Pedro Girón, duque de Osuna",
+  "place": "Madrid / El Pardo → Naples",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1611-1650",
+  "shelfmark": "AHNOB, OSUNA, leg. 14 (PARES 3911018)",
+  "folio_note": "El Pardo 16 Nov 1617 (images 17-18, decipherment in margin and in the copy-book, images 95-96); Madrid 11 Apr 1618 (image 19, 'Descifrado' image 20 and copy-book 96); Madrid 21 Dec 1618 or 1619 (image 21, year to be checked, 'Descifrado' in the copy-book, image 97).",
+  "cls": "A",
+  "status": "EXISTING (reported by Brice Dudout, issue #1215 note 2): every cipher letter has its decipherment of the time in the file. System A (1617-18): syllabic nomenclator with reversed digraphs (ed = de, od = do), numbers 2-99 and three-digit codes (410 = Venecia), about 25 values; none of Añover 1610, K6A, K_OA1, K4b, K3 or K2 fits. System B (1618/19): groups zan, fen, gen, ven, san, gon, car, cor with numbers; not transcribed. Subjects: Sabbioneta, Princess of Stigliano, Mantua-Montferrat, Venice. Not checked here.",
+  "why": "Plain/cipher pairs for two royal systems of Philip III for Italy.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "verify": "Align the three cipher letters with their decipherments; transcribe system B.",
+  "access": "online (PARES)",
+  "needs_archive_scan": "no"
+ },
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "PARES record 3939341",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939341"
+   }
+  ],
+  "year": 1649,
+  "date": "11, 18 and 25 Dec 1649",
+  "title": "Count of Peñaranda to the Duke of the Infantado, Brussels, three cipher letters with decipherments of the time (key K2 of albornoz1648)",
+  "correspondents": "Gaspar de Bracamonte, conde de Peñaranda → duque del Infantado",
+  "place": "Brussels → Spain",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1611-1650",
+  "shelfmark": "AHNOB, OSUNA, Luque (PARES 3939341)",
+  "folio_note": "Three cipher letters (11, 18 and Christmas 1649); the 18 Dec letter concerns Innocent X's planned bull against the Peace of Westphalia.",
+  "cls": "A",
+  "status": "EXISTING (reported by Brice Dudout, issue #1215 note 4): the decipherment of the time is in the same file and the cipher is K2 of targets/albornoz1648 (the first passage of 11 Dec decodes mechanically with K2 + K2b). About 34 further values or codes can be read off the pairs (207 Señor, ran Rey, Vin V.E., 170 paz, l45 tra, l46 tre, 551 qua/qui ...), not frozen or validated. The four signs left open in albornoz1648 (74, underlined A, 124, X11) are not on the cipher pages (finder searched by eye). The same family probably covers catalogue 730. Not checked here.",
+  "why": "Key evidence for the K2 family and for catalogue 730 / 747.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "verify": "Freeze the K2 + K2b values, decode the 18 and 25 Dec letters, add the further values to albornoz1648 only after a held-out check.",
+  "access": "online (PARES)",
+  "needs_archive_scan": "no"
+ },
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "PARES record 3939362",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939362"
+   }
+  ],
+  "year": 1650,
+  "date": "9 Apr 1650",
+  "title": "Marqués de Grana to the Duke of the Infantado, Madrid, 9 April 1650: a cipher letter of about 30 lines with no decipherment in the file",
+  "correspondents": "Marqués de Grana → duque del Infantado",
+  "place": "Madrid",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1611-1650",
+  "shelfmark": "AHNOB, OSUNA, CT.13, D.6 (PARES 3939362)",
+  "folio_note": "Cipher letter of 9 Apr 1650: images 2-3 (about 30 lines). The letter of 28 Apr 1650 (cipher images 5-8, decipherment images 9-11) is EXISTING and gives anchors. The finder checked all 31 images of the file: no decipherment of the 9 Apr letter.",
+  "cls": "B",
+  "status": "OPEN LEAD (reported by Brice Dudout, issue #1215 note 4; not seen here). Numeric system: 2-99 for letters and syllables, nomenclator from 100; it is neither K2 nor the Luque table (PARES 3993075). Sure anchors from the 28 Apr pair: 24 28 10 que, 91 78 25 señor, 177 V.E., 157 nuncio, 167 Su Santidad, 165 S.M., 139 D. Luis de Haro. The key should be recoverable from that pair.",
+  "why": "A short cipher letter whose key can be rebuilt from a glossed sibling in the same file, then tested on the unglossed one.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "verify": "Build the key from the 28 Apr pair (images 5-11), freeze it, decode the 9 Apr letter (images 2-3).",
+  "access": "online (PARES)",
+  "needs_archive_scan": "no"
+ },
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "PARES record 3528993",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3528993"
+   },
+   {
+    "label": "PARES record 3688100",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3688100"
+   }
+  ],
+  "year": 1675,
+  "date": "Jan-Dec 1675",
+  "title": "Pedro Ronquillo to the Marqués de los Balbases, fourteen letters in two ciphers (Hamburg, Brussels, London 1675); the Balbases 1677 key does not fit",
+  "correspondents": "Pedro Ronquillo → marqués de los Balbases (ambassador in Vienna)",
+  "place": "Hamburg, Brussels, London → Vienna",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1651-1700",
+  "shelfmark": "AHN, DIVERSOS-COLECCIONES,50,N.2 (PARES 3528993) and PARES 3688100",
+  "folio_note": "PARES 3528993 (1675-77, 458 images, first 150 seen) and 3688100 (1674-76, 156 images, first 150 seen): Hamburg 1 Jan 1675; Brussels Feb-May 1675 (7 letters); London June and Dec 1675 (5 letters and an undated sheet); about 45 cipher pages. The Hamburg letter is glossed in full (3528993 images 10-13); one passage of 25 Mar 1675 (3688100 image 63) is glossed.",
+  "cls": "B",
+  "status": "Reported by Brice Dudout (issue #1215 note 3); not seen here. System A (Jan-Jun 1675, 9 letters): syllabic nomenclator of numbers 2-159 with letter pairs for syllables (ga = la, ge = ma, fe = da, mo = s, mi = n, ma = y) and name codes (110 = Francia, nur/nux = Inglaterra). System B (London, Dec 1675, 5 letters): groups ul, ux, oxi, ixo, xou, dir with numbers, no gloss seen. targets/balbases1677 with the ronquillo1676 additions scores 0.06-0.14 on the 982 glossed groups of the Hamburg letter, below its own shuffled-key controls (best 0.20-0.27). A draft key A of about 70 values from the Hamburg gloss self-scores 0.63-0.84 (controls 0.27-0.54), not validated; the 25 Mar passage is held out (choice hashed, not measured). Printed editions (CODOIN Nijmegen volumes) not yet searched.",
+  "why": "Two Spanish diplomatic systems of 1675 with one glossed letter to start the key from and eight or more unglossed letters to test it on.",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "verify": "Build key A from the Hamburg gloss, test on the held-out 25 Mar passage, then read the unglossed Brussels letters; look for a gloss of system B.",
+  "access": "online (PARES)",
+  "needs_archive_scan": "no"
+ },
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "Tiroler Landesarchiv",
+    "href": "https://www.tirol.gv.at/kunst-kultur/tiroler-landesarchiv/"
+   }
+  ],
+  "year": 1623,
+  "date": "1 Dec 1623",
+  "title": "Christoph Khevenhüller (imperial ambassador at Madrid) to Archduke Leopold: German letter in a dotted-token cipher with a contemporary interlinear decipherment",
+  "correspondents": "Christoph Khevenhüller → Archduke Leopold",
+  "place": "Madrid → Innsbruck",
+  "language": "German",
+  "region": "Central Europe",
+  "period": "1611-1650",
+  "shelfmark": "Tiroler Landesarchiv Innsbruck, BBÄ MIB Pestarchiv I 187",
+  "folio_note": "About 25 lines of dotted-token cipher (digits, numbers 11-90, letters y, m, i, a, a crossed s-sign, a few codes); the pale-ink interlinear decipherment covers the whole cipher.",
+  "cls": "A",
+  "status": "EXISTING (reported by Brice Dudout, issue #1215 final notes; scans ordered, private research only, no images attached; not seen here). Key rebuilt from 15 lines and checked on 8 held-out lines read before looking at the interlinear (character accuracy 0.852 against a maximum of 0.420 over 200 permuted keys; pre-registered and timestamped). Content: the Valtellina affair, the Duke of Feria's standing in Madrid. Possibly the same cipher as the Khevenhüller to Eggenberg letters of 1623 (HHStA leads 1736 and 1718): untested.",
+  "why": "A glossed sample of an ambassador's cipher that may open two unread HHStA letters of the same year.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "verify": "Test the rebuilt key on HHStA leads 1736 and 1718.",
+  "access": "archive",
+  "needs_archive_scan": "yes"
+ },
+ {
+  "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
+  "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
+  "seen": "image",
+  "prior_art": "Reported by the finder (issue #1215, 3 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md and open PRs searched with no hit; not re-searched here except by shelfmark and PARES id against this checkout (no hit on 5 Dec 2026).",
+  "score_note": "Scored by hand from the finder's report; not seen here",
+  "links": [
+   {
+    "label": "Tiroler Landesarchiv",
+    "href": "https://www.tirol.gv.at/kunst-kultur/tiroler-landesarchiv/"
+   }
+  ],
+  "year": 1612,
+  "date": "28 Jun 1612",
+  "title": "Guillaume Ancel to Colonel Laurent de Ramée, Frankfurt: French letter with code names and two short passages in a two-digit alphabetical homophonic cipher (partial interlinear)",
+  "correspondents": "Guillaume Ancel → Laurent de Ramée",
+  "place": "Frankfurt",
+  "language": "French",
+  "region": "Germany",
+  "period": "1611-1650",
+  "shelfmark": "Tiroler Landesarchiv Innsbruck, BBÄ Alphabetisches Leopoldinum II.5.3",
+  "folio_note": "Code names (10, 88, 58, a marked r), small sign-words, and two short passages in a two-digit homophonic cipher with the table in alphabetical order (a 20, c 27, e 33-36, f 37, i 43, n 54, o 56-59, p 60-62, r 65-68, s 69-72, t 74-75, u 76-77, y 80); about 30 enciphered letters only.",
+  "cls": "A",
+  "status": "Reported by Brice Dudout (issue #1215 final notes; scans ordered, private research only; not seen here). The same Ancel as targets/ancel1577, a different system. A partial contemporary interlinear gives 'seroit sceu ... et ... voya(ge)'; the rest reads 'pour la propre fortune de 10'.",
+  "why": "A short two-digit alphabetical homophonic cipher with a partial gloss: a small solvable item.",
+  "importance": 1,
+  "solvability": 4,
+  "difficulty": 2,
+  "verify": "Read the 30 letters from the alphabetical table and the partial gloss once the scans arrive.",
+  "access": "archive",
+  "needs_archive_scan": "yes"
+ }
+]

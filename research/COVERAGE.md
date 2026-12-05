@@ -222,6 +222,7 @@ reaches some hosts the earlier one did not and the reverse; each README has its 
   All but 261380 are deciphered between the lines (no rows), keys rebuilt in `dudout_tkua_copenhagen_2026-12/` and
   `dudout_tkua_haye_2026-12/`. Not opened in these two folders: 262112 (first film; sampled in `tkua_paging_4`), 262115, 262117 (noted "deciphered between the
   lines" in `tkua_paging_4`), 262120, 262123.
+  Unit 261375 (Nederlandene 1660-1665, 431 images; Brice Dudout, issue #1193, 3 Dec 2026, not checked here): letter A (images 7-8, clear copy images 5-7), letter B (image 21 right), a slip (image 9 right) and a page (image 22 left) seen; rest of the unit not inventoried; lead 4015 (`dudout_leads_2026-12-05_issues1193_1215/`).
   Then, by Brice Dudout's report of 2 Dec 2026 (PR #1163 comments; not checked here; `dudout_tkua_copenhagen_2026-12/ADDENDUM_2026-12-03.md`):
   262128 (Stöcken, The Hague 1709, 574 images) viewed, every cipher passage glossed; 260790 (Ahlefeldt, Berlin 1705-06) viewed, all 14
   cipher half-pages glossed; both deciphered at the time (no rows), and his key tests on them failed. 261381 image 524 (German
