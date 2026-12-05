@@ -1,0 +1,22 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch7/READING_R38.md; copy inputs/copies/CIPHER_No298a.txt; key readers/decoy_keys/key_perm_R38_20261211.tsv
+words 958 (split words joined); groups 1007 (punctuation 66); N3 groups 10
+first-pass alignment: FAILS at word 8 of 958, line L01: Dimanche subsiste [?conserv] [?rent] d la force [?h]
+missing lines: 0 
+banned forms: 0 
+corrections (word -> [?word], letters unchanged): 13
+  L01	Dimanche
+  L03	[?dis
+  L03	je]
+  L04	Votre
+  L04	Hongrie
+  L04	n'y
+  L40	Peut-être
+  L45	heure
+  L46	lieu
+  L53	Membre
+  L67	[?Janvier
+  L67	la
+  L67	déc]
+after corrections: whole piece aligns
+LINT CLEAN
