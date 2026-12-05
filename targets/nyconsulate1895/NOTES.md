@@ -4,7 +4,7 @@ NARA, RG 64, *Records of Imperial Russian Consulates in the United States, 1862-
 
 ## System and Relationship to Key No. 375
 
-Key No. 381 uses the same `Lit. A` 24-column two-row bigram transposition and period-2 alternating three-digit code structure (Rank I / Rank II) as Key No. 375 (`nyconsulate1891`), with a completely distinct code table and one orthographic difference: Key No. 381 writes `щ` as two letters (`сч`, attested in `настоясчем` on `f.0791`, `извесчены` and `всеобсчее` on `f.0825`, and `всеобсчее` on `f.0847/0848`), whereas Key No. 375 has a single `щ` symbol. Across the 294 recovered codes (`147` Rank I, `147` Rank II, `0` code conflicts), three multi-code bigrams occur: Rank I `тч` (`601`, `607`), Rank II `ар` (`271`, `780`), and Rank II `е.` (`591`, `651`).
+Key No. 381 uses the same `Lit. A` 24-column two-row bigram transposition and period-2 alternating three-digit code structure (Rank I / Rank II) as Key No. 375 (`nyconsulate1891`), with a completely distinct code table and one orthographic difference: Key No. 381 writes `щ` as two letters (`сч`, attested in `настоясчем` on `f.0791`, `извесчены` and `всеобсчее` on `f.0825`; the clear copy on `f.0848` writes `всеобщее` with `щ`, corrected in the round 13 claims review), whereas Key No. 375 has a single `щ` symbol. Across the 294 recovered codes (`147` Rank I, `147` Rank II, `0` code conflicts), three multi-code bigrams occur: Rank I `тч` (`601`, `607`), Rank II `ар` (`271`, `780`), and Rank II `е.` (`591`, `651`).
 
 ## Model Inputs, Human Oversight, and Holdout Protocol
 
