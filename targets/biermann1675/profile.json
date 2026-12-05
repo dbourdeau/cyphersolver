@@ -557,6 +557,40 @@
    "kind": "literature search",
    "what": "minimumnz searched the project, DECODE, the issues and pulls (Reetz, Reedz, Reedtz, scan 48574202), the Klingenberg readings and the literature for the 24 June letter and found no earlier reading; the same-day Klingenberg letter, the 28 June draft, Rodríguez Hernández's study of the Spanish treaty and Le Maire's dispatch calendar are parallels, not readings of this letter. Unpublished archives and authenticated DECODE files not searched. Not repeated here. The follow-up on issue #1232 (Fabricius p. 54 note 4, the bilag to the 1 June letter) is recorded in conditions.prior_solution.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "minimumnz (issue #1303, follow-up of 5 Dec 2026): cipher passages of three more letters to Reetz transcribed from the public Rigsarkivet scans by an AI model (OpenAI Codex) with a fresh AI session checking the February and March passages: 13 Feb (198 groups), 20 Feb (152) and 13 Mar 1675 (360), plus comparison transcriptions of 8 May (648) and 25 May (615) for three groups. Not checked against the images by a person, and not checked against the images here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "technique": [
+    "repeat/pattern analysis",
+    "plaintext matching"
+   ],
+   "what": "Replay of the contributor's building of the Reetz key, with the project's decoder (minimumnz/reetz_early/replay_reetz_early.py): February table 83 entries (13 and 20 Feb, started from the Høeg parallel of 13 Feb deciphered by Dudout), March 106 (23 new, 616 changed), June 124; the June table equals the integrated key entry for entry; the 13 Feb, 20 Feb and 13 Mar literal outputs are reproduced exactly; the 8 and 25 May literals are not reproducible (about twenty values in no supplied table).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "statistics",
+   "technique": [
+    "other"
+   ],
+   "what": "Coverage of each letter by the table of the date before it (groups valued without a ?): February table 0.847 of 13 Mar, 0.829 of 8 May, 0.873 of 25 May, 0.860 of 24 Jun; March table 0.867, 0.911 and 0.904 (619 of 685) of the same; June table 0.892, 0.946 and 0.974. Retrospective, on letters the contributor had read with the key, not frozen, and a coverage figure, not a measure of correct words. The comment's '624 of 685' for the March table on the first June transcription is not reproducible on the integrated transcription (619, or 628 with doubtful glyphs).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Concordance of 201, 435 and 547 over six transcriptions (replayed, agrees with the comment): 201 Espagne in five places (8 May, 25 May, 24 Jun), 435 flotte in six, 547 ministre in seven places in four dispatches (13 Feb, 13 Mar, 8 May, 25 May), 13 Feb at the place where Dudout's Høeg decipherment of the same day reads 'de plusieurs de nos ministres'; 13 Feb has no separate plural s where 8 and 25 May do; the trial value tres was discarded. Also 205 Suède (12 places, in the May literals only). Proposals, not adopted: sense only, no clear word beside any of the groups, no person's check; the June count stays 203 of 237 (205 of 237 if 201 and 435 were taken as sure).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -609,19 +643,19 @@
     "detail": "Probable values are in new_values.tsv (123 the King of England, 163 the States of Holland, 273 the Spaniards, 419 flotte, 279 the Swedes) from one to six contexts each; none is on the sheet as transcribed. The originals of the Gioë reports (Rigsarkivet 63-57 and 63-142) are named by the contributor and not opened here."
    },
    {
-    "item": "person's check of the six minimumnz transcriptions against the scans",
+    "item": "person's check of the minimumnz transcriptions (six letters, the 24 June Reetz letter and the 13 Feb, 20 Feb and 13 Mar Reetz passages) against the scans",
     "blocker": "not-attempted",
     "detail": "The transcriptions are an AI model's from the public scans, checked by a second AI session; no person has looked at them against the images (no human_check recorded)."
    },
    {
     "item": "Reetz, 24 June 1675: groups 206, 241, 54, 658 18, 137, 201 and 435 (no value), the doubtful glyphs, the provisional values 619, 461, FRAMEDQ and 231 and six values met once (PY, Csup, 21, 20, 600, 740)",
     "blocker": "open-codes",
-    "detail": "203 of 237 cipher words sure (0.857). The proposed meanings (Hamburg for 241, the States for 137, Spain for 201, the fleet for 435) rest on the Spanish treaty study and the Klingenberg letters of 24 and 28 June, not on a second occurrence of the code here; the other letters to Reetz and the Spanish key are the place to confirm them."
+    "detail": "203 of 237 cipher words sure (0.857). The proposed meanings (Hamburg for 241, the States for 137, Spain for 201, the fleet for 435) rest on the Spanish treaty study and the Klingenberg letters of 24 and 28 June; the transcriptions of 8 and 25 May supplied on 5 Dec 2026 add second occurrences of 201 (five places) and 435 (six) and of 547 (seven, with the 13 Feb place beside Dudout's 'nos ministres'), all by sense with no clear word beside them, so they stay proposals (minimumnz/reetz_early/proposed_values.tsv) and the count is unchanged (205 of 237 if 201 and 435 were adopted). 206, 241, 54, 658 18 and 137 have no new evidence."
    },
    {
     "item": "Reetz key: the contributor's working key is not tested on a letter that did not shape it, and no archive key sheet for the Spanish family is known",
     "blocker": "no-key-material",
-    "detail": "The March table valued 624 of 685 groups unchanged, the 43 others carry the June additions fitted to this letter; a held-out test (a letter to Reetz of another date) was not made here."
+    "detail": "The 83-entry February table, the 106-entry March table (23 new, 616 changed) and the 124-entry June table were supplied on 5 Dec 2026 and replayed: June equals the integrated key; the 13 Feb, 20 Feb and 13 Mar literals are reproduced exactly; the March table values 619 of 685 June groups (the comment's 624 is not reproducible on the integrated transcription), and 0.867 and 0.911 of 8 and 25 May. Every supplied letter was read with the key, so this is coverage on letters that did not build the March table but were not frozen first; a held-out test frozen before a letter is read was not made."
    }
   ],
   "notes": "In progress. Read with the image-55 key: document A and eleven Høeg letters (2 Jan - 9 Feb 1675) in this folder, 26 further Høeg and Meyercrone letters by Brice Dudout (dudout/). fraction_read is measured on document A only. The eleven Høeg letters read here are not yet listed in documents[] or outcome.texts. The letter to Gioë in England of 12 January 1675 (Tomáš Pavuk, issue #720) is listed in outcome.texts as read in part; it is not in fraction_read. Six letters to Gioë in England and Schröder (23 and 30 January, 6 and 13 February; 19 and 23 January), contributed by minimumnz (issues #1286, #1287, #1289, #1292, #1293, #1296), are read in part with the same key (minimumnz/), 24 of 29 to 63 of 67 cipher words sure; they are not in fraction_read. The letter to Reetz in Madrid of 24 June 1675 (minimumnz, issue #1303) is the first of the Spanish family read in part, with the contributor's own rebuilt key (not K55); 203 of 237 cipher words sure; it is not in fraction_read.",
@@ -713,6 +747,14 @@
     "role": "solution",
     "date": "2026-12-05",
     "note": "Reetz in Madrid, 24 June 1675, read in part with the contributor's own working key for the letters to Spain (not K55): 203 of 237 cipher words sure after the recount (211 of 238 claimed); the key, transcription, doubts, word ledger and independent checks are in minimumnz/; prior art searched in the project, issues, Klingenberg readings and the literature, no earlier reading found; worked with OpenAI Codex",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1303",
+    "published": false
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-05",
+    "note": "Reetz key, follow-up on issue #1303: the February (83), March (106) and June (124) tables, transcriptions of the 13 Feb, 20 Feb and 13 Mar 1675 letters with partial French readings and translations, comparison transcriptions of 8 and 25 May and a concordance of 201, 435 and 547 (minimumnz/reetz_early/); the 124-entry table and three literal outputs replayed exactly; worked with OpenAI Codex, no person checked the transcriptions; credit for the independently deciphered Høeg text of 13 Feb: Brice Dudout",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1303",
     "published": false
    }
