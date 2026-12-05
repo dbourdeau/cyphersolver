@@ -70,7 +70,7 @@ All five were read on the image by a person on 5 Dec 2026 (next section): 515* i
 ## Figures re-read by a person (5 Dec 2026)
 
 Brice Dudout read the doubtful figures of 25 groups on the IREL images, on three blind plates (A, B, B-bis; made with
-AI agents, Claude Opus 5.5). Each question boxed one digit and offered digit shapes taken from sure groups of the
+AI agents). Each question boxed one digit and offered digit shapes taken from sure groups of the
 same hand, plus "none" and "?"; the gloss, the table and the word at stake were not shown. Hidden controls: 4, all
 right (A 2/2, B 1/1, B-bis 1/1). The groups asked were the five * doubts and the places where an independent Fable
 (API) reading of the images (4 Dec 2026, not reviewed by a person) proposed a different figure. This is post hoc:
