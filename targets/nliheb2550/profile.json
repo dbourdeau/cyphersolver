@@ -94,8 +94,9 @@
    "used": false
   },
   "inputs": [
+   "cleartext context",
    "images",
-   "cleartext context"
+   "known plaintext"
   ],
   "attack": "known plaintext",
   "human_role": "The user chose the manuscript from a Ktiv search, asked for each further attempt and for the write-up; no reading or key was supplied by the user.",
@@ -108,7 +109,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-04",
-  "last_date": "2026-12-04"
+  "last_date": "2026-12-05"
  },
  "solution": [
   {
@@ -219,6 +220,16 @@
    ],
    "what": "Final pass over the left page of leaf 4, 35 lines: 62 of 110 words read, 13 doubtful, 35 unread. a and i not separated.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching",
+    "automated search (unspecified)"
+   ],
+   "what": "Internet Archive search for Hebrew-English lexicons 1750-1860; OCR grepped for the leaf 4 glosses. Samuel Pike's Compendious Hebrew Lexicon (1766; 1811 printing) has the alef roots in the same order with close senses; Frey 1839, Parkhurst 1813 and Gibbs 1827 do not match the order.",
+   "result": "worked"
   }
  ],
  "outcome": {
