@@ -17755,7 +17755,7 @@
    "imp": 2,
    "solv": 2,
    "region": "England",
-   "status": "open",
+   "status": "received",
    "volunteer": null,
    "issue": null,
    "history": [
@@ -17763,6 +17763,11 @@
      "date": "2026-10-29",
      "status": "open",
      "note": "from catalogue.json: access \"archive\" (not online)"
+    },
+    {
+     "date": "2026-12-04",
+     "status": "received",
+     "note": "scan received from the CHM (3 page images, in targets/walpole1769); transcribed there"
     }
    ]
   },
@@ -27366,6 +27371,46 @@
      "date": "2026-12-02",
      "status": "open",
      "note": "Library catalogue lists reels 1-12 as available. Reel numbers from the printed guide to the microfilm."
+    }
+   ]
+  },
+  {
+   "id": "ar-1059",
+   "target": "walpole1769",
+   "kind": "order",
+   "archive": "The National Archives",
+   "city": "Kew",
+   "shelfmark": "Chicago History Museum Research Center, Small Manuscripts, CHS MSS Alpha Walpole, Robert B0020C",
+   "need": "Walpole's decoded cipher despatches to Weymouth, TNA SP 78/278/57 (8 Jun 1769, \"Part decoded cipher\") and SP 78/278/92 (16 Aug 1769), to test whether the same code was used and check groups such as 3518 and 1730",
+   "why": "SP 78 is not digitised, order copies from The National Archives",
+   "status": "open",
+   "volunteer": null,
+   "issue": null,
+   "history": [
+    {
+     "date": "2026-12-04",
+     "status": "open",
+     "note": "from targets/walpole1769/NOTES.md Remaining gaps"
+    }
+   ]
+  },
+  {
+   "id": "ar-1060",
+   "target": "walpole1769",
+   "kind": "visit",
+   "archive": "Bodleian Library",
+   "city": "Oxford",
+   "shelfmark": "Chicago History Museum Research Center, Small Manuscripts, CHS MSS Alpha Walpole, Robert B0020C",
+   "need": "Bodleian MS. Eng. hist. c. 62, letters to Goodricke \"some in cypher with transliteration\", possibly in this code",
+   "why": "",
+   "status": "open",
+   "volunteer": null,
+   "issue": null,
+   "history": [
+    {
+     "date": "2026-12-04",
+     "status": "open",
+     "note": "from targets/walpole1769/NOTES.md Remaining gaps"
     }
    ]
   }
