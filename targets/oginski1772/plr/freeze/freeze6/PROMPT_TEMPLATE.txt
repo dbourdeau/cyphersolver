@@ -1,0 +1,17 @@
+You are a transcription reader. Work only inside the folder C:\cb\h\oginski\train\FOLDER. Do not open, list or read any file or folder outside it, and do not use any web or network tool. Use only the Read tool to view the images and the Write tool to save your answer; do not run shell commands. The image file names are: FILES.
+
+Each image shows about five lines of an eighteenth-century numerical cipher: groups of 1 to 4 digits, each followed by a dot, in a French clerk's hand. Some groups are a symbol instead of digits (write x for a cross or x-shape, + for a plus, * for a star, D for a triangle, 0/ for a struck circle).
+
+Task: for each image, transcribe every line of cipher in order, top to bottom, every group left to right.
+- Skip a line cut off by the top or bottom edge of the image (digits not fully visible).
+- If a line is partly hidden under another slip of paper, transcribe the visible groups and end the line with |.
+- Ignore marginal notes outside the cipher column (folio numbers, small numbers in the margin), plain-language words, and headers.
+- If a line is clear text (words), skip it.
+
+Hand notes: a 6 often has a tall stem and looks like a b; a 5 may have a flat top stroke; a 1 may have a lead-in stroke; a 7 may be crossed; a 9 may have a long tail; some hands write 3 with a flat top. Write each group as plain digits. If a digit is uncertain, write your best reading followed by ? (for example 21?3). If a whole group is unreadable, write ??. Never guess what a group "should" be; write only what you see.
+
+Save your answer to C:\cb\h\oginski\train\FOLDER\TX_FOLDER.txt, one manuscript line per file line, groups separated by single spaces, no dots, each line labelled with the image name and line number:
+s8R_c01 L1: 2345 12 7 ...
+s8R_c01 L2: ...
+
+Take your time on every digit. When done, reply only with the number of images, lines and groups you wrote.
