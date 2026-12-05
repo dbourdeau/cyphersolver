@@ -6046,6 +6046,14 @@
    "by": "impossiblebearclaw, with Gemini agents",
    "year": null,
    "note": "27 signs, 19 anchored on the first leaf aligned to the parallel in Dawud al-Antaki, Tadhkirat uli al-albab (fasl fi al-maraqid), 8 rare signs open; polyphone sets 7 = d/s/z, 2 = t/th, S = d/s, FH = j/h/kh. targets/arabe2562/impossiblebearclaw/key.tsv."
+  },
+  {
+   "id": "k-fourquevaux1568",
+   "label": "Key of Charles IX's cipher to Fourquevaux, Château de Pau P.67.52.7.1-2 (dudout/KEY-v2.json, 50 entries)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude agents",
+   "year": 1568,
+   "note": "A homophonic substitution with 11 word codes and dot nulls, rebuilt from page 1 lines 1-30 aligned on Douais's printed text (1897) and frozen before the test; one pre-registered test on new text passed (0.874 against 0.309 for the best of 200 permuted keys), after a first key from lines 1-14 failed (0.800). Codes unseen in training decode as #."
   }
  ],
  "links": [
@@ -9864,6 +9872,12 @@
    "target": "arabe2562",
    "how": "rebuilt from",
    "note": "built from the first leaf aligned to the al-Antaki parallel; the decode reads the recipes in part (24 of 58 cipher words sure), the tests are not independent of the al-Antaki text"
+  },
+  {
+   "key": "k-fourquevaux1568",
+   "target": "fourquevaux1568",
+   "how": "rebuilt from",
+   "note": "built from page 1 lines 1-30 aligned on Douais's printed text and tested once on page 1 lines 31-39 and page 2: 0.874 against a best control of 0.309; 277 of 417 test words exact (66.4%)"
   }
  ],
  "sources": [
@@ -11548,6 +11562,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-croiset34313-stpetersburg"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-fourquevaux1568"
   }
  ],
  "unlinked": {
