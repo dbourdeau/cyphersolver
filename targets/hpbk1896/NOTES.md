@@ -1,9 +1,25 @@
 # hpbk1896: Hilmi Pasha telegrams, palace to Yemen, 1896-1902 (Koc University HPBK)
 
-Status: in progress
+Catalogue entries 2646 (system B), 2647 (system A), 2575 and 2577 (pooled, corrected). **System B: read in part (5 Dec 2026,
+contributed by impossiblebearclaw with Gemini agents, PR #1317); system A: not read.** The section "System B, 5 Dec 2026" below
+summarises the contribution; its files are in `impossiblebearclaw/` (NOTES.md, key.tsv, reading.md, word_audit.tsv, FreeTSA-stamped
+`protocol/` and `verification/`). The rest of this file records the first session (14 Nov 2026): what the pages are, what was
+tried, what stopped it. Brice Dudout's ten-sheet transcriptions and tests (PR #702) are in `dudout/`.
 
-Catalogue entries 2646 (system B), 2647 (system A), 2575 and 2577 (pooled, corrected). Not read. This file records the first
-session (14 Nov 2026): what the pages are, what was tried, what stopped it.
+## System B, 5 Dec 2026 (PR #1317, impossiblebearclaw)
+
+* Key: zero-free reverse-alphabetical letter table, 67 = alif down to 33 = ya (skipping 60, 50, 40; 77 and 87 also alif, 16 and
+  17 also dal), plus 2- and 3-digit codes for words and suffixes (668 -de, 669 -den, 671 -nin ...): 155 of 249 codes anchored,
+  94 open (166 occurrences). It settles Dudout's "49" conflict by separating riq'a 2, 3 and 4 (39 = lam, 49 = sad, 33 = ya).
+  The same table reads 21 sheets of catalogue 2646 and the siblings 533 (2575), 576 and 578 (2577). HPBK 688 (2575) is a different
+  rekeyed 2-digit table and stays unread; the 3-digit codes of 599 are not part of this work.
+* Words (19 Nov rule, word_audit.tsv, recounted here): 1,011 sure, 538 holes, 166 clear on the 21 sheets of 2646 (65.3%); six bare
+  telegrams 259 of 414 (62.6%); siblings 80 of 113 (70.8%); 24 sheets 1,091 of 1,662 (65.6%). Under the 95% bar: read in part. The
+  interlined sheets are partly in-sample (the key was built on them), the bare telegrams are not.
+* Holdout (tools/holdout, FreeTSA stamps, `check.py` valid): v1 interlined 495, 536, 623: 0.6317 against 0.2165, not validated against
+  the 0.70 bar; v2 bare telegrams, independent lexicon: 0.4427 against 0.2665, validated; v3 siblings: 0.4511 against 0.2303, not
+  validated against the group bar. All three beat 9,999 controls.
+* All transcription, key work and readings are by AI agents (Gemini); no person has checked the signs against the images.
 
 ## Material
 
@@ -46,6 +62,10 @@ page is not counted as ours).
 
 ## Remaining gaps
 
+* System B, after PR #1317: 94 open codes (open-codes); HPBK 688 separate table (no-key-material); the 25 transcriptions unchecked by a
+  person (illegible: pale pencil); holdout v1 and v3 below their bars. Same-day clear sheets 725, 748, 726, 764 are cribs not yet aligned.
+* System A (12 sheets): see below, untouched by PR #1317.
+
 * System B numeral-to-letter and numeral-to-word table: not built; open-codes. Needs a careful hand transcription of 578
   against the clear 725/748 of the same day, then 599, 546, 562, 575, 577, 580, 585.
 * System A group-to-word table: not built; open-codes, 12 sheets, black glosses on about a third of the groups.
@@ -53,6 +73,10 @@ page is not counted as ours).
 * 587 and 602 (B) and the clear same-day crib sheets (725/748, 726/764, 1070, 732, 766, 727) untouched.
 
 ## Escalation
+
+PR #1317 tried: native-resolution transcription, quarantined holdouts with FreeTSA stamps, key from the clerk's letters, riq'a digit
+separation, additive shifts and annealing on 688. Not tried: a human check of the signs; aligning the clear sheets 725/748/726/764
+line by line; system A; the 3-digit codes of 599 against the new table; BOA code books.
 
 Tried: image route, hand reading of 599/578 (B) and 600 (A), layer separation (failed). Not tried: a per-line hand
 transcription of 578 against 725/748; clustering numeral glyphs; the cipher book HPBK 1791 (needs a re-fetch); Ben-Bassat,
