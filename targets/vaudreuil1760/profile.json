@@ -206,7 +206,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-11-05",
-  "last_date": "2026-11-24"
+  "last_date": "2026-12-05"
  },
  "solution": [
   {
@@ -588,6 +588,12 @@
    "kind": "reading",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1031), applied by Claude (AI agent) for him: Chen-Yu Chu's twelve gutter supplements for cat. 1391 adopted as a bracketed supplement layer (supplements_1391_chu_2026-12-01.json; transcription and restored.json unchanged), each supplied part bracketed in reading.md and counted as a hole (ten of the words had stood unmarked); f.150v.23 642 473 55 read 'de [?la] Colonie' as a marked conjecture (473 for 673), gaps.json f150v.23 2-3 -> 3. Recount with v10_relabel.measure_text on the body: 1,374 of 1,483 (0.927), was 1,383 (0.933); tools/stats.py 2,352 groups giving sense, 25 legible unread. Class read in part unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Post hoc, no reading changed: Brice Dudout (PR #1290, with AI agents) read 48 disputed single digits on three plates of the LAC images (VA, VB, VC; 18, 18 and 16 questions, 4 hidden controls). Each question boxed one digit and offered two digit shapes from sure groups of the same hand and page, plus 'none' and '?'; table, word at stake and whose reading was whose were not shown. Controls: 3 of 4 right on the ticked shape; on VC 4 (397) he ticked the other shape but wrote 397 beside it. Result: 8 places for transcription.txt, 40 for the dudout transcriptions (REREAD_dudout_20261205.md, .tsv). Two questions (VC 8, f.151v l19 353; VC 14, f.148v l7-8 537) were answered '?' and settled by local image analysis (verso registration, template correlation) and an independent Fable (API) reading, not by a person. The 8 are applied in cat1388-1390/dudout/ only; the 40 proposed changes to the four transcription.txt files are a patch (reread_dudout_20261205.patch), not applied, and reading.md, gaps.json and the read measures are unchanged. About 69 other differences (binding, alignment) are not tested. This is a blind-shape check on sheets built with AI, not a person checking a passage without AI (not a human_check), and it does not meet the sign_check level (no rule hash written before the answers; 3 of 4 controls right on the ticked box). Class and figures unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -763,6 +769,13 @@
     "date": "2026-11-28",
     "note": "twelve numeric supplements for gutter losses of cat. 1391 and the conjectural emendation 473 -> 673 at f.150v.23, from parallels in cat. 1388, 1391 and the glossed letters of 28 June and 29 Aug 1760, with AI agents (Codex); adopted 1 Dec 2026 as bracketed supplements (holes in the strict count)",
     "source": "issue #1031 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-05",
+    "note": "48 disputed digits re-read on blind digit plates (REREAD_dudout_20261205.md): 8 places for transcription.txt, 40 for the dudout transcriptions; 40 proposed changes to transcription.txt held as a patch",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1290"
    }
   ]
  }
