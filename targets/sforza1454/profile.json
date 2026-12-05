@@ -222,7 +222,8 @@
     "who": "gemini4carbon",
     "role": "solution",
     "date": "2026-12-04",
-    "note": "Key reconstruction (75 signs), decipherment and conservative reading of c. 201r-v (442/547 = 80.8% verbatim sure cipher words), single-leaf/explicit-1454/toponym catalogue corrections, and pre-PR adversarial verification via OpenAI Codex (gpt-6.2-astra); compute and PR via @tttzqw"
+    "note": "Key reconstruction (75 signs), decipherment and conservative reading of c. 201r-v (442/547 = 80.8% verbatim sure cipher words), single-leaf/explicit-1454/toponym catalogue corrections, and pre-PR adversarial verification via OpenAI Codex (gpt-6.2-astra); compute and PR via @tttzqw",
+    "source": "PR #1273"
    }
   ],
   "key_file": "key_sforza1454.tsv",
@@ -258,11 +259,11 @@
     "summary": "Secret instructions written at Lodi on Tuesday 25 June 1454 (22nd hour) by Francesco Sforza, Duke of Milan, and countersigned Cichus (Cicco Simonetta), sending his formal power of attorney (mandato) to conclude post-Peace of Lodi treaty and league negotiations with Venice alongside the Florentine Signoria. Sforza instructs his negotiator (1) to draft the mutual-defense quota so Milan remains free to keep larger forces beyond that quota in view of Venetian ambition ('the [?dog] scalded by hot water is afraid of the cold'); (2) to ensure the non-occupation and place-reservation articles allow Milan to recover Bassignana, Valenza, and other core Visconti lands occupied after 1447 by the [?Duke of Savoy] and an unnamed friendly power [ent1], without naming them openly lest the [?Venetians] make merchandise of Milan's affairs; (3) not to let talks stall over the money demand; and (4) to refuse any conclusion unless Venice restores Brivio, La Bastia di Rivolta, Abbadia Cerreto, and Valsassina (or at least the third of Valsassina bordering the Riviera of Lake Como, so Venice cannot put a fleet on Lake Como).",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (gpt-6.2-astra, pre-PR AI text/scan review; maintainer review required on merge per CONTRIBUTING.md)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 10)",
+     "date": "2026-12-05",
      "reader_kind": "model",
-     "independent": false,
-     "date": "2026-12-04",
-     "note": "Preliminary pre-PR model review populated to satisfy the CI Reading check workflow (`independent: false`; maintainer review to replace on merge per CONTRIBUTING.md line 173). Across both faces the negotiating instructions on troop ceilings, Savoy/Bassignana/Valenza recovery, the money claim, and the four Adda/Lake Como places read as coherent 1454 Milanese prose, with 442/547 (80.8%) verbatim sure cipher words and 105 explicit hole words across 83 spans covering all nomenclators, wormholes, crease/unresolved spans, and scribal slips."
+     "independent": true,
+     "note": "Replaces the contributor's preliminary model review. Read c201r_c201v_reading.md against the translation as Italian sentences: the clear-text frame (address, date, signature, several clauses) and the deciphered body give coherent 1454 chancery Italian on four points (troop quota, Bassignana and Valenza held by the Duke of Savoy, the money demand, Brivio, Rivolta, Cerreto and Valsassina). Grade B, not A: 105 of 652 words are holes ([?word] guesses, five nomenclator monograms, six sized gaps), so only about a third of the sentences are clean; Savoy, Florentines and Venetians stand for monograms and rest on context. The 442/547 sure count was reproduced by the contributor's verifier (verify_sforza1454.py, block-interleaved match of reading against decryption, run with --skip-lm); the reviewer did not recount word by word. The transcription is not checked against the ASF images (none is in the repository), and no person has checked it. A model's reading."
     }
    }
   ],
