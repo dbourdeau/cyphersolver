@@ -671,6 +671,15 @@
       "kind": "verification",
       "what": "Marks added to readings/memorial_1676-10-06.md after the decrypt audit: 5 letters that key v3 does not give put in brackets (lem[a][g]ne, prep[a]r[e], emp[lo][y]er, env[o][y]er, in[st][a]nces), no letter changed, all in class-E units, no count affected. The image-324 passage (31 words with unbracketed supplied letters against the v3 decode) left as declared in the reading's header.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "sibling key",
+      "what": "Issue #1311 (Viktor Kvant, Zenodo 10.5281/zenodo.24869545): an independent System 1 table (192 values) and a decode of 327R-330R filed in contributor_kvant/. Compared with KEY_v10 by our own code: 156 shared numbers, 126 the same letter, 30 differ (mostly ff/ss/st/ll/w against his f/s/t/l/v; 7 real letter disagreements: 46, 65, 128, 130, 131, 132, 139). His table on his transcription of image 328 reads the sentence 'wara så desperat at det intet med någon medelmåttig hiälp står at uprätta' already read here under key v6. Counts and class unchanged; his figures not re-run.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -772,6 +781,13 @@
         "note": "images 113 right and 114 left identified as one letter of November 1675 in a second code (1-246), deciphered by its period gloss; with AI agents; not part of this key",
         "date": "2026-11-14",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/629"
+      },
+      {
+        "who": "kvant",
+        "role": "verification",
+        "note": "an independent System 1 table (192 values), transcriptions of eight images and a decode of 327R-330R, agreeing with KEY_v10 on 126 of 156 shared numbers (most others spelling variants), with AI agents; not a first reading of 327R-330R",
+        "date": "2026-12-05",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1311"
       }
     ],
     "gaps": [

@@ -284,6 +284,37 @@ it needs a word-by-word pass against `segmentation/units_f308v-309r_324_heldout_
 ten despatch readings and the 1677 despatch needed no mark. The page was not changed (nothing false found; its copy of
 the reading is a generated block and follows at the next build).
 
+## Viktor Kvant's System 1 table and his decipherment of 327R-330R (issue #1311, 5 Dec 2026)
+
+Viktor Kvant (GitHub Precatio, with AI agents) reports, on issue #1311, an independent reconstruction of the main code from
+images 111, 112R, 265, 267L (training and held-out) and the bare dispatch 327R-330R, without opening this folder. His table
+(`contributor_kvant/nyckel_sys1.tsv`, 192 values: nulls 1-18, four boustrophedon rows of 28 numbers 19-130 with f, l, s, t
+doubled, a fifth row 131-158, vowels and å ä ö on 159-170, nomenclator from 220), his transcriptions of the eight images, his
+decode of 327R-330R (`avkodning_327_330.txt`: the cipher run as an unsegmented letter stream, the clear text in bold) and his
+pre-registered plan and figures are filed in `contributor_kvant/` (Zenodo 10.5281/zenodo.24869545, CC BY 4.0, downloaded
+5 Dec 2026). His figures are not re-run here: held-out 112R 54 of 54 letters; 267L sv17 4.673 bits per character, z +18.9; the
+bare dispatch 327R-330R (1,464 tokens) sv17 4.113, z +33.8.
+
+Compared here with our own code (`contributor_kvant/replay/compare_keys.py`, output `compare_keys.out`):
+
+- Against KEY_v10, 156 numbers have a value in both tables and **126 are the same letter**; of the 30 that differ, most are the
+  same sound written differently (his single f, s, t, l, v against our ff, ss, st, ll, w on 21, 39, 40, 43, 68, 71, 72, 96,
+  99, 100, 109, 115, 123, 124, 127, 152, 157), and his nomenclator spellings. Real disagreements are few: 46 (his z, our e), 65
+  (z, t), 128 (x, o), 130 (z, p), 131 (q, r), 132 (c, p), 139 (g, ll). He has 36 numbers we have not valued (among them the
+  nulls 1-3, 9-15, 17 and the words 250 Ambassadeur, 252 Armee, 278 Bremen, 314 Danmarck, 350 flotta, 355 fiende, 400 krig,
+  470 skepp, 471 Spanien). Two reconstructions from different readers agreeing on the grid, å ä ö and the main words
+  (335, 348, 358) is the strongest outside check this key has had.
+- His table applied to his transcription of image 328 (515 tokens, 21 without a value) gives the sentence this folder had
+  already read under key v6: `E.K.M:tz tilståndhåles wara så desperat at det intet med någon medelmåttig hiälp står at uprätta ...
+  Frankrijke intet kan åstadkomma något rät[t] considerabelt`. 327R-330R is therefore **not a first reading**: our first pass
+  (51.11% strict, keys v4-v6, frozen 12-13 Nov 2026) reads the same pages; his decode is an unsegmented stream, so no sure/probable
+  count can be made from it without cutting it into words.
+
+What changes here: nothing in the counts, the class or the frozen first-pass figures (`despatches/counts.txt`); his table is a
+second, partly independent key state that can be applied to the bare dispatch as a re-score, not as a held-out test. Open: cut
+his 327R-330R stream into words, score it by the 19 Nov rule and set it beside ours; decide the seven real disagreements on the images. His reading of 114 left is filed with
+`bonde1675code246`. This page `docs/bonde1676.html` is owed a re-read against this note.
+
 ## Remaining gaps
 
 - Word codes 240, 245, 267, 324, 463 (one unit each) and 314 (two units) - blocker: open-codes; senses from context only (267 alliance, 324 discours, 463 reputation?)
@@ -441,3 +472,5 @@ Catalogue 2317 still lists 114 left as bare, "a different code, groups 1-246", a
 - `scripts/`: `build.py`, `shuffle_control.py`, `run_controls.py`, `compare_blind.py`; `original/` the session scripts
   they reproduce.
 - `timestamps/`: three stamps of 12 Nov 2026 with a selection of the stamped files (`timestamps/README.md`).
+- Viktor Kvant's System 1 table (issue #1311): 7 numbers where his value and KEY_v10 differ in letter (46, 65, 128, 130, 131, 132, 139), 36 numbers he values and KEY_v10 does not - blocker: no-key-material; settled only by new text in this table or by the images
+- 327R-330R read as words under his table: stream not segmented, no sure count - blocker: no-key-material (a reader's segmentation is needed; our first pass stays the figure of record)
