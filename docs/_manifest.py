@@ -225,6 +225,11 @@ PAGES = [
          blurb='The marginal text under Throckmorton&rsquo;s letter of 10 July 1559 (BL Add MS 4136 f. 32, DECODE R2988), one of the two ciphers Tomokiyo lists as unidentified. Its 222 groups have the statistics of English words, so it is a word-sign code, and half its tokens are signs used once. It probably copies the 8 July despatches; without its key or their originals it cannot be deciphered.',
          quote='&ldquo;&hellip; 8 &hellip; 1559&rdquo; &middot; the date line, the only clear words',
          rights='British Library, Add MS 4136, via DECODE R2988'),
+    dict(slug='ibarra1560', label='Ibarra to Borromeo 1560', year='1560', y=1560.26, place='Milan &rarr; Rome', st='solved', stt='read',
+         title='Francisco de Ibarra to Cardinal Carlo Borromeo, Milan, 5 April 1560',
+         blurb='A numerical cipher filed in the Ambrosiana as a letter of unknown sender turns out to be the enclosure of a signed letter of 5 April 1560 from Francisco de Ibarra, Philip II&rsquo;s military administrator in Milan, to Cardinal Carlo Borromeo in Rome, with its contemporary decipherment two folios earlier in the same packet. The contributor tttzqw, with AI agents, found the vowels and a consonant grid by annealing (a run that was not frozen or audited), then settled the nomenclator and word signs against the decipherment, giving a 57-sign key that reads all 3,346 groups: 858 of 877 words sure (0.978). Ibarra reports that the Duke of Sessa opposes giving Novara to Count Federico Borromeo and has proposed Vigevano for Arona.',
+         quote='&ldquo;il Duca di Sessa ... a proposto a Re Catolico Uigeuano ... con conditione pero che il Conte Federico dasese Arona per contracambio&rdquo;',
+         rights='Transcription, key and reading: tttzqw with AI agents; the Veneranda Biblioteca Ambrosiana images are not reproduced'),
     dict(slug='throckmorton', label='Throckmorton', year='1560&ndash;63', y=1561.5, place='France', st='found', stt='key and printed text verified',
          title='Throckmorton&rsquo;s ciphered extracts, 1560&ndash;63',
          blurb='Twenty DECODE records in BL Add MS 4136 hold ciphered extracts whose plaintext has been in print since Forbes (1740&ndash;41) and in the Calendar of State Papers, Foreign. Each record was matched to its printed counterpart, and two short passages were decrypted with the surviving key sheet (R9262) as a check. Tomokiyo had identified the texts and keys first.',
@@ -4190,3 +4195,4 @@ IMAGES['becker1865'] = None
 IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the cipher of f. 178v (left) and the slip with the decipherment of the time pasted on f. 179r (right)', 'Biblioth&egrave;que nationale de France, fr. 3251 ff. 178v-179r (Gallica view 182), via Gallica')
 IMAGES['boissiran1726'] = None
 IMAGES['oginski1772'] = None
+IMAGES['ibarra1560'] = None
