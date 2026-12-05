@@ -177,7 +177,7 @@
   "fraction_read": 0.768,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "reading.md: 1,091 of 1,421 characters sure (Fable's count before three replacements by the blind sheet, not redone); a cipher code counts for its letters and all codes are probable. Under the 95 % rule, so read in part.",
+  "fraction_read_source": "reading.md: 1,091 of 1,421 characters sure (Fable's count before three replacements by the blind sheet, not redone); a cipher code counts for its letters and all codes are probable. Under the 95 % rule, so read in part. Reviewer's recount (5 Dec 2026): 1,091 sure letters in the L01-L23 text, as claimed. By words the share is lower: about 200 of 369 words carry no probable, restored or unresolved sign (the validation tests 195), roughly 54 %; read in part on either count.",
   "first_break": false,
   "verification": [
    "independent clear copy",
@@ -263,11 +263,11 @@
     "note": "1,421 characters: 76.8 % sure, 18.1 % probable (mostly nomenclator codes), 2.5 % restored, 2.7 % unresolved. AI reading (Fable 5.2), not checked by a person. Content known from CSP Scotland III no. 521.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 10)",
+     "date": "2026-12-05",
      "reader_kind": "model",
-     "independent": false,
-     "date": "2026-12-04",
-     "note": "Grade B: coherent sentences but with several holes and raw Scots spelling, codes in braces; the modernised translation is Fable's. Recorded by the agent that prepared the folder, not independent; no person has checked the reading."
+     "independent": true,
+     "note": "Replaces the contributor's own preliminary review. Read reading.md L01-L23 with translation.md: a letter of Ross to Norfolk (Mary's private dealing with Cecil, Cecil and Mildmay on the articles, the court's answer 'this Tuesday', the Angus marriage refused, Cecil's secret remark on Norfolk's marriage, knitting Norfolk and Cecil together) comes out as continuous Scots English, matching the content printed in CSP Scotland III no. 521. Grade B, not A: every nomenclator code is probable (about 18 % of the letters), a few passages resist (L03, L04, L09, L12, L16, L17, L22-L23) and only about 54 % of the words are fully sure. Doubtful in the frozen reading, as NOTES records: 'keipar' (L09) is Leicester, not the Lord Keeper; 'force' (L18) for 'fear'. The reviewer recounted 1,091 sure letters (as claimed) but did not re-run the validation or check the transcription against the BL images (none in the repository). A model's reading, not checked by a person."
     }
    }
   ],
