@@ -1,6 +1,6 @@
 # Reading: Vaudreuil to the minister, Montréal, 13 Aug 1760 (ANOM COL C11A 105 ff.147-152)
 
-Decoded with the 1757 Vaudreuil table (sheet "Canada 1757 ... Chiffre avec M. le M[ar]al de ... Gouverneur et
+Conventions: Decoded with the 1757 Vaudreuil table (sheet "Canada 1757 ... Chiffre avec M. le M[ar]al de ... Gouverneur et
 Lieutenant général de la Nouvelle-France", ANOM COL C11E 10 f.289 = LAC e001295274). See `NOTES.md` for the key,
 `transcription.txt` for the groups, `key/key274.json` + `key/overrides.json` for the values, `tools/decode.py` for
 the decode. Orthography is modernised only inside `[...]`. `[...]` = lost in the gutter (left-hand pages: the last group of
@@ -12,7 +12,7 @@ supplements (`supplements_1391_chu_2026-12-01.json`): suiv[re], opini[â]treté,
 force[s], Canadi[en]s, [ne] peut, com[p]let, pay[é]. Each counts as a hole. At f.150v.23 the written 642 473 55 ("de moyen
 Colonie") is read "de [?la] Colonie", a marked conjecture that 473 stands for 673 here; the transcription keeps 473. -->
 
-Clear (uncoded) words in the ciphertext: *Montreal le 13 aoust 1760*, *Monseigneur* (7 times), *M. de Vaudreuil* (heading),
+Marks: clear (uncoded) words in the ciphertext: *Montreal le 13 aoust 1760*, *Monseigneur* (7 times), *M. de Vaudreuil* (heading),
 *M. Danjac*, *M. de Villemont*, *Machault*, *Sr Lagirauday*, *Amherst*, *M. de Longueuil*, *Quebec*, *St François*,
 *M. Bigot*, *Le General Murray*, *Le munitionnaire*, *L'Intendant et M. Le Chr de Levis*, *Sa Majesté*, *Rastigouche*, closing formula and signature.
 
@@ -20,7 +20,7 @@ Clear (uncoded) words in the ciphertext: *Montreal le 13 aoust 1760*, *Monseigne
 J'ai traité par des lettres particulières de ce qui s'est passé dans les différentes parties de la Colonie depuis les
 derniers comptes que j'ai eu l'honneur de vous en rendre. J'ai réservé pour cette lettre chiffrée des particuliarités
 dont il seroit dangereux que les ennemis fussent instruits dans ce moment critique. Vous aurez aisément jugé,
-Monseigneur, du danger que courent les trois navires, les effets et les troupes qui viennent à Ristigouche aux ordres de
+Monseigneur, du danger que courent les trois navires, les effets et les troupes qui sont à Ristigouche aux ordres de
 M. Danjac. Préparatifs: nous [de]vons
 
 ## f.147v (right edge lost)
@@ -36,7 +36,7 @@ qu'il se sera échappé des frégates qui auront été à sa poursuite. Les dupl
 Monseigneur, par la goélette l'Extravagante qui est depuis l'automne dernier dans la baye des Chaleurs.
 M. de Villemont, à qui j'avois accordé l'agrément de vous porter les premières [nouvelles], a été détaché par M. Danjac pour
 me rendre compte de la situation. Cet officier, qui est rempli de zèle [?] [?] [?] [?] [?], ici, et je suis bien persuadé qu'il saisira
-toutes les occasions pour se signaler. Nous sommes sans marine ni même rien d'approchant. Les Anglois viennent [?] maîtres de nos
+toutes les occasions pour se signaler. Nous sommes sans marine ni même rien d'approchant. Les Anglois sont maîtres de nos
 eaux; ils peuvent se porter partout où ils voudront dans le fleuve; leur flotte a actuellement dépassé [le] (se le répété) le lac [Saint-François];
 le passage des alliés qui sont à la sortie de ce lac ne peut être embarrassé. Nous n'avons absolument rien dans la Colonie pour cela:
 la flûte du Roy la Marie, nos felouques ont plus à craindre qu'à entre[prendre].
@@ -89,7 +89,7 @@ par la copie ci-jointe de la lettre circulaire du Général Murray à la plus pa
 
 ## f.151v (right edge lost)
 entièrement ces [lettres] de change et nos billets de caisse. Pour surmonter tous obstacles, le munitionnaire a pay[é] en ses lettres de change sur [Fran...]
-[...] des habitants qui ont [eu le ...] le [moindre] doute sur la monnoye du [...]; pour les mettre plus à leur aise [je] leur ai fait offrir des lettres
+[denrées] des habitants qui ont [eu le ...] le [moindre] doute sur la monnoye du [...]; pour les mettre plus à leur aise [je] leur ai fait offrir des lettres
 de change sur mes appointements; l'Intendant et M. le Chevalier de Lévis se so[nt] portés avec plaisir à suivre mon exemple.
 Telles sont les circonstances [...] [pré]sentes et plus que critiques; la Colonie est réduite [...]; je ferai tous les efforts que mon zèle [pour le]
 service du Roy pourra me suggérer pour la conserver. Je vous [?] [?] [?], Monseigneur, de vouloir favorablement assurer Sa Majesté que si [nous]
@@ -98,8 +98,8 @@ succombons ce ne sera qu'à la dernière extrémité. M. le Chevalier de L[évis
 ## f.152r
 [que] moy. Je concevrois les plus grandes espérances de notre étroite union et de notre parfaite intelligence si nous étions moins accablés.
 Enfin si les Anglois achèvent la conquête de la Colonie, ils ne la devront qu'à l'épuisement de nos forces et de nos dernières ressources, car
-si j'avois seulement les vivres et munitions qui viennent en danger d'être pris à Rastigouche, cela joint aux précautions que je prendrois
-d'ailleurs me mett[roit] en état de m'assurer une retraite où je me maintiendrois avec les troupes lorsqu'il ne me seroit plus possible d'arrêter
+si j'avois seulement les vivres et munitions qui sont en danger d'être pris à Rastigouche, cela joint aux précautions que je prendrois
+d'ailleurs me mettroit en état de m'assurer une retraite où je me maintiendrois avec les troupes lorsqu'il ne me seroit plus possible d'arrêter
 les progrès de l'ennemi.
 
 *Je suis avec un très profond respect, Monsieur, votre très humble et très obéissant serviteur, Vaudreuil.*

@@ -1,6 +1,6 @@
 # Reading: Vaudreuil to the minister, Montréal, 10 Apr 1759 (ANOM COL C11A 104 ff.68-72)
 
-Decoded with the 1757 Vaudreuil table (ANOM COL C11E 10 f.289, LAC e001295274; `key/key274.json` + `key/overrides.json`) and read as
+Conventions: Decoded with the 1757 Vaudreuil table (ANOM COL C11E 10 f.289, LAC e001295274; `key/key274.json` + `key/overrides.json`) and read as
 sentences against the images (LAC e000874969-73). Orthography modernised (the cipher spells phonetically; "m" stands for "M."
 and "m r s" for "Messieurs"). `[...]` = supplied from the sense, not from the group as written; `[?]` = groups read but not understood.
 Clear on the page: the ordinals 1o, 2o, 3o and the date 27, "Monseigneur" (heading, twice in the text, closing formula), the word "comme" (f.69r) and
@@ -14,7 +14,7 @@ de M. le marquis de Montcalm. J'ai l'honneur de vous observer, pour vous seul, M
 été publique: elle a fait l'entretien de l'officier, du bourgeois, du soldat, du milicien, longtemps avant qu'elle m'ait été connue.
 
 ## f.69r
-Malheureusement il n'a point manifesté son opinion en l'annonçant de vive voix, en entretenant indistinctement toutes personnes, avec autant de
+[?] [?] malheureusement il n'a point manifesté son opinion en l'annonçant de vive voix, en entretenant indistinctement toutes personnes, avec autant de
 discrétion qu'il l'a fait dans sa lettre et ses réflexions par écrit. De là s'est suivi un concours de raisonnements qui ont bien vite circulé dans
 toutes les paroisses; la perte de la Colonie a été regardée comme très évidente; les mesures que je prends pour sa conservation ont été censurées par
 certains officiers des troupes de terre, qui ont ajouté les propos les plus indécents à mon égard au peuple même; ce peuple qui n'est déjà que trop
@@ -30,7 +30,7 @@ participent le plus et de les faire passer en France pour vous rendre compte de 
 
 ## f.70v
 J'aurois, Monseigneur, effectué déjà tout ce que j'ai dit à cet égard à M. le marquis de Montcalm, mais dans les circonstances où nous sommes
-je me fais violence; j'emploie les [?] [?] de la douceur pour ramener les esprits et ranimer ceux qui sont timides; mais il faudra bien que je
+je me fais violence; j'emploie les voies de la douceur pour ramener les esprits et ranimer ceux qui sont timides; mais il faudra bien que je
 prenne un parti de rigueur si le cas l'exige, pour obvier à un plus grand mal; c'est ce que je ne ferai qu'à la dernière extrémité.
 
 ## f.71r

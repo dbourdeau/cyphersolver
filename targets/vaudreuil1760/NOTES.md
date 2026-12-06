@@ -1,8 +1,8 @@
 # Vaudreuil to the minister (Berryer), four cipher letters in his 1757 table, Montréal, Apr 1759 and Aug 1760
 
 Catalogue 1388, 1389, 1390 and 1391. Class: **read in part** (24 Nov 2026), method: read after matching with a key from
-external sources. The three April 1759 letters are each read (README word bar: 0.983, 0.983, 0.979); the 13 Aug 1760 letter is
-read in part (0.927 since 1 Dec 2026; 0.933 before). Over the four letters 7500 of 7632 cipher groups are read as written (0.983).
+external sources. The three April 1759 letters are each read (README word bar: 0.993, 0.983, 0.988); the 13 Aug 1760 letter is
+read in part (0.928 since 6 Dec 2026; 0.927 from 1 Dec; 0.933 before). Over the four letters 7520 of 7632 cipher groups are read as written (0.985).
 
 ## The merge (24 Nov 2026)
 
@@ -16,13 +16,13 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 
 | Doc | Cat. | Date | Shelfmark (ANOM COL) | LAC images | Groups | Unread groups | Words (README measure) | Holes | read_share | State |
 |---|---|---|---|---|---|---|---|---|---|---|
-| B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3633 | 23 | 2154 | 38 | 0.983 | read |
-| C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 10 | 804 | 14 | 0.983 | read |
-| D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 2 | 325 | 7 | 0.979 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 25 legible + 47 gutter (12 supplemented) | 1374 (body) | 109 | 0.927 | read in part |
+| B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3633 | 7 | 2051 | 14 | 0.993 | read |
+| C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 10 | 706 | 12 | 0.983 | read |
+| D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 23 legible + 47 gutter (12 supplemented) | 1375 (body) | 107 | 0.928 | read in part |
 
-The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md` (24 Nov 2026 for the 1759 letters;
-14 Nov 2026 for 1391, body only; recounted 1 Dec 2026, below). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
+The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 6 Dec 2026
+(see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
 The three 1759 letters: 1388 reports on the winter and the defence plan (famine, the census of the three governments, the four
 points to defend, the plan to fight at Québec, requests for battalions, munitions and provisions); 1389 sends Montcalm's letter of
 27 February and complains that his opinions have gone round the colony; 1390 asks that the munitionnaire's correspondents replace
@@ -142,6 +142,54 @@ checked here.
   restored f.149v.11 "z[èle]" reads "zèle"); they were not reviewed here. Credit: Chen-Yu Chu (`chu`, solution role, for
   the supplements and the conjecture).
 
+## Digit corrections applied and the readings remade (6 Dec 2026)
+
+The review round of 6 Dec 2026 applied 39 of the 40 held digit corrections (`reread_dudout_20261205.patch`; a person's choice of digit on the
+LAC images, 3 of 4 hidden controls right) to the four `transcription.txt` files and regenerated the three `decode.txt`. The readings, `gaps.json`
+and the measures were remade the same day, from the corrected transcriptions and the key (`key/key274.json` + `key/overrides.json`), with the
+decode compared line by line against each reading at the 40 changed groups. No image was looked at again here; the digits are the person's.
+Counts below are recomputed from the files (`v10_relabel.measure_text`, `tools/stats.py`).
+
+- **cat. 1388** (26 groups): 7 groups are still unread (23 before); 16 `[?]` marks and four supplied words are gone. Read now: 589 *frontière* ("notre frontière de
+  Carillon"), 51 *t* ("mettre des bornes"), 179 + 658 *sur-été* ("la sûreté de cette capitale"), 541 *doi* ("je dois naturellement me croire assuré"),
+  55 *Colonie* ("pénétrer dans la Colonie"), and the ten groups of f.64r lines 3-5 now spell "toutes les moutures des moulins" (255 *mo*, 254 *nu*;
+  Dudout's reading, which this letter's notes called a guess). Changed: "plus question des mêmes forces" (508), "faire entrer dans mes vues" (394),
+  "il s'y maintient" (506), "cet arrangement" for *représaille* (405, f.58r), "qu'ils doivent envoyer" (541; the supplied "lèvent [pour]" goes),
+  "leurs démarches sur ce lac" (235; the supplied "[et de leurs] hommes" goes), "dans cette position" (512), "rassembler dans les trois gouvernements" (512),
+  "très bon printemps" (511; "[vos secours]" stays supplied) and *moindre* (255). The 84 of f.58r l.21, which the sense wanted as *mettre*, was 51 on the plates.
+- **cat. 1389** (5 groups): f.70v "les voies de la douceur" is read (451 + 235; two `[?]` gone). At f.69r l.1 the group is 254 *nu* where 234 *qu* had been read,
+  so "que" is no longer given and the two groups (254, 471 *e*) are marked `[?] [?]` before "malheureusement" (the old reading had dropped them without a mark).
+  f.68v still has its 8 unread groups (683 *ment* is 685 *po*, which does not give the word either). Unread: 10 groups, as before.
+- **cat. 1390** (3 groups): 354 *vous*, 405 *arrangement* ("de vous prévenir de cet arrangement") and 523 *risque* ("les risques sont trop grands"). Nothing is unread (2 before).
+- **cat. 1391** (5 groups; 353 held): 104 *son* is read where 404 *vient* had given "viennent" (three places: "qui sont à Ristigouche", "sont maîtres de nos eaux" without the
+  `[?]`, "qui sont en danger"). 194 *roit* at f.152r l.13: "me mettroit" is read as written, the bracket is gone (see the two decisions below). 19 at f.151v l.6 gives
+  the cell value *donnée?* (a cell doubtful on the table); the person's word is *denrée*, so the place reads "[denrées] des habitants", one bracketed word as
+  before, and `gaps.json` no longer lists its two groups (they give sense). 25 legible groups unread became 23 in 8 places.
+- **Held back**: f.151v l.19 g.11, 350 against the patch's 353 (VC 8, answered "?"); `transcription.txt` keeps 350, `gaps.json` keeps f.151v.19-20 and the reading "ent[..]".
+
+The two decisions on the bar (the 19 Nov rule: probable, corrected, supplied and unvalued are holes):
+- **523 *risque*** (cat. 1390 f.75v l.20): the table cell 523 is *risque* with no override and no `?`; the group is read as written ("les risque-s s-ont trop grands" =
+  "les risques sont trop grands"). Read, two holes removed.
+- **194 *roit*** (cat. 1391 f.152r l.13): the table cell reads *voit?*; `key/overrides.json` sets *roit* ("seroit, auroit"), a value that holds at all 17 places where 194
+  occurs in the four letters, so it is a key value and not a value taken for this word. "me mett-roit" is read as written, bracket removed (one hole fewer). If a
+  reviewer rules that an override of this kind is a value from context, the bracket returns and the letter reads 0.927.
+
+**Measure method.** The 24 Nov 2026 counts of the three 1759 letters were taken on the whole file, so the header paragraph (its legend with `[...]` and `[?]`
+and its list of clear words, about 100 words and four hole marks) was in them. The header paragraphs of the four readings now start with "Conventions:" (and
+"Marks:" for the clear-words list in cat. 1391), which `v10_relabel.measure_text` leaves out, so the tool run on the committed file gives the counts below without a
+slice. For cat. 1391 the body count (ff.147r-152r) is the same as before.
+
+| Letter | words / holes / share before | after | unread groups before | after |
+|---|---|---|---|---|
+| cat. 1388 | 2154 / 38 / 0.983 | 2051 / 14 / 0.993 | 23 | 7 |
+| cat. 1389 | 804 / 14 / 0.983 | 706 / 12 / 0.983 | 10 | 10 |
+| cat. 1390 | 325 / 7 / 0.979 | 237 / 3 / 0.988 | 2 | 0 |
+| cat. 1391 | 1374 / 109 / 0.927 | 1375 / 107 / 0.928 | 25 | 23 |
+
+Groups read as written over the four letters: 2329 + 3626 + 1211 + 354 = 7520 of 7632 (0.985; 7500, 0.983 before). Class: three letters read, cat. 1391 under the bar;
+the target stays **read in part**. Not checked: the other ~69 differences at the binding or of alignment (not tested on the plates), and the same 3/5 slips that may remain in
+cat. 1391 outside f.152r and seven lines of f.151v.
+
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
 - f.147v.4 "et i" after "tiennent ce poste" and f.147v.9 "mais son se le pour-ra-t" (8 groups: 2 at f.147v.4 and 6 at f.147v.9, as in gaps.json) - blocker: open-codes; cells confirmed on the alphabetical sheet, the words are not identified
@@ -149,11 +197,9 @@ checked here.
 - f.148r.13-14 "fin-i-ra bateau campagne" (5 groups) - blocker: open-codes; the officer Villemont, "fin i ra" and "bateau" confirmed, the phrase is not
 - f.148v.17 "de b l[..]" (2 groups) after "quinze diverses charges du" - blocker: open-codes; the word is not identified
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
-- f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.6 "nt s" (2 groups) and f.151v.19-20 "je vous ent[..] e" (2 groups) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
-- cat. 1388 f.64r "toutes les s u tu r es des s u l in s" (10 groups) - blocker: open-codes; the groups do not spell the word the sense wants (Dudout reads "toutes les moutures des moulins", not checked on the image); no sentence is lost
-- cat. 1388 f.60v "des ap se e ment" (4), f.59v "la sur co" (2), f.66r "point d i que" (2) and 5 single groups (f.56v 389, f.58r 84, f.61r 235, f.63r 65, f.63v 686) - blocker: open-codes; scattered, none leaves a sentence unread
-- cat. 1389 f.68v "de l diver m es re ment e c es" (8 groups) and f.70v "les [?] [?] de la douceur" (2) - blocker: open-codes; cells 139 and 431 do not give the words; Dudout's transcription of f.68v differs, a side-by-side look at the image is owed
-- cat. 1390 f.75v "les [?] [?] sont trop grands" (2 groups, 323 + s) - blocker: open-codes; cell 323 reads "pu" on the table crop, neither "pu" nor "ju" gives the word
+- f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (2 groups) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
+- cat. 1388 f.60v "des ap se e ment" (4 groups), f.66r "point d i que" (2) and f.63v "munitions ta" (686, 1) (7 groups) - blocker: open-codes; scattered, none leaves a sentence unread (the other 16 groups listed here until 5 Dec 2026 read since the digit corrections of 6 Dec 2026)
+- cat. 1389 f.68v "de l diver m es re po c es" (8 groups) and f.69r "nu e" before "malheureusement" (2 groups, 254 471) - blocker: open-codes; cell 139 does not give the words; Dudout's transcription of f.68v differs, a side-by-side look at the image is owed; at f.69r the person-chosen 254 is *nu*, which the sense does not take
 
 ## Escalation
 - [x] siblings: neighbouring records of C11A 105 (ff.136-146, 153-155: clear letters of 7 and 13 Aug 1760) opened, they confirm the names and facts; the four cipher letters of the same hand and office (cat. 1388, 1389, 1390 of April 1759 and 1392 of Nov 1759, C11A 104) fetched and tested with the same table: 1390 (354 groups) decodes as French in full with it, 1389 and 1388 use the same groups (1389 sample f.68v-69v reads: "j'ai l'honneur de vous envoyer ci-joint copie de la lettre que M. le marquis de Montcalm m'écrivit ... février dernier"); 1392 (Trémais, 6 Nov 1759) does not: its numbers are a different, smaller code mixed with clear French
@@ -180,12 +226,12 @@ The records' image lists end one short for 1388 (the 13th image, e000874967, hol
 
 What the transcriptions and reading notes themselves mark as doubtful (24 Nov 2026 summary; details in each `reading_notes.md`). Format: sign (where) - read: reading; checked: what; evidence.
 - 5 written like 3 (all four letters; 26 groups in 1388-1390, e.g. 301 -> 501 ois in seven places, 353 -> 553, 393 -> 593) - read: as corrected in each `transcription.txt`; checked: image, decode; every line of the 1759 letters compared with the images on 5 Nov 2026 (solver's pass), and f.75r of 1390 re-compared on LAC e000874976 on 24 Nov 2026 (the first eleven cipher lines agree). In 1391 only f.152r and seven lines of f.151v were compared (14 Nov 2026); other 3/5 slips may remain there.
-- one-digit differences from Brice Dudout's transcriptions (1388: 29 places; 1389: 15; `cat1388/dudout/compare.txt`, `cat1389/dudout/compare.txt`) - read: ours kept; checked: decode, transcription; not settled on the images (open). 5 Dec 2026 (PR #1290): 48 of the disputed single digits were re-read by a person on blind plates (`REREAD_dudout_20261205.md`, `.tsv`): 8 for `transcription.txt` (taken into `cat1388-1390/dudout/`), 40 for the dudout transcriptions (patch `reread_dudout_20261205.patch`). **Ruled 6 Dec 2026 (maintainer's delegate, for Daniel Bourdeau): 39 of the 40 applied** to the four `transcription.txt` files (each is a digit chosen on the image by a person against the two differing transcriptions, with 3 of 4 hidden controls right), and `cat1388-1390/decode.txt` regenerated. **Held back: f.151v l19 g11, 350 vs patch 353 (VC 8)**: the person answered '?'; the case rests on image analysis and a Fable (API) reading, not on a person or two independent readers, so `transcription.txt` keeps 350 (353 is a lead for `su[pplie]`). `reading.md`, `gaps.json` and the measures are not re-made: 523 *risque* (cat. 1390 f.75v l20) and 194 *roit* (f.152r l13) now stand as written where the reading holds a hole or a bracketed supplement, which can only lower the holes (to count when the readings are next remade). VC 8 (353) and VC 14 (537) were answered '?' and settled by image analysis and a Fable (API) reading, not by a person. About 69 differences at the binding or of alignment remain untested.
+- one-digit differences from Brice Dudout's transcriptions (1388: 29 places; 1389: 15; `cat1388/dudout/compare.txt`, `cat1389/dudout/compare.txt`) - read: ours kept; checked: decode, transcription; not settled on the images (open). 5 Dec 2026 (PR #1290): 48 of the disputed single digits were re-read by a person on blind plates (`REREAD_dudout_20261205.md`, `.tsv`): 8 for `transcription.txt` (taken into `cat1388-1390/dudout/`), 40 for the dudout transcriptions (patch `reread_dudout_20261205.patch`). **Ruled 6 Dec 2026 (maintainer's delegate, for Daniel Bourdeau): 39 of the 40 applied** to the four `transcription.txt` files (each is a digit chosen on the image by a person against the two differing transcriptions, with 3 of 4 hidden controls right), and `cat1388-1390/decode.txt` regenerated. **Held back: f.151v l19 g11, 350 vs patch 353 (VC 8)**: the person answered '?'; the case rests on image analysis and a Fable (API) reading, not on a person or two independent readers, so `transcription.txt` keeps 350 (353 is a lead for `su[pplie]`). `reading.md` of the four letters, `gaps.json` and the measures were re-made the same day (section "Digit corrections applied and the readings remade" above; 523 *risque* is read, 194 *roit* is read as written, 19 is a bracketed *denrées*). VC 8 (353) and VC 14 (537) were answered '?' and settled by image analysis and a Fable (API) reading, not by a person. About 69 differences at the binding or of alignment remain untested.
 - gutter-cut groups (1391: 20 partly visible not restored, 27 lost, 25 restored; 1389: 32 partly cut, 7 supplied; 1390: 2 restored) - read: restored ones from the visible digits and the sense, marked `[...]` in the readings and counted as holes; checked: image, decode; the rest cannot be seen on the microfilm.
 - three written signs that are not numbers (1388 f.62v after "boulets", f.63v after "munitions ta", f.63v after "j'en fais") - read: unread, `[signe ?]`; checked: image; not counted as groups.
 - figures in clear (1388 and 1389 ordinals 1o-4o, 1389 date "27") - read: figures, bracketed in the transcriptions; checked: image, decode (as cipher they gave cells 1-4 and 27, nonsense).
-- groups whose image value gives no sense (1390 f.76r 389 for "seront" and 488 for "elle"; 1388 f.58r 84 "fer" for "mettre") - read: kept as written, the sense supplied and counted as a hole; checked: image, decode; the digits read 389, 488 and 84 on the image.
-- doubtful table cells (`?` in `key/key274.json`; 656 illegible, set to q from the letters; 323 "pu" or "ju" unsettled) - read: 656 = q, 323 unread; checked: image (table crop), decode; 32 cells corrected in `key/overrides.json`, each with its reason.
+- groups whose image value gives no sense (1390 f.76r 389 for "seront" and 488 for "elle"; 1389 f.69r 254 *nu* for "que") - read: kept as written, the sense supplied or the group marked `[?]`, counted as a hole; checked: image, decode; the digits read 389 and 488 on the image (blind plate VC 9 of 5 Dec 2026 for 254). The 84 of 1388 f.58r, which the sense wanted as "mettre", was 51 on the plates and is read.
+- doubtful table cells (`?` in `key/key274.json`; 656 illegible, set to q from the letters; 323 "pu" or "ju" unsettled) - read: 656 = q, 323 no longer occurs in cat. 1390 (f.75v is 523 *risque* since 6 Dec 2026), and is *ju* in cat. 1391; checked: image (table crop), decode; 32 cells corrected in `key/overrides.json`, each with its reason.
 
 Images: the LAC server answered by curl on 24 Nov 2026 (e000874976 fetched); the ANOM viewer was not needed. The other images were not re-compared in this review.
 
