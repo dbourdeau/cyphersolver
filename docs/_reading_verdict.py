@@ -101,7 +101,8 @@ LETTER_FOLD = {'v': 'u', 'j': 'i', 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', '
                'æ': 'ae', 'œ': 'oe', 'ß': 'ss', 'þ': 'th'}
 # key values that name a mark rather than letters: a reading of '-' (nothing in the plain text) agrees with them
 MARKERS = {'', 'stop', 'punkt', 'point', 'period', 'comma', 'virgule', 'punto', 'punctum', 'start', 'end', 'begin',
-           'begindesbriefs', 'endedesbriefs', 'nul', 'null', 'nulle', 'nihil', 'blank', '0', 'paragraph', 'hyphen'}
+           'begindesbriefs', 'endedesbriefs', 'nul', 'null', 'nulle', 'nihil', 'blank', '0', 'paragraph', 'hyphen',
+           'punctuation', 'punctuationmark', 'separator', 'divider', 'wordbreak'}
 
 
 def fold(s):
