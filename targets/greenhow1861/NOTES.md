@@ -4,6 +4,8 @@ Status: read in part. Side 1 decodes with the 1864 Greenhow key (NARA M1091 imag
 between paper losses; side 2 survives in fragments. A separately catalogued interpretation supplies the date and damaged place names. The numeral scrap remains unresolved. The modern keyed reading was contributed by WAINUT (https://github.com/WAINUTAI), 27 Oct 2026; the work was done with AI
 language-model agents, and side 1 and the key were each read twice, independently, on the NARA images.
 
+The International Spy Museum printed **MCLELAND** as the reading of eight signs on this same leaf in its 2012 teaching guide, pp. 63–65 and 71. It identifies the spelling as Greenhow’s. The guide reproduces the leaf and key. WAINUT later supplied the extended keyed reading credited above. [Facsimile and exercise](https://s3.amazonaws.com/spy-museum/files/resources/from-ballroom-to-battlefield.pdf#page=64) · [Answer](https://s3.amazonaws.com/spy-museum/files/resources/from-ballroom-to-battlefield.pdf#page=72)
+
 ## A separate manuscript interpretation, identified 6 Dec 2026
 
 NARA files an unsigned handwritten interpretation separately from the cipher. It is headed **31st July**. The sheet supplies the order, places and sense of the attack warning, investigation of the alarm and cavalry movement. The shared sequence identifies it with the mourning-paper letter. The year 1861 comes from the seized correspondence. Neither the name of the interpreter nor the date on which the sheet was written is established. [Interpretation, RG 59, NAID 1634041](https://catalog.archives.gov/id/1634041) · [Original cipher, NAID 1634036](https://catalog.archives.gov/id/1634036)
