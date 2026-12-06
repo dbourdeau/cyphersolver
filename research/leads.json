@@ -44721,13 +44721,13 @@
    "shelfmark": "Riksarkivet, Skrivelser till konungen, Kristinas tid, SE/RA/1133/1133.08/12 (Axel Oxenstierna 20/6-6/12 1634; damp-damaged), fol. 713-714",
    "folio_note": "image series R0001377, images 129 (recto, fol. 713: passages of 3 and 2 lines) and 130 (verso: passages of 5 and 3 lines); numeric nomenclator, 2-4 digit groups with doubled letters, digits not struck through; faint interlinear writing in a weaker ink survives above the lower passage of 129 and in the upper passage of 130, nothing legible above the other two",
    "cls": "A",
-   "status": "Viewed 11 Nov 2026 at full resolution (4966 px). Deciphered by the chancery at the time, but the gloss is mostly lost to damp; the same code is fully glossed on some 60 other leaves of volumes 7-13 (list in README). The register of Handlingar rörande Skandinaviens historia (del 41) lists this letter as printed in del 30, p. 91; del 30 was not found on archive.org and was not opened, so whether the cipher passages are printed in clear is not checked. Not on DECODE under this shelfmark (searches below). Lead only, no vetting block.",
+   "status": "Read in Handlingar rörande Skandinaviens historia, vol. 30 (1849), pp. 91–95. The interlinear reading on the manuscript is largely lost to damp. The editor used the Tidö draft where the decipherment was illegible.",
    "why": "The chancellor's report on the Frankfurt convention's deliberations on Swedish satisfaction; the only cipher in the ten volumes whose decipherment is not fully legible on the leaf.",
    "importance": 3,
    "solvability": 5,
    "difficulty": 1,
    "score_note": "Scored from the scan during the 11 Nov 2026 Riksarkivet paging sweep (research/sweep_2026-11-11_riksarkivet_paging/); viewed",
-   "verify": "Open Handlingar rörande Skandinaviens historia del 30 (1849), p. 91 ff., and AOSB I:12 (letters of 1634) at 30 July 1634: if the passages are printed in clear this is closed as read. Otherwise rebuild the key from the glossed leaves (1133.08/12 images 125, 308-325; 1133.08/13 images 29-39) and read the four passages.",
+   "verify": "The 1849 edition identifies the cipher passages with italics and prints their readings on pp. 92–93. The folio break in the manuscript divides the second printed passage.",
    "links": [
     {
      "label": "Riksarkivet viewer, image 129",
@@ -44736,6 +44736,10 @@
     {
      "label": "image 130",
      "href": "https://sok.riksarkivet.se/bildvisning/R0001377_00130"
+    },
+    {
+     "label": "Digitized 1849 reading and editorial note",
+     "href": "https://www.digitale-sammlungen.de/en/view/bsb10451813?page=109"
     }
    ],
    "seen": "image",
@@ -44745,7 +44749,12 @@
    "access_note": "open scans at sok.riksarkivet.se; lbiiif images need Referer: https://sok.riksarkivet.se/ for scripts",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Oxenstierna to Queen Christina, 30 July 1634: the printed edition (Handlingar rorande Skandinaviens historia del 30, 1849, p. 91, or AOSB I:12) is still not found online; archive.org lists 15 HSH volumes and none is del 30 (rechecked 25 Nov 2026). If the passages are printed in clear it closes as read. (research/vetting_2026-11-25_geniza_and_backlog/vetting.json)"
+   "vetting_note": "Oxenstierna to Queen Christina, 30 July 1634: the printed edition (Handlingar rorande Skandinaviens historia del 30, 1849, p. 91, or AOSB I:12) is still not found online; archive.org lists 15 HSH volumes and none is del 30 (rechecked 25 Nov 2026). If the passages are printed in clear it closes as read. (research/vetting_2026-11-25_geniza_and_backlog/vetting.json)",
+   "vetting": {
+    "verdict": "read",
+    "closed": "Handlingar rörande Skandinaviens historia 30 (1849), pp. 91–95, prints the ciphertext as Swedish plaintext in italics. The note on p. 91 identifies the Tidö draft as the source wherever the contemporary interlinear reading is illegible. The italic passages on pp. 92–93 align with the runs on R0001377 frames 129–130. Bayerische Staatsbibliothek bsb10451813, scan 109 onward.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": 2531,
@@ -63604,43 +63613,6 @@
    }
   },
   {
-   "id": 3995,
-   "counted": true,
-   "links": [
-    {
-     "label": "Gallica, BnF Français 4687 (views 97-98)",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b90075058/f97.item"
-    }
-   ],
-   "source": "Dudout leads, 25 Nov 2026 (research/dudout_leads_2026-11-25b/)",
-   "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "year": 1593,
-   "date": "end of Feb 1593 (ult. feb.)",
-   "title": "Letter from Rome to the duke of Nevers with a ciphered supplement ('Supp.to'): numbers 10-52 mixed with sign-letters",
-   "correspondents": "[P. Maggi(o)?] (Rome) → Louis de Gonzague, duke of Nevers",
-   "place": "Rome → Nevers",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "1589-1598",
-   "shelfmark": "BnF, Manuscrits, Français 4687, no. 41, f. 89r (Gallica btv1b90075058, views 97-98)",
-   "folio_note": "f. 89r, ciphered supplement; the same volume holds the already catalogued Paleologue letters ff. 5v-7v (target paleologue1562), not this leaf",
-   "cls": "C",
-   "status": "Leaf seen on the Gallica image on 13 Nov 2026 during our Nevers volumes check. Plaintext not known; no key located for this leaf. Not in catalogue.json, leads.json, candidates or targets (only paleologue1562 for ff. 5v-7v).",
-   "why": "A short, legible ciphered supplement of the Italian correspondence of the duke of Nevers, on freely reusable Gallica images, with no known key.",
-   "score_note": "Scored by hand from the Gallica image, 13 Nov 2026",
-   "verify": "Open the Gallica leaf; count the cipher units and check DECODE for fr. 4687; compare with the Nevers keys of 1590-1595.",
-   "seen": "image",
-   "prior_art": "Daniel's data, origin/main of 25 Nov 2026 (f888f32494): catalogue.json, research/leads.json, research/*/candidates*.json, targets/*/profile.json, archive_requests.json and the text files of research/ and targets/ searched by shelfmark and names: no match; the only fr. 4687 item is target paleologue1562 (ff. 5v-7v). Open PRs and issues of other contributors (all open PRs, and everything opened since 24 Nov): no match. DECODE: the public record list (de-crypt.org RecordsList, no login, 10,106 records; Daniel's logged-in harvest had 10,606, so a few hundred non-public records were not seen) searched on location, name and author fields: no record for Français 4687. Cryptiana (Tomokiyo): nevers.htm (catalogue of BnF fr. 3995) and henryiv2.htm (Nevers table of 1593-1594, BnF fr. 3984-3990) do not cite fr. 4687; our 13 Nov dossier also checked unsolved.htm, Aymeloglu and Lasry: nothing. Printed editions not checked.",
-   "access": "online (Gallica)",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "The former 2014 blocker is resolved. Cassiani, Rivista di storia della Chiesa in Italia 68 (2014), pp. 393–395, especially p. 394 n. 40, attributes fr. 4687 f. 89r and [89r-bis] to Vincenzo Badalocchio, copied by Tommaso Bozio and sent with his letter of 20 February 1593. These pages do not decipher the supplement. His separate 2016 study of the correspondence, Rivista di storia e letteratura religiosa 52/2, pp. 241–258, requires a final check of n. 3 and the article for this particular enclosure. The author’s deposited copy is https://www.academia.edu/23504298/ and the publisher’s issue is https://digital.casalini.it/3185572 . The former required sign-in to read the PDF and the latter offers a purchased issue. Paolo Rosson reports checking the second study but describes his check in connection with the distinct May reply. No decipherment of the February supplement was found in the other sources searched. Gallica views 97 and 98 repeat one spread. A separate manuscript image for Cassiani’s [89r-bis] has not been identified. (research/vetting_2026-12-06_ajbeling/vetting.json)"
-  },
-  {
    "id": 3996,
    "counted": true,
    "links": [
@@ -64420,7 +64392,12 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Bundles a glossed letter and unglossed ones in two systems across PARES 3528993 (458 images) and 3688100 (156), of which the finder saw 150 each. Seen 5 Dec 2026: the Hamburg letter of 1 Jan 1675 (3528993 images 10-13) has its decipherment written beside the cipher column, so it is read; Brussels 25 Mar 1675 (3688100 images 63-64) has a short marginal gloss on image 63 and a bare cipher page on image 64. Needs a per-letter list with image numbers (which letters have no gloss) and the rest of both units viewed; printed editions of Ronquillo's 1675 letters not established (CODOIN vol. 67 checked: Valenzuela, no Ronquillo letters; the Nijmegen volumes not identified). Then split: Hamburg letter read, unglossed letters as their own lead. (research/vetting_2026-12-05_spanish/vetting.json)"
+   "vetting_note": "Bundles a glossed letter and unglossed ones in two systems across PARES 3528993 (458 images) and 3688100 (156), of which the finder saw 150 each. Seen 5 Dec 2026: the Hamburg letter of 1 Jan 1675 (3528993 images 10-13) has its decipherment written beside the cipher column, so it is read; Brussels 25 Mar 1675 (3688100 images 63-64) has a short marginal gloss on image 63 and a bare cipher page on image 64. Needs a per-letter list with image numbers (which letters have no gloss) and the rest of both units viewed; printed editions of Ronquillo's 1675 letters not established (CODOIN vol. 67 checked: Valenzuela, no Ronquillo letters; the Nijmegen volumes not identified). Then split: Hamburg letter read, unglossed letters as their own lead. (research/vetting_2026-12-05_spanish/vetting.json)",
+   "vetting": {
+    "verdict": "duplicate",
+    "closed": "Superseded by item-level records 4027–4032 after screening every frame of PARES 3528993 and 3688100. Seven other dated 1675 letters have adjacent or separately filed contemporary readings. The undated sheet 139 is included with the 20 December dispatch. See research/sweep_2026-12-06_pares_ronquillo/README.md.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": 4020,
