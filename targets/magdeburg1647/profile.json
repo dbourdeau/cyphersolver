@@ -924,7 +924,8 @@
    "what": "Maintainer review (round 7), PR #1240, by Claude (AI agent) for Daniel Bourdeau: the person's check is recorded as filed and not used to re-grade. It is the contributor's own statement (Malcolm McBratney, who ran the second pass and had the two calls in front of him), not blind, a single sentence of chat with no description of the glyphs and no crop or image evidence, and nothing says he reads seventeenth-century German script. The two insertion-mark calls (f.5 frame 8, f.6v frame 11) therefore stay probable and holes; class, states and read shares are unchanged. If the maintainers accept the check, the figures in the PR table follow (f.5 52/54, f.6v 78/82, each at the bar with no unit to spare).",
    "result": "partial"
   },
-  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1339 (round 17): verify.py of nr529/no33_1645, nr540/no36_1645 and nr540/no37_1645 run and pass against the unchanged key; the three clear-copy pairings and readings are the contributor's, from the Landesarchiv images, not re-read here; no figure of record moves; read in part.", "result": "partial"}
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1339 (round 17): verify.py of nr529/no33_1645, nr540/no36_1645 and nr540/no37_1645 run and pass against the unchanged key; the three clear-copy pairings and readings are the contributor's, from the Landesarchiv images, not re-read here; no figure of record moves; read in part.", "result": "partial"},
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1344 (round 17): verify.py of nr540/no34_1645 and nr540/no35_1645 run and pass against the unchanged key; the clear-copy pairings and readings are the contributor's from the Landesarchiv images, not re-read here; no sign value or figure of record changes; read in part.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -1100,7 +1101,8 @@
     "note": "three blind sign-shape sheets on No. 29, view 244 (g/q, g/y, t/l, d/e/c, final f/n; Brice Dudout reader, sheets built and scored by AI agents), dudout/no29_fr244_sign_check/: a new pass, 188 -> 246 of 432 words on view 244 (206 without {probable}); figure of record unchanged",
     "date": "2026-11-24"
    },
-   {"who": "ajbeling", "role": "identification", "note": "contemporary clear texts of the 1645 Nos. 33 (Nr. 529 working diary), 36 and 37 (Nr. 540 Bd. 1) matched to their cipher annexes (nr529/no33_1645, nr540/no36_1645, nr540/no37_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1339"}
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear texts of the 1645 Nos. 33 (Nr. 529 working diary), 36 and 37 (Nr. 540 Bd. 1) matched to their cipher annexes (nr529/no33_1645, nr540/no36_1645, nr540/no37_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1339"},
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear copies of the 1645 Nos. 34 and 35 in Nr. 540 Bd. 1 matched to their cipher annexes (nr540/no34_1645, nr540/no35_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1344"}
   ],
   "gaps": [
    {
