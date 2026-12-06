@@ -1,0 +1,65 @@
+"""Replay the 28 May Berlin dispatch against the independently frozen table and controls."""
+import csv
+import hashlib
+import importlib.util
+import random
+from collections import defaultdict
+from pathlib import Path
+
+here = Path(__file__).resolve().parent
+root = here.parents[1]
+key_file = root / 'output/flemming1716_package_2026-12-06/wt-flemming1716/targets/flemming1716/key/key_v1.tsv'
+words = root / 'sources/raw/new_targets_2026-12-03_main/lexicon/fr_words.json'
+scoring_file = root / 'output/new_targets_2026-12-03/manteuffel1716/scripts/score.py'
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def first_choice(token):
+    return int(token.strip('[]').split('|')[0])
+
+def rows(path):
+    with path.open() as fh:
+        return list(csv.DictReader(fh, delimiter='\t'))
+
+assert digest(key_file) == '4efc0bd898b4ed8ee0056868ef149b61e4832011d4f498382fa2e9ead805a1e6'
+assert digest(words) == '75e81515ed0714c8d98d6aa0cc71ba3094834653de005f9bdbb874257639e92d'
+assert digest(here/'IMAGE.tsv') == '4003b6c933dd0370f53353312fb6a6594a279ed1c117804e94d8afe495e26b97'
+table = {int(row['number']): row for row in rows(key_file)}
+runs = defaultdict(list)
+for row in rows(here/'IMAGE.tsv'):
+    runs[row['run']].extend(map(first_choice, row['groups'].split()))
+for run, signs in runs.items():
+    values=[]
+    for n in signs:
+        row=table.get(n)
+        if row is None: values.append(f'[{n}]')
+        elif row['kind']=='code': values.append(f"[{row['value']}]")
+        else: values.append(row['value'])
+    print(f"{run}\t{len(signs)}\t{''.join(values)}")
+
+spec=importlib.util.spec_from_file_location('dresden_frozen_score',scoring_file)
+scorer=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(scorer)
+key={n:row['value'] for n,row in table.items() if row['kind']!='code'}
+def apply(mapping):
+    segments=[]
+    for signs in runs.values():
+        buf=''
+        for n in signs:
+            if n in mapping: buf+=mapping[n]
+            elif buf: segments.append(buf);buf=''
+        if buf: segments.append(buf)
+    return scorer.score(segments)
+score, covered,total=apply(key)
+rng=random.Random(1716)
+numbers=sorted(key)
+values=[key[n] for n in numbers]
+controls=[]
+for _ in range(1000):
+    shuffled=values[:]
+    rng.shuffle(shuffled)
+    controls.append(apply(dict(zip(numbers,shuffled)))[0])
+print(f'All groups: {sum(map(len,runs.values()))}')
+print(f'Covered: {covered}/{total} = {score:.4f}')
+print(f'1,000 shuffled assignments, seed 1716: median {sorted(controls)[500]:.4f}, maximum {max(controls):.4f}, at or above observed {sum(x>=score for x in controls)}')
