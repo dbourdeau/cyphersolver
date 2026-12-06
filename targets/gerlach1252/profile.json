@@ -545,7 +545,7 @@
     },
     {
       "id": "ms309-pp171-178",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "London, Wellcome Collection, MS.309 (b19695561), Johann Gerlach, Occulta scripta chymica, handwritten pp.171-175, 174a, a second 175, 176-178 (scans 0174-0183), batch O of the 28 Nov 2026 blind pass",
       "date": "1572-1576",
       "year": 1572,
@@ -1416,6 +1416,12 @@
       ],
       "result": "partial",
       "what": "Joint blind k test (JointK) and SIGNCHECK files, PR #1326 (McBratney, #1023 declaration 7446849941, result 7447685417): the 21 batch O KCHECK crops and the 20 SIGNCHECK k crops with 42 and 18 controls, re-saved and renumbered in one set, three fresh label-blind AI judges, verdict 2 of 3. Every judge 101/101: O 21/21 k (need 17), g controls 12/12; W 20/20 k (need 16), controls 18/18; easy gate 30/30. Under the pre-registered rule batch O is restored to 801/832 = 96.27% (need 791), the F to P4 k words are credited back, P4 (844, need 846) and G (811, need 815) still fail. Maintainer review (round 17): 175 manifest entries re-hashed over the committed files (0 mismatches), the sealed id-map hash matches, counts recomputed from the answer files and agree; word recounts and the scorer of SIGNCHECK were not re-run. Class unchanged: the twelve batch entries stay decoded, not read; whether batch O moves is for the maintainers. Files: jointk_6Dec2026/."
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "reading",
+      "what": "Batch O (pp.171-178) set to read by the owner's ruling of 6 Dec 2026 (a result above 95% is read): 801 of 832 words = 96.27% (need 791) after the blind k recheck of 4 Dec 2026 and the joint blind k test of 6 Dec 2026 (PR #1326); the text entry now points at the second-pass files (BLIND_O_pass3.tsv, O_pass3_v31.tsv, reading_O_pass3.md, translation_O_pass3.md). P4 (844 of 846 needed) and G (811 of 815) still fail; every other batch stays decoded, not read; the target class stays read in part.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1623,7 +1629,7 @@
       {
         "item": "whether the 'k not confirmed' of the SIGNCHECK (13 of 20) is the hook-o = k call confirmed on batch O (21 of 21, 4 Dec 2026)",
         "blocker": "needs-physical-access",
-        "detail": "The crops of both tests are in the contributor's archive, not in this repository; the sets cannot be compared here."
+        "detail": "Both crop sets are now in this repository (jointk_6Dec2026), but the judges' transcripts and the conditions of the two runs are not filed, so why the 5 Dec judges read 7 of 20 crops as l can only be answered from the contributor's own record."
       }
     ],
     "texts": [
@@ -1878,21 +1884,26 @@
       },
       {
         "doc": "ms309-pp171-178",
-        "label": "Gerlach, Occulta scripta chymica, pp.171-175, 174a, a second 175, 176-178, batch O - decoded, not read (strict judge 3,833/3,933 = 97.5%)",
-        "transcription": "blind/p20-178/O/BLIND.tsv",
-        "decryption": "blind/p20-178/O/decode_once.txt",
-        "reading": "blind/p20-178/O/reading.md",
-        "translation": "blind/p20-178/O/translation.md",
+        "label": "Gerlach, Occulta scripta chymica, pp.171-175, 174a, a second 175 (175b), 176-178, batch O, second pass v1.1: 801 of 832 words = 96.27%",
+        "transcription": "second_pass_2026-12-04/O/BLIND_O_pass3.tsv",
+        "decryption": "second_pass_2026-12-04/O/O_pass3_v31.tsv",
+        "reading": "second_pass_2026-12-04/O/reading_O_pass3.md",
+        "translation": "second_pass_2026-12-04/O/translation_O_pass3.md",
         "language": "de",
-        "state": "decoded, not read",
-        "summary": "Alchemical recipes in Early New High German with Latin passages (pp.171-175, 174a, a second 175, 176-178). First pass of record: strict judge S 3,833, E 98, N 2 of 3,933 decoded letters = 97.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for k (22 of 98 E), u for l (about 17). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+        "state": "read",
+        "summary": "Alchemical recipes in Early New High German with Latin terms (pp.171-178): distilling spirits from vitriol, a filtered water and the vitriol salt crystallised three times, oils and spirits of corals, putrefying in a sealed phial for fourteen days, the signature B A M D at the end of p.174a. Second pass of 4 Dec 2026 (the first pass of record, 97.5% by letters, stays in blind/p20-178/O/): the 47 doubt-marked signs and the judged slips checked on the full-size images (labels known), then the o-with-hook = k call tested blind by three judges (21 of 21, 4 Dec 2026) and again in the joint test of 6 Dec 2026 (101 of 101 each, PR #1326). 801 of 832 words read with nothing supplied (need 791); pp.175b, 176 and 177 are under 95% on their own, and 16 words are spelled in a form the hand writes differently. The German reading and the English are by Claude, with the holes marked; no person has checked them against the images.",
         "reading_review": {
           "grade": "B",
-          "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
           "date": "2026-12-06",
           "reader_kind": "model",
-          "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
-        }
+          "independent": false,
+          "note": "Read reading_O_pass3.md against translation_O_pass3.md as German sentences, windows on pp.171, 174a, 176 and 177 plus the hole list: coherent recipe German (distilling, filtering, crystallising vitriol salt, putrefying in a sealed phial) with holes marked in angle brackets and [?]; raw line breaks and footnoted corrections, hence B. Not checked against the images; not a person's review."
+        },
+        "cipher_words": 832,
+        "holes": 31,
+        "read_share": 0.9627,
+        "note": "Class set by the owner's ruling of 6 Dec 2026 (a result above 95% is read) for batch O only; the other batches stay decoded, not read. Without the 17 words resting on the k call the batch is 783/832 = 94.11%; the k call is the blind-tested one."
       },
       {
         "doc": "ms309-pp188-207",
