@@ -1,8 +1,8 @@
 # landsberg1677: Dietrich von Landsberg to the Westphalian envoys at Vienna, January-March 1677 (lead 1696)
 
-Status: read in part. Key lookup: the key is in the same volume (image 133). It was applied unchanged to every cipher passage in the volume. This is not a held-out test of anything; the key is the writer's own and no value was rebuilt. 79 of 85 cipher words read (0.929), under the 95% bar: 39 words in letter cipher (3 holes) and 46 code numbers (3 holes: code 111 twice, whose key word is not settled, and code 115, the probable [?Düren]). Sure-words rule applied by decision of Daniel Bourdeau, 3 Dec 2026; the contributor counted 80 of 85 (0.941) with 115 as read.
+Status: read in part (maintainer classification, 3 December 2026). The archival key gives 81 of 85 cipher words (0.953) under Daniel Bourdeau’s sure-words rule. These comprise 36 of 39 words in the letter-cipher runs and 45 of 46 code occurrences. On 3 December the maintainer counted 79 of 85 (0.929). Reading code 111 as Heister adds two occurrences. Code 115 remains probable. This key lookup had no held-out test.
 
-AI agents did all of this work on Wednesday 2 Dec 2026, from about 17:54 to 18:55 Eastern time. No person has checked any of it: not the transcriptions, the key, the reading or the counts.
+AI agents did the original work on Wednesday 2 Dec 2026, from about 17:54 to 18:55 Eastern time. No person has checked any of it: not the transcriptions, the key, the reading or the counts.
 - A lead agent (Claude Opus 5.5) settled the differences on the images, applied the key, read the passages and wrote this folder.
 - Four helper agents (Claude Opus 5.5):
   - helper 1 transcribed the key on image 133 without seeing any other file about the volume;
@@ -50,7 +50,7 @@ The images relied on are these:
   - 97 is undt (reader A "und (?)");
   - 112 is Caplirs (checked on the image);
   - 115 is probably Düren (Kurrent D with a u-bow; checked on the image);
-  - 111 is not settled (Priester or Fürster) and stays a hole.
+  - 111 reads Heister (two further image readings on 5 December, checked against the 1675 correspondence below).
 - **Codes used in the letters.** 9, 14, 20, 26, 40, 53, 57, 58, 62, 78, 83, 94, 95, 97 and 108-115.
 
 ## Method
@@ -74,7 +74,7 @@ In January 1677:
 - **Paderborn.** The Bishop of Paderborn will not abandon the estates, especially if he should obtain Münster.
 
 In February and March:
-- **The Vienna officials.** The commissary does all he can before Caplirs and also knows how to [...] himself well before de Grana (one word unread). The Imperial Vice-Chancellor and the man under code 111 suffer on the estates' account. The Chief Court Chancellor, the Imperial Vice-Chancellor, Montecuccoli and 111 are to be kept as friends.
+- **The Vienna officials.** The commissary does all he can before Caplirs and also knows how to [...] himself well before de Grana (one word unread). The Imperial Vice-Chancellor and Heister suffer on the estates' account. The Chief Court Chancellor, the Imperial Vice-Chancellor, Montecuccoli and Heister are to be kept as friends.
 - **The envoys.** It is said that the Elector of Cologne will not allow the estates to send envoys there again next year.
 
 The identifications in round brackets above and in the translation are ours and are not checked against a printed source.
@@ -102,24 +102,24 @@ The identifications in round brackets above and in the translation are ours and 
 - R04 (023 L 14-15), one word, "sein [...] verlihren" - blocker: illegible; the figures 1822301386166010 64181936 give RODI<86>CHAVREN. The 8 is darker, over another figure, and 86 is not in the key. Not read.
 - R20 (111 R 17), one word: nine figures 461951719 before "sich WOL VERSTEEN" - blocker: illegible; both readers have the same figures; an odd count, so it cannot be divided. Not read. One-figure insertions and deletions were tried at the review (3 Dec 2026): the only result all in the alphabet, WEGE (dropping the 5), does not fit the sentence.
 - R11 NEUBOURQ (053 L 3-4) - blocker: illegible (the nearest value: the figures are clear, a writer's error); last pair 42 for G, clear on the image; not a one-figure slip, so counted as a hole.
-- Code 111 (111 R 19, 125 R 1) - blocker: open-codes; the key word on image 133 is not settled (Priester or Fürster). The context, a list of Vienna ministers, wants a person. Two holes. A reader of Kurrent, or a use in the 1675 sibling volume, could settle it.
+- Code 115 (111 R 16, C32). The two earlier readers differed on the name. Düren remains probable and counts as one hole (open-codes).
 
 ## Escalation
 
-- A person who reads Kurrent could settle the key word of 111 and the figure under the dark stroke in R04 on images 133 and 023.
-- The sibling volume of 1675 (Landsberg's correspondence with the same envoys, Archivportal-D record BL2TYBUQFRZUJFKJFNRAVE5YXTDODW5W) may hold more letters in this key and further uses of 111. It is not checked.
+- A reader of Kurrent could check the probable name Düren on image 133 and the figure under the dark stroke in R04 on image 023.
+- The 1675 correspondence in W 004, Msc. VI Nr. 116 supplies a clear example of the name Heister. See the 5 December follow-up below.
 
-Checklist (added at the integration of PR #1198, 3 Dec 2026, from the notes above):
-- [x] siblings: images 001-132 of the volume swept by two readers, no cipher outside the pages listed; the envoys' ciphered replies are not in the volume; the 1675 sibling volume (Archivportal-D BL2TYBUQFRZUJFKJFNRAVE5YXTDODW5W) is not checked (Archivportal-D refused the maintainer's session, proxy 403, 3 Dec 2026)
+Checklist from the integration of PR #1198 on 3 Dec 2026, updated 5 December:
+- [x] siblings: images 001-132 of the volume swept by two readers, no cipher outside the pages listed; the envoys' ciphered replies are not in the volume; the 1675 letter checked on 5 December names General Heister twice (Nr. 116, image 120 R)
 - [x] clear-pages: no decipherment of the time in the volume apart from the two later glosses on 052 R (Käiser, renten), which agree with the key
 - [n/a] known-keys: the writer's own key sheet is in the volume and reads every passage; no other key of this correspondence is known
 - [x] print: Internet Archive metadata and web searches (2 Dec), a further web search at the review (3 Dec: Landsberg, Schmidtman, Fürstenberg, Wien 1677, Westfalen, Chiffre) and the upstream searches of 5 and 16 Nov: no edition; Google Books and HathiTrust full text not searched; Spiegel (1936) not seen
-- [n/a] key-rebuild: the key is the period sheet, applied unchanged; 111 is a question of reading the sheet's own wording, and the pair 86 is not on it
-- [x] retry: every unread item retried: R20 with one-figure insertions and deletions (no word fits), R04 and 111 on the images (not settled; they need a reader of Kurrent)
+- [n/a] key-rebuild: the key is the period sheet, applied unchanged; entry 111 reads Heister on the sheet, and the pair 86 is absent
+- [x] retry: the 3 December retry left R04 and R20 open. On 5 December two readers identified 111 as Heister on the key sheet and the 1675 letter confirmed the name. Code 115 remains probable
 
 ## Untried
 
-- The 1675 volume (above).
+- A full page-by-page search of the 1675 volume for additional cipher or keys.
 - The second-row signs under the alphabet on image 133, and the hatch marks under the runs on 022, are not explained.
 - No printed edition of these letters was found. The searches made are under `## Prior work`. Käthe Spiegel's study of Wilhelm von Fürstenberg's captivity (1936) was not seen.
 
@@ -164,6 +164,14 @@ Claude (AI agent) for Daniel Bourdeau:
   "the last letter is a slip"; it is a writer's error of more than one figure, counted as a hole (claims review, 3 Dec 2026).
 - **Write-up now**, as read in part, with the 1675 sibling volume under Escalation: R04 and R20 have outside blockers,
   and 111 needs a reader of Kurrent or the sibling volume.
+
+## Code 111 in the two 1677 letters (5 December 2026)
+
+The period key gives **Heister** between Montecuculi (110) and Caplirs (112). One reader proposed Heister from the key before finding the 1675 letter. A second reader, shown the key image without the proposal or earlier readings, independently wrote Heister. Both noted the difficulty of the joined letters. These are AI readings. The original readings of the key sheet are retained in the two reader columns of `key.tsv`. [Landesarchiv Nordrhein-Westfalen, Abteilung Westfalen, W 004, Msc. VI Nr. 119, image 133](https://www.landesarchiv-nrw.de/data01/Abt_Westfalen/Msc_VI/00119/MSC_VI_00119_133.jpg) · [Finding aid for Nr. 119](https://www.archivportal-d.de/item/YJK5OEKXRL2FKG7HBBUATGIAMESBDZRX)
+
+In the same correspondence, Johann Adolf von Fürstenberg signed a letter at Vienna on 3 November 1675. The postscript on the facing leaf names General Heister twice in clear in an account concerning the Marquis de Grana. It provides an independent witness for the family name. The key and the postscript give no first name. [W 004, Msc. VI Nr. 116, signed letter and postscript, image 120](https://www.landesarchiv-nrw.de/data01/Abt_Westfalen/Msc_VI/00116/MSC_VI_00116_120.jpg) · [Opening, image 119](https://www.landesarchiv-nrw.de/data01/Abt_Westfalen/Msc_VI/00116/MSC_VI_00116_119.jpg) · [Address to Landsberg, image 121](https://www.landesarchiv-nrw.de/data01/Abt_Westfalen/Msc_VI/00116/MSC_VI_00116_121.jpg) · [Archive inventory of images for Nr. 116](https://www.landesarchiv-nrw.de/digitalisate/Abt_Westfalen/Msc_VI/00116/mets.xml)
+
+On 23 February 1677 Landsberg names Heister beside the imperial vice-chancellor when thanking them for what they suffered on the estates’ behalf (C36). On 5 March he includes Heister among the officials whose friendship the envoys should preserve (C45). The 1677 digits at both positions were settled in the original work. [Nr. 119, image 111 R, line 19](https://www.landesarchiv-nrw.de/data01/Abt_Westfalen/Msc_VI/00119/MSC_VI_00119_111.jpg) · [Nr. 119, image 125 R, line 1](https://www.landesarchiv-nrw.de/data01/Abt_Westfalen/Msc_VI/00119/MSC_VI_00119_125.jpg)
 
 ## Prior work
 

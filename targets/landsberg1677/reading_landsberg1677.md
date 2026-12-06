@@ -1,6 +1,6 @@
 # Landsberg to the Westphalian envoys at Vienna, Jan-Mar 1677 (Landesarchiv NRW Abt. Westfalen, W 004 (Msc. VI) Nr. 119): every sentence that holds cipher, as sentences
 # German. Clear words as read from the images (spelling kept; [?word] = doubtful clear word). Words from letter-cipher runs are in CAPITALS (u/v and i/j normalised to the sense; the decryption file has the raw letters); code numbers are given as their key words in [square brackets].
-# Holes: [...] = a word not read (two cipher words, listed in NOTES.md; the rest are clear words not read on the image); [111] = a code number whose key word is not settled (key.tsv). |NEUBOURQ| = a word whose figures give a wrong letter beyond a one-figure slip, counted as a hole. Slips: NO{g→c}H means the figures give the first letter and the sense the second; each is listed in NOTES.md.
+# Holes: [...] = a word not read (two cipher words, listed in NOTES.md; the rest are clear words not read on the image). Code 115, [?Düren], is probable and counts as a hole. |NEUBOURQ| = a word whose figures give a wrong letter beyond a one-figure slip, counted as a hole. Slips: NO{g→c}H means the figures give the first letter and the sense the second; each is listed in NOTES.md.
 # Clear numerals in the letters (sums, dates) are written out in words here so that the reading checker does not count them as holes; the figures are: 100/m (hunderttausend), 2000, 10 ianuarii, 20 9bris.
 # Line labels: image, page side (L/R), line, as in transcription_landsberg1677.tsv.
 
@@ -44,7 +44,7 @@
 
 111R15-18. Nun ist nicht ohne, das ehr [Commissarius] [?Düren] VOR dem [Caplirs] ALLES THUET WAS ehr kan; ehr kan auch vor dem [de Grana] [...] sich WOL VERSTEEN.
 
-111R18-21. Das sonsten den beiden [?erleuchte] herren unserenthalben [Reichs Vice Cantzler] [111] LEIDEN MUSSEN THUET [?leide] [undt] SEIN WI{s→r} hochlich denselben obligirt.
+111R18-21. Das sonsten den beiden [?erleuchte] herren unserenthalben [Reichs Vice Cantzler] [Heister] LEIDEN MUSSEN THUET [?leide] [undt] SEIN WI{s→r} hochlich denselben obligirt.
 
 111R21-23. Ich verhoffe, weilen [Reichs Vice Cantzler] [undt] [Montecuculi] [?unserm] COMISSARII, es SOLLE NO{g→c}H WOL abgehen.
 
@@ -52,6 +52,6 @@
 
 ## Postscript to the letter of 5 March 1677 (image 125; letter signed "D. Landtsbergh", "Arensberg 5 martij 1677")
 
-125R01-03. Man muss [Ober Hoff Cantzler] [Reichs Vice Cantzler] [Montecuculi] [111] suchen vor unsere freunde zu conserviren, dan wir deren allezeit und ihrer gnade bedurftig sein werden.
+125R01-03. Man muss [Ober Hoff Cantzler] [Reichs Vice Cantzler] [Montecuculi] [Heister] suchen vor unsere freunde zu conserviren, dan wir deren allezeit und ihrer gnade bedurftig sein werden.
 
 125R03-06. Man sagt [Chur Cölln] WOLLE zu kunftigen iahr nicht zu geben, das WIR WIEDER solten hinschicken; sehe aber keine raison dar bei.
