@@ -10,6 +10,7 @@ Zbiór Popielów 454, scans 22 (cover and rules), 23 (table), 24-26 (copy). The 
 Petersburg nomenclator; it does not fit these letters.
 
 Result plainly: two of the four pre-registered pages miss the 65 % line (s584, s582L) and two pass; no page is read to the project's read bar.
+Update of 6 Dec 2026: page B (s584 L02-L17) is recorded as read at the blind judge's **group share** 337/352 = 95.74 % (owner's ruling that a result above 95 % is read; section "Page B recorded as read" at the end). It is a share of groups, not of words.
 Outcome method: read after matching with key from external sources (the method of the key). Class: "read in part", as
 ruled in #1239 (review round 6: partial, two of four pre-registered pages miss). The independent audit of PR #1227
 (4 Dec 2026, after that snapshot) proposes "not read": no reading builds sentences and no read share has been measured
@@ -266,3 +267,16 @@ What this is and is not (maintainer review, round 17):
   readers did not see the earlier judgments, but the page and its decode are not new to the project.
 - The transcription is still not settled on the image by a person (Remaining gaps above).
 
+## Page B recorded as read (6 Dec 2026, owner's ruling; round 17, Claude (AI agent) for Daniel Bourdeau, maintainer review)
+The owner ruled on 6 Dec 2026 that a result above 95 % is read. Page B (s584 L02-L17) reached **337/352 = 95.74 % in the fresh full pass of PR #1325**
+(blind strict judge, every no-value group judged NOT; need ceil(0.95 x 352) = 335), so the document `s584` is recorded **read** in `profile.json`.
+- **This is a group share, not a word share.** It counts the groups the blind judge marked SENSE. No reading with word division and no translation
+  of page B exists, so no word count was made; `fraction_read` stays "unknown" and no figure for page B may be quoted as "x % of the words".
+  Wherever the 95.74 % appears it is the judge's group share.
+- **Doubts that stay on the record**: the judge flagged 11 of its own SENSE groups as borderline, and without them the page is 326/352 = 92.6 %;
+  this is the third measurement of the same page after R4 (61.9 %) and the near-miss pass (94.89 %), each with a changed transcription step and all
+  with the key known; the transcription has not been checked on the image by a person (Remaining gaps).
+- **Not moved**: the other seven documents (s587L, s587R, s589L, s589R, s582L, s582R, s586R) stay read in part, and the target stays read in part;
+  the near-miss figures for s587R (86.76 %), s582L (91.60 %) and s582R (88.58 %) are group shares under 95 %. Status stays in progress, so no page
+  or ledger record is owed; when the target is written up, page B's status is to be stated as a group share, with a reading file and translation
+  made for it first (the writeup skill refuses a read document without them).

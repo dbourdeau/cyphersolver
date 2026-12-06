@@ -107,7 +107,7 @@
   },
   {
    "id": "s584",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 584, lines 2-17",
    "date": "8 Oct 1774 (No 1)",
    "year": 1774,
@@ -581,6 +581,12 @@
    "kind": "verification",
    "what": "Fresh full pass of page B (s584 L02-L17), PR #1325 (McBratney, issue #1023 declaration 7446928553, result 7449185978): four label-blind AI readers combined 2-of-4, the frozen key_spa_v4 and decode.py, one fresh blind strict judge (every no-value group judged NOT), scored once. Group share 337/352 = 95.74% against ceil(0.95 x 352) = 335; the judge flagged 11 of its SENSE groups as borderline and without them the page is 326/352 = 92.6%. The freeze and result stamp manifests (65 entries) were re-hashed against the committed files with no mismatch and the count was re-added from JUDGE_page_B.tsv. Blind-judge group share, not a word read share: fraction_read stays unknown and the class stays 'read in part'. Third measurement of this page after R4 (61.9%) and the near-miss pass (94.89%). Maintainer review (round 17), by Claude (AI agent) for Daniel Bourdeau.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "what": "Page B (s584 L02-L17) recorded as read by the owner's ruling of 6 Dec 2026 (a result above 95% is read), at the blind judge's group share 337/352 = 95.74% (fresh full pass, PR #1325; need 335). This is a group share, not a word share: no reading with word division or translation was made, so fraction_read stays unknown, the judge's 11 borderline groups would give 92.6%, and the pass is the third measurement of the same page after 61.9% (R4) and 94.89% (near-miss pass). Other documents and the target class unchanged (read in part).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -642,7 +648,7 @@
     "source": "PR #1227"
    }
   ],
-  "notes": "AI work, not checked by a person. Class 'read in part' as ruled in #1239 (review round 6). The independent audit of PR #1227 (4 Dec 2026, after that snapshot) found that fraction_read 1.0 was key coverage, not a read share; fraction_read is now 'unknown'. The audit proposes class 'not read'; that is left for the maintainers to rule. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md. The 'matched control' in verification is the R4 control (key shuffles stratified by band), pre-registered after three controls had failed on key shuffles (R1 scorer v1 rank 4,151 / 4,098; scorer v2 1,054 / 1,049; the pre-registered R1 word-coverage control 415 / 389); under unstratified key shuffles the pooled R4 rank is 12 / 8 (per page 65/47, 85/70, 11/8, 22/14). It shows the key beats shuffles that keep each band's values, not any shuffle of its values.",
+  "notes": "AI work, not checked by a person. Class 'read in part' as ruled in #1239 (review round 6). The independent audit of PR #1227 (4 Dec 2026, after that snapshot) found that fraction_read 1.0 was key coverage, not a read share; fraction_read is now 'unknown'. The audit proposes class 'not read'; that is left for the maintainers to rule. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md. The 'matched control' in verification is the R4 control (key shuffles stratified by band), pre-registered after three controls had failed on key shuffles (R1 scorer v1 rank 4,151 / 4,098; scorer v2 1,054 / 1,049; the pre-registered R1 word-coverage control 415 / 389); under unstratified key shuffles the pooled R4 rank is 12 / 8 (per page 65/47, 85/70, 11/8, 22/14). It shows the key beats shuffles that keep each band's values, not any shuffle of its values. Page B (s584 L02-L17) is recorded as read from 6 Dec 2026 by the owner's ruling that a result above 95% is read, at the blind judge's GROUP share 337/352 = 95.74% in the fresh full pass of PR #1325 (it is a share of groups judged sense, not a share of words; no reading file with word division or translation exists for it; the judge's 11 borderline SENSE groups taken out give 326/352 = 92.6%). The other seven documents stay read in part and the target stays read in part; fraction_read stays unknown because no word count exists.",
   "first_break": "unpublished prior"
  }
 }
