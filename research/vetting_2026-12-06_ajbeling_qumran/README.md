@@ -1,6 +1,6 @@
 # Vetting, ajbeling (2026-12-06)
 
-Andrew Beling with Codex (GPT-6). These nine leads identify individual passages in the same Cryptic B scroll, 4Q362. Emmanuel Oliveiro published the alphabet, Hebrew transcriptions and proposed readings; his edition is available in full from the University of Groningen. The fragment numbers used by the edition and the IAA image identifiers differ. [Oliveiro, *Dead Sea Discoveries* 33, pp. 159–185](https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf) · [Coordination issue #1361](https://github.com/dbourdeau/cyphersolver/issues/1361)
+Andrew Beling with an AI research agent. These nine leads identify individual passages in the same Cryptic B scroll, 4Q362. Emmanuel Oliveiro published the alphabet, Hebrew transcriptions and proposed readings; his edition is available in full from the University of Groningen. The fragment numbers used by the edition and the IAA image identifiers differ. [Oliveiro, *Dead Sea Discoveries* 33, pp. 159–185](https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf) · [Coordination issue #1361](https://github.com/dbourdeau/cyphersolver/issues/1361)
 
 | Lead | Edition and photograph | What Oliveiro read and what remains |
 |---|---|---|
