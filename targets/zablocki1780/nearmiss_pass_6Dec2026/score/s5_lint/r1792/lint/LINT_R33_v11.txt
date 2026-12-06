@@ -1,0 +1,21 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch6/READING_R33.md; copy inputs/copies/CIPHER_No289.txt; key inputs/key_v8.tsv
+words 410 (split words joined); groups 546 (punctuation 32); N3 groups 4
+first-pass alignment: FAILS at word 17 of 410, line L02: Royale j'ai cru qu'il étoit [?utile] et même
+missing lines: 0 
+banned forms: 0 
+stuck at an already marked word '[?nommé]' on L32; stopping
+corrections (word -> [?word], letters unchanged): 11
+  L02	Royale
+  L12	puisqu'elle
+  L28	écrite
+  L31	fortement
+  L31	l'ouvrage
+  L31	arrangement
+  L31	des
+  L32	France
+  L32	terminé
+  L32	Luchesini
+  L32	nommé
+after corrections: still FAILS at word 401, line L32: [?nommé] pour [?récom-] [?pense] Ambassadeur de Prusse en
+LINT FAILS

@@ -43,6 +43,10 @@ clear copy, and the first readings of them. The readings are being finished: the
   and English translation attached. An independent reading review (4 Dec 2026) grades all 39 pieces B and finds none
   read; 34 of the 37 build fewer than 0.60 clean sentences (35 before the second audit's marks)
   (`docs/_check_reading.py`). The target's class is `not read` (key obtained; the text does not yet reach the bar).
+- **Near-miss pass of 6 Dec 2026** (PR #1318, `nearmiss_pass_6Dec2026/`; blind multi-reader, key v8 unchanged): per piece, never pooled, 34 of
+  35 measured pieces clear 0.65 (0.745 to 0.922), none reaches 0.95, the slip to No 298 fails (0.622), and Nos 271, 272, 289 and 291 fail the lint and
+  count as not read. Eight decoys scored 0.000 to 0.619, so the share overstates understanding. The contributor withdraws the pooled 0.796 and 0.773.
+  The state of every piece stays `decoded, not read` until the maintainers rule. See section Near-miss pass.
 - No person has checked any passage against the images yet. Everything here is AI work.
 
 ## Scope and claim
@@ -539,6 +543,7 @@ Every gap below is open; most have no outside blocker yet, which is why the targ
 - Clear copies of 1790 to April 1792 not transcribed (79 unused despatch rows; 38 rows in the barred ranges, kept for a ciphertext-only test) - blocker: not-attempted.
 - Text in this code outside the 37 - blocker: not-attempted; ZbPop 13 s379-428 (Oct to Dec 1789, no clear copy known); ZbPop 21 for 1793-94 (no despatch inventory); missing numbers 276-278, 281, 283, 287, 295, 299 not located.
 - Decoder rules not yet applied - blocker: not-attempted; a lettered group with no key line of its own takes the bare number's value in the frozen decoders (note N3 says it should stay a gap); each value borrowed that way is a supplied value, so a hole, and the rule is to be fixed before any piece is moved to read (audit of PR #1237, S4); 1010 is Potocki as a surname and -cki in the signature (N11).
+- Near-miss pass of 6 Dec 2026: the 169 open transcription-comparison groups are not settled on the images (contributor makes no claim on them); Nos 271, 272, 289, 291 and the slip to No 298 did not pass lint v1.1 or the floor; every reader knew key v8, and the decoys show the share scores unbracketed words as read - blocker: not-attempted; images not checked, no reading made with a stricter bracket rule, and the ruling on the class of each piece is the maintainers' (the contributor's proposal is read in part per piece, none read).
 - No human check - blocker: not-attempted; no passage has been checked against the images by a person; no blind sign check yet.
 - Prior art, Szachno (1937) - blocker: needs-physical-access; he solved 14 keys of the period, not itemised in print; AGAD and the Czartoryski Library were asked on 3 Dec 2026.
 - Build scripts in `scripts/frozen/` keep the working paths (prefix shown as `<workdir>/`) - blocker: not-attempted; they run from this folder only after the paths are mapped. The scorer and `scripts/decode.py` run from this folder as filed.
@@ -552,6 +557,7 @@ Steps of the writeup skill, section 0a. `[x]` done, `[ ]` open.
 - [ ] known-keys: cabinet volumes ZbPop 445-454 sampled, 0 of 13 testable entries agree. Szachno's keys asked for, not yet seen.
 - [x] print: no edition of the Berlin despatches found (`PRIOR_ART.md`); DECODE, Tomokiyo and Lasry searched.
 - [ ] key-rebuild: alphabetical window per gap (the words that fit between neighbouring S values), as grade I proposals. Done: key v7 and key v8 from aligned evidence only (no reader guesses), each frozen and tested once; still open: the alphabetical window; the 37 are decrypted with v8 (re-decode of 5 Dec 2026) but not yet reconciled with the filed readings.
+- [ ] retry (near-miss pass, PR #1318, 6 Dec 2026): a second blind multi-reader pass with a decoy per batch and a C5 re-read of batch 3 was run and filed; it does not move any piece to read. Still open: a re-read of Nos 271, 272, 289, 291 and the slip with a reader who brackets every unvalued key word, and the image check of the 169 groups.
 - [ ] retry: image check of the 390 doubts; blind second transcription of the other 34. Done: held-out tests of key v7 (H1, six of six pass) and key v8 (H2, five VALIDATED, No 243 SPLIT; H3, twelve VALIDATED, No 334 SPLIT) in the `tools/holdout` format, manifests on #1023 before the runs.
 
 ## Credits
@@ -604,6 +610,7 @@ the script as filed; on the same 270 files turned to CRLF: 269 MISMATCH, each wi
 - `scripts/`: scorer, decoder, reading converter, key-flag and doubt-list scripts, frozen build and working scripts.
 - `timestamps/`: every RFC 3161 token and OpenTimestamps proof, `INDEX.tsv`; `v7_H1/` and `v8_H2/` for the v7 and v8 work.
 - `record/`: run log, inventories, prior-art and clear-copy searches, scan lists.
+- `nearmiss_pass_6Dec2026/`: the near-miss pass of 6 Dec 2026 (PR #1318): declaration, packs, decodes, blind readings, lint, measure, C5 re-read, stamps, scripts; its `README.md` maps it.
 - `IMAGES.md`, `PRIOR_ART.md`, `CHANGES_FROM_FROZEN.tsv`.
 
 ## Class proposal for the 1792 despatches on the sure-word count (5 Dec 2026, PR #1284, round 11; Claude (AI agent) for Daniel Bourdeau, maintainer review)
@@ -620,4 +627,26 @@ Files: `z1792/Z1792_CLASS_PROPOSAL.md`, `z1792/Z1792_SURE_WORD_COUNT.tsv` (Malco
   two gradings are not reconciled, and the reading check's clean share is 0.23 to 0.66 per piece (none at 0.70), the README's warning that it cannot be the verdict applying.
 - **Floor**: the slip to No 298 (37 words, 10 holes) is marked `floor_used = yes` in the TSV; the floor allows 2 holes, so it does not hold. The class is unaffected.
 - **Remaining gaps** (also above): the 169 open groups are not settled on the images (blocker: not-attempted); the readings were made by readers who knew key v8, the filed ones from v6.3.
+- **Docs**: no page exists (`docs/zablocki1780.html`); `Status: in progress` stays.
+
+## Near-miss pass of 6 Dec 2026 (PR #1318, round 14; Claude (AI agent) for Daniel Bourdeau, maintainer review)
+
+Folder `nearmiss_pass_6Dec2026/` (Malcolm McBratney with AI agents; no person has checked any record or passage). A second,
+blind multi-reader pass over the 39 pieces of 1792 with key v8 unchanged, after the 4 Dec first pass (PR #1280). Every stage was frozen
+and stamped and posted on #1023 before the next. Reviewed here: scope (new subfolder only, no image, no key file), and every share
+recomputed from `score/s6_measure/MEASURE_1792.tsv`: 43 rows, 35 real pieces, 34 at or above 0.65 (0.745 to 0.922), none at 0.95, no
+mismatch between a row's share and 1 - (holes + doubtful) / (words + holes). The readers were AI agents; those readings are not blind in the
+sense of ignorance of the key (they were given the v8 decode), and they count here as a measurement of the share, not as a reading by a person.
+- **Decoys**: R13 0.619, R20 0.468, R09 0.452, R38 0.452, four at 0.000. A meaningless text can score about 0.45 to 0.62 because an
+  unbracketed key word is scored as read. So the share is not "percent of the despatch understood", and the real pieces' 0.75 to 0.92 is a
+  ceiling on understanding, not a figure of it. We state this wherever the shares are quoted.
+- **C5**: batch 3 (Nos 266 to 270) was re-read by a fresh blind reader after decoy R13 reached 0.619: 0.855 to 0.897, decoy 0.000. The first
+  figures stay of record, as the contributor declared.
+- **Not measured**: Nos 271, 272, 289, 291 failed lint v1.1 (counted as not read); the slip to No 298 measured 0.622 (23 words) and fails the 0.65 line.
+- **Pooled figures**: the contributor withdraws the pooled 0.796 (PR #1284, sure-word count) and 0.773 (second audit) as figures of record. The
+  figure of 0.771 in `outcome.fraction_read` is the review-marks working figure of 4 Dec 2026, pooled; it is not changed here, and the
+  maintainers decide whether it stays.
+- **Class**: unchanged. Every `outcome.texts[]` entry stays `decoded, not read` and `outcome.class` stays `not read`. The contributor's proposal
+  is read in part per piece, none read; the ruling is the maintainers'. No share here reaches the read bar (95% of tokens as sense, measured), and the
+  decoys show it would not measure it if it did.
 - **Docs**: no page exists (`docs/zablocki1780.html`); `Status: in progress` stays.
