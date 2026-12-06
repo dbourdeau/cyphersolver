@@ -643,10 +643,11 @@ sense of ignorance of the key (they were given the v8 decode), and they count he
 - **C5**: batch 3 (Nos 266 to 270) was re-read by a fresh blind reader after decoy R13 reached 0.619: 0.855 to 0.897, decoy 0.000. The first
   figures stay of record, as the contributor declared.
 - **Not measured**: Nos 271, 272, 289, 291 failed lint v1.1 (counted as not read); the slip to No 298 measured 0.622 (23 words) and fails the 0.65 line.
-- **Pooled figures**: the contributor withdraws the pooled 0.796 (PR #1284, sure-word count) and 0.773 (second audit) as figures of record. The
-  figure of 0.771 in `outcome.fraction_read` is the review-marks working figure of 4 Dec 2026, pooled; it is not changed here, and the
-  maintainers decide whether it stays.
-- **Class**: unchanged. Every `outcome.texts[]` entry stays `decoded, not read` and `outcome.class` stays `not read`. The contributor's proposal
-  is read in part per piece, none read; the ruling is the maintainers'. No share here reaches the read bar (95% of tokens as sense, measured), and the
-  decoys show it would not measure it if it did.
+- **Pooled figures**: the contributor withdraws the pooled 0.796 (PR #1284, sure-word count) and 0.773 (second audit) as figures of record.
+- **Ruling (maintainer's delegate, 6 Dec 2026)**: (1) No piece moves to `read in part`. None reaches the 95% read bar, and eight decoys score
+  0.000 to 0.619 on the same counter (a meaningless text can score 0.45 to 0.62), so a share of 0.66 to 0.85 does not show that a piece builds
+  coherent sentences; the independent review grades all 39 pieces B. Every `outcome.texts[]` entry stays `decoded, not read` and `outcome.class`
+  stays `not read`. (2) The pooled headline is dropped: `outcome.fraction_read` (0.771) is removed from profile.json, the site and any chip
+  state the share per piece only (`outcome.texts[].read_share`, 0.657 to 0.846), and say the counter does not separate a reading from a decoy. 0.771,
+  0.773 and 0.796 stay in this file as history only. (3) Reopen when a reader brackets every unvalued key word and a decoy scores near 0.
 - **Docs**: no page exists (`docs/zablocki1780.html`); `Status: in progress` stays.
