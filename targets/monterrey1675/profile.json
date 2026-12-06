@@ -200,6 +200,39 @@
         ],
         "source": "No translation of the time seen."
       }
+    },
+    {
+      "id": "0508",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 139v (two cipher stretches with the clear in the margin); BNE Digital vol. 1 image 144 left",
+      "date": "8 May 1675",
+      "year": 1675,
+      "country": "Spain",
+      "route": "Count of Monterrey, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 234,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/holdout_v3.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDF (record 0000010219), fetched 6 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (C pivot, D; 6 Dec 2026), agreement 0.88; one decision on the image (a stray token in reader C's file, by C's own note)."
+      },
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "Clear of the time written in the margin beside each cipher stretch (lead 3982)."
+      }
     }
   ],
   "system": {
@@ -350,7 +383,7 @@
       "technique": [
         "other"
       ],
-      "what": "Bare letters of 11 Sep 1675 (Mss/2410 ff. 127r-128r) and 9 Oct 1675 (ff. 233r-234r): two blind AI readers (agreement 0.90 and 0.91), readings frozen (FreeTSA 2026-12-06 02:12:14 UTC); 9 disputes decided on the image by the lead agent, the pivot elsewhere; settled texts frozen (02:15:09 UTC) before any decode.",
+      "what": "Bare letters of 11 Sep 1675 (Mss/2410 ff. 127r-128r) and 9 Oct 1675 (ff. 233r-234r): two blind AI readers (agreement 0.90 and 0.91), readings frozen (FreeTSA 2026-12-06 02:12:14 UTC); 9 disputes decided on the image by the lead agent (who built key v3; no blind settler), the pivot elsewhere; settled texts frozen (02:15:09 UTC) before any decode.",
       "result": "worked"
     },
     {
@@ -368,7 +401,16 @@
       "technique": [
         "other"
       ],
-      "what": "Key v3 (scripts/build_key_v3.sh: key v2's alignment plus the 20 Nov 1675 letter; 219 codes, 12 values changed, 54 added) frozen with the protocol of tests M3 (key v2) and M4 (key v3) on lead 3982's marginal clear of 8 May 1675 (FreeTSA 2026-12-06 02:28:10 UTC), before the page was fetched. Three of key v3's changes (80 on, 67 ni, 23 u) are values the 11 Sep reading had marked as emendations by sense.",
+      "what": "Key v3 (scripts/build_key_v3.sh: key v2's alignment plus the 20 Nov 1675 letter; 219 codes, 12 values changed, 54 added) frozen with the protocol of tests M3 (key v2) and M4 (key v3) on lead 3982's marginal clear of 8 May 1675 (FreeTSA 2026-12-06 02:28:10 UTC), before the page was fetched. Three of key v3's changes (80 on, 67 ni, 23 u) fit emendations the 11 Sep reading had marked by sense; 80 = on probably reflects the writer's t and 8 looking alike.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Held-out tests M3 (key v2) and M4 (key v3) on lead 3982's marginal clear of 8 May 1675 (Mss/2408 f. 139v; 234 groups in two stretches, transcribed by two blind readers; manifest stamped FreeTSA 2026-12-06 02:49:35 UTC; each measured once): M3 char 0.7990, best of 200 controls 0.2990 (z 13.29): pass; M4 char 0.8445, best control 0.2984 (z 14.05): pass.",
       "result": "worked"
     }
   ],
@@ -406,7 +448,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes (24 Apr; then 24 Apr + 25 Sep), and tested on two letters it was not built from (25 Sep for key v1, 20 Nov for key v2).",
+    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes (24 Apr; then 24 Apr + 25 Sep; then with 20 Nov as well), and tested on letters it was not built from: 25 Sep (key v1), 20 Nov (key v2), and lead 3982's marginal clear of 8 May 1675 (key v2 and key v3).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -599,6 +641,18 @@
         "cipher_words": 237,
         "holes": 58,
         "translation": "translation/1009.md"
+      },
+      {
+        "doc": "0508",
+        "label": "8 May 1675, f. 139v (held-out M3 and M4)",
+        "transcription": "verification/heldout_settled_v3.tsv",
+        "contemporary": "verification/reference_source_v3.txt",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "The Germans may abandon the allied countries and withdraw to Strasbourg; Villahermosa says nothing of the Brunswick troops, which would have been more useful; at court the talk is only of the weather for the campaign; a mortification for those who look at the state of affairs: a very full vessel must spill over some time.",
+        "note": "The words rest on the marginal clear of the time; key v2 decodes 212 of 234 groups (decryption/0508.txt) and passed its held-out test M3 on it.",
+        "translation": "translation/0508.md"
       }
     ],
     "key_file": [

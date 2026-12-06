@@ -47,6 +47,12 @@ case $T in
       SYSTEM=M python3 -I scripts/aligned.py verification/key_v2.tsv transcription/raw/${L}_cipher_RC.tsv transcription/raw/${L}_cipher_RD.tsv $W/a$L.tsv; cmp $W/a$L.tsv reading/${L}_aligned_keyv2.tsv
       python3 -I scripts/count_reading.py reading/${L}_reading.md
     done
-    python3 ../../tools/holdout/freeze.py verify verification/MANIFEST_key_v3.sha256; echo "   identical";;
+    python3 -I scripts/compare.py verification/heldout3_readings/reader_C_139v_cipher.tsv verification/heldout3_readings/reader_D_139v_cipher.tsv $W/d3.tsv >/dev/null; cmp $W/d3.tsv verification/heldout_disputes_v3.tsv
+    python3 -I scripts/settle.py verification/heldout3_readings/reader_C_139v_cipher.tsv verification/heldout_decisions_v3.tsv $W/s3.tsv 2>/dev/null; cmp $W/s3.tsv verification/heldout_settled_v3.tsv
+    awk -F'\t' '($3>=1 && $3<=8) || ($3>=18 && $3<=24) {print $4}' verification/heldout_settled_v3.tsv | python3 -I verification/prep_tokens.py /dev/stdin | cmp - verification/holdout_v3.txt
+    python3 -I verification/prep_reference.py verification/reference_source_v3.txt | cmp - verification/reference_v3.txt
+    python3 -I scripts/decode.py verification/key_v2.tsv verification/heldout_settled_v3.tsv verification/heldout_disputes_v3.tsv | cmp - decryption/0508.txt
+    python3 -I scripts/decode.py verification/key_v3.tsv verification/heldout_settled_v3.tsv verification/heldout_disputes_v3.tsv | cmp - decryption/0508_keyv3.txt
+    python3 ../../tools/holdout/freeze.py verify verification/MANIFEST_key_v3.sha256; python3 ../../tools/holdout/freeze.py verify verification/MANIFEST_v3.sha256; echo "   identical";;
 esac
 rm -rf $W
