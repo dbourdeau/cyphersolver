@@ -10,8 +10,19 @@ written before decoding (its order rests on local file times only): five clear t
 **one misses it, 0.849 against 0.85** (Loss to Wackerbarth, 5 Sept 1716), because 20 transcription disagreements were
 left as gaps (25 of the 32 doubtful groups of three passages were later settled on the image by a blind reading
 under a rule written first, 6 Dec 2026; the test figures were not re-scored). Over the eight readings, 769 of 983 cipher words are read strictly (0.782): every supplied or corrected
-letter, guessed word, unvalued code and doubtful group is a hole (`scripts/count.py`). About 60 cipher items of the
-same two volumes are not transcribed. No printed reading of these letters was found.
+letter, guessed word, unvalued code and doubtful group is a hole (`scripts/count.py`). Further cipher items in both volumes await transcription. No printed reading of these letters was found.
+
+## Parallel manuscripts, 27 and 28 May 1716
+
+The parallel texts of dispatches 12 and 13 survive in the same volume. Their diplomatic wording was already on record. The project identified their relation to the cipher duplicates and uses repeated passages to document code values, including the Russians (288) and Courland (160). The 28 May cipher preserves the name Rottembourg, abbreviated to R. in the contemporaneous plaintext. The numerical label for Holstein remains uncertain. [Manuscript and code comparisons](may/28/WITNESSES.md) · [28 May cipher and replay](may/28/README.md).
+
+## Berlin dispatch, 27 May 1716
+
+The [reading of ff.47r–50v](may/README.md) follows 511 groups through the signed duplicate and postscript. Six doubtful continuation groups remain open after a second image check. The adjacent enclosures are separate papers.
+
+## July 1716 additions
+
+[Four Berlin papers, 10–19 July](july/README.md) extend the original seven-document series. The 18 July heading corrects the earlier catalogue date of 16 July. This follow-up uses the same key for partial readings of Manteuffel’s dispatches 27 and 28 and two postscripts. The reported strict share and registered test above concern the original eight reading files.
 
 ## Document
 
@@ -68,8 +79,8 @@ changes; `key/key_v1.tsv` follows the slip.
 Not in the key, and so marked as holes wherever a reading uses them: 96 and 101-106 (they stand where x, y or z is
 wanted: "deu[96]", "lu[101]", "importunité[103]", "[106]u" = zu), 103/104/130 (s or z), the slip's 97-100 "x", which
 stands for y in every place read (icy, luy, moy, seyn), and the name codes 131 (King Augustus), 177 (the Emperor),
-214 (Sweden), 279 (the Czar), all inferred from context, with 135, 175, 176, 207, 215, 226, 280, 287, 288, 488, 543,
-713, 719, 722 unidentified. Four-digit groups and groups of 500-915 stand inside words where no letter is missing and
+214 (Sweden), 279 (the Czar), initially proposed from context. The May parallel manuscripts give the tsar for 279, Russiens for 288 and a partly abbreviated expression for 131. Codes 135, 175, 176, 207, 215, 226, 280, 287, 488, 543,
+713, 719 and 722 remain unidentified. Four-digit groups and groups of 500-915 stand inside words where no letter is missing and
 look like nulls (inferred).
 
 ## Held-out test and readings, in `verification/`
@@ -140,8 +151,7 @@ What the letters say, in brief:
 
 ## Who read what before us
 
-- **Flemming's and Manteuffel's offices** (1716) enciphered, copied and presumably deciphered these letters; no
-  decipherment of the time survives on the pages read.
+- **Flemming's and Manteuffel's offices** (1716) enciphered and copied this correspondence. Contemporary clear versions of both May dispatches survive on separate folios in the same volume.
 - **Dr. Feldman, Kraków, 1925** worked out the key (the slip, file 0004): its letter table and five codes are the
   core of `key/key_v1.tsv`. Probably the Polish historian Józef Feldman (1899-1946), who worked in the Dresden archive in
   the mid-1920s and published on Augustus II and the Tarnogród confederation (inferred; the slip gives only "Dr.
@@ -179,9 +189,9 @@ What the letters say, in brief:
 
 ## Remaining gaps
 
-- About 60 cipher items of Loc. 00695/03-04 (among them 695/03 files 0205-0215, 16 July 1716, and 0356-0381, 29 Aug 1716; 695/04 files 0103-0142, Sept 1716) - blocker: not-attempted; key v1 reads every item tried, transcription is the only cost.
+- Other cipher items of Loc. 00695/03-04 (among them 695/03 files 0356-0381, 29 Aug 1716; 695/04 files 0103-0142, Sept 1716) - blocker: not-attempted; key v1 reads every item tried, transcription is the only cost.
 - The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and of the 29 Aug 1716 letter (files 0387-0389, 0392-0396) - blocker: not-attempted; same key.
-- Name codes not on the slip (131, 135, 175, 176, 177, 207, 214, 215, 226, 279, 280, 287, 288, 488, 543, 713, 719, 722 and others) - blocker: open-codes; four inferred from context (131 King Augustus, 177 the Emperor, 214 Sweden, 279 the Czar) and kept out of the key.
+- Unresolved name codes include 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722. The May parallels confirm 279 and 288, while 131 and 284 have abbreviated referents. See [the manuscript comparison](may/28/WITNESSES.md).
 - The values of 96, 101-106, 130 and the slip's 97-100 (read as y) - blocker: not-attempted; a new frozen test on an unread letter would settle them; marked as holes meanwhile.
 - 2 doubtful groups of 04-0096, 3 of 04-0248 and 2 of 03-0147, left unsettled after a blind image reading - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions.
 - DECODE records 7854, 7855, 7856 (Flemming keys of Loc. 03233/02) - blocker: not-attempted; their images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive.
@@ -253,6 +263,10 @@ read; probably the clerk's slip, inferred), 04-0096 run 4 group 72 (62 = n after
 - No person has checked the transcriptions or the readings against the images. Several readings rest on one AI
   reader's decision on doubtful groups; these are marked.
 - `reading_review` is left to the maintainers.
+
+## Loss in Copenhagen, 15 September 1716
+
+The 601 active cipher groups on folio 133 describe the generals’ written advice on the proposed landing in Scania and the orders to General Repnin. This copy was enclosed with Manteuffel’s letter of 22 September. The 15 September report has its own [reading, source images and British parallel](september/READING.md) and [replay](september/README.md).
 
 ## Files
 
