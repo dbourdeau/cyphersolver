@@ -1353,6 +1353,51 @@
    ],
    "what": "Maintainer review (round 11), PR #1282 (summary file only), by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11): scope checked (one file, no images, no binaries); the section table re-read against the arithmetic (words minus union of lost calls: D 971-42=929 vs 944 needed, H 898-12=886 vs 882, P4 864-21=843 vs 846, P5 504-3=501 vs 497, G 816-7=809 vs 815; all consistent). Nothing re-measured against the images and no blind run repeated; the SIGNCHECK answers, scorer and hashes are in the contributor's archive, not in this repository. No word moves to sure and no state changes: every section stays decoded, not read, and the target stays read in part (pp.7-19). The summary does not cover batches K, L and O or pp.188-207, and its 'k not confirmed' (13 of 20 judged k, 7 read as l) sits beside the 4 Dec 'hook-o = k' recheck of batch O (CONFIRMED, 21 of 21); whether the two k calls are the same sign is not stated. Second pass, not the figure of record; no person has checked it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "result": "failed",
+   "what": "Blind recheck of the de call (ARW read as SIG + SEVEN in batches I, N, P1), second_pass_2026-12-06/de_recheck/. Protocol PROTOCOL_DE_v1.0.md committed (git a179fdee444) before any crop was cut; pool 120 de-call targets and 114 g controls with a region in the batch crops/regions.tsv; 40 + 40 drawn (seed 20261206), shuffled (seed 20261207), 205 x 180 px windows cut by script from the full-size IIIF scans, no labels; one judge (an AI model, this session) who had not opened the id map; answers (ANSWERS_DE.tsv) written before the id map was read. Rule fixed beforehand: confirmed if >= 32 of 40 targets read de and >= 34 of 40 controls read g. Result: targets de 30, g 1, x 9; controls g 19, de 8, x 13. NOT CONFIRMED (75.0% and 47.5%); 22 of 80 crops were cut or touching a neighbour (the reader's own regions), and 8 of 24 N controls were read de, so the judge could not hold the line. One judge, not three; same model family as the readers; no person. Not a refutation; no class changes (I, N, P1 already fail the strict count)."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "result": "partial",
+   "what": "Rule R4 (batches F and H: MM read as s). A blind shape recheck could not be built (no sure rounded-m or f/long-s control crops with regions in the F and H tables). Lexical check instead, not blind to sense: of the 37 H words whose note gives the word R4 produced, replacing the MM site by s, f, n, m gives a word of the de, la or en lexicons (lang/lexicons) for 34, 15, 13 and 8. It is the evidence the rule was built on, not an independent test. RESULT_DE_v1.0.md."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "partial",
+   "what": "Reading review of pp.20-123 and 161-178: 3 windows of 8 consecutive lines per batch D-O (36 windows, 288 lines; seed 20261206 plus the batch letter) read from the twelve reading.md files by a model session other than the decoder; all 36 build coherent German or Latin sentences with scattered marked words. reading_review grade B (reader_kind model) recorded on the twelve entries. A sample, not every line, and no person. The entries stay 'decoded, not read' (no batch clears the 95% word bar on shape calls a blind judge confirmed)."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "result": "worked",
+   "what": "Fresh held-out test of pp.188-207: looked for unspent cipher text. The Wellcome IIIF answered; scans 0213 and 0214 (pp.208 and 209) fetched at 1200 px and read: p.208 begins 'Psalmus CXXXIX' and both pages are the German Psalm 139 in clear script, p.209 ending 'Amen. B A M D'. No cipher after p.207, so no unmeasured passage exists (Q3 measured 2 Dec, Q1 and Q2 calibrated on). No test frozen; recorded as too-short."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "partial",
+   "what": "Page-by-page reading of pp.188-190, 196-203 and 205-207 (13 sections; pp.194 and 204 keep Brice Dudout's) written from dudout/p188-207/decryption_p188-207.txt by a model session, no image consulted: second_pass_2026-12-06/reading_p188-207_pages.md. Counted by script: 1,395 words, 142 carry a mark, about 85 of the unmarked words differ from the decode in a letter (spelling normalised in the Latin and Italian, or read from the sense), so about 1,168 sure = 83.7%. The two reader slips (ARW for de in pp.188-201, de for g in pp.202-207) are restored as [de] and [g] and so are not sure. Filed 'decoded, not read'. The 195 doubt-marked and 36 # signs are not yet checked on the images (not-attempted, workable)."
   }
  ],
  "outcome": {
@@ -1523,9 +1568,9 @@
     "detail": "Not settled on the images; the second reader covers four pages only. Second passes of 4-5 Dec 2026 attempted these (labels known, key_v3.1); the holes left are signs undecided at the IIIF ceiling (illegible; a capture above it or the volume could settle them); the decode of record stays the first pass."
    },
    {
-    "item": "pp.20-123 and 161-178: no reading_review; German reading and English filed but entries stay decoded, not read",
-    "blocker": "not-attempted",
-    "detail": "Needs a reviewer (maintainers)."
+    "item": "pp.20-123 and 161-178: twelve entries stay 'decoded, not read' after the sampling review of 6 Dec 2026 (36 windows of 8 lines, all coherent; reading_review grade B by a model recorded)",
+    "blocker": "illegible",
+    "detail": "No batch clears the 95% word bar on shape calls a blind judge confirmed; the signs still undecided are at the IIIF ceiling, listed per batch. No person has reviewed the readings."
    },
    {
     "item": "scribe's page numbers (57 then 68; 100a, no 101; two pages 175 and a 174a)",
@@ -1533,19 +1578,34 @@
     "detail": "Not compared with the Wellcome foliation or the volume."
    },
    {
-    "item": "pp.188-207: pre-registered held-out test of the blind transcription with key_v2 failed (S = 0.755 < 0.85 on pp.202-207; controls max 0.384); the frozen lexicon had no Italian (post hoc with Italian 0.862, not decisive)",
-    "blocker": "not-attempted",
-    "detail": "Q3 is spent. A fresh test needs new held-out pages or a second independent transcription; the 195 doubt-marked signs need a look at the images. A blind sign plate (dudout/p188-207/plate-0312/, controls 4/4) confirmed both reader slips on 13 signs; the k sign of kolben/erkalten is an 'anchor' shape of its own, not checked further."
+    "item": "pp.188-207: a fresh held-out test of the blind transcription with key_v2 (the test of 2 Dec 2026 failed: S = 0.755 < 0.85 on pp.202-207)",
+    "blocker": "too-short",
+    "detail": "Every cipher page of pp.188-207 is spent (Q3 measured, Q1 and Q2 used to calibrate); pp.208-209 (scans 0213-0214) are the German Psalm 139 in clear, ending B A M D, so no unmeasured cipher text remains after p.207; a measured passage is burnt (tools/holdout/README.md)."
    },
    {
-    "item": "pp.188-207 except 194 and 204: decoded, not read",
+    "item": "pp.188-207 except 194 and 204: read page by page from the decode (13 sections, 1,395 words, about 1,168 sure = 83.7%); the 195 doubt-marked and 36 # signs not looked at on the images",
     "blocker": "not-attempted",
-    "detail": "Readings to follow page by page if the transcription doubts are settled."
+    "detail": "Workable: a second image pass of pp.188-207 as done for pp.20-178 on 4-5 Dec 2026; the Wellcome IIIF answered on 6 Dec 2026."
    },
    {
     "item": "pp.194 and 204: the readings are a model's and not yet checked against the images by a person, so they are filed 'decoded, not read'",
     "blocker": "needs-physical-access",
     "detail": "Three sentences of each page to be compared with the Wellcome images (Public Domain Mark) by a person; this session's proxy refuses iiif.wellcomecollection.org. The six plate-confirmed words still marked restored in the readings also want the transcription corrected and re-decoded before they count as sure."
+   },
+   {
+    "item": "the de calls of batches I, N and P1 (ARW read as SIG + SEVEN): blind recheck of 6 Dec 2026 not confirmed (single judge: 30 of 40 targets de, 19 of 40 controls g; 22 of 80 crops unreadable as centred)",
+    "blocker": "illegible",
+    "detail": "The de/g difference is not separable by this judge from the scans on the reader's own crops (8 of 24 N controls read de); a three-judge or a person's recheck on better-centred crops is the way on; no better image exists (IIIF ceiling)."
+   },
+   {
+    "item": "rule R4 (batches F and H, MM read as s): no blind shape recheck could be built; lexical check only (34 of 37 H words make a word with s, 15 with f, 13 with n, 8 with m)",
+    "blocker": "too-short",
+    "detail": "No sure rounded-m or f/long-s control crops with regions exist in the F and H tables beside the 38 MM crops."
+   },
+   {
+    "item": "whether the 'k not confirmed' of the SIGNCHECK (13 of 20) is the hook-o = k call confirmed on batch O (21 of 21, 4 Dec 2026)",
+    "blocker": "needs-physical-access",
+    "detail": "The crops of both tests are in the contributor's archive, not in this repository; the sets cannot be compared here."
    }
   ],
   "texts": [
@@ -1609,7 +1669,14 @@
     "translation": "blind/p20-178/D/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.20-29). First pass of record: strict judge S 4,469, E 130, N 41 of 4,640 decoded letters = 96.3% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: q for w (65 of 130 E), d for z (35). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.20-29). First pass of record: strict judge S 4,469, E 130, N 41 of 4,640 decoded letters = 96.3% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: q for w (65 of 130 E), d for z (35). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp30-39",
@@ -1620,7 +1687,14 @@
     "translation": "blind/p20-178/E/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.30-39 (p.39 no cipher)). First pass of record: strict judge S 3,646, E 76, N 28 of 3,750 decoded letters = 97.2% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: r for z (45 of 76 E). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.30-39 (p.39 no cipher)). First pass of record: strict judge S 3,646, E 76, N 28 of 3,750 decoded letters = 97.2% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: r for z (45 of 76 E). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp40-49",
@@ -1631,7 +1705,14 @@
     "translation": "blind/p20-178/F/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.40-49). First pass of record: strict judge S 3,937, E 420, N 79 of 4,436 decoded letters = 88.8% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: r for u/v (300 of 420 E), f for long s (40). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.40-49). First pass of record: strict judge S 3,937, E 420, N 79 of 4,436 decoded letters = 88.8% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: r for u/v (300 of 420 E), f for long s (40). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp50-69",
@@ -1642,7 +1723,14 @@
     "translation": "blind/p20-178/G/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.50-57, 68, 69 (scribe's numbers jump 57 to 68, no image missing)). First pass of record: strict judge S 4,484, E 65, N 31 of 4,580 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: k for g/d (17 of 65 E), l for x/k (11). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.50-57, 68, 69 (scribe's numbers jump 57 to 68, no image missing)). First pass of record: strict judge S 4,484, E 65, N 31 of 4,580 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: k for g/d (17 of 65 E), l for x/k (11). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp70-79",
@@ -1653,7 +1741,14 @@
     "translation": "blind/p20-178/H/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.70-79). First pass of record: strict judge S 4,652, E 115, N 5 of 4,772 decoded letters = 97.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: f for long s/sz (39 of 115 E), p for Latin q (21). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.70-79). First pass of record: strict judge S 4,652, E 115, N 5 of 4,772 decoded letters = 97.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: f for long s/sz (39 of 115 E), p for Latin q (21). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp80-89",
@@ -1664,7 +1759,14 @@
     "translation": "blind/p20-178/I/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.80-89). First pass of record: strict judge S 5,643, E 186, N 51 of 5,880 decoded letters = 96.0% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for d/de/k (104 of 186 E). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.80-89). First pass of record: strict judge S 5,643, E 186, N 51 of 5,880 decoded letters = 96.0% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for d/de/k (104 of 186 E). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp90-99",
@@ -1675,7 +1777,14 @@
     "translation": "blind/p20-178/J/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.90-99). First pass of record: strict judge S 6,113, E 90, N 39 of 6,242 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: l for k (23 of 90 E), g for k/d (21). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.90-99). First pass of record: strict judge S 6,113, E 90, N 39 of 6,242 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: l for k (23 of 90 E), g for k/d (21). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp100-109",
@@ -1686,7 +1795,14 @@
     "translation": "blind/p20-178/K/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.100, 100a, 102-109 (no p.101)). First pass of record: strict judge S 4,589, E 86, N 11 of 4,686 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for k/d/x (20 of 87 E in the judge's count), r and l for other letters. The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.100, 100a, 102-109 (no p.101)). First pass of record: strict judge S 4,589, E 86, N 11 of 4,686 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for k/d/x (20 of 87 E in the judge's count), r and l for other letters. The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp110-119",
@@ -1697,7 +1813,14 @@
     "translation": "blind/p20-178/L/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.110-119). First pass of record: strict judge S 4,324, E 70, N 23 of 4,417 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: l (14 of 70 E) and d for z (10). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.110-119). First pass of record: strict judge S 4,324, E 70, N 23 of 4,417 decoded letters = 97.9% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: l (14 of 70 E) and d for z (10). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp120-123",
@@ -1708,7 +1831,14 @@
     "translation": "blind/p20-178/M/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.120-123). First pass of record: strict judge S 1,857, E 62, N 5 of 1,924 decoded letters = 96.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: r for u (32 of 62 E), e for p (8). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.120-123). First pass of record: strict judge S 1,857, E 62, N 5 of 1,924 decoded letters = 96.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: r for u (32 of 62 E), e for p (8). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp161-170",
@@ -1719,7 +1849,14 @@
     "translation": "blind/p20-178/N/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.161-170 (p.163 no cipher)). First pass of record: strict judge S 3,672, E 263, N 146 of 4,081 decoded letters = 90.0% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: c for r on a pale sign (126 of 263 E), r for u (60). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.161-170 (p.163 no cipher)). First pass of record: strict judge S 3,672, E 263, N 146 of 4,081 decoded letters = 90.0% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: c for r on a pale sign (126 of 263 E), r for u (60). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp171-178",
@@ -1730,7 +1867,14 @@
     "translation": "blind/p20-178/O/translation.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.171-175, 174a, a second 175, 176-178). First pass of record: strict judge S 3,833, E 98, N 2 of 3,933 decoded letters = 97.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for k (22 of 98 E), u for l (about 17). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review."
+    "summary": "Alchemical recipes in Early New High German with Latin passages (pp.171-175, 174a, a second 175, 176-178). First pass of record: strict judge S 3,833, E 98, N 2 of 3,933 decoded letters = 97.5% (judge/RECOUNT.txt); shuffle control 0 of 5,000 at seeds 20261112 and 7. Recurring slips: g for k (22 of 98 E), u for l (about 17). The German reading (slips corrected only where the judge names them, each listed) and the English are by Claude, unchecked by a person; state stays 'decoded, not read' until a reviewer records a reading_review.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a model (Claude), a different session from the decode and the reading, sampling review of 6 Dec 2026",
+     "date": "2026-12-06",
+     "reader_kind": "model",
+     "note": "Sample review: 3 windows of 8 consecutive lines of this batch's reading.md (seed 20261206 + the batch letter, 24 lines), all three read as coherent German or Latin sentences with scattered marked words (corrections in angle brackets, [?] holes). Grade B: raw line breaks, footnoted corrections. Not a review of every line and not a person's; the entry stays 'decoded, not read' because the batch does not clear the 95% word bar on shape calls a blind judge confirmed."
+    }
    },
    {
     "doc": "ms309-pp188-207",
@@ -1763,7 +1907,9 @@
     "decryption": "dudout/p188-207/decryption_p188-207.txt",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "German recipes pp.188-198 (spiritus vini through five phials, sal tartari, sal armoniac, a calx of Luna), Latin pp.199-203 (lapis philosophorum, oleum philosophorum, projection, multiplicatio), Italian pp.203-207 (another lapis, multiplicatio, proiectio, oleum vitrioli). p.188 lines 12-17 hold a block of symbols with cipher signs that decode as the alphabet in order, possibly the scribe's sign table. Recipe-level summary by an AI model from the decode, unchecked."
+    "summary": "German recipes pp.188-198 (spiritus vini through five phials, sal tartari, sal armoniac, a calx of Luna), Latin pp.199-203 (lapis philosophorum, oleum philosophorum, projection, multiplicatio), Italian pp.203-207 (another lapis, multiplicatio, proiectio, oleum vitrioli). p.188 lines 12-17 hold a block of symbols with cipher signs that decode as the alphabet in order, possibly the scribe's sign table. Recipe-level summary by an AI model from the decode, unchecked.",
+    "reading": "second_pass_2026-12-06/reading_p188-207_pages.md",
+    "note": "Read page by page from the decode on 6 Dec 2026 (pp.188-190, 196-203, 205-207; 1,395 words, 142 marked, about 1,168 sure = 83.7%; no image consulted): decoded, not read."
    }
   ],
   "key_file": [
