@@ -1,6 +1,6 @@
 # Test plan: the State Department code sheet against the clerk's decipherment of John Quincy Adams's No. 55 (22 June 1811), then the half line Ford left out
 
-Written Monday 23 November 2026 from about 00:31 Eastern (the clock labels in this file are my own; the file's modification time and the checksum file written before the run are the record of order) by an AI agent (Claude Opus 5.5, the session running this task). No person has checked it. Script: `scripts/run_test.py`; its sha256 and this file's are recorded in `SHA256_before_run.txt` before the run.
+Written Monday 23 November 2026 from about 00:31 Eastern (the clock labels in this file are my own; the file's modification time and the checksum file written before the run are the record of order) by an AI agent (the session running this task). No person has checked it. Script: `scripts/run_test.py`; its sha256 and this file's are recorded in `SHA256_before_run.txt` before the run.
 
 ## What the planner had seen before writing this
 
