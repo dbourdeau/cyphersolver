@@ -103,6 +103,39 @@
       }
     },
     {
+      "id": "1025ps",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409, f. 119r (cipher postscript, headed P.D.); translation at the end of f. 118r-v; BNE Digital vol. 2 image 123 R",
+      "date": "25 Oct 1673",
+      "year": 1673,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 184,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/holdout_v3.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDF (record 0000010219), fetched 3 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (C, D; 6 Dec 2026), settled with C as pivot; 6 decisions on the image (5 naming or reading of ax/uy, 1 colon made a point) by the lead agent before any decode."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, the last paragraph of f. 118r-v."
+      }
+    },
+    {
       "id": "0913",
       "read": "read in part",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 50r-v; BNE Digital vol. 1 images 54 R, 55 L",
@@ -277,6 +310,33 @@
       ],
       "what": "Integration of PR #1218 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent, after PR #1217. Checked: scripts/check_all.sh reproduces every derived file; tools/holdout/check.py valid (C1 0.7599 pass; C2 0.6134 against the 0.70 bar, reported as a miss first in NOTES); the 13 Sep 1673 count 70 strict of 147 (0.476) recomputed. Fixups: English translations of the four texts written (translation/0911.md, 1009.md, 1025.md, 0913.md); reading reviews A for the three letters with a translation of the time, B for the 13 Sep 1673 draft reading, noted as at the edge of decoded, not read. Lead 3981's finder, Brice Dudout (lead 2253), keeps his new cipher credit.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Code-by-code comparison of the 25 Oct 1673 letter with keys v1 and v2 (scripts/compare_1673.sh, key-anchored monotone alignment; reading/compare_1673_1675.md): with the reference cut where the held-out cipher ends, 82% of keyed groups align to their key-v2 value (429 of 524), as on a 1675 letter key v1 never saw (81%); shuffled keys 13-15%. The C2 reference ran on 331 letters past the cipher (the postscript f. 119r). Post hoc C2 score with the cut reference 0.8147 (best control 0.2339); the registered C2 miss stands.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Key v3 (scripts/build_key_v3.sh: key v2's alignment plus 25 Oct 1673, reference cut; 157 codes) and protocol C3 frozen and stamped (FreeTSA 2026-12-06 02:28:12 UTC) before f. 119r was transcribed; two blind readers; held-out frozen and stamped 02:31:51 UTC; measured once: char 0.8671, best of 200 controls 0.2931 (z 13.72): pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "reading",
+      "technique": [
+        "other"
+      ],
+      "what": "13 Sep 1673 decoded again with key v3 unchanged (272 of 282 groups in key) and read with departures marked: 84 strict words of 126 (0.667; key v2 draft 70 of 147). Proposed to the maintainers; the recorded class (decoded, not read, 3 Dec) and fraction_read are left as they set them.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -313,7 +373,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes (11 Sep 1675; then 11 Sep + 9 Oct 1675). Key v1 passed a held-out test on 9 Oct 1675; key v2 missed its held-out test on 25 Oct 1673 (0.6134 against 0.70).",
+    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes (11 Sep 1675; then 11 Sep + 9 Oct 1675; then with the 25 Oct 1673 letter as well). Key v1 passed a held-out test on 9 Oct 1675; key v2 missed its held-out test on 25 Oct 1673 (0.6134 against 0.70; the reference ran on past the end of the held-out cipher, see reading/compare_1673_1675.md); key v3 passed its held-out test on the postscript of 25 Oct 1673, f. 119r (0.8671 against a best control of 0.2931).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -341,6 +401,12 @@
       },
       {
         "who": "ajbeling",
+        "role": "solution",
+        "note": "Andrew Beling, with AI agents: the 1673 alignment compared with the 1675 key code by code; key v3 built and passed a frozen held-out test on the 1673 postscript (f. 119r, transcribed blind by two readers); the 13 Sep 1673 letter read again with key v3",
+        "date": "2026-12-06"
+      },
+      {
+        "who": "ajbeling",
         "role": "transcription",
         "note": "Andrew Beling, with AI agents: every cipher text and translation read blind by two readers",
         "date": "2026-12-03",
@@ -362,24 +428,19 @@
     ],
     "gaps": [
       {
-        "item": "the 1673 letters: key v2 missed its held-out test on 25 Oct 1673 (0.6134)",
+        "item": "codes not in key v3: 10 groups in the 13 Sep 1673 letter (ld 4, ec 2, 69, 87, the opening sign, #4bar)",
         "blocker": "open-codes",
-        "detail": "either a variant key in 1673 or the translation's paraphrase; not yet examined; the 1673 reading of f. 50 rests on a key that missed its 1673 test"
+        "detail": "the Constable's other translated letters (Mss/2409 f. 113; Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495) are not yet aligned (not attempted)"
       },
       {
-        "item": "codes not in key v2: 25 groups in the 13 Sep 1673 letter",
+        "item": "11 unread stretches in the 13 Sep 1673 letter (key v2 reading); 10 unread stretches and 32 words with a departure in the key v3 re-read proposed on 6 Dec",
         "blocker": "open-codes",
-        "detail": "the Constable's other translated letters (Mss/2409 f. 113; Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495) are not yet aligned"
+        "detail": "listed in reading/0913_reading.md and reading/0913_reading_keyv3.md"
       },
       {
-        "item": "11 unread stretches in the 13 Sep 1673 letter",
-        "blocker": "open-codes",
-        "detail": "listed as [?: ...] in reading/0913_reading.md"
-      },
-      {
-        "item": "cipher page Mss/2409 f. 119r (image 123 R), undated; cipher letters with no clear in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs); bare letters Mss/2410 ff. 77, 169, 304 (1675)",
-        "blocker": "open-codes",
-        "detail": "images held locally, not transcribed (not attempted)"
+        "item": "cipher letters with no clear in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs); bare letters Mss/2410 ff. 77, 169, 304 (1675)",
+        "blocker": "not-attempted",
+        "detail": "Mss/2410 images held locally, not transcribed"
       }
     ],
     "texts": [
@@ -457,6 +518,18 @@
         "cipher_words": 147,
         "holes": 77,
         "translation": "translation/0913.md"
+      },
+      {
+        "doc": "1025ps",
+        "label": "25 Oct 1673, postscript f. 119r (held-out C3)",
+        "transcription": "verification/heldout_settled_v3.tsv",
+        "contemporary": "verification/reference_source_v3.txt",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "News that a great number of bales of the Count of Monterrey's goods are being shipped to San Sebastián and sold for him through the accountant Mendiriz and Desmottes, without sparing church property; Villahermosa is asked to report what he learns.",
+        "note": "The words rest on the translation of the time (the last paragraph of f. 118r-v); key v3 decodes 181 of 184 groups and passed its held-out test on this page. Key v3 decode: decryption/1025ps_keyv3.txt.",
+        "translation": "translation/1025.md"
       }
     ],
     "key_file": [
