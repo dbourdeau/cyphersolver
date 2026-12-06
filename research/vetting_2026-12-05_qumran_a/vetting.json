@@ -1,0 +1,360 @@
+{
+ "3864": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://lexicon.qumran-digital.org/transcriptions/4Q298/2026-10-06/index.html (Qumran-Digital diplomatic transcription, version 2026-10-06, after Pfann and Kister, DJD 20), fetched 5 Dec 2026, frg. 5 ii.",
+   "extent": "4Q298 frg. 5 ii lines 7-10: line 7 begins with four circled (unidentified) signs and a doubtful final kaf, then 'וא['; lines 8-10 read השחר וק[, גבולותיו[, שם גבולות[.",
+   "cipher": "Cryptic A text whose alphabet Milik established in the 1950s; the whole manuscript is deciphered in DJD 20 and in the Qumran-Digital transcription. At 5 ii 7 the edition gives four damaged signs as unidentified: the gap is illegibility, not undeciphered ciphertext. Leon Levy DSS Digital Library pages are a JS viewer; the image URL in the page (lh*.ggpht.com, '=s0') serves at most 1200 px to scripts, so the leaf was not examined at full size; the verdict rests on the printed decipherment."
+  },
+  "prior_art": {
+   "decode": "decode_search.py run 5 Dec 2026 on 'Qumran', 'Dead Sea', '4Q': 0 records; DECODE does not list 4Q298 Words of the Maskil.",
+   "tomokiyo": "Cryptiana not indexed for 4Q298 or the Words of the Maskil (web search restricted to cryptiana.web.fc2.com, 5 Dec 2026: nothing).",
+   "lasry": "GL.htm (Lasry's keys list) fetched 5 Dec 2026: no Qumran or Hebrew entry; no Lasry paper on 4Q298 found.",
+   "edition": "Pfann and Kister, '4QcryptA Words of the Maskil to All Sons of Dawn', DJD 20 (1997) pp. 1-30 (Orion records 56320, 62339); its text is what Qumran-Digital reproduces, opened at frg. 5 ii 7.",
+   "literature": "Kampen, Wisdom Literature (Eerdmans 2011) pp. 270-279 and Lange in Outside the Bible (2013) found via Orion as commentaries on 4Q298; no proposal for the four signs found."
+  },
+  "key_check": "The Cryptic A sign table (Milik; Pfann DJD 36) is the key; it is what the edition already applies. No key question remains.",
+  "key_held": "Cryptic A alphabet in print (Pfann, DJD 36 and DJD 20); applied by the edition, not retested here.",
+  "duplicates": "known.py '4Q298' and 'Maskil': only this lead's own row and its sweep (research/sweep_2026-11-22_qumran_passages); targets/4q313 cites 4Q298 only for letter comparison. No catalogue entry.",
+  "searches": [
+   {
+    "query": "4Q298 \"Words of the Maskil\" Sons of Dawn cryptic A Pfann Kister DJD 20 edition fragment 5",
+    "result": "Orion bibliography records of the DJD 20 edition and two commentaries; nothing on frg. 5 ii 7."
+   },
+   {
+    "query": "Qumran-Digital transcription 4Q298 (fetched)",
+    "result": "Diplomatic text of all fragments; 5 ii 7 = four unidentified signs + doubtful kaf, rest of the fragment read."
+   },
+   {
+    "query": "known.py \"4Q298\" \"Maskil\"",
+    "result": "Only lead 3864 and its own sweep files."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "4Q298 is deciphered in print (Pfann and Kister, DJD 20, 1997; Qumran-Digital diplomatic transcription frg. 5 ii). The four signs at 5 ii 7 are left unidentified by the edition because they are damaged; this is a palaeographic gap in an already-read Cryptic A text, not an unread cipher."
+ },
+ "3865": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "transcription",
+   "where": "Geller, 'Babylonian Physiognomic Omens in Cryptic Hebrew Orthography', Aestimatio 4 (2023), UCL Discovery PDF https://discovery.ucl.ac.uk/id/eprint/10193507/1/Geller%202023%20Aest%204%20Qumran%20Phys.pdf, section 1.1, read 5 Dec 2026.",
+   "extent": "The detached fragment (Popović's frg. 2, Geller's '1.1 Fragment 1'): lines 1-7 printed in Hebrew, transliteration and English translation (teeth, beard, voice, stature, fingers, thighs, feet, 'and he is lucky').",
+   "cipher": "Hebrew written left to right with paleo-Hebrew and two Greek letters and few final forms; Geller prints a full text and translation of the fragment and discusses Popović's 2007 readings word by word. What remains disputed is placement and a few word readings, not the script. Leon Levy DSS Digital Library pages are a JS viewer; the image URL in the page (lh*.ggpht.com, '=s0') serves at most 1200 px to scripts, so the leaf was not examined at full size; the verdict rests on the printed decipherment."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026 ('Qumran', 'Dead Sea', 'Hebrew'): no record of 4Q186 Zodiacal Physiognomy on DECODE.",
+   "tomokiyo": "No Cryptiana page names 4Q186 or the physiognomy text (site-restricted web search, 5 Dec 2026).",
+   "lasry": "Lasry has published nothing on 4Q186; GL.htm has no Qumran item (fetched 5 Dec 2026).",
+   "edition": "Popović, Reading the Human Body (Brill 2007) and the full edition in The Mermaid and the Partridge (2011) pp. 221-258 (Orion 58987); Allegro DJD 5 earlier. Geller 2023 re-edits the text and was opened at the detached fragment.",
+   "literature": "Geller 2023 (opened, sections 1.1 and 3) and Schreiber 2019, cited there, on Akkadian parallels; all treat the text as read and argue over order and wording."
+  },
+  "key_check": "No key involved: the 'cipher' is reversed direction plus mixed alphabets, already resolved by Allegro and Popović.",
+  "duplicates": "known.py '4Q186' and 'Physiognomy': only this lead's row and its sweep folder; no catalogue entry or target.",
+  "searches": [
+   {
+    "query": "4Q186 zodiacal physiognomy Popović Geller reversed script Greek Paleo-Hebrew cryptic reconstruction",
+    "result": "Geller 2023 open-access PDF, Popović's 2011 full edition and 2007 monograph; text read in both."
+   },
+   {
+    "query": "Geller 2023 Aestimatio PDF (downloaded, section 1.1 fragment 1)",
+    "result": "Full Hebrew text, transliteration and translation of the detached fragment, with notes against Popović's readings."
+   },
+   {
+    "query": "known.py \"4Q186\" \"Physiognomy\"",
+    "result": "Only lead 3865 and its sweep."
+   }
+  ],
+  "verdict": "read",
+  "closed": "Read in print: Popović 2007/2011 and Geller, Aestimatio 4 (2023) section 1.1 print the detached fragment's full text and translation. The open points (where the fragment belongs, srkmh, šnyw vs ʿnyw) are philological disagreements between two readings, not an undeciphered cipher."
+ },
+ "3866": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://lexicon.qumran-digital.org/transcriptions/4Q249/2026-10-06/index.html (Qumran-Digital, after Pfann DJD 35), fetched 5 Dec 2026, frg. 1 lines 1-14 and frgs. 2-4, 12.",
+   "extent": "Frg. 1: 14 lines; 'מש]פ֯ט אחד' at line 5 and 'מ֯שפט ○' at line 12 with lines 6-11 read in part (תמות, בח[דר הבית, etc.) and a few circled signs; frgs. 2, 3, 4, 12 (the rest of Ben-Dov's column I) likewise read with lacunae.",
+   "cipher": "Cryptic A on papyrus, deciphered by Pfann (DJD 35, 1999) and re-edited for column I by Ben-Dov (Meghillot 15, 2020-21). What is missing between the two משפט occurrences is lost or damaged papyrus, not unread ciphertext. Ben-Dov's own line numbering (I 14-20) was not checked: Meghillot is on JSTOR and was not opened. Leon Levy DSS Digital Library pages are a JS viewer; the image URL in the page (lh*.ggpht.com, '=s0') serves at most 1200 px to scripts, so the leaf was not examined at full size; the verdict rests on the printed decipherment."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026, 'Qumran', '4Q', 'Cryptic': no DECODE record for 4Q249 Midrash Moshe.",
+   "tomokiyo": "Tomokiyo's Cryptiana has no page on Midrash Moshe or 4Q249 (cryptiana-restricted search, 5 Dec 2026).",
+   "lasry": "No Lasry decipherment or paper touches 4Q249; GL.htm grepped for Qumran/Hebrew, 0 hits.",
+   "edition": "Pfann, '4Q249 Midrash Sepher Moshe', DJD 35 (1999) 1-24, through the Qumran-Digital text (opened at frg. 1); Ben-Dov, Meghillot 15 pp. 3-20 (Hebrew) re-edits column I; its English abstract (megillot.haifa.ac.il PDF, read) confirms the two משפט אחד and the column joins.",
+   "literature": "Ben-Dov and Stökl Ben Ezra, DSD 21 (2014) on the title; Ben-Dov, 'Scope and Purpose of Encrypted Writing at Qumran'. None leaves the cipher unread."
+  },
+  "key_check": "Cryptic A alphabet (Milik, Pfann) is the key and is applied in both editions; nothing to test.",
+  "key_held": "Cryptic A sign table in DJD 36 and in Ben-Dov/Stökl/Gayer's font; already applied by the editions.",
+  "duplicates": "known.py '4Q249' and 'Midrash Moshe': this lead, the related 4Q249a-z leads (other manuscripts and passages) and its sweep; no catalogue entry or target for 4Q249 column I.",
+  "searches": [
+   {
+    "query": "4Q249 Midrash Moshe Ben-Dov reconstruction Cryptic A \"mishpat ehad\" Meghillot 2021",
+    "result": "Orion record 75930, Haifa abstract PDF, DSD 2014 article; reconstruction in print."
+   },
+   {
+    "query": "Ben-Dov \"4Q249\" \"מדרש משה\" מגילות טו pdf",
+    "result": "Only bibliographic records; Meghillot full text is on JSTOR, not opened."
+   },
+   {
+    "query": "Qumran-Digital 4Q249 transcription (fetched)",
+    "result": "Frg. 1 text with משפט אחד (l. 5) and משפט ○ (l. 12), read with lacunae."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Column I of 4Q249 is deciphered in print (Pfann, DJD 35; Ben-Dov, Meghillot 15 pp. 3-20). The wording between the two משפט אחד is missing because the papyrus is damaged; the edition reads every legible sign. Ben-Dov's exact line numbers were not opened (JSTOR), which does not change the verdict."
+ },
+ "3867": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "transcription",
+   "where": "Ben-Dov, Stökl Ben Ezra and Gayer, 'Reconstruction of a Single Copy of the Qumran Cave 4 Cryptic-Script Serekh haEdah', RevQ 29/1 (2017), PDF https://megillot.haifa.ac.il/images/RQ2901002.pdf, edition of col. IV and §24, read 5 Dec 2026.",
+   "extent": "4QSE IV 13-15 = 4Q249a frg. 12 (olim 4Q249h 2), parallel 1QSa II 11-12, IAA plate 590 frg. 26 (B-364689); line 13 printed as 'הו[א ̊ו ̇המ ̇ו]שב'.",
+   "cipher": "Cryptic A papyrus, fully transcribed and translated by the editors with dotted (uncertain) letters; §24 discusses whether המושב opens a new sentence against 1QSa II 11. The question is a textual crux between two witnesses, not undeciphered ciphertext. Leon Levy DSS Digital Library pages are a JS viewer; the image URL in the page (lh*.ggpht.com, '=s0') serves at most 1200 px to scripts, so the leaf was not examined at full size; the verdict rests on the printed decipherment."
+  },
+  "prior_art": {
+   "decode": "DECODE (decode_search.py, 5 Dec 2026, Qumran/Dead Sea/Cryptic) has no record of 4Q249a Serekh haEdah.",
+   "tomokiyo": "Serekh haEdah is not on Cryptiana (search on cryptiana.web.fc2.com, 5 Dec 2026).",
+   "lasry": "Nothing by Lasry on 4Q249a; GL.htm grep (Qumran, Hebrew, scroll) found nothing.",
+   "edition": "Pfann, DJD 36 (2000) appendix edition of the Serekh ha-Edah manuscripts; RevQ 29/1 (2017) re-edition opened at IV 13 and §24; Qumran-Digital 4Q249a text also fetched.",
+   "literature": "Barthélemy DJD 1, Puech RevQ 16 (1994) and Schiffman 1989 on 1QSa II 11, all cited in the RevQ article §24-25."
+  },
+  "key_check": "Cryptic A alphabet applied by Pfann and by Ben-Dov/Stökl/Gayer; no key question.",
+  "duplicates": "known.py '4Q249a' and 'Serekh': only this lead and its sweep; 4Q249r/z leads are different manuscripts. No catalogue entry.",
+  "searches": [
+   {
+    "query": "RevQ 29/1 2017 RQ2901002.pdf (downloaded and searched for §24, מושב, II 11)",
+    "result": "§24 prints the reading of IV 13 and discusses 1QSa II 11."
+   },
+   {
+    "query": "Qumran-Digital 4Q249a transcription (fetched)",
+    "result": "Older DJD 36 fragment numbering (frg. 1 parallels 1QSa I 4-6); cross-check only, the RevQ edition supersedes it for col. IV."
+   },
+   {
+    "query": "known.py \"4Q249a\" \"Serekh\"",
+    "result": "Only lead 3867 and its sweep."
+   }
+  ],
+  "verdict": "read",
+  "closed": "Read in print: Ben-Dov, Stökl Ben Ezra and Gayer, RevQ 29/1 (2017), col. IV 13 'הו[א ̊ו ̇המ ̇ו]שב' with §24 on the sentence boundary against 1QSa II 11 (earlier Pfann, DJD 36). The dispute is textual, between the cryptic and Cave 1 witnesses."
+ },
+ "3868": {
+  "unvetted": "4Q317 locator not matched: the lead's 'frg. 1 col. i line 1' (Jacobus on 'day four' and 'eleven parts obscured') is not in the Qumran-Digital text, which starts frg. 1a i at line 18 (the restored 'עשתי ע]ש֯ר֯א' is at frg. 1+1a ii 1). Jacobus, JAJ 4 (2013) 48-104 and Pfann's DJD 28 edition were not opened (paywalled / academia login). Open one of them at the line; the calendar itself is deciphered, so the likely outcome is partly_read."
+ },
+ "3869": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "IAA infrared image B-505778 (plate 94 frg. 33 = PAM 43.697 frg. 50) via its lh*.ggpht.com URL at 1200 x 1200 px, 5 Dec 2026; research/pam43697/README.md (the project's sign-by-sign reading); Oliveiro, DSD 33 (2026) p. 160 n. 6 (pure.rug.nl PDF).",
+   "extent": "A stitched scrap with one line of four signs (traces of a fifth at the notch and of a second line reported by Perrot).",
+   "cipher": "Four Cryptic B signs. With Oliveiro's published alphabet the project's research note reads them pe? · lamed · yod/nun · vav, two positions uncertain and no word secured. At 1200 px the signs are visible but not their fine strokes."
+  },
+  "prior_art": {
+   "decode": "Not on DECODE: decode_search.py 5 Dec 2026 for Qumran, Dead Sea and Cryptic returned no Cryptic B or PAM item.",
+   "tomokiyo": "Cryptiana has no Cryptic B or PAM 43.697 page (site-restricted web search, 5 Dec 2026).",
+   "lasry": "Lasry has not worked on Cryptic B (web search 'George Lasry Dead Sea Scrolls Cryptic B': all results credit Oliveiro).",
+   "edition": "DJD 33 (Pike and Skinner 2001) printed the plate without a reading; Perrot, RevQ 31/2 (2019) 307-312 identified the signs and proposed 4Q362; Oliveiro 2026 n. 6 accepts the vav and sets the scrap aside. Perrot's article was not opened (Peeters).",
+   "literature": "research/pam43697/README.md applies Oliveiro's Table 1 to each sign and compares 4Q362 forms on IAA-901-9 and 901-22."
+  },
+  "key_check": "Oliveiro's Cryptic B alphabet (DSD 33, 2026, Table 1) is the key; the project note has already applied it, leaving pe? and yod/nun open.",
+  "key_held": "Cryptic B alphabet, Oliveiro 2026; applied in research/pam43697/README.md.",
+  "duplicates": "known.py 'PAM' and '43.697 4Q362': no other lead or catalogue entry; research/pam43697 is the project's work on this same scrap (a research note, not a target or catalogue entry).",
+  "searches": [
+   {
+    "query": "Perrot \"PAM 43.697\" fragment 50 cryptique B 4Q362 RevQ 2019 identification",
+    "result": "Abstract and Orion listing of Perrot 2019 (fragments 46 and 50 identified); full text not online."
+   },
+   {
+    "query": "Oliveiro DSD 33 PDF p. 160 n. 6 (downloaded)",
+    "result": "Agrees the vav resembles 4Q362, 3.9 mm vs 2.2-3.4 mm; fragment excluded from the study."
+   },
+   {
+    "query": "known.py \"PAM\" \"43.697 4Q362\"",
+    "result": "No duplicate; research/pam43697 found by reading the research index."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "A reading with the published Cryptic B key is on record: research/pam43697/README.md gives pe? · lamed · yod/nun · vav from Oliveiro's alphabet (DSD 33, 2026), after Perrot's identification (RevQ 31/2, 2019). Two positions stay uncertain and four letters make no secure word: the scrap is too small, not undeciphered."
+ },
+ "3870": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Pfann, 'The Mount Zion Inscribed Stone Cup: Preliminary Observations', PDF https://www.biblicalarchaeology.org/wp-content/uploads/PfannStoneCupSmall.pdf (page images 1707 px per spread, with photographs of lines 4, 5, 7, 10, 11-13), read 5 Dec 2026; BAS sidebar by Hamidović, https://library.biblicalarchaeology.org/sidebar/deciphering-the-inscription/.",
+   "extent": "About 100 incised letters on ten of 21-22 facets (Pfann): lines 1-3 illegible, lines 4, 7, 10 repeated letters (he x4, waw/yod x4, tsade x4), line 5 a sentence, lines 11-13 zigzags.",
+   "cipher": "Mixed Cryptic A, paleo-Hebrew and Jewish square script. Pfann reads line 5 tentatively as 'adonai shavti lemaʿon b[ey]t yah' and calls its last three signs and much of the rest undecipherable; Hamidović later proposed a reading of the whole inscription (BAS sidebar; Divine Names on the Spot III, Peeters 2025, pp. 53-75), not opened here."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Zion' (5 Dec 2026): 5 Florentine/Neapolitan records, none the cup; 'Cryptic' and 'Hebrew': Beinecke Mellon MSS only.",
+   "tomokiyo": "The Mount Zion cup is absent from Cryptiana (cryptiana site search 5 Dec 2026, also its crypto.htm index grepped).",
+   "lasry": "No Lasry work on the stone cup; his GL.htm list has no Jerusalem or Hebrew entry.",
+   "edition": "Pfann's preliminary edition (opened); Hamidović, 'La coupe à l'inscription « cryptique » du mont Sion', Divine Names on the Spot III (2025) 53-75, not opened; Gibson's excavation reports.",
+   "literature": "BAR 'The Mysterious Mount Zion Mug' with Hamidović's sidebar (transcription only as an image); PaleoJudaica posts (Feb 2022 lecture notice, May 2025 note on Hamidović's study)."
+  },
+  "key_check": "Cryptic A alphabet (Pfann's table on p. 2 of his article) tried by both editors; the residue is described as nomina barbara or unknown signs, not a key problem.",
+  "duplicates": "known.py 'Zion cup' and 'Mount': only this lead and research/sweep_2026-11-22_mount_zion_cup; no catalogue entry or target.",
+  "searches": [
+   {
+    "query": "Hamidović Mount Zion stone cup inscription reading Cryptic A Paleo-Hebrew \"Mount Zion\" mug BAR 2014 Semitica",
+    "result": "BAS sidebar and endnote, Hamidović 2025 Peeters chapter, PaleoJudaica 2022 and 2025, Gibson's reading."
+   },
+   {
+    "query": "PfannStoneCupSmall.pdf (downloaded; page images extracted and read)",
+    "result": "Interim commentary: lines 4, 5, 7, 10 read; lines 1-3 illegible; line 5 ends in three undecipherable signs."
+   },
+   {
+    "query": "BAS sidebar 'Deciphering the inscription' (fetched)",
+    "result": "Hamidović builds on Pfann and gives a facet-by-facet transcription as an image."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Readings are in print: Pfann's preliminary edition (lines 4, 5, 7, 10) and Hamidović's full proposal (BAS sidebar; Peeters 2025). Pfann's own residue (lines 1-3 illegible, three signs at the end of line 5) and the competing word divisions remain; this is a disputed reading of a mixed-script inscription, not an unread cipher."
+ },
+ "3871": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://lexicon.qumran-digital.org/transcriptions/4Q249r/2026-10-06/index.html (Qumran-Digital diplomatic transcription of Pfann's DJD 36 text), fetched 5 Dec 2026.",
+   "extent": "Frg. 1: three lines (○מ, יש שנה, ס֯○ ול֯○); frgs. 2a-b: two lines, line 1 '[-- ]ל ו֯○חמו[ --]', line 2 a single circled sign.",
+   "cipher": "Cryptic A on papyrus scraps, read by Pfann with the standard alphabet. At 2a-b 1 one sign before ḥet is unidentified and the waw dotted: damage, not unread ciphertext. The IAA group photograph of plate 598 was not cropped to this fragment. Leon Levy DSS Digital Library pages are a JS viewer; the image URL in the page (lh*.ggpht.com, '=s0') serves at most 1200 px to scripts, so the leaf was not examined at full size; the verdict rests on the printed decipherment."
+  },
+  "prior_art": {
+   "decode": "DECODE has no 4Q249r (decode_search.py on Qumran, 4Q, Cryptic, 5 Dec 2026, 0 relevant rows).",
+   "tomokiyo": "No 4Q249r entry on Cryptiana (cryptiana.web.fc2.com search, 5 Dec 2026, no Qumran pages at all).",
+   "lasry": "4Q249r not in Lasry's GL.htm list or papers (GL.htm grep 5 Dec 2026).",
+   "edition": "Pfann, '4Q249a-z and 4Q250a-j', DJD 36 (2000) 515-701 (Orion 67314 for 4Q249r), reproduced in Qumran-Digital and opened at frgs. 2a-b.",
+   "literature": "The ZAH edition survey linked by the sweep and Ben-Dov's 'Scope and Purpose' discuss the 4Q249 group; no further reading of 2a-b 1 found."
+  },
+  "key_check": "Cryptic A table already applied by Pfann; no key in question.",
+  "duplicates": "known.py '4Q249r': only this lead and research/sweep_2026-11-22_qumran_249rz; not the same as the 4Q249k-s leads (3877, 3883-3888).",
+  "searches": [
+   {
+    "query": "\"4Q249r\" Pfann DJD 36 cryptic A (web search with 4Q249z)",
+    "result": "Only DJD 36 introduction and sibling records on Orion; nothing specific to 4Q249r 2a-b."
+   },
+   {
+    "query": "Qumran-Digital 4Q249r transcription (fetched)",
+    "result": "2a-b 1: ל ו֯○חמו; one unidentified sign, uncertain waw."
+   },
+   {
+    "query": "known.py \"4Q249r\"",
+    "result": "Only lead 3871 and its sweep."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Deciphered in print: Pfann, DJD 36 (2000), Qumran-Digital diplomatic text of 4Q249r frgs. 2a-b, line 1 'ל ו֯○חמו'. The one unidentified sign is a damaged letter in a known alphabet."
+ },
+ "3872": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://lexicon.qumran-digital.org/transcriptions/4Q249z/2026-10-06/index.html (Qumran-Digital, after Pfann DJD 36), fetched 5 Dec 2026, frgs. 3 and 5 among c. 55 miscellaneous scraps.",
+   "extent": "Frg. 3: line 1 'ש֯רפ֯', line 2 '○ת○'; frg. 5: line 1 '○ד○', line 2 '○ כת֯'. Each is a scrap of two lines with one to three legible letters.",
+   "cipher": "Cryptic A scraps grouped by Pfann as miscellanea; every legible sign is read in the edition, the circled signs are broken at the edges. They are too small to read further, not undeciphered. The scraps were not matched to a PAM crop. Leon Levy DSS Digital Library pages are a JS viewer; the image URL in the page (lh*.ggpht.com, '=s0') serves at most 1200 px to scripts, so the leaf was not examined at full size; the verdict rests on the printed decipherment."
+  },
+  "prior_art": {
+   "decode": "No DECODE record for 4Q249z or the Cave 4 cryptic miscellanea (decode_search.py, 5 Dec 2026).",
+   "tomokiyo": "Nothing on Cryptiana for the 4Q249z miscellanea (site search 5 Dec 2026).",
+   "lasry": "Lasry: no paper or key for 4Q249z (GL.htm grep and web search, 5 Dec 2026).",
+   "edition": "Pfann, DJD 36 (2000), 4Q249z (Orion 67322), through the Qumran-Digital text, opened at frgs. 3 and 5.",
+   "literature": "Ben-Dov, Stökl Ben Ezra and Gayer (RevQ 2017) reassign many 4Q249 scraps but do not treat 4Q249z 3 or 5; no other study found."
+  },
+  "key_check": "Cryptic A alphabet applied by the editor; scraps too short to need or test a key.",
+  "duplicates": "known.py '4Q249z': this lead and its sweep only; no catalogue entry.",
+  "searches": [
+   {
+    "query": "Qumran-Digital 4Q249z transcription (fetched and converted)",
+    "result": "Frg. 3: ש֯רפ֯ / ○ת○; frg. 5: ○ד○ / ○ כת֯."
+   },
+   {
+    "query": "Pfann DJD 36 4Q249z miscellaneous cryptic A (web search with 4Q249r and Serekh ha-Edah terms)",
+    "result": "Only the DJD 36 introduction record; no discussion of frgs. 3 or 5."
+   },
+   {
+    "query": "known.py \"4Q249z\"",
+    "result": "Only lead 3872 and its sweep."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Deciphered in print (Pfann, DJD 36; Qumran-Digital frgs. 3 and 5). The unidentified signs on either side of tav and dalet are damaged edge letters of tiny scraps in a known alphabet."
+ },
+ "3873": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Oliveiro, 'Cracking Another Code of the Dead Sea Scrolls', DSD 33 (2026) 159-185, §5.2.3 (pure.rug.nl PDF, read 5 Dec 2026); IAA colour image B-475159 (plate 364 frg. 3) at 1200 x 1200 px via its ggpht URL.",
+   "extent": "Two lines: line 1 about 13 signs complete ('מא̊סו בנתיה י'); line 2 'מ◦◦ן מ', the two middle signs under a flake of leather and tape.",
+   "cipher": "Cryptic B, deciphered by Oliveiro with a monoalphabetic key and translated ('they rejected her villages/daughters'). Line 2's two signs are unread because the surface is lost; the image shows the damage at the start of line 2. No reading is written on the fragment."
+  },
+  "prior_art": {
+   "decode": "4Q363 does not appear on DECODE (decode_search.py 'Cryptic' gives only Beinecke Mellon MS 29; 'Qumran' 0).",
+   "tomokiyo": "Cryptiana has nothing on 4Q363 or Cryptic B (site search, 5 Dec 2026).",
+   "lasry": "Lasry has not treated 4Q363 (web search on Lasry and Cryptic B: Oliveiro only); GL.htm no hit.",
+   "edition": "Oliveiro, DSD 33 (2026) §5.2.3, opened: 'מא̊סו בנתיה י / מ◦◦ן מ'.",
+   "literature": "Press and blog coverage (PaleoJudaica Dec 2025, Language Hat) of Oliveiro's decipherment; the PR #867 blind shape check recorded in research/sweep_2026-11-22_4q363 left the two signs unreadable."
+  },
+  "key_check": "Oliveiro's Cryptic B alphabet is the key and is applied in his transcription; the two signs are physically lost, so no key can read them.",
+  "key_held": "Cryptic B sign table, Oliveiro 2026 Table 1.",
+  "duplicates": "known.py '4Q363' and 'IAA 364': this lead, 3874 (fragment 6, a different passage), and the sweep; no catalogue entry.",
+  "searches": [
+   {
+    "query": "Oliveiro 4Q363 fragment 3 fragment 6 zayin Cryptic B transcription \"4Q363\"",
+    "result": "Oliveiro's article and press coverage; no later reading of fragment 3 line 2."
+   },
+   {
+    "query": "Oliveiro DSD PDF §5.2.3 (downloaded)",
+    "result": "Line 2 printed 'מ◦◦ן מ' with two unidentified signs."
+   },
+   {
+    "query": "known.py \"4Q363\" \"IAA 364\"",
+    "result": "Leads 3873 and 3874 and their sweep only."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Deciphered in print: Oliveiro, DSD 33 (2026) §5.2.3 reads fragment 3 ('מא̊סו בנתיה י / מ◦◦ן מ'). The two unread signs of line 2 lie under a flake of leather: a physical gap in a deciphered text."
+ },
+ "3874": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch qumran_a)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Oliveiro, DSD 33 (2026) §5.2.6 (pure.rug.nl PDF, read 5 Dec 2026); IAA colour image B-475171 (plate 364 frg. 6) at 1200 x 1200 px via its ggpht URL.",
+   "extent": "One line of about four signs near the lower edge of a small dark fragment: Oliveiro '◦וס̊ז', the last a damaged zigzag.",
+   "cipher": "Cryptic B in Oliveiro's decipherment; the zayin is marked uncertain and one sign left unidentified because the lower edge is broken. The 1200 px image shows the dark leather with the signs at the bottom edge; no reading is written on it."
+  },
+  "prior_art": {
+   "decode": "DECODE: no 4Q363 or Cryptic B record (decode_search.py on Qumran, Dead Sea, Cryptic, Hebrew, 5 Dec 2026).",
+   "tomokiyo": "No Cryptiana coverage of 4Q363 fragment 6 or of Cryptic B at all (searched 5 Dec 2026).",
+   "lasry": "Lasry is not among those who worked on 4Q363 (all Cryptic B coverage names Oliveiro); GL.htm 0 hits.",
+   "edition": "Oliveiro 2026 §5.2.6, opened: fragment 6 line 1 '◦וס̊ז', his only tentative zayin; no other edition reads it.",
+   "literature": "Rollston's comments in the press on the decipherment's open letters; the blind shape check in research/sweep_2026-11-22_4q363 (answer 'none of these')."
+  },
+  "key_check": "Applied key: Oliveiro's Cryptic B table; zayin is the letter it leaves least attested, so the sign cannot be checked against a second example.",
+  "key_held": "Oliveiro 2026 Cryptic B alphabet, Table 1.",
+  "duplicates": "known.py '4Q363' (shared run with 3873): 3873 is fragment 3, a different passage; no catalogue entry.",
+  "searches": [
+   {
+    "query": "Oliveiro DSD PDF §5.2.6 fragment 6 (downloaded)",
+    "result": "'◦וס̊ז': uncertain zayin, one unidentified sign."
+   },
+   {
+    "query": "George Lasry Dead Sea Scrolls Cryptic B decipherment Qumran HistoCrypt",
+    "result": "All results credit Oliveiro; no further reading of fragment 6."
+   },
+   {
+    "query": "IAA image B-475171 (page fetched, ggpht image downloaded)",
+    "result": "Small fragment, signs at the broken lower edge."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Deciphered in print: Oliveiro, DSD 33 (2026) §5.2.6 reads fragment 6 line 1 '◦וס̊ז'. The uncertain zayin and the unidentified sign are damaged letters at a broken edge in a deciphered text."
+ }
+}

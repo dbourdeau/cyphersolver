@@ -1,0 +1,266 @@
+{
+ "3987": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "Rigsarkivet Arkivalieronline unit 261383 (465 images), fetched at full size through api.rigsarkivet.dk (the ao.py route of research/sweep_2026-11-11_tkua_paging): image 247 (4454 x 3436 px, both pages) and image 111 (4492 x 3436 px, right page cropped to 1600 px across the cipher line), 5 Dec 2026.",
+   "extent": "Image 247: two pages of a German despatch with about 30 lines of number groups (1-2 digit letters with indicator numbers and 3-4 digit codes) among clear words. Image 111 right: one short run of about 12 comma-separated groups ('2,12,9,21, 31,22,34,15, 37,5,54,16,12,16,12,8,16') in a clear German letter.",
+   "cipher": "Image 247: nearly every cipher group carries a chancery gloss written above it ('commercier', 'Hollandt', 'Majestet', 'Staten', 'Generaal', 'Ambassadeur', 'Witte' in the margin). Image 111 right: the one short run has no gloss. The lead's other glossed images (v200g ... v251d) were not reopened here."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Charisius' 0 records, 'Rigsarkivet' 0, 'Haag 1659' 1 unrelated record (Vienna key, Stk Interiora).",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm fetched 5 Dec 2026 (cp932) and searched for Charisius, Danish, Copenhagen: only D'anzay 1574 from Copenhagen, unrelated.",
+   "lasry": "cryptiana GL.htm (Lasry's solutions) fetched 5 Dec 2026: no Charisius, Denmark-Hague or 1659 Danish item.",
+   "edition": "No printed edition of Charisius's relations of 1659-60 found; the glosses on the leaves are themselves the contemporary decipherment.",
+   "literature": "Web search 'Peder Charisius resident Haag 1659 chiffer relationer': Thurloe State Papers (Nov 1659 intelligence naming him), STCN record of his proposition of 20 May 1659; nothing on his cipher."
+  },
+  "key_check": "No key tested here. The finder's keys v2/v3 (research/dudout_leads_2026-12-04_charisius1659/key/) are built from the period glosses; v2 failed its pre-registered test (0.682).",
+  "duplicates": "known.py '261383' 'Charisius' (5 Dec 2026): this lead, its source folder, catalogue 2542 (Charisius 1655, unit 261381, another system) and the K3 notes of issue #1193; no catalogue entry or target holds unit 261383.",
+  "searches": [
+   {
+    "query": "Peder Charisius resident Haag 1659 chiffer relationer",
+    "result": "Thurloe SP Nov 1659 and STCN proposition of May 1659 name him; no cipher study or edition of his despatches."
+   },
+   {
+    "query": "decode_search.py Charisius / Rigsarkivet / Haag 1659",
+    "result": "0, 0 and 1 unrelated record."
+   },
+   {
+    "query": "cryptiana unsolved.htm and GL.htm grep Charisius, Copenhagen, Danish",
+    "result": "No entry for this correspondence."
+   }
+  ],
+  "closed": "Contemporary interlinear decipherment on the leaves: the chancery wrote the plaintext over nearly every cipher group of the despatches (seen on unit 261383 image 247; the lead lists eleven glossed half-pages). The only unglossed cipher named, image 111 right, is one run of about 12 groups, too short to stand as a target. Nothing beyond that run is left to read."
+ },
+ "4015": {
+  "unvetted": "being worked on in open issue #1193 (Brice Dudout, unit 261375, K3 key; the maintainer asked for a PR with letters A and B and the key on 3-4 Dec 2026); verdict to follow that work. Seen here: unit 261375 image 21 at 4416 px, letter B, about 40 lines of bare numbers (1-2 digit homophones and 3-4 digit codes, a few clear words such as 'Declaration', 'Rhyne', 'representere'), no gloss written over it."
+ },
+ "3946": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "Rigsarkivet Arkivalieronline unit 260610 ('Chiffer' 1670-1709), images 131 and 132 (ids 48691606-48691607) fetched at 4704 x 3436 px through api.rigsarkivet.dk, viewed whole at 1400 px and in crops at 1600 px, 5 Dec 2026.",
+   "extent": "One despatch with P.S., about 40 lines on image 131: clear Danish with 2-4 digit code numbers and words in a lowercase letter substitution ('exatqu', 'flkoye asuren', 'gicqk fqicqk'), line-initial marks 'b.', 'd.', 'cl.d.'.",
+   "cipher": "A Danish nomenclator of code numbers plus a lowercase letter substitution. The code numbers carry contemporary glosses written above them ('Cromvel', 'Svensk Konge', 'Polen', 'Riga', 'Smolensko', 'Lifland', 'Czarnetzki'); several substitution words are glossed ('cancelleren', 'resolution'), but a number of lowercase substitution words are not."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Moscow' gives one unrelated Dresden key (Flemming); 'Rigsarkivet' 0 records.",
+   "tomokiyo": "unsolved.htm (fetched 5 Dec 2026) has no Danish envoy in Moscow and no 1658 Moscow item.",
+   "lasry": "GL.htm (fetched 5 Dec 2026): no Danish or Moscow 1658 solution.",
+   "edition": "No edition of the Danish Moscow despatches of 1658 found; web search on the 1658 Danish embassy turned up only Hans Oldeland's embassy mentioned in a Bornholm history.",
+   "literature": "Web search 'dansk gesandt Moskva 1658 chifferbrev dechiffreret Rigsarkivet': Rigsarkivet registry guides and Bornholm 1658 histories; no cipher study."
+  },
+  "key_check": "No key tested. The finder rebuilt about 90 code values and 12 substitution letters from the glosses (issue #1129); unit 260610 is a key volume but its tables were not compared here.",
+  "duplicates": "known.py '48691606' 'Muschaw' 'Moscow 1658' (5 Dec 2026): only this lead and its source rows in research/issue_leads_2026-12-01.",
+  "searches": [
+   {
+    "query": "dansk gesandt Moskva 1658 chifferbrev dechiffreret Rigsarkivet",
+    "result": "No source on this despatch or its cipher; Oldeland's second Moscow embassy named in a Bornholm 1658 history."
+   },
+   {
+    "query": "decode_search.py Moscow / Rigsarkivet",
+    "result": "One unrelated Dresden key; nothing for this despatch."
+   },
+   {
+    "query": "known.py 48691606, Muschaw, Moscow 1658",
+    "result": "Only lead 3946 and its issue_leads row."
+   }
+  ],
+  "closed": "Contemporary interlinear decipherment on the leaf (unit 260610 image 131): every code number seen and part of the letter substitution are glossed in a period hand. Left unglossed: about 10 short lowercase substitution words and a few sign groups (the finder's count), well under the length of a target."
+ },
+ "3947": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "Rigsarkivet Arkivalieronline unit 260610, images 241-243 (ids 48691716-48691718) fetched at 4704 x 3436 px through api.rigsarkivet.dk; image 241 and 242 viewed whole at 1400 px, image 242 right page cropped at 1600 px, 5 Dec 2026.",
+   "extent": "Image 241: opening page 'Stormechtigste Høybaarne Første' in clear Danish. Image 242: two pages of clear Danish with about 15 runs of dotted numbers 1-97 (homophonic letters) and 3-4 digit codes (188, 1784, 1261, 591, 532).",
+   "cipher": "Homophonic number cipher plus codes inside a clear despatch. Glosses in a period hand stand over most runs and in the margin ('Ambassadeur', 'Neuport', 'Opereret', 'Doorning', 'Conditiones', 'Engelsk depute', 'Baron Klang' over 'Mon. 21.1.21.6.26.86.13.31.26')."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Krag' 0, 'Buchwald' 0, 'Rigsarkivet' 0 records.",
+   "tomokiyo": "unsolved.htm fetched 5 Dec 2026: no Danish Hague despatch of 1659-60.",
+   "lasry": "GL.htm fetched 5 Dec 2026: no Danish 1659-60 solution.",
+   "edition": "No printed edition of this despatch found; the writer is unidentified, so no correspondence edition could be opened.",
+   "literature": "Web search on the 1660 Danish embassy at The Hague (Krag and Buchwaldt) found STCN propositions and memoirs of Jan-Mar 1660, nothing on cipher."
+  },
+  "key_check": "No key tested; the finder's key from these glosses (issue #1129) was the base of the Buchwaldt key (lead 3950).",
+  "duplicates": "known.py '48691716' 'Stormechtigste' (5 Dec 2026): only this lead and its issue_leads row (targets/grubbe1632 matches the salutation only). Issue #1193 names lead 3947 as the same family but works on unit 261375.",
+  "searches": [
+   {
+    "query": "known.py 48691716, Stormechtigste",
+    "result": "Only lead 3947; grubbe1632 shares the salutation, another document."
+   },
+   {
+    "query": "decode_search.py Krag / Buchwald",
+    "result": "0 records each."
+   },
+   {
+    "query": "cryptiana unsolved.htm and GL.htm grep Danish, Denmark, Hague 1660",
+    "result": "No item for this despatch."
+   }
+  ],
+  "closed": "Contemporary decipherment on the leaf: unit 260610 image 242 carries period glosses over and beside the cipher runs (names, places, 'Ambassadeur', 'Conditiones'). The finder counts two names left unresolved; a few groups lack a gloss. Not a target: short pieces only."
+ },
+ "3948": {
+  "unvetted": "Series-level lead over two units (TKUA Polen B 262319, 482 images; 261420, 459 images) with no image list. Paged here one image in 12 (contact sheets, 5 Dec 2026): unit 262319 images 13 and 109 at 4761 px show number cipher with period glosses written between the lines; the unglossed despatches the finder reports were not located. Needs a full paging of both units to list glossed and unglossed despatches."
+ },
+ "3950": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "Rigsarkivet Arkivalieronline unit 261380 (350 images), images 263 and 288 fetched at 4473 x 3436 px through api.rigsarkivet.dk; 288 viewed whole at 1400 px, 263 right page at 1500 px, 5 Dec 2026.",
+   "extent": "Image 288 right: German letter 'Durchleuchtigster Grossmechtigster König' with two cipher passages of about 4 lines each (dotted numbers 1-99 and 3-4 digit codes). Image 263 right: one passage of about 8 lines of numbers mixed with clear words.",
+   "cipher": "Homophonic numbers and codes inside clear German. Image 288: no interlinear gloss; the chancery wrote a summary of each passage in the left margin ('Welches unter der Staten Couvert fortgegangen'). Image 263: a marginal summary and a partial interlinear decipherment of some words over the numbers ('Neutralitet', 'zu halten')."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Buchwald' 0, 'Krag' 0, 'Rigsarkivet' 0 records.",
+   "tomokiyo": "unsolved.htm fetched 5 Dec 2026: no Buchwaldt or Danish 1660 entry.",
+   "lasry": "GL.htm fetched 5 Dec 2026: no Buchwaldt solution.",
+   "edition": "No edition of Buchwaldt's despatches of 1660 found; web search returned only STCN prints of the Krag-Buchwaldt propositions and memoirs to the States General (Jan-Mar 1660), which are public documents, not these despatches.",
+   "literature": "Web search 'Gosche von Buchwaldt 1660 Haag gesandt chiffre Frederik III': Deutsche Biographie entry (1624-1700), STCN memoirs; no cipher study."
+  },
+  "key_check": "No key tested here; the finder's key (from lead 3947's glosses, research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/) failed its held-out bar (S 0.695).",
+  "duplicates": "known.py '261380' 'Buchwaldt' (5 Dec 2026): this lead, its source folder, and lead 4015's note; no catalogue entry or target. PR #1163 that carried the folder is no longer open (search on 261380 returns only issue #1193, which names it in passing).",
+  "searches": [
+   {
+    "query": "Gosche von Buchwaldt 1660 Haag gesandt chiffre Frederik III",
+    "result": "Deutsche Biographie, STCN memoirs and propositions of 1660; nothing on his cipher despatches."
+   },
+   {
+    "query": "decode_search.py Buchwald / Krag / Rigsarkivet",
+    "result": "0 records."
+   },
+   {
+    "query": "known.py 261380, Buchwaldt",
+    "result": "Only lead 3950 and the finder's folder."
+   }
+  ],
+  "closed": "Contemporary decipherment on the leaves, in part: the chancery summarised each of the seven passages in the margin (seen on image 288) and deciphered some words between the lines on image 263, so the content was read at the time. The verbatim text of about 470 groups is not on the leaves; it is key work for the system of lead 3947, not an unread cipher."
+ },
+ "3997": {
+  "unvetted": "blocked to scripts at alvin-portal.org (Anubis bot check, 5 Dec 2026): needs Chrome to open Alvin record 270080 (Gustavianska F 525, images 167-186) at full size and check the five letters for glosses. Prior art run here: DECODE 'Beylon' 0 and 'Choiseul' 2 unrelated records; cryptiana unsolved.htm and GL.htm have no Choiseul, Beylon or Gustav III item; no printed edition checked beyond the finder's Geffroy 1867."
+ },
+ "3998": {
+  "unvetted": "blocked to scripts at alvin-portal.org (Anubis bot check, 5 Dec 2026): needs Chrome to open Alvin records 263720 (F 430) and 568979 (F 493) at full size. Also open: the period decipherments of Nolcken's letters in the Riksarkivet ('Tolkade chifferbrev', SE/RA/2102/I/36/438, 1764-91, listed in research/riksarkivet/README.md) were not compared with the 1780 Nolcken apostille. Cryptiana has no Gustav III, Heidenstam or Nolcken item."
+ },
+ "3984": {
+  "unvetted": "Not online: the only images are the library's study photographs held by the finder (not public), so the leaf could not be seen here. The Gotha catalogue records (gotha.digital, Kalliope) that would give the archive description of Chart. A 142 f. 219 are blocked to scripts (proof-of-work page at gotha.digital, 403 at kalliope-verbund.info): needs Chrome to quote the description. A web search found a neighbouring Lyßmann letter (f. 221r, before 10 Apr 1649) catalogued there; no edition of the Lyßmann-Gerhard letters found; DECODE 'Lyßmann' and 'Gotha' 0 records."
+ },
+ "3985": {
+  "unvetted": "blocked to scripts at dhb.thulb.uni-jena.de (mod_repudiator proof-of-work page, 5 Dec 2026): needs Chrome to view Chart. A 380 f. 2r (view 3) at full size and confirm the interlinear decipherment the finder reports. Mentz, Johann Friedrich der Grossmütige vols 1-3 (archive.org full text) searched for 'Chiffre', 'Juli 1549' and Brück: it cites ciphered letters to Brück from the Weimar Registratur but not this Gotha letter."
+ },
+ "3980": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "read",
+  "seen": {
+   "kind": "scan",
+   "where": "MDZ IIIF api.digitale-sammlungen.de, bsb00116468 (BSB Clm 10420, 584 views): contact sheets of every 3rd view at 400 px for views 1-180, and views 7 and 16 at the full served size (about 1300 px wide, microfilm), cropped, 5 Dec 2026.",
+   "extent": "View 7 (f. 2, Latin letter 'Ante aliquot dies, Illustris Domine'): about 25 lines with runs of 2-digit letter groups and 3-4 digit codes (1258, 3882, 4905, 2595). Views 13 and 16 carry similar runs.",
+   "cipher": "Numeric letter cipher plus a code of 3-4 digits in Latin letters. Every run on view 7 has a period gloss written above it ('Cancellarium', 'Regno', 'Sueciae Rege', 'Protestantium', 'Domo Austriaca', 'Hispan'), and the runs on views 13 and 16 are glossed the same way."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Rusdorf' 5 records, all Riksarkivet Rusdorff-Oxenstierna 1628 (another correspondence); 'Camerarius' 1 Riksarkivet key record; nothing for Clm 10420.",
+   "tomokiyo": "unsolved.htm fetched 5 Dec 2026: no Rusdorf or Camerarius entry.",
+   "lasry": "GL.htm fetched 5 Dec 2026: Lasry's Rusdorff-Oxenstierna 1628 solution (other letters, other recipient); nothing on Rusdorf to Camerarius.",
+   "edition": "Rusdorf, Consilia et negotia politica (1725) not found online (archive.org search on Rusdorf gives only the 1876 biography and the 1762 Nachrichten); not opened. The glosses already read the passages.",
+   "literature": "Web search on Camerarius-Rusdorf cipher correspondence: Biblissima manifest for Clm 10420 ('ad Ludovicum Camerarium oratorem Sueciae epistolae'), no cipher study."
+  },
+  "key_check": "Not tested here; the finder reports the pawel1624 table fits (targets/pawel1624, Clm 10419).",
+  "duplicates": "known.py 'Clm 10420' 'bsb00116468' (5 Dec 2026): only this lead and the issue_leads row; rusdorff1625 / rusdorff1628 are other correspondence; pawel1624 is Clm 10419.",
+  "searches": [
+   {
+    "query": "Ludwig Camerarius Rusdorf Chiffre Briefwechsel 1625 entziffert Collectio Camerariana",
+    "result": "Collection descriptions and the Clm 10420 manifest; no decipherment study."
+   },
+   {
+    "query": "Rusdorf Consilia et negotia politica 1725 digitalisat Camerarius epistolae",
+    "result": "No digitised copy of the 1725 print found; Clm 10421 and 10420 manifests."
+   },
+   {
+    "query": "decode_search.py Rusdorf / Camerarius",
+    "result": "Only the Rusdorff-Oxenstierna 1628 records and a Riksarkivet key."
+   }
+  ],
+  "closed": "Read at the time: the cipher runs in Rusdorf's letters to Camerarius carry interlinear glosses in a period hand (seen on bsb00116468 views 7, 13 and 16; the finder found the same in every passage he checked). The volume was paged here only one view in three, so an unglossed passage elsewhere would be a new, separate lead."
+ },
+ "3990": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "read",
+  "seen": {
+   "kind": "scan",
+   "where": "MDZ IIIF bsb00116431 (BSB Clm 10375), view 355 (f. 173) at the full served size (1395 px wide, microfilm) and cropped, and view 420, 5 Dec 2026.",
+   "extent": "View 355: Latin letter 'Mi nobilissime Dne Rusdorfi', about 30 lines with about 15 code numbers (2228, 2229, 2343, 2336, 2230, 2261, 2860, 924, 919, 954) and two dotted letter runs ('77.41.59.17.78.38.29', '23.60.62.90.32.94').",
+   "cipher": "A nomenclator of 3-4 digit codes and the pawel1624 dotted letter cipher, each code and run glossed above in a period hand ('Anglia', 'Danus', 'Legati Hispanici', 'S-p-e-n-s-i-o' letter by letter, 'Suecia', 'Gallia')."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Clm 10' gives only unrelated records (Desmaretz, ACA Génova); 'Camerarius' one Riksarkivet key record.",
+   "tomokiyo": "unsolved.htm fetched 5 Dec 2026: no Camerarius to Rusdorf entry.",
+   "lasry": "GL.htm fetched 5 Dec 2026: the only Rusdorf item is Rusdorff to Oxenstierna 1628.",
+   "edition": "Cuhn, Mémoires (1789) and Rusdorf, Consilia (1725) not found online; not opened. The glosses already give the reading.",
+   "literature": "No study of the Camerarius-Rusdorf cipher found (web search 5 Dec 2026, see searches)."
+  },
+  "key_check": "Not tested here; the finder found the pawel1624 table fits the dotted runs.",
+  "duplicates": "known.py 'Clm 10375' 'bsb00116431' (5 Dec 2026): only this lead and the dudout_existing_2026-12-04 row; wainut_leads_2026-11-03 lists Clm 10375 only as a volume to scan.",
+  "searches": [
+   {
+    "query": "known.py Clm 10375, bsb00116431",
+    "result": "Only lead 3990 and its source row."
+   },
+   {
+    "query": "decode_search.py Clm 10",
+    "result": "Unrelated records only."
+   },
+   {
+    "query": "web search Camerarius Rusdorf letters cipher Collectio Camerariana (5 Dec 2026)",
+    "result": "Wikipedia and Biblissima entries; nothing printed on this volume's cipher."
+   }
+  ],
+  "closed": "Read at the time: every code and dotted letter run on Clm 10375 f. 173 (view 355) carries its period gloss over it, as on the eight views the finder read. The cipher is scattered words and names in Latin letters; nothing seen is unglossed."
+ },
+ "3991": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch nordic_german)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "MDZ IIIF bsb00116433 (BSB Clm 10379), views 150 and 329 at the full served size (1329 px wide, microfilm), view 329 read in full, 5 Dec 2026.",
+   "extent": "View 329 (f. 91, system B): about 30 lines, roughly half of them runs of 2-digit numbers (14-99) among German and Latin clear text. View 150 is a cover addressed to Camerarius.",
+   "cipher": "The casimir1629 two-digit letter cipher. Glosses in a period hand stand over parts of the runs ('Ost', 'Westindianisch', 'Seefartt contribuiren würden', 'Orden', 'Bremen', 'Einquartierung', 'Schantzen bey Haitzingen') and a Latin marginal note translates the first long run ('ad faciendum hoc est necessarium bellum'); some runs on the page have no gloss over them."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: 'Camerarius' one Riksarkivet key record; nothing for Clm 10379 or Starckenburg.",
+   "tomokiyo": "unsolved.htm fetched 5 Dec 2026: no Clm 10379 or Camerarius entry.",
+   "lasry": "GL.htm fetched 5 Dec 2026: no solution for these letters (Lasry's Palatine items are Rusdorff-Oxenstierna 1628 and the 1624-25 coalition letters).",
+   "edition": "Halm's Verzeichniss (1874) is a catalogue, not an edition; no printed edition of these letters known.",
+   "literature": "The two keys are published in this repository (targets/pawel1624, targets/casimir1629); no outside study of Clm 10379 found."
+  },
+  "key_check": "Not re-tested here; the finder's frozen tests: pawel1624 on system A 0.86, casimir1629 + q on system B 0.83 (research/dudout_existing_2026-12-04).",
+  "key_held": "pawel1624 and casimir1629 tables (targets/), tested by the finder on this volume as above.",
+  "duplicates": "known.py 'Clm 10379' 'bsb00116433' 'Starckenburg' (5 Dec 2026): only this lead and its source row; wainut_leads_2026-11-03 notes Clm 10379 only for cipher numbers in writers' names.",
+  "searches": [
+   {
+    "query": "known.py Clm 10379, bsb00116433, Starckenburg",
+    "result": "Only lead 3991 and its source row."
+   },
+   {
+    "query": "decode_search.py Camerarius",
+    "result": "One Riksarkivet key record, unrelated to this volume."
+   },
+   {
+    "query": "cryptiana GL.htm grep Rusdorf, Camerarius, Palatinate",
+    "result": "Lasry's Rusdorff-Oxenstierna 1628 and coalition letters; not this volume."
+   }
+  ],
+  "closed": "Contemporary decipherment on the leaves: the cipher runs of Clm 10379 carry period glosses and Latin marginal translations (seen on view 329), and the two keys that read them are published here (pawel1624, casimir1629). Left: short unglossed runs (the finder found one of about 14 letters on view 329) and system C on views 312-313, which the finder reports glossed word by word (not opened here)."
+ }
+}
