@@ -61,7 +61,7 @@ there. Only the formulas agree (*Sponsalibus per verba de futuro … Matrimonio 
 
 ## How far the reading is checked
 
-- **First reading:** three subagents (Claude Sonnet) transcribed the three text pages from enhanced strips.
+- **First reading:** three subagents (AI agents) transcribed the three text pages from enhanced strips.
 - **Second reading of the cipher words by other subagents: failed.** They could not tell g from q at their image size,
   and one of them chose by the sense. Their result is not counted as a check.
 - **My own reading:** I read every cipher word on the strips and corrected the first reading (mostly g for q; also

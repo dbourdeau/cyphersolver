@@ -21,7 +21,7 @@ failures included. Earlier project work is in the "Work log" section of NOTES.md
 
 ## 6 Dec 2026
 
-- First transcription of the three Latin pages by three subagents (Claude Sonnet) from enhanced strips.
+- First transcription of the three Latin pages by three subagents (AI agents) from enhanced strips.
 - Decoded with the shift: clean Latin except where the first reading had g for q.
 - Second reading of the cipher words by three more subagents: **failed as a check.** Two could not tell g from q at
   their image size; the third chose by the sense. Not counted.
