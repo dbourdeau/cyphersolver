@@ -1,6 +1,6 @@
 # Five number-cipher letters to J.-F. Beylon, 1769-71 (Uppsala UB, Gustavianska samlingen F 525, nos. 38-42)
 
-Status: read in part (`profile.json`). No. 42 reads (0.963 of its words); nos. 38-41 are partial readings. Lead 3997
+Status: read in part (`profile.json`; target class). By the owner's ruling of 6 Dec 2026 (above 95% by words is read), nos. 38 (0.954), 40 (0.965) and 42 (0.963) are read; nos. 39 (0.942) and 41 (0.934) are read in part, so the target stays read in part (every document must clear the bar). Lead 3997
 (no catalogue number yet). Contributed by Harumi-Matsuba (issue #1342; vetting in PR #1333) with Claude and Codex; the
 transcriptions, key tables and readings come from the contributor's public repository
 `https://github.com/Harumi-Matsuba/beylon1769-public` (code MIT, data and documents CC BY 4.0), copied here as filed.
@@ -55,13 +55,17 @@ Tables 3, 11, 16, 17, 20 and 26 of F 474 were tried and do not fit. The keys are
   0.965, no. 41 0.934, no. 42 0.963 (79 words, 3 holes). The contributor's own figures are shares of groups: 96.5%,
   95.6%, 97.3%, 93.8%, 98.0%.
 
-## Why nos. 38-41 stay "read in part"
+## Per-letter class (6 Dec 2026, owner's ruling)
 
-By words, nos. 38 and 40 reach 0.95, but the table they are read with (image 24) was itself read from the image by AI
-readers, and two independent readings of the 596 numbers used in nos. 38-41 agree with the contributor's table on
-86.4% (Codex) and 91.4% (Claude Sonnet) only. The contributor holds the line at 90% for a full reading and so do we:
-the sense of the letters is the evidence that the table is right where it is used, and the guesses (below) show where
-it is not yet settled. Nos. 39 and 41 are under 0.95 on their own.
+The owner ruled on 6 Dec 2026 that a result above 95% is read. By words, nos. 38 (0.954), 40 (0.965) and 42 (0.963) clear
+the bar and are classed read; nos. 39 (0.942) and 41 (0.934) do not, and stay read in part. The target stays read in
+part: a target is complete only when every document is covered (README Conventions, extent).
+
+The earlier reason for holding nos. 38 and 40 back (5 Dec) is recorded and not hidden: the table they are read with
+(image 24) was itself read from the image by AI readers, and two independent readings of the 596 numbers used in
+nos. 38-41 agree with the contributor's table on 86.4% (Codex) and 91.4% (Claude Sonnet) only. The sense of the
+letters is the evidence that the table is right where it is used; the table-reading disagreement and the guesses
+(below) stay open in Remaining gaps. The read share counts guessed groups `{...}` as holes, as the contributor does.
 
 ## Guessed values
 
