@@ -386,8 +386,6 @@ coded ledgers" and the escalation steps "print" and "key rebuild for
 
 ## Transcription doubts
 
-- "whole" stands where the print has "cavalry" in two telegrams (mssEC 01 Feb, mssEC 03 Mar); probably the
-  code word Whale (= cavalry, 7 telegrams) read as "whole". [?] (6 Dec 2026)
-- mssEC 15 p. [36], 16 Feb 1862: "Borman" and "Bormen" stand where the sense wants Grant; probably the
-  code word Bremen (= Grant, Echols). [?] (6 Dec 2026)
-- "Rampant" and "Rampart" both stand against "enemy"; probably one code word. [?] (6 Dec 2026)
+- whole (mssEC 01 p. 83, 23 Feb 1862; also mssEC 01 pp. 117-118 and its copy mssEC 02 p. 17, 21 Mar) - read: Whole [?Whale]; checked: image (p. 83 only), decode, print; the image has a capitalised pencil word W-h-?-l-e, third letter o or a, in "one Company of Whole & two companies of sixteenth United States Infty", where "whole" makes no sense; the Official Records have "cavalry" at all three places and Whale = cavalry in 7 telegrams. Stays doubtful. (6 Dec 2026)
+- Borman, Bormen (mssEC 15 p. [36] lines 3 and 8, 16 Feb 1862) - read: Bremen, both; checked: image, decode, print; on the image the two words are written alike, B-r-e-m-e-n with a cramped "re"; the print has Grant at both places and Bremen = Grant in 6 telegrams. The applied text keeps the transcription's spellings, being the key's unedited output. (6 Dec 2026)
+- rampart, ramparts (mssEC 24 p. [6] line 12 and p. [7] line 5) - read: rampants, rampant; checked: image (these two places), decode, print, and for p. [6] the copy of the same telegram in mssEC 15 p. [103], which reads "rampant" in ink; the pencil word has n before t at both places. Rampant and Rampart in `key_1862_with_mssEC24.tsv` (15 and 11 telegrams, = enemy) are one code word; the other places in mssEC 24 were not looked at. (6 Dec 2026)

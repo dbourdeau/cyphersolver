@@ -65,7 +65,9 @@ held out; other dated telegrams = build; undated = neither. The key was frozen a
 In test 3 copies were removed by their place in print (58 of 94). Checked afterwards by the text itself,
 2 of the 36 units kept still overlap a telegram of the four ledgers. Not rescored.
 
-**None of the three tests met the bar set beforehand.** Test 3 was run on a ledger not used before
+**None of the three tests met the bar set beforehand.** The freezes were made locally (hashes in
+`../WORKLOG.md`) and were not posted to the project's freeze registry (issue #1023) before the runs, so by
+CONTRIBUTING.md they are notices, not verified freezes. Test 3 was run on a ledger not used before
 (mssEC 24, Fort Monroe), with its rule written down first and a stricter way of scoring: the key's meanings
 are put into the telegram and must then line up with the print. What can be said:
 
@@ -124,7 +126,9 @@ green] will".
 - mssEC 22 and the ledgers from August 1862 on (mssEC 04, 05) were harvested but not read or matched.
 - mssEC 24 was matched (test 3, then added to the key) but no applied text was made for it, and whether
   Fort Monroe used filling E throughout is not shown.
-- Rampant and Rampart both stand for "enemy" in the table; they are probably one code word read two ways.
+- Rampant and Rampart both stand for "enemy" in the table. On the image the two places of mssEC 24 that
+  were looked at read "rampant" (see "Transcription doubts" in `../NOTES.md`), so they are one code word.
+  The table is left as the script wrote it from the transcription.
 - The first words (commencement words) and the null words are not looked at.
 - Code words that stand next to another unknown code word, or at the edge of a telegram, are mostly missed.
 - The printed texts are OCR; a meaning such as "re-enforcements" is given in modern spelling, and the
