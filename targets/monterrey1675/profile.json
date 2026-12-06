@@ -478,7 +478,8 @@
         "who": "ajbeling",
         "role": "solution",
         "note": "Andrew Beling, with AI agents: the bare letters of 11 Sep and 9 Oct 1675 transcribed blind by two readers, settled on the image, frozen and decoded with key v2 unchanged, read with departures marked and translated; key v3 built and frozen",
-        "date": "2026-12-06"
+        "date": "2026-12-06",
+        "source": "PR #1331 (dbourdeau/cyphersolver)"
       },
       {
         "who": "ajbeling",
@@ -499,6 +500,23 @@
         "note": "lead 2253 (BNE Mss/2408-2409, letters to Villahermosa), found 4 Nov 2026 and reported in issue #254; this system re-issued as lead 3982 (finder's credit under the rule of issue #969)",
         "date": "2026-11-04",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/254"
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "Contemporary clear copies of the two letters read here as bare, reported by the contributor after the readings were frozen (not seen by us): for 11 Sep 1675 the decipherment in BNE Mss/2408 ff. 115r-116r, docket on f. 116v 'Lo decifrado' (the signed original is Mss/2410 ff. 127r-128r); for 9 Oct 1675 the copy in Mss/2410 ff. 221r-222r, docket naming Monterrey. The decipherer of September and the unnamed copyist of October are not known by name.",
+        "date": "1675",
+        "published": false,
+        "covers": "11 Sep and 9 Oct 1675",
+        "source": "comment by ajbeling on PR #1331"
+      },
+      {
+        "who": "laporte",
+        "role": "prior solution",
+        "note": "Farah Laporte discussed the character of the Prince of Orange in the 11 Sep letter and cited Mss/2408 in 2006-07 (printed p. 101, n. 103), as the contributor reports; the printed page was not opened here. Credited as a partial prior reading of the 11 Sep letter, not as a source of the key.",
+        "published": true,
+        "covers": "11 Sep 1675 (the passage on the Prince of Orange)",
+        "source": "https://libstore.ugent.be/fulltxt/RUG01/001/414/483/RUG01-001414483_2010_0001_AC.pdf"
       }
     ],
     "gaps": [
@@ -622,7 +640,14 @@
         "note": "read_share = strict words 177 / (177 + 26 with a departure + 43 unread stretches); 128 left is largely unread (gutter losses).",
         "cipher_words": 246,
         "holes": 69,
-        "translation": "translation/0911.md"
+        "translation": "translation/0911.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read reading/0911_reading.md and translation/0911.md as Spanish sentences: the three cipher stretches build connected sentences (the Prince of Orange moved by emulation out of the slowness of his nature, the stain before the world, the miserable fatality of our dispositions) with marked departures and 43 unread stretches, so B, not A. A contemporary clear copy of this letter (Mss/2408 ff. 115r-116r, docket 'Lo decifrado') was reported by the contributor after the readings were frozen; it confirms 'el Principe de Orange' and 'su fria naturaleza' and gives 'en que Dios nos castiga por nuestras propias manos' where the key reading has 'castigan nuestras propias manos'. We have not seen the copy ourselves and the readings were not changed; the translation wording of the last clause is to be taken from the clear copy."
+        }
       },
       {
         "doc": "1009",
@@ -640,7 +665,14 @@
         "note": "read_share = strict words 179 / (179 + 23 with a departure + 35 unread stretches). Not the Constable's letter of the same date.",
         "cipher_words": 237,
         "holes": 58,
-        "translation": "translation/1009.md"
+        "translation": "translation/1009.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read reading/1009_reading.md and translation/1009.md as Spanish sentences: the two cipher stretches build sentences in places (planning the quality of troops, 'nada es peor que no hacer nada', a necessary policy in conversations in and out of the King's chamber) with many unread stretches (35) and departures, so B. A contemporary copy (Mss/2410 ff. 221r-222r, docket naming Monterrey) was reported by the contributor after the readings were frozen; its first passage ('en cualquier empeno en que V.E. y el Principe de Orange se pongan los ha de ir a buscar') shows the enemy seeking out Villahermosa and the Prince, which our draft translation had reversed. We have not seen the copy ourselves and the translation was not changed."
+        }
       },
       {
         "doc": "0508",
@@ -652,7 +684,14 @@
         "read_share": 1.0,
         "summary": "The Germans may abandon the allied countries and withdraw to Strasbourg; Villahermosa says nothing of the Brunswick troops, which would have been more useful; at court the talk is only of the weather for the campaign; a mortification for those who look at the state of affairs: a very full vessel must spill over some time.",
         "note": "The words rest on the marginal clear of the time; key v2 decodes 212 of 234 groups (decryption/0508.txt) and passed its held-out test M3 on it.",
-        "translation": "translation/0508.md"
+        "translation": "translation/0508.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read the marginal clear of the time (verification/reference_source_v3.txt, reader C's text) and translation/0508.md as Spanish sentences: coherent throughout (the Germans withdrawing to Strasbourg, the Brunswick troops, the talk of the weather for the campaign, the full vessel that must spill over). The key decode (212 of 234 groups valued) is the evidence for the key and is scored by the frozen tests M3 and M4, not read here. Reader D's margin differences were not settled; no person has checked the transcriptions."
+        }
       }
     ],
     "key_file": [
