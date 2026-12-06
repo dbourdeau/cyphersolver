@@ -1,0 +1,33 @@
+# 11 April 1865, Surget to Maury (first telegram on vol. 11 fr. 0046): decryption, proposed reading of groups 5-13
+# Key COME RETRIBUTION, standard Vigenere, key over cipher letters only, from the first cipher letter (index 0).
+# Groups 1-4 and 14-21 as in ../v11-0046a-maury_decryption.txt (unchanged). Groups 5-13 hold 39 letters: the only
+# length that lets JBFXA (group 14) read BALES at the key index that the 21 groups then follow (decrypt.py, part 2).
+# Status as in the folder file: R = a reader's first letter gives the word; A = only a marked alternative of one or
+# more readers gives it; C = a letter no blind reader recorded is needed (correction against the image); L = rests on
+# reading group 6 as one letter.
+
+ # idx cipher as needed  key       plain      status
+ 1   0 QBQ               COM       one        R
+ 2   3 SW                ER        of         C1 (W)
+ 3   5 XAV               ETR       the        R
+ 4   8 BSUBVG            IBUTIO    trains     C1 (U)
+ 5  14 BWH               NCO       out        C1 (W: read N/J/I/H) + A (H: B1's first reading, B2's/H's A, V's N)
+ 6  17 M                 M         a          L  (readers' second stroke C/G/K/R taken as part of the M)
+ 7  18 GRVEFIE           ERETRIB   carload    C1 (I: read D/C/G/F/T/L) + A (R: H's first reading)
+ 8  25 IY                UT        of         C1 (I: read D/C/G/L)
+ 9  27 XFVXOFI           IONCOME   private    R  (B2 first reading X; H, B2 O; others H/L, C/A)
+10  34 WVXZOIN           RETRIBU   freight    C1 (W: read N/F/H); O as H, B2; I as B1, H
+11  41 YWF               TIO       for        C1 (W: read N/H); F as V
+12  44 ZT                NC        mr         C1 (T: read I/F/J); Z as V, H
+13  46 UASUQTE           OMERETR   goodman    C1 (T: read I/J/F)
+14  53 JBFXA             IBUTI     bales      R
+15  58 CS                ON        of         R
+16  60 ECFXFR            COMERE    cotton     R
+17  66 YFZ               TRI       for        R
+18  69 UBX               BUT       the        R
+19  72 ZOVN              IONC      rail       A2
+20  76 FAEU              OMER      road       R
+21  80 GHDXBHR           ETRIBUT   company    R
+
+# 87 cipher letters (5 x 15 + 12). Groups 5-13: 32 of 39 letters recorded by at least one blind reader; the 7 others
+# are W (groups 5, 10, 11), I (7, 8) and T (12, 13).
