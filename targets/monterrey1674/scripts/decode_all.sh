@@ -12,4 +12,5 @@ d 09xx_f247   $R/0918_251R_R2.tsv $R/0918_251R_R5.tsv
 d 0923_copy1  $R/0923_264R_R3.tsv
 d 0923_copy2  $R/0923_266R_R3.tsv
 d undated_343R $R/undated_343R_R2.tsv
+d 0901        transcription/0901_cipher_settled.tsv
 d 0927_heldout verification/h2_readings/R_B_0927_277R.tsv verification/h2_readings/R_A_0927_277R.tsv

@@ -328,9 +328,9 @@
       },
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "No clear of the time seen on the pages held. A note on f. 261v says it was deciphered on the 25th; that decipherment is not on the pages held."
+        "source": "The clear text of the letter, f. 281r-v (images 284 R, 285 L), found when the volume was paged on 6 Dec 2026; a note on f. 261v says the letter was deciphered on the 25th. It was not used to build the key: key v3 (frozen 3 Dec) was only checked against it (scripts/check_0923_clear.py)."
       }
     },
     {
@@ -364,6 +364,39 @@
           "none"
         ],
         "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "0901",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 291r-v by stamp; images 294 R, 295 L",
+      "date": "1 Sep 1674 (enclosed with the clear letter of that day, f. 289r)",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa (a memorandum for the Prince of Orange)",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "French",
+      "cleartext_in_document": "none",
+      "length": {
+        "tokens": 1214,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0901.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Three blind AI readers: RB2 and RC (3 Dec 2026, settled on the image by a key-blind agent) and H (6 Dec 2026); H's 55 differences settled on the image by the lead agent, 11 for H (transcription/settling/0901_decisions_H.tsv). Groups counted by scripts/decode.py."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time: the memorandum is French, and the Spanish letter of 1 Sep on f. 289r (image 292 R) states the same points in Spanish without being a translation of it."
       }
     },
     {
@@ -756,12 +789,12 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "scripts/count.py over the eight bare letters' readings with key v3 (reading/*_reading.md tables): 906 strict words of 1,286 (every word with a departure and every unread stretch counted as one hole). The seven letters with a clear of the time are not in this figure.",
-    "fraction_read": 0.705,
+    "fraction_read_source": "scripts/count.py over the nine texts with no clear of the time, read with key v3 (reading/*_reading.md tables): 1,215 strict words of 1,749 (every word with a departure and every unread stretch counted as one hole); the eight bare letters of 3 Dec give 906 of 1,286 and the 1 Sep French memorandum (6 Dec) 309 of 463. The seven letters with a clear of the time are not in this figure.",
+    "fraction_read": 0.695,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
-      "tokens_open": 62
+      "tokens_open": 105
     },
     "verification": [
       "contemporary decipherment",
@@ -800,19 +833,14 @@
     ],
     "gaps": [
       {
-        "item": "codes not in key v3: 62 groups in the eight bare letters, 3 codes in the H3 held-out",
+        "item": "codes not in key v3: 105 groups in the nine texts read with key v3 (62 in the eight bare letters, 43 in the 1 Sep memorandum) and 3 codes in the H3 held-out",
         "blocker": "open-codes",
-        "detail": "every translated letter found on the pages held is aligned except the 1 Sep (?) cipher"
+        "detail": "every translated letter found in the volume is aligned; the 1 Sep memorandum is French and has no clear of the time"
       },
       {
-        "item": "74 unread stretches in the eight bare letters",
+        "item": "103 unread stretches in the nine texts (74 in the eight bare letters, 29 in the 1 Sep memorandum)",
         "blocker": "open-codes",
-        "detail": "listed as [?: ...] in each reading"
-      },
-      {
-        "item": "the 1 Sep (?) cipher, ff. 291r-292r",
-        "blocker": "not-attempted",
-        "detail": "its pairing with the clear on f. 289 is weak (key v2 decode 0.206, above shuffled keys at most 0.14, far below the true pairs at 0.52-0.69; scripts/pairing_check.py); not used for training; not read with key v3 as a bare letter"
+        "detail": "listed as [?: ...] in each reading; in the memorandum the bearer's name (code ~48, six times) and Monterrey's title (~96, twice)"
       },
       {
         "item": "16 Sep, f. 176r: the faded copy",
@@ -820,14 +848,9 @@
         "detail": "29 groups doubtful; the fresh copy f. 177r carries the text"
       },
       {
-        "item": "the period decipherment of 23 Sep (note on f. 261v)",
-        "blocker": "not-attempted",
-        "detail": "not on images 264-274; the rest of the volume not paged for it"
-      },
-      {
         "item": "the translation of f. 174 named in the Inventario",
-        "blocker": "not-attempted",
-        "detail": "not on images 176-182; the rest of the volume not paged for it"
+        "blocker": "needs-physical-access",
+        "detail": "not among the 588 images of the digitized volume (all looked at by 6 Dec 2026); whether a leaf is missing, misbound or was not filmed can only be seen on the original"
       }
     ],
     "texts": [
@@ -1063,7 +1086,7 @@
         "state": "read in part",
         "read_share": 0.785,
         "summary": "Monterrey answers Villahermosa's report of the extraordinary accidents. Unless the allies mean to besiege a place or seek out the enemy, the five infantry tercios must be taken from the army, as they are badly needed in Flanders and Brabant. If they are released, Montalto's and another stay at Ghent, Espinosa's goes to Brabant, and Aldao's and Havré's go to Bruges for Monterrey to distribute. If they must stay with the army, Villahermosa must manage everything, since Monterrey has not one man and Brabant is threatened; letters of credence will make the towns of Flanders and Artois obey Villahermosa's orders. In the postscript, after Villahermosa's latest letter, he notes how little is to be expected from \"those gentlemen\" and awaits further news.",
-        "note": "read_share = strict words 249 / (249 strict + 50 with a departure + 18 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b; corrected after the cold check); the key v2 reading is in the git history.",
+        "note": "read_share = strict words 249 / (249 strict + 50 with a departure + 18 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b; corrected after the cold check); the key v2 reading is in the git history. The clear text of this letter, f. 281r-v (images 284 R, 285 L), was found on 6 Dec 2026 (one blind reader, H, not settled on the image); key v3 applied unchanged to the cipher copies scores 0.788 (copy 2, reader R3), 0.774 (copy 2, R_A) and 0.794 (copy 1) against it, against at most 0.197 for 200 shuffled keys (scripts/check_0923_clear.py; a check after the fact, not a registered test). The read_share stays that of our reading.",
         "cipher_words": 317,
         "holes": 68,
         "reading_review": {
@@ -1072,7 +1095,8 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the key v3 re-reading (reading/0923_copy2_reading.md, reading/0923_copy1_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.785, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
-        }
+        },
+        "contemporary": "transcription/raw/0923_clear_f281_H.tsv"
       },
       {
         "doc": "undated_343R",
@@ -1095,6 +1119,21 @@
           "date": "2026-12-03",
           "note": "Read the key v3 re-reading (reading/undated_343R_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.795, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
         }
+      },
+      {
+        "doc": "0901",
+        "label": "1 Sep 1674, memorandum in French for the Prince of Orange (read with key v3, 6 Dec 2026)",
+        "transcription": "transcription/0901_cipher_settled.tsv",
+        "decryption": "decryption/0901.txt",
+        "reading": "reading/0901_reading.md",
+        "translation": "translation/0901.md",
+        "language": "fr",
+        "state": "read in part",
+        "read_share": 0.667,
+        "summary": "A memorandum of what a bearer (name not in the key) is to tell the Prince of Orange for Monterrey: provisions, carts and pioneers ready for the appointed time; a regiment from Guelders into Brabant and troops from Artois to Ypres; horses lacking for the artillery, to be taken from those who brought the Prince's pontoons; Don Francisco de Zavala sent to Dendermonde to learn whether the Dendre and its sluices carry boats; stores at Ghent, Dendermonde and Brussels; the Prince to arrange the convoys' march and send the man in charge of his hospital; money to pay the army.",
+        "note": "French, enciphered with the Spanish system; key v3 applied unchanged to one settled transcription (readers RB2 and RC of 3 Dec and H of 6 Dec, settled on the image). read_share = strict words 309 / (309 strict + 125 with a departure + 29 unread stretches, each one word); departures counted as holes. No clear of the time: the Spanish letter of 1 Sep on f. 289r gives the same points in Spanish and was seen by the reader.",
+        "cipher_words": 463,
+        "holes": 154
       },
       {
         "doc": "0907",
