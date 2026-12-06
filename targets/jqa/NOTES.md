@@ -630,3 +630,7 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - 21 Nov 2026: the remaining lines of No. 85 and its two bare passages on 0197 are now transcribed and read (section above).
   JQA's letterbook copy of No. 85 and No. 74 (Adams Papers reel 136, MHS) would settle the holes and show whether 49, 1501
   and 1626 are the duplicate's slips.
+
+## Dispatch No. 55, 22 June 1811
+
+The Department's deciphered copy preserves its clerk's attempted reading of the seven groups omitted by Ford on p. 116. Cernovodeanu supplied the meaning in 1998. The [manuscript and print comparison](beling/no55_2026-11-23/SOURCES.md) identifies the source of the sixth group and gives a code-sheet basis for a conjectural correction of the first. [Transcriptions and replay](beling/no55_2026-11-23/README.md).
