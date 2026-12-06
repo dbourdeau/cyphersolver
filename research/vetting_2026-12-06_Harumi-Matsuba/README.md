@@ -1,6 +1,6 @@
 # Vetting, Harumi-Matsuba (2026-12-06)
 
-Run by Harumi-Matsuba with Claude Code (Claude Opus 5.5), following `research/VET.md`, in answer to the invitation in
+Run by Harumi-Matsuba with Claude Code, following `research/VET.md`, in answer to the invitation in
 issue #542. The agent used Chrome through the Claude in Chrome extension for the image site, and scripts for the
 searches. One lead. `vet.py --check` prints `result: pass`.
 
