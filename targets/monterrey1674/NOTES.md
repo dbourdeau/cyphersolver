@@ -190,6 +190,13 @@ Integrated from PR #1219 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
   of the volume has not been paged for the 23 Sep decipherment and the f. 174 translation. Neither has an outside
   blocker, so "read in part" is not yet a stopping point.
 
+## Maintainer review, round 17 (5 Dec 2026, PR #1334)
+Integrated from PR #1334 (Andrew Beling) by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17):
+
+- **Checked.** `sh scripts/check_all.sh` runs through; `scripts/check_0505.py` gives 28 of 30 strict words and two readers agreeing on 67 of 69 groups; `scripts/check_0923_clear.py` reproduces the three scores of key v3 against the 23 Sep clear (0.774 to 0.794, best shuffled 0.1970); the target-wide count 1,243 of 1,779 (0.699) recounted with `scripts/count.py`; `_check_profile.py`: valid; `tools/holdout/check.py`: valid (the three earlier results; this PR adds none). The 23 Sep comparison is retrospective, as the PR says, and is not a held-out test.
+- **Reading reviews**, grade B for the 1 Sep French memorandum and for the May passage on Trier (`outcome.texts`).
+- **Not checked.** The claim that the translation listed for f. 174 is not among the 588 views paged; the Trier restorations rest on the f. 174v parallel only.
+
 ## Transcription doubts
 
 - Date of the 6 Sep 1674 cipher (image 303 L): reader RA read "6 de Feb.o", reader RB2 "6 de 8bre?"; its translation (image 300 R) is dated 6 Sep 1674 and pairs with it (key v2 decode 0.586 against shuffled keys up to 0.19). Read: 6 Sep.
