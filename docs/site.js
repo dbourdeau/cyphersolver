@@ -568,3 +568,12 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   addEventListener('keydown',e=>{ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='f') pagers.forEach(p=>p.open(1e9)); });
   addEventListener('beforeprint',()=>pagers.forEach(p=>p.open(1e9)));
 })();
+
+// visitor counts: GoatCounter (cookieless; dashboard at https://cyphersolver.goatcounter.com), on the live site only
+(function(){
+  if(!/(^|\.)cyphersolver\.com$/.test(location.hostname)) return;
+  const s=document.createElement('script');
+  s.async=true; s.src='https://gc.zgo.at/count.js';
+  s.dataset.goatcounter='https://cyphersolver.goatcounter.com/count';
+  document.head.appendChild(s);
+})();
