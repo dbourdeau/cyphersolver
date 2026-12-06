@@ -244,6 +244,27 @@
    "kind": "verification",
    "what": "Second reader's review of the page applied: test described as a character 4-gram model from a Latin word list; R4339 summary corrected to what the reading supports (a jealous party drawing Holstein into a balance; a refusal by a party in code to condole); null block stated as 12 codes in 84-99, as in key.tsv; key.tsv linked in docs/keys.json.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Brandon Murphy with an AI agent (PR #1363): the two R4340 pages not yet tried (f. 32r, f. 33r) read for glosses on the public DECODE scans. Leaf order corrected: I26011 = f. 32r, I26013 = f. 32v (the earlier \"P3\"), I26012 = f. 33r. f. 32r holds one glossed cipher passage (523 bestelling, 1925 hundrade, 2940 Rijkzdaler, 315[?5] sex, and a letter sign read Qq.[?] under \"Kongl. Mtt\"); f. 33r has no cipher. None is among the 37 open codes of R4339. Additions kept in glosses_r4340_f32r_additions.tsv and key_additions_r4340_f32r.tsv, key.tsv not changed. One reader.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Alphabetical bounds (scripts/bounds_open_codes.py, bounds_open_codes.md): the order claim tested on the glossed number codes (34 plain cognates stand in order without a break; 10 more fit but their headwords were chosen knowing the position; 5 get no headword; 3319 = Salvius is an exception), then each of the 31 open number codes of R4339 placed between its nearest glossed neighbours. Ranges only: no code is valued.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Integration check of PR #1363 (round 17): scripts/decode_r4339.py --check passes, scripts/bounds_open_codes.py re-run reproduces bounds_open_codes.md byte for byte; the DECODE images were not re-examined here, so the four new codes, the doubtful sign and the leaf order are the contributor's one reading.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -290,6 +311,13 @@
     "note": "Issue #922: full scanned-page transcription of R4339, R4338/R4340/R4341 gloss tables, 1633 key table, mechanical decode, AOSB II:14 search, and R4341 separation proof; the R4341 gloss table and its proof moved with R4341 to targets/salvius1635/ (3 Dec 2026)",
     "date": "2026-11-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/922"
+   },
+   {
+    "who": "murphy",
+    "role": "transcription",
+    "date": "2026-12-06",
+    "note": "R4340 f. 32r and f. 33r read for glosses with an AI agent: one glossed passage (four new number codes, one letter sign), none for an open R4339 code; alphabetical bounds for the 31 open number codes (ranges only); PR #1363",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1363"
    }
   ],
   "grades": "unknown",
@@ -297,17 +325,12 @@
    {
     "item": "R4339, 37 unvalued nomenclator and letter codes (43 occurrences) plus trailing 20.18 on P3_L12",
     "blocker": "open-codes",
-    "detail": "Do not occur among the glossed passages transcribed from R4338 (P1-P2) and R4340 (P3); leaves 44/106 cipher groups as mechanical holes (47/106 flagging 3 tt. occurrences)."
+    "detail": "Do not occur among the glossed passages of R4338 (P1-P2) and R4340 (all three imaged pages, read for glosses on 6 Dec 2026); leaves 44/106 cipher groups as mechanical holes (47/106 flagging 3 tt. occurrences)."
    },
    {
     "item": "R4339, the text between the catchword \"motte\" (end of f. 27v) and \"Credijt\" (head of f. 29r)",
     "blocker": "needs-physical-access",
     "detail": "On none of DECODE's four images: under the Postscriptum slip pasted on f. 28r, or on f. 28v, which was not photographed; E 708 is analog only at Riksarkivet. Whether it holds cipher groups is unknown."
-   },
-   {
-    "item": "R4340, pages 1-2",
-    "blocker": "not-attempted",
-    "detail": "Not in the crops transcribed on 25 Nov 2026; may hold further contemporary glosses for the open R4339 codes."
    },
    {
     "item": "AOSB II:14 (2012) printed edition check",
