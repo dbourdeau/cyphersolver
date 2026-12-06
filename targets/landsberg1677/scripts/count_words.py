@@ -24,7 +24,7 @@ WORDS = {  # run id: (words of the reading, holes among them, note)
     "R25": (["SOLLE", "NOGH", "WOL"], [], "NOGH: 17 (G) for 16 (C), one-figure slip read noch"),
     "R26": (["IST", "ZU"], [], ""), "R27": (["WOLLE"], [], ""), "R28": (["WIR", "WIEDER"], [], ""),
 }
-UNSETTLED_CODES = {"111"}
+UNSETTLED_CODES = {"115"}  # Düren is probable under the maintainer’s sure-words rule.
 
 
 def rows(name):
