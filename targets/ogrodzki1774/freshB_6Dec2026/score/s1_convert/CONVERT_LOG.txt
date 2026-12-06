@@ -1,0 +1,11 @@
+CONVERT_LOG ogrodzki_convert.py v1; readers in order: fable, opus, gemini, astra
+reader fable: C:/cb/p6/j1/score/s0_readers/ogrodzki1774_fable.txt sha256 30802ba625461fc13ba1ab33ff5e0c17370728e6d3136cbe825e07b25c0084a4
+reader opus: C:/cb/p6/j1/score/s0_readers/ogrodzki1774_opus.txt sha256 d4bf22aa5b80509d014bf8bcdf5e20147d71a067997e96f76f2e9a0d6cd26d8d
+reader gemini: C:/cb/p6/j1/score/s0_readers/ogrodzki1774_gemini.txt sha256 0a6587dce5b8728a2ce892f704d912d1fefd5a05eafe6d0f6b9c9cbdc4c1e1fb
+reader astra: C:/cb/p6/j1/score/s0_readers/ogrodzki1774_astra.txt sha256 8ada3308b1ff8475aad7f40763603e0702c7d3f86d843c822e1d9ef7e3d52d1d
+page	scored_lines_written	groups_written	stood	holes	dropped	unscored_lines	file	sha256
+s587R	0	0	0	0	0	0	tx_s587R.txt	2bf5342272d8d4856d5adcd057aa072615407084b373c6e919123d28571f4e0b
+s584	16	363	361	2	0	1	tx_s584.txt	b595ceefdd2cc794770e644b5ee721b100e14e74e82689ccf8942c8923224c9f
+s582L	0	0	0	0	0	0	tx_s582L.txt	a5f8aa7561c9d14edae1890afeb71e86f4a11432e2e7e2393f1db47c97e69e08
+s582R	0	0	0	0	0	0	tx_s582R.txt	34049547427a54edebdc72cbcc2a82856c50676b43cc84890042185b16277274
+(groups, stood, holes and dropped count scored L-lines only; CW excluded as decode.py skips it)
