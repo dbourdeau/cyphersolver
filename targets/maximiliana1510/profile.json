@@ -345,6 +345,12 @@
    "kind": "verification",
    "what": "Issue #1319 (Malcolm McBratney, 5 Dec 2026, AI-assisted, nothing checked by hand), recorded in NOTES: HHStA RK Maximiliana 32-1-4 (AIS 4608638), Andrea de Burgo to Maximilian I, Milan, 2-5 July 1514, fol. 9-24, reported by him as unread and unprinted, with about 3,100 to 4,200 cipher groups; offered as a blind held-out test of key_deburgo.md with a frozen reading pack (15 masked crops, sha256 manifests given in the issue). The pack was not received and the project has not seen the item (the AIS host is not reachable from the project environment), so no key was applied and nothing was scored. The item was already listed in lead 889 (17 further de Burgo shelfmarks, AIS unannotated for 32-1-4); no catalogue or lead entry was changed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "what": "Frozen blind pack for #1319 received in PR #1329 (McBratney): deburgo1514_blindpack_v1/, 15 masked crops of HHStA RK Maximiliana 32-1-4 (C01-C15), README, TEMPLATE, IMAGES.sha256 and stamps. Maintainer review (round 17), by Claude (AI agent) for Daniel Bourdeau: the two sha256 values equal those posted on #1319, sha256sum -c passes on both manifests (3 and 15 entries), the Sectigo and FreeTSA receipts read 5 Dec 2026 15:50:56 GMT; one crop viewed, cipher lines only. No protocol for applying key_deburgo.md has been frozen on #1023 yet, so no key was applied and nothing was transcribed, decoded or scored. Any later reading from it counts as probable, never sure.",
+   "result": "partial"
   }
  ],
  "outcome": {
