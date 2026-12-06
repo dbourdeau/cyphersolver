@@ -56,7 +56,7 @@ first id + position - 1, with the first ids listed in `make_candidates.py` `FIRS
 | LXXV 106 | 1493 | unsigned slip (French embassy?) | B | bare: figure code; 110 possibly its clear text, not matched | 82151-52, 82161 |
 | LXXV 15 | June 1494 | Cosimo Sassetti | C | bare 2 lines; glossed 14, 17 | 81858 |
 | LXXII 77 | 4 Oct 1494 | Bernardo Dovizi da Bibbiena, camp in Romagna -> Piero de' Medici | B | bare names in signs; glossed key LXXII 81 | 79280-89 |
-| LXXIII 3 | 1494 | "Iacobo ...", Rome | C | unsure (dot-separated words in Latin letters) | 80240-41 |
+| LXXIII 3 | 29 Jan 1494 | Zanobi di Bastiano, Empoli, to Piero de’ Medici | C | dot-separated text; [archive inventory and manuscript check](EMPOLI_2387.md) | 80240-41 |
 | LXXII 130, 140 | 7 Mar 1512, 6 Jun 1513 | Antonio Maria Bonanni, Piacenza -> ser Giovanni da Poppi | B | bare (superscript index figures) | 79426-27, 79446-47 |
 | LXXII 297, 307, 309, 310, 311, 322, 333 | 1514-15 | Francesco Pandolfini, Paris | A | no decipherment identified; about 15 pairs of the same system in the filza | 79828-29, 79856-57, 79864-73, 79910-11, 79946-49 |
 
