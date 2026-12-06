@@ -1,6 +1,6 @@
 # Two dated Capponi dispatches to Lorenzo de’ Medici, 1486
 
-Piero Capponi’s signed datelines give a date for catalogue 2557 and a one-day correction for catalogue 2556. The Florence inventory already records both dates. Two readers independently checked the manuscript dates. Andrew Beling with AI agents (Codex).
+Piero Capponi’s signed datelines give a date for catalogue 2557 and a one-day correction for catalogue 2556. The Florence inventory already records both dates. Two readers independently checked the manuscript dates. Andrew Beling with AI agents.
 
 | Catalogue | Archivio di Stato di Firenze, Mediceo avanti il Principato | Signed dispatch | Other date on the manuscript |
 | --- | --- | --- | --- |
