@@ -16,7 +16,7 @@ has checked them.
   proposes) is interested: the public ones (his divulging his vote) and the secret ones to tell the Pope: his
   being "in the same boat" with Maffeo (Cardinal Marcantonio Maffei, the contributor proposes, a member of the
   cardinals' commission on the jurisdiction quarrel of autumn 1573), the "inordinate" desire for the papacy he showed
-  during the vacant see of 1572, and an opinion he held of the Pope. The writer says "la mia chiesa" and "mostrato
+  during the vacant see of 1572, and an unfavourable opinion the Pope has several times shown of him. The writer says "la mia chiesa" and "mostrato
   meco": Borromeo or his chancery, the contributor argues, writing to a Roman agent (Cesare Speciano is likelier than
   Bernardo Carniglia). Undated; the catalogue's 1573 stands. The identifications are the contributor's inferences
   (Maffeo from Sala's Documenti and the Dizionario Biografico), not checked against a source here.
@@ -26,7 +26,7 @@ has checked them.
 
 ## The key
 
-A homophonic substitution with double-letter ligatures (ll, tt, ss) and 7 null signs, 39 signs in all
+A homophonic substitution with double-letter ligatures (ll, tt, ss) and 7 null signs, 39 signs in all (32 plain signs: 19 plain letters, a, e, i and o with 3-4 signs each, plus the three ligatures; and 7 nulls)
 (`key_borromeo1573.tsv`, rebuilt from the issue's table):
 
 - 29 signs attested in **R1**, F 49 inf., n. 18, f. 44r (Borromeo to Speciano, Milan, 2 March 1575, addressed on f. 44v
@@ -34,7 +34,7 @@ A homophonic substitution with double-letter ligatures (ll, tt, ss) and 7 null s
   dua principali nominati nella lettera a Carniglia sono li castellano di Milano et il Presidente del Senato"). The
   contributor fixed these 29 values in advance of looking at catalogue 1334 (a statement we cannot test).
 - 8 signs deduced from context on 1334 and 1336, then matched on **R2**, F 47 inf., n. 131, ff. 269r-270r (a 14-line
-  cipher sheet, ~750 glyphs, with the contemporary decipherment on f. 270r): `2 = e`, `DDAG = f`, `PLUS = b`,
+  cipher sheet, counted here; an Oct 2026 viewing counted about 17; ~750 glyphs, with the contemporary decipherment on f. 270r): `2 = e`, `DDAG = f`, `PLUS = b`,
   `STAR = h`, `O_bar = o`, and the nulls `A_bar`, `R`, `DOL`. R2 was consulted only through 126 tokens of excerpts the
   contributor chose after the fact to test the eight signs; its full transcription is not made.
 - `SS_bar = ss`: R2 only (essendo, Grassi). `delta = ss`: 1334 only, once (inordinatissimo).
@@ -43,13 +43,13 @@ Caveats: catalogue 1334 writes `c` as an open upward cup where R1, R2 and 1336 w
 contributor reads as another hand or habit (the open cup gives c at all eight places); the eight deduced signs rest on
 1334 and 1336 themselves and on selected excerpts of R2; `delta` rests on one occurrence.
 
-## Measured here (5 Dec 2026, maintainer review)
+## Measured here (6 Dec 2026, maintainer review)
 
 - The key table of the issue was applied to the transcribed cipher lines of 1334, 1336 and R1 by a script written in the
   review (not the contributor's): the output agrees with the contributor's decryption in every line (`decryption_1334.txt`,
   `decryption_1336.txt`, `key_source_R1.txt`). The transcription itself was not checked against the images.
-- The 1334 cipher spans hold 187 tokens counted from the transcription (word-break marks left out; the contributor
-  counts 178, "161 legible + 11 nulls + 6 damaged"; the difference is not resolved).
+- The 1334 cipher spans hold 178 tokens counted from the transcription (word-break marks left out): "161 legible + 11 nulls + 6 damaged",
+  which agrees with the contributor's count.
 - Read share by words (`research/reading_audit/v10_relabel.py`, cipher words only): 1334 0.765 (26 words read, 8 holes);
   1336 0.667 (4 words, 2 holes). The contributor's own count, 97% of the leaf's words and 88% of its cipher words
   without holes, counts the clear words and treats three slips (intaghimento, cge, buoga) as read; the project counts
@@ -109,4 +109,4 @@ committed here. The library should be asked before more of its previews are read
 ## Tools and limits
 
 Gemini (visual transcription and key reconstruction) and Claude (review of the previews, mechanical and statistical
-checks), as the contributor reports. Maintainer review (5 Dec 2026) checked only what is listed under "Measured here".
+checks), as the contributor reports. Maintainer review (6 Dec 2026) checked only what is listed under "Measured here".

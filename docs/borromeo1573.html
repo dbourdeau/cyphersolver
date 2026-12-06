@@ -67,13 +67,13 @@
 <div class="seal partial" aria-hidden="true"><span>key matched</span></div>
 </section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The two documents</a><a href="#key">The key</a><a href="#check">Does the key fit?</a><a href="#decode">Three lines of f. 652v</a><a href="#counts">How much is deciphered</a><a href="#open">What remains open</a><a href="#access">Access and terms</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The two documents</a><a href="#key">The key</a><a href="#check">Does the key fit?</a><a href="#decode">Lines 6&ndash;8 of f. 652v (two full lines and the end of the word on the third)</a><a href="#counts">How much is deciphered</a><a href="#open">What remains open</a><a href="#access">Access and terms</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; partial (76.5% of cipher words sure, not the sign count)</span></p>
 <dl>
 <dt>The documents</dt><dd>Catalogue 1334: an undated leaf (catalogued 1573) from Carlo Borromeo&rsquo;s chancery, half in a cipher of arbitrary symbols among clear Italian; the contributor takes it to be written to a Roman agent. Catalogue 1336: one bracketed cipher line in a letter from Cesare Speciano in Rome to Borromeo, 4 July 1574.</dd>
 <dt>Where</dt><dd>Milan, Veneranda Biblioteca Ambrosiana, F 46 inf., n. 275, f. 652v (1334), and F 131 inf., n. 7, f. 14r (1336). Not on DECODE.</dd>
-<dt>The cipher</dt><dd>A homophonic substitution of 39 symbols: symbols for 22 letters, three or four symbols for each of a, e, i and o, ligatures for <em>ll</em>, <em>tt</em> and <em>ss</em>, and seven nulls; words are kept apart.</dd>
+<dt>The cipher</dt><dd>A homophonic substitution of 39 symbols: symbols for 19 plain letters (three or four symbols each for a, e, i and o), ligatures for <em>ll</em>, <em>tt</em> and <em>ss</em>, and seven nulls: 32 plain signs and 7 nulls; words are kept apart.</dd>
 <dt>How it was deciphered</dt><dd>No key sheet survives. The contributor rebuilt 29 symbol values from the Italian decipherment of the time written under three cipher lines of a letter of 1575 (F 49 inf. n. 18), deduced eight more on the two targets and checked them on excerpts of a second deciphered sheet (F 47 inf. n. 131). The images are 750 px, watermarked previews, read by AI sessions only.</dd>
 <dt>What it says</dt><dd>A confidential memorandum of grounds for suspecting a judge in a case in which &ldquo;so powerful a Prince&rdquo; is interested, some to be told publicly and some secretly to the Pope; and a line on the Santa Marta case in 1574.</dd>
 <dt>Credit</dt><dd>Amund S. Erichsen (issue #1357) rebuilt the key, made the transcriptions and the readings, with AI sessions; the contemporary decipherments are the source of the key. No person has checked the transcription against the images.</dd>
@@ -90,7 +90,7 @@
 <p>No key sheet survives. The contributor rebuilt the key from two other cipher sheets of the same chancery (the full table of 39 symbols is <code translate="no">key_borromeo1573.tsv</code>):</p>
 <ul>
 <li><strong>R1, F 49 inf., n. 18, f. 44r</strong> (Borromeo to Speciano, Milan, 2 March 1575, addressed on f. 44v to Speciano in Rome): three cipher lines with a contemporary Italian decipherment written under them (&ldquo;Li nomi di quei dua principali nominati nella lettera a Carniglia sono li castellano di Milano et il Presidente del Senato&rdquo;). It gives 29 symbols. The contributor fixed these 29 values before looking at catalogue 1334, a statement that cannot be tested.</li>
-<li><strong>Eight symbols deduced on 1334 and 1336</strong>, then matched on <strong>R2, F 47 inf., n. 131, ff. 269r&ndash;270r</strong> (a 14-line cipher sheet of about 750 glyphs with the contemporary decipherment on f. 270r): 2 is <em>e</em>, DDAG <em>f</em>, PLUS <em>b</em>, STAR <em>h</em>, O_bar <em>o</em>, and the nulls A_bar, R and DOL. R2 was consulted only through 126 tokens of excerpts that the contributor chose after the fact to test these eight symbols; it has not been transcribed in full.</li>
+<li><strong>Eight symbols deduced on 1334 and 1336</strong>, then matched on <strong>R2, F 47 inf., n. 131, ff. 269r&ndash;270r</strong> (a cipher sheet of 14 lines, counted here; an October 2026 viewing counted about 17; about 750 glyphs, with the contemporary decipherment on f. 270r): 2 is <em>e</em>, DDAG <em>f</em>, PLUS <em>b</em>, STAR <em>h</em>, O_bar <em>o</em>, and the nulls A_bar, R and DOL. R2 was consulted only through 126 tokens of excerpts that the contributor chose after the fact to test these eight symbols; it has not been transcribed in full.</li>
 <li><strong>Two symbols on one leaf each:</strong> SS_bar is <em>ss</em> on R2 only (<em>essendo</em>, <em>Grassi</em>), and delta is <em>ss</em> on 1334 only, once (<em>inordinatissimo</em>).</li>
 </ul>
 <p>Caveats: catalogue 1334 writes <em>c</em> as an open upward cup where R1, R2 and 1336 write a dotted circle, which the contributor reads as another hand or habit (the open cup gives <em>c</em> at all eight places); the eight deduced symbols rest on 1334 and 1336 themselves and on selected excerpts of R2; delta rests on one occurrence. No Borromeo&ndash;Speciano symbol key was found in this repository, on DECODE or in the literature the contributor searched; the Bascap&egrave; numeric nomenclator of 1580 (F 57 inf. n. 275) does not apply.</p>
@@ -102,7 +102,7 @@
 <li><strong>A shuffled-key control.</strong> The contributor permuted the 25 R1 letter values 100,000 times over the 21 words of 1334 that rest on R1 only and scored them against an external lexicon of 8,349 sixteenth-century Italian words from Sala&rsquo;s <em>Documenti</em>: the real key matched 35 letters against a best random 25, and the bigram log-likelihood was &minus;479.5 against &minus;524.5, with none of 100,000 equal. The test covers the R1 core key only, not the eight deduced symbols, and was not repeated here.</li>
 </ul>
 
-<h2 id="decode"><span class="num">04</span> Three lines of f. 652v</h2>
+<h2 id="decode"><span class="num">04</span> Lines 6&ndash;8 of f. 652v (two full lines and the end of the word on the third)</h2>
 <p>Lines 6 and 7 of f. 652v are written wholly in cipher. Decoded symbol by symbol, with the two symbols of line 8 that end the word:</p>
 <figure class="creveal" data-src="reveal/borromeo1573.json"></figure>
 <p>The key gives <em>intaghimento</em> where the sense wants <em>invaghimento</em>; the symbol is a plain M (<em>t</em>, five times in R1), so the reading keeps the key&rsquo;s output in the decryption and offers <em>[?invaghimento]</em> as a scribe&rsquo;s slip. Here is the whole leaf as the project reads it, the cipher words in bold, the clear Italian plain and a doubtful word marked <code translate="no">[?]</code>:</p>
@@ -118,7 +118,7 @@
 <tr><td>1336, f. 14r</td><td>4</td><td>2</td><td>0.667</td></tr>
 </tbody>
 </table>
-<p>The shares count cipher words only, counted here on 5 December 2026 with the project&rsquo;s script, and they count a letter supplied by the reader as a hole. The contributor&rsquo;s own figure for the leaf, 97% of its words and 88% of its cipher words without holes, counts the clear words and treats three slips (<em>intaghimento</em>, <em>cge</em>, <em>buoga</em>) as read; the project counts those as holes. The 1334 cipher spans hold 187 tokens counted from the transcription (word-break marks left out); the contributor counts 178 (161 legible, 11 nulls and 6 damaged), and the difference is not resolved. Both documents are therefore <strong>partial</strong>, below the 95% bar.</p>
+<p>The shares count cipher words only, counted here on 6 December 2026 with the project&rsquo;s script, and they count a letter supplied by the reader as a hole. The contributor&rsquo;s own figure for the leaf, 97% of its words and 88% of its cipher words without holes, counts the clear words and treats three slips (<em>intaghimento</em>, <em>cge</em>, <em>buoga</em>) as read; the project counts those as holes. The 1334 cipher spans hold 178 tokens counted from the transcription (word-break marks left out): 161 legible, 11 nulls and 6 damaged, which agrees with the contributor&rsquo;s count. Both documents are therefore <strong>partial</strong>, below the 95% bar.</p>
 
 <h2 id="open"><span class="num">06</span> What remains open</h2>
 <ul>
@@ -136,7 +136,7 @@
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
 <h3>f. 652v, undated (1573) <span class="st partial">read in part</span></h3>
-<p>A memorandum on grounds to challenge a Roman judge before Gregory XIII: his divulging a vote, his being in the same boat with Maffeo in the matter of the game, his inordinate desire for the papacy during the vacant see, and an unfavourable opinion the Pope has several times voiced; the judge is not to be trusted with a case in which a powerful prince is interested.</p>
+<p>A memorandum on grounds to challenge a judge: his divulging a vote, his being in the same boat with Maffeo in the matter of the game, his inordinate desire for the papacy during the vacant see, and an unfavourable opinion the Pope has several times voiced; the judge is not to be trusted with a case in which a powerful prince is interested.</p>
 <p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (76% of words read sure here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/borromeo1573/transcription_1334.txt">transcription_1334.txt</a></p><pre translate="no"># Milan, Veneranda Biblioteca Ambrosiana, F 46 inf., n. 275, f. 652v (catalogue 1334): the cipher spans, one per line.
 # Sign names as in the contributor&#x27;s transcription (uppla, issue #1357, from the 750 px online preview): digits and letters
@@ -196,7 +196,7 @@ interested, etc. Add [the] [?opinion] [?which] His Holiness has several times sh
 be] not [?good], for which reason His Holiness must not entrust such a judgment into his hands, nor can I trust him in
 so great an interest of my Church.&quot;</pre></details>
 <h3>f. 14r, 4 July 1574 <span class="st partial">read in part</span></h3>
-<p>Speciano writes to Borromeo about the Santa Marta case and Mons. Serbelli; the cipher line says the whole is &#x27;with the participation ... of the grain&#x27;.</p>
+<p>Speciano writes to Borromeo about the Santa Marta case and Mons. Serbelli; the cipher line says the whole is &#x27;with the participation ... of Frumento&#x27;.</p>
 <p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (67% of words read sure here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/borromeo1573/transcription_1336.txt">transcription_1336.txt</a></p><pre translate="no"># Milan, Veneranda Biblioteca Ambrosiana, F 131 inf., n. 7, f. 14r (catalogue 1336): the one bracketed cipher line (line 2), after the clear &quot;Il tutto e&quot;. Same conventions as transcription_1334.txt; G_9, HOLE, UNK_STR, END_8 are unreadable strokes at a burn-through hole.
 F131-L2	PHI / C 6 qb / R / HS 7 X M LA C I HS 3 M eta pi A_bar H_bar qb 2 / G_9 HOLE UNK_STR / D 8 V / DDAG X A K PI qb M 6 / END_8</pre></details>

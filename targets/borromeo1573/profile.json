@@ -20,16 +20,16 @@
         ]
       },
       "length": {
-        "tokens": 187,
+        "tokens": 178,
         "unit": "symbols",
-        "measured": false,
+        "measured": true,
         "file": "transcription_1334.txt"
       },
       "transcription": {
         "by": "llm from images",
         "source": "Biblioteca Ambrosiana online preview, 750 px, watermarked (ambrosiana.comperio.it file=11447)",
         "image_quality": "poor",
-        "notes": "Cipher spans of lines 4-8 and 10-12, token count by hand without word-break marks (the contributor counts 178). Read by AI only; four spans lost to blots and the watermark."
+        "notes": "Cipher spans of lines 4-8 and 10-12, token count without word-break marks (161 legible, 11 nulls, 6 damaged; agrees with the contributor). Read by AI only; four spans lost to blots and the watermark."
       }
     },
     {
@@ -66,7 +66,7 @@
     "types": [
       "homophonic"
     ],
-    "summary": "Homophonic substitution of arbitrary signs (Greek-like letters, digits, crosses) for 22 letters and double-letter ligatures (ll, tt, ss), 7 null signs, spaces between words.",
+    "summary": "Homophonic substitution of arbitrary signs (Greek-like letters, digits, crosses) for 19 plain letters (a, e, i, o with 3-4 signs each) and double-letter ligatures (ll, tt, ss), 7 null signs (39 signs: 32 plain, 7 null), spaces between words.",
     "symbol_kind": "symbols",
     "distinct_symbols": 39,
     "diacritics": {
@@ -182,7 +182,7 @@
       "result": "worked"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "kind": "verification",
       "what": "Maintainer review: applied the key table of the issue to the contributor's transcription of 1334, 1336 and R1 with an independent script: every decryption line agrees with the contributor's; read share by words 0.765 (26 words, 8 holes) for 1334 and 0.667 for 1336, counting supplied letters as holes. The transcription and the identifications were not checked against the images (none held here); the contributor's gist was not reachable.",
       "result": "worked"
@@ -266,12 +266,12 @@
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "reader_kind": "model",
           "independent": false,
           "note": "Read reading_1334.md as Italian against its translation: the memorandum on the grounds for suspicion against a judge builds coherent sentences from the clear frame and the cipher spans, with eight cipher words held as holes (a blot, a smudge, the watermark, three slips of the scribe and a doubtful 'de'). Recomputed the decryption from the key table; the transcription and the identifications (Maffeo, Philip II, the writer) were not checked."
         },
-        "summary": "A memorandum on grounds to challenge a Roman judge before Gregory XIII: his divulging a vote, his being in the same boat with Maffeo in the matter of the game, his inordinate desire for the papacy during the vacant see, and an unfavourable opinion the Pope has several times voiced; the judge is not to be trusted with a case in which a powerful prince is interested."
+        "summary": "A memorandum on grounds to challenge a judge: his divulging a vote, his being in the same boat with Maffeo in the matter of the game, his inordinate desire for the papacy during the vacant see, and an unfavourable opinion the Pope has several times voiced; the judge is not to be trusted with a case in which a powerful prince is interested."
       },
       {
         "doc": "F131_n7",
@@ -287,12 +287,12 @@
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "reader_kind": "model",
           "independent": false,
           "note": "The one cipher line gives 'con participatione [..] del frumento [..]' under the key; four words, two holes, a very short text. Not checked against the image."
         },
-        "summary": "Speciano writes to Borromeo about the Santa Marta case and Mons. Serbelli; the cipher line says the whole is 'with the participation ... of the grain'."
+        "summary": "Speciano writes to Borromeo about the Santa Marta case and Mons. Serbelli; the cipher line says the whole is 'with the participation ... of Frumento'."
       }
     ],
     "notes": "Catalogue 1334 with a supporting partial reading of 1336. No images are held; the contributor's gist was not reachable in review and the files are rebuilt from the issue text. See NOTES.md."
