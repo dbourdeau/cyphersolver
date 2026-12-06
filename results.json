@@ -3418,6 +3418,14 @@
    ],
    "rows": [
     {
+     "target": "**Johann Gerlach, *Occulta scripta chymica***, alchemical recipes in a homophonic sign cipher, Wellcome Collection MS.309, pp.7-10, 13-19 and parts of six pages (catalogue 1252, narrowed to the unread pages; contributed by Malcolm McBratney, issue #439)",
+     "date": "1572-76",
+     "landed": "12 Nov 2026",
+     "extent": "partial (1,268 of 1,394 words, 91.0%; 17 of about 172 cipher pages)",
+     "result": "**Read with Julius Kohn's key of 1889** (written into the volume, pp.260-261; signs only, so the contributor set the order of the groups as letters, a 52-sign table, and moved three groups one step; contributed by Malcolm McBratney with Claude and other models). 348 lines transcribed sign by sign; an own decoder reproduces all decoded lines; Kohn's leaves and 130 signs of p.8 compared with the images. Flowers of sulphur and of antimony, sublimed sulphur as a medicine for lung and chest, the preparations belonging to the corruption of Sol. By the contributor's own sign-level rule pp.13 and 19 reach 96%; by the README word count pp.7 and 13 reach 95%. Ten figure-4 signs of pp.8-13 put on Brice Dudout's blind sign plate (26 Nov 2026, 3/3 controls): eight read on the shape, two open (1,260 -> 1,268 words). Open: pp.20-178, all but the rest of p.156 transcribed blind and decoded with key_v2 (pp.20-123 and 161-178 by Malcolm McBratney with Claude, PR #1047, 96.0% of letters judged sense) but decoded, not read, except batch O (pp.171-178), classed read at 801 of 832 words = 96.27% on 6 Dec 2026 (second pass, blind k test; owner's ruling that a result above 95% is read; batches P4 and G still fail); pp.188-207 transcribed blind and decoded (Brice Dudout with Claude, PR #1165): the pre-registered held-out test failed (0.755 against 0.85 on pp.202-207, best control 0.384), and pp.194 and 204, which read as sentences (98 of 125 and 118 of 137 words unmarked), are filed decoded, not read until a person checks them on the images; 89 doubtful signs (p.7 re-read on the image by Brice Dudout, 14 Nov 2026), the inserted leaf pp.11-12, damaged lines of pp.9-10",
+     "where": "[`targets/gerlach1252/`](targets/gerlach1252/) · [write-up](https://cyphersolver.com/gerlach1252.html)"
+    },
+    {
      "target": "**Dietrich von Landsberg** (Arnsberg) → the Westphalian envoys at Vienna (Johann Adolf von Fürstenberg, Johann Heinrich Schmidtman), Landesarchiv NRW Abt. Westfalen W 004 (Msc. VI) Nr. 119, images 021–125, key on image 133 (four letters and a postscript; lead 1696; contributed, PR #1198)",
      "date": "5 Jan – 5 Mar 1677",
      "landed": "3 Dec 2026",
@@ -4544,14 +4552,6 @@
      "extent": "partial",
      "result": "**Deciphered with Satoshi Tomokiyo's reconstruction of Puebla's First Cipher** (Bergenroth's key no. 6), applied unchanged; DCCCLXXXVIII = el Rey de Inglaterra from the code book AGS PTR leg. 52 doc. 33. ll. 18–29 read as Spanish sentences: Katharine's people had her write the enclosed letters \"por su propio interese\"; \"los de la señora princesa veo tan bien ataviados que mas no pense ver\"; the greed of certain persons is such that even the King of England's treasure would not content them. Controls: es-golden-age LM −1.69/letter vs best −4.73 of 1,000 shuffled keys. Open: the clear text (illegible at PARES size), ll. 11–17 fragments, 3 unread signs, the code word's C-count. No earlier reading in CSP, the 1868 Supplement, Fuensalida, CODOIN 8, Paz y Meliá, Rodríguez Villa or Mattingly 1940.",
      "where": "[`targets/puebla1506/`](targets/puebla1506/) · [write-up](https://cyphersolver.com/puebla1506.html)"
-    },
-    {
-     "target": "**Johann Gerlach, *Occulta scripta chymica***, alchemical recipes in a homophonic sign cipher, Wellcome Collection MS.309, pp.7-10, 13-19 and parts of six pages (catalogue 1252, narrowed to the unread pages; contributed by Malcolm McBratney, issue #439)",
-     "date": "1572-76",
-     "landed": "12 Nov 2026",
-     "extent": "partial (1,268 of 1,394 words, 91.0%; 17 of about 172 cipher pages)",
-     "result": "**Read with Julius Kohn's key of 1889** (written into the volume, pp.260-261; signs only, so the contributor set the order of the groups as letters, a 52-sign table, and moved three groups one step; contributed by Malcolm McBratney with Claude and other models). 348 lines transcribed sign by sign; an own decoder reproduces all decoded lines; Kohn's leaves and 130 signs of p.8 compared with the images. Flowers of sulphur and of antimony, sublimed sulphur as a medicine for lung and chest, the preparations belonging to the corruption of Sol. By the contributor's own sign-level rule pp.13 and 19 reach 96%; by the README word count pp.7 and 13 reach 95%. Ten figure-4 signs of pp.8-13 put on Brice Dudout's blind sign plate (26 Nov 2026, 3/3 controls): eight read on the shape, two open (1,260 -> 1,268 words). Open: pp.20-178, all but the rest of p.156 transcribed blind and decoded with key_v2 (pp.20-123 and 161-178 by Malcolm McBratney with Claude, PR #1047, 96.0% of letters judged sense) but decoded, not read; pp.188-207 transcribed blind and decoded (Brice Dudout with Claude, PR #1165): the pre-registered held-out test failed (0.755 against 0.85 on pp.202-207, best control 0.384), and pp.194 and 204, which read as sentences (98 of 125 and 118 of 137 words unmarked), are filed decoded, not read until a person checks them on the images; 89 doubtful signs (p.7 re-read on the image by Brice Dudout, 14 Nov 2026), the inserted leaf pp.11-12, damaged lines of pp.9-10",
-     "where": "[`targets/gerlach1252/`](targets/gerlach1252/) · [write-up](https://cyphersolver.com/gerlach1252.html)"
     },
     {
      "target": "**Federico González Garza (El Paso) → \"John McCarty\" = Adolfo González (San Antonio)**, two coded telegrams, CEHM-Carso Fondo CMXV, CMXV.15.1432.1-4 and 16.1561.7-13 (catalogue 1462, part; contributed by Brice Dudout, PR #442)",
