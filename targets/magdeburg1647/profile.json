@@ -925,7 +925,8 @@
    "result": "partial"
   },
   {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1339 (round 17): verify.py of nr529/no33_1645, nr540/no36_1645 and nr540/no37_1645 run and pass against the unchanged key; the three clear-copy pairings and readings are the contributor's, from the Landesarchiv images, not re-read here; no figure of record moves; read in part.", "result": "partial"},
-  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1344 (round 17): verify.py of nr540/no34_1645 and nr540/no35_1645 run and pass against the unchanged key; the clear-copy pairings and readings are the contributor's from the Landesarchiv images, not re-read here; no sign value or figure of record changes; read in part.", "result": "partial"}
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1344 (round 17): verify.py of nr540/no34_1645 and nr540/no35_1645 run and pass against the unchanged key; the clear-copy pairings and readings are the contributor's from the Landesarchiv images, not re-read here; no sign value or figure of record changes; read in part.", "result": "partial"},
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1351 (round 17): verify.py of nr529/no40_1645 and nr540/no22_1646 run and pass against the unchanged key; the manuscript pairings and name readings are the contributor's from the Landesarchiv images, not re-read here; f.204 and f.104 now have clear counterparts (gaps updated); no figure of record or state moves; read in part.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -1102,13 +1103,14 @@
     "date": "2026-11-24"
    },
    {"who": "ajbeling", "role": "identification", "note": "contemporary clear texts of the 1645 Nos. 33 (Nr. 529 working diary), 36 and 37 (Nr. 540 Bd. 1) matched to their cipher annexes (nr529/no33_1645, nr540/no36_1645, nr540/no37_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1339"},
-   {"who": "ajbeling", "role": "identification", "note": "contemporary clear copies of the 1645 Nos. 34 and 35 in Nr. 540 Bd. 1 matched to their cipher annexes (nr540/no34_1645, nr540/no35_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1344"}
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear copies of the 1645 Nos. 34 and 35 in Nr. 540 Bd. 1 matched to their cipher annexes (nr540/no34_1645, nr540/no35_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1344"},
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear counterparts of f.204 (No. 40, Nr. 529 f. 128v) and f.104 (No. 22 of 1646, Nr. 540 Bd. 4 f. 148r) matched to their cipher slips (nr529/no40_1645, nr540/no22_1646), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1351"}
   ],
   "gaps": [
    {
     "item": "Prior art of f.204 (Annotata ad Num. 40, frame 233)",
     "blocker": "not-attempted",
-    "detail": "Nr. 529 diary No. 40 was outside the ranges searched; Nr. 529 No. 40, the Nr. 545 fair copy and Nr. 546 to check (contributor's correction of 14 Nov 2026)"
+    "detail": "the draft was found on 5 Dec 2026 (PR #1351): Nr. 529 f. 128v, frame 0140; the Nr. 545 fair copy, Nr. 546 and print still to check"
    },
    {
     "item": "Every bare slip below 65% (strict 26.19%-45.71% first pass, figures of record)",
@@ -1116,7 +1118,7 @@
     "detail": "the hand: g/q, c/e, t/l and final f/n confusions; reader agreement 162/312; the key is complete (frame 168), so a careful re-transcription against the images is workable (integration check 13 Nov 2026: was marked illegible); the blind fourth reader b198 (13 Nov 2026) puts its own shortfall on c/e and g/q in its transcription, not on the key"
    },
    {
-    "item": "f.102, f.104, f.204: Nr. 529 searched only in part; Nr. 543 (Krull's draft reports) not checked",
+    "item": "f.102 (no clear draft found); f.104 and f.204 have clear counterparts (Nr. 540 Bd. 4 f. 148r; Nr. 529 f. 128v, PR #1351) not yet read against the slips; Nr. 543 (Krull's draft reports) not checked",
     "blocker": "not-attempted",
     "detail": "frames listed in nr529/README.md"
    },
