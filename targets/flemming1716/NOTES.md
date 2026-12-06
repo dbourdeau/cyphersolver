@@ -191,7 +191,7 @@ What the letters say, in brief:
 
 - Other cipher items of Loc. 00695/03-04 (among them 695/03 files 0356-0381, 29 Aug 1716; 695/04 files 0103-0142, Sept 1716) - blocker: not-attempted; key v1 reads every item tried, transcription is the only cost.
 - The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and of the 29 Aug 1716 letter (files 0387-0389, 0392-0396) - blocker: not-attempted; same key.
-- Unresolved name codes include 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722. The May parallels confirm 279 and 288, while 131 and 284 have abbreviated referents. See [the manuscript comparison](may/28/WITNESSES.md).
+- Unresolved name codes include 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722. The May parallels confirm 279 and 288, while 131 and 284 have abbreviated referents. See [the manuscript comparison](may/28/WITNESSES.md). - blocker: no-key-material; the 1925 slip names only five codes, and no clear copy of the passages that use the others has been found.
 - The values of 96, 101-106, 130 and the slip's 97-100 (read as y) - blocker: not-attempted; a new frozen test on an unread letter would settle them; marked as holes meanwhile.
 - 2 doubtful groups of 04-0096, 3 of 04-0248 and 2 of 03-0147, left unsettled after a blind image reading - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions.
 - DECODE records 7854, 7855, 7856 (Flemming keys of Loc. 03233/02) - blocker: not-attempted; their images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive.
@@ -262,7 +262,7 @@ read; probably the clerk's slip, inferred), 04-0096 run 4 group 72 (62 = n after
   2026; no person has checked.
 - No person has checked the transcriptions or the readings against the images. Several readings rest on one AI
   reader's decision on doubtful groups; these are marked.
-- `reading_review` is left to the maintainers.
+- `reading_review`: recorded for every passage by the maintainer review of 5 Dec 2026 (grade B throughout; a model's sentence read of the reading files, not a person's).
 
 ## Loss in Copenhagen, 15 September 1716
 
