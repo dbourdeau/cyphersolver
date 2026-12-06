@@ -575,6 +575,12 @@
    "kind": "verification",
    "what": "Near-miss pass of 5 Dec 2026 on the four pre-registered judge pages, PR #1298 (McBratney, issue #1023): only the transcription step changed (three blind readers: Fable; Gemini and GPT-6 Astra via Perplexity, web search off; 2-of-3 combine, disagreements as holes judged NOT), then the frozen key_spa_v4, decode.py and judge brief, a fresh blind strict judge. Group shares: s587R 308/355 = 86.76%, s584 L02-17 334/352 = 94.89%, s582L 556/607 = 91.60%, s582R 256/289 = 88.58%; the R4 figures stay on record. Blind-judge group shares, not a word read share: fraction_read stays unknown and the class is unchanged. Counts re-added from the committed JUDGE_page_*.tsv files and agree.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Fresh full pass of page B (s584 L02-L17), PR #1325 (McBratney, issue #1023 declaration 7446928553, result 7449185978): four label-blind AI readers combined 2-of-4, the frozen key_spa_v4 and decode.py, one fresh blind strict judge (every no-value group judged NOT), scored once. Group share 337/352 = 95.74% against ceil(0.95 x 352) = 335; the judge flagged 11 of its SENSE groups as borderline and without them the page is 326/352 = 92.6%. The freeze and result stamp manifests (65 entries) were re-hashed against the committed files with no mismatch and the count was re-added from JUDGE_page_B.tsv. Blind-judge group share, not a word read share: fraction_read stays unknown and the class stays 'read in part'. Third measurement of this page after R4 (61.9%) and the near-miss pass (94.89%). Maintainer review (round 17), by Claude (AI agent) for Daniel Bourdeau.",
+   "result": "partial"
   }
  ],
  "outcome": {

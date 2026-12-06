@@ -131,7 +131,7 @@ R4 pages 4 + 8 + 17 + 5 = 34; held-out 18 + 9 = 27.
 
 ## Remaining gaps
 - No person has checked a passage against the images. Blocker: needs a person.
-- s584, s582L and the held-out s587L below the 65 % line; the judge's NOT lists point to transcription and dash-rule
+- s584 (R4 61.9 %, later passes 94.89 % and 95.74 %; see the two sections at the end), s582L and the held-out s587L below the 65 % line in the R4 and R2 judging; the judge's NOT lists point to transcription and dash-rule
   questions. Blocker: none (re-look the images; any change is post-judge and must be labelled so).
 - No reading that builds sentences, so no read share (fraction_read "unknown"). Blocker: none (word division and a reading
   of the passing pages, then a word count by the README read bar and a reading review).
@@ -245,3 +245,24 @@ the 65 % line. None reaches 95 % (s584 is 0.11 points short). These are group sh
 `fraction_read` stays "unknown", `profile.json` is unchanged, and the R4 figures above stay on record. Full record,
 freezes and stamps: `nearmiss_5Dec2026/` (start at `RESULT_NEARMISS.md`). #1023 plan issuecomment-7438554683,
 declaration 7439124562, result 7439258854. AI work, not checked by a person.
+
+## Fresh full pass of page B (6 Dec 2026)
+PR #1325, `freshB_6Dec2026/` (start at its `NOTES.md`). A declared fresh pass of page B alone (s584 L02-L17), the page that missed the
+95 % figure by 0.11 points in the near-miss pass: four label-blind readers, 2-of-4 combination, the frozen key v4 and decode.py, one fresh
+blind strict judge, one score. Judge verdicts: 337 SENSE, 15 NOT of 352 groups (5 of the 15 are the ∅ groups, judged NOT); 337/352 = 95.74 %
+against ceil(0.95 x 352) = 335. #1023 declaration 7446928553, result 7449185978. Both stamp manifests (freeze and result) and the 65 manifest
+entries under `stamps/` were re-hashed on 6 Dec 2026 against the committed files: 0 mismatches. The count was re-added from
+`score/s4_score/out/JUDGE_page_B.tsv` (337 SENSE, 15 NOT) and agrees.
+
+What this is and is not (maintainer review, round 17):
+- It is a **group share of the blind judge**, as for every figure above. No reading builds sentences and no word count was made, so
+  `fraction_read` stays "unknown" and the class of the target stays "read in part" (as ruled in #1239). The contributor's label "READ" for
+  page B is the group-share figure meeting the numeric bar; it is not the README read bar (sense in words, every letter read, translation),
+  and the reading-check does not apply because no document is newly counted as read.
+- The judge flagged 11 of its own SENSE groups as borderline (letters that no shown group supplies); without them the page is 326/352 = 92.6 %,
+  below the bar. The contributor reports both figures; so does this note.
+- It is the third measurement of the same page after R4 (61.9 %) and the near-miss pass (94.89 %), each with a changed transcription step and
+  all with the transcriber's key known; the contributor declared this pass in advance as the figure of record. The reader packs and
+  readers did not see the earlier judgments, but the page and its decode are not new to the project.
+- The transcription is still not settled on the image by a person (Remaining gaps above).
+
