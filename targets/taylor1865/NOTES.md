@@ -821,3 +821,10 @@ Files and evidence: `fr0046a_2026-12-06/README.md`.
   transcription (readers N, J, I, H); same shape as the W of group 2 (OF), which no reader recorded either.
 - T (fr. 0046 upper, group 12 letter 2, group 13 letter 6) - read: T; checked: image, decode, transcription (readers I,
   F, J); this clerk's T for F confusion, `## The clerk's capitals`.
+
+- **Maintainer review (5 Dec 2026, PR #1354).** Recomputed the arithmetic with COME RETRIBUTION over the cipher letters only:
+  the 87 letters of `fr0046a_2026-12-06/v11-0046a-maury_transcription.txt` (groups 1-21, group 6 as one letter) give the
+  proposed text, so the stretch reads as the contributor shows. Not settled: seven of the 39 letters (W in groups 5, 10, 11,
+  T in 12, 13, I in 7, 8) were recorded by no blind reader and are chosen to fit; group 6 as one letter rests on the same
+  fit. The proposal is therefore filed here and not applied to `v11-0046a-maury_reading.md`, its `read_share` or the
+  profile's reading entries. A blind sign sheet on those seven letters, or a person's look at the frame, would settle it.
