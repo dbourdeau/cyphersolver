@@ -6,7 +6,7 @@ Books Sn1PihzUbR0C, [facsimile opposite p. 344](https://books.google.com/books?i
 (then held by Don Manfredotto Pio di Savoia). Decipherment by Domenico Tessari of Belluno, 1843, for Don Paolo
 Guaitoli (vol. II, Avvertenza p. 281). His nephew Policarpo Guaitoli edited the 1880 volume.
 
-Transcribed by the main agent (AI, Claude Opus 5.5) from the facsimile on 5 Dec 2026, NOT blind: the printed
+Transcribed by the main agent (AI) from the facsimile on 5 Dec 2026, NOT blind: the printed
 plaintext was known. Sign labels follow the Penn 1516 legend ([initial sign legend](sign_legend_initial.md))
 where the shape matches its description: `W` barred omega, `w` open omega, `c` reversed c (ɔ), `d` delta-like with
 hooked ascender (δ; round 3's d1), `k` straight-ascender d (round 3's d2), `t` plain cross +, `#` p with crossed
