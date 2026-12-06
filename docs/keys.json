@@ -6118,6 +6118,22 @@
    "by": "Amund S. Erichsen (uppla), with AI sessions",
    "year": 1573,
    "note": "29 signs fixed from the Italian decipherment written under three cipher lines of Borromeo to Speciano, Milan, 2 March 1575 (R1), eight more deduced on catalogue 1334 and 1336 and matched on 126 tokens of excerpts of F 47 inf. n. 131 ff. 269r-270r (R2); delta (ss) rests on one occurrence. Rebuilt from the issue's table; no key sheet survives. targets/borromeo1573/key_borromeo1573.tsv."
+  },
+  {
+   "id": "k-bazin1573-cracow",
+   "label": "Jean Bazin's cipher, Cracow 1573: 49 letter signs for 21 letters, two slash nulls and a small nomenclator (key_bazin1573.tsv)",
+   "kind": "rebuilt here",
+   "by": "tttzqw with Gemini 4 Carbon",
+   "year": 1573,
+   "note": "Recovered by regularised 5-gram annealing on p. 191 of Colbert 338 and frozen, then tested on p. 189 (0.3824 against a best control of 0.1928, below its bar of 0.4500) and on p. 197 lines 1-15 (0.5034 against 0.2782, passed); all 45 signs occurring on pp. 189-190 confirmed afterwards by the contemporary 32-line margin decipherment of p. 189 and by BnF Francais 5806 item 28. Four nomenclator entries glossed, 17 open. targets/bazin1573/key_bazin1573.tsv."
+  },
+  {
+   "id": "k-ruggieri1543-rome",
+   "label": "Ruggieri and Rossetto's cipher, Rome 1543: Este compositional syllabary of 73 signs (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw with an AI model",
+   "year": 1543,
+   "note": "Consonant bases with five regular superscript vowel marks and a few cross and tick variants, recovered by annealing on cipher lines 1-7 and frozen with a FreeTSA timestamp before lines 8-13 were transcribed; measured once on them (0.5211 against a best of 0.1580 for 9,999 shuffled keys). targets/ruggieri1543/key.tsv."
   }
  ],
  "links": [
@@ -9996,6 +10012,18 @@
    "target": "borromeo1573",
    "how": "rebuilt from",
    "note": "rebuilt from the contemporary decipherment on F 49 inf. n. 18 f. 44r and extended by eight signs; read 26 of 34 cipher words of catalogue 1334 and 4 of 6 of catalogue 1336"
+  },
+  {
+   "key": "k-bazin1573-cracow",
+   "target": "bazin1573",
+   "how": "rebuilt from",
+   "note": "key recovered from the ciphertext of p. 191 alone; held-out test H1 (p. 189) missed its bar, H2 (p. 197) passed; the margin decipherment of p. 189 confirmed all 45 signs used there"
+  },
+  {
+   "key": "k-ruggieri1543-rome",
+   "target": "ruggieri1543",
+   "how": "rebuilt from",
+   "note": "key recovered from cipher lines 1-7 alone, frozen, and measured once on lines 8-13 (0.5211 against 0.1580)"
   }
  ],
  "sources": [
@@ -11704,6 +11732,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-borromeo1573-signs"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-bazin1573-cracow"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ruggieri1543-rome"
   }
  ],
  "unlinked": {
@@ -13238,6 +13274,11 @@
    "key": "k-hpbk1896-systemb",
    "target": "hpbk1896",
    "note": "HPBK 688 (cat. 2575): a different rekeyed 2-digit table, no System B code on it, no coherent Ottoman; scored 0 sure words"
+  },
+  {
+   "key": "k-ariosto1559-k",
+   "target": "ruggieri1543",
+   "note": "the 1559 Este table (Greek- and Latin-shaped signs with raised digits) was compared with the 1543 syllabary and does not read it; the other Este-chancery keys of the repository also differ"
   }
  ]
 }

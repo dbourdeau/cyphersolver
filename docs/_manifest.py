@@ -128,6 +128,11 @@ PAGES = [
          blurb='Ten cipher lines in a letter from the imperial court at Ratisbon on the war against the Lutherans. A contemporary clear translation on the next leaf covers the whole passage, so WAINUT rebuilt the key from it and read all 62 words.',
          quote='&ldquo;la guerra &egrave; risoluta&hellip;&rdquo; (the war against the Lutherans is decided)',
          rights='Letter: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera M; reading by WAINUT'),
+    dict(slug='ruggieri1543', label='Ruggieri and Rossetto to Ercole II 1543', year='1543', y=1543.13, place='Rome &rarr; Ferrara', st='partial', stt='key from ciphertext only &middot; partial',
+         title='Ruggieri and Rossetto to Ercole II d&rsquo;Este, Rome, 17 February 1543',
+         blurb='Two Este envoys at Rome write to the duke of Ferrara about the Bologna and Ferrara dispute, with 13 lines of a syllabary cipher in a clear Italian letter. impossiblebearclaw recovered the key from seven lines, froze it with a timestamp, tested it once on the other six (0.5211 against 0.1580 for the best of 9,999 shuffled keys) and read 153 of 184 cipher words (83.2%).',
+         quote='&ldquo;quelle pallificate&rdquo;',
+         rights='Uppsala University Library, Waller Ms it-01133 (Public Domain Mark, via Alvin)'),
     dict(slug='ercole1544', footer_date='November 2026', label='Ercole Gonzaga to Ferrante Gonzaga 1544', year='4 May 1544', y=1544.34, place='Mantua &rarr; Ferrante Gonzaga', st='partial', stt='key from adjacent plaintext',
          title='Ercole Gonzaga to Ferrante Gonzaga, 1544',
          blurb='Two ciphered letters of the cardinal-regent of Mantua to Ferrante Gonzaga, 4 May 1544 on the defence of Casale after Ceresole and 9 January 1544 on the Pope, the Emperor and the French king. The table was rebuilt by WAINUT from two clear decipherments in the same Estense file and tested blind; Andrew Aymeloglu made a second transcription and found the January letter in clear in Ercole&rsquo;s register. Together 1,602 of 2,119 word units are sure (75.6%); seven more letters in the same cipher are decoded, not read.',
@@ -168,6 +173,11 @@ PAGES = [
          blurb='Five letters of the viceroy of Naples to the bishop of Arras on money, troops and the war of Siena. Their cipher passages carry a decipherment written at the time, and Michael Brackx rebuilt the chancery syllabary from it: 887 signs transcribed, 98% valued.',
          quote='&ldquo;Yo me hallo confuso en hallarme en este tiempo tan falto de dinero&rdquo;',
          rights='Letters: Biblioteca Nacional de Espa&ntilde;a, MSS/20214/61/1&ndash;6, via BNE Digital; reading by Michael Brackx'),
+    dict(slug='bazin1573', label='Bazin from Cracow 1573', year='1573', y=1573.71, place='Cracow &rarr; Catherine de&rsquo; Medici and Henri d&rsquo;Anjou', st='partial', stt='key from ciphertext only &middot; partial',
+         title='Jean Bazin from Cracow to Catherine de&rsquo; Medici and Henri d&rsquo;Anjou, 15 September 1573',
+         blurb='Two dispatches of one day in one homophonic cipher with a small nomenclator, in clear French letters. A contributor recovered the 51-sign key from the long letter to the King of Poland, tested it on held-out lines (one test missed its bar, one passed at 0.5034 against 0.2782) and checked it on a contemporary margin decipherment of the short letter to Catherine de&rsquo; Medici, which reads at 114 of 125 cipher words (91.2%). The eight pages to the King are decoded, not read.',
+         quote='&ldquo;le mariage de l&rsquo;Infante ne se parfayt&rdquo;',
+         rights='Biblioth&egrave;que nationale de France, via Gallica'),
     dict(slug='philip1574', label='Philip II to Don Juan 1574', year='1574', y=1574.65, place='Madrid &rarr; Don Juan of Austria', st='solved', stt='key from the ciphertext',
          title='Philip II to Don Juan of Austria, Madrid, 28 August 1574',
          blurb='A ciphered royal letter in the Koninklijk Huisarchief (G016-A0204) came with a clear version on a separate sheet. Rebuilding the key from the pair (letters near alphabetical order, vowels added as a cross or a dot on the preceding sign) confirms the clear version on the lines checked and corrects it twice. The King sends Don Juan the ransomed ensign Diego de Esquivia and answers Hürrem Bey, the Sultan&rsquo;s chief interpreter.',
@@ -4256,3 +4266,5 @@ IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 
 IMAGES['fourquevaux1568'] = None
 IMAGES['maury1864'] = None
 IMAGES['carpi1515'] = None
+IMAGES['ruggieri1543'] = None
+IMAGES['bazin1573'] = ('bazin1573_p189.jpg', 'P. 189, lines 20-27: runs of cipher signs among clear French and clear Latin cover words, the margin decipherment at the left edge', 'Biblioth&egrave;que nationale de France, Cinq cents de Colbert 338, p. 189 (detail of view f111), via Gallica')
