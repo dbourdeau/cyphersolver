@@ -76,8 +76,7 @@ The key is the 1757 table of Vaudreuil, in the same volume the vetting named: AN
 "Chiffre ou code de Montcalm et de Vaudreuil ... 1757 et 1758" (nouvelle-france.org 15213, LAC e001295267-76). The 10 images hold two
 tables for Vaudreuil/the Marine (1757, two sheets) and the Montcalm table (1758), each as an alphabetical list and a
 numerical list. The numerical sheet that decodes this letter is e001295274 (the second numerical sheet; the first, e001295272, does
-not fit). Transcribed here in full: `key/key274.json` (700 entries; `?` marks doubtful cells) and `key/overrides.json` (32 cells
-corrected from the letter, each with its reason). The table was not previously connected with this letter.
+not fit). Transcribed here in full: `key/key274.json` (700 entries; `?` marks doubtful cells) and `key/overrides.json` (45 cells whose value differs from the table as transcribed, set from the letter, each with its reason). The table was not previously connected with this letter.
 Correction (1 Dec 2026): e001295272 is not a Vaudreuil sheet; targets/montcalm1758i identifies it as the Marine ministry's deciphering table for Montcalm, 1758 (code I, covering sheet e001295271), filed in the same volume as Vaudreuil's table (sheet 274).
 
 ## The reading
@@ -170,8 +169,8 @@ Counts below are recomputed from the files (`v10_relabel.measure_text`, `tools/s
 The two decisions on the bar (the 19 Nov rule: probable, corrected, supplied and unvalued are holes):
 - **523 *risque*** (cat. 1390 f.75v l.20): the table cell 523 is *risque* with no override and no `?`; the group is read as written ("les risque-s s-ont trop grands" =
   "les risques sont trop grands"). Read, two holes removed.
-- **194 *roit*** (cat. 1391 f.152r l.13): the table cell reads *voit?*; `key/overrides.json` sets *roit* ("seroit, auroit"), a value that holds at all 17 places where 194
-  occurs in the four letters, so it is a key value and not a value taken for this word. "me mett-roit" is read as written, bracket removed (one hole fewer). If a
+- **194 *roit*** (cat. 1391 f.152r l.13): the table cell reads *voit?*; `key/overrides.json` sets *roit* ("seroit, auroit"), a value that holds at all 18 places where 194
+  occurs in the four letters (17 besides f.152r), so it is a key value and not a value taken for this word. "me mett-roit" is read as written, bracket removed (one hole fewer). If a
   reviewer rules that an override of this kind is a value from context, the bracket returns and the letter reads 0.927.
 
 **Measure method.** The 24 Nov 2026 counts of the three 1759 letters were taken on the whole file, so the header paragraph (its legend with `[...]` and `[?]`
@@ -197,7 +196,7 @@ cat. 1391 outside f.152r and seven lines of f.151v.
 - f.148r.13-14 "fin-i-ra bateau campagne" (5 groups) - blocker: open-codes; the officer Villemont, "fin i ra" and "bateau" confirmed, the phrase is not
 - f.148v.17 "de b l[..]" (2 groups) after "quinze diverses charges du" - blocker: open-codes; the word is not identified
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
-- f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (2 groups) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
+- f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (3 hole marks: 350 ent and 471 e are legible groups, the 5~ between them is cut by the binding; 350 is held against the patch's 353) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
 - cat. 1388 f.60v "des ap se e ment" (4 groups), f.66r "point d i que" (2) and f.63v "munitions ta" (686, 1) (7 groups) - blocker: open-codes; scattered, none leaves a sentence unread (the other 16 groups listed here until 5 Dec 2026 read since the digit corrections of 6 Dec 2026)
 - cat. 1389 f.68v "de l diver m es re po c es" (8 groups) and f.69r "nu e" before "malheureusement" (2 groups, 254 471) - blocker: open-codes; cell 139 does not give the words; Dudout's transcription of f.68v differs, a side-by-side look at the image is owed; at f.69r the person-chosen 254 is *nu*, which the sense does not take
 
@@ -206,7 +205,7 @@ cat. 1391 outside f.152r and seven lines of f.151v.
 - [x] clear-pages: ff.142-146 (lake Champlain, movements of the enemy, 7 Aug) and the cover letters ff.153-154 (13 Aug) checked; none is a decipherment
 - [x] known-keys: both numerical sheets 272 and 274 of C11E 10 tried; 274 fits and reads the letter (the third numerical sheet, e001295276, not tried)
 - [x] print: web searches (FR/EN, 5 Nov) for the letter, the cipher and the correspondents, and NY Colonial Documents vol. 10 (vetting): nothing; Tomokiyo's and Lasry's pages were searched, not opened. 24 Nov 2026, all four letters: archive.org full-text search (fts) on dates and phrases found Parkman, Montcalm and Wolfe (1884) ch. 23, with translated excerpts of the 8 and 10 Apr 1759 letters that agree with cat. 1388 and 1389 (above); nothing for 16 Apr 1759 or 13 Aug 1760; Canadiana phrase search: no results. Brice Dudout's NY Col. Docs X 974-975 abstract of 7 June 1759 (10 and 16 Apr letters summarised) not re-checked. Casgrain's Lévis collection (letters to Lévis, not to the minister), the RAPQ and ANOM F3 16 (calames "Vaudreuil à Berryer lui annonçant en chiffres la perte de la colonie", probably a copy of 1391) not reached as full text: a clear copy of 1391 in F3 16 would close the gutter gaps and is the one print/copy lead left (blocker: ANOM F3 16 not found online in this pass). Correction, 1 Dec 2026: F3 16 f.115 was seen on the ANOM IREL images (23 Nov 2026, targets/vaudreuil1760b): it is not a copy of 1391 but a different cipher letter of 29 Aug 1760, which acknowledges 1391, with its period decipherment; no clear copy of 1391 was found there
-- [x] key-rebuild: 33 table cells corrected from the letter and the images (key/overrides.json); the alphabetical sheet e001295269 (rotated 90 degrees, readable at 5x) used to confirm cells 473 moyen, 152 ton, 671 bateau and to correct cell 2 (campagne)
+- [x] key-rebuild: 45 table cells with a value set from the letter and the images (key/overrides.json); the alphabetical sheet e001295269 (rotated 90 degrees, readable at 5x) used to confirm cells 473 moyen, 152 ton, 671 bateau and to correct cell 2 (campagne)
 - [x] retry: the unread groups were re-run with the corrected key and the alphabetical sheet; 9 places remain (listed above)
 
 ## Sibling letters (C11A 104, 1759) decoded with the same table
@@ -231,7 +230,7 @@ What the transcriptions and reading notes themselves mark as doubtful (24 Nov 20
 - three written signs that are not numbers (1388 f.62v after "boulets", f.63v after "munitions ta", f.63v after "j'en fais") - read: unread, `[signe ?]`; checked: image; not counted as groups.
 - figures in clear (1388 and 1389 ordinals 1o-4o, 1389 date "27") - read: figures, bracketed in the transcriptions; checked: image, decode (as cipher they gave cells 1-4 and 27, nonsense).
 - groups whose image value gives no sense (1390 f.76r 389 for "seront" and 488 for "elle"; 1389 f.69r 254 *nu* for "que") - read: kept as written, the sense supplied or the group marked `[?]`, counted as a hole; checked: image, decode; the digits read 389 and 488 on the image (blind plate VC 9 of 5 Dec 2026 for 254). The 84 of 1388 f.58r, which the sense wanted as "mettre", was 51 on the plates and is read.
-- doubtful table cells (`?` in `key/key274.json`; 656 illegible, set to q from the letters; 323 "pu" or "ju" unsettled) - read: 656 = q, 323 no longer occurs in cat. 1390 (f.75v is 523 *risque* since 6 Dec 2026), and is *ju* in cat. 1391; checked: image (table crop), decode; 32 cells corrected in `key/overrides.json`, each with its reason.
+- doubtful table cells (`?` in `key/key274.json`; 656 illegible, set to q from the letters; 323 "pu" or "ju" unsettled) - read: 656 = q, 323 no longer occurs in cat. 1390 (f.75v is 523 *risque* since 6 Dec 2026), and is *ju* in cat. 1391; checked: image (table crop), decode; 45 cells with a value set in `key/overrides.json`, each with its reason.
 
 Images: the LAC server answered by curl on 24 Nov 2026 (e000874976 fetched); the ANOM viewer was not needed. The other images were not re-compared in this review.
 
