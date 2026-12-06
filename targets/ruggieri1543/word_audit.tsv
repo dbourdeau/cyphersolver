@@ -1,0 +1,185 @@
+word_index	line	token_span	cipher_tokens	raw_decoded	classification	lexicon_match	note
+1	L01	L01:1-3	L p l	non	sure	yes	
+2	L01	L01:4-8	n_bar x d_ac b S_tk	lasciamo	sure	yes	
+3	L01	L01:9-10	d_2up x_bar	cosa	sure	yes	
+4	L01	L01:11-14	b n d_arch t	alcun	hole	yes	1-letter concord slip: masculine alcun for feminine alcuna after cosa
+5	L01	L01:15-16	o_gr q	per	sure	yes	
+6	L01	L01:17-21	f l y_gr t_x q_x	entenere	hole	no	1-letter slip: missing d for entendere
+7	L01	L01:22-23	a_gr l	ben	sure	yes	
+8	L01	L01:24-28	f e_ac r_ac d_bar y_ac	edificati	sure	yes	
+9	L01	L01:29-31	v_gr x y_ac	questi	sure	yes	
+10	L01	L01:32-35	x_ac i l_tk q_x	signore	hole	yes	1-letter concord slip: singular -e for plural Signori after questi
+11	L01	L01:36	f	e	sure	yes	Cinquecento masculine plural article e (= i) before quali
+12	L01	L01:37-38	v_bar n_ac	quali	sure	yes	
+13	L01	L01:39-42	x_gr d_arch l e_up	secundo	sure	yes	Cinquecento Latinate spelling (= secondo; also in clear line 7)
+14	L01	L01:43-44	f n	el	sure	yes	
+15	L02	L02:1-2	n_up j_up	loro	sure	yes	
+16	L02	L02:3-6	d_2up x y_arch S_x	costume	sure	yes	
+17	L02	L02:7	x_gr	se	sure	yes	
+18	L02	L02:8-9	a_gr l	ben	sure	yes	
+19	L02	L02:10-14	x_up i n_ac p l_tk	sogliono	sure	yes	
+20	L02	L02:15-20	g l d_2up o_bar q d_ac	incoparci	hole	no	1-letter slip: missing l for incolparci
+21	L02	L02:21	f	e	sure	yes	conjunction e
+22	L02	L02:22-27	r_arch n F t q d_ac	fulmanrci	hole	no	polyphonic F used for mi plus intruded t=n, wanting fulminarci
+23	L02	L02:28-29	b n	al	sure	yes	
+24	L02	L02:30-33	o_gr i i_ac p	peggio	sure	yes	
+25	L02	L02:34-35	d m_gr	che	sure	yes	
+26	L02	L02:36-39	o_up x x_bar l_tk	possano	sure	yes	
+27	L02	L02:40-41	x_ac l	sin	sure	yes	
+28	L02	L02:42	v_ac	qui	sure	yes	
+29	L03	L03:1-3	o_gr q m_up	perho	sure	yes	Cinquecento h-spelling (= pero)
+30	L03	L03:4-6	z_bar l l_tk	uanno	sure	yes	u=v (= vanno)
+31	L03	L03:7-10	q_x y_gr t_arch y_ac	retenuti	sure	yes	
+32	L03	L03:11	f	e	sure	yes	conjunction e
+33	L03	L03:12-15	d_x p c_bar l_tk	ceodano	hole	no	unread 4-sign verb group d_x+p+c_bar+l_tk after uanno retenuti e
+34	L03	L03:16-18	L p l	non	sure	yes	
+35	L03	L03:19-21	x_bar o_gr S_tk	sapemo	sure	yes	1pl -emo chancery form (= sappiamo)
+36	L03	L03:22-23	d_2up S_x	come	sure	yes	
+37	L03	L03:24-26	r_bar t q_x	fanre	hole	no	intruded t=n inside fare
+38	L03	L03:27-30	d q_x c_gr S_tk	credemo	sure	yes	
+39	L03	L03:31-32	b n_dot	al	sure	yes	al mancho (n_dot = l)
+40	L03	L03:33-36	F l d m_up	mancho	sure	yes	
+41	L03	L03:37-38	d m_gr	che	sure	yes	
+42	L03	L03:39-42	o_up x x_gr S_tk	possemo	sure	yes	
+43	L03	L03:43-44	o_gr q	per	sure	yes	
+44	L03-L04	L03:45-46+L04:1-2	f x x_gr q	esser	sure	yes	wrapped across L03-L04 (es|ser)
+45	L04	L04:3-5	y_bar l y_gr	tante	sure	yes	
+46	L04	L04:6-8	z_up n y_gr	uolte	sure	yes	u=v (= volte)
+47	L04	L04:9-12	x d_2up y_bar y_ac	scotati	hole	no	Ferrarese single-t spelling (= scottati), unattested in corpus lexicon
+48	L04	L04:13	f	e	sure	yes	conjunction e
+49	L04	L04:14-16	x y_gr S_tk	stemo	hole	no	Ferrarese 1pl (= stiamo), below >=2x threshold in reference corpora
+50	L04	L04:17-21	b y y_gr l y_ac	attenti	sure	yes	
+51	L04	L04:22	f	e	sure	yes	conjunction e
+52	L04	L04:23-25	l p l	non	sure	yes	
+53	L04	L04:26-30	F l d m_bar S_tk	manchamo	hole	no	Ferrarese 1pl (= manchiamo), unattested in corpus lexicon
+54	L04	L04:31-33	x_gr q_x b	serea	hole	no	northern conditional (= saria/sarebbe), unattested in corpus lexicon
+55	L04	L04:34-35	a_gr l	ben	sure	yes	
+56	L04	L04:36-38	x y_bar y_up	stato	sure	yes	
+57	L04	L04:39	b	a	sure	yes	preposition a
+58	L04	L04:40-44	o j_up o_up x_ac y_up	proposito	sure	yes	
+59	L04	L04:45-46	d m_gr	che	sure	yes	
+60	L04	L04:47-48	g z_bar	iua	hole	yes	monogrammatic code g+z_bar under single overbar = Vostra Eccellentia
+61	L05	L05:1	d_ac	ci	sure	yes	
+62	L05	L05:2-5	m_bar z_gr x x_gr	hauesse	sure	yes	u=v (= havesse)
+63	L05	L05:6-9	F l c_bar y_gr	mandate	sure	yes	
+64	L05	L05:10-12	o_ac f t_x	piene	sure	yes	
+65	L05	L05:13-20	g l r_up q F y_ac p t	information	sure	yes	apocopated Cinquecento plural (= informationi)
+66	L05	L05:21-22	d_2up S_x	come	sure	yes	
+67	L05	L05:23-25	o_bar x x_up	passo	sure	yes	3sg verb before postverbal plural subject quelle cose
+68	L05	L05:26-28	v_gr n n_gr	quelle	sure	yes	
+69	L05	L05:29-30	d_2up x_gr	cose	sure	yes	
+70	L05	L05:31	c_gr	de	sure	yes	
+71	L05	L05:32-34	v_gr n n_gr	quelle	sure	yes	
+72	L05	L05:35-40	o_bar n n_ac r_ac d_bar y_gr	pallificate	sure	yes	matches clear line 12 quelle pallificate
+73	L05	L05:41-42	f y	et	sure	yes	
+74	L05	L05:43-46	b l d m_gr	anche	sure	yes	
+75	L05	L05:47	n_gr	le	sure	yes	
+76	L06	L06:1-5	q_x d m_gr x y_gr	recheste	hole	no	Ferrarese e-vocalism (= richieste), below >=2x threshold in reference corpora
+77	L06	L06:6-7	d m_gr	che	sure	yes	
+78	L06	L06:8-10	m_bar l l_tk	hanno	sure	yes	
+79	L06	L06:11-13	r_bar y y_up	fatto	sure	yes	
+80	L06	L06:14-16	v_gr n n_ac	quelli	sure	yes	
+81	L06	L06:17	c_bar	da	sure	yes	
+82	L06	L06:18-20	d_x l y_up	cento	sure	yes	town of Cento
+83	L06	L06:21-22	d m_gr	che	sure	yes	
+84	L06	L06:23	b	a	sure	yes	preposition a
+85	L06	L06:24-28	a_up n_up i t_x x_ac	bolognesi	sure	yes	
+86	L06	L06:29-30	d m_gr	che	sure	yes	
+87	L06	L06:31	x_gr	se	sure	yes	
+88	L06	L06:32-37	o_ac i n_ac b x x_gr	pigliasse	sure	yes	
+89	L06	L06:38-40	v_gr n n_gr	quelle	sure	yes	
+90	L06	L06:41-43	j_up y y_gr	rotte	sure	yes	
+91	L06	L06:44-45	d_2up S_x	come	sure	yes	
+92	L06-L07	L06:46-48+L07:1-4	x d q_x z_gr x x_ac S_tk	screuessimo	hole	no	wrapped across L06-L07 (scre|uessimo), Ferrarese e-vocalism for scriuessimo
+93	L07	L07:5	d_x	ce	sure	yes	1pl dative clitic (= ci)
+94	L07	L07:6-8	m_bar l l_tk	hanno	sure	yes	
+95	L07	L07:9-13	o j_up S_x x x_up	promesso	sure	yes	
+96	L07	L07:14	c_bar	da	sure	yes	
+97	L07	L07:15-20	q_x i i_ac p t q_x	reggionre	hole	no	1-letter slip: missing a before re, wanting reggionare/ragionare
+98	L07	L07:21-23	x_up o q_x	sopre	sure	yes	Cinquecento northern form (= sopra)
+99	L07	L07:24-26	v_gr x y_ac	questi	sure	yes	
+100	L07	L07:27-30	o_bar q y_ac y_ac	partiti	sure	yes	
+101	L07	L07:31-34	o_bar q_x l c_up	parendo	sure	yes	
+102	L07	L07:35	b	a	sure	yes	preposition a
+103	L07	L07:36-37	x_arch b	sua	sure	yes	
+104	L07	L07:38-41	x_bar l y_ac y_bar	santita	sure	yes	Pope Paul III
+105	L07	L07:42-43	d m_gr	che	sure	yes	
+106	L07	L07:44-46	v_gr x y_up	questo	sure	yes	
+107	L08	L08:1-2	x_ac b	sia	sure	yes	
+108	L08	L08:3-4	f n	el	sure	yes	
+109	L08	L08:5-7	d_bar F l_tk	camano	hole	no	polyphonic F used for mi, wanting camino
+110	L08	L08:8	c_gr	de	sure	yes	
+111	L08	L08:9-11	v_gr x y_up	questo	sure	yes	
+112	L08	L08:12-15	t_x i_up y_ac p	negotio	sure	yes	
+113	L08	L08:16	x_gr	se	sure	yes	
+114	L08	L08:17-18	a_gr l	ben	sure	yes	
+115	L08	L08:19-20	c_gr n	del	sure	yes	
+116	L08	L08:21-23	y_arch y y_up	tutto	sure	yes	
+117	L08	L08:24-26	l p l	non	sure	yes	
+118	L08	L08:27-31	x_gr y_ac x r_bar l_tk	setisfano	hole	no	assimilated e-vocalism (= satisfano), unattested in corpus lexicon
+119	L08	L08:32	b	a	sure	yes	preposition a
+120	L08	L08:33-39	d q_x x d_x l y_ac p	crescentio	sure	yes	Monsignor Marcello Crescenzi
+121	L08	L08:40-41	d_2up S_x	come	sure	yes	
+122	L08	L08:42-45	x y_bar l l_tk	stanno	sure	yes	
+123	L08	L08:46-47	d_2up S_x	come	sure	yes	
+124	L08-L09	L08:48+L09:1-6	x d q_x z_gr x x_bar S_tk	screuessamo	hole	no	wrapped across L08-L09 (s|creuessamo), Ferrarese 1pl form
+125	L09	L09:7	f	e	sure	yes	conjunction / plural article before Bolognesi
+126	L09	L09:8-12	a_up n_up i t_x x_ac	bolognesi	sure	yes	
+127	L09	L09:13-15	c_bar d_bar l_tk	dacano	hole	no	1-letter mark slip: bar for acute on c, wanting dicano
+128	L09	L09:16-18	l p l	non	sure	yes	
+129	L09	L09:19-22	z_up n_gr q z_ac	uolerui	sure	yes	u=v (= volervi)
+130	L09	L09:23-25	x y_bar q_x	stare	sure	yes	
+131	L09	L09:26	f	e	sure	yes	conjunction e
+132	L09	L09:27-29	l p l	non	sure	yes	
+133	L09	L09:30-33	f x x_gr q_x	essere	sure	yes	
+134	L09	L09:34	c_bar	da	sure	yes	
+135	L09	L09:35-41	b x y q_x l i_gr q_x	astrengere	hole	no	northern e-vocalism (= astringere), unattested in corpus lexicon
+136	L09	L09:42-43	d_2up S_x	come	sure	yes	
+137	L09	L09:44-47	b l d m_gr	anche	sure	yes	
+138	L09	L09:48-50	l p L	non	sure	yes	
+139	L10	L10:1-4	x_bar q_x a a_gr	sarebbe	sure	yes	
+140	L10	L10:5-6	f n	el	sure	yes	
+141	L10	L10:7-9	c_up z_gr q_x	douere	sure	yes	u=v (= dovere)
+142	L10	L10:10-11	d m_gr	che	sure	yes	
+143	L10	L10:12-13	g z_bar	iua	hole	yes	monogrammatic code g+z_bar under single overbar = Vostra Eccellentia
+144	L10	L10:14	z_ac	ui	sure	yes	u=v locative clitic (= vi)
+145	L10	L10:15-17	r_up x x_gr	fosse	sure	yes	
+146	L10	L10:18-20	x y_bar y_bar	stata	sure	yes	
+147	L10	L10:21-26	b x y q_x y y_bar	astretta	sure	yes	
+148	L10	L10:27-29	v_bar l c_up	quando	sure	yes	
+149	L10	L10:30-32	l p l	non	sure	yes	
+150	L10	L10:33-34	n F	lma	hole	no	unresolved 2-sign group n+F after quando non
+151	L10	L10:35-38	r_up x x_gr j_up	fossero	sure	yes	
+152	L10	L10:39-40	o_ac b	pia	hole	yes	1-letter encipherment slip: b=a for z=u, wanting piu before cauti
+153	L11	L11:1-3	d_bar z y_ac	cauti	sure	yes	
+154	L11	L11:4-5	l_tk g	noi	sure	yes	
+155	L11	L11:6	x_bar	sa	hole	yes	1-letter vowel-mark slip: x_bar=sa for x_gr=se before persuademo
+156	L11	L11:7-12	o_gr q x_arch b c_gr S_tk	persuademo	hole	no	Ferrarese 1pl (= persuadiamo), unattested in corpus lexicon
+157	L11	L11:13-16	b l d m_gr	anche	sure	yes	
+158	L11	L11:17-19	m_bar z_gr q_x	hauere	sure	yes	u=v (= havere)
+159	L11	L11:20	n_bar	la	sure	yes	
+160	L11	L11:21-25	q_x i i_ac p t_x	reggione	hole	no	Ferrarese geminated spelling (= ragione), unattested in corpus lexicon
+161	L11	L11:26-27	o_gr q	per	sure	yes	
+162	L11	L11:28-29	l_tk g	noi	sure	yes	
+163	L11	L11:30	F	ma	sure	yes	
+164	L11	L11:31-33	v_gr x y_bar	questa	sure	yes	
+165	L11	L11:34	c_gr	de	sure	yes	
+166	L11	L11:35	n_ac	li	sure	yes	
+167	L11	L11:36-39	o_bar q y_ac y_ac	partiti	sure	yes	
+168	L12	L12:1-2	o_bar q_x	pare	sure	yes	
+169	L12	L12:3	n_bar	la	sure	yes	
+170	L12	L12:4-5	o_ac z	piu	sure	yes	
+171	L12	L12:6-8	x_gr d_arch q_x	secure	hole	yes	1-letter concord slip: -e for feminine singular secura after la piu
+172	L12	L12:9-12	m_bar z_gr l c_up	hauendo	sure	yes	u=v (= havendo)
+173	L12	L12:13	n_bar	la	sure	yes	
+174	L12	L12:14-17	i_ac z x y_bar	giusta	sure	yes	
+175	L12	L12:18-23	x_arch x o_ac y_ac q t_x	suspitirne	hole	no	Pass-1 q=r for looped p=o at f1v_CL03 seq 22; reads suspitione in v2
+176	L12	L12:24-25	d m_gr	che	sure	yes	
+177	L12	L12:26-28	m_bar z_gr S_tk	hauemo	sure	yes	u=v (= havemo)
+178	L12	L12:29	c_gr	de	sure	yes	
+179	L12	L12:30	n_bar	la	sure	yes	
+180	L12-L13	L12:31-33+L13:1-8	i_ac z c_ac d_bar f x x_bar f S_x l y_gr	giudicaessaemente	hole	no	wrapped across L12-L13 (giudi|caessaemente), unread stretch kept whole
+181	L13	L13:9-13	y q_x y_bar l c_up	tretando	hole	no	vocalism tretando (= trattando), unattested in corpus lexicon
+182	L13	L13:14	n_bar	la	sure	yes	
+183	L13	L13:15-16	d_2up x_bar	cosa	sure	yes	
+184	L13	L13:17-26	x_arch f q_x q x x_bar f S_x l y_gr	suererssaemente	hole	no	unread closing adverbial stretch kept whole
