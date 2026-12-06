@@ -1484,6 +1484,14 @@
    ],
    "rows": [
     {
+     "target": "**Alberto Pio da Carpi (Rome) → Maximilian I**, report with cipher on fol. 106r l. 9 to 106v l. 13, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 34-1-41 (AIS ID 4661947; lead 886, not on DECODE; contributed by Andrew Beling with AI agents, PR #1327)",
+     "date": "31 Aug 1515",
+     "landed": "6 Dec 2026",
+     "extent": "partial (271 of 295 words read strictly, 0.919)",
+     "result": "**Key recovered from the interlinear glosses of the time on Carpi's other letters** (adjacent plaintext): a homophonic symbol substitution, 36 codes, built from the glosses of 33-2-3, 29-2-57 and 29-3-9 and from the later pencil over 106r ll. 9-10, with 4 values inferred here; two frozen, FreeTSA-stamped held-out tests on the 1513 letters passed (0.335 against 0.263, 0.417 against 0.287), and the 1515 values taken from the pencil and from this letter are not covered by either. Latin read in sentences with an English translation: Leo X delays publishing the league against France, fears the French and doubts the Swiss, pays in secret, swears not to leave the Emperor. Open: 10 code or figure groups, 2 pictorial signs known only from Walder's description, 12 words with a departure or a supplied letter. AI work only: no person has checked the signs against the images",
+     "where": "[`targets/carpi1515/`](targets/carpi1515/) · [write-up](https://cyphersolver.com/carpi1515.html)"
+    },
+    {
      "target": "**Palace (Mabeyn-i Hümayun) → Yemen vilayet**, System B numeral telegrams, Koç University HPBK (cat. 2646, 2575 item 533, 2577 items 576 and 578; contributed by impossiblebearclaw with Gemini agents, PR #1317, building on Brice Dudout's PR #702)",
      "date": "1898-1901",
      "landed": "5 Dec 2026",
@@ -2962,6 +2970,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Dabney H. Maury (Mobile) → Gen. G. T. Beauregard (Tuscumbia)**, telegram with five Vigenère groups on a South-Western Telegraph Company form, The Rosenbach, *The telegraphic history of the Civil War, 1861–1865*, AMs 434/16 (no catalogue entry; contributed by Andrew Beling with AI agents)",
+     "date": "13 Nov 1864",
+     "landed": "6 Dec 2026",
+     "extent": "complete (7 of 7 cipher words; 34 of 34 letters re-encrypt)",
+     "result": "**Deciphered with the known Confederate key COMPLETEVICTORY**, not a first reading: the five groups give SIGNAL CORPS, CYPHER, KEYWORD, AND, SIGNALS (a Signal Corps member who knew the cypher key word and signals had gone into Memphis on sick leave). Beauregard's relay of 14 Nov 1864 (OR I XLV/1 p. 1206), faint interlinear handwriting and the Rosenbach's 2014 transcription already gave the sense. Added: the transcription corrected in three letters (H to X, N to W, A to X) and the key position carried across the clear words. The same key and position match 47 of the first 57 letters of Maury's telegram to Taylor of 22 Nov 1864, against at most 20 for 1,000 shuffles. AI work only: no person has checked the letters against the image",
+     "where": "[`targets/maury1864/`](targets/maury1864/) · [write-up](https://cyphersolver.com/maury1864.html)"
+    },
     {
      "target": "**Informer \"Chauni\" → unknown recipient**, report \"Du Dimanche xxvj sept.bre 1567\" with cipher passages on recto and verso, Musée national et domaine du château de Pau, P.65.27.1 (CCFr ark:/16871/004b1564485; contributed by Brice Dudout, PR #1304)",
      "date": "26 Sept 1567 (the heading says Sunday; the 26th was a Friday)",

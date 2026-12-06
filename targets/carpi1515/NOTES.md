@@ -1,6 +1,6 @@
 # carpi1515: Alberto Pio da Carpi to Maximilian I, Rome, 31 Aug 1515 (HHStA RK Maximiliana 34-1-41, lead 886)
 
-Status: in progress. The cipher passage of Carpi's report of 31 Aug 1515 (fol. 106r line 9 to fol. 106v line 13) is
+The cipher passage of Carpi's report of 31 Aug 1515 (fol. 106r line 9 to fol. 106v line 13) is
 read in part: 271 of 295 words read strictly (0.919), with every unread code group, every pictorial code sign and
 every word with a departure or a supplied letter counted as a hole (`scripts/count.py`). The key was recovered from
 the interlinear glosses of the time on Carpi's other letters and passed two frozen held-out tests, both stamped by
@@ -191,8 +191,7 @@ Repository checkers: `docs/_check_profile.py` valid; `docs/_check_terms.py` 0 hi
 `docs/_check_reading.py`: marginal, 0.468 (52 of 111 sentences clean) for `reading/reading_carpi1515.md`, and 0.293
 for the raw decryption. The checker reads the reading's table rows as a raw decode and scores against its Latin word
 list, so it measures this file's format and that list as much as the Latin; the line-by-line reading and the
-translation are the record. `docs/_check_writeup.py carpi1515` is incomplete: no page, portrait, snip or
-reading review yet (left to the maintainers); its "read in part is justified" and "Transcription doubts" lines pass.
+translation are the record. `docs/_check_writeup.py carpi1515`: written up on 6 Dec 2026 (page `docs/carpi1515.html`; a person's check of the signs against the images is still owed).
 
 ## Files
 - `transcription/106r_settled.tsv`, `106v_settled.tsv`: the settled transcriptions (shape codes of
