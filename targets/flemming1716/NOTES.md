@@ -279,3 +279,23 @@ The 601 active cipher groups on folio 133 describe the generals’ written advic
   files, results and decodes; `rerun.py`; FreeTSA certificates.
 
 Text and tables CC BY 4.0, code MIT, as the repository. Andrew Beling (ajbeling), with AI agents.
+
+
+## Contributors’ reading observations
+
+Andrew Beling’s AI readers recorded these observations on 6 December 2026.
+
+- [reading/03-0390.md](reading/03-0390.md) — The change in Prussian policy and the writer trembling after the interview read as connected French. Run 3 breaks off and the party contrasted with the republic in run 10 is still a number.
+- [reading/03-0313.md](reading/03-0313.md) — The proposed price of Prussian assistance follows the objection to the Lublin proposal. The final word runs off the page and the person approached is code 279.
+- [reading/03-0331.md](reading/03-0331.md) — The second copy continues the argument: once Prussian troops enter Poland, getting them out again would be difficult. Several letters in that clause require restoration.
+- [reading/03-0137.md](reading/03-0137.md) — The queen asks for a way to bring the king back from his errors. The mentions of Virmond can be followed, although two other parties are still numbers.
+- [reading/03-0139.md](reading/03-0139.md) — The privately drafted letter of exhortation and the German reply refusing even a thaler are intelligible. The German verb after Ich sch- is broken and the official addressed is a code.
+- [reading/03-0147.md](reading/03-0147.md) — The alternatives of success and failure in Scania make sense in consecutive clauses. Several actors are still codes and the text supplies only part of the enclosure.
+- [reading/04-0096.md](reading/04-0096.md) — The orders to the general and the instructions mentioning Petersburg, Smolensk and Riga are legible in context. The governor clause is damaged and the original held-out score missed its threshold.
+- [reading/04-0248.md](reading/04-0248.md) — The argument that leaving the league forfeits its advantages is clear, as is the wish to retain troops in Germany. The numbered propositions contain unidentified names and broken words.
+- [may/README.md](may/README.md) — The report that the Danes may refuse help and a crossing into Scania is intelligible in context. The May parallels resolve some geographic names. Readable clauses alternate with doubtful groups.
+- [may/28/passages.md](may/28/passages.md) — Section 7 describes where the Russian forces will stay while the Danes hold back. Section 9 distinguishes a report from Manteuffel’s own suspicion. Holstein is supplied from the parallel.
+- [july/10/reading.md](july/10/reading.md) — The numbered agenda mentions uncle Albert, troops in the bailiwicks and the king’s father. The identification of Elbing depends on context. The transcription is selective.
+- [july/18/reading.md](july/18/reading.md) — Ilgen’s objection to sending troops into Poland and the threat over unpaid debts make sense in the dispatch. The city coded 424 and the exact sense of the devastation passage are unresolved.
+- [july/19-1/reading.md](july/19-1/reading.md) — The father and son are at odds, followed by the reference to Argyll and a report about the princess’s maid of honour. Several court figures remain coded. The notice enclosing a new cipher is in clear.
+- [july/19-2/reading.md](july/19-2/reading.md) — The objection to Prussian troops entering Poland, the Lublin congress and the published armistice form an intelligible argument. A word in the Latin quotation remains uncertain.
