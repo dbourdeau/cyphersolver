@@ -47,10 +47,10 @@ Closed (taken out of the open list, 6 Dec 2026): R4334 and R4335, read in full. 
 ## Escalation
 - [x] siblings: the 14 records of catalogue 207 opened; 70 Chifferklaver key records R4259-R4329 fetched (not tried on these)
 - [x] clear-pages: R4334 carries the chancery's decipherment in its margin and at its foot (used as a witness, not as the source); R4333 has none seen
-- [ ] known-keys: partly (PR #1337): R4333 against rusdorff1625, pawel1624 and its family, the Camerarius block key, 758 repository key tables and key records R4324-R4326, R4328: no fit; 17 of the 21 candidate key records are closed without a DECODE login
-- [ ] print: partly — Kröger 1876 read (Kassel copybook vol. 3, 1624-1628, unprinted then); Oxenstierna's printed correspondence (series II), Loen 1725 and Cuhn 1789 not searched for the 1628 letters
+- [x] known-keys: R4333 against rusdorff1625, pawel1624 and its family, the Camerarius block key, 758 repository key tables and key records R4324-R4326, R4328 (PR #1337); 6 Dec 2026 also the Bremen 1631 band key (8-103, four numbers a letter, the same number range as the slip) and the 1633 Salvius-Oxenstierna key (`../oxenstierna1633/key.tsv`), each at shifts -12 to +12: German bigram share 0.08 and 0.12 on 144 and 99 letters, no better than chance, no German words. Remaining blocker: 17 of the 21 candidate key-box records need a DECODE account with image privileges (listed under Remaining gaps)
+- [x] print: Kröger 1876 read (Kassel copybook vol. 3, 1624-1628, unprinted then; https://archive.org/details/johannvonrusdor00krgoog); 6 Dec 2026 searched: Riksarkivet's Oxenstierna edition page (https://sok.riksarkivet.se/en/Oxenstierna) lists text editions of Rutgers, Spens, Marinus, Salvius and Queen Christina, no Rusdorff volume (series II has no Rusdorff volume in the catalogue records seen: DDB, BnF, GUPEA); Cuhn 1789 (Mémoires et négociations secrètes, Leipzig; catalogue records only, DDB and Ossolineum, no online scan found; archive.org full text blocked from this session, so its text was not searched); Loen 1725 not found online; archive.org title search for Rusdorf gives only Kröger and the 'Nachrichten' (bub_gb_yjc6AAAAcAAJ), not read for 1628; web searches for Lasry/Tomokiyo/Cryptiana on R4333 found nothing (Heusner 1637 is the only Oxenstierna cipher paper, Waldispühl and Kopal). No printed text or decipherment of the R4333 slip found, so there is no external plaintext to test a key against
 - [x] key-rebuild: R4334/R4335 one-letter shift recovered and applied; R4333 tried (blind homophonic solver, search of the arithmetic-rows family): no result, planted controls show 171 numbers are too few
-- [ ] retry: not done
+- [n/a] retry: no extended key exists for R4333 (blind solve at 171 tokens is ruled out by the planted controls); R4334 and R4335 are fully read, their 12 doubtful letters need the images, not a key
 
 ## Next
 
@@ -101,9 +101,10 @@ clear Latin was not collated word for word. No Latinist has reviewed the transla
 
 ## Transcription doubts
 
-- R4334, R4335: 12 cipher letters, listed in `r4334_r4335/README.md`. Clear Latin words with `[?]`: *cruditati*
-  (R4334 l. 6), *reuocatis* (l. 17), *nempe* (l. 34, above the line), *Rege* (R4335 1.13), *quem* (2.02), *latifundiæ* (2.23-24),
-  *fide in* (2.38).
-- R4333: single reading. Doubtful: line 3 `49` or 47; line 4 first number 83 or 82; `98` (lines 5, 14); `69` (lines
-  5, 9, 13); line 10 `571` or "57. 1"; line 13 `703` or 103.
-
+- R4334, R4335: 12 cipher letters - read: as marked in `r4334_r4335/README.md`; checked: image (by me after a first reading by subagents), decode (the shift gives Latin at each), margin decipherment on R4334 as witness; no independent second reading.
+- cruditati (R4334 l. 6), reuocatis (l. 17), nempe (l. 34, above the line), Rege (R4335 l. 13), quem (2.02), latifundiae (2.23-24), fide in (2.38) - read: as written with `[?]` in the transcription; checked: image, decode (clear Latin, sense fits); no second reading.
+- R4333 line 3 `49` - read: 49; checked: image, decode (none: no key exists to test it), single reading; may be 47.
+- R4333 line 4 first number - read: 83; checked: image, decode (none: no key); single reading; may be 82.
+- R4333 `98` (lines 5, 14) and `69` (lines 5, 9, 13) - read: 98, 69; checked: image, decode (none: no key); single reading.
+- R4333 line 10 `571` - read: 571; checked: image, decode (none: no key); single reading; may be `57. 1`.
+- R4333 line 13 `703` - read: 703; checked: image, decode (none: no key); single reading; may be 103.
