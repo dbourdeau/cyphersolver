@@ -841,14 +841,14 @@
         "role": "solution",
         "note": "Andrew Beling, with AI agents: key rebuilt from the period decipherments, clear copies and translations, three frozen held-out tests passed (H1-H3), eight bare letters read in part (re-read with key v3, 3 Dec 2026)",
         "date": "2026-12-02",
-        "source": "PR #1199 and PR #1219 (dbourdeau/cyphersolver)"
+        "source": "PR #1199, PR #1219 and PR #1334 (dbourdeau/cyphersolver)"
       },
       {
         "who": "ajbeling",
         "role": "transcription",
         "note": "Andrew Beling, with AI agents: every cipher text read blind by two readers where possible, settled on the images",
         "date": "2026-12-02",
-        "source": "PR #1199 and PR #1219 (dbourdeau/cyphersolver)"
+        "source": "PR #1199, PR #1219 and PR #1334 (dbourdeau/cyphersolver)"
       },
       {
         "who": "contemporary",
@@ -1166,7 +1166,14 @@
         "summary": "A memorandum of what a bearer (name not in the key) is to tell the Prince of Orange for Monterrey: provisions, carts and pioneers ready for the appointed time; a regiment from Guelders into Brabant and troops from Artois to Ypres; horses lacking for the artillery, to be taken from those who brought the Prince's pontoons; Don Francisco de Zavala sent to Dendermonde to learn whether the Dendre and its sluices carry boats; stores at Ghent, Dendermonde and Brussels; the Prince to arrange the convoys' march and send the man in charge of his hospital; money to pay the army.",
         "note": "French, enciphered with the Spanish system; key v3 applied unchanged to one settled transcription (readers RB2 and RC of 3 Dec and H of 6 Dec, settled on the image). read_share = strict words 309 / (309 strict + 125 with a departure + 29 unread stretches, each one word); departures counted as holes. No clear of the time: the Spanish letter of 1 Sep on f. 289r gives the same points in Spanish and was seen by the reader.",
         "cipher_words": 463,
-        "holes": 154
+        "holes": 154,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read reading/0901_reading.md and translation/0901.md as French sentences: a memorandum in the order of the Spanish letter of 1 Sep (provisions, carts and pioneers, horses for the artillery, Zavala to Dendermonde, convoys, the hospital, money), coherent in most lines, with 125 words carrying a departure and 29 unread stretches, so B. Spanish nomenclator words appear inside the French (principe, senor, relacion) as the reading says. The Spanish letter of 1 Sep on f. 289r was seen by the reader, so the order of the points is not independent; no clear of the time for the memorandum. No person has checked the transcription."
+        }
       },
       {
         "doc": "0907",
@@ -1260,7 +1267,14 @@
         "cipher_words": 30,
         "holes": 2,
         "summary": "Monterrey outlines the proposed movements of the imperial army toward Trier and joint action with the Dutch in response to the enemy.",
-        "note": "28 of 30 cipher words read strictly; arrime and parte are restorations. Orange and Waldeck are named in the surrounding clear."
+        "note": "28 of 30 cipher words read strictly; arrime and parte are restorations. Orange and Waldeck are named in the surrounding clear.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read reading/0505_reading.md and translation/0505.md as Spanish: one sentence of five cipher lines ('que el exercito imperial se [arrime] a la [parte] de Treueris y el nuestro con el de holandeses enplearse en obrar lo que comuenga segun los mobimientos de los enemigos'), which continues the clear sentence about the conference with Waldeck and ends before 'segun los ultimos avisos'. 28 of 30 words are strict; arrime (key v3 gives arrita) and parte are restorations. Grade B, not A, because of the two restorations and the length of the passage (30 words). No person has checked the two transcriptions."
+        }
       }
     ],
     "key_file": [
