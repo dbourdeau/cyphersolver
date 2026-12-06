@@ -28,3 +28,10 @@ The brackets in transcription.txt and decryption.txt are editorial markers for c
 Run `python3 check.py` in this directory. All 34 corrected cipher letters re-encrypt exactly. Three of the museum's letters differ. The 34/34 count measures re-encryption; the independent image reader retained the uncertainties above. A third AI reader ran the replay twice and compared the two Xs and the W to examples on the manuscript after seeing the proposed reading.
 
 On November 22 Maury sent an independently preserved telegram to Richard Taylor. The museum gives an earlier decoded copy as well as the cipher. Applying the same key and starting position to the first nine groups matches 47/57 letters. One position later the key matches 1/57, MANCHESTERBLUFF matches 6/57, and 1,000 shuffled versions of COMPLETEVICTORY match at most 20/57. The tenth cipher group on the website has twelve letters while the decoded copy has fourteen. The continuation is obscured in the exhibit image, so the source of the length discrepancy remains open. This comparison concerns the 57-letter prefix only. [Rosenbach, Maury to Taylor](https://civilwar.rosenbach.org/?p=4379)
+
+
+## Contributors’ reading observations
+
+Andrew Beling’s AI readers recorded these observations on 6 December 2026.
+
+- [reading.md](reading.md) — The warning is complete in three sentences. A member of the district Signal Corps has gone into Memphis on sick leave and knows the cypher key word and signals. The five deciphered groups fit the surrounding clear writing.
