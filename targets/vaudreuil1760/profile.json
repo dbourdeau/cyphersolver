@@ -594,6 +594,12 @@
    "kind": "transcription",
    "what": "Post hoc, no reading changed: Brice Dudout (PR #1290, with AI agents) read 48 disputed single digits on three plates of the LAC images (VA, VB, VC; 18, 18 and 16 questions, 4 hidden controls). Each question boxed one digit and offered two digit shapes from sure groups of the same hand and page, plus 'none' and '?'; table, word at stake and whose reading was whose were not shown. Controls: 3 of 4 right on the ticked shape; on VC 4 (397) he ticked the other shape but wrote 397 beside it. Result: 8 places for transcription.txt, 40 for the dudout transcriptions (REREAD_dudout_20261205.md, .tsv). Two questions (VC 8, f.151v l19 353; VC 14, f.148v l7-8 537) were answered '?' and settled by local image analysis (verso registration, template correlation) and an independent Fable (API) reading, not by a person. The 8 are applied in cat1388-1390/dudout/ only; the 40 proposed changes to the four transcription.txt files are a patch (reread_dudout_20261205.patch), not applied, and reading.md, gaps.json and the read measures are unchanged. About 69 other differences (binding, alignment) are not tested. This is a blind-shape check on sheets built with AI, not a person checking a passage without AI (not a human_check), and it does not meet the sign_check level (no rule hash written before the answers; 3 of 4 controls right on the ticked box). Class and figures unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Decision on the held patch reread_dudout_20261205.patch (maintainer's delegate, for Daniel Bourdeau): 39 of its 40 changes applied to the four transcription.txt files (cat1388 26 places, cat1389 5, cat1390 3, cat 1391 5); the held-back one is f.151v l19 g11 (350, patch 353 'su'), because the reader answered '?' and it rests on image analysis and an unreviewed API reading, not on a person's choice. cat1388-1390/decode.txt regenerated with the tools (56, 14 and 8 changed lines). reading.md, gaps.json and the measures not re-made: 523 risque (f75v l20) and 194 roit (f152r l13) now stand as written where the readings hold a hole or a bracketed supplement, which can only lower the holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -774,7 +780,7 @@
     "who": "dudout",
     "role": "transcription",
     "date": "2026-12-05",
-    "note": "48 disputed digits re-read on blind digit plates (REREAD_dudout_20261205.md): 8 places for transcription.txt, 40 for the dudout transcriptions; 40 proposed changes to transcription.txt held as a patch",
+    "note": "48 disputed digits re-read on blind digit plates (REREAD_dudout_20261205.md): 8 places for transcription.txt, 40 for the dudout transcriptions; 39 of the 40 proposed changes to transcription.txt applied on 6 Dec 2026, one held (VC 8)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1290"
    }
   ]
