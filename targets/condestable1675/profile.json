@@ -403,7 +403,8 @@
         "who": "ajbeling",
         "role": "solution",
         "note": "Andrew Beling, with AI agents: the 1673 alignment compared with the 1675 key code by code; key v3 built and passed a frozen held-out test on the 1673 postscript (f. 119r, transcribed blind by two readers); the 13 Sep 1673 letter read again with key v3",
-        "date": "2026-12-06"
+        "date": "2026-12-06",
+        "source": "PR #1330 (dbourdeau/cyphersolver)"
       },
       {
         "who": "ajbeling",
@@ -529,7 +530,14 @@
         "read_share": 1.0,
         "summary": "News that a great number of bales of the Count of Monterrey's goods are being shipped to San Sebastián and sold for him through the accountant Mendiriz and Desmottes, without sparing church property; Villahermosa is asked to report what he learns.",
         "note": "The words rest on the translation of the time (the last paragraph of f. 118r-v); key v3 decodes 181 of 184 groups and passed its held-out test on this page. Key v3 decode: decryption/1025ps_keyv3.txt.",
-        "translation": "translation/1025.md"
+        "translation": "translation/1025.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read the key v3 decode (decryption/1025ps_keyv3.txt, 181 of 184 groups valued) as Spanish against the translation of the time that supplies the words (translation/1025.md, last paragraph): the decode is a spaced letter string that follows the translation through the news of the shipments of the Count of Monterrey's goods to San Sebastian, the accountant Mendiriz and Mottes, and the request to report what is learned. Grade B: the sense comes from the period translation, the decode is not word-divided and a few groups are holes (80, two others). The held-out score (char 0.8671 against a best control of 0.2931) is the evidence for the key; no person has checked the transcription."
+        }
       }
     ],
     "key_file": [
