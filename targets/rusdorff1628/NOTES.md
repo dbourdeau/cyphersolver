@@ -40,7 +40,9 @@ R4333 image 1 carries a short German sentence with a run of figures: *… 120. 6
    clear-text source for these letters too. Not consulted.
 
 ## Remaining gaps
-- R4333-R4335, all cipher passages - blocker: not-attempted; surveyed only; no transcription, no key search; the rusdorff1625 key does not fit R4333
+- R4333 (German slip, 171 numbers, 62 distinct) - blocker: not-attempted; the key-box records are still not tried (17 of 21 candidates need a DECODE login). Transcribed and attacked 5-6 Dec 2026 without a reading. Already tried: every key in the repository, four open key-box records, a blind solve (a planted control shows it cannot work at this length). See [`r4333/README.md`](r4333/README.md)
+
+Closed (taken out of the open list, 6 Dec 2026): R4334 and R4335, read in full. They are Latin letters from London, 12 March and 20 April 1624, with words in a one-letter shift (each letter stands for the next one). See [`r4334_r4335/README.md`](r4334_r4335/README.md).
 
 ## Escalation
 - [x] siblings: the 14 records of catalogue 207 opened; 70 Chifferklaver key records R4259-R4329 fetched (not tried on these)
@@ -54,3 +56,54 @@ R4333 image 1 carries a short German sentence with a run of figures: *… 120. 6
 
 Transcribe the three letters; ask UB Kassel about Rusdorf's copybook (vol. 3); check whether the figure runs are glossed; search Oxenstierna's printed correspondence
 for Rusdorff's 1628 letters; try the Chifferklaver key records.
+
+## 6 Dec 2026: R4334 and R4335 read (London, 1624, a one-letter shift); R4333 attacked without result
+
+Added by a contributor session (Brandon Murphy - zoomequipd, with Claude). Nothing above this heading was rewritten
+except the gap list. Details, files and the step-by-step log: [`r4334_r4335/README.md`](r4334_r4335/README.md),
+[`r4333/README.md`](r4333/README.md), [`WORKLOG.md`](WORKLOG.md).
+
+**What changes in the account above**
+
+- R4334 and R4335 are not of 1628 and not from The Hague. They are dated *Londini 12 Martii 1624* and *Londini 20°
+  Aprilis 1624*. The header, the title in profile.json and the route ("The Hague") are wrong for these two. I have
+  not edited profile.json.
+- Their cipher is no number cipher. Names and sensitive words are written with each letter replaced by the one
+  before it in the 23-letter Latin alphabet (`Qdfhr` = *Regis*). 223 cipher words, about 1,480 letters, all decode;
+  12 letters are marked doubtful or supplied.
+- **This was already known in the archive.** R4334 carries a decipherment of the time in its margin. Key record
+  R4328 holds a later archivist's note that states the shift for Rusdorff's letters to Oxenstierna. Neither had been
+  noticed in the project's survey. The new part is the full reading, the dates and the translation.
+- Content: the writer and Sir James Spens have thwarted Robert Stewart's levy of 8,000 men for Poland (March); in
+  cipher, the rivalry of King James and Prince Charles over war with Spain. In April, war is decreed and Carlisle
+  leaves for the French match; a copy of his commission follows (Westminster, 10 April 1624; not the text in Rymer).
+- The 12 March letter says the cipher "signs" are explained in Spens's own letter. A letter of Spens to Oxenstierna
+  of 10 March 1624 is cited in the literature (not seen).
+- R4333 is a different cipher from these two, and its date is not known. Under the one-key rule R4334/R4335
+  probably want their own folder. Left to the maintainers.
+
+**How far it is checked.** The cipher words were read on the images by me after a first reading by subagents; a
+second reading by other subagents failed (they could not tell g from q), so there is no independent second reading,
+and mine had the Latin in view. The margin list of R4334 is an independent witness of the time for that letter. The
+clear Latin was not collated word for word. No Latinist has reviewed the translation.
+
+**Escalation list, as it now stands** (the checklist above is left as it was; these are my additions)
+
+- clear-pages: R4334's margin and foot are the decipherment of that letter. R4333 image 1 has clear German round one
+  run of figures; no decipherment of the slip seen.
+- known-keys: partly. Tried on R4333: rusdorff1625, pawel1624 and its family, the Camerarius block key, every key
+  table in the repository, and key records R4324, R4325 (one alphabet), R4326, R4328. Not tried: the other key-box
+  records, which need a DECODE login (17 candidates listed in `r4333/README.md`).
+- print: four web searches and the OCR text of Rymer vol. 17. Cuhn 1789, Loen 1725 and the printed Oxenstierna
+  correspondence still not opened.
+- key-rebuild: tried for R4333 (blind solver; search of the arithmetic-rows family named in R4328). No result; the
+  planted controls show both are too weak at this length.
+
+## Transcription doubts
+
+- R4334, R4335: 12 cipher letters, listed in `r4334_r4335/README.md`. Clear Latin words with `[?]`: *cruditati*
+  (R4334 l. 6), *reuocatis* (l. 17), *nempe* (l. 34, above the line), *Rege* (R4335 1.13), *quem* (2.02), *latifundiæ* (2.23-24),
+  *fide in* (2.38).
+- R4333: single reading. Doubtful: line 3 `49` or 47; line 4 first number 83 or 82; `98` (lines 5, 14); `69` (lines
+  5, 9, 13); line 10 `571` or "57. 1"; line 13 `703` or 103.
+
