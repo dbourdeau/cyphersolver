@@ -725,7 +725,7 @@ Ordered by how much this repo added.
    Schiess in 1925 (italics = deciphered, no key printed); L&P's "not deciphered" corrected. The 14 cipher stretches
    located and translated, L&P shown to print 6 of them, and the 1516 London abstract matched to the ciphered content.
 
-Perwich, the Feynman ciphers, Ferdinand III, Milroy, the Confederate dictionary code and Mazarin–Bordeaux 1654 were found
+Perwich, the Feynman ciphers nos. 2 and 3 (David Vierra, 2023), Ferdinand III, Milroy, the Confederate dictionary code and Mazarin–Bordeaux 1654 were found
 solved by others with nothing added here and are no longer listed (removed 17 September 2026).
 
 ## Appendix: the scores worked out
