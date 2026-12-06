@@ -255,6 +255,16 @@ PAGES = [
          blurb='An informer&rsquo;s report on one leaf at the Ch&acirc;teau de Pau (P.65.27.1) hides in cipher what two young men from the Spanish Netherlands said at an inn at Chauny: a slow poison, five or six days to the first loss of appetite, three or four months of languor, an autopsy that would find a natural death, and four thousand florins. Read in part with the values of the sibling Fourquevaux 1568 key: about 82% of the cipher words sure (the contributor counts 91% with the probable ones), while the letter&rsquo;s own pre-registered key test failed. The photographs are private and not shown.',
          quote='&ldquo;il languira trois ou quatre moys sans que medecine aulcune le puisse {garantir} qu&rsquo;il {ne} meure&rdquo;',
          rights='Manuscript images: Mus&eacute;e national du ch&acirc;teau de Pau (not reproduced)'),
+    dict(slug='beylon1769', footer_date='December 2026', label='Letters to Beylon 1769&ndash;71', year='1769&ndash;1771', y=1769.45, place='The Hague, Paris &rarr; Sweden', st='partial', stt='read in part',
+         title='Five number-cipher letters to J.-F. Beylon, 1769&ndash;1771',
+         blurb='Five letters in plain numbers in the Gustavianska collection at Uppsala (F 525, nos. 38&ndash;42), bound under the title &ldquo;Lettres du Duc de Choiseul&rdquo; but written for the most part by the abb&eacute; du Prat and the baron de Breteuil to Jean-Fran&ccedil;ois Beylon. No key is in the volume; two tables in another volume of the same collection fit, and read nos. 38, 40 and 42 above 95% of their words and nos. 39 and 41 just under. The tables were read from the images by AI readers and no person has checked them.',
+         quote='&ldquo;Pr&eacute;text&eacute;s la n&eacute;cessit&eacute; des bains pour la gu&eacute;rison de votre bras.&rdquo;',
+         rights='Manuscript: Uppsala universitetsbibliotek, Gustavianska samlingen F 525, via Alvin (no image shown)'),
+    dict(slug='borromeo1573', footer_date='December 2026', label='Borromeo chancery 1573', year='1573&ndash;74', y=1573.5, place='Milan or Rome &rarr; Milan', st='partial', stt='read in part',
+         title='Carlo Borromeo&rsquo;s chancery, a memorandum in symbol cipher (1573) and a line of 1574',
+         blurb='An undated leaf at the Ambrosiana, half in a cipher of arbitrary signs among clear Italian, lists grounds for suspecting a judge in a case that interests &ldquo;so powerful a Prince&rdquo;, some for the public and some to tell the Pope. Read in part with a symbol key rebuilt from the Italian decipherment of the time on another letter of the series: 26 of 34 cipher words, and four of six in a cipher line of Cesare Speciano of 1574. The images are watermarked previews and are not shown.',
+         quote='&ldquo;lo inordinatissimo [?invaghimento] suo [?de] imbarcamento in desiderio del pontificato che egli scoperse in sede vacante&rdquo;',
+         rights='Manuscripts: Veneranda Biblioteca Ambrosiana, Milan (previews not reproduced)'),
     dict(slug='sperantio1534', label='King John to Bavaria 1533&ndash;34', year='1533&ndash;1534', y=1534, place='Buda &rarr; Munich', st='partial', stt='read in part',
          title='King John of Hungary and an agent at Buda to the dukes of Bavaria, 1533&ndash;1534',
          blurb='Three letters to the dukes of Bavaria in one homophonic key (system L), two of them filed under Cornelio Sperantio, who received them under cover. The key was recovered from contemporary glosses (adjacent plaintext): first from one word on a Latin letter from King John Z&aacute;polya&rsquo;s side of 18 April 1533 (R9415, 95.8%), then from the full interlinear decipherment of King John&rsquo;s letter of 6 February 1534; it also deciphers a German newsletter from Buda of 8 February on Werb&odblac;czy&rsquo;s peace with the Turk. 1,274 of 1,334 cipher words (95.5%) measured, words supplied from sense counted unread.',
@@ -4240,6 +4250,8 @@ IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
+IMAGES['beylon1769'] = None
+IMAGES['borromeo1573'] = None
 IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 8: clear recipe text with the cipher runs of the soporific of henbane', 'Biblioth&egrave;que nationale de France, Arabe 2562 f. 54r (Gallica btv1b100375395 view f56, left page), via the BnF IIIF service')
 IMAGES['fourquevaux1568'] = None
 IMAGES['maury1864'] = None

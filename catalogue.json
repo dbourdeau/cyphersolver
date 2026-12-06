@@ -41417,94 +41417,27 @@
    "repository": "bnf"
   },
   {
-   "id": 1334,
-   "counted": true,
-   "year": 1573,
-   "date": "1573",
-   "title": "Unknown → Carlo Borromeo, letter mostly in a symbol cipher",
-   "correspondents": "unknown → Carlo Borromeo, archbishop of Milan",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "1560-1589",
-   "shelfmark": "Milan, Biblioteca Ambrosiana, F 46 inf., n. 275 (f. 652r-v)",
-   "folio_note": "One leaf; f. 652v (imaged) has c. 12 lines, about half of them in a cipher of arbitrary signs (Greek-like letters, digits, crosses) mixed with clear Italian (\"Le cause di sospicione ...\", \"a S. S.\", \"per il quale\").",
-   "cls": "C",
-   "status": "OPAC: \"Ep. scritta per lo più in cifra\", N.D. → N.D., 1573. Viewed f. 652v: ciphertext runs between clear words, no decipherment. Not on DECODE; no repo hit.",
-   "why": "A confidential report to Borromeo in his conflict year with the Milan governor (Requesens, 1573); the clear frame mentions suspicions, the Pope and a prince.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the archive description during the Oct 2026 Milan archives sweep (research/milan_archives/); image viewed (f. 652v)",
-   "verify": "Transcribe the signs (images are 750 px; ask for a higher-resolution copy if needed); try the Speciano/Bascapè keys from the same correspondence; the clear frame gives cribs.",
-   "links": [
-    {
-     "label": "OPAC record with images",
-     "href": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:594139"
-    },
-    {
-     "label": "f. 652v image",
-     "href": "https://ambrosiana.comperio.it/clavisng/index.php?file=11447"
-    }
-   ],
-   "seen": "image",
-   "source": "Milan archives sweep (Biblioteca Ambrosiana)",
-   "prior_art": "open (checked 28 Oct 2026: OPAC note, web search; not on DECODE)",
-   "decode_ids": [],
-   "needs_archive_scan": "no",
-   "access_note": "Ambrosiana catalogue (ambrosiana.comperio.it) shows images on the record / digital library IIIF",
-   "ark": "",
-   "scored": "vetted",
-   "access": "online",
-   "vetting_note": "scan not re-viewed this batch; no search specific to F 46 inf. 275 or a 1573 Borromeo cipher",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch c09",
-    "seen": {
-     "kind": "scan",
-     "where": "Chrome, 29 Oct 2026: https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:594139, both images 'Foglio pagina 0652' opened in the viewer",
-     "extent": "one leaf (ff. 652r-v): the written image has 10 lines, about 5 of them runs of cipher signs interlined with clear Italian words ('Le cause di sospicione', 'a S. S.', 'per il quale'); the other image is a faint leaf with show-through only.",
-     "cipher": "OPAC note 'Ep. scritta per lo piu in cifra', N.D. to N.D., 1573, subjects Gregory XIII and Maffei. Seen: arbitrary signs (Greek-like letters, crosses, digits) in runs of 8-20 between clear words, no decipherment or key written on the leaf."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE (known.py 'F 46 inf', 'Ambrosiana': no record).",
-     "tomokiyo": "No Tomokiyo page on 1573 Borromeo ciphers found (web search 'Borromeo 1573 Ambrosiana F 46 inf cifra simboli').",
-     "lasry": "No Lasry or GL.htm entry for an Ambrosiana 1573 letter found by web search or in the repo.",
-     "edition": "Searched 'Gregorio XIII Maffei Milano 1573 Borromeo lettera cifrata Requesens': found only a dealer's note on the 1573 Requesens bando; no edition of this ciphered letter found.",
-     "literature": "Three searches (shelfmark, 1573 jurisdictional dispute with Requesens, Monumenta Borromaica) found no study of the cipher; sender unidentified."
-    },
-    "key_check": "Borromeo's Bascape cifrario (F 57 inf. n. 275, 1580) is a numeric nomenclator with name numbers, not a sign alphabet, so it does not apply to the 1573 sign runs; no Speciano key was located and none is held in the repo, so nothing was tried.",
-    "duplicates": "known.py 'F 46 inf', 'Borromeo', 'Ambrosiana' on 29 Oct 2026: only research/milan_archives and leads.json; no catalogue.json, target or DECODE record; no other copy of this letter found.",
-    "verdict": "open"
-   },
-   "repository": "ambrosiana"
-  },
-  {
    "id": 1336,
    "counted": true,
-   "year": 1574,
-   "date": "4 Jul 1574; 2 Mar 1575",
-   "title": "Cesare Speciano ↔ Carlo Borromeo, Rome-Milan letters with cipher passages",
-   "correspondents": "Cesare Speciano (Borromeo's agent in Rome) → Carlo Borromeo; Borromeo → Speciano",
-   "place": "Rome; Milan",
+   "year": 1575,
+   "date": "2 Mar 1575; undated",
+   "title": "Borromeo → Cesare Speciano, 2 March 1575, and Speciano's cipher sheet: the sign-cipher sheets that gave the key to catalogue 1334 and 1336",
+   "correspondents": "Carlo Borromeo → Cesare Speciano (F 49 inf. n. 18); Cesare Speciano (F 47 inf. n. 131)",
+   "place": "Milan → Rome",
    "language": "Italian",
    "region": "Italy",
    "period": "1560-1589",
-   "shelfmark": "Milan, Biblioteca Ambrosiana, F 131 inf., n. 7 (ff. 14r-15v); F 49 inf., n. 18 (ff. 38r-44v, cipher on f. 44r)",
-   "folio_note": "F 131 inf. 7: \"Parte dell'ep. in cifra\", 4 images; F 49 inf. 18: 14-page letter, \"alla c. 44r testo cifrato\", 14 images.",
+   "shelfmark": "Milan, Biblioteca Ambrosiana, F 49 inf., n. 18 (ff. 38r-44v, cipher on f. 44r); F 47 inf., n. 131 (ff. 269r-270r)",
+   "folio_note": "F 49 inf. 18: 14-page letter, \"alla c. 44r testo cifrato\", three cipher lines with the decipherment of the time under them (transcribed by the contributor of targets/borromeo1573/ as the key source R1); F 47 inf. 131: a 14-line cipher sheet (about 750 glyphs) with the clear Italian translation on f. 270r (only 126 tokens of excerpts transcribed, R2).",
    "cls": "B",
-   "status": "OPAC notes as quoted; no decipherment noted. Not viewed. F 47 inf. n. 131 (Speciano, \"lettera cifrata\" with the translation on f. 270r) is in the same correspondence and can serve as a key source. Not on DECODE; no repo hit (known.py: Speciano, Spetiano).",
+   "status": "Narrowed 6 Dec 2026: F 131 inf. n. 7 (Speciano to Borromeo, 4 July 1574) is read in part with catalogue 1334 (targets/borromeo1573/, issue #1357). What is left is the two sheets that carry the key: the sign key was rebuilt from the decipherment of the time on F 49 inf. 18 (29 signs) and tested on 126 tokens of excerpts of F 47 inf. 131; neither sheet is read in full here and the full transcription of F 47 inf. 131 would test the eight signs deduced on the targets.",
    "why": "Borromeo's Roman agent during the jurisdiction quarrel with the Spanish governors of Milan; the ciphered parts concern the Pope and the Spanish.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 2,
    "score_note": "Scored from the archive description during the Oct 2026 Milan archives sweep (research/milan_archives/); not viewed",
-   "verify": "View the images; rebuild the Speciano key from F 47 inf. 131 (cipher + translation) and apply it.",
+   "verify": "Transcribe the whole of F 47 inf. n. 131 f. 269r (cipher) against its translation on f. 270r and test the 39-sign key of targets/borromeo1573/ on it.",
    "links": [
-    {
-     "label": "OPAC F 131 inf. n. 7",
-     "href": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:614986"
-    },
     {
      "label": "OPAC F 49 inf. n. 18",
      "href": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:594432"
@@ -41544,7 +41477,9 @@
     "duplicates": "known.py on 29 Oct 2026 for the shelfmark(s) and correspondents: hits only in research/leads.json and the research/milan_archives sweep that produced this lead; none in catalogue.json targets, DECODE dumps or decode_updates. catalogue.json 'Speciano' hits are a different Milan lead (1573 sign runs) that says no Speciano key was located; F 47 inf. 131 is not a separate catalogue entry",
     "verdict": "open"
    },
-   "repository": "ambrosiana"
+   "repository": "ambrosiana",
+   "outcome": "attempted, open",
+   "writeup": "borromeo1573.html"
   },
   {
    "id": 1337,

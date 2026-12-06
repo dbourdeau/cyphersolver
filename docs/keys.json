@@ -6094,6 +6094,30 @@
    "by": "Anton Walder",
    "year": 1513,
    "note": "Printed reconstruction from Carpi's letter of 1 June 1513 (RK Maximiliana 29-2-57); cited, not copied. Every value of the 1515 working key agrees with it as we read it, except z = s, the plain cross and the triangle with a stem."
+  },
+  {
+   "id": "k-beylon1769-f474-24",
+   "label": "Number-to-plaintext nomenclator of 1 to 1200, F 474 image 24 (Uppsala, Gustavianska samlingen), headed \"A Dechiffrer. 1770\"",
+   "kind": "archive key",
+   "by": "",
+   "year": 1770,
+   "note": "Table in the portfolio \"Gron portfolj med chiffre-klaver\" (Alvin alvin-record:164482, 38 images, 1767-1770), the same collection as F 525. Words, syllables, letters, names and phrases, with alternative endings after commas. Found and read from the image by Harumi-Matsuba with AI readers (two independent readings agree with it on 86.4% and 91.4% of the 596 numbers used); no person has checked it against the image. targets/beylon1769/key_f474_image24.tsv."
+  },
+  {
+   "id": "k-beylon1769-f474-18",
+   "label": "Plaintext-to-number table of 210 to 841, F 474 image 18 (Uppsala, Gustavianska samlingen), headed \"Chiffre a Chiffrer. Entre S.E. et Moy 1767\", inverted",
+   "kind": "archive key",
+   "by": "",
+   "year": 1767,
+   "note": "Same portfolio as image 24. Single letters are 783-819, everything above 841 is null; l'Abbe Duprat 214, Baron de Breteuil 239, Beylon 251; the table's own note records two disorders (235-261-276 and 332-341-348). Read from the image by Harumi-Matsuba with AI readers (96.8% agreement on the 63 numbers used in no. 42); not checked by a person. targets/beylon1769/key_f474_image18.tsv."
+  },
+  {
+   "id": "k-borromeo1573-signs",
+   "label": "Borromeo-Speciano sign cipher of 1573-75, 39 signs rebuilt from the decipherment of the time on F 49 inf. n. 18 f. 44r and extended by eight signs",
+   "kind": "rebuilt here",
+   "by": "Amund S. Erichsen (uppla), with AI sessions",
+   "year": 1573,
+   "note": "29 signs fixed from the Italian decipherment written under three cipher lines of Borromeo to Speciano, Milan, 2 March 1575 (R1), eight more deduced on catalogue 1334 and 1336 and matched on 126 tokens of excerpts of F 47 inf. n. 131 ff. 269r-270r (R2); delta (ss) rests on one occurrence. Rebuilt from the issue's table; no key sheet survives. targets/borromeo1573/key_borromeo1573.tsv."
   }
  ],
  "links": [
@@ -9954,6 +9978,24 @@
    "target": "carpi1515",
    "how": "partial",
    "note": "consulted after our gloss key was frozen: split the shape classes and identified the pictorial signs for the Pope, Venice and the King of Aragon(?); our values agree except z = s, the plain cross and the triangle with a stem"
+  },
+  {
+   "key": "k-beylon1769-f474-24",
+   "target": "beylon1769",
+   "how": "read unchanged",
+   "note": "the F 474 image-24 table, as the contributor read it from the image, looked up for nos. 38-41; 96 groups of those letters whose value does not fit the text stay unread, and values taken from context are marked as guesses"
+  },
+  {
+   "key": "k-beylon1769-f474-18",
+   "target": "beylon1769",
+   "how": "read unchanged",
+   "note": "the F 474 image-18 table, inverted, looked up for no. 42; 3 of 201 groups unread"
+  },
+  {
+   "key": "k-borromeo1573-signs",
+   "target": "borromeo1573",
+   "how": "rebuilt from",
+   "note": "rebuilt from the contemporary decipherment on F 49 inf. n. 18 f. 44r and extended by eight signs; read 26 of 34 cipher words of catalogue 1334 and 4 of 6 of catalogue 1336"
   }
  ],
  "sources": [
@@ -11658,6 +11700,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-carpi1515"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-borromeo1573-signs"
   }
  ],
  "unlinked": {
