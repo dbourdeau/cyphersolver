@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "landsberg1677",
- "title": "Dietrich von Landsberg (Arnsberg) to the Westphalian envoys at Vienna, January-March 1677 (lead 1696): short cipher passages in four letters and a postscript, read in part with the key kept in the same volume",
+ "title": "Dietrich von Landsberg (Arnsberg) to the Westphalian envoys at Vienna, January-March 1677 (lead 1696): short cipher passages in four letters and a postscript, read with the key kept in the same volume",
  "documents": [
   {
    "id": "landsberg1677",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Landesarchiv NRW Abt. Westfalen, W 004 (Msc. VI) Nr. 119, images 021-023, 027, 052-053, 111, 113, 125 (key: image 133)",
    "date": "5 Jan - 5 Mar 1677",
    "year": 1677,
@@ -174,10 +174,16 @@
    "kind": "key from source",
    "what": "Two new readings of key entry 111 on image 133 give Heister. The postscript from Vienna dated 3 November 1675 (W 004, Msc. VI Nr. 116, image 120 R) twice names General Heister and also names the Marquis de Grana. The corrected entry reads C36 in the letter of 23 February and C45 in the postscript of 5 March 1677.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "what": "Class set to read (owner's ruling of 6 Dec 2026: a result above 95% is read, not read in part). 81 of 85 cipher words are read under the sure-words rule (0.953) once code 111 is Heister; the four holes (R04, R11, R20 and the probable 115) are scattered, none is untried, and three have an outside blocker (illegible). Same counts, same method (read with known key); only the class word changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "The writer’s key sheet in the same volume (image 133) supplies the values. The 1675 correspondence confirms the surname Heister for 111. The reading of 115 remains probable.",
@@ -270,7 +276,7 @@
     "reading": "reading_landsberg1677.md",
     "translation": "translation_landsberg1677.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.953,
     "cipher_words": 85,
     "holes": 4,
