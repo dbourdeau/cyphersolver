@@ -8,7 +8,7 @@ which I handed to the Marquis de Montcalm. You will see, Monseigneur, from all t
 to point out to you, for yourself alone, Monseigneur, that the Marquis de Montcalm's way of thinking has been public: it has been the talk of the officer,
 the townsman, the soldier and the militiaman long before it came to my knowledge.
 
-Unfortunately he did not make his opinion known by announcing it by word of mouth and talking to all sorts of people indiscriminately with as much discretion
+[?] [?] unfortunately he did not make his opinion known by announcing it by word of mouth and talking to all sorts of people indiscriminately with as much discretion
 as he showed in his letter and written reflections. From this a train of arguments followed which quickly circulated through all the parishes; the loss of the
 Colony has been regarded as very evident; the measures I take for its preservation have been censured by certain officers of the land troops, who have added
 the most indecent remarks about me to the people themselves, a people already only too weary of the war, short of subsistence and of all their various most pressing needs, and who
@@ -20,7 +20,7 @@ I have only too well recognised that all these arguments do not displease the Ma
 their authors are only the bolder and the freer in their talk for it. I have asked the Marquis de Montcalm to be so good as to cut off these arguments at the root; otherwise
 I could not spare myself from having arrested those officers who take the largest part in them, and from sending them to France to give you an account of [their] conduct.
 I would, Monseigneur, have already carried out all that I have said on this point to the Marquis de Montcalm, but in the circumstances in which we are I do myself violence; I use
-[?] [?] of gentleness to bring minds round and to revive those who are timid; but I shall have to take a course of rigour if the case demands it, to
+ways of gentleness to bring minds round and to revive those who are timid; but I shall have to take a course of rigour if the case demands it, to
 forestall a greater evil. That I shall do only in the last extremity.
 
 I do the officers of the land troops in general the justice that is due to them: many of them have a circumspection equal to their zeal. None of this prevents me, Monseigneur, from

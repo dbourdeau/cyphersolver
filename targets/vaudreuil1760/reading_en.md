@@ -5,7 +5,7 @@ Working translation of `reading.md`. `[...]` = lost in the gutter; `[?]` = legib
 
 I have dealt by ordinary letters with what has happened in the various parts of the Colony since the last accounts I had the honour
 of giving you. I have kept for this enciphered letter the particulars which it would be dangerous for the enemy to learn at this
-critical moment. You will easily judge, Monseigneur, the danger run by the three ships, the stores and the troops that are coming to
+critical moment. You will easily judge, Monseigneur, the danger run by the three ships, the stores and the troops that are at
 Restigouche under M. d'Angeac's orders. [Given the] preparations, we must indeed fear everything from the extreme superiority of the
 naval forces [which] hold this post and [?] ships, [...]. When M. d'Angeac does his best, I think, to follow to the letter the orders
 I have given him according to what the cases require, but [?] to the test of the enemy's perseverance and obstinacy, who will seize
@@ -53,7 +53,7 @@ We are no better off for provisions, although the Canadians hasten to supply all
 seizes the urgent moment of our harvests to make his greatest efforts. The circular letter that M. Bigot wrote jointly with me to the militia
 captains about the delay in paying the bills of exchange would have had all the effect we wished, but you will see, Monseigneur, by the
 enclosed copy of General Murray's circular letter to most of those captains that he has left nothing unsaid to discredit these bills of
-exchange and our paper money entirely. To overcome every obstacle the commissary paid in his bills of exchange on [...] of the inhabitants who
+exchange and our paper money entirely. To overcome every obstacle the commissary paid in his bills of exchange on [produce] of the inhabitants who
 had the least doubt about the coin of the [...]; to put them more at their ease I offered them bills of exchange on my own salary; the
 Intendant and the Chevalier de Lévis have gladly followed my example. Such are the present circumstances, more than critical; the Colony is
 reduced [...]; I shall make every effort that my zeal for the King's service can suggest to preserve it. I [...] you, Monseigneur, to be so good
