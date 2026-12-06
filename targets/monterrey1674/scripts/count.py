@@ -21,7 +21,7 @@ for t, k, n in (('H1', k1, 'v1'), ('H2', k2, 'v2'), ('H3', k3, 'v3')):
 rows = [('9 May', '0509'), ('29 Jun', '0629'), ('about 16 Sep, f. 174', '0916_f174'), ('16 Sep, ff. 176-177', '0916_f176'),
         ('April, probably 27th', '04xx'), ('September, day lost, f. 247', '09xx_f247'), ('23 Sep, copy 2 (f. 262)', '0923_copy2'),
         ('29 Apr, end of the letter, image 343R', 'undated_343R'),
-        ('1 Sep, French memorandum, f. 291', '0901')]
+        ('1 Sep, French memorandum, f. 291', '0901'), ('May, f. 332 (inventory: 5 May)', '0505')]
 tot = dict(groups=0, decoded=0, strict=0, dep=0, unread=0)
 print('letter | groups | strict decode | strict words | words with a departure | unread stretches | read share')
 for label, f in rows:

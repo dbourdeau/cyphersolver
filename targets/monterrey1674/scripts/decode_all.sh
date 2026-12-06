@@ -3,6 +3,7 @@
 # Run from the target folder: sh scripts/decode_all.sh   (first reader first; one-reader letters have one file)
 R=transcription/raw
 d() { python3 -I scripts/decode.py key.tsv decryption/$1.txt $2 $3; }
+d 0505        transcription/0505_cipher_settled.tsv
 d 0509        $R/0509_160R_R1.tsv $R/0509_160R_R4.tsv
 d 0629        $R/0629_192R_R1.tsv $R/0629_192R_R4.tsv
 d 04xx        $R/0427_340R_R2.tsv $R/04xx_340R_R5.tsv

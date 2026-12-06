@@ -1,4 +1,4 @@
-# 0901: Monterrey's memorandum in French for the Prince of Orange, enclosed with his letter of 1 September 1674 (f. 291r-v, images 294 R, 295 L): reading with key v3
+# 0901: Monterrey's memorandum in French for the Prince of Orange, probably accompanying his letter of 1 September 1674 (f. 291r-v, images 294 R, 295 L): reading with key v3
 
 Reader: the lead agent of the follow-up (Claude Opus 5.5, AI agent), 6 Dec 2026. Input: `decryption/0901.txt` (key v3 = `key.tsv`, applied unchanged by `scripts/decode.py` to the settled transcription `transcription/0901_cipher_settled.tsv`) and the per-line code view made by `scripts/decode_lines_0901.py`. The reader had seen the clear letter of 1 Sep on f. 289r (image 292 R, `transcription/raw/0901_clear_f289_RC.tsv`) before writing this reading; where it guided a reading, the bracket says so. Key v3 was built from Spanish letters and was not changed for this text.
 
