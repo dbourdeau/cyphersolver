@@ -52,7 +52,7 @@ and 686). Braces are removed where a person read the digit: {51}, {235}, {255} i
 Our 1391 transcription is not in the repository. Its two changes (227 at f148v l1, 397 at f151v l12) were already in
 transcription.txt.
 
-### Where transcription.txt should probably change (40): proposed as a patch, not applied
+### Where transcription.txt should probably change (40): proposed as a patch (6 Dec 2026: 39 applied, VC 8 / f151v l19 held back)
 `reread_dudout_20261205.patch` changes 40 groups in the four `transcription.txt` files (41 tokens: the pair "65 1"
 becomes one group). Nothing else in those files is touched. To apply it: `cd targets/vaudreuil1760 && git apply
 reread_dudout_20261205.patch`. "A n" = plate VA question n.
