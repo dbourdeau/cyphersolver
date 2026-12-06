@@ -20,5 +20,10 @@ python3 -I scripts/apply_settler_1674.py transcription/raw/0906_cipher_RA.tsv tr
 python3 -I scripts/apply_settler_1674.py transcription/raw/0402a_cipher_RB3.tsv transcription/settling/0402a_decisions.tsv A "$T/s2.tsv" 2>/dev/null; cmp "$T/s2.tsv" transcription/0402a_cipher_settled.tsv
 python3 -I scripts/build_pairs_v4.py "$T/p4.json" >/dev/null; python3 -c "import json,sys; sys.exit(0 if json.load(open('$T/p4.json'))==json.load(open('key_build/pairs_v4.json')) else 1)"
 grep -v '^#' key.tsv | cut -f1,2 | cmp - verification/key_v3.tsv; rm -rf "$T"; echo "   identical"
+echo "5c. 1 Sep cipher (6 Dec 2026): 3 Dec settling (pivot RC), third reader H compared and settled, final settled text"; T=$(mktemp -d)
+python3 -I scripts/apply_settler_1674.py transcription/raw/0901_cipher_RB2.tsv transcription/settling/0901_decisions.tsv B "$T/s3.tsv" 2>/dev/null; cmp "$T/s3.tsv" transcription/settling/0901_settled_3dec.tsv
+python3 -I scripts/compare_readers_0901.py transcription/settling/0901_settled_3dec.tsv transcription/raw/0901_cipher_H.tsv "$T/dH.tsv" key.tsv verification >/dev/null; cmp "$T/dH.tsv" transcription/settling/0901_disputes_H.tsv
+python3 -I scripts/apply_settler_0901_H.py transcription/settling/0901_settled_3dec.tsv transcription/settling/0901_decisions_H.tsv verification "$T/s.tsv" >/dev/null; cmp "$T/s.tsv" transcription/0901_cipher_settled.tsv; rm -rf "$T"; echo "   identical"
+python3 -I scripts/check_0505.py
 echo "6. decryptions"; T=$(mktemp -d); cp -R decryption "$T/"; sh scripts/decode_all.sh >/dev/null; for f in decryption/*.txt; do cmp "$f" "$T/decryption/$(basename $f)"; done; rm -rf "$T"; echo "   identical"
 echo "7. counts"; python3 -I scripts/count.py
