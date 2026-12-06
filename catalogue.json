@@ -72940,6 +72940,72 @@
    "repository": "asf"
   },
   {
+   "id": 2387,
+   "counted": true,
+   "year": 1494,
+   "date": "[1494] (head \"+ Ex urbe Rome ... 1494\")",
+   "title": "Letter from Rome, 1494, signed \"Iacobo ...\": five lines of dot-separated words in ordinary letters that mostly do not read (possible letter cipher), unglossed",
+   "correspondents": "\"Iacobo ...\" (Rome) -> [Piero di Lorenzo de' Medici's circle]",
+   "place": "Rome",
+   "language": "unknown (Latin-letter text with word divisions; uncertain cipher)",
+   "region": "Italy",
+   "period": "15th century",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXIII, doc. 3",
+   "folio_note": "Recto: clear head and signature; 5 lines of words separated by dots, a few apparently Italian (\"sono\", \"tre\", \"perche\"), most not; verso address only.",
+   "cls": "C",
+   "status": "Unsure (1272 px): could be a hard hand or a substitution in Latin letters; no gloss, no clear copy beside it.",
+   "why": "Short; listed so that it is not paged again.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "verify": "Transcribe and test for simple substitution.",
+   "links": [
+    {
+     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=73&d=3&c=",
+     "label": "MAP filza 73, doc. 3"
+    },
+    {
+     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=80240",
+     "label": "image id 80240"
+    },
+    {
+     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=80241",
+     "label": "image id 80241"
+    }
+   ],
+   "source": "ASF Mediceo avanti il Principato (MAP) images, whole-filza paging pass, Nov 2026",
+   "score_note": "Scored from the images viewed during the MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging/)",
+   "access_note": "ASF MAP IIIF by curl, 16 Nov 2026 (1272 x 892 px, the server maximum).",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting_note": "archiviodistatofirenze.cultura.gov.it retested from the cloud on 11 Nov 2026: does not connect (curl 000; the session proxy reports the tunnel closed mid-exchange; 502 in headless Chromium). MAP riproduzione id=80240/80241 could not be re-viewed, so whether Mediceo avanti il Principato LXXIII doc. 3 is a letter cipher or a hard hand is still not established.",
+   "vetting": {
+    "date": "2026-11-16",
+    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 17 vetting",
+    "seen": {
+     "kind": "scan",
+     "where": "ASF MAP filza LXXIII, https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100073/A0000005.ptif (doc. 3, 1272 x 892 px) and A0000006 (verso), full/max, downloaded 16 Nov 2026; the five text lines viewed in 2x crops.",
+     "extent": "One leaf: head '+ Ex urbe Rome 1494', five lines of about 15 dot-separated words each (about 70 words), signature 'Jacobi ...' with a second word not read; the verso has the address panel only.",
+     "cipher": "Every word is followed by a dot, in a regular mercantesca. A few words read as Italian ('perche', 'sono', 'tre', 'amor', 'spero') but most do not ('chazap...', 'zhezno', words with repeated z/zh/ch clusters and few vowels), which fits a letter substitution that keeps word division (vowels replaced by consonants) better than a hard hand. No gloss, no interlinear or marginal writing, no clear copy on the neighbouring position."
+    },
+    "prior_art": {
+     "decode": "DECODE RecordsList keyword search by curl (research/sweep_2026-11-11_german/decode_search.py), 16 Nov 2026: 'Pandolfini', 'Soderini', 'Sassetti', 'Lanfredini' 0 records; 'Mediceo' returns only the ASFi Cifrari serie II vol. 9 key records of 1601-1800 (R7455-R7459 and neighbours). No DECODE record of any Mediceo avanti il Principato letter.",
+     "tomokiyo": "Tomokiyo's cryptiana unsolved.htm (repo copy img/raw/unsolved.txt, fetched 15 Nov 2026) grepped for 'Medici', 'Florence', 'Rome 1494': no hit; its only Medici items are Catherine and Marie de Medici.",
+     "lasry": "cryptiana GL.htm (Lasry's decipherments; repo copy img/raw/GL.txt) grepped for 'Medici', 'Florence': no hit; its Florentine items are Acciaiuoli 13 Jun 1478 (R4800) and a 1597 Guicciardini letter, not this document.",
+     "edition": "No edition: the writer is not identified, the MAP inventory (vol. 3, archive.org OCR) does not flag the item as cipher, and earlier passes found no print of a Rome letter of 1494 signed Iacobo.",
+     "literature": "Web search on the item (Rome 1494, Iacobo, MAP LXXIII, cifra) in earlier passes and known.py found nothing; no study of Latin-letter substitution disguises in MAP letters of 1494 turned up."
+    },
+    "key_check": "No key held or seen in the volume; a simple substitution test on a transcription is the first step (not done).",
+    "duplicates": "known.py 'LXXIII' (16 Nov 2026): only this lead and its sweep row.",
+    "verdict": "open"
+   },
+   "access": "online",
+   "repository": "asf"
+  },
+  {
    "id": 2388,
    "counted": true,
    "year": 1512,
@@ -85512,6 +85578,73 @@
    },
    "access_note": "OeNB Autogr. 1942/21-25; no Digitalisat link in the SRU records.",
    "repository": "unidentified"
+  },
+  {
+   "id": 2832,
+   "counted": true,
+   "source": "OeNB Primo (search.onb.ac.at) in Chrome, deep pass, 15 Nov 2026",
+   "score_note": "Viewed on the ONB IIIF images 15 Nov 2026 (api.onb.ac.at manifest DTL_4865249, three 636x2464 views: recto, verso, recto with colour chart)",
+   "seen": "image",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (15 Nov 2026): not in the ONB Wiener Sammelliste of published Arabic papyri; Arabic Papyrology Database (Munich) inventory search gave nothing; web searches (A.P. 11016, Karabacek 1894, Arabic papyri secret script/cipher) found only Karabacek 1894 p. 226 no. 8 listing it; ONB says content unknown. DECODE, Tomokiyo and GL.htm hold no Arabic papyri.",
+   "region": "Other",
+   "year": 850,
+   "date": "3rd c. AH / 9th c. AD",
+   "language": "Arabic",
+   "period": "unknown",
+   "title": "Arabic letter written in a secret script ('Brief in Geheimschrift') with a second letter and a contract, Ihnas, Egypt, 9th c. (P.Vindob. A. P. 11016)",
+   "correspondents": "unknown writers (documentary papyrus from Ihnas / Herakleopolis, Archduke Rainer papyrus collection)",
+   "place": "Ihnas, Egypt",
+   "shelfmark": "OeNB, Papyrussammlung, P.Vindob. A. P. 11016 (digital object data.onb.ac.at/dtl/4865249)",
+   "folio_note": "2 fragments, 30.7 x 8.3 cm and 7.3 x 8.7 cm, papyrus, written on both sides. Record title 'Brief in Geheimschrift, ein zweiter Brief und Vertrag, unpubliziert'; keywords Brief, Geheimschrift, Vertrag, Beglaubigung, Iqrar, Unterschrift. 'Digitalisierung und online Beschreibung: Mellon-Projekt (U. Bsees 2015, A. Kaplony 2016)'. Literature: Karabacek, Papyrus Erzherzog Rainer. Fuehrer durch die Ausstellung, Wien 1894, p. 226 no. 8 ('Brief in Geheimschrift')",
+   "cls": "A",
+   "status": "Seen 15 Nov 2026: the recto opens with 11 lines in a secret script (about 8-12 signs a line, read right to left; Greek/Coptic-like letters, circles, Arabic letter forms, colon-like dividers), followed by an ordinary Arabic letter of about 20 lines naming Ihnas; the verso is an Iqrar (legal declaration) of one Shenute with witness signatures. ONB description: \"Brief (?) in Geheimschrift (arabische, griechische, koptische und andere Zeichen); Inhalt unbekannt\". Unpublished; no decipherment on or with it. Withheld from the catalogue and the website at the user's request (15 Nov 2026): kept off the site while a decipherment is attempted in targets/vindob11016 (Status: in progress). Do not promote without asking the user.",
+   "why": "Possibly the oldest cipher text in the lead list (9th c. Egypt): a documentary Arabic papyrus with a letter in a secret script and a second letter and contract in ordinary script (a possible crib). Online-digitised per the record.",
+   "importance": 5,
+   "solvability": 2,
+   "difficulty": 4,
+   "verify": "Open the digital object (data.onb.ac.at/dtl/4865249 or the papyrus portal) in a browser that loads it; check that the secret script is legible and long enough; search Karabacek 1894, Kaplony, Bsees and the Mellon Arabic papyri publications for a reading.",
+   "links": [
+    {
+     "href": "https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_4865249",
+     "label": "ONB IIIF manifest"
+    },
+    {
+     "href": "http://data.onb.ac.at/dtl/4865249",
+     "label": "OeNB digital object"
+    },
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschrift&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&lang=de_DE&offset=0",
+     "label": "OeNB Primo search (Geheimschrift)"
+    }
+   ],
+   "access_note": "Images open again (15 Nov 2026) at https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_4865249; viewer http://data.onb.ac.at/dtl/4865249. Maximum image width 636 px, so small signs are hard; a higher-resolution scan would need an ONB request.",
+   "ark": "",
+   "access": "online",
+   "scored": "vetted",
+   "vetting_note": "Retry 15 Nov 2026 (wave 6): all ONB image routes failed: onb.digital and data.onb.ac.at/dtl redirect to onb.digital (504 from curl, browser error page), viewer.onb.ac.at loads but api.onb.ac.at/iiif/presentation/v3/manifest/DTL_<id> returns 504 (curl) / the viewer shows 'Fehler 500', for every DTL id tried; iiif.onb.ac.at does not connect. Nothing viewed. P.Vindob. A.P. 11016 is absent from the ONB 'Wiener Sammelliste' of published Arabic papyri (webarchiv copy, 2016) and from web search; the record says 'unpubliziert' and cites Karabacek 1894 (PERF Fuehrer p. 226 no. 8), so no published description or reading was found. The same Primo search lists a sibling 'Spiegelschrift und Brief' (P.Vindob. A.P. 9911, 9th c.), mirror writing and not a cipher.",
+   "vetting": {
+    "date": "2026-11-15",
+    "by": "claude session 15 Nov 2026 (Claude Opus 5.5), retry of the ONB image route",
+    "seen": {
+     "kind": "scan",
+     "where": "ONB IIIF manifest DTL_4865249, canvas 1 (recto) and 3 (recto with colour chart), 636x2464 px, viewed 15 Nov 2026; upscaled crops of the two fragments read",
+     "extent": "Recto lines 1-11 (fragment 1 lines 1-5, fragment 2 lines 6-11), about 100-120 signs",
+     "cipher": "Secret script of mixed signs (Greek/Coptic-like letters such as chi and beta, circles, Arabic letter forms, word dividers like colons), right to left; an ordinary Arabic letter follows on the same side, the verso is a legal declaration with witnesses. No decipherment, gloss or interlinear reading on either side; ONB: \"Inhalt unbekannt\"."
+    },
+    "prior_art": {
+     "decode": "DECODE holds no Arabic papyri; known.py over the DECODE dumps, catalogue, leads and targets: no hit for 11016, Ihnas or the shelfmark outside this lead (15 Nov 2026).",
+     "tomokiyo": "Tomokiyo (cryptiana) covers European ciphers; nothing on Arabic papyri.",
+     "lasry": "GL.htm has no Arabic or papyrus entries.",
+     "edition": "Unpublished (ONB record \"unpubliziert\"); absent from the ONB Wiener Sammelliste of published Arabic papyri (2016 webarchiv copy); the Arabic Papyrology Database (Munich) inventory search gave nothing (15 Nov 2026). Only Karabacek, Papyrus Erzherzog Rainer: Fuehrer durch die Ausstellung (Wien 1894) p. 226 no. 8 lists it, as \"Brief in Geheimschrift\".",
+     "literature": "Web searches 15 Nov 2026 (A.P. 11016 Geheimschrift; Arabic papyri secret script / cipher; Karabacek 1894 Geheimschrift): nothing on this papyrus. The ONB description (Mellon project, U. Bsees 2015 / A. Kaplony 2016) says the content is unknown."
+    },
+    "key_check": "No key is known: the ONB record and Karabacek 1894 give none, and no sign table for this script was found in the Arabic papyri literature searched; the ordinary Arabic letter on the same side and the verso declaration (names: Shenute, Ihnas) are possible cribs, untested.",
+    "duplicates": "known.py \"11016\", \"Geheimschrift\", \"Ihnas\", \"Vindob. A\" (15 Nov 2026): only this lead and the sweep READMEs that found it; the sibling P.Vindob. A.P. 9911 is mirror writing, not cipher.",
+    "verdict": "open"
+   },
+   "repository": "unidentified",
+   "withheld": "Withheld from the catalogue and the website at the user's request (15 Nov 2026): kept off the site while a decipherment is attempted in targets/vindob11016 (Status: in progress). Do not promote without asking the user."
   },
   {
    "id": 2836,
@@ -120867,6 +121000,79 @@
    "repository": "unidentified"
   },
   {
+   "id": 3894,
+   "counted": true,
+   "year": 1750,
+   "date": "Probably eighteenth century (cataloguer's estimate), 13 Rabīʿ al-Awwal, year unresolved",
+   "title": "Muḥammad ʿĀshiq’s coded copying year in a Lahore manuscript of Khayyam’s algebra",
+   "correspondents": "Muḥammad ʿĀshiq, copyist",
+   "place": "Lahore",
+   "language": "Arabic",
+   "region": "Other",
+   "period": "1701-1800",
+   "shelfmark": "Columbia University, Rare Book & Manuscript Library, MS Or 34, f. 49v",
+   "folio_note": "One compact group of small signs following the word for year in the colophon. The other lines of the leaf are ordinary Arabic.",
+   "cls": "C",
+   "status": "Columbia identifies the copying year as encoded and unread. The century is an estimate. The sorting year 1750 is its midpoint.",
+   "why": "The surviving day and month constrain the answer to a short numerical problem in a dated manuscript tradition.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "A short date with adjacent context, but no secure sign values.",
+   "verify": "Transcribe the small signs and their overmarks separately. Compare the date notation in other copies by this scribe and test any proposed year against the full colophon.",
+   "links": [
+    {
+     "label": "Columbia catalogue description and facsimile sequence",
+     "href": "https://openn.library.upenn.edu/Data/0032/html/ms_or_034.html"
+    },
+    {
+     "label": "Folio 49v, full leaf",
+     "href": "https://openn.library.upenn.edu/Data/0032/ms_or_034/data/web/9808_0109_web.jpg"
+    }
+   ],
+   "seen": "image",
+   "source": "OPenn Judaica, Cairo Genizah and Muslim World description sweep, 22 November 2026",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-11-22",
+    "by": "Codex, OPenn manuscript sweep",
+    "seen": {
+     "kind": "scan",
+     "where": "https://openn.library.upenn.edu/Data/0032/ms_or_034/data/web/9808_0109_web.jpg",
+     "extent": "Folio 49v, one short group on the third horizontal line of the colophon.",
+     "cipher": "A row of small repeated numeral-like signs with overmarks extends to the left of the elongated word سنة. The next line gives the Hijri era. No expansion of the group is visible."
+    },
+    "prior_art": {
+     "decode": "Checked the 10,106-record local DECODE list for Lahore, Khayyam, MS Or 34 and the OPenn identifier ms_or_034. No object match.",
+     "tomokiyo": "Checked the local unsolved.htm and searched for Tomokiyo with Lahore, Khayyam and the Columbia shelfmark. No reading located.",
+     "lasry": "Search for Lasry with Columbia, Lahore, Khayyam and Or 34 produced no corresponding decipherment.",
+     "edition": "Columbia’s OPenn description explicitly leaves the coded year unread. Columbia's exhibit of Smith Oriental MS 45 concerns a different manuscript. An edition of the algebra alone does not date this copy.",
+     "literature": "Searched for the shelfmark, copyist, Lahore and the Khayyam manuscript with Smith and Kasir. The results yielded no published expansion of this colophon."
+    },
+    "key_check": "The leaf gives the day, month and era in clear. The description and colophon supply no key or equivalent year. Abjad or another numerical convention still requires testing.",
+    "duplicates": "Checked catalogue, leads, solved index and the DECODE metadata for MS Or 34, ms_or_034, Khayyam and Lahore. No duplicate of this copying date located.",
+    "verdict": "open",
+    "searches": [
+     {
+      "query": "Columbia MS Or 34 Lahore Khayyam coded year colophon deciphered",
+      "result": "No full reading located for Columbia University, Rare Book & Manuscript Library, MS Or 34, f. 49v. An edition of the algebra alone does not date this copy."
+     },
+     {
+      "query": "Muhammad Ashiq Khayyam Lahore Columbia Smith colophon copied date cipher Kasir",
+      "result": "No full reading located for Columbia University, Rare Book & Manuscript Library, MS Or 34, f. 49v. An edition of the algebra alone does not date this copy."
+     },
+     {
+      "query": "OPenn Columbia Or 34 Khayyam copying year inscription numeral cipher",
+      "result": "No full reading located for Columbia University, Rare Book & Manuscript Library, MS Or 34, f. 49v. An edition of the algebra alone does not date this copy."
+     }
+    ]
+   },
+   "vetting_note": "Held as a lead (26 Nov 2026, review of PR #910): a coded copying year of a few numeral-like signs in a colophon, the same kind of item the 25 Nov vetting pass held back as lead 2903 (CUL Add. 2255: too short, may be numerals, not a cipher). Needs a longer text or a parallel before promotion.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "columbia"
+  },
+  {
    "id": 3895,
    "counted": true,
    "year": 1250,
@@ -122245,6 +122451,86 @@
    "repository": "unidentified"
   },
   {
+   "id": 3914,
+   "counted": true,
+   "title": "Six-sign cryptogram inside the front cover of the Hilandar Psalter",
+   "year": 1505,
+   "date": "Manuscript assigned tentatively to the 1500s decade; cover inscription undated",
+   "language": "Serbian Church Slavonic manuscript",
+   "region": "Other",
+   "place": "Hilandar Monastery, Mount Athos (OSU microfilm)",
+   "period": "unknown",
+   "shelfmark": "Ohio State University Libraries, SPEC.HM.SMS.112, inside front cover",
+   "folio_note": "The catalogue transcribes six characters, lnīrlḟ. The separate seal is associated with the monk Gregory.",
+   "correspondents": "Unidentified writer",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 4,
+   "why": "The editions of Sava's directions on reading the Psalter concern a different text. The library distinguishes the cryptogram from the seal on the cover. Former numbers 192 and 91.",
+   "status": "Ohio State transcribes the inscription and describes it as unresolved.",
+   "verify": "Check the two diacritics and whether any further signs are visible on the microfilm before testing names.",
+   "score_note": "Only six transcribed signs are available, which limits the ability to distinguish candidate readings.",
+   "access": "archive",
+   "seen": "image",
+   "needs_archive_scan": "yes",
+   "access_note": "Microfilm available at Ohio State, SPEC.HM.SMS.112.",
+   "links": [
+    {
+     "label": "Hilandar 112 microfilm catalogue record",
+     "href": "https://search.library.osu.edu/permalink/01OHIOLINK_OSU/2g3e0k/alma991061307729708507"
+    },
+    {
+     "label": "Hilandar Research Library microfilm access",
+     "href": "https://library.osu.edu/hrl/research-support"
+    },
+    {
+     "label": "Published use of the psalter's liturgical instructions",
+     "href": "https://doiserbia.nb.rs/img/doi/0584-9888/2023/0584-98882301455Z.pdf"
+    }
+   ],
+   "source": "Ohio State Hilandar Research Library manuscript catalogue sweep, 22 November 2026",
+   "vetting": {
+    "date": "2026-11-22",
+    "by": "Codex (GPT-6), catalogue research",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "Ohio State University Libraries, SPEC.HM.SMS.112, inside front cover. Ohio State item record inspected via its public discovery service. https://search.library.osu.edu/permalink/01OHIOLINK_OSU/2g3e0k/alma991061307729708507",
+     "extent": "The catalogue transcribes six characters, lnīrlḟ. The separate seal is associated with the monk Gregory.",
+     "cipher": "The manuscript catalogue records: “Unresolved cryptogram on the inside of the front cover \"lnīrlḟ\"”. The catalogue supplies the signs and no plaintext."
+    },
+    "prior_art": {
+     "decode": "No DECODE hit for Hilandar and Chilandar in the search for Hilandar 112.",
+     "tomokiyo": "No reference to Hilandar 112 under the collection name in the local Cryptiana unsolved index.",
+     "lasry": "The local GL.htm index has no entry under the collection name for Hilandar 112.",
+     "edition": "The editions of Sava's directions on reading the Psalter concern a different text. The library distinguishes the cryptogram from the seal on the cover. Former numbers 192 and 91.",
+     "literature": "The library supplies a sequence but does not expand it. Located scholarship illustrating the directions on using the Psalter, with no reading of the cover cipher identified."
+    },
+    "key_check": "No key or verified expansion for Hilandar 112 inside front cover in the sources inspected. Check the two diacritics and whether any further signs are visible on the microfilm before testing names.",
+    "duplicates": "The collection name and manuscript identifier were checked in both ledgers and against open project work. The grouped lead 2109 named this psalter as well as the Terter Gospels. This entry covers only the cover sequence.",
+    "searches": [
+     {
+      "query": "OSU library catalogue: SPEC.HM.SMS.112 (991061307729708507)",
+      "result": "The manuscript description explicitly locates the cryptogram at inside front cover."
+     },
+     {
+      "query": "Hilandar psalter 112 front cover cryptogram Gregory lnīrlḟ",
+      "result": "The library supplies a sequence but does not expand it."
+     },
+     {
+      "query": "Hilandar 112 psalter Gregory cipher inside cover Serbian psalter cryptogram rešeno 112",
+      "result": "Located scholarship illustrating the directions on using the Psalter, with no reading of the cover cipher identified."
+     }
+    ]
+   },
+   "vetting_note": "Held as a lead (26 Nov 2026, review of PR #910): six transcribed characters (lnīrlḟ), likely initials or a short litorea; too short to count as a target on its own (25 Nov vetting pass, lead 2903 precedent). Needs a longer text or a parallel before promotion.",
+   "year_note": "Sorting year only, chosen from the date field when the PR #910 rows were put back as leads (26 Nov 2026); the date field is the evidence.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
    "id": 3915,
    "counted": true,
    "title": "Cryptogram in the scribal apology of the Hilandar March Menaion",
@@ -123195,6 +123481,81 @@
    },
    "seen": "image",
    "year_note": "Sorting year only, chosen from the date field when the PR #910 rows were put back as leads (26 Nov 2026); the date field is the evidence.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 3933,
+   "counted": true,
+   "title": "Five-letter cryptogram in the Hilandar cherubic hymnal",
+   "year": 1889,
+   "date": "1889 (hymnal; note undated)",
+   "region": "Other",
+   "place": "Hilandar Monastery, Mount Athos",
+   "period": "unknown",
+   "language": "Church Slavonic manuscript",
+   "shelfmark": "Hilandar Monastery, Slavonic MS 786, terminal notes",
+   "folio_note": "The catalogue transcribes five separated letters, R S M Z K, in the terminal notes. It separately records a date on 60a and the name Sofronius inside the back cover.",
+   "correspondents": "Unidentified writer",
+   "cls": "B",
+   "why": "Ohio State’s manuscript catalogue identifies this sequence as a cryptogram and transcribes it. The record gives no expansion. A sequence of initials is possible. The attribution to Sofronius applies to a neighbouring note and does not supply a reading.",
+   "status": "Searches for the five letters in Roman and Cyrillic transliteration and for the hymnal by number found no documented expansion. Its brevity limits identification without parallels.",
+   "verify": "Inspect the terminal notes for punctuation and compare the sequence with initials in contemporary Athonite chant books.",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 4,
+   "score_note": "Short catalogue transcription; original handwriting awaits inspection.",
+   "source": "Ohio State University Libraries, Neumatic (late Byzantine) cherubic hymns, 1889",
+   "links": [
+    {
+     "label": "Ohio State manuscript description and transcription",
+     "href": "https://search.library.osu.edu/permalink/01OHIOLINK_OSU/2g3e0k/alma991054257309708507"
+    },
+    {
+     "label": "Hilandar Research Library access",
+     "href": "https://library.osu.edu/hrl/research-support"
+    }
+   ],
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "Transcription available online. Consult the Hilandar Research Library microfilm for the original handwriting.",
+   "vetting": {
+    "date": "2026-11-22",
+    "by": "Codex (GPT-6), catalogue research",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "Ohio State University Libraries, OCLC 17655799, descriptive note at https://search.library.osu.edu/permalink/01OHIOLINK_OSU/2g3e0k/alma991054257309708507",
+     "extent": "The catalogue transcribes five separated letters, R S M Z K, in the terminal notes. It separately records a date on 60a and the name Sofronius inside the back cover.",
+     "cipher": "Ohio State’s manuscript catalogue identifies this sequence as a cryptogram and transcribes it. The record gives no expansion."
+    },
+    "prior_art": {
+     "decode": "The DECODE collection-name searches Hilandar and Chilandar gave zero rows for the cherubic hymnal.",
+     "tomokiyo": "No Hilandar 786 identification in the local Cryptiana index.",
+     "lasry": "No Lasry list entry for this Athonite hymn-book sequence under the collection name.",
+     "edition": "The Ohio State description transcribes the five-letter note without a reading.",
+     "literature": "Searches for the five letters in Roman and Cyrillic transliteration and for the hymnal by number found no documented expansion. Its brevity limits identification without parallels."
+    },
+    "key_check": "The record gives no expansion. A sequence of initials is possible. The attribution to Sofronius applies to a neighbouring note and does not supply a reading.",
+    "duplicates": "Checked the collection number, transcription and project ledgers. The inscribed hymnal is MS 786, shelf designation 805, distinct from the 1896 title-page signature in catalogue 3680.",
+    "searches": [
+     {
+      "query": "Hilandar 786 cherubic hymns R S M Z K cryptogram Sofronius 1889 Kalistrat decoded",
+      "result": "Searches for the five letters in Roman and Cyrillic transliteration and for the hymnal by number found no documented expansion. Its brevity limits identification without parallels."
+     },
+     {
+      "query": "Хиландар 786 херувике 1889 Софроније Р С М З К тајнопис запис",
+      "result": "No item-specific plaintext found for Hilandar Monastery, Slavonic MS 786, terminal notes."
+     },
+     {
+      "query": "Hilandar manuscript 786 neumes cryptogram music monogram 1889 study chant",
+      "result": "The record gives no expansion. A sequence of initials is possible. The attribution to Sofronius applies to a neighbouring note and does not supply a reading."
+     }
+    ]
+   },
+   "seen": "image",
+   "vetting_note": "Held as a lead (26 Nov 2026, review of PR #910): five separated letters (R S M Z K); the vetting itself says a sequence of initials is possible and that its brevity limits identification; too short to count as a target on its own (25 Nov vetting pass, lead 2903 precedent). Needs a longer text or a parallel before promotion.",
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
