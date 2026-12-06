@@ -116,6 +116,9 @@ We kiss Your Excellency's hands and humbly commend ourselves to your grace. From
 To my Most Illustrious and Most Excellent Lord and Most Worshipful Patron, the Lord Duke of Ferrara.
 
 ### Historical Identification of Persons, Places, and Events (February 1543)
+
+*Caveat: the bracketed identifications in the translation above and this section (Busseto summit, Crescenzi's cardinalate of 2 June 1542, the 1522-1526 arrangements, the grant of Cento by Alexander VI in 1502) are the contributor's background; no source for this page carries them and they were not checked.*
+
 - **Ercole II d'Este, Duke of Ferrara (1508-1559; r. 1534-1559):** Addressee; ruler of Ferrara, Modena, and Reggio, and holder of Cento and Pieve di Cento (granted to House of Este by Pope Alexander VI on Ercole I's daughter-in-law Lucrezia Borgia's marriage in 1502).
 - **Bonifacio Ruggieri and Alfonso Rossetto:** Este diplomatic envoys in Rome (body and cipher penned in Alfonso Rossetto's chancery hand, matching adjacent `Waller Ms it-01132` of 18 May 1542 from Bologna; co-signed by Ruggieri and Rossetto).
 - **Pope Paul III (Alessandro Farnese, r. 1534-1549) and Cardinal Alessandro Farnese (1520-1589):** In mid-February 1543 Paul III and his cardinal-nephew Alessandro Farnese were preparing the papal progress toward Bologna and northern Italy ahead of the summer 1543 Busseto summit with Emperor Charles V, leaving scant audience time for hydraulic litigation.
