@@ -198,8 +198,8 @@
  "outcome": {"validation": {"date": "2026-12-05", "model": "it-renaissance-only", "file": "validation.tsv", "tokens": 2175, "types": 70, "tokens_per_type": 31.07, "score": -2.325, "nulls": {"random keys": {"n": 200, "mean": -5.203, "sd": 0.425, "max": -4.1, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.378, "sd": 0.02, "max": -3.34, "z": 51.8, "p": 0.1429}}, "power": -2.782, "verdict": "pass", "notes": "claimed per-occurrence score -2.325; polyphony 0.0; 23 unread tokens left out; annealer on the real text from random keys reached -2.782"}, 
   "class": "read in part",
   "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Although simulated annealing (solve_sforza.c -> stageA_solver_key.txt) broke the homophonic alphabet on the Pass-1 cipher stream of c. 201r, c. 201r-v carries extensive interspersed clear Italian passages that anchor syntactic transitions and proper-name context across both faces, placing the target in the adjacent-plaintext category.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "PROVISIONAL (ruled 6 Dec 2026 by the maintainer's delegate, pending George Lasry): the key was rebuilt by simulated annealing (solve_sforza.c -> stageA_solver_key.txt) on the ciphertext of c. 201r with an Italian 5-gram model and checked on c. 201v. The clear Italian on the leaf was not given to the solver and is not a decipherment; no plaintext, existing key or sibling key was used (the clear passages served to correct the transcription). The contributor filed it as adjacent plaintext; that category needs plaintext used to recover the key, which did not happen here.",
   "contribution": [
    "transcription",
    "key recovered",

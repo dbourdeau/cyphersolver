@@ -67,6 +67,16 @@ The reconstructed table (`key_sforza1454.tsv`, `75` active signs across `2,189` 
 - `r2` vs `qu2` (`r.17 quelli`, `r.19–20 questi`, `r.25 squesti`, `r.39 questa`, plus standalone `r.05, r.06, r.07, r.30, r.42, r.52, v.13` vs `r.12, r.18, v.18`) - read: `qu2` = `qu` vs `r2` = `r`; checked: image, decode; `r2` on `v.18` also shows a long leftward foot, and on `r.17/r.19` the following `v`-glyph could alternatively form a compound, so all standalone `qu2` words (`[?che]`, `[?quelle]`, `[?questo]`) are marked as explicit holes in `reading.md`.
 - Retained Pass-1 anomalous glyph sequences (`r.07 traleeerafatiquellamassaritaaaoparera`, `r.20 quuanti`, `r.25 ad<24>defendeuoi`, `r.28 locanerscotato`, `r.38 noaainmss/uo`, `v.02 cheaaltri`, `v.03 odupate`, `v.07 resrpla`, `v.13 qule`, `v.27 iaermanllosro`) - read: retained verbatim in `c201r_c201v_transcription.txt` and `c201r_c201v_decryption.md` and marked `[?...]` / `[... N]` holes in `c201r_c201v_reading.md`; checked: image, decode; visible strokes on the scan are preserved rather than normalized silently.
 
+## Outcome category (ruling of 6 Dec 2026, provisional)
+
+The contributor filed `key recovered based on adjacent plaintext`; the open question was whether it fits. Ruled here (maintainer's delegate), pending
+George Lasry: **`key recovered from ciphertext-only`**. Reason: the key came from annealing on the cipher stream of c. 201r with an Italian 5-gram
+model and was checked on c. 201v; the clear Italian passages were not given to the solver and are not a decipherment (the leaf has none), and no
+plaintext, external key or sibling key was used (`docs/_methods.py`: ADJ_PT needs plaintext used to rebuild the key, CT needs none). The clear text only
+corrected the transcription (`uostra`, `Briuio`). Caveat: the nulls and several word signs were fixed by reading the result against sense, as in
+any ciphertext-only break. If Lasry holds that clear passages in the same letter that anchor syntax make it adjacent plaintext, change `outcome.method`
+back and rebuild; nothing else depends on it.
+
 ## Remaining gaps
 
 - Five graphic nomenclator monograms (`sav`, `fio`, `ven`, `ent1`, `ent2`; `14` occurrences = `24` hole words) - blocker: no-key-material; none is spelled out phonetically in the text (`sav`'s ducal rank is internally confirmed by `r.34 lo dicto Duca`, while Savoy, `Fiorentini`, and `Venetiani` rest on historical/contextual evidence and `ent1`/`ent2` remain open).
