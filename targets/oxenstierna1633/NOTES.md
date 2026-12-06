@@ -162,9 +162,8 @@ resolution, with enlargements of the cipher passage; they are not committed. Ste
 - **Result for R4339: nothing.** None of the five glossed signs is among its 37 open codes; `decode_r4339.txt`,
   `reading.md` and the counts stand (62 of 106 groups complete, 44 holes). R4339 stays decoded, not read, and the target
   not read. `scripts/decode_r4339.py --check` still passes; `key.tsv` is not changed (additions in
-  `key_additions_r4340_f32r.tsv`). `profile.json` is not changed either: its `outcome.gaps` still lists "R4340, pages
-  1-2", which is now closed, and the page `docs/oxenstierna1633.html` will want a re-read against these notes; both
-  are left to the maintainers.
+  `key_additions_r4340_f32r.tsv`). `profile.json` was brought up to this in the maintainer review of 6 Dec 2026 (the gap "R4340, pages 1-2" taken
+  out, a credit and the steps added); the page `docs/oxenstierna1633.html` will want a re-read against these notes.
 - **A side check of the 25 Nov gloss table.** The clear text of f. 32r names the matters that f. 32v puts in cipher: the
   bearer "Christoffer Hans von Bulow" (glossed run Bulow), the Archbishop's "otto arffuerlige ampter" (`164. 224` =
   otte ambter), and the errand that the Duke of Holstein "restituerar Erkiebispens insulam [?Femeren]" (`1831`, `2983`
