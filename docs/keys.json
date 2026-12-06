@@ -6025,7 +6025,7 @@
   },
   {
    "id": "k-oginski-card54",
-   "label": "The royal cabinet's key card N. 54 for Ogi\u0144ski at Vienna and Burzy\u0144ski in England and Holland, 1772 (AGAD ZbPop 454)",
+   "label": "The royal cabinet's key card N. 54 for Ogiński at Vienna and Burzyński in England and Holland, 1772 (AGAD ZbPop 454)",
    "kind": "archive key",
    "by": "the Polish royal cabinet",
    "year": 1772,
@@ -6033,7 +6033,7 @@
   },
   {
    "id": "k-oginski-plr-fr1",
-   "label": "Ogi\u0144ski's French p.l.r. code, Vienna 1772-1774 (KEY_FR_v1)",
+   "label": "Ogiński's French p.l.r. code, Vienna 1772-1774 (KEY_FR_v1)",
    "kind": "rebuilt here",
    "by": "Malcolm McBratney, with Claude agents",
    "year": 1772,
@@ -6078,6 +6078,22 @@
    "by": "impossiblebearclaw, with Gemini agents",
    "year": 1898,
    "note": "155 of 249 codes valued, 94 open; built from the receiving clerk's letters over the numerals of the interlined sheets and applied to six bare telegrams and to HPBK 533, 576 and 578. Holdout v2 validated, v1 and v3 not. targets/hpbk1896/impossiblebearclaw/key.tsv."
+  },
+  {
+   "id": "k-carpi1515",
+   "label": "Carpi's homophonic symbol cipher, 1515 working key (36 codes), rebuilt from the glosses of his letters of 1513-1515 and the pencil over 106r",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1515,
+   "note": "20 values from the interlinear glosses of the time on 33-2-3, 29-2-57 and 29-3-9 (frozen and stamped 28 Nov 2026; two held-out tests passed, 0.335 against a shuffled 99th percentile of 0.263, and 0.417 against 0.287), 12 from legible words of the later pencil decipherment over fol. 106r lines 9-10, and 4 inferred in this letter (the triangle with a stem, the plain cross, the flicked circle, the barred n). targets/carpi1515/key/KEY_carpi1515.tsv."
+  },
+  {
+   "id": "k-walder-carpi1513",
+   "label": "Walder's reconstruction of Carpi's 1513 cipher (Geheime Post, 2015, Abb. 1)",
+   "kind": "scholar's key",
+   "by": "Anton Walder",
+   "year": 1513,
+   "note": "Printed reconstruction from Carpi's letter of 1 June 1513 (RK Maximiliana 29-2-57); cited, not copied. Every value of the 1515 working key agrees with it as we read it, except z = s, the plain cross and the triangle with a stem."
   }
  ],
  "links": [
@@ -9920,6 +9936,24 @@
    "target": "hpbk1896",
    "how": "rebuilt from",
    "note": "built from the clerk's letters on 12 training sheets and refitted on all; 65.6% of words sure on 24 sheets, 62.6% on the six bare telegrams; holdout v2 validated, v1 and v3 not"
+  },
+  {
+   "key": "k-completevictory",
+   "target": "maury1864",
+   "how": "read unchanged",
+   "note": "applied to the five cipher groups with the key position carried across the clear words; all 34 letters re-encrypt; the same position and key also match 47 of the first 57 letters of Maury's telegram to Taylor of 22 Nov 1864"
+  },
+  {
+   "key": "k-carpi1515",
+   "target": "carpi1515",
+   "how": "rebuilt from",
+   "note": "271 of 295 words of the cipher passage read strictly (0.919); two frozen held-out tests on the 1513 letters passed, none covers the 1515 values from the pencil and from this letter"
+  },
+  {
+   "key": "k-walder-carpi1513",
+   "target": "carpi1515",
+   "how": "partial",
+   "note": "consulted after our gloss key was frozen: split the shape classes and identified the pictorial signs for the Pope, Venice and the King of Aragon(?); our values agree except z = s, the plain cross and the triangle with a stem"
   }
  ],
  "sources": [
@@ -11620,6 +11654,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-hpbk1896-systemb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-carpi1515"
   }
  ],
  "unlinked": {

@@ -15,6 +15,7 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Mobile, Alabama': [30.695, -88.040], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
     'Sanaa': [15.369, 44.191],  # hpbk1896: Yildiz Palace telegrams to the Yemen vilayet (seat at Sanaa)
     'Carillon': [43.842, -73.388],  # montcalm1758c: Montcalm at the camp of Fort Carillon (Ticonderoga), 1 Sep 1758
     'Eagle Pass': [28.709, -100.499],  # eaglepass1917: Mexican embassy, Washington, to the consul at Eagle Pass, Texas, 1917

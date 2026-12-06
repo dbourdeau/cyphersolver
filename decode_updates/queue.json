@@ -16703,6 +16703,26 @@
   },
   "hpbk1896": {
    "skip": "no DECODE record exists for these Koc University HPBK sheets (the profile and catalogue entries 2646, 2647, 2575, 2577 name none), so there is no status, metadata or sibling record to correct; the key table (impossiblebearclaw/key.tsv) and transcription (transcription_v1.txt) are in targets/hpbk1896/ and linked from the write-up, for DECODE if it ever opens records for the HPBK items"
+  },
+  "maury1864": {
+   "skip": "Not on DECODE: the telegram is the Rosenbach's (The telegraphic history of the Civil War, AMs 434/16), not a DECODE record, so there is nothing on DECODE to correct; the reading is on docs/maury1864.html and targets/maury1864/reading.md. A new record could be proposed with the key COMPLETEVICTORY if DECODE accepts the item."
+  },
+  "carpi1515": {
+   "writeup": "https://cyphersolver.com/carpi1515.html",
+   "key": {
+    "file": "targets/carpi1515/key/KEY_carpi1515.tsv",
+    "lang": "LA",
+    "how": "36-code working key rebuilt from the interlinear glosses of the time on Carpi's letters 33-2-3, 29-2-57 and 29-3-9, the later pencil over fol. 106r lines 9-10 of this letter and four values inferred here; two frozen, time-stamped held-out tests on the 1513 letters passed"
+   },
+   "cite": "A. Walder, 'Der letzte Ritter als erster Verschluesseler im Reich', in Rous and Mulsow (eds.), Geheime Post (Duncker & Humblot, 2015), pp. 121-136 (reconstruction of the same cipher from the letter of 1 June 1513, used for the pictorial signs)",
+   "fields": {},
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "HHStA Wien, Reichskanzlei, Maximiliana 34-1-41 (AIS ID 4661947), fol. 106-111",
+     "what": "Alberto Pio da Carpi (Rome) to Maximilian I, 31 Aug 1515, Latin, with a homophonic symbol cipher on fol. 106r l. 9 to fol. 106v l. 13 and no decipherment of the time (a later pencil covers 106r ll. 9-10). Not on DECODE (lead 886: five sibling letters of 1513-1515 carry glosses of the time, 29-2-50, 29-2-57, 29-2-94, 29-3-9, 33-2-3, all in the same series). Read in part with the key above: 271 of 295 words (0.919); reading targets/carpi1515/reading/reading_carpi1515.md, translation targets/carpi1515/translation/34-1-41.md, transcription targets/carpi1515/transcription/106r_settled.tsv and 106v_settled.tsv. Suggested as a new DECODE record, with the five sibling letters as records of their own (the glosses are the source of the key)."
+    }
+   ]
   }
  }
 }

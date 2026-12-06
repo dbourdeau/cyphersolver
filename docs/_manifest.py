@@ -1543,6 +1543,11 @@ PAGES = [
          blurb='Three letters wholly in a nomenclator of homophones and three-letter code groups. The key was recovered by aligning two sibling letters with the clerk&rsquo;s decipherment filed after them, then applied to the three; 96.5% of their tokens have a value. Julius II&rsquo;s cardinals, Ravenna, the Sforza restoration and spiritual war on Louis XII. The 1515 letter is in another system and has its own page.',
          quote='&ldquo;las cosas de guerra es muy peligroso [&hellip;] los que estan absentes della; que siempre se ha de remitir a los que las tienen presentes&rdquo;',
          rights='Manuscript images: Archivo Hist&oacute;rico Nacional (PARES)'),
+    dict(slug='carpi1515', label='Carpi to Maximilian I 1515', year='1515', footer_date='December 2026', y=1515.66, place='Rome &rarr; the imperial court', st='partial', stt='key from adjacent plaintext, partial',
+         title='Alberto Pio da Carpi to Maximilian I, Rome, 31 August 1515',
+         blurb='Carpi&rsquo;s report from Rome on Leo X&rsquo;s delay in publishing the league against France, in a homophonic symbol cipher with no decipherment of the time. A key rebuilt from the glosses of his letters of 1513&ndash;15 passed two frozen, time-stamped held-out tests and reads 271 of the 295 words of the passage (0.919), in Latin. The Pope fears the French and doubts the Swiss, so he pays in secret rather than declare himself. No person has checked the signs.',
+         quote='&ldquo;timidior tamen ac cautior esse videtur quam par sit&rdquo;',
+         rights='Haus-, Hof- und Staatsarchiv, Vienna (images not reproduced); transcription, key and reading by Andrew Beling with AI agents (PR #1327)'),
     dict(slug='vich1515', label='Vich 1515', year='1515', y=1515.82, place='Pedrezuela &rarr; Rome', st='stuck', stt='key recovered, not read',
          title='Ferdinand the Catholic to Jer&oacute;nimo de Vich, Pedrezuela, 1515',
          blurb='Ferdinand&rsquo;s letter of 26 October 1515 to his ambassador at Rome, almost all in cipher and with no decipherment (AHN Estado 8715 N.73). It is not in the 1511&ndash;12 nomenclator but in a code of three-letter groups and signs that no deciphered letter shares. Transcribed in full, 3,177 tokens. Michael Brackx recovered its symbol alphabet from the ciphertext alone: the code groups stand for syllables inside spelled words as well as for words. A printed quotation of the letter then confirmed a long stretch; it is still decoded, not read.',
@@ -2691,6 +2696,11 @@ PAGES = [
          blurb='Twenty-one entries of a young Ohioan&rsquo;s diary, 25 June &ndash; 16 September 1864, in a code where the figures 1&ndash;9 stand for a e i o u l m n r and every other letter is plain. Andrew Beling, with AI agents, had the scans from the Clements Library transcribed twice, blind, and recovered the nine values from the ciphertext alone; a key recovered from the June&ndash;July entries read those of August&ndash;September (held-out test, passed). 819 of 828 coded words are read; nine names or single words are doubtful. The Clements Library blog had published the system and seven values from his letters in 2018, not the diary. He courts Hattie, goes to Massillon on the Fourth of July and notes that the National Guards return from the war. No person has checked the reading.',
          quote='&ldquo;National Guards return from the war&rdquo;',
          rights='Scans supplied by the William L. Clements Library, University of Michigan (not reproduced)'),
+    dict(slug='maury1864', label='Maury to Beauregard 1864', year='1864', footer_date='December 2026', y=1864.87, place='Mobile &rarr; Tuscumbia', st='solved', stt='key matched',
+         title='Maury to Beauregard, 13 November 1864',
+         blurb='A Confederate telegram of 13 November 1864 with five cipher groups in a Vigen&egrave;re. The known Confederate keyword COMPLETEVICTORY gives SIGNAL CORPS, CYPHER, KEYWORD, AND, SIGNALS, and all 34 letters re-encrypt exactly: a Signal Corps member who knew the cypher and signals had gone into Memphis on sick leave. Beauregard had relayed the sense on 14 November, and the museum had published a transcription, so this is a check and a correction of three letters, not a first reading.',
+         quote='&ldquo;He knows the cypher key word and signals.&rdquo;',
+         rights='The Rosenbach (image not reproduced); transcription, replay and checks by Andrew Beling with AI agents'),
     dict(slug='becker1865', footer_date='December 2026', label='Schoolgirls&rsquo; club statutes 1865', year='1865', y=1865.0, place='Darmstadt (Stadtarchiv)', st='solved', stt='key from the ciphertext',
          title='Statutes of a schoolgirls&rsquo; club, Darmstadt, 1865',
          blurb='Catalogued as a letter in Geheimschrift, the sheet is the playful statutes of a schoolgirls&rsquo; club, signed by seven members. Brice Dudout, with Claude agents, recovered the private sign alphabet from the ciphertext, froze the key and measured it once on a held-out passage (0.8533 against 0.4348 for the best of 200 controls). 101 of 106 words are sure (95.3%); the five others are slips of the writer&rsquo;s pen. The photographs are not reproduced.',
@@ -4232,3 +4242,5 @@ IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 8: clear recipe text with the cipher runs of the soporific of henbane', 'Biblioth&egrave;que nationale de France, Arabe 2562 f. 54r (Gallica btv1b100375395 view f56, left page), via the BnF IIIF service')
 IMAGES['fourquevaux1568'] = None
+IMAGES['maury1864'] = None
+IMAGES['carpi1515'] = None
