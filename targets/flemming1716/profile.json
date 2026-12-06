@@ -706,13 +706,15 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-06",
-    "note": "Andrew Beling, with AI agents: second alphabet completed (111-126), frozen held-out test (0.915), and the readings of seven 1716 letters and enclosures from Loc. 00695/03-04."
+    "note": "Andrew Beling, with AI agents: second alphabet completed (111-126), frozen held-out test (0.915), and the readings of seven 1716 letters and enclosures from Loc. 00695/03-04.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1328"
    },
    {
     "who": "ajbeling",
     "role": "transcription",
     "date": "2026-12-05",
-    "note": "Andrew Beling, with AI agents: two transcriptions of every passage read, settled on the images."
+    "note": "Andrew Beling, with AI agents: two transcriptions of every passage read, settled on the images.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1328"
    }
   ],
   "gaps": [
@@ -768,7 +770,14 @@
     "cipher_words": 99,
     "holes": 15,
     "cipher_markup": "⟦⟧",
-    "summary": "Manteuffel reports a stormy interview at the Prussian court: the Prussian side has changed its old maxims since Frederick William came to the throne and has alienated the Poles; he kept his composure although the conversation left him 'as cold as ice and trembling hand and foot'."
+    "summary": "Manteuffel reports a stormy interview at the Prussian court: the Prussian side has changed its old maxims since Frederick William came to the throne and has alienated the Poles; he kept his composure although the conversation left him 'as cold as ice and trembling hand and foot'.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Training letter (the second alphabet was completed from it, so not a test). Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Run 3 breaks off and some party names remain numbers."
+    }
    },
    {
     "doc": "03-0313",
@@ -785,7 +794,14 @@
     "cipher_words": 54,
     "holes": 11,
     "cipher_markup": "⟦⟧",
-    "summary": "Loss reports from Copenhagen that the Czar would not take up the proposal to engage the King of Prussia for the congress of Lublin, fearing Prussia would sell its help too dearly, at the price of a piece of Poland."
+    "summary": "Loss reports from Copenhagen that the Czar would not take up the proposal to engage the King of Prussia for the congress of Lublin, fearing Prussia would sell its help too dearly, at the price of a piece of Poland.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Frozen held-out test passage. Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. The last word runs off the page and the person approached is code 279 (the Czar, inferred)."
+    }
    },
    {
     "doc": "03-0331",
@@ -802,7 +818,14 @@
     "cipher_words": 93,
     "holes": 28,
     "cipher_markup": "⟦⟧",
-    "summary": "The same letter enciphered afresh; it continues: once in Poland with troops the King of Prussia might go too far and be hard to get out; the Czar has not declared himself."
+    "summary": "The same letter enciphered afresh; it continues: once in Poland with troops the King of Prussia might go too far and be hard to get out; the Czar has not declared himself.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Second, separately enciphered copy of the same letter; it decodes to the same French as the first copy (the author's collation, about 185 of 207 characters recurring). Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person."
+    }
    },
    {
     "doc": "03-0137",
@@ -819,7 +842,14 @@
     "cipher_words": 84,
     "holes": 8,
     "cipher_markup": "⟦⟧",
-    "summary": "On Ilgen's project and the conduct of the King of Prussia; the Queen of Prussia asked Manteuffel to find a way to bring the King back from his errors; talks with the Emperor's envoy Count Virmond."
+    "summary": "On Ilgen's project and the conduct of the King of Prussia; the Queen of Prussia asked Manteuffel to find a way to bring the King back from his errors; talks with the Emperor's envoy Count Virmond.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Several named parties remain numbers (175, 176)."
+    }
    },
    {
     "doc": "03-0137",
@@ -837,7 +867,14 @@
     "holes": 73,
     "cipher_markup": "⟦⟧",
     "summary": "Ilgen wants a private letter of exhortation from Augustus, drafted secretly in Berlin, to bring Frederick William round; Frederick William's answer to his council on the Römermonate, quoted in German ('Ich bin König und will mich von keinem [Kaiser] scheren lassen ... nicht einen Thaler'); Prussia has taken no measures; Ilgen's secret project would give Saxony peace with Sweden without making it.",
-    "note": "Run 4 is German (the King of Prussia's words)."
+    "note": "Run 4 is German (the King of Prussia's words).",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. The German quotation of the king's answer is intelligible; the verb after 'Ich sch-' is broken and the official addressed is a code."
+    }
    },
    {
     "doc": "03-0147",
@@ -854,7 +891,14 @@
     "cipher_words": 79,
     "holes": 14,
     "cipher_markup": "⟦⟧",
-    "summary": "Whether the Danish-Russian landing in Scania succeeds or fails, Denmark and the Czar will make their own peace at the King of Prussia's expense, and the Russian army returning home may cross Prussian territory."
+    "summary": "Whether the Danish-Russian landing in Scania succeeds or fails, Denmark and the Czar will make their own peace at the King of Prussia's expense, and the Russian army returning home may cross Prussian territory.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Success and failure alternatives of the Scanian landing read in consecutive clauses; several actors are still codes and two groups stay unsettled."
+    }
    },
    {
     "doc": "04-0096",
@@ -871,7 +915,14 @@
     "cipher_words": 81,
     "holes": 29,
     "cipher_markup": "⟦⟧",
-    "summary": "The Czar approves all his ambassador has done to bring the confederates to peace, orders the general to follow the ambassador, and sends orders to Petersburg, Smolensk and Riga to send troops at the ambassador's first request."
+    "summary": "The Czar approves all his ambassador has done to bring the confederates to peace, orders the general to follow the ambassador, and sends orders to Petersburg, Smolensk and Riga to send troops at the ambassador's first request.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Passage that missed its frozen bar (0.849 against 0.85). Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. The text still reads as continuous French; the governor clause is damaged and two groups stay unsettled."
+    }
    },
    {
     "doc": "04-0248",
@@ -888,7 +939,14 @@
     "cipher_words": 90,
     "holes": 36,
     "cipher_markup": "⟦⟧",
-    "summary": "Arguments that Rügen and Stralsund belong to the allies, that the Czar is as much Saxony's ally as Denmark's, and that the Danes, leaving the league, should lose its advantages; the Czar wants to keep an army corps in Germany, not all in Mecklenburg."
+    "summary": "Arguments that Rügen and Stralsund belong to the allies, that the Czar is as much Saxony's ally as Denmark's, and that the Danes, leaving the league, should lose its advantages; the Czar wants to keep an army corps in Germany, not all in Mecklenburg.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. The numbered propositions contain unidentified name codes and broken words; three groups stay unsettled."
+    }
    },
    {
     "doc": "03-0065",
@@ -913,7 +971,14 @@
     "language": "fr",
     "state": "read in part",
     "summary": "Ilgen’s proposal for ending the war, Danish plans for Scania, the rights of the dowager duchess of Courland, and Russian troops in Poland. The parallel text identifies several word codes.",
-    "note": "First and revised image readings are both preserved. See may/28/WITNESSES.md for the subsequently matched contemporary clear dispatch."
+    "note": "First and revised image readings are both preserved. See may/28/WITNESSES.md for the subsequently matched contemporary clear dispatch.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Selected cipher runs, no counted word share; first and revised image readings are both kept. Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Single AI reader; the May parallel clear supplies several names (Courlande)."
+    }
    },
    {
     "doc": "03-0082",
@@ -925,7 +990,14 @@
     "language": "fr",
     "state": "read in part",
     "summary": "The Danes and Scania, Russian troops in Poland, Mecklenburg and Holstein, and the reported negotiation of Stakelberg.",
-    "note": "The facing evidence is contemporary dispatch 13 at ff.55r–56v. French and English cover the affected sentences. Physical count 218. The Holstein group and one overwritten group remain uncertain."
+    "note": "The facing evidence is contemporary dispatch 13 at ff.55r–56v. French and English cover the affected sentences. Physical count 218. The Holstein group and one overwritten group remain uncertain.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Selected passages with the contemporary clear dispatch alongside (Holstein, the Russians, Rottembourg matched from the parallel). Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Single AI reader; no counted word share."
+    }
    },
    {
     "doc": "03-0202",
@@ -941,7 +1013,14 @@
     "state": "read in part",
     "summary": "Berlin agenda for discussions with Ilgen, the return of a possession by the Prussian king’s father, and provision for his uncle Albert’s family. Elbing is a contextual identification. The May parallels give Courland twice for 160.",
     "note": "16 selected runs on three sides, read by one AI reader before seeing the other July readings. Clear context and contemporary annotations accompany the groups. French passages and an English account are given together in the reading.",
-    "translation": "july/10/reading.md"
+    "translation": "july/10/reading.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Numbered agenda items, selective transcription, no counted word share. Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Single AI reader; the identification of Elbing rests on context."
+    }
    },
    {
     "doc": "03-0204",
@@ -999,7 +1078,14 @@
     "state": "read in part",
     "summary": "Ilgen discusses the Prussian king’s Polish policy, Pomeranian claims, Scania, and proposals to send troops into Poland.",
     "note": "22 cipher-bearing pages. A second AI reader agreed on 141 of 144 selected groups on f.160v. Cancellations and several spellings remain uncertain. French passages and an English account are given together in the reading.",
-    "translation": "july/18/reading.md"
+    "translation": "july/18/reading.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Selected pages of the 18 July dispatch; a second image reader agreed on 141 of 144 sampled groups. Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. The city coded 424 and the sense of the devastation passage are open; no counted word share."
+    }
    },
    {
     "doc": "03-0216",
@@ -1031,7 +1117,14 @@
     "state": "read in part",
     "summary": "Manteuffel reports British court gossip involving father and son, Argyll and Schulenburg. In clear French he announces an enclosure containing a new cipher.",
     "note": "Selected runs on nine pages. A blind second AI reader agreed on 51 of 53 sampled groups on f.174r. The rest have one reader. French passages and an English account are given together in the reading.",
-    "translation": "july/19-1/reading.md"
+    "translation": "july/19-1/reading.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Selected pages; a second image reader agreed on 51 of 53 sampled groups. Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Several court figures remain coded; no counted word share."
+    }
    },
    {
     "doc": "03-0222",
@@ -1051,7 +1144,36 @@
     "state": "read in part",
     "summary": "Ilgen discusses entry of Prussian troops into Poland, the Lublin congress and the announced armistice.",
     "note": "Selected runs on three pages. Single AI reader. The Latin fragment on f.179r has a contemporary annotation and remains incomplete. French passages and an English account are given together in the reading.",
-    "translation": "july/19-2/reading.md"
+    "translation": "july/19-2/reading.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Selected runs on three pages; a contemporary annotation supplies part of a Latin passage that remains incomplete. Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. Single AI reader; no counted word share."
+    }
+   },
+   {
+    "doc": "04-0164",
+    "label": "15 Sept 1716, Loss to the Saxon court (copy enclosed with Manteuffel's letter of 22 Sept), Loc. 00695/04 f. 133r-v",
+    "transcription": [
+     "september/COLLATED.tsv",
+     "september/BLIND.tsv"
+    ],
+    "decryption": "september/RAW_REPLAY.txt",
+    "reading": "september/READING.md",
+    "translation": "september/READING.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Loss reports from Copenhagen that the Czar's generals advised against the proposed landing in Scania so late in the season, and that a frigate was sent to General Repnin with orders to keep his division in Mecklenburg, though it was already at sea; Whitworth's dispatch of 11/22 September attributes the same intelligence to Loss.",
+    "note": "Two independent transcriptions (601 active groups, 584 preferred values agree); raw frozen dictionary coverage 413 of 456 letters (0.9057) against a best of 1,000 shuffled keys of 0.6853, a retrospective comparison. No counted word share: not in scripts/count.py.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as French sentences against september/READING.md: the edited reading of the report on the generals' written opinions and the order to Repnin is coherent and agrees with Whitworth's account quoted from Gillam (not checked here against the British folios). Grade B: opening, a minister's name and several high numbers are uncertain; no counted word share; no person has checked the transcription."
+    }
    }
   ],
   "key_file": [
