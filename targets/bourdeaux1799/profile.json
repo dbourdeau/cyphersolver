@@ -183,10 +183,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.09,
-  "fraction_read_method": "estimated",
+  "fraction_read": 0.224,
+  "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Re-measured in review round 10: of the 15 sure words in reading-0224R.md section 5, 9 rest on codes proposed by the Fable API (key.tsv source fable-HIGH: zyn, met, geschreven, ik, dezelve, te, ter, van, der). Under the project rule (independent AI readings count as probable, never sure) only about 6 of about 67 word units are sure (houden, de x2, troupes, ook, sterk), about 9 %. The contributor's figure, 22 %, counts the Fable-HIGH codes as sure. The 95 % rule is not met either way.",
+  "fraction_read_source": "Counted 6 Dec 2026 from reading-0224R.md section 2 (bold = sure, braces = probable, brackets = restored, angle brackets = unresolved; punctuation marks not counted): 15 sure words of 67 word units = 0.224. All 15 are values of the key (key.tsv) that also stand with the same value in validation/TABLE-entrainement-v3.tsv (aligned from the clear copies, rule H): 6 labelled v3 in key.tsv (houden, de x2, troupes, ook, sterk) and 9 labelled fable-HIGH (zyn, met, geschreven, ik, dezelve, te, ter, van, der). Fable-only codes (-grond-) and probable words are holes (19 Nov 2026 rule). The 95 percent bar is not met.",
   "first_break": false,
   "verification": [
    "independent clear copy",
@@ -231,7 +231,7 @@
     "clear_markup": "{}",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.09,
+    "read_share": 0.22,
     "summary": "A short letter marked Confidentieel. The first 36 groups read as a notice that the two inner faces are written with lemon juice and that the reader should hold them to the heat; the rest is said to be without value. The second part builds no sentence. This fits the neighbouring scan 0225 (a letter in French in lemon ink) but that link is a hypothesis.",
     "note": "15 sure words of about 67 (0.22): partial reading, not a claim of reading.",
     "reading_review": {
@@ -240,7 +240,7 @@
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-04",
-     "note": "reading-0224R.md read as Dutch against the key: the first part is coherent, the second part is only isolated words. Grade B: read in part at about 22 %, key validated barely on one letter, no person has checked it. Recorded by the preparing agent; not independent. Review round 10: read_share lowered to 0.09, the sure words that rest on Fable-HIGH codes counted as probable."
+     "note": "reading-0224R.md read as Dutch against the key: the first part is coherent, the second part is only isolated words. Grade B: read in part at about 22 %, key validated barely on one letter, no person has checked it. Recorded by the preparing agent; not independent. Review round 10 lowered read_share to 0.09 counting the Fable-HIGH labelled codes as probable; ruled 6 Dec 2026 that the nine codes also stand in the aligned v3 table, so read_share is 0.22."
     }
    }
   ],
