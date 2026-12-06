@@ -1407,6 +1407,15 @@
       ],
       "result": "partial",
       "what": "Image pass of pp.188-207 (protocol img_pass/PROTOCOL_IMG_v1.0.md committed before any strip was viewed; Wellcome IIIF scans fetched politely, FETCH_LOG.txt; strips at scale 0.62; labels known, so not blind; verdicts by exception). 231 queried signs (195 doubt-marked, 36 #): 141 confirmed, 89 undecided, 1 not seen, 0 corrected; no letter supplied or corrected, so nothing new becomes a hole under the 19 Nov rule beyond the existing marks. Recount over 1,682 decode words: plain 1,370, confirmed-doubt only 127, ARW-only 125, hole 60: strict 81.5%, 89.0% with confirmed doubts accepted; 96.4% only if the unconfirmed de/g call were accepted, which it is not. Entries stay decoded, not read. Files: img_pass/RESULT_IMG.md, IMAGE_CHECK_Q.tsv, wordcounts_decode.json."
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "result": "partial",
+      "what": "Joint blind k test (JointK) and SIGNCHECK files, PR #1326 (McBratney, #1023 declaration 7446849941, result 7447685417): the 21 batch O KCHECK crops and the 20 SIGNCHECK k crops with 42 and 18 controls, re-saved and renumbered in one set, three fresh label-blind AI judges, verdict 2 of 3. Every judge 101/101: O 21/21 k (need 17), g controls 12/12; W 20/20 k (need 16), controls 18/18; easy gate 30/30. Under the pre-registered rule batch O is restored to 801/832 = 96.27% (need 791), the F to P4 k words are credited back, P4 (844, need 846) and G (811, need 815) still fail. Maintainer review (round 17): 175 manifest entries re-hashed over the committed files (0 mismatches), the sealed id-map hash matches, counts recomputed from the answer files and agree; word recounts and the scorer of SIGNCHECK were not re-run. Class unchanged: the twelve batch entries stay decoded, not read; whether batch O moves is for the maintainers. Files: jointk_6Dec2026/."
     }
   ],
   "outcome": {
