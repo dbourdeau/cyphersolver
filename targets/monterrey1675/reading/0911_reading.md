@@ -1,6 +1,24 @@
 # 0911: Monterrey to Villahermosa, Madrid, 11 September 1675 (Mss/2410 ff. 127r-128r, images 127 right, 128 left, 128 right)
 
-Draft reading by an AI agent (Claude Opus 5.5), 6 Dec 2026. No person has checked it. Input: two blind transcriptions (`transcription/raw/0911_cipher_RC.tsv`, pivot, and `transcription/raw/0911_cipher_RD.tsv`), settled on the image (`transcription/0911_settle_decisions.tsv`) and frozen (FreeTSA 6 Dec 2026 02:15:09 UTC) before any decode; decoded with key v2 unchanged (`key.tsv` = `verification/key_v2.tsv`) into `decryption/0911.txt`; per-group table `0911_aligned_keyv2.tsv`. No translation of the time was seen: every word below rests on key v2. Applying a frozen key unchanged to a new letter is a decode share, not a held-out test.
+## Reading from the contemporary copy
+
+127R16–128L22 (clear witness 115r–115v).
+
+> se vista el Príncipe de Orange de emulación y llevado de la gloria salga de la pesadez de su fría naturaleza, considerando el borrón con que quedará en el mundo si le viesen en una oportunidad tan dispuesta a los mayores progressos y tan asistido con los movimientos de los Aliados, menos ardiente de lo que correspondía al beneficio de la causa común. Y como cae sobre mojado, no sé si sus políticas se afianzan mejor por otro camino, que pudieran lograrse virtualmente por el de la razón. Y yo sé que en Holanda le miran suspensos los ánimos sus contenencias, pero en fin ya que V.E. no consiga el mayor bien en los efectos, logra[...] lo menos el que nadie le culpe y que todos l[e] lastimen en lo que padece, así en las passiones [del] ánimo como los afanes del cuerpo, aunque ninguno con más fundamento que yo, por lo que conoz[co] los batideros de essa irremediable monstru[...] y de esta más intolerable lentitud, sobre q[ue] no discurro por no afligir a V.E. con nuevas espresiones de lo que tan a costa suya y de to[dos] está esperimentando. Parece que voy logrando no salir de Madrid, si algún intempestivo [ac]cidente no atreue, sea la buena disposició[n] en que esto queda.
+
+128R4–9 (clear witness 115v).
+
+> que ya sabe V.E. no había otr[o] de más actividad y vigilancia para aqu[ella] guerra; en fin, esto está en punto menos [que] rendido a la miserable fatalidad de nuest[ras] disposiciones, en que Dios nos castiga por nuest[ras] propias manos.
+
+128R12–13 (clear witness 116r).
+
+> tan ayrosos como se deja considerar.
+
+The spelling above is lightly normalized. Brackets mark supplied or lost letters. The [line-by-line transcription](../witnesses/0911.txt) preserves the manuscript line breaks. [Manuscript image](https://bnedigital.bne.es/bd/es/viewer?id=c8c4fef0-4231-43f0-9270-c8a6f84a4215&page=120) · [Comparison and code groups](../witnesses/README.md)
+
+## Earlier key-based reconstruction
+
+Draft reading by an AI agent, 6 Dec 2026. No person has checked it. Input: two blind transcriptions (`transcription/raw/0911_cipher_RC.tsv`, pivot, and `transcription/raw/0911_cipher_RD.tsv`), settled on the image (`transcription/0911_settle_decisions.tsv`) and frozen (FreeTSA 6 Dec 2026 02:15:09 UTC) before any decode; decoded with key v2 unchanged (`key.tsv` = `verification/key_v2.tsv`) into `decryption/0911.txt`; per-group table `0911_aligned_keyv2.tsv`. The readers had not seen the contemporary copy when preparing the reconstruction below. Applying a frozen key unchanged to a new letter is a decode share, not a held-out test.
 
 | groups | in key (settled) | not in key | strict words | words with a departure | unread stretches |
 |---|---|---|---|---|---|
@@ -8,7 +26,7 @@ Draft reading by an AI agent (Claude Opus 5.5), 6 Dec 2026. No person has checke
 
 Conventions as in `0814_reading.md`: plain words = settled groups with key values unchanged, joined into words by the reader; «word»[...] = word with a departure: `disp` (readers differ; c = reader C, d = reader D; which was chosen), `emend` (a key value changed, with the reason), `supplied` (a value for a code not in the key, or a letter, from context); `[?: ...]` = unread. Word division and spelling are the reader's. The last group of most lines of 128 left is cut at the gutter: the visible group is decoded, and the lost remainder is one unread stretch per line.
 
-## Text
+## Key-v2 reading as originally scored
 
 {clear, 127R l1-16: Celebro con todo alborozo las nuevas de la salud de V.E. ... y como tengo escrito à V.E. no ay en mi estimacion otro argumento para que esto sea assi, sino es que}
 
@@ -98,5 +116,5 @@ Conventions as in `0814_reading.md`: plain words = settled groups with key value
 
 {clear, 128R l14-25: Yo soy siempre tan de V.E. como pide mi obligacion ... (in his own hand) perdone suplico me defienda de don Gaspar del Vaux ... de V.E. hasta morir. El Conde de Monterrey}
 
-## Sense (draft)
+## Sense inferred before comparison with the copy
 After the clear opening (congratulations on the successes in Germany; Monterrey wishes fortune would favour the Netherlands as it does elsewhere), the cipher says that this can only happen if the Prince of Orange (?) is moved by emulation and, led by glory, comes out of the slowness of his nature; it would be a stain on him before the world if he were seen to let pass so good an opportunity for great progress, with the allies' movements less ardent than the common cause required. On 128 left (gutter losses, many unread stretches): it rains on wet ground; in Holland they are watching; observing their intentions; the passions and the troubles of the body; nothing is reasoned further. On 128 right: the Viceroyalty of Catalonia went to the Marquis of Cerralbo, "who already knows there was no one of more activity and vigilance"; in short, this is a point little short of surrendering to the miserable fatality of our dispositions, in which our own hands punish us; San Germán and Pantoja come to court as triumphant as [the post] allows. Firm words: Orange (?), emulacion, gloria, naturaleza, oportunidad, mayores progresos, aliados, causa comun, Olanda, actividad y vigilancia, miserable fatalidad, nuestras propias manos.

@@ -1,6 +1,20 @@
 # 1009: Monterrey to Villahermosa, Madrid, 9 October 1675 (Mss/2410 ff. 233r-234r, images 233 right, 234 left, 234 right)
 
-Draft reading by an AI agent (Claude Opus 5.5), 6 Dec 2026. No person has checked it. Input: two blind transcriptions (`transcription/raw/1009_cipher_RC.tsv`, pivot, and `transcription/raw/1009_cipher_RD.tsv`), settled on the image (`transcription/1009_settle_decisions.tsv`) and frozen (FreeTSA 6 Dec 2026 02:15:09 UTC) before any decode; decoded with key v2 unchanged (`key.tsv` = `verification/key_v2.tsv`) into `decryption/1009.txt`; per-group table `1009_aligned_keyv2.tsv`. No translation of the time was seen: every word below rests on key v2. Applying a frozen key unchanged to a new letter is a decode share, not a held-out test. (Not to be confused with the Constable's letter of the same date, `targets/condestable1675`, Mss/2410 ff. 217r-219r.)
+## Reading from the contemporary copy
+
+233R14–234L2 (clear witness 221r–221v).
+
+> pues no sólo con fuerzas iguales, pero con un tercio menos que tuviese el enemigo es bastante embarazo para no poder ejecutar ninguna, y es bien de creer que en cualquier empeño en que V.E. y el Príncipe de Orange se pongan los ha de ir a buscar. Y así debe debe premeditarse mucho y con anticipación la calidad de unas y otras tropas, como V.E. lo hace, y dejar que el Príncipe vaya a Liexa o a la parte donde juzgare, pues habiendo de ser lo que él quisiere como no l[o] dudo, nada es peor que no hacer nada. A lo me[…] malo es hacer algo como no emprenda cosas que podamos exponer la pérdida de un reduc[…].
+
+234L6–23 (clear witness 221v).
+
+> la planta que siempre me hace de esas disposiciones, pues con ellas se hace aquí la cama a los accidentes sin permitir que se ceben en discursos alegres, cuando no hay apariencia de que se pueda pensar en ello, pues tanto más se melancolizan cuando ven el desengaño, así a algún buen suceso es mayor el alboroto y le estiman más cuanto fue menos esperado. Esta es una política muy necesaria en Madrid, y mientras V.E. no la desaprobare y me advirtiere otra cosa la seguiré en las conversaciones que se ofrecen dentro y fuer[a] del cuarto del Rey.
+
+The spelling above is lightly normalized. Brackets mark supplied or lost letters. The [line-by-line transcription](../witnesses/1009.txt) preserves the manuscript line breaks. [Manuscript image](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=221) · [Comparison and code groups](../witnesses/README.md)
+
+## Earlier key-based reconstruction
+
+Draft reading by an AI agent, 6 Dec 2026. No person has checked it. Input: two blind transcriptions (`transcription/raw/1009_cipher_RC.tsv`, pivot, and `transcription/raw/1009_cipher_RD.tsv`), settled on the image (`transcription/1009_settle_decisions.tsv`) and frozen (FreeTSA 6 Dec 2026 02:15:09 UTC) before any decode; decoded with key v2 unchanged (`key.tsv` = `verification/key_v2.tsv`) into `decryption/1009.txt`; per-group table `1009_aligned_keyv2.tsv`. The readers had not seen the contemporary copy when preparing the reconstruction below. Applying a frozen key unchanged to a new letter is a decode share, not a held-out test. (Not to be confused with the Constable's letter of the same date, `targets/condestable1675`, Mss/2410 ff. 217r-219r.)
 
 | groups | in key (settled) | not in key | strict words | words with a departure | unread stretches |
 |---|---|---|---|---|---|
@@ -8,7 +22,7 @@ Draft reading by an AI agent (Claude Opus 5.5), 6 Dec 2026. No person has checke
 
 Conventions as in `0814_reading.md` (c = reader C, d = reader D). The last group of most lines of 234 left is cut at the gutter: the visible group is decoded, and the lost remainder is one unread stretch per line.
 
-## Text
+## Key-v2 reading as originally scored
 
 {clear, 233R l1-14: De 18 del passado es la Carta con que me hallo de V.E. ... Aqui se ha estrañado como es razon el proceder de Franceses en Treveris ... No tiene V.E. que decirme nada sobre las operaciones de esse Ex.to}
 
@@ -84,5 +98,5 @@ Conventions as in `0814_reading.md` (c = reader C, d = reader D). The last group
 
 {clear, 234L l24-234R l11: La Armada de Holanda ha llegado à Cadiz, y dicen proseguira luego su Navegacion para Cataluña ... El Conde de Monterrey}
 
-## Sense (draft)
+## Sense inferred before comparison with the copy
 After the clear opening (the French conduct at Trier; Villahermosa need tell him nothing of the operations of his army), the cipher says that it is not only [...], but that it is to be feared the enemy may be left unable to execute anything; that it is to be believed that [...] the Prince (?) of Orange will set out and they must go to look for him; that much must be planned in advance, with the quality of both armies' troops, as he does; that the Prince should be left to go where he pleases, since [...] he will be what he wants; and, as Monterrey does not doubt, nothing is worse than doing nothing, and the least bad is to do something, as long as one does not undertake things in which we may risk the loss of a redoubt. After the clear passage (his affection; these unsubstantial warnings): thanks for the disposition he always shows him; preparing the ground against accidents without letting them feed into speculation; melancholy; the disappointment; the joy is greater when the event is less expected; a very necessary policy; while Villahermosa does not disapprove of it and does not advise otherwise, he will follow it in the conversations held inside and outside the King's chamber (?). Firm words: tubiesse, executar, Orange (?), buscar, premeditarse, anticipacion, tropas, nada es peor, perdida de un reduto, accidentes, desengaño, alborozo, politica muy necessaria, desaprobare, conversaciones, dentro y fuera del quarto del Rey (?).
