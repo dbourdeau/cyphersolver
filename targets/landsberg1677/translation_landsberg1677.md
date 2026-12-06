@@ -40,7 +40,7 @@
 
 111R15-18. Now it is true that the [Commissary] [?Düren] DOES ALL THAT he can BEFORE [Caplirs]; he also knows how to [...] himself WELL before [de Grana].
 
-111R18-21. That otherwise the two [?illustrious] lords, [the Imperial Vice-Chancellor] [111], should HAVE TO SUFFER on our account, GRIEVES (us) [?]; [and] WE ARE highly obliged to them.
+111R18-21. That otherwise the two [?illustrious] lords, [the Imperial Vice-Chancellor] [Heister], should HAVE TO SUFFER on our account, GRIEVES (us) [?]; [and] WE ARE highly obliged to them.
 
 111R21-23. I hope, since [the Imperial Vice-Chancellor] [and] [Montecuccoli] [?our] COMMISSARIES (the clause has no verb), it SHOULD STILL go off WELL.
 
@@ -48,6 +48,6 @@
 
 ## Postscript of 5 March 1677
 
-125R01-03. One must seek to keep [the Chief Court Chancellor], [the Imperial Vice-Chancellor], [Montecuccoli] and [111] as our friends, for we shall always need them and their favour.
+125R01-03. One must seek to keep [the Chief Court Chancellor], [the Imperial Vice-Chancellor], [Montecuccoli] and [Heister] as our friends, for we shall always need them and their favour.
 
 125R03-06. It is said that [the Elector of Cologne] WILL not allow next year that WE AGAIN should send (envoys) there; but I see no reason in it.
