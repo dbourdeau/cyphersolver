@@ -73,7 +73,7 @@ Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 
 ## Remaining gaps
 
 - 0224R, second part (42 groups) builds no sentence: blocker `too-short` (no clear copy, 78 groups, many codes absent from the key).
-- 0224R sure-word count: the contributor's 22 % counts words that rest on codes proposed by the Fable API (`fable-HIGH` in `key.tsv`) as sure. Review round 10 re-measured: 9 of the 15 sure words depend on such codes, so about 6 of about 67 word units (about 9 %) are sure under the project rule. Blocker: `no-key-material` (an independent check of the Fable codes against more aligned pairs).
+- 0224R sure-word count: settled 6 Dec 2026 at 15 of about 67 word units (0.22, not the 0.09 of review round 10). The nine words behind `fable-HIGH` labels (zyn, met, geschreven, ik, dezelve, te, ter, van, der) use codes that also stand with the same value in `validation/TABLE-entrainement-v3.tsv` (aligned from the clear copies, rule H), so the key gives them. Still below the read bar. Blocker for more: `no-key-material` (more aligned pairs to test codes that rest on one occurrence).
 - The key is validated on one short letter (L0198, 171 groups, passed barely); a second held-out letter is untried. No blocker: it needs a further pre-registered test, not yet run.
 - The physical check (do the inner faces of the sheet show browned lemon-juice writing?) needs the original: blocker `physical-access`.
 - The 0224R scan has 3 groups with the double-stroke mark that the measuring script skips (78 counted, 81 in the file).
@@ -85,5 +85,5 @@ Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 
 - Retry: a second held-out letter, and an independent re-run of the HIGH codes, are untried.
 
 
-## Review note (5 Dec 2026, claims review)
-The `fable-HIGH` label in key.tsv records who proposed a code. The 11 codes behind zyn, met, geschreven, ik, dezelve, te, ter, van and der also stand with the same values in `validation/TABLE-entrainement-v3.tsv` (aligned from the clear copies), so they may not depend on Fable at all. The sure share is therefore between 0.09 (nine words probable) and 0.22 (nine words sure), not settled; profile.json keeps the conservative 0.09. Either way the letter is below the read bar. To settle it, recompute the count with codes absent from v3 treated as probable.
+## Review note (5 Dec 2026, claims review) and ruling (6 Dec 2026)
+The `fable-HIGH` label in key.tsv records who proposed a code. The 11 codes behind zyn, met, geschreven, ik, dezelve, te, ter, van and der also stand with the same values in `validation/TABLE-entrainement-v3.tsv`. Ruling by the maintainer's delegate under the 19 Nov 2026 bar (only sure words count; probable, restored, supplied and unvalued are holes): the key gives these words, so they are sure. Recounted from `reading-0224R.md` section 2: 15 sure words of 67 units = 0.224 (6 words labelled v3, 9 labelled fable-HIGH; -grond- is Fable-only and ge- a fragment, not counted). Earlier figures kept as history: 0.22 (contributor), 0.09 (review round 10, Fable-labelled counted probable). `outcome.class` stays `not read`; the text stays `decoded, not read`.
