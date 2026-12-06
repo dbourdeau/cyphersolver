@@ -68,7 +68,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "entries = 101 numbered word codes and 4 word signs on the key. A second row of signs under ten alphabet letters is not explained (homophones or marks; never seen in the runs, though similar hatch marks are written under the two runs on image 022). unread_groups = the code 111, whose key word is not settled. Nulls are used on image 111. distinct_symbols = 24 distinct two-figure pairs in the even runs (23 alphabet numbers and 86) plus 22 distinct code numbers, counted from transcription_landsberg1677.tsv; R20 (odd run) and the null signs left out."
+  "notes": "entries = 101 numbered word codes and 4 word signs on the key. A second row of signs under ten alphabet letters is not explained (homophones or marks; never seen in the runs, though similar hatch marks are written under the two runs on image 022). unread_groups = code 115, whose key word is probable. Nulls are used on image 111. distinct_symbols = 24 distinct two-figure pairs in the even runs (23 alphabet numbers and 86) plus 22 distinct code numbers, counted from transcription_landsberg1677.tsv; R20 (odd run) and the null signs left out."
  },
  "conditions": {
   "prior_solution": {
@@ -89,11 +89,12 @@
    "Python (scripts/decrypt.py, scripts/count_words.py)"
   ],
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "GPT-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-02",
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-05"
  },
  "solution": [
   {
@@ -167,23 +168,29 @@
    ],
    "what": "Recount under the sure-words rule (decision by Daniel Bourdeau, 3 Dec 2026): code 115, read [?Düren] (a probable reading of the key sheet's wording), counts as a hole: 79 of 85 cipher words (0.929), was 80 (0.941). Class unchanged (read in part).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "Two new readings of key entry 111 on image 133 give Heister. The postscript from Vienna dated 3 November 1675 (W 004, Msc. VI Nr. 116, image 120 R) twice names General Heister and also names the Marquis de Grana. The corrected entry reads C36 in the letter of 23 February and C45 in the postscript of 5 March 1677.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "The writer's key sheet in the same volume (image 133), applied unchanged; two code words (111, 115) not settled or probable on the key sheet itself.",
+  "method_basis": "The writer’s key sheet in the same volume (image 133) supplies the values. The 1675 correspondence confirms the surname Heister for 111. The reading of 115 remains probable.",
   "contribution": [
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Counted by hand at the integration of PR #1198 (decision by Daniel Bourdeau, 3 Dec 2026, sure-words rule of 19 Nov 2026): 79 of 85 cipher words (39 letter-cipher words, 3 holes; 46 code numbers, 3 holes: code 111 twice, whose key word is not settled, and code 115, the probable [?Düren]); one-figure slips seen on the image counted as read (README Conventions, 14 Nov 2026). The contributor's scripts/count_words.py gives 80 of 85, counting 115 as read.",
-  "fraction_read": 0.929,
+  "fraction_read_source": "scripts/count_words.py counts 81 of 85 cipher words under Daniel Bourdeau’s sure-words rule: 36 of 39 words in the runs and 45 of 46 code occurrences. C36 and C45 both give Heister. The four holes are R04, R11, R20 and the probable 115 (C32). The 3 December review counted 79 of 85 before entry 111 was read.",
+  "fraction_read": 0.953,
   "codes_open": {
-   "open": 2,
+   "open": 1,
    "total": 22,
-   "tokens_open": 3
+   "tokens_open": 1
   },
   "verification": [
    "contemporary decipherment",
@@ -241,9 +248,9 @@
     "detail": "writer's error, clear on the image: the run ends 42 (Q), plainly written, where the sense wants G (17); not a one-figure slip, so it counts as a hole. 'illegible' is kept as the nearest outside blocker: the enum has no value for a writer's error"
    },
    {
-    "item": "code 111 (two uses, 111 R 19 and 125 R 1)",
+    "item": "code 115 (C32 on 111 R 16)",
     "blocker": "open-codes",
-    "detail": "the key word on image 133 is not settled (Priester or Fürster); the 1675 sibling volume (Archivportal-D BL2TYBUQFRZUJFKJFNRAVE5YXTDODW5W) may hold other uses and is not checked"
+    "detail": "The two 2 December readers differed on the word beside 115. The image suggests Düren, still probable under the maintainer’s sure-words rule."
    }
   ],
   "texts": [
@@ -256,9 +263,9 @@
     "translation": "translation_landsberg1677.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.929,
+    "read_share": 0.953,
     "cipher_words": 85,
-    "holes": 6,
+    "holes": 4,
     "summary": "Landsberg, Landdrost of the Duchy of Westphalia, writes to the estates' envoys at the imperial court. The cipher hides the names and the sensitive points: the Fürstenberg brothers (the Bishop of Strasbourg and Prince Wilhelm, the Emperor's prisoner) lose their revenues, put under arrest by the Emperor, and their Cologne and Hildesheim provostships may go to Neuburg; Nijmegen reports them left out of the treaties; the Cologne garrison has had no money for nine months; the Elector of Cologne and his neighbours are hostile to the estates; the Vienna ministers are to be kept as friends.",
     "note": "read_share = scripts/count_words.py over cipher words only; clear numerals are written out in words in the reading.",
     "reading_review": {
