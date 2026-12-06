@@ -225,7 +225,7 @@ def outcome_html(p):
     if p['extent'] == 'partial' and p.get('frac'):
         pct = 100 * p['frac']
         # a partial reading must not round up to the bar or to 100% (94.7% shown as 95%, 99.5% as 100%)
-        shown = f'{pct:.1f}' if round(pct) != int(pct) and (round(pct) >= 95 > pct or round(pct) == 100 > pct) else str(round(pct))
+        shown = f'{pct:.1f}' if round(pct) != int(pct) and (round(pct) >= 95 > pct or round(pct) == 100 > pct) else (f'{pct:.1f}' if abs(pct * 2 - round(pct * 2)) < 1e-6 and round(pct * 2) % 2 == 1 else str(round(pct)))
         # the chip is a token, group or line measure (fraction_coherent / fraction_read), not the read share over
         # cipher words that decides the class (README Conventions, 16 Nov 2026): say what it measures
         ext += (f' ({shown}% of the cipher coherent by tokens or lines, not the word count)' if p.get('frac_src') == 'coherent'
