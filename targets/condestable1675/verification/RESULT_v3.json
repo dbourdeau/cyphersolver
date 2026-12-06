@@ -1,0 +1,59 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v3.json",
+ "name": "condestable1675 C3: key v3 (11 Sep + 9 Oct 1675 + 25 Oct 1673) on the postscript of 25 Oct 1673 (Mss/2409 f. 119r)",
+ "measured_at": "2026-12-06T02:31:53Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "6fd4cf28f1ebd5433fb8dd028bf7c5570d54e580563f1bb31f56ff916ade4ec8",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "8f8c60c152e523c276800920e621eb71e8a9d4c998ceca35cd4c8d489b4b386d",
+  "PROTOCOL_v3.md": "9ea85526192c49a6f6b35e480b164c0da5edecbe161645bcfe66497515d8c42b",
+  "key_v3.tsv": "fd332f2aea32b7179f7b3232ad50dec48a4d6fec552b162b67483cc0f030d92a",
+  "holdout_v3.txt": "938ce4bb398b67457506400861cbeec5e38dcc2ee9c44a84da0a85c4758fa601",
+  "reference_v3.txt": "c5d6542950048afbe1f0e4a0146a050e47401defd7df10e7b7c06aaec21afec9",
+  "reference_source_v3.txt": "9ef4634a8326e68fd4e6887138e4a4aeab5c187d9fb7f1d4d4f2a56b405bcdf7",
+  "heldout_settled_v3.tsv": "7a458755eef01d33aa3bbb7e327ffff2e7421d24ee4ad4ab9884944e1009620f",
+  "heldout_decisions_v3.tsv": "eb97feb5707e1c4a7ca8de2b7c2185b97e9b9615f07e8b10da4e5af83f1468c9",
+  "heldout_disputes_v3.tsv": "cff24998fcfdfeb0cfd0102bcbdf5fbe0e68f3ebefe3c16a1630a57fe8279d5f",
+  "heldout3_readings/reader_C_119r_cipher.tsv": "ae4a6a0bfbca2af2799fb80178ea89dadf5a7ad91a33508ac693fbe13df32b7e",
+  "heldout3_readings/reader_D_119r_cipher.tsv": "535aafdcfc907db6ff0b5b811c414dcd11194050a084ebb7e1f81a652304857b"
+ },
+ "git": {
+  "manifest_commit": "50a772cd8d86cd39ba7ebd21b085d92d4b35f94a",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-06T02:31:51Z"
+  },
+  "head_at_measure": "50a772cd8d86cd39ba7ebd21b085d92d4b35f94a"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 184,
+ "coverage": 0.9837,
+ "score": 0.8671,
+ "controls": {
+  "n": 200,
+  "seed": 16731026,
+  "best": 0.2931,
+  "p95": 0.2538,
+  "mean": 0.1826,
+  "sd": 0.0499,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 13.72,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}
