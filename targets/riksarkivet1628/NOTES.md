@@ -68,17 +68,26 @@ ravage the Lüneburg country and asks that the Stift be included in the accord i
   records fetched. The band-grid idea from Bremen was not tested on them.
 
 ## Remaining gaps
-- R4284 (Latin, 108 number values) - blocker: not-attempted; homophonic Latin anneal gave nonsense; only keys R4310 and R4296 tried; key-test leaf unused. [5 Dec 2026: now in [`../riksarkivet4284/`](../riksarkivet4284/NOTES.md), key matched there to R4325; work from that folder's gap list. The key-test leaf is read and is no crib: `keytest_leaf.md`]
-- R4306 (1632, to Amsterdam, numbers 5-203) - blocker: not-attempted; anneal in 11 languages failed; digit-variant question open; only 2 keys tried. [5 Dec 2026: now in [`../sweden4306/`](../sweden4306/NOTES.md), read in part there; work from that folder's gap list]
-- R4333-R4337 (Rusdorff to Oxenstierna, 1628) - blocker: not-attempted; surveyed only. [5 Dec 2026: now in [`../rusdorff1628/`](../rusdorff1628/NOTES.md); work from that folder's gap list]
-- R4338-R4341 (E 708, June 1633) - blocker: not-attempted; surveyed only; interlinear decipherments of the time unused; Tungel 1633 key not identified among the 70 fetched. [5 Dec 2026: now in [`../oxenstierna1633/`](../oxenstierna1633/NOTES.md), a partial key recovered there from the glosses; work from that folder's gap list]
+- R4330 one cipher word after "westpfelische" (23 34 81 22 73 80 21) and the clear words of the same sentence - blocker: illegible; phone photographs, digits and hand not resolvable
+- Name numbers 18, 31, 82, 86 (and 42 in R4330) - blocker: no-key-material; no gloss of the time names them, or the gloss is too faint to agree on; no nomenclator sheet
+- About 25 clear words marked `[?word]` - blocker: illegible; resolution of the DECODE phone photographs
 
-Closed (taken out of the open list, 5 Dec 2026): R4282 (Latin letter cipher, ~1,000 letters), deciphered by George Lasry on 14 Oct 2026, see [`../decode4282/`](../decode4282/NOTES.md); checked independently on 5 Dec 2026 (`r4282_verification/`). Was: not attempted; blind substitution/homophonic annealing failed; the clear-word cribs and the R4284 key-test leaf were not used, and 68 of the 70 fetched key records were not tried
+(Round 17, 5 Dec 2026: the five lines that stood here since 21 Sept 2026, R4282, R4284, R4306, the Rusdorff letters and
+E 708, were not gaps of the Bremen letters and were stale since the split of 14 Oct 2026. Each record has its own folder
+and gap list; they are listed under "Moved to their own folders" below, and the gaps above are those of the Bremen
+letters, from `profile.json`.)
+
+## Moved to their own folders (5 Dec 2026)
+- R4282 (Latin letter cipher, about 1,000 letters): deciphered by George Lasry on 14 Oct 2026, [`../decode4282/`](../decode4282/NOTES.md); checked independently on 5 Dec 2026 (`r4282_verification/`). Was: blind substitution/homophonic annealing failed here; the clear-word cribs and the R4284 key-test leaf were not used, and 68 of the 70 fetched key records were not tried.
+- R4284 (Latin, 108 number values): [`../riksarkivet4284/`](../riksarkivet4284/NOTES.md), key matched there to R4325; work from that folder's gap list. The key-test leaf is read and is no crib: `keytest_leaf.md`.
+- R4306 (1632, to Amsterdam, numbers 5-203): [`../sweden4306/`](../sweden4306/NOTES.md), read in part there.
+- R4333-R4337 (Rusdorff to Oxenstierna): [`../rusdorff1628/`](../rusdorff1628/NOTES.md).
+- R4338-R4341 (E 708, June 1633): [`../oxenstierna1633/`](../oxenstierna1633/NOTES.md), a partial key recovered there from the glosses.
 
 ## Escalation
 - [x] siblings: all 14 records opened and sorted into four groups; 70 Chifferklaver key records R4259-R4329 fetched
-- [ ] clear-pages: not done — use the E 708 interlinear decipherments and the R4284 key-test leaf as cribs
-- [ ] known-keys: not done — only R4310 and R4296 tested; try the other 68 key records against R4282, R4284, R4306 and the Rusdorff letters
+- [x] clear-pages: the R4284 key-test leaf read on 5 Dec 2026 (a plain shift of 14, no crib, `keytest_leaf.md`); the E 708 interlinear glosses are used in `../oxenstierna1633/`; the Bremen glosses are the key source here
+- [ ] known-keys: not done for the Bremen letters (their key is rebuilt from the glosses); the other records are in their own folders
 - [ ] print: not done — search Rikskanslern Axel Oxenstiernas skrifter och brefvexling (series II) for the Rusdorff and 1633 letters, and Camerarius editions for R4284
 - [x] key-rebuild: Bremen band key rebuilt from glosses (6-column grid); blind anneals run on R4282/R4284/R4306 without result
 - [ ] retry: not done — no extended key yet to rerun the open records with
@@ -119,7 +128,7 @@ words marked `[?word]`; the phone photographs are the limit (blocker: illegible 
 
 ## 5 Dec 2026: the gap list above is out of date; R4282 checked independently; the key-test leaf read
 
-Work done from the take-further page of this target by Claude Fable 5.2 in Claude Code; log in `WORKLOG.md`.
+Work done from the take-further page of this target by an AI agent (Claude Code), contributed by Brandon Murphy (PR #1336); log in `WORKLOG.md`.
 
 **The gap list.** The five lines under "Remaining gaps" were written on 21 Sept 2026 and were not changed when the
 group was split into one folder per cipher on 14 Oct 2026. Each of those records now has its own folder, its own

@@ -1,4 +1,4 @@
-# Work log: riksarkivet1628, "take further" task (Claude Fable 5.2 in Claude Code)
+# Work log: riksarkivet1628, "take further" task (Claude Code)
 
 One line per step, failures included. All on 5 Dec 2026. Scripts and outputs: `r4282_verification/`.
 

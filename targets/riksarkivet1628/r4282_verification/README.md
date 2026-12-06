@@ -9,7 +9,7 @@ How it came about: the "take further" page for `riksarkivet1628` still listed R4
 from that list. `targets/decode4282/` was opened only after the reading here was finished and checked against the
 images. The comparison and the checks that followed it were therefore not blind, and are marked as such.
 
-Tools: Claude Fable 5.2 in Claude Code (transcription from crops, solver scripts, reading). No person read the Latin
+Tools: an AI agent in Claude Code (transcription from crops, solver scripts, reading). No person read the Latin
 independently.
 
 ## Result
