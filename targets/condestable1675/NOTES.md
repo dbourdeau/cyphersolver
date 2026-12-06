@@ -2,13 +2,14 @@
 
 Status: in progress. Registered results, the miss first: key v2, built from the two 1675 letters, **missed** its frozen held-out test on the 25 Oct 1673 letter: char 0.6134 against the 0.70 bar set in advance (the margin of 0.30 over the best control, 0.1888, was met). Key v1, built from the 11 Sep 1675 letter, **passed** its frozen held-out test on the 9 Oct 1675 letter (char 0.7599 against a best control of 0.1965). So the key is "key recovered based on adjacent plaintext", tested on 1675; whether the 1673 letters use exactly the same key is open. One letter with no translation, 13 Sep 1673, was read with key v2 in draft: 70 of 147 words read strictly (0.476), every departure and unread stretch counted as a hole; for 1673 that key missed its test (C2).
 
-**Follow-up of 6 Dec 2026.** The code-by-code comparison asked for in review shows the 1673 letter is in the same key: 82% of its keyed groups align to their key-v2 value, as on a 1675 letter (`reading/compare_1673_1675.md`). C2 missed mainly because its reference, the translation of 25 Oct 1673, runs on 331 letters past the end of the held-out cipher: they render a postscript on f. 119r (the "separate undated cipher page" listed below), which was not transcribed for C2 (post hoc score with the reference cut there: 0.8147; the registered miss stands). **Key v3**, built with the 1673 letter as well, **passed** a frozen held-out test on that postscript (C3: char 0.8671 against a best control of 0.2931, z 13.72; also above the README's 0.85). The 13 Sep 1673 letter, read again with key v3 unchanged (272 of 282 groups in the key), now reads 84 of 126 words strictly (0.667; `reading/0913_reading_keyv3.md`).
+**Follow-up of 6 Dec 2026.** The code-by-code comparison asked for in review shows that the 1673 letter uses the same key, as far as this alignment shows: with the reference cut where the cipher ends, 82% of its keyed groups align to their key-v2 value, as on a 1675 letter (uncut, 0.605) (`reading/compare_1673_1675.md`). C2 missed mainly because its reference, the translation of 25 Oct 1673, runs on 331 letters past the end of the held-out cipher: they render a postscript on f. 119r (the "separate undated cipher page" listed below), which was not transcribed for C2 (post hoc score with the reference cut there: 0.8147; the registered miss stands). **Key v3**, built with the 1673 letter as well, **passed** a frozen held-out test on that postscript (C3: char 0.8671 against a best control of 0.2931, z 13.72; also above the README's 0.85). A re-read of the 13 Sep 1673 letter with key v3 is proposed in `## Follow-up of 6 Dec 2026`; the maintainers' class for it (decoded, not read, 3 Dec) is unchanged.
 
 AI agents did all of this work on 3 Dec 2026, from about 00:45 to about 03:00 Eastern time (05:45-08:00 UTC). No person has checked any of it.
 - A lead agent (Claude Opus 5.5) settled the training letter, built the keys, wrote the protocols, ran the tests, read the bare letter and wrote this folder.
 - Two helper agents (Claude Opus 5.5), RA and RB, transcribed every cipher text and translation, each blind to the key and to the other's files.
 - A third helper agent (Claude Opus 5.5) settled the disputes of the second held-out letter on the images, blind to every key, decode and reading.
 - A cold check by a further agent of ours is recorded under `## Checks`.
+- **6 Dec 2026, about 02:00-03:00 UTC:** a lead agent (Claude Opus 5.5) compared the 1673 alignment with the 1675 key, built key v3, wrote protocol C3, settled the f. 119r disputes, ran C3, decoded and re-read the 13 Sep 1673 letter and wrote the additions here; two blind helper agents (Claude Opus 5.5), readers C and D, transcribed f. 119r. A further agent of ours cold-checked the additions (`## Checks`).
 
 ## The letters
 
@@ -46,6 +47,10 @@ The date of 25 Oct 1673 is the Inventario's (Mss/2409 no. 77); neither the ciphe
 11. **13 Sep 1673 again**: key v3 applied unchanged (`decryption/0913_keyv3.txt`, `reading/0913_aligned_keyv3.tsv`) and read with departures marked (`reading/0913_reading_keyv3.md`, translation `translation/0913_keyv3.md`). The postscript decodes with key v3 at 181 of 184 groups (`decryption/1025ps_keyv3.txt`); its words rest on the translation of the time.
 12. **Statistical validation** (`docs/_validate.py`, `validation.tsv`): key v1 on the C1 held-out (1,014 read tokens, 77 types): -2.146 per letter, against -3.375 for random keys (z 7.2) and -2.368 at best for keys annealed onto shuffled ciphertext (z 9.2): pass.
 
+## Follow-up of 6 Dec 2026: the 13 Sep 1673 letter with key v3 (a proposal)
+
+Key v3 (which passed C3 on a 1673 text) applied unchanged gives values to 272 of the letter's 282 groups (key v2: 257). Read with every departure marked, it gives **84 of 126 words strictly (0.667)**, against 70 of 147 (0.476) with key v2 (`reading/0913_reading_keyv3.md`, `decryption/0913_keyv3.txt`, `reading/0913_aligned_keyv3.tsv`; English `translation/0913_keyv3.md`). It builds sentences through most of the letter (Don Manuel de Lira and the conclusion of the treaty of union and rupture; "dentro de [...] dias entraremos en una guerra que conoce V.E. es voluntaria y no de necesidad", partly doubtful; dispatches seen in the Council; how badly the orders were received). This is offered for the maintainers to judge: `profile.json` still records the 3 Dec class (decoded, not read) and `fraction_read` 0.476 as they set them.
+
 ## Held-out tests
 
 Upstream `tools/holdout/`, metric `char`, 200 shuffled-key controls, bar 0.70 and a margin of 0.30, as in monterrey1674. The order rests on the RFC 3161 stamps; the manifests were first committed in a local repository.
@@ -62,6 +67,7 @@ The C2 miss does not rule the key out for 1673: the score is far above every con
 
 ## Departures from the protocols
 
+- **C3 (6 Dec): no blind settler.** The agent that built key v3 also settled the six disputes of f. 119r, and it had read the C3 reference translation (part of the C2 reference) before f. 119r was transcribed; the two readers had not. With reader C's own naming kept at the four `ox` places, C3 scores 0.855 against a best control of 0.290 (computed in the cold check; still a pass). On 3 Dec reader A had looked at f. 119r and noted its opening groups in its working notes (not transcribed or used); key v3 uses no f. 119r text.
 - **C3 (6 Dec).** Protocol C3 says "written about 02:30 UTC"; it was written about 02:27 UTC (stamp 02:28:12). The lead agent who built key v3 settled the six disputes (not a blind settler); four of them only name a sign (`ox` written `ax`, as both C2 readers named it), one reads `uy` for `y?`, one makes a colon a point. The lead agent had read the reference (it was part of the C2 reference) before the cipher page was transcribed; the readers had not.
 
 1. **C1 settling.** None of the C1 disputes was settled on the image (the pivot stands); C2 was settled by an agent blind to the key.
@@ -85,7 +91,7 @@ The C2 miss does not rule the key out for 1673: the score is far above every con
 - Siblings: the Constable's translated letters Mss/2409 f. 113 (9 May 1674); Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495; and the cipher letters with no clear named in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs). Not yet aligned or transcribed (not attempted).
 - The 1673 question: done 6 Dec (`reading/compare_1673_1675.md`); same key, key v3 tested on the 1673 postscript (C3 pass).
 - Known keys and print: none found (lead 2253 prior-art search, 6 Nov 2026; not repeated).
-- Retry: done 6 Dec with key v3 (`reading/0913_reading_keyv3.md`, 84 of 126 words strictly).
+- Retry: done 6 Dec with key v3 (`reading/0913_reading_keyv3.md`, 84 of 126 words strictly), offered as a proposal (`## Follow-up of 6 Dec 2026`).
 
 ## Remaining gaps
 
@@ -121,7 +127,7 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 
 ## Checks
 
-- Follow-up of 6 Dec 2026: `sh scripts/check_all.sh` step 8 rebuilds key v3 (identical), the settled f. 119r text, holdout and reference files, the v3 decodes and aligned table, verifies both v3 manifests and recounts the key v3 reading; `tools/holdout/check.py`: C3 ok (order shown by the local commits and the FreeTSA stamp); `_check_profile.py`: valid; `_check_terms.py`: 0 hits; `_check_writeup.py --gate`: 0 new violations. No cold check by a second agent yet.
+- Follow-up of 6 Dec 2026: `sh scripts/check_all.sh` step 8 rebuilds key v3 (identical), the settled f. 119r text, holdout and reference files, the v3 decodes and aligned table, verifies both v3 manifests and recounts the key v3 reading; `tools/holdout/check.py`: C3 ok (order shown by the local commits and the FreeTSA stamp); `_check_profile.py`: valid; `_check_writeup.py --gate`: 0 new violations. **Cold check of the 6 Dec additions:** an AI agent of ours (Claude Opus 5.5) that built none of it, on 6 Dec 2026 about 02:58-03:15 UTC, reran every script twice on copies (check_all.sh, build_key_v3.sh, compare_1673.sh, c2_posthoc.py, measure.py as a dry run on C3; all identical to what is shipped), verified every FreeTSA stamp against its manifest with the CA chain, recounted every figure, and checked about 300 groups on the images (no settled group found wrong; the differences are the shape ambiguities listed under `## Transcription doubts`). Verdict: ready with fixes; the fixes (this proposal kept apart from the recorded class, the settler disclosure, wording) are applied in this version. No page exists yet, so `_check_terms.py` has nothing to check.
 
 - `sh scripts/check_all.sh`: every derived file reproduces from the raw readings.
 - `sh scripts/build_key.sh`: rebuilds key v1 and key v2 with every code and value the same (85 and 139 codes, 0 differences).

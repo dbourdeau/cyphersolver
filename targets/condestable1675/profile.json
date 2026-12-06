@@ -335,7 +335,7 @@
       "technique": [
         "other"
       ],
-      "what": "13 Sep 1673 decoded again with key v3 unchanged (272 of 282 groups in key) and read with departures marked: 84 strict words of 126 (0.667; key v2 draft 70 of 147).",
+      "what": "13 Sep 1673 decoded again with key v3 unchanged (272 of 282 groups in key) and read with departures marked: 84 strict words of 126 (0.667; key v2 draft 70 of 147). Proposed to the maintainers; the recorded class (decoded, not read, 3 Dec) and fraction_read are left as they set them.",
       "result": "partial"
     }
   ],
@@ -380,12 +380,12 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "scripts/count_reading.py over reading/0913_reading_keyv3.md: 84 strict words of 126 (every word with a departure and every unread stretch counted as one hole). The letters and the postscript with a translation of the time are not in this figure.",
-    "fraction_read": 0.667,
+    "fraction_read_source": "scripts/count_reading.py over reading/0913_reading.md: 70 strict words of 147 (every word with a departure and every unread stretch counted as one hole). The three letters with a translation of the time are not in this figure.",
+    "fraction_read": 0.476,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
-      "tokens_open": 10
+      "tokens_open": 25
     },
     "verification": [
       "contemporary decipherment",
@@ -433,9 +433,9 @@
         "detail": "the Constable's other translated letters (Mss/2409 f. 113; Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495) are not yet aligned (not attempted)"
       },
       {
-        "item": "10 unread stretches and 32 words with a departure in the 13 Sep 1673 letter (key v3)",
+        "item": "11 unread stretches in the 13 Sep 1673 letter (key v2 reading); 10 unread stretches and 32 words with a departure in the key v3 re-read proposed on 6 Dec",
         "blocker": "open-codes",
-        "detail": "listed in reading/0913_reading_keyv3.md"
+        "detail": "listed in reading/0913_reading.md and reading/0913_reading_keyv3.md"
       },
       {
         "item": "cipher letters with no clear in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs); bare letters Mss/2410 ff. 77, 169, 304 (1675)",
@@ -503,33 +503,32 @@
       },
       {
         "doc": "0913",
-        "label": "13 Sep 1673 (read with key v3; first draft with key v2 in reading/0913_reading.md)",
+        "label": "13 Sep 1673 (read with key v2, which missed its 1673 test)",
         "transcription": [
           "transcription/raw/0913_cipher_RA.tsv",
           "transcription/raw/0913_cipher_RB.tsv"
         ],
-        "decryption": "decryption/0913_keyv3.txt",
-        "reading": "reading/0913_reading_keyv3.md",
+        "decryption": "decryption/0913.txt",
+        "reading": "reading/0913_reading.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.667,
-        "summary": "Don Manuel de Lira and the final conclusion of the treaty of union and rupture; within some days 'we shall enter a war which is voluntary and not of necessity' (?); ill-judged dispatches seen in the Council; the Council opposed to the orders given from Brussels.",
-        "note": "read_share = strict words 84 / (84 + 32 with a departure + 10 unread stretches), key v3 applied unchanged (key v2 draft: 70 of 147).",
-        "cipher_words": 126,
-        "holes": 42,
-        "translation": "translation/0913_keyv3.md"
+        "state": "decoded, not read",
+        "read_share": 0.476,
+        "summary": "A deputy and Don Manuel de Lira; a treaty of union and a rupture; despatches seen in the Council; answers and orders concerning the Count of Monterrey, misunderstood or opposed.",
+        "note": "read_share = strict words 70 / (70 + 66 with a departure + 11 unread stretches).",
+        "cipher_words": 147,
+        "holes": 77,
+        "translation": "translation/0913.md"
       },
       {
         "doc": "1025ps",
         "label": "25 Oct 1673, postscript f. 119r (held-out C3)",
         "transcription": "verification/heldout_settled_v3.tsv",
         "contemporary": "verification/reference_source_v3.txt",
-        "decryption": "decryption/1025ps_keyv3.txt",
         "language": "es",
         "state": "read",
         "read_share": 1.0,
         "summary": "News that a great number of bales of the Count of Monterrey's goods are being shipped to San Sebastián and sold for him through the accountant Mendiriz and Desmottes, without sparing church property; Villahermosa is asked to report what he learns.",
-        "note": "The words rest on the translation of the time (the last paragraph of f. 118r-v); key v3 decodes 181 of 184 groups and passed its held-out test on this page.",
+        "note": "The words rest on the translation of the time (the last paragraph of f. 118r-v); key v3 decodes 181 of 184 groups and passed its held-out test on this page. Key v3 decode: decryption/1025ps_keyv3.txt.",
         "translation": "translation/1025.md"
       }
     ],

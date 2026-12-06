@@ -7,7 +7,7 @@
 #    and 25 Oct 1673 with three shuffles of key v2 (null); then the same on 25 Oct 1673 with its reference cut after
 #    "no puedo conformarme", where the held-out cipher ends (the rest of the translation renders the postscript f. 119r).
 set -e
-O=${1:-key_build/compare_1673}; mkdir -p "$O"
+O="${1:-key_build/compare_1673}"; mkdir -p "$O"
 python3 -I - "$O" <<'PY'
 import json, sys
 o = sys.argv[1]
@@ -25,14 +25,14 @@ for s in (1, 2, 3):
     open(f'{o}/shuffled_key_v2_{s}.tsv', 'w').write(''.join(f'{c}\t{v}\n' for (c, _), v in zip(L, vals)))
 PY
 A="python3 -I scripts/anchored_align.py"
-$A verification/key_v1.tsv $O/pairs_C1_1675.json $O/C1_1675_keyv1
-$A verification/key_v1.tsv $O/pairs_1673.json $O/1673_keyv1
-$A verification/key_v2.tsv $O/pairs_1673.json $O/1673_keyv2
-for s in 1 2 3; do $A $O/shuffled_key_v2_$s.tsv $O/pairs_1673.json $O/1673_null$s; done
-$A verification/key_v1.tsv $O/pairs_1673cut.json $O/1673cut_keyv1
-$A verification/key_v2.tsv $O/pairs_1673cut.json $O/1673cut_keyv2
-for s in 1 2 3; do $A $O/shuffled_key_v2_$s.tsv $O/pairs_1673cut.json $O/1673cut_null$s; done
-python3 -I - $O/1673_keyv2_viterbi.tsv <<'PY'
+$A verification/key_v1.tsv "$O/pairs_C1_1675.json" "$O/C1_1675_keyv1"
+$A verification/key_v1.tsv "$O/pairs_1673.json" "$O/1673_keyv1"
+$A verification/key_v2.tsv "$O/pairs_1673.json" "$O/1673_keyv2"
+for s in 1 2 3; do $A "$O/shuffled_key_v2_$s.tsv" "$O/pairs_1673.json" "$O/1673_null$s"; done
+$A verification/key_v1.tsv "$O/pairs_1673cut.json" "$O/1673cut_keyv1"
+$A verification/key_v2.tsv "$O/pairs_1673cut.json" "$O/1673cut_keyv2"
+for s in 1 2 3; do $A "$O/shuffled_key_v2_$s.tsv" "$O/pairs_1673cut.json" "$O/1673cut_null$s"; done
+python3 -I - "$O/1673_keyv2_viterbi.tsv" <<'PY'
 import sys
 r = [l.rstrip('\n').split('\t') for l in open(sys.argv[1])]
 print('25 Oct 1673, key v2, groups of key codes aligned to their key value, by stretch of 80 groups:')
