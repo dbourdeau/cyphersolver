@@ -1,0 +1,31 @@
+"""Render the frozen physical groups with a specified tab-separated key."""
+import csv
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+here = Path(__file__).resolve().parent
+keyfile = Path(sys.argv[1]) if len(sys.argv) > 1 else here.parent / 'dresden_six_papers_2026-12-06/repo/targets/flemming1716/key/key_v1.tsv'
+with keyfile.open() as f:
+    key = {row['number']: (row['kind'], row['value']) for row in csv.DictReader(f, delimiter='\t')}
+counts = Counter()
+for line in (here / 'blind.txt').read_text().splitlines():
+    if line.startswith('#'):
+        continue
+    reading = []
+    for token in re.findall(r'\{[^}]+\}|\S+', line):
+        if token.startswith('{'):
+            reading.append(' ' + token + ' ')
+        elif '?' in token:
+            reading.append('[' + token + ']')
+            counts['uncertain'] += 1
+        elif token in key:
+            kind, value = key[token]
+            reading.append('<' + value + '>' if kind == 'code' else value)
+            counts[kind] += 1
+        else:
+            reading.append('[' + token + ']')
+            counts['unlisted'] += 1
+    print(''.join(reading))
+print(counts, 'total', sum(counts.values()))
