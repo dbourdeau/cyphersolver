@@ -1,6 +1,6 @@
 # Passages in two cipher letters from Piero Capponi to Lorenzo de’ Medici
 
-Key 24 of Gabbrielli’s 1863–64 compilation reads passages in two August 1486 letters held by the Archivio di Stato di Firenze. The sign transcriptions and values are in [alignment.tsv](alignment.tsv). Spaces, capitalization, accents and punctuation in the quotations below are editorial. Andrew Beling with AI agents (Codex).
+Key 24 of Gabbrielli’s 1863–64 compilation reads passages in two August 1486 letters held by the Archivio di Stato di Firenze. The sign transcriptions and values are in [alignment.tsv](alignment.tsv). Spaces, capitalization, accents and punctuation in the quotations below are editorial. Andrew Beling with AI agents.
 
 ## 2 August, MAP XLIII no. 10, c. 22r (catalogue 2555)
 
