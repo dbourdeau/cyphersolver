@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: the key was recovered from the translations of the time in the same volumes ("key recovered based on adjacent plaintext") and passed two frozen held-out tests on letters it was not built from. One letter with no translation, 14 Aug 1675, was read with it in draft: 214 of 340 words read strictly (0.629), counting every emended, supplied or disputed word and every unread stretch as a hole.
 
+**Follow-up of 6 Dec 2026.** The bare letters of 11 Sep and 9 Oct 1675 (Mss/2410 ff. 127r-128r, 233r-234r) were transcribed by two blind readers, settled on the image, frozen, and decoded with key v2 unchanged (601 of 652 and 443 of 494 groups in the key; a decode share, not a held-out test). Read with every departure marked: **177 of 246 words strictly (0.720) and 179 of 237 (0.755)**, with English translations. Together with 14 Aug, the three bare letters read 570 of 823 words strictly (0.693). Key v3 (key v2's alignment plus the 20 Nov letter) was built and frozen with the protocol of two tests on lead 3982's marginal clear of 8 May 1675 (M3 with key v2, M4 with key v3): see `## Held-out tests`.
+
 AI agents did all of this work on 3 Dec 2026, from about 00:45 to about 03:00 Eastern time (05:45-08:00 UTC). Stamp and test times are given in UTC. No person has checked any of it: not the transcriptions, the key, the tests or the reading.
 - A lead agent (Claude Opus 5.5) settled the training letter, built the keys, wrote the protocols, ran the tests, read the bare letter and wrote this folder.
 - Two helper agents (Claude Opus 5.5), RA and RB, transcribed every cipher text and every translation, each blind to the key and to the other's files.
@@ -36,7 +38,9 @@ AI agents did all of this work on 3 Dec 2026, from about 00:45 to about 03:00 Ea
 5. **Key v2** (165 codes; `key.tsv` = `verification/key_v2.tsv`): the same alignment on 24 Apr plus 25 Sep. Protocol v2 (choosing the 20 Nov letter) stamped together with key v2, 06:45:08 UTC.
 6. **Held-out test M2.** Two blind readers, given the folio extent so that they cropped only the cipher pages before locking their files; 164 disputes settled on the image by a third agent blind to the key (`verification/heldout_decisions_v2.tsv`, `verification/settler_notes.md`); manifest stamped 07:17:54 UTC; scored once.
 7. **Bare letter** (14 Aug): key v2 applied unchanged to reader A's transcription (`decryption/0814.txt`) and to both readings group by group (`reading/0814_aligned_keyv2.tsv`), then read as sentences with every departure marked (`reading/0814_reading.md`).
-8. **Statistical validation** (`docs/_validate.py`, `validation.tsv`): key v2 on the M2 held-out (1,265 read tokens, 131 types): -2.086 per letter on es-golden-age-nospace, against -3.553 for random keys (z 11.6) and -2.491 at best for keys annealed onto shuffled ciphertext (z 58.6): pass.
+8. **Bare letters of 11 Sep and 9 Oct 1675** (6 Dec): two blind AI readers, C and D (Claude Opus 5.5), transcribed both letters (`transcription/raw/0911_cipher_RC.tsv`, `_RD.tsv`, `1009_...`; agreement 0.90 and 0.91); their files were frozen and stamped (FreeTSA 2026-12-06 02:12:14 UTC, `verification/bare_freeze/`). The lead agent decided 9 disputes on image crops (`transcription/0911_settle_decisions.tsv`, `1009_settle_decisions.tsv`); elsewhere the pivot (C) stands, which also fixes the naming (`~z` for the barred z that reader D wrote `Z`; a partly lost group at the gutter as the visible group followed by `[lost]`). The settled texts, decisions and dispute lists and key v2 were frozen and stamped (02:15:09 UTC) before the first decode. Key v2 applied unchanged (`decryption/0911.txt`, `1009.txt`; `reading/*_aligned_keyv2.tsv`), read as sentences with every departure marked (`reading/0911_reading.md`, `1009_reading.md`) and translated (`translation/0911.md`, `1009.md`).
+9. **Key v3** (219 codes, `verification/key_v3.tsv`, `scripts/build_key_v3.sh`): the key v2 alignment run on 24 Apr, 25 Sep and 20 Nov 1675; 12 values changed from v2 and 54 codes added. Three of the changes (80 on, 67 ni, 23 u) are values the 11 Sep reading had already marked as emendations by sense, before key v3 was built. Frozen and stamped with protocol M3/M4 (2026-12-06 02:28:10 UTC). `key.tsv` stays key v2, and the readings use key v2.
+10. **Statistical validation** (`docs/_validate.py`, `validation.tsv`): key v2 on the M2 held-out (1,265 read tokens, 131 types): -2.086 per letter on es-golden-age-nospace, against -3.553 for random keys (z 11.6) and -2.491 at best for keys annealed onto shuffled ciphertext (z 58.6): pass.
 
 ## Held-out tests
 
@@ -68,6 +72,7 @@ Both are below the README example's 0.85.
 - **Lead.** Brice Dudout found lead 2253 (4 Nov 2026, issue #254); this system is lead 3982.
 - **Translators of the time.** The translations made for the Duke of Villahermosa of 24 Apr, 25 Sep and 20 Nov 1675. Every word of those three letters rests on them, not on our key.
 - **The 14 Aug letter.** No translation seen; its words rest on key v2 alone.
+- **The 11 Sep and 9 Oct 1675 letters.** No translation seen; their words rest on key v2 alone. Transcribed by readers C and D, read by the lead agent (6 Dec 2026).
 
 ## Escalation
 
@@ -76,14 +81,14 @@ Both are below the README example's 0.85.
 - Known keys: none found; the 1674 Monterrey key does not fit (40-47% of groups outside it).
 - Print: no edition of this correspondence found (lead 2253 prior-art search, 6 Nov 2026; not repeated).
 - Key rebuild: key v2 from two letters; a key v3 with the 20 Nov letter is the next step, tested on a further translated letter.
-- Retry: the 14 Aug reading with key v3, and the bare letters of 11 Sep and 9 Oct 1675.
+- Retry: the bare letters of 11 Sep and 9 Oct 1675 read with key v2 (6 Dec). Key v3 now exists (frozen 6 Dec); with it 640 of the 14 Aug letter's 671 groups have a value (key v2: 621), 614 of 652 for 11 Sep (601) and 458 of 494 for 9 Oct (443). The readings have not been redone with key v3 (not attempted).
 
 ## Remaining gaps
 
-- Codes not in key v2: 33 groups of the 14 Aug letter and 54 codes in the M2 held-out (open-codes). Lead 3982's marginal clear of 8 May 1675 (Mss/2408 f. 139v) and the translated Monterrey letters of Mss/2411-2414 have not been aligned (not attempted).
-- 43 unread stretches in the 14 Aug reading (open-codes).
+- Codes not in key v2: 33 groups of the 14 Aug letter, 51 of 11 Sep, 51 of 9 Oct, and 54 codes in the M2 held-out (open-codes). The translated Monterrey letters of Mss/2411-2414 have not been aligned (not attempted). Readings with key v3 not redone (not attempted).
+- Unread stretches: 43 in the 14 Aug reading, 43 in 11 Sep, 35 in 9 Oct (open-codes).
+- Groups lost in the gutter: the last group of 21 lines of f. 127v (image 128 left) and about 15 lines of f. 233v (image 234 left) (needs-physical-access: a gutter-safe image or the volume).
 - The two cancelled blocks of 20 Nov 1675 (illegible in part: cancelled by the writer, some groups still legible; left out of M2).
-- Bare letters of 11 Sep (Mss/2410 f. 127) and 9 Oct 1675 (f. 233): images seen, not transcribed (not attempted).
 
 ## Maintainer review, round 5 (3 Dec 2026, PR #1217)
 Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5):
@@ -103,6 +108,8 @@ Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
 
 ## Transcription doubts
 
+- 11 Sep and 9 Oct 1675: the writer's t and 8 look alike (`to` / `80`, `te` / `8e`); readers C and D differ at 233R l15 and 234L l21 and in the reading two groups settled as 80 read as `to` (= on) by sense (128L l17, l22), marked as emendations; key v3 gives 80 the value on (checked: image, decode). 50 / so and 20 / 90 as in the earlier letters. 127R l25 `ro` / `70` and 233R l21 `90` / `go` are undecided on the image; the reading follows reader D (`70` al, `go` cho) by sense, marked.
+
 - Monterrey's 5 and s look alike before o (50 / so); the image settler told them apart by shape in M2 (12 to reader A, 9 to reader B); in the training letter they stand as reader A read them.
 - 12 / 13 and 2 / 3 in this hand are often not decided at this image resolution.
 - Groups lost in the gutter of f. 149v and f. 239v-240v are marked `??`.
@@ -115,6 +122,8 @@ Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
 - Checkers on main at ea8775f5dc plus this commit: `tools/holdout/check.py`: valid; `_check_profile.py`: valid (5 unknown fields); `_check_terms.py`: 0 hits; `_check_writeup.py --gate`: 0 new violations.
 
 ## Files
+
+- Follow-up of 6 Dec 2026: `transcription/raw/0911_cipher_RC.tsv`, `_RD.tsv`, `1009_cipher_RC.tsv`, `_RD.tsv`; `transcription/0911_*`, `1009_*` (disputes, image decisions, settled texts); `verification/bare_freeze/` (the two freezes and stamps); `decryption/0911.txt`, `1009.txt`; `reading/0911_reading.md`, `1009_reading.md`, `*_aligned_keyv2.tsv`; `translation/0911.md`, `1009.md`; key v3 (`verification/key_v3.tsv`, `key_v3_table.tsv`, `key_build/pairs_v3.json`, `scripts/build_key_v3.sh`, `scripts/build_pairs_v3.py`, `verification/MANIFEST_key_v3.sha256` and stamp); protocol M3/M4 (`verification/PROTOCOL_v3.md`, `PROTOCOL_v3.json`, `PROTOCOL_v4.json`).
 
 - `transcription/raw/`: the two blind readings of the training letter (cipher and translation) and of the 14 Aug letter. The held-out readings are in `verification/heldout_readings/` (M1) and `verification/heldout2_readings/` (M2).
 - `transcription/`: settled training cipher, disputes and image decisions, translation of the cipher parts; settled 14 Aug cipher and disputes.
