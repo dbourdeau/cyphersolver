@@ -102,7 +102,7 @@ The identifications in round brackets above and in the translation are ours and 
 - R04 (023 L 14-15), one word, "sein [...] verlihren" - blocker: illegible; the figures 1822301386166010 64181936 give RODI<86>CHAVREN. The 8 is darker, over another figure, and 86 is not in the key. Not read.
 - R20 (111 R 17), one word: nine figures 461951719 before "sich WOL VERSTEEN" - blocker: illegible; both readers have the same figures; an odd count, so it cannot be divided. Not read. One-figure insertions and deletions were tried at the review (3 Dec 2026): the only result all in the alphabet, WEGE (dropping the 5), does not fit the sentence.
 - R11 NEUBOURQ (053 L 3-4) - blocker: illegible (the nearest value: the figures are clear, a writer's error); last pair 42 for G, clear on the image; not a one-figure slip, so counted as a hole.
-- Code 115 (111 R 16, C32). The two earlier readers differed on the name. Düren remains probable and counts as one hole (open-codes).
+- Code 115 (111 R 16, C32). The two earlier readers differed on the name. Düren remains probable and counts as one hole - blocker: open-codes; the key word is a Kurrent word with a u-bow that two readers took as Düren but that nobody who reads Kurrent has confirmed.
 
 ## Escalation
 
