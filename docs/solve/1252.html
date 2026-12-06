@@ -51,7 +51,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 1252 · class B · priority 5.5 · attempted, open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 1252 · class B · priority 5.5 · in progress</p>
   <h1>Johann Gerlach, 'Occulta scripta chymica', Wellcome MS.309, pp. 20-178 and the unread rest of pp. 40, 107, 112, 115, 156, 177 (pp. 7-10 and 13-19 and the opening lines of those six pages are read in part: targets/gerlach1252/)</h1>
   <p class="sub">Longest alchemical homophonic cipher of the 1570s, with a surviving key to test.</p>
   <dl class="facts">
@@ -65,6 +65,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gerlach1252/NOTES.md" rel="noopener">targets/gerlach1252</a> is working on this cipher (status: in progress, read in part so far (four gaps still not attempted, listed under Remaining gaps; ruling of 6 Dec 2026). Contributed by (Malcolm McBratney with Claude and other model sessions, 10-11 Nov 2026, issue #439; integration check 12 Nov 2026). 1,268 of 1,394 words of the reading carry no doubt mark, bracket or hole = 91.0% by the README read bar (counted from `reading.md`; 1,260 = 90.4% before Brice Dudout's blind sign plate of pp.8-13, PR #1143, applied 2 Dec 2026); 17 of about 172 cipher pages. Key: Julius Kohn's of 1889, filed in the volume, applied by the contributor as a table of sign labels with three groups re-aligned. The rest of the cipher (pp.20-178) is not read: catalogue 1252 stays, narrowed. Added 28 Nov 2026 (PR #1047, contributor's work, integrated 2 Dec 2026 after review; image spot-check of three pages done 3 Dec 2026: 325 of 326 signs agree, section "Spot-check of PR #1047 (3 Dec 2026)"): pp.20-123 and 161-178 decoded with key_v2 in twelve blind batches, 51,219 of 53,341 decoded letters judged sense = 96.0% strict (first pass of record), with a German reading and an English translation by Claude; filed as "decoded, not read" until a reviewer records a reading_review (section "pp.20-123 and 161-178" below). The checks were done with AI tools and no person checked each reading by hand.). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/1252.html</p>
@@ -73,6 +74,10 @@
 This page: https://cyphersolver.com/solve/1252.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/gerlach1252/NOTES.md  (status: in progress, read in part so far (four gaps still not attempted, listed under Remaining gaps; ruling of 6 Dec 2026). Contributed by (Malcolm McBratney with Claude and other model sessions, 10-11 Nov 2026, issue #439; integration check 12 Nov 2026). 1,268 of 1,394 words of the reading carry no doubt mark, bracket or hole = 91.0% by the README read bar (counted from `reading.md`; 1,260 = 90.4% before Brice Dudout's blind sign plate of pp.8-13, PR #1143, applied 2 Dec 2026); 17 of about 172 cipher pages. Key: Julius Kohn's of 1889, filed in the volume, applied by the contributor as a table of sign labels with three groups re-aligned. The rest of the cipher (pp.20-178) is not read: catalogue 1252 stays, narrowed. Added 28 Nov 2026 (PR #1047, contributor's work, integrated 2 Dec 2026 after review; image spot-check of three pages done 3 Dec 2026: 325 of 326 signs agree, section "Spot-check of PR #1047 (3 Dec 2026)"): pp.20-123 and 161-178 decoded with key_v2 in twelve blind batches, 51,219 of 53,341 decoded letters judged sense = 96.0% strict (first pass of record), with a German reading and an English translation by Claude; filed as "decoded, not read" until a reviewer records a reading_review (section "pp.20-123 and 161-178" below). The checks were done with AI tools and no person checked each reading by hand.)
 
 THE CIPHER
   Title:          Johann Gerlach, 'Occulta scripta chymica', Wellcome MS.309, pp. 20-178 and the unread rest of pp. 40, 107, 112, 115, 156, 177 (pp. 7-10 and 13-19 and the opening lines of those six pages are read in part: targets/gerlach1252/)
@@ -89,7 +94,7 @@ WHAT IS KNOWN
   Known so far (checked 27 Nov 2026): targets/gerlach1252/ (Malcolm McBratney, issue #439; page gerlach1252.html), class read in part, read with known key (Kohn's key of 1889, re-aligned by the contributor): pp. 7-10, 13-19 and the opening lines of pp. 40, 107, 112, 115, 156, 177, 1,260 of 1,394 words = 90.4% (measured). Pp. 124-160 decoded blind with the same key (16 and 24 Nov 2026) but not read: letter counts 92.9% (pp. 124-137), 95.2% (pp. 138-140, 150), 97.5% to 99.2% per batch (pp. 141-160); clean shares by docs/_check_reading.py 0.239, 0.294, 0.466.
   Still open: Pp. 20-123 and 161-178 (beyond the opening lines read) and the partly ciphered pp. 179-207: not attempted (pp. 161-170 are the next blind batch). Pp. 124-160: decoded, not read; the slips of the first passes need a re-read of the signs on the images (not attempted). Pp. 11-12 (inserted leaf): blocker needs physical access, no scan of its own. P. 9 ll. 21-25 and two lines of p. 10: blocker illegible.
   History and prior art: Wellcome catalogue: 51-symbol cipher, Kohn's key inserted, so effectively read. Mentioned in research/oldest/scan_2026-09-23/france_england_mss.md but not in catalogue.json. Not on DECODE. Narrowed 12 Nov 2026: pp. 7-10, 13-19 and the opening lines of pp. 40, 107, 112, 115, 156, 177 (1,395 words, about 90%) are read in part with Kohn's key as set up by Malcolm McBratney (issue #439, targets/gerlach1252/) and left this entry; the rest was not worked. Kohn's sheet carries signs only, so the table is a re-aligned reading of its order.
-  Outcome so far: attempted, open
+  Outcome so far: In progress here, in targets/gerlach1252/ (earlier: attempted, open).
   Prior-art check: open (checked 29 Oct 2026: web search only; cryptiana not checked item by item)
   Check first: View IIIF manifest; check key sheet pp. 260-261.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
@@ -161,7 +166,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="ko"><i class="k">known</i> <span class="asof">checked 27 Nov 2026</span> targets/gerlach1252/ (Malcolm McBratney, issue #439; page gerlach1252.html), class read in part, read with known key (Kohn's key of 1889, re-aligned by the contributor): pp. 7-10, 13-19 and the opening lines of pp. 40, 107, 112, 115, 156, 177, 1,260 of 1,394 words = 90.4% (measured). Pp. 124-160 decoded blind with the same key (16 and 24 Nov 2026) but not read: letter counts 92.9% (pp. 124-137), 95.2% (pp. 138-140, 150), 97.5% to 99.2% per batch (pp. 141-160); clean shares by docs/_check_reading.py 0.239, 0.294, 0.466.</p><p class="ko"><i class="o">open</i> Pp. 20-123 and 161-178 (beyond the opening lines read) and the partly ciphered pp. 179-207: not attempted (pp. 161-170 are the next blind batch). Pp. 124-160: decoded, not read; the slips of the first passes need a re-read of the signs on the images (not attempted). Pp. 11-12 (inserted leaf): blocker needs physical access, no scan of its own. P. 9 ll. 21-25 and two lines of p. 10: blocker illegible.</p>
 <p><span class="ko"><i class="k">written up</i> <a href="gerlach1252.html" title="Johann Gerlach, *Occulta scripta chymica*, alchemical recipes in a homophonic sign cipher, Wellcome Collection MS.309, pp.7-10, 13-19 and parts of six pages">gerlach1252</a></span></p>
 <p><b>History and prior art.</b> Wellcome catalogue: 51-symbol cipher, Kohn's key inserted, so effectively read. Mentioned in research/oldest/scan_2026-09-23/france_england_mss.md but not in catalogue.json. Not on DECODE. Narrowed 12 Nov 2026: pp. 7-10, 13-19 and the opening lines of pp. 40, 107, 112, 115, 156, 177 (1,395 words, about 90%) are read in part with Kohn's key as set up by Malcolm McBratney (issue #439, targets/gerlach1252/) and left this entry; the rest was not worked. Kohn's sheet carries signs only, so the table is a re-aligned reading of its order.</p>
-<p><b>Outcome so far.</b> attempted, open Prior-art check: open (checked 29 Oct 2026: web search only; cryptiana not checked item by item).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/gerlach1252/ (earlier: attempted, open). Prior-art check: open (checked 29 Oct 2026: web search only; cryptiana not checked item by item).</p>
 <p><b>Check first.</b> View IIIF manifest; check key sheet pp. 260-261.</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gerlach1252/NOTES.md" rel="noopener">targets/gerlach1252/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gerlach1252" rel="noopener">the folder</a>)</li></ul>
 
@@ -186,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=b9f2b9e4"></script>
+<script src="catalogue-data.js?v=2dc40081"></script>
 <script src="site.js?v=c498d39b"></script>
 </body>
 </html>
