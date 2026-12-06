@@ -1,6 +1,6 @@
 # Vetting, ajbeling (2026-12-06)
 
-Andrew Beling, with Codex (GPT-6). Four leads from the existing queue, coordinated in [issue #1359](https://github.com/dbourdeau/cyphersolver/issues/1359).
+Andrew Beling, with an AI research agent. Four leads from the existing queue, coordinated in [issue #1359](https://github.com/dbourdeau/cyphersolver/issues/1359).
 
 | ID | Verdict | What the check established |
 |---|---|---|
