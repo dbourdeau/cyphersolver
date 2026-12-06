@@ -37,7 +37,7 @@ are being written up with George Lasry as a paper on how LLMs perform against hi
 | [Key recovered based on plaintext from external sources](#key-recovered-based-on-plaintext-from-external-sources) | 33 | 13 |
 | [Key recovered based on adjacent plaintext](#key-recovered-based-on-adjacent-plaintext) | 183 | 51 |
 | [Read after matching with key from external sources](#read-after-matching-with-key-from-external-sources) | 55 | 15 |
-| [Read with known key](#read-with-known-key) | 146 | 66 |
+| [Read with known key](#read-with-known-key) | 146 | 67 |
 | [Read from existing decipherment](#read-from-existing-decipherment) | 317 | 284 |
 | [Not solved](#not-solved) | 97 | &mdash; |
 | [Not applicable](#not-applicable) | 23 | &mdash; |
