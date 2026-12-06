@@ -1,6 +1,6 @@
 # landsberg1677: Dietrich von Landsberg to the Westphalian envoys at Vienna, January-March 1677 (lead 1696)
 
-Status: read in part (maintainer classification, 3 December 2026). The archival key gives 81 of 85 cipher words (0.953) under Daniel Bourdeau’s sure-words rule. These comprise 36 of 39 words in the letter-cipher runs and 45 of 46 code occurrences. On 3 December the maintainer counted 79 of 85 (0.929). Reading code 111 as Heister adds two occurrences. Code 115 remains probable. This key lookup had no held-out test.
+Status: read (owner’s ruling of 6 December 2026: a result above 95% is read; was read in part). The archival key gives 81 of 85 cipher words (0.953) under Daniel Bourdeau’s sure-words rule, over the 95% bar. Key state: partial (code 111 settled as Heister; the pair 86 and the probable 115 open). These comprise 36 of 39 words in the letter-cipher runs and 45 of 46 code occurrences. On 3 December the maintainer counted 79 of 85 (0.929). Reading code 111 as Heister adds two occurrences. Code 115 remains probable. This key lookup had no held-out test.
 
 AI agents did the original work on Wednesday 2 Dec 2026, from about 17:54 to 18:55 Eastern time. No person has checked any of it: not the transcriptions, the key, the reading or the counts.
 - A lead agent (Claude Opus 5.5) settled the differences on the images, applied the key, read the passages and wrote this folder.
@@ -162,7 +162,7 @@ Claude (AI agent) for Daniel Bourdeau:
   (`key_lookup`); the method "read with known key" agrees with that verdict.
 - **Translation, R11.** `translation_landsberg1677.md` (the contributor's file, left as sent) glosses |NEUBOURQ| as
   "the last letter is a slip"; it is a writer's error of more than one figure, counted as a hole (claims review, 3 Dec 2026).
-- **Write-up now**, as read in part, with the 1675 sibling volume under Escalation: R04 and R20 have outside blockers,
+- **Write-up now**, as read in part (superseded 6 Dec 2026: read, see the Status line), with the 1675 sibling volume under Escalation: R04 and R20 have outside blockers,
   and 111 needs a reader of Kurrent or the sibling volume.
 
 ## Code 111 in the two 1677 letters (5 December 2026)
