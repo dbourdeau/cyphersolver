@@ -276,13 +276,15 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-06",
-    "note": "Andrew Beling, with AI agents: key rebuilt from the glosses of Carpi's 1513-1515 letters, two frozen held-out tests passed (28 Nov 2026), and the first reading of the cipher passage of 31 Aug 1515 on both pages."
+    "note": "Andrew Beling, with AI agents: key rebuilt from the glosses of Carpi's 1513-1515 letters, two frozen held-out tests passed (28 Nov 2026), and the first reading of the cipher passage of 31 Aug 1515 on both pages.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1327"
    },
    {
     "who": "ajbeling",
     "role": "transcription",
     "date": "2026-12-05",
-    "note": "Andrew Beling, with AI agents: blind double transcriptions of 34-1-41 and of the glossed letters 33-2-3, 29-2-57, 29-2-94 and 29-3-9, settled on the images."
+    "note": "Andrew Beling, with AI agents: blind double transcriptions of 34-1-41 and of the glossed letters 33-2-3, 29-2-57, 29-2-94 and 29-3-9, settled on the images.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1327"
    },
    {
     "who": "contemporary",
@@ -335,7 +337,14 @@
     "cipher_words": 295,
     "holes": 24,
     "summary": "Carpi explains to Maximilian why Leo X delays publishing the league against France in August 1515: he fears the French, who are already crossing the Alps with their king, doubts the Swiss and the Spanish, pays in secret rather than declaring himself, and swears never to separate himself from the Emperor; Carpi will press for publication.",
-    "note": "holes = 10 unread code or figure groups + 2 code signs identified from Walder's description + 12 words with a departure or supplied letter."
+    "note": "holes = 10 unread code or figure groups + 2 code signs identified from Walder's description + 12 words with a departure or supplied letter.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as Latin sentences against reading/reading_carpi1515.md and translation/34-1-41.md: continuous, coherent diplomatic Latin (the Pope's hesitation over publishing the league against France, fear of the French and doubt of the Swiss and Spanish, secret payments, the oath not to separate from the Emperor), which fits the clear text on both sides of the cipher. Grade B, not A: 24 of 295 words are holes (10 unread code groups, 2 pictorial signs identified from print, 12 words with a departure or supplied letter), the three pictorial identifications rest on Walder's description, and the shape-decode sentence score is low (29% clean) because the key's circle-run order and its marked departures are settled by sense. The transcription and key are not checked by a person. Recorded here as a sentence read of the reading file, not a re-measurement on the images."
+    }
    }
   ],
   "key_file": [
