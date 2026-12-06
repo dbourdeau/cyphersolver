@@ -2,7 +2,7 @@
 
 # Penn Ms. Coll. 637 p. 365: Spinello to Alberto Pio, Verona, 16 June [1516]: reading, round 2
 
-Main AI agent (Claude Opus 5.5), 5 Dec 2026. Not checked by a person. Transcription frozen first
+Main AI agent, 5 Dec 2026. Not checked by a person. Transcription frozen first
 ([second-round transcription](365_transcription.tsv), FreeTSA stamp 19:38:23 UTC), then read with round 1's
 frozen key ([original key](KEY_FROZEN.tsv)) plus round 1's post-test values (c=s, g=i, a/=g, g~=i, q=p as well as l).
 Values introduced in this round, after the test and from p. 365 itself, are marked "new": n=d (frozen n=i still

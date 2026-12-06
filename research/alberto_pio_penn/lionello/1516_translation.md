@@ -12,7 +12,7 @@ The current [Italian reading](1516_reading.txt) and [word table](1516_words.tsv)
 ---
 # Lionello Pio to Alberto Pio, Mantua, 25 May 1516 (Penn Ms. Coll. 637, pp. 239-241): English, round 7
 
-Main agent (AI, Claude Opus 5.5), 6 Dec 2026, from `ITALIAN_1516_r7_classes.txt` (frozen key `key/KEY_r7.json` on the
+Main agent (AI), 6 Dec 2026, from `ITALIAN_1516_r7_classes.txt` (frozen key `key/KEY_r7.json` on the
 frozen text `freeze/p_v4_1516.txt`; word table `classes_1516_r7.tsv`). Translation of what reads; no person has
 checked it. Marks follow the Italian:
 - plain = class A: the frozen key gives the word from the shapes as sorted blind on the image;
