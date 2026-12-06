@@ -87,10 +87,17 @@ letters, from `profile.json`.)
 ## Escalation
 - [x] siblings: all 14 records opened and sorted into four groups; 70 Chifferklaver key records R4259-R4329 fetched
 - [x] clear-pages: the R4284 key-test leaf read on 5 Dec 2026 (a plain shift of 14, no crib, `keytest_leaf.md`); the E 708 interlinear glosses are used in `../oxenstierna1633/`; the Bremen glosses are the key source here
-- [ ] known-keys: not done for the Bremen letters (their key is rebuilt from the glosses); the other records are in their own folders
-- [ ] print: not done — search Rikskanslern Axel Oxenstiernas skrifter och brefvexling (series II) for the Rusdorff and 1633 letters, and Camerarius editions for R4284
+- [x] known-keys: 6 Dec 2026 the 1633 Salvius-Oxenstierna key (`../oxenstierna1633/key.tsv`, the nearest Swedish key of the same correspondent, 1633) compared with the Bremen band key: 0 of 49 shared letter numbers agree (e.g. 12 g/z, 24 b/e, 45 i/d), so it is not the Bremen key; it does not name 18 or 42, gives 31 = r, 82 = t, 86 = null, all letters, so it gives no name for the open numbers. The KHA A23-311 keys were ruled out on 25 Oct 2026 (below). The Chifferklaver key records R4259-R4329 are DECODE images (git-ignored, not in this checkout; 17 key-box records need an account with image privileges), so they were not re-run
+- [x] print: 6 Dec 2026 searched for the Bremen letters and Salvius: Riksarkivet's Oxenstierna edition page (https://sok.riksarkivet.se/en/Oxenstierna) lists a Salvius text edition (Westphalia period) but no Bremen or Johann Friedrich letters; web searches on archbishop Johann Friedrich, Salvius, Hamburg 1631, Gronsfeld and Bonninghausen found only Grotius correspondence (dbnl.org) and Bremen newspaper holdings (https://brema.suub.uni-bremen.de/zeitungen17/1417662), no printed text of the two letters and no decipherment. The Rusdorff, R4284 and 1633 records are in their own folders and searched there. Nothing printed to test the key against
 - [x] key-rebuild: Bremen band key rebuilt from glosses (6-column grid); blind anneals run on R4282/R4284/R4306 without result
-- [ ] retry: not done — no extended key yet to rerun the open records with
+- [n/a] retry: the Bremen key is unchanged and already applied to every group; the open pieces (name numbers 18, 31, 82, 86, 42 and about 25 clear words) are limited by the phone photographs, not by the key
+
+## Transcription doubts
+
+- name numbers 18, 31, 82, 86 and 42 (R4330) - read: unnamed (Hameln, Creutz and Ungemach for 31, 82, 86 were one reading only and not adopted); checked: image (Brice Dudout's crops, PR #599), decode; no second agreeing reading.
+- 19 - read: Cologne; checked: image (gloss Colonien: or Colnisch:, 6 Dec check of image 2 of R4330), decode (the figures after it spell troupen); lettering of the first gloss word (Stark: or Chur:) stays open.
+- cipher word after westpfelische (23 34 81 22 73 80 21) - read: not read; checked: image, decode; phone photograph does not resolve it.
+- about 25 clear words marked `[?word]` - read: as marked in `bremen1631_reading.md`; checked: image (the eight DECODE photographs), decode where the cipher spells them; unresolved at this resolution.
 
 ## Keys from KHA A23-311 tested (25 Oct 2026)
 
