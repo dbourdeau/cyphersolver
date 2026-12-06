@@ -297,7 +297,7 @@ blind reader's label; they count as sure once the transcription is corrected and
 - batch N (pp.161-170), second pass 852/893 = 95.41% when filed, provisional on key_v3.1 R5 (126 read words, built on N's own pages) and on 30 read-as targets chosen after the decode was seen; after the SIGNCHECK of 5 Dec 2026 the count is 769 (666 with R5TEST not confirmed) and N is filed as a fail (section "Blind shape recheck"), decoded, not read - blocker: illegible; the N signs still undecided are at the IIIF ceiling and R5 was not confirmed by the blind recheck (updated 6 Dec 2026; the line was stale)
 - the de calls of batches I, N and P1 (ARW read as SIG + SEVEN): blind recheck of 6 Dec 2026 (single judge, 40 targets and 40 controls, protocol frozen first, section "Round 16") NOT CONFIRMED: 30 of 40 targets read de (need 32), 19 of 40 controls read g (need 34), 22 of 80 crops unreadable as centred; the judge read 8 of 24 N controls as de - blocker: illegible; the de/g difference is not separable by this judge from the 3,3xx px scans on the reader's own crops; a three-judge or person's recheck on better-centred crops is the only way on, and no better image exists (IIIF ceiling)
 - rule R4 (batches F and H: MM read as s): no blind shape recheck could be built (no sure rounded-m or f/long-s crops with regions in F or H to serve as controls beside 38 MM crops); a lexical check only (of 37 H words, s makes a word in the de, la or en lexicon for 34, f for 15, n for 13, m for 8), which is the sense the rule was built on - blocker: too-short; too few sure control crops of the neighbouring signs exist in the batch tables
-- whether the 'k not confirmed' of the SIGNCHECK (13 of 20) is the hook-o = k call confirmed on batch O (21 of 21, 4 Dec 2026) - blocker: needs-physical-access; the crops of both tests are in the contributor's archive, not in this repository, so the two sets cannot be compared here
+- whether the 'k not confirmed' of the SIGNCHECK (13 of 20) is the hook-o = k call confirmed on batch O (21 of 21, 4 Dec 2026): answered by the joint blind test of 6 Dec 2026 (section "JointK", PR #1326), which puts both crop sets, now in this repository, before three new judges; both CONFIRMED (21/21 and 20/20). The two earlier results still disagree on the same signs, and what separates the judging conditions is not settled - blocker: none for the files; the question of why the 5 Dec judges read 7 of the 20 crops as l is open (judging conditions, see JointK section)
 - pp.20-123 and 161-178: reading review done by sampling on 6 Dec 2026 (36 windows of 8 lines, 3 per batch D-O, all 36 build coherent sentences with scattered marked words; reading_review grade B by a model recorded on the twelve entries); the twelve entries stay "decoded, not read" because no batch passes the 95% word bar on the strict count (H and P5 only on the SIGNCHECK arithmetic, with the words on shape calls no blind judge confirmed) and no person has reviewed them - blocker: illegible; the signs still undecided are at the IIIF ceiling, listed per batch
 - the scribe's page numbers (57 then 68; 100a and no 101; two pages 175 and a 174a) - blocker: needs-physical-access; not compared with the Wellcome foliation or the volume
 - signs of Kohn's sheet not seen in pp.7-19 (e GT, x 4X and LX, y II and UPA, z ZH) - blocker: too-short; their values are untested; in the blind pass of pp.20-178 LX, II, UPA, ZH (and 4C) do occur, not yet checked on the images (Transcription doubts)
@@ -616,3 +616,29 @@ on #1023 with hashes (table in the file); the answers, scorer and judges' folder
 
 ## Image pass of pp.188-207 (6 Dec 2026)
 Protocol committed first (img_pass/PROTOCOL_IMG_v1.0.md, 66b8aaa755a). 231 doubt-marked and `#` signs checked on the Wellcome scans at strip scale 0.62, labels known (not blind), verdicts by exception: 141 confirmed, 89 undecided (36 `#`, 19 ARW, 10 MM, others), 1 not seen, 0 corrected. Nothing was corrected or supplied. Recount from the decode: 1,370 of 1,682 words plain = 81.5% strict; 89.0% with confirmed doubts accepted; the 96.4% figure needs the unconfirmed de/g call and is not used. The entries stay decoded, not read. Escalation: image pass (done), retry (done).
+
+## JointK: joint blind k test and the SIGNCHECK files (6 Dec 2026; PR #1326, round 17; Claude (AI agent) for Daniel Bourdeau, maintainer review)
+Files: `jointk_6Dec2026/` (start at its `NOTES.md`; Malcolm McBratney with Claude, AI work, no person has checked it). Evidence only: the JointK
+bundle (pre-registration, freeze, three answer files, unsealed id map, scorer, result, the 101-crop judge packet) and the full SIGNCHECK folders
+(judges' crops, answers, departures, sealed id map, scorer v1.1). Pre-registered on #1023 (declaration 7446849941, result 7447685417).
+- **What was tested:** the 21 batch O crops of the KCHECK (4 Dec; 21/21 k) and the 20 SIGNCHECK crops of the k call (5 Dec; 13/20 k, need 16),
+  with 42 and 18 controls, re-saved as 300 x 300 greyscale under new ids in one random order, a six-letter reference sheet, three fresh label-blind AI
+  judges (answers frozen and stamped before the id map was opened), verdict 2 of 3.
+- **Result:** every judge 101/101. O 21/21 k (need 17), its g controls 12/12 (need 10); W 20/20 k (need 16), its controls 18/18 (need 15); easy
+  gate 30/30 (need 25); no crop without a majority. Both subsets CONFIRMED under the pre-registered rule.
+- **Checked here (6 Dec 2026):** all 11 `stamps/MANIFEST.sha256` and the JointK freeze manifest, 175 entries over the committed files, 0 mismatches;
+  the id map's sha256 `c07cfd4950f9...` equals the sealed hash in `jointk/freeze/`; the counts above were recomputed from the three answer files and the id
+  map with an independent re-implementation of the rule (the contributor's `score_jointk_v1.py` was read, not run) and agree. Not checked: the RFC 3161
+  and OpenTimestamps receipts themselves (no verifier here), the judging conditions, and that the crops show what the id map says they show.
+- **Consequence under the pre-registered rule (the contributor's arithmetic; word recounts were not redone here):** batch O returns to 801/832 =
+  96.27% (need 791) and the F to P4 k words are credited back; P4 (844, need 846) and G (811, need 815) still fail. Nothing is pooled.
+- **What is not changed:** the class. Batch O is a candidate for the 95% bar by words, but its other shape calls (de/g and the rest of the
+  SIGNCHECK families) were not rechecked for O, no person has checked a passage against the images, and the twelve batch entries stay "decoded, not read"
+  as before; whether any section moves is for the maintainers, as on #1282.
+- **Doubts to carry:** (1) this is a second test of the same 20 W crops after they failed (13/20) on 5 Dec, with a new packet and new judges; the pass is the
+  pre-registered one, but the two results differ on identical crops, and all 303 verdicts (101 crops x 3 judges) match the expected letter, a uniformity
+  that the earlier instructions did not produce, so the judging conditions matter and are not yet explained;
+  (2) the judges chose among six letters with a reference sheet
+  from batch L that includes k, and the crops were selected where the key says k, so the test shows that the sign is shaped like the k of batch L and
+  not like g, o, l, h or d; it does not show that the plain-text sense is k; (3) the SIGNCHECK scorer v1.1 holds Windows paths and was not run.
+
