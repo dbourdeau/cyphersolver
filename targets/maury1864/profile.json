@@ -151,7 +151,14 @@
         "read_share": 1.0,
         "cipher_words": 7,
         "holes": 0,
-        "summary": "A member of the Signal Corps has gone into Memphis on sick leave knowing the cypher key word and signals."
+        "summary": "A member of the Signal Corps has gone into Memphis on sick leave knowing the cypher key word and signals.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "reader_kind": "model",
+          "date": "2026-12-05",
+          "note": "Read the decryption as sentences: a member of the Signal Corps of the district has gone into Memphis on sick leave and knows the cypher key word and signals. Coherent throughout; every cipher group deciphers under the continuous keyword and the check.py replay reproduces 34/34. The sense was already known (interlinear notes, Rosenbach 2014, Beauregard's relay of 14 Nov), so this is a read with a known key, not a first reading. Letter-level doubts (group 4 W against K, group 3 A against H) are recorded in NOTES and each alternative gives a non-word."
+        }
       }
     ],
     "key_file": "key.md"
