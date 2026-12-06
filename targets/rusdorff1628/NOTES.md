@@ -1,6 +1,6 @@
 # Johann Joachim von Rusdorff to Axel Oxenstierna, The Hague, 1628 (Riksarkivet, DECODE R4333-R4335)
 
-Status: in progress — surveyed only; nothing transcribed or attacked.
+Status: read in part (6 Dec 2026): R4334 and R4335 read (London 1624, a one-letter shift; contributed, PR #1337); R4333 transcribed and attacked, not read; the key box is untried.
 
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631
@@ -40,16 +40,16 @@ R4333 image 1 carries a short German sentence with a run of figures: *… 120. 6
    clear-text source for these letters too. Not consulted.
 
 ## Remaining gaps
-- R4333 (German slip, 171 numbers, 62 distinct) - blocker: not-attempted; the key-box records are still not tried (17 of 21 candidates need a DECODE login). Transcribed and attacked 5-6 Dec 2026 without a reading. Already tried: every key in the repository, four open key-box records, a blind solve (a planted control shows it cannot work at this length). See [`r4333/README.md`](r4333/README.md)
+- R4333 (German slip, 171 numbers, 62 distinct) - blocker: no-key-material; the key-box records are still not tried (17 of 21 candidates need a DECODE login; a registered account gets the same placeholder). Transcribed and attacked 5-6 Dec 2026 without a reading. Already tried: every key in the repository, four open key-box records, a blind solve (a planted control shows it cannot work at this length). See [`r4333/README.md`](r4333/README.md)
 
 Closed (taken out of the open list, 6 Dec 2026): R4334 and R4335, read in full. They are Latin letters from London, 12 March and 20 April 1624, with words in a one-letter shift (each letter stands for the next one). See [`r4334_r4335/README.md`](r4334_r4335/README.md).
 
 ## Escalation
 - [x] siblings: the 14 records of catalogue 207 opened; 70 Chifferklaver key records R4259-R4329 fetched (not tried on these)
-- [ ] clear-pages: not done
-- [ ] known-keys: not done
+- [x] clear-pages: R4334 carries the chancery's decipherment in its margin and at its foot (used as a witness, not as the source); R4333 has none seen
+- [ ] known-keys: partly (PR #1337): R4333 against rusdorff1625, pawel1624 and its family, the Camerarius block key, 758 repository key tables and key records R4324-R4326, R4328: no fit; 17 of the 21 candidate key records are closed without a DECODE login
 - [ ] print: partly — Kröger 1876 read (Kassel copybook vol. 3, 1624-1628, unprinted then); Oxenstierna's printed correspondence (series II), Loen 1725 and Cuhn 1789 not searched for the 1628 letters
-- [ ] key-rebuild: not done
+- [x] key-rebuild: R4334/R4335 one-letter shift recovered and applied; R4333 tried (blind homophonic solver, search of the arithmetic-rows family): no result, planted controls show 171 numbers are too few
 - [ ] retry: not done
 
 ## Next
@@ -59,7 +59,7 @@ for Rusdorff's 1628 letters; try the Chifferklaver key records.
 
 ## 6 Dec 2026: R4334 and R4335 read (London, 1624, a one-letter shift); R4333 attacked without result
 
-Added by a contributor session (Brandon Murphy - zoomequipd, with Claude). Nothing above this heading was rewritten
+Added by a contributor session (Brandon Murphy - zoomequipd, with an AI agent), PR #1337. Nothing above this heading was rewritten
 except the gap list. Details, files and the step-by-step log: [`r4334_r4335/README.md`](r4334_r4335/README.md),
 [`r4333/README.md`](r4333/README.md), [`WORKLOG.md`](WORKLOG.md).
 

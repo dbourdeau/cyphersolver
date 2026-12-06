@@ -2916,33 +2916,72 @@
    "cite": null,
    "fields": {
     "sender": "Johann Joachim von Rusdorff",
-    "receiver": "Axel Oxenstierna",
-    "origin_city": "The Hague"
+    "receiver": "Axel Oxenstierna"
    },
    "records": {
     "R4333": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Rusdorff to Oxenstierna, The Hague 1628, letter 1 of 3 (R4333-R4335): figure runs inside clear German and Latin; surveyed only, not deciphered. Sender, receiver and place empty on DECODE. R4336-R4337, filed with these under the same name, are London letters of Feb 1625 in another cipher (see rusdorff1625).",
+     "note": "Rusdorff slip (as filed), German with runs of numbers, undated (DECODE: 1628, not confirmed); R4334-R4335 of the same filing are London letters of 1624 in another cipher. Transcribed (171 numbers) and attacked 5-6 Dec 2026 (PR #1337) without a reading: no key in the repository or in the four open key-box records fits; 17 of 21 candidate key records need more than an ordinary DECODE login.",
      "reading": null,
      "sent": false,
-     "reading_not_needed": true
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/rusdorff1628/r4333/transcription.txt"
+     ],
+     "key": {
+      "none": "No key found; the closed key-box records are untried."
+     }
     },
     "R4334": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "Rusdorff to Oxenstierna, The Hague 1628, letter 2 of 3; surveyed only, not deciphered.",
+     "proposed": "Decrypted",
+     "note": "Latin letter, London, 12 March 1624 (not The Hague 1628), to Axel Oxenstierna; unsigned, filed under Rusdorff. Names and sensitive words are written with each letter replaced by the one before it in the 23-letter Latin alphabet (223 cipher words over R4334 and R4335); the receiving chancery wrote its decipherment in the margin of this letter. Read in full (contributed, PR #1337); the cleaned reading file for DECODE is still to be made at write-up.",
      "reading": null,
      "sent": false,
-     "reading_not_needed": true
+     "reading_not_needed": true,
+     "key": {
+      "file": "targets/rusdorff1628/r4334_r4335/decode.py",
+      "lang": "LA",
+      "how": "One-letter shift of the 23-letter Latin alphabet on the names and sensitive words (found on the salutation; the chancery margin of R4334 and a note on R4328 give the same shift)."
+     },
+     "fields": {
+      "start_year": "1624",
+      "start_month": "3",
+      "start_day": "12",
+      "origin_city": "London",
+      "cleartext_lang": "Latin",
+      "plaintext_lang": "Latin",
+      "cipher_type": "One-letter alphabet shift on words in clear Latin"
+     },
+     "transcription": [
+      "targets/rusdorff1628/r4334_r4335/r4334_transcription.txt"
+     ]
     },
     "R4335": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "Rusdorff to Oxenstierna, The Hague 1628, letter 3 of 3; surveyed only, not deciphered.",
+     "proposed": "Decrypted",
+     "note": "Latin letter, London, 20 April 1624 (not The Hague 1628), to Axel Oxenstierna, with a copy of the commission of James I for the French marriage treaty (Westminster, 10 April 1624); unsigned, filed under Rusdorff. Same one-letter shift as R4334. Read in full (contributed, PR #1337); the cleaned reading file for DECODE is still to be made at write-up.",
      "reading": null,
      "sent": false,
-     "reading_not_needed": true
+     "reading_not_needed": true,
+     "key": {
+      "file": "targets/rusdorff1628/r4334_r4335/decode.py",
+      "lang": "LA",
+      "how": "One-letter shift of the 23-letter Latin alphabet on the names and sensitive words (found on the salutation; the chancery margin of R4334 and a note on R4328 give the same shift)."
+     },
+     "fields": {
+      "start_year": "1624",
+      "start_month": "4",
+      "start_day": "20",
+      "origin_city": "London",
+      "cleartext_lang": "Latin",
+      "plaintext_lang": "Latin",
+      "cipher_type": "One-letter alphabet shift on words in clear Latin"
+     },
+     "transcription": [
+      "targets/rusdorff1628/r4334_r4335/r4335_transcription.txt"
+     ]
     }
    }
   },
