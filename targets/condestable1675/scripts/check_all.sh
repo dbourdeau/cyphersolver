@@ -26,4 +26,27 @@ cd ..
 echo "5. key v2 pairs"; python3 -I scripts/build_pairs.py $W/p >/dev/null; for v in v1 v2; do python3 -c "import json,sys; sys.exit(0 if json.load(open('$W/p/pairs_$v.json'))==json.load(open('key_build/pairs_$v.json')) else 1)"; done; echo "   identical"
 echo "6. key.tsv values = verification/key_v2.tsv"; grep -v '^#' key.tsv | cut -f1,2 | cmp - verification/key_v2.tsv; echo "   identical"
 echo "7. reading counts"; python3 -I scripts/count_reading.py reading/${BARE}_reading.md
+echo "8. follow-up of 6 Dec 2026: key v3 rebuilt and decodes"
+sh scripts/build_key_v3.sh $W/v3 >/dev/null; cmp $W/v3/key_v3.tsv verification/key_v3.tsv; echo "   key v3 rebuilt: identical"
+case $T in
+  condestable1675)
+    python3 -I scripts/decode.py verification/key_v3.tsv transcription/0913_cipher_settled.tsv transcription/0913_disputes.tsv | cmp - decryption/0913_keyv3.txt
+    SYSTEM=C python3 -I scripts/aligned.py verification/key_v3.tsv transcription/raw/0913_cipher_RA.tsv transcription/raw/0913_cipher_RB.tsv $W/al3.tsv; cmp $W/al3.tsv reading/0913_aligned_keyv3.tsv
+    python3 -I scripts/compare.py verification/heldout3_readings/reader_C_119r_cipher.tsv verification/heldout3_readings/reader_D_119r_cipher.tsv $W/d3.tsv >/dev/null; cmp $W/d3.tsv verification/heldout_disputes_v3.tsv
+    python3 -I scripts/settle.py verification/heldout3_readings/reader_C_119r_cipher.tsv verification/heldout_decisions_v3.tsv $W/s3.tsv 2>/dev/null; cmp $W/s3.tsv verification/heldout_settled_v3.tsv
+    cut -f4 verification/heldout_settled_v3.tsv | python3 -I verification/prep_tokens.py /dev/stdin | cmp - verification/holdout_v3.txt
+    python3 -I verification/prep_reference.py verification/reference_source_v3.txt | cmp - verification/reference_v3.txt
+    python3 -I scripts/decode.py verification/key_v3.tsv verification/heldout_settled_v3.tsv verification/heldout_disputes_v3.tsv | cmp - decryption/1025ps_keyv3.txt
+    python3 ../../tools/holdout/freeze.py verify verification/MANIFEST_v3.sha256; python3 ../../tools/holdout/freeze.py verify verification/MANIFEST_key_v3.sha256
+    echo "   identical"; python3 -I scripts/count_reading.py reading/0913_reading_keyv3.md;;
+  monterrey1675)
+    for L in 0911 1009; do
+      python3 -I scripts/compare.py transcription/raw/${L}_cipher_RC.tsv transcription/raw/${L}_cipher_RD.tsv $W/d$L.tsv >/dev/null; cmp $W/d$L.tsv transcription/${L}_disputes.tsv
+      python3 -I scripts/settle.py transcription/raw/${L}_cipher_RC.tsv transcription/${L}_settle_decisions.tsv $W/s$L.tsv 2>/dev/null; cmp $W/s$L.tsv transcription/${L}_cipher_settled.tsv
+      python3 -I scripts/decode.py verification/key_v2.tsv transcription/${L}_cipher_settled.tsv transcription/${L}_disputes.tsv | cmp - decryption/${L}.txt
+      SYSTEM=M python3 -I scripts/aligned.py verification/key_v2.tsv transcription/raw/${L}_cipher_RC.tsv transcription/raw/${L}_cipher_RD.tsv $W/a$L.tsv; cmp $W/a$L.tsv reading/${L}_aligned_keyv2.tsv
+      python3 -I scripts/count_reading.py reading/${L}_reading.md
+    done
+    python3 ../../tools/holdout/freeze.py verify verification/MANIFEST_key_v3.sha256; echo "   identical";;
+esac
 rm -rf $W
