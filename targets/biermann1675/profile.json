@@ -821,6 +821,20 @@
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1386",
     "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-11-17",
+    "note": "six letters to Gioë in England (9 Mar, 15 May, 22 May, 1, 5 and 11 June 1675) and the cipher passages of Schröder 6 Feb and Meyercrone 6 Feb 1675, read in part with K55 unchanged (blind two-pass transcriptions, French readings and English translations, dudout/gioe/ and dudout/schroeder-meyercrone/); sent 7 Dec 2026",
+    "source": "dudout/gioe/README.md"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-11-17",
+    "note": "independent readings, made 17 Nov 2026 and sent 7 Dec 2026, of Gioë 23 Jan, 30 Jan, 6 Feb, 13 Feb and Schröder 19 and 23 Jan 1675, letters first published by minimumnz (issues #1286-#1296, 5 Dec 2026); they agree on 123 = King of England, 419 = flotte, 273, 279 = Suédois and the readings compared",
+    "source": "dudout/gioe/README.md"
    }
   ],
   "provenance": "mixed",
@@ -1504,6 +1518,66 @@
     "language": "de",
     "summary": "Danish diplomacy at Vienna in the first half of 1675: the allies' declaration of war on Sweden, the fleet subsidy (600,000 Reichsthaler first named), the Lüneburg troops, the French ambassador.",
     "note": "Candidate readings with strict sign coverage 95.79%; the edition gives no sure-word count, conjectural words and context values keep their uncertainty. 11 May shown as the sample reading."
+   },
+   {
+    "doc": "kopibog-1675-gioe-england-dudout",
+    "label": "Copenhagen to Marcus Gioë in England, ten letters of 23 Jan - 11 June 1675 (images 28-29, 36, 46, 56, 86, 185, 195-196, 207, 219, 229), Brice Dudout, read 17 Nov 2026",
+    "transcription": [
+     "dudout/gioe/transcription_gioe_G23J.txt",
+     "dudout/gioe/transcription_gioe_G30J.txt",
+     "dudout/gioe/transcription_gioe_G06F.txt",
+     "dudout/gioe/transcription_gioe_G13F.txt",
+     "dudout/gioe/transcription_gioe_G09M.txt",
+     "dudout/gioe/transcription_gioe_G15Y.txt",
+     "dudout/gioe/transcription_gioe_G22Y.txt",
+     "dudout/gioe/transcription_gioe_G01J.txt",
+     "dudout/gioe/transcription_gioe_G05J.txt",
+     "dudout/gioe/transcription_gioe_G11J.txt"
+    ],
+    "reading": "dudout/gioe/reading_1675_gioe_england.md",
+    "translation": "dudout/gioe/reading_1675_gioe_england.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.876,
+    "cipher_words": 515,
+    "holes": 16,
+    "cipher_markup": "**",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-07",
+     "note": "Read as sentences: the French passages of the ten letters are coherent from end to end, with the cipher marked in bold and 16 holes marked in place (mostly 123, the King of England, and 419, flotte, codes absent from the sheet). Graded B: 451 of 515 cipher words sure on the K55 sheet alone (0.876); no letter reaches 95% (0.851-0.900, dudout/gioe/count_words.txt). Four of the ten letters (23 Jan, 30 Jan, 6 Feb, 13 Feb) were also read by minimumnz (issues #1287, #1292, #1293, #1296, 5 Dec 2026); both readings agree on the passages compared. The transcriptions are two blind passes by Claude readers, arbitrated on the image; no person checked them."
+    },
+    "summary": "England and the Danish-Swedish quarrel in 1675: the possible recall of the English resident Paul (23 Jan); the English fleet and reprisals in the West Indies (30 Jan); Charles II and the Parliament, an answer 'only dilatory' (6 Feb); Swedish confidence in England (13 Feb); a counter-project for the Swedish ambassador (9 Mar); Swedish aims in London and the mission of Baron Sparre (15 and 22 May); Brandenburg pressing Denmark after The Hague (22 May); the Swedish ambassador's dispatch, marriage yes, treaty suspended (11 June).",
+    "note": "read_share is by words (rule of 19 Nov 2026): sure words on the sheet over cipher words. The decoder is dudout/decode.py with dudout/key_K55.tsv unchanged; python ../decode.py <transcription> reproduces the decryptions."
+   },
+   {
+    "doc": "kopibog-1675-schroeder-meyercrone-dudout",
+    "label": "Copenhagen to Gerhard Schröder (19 Jan, 23 Jan, 6 Feb 1675) and to Henning Meyercrone (6 Feb 1675), cipher passages (images 25R-26L, 29R-30L, 45L, 45R), Brice Dudout, read 17 Nov 2026",
+    "transcription": [
+     "dudout/schroeder-meyercrone/transcription_S19J.txt",
+     "dudout/schroeder-meyercrone/transcription_S23J.txt",
+     "dudout/schroeder-meyercrone/transcription_S06F.txt",
+     "dudout/schroeder-meyercrone/transcription_M06F.txt"
+    ],
+    "reading": "dudout/schroeder-meyercrone/reading_1675_schroeder_meyercrone.md",
+    "translation": "dudout/schroeder-meyercrone/reading_1675_schroeder_meyercrone.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.79,
+    "cipher_words": 100,
+    "holes": 3,
+    "cipher_markup": "**",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-07",
+     "note": "Read as sentences: four short cipher passages in coherent French with three holes marked in place (505, 252 and one unnamed small sign). Graded B: 79 of 100 cipher words sure after a human review of 20 doubtful groups on the image (17 Nov 2026, Brice Dudout); 97 of 100 with the additions file. The descriptive language-model check does not pass on these 309 groups (rank 3/201, z 2.1) and is recorded as it came. Schröder 19 and 23 Jan were also read by minimumnz (issues #1286, #1289, 5 Dec 2026); Schröder 6 Feb and Meyercrone 6 Feb are not read elsewhere in this folder."
+    },
+    "summary": "The Swedish ambassador's memorial goes to the junta (19 Jan); the Duke of Hanover more attached than ever to [252], fear of open war and of an allied diversion into Bremen for Brandenburg, Swedish advantages smaller than announced (23 Jan); dilatory answers to Brandenburg's envoys and the Emperor's courier (6 Feb, both letters).",
+    "note": "read_share is by words (rule of 19 Nov 2026). Readers and arbitration: Claude models; the human review settled 20 single groups on the image without changing the frozen transcriptions."
    }
   ]
  }

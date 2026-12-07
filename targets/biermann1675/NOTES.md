@@ -388,3 +388,12 @@ with `reading_1675-03-23_meyercron.md`). See `dudout/README.md`.
   `reading_1675-02-09_hoeg.md`) are still not in `documents[]` or `outcome.texts`, and the 26 Dudout entries use doc
   ids that `documents[]` does not list. Each of the eleven needs a `documents[]` record, a review and a separate
   English translation file (each reading file carries an English paragraph).
+
+## 7 Dec 2026: further K55 letters contributed by Brice Dudout (Gioë in England, Schröder, Meyercrone)
+
+`dudout/gioe/` (ten letters to Gioë in England, 23 Jan - 11 June 1675, 451 of 515 cipher words sure, 0.876) and
+`dudout/schroeder-meyercrone/` (Schröder 19 Jan, 23 Jan, 6 Feb and Meyercrone 6 Feb 1675, 79 of 100 sure), read in
+part with the image-55 key unchanged, on 17 Nov 2026. Six of these letters (Gioë 23 Jan, 30 Jan, 6 Feb, 13 Feb;
+Schröder 19 and 23 Jan) were published first by minimumnz (5 Dec 2026); for those, ours is an independent
+confirmation. Note: `dudout/key_K55.tsv` (frozen, hash-checked by `dudout/decode.py`) still labels 154 "d'Espagne";
+the sheet and `key.tsv` give the Swedish ambassador, which the readings use. The file is left unchanged.
