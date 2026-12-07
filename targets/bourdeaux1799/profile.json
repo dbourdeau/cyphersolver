@@ -71,7 +71,7 @@
   },
   "key_order": "unknown",
   "word_division": "kept",
-  "sibling_key": "Not Croiset item 34313 (12 shared codes, 0 agree). Possibly the same Berlin code as R1944 (inv. 257, 1801): 7 of 10 shared codes agree in an exploratory comparison; not proved. Not R1941 (Spaen 1808): different system."
+  "sibling_key": "Not Croiset item 34313 (12 shared codes, 0 agree). Same Berlin code in inv. 255 (1799) and inv. 256 (1800): held-out test passed barely on 7 Dec 2026 (dudout/berlin-table/). Possibly the same code as R1944 (inv. 257, 1801): the extended table scores 0.77 on 26 words there, not pre-registered; R1946 (toulon1803 alignment) disagrees, unsettled. Not R1941 (Spaen 1808): different system."
  },
  "conditions": {
   "prior_solution": {
@@ -92,7 +92,7 @@
    "Fable 5.2 (via API): independent key proposal (HIGH codes used in the R4 key) and the partial reading of 0224R; not reviewed by a person"
   ],
   "first_date": "2026-12-04",
-  "last_date": "2026-12-04"
+  "last_date": "2026-12-07"
  },
  "solution": [
   {
@@ -172,6 +172,33 @@
    "kind": "literature search",
    "what": "catalogue.json, leads.json, targets, PRs and issues of the repository: free. Cryptiana: quick check, nothing seen, not thorough.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Seven more cipher/clear-copy pairs from NA 2.01.08 inv. 255 (1799: N° 1, 4, 28, 30, 41) and inv. 256 (1800: N° 60, 98) aligned and merged with the inv. 363 alignments: TABLE-BERLIN.tsv, 1,103 codes (436 HIGH). Development clear copies transcribed in one pass. dudout/berlin-table/.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-BERLIN (+ addendum 'HIGH only', chosen after the leave-one-out development check, timestamped by DigiCert before the table freeze and before the held-out letter was opened; freetsa refused) on N° 26, inv. 256, 4 Mar 1800: score 0.875 (35/40), best of 200 controls 0.392 (gap +0.483), 40 decoded words (minimum 40). Passed barely.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Not pre-registered: the HIGH Berlin table on R1944 (inv. 257, 31 Jan 1801; Daniel's transcription, ^ read as v) scores 0.77 on 26 decoded words against the clear copy (best control 0.26-0.33 by seed). A hint that R1944 is in the same code. Counter-check on R1946 (toulon1803 alignment): 24 of 26 shared HIGH codes disagree; unsettled.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -207,6 +234,12 @@
     "role": "transcription",
     "note": "Cipher pages transcribed, key rebuilt, tests pre-registered and measured, 0224R read in part, by Claude agents (Opus 5.5; Fable 5.2 for the key proposal and the 0224R reading) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 363, not reproduced.",
     "date": "2026-12-04"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Berlin table extended with inv. 255 and 256 (seven pairs), one pre-registered held-out test on N° 26 of inv. 256 (passed barely), R1944 hint; by Claude agents (Opus 5.5) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 255 and 256, not reproduced.",
+    "date": "2026-12-07"
    }
   ],
   "gaps": [
