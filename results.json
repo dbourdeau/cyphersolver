@@ -18,7 +18,7 @@
      "date": "22 Sep 1654",
      "landed": "7 Dec 2026",
      "extent": "partial (35 of 40 cipher words read, 0.875; estimated)",
-     "result": "**Key built from the letter itself** by the contributor, with no key and no deciphered sibling: the clear Spanish around the eleven cipher passages required *por entendido*, which fixed *por recusados*, and the regular table (47 signs; numbered series of five in vowel order, letters that keep the vowel and disguise the consonant) filled in the rest. Read as Spanish with an English translation: the recusal of the Duke of Montalto, both he and the Duke \u201cmi se\u00f1or\u201d (presumably the Infantado) treated as recused, advice not to let on that the petition was known, to write to the King and Don Luis, and to say no cause for suspicion was given to Montalto. Key table checked against the decode here (92 of 92 groups equal); the Albornoz keys K1 and K2 do not fit (0 agreeing signs); no statistical test (92 groups, 26 signs seen once). Open: the five words that are the name codes 141 and 146, 26 signs seen once, the AI transcription not compared with the images. Lead 2707 stays a lead",
+     "result": "**Key built from the letter itself** by the contributor, with no key and no deciphered sibling: the clear Spanish around the eleven cipher passages required *por entendido*, which fixed *por recusados*, and the regular table (47 signs; numbered series of five in vowel order, letters that keep the vowel and disguise the consonant) filled in the rest. Read as Spanish with an English translation: the recusal of the Duke of Montalto, both he and the Duke “mi señor” (presumably the Infantado) treated as recused, advice not to let on that the petition was known, to write to the King and Don Luis, and to say no cause for suspicion was given to Montalto. Key table checked against the decode here (92 of 92 groups equal); the Albornoz keys K1 and K2 do not fit (0 agreeing signs); no statistical test (92 groups, 26 signs seen once). Open: the five words that are the name codes 141 and 146, 26 signs seen once, the AI transcription not compared with the images. Lead 2707 stays a lead",
      "where": "[`targets/antequera1654/`](targets/antequera1654/) · [write-up](https://cyphersolver.com/antequera1654.html)"
     },
     {
@@ -1508,6 +1508,30 @@
    ],
    "rows": [
     {
+     "target": "**Bourdeaux (Berlin) → Agent Van der Goes**, 1799–1800, Nationaal Archief 2.01.08 inv. 363 (letter 0224R of 1 Jul 1800; not a catalogue item)",
+     "date": "1799–1800",
+     "landed": "4 Dec 2026",
+     "extent": "partial (key partial; 0224R decoded, not read)",
+     "result": "**Key in part from the clear copies bound beside the cipher letters, letter 0224R decoded, not read.** A 509-code table (154 codes from about 19 aligned pairs, 355 labelled as proposed by Fable, an AI; the Fable-only ones are not counted as sure) passed one of four pre-registered tests, barely (L0198: 0.857 against a bar of 0.85, +0.462 over the best control, 42 words; N09, L0109 and L0127 failed). A table extended with seven more pairs from inv. 255 and 256 (436 HIGH codes) passed a second test, also barely (N° 26 of 4 Mar 1800: 0.875 on 40 words, the minimum; the HIGH-only choice was made after development scores; R1944 hint and R1946 conflict unsettled). Run on the one letter with no clear copy, it gives a notice that the two inner faces are written with lemon juice, then scraps: about 22% of the words are sure under the project rule (15 of about 67; nine of them use Fable-labelled codes that are also in the aligned clear-copy table). No image: the scans' licence was not checked. Contributed by Brice Dudout, with Claude agents; no person has checked it.",
+     "where": "[`targets/bourdeaux1799/`](targets/bourdeaux1799/) · [write-up](https://cyphersolver.com/bourdeaux1799.html)"
+    },
+    {
+     "target": "**Bourdeaux (St Petersburg) → The Hague**, 1808, Nationaal Archief 2.01.08 inv. 319 (N° 5, N° 9 and the held-out N° 10 of 11 Mar 1808; not a catalogue item; contributed by Brice Dudout)",
+     "date": "23 Feb-11 Mar 1808",
+     "landed": "7 Dec 2026",
+     "extent": "none (key partial, text not read)",
+     "result": "**Key in part from the clear copies bound after the cipher letters; the held-out letter is decoded, not read.** A 687-code table (proposed by an AI model through an API on two aligned letters, classed HIGH 170, MED 247, LOW 270) was frozen as its 170 HIGH codes and passed one pre-registered test on N° 10, never opened before the freeze (freetsa timestamp 5 Dec 2026): score 0.889 against 0.393 for the best of 200 permuted keys, 72 decoded words (bar 40). Those codes give 72 of the 282 words of the clear copy and build no sentence. Only the HIGH codes are validated (HIGH plus MED scored 0.78 on one training letter); a second held-out letter is untried. A different repertory from the Berlin code of bourdeaux1799 (47 shared codes, no shared value). Transcriptions and key by AI agents, no person has checked them; no image, the scans' licence was not checked.",
+     "where": "[`targets/bourdeaux1808/`](targets/bourdeaux1808/) · [write-up](https://cyphersolver.com/bourdeaux1808.html)"
+    },
+    {
+     "target": "**François d'Aerssen (The Hague) → Villeroy**, two letters, BnF Français 15952, Gallica views 112-114 (9 Mar 1607) and 116-118 (13 Mar 1607) (not a catalogue item; contributed by Brice Dudout)",
+     "date": "9 and 13 Mar 1607",
+     "landed": "7 Dec 2026",
+     "extent": "partial (1,131 of 1,285 cipher words sure, 0.880)",
+     "result": "**Key recovered from adjacent plaintext**: a clerk of 1607 wrote the plaintext above every cipher line. A 117-entry key (about 45 letter signs with homophones, and a nomenclator of two-digit numbers in two series told apart by an overline, each in alphabetical order) was aligned from that gloss on five of the six views and tested once, as pre-registered with a DigiCert timestamp, on view 117: score 0.887 against 0.554 for the best of 200 permuted tables, 531 decoded characters (a page the contributor had seen scored in-sample on an earlier table; the held-out tool was not used). With the key both letters re-read from the cipher alone, as French sentences with English translations: 9 March 744 of 812 words sure (0.916), 13 March 387 of 473 (0.818); 140 more probable, 5 unresolved. The cipher corrected the project's own reading of the gloss in several places (Cordeliers, l'Escluse, ministres). Open: the rare nomenclator codes, valued by context and not by the test; the crossed q (m) in the secretary's hand, normalised in the reading; one test page. Readings by AI agents, no person has read them; images linked, one crop on the page.",
+     "where": "[`targets/aerssens1607/`](targets/aerssens1607/) · [write-up](https://cyphersolver.com/aerssens1607.html)"
+    },
+    {
      "target": "**Marqués de Grana (Madrid) → Duque del Infantado (Rome)**, Archivo Histórico de la Nobleza, OSUNA, CT.13, D.6, images 2-3 (PARES 3939362; catalogue 4018, class B; lead by Brice Dudout, issue #1215; contributed by NikhilAPatel, issue #1387, PR #1391)",
      "date": "9 Apr 1650",
      "landed": "6 Dec 2026",
@@ -1554,14 +1578,6 @@
      "extent": "complete (858 of 877 cipher words sure, 0.978)",
      "result": "**Key recovered from adjacent plaintext**: the entry (unknown sender, no decipherment seen) was one cipher sheet of a six-folio packet whose cover letter on f. 100r is signed by Ibarra and whose complete contemporary chancery decipherment stands on ff. 101r-102v. A straddling numerical cipher of 57 signs (digit 3 a word divider, single-digit vowels 2, 4, 6, 8, a twin-row consonant grid, 16 odd-ending syllable, word and nomenclator codes) was found first for its vowels and grid by annealing on the ciphertext, a run that was not frozen or audited; the five nomenclator signs and seven word signs were settled against the decipherment. It reads all 3,346 groups. The 19 bracketed words are four encoder slips and fifteen stem endings. The Duke of Sessa opposes giving Novara to Count Federico Borromeo and proposes Vigevano for Arona. No held-out test was frozen; the transcription is a model's, checked by no person against the images, which are not reproduced.",
      "where": "[`targets/ibarra1560/`](targets/ibarra1560/) · [write-up](https://cyphersolver.com/ibarra1560.html)"
-    },
-    {
-     "target": "**Bourdeaux (Berlin) → Agent Van der Goes**, 1799–1800, Nationaal Archief 2.01.08 inv. 363 (letter 0224R of 1 Jul 1800; not a catalogue item)",
-     "date": "1799–1800",
-     "landed": "4 Dec 2026",
-     "extent": "partial (key partial; 0224R decoded, not read)",
-     "result": "**Key in part from the clear copies bound beside the cipher letters, letter 0224R decoded, not read.** A 509-code table (154 codes from about 19 aligned pairs, 355 labelled as proposed by Fable, an AI; the Fable-only ones are not counted as sure) passed one of four pre-registered tests, barely (L0198: 0.857 against a bar of 0.85, +0.462 over the best control, 42 words; N09, L0109 and L0127 failed). Run on the one letter with no clear copy, it gives a notice that the two inner faces are written with lemon juice, then scraps: about 22% of the words are sure under the project rule (15 of about 67; nine of them use Fable-labelled codes that are also in the aligned clear-copy table). No image: the scans' licence was not checked. Contributed by Brice Dudout, with Claude agents; no person has checked it.",
-     "where": "[`targets/bourdeaux1799/`](targets/bourdeaux1799/) · [write-up](https://cyphersolver.com/bourdeaux1799.html)"
     },
     {
      "target": "**John Leslie, Bishop of Ross → Thomas Howard, Duke of Norfolk**, Chatsworth, BL Cotton MS Caligula C III f. 474 (Planta 1802 item 224; catalogue 933, C)",
