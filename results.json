@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Conrad Biermann (Copenhagen) → Paul von Klingenberg (The Hague)**, German letters in a three-layer cipher mixed with clear text, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, Biermann's copybook 1675 (unit S-1418, images 43–256) and the Koncepter unit that follows it (images 267–280); catalogue 465, narrowed, not removed (contributed by Malcolm McBratney, PR #455, issue #424)",
+     "date": "6 Feb – July 1675 (27 letters; 11 counted)",
+     "landed": "12 Nov 2026",
+     "extent": "partial (3,648 of 4,709 tokens, 77.5%, in eleven letters)",
+     "result": "**Key recovered from ciphertext-only by Malcolm McBratney** (with AI agents; contributed): 29 letter signs, a syllable table 432–525 in alphabetical order and numbered word codes (106 with a value in the final map); a different key from the image-55 key (K55) that reads the Høeg and Meyercron letters of [`targets/biermann1675/`](targets/biermann1675/). Four maps were frozen and time-stamped before the letters they were tested on: the 4 May letter 551 of 729 (75.6%) under v3, seven further copybook letters 2,006 of 2,524 (79.5%) under v3, three drafts 1,091 of 1,456 (74.9%) under v4; only the short letter of 1 June reaches 95%. The contributor's count is strict (a code with no value in the map is never counted) but the intended words were written after decoding by the model that built the key and the transcriber knew the key; counting only words built from signs and syllables gives 28.3%. Rerun here, every figure reproduces; 331 of 333 groups of 4 May and all 62 and 63 groups sampled of 1 June and a draft agree with the images. Further passages (PR #490, not in the count): 22 passages of the drafts units, first reader 6,103 of 8,587 tokens (71.1%) and 2,561 of 3,386 word units (75.6%), blind second readers 78.4% of word units, none at 95%; ten parked passages (logged 70.8%) are not shown, and 13 of the 22 drafts carry policy already printed in 1675's Privy Council protocol. The Scanian War in spring 1675: the King's reply on the fleet, the regiments and boatmen, the Elector of Brandenburg. Open: word codes with no value, the c/g signs in the drafts, sixteen training letters with no count, Klingenberg's own papers Two further copybook letters were decoded with the same key unchanged by Brice Dudout (17 Nov 2026, blind transcription, not in the count above): 30 March read in part (170 of 202 cipher words sure, 0.842, 16 holes and 16 probable words), 10 April decoded, not read (four lines); a postscript (images 72L-72R, 24 Nov 2026) is decoded, not read (33 of 46 words, 71.7%).",
+     "where": "[`targets/klingenberg1675/`](targets/klingenberg1675/) · [write-up](https://cyphersolver.com/klingenberg1675.html)"
+    },
+    {
      "target": "**Dionisio de Antequera Arteaga (Madrid) → Francisco Traña, secretary to the Duke of the Infantado**, Archivo Histórico de la Nobleza, OSUNA, CT.18, D.45(2), images 7-8 (PARES 3935263; lead 2707, one of its three records; contributed by NikhilAPatel, issue #1392)",
      "date": "22 Sep 1654",
      "landed": "7 Dec 2026",
@@ -228,14 +236,6 @@
      "extent": "partial (1,369 of 1,514 signs, 90.4%)",
      "result": "**Key recovered from ciphertext-only by Malcolm McBratney** (with AI agents; contributed): a paired figure alphabet (a bare figure and the same figure with one dot are neighbouring letters), a repeat sign, three word signs, nulls and eleven capital or small-letter codes with no fixed value. Read off the repeats of a frozen transcription with no crib; four transcriptions (one blind, by a separate session) and an adjudication of 138 disputed signs on the images; 0 of 5,000 shuffled keys reach the real score and the repository's validation passes (language-fit checks of a key built on the same text; the order of events is by the contributor's record). The pairing is not shown for g/h and is weak for a/b, and 62 dotted signs are dropped as nulls by context (a possible separator class): all counted not read, as are all 23 code signs. Two lines of the 2000 px image were compared by the verifier (agree); the rest has not been compared by a person. A report to the Medici secretary on Franco-papal dealings (with the proposed code values: the Pope, Siena, a Cardinal, Cervia and Ravenna pledged to the Duke of Ferrara). Open: all eleven code values, h, the 62 dropped signs, 8 unread signs, the date and the writer",
      "where": "[`targets/pagni444/`](targets/pagni444/) · [write-up](https://cyphersolver.com/pagni444.html)"
-    },
-    {
-     "target": "**Conrad Biermann (Copenhagen) → Paul von Klingenberg (The Hague)**, German letters in a three-layer cipher mixed with clear text, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, Biermann's copybook 1675 (unit S-1418, images 43–256) and the Koncepter unit that follows it (images 267–280); catalogue 465, narrowed, not removed (contributed by Malcolm McBratney, PR #455, issue #424)",
-     "date": "6 Feb – July 1675 (27 letters; 11 counted)",
-     "landed": "12 Nov 2026",
-     "extent": "partial (3,648 of 4,709 tokens, 77.5%, in eleven letters)",
-     "result": "**Key recovered from ciphertext-only by Malcolm McBratney** (with AI agents; contributed): 29 letter signs, a syllable table 432–525 in alphabetical order and numbered word codes (106 with a value in the final map); a different key from the image-55 key (K55) that reads the Høeg and Meyercron letters of [`targets/biermann1675/`](targets/biermann1675/). Four maps were frozen and time-stamped before the letters they were tested on: the 4 May letter 551 of 729 (75.6%) under v3, seven further copybook letters 2,006 of 2,524 (79.5%) under v3, three drafts 1,091 of 1,456 (74.9%) under v4; only the short letter of 1 June reaches 95%. The contributor's count is strict (a code with no value in the map is never counted) but the intended words were written after decoding by the model that built the key and the transcriber knew the key; counting only words built from signs and syllables gives 28.3%. Rerun here, every figure reproduces; 331 of 333 groups of 4 May and all 62 and 63 groups sampled of 1 June and a draft agree with the images. Further passages (PR #490, not in the count): 22 passages of the drafts units, first reader 6,103 of 8,587 tokens (71.1%) and 2,561 of 3,386 word units (75.6%), blind second readers 78.4% of word units, none at 95%; ten parked passages (logged 70.8%) are not shown, and 13 of the 22 drafts carry policy already printed in 1675's Privy Council protocol. The Scanian War in spring 1675: the King's reply on the fleet, the regiments and boatmen, the Elector of Brandenburg. Open: word codes with no value, the c/g signs in the drafts, sixteen training letters with no count, Klingenberg's own papers",
-     "where": "[`targets/klingenberg1675/`](targets/klingenberg1675/) · [write-up](https://cyphersolver.com/klingenberg1675.html)"
     },
     {
      "target": "**“Kloge Søren” (Søren Christensen), his Cyprianus**, a book of charms in his own sign alphabet, Funen; Det Kgl. Bibliotek, Dansk Folkemindesamling, DFS 1997/020 (catalogue 2525, removed; contributed by Brice Dudout, PR #419)",
@@ -1229,6 +1229,14 @@
    ],
    "rows": [
     {
+     "target": "**Philip IV → Marquis of Santa Cruz**, governor of Milan, Madrid; Archivo Histórico de la Nobleza, SANTA CRUZ,C.50,D.213 (PARES 12877198, images 32–38); catalogue 725 (contributed by Brice Dudout)",
+     "date": "6 Dec 1630",
+     "landed": "30 Oct 2026",
+     "extent": "partial (1,057 of 1,172 cipher words sure, 90.2%)",
+     "result": "**Key recovered from external plaintext by Brice Dudout** (with AI agents; [his write-up](https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630); contributed): royal cipher A, a homophonic syllabary with a nomenclator; key K6A learned on 14 cipher/decipherment pairs of the same correspondence and tested once on a held-out letter (0.752 of words, 0.857 of characters: passed by one word, on a bar lowered after earlier failed tests; 26 key values added after the test were not tested). The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. 1,057 of 1,172 cipher words are sure (90.2%; probable words count as holes); open: 21 probable words, 94 marked words and five unresolved groups",
+     "where": "[`targets/santacruz1630/`](targets/santacruz1630/) · [write-up](https://cyphersolver.com/santacruz1630.html)"
+    },
+    {
      "target": "**Charles IX → Raymond de Fourquevaux (ambassador in Spain), to be shown to Philip II**, ciphered memorandum with the covering letter of 22 January 1568, Musée national et domaine du château de Pau, P.67.52.7.1-2 (contributed by Brice Dudout, PR #1171, integrated in #1304; the text is printed, Douais 1897 no. LXXIII)",
      "date": "January 1568 (covering letter 22 Jan)",
      "landed": "5 Dec 2026",
@@ -1323,14 +1331,6 @@
      "extent": "complete",
      "result": "**Key recovered from the clear copies of neighbouring letters by Brice Dudout** (with Claude Opus 5.5): key K3f rebuilt on three plain-copy pairs and frozen, held-out test 0.896 of characters and 0.784 of words against 99th-percentile controls of 0.343 and 0.204. This letter has no clear copy; 93 of 94 words read (89 certain, 3 probable, 1 restored); code 197 unresolved. Images not seen here.",
      "where": "[`targets/genes1638/`](targets/genes1638/) · [write-up](https://cyphersolver.com/genes1638.html)"
-    },
-    {
-     "target": "**Philip IV → Marquis of Santa Cruz**, governor of Milan, Madrid; Archivo Histórico de la Nobleza, SANTA CRUZ,C.50,D.213 (PARES 12877198, images 32–38); catalogue 725 (contributed by Brice Dudout)",
-     "date": "6 Dec 1630",
-     "landed": "30 Oct 2026",
-     "extent": "complete (1,162 of 1,171 words)",
-     "result": "**Key recovered from external plaintext by Brice Dudout** (with Claude; [his write-up](https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630); contributed): royal cipher A, a homophonic syllabary with a nomenclator; key K6A learned on 14 cipher/decipherment pairs of the same correspondence and tested on a held-out letter (0.752 of words, 0.857 of characters, met narrowly). The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. Open: 9 words.",
-     "where": "[`targets/santacruz1630/`](targets/santacruz1630/) · [write-up](https://cyphersolver.com/santacruz1630.html)"
     },
     {
      "target": "**Juan de Eraso → Philip IV**, ambassador at Genoa; Archivo General de Simancas, Estado, leg. 3598 no. 44 (PARES 3555178); catalogue 755 (contributed by Brice Dudout)",
@@ -1530,6 +1530,14 @@
      "extent": "partial (1,131 of 1,285 cipher words sure, 0.880)",
      "result": "**Key recovered from adjacent plaintext**: a clerk of 1607 wrote the plaintext above every cipher line. A 117-entry key (about 45 letter signs with homophones, and a nomenclator of two-digit numbers in two series told apart by an overline, each in alphabetical order) was aligned from that gloss on five of the six views and tested once, as pre-registered with a DigiCert timestamp, on view 117: score 0.887 against 0.554 for the best of 200 permuted tables, 531 decoded characters (a page the contributor had seen scored in-sample on an earlier table; the held-out tool was not used). With the key both letters re-read from the cipher alone, as French sentences with English translations: 9 March 744 of 812 words sure (0.916), 13 March 387 of 473 (0.818); 140 more probable, 5 unresolved. The cipher corrected the project's own reading of the gloss in several places (Cordeliers, l'Escluse, ministres). Open: the rare nomenclator codes, valued by context and not by the test; the crossed q (m) in the secretary's hand, normalised in the reading; one test page. Readings by AI agents, no person has read them; images linked, one crop on the page.",
      "where": "[`targets/aerssens1607/`](targets/aerssens1607/) · [write-up](https://cyphersolver.com/aerssens1607.html)"
+    },
+    {
+     "target": "**Unknown → Forbes, secretary to the Crown Grand Treasurer Teodor Wessel (Warsaw → Bielsko/Biała)**, Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów (zesp. 592), 39/592/0/1.7/363 (szukajwarchiwach 6537648; catalogue 1593, class C; contributed by impossiblebearclaw, PR #1440)",
+     "date": "Warsaw, 6 [month torn], autumn 1771 by content (catalogue year 1760 was a placeholder)",
+     "landed": "7 Dec 2026",
+     "extent": "partial (95 of 144 cipher words sure, 66.0%; not blind)",
+     "result": "**Key recovered from adjacent plaintext**: a two-row Polish reciprocal alphabet (37 signs) found on the heading and lines 1-15 with the clear Polish around the cipher words as a guide, frozen with a FreeTSA timestamp and measured once on lines 16-22 (0.3704 against a best control of 0.1852 for 9,999 shuffled keys, z = 11.55, VALIDATED). The 66.0% is from a sign-by-sign review of the whole page by impossiblebearclaw (685 sign corrections) made after the held-out lines were decoded; the blind first pass read 57 of 141 words (40.4%). The dispatch (the Voivode of Kalisz on unpaid troops and Corsica, Branicki ill at Białystok, Ogiński routed and Bielak blamed, the Primate led toward Moscow) reads in part. Open: 49 words (slips, spellings outside the lexicon), the torn month, one cursive sign with more than one value, two currency signs read from context; no scan is shown",
+     "where": "[`targets/forbes1760/`](targets/forbes1760/) · [write-up](https://cyphersolver.com/forbes1760.html)"
     },
     {
      "target": "**Marqués de Grana (Madrid) → Duque del Infantado (Rome)**, Archivo Histórico de la Nobleza, OSUNA, CT.13, D.6, images 2-3 (PARES 3939362; catalogue 4018, class B; lead by Brice Dudout, issue #1215; contributed by NikhilAPatel, issue #1387, PR #1391)",

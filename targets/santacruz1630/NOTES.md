@@ -225,3 +225,9 @@ The gap to `research/reading_audit/v2_score.py` (0.885 on the #710 marked copy, 
 - [x] print: web search for an edition (28 Oct 2026), none found; the Simancas draft is possible but not consulted.
 - [x] key-rebuild: K6A learnt by EM on the pairs; the EM values that `key_K6A.tsv` drops added as `key_K6A_additions_EM.tsv` (18 Nov 2026).
 - [x] retry: every unread group retried with the EM table and the blind check (18 Nov 2026): dol, dul and fri resolved; five groups, 104 and J2 remain.
+
+## Transcription doubts
+
+- J_ underlined J (32/10, 32/15, 32/16) - read: J_ (the code of ciudad(ela)); checked: image, decode; 32/10 chosen blind among shapes (18 Nov 2026), 32/15 and 32/16 seen on the image but not tested blind
+- J2 (32/5) - read: a different sign from J_, value unknown; checked: image, decode (the decryption leaves it unread, "[despachos]" is restored there); seen on the image, not tested blind (it was the faulty reference sample of question q08)
+- the other blind-check shapes (33/8, 35/21, 34/3, 36/1, 36/19, 36/21, 33/1, 33/21) - read: as corrected in transcription.txt; checked: image, decode (the decryption was regenerated from the corrected transcription); blind choice by one reviewer, which confirms shapes and not the key

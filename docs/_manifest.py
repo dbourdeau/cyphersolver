@@ -499,9 +499,9 @@ PAGES = [
          quote='&ldquo;von drey taussent man starckh, empfangen worden&rdquo;',
          author='WAINUT',
          rights='ELTE University Library, Budapest, Manuscripts, G. 4 Fol. Tom. V, p. 1461; plate in Donath, Magyar K&ouml;nyvszemle 80 (1964), p. 57, via EPA'),
-    dict(slug='santacruz1630', label='Philip IV to Santa Cruz 1630', year='1630', y=1630.93, place='Madrid &rarr; Milan', st='solved', stt='key from the ciphertext',
+    dict(slug='santacruz1630', label='Philip IV to Santa Cruz 1630', year='1630', y=1630.93, place='Madrid &rarr; Milan', st='partial', stt='key from external plaintext &middot; partial',
          title='Philip IV to the Marquis of Santa Cruz, Madrid, 6 December 1630',
-         blurb='A seven-page royal cipher letter to the governor of Milan, marked &ldquo;sin descifrar&rdquo; in the Archivo Hist&oacute;rico de la Nobleza (SANTA CRUZ C.50 D.213). Brice Dudout rebuilt the key from fourteen cipher and decipherment pairs of the same correspondence and tested it on a held-out letter (0.752 of words, 0.857 of characters), then read 1,162 of 1,171 words. The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. Contributed by Brice Dudout.',
+         blurb='A seven-page royal cipher letter to the governor of Milan, marked &ldquo;sin descifrar&rdquo; in the Archivo Hist&oacute;rico de la Nobleza (SANTA CRUZ C.50 D.213). Brice Dudout rebuilt the key from fourteen cipher and decipherment pairs of the same correspondence and tested it once on a held-out letter (0.752 of words, 0.857 of characters, passed by one word), then read 1,057 of 1,172 cipher words as sure (90.2%, under the 95% bar). The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. Contributed by Brice Dudout.',
          quote='&ldquo;con el Emperador en estado tan quebrado y desacreditado, se ha soldado la reputaci&oacute;n con ventaja&rdquo;',
          rights='Archivo Hist&oacute;rico de la Nobleza (PARES); text and translation: Brice Dudout, CC BY 4.0'),
     dict(slug='sabran1633', label='Louis XIII&ndash;Sabran cipher 1631&ndash;35', year='1631&ndash;1635', y=1631.24, place='Dijon and Genoa &rarr; Paris', st='partial', stt='read in part',
@@ -931,7 +931,7 @@ PAGES = [
          rights='Archives g&eacute;n&eacute;rales du Royaume, Brussels, via DECODE R1012&ndash;R1015'),
     dict(slug='klingenberg1675', label='Biermann to Klingenberg 1675', year='1675', y=1675.3, place='Copenhagen &rarr; The Hague', st='partial', stt='read in part',
          title='Biermann to Klingenberg: German cipher letters, 1675',
-         blurb='The Danish chancery secretary Conrad Biermann wrote to Paul von Klingenberg at The Hague in German, mixing clear text with a three-layer cipher of letter signs, a syllable table and numbered word codes. Malcolm McBratney, working with AI agents, rebuilt the key from the letters alone and read eleven of them in part: 3,648 of 4,709 cipher tokens (77.5%) under maps frozen before each letter. It is a different key from the one that reads Biermann&rsquo;s letters to H&oslash;eg and Meyercron.',
+         blurb='The Danish chancery secretary Conrad Biermann wrote to Paul von Klingenberg at The Hague in German, mixing clear text with a three-layer cipher of letter signs, a syllable table and numbered word codes. Malcolm McBratney, working with AI agents, rebuilt the key from the letters alone and read eleven of them in part: 3,648 of 4,709 cipher tokens (77.5%) under maps frozen before each letter. Brice Dudout applied the same key, unchanged, to the copybook letter of 30 March (170 of 202 cipher words sure, read in part) and 10 April (decoded, not read). It is a different key from the one that reads Biermann&rsquo;s letters to H&oslash;eg and Meyercron.',
          quote='&ldquo;ohne flotte nicht zu practicieren stehet&rdquo;',
          rights='Rigsarkivet, Copenhagen, TKUA, Tyske Kancelli, Conrad Biermanns kopibog 1675 and the Koncepter unit that follows it (Arkivalieronline); key, transcriptions and readings contributed by Malcolm McBratney with AI models'),
     dict(slug='beuningen1676', label='Van Beuningen to Fagel', year='1676', y=1676.4, place='London &rarr; Gaspar Fagel', st='partial', stt='key from adjacent plaintext, partial',
@@ -1896,6 +1896,12 @@ PAGES = [
          blurb='Four cipher letters of the Branicki family archive in Warsaw, listed as unsolved: Hetman Branicki&rsquo;s plan of a manifesto (22 March 1757), a field report from the Russian army, a fund of 146,000 francs to buy the Lithuanian dietines, and a bloody dietine at Brest. Prabal Gupta found a reciprocal alphabet of twelve pairs from the ciphertext of the first letter, and the same key reads the others; 98.6% of the cipher words read.',
          quote='&ldquo;Quoique le projet concert&eacute; &agrave; Varsovie rencontre des obstacles&rdquo;',
          rights='Letters: Archiwum G&#322;&oacute;wne Akt Dawnych, Warsaw, zesp. 338, 1/338/0/1/446, 1398, 1399, 1400; key and readings by Prabal Gupta (CC BY 4.0)'),
+    dict(slug='forbes1760', footer_date='December 2026', label='Unknown to Forbes 1771', year='autumn 1771', y=1771.8, place='Warsaw &rarr; Bielsko/Bia&#322;a', st='partial', stt='key from adjacent plaintext &middot; partial',
+         author='impossiblebearclaw',
+         title='Unknown to Forbes, secretary to the Crown Grand Treasurer Teodor Wessel, Warsaw, autumn 1771',
+         blurb='An unsigned Polish dispatch on the Bar Confederation, 23 lines of it partly in a two-row reciprocal alphabet, sent to the secretary of the Crown Grand Treasurer. impossiblebearclaw recovered the key from the first lines, froze it with a timestamp and measured it once on the last seven (0.3704 against 0.1852 for the best of 9,999 shuffled keys); a sign-by-sign review of the whole page, made after that test, gives 95 of 144 cipher words as sure (66.0%), under the 95% bar.',
+         quote='&ldquo;chc&#261;cy sobie Korsyk&#281;&rdquo;',
+         rights='Archiwum Pa&#324;stwowe w &#321;odzi, Archiwum rodziny Bartoszewicz&oacute;w, 39/592/0/1.7/363, via szukajwarchiwach; transcription, key and reading: impossiblebearclaw'),
     dict(slug='oginski1772', label='Ogi&#324;ski at Vienna 1772&ndash;74', year='1772&ndash;74', y=1772.6, place='Vienna &rarr; Warsaw', st='partial', stt='read in part',
          title='Ogi&#324;ski&rsquo;s cipher despatches from Vienna, 1772&ndash;1774 (AGAD Zbi&oacute;r Popiel&oacute;w 317)',
          blurb='The Polish envoy&rsquo;s despatches from Vienna to the King and the ministry, in two series with two codes. A code for the French series was recovered from the ciphertext and frozen; one of four held-out blocks passes and builds sentences in part. The Polish series, matched to the cabinet&rsquo;s key card, is not read.',
@@ -4289,4 +4295,5 @@ IMAGES['fourquevaux1568'] = None
 IMAGES['maury1864'] = None
 IMAGES['carpi1515'] = None
 IMAGES['ruggieri1543'] = None
+IMAGES['forbes1760'] = None
 IMAGES['bazin1573'] = ('bazin1573_p189.jpg', 'P. 189, lines 20-27: runs of cipher signs among clear French and clear Latin cover words, the margin decipherment at the left edge', 'Biblioth&egrave;que nationale de France, Cinq cents de Colbert 338, p. 189 (detail of view f111), via Gallica')

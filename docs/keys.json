@@ -6166,6 +6166,14 @@
    "by": "Brice Dudout, with AI agents",
    "year": 1808,
    "note": "Section-marked numerical nomenclator in French, aligned from two cipher letters and their clear copies and classed HIGH, MED, LOW by an AI model through an API; the 170 HIGH codes passed one pre-registered test on N° 10 (0.889, 72 decoded words). MED and LOW are not validated. targets/bourdeaux1808/key.tsv."
+  },
+  {
+   "id": "k-forbes1760-warsaw",
+   "label": "Two-row Polish reciprocal alphabet, Warsaw 1771: 37 signs (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw with an AI model",
+   "year": 1771,
+   "note": "Recovered on the heading and lines 1-15 with the clear Polish around the cipher words as constraints, frozen with a FreeTSA timestamp and measured once on lines 16-22 (0.3704 against a best of 0.1852 for 9,999 shuffled keys); extended to the whole page by the contributor's sign-by-sign review. targets/forbes1760/key.tsv."
   }
  ],
  "links": [
@@ -10080,6 +10088,12 @@
    "target": "bourdeaux1808",
    "how": "partial",
    "note": "170 HIGH codes validated on one held-out letter; the key decodes 72 of its 282 words, so the letter is decoded, not read"
+  },
+  {
+   "key": "k-forbes1760-warsaw",
+   "target": "forbes1760",
+   "how": "rebuilt from",
+   "note": "key recovered from lines H01 and L01-L15 with the clear Polish as a guide, frozen, and measured once on L16-L22 (z = 11.55); the 66.0% is from the reviewed edition, made after that test"
   }
  ],
  "sources": [
@@ -11812,6 +11826,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-bourdeaux1808"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-forbes1760-warsaw"
   }
  ],
  "unlinked": {
