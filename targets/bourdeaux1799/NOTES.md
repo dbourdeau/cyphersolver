@@ -52,6 +52,20 @@ Each rule was hashed and timestamped before the clear copy was opened. R4 used a
 
 Berlin, 1 July 1800, "Confidentieel", 78 groups, no clear copy. The first 36 groups read as a notice: the inner faces are written with lemon juice, please hold them to the heat; the figures that follow are of no value. The second part (42 groups) builds no sentence. About 22 % of the words are sure (31 % in the first part). The next scan, 0225, is a letter in French in invisible ink (lemon) naming Lombard and Haugwitz: this fits, **as a hypothesis only**. To check: whether the inner faces of the sheet show browned writing.
 
+## Berlin table extended to inv. 255 and 256 (7 Dec 2026, `dudout/berlin-table/`)
+
+Seven more cipher / clear-copy pairs (inv. 255, 1799: N° 1, 4, 28, 30, 41; inv. 256, 1800: N° 60, 98) were added to the
+inv. 363 alignments: `TABLE-BERLIN.tsv`, 1,103 codes (436 HIGH). A pre-registered held-out test on N° 26 (inv. 256,
+Berlyn 4 March 1800), HIGH codes only: **score 0.875 (35/40), best of 200 controls 0.392, gap +0.483, 40 decoded words:
+passed barely** (word count exactly at the minimum). The same code was in use in 1799 and in March 1800.
+Departures from the protocol, stated in `dudout/berlin-table/README.md`: the "HIGH only" addendum was chosen after the
+leave-one-out development check but timestamped before the table was frozen and before the letter was opened;
+DigiCert timestamps because freetsa refused; development clear copies transcribed in one pass.
+
+Hint, not pre-registered: the HIGH table on R1944 (inv. 257, 31 Jan 1801) gives 0.77 on 26 words (gap about +0.46 to
++0.49 depending on the seed), on a transcription no person has checked. A counter-check on R1946 (7 Feb 1801) is not
+settled: the `toulon1803` alignment of R1946 disagrees with 24 of 26 shared HIGH codes. See the README.
+
 ## Related codes
 
 - **R1944** (inv. 257, 31 Jan 1801, read by Daniel, `targets/R1944`): in an exploratory comparison (not pre-registered), 7 of 10 shared codes agree. A hint of one Berlin code in 1799-1801, not a proof.
@@ -74,7 +88,7 @@ Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 
 
 - 0224R, second part (42 groups) builds no sentence: blocker `too-short` (no clear copy, 78 groups, many codes absent from the key).
 - 0224R sure-word count: settled 6 Dec 2026 at 15 of about 67 word units (0.22, not the 0.09 of review round 10). The nine words behind `fable-HIGH` labels (zyn, met, geschreven, ik, dezelve, te, ter, van, der) use codes that also stand with the same value in `validation/TABLE-entrainement-v3.tsv` (aligned from the clear copies, rule H), so the key gives them. Still below the read bar. Blocker for more: `no-key-material` (more aligned pairs to test codes that rest on one occurrence).
-- The key is validated on one short letter (L0198, 171 groups, passed barely); a second held-out letter is untried. No blocker: it needs a further pre-registered test, not yet run.
+- The key is validated on one short letter (L0198, 171 groups, passed barely). A second held-out test with the extended Berlin table (`dudout/berlin-table/`, N° 26 of inv. 256, 7 Dec 2026) also passed barely (40 words, at the minimum). A longer held-out letter would make it firmer.
 - The physical check (do the inner faces of the sheet show browned lemon-juice writing?) needs the original: blocker `physical-access`.
 - The 0224R scan has 3 groups with the double-stroke mark that the measuring script skips (78 counted, 81 in the file).
 
