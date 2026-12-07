@@ -1,14 +1,14 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. The current checkpoint has 201 additional entries, for 2,600 total. The goal remains active with 299 promotions remaining. No pre-existing catalogue records have changed.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, the current checkpoint has 186 net additional entries, for 2,585 total. The goal remains active with 314 promotions remaining. No pre-existing catalogue records have changed.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Twenty-four additions have online ciphertext examined, comprising 17 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 177 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
+Twenty-four additions have online ciphertext examined, comprising 17 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 162 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
-The first checkpoint admitted 114 entries. The second added 69, reaching 183. The third adds 13, reaching 196. The full catalogue validator reports zero problems at the present checkpoint.
+The first checkpoint admitted 114 entries. The second added 69, reaching 183. The third added 13, reaching 196. Later admissions briefly reached 205 before the audit withdrew or held 19 cases, reducing the authoritative count to 186. The full catalogue validator reports zero problems at the present checkpoint.
 
 The root reviewed Scott’s Anne Percy thesis and all three photographed body pages of Thomas Morgan’s letter of 25 December 1577, TNA SP 53/10/99. Dense cipher blocks remain untranscribed in the scholarly edition. The thesis PDF and rendered pages were deleted after review.
 
@@ -24,4 +24,6 @@ A British Library entry still calling Cecil’s 11 September 1559 letter undecip
 
 One further exact Innocenza Barberini letter was admitted, BAV Barb. lat. 10474 f. 206r, 26 February 1639. Parisi’s itemized manuscript study expressly says the decipherment named in the endorsement is absent. This is distinct from the June 1638 witness already catalogued.
 
-A further five exact Salazar y Castro witnesses were admitted, reaching 201 net additions. Each inventory description expressly notes the absence of the decipherment. Neighboring readings and same-date letters were checked for differences in sender, recipient or date. The 1655 Medici witness differs from catalogue 3781, a 20 March 1657 dispatch.
+Five Salazar y Castro witnesses were initially admitted. The audit withdrew S?nchez?s 17 June 1528 letter after locating its Calendar reading; four remain admitted. Each inventory description expressly notes the absence of an appended decipherment, which does not itself rule out a published reading. Neighboring readings and same-date letters were checked for differences in sender, recipient or date. The 1655 Medici witness differs from catalogue 3781, a 20 March 1657 dispatch.
+
+The [source and duplicate audit](../sweep_2026-12-06_500_audit/README.md) records the 19 corrections and holds. The latest four admissions are three precise Otto di Pratica witnesses (#4454?4456) and Stair?s 27 February 1710 cipher report to Townshend (#4457).
