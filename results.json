@@ -1564,6 +1564,14 @@
      "where": "[`targets/forbes1760/`](targets/forbes1760/) · [write-up](https://cyphersolver.com/forbes1760.html)"
     },
     {
+     "target": "**Carl Fredrik von Höpken and Edvard Carlson (Constantinople) → King Fredrik I and the Estates**, the 63-page Secret Riksdag Relation, Riksarkivet, Diplomatica Turcica SE/RA/2119/2119.1/I/9/21 (R0003582) images 416R–447R, with glosses from I/9/28 (R0003637) (part of catalogue 1771, narrowed; catalogue 2244 noted; contributed by uppla, PR #1428)",
+     "date": "20/31 Oct 1740",
+     "landed": "7 Dec 2026",
+     "extent": "partial (4,614 of 5,075 cipher words verbatim, 0.909)",
+     "result": "**Key recovered based on adjacent plaintext**: the third Höpken–Carlson code (four-digit groups 1000–2999, a Swedish syllabary with word codes), built by alignment with 10,852 glossed groups of the same code; an earlier frozen key passed two held-out tests on other dispatches (p <= 0.0020 each, the freeze not on the registry) and a language-model check passes. The final 665-value key reads a bare report on the Ottoman empire, the 1739 peace with Russia and the Swedish–Ottoman alliance: 96.04% of groups are in the key. Different from the earlier Höpken–Carlson keys (0 of 99 groups agree with hopken1739, 3 of 151 with hopken1740). Open: 413 group occurrences not in the key (272 words with unread groups, 129 guessed words), 62 repairs, 136 doubtful readings; AI sessions only, no person checked the images.",
+     "where": "[`targets/hopken1740_code3/`](targets/hopken1740_code3/) · [write-up](https://cyphersolver.com/hopken1740-code3.html)"
+    },
+    {
      "target": "**Marqués de Grana (Madrid) → Duque del Infantado (Rome)**, Archivo Histórico de la Nobleza, OSUNA, CT.13, D.6, images 2-3 (PARES 3939362; catalogue 4018, class B; lead by Brice Dudout, issue #1215; contributed by NikhilAPatel, issue #1387, PR #1391)",
      "date": "9 Apr 1650",
      "landed": "6 Dec 2026",
@@ -3057,6 +3065,14 @@
      "extent": "complete (all five letters above 95% of their words: nos. 38 to 42 at 0.968, 0.975, 0.977, 0.954 and 0.976; re-measured 7 Dec 2026)",
      "result": "**Read after matching with a key from the same collection**: two tables in F 474 (image 24, numbers 1-1200 for words, syllables and names; image 18, a letter table of 210-841, inverted) read nos. 38-41 and no. 42. The bundle is bound as Choiseul's letters, but nos. 38-41 are the abbé du Prat's and Breteuil's, on the Diet and Sweden; no. 42 tells Beylon that Choiseul agrees to his coming to France at the court's expense (the baths for his arm as pretext). No key was rebuilt from the ciphertext. Classed read on 7 Dec 2026, after the contributor's corrections of that day (11 key values, 15 letter places, after checks by A. Beling and Brice Dudout) lifted nos. 39 and 41 over the owner's 95% bar; no. 41 clears it by 0.004 only. The tables were read from the images by AI readers (two independent readings agreed on 86.4% and 91.4% of the numbers used in nos. 38-41 before the corrections, 96.8% in no. 42), and apart from nine letter positions read by one person no one has checked them or the transcriptions. Open: 78 groups of nos. 38-41 whose table value does not fit, the first eight groups of no. 41, three groups of no. 42. No image is shown.",
      "where": "[`targets/beylon1769/`](targets/beylon1769/) · [write-up](https://cyphersolver.com/beylon1769.html)"
+    },
+    {
+     "target": "**George I Rákóczi (Sárospatak) → Queen Christina of Sweden**, Riksarkivet, Diplomatica Transsylvanica SE/RA/2119/2119.5/4 item 3, R0003533_00008–00009 (catalogue 4022, a single letter; contributed by minimumnz, PR #1435, and independently by Craig Vander Galien, issue #1407)",
+     "date": "22 Feb 1644",
+     "landed": "7 Dec 2026",
+     "extent": "partial (17 holes in about 120 cipher words, about 0.86; estimated)",
+     "result": "**External key matched** (not known key: the Swedish–Transylvanian Latin codebook facsimile on Wikimedia Commons is not filed with the letter or tied to it by any record, and was matched by the catalogue vetting): a 24-letter homophonic table (five signs per letter) with a numbered nomenclator of 50 entries used, applied by two readers working apart. Their transcriptions agree on every group but one digit and the Latin agrees clause by clause: the 1644 campaign opened, the land beyond the Tisza taken but for one fortress, 136,000 imperial thalers and 3,000 infantry asked, and no exclusion from the general peace. Open: the pair after *defectum aliquem*, a few codes that give no sense, three fold-damaged endings, one digit and one sign on which the readers differ; the key table was not compared with the facsimile here; AI sessions only, no person checked the images.",
+     "where": "[`targets/rakoczi1644/`](targets/rakoczi1644/) · [write-up](https://cyphersolver.com/rakoczi1644.html)"
     },
     {
      "target": "**Dabney H. Maury (Mobile) → Gen. G. T. Beauregard (Tuscumbia)**, telegram with five Vigenère groups on a South-Western Telegraph Company form, The Rosenbach, *The telegraphic history of the Civil War, 1861–1865*, AMs 434/16 (no catalogue entry; contributed by Andrew Beling with AI agents)",

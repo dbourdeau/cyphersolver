@@ -54067,7 +54067,7 @@
    "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (Brev till Kungl. Maj:t, 1739-1741)",
    "folio_note": "568 images (R0003582). Full-page cipher at about images 18, 34, 50, 115-196, 244-293, 341, 389-470; interlinear writing visible only around images 260 and 325.",
    "cls": "A",
-   "status": "Catalogue: plain \"Brev till Kungl. Maj:t\". About a third of the sampled images are whole pages of numbers; only a few carry a visible decipherment.",
+   "status": "Catalogue: plain \"Brev till Kungl. Maj:t\". About a third of the sampled images are whole pages of numbers; only a few carry a visible decipherment. Narrowed 7 Dec 2026: images 416R-447R (the bare 63-page Secret Riksdag Relation of 20/31 Oct 1740) are on targets/hopken1740_code3/.",
    "why": "The densest cipher volume seen in the sweep: Sweden-Ottoman alliance diplomacy on the eve of the 1741 war with Russia.",
    "importance": 4,
    "solvability": 4,
@@ -54128,8 +54128,8 @@
    "ark": "",
    "scored": "vetted",
    "outcome": "attempted, open",
-   "known": "Two folders work glossed pages of this volume; no bare despatch of the volume is read. targets/hopken1740 (written up, docs/hopken1740.html; class read in part): the despatch of 15/26 Jan 1740, images 321-342 (two copies; 321-333 glossed, 334-342 bare), transcribed from the Swedish decipherment of the time, 3,411 of 3,450 groups in confident words; its second-code key reads in part three bare documents in other volumes (I/9/27, I/9/29; 1,092 of 1,260 words, 86.7%), outside this entry. targets/hopken1739 (status in progress, no page; WAINUT): the first code, rebuilt as a 184-group list from the glosses of images 255-257 and 260, read in part from the gloss (316 words, 58.9% on confirmed key values); the bare postscript of image 263 decoded, not read.",
-   "open": "The bare cipher pages of the volume (the survey lists about images 18, 34, 50, 115-196, 244-293 and 389-470 besides the glossed ones above), not attempted: the hopken1739 first-code key and the hopken1740 second-code key have not been tried on them. The postscript of image 263 (15 groups not in the key). The volume is online (R0003582); no outside blocker is recorded.",
+   "known": "Two folders work glossed pages of this volume; no bare despatch of the volume is read. targets/hopken1740 (written up, docs/hopken1740.html; class read in part): the despatch of 15/26 Jan 1740, images 321-342 (two copies; 321-333 glossed, 334-342 bare), transcribed from the Swedish decipherment of the time, 3,411 of 3,450 groups in confident words; its second-code key reads in part three bare documents in other volumes (I/9/27, I/9/29; 1,092 of 1,260 words, 86.7%), outside this entry. targets/hopken1739 (status in progress, no page; WAINUT): the first code, rebuilt as a 184-group list from the glosses of images 255-257 and 260, read in part from the gloss (316 words, 58.9% on confirmed key values); the bare postscript of image 263 decoded, not read. targets/hopken1740_code3 (hopken1740-code3.html, uppla, PR #1428; class read in part): the third code (groups 1000-2999), its key rebuilt from 10,852 glossed groups of this volume and I/9/28; reads images 416R-447R, the 63 bare page sides of the Secret Riksdag Relation of 20/31 Oct 1740, 4,614 of 5,075 cipher words verbatim (0.909). It agrees with the hopken1739 key on 0 of 99 common groups and with the hopken1740 key on 3 of 151.",
+   "open": "The bare cipher pages of the volume other than images 416R-447R (the survey lists about images 18, 34, 50, 115-196, 244-293, 389-415 and 448-470 besides the glossed ones above), not attempted: the hopken1739 first-code key, the hopken1740 second-code key and the Code 3 key of hopken1740_code3 have not been tried on them. The postscript of image 263 (15 groups not in the key). The volume is online (R0003582); no outside blocker is recorded.",
    "as_of": "2026-11-27",
    "vetting": {
     "date": "2026-11-02",
@@ -66114,7 +66114,7 @@
    "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/28 (Brev till kanslipresidenten, 1742)",
    "folio_note": "567 images (R0003637). Image 227: a French \"extrait de la traduction\" of a letter with whole lines of four-digit numbers and French written between them; image 482: a Swedish letter of 22 Sept 1742 with three number blocks glossed in Swedish; underlined interlinear passages also at about 29, 86, 114, 397, 539 (thumbnails).",
    "cls": "A",
-   "status": "Catalogue: plain letters to the chancery president. Same four-digit code as the sibling volumes 9/20-9/23 and 9/29; glosses written over the numbers show the passages were read on receipt. Narrowed 13 Nov 2026: image 227 (with 228 and 229, the Khan of Crimea's letter to the King of Sweden, a glossed French extract) is on hopken1740, where it tested the frozen key (487 of 602 groups); the rest of the volume (bare runs, other glossed passages, image 482 in another code) is not worked.",
+   "status": "Catalogue: plain letters to the chancery president. Same four-digit code as the sibling volumes 9/20-9/23 and 9/29; glosses written over the numbers show the passages were read on receipt. Narrowed 13 Nov 2026: image 227 (with 228 and 229, the Khan of Crimea's letter to the King of Sweden, a glossed French extract) is on hopken1740, where it tested the frozen key (487 of 602 groups); the rest of the volume (bare runs, other glossed passages, image 482 in another code) is not worked. Also 7 Dec 2026: the glossed pages of images 476-563 supplied the held-out test and 4,293 training groups for the third-code key of hopken1740_code3.",
    "why": "The last Höpken-Carlson volume (1742, after the Swedish defeat in Finland): the Ottoman side of the Hat government's foreign policy, with plaintext cribs for every passage.",
    "importance": 3,
    "solvability": 5,
@@ -66197,7 +66197,7 @@
    },
    "repository": "riksarkivet",
    "outcome": "attempted, open",
-   "known": "Images 227-229 (the Khan of Crimea's letter, a glossed French extract) are on targets/hopken1740/ (hopken1740.html, WAINUT, PR #503): read from the contemporary gloss; against the frozen 1741 key alone 205 of 256 cipher words verbatim (80.1%), used as a test of that key. Same four-digit code as volumes 9/20-9/23 and 9/29.",
+   "known": "Images 227-229 (the Khan of Crimea's letter, a glossed French extract) are on targets/hopken1740/ (hopken1740.html, WAINUT, PR #503): read from the contemporary gloss; against the frozen 1741 key alone 205 of 256 cipher words verbatim (80.1%), used as a test of that key. Same four-digit code as volumes 9/20-9/23 and 9/29. targets/hopken1740_code3 (uppla, PR #1428) used the glossed Sept-Dec 1742 pages, images 476-563 and others, of this volume to test and extend the third-code key (a different code from the second-code key of hopken1740); the bare runs of the volume are not read.",
    "open": "The rest of volume I/9/28: the bare code runs, the other glossed passages and image 482 (another code), not worked. Not blocked (Riksarkivet images online).",
    "as_of": "2026-11-27"
   },
@@ -124958,80 +124958,6 @@
     "verdict": "open"
    },
    "repository": "tna"
-  },
-  {
-   "id": 4022,
-   "counted": true,
-   "year": 1644,
-   "date": "22 Feb 1644",
-   "title": "George I Rákóczi to Queen Christina, mixed numeric and sign cipher from Sárospatak",
-   "correspondents": "George I Rákóczi → Christina, Queen of Sweden",
-   "place": "Sárospatak",
-   "language": "Latin",
-   "region": "Central Europe",
-   "period": "1611-1650",
-   "shelfmark": "Riksarkivet SE/RA/2119/2119.5/4, item 3, R0003533 frames 8–9",
-   "folio_note": "About 20 lines containing dotted numbers and graphic signs on frame 8 right, with isolated superscripts. The dateline and signature are on frame 9 left. The April date on frame 8 is a docket.",
-   "cls": "B",
-   "status": "Open. The scan has scattered word and suffix readings and a matching cipher table is available. No continuous reading located.",
-   "why": "The cipher conceals parts of the Transylvanian prince's report to the Swedish crown at the start of his 1644 campaign.",
-   "importance": 4,
-   "solvability": 5,
-   "difficulty": 3,
-   "score_note": "Scored from 2400-pixel archive images. The mixed alphabet and apparently partial annotations warrant a key and edition check.",
-   "verify": "Inspect Ágoston Ötvös's 1848 cipher edition and copies of Christina's incoming letters for a prior continuous reading. The Swedish–Transylvanian nomenclator on p. 14 of the Racozy-Chiffer-Transsylvanica facsimile matches the opening 60.42.63 as Latin cum and fits the later clause referring to plenipotentiary letters. A complete reading has not been verified.",
-   "links": [
-    {
-     "label": "Cipher, frame 8",
-     "href": "https://sok.riksarkivet.se/bildvisning/R0003533_00008"
-    },
-    {
-     "label": "Signature and date, frame 9",
-     "href": "https://sok.riksarkivet.se/bildvisning/R0003533_00009"
-    },
-    {
-     "label": "1975 calendar, p. 64",
-     "href": "https://real-eod.mtak.hu/16644/1/AkademiaiKiado_003080.pdf#page=66"
-    },
-    {
-     "label": "Wibling's documents for 1644",
-     "href": "https://real-j.mtak.hu/4100/1/MagyarTortenelmiTar_1892_40_3_15.pdf#page=609"
-    },
-    {
-     "label": "Swedish–Transylvanian key facsimile",
-     "href": "https://commons.wikimedia.org/wiki/File:Racozy-Chiffer-Transsylvanica.pdf"
-    }
-   ],
-   "seen": "image",
-   "source": "Riksarkivet Diplomatica Transsylvanica sweep, 6 Dec 2026",
-   "prior_art": "No exact result in initial searches by caption, archive identifier, and letter incipit. The 1873 edition gave no text-search match for the incipit or distinctive words. The 1644 section of Wibling's edition jumps from January to August. DECODE searches by image series, Sárospatak, and Rakoczy gave no matches, and the first results under Rákóczi were unrelated later records. The repository names the frame in lead 2243 as a separate follow-up. The Ötvös edition remains unchecked.",
-   "needs_archive_scan": "no",
-   "access_note": "Public Riksarkivet scans.",
-   "access": "online",
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "Riksarkivet Diplomatica Transsylvanica SE/RA/2119/2119.5/4, item 3, R0003533_00008 right and R0003533_00009 left. Public IIIF scans and the 1975 calendar, p. 64.",
-     "extent": "About 20 lines contain cipher on frame 8 right. Frame 9 left carries the signature and 22 February 1644 dateline. Frame 8 also has an April docket.",
-     "cipher": "Dotted numbers and alternate graphic symbols within Latin prose. Some word codes bear brief superscript Latin endings or isolated glosses. Extended runs have no continuous interlinear reading."
-    },
-    "prior_art": {
-     "decode": "Searched R0003533, Sárospatak, Rakoczy and Rákóczi. No matching ciphertext under the archive identifiers or place. The surname hits inspected concern other letters and keys.",
-     "tomokiyo": "Searched Cryptiana's Unsolved Historical Ciphers and site index for Rakoczi, Rakoczy, the date, and the Swedish correspondent. No exact item or reading located.",
-     "lasry": "Searched the Lasry index at Cryptiana and publication searches for both surname spellings with Transylvania, Christina and Stockholm. No matching letter or decipherment found.",
-     "edition": "Szilágyi's 1873 Swedish and French alliance papers jump from 2 to 25 February. Wibling's 1892 Swedish archive edition, pp. 605–622, contains no February letter in its 1644 section. The 1975 calendar identifies item 3 without supplying the reading. Láng classifies Ötvös's 49-letter set as Hungarian, whereas the Swedish letter and matching codebook are Latin. The Ötvös facsimile itself was unavailable.",
-     "literature": "Vámos and Vadai's dated inventory covers the 1634–1636 Pázmány exchange, a different channel. Láng's repertory, HistoCrypt and Cryptologia searches, and exact-date searches in Hungarian, Swedish, French and German supplied no reading of this letter."
-    },
-    "key_held": "Swedish–Transylvanian Latin nomenclator in the Commons Racozy-Chiffer-Transsylvanica facsimile, pp. 2–10 and 13–14. The alphabet and a high-value vocabulary entry were checked on the manuscript.",
-    "key_check": "The opening groups 60.42.63 map to Latin cum on p. 14, and the code 1954 after etiam juxta corresponds to plenipotentiary letters. These checks establish a likely match. No continuous decipherment is on record.",
-    "duplicates": "known.py searches for R0003533 and 22 Feb 1644 found the sweep and former lead 2243 for different leaves. No catalogue row for item 3. DECODE and open GitHub issue and PR searches found no matching item.",
-    "verdict": "open"
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "riksarkivet"
   },
   {
    "id": 4023,
