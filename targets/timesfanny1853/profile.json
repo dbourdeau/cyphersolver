@@ -256,7 +256,7 @@
     {
       "date": "2026-12-07",
       "kind": "verification",
-      "what": "Maintainer replay (decode.py, own code): the stated key applied to the printed ciphertext of the five advertisements gives 96 cipher words, of which 71 are his reading word exactly (0.740), 23 differ by a one- or two-letter slip he lists (n for u, a dropped letter, i for e and so on) and 2 are doubtful. The key is reproduced; the repairs and the slips are not checked against The Times.",
+      "what": "Maintainer replay (decode.py, own code): the stated key applied to the printed ciphertext of the five advertisements gives 96 cipher words, of which 70 are his reading word exactly (0.729), 24 differ by a one- or two-letter slip he lists (n for u, a dropped letter, i for e and so on) and 2 are doubtful. The key is reproduced; the repairs and the slips are not checked against The Times.",
       "technique": [
         "key matching"
       ],
@@ -279,7 +279,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Per the contributor, an annealing solve with English quadgrams over the five advertisements together, then reading by hand; no decipherment or sibling key used (he checked Cryptiana and the 1881 notes; Palmer 2005 unchecked). Replayed here: the key gives 71 of 96 cipher words as his reading.",
+    "method_basis": "Per the contributor, an annealing solve with English quadgrams over the five advertisements together, then reading by hand; no decipherment or sibling key used (he checked Cryptiana and the 1881 notes; Palmer 2005 unchecked). Replayed here: the key gives 70 of 96 cipher words as his reading.",
     "first_break": false,
     "contribution": [
       "transcription",
@@ -288,7 +288,7 @@
     "fraction_read": 0.625,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "measured with research/reading_audit/v10_relabel.py on reading_466.md ... reading_753.md pooled: 72 words, 27 holes (every [?word] a hole); by the key output alone 71 of 96 cipher words (0.740), decode.out",
+    "fraction_read_source": "measured with research/reading_audit/v10_relabel.py on reading_466.md ... reading_753.md pooled: 72 words, 27 holes (every [?word] a hole); by the key output alone 70 of 96 cipher words (0.729), decode.out",
     "verification": [
       "none"
     ],
@@ -310,7 +310,7 @@
     ],
     "gaps": [
       {
-        "item": "The Times pages (Times Digital Archive, Gale) not compared with the 1881 text: the 23 slips may be misprints of the book",
+        "item": "The Times pages (Times Digital Archive, Gale) not compared with the 1881 text: the 24 slips may be misprints of the book",
         "blocker": "needs-physical-access",
         "detail": "Gale is behind a subscription; the contributor could not reach it either."
       },
@@ -376,7 +376,7 @@
         "state": "read in part",
         "read_share": 0.538,
         "summary": "Willie to Fanny: he loves her better than ever, thanks and blesses her for Mark's papers, and says she has not forgotten him.",
-        "note": "17 of 27 cipher words come out of the key as his reading, 9 carry a one- or two-letter slip read from the sense, 1 doubtful (decode.out).",
+        "note": "16 of 27 cipher words come out of the key as his reading, 10 carry a one- or two-letter slip read from the sense, 1 doubtful (decode.out).",
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",

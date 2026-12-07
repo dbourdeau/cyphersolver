@@ -1789,7 +1789,7 @@ PAGES = [
     dict(slug='timesfanny1853', footer_date='December 2026', label='Willie and Fanny, The Times 1853-56', year='1853&ndash;56', y=1853.5, place='London', st='partial', stt='read in part',
          author='Anton Zaytsev',
          title='Willie and Fanny, The Times personal column, 1853&ndash;56',
-         blurb='Five cipher advertisements in the personal column of The Times between Willie and Fanny (Clay 1881 Nos. 466, 467, 520, 539, 753). A contributor found one reciprocal letter key for all five by annealing over them together and read them as short English messages; 71 of the 96 cipher words come out of the key exactly and 23 differ by a slip of a letter or two. The text is the 1881 book&rsquo;s, not The Times&rsquo;s, and prior art in Palmer 2005 was not checked.',
+         blurb='Five cipher advertisements in the personal column of The Times between Willie and Fanny (Clay 1881 Nos. 466, 467, 520, 539, 753). A contributor found one reciprocal letter key for all five by annealing over them together and read them as short English messages; 70 of the 96 cipher words come out of the key exactly and 24 differ by a slip of a letter or two. The text is the 1881 book&rsquo;s, not The Times&rsquo;s, and prior art in Palmer 2005 was not checked.',
          quote='&ldquo;Your letter is again guessed! Try once more!!&rdquo;',
          rights='Text of the advertisements: Alice Clay (1881), public domain, via Project Gutenberg; reading: Anton Zaytsev'),
     dict(slug='timesdominoes1853', footer_date='December 2026', label='DOMINOES, The Times 1853', year='23 December 1853', y=1853.97, place='London', st='partial', stt='read in part',
