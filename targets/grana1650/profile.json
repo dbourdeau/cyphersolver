@@ -143,6 +143,25 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 589 tokens, 65 types, es-golden-age order 4: reading -2.087 per letter; random keys -4.321 (z 7.3); key annealed onto shuffled ciphertext best -2.805 (mean -2.827, z 31.7); annealer on the real text -2.231. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Independent attempt reported by Brice Dudout (comment on issue #1387, 7 Dec 2026; not filed, not re-run here): a key built on 3 Dec from the same 28 April pair and frozen (SHA-256 52dd2ea7..., RFC 3161 timestamp); one held-out measurement on tokens 1066 to the end of the 28 April letter (143 tokens) gave 0.841 against his own 0.85 threshold, 200 shuffled controls at most 0.473; nothing was submitted. His 9 April reading (that key plus later changes) had about 105 sure words of about 150, unvalidated.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Brice Dudout's account compared with the filed reading (his words, his reading not seen): same text from 'el ynterin del' to 'solicite ... sus negocios'; his systematic error g- for b/v (gogierno, sergicio, gera) is explained by the filed corrections 61 to 41 and 62 to 42; the filed reading corrects his se ha proveido, otra mudanza, en esta corte, Dios, algo activo, entremetimiento, con amor. No word of the filed reading is contested. No word moves from probable to sure: that needs a person's comparison with the images. He offers to share his key and reading for the corrected groups.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
