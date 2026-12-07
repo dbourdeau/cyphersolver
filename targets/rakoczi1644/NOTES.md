@@ -1,8 +1,8 @@
 # George I Rákóczi to Queen Christina of Sweden, Sárospatak, 22 February 1644 (catalogue 4022)
 
-Status: read (with minor scribal-slip restorations and one 2-word unresolved phrase, verified independently by a blind second reader).
+Status: read in part (17 holes in about 120 cipher words, read share about 0.86, under the 0.95 bar; the PR called it read). Two independent readings agree: this folder's (PR #1435) and CraigVG's (issue #1407), see `COMPARISON_issue1407.md`.
 
-Contributed by **minimumnz** (https://github.com/minimumnz), 7 December 2026; primary transcription and decryption by Gemini, independently blind-verified on fresh manuscript strips + codebook pages by OpenAI Codex (`gpt-6.2-astra`, see `VERIFY.md`). No human palaeographer checked the text.
+Contributed by **minimumnz** (https://github.com/minimumnz), 7 December 2026; primary transcription and decryption by an AI session, independently blind-verified on fresh manuscript strips + codebook pages by an independent AI session (`gpt-6.2-astra`, see `VERIFY.md`). No human palaeographer checked the text.
 
 ## Document and images
 
@@ -27,18 +27,40 @@ Written from Sárospatak at the exact opening of George I Rákóczi's 1644 campa
 
 ## Transcription doubts
 
-- `694^u` (L05) - read: `[?exercitu]` (codebook `694` = *felicitas*); checked: image, decode, blind Codex; likely scribal transposition or neighboring code slip for *exercitu*.
-- `199^ros` (L06) - read: `[?processuros]` (codebook `199` = *anxietas*); checked: image, decode, blind Codex; future participle paralleling *gesturos*, exact verb uncertain.
-- `1037^e` (L15) - read: `[?mediatione]` (codebook `1037` = *medicamentum*); checked: image, decode, blind Codex; conjectural restoration from context before *eiusdem*.
-- `1554^ti` (L17) - read: *suscepti* (`1554` = *suscipere*); checked: enlarged strip 2, decode; blind Codex read `1154^ri` (*nutare*), enlarged crop shows `1554^ti`, giving exact Latin *belli iam suscepti continuationem*.
-- `439^ito 1562^ore` (L17) - read: `[?debito] [?tempore]` (`439` = *debilitare* next to `438` = *debere*; `1562` = *tempestas* near `1564` = *tempus*); checked: image, decode, blind Codex; classic ±1/±2 codebook-line slip.
-- `26` in `imperi{+a}libus` (L19) - read: *imperialibus* (`26` = `t` in regular series); checked: p. 14 right; the third numeral under `A` on p. 14 visually resembles `26` instead of `28`, explaining the clerk's choice.
-- `V 24 12 36 65 45 24 16 70 theta D 73 eight` (L20–L21) - read: `[... 2]` (decodes literally `enabsenniawsd`); checked: image, decode, blind Codex; partly resembles *in absentia*, ending unresolved.
-- `1994` (L27) - read: `[?pacem]` (codebook `1994` = *November*; `1944` = *pacem tractare*); checked: image, decode, blind Codex; likely scribal slip `1994` for `1944` echoing L22–23 *universali pace*.
-- `12 / 47 / crossbox / oval` single-letter slips (L24, L28) - read: `dili{+g}ente{+r} req{+u}irimus`, `{+u}t`; checked: image, decode, blind Codex; single-character scribal slips in unambiguous Latin words.
+- `694^u` (L05) - read: `[?exercitu]` (codebook `694` = *felicitas*); checked: image, decode, blind the verifier; likely scribal transposition or neighboring code slip for *exercitu*.
+- `199^ros` (L06) - read: `[?processuros]` (codebook `199` = *anxietas*); checked: image, decode, blind the verifier; future participle paralleling *gesturos*, exact verb uncertain.
+- `1037^e` (L15) - read: `[?mediatione]` (codebook `1037` = *medicamentum*); checked: image, decode, blind the verifier; conjectural restoration from context before *eiusdem*.
+- `1554^ti` (L17) - read: *suscepti* (`1554` = *suscipere*); checked: image (enlarged strip 2), decode; the blind second pass read `1154^ri` (*nutare*), enlarged crop shows `1554^ti`, giving exact Latin *belli iam suscepti continuationem*.
+- `439^ito 1562^ore` (L17) - read: `[?debito] [?tempore]` (`439` = *debilitare* next to `438` = *debere*; `1562` = *tempestas* near `1564` = *tempus*); checked: image, decode, blind the verifier; classic ±1/±2 codebook-line slip.
+- `26` in `imperi{+a}libus` (L19) - read: *imperialibus* (`26` = `t` in regular series); checked: image, decode (`26` is `t`, the sense wants `a`); p. 14 right, where the third numeral under `A` resembles `26` instead of `28`, explaining the clerk's choice.
+- `V 24 12 36 65 45 24 16 70 theta D 73 eight` (L20–L21) - read: `[... 2]` (decodes literally `enabsenniawsd`); checked: image, decode, blind the verifier; partly resembles *in absentia*, ending unresolved.
+- `1994` (L27) - read: `[?pacem]` (codebook `1994` = *November*; `1944` = *pacem tractare*); checked: image, decode, blind the verifier; likely scribal slip `1994` for `1944` echoing L22–23 *universali pace*.
+- `12 / 47 / crossbox / oval` single-letter slips (L24, L28) - read: `dili{+g}ente{+r} req{+u}irimus`, `{+u}t`; checked: image, decode, blind the verifier; single-character scribal slips in unambiguous Latin words.
+
+- `20` or `50` (L28, 5th group before `45.70.47`) - read: 20 (a), literally *nosqae*, taken as a slip for *nosque*; checked: image (hard to call at 2400 px, a looped 2 or a 5), decode (50 gives *nosque*); the PR's blind pass also read 20, issue #1407 reads 50; unresolved, a one-digit slip at worst
+- `D.` (L25, before 1756^i) - read: clear *Domino*; checked: image, decode (issue #1407 takes it as a cipher sign, `[+a]`); unresolved
 
 ## Remaining gaps
 
-- Two-word phrase at L20–L21 (`enabsenniawsd` after *defectum aliquem*) remains unread.
-- Four codebook-number slips (`694^u`, `199^ros`, `1037^e`, `1994`) are restored from context and marked `[?word]`.
-- Ágoston Ötvös's 1848 cipher edition was not available online; earlier vetting checked Szilágyi (1873) and Wibling (1892) with no match for 22 February 1644.
+- The pair after *defectum aliquem* (L20-L21; decodes `enabsenniawsd`, perhaps *in absentia* and a short run) - blocker: no-key-material (letters only, no codebook entry; the Oxenstierna letters of 22 Feb 1644, Riksarkivet E 692 item 3, and of 1 March 1645, 2119.5/1 item 49 with a period decipherment, are untried comparisons)
+- Codes whose entry gives no sense here or a word family only: 694 (*exercitu*), 199, 1037, 1994 for 1944 (*pacem tractare*), 439 and 1562 (*debito tempore*), the run `IIT`/`ita`, 1220 and the endings of 659 and 895 - blocker: open-codes (possibly slips of the enciphering or differences between the surviving codebook and the despatch)
+- Fold damage at 659, 895, 1220; the digit 20 or 50 before *exclusi*; the sign `D` before 1756^i (clear *Domino* or cipher) - blocker: needs-physical-access (the images at full size, by a person; the two readers differ)
+- `key.tsv` was not compared with the codebook facsimile by anyone here - blocker: needs-physical-access (the PDF returned HTTP 429 from the review environment)
+- Ágoston Ötvös's 1848 cipher edition - blocker: needs-physical-access (not online)
+
+## Comparison with the independent reading in issue #1407 (round 20 review, 7 Dec 2026)
+
+Craig Vander Galien (CraigVG) filed a full reading of the same letter in issue #1407, five hours before this PR; his text is in `contributor_vandergalien/issue1407_body.md` and the comparison in `COMPARISON_issue1407.md`. The two transcriptions agree on every numeric group and ending but one digit (20 or 50 before *exclusi*), a `D`, three fold-damaged endings and some sign names; the Latin is the same clause by clause. His count: read in part, 91 of 120 cipher words sure (75.8%). Counted by the same rule, this folder's reading has 17 holes in about 120 words (about 0.86), so the class is read in part, not read. Both readers are credited.
+
+## Escalation
+
+- [x] siblings: no sibling letter of the same key in the repository (the other Rákóczi targets are 1632-1711, other correspondents); Craig names Rákóczi's letter of 22 Feb 1644 to Axel Oxenstierna (E 692 item 3) and the 1 March 1645 letter to Johan Oxenstierna (with a period decipherment) as comparisons, not yet made
+- [x] clear-pages: the letter's clear opening, the clear numerals and the clear close are the context used; no decipherment sits on the leaf
+- [x] known-keys: the Commons codebook facsimile (pp. 2-10, 13-14) is the key; no other key tried
+- [x] print: Szilágyi 1873, Wibling 1892, the 1975 calendar searched by the catalogue vetting and by both readers; Ötvös 1848 not available
+- [x] key-rebuild: the table was read off the facsimile by both readers; the three ambiguous numerals on p. 14 (26/28, 70/76, 55/15) are used by one reader as the regular series
+- [x] retry: the doubtful codes were retried against neighbouring entries (see Transcription doubts); they stay marked
+
+## Credits
+
+Transcription, key table, decipherment, Latin reading and translation: minimumnz with AI sessions (PR #1435). An independent transcription, decipherment, reading and translation of the whole letter: Craig Vander Galien (CraigVG), with AI tools (issue #1407).
