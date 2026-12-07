@@ -1,7 +1,7 @@
 # Berlin code table, 1799-1800 (NA 2.01.08 inv. 255, 256, 363): one pre-registered held-out test, passed barely
 
 Contributed by Brice Dudout (L'Europe chiffrée), 7 Dec 2026. **The transcriptions, alignments, table and measurements were
-made by AI agents (Claude Opus 5.5) run by Brice Dudout. No person has checked them.** No image and no crop of the
+made by AI agents (Claude agents) run by Brice Dudout. No person has checked them.** No image and no crop of the
 Nationaal Archief scans is in this folder (licence not checked on the inventory pages; the scans stay private).
 
 ## What this adds to `bourdeaux1799`
