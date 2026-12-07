@@ -122,21 +122,70 @@
   {
    "date": "2026-12-07",
    "kind": "literature search",
-   "what": "Catalogue 4018 records the lead and the key observation as Brice Dudout's (issue #1215, note 4; not seen there); the contributor found no earlier reading and names H. Piquer's unpublished 1998 Paris X thesis on Grana as not seen. Not searched here.",
+   "what": "Catalogue 4018 records the lead and the key observation as Brice Dudout's (issue #1215, note 4; not seen there); the contributor found no earlier reading and names H. Piquer's unpublished 1998 Paris X thesis on Grana as not seen. Searched here on 7 Dec 2026: the thesis (Henri Piquer, Paris X, 1998) is listed only as a microfiche record in the CRL catalogue, with no abstract or contents; whether it treats the cipher letters is not known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Known keys tried: K1 and K2 of the sibling target albornoz1648 (same Osuna fonds) applied to the 575 numeric groups of the 9 April letter and compared with the Grana key value by value: K1 agrees on 0 groups, K2 on 31 of 575 (5%, chance level; K2 covers 164 of them). The Luque table (PARES 3993075) was not available. The finder's report of 5 Dec 2026 also rules out K2 and the Luque table.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 589 tokens, 65 types, es-golden-age order 4: reading -2.087 per letter; random keys -4.321 (z 7.3); key annealed onto shuffled ciphertext best -2.805 (mean -2.827, z 31.7); annealer on the real text -2.231. Verdict: pass.",
    "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-07",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 589,
+   "types": 65,
+   "tokens_per_type": 9.06,
+   "score": -2.087,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.321,
+     "sd": 0.307,
+     "max": -3.295,
+     "z": 7.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.827,
+     "sd": 0.023,
+     "max": -2.805,
+     "z": 31.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.231,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.019; polyphony 0.036; 0 unread tokens left out; annealer on the real text from random keys reached -2.231"
+  },
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key table rebuilt from the cipher of 28 April 1650 and its contemporary decipherment in the same unit, then applied to the 9 April letter; the 9 April reading is the contributor's, with 11 corrected signs and 2 supplied letters listed.",
+  "method_basis": "Key table rebuilt from the cipher of 28 April 1650 and its contemporary decipherment in the same unit, then applied to the 9 April letter; the 9 April reading is the contributor's, with 13 corrected signs (11 kinds, one digit off, and a cross) and 2 supplied letters listed.",
   "first_break": false,
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "verification": [
-   "none"
+   "statistical test"
   ],
   "provenance": "contributed",
   "credits": [
@@ -166,8 +215,14 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "the other cipher letters in the unit and Grana's other ciphers",
-    "blocker": "not-attempted"
+    "item": "the 28 April cipher and its period decipherment (images 5-11) are not filed as texts here",
+    "blocker": "needs-physical-access",
+    "detail": "only the contributor's decode as units is held; PARES not reachable"
+   },
+   {
+    "item": "the other cipher letters of the unit and Grana's other ciphers (the finder's check of all 31 images found none in this unit)",
+    "blocker": "needs-physical-access",
+    "detail": "PARES images are not reachable from the review environment"
    }
   ],
   "texts": [
