@@ -198,8 +198,8 @@ PR #759, from the sections below; nothing in it is new evidence.
   `sysA_1616/aug1764/`). English translation of the clear made from its transcription at the PR #1022 integration (27 Nov
   2026, `sysA_1616/aug1764/translation_116-117_en.md`; no image check). Open: no strict count or summary of the letter through
   its clear.
-- Chiffer n:o 1, 87-89 - blocker: not-attempted; workable from the online images. Not system A (key_c01 and key_c02 give no
-  French on 87L; other hand); no clear identified (94-95 may belong to it); the tables at 218-220 are range-checked only.
+- Chiffer n:o 1, 87-89 - *Corrected 7 Dec 2026 (issue #1389): it is system A, in Swedish, paired with the fair copy on 85-86 (section at the end); the statement that follows this was wrong.* ~~Not system A (key_c01 and key_c02 give no
+  French on 87L; other hand); no clear identified (94-95 may belong to it)~~; what is open now: a sure-word count of 87-89 by the 19 Nov rule, the continuation 88R12-89R05 with no clear witness, a comparison of the contributor's transcription with the images, and the tables at 218-220 (range-checked only) - blocker: not-attempted.
 - Other clear pages of the volume - blocker: not-attempted. Read them for any that is a true decipherment (no compositional
   corrections).
 
@@ -502,7 +502,7 @@ at full size (fetched by curl on 27 Oct, re-read 17 Nov).
   sincerity of the Swedish court and its predilection for one party, that the election of the Marshal of the Diet made the
   same ideas useless, and the Empress acts in concert with the King [of Prussia]. Summary and limits in the README.
   No new key value is frozen and no measure was run (no clear).
-- **87L-89R is not system A** (key_c01 gives no French on 87L; other hand). Whether 94-95 is its clear is open.
+- ~~**87L-89R is not system A** (key_c01 gives no French on 87L; other hand). Whether 94-95 is its clear is open.~~ *Corrected 7 Dec 2026 (issue #1389): 87-89 is system A used for Swedish; the French test on 87L could not show it. Its clear is the fair copy on 85-86, not 94-95.*
 - **No interlinear decipherment** on 87-93, 104-107 or 112-115; the decipherments of this file are separate clear pages.
 
 Next: complete the key on 90R-93L, freeze it, and test it once on a letter with a clear never used (20/31 Aug 1764,
@@ -658,3 +658,41 @@ to be told.
   values of 27 Nov (479 occasion, 434 mettre, 287 fin, 259 entre, 439 ministère) are confirmed by it. He withdraws the date
   "15 May" and "no contemporary decipherment" for 104R-105L. Recorded with the two wording fixes he offered (decision by Daniel
   Bourdeau, 3 Dec 2026); no reading, count or class changes.
+
+## 7 Dec 2026: Chiffer n:o 1, 87-89 is system A in Swedish, paired with the fair copy on 85-86 (Craig Vander Galien, issue #1389; round 18)
+
+Craig Vander Galien (GitHub CraigVG), with AI tools under his direction, filed the edition "Nyheter från Finland (Riksarkivet K 259,
+images 85-89): a Swedish cipher edition under Lovisa Ulrika's Chiffer n:o 1" (Zenodo 10.5281/zenodo.24908980, CC BY 4.0). His
+files as downloaded on 7 Dec 2026 are in `cvg_87-89/` (second-pass transcription `documents/87-89_v2.txt` and the first pass,
+corrected Swedish clear `85-86-swedish_v2.txt` and its first pass, `alignment.tsv`, the collation, Swedish and English readings,
+the list of the Swedish diacritic values, prior-art note, licence). Not filed: his code, README, CHECKS and evidence folder, which
+name the AI tools by product; one line of `85-86-swedish_v2.txt` that named a review file by tool was reworded to "the contributor's
+review note (not filed)". The two System A keys he used are this folder's own `sysA_1616/keyc02/key_c02.json` (identical
+SHA-256) and key_c01.
+
+**What he found (his claims).** 87-89 is not a different system: the encipherer used the System A numbers for Swedish and
+wrote the Swedish letters on the base numbers (a small ring over an a-group is å, a diaeresis over a- and o-groups ä or ö: 20 and
+72 occurrences). The cipher is paired with the Swedish fair copy "Nyheter från Finland" on 85-86 (headed "Chiffer n:o 1" at the foot
+of 85) through 88R12 slot 11 (*det mindre*): the fair copy breaks off there, and the cipher goes on to 89R05 with a probable dateline
+`Aborfors[?] den [?5] januarii`, early January 1765 from the content (Stackelberg's promotion on 21 November 1763, Ehrensvärd's
+journey to the 1765 Riksdag, Forsell still mayor before 10 January 1765). Author and addressee unverified. His reading of the
+witnessed stretch is political discontent in Finland (Ehrensvärd, Rappe, Boije, Ramsay, Hats and Caps); of the continuation
+(88R12 slot 12 to 89R05 slot 3, 91 words, 86 sure and 5 marked by his count) Stackelberg's order and Colonel Sinclair's credit.
+He also says the earlier assessment of PR #759 (a test of key_c01 on 87L01-03 with French expected) classified 87-89 wrongly. He
+reports that `355 = ig` is confirmed on 87R05-06 (*Enighet*, witnessed on 86L.08) and so supports the same value in the French
+letter 91L10.
+
+**Checked here** (own code, `cvg_87-89/replay/replay_c02.py`, output `replay_c02.out`):
+- key_c02 unchanged on his second-pass transcription maps 972 of the 1,150 groups of 101 and above (he says 974).
+- Six-letter windows of the decode (inside one physical line, mapped groups only, diacritics and slashes dropped) that occur in the
+  clear of 85-86: 168 of 456 on the reserved images 88-89 (his figure, exactly), 159 of 311 on 87; shuffling the group order inside
+  each line 1,999 times gives at most 8 (his run: 11), and no draw reaches the observed count. So the Swedish parallel is real
+  and the earlier "not system A" is withdrawn above.
+- Not checked: his transcription against the images (none opened here), the block-shuffle null, the first-pass figures, the
+  dating, the reading of the continuation (a mix of sure and marked words by his count; no word count made here by the 19 Nov
+  rule), the claim of priority (his prior-art note found nothing in this folder, in Kvant's deposits or in Arnheim's extracts).
+
+**State.** 87-89 is decoded under key_c02 and sense-checked against its witness, not read by the repository's count. Catalogue 1616
+still lists 87-89 as open ("attempted, open"); with this the entry narrows to 90R-93L, 104R-105L and the continuation of 87-89
+(entry text is the owner's to change; not changed here). A page would be owed on closing the target.
+
