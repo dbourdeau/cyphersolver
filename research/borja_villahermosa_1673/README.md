@@ -37,3 +37,7 @@ The 1673 manuscript supplies contextual support for `21 = f`, `24 = c` and `2 = 
 Run `python3 verify.py` in this directory. It requires Python 3.8 or later and its standard library. It checks both key files against their recorded digests and reproduces all seven literal spans from the number groups. It leaves unknown groups in brackets. The expanded key has SHA-256 `b3e1e5d603bddec0747188ce07206c3a52a11e13a41048bb2d20baf55098daaf`. The 12-value working record has SHA-256 `fa5c7cb0a9d631d9159ebe64f40db1fda8f647d0da7e0645038c7acbe6d7d55c`.
 
 Images and foliation courtesy of the Biblioteca Nacional de España. The manuscript links above point to the originals.
+
+## Maintainer note (round 18, 7 Dec 2026)
+
+`python3 verify.py` was run on the merged files: both digests hold, the key has 30 values, and all seven spans reproduce their literal readings. The class of this result is a key recovered from adjacent plaintext (the 1678 clear) and applied to a second letter; it reads seven short spans, not the letter, and the three bracketed groups (`21`, `24`, `2`) are not in the 30-value key. The page images and the 1678 evidence column were not re-opened here. Lead 3983 in `research/leads.json` still gives the second letter as 1679 and has no vetting block; this note gives 14 December 1678, and the lead is not changed by hand (a vetting pass or the next sweep merge corrects it). No `catalogue.json` entry, target folder or DECODE queue entry is made: the only new material is these seven spans.
