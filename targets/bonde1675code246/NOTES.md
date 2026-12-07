@@ -252,6 +252,26 @@ He also states that he holds a transcription of 113 right L19-L33 (301 groups, t
 If it is added it gives the held-out test this target lacks (see Remaining gaps) and should be decoded once with the
 System 2 table, unchanged, before anyone looks at the result against the gloss. `docs/` has no page for this target.
 
+## 113 right L19-L33: transcription, one held-out test of the System 2 table, and a word reading (Brice Dudout, 7 Dec 2026)
+
+Brice Dudout (`bdudout`, with Claude agents) added the transcription offered on #1311: the 301 numbers of 113 right
+L19-L33 (`transcriptions/113R_L19-L33_final.tsv`, two blind passes and an arbiter, 14 Nov 2026; its SHA-256 d428dfd3...e391
+was already published in `protocol/PREREG-CODE246-ADDENDUM-1.md`). Before any decoding, a held-out test was frozen with
+`tools/holdout` (`verification/PREREG_v1.md`, `PROTOCOL_v1.json`, manifest 34d863a4...), the freeze commit pushed to the fork,
+and the test run once: Viktor Kvant's System 2 table, unchanged, against the period gloss of the same passage (G10 word 4
+to G19 word 3), char metric. Score **0.748**; best of 200 shuffled controls 0.289, z 12.19, none at or above. **Not
+validated** at the 0.85 bar; a clear signal over the controls, in line with the prognosis written before (0.55-0.80).
+The passage is now burnt for tests. The credit for the table is Viktor Kvant's.
+
+The decode, cut into the 71 words of the clear (`readings/113R_L19-L33_cipher_sys2.md`), gives 32 sure words (cipher and
+gloss agree), 32 probable, 2 restored, 5 unresolved: 0.451, read in part. Where the two differed the gloss was looked at
+again on the image. The cipher and the image agree on **"så olyckelig att uthslutas"**, **"andra thes undersåtare"** and
+**"af thet ähr wäl sant"** in G16-G18, where the gloss reading on main has "så obilligt att utheslutet", "m#nistrar##" and
+"att the# ör wäl fant"; so the letter speaks of the grace "all his other subjects" can boast of, not "the other ministers".
+The gloss files and the first text summary are left unchanged here for the maintainers to rule. Observations on the
+table from this passage (not a test): 161 = å in four words (System 2 has i; the draft key å), 34 reads a five times and v
+twice, 212 = gg once, and 101 g, 125 h, 142 t, 96 c, 165 ä fill codes the table lacks.
+
 ## Escalation
 
 - [ ] siblings: not done for this code; the neighbouring leaves 107-112 were looked at under `bonde1676` (see its Escalation), and
@@ -263,7 +283,7 @@ System 2 table, unchanged, before anyone looks at the result against the gloss. 
 - [ ] print: not searched for this code beyond what was searched for `bonde1676` (Prior art above).
 - [ ] key-rebuild: the draft key was rebuilt from the gloss (resubstitution 0.66, stuck); no rebuild from the System 2 table
   and the gloss together was made here.
-- [ ] retry: 113 right L19-L33 not transcribed here; the System 2 table has had no held-out test of our own.
+- [x] retry: 113 right L19-L33 transcribed and used for one held-out test of the System 2 table (7 Dec 2026: 0.748, not validated at 0.85).
 
 ## Remaining gaps
 
