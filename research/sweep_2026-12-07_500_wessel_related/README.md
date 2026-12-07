@@ -12,3 +12,14 @@ On 7 December 2026, visually checked each public scan in four additional units o
 | Total | 82 of 82 | No ciphertext identified. |
 
 The twelve local review composites were deleted after inspection, reclaiming 5,865,217 bytes. References above link to the archive's preserved scans.
+
+## Unit 125, Wessel miscellany
+
+Reviewed all 291 public image positions in [39/592/0/1.4/125](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537270), including the digitization control sheet and both auxiliary views. The file contains Bar Confederation declarations, official copies, memoranda, letters, wrappers and later drafts in ordinary Polish, French and Latin. No cipher passage or standalone key was identified.
+
+- Scans 86–92 are a continuous annotated Polish political text. The isolated box marks near its annotations do not form a cipher block.
+- Scans 127–134 contain the French translation of Bar Confederation allegations against Wessel and Lasocki, with replies in the other column. Both columns are clear prose. They discuss earlier incidents and correspondence, including 1769 and 1770 dates. They are not dated Lasocki dispatch copies for the 3 October or 18 November 1771 witnesses in unit 138.
+- Scans 171–173 are plain French memorials to the Porte from 1771. Scans 193–196, filed around 1770, contain two plain French replies. Scan 196 asks the addressee to encipher future letters except public news. It has no accompanying encrypted writing.
+- Scan 291 contains arithmetic and text fragments on a damaged wrapper, with visible vertically aligned sums and totaling strokes.
+
+The archive's native export supplied 291 JPEGs with their metadata sidecars. No full-size JPEGs were extracted to disk. Deleted the verified 829,251,366-byte ZIP and all 37 page review composites (28,326,025 bytes) after the visual review. Also removed the 270,055 bytes in the two-image export test and its manifest.

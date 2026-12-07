@@ -1,6 +1,6 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, this goal's current checkpoint has 407 net additional entries, for 2,806 total in its checkpoint. The goal remains active with 93 promotions remaining. Concurrent work in other chats is excluded from this goal count. Baseline #3835 was separately narrowed after a verified source correction, and #2430 received a source and repository-tag correction; neither affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, this goal's current checkpoint has 407 net additional entries, for 2,806 total in its checkpoint. At the user's request, the sweep is paused at this 407-entry publication checkpoint, with 93 promotions remaining. Concurrent work in other chats is excluded from this goal count. Baseline #3835 was separately narrowed after a verified source correction, and #2430 received a source and repository-tag correction; neither affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
