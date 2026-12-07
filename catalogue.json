@@ -118079,7 +118079,7 @@
    "period": "15th century (manuscript)",
    "region": "Europe",
    "place": "Cambridge, England (repository)",
-   "shelfmark": "Parker Library, Corpus Christi College, Cambridge, MS 96, f. 240r in James and Bischoff’s numbering (rear flyleaf)",
+   "shelfmark": "Parker Library, Corpus Christi College, Cambridge, MS 96, modern f. 239r (James, f. 240), canvas 483",
    "correspondents": "Unidentified annotator",
    "language": "Undetermined",
    "source": "M. R. James, A Descriptive Catalogue, vol. I, p. 184; Bernhard Bischoff, Übersicht, no. 137",
@@ -118091,11 +118091,15 @@
    "solvability": 2,
    "difficulty": 4,
    "folio_note": "One short cipher recorded on a rear leaf alongside Latin and Middle English verses and ownership inscriptions. The digital manifest labels rear images by letters and binding position.",
-   "why": "The published transcription gives an immediately usable starting point. The cipher’s marked p-signs have a documented medieval analogue, and its neighboring words give context for language and dating.",
+   "why": "The Parker image places the cipher between the Latin and Middle English verses described by James. His transcription and Bischoff’s marked-p comparison can be checked against the original.",
    "status": "James transcribes the cipher. Bischoff compares it with a medieval vowel-substitution method and records it as unexplained. No later reading located.",
-   "verify": "Collate the catalogue and Bischoff transcriptions against the rear flyleaves and inside binding. Preserve marked p-signs and separators. Check the vowel substitutions documented by Bischoff and verify any proposed reading against every sign.",
+   "verify": "Distinguish the four g-like forms and their punctuation, particularly the figure-eight form before h. The conventional marked-p vowel values leave the line unread. The numerical forms immediately below may be a separate pen trial.",
    "score_note": "Provisional. Only a short published transcription has been verified. The date refers to the codex.",
    "links": [
+    {
+     "label": "Modern f. 239r, detail of the cipher and numerical forms",
+     "href": "https://stacks.stanford.edu/image/iiif/vd272wq5988/096_239_R_TC_46/1150,2200,3000,850/2100,/0/default.jpg"
+    },
     {
      "label": "Parker Library manuscript record",
      "href": "https://parker.stanford.edu/parker/catalog/vd272wq5988"
@@ -118122,10 +118126,10 @@
     "by": "Codex (GPT-6), catalogue research",
     "verdict": "open",
     "seen": {
-     "kind": "transcription",
-     "where": "James, Parker Library catalogue, vol. I, p. 184, and Bischoff 1954, p. 16, no. 137. Parker IIIF manifest inspected for the rear leaves; the image server did not return page images for inspection.",
-     "extent": "One short cipher sequence on f. 240r, according to James and Bischoff.",
-     "cipher": "James identifies the sequence as a cipher and prints it amid unrelated flyleaf writing. Bischoff prints p³p²lap²edff.p⁴g.gghgharazyp³ar. and labels the sequence unexplained. Neither gives a plaintext."
+     "kind": "scan",
+     "where": "Parker Library MS 96, canvas 483, pencilled 239r. The verses and the names R. Gloucestre and Henry Ffytzhugh identify the same leaf described by James on p. 184 as f. 240.",
+     "extent": "One short cipher line on modern f. 239r.",
+     "cipher": "James and Bischoff print three g signs followed by gharazy. The first sign of that last group resembles a figure eight. Some punctuation in the ink is faint. Neither editor supplies a plaintext."
     },
     "prior_art": {
      "decode": "Live DECODE RecordsList searches for Fitzhugh Chronicle, Brompton and vd272wq5988 each returned zero rows.",
@@ -118134,7 +118138,7 @@
      "edition": "James transcribes the marks without a reading. Twysden’s printed edition is of the chronicle text itself. Sutton and Visser-Fuchs discuss the rear leaf and illustrate the signatures without supplying a decipherment.",
      "literature": "Exact-string searches on gharazy and the marked sequence, and manuscript-title searches with cipher and deciphered, surfaced James and Bischoff without a solution."
     },
-    "key_check": "Bischoff compares the marked p-signs with Gallus Kemly’s vowel substitution and suggests a further permutation or substitution. No complete key or plaintext for this line was found. The comparison has not been tested against the original image.",
+    "key_check": "The five marked p signs have 3, 2, 2, 4 and 3 strokes in the published transcriptions. Substituting a, e, i, o, u for one through five strokes leaves the four consecutive g forms and gives no coherent reading.",
     "duplicates": "Searches of the catalogue, leads and solved ledger by Fitzhugh, Brompton, vd272wq5988 and the distinctive cipher fragment found no copy of this entry. Open GitHub issue searches for Fitzhugh and the Stanford identifier returned zero hits.",
     "searches": [
      {
