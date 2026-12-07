@@ -1,7 +1,7 @@
 # Perazzi and Checchetelli item checks
 
-Two archive-access candidates from the shared BlueJay sweep. Root independently read the exact primary records518713 and564927, confirming the financial cipher telegram of1July1871 and the partly ciphered clandestine letter of8April1865. Full cipher originals are unavailable online. Agent checked all17 Perazzi sibling records, the2 Checchetelli siblings, Taviani1970, the accessible Gerardi1916 profile, and relevant key inventory records. Supporting negative/held cases and full key references remain in ../sweep_2026-12-07_500_risorgimento_bluejay/README.md and keys_search_metadata.json.
+Two archive-access candidates from the shared BlueJay sweep. Root independently read primary records 518713 and 564927, confirming the financial cipher telegram of 1 July 1871 and the partly ciphered clandestine letter of 8 April 1865. Full cipher originals are unavailable online. The agent checked all 17 Perazzi sibling records, both Checchetelli siblings, Taviani 1970, the accessible Gerardi 1916 profile, and relevant key records. Supporting decisions and key references remain in the shared BlueJay README and keys_search_metadata.json.
 
-Canonical rows are copied from shared candidates_domestic rows1/2; the held30October1870 Perazzi wire is not imported. Sella's authored correspondence has the opposite direction. Battistella1911 concerns the earlier1870 telegrams. Existing CNR codebooks must be compared with the DeDominicis original: no actual key trial is claimed. The two differently dated original letters in the Checchetelli fascicle are not duplicates.
+The held 30 October 1870 Perazzi wire is not imported. Sella's authored correspondence has the opposite direction. Battistella 1911 concerns the earlier 1870 telegrams. Existing CNR codebooks must be compared with the De Dominicis original; no actual key trial is claimed. The other letter in that fascicle has a different date.
 
-No downloaded media retained. No catalogue/leads changes by the source agent; root owns registration.
+No downloaded media retained. Root owns registration.
