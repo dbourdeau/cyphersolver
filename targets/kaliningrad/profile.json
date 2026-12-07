@@ -84,6 +84,25 @@
    "kind": "statistics", "technique": ["crib testing"],
    "what": "Observed the alphabet (no j p q x y) and primed consonants matching Russian transliteration; dotted initialism groups noted as a possible crib.",
    "result": "partial"
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "transcription",
+    "what": "Contributor's transcription v3.4 (issue #1402, Anton Zaytsev, published 7 Oct 2026): 26 lines, 978 letters, six sections ending at underlined letters, nine dotted consonant groups, word-final marks, from the two photographs plus the 2015 d3.ru and 2017 Ernst transcriptions, the print scans and scans from S. I. Aleshnikov (BFU). Filed under contributor_antalez/. Letter count 978 reproduced here; the six section sizes he gives (166, 169, 162, 169, 169, 143) are not reproduced from the underlines (184, 165, 159, 165, 188, 117 with the dotted groups). Not compared with the images (the cursive n/u/v/w problem stands).",
+    "technique": [
+      "other"
+    ],
+    "result": "worked"
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "hypothesis",
+    "what": "Contributor's claim (issue #1402): not a substitution; the text is the GDR song 'Einheitslied' (Keller / Asriel), cut into six consecutive pieces of about 169 letters, each jumbled inside a 13 x 13 square; found by a letter-count sieve over about 1,700 GDR songs and other texts (S2: 168 of 169 letters used; 19-33 letters unaccounted for in the best news windows, 1-13 for the song). Recorded as his claim: the lyrics are not in the repository (copyright) and their host is blocked from the review environment, so the fit and his null test were not re-run here; the letter order inside a square is not recoverable by his own account.",
+    "technique": [
+      "plaintext matching",
+      "statistical test"
+    ],
+    "result": "unknown"
   }
  ],
  "outcome": {
@@ -94,6 +113,15 @@
   "verification": [
    "none"
   ],
-  "notes": "Blocked on transcription, not cryptanalysis."
+  "notes": "Blocked on transcription, not cryptanalysis.",
+  "credits": [
+   {
+    "who": "zaytsev",
+    "role": "solution",
+    "note": "transcription v3.4 (978 letters) and the claim that the note is the Einheitslied, anagrammed in six 13 x 13 squares; issue #1402, not yet checked here",
+    "date": "2026-12-07",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1402"
+   }
+  ]
  }
 }
