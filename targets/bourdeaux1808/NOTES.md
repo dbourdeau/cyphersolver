@@ -33,7 +33,7 @@ O-S, `:` S-V, `+` names and titles, `=` rare), numbers growing inside a section,
 syllables (-ment 459v, -ent 446", -tion 257:), about 1.4 groups per word. Each letter opens with 14-16 groups and ends
 with 13-17 groups that have no counterpart in the clear copy (probably nulls). The section structure was found after
 an alignment made without marks or numeric order, and checked against controls (`dudout/inv319-fr/TEMOINS-FR-v0.txt`):
-mutual information mark x initial 1.28 bit against at most 0.66 in 200 permuted tables.
+mutual information mark x initial 1.28 bit for table v0 (HIGH+MED, 193 aligned codes) against at most 0.66 (mean 0.45) in 200 permuted tables.
 Compared with the Berlin table: 47 shared codes, no shared value.
 
 ## Files
@@ -65,6 +65,12 @@ Output: `score=0.8889 mots_decodes=72 groupes=383 mots_clair=282 ctrl_max=0.3934
   (0.889 for 0.85).
 - Only HIGH codes are validated. In-sample, HIGH+MED gave 0.91 / 0.78 on the two training letters, so HIGH+MED would
   probably fail; MED and LOW values are proposals.
+- Access to N° 10: the HD scans were not opened or transcribed before the key table was frozen. Low-resolution
+  thumbnails covering 0557 and 0558 had been seen on 4 and 5 Dec (nothing transcribed), and the orchestrating agent saw
+  the cipher halves at 900 px to place the crop bands before the cipher freeze. The clear-copy pages (0558R, 0559,
+  0560) were opened only after the cipher freeze (`GELS-L319-0557.sha256`, `RESULTAT-L319-0557.md`). The freetsa
+  timestamp covers the 5 Dec pre-registration only, not the freeze times.
+- HIGH alone scored 0.96 and 0.91 in-sample (175 and 86 words); these scores chose the class and are not a validation.
 - 72 of 282 words: the key does not read the letter; the clear copy does.
 - The first two blind passes on N° 10 (5 Dec) were cut by a usage limit before any transcription was written; the
   passes were restarted from scratch on 7 Dec (stated in `RESULTAT-L319-0557.md`).

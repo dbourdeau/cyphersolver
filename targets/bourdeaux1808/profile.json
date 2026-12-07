@@ -155,7 +155,7 @@
    "crib"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout chose the volume, set the rules (frozen rules, blind second passes, a held-out letter never opened before the freeze, pre-registered test with a freetsa timestamp) and authorised the model runs. AI agents transcribed, aligned, built the key, measured and wrote up. No person has checked the transcriptions or the key.",
+  "human_role": "Brice Dudout chose the volume, set the rules (frozen rules, blind second passes, a held-out letter whose HD scans were not opened before the freeze, pre-registered test with a freetsa timestamp) and authorised the model runs. AI agents transcribed, aligned, built the key, measured and wrote up. No person has checked the transcriptions or the key.",
   "models": [
    "Claude agents (Anthropic), run by Brice Dudout: transcription passes, alignments, table v0, measurement, write-up",
    "A Claude model via API (one request): key proposal KEY-FR-v1 with HIGH/MED/LOW classes"
@@ -167,7 +167,7 @@
   {
    "date": "2026-12-05",
    "kind": "access",
-   "what": "Scans 0537-0560 of inv. 319 at 5000 px; 0557-0560 held back unopened for the held-out test. Images kept private; none in this pull request.",
+   "what": "Scans 0537-0560 of inv. 319 at 5000 px; the HD scans of 0557-0560 were held back unopened and untranscribed for the held-out test; low-resolution thumbnails covering 0557 and 0558 had been seen on 4 and 5 Dec (nothing transcribed), and the orchestrating agent saw the cipher halves at 900 px to place crop bands before the cipher freeze; the clear-copy pages (0558R, 0559, 0560) were opened only after it. Images kept private; none in this pull request.",
    "result": "worked"
   },
   {
@@ -197,7 +197,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "PREREG-L319-0557 (freetsa 5 Dec 2026 10:05:36 GMT) on N° 10, 11 Mar 1808, never opened before the freeze: score 0.889, best of 200 permuted keys 0.393 (gap +0.495), 72 decoded words (minimum 40). 383 of 387 groups measured (4 groups with a '*' mark are skipped by the script).",
+   "what": "PREREG-L319-0557 (freetsa 5 Dec 2026 10:05:36 GMT) on N° 10, 11 Mar 1808 (HD scans not opened or transcribed before the key table was frozen): score 0.889, best of 200 permuted keys 0.393 (gap +0.495), 72 decoded words (minimum 40). 383 of 387 groups measured (4 groups with a '*' mark are skipped by the script).",
    "result": "worked"
   },
   {
