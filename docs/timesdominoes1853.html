@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOMINOES, The Times personal column, 23 December 1853</title>
+<meta name="description" content="One cipher advertisement in the personal column of The Times, headed DOMINOES, 23 December 1853, as printed in Clay 1881: a contributor found a key made of reversed consonants and the digits 0 to 9, and read it as a private note about a sister, Willy and a Friday dinner; 23 of the 31 cipher words come out of the key exactly.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">czo fbzj 62 &nbsp;&rarr;&nbsp; I am glad to<br>(No. 493, 23 December 1853, headed DOMINOES)<br>plain a b c d e f g h i l &rarr; z y x j h g f d c b &middot; plain m n o p r s t u w y &rarr; 0 1 2 3 4 5 6 7 8 9</div>
+<p class="kicker">The Times personal column, London &middot; letters and digits in one substitution &middot; 23 December 1853 &middot; key and reading by a contributor, read in part</p>
+<h1>DOMINOES, The Times personal column, 23 December 1853</h1>
+<p class="sub">A single printed advertisement in letters and digits fell to a key found by a contributor and reads as a short private note, with 8 of its 31 cipher words needing a repair or marked doubtful.</p>
+<p class="meta">Anton Zaytsev</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Partly read &middot; 23 of 31 cipher words exact</span></p>
+<dl>
+<dt>The advertisement</dt><dd>A notice headed DOMINOES in the personal column of <em>The Times</em> for Friday 23 December 1853, 31 cipher words, no sender or recipient named.</dd>
+<dt>Where</dt><dd>As printed in Alice Clay (ed.), <em>The Agony Column of the &ldquo;Times&rdquo; 1800&ndash;1870</em> (London, 1881), No. 493, in the Project Gutenberg text (ebook 54658). No image of <em>The Times</em> was seen. Not a DECODE record.</dd>
+<dt>The cipher</dt><dd>A substitution of ten letters reversed onto consonants, ten digits for ten other letters, k unchanged and one letter doing double duty.</dd>
+<dt>How it was read</dt><dd>The contributor ran an annealing solver with English quadgrams on the 22 symbols and saw the regular structure of the key afterwards. The stated key was replayed here on the printed text.</dd>
+<dt>What it says</dt><dd>&ldquo;I am glad to learn that your sister promenades with you. It shows your authority. Would that I had as much! Willy dines with me on Friday. He talks of going abroad.&rdquo;</dd>
+<dt>Credit</dt><dd>Anton Zaytsev (GitHub antalez), issue #1405: key and reading, worked from the book text only, with an AI model.</dd>
+<dt>Still open</dt><dd>The five slips against <em>The Times</em>, two doubtful groups, and whether the reading is first (Palmer 2005 not seen).</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span>The advertisement</h2>
+<p>Alice Clay&rsquo;s 1881 book prints the advertisement as No. 493, Friday 23 December 1853, under the plain heading DOMINOES, and gives no reading. The cipher text was copied here from the Project Gutenberg edition: it is the book&rsquo;s text, not <em>The Times</em>&rsquo;s, and the book has misprints. The note names no sender or recipient. The contributor sent it with two other advertisements from the same column that are different ciphers and have their own pages: <a href="timesfanny1853.html">Willie and Fanny, 1853&ndash;56</a> and <a href="timesaibara1854.html">AIBARA, 1854</a>.</p>
+
+<h2 id="key"><span class="num">02</span>The key</h2>
+<p>As the contributor describes it, it is a designed substitution. Plain <code translate="no">a b c d e f g h i l</code> become <code translate="no">z y x j h g f d c b</code>, which is the consonants <code translate="no">b c d f g h j x y z</code> in reverse order; plain <code translate="no">m n o p r s t u w y</code> become the digits 0 to 9 in order; <code translate="no">k</code> stays. The filed note adds that one cipher letter also stands for n. The replay here shows that this is <code translate="no">l</code> (in <code translate="no">3420hlzh5</code>, promenades, and <code translate="no">f2clf</code>, going), not <code translate="no">b</code> as the issue text has it: <code translate="no">b</code> is plain l (talks, would). The notes were corrected here and not yet confirmed with him.</p>
+<p>He found it with an annealing solver restricted to one-to-one values over the 22 symbols and English quadgrams (16 restarts, &minus;9.58 per quadgram against &minus;13.16 for the shuffled ciphertext, in his account; a homophonic run failed) and saw the regular structure only afterwards. These figures are his and were not re-run. The table is regular as he says; it was read out of the replay here, not shown independently.</p>
+
+<h2 id="reading"><span class="num">03</span>The reading</h2>
+<figure class="creveal" data-src="reveal/timesdominoes1853.json"></figure>
+<p>The note reads: <em>DOMINOES.&mdash;[I am] glad to [learn] [that] your sister [promenades] with [you]. It shows your authority. Would that I had as much! Willy [dines] [with] me [on] Friday. He talks of going abroad.</em> Square brackets mark words where the key output differs from the reading or is doubtful. It is a private note between relatives or friends; the sources do not say who they were. Whether the writer meant the mix of digits and letters as a game, as the heading &ldquo;dominoes&rdquo; might hint, was not checked.</p>
+
+<h2 id="measured"><span class="num">04</span>What was checked</h2>
+<p>The stated key applied to the 31 cipher words gives <strong>23 words exactly as his reading (0.742)</strong>. Five carry a one-character slip: <code translate="no">czo</code> (the digit 0 written as the letter o, giving &ldquo;iam&rdquo;), <code translate="no">y27</code> for you, <code translate="no">jc7h5</code> for dines, <code translate="no">8cbd</code> for with, and <code translate="no">3420hlzh5</code> for promenades (a d dropped). Three are doubtful: <code translate="no">bhz4 bhz6</code> (read learn that) and <code translate="no">17</code> (read on). By the repository&rsquo;s count, with repaired words as holes, 24 words and 9 holes give 0.727: under the 0.95 bar, so read in part. No statistical test was run; the text is one advertisement, and the validation is recorded as not applicable.</p>
+
+<h2 id="open"><span class="num">05</span>What remains uncertain</h2>
+<ul>
+<li>The Times Digital Archive was not reachable, so the printed advertisement was not compared with <em>The Times</em>; the five slips may be misprints of Clay&rsquo;s book.</li>
+<li><code translate="no">bhz4 bhz6</code> (learn that) and <code translate="no">17</code> (on) rest on one occurrence each.</li>
+<li>Prior art: the contributor found no reading in Cyphersolver, Cryptiana or the McGill library posts on Times ciphers. Jean Palmer (Tony Gaffney), <em>The Agony Column Codes &amp; Ciphers</em> (2005), was not seen by anyone here, so whether the reading is first is open.</li>
+<li>No image of the advertisement and no person has compared the text with one; the reading is by the contributor with an AI model, replayed here by an AI agent.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span>Sources</h2>
+<ul>
+<li>Alice Clay (ed.), <em>The Agony Column of the &ldquo;Times&rdquo; 1800&ndash;1870</em> (London, 1881), No. 493, in the <a href="https://www.gutenberg.org/ebooks/54658" rel="noopener">Project Gutenberg text</a> (ebook 54658, public domain).</li>
+<li>Anton Zaytsev, <a href="https://github.com/dbourdeau/cyphersolver/issues/1405" rel="noopener">issue #1405</a>: key, reading and the account of the solver run.</li>
+</ul>
+<p class="rights">Text of the advertisement: Alice Clay (1881), public domain; reading: Anton Zaytsev.</p>
+<p class="muted">Transcription, key replay, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/timesdominoes1853" rel="noopener">targets/timesdominoes1853/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

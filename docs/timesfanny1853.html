@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willie and Fanny, The Times personal column, 1853-56</title>
+<meta name="description" content="Five cipher advertisements in the personal column of The Times, 1853-56, signed Willie or addressed to Fanny, as printed in Clay 1881. A contributor found one reciprocal letter key for all five and read them as short English messages between two people; 70 of the 96 cipher words come out of the key exactly.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">Qbe&rsquo;bl zanoyhgk zahgdy iel&rsquo;ybgny Khxebgn &nbsp;&rarr;&nbsp; Willie [thousand] thanks blessings Darling<br>(No. 466, 9 July 1853)<br>a b c d e f g &harr; h i j k l m n &middot; o p q r s t &harr; u v w x y z &middot; &rsquo; doubles a letter</div>
+<p class="kicker">The Times personal column, London &middot; a reciprocal letter substitution with an apostrophe for double letters &middot; 1853&ndash;56 &middot; key and reading by a contributor, read in part</p>
+<h1>Willie and Fanny, The Times personal column, 1853&ndash;56</h1>
+<p class="sub">Five printed advertisements between &ldquo;Willie&rdquo; and &ldquo;Fanny&rdquo; fall to one letter key found by a contributor, and read as short English messages, with 24 of the 96 cipher words needing a letter repaired.</p>
+<p class="meta">Anton Zaytsev</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Partly read &middot; 70 of 96 cipher words exact</span></p>
+<dl>
+<dt>The advertisements</dt><dd>Five items in the personal column of <em>The Times</em>: 9 and 13 July 1853, 20 May 1854, 21&ndash;23 September 1854 and 13 September 1856, each addressed to or signed by Willie or Fanny, two of them headed THIRTEEN and THIRTEENTH.</dd>
+<dt>Where</dt><dd>As printed in Alice Clay (ed.), <em>The Agony Column of the &ldquo;Times&rdquo; 1800&ndash;1870</em> (London, 1881), Nos. 466, 467, 520, 539 and 753, in the Project Gutenberg text (ebook 54658). No image of <em>The Times</em> was seen. Not a DECODE record.</dd>
+<dt>The cipher</dt><dd>A letter substitution in which the first seven letters of the alphabet swap with the next seven, and the next six with the last six; an apostrophe doubles a letter.</dd>
+<dt>How it was read</dt><dd>The contributor ran a simulated-annealing solver with English quadgrams over all five advertisements together, then finished the key by hand. The reading was replayed here from the stated key on the printed text.</dd>
+<dt>What it says</dt><dd>A correspondence: Willie, about to sail, thanks Fanny and tells her never to doubt his love; she answers that his letter is &ldquo;again guessed&rdquo;; later notices send good wishes and say that no marks have come for a long time.</dd>
+<dt>Credit</dt><dd>Anton Zaytsev (GitHub antalez), issue #1403: key and reading, worked from the book text only, with an AI model for the code and the first reading.</dd>
+<dt>Still open</dt><dd>The 24 slips against <em>The Times</em> itself, whether the reading is first (Palmer 2005 not seen), and a few single-occurrence words.</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span>The advertisements</h2>
+<p>The personal column of <em>The Times</em> carried short notices between private correspondents. Alice Clay&rsquo;s 1881 book collected those she found from 1800 to 1870 and prints these five among them, with no reading. They are at Nos. 466 (Saturday 9 July 1853), 467 (Wednesday 13 July 1853), 520 (Saturday 20 May 1854), 539 (21&ndash;23 September 1854) and 753 (Saturday 13 September 1856). Their text was copied here from the Project Gutenberg edition of the book; it is the book&rsquo;s text, not <em>The Times</em>&rsquo;s, and the book has misprints (the contributor&rsquo;s own example is No. 531). Two of the five (Nos. 539 and 753) carry a plain heading, THIRTEEN and THIRTEENTH, which are not counted among the 96 cipher words.</p>
+<p>This page covers these five. Two other contributions from the same source and the same contributor are different ciphers with their own pages: <a href="timesdominoes1853.html">DOMINOES (23 December 1853)</a> and <a href="timesaibara1854.html">AIBARA (November&ndash;December 1854)</a>. The three share only the column and the book, not a key.</p>
+
+<h2 id="key"><span class="num">02</span>The key</h2>
+<p>The key is one reciprocal alphabet in two blocks: <code translate="no">a b c d e f g</code> and <code translate="no">h i j k l m n</code> exchange, and <code translate="no">o p q r s t</code> and <code translate="no">u v w x y z</code> exchange. The cipher alphabet has no digits and word division is kept. An apostrophe doubles a letter (<code translate="no">Wil&rsquo;ie</code> is Willie, <code translate="no">Fa&rsquo;ny</code> Fanny, <code translate="no">ble&rsquo;sings</code> blessings), on either side of the apostrophe. One more rule was needed: the cipher letter <code translate="no">c</code>, which the key gives as j, also stands for l (consolation, bless, lesson). The five advertisements share words, which is what tied them to one key: <code translate="no">Mh&rsquo;gs</code> is Fanny, <code translate="no">Khxebgn</code> Darling, <code translate="no">fhxdy</code> marks and <code translate="no">nuk</code> God.</p>
+<p>The contributor found it by simulated annealing with English quadgrams over the five advertisements together (a score of &minus;10.45 per quadgram; he reports shuffled-ciphertext controls, which were not re-run here), then by hand. His account is the only source for the solver run.</p>
+
+<h2 id="reading"><span class="num">03</span>The reading</h2>
+<figure class="creveal" data-src="reveal/timesfanny1853.json"></figure>
+<p>No. 466, in the contributor&rsquo;s reading: <em>Willie.&mdash;[thousand] thanks, blessings, Darling. Kind Fanny: your letter my sole consolation. During voyage we are of[f]. Never [doubt] my love for you. God [bless] you, Darling.</em> Willie is about to sail. No. 467, four days later, is signed Fanny: <em>Your letter is again guessed! Try once [more]!!</em> The notes read this as a sign that the July advertisements were being read in public. No. 520 (1854) is Willie again: he loves her better than ever and thanks and blesses her for &ldquo;Mark&rsquo;s papers&rdquo;. Nos. 539 and 753 send good wishes to Fanny, say that there have been no marks for a long time and that time cannot lessen affection; No. 753 is signed Willy. Square brackets mark a word where the key output differs from the reading by a slip. Nothing in the five names a place, a surname or a reason for the correspondence, and the sources do not say who the two were.</p>
+
+<h2 id="measured"><span class="num">04</span>What was checked</h2>
+<p>Gutenberg ebook 54658 holds the five advertisements at the numbers and dates the contributor gives, with the ciphertext he quotes. Applying the stated key to the printed text gives 96 cipher words: <strong>70 are his reading word exactly (0.729)</strong>, 24 differ from it by a slip of one or two letters that he lists and reads from the sense (n for u, a dropped letter, i for e, for example <code translate="no">zanoyhgk</code> where thousand is read, or <code translate="no">sno</code> for <code translate="no">suo</code> four times in No. 520), and 2 are doubtful (<code translate="no">b&rsquo;mpl</code> in No. 520, <code translate="no">Jeysuo</code> in No. 539). The key is reproduced and the reading is coherent, but the share by key output is under the 0.95 bar for a full reading. Counting every repaired word as a hole, as the repository does for readings, the five advertisements read at 0.889, 0.900, 0.538, 0.636 and 0.786 (pooled 0.625; 72 words, 27 holes).</p>
+<p>Two words labelled exact come out one doubled letter short: <code translate="no">elzlx</code> gives &ldquo;leter&rdquo; for letter (No. 466) and <code translate="no">qbes</code> gives &ldquo;wily&rdquo; for Willy (No. 753), because the apostrophe that would double the letter is not printed. Read strictly they would be slips (68 of 96, 0.708). The other exact words were not each re-derived here; the figure 70 is as filed.</p>
+<p>No statistical test was run; the texts are short, and the validation is recorded as not applicable.</p>
+
+<h2 id="open"><span class="num">05</span>What remains uncertain</h2>
+<ul>
+<li>The Times Digital Archive was not reachable, so no printed letter was compared with <em>The Times</em>. Some or all of the 24 slips may be misprints of Clay&rsquo;s book rather than of the writers.</li>
+<li>Whether the reading is first is open. The contributor found it in none of Cyphersolver, Cryptiana (the Babbage page) or the 1881 editor&rsquo;s notes, and no web hit. Jean Palmer (Tony Gaffney), <em>The Agony Column Codes &amp; Ciphers</em> (2005), catalogues many such advertisements and may read some; neither he nor this review saw it. This background is not from the sources and was not checked here: it is the notes&rsquo; own caution.</li>
+<li>Words with one occurrence each stay doubtful: <code translate="no">b&rsquo;mpl</code> (I love) and <code translate="no">zahgel</code> (thanks) in No. 520, <code translate="no">Jeysuo</code> (bless you) and the run <code translate="no">xifefilx</code> (remember) in No. 539, and the signature of No. 753.</li>
+<li>The transcription is not a person&rsquo;s: no image was used, and the reading is by the contributor with an AI model, replayed here by an AI agent.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span>Sources</h2>
+<ul>
+<li>Alice Clay (ed.), <em>The Agony Column of the &ldquo;Times&rdquo; 1800&ndash;1870</em> (London, 1881), Nos. 466, 467, 520, 539, 753, in the <a href="https://www.gutenberg.org/ebooks/54658" rel="noopener">Project Gutenberg text</a> (ebook 54658, public domain).</li>
+<li>Anton Zaytsev, <a href="https://github.com/dbourdeau/cyphersolver/issues/1403" rel="noopener">issue #1403</a>: key, reading and the account of the solver run.</li>
+</ul>
+<p class="rights">Text of the advertisements: Alice Clay (1881), public domain; reading: Anton Zaytsev.</p>
+<p class="muted">Transcription, key replay, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/timesfanny1853" rel="noopener">targets/timesfanny1853/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

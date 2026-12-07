@@ -38,11 +38,20 @@ His check: not in Cyphersolver, not on Cryptiana, no web hits. **Not checked: Je
 ## Escalation
 
 - [x] siblings: none in this repository
-- [n/a] clear-pages: none
-- [n/a] known-keys: no key
-- [ ] print: Palmer 2005 not seen
+- [n/a] clear-pages: only the headings TO AIBARA, FROM AIBARA and AIBARA are in plain; no clear page exists
+- [n/a] known-keys: there is no key table to try; the system is a rule, tested by the skeleton check
+- [x] print: Cryptiana searched by the contributor, nothing; Palmer 2005 is a printed book not seen by anyone here (kept as a gap)
 - [x] key-rebuild: n/a (a rule, not a table; skeleton test run)
 - [x] retry: skeleton check, 7 Dec 2026
+
+## Transcription doubts
+
+The printed text is Clay 1881 (Gutenberg), not The Times; there is no image to enlarge, so the checks are against the consonant skeleton of the reading (skeleton.out) only.
+
+- 'though' (No. 553, after 'ill') - read: though; checked: image (none exists here: the text is Clay 1881 as on Gutenberg, no image of The Times was seen), decode (printed 'llth'); the vowels are his choice, doubtful
+- 'Idol' and the gap after 'heart' (No. 557) - read: idol of my heart [...]; checked: image (none), decode (printed 'Tdl fmyhr tfrnt'); the end is unread
+- 'yrwnd ngint dysppr' and 'Fgnne' (No. 560) - read: your [...] [...] despair / [...]; checked: image (none), decode (no confident reading from the printed letters); left as holes, 'despair' doubtful
+- 'and loneliness', 'If', 'one' (No. 560) - read: as written; checked: image (none), decode (marked [?] by him; the vowels and word breaks are his, several fillings may fit the skeleton)
 
 ## Credits
 

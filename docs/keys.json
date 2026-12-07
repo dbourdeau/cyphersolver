@@ -6174,6 +6174,22 @@
    "by": "impossiblebearclaw with an AI model",
    "year": 1771,
    "note": "Recovered on the heading and lines 1-15 with the clear Polish around the cipher words as constraints, frozen with a FreeTSA timestamp and measured once on lines 16-22 (0.3704 against a best of 0.1852 for 9,999 shuffled keys); extended to the whole page by the contributor's sign-by-sign review. targets/forbes1760/key.tsv."
+  },
+  {
+   "id": "k-timesfanny1853-clay",
+   "label": "Willie and Fanny reciprocal letter key, The Times 1853-56: a-g with h-n, o-t with u-z, apostrophe doubles a letter, cipher c also l (decode.py)",
+   "kind": "rebuilt here",
+   "by": "Anton Zaytsev with an AI model",
+   "year": 1853,
+   "note": "One key for the five Clay 1881 advertisements Nos. 466, 467, 520, 539, 753, found by the contributor with annealing over all five together and then by hand; replayed here on the printed text (70 of 96 cipher words exact). Not a held-out test. targets/timesfanny1853/decode.py."
+  },
+  {
+   "id": "k-timesdominoes1853-clay",
+   "label": "DOMINOES key, The Times 23 Dec 1853: plain a-i,l onto reversed consonants, m n o p r s t u w y onto the digits 0-9, k stays, cipher l also n (decode.py)",
+   "kind": "rebuilt here",
+   "by": "Anton Zaytsev with an AI model",
+   "year": 1853,
+   "note": "One advertisement, Clay 1881 No. 493; key found by the contributor with an injective annealing solver on 22 symbols and seen to be regular afterwards; replayed here on the printed text (23 of 31 cipher words exact). Not a held-out test. targets/timesdominoes1853/decode.py."
   }
  ],
  "links": [
@@ -10094,6 +10110,18 @@
    "target": "forbes1760",
    "how": "rebuilt from",
    "note": "key recovered from lines H01 and L01-L15 with the clear Polish as a guide, frozen, and measured once on L16-L22 (z = 11.55); the 66.0% is from the reviewed edition, made after that test"
+  },
+  {
+   "key": "k-timesfanny1853-clay",
+   "target": "timesfanny1853",
+   "how": "rebuilt from",
+   "note": "key found by annealing over the five advertisements together and finished by hand; 70 of 96 cipher words come out exactly as the contributor's reading"
+  },
+  {
+   "key": "k-timesdominoes1853-clay",
+   "target": "timesdominoes1853",
+   "how": "rebuilt from",
+   "note": "key found by annealing on the one advertisement; 23 of 31 cipher words come out exactly as the contributor's reading"
   }
  ],
  "sources": [
@@ -11830,6 +11858,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-forbes1760-warsaw"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-timesfanny1853-clay"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-timesdominoes1853-clay"
   }
  ],
  "unlinked": {
@@ -11932,7 +11968,8 @@
   "urquhart": "No cipher key: a rule-based word puzzle, read by applying the stated rule (see the write-up).",
   "gordonmudir1884": "Not read: no key reads the note. The one key tried, the Durham table SAD.250/1/81 (both Arabic columns, as read), does not fit and is recorded under tried.",
   "tsk2423": "The source is Bohak’s printed key for this booklet.",
-  "montcalm1758c": "Read from the period decipherment written between the lines; no key was used to read it and no values were rebuilt. The Marine code I table (sheet e001295272, node k-vaudreuil1757-272) was only tested on the figures, and the pre-registered test did not confirm it (see tried)."
+  "montcalm1758c": "Read from the period decipherment written between the lines; no key was used to read it and no values were rebuilt. The Marine code I table (sheet e001295272, node k-vaudreuil1757-272) was only tested on the figures, and the pre-registered test did not confirm it (see tried).",
+  "timesaibara1854": "No key: English with most vowels left out and the word breaks moved, a rule and not a table; the reading is the contributor's choice of vowels, tested here only by the consonant skeleton."
  },
  "tried": [
   {
