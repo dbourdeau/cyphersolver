@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Gallica images, ark:/12148/btv1b90609143 (Source gallica.bnf.fr / BnF), linked, not reproduced",
     "image_quality": "good",
-    "notes": "Cipher and gloss transcribed by separate Claude Opus agents, the cipher without looking at the gloss. Revised once for the pairs 9/q, y/eta, b/8 (v2), then by Brice Dudout's shape review of 16 signs (v3, 7 Dec 2026). Not otherwise checked by a person."
+    "notes": "Cipher and gloss transcribed by separate Claude agents, the cipher without looking at the gloss. Revised once for the pairs 9/q, y/eta, b/8 (v2), then by Brice Dudout's shape review of 16 signs (v3, 7 Dec 2026). Not otherwise checked by a person."
    }
   },
   {
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "Gallica images, ark:/12148/btv1b90609143 (Source gallica.bnf.fr / BnF), linked, not reproduced",
     "image_quality": "good",
-    "notes": "Cipher and gloss transcribed by separate Claude Opus agents, the cipher without looking at the gloss. Revised once for the pairs 9/q, y/eta, b/8 (v2), then by Brice Dudout's shape review of 16 signs (v3, 7 Dec 2026). Not otherwise checked by a person."
+    "notes": "Cipher and gloss transcribed by separate Claude agents, the cipher without looking at the gloss. Revised once for the pairs 9/q, y/eta, b/8 (v2), then by Brice Dudout's shape review of 16 signs (v3, 7 Dec 2026). Not otherwise checked by a person."
    }
   }
  ],
@@ -164,7 +164,7 @@
     "key-structure hypothesis",
     "statistical test"
    ],
-   "what": "Model run (Fable 5.2 by API): the overline separates two series, each in alphabetical order (concordance 1.000, p < 5e-5 against 20 000 shuffles; the two series merged give 0.55). This resolves 21 le / l'Archiduc, 37 nous / Barnevelt, 66 tion / avec, 64 tout / au, 61 sa / agens, 36 ni / Buzanval. Not read by a person; values from it are marked probable in the reading.",
+   "what": "Model run (one Claude API run): the overline separates two series, each in alphabetical order (concordance 1.000, p < 5e-5 against 20 000 shuffles; the two series merged give 0.55). This resolves 21 le / l'Archiduc, 37 nous / Barnevelt, 66 tion / avec, 64 tout / au, 61 sa / agens, 36 ni / Buzanval. Not read by a person; values from it are marked probable in the reading.",
    "result": "worked"
   },
   {
@@ -183,6 +183,12 @@
    "date": "2026-12-07",
    "kind": "literature search",
    "what": "catalogue.json, research/leads.json, targets, open pull requests: nothing on fr. 15952 or on Aerssen to Villeroy 1607. targets/aerssen1601 is another system.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review (round 20): replayed the frozen test (python3 -I mesure_a2.py ...): score 0.8870, best control 0.5538, gap 0.3332, VERDICT VALIDE; the four frozen input hashes and the note hash (e71767b7...) match; the DigiCert reply carries the same digest and 7 Dec 2026 09:44:48 GMT. Sampled both readings as sentences: coherent, grade B stands. Not checked: the images, the gloss transcription against the page, the timing of the run relative to the stamp.",
    "result": "worked"
   }
  ],
@@ -229,7 +235,7 @@
     "read_share": 0.916,
     "reading_review": {
      "grade": "B",
-     "by": "Claude (Opus 5.5, session of 7 Dec 2026, the session that wrote the reading)",
+     "by": "Claude agent (session of 7 Dec 2026, the session that wrote the reading)",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-07",
@@ -254,7 +260,7 @@
     "read_share": 0.818,
     "reading_review": {
      "grade": "B",
-     "by": "Claude (Opus 5.5, session of 7 Dec 2026, the session that wrote the reading)",
+     "by": "Claude agent (session of 7 Dec 2026, the session that wrote the reading)",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-07",
@@ -291,7 +297,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Document found in BnF fr. 15952, cipher and gloss transcribed, key rebuilt and validated by a pre-registered measurement, both letters read and translated, by Claude agents (Opus 5.5; one Fable 5.2 API run for proposals) run by Brice Dudout. Brice Dudout checked 16 sign shapes on a review sheet. Images: Gallica, linked only.",
+    "note": "Document found in BnF fr. 15952, cipher and gloss transcribed, key rebuilt and validated by a pre-registered measurement, both letters read and translated, by Claude agents (Anthropic; one API run for proposals) run by Brice Dudout. Brice Dudout checked 16 sign shapes on a review sheet. Images: Gallica, linked only.",
     "date": "2026-12-07"
    }
   ],
