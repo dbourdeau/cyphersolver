@@ -85,6 +85,40 @@ The contributor's checks on the image are his (AI readings); the unchecked ones 
 - `488` (key image 18, no. 42 "au p[lus] tot") - read: `{488 lus}` guess; checked: image, decode; the table gives "Louis", the context wants "plus".
 - `770` (key image 18, no. 42 "autori[770]") - read: unread; checked: image, decode; not legible in the table, 809 is "o".
 
+## A third, independent transcription compared (issue #1342, Brice Dudout, 7 Dec 2026)
+
+Brice Dudout (`bdudout`, with AI agents) posted on issue #1342 (comment of 7 Dec 2026) a group-by-group comparison of his
+own transcription of nos. 38-42, made on 18 Nov 2026 for the key-less attempt (lead 3997), against the contributor's files
+in this folder. His transcription was made independently of the contributor's and three weeks before it: two blind passes
+by two AI sub-agents, the 27 A/B differences decided on the full-resolution TIFF downloads from Alvin. No person checked
+it either. It is not in this repository (it is the `dudout_leads_2026-11-25b` material the contributor mentions), so only
+his side of the comparison is taken from his comment. Sequence alignment, struck-out groups removed; his figures:
+
+| No. | Contributor's groups | His | Same | Agreement |
+|---|---|---|---|---|
+| 38 | 1071 | 1070 | 1056 | 98.6% |
+| 39 | 475 | 475 | 468 | 98.5% |
+| 40 | 332 | 332 | 324 | 97.6% |
+| 41 | 915 | 910 | 900 | 98.4% |
+| 42 | 201 | 201 | 201 | 100% |
+
+Checked here (7 Dec 2026): the contributor's group counts in the table (struck-out groups removed) are those of
+`transcription_no38.txt` to `transcription_no42.txt`; his 39 listed positions for the contributor's side of nos. 38-41
+(15, 7, 6 and 11 positions) hold exactly the groups his table gives. The 40 differences themselves, and his side of each,
+were not re-derived. Readings: no. 42 is confirmed group for group by a third reading. Of the 40 places that differ in
+nos. 38-41, almost all are one digit (most often 3/7, 5/7, 4/8, 5/8, 4/6); a few have a digit or a group more or less. One
+is a run of five groups in no. 41, `910 1143 1007 638 604` (image 183 line 1), which he had left out as a repeat of the end
+of image 182; the file here has it twice (`transcription_no41.txt`, lines 109 and 111). He decoded each difference with the
+image-24 table and says the contributor's group fits the context better in some places and his in others, so the list is
+not a correction: it shows where a person checking the images should look first. He did not transcribe the F 474 key
+tables, and the keys, readings and translations are the contributor's.
+
+What this changes: no group, count, reading or share here (this comparison is of transcriptions, not of the key tables).
+It adds a third, independent reading agreeing at 97.6%-100%, against the 93.6%-98.0% the contributor's two readers reached
+with each other before the image settled their differences (page, "The limit"), and it narrows the "differences not checked on the image" gap to
+a list of 40 positions for a person with a browser (blocker unchanged: needs-physical-access). The transcription doubts
+lines above are not changed. His 40-row table is kept in issue #1342, not copied here.
+
 ## Remaining gaps
 
 - Nos. 38-41, 96 unread groups (31, 18, 8 and 39) whose table value does not fit the text, plus the first 8 groups of no. 41 (1040 ce, 73 Flandre, 88 Hollande, 143 M. le Cte de Modene, 97 ex, 1014 Venise, 37 satisfa, 886 difficil), with no separating mark, so it is unclear whether they are a clear preamble or nulls - blocker: no-key-material; the table was read from the image by AI readers (agreement 86.4% and 91.4% on the numbers used), 1047 (opening of nos. 38-40) is blank in the table and 769 (a year) is "m".
