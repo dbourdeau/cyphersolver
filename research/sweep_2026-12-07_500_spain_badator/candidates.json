@@ -450,5 +450,81 @@
    ],
    "verdict": "open"
   }
+ },
+ {
+  "counted": true,
+  "year": 1937,
+  "date": "25–26 March 1937 (identical received text)",
+  "title": "Bilbao Presidency to Bayonne delegation, repeated cipher radiogram, 25–26 March 1937",
+  "correspondents": "Presidency of the Provisional Government of Euskadi → Bayonne delegation",
+  "place": "Bilbao → Bayonne",
+  "language": "Unknown",
+  "region": "Spain",
+  "period": "1901-1950",
+  "shelfmark": "Archivo Histórico de Euskadi, signatura 23.6 (2), Badator 3431674, digital folder 0001/027943, scan 3",
+  "folio_note": "The Bayonne delegation report dated 26 March records the same radiogram text as received on 25 and 26 March. A separate clear note beneath the dispatch fields reports a camphor loading at Bayonne on the report date for shipment to Bilbao.",
+  "cls": "C",
+  "status": "Open. The surviving facsimile preserves 18 cipher groups. No exact reading or known usable key was found.",
+  "why": "A date-specific Spanish Civil War coded radiogram with a complete typed payload in a public official archive scan.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "The complete short ciphertext and exact direction survive, with related five-digit traffic and potential cribs but no working key.",
+  "verify": "Compare other Bilbao–Bayonne five-digit radiograms and surviving Euskadi cryptographic office registers for an exact reading or key.",
+  "source": "Archivo Histórico de Euskadi, Gobierno de Euskadi, correspondence of the Presidencia with the Bayonne delegation.",
+  "seen": "image",
+  "access": "online",
+  "needs_archive_scan": "no",
+  "access_note": "The official archive provides the 139-image folder and the complete facsimile of the exact 26 March report.",
+  "links": [
+   {
+    "label": "Official archive description",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3431674&locale=es"
+   },
+   {
+    "label": "Official folder viewer",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/0001/027943"
+   },
+   {
+    "label": "Official cipher image 3",
+    "href": "https://www.artxibo.euskadi.eus/dokuklik/0001/027943/0001_027943_00003.jpg"
+   },
+   {
+    "label": "Earlier related numeric traffic, 7 January archive image 9",
+    "href": "https://www.artxibo.euskadi.eus/dokuklik/0001/027940/0001_027940_00009.jpg"
+   },
+   {
+    "label": "Archives-authorized Clave Vigilancia specimen, AHEA011 page 2",
+    "href": "https://www.dropbox.com/scl/fi/6i829edf2azpsal9i7q6d/ahea011-A00122.pdf?rlkey=ulocjkvbo9oxh6yx3vpjazbc5&dl=0"
+   }
+  ],
+  "vetting": {
+   "gate": 1,
+   "date": "2026-12-07",
+   "by": "dbourdeau with Codex",
+   "seen": {
+    "kind": "scan",
+    "where": "https://www.artxibo.euskadi.eus/dokuklik/0001/027943/0001_027943_00003.jpg",
+    "extent": "One dispatch in a 26 March Bayonne report. The left column records radiograms received on 25 and 26 March as the same text. No outgoing telegram appears in the right column.",
+    "cipher": "92110 84110 68528 85904 23503 22449 / 22817 21665 51907 17869 68528 57621 / 58413 68531 77642 31001 / 61909 14637.",
+    "hash": "sha256:4057d541ab63ffe8e4814b4a91d461617f5d21e8d4d5e00e92c67f2a1286a3e9"
+   },
+   "prior_art": {
+    "decode": "Checked the current catalogue and research ledgers by viewer id, archive id, first groups, Bayonne route and date. No item or umbrella match found.",
+    "tomokiyo": "No exact published reading or key match located through date, department and group searches.",
+    "lasry": "No exact published reading located.",
+    "edition": "All 139 archive images were visually screened. No matching separate same-day clear text was found. The camphor note on the same image is a 26 March outgoing shipping report in the opposite direction from the received cipher.",
+    "literature": "Checked searches for the March date pair, Bayonne route, vessel Txindor, first groups, and the Civil War readings indexed by García Larragan. His indexed 3 March Basque dispatch concerns the London delegation."
+   },
+   "key_check": "The visible code format uses five-digit groups. Earlier same-network archive traffic in 0001/027940 frames 9 and 29 uses related 685xx values. That establishes a useful comparison source but no exact key. As a direct negative check, regrouping the opening into pairs produces 92 11 08 41 10. AHEA011’s Clave Vigilancia table has no value 10 and specifies six digits per three plaintext letters.",
+   "duplicates": "The report explicitly identifies the two dated transmissions as the same text, so only one cipher is counted. Other papers from this file are clear and no matching 25–26 March decipherment was found.",
+   "searches": [
+    {
+     "query": "25–26 March 1937 Bayona / Bayonne / Bilbao Presidency, Txindor 16 cajas de alcanfor, 92110 84110 68528",
+     "result": "No matching reading or numerical key was found. Published Basque War telegrams concern other dated dispatches or other routes."
+    }
+   ],
+   "verdict": "open"
+  }
  }
 ]

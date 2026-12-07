@@ -164,5 +164,82 @@
         }
       ]
     }
+  },
+  {
+    "year": 1777,
+    "date": "8 June 1777",
+    "title": "Jan Jędrzej Józef Borch to his son, unglossed Warsaw cipher passage, 8 June 1777",
+    "correspondents": "Jan Jędrzej Józef Borch → Michał Jan Borch",
+    "place": "Warsaw",
+    "language": "Polish and French",
+    "region": "Poland-Lithuania",
+    "period": "1701-1800",
+    "shelfmark": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13 (Archiwum Borchów z Warklan), rkps 96, fols. 93r–94v (cipher on 93v)",
+    "folio_note": "Facsimile pp. 160–163 (fols. 93r–94v) examined in detail, as were the adjacent ending and opening items. The complete Warsaw letter opens with the date on p. 160 and is signed Jan Borch on p. 163. The target is the five-line cipher passage on the verso of folio 93, PDF p. 161, with roughly 55 numeric groups, partly obscured by ink blots.",
+    "cls": "B",
+    "status": "The numeric passage on fol. 93v has no interlinear reading or attached decipherment in the inspected letter. Kurkowski prints its preceding clear text and explicitly identifies the following cipher as unread.",
+    "why": "A dated, signed letter with a substantive unglossed numeric passage, explicitly marked as unread by a modern historian. Clear connecting French words and a contemporary interlinear crib in the reply correspondence help identify the system.",
+    "importance": 2,
+    "solvability": 4,
+    "difficulty": 3,
+    "score_note": "Five mixed ciphertext lines. The historical comparison reading supplies trial values for 17 of about 56 positions, but no continuous reading. A few marks are blotted and the complete key was not located.",
+    "verify": "Align the 22 July 1777 interlinear reading with its groups and apply it against the target. Check the associated family correspondence for separate clear readings.",
+    "access": "online",
+    "seen": "image",
+    "needs_archive_scan": "no",
+    "source": "Vasyl Stefanyk National Scientific Library of Ukraine, fond 13 rkps 96, digital facsimile hosted by Ossolineum, pp. 160–163",
+    "links": [
+      {
+        "label": "Cipher-bearing folio 93v",
+        "href": "https://dbs.ossolineum.pl/kzc/pobi.php?fond_13/rl_f13_rkps_96.pdf#page=161"
+      },
+      {
+        "label": "Dated front, folio 93r",
+        "href": "https://dbs.ossolineum.pl/kzc/pobi.php?fond_13/rl_f13_rkps_96.pdf#page=160"
+      },
+      {
+        "label": "Digitization and holding institution title page",
+        "href": "https://dbs.ossolineum.pl/kzc/pobi.php?fond_13/rl_f13_rkps_96.pdf#page=1"
+      },
+      {
+        "label": "Kurkowski p. 257 n. 155, excerpt and explicit unread cipher note",
+        "href": "https://www.ihnpan.pl/wp-content/uploads/2022/01/7-Kurkowski.pdf#page=35"
+      },
+      {
+        "label": "Contemporary interlinear crib, 22 July 1777 letter",
+        "href": "https://dbs.ossolineum.pl/kzc/pobi.php?fond_13/rl_f13_rkps_90.pdf#page=518"
+      }
+    ],
+    "counted": true,
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://dbs.ossolineum.pl/kzc/pobi.php?fond_13/rl_f13_rkps_96.pdf#page=161",
+        "extent": "Facsimile pp. 160–163 (fols. 93r–94v) examined in detail, as were the adjacent ending and opening items. The complete Warsaw letter opens with the date on p. 160 and is signed Jan Borch on p. 163. The target is the five-line cipher passage on the verso of folio 93, PDF p. 161, with roughly 55 numeric groups, partly obscured by ink blots.",
+        "cipher": "Point- or comma-separated numbers of one to three digits printed across five written lines. The surrounding body is Polish and contains clear French bridges in the cipher block, including “nous ne vous”, “vous fera” and “ou on vous enverra au”. The writer introduces the block by saying that important business requires cipher. No continuous gloss occurs on the numeric lines."
+      },
+      "prior_art": {
+        "decode": "Public indexed searches pairing Michał Jan Borch with DECODE and cipher returned no exact witness or reading.",
+        "tomokiyo": "Public indexed searches pairing Borch with Cryptiana and Tomokiyo did not identify a complete key or exact reading.",
+        "lasry": "Public indexed searches pairing Borch and the family cipher with Lasry returned no exact reading.",
+        "edition": "Jarosław Kurkowski, Grand Tour Michała Borcha – życiowe rozterki uczonego arystokraty, p. 257 n. 155, reproduces the clear introduction and explicitly labels the cipher continuation unread. Searches by the two names, exact date in Polish and French and manuscript reference found this article and general biographical or natural-history works. No continuous reading was identified.",
+        "literature": "Jarosław Kurkowski, Grand Tour Michała Borcha – życiowe rozterki uczonego arystokraty, p. 257 n. 155, reproduces the clear introduction and explicitly labels the cipher continuation unread. Searches by the two names, exact date in Polish and French and manuscript reference found this article and general biographical or natural-history works. No continuous reading was identified."
+      },
+      "key_check": "The writer describes an existing shared family cipher. Tested 29 provisional group values from the contemporary interlinear French crib in rkps 90 fols. 280v–281r, especially facsimile p. 519. Applied without changing the values to the five lines on rkps 96 fol. 93v. Of roughly 56 group positions, including a badly blotted one, 17 positions across 13 group types match the tested table. The matches produce partial syllables interspersed with unresolved groups, with no continuous reading and no independent confirmation of every mapping. Full group test and limits in borch96_crib_check.md.",
+      "duplicates": "Distinct dated original in the opposite direction from the two previously identified 1778 Borch items in rkps 90. No existing case of a letter from Jan Jędrzej Borch dated 8 June 1777 or archive fol. 93v was identified by cross-searching the catalogue and leads.",
+      "searches": [
+        {
+          "query": "\"Borch\" \"8 VI 1777\" \"93\" list ojca edition",
+          "result": "Kurkowski explicitly flags unread cipher. No exact complete reading identified."
+        },
+        {
+          "query": "\"Borch\" \"8 juin 1777\" lettre chiffrée Naples",
+          "result": "Kurkowski and general biographical or library references. No exact continuous reading identified."
+        }
+      ]
+    }
   }
 ]

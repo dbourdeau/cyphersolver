@@ -1,5 +1,7 @@
 # Haga cipher sweep in Staten-Generaal inventories 6897 and 6899
 
+The four rows below were withdrawn from the open count after the surviving R2118 key produced connected readings. [Key comparison](KEY_COMPARISON.md)
+
 The first pass sampled the digitized volumes at 18-scan intervals. The next pass inspected all spreads in 6897 scans 0448–0505, 0535–0565 and 0615–0648 and in 6899 scans 0001–0170 and 0386–0473. Specific crops resolved the docket dates and helped compare nearby cipher and readable witnesses. Several surviving cipher blocks have contemporary decipherments in the same volume. The four candidate rows are dated packet or enclosure units and link to the relevant right or left side by scan number in the evidence. [States General finding aid, p. 197](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/download/pdf#page=197)
 
 ## Four candidates

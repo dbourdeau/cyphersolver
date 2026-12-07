@@ -1,5 +1,7 @@
 # Cornelis Haga's States General dispatches, 1625–1626
 
+The four rows below were withdrawn from the open count after the surviving R2118 key produced connected readings. [Key comparison](../sweep_2026-12-06_500_europe_haga_siblings/KEY_COMPARISON.md)
+
 The ordinary incoming Levant material is in Nationaal Archief, NL-HaNA 1.01.02, inv. 6898. The archive's public scan index exposes 712 numbered images. I sampled the whole volume at two positions per 35 scans and inspected scans 0265–0450 consecutively at a size sufficient to distinguish dense symbol blocks from prose. I then enlarged the dates, signatures, headings and representative passages. The earlier and later scans outside this range received sample checks. [Official inventory, p. 197](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/download/pdf#page=197).
 
 ## Four candidates
