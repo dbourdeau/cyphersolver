@@ -52,3 +52,12 @@ Andrew Beling (ajbeling), with AI agents
 - Open: a person who reads sixteenth-century Italian hands to check the Lionello readings and the sixth sign of the day word; identification of the p. 367 interlinear hand; the source of `lex_italian.txt`.
 
 The [May witness comparison](lionello/MAY_WITNESS.md) checks all 51 unresolved editorial units against the separate clear on digital pages 257–258, locates counterparts for 43, and documents the spelling *inducendome*.
+
+## Maintainer review (7 Dec 2026, round 20; Claude (AI agent) for Daniel Bourdeau)
+
+PR #1394 (credit to Luciana Saetti, the Grillenzoni letters of January 1516, the May 1516 separate clear):
+
+- Run on this branch and passing: `grilinzone/replay.py` (six-line transfer prints as filed), `grilinzone/january7/check_jan07.py` (z in Franzesi, Strozo, Fiorenza), `lionello/verify_may_witness.py` (19 of 51 positions) and `lionello/verify_remaining.py` (43 matched, 5 uncertain, 3 without counterpart), and `verify.py` (all strict outputs and the five controls as before).
+- Confirmed from the files and from #1381: Brice Dudout's survey comment of 7 Dec 2026 (bdudout, #1381) lists the two Grillenzoni letters on Penn pages 339-342 and notes the small gloss on the second; the cited transfer of that gloss to the 15 January letter is the contributor's, and its last three lines have one reader.
+- Not checked here: every statement about what Saetti prints (pages 47, 51 n. 11, 138-142, 149-151, 294-295 of the 2015 volume, the sfogliami.it PDF) and about the Carpi Foundation's announced transcription is the contributor's account; the PR carries links, not the printed pages, and this review did not open them. Her priority is credited in the files as the contributor words it. The Penn images were not re-opened.
+- This is still a research contribution, not a reading: the January 15 passage has one independent reader for lines 4-6, and the May witness changes no cipher-only grade. No target, ledger row or page follows; if a Penn Ms. Coll. 637 lead is ever vetted it must cite this folder and Saetti.
