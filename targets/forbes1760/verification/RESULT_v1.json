@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "",
+ "measured_at": "2026-12-06T20:07:34Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "5b8cf692c4dcaf5844fe597987e85d5343a2e3a718778e521bb2afc4233160c9",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "a0e7e45854e7ee9b9ac6ab78ca825588a35b57f8cd2aff6a80c0f7b178da3d1d",
+  "key_v1.tsv": "8434a63ce40025a91d56d4ad1ddc663ed29d780b9b023be3670754ae9bd3a355",
+  "holdout_v1.txt": "9b0ffaee0ffda2c240c2f4756fe690f024208b6236e84156c09a8e5688762bfc",
+  "audit_lexicon_pl1760.txt": "fb3aabfbe4c73f9b82671a7dd4e31db472b4f4e4cda002b67e7723f80bebe63a"
+ },
+ "git": {
+  "manifest_commit": "7a7aa64d3eecfef4faa903b08cd9be1c887b8ca2",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-06T20:07:28Z"
+  },
+  "head_at_measure": "7a7aa64d3eecfef4faa903b08cd9be1c887b8ca2"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 231,
+ "coverage": 0.9351,
+ "score": 0.3704,
+ "controls": {
+  "n": 9999,
+  "seed": 1593,
+  "best": 0.1852,
+  "p95": 0.0926,
+  "mean": 0.036,
+  "sd": 0.0289,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 11.55,
+ "criterion": {
+  "threshold": 0.25,
+  "margin": 0.12,
+  "bar": 0.3052
+ },
+ "verdict": "VALIDATED"
+}
