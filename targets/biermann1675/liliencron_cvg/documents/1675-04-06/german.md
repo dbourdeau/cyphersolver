@@ -1,0 +1,9 @@
+# 6. April 1675 · Bl. 120v–122v · Aufnahmen 125L–127L
+
+An Herrn Liliencron. Hochedelgeborner, gestrenger, insonders hochgeehrter Herr Landdrost und Envoyé extraordinaire! Was mein Herr in seiner Relation vom 31./21. vorigen Monats wegen der den Ministern Ihrer Königlichen Majestät in Holland eröffneten Requisition meldet, verhält sich so, wie er aus meinem Vorigen erfahren hat. Man hat es geraume Zeit bei solcher Insinuation belassen, ohne dass die Alliierten von den dazu erforderten Subsidien das Geringste bezahlt hätten. Daher hat die Insinuation, weil ihr das vornehmste Requisit mangelte, keine Wirkung haben können.
+
+Seitdem haben die Krone Spanien und die Provinz [Holland, 244] ihren Anteil der Werbegelder bezahlt. Nun aber ist eine neue, größere Schwierigkeit hervorgebrochen. Die [Generalstaaten? 188] stehen jetzt selber an und tragen Bedenken, den Krieg wider [Schweden? 249] wirklich zu deklarieren und anzutreten. Sie besorgen zur Unzeit, dass sie dadurch den Handel auf der Ostsee und ihre Eingesessenen zugleich ihre in [Schweden] ausstehenden Schulden verlieren möchten. Gleich als könnte irgendein Krieg ohne Verlust und Hasard angefangen und geführt oder den *partibus accessoriis* zugemutet werden, sich auf einen Krieg gegen [Schweden] einzulassen, wenn die *partes principales* stillsitzen und denselben zu deklinieren trachten!
+
+Diese seltsame Conduite kommt [Ihrer Königlichen Majestät? 40] so unerwartet vor, dass Sie sich nicht mehr darein finden können und fast denken müssen, man suche nur, Sie zur Ruptur mit [Schweden] zu bringen, damit Sie, wenn Sie nachher Hilfe vonnöten haben, von der Diskretion der [Generalstaaten?] wie vordem dependieren mögen.
+
+Der schwedische Sekretär Lilienflücht ist aus Schweden zurückgekehrt. Was er mitgebracht hat, weiß ich noch nicht, hoffe aber mit der nächsten Post berichten zu können. Ich verbleibe.
