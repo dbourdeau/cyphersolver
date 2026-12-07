@@ -1,6 +1,6 @@
 # Five number-cipher letters to J.-F. Beylon, 1769-71 (Uppsala UB, Gustavianska samlingen F 525, nos. 38-42)
 
-Status: read in part (`profile.json`; target class). By the owner's ruling of 6 Dec 2026 (above 95% by words is read), nos. 38 (0.954), 40 (0.965) and 42 (0.963) are read; nos. 39 (0.942) and 41 (0.934) are read in part, so the target stays read in part (every document must clear the bar). Lead 3997
+Status: read (class set 7 Dec 2026, round 20; before that read in part). By the owner's ruling of 6 Dec 2026 (above 95% by words is read), and after the contributor's corrections of 7 Dec (section below), all five letters clear it by words: nos. 38 (0.968), 39 (0.975), 40 (0.977), 41 (0.954) and 42 (0.976). Before the corrections nos. 39 (0.942) and 41 (0.934) did not. The key tables and the letter figures are checked by AI readers only and, for nine places, by one person; the class rests on that. Lead 3997
 (no catalogue number yet). Contributed by Harumi-Matsuba (issue #1342; vetting in PR #1333) with Claude and Codex; the
 transcriptions, key tables and readings come from the contributor's public repository
 `https://github.com/Harumi-Matsuba/beylon1769-public` (code MIT, data and documents CC BY 4.0), copied here as filed.
@@ -119,11 +119,49 @@ with each other before the image settled their differences (page, "The limit"), 
 a list of 40 positions for a person with a browser (blocker unchanged: needs-physical-access). The transcription doubts
 lines above are not changed. His 40-row table is kept in issue #1342, not copied here.
 
+## Corrections of 7 Dec 2026 (issue #1342: A. Beling, B. Dudout, Harumi-Matsuba)
+
+After the dated sections above, the contributor's repository moved to commit `626946d` (7 Dec 2026), which this folder now
+holds as filed (key image 24, the five transcriptions, decrypts, readings and translations; key image 18 and no. 42 unchanged).
+
+- **A. Beling** (`ajbeling`, with AI agents) read the alphabetical key of F 474 (image 22) against the numerical key (image 24):
+  683 is *tost* (not *tou*; supports "plus tôt fait que le bien", no. 39), 368 is *p* (supports *intercepté*, no. 38, and
+  *suppose*, no. 41), 557 is *tru* (*d'autrui*, no. 38); 261 *sui,s*, 291 *ha*, 301 *v*, 364 *l*, 642 *ient,s*, 758 *v*,
+  813 *Turc,s,quie*, 1016 *il,s*; 9, 761 and 1104 agree with image 22. He also compared the 40 places where B. Dudout's
+  transcription differs and gave a reading for each (all in the issue).
+- **Harumi-Matsuba** re-cut the disputed key entries and letter groups from the full-size images and had Claude and Codex
+  read the cut-outs separately; a value was changed only where both agreed with each other and with the proposal.
+  Result: 11 key values changed (those above; 368 and 1016 as in Beling's reading), 15 of the 40 letter places changed
+  (38: 111, 224, 336, 547, 804, 946; 39: 102, 116, 305, 336, 352; 40: 260, 284, 330 as 615 with the last digit 5 doubtful; 41: 543),
+  25 left unchanged and listed in the contributor's `OPEN.en.md` (ten where the two readers did not agree, notably the looped 8 of
+  no. 41: Codex reads it as 4 in seven places, Claude and Beling as 8).
+- **B. Dudout** read nine doubtful positions as a person, on the full-resolution TIFFs, one framed digit per question, shapes only,
+  three hidden controls all right: 38/450 = 87, 38/654 = 481, 38/1016 = 814, 39/191 = 1189, 40/278 = 346, 40/330 = 615, 41/81 = 283,
+  41/773 = 878; 40/2 stays open (scraped digit, low confidence). Where his reading differs from the filed file: 38/654 (filed 487),
+  38/1016 (filed 804, Beling 8?4), 41/81 (filed 263), 41/773 (filed 874). **These four are recorded here and not applied**: the
+  filed files are the contributor's and a one-person reading of one digit changes a table lookup, so the choice is left to the
+  contributor and the maintainer. Effect if applied: each is one group of 6,500 and cannot move a share across 0.95 except no. 41
+  (0.954), which has no margin to spare.
+- The page-turn repetition `910 1143 1007 638 604` in no. 41 (images 182 and 183) is in the original twice; the transcription
+  keeps it twice and the reading counts it once (Beling).
+- The contributor's key-shuffle control is still 0/1000 per letter after the corrections; the group shares he states are now
+  97.1, 97.5, 97.9 and 93.9% for nos. 38-41. By words, counted here with `research/reading_audit/v10_relabel.py`: 0.968, 0.975,
+  0.977, 0.954 and 0.976 (759, 348, 252, 702 and 120 words). His note: the two independent readings of the image-24 table
+  agreed with his at 86.4% and 91.4% **before** any correction, which are not independent after it.
+- Not re-derived here: the image checks, the shuffle control, and the contributor's repository state (fetched file by file from the
+  commit). All checks of the images, the contributor's, A. Beling's and B. Dudout's apart from the nine places, were made with AI.
+
+**What this changes:** the class. No. 39 (0.942 to 0.975) and no. 41 (0.934 to 0.954) now clear the owner's bar by words, so by the
+ruling of 6 Dec that every document must clear it, the target is read. No. 41 stands 0.004 over the bar; if B. Dudout's four
+differing groups were taken, or the seven looped-8 groups of no. 41 read as 4 (Codex), it could fall under again. The maintainer
+may prefer to keep it read in part until a person has checked the key table against the images (the issue stays open for that).
+Page `docs/beylon1769.html` and the results record owe a re-read and update.
+
 ## Remaining gaps
 
-- Nos. 38-41, 96 unread groups (31, 18, 8 and 39) whose table value does not fit the text, plus the first 8 groups of no. 41 (1040 ce, 73 Flandre, 88 Hollande, 143 M. le Cte de Modene, 97 ex, 1014 Venise, 37 satisfa, 886 difficil), with no separating mark, so it is unclear whether they are a clear preamble or nulls - blocker: no-key-material; the table was read from the image by AI readers (agreement 86.4% and 91.4% on the numbers used), 1047 (opening of nos. 38-40) is blank in the table and 769 (a year) is "m".
-- Key table image 24, values on which both independent readings differ and the image was not checked (9, 683, 761, 1104), 368, 378 and 1167, and the values where one reading differs (`src/compare_key.py` in the contributor's repository) - blocker: needs-physical-access; the Alvin images are behind a bot check that scripts do not pass, so a person with a browser has to check the table against them.
-- Letter transcriptions, the differences between the two blind transcriptions of nos. 39-41 not checked on the image, and no. 42 line 12 group 6 - blocker: needs-physical-access (the same bot check on the Alvin images).
+- Nos. 38-41, unread groups after the 7 Dec corrections: 25, 9, 6 and 38 (before 31, 18, 8, 39), plus the first 8 groups of no. 41 (1040 ce, 73 Flandre, 88 Hollande, 143 M. le Cte de Modene, 97 ex, 1014 Venise, 37 satisfa, 886 difficil), with no separating mark, so unclear whether a clear preamble or nulls; 1047 (opening of nos. 38-40) is blank in the table and 769 (a year) is "m" - blocker: no-key-material; the table was read from the image by AI readers.
+- Key table image 24: 378 and 1167 still open; 9, 761 and 1104 agree with image 22 on A. Beling's reading; the 11 corrected values rest on image 22 read by AI (Beling's readers, the contributor's Claude and Codex) - blocker: needs-physical-access; the Alvin images are behind a bot check that scripts do not pass, so a person with a browser has to check the table against them.
+- Letter transcriptions: 25 of the 40 differing places left unchanged (the contributor's `OPEN.en.md`); B. Dudout's person readings that differ from the filed groups (38/654 = 481, 38/1016 = 814, 41/81 = 283, 41/773 = 878) and 40/2; no. 42 line 12 group 6 - blocker: needs-physical-access (the same bot check on the Alvin images).
 - No. 42, three unread groups, 841 ("Decembre", the last number of the table), 770 and 812 - blocker: no-key-material.
 - DECODE records R5156-R5168 (F 474) not seen, and the foreign ministry files (Correspondance politique, Suede, 1768-71) with possible clear copies or code books - blocker: needs-physical-access.
 
