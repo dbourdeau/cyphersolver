@@ -1,0 +1,74 @@
+[
+ {
+  "counted": true,
+  "year": 1937,
+  "date": "Undated (1936–1937 in the archive inventory)",
+  "title": "Manuel Carrasco i Formiguera to Rafel Closas, coded Generalitat telegram",
+  "correspondents": "Manuel Carrasco i Formiguera → Rafel Closas, Generalitat de Catalunya",
+  "place": "Hotel Inglaterra (city unstated) → Barcelona",
+  "language": "Unknown",
+  "region": "Spain",
+  "period": "1901-1950",
+  "shelfmark": "Archivo Histórico de Euskadi, signatura 3.2, Badator 3430984, digital folder 0001/025623, scan 5",
+  "folio_note": "The sender line names M. Carrasco Formiguera and Hotel Inglaterra. The address names Rafel Closas and Generalitat Catalunya, Barcelona. The telegram form gives no completed transmission date or number. The archive dates the folder 1936–1937 and other messages are dated December 1936 and January–February 1937.",
+  "cls": "C",
+  "status": "Open. Eighteen apparent telegraphic codewords survive. No reading appears with this copy and no exact published reading was located.",
+  "why": "An individually identifiable Spanish Civil War cipher telegram, with a complete payload on a public archive scan.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "The complete short cipher survives with both correspondents and destination named, but the key and exact date are unknown.",
+  "verify": "Compare the Generalitat telegraphic codebooks and dated correspondence of Manuel Carrasco i Formiguera and Rafael Closas Cendra.",
+  "source": "Archivo Histórico de Euskadi, Gobierno de Euskadi, correspondence of the President with Manuel Carrasco Formiguera.",
+  "seen": "image",
+  "access": "online",
+  "needs_archive_scan": "no",
+  "access_note": "Digitized archive document. Member-level locator is image 5 in the official five-image folder.",
+  "links": [
+   {
+    "label": "Official archive item description",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3430984&locale=es"
+   },
+   {
+    "label": "Official five-image viewer",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/0001/025623"
+   },
+   {
+    "label": "Cipher telegram, archive scan 5",
+    "href": "https://www.artxibo.euskadi.eus/dokuklik/0001/025623/0001_025623_00005.jpg"
+   },
+   {
+    "label": "García Larragan Civil War cryptanalysis index",
+    "href": "https://mikelgarcialarragan.blogspot.com/p/criptografia-y-criptoanalisis.html"
+   }
+  ],
+  "vetting": {
+   "gate": 1,
+   "date": "2026-12-07",
+   "by": "dbourdeau with Codex",
+   "seen": {
+    "kind": "scan",
+    "where": "https://www.artxibo.euskadi.eus/dokuklik/0001/025623/0001_025623_00005.jpg",
+    "extent": "One telegram with clear sender and destination, and a body of 18 apparent codewords in two lines plus one terminal group on its own line.",
+    "cipher": "SISON VEJADA BESAN ROGARON ARTAL CAPTAS PALMEO COBA TERNERA / GAMOS LEVARIA INCULPA ENARTA AMORRA PELOTE LARGUEN ATUREN / PACIÒ (last accent appears grave).",
+    "hash": "sha256:df8fa00226fc0f639f0085462390b56f0025120748d399eda03683d59a9d0a02"
+   },
+   "prior_art": {
+    "decode": "The current catalogue and research sources were checked by both correspondents, shelfmark, digitization ID and opening groups. No exact or umbrella entry was found.",
+    "tomokiyo": "No item or codebook match surfaced by route and groups.",
+    "lasry": "No matching reading was located by correspondent or group.",
+    "edition": "Indexed Civil War scholarship and references to Josep Benet’s 2009 biography were searched by correspondent and distinctive terms. A full text of the biography was not available for comparison.",
+    "literature": "Checked indexed García Larragan Civil War articles by both names and the codeword sample. Found readings for other Euskadi routes."
+   },
+   "key_check": "The body uses Spanish-looking telegraph codewords but forms no continuous Spanish or Catalan statement. No matching published codebook was located.",
+   "duplicates": "All five archive images were reviewed. The three neighboring telegrams concern other correspondents/routes and are in clear Spanish or Catalan. No matching clear copy in this folder.",
+   "searches": [
+    {
+     "query": "Carrasco Formiguera / Rafel or Rafael Closas / Hotel Inglaterra / Generalitat, and exact codewords SISON VEJADA BESAN, PALMEO COBA, INCULPA ENARTA",
+     "result": "No exact cipher or plaintext reading was located. The recipient is independently documented in the Generalitat's legal advisory commission."
+    }
+   ],
+   "verdict": "open"
+  }
+ }
+]
