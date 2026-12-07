@@ -59,3 +59,7 @@ The quoted phrases come from the numbered entries in the official PARES descript
 | 4408 | D.201 | Hold. Official parent covers 3 September–23 December 1635. Exact item clause, sender and date not independently retrieved. [PARES 12878378](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878378) |
 | 4409 | D.212 | Hold. Exact item clause, sender and date not independently retrieved. [PARES 12878378](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878378) |
 | 4410 | D.215 | Hold. The official date range ends 23 December 1635. The finding aid search result does not assign that date or a cipher clause to D.215 individually. [PARES 12878378](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878378) |
+
+## Post-audit admissions
+
+Six surviving second/third-batch cases were promoted as #4458–4463 after the calendar, full-dissertation and local duplicate checks. Copies of the 5 November 1524 and 8 June 1526 Sánchez letters are each grouped as one case. Their exact item-level inventory clauses were checked independently again during consolidation. No source download was retained.

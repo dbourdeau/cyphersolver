@@ -1,6 +1,6 @@
 # Audit of the additional 500 cipher cases
 
-The baseline is `08a4e1c83113a057b47373f59e6181df3a6d88ae`, with 2,399 entries. The audit corrected the earlier 201-entry checkpoint. Four further cases were admitted, and 19 earlier promotions were withdrawn or returned to leads. The resulting net is **186 additions**, 2,585 catalogue entries. The goal remains active with 314 promotions remaining.
+The baseline is `08a4e1c83113a057b47373f59e6181df3a6d88ae`, with 2,399 entries. The audit corrected the earlier 201-entry checkpoint. Four further cases were admitted, and 19 earlier promotions were withdrawn or returned to leads. The audited checkpoint was **186 additions**, 2,585 catalogue entries. Later admissions are recorded in the progress note; this audit is a fixed checkpoint.
 
 Four entries failed admission: one duplicate, one published reading and two unsupported cipher identifications. Fifteen entries remain pending because of possible clear counterparts, ambiguous cipher drafts or insufficient item-level source evidence. A hold does not assert that a cipher has been solved or is not a cipher.
 
@@ -34,6 +34,6 @@ The reference triage in `reference_review.json` flags 336 pairs (21 against base
 
 The Italian and Americas/Spain audit notes record complete source-row and adjacent-reading checks. European checks also covered the full Piot IV-V indexes; the full 2024 Percy and 2012 Wallis editions were unavailable. Archive-only cases remain subject to manuscript comparison.
 
-The second and third Salazar handoffs remain unimported. Moncada 12 February 1528 and both Soria 2 August 1528 letters have calendar readings and were rejected before promotion.
+The second and third Salazar handoffs were withheld until their additional calendar and dissertation checks were complete; their six surviving rows were then admitted as #4458–4463. Moncada 12 February 1528 and both Soria 2 August 1528 letters have calendar readings and were rejected before promotion.
 
 Only these 19 lead additions belong to this audit. Other-chat changes in the shared leads file and unrelated research folders must remain unstaged. Reviewed source downloads were deleted; permanent source URLs and evidence notes remain.

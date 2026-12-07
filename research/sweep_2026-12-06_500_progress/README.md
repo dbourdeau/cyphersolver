@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, the current checkpoint has 186 net additional entries, for 2,585 total. The goal remains active with 314 promotions remaining. No pre-existing catalogue records have changed.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, the current checkpoint has 205 net additional entries, for 2,604 total. The goal remains active with 295 promotions remaining. No pre-existing catalogue records have changed.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Twenty-four additions have online ciphertext examined, comprising 17 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 162 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
+Twenty-four additions have online ciphertext examined, comprising 17 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 181 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -27,3 +27,7 @@ One further exact Innocenza Barberini letter was admitted, BAV Barb. lat. 10474 
 Five Salazar y Castro witnesses were initially admitted. The audit withdrew S?nchez?s 17 June 1528 letter after locating its Calendar reading; four remain admitted. Each inventory description expressly notes the absence of an appended decipherment, which does not itself rule out a published reading. Neighboring readings and same-date letters were checked for differences in sender, recipient or date. The 1655 Medici witness differs from catalogue 3781, a 20 March 1657 dispatch.
 
 The [source and duplicate audit](../sweep_2026-12-06_500_audit/README.md) records the 19 corrections and holds. The latest four admissions are three precise Otto di Pratica witnesses (#4454?4456) and Stair?s 27 February 1710 cipher report to Townshend (#4457).
+
+After the audit checkpoint, six Salazar y Castro cases (#4458–4463), five Italian cases (#4464–4468), and the unsigned Oversteyn letter (#4469) were promoted. The Salazar same-message duplicates are grouped; exact calendar sections and the full Kolosova corpus were checked before admission. Three further Genoa dossiers remain unimported pending contents-level comparison.
+
+One further exact Sánchez dispatch of 19 June 1526 (#4470) and six conservatively grouped Breteuil units (#4471–4476) bring the present net to 205. The Breteuil finding-aid review covers all four annual manuscript volumes and records explicit paired translations, possible duplicate readings and a full Rousset II comparison. The source and duplicate audit remains part of the count: 19 prior admissions have been withdrawn or held.
