@@ -280,3 +280,16 @@ The owner ruled on 6 Dec 2026 that a result above 95 % is read. Page B (s584 L02
   the near-miss figures for s587R (86.76 %), s582L (91.60 %) and s582R (88.58 %) are group shares under 95 %. Status stays in progress, so no page
   or ledger record is owed; when the target is written up, page B's status is to be stated as a group share, with a reading file and translation
   made for it first (the writeup skill refuses a read document without them).
+
+## Page B read as sentences, with a word count (Brice Dudout, 7 Dec 2026)
+`dudout/READING_s584_dudout.md` gives what the section above says is owed for page B: a reading of s584 with word division
+and an English translation, and a count by words. Built on Malcolm McBratney's key v5, decoder and transcription (tx_s584_v2),
+with 11 groups re-checked on the image and listed in `dudout/tx_s584_dudout.txt` (10 of them agree with his freshB 2-of-4
+consensus); line 1 added because the sentence starts there; no key value added. By words, page B (lines 2-17) has **131 of 143
+sure (0.916)**, 137 with six probable words (each a likely one-group clerk slip, listed with its reason), and four holes
+(1035; 620c 388; 684 1010; 1019 79 109). So by the README read bar page B is read in part; the judge's group share 337/352 is
+a different measure and is left as recorded. Main new readings: "nie może" (80 e, not 88), "personne" (308), "jakiego" (108),
+"szczere" (338), "Woiewody" (78), "przysłany" (184), "aby mu poka-" (401, 143), "kontynuuie" (543c for 583c koniec, a clerk
+slip), "d'Aiguillon" (109 for 119), and "możesz nay lepiey" for the run 613 339 379 175 377. `docs/_check_reading.py` scores the
+file 0.377: its Polish word list covers only 0.565 of the clean reading text (18th-century spellings such as iey, swoiey,
+mięszkanie), so the check says little here. AI work; no person has checked the reading against the image.
