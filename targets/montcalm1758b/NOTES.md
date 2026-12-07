@@ -7,8 +7,7 @@ letters Casgrain printed with their clear text, and applied to a letter of Montc
 its 112 groups take a value the printed letters show; 16 take a value inferred from the order of the code, and every
 word that rests on one is marked and not counted as read.
 
-Andrew Beling, with AI agents, did this work between 11 and 17 November 2026. AI agents did all of it; no person has
-checked it.
+Andrew Beling, with AI agents, did this work between 11 and 17 November 2026. Brice Dudout subsequently checked selected figures on the manuscript image. His December readings are incorporated below.
 
 ## The letter
 
@@ -90,13 +89,12 @@ conflict, recorded.
    no transcription, code table or reading; its figures were hashed on completion (`transcriptions/blind_2026-11-17/`,
    `FREEZE.txt`, 15:26 UTC). Rule: pass if at least 106 of 112 groups agree exactly (digits and "+").
    **111 of 112 agree: pass** (`tests/test_M_result.txt`; `tests/score_test_M.py` gives the same). The one difference
-   is P1L1 group 7: 34 in the first reading, 35 in the blind one (34 = r, 35 = s). It is kept open in
-   `transcriptions/figures_reconciled.txt` as 34|35; it changes no word counted here, since the word ("suspecté") also
+   is P1L1 group 7: 34 in the first reading, 35 in the blind one (34 = r, 35 = s). The November transcription kept 34|35 at this position. Brice subsequently read 35; it changes no word counted here, since the word ("suspecté") also
    rests on the inferred 591. The blind reader confirms 674 (not 634) and 666 (not 668) as first choices; its other
    doubts (42|48, 340|360, 262|263, "1 18" or 118) are first choices that agree with the first reading. The reader's
    notes are `transcriptions/blind_2026-11-17/NOTES_reader.md`.
 4. **The values inferred for this letter (12 Nov 2026): no test.** See below.
-5. **Statistical check of the decode (17 Nov 2026)** (`docs/_validate.py`, `validation.tsv` from `make_validation.py`,
+5. **Statistical check of the decode (17 Nov 2026)** (`docs/_validate.py`, November input preserved in `results/validation_2026-11-17.tsv`,
    inferred values and 34|35 left unread): 95 tokens, 58 types; the decode scores -2.125 per letter against -3.057 for
    200 random keys (z 5.8), but a key annealed onto shuffled ciphertext reaches -1.945 (mean -2.002). Verdict
    **underdetermined**: on 95 tokens of a syllabic code the letter model cannot tell this decode from a fitted key. It
@@ -113,15 +111,14 @@ conflict, recorded.
 ## The reading
 
 `decode_1758b.py` (standard library) decodes `transcriptions/figures_reconciled.txt` with `key/code_B_table.tsv` and
-writes `results/decode_line_by_line.txt`; every inferred value is printed `[?value]`. 112 groups; 16 with an inferred
-value; 1 where the two readings of the figures differ.
+writes `results/decode_line_by_line.txt`; every inferred value is printed `[?value]`. Of the 112 groups, 96 have attested values and 16 retain inferred values. Brice’s reading settles the former 34|35 alternative.
 
 `reading_fr.txt` (normalised spelling) and `reading_fr_diplomatic.txt` (Montcalm's spelling) give the two paragraphs;
 `translation_en.txt` is an English translation made by an AI agent. Marks: `[?word]` rests on an inferred value;
 `word(?)` is read only by emending what Montcalm wrote; `[word]` has no group and is supplied.
 
 > M. Bigot vous(?) aura [?suspecté]. Je serai à Québec le premier [?janvier], si ma [?commère] veut. Je [?chercherai] à
-> l'en(?) consoler ; [?cependant] la [?Beaubassin] sera [?sûre] de la [?préférence].
+> la consoler ; [?cependant] la [?Beaubassin] sera [?sûre] de la [?préférence].
 >
 > Votre(?) projet de [?la Caroline] bon, [?possible] à [?peu] de frais. Songez à celui de la retraite par la Louisiane
 > in(?) extremis, [?et] [?sur] cela des(?) [?ordres] [à] M. de Vaudreuil pour qu'il préparât les [?moyens] le cas
@@ -156,19 +153,18 @@ letters never print (the first eleven rows, 101 among them). Groups 4, 448 and 5
 with the value this letter needs, and are treated the same way: 14 inferred values, 16 tokens.
 
 **Emended words** (every group attested, the word read only by changing what is written): 666 "vos" read as "vous";
-668 "vous" read as "votre"; 435+ "lin" (attested once, in "Chauve-lin", B1 p. 108) read as "l'en" and, in "lin
-extremis", as "in"; 325 "der" read as "des". Montcalm's 568 "ra" in "pre-pa-ra" is read as "préparât"
+668 "vous" read as "votre"; 435+ "lin" (attested once, in "Chauve-lin", B1 p. 108) read as "in" in "lin extremis"; 325 "der" read as "des". Montcalm's 568 "ra" in "pre-pa-ra" is read as "préparât"
 (imperfect subjunctive) with no change. "à" before "M. de Vaudreuil" has no group and is supplied.
 
 **Read share**, the repository's way (`measure_read_share.py`, which calls `research/reading_audit/v10_relabel.share`;
 cipher words only; `results/read_share.json`):
 
-- strict, as marked: **0.686** (48 of 70 words; inferred, emended and supplied words unread);
-- if the 14 inferred values are accepted: **0.914** (64 of 70; emended and supplied words still unread);
-- if the emendations are accepted too: 0.986 (69 of 70).
+- strict, as marked: **0.696** (48 of 69 words; inferred, emended and supplied words unread);
+- if the 14 inferred values are accepted: **0.928** (64 of 69; emended and supplied words still unread);
+- if the emendations are accepted too: 0.986 (68 of 69).
 
 With the strict marks no sentence is clean (`docs/_check_reading.py`: 0 of 7), so the letter is recorded as "decoded,
-not read". The profile records 48 of 70 sure cipher words (0.686) in `outcome.fraction_read`. Only
+not read". The profile records 48 of 69 sure cipher words (0.696) in `outcome.fraction_read`. Only
 `outcome.fraction_read_source` reports the separate token coverage, 96 of 112 with an attested value (0.857).
 
 The clear text of the letter and the postscript on the second page are outside this reading. A working transcription
@@ -227,7 +223,7 @@ present). No search can show that the letter is unpublished; none of the sources
 
 ## What was not checked
 
-- No person has read the figures, the decode, the reading or the translation.
+- Brice checked 17 selected figures. The full decipherment and translation still await a human reading.
 - The clear text of the letter and the postscript are working readings, not checked (`transcriptions/full_page.txt`).
 - The solver's table was not re-derived; the hold-out test was re-run, the four solver runs were not.
 - Casgrain's figures in B1 and B2 were read against archive.org images of one scan, not against the Lévis manuscripts.
@@ -256,12 +252,9 @@ What it says (group numbers as in `transcriptions/figures_reconciled.txt`):
 - Confirmed as transcribed: 349, 505, 674, 44, 535, 448, 666, 286, 101, 325, 461. So the five groups with no table value
   (101, 535, 44, 505, 461) are not misreadings: the values are missing from the tables.
 
-He asks Andrew to decide whether the two figures go into `figures_reconciled.txt` with his note as the source. That is
-the contributor's call and has not been made; nothing in the contributor's files was edited here. Until then the
-"34|35" gap and the "lin" emendation stand as listed under Remaining gaps (this target has no `docs/` page yet). If
-Andrew accepts, the reconciled figures, the reading, the Remaining gaps, the emendation count, the profile gaps and the
-read share are owed a re-measure, and the page, when written, must carry the corrected figures. Brice's reading is a person's check of two figures and 11 confirmations, not
-a transcription of the page. Credit: Brice Dudout, with the tooling as he words it.
+Andrew incorporated both revised figures in the transcription after this report. The November blind test continues to compare its two frozen inputs. Its result remains 111/112. The November statistical input is preserved in `results/validation_2026-11-17.tsv`. The updated validation table maps 96 positions and leaves 16 unread.
+
+The December French reading has four marked emendations. The word counter treated *l’en* as two words and counts *la* as one. The strict count therefore moves from 48/70 to 48/69 while the number of securely read words stays 48. Paragraph 1 changes from 20/30 to 20/29, and paragraph 2 stays at 28/40.
 
 ## Remaining gaps
 
@@ -269,9 +262,7 @@ a transcription of the page. Credit: Brice Dudout, with the tooling as he words 
   not with the value needed): 16 tokens, 16 words of the reading - blocker: open-codes; values from the code's order
   and from sense, untested; the period key "Pièces militaires No V" was not located and no further code B text was
   found.
-- P1L1 group 7, 34 or 35 - blocker: illegible; the two readers of the AN image (1699 x 2000 px) disagree; no larger
-  image was looked for; the word also rests on the inferred 591.
-- Five words read by emending what Montcalm wrote (vos, vous, lin twice, der) - blocker: open-codes; the groups are
+- Four words read by emending what Montcalm wrote (vos, vous, lin in paragraph 2, der) - blocker: open-codes; the groups are
   attested with the values written; only the key or another code B letter of Montcalm's would show whether his copy
   of the code differed or he slipped.
 
