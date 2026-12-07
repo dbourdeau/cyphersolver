@@ -93,15 +93,16 @@ WHAT IS KNOWN
   Prior-art check: existing, partial, contemporary: interlinear decipherment in pale ink above most cipher runs (issue 493, 12 Nov 2026, seen on the scans by the contributor, not checked here); no modern decipherment or edition found (web search 12 Nov 2026: Svenskt Biografiskt Lexikon on Dorffler says he was first given a cipher key in 1682; nothing on a published decipherment; 2 Nov 2026: known.py, DECODE and the repo hold no record); Tomokiyo, Lasry not searched
   Check first: Transcribe image 470, count the distinct numbers, use the clear context for a first crib; then look at the other Dorffler volumes (19/101, 19/103, 12/60-62).
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/dorffler1689/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/dorffler1689/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/dorffler1689/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -141,7 +142,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/dorffler1689/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+1773&amp;target=catalogue+1773
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,7 +163,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> Catalogue: plain "Brev till Kungl. Maj:t". Image 470 viewed: numbers between clear German lines, each run underlined; the margin has one-line summaries, so only fragments are glossed. 14 Nov 2026 (Brice Dudout, PR #567, checked): a numeric table (two a-z letter sets 14-65, syllables 66-145, words 146-231, names from 255) was built from the glossed pages 470, 475, 467, 468 and measured three times, each test declared and its files hashed beforehand by the contributor's record; all three FAILED: 0.735 against the period gloss of image 476 (bar 0.75; controls max 0.264), 0.660 on image 474 (bar 0.75; 112 scored groups where 120 were required; controls max 0.250), 0.488 lexicon share on 19/100 images 277 + 304 (bars 0.55 and controls max + 0.25; controls max 0.343). All three figures reproduce; 74 groups of image 476 agree with the transcription. No reading is claimed. Files in research/dudout_dorffler1773/.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: existing, partial, contemporary: interlinear decipherment in pale ink above most cipher runs (issue 493, 12 Nov 2026, seen on the scans by the contributor, not checked here); no modern decipherment or edition found (web search 12 Nov 2026: Svenskt Biografiskt Lexikon on Dorffler says he was first given a cipher key in 1682; nothing on a published decipherment; 2 Nov 2026: known.py, DECODE and the repo hold no record); Tomokiyo, Lasry not searched.</p>
 <p><b>Check first.</b> Transcribe image 470, count the distinct numbers, use the clear context for a first crib; then look at the other Dorffler volumes (19/101, 19/103, 12/60-62).</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/dorffler1689/NOTES.md" rel="noopener">targets/dorffler1689/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1689" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
