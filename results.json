@@ -22,6 +22,30 @@
      "where": "[`targets/klingenberg1675/`](targets/klingenberg1675/) · [write-up](https://cyphersolver.com/klingenberg1675.html)"
     },
     {
+     "target": "**AIBARA, three advertisements in the personal column of The Times**, 16-17 Nov, 30 Nov and 1 Dec 1854, as printed in Clay 1881 Nos. 553, 557, 560 (Project Gutenberg ebook 54658; not a catalogue item or DECODE record; contributed by Anton Zaytsev, issue #1404)",
+     "date": "16 Nov to 1 Dec 1854",
+     "landed": "7 Dec 2026",
+     "extent": "partial (0.940 of words by the repository's count; 184 words, 11 holes)",
+     "result": "**Recognised and read by the contributor as English with most vowels left out and the word breaks moved**; there is no key table, so the outcome is classed as ciphertext-only because nothing outside the advertisements was used. Checked here by the consonants of the print against those of his reading: 0.969, 0.917 and 0.916, against at most 0.32, 0.31 and 0.26 for his reading set against the other advertisements and 0.33 to 0.37 for the best of 200 shuffles. The vowels and word breaks he supplies are not tested by that. Read as English: an anxious exchange between two lovers (a line wanted under cover to the neighbours; nothing has changed; a suspected trick of that base fellow). Open: No. 560 'yrwnd ngint dysppr' and 'Fgnne', the end of No. 557, prior art in Palmer 2005 (not seen), the Times pages. The text is the book's, not The Times's; no image was seen",
+     "where": "[`targets/timesaibara1854/`](targets/timesaibara1854/) · [write-up](https://cyphersolver.com/timesaibara1854.html)"
+    },
+    {
+     "target": "**DOMINOES, an advertisement in the personal column of The Times**, 23 Dec 1853, as printed in Clay 1881 No. 493 (Project Gutenberg ebook 54658; not a catalogue item or DECODE record; contributed by Anton Zaytsev, issue #1405)",
+     "date": "23 Dec 1853",
+     "landed": "7 Dec 2026",
+     "extent": "partial (23 of 31 cipher words exact, 0.742; 5 slips, 3 doubtful)",
+     "result": "**Key recovered from ciphertext-only** by the contributor: ten letters reversed onto the consonants b c d f g h j x y z, ten other letters on the digits 0 to 9 in order, k unchanged, cipher l also standing for n, found by an injective annealing solver on the 22 symbols and seen to be regular afterwards. Replayed here on the printed text: 23 of 31 words are his reading exactly, 5 differ by one character, 3 are doubtful. Read as English: a private note glad to learn that the reader's sister promenades with them (it shows their authority; would that the writer had as much), and saying that Willy dines with the writer on Friday and talks of going abroad. Open: the slips against The Times itself, two doubtful groups, prior art in Palmer 2005 (not seen). The text is the book's, not The Times's; no image was seen",
+     "where": "[`targets/timesdominoes1853/`](targets/timesdominoes1853/) · [write-up](https://cyphersolver.com/timesdominoes1853.html)"
+    },
+    {
+     "target": "**Willie and Fanny, five advertisements in the personal column of The Times**, as printed in Clay 1881 Nos. 466, 467, 520, 539, 753 (Project Gutenberg ebook 54658; not a catalogue item or DECODE record; contributed by Anton Zaytsev, issue #1403)",
+     "date": "9 Jul 1853 to 13 Sep 1856",
+     "landed": "7 Dec 2026",
+     "extent": "partial (70 of 96 cipher words exact, 0.729; 24 slips, 2 doubtful)",
+     "result": "**Key recovered from ciphertext-only** by the contributor: a reciprocal two-block letter substitution (a-g with h-n, o-t with u-z) with an apostrophe for a doubled letter and cipher c also standing for l, found by annealing with English quadgrams over all five advertisements together and finished by hand. Replayed here on the printed text: 70 of 96 cipher words are his reading exactly, 24 differ by a slip of a letter or two, 2 are doubtful; two of the exact ones are one doubled letter short. Read as English: Willie, about to sail, thanks Fanny and bids her never doubt his love; she replies that his letter is again guessed; later notices send good wishes and speak of no marks for a long time. Open: the slips against The Times itself (the book may be misprinted), prior art in Palmer 2005 (not seen), a few single words. The text is the book's, not The Times's; no image was seen",
+     "where": "[`targets/timesfanny1853/`](targets/timesfanny1853/) · [write-up](https://cyphersolver.com/timesfanny1853.html)"
+    },
+    {
      "target": "**Dionisio de Antequera Arteaga (Madrid) → Francisco Traña, secretary to the Duke of the Infantado**, Archivo Histórico de la Nobleza, OSUNA, CT.18, D.45(2), images 7-8 (PARES 3935263; lead 2707, one of its three records; contributed by NikhilAPatel, issue #1392)",
      "date": "22 Sep 1654",
      "landed": "7 Dec 2026",
@@ -3027,6 +3051,14 @@
    ],
    "rows": [
     {
+     "target": "**Abbé du Prat and the baron de Breteuil → Jean-François Beylon**, five letters in number cipher (bound as Choiseul's), Uppsala universitetsbibliotek, Gustavianska samlingen F 525 nos. 38-42, Alvin alvin-record:270080 (lead 3997; transcribed by Brice Dudout, read by Harumi-Matsuba, issue #1342)",
+     "date": "9 June 1769 to spring 1771 (writers and dates partly inferred)",
+     "landed": "6 Dec 2026",
+     "extent": "complete (all five letters above 95% of their words: nos. 38 to 42 at 0.968, 0.975, 0.977, 0.954 and 0.976; re-measured 7 Dec 2026)",
+     "result": "**Read after matching with a key from the same collection**: two tables in F 474 (image 24, numbers 1-1200 for words, syllables and names; image 18, a letter table of 210-841, inverted) read nos. 38-41 and no. 42. The bundle is bound as Choiseul's letters, but nos. 38-41 are the abbé du Prat's and Breteuil's, on the Diet and Sweden; no. 42 tells Beylon that Choiseul agrees to his coming to France at the court's expense (the baths for his arm as pretext). No key was rebuilt from the ciphertext. Classed read on 7 Dec 2026, after the contributor's corrections of that day (11 key values, 15 letter places, after checks by A. Beling and Brice Dudout) lifted nos. 39 and 41 over the owner's 95% bar; no. 41 clears it by 0.004 only. The tables were read from the images by AI readers (two independent readings agreed on 86.4% and 91.4% of the numbers used in nos. 38-41 before the corrections, 96.8% in no. 42), and apart from nine letter positions read by one person no one has checked them or the transcriptions. Open: 78 groups of nos. 38-41 whose table value does not fit, the first eight groups of no. 41, three groups of no. 42. No image is shown.",
+     "where": "[`targets/beylon1769/`](targets/beylon1769/) · [write-up](https://cyphersolver.com/beylon1769.html)"
+    },
+    {
      "target": "**Dabney H. Maury (Mobile) → Gen. G. T. Beauregard (Tuscumbia)**, telegram with five Vigenère groups on a South-Western Telegraph Company form, The Rosenbach, *The telegraphic history of the Civil War, 1861–1865*, AMs 434/16 (no catalogue entry; contributed by Andrew Beling with AI agents)",
      "date": "13 Nov 1864",
      "landed": "6 Dec 2026",
@@ -3041,14 +3073,6 @@
      "extent": "partial (26 of 34 cipher words of the leaf, 0.765; 4 of 6 of the 1574 line, 0.667)",
      "result": "**Read after matching with a key rebuilt from a contemporary decipherment of another letter of the series**: 29 sign values from the Italian decipherment under three cipher lines of F 49 inf. n. 18 f. 44r, eight more deduced on the two targets and matched on 126 tokens of excerpts of F 47 inf. n. 131; a homophonic cipher of 39 signs with seven nulls. The leaf is a confidential memorandum of grounds for suspecting a judge in a case that interests 'so powerful a Prince', some to be told publicly and some to the Pope; the line of 1574 concerns the Santa Marta case. A shuffled-key control (none of 100,000 as good) covers the 29 core values only. Open: four cipher words under a blot, a smudge or the watermark, three scribal slips, the burn-through hole of the 1574 line, and the signs that rest on one leaf. Read from 750 px watermarked previews by AI sessions only; no image is shown, and the library has not been asked about AI use of the previews.",
      "where": "[`targets/borromeo1573/`](targets/borromeo1573/) · [write-up](https://cyphersolver.com/borromeo1573.html)"
-    },
-    {
-     "target": "**Abbé du Prat and the baron de Breteuil → Jean-François Beylon**, five letters in number cipher (bound as Choiseul's), Uppsala universitetsbibliotek, Gustavianska samlingen F 525 nos. 38-42, Alvin alvin-record:270080 (lead 3997; transcribed by Brice Dudout, read by Harumi-Matsuba, issue #1342)",
-     "date": "9 June 1769 to spring 1771 (writers and dates partly inferred)",
-     "landed": "6 Dec 2026",
-     "extent": "partial (nos. 38, 40 and 42 read at 0.954, 0.965 and 0.963 of their words; nos. 39 and 41 read in part at 0.942 and 0.934)",
-     "result": "**Read after matching with a key from the same collection**: two tables in F 474 (image 24, numbers 1-1200 for words, syllables and names; image 18, a letter table of 210-841, inverted) read nos. 38-41 and no. 42. The bundle is bound as Choiseul's letters, but nos. 38-41 are the abbé du Prat's and Breteuil's, on the Diet and Sweden; no. 42 tells Beylon that Choiseul agrees to his coming to France at the court's expense (the baths for his arm as pretext). No key was rebuilt from the ciphertext. The tables were read from the images by AI readers (two independent readings agree on 86.4% and 91.4% of the numbers used in nos. 38-41, 96.8% in no. 42), and no person has checked them or the transcriptions. Open: 96 groups of nos. 38-41 whose table value does not fit, the first eight groups of no. 41, three groups of no. 42. No image is shown.",
-     "where": "[`targets/beylon1769/`](targets/beylon1769/) · [write-up](https://cyphersolver.com/beylon1769.html)"
     },
     {
      "target": "**Informer \"Chauni\" → unknown recipient**, report \"Du Dimanche xxvj sept.bre 1567\" with cipher passages on recto and verso, Musée national et domaine du château de Pau, P.65.27.1 (CCFr ark:/16871/004b1564485; contributed by Brice Dudout, PR #1304)",

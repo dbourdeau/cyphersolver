@@ -2,7 +2,7 @@
 Own code of the review, round 20.   python decode.py > decode.out
 
 Key (his): plain a b c d e f g h i l -> cipher z y x j h g f d c b (the consonants b c d f g h j x y z reversed);
-plain m n o p r s t u w y -> the digits 0-9 in order; k stays k; cipher b is also n ('promenades', 'going').
+plain m n o p r s t u w y -> the digits 0-9 in order; k stays k; cipher l is also n ('promenades', 'going').
 Status per cipher word, set by hand against the printed key output: E = the output is his reading word; S = it differs
 by one character (his list of writer's or printer's slips); D = he marks it doubtful ('learn that', 'on')."""
 M = {}

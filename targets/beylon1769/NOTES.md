@@ -55,7 +55,9 @@ Tables 3, 11, 16, 17, 20 and 26 of F 474 were tried and do not fit. The keys are
   0.965, no. 41 0.934, no. 42 0.963 (79 words, 3 holes). The contributor's own figures are shares of groups: 96.5%,
   95.6%, 97.3%, 93.8%, 98.0%.
 
-## Per-letter class (6 Dec 2026, owner's ruling)
+## Per-letter class (6 Dec 2026, owner's ruling; superseded the next day, see "Corrections of 7 Dec 2026")
+
+This section is the state on 6 Dec, on the shares measured on 5 Dec. After the corrections of 7 Dec all five letters are above 95% and the target is classed read (status line).
 
 The owner ruled on 6 Dec 2026 that a result above 95% is read. By words, nos. 38 (0.954), 40 (0.965) and 42 (0.963) clear
 the bar and are classed read; nos. 39 (0.942) and 41 (0.934) do not, and stay read in part. The target stays read in
@@ -79,7 +81,7 @@ La Vrilliere in no. 41.
 
 The contributor's checks on the image are his (AI readings); the unchecked ones are not listed here but under Remaining gaps.
 
-- `368` (key image 24, no. 38 "interce[368]te") - read: unread `[368 g?]`; checked: image, decode; a flourished C or G on the table image, the context wants p.
+- `368` (key image 24, no. 38 "interce[368]te") - read: p (since 7 Dec; was unread `[368 g?]`); checked: image, decode; a flourished C or G on the table image, the context wants p, and A. Beling's reading of the alphabetical key (image 22) gives p; still AI readers only.
 - `378` (key image 24, "quittant") - read: unread; checked: image, decode; neither the table value p nor the second reading r fits the context.
 - `1167` (key image 24, nos. 38 and 41 "M.") - read: `{1167 M.}` guess; checked: image, decode; the table gives "est,es", the writer seems to use it for M. (1166 is m).
 - `488` (key image 18, no. 42 "au p[lus] tot") - read: `{488 lus}` guess; checked: image, decode; the table gives "Louis", the context wants "plus".

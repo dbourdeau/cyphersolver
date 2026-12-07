@@ -29,6 +29,10 @@ translation needed.
   and the reading is coherent; the share by key output is under the 0.95 bar. By the repository's reading count
   (`research/reading_audit/v10_relabel.py`, every repaired word a hole) the five readings give 0.889, 0.900, 0.538, 0.636 and 0.786
   (pooled 0.625).
+- Looking at decode.out again for the write-up: two words labelled E come out one doubled letter short (elzlx = 'leter' for letter, No. 466;
+  qbes = 'wily' for Willy, No. 753; the apostrophe that would double the letter is not printed), and the E label tolerates the doubling
+  rule and cipher c = l. Read strictly those two would be slips (68 exact, 0.708); the other E words were not each re-derived here. The
+  profile and results keep the figure 70 of 96 as filed.
 - Not checked: the slips against The Times (the 1881 book has misprints; his own example is No. 531, where Babbage's clipping on
   Cryptiana reads czyq/dyziu and the book czyg/dyzin), the annealing run and its controls, his prior-work search.
 
@@ -50,9 +54,23 @@ Whether the reading is first is therefore open; `prior_solution` is "unknown".
 - [x] siblings: no sibling key in this repository; the same writers appear in the "Kensington" series he mentions (not filed here)
 - [x] clear-pages: the headings THIRTEEN and THIRTEENTH are plain
 - [x] known-keys: his key applied; no archive key exists
-- [ ] print: Palmer 2005 not seen
+- [x] print: Cryptiana (Babbage page) and the 1881 editor's notes searched by the contributor, nothing; Palmer 2005 is a printed book not seen by anyone here (kept as a gap)
 - [n/a] key-rebuild: the key reads; the holes are slips and one-offs
 - [x] retry: replay of the key on the printed text, 7 Dec 2026 (decode.out)
+
+## Transcription doubts
+
+The printed text is Clay 1881 (Gutenberg), not The Times; there is no image to enlarge, so every doubt below is checked against the decoded text only, and the book itself may be misprinted.
+
+- 'zanoyhgk' (No. 466, word 1) - read: thousand; checked: image (none exists here: the text is Clay 1881 as on Gutenberg, no image of The Times was seen), decode (key gives 'thgusand'); a slip of one letter (cipher n, which decodes to g, where u is needed), read from the sense
+- 'knoiz' (No. 466) - read: doubt; checked: image (none), decode (key gives 'dgubt'; cipher n where u is needed)
+- 'b\'mpl' (No. 520) - read: I love; checked: image (none), decode (key gives 'iifve'); doubtful, one occurrence, kept as [?]
+- 'sno' for 'suo' (No. 520, four times) - read: you; checked: image (none), decode (key gives 'ygu'); the same slip each time, so more likely the printer's than the writer's, not checked against The Times
+- 'zahgel', 'lely', 'npk', 'yqlz', 'ahpl', 'mux' (No. 520) - read: thanks, bless, God, sweet, have, not; checked: image (none), decode (slips of one or two letters); readings from the sense
+- 'yloz', 'zusus', 'yzbi', 'zbfi', 'xifefilx', 'flyuf', 'lzbfly' (No. 539) - read: sent, to you, still, time, remember, sometimes; checked: image (none), decode (slips of one or two letters)
+- 'Jeysuo' (No. 539) - read: bless you; checked: image (none), decode (key gives 'clsyou'); doubtful, one occurrence
+- 'jhguz', 'clyug', 'bmijzbug' (No. 753) - read: cannot, lessen, affection; checked: image (none), decode (slips of one or two letters)
+- 'fuxh' (No. 467) - read: more; checked: image (none), decode (key gives 'mora')
 
 ## Credits
 
