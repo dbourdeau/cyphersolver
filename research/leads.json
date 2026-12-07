@@ -3552,66 +3552,6 @@
    "correction_note": "Date, calendar volume and shelfmark corrected 6 Dec 2026 from issue #1324 (Andrew Beling): the entry is in the Addenda volume (the one this lead links), not Elizabeth 1581-90 / SP 12/209; the lead's own vetting block already read the header year as 1589. The SP 15/31 attribution is the contributor's reading of the calendar page; the printed volume was not re-opened in this review."
   },
   {
-   "id": 959,
-   "counted": true,
-   "year": 1588,
-   "date": "Sep 1588 (item 43)",
-   "title": "Charles Paget to Cardinal Allen: partly in cipher undeciphered",
-   "correspondents": "Charles Paget → Cardinal Allen",
-   "place": "Brussels",
-   "language": "English",
-   "region": "England",
-   "period": "1560-1589",
-   "shelfmark": "Calendar of State Papers, Domestic, Elizabeth 1581-90 (Green 1865) - CSP Domestic Elizabeth 1581-90, item 43 (1 p.)",
-   "folio_note": "CSP Domestic Elizabeth 1581-90, item 43 (1 p.)",
-   "cls": "B",
-   "status": "Green: '[1 page, partly in cipher undeciphered.]' The Duke of Parma did not come to Brussels. Year inferred: verify.",
-   "why": "Paget's cipher use in 1588.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the printed calendar text during the Oct 2026 Internet Archive full-text sweep (research/ia_fulltext/); not viewed against the original",
-   "verify": "SP 12/216; Paget cipher key (DECODE).",
-   "links": [
-    {
-     "label": "Printed volume, full text search (partly in cipher undeciphered)",
-     "href": "https://archive.org/details/cu31924091775373?q=partly+in+cipher+undeciphered"
-    },
-    {
-     "label": "Plain-text OCR",
-     "href": "https://archive.org/download/cu31924091775373/cu31924091775373_djvu.txt"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Internet Archive full-text sweep",
-   "prior_art": "open (checked 28 Oct 2026: the printed volume says undeciphered; full-text search of the volume finds no later decipherment; repo grep finds no target; web search not run, importance 3: cryptiana not searched)",
-   "ark": "",
-   "scored": "sweep",
-   "access": "archive",
-   "access_note": "not online (backfilled 28 Oct 2026 from the entry: known only from a printed calendar/catalogue (Calendar of State Papers, Domestic, Elizabeth 1581-90 (Green 1865) - C); original manuscript not online)",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 13",
-    "seen": {
-     "kind": "not online",
-     "where": "Internet Archive OCR text https://archive.org/download/cu31924091775373/cu31924091775373_djvu.txt (downloaded and read around the entry 29 Oct 2026); original manuscript not online.",
-     "extent": "One page (CSP Domestic Eliz. Addenda, item 43, Sept 1589): Charles Paget to Cardinal Allen, Rome.",
-     "cipher": "Green: '[1 page, partly in cipher undeciphered.]' Printed text keeps number codes ('14 : 32 is better... 30... 48 should be recommended to 28') and asterisk gaps. Header year 1589."
-    },
-    "prior_art": {
-     "decode": "DECODE: the harvest dumps (research/catalogue_harvest/decode/views*.jsonl) are not present in this worktree, so only known.py ledger hits and web search were used; no DECODE record found for this item.",
-     "tomokiyo": "Tomokiyo cryptiana: web search on the correspondents and series found no page for this item; repo ledgers (known.py) hold only the Cecil-Norris table (targets/norreys1567) and the Conde key R335 (targets/coligny1563).",
-     "lasry": "No Lasry paper or GL.htm entry on this item found by web search (only the Mary Stuart 1578-84 DECRYPT papers) or in repo ledgers.",
-     "edition": "Green calendar only.",
-     "literature": "Web search found nothing specific. Web searches (29 Oct 2026) for the correspondents, shelfmark series and 'cipher decipher' found no study or edition touching this item; the BHO calendar pages returned 401 to WebFetch."
-    },
-    "key_check": "Paget's numeric name table (other Paget letters, lead 1009) is not held; the number groups 14, 28, 30, 32, 48 are the unread codes.",
-    "duplicates": "known.py 'Paget': lead 1009 (Paget 1595) is a different letter; no target hit.",
-    "verdict": "partly_read",
-    "closed": "One page: sense printed, only name numbers and a few starred gaps unread; no scan online and too short for a solver."
-   }
-  },
-  {
    "id": 961,
    "counted": true,
    "year": 1600,
