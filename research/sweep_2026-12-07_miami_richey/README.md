@@ -15,6 +15,19 @@ The literal repeating key FIGHTANDCONQUER works across both manuscripts. On the 
 
 The War Department’s 1902 errata for part 2 pass directly from page 956 to 1031. They contain no change to the date on page 1006. The adjacent dispatches to Beauregard on that page have their own uncertain dates. Folder 81 fixes the date of the Bragg dispatch alone. [War Department errata, p. 2](https://texashistory.unt.edu/ark:/67531/metapth308996/m1/2/)
 
+## Four letters checked against the manuscripts
+
+The script follows the visible typed transcripts. For four groups the manuscript letter differs from the typed reading and yields the word in the historical plaintext. Group numbers count enciphered words from the start of each telegram, skipping clear text.
+
+| Date and group | Typed group | Manuscript reading | Result | Letterform on the same sheet |
+|---|---|---|---|---|
+| 14 May, 23 | JYFH | JYFP | WILL | The last stroke descends like P in PERVSPJ. The H in AH ends at the baseline. |
+| 14 May, 48 | WHW | UHW | NOW | The first letter lacks the long exit stroke of W at the end of the same group. Compare the U forms in OUUX. |
+| 15 May, 3 | WB | HB | TO | The first letter has the high entry and closed lower loop of H in VRRHM. |
+| 15 May, 24 | URNLKYL | VRNLKYL | RAIDERS | The opening loop with a short horizontal exit matches the two V forms in VVZIOK. The first U in UEYRY has an open bowl. |
+
+These readings account for both differing groups in the typed 15 May cipher, and two of the seven on 14 May. The other five on 14 May remain in the literal output. [14 May manuscript](https://digital.lib.miamioh.edu/digital/collection/richey/id/3908) · [15 May manuscript](https://digital.lib.miamioh.edu/digital/collection/richey/id/3474)
+
 ## Search and credit
 
 Andrew Beling’s team used AI agents to search Miami University’s Richey finding aid and digital collection. A search for Whiting returned 23 results. The inventory describes folders 81 and 82 as messages in cipher. The photographs, accompanying typed transcripts, printed pages 1006–1007 and errata were checked. The repository’s known-item index returned zero results for “Whiting to Bragg”, “W.H.C. Whiting” and “Richey”. Its catalogue and leads had no Richey or Braxton Bragg entry for these sheets. [Finding aid, p. 57](https://spec.lib.miamioh.edu/home/wp-content/uploads/2026/04/RicheyCollectionFindingAid_Remediated.pdf#page=57)
