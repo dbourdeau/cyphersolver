@@ -4,7 +4,7 @@ Status: **partial key rebuilt and validated on one held-out letter. This is a va
 held-out letter the validated (HIGH) codes decode 72 of the 282 words of the clear copy. Contributed by Brice Dudout
 (L'Europe chiffrée), 7 Dec 2026.
 
-**The transcriptions, alignments, key and measurement were made by AI agents (Claude Opus 5.5, including one API
+**The transcriptions, alignments, key and measurement were made by AI agents (Claude agents, including one API
 request for the key proposal) run by Brice Dudout. No person has checked them.**
 
 ## Source
