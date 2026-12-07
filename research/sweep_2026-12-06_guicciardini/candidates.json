@@ -1,0 +1,77 @@
+[
+ {
+  "year": 1526,
+  "date": "26 September 1526",
+  "title": "Filippo Torniello to Francesco Guicciardini: an undeciphered place name in the Novarese",
+  "correspondents": "Filippo Torniello (Tornielli) → Francesco Guicciardini",
+  "place": "Casale Monferrato, Italy",
+  "language": "Italian",
+  "region": "Italy",
+  "period": "1497-1559",
+  "shelfmark": "Archivio Guicciardini di Firenze, Carte di Francesco Guicciardini, XXI.11, f. 578r–v (Thek@ unit 3514)",
+  "folio_note": "One eleven-sign run on f. 578r after “et meterme in”, with a clear address and docket on f. 578v. Signed Filippo Torniello and dated at Casale on the recto.",
+  "cls": "C",
+  "status": "The 2025 critical edition identifies an undeciphered eleven-character place name. The original shows the graphic signs with no gloss or margin reading.",
+  "why": "Torniello reports planned troop movements in the Novarese during the War of the League of Cognac. The cipher conceals the location where he intends to assemble men.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Only one short place name survives in cipher. Historical place-name evidence or a related key will be more useful than a ciphertext-only search.",
+  "verify": "Compare the signs with a genuine Torniello sibling letter or key, and use contemporary Novarese place-name spellings to test candidates.",
+  "access": "online",
+  "source": "Museo Galileo Thek@ Guicciardini and Pierre Jodogne's 2025 critical edition introduction",
+  "seen": "image",
+  "links": [
+   {
+    "label": "Thek@ archival unit 3514",
+    "href": "https://teche.museogalileo.it/guicciardini/codicologica.html?uc=3514"
+   },
+   {
+    "label": "Cipher leaf f. 578r",
+    "href": "https://teche.museogalileo.it/iiif/2/Catman__XXIb__CFG_XXI.11_000049.jpg/full/1800,/0/default.jpg"
+   },
+   {
+    "label": "Address f. 578v",
+    "href": "https://teche.museogalileo.it/iiif/2/Catman__XXIb__CFG_XXI.11_000050.jpg/full/1800,/0/default.jpg"
+   },
+   {
+    "label": "Jodogne's introduction, p. 11",
+    "href": "https://edizioni.sns.it/wp-content/uploads/2025/07/IntroGuicciardiniXIII.pdf#page=5"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-06",
+   "by": "dbourdeau, Codex archival research",
+   "seen": {
+    "kind": "scan",
+    "where": "Museo Galileo Thek@ Guicciardini, archival unit 3514, manifest https://teche.museogalileo.it/CatmanIiif/ud/266, f. 578r and f. 578v, both viewed at 1800px.",
+    "extent": "A single run of eleven graphic signs near the end of the fifth line of the letter body. The recto is signed at Casale on 26 September 1526. The verso has the recipient address, docket and seal.",
+    "cipher": "Eleven discrete nonalphabetic signs embedded in clear Italian after the statement of intent to go into the Novarese and take up a position. The repeated T-like inverted sign appears three times. There is no interlinear or marginal reading. The facing f. 579 starts a separate letter in a different script with separate interlinear annotations."
+   },
+   "prior_art": {
+    "decode": "Exact indexed DECODE searches for Torniello, Tornielli, Guicciardini and the September 1526 letter found no corresponding record. Known Florence Dieci records concern different holdings and dates.",
+    "tomokiyo": "Searched Cryptiana for Torniello, Tornielli, Casale and the 1526 Guicciardini correspondence. The Guicciardini material found concerns Florentine ciphers about 1590–1593, and there is no reading of the Casale letter.",
+    "lasry": "Searches for a Lasry decipherment of Torniello or Tornielli and for 26 September 1526 identified no reading or key for item 3249.",
+    "edition": "Pierre Jodogne and Hélène Miesse, Le lettere, XIII (2025), introduction p. 11, specifically identifies no. 3249 and says the eleven-character place name has no interlinear decipherment and its key is unknown.",
+    "literature": "Exact name, date, archive and cipher searches found the 2025 edition's identification and other works on Torniello's political and military activity, with no subsequent decipherment."
+   },
+   "key_check": "The known Giberti, Salviati and Colombo cipher and the separate Grineo system in volume XIII are described from other letters. No Torniello table is identified in the edition or the references examined, and no key was tested.",
+   "duplicates": "Searched catalogue.json and research/leads.json for both Torniello name forms and the Guicciardini surname. The related rows concern other correspondents and dates. Exact searches for the letter and open GitHub issues found no project entry. The Torniello autograph of 13 September at XXI.10 f. 523r is a different clear letter.",
+   "searches": [
+    {
+     "query": "Torniello Guicciardini 26 settembre 1526 Casale cipher decipher",
+     "result": "The 2025 critical edition identifies the exact item and its unknown eleven-character toponym. No reading appeared."
+    },
+    {
+     "query": "site:de-crypt.org/decrypt-web Torniello Tornielli Guicciardini 1526 cipher",
+     "result": "Returned general DECODE listings and unrelated sixteenth-century records, none matching the Casale letter."
+    },
+    {
+     "query": "site:cryptiana.web.fc2.com Torniello Tornielli Casale Guicciardini cipher",
+     "result": "The Florentine cipher material located concerns the substantially later Guicciardini family correspondence. No record of this letter was found."
+    }
+   ],
+   "verdict": "open"
+  }
+ }
+]
