@@ -20,7 +20,7 @@ A private note between relatives or friends; no sender or recipient named.
 - The stated key applied to the 31 cipher words: **23 are his reading exactly (0.742)**; 5 carry a one-character slip (czo for the
   digit 0 written as o, y27 for you, jc7h5 for dines, 8cbd for with, 3420hlzh5 without the d); 3 are doubtful ('bhz4 bhz6', read
   learn that, and '17', read on). The key table is regular as he says (the consonants reversed, the digits in order); it is read
-  out of the replay, not shown independently. By the repository's count (v10, repaired words as holes) 0.727: read in part.
+  out of the replay, not shown independently. By the repository's count (v10, repaired words as holes) 0.727 (33 words counted, 9 holes, 24 read): read in part.
 - Not checked: the slips against The Times, the solver run and its controls, whether the writer meant the digit-and-letter mix as a
   game ("dominoes").
 
