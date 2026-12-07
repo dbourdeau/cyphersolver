@@ -1,14 +1,14 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, the current checkpoint has 205 net additional entries, for 2,604 total. The goal remains active with 295 promotions remaining. No pre-existing catalogue records have changed.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. After the source audit, the current checkpoint has 232 net additional entries, for 2,631 total. The goal remains active with 268 promotions remaining. One baseline record (#3835) was separately narrowed after a verified source correction; it does not affect the net addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Twenty-four additions have online ciphertext examined, comprising 17 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 181 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
+Twenty-nine additions have online ciphertext examined, comprising 22 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 203 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
-The first checkpoint admitted 114 entries. The second added 69, reaching 183. The third added 13, reaching 196. Later admissions briefly reached 205 before the audit withdrew or held 19 cases, reducing the authoritative count to 186. The full catalogue validator reports zero problems at the present checkpoint.
+The first checkpoint admitted 114 entries. The second added 69, reaching 183. The third added 13, reaching 196. Later admissions briefly reached 205 before the audit withdrew or held 19 cases, reducing the count at that audit checkpoint to 186. The full catalogue validator reports zero problems at the present checkpoint.
 
 The root reviewed Scott’s Anne Percy thesis and all three photographed body pages of Thomas Morgan’s letter of 25 December 1577, TNA SP 53/10/99. Dense cipher blocks remain untranscribed in the scholarly edition. The thesis PDF and rendered pages were deleted after review.
 
@@ -31,3 +31,5 @@ The [source and duplicate audit](../sweep_2026-12-06_500_audit/README.md) record
 After the audit checkpoint, six Salazar y Castro cases (#4458–4463), five Italian cases (#4464–4468), and the unsigned Oversteyn letter (#4469) were promoted. The Salazar same-message duplicates are grouped; exact calendar sections and the full Kolosova corpus were checked before admission. Three further Genoa dossiers remain unimported pending contents-level comparison.
 
 One further exact Sánchez dispatch of 19 June 1526 (#4470) and six conservatively grouped Breteuil units (#4471–4476) bring the present net to 205. The Breteuil finding-aid review covers all four annual manuscript volumes and records explicit paired translations, possible duplicate readings and a full Rousset II comparison. The source and duplicate audit remains part of the count: 19 prior admissions have been withdrawn or held.
+
+A further 22 exact Otto di Pratica witnesses (#4477–4493 and #4499–4503) and five online Spanish intercept messages (#4494–4498) bring the net to 232. Root independently checked five source footnotes and both composite intercept images. The [baseline Canigiani correction](../sweep_2026-12-06_500_audit/canigiani_3835.md) removes one read witness and holds another; only the distinct c.144 letter remains in that older open entry. Reviewed media was deleted or processed solely in memory.

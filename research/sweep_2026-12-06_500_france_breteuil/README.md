@@ -20,3 +20,5 @@ Rousset’s full 263-page volume II was extracted in memory. All three Breteuil 
 Exact-date and correspondent searches, DECODE-directed and Cryptiana-directed searches, and local catalogue/leads comparisons supplied no matching reading of the six proposed units. Published Grand Chiffre work supplies comparison material but no demonstrated key application here. Original scans and key identification remain required follow-up.
 
 The 2,214,065-byte comparison PDF was processed in memory and was not saved. No downloaded media remains from this review.
+
+A follow-up searched the complete 2,021,289-character printed catalogue OCR (27 cipher/cryptography term contexts, including false positives). Two further exact Torcy clauses at Ms.253 f.14 and Ms.255 f.173 are recorded in the separate Torcy hold folder. No other new explicit cipher witness was identified outside the reviewed correspondence. The OCR was processed in memory and only small evidence extracts were retained.
