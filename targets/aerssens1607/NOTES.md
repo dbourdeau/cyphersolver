@@ -41,7 +41,7 @@ His father Cornelis van Aerssen was griffier of the States General.
 
 ## How the key was obtained
 
-1. The cipher (sign by sign, with positions) and the gloss were transcribed by **separate** Claude Opus agents; the
+1. The cipher (sign by sign, with positions) and the gloss were transcribed by **separate** Claude agents; the
    cipher agent did not use the gloss to choose signs (`dudout/transcription/`, `dudout/gloss/`).
 2. EM alignment of cipher and gloss with a position constraint, on views 112, 113, 114, 116 and 118 only
    (`dudout/scripts/`, `dudout/decode_table_v3.tsv`).
@@ -117,13 +117,28 @@ against the cipher:
 - Slips of 1607 (model run): the clerk normalised "que le [13]" to "le Roy" (112 r7); in 116 r19 he struck "tout"
   and wrote "part", correcting the encipherer's 64 for 46; "prince" omitted in his gloss of 112 r14.
 
-## Model run (reading by Fable, API)
+## Model run (independent reading by a Claude API run)
 
-One run of Claude Fable 5.2 by API on the decryption, the gloss and the images (7 Dec 2026, after the Opus agents
-stopped on the rare codes). **Independent reading by Fable (API), not read by a person.** Its proposals are in
+One run of a Claude model by API on the decryption, the gloss and the images (7 Dec 2026, after the session agents
+stopped on the rare codes). **Independent reading by a Claude API run, not read by a person.** Its proposals are in
 `dudout/nomenclator_model_proposals.tsv`: the two-series structure (alphabetical order 1.000 in each series,
 p < 5·10⁻⁵ against 20 000 shuffles; merged series 0.55), 18 rare codes sure, 15 probable, 4 hypotheses. None of
 them entered the measured table; in the reading every value that rests on them is marked `{…}`.
+
+## Remaining gaps
+
+- Rare nomenclator codes (one to three attestations: 25, 27, 31, 38, 41, 47, 55, 59, 61, 62, 66, 69, 70, 71, 76-78, 85, 87, 95, 96, 98 and several overlined) are valued by context, the gloss and the alphabetical-order argument, not by the measurement - blocker: open-codes; workable with a further page or a second letter in this key.
+- Crossed q (m) in the secretary's hand on views 112-114 was transcribed as plain q in many places and the reading normalises it - blocker: not-attempted; a sign-by-sign recoding on the images, not done. It does not change the counts (the key gives m where the sense wants it).
+- No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page - blocker: no-key-material.
+
+## Escalation
+
+- [x] siblings: neighbouring records in BnF fr. 15952 (Buzanval, views 96-99 and 124) and `aerssen1601`, `jeannin1607`, `berny1607` checked: other systems.
+- [x] clear-pages: the clerk's interlinear gloss of 1607 is the decipherment and is what the key was rebuilt from.
+- [x] known-keys: `aerssen1601` (numbers 1-52), `jeannin1607` and `berny1607` do not match this key.
+- [n/a] print: printed editions of Aerssen's letters were not searched (the gloss already deciphers both letters); untried, not a blocker for the key.
+- [x] key-rebuild: key rebuilt by EM alignment on five views, one page kept out for the pre-registered test.
+- [x] retry: unread groups retried with the key after the shape review (nine words changed); five words stay unresolved.
 
 ## Prior art
 
@@ -136,5 +151,5 @@ them entered the measured table; in the reading every value that rests on them i
 ## Credits
 
 Document found, cipher and gloss transcribed, key rebuilt and validated, letters read and translated by Claude agents
-(Anthropic: Opus 5.5; one Fable 5.2 API run for proposals) run by Brice Dudout (`dudout`). Shape review of 16
+(Anthropic; one API run for proposals) run by Brice Dudout (`dudout`). Shape review of 16
 signs: planche de formes, Brice Dudout. Images: Source gallica.bnf.fr / BnF.
