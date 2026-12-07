@@ -1,16 +1,16 @@
 # Independent Blind Verification (`targets/dorffler1689/`)
 
-An independent blind verification pass was executed via OpenAI Codex (`gpt-6.2-astra`, `codex exec -s read-only`) on fresh high-resolution crops of Riksarkivet `R0003596_00502` (right) and `R0003596_00503` (left) plus tight zoom crops of the lower right of `502R` and the right gutter of `503L`. The verifier was given ONLY the images and `/Users/richard/cyphersolver/research/dudout_dorffler1773/original_key/key_original.json` — with zero access to our transcription, decoder, or reading.
+An independent blind verification pass was executed via an independent AI session (the contributor's tooling, read-only) on fresh high-resolution crops of Riksarkivet `R0003596_00502` (right) and `R0003596_00503` (left) plus tight zoom crops of the lower right of `502R` and the right gutter of `503L`. The verifier was given ONLY the images and `research/dudout_dorffler1773/original_key/key_original.json` — with zero access to our transcription, decoder, or reading.
 
 ## Agreement Summary
 
 - **Lines transcribed:** 24/24 lines (`R01–R13`, `L01–L11`) independently reproduced in full.
 - **Substantive token agreement:** 100% agreement on the German text, sums (300,000 thalers; >70,000 gulden), personal and place names (*Marienburg*, *Ehrenhard*, *Capita Nobilitatis*), and every encipherer slip (`225` *wied* for *wird*, `86` *ga* for *gar*, *gemach* for *gemacht*, `genimman` for *genommen*, `14.25.32.58` *alrr* for *alter*, `1162` = `1`+`162` *durch*, `283` *credit* transposed for `238` *sieben*).
-- **Single minor paleographic difference:** On `R09`, our pass read `57.136.16.34` (`qwact` → proposed `[?bewacht]`), while Codex read `57.136.18.34` (`qwaet` → proposed `[bewart?]`). Both passes independently confirmed that the contemporary 1689 Stockholm clerk left dashes (`- - - - -`) over this exact 4-code verb, and both keep the verb explicitly marked as conjectural (`[?bewacht]` / `[bewart?]`).
+- **Single minor paleographic difference:** On `R09`, our pass read `57.136.16.34` (`qwact` → proposed `[?bewacht]`), while the verifier read `57.136.18.34` (`qwaet` → proposed `[bewart?]`). Both passes independently confirmed that the contemporary 1689 Stockholm clerk left dashes (`- - - - -`) over this exact 4-code verb, and both keep the verb explicitly marked as conjectural (`[?bewacht]` / `[bewart?]`).
 
 ---
 
-## Verbatim Blind Verification Report (OpenAI Codex `gpt-6.2-astra`)
+## Verbatim Blind Verification Report (the independent AI session)
 
 The clerk’s dashes fall **after *Schatz***. The five preceding groups, `33 42 91 60 39`, give `s·c·ha·t·z` exactly. The next four, `57 136 18 34`, give **`q·wa·e·t`**. My proposed reading is **[bewart?]**, “had custody of.” That fits both the sentence and two single-digit substitutions. The verb itself remains conjectural.
 
@@ -92,7 +92,7 @@ L11  114 68 103 131 133 59 195 178 165 30 82 23 19 82 145 33 133 27 107 54
      no·bi·li·ta·ti·s·nach·ihr·er·p·fe·i·f·fe·zu·s·ti·m·me·n
 ```
 
-### 2. Reconstructed German (Codex)
+### 2. Reconstructed German (the verifier)
 
 > … daß auch der König Sie nicht gerne habe mit sich nehmen wollen. So [wird] auch heimlich geredet, daß sie zusammen in grosse Misverstandnus gerathen, und zwar über den Geldsacken, so drunten zu Marienburg liegen, von denen die Königin eine zimliche Quantität – man will ga[r] von [drey]mahl hundert tausend Thalern sagen – solle blind gemach[t], und der Officier, so den Schatz [bewart?] und sich bestechen lassen, Reißauss [genommen] haben. Der König soll noch nicht wissen, daß die Summe so gros sey.
 >
@@ -100,7 +100,7 @@ L11  114 68 103 131 133 59 195 178 165 30 82 23 19 82 145 33 133 27 107 54
 >
 > Man hält dafür, daß die Königin [von] angeregtem Gelde ein Theil auf den Land[tä]gen employren werde, umb daselbst die *Capita Nobilitatis* nach ihrer Pfeiffe zu stimmen.
 
-### 3. Readings that affect the result (Codex)
+### 3. Readings that affect the result (the verifier)
 
 | Place | Evidence and editorial decision |
 |---|---|
