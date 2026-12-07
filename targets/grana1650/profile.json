@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "grana1650",
+ "title": "Marqués de Grana (Madrid) to the Duque del Infantado, 9 April 1650: an alphabetical number code with its key in the letter of 28 April (AHNOB OSUNA CT.13 D.6, catalogue 4018)",
+ "documents": [
+  {
+   "id": "AHNOB_OSUNA_CT13_D6",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA, CT.13, D.6 (PARES 3939362), images 2-3 of the 9 April 1650 letter; key source: the letter of 28 April 1650 in the same unit (cipher images 5-8, period decipherment images 9-11); catalogue entry 4018",
+   "date": "1650-04-09",
+   "year": 1650,
+   "country": "Spain",
+   "route": "Marqués de Grana (Madrid) -> Duque del Infantado (Rome)",
+   "places": {
+    "from": "Madrid",
+    "to": "Rome"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "None for the 9 April cipher itself; the 28 April letter of the same unit has a contemporary decipherment on images 9-11, from which the key was taken. The 9 April letter ends in clear.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 589,
+    "distinct": 63,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "By an AI model at 1247 x 1739 px (images 2-3), not checked against the images by a person; groups counted from the issue (589 including 13 overbarred void groups and one cross). Images are linked in the issue, not attached."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers in alphabetical order: letters 2-32 (a 2-4, e 9-10, i/y 30, ...), syllable families of five numbers per consonant (b/v 40-44, c 45-49, d 50-54, f 55-59, g 60-64, l 65-69, m 70-74, n 75-79, r 80-84, p 85-89, s 90-94, t 95-99, h 110-114), nomenclator from 100 (125 Don Bernardino Barberio, 126 Cardenal, 127 Panzirolo, 139 Don Luis de Haro, 157 Nuncio, 163 quando, 165 Su Magestad, 167 Su Santidad, 171 Su Eminencia, 177 V.E.); a bar over a number voids it.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 99,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The contemporary decipherment of the letter of 28 April 1650 in the same unit (images 9-11), the source of the key; none for the 9 April letter",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "contributor's short decode and control script (not run here)",
+   "replay/replay_key.py"
+  ],
+  "human_role": "NikhilAPatel (contributor) took the lead and the key observation from Brice Dudout's note in issue #1215, directed an AI model that transcribed, built the key, read and translated; the maintainer review (round 18) re-applied the key table to the groups and re-counted.",
+  "models": [
+   "AI model used by the contributor (not named in the issue text beyond the tool credit); maintainer review and replay by Claude (AI agent) for Daniel Bourdeau, round 18"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Letter of 9 April 1650 (images 2-3) and the cipher of 28 April (images 5-8) transcribed by an AI model; key table of 99 values (letters, syllable families, 10 words) built from the 28 April cipher and its decipherment on images 9-11 (issue #1387).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "what": "Key from the 28 April letter applied to the 9 April letter: 163 cipher words read; 11 signs one digit from the sense corrected (listed in the issue) and two letters supplied; 18 (m) and 44 (bu) not attested in the 28 April letter, supplied from the alphabetical order; 11 once a slip for 12. Not a held-out test (read by eye while the key was being worked out). Control: Spanish 4-gram score -4.12 against -5.64 for the best of 1,000 shuffled keys (contributor's figures, not re-run).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay (replay/replay_key.py) from the issue's own tables: the key table gives the contributor's unit for 542 of 576 groups of the 9 April letter and 1,142 of 1,184 of the 28 April letter, the rest being only spelling of the unit (i/y; hyphens in titles); 2 groups of 9 April have no value (a cross, and 36); 59 of the 63 distinct groups of 9 April occur in the 28 April letter. Not compared with the images (PARES not reachable).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Catalogue 4018 records the lead and the key observation as Brice Dudout's (issue #1215, note 4; not seen there); the contributor found no earlier reading and names H. Piquer's unpublished 1998 Paris X thesis on Grana as not seen. Not searched here.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key table rebuilt from the cipher of 28 April 1650 and its contemporary decipherment in the same unit, then applied to the 9 April letter; the 9 April reading is the contributor's, with 11 corrected signs and 2 supplied letters listed.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "nikhilapatel",
+    "role": "new cipher with solution",
+    "note": "transcription of the 9 and 28 April cipher, key table from the 28 April decipherment, reading and English translation of the 9 April letter, with an AI model",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1387"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "the lead, the observation that the key should be recoverable from the 28 April pair, and several anchors (issue #1215, note 4)",
+    "date": "2026-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1215"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "15 words containing a corrected sign, the 2 supplied letters, and the doubtful 10 / 20 signs (esta, merece, eficacia)",
+    "blocker": "needs-physical-access",
+    "detail": "a person's comparison with the PARES images 2-3; the transcription is an AI model's"
+   },
+   {
+    "item": "9 April cipher not tested held out; the 18 (m) and 44 (bu) values from alphabetical order only",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "the other cipher letters in the unit and Grana's other ciphers",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "AHNOB_OSUNA_CT13_D6",
+    "label": "9 April 1650, cipher passage 2.01-3.18, 163 words",
+    "transcription": "contributor_nikhilapatel/1650-04-09_cipher_decode.txt",
+    "decryption": "contributor_nikhilapatel/1650-04-09_cipher_decode.txt",
+    "reading": "contributor_nikhilapatel/issue_1387_body.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Grana tells Infantado that another change is expected in the Italian viceroyalties, and offers to act for him at court; the letter ends in clear (Madrid, 9 April 1650).",
+    "note": "All 163 words read by the contributor; 15 contain a corrected sign (probable, not sure) so the sure share is about 0.91, under the 0.95 bar; not a held-out test; AI transcription not compared with the images."
+   }
+  ],
+  "key_file": "contributor_nikhilapatel/key_table.tsv",
+  "notes": "Issue #1387, catalogue 4018. Reading as exchange of favours (28 April) is the contributor's inference.",
+  "fraction_read": 0.908,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "issue #1387: 163 cipher words read, 15 containing a corrected sign (taken as probable, not sure): 148 of 163; estimated from the issue text, not counted from a reading file",
+  "class": "read in part"
+ }
+}
