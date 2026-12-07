@@ -34,7 +34,7 @@ Kirkpatrick's Select Letters of Tippoo Sultan; Lives of Munro (Gleig), Elphinsto
 
 ## What was found
 Kept (rows): see `candidates.json`. In order of weight:
-1. **Bentinck to Grenville, 1 Dec 1806, numerical code.** IHRC Proceedings XVIII, O. P. Bhatnagar, p. 114ff; a 40-group specimen is printed with clear words between groups (the clear words give a partial crib). At least half a dozen of twelve letters are coded. Imperial Library, Calcutta. Possibly linked to Barlow 1807 (targets/barlow1807).
+1. **Bentinck to Grenville, 1 Dec 1806, numerical code.** IHRC Proceedings XVIII, O. P. Bhatnagar, p. 114ff; a 40-group specimen is printed with clear words between groups (the clear words give a partial crib). At least half a dozen of twelve letters are coded. Imperial Library, Calcutta. Possibly linked to Barlow 1807 (targets/barlow1807). Correction of 7 Dec 2026 (sharky03-blip, #1451): the third group of the closing run is 35, not 85 (OCR); under the Barlow key the closing block then reads vnfortuna(te), while the first block does not decode cleanly, so the same table is unproven. Catalogue 3966 carries the corrected digits.
 2. Elphinstone to Haliburton, 11 Dec 1804 (PRC vol. 5 no. 74): "Rest of the letter is in cypher" (c_persianate_regional also noted it).
 3. Mercer to Governor-General, 4 Jul 1806 (Nagpur Residency Records I, no. 21): part "in code figures and cannot be understood".
 4. Mercer to Minto, 11 Dec 1807 (Nagpur Residency Records II): "(in figures)" gaps, plus one at p. 63.
