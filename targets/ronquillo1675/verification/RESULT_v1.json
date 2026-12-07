@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "ronquillo1675 system A - glossed lines of Brussels 25 March 1675 (AHN Diversos-Colecciones 50, PARES 3688100 image 63)",
+ "measured_at": "2026-12-07T15:16:30Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "43c69cd0614c571b975f0e63d4f7f86773bceb1b5e40e1e8f30f2a3b775e3881",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "871c76d682e7a9a5f709009bcbde1603f0f480dc8267112e33a4601c8fd88b6c",
+  "key_v1.tsv": "c765b8d9caf07b19647c73eaf0d09ba0a3070e7e5c15c74be698955e0e3d01b3",
+  "holdout_v1.txt": "298538315c47a7b18a8413c0be88b33b9d2ce33b98b809ebb31d0b308757dfa6",
+  "reference_v1.txt": "52459be80a65129b93dae2562250ff7af84ab955fc9b19eeae1e2da6411a7713"
+ },
+ "git": {
+  "manifest_commit": "f98c5da159dc80194ef12a353e73fe812d549eb5",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-07T15:15:36Z"
+  },
+  "head_at_measure": "f98c5da159dc80194ef12a353e73fe812d549eb5"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 96,
+ "coverage": 0.9479,
+ "score": 0.7565,
+ "controls": {
+  "n": 200,
+  "seed": 12345,
+  "best": 0.3731,
+  "p95": 0.3264,
+  "mean": 0.2523,
+  "sd": 0.0498,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 10.13,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}
