@@ -33,3 +33,19 @@ The reverse lookup of the 285/286 table also produced no connected Japanese. Ite
 | 344-16 opening | `ホシ?チヲ□??タホヲヨムワチエラ` | `ホシ?チヲモ??タホヲヨムワチエラ` |
 | 344-16 middle | `メヌユルテ?チアスアシコアワメクヤフス` | `メヌユルテ?チアスアシコアワメクヤフス` |
 | 344-16 ending | `コ□?チヌユ?エヲチクヨチ?` | `コリ?チヌユ?エヲチクヨチ?` |
+
+## Three unmarked telegrams in the same archive group
+
+The same alphabets were tested on three sampled runs from each recovered body. These outputs use unvoiced base kana where needed. They yielded no connected text in either lookup direction. Some glyphs could have alternative readings, and the samples leave the complete transcriptions open. [344-4 original](https://dl.ndl.go.jp/pid/11031779), [344-5 original](https://dl.ndl.go.jp/pid/11031780), [344-18 original](https://dl.ndl.go.jp/pid/11031793).
+
+| Record | Position | Cipher sample | Item 233 | Items 285/286 | Items 285/286 inverse |
+| --- | --- | --- | --- | --- | --- |
+| 344-4 | start, frame 1 | `フ?ヘレニコゴフスレジハチシソハウフクハ` | `タ?シケモヨヨタロケヘセメヘマセラタネセ` | `リ?ルヤラムムリンヤクネウクナネアリエネ` | `イ?サセタヨヨイロセヒルカヒマルチイシル` |
+| 344-4 | second body page, frame 3 | `メセシシンノハブカンヌイワホンシワタイレ` | `チハヘヘイナセタエイキンテヒイヘテフンケ` | `ケレククモユネリチモヒフヲサモクヲニフヤ` | `ミツヒヒスヲルイラスアエネユスヒネヤエセ` |
+| 344-4 | end, frame 3 | `ワフメイナリレミギヒミワニセラレタミ` | `テタチンノユケトヌホトテモハウケフト` | `ヲリケフロキヤメマシメヲラレカヤニメ` | `ネイミエソフセトリヌトネタツニセヤト` |
+| 344-5 | start, frame 1 | `フウタムクリンスタリセトムサウルメケエホ` | `タラフムネユイロフユハミムルラサチレカヒ` | `リアニトエキモンニキレミトヘアハケツイサ` | `イチヤコシフスロヤフツムコホチヘミメクユ` |
+| 344-5 | middle, frame 1 | `メレヌサムハヨヘラレヨヌゲリンヘンヒタフ` | `チケキルムセコシウケコキレユイシイホフタ` | `ケヤヒヘトネコルカヤコヒツキモルモシニリ` | `ミセアホコルテサニセテアメフスサスヌヤイ` |
+| 344-5 | end, frame 3 | `コヒハソミセヌウユヤヤンケホヌルノシケ` | `ヨホセマトハキラリツツイレヒキサナヘレ` | `ムシネナメレヒアホタタモツサヒハユクツ` | `ヨヌルマトツアチノレレスメユアヘヲヒメ` |
+| 344-18 | start, frame 1 | `ブムジウブウハヌズルケリンアリヨダム?ウ` | `タムヘラタラセキロサレユイヲユコフム?ラ` | `リトクアリアネヒンハツキモヌキコニト?ア` | `イコヒチイチルアロヘメフスウフテヤコ?チ` |
+| 344-18 | middle, frame 3 | `モセコムキホトムグンヌケウメンケテヨネナ` | `ニハヨムヌヒミムネイキレラチイレワコクノ` | `テレムトマサミトエモヒツアケモツヨコワロ` | `ンツヨコリユムコシスアメチミスメモテハソ` |
+| 344-18 | end, frame 7 | `セフノワヤスネヨケンウンウレサヨ` | `ハタナテツロクコレイライラケルコ` | `レリユヲタンワコツモアモアヤヘコ` | `ツイヲネレロハテメスチスチセホテ` |
