@@ -31,5 +31,33 @@
    "vetting.prior_art.edition": "Printed only in part: Vaesen and Charavay give the clear text and say the key was not found; Sickel's earlier printing in the Bulletin de la Société de l'histoire de France was not opened. The Calendar of State Papers Milan (British History Online, grepped) does not calendar it. Follow-up: Théodore Sickel, “Deux lettres de Louis XI sur l’entrevue de Péronne,” Bulletin de la Société de l’histoire de France (1854), pp. 151–152, reproduces the clear Italian text, then explicitly omits the fourteen cipher lines. Page 152 n. 2 distinguishes a same-day French letter about Magelot. The BnF catalogue lists the final Mandrot/Samaran volume as covering 1465–1466."
   },
   "seen": "PR #1409 contributor's account. Round 20: Sickel (Bulletin de la Societe de l'histoire de France 1854, pp. 151-152, archive.org), the Milan inventory and the Treccani DBI entry could not be reached from the review environment (archive.org text download and the Archivio di Stato di Milano and Treccani hosts refused), so the identification of the writer and the b. 535 / b. 538 references are unchecked. The DBI entry is the only cited source for the two b. 538 decipherments."
+ },
+ {
+  "id": 2416,
+  "what": "Cesy cipher: PR #1410 adds the 10 July 1628 outgoing letter to Louis XIII with contemporary interlinear decipherment (Archives diplomatiques 133CP/3, ff. 686-688) and Lerville's 36 recovered values (La Gazette des archives 72, 1971, pp. 18-21), which he reports failed on the king's reply of 10 Sept 1628. Fields are the contributor's text.",
+  "fields": {
+   "links": [
+    {
+     "href": "https://archives.gironde.fr/archive/fonds/FRAD033_IR_G/view:490464",
+     "label": "AD Gironde notice G 907-910, 917, 919"
+    },
+    {
+     "href": "https://www.arcsi.fr/doc/Tant/420.pdf",
+     "label": "ARCSI, D. Tant, Autres codes (list entry)"
+    },
+    {
+     "href": "https://doi.org/10.3406/gazar.1971.2184",
+     "label": "Edmond Lerville, 1971, pp. 18–21, two different ciphers in the 1628 exchange"
+    },
+    {
+     "href": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/5qmv9n0gzckh",
+     "label": "Archives diplomatiques, 133CP/3, Correspondance politique, Turquie, 1600–1628"
+    }
+   ],
+   "verify": "Obtain the 1622 Gironde letter G 919, art. 19. Compare its signs with Césy’s outgoing 10 July 1628 letter to Louis XIII, Archives diplomatiques, La Courneuve, 133CP/3, ff. 686–688, which has contemporary interlinear plaintext. Record overbars before comparing. Also check the BnF Césy material and the Dutch/Venetian copies.",
+   "vetting.key_check": "The 1622 Gironde cipher has yet to be imaged or tested. Edmond Lerville, La Gazette des archives 72 (1971), pp. 18–21, reports that Césy’s outgoing letter of 10 July 1628 has contemporary interlinear clear. He recovered 36 numerical values and describes letter homophones, syllables, words and value-changing overbars. He found that the reconstructed substitutions failed on the king’s 10 September 1628 reply, which uses a different code. Whether the 1628 outgoing key fits the 1622 letter is unknown. The article prints the July letter’s text, without a complete numerical key table.",
+   "vetting.key_held": "Candidate parallel witness identified at 133CP/3, ff. 686–688. The holding catalogue identifies the volume and Césy. Lerville supplies the folios and the partial reconstruction. The 1628 ciphertext and a diplomatic transcription of its signs are still needed for comparison with G 919, art. 19."
+  },
+  "seen": "PR #1410 contributor's account only"
  }
 ]
