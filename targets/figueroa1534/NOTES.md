@@ -96,6 +96,19 @@ tools by product.
 - The state is decoded, not read: no word has been counted by the 19 Nov rule. Page owed after the count and after a person's
   comparison with the images; entry 744 stays a multi-item entry.
 
+## Contributor's recount of the 1548 letter (issue #1386, 7 Dec 2026, round 20; his figures, not re-run)
+
+Craig Vander Galien counted the 1548 letter (clear opening, closing and five embedded clear items excluded; keyed titles at their
+expanded length; the bare tear at 3.03.18 as one unresolved word): 852 cipher words, 822 sure, 1 probable, 27 restored, 2
+unresolved, **96.48%** sure, by his count over the 95% bar. The figure applies only to this letter, not to the other 19 records of
+entry 744.
+
+Here: recorded. Our replay (above) reproduces the printed reading from his ledger and key, not the ledger from the manuscript, and
+we have not recounted words (his Spanish text and apparatus are in `cvg_1548/`; PARES images not reachable). If a replay confirms
+the share, the 1548 letter would meet the share part of the read bar, but the letter is one item of a 20-item entry whose other
+records are not read, so the target class would not change; a split of the 1548 letter into its own folder (one-key rule: it
+shares the Imperial cipher with Eraso) is the maintainer's decision. The class stays "not read" for now.
+
 ## Remaining gaps
 
 - **All 20 letters: no image, no transcription.** Blocker: access. PARES refused this session's machine on

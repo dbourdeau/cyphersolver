@@ -172,6 +172,26 @@ twelve were read here and by Dudout independently, with the same key sheet. Dudo
 What is left: the letters to Gioë in England and Schröder (image-55 family, untested), the letters without a key (next
 gap), and a comparison of the twelve letters read on both sides. Catalogue 465 narrowed accordingly.
 
+## Liliencron edition v1.1.0 and the contributor's sure-word recounts (issue #1386, 7 Dec 2026, round 20; his figures, not re-run)
+
+Craig Vander Galien posted two counts of the 26 dispatches after our "recorded" comment. Words are the uninterrupted cipher runs divided
+into words (rows may be crossed; a conjectural title such as group 40 gives three probable words; a word needing a repair or holding an
+unresolved sign is a hole; opaque runs count at their visible minimum, so the denominators are estimates). First count, pooled: 3,017
+cipher words, 2,285 sure (75.74%), 421 probable, 192 restored, 119 unresolved. Then the edition moved to **v1.1.0** (Zenodo DOI
+10.5281/zenodo.24915146): 18 transcription corrections checked against the images, reviewed decisions on 130 proposed code values and 21
+historical notes (the 1 June landing at Eckernforde; the 11 May naval sums, 600,000 Reichsthaler for forty ships reduced to at most
+240,000; the numeral at 176L.18.8 stays 200 with 700 as a variant). Recount: **2,474 of 3,017 sure (82.00%)**, read in part. No
+cipher-bearing dispatch reaches 95%; closest 13 April 44/47 (93.62%), 25 May 54/60 (90.00%), 20 April 93/105 (88.57%); 16 February
+(12 sure of 13) qualifies only under the short-text exception. [101] as the Bishop of Munster and [105] as Ernst August of Osnabruck stay
+candidates. His per-dispatch table (first count) is in the issue; the v1.1.0 counts are in his `documents/coverage.tsv`. A surviving key
+sheet or clear draft (Rigsarkivet TKUA Chiffernogler, or the copybook drafts 1-130 and 1-131) would settle most holes.
+
+Here: recorded as his figures. The files filed in `liliencron_cvg/` are the v1.0 download of 7 Dec; v1.1.0 (corrections to 18
+transcriptions, 130 code decisions) is **not** filed here and the replay of 11,077 slots above is of v1.0. Whether to re-download v1.1.0
+and re-run `replay/replay_liliencron.py` is the maintainer's call; nothing was fetched in this round (his repository could not be
+reached). State: read in part by his count (82.00% sure, no dispatch over 0.95 except 16 February under the short-text exception); no
+class change here because we hold neither the word list nor v1.1.0.
+
 ## Remaining gaps
 
 - Letters under the image-55 key to Gioë in England and Schröder not yet read: Gioë 9 March, 27 April, 4 May, 15 May, 22 May, 1 June, 5 June, 11 June and 24 June (the survey lists cipher on most of them), Schröder 30 January (2 lines) and 6 February (3 lines) - blocker: not-attempted; every Høeg and Meyercron letter of this family is read (eleven here, 26 more in `dudout/`), the Gioë letters of 12, 23, 30 January, 6 and 13 February and the Schröder letters of 19 and 23 January are read in part (below), so these are what is left of it.

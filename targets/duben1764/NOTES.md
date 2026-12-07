@@ -155,6 +155,30 @@ Nothing was changed in the key files. The values that the clears suggest for 24,
 
 Marked on 16 Nov 2026: nothing. Both published texts are the clears of the time, so no word was marked inside them, and the four values the clears suggest (24, 333, 387, 566) were not added to any key. The one-line header saying that each file is a contemporary clear and not the output of the key was not added either: `tx/p1764-10-05.final.txt` and `dudout/c04/frozen/127-128_final.txt` are both listed with their SHA-256 in the pre-registration lists (`dudout/frozen/SHA256SUMS-PREREG`, `dudout/c04/frozen/SHA256SUMS-PREREG`), their hashes match today, and a header line would break that match. What each file is stands here and in the profile labels instead: the key's own output is `dudout/decode_1764-10-05.txt` (key c03) for 5 Oct 1764 and `dudout/c04/decode_121-124L_key_c04.txt` (key c04) for 31 Dec 1764. There is no write-up page.
 
+## Riksarkivet K 259 images 87-89: the contributor's sure-word recounts (issue #1389, 7 Dec 2026, round 20; his figures, not re-run)
+
+After our "recorded" comment Craig Vander Galien counted the Swedish report on images 87-89 (decoded column once; images 85-86 supply
+evidence through *det mindre* at 88R12; a word is sure when the published key plus the written diacritics give its spelling or both
+published transcriptions of the contemporary parallel give it in place; struck *ar* excluded, inserted *lika* once, supplied *att* and
+*med* restored holes). First count: 411 cipher words, 327 sure, 48 probable, 33 restored, 3 unresolved, **79.56%** (witnessed part
+87L01-88R12: 282 of 320, 88.12%; continuation to 89R05: 45 of 91, 49.45%). Second pass over every hole, with an independent check of each
+promotion: 411 words, **392 sure (95.38%)**, 9 probable, 8 restored, 2 unresolved; witnessed part 313 of 320 (97.81%), continuation 79 of
+91 (86.81%). The gain comes from code values attested outside this document (cipher/clear pairs and interlinear glosses of the System A
+French letters of the same binder, test locations fixed before they were checked; Swedish-only values attested by the clear on 85-86;
+e.g. 308 = gu from *de rigueur*, which makes both *Gud* sure) and seven ink re-reads (212 to 218 *det* at 87L01.15, 563 to 583
+*Forssell* at 88L12.11, all five *Ehrensvard(s)* now 251 = eh).
+
+He states the one condition that decides the threshold: three witnessed words are counted in the spelling of the contemporary Swedish
+clear that the groups encode exactly (*gora* 86L.04, *gorde* 86L.07, *ei* 86R.09). Kept as the earlier forms *giora, giorde, ej* the count
+is **389 of 411 (94.65%), under the bar**. Still open by his account: *emedlertid* 89L09.14 (first numeral 1 or 4), *plastret* (565 also
+stands for *re* in *remerciments*), *Aborfors* (108 = a in *aliance* at 101R.10), and spelling-only cases (*ock/och*, *blef*, *Overste*,
+*ej/ei*) in the continuation. The original *Chiffer n:o 1* key sheet or a clear of the continuation would settle them.
+
+Here: recorded, not recomputed (his ledger, the sign table and the promotions are in his repository; images 87-89 are not reachable
+from the review environment, and nine of the promotions rest on values from other letters of the binder, which we have not re-applied).
+**Maintainer decision flagged:** the 95.38% depends on counting the three Swedish spellings as the clear gives them, and on values
+promoted from the French letters; with the older spellings it is 94.65%. The target class (read in part) is unchanged. Page: none yet.
+
 ## Remaining gaps
 
 Each line names its blocker (README Conventions; types in `docs/_check_writeup.py`). Rewritten 27 Nov 2026 at the merge of
