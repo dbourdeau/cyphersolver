@@ -1,19 +1,19 @@
 # Independent Blind Verification (`targets/dorffler1682/`)
 
-An independent blind verification pass was executed via OpenAI Codex (`gpt-6.2-astra`, `codex exec -s read-only`) on fresh high-resolution crops of Riksarkivet `R0003594_00304` right (`304R_top.jpg` and `304R_bot.jpg`). The verifier was given ONLY the images and `research/dudout_dorffler1773/original_key/key_original.json` — with zero access to our transcription, decoder, or reading.
+An independent blind verification pass was executed via an independent AI session (the contributor's tooling, read-only) on fresh high-resolution crops of Riksarkivet `R0003594_00304` right (`304R_top.jpg` and `304R_bot.jpg`). The verifier was given ONLY the images and `research/dudout_dorffler1773/original_key/key_original.json` — with zero access to our transcription, decoder, or reading.
 
 ## Agreement Summary
 
 - **Lines & tokens:** 23/23 numeric lines (268 cipher tokens) independently reproduced in full.
 - **Substantive agreement:** 100% agreement on every German/Latin/French/Polish phrase, all diplomatic actors (*Österreich*, *Frantzösen*, *Brandenburg*, *Pohlen*, *Moscowiter*, *E. K. Mt.*), *Tractatus Pacis perpetuae*, *Ombrage*, *Eclat*, *tout de bon*, *Goniec*, and *was Pohlen im Schilde führe*.
 - **Minor paleographic notes:**
-  - `L01`: Codex noted the 4th token looks closer to `15?` (`b`, giving `sbhlus`) — a probable off-by-one slip or irregular `16` (`c`) for *Schluß*.
-  - `L19`: Codex favored `34` (`t`, giving *Gesantschaft*) over `54` (`n`); adopted in our final transcription.
-  - Clear bridges: Codex's readings *Sonsten solte ich meynen*, *so gleich darauff*, and *Zumahlen rebus sic stantibus* were adopted after re-checking the scan.
+  - `L01`: the verifier noted the 4th token looks closer to `15?` (`b`, giving `sbhlus`) — a probable off-by-one slip or irregular `16` (`c`) for *Schluß*.
+  - `L19`: the verifier favored `34` (`t`, giving *Gesantschaft*) over `54` (`n`); adopted in our final transcription.
+  - Clear bridges: the verifier's readings *Sonsten solte ich meynen*, *so gleich darauff*, and *Zumahlen rebus sic stantibus* were adopted after re-checking the scan.
 
 ---
 
-## Verbatim Blind Verification Report (OpenAI Codex `gpt-6.2-astra`)
+## Verbatim Blind Verification Report (the independent AI session)
 
 I count **23 numeric lines and 268 cipher tokens** on 304R. The last number is `77`, which gives `de` and completes *Schilde*. The verb *führe* follows in clear before *Hiebey*. I used the two supplied crops and `research/dudout_dorffler1773/original_key/key_original.json`. On my preferred digit readings, every token has a key entry and none is a null.
 
@@ -46,13 +46,13 @@ I count **23 numeric lines and 268 cipher tokens** on 304R. The last number is `
 | 23 | `84 32 33 42 92 28 219 331 49 27 33 16 93 51 77` | fo·r·s·c·he·n·was·pohlen·i·m·s·c·hi·l·de |
 | After 23 | ‹führe.› | ‹führe.› |
 
-### B. Reconstructed German (Codex)
+### B. Reconstructed German (the verifier)
 
 > … nunmehr aufm [Schluß; Chiffrat *sbhlus*] damit stünde. Weiß also nicht, waß für eine Politique dahinter stecke, wo ich es damit nicht errathe, daß Österreich, dem Frantzösen und Brandenburg damit eine Ombrage zu machen, und Pohlen, die Moscowiter gegen die bevorstehende *tractatus pacis perpetuae* zur Raison zu bringen, solchen Eclat mit Fleiß [erreget?] hetten.
 >
 > Sonsten solte ich meynen, wann dieser Hof *tout de bon* verlangte, mit E. K. Mt. eine Alliance zu [schließen; Chiffrat *schlussen*], daß man mich auf mehrmahlen gethane Veranlassung zum wenigsten *per indirectum* und von weitem würde advertirt haben, da man je nicht gesinnt, [so gleich?] darauff zu wagen und eine [Gesantschaft?] an E. K. Mt. abzufertigen. Zumahlen *rebus sic stantibus*, da fast unaufhörlich ein Goniec über den andern auß Moscow kompt, umb außzuforschen, was Pohlen im Schilde führe.
 
-### C. Uncertain digits and possible encipherer slips (Codex)
+### C. Uncertain digits and possible encipherer slips (the verifier)
 
 - **Line 1, `15?` in *Schluß*:** `15` (`b`) gives `s·b·h·lu·s`; off-by-one slip or irregular `16` (`c`).
 - **Line 5, `261` = *brandenburg*:** Confirmed by upper stroke and interlinear *Brandenburg* (against `201` *ohn*).
