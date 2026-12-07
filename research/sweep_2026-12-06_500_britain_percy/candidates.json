@@ -1,0 +1,71 @@
+[
+ {
+  "year": 1577,
+  "date": "25 December 1577",
+  "title": "Thomas Morgan to Anne Percy, Countess of Northumberland, unread cipher passages",
+  "correspondents": "Thomas Morgan → Anne Percy",
+  "place": "Paris → unspecified location",
+  "language": "English",
+  "region": "England",
+  "period": "1560-1589",
+  "shelfmark": "TNA, SP 53/10/99",
+  "folio_note": "Three body pages reproduced at Scott 2017 PDF pp. 340–342. Dense cipher occupies the lower half of body page one, several sections on body page two and its postscript. The third page is clear.",
+  "cls": "C",
+  "status": "Scott leaves the long cipher passages unread in her transcription. No complete decipherment was located in the sources checked.",
+  "why": "An intercepted letter between two supporters of Mary, Queen of Scots, within the Catholic exile network.",
+  "importance": 4,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Clear manuscript photographs and surrounding English survive. Some standalone person symbols have contemporary or conjectural readings.",
+  "verify": "Transcribe the dense symbol runs and compare the Morgan–Percy cipher with Cotton’s and the contemporary tables in SP 53. Check for a separate recipient copy.",
+  "source": "Jade Scott, University of Glasgow thesis (2017), edition of the letters",
+  "seen": "image",
+  "access": "online",
+  "needs_archive_scan": "no",
+  "repository": "tna",
+  "links": [
+   {
+    "label": "Original manuscript photographs",
+    "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340"
+   },
+   {
+    "label": "Scott transcription",
+    "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=343"
+   },
+   {
+    "label": "Scott 2024 editorial principles",
+    "href": "https://api.pageplace.de/preview/DT0400.9781805432067_A47300518/preview-9781805432067_A47300518.pdf#page=17"
+   },
+   {
+    "label": "Lasry et al. citation of the clear portion",
+    "href": "https://www.tandfonline.com/doi/full/10.1080/01611194.2022.2160677"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-06",
+   "by": "dbourdeau with Codex",
+   "seen": {
+    "kind": "facsimile",
+    "where": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340",
+    "extent": "Two pages with several substantial cipher blocks and a short cipher postscript. The whole three-page body was inspected.",
+    "cipher": "Numerals, letters and drawn symbols appear in continuous rows between clear English clauses. No interlinear reading accompanies the dense blocks. Scott marks them with editorial coded placeholders."
+   },
+   "prior_art": {
+    "decode": "Exact shelfmark, sender and recipient checked with known.py and public DECODE-directed searches. No match was located.",
+    "tomokiyo": "Searches for Morgan, Anne Percy, Northumberland and the date found no exact Cryptiana reading.",
+    "lasry": "Lasry, Biermann and Tomokiyo (2023), note 325, cites the clear-text passage of this letter concerning the discovery of Mary’s servants, via CSP Scotland V p.250. It does not give a reading of these cipher blocks.",
+    "edition": "Scott’s 2017 thesis, printed pp.342–345 (PDF pp.343–346), leaves the long passages in code. Manuscript photographs are PDF pp.340–342. The body is dated 25 December 1577 and the docket 26 December. The accessible 2024 edition editorial principles describe unresolved symbols and code, but the exact full letter pages were unavailable.",
+    "literature": "Exact-date, shelfmark and correspondent searches surfaced Scott and the 2023 Mary Stuart paper. The calendar citation concerns readable prose. No complete reading of the cipher blocks surfaced."
+   },
+   "key_check": "Scott compares Cotton’s cipher and contemporary attempts to interpret person symbols. She distinguishes Morgan’s untranscribed long code passages. No exact key assignment or successful key application to those blocks was found.",
+   "duplicates": "known.py searches for SP 53/10/99, 53/10 no.99, and Morgan to the countess yielded no local match. This is separate from Mary-to-Morgan 1577 letters and the decoded 1578–1584 French correspondence.",
+   "searches": [
+    {
+     "query": "Thomas Morgan Northumberland 25 December 1577 SP 53/10/99 cipher",
+     "result": "Manuscript facsimile and Scott’s explicit unresolved placeholders found. The 2023 paper cites clear text from the calendar."
+    }
+   ],
+   "verdict": "open"
+  }
+ }
+]

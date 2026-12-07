@@ -1,0 +1,457 @@
+[
+  {
+    "counted": true,
+    "year": 1895,
+    "date": "14 February 1895",
+    "title": "Itō Miyoji’s cipher telegram to Prime Minister Itō Hirobumi, 14 February 1895",
+    "correspondents": "Itō Miyoji (伊東巳代治), Chief Cabinet Secretary → Itō Hirobumi (伊藤博文), Prime Minister",
+    "place": "Japan",
+    "language": "Japanese (katakana ciphertext)",
+    "region": "Other",
+    "period": "1801-1900",
+    "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-7; PID 11031782",
+    "folio_note": "One printed telegram form with handwritten carbon. Two online frames show its recto and verso. The entire cipher body is on frame 1, below the routing fields. Frame 2 is blank apart from a stamp fragment and archival mark.",
+    "cls": "C",
+    "status": "The recto preserves a substantial katakana cryptogram with no visible plaintext below or between its columns. No clear counterpart, decipherment or matched key was located.",
+    "why": "A dated original surviving from the prime minister’s domestic cabinet correspondence late in the First Sino-Japanese War, with both sides freely viewable.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "score_note": "Ranked from two clear scans. A full checked transcription and identification of the applicable Cabinet cipher system are still needed.",
+    "verify": "Transcribe the body top to bottom in columns from right to left. Check the archival back matter, parallel political correspondence, and contemporary government cipher tables before assigning a system.",
+    "source": "National Diet Library, Itō Hirobumi Papers (1), exact digitized original and analytical inventory.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Open NDL IIIF original, two frames, no sign-in needed.",
+    "links": [
+      {
+        "label": "National Diet Library item",
+        "href": "https://dl.ndl.go.jp/pid/11031782"
+      },
+      {
+        "label": "Original recto",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031782/R0000001/full/1450,/0/default.jpg"
+      },
+      {
+        "label": "Original verso",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031782/R0000002/full/1450,/0/default.jpg"
+      },
+      {
+        "label": "IIIF manifest",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031782/manifest.json"
+      },
+      {
+        "label": "Exact official inventory row, PDF p. 101",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=101"
+      },
+      {
+        "label": "Official collection guide and edition scope",
+        "href": "https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://dl.ndl.go.jp/api/iiif/11031782/R0000001/full/1450,/0/default.jpg",
+        "extent": "One leaf, both sides seen. Cipher body in approximately ten vertical columns, the final column shorter, on recto. Clear routing fields are separate on the right. Verso supplies no decipherment.",
+        "cipher": "The archive explicitly classifies 344-7 as 暗号電報 (cipher telegram). The body is a long run of handwritten katakana combinations distinguishable from the clear routing and sender fields. No parallel small kana or interlinear reading appears. Recto JPEG SHA-256 at the cited 1450-pixel rendition f5d1cd092850c1742bc3ccfd3ec3465e96c33060c187e4b78365541ce5bd5dee."
+      },
+      "prior_art": {
+        "decode": "No exact shelfmark, PID or sender-recipient match in local catalogue, target, lead, or DECODE record checks.",
+        "tomokiyo": "Exact date, names and archive reference did not match indexed Cryptiana. The Army cipher survey covers earlier known table systems, not this witness.",
+        "lasry": "No exact decipherment in indexed cryptanalytic works. The NSA’s study summary for the Sino-Japanese War documents MIHONG, a Chinese code used by different correspondents.",
+        "edition": "The NDL collection guide describes the nine-volume Hanawa Shobō publication as transcribing the correspondence section (書簡); this item is listed in the distinct documents section (書類の部). Volume 2 (1974) pertains to Itō Miyoji and contains telegram-related words in its index. The exact date and reference did not surface in searchable results. The full printed volume was not checked. JACAR context exhibitions and searches in Japanese and English did not locate an identical reading. Root read the official NDL guide directly: the nine-volume edition is specifically labeled 書簡, while344-7 is under書類. The guide warns of scattered cross-category letters, so the section distinction alone does not prove the telegram has never been printed. Full exact-message comparison remains a stated limitation.",
+        "literature": "Correspondent, date and record searches located the official finding aid and a duplicate record index, but no transcription of the cipher or reading."
+      },
+      "key_check": "No Cabinet key matched to this telegram has been located. The 1877 Japanese Army kana tables are a comparison resource, but the earlier file has explicit table-number headers and belongs to the Army Ministry. This item was filed as incoming Cabinet correspondence, with no identified table indication. The key family is untested. Direct beginning/middle/end samples were compared against the complete contemporary Nagasaki court alphabets233 and285/286, including voiced-to-unvoiced variants. Samples20/20/17 positions long yielded no connected Japanese. These March1895 Emperor–PrinceKomatsu tables are a different channel; neither is attributed to this February Cabinet wire. Full mappings, exact input/output strings and sources are in research/sweep_2026-12-07_500_japan_ndl/court_key_checks.md. Complete transcription remains outstanding.",
+      "duplicates": "The official item and public image identify the same one-leaf document. In the same 344 series, other Miyoji telegrams are separately dated 7 September 1890 and 20 November 1894. The nearby Ministry and personal telegrams differ in date or correspondents. The 24 May 1899 Hirobumi → Miyoji telegram attached to Aoki’s letter is a distinct direction, date and archive item. No exact repository or external match was found.",
+      "searches": [
+        {
+          "query": "\"伊東巳代治\" \"伊藤博文\" \"明治28年2月14日\" 電報",
+          "result": "Official NDL inventory and index to the same scan. No clear edition found."
+        },
+        {
+          "query": "\"Ito Miyoji\" \"14 February 1895\" telegram decrypt; \"11031782\" ciphertext",
+          "result": "No exact decipherment."
+        },
+        {
+          "query": "\"伊藤博文関係文書\" 2 \"伊東巳代治\" \"電報\" 1895; MIHONG naval diplomatic cipher",
+          "result": "Identified relevant volume and other channels. No exact reading of this Cabinet wire found."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1895,
+    "date": "12 February 1895",
+    "title": "Cipher telegram from an unidentified sender to Prime Minister Itō Hirobumi, 12 February 1895",
+    "correspondents": "Unidentified sender → Itō Hirobumi (伊藤博文), Prime Minister",
+    "place": "Japan",
+    "language": "Japanese (katakana ciphertext)",
+    "region": "Other",
+    "period": "1801-1900",
+    "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-16; PID 11031791",
+    "folio_note": "Four printed Japanese Government telegraph delivery forms. Frames 1, 3, 5 and 7 carry consecutively numbered portions of one message. Frames 2, 4, 6 and 8 are versos with stamps or show-through.",
+    "cls": "C",
+    "status": "The eight scans preserve one continuous, unglossed katakana cryptogram. No corresponding plaintext, published decipherment or applicable key was located.",
+    "why": "The National Diet Library identifies a separate, substantially longer incoming cipher telegram to the prime minister during the Sino–Japanese War.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "score_note": "Roughly 300 ciphertext signs are visible across the four rectos, with sufficient scan quality to attempt a full transcription.",
+    "verify": "Transcribe the numbered forms in order and distinguish body signs from routing or clerk annotations. Compare contemporary Cabinet and government systems, and identify the sending station before linking the wire to parallel correspondence.",
+    "source": "National Diet Library, Itō Hirobumi Papers (1), image facsimiles and analytical inventory.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Open National Diet Library Digital Collections and IIIF. All eight scans were visually reviewed.",
+    "links": [
+      {
+        "label": "National Diet Library item",
+        "href": "https://dl.ndl.go.jp/pid/11031791"
+      },
+      {
+        "label": "IIIF manifest, all eight original scans",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031791/manifest.json"
+      },
+      {
+        "label": "Official inventory, PDF p. 103",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=103"
+      },
+      {
+        "label": "Same-fonds 1896 deciphered comparison, 344-14",
+        "href": "https://dl.ndl.go.jp/pid/11031789"
+      },
+      {
+        "label": "Same-fonds 1896 paired ciphertext, 344-15",
+        "href": "https://dl.ndl.go.jp/pid/11031790"
+      },
+      {
+        "label": "Nagasaki Shōgo court comparison table, 233",
+        "href": "https://dl.ndl.go.jp/pid/10214320"
+      },
+      {
+        "label": "Nagasaki Shōgo paired court tables, 285 and 286",
+        "href": "https://dl.ndl.go.jp/pid/10214679"
+      },
+      {
+        "label": "Nagasaki Shōgo named court table, 286",
+        "href": "https://dl.ndl.go.jp/pid/10214680"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://dl.ndl.go.jp/api/iiif/11031791/R0000001/full/1300,/0/default.jpg",
+        "extent": "All eight original scans independently viewed by two researchers. Four consecutive ciphertext rectos on printed delivery forms, with clear routing on the initial recto and blank sender field. No interlinear gloss or attached plaintext.",
+        "cipher": "The official item row calls it 暗号電報, identifies the recipient as Prime Minister Itō Hirobumi, and describes four handwritten carbon leaves. The numbered scans have vertical strings of non-coherent Japanese kana. Roughly 300 body signs are visible. SHA-256 for rectos 1, 3, 5 and 7 at the 1300-pixel rendition, respectively: 65e4cc37fa6be43490b8f6523cbb230d05611dc1dcf96a524320bb43b867d3e9; 0b4d786c816d4cd77427922bc20d3ed70c756c06fc4dec2d63415a3a8d07a2c2; ae3288d6ec01436dd5343f0fd90f5456219dcec79fdbf1630c0281321a053739; d1c54f3bf632636bba5864f0b7e6a139bb62b88461985a858bbb1520bcbc36ae."
+      },
+      "prior_art": {
+        "decode": "No exact hit in the project catalogue, lead or target records or indexed DECODE references for the item or date.",
+        "tomokiyo": "No indexed entry for 344-16, 11031791 or a 12 February 1895 cipher telegram to Prime Minister Itō Hirobumi. An earlier Japanese Army key survey does not identify this message.",
+        "lasry": "No item-specific cryptanalytic reading located. The modern cryptologic study of this war treats Japan’s reading of Chinese codes and does not provide this plaintext.",
+        "edition": "The National Diet Library fonds scope separates the Documents series from the Hanawa edition’s published correspondence series. The documented 23 August 1896 Samejima ciphertext and its separate plaintext witness, 344-15 and 344-14, name a different date and sender. The JACAR exhibit about February 12 identifies Harada’s cable to Imperial General Headquarters and a Chinese letter to naval commander Itō Sukeyuki, with different routing. Full book volumes and every potential parallel witness were not compared.",
+        "literature": "Exact date, recipient and item searches in Japanese and English located the finding aid and references to different cables. The sender and subject of this ciphertext remain unidentified."
+      },
+      "key_check": "The 1895 court cipher tables in Nagasaki Shōgo Papers 233, 285 and 286 were transcribed from the public images. Item 233 reverses the 45-cell kana alphabet and items 285 and 286 give the same alternative alphabet. They accompany Prince Komatsu’s March 1895 court communication material. Direct lookups of 17, 19 and 14 positions at the beginning, middle and end of 344-16 did not produce connected Japanese under either alphabet. Stripping voiced marks where the table supplied no entry did not change that result. See court_key_checks.md for both full mappings, all six trial strings across 344-7 and 344-16, and the uncertain glyph convention. The visually similar known-plaintext Cabinet example 344-14/15 is from August 1896, and no shared alphabet or system was established.",
+      "duplicates": "The 14 February 1895 telegram at 344-7 is a distinct one-leaf wire with a named sender, different content, and separate digital record. The dated 344-14/15 ciphertext and plaintext represent another distinct telegram, 23 August 1896. Item 344-16 is grouped as one case with four consecutive leaves.",
+      "searches": [
+        {
+          "query": "\"明治28年2月12日\" \"伊藤博文\" 電報 日清 1895; \"明治二十八年二月十二日\" \"伊藤\" 電報",
+          "result": "Exact archival item and different army and naval communications of the date. No exact reading."
+        },
+        {
+          "query": "\"February 12, 1895\" \"Ito\" telegram Shimonoseki cipher; \"11031791\"; \"344-16\"",
+          "result": "National Diet Library document and original image references. No duplicate or decipherment."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1895,
+    "date": "14 November 1895",
+    "title": "Imperial General Headquarters cipher telegram to Prime Minister Itō Hirobumi, 14 November 1895",
+    "correspondents": "Imperial General Headquarters (大本営) → Itō Hirobumi (伊藤博文), Prime Minister",
+    "place": "Japan",
+    "language": "Japanese (katakana ciphertext)",
+    "region": "Other",
+    "period": "1801-1900",
+    "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-4; PID 11031779",
+    "folio_note": "Two printed telegraph forms with handwritten carbons, scanned recto and verso. Two complete columns grids of approximately 180 to 200 signs. The original arrival or docket mark is handwritten separately; the year is assigned in brackets by NDL.",
+    "cls": "C",
+    "status": "No interlinear or accompanying plaintext was visible on the four original scans. No exact decipherment or matched key was identified.",
+    "why": "A substantial handwritten kana cryptogram on government telegraph forms with clear archival identification and open original scans.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "score_note": "The complete archive witness is readable enough for a checked transcription. The tested court alphabets yield no connected text.",
+    "verify": "Transcribe the cipher columns in number order and compare alternative Cabinet, ministerial or military alphabets and exact correspondence witnesses.",
+    "source": "National Diet Library, Itō Hirobumi Papers (1), original and Documents inventory.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Public National Diet Library digitization, all 4 canvases inspected. Cipher forms face up on odd frames.",
+    "links": [
+      {
+        "label": "National Diet Library item",
+        "href": "https://dl.ndl.go.jp/pid/11031779"
+      },
+      {
+        "label": "All original scans",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031779/manifest.json"
+      },
+      {
+        "label": "Exact inventory, PDF p. 101",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=101"
+      },
+      {
+        "label": "Official fonds and publication scope",
+        "href": "https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1"
+      },
+      {
+        "label": "Palace documents edition contents",
+        "href": "https://www.yumani.co.jp/np/isbn/9784843325193"
+      },
+      {
+        "label": "47-folder Imperial General Headquarters digital hierarchy",
+        "href": "https://www.jacar.archives.go.jp/das/meta/CA0127010300"
+      },
+      {
+        "label": "Same-date Itō–Mutsu letter, exact inventory",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/mutsumunemitsu/index_mutsumunemitsu.pdf#page=28"
+      },
+      {
+        "label": "15 November separate Saionji telegram, JACAR",
+        "href": "https://www.jacar.archives.go.jp/das/meta/B08090168300"
+      },
+      {
+        "label": "Japanese Diplomatic Documents, 1895",
+        "href": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/archives/28-2.html"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://dl.ndl.go.jp/api/iiif/11031779/R0000001/full/1550,/0/default.jpg",
+        "extent": "4 scans inspected. Two complete columns grids of approximately 180 to 200 signs. The original arrival or docket mark is handwritten separately; the year is assigned in brackets by NDL.",
+        "cipher": "The Hiroshima sending office and Headquarters sender have separate clear routing fields. In contrast with the routing script, the body consists of long non-coherent vertical kana sequences with no continuous plain passage. The official row catalogs the exact telegram without labelling it as encrypted. Cipher recto SHA-256 at 1550 pixels, in reading order: 91ea9cc7bf4e328e87e799a7320b9913c13f6b966b81a94ea47863d00bfe5bca; 2958d99cbe75ead0a701cbfdaedb927ab109109793ad1416773cc79d18104ddd."
+      },
+      "prior_art": {
+        "decode": "No exact title, shelfmark, PID or correspondent-date match in the project’s catalogue and leads or in indexed DECODE references.",
+        "tomokiyo": "No exact project or Cryptiana match using the repository identifier and sender and date. The Japanese Army’s earlier tables were surveyed as related prior art without an identified link.",
+        "lasry": "No exact identified reading in indexed cryptanalytic literature. This corpus is different from the documented published Chinese code examples of the Sino–Japanese War.",
+        "edition": "The NDL guide distinguishes the documents series from Hanawa’s correspondence edition. Itō’s same-day letter to Mutsu (10-93, Mutsu Papers) is a letter from the cryptogram’s recipient to a third party. In the JACAR Korean Queen investigation B08090168300, a separate, clear Foreign Minister Saionji → Itō telegram is explicitly from 15 November. The JACAR Imperial General Headquarters Sino–Japanese War file calendar and the Ministry’s 1895 diplomatic edition were checked for scope, with no identically routed 14 November wire identified in accessible descriptions. The official date index is in DjVu and was not collated.",
+        "literature": "No exact plaintext or decipherment was identifiable in bounded Japanese and English date, title and correspondent searches. The payload subject remains unknown."
+      },
+      "key_check": "Direct lookup of three runs of 20, 20, 18 glyph positions under both Nagasaki Shōgo kana alphabets and the inverse lookup of 285/286 gave no connected Japanese. The checks allow unvoiced equivalents of marked kana. Both full mappings and exact sample outputs are in the court_key_checks.md file in the source sweep.",
+      "duplicates": "A distinct archival witness dated nine months after the two February 1895 ciphertexts. Other grouped items have different dates or named senders. The 1894 Kawakami archive pair has a different year and named sender.",
+      "searches": [
+        {
+          "query": "\"明治二十八年十一月十四日\" \"伊藤総理大臣\" \"大本営\" 電報; \"明治28年11月14日\" 伊藤博文 大本営",
+          "result": "Identified the source record and distinct related dated correspondence; no exact reading confirmed."
+        },
+        {
+          "query": "11031779; 344-4; Imperial General Headquarters Itō Hirobumi 14 November 1895 telegram cipher",
+          "result": "Exact original and index. No project or exact external duplicate."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1894,
+    "date": "20 November 1894",
+    "title": "Itō Miyoji’s cipher telegram to Prime Minister Itō Hirobumi, 20 November 1894",
+    "correspondents": "Itō Miyoji (伊東巳代治), Privy Council secretary-general → Itō Hirobumi (伊藤博文), Prime Minister",
+    "place": "Japan",
+    "language": "Japanese (katakana ciphertext)",
+    "region": "Other",
+    "period": "1801-1900",
+    "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-5; PID 11031780",
+    "folio_note": "Two printed telegraph forms with handwritten carbons, scanned recto and verso. Approximately 140 to 160 body signs on two rectos. The second recto carries page sequence 二.",
+    "cls": "C",
+    "status": "The two cipher rectos have no visible gloss. The versos are blank apart from stamps. No exact decipherment or matched key was identified.",
+    "why": "A substantial handwritten kana cryptogram on government telegraph forms with clear archival identification and open original scans.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "score_note": "The complete archive witness is readable enough for a checked transcription. The tested court alphabets yield no connected text.",
+    "verify": "Transcribe the cipher columns in number order and compare alternative Cabinet, ministerial or military alphabets and exact correspondence witnesses.",
+    "source": "National Diet Library, Itō Hirobumi Papers (1), original and Documents inventory.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Public National Diet Library digitization, all 4 canvases inspected. Cipher forms face up on odd frames.",
+    "links": [
+      {
+        "label": "National Diet Library item",
+        "href": "https://dl.ndl.go.jp/pid/11031780"
+      },
+      {
+        "label": "All original scans",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031780/manifest.json"
+      },
+      {
+        "label": "Exact inventory, PDF p. 101",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=101"
+      },
+      {
+        "label": "Official fonds and publication scope",
+        "href": "https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1"
+      },
+      {
+        "label": "Palace documents edition contents",
+        "href": "https://www.yumani.co.jp/np/isbn/9784843325193"
+      },
+      {
+        "label": "Opposite-direction 20 November telegram, exact archive inventory",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/kennseishihennsannkaishuushuumonnjo/index_kennseishihennsannkaishuushuumonnjo.pdf#page=185"
+      },
+      {
+        "label": "Different same-day letter from Itō Miyoji to Inoue Kaoru",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/inouekaoru/index_inouekaoru.pdf#page=147"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://dl.ndl.go.jp/api/iiif/11031780/R0000001/full/1550,/0/default.jpg",
+        "extent": "4 scans inspected. Approximately 140 to 160 body signs on two rectos. The second recto carries page sequence 二.",
+        "cipher": "The first leaf has separate clear routing from Hiroshima and identifies both Itō correspondents. In contrast with the routing script, the body consists of long non-coherent vertical kana sequences with no continuous plain passage. The official row catalogs the exact telegram without labelling it as encrypted. Cipher recto SHA-256 at 1550 pixels, in reading order: ab789cef727cd0f8c174b43505199fc3f05700904400f30e734b26917cf3c40d; cfa8f4b642c51da14da1d0ab7ef67912eadd81deb67ad222200db5cb7c9b3e10."
+      },
+      "prior_art": {
+        "decode": "No exact title, shelfmark, PID or correspondent-date match in the project’s catalogue and leads or in indexed DECODE references.",
+        "tomokiyo": "No exact project or Cryptiana match using the repository identifier and sender and date. The Japanese Army’s earlier tables were surveyed as related prior art without an identified link.",
+        "lasry": "No exact identified reading in indexed cryptanalytic literature. This corpus is different from the documented published Chinese code examples of the Sino–Japanese War.",
+        "edition": "The NDL fonds guide distinguishes the published Hanawa correspondence from Documents item 344-5. The NDL Constitutional History Compilation papers 551-(2)-4 list a same-day cable from Itō Hirobumi to Itō Miyoji, the reverse direction. Inoue Kaoru Papers 317-1 is a same-day, separately addressed manuscript letter from Miyoji to Inoue, with a documented multi-topic summary. Its themes do not identify this wire’s content, and the reverse-direction message has not been collated. No exact clearance was identified in searchable Japanese or English sources.",
+        "literature": "No exact plaintext or decipherment was identifiable in bounded Japanese and English date, title and correspondent searches. The payload subject remains unknown."
+      },
+      "key_check": "Direct lookup of three runs of 20, 20, 19 glyph positions under both Nagasaki Shōgo kana alphabets and the inverse lookup of 285/286 gave no connected Japanese. The checks allow unvoiced equivalents of marked kana. Both full mappings and exact sample outputs are in the court_key_checks.md file in the source sweep.",
+      "duplicates": "Distinct from Itō Miyoji’s 14 February 1895 one-leaf cipher 344-7 and from the same-day 344-8/9 Kawakami telegram. Kawakami’s two transmissions show receiving serial 40 and related text; Miyoji’s original shows different routing, stronger time separation and receiving serial 78, with different encrypted body and length.",
+      "searches": [
+        {
+          "query": "\"明治27年11月20日\" \"伊東巳代治\"; \"明治二十七年十一月二十日\" \"伊東巳代治\" 伊藤 広島",
+          "result": "Identified the source record and distinct related dated correspondence; no exact reading confirmed."
+        },
+        {
+          "query": "11031780; 344-5; Itō Miyoji Itō Hirobumi 20 November 1894 telegram cipher",
+          "result": "Exact original and index. No project or exact external duplicate."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1896,
+    "date": "13 February 1896",
+    "title": "Saionji Kinmochi’s cipher telegram to Prime Minister Itō Hirobumi, 13 February 1896",
+    "correspondents": "Saionji Kinmochi (西園寺公望), acting foreign minister → Itō Hirobumi (伊藤博文), Prime Minister",
+    "place": "Japan",
+    "language": "Japanese (katakana ciphertext)",
+    "region": "Other",
+    "period": "1801-1900",
+    "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-18; PID 11031793",
+    "folio_note": "Four printed telegraph forms with handwritten carbons, scanned recto and verso. Four numbered rectos, roughly 350 body signs, and four blank or stamp-only versos.",
+    "cls": "C",
+    "status": "The four ciphertext rectos lack any readable gloss, separate leaf with a translation, or inline plaintext message. No exact decipherment or matched key was identified.",
+    "why": "A substantial handwritten kana cryptogram on government telegraph forms with clear archival identification and open original scans.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "score_note": "The complete archive witness is readable enough for a checked transcription. The tested court alphabets yield no connected text.",
+    "verify": "Transcribe the cipher columns in number order and compare alternative Cabinet, ministerial or military alphabets and exact correspondence witnesses.",
+    "source": "National Diet Library, Itō Hirobumi Papers (1), original and Documents inventory.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Public National Diet Library digitization, all 8 canvases inspected. Cipher forms face up on odd frames.",
+    "links": [
+      {
+        "label": "National Diet Library item",
+        "href": "https://dl.ndl.go.jp/pid/11031793"
+      },
+      {
+        "label": "All original scans",
+        "href": "https://dl.ndl.go.jp/api/iiif/11031793/manifest.json"
+      },
+      {
+        "label": "Exact inventory, PDF p. 103",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=103"
+      },
+      {
+        "label": "Official fonds and publication scope",
+        "href": "https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1"
+      },
+      {
+        "label": "Palace documents edition contents",
+        "href": "https://www.yumani.co.jp/np/isbn/9784843325193"
+      },
+      {
+        "label": "1896 diplomatic archive, exact chapters and date index",
+        "href": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/archives/29.html"
+      },
+      {
+        "label": "Same-day Komura → Saionji report",
+        "href": "https://db.history.go.kr/common/compareViewer.do?levelId=jh_009_0030_0080&type=modern"
+      },
+      {
+        "label": "Tsuzuki archive's related Korea reports",
+        "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/tsudukikeiroku/index_tsudukikeiroku.pdf#page=88"
+      },
+      {
+        "label": "Saionji fonds and family edition scope",
+        "href": "https://ndlsearch.ndl.go.jp/en/rnavi/kensei/saionnjikinnmochi"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://dl.ndl.go.jp/api/iiif/11031793/R0000001/full/1550,/0/default.jpg",
+        "extent": "8 scans inspected. Four numbered rectos, roughly 350 body signs, and four blank or stamp-only versos.",
+        "cipher": "Both names are in separate clear routing fields. The dispatch station box says ガイム, Foreign Ministry. In contrast with the routing script, the body consists of long non-coherent vertical kana sequences with no continuous plain passage. The official row catalogs the exact telegram without labelling it as encrypted. Cipher recto SHA-256 at 1550 pixels, in reading order: 266923939a020972a379a7927cfcd1fc94288be4ba921a86fcd0663e29f1e7a6; fa1c736c1ccf2dc34f04c04c5f10019fc846de3da2ac4b7827128a56246f6f09; 1acbfe002c0e4f497e6b03cba052b1418a368353c3d49b687336e5f58286b62c; babf119569b892822a5fca745547733361e1a73a7be094e6bc3fefde280e412c."
+      },
+      "prior_art": {
+        "decode": "No exact title, shelfmark, PID or correspondent-date match in the project’s catalogue and leads or in indexed DECODE references.",
+        "tomokiyo": "No exact project or Cryptiana match using the repository identifier and sender and date. The Japanese Army’s earlier tables were surveyed as related prior art without an identified link.",
+        "lasry": "No exact identified reading in indexed cryptanalytic literature. This corpus is different from the documented published Chinese code examples of the Sino–Japanese War.",
+        "edition": "The Ministry’s 1896 diplomatic collection chapter on the Korean king's refuge and the Tsuzuki Papers chronological Korean reports were compared by scope and exact dates. Komura Jutarō’s same-day Korean king report, confidentiality no. 11, is a substantially longer report to Saionji, separately identified and fully transcribed in the Korean National Institute database. Hara Takashi’s 13 February diary entry concerns that event but does not establish the subject of this wire. No exact date and sender-recipient decoding surfaced. The 2012 Saionji family papers edition includes letters and selected papers from a different holdings group. The full Hanawa and Saionji printed volumes and the Ministry’s DjVu date index were not collated.",
+        "literature": "No exact plaintext or decipherment was identifiable in bounded Japanese and English date, title and correspondent searches. The payload subject remains unknown."
+      },
+      "key_check": "Direct lookup of three runs of 20, 20, 16 glyph positions under both Nagasaki Shōgo kana alphabets and the inverse lookup of 285/286 gave no connected Japanese. The checks allow unvoiced equivalents of marked kana. Both full mappings and exact sample outputs are in the court_key_checks.md file in the source sweep.",
+      "duplicates": "Only Saionji original in item 344. The contemporary Komura report has different routing and document form, and the nearby Ito telegrams have other dates or senders. The 1895 JACAR Saionji → Itō plaintext has a different year and date.",
+      "searches": [
+        {
+          "query": "\"明治二十九年二月十三日\" \"西園寺公望\" \"伊藤博文\" 電報; \"西園寺外務大臣\" \"伊藤総理大臣\" \"明治二十九年二月十三日\" 電送",
+          "result": "Identified the source record and distinct related dated correspondence; no exact reading confirmed."
+        },
+        {
+          "query": "11031793; 344-18; Saionji Kinmochi Itō Hirobumi 13 February 1896 telegram cipher",
+          "result": "Exact original and index. No project or exact external duplicate."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

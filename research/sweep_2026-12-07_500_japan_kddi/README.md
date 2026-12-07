@@ -1,0 +1,18 @@
+# Japanese Ministry of Communications, 1925 Pacific cable tariffs
+
+National Archives of Japan International Communications Records file 30, 寄贈02569100, contains nine duly numbered paper items with dates from June to December 1925. The parent record and exact item records independently identify both of these entries as `暗号電報` (cipher telegram).
+
+| Production date | Reference | Document number | Description |
+| --- | --- | --- | --- |
+| 15 July 1925 | [Item 004](https://www.digital.archives.go.jp/item/3945618) | 外信8250号 | Japan–U.S. cable tariff reduction (cipher telegram) |
+| 18 July 1925 | [Item 005](https://www.digital.archives.go.jp/item/3945619) | 外信8273号 | Japan–U.S. cable tariff reduction (cipher telegram) |
+
+All nine [file 30 entries](https://www.digital.archives.go.jp/search?fond=3945614) were reviewed for the dates, titles and docket numbers of nearby tariff correspondence. Items 006, 008 and 009 are dated 7 July, 6 July and 29 June. Item 003 is dated 20 August. Item 002 of 13 November 1925 occurs again in [file 371](https://www.digital.archives.go.jp/file/en/3995033) as item 007, with the same number, 外信10515号. File 371’s other dated material on the rate reduction is from 1929. None of these related entries has the exact docket and date of either cipher telegram. The undated Commercial Pacific Cable Company papers in item 007 and December English papers in item 001 still need physical comparison for possible retrospective enclosures. No translation is explicitly listed.
+
+The file derives from the Foreign Telegraph Section of the Japanese Ministry of Communications. The individual senders, recipients and message languages are unspecified, so the telegrams cannot yet be attributed to a specific domestic or foreign route. The [archive’s analysis and finding aid](https://www.archives.go.jp/publication/kita/pdf/kita51_p018.pdf#page=28) establish the administrative provenance. The archive lists the originals as public paper at Tsukuba Annex 12-88-00, with no linked scan.
+
+The 1925 *Foreign Relations of the United States* contents, exact Japanese title and office-number queries, and searches of contemporary telecommunications literature yielded no complete reading. The communications yearbook records the eventual cable tariff changes without reproducing either July telegram. The related NARA 894.6461/9-445 files are cataloged September 1945 and include older agreements, such as the July 1906 arrangement. The 1921 provisional Guam–Yap–Naba agreement is also separate. The surviving commercial codebook bibliography provides comparison material once the actual cipher format can be established. [1925 FRUS](https://history.state.gov/historicaldocuments/frus1925v02), [Communications yearbook, chronology](https://upload.wikimedia.org/wikipedia/commons/a/a9/NDL1109521_%E9%9B%BB%E5%8B%99%E5%B9%B4%E9%91%91_%E6%98%AD%E5%92%8C15%E5%B9%B4_part3.pdf#page=64), [1906 agreement copied in the NARA packet](https://upload.wikimedia.org/wikipedia/commons/9/9a/NDL12879417_894.6461-9-445_part2.pdf#page=8), [1921 cable-procedure note](https://history.state.gov/historicaldocuments/frus1921v02/d297), [Commercial codebook bibliography](https://www.jmcvey.net/cable/codescan_notes.htm)
+
+No media were downloaded.
+
+Root independently retrieved both exact official item descriptions, confirming titles, dates, paper status, individual item numbers and office provenance. The solved-cipher index at HEAD (478,779 bytes) had no exact match for the stable identifiers or KDDI name. Original bodies remain unavailable online, so no key applicability or message reading is asserted. No local download was retained.

@@ -1,0 +1,555 @@
+[
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "4 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 071004195, 4 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 16, serial 071004195",
+    "folio_note": "Complete available published file, 50 transcribed kana signs. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/16%20071004195"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/16%20071004195",
+        "extent": "One distinct serial. Full source file has 50 transcribed kana signs.",
+        "cipher": "Opening transcription is Ku Ni E Ke Wi Ko Ni Ke Ke Na E Sa. The raw file SHA-256 is a1e7a7f0642422c490acee8ad487362dfeda802bed02ffae79939df60d252f4f."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 4 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 071004195 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 071004195 serial as part-position zero, day 04; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "071004195; Nuboer and Rijneveld cipher corpus; 4 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "6 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 247006175, 6 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 21, serial 247006175",
+    "folio_note": "Complete available published file, 120 transcribed kana signs. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/21%20247006175"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/21%20247006175",
+        "extent": "One distinct serial. Full source file has 120 transcribed kana signs.",
+        "cipher": "Opening transcription is Mu Mo Tsu Na Ra Ya Se Ki Ni Ho Re Ka. The raw file SHA-256 is 2f486fb17a5225a4ae6cfa89298c5feb7777e87f57bc232be4d2e0605a556c94."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 6 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 247006175 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 247006175 serial as part-position zero, day 06; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "247006175; Nuboer and Rijneveld cipher corpus; 6 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "6 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 366006174, 6 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 22, serial 366006174",
+    "folio_note": "Complete available published file, 38 transcribed kana signs. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/22%20366006174"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/22%20366006174",
+        "extent": "One distinct serial. Full source file has 38 transcribed kana signs.",
+        "cipher": "Opening transcription is He Ha Shi To Ki So Ki He Te Mu Wi Shi. The raw file SHA-256 is 9d9cb17fd483c814a7ff8c8acec9feb8c564f7ec1381d5f338f1b511c9c583a7."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 6 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 366006174 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 366006174 serial as part-position zero, day 06; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "366006174; Nuboer and Rijneveld cipher corpus; 6 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "6 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 074006200, 6 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 23, serial 074006200",
+    "folio_note": "Complete available published file, 57 transcribed kana signs. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/23%20074006200"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/23%20074006200",
+        "extent": "One distinct serial. Full source file has 57 transcribed kana signs.",
+        "cipher": "Opening transcription is Ra Su Mi Tsu Ma He Wi Mi Wa O Ko A. The raw file SHA-256 is 9b54be38f774bfb456c1f02740f8eafd3c886e607f04139ddbfe24610a82c95d."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 6 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 074006200 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 074006200 serial as part-position zero, day 06; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "074006200; Nuboer and Rijneveld cipher corpus; 6 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "6 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 018006141, 6 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 24, serial 018006141",
+    "folio_note": "Complete available published file, 54 transcribed kana signs. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/24%20018006141"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/24%20018006141",
+        "extent": "One distinct serial. Full source file has 54 transcribed kana signs.",
+        "cipher": "Opening transcription is Ka U So Ko Mi Su Me Me O Na Ma He. The raw file SHA-256 is 955285914f66407c4b3d82d1353a761050478764ebe3a2c7b49c8675424ffd32."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 6 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 018006141 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 018006141 serial as part-position zero, day 06; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "018006141; Nuboer and Rijneveld cipher corpus; 6 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "6 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 002006252, 6 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 25, serial 002006252",
+    "folio_note": "Complete available published file, 42 transcribed kana signs. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/25%20002006252"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/25%20002006252",
+        "extent": "One distinct serial. Full source file has 42 transcribed kana signs.",
+        "cipher": "Opening transcription is Ha He Ku Ne O Ko Ke Mu Ko A Ka He. The raw file SHA-256 is c42ad57f34425808876b15f56048711f04082fa1d4e340064a04136ee38e0153."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 6 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 002006252 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 002006252 serial as part-position zero, day 06; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "002006252; Nuboer and Rijneveld cipher corpus; 6 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "counted": true,
+    "year": 1936,
+    "date": "7 July 1936",
+    "title": "Imperial Japanese Navy reciphered Dot Code intercept 001007153, 7 July 1936",
+    "correspondents": "Imperial Japanese Navy radio traffic intercepted by Dutch naval intelligence. Individual correspondents are not in the published transcript.",
+    "place": "Interception in the Dutch East Indies intelligence network; original radio location unstated.",
+    "language": "Japanese",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "Nederlands Instituut voor Militaire Historie, Nuboer papers, collection 070, inv. 4.18 July 1936 intercept set as cited by Rijneveld, transcript 26, serial 001007153",
+    "folio_note": "Complete available published file, 66 transcribed positions, including two missing-sign marks. Original sheet count unverified.",
+    "cls": "B",
+    "status": "The published source transcript preserves cipher. No matching clear reading or daily permutation was found in the published material checked.",
+    "why": "The identified surviving Dutch intercept belongs to the Japanese naval Dot Code with a daily transposition over four-kana code groups.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The July transposition grid and a partial base code are known. The target day's permutation and a matching language reading remain unverified.",
+    "verify": "Collate the original Dutch interception sheet and all contemporary Nuboer decoding notes for the exact serial. If no reading survives, recover the day’s permutation and test the surviving code vocabulary.",
+    "source": "Rijneveld’s public exact ciphertext transcription from the Nuboer corpus and Radboud thesis, sections 3.2 and 6.8.",
+    "seen": "transcription",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Published as machine-readable ciphertext. The original sheet was not available online in this sweep.",
+    "links": [
+      {
+        "label": "Exact ciphertext transcription",
+        "href": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/26%20001007153"
+      },
+      {
+        "label": "Ciphertext accession group",
+        "href": "https://github.com/joostrijneveld/blue-code-permutations/tree/master/telegrams"
+      },
+      {
+        "label": "Published serial-number convention",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=16"
+      },
+      {
+        "label": "Thesis day permutations",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=41"
+      },
+      {
+        "label": "Permutations preserved in Nuboer’s notes",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=42"
+      },
+      {
+        "label": "Nuboer collection references",
+        "href": "https://www.cs.ru.nl/bachelors-theses/2013/Joost_Rijneveld___4048911___How_the_Dutch_broke_the_Japanese_Blue_Code_in_the_late_1930s.pdf#page=54"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/26%20001007153",
+        "extent": "One distinct serial. Full source file has 66 transcribed positions, including two missing-sign marks.",
+        "cipher": "Opening transcription is Fu I Ni Ra Chi Ru Ni Ni Ko A Su Ya. The raw file SHA-256 is 7c0f5524d0650b41eb829d21c97d3b8ad178e56987f2ea197b8dc7b375af7337."
+      },
+      "prior_art": {
+        "decode": "Exact serial and series title comparison with the repo catalogue and leads yielded no comparable record.",
+        "tomokiyo": "Indexed searches for the serial in the cryptologic literature and public cipher catalogs showed no substantive reading.",
+        "lasry": "No matching solution for this exact serial was located.",
+        "edition": "Rijneveld’s teaching and research archive preserves the cipher text and 64 base-code group transcripts used for frequency counts. No exact serial match was present in those companion filenames. Nuboer’s full 1977 archival notes and U.S. naval intercept holdings were not inspected.",
+        "literature": "Rijneveld’s thesis section 6.8 describes the July 1936 corpus, available daily permutations, and an incomplete vocabulary. The U.S. Blue Book identification is proposed in section 9. Relative confidence in that broader identification does not establish a reading for this intercept."
+      },
+      "key_check": "The July 1936 grid is known. Table 6.20 lists recovered permutations for 1, 2, 3 and 5 July. Table 6.21 publishes Nuboer’s retained permutations for 8, 9 and 14 July. Neither table provides the 7 July permutation. A partial four-kana base code is known, without a matching full-key test for this target. I applied the seven published July permutations and their inverse orientations to this transcript under the exact July grid. None yielded a connected sequence of checksum-valid or companion-vocabulary code groups. See published_permutation_checks.json and published_permutation_checks.md in this sweep.",
+      "duplicates": "Compared all 38 ciphertext filenames and 64 code-group companion filenames. 001007153 occurs once among the ciphertext files and never as a companion filename. The four parts of a different message, 307202231, occur on 2 July and do not overlap. Section 3.2 parses this 001007153 serial as part-position zero, day 07; all seven proposed serials have distinct serials and different transcribed bodies.",
+      "searches": [
+        {
+          "query": "001007153; Nuboer and Rijneveld cipher corpus; 7 July 1936 permutation and reading",
+          "result": "Only the source collection supplied the specific cipher text. No matching daily permutation or complete reading was located."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

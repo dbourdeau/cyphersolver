@@ -1,0 +1,87 @@
+[
+  {
+    "year": 1904,
+    "date": "7 July 1904",
+    "title": "Josef Filip von Thun-Hohenstein to the head of the Moravská Ostrava police, 7 July 1904",
+    "correspondents": "Josef Filip Count von Thun-Hohenstein, Silesian provincial president, to the head of the Moravská Ostrava police directorate",
+    "place": "Opava (Troppau) to Moravská Ostrava (Mährisch Ostrau)",
+    "language": "German",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Zemský archiv v Opavě, Policejní ředitelství Moravská Ostrava fonds, sign. 5971, kart. 116",
+    "folio_note": "One telegram, 52 numeric triplets and four clear German words across seven lines. The reverse carries docketing.",
+    "cls": "C",
+    "status": "Open. The repository identifies the message content as unknown and describes the absence of a period codebook in the fonds. Both sides are available as facsimiles.",
+    "why": "An incoming Austro-Hungarian provincial administration telegram, with a longer numeric message than the surviving 1915 example from the same police fonds.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Short codebook-style payload with several repeated groups and four clear words. The 1915 crib shares eight tentatively transcribed values covering 12 positions at most under direct reuse.",
+    "verify": "Review the fronts and reverses in the official exhibition and the manual transcription in the research notes. Search for contemporary provincial codebooks or outgoing dispatch registers in Opava and related police records in Brno and Prague.",
+    "source": "Zemský archiv v Opavě, Počtete si? Exhibition facsimiles, PDF pp. 51–54. Irena Moravcová interviewed by Novinky and iDNES in October and November 2025.",
+    "links": [
+      {
+        "label": "Official archive exhibition, 1904 ciphertext front",
+        "href": "https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=51"
+      },
+      {
+        "label": "Official archive exhibition, 1904 reverse and codebook note",
+        "href": "https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=52"
+      },
+      {
+        "label": "Official archive exhibition, 1915 sibling ciphertext",
+        "href": "https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=53"
+      },
+      {
+        "label": "Official archive exhibition, 1915 sibling German reading",
+        "href": "https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=54"
+      },
+      {
+        "label": "Archivist interview in iDNES",
+        "href": "https://www.idnes.cz/ostrava/zpravy/opava-archivari-policejni-telegramy-rakousko-uhersko-patrani.A251120_092602_ostrava-zpravy_jog"
+      },
+      {
+        "label": "Archivist interview in Novinky",
+        "href": "https://www.novinky.cz/clanek/veda-skoly-telegram-odeslany-policii-za-cisare-pana-nejde-precist-archivari-nerozlousknou-sifru-40546597"
+      }
+    ],
+    "seen": "image",
+    "access": "online",
+    "counted": true,
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "facsimile",
+        "where": "https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=51",
+        "extent": "One telegram, 52 numeric triplets and four clear German words across seven lines. The reverse carries docketing.",
+        "cipher": "The original has densely written rows of three-digit groups, separated in places by the four clear words und, morgens, nach and ersuche. The reverse has administrative annotations and lacks a connected reading. The complete 52-group transcription and the 1915 crib comparison are recorded in TRANSCRIPTIONS.md in the source sweep folder."
+      },
+      "prior_art": {
+        "decode": "No exact hit surfaced in indexed DECODE searches by sender, destination and archival reference.",
+        "tomokiyo": "No exact hit surfaced in Cryptiana searches for the sender, Opava or Moravská Ostrava and the date.",
+        "lasry": "No exact hit surfaced in historical cryptology and Lasry searches by sender, 1904 date, police archive and shelfmark.",
+        "edition": "The official exhibition labels the 1904 content unknown and explains that the period codebook is absent from the fonds. Its 1915 sister item carries a separate full German reading of another dispatch. The two original facsimiles and both reverse sides were checked.",
+        "literature": "The October and November 2025 archivist interviews independently locate the exact telegram and report no decipherment for it. Searches by date, reference, opening triplets, and Czech and English solution terms yielded no later reading."
+      },
+      "key_check": "No contemporary codebook identified. Manual transcription of sign. 1159, kart. 163 finds 28 triplets for about 19 written words, with no aligned key. The two fronts share eight values at 12 of 52 positions and the pairs 836 607 and 266 178. Under a minimum-one-group-per-word model, only 488 supports the repeated 1915 und anchor. It is absent in 1904. Conditional 193 as reis- yields one isolated tentative stem before 013 586. No connected 1904 reading results, and at least 40 groups are outside the crib even if all shared values map unchanged.",
+      "duplicates": "No exact witness, date in context, or sender-recipient alias surfaced in catalogue, leads, or research. The earlier Opava archive sweep skipped nineteenth- and twentieth-century inventory results. The archive describes the 7 May 1915 telegram under separate shelfmark 1159, kart. 163 and the reverse records its different message.",
+      "searches": [
+        {
+          "query": "Opava 1904 telegraph cipher solved 5971 Lasry Thun Hohenstein police code",
+          "result": "Archive exhibition and current catalogues were checked. No indexed exact decipherment was located."
+        },
+        {
+          "query": "šifra telegram 1904 Ostrava 2026 rozluštěna 5971 Josef Thun šifra",
+          "result": "Results located the archive's still-unknown case and interviews. No later reading found."
+        },
+        {
+          "query": "003 586 027 909 1904 telegram cipher Ostrava solved",
+          "result": "No exact published reading surfaced."
+        }
+      ]
+    },
+    "needs_archive_scan": "no"
+  }
+]
