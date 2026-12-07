@@ -252,7 +252,7 @@ What it says (group numbers as in `transcriptions/figures_reconciled.txt`):
 - Confirmed as transcribed: 349, 505, 674, 44, 535, 448, 666, 286, 101, 325, 461. So the five groups with no table value
   (101, 535, 44, 505, 461) are not misreadings: the values are missing from the tables.
 
-Andrew incorporated both revised figures in the transcription after this report. The November blind test continues to compare its two frozen inputs. Its result remains 111/112. The November statistical input is preserved in `results/validation_2026-11-17.tsv`. The updated validation table maps 96 positions and leaves 16 unread.
+Andrew incorporated both revised figures in the transcription after this report. The November blind test continues to compare its two frozen inputs. Its result remains 111/112. The November statistical input is preserved in `results/validation_2026-11-17.tsv`. The updated validation table maps 96 positions and leaves 16 unread. The full statistical test on these 96 positions scores −2.107 per letter. The best fit on shuffled ciphertext scores −1.953, so the test remains underdetermined. The November score of −2.125 belongs to its original 95 positions.
 
 The December French reading has four marked emendations. The word counter treated *l’en* as two words and counts *la* as one. The strict count therefore moves from 48/70 to 48/69 while the number of securely read words stays 48. Paragraph 1 changes from 20/30 to 20/29, and paragraph 2 stays at 28/40.
 
