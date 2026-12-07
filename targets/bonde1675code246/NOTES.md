@@ -226,13 +226,54 @@ What this does not change: the class of this target (`in progress`, read in part
 the letter is still read from the period gloss (Dudout). A new reading of 113 right (and so a full-letter read share) needs
 113R L19-L33 transcribed and the whole letter cut into words.
 
+## Cross-check of the System 2 key against the draft key (issue #1311, Brice Dudout, 7 Dec 2026)
+
+Brice Dudout (`bdudout`, with AI agents) compared, on issue #1311 (comment of 7 Dec 2026), this folder's draft key
+(`key/key.tsv`, PR #647, 14 Nov 2026, rebuilt only from the period gloss of 113R-114L, before the +10/+9 shift was known)
+number by number with Viktor Kvant's `contributor_kvant/nyckel_sys2.tsv`. He reports: 101 numbers are in both tables and
+**83 give the same letter** (counting w = v and a-ring, a-umlaut, o-umlaut as a/o); three of the differences are doubled
+consonants, 216, 224 and 246 (the draft has a single l, n or t where Viktor has ll, nn, tt), so Viktor's values are the
+better ones; seven fall in the special vowels 161-169 (161, 164, 165, 166, 167, 168, 169), where both tables are thin; the
+others are 30 (t/s), 36 (l/y), 54 (i/k), 56 (k/z), 104 (v/k), 105 (a/l), 212 (i/tt) and 220 (g/mm), probably slips of the
+draft key, which reached only 0.65 resubstitution. He reads this as some independent support for the +10/+9 structure
+(credit for it is Viktor Kvant's): two tables built by different methods from overlapping material agree on about four
+numbers in five.
+
+Recomputed here from the two files on 7 Dec 2026: 120 draft values, 103 System 2 values, 101 shared. 84 agree under the
+same folding (w = v, all of a-ring/a-umlaut as a, o-umlaut as o); the one count that moves is 168, where the draft has o and
+System 2 has a-umlaut, which Brice counts as a difference and the folding here counts as the same. The 17 other
+differences are those he lists (30, 36, 54, 56, 104, 105, 161, 164, 165, 166, 167, 169, 212, 216, 220, 224, 246). So his
+83 of 101 (82%) stands, within that one cell. This is a fit between two keys, not a new reading: the draft key was built
+from the same pages, so the agreement is partly shared ground, and it does not change the class of this target (read in
+part), the 70-of-128 sure-word count, or the read share.
+
+He also states that he holds a transcription of 113 right L19-L33 (301 groups, two blind passes and an arbiter), frozen on
+14 Nov 2026 as his held-out portion and never decoded, and offers to add it to the target. It has not been received here.
+If it is added it gives the held-out test this target lacks (see Remaining gaps) and should be decoded once with the
+System 2 table, unchanged, before anyone looks at the result against the gloss. `docs/` has no page for this target.
+
+## Escalation
+
+- [ ] siblings: not done for this code; the neighbouring leaves 107-112 were looked at under `bonde1676` (see its Escalation), and
+  other letters of the volume in this second code were not searched for.
+- [x] clear-pages: the chancery's ink gloss on 113 right and 114 left is the period decipherment and was used as the source
+  of the draft key and of the reading of the first half.
+- [x] known-keys: Viktor Kvant's System 2 table applied to two independent transcriptions of 114 left (5 Dec 2026), and
+  compared with the draft key by Brice Dudout and here (7 Dec 2026, above). No other key of this code is known.
+- [ ] print: not searched for this code beyond what was searched for `bonde1676` (Prior art above).
+- [ ] key-rebuild: the draft key was rebuilt from the gloss (resubstitution 0.66, stuck); no rebuild from the System 2 table
+  and the gloss together was made here.
+- [ ] retry: 113 right L19-L33 not transcribed here; the System 2 table has had no held-out test of our own.
+
 ## Remaining gaps
 
 - Gloss G21-G33 of 113 right and 114 left lines 1-4: read only in part (illegible in places for our readers); a careful
-  palaeographic reading of these lines would give the second half of the letter.
-- The scattered holes of G01-G20 (listed in the reading).
+  palaeographic reading of these lines would give the second half of the letter. No larger image was looked for, so no outside blocker is claimed.
+- The scattered holes of G01-G20 (listed in the reading); no outside blocker is claimed.
 - The draft key is untested; 113 right L19-L33 are kept aside for one test. Resubstitution is stuck near 0.66 with
-  the present gloss reading (Fable's key included); a better reading of G21-G33 would help more than a new key.
-- The block table and the doubled-letter cells (Fable's hypotheses) are unchecked against new text.
+  the present gloss reading (Fable's key included); a better reading of G21-G33 would help more than a new key. No outside
+  blocker: Brice Dudout has offered a transcription of 113R L19-L33 (issue #1311, 7 Dec 2026), not yet received.
+- The block table and the doubled-letter cells (Fable's hypotheses) are unchecked against new text; the System 2 table and
+  the 7 Dec 2026 cross-check favour System 2's ll, nn, tt at 216, 224, 246.
 - The recipient (Hoghusen?) is open. The gloss date is probably 18, not settled (the cipher's 18/28 dates the letter; see The date).
 - 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; 113 right L19-L33 not yet transcribed, so the table has no held-out test of our own
