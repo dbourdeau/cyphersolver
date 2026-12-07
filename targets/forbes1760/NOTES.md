@@ -20,5 +20,26 @@ A strict **two-row Polish alphabetical reciprocal involution** (`X <-> Y`, `37` 
 - **Frozen Pre-Holdout FreeTSA Proof (`verification/*`, `PRE_HOLDOUT_SHA256SUMS.txt*` — 100% untouched byte-for-byte):** `222` Holdout tokens (`L16..L22`), `lex = 0.3704` vs best of `9,999` controls `0.1852` (`z = 11.55`, `0 / 9,999`, `VALIDATED`; `tools/holdout/check.py`: `result: valid`).
 - **Official `docs/_validate.py` (`pl-1790`, human edition `validation.tsv`):** `score = -2.897`, `verdict: pass` (`--control`: non-pass).
 
-## Remaining Gaps
-- Graphical polyphony on `d` (`s/n`) and genuine scribal slips/omissions remain `[?raw]` under the single-value key and the 19 Nov 2026 rule.
+## Remaining gaps
+
+- 49 of 144 cipher words are holes (`[?raw]`) under the strict verbatim-lexicon count (`word_audit.tsv`): scribal slips and omissions (`oficowie`, `niepłcą`, `płcic`, `słby`, `wytrgować`, `potncyi`, `kossystncyą`, `eskort`, `czkaią`, `kaliskn`, `hetmasze`, `proriący`, ...) and words the lexicon lacks; most are readable by sense (`kaliskn` = Kaliski, `hetmasze` = hetmasie) but under the 19 Nov rule they are corrected or probable, not sure - blocker: no-key-material; no second copy of the letter or printed edition is known to compare the slips against
+- Graphical polyphony of the cursive `d` (`s`, `n`, `m` in different words), kept single-valued (`d -> s`) in `key.tsv`; the contributor's review settled it word by word, not by a rule - blocker: illegible; four scans only (szukajwarchiwach unit 6537648), no better image online
+- Date of the letter: heading `H01` reads `6 [torn] ada`, month torn; the contributor's October/November comes from the content (Branicki's death 9 Oct 1771, Ogiński's defeat 23 Sept) - blocker: needs-physical-access; only the original in Łódź could show the torn edge
+- Signs `[symbol]` after `5` (`L16`) and after `po` (`L07`), a currency or abbreviation sign read as `fl.` and ducats from context only - blocker: illegible; one occurrence each, no better image
+- Page 1 (clear Polish opening letter) and page 3 (French address) transcribed by the contributor's model and not reviewed here; they are clear text, not part of the cipher count - blocker: needs-physical-access; checked only against the same four scans
+
+## Escalation
+
+- [x] siblings: the catalogue vetting of 3 Nov 2026 found no sibling record (known.py on Forbes and Wessel, DECODE harvest, Tomokiyo, Lasry); other units of fonds 592 (Bartoszewicz) were not opened here
+- [x] clear-pages: page 1 (clear letter, which warns that two similar letters mean a different one each time) and page 3 (address) read; neither is a decipherment
+- [x] known-keys: no key is held for the Wessel circle (vetting 3 Nov 2026); the contributor's other Polish and Este targets (`hpbk1896`, `ruggieri1543`) are different systems
+- [x] print: Pułaski, Teki Teodora Wessla (1909) and Konopczyński searched by the contributor and at vetting: no reading of this letter printed; Ugorowicz's inventory of the fonds not read
+- [x] key-rebuild: complete reciprocal key (37 signs, 0 open) built from the Training lines and extended on the whole letter (`key_v1.tsv` to `key.tsv`)
+- [x] retry: the holes were retried in the 4x second pass (`v2`) and the contributor's sign-by-sign review (`transcription_human.txt`, 685 sign corrections); the review was made after the decode of the holdout lines was seen, so the 66.0% is not a blind figure
+
+## Transcription doubts
+
+- cursive `d` (`L01`, `L04`, `L09`, `L12`, `L13`, `L15`, `L18`) - read: `ś`/`s` or `n`/`m` by word; checked: image, decode, transcription (blind `v1`, `v2`, human edition differ on these signs, `v1_to_v2_diff.tsv`); the writer's own page 1 warning about two lookalike letters; unsettled where the word is a hole
+- `l_bar` against `z`, `g` against `a_og`, `ls_e` against `ls_u`, `w_dbl` (`L03`, `L07`, `L13`, `L16`, `L17`) - read: `k`/`ż`, `x`, `e`, `u`, `w` as in `key.tsv`; checked: image, decode, transcription (4x crops by the contributor, human review of 2026-12-07); the maintainer has not seen the scans
+- cancelled long-s in `Wisły` (`L20`) - read: `ł`/`s` as `wisły`; checked: image, decode; contributor's review only
+- the 685 sign changes from `transcription_v1.txt` to `transcription_human.txt` - read: as in the human edition; checked: image, decode, transcription; made after the holdout decode was seen, so the human edition is not a test of the key
