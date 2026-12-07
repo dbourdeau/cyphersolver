@@ -88439,7 +88439,7 @@
    "year": 1468,
    "date": "13 Oct 1468",
    "title": "Louis XI to Galeazzo Maria Sforza, duke of Milan, from Péronne: fourteen lines of cipher 'dont la clef n'a pu être retrouvée'",
-   "correspondents": "Louis XI, king of France -> Galeazzo Maria Sforza, duke of Milan (countersigned Albertus)",
+   "correspondents": "Louis XI, king of France → Galeazzo Maria Sforza, duke of Milan. Written and countersigned by Albertus Magelot (Alberto Magalotti), according to Sickel, p. 151 n. 1.",
    "place": "Péronne",
    "language": "Italian",
    "region": "France",
@@ -88453,11 +88453,27 @@
    "solvability": 4,
    "difficulty": 2,
    "score_note": "Milanese chancery keys for France of 1463-70 survive (BnF italien 1591-1593 'Traduzioni', see research/venice_milan_print); 14 lines is enough for a nomenclator fit.",
-   "verify": "Find the copy in ASMi Sforzesco Potenze Estere Francia 1468 (cart. 535/536?) and check for a filed 'Traduzione'; read Sickel's printing for the cipher lines.",
+   "verify": "Locate the Italian letter of 13 October 1468 and any associated decipherment in ASMi, Sforzesco, Potenze Estere, Francia, starting with b. 535 (October–December 1468). A Magalotti item dated 14 October is cited at b. 535, c. 1. The cipher letter’s own folio remains unverified. Distinguish the French letter of the same date about Magalotti. If the cipher is found, compare its signs with the two later decipherments cited under b. 538, one at c. 218.",
    "links": [
     {
      "href": "https://archive.org/details/louis-lettres-de-louis-xi-roi-de-france-v-3",
      "label": "Lettres de Louis XI, vol. III (archive.org OCR)"
+    },
+    {
+     "href": "https://archive.org/details/BulletinDeLaSocieteDeLHistoireDeFrance1853/page/n354/mode/2up",
+     "label": "Sickel, 1854, pp. 151–152"
+    },
+    {
+     "href": "https://archiviodistatomilano.cultura.gov.it/fileadmin/risorse/Patrimonio_archivistico/Fondi_e_Inventari/Visconteo-Sforzesco__1183-1593_/Carteggio_Visconteo_Sforzesco-Potenze_Estere.pdf#page=12",
+     "label": "ASMi Potenze Estere inventory, Francia 534–536"
+    },
+    {
+     "href": "https://www.treccani.it/enciclopedia/alberto-magalotti_(Dizionario-Biografico)/",
+     "label": "Dizionario Biografico degli Italiani, Alberto Magalotti, archival references"
+    },
+    {
+     "href": "https://catalogue.bnf.fr/ark:/12148/cb34080354b",
+     "label": "BnF catalogue, Mandrot/Samaran four-volume date coverage"
     }
    ],
    "source": "wave16 printed sweep: Lettres de Louis XI (archive.org OCR, all volumes on archive.org grepped)",
@@ -88477,10 +88493,10 @@
      "decode": "known.py (DECODE dumps and ledgers) for Louis XI, Galeazzo Maria Sforza, Péronne on 16 Nov 2026: no DECODE record and nothing in the repo before this sweep",
      "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm fetched 15 Nov 2026 and searched for Louis XI, Galeazzo Maria Sforza, Péronne: no match for this letter",
      "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list) fetched 15 Nov 2026 and searched for Louis XI, Galeazzo Maria Sforza, Péronne: no match for this letter",
-     "edition": "Printed only in part: Vaesen and Charavay give the clear text and say the key was not found; Sickel's earlier printing in the Bulletin de la Société de l'histoire de France was not opened. The Calendar of State Papers Milan (British History Online, grepped) does not calendar it.",
+     "edition": "Printed only in part: Vaesen and Charavay give the clear text and say the key was not found; Sickel's earlier printing in the Bulletin de la Société de l'histoire de France was not opened. The Calendar of State Papers Milan (British History Online, grepped) does not calendar it. Follow-up: Théodore Sickel, “Deux lettres de Louis XI sur l’entrevue de Péronne,” Bulletin de la Société de l’histoire de France (1854), pp. 151–152, reproduces the clear Italian text, then explicitly omits the fourteen cipher lines. Page 152 n. 2 distinguishes a same-day French letter about Magelot. The BnF catalogue lists the final Mandrot/Samaran volume as covering 1465–1466.",
      "literature": "One web search 16 Nov 2026 (Louis XI Péronne 13 octobre 1468 chiffre, lot description) found no decipherment. Not searched: Cerioni on the Sforza cipher chancery, the Mandrot and Samaran Dépêches des ambassadeurs milanais."
     },
-    "key_check": "Milanese chancery keys for France of the 1460s survive in BnF italien 1591-1593 (the Traduzioni; see research/venice_milan_print); not tested against this letter, whose cipher lines are not printed.",
+    "key_check": "Milanese chancery keys for France of the 1460s survive in BnF italien 1591-1593 (the Traduzioni; see research/venice_milan_print); not tested against this letter, whose cipher lines are not printed. The archival bibliography in the Dizionario Biografico degli Italiani entry for Alberto Magalotti cites two later decipherments under Francia 538, one at c. 218. The texts, signs and key relationship need comparison with the October 1468 original.",
     "duplicates": "known.py 'Perone', 'Péronne', 'Sickel', 'Louis XI' (16 Nov 2026): no catalogue entry or lead for this letter; the 1468 Milanese envoys' items in the repo are other letters.",
     "verdict": "open"
    },
