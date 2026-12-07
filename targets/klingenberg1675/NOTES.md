@@ -247,3 +247,7 @@ for the key is his.
   left to the key's owner. No value is proposed here.
 - Human review on the image (17 Nov 2026, `HUMAN_REVIEW_2026-11-17.md`): three K/X/x groups and two controls (both right).
   On 10 April the first hooked saltire is X (o), the second K (s); counts unchanged.
+- The reading of 30 March (`texts/1675-03-30_klingenberg_reading.md`) gives the clear text of the copybook and the
+  decoded cipher words in sentences; the 16 decode slips are marked `{word}` (probable) and listed with their decode, the
+  16 holes stay in place (`[n]`, `<x>`). `docs/_check_reading.py`: 0.552, marginal (was 0.27 in the first layout, which
+  mixed decode and intended word in one token). Counts unchanged.
