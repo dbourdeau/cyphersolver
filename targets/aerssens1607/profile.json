@@ -120,8 +120,8 @@
   "attack": "known plaintext",
   "human_role": "Brice Dudout chose the volume, set the rules (separate transcriptions of cipher and gloss, a pre-registered single measurement on a page kept out of the key, RFC 3161 timestamp before the measurement) and answered a shape-review sheet of 16 doubtful signs with 3 known-answer controls (all passed). AI agents transcribed, aligned, built the key, measured, read and wrote up. No person has read the reading.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout: transcriptions, EM alignment, key table, measurement, reading, translation, write-up",
-   "Claude Fable 5.2 by API (one run): independent proposals for the rare nomenclator codes and the two-series structure, not read by a person (dudout/nomenclator_model_proposals.tsv)"
+   "Claude agents (Anthropic), run by Brice Dudout: transcriptions, EM alignment, key table, measurement, reading, translation, write-up",
+   "A Claude model by API (one run): independent proposals for the rare nomenclator codes and the two-series structure, not read by a person (dudout/nomenclator_model_proposals.tsv)"
   ],
   "first_date": "2026-12-07",
   "last_date": "2026-12-07"
