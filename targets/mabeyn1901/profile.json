@@ -158,13 +158,19 @@
    "kind": "transcription",
    "what": "Stage 09 full 12-sheet (591/591 groups) sign-by-sign human paleographic review by impossiblebearclaw (84 digit fixes -> transcription_human.txt, 0 zeros): Ed.1 forward rho=+0.9255, Ed.2 OOS unseen Holdout rho=-0.8185 (p=0.0001), Base-9 Holdout precision 33/43 (76.7%), z=10.64, Class-A decode 410/591 (69.4%).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review of PR 1450: checked holdout RESULT_v1.json (verdict NOT VALIDATED, score 0.1317 < bar 0.1922), key.tsv provenance (147 codes from holdout sheets, 252 single-occurrence anchors), coverage composition; set status in progress and recorded gaps, escalation and doubts.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Recovered canonical zero-free Base-9 codebook entries and cyclic planetary page-shift laws from 8 Training sheets, validated blind on 4 Quarantined Holdout sheets, and verified sign-by-sign across all 12 sheets by impossiblebearclaw.",
+  "method_basis": "Recovered canonical zero-free Base-9 codebook entries and cyclic planetary page-shift laws from 8 Training sheets, validated blind on 4 Quarantined Holdout sheets, and verified sign-by-sign across all 12 sheets by impossiblebearclaw. Maintainer review: only the frozen v1 test is held-out (verdict NOT VALIDATED against its own bar, z=7.68 vs shuffled controls); the Base-9 key and its figures are post-hoc, 252 of 410 decoded tokens rest on single-occurrence codes and 151 are 1-2 letter particles.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -230,6 +236,24 @@
    "passage": "All 12 telegram scans (HPBK 542, 551, 560, 563, 565, 568, 569, 579, 581, 600, 656, 660; all 591 five-digit groups)",
    "result": "corrected",
    "note": "Full 12-sheet sign-by-sign human paleographic review applying 84 digit corrections over Base-9 v2 (transcription_human.txt, v2_to_human_diff.tsv), resolving 4 gloss separations (69292=فر, E2_15562=نه, E2_36964=سبب, E2_58531=دفع) and documenting 3 clerk self-overwrites."
-  }
+  },
+  "gaps": [
+   {
+    "item": "181 of 591 code groups unread (word_audit.tsv status hole)",
+    "blocker": "open-codes",
+    "detail": "no gloss beside them"
+   },
+   {
+    "item": "6 codes open in key.tsv",
+    "blocker": "open-codes",
+    "detail": "conflicting glosses"
+   },
+   {
+    "item": "HPBK 660, 563, 569 bare Edition 1 sheets",
+    "blocker": "open-codes",
+    "detail": "no interlinear gloss; key from other sheets only"
+   }
+  ],
+  "codes_open": 187
  }
 }
