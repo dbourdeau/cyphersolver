@@ -49,6 +49,27 @@ The reading text is full, with its doubt marks, but no word has been counted as 
 the target is not classed as read. After that count the page can be written (entry 840 is the catalogue row; it would be
 removed on read). The contributor's "first full reading" is his candidate wording, not adopted.
 
+## Contributor's recount and a second pass (issue #1386, 7 Dec 2026, round 20; his figures, not re-run)
+
+After our "recorded" comment Craig Vander Galien posted a sure-word count over the Italian edition's own word divisions (clear opening
+and docket excluded; each word touching a contested sign, a supplied letter or an unparsed passage counted as a hole; some divisions
+on p. 3 provisional): 2,537 cipher words, 2,331 sure, 64 probable, 52 restored, 90 unresolved, **91.88%**. A second pass over all 206
+holes then promoted twenty words to sure (three contested signs, *Mirandola* p04 L06, *armassero* p07 L10 and *mura* p13 L17, were
+confirmed by an independent blind re-reading of the PARES images "that agreed with the ink"; the rest by code values attested
+elsewhere in the memorandum or in the 1548 Figueroa letter): 2,351 of 2,537, **92.67%**. A standalone comma had been counted as a
+word, so the first figure is 2,330 of 2,536, still 91.88%. He states that even if every remaining contested sign were resolved the
+share would be 94.32%, and that the rest sits in damaged passages or once-only codes; he leaves it read in part. Date and author, as
+he words them: probably delivered 21 January 1552, attributed to Ferrante Gonzaga or his chancery, for Charles V (docket; Mahdia
+taken 1550; the Parma-Mirandola war 1551-52; Eraso at Genoa on 19 January 1552; Charles V's letter of 11 January); the copy is
+unsigned.
+
+Here: recorded, not recomputed (his word divisions and ledger of holes are in his repository, not in this folder; the PARES images
+are not reachable from the review environment). It is the first sure-word count this target has, so the "no count" line under *What
+stays open* is superseded: by his count the memorandum is **read in part, 92.67% sure**, under 0.95, and the profile class stays "not
+read" until the count is re-derived here from files we hold (decision for the maintainer: adopt his count as the measured share or
+wait for a replay). The dating and the attribution to Gonzaga remain his candidates. Remaining gaps unchanged; add: a replay of the
+word count from his `1552_italian.md` - blocker: not-attempted.
+
 ## Remaining gaps
 
 - Word division and a sure/probable/hole count of the Italian reading text - blocker: no-key-material (word division is the editor's; the edition marks 93 uncertain signs and 46 contested positions but gives no sure-word share)
