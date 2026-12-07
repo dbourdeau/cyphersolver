@@ -12,13 +12,13 @@ Brice Dudout identified two further cipher letters in Penn Ms. Coll. 637 during 
 Proposed Italian in physical line order, with inferred word breaks, upper case for place names and modern u/v distinction. Brackets mark consequential uncertainties. The machine output below preserves the underlying values, including the isolated g.
 
     con mostrare che
-    p[e/u]r le nove si hano per vere facilmente Fran[?]esi potrian presto
+    p[e/u]r le nove si hano per vere facilmente Franzesi potrian presto
     esere cavati nel qual caso po pensare como se trovaria
     facendo questo et molte altre ragioni et per moverlo
     piu ch’io li dicesi che dandose via queste doe cita
     ne potea [?] pensare de dare a li soi se no Sena [g] Luca
 
-The speaker argues that, if the reports prove true, the French could soon be driven out. He asks his interlocutor to consider his position in that event. Giving away the two cities would leave him to consider what he could give his own people. Siena and Lucca follow. The French identification is a restoration, and the sign between Siena and Lucca does not give a secure conjunction. Modena and Reggio are named in the separate 21 January dispatch.
+The speaker argues that, if the reports prove true, the French could soon be driven out. He asks his interlocutor to consider his position in that event. Giving away the two cities would leave him to consider what he could give his own people. Siena and Lucca follow. The January 7 letter now confirms the z in Franzesi. The sign between Siena and Lucca still lacks a secure reading. [Comparison with the Strozzi names](january7/README.md) Modena and Reggio are named in the separate 21 January dispatch.
 
 ## How to check the transfer
 
