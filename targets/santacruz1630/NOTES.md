@@ -1,6 +1,6 @@
 # Philip IV to the Marquis of Santa Cruz, governor of Milan, Madrid, 6 December 1630 (catalogue 725)
 
-Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 92.0% of the cipher words by the sure-words rule, measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted).
+Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 90.2% of the cipher words sure (1,057 of 1,172; 92.0% if the 21 probable words are counted, which the 19 Nov rule does not), measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for
 https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630 (not yet online: GitHub account suspended at the time of writing).
@@ -205,7 +205,7 @@ Three of the eleven corrections were seen on the image but not tested blind. `de
 | corrected copy, `key_K6A.tsv` only | 1,172 | 1,009 (86.1%) | 1,030 (87.9%) |
 | **this folder: corrected copy, both key files** | 1,172 | 1,057 (90.2%) | **1,078 (92.0%)** |
 
-The figure of record is the last one: 92.0% by the sure-words rule, measured on the files of this folder (`fraction_read` 0.92). It is under the 95% bar however it is counted, so the class is "read in part". The 87.9% quoted on #710 is the sure-words rule on the corrected copy without the EM additions; 1,009 words is the sure-only count of that copy (86.1%).
+The figure of record is 90.2% sure words (1,057 of 1,172; `fraction_read` 0.902). The 92.0% (1,078) counts the 21 probable `{x}` words as read, which the 19 Nov 2026 rule does not allow (a probable word is a hole); the maintainer review of 7 Dec 2026 recomputed 1,056 unmarked + 21 probable of 1,172 from `reading.md`. It is under the 95% bar however it is counted, so the class is "read in part". The 87.9% quoted on #710 is the sure-words rule on the corrected copy without the EM additions; 1,009 words is the sure-only count of that copy (86.1%).
 
 The gap to `research/reading_audit/v2_score.py` (0.885 on the #710 marked copy, 0.927 on this `reading.md`, kept as `read_share`) comes from what it counts: it adds the 69 plain-text words of the title and date, which are all read, to the denominator; it counts a capitalised restoration as read; it counts one hole per word inside a bracket of several words; and, when a file has no "## Reading" header, it also scores the conventions paragraph (this `reading.md` now has the header).
 
