@@ -646,9 +646,41 @@
     "note": "cross-check of key and transcription on PR #1227; 3 key values and 2 groups adopted",
     "date": "2026-12-04",
     "source": "PR #1227"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-07",
+    "note": "reading of page B only: word division, English translation and a count by words of s584 lines 1-17 (letter No 1; lines 2-17: 131 of 143 words sure). The key (v5), transcription, decoder and blind judging are Malcolm McBratney's; 11 groups re-checked on the image (10 agree with his freshB consensus); dudout/READING_s584_dudout.md",
+    "source": "dudout/READING_s584_dudout.md"
    }
   ],
   "notes": "AI work, not checked by a person. Class 'read in part' as ruled in #1239 (review round 6). The independent audit of PR #1227 (4 Dec 2026, after that snapshot) found that fraction_read 1.0 was key coverage, not a read share; fraction_read is now 'unknown'. The audit proposes class 'not read'; that is left for the maintainers to rule. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md. The 'matched control' in verification is the R4 control (key shuffles stratified by band), pre-registered after three controls had failed on key shuffles (R1 scorer v1 rank 4,151 / 4,098; scorer v2 1,054 / 1,049; the pre-registered R1 word-coverage control 415 / 389); under unstratified key shuffles the pooled R4 rank is 12 / 8 (per page 65/47, 85/70, 11/8, 22/14). It shows the key beats shuffles that keep each band's values, not any shuffle of its values. Page B (s584 L02-L17) is recorded as read from 6 Dec 2026 by the owner's ruling that a result above 95% is read, at the blind judge's GROUP share 337/352 = 95.74% in the fresh full pass of PR #1325 (it is a share of groups judged sense, not a share of words; no reading file with word division or translation exists for it; the judge's 11 borderline SENSE groups taken out give 326/352 = 92.6%). The other seven documents stay read in part and the target stays read in part; fraction_read stays unknown because no word count exists.",
-  "first_break": "unpublished prior"
+  "first_break": "unpublished prior",
+  "texts": [
+   {
+    "doc": "s584",
+    "label": "Ogrodzki to Psarski, Warsaw 8 Oct 1774 (No 1), ZbPop 84 scan 584, cipher lines 1-17: reading by Brice Dudout (Claude), 7 Dec 2026, on Malcolm McBratney's key v5",
+    "transcription": [
+     "dudout/tx_s584_dudout.txt"
+    ],
+    "reading": "dudout/READING_s584_dudout.md",
+    "translation": "dudout/READING_s584_dudout.md",
+    "language": "pl",
+    "state": "read in part",
+    "read_share": 0.916,
+    "cipher_words": 143,
+    "holes": 4,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-07",
+     "note": "Read as sentences: lines 1-17 of s584 make one continuous Polish passage with a French sentence inside (Durand's offer, Vergennes, Monet, Paulmy, d'Aiguillon), translated into English, with four holes marked in place (1035; 620c 388; 684 1010; 1019 79 109). Graded B: by words, page B (lines 2-17) has 131 of 143 sure (0.916), 137 with the 6 probable words (each a likely one-group clerk slip, listed with its reason); under 95 %. The blind judge's group share 337/352 (freshB) is a different measure and is not changed. Transcription by a reader who knew the key; 11 groups re-checked on the image; no person checked it."
+    },
+    "summary": "Durand, French minister at St Petersburg, offers Psarski his friendship and a recommendation in Paris; Vergennes is well disposed; Psarski should meet Monet, the King's man in Paris, accredited to d'Aiguillon and still corresponding after his fall.",
+    "note": "read_share is by words (README read bar), page B lines 2-17 only; key v5 and decode.py unchanged (--dash ignore: line-initial dashes read as line marks). The document's read status in documents[] (group share, owner's ruling of 6 Dec 2026) is not changed."
+   }
+  ]
  }
 }
