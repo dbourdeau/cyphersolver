@@ -1,0 +1,57 @@
+# Elizabeth Stuart, Queen of Bohemia, to the Electress Palatine, The Hague, 25 April 1636: a cipher letter in Riksarkivet K 85 (A0073488)
+
+Status: in progress
+
+Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/003/b/K 85 (image series A0073488; manifest
+`https://lbiiif.riksarkivet.se/arkis!A0073488/manifest`, which answers without a login), images 00076R, 00077L, 00077R; the
+address leaf 00078 reads "A Madame ma tres chere Mere Madame l'Electrice Palatine". Elizabeth Stuart, the Winter Queen, to her
+mother Louise Juliana of Nassau, dated "de la Haye ce 25 d'Auril"; the year 1636 is the contributor's, from the content (the
+surrender of Schenkenschans, Lord Arundel's passage, Banér) and was not checked against an edition. A letter in French with
+cipher passages that name persons and places. Not in the repository's catalogue, leads, targets or sweep notes (grep, 7 Dec 2026).
+No images are published here; link the Riksarkivet viewer.
+
+**Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1377, 6 Dec 2026**, with a Zenodo deposit
+(10.5281/zenodo.24899817, CC BY 4.0) holding the transcription, locked plan, figures and solver for this letter and for
+`santinelli1659`. Files as downloaded on 7 Dec 2026 are in `contributor_kvant/` (the SHA-256 lines are those that came with the
+deposit; the PDF report and the solver script are named in them but not kept here, and the solver was not run).
+
+## What the contributor reports (his figures, not re-run)
+
+Two readers, A-B ratio 0.9805, 73 cipher blocks. Mixed two-digit groups (10-33, 39-72), three special signs (x*, ^77, a lambda)
+and bare or embedded three-digit groups (122 x11, 111 x5, 121 x3, 259 x3, 216 x3, 116 x3). Blind run with a 17th-century French
+5-gram model: 3.6363 bits per character against 3.9455 +/- 0.0633 for 20 shuffled nulls, z 4.88: a signal but under the z 5 bar
+and unstable across seeds. He calls the letter honestly unsolved and underdetermined.
+
+## Checked here (own code, `replay/replay_counts.py`, output `replay/replay_counts.out`)
+
+- 78 lines, 73 cipher blocks, 37 of them bare three-digit groups (16 distinct): 122 x11, 111 x5, 121 x3, 259 x3, 155 x2, 123 x2;
+  his counts hold. 38 blocks are four or more characters long (glued figure strings).
+- Image 00077 (fresh download from the manifest): the letter, its clear French and the glued cipher blocks are as transcribed in
+  outline (first line, "cevera {10/192} que {121} auoit ..."; the postscript about "la niece de 111"). Not compared line by line.
+- Not checked: his statistics beyond the counts, the blind test and its seeds, the identification of the sender and recipient
+  against an edition of her letters, and any prior reading (DECODE, Tomokiyo, Lasry, the editions of the correspondence).
+
+## What stays open
+
+See Remaining gaps. The bare three-digit groups behave like a nomenclator for persons (122 is the subject of most of the letter);
+nothing is read. A key probably needs further letters of the same correspondence.
+
+## Remaining gaps
+
+- The key: one letter of 73 blocks, no sister letter or key sheet known - blocker: no-key-material
+- Other cipher letters of the Queen of Bohemia to her mother, or elsewhere in K 85, that could carry the same table - blocker: not-attempted
+- Prior art: editions of her correspondence, DECODE, Tomokiyo, Lasry - blocker: not-attempted
+- Transcription compared with the image only in outline - blocker: needs-physical-access
+
+## Escalation
+
+- [x] siblings: no other cipher of this correspondent in the repository.
+- [x] clear pages: the clear French around the cipher passages is transcribed; it gives context only, no plaintext of the cipher.
+- [ ] known keys: none found; no key volume checked.
+- [ ] print: editions of the Queen of Bohemia's letters not searched.
+- [ ] retry: further letters of the same hand and date range once found.
+
+## Credits
+
+Viktor Kvant (Precatio), with AI agents: discovery of the letter, transcription of three images, historical identification and the
+blind test.
