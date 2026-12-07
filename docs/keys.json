@@ -6142,6 +6142,14 @@
    "by": "NikhilAPatel with an AI model",
    "year": 1650,
    "note": "99 values rebuilt from the letter of 28 April 1650 and its contemporary decipherment in the same unit (AHNOB OSUNA, CT.13, D.6, images 5-11) and applied to the letter of 9 April 1650; 18 (m) and 44 (bu) are not attested and come from the alphabetical order. Not a held-out test. targets/grana1650/contributor_nikhilapatel/key_table.tsv."
+  },
+  {
+   "id": "k-antequera1654-osuna",
+   "label": "Antequera's number and letter syllable code, Madrid 1654: 47 signs, series of five in vowel order, letters keeping the vowel (key_table.tsv)",
+   "kind": "rebuilt here",
+   "by": "NikhilAPatel with an AI model",
+   "year": 1654,
+   "note": "47 signs built by the contributor from the letter itself (AHNOB OSUNA, CT.18, D.45(2), images 7-8): the clear Spanish around the passages gave por entendido and por recusados, the regular table did the rest; 26 signs occur once; the names 141 and 146 have no value. Not a held-out test. targets/antequera1654/contributor_nikhilapatel/key_table.tsv."
   }
  ],
  "links": [
@@ -10038,6 +10046,12 @@
    "target": "grana1650",
    "how": "rebuilt from",
    "note": "key table rebuilt from the 28 April 1650 cipher and its period decipherment; applied to the 9 April letter, read in part (15 of 163 words rest on a corrected or supplied sign)"
+  },
+  {
+   "key": "k-antequera1654-osuna",
+   "target": "antequera1654",
+   "how": "rebuilt from",
+   "note": "key table built from the letter itself by cribs from the clear Spanish; read 35 of 40 cipher words, the 5 others being the name codes 141 and 146"
   }
  ],
  "sources": [
@@ -11758,6 +11772,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-grana1650-alphabetical"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-antequera1654-osuna"
   }
  ],
  "unlinked": {
@@ -13307,6 +13325,16 @@
    "key": "k-dudout-albornoz-k1",
    "target": "grana1650",
    "note": "K1 (royal cipher of 1644-45 for Albornoz) applied to the 9 April letter agrees with the Grana key on none of its numeric groups"
+  },
+  {
+   "key": "k-dudout-albornoz-k1",
+   "target": "antequera1654",
+   "note": "K1 compared sign by sign with this table on 7 Dec 2026: 10 signs in common, 0 agree"
+  },
+  {
+   "key": "k-dudout-albornoz1648-k2",
+   "target": "antequera1654",
+   "note": "K2 compared sign by sign with this table on 7 Dec 2026: 21 signs in common, 0 agree"
   }
  ]
 }
