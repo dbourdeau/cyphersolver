@@ -130,7 +130,7 @@ Checks were made by AI sessions on cropped Riksarkivet IIIF full-resolution imag
 - [x] known-keys - Checked all three existing Höpken–Carlson targets: `targets/hopken1735` (`0/115` shared groups agree with `key.tsv`), `targets/hopken1739` (`1000–1749`), and `targets/hopken1740` (`1006–1915`); none fits Code 3, and Code 3 directly explains the unworked 2959-range code noted on `R0003637` image 482 in `targets/hopken1740/profile.json` (`Castellane = 1531 1733 1442 1034 1182`).
 - [x] print - Searched for printed editions or modern decipherments of Höpken & Carlson's 20/31 October 1740 Secret Riksdag Relation: none found. Identified the separate 2-digit cipher on `R0003582` images `282–293` as the already-printed Dec 1739 Latin Swedish–Ottoman defensive treaty (Wenck 1781, pp. 504–518).
 - [x] key-rebuild - Rebuilt the key iteratively from May 1741 (`key_frozen_1741.tsv`, 399 groups), tested blind held-out on June 1740 (`p <= 0.0020`) and Sept–Dec 1742 (`p <= 0.0020`), then rebuilt across all 12 EM glossed TSVs (10,852 aligned groups) via `scripts/build_code3_key.py` into `key_raw_em_v4.tsv` (699 entries) and curated strictly gloss-attested `key.tsv` (665 entries).
-- [x] retry - Re-decoded and polished all 9 chunks (`416R–447R`) across four key iterations (`v1`→`v4`), five independent audit passes by Claude Fable 5.2, and one independent adversarial audit by Gemini 4 Neon, achieving 0 unmarked departures across 1,177/1,177 lines and 0/70 cross-chunk guess conflicts.
+- [x] retry - Re-decoded and polished all 9 chunks (`416R–447R`) across four key iterations (`v1`→`v4`), five independent AI audit passes and one independent adversarial AI audit, achieving 0 unmarked departures across 1,177/1,177 lines and 0/70 cross-chunk guess conflicts.
 
 ## Archival disclosures, prior art, and image terms
 
@@ -140,7 +140,7 @@ Checks were made by AI sessions on cropped Riksarkivet IIIF full-resolution imag
 
 ## Independent audits
 
-Five independent audit rounds by `Claude Fable 5.2` plus one independent adversarial audit by `Gemini 4 Neon` reviewed `key.tsv`, `verify_code3.py`, `build_code3_key.py`, `marked_*.txt`, `reading_*.md`, `translation_*.md`, `about_reading_*.md`, `NOTES.md`, `profile.json`, and spot-checked crops. All critical, moderate, and minor findings were resolved and re-verified, including: splitting `NNNN000` enciphered numerals (`2134000`, `2952000`, `2283000`), removing all speculative fills at `[NNNN]` holes so nothing is supplied for any hole, fixing 12 Swedish→English mistranslations, adding `targets/hopken1735` (`0/115` shared groups agree) and `hopken1739` Relation No. 5 cross-references, fixing clear-text misreads (`neml:` ×3 on `445R`, `437R→438L` join, `440L_06 för det tredie`, `Wij` ×15 in `430–433`, `samt`, `at här uprepa`, `alla`), fixing `1069 = y` (solving `430L_06` *nöyactige svar*), dropping 7 unused EM spill-over singletons from `key.tsv`, and cleaning all `about_reading_*.md` summaries and counts. All checks were by AI sessions only; no human palaeographer has reviewed the images.
+Five independent AI audit rounds plus one independent adversarial AI audit reviewed `key.tsv`, `verify_code3.py`, `build_code3_key.py`, `marked_*.txt`, `reading_*.md`, `translation_*.md`, `about_reading_*.md`, `NOTES.md`, `profile.json`, and spot-checked crops. All critical, moderate, and minor findings were resolved and re-verified, including: splitting `NNNN000` enciphered numerals (`2134000`, `2952000`, `2283000`), removing all speculative fills at `[NNNN]` holes so nothing is supplied for any hole, fixing 12 Swedish→English mistranslations, adding `targets/hopken1735` (`0/115` shared groups agree) and `hopken1739` Relation No. 5 cross-references, fixing clear-text misreads (`neml:` ×3 on `445R`, `437R→438L` join, `440L_06 för det tredie`, `Wij` ×15 in `430–433`, `samt`, `at här uprepa`, `alla`), fixing `1069 = y` (solving `430L_06` *nöyactige svar*), dropping 7 unused EM spill-over singletons from `key.tsv`, and cleaning all `about_reading_*.md` summaries and counts. All checks were by AI sessions only; no human palaeographer has reviewed the images.
 
 ## Files and verification
 
@@ -176,5 +176,13 @@ python3 targets/hopken1740_code3/scripts/build_code3_key.py \
 
 ## Tools and credit
 
-- **Tools:** `Gemini 4 Neon` (orchestration & verification), `Claude Opus 5.5` (transcription, decoding & translation), and `Claude Fable 5.2` (independent audits). The image readings have been checked by AI sessions only.
+- **Tools:** AI sessions under the contributor's direction (orchestration and verification; transcription, decoding and translation; independent audits). The image readings have been checked by AI sessions only.
 - **Credit:** Amund S. Erichsen (`@uppla`).
+
+## Maintainer review (round 20, 7 Dec 2026)
+
+- `scripts/verify_code3.py --shuffles 500 --seed 42` re-run: every strict check PASS; both held-out tests 0/500 shuffles at or above the real score (June 1740 411/621, Sept-Dec 1742 2,859/4,293); grand total 4,614 of 5,075 rejoined cipher words verbatim (0.909), 4,510 (0.889) when the words resting on `?`-flagged digits are left out.
+- The claim that Code 3 is none of the three earlier Höpken-Carlson codes was checked: `key.tsv` agrees with `targets/hopken1739/key.tsv` on 0 of 99 common groups and with `targets/hopken1740/key.tsv` on 3 of 151. `key_frozen_1741.tsv` gives *ca-ste-ll-a-ne* for 1531 1733 1442 1034 1182, the Castellane groups noted on image 482 of R0003637 in `targets/hopken1740/profile.json`.
+- Image `R0003582_00430`, lines 1-4 of 430L, compared with `transcription_430_433.txt`: the groups agree. The rest of the 10,441 groups were not compared with the images here.
+- Class: read in part (0.909 or 0.889, under 0.95), grade B. The AI tool names and versions the contributor listed were replaced by a generic description in `NOTES.md` and `profile.json`; `conditions.attack` was changed from "archive decipherment" to "known plaintext" (the key came from glossed pages of the same code, none of this document). No `outcome.validation` is recorded: the contributor's held-out tests stand in for it, and `python docs/_validate.py` has not been run here.
+- Catalogue 1771 is a whole 568-image volume and 2244 a second one; this target reads 63 page sides of 1771.
