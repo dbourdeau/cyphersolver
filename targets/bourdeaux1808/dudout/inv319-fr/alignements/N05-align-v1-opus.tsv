@@ -1,0 +1,594 @@
+pos	page	ligne	code	valeur	confiance	note
+1	0537R	L01	592~	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+2	0537R	L01	479"	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+3	0537R	L01	409"	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+4	0537R	L01	246v	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+5	0537R	L01	304v	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+6	0537R	L01	66=	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+7	0537R	L01	765+	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+8	0537R	L01	698	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+9	0537R	L01	920v	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+10	0537R	L01	687~	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+11	0537R	L01	378~	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+12	0537R	L02	553"	Monsieur	MED	préambule : 553" = Monsieur aussi en N05:112 ; « Monsieur! » de l'en-tête copié | v0: Monsieur/MED
+13	0537R	L02	860	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+14	0537R	L02	325v	NUL?	LOW	préambule : code absent du corps (sauf 409/325 sans même marque) ; nul ou en-tête chiffré | v0: ?/LOW
+15	0537R	L02	348	Le	MED	348 = le en 297 et N09 ; répété 297=le
+16	0537R	L02	678v	Manifeste	MED	
+17	0537R	L02	795~	contre	HIGH	795~ 535+ = contre (la) Suède aussi N09 219-220
+18	0537R	L02	535+	(la) Suède	HIGH	535+ aussi 466 (avec la Suède) et N09 220, 429 ; « la » sans groupe propre ; répété 466=(la) Suède
+19	0537R	L02	872+	que	MED	
+20	0537R	L02	955"	j'	MED	CONTRADICTION? répété 511=j'ai
+21	0537R	L02	51~	ai	MED	
+22	0537R	L02	9v	annon-	MED	
+23	0537R	L02	3"	-cé	MED	
+24	0537R	L03	131"	dans	HIGH	131" 270" 836~ = dans ma dépêche aussi N09 408-410 ; répété 143=dans, 197=dans, 470=dans
+25	0537R	L03	270"	ma	HIGH	
+26	0537R	L03	836~	Dépêche	HIGH	
+27	0537R	L03	822v	N.°	MED	822v 537v aussi N09 27-28 (brouillon N09 : « Impériale à ») : contradiction possible
+28	0537R	L03	537v	2	MED	cf. note 27
+29	0537R	L03	595:	? (nul/ponct.)	LOW	corrige v0 « , » : décalage, comme = 625~ 194~ comme en N09:80-81 | v0: ,/LOW
+30	0537R	L03	625~	com-	HIGH	corrige v0 « comme » : N09:80 625~=com- (H) | v0: comme/MED
+31	0537R	L03	194~	-me	HIGH	corrige v0 « de- » : N09:81 194~=-me (H) | v0: de-/LOW
+32	0537R	L03	918~	devant	MED	corrige v0 « -vant » : ~ = A-D, rang 918 entre 911 deman- et 930 dit | v0: -vant/LOW
+33	0537R	L03	303"	ê-	LOW	
+34	0537R	L03	409	-tre	LOW	
+35	0537R	L04	499	pu-	LOW	
+36	0537R	L04	261v	-bli-	LOW	répété 189=?
+37	0537R	L04	132v	-é	LOW	
+38	0537R	L04	772~	in-	LOW	
+39	0537R	L04	886~	-ces-	LOW	
+40	0537R	L04	459v	-ment	MED	459v = -ment (71, 372, 473 ; N09 33, 83) ; CONTRADICTION? répété 71=-ment, 256=-men-, 372=-ment, 473=-ment
+41	0537R	L04	560v	n'	HIGH	560v = n' aussi 369 ; répété 369=n'
+42	0537R	L04	461	a	LOW	
+43	0537R	L04	206	point	LOW	
+44	0537R	L04	357:	pa-	LOW	
+45	0537R	L04	44:	-ru	LOW	
+46	0537R	L04	305v	jusqu'	LOW	
+47	0537R	L05	114	à	LOW	
+48	0537R	L05	165v?	pré-	LOW	
+49	0537R	L05	785v?	-sent	LOW	
+50	0537R	L05	248	.	LOW	
+51	0537R	L05	542~	Cependant	HIGH	542~ = Cependant aussi 180 ; répété 180=Cependant
+52	0537R	L05	257v	les	HIGH	257v = les aussi 342 ; répété 342=les
+53	0537R	L05	142"	dé-	MED	
+54	0537R	L05	84	-mon-	MED	
+55	0537R	L05	112:	-stra-	MED	112: aussi 288 (arbi-trai-) ; CONTRADICTION? répété 288=-trai-
+56	0537R	L05	257:	-tions	HIGH	257: = -tion (157 distinction, 377 approbation ; N09 369) ; CONTRADICTION? répété 157=-tion, 377=-tion
+57	0537R	L05	942"	hos-	MED	
+58	0537R	L05	76:	-tiles	MED	
+59	0537R	L06	529"	conti-	MED	
+60	0537R	L06	641~	-nu-	MED	
+61	0537R	L06	446"	-ent	HIGH	446" = finale -ent/-dent/-sent (206, 228, 356, 412, 461 ; N09 73) ; CONTRADICTION? répété 206=-dent, 228=-ent, 305=-ent, 356=-ent, 412=-sent, 461=-nent, 512=en-
+62	0537R	L06	301"	et	MED	
+63	0537R	L06	343v	l'on	HIGH	343v = l'on aussi 443 ; N09 272, 329, 387 ; répété 443=l'on
+64	0537R	L06	135	paroit	HIGH	135 = paroit aussi 567 (l'on paroit) ; répété 567=paroit
+65	0537R	L06	904~	de-	MED	904~ aussi N09 24 (« decidé »)
+66	0537R	L06	71v	-cidé	MED	CONTRADICTION? répété 289=-res
+67	0537R	L06	740"	irré-	MED	
+68	0537R	L06	984:	-vo-	MED	
+69	0537R	L06	122+	-ca-	MED	
+70	0537R	L07	442~	-ble	HIGH	442~ aussi 234 (dou-blé) ; CONTRADICTION? répété 234=-blé
+71	0537R	L07	459v	-ment	HIGH	CONTRADICTION? répété 40=-ment, 256=-men-, 372=-ment, 473=-ment
+72	0537R	L07	345v	à	MED	CONTRADICTION? répété 153=a, 557=à
+73	0537R	L07	354v	la	HIGH	354v = la (263, 414, 463, 484 ; N09 353) ; répété 263=la, 414=la, 463=la, 484=la
+74	0537R	L07	615"	Guerre	HIGH	615" = Guerre aussi 235, 464 ; N09 218 ; répété 235=Guerre, 464=Guerre
+75	0537R	L07	924"	NUL?	LOW	entre « Guerre. » et « L'Ambassadeur » : 2 groupes sans clair (924", 170v) ; ponctuation/nul ? | v0: ?/LOW
+76	0537R	L07	170v	NUL?	LOW	idem 75 ; 170v reparaît en N09:359 (LOW) | v0: ?/LOW
+77	0537R	L07	950+	L'	HIGH	950+ aussi 128 (L'Ambassadeur de France) ; répété 128=L'
+78	0537R	L07	685+	Ambassadeur	MED	685+ ici, 440+ en 129
+79	0537R	L07	383~	de	MED	383~ suit « Ambassadeur » en 79, 130 et N09 204 ; répété 130=de
+80	0537R	L08	594v	Sue-	MED	
+81	0537R	L08	921v	-è-	LOW	
+82	0537R	L08	352v	-de	MED	352v = de ailleurs (syllabe) ; répété 154=de, 418=de, 483=de
+83	0537R	L08	775"	fait	MED	
+84	0537R	L08	258:	sous	MED	
+85	0537R	L08	342~	main	MED	
+86	0537R	L08	425~	des	MED	CONTRADICTION? répété 182=s'
+87	0537R	L08	438"	pré-	MED	CONTRADICTION? répété 430=éloi-
+88	0537R	L08	46"	-pa-	LOW	
+89	0537R	L08	118v	-ratifs	LOW	CONTRADICTION? répété 362=-té
+90	0537R	L08	497:	pour	MED	
+91	0537R	L09	242:	partir	MED	
+92	0537R	L09	349:	Il	MED	
+93	0537R	L09	662v	se	MED	
+94	0537R	L09	930~	dit	HIGH	930~ = dit aussi 444 ; répété 444=dit
+95	0537R	L09	300+	malade	MED	
+96	0537R	L09	269v	et	HIGH	269v = et aussi 379 ; répété 379=et
+97	0537R	L09	733"	ne	HIGH	733" = ne aussi 294, 547 ; répété 294=ne, 547=ne
+98	0537R	L09	210	pa-	HIGH	210 = par- aussi 270 (par-viendra) ; N09 299 ; CONTRADICTION? répété 270=par-
+99	0537R	L09	610:	-rut	MED	
+100	0537R	L09	368	pas	HIGH	368 ; N09 61-63 « 236 739 368 » = pour ne pas
+101	0537R	L09	865	samedi	MED	
+102	0537R	L10	95v	dernier	MED	
+103	0537R	L10	576"	à	MED	576" = à aussi 523, 575 ; répété 523=à, 575=à
+104	0537R	L10	47	une	HIGH	47 = une (194, 345, 495) ; répété 194=une, 345=une, 495=une
+105	0537R	L10	243"	Fê-	MED	
+106	0537R	L10	118"	-te	LOW	répété 498=?
+107	0537R	L10	449~	bril-	LOW	
+108	0537R	L10	40~	-lan-	LOW	
+109	0537R	L10	158~	-te	LOW	
+110	0537R	L10	425"	que	HIGH	425" = que (186, 384, 462, 490, 510 ; N09) ; répété 165=-que, 186=que, 384=que, 462=que, 490=que, 510=que
+111	0537R	L10	90"	donna	HIGH	90" aussi 395 (donné) ; CONTRADICTION? répété 395=donné
+112	0537R	L10	553"	Monsieur	MED	553" aussi 12 ; répété 12=Monsieur
+113	0537R	L11	406v	de	MED	
+114	0537R	L11	658v	Na-	LOW	
+115	0537R	L11	302v	-risch-	LOW	
+116	0537R	L11	544~	-kin	LOW	
+117	0537R	L11	5v	à	MED	
+118	0537R	L11	662"	l'	MED	répété 304=?
+119	0537R	L11	736"	Empereur	MED	736" ici ; ailleurs l'Empereur = 99+ / 99=
+120	0537R	L11	303=	et	MED	
+121	0537R	L11	2v	à	MED	
+122	0537R	L11	115v	la	LOW	115v = de en 214, 434 ; CONTRADICTION? répété 214=de, 434=de
+123	0537R	L11	203~	Fa-	LOW	
+124	0537R	L11	155v	-mille	LOW	
+125	0537R	L12	548"	Impé-	LOW	
+126	0537R	L12	391"	-riale	LOW	répété 292=?
+127	0537R	L12	949~	.	LOW	
+128	0537R	L12	950+	L'	HIGH	répété 77=L'
+129	0537R	L12	440+	Ambassadeur	MED	440+ (N09 203 « l'Amb.r ») 
+130	0537R	L12	383~	de	MED	répété 79=de
+131	0537R	L12	128"	France	MED	
+132	0537R	L12	223v	au contraire	LOW	« au contraire , jouit » pour 2 groupes : découpage incertain
+133	0537R	L12	523:	jouit	LOW	CONTRADICTION? répété 322=-duits
+134	0537R	L12	583"	de	MED	583" = de aussi N09 233
+135	0537R	L12	122"	la	HIGH	122" = la aussi 334, 398 ; répété 334=la, 398=la
+136	0537R	L13	307	plus	HIGH	307 = plus aussi 210 ; N09 121 ; répété 210=plus
+137	0537R	L13	700"	haute	MED	
+138	0537R	L13	473"	faveur	MED	
+139	0537R	L13	545"	Il	LOW	545" aussi 191, 291 sans valeur stable ; répété 191=?, 291=?
+140	0537R	L13	284v	est	HIGH	284v = est aussi 244 ; N09 107 ; répété 244=est
+141	0537R	L13	291~	ad-	MED	
+142	0537R	L13	390v	-mis	MED	
+143	0537R	L13	131"	dans	HIGH	répété 24=dans, 197=dans, 470=dans
+144	0537R	L13	116"	l'	HIGH	116" = l' aussi 309, 390 ; répété 309=l', 390=l'
+145	0537R	L13	142v	in-	MED	
+146	0537R	L13	285v	-timi-	MED	CONTRADICTION? répété 468=impo-
+147	0537R	L14	73v	-té	MED	
+148	0537R	L14	21=	de	MED	21= aussi 176 ; répété 176=de
+149	0537R	L14	99=	l'Empereur	MED	99= (≠ 99+ de 397)
+150	0537R	L14	247+	Il	MED	
+151	0537R	L14	814v	n'	MED	
+152	0537R	L14	751v	ÿ	MED	
+153	0537R	L14	345v	a	MED	CONTRADICTION? répété 72=à, 557=à
+154	0537R	L14	352v	de	HIGH	352v = de (418, 483) ; répété 82=-de, 418=de, 483=de
+155	0537R	L14	84"	dis-	HIGH	84" 274" 257: = distinction aussi N09 367-369
+156	0537R	L14	274"	-tinc-	HIGH	
+157	0537R	L14	257:	-tion	HIGH	CONTRADICTION? répété 56=-tions, 377=-tion
+158	0537R	L14	351:	que	HIGH	351: = que aussi 442 ; N09 328 ; répété 442=que
+159	0537R	L15	236	pour	HIGH	236 = pour aussi 578 ; N09 61 ; répété 578=pour
+160	0537R	L15	589v	lui	MED	
+161	0537R	L15	966v	et	MED	
+162	0537R	L15	265:	tout	MED	
+163	0537R	L15	289v	in-	MED	
+164	0537R	L15	76"	-di-	MED	
+165	0537R	L15	425"	-que	MED	425" (que) employé comme syllabe ; répété 110=que, 186=que, 384=que, 462=que, 490=que, 510=que
+166	0537R	L15	663"	que	MED	663" = que aussi N09 271
+167	0537R	L15	324+	sa	MED	
+168	0537R	L15	655:	Majesté	MED	655: aussi N09 26 (sa Maj:)
+169	0537R	L16	211"	Impériale	MED	
+170	0537R	L16	677~	a	MED	
+171	0537R	L16	578~	embras-	MED	
+172	0537R	L16	104	-sé	MED	
+173	0537R	L16	438v	sincèrement	MED	
+174	0537R	L16	424v	le	MED	424v = le aussi 507 (le langage) ; répété 507=le
+175	0537R	L16	974	Système	HIGH	974 = Système aussi 364 ; N09 88 ; répété 364=Système
+176	0537R	L16	21=	de	MED	répété 148=de
+177	0537R	L16	738+	la	MED	
+178	0537R	L16	34=	France	MED	
+179	0537R	L16	891=	.	LOW	
+180	0538L	L01	542~	Cependant	HIGH	répété 51=Cependant
+181	0538L	L01	429~	il	MED	
+182	0538L	L01	425~	s'	MED	CONTRADICTION? répété 86=des
+183	0538L	L01	290"	en	MED	
+184	0538L	L01	319"	faut	MED	
+185	0538L	L01	517~	bien	MED	
+186	0538L	L01	425"	que	HIGH	répété 110=que, 165=-que, 384=que, 462=que, 490=que, 510=que
+187	0538L	L01	199"	les	MED	
+188	0538L	L01	164v	Gens	MED	
+189	0538L	L01	261v	?	LOW	189-191 : 3 groupes sans équivalent net entre « les Gens » et « qui » (192) ; répété 36=-bli-
+190	0538L	L01	143"	?	LOW	
+191	0538L	L01	545"	?	LOW	répété 139=Il, 291=?
+192	0538L	L02	416	qui	HIGH	416 = qui (236, 341, 354, 366 ; N09 ×4) ; répété 236=qui, 341=qui, 354=qui, 366=qui
+193	0538L	L02	8	ont	HIGH	
+194	0538L	L02	47	une	HIGH	répété 104=une, 345=une, 495=une
+195	0538L	L02	768"	grande	HIGH	
+196	0538L	L02	68v	influence	HIGH	
+197	0538L	L02	131"	dans	HIGH	répété 24=dans, 143=dans, 470=dans
+198	0538L	L02	345"	ce	MED	
+199	0538L	L02	285	Païs	MED	
+200	0538L	L02	441	parce que	MED	un seul groupe pour 2 mots (ou décalage d'un cran en 198-200)
+201	0538L	L02	29v	leurs	HIGH	29v 220v = leur interêt aussi N09 93-94 ; CONTRADICTION? répété 239=leurs, 247=leur
+202	0538L	L02	220v	interets	HIGH	
+203	0538L	L02	970"	se	HIGH	970" = se aussi 476 ; N09 294 ; CONTRADICTION? répété 476=se, 574=-posé
+204	0538L	L03	553~	con-	HIGH	553~ = con- aussi N09 310
+205	0538L	L03	326"	-fon-	MED	
+206	0538L	L03	446"	-dent	HIGH	CONTRADICTION? répété 61=-ent, 228=-ent, 305=-ent, 356=-ent, 412=-sent, 461=-nent, 512=en-
+207	0538L	L03	322~	avec	HIGH	322~ = avec aussi 261, 465 ; N09 235, 365 ; répété 261=avec, 465=avec
+208	0538L	L03	467~	ceux	HIGH	467~ aussi 250 (ceux-ci) ; répété 250=ceux-
+209	0538L	L03	115~	des	MED	
+210	0538L	L03	307	plus	HIGH	répété 136=plus
+211	0538L	L03	487	puis-	MED	
+212	0538L	L03	711	-sants	MED	
+213	0538L	L03	648	seigneurs	MED	
+214	0538L	L03	115v	de	MED	CONTRADICTION? répété 122=la, 434=de
+215	0538L	L03	277	la	HIGH	277 = la aussi N09 57, 217
+216	0538L	L04	799~	Cour	MED	799~ aussi N09 137 (à la Cour)
+217	0538L	L04	167"	?	LOW	217-219 : 3 groupes avant 956v ; 167" = « dont » selon brouillon N09 403
+218	0538L	L04	208v	?	LOW	208v = Ils ailleurs (293, 319, 409) : contradiction si lu « ils » ici ; répété 293=Ils, 319=ils, 409=Ils
+219	0538L	L04	28"	?	LOW	
+220	0538L	L04	956v	dont / où	LOW	956v = où en 474 ; ici le clair porte {dont} interlinéaire ; CONTRADICTION? répété 474=où
+221	0538L	L04	256v	décou-	LOW	
+222	0538L	L04	180v	-lent	LOW	
+223	0538L	L04	324	les	LOW	324 aussi 375 (-pro-) : instable ; CONTRADICTION? répété 375=-pro-
+224	0538L	L04	507:	pro-	LOW	
+225	0538L	L04	600:	-duits	LOW	
+226	0538L	L04	599:	,	LOW	
+227	0538L	L05	58:	soy-	MED	
+228	0538L	L05	446"	-ent	HIGH	CONTRADICTION? répété 61=-ent, 206=-dent, 305=-ent, 356=-ent, 412=-sent, 461=-nent, 512=en-
+229	0538L	L05	558	satis-	MED	
+230	0538L	L05	996"	-faits	MED	
+231	0538L	L05	577"	de	MED	
+232	0538L	L05	94v	la	HIGH	94v = la aussi 358 ; répété 358=la
+233	0538L	L05	170"	dou-	MED	
+234	0538L	L05	442~	-blé	HIGH	CONTRADICTION? répété 70=-ble
+235	0538L	L05	615"	Guerre	HIGH	répété 74=Guerre, 464=Guerre
+236	0538L	L05	416	qui	HIGH	répété 192=qui, 341=qui, 354=qui, 366=qui
+237	0538L	L05	383:	va	HIGH	
+238	0538L	L06	410:	augmenter	HIGH	410: aussi N09 64 (ne pas augmenter)
+239	0538L	L06	29v	leurs	HIGH	29v = leur (201, 247 ; N09 93, 114, 421) ; CONTRADICTION? répété 201=leurs, 247=leur
+240	0538L	L06	288"	embar-	MED	
+241	0538L	L06	589	-ras	MED	
+242	0538L	L06	861	.	LOW	
+243	0538L	L06	708	Il	MED	
+244	0538L	L06	284v	est	HIGH	répété 140=est
+245	0538L	L06	2"	difficile	MED	
+246	0538L	L06	58"	de	HIGH	58" = de aussi 308, 339 ; répété 308=de, 339=de
+247	0538L	L06	29v	leur	HIGH	CONTRADICTION? répété 201=leurs, 239=leurs
+248	0538L	L06	298	persuader	MED	
+249	0538L	L06	491	que	HIGH	491 = que aussi 296 ; répété 296=que
+250	0538L	L07	467~	ceux-	HIGH	répété 208=ceux
+251	0538L	L07	700~	-ci	MED	
+252	0538L	L07	424~	ne	MED	
+253	0538L	L07	882	seront	MED	
+254	0538L	L07	184	que	MED	
+255	0538L	L07	393v	mo-	HIGH	393v = mo- aussi 472 (mo-ment) ; répété 472=mo-
+256	0538L	L07	459v	-men-	HIGH	459v = -ment ; CONTRADICTION? répété 40=-ment, 71=-ment, 372=-ment, 473=-ment
+257	0538L	L07	385~	-an-	MED	385~ = syllabe « an » : Gr|an|ds, mar|qu|an|ts, momen|t|an|és, persévér|an|ce, Rom|an|zoff (5 occ. cohérentes) ; corrige v0 -ta- | v0: -ta-/MED
+258	0538L	L07	544"	-nés	MED	
+259	0538L	L07	531"	et	MED	531" aussi 447 ; N09 161 ; CONTRADICTION? répété 447=et, 497=-sette
+260	0538L	L07	195~	qu'	MED	CONTRADICTION? répété 393=a
+261	0538L	L08	322~	avec	HIGH	répété 207=avec, 465=avec
+262	0538L	L08	135"	de	MED	
+263	0538L	L08	354v	la	HIGH	répété 73=la, 414=la, 463=la, 484=la
+264	0538L	L08	219	per-	MED	
+265	0538L	L08	645	-sé-	MED	645 aussi 544 (sé-jour) ; répété 544=sé-
+266	0538L	L08	626:	-vé-	MED	
+267	0538L	L08	385~	-an-	MED	385~ = syllabe « an » : Gr|an|ds, mar|qu|an|ts, momen|t|an|és, persévér|an|ce, Rom|an|zoff (5 occ. cohérentes) ; corrige v0 -ran- | v0: -ran-/MED
+268	0538L	L08	574~	-ce	MED	
+269	0538L	L08	266v	l'on	HIGH	266v = l'on (475, 491, 566 ; N09 293, 308) ; répété 475=l'on, 491=l'on, 566=l'on
+270	0538L	L08	210	par-	HIGH	CONTRADICTION? répété 98=pa-
+271	0538L	L08	824:	-vien-	MED	
+272	0538L	L09	17"	-dra	MED	
+273	0538L	L09	805~	à	HIGH	805~ = à aussi 357 ; répété 357=à
+274	0538L	L09	557"	forcer	MED	
+275	0538L	L09	663+	l'An-	MED	
+276	0538L	L09	418+	-gleterre	MED	418+ aussi N09 247 (Escadre Angloise)
+277	0538L	L09	61~	à	MED	
+278	0538L	L09	147"	adop-	LOW	CONTRADICTION? répété 480=des
+279	0538L	L09	245	-ter?	LOW	245 lu « prix » en 533 ; zone adop-ter décalée ? | v0: -ter/LOW
+280	0538L	L09	662	des	LOW	
+281	0538L	L09	501:	prin-	LOW	
+282	0538L	L09	293	-cipes	LOW	
+283	0538L	L09	503v	de	LOW	
+284	0538L	L10	567v	Navi-	LOW	
+285	0538L	L10	474v	-gation	LOW	
+286	0538L	L10	84~	moins	LOW	CONTRADICTION? répété 560=Quant
+287	0538L	L10	592~	arbi-	LOW	CONTRADICTION? répété 1=?, 360=-bi-
+288	0538L	L10	112:	-trai-	MED	112: aussi 55 (-stra-) ; CONTRADICTION? répété 55=-stra-
+289	0538L	L10	71v	-res	LOW	CONTRADICTION? répété 66=-cidé
+290	0538L	L10	452"	.	LOW	
+291	0538L	L10	545"	?	LOW	290-292 : surplus avant « Ils » (293) ; répété 139=Il, 191=?
+292	0538L	L10	391"	?	LOW	répété 126=-riale
+293	0538L	L10	208v	Ils	HIGH	208v = Ils aussi 319, 409 ; répété 218=?, 319=ils, 409=Ils
+294	0538L	L10	733"?	ne	HIGH	répété 97=ne, 547=ne
+295	0538L	L10	726	sentent	MED	
+296	0538L	L11	491	que	HIGH	répété 249=que
+297	0538L	L11	348	le	HIGH	348 = le ; N09 149, 333 ; répété 15=Le
+298	0538L	L11	600v	mal	HIGH	600v = mal- aussi N09 354 (Malveuillance)
+299	0538L	L11	165	pré-	MED	
+300	0538L	L11	785	-sent	MED	CONTRADICTION? répété 348=-chaine
+301	0538L	L11	568	se	MED	
+302	0538L	L11	302	plai-	MED	
+303	0538L	L11	973"	-gn-	LOW	
+304	0538L	L11	662"	?	LOW	répété 118=l'
+305	0538L	L11	446"	-ent	MED	CONTRADICTION? répété 61=-ent, 206=-dent, 228=-ent, 356=-ent, 412=-sent, 461=-nent, 512=en-
+306	0538L	L11	377:	uni-	MED	
+307	0538L	L11	212"	-quement	HIGH	212" = -ment aussi 518 (généra-lement) ; CONTRADICTION? répété 518=-lement
+308	0538L	L12	58"	de	HIGH	répété 246=de, 339=de
+309	0538L	L12	116"	l'	HIGH	répété 144=l', 390=l'
+310	0538L	L12	884~	inac-?	LOW	884~ en zone D de ~ : « inac- » hors section ; 884 sans marque = à | v0: inac-/MED
+311	0538L	L12	366~	-tion?	LOW	366~ ; découpe de « inaction » sur 4 groupes (310-313) non résolue | v0: -tion/MED
+312	0538L	L12	352~	?	LOW	corrige v0 pres- : 352~ section ~ (A-D) incompatible avec pres- ; reste de « l'inaction » ? | v0: pres-/MED
+313	0538L	L12	731~	?	LOW	corrige v0 -qu' : 731~ ; reste de « l'inaction » ? | v0: -qu'/MED
+314	0538L	L12	472	pres-	MED	corrige v0 ab- : 472 sans marque = P (entre 450 permet- et 476 Prince, 487 puis-) | v0: ab-/MED
+315	0538L	L12	414	-qu'	MED	corrige v0 -so- : 414 = que en N09:153 | v0: -so-/MED
+316	0538L	L12	288~	absolu-	MED	corrige v0 -lue : 288~ = absolu- en N09:82 (absolu-ment), section ~ A | v0: -lue/MED
+317	0538L	L12	43	dans?	LOW	43 = d' 3x (H) : contradiction ; peut-être « d' » ou décalage | v0: dans/LOW
+318	0538L	L12	175v	laquelle	MED	
+319	0538L	L12	208v	ils	HIGH	répété 218=?, 293=Ils, 409=Ils
+320	0538L	L13	216:	sont	MED	
+321	0538L	L13	594	re-	MED	
+322	0538L	L13	523:	-duits	MED	CONTRADICTION? répété 133=jouit
+323	0538L	L13	654	et	HIGH	654 = et aussi 459 ; N09 307 ; répété 459=et
+324	0538L	L13	739	ne	HIGH	739 = ne aussi N09 62 ; répété 433=?
+325	0538L	L13	404"	forment	MED	
+326	0538L	L13	651~	d'	HIGH	651~ = d' aussi 336 ; répété 336=d'
+327	0538L	L13	91~	au-	MED	
+328	0538L	L13	192:	-tre	MED	
+329	0538L	L13	678:	voeu	MED	
+330	0538L	L13	813:	,	LOW	
+331	0538L	L14	50+	que	MED	
+332	0538L	L14	662:	de	MED	
+333	0538L	L14	833:	voir	MED	
+334	0538L	L14	122"	la	HIGH	répété 135=la, 398=la
+335	0538L	L14	217"	fin	HIGH	
+336	0538L	L14	651~	d'	HIGH	répété 326=d'
+337	0538L	L14	278"	un	HIGH	278" = un aussi 471 ; N09 291 ; répété 471=un
+338	0538L	L14	532"	état	HIGH	
+339	0538L	L14	58"	de	HIGH	répété 246=de, 308=de
+340	0538L	L14	470~	choses	HIGH	
+341	0538L	L14	416	qui	HIGH	répété 192=qui, 236=qui, 354=qui, 366=qui
+342	0538L	L15	257v	les	HIGH	répété 52=les
+343	0538L	L15	382v	ménace	HIGH	382v aussi 493 (menacé) ; CONTRADICTION? répété 493=menacé
+344	0538L	L15	43	d'	HIGH	43 47 = d'une aussi 494-495 ; CONTRADICTION? répété 317=dans, 494=d', 555=d'
+345	0538L	L15	47	une	HIGH	répété 104=une, 194=une, 495=une
+346	0538L	L15	705	ruine	MED	
+347	0538L	L15	172	pro-	MED	172 aussi 417 (prochaine) : ici 172 785, là 513: 172 ; CONTRADICTION? répété 417=prochaine
+348	0538L	L15	785	-chaine	LOW	CONTRADICTION? répété 300=-sent
+349	0538L	L15	631	Il	MED	
+350	0538L	L15	732	en	MED	
+351	0538L	L15	429	?	LOW	surplus entre « Il en » et « est » ; répété 482=-tres
+352	0538L	L15	300"	est	HIGH	300" = est aussi 492 ; N09 18, 423 ; répété 492=est
+353	0538L	L16	145v	peu	MED	
+354	0538L	L16	416	qui	HIGH	répété 192=qui, 236=qui, 341=qui, 366=qui
+355	0538L	L16	649~	croÿ-	HIGH	
+356	0538L	L16	446"	-ent	HIGH	CONTRADICTION? répété 61=-ent, 206=-dent, 228=-ent, 305=-ent, 412=-sent, 461=-nent, 512=en-
+357	0538L	L16	805~	à	HIGH	répété 273=à
+358	0538L	L16	94v	la	HIGH	répété 232=la
+359	0538L	L16	147:	Sta-	MED	
+360	0538L	L16	592~	-bi-	MED	CONTRADICTION? répété 1=?, 287=arbi-
+361	0538L	L16	106v	-li-	MED	
+362	0538L	L16	118v	-té	MED	CONTRADICTION? répété 89=-ratifs
+363	0538L	L16	175"	du	MED	
+364	0538L	L17	974	Système	HIGH	répété 175=Système
+365	0538L	L17	214~	actuel	MED	
+366	0538L	L17	416	qui	HIGH	répété 192=qui, 236=qui, 341=qui, 354=qui
+367	0538L	L17	802	selon	MED	
+368	0538L	L17	538"	eux	MED	
+369	0538L	L17	560v	n'	HIGH	répété 41=n'
+370	0538L	L17	827v	a	MED	
+371	0538L	L17	99v	nulle-	MED	
+372	0538L	L17	459v	-ment	HIGH	CONTRADICTION? répété 40=-ment, 71=-ment, 256=-men-, 473=-ment
+373	0538L	L17	659~	l'	MED	659~ aussi 387 (l') ; répété 387=l'
+374	0538L	L18	388~	ap-	MED	
+375	0538L	L18	324	-pro-	MED	CONTRADICTION? répété 223=les
+376	0538L	L18	175~	-ba-	MED	
+377	0538L	L18	257:	-tion	HIGH	CONTRADICTION? répété 56=-tions, 157=-tion
+378	0538L	L18	826"	générale	HIGH	826" aussi 499 (générale), 517 (généra-lement) ; CONTRADICTION? répété 499=générale, 517=généra-
+379	0538L	L18	269v	et	HIGH	répété 96=et
+380	0538L	L18	733v	ne	MED	733v (≠ 733" = ne)
+381	0538L	L18	934~	doit	HIGH	934~ = doit aussi 449, 535 ; répété 449=doit, 535=doit
+382	0538L	L18	380"	être	MED	
+383	0538L	L18	486~	consideré	MED	
+384	0540R	L01	425"	que	HIGH	répété 110=que, 165=-que, 186=que, 462=que, 490=que, 510=que
+385	0540R	L01	549~	comme	MED	
+386	0540R	L01	194~	?	LOW	194~ sans valeur stable (31, 445) ; CONTRADICTION? répété 31=de-, 445=mé-
+387	0540R	L01	659~	l'	MED	répété 373=l'
+388	0540R	L01	512"	effet	MED	
+389	0540R	L01	980~	de	MED	
+390	0540R	L01	116"	l'	HIGH	répété 144=l', 309=l'
+391	0540R	L01	723"	humeur	MED	
+392	0540R	L01	383"	qu'	MED	
+393	0540R	L01	195~	a	MED	CONTRADICTION? répété 260=qu'
+394	0540R	L01	37~	?	LOW	37~ = « à » dans N09 (92, 362) : ordre « a [à] donné » ?
+395	0540R	L01	90"	donné	HIGH	CONTRADICTION? répété 111=donna
+396	0540R	L02	882~	à	LOW	
+397	0540R	L02	99+	l'Empereur	HIGH	99+ = l'Empereur aussi N09 162, 341, 439
+398	0540R	L02	122"	la	HIGH	répété 135=la, 334=la
+399	0540R	L02	633~	Con-	MED	
+400	0540R	L02	465:	-duite	MED	
+401	0540R	L02	540:	de	MED	
+402	0540R	L02	743+	la	LOW	
+403	0540R	L02	420+	Cour	LOW	
+404	0540R	L02	40:	de	LOW	
+405	0540R	L02	325v	Londres	LOW	325v aussi 14 (préambule) ; répété 14=?
+406	0540R	L02	520:	dans	LOW	
+407	0540R	L02	445:	ce dernier temps	LOW	un seul groupe pour 3 mots : découpage incertain 402-407
+408	0540R	L03	459:	.	LOW	459: aussi 425, avant une nouvelle proposition ; répété 425=,
+409	0540R	L03	208v	Ils	HIGH	répété 218=?, 293=Ils, 319=ils
+410	0540R	L03	315	pré-	HIGH	
+411	0540R	L03	159"	-di-	HIGH	159" = di- aussi 496 (di-sette) ; répété 496=di-
+412	0540R	L03	446"	-sent	HIGH	CONTRADICTION? répété 61=-ent, 206=-dent, 228=-ent, 305=-ent, 356=-ent, 461=-nent, 512=en-
+413	0540R	L03	610v	même	MED	
+414	0540R	L03	354v	la	HIGH	répété 73=la, 263=la, 463=la, 484=la
+415	0540R	L03	547~	chute	MED	
+416	0540R	L03	513:	très	MED	
+417	0540R	L03	172	prochaine	MED	172 aussi 347 ; CONTRADICTION? répété 347=pro-
+418	0540R	L03	352v	de	HIGH	répété 82=-de, 154=de, 483=de
+419	0540R	L04	553v	Monsieur	HIGH	553v 188 195 … 379+ 508: = M.r de Romanzoff aussi N09 34-39
+420	0540R	L04	188	de	HIGH	
+421	0540R	L04	195	Ro-	HIGH	
+422	0540R	L04	385~	-an-	HIGH	385~ = syllabe « an » : Gr|an|ds, mar|qu|an|ts, momen|t|an|és, persévér|an|ce, Rom|an|zoff (5 occ. cohérentes) ; corrige v0 -man- | v0: -man-/HIGH
+423	0540R	L04	379+	-zo-	HIGH	
+424	0540R	L04	508:	-ff	HIGH	
+425	0540R	L04	459:	,	LOW	459: aussi 408 ; répété 408=.
+426	0540R	L04	48:	le	LOW	48: = le aussi 532 ; répété 532=le
+427	0540R	L04	694	retour	LOW	
+428	0540R	L04	507v	,	LOW	
+429	0540R	L04	994v	non	LOW	
+430	0540R	L05	438"	éloi-	LOW	CONTRADICTION? répété 87=pré-
+431	0540R	L05	759v	-gné	LOW	
+432	0540R	L05	737	,	LOW	
+433	0540R	L05	739	?	LOW	739 = ne ailleurs ; répété 324=ne
+434	0540R	L05	115v	de	LOW	115v = de aussi 214 ; CONTRADICTION? répété 122=la, 214=de
+435	0540R	L05	476v	Monsieur	MED	476v = Monsieur aussi 506 ; N09 74 (M.r) ; répété 506=Monsieur
+436	0540R	L05	935	Tol-	LOW	436-441 : Tolstoÿ (6 groupes ?)
+437	0540R	L05	584v	-stoÿ	LOW	
+438	0540R	L05	348v	?	LOW	
+439	0540R	L05	70:	?	LOW	
+440	0540R	L05	888	?	LOW	
+441	0540R	L05	45+	?	LOW	
+442	0540R	L06	351:	que	HIGH	répété 158=que
+443	0540R	L06	343v	l'on	HIGH	répété 63=l'on
+444	0540R	L06	930~	dit	HIGH	répété 94=dit
+445	0540R	L06	194~	mé-	MED	CONTRADICTION? répété 31=de-, 386=?
+446	0540R	L06	563~	-content	MED	
+447	0540R	L06	531"	et	MED	CONTRADICTION? répété 259=et, 497=-sette
+448	0540R	L06	339	qui	MED	339 (≠ 416)
+449	0540R	L06	934~	doit	HIGH	répété 381=doit, 535=doit
+450	0540R	L06	170~	avoir	HIGH	170~ = avoir aussi 553 ; répété 553=avoir
+451	0540R	L06	911~	deman-	MED	
+452	0540R	L06	61:	-dé	MED	
+453	0540R	L06	665v	son	MED	
+454	0540R	L07	120	rap-	MED	
+455	0540R	L07	347~	-pel	MED	
+456	0540R	L07	590	à	MED	
+457	0540R	L07	245	différentes?	LOW	245 hors section (D en section O-S) ; contredit 533 prix | v0: différentes/MED
+458	0540R	L07	575	reprises	MED	
+459	0540R	L07	654	et	HIGH	répété 323=et
+460	0540R	L07	64:	soutien-	MED	
+461	0540R	L07	446"	-nent	HIGH	CONTRADICTION? répété 61=-ent, 206=-dent, 228=-ent, 305=-ent, 356=-ent, 412=-sent, 512=en-
+462	0540R	L07	425"	que	HIGH	répété 110=que, 165=-que, 186=que, 384=que, 490=que, 510=que
+463	0540R	L07	354v	la	HIGH	répété 73=la, 263=la, 414=la, 484=la
+464	0540R	L07	615"	Guerre	HIGH	répété 74=Guerre, 235=Guerre
+465	0540R	L08	322~	avec	HIGH	répété 207=avec, 261=avec
+466	0540R	L08	535+	(la) Suède	HIGH	répété 18=(la) Suède
+467	0540R	L08	223"	est	MED	répété 505=?
+468	0540R	L08	285v	impo-	MED	CONTRADICTION? répété 146=-timi-
+469	0540R	L08	385	-litique	MED	
+470	0540R	L08	131"	dans	HIGH	répété 24=dans, 143=dans, 197=dans
+471	0540R	L08	278"	un	HIGH	répété 337=un
+472	0540R	L08	393v	mo-	HIGH	répété 255=mo-
+473	0540R	L08	459v	-ment	HIGH	CONTRADICTION? répété 40=-ment, 71=-ment, 256=-men-, 372=-ment
+474	0540R	L08	956v	où	MED	CONTRADICTION? répété 220=dont / où
+475	0540R	L08	266v	l'on	HIGH	répété 269=l'on, 491=l'on, 566=l'on
+476	0540R	L09	970"	se	HIGH	CONTRADICTION? répété 203=se, 574=-posé
+477	0540R	L09	533	res-	HIGH	
+478	0540R	L09	572	-sent	HIGH	572 = sent aussi N09 295 (l'on se sent)
+479	0540R	L09	521"	encore	MED	521" ; 521~ en 554 (encore)
+480	0540R	L09	147"	des	MED	CONTRADICTION? répété 278=adop-
+481	0540R	L09	421	désas-	MED	
+482	0540R	L09	429	-tres	MED	répété 351=?
+483	0540R	L09	352v	de	HIGH	répété 82=-de, 154=de, 418=de
+484	0540R	L09	354v	la	HIGH	répété 73=la, 263=la, 414=la, 463=la
+485	0540R	L09	837~	der-	MED	
+486	0540R	L09	497v	-niere	MED	
+487	0540R	L10	526"	Cam-	MED	
+488	0540R	L10	688~	-pagne	MED	
+489	0540R	L10	454"	et	MED	
+490	0540R	L10	425"	que	HIGH	répété 110=que, 165=-que, 186=que, 384=que, 462=que, 510=que
+491	0540R	L10	266v	l'on	HIGH	répété 269=l'on, 475=l'on, 566=l'on
+492	0540R	L10	300"	est	HIGH	répété 352=est
+493	0540R	L10	382v	menacé	HIGH	CONTRADICTION? répété 343=ménace
+494	0540R	L10	43	d'	HIGH	CONTRADICTION? répété 317=dans, 344=d', 555=d'
+495	0540R	L10	47	une	HIGH	répété 104=une, 194=une, 345=une
+496	0540R	L10	159"	di-	HIGH	répété 411=-di-
+497	0540R	L10	531"	-sette	MED	CONTRADICTION? répété 259=et, 447=et
+498	0540R	L11	118"	?	LOW	répété 106=-te
+499	0540R	L11	826"	générale	HIGH	CONTRADICTION? répété 378=générale, 517=généra-
+500	0540R	L11	658:	en	MED	
+501	0540R	L11	454+	Russie	MED	
+502	0540R	L11	74=	Tel	LOW	
+503	0540R	L11	931=	est	LOW	
+504	0540R	L11	172:	,	LOW	
+505	0540R	L11	223"	?	LOW	répété 467=est
+506	0540R	L11	476v	Monsieur	MED	répété 435=Monsieur
+507	0540R	L11	424v	le	LOW	répété 174=le
+508	0540R	L11	250v	langa-	LOW	
+509	0540R	L12	334"	-ge	LOW	
+510	0540R	L12	425"	que	HIGH	répété 110=que, 165=-que, 186=que, 384=que, 462=que, 490=que
+511	0540R	L12	955"	j'ai	MED	CONTRADICTION? répété 20=j'
+512	0540R	L12	446"	en-	MED	CONTRADICTION? répété 61=-ent, 206=-dent, 228=-ent, 305=-ent, 356=-ent, 412=-sent, 461=-nent
+513	0540R	L12	367"	-ten-	MED	
+514	0540R	L12	867~	-du	MED	
+515	0540R	L12	96:	tenir	MED	
+516	0540R	L12	432:	?	LOW	
+517	0540R	L12	826"	généra-	MED	CONTRADICTION? répété 378=générale, 499=générale
+518	0540R	L12	212"	-lement	HIGH	CONTRADICTION? répété 307=-quement
+519	0540R	L12	563"	Je	LOW	(borne) entre parenthèses dans le clair
+520	0540R	L13	181"	me	LOW	
+521	0540R	L13	881"	bor-	LOW	
+522	0540R	L13	199v	-ne	LOW	199v = me en 548 : contradiction possible ; CONTRADICTION? répété 548=me
+523	0540R	L13	576"	à	MED	répété 103=à, 575=à
+524	0540R	L13	176v	le	LOW	
+525	0540R	L13	512	rapporter	LOW	
+526	0540R	L13	788	sans	LOW	
+527	0540R	L13	528v	me	LOW	
+528	0540R	L13	220	permettre	LOW	
+529	0540R	L13	115	de	LOW	115 = de aussi 543 ; N09 381 ; répété 543=de
+530	0540R	L13	827	reflection	LOW	
+531	0540R	L13	86:	sur	LOW	
+532	0540R	L14	48:	le	LOW	répété 426=le
+533	0540R	L14	245	prix	MED	245 sans marque = P (entre 241 prendre et 298 persuader) ; les lectures -ter (279) et différentes (457) sont hors section | v0: prix/LOW
+534	0540R	L14	494	qu'on	LOW	
+535	0540R	L14	934~	doit	HIGH	répété 381=doit, 449=doit
+536	0540R	L14	42"	ÿ	MED	
+537	0540R	L14	243~	at-	MED	
+538	0540R	L14	13:	-ta-	MED	
+539	0540R	L14	621~	-cher	MED	
+540	0540R	L14	686~	,	LOW	
+541	0540R	L14	475v	Mon	MED	
+542	0540R	L14	145	peu	HIGH	145 = peu aussi 572 ; répété 572=peu
+543	0540R	L15	115	de	HIGH	répété 529=de
+544	0540R	L15	645	sé-	MED	répété 265=-sé-
+545	0540R	L15	301v	-jour	MED	
+546	0540R	L15	880"	ici	MED	
+547	0540R	L15	733"	ne	HIGH	répété 97=ne, 294=ne
+548	0540R	L15	199v	me	MED	CONTRADICTION? répété 522=-ne
+549	0540R	L15	450	permet-	MED	
+550	0540R	L15	81~	-tant	MED	
+551	0540R	L15	154	point	MED	
+552	0540R	L15	730	d'	MED	
+553	0540R	L15	170~	avoir	HIGH	répété 450=avoir
+554	0540R	L16	521~	encore	MED	répété 588=?
+555	0540R	L16	43	d'	HIGH	CONTRADICTION? répété 317=dans, 344=d', 494=d'
+556	0540R	L16	103	opinion	MED	
+557	0540R	L16	345v	à	MED	345v = à aussi 72, 153 ; CONTRADICTION? répété 72=à, 153=a
+558	0540R	L16	619~	cet	MED	
+559	0540R	L16	359"	égard	MED	
+560	0540R	L16	84~	Quant	MED	CONTRADICTION? répété 286=moins
+561	0540R	L16	328~	à	MED	
+562	0540R	L16	250~	la	MED	
+563	0540R	L16	183	Prus-	MED	
+564	0540R	L16	274	-se	MED	
+565	0540R	L17	677+	,	LOW	
+566	0540R	L17	266v	l'on	HIGH	répété 269=l'on, 475=l'on, 491=l'on
+567	0540R	L17	135	paroit	HIGH	répété 64=paroit
+568	0540R	L17	271	l'aban-	MED	
+569	0540R	L17	287~	-don-	MED	
+570	0540R	L17	575~	-ner	MED	
+571	0540R	L17	581~	et	MED	
+572	0540R	L17	145	peu	HIGH	répété 542=peu
+573	0540R	L17	83"	dis-	MED	
+574	0540R	L17	970"	-posé	LOW	970" = se ailleurs (203, 476) : peut-être « s' » déplacé ; CONTRADICTION? répété 203=se, 476=se
+575	0540R	L17	576"	à	MED	répété 103=à, 523=à
+576	0541L	L01	893'?	s'in-	LOW	
+577	0541L	L01	143v	-teresser	LOW	
+578	0541L	L01	236	pour	HIGH	répété 159=pour
+579	0541L	L01	363"	Elle	MED	
+580	0541L	L01	468"	.	LOW	
+581	0541L	L01	792	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+582	0541L	L01	319~	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+583	0541L	L01	426v	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+584	0541L	L01	959~	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+585	0541L	L01	683+	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+586	0541L	L01	253=	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+587	0541L	L02	576	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+588	0541L	L02	521~	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+589	0541L	L02	748v	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+590	0541L	L02	362"	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+591	0541L	L02	25"	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+592	0541L	L02	816"	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
+593	0541L	L02	715	NUL?	LOW	queue : 13 groupes sans clair, aucun code partagé avec le corps sauf 521~ ; aucune marque : (donc pas « très humble ») -> nuls/remplissage probable | v0: ?/LOW
