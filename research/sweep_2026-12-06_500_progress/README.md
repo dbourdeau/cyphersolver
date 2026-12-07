@@ -1,17 +1,25 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. The current checkpoint has 183 additional entries and the goal remains active with 317 promotions remaining.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. The current checkpoint has 196 additional entries, for 2,595 total. The goal remains active with 304 promotions remaining. No pre-existing catalogue records have changed.
 
-Searches use archival originals, institutional finding aids and scholarly editions. Existing aggregate records and same-message copies are checked before admission. Reviewed downloads are deleted. Source links and descriptions are retained in the candidate records.
+Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-The new candidates are in the adjacent sweep_2026-12-06_500 folders. The main catalogue and the merge register give their assigned IDs. The retained hold files record uncertain overlaps and cases with possible parallel readings. Some admitted records use the repository's archive-access exception and still need their manuscript scans to establish precise passage lengths.
+Twenty-four additions have online ciphertext examined, comprising 17 manuscript facsimile/scan cases and seven published Madero transcriptions. The other 172 use the repository’s archive-access exception. Their source descriptions explicitly identify cipher material, but original scans are still needed to establish precise passage lengths and check annotations or accompanying plaintext. An archive-described case is not a claim of a newly proved cryptographic mystery.
 
-The root reviewed Scott's Anne Percy thesis, including all photographed body pages of Thomas Morgan's letter of 25 December 1577, TNA SP 53/10/99. Dense cipher blocks remain untranscribed in the scholarly edition. The thesis PDF and three rendered pages were deleted after review.
+The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
-The full catalogue validator passed with 2,582 entries and zero problems at this checkpoint. The next work includes Dutch Fagel correspondence, Italian prefectural and consular archives, and further South American diplomatic telegrams.
+The first checkpoint admitted 114 entries. The second added 69, reaching 183. The third adds 13, reaching 196. The full catalogue validator reports zero problems at the present checkpoint.
 
-The second checkpoint adds 69 cases beyond the first 114. The catalogue has 183 net new IDs against the baseline and no pre-existing entry changes. Seventeen additions have online cipher images examined; 166 use the archive-description exception. The complete catalogue validator reports zero problems.
+The root reviewed Scott’s Anne Percy thesis and all three photographed body pages of Thomas Morgan’s letter of 25 December 1577, TNA SP 53/10/99. Dense cipher blocks remain untranscribed in the scholarly edition. The thesis PDF and rendered pages were deleted after review.
 
-Dutch reviews covered Heeckeren inv.322 (50 frames), Van der Tocht inv.270 (204 frames) and Brasser inv.319–321 (465 frames). One Van der Tocht passage was admitted. Glossed ciphertext, matching loose decipherments and doubtful handwriting were withheld. Reviewed media was deleted.
+Dutch reviews covered Heeckeren inv. 322 (50 frames), Van der Tocht inv. 270 (204 frames) and Brasser inv. 319–321 (465 frames). One Van der Tocht passage was admitted. Glossed ciphertext, matching loose decipherments and doubtful handwriting were withheld. Reviewed media was deleted. Reede inv. 267–269 was also completed (453 frames), with no new open passage. The coverage note records its exclusions.
 
-The Belgian Audience analytic inventory was checked throughout. One Bournonville 1622 correspondence unit was admitted under the archive-access exception, with its current reference reconciled. Broad edited Philip II/Granvelle series and inconsistent old references were held. The downloaded 1,062,517-byte inventory was deleted.
+The Belgian Audience analytic inventory was checked throughout. One Bournonville 1622 correspondence unit was admitted under the archive-access exception and its current reference reconciled. Broad edited Philip II/Granvelle series and inconsistent old references were held. The downloaded 1,062,517-byte inventory was deleted.
+
+Láng’s Hungarian study was searched and the cited unread cases compared with existing research. No new promotion resulted. The 2,079,202-byte PDF was deleted. An additional Károlyi 1706 pointer remains held until its exact original or published ciphertext is obtained.
+
+The latest seven Madero witnesses have published ciphertext and an explicit scholarly statement that their family cipher remains unread. Separate same-day wires have different ciphertext payloads. The Werther/Cosío systems solved by the editor were excluded. Four further precise Italian units and Desiderio’s 1573 letter were admitted. Broad Villeroy/Cioli groups and mixed Constantinople papers remain held.
+
+A British Library entry still calling Cecil’s 11 September 1559 letter undeciphered was excluded after comparison with the 1809 Sadler edition, which prints the letter and identifies the coded amount through another message. Further work includes exact Spanish RAH inventory cases, Italian item annotations and Dutch manuscript folders.
+
+One further exact Innocenza Barberini letter was admitted, BAV Barb. lat. 10474 f. 206r, 26 February 1639. Parisi’s itemized manuscript study expressly says the decipherment named in the endorsement is absent. This is distinct from the June 1638 witness already catalogued.
