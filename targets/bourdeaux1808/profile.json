@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans of inv. 319 (5000 px), not reproduced",
     "image_quality": "good",
-    "notes": "Two blind passes by Claude Opus agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
+    "notes": "Two blind passes by Claude agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
    }
   },
   {
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans of inv. 319 (5000 px), not reproduced",
     "image_quality": "good",
-    "notes": "Two blind passes by Claude Opus agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
+    "notes": "Two blind passes by Claude agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
    }
   },
   {
@@ -105,7 +105,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans of inv. 319 (5000 px), not reproduced",
     "image_quality": "good",
-    "notes": "Two blind passes by Claude Opus agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
+    "notes": "Two blind passes by Claude agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
    }
   }
  ],
@@ -157,8 +157,8 @@
   "attack": "known plaintext",
   "human_role": "Brice Dudout chose the volume, set the rules (frozen rules, blind second passes, a held-out letter never opened before the freeze, pre-registered test with a freetsa timestamp) and authorised the model runs. AI agents transcribed, aligned, built the key, measured and wrote up. No person has checked the transcriptions or the key.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout: transcription passes, alignments, table v0, measurement, write-up",
-   "Claude Opus 5.5 via API (one request): key proposal KEY-FR-v1 with HIGH/MED/LOW classes"
+   "Claude agents (Anthropic), run by Brice Dudout: transcription passes, alignments, table v0, measurement, write-up",
+   "A Claude model via API (one request): key proposal KEY-FR-v1 with HIGH/MED/LOW classes"
   ],
   "first_date": "2026-12-05",
   "last_date": "2026-12-07"
@@ -188,7 +188,7 @@
   {
    "date": "2026-12-05",
    "kind": "key from source",
-   "what": "Claude Opus 5.5 by API on the two pairs: KEY-FR-v1, 687 codes (170 HIGH, 247 MED, 270 LOW). In-sample, HIGH+MED fell under 0.85, so the pre-registered table is HIGH only (TABLE-FR-v1-HIGH.tsv, 170 codes).",
+   "what": "A Claude model by API on the two pairs: KEY-FR-v1, 687 codes (170 HIGH, 247 MED, 270 LOW). In-sample, HIGH+MED fell under 0.85, so the pre-registered table is HIGH only (TABLE-FR-v1-HIGH.tsv, 170 codes).",
    "result": "worked"
   },
   {
@@ -205,10 +205,16 @@
    "kind": "literature search",
    "what": "catalogue.json, leads.json, targets, PRs and issues of the repository: nothing on inv. 319.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review (round 20): replayed the frozen held-out measurement (python3 -I mesure_fr.py ...): score 0.8889, 72 decoded words, best of 200 controls 0.3934, gap 0.4954; the pre-registration, table and script hashes match; the freetsa reply carries digest 4f788ce0... and 5 Dec 2026 10:05:36 GMT (signature chain not verified); the freeze files for the cipher, the clear copy, the rules and the training pairs all check. Class corrected to not read: the validated HIGH key decodes 72 of 282 words and builds no sentences; a text entry for N 10 added as decoded, not read. Not checked: the images and every transcription.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "already solved",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Each cipher letter has its period clear copy bound after it. Code values were aligned from two pairs (N° 5, N° 9) and classed HIGH/MED/LOW; the 170 HIGH codes were validated by one pre-registered held-out test on N° 10 (0.889 on 72 decoded words).",
@@ -234,7 +240,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Cipher pages transcribed, key rebuilt, test pre-registered and measured, by Claude agents (Opus 5.5, including one API request) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 319, not reproduced.",
+    "note": "Cipher pages transcribed, key rebuilt, test pre-registered and measured, by Claude agents (including one API request) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 319, not reproduced.",
     "date": "2026-12-07"
    }
   ],
@@ -249,6 +255,19 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image or derivative in the repository. Clear copies of the period are given as transcriptions (dudout/inv319-fr/clairs/). Key licence CC BY 4.0."
+  "notes": "No image or derivative in the repository. Clear copies of the period are given as transcriptions (dudout/inv319-fr/clairs/). Key licence CC BY 4.0.",
+  "texts": [
+   {
+    "doc": "na-20108-319-n10-0557",
+    "label": "N° 10, St Petersburg, 11 March 1808 (held-out letter, cipher 0557R-0558L)",
+    "transcription": "dudout/inv319-fr/transcriptions/L319-0557-chiffre.txt",
+    "decryption": "dudout/L319-0557-decode-HIGH.txt",
+    "contemporary": "dudout/inv319-fr/clairs/L319-0557-clair.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Taking of Helsingfors, the campaign against Sweden in Finland, dearth in Livonia, the departure of the Mecklenburg envoy baron von Lützow for Paris and the meeting of the two Emperors (summary of the clear copy; the HIGH key itself decodes 72 of its 282 words and builds no sentences).",
+    "note": "The letter is known from its period clear copy. The validated HIGH codes decode 72 of the 282 clear words; no reading by the key is claimed."
+   }
+  ]
  }
 }
