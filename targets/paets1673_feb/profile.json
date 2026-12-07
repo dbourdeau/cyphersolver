@@ -26,8 +26,8 @@
         "partial": true
       },
       "length": {
-        "tokens": 603,
-        "distinct": 62,
+        "tokens": 711,
+        "distinct": 57,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_1673-02-01.txt"
@@ -36,29 +36,27 @@
         "by": "llm from images",
         "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0029, 0030, 0031 (2000 px high-resolution crops)",
         "image_quality": "good",
-        "notes": "114 numeric runs across 5 pages; independently blind-verified by a separate AI session on 7 fresh crops (VERIFY.md). One minor 3-digit disagreement (136 vs 156 at 30L-23) and 8 minor encipherer slips are documented in NOTES.md."
+        "notes": "112 numeric runs in transcription_1673-02-01.txt (711 code groups, counted by the maintainer from the file; the contributor's VERIFY.md counts 114 runs, including a catchword at the foot of 0030R that the transcription does not carry). Blind second pass by a separate AI session on 7 fresh crops (VERIFY.md). One 3-digit disagreement (136 vs 156 at 30L-23) and 8 encipherer slips are in NOTES.md. No human has checked the scans."
       }
     }
   ],
   "system": {
     "types": [
-      "homophonic",
+      "monoalphabetic",
       "nomenclator"
     ],
-    "summary": "Three-alphabet numeric substitution (Alphabet 1: 10-32 shifted; Alphabet 2: 33-55 forward; Alphabet 3: 56-77 reversed, switched by section) plus a 3-digit nomenclator (136-404).",
+    "summary": "Three monoalphabetic numeric letter alphabets, used in turn by section (Alphabet 1: 10-32, shifted; Alphabet 2: 33-55, forward; Alphabet 3: 56-77, reversed; Alphabet 1 not tested in this folder), plus 3-digit nomenclator codes (136-404). No homophones within a section.",
     "symbol_kind": "digits",
     "digit_groups": {
-      "width": "1-3",
+      "width": "2-3",
       "separation": "commas"
     },
-    "distinct_symbols": 71,
+    "distinct_symbols": 57,
     "diacritics": {
       "used": false
     },
     "homophones": {
-      "used": true,
-      "max_per_vowel": 3,
-      "max_per_consonant": 3
+      "used": false
     },
     "nomenclator": {
       "present": true,
@@ -120,13 +118,19 @@
     {
       "date": "2026-12-08",
       "kind": "transcription",
-      "what": "Transcribed all 114 numeric cipher runs on scans 0029R-0031R (603 tokens) and ran decode.py.",
+      "what": "Transcribed the numeric cipher runs on scans 0029R-0031R (112 runs, 711 code groups per the file) and ran decode.py.",
       "result": "worked"
     },
     {
       "date": "2026-12-08",
       "kind": "verification",
-      "what": "Independent blind verification by a separate AI session on 7 fresh crops (VERIFY.md): reproduced all 114 runs with 100% substantive agreement on the Dutch/Latin text and contextual nomenclator proposals.",
+      "what": "Blind second transcription and verification by a separate AI session (OpenAI Codex, same contributor) on 7 fresh crops (VERIFY.md): it reports all runs reproduced (114 by its count; the transcription file has 112) with agreement on the Dutch/Latin words, and contextual proposals for the nomenclator codes.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "reading",
+      "what": "Maintainer recount of the read share from the reading, word by word: 143 cipher words (unspaced runs split into the words the reading shows), 38 holes (30 unglossed 3-digit code occurrences and 8 words with an encipherer slip or an emended letter) = 0.734. The contributor's figure was 87 of 125 (0.696); the hole count is the same, the word count differs by segmentation.",
       "result": "worked"
     }
   ],
@@ -134,14 +138,14 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "All three alphabetic ranges recovered from ciphertext structure and confirmed against duplicate scan 0027L; 12 unglossed 3-digit nomenclator codes remain unresolved holes.",
+    "method_basis": "Alphabets 2 and 3 rebuilt from the ciphertext with the clear Dutch around it; Alphabet 3 and codes 137, 194, 255 confirmed by the contemporary glosses on the duplicate paragraph on scan 0027L (a glossed copy in the same file). Alphabet 1 (10-32) is claimed but untested here: no run in the transcription uses it.",
     "first_break": true,
     "contribution": [
       "key recovered",
       "transcription"
     ],
     "verification": [
-      "independent verification",
+      "contemporary decipherment",
       "historical consistency"
     ],
     "provenance": "contributed",
@@ -149,7 +153,7 @@
       {
         "who": "minimumnz",
         "role": "solution",
-        "note": "key recovery, transcription of scans 0029R-0031R, Dutch reading, English translation, and blind second verification pass",
+        "note": "key recovery, transcription of scans 0029R-0031R, Dutch reading, English translation, and a second AI verification pass",
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
         "published": false
@@ -158,7 +162,7 @@
     "texts": [
       {
         "doc": "1673-02-01",
-        "label": "1-2 February 1673, scans 0029R-0031R (114 cipher runs)",
+        "label": "1-2 February 1673, scans 0029R-0031R (112 cipher runs)",
         "transcription": "transcription_1673-02-01.txt",
         "decryption": "decryption_1673-02-01.txt",
         "reading": "reading_1673-02-01.md",
@@ -166,17 +170,36 @@
         "language": "nl",
         "state": "read in part",
         "summary": "Paets refutes the English ambassador's claim that Charles II must enforce the Treaty of Aachen for Louis XIV, then quotes Queen Regent Mariana's 2 Feb 1673 reply refusing an open unilateral rupture while revealing Spain has offered to follow the Emperor's banners and finalized entry terms at Vienna.",
-        "read_share": 0.696,
-        "cipher_words": 125,
+        "read_share": 0.734,
+        "cipher_words": 143,
         "holes": 38,
-        "note": "Counted strictly: 87 sure alphabetic/glossed cipher words out of 125 cipher word-units (30 occurrences of 12 unglossed 3-digit nomenclator codes + 8 words with encipherer slips counted as holes)."
+        "note": "143 cipher words, counted by hand from the reading (unspaced runs split into the words they show; a nomenclator code is one word). Holes: 30 occurrences of 12 unglossed 3-digit codes and 8 words with an encipherer slip or an emended letter (geport, m[y]n, g[a]randeurs, com[p]agnon, ve[r]cla[r]in[ge], interpretatie, as[s]is[t]eren, bannier[en]). The reading does not mark cipher words apart from the clear Dutch around them; the figure counts cipher words only.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 7 Dec 2026)",
+          "date": "2026-12-07",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model). The Queen Regent's reply and the postscript read as full Dutch sentences; the 0030L passage on the English ambassador reads as sentences but with half its content words (names and treaty terms) as code holes, which stay unread."
+        }
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Catalogue 4332 (NL-HaNA 3.01.18 inv. 385, scans 0029R-0031R). Opening pages 0027R-0029L (Alphabet 1) reserved for follow-up.",
-    "fraction_read": 0.696,
+    "notes": "Catalogue 4332 (NL-HaNA 3.01.18 inv. 385). Held as in progress: opening pages 0027R-0029L (Alphabet 1) are not transcribed.",
+    "fraction_read": 0.734,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1673-02-01.md: 87 sure cipher words of 125 cipher word-units (30 unglossed 3-digit nomenclator occurrences + 8 encipherer-slip words counted as holes)"
+    "fraction_read_source": "reading_1673-02-01.md: 105 of 143 cipher words read as sense (38 holes: 30 unglossed code occurrences, 8 slip or emended words); maintainer recount 7 Dec 2026",
+    "gaps": [
+      {
+        "item": "12 unglossed 3-digit nomenclator codes (30 occurrences): 136/156, 209, 254, 307, 308, 322, 323, 371, 390, 394, 396, 404",
+        "blocker": "open-codes",
+        "detail": "strongly constrained by context (VERIFY.md), no codebook or gloss; probable values stay holes"
+      },
+      {
+        "item": "scans 0027R, 0028L, 0028R and 0029L (opening pages of the despatch, Alphabet 1)",
+        "blocker": "not-attempted",
+        "detail": "not transcribed; the contributor reserves them for a follow-up"
+      }
+    ]
   }
 }

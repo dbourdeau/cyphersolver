@@ -1,6 +1,6 @@
 # paets1673_mar: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 1 March 1673 (catalogue 4333)
 
-**Status:** Read in part — 46 of 50 cipher words (`0.920`, just under the 0.95 bar) decoded on scan `0035R` using Paets's recovered Alphabet 2 (`33=a..55=z`) and independently blind-verified by a separate OpenAI Codex session (`VERIFY.md`). Only 4 holes remain: one omitted letter (`40,37,49,50` *h[a]est*) and three occurrences of two unglossed 3-digit nomenclator codes (`[390]` once, `[396]` twice).
+Status: in progress. Scan 0035R decoded with the sibling key (class read in part: 49 of 53 cipher words, 0.925, under the 0.95 bar), second-pass transcription by a separate AI session (`VERIFY.md`). The other pages of the 1 March 1673 letter are not transcribed. Maintainer review 7 Dec 2026: counts and method corrected, see the end of this file.
 
 ## Document & Provenance
 
@@ -25,19 +25,31 @@ One month after Queen Regent Mariana's guarded 2 February 1673 reply (`#4332`), 
 
 ## Transcription doubts
 
-- `35R-08`: `49,45,45,40,37,49,50` decodes literally to `soohest` (encipherer omitted `33` = `a` in *soo h[a]est*); marked `[a]` and counted as a hole.
-- `35R-18`: clear article before `22` is faint (`[den?]`); the enciphered month `februarius` (`38,37,34,48,51,33,48,41,51,49`) is unambiguous.
+- 33 omitted (35R-08, `49,45,45,40,37,49,50`) - read: `soohest` for *soo h[a]est*; checked: decode, transcription (two AI passes agree); encipherer slip or a misreading, unsettled without the image; hole.
+- clear article before 22 (35R-18) - read: `[den?]`; checked: decode; the enciphered month `februarius` (`38,37,34,48,51,33,48,41,51,49`) is unambiguous, the faint clear word is outside the cipher count.
+- Image check: no human has checked any sign on the enlarged scan; the transcription (317 code groups) and the blind pass were both made by AI sessions from 2000 px crops.
 
 ## Remaining gaps
 
-- **Two unglossed 3-digit nomenclator codes:** `[390]` (contextually *tractaet* / treaty) and `[396]` (contextually *oorlog* / *wapenen*), 3 occurrences total; kept as `[NNN]` holes pending a surviving Paets codebook or glossed witness.
-- **Other pages of the 1 March 1673 letter (`scans 0033–0034`, `0035L`, `0036–0038`)**: not yet transcribed in this PR.
-- **Human paleographic check:** Both transcription passes were performed by AI sessions on 2000 px Nationaal Archief IIIF scans; no human paleographer has yet checked the 317 tokens.
+- 2 unglossed 3-digit nomenclator codes, 390 (once) and 396 (twice) - blocker: open-codes; context suggests *tractaet* and *oorlog* or *wapenen*, no gloss attests them, so they stay holes
+- other pages of the 1 March 1673 letter (scans 0033-0034, 0035L, 0036-0038) - blocker: not-attempted; not transcribed, and it is not known whether they carry cipher
 
 ## Escalation
 
-- Locate Paets's 1673 codebook in Nationaal Archief `1.10.29` / `3.01.18` (or a glossed sibling letter in `inv. 385`) to confirm `[390]` and `[396]`.
-- Apply `key.tsv` (Alphabets 1–3) to the remaining pages of `#4333` (`0035L`, `0036–0038`) and to the rest of the Paets–Fagel 1673–1675 series (`#4334`–`#4341`).
+- [ ] siblings: only the sibling target paets1673_feb was used; the other glossed Paets letters in inv. 385 were not opened
+- [ ] clear-pages: not recorded
+- [ ] known-keys: Alphabet 2 and codes 137, 194, 255 of the sibling target applied; no other key tried
+- [x] print: no edition or decipherment found (contributor's web search; catalogue vetting of 6 Dec 2026)
+- [ ] key-rebuild: not done; the codes 390 and 396 were not extended
+- [ ] retry: not done
+
+## Maintainer review (7 Dec 2026)
+
+- Read share: 53 cipher words counted by hand from the reading (the contributor counted 50), 4 holes, 0.925. At 40 words or more the short-text floor does not apply, so the class is read in part.
+- Method: read with known key. The key (Alphabet 2 and three glossed codes) was identified in the sibling target for the same correspondence and applied unchanged; nothing was recovered from this letter, so `first_break` is false and the contribution is the transcription.
+- The 137, 194 and 255 codes give sense in this letter too, an independent check of their glosses on scan 0027L.
+- System: monoalphabetic and nomenclator; the profile no longer says homophonic.
+- Held: not written up. The checker does not accept the gap on the other pages (not-attempted) or the unchecked escalation steps.
 
 ## Contributor
 
