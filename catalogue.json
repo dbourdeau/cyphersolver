@@ -54159,7 +54159,7 @@
    "counted": true,
    "year": 1682,
    "date": "1680-1683",
-   "title": "Simon Dorffler's despatches from Poland to the King: numeric cipher passages in German letters",
+   "title": "Simon Dorffler's despatches from Poland to the King, 1680-83: numeric cipher passages in German letters (the despatch of 6 Dec 1682 read here)",
    "correspondents": "Simon Dorffler, resident -> Charles XI",
    "place": "Warsaw",
    "language": "German (cipher text numeric)",
@@ -54168,13 +54168,13 @@
    "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (Brev till Kungl. Maj:t, 1680-1683)",
    "folio_note": "484 images (R0003594). Number groups at about images 277 and 304.",
    "cls": "B",
-   "status": "Catalogue: plain \"Brev till Kungl. Maj:t\". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.",
+   "status": "Narrowed 7 Dec 2026: the despatch of 6 Dec 1682 (image 304 right, 23 cipher lines) is read with Dörffler's original key (targets/dorffler1682/, PR #1439, contributor minimumnz; key transcribed by Mike German) and left the catalogue as a target, but the volume stays: the cipher on the left page of image 304 (the earlier part of that despatch), image 277 and every other cipher run of the 484 images are open. Catalogue: plain \"Brev till Kungl. Maj:t\". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.",
    "why": "Sweden's Polish resident during the Sobieski years; the same hand's 1686-89 volume (next row) carries the same style of cipher.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from sampled images (about 30 per volume) viewed during the Riksarkivet volume sweep, Nov 2026 (research/sweep_2026-11_riksarkivet_volumes/)",
-   "verify": "Page the volume; combine with 19/102 (marginal summaries there) to rebuild the code.",
+   "verify": "Transcribe the cipher on image 304 left and image 277, and apply the original key (research/dudout_dorffler1773/original_key/, used unchanged for the despatches of 1682 and 1689); page the rest of the volume for further cipher runs.",
    "links": [
     {
      "label": "NAD record",
@@ -54222,14 +54222,16 @@
     "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Copied here with his permission (CC BY 4.0, his commit 5916c9a; PR #742, 1 Dec 2026): research/dudout_dorffler1773/original_key/key_original.json. Tested on 19/100-103: held-out half 75.8% against 73.9% for TABLE-C04 + fills (best of 200 shuffled keys 17.4%), his figures rerun here 2 Dec 2026 (original_key/evaluation_2026-12-02.txt). No reading made with it yet."
    },
    "access": "online",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "outcome": "attempted, open",
+   "writeup": "dorffler1682.html"
   },
   {
    "id": 1773,
    "counted": true,
    "year": 1688,
    "date": "1686-1689",
-   "title": "Simon Dorffler's despatches from Poland to the King, 1686-89: numeric cipher between the lines, marginal summaries only",
+   "title": "Simon Dorffler's despatches from Poland to the King, 1686-89: numeric cipher between the lines (the despatch of 17 May 1689 read in part here)",
    "correspondents": "Simon Dorffler, resident -> Charles XI",
    "place": "Warsaw",
    "language": "German (cipher text numeric)",
@@ -54238,13 +54240,13 @@
    "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (Brev till Kungl. Maj:t, 1686-1689)",
    "folio_note": "610 images (R0003596). Image 470 seen at full size: about 40 lines of underlined number groups in a German letter on Danzig, the Dutch and the Radziwill family, with short marginal glosses but no word-for-word solution. Image 37 may also be cipher (not viewed at full size). CORRECTION 12 Nov 2026 (issue 493, Brice Dudout, from the scans at full resolution): most cipher runs carry a contemporary interlinear decipherment in pale ink above the cipher line (19/102 image 470: \"von dem Bischoff zu Posen und andern\"; sibling 19/100 image 277: \"besser und naher sich mit Moscow setzen\"), so there is more than the margin summaries. Not checked here: the pale-ink glosses on the scans.",
    "cls": "A",
-   "status": "Catalogue: plain \"Brev till Kungl. Maj:t\". Image 470 viewed: numbers between clear German lines, each run underlined; the margin has one-line summaries, so only fragments are glossed. 14 Nov 2026 (Brice Dudout, PR #567, checked): a numeric table (two a-z letter sets 14-65, syllables 66-145, words 146-231, names from 255) was built from the glossed pages 470, 475, 467, 468 and measured three times, each test declared and its files hashed beforehand by the contributor's record; all three FAILED: 0.735 against the period gloss of image 476 (bar 0.75; controls max 0.264), 0.660 on image 474 (bar 0.75; 112 scored groups where 120 were required; controls max 0.250), 0.488 lexicon share on 19/100 images 277 + 304 (bars 0.55 and controls max + 0.25; controls max 0.343). All three figures reproduce; 74 groups of image 476 agree with the transcription. No reading is claimed. Files in research/dudout_dorffler1773/.",
+   "status": "Narrowed 7 Dec 2026: the despatch of 17 May 1689 (images 502-503, 24 cipher lines) is read in part with Dörffler's original key (targets/dorffler1689/, PR #1438, contributor minimumnz; key transcribed by Mike German; 126 of 139 cipher words, 13 holes mostly clipped at the binding of image 503). The rest of the 610 images, including image 470 and the other glossed runs, is open. Catalogue: plain \"Brev till Kungl. Maj:t\". Image 470 viewed: numbers between clear German lines, each run underlined; the margin has one-line summaries, so only fragments are glossed. 14 Nov 2026 (Brice Dudout, PR #567, checked): a numeric table (two a-z letter sets 14-65, syllables 66-145, words 146-231, names from 255) was built from the glossed pages 470, 475, 467, 468 and measured three times, each test declared and its files hashed beforehand by the contributor's record; all three FAILED: 0.735 against the period gloss of image 476 (bar 0.75; controls max 0.264), 0.660 on image 474 (bar 0.75; 112 scored groups where 120 were required; controls max 0.250), 0.488 lexicon share on 19/100 images 277 + 304 (bars 0.55 and controls max + 0.25; controls max 0.343). All three figures reproduce; 74 groups of image 476 agree with the transcription. No reading is claimed. Files in research/dudout_dorffler1773/.",
    "why": "Clear German context around each numeric run gives cribs; Swedish diplomacy at the Polish court under John III Sobieski.",
    "importance": 3,
    "solvability": 5,
    "difficulty": 2,
    "score_note": "Scored from sampled images (about 30 per volume) viewed during the Riksarkivet volume sweep, Nov 2026 (research/sweep_2026-11_riksarkivet_volumes/)",
-   "verify": "Transcribe image 470, count the distinct numbers, use the clear context for a first crib; then look at the other Dorffler volumes (19/101, 19/103, 12/60-62).",
+   "verify": "Transcribe the other cipher runs of the volume (image 470 first) and apply the original key (research/dudout_dorffler1773/original_key/); a flatter scan of image 503 would close the gutter holes of the 1689 despatch.",
    "links": [
     {
      "label": "NAD record",
@@ -54292,7 +54294,9 @@
     "key_held": "Original key found (Mike German, PR #742, 24 Nov 2026): \"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by him at https://github.com/steps-re/dorffler-cipher (data/key_original.json). Copied here with his permission (CC BY 4.0, his commit 5916c9a; PR #742, 1 Dec 2026): research/dudout_dorffler1773/original_key/key_original.json. Tested on 19/100-103: held-out half 75.8% against 73.9% for TABLE-C04 + fills (best of 200 shuffled keys 17.4%), his figures rerun here 2 Dec 2026 (original_key/evaluation_2026-12-02.txt). No reading made with it yet."
    },
    "access": "online",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "outcome": "attempted, open",
+   "writeup": "dorffler1689.html"
   },
   {
    "id": 1774,

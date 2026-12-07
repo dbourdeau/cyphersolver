@@ -5847,6 +5847,14 @@
    "note": "Numeric table (14-65 two a-z sets, 66-145 consonant-vowel syllables, 146-231 common words, 255 and up names and titles) rebuilt from Simon Dörffler's letters of 1686-89 and their contemporary decryptions (research/dudout_dorffler1773, PR #567), with Mike German's 15 fills and 6 weaker values (PR #742), frozen as TABLE-C06 (PR #761). Its pre-registered measures on Dörffler's own pages failed or were not run. On 3 Dec 2026 compared with Mike German's transcription of the original key (Chifferklaver vol. 3, III:20): the same value for all 45 valued groups of the Wachschlager passage; the original key makes 1-13 nulls, where C06 gave 10 = e."
   },
   {
+   "id": "k-dorffler-original",
+   "label": "Clavis Positiva et Resolutiva mit Resident Dörfler: Dörffler's original numeric key, the Swedish residency in Poland",
+   "kind": "archive key",
+   "by": "Simon Dörffler's key sheet; transcribed by Mike German (Steps Ventures)",
+   "year": 1682,
+   "note": "The original key sheet in the Riksarkivet, Stockholm (Chifferklaver vol. 3, folder III:20, \"1680- S. Dörfler (a=14)\"; ordered copy RA-FF 2026/100525), transcribed by Mike German (github.com/steps-re/dorffler-cipher, data/key_original.json, CC BY 4.0). 334 values: 14-39 and 40-65 two a-z sets, 66-145 syllables, 146-249 common words and numbers, 250-348 names and terms; 1-13, 155 and 349 up are nulls. Copied into research/dudout_dorffler1773/original_key/ and held here since 2 Dec 2026. Applied unchanged to the despatches of 6 Dec 1682 and 17 May 1689; the rebuilt table TABLE-C06 agrees with it on every group it values in the one passage compared (see that key's note)."
+  },
+  {
    "id": "k-musty1864",
    "label": "Peter H. Musty's figure code, 1864: the figures 1-9 for a e i o u l m n r, every other letter plain",
    "kind": "rebuilt here",
@@ -10122,6 +10130,18 @@
    "target": "timesdominoes1853",
    "how": "rebuilt from",
    "note": "key found by annealing on the one advertisement; 23 of 31 cipher words come out exactly as the contributor's reading"
+  },
+  {
+   "key": "k-dorffler-original",
+   "target": "dorffler1682",
+   "how": "read unchanged",
+   "note": "applied unchanged to all 268 groups of the despatch of 6 Dec 1682; every cipher word reads"
+  },
+  {
+   "key": "k-dorffler-original",
+   "target": "dorffler1689",
+   "how": "read unchanged",
+   "note": "applied unchanged to the 414 groups of the despatch of 17 May 1689; 126 of 139 cipher words read, the rest are clipped at the gutter or lost in Dörffler's enciphering"
   }
  ],
  "sources": [
@@ -10148,6 +10168,10 @@
   {
    "id": "s-cyphersolver",
    "label": "cyphersolver (this project)"
+  },
+  {
+   "id": "s-mgerman",
+   "label": "Mike German (Steps Ventures)"
   }
  ],
  "source_links": [
@@ -11866,6 +11890,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-timesdominoes1853-clay"
+  },
+  {
+   "source": "s-mgerman",
+   "key": "k-dorffler-original"
   }
  ],
  "unlinked": {
