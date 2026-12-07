@@ -58,9 +58,9 @@
     <dt>Date</dt><dd>15 Jul 1644</dd>
     <dt>Correspondents</dt><dd>Alexander Erskine (Swedish colonel and diplomat) -&gt; Johan Adler Salvius (Swedish councillor at the peace congress); copy marked "Copia Intercipirten Schreibens"</dd>
     <dt>Place</dt><dd>unknown</dd>
-    <dt>Language</dt><dd>unknown</dd>
+    <dt>Language</dt><dd>German</dd>
     <dt>Held at</dt><dd>SOA Litoměřice, pobočka Děčín, Historická sbírka Clam-Gallasů, karton 381, inv. č. 1397, sign. XV/9 · one copy of an intercepted letter, ciphered; "Copia Intercipirten Schreibens" on the back; in the papers of the imperial war chancery of Matthias Gallas</dd>
-    <dt>Images</dt><dd><a href="http://crypto-world.info/casop15/crypto0304_13.pdf" rel="noopener">Mírka, Crypto-World 3-4/2013 (pp. 3, 7, n. 10, 24)</a></dd>
+    <dt>Images</dt><dd><a href="http://crypto-world.info/casop15/crypto0304_13.pdf" rel="noopener">Mírka, Crypto-World 3-4/2013 (pp. 3, 7, n. 10, 24)</a> · <a href="https://na.gov.cz/wp-content/uploads/2026/06/SAP-2019_1.pdf#page=47" rel="noopener">Šimsová’s exact witness and counterpart caution, pp.47–48</a></dd>
   </dl>
 </section>
 
@@ -79,13 +79,14 @@ THE CIPHER
   Date:           15 Jul 1644
   Correspondents: Alexander Erskine (Swedish colonel and diplomat) -&gt; Johan Adler Salvius (Swedish councillor at the peace congress); copy marked "Copia Intercipirten Schreibens"
   Place:          unknown
-  Language:       unknown (expected)
+  Language:       German (expected)
   Held at:        SOA Litoměřice, pobočka Děčín, Historická sbírka Clam-Gallasů, karton 381, inv. č. 1397, sign. XV/9; one copy of an intercepted letter, ciphered; "Copia Intercipirten Schreibens" on the back; in the papers of the imperial war chancery of Matthias Gallas
   Images/records:
     - Mírka, Crypto-World 3-4/2013 (pp. 3, 7, n. 10, 24): http://crypto-world.info/casop15/crypto0304_13.pdf
+    - Šimsová’s exact witness and counterpart caution, pp.47–48: https://na.gov.cz/wp-content/uploads/2026/06/SAP-2019_1.pdf#page=47
 
 WHAT IS KNOWN
-  Status: Mírka (Crypto-World 3-4/2013 p. 7): none of the intercepted letters is deciphered, so 'the ciphering fulfilled its purpose'.
+  Status: The Erskine–Salvius copy has no attached or interlinear reading reported. Šimsová (2019), pp.47–48, warns that a separate decipherment could survive elsewhere. Her exact contemporary Torstensson readings rule out the earlier broad claim that none of the intercepted Gallas papers was deciphered.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (9 Nov 2026): known.py on the shelfmark and correspondents finds nothing; web searches on the correspondents with cipher/decipher found no edition or decipherment; Mírka (2012-13) states the text is not deciphered or gives no reading; the Antal-Zajac-Mírka HistoCrypt papers (Rabenhaupt 2022, Marburg keys 2022, Slovakia 2023) do not cover it
   Check first: Request scans from SOA Litoměřice, Děčín; check Riksarkivet Salvius papers for a decipherment; the catalogue already holds Salvius 1633 letters (different).
@@ -117,7 +118,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (the expected language). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (German). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -157,7 +158,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Mírka (Crypto-World 3-4/2013 p. 7): none of the intercepted letters is deciphered, so 'the ciphering fulfilled its purpose'.</p>
+<p><b>Status and prior art.</b> The Erskine–Salvius copy has no attached or interlinear reading reported. Šimsová (2019), pp.47–48, warns that a separate decipherment could survive elsewhere. Her exact contemporary Torstensson readings rule out the earlier broad claim that none of the intercepted Gallas papers was deciphered.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (9 Nov 2026): known.py on the shelfmark and correspondents finds nothing; web searches on the correspondents with cipher/decipher found no edition or decipherment; Mírka (2012-13) states the text is not deciphered or gives no reading; the Antal-Zajac-Mírka HistoCrypt papers (Rabenhaupt 2022, Marburg keys 2022, Slovakia 2023) do not cover it.</p>
 <p><b>Check first.</b> Request scans from SOA Litoměřice, Děčín; check Riksarkivet Salvius papers for a decipherment; the catalogue already holds Salvius 1633 letters (different).</p>
 
@@ -183,7 +184,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=74b810cc"></script>
+<script src="catalogue-data.js?v=5a204922"></script>
 <script src="site.js?v=5159cf23"></script>
 </body>
 </html>
