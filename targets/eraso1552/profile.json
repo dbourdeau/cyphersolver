@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "eraso1552",
+ "title": "Memorandum for Francisco de Eraso, probably 21 January 1552: a cipher copy in the Imperial cipher of 1544-1554 (AGS Estado 1380, ff. 151-154)",
+ "documents": [
+  {
+   "id": "AGS_EST_LEG_1380_151-154",
+   "read": "not read",
+   "shelfmark": "Archivo General de Simancas, Estado, legajo 1380 (Genoa), ff. 151-154 (PARES 3567239; catalogue entry 840)",
+   "date": "1552-01-21 (probable; the docket gives 21 January, the cover year 1549 stands separately)",
+   "year": 1552,
+   "country": "Italy",
+   "route": "unsigned Italian memorandum for the secretary Francisco de Eraso (Ferrante Gonzaga or his chancery proposed by the editor as candidate author)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [],
+    "source": "none beside the cipher; Tomokiyo's trial syllables of the opening lines (HTML comments of spanish2.htm) are the only earlier reading",
+    "partial": false
+   },
+   "length": {
+    "tokens": 6639,
+    "distinct": 104,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Sign-by-sign ledger of 16 pages by AI readers collated to a consensus (46 contested positions, 93 signs flagged uncertain), made by the contributor from PARES; counts here from his ledger. The images were not reachable from here (PARES needs a session), so the ledger is not compared with them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Imperial Cipher of 1544-1554: signs for letters, doubled letters and syllables, vowel sounds marked by dots and bars, two dots under a sign cancelling it, and a small nomenclator of whole names and titles in braces-type signs.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 104,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Tomokiyo's trial syllable readings of the opening lines (HTML comments in spanish2.htm); the key itself in print (Meister 1906, Bertomeu Masia 2009) and on Tomokiyo's page",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "tools": [
+   "contributor's decoder and checks (not run here)",
+   "replay/replay_ledger.py"
+  ],
+  "human_role": "Craig Vander Galien (contributor) directed the work and takes responsibility for the texts; AI tools transcribed, collated, decoded and cross-reviewed. The maintainer review (round 18) recounted the ledger and checked ledger, key and printed reading against one another.",
+  "models": [
+   "AI tools used by the contributor (named in his edition, not repeated here); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+  ],
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Sixteen pages transcribed sign by sign by two AI readers and collated to a consensus ledger: 6,639 cipher signs, 65 nulls, 27 nomenclator items, 46 contested positions (contributor's edition, Zenodo 10.5281/zenodo.24907480).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "Published Imperial-cipher key (AGS Biblioteca D/00203, Meister, Bertomeu Masia, Tomokiyo) frozen after pages 1-12; first transcription of pages 13-15: 626 of 1,264 signs fall within Italian words of four letters or more of an independent vocabulary, none of 999 randomised keys reaches that (contributor's figures, not re-run).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay: his frozen key applied to his sign ledger gives the printed value for 6,546 of 6,639 signs and the same value with a doubt mark for the other 93; 46 contested positions, 104 distinct signs. Agreement of ledger, key and printed reading only; not compared with the images.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Entry 840 and figueroa1534 already record the key in print and Tomokiyo's list; the edition's own prior-art search (PARES, Spinola, Calendar of State Papers Spain, Cryptiana, Cyphersolver, DECODE) was not repeated.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Published Imperial-cipher key applied to a collated sign ledger of all 16 pages; the Italian reading text carries its doubt marks and 46 contested positions, but no word has been counted as sure, probable or hole by the 19 Nov rule, so the class stays not read until that count.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "sign ledger of the whole memorandum, key adaptations, Italian reading text and English translation, with AI tools",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Identified the cipher family and gave trial readings of the opening lines.",
+    "source": "http://cryptiana.web.fc2.com/code/spanish2.htm",
+    "published": true
+   },
+   {
+    "who": "bertomeu-masia",
+    "role": "key or decipherment used",
+    "note": "Reconstruction of the Imperial Cipher of 1544-1554 (2009).",
+    "published": true
+   },
+   {
+    "who": "meister",
+    "role": "key or decipherment used",
+    "note": "Die Geheimschrift im Dienste der paepstlichen Kurie (1906), no. 62.",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "word division and sure/probable/hole count of the Italian reading text by the 19 Nov rule",
+    "blocker": "no-key-material",
+    "detail": "the edition gives no word count; 46 contested positions and 93 uncertain signs are marked"
+   },
+   {
+    "item": "ledger compared with the images",
+    "blocker": "needs-physical-access",
+    "detail": "PARES images not reachable from the review environment"
+   },
+   {
+    "item": "date and author: delivery 21 January 1552 proposed, Ferrante Gonzaga a candidate",
+    "blocker": "no-key-material"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "AGS_EST_LEG_1380_151-154",
+    "label": "memorandum for Eraso, pages 1-16",
+    "transcription": [
+     "contributor_cvg/documents/tokens_consensus.tsv"
+    ],
+    "decryption": "contributor_cvg/documents/plaintext_consensus.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Italian memorandum on meeting a French advance to relieve Parma and Mirandola, whether to fortify or raze Mahdia, and when galleys can bring funds from Spain.",
+    "note": "Reading text with doubt marks and 46 contested positions; no word count."
+   }
+  ],
+  "key_file": "contributor_cvg/key/key_frozen.json",
+  "notes": "Issue #1386, catalogue entry 840. The edition's English translation and Italian text are the contributor's; the editor's vetting means review by a different AI tool and a documented search, not specialist confirmation."
+ }
+}

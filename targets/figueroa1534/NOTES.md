@@ -69,6 +69,33 @@ That check has since been made (next section).
   according to Tomokiyo; not opened.
 - Estudios Románicos 34 (2025), Luo (2021), CODOIN: not searched this session.
 
+## Figueroa to Alba, Genoa, 20 August 1548 (AGS Estado 1380, ff. 7-8): Craig Vander Galien's edition (issue #1386, 7 Dec 2026)
+
+Craig Vander Galien (GitHub CraigVG) published, with AI tools under his direction, an edition of this one item of entry 744
+together with the Eraso memorandum (entry 840, now `targets/eraso1552/`), Zenodo 10.5281/zenodo.24907480, CC BY 4.0. His files as
+downloaded on 7 Dec 2026 are in `cvg_1548/` (sign ledger `tokens_final.tsv`, `plaintext_final.txt`, Spanish `spanish.md` and
+English `english.md`, apparatus, commentary, his prior-art search, `metrics_final.json`); the frozen key and the 1548 overlay are
+in `targets/eraso1552/contributor_cvg/key/`. Not filed: his code, README and the review and collation files, which name the AI
+tools by product.
+
+- The letter (Genoa, 20 Aug 1548, to the Duke of Alba) is in the Imperial cipher of 1544-1554, as Tomokiyo's table above has it.
+  The reading weighs Andrea Doria's role in securing Genoa before Philip arrives and the troops for the guard (the King of
+  France at Turin, Prince Maximilian: consistent with August 1548). The Spanish text has a clear opening, closing and address;
+  nine positions carry uncertainty marks (two physical gaps in the paper, one unattested codeword, an uncertain ligature).
+- His account of the key: the published key (AGS D/00203, Meister, Bertomeu Masia, Tomokiyo) with Spanish adaptations (`jo`,
+  `nn` = n tilde, a few expressions); after development on images 1-3 the adaptations were tested on images 4-5, coverage of
+  Spanish words of at least four letters 58.16%, above all 999 shuffled keys (his figures, not re-run).
+- Replay here (`replay/replay_1548.py`, output `replay/replay_1548.out`): his frozen key plus the 1548 overlay applied to his
+  ledger reproduces the printed reading in 100 of 109 lines exactly and 0.996 length-weighted; the unmatched signs are the three
+  `GAP` marks and one codeword. This tests ledger, key and reading against each other, not the ledger against the manuscript
+  (not compared with the images; PARES not reachable here). His key and `validation/K4.tsv` use different sign labels: 23 labels
+  are shared, 19 with the same value; no conclusion is drawn.
+- Nothing else in this folder is a complete text of one letter of entry 744 (the other transcriptions are partial or by shape
+  only); "first reading" is the contributor's candidate wording, not adopted. Two printed works are still to be
+  checked for this letter (his words): the 1952 *Epistolario del III Duque de Alba* and Magdaleno's catalogue, neither digitised.
+- The state is decoded, not read: no word has been counted by the 19 Nov rule. Page owed after the count and after a person's
+  comparison with the images; entry 744 stays a multi-item entry.
+
 ## Remaining gaps
 
 - **All 20 letters: no image, no transcription.** Blocker: access. PARES refused this session's machine on
