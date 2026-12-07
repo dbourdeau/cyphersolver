@@ -90,8 +90,39 @@ under 95%). The contributor's own control (-4.12 against -5.64) was not re-run.
 - [x] clear-pages: the period decipherment of the 28 April letter (images 9-11) is the plaintext used for the key; images 12-31 of the unit are clear letters; the 9 April letter ends in clear
 - [x] known-keys: the finder reports it is neither K2 nor the Luque table (PARES 3993075); tested here on 7 Dec 2026 against the two keys of the sibling target albornoz1648 (same archive, same Osuna fonds, 1644-49): applied to the 575 numeric groups of the 9 April letter, K1 agrees with the Grana key on 0 and K2 on 31 (5%, chance level; K2 covers 164 of the groups), so neither is the cipher here; the Luque table was not available to test
 - [x] print: 5 Dec 2026 vetting searched Cryptiana (spanish4, GL.htm), edition and literature with no Grana item; a search on 7 Dec 2026 finds H. Piquer's thesis (Paris X, 1998) only as a microfiche record (CRL catalogue), no abstract or contents: the cipher content is not reachable (microfiche), see Remaining gaps
-- [x] key-rebuild: the 99-value key was rebuilt by the contributor from the 28 April pair; here the table was checked against both decodes (replay/replay_key.out) and the 9 April letter validated statistically; the two unattested values (18, 44) stay from the alphabetical order
+- [x] key-rebuild: the 99-value key was rebuilt by the contributor from the 28 April pair; here the table was checked against both decodes (replay/replay_key.out) and the 9 April letter validated statistically; the two unattested values (18, 44) stay from the alphabetical order; Brice Dudout reports (7 Dec 2026) an independent key from the same pair, frozen on 3 Dec and not filed (see Cross-check by Brice Dudout)
 - [x] retry: every doubtful reading was retried against the key table: all 13 corrected signs are one digit from a sign that gives the word, none gives a different word; they stay probable until a person compares the images
+
+## Cross-check by Brice Dudout (comment on issue #1387, 7 Dec 2026)
+
+Reported by Brice Dudout in a comment of 7 Dec 2026 00:55 UTC on #1387, after the merge; everything below is his account. His key and
+reading are not public and not filed here, so none of it was re-run or compared word by word; it is recorded as an independent
+attempt, not as verification.
+
+- What he did: on 3 Dec 2026, before the reading here was filed, he built a key from the same 28 April pair and froze it (SHA-256
+  `52dd2ea7...`, RFC 3161 timestamp). He measured it once on a reserved part of the 28 April letter (tokens 1066 to the end, 143
+  tokens): score 0.841, under his own 0.85 threshold, while 200 shuffled controls stayed far below (maximum 0.473). So he submitted
+  nothing. His reading of the 9 April letter, made with that key plus a few later changes, had about 105 sure words out of about 150
+  (about 0.70) and was left unvalidated.
+- Where it agrees with the reading filed here (his words): the same text from "el ynterin del [gobierno]" to "solicite ... sus
+  negocios", including *estimación que merece*, *buena correspondencia*, *eficacia*, *aplicar*, *honras y mercedes*, *muy agradecido*,
+  *encaminar sus conveniencias* and *los ausentes siempre necesitan de quien les solicite*.
+- His systematic error, which the filed corrections explain: a group he took as g- stood for b/v (his "gogierno", "sergicio",
+  "gera"). The one-digit corrections 61 to 41 and 62 to 42 filed here explain the mistake (the key table
+  says ge and gi for 61 and 62; the reading takes them as ve and vi, see Transcription doubts).
+- Where the filed reading corrects his (his words): *se ha proveído* (his guess *prolixo*), *otra mudança*, *en esta corte ... parientes*,
+  *Dios*, *algo activo*, *entremetimiento* (his guess *perjuicio*), *con amor*. He calls the filed text the better one and the reading
+  the contributor's.
+- Where they do not agree: no word of the filed reading is contested in the comment. The figures are not comparable: his 0.70 is his own
+  sure count on about 150 words with an unfrozen key; the 0.91 here is the contributor's reading with 15 corrected words counted as
+  probable. His held-out score is for his key on the 28 April letter; it does not test the 99-value key filed here, and it is not a
+  held-out test of the 9 April reading (still open, see Remaining gaps).
+- What it adds: a second, separate route to the same text from the same source pair, with the transcription slips in 61 and 62 found
+  independently by both sides. It does not move any word from probable to sure (that needs the images), and it leaves the two
+  unattested values (18 and 44) as they were.
+- Offered: he can share his key and reading for a second opinion on the 11 corrected groups (the issue lists eleven corrected signs; this
+  file counts 13 corrected signs in all, with the cross in *otra* and the two supplied letters). Not taken up yet; if his key is filed it
+  can be compared sign by sign with `key_table.tsv`.
 
 ## Credits
 
