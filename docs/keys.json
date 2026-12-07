@@ -5997,7 +5997,7 @@
    "kind": "rebuilt here",
    "by": "Brice Dudout, with Claude agents",
    "year": 1800,
-   "note": "154 codes aligned group by group from about 19 cipher letters of NA 2.01.08 inv. 363 and the clear copies bound beside them, plus 355 codes proposed by Fable (Anthropic API). Passed one pre-registered held-out test on L0198 (0.857, barely) after three failed tests; the Fable codes count as probable. targets/bourdeaux1799/key.tsv."
+   "note": "154 codes aligned group by group from about 19 cipher letters of NA 2.01.08 inv. 363 and the clear copies bound beside them, plus 355 codes proposed by Fable (Anthropic API). Passed one pre-registered held-out test on L0198 (0.857, barely) after three failed tests; a table extended with seven more pairs (dudout/berlin-table/, 436 HIGH codes) passed a second test on N° 26 of 4 Mar 1800 (0.875 on 40 words, barely); the Fable codes count as probable. targets/bourdeaux1799/key.tsv."
   },
   {
    "id": "k-croiset34313-stpetersburg",
@@ -6150,6 +6150,22 @@
    "by": "NikhilAPatel with an AI model",
    "year": 1654,
    "note": "47 signs built by the contributor from the letter itself (AHNOB OSUNA, CT.18, D.45(2), images 7-8): the clear Spanish around the passages gave por entendido and por recusados, the regular table did the rest; 26 signs occur once; the names 141 and 146 have no value. Not a held-out test. targets/antequera1654/contributor_nikhilapatel/key_table.tsv."
+  },
+  {
+   "id": "k-aerssens1607",
+   "label": "Aerssen's cipher of March 1607 (BnF fr. 15952): 117-entry key rebuilt from the clerk's interlinear gloss (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1607,
+   "note": "About 45 letter signs with homophones and a nomenclator of two-digit numbers in two series told apart by an overline, aligned from the 1607 gloss on views 112, 113, 114, 116 and 118; one pre-registered test on view 117 (0.887 against 0.554 for the best of 200 permuted tables). Rare codes are probable only. targets/aerssens1607/key.tsv."
+  },
+  {
+   "id": "k-bourdeaux1808",
+   "label": "Bourdeaux's St Petersburg legation code, 1808 (NA 2.01.08 inv. 319): 170 HIGH codes validated of 687 proposed",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1808,
+   "note": "Section-marked numerical nomenclator in French, aligned from two cipher letters and their clear copies and classed HIGH, MED, LOW by an AI model through an API; the 170 HIGH codes passed one pre-registered test on N° 10 (0.889, 72 decoded words). MED and LOW are not validated. targets/bourdeaux1808/key.tsv."
   }
  ],
  "links": [
@@ -10052,6 +10068,18 @@
    "target": "antequera1654",
    "how": "rebuilt from",
    "note": "key table built from the letter itself by cribs from the clear Spanish; read 35 of 40 cipher words, the 5 others being the name codes 141 and 146"
+  },
+  {
+   "key": "k-aerssens1607",
+   "target": "aerssens1607",
+   "how": "rebuilt from",
+   "note": "table aligned from the 1607 interlinear gloss on five views, tested once on the sixth; re-reads both letters from the cipher alone (1,131 of 1,285 cipher words sure)"
+  },
+  {
+   "key": "k-bourdeaux1808",
+   "target": "bourdeaux1808",
+   "how": "partial",
+   "note": "170 HIGH codes validated on one held-out letter; the key decodes 72 of its 282 words, so the letter is decoded, not read"
   }
  ],
  "sources": [
@@ -11776,6 +11804,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-antequera1654-osuna"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-aerssens1607"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-bourdeaux1808"
   }
  ],
  "unlinked": {
@@ -13335,6 +13371,26 @@
    "key": "k-dudout-albornoz1648-k2",
    "target": "antequera1654",
    "note": "K2 compared sign by sign with this table on 7 Dec 2026: 21 signs in common, 0 agree"
+  },
+  {
+   "key": "k-aerssen1601",
+   "target": "aerssens1607",
+   "note": "the Aerssen key of 1601 (numbers 1-52) is another system; checked in the notes' escalation, no match"
+  },
+  {
+   "key": "k-jeannin1607-lasry",
+   "target": "aerssens1607",
+   "note": "Jeannin's 1607 key (fr. 3516, 53 la / 54 le) does not match this key"
+  },
+  {
+   "key": "k-berny1607-lasry",
+   "target": "aerssens1607",
+   "note": "Berny's 1607 key (fr. 3516) does not match this key"
+  },
+  {
+   "key": "k-bourdeaux1799",
+   "target": "bourdeaux1808",
+   "note": "Berlin table of 1799-1800: 47 shared codes, no shared value; a different repertory"
   }
  ]
 }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bourdeaux to The Hague, St Petersburg 1808</title>
+<meta name="description" content="Cipher letters of the Dutch envoy Bourdeaux at St Petersburg, 1808 (Nationaal Archief 2.01.08 inv. 319), each with its clear copy bound after it. A partial code table rebuilt from two letters passed one pre-registered test on a third; applied to that letter it decodes 72 of 282 words, so the key is validated and the letter is not read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">8 &rarr; ont &middot; 43 &rarr; d&rsquo; &middot; 47 &rarr; une &middot; 115 &rarr; de &middot; 135 &rarr; paroit &middot; 145 &rarr; peu &middot; 154 &rarr; point<br>(validated HIGH codes of the key table; the section marks above the numbers are ignored by the table)</div>
+<p class="kicker">St Petersburg &rarr; The Hague &middot; numerical nomenclator with section marks, French &middot; February&ndash;March 1808 &middot; key in part, one letter decoded, not read</p>
+<h1>Bourdeaux to The Hague, St Petersburg 1808</h1>
+<p class="sub">A French-language legation code of 1808 was rebuilt in part from two cipher letters and their clear copies, and its 170 best-attested codes passed one pre-registered test on a third letter, without reading it.</p>
+<p class="meta">Brice Dudout, with AI agents</p>
+</section>
+<main>
+<div class="callout glance" data-term-ok>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext, partial &middot; decoded, not read: 72 of 282 words of the held-out letter</span></p>
+<dl>
+<dt>The letters</dt><dd>Cipher letters of Bourdeaux, the Dutch envoy then at St Petersburg, to The Hague, 1808. Each has its clear copy, in French, bound after it. Three are used: N&deg; 5 (23 February) and N&deg; 9 (4 March) to build the key, N&deg; 10 (11 March) to test it.</dd>
+<dt>Where</dt><dd>Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796&ndash;1810), inv. 319. The notes name no DECODE record.</dd>
+<dt>The cipher</dt><dd>Numbers of one to three digits with a mark above them that names an alphabetical section, homophones for frequent words and many syllables, about 1.4 groups per word. The same construction as the Berlin code of <a href="bourdeaux1799.html">bourdeaux1799</a>, with another repertory and in French (a different key, with its own page).</dd>
+<dt>How it was tried</dt><dd>Alignment of the two training letters with their clear copies, a table of 687 codes proposed by an AI model through an API and classed HIGH, MED or LOW, and one pre-registered test of the 170 HIGH codes on N&deg; 10: score 0.889, best of 200 permuted keys 0.393, 72 decoded words.</dd>
+<dt>What comes out</dt><dd>On N&deg; 10 the validated codes decode 72 of the 282 words of the clear copy and build no sentence. What the letter says is known only from its clear copy: the taking of Helsingfors, the war with Sweden in Finland, dearth in Livonia, a Mecklenburg envoy leaving for Paris, the meeting of the two Emperors.</dd>
+<dt>Still open</dt><dd>The 247 MED and 270 LOW codes are not validated, and a second held-out letter is untried. The validation is one letter. Nothing was checked against the images, which are not in the repository.</dd>
+<dt>Credit</dt><dd>Brice Dudout (<em>L&rsquo;Europe chiffr&eacute;e</em>), with AI agents: transcriptions, alignments, key table, test and write-up. No person has checked them.</dd>
+</dl>
+</div>
+
+<h2 id="volume"><span class="num">01</span>The volume and its code</h2>
+<p>Inventory 319 of the Foreign Ministry papers (2.01.08) holds letters of Bourdeaux, the Dutch envoy then at St Petersburg, to The Hague in 1808. Each cipher letter used here has its clear copy, in French, bound after it, so the plain text is known and the work is to rebuild the code and test it.</p>
+<table class="data">
+<thead><tr><th>Letter</th><th>Date</th><th>Cipher scans</th><th>Clear copy</th><th>Groups</th><th>Role</th></tr></thead>
+<tbody>
+<tr><td>N&deg; 5</td><td>23 Feb 1808</td><td>0537R, 0538L, 0540R, 0541L</td><td>0538R&ndash;0539L</td><td>593</td><td>training</td></tr>
+<tr><td>N&deg; 9</td><td>4 Mar 1808</td><td>0553R, 0554L, 0556R</td><td>0554R&ndash;0555L</td><td>464</td><td>training</td></tr>
+<tr><td>N&deg; 10</td><td>11 Mar 1808</td><td>0557R, 0558L</td><td>0558R&ndash;0559L</td><td>387</td><td>held out</td></tr>
+</tbody>
+</table>
+<p>The code has numbers of one to three digits with a mark above them that names an alphabetical section (<code translate="no">~</code> A&ndash;D, <code translate="no">&quot;</code> D&ndash;I, <code translate="no">v</code> I&ndash;O, no mark O&ndash;S, <code translate="no">:</code> S&ndash;V, <code translate="no">+</code> names and titles, <code translate="no">=</code> rare), with numbers growing inside a section, homophones for frequent words and many syllables (-ment 459v, -ent 446&quot;, -tion 257:). Each letter opens with 14&ndash;16 groups and ends with 13&ndash;17 groups that have no counterpart in the clear copy, probably nulls. Compared with the Berlin table of <a href="bourdeaux1799.html">bourdeaux1799</a>, 47 codes are shared and none has the same value, so this is another repertory. The notes did not check the relation to R1941 (Spaen, 1808).</p>
+<p>The section structure was found after an alignment made without marks or numeric order, and checked against controls: the mutual information between mark and initial letter is 1.28 bit, against at most 0.66 in 200 permuted tables.</p>
+
+<h2 id="key"><span class="num">02</span>Rebuilding the key</h2>
+<p>The cipher pages of N&deg; 5 and N&deg; 9 were transcribed in two blind passes by AI agents and an arbiter, with the arbitration rule hashed first; the clear copies were transcribed in two passes. An alignment of each cipher to its clear copy gave a first table. A model run through an API then proposed a full key, 687 codes classed HIGH (170), MED (247) and LOW (270). In-sample, HIGH plus MED scored 0.91 and 0.78 on the two training letters, which is under the 0.85 bar for the second, so the table frozen for the test is HIGH only: <code translate="no">key.tsv</code>, 170 codes. That choice rests on the training letters, before the test letter was opened.</p>
+
+<h2 id="test"><span class="num">03</span>One pre-registered test</h2>
+<p>N&deg; 10 (0557R&ndash;0558L) was never opened before the freeze. The cipher was frozen at 00:15:22 UTC on 7 December 2026, before the clear copy was opened, and the clear copy at 00:17:22 UTC, before the run. The pre-registration was hashed and timestamped by freetsa.org (5 December 2026, 10:05:36 GMT; only the digest was checked here, not the signature chain). The rule: a score of at least 0.85, a gap of at least 0.30 over the best of 200 permuted keys, and at least 40 decoded words. The score is the longest common subsequence of the decoded words against the clear copy.</p>
+<table class="data">
+<thead><tr><th>Letter</th><th>Score</th><th>Best control</th><th>Gap</th><th>Decoded words</th><th>Verdict</th></tr></thead>
+<tbody><tr><td>N&deg; 10 (11 Mar 1808)</td><td>0.889</td><td>0.393</td><td>+0.495</td><td>72</td><td>passed</td></tr></tbody>
+</table>
+<p>The measure read 383 of the letter&rsquo;s groups (four groups with a <code translate="no">*</code> mark are skipped) and 282 words of the clear copy. A score of 0.8889 on 72 words is 64 words matched. The margin is comfortable on the gap and on the word count, thinner on the score. A maintainer re-ran the frozen measurement in review and got the same figures; the hashes of the pre-registration, table and script match. Departures from a clean protocol: the first two blind passes on N&deg; 10 (5 December) were cut by a usage limit before any transcription was written and were restarted from scratch on 7 December; the pre-registration was rewritten for the French table on 5 December before it was timestamped, and the earlier draft (for a Dutch table, never timestamped) is kept. The repository&rsquo;s held-out tool (<code translate="no">tools/holdout/</code>) was not used, so the order rests on the contributor&rsquo;s record and the timestamp.</p>
+<p>The test validates the HIGH codes of one letter. HIGH plus MED would probably fail, going by the training letters, and the MED and LOW values are proposals.</p>
+
+<h2 id="decode"><span class="num">04</span>What the key does to the letter</h2>
+<figure class="creveal" data-src="reveal/bourdeaux1808.json"></figure>
+<p>The validated key decodes 72 of the 282 words of the clear copy, in scraps such as <em>Dep&ecirc;che de &hellip; Le Pa&iuml;s &hellip; difficile de &hellip; Parti pour</em> in the full decode (<code translate="no">dudout/L319-0557-decode-HIGH.txt</code>). It builds no sentence: the key gives 72 of 282 words (about a quarter), and the rest of the letter is known only because its clear copy stands beside it. This is <strong>decoded, not read</strong>, and no reading by the key is claimed.</p>
+
+<h2 id="open"><span class="num">05</span>What remains open</h2>
+<ul>
+<li>The MED and LOW codes are not validated; more aligned pairs from inventory 319 would test them (no outside material is blocking).</li>
+<li>A second held-out letter is untried.</li>
+<li>Relation to R1941 (Spaen, 1808) not checked.</li>
+<li>Doubtful signs: 867*, 48*, 162* (0557R) and 454* (0558L) carry a mark both passes read as <code translate="no">*</code> and the table skips them; 822v and 537v are one code with two values; 115/115v, 145/145v, 521&quot;/521~, 733&quot;/733v and 99+/99= are the same number with two marks and the same value, possibly one mark misread. None was checked against an image: the scans are not in the repository, and they keep their marks.</li>
+</ul>
+<p>The Nationaal Archief scans are not reproduced: the notes did not check the licence on the inventory page, so there is no image or crop, and the cipher is shown as transcribed.</p>
+
+<h2 id="sources"><span class="num">06</span>Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796&ndash;1810), inv. 319: cipher letters and clear copies, scans 0537&ndash;0559.</li>
+<li>Brice Dudout (<em>L&rsquo;Europe chiffr&eacute;e</em>), 7 December 2026: transcriptions, alignments, key table, pre-registration with timestamp token, result and French report (<code translate="no">BILAN-FRANCAIS-1808.md</code>), made by AI agents; no person has checked them. Key licence CC BY 4.0.</li>
+<li>Prior art: nothing on inventory 319 in the catalogue, the leads, the targets or the repository&rsquo;s pull requests and issues (checked 7 December 2026). DECODE and the literature were not searched.</li>
+</ul>
+<p class="rights">Letters: Nationaal Archief, The Hague, 2.01.08 inv. 319 (no image shown); key and test by Brice Dudout.</p>
+<p class="muted">Key, transcriptions, pre-registration and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bourdeaux1808" rel="noopener">targets/bourdeaux1808/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
