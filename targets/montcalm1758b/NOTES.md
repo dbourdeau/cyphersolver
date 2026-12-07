@@ -234,6 +234,35 @@ present). No search can show that the letter is unpublished; none of the sources
 - Whether code B is the "petit chiffre" Paulmy sent Montcalm in 1757 (Casgrain III, p. 64) was not settled: code B is
   attested only between Montcalm and Bougainville.
 
+## A person's reading of figures on the image (issue #1390, Brice Dudout, 5-7 Dec 2026; recorded 7 Dec 2026)
+
+Brice Dudout (`bdudout`, with AI agents) posted on issue #1390 a note for information on this target; he opened no pull
+request, because the folder is Andrew Beling's. On 5 Dec 2026 he read 17 figures of AN 155AP/2 piece 25
+(FRAN_0093_0816_L) on one blind digit plate: each question boxed one digit and offered digit shapes of the same hand
+plus "none" and "?"; no table, reading or transcription was shown; 2 hidden controls, both right. No image was attached
+(the plate stays private), so none of this was checked against the image here. It is a post hoc reading of shapes by a
+person: **it changes no measurement** here (the blind transcription, Test M, the read share and the decodes stand as
+they were), and `transcriptions/figures_reconciled.txt`, the reading files and the key table are not changed.
+
+What it says (group numbers as in `transcriptions/figures_reconciled.txt`):
+
+- P1L1 group 7 is **35, not 34** (the open "34|35"). 35 = s, as in the blind transcription of 17 Nov 2026: "su-s-pecté";
+  the word still rests on the inferred 591 (su).
+- P1L2 group 16 is **433+ (la), not 435+**. Both transcriptions here and the first reading have 435+, so the error was
+  shared. With 433+ the phrase would read "Je [?chercherai] à la consoler", as written, with no emendation of "lin" to
+  "l'en" (the P1L2 emendation listed in the reading). 435+ in P2L2 ("in extremis") is confirmed.
+- P1L2 group 7 is **568 without "+"**, so ra: the figures give "co-me-ra" (264 448 568), and "commère" would need 568+ (re).
+  He only notes it; whether Montcalm slipped is a question of sense, not of reading.
+- Confirmed as transcribed: 349, 505, 674, 44, 535, 448, 666, 286, 101, 325, 461. So the five groups with no table value
+  (101, 535, 44, 505, 461) are not misreadings: the values are missing from the tables.
+
+He asks Andrew to decide whether the two figures go into `figures_reconciled.txt` with his note as the source. That is
+the contributor's call and has not been made; nothing in the contributor's files was edited here. Until then the
+"34|35" gap and the "lin" emendation stand as listed under Remaining gaps (this target has no `docs/` page yet). If
+Andrew accepts, the reconciled figures, the reading, the Remaining gaps, the emendation count, the profile gaps and the
+read share are owed a re-measure, and the page, when written, must carry the corrected figures. Brice's reading is a person's check of two figures and 11 confirmations, not
+a transcription of the page. Credit: Brice Dudout, with the tooling as he words it.
+
 ## Remaining gaps
 
 - Groups 674, 591, 340, 286, 293, 349, 461, 505, 535, 44, 101 (never printed in B1 or B2) and 4, 448, 524 (printed,
