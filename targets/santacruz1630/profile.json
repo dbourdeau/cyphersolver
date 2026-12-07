@@ -195,9 +195,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.92,
+  "fraction_read": 0.902,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Figure of record, measured on the repository files of this pull request (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv): 1,078 of 1,172 cipher words read by the sure-words rule (unmarked or probable {x}); 1,057 (90.2%) if probable words are also counted as holes. Every word the key files do not give is marked. Earlier figures: 99.2% (28 Oct 2026, Daniel's rule before the audit), 86.9% on the marked copy of the decrypt audit (PR #710). research/reading_audit/v2_score.py gives 0.927 (hole rate 0.073) because it also counts the 69 plain-text words and counts capitalised restorations as read; see NOTES.md.",
+  "fraction_read_source": "Figure of record, measured on the repository files of this pull request (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv): 1,057 of 1,172 cipher words sure (90.2%; probable words are holes under the 19 Nov 2026 rule); the contributor's 1,078 (92.0%) counted the 21 probable words as read. Every word the key files do not give is marked. Earlier figures: 99.2% (28 Oct 2026, Daniel's rule before the audit), 86.9% on the marked copy of the decrypt audit (PR #710). research/reading_audit/v2_score.py gives 0.927 (hole rate 0.073) because it also counts the 69 plain-text words and counts capitalised restorations as read; see NOTES.md.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -246,7 +246,7 @@
      "date": "2026-11-18",
      "note": "reading.md read as sentences after the corrections: the five chancery paragraphs still parse; the marks now cover every word the key files do not give (94 marked words: reader's choices, values not attested in the pairs, restored and unresolved groups; and 21 probable words). Changes of sense: \"cuando el ejército francés\" (tel = quando), \"de [ninguna] manera\" x3 (the underlined L, as in \"sin L contemplación\"), \"conforme a la cual\" and \"en lo cual\" (dol), \"de {cualquier} contravención\" (dul), \"lo que se os dize\" (fir), \"la [ciudad] y castillo de Casal\"."
     },
-    "read_share": 0.927
+    "read_share": 0.902
    },
    {
     "doc": "santa-cruz-c50-d167",
