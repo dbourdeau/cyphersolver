@@ -15,4 +15,4 @@ The fonds13 browse list was opened through the Ossolineum catalogue on7December2
 |101|Received,T–Ż,and Istanbul travel recommendations,1789–1809|82/174|327|[RL-014562](https://dbs.ossolineum.pl/kzc/wyniki_pl.php?RL-014562)|
 |102|Outgoing,1780–1808|111/220|425|[RL-015707](https://dbs.ossolineum.pl/kzc/wyniki_pl.php?RL-015707)|
 
-Manuscript93 was completed with no cipher block found; see its coverage note. Manuscript91 also completed with no new cipher. Manuscripts90/96 had been completed in previous passes and supplied the already admitted targets. The remaining volumes in this table were not visually swept in this pass.
+Manuscripts93 and102 were completed with no cipher block found; see their coverage notes. Manuscript91 also completed with no new cipher. Manuscripts90/96 had been completed in previous passes and supplied the already admitted targets. The remaining volumes in this table were not visually swept in this pass.
