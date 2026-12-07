@@ -22,21 +22,21 @@ translation needed.
 ## Checked here (`decode.py`, output `decode.out`)
 
 - Gutenberg ebook 54658 holds the five advertisements at the numbers and dates he gives, with the ciphertext he quotes.
-- The stated key applied to the printed text gives 96 cipher words (the plain headings THIRTEEN and THIRTEENTH not counted): **71 are
-  his reading word exactly (0.740)**; 23 differ by a one- or two-letter slip that he lists (n for u, a dropped letter, i for e;
+- The stated key applied to the printed text gives 96 cipher words (the plain headings THIRTEEN and THIRTEENTH not counted): **70 are
+  his reading word exactly (0.729)**; 24 differ by a one- or two-letter slip that he lists (n for u, a dropped letter, i for e;
   466 thgusand, knoiz, iely; 467 fuxh; 520 sno for suo four times (words 4, 10, 16 and 21: the key gives 'ygu' each time), lely for iely, npk, yqlz and others; 539 yloz, yzbi, zbfi,
   xifefilx; 753 jhguz, clyug, bmijzbug), read from the sense; 2 are doubtful (520 b'mpl, 539 Jeysuo). The key is reproduced
   and the reading is coherent; the share by key output is under the 0.95 bar. By the repository's reading count
   (`research/reading_audit/v10_relabel.py`, every repaired word a hole) the five readings give 0.889, 0.900, 0.538, 0.636 and 0.786
   (pooled 0.625).
 - Labels corrected after the claims review (7 Dec 2026): the fourth 'sno' of No. 520 (word 21) had been labelled E but outputs 'ygu', a slip like the
-  other three; 'ahpl' (key gives 'have') and 'mux' (key gives 'for'; the reading joins it to the next word as 'forgotten', a word-division
-  matter) equal the reading and are now E. Net 71 exact, 23 slips, 2 doubtful (0.740); the earlier 70/24 was a mislabelling.
+  other three; 'ahpl' (key gives 'have') equals the reading and is now E. 'mux' (key gives 'for') is counted as a word-division slip, since the
+  reading joins it to the next word as 'forgotten'. Net 70 exact, 24 slips, 2 doubtful (0.729), as filed.
 - Strict count: the script doubles only the letter before an apostrophe, and the E label tolerates three rules the script does not apply.
   (a) Two words come out one doubled letter short (elzlx = 'leter', No. 466; qbes = 'wily', No. 753; no apostrophe printed). (b) Five are exact only if
   the apostrophe may double the letter after it (the either-side rule): faany twice (Nos. 466, 467), bleesings, leeter (No. 467), gueesed.
-  (c) Two are exact only with cipher c = l: consojation (466) and bjess (753). Without all three, 62 of 96 (0.646); without (a) alone, 69 (0.719).
-  The profile and results give 71 of 96 as the key-output figure.
+  (c) Two are exact only with cipher c = l: consojation (466) and bjess (753). Without all three, 61 of 96 (0.635); without (a) alone, 68 (0.708).
+  The profile and results give 70 of 96 as the key-output figure.
 - Not checked: the slips against The Times (the 1881 book has misprints; his own example is No. 531, where Babbage's clipping on
   Cryptiana reads czyq/dyziu and the book czyg/dyzin), the annealing run and its controls, his prior-work search.
 
@@ -49,7 +49,7 @@ Whether the reading is first is therefore open; `prior_solution` is "unknown".
 
 ## Remaining gaps
 
-- The Times pages (Times Digital Archive, Gale) against the 1881 text: the 23 slips may be misprints of the book - blocker: needs-physical-access
+- The Times pages (Times Digital Archive, Gale) against the 1881 text: the 24 slips may be misprints of the book - blocker: needs-physical-access
 - Prior art in Jean Palmer 2005 - blocker: needs-physical-access (printed book)
 - Doubtful or unread words: 520 b'mpl (I love) and zahgel (thanks), 539 Jeysuo (bless you) and xifefilx (remember) - blocker: too-short (one occurrence each)
 
@@ -70,7 +70,7 @@ The printed text is Clay 1881 (Gutenberg), not The Times; there is no image to e
 - 'knoiz' (No. 466) - read: doubt; checked: image (none), decode (key gives 'dgubt'; cipher n where u is needed)
 - 'b\'mpl' (No. 520) - read: I love; checked: image (none), decode (key gives 'iifve'); doubtful, one occurrence, kept as [?]
 - 'sno' for 'suo' (No. 520, four times) - read: you; checked: image (none), decode (key gives 'ygu'); the same slip each time, so more likely the printer's than the writer's, not checked against The Times
-- 'zahgel', 'lely', 'npk', 'yqlz' (No. 520) - read: thanks, bless, God, sweet; checked: image (none), decode (slips of one or two letters); 'ahpl' (key gives 'have') and 'mux' (key gives 'for', which the reading joins to the next word as 'forgotten') are not slips of the key output, the latter a word-division matter; readings from the sense
+- 'zahgel', 'lely', 'npk', 'yqlz' (No. 520) - read: thanks, bless, God, sweet; checked: image (none), decode (slips of one or two letters); 'mux' (key gives 'for', which the reading joins to the next word as 'forgotten') is counted as a word-division slip; 'ahpl' (key gives 'have') equals the reading; readings from the sense
 - 'yloz', 'zusus', 'yzbi', 'zbfi', 'xifefilx', 'flyuf', 'lzbfly' (No. 539) - read: sent, to you, still, time, remember, sometimes; checked: image (none), decode (slips of one or two letters)
 - 'Jeysuo' (No. 539) - read: bless you; checked: image (none), decode (key gives 'clsyou'); doubtful, one occurrence
 - 'jhguz', 'clyug', 'bmijzbug' (No. 753) - read: cannot, lessen, affection; checked: image (none), decode (slips of one or two letters)
