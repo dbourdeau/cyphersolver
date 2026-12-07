@@ -53,3 +53,5 @@ After this first test, seven further values were checked against the 1678 office
 Run `python3 verify_f2r.py` to rebuild both keys from the [1678 alignments](f2r_1678_alignments.tsv) and print every unit of the [1673 transcription](f2r_transcription.tsv). The stage column gives the size of the key frozen for that window. The output encloses openly written text in angle brackets, other manuscript signs in braces and unresolved or doubtful numbers in square brackets. Middle dots separate the deciphered units regardless of word boundaries.
 
 The [April 1679 office decipherment](april_1679.md) now documents both previously missing values in *obedece*. Run `python3 verify_april.py` for that comparison.
+
+The [complete transcription of f. 2v and its partial reading](f2v/README.md) gives the warning about French-style dancing and Borja’s appeal to the duke to speak up.
