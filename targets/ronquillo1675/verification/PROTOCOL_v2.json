@@ -1,0 +1,17 @@
+{
+  "name": "ronquillo1675 system A - second validation, lexical metric: all cipher lines of Brussels 6 April 1675 (AHN Diversos-Colecciones 50, PARES 3688100 images 88-89)",
+  "manifest": "MANIFEST_v2.sha256",
+  "key": "key_v2.tsv",
+  "holdout": "holdout_v2.txt",
+  "lexicon": "lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.30,
+  "controls": 200,
+  "seed": 12345,
+  "result": "RESULT_v2.json",
+  "timestamp": {"rfc3161": "MANIFEST_v2.sha256.tsr"},
+  "notes": "The v1 measurement (image 63, char 0.7565, threshold 0.85) stays NOT VALIDATED and is never redone. Key v5 = v4 + post hoc corrections from the burnt v1 passage (fi=fa; 138 proposicion, en hazer, mer jo, h_ pi, 93 uo, Xo os). Pre-registration PREREG-B-lex (sha256 e44d8e89...60b3, DigiCert 7 Dec 2026 15:20:25 GMT) written before the images of this passage were opened: unglossed letter, never transcribed or decoded. Blind transcription frozen and stamped (DigiCert 7 Dec 2026 15:28:45 GMT) before any decoding. key_v2 = key v5 with u/v and i/j folded, plus every code of the passage absent from the key (34 codes, ILL included) valued 'xqxq' so that it counts as a failure. Lexicon = lang/lexicons/es.json.gz at origin/main 6544bd8076, folded the same way, no proper names added. Threshold 0.45 calibrated on the training letter only (lex 0.535 there, best control 0.179). A lex pass is not a reading: the >= 95 % words-read rule still applies before any 'solved' claim."
+}
