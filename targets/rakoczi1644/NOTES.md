@@ -2,7 +2,7 @@
 
 Status: read in part (17 holes in about 120 cipher words, read share about 0.86, under the 0.95 bar; the PR called it read). Two independent readings agree: this folder's (PR #1435) and CraigVG's (issue #1407), see `COMPARISON_issue1407.md`.
 
-Contributed by **minimumnz** (https://github.com/minimumnz), 7 December 2026; primary transcription and decryption by an AI session, independently blind-verified on fresh manuscript strips + codebook pages by an independent AI session (`gpt-6.2-astra`, see `VERIFY.md`). No human palaeographer checked the text.
+Contributed by **minimumnz** (https://github.com/minimumnz), 7 December 2026; primary transcription and decryption by an AI session, independently blind-verified on fresh manuscript strips + codebook pages by an independent AI session (see `VERIFY.md`). No human palaeographer checked the text.
 
 ## Document and images
 
