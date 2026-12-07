@@ -92,7 +92,7 @@
       "known plaintext",
       "cleartext context"
     ],
-    "attack": "archive decipherment",
+    "attack": "known plaintext",
     "human_role": "Amund S. Erichsen directed the work, chose the target and quality bar, and oversaw verification; no human palaeographer checked the images (AI sessions only).",
     "tools": [
       "Riksarkivet IIIF full-size images (ffmpeg half-page band crops)",
@@ -101,9 +101,8 @@
       "docs/_check_reading.py"
     ],
     "models": [
-      "Gemini 4 Neon (orchestration and verification)",
-      "Claude Opus 5.5 (transcription, decoding and translation)",
-      "Claude Fable 5.2 (independent audits)"
+      "AI sessions of the contributor uppla (orchestration and verification; transcription, decoding and translation; independent audits), tools not named here",
+      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20): replay of verify_code3.py, reading review"
     ],
     "first_date": "2026-12-06",
     "last_date": "2026-12-07"
@@ -160,7 +159,7 @@
     {
       "date": "2026-12-07",
       "kind": "verification",
-      "what": "Five rounds of independent audit by Claude Fable 5.2 plus one independent adversarial audit by Gemini 4 Neon (catching and resolving NNNN000 enciphered numerals, speculative hole glosses, 12 English translation errors, clear-text cursive fixes, 1069=y, 7 unused EM spill-over singletons, hopken1735 0/115 comparison, and pre-PR split/reference checks) plus deterministic scripts/verify_code3.py verification across PYTHONHASHSEED=1 and 999 under python3 -O (identical output, 25/25 frozen SHA-256 checks passed, 3-point tamper self-test passed). Checked by AI sessions only; no human palaeographer.",
+      "what": "Five rounds of independent AI audit plus one independent adversarial AI audit (catching and resolving NNNN000 enciphered numerals, speculative hole glosses, 12 English translation errors, clear-text cursive fixes, 1069=y, 7 unused EM spill-over singletons, hopken1735 0/115 comparison, and pre-PR split/reference checks) plus deterministic scripts/verify_code3.py verification across PYTHONHASHSEED=1 and 999 under python3 -O (identical output, 25/25 frozen SHA-256 checks passed, 3-point tamper self-test passed). Checked by AI sessions only; no human palaeographer.",
       "result": "worked"
     }
   ],
@@ -288,9 +287,17 @@
         "language": "sv",
         "state": "read in part",
         "read_share": 0.909,
-        "summary": "Höpken and Carlson's 63-page Secret Riksdag Relation from Constantinople (20/31 October 1740), restating the report sent with the murdered Major Sinclair in April 1739 and surveying Ottoman finances, military and naval forces, foreign relations (Persia, the Emperor, Venice, Poland, Russia, France, the Maritime Powers, and Sicily), the 1739 peace and confrontation with French ambassador Villeneuve, the Swedish-Ottoman defensive alliance, Levant trade, and portraits of Sultan Mahmud I and his chief ministers."
+        "summary": "Höpken and Carlson's 63-page Secret Riksdag Relation from Constantinople (20/31 October 1740), restating the report sent with the murdered Major Sinclair in April 1739 and surveying Ottoman finances, military and naval forces, foreign relations (Persia, the Emperor, Venice, Poland, Russia, France, the Maritime Powers, and Sicily), the 1739 peace and confrontation with French ambassador Villeneuve, the Swedish-Ottoman defensive alliance, Levant trade, and portraits of Sultan Mahmud I and his chief ministers.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
+          "date": "2026-12-07",
+          "reader_kind": "model",
+          "note": "Read pages 430L-433R of the reading and translation as sentences against the marked alignment: 18th-century chancery Swedish that construes (the Porte's belief, through its ministers and the dragoman Ghika, that Sweden would not join the war; the Russian money spent on the Reis Effendi), with holes marked in place. B, not A: 9.1% of cipher words are holes, guesses or repairs, 11% more rest on ?-flagged digits, and the transcription is by AI sessions only. Spot check against the image: R0003582 image 430, lines 1-4 of 430L (2378 1467 ... 2066 2412 samt ... 2928 1231 ...) match the transcription group for group. verify_code3.py re-run in the review (500 shuffles, seed 42): all strict checks PASS."
+        },
+        "note": "Verbatim share 0.909 (4,614 of 5,075 rejoined cipher words); excluding the words that rest on ?-flagged digits it is 0.889 (4,510 of 5,075), so under the 0.95 bar either way."
       }
     ],
-    "notes": "Complete 63-page bare October 1740 Secret Riksdag Relation in Code 3 (catalogue 1771, with cross-volume 1742 gloss verification from catalogue 2244). reading_review left for maintainer review per CONTRIBUTING.md."
+    "notes": "Complete 63-page bare October 1740 Secret Riksdag Relation in Code 3 (catalogue 1771, with cross-volume 1742 gloss verification from catalogue 2244). Reading review recorded in the maintainer review (round 20)."
   }
 }
