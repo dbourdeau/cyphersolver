@@ -74874,7 +74874,7 @@
    "why": "A stray Césy dispatch of the first Constantinople years; Césy ciphers are held in the repo for 1637 (vizani1637 notes) and in BnF, so a key family may exist.",
    "importance": 3,
    "solvability": 3,
-   "verify": "Ask AD Gironde for a scan of G 919 art. 19; compare with BnF Césy ciphers (fr. 16158 family) and the Dutch/Venetian copies.",
+   "verify": "Obtain the 1622 Gironde letter G 919, art. 19. Compare its signs with Césy’s outgoing 10 July 1628 letter to Louis XIII, Archives diplomatiques, La Courneuve, 133CP/3, ff. 686–688, which has contemporary interlinear plaintext. Record overbars before comparing. Also check the BnF Césy material and the Dutch/Venetian copies.",
    "links": [
     {
      "href": "https://archives.gironde.fr/archive/fonds/FRAD033_IR_G/view:490464",
@@ -74883,6 +74883,14 @@
     {
      "href": "https://www.arcsi.fr/doc/Tant/420.pdf",
      "label": "ARCSI, D. Tant, Autres codes (list entry)"
+    },
+    {
+     "href": "https://doi.org/10.3406/gazar.1971.2184",
+     "label": "Edmond Lerville, 1971, pp. 18–21, two different ciphers in the 1628 exchange"
+    },
+    {
+     "href": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/5qmv9n0gzckh",
+     "label": "Archives diplomatiques, 133CP/3, Correspondance politique, Turquie, 1600–1628"
     }
    ],
    "prior_art": "open as far as checked (9 Nov 2026): known.py nothing on G 919 or Césis; web search found only the Tant list; not searched in DECODE by hand",
@@ -74905,8 +74913,8 @@
      "edition": "Web search for Halphen / Césy correspondence editions found no edition of the 1622 letter; the Gironde piece is a stray item in a Bordeaux clergy bundle, so no calendar is expected. Césy's embassy 1619-1640 is studied (1942 thesis, Turkish articles) but none mentions this letter.",
      "literature": "Three web searches (Gironde G 919 Césis; Césy cipher; Halphen/Césy edition) found only the Tant list for this item."
     },
-    "key_check": "No Césy code list is known: targets/vizani1637/NOTES.md records 'no Vizani or Césy code list known' and Césy's own minutes (BnF fr. 16154-16155) are microfilm only. Nothing held can be tried on a 1622 letter whose cipher is unseen.",
-    "key_held": "None held for Césy; vizani1637 (Prinkipo 1637, outside key) is a different correspondent's cipher and was not tested on this letter (unseen).",
+    "key_check": "The 1622 Gironde cipher has yet to be imaged or tested. Edmond Lerville, La Gazette des archives 72 (1971), pp. 18–21, reports that Césy’s outgoing letter of 10 July 1628 has contemporary interlinear clear. He recovered 36 numerical values and describes letter homophones, syllables, words and value-changing overbars. He found that the reconstructed substitutions failed on the king’s 10 September 1628 reply, which uses a different code. Whether the 1628 outgoing key fits the 1622 letter is unknown. The article prints the July letter’s text, without a complete numerical key table.",
+    "key_held": "Candidate parallel witness identified at 133CP/3, ff. 686–688. The holding catalogue identifies the volume and Césy. Lerville supplies the folios and the partial reconstruction. The 1628 ciphertext and a diplomatic transcription of its signs are still needed for comparison with G 919, art. 19.",
     "duplicates": "known.py 'G 919', 'Césy', 'Gironde' run; only this lead, the sweep files and vizani1637 (BnF fr. 16158, different letter). Gironde Ligeo search for the bundle shows a single ciphered item.",
     "verdict": "open"
    },
