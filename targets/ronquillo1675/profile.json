@@ -46,10 +46,10 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No decipherment with the letter.",
-    "partial": false
+    "source": "Reported by research/sweep_2026-12-06_pares_ronquillo/README.md: a clear extract of the 6 April letter at PARES 3688100 images 92-97. Not seen by the contributor, not verified here; found after the reading was made.",
+    "partial": true
    },
    "length": {
     "tokens": 1252,
@@ -107,8 +107,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "The recipient's clerk deciphered the Hamburg letter of 1 Jan 1675 in its margins (PARES 3528993, images 10-13) and a few lines of 25 March 1675 (PARES 3688100, image 63). No key sheet and no reading of the letter of 6 April 1675 were found: DECODE, Cryptiana and the repository ledgers searched 6-7 Dec 2026 (lead 4019, issue #1215); Rodriguez Villa's 1874 edition covers Ronquillo's Polish mission of 1674. CODOIN not searched volume by volume.",
-   "found": "before attempt"
+   "where": "The recipient's clerk deciphered the Hamburg letter of 1 Jan 1675 in its margins (PARES 3528993, images 10-13) and a few lines of 25 March 1675 (PARES 3688100, image 63). A clear extract of the 6 April letter is reported at PARES 3688100 images 92-97 (sweep of 6 Dec 2026; not verified), and a clear reading of 25 March at images 70-79. No key sheet and no printed reading found: DECODE, Cryptiana and the repository ledgers searched 6-7 Dec 2026; Rodriguez Villa's 1874 edition covers Ronquillo's Polish mission of 1674. CODOIN not searched volume by volume.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images",
@@ -195,6 +196,12 @@
    ],
    "what": "Sense reading of the 6 April passage after the measurement: 478 of 611 cipher words sure (0.782), 94 doubtful, 39 unread; 18 values proposed from context (key_additions.tsv), kept out of key.tsv.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Integration review: the sweep of 6 Dec 2026 (research/sweep_2026-12-06_pares_ronquillo) reports a clear extract of the 6 April letter at 3688100 images 92-97. Not opened; the reading was not checked against it. Strict recount: 27 words supplied from key_additions.tsv moved from sure to holes (0.782 to 0.738).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -206,10 +213,10 @@
   ],
   "class": "read in part",
   "key": "partial",
-  "fraction_read": 0.782,
+  "fraction_read": 0.738,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_1675-04-06_img88-89.md, Measure: 478 sure words of 611 cipher words; 0.936 if the 94 doubtful words were granted",
+  "fraction_read_source": "NOTES.md, Review recount: 451 sure words of 611 cipher words; the contributor's count in reading_1675-04-06_img88-89.md is 478 (0.782) and counted 27 words whose values come from key_additions.tsv (sense of this letter) as sure; 0.936 if the 94 doubtful words were granted",
   "codes_open": {
    "open": 33,
    "total": 143,
@@ -242,7 +249,7 @@
    {
     "item": "images 90-91 of the 6 April letter and the other system A letters (9 March, 21 June 1675)",
     "blocker": "not-attempted",
-    "detail": "Catalogue 4027 and 4028."
+    "detail": "Catalogue 4027 and 4028. The sweep of 6 Dec 2026 reports clear counterparts of several system A letters in the same units (3688100 images 92-97 for 6 April); none opened or transcribed."
    }
   ],
   "notes": "Not a solved cipher: a probable key and a partial reading, submitted so that others can improve them. Validation: Two pre-registered held-out tests missed their bars (verification/RESULT_v1.json: char 0.757 < 0.85; RESULT_v2.json: lex 0.440 < 0.45 and < 0.467). Both are far above their 200 random controls (z 10.1 and 15.7). Bars not changed after the result.",
@@ -270,11 +277,11 @@
     "translation": "reading_1675-04-06_img88-89_en.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.782,
+    "read_share": 0.738,
     "cipher_words": 611,
-    "holes": 133,
+    "holes": 160,
     "summary": "Ronquillo answers on the rumoured repudiation of the Queen by Charles II of England; fears the campaign will be lost in delays; sets out a second plan sent to The Hague: the troops of Celle and of the Westphalian circle joined to the Duke of [?Lorraine] for a diversion through Champagne, and 10 to 11 thousand allied men for the Duke of Villahermosa.",
-    "note": "read_share is by words: sure words only; [?word] counted as holes.",
+    "note": "read_share is by words: sure words only; [?word] and the 27 words supplied from key_additions.tsv (19_, uy, 20_, of, L, 76) count as holes (review recount, 7 Dec 2026).",
     "reading_review": {
      "grade": "B",
      "by": "Claude (Fable 5.2, session of 7 Dec 2026, the session that wrote the reading), for Brice Dudout",
