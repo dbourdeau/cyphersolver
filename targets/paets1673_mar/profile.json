@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "paets1673_mar",
+  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 1 March 1673: unglossed numeric cipher passage on scan 0035R (Nationaal Archief 3.01.18 inv. 385, catalogue 4333)",
+  "documents": [
+    {
+      "id": "1673-03-01",
+      "read": "read in part",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scan 0035 right (docketed 1 March 1673 on scan 0043); catalogue 4333",
+      "date": "1673-03-01",
+      "year": 1673,
+      "country": "Netherlands",
+      "route": "Adriaan Paets (Dutch ambassador, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+      "places": {
+        "from": "Madrid",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Scan 0035R carries no contemporary decipherment.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 317,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1673-03-01.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief IIIF scan NL-HaNA_3.01.18_385_0035 (2000 px high-resolution crops)",
+        "image_quality": "good",
+        "notes": "32 numeric runs (317 tokens); independently blind-verified by a separate AI session on two fresh crops (VERIFY.md) with 100% token agreement."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Alphabet 2 (33=a..55=z) of Adriaan Paets's 3-alphabet numeric substitution system plus 3-digit nomenclator codes.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "commas"
+    },
+    "distinct_symbols": 27,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 3
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names",
+        "titles",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "Same 3-alphabet numeric key recovered in targets/paets1673_feb/ (catalogue 4332)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment on scan 0035R; no printed edition found.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "minimumnz (contributor) directed the AI sessions that applied the Paets 1673 sibling key, transcribed scan 0035R, ran the blind verification pass, and produced the Dutch reading and English translation.",
+    "tools": [
+      "decode.py (deterministic key application)",
+      "Nationaal Archief IIIF crops"
+    ],
+    "models": [
+      "OpenAI Codex (independent blind second transcription and verification pass)"
+    ],
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-08"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Downloaded Nationaal Archief IIIF scan NL-HaNA_3.01.18_385_0035 at 2000 px.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Applied Alphabet 2 (33=a..55=z) and glossed codes 137, 194, 255 from sibling target paets1673_feb to all 32 numeric runs on scan 0035R.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Independent blind verification by a separate AI session on two fresh crops (VERIFY.md): reproduced all 32 runs (317 tokens) with 100% agreement, including both Latin legal clauses.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Alphabet 2 (33-55) from sibling target paets1673_feb reads every alphabetic word on scan 0035R; two unglossed 3-digit codes (390, 396) remain unresolved holes.",
+    "first_break": true,
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "verification": [
+      "independent verification",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "sibling key application, transcription of scan 0035R (317 tokens), Dutch/Latin reading, English translation, and blind second verification pass",
+        "date": "2026-12-08",
+        "source": "https://github.com/minimumnz",
+        "published": false
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1673-03-01",
+        "label": "1 March 1673, scan 0035 right (32 cipher runs)",
+        "transcription": "transcription_1673-03-01.txt",
+        "decryption": "decryption_1673-03-01.txt",
+        "reading": "reading_1673-03-01.md",
+        "translation": "translation_1673-03-01.md",
+        "language": "nl",
+        "state": "read in part",
+        "summary": "Paets warns Fagel that article 7 of his instructions cites the 22 Feb 1672 Dutch-Spanish convention, which only covers ending an alliance (medium dissolvendae societatis) rather than wartime obligations (conditiones praestandas in ipsa societate), and asks for concrete minimum commitments before negotiating a full treaty.",
+        "read_share": 0.92,
+        "cipher_words": 50,
+        "holes": 4,
+        "note": "Counted strictly: 46 sure cipher words of 50 cipher word-units (1 omitted letter in h[a]est + 3 occurrences of unglossed codes [390], [396] counted as holes)."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue 4333 (NL-HaNA 3.01.18 inv. 385, scan 0035R). Remaining pages of 1 March 1673 reserved for follow-up.",
+    "fraction_read": 0.92,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_1673-03-01.md: 46 sure cipher words of 50 cipher word-units (4 holes)"
+  }
+}
