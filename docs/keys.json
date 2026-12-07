@@ -6134,6 +6134,14 @@
    "by": "impossiblebearclaw with an AI model",
    "year": 1543,
    "note": "Consonant bases with five regular superscript vowel marks and a few cross and tick variants, recovered by annealing on cipher lines 1-7 and frozen with a FreeTSA timestamp before lines 8-13 were transcribed; measured once on them (0.5211 against a best of 0.1580 for 9,999 shuffled keys). targets/ruggieri1543/key.tsv."
+  },
+  {
+   "id": "k-grana1650-alphabetical",
+   "label": "Grana's alphabetical number code, Madrid 1650: letters 2-32, syllable families of five numbers, ten words (key_table.tsv)",
+   "kind": "rebuilt here",
+   "by": "NikhilAPatel with an AI model",
+   "year": 1650,
+   "note": "99 values rebuilt from the letter of 28 April 1650 and its contemporary decipherment in the same unit (AHNOB OSUNA, CT.13, D.6, images 5-11) and applied to the letter of 9 April 1650; 18 (m) and 44 (bu) are not attested and come from the alphabetical order. Not a held-out test. targets/grana1650/contributor_nikhilapatel/key_table.tsv."
   }
  ],
  "links": [
@@ -10024,6 +10032,12 @@
    "target": "ruggieri1543",
    "how": "rebuilt from",
    "note": "key recovered from cipher lines 1-7 alone, frozen, and measured once on lines 8-13 (0.5211 against 0.1580)"
+  },
+  {
+   "key": "k-grana1650-alphabetical",
+   "target": "grana1650",
+   "how": "rebuilt from",
+   "note": "key table rebuilt from the 28 April 1650 cipher and its period decipherment; applied to the 9 April letter, read in part (15 of 163 words rest on a corrected or supplied sign)"
   }
  ],
  "sources": [
@@ -11740,6 +11754,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ruggieri1543-rome"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-grana1650-alphabetical"
   }
  ],
  "unlinked": {
@@ -13279,6 +13297,16 @@
    "key": "k-ariosto1559-k",
    "target": "ruggieri1543",
    "note": "the 1559 Este table (Greek- and Latin-shaped signs with raised digits) was compared with the 1543 syllabary and does not read it; the other Este-chancery keys of the repository also differ"
+  },
+  {
+   "key": "k-dudout-albornoz1648-k2",
+   "target": "grana1650",
+   "note": "K2 of the Albornoz embassy applied to the 575 numeric groups of the 9 April letter agrees with the Grana key on 31 (5%), chance level; K1 (k-dudout-albornoz-k1) agrees on none"
+  },
+  {
+   "key": "k-dudout-albornoz-k1",
+   "target": "grana1650",
+   "note": "K1 (royal cipher of 1644-45 for Albornoz) applied to the 9 April letter agrees with the Grana key on none of its numeric groups"
   }
  ]
 }

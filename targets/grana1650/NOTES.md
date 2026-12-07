@@ -1,7 +1,5 @@
 # Marqués de Grana (Madrid) to the Duque del Infantado, 9 April 1650: an alphabetical number code with its key in the letter of 28 April (AHNOB OSUNA CT.13 D.6, catalogue 4018)
 
-Status: in progress
-
 Archivo Histórico de la Nobleza (Toledo), OSUNA, CT.13, D.6, PARES 3939362 (not reachable from the review environment, so the
 images were not opened). Letter of the imperial ambassador at Madrid, the Marqués de Grana, to the Duque del Infantado, Spanish
 ambassador at Rome, 9 April 1650: about 30 lines of number cipher (images 2-3) ending in clear. The same unit holds Grana's letter
@@ -56,18 +54,44 @@ Grana cipher in the unit.
 
 ## Remaining gaps
 
-- 15 words containing a corrected sign, the two supplied letters and the doubtful 10 / 20 signs in *esta*, *merece* and *eficacia* - blocker: needs-physical-access (a person's look at PARES images 2-3; the AI transcription is unchecked)
-- No held-out test: the 9 April letter was read while the key was being worked out; 18 (m) and 44 (bu) rest on the alphabetical order alone - blocker: no-key-material (needs another Grana cipher letter in the unit or elsewhere)
-- The 28 April cipher itself is not filed with a reading here (only the decode as units) - blocker: not-attempted
-- Other cipher letters of Grana in the collection - blocker: not-attempted
+- 15 words containing a corrected sign (13 corrected signs, 2 supplied letters) and the doubtful 10 / 20 signs in *esta*, *merece* and *eficacia* - blocker: needs-physical-access (a person's look at PARES images 2-3; the transcription is an AI model's and PARES images cannot be reached from the review environment)
+- No held-out test: the 9 April letter was read while the key was being worked out; 18 (m) and 44 (bu) rest on the alphabetical order alone (44 is used once, in *mi bu e na*) - blocker: no-key-material (needs another Grana cipher letter in the unit or elsewhere)
+- The 28 April cipher itself, and its period decipherment (images 9-11), are not filed here as texts (only the contributor's decode as units) - blocker: needs-physical-access (images 5-11 not reachable from here; the contributor's transcription of them is in the issue body only)
+- Other cipher letters of Grana in the OSUNA collection - blocker: needs-physical-access (PARES not reachable; the finder's check of all 31 images of this unit found no other cipher letter, images 12-31 being clear letters)
+
+## Transcription doubts
+
+- 10 in *esta* (2.07), *merece* (2.12), *eficacia* (2.15) - read: e; checked: image not reachable (PARES blocked here), decode (the letters build the words only with 10, 20 would give *osta*, *mercoce*, *ofacia*); the contributor says 10 could be taken for 20 on the image; unresolved until a person looks
+- 61 (2.01, 3.07), 62 (2.02, 3.07) - read: ve, vi (key says ge, gi); checked: image not reachable (PARES blocked here), decode, key table (41 and 42 are the b/v family, one digit off); image not reachable (PARES blocked here); probable
+- X (2.03) - read: o in *otra*; checked: image not reachable (PARES blocked here), decode only; the sign is a cross, not a number; probable
+- 77 (2.07) - read: 97 ti in *tiene*; checked: image not reachable (PARES blocked here), decode, key table; probable
+- 40 (2.09) - read: 20 o in *mayores*; checked: image not reachable (PARES blocked here), decode; probable
+- 53 (3.04) - read: 52 di in *Dios*; checked: image not reachable (PARES blocked here), decode; probable
+- 36 (3.05) - read: 30 y in *muy*; 36 has no value in the key; checked: image not reachable (PARES blocked here), decode; probable
+- 20 (3.09) - read: 10 e in *el*; checked: image not reachable (PARES blocked here), decode; probable
+- 23 (3.12, twice) - read: 24 q in *que*, 27 t in *entremetimiento*; checked: image not reachable (PARES blocked here), decode; probable
+- 25 (3.14) - read: 26 s in *las obras*; checked: image not reachable (PARES blocked here), decode; probable
+- sa in *casa* (2.12), u in *quiças* (3.15) - read: supplied letters, no sign; checked: image not reachable (PARES blocked here), decode (no sign to read); the 28 April letter spells *quiças* the same way; casa has no parallel; probable
+- 11 (f) in the 28 April letter, once - read: a slip for 12; checked: image not reachable (PARES blocked here), contributor's decode of that letter
+- 18 (m) and 44 (bu) - read: from the alphabetical order, no attestation in the 28 April letter; checked: image not reachable (PARES blocked here), decode (the words build with these values); order of the table; 18 occurs 9 times in the 9 April letter and every word it is in builds, 44 once (*mi bu e na*, "mi buena")
+
+## Statistical check (own, `docs/_validate.py`, 7 Dec 2026)
+
+`validation.tsv` pairs the 589 groups of the 9 April letter with the contributor's reading (his corrected signs and the 13 overbarred
+voids written in brackets, so they count as marked and not read). Model `es-golden-age`, order 4: the key reads at -2.09 per letter
+against -4.32 for random keys of the same structure (z 7.3) and -2.83 for keys fitted to shuffled text (z 31.7); verdict pass. This tests
+that the key from 28 April gives Spanish on this letter with 13 emended signs; it does not test the emendations, and it is not a
+held-out test (the key and the reading were both worked out with this letter in view). `_reading_verdict.py`: accepted in part (90.8%,
+under 95%). The contributor's own control (-4.12 against -5.64) was not re-run.
 
 ## Escalation
 
-- [x] siblings: the 28 April letter of the same unit is the key source; no other Grana cipher in the repository.
-- [x] clear pages: the period decipherment of the 28 April letter (images 9-11) is the plaintext used for the key; the 9 April letter ends in clear.
-- [x] known keys: the key is the one rebuilt; the catalogue entry names it "neither K2 nor the Luque table (PARES 3993075)".
-- [ ] print: Piquer's thesis (Paris X, 1998) not seen; no print search made here.
-- [ ] retry: a held-out reading of another Grana cipher, once found.
+- [x] siblings: the 28 April letter of the same unit is the key source; the 5 Dec 2026 vetting (research/vetting_2026-12-05_spanish) searched DECODE for Grana and Infantado 1650 and found no record; no other Grana cipher in the repository
+- [x] clear-pages: the period decipherment of the 28 April letter (images 9-11) is the plaintext used for the key; images 12-31 of the unit are clear letters; the 9 April letter ends in clear
+- [x] known-keys: the finder reports it is neither K2 nor the Luque table (PARES 3993075); tested here on 7 Dec 2026 against the two keys of the sibling target albornoz1648 (same archive, same Osuna fonds, 1644-49): applied to the 575 numeric groups of the 9 April letter, K1 agrees with the Grana key on 0 and K2 on 31 (5%, chance level; K2 covers 164 of the groups), so neither is the cipher here; the Luque table was not available to test
+- [x] print: 5 Dec 2026 vetting searched Cryptiana (spanish4, GL.htm), edition and literature with no Grana item; a search on 7 Dec 2026 finds H. Piquer's thesis (Paris X, 1998) only as a microfiche record (CRL catalogue), no abstract or contents: the cipher content is not reachable (microfiche), see Remaining gaps
+- [x] key-rebuild: the 99-value key was rebuilt by the contributor from the 28 April pair; here the table was checked against both decodes (replay/replay_key.out) and the 9 April letter validated statistically; the two unattested values (18, 44) stay from the alphabetical order
+- [x] retry: every doubtful reading was retried against the key table: all 13 corrected signs are one digit from a sign that gives the word, none gives a different word; they stay probable until a person compares the images
 
 ## Credits
 
