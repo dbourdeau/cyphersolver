@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 1772: Simon Dorffler's despatches from Poland to the King: numeric cipher passages in German letters — help solve it</title>
+<title>No. 1772: Simon Dorffler's despatches from Poland to the King, 1680-83: numeric cipher passages in German letters (the despatch of 6 Dec 1682 read here) — help solve it</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/1772.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/solve/1772.html">
-<meta property="og:title" content="No. 1772: Simon Dorffler's despatches from Poland to the King: numeric cipher passages in German letters">
+<meta property="og:title" content="No. 1772: Simon Dorffler's despatches from Poland to the King, 1680-83: numeric cipher passages in German letters (the despatch of 6 Dec 1682 read here)">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta property="og:description" content="Sweden&#x27;s Polish resident during the Sobieski years; the same hand&#x27;s 1686-89 volume (next row) carries the same style of cipher. An unread cipher of 1680-1683, with instructions for an AI agent.">
 <meta name="twitter:card" content="summary_large_image">
@@ -51,8 +51,8 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 1772 · class B · priority 5.9 · open</p>
-  <h1>Simon Dorffler's despatches from Poland to the King: numeric cipher passages in German letters</h1>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 1772 · class B · priority 5.9 · attempted, open</p>
+  <h1>Simon Dorffler's despatches from Poland to the King, 1680-83: numeric cipher passages in German letters (the despatch of 6 Dec 1682 read here)</h1>
   <p class="sub">Sweden's Polish resident during the Sobieski years; the same hand's 1686-89 volume (next row) carries the same style of cipher.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1680-1683</dd>
@@ -75,7 +75,7 @@ This page: https://cyphersolver.com/solve/1772.html
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
 THE CIPHER
-  Title:          Simon Dorffler's despatches from Poland to the King: numeric cipher passages in German letters
+  Title:          Simon Dorffler's despatches from Poland to the King, 1680-83: numeric cipher passages in German letters (the despatch of 6 Dec 1682 read here)
   Date:           1680-1683
   Correspondents: Simon Dorffler, resident -&gt; Charles XI
   Place:          Warsaw
@@ -88,12 +88,13 @@ THE CIPHER
     - image 304: https://sok.riksarkivet.se/bildvisning/R0003594_00304
 
 WHAT IS KNOWN
-  Status: Catalogue: plain "Brev till Kungl. Maj:t". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.
-  Outcome so far: not yet attempted by the project
+  Status: Narrowed 7 Dec 2026: the despatch of 6 Dec 1682 (image 304 right, 23 cipher lines) is read with Dörffler's original key (targets/dorffler1682/, PR #1439, contributor minimumnz; key transcribed by Mike German) and left the catalogue as a target, but the volume stays: the cipher on the left page of image 304 (the earlier part of that despatch), image 277 and every other cipher run of the 484 images are open. Catalogue: plain "Brev till Kungl. Maj:t". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.
+  Outcome so far: attempted, open
   Prior-art check: open as far as checked (2 Nov 2026: known.py found nothing on the shelfmark or the correspondents; DECODE and the repo hold no record; no web search, Tomokiyo, Lasry or edition searched)
-  Check first: Page the volume; combine with 19/102 (marginal summaries there) to rebuild the code.
+  Check first: Transcribe the cipher on image 304 left and image 277, and apply the original key (research/dudout_dorffler1773/original_key/, used unchanged for the despatches of 1682 and 1689); page the rest of the volume for further cipher runs.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/dorffler1682/NOTES.md
+  Related write-up: https://cyphersolver.com/dorffler1682.html
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -159,12 +160,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Numeric nomenclator-type cipher (2-3 digit numbers) between clear German lines, no decipherment written over the number runs on image 277; the rest of the German text is clear. (https://sok.riksarkivet.se/bildvisning/R0003594_00277 (Diplomatica Polonica SE/RA/2115/I/19/100, Dorffler 1680-1683), viewed in Chrome 2 Nov 2026; checked 2026-11-02 by claude fleet vetting) <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00277" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Catalogue: plain "Brev till Kungl. Maj:t". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (2 Nov 2026: known.py found nothing on the shelfmark or the correspondents; DECODE and the repo hold no record; no web search, Tomokiyo, Lasry or edition searched).</p>
-<p><b>Check first.</b> Page the volume; combine with 19/102 (marginal summaries there) to rebuild the code.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="dorffler1682.html" title="Simon Dörffler (Kraków) → Charles XI, one cipher passage of 23 lines in a German despatch, Riksarkivet, Diplomatica Polonica SE/RA/2115/I/19/100 (R0003594) image 304 right">dorffler1682</a></span></p>
+<p><b>Status and prior art.</b> Narrowed 7 Dec 2026: the despatch of 6 Dec 1682 (image 304 right, 23 cipher lines) is read with Dörffler's original key (targets/dorffler1682/, PR #1439, contributor minimumnz; key transcribed by Mike German) and left the catalogue as a target, but the volume stays: the cipher on the left page of image 304 (the earlier part of that despatch), image 277 and every other cipher run of the 484 images are open. Catalogue: plain "Brev till Kungl. Maj:t". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.</p>
+<p><b>Outcome so far.</b> attempted, open Prior-art check: open as far as checked (2 Nov 2026: known.py found nothing on the shelfmark or the correspondents; DECODE and the repo hold no record; no web search, Tomokiyo, Lasry or edition searched).</p>
+<p><b>Check first.</b> Transcribe the cipher on image 304 left and image 277, and apply the original key (research/dudout_dorffler1773/original_key/, used unchanged for the despatches of 1682 and 1689); page the rest of the volume for further cipher runs.</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/dorffler1682/NOTES.md" rel="noopener">targets/dorffler1682/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682" rel="noopener">the folder</a>)</li></ul>
-
+<p>Related write-up: <a href="dorffler1682.html">dorffler1682.html</a></p>
 
 <h2>Scores</h2>
 <dl class="facts">
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8ec5e9e3"></script>
+<script src="catalogue-data.js?v=43179280"></script>
 <script src="site.js?v=5159cf23"></script>
 </body>
 </html>
