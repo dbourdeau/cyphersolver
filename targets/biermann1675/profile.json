@@ -252,6 +252,37 @@
     "notes": "Doubtful glyphs are kept with a ? in the transcription and listed in minimumnz/1675-06-24_reetz_transcription_doubts.tsv (H02, L08, L14, L15, L16, L23, R05, T12). Length: 685 cipher groups (decode_reetz.py); docs/_check_profile.py --measure gives 855 tokens because it splits the words of the clear phrases in angle brackets."
    },
    "read": "read in part"
+  },
+  {
+   "id": "kopibog-1675-liliencron",
+   "read": "not read",
+   "shelfmark": "Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, S-1418 (Conrad Biermanns kopibog), 26 dispatches to Andreas Pauli von Liliencron in Vienna, 5 Jan to 24 June 1675, fols. 5v-248v",
+   "date": "1675-01-05 to 1675-06-24",
+   "year": 1675,
+   "country": "Denmark",
+   "route": "Conrad Biermann (Copenhagen) -> Andreas Pauli von Liliencron (Vienna)",
+   "places": {
+    "from": "Copenhagen",
+    "to": "Vienna"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [],
+    "source": "none; the clear German around the cipher passages (two dispatches are wholly in clear) gives context",
+    "partial": false
+   },
+   "length": {
+    "tokens": 11077,
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Witnesses of 26 dispatches by AI readers under the contributor's direction (Craig Vander Galien, issue #1386), two holdout dispatches transcribed after the key was frozen and a blind second reader on five sides; 11,077 cipher slots counted from his alignments. Not compared with the images here."
+   }
   }
  ],
  "system": {
@@ -323,7 +354,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-12-05"
+  "last_date": "2026-12-07"
  },
  "solution": [
   {
@@ -591,6 +622,26 @@
    ],
    "what": "Concordance of 201, 435 and 547 over six transcriptions (replayed, agrees with the comment): 201 Espagne in five places (8 May, 25 May, 24 Jun), 435 flotte in six, 547 ministre in seven places in four dispatches (13 Feb, 13 Mar, 8 May, 25 May), 13 Feb at the place where Dudout's Høeg decipherment of the same day reads 'de plusieurs de nos ministres'; 13 Feb has no separate plural s where 8 and 25 May do; the trial value tres was discarded. Also 205 Suède (12 places, in the May literals only). Proposals, not adopted: sense only, no clear word beside any of the groups, no person's check; the June count stays 203 of 237 (205 of 237 if 201 and 435 were taken as sure).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "what": "Contributor's partial key for the Liliencron letters (German, numbers 14-707 with graphic signs): 133 inherited entries plus 13 revised letter or syllable values and conjectural words, with an evidence note for each value; strict coverage 10,611 of 11,077 slots (95.79%); holdout dispatches 9 March and 13 April tested the inherited key and contain no revised value (issue #1386, Zenodo 10.5281/zenodo.24904665; his figures, not re-run).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay (replay/replay_liliencron.py): recount of the 26 alignments gives 11,077 slots, 10,611 mapped (95.79%), 159 word conjectures, 288 unmapped, 19 uncertain, agreeing with his coverage table dispatch by dispatch; all 10,484 inherited slots carry the key value (127 differ only by an umlaut mark on the number). Agreement of alignments, key and table; not of witnesses with the manuscript. The German language-model check could not be run (corpus host blocked).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -631,7 +682,7 @@
    {
     "item": "letters without a surviving key (Lilienkron, Gioë Moscow, Reetz in Spain except 24 June, Lindenow, Klingenberg, Lincker, Meyercrone 2 Jan, Høeg 21 June, Lente 21 June)",
     "blocker": "not-attempted",
-    "detail": "Reetz, 24 June 1675, is read in part with the contributor's working key (minimumnz/, issue #1303); the other Reetz letters, whose repeated groups gave that key, are not in this folder."
+    "detail": "Reetz, 24 June 1675, is read in part with the contributor's working key (minimumnz/, issue #1303); the other Reetz letters, whose repeated groups gave that key, are not in this folder. Lilienkron (Liliencron): a partial key and readings of 26 dispatches are filed from issue #1386 (liliencron_cvg/); not counted by the 19 Nov rule."
    },
    {
     "item": "document A p105.24: one open-square sign",
@@ -656,6 +707,11 @@
     "item": "Reetz key: the contributor's working key is not tested on a letter that did not shape it, and no archive key sheet for the Spanish family is known",
     "blocker": "no-key-material",
     "detail": "The 83-entry February table, the 106-entry March table (23 new, 616 changed) and the 124-entry June table were supplied on 5 Dec 2026 and replayed: June equals the integrated key; the 13 Feb, 20 Feb and 13 Mar literals are reproduced exactly; the March table values 619 of 685 June groups (the comment's 624 is not reproducible on the integrated transcription), and 0.867 and 0.911 of 8 and 25 May. Every supplied letter was read with the key, so this is coverage on letters that did not build the March table but were not frozen first; a held-out test frozen before a letter is read was not made."
+   },
+   {
+    "item": "Liliencron dispatches: word division and sure/probable/hole count of the contributor's readings; the two undigitised units named in his prior-art note (Koncepter til Conrad Biermanns kopibog 1-130; Liliencron's Kongelige ordrer 4-105)",
+    "blocker": "not-attempted",
+    "detail": "his witnesses are not compared with the images here"
    }
   ],
   "notes": "In progress. Read with the image-55 key: document A and eleven Høeg letters (2 Jan - 9 Feb 1675) in this folder, 26 further Høeg and Meyercrone letters by Brice Dudout (dudout/). fraction_read is measured on document A only. The eleven Høeg letters read here are not yet listed in documents[] or outcome.texts. The letter to Gioë in England of 12 January 1675 (Tomáš Pavuk, issue #720) is listed in outcome.texts as read in part; it is not in fraction_read. Six letters to Gioë in England and Schröder (23 and 30 January, 6 and 13 February; 19 and 23 January), contributed by minimumnz (issues #1286, #1287, #1289, #1292, #1293, #1296), are read in part with the same key (minimumnz/), 24 of 29 to 63 of 67 cipher words sure; they are not in fraction_read. The letter to Reetz in Madrid of 24 June 1675 (minimumnz, issue #1303) is the first of the Spanish family read in part, with the contributor's own rebuilt key (not K55); 203 of 237 cipher words sure; it is not in fraction_read.",
@@ -756,6 +812,14 @@
     "date": "2026-12-05",
     "note": "Reetz key, follow-up on issue #1303: the February (83), March (106) and June (124) tables, transcriptions of the 13 Feb, 20 Feb and 13 Mar 1675 letters with partial French readings and translations, comparison transcriptions of 8 and 25 May and a concordance of 201, 435 and 547 (minimumnz/reetz_early/); the 124-entry table and three literal outputs replayed exactly; worked with OpenAI Codex, no person checked the transcriptions; credit for the independently deciphered Høeg text of 13 Feb: Brice Dudout",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1303",
+    "published": false
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "The 26 Liliencron dispatches of 1675: witnesses, partial key with evidence per value, sign-by-sign alignments, German readings and English translations, with AI tools",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386",
     "published": false
    }
   ],
@@ -1429,6 +1493,17 @@
     },
     "summary": "(Cipher) Biermann tells Reetz that the Spanish minister Lyra has paid his master's share of the levy money outside Hamburg and without the remittance costs, has paid only half of the fleet subsidy, and that none of the nine ships the States promised has reached the Sound; the King nevertheless presses on, has put 16,000 men in the field, and expects Spain and the States to pay the arrears and the subsidies for the action from the requisition or at least from 1 June. In clear: the Grand Chancellor's talk with the Spanish envoy and the deputies from Gottorp.",
     "note": "read_share is by words (rule of 19 Nov 2026): 203 of 237 cipher words sure, counted again at the review word by word (count_reetz.py in minimumnz/) with the groups of the four values the contributor calls provisional (619, 461, FRAMEDQ, 231) and the six values met once and fitted to their word (PY, Csup, 21, 20, 600, 740) as holes; the contributor's own count is 211 of 238 and a count without the six once-met values is 209 of 237. Not K55: the key is the contributor's working key for the letters to Reetz (minimumnz/1675-06-24_reetz_key.tsv, 624 of 685 groups valued by the March table unchanged, 667 with the June additions), rebuilt from letters not in this folder; decode_reetz.py rerun here reproduces the contributor's output exactly (685 groups, 667 valued, 9 doubtful, 9 unvalued). No person has checked the transcription against the images."
+   },
+   {
+    "doc": "kopibog-1675-liliencron",
+    "label": "26 dispatches to Liliencron, readings of the contributor",
+    "transcription": "liliencron_cvg/documents/inventory.tsv",
+    "decryption": "liliencron_cvg/documents/1675-05-11/alignment.tsv",
+    "reading": "liliencron_cvg/documents/1675-05-11/german.md",
+    "state": "decoded, not read",
+    "language": "de",
+    "summary": "Danish diplomacy at Vienna in the first half of 1675: the allies' declaration of war on Sweden, the fleet subsidy (600,000 Reichsthaler first named), the Lüneburg troops, the French ambassador.",
+    "note": "Candidate readings with strict sign coverage 95.79%; the edition gives no sure-word count, conjectural words and context values keep their uncertainty. 11 May shown as the sample reading."
    }
   ]
  }

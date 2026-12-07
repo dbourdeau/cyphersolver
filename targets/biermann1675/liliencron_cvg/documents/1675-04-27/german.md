@@ -1,0 +1,5 @@
+# 27. April 1675 · Bl. 151v–152v
+
+Hochgeehrter Herr Landdrost und Gesandter! Abermals hat die Post nichts von Ihnen gebracht. Das befremdet umso mehr, als die gedruckten Avisen melden, der kürzlich von hier abgegangene kaiserliche Kurier sei wieder in Wien eingetroffen und habe seine Briefe abgegeben. Gewiss haben Sie geschrieben. Wo die Pakete geblieben sind, ist unbegreiflich. Die beiden letzten waren außen als am 15. dieses Monats gleichzeitig in Hamburg eingetroffen bezeichnet.
+
+Hier stehen die Dinge wie zuvor. Alles beruht auf den Beschlüssen, die in [278: dem Haag?] genommen werden. Dort bestehen [188: die Generalstaaten?] auf der Freiheit des Handels nach [249: Schweden?] und wollen ohne diese Freiheit den Krieg gegen jene Krone nicht anfangen. Auch der spanische Minister macht weiterhin Schwierigkeiten wegen der Subsidien für die Flotte des Königs. Er gibt vor, weder Geld noch Anweisung dazu zu haben. Gleichwohl verstärkt der König seine Vorbereitungen nach Kräften und sucht sich in eine solche Lage zu setzen, dass er auf jeden Notfall [gerüstet?] sei. Ich verbleibe.

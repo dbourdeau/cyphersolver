@@ -1,0 +1,7 @@
+# 11. Mai 1675 · Bl. 171–172v
+
+Hochgeehrter Herr Landdrost und Gesandter! Zur gleichen Zeit wie Ihr Bericht vom 25. April/5. Mai traf aus Holland die Nachricht ein, man sei sich unter den Alliierten endlich über die Kriegserklärung gegen Schweden einig geworden. Der fünfte Juni alten Stils sei dafür bestimmt. Die Minister des Königs hätten mitgewirkt.
+
+Der König hat stets beabsichtigt, den mit den [297: Alliierten?] geschlossenen Verträgen Genüge zu tun. Er hatte aber erwartet, dass Spanien und [244: Holland?] wegen der [623: Subsidien?] für seine Flotte nicht so große Schwierigkeiten machen würden, wie es tatsächlich geschehen ist. Statt sechsmal hunderttausend Reichstaler (Rthlr) versprechen sie nur [„zu vier …“, 200, 624, unklar] und nicht mehr als [240?] tausend zu geben. Statt der zunächst genannten achtzehn [439, 624: Schiffe?] wollen sie nur neun in die Ostsee schicken. Die Einzelheiten sind noch nicht eingetroffen. Bis zur nächsten Post muss das Urteil darüber ausgesetzt werden.
+
+Wie verlautet, wollen die Alliierten die lüneburgischen Truppen weiterhin in Flandern einsetzen. Das wäre der gemeinsamen Sache sehr nachteilig und gefährlich und würde den König bedenklich stimmen. Der Herr Gesandte soll darauf hinwirken, dass man davon abgeht und die Truppen hier unten eingesetzt werden können. Aus Frankreich hört man, der französische Botschafter M. de Terlon solle durch M. de Gravel, der in Regensburg war, abgelöst oder zurückgerufen werden. Ich verbleibe.

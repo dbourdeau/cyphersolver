@@ -1,0 +1,7 @@
+# 25. Mai 1675 · fol. 196v–197
+
+An Herrn Liliencron, Landdrost und außerordentlichen Gesandten. Ich schrieb meinem hochgeehrten Herrn mit der vergangenen Post vom 22. dieses Monats. Wegen meiner noch etwas anhaltenden Unpässlichkeit konnte ich seither nicht ausgehen. Da mit der gestern angekommenen ordentlichen Post nichts von ihm einging, berichte ich heute allein, dass Ihre Königliche [Majestät] entschlossen [ist], über die bereits auf den Beinen habenden sechzehntausend Mann, wozu sie durch die T[ra]ktaten verbunden, auch in den Grafschaften einige Verfassung anzustellen. Weil aber dieselben etwas eng und einige tausend Mann daselbst nicht lange subsistieren können, verlangt man zu wissen, ob es nicht eine Sache wäre, dass, gleicherweise [wie] Ihre Kaiserliche Majestät bereits an einige Stände des niedersächsischen Kreises [Befehl] erteilt, also auch solches an die Fürstin von Ostfriesland und andere benachbarte Stände des westfälischen Kreises geschehen möchte, damit man sich derselben auf den Notfall bedienen und [40: Ihre Königliche Majestät?] mit solcher Verfassung desto besser fortkommen könnte[n].
+
+Der Herr von Meyersberg hat noch keine Audienz gehabt. Die Ursache, warum er noch nicht darum angehalten, soll sein, weil einige seiner Kinder von den Pocken befallen sein sollen. Ich verbleibe.
+
+*Lesarten.* 600 im Zusammenhang als »ra« ergänzt, 348 als »ge«, 618″ als »sä«. Was der Kaiser den Ständen erteilte, bleibt grammatisch offen.

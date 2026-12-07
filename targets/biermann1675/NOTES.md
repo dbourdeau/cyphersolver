@@ -180,7 +180,7 @@ gap), and a comparison of the twelve letters read on both sides. Catalogue 465 n
 - Gioë, 12 January 1675: codes 123 and 488, the open square, 31, and an r that is not written in *par* - blocker: open-codes; 44 of 49 words sure. `new_values.tsv` proposes values for three of them; the other Gioë letters to England are the place to confirm them.
 - Reetz in Madrid, 24 June 1675 (`minimumnz/`): the groups 206, 241, 54, 658 18, 137, 201 and 435, the doubtful glyphs, the provisional values 619, 461, FRAMEDQ and 231 and the six values met once (PY, Csup, 21, 20, 600, 740) - blocker: open-codes; 203 of 237 cipher words sure (0.857). The meanings proposed for the unvalued groups (Hamburg, the States, Spain, the fleet, the ships) come from the Spanish treaty study and the Klingenberg letters of 24 and 28 June; for 201 (Spain, five places in the 8 May, 25 May and 24 June letters) and 435 (the fleet, six places) the contributor's later transcriptions of 8 and 25 May add second occurrences (`minimumnz/reetz_early/`, round 14), all by sense and none with a clear word beside the group, so they stay proposals (`proposed_values.tsv`) and the count stays 203 of 237 (205 if both were adopted, class unchanged); 206, 241, 54, 658 18 and 137 have no new evidence.
 - The Reetz key is the contributor's working key (`minimumnz/1675-06-24_reetz_key.tsv`), rebuilt from the February and March letters to Reetz and a parallel dispatch to Høeg; those letters are not in this folder, no archive sheet is known, and no held-out test was made (on the integrated transcription the March table values 619 of 685 groups, 628 with the doubtful glyphs, the June additions the rest: replayed in `minimumnz/reetz_early/replay_results.txt`, which also reproduces the contributor's 13 Feb, 20 Feb and 13 Mar literal outputs and the 124-entry key from the 83, 24 and 18 supplied rows; the 8 May and 25 May literals use about twenty values in no table) - blocker: no-key-material. The February and March letters that built the key are now in the folder as transcriptions with the contributor's partial readings (`minimumnz/reetz_early/`, not counted); a held-out test frozen before a letter is read, and a person's check of the transcriptions against the scans, are still open.
-- Letters without a surviving key (Lilienkron, Gioë in Moscow, Reetz in Spain (the 24 June letter excepted), Lindenow in Sweden, Klingenberg (since read in part with a rebuilt key: `targets/klingenberg1675/`), Lincker, Meyercron 2 Jan, Høeg 21 June, Lente 21 June) - blocker: not-attempted; the whole key volume was swept and nothing fits (keyhunt.md), so the next move is a key rebuild from the ciphertext (large volumes per family) plus the cribs listed above.
+- Letters without a surviving key (Lilienkron (now with the contributor's partial key and readings, `liliencron_cvg/`, not counted), Gioë in Moscow, Reetz in Spain (the 24 June letter excepted), Lindenow in Sweden, Klingenberg (since read in part with a rebuilt key: `targets/klingenberg1675/`), Lincker, Meyercron 2 Jan, Høeg 21 June, Lente 21 June) - blocker: not-attempted; the whole key volume was swept and nothing fits (keyhunt.md), so the next move is a key rebuild from the ciphertext (large volumes per family) plus the cribs listed above.
 - 23 March letter to Meyercron, p105.24: one open-square sign, most likely "l" - blocker: open-codes; one occurrence; Dudout's reading of the same letter (`dudout/texts/1675-03-23_meyercrone_reading.md`) and his 19 Paris letters are the retry material.
 
 ## The letter to Gioë in England of 12 January 1675 (contributed by Tomáš Pavuk, issue #720)
@@ -265,6 +265,40 @@ paragraph (252 right) is in clear and is not counted; it is the contributor's ed
 transcription is an AI model's, not checked against the images by a person or here; the key was not tested on a
 letter that did not shape it, and no shuffled-key control was run.
 
+## The Liliencron dispatches (Craig Vander Galien, issue #1386, round 18, 7 Dec 2026)
+
+Craig Vander Galien (GitHub CraigVG) published with AI tools under his direction "Conrad Biermann to Andreas Pauli von
+Liliencron, 1675: a cipher edition" (Zenodo 10.5281/zenodo.24904665, CC BY 4.0): 26 dispatches to the Danish envoy in Vienna
+(5 January to 24 June 1675; two of them wholly in clear, two distinct ones of 30 March on one leaf), each with a witness, a
+sign-by-sign alignment, a German reading and an English translation, and a partial key with an evidence note for every value. This
+is the "Lilienkron" family of the survey above (German, numbers 14-707, signs), which had no key here. Files as downloaded on
+7 Dec 2026 are in `liliencron_cvg/` (`documents/<date>/`, `documents/inventory.tsv` and `coverage.tsv`, `key/`, his prior-art note
+and licence). Not filed: his code, README, CHECKS and evidence folder, and the 22 May apparatus, which name the AI tools by product.
+
+What he reports (his figures, not re-run): the inherited 133 entries and 13 revised letter or syllable values have independent
+review support; two holdout dispatches (9 March, 13 April) were chosen in advance and tested the inherited key and contain no
+revised value; a blind second reader met eight revised values. Strict coverage is 10,611 of 11,077 cipher slots (95.79%), which
+counts signs given a letter or syllable, not words read; he states that the readings are candidates and that conjectural words
+and later context proposals keep their uncertainty (for instance the calculation after the 600,000 Reichsthaler fleet subsidy of
+11 May). Priority is called provisional: two undigitised units may hold a draft, key or contemporary reading (*Koncepter til
+Conrad Biermanns kopibog* 1-130; Liliencron's *Kongelige ordrer* 4-105). Fabricius (Historisk Tidsskrift 8. r. II, 1909-10, p. 37
+n. 2) is credited with an unsuccessful search for the key of the dispatches other than Meyercrone's.
+
+Checked here (`replay/replay_liliencron.py`, output `replay/replay_liliencron.out`): the recount of his 26 alignments gives 11,077
+slots, 10,611 mapped (95.79%), 159 word conjectures, 288 unmapped and 19 uncertain, and agrees with his `coverage.tsv` for every
+dispatch; all 10,484 `inherited` slots carry the value of his key (127 differ only by the umlaut written as a suprascript mark
+on the number); the key has 163 entries (133 inherited, 14 context, 11 word conjectures, 5 row predictions). The 11 May German
+reading is sense throughout (the allies' declaration of war on Sweden fixed for 5 June old style, six hundred thousand
+Reichsthaler asked for the fleet and a lesser sum offered, nine ships instead of eighteen, the Lüneburg troops in Flanders, the
+French ambassador). This tests alignments, key and table against each other; the witnesses are not compared with the manuscript
+images here, and the German language-model check could not be run (its corpus host is blocked from this environment). Not
+checked: his holdout figures, his search for earlier editions (Laursen's *Danmark-Norges Traktater* VI, Fabricius) and the
+claim that the 8 June marriage reservation was known from another source.
+
+State: not read by the repository's count (no sure-word share is given; the coverage is of signs). The key is his and partial.
+His transcription of "Lilienkron" overlaps no reading filed here; the image-55 key (K55) is a different family. No comparison of
+the two key tables was attempted.
+
 ## Transcription doubts
 
 For the letter to Gioë in England of 12 January 1675 (`transcription_1675-01-12_gioe.txt`); the earlier letters of this folder predate the rule. The image is Arkivalieronline image 015, right page, enlarged with no overlay; the independent transcription is the second reader's, made without the key.
@@ -323,6 +357,8 @@ For the Reetz letter of 24 June 1675 (issue #1303; read: as the contributor tran
 - `key.tsv`: the image-55 key; `decode.py`: applies it to a transcription.
 - `minimumnz/1675-06-24_reetz_*`: the Reetz letter of 24 June 1675 (transcription, doubts, the contributor's working key, decryption, ledger, reading, translation, holes); `minimumnz/decode_reetz.py` applies that key, `minimumnz/count_reetz.py` recounts the sure words.
 - `transcription_p104-105.txt`, `ct_1675-03-23.txt`: the 23 March cipher; `reading_1675-03-23_meyercron.md`.
+
+- `liliencron_cvg/`: Craig Vander Galien's Liliencron edition (26 dispatches, partial key v3.0); `replay/replay_liliencron.py` recounts it.
 
 ## Readings contributed by Brice Dudout (28 Oct 2026)
 
