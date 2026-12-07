@@ -199,6 +199,12 @@
    ],
    "what": "Not pre-registered: the HIGH Berlin table on R1944 (inv. 257, 31 Jan 1801; Daniel's transcription, ^ read as v) scores 0.77 on 26 decoded words against the clear copy (best control 0.26-0.33 by seed). A hint that R1944 is in the same code. Counter-check on R1946 (toulon1803 alignment): 24 of 26 shared HIGH codes disagree; unsettled.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review (round 20): replayed the frozen held-out measurement (mesure_berlin.py on TABLE-BERLIN-H.tsv, N 26): score 0.8750, 40 decoded words, best of 200 controls 0.3922, gap 0.4828; rebuilt TABLE-BERLIN.tsv from the alignments to the frozen hash 7a91ca2f...; the pre-registration and addendum hashes match their DigiCert replies (08:19:53 and 08:41:40 GMT); replayed the R1944 hint (0.7692 on 26 words, gap 0.4615 with seed 1800). The HIGH-only switch was made after development scores (declared). Not checked: the images and the transcriptions.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -238,7 +244,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Berlin table extended with inv. 255 and 256 (seven pairs), one pre-registered held-out test on N° 26 of inv. 256 (passed barely), R1944 hint; by Claude agents (Opus 5.5) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 255 and 256, not reproduced.",
+    "note": "Berlin table extended with inv. 255 and 256 (seven pairs), one pre-registered held-out test on N° 26 of inv. 256 (passed barely), R1944 hint; by Claude agents run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 255 and 256, not reproduced.",
     "date": "2026-12-07"
    }
   ],
