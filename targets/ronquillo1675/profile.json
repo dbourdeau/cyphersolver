@@ -277,10 +277,11 @@
     "note": "read_share is by words: sure words only; [?word] counted as holes.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+     "by": "Claude (Fable 5.2, session of 7 Dec 2026, the session that wrote the reading), for Brice Dudout",
      "reader_kind": "model",
+     "independent": false,
      "date": "2026-12-07",
-     "note": "Read as sentences against the English translation: four paragraphs of coherent Spanish on the rumoured repudiation of the Queen of England and the 1675 campaign plan, with every hole marked in place. Graded B, not A: 478 of 611 cipher words are sure (0.782), 94 are doubtful and 39 unread; the key is not validated (two pre-registered held-out tests missed their bars: verification/RESULT_v1.json char 0.757 < 0.85, RESULT_v2.json lex 0.440 < 0.45 and < 0.467); the transcription was not checked against the images by a person. Grade given by the contributor's session, to be confirmed or changed by the maintainer who reviews."
+     "note": "Read as sentences against the English translation: four paragraphs of coherent Spanish on the rumoured repudiation of the Queen of England and the 1675 campaign plan, with every hole marked in place. Graded B, not A: 478 of 611 cipher words are sure (0.782), 94 are doubtful and 39 unread; the key is not validated (two pre-registered held-out tests missed their bars: verification/RESULT_v1.json char 0.757 < 0.85, RESULT_v2.json lex 0.440 < 0.45 and < 0.467); the transcription was not checked against the images by a person. The share read (0.782) counts the sure words only. Discussion of the two missed tests: https://github.com/dbourdeau/cyphersolver/issues/1215#issuecomment-7486658960 and https://github.com/dbourdeau/cyphersolver/issues/1215#issuecomment-7487008692. Grade given by the session that wrote the reading, not by an independent reader. No person has read it; the reviewer should record their own grade."
     }
    }
   ]
