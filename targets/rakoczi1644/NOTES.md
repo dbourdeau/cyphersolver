@@ -25,6 +25,15 @@ Written from Sárospatak at the exact opening of George I Rákóczi's 1644 campa
 2. Noting that the Swedish General (Lennart Torstensson) is fighting in more distant kingdoms (the Torstenson War against Denmark, which broke out in Dec 1643–Jan 1644) while the Emperor is raising a substantial force against Transylvania, Rákóczi urgently requests Queen Christina to fulfill the treaty terms—specifically dispatching **136,000 imperial thalers** (*136000 imperialibus*) and **3,000 infantry** (*3000 peditibus*).
 3. Crucially, learning that the allies are already deliberating on a general peace (*de tractanda et concludenda universali pace*, the early Westphalian negotiations), Rákóczi presses Sweden to recognize Transylvania as a full confederate under the plenipotentiary letters (*literae plenipotentiales*, code `1954`) so that **the free exercise of religion may be restored** (*ut liberum religionis exercitium restituatur*) and Transylvania may **by no means be excluded** from the settlement (*nosque illinc exclusi minime habeamur*).
 
+## Outcome method (decided 7 Dec 2026)
+
+`outcome.method` is **read after matching with key from external sources**, not "read with known key". The README Conventions and `docs/_methods.py` separate the two this way: *known key* is a key already identified for this document or its correspondence (on its archive or DECODE record, published for it, filed with it); *external key matched* is an existing key that had not been connected with the document and was found to fit. Here:
+
+- The codebook is a facsimile on Wikimedia Commons (`Racozy-Chiffer-Transsylvanica.pdf`). It is not filed in the volume with the letter (`vetting.key_in_volume` is empty), the Riksarkivet record of the letter does not point to it, and no DECODE record ties it to the letter. It sits in the vetting block as `key_held`.
+- The match was made by the catalogue vetting of 6 Dec 2026 (the opening `60.42.63` = *cum* and `1954` = *litterae plenipotentiales* fit the table), then applied line by line by both readers. Neither reader recovered a key.
+- The Latin table is evidently for Rákóczi's correspondence with Sweden (its title and contents), which is the argument for "known key". It was not settled here who made the facsimile, from which archive copy, or whether any earlier source applied it to this letter, because the PDF could not be fetched (HTTP 429). If a source is found that already ties this codebook to the 22 February 1644 letter, the method should be changed to *read with known key*.
+- Extent is unchanged by this choice: read in part (17 holes in about 120 cipher words, 0.86), under the 0.95 bar.
+
 ## Transcription doubts
 
 - `694^u` (L05) - read: `[?exercitu]` (codebook `694` = *felicitas*); checked: image, decode, blind the verifier; likely scribal transposition or neighboring code slip for *exercitu*.

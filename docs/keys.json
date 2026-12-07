@@ -6198,6 +6198,23 @@
    "by": "Anton Zaytsev with an AI model",
    "year": 1853,
    "note": "One advertisement, Clay 1881 No. 493; key found by the contributor with an injective annealing solver on 22 symbols and seen to be regular afterwards; replayed here on the printed text (23 of 31 cipher words exact). Not a held-out test. targets/timesdominoes1853/decode.py."
+  },
+  {
+   "id": "k-hopken1740-code3",
+   "label": "Third Höpken-Carlson code (four-digit groups, 1000-2999), 665 gloss-attested values (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Amund S. Erichsen (uppla) with AI sessions",
+   "year": 1740,
+   "note": "A Swedish syllabary with word codes. A first key of 399 values built from the glossed May 1741 despatch and frozen passed two held-out tests (June 1740: 411 of 621 groups; September-December 1742: 2,859 of 4,293; p <= 0.0020 each); the final key aligns 10,852 glossed groups of R0003582 and R0003637 and keeps the 665 values the glosses attest strictly. targets/hopken1740_code3/key.tsv."
+  },
+  {
+   "id": "k-racozy-transsylvanica",
+   "label": "Swedish-Transylvanian Latin codebook, facsimile Racozy-Chiffer-Transsylvanica.pdf (Wikimedia Commons)",
+   "kind": "archive key",
+   "by": "not stated in the notes (a Swedish-Transylvanian Latin nomenclator; maker and archive copy not checked here)",
+   "year": null,
+   "found": 2026,
+   "note": "Alphabet table with five homophones per letter on p. 14 (right) and an alphabetical nomenclator numbered 115-1995 on pp. 2-10 and 13-14. Held as a key by the catalogue vetting of 6 Dec 2026 (60.42.63 = cum, 1954 = litterae plenipotentiales) and applied by two readers to the letter of 22 Feb 1644; 170 entries in targets/rakoczi1644/key.tsv. The PDF could not be fetched during the review, so key.tsv was not compared with it."
   }
  ],
  "links": [
@@ -10142,6 +10159,18 @@
    "target": "dorffler1689",
    "how": "read unchanged",
    "note": "applied unchanged to the 414 groups of the despatch of 17 May 1689; 127 of 140 cipher words read, the rest are clipped at the gutter or lost in Dörffler's enciphering"
+  },
+  {
+   "key": "k-hopken1740-code3",
+   "target": "hopken1740-code3",
+   "how": "rebuilt from",
+   "note": "built from glossed pages of the same code (R0003582 and R0003637), tested held out on two dispatches, applied to the bare 63-page report of October 1740"
+  },
+  {
+   "key": "k-racozy-transsylvanica",
+   "target": "rakoczi1644",
+   "how": "read unchanged",
+   "note": "the facsimile's table and 50 nomenclator entries applied to the letter by two readers; key.tsv not compared with the facsimile here"
   }
  ],
  "sources": [
@@ -11894,6 +11923,10 @@
   {
    "source": "s-mgerman",
    "key": "k-dorffler-original"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hopken1740-code3"
   }
  ],
  "unlinked": {
@@ -13474,6 +13507,11 @@
    "key": "k-bourdeaux1799",
    "target": "bourdeaux1808",
    "note": "Berlin table of 1799-1800: 47 shared codes, no shared value; a different repertory"
+  },
+  {
+   "key": "k-hopken1740",
+   "target": "hopken1740-code3",
+   "note": "the key of the second Höpken-Carlson code agrees with the Code 3 key on only 3 of 151 common groups (maintainer check); a different code"
   }
  ]
 }

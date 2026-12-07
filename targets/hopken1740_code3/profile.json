@@ -161,9 +161,10 @@
       "kind": "verification",
       "what": "Five rounds of independent AI audit plus one independent adversarial AI audit (catching and resolving NNNN000 enciphered numerals, speculative hole glosses, 12 English translation errors, clear-text cursive fixes, 1069=y, 7 unused EM spill-over singletons, hopken1735 0/115 comparison, and pre-PR split/reference checks) plus deterministic scripts/verify_code3.py verification across PYTHONHASHSEED=1 and 999 under python3 -O (identical output, 25/25 frozen SHA-256 checks passed, 3-point tamper self-test passed). Checked by AI sessions only; no human palaeographer.",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-07", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9916 tokens, 483 types, sv-modern order 4: reading -2.415 per letter; random keys -4.148 (z 12.6); key annealed onto shuffled ciphertext best -2.59 (mean -2.602, z 25.9); annealer on the real text -2.517. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-07", "model": "sv-modern", "file": "validation.tsv", "tokens": 9916, "types": 483, "tokens_per_type": 20.53, "score": -2.415, "nulls": {"random keys": {"n": 200, "mean": -4.148, "sd": 0.138, "max": -3.763, "z": 12.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.602, "sd": 0.007, "max": -2.59, "z": 25.9, "p": 0.1429}}, "power": -2.517, "verdict": "pass", "notes": "claimed per-occurrence score -2.428; polyphony 0.0; 399 unread tokens left out; annealer on the real text from random keys reached -2.517"}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
@@ -181,11 +182,7 @@
       "total": 689,
       "tokens_open": 413
     },
-    "verification": [
-      "contemporary decipherment",
-      "matched control",
-      "historical consistency"
-    ],
+    "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
     "provenance": "contributed",
     "key_file": [
       "key.tsv",
