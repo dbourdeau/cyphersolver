@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "rakoczi1644",
+ "catalogue_id": 4022,
+ "title": "George I Rákóczi to Queen Christina of Sweden, Sárospatak, 22 February 1644 (Riksarkivet R0003533_00008-00009, catalogue 4022)",
+ "documents": [
+  {
+   "id": "f08",
+   "read": "read",
+   "shelfmark": "Riksarkivet, Diplomatica Transsylvanica, SE/RA/2119/2119.5/4, item 3, R0003533_00008 right & R0003533_00009 left",
+   "date": "22 February 1644",
+   "year": 1644,
+   "country": "Sweden",
+   "route": "George I Rákóczi, Prince of Transylvania -> Queen Christina of Sweden",
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [],
+    "source": "None on the leaf; decoded from the surviving Swedish-Transylvanian nomenclator codebook (Wikimedia Commons Racozy-Chiffer-Transsylvanica.pdf)."
+   },
+   "length": {
+    "tokens": 374,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f08.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Public Riksarkivet IIIF scans R0003533_00008 and R0003533_00009 (2400 px wide)",
+    "image_quality": "good",
+    "notes": "Two independent blind passes (Gemini and OpenAI Codex gpt-6.2-astra) on full-width horizontal strips; one code-group disagreement (1554^ti vs 1154^ri) resolved on enlarged strip 2 as 1554^ti (suscepti)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "24-letter Latin homophonic substitution (3 arithmetic-progression 2-digit numbers + 1 reverse-alphabet letter + 1 symbol per letter) combined with a sequential alphabetical Latin nomenclator (115-1995) with superscript grammatical endings.",
+  "symbol_kind": "digits, letters and symbols",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 50,
+   "kinds": [
+    "words",
+    "names",
+    "titles",
+    "places"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "alphabetical",
+  "word_division": "lost"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "none found",
+   "where": "Catalogue 4022 vetting checked Szilágyi (1873), Wibling (1892), DECODE, Cryptiana, and literature; no prior reading located. Ötvös (1848) unavailable.",
+   "found": "no",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "surviving key",
+   "cleartext context"
+  ],
+  "attack": "surviving key",
+  "human_role": "minimumnz authorized target selection and PR submission; AI agents transcribed, decoded, and independently blind-verified from primary Riksarkivet scans and the Wikimedia Commons key facsimile.",
+  "tools": [
+   "Riksarkivet IIIF scans",
+   "Racozy-Chiffer-Transsylvanica.pdf codebook facsimile",
+   "decode.py"
+  ],
+  "models": [
+   "Gemini (primary transcription and reading)",
+   "OpenAI Codex gpt-6.2-astra (independent blind verification)"
+  ],
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "Fetched 2400-px public Riksarkivet IIIF scans R0003533_00008 and R0003533_00009 and Wikimedia Commons Racozy-Chiffer-Transsylvanica.pdf.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Transcribed complete 24-letter x 5-homophone table from p. 14 right and all 50 nomenclator codes occurring in the letter from pp. 2-10 and 13-14 into key.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "Transcribed all 24 cipher-bearing lines of R0003533_00008 right, decoded deterministically with decode.py, and produced Latin reading and English translation.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Independent blind verification by OpenAI Codex (gpt-6.2-astra) on the three horizontal manuscript strips and codebook pages (VERIFY.md): independently reproduced all 24 lines, 50/51 codebook values, and matching Latin/English reading.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "surviving",
+  "method": "existing key",
+  "method_basis": "Decoded directly using the surviving Swedish-Transylvanian Latin nomenclator (Wikimedia Commons Racozy-Chiffer-Transsylvanica.pdf, pp. 2-10 and 13-14).",
+  "contribution": [
+   "transcription",
+   "decipherment",
+   "verification"
+  ],
+  "verification": [
+   "independent verification",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "note": "complete transcription, decipherment from surviving codebook, Latin reading, and English translation of catalogue 4022",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "independent blind verification pass via OpenAI Codex (gpt-6.2-astra) on manuscript strips and codebook pages",
+    "date": "2026-12-07"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f08",
+    "label": "R0003533_00008 right & R0003533_00009 left (22 Feb 1644)",
+    "transcription": "transcription_f08.txt",
+    "decryption": "decryption_f08.txt",
+    "reading": "reading_f08.md",
+    "translation": "translation_f08.md",
+    "language": "la",
+    "state": "read",
+    "summary": "George I Rákóczi reports to Queen Christina from Sárospatak that he has launched his 1644 campaign against the Habsburg Emperor in Upper Hungary and taken the Trans-Tisza province bloodlessly save one fortress; warns that the Emperor is raising forces while Torstensson fights in distant kingdoms; urgently requests 136,000 imperial thalers and 3,000 infantry; and presses Sweden not to exclude Transylvania from universal peace talks so that religious liberty may be restored.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Independent blind Codex (gpt-6.2-astra) verification pass (model review, not a person)",
+     "date": "2026-12-07",
+     "note": "Continuous coherent diplomatic Latin across all three paragraphs, matching the English translation. One 2-word phrase (L20-L21) remains unresolved and several minor codebook-index scribal slips (694^u, 199^ros, 1037^e, 439^ito, 1562^ore, 1994) are explicitly marked."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Two-word phrase after defectum aliquem (L20-L21)",
+    "blocker": "scribal-garble",
+    "detail": "Literally decodes enabsenniawsd; resembles in absentia but ending remains unresolved."
+   },
+   {
+    "item": "Scribal codebook-index slips (694^u, 199^ros, 1037^e, 1994)",
+    "blocker": "scribal-error",
+    "detail": "Manuscript digits are clear but point to unrelated codebook headwords; contextually restored as [?exercitu], [?processuros], [?mediatione], [?pacem]."
+   }
+  ]
+ }
+}
