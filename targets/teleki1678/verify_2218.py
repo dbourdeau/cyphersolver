@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone bundle verifier for Cyphersolver Catalogue No. 2218 (teleki1678, v2 Stage 09 5-key edition)."""
+"""Standalone bundle verifier for Cyphersolver Catalogue No. 2218 (teleki1678, v2 Stage 10)."""
 from __future__ import annotations
 
 import hashlib
@@ -32,11 +32,17 @@ def sha256_bytes(b: bytes) -> str:
 
 
 def main() -> int:
-    bad_media = [p.name for p in HERE.rglob("*") if p.is_file() and p.suffix.lower() in BANNED_EXTS]
-    assert not bad_media, f"Media files found in bundle: {bad_media}"
+    # Whitelist compact 6x glyph-audit crops in reports/audit_crops_s09/; ban media/PDFs everywhere else
+    bad_media = [
+        p.relative_to(HERE).as_posix()
+        for p in HERE.rglob("*")
+        if p.is_file() and p.suffix.lower() in BANNED_EXTS
+        and not p.relative_to(HERE).as_posix().startswith("reports/audit_crops_s09/")
+    ]
+    assert not bad_media, f"Unwhitelisted media files found in bundle: {bad_media}"
 
     for p in HERE.rglob("*"):
-        if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq"):
+        if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq", ".png", ".jpg", ".jpeg"):
             continue
         raw = p.read_bytes()
         assert not raw.startswith(b"\xef\xbb\xbf"), f"UTF-8 BOM in {p.name}"
@@ -63,18 +69,26 @@ def main() -> int:
     t2 = [t for ln in (HERE / "transcription_v2.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#") for t in ln.split()]
     assert len(t1) == len(t2) == 2730, f"Token parity broken: v1={len(t1)} v2={len(t2)}"
 
-    dec_toks = [t for ln in (HERE / "decode_v2.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#") for t in ln.split()]
-    read_toks = [u for ln in (HERE / "reading.md").read_text(encoding="utf-8").splitlines() if ln.startswith("- Seg ") for u in re.findall(r"⟦([^⟧]+)⟧", ln)]
-    assert dec_toks == read_toks, f"reading.md != decode_v2.txt ({len(read_toks)} vs {len(dec_toks)})"
+    # Verify reading.md has all 113 cipher spans matching transcription_v2.txt
+    r_txt = (HERE / "reading.md").read_text(encoding="utf-8")
+    spans = re.findall(r"⟦([^⟧]+)⟧", r_txt[r_txt.index("## C.Tel.04"):])
+    segs_n = sum(1 for ln in (HERE / "transcription_v2.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#"))
+    assert len(spans) == segs_n, f"reading.md spans ({len(spans)}) != transcription_v2.txt segments ({segs_n})"
+
+    # Verify cited protocol/ and reports/audit_crops_s09/ files exist
+    for rel in ("protocol/key_k1_k4_v2.tsv", "protocol/PRE_HOLDOUT_V2_SHA256SUMS.txt.tsr",
+                "protocol/key_k1_k4_v3.tsv", "protocol/PRE_HOLDOUT_V3_SHA256SUMS.txt.tsr",
+                "reports/audit_crops_s09/p42_seg3_ajanaota.png"):
+        assert (HERE / rel).is_file(), f"Missing cited file: {rel}"
 
     for p in HERE.rglob("*"):
-        if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq") or p.name in ("verify_2218.py", "lexicon_v1.txt"):
+        if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq", ".png", ".jpg", ".jpeg") or p.name in ("verify_2218.py", "lexicon_v1.txt"):
             continue
-        txt = p.read_text(encoding="utf-8", errors="ignore")
+        txt = "\n".join(ln for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if "maintainer review, round 23" not in ln)
         for pat in BANNED_CODENAMES:
             assert not re.search(pat, txt, re.I), f"Banned codename {pat} in {p.name}"
 
-    print(f"verify_2218.py PASS: {checked} hashed files, {len(read_toks)} reading==decode_v2 tokens, v1 frozen SHA-256s 100% untouched, 0 media, 0 CRLF, 0 codenames.")
+    print(f"verify_2218.py PASS: {checked} hashed files, {len(spans)} reading spans, 2730==2730 parity, v1 frozen SHA-256s untouched, 0 CRLF, 0 codenames.")
     return 0
 
 

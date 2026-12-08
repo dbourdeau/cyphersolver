@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Key replay module for Cyphersolver Catalogue No. 2218 (teleki1678).
 Conforms to docs/_replay.py: applies key.tsv to transcription_v2.txt and
-compares against the word-segmented Hungarian reading in reading.md.
+compares against the 96 ⟦...⟧ cipher spans in reading.md.
 """
 from __future__ import annotations
 
@@ -37,8 +37,7 @@ def _load_key() -> dict[str, str]:
     return kmap
 
 
-def mechanical() -> list[tuple[str, list[list[tuple[str, str | None]]]]]:
-    kmap = _load_key()
+def _segment_labels() -> list[tuple[str, str, list[str]]]:
     segs: dict[str, list[list[str]]] = collections.defaultdict(list)
     cur_lid = None
     for ln in (HERE / "transcription_v2.txt").read_text(encoding="utf-8").splitlines():
@@ -46,7 +45,6 @@ def mechanical() -> list[tuple[str, list[list[tuple[str, str | None]]]]]:
             cur_lid = ln.split()[1]
         elif ln.strip() and not ln.startswith("#") and cur_lid:
             segs[cur_lid].append(ln.split())
-
     order_lids = [
         "C.Tel.04", "C.Tel.05", "C.Tel.07", "C.Tel.08", "C.Tel.11",
         "C.Tel.12", "C.Tel.16",
@@ -57,24 +55,36 @@ def mechanical() -> list[tuple[str, list[list[tuple[str, str | None]]]]]:
     for lid in order_lids:
         fam = FAM_OF[lid]
         for sn, toks in enumerate(segs[lid], 1):
-            word = []
-            for raw in toks:
-                cid = f"{fam}_{raw}"
-                if cid in kmap:
-                    val = kmap[cid]
-                    if val:
-                        word.append((cid, val))
-                else:
-                    word.append((cid, None))
-            out.append((f"{lid}_Seg{sn:02d}", [word]))
+            out.append((f"{lid}_Seg{sn:02d}", fam, toks))
+    return out
+
+
+def mechanical() -> list[tuple[str, list[list[tuple[str, str | None]]]]]:
+    kmap = _load_key()
+    out = []
+    for label, fam, toks in _segment_labels():
+        word = []
+        for raw in toks:
+            cid = f"{fam}_{raw}"
+            if cid in kmap:
+                val = kmap[cid]
+                if val:
+                    word.append((cid, val))
+            else:
+                word.append((cid, None))
+        out.append((label, [word]))
     return out
 
 
 def reading() -> dict[str, str]:
+    txt = (HERE / "reading.md").read_text(encoding="utf-8")
+    # Skip header conventions until first letter heading
+    body = txt[txt.index("## C.Tel.04"):]
+    spans = re.findall(r"⟦([^⟧]+)⟧", body)
+    labels = [lbl for lbl, _, _ in _segment_labels()]
+    assert len(spans) == len(labels), f"Expected {len(labels)} cipher spans in reading.md, got {len(spans)}"
     out: dict[str, str] = {}
-    pat = re.compile(r"^\s*\*\s+(C\.Tel\.\d+_Seg\d+):\s+(.*)$")
-    for ln in (HERE / "reading.md").read_text(encoding="utf-8").splitlines():
-        m = pat.match(ln)
-        if m:
-            out[m.group(1)] = m.group(2).strip()
+    for lbl, sp in zip(labels, spans):
+        s = re.sub(r"\[\?[^\]]+\]", " # ", sp)
+        out[lbl] = " ".join(s.split())
     return out
