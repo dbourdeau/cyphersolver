@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 222 distinct open targets, with 278 remaining. Twelve have visible online ciphertext and 210 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 223 distinct open targets, with 277 remaining. Thirteen have visible online ciphertext and 210 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -79,3 +79,10 @@ Promoted the partly ciphered Sokolnicka correspondence and two exact Western War
 Added four exact Mexican Foreign Ministry archive units (#5015-5018). The scan-backed case #5019 is one unread quotation in Pedro de Alba's 22 January 1948 telegram to Buenos Aires. The 699-page AEMCHI-1-3 file was screened. A matching worksheet labels the quotation's source as telegram 50161 but omits its text. Nearby paired and duplicate copies were excluded. Twenty-six reviewed derivatives from the second-half check were removed, reclaiming 6,571,196 bytes. The audit verified all 222 new entries and their rendered solve pages.
 
 [Foreign Ministry archive evidence](../sweep_2026-12-08_next500_sre/README.md) and [Mexico-Chile scan evidence](../sweep_2026-12-08_next500_aemchi/README.md)
+
+
+## Checkpoint 223
+
+Added late June 1947 radiogram no. 48 (#5020), scoped to the seven cipher groups following the readable text. The no. 49 follow-up has its own surviving worksheets and was excluded. The first-half audit records 55 detailed cipher-to-clear comparisons or candidate checks. Both review passes deleted all of their temporary images.
+
+[Mexico-Chile evidence and page audit](../sweep_2026-12-08_next500_aemchi/README.md)
