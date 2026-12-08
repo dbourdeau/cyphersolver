@@ -266,3 +266,33 @@ What supports the reading, and its limits:
   (chinesecrypto_e and _e2, as last modified 12 Nov 2026). Chinese printed collections (近代史資料, 護國文獻, the
   collected papers of Li Liejun) were not consulted, so nothing is claimed about earlier publication;
 - AI only; no person has checked the transcription or the reading. The JACAR image is not reproduced.
+
+### Maintainer review of PR #1481 (round 23, 8 Dec 2026)
+
+- Cherry-picked with its author kept. The three RFC 3161 tokens were re-read with `openssl ts -reply`: each imprint
+  matches the file it stamps (PREREG-731200.sha256 01:21:42, GEL-731200.sha256 01:24:05, RESULTAT-731200.txt
+  01:24:06 GMT); the certificate chain was not verified. These are the contributor's own kit, not `tools/holdout`,
+  and no freeze was posted to the registry issue: a timestamped notice, not a registered held-out test.
+- `python wangkan0523/wangkan.py strict` gives the failed test's run (31 of 55 triples with a character);
+  the default run gives 53 of 53, as in `wangkan_out.txt`.
+- **The test failed and stays failed.** One more flaw in its design: the "same code" branch also required at least 60
+  triples, and the sheet holds 53 to 55, so only "other code" or "indeterminate" could ever have been reached. The
+  identification of the code rests on the reading made afterwards (every triple gives a character, the addressees are
+  named by the courtesy names of telegram 2), not on the test.
+- **Holes, recounted strictly.** The "yi" rule is treated as a stated romanisation: `threekana.py` already reads the
+  typed "ye" as the kana e, "yi" is the same spelling of the kana i, and all 7 characters that use it make sense in
+  place. The circle is not: it is a hand-drawn mark that both transcribers left out of the group, read as o only after
+  the test, so 內 (group 37) counts as unread, with [?併] (group 29). Wang Kan's telegram: 51 of 53 read (0.962,
+  document read); target 317 of 328 (0.9665). Grades H 51, M 1 (內), I 1 (併).
+- Not checked here: the covering minute on view 29, the date (the stamp reads 廿[?]), and the image itself (JACAR
+  scans kept private by the contributor). "Zhang's army" stays unidentified.
+
+## Transcription doubts
+
+Listed for Wang Kan's telegram only (added 8 Dec 2026). The earlier telegrams' doubts are in the sections above and in
+`sankana/corrections.csv`; this page was first built before 21 Nov 2026.
+
+- `s` (typed group 2 `sesakushi`, third letter, view 30 row 1) - read: s (gives 協 in 協和); checked: image, decode, transcription; both AI transcriptions read s and note k, h or t as possible; 協和 is Li Liejun's courtesy name, as in telegram 2. Not seen by a person.
+- `c` (typed group 20 `hikichisa`, fifth letter) - read: c (gives 注 in 注力); checked: image, decode, transcription; both AI transcriptions read c and note o as possible; 注力萍鄉 reads. Not seen by a person.
+- circle (hand-drawn, before typed group 24 `soyikehe`, the inserted row) - read: o (gives 內 in 內應); checked: image, decode, transcription; both AI transcriptions leave it out of the group and note it; without it the triples lose their alignment from character 37. Unresolved: 內 counted as unread.
+- `so` (typed group 19 `yesomuyeta`, triple 29 `a-ye-so`, 佛) - read: [?併] (a-ye-se); checked: image, decode, transcription; both AI transcriptions read so; 佛肩 makes no sense, 併肩 does. Unresolved: conjecture, counted as unread.
