@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "fol452r",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "HHStA Wien, Reichskanzlei, Maximiliana 42-1-9-3, fol. 452r (AIS ID 4697527); clear-text slip 42-1-9-2, fol. 451 (AIS ID 4697526)",
    "year": 1514,
    "date": "22 March, year not written; 1514 by the contributor's argument, 1513 possible",
@@ -123,6 +123,15 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Recount on the coordinator's decision: words the slip supplies where the cipher is lost count as holes. 116 of 127 cipher words (91.3%), class read in part. Every gap is physical loss (tear or stain on cipher and slip) or a single-use cover word or sign with the slip lost at the same place; an image check (not reachable from the review network) could confirm the extent of the tears but not restore lost signs.",
+   "result": "partial",
+   "technique": [
+    "other"
+   ]
   }
  ],
  "outcome": {
@@ -131,7 +140,7 @@
    "verdict": "not applicable",
    "notes": "The key was read off the alignment with the clear-text slip fol. 451, not fitted by a solver, so the overfitting test does not apply; and the it-cinquecento corpus could not be fetched (archive.org refused by the review network, 8 Dec 2026). The key replay (replay.py) reproduces 386 of 387 valued signs."
   },
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was read off the alignment of the cipher with the clear-text slip fol. 451 filed and photographed with it (the slip identified by McBratney, PR #1178); no key of the time exists. The slip is more likely the draft that was enciphered than a decipherment of the time (it spells four words differently from the cipher), but in either case it is plaintext beside the ciphertext, not a key, so the outcome is neither read with a known key nor ciphertext-only. The recovered key restores the ten words or word ends the slip lost at its torn edge.",
@@ -170,9 +179,14 @@
   ],
   "gaps": [
    {
-    "item": "Cesar (l. 11), read as [?denari]",
+    "item": "Seven words or word ends lost in the cipher at the torn edge or in the water stain and given by the clear-text slip: Ci<tta>, sarem<o>, of<fe>riati, term<ini>, <de>, <et>, subi<to>",
     "blocker": "illegible",
-    "detail": "Cover word that occurs once; the slip is torn away at the same place (d[..]), so no plaintext gives it."
+    "detail": "The cipher signs are physically lost (tear, stain); the slip supplies the words, which the project's rule counts as holes, not read (coordinator's decision, 8 Dec 2026)."
+   },
+   {
+    "item": "Cesar (l. 11), read as [?denari]",
+    "blocker": "no-key-material",
+    "detail": "Legible cover word that occurs once; the slip is torn away at the same place (d[..]), so no plaintext or second occurrence gives its value."
    },
    {
     "item": "[?quel]li (ll. 12-13)",
@@ -182,7 +196,7 @@
    {
     "item": "[?Regio] (l. 14)",
     "blocker": "illegible",
-    "detail": "Only -sus of the cover word survives at the line start, the slip is lost there; formosus = Regio fits."
+    "detail": "Only -sus of the cover word survives at the line start and the slip is lost there; formosus = Regio fits."
    },
    {
     "item": "[n]ostre (l. 4)",
@@ -194,11 +208,11 @@
    {
     "doc": "fol452r",
     "language": "it",
-    "state": "read",
+    "state": "read in part",
     "summary": "An instruction in the voice of a ruler who speaks of 'noi et il stato' to an envoy who can speak to the Pope: the Pope is said to be negotiating to take Modena and Reggio and leave Parma and Piacenza to the Emperor; the envoy is to ask that the writer be recommended, argue that these cities are better in his hands, and offer help, apparently money, that the Pope could give the Emperor instead of what the Duke of Ferrara would pay. The contributor places it in Massimiliano Sforza's Milanese chancery, with Girolamo Morone in Rome as recipient, in March 1514 (1513 possible); that is his inference.",
-    "read_share": 0.9685,
+    "read_share": 0.9134,
     "cipher_words": 127,
-    "holes": 4,
+    "holes": 11,
     "transcription": "contributor_jaeger/transcription.txt",
     "decryption": "contributor_jaeger/decryption.txt",
     "reading": "reading_it.md",
@@ -215,7 +229,7 @@
   "key_file": [
    "contributor_jaeger/key.tsv"
   ],
-  "fraction_read": 0.9685,
+  "fraction_read": 0.9134,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "reading_it.md",
