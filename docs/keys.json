@@ -6420,6 +6420,20 @@
    "note": "alif 1 to ta' 9, ya' 10 to sad 90, qaf 100 to ghayn 1000, the public letter-number table of Arabic; applied unchanged to Wellcome MS Arabic 449 f. 1a, the zeros of tens and hundreds written as dots or loops (targets/qusuny1700/key.tsv)."
   },
   {
+   "id": "k-borch1777",
+   "label": "Borch family syllabic nomenclator, 1777-1778: one- to three-digit groups for letters, syllables and a few words (key.tsv, 199 entries)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw, with AI sessions; review corrections by the project",
+   "year": 1778,
+   "note": "Rebuilt from the decipherment of the time on the wrapper of Michał Jan Borch's Naples letter of 17 Feb 1778 (rkps 90 p. 589), the interlinear glosses of his letter of 22 July 1777 (pp. 518-519: 233 Turin, 314 Monsieur, 662 gi, 588 ep) and the alphabetical order of the 680-910 syllables; corrected and extended on the letter of 7 August (borch1778b). The same key.tsv serves both folders. Statistical test on a modern French model: pass.",
+   "image": {
+    "src": "borch1778b_crib.jpg",
+    "credit": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 90 p. 519, via the Ossolineum digital library",
+    "caption": "Glosses of the time over the groups of the 22 July 1777 letter, among them ep over 588.",
+    "page": "borch1778b.html"
+   }
+  },
+  {
    "id": "k-denis1795-vienna1134",
    "label": "Denis's plate of the invented alphabet of ÖNB Cod. 1134 (after Kollar), corrected here for both hands",
    "kind": "scholar's key",
@@ -10517,6 +10531,18 @@
    "note": "every group of /212 and /217 looked up by printed page and line: 257 of 269 cipher words read as written; 11 more one line or one figure off, to check on the scan; 1 open"
   },
   {
+   "key": "k-borch1777",
+   "target": "borch1778",
+   "how": "rebuilt from",
+   "note": "key rebuilt from the wrapper's decipherment of pp. 586-587 and the 1777 glosses; read the Naples letter and the Turin letter of p. 588"
+  },
+  {
+   "key": "k-borch1777",
+   "target": "borch1778b",
+   "how": "adapted",
+   "note": "the sibling key applied and extended here: nine corrections, new codes, the 7-prefix nulls, 588=ep from the 1777 gloss"
+  },
+  {
    "key": "k-denis1795-vienna1134",
    "target": "vienna1134",
    "how": "adapted",
@@ -12321,6 +12347,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-caulaincourt1814"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-borch1777"
   }
  ],
  "unlinked": {

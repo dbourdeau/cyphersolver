@@ -201,5 +201,6 @@ The places the retry graded sure are in `retry_346rv.tsv` and `retry_347rv.tsv` 
 - [x] clear-pages: ff.344-345 is the decipherment of September only; no decipherment of November is bound with it, and the C-2402 transcript omits the letter
 - [x] known-keys: the three numerical sheets of C11E 10 and every key file in the repository; none fits
 - [x] print: Roy 1959-60 read; web searches; nothing
+- [x] images (8 Dec 2026): Canadiana Héritage C11A reels C-4550 to C-4555 (3424x4360 px) are typed calendar cards of the transcripts, not the originals; C-4554 frame 639 is the card of the September letter (pp. 523-527) and no card exists for 6 Nov. No larger image of ff.346-347v is online.
 - [x] key-rebuild: September pair aligned in full with homophone classes; about 60 values added or corrected from November
 - [x] retry: every unread run and conjectural word of ff.346r-347v retried on new 6-8x crops with the extended key (268 places: 181 sure, 64 conjectural, 23 open) and regraded; frozen-key control run
