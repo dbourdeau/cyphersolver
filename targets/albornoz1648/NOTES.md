@@ -82,8 +82,8 @@ Prior work, checked on 28 October 2026. Daniel Bourdeau’s catalogue lists thes
 ## Remaining gaps
 
 24 July 1648 letter:
-- underlined A ("los [A]s", perhaps "inconvenientes") - blocker: open-codes; in the Oñate dispatches an underlined A is glossed "Italia" (frame 204 "en toda Italia"; 228 "como Italiano", A + 43 no), which gives no sense here; the sign in this letter may differ: workable (re-read copies A and B with this in mind)
-- ✗11 - blocker: open-codes; not found in 35 of the 37 frames 199-300 of OSUNA,CT.8,D.5 read on 8 Dec 2026; workable (frames 208 and 299 unread; a closer second reading of the others)
+- underlined A ("los [A]s", perhaps "inconvenientes") - blocker: no-key-material; the only glossed occurrences reachable, in the Oñate dispatches, read "Italia" (frame 204 "en toda Italia"; 228 "como Italiano", A + 43 no), which gives no sense here; copies A and B re-read on 8 Dec 2026 (PARES 3939398 images 2 and 5): the same underlined A in both; every glossed K2 frame of OSUNA,CT.8,D.5 has been read, so only a gloss in another archive would settle it
+- ✗11 - blocker: no-key-material; one group in both copies (copy A separates groups with dots and writes ✗11 without one); 11 alone is c in the glossed dispatches (175 "escritorio", 227 "credito", 229 "discreto", "creo"), so "que c" gives no sense; not found in any of the 50 glossed K2 frames of OSUNA,CT.8,D.5 (175-188, 199-300), all read on 8 Dec 2026
 - the group read "el" before "respondió" (copy B el, copy A ol; the sense wants él) - blocker: no-key-material; a writer's variant between the two copies
 - three probable letters (so{b}re, Ve{o}, {Be}atitud) and one restored word ([de]) - blocker: no-key-material; the signs as written give another letter (the b of sobre with the sign for a, the Be of Beatitud with vo, the o of Veo), and [de] is restored from the sense, not written; the key cannot change them
 Closed 8 Dec 2026: 74 = como (frame 280, "como lo espero", "tanto como"), 124 = ello (frames 228 "para ello", "con ellas" with a stroke; 229 "a ello haze merito"; 231 "todos ellos"); "Veo como pasastis" no longer needs the restored [que]
@@ -94,7 +94,8 @@ Closed 8 Dec 2026: 74 = como (frame 280, "como lo espero", "tanto como"), 124 = 
   would settle it
 - r m (line 3) before a struck sign - blocker: no-key-material; false start or word, extent unknown
 - da 2? ni? 2 (line 4) under the fold - blocker: illegible; a better image or the original
-- 169 (line 7) - blocker: open-codes; once, no glossed occurrence
+- 169 (line 7) - blocker: no-key-material; once, no glossed occurrence; not seen in the 50 glossed K2 frames of
+  OSUNA,CT.8,D.5 read on 8 Dec 2026 (read for the royal letter's code signs, so a 169 could have been passed over)
 - 57 in *quejas* (line 2) - blocker: no-key-material; series value, no glossed 57
 
 ## Read share over cipher words only, sure words only (18 Nov 2026)
@@ -152,8 +153,10 @@ copy); for this letter K2 was applied and extended from glosses of the time in i
 Asked by the claims review of the page: the glossed September-October 1648 dispatches of Oñate to Albornoz in
 OSUNA,CT.8,D.5 (PARES 3939460) seemed to use K2 and had not been searched for 74, underlined A, 124 and ✗11. Frames 199,
 200, 204-206, 208, 210-212, 215, 217, 227-232, 238-240, 258, 259, 261-264, 268, 269, 280, 281, 286, 287, 296-300 were
-fetched from PARES (about 1040 x 1340 px) and 35 of them read by eye against their marginal glosses (208 and 299 not
-read). Most are in K2; 199-200, 287 and 296 are in Oñate's other key (`targets/onate1648`).
+fetched from PARES (about 1040 x 1340 px) and read by eye against their marginal glosses; in a second pass the same day
+frames 208 and 299 (a clear letter and a docket), the 8 and 11 September dispatches at 175-184 and 186-188 (the other
+glossed frames the sweep table lists after August; the July-August glosses, frames 49-140, are in the other key) and
+copies A and B of the royal letter (PARES 3939398 images 2 and 5) were read too. Most are in K2; 199-200, 287 and 296 are in Oñate's other key (`targets/onate1648`).
 
 - 124 = ello: frame 228 "no tenian orden 146/ 177 124 ni la tuvieron" beside "no tenian orden ning[un]a pa ello, ni la
   tuvieron", and "mo 2 124/ 8 3 ri la m 52 17 48 2" beside "con ellas y asi partieron"; frame 229 "re 3 124 xa me be 47
@@ -164,13 +167,15 @@ read). Most are in K2; 199-200, 287 and 296 are in Oñate's other key (`targets/
   oficios", so the restored [que] is dropped. (Shapes like 74 on 228, 229 and 268 decode as 34 = gu from their glosses.)
 - underlined A: glossed "Italia" on 204 ("er tin A" beside "en toda Italia") and 228 ("A 43" beside "como Italiano");
   "los Italias" gives no sense in the royal letter, so it is not adopted there.
-- ✗11: not found.
+- ✗11: not found. Copy A writes it as one dotted group, as does copy B; 11 alone is c in the glosses (175, 227, 229).
+- 74 in the royal letter: copy A has "de 23. 74 La ra", a clear 74 (copy B writes the 7 open, like the 74 on 280).
+- 124 recurs on 176, 177, 178 and 187 (178 "ne 124 177 35", 187 "206 124 8" beside "sobre ello").
 
 Key additions appended to `key_K2b_additions.tsv`; `reading.md`, `decryption.txt` and `translation.md` updated.
 Recount of the royal letter (script over `reading.md`, italic clear text left out): 133 cipher words, 126 sure, holes
 so{b}re, Ve{o}, ‹el›, ‹A›s, [de], {Be}atitud, ‹✗11›: **126 of 133 = 94.7%**, still under the bar. Both letters:
-177 of 189 = 0.937. One reviewer, at the published resolution; a sign may have been missed. The gaps for the underlined
-A and ✗11 remain workable from material at hand.
+177 of 189 = 0.937. One reviewer, at the published resolution; a sign may have been missed. After the second pass every glossed K2 frame of the unit and both copies had been read; the underlined A and ✗11
+have no further material within reach, and every remaining gap has an outside blocker.
 
 ## Escalation
 
@@ -182,7 +187,7 @@ Both letters (the 24 July 1648 letter: K2 rebuilt from the 1649 plain copy, K1 t
 - [x] print: catalogue vetting and contributor's search, nothing
 - [x] key-rebuild: K2 extended from the glosses
 - [x] retry: every hole re-run with the extended key by the contributor; none closes
-- also for the royal letter's code signs (8 Dec 2026): 74 and 124 found glossed and read; underlined A conflicts; ✗11 not found in 35 of 37 frames
+- also for the royal letter's code signs (8 Dec 2026): 74 and 124 found glossed and read; underlined A conflicts; ✗11 not found; all 50 glossed K2 frames of OSUNA,CT.8,D.5 and both copies read
 
 ## Transcription doubts
 
