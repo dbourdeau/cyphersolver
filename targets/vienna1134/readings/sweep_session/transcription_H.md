@@ -136,3 +136,112 @@ l.16
 ### Tally, lines 9-16
 New against E: si le cuit, feu x2 (likely), ca{u}t x2, si le ca{u}d, boi{ue} ca{u}t, cuis en aue (l.15), Pren
 (l.13 confirmed, l.14 new), pis- (l.14). About +35 letters. E's "contra" on l.10 corrected to "or".
+
+## Lines 17-24
+
+l.17  reading: *auoc* **orge et** [..] [..] **aue** [..] [..] **de** *so{e}t*(?) **et le boi** *c{o}da*(?) . **pi** [..] [..]
+  Notes: as E, checked at 4x from x≈1480. After "le boi" (b, o, i with its colon, sure) comes c-?-d-a; no
+  recipe word fits. The line ends p-i (with a superscript) and an o-loop + z + o-loop with a fork: E's
+  "contra(?)" is not secure; "or" (o + round r) is the alternative.
+l.18  reading: [..] . **cuis** [..] [..] **et me**[..] [..] . [ꝍz] [..] [..] .:. [..] [..] .:. [ꝍz]
+  Notes: the line opens s/stem + 5-shape + e + stem: not read. Both of E's "contra" here are the o-loop + z
+  group, which on l.10 must be "or"; the ailment names after them are not read.
+l.19  reading (as E): **et** .:. [b]oit **apres** le [..] .:. **Por** [..] **et** pue[..] **en** [..] **et** ap[..] [..] **si** [..]
+l.20  reading (as E): **et** .:.:. [..] . [..] [..] [..] **et** [..] . **Por** [..] [..] [..]
+l.21  reading (as E): [..] *pure*(?) **et** [..] [..] **et de** *pur[..]e* **de** [..] **de** *cier*(?) *auoc*(?) le . **si b{oiu}e en** [..]
+l.22  dipl. `ꝍz zɥ∂ꝍz 8 ꝍɥ:υ∂ . ꝗ ɯ∂∂ꝺ uꝍ:z ꞁꝼσ∂u: σzꝼ ʰ 8 zꞁɯ∂∂ꞁt . ℞ . ꝍꝍ`
+  reading: **Contra ardor de orine** . [..] [..] [..] **et de** [..] . ℞ . [Contra/or]
+  Notes: "ardor de orine" re-checked letter by letter at 4x: a, 4-form r, d, o, round r; 8 = de; o, 4-form r,
+  i, n (box), e. Sure. The remedy after it (q?-m-e-e-d, u-o-i-a, ... , a-?-m-e-d-e-t) is not read: "amandes"
+  (almonds) was tried for the last word and does not fit the glyph count.
+l.23  reading (as E): **le rose. Pren** [..] **de** [..] **et de bles** [..] **et** m[..] **de** *oef*(?) **et bure de mai**
+l.24  reading (as E): **si** [..] [..] [..] **et** [..] [..] [..] [..] **si** [..] **et** [..] [..] . ℞ . **Contra**
+
+### Tally, lines 17-24
+No new secure words beyond E; two corrections of method: the o-loop + z group read by E as "contra" is
+ambiguous with "or" (o + round r), so item openings that rest on it alone (l.10, l.17, l.18) are not secure.
+
+## Lines 25-32
+
+l.25  dipl. `ꞁσ∂ ꝺꞩ ꝍꝼzʰ . 9ʒ ꝼꝍuꞁz∂ . ʰ . :: zʔ ʰ 8 : ʔɥ z ꞩ zu∂ ꞁ∂ ʔ∂ ꞁꝍ8u . ℞ ʔ~ uzu ∂ : ʰ ꞩ`
+  reading: [..] [..] [..] . *con*[..] . **et** . [..] **et de** [..] [..] *aue*(?) [..] [..] . ℞ . [..]
+  Notes: the heading (continuing "Contra" from l.24) is a long-barred c over a, then d, s, o, f, a, 5-shape:
+  not read ("le cief"? "le c(h)ancre"? neither fits). E's "9 ∂" at x≈650 is the con- sign with a z-like
+  tail: a word in con-, not read.
+l.26  dipl. `ʔ∂ꞩ : ꞁʰ∂ : ʔzuɯ . ʰ . 9 z ʰ σꝍꞁz ʰ b:ꞩ∂ . ℞ . 9z z∂zꞩ∂zꞁσꞁz: . ꞁ:ʔɥ~∂∂`
+  reading: [..] . [..] . **et . Contra** [..] **et** *col{r}a*(?) **et** *bile*(?) . ℞ . **Contra** [..] . [..]
+  Notes: after "Contra x et": c, o, l, a z-glyph after l (round r is only expected after o, so a or r):
+  "colra"/"cola"; then et, b, i, s/l, e: "bile" is the reading that makes the pair "colre et bile"; both (?).
+l.27  reading (as E): [..] **la** *blance*(?) [..] . **Contra** [..] . [..] [..]
+l.28  reading (as E): **et** [..] [..] [..] [..] [..] [..] **si** *garat*(?) [..] **et** [..] *Por*(?)
+l.29  reading (as E): *miel*(?) **pren sage ana et** le **et** [..] [..] [..] [..] **acces ::: . acces +**
+l.30  reading (as E): [..] **et** . si . **et** *contra*(?) [..] [..] [..] [..] **et** *com*[..](?) [..] [..] . ℞ .
+l.31  reading (as E): [..] . *acc*[es](?) [..] . [..] . [..] **ana**(?) **et** . et . [..] [..] .:. **Por** [..]
+l.32  reading (as E): **et** *apre*[s](?) [..] [..] **:::.** **et** le [..] **et** [..] **et** [..]
+
+### Tally, lines 25-32
+New: col{r}a / bile (both ?), not counted as confident. No change to the confident count.
+
+## Lines 33-41
+
+Not re-read at 4x in this pass (charm block and the last items); E's readings stand:
+l.33 not read; l.34 [..] **et** [..] **et** [..] **et** [..] *boi*e(?) [..] **et** s . s . f . f .; l.35 the
+formula `∂ꞁzꞁ ꞁꞩu` twice; l.36 [..] **et** [..] **si** [..] . **℞** .; l.37 **de** [..] **et** [..] **et** [..]
+**et** [..] +; l.38 [..] **et** [..] *pies*(?) *come*(?) [..] **si les** [..] *garira*(?); l.39 . **℞** . **et** [..]
+. **et . de** [..] **et le** [..] .:. **et** [..] **et** *demi*(?) **Por**(?); l.40 [..] le . **℞** [..] . **℞** et
+[..] **le** *uaissel*(?); l.41 [..] *co(m)mande*(?) .:. [..] **et** *boi*[..] **et** [..] **et les** [..].
+A lexicon scan of E's glyph strings (crops_H/lexmatch.py: ~300 recipe and ailment words mapped to glyph
+classes) found "piss-" on l.34 (x≈1500-1600 in E's string), not checked against the image.
+
+## Page tally (pass H)
+- Letters on the page: about 3,000 once abbreviations are expanded (E's estimate).
+- Confident letters: E's ~700, plus this pass's new secure or likely words: pissier (7), por le (5), Pren x3
+  (12), de aue (5), gote's g confirmed, et blanc (8), de for{men}t (6 seen), sel (3), aue (3), mis (3), ouef (4),
+  si le cuit (8), feu x2 (6), ca{u}t x2 + ca{u}d (6 seen), boi ca{u}t (5), cuis en aue (9), pis- (3), et .. ap..
+  (2). About +100 letters, minus ~10 for E words now doubted ("contra" on l.10/l.17/l.18 as "or"/open).
+  **About 790 of 3,000 = about 26% confident.** A further ~6% is in words marked likely or (?).
+- Fills from the sense in this pass: ca{u}t (l.10, l.13), ca{u}d (l.10), boi{ue} (l.13), sa{n}{c} (l.3,
+  guess), sau{i}ne (l.3), lo{nc p}uevre (l.4, l.8), a{u}ec (l.5), for{men}t (the "men" is a stroke), ap{res}
+  (l.15).
+
+## Items (pass H)
+| # | lines | heading | what is read |
+|---|---|---|---|
+| 1 | 1 | Por la face(?) | blanc puevre, lonc puevre ana, et oile de oliue |
+| 2 | 1-2 | Por de a{s}pe si-fi(?) | ... de c?eugn ...: not read |
+| 3 | 2 | Contra aire(?) gote | pren cire q{u}a{n}[..] ... et blanc ... et si .. |
+| 4 | 3 | Contra sa?? pissier et por le piere | Pren .. de aue sau{i}ne(?) / lo{nc p}uevre(?) ... et ouef ... si les cuis en aue et, de laue, si p.., auec(?) sel, de for{men}t ... mis ... piet ... |
+| 5 | 7-8 | Contra la [b/t]a?el | ... de blanc puevre et de lo{nc p}uevre(?) ... si .. de tot .:. |
+| 5a | 7 | Por b?iue(?) | de fiele(?) et ... |
+| 6 | 9-10 | (cont.) | si le cuit .. feu et le feu .. ca{u}t .. si le ca{u}d et le cuevre bon(?) .. si l{i} bu{e}t(?) |
+| 7 | 11 | Pren | pom(?) de betone .. si le boi.. uin . si garra ℞ |
+| 8 | 12 | Por [..] | .. et uin et .. si le boi[ue] .. si garra |
+| 9 | 13 | Pren | po{n}(?) betone .. si .. cuis en(?) .. boi{ue} ca{u}t si garra |
+| 10 | 13-14 | Contra le mal [∂ꞁ] pis.. | not read; ends ". Pren .." |
+| 11 | 14-15 | Pren [..] | .. cuis en aue ap{res}(?) le .. et me.. |
+| 12 | 15-16 | Por [..] | .. et le boi.. ℞ |
+| 13 | 16-17 | Por [..] | piet de caual .. cuis en aue, auoc orge .. aue .. et le boi .. |
+| 14-15 | 17-19 | [or/contra] [..] | cuis ..; [b]oit apres le .. |
+| 16 | 19-21 | Por [..] | et pue.. en .. et de pur[..]e de .. de cier(?) .. si b{oiu}e en .. |
+| 17 | 22 | Contra ardor de orine | remedy not read ... ℞ |
+| 18 | 22-24 | Contra le rose | pren .. de .. et de bles .. de oef(?) et bure de mai .. ℞ |
+| 19 | 24-25 | Contra [c?ds ofa..] | con[..] .. et de .. ℞ |
+| 20 | 26 | Contra [..] et col{r}a(?) et bile(?) | ℞ |
+| 21 | 26-27 | Contra [..] | pren(?) .. la blance(?) |
+| 22 | 27-28 | Contra [..] | .. si garat(?) |
+| 23 | 29-31 | fever charm | pren sage ana et .. acces ::: . acces + .. ℞ |
+| 24 | 31-35 | Por [..] (charm) | :::. ; s . s . f . f . ; formula twice |
+| 25 | 36-37 | [..] | ℞ ; + |
+| 26 | 38 | [..] | pies(?) come .. si les .. garira(?) |
+| 27 | 39-41 | [..] | ℞ ℞ .. le uaissel(?) .. boi.. et les .. |
+
+## Open spots (pass H)
+1. Ailment names still unread: l.2 (aire? gote), l.3 (sa?? before pissier), l.7 (la [b/t]a-?-e-l), l.7 (Por
+   b-4-i-u-e), l.13-14 (le mal [∂ꞁ] pis-...), l.17-18 (after the o+z groups), l.24-27 (except col{r}a/bile).
+2. The o-loop + z group: "contra" (con- sign + a) or "or" (o + round r)? It cannot be told apart by shape at
+   4x; only the position (after a stop) decides.
+3. The 5-shaped sign is b inside "betone" and the et sign when free-standing; free-standing cases next to a
+   word (l.12 "ʰ z ʰꝍ~") are ambiguous.
+4. The `∂ꞁ` pair (l.9, l.13, l.14): a short function word, value open (et? de?).
+5. The Y-fork (l.3, l.6, l.10): value open (n? s?).
+6. l.33-41 not re-read at 4x in this pass.
