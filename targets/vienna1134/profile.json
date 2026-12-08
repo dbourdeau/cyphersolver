@@ -254,6 +254,17 @@
       ],
       "what": "Hand-2 shape census: 397 signs measured (blue channel, binarised); leave-one-out separation l/d 87% (width), l/t 81%, t/s 77-82%, o/e 73%, e/d 62-68% (near base rate). Findings: height does not separate e from d; foot does not mark d in hand 2; looped sign on crossed stem = o; Z-sign after o = r ('mort' twice on 85r, not 'mont'); Y-fork = final s confirmed in 'les', gives 'los' 85v L20. Re-read with classifier as one vote: 85r about 65% of words, 85v about 45% (from about 41%).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "beam/DP decoding",
+        "crib testing"
+      ],
+      "what": "Recipe-Latin model built (8.3 M chars: Antidotarium Nicolai van den Berg 1917, Sigerist 1923, Rose 1894, Mesue 1513, Collectio Salernitana, Dispensarium Nicolai Praepositi, Medici antiqui 1547, Macer 1515, Leechdoms I) with a 3,139-word lexicon; shape classes from the census decoded per line, every proposal checked on the crop and flagged {LM}. Read share (words): 86r 25% (17% shapes alone), 86v 25% (20%), 87r 11%, 89v l.23-41 31% (all prayer lines; recipe block unread). Electuary on 86r L27-86v L04 extended (asa, xilobalsami?, calami aromatici?, ligni aloes?); nearest printed recipe Potio sancti Pauli, not a match. The bottleneck is sign reading, not language.",
+      "result": "partial"
     }
   ],
   "outcome": {
