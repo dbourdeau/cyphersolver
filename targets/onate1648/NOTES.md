@@ -98,6 +98,36 @@ are marked as doubtful there and do not enter the count.
 - **Outcome method.** Key recovered based on adjacent plaintext (glosses of the time in the same file), extent
   complete (65 of 68).
 
+## Submissions for catalogue 4135 and 4137 in the same key (issues #1504 and #1506, cmerchant98), pending filing
+
+Charles Bartenbach V (cmerchant98, with Claude) sent on 8 Dec 2026 two results in this cipher. One key, one entry: when
+filed they belong in this folder, beside 4136.
+
+- **#1506, catalogue 4135** (Oñate to Secretary Pedro Coloma, Naples, 7 July 1648; copy sent to Albornoz; old item 12,
+  PARES frames 35-38): transcription (two readers), line-by-line decryption (94% of 1,257 signs valued), key with a
+  source for every value (the margins of five glossed letters in the unit fitted by an EM aligner, the syllable grid,
+  CraigVG's 4136 key, the 4137 clear folio), Spanish reading and English translation; read in part, 545 of 595 words
+  (91.6%) by the contributor's count. Tests reported: a held-out glossed letter (frames 67-70; key frozen by hash in a
+  private repository, not in #1023) 54.4%/54.7% letter agreement against a best shuffled control of 13.8%; the 4137
+  clear folio reproduced at 82.1% (best control 22.3%); 87 of 111 shared signs identical with CraigVG's key.
+- **#1504, catalogue 4137** (Oñate to Philip IV, Naples, 29 Sept 1648; old item 64, frames 213, 218-222): the clear
+  folio numbered 4 (frames 220-221), described in the catalogue as a separate paragraph, is the plaintext of the
+  ciphered passage on frames 218-219 and 222, so 4137 has an existing decipherment in the same unit.
+- **Checked here (8 Dec 2026), on the PARES images** (frames 36, 218 and 220 fetched from the public viewer at about
+  1,050 x 1,350 px; not committed): the 4136 key of this folder applied by hand to the first two cipher lines of frame
+  218 gives "[tac] o y do al go de que con orden de [f] s del señor don Juan so li ci ta va n de s ..." (13 = o, g = y,
+  ot = do, 55 = al, oc = go, et = de, 65 = que, 28 11 = con, 153 = orden, 190 = señor, ot 11 17 15 ad = don Juan, ab = ta,
+  ap = va), and frame 220 opens "Haviendo oydo algo de que con orden de ministros del S.r Don Juan solicitavan
+  desatenciones, hazia la autor.d de mi govierno", and also has "el mio es tribunal superior". Frame 218 is headed
+  "Copia" with "Haviendo" written under it, the clerk's cue to the clear text. The claim of #1504 holds as far as
+  these lines go. Frame 36 (4135) has "190 ot 11 17 15 ad 65 ... 28" (señor don Juan que ... con) in its second line,
+  the same system.
+- **Not filed yet.** The issues' attachments (user-attachments files) answer 403 from the review environment, so
+  the transcriptions, key, decryptions and readings were not seen and nothing of them is in this folder; the
+  contributor was asked to put them in a public repository or gist. Until then the counts, page and outcome of
+  this folder cover 4136 only, and catalogue entries 4135 and 4137 stay as they are (4137's status, "without an
+  identified decipherment", is wrong by the check above and should be corrected when the work is filed).
+
 ## Remaining gaps
 
 - capitan (4136.7), 47 = pi - blocker: no-key-material; extrapolated from the blocks of five, no glossed 47 cited; a
