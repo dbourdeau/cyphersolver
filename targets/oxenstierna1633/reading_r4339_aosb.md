@@ -6,7 +6,7 @@ values Per-Gunnar Ottosson gives in AOSB II:14, Reg.nr 4671, filed in `key_addit
 those of our transcription and decode, not the edition's text; the edition is in copyright and is quoted only for
 single words. Cipher words are in **bold**; the code `mm.` is written *the*, the homophone v/w as the word needs it.
 Brackets: letters supplied at a trimmed margin (from the transcription), [?...] doubtful clear words. All 106 cipher
-groups have a value; three clear readings differ from the edition (NOTES.md, Transcription doubts).
+groups have a value; three clear readings of our transcription were corrected on the images to the edition's (NOTES.md, Transcription doubts).
 
 ## Page 1 (f. 27r)
 
@@ -23,7 +23,7 @@ betanckiande, 1. forlata the oss nu dessemellan aldeles, och Hamburg follier the
 sokia denne **dilation** att skona sigh, winna tidh, see, hwart uth saken hwalfwer, pa thet the kunna sigh desto batter
 och tijt lanckia: an att the holla thz sa bast wara for oss och caa [causa] communi. Ty **jagh** **kenner** nu fuller
 tammeligen desse **arger** **gemuther**: **the** **praetendera** altidh **andre** orsaker, an **the** **i** **hiertat**
-hafwa. 3. Ty [?Sij] the **mehr** **på** **Chursachsen** ther **medh** an **Swerige**. Ty **Chursachsen** **ar** ofwer
+hafwa. 3. Sij the **mehr** **på** **Chursachsen** ther **medh** an **Swerige**. Ty **Chursachsen** **ar** ofwer
 **oss** machtog jaloux, **och** arnar giora **Danmark**, **Holsten** **och** desse **Obersächsische** **och**
 **Nidersächsische** tillijka medh **sigh** till een **balance** **emot** **Swerige**. 4. ar iagh adverterat forr an iagh
 hijt kom, att **rådhen** hafwer **delibererat** om **the** skulle widh **mijn** **ankomst** **condolera** H. Kon. M^ts
@@ -31,7 +31,7 @@ salige **dödh**: **och** ar **concluderat** quod **non**, att the **intet** **d
 **kaysaren**, thet **jagh** och sedhan befann, ty ther offwer giordes icke den ringeste signification. 5. wele **the**
 **intet** saja **sitt** **judicium** **om** the har till [del: och] efter H. K. M^ts dodh forde consilier och anstalte
 Verfassung. 6. Saja the sigh icke wele undraga sigh thz algemaine Evangelische welwasende och den tydske frijheten:
-**Men** det **ar** **ambiguum** **och** sa snart [?meent] **emot** **oss** som **medh** **Swerige**. Ty the sprangia denne
+**Men** det **ar** **ambiguum** **och** sa snart meent **emot** **oss** som **medh** **Swerige**. Ty the sprangia denne
 
 ## Page 2 (f. 27v)
 
@@ -82,7 +82,7 @@ arg[umen]ta persuadentia hoc loco sunt **avaritia** **et** **aurum** tam pro me,
   the Latin; `uu.` (*af*) is *om* in "sitt judicium om" and *ex* in the Latin; `rr.` (*och*) is *et* in the Latin;
   `3143` (*Swerige*) is *Suecia* in the Latin; `t.` (*i*) is *in* in "in secreto" and "in aurem". The final m m of
   `73.62.32.26.19.20.18` (*aurem* + m m) are left out.
-- Departures from our transcription's clear text, taken from the edition and listed as doubts: [?Sij] after "Ty"
-  (P1_L23) and [?meent] for "emot" (P1_L35). The sign `55` (P2_L02) is read *under*, the edition's word.
+- Departures from our transcription's clear text, checked on the images on 8 Dec 2026 (Transcription doubts): Sij for
+  "Ty" (P1_L23) and meent for "emot" (P1_L35). The sign transcribed `55` (P2_L02) is `ss.` on the image, read *under*.
 - `304` is rendered *argwohn* in the Swedish and *suspiciosus* in the Latin, as in the edition (its headword is not
   read here).
