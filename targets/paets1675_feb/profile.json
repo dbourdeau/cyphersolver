@@ -34,9 +34,9 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0152 and 0153 (2000 px high-resolution crops)",
+        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0152 and 0153 (2000 px high-resolution crops; CC0 1.0 Public Domain)",
         "image_quality": "good",
-        "notes": "34 numeric runs (741 tokens, 37 distinct) covering 100% of all three pages of the letter; independently reproduced by a second AI transcription pass on 5 fresh crops (VERIFY.md)."
+        "notes": "34 numeric runs (741 tokens, 37 distinct) covering 100% of all three pages of the letter; checked by a second AI transcription pass on 5 fresh crops (VERIFY.md). No human has checked the scans."
       }
     }
   ],
@@ -45,13 +45,13 @@
       "monoalphabetic",
       "nomenclator"
     ],
-    "summary": "Monoalphabetic numeric substitution switched by section via 1-digit indicators (8/6 -> Alphabet A 10-32; 3 -> Alphabet B 32,10-31) plus 3-digit nomenclator codes.",
+    "summary": "Monoalphabetic numeric substitution switched by section via 1-digit indicators (8/6 -> Alphabet A 10-32; 3 -> Alphabet B 32,10-31) plus 3-digit nomenclator codes. No homophones within a section.",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "1-3",
       "separation": "commas"
     },
-    "distinct_symbols": 52,
+    "distinct_symbols": 37,
     "diacritics": {
       "used": false
     },
@@ -60,40 +60,43 @@
     },
     "nomenclator": {
       "present": true,
+      "entries": 11,
       "kinds": [
         "names",
         "titles",
         "places",
         "common words"
-      ]
+      ],
+      "unread_groups": 5
     },
     "nulls": {
       "present": false
     },
     "key_order": "alphabetical",
     "word_division": "kept",
-    "sibling_key": "Same monoalphabetic-by-section system as targets/paets1673_feb/ (catalogue 4332) and targets/paets1675_jun/ (catalogue 4341)."
+    "sibling_key": "Same monoalphabetic-by-section system as targets/paets1673_feb/ (catalogue 4332), targets/paets1673_mar/ (catalogue 4333), and targets/paets1675_jun/ (catalogue 4341)."
   },
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "No contemporary decipherment on scans 0152R-0153R; no printed edition found. Codes 137, 194, 255 attested by contemporary gloss on inv. 385 scan 0027L.",
+      "where": "No contemporary decipherment on scans 0152R-0153R; no printed edition found. Six 3-digit codes (137, 194, 209, 255, 396, 401) are attested by contemporary glosses on 1673 sibling letters in inv. 385.",
       "found": "not found",
       "used": false
     },
     "inputs": [
       "images",
       "transcription",
-      "cleartext context"
+      "cleartext context",
+      "sibling key"
     ],
     "attack": "sibling key",
-    "human_role": "minimumnz (contributor) directed the AI sessions that recovered Alphabet A (10=a..32=z), transcribed all three pages (0152R-0153R), ran the independent second transcription pass, and produced the Dutch reading and English translation.",
+    "human_role": "minimumnz (contributor) directed the AI sessions that applied Alphabets A and B and 6 sibling-glossed codes, transcribed all three pages (0152R-0153R), ran the second transcription pass, and produced the Dutch reading and English translation.",
     "tools": [
       "decode.py (stateful deterministic key application)",
       "Nationaal Archief IIIF crops"
     ],
     "models": [
-      "OpenAI Codex (independent second transcription pass)"
+      "LLM vision and cryptanalysis sessions"
     ],
     "first_date": "2026-12-08",
     "last_date": "2026-12-08"
@@ -108,7 +111,7 @@
     {
       "date": "2026-12-08",
       "kind": "sibling key",
-      "what": "Applied Paets's Alphabet A (10=a..32=z, indicators 8/6) and Alphabet B (32=a, 10=b..31=z, indicator 3) plus 1673 glossed codes 137, 194, 255 to all 34 runs across scans 0152R-0153R.",
+      "what": "Applied Paets's Alphabet A (10=a..32=z, indicators 8/6) and Alphabet B (32=a, 10=b..31=z, indicator 3) plus 6 contemporarily glossed 1673 codes (137, 194, 209, 255, 396, 401) to all 34 runs across scans 0152R-0153R.",
       "technique": [
         "key matching",
         "key-structure hypothesis"
@@ -118,7 +121,7 @@
     {
       "date": "2026-12-08",
       "kind": "verification",
-      "what": "Independent second transcription pass by a separate AI session on 5 fresh crops (VERIFY.md): reproduced all 34 runs (741 tokens) with 100% substantive agreement.",
+      "what": "Second transcription pass by a separate AI session on 5 fresh crops (VERIFY.md): reproduced all 34 runs (741 tokens) with substantive agreement.",
       "result": "worked"
     }
   ],
@@ -126,14 +129,15 @@
     "class": "read in part",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Paets's Alphabets A and B (switched by 8/6 and 3) plus 1673 glossed codes 137, 194, 255 decode 132 of 143 cipher words across all three pages; 8 unglossed 3-digit codes (9 occurrences) and 2 single-letter encipherer slips remain holes.",
-    "first_break": true,
+    "method_basis": "Paets's Alphabets A and B (switched by 8/6 and 3) plus 6 contemporarily glossed 1673 sibling codes (137, 194, 209, 255, 396, 401) decode 129 of 137 cipher words across all three pages (0.9416, under the 0.95 read bar); 5 unglossed 3-digit codes (6 occurrences) and 2 single-letter encipherer slips remain holes.",
+    "first_break": false,
     "contribution": [
       "key extended or corrected",
       "transcription"
     ],
     "verification": [
-      "independent verification",
+      "contemporary decipherment",
+      "key confirms",
       "historical consistency"
     ],
     "provenance": "contributed",
@@ -141,9 +145,16 @@
       {
         "who": "minimumnz",
         "role": "solution",
-        "note": "Alphabet A recovery, complete 3-page transcription of scans 0152R-0153R (741 tokens), Dutch reading with italic cipher markup, English translation, and independent second transcription pass",
+        "note": "complete 3-page transcription of scans 0152R-0153R (741 tokens), application of Alphabets A/B and 6 sibling-glossed codes, Dutch reading with italic cipher markup, English translation, and second transcription pass",
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear glosses on sibling 1673 Paets letters in inv. 385 attesting codes 137, 194, 209, 255, 396, and 401",
+        "date": "1673",
         "published": false
       }
     ],
@@ -157,18 +168,31 @@
         "translation": "translation_1675-02-12.md",
         "language": "nl",
         "state": "read in part",
-        "summary": "Paets reports Dutch threats of war over Bremen (12,000 men ready), the fading of Arlington and Ossory's mission, Spanish silver remittances (680,000 pieces of eight), Madrid's fury over the French relief of Messina and court nepotism, Vaudémont refusing the Golden Fleece, and English privateer complaints.",
-        "read_share": 0.9231,
-        "cipher_words": 143,
-        "holes": 11,
-        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md: 132 sure cipher words of 143 (9 occurrences of 8 unglossed 3-digit codes + 2 encipherer slips counted as holes). Zero untranscribed pages."
+        "cipher_markup": "*",
+        "summary": "Paets reports Dutch threats of war over Bremen (12,000 men ready) and Madrid's readiness to assist Brandenburg, the fading of Arlington and Ossory's mission, Spanish silver remittances (680,000 pieces of eight), Madrid's fury over the French relief of Messina and court nepotism, Vaudemont refusing the Golden Fleece, and English privateer complaints.",
+        "read_share": 0.9416,
+        "cipher_words": 137,
+        "holes": 8,
+        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md (each *{code}* counts as 1 cipher word): 129 sure cipher words of 137 (0.9416, under 0.95). Eight holes: 6 occurrences of 5 unglossed 3-digit codes ([301] x2, [392], [292], [150], [366]) + 2 encipherer slips (requi[s]itie, ongelegenthey[t]). Zero untranscribed pages."
       }
     ],
     "key_file": "key.tsv",
     "notes": "Catalogue 4339 (NL-HaNA 3.01.18 inv. 385, scans 0152-0153). All three letter pages (0152R, 0153L, 0153R) are transcribed in full.",
-    "fraction_read": 0.9231,
+    "fraction_read": 0.9416,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1675-02-12.md: 132 sure *italicized* cipher words of 143 (11 holes: 9 unglossed 3-digit occurrences + 2 encipherer slips)"
+    "fraction_read_source": "reading_1675-02-12.md: 129 sure *italicized* cipher words of 137 (8 holes: 6 unglossed 3-digit occurrences + 2 encipherer slips)",
+    "codes_open": {
+      "open": 5,
+      "total": 11,
+      "tokens_open": 6
+    },
+    "gaps": [
+      {
+        "item": "5 unglossed 3-digit nomenclator codes, 6 occurrences (301 x2, 392, 292, 150, 366)",
+        "blocker": "open-codes",
+        "detail": "not attested in the inspected 1673 glossed sibling letters (scans 0001-0060) of inv. 385; probable values stay holes"
+      }
+    ]
   }
 }
