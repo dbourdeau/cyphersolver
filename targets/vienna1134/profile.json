@@ -265,6 +265,16 @@
       ],
       "what": "Recipe-Latin model built (8.3 M chars: Antidotarium Nicolai van den Berg 1917, Sigerist 1923, Rose 1894, Mesue 1513, Collectio Salernitana, Dispensarium Nicolai Praepositi, Medici antiqui 1547, Macer 1515, Leechdoms I) with a 3,139-word lexicon; shape classes from the census decoded per line, every proposal checked on the crop and flagged {LM}. Read share (words): 86r 25% (17% shapes alone), 86v 25% (20%), 87r 11%, 89v l.23-41 31% (all prayer lines; recipe block unread). Electuary on 86r L27-86v L04 extended (asa, xilobalsami?, calami aromatici?, ligni aloes?); nearest printed recipe Potio sancti Pauli, not a match. The bottleneck is sign reading, not language.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "beam/DP decoding"
+      ],
+      "what": "Old French model fro-1200 added to lang/ (2.65 M chars of pre-1900 public-domain editions: Li sermon saint Bernart, Li Dialoge Gregoire, Poeme moral, Aucassin, Oxford Roland, Oxford Psalter, Pannier's lapidaries, and Salmon 1891 + Meyer 1908 recipe collections at triple weight; 'totes fevres garir et de nostre dame et des sains' scores -1.36/char, gibberish -6.5). Every mid/low word of 85r, 85v and 88r expanded to its census confusions and ranked with fro-1200 and a 1,447-word charm/recipe lexicon (tools/frodecode.py); each proposal checked on the crop and flagged {LM}. One word accepted (85r L11 'vie'); seven LM proposals rejected by the image (dame, males, etre, male, bled, dont, son); the model confirmed 14 existing readings. Read share (words, high+mid): 85r 66% (from 65%), 85v 45% (unchanged), 88r 49% (first word count). The bottleneck stays sign reading: the model has no purchase where several letters per word are open.",
+      "result": "partial"
     }
   ],
   "outcome": {
