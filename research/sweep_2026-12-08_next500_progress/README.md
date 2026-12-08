@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 131 distinct open targets, with 369 remaining. Five have visible online ciphertext and 126 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 142 distinct open targets, with 358 remaining. Nine have visible online ciphertext and 133 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -30,3 +30,10 @@ Promoted 18 individually identified Mexican cipher telegrams (#4871-4888) and th
 Promoted 11 Brazilian targets in the Floriano Peixoto papers (#4892-4902), three Portuguese military archive groups from 1911 (#4903-4905), and 23 small Mexican political investigation files containing cipher telegrams (#4906-4928). Each group counts once. All 37 require scans. Overlapping Floriano copybook entries and the broader Portuguese public-order file await comparisons before further promotion. The audit confirmed 131 distinct open targets relative to the published baseline and verified all 131 rendered solve pages.
 
 [Floriano evidence](../sweep_2026-12-08_next500_floriano/README.md), [Portuguese evidence](../sweep_2026-12-08_next500_ahm1911/README.md) and [Mexican evidence](../sweep_2026-12-08_next500_agn_dgips4/README.md)
+
+
+## Checkpoint 142
+
+Promoted four Latvian diplomatic files or bounded groups (#4929-4932), three individually identified Romanian records (#4933-4935), an unsigned Latin cipher from the Danish diplomatic archive (#4936), and three separate dated letters from Antoni Piasecki to Teodor Wessel (#4937-4939). The Danish and Polish texts are visible online. The comparison run contains interlinear readings for adjacent German dispatches and supplies no matched reading of the Latin enclosure. The Polish sweep removed its reviewed image downloads. The audit confirmed 142 new open entries and verified all 142 rendered solve pages.
+
+[Latvian evidence](../sweep_2026-12-08_next500_latvia_diplomatic/README.md), [Romanian evidence](../sweep_2026-12-08_next500_romania_letters/README.md), [Danish scans](../sweep_2026-12-08_next500_jessen_enclosure/README.md) and [Polish scans](../sweep_2026-12-08_next500_piasecki/README.md)
