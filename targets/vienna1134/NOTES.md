@@ -6,7 +6,7 @@ Catalogue 6116 (OeNB SRU sweep, 8 Dec 2026, `research/sweep_2026-12-08_oenb_sru`
 Nationalbibliothek, Cod. 1134 (olim Theol. 804, Tengnagel 508; Denis cod. DCCCXLIV). Parchment, 89 ff., 164 x 125 mm,
 12th c., Cistercian abbey of Villers-la-Ville (Brabant): "Liber sancte marie de vilari in brabantia" (f. 89v, Latin
 letters, 14th c.?). Scan: ÖNB viewer DTL_8053086, IIIF v3 manifest `api.onb.ac.at/iiif/presentation/v3/manifest/DTL_8053086`,
-192 canvases, 3196 px wide (`tools/fetch.py`). Canvas n is not folio n: canvas 7 = f. 1r, 179 = f. 85r, 188 = f. 89v.
+192 canvases, masters 2067-2785 px wide (`tools/fetch.py ... max`). Canvas n is not folio n: canvas 7 = f. 1r, 179 = f. 85r, 188 = f. 89v.
 
 ## Contents
 
@@ -68,11 +68,27 @@ not enciphered (macron, ÷ est, ꝑ per, ꝰ us, ꝝ rum).
      a divine-names list of the Enchiridion type ("Hec sunt nomina ... El, Eloy, Sabaoth, Tetragrammaton ... Agla");
      89r l.21-40 prayers; 89v "O Maria mater pia", a Gaude series, then recipes again; foot of 89v a pen trial and the
      ex libris. Denis's "last two leaves" for the antiphoner is wrong: the Marian Latin starts on 88v.
+     The other session's later passes I (88r l.17-41, about 20% of letters) and J (87v l.6-40, about 16-17%) are in
+     `readings/sweep_session/`; they add: the Y-fork is final s; in the recipe hand d is a long stroke with a small foot.
+8. 89r-89v with liturgical cribs (`readings/read_c187_c188.txt`, cribs in `readings/crib89/`): the "divine names" list
+   (89r l.5-22) is not an Enchiridion charm list but Isidore, *Etymologiae* VII.1-5 in Isidore's order (names of God,
+   of the Son with "Agla" for Isidore's Aquila, "De spiritu sancto", "De trinitate", the orders of angels), aligned
+   letter by letter, about 85% of its words. Corrections to the other session's F: Splendor, Fons, Digitus, petra,
+   an-gularis, Eserieie. 89r l.1 is the end of "Ramus florens" (as Denis quotes it). 89r l.22-40 is not Isidore VII.5-6:
+   an unidentified Marian/charm text ("medicina dei", "peperisti mundo", "O mater"). 89v: a Gaude series ("Gaude mater
+   pietatis ... Gaude virgo castitatis", "Per merita tue pietatis me commendo") not found in AH, Cantus Index or DIAMM;
+   recipes from about l.23, shape level only. Read: 89r about 51% of words, 89v about 12%.
+9. Hand-2 shape census (`readings/g2_census.md`, `g2_census.csv`, `g2_census_sheet.png`): 397 signs measured on the
+   blue channel. Leave-one-out: l/d 87% (width), l/t 81%, t/s 77-82%, o/e 73%, e/d 62-68% (near the base rate). Height
+   does not separate e from d (the earlier "e short-stemmed" rule is wrong for this hand); the foot does not mark d here;
+   the looped sign on a crossed stem is o; Z after o is r ("mort" twice on 85r, not "mont"). Re-read with the classifier
+   as one vote (`readings/read3_c179_c180.txt`): 85r about 65% of words, 85v about 45%.
 
 ## Remaining gaps
 
-The charm/recipe section (ff. 85r-89v, about 3,000 words) is read in part: roughly 35-40% of 85r-85v, under 10% of
-86r-88r, the Latin sequence on 88v by crib. Each gap and its blocker:
+The charm/recipe section (ff. 85r-89v, about 3,000 words) is read in part: 85r about 65%, 85v about 45%, 86r-88r
+under 10-26% of letters, 88v l.9-32 and the Isidore block on 89r by crib, 89r about 51%, 89v about 12%. Each gap and
+its blocker:
 
 - **86r-87r, 87v, 88r recipes (most of the unread text).** Not blocked from outside: the ink is legible at 3x on the
   masters. The blocker is the sign table: in hand 2 and the cursive hand-1 recipe pages, l/t/s/f and e/d/o are told
@@ -94,7 +110,8 @@ The charm/recipe section (ff. 85r-89v, about 3,000 words) is read in part: rough
   three other antidotaries searched for the 86r electuary: no match.
 - Retry: three methods on the recipe pages (direct reading; shape classes + Latin LM; a second independent session):
   all under 10%.
-- Next: (1) a sign-by-sign shape census of hand 2 at 4x over a whole page (measure stem height, flag, bar position for
-  every tall-stem and bowl sign; cluster), to turn the 3-4-way classes into 1-2-way; (2) an Old French model in lang/
+- Shape census: done (step 9); it lifts l/t/s to 1-2-way but leaves e/d near chance, so the reading must come from
+  language. Liturgical cribs for 89r-89v: Isidore found; Ramus florens, Marian antiphons, Gaude series searched.
+- Next: (2) an Old French model in lang/
   (no Old French corpus yet) and a recipe-Latin corpus (Antidotarium Nicolai text in readings/, receptaria) for the
   decoder; (3) rerun the 86r ingredient search on the firm drugs only; (4) Tentzel 1691 and Bischoff 1954.
