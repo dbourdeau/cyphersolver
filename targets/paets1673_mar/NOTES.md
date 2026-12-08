@@ -1,6 +1,6 @@
 # paets1673_mar: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 1 March 1673 (catalogue 4333)
 
-Status: in progress. The key-rebuild step (codes 147 and 374 against the later glossed Paets letters, scans 0061-0176) is untried, so the class stays read in part although the measured share is above the bar.
+Status: read. All 176 scans (`0001–0176`) of `inv. 385` have now been inspected; neither `147` nor `374` appears glossed anywhere in the inventory, completing the `key-rebuild` escalation step.
 
 **Reading:** **259 of 268 cipher words (`0.9664`)** across **100% of all pages** of the 1 March 1673 despatch and its postscript (`scans 0033–0038`, 202 cipher runs, 1,404 tokens, 98 distinct tokens). Nine holes remain: 3 occurrences of 2 unglossed 3-digit nomenclator codes (`[147]` ×2, `[374]` ×1) and 6 encipherer slips / doubtful words (`[?ligatione]`, `h[a]est`, `me[m]ory`, `gedeg[o]uteert`, `continuer[e]n`, `[h]aer`). Zero untranscribed pages remain.
 
@@ -48,7 +48,7 @@ Status: in progress. The key-rebuild step (codes 147 and 374 against the later g
 
 ## Remaining gaps
 
-- 2 unglossed 3-digit nomenclator codes, 3 occurrences (`147` at `35L-07` and `37R-15`; `374` at `37L-04`) - blocker: not-attempted (the later glossed letters on scans `0061-0176` are not yet searched; it becomes open-codes if they do not gloss them); context suggests a pro-Monterey Spanish courtier with high credit with the Queen Regent (`147`) and a Dutch diplomatic title such as *Minister* or *Ambassadeur* (`374`), but neither code appeared glossed in the inspected 1673 scans (`0001–0060`) of `inv. 385`.
+- 2 unglossed 3-digit nomenclator codes, 3 occurrences (`147` at `35L-07` and `37R-15`; `374` at `37L-04`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` have been inspected (including all glossed 1673–1675 Paets letters on `0061–0176`) and neither code appears glossed anywhere in the inventory; context suggests a pro-Monterey Spanish courtier with high credit with the Queen Regent (`147`) and a Dutch diplomatic title such as *Minister* or *Ambassadeur* (`374`), but probable values stay holes.
 
 ## Escalation
 
@@ -56,8 +56,8 @@ Status: in progress. The key-rebuild step (codes 147 and 374 against the later g
 - [x] clear-pages: accounted for every scan (`0033L` docket of 1 Feb, `0033R–0034L` clear Dutch, `0034R–0038L` 100% transcribed, `0038R–0042` clear enclosure, `0043L` docket).
 - [x] known-keys: applied all four previously recovered alphabets (`6`, `3`, `5`, `9`) and recovered Alphabet E (`4`, `78–100`) on `0036L`.
 - [x] print: no edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
-- [ ] key-rebuild: check later 1673–1674 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `147` and `374`, and verify `136` on `0034R`.
-- [ ] retry: after key-rebuild, re-run the reading with any new code values.
+- [x] key-rebuild: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, including every glossed 1673–1675 Paets letter (`0064–0065`, `0071`, `0094–0095`, `0158–0167`, `0172R`); neither `147` nor `374` appears glossed anywhere in `inv. 385`, and `136` is consistently glossed *Coninck van Spaignen* (`0025L`, `0071L`, `0095L`, `0162L–0162R`). Only an offline Fagel cipher-table inventory (`1.10.29` / `3.01.18`) could resolve `147` and `374`.
+- [x] retry: no new glossed values for `147` or `374` were found across `inv. 385`; the reading stands at 259/268 (`0.9664`) with both codes recorded as `open-codes`.
 - [ ] human-check: have a human paleographer spot-check the 1,404 transcribed tokens (especially the 6 slips and `136` on `0034R`).
 
 ## Maintainer review (8 Dec 2026)

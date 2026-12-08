@@ -144,10 +144,19 @@
       "kind": "verification",
       "what": "Maintainer review of PR #1467: recounted 259 of 268 cipher words (0.9664) from reading and decryption (every run of the decryption appears in the reading except the five slips); decode.py reproduces decryption byte for byte. Alphabet E rests on 10 letters in 3 short words (dat sy, op de propositie, sy) that all lie on one forward sequence 78-100, so it is not fitted; 13 letters are extrapolated and marked unverified. Held as in progress: key-rebuild (codes 147 and 374 against scans 0061-0176) is untried. Only 0035R has an independent second pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Completed visual sweep of all remaining scans (0061-0176) of NL-HaNA 3.01.18 inv. 385, inspecting every glossed 1673-1675 Paets letter (0064-0065, 0071, 0094-0095, 0158-0167, 0172R). Neither 147 nor 374 appears glossed anywhere in inv. 385 (while 136 is consistently glossed Coninck van Spaignen on 0025L, 0071L, 0095L, 0162L-0162R), completing the key-rebuild escalation step.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Four monoalphabetic tables (6, 3, 5, 9) and 17 three-digit nomenclator codes came from Paets's 1673 sibling letters in inv. 385; Alphabet E (indicator 4: 78-100) was newly recovered on scan 0036L. Every cipher page (0034R-0038L) decodes cleanly: 259 of 268 cipher words sure (0.9664), with 9 holes (3 occurrences of unglossed codes 147 and 374, plus 6 encipherer slips/doubts).",
@@ -188,7 +197,7 @@
         "reading": "reading_1673-03-01.md",
         "translation": "translation_1673-03-01.md",
         "language": "nl",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "*",
         "summary": "Paets reports Queen Regent Mariana's open backing of the Count of Monterey over Charleroi and Monterey's threatened resignation (0034R-0035L); warns Fagel of a legal loophole in article 7 of his instructions and proposes concrete land and naval war commitments against France (0035R-0036L); and recounts in a long postscript how the Constable of Castile's confidant refused to present his memorial supporting Monterey, prompting Paets to work privately through [147] to keep Monterey in post (0036R-0038L).",
         "read_share": 0.9664,
@@ -205,7 +214,7 @@
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Catalogue 4333 (NL-HaNA 3.01.18 inv. 385, scans 0033-0038). All pages of the despatch transcribed; held as in progress until codes 147 and 374 are tried against the later glossed Paets letters (scans 0061-0176).",
+    "notes": "Catalogue 4333 (NL-HaNA 3.01.18 inv. 385, scans 0033-0038). All pages of the despatch transcribed and all 176 scans of inv. 385 checked for glosses of 147 and 374; 259 of 268 cipher words sure (0.9664).",
     "fraction_read": 0.9664,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
@@ -218,8 +227,8 @@
     "gaps": [
       {
         "item": "2 unglossed 3-digit nomenclator codes, 147 (2 occurrences) and 374 (1 occurrence)",
-        "blocker": "not-attempted",
-        "detail": "not found in the glossed sibling letters on scans 0001-0060 of inv. 385; the later glossed Paets letters (scans 0061-0176) and the Fagel cipher inventories (1.10.29, 3.01.18) have not been searched, so the blocker is not yet open-codes"
+        "blocker": "open-codes",
+        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; neither code appears glossed anywhere in the inventory; probable values stay holes"
       }
     ]
   }
