@@ -40,7 +40,7 @@ Both the upper 10-line alchemical block (`U_L01` to `U_L10`, `97/98` tokens) and
 - `U_L03` pos 10 (`?`): heavy ink blot; read: `?` (unread); checked: image, decode, transcription (10x/20x crops and dual-pass `Pass A` vs `Pass B`).
 - `U_L03` pos 11 (`2.`): `1` ink dot above `2` (mark to the left is a paper pinhole); read: `ك`; checked: image, decode, transcription (`U_L03_pos10_12_20x.jpg`).
 - `U_L04` pos 4 to 9 (`4 002 04`): solid baseline dot `0` before `4`; read: `درم` (vernacular `درهم`); checked: image, decode, transcription (`U_L04_dirham_10x.jpg`).
-- `U_L04` end / `U_L05` start (`1` | `1`): the alif of نشادر is written at the end of line 4 and again at the start of line 5 (decode نشا|ادر); read: نشادر, the repetition at the line break not counted as a word or a hole; checked: decode, transcription (both passes give the two alifs); not re-checked on the image
+- `U_L04` end / `U_L05` start (`1` | `1`): the alif of نشادر is written at the end of line 4 and again at the start of line 5 (decode نشا|ادر); read: نشادر, the repetition at the line break not counted as a word or a hole; checked: image (round-24 region crop: line 4 ends ٥. ٣.. ١, ن ش ا, with the alif clear, but the alif opening line 5 is not clear enough on the crop to confirm, so the mark stays), decode, transcription (both passes give the two alifs)
 - `U_L07` pos 6 (`8`): single N-shaped `8` matching `L_ING2` pos 1; read: `ح` (`وحد`); checked: image, decode, transcription (`U_L07_vs_L_ING2_ha_20x.jpg`).
 - `L_ING1` glyphs `g1, g4, g6` (`?`): low-contrast/faint top strokes above bottom loops; read: `?` (unread); checked: image, decode, transcription (`L_ING1_7glyphs_20x.jpg`).
 
