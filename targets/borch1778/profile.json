@@ -70,7 +70,7 @@
         "names",
         "common words"
       ],
-      "unread_groups": 11
+      "unread_groups": 8
     },
     "nulls": {
       "present": false,
@@ -79,7 +79,7 @@
     "key_order": "partly alphabetical",
     "word_division": "none",
     "sibling_key": "Same Borch family codebook verified in same-codex 22 July 1777 interlinearly glossed letter (rkps 90, fols. 280v-281r, facsimile pp. 518-519) and tested zero-shot on untouched sibling #4555 (pp. 633-634).",
-    "notes": "v2 edition (155 codes) decodes 875/886 (98.76%) tokens overall and 381/391 (97.44%) on the unread remainder (p. 585 L01-L13 + p. 588); 11 unconfirmed singletons left open as [?code] with zero silent emendations in reading.md."
+    "notes": "v2 edition (155 codes) decodes 875/886 (98.76%) tokens overall and 381/391 (97.44%) on the unread remainder (p. 585 L01-L13 + p. 588); 11 unconfirmed singletons left open as [?code] with zero silent emendations in reading.md. Review of 8 Dec 2026: key.tsv v3 has 198 entries (155 from key_v2, 9 values corrected and 43 added on borch1778b, 5 corrected in review); the SIGN-MAP source labels \"wrapper_p589\" on codes later corrected (e.g. 631=gn for hu, 668=a for bo, 10=au for o) show that those values were not read off the wrapper."
   },
   "conditions": {
     "prior_solution": {
@@ -138,43 +138,87 @@
       "what": "Pre-registered DigiCert RFC 3161 holdout H1 (RESULT_v1.json, p. 588, 224 groups, 9,999 controls, manifest 150cb15882039c2b): coverage 92.41%, lex=0.6522 vs best 0.4302 (z=8.46, 0/9,999, p=0.0001; bar 0.6802 -> NOT VALIDATED). Pre-registered H2 retry (RESULT_v2.json, untouched sibling #4555 pp. 633-634, 695 groups, 9,999 controls, manifest 2cdca09057bc5e3c): coverage 83.31%, lex=0.5410 vs best 0.3085 (z=10.79, 0/9,999, p=0.0001; bar 0.5585 -> NOT VALIDATED). tools/holdout/check.py: 2 result(s) checked, valid.",
       "result": "partial"
     },
-    {"date": "2026-12-08", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 875 tokens, 148 types, fr-modern order 4: reading -2.301 per letter; random keys -4.496 (z 10.5); key annealed onto shuffled ciphertext best -2.645 (mean -2.722, z 9.8); annealer on the real text -2.609. Verdict: pass.", "result": "worked"}
-   ],
-  "outcome": {"validation": {"date": "2026-12-08", "model": "fr-modern", "file": "validation.tsv", "tokens": 875, "types": 148, "tokens_per_type": 5.91, "score": -2.301, "nulls": {"random keys": {"n": 200, "mean": -4.496, "sd": 0.208, "max": -3.902, "z": 10.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.722, "sd": 0.043, "max": -2.645, "z": 9.8, "p": 0.1429}}, "power": -2.609, "verdict": "pass", "notes": "claimed per-occurrence score -2.301; polyphony 0.0; 11 unread tokens left out; annealer on the real text from random keys reached -2.609"}, 
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 878 tokens, 151 types, fr-modern order 4: reading -2.186 per letter; random keys -4.489 (z 11.7); key annealed onto shuffled ciphertext best -2.73 (mean -2.755, z 29.1); annealer on the real text -2.627. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review: applied the nine value corrections and three values found on borch1778b (PR #1500: 25=ou, 64=ja, 148=a, 516=he, 526=h, 624=ci, 631=hu, 663=nu, 668=bo; 961=qui, 362=jour, 695=fait) to this letter. Each corrected value also makes sense here (Hussards, lui a refusé, parlé à la Reine, c'est-à-dire, ici, petite boete, retenu un moment).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "reading",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "what": "Maintainer review: key replay (docs/_replay.py, new replay.py) of the contributed reading against key_v2 found 57 of 350 words differing from the key output without a mark (e.g. \"un homme\" where the groups give \"retenu un moment\", \"se mêle\" for \"semble\", \"donné pour\" for \"donné ici pour\"). Five further key corrections from contexts in both letters (10=o, 12=jo, 189=y, 505=os, 651=lui), reading rewritten from decode_v3.txt; replay now reproduces with every difference marked. Read share measured by words: 0.947 (21 holes in 374 words), read in part.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-08",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 878,
+      "types": 151,
+      "tokens_per_type": 5.81,
+      "score": -2.186,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.489,
+          "sd": 0.197,
+          "max": -3.964,
+          "z": 11.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.755,
+          "sd": 0.02,
+          "max": -2.73,
+          "z": 29.1,
+          "p": 0.1429
+        }
+      },
+      "power": -2.627,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.186; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.627"
+    },
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "155-code syllabic nomenclator (v2) recovered from contemporary partial wrapper decipherment (p. 589), same-codex 22 July 1777 interlinear crib (pp. 518-519), and alphabetical syllabary bracketing (with 6 post-hoc multi-attested/bracketed codes explicitly labeled); 381/391 (97.44%) tokens decoded on the unread remainder (p. 585 L01-L13 and quarantined p. 588) and 875/886 (98.76%) overall.",
-    "parts": [
-      {
-        "label": "Wrapper-deciphered section (p. 585 L14-L18, p. 586 L01-L21, p. 587 L01-L11)",
-        "records": "rkps 90, fols. 317r-318r (pp. 585-587) aligned to wrapper fol. 320r (p. 589)",
-        "method": "read from existing decipherment",
-        "extent": "complete",
-        "basis": "Contemporary partial French decipherment written on the inside of the torn address wrapper (p. 589), cited by Kurkowski (2021, p. 260 n. 170); 494/495 (99.80%) tokens aligned."
-      },
-      {
-        "label": "Newly deciphered unread Naples cipher remainder (p. 585 L01-L13 and quarantined holdout p. 588 L01-L18)",
-        "records": "rkps 90, fol. 317r top (p. 585) and fol. 319r (p. 588)",
-        "method": "key recovered based on adjacent plaintext",
-        "extent": "complete",
-        "basis": "Decoded using the recovered 155-code syllabic nomenclator (381/391 = 97.44% tokens; docs/_validate.py fr-modern pass on unread remainder alone; RFC 3161 blind holdouts H1 on p. 588 z=8.46, 0/9,999 and H2 on sibling #4555 z=10.79, 0/9,999)."
-      }
-    ],
+    "method_basis": "Syllabic nomenclator key rebuilt from the contemporary partial decipherment on the wrapper (p. 589), the 22 July 1777 interlinear crib (pp. 518-519, 233=Turin) and the alphabetical order of the syllabary (contributor, PR #1496). Review of 8 Dec 2026: the key now used (key.tsv v3) is key_v2 with the nine corrections and three values (961=qui, 362=jour, 695=fait) found on the sibling borch1778b (PR #1500) and five review corrections (10=o, 12=jo, 189=y, 505=os, 651=lui), each attested two to five times across the two letters; the reading was rewritten to follow the key output, which it now reproduces with every difference marked. 878 of 886 groups carry a value; 94.7% of the cipher words read as sense (21 holes in 374 words), so read in part. The wrapper text itself is not transcribed in the repository.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "word_audit.tsv (875/886 = 98.76% overall; 381/391 = 97.44% on unread remainder; 11 unconfirmed singletons left open as [?code])",
-    "fraction_read_unit": "tokens",
-    "fraction_read": 0.9876,
+    "fraction_read_source": "research/reading_audit/v10_relabel.measure_detail on reading.md (cipher words in the white square brackets): 374 words, 21 holes (8 unvalued codes, 13 supplied words or letters), 8 Dec 2026 review",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.947,
     "codes_open": {
-      "open": 11,
+      "open": 8,
       "total": 886,
-      "tokens_open": 11
+      "tokens_open": 8
     },
-    "verification": ["statistical test"],
+    "verification": [
+      "statistical test"
+    ],
     "provenance": "contributed",
     "credits": [
       {
@@ -194,25 +238,38 @@
     ],
     "gaps": [
       {
-        "item": "11 single-occurrence unconfirmed nomenclator/syllable codes across pp. 585-588",
+        "item": "8 unvalued codes (xe, 80, 169, 824, 20, 238, 666, 84), each once",
         "blocker": "open-codes",
-        "detail": "Single-occurrence codes (695, xe, 961, 80, 169, 824, 362, 20, 238, 666, 84) are left marked [?code] in decode_v2.txt and reading.md with zero silent emendations."
+        "detail": "No key sheet survives; single occurrences cannot be fixed from context alone. Left as [?code] in decode_v3.txt and reading.md."
+      },
+      {
+        "item": "13 supplied words or letters where the groups as written do not give the word (gé[ne]raux with 269=Naples written for ne, R[ein]e, avant-[hi]er, d'[é]tourdi, m['a], rete[nu un], m[a]is, [pbas] plus [ba]lancé, un p[e]u, d'[a]vril, la [me])",
+        "blocker": "not-attempted",
+        "detail": "The cipher has a slip or an omission at each place; to be checked against the images (p. 585-587) and the wrapper decipherment (p. 589), which is not transcribed in the repository. Image check not yet made (the scans are not in the repository; asked of the contributor)."
       }
     ],
     "texts": [
       {
         "doc": "borch-1778-02-17",
         "transcription": "transcription_v2.txt",
-        "decryption": "decode_v2.txt",
+        "decryption": "decode_v3.txt",
         "reading": "reading.md",
         "translation": "translation.md",
         "state": "read in part",
         "language": "fr",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 886,
-        "holes": 11,
-        "read_share": 0.9876,
-        "summary": "Complete 4-page Naples letter of Michał Jan Borch (17 Feb 1778) deciphered in v2: 875/886 (98.76%) tokens overall (11 unconfirmed singletons left open as [?code] with zero silent emendations)."
+        "cipher_words": 374,
+        "holes": 21,
+        "read_share": 0.947,
+        "summary": "Four-page Naples letter of Michał Jan Borch (17 Feb 1778): the Pernigoti and Sułkowski affair over the court entrées, his own entrées obtained through the Queen, and instructions for bringing diamonds past the Naples customs. 94.7% of the cipher words read (21 holes in 374).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review)",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-08",
+          "note": "Rewritten from the key output (decode_v3.txt); coherent French throughout, with eight unvalued codes and thirteen marked slips. Replaces the earlier reading, which followed the sense and differed from the key output without a mark in 57 of 350 words."
+        }
       }
     ],
     "notes": "Frozen Stage-04 v1 holdout files and DigiCert RFC 3161 timestamps preserved byte-for-byte untouched alongside v2 sibling holdout (#4555)."

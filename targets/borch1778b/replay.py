@@ -40,7 +40,7 @@ def mechanical():
 
 def reading():
     text = open(os.path.join(HERE, SOURCES["reading"]), encoding="utf-8").read()
-    lines = [l for l in text.splitlines() if not l.lstrip().startswith("#")]
+    lines = [l for l in text.splitlines() if l.lstrip().startswith(("\u27e6", "Du 7"))]
     body = " ".join(lines)
     body = body.replace("⟦", " ").replace("⟧", " ")
     body = re.sub(r"\{([^}]+)\}", r" \1 ", body)

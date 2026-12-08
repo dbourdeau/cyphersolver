@@ -1,6 +1,6 @@
 # Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (Naples, 17 February 1778) - Catalogue #4554
 
-**Status:** Partial decipherment (875/886 = 98.76% of tokens overall; 381/391 = 97.44% of the unread remainder; 11 unconfirmed singletons left open as `[?code]`).
+Status: in progress (maintainer review of 8 Dec 2026: read in part, 94.7% of the cipher words read as sense, 21 holes in 374 words; key from adjacent plaintext; image checks of the marked slips and a transcription of the wrapper p. 589 are owed before a write-up).
 
 ## Summary and Provenance Separation
 This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 90, fols. 317-320v`, Ossolineum DE-22283, facsimile `pp. 585-590`) contains two separated provenance layers:
@@ -24,11 +24,20 @@ This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scien
 - **Statistical Validation (`docs/_validate.py`, `fr-modern`, `v2`):** Full 4 pages `pass` (`--control` fails/weak); unread remainder alone `pass` (`--control` fails/underdetermined).
 - **Reading Check (`docs/_check_reading.py`, `fr.json.gz`):** `readable` (`clean_share = 0.719`, `23/32` clean sentences, `lang = fr`, `shape = reading`).
 
+## Maintainer review (8 Dec 2026)
+- **Key replay.** The contributed `reading.md` followed the sense rather than the key: against `key_v2.tsv` it differed from the key output without a mark in 57 of 350 words (`docs/_replay.py`, new `replay.py`). Examples: the groups give *m'a d'abord retenu un moment, mais comme le Prince Sulkowski m'a assuré*, the reading had *un homme mis comme le Prince*; *qu'on semble mépriser*, the reading had *qu'on se mêle mépriser*; *donné ici pour*, the reading had *donné pour*.
+- **Key.** `key.tsv` is now v3 (198 entries, shared with `borch1778b`): `key_v2.tsv` plus the nine corrections found on the sibling in PR #1500 (25=ou, 64=ja, 148=a, 516=he, 526=h, 624=ci, 631=hu, 663=nu, 668=bo), its values 961=qui, 362=jour, 695=fait (each also fits here), and five review corrections, each from two to five contexts across both letters: 10=o (distinctio-ns, enfin o-n, risqu-o-ns), 12=jo (jo-uissant, ma-jo-r, cinquante jo-urs), 189=y (qu'il y a, logement y est, pa-y-ons, pa-y-er, m'envo-y-er), 505=os (v-os nouvelles, p-os-sible), 651=lui (les lui a refusé, la lui a donné, au devant de lui). `key_v1.tsv`, `key_v2.tsv`, `decode_v2.txt` and the holdout files are left as frozen. `decode_v3.txt` is the mechanical decode with v3.
+- **SIGN-MAP sources.** Several codes labelled `wrapper_p589` carried values the key output contradicts (631=gn, 668=a, 10=au "aussi, aucun, autant", 858=m "ho-m-me"): those values were not read off the wrapper. The wrapper's text is not in the repository, so the earlier split into a part "read from existing decipherment" (`outcome.parts`) could not be checked and was dropped; the whole letter is classed by the key, recovered from adjacent plaintext.
+- **Reading.** Rewritten from `decode_v3.txt`, Borch's spelling kept, every place where the groups do not give the word marked. Replay: reproduces, every difference marked. Read share by words (README read bar, `v10_relabel.measure_detail`): 374 cipher words, 21 holes, 0.947, under the 95% bar: read in part. The earlier 98.76% counted groups, not words, and did not count the unmarked emendations.
+- `docs/_validate.py` with v3: 878 read tokens, reading -2.186, random keys z 11.7, shuffled refit z 29.1: pass. Holdouts H1 and H2 (`tools/holdout/check.py`: valid) stay NOT VALIDATED at their pre-set bars; they test `key_v1`/`key_v2`, not v3.
+- `SHA256SUMS.txt` and `verify_*.py` describe the files as contributed (PR head); the review changed `key.tsv`, `reading.md`, `translation.md`, `SIGN-MAP.tsv`, `validation.tsv` and the replay files, so those hashes no longer match. The RFC 3161-stamped manifests cover only frozen files, which are unchanged.
+
 ## Transcription doubts
 - `608` (`p586_L21` tok 14) - read: `608` (`it` in *fait*, corrected from `658` in `v1` to `608` in `v2`); checked: image, decode, transcription; 6x zoom crop (`reports/DOUBTFUL_DIGITS_FOR_USER.png`) shows author's dark-ink `0` overwrite over `5` (Pass A read `668`, Pass B read `658`).
 
 ## Remaining gaps
-- 11 single-occurrence unconfirmed nomenclator/syllable codes (`695, xe, 961, 80, 169, 824, 362, 20, 238, 666, 84`) - blocker: open-codes; left open as `[?code]` in `decode_v2.txt` and `reading.md` without a contemporary full key sheet.
+- 8 unvalued codes, each once (`xe`, 80, 169, 824, 20, 238, 666, 84) - blocker: open-codes; no key sheet survives.
+- 13 supplied words or letters where the groups as written do not give the word: *gé[ne]raux* (269=Naples written for *ne*), *R[ein]e*, *avant-[hi]er*, *d'[é]tourdi*, *m['a]*, *rete[nu un]*, *m[a]is*, *[pbas] plus [ba]lancé*, *un p[e]u*, *d'[a]vril*, *la [me]* - blocker: not-attempted; each to be checked on the scans (pp. 585-588), which are not in the repository, and against the wrapper decipherment (p. 589), still to be transcribed.
 
 ## Escalation
 - [x] siblings - swept `rkps 90` front matter (`pp. 1-16`), rear endleaves (`pp. 860-869`), and `pp. 560-615`; tested frozen `key_v2.tsv` zero-shot on sibling `#4555` (`pp. 633-634`) and verified same-codex 22 July 1777 interlinear crib (`pp. 518-519`).
@@ -37,3 +46,4 @@ This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scien
 - [x] print - downloaded and searched Kurkowski (2021, *Analecta* XXX/2), AGAD *Miscellanea* t. 24, and Noyes (2021, *BJAH* 22).
 - [x] key-rebuild - aligned `p. 589` wrapper, verified `pp. 518-519` crib, and exploited alphabetical syllabary bracketing (`680..910`).
 - [x] retry - re-evaluated all 886 tokens with `key_v2.tsv` and left 11 unconfirmed singletons open.
+- [ ] review 8 Dec 2026: image check of the 13 marked places and a line-by-line transcription of the wrapper p. 589 (asked of the contributor).

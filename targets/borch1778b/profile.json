@@ -136,28 +136,79 @@
       "what": "9,999-control frequency-matched 7-prefix null permutation test (fr.json.gz): observed coverage 0.9935 vs control mean 0.971 (sd 0.0087, z=2.57, p_emp=0.0005).",
       "result": "worked"
     },
-    {"date": "2026-12-08", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 677 tokens, 151 types, fr-modern order 4: reading -1.929 per letter; random keys -4.045 (z 12.8); key annealed onto shuffled ciphertext best -2.542 (mean -2.56, z 25.8); annealer on the real text -2.447. Verdict: pass.", "result": "worked"}
-   ],
-  "outcome": {"validation": {"date": "2026-12-08", "model": "fr-modern", "file": "validation.tsv", "tokens": 677, "types": 151, "tokens_per_type": 4.48, "score": -1.929, "nulls": {"random keys": {"n": 200, "mean": -4.045, "sd": 0.165, "max": -3.674, "z": 12.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.56, "sd": 0.024, "max": -2.542, "z": 25.8, "p": 0.1429}}, "power": -2.447, "verdict": "pass", "notes": "claimed per-occurrence score -1.929; polyphony 0.0; 18 unread tokens left out; annealer on the real text from random keys reached -2.447"}, 
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 677 tokens, 151 types, fr-modern order 4: reading -1.895 per letter; random keys -4.052 (z 14.2); key annealed onto shuffled ciphertext best -2.56 (mean -2.583, z 41.5); annealer on the real text -2.481. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Maintainer review, fitting check: of 695 groups, 551 read with the sibling key frozen (RFC 3161) before pp. 633-634 were transcribed; 122 depend on values chosen on this letter (72 nulls, 29 corrected, 21 new), 4 on the 1777 crib. The 97.41% claimed was measured with the key fitted on this text and counted groups; the frozen key alone covered 579/695 groups (83.3%, holdout H2, NOT VALIDATED at its pre-set bar). The nine corrections each give sense in the sibling borch1778 too. Review corrections 10=o, 12=jo, 189=y, 505=os, 651=lui applied to both letters; read share measured by words: 0.915 (23 holes in 249), read in part. docs/_validate.py with the revised key: pass.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-08",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 677,
+      "types": 151,
+      "tokens_per_type": 4.48,
+      "score": -1.895,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.052,
+          "sd": 0.151,
+          "max": -3.662,
+          "z": 14.2,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.583,
+          "sd": 0.017,
+          "max": -2.56,
+          "z": 41.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.481,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.895; polyphony 0.0; 18 unread tokens left out; annealer on the real text from random keys reached -2.481"
+    },
     "class": "read in part",
     "key": "partial",
     "method": "read after matching with key from external sources",
-    "method_basis": "Matched sibling key from borch1778 (#4554) and 22 July 1777 crib (pp. 518-519), discovered 7-prefix null family (72 tokens), corrected 8 sibling values (668=bo, 631=hu, 516=he, 526=h, 25=ou, 64=ja, 624=ci, 148=a), and extended with 11 crib/multi-attested codes (677/695 = 97.41% tokens decoded).",
+    "method_basis": "Sibling key from borch1778 (#4554, PR #1496; key recovered there from the adjacent wrapper decipherment) applied to this letter. Of the 695 groups, 551 take their value unchanged from the sibling key frozen before these pages were transcribed (key_v2, RFC 3161 stamp, holdout H2); 122 depend on values chosen on this letter itself (72 nulls of the 7-prefix family, 29 groups whose sibling value was corrected, 21 groups of new codes), 4 come from the 1777 crib (314=Monsieur, 662=gi), 18 stay unvalued. The corrections are checked on the sibling, where each also gives sense; the nulls and the new codes are fitted here. Review of 8 Dec 2026 added 10=o, 12=jo, 189=y, 505=os, 651=lui (two to five contexts across both letters).",
     "contribution": [
       "transcription",
       "key extended or corrected",
       "catalogue correction"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "word_audit.tsv (677/695 = 97.41% cipher tokens decoded; 18 open tokens left as [?code])",
-    "fraction_read_unit": "tokens",
-    "fraction_read": 0.9741,
+    "fraction_read_source": "research/reading_audit/v10_relabel.measure_detail on reading.md (cipher words in the white square brackets): 249 words, 23 holes (18 unvalued codes, 5 supplied words or letters), 8 Dec 2026 review",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.915,
     "codes_open": {
       "open": 16,
       "total": 695,
       "tokens_open": 18
     },
-    "verification": ["statistical test"],
+    "verification": [
+      "statistical test"
+    ],
     "provenance": "contributed",
     "credits": [
       {
@@ -185,31 +236,36 @@
     ],
     "gaps": [
       {
-        "item": "16 unconfirmed open codes (18 tokens: 458 2x, 190 2x, plus 14 singletons)",
+        "item": "16 unvalued codes (18 groups: 458 and 190 twice, 87, 558, 946, 139, 588, 642, 498, 392, 598, 120, 109, 110, 596, 169)",
         "blocker": "open-codes",
-        "detail": "Left visibly marked [?code] in decode_v1.txt and reading.md with zero silent emendations without a full contemporary key sheet."
+        "detail": "No key sheet survives; most occur once. Left as [?code] in decode_v2.txt and reading.md."
+      },
+      {
+        "item": "5 supplied words or letters (patern[elle], [dents], [ou] for on, p[a]raîtra, [besoin] with 38 written for in)",
+        "blocker": "not-attempted",
+        "detail": "The groups as written do not give the word; to be checked on the images (pp. 633-634). Image check not yet made (the scans are not in the repository; asked of the contributor)."
       }
     ],
     "texts": [
       {
         "doc": "borch-1778-08-07",
         "transcription": "transcription_v1.txt",
-        "decryption": "decode_v1.txt",
+        "decryption": "decode_v2.txt",
         "reading": "reading.md",
         "translation": "translation.md",
         "state": "read in part",
         "language": "fr",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 695,
-        "holes": 18,
-        "read_share": 0.9741,
+        "cipher_words": 249,
+        "holes": 23,
+        "read_share": 0.915,
         "reading_review": {
           "grade": "A",
-          "by": "Google Gemini (same session)",
+          "by": "Claude (maintainer review)",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-08",
-          "note": "Coherent 18th-century French financial distress letter from Michał Jan Borch to his father with 18 scattered [?code] holes preserved explicitly."
+          "note": "Read against decode_v2.txt: coherent French, 18 unvalued codes and 5 supplied words or letters. Brackets on words the key gives as written (risquons, possible, il y a, y, payons, payer, exorbitament, Ennin) removed; author spelling kept. The contributor's own review (Google Gemini, same session, not independent) graded it A."
         },
         "summary": "Urgent 2-page French cipher letter of Michał Jan Borch (7 August [1778]) pleading for money from his father, describing extreme parsimony, high board and lodging costs, and Father Orłowski's misleading claim of cheapness."
       }
