@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 437 open entries, with 63 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 439 open entries, with 61 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-five additions have online ciphertext examined. These comprise 64 manuscript scan cases and 21 published ciphertext transcription cases. The other 352 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-seven additions have online ciphertext examined. These comprise 66 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 352 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -132,3 +132,7 @@ Added #4730, nine figures omitted from the contemporary decipherment of Danckelm
 ## Checkpoint 437
 
 Added #4732, the numerically coded opening of Lord William Cavendish Bentinck's 11 June 1829 letter from Calcutta to the Duke of Portland. Nottingham identifies it in the exact four-folio item. Both Philips volumes were checked in OCR for a printed counterpart. The original still needs inspection. [Calcutta letter evidence](../sweep_2026-12-07_500_bentinck_calcutta/README.md)
+
+## Checkpoint 439
+
+Added #4733 and #4734, Philip II's dispatches to Juana of Austria of 30 July 1556 and 24 April 1559. The published manuscript panels were checked directly. Reconstructed ciphers G and B survive in Luo's article, and the pictured passages have no identified published reading. The article and review images were processed in memory. [Simancas evidence](../sweep_2026-12-07_500_juana_simancas/README.md)
