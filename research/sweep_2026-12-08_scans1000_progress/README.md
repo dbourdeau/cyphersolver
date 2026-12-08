@@ -127,3 +127,9 @@ The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger
 - #5788–5804 complete the fifth batch with 17 exact Figaro facsimiles from 1879 and 1883. All 400 scan-backed goal entries rendered. The early 1889 review also identified notices explicitly discussing how their correspondent should use the numbered signals. They remain in research for comparison rather than as isolated targets.
 
 - Held #5792 and #5802 after exact cross-year Díaz-series matches. #5805 and #5806 fill the fifth release to 100. #5807–5812 are verified for the following batch.
+
+- #5813–5873 add 58 verified Figaro notices and three Sperling dispatches for 67 validated entries in the sixth batch. The 27 December 1678 dispatch is limited to its unresolved passage outside the localized gloss.
+
+- #5874–5891 add 17 distinct 1889 Figaro notices and one dated 1679 Sperling dispatch. All 485 goal entries rendered. There are 85 validated entries in the sixth batch.
+
+- Seven Mexican telegrams (#5892–5898) and eight original Figaro notices (#5899–5906) complete the sixth batch. All 500 goal entries passed catalogue validation and solve-page rendering.
