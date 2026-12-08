@@ -229,3 +229,40 @@ codebook of at most 50³ but presumably 10³ entries), the transmission error, a
 kana triple, listed by `huang.py` alignment). The kana-to-digit table and the rest of the book need a second
 telegram in the same code. `python -c "import huang"`; the alignment table is in the session transcript and
 reproducible from `huang.CT` with kana 106 dropped.
+
+## Wang Kan's telegram of 23 May 1916 (B03050731200 view 30), added 8 Dec 2026
+
+A fourth telegram in the same three-kana code, from the same days and the same relay: JACAR B03050731200, view 30,
+a typed sheet headed by hand "別電 No. 20", 3 columns × 11 rows = 33 groups of romanised kana, stamped 電送第一九五八號.
+The covering minute on view 29 was reported to this project as a telegram of Wang Kan (王侃) to Cen Chunxuan, relayed
+by the Japanese Foreign Ministry through the consul at Zhaoqing, 23 May 1916; the day on the dispatch stamp of view 30
+is read 廿[?]. The minute was not transcribed here. Folder `wangkan0523/`; `python wangkan0523/wangkan.py`.
+
+**The pre-registered test failed.** PREREG-731200 (RFC 3161, DigiCert, 8 Dec 2026 01:21:42 GMT) asked whether the
+sheet is in Huang Xing's three-kana code and fixed as its bar that the decoding must contain at least one of four
+expected terms (張勳, 李烈鈞, 林虎, 江西). A blind transcription was frozen (01:24:05) and decoded once:
+`kana=165 triplets=55 reste=0 avec_caractere=31 part=0.5636 termes=0/4`, controls 0/4 and 0.53 on average. Verdict by
+the bar: **other code**. The bar was badly designed: the telegram uses courtesy names (協和, 隱青) and 贑 for Jiangxi,
+and the decoder had no rule for the syllable "yi". The verdict is kept as it is.
+
+**Reading made afterwards** (`texts/wangkan-0523_reading.md`), with two conventions chosen after the test: "yi" is
+the kana i, and the hand-drawn circle before the first group of the inserted row is the letter o. With them the 33
+groups give 159 kana, 53 triples, 53 characters, none without a value:
+
+> 請轉協和、隱青二公鑒：有贑人陽謀獨立，暗引張軍。萬望二公分途速進，[?併]肩注力萍鄉，準備內應。贑微二公莫治，異口同聲，望風翹企。侃。
+
+The group as typed gives 佛肩; 併 (one letter off) is a conjecture. Wang Kan, in Japan, asks that Li Liejun (協和)
+and Lin Hu (隱青) be told to advance quickly on Pingxiang: men of Jiangxi feign independence while bringing in
+"Zhang's army". This agrees with telegram 2 of 20 May above (協和軍旬內可齊，卽由韶入贑) and with the Japanese summary
+of the minute as reported.
+
+What supports the reading, and its limits:
+- two independent AI transcriptions (`validation/TRANSCRIPTION-frozen-L731200-v30.txt`, made blind before the test,
+  and `validation/TRANSCRIPTION-second-independent.txt`, made afterwards by an agent that had not seen the first)
+  agree on all 33 groups; both leave the circle out of the group and note it as doubtful;
+- the strict run (`python wangkan0523/wangkan.py strict`) is the failed test: 31 of 55 triples have a character;
+- the conventions were chosen after seeing the output; 8 of the 53 characters depend on them, 1 is a conjecture;
+- prior work: the telegram was not found in this repository, in its issues and pull requests, or on Cryptiana
+  (chinesecrypto_e and _e2, as last modified 12 Nov 2026). Chinese printed collections (近代史資料, 護國文獻, the
+  collected papers of Li Liejun) were not consulted, so nothing is claimed about earlier publication;
+- AI only; no person has checked the transcription or the reading. The JACAR image is not reproduced.
