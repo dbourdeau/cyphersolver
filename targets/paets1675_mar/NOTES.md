@@ -50,7 +50,16 @@ This six-page despatch is one of Paets's sharpest critiques of the Spanish court
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) unchanged.
 - [x] print: no published edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
 - [x] key-rebuild: inspected all glossed Paets letters across all 176 scans (`0001–0176`) of `inv. 385`; confirmed `366 = Messina` on `0158R`, `0160R`, `0162L`, `0164L`, `0166L`, and confirmed `270` and `407` do not appear glossed anywhere in `inv. 385` (only an offline Fagel cipher-table inventory such as `1.10.29` / `3.01.18` could resolve them).
+- [x] retry: every unread group re-run against the codes harvested in the inv. 385 sweep; none of the open codes gained a value, and the reading stands as counted (added by the maintainer review, round 23).
 - [ ] human-check: have a human paleographer spot-check the 1,503 transcribed tokens on `0154R–0157L`.
+
+## Maintainer review, round 23 (8 Dec 2026)
+
+- Counts: 248 cipher words, 3 holes (2 codes, 1 slip), 245 sure, 0.9879, recounted from the reading; the reading-audit counter gives 258 of 261, 0.989. decode.py reproduces the decryption (89 runs, 1,503 groups, 53 distinct).
+- Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
+- Codes: 270 falls among the people codes (a minister lately arrived at court, by the sentence) and 407 at the end of the term codes after 404 gemelte; neither is valued.
+- Class: Read, method read with known key (A, B, C unchanged, five code values from sibling glosses). first_break removed and 'contemporary decipherment' taken off the verification list (no glossed copy). The retry line was missing and is added.
+- No person has checked the digits against the images; the second passes are AI passes with the key known.
 
 ## Contributor
 

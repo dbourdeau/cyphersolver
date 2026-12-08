@@ -122,6 +122,12 @@
       "kind": "verification",
       "what": "Second transcription pass and 3x zoomed image re-checks on all ambiguous or slipped groups across 0154R-0157L (VERIFY.md).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 248 cipher words, 3 holes (2 codes, 1 slip), 245 sure, 0.9879, recounted from the reading; the reading-audit counter gives 258 of 261, 0.989. decode.py reproduces the decryption (89 runs, 1,503 groups, 53 distinct). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (A, B, C unchanged, five code values from sibling glosses). first_break removed and 'contemporary decipherment' taken off the verification list (no glossed copy). The retry line was missing and is added.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -129,13 +135,11 @@
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Paets's Alphabets A, B, and C (indicators 6, 3, 5) plus 5 contemporarily glossed sibling codes (255, 308, 366, 396, 397) decode 245 of 248 cipher words across all six pages (0.9879); 2 unglossed 3-digit codes (270, 407) and 1 single-letter slip (scho[o]n) remain holes.",
-    "first_break": false,
     "contribution": [
       "key extended or corrected",
       "transcription"
     ],
     "verification": [
-      "contemporary decipherment",
       "key confirms",
       "historical consistency"
     ],
@@ -172,7 +176,14 @@
         "read_share": 0.9879,
         "cipher_words": 248,
         "holes": 3,
-        "note": "Counted strictly over *italicized* cipher words in reading_1675-03-27.md (each *{code}* counts as 1 cipher word): 245 sure cipher words of 248 (0.9879). Three holes: 2 unglossed 3-digit codes ([270], [407]) + 1 single-letter slip (scho[o]n). Zero untranscribed pages."
+        "note": "Counted strictly over *italicized* cipher words in reading_1675-03-27.md (each *{code}* counts as 1 cipher word): 245 sure cipher words of 248 (0.9879). Three holes: 2 unglossed 3-digit codes ([270], [407]) + 1 single-letter slip (scho[o]n). Zero untranscribed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model): continuous Dutch across 0154R-0157L, translated in full; the three holes are scattered."
+        }
       }
     ],
     "key_file": "key.tsv",

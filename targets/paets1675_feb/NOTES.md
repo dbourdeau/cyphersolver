@@ -61,6 +61,14 @@ Written at a pivotal moment of the Franco-Dutch War and the Messina Revolt (Febr
 - Doubt added: R24 reads `dat de {de Coninginne Regente}`: the gloss carries its article, so the article is doubled in the reading; the value is unaffected.
 - Held: not written up (status in progress). The key-rebuild step (glossed 1674-1675 letters, scans 0061-0176) and the human check are not done, and the read share is under the bar.
 
+## Maintainer review, round 23 (8 Dec 2026)
+
+- Counts: 137 cipher words, 6 holes (4 code occurrences, 2 slips), 131 sure, 0.9562, recounted from the reading; the reading-audit counter gives 141 of 147, 0.961. decode.py reproduces the decryption (34 runs, 741 groups); the file carries one appended count line the decoder does not write.
+- Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
+- Codes: The class rests on 292 and 366, new in this round and found by the contributor's sweep: without them the letter is 129 of 137 (0.9416, read in part). Both fit independently of the sweep: 292 = den Coninck van Denemarcken follows the country/king pairing of the code list (307 Engelant / 308 den Coningh van Engelandt, 322 Vranckryck / 323 den Coninck van Vranckryck, so 292 is a king if 291 is his country), and 366 = Messina fits the Messina revolt of 1674-1678 and the 'diverting of the money'. The same pairing makes 301 (twice, beside Bremen and Brandenburg) probably den Coninck van Sweeden, since 300 = Sweeden is glossed; it is a structural inference, not a gloss, and stays a hole. 150 (a person) and 392 (a term) stay holes.
+- Class: Read, method read with known key. The hold of round 22 is lifted; the values 292 and 366 are recorded as the contributor's glosses, not checked on the images (a doubt carried to the page).
+- No person has checked the digits against the images; the second passes are AI passes with the key known.
+
 ## Contributor
 
 Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>).

@@ -153,6 +153,12 @@
         "key matching"
       ],
       "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 268 cipher words, 9 holes (3 code occurrences, 6 slips or doubts), 259 sure, 0.9664, recounted from the reading; the reading-audit counter (codes expanded to their words) gives 394 of 403, 0.978. decode.py reproduces the decryption byte for byte (202 runs, 1,404 groups). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (Alphabets A-D and the code values from the sibling folders and the glosses; Alphabet E new here). The hold of round 22 (key-rebuild untried) is lifted: the step is now recorded as done. first_break removed (no earlier reading is known) and 'contemporary decipherment' taken off the verification list (no glossed copy of this letter).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -160,13 +166,11 @@
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Four monoalphabetic tables (6, 3, 5, 9) and 17 three-digit nomenclator codes came from Paets's 1673 sibling letters in inv. 385; Alphabet E (indicator 4: 78-100) was newly recovered on scan 0036L. Every cipher page (0034R-0038L) decodes cleanly: 259 of 268 cipher words sure (0.9664), with 9 holes (3 occurrences of unglossed codes 147 and 374, plus 6 encipherer slips/doubts).",
-    "first_break": false,
     "contribution": [
       "key extended or corrected",
       "transcription"
     ],
     "verification": [
-      "contemporary decipherment",
       "key confirms",
       "historical consistency"
     ],
