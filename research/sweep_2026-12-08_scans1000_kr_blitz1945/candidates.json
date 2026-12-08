@@ -1,0 +1,70 @@
+[
+  {
+    "year": 1945,
+    "date": "1945-01-10",
+    "title": "KR Blitz Enigma message, Oberbefehlshaber Oberrhein IIa to OKW, 10 January 1945",
+    "correspondents": "Oberbefehlshaber Oberrhein IIa → Oberkommando der Wehrmacht",
+    "place": "German Upper Rhine command",
+    "language": "Presumed German beneath Enigma ciphertext",
+    "region": "Germany",
+    "period": "1901-1950",
+    "shelfmark": "Feldafing Bundeswehr museum facsimile supplied by Wolfgang Schmidt, KR Blitz form marked 10.1.45, 20:03",
+    "folio_note": "One complete photographed form, with the sending office, recipient, date, urgency and handwritten cipher groups.",
+    "cls": "B",
+    "status": "The 97-letter message remains unread in the 2019, 2023 and September 2026 reports. A few handwritten characters have competing transcriptions.",
+    "why": "A German military cipher message marked KR Blitz, sent from the Upper Rhine command to the Oberkommando der Wehrmacht in January 1945.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 5,
+    "score_note": "The entire form is visible. Short ciphertext and disputed letters limit confidence in proposed readings.",
+    "verify": "Compare the disputed groups on the original image with the alternatives in the 2019 discussion and the thesis transcription.",
+    "source": "Original form photographed by or supplied through Wolfgang Schmidt, Bundeswehr museum curator in Feldafing, via Klaus Schmeh.",
+    "links": [
+      {
+        "label": "Photograph of the original form",
+        "href": "https://scienceblogs.de/klausis-krypto-kolumne/files/2019/01/Enigma-Himmler.jpg"
+      },
+      {
+        "label": "2019 provenance and discussion",
+        "href": "https://scienceblogs.de/klausis-krypto-kolumne/2019/01/07/an-unsolved-enigma-message-from-the-second-world-war/"
+      },
+      {
+        "label": "Friederes, Breaking Enigma Ciphertext in 2023, section 5.3",
+        "href": "https://cdn.ciphereditor.com/archive/2023/breaking-enigma-ciphertext-in-2023.pdf#page=35"
+      },
+      {
+        "label": "September 2026 attempt, status remains open",
+        "href": "https://ciphers.jic.io/en/writeups"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://scienceblogs.de/klausis-krypto-kolumne/files/2019/01/Enigma-Himmler.jpg",
+        "extent": "One photographed form dated 10.1.45 and marked KR Blitz. The heading indicates 97 letters. All ciphertext rows are present.",
+        "cipher": "The first two groups are usually transcribed HITLU TSUNQ. Several handwritten groups have variant readings."
+      },
+      "prior_art": {
+        "decode": "Exact title, sender and ciphertext searches did not surface a DECODE record.",
+        "tomokiyo": "Exact title and ciphertext queries found no Cryptiana reading.",
+        "lasry": "No convincing solution attributed to Lasry surfaced in the exact-message searches.",
+        "edition": "Schmeh’s 2019 publication names the source of the original photograph and includes several raw transcriptions in its comments.",
+        "literature": "Friederes tested multiple Enigma variants in 2023 and found no plausible plaintext. A September 2026 public write-up records a further unsuccessful pass."
+      },
+      "key_check": "No verified machine setting or running plaintext was located for this exact message.",
+      "duplicates": "Checked catalogue and intake by KR Blitz, Oberrhein, Feldafing and opening ciphertext. The 2023 and 2026 reports are attempts on the same photographed message.",
+      "searches": [
+        {
+          "query": "KR Blitz HITLU Oberrhein 1945 Enigma solution, 2026; DECODE Lasry Tomokiyo",
+          "result": "Original photograph, competing transcriptions, thesis and unsuccessful 2026 attempt; no reading."
+        }
+      ]
+    },
+    "access": "image",
+    "seen": "scan",
+    "needs_archive_scan": "no"
+  }
+]

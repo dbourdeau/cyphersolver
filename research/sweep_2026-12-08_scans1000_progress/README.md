@@ -159,3 +159,70 @@ The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger
 - Closed #5513 after independently checked CENTAURO replay. #6114 replaces it in the open count. There are 706 open goal entries and six are queued after the next release.
 
 - Closed #5515 after reproducing its 24 five-letter groups. #6115 replaces it in the open count. Sixteen coded P–C notices bring the local open goal total to 721, with 21 queued after release eight.
+
+- Screened Bernis Venice register 1AE/109, frames 1–15 of 126. Covers, flyleaf and a continuous run of clean French incoming copies. No visible cipher run in this sample. The 1893 Figaro number-pair series uses over 100 distinct first-coordinate values in nine issues, exceeding the 100 pages of the known Sittler codebook. The P–C corpus has sixteen verified distinct originals (#6122–6136 and #6180).
+
+- #6137–6152 add sixteen distinct Figaro notices from 1898–1900. The next batch has 37 validated entries.
+
+- #6153–6155 add three dated Hyde de Neuville dispatches to Guillemin from the 110-image Washington diplomatic register (340PO/A/144). Held four other items for interlinear, adjacent-text or identification checks. Checked 75 images from the Bernis register with no ciphers in the sampled copies. The local goal count is 740 and 40 entries are queued for the next batch. All 740 solve pages rendered. Removed 30 temporary scan images, totaling 24,411,198 bytes.
+
+- Screened all 60 viewer images in adjacent Washington correspondence volume 340PO/A/145 (1820–1822). No sustained cipher run was visible at review scale. The two number-column openings are tabular. Removed the three contact sheets. Kept the March 1818 dispatch in 340PO/A/144 on hold after the adjoining rough French text review, and removed the two temporary follow-up images.
+
+- Excluded the 13 July 1904 Malinowski telegram for Filipowicz, relayed as no. 198. The archival drafts and relay preserve opaque expressions, but Świętek’s study identifies the substantive message of the cable and explains several principal codewords. The local open count remains 740, including 40 for the next batch.
+
+- #6156–6157 add two 1879 numerical personal notices with visibly distinct dated facsimiles. Compared 65 held notices and excluded cases readable with neighboring published keys. Requeried both index statuses across all 26 years and found no overlap between the index’s solved-only results and current catalogue image links. All 742 goal pages rendered. Removed six temporary review files.
+- GitHub Pages run 48139575875 succeeded. The public site lists all 100 new batch entries and the four replacement cases; all four closed cases are absent from the public solve sitemap.
+
+- #6158–6163 add five 1894 notices headed 25 and an intercepted Swedish letter crop from ArkivDigital. The combined Figaro display also surfaced previously missed readings or partial readings for eleven entries. Moved them to the review leads and recorded the exact source evidence. The audited open total is 737, including 47 in the next batch workspace. Ten previously published cases await the public correction.
+
+- #6164–6166 add three coordinate-format J à j notices from 1896. Compared the combined publisher display and the distinct solved vowel-cipher messages under the same heading. The local open goal total is 740, with 50 validated additions eligible for the next batch. Removed six temporary sheets from the 107-image late-notice review.
+
+- #6167–6170 add three Y7 notices from November 1889 and one EVA notice from June 1893. Replayed the published December Y7 alphabet against the three differing originals. The 186-crop review also ruled out widespread abbreviated notes, repeats, and additional messages with applicable or published readings. The local open total is 744, with 54 for the next release.
+
+- #6171–6172 are two separate 1883 alphanumeric notices. Among 111 visually screened residual originals, adjacent AIM book-cipher notices had a published key and readings and were excluded. The open goal total is 746, including 56 awaiting the next batch. Merged the earlier ten-case public status correction in PR #1528.
+
+- #6173 adds the 29 December 1645 Venetian cipher postscript of the Marquis of La Fuente to the Count of Peñaranda. Frames 11–12 count as one letter. Compared unrelated contemporary readings from the same sender earlier that month. The validated goal total is 747, with 57 ready for the next release.
+
+- Reviewed 174 further 1884–1886 notice facsimiles. The dominant alphanumeric family uses a known mapping, the CH material has published partial Vigenère readings, and surviving isolated alternatives were too close to plain abbreviations to promote. Added exact frame permalinks to #6173.
+
+- #6174 adds Ignatius Pollaky’s signed numerical Telegram notice of 20 February 1871. Checked exact facsimiles, the 2017 discussion’s two hypotheses, and the recent published reading of the separate 1875 Catokwacopa pair. Held the 1865 graphic excerpt pending a full original. The audited open count is 748, with 58 awaiting the next batch.
+
+- Verified GitHub Pages run 48145179138 succeeded. The ten entries reclassified in PR #1528 are absent from the live solve sitemap, and 690 currently open goal entries are live. The earlier separate release of 100 is outside the goal count.
+
+- Main acquired an independent OeNB sweep using #6116–6121. Reassigned the six local Figaro entries from those numbers to #6175–6180. The 58 unpublished open cases are #6122–6180 excluding the held #6150. The next release will preserve all independent main-branch entries and reviews.
+
+- #6181 adds Johan Kock’s signed 22 September 1655 Danzig dispatch. Three original Riksarkivet scans show the letter, and the following separate dispatch has interlinear work useful for comparison. The vetted open total is 749, including 59 awaiting the next release.
+
+- #6182–6183 add two separate Johan Kock dispatches with unread passages. Cross-referenced legacy volume-level #843 from Venice postscript #6173. The vetted open total is 751, and 61 are ready for the next batch.
+
+- #6184–6185 add the distinct cipher letter from Antonio Ronquillo to Diego de Saavedra and the undated Estremoz telegram in the Sidónio Pais archive. The 1645 same-day decipherment belongs to another correspondent. The validated open total is 753, with 63 ready for the next 100-entry release.
+
+- Checked two larger leads for original scan access. The Portuguese Presidency archive describes 127 potentially relevant records and its ordinary public browser viewer temporarily blocks further access. The 2021 HistoCrypt inventory identifies two mostly undeciphered Polish radio-intelligence runs (sections 4.3 and 4.17, 493 and 820 pages). The cited Central Military Archive landing currently returns an access interstitial; no individual message was counted from either unreviewed tranche. Reconciled the 63 new catalogue rows and their source files against current main.
+
+- Ruled out two 1885 Canadian telegrams after locating full readings for Clarke to Dewdney (23 March) and Dewdney to Macdonald (16 November) in the [Macdonald-era decipherment index](https://undeciphered.ca/eras/macdonald/). The Simancas 1556 Juana letter (PARES 2205311) and 1557 Alba letter (2205340) each preserve the decipherment with the original. Osuna PARES 3939417, 3939406 and 3939404 also describe filed decipherments. Two further Osuna units (3939336 and 3938842) have official public viewers with 25 and 9 frames, respectively. The imagery endpoint returned HTTP 429 during this inspection and neither unit was counted. The NARA Philippine Insurgent Records register on M254 roll 170 is now located as file unit 673420008, with separate digital image links.
+
+- #6186–6187 add the Gun Wa cipher advertisement from the 23 July 1889 Denver Times and George Furlong’s postcard to Lizzie Furlong, postmarked 19 October 1873. Inspected both known typesettings of the advertisement and both faces of the postcard. The advertisement repeats four letters in one typesetting, so the two versions count as a single message. Deleted all four temporary facsimile downloads. The local vetted total is 755, with 65 ready for the next batch.
+
+- The Sternbach originals and alternate copies in Riksarkivet R0003531–R0003532 preserve period readings for the longest cipher passages. In NARA roll 170, register telegrams #211, #218 and #224 share a previously read 4 June 1899 message. The opening of #184, 2 June 1899, reads under the same recovered letter values and was withheld.
+
+- Inspected the original image excerpts for Erich Pieper’s diary and Ludwig Göbel’s notebook. The January 2020 article’s replies publish running readings for all five Pieper images. Göbel’s supposed key yields an ordinary maxim, and the Q-code annotations and fractional groups support the competing radio-practice explanation. Held Göbel pending stronger evidence that the numbered or grouped passages encode a private text. Removed the temporary diary images and contact sheets. Located public Internet Archive captures of both 1920 Polish military series. Grajek §4.3 is CAW I.301.8.657 (four parts) and §4.17 is I.301.8.654 (six parts). Part .654/2 was confirmed to serve PDF bytes.
+
+- #6188 adds the four-line cipher dedication engraved inside a cigarette case and dated 24 December 1909. Confirmed the original photographs and checked the published upside-down hypothesis. Held the 6 April 1635 Louis XIII letter from the autograph trade because published discussion raises a substantive authenticity objection and its chain of custody is unverified.
+
+- Visually reviewed all 140 pages of CAW I.301.8.654 part 2. A bare copy of #574 on pp. 74–75 is read on p. 47. #498 on p. 60 has interlinear work on pp. 49–50, and #543 on pp. 58–59 repeats the introduction worked on p. 81. The 4 February 1922 Odessa radiogram on p. 20 and the bare Bragin records on pp. 79–80 remain leads pending cross-volume comparisons. Deleted the 138 MB source PDF and temporary renders after review. The local vetted total is 756, with 66 ready for the next batch.
+
+- #6189–6195 add seven distinct intercepts from CAW I.301.8.657 parts 1 and 4, with exact archive replay page links. Part 4 establishes that .654/2 pp. 79–80 are cross-volume witnesses with period readings or working glosses. Neither is counted. The vetted total is 763, with 73 ready for the next batch.
+
+- Compared eight Spanish–Cuban telegrams to the University of Miami scan of Weyler, vol. III, pp. 492–513. Moved #5327, #5406, #5407, #5410 and #5418 to intake, including four goal entries. Restricted #5346, #5347 and #5400 to their documented residual cipher passages. PR #1530 carries the correction. The audited local total is 759 open goal items, including 73 ready for the next batch.
+
+- Visually checked all 141 pages of CAW I.301.8.654 part 3. The volume continues the run of handwritten and typed plain telegrams, largely from the 1922 boundary-delegation files. No substantial ciphertext identified. Deleted the 135 MB PDF and temporary page renders.
+
+- Held unpublished #6195 after locating the exact Lwów duplicate on CAW I.301.8.657 part 2, p. 31 (archival leaf 168). The period interlinear spans the opening, body and tail, leaving isolated gaps. The local open total is 758, with 72 entries ready for the next 100-entry release.
+
+- Held unpublished #6193 after matching the Sevastopol report to the contemporary Polish translation in CAW I.301.8.657 part 3, pp. 55–56. Swept all 140 pages of I.301.8.654 part 1. Retained pp. 27–28 and pp. 88–89 as leads for cross-volume comparisons, alongside other heavily worked or duplicated pages. Deleted the 122 MB PDF and temporary renders. The local open total is 757, including 71 ready for the next release.
+
+- #6196–6205 add ten distinct January 1921 liaison dispatches in CAW I.301.8.657 part 3. A cross-search of 574 scanned pages in the companion I.301.8.655 collection found no exact reading. It verified different dated messages on 6 and 9 January, with the former citing keys used in other traffic. OCR was usable on 439 pages, with follow-up on close hits; degraded pages limit that comparison. The local open total is 767, with 81 ready for the next batch.
+
+- Visually screened all 140 pages of CAW I.301.8.654 part 4. The first section is mostly clear dispatches; the latter preserves heavily worked cipher traffic and a handful of unglossed witnesses flagged for further comparison (e.g. pp. 52, 63 and 89–90). No entries from this part were counted. Removed the 127 MB PDF and the temporary renders.
+- Local additions #6206–6220 bring the ninth batch to 96 of 100. #6206 is the 10 January 1945 KR Blitz Enigma form. #6207–6210 are four separately identified Berlin–Moscow originals from CAW I.301.8.660 part 1. #6211–6220 are ten Chicherin, Ioffe and Litvinov originals from CAW I.301.8.653 part 1. The Copenhagen search found documentation of key exchanges and Marta use, with no verified match to the exact dispatches. The same-route 23 February 1920 messages remain held after an archival summary surfaced. The named Sowiet table in I.301.8.631 part 1, p. 82, remains an unconfirmed comparison lead for the Swet/Swiet figure traffic.
+- Four additional original Swet intercepts (#6221–6224) complete the ninth group of 100. The handwritten and typed scans identify Kopp dispatches 181, 192, 678 (via Riga) and 668. No exact plaintext match was located in the published references checked.
