@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 409 open entries, with 91 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 414 open entries, with 86 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-one additions have online ciphertext examined. These comprise 64 manuscript scan cases and 17 published ciphertext transcription cases. The other 328 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-two additions have online ciphertext examined. These comprise 64 manuscript scan cases and 18 published ciphertext transcription cases. The other 332 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -96,3 +96,7 @@ Added #4699, #4700, #4701, #4702 from the [James J. Hill Papers](../sweep_2026-1
 ## Slater code follow-up
 
 Four January 1893 Hill telegrams returned to leads as partly read under their original IDs. Ten further Hill selections are held after connected readings. The two Digby transcriptions remain open. See the [1893 dictionary trials](../sweep_2026-12-07_500_mnhs_hill/slater_1893_trials.md).
+
+## Checkpoint 414
+
+Added Vane #4705 and #4706 and Basil Hamilton #4708 and #4709 under the archive-access exception. Added Sarpi #4707 with published ciphertext transcription. The August Sarpi names and January Basil Hamilton witness remain held.
