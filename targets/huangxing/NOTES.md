@@ -78,7 +78,7 @@ there is no outside control beyond five spellings that appear as corrected in th
   107, plus 刪/删 (variant forms): 102/107, as claimed. Differences: 我 only in the print, 慮/憂, 提挈公/教言, 查/察.
 - Their raw romaji run through this decoder unchanged: the stream loses alignment early (a misread kana shifts
   every later group), which is why the corrections matter; 634 of the 687 final kana are in the raw stream in order.
-- B03050731100 fetched: images 24–26 (frames 0030–0031) are consul Ōta's telegram no. 42 from Zhaoqing, 21 May 1916,
+- B03050731100 fetched: images 24–26 (frames 0030–0032) are consul Ōta's telegram no. 42 from Zhaoqing, 21 May 1916,
   forwarding the stream at Cen Chunxuan's request ("（以下支那側暗號）"), romaji beginning *sokahokaet arakotsuka
   atauichire* as in B03050089100.
 
@@ -111,12 +111,12 @@ What was done (Claude Opus 5.5, AI agent, for the maintainers; no person checked
   group touched by a corrected telegraph word as M. 39 of the stream's 86 M groups have their kana exactly as written
   and are regraded H. 47 M groups depend on a spelling change. So do two groups graded as written: 78 唐 (needs k → h in
   word 43) and 195 集 (needs i → e in word 108).
-- **Images.** JACAR was reachable. B03050089100 fr. 0076-0078 (first copy), B03050731100 fr. 0031-0032 (second copy)
+- **Images.** JACAR was reachable. B03050089100 fr. 0076-0078 (first copy), B03050731100 fr. 0030-0032 (second copy)
   and B03050731500 fr. 0246 (reply) were fetched and read at 250 dpi.
 - **The reply.** The typed form reads KONUCHIKE, so this project's KONUOHIKE was a misreading of the typed C. That is a
   correction of our own transcription, with no rule needed. The reply stays at 46/46.
 - **The 49 changed groups of the stream** (`mcheck_2026-12-08.csv`):
-  - 11 read as written. In the second copy: 31 適 (noheenihek), 38 遺 (kotoakushoh), 82 春 (ietoriasac), 105 炳
+  - 11 read as written. In the second copy: 31 適 (noheenihek, frame 0030, looked at again after the claims review), 38 遺 (kotoakushoh), 82 春 (ietoriasac), 105 炳
     (coteriatsu), 224 羣 (hemukufunu). On the image of both copies, where the first transcription misread the hand:
     78 唐 (hifuketaha), 95 光 (aitataitek), 195 集 and 197 部 (eyuniheiso), 220 情 (the small o written above the a),
     222 源 (omiunanuku).
