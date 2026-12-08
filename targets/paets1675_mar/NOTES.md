@@ -55,7 +55,7 @@ This six-page despatch is one of Paets's sharpest critiques of the Spanish court
 
 ## Maintainer review, round 23 (8 Dec 2026)
 
-- Counts: 248 cipher words, 3 holes (2 codes, 1 slip), 245 sure, 0.9879, recounted from the reading; the reading-audit counter gives 258 of 261, 0.989. decode.py reproduces the decryption (89 runs, 1,503 groups, 53 distinct).
+- Counts: 248 cipher words, 3 holes (2 codes, 1 slip), 245 sure, 0.9879, recounted from the reading; the reading-audit counter gives 261 words read and 3 holes (261 of 264), 0.989. decode.py reproduces the decryption (89 runs, 1,503 groups, 53 distinct).
 - Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
 - Codes: 270 falls among the people codes (a minister lately arrived at court, by the sentence) and 407 at the end of the term codes after 404 gemelte; neither is valued.
 - Class: Read, method read with known key (A, B, C unchanged, five code values from sibling glosses). first_break removed and 'contemporary decipherment' taken off the verification list (no glossed copy). The retry line was missing and is added.
