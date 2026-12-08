@@ -22,6 +22,14 @@
      "where": "[`targets/rakoczi1659/`](targets/rakoczi1659/) · [write-up](https://cyphersolver.com/rakoczi1659.html)"
     },
     {
+     "target": "**Ludendorff → German military attaché Stockholm**, five-part \"Sehr dringend\" telegram, NARA RG 59 M367 roll 141 f. 1264, cable copy roll 108 (catalogue 656 and 3413; contributed by Craig Vander Galien and George Lasry, email of 7 Dec 2026)",
+     "date": "26 Jul 1918",
+     "landed": "7 Dec 2026",
+     "extent": "complete (165 of 171 code groups, 0.965; measured)",
+     "result": "**Transposition key recovered from the ciphertext by Craig Vander Galien**, reading by George Lasry: the military attaché code SBi (Lasry's reconstruction), indicator *urachi*, each part's figures under a 22-column transposition (3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6). Read as German with an English translation: the operation bled the enemy but failed of its second aim, which involved taking Reims; the troops will let go of ground in the coming night. Our transcription of 2 Nov 2026, with Lasry's seven emendations (checked on the frame), gives all 171 of his code groups under the key. Open: six groups whose lines are not in the rebuilt code book, two doubtful words. The five Berlin telegrams once in this folder do not read with the key and are split off as legation1918",
+     "where": "[`targets/ludendorff1918/`](targets/ludendorff1918/) · [write-up](https://cyphersolver.com/ludendorff1918.html)"
+    },
+    {
      "target": "**Conrad Biermann (Copenhagen) → Paul von Klingenberg (The Hague)**, German letters in a three-layer cipher mixed with clear text, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, Biermann's copybook 1675 (unit S-1418, images 43–256) and the Koncepter unit that follows it (images 267–280); catalogue 465, narrowed, not removed (contributed by Malcolm McBratney, PR #455, issue #424)",
      "date": "6 Feb – July 1675 (27 letters; 11 counted)",
      "landed": "12 Nov 2026",
@@ -7312,6 +7320,14 @@
    ],
    "rows": [
     {
+     "target": "**Berlin → German Legation and Consulate-General Stockholm**, five five-figure telegrams, NARA RG 59 M367 rolls 141, 122, 108 (catalogue 656, C; three also 3410-3412)",
+     "date": "22 and 26 Jul 1918",
+     "landed": "2 Nov 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** 158 five-figure groups transcribed. Flat in every column, one repeat, no additive reused across 1,575 offsets; system undetermined. All German codes printed in Mendelsohn 1937 ruled out, and on 7 Dec 2026 the SBi key of 26 July that deciphers Ludendorff's telegram (chance level). Split from ludendorff1918 on 7 Dec 2026. Needs the key or a clear copy",
+     "where": "[`targets/legation1918/`](targets/legation1918/) · [write-up](https://cyphersolver.com/legation1918.html)"
+    },
+    {
      "target": "**Ibn al-Durayhim → Al-ʿAlāʾī, the patron · cipher 98v.10**",
      "date": "text c. 1330–1361; copy 15th c.",
      "landed": "29 Nov 2026",
@@ -7398,14 +7414,6 @@
      "extent": "—",
      "result": "**Not solved.** 717 groups transcribed from a 4-figure table with literal repeats; no group value recovered and every hypothesis failed its control. Blocked on a code book, a crib, or HW 12 / RG 457. Letter traffic in the same file is split off per key.",
      "where": "[`targets/kopp1921/`](targets/kopp1921/) · [write-up](https://cyphersolver.com/kopp1921.html)"
-    },
-    {
-     "target": "**Ludendorff → German military attaché Stockholm**, five-part \"Sehr dringend\" telegram, and five Berlin telegrams to Legation and Consulate-General, NARA RG 59 M367 rolls 141, 122, 108 (catalogue 656, C)",
-     "date": "22–26 Jul 1918",
-     "landed": "2 Nov 2026",
-     "extent": "&mdash;",
-     "result": "**Not solved.** 328 five-figure groups transcribed. Flat in every column (IC 0.97–1.06), two repeats, no additive reused across 1,575 offsets; system undetermined. All German codes printed in Mendelsohn 1937 ruled out. Needs the key or a clear copy",
-     "where": "[`targets/ludendorff1918/`](targets/ludendorff1918/) · [write-up](https://cyphersolver.com/ludendorff1918.html)"
     },
     {
      "target": "**German Foreign Office → Legation Stockholm**, ten telegrams signed Hintze, Bussche, Stumm, Auswaertig, copied by the US Legation, NARA RG 59 M367 rolls 141, 114, 122, 108 (catalogue 654, B)",
