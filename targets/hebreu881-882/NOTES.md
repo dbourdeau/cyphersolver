@@ -1,6 +1,6 @@
 # BnF Hébreu 882 and Hébreu 881: French and Latin written in a Hebrew-derived letter alphabet (c. 1600)
 
-Status: read in part (Hébreu 882 p. 1, lines 1-17, and Hébreu 881 p. 33, lines 1-5; sign table of 22 values; the rest of both volumes not transcribed). Next step: transcribe further pages with key.tsv and settle the rare signs.
+Status: in progress. Two short passages are read (882 p. 1, 881 p. 33 l. 1-5, about 0.5 % of the sign text) and a 22-value sign table is built; the rest is transcription work that can be done from Gallica, so no piece is blocked from outside and the target is not closed. Next step: transcribe further pages with key.tsv and settle the rare signs.
 
 **Not a cipher in the strong sense.** Both volumes are written in a secret alphabet: French (882) and Latin (881)
 are spelt letter for letter in signs taken from Hebrew letters, from left to right. The alphabet is the whole key.
@@ -105,25 +105,56 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 
 ## Transcription doubts
 
-- `?` in *choses* (882 p. 1 l. 8): read h; checked: image, decode. One occurrence, unresolved.
-- `M`/`K` (both volumes): read by the sense where they are confused (881 p. 33 l. 2 `MO` read *[?to]* of *sito*);
-  checked: image, decode, Zotenberg's incipit (OCR). Shapes not yet separated.
-- `DANRE` (882 p. 1 l. 12): read none (decodes `dainre`, no word); checked: image, decode. Unresolved.
-- `?` in the title (882 p. 1 l. 1): read d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR).
-- `A`, pointed V (882 p. 1 l. 8, 17): read *ai*; checked: decode (dirai, apprendrai). Two occurrences.
-- `H` (881 p. 33 l. 4): read h (*hoc*); checked: image, decode. One occurrence.
-- `·N·` (881 p. 33 l. 5): abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*; not resolved.
-- Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW`: not transcribed.
+- `?` in *choses* (882 p. 1 l. 8) - read: h; checked: image, decode. One occurrence, unresolved.
+- `M`/`K` (both volumes) - read: by the sense where they are confused (881 p. 33 l. 2 `MO` read *[?to]* of *sito*);
+  checked: image, decode, Zotenberg's incipit (OCR). Shapes not yet separated. This one reading leans on Zotenberg's
+  incipit, so it is not an independent test of the key.
+- `DANRE` (882 p. 1 l. 12) - read: none (decodes `dainre`, no word); checked: image, decode. Unresolved.
+- `?` in the title (882 p. 1 l. 1) - read: d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR). The
+  value d for this sign comes from Zotenberg's incipit, not from the text.
+- `A`, pointed V (882 p. 1 l. 8, 17) - read: ai; checked: image, decode (dirai, apprendrai). Two occurrences.
+- `H` (881 p. 33 l. 4) - read: h (*hoc*); checked: image, decode. One occurrence.
+- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*);
+  checked: image, decode. Not resolved.
+- Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW` - read: none; checked: image, decode. Not
+  transcribed.
+
+## Validation of the key (maintainer, 8 Dec 2026)
+
+- The 22 values were fitted to 882 p. 1 (304 signs) and then applied to the same text, so the 84 % of words read there
+  (62 of 74 unmarked) measure how well the table fits its own training page, not a test. Every `sure` in key.tsv is
+  "gives the expected word at the places checked", with no count of occurrences or counter-examples.
+- The only text read with the key and not fitted on is 881 p. 33 l. 1-5 (110 signs, Latin, 20 of 26 words unmarked),
+  and one of its values (M read as t) was settled with Zotenberg's incipit in view. The checks on 881 f75, f77, f79 and
+  the end of 882 are not recorded as transcriptions, so they cannot be re-run.
+- No pre-registered held-out test exists (`tools/holdout/check.py` has nothing for this target). Because the script is a
+  letter-for-letter substitution into French and Latin, the readings are coherent running text, and nothing here
+  suggests they are wrong; but the key's status is "fits two short passages", not "validated". A fair test: transcribe a
+  page of 882 and a page of 881 not yet seen, freeze the transcription, decode with key.tsv unchanged, and score the
+  result by lexicon against shuffled keys.
+- The read bar is not met (84 % and 77 % of words unmarked in the two passages, about 0.5 % of the sign text).
 
 ## Remaining gaps
 
 - The rest of both volumes: about 245 pages of 882, and the sign text of 881 from p. 33 l. 6 (with the second
-  pagination 1-24). This is transcription work with key.tsv, not cryptanalysis.
-- Rare signs: h, x, y, z, and the doubts listed above.
-- Zotenberg's quotations to be checked on the page image; Vajda, Sirat and Secret to be consulted.
+  pagination 1-24) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
+- Rare signs: h, x, y, z, and the doubts listed above - blocker: too-short; one or two occurrences each in the passages
+  transcribed, more pages are needed.
+- Zotenberg's quotations on the page image; Vajda, Sirat and Secret - blocker: not-attempted; a library check, not yet done.
 
 ## Files
 
 - `key.tsv`: sign table (code, shape, probable Hebrew model, value, status, evidence).
 - `transcription_882_p001.txt`, `decryption_882_p001.txt`, `reading_882_p001.md`, `translation_882_p001.md`.
 - `transcription_881_p033.txt`, `decryption_881_p033.txt`, `reading_881_p033.md`, `translation_881_p033.md`.
+
+## Escalation
+
+- [x] siblings: Zotenberg no. 1294 (Supplément 153) is described as the same hand and signs; not opened.
+- [n/a] clear-pages: no clear copy of either text is known; 881 pp. 1-32 are in clear but are a different work.
+- [x] known-keys: none exists in print or online as far as searched; Zotenberg (1866) gives incipits only.
+- [ ] print: Vajda, Sirat, Secret (Postel's circle), the Ktiv catalogue and the page image of Zotenberg are not
+  consulted.
+- [x] key-rebuild: table built from 882 p. 1 and checked on 881 p. 33; no re-fit from a second page yet.
+- [ ] retry: transcribe more pages of both volumes (Gallica views f7 onward of 882, f39 onward of 881) and test the
+  frozen key on a page not used for the fit.
