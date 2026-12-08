@@ -235,8 +235,8 @@ reproducible from `huang.CT` with kana 106 dropped.
 A fourth telegram in the same three-kana code, from the same days and the same relay: JACAR B03050731200, view 30,
 a typed sheet headed by hand "別電 No. 20", 3 columns × 11 rows = 33 groups of romanised kana, stamped 電送第一九五八號.
 The covering minute on view 29 was reported to this project as a telegram of Wang Kan (王侃) to Cen Chunxuan, relayed
-by the Japanese Foreign Ministry through the consul at Zhaoqing, 23 May 1916; the day on the dispatch stamp of view 30
-is read 廿[?]. The minute was not transcribed here. Folder `wangkan0523/`; `python wangkan0523/wangkan.py`.
+by the Japanese Foreign Ministry through the consul at Zhaoqing, 23 May 1916; the dispatch stamp of view 30
+is transcribed 五年五月廿[二]日 in the frozen transcription (second digit uncertain), which does not confirm 23 May. The minute was not transcribed here. Folder `wangkan0523/`; `python wangkan0523/wangkan.py`.
 
 **The pre-registered test failed.** PREREG-731200 (RFC 3161, DigiCert, 8 Dec 2026 01:21:42 GMT) asked whether the
 sheet is in Huang Xing's three-kana code and fixed as its bar that the decoding must contain at least one of four
@@ -284,8 +284,8 @@ What supports the reading, and its limits:
   place. The circle is not: it is a hand-drawn mark that both transcribers left out of the group, read as o only after
   the test, so 內 (group 37) counts as unread, with [?併] (group 29). Wang Kan's telegram: 51 of 53 read (0.962,
   document read); target 317 of 328 (0.9665). Grades H 51, M 1 (內), I 1 (併).
-- Not checked here: the covering minute on view 29, the date (the stamp reads 廿[?]), and the image itself (JACAR
-  scans kept private by the contributor). "Zhang's army" stays unidentified.
+- Not checked here: the covering minute on view 29, the date (the stamp is transcribed 廿[二], second digit uncertain, so it does not confirm 23 May), and the image itself (JACAR
+  scans kept private by the contributor). "Zhang's army" stays unidentified in the telegram; the minute's summary (Zhang Xun's army, Jiangxi feigning independence) and nine sample groups were known before the test (PREREG-731200), so the reading's agreement with the minute is not an independent check.
 
 ## Transcription doubts
 
