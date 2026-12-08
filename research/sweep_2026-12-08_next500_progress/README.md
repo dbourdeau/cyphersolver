@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 500 distinct open targets, IDs #4798-5297. Fifteen have visible online ciphertext and 485 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 500 distinct open targets across the published range #4798-5297 and replacement #5398, with #5281 closed. Fourteen have visible online ciphertext and 486 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -137,3 +137,10 @@ Added two Slovak diplomatic cipher targets with public facsimiles (#5280-5281), 
 Compared the completed catalogue with the published baseline. The 500 additions yield 3,394 catalogue entries. The only baseline entry edited was #1459, which was narrowed to its cited file and did not add to the count. The 1,257 intake leads are unchanged. All 500 new records have an exact intake register entry, a distinct normalized shelfmark, vetted evidence and a rendered solve page with a matching title and canonical link. The catalogue validator reported zero problems.
 
 [Slovak facsimiles](../sweep_2026-12-08_next500_slovak_telegram_plates/README.md) · [Clam-Gallas archival letters](../sweep_2026-12-08_next500_gallas_followup_4/README.md) · [Central American diplomatic dockets](../sweep_2026-12-08_next500_sre_guerras/README.md)
+
+
+## Post-merge correction
+
+A manuscript clear draft for Slovak circular 38170 was located in HCPortal record 215 during the next scan sweep. Former #5281 is closed. Replacing it with the dated and individually numbered Hatzfeldt letter (#5398) preserves 500 distinct open additions. The Moscow telegram #5280 has a separate register and opening groups and remains open.
+
+[Correction and original witnesses](../sweep_2026-12-08_next500_correction/README.md)
