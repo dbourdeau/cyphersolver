@@ -67,6 +67,51 @@ Promoted the undated Mariska Jessze postcard (#5503), which carries five lines o
 
 [Postcard scans and prior attempt](../sweep_2026-12-08_scans1000_europe09/README.md)
 
-## Publication checkpoint 100
+## Checkpoint 102
 
-Included the Mariska Jessze postcard (#5503) in this batch. Held the Hedwig Zipfel postcard (#5478) in intake after an external report documented a 45-letter partial for the same correspondence without identifying the card. This release contains 100 open entries with scan evidence.
+Promoted the Vágújhely postcard to Mrs. Emil Langer (#5504). The addressed original carries twelve lines of symbols. The reading of the postmark day remains tentative. All 102 solve-page render checks passed.
+
+[Postcard with both original faces](../sweep_2026-12-08_scans1000_europe10/README.md)
+
+The North Carolina Freedmen’s Bureau finding aid identifies three cipher telegrams in M843, roll 18, target 4. The Granger (28 October), Heiner (31 October), and Eastmond (3 November) 1868 originals all use a reversed alphabet and have exact contemporary clear copies on nearby leaves. The Starke note corrects the start of Heiner’s telegram. Checked the scans and copies on PDF pages 338–347 and excluded all three. Removed the temporary source and review images.
+
+[Smithsonian scan and transcription of the cipher telegrams and their clear copies](https://edan.si.edu/transcription/pdf_files/13588.pdf#page=338)
+
+## Paraguayan diplomatic packet
+
+Reviewed all 98 PDF images of ANA-AHRP-PY-558-1-31. The only numeric cipher is Benito Varela’s 13 February 1850 letter to Manuel Moreira de Castro, item 13, PDF pages 42–43 (numbered sheets 586–587). It is already catalogue #1500. The adjacent letters on pages 40–41 and 44 concern separate business and supply no clear copy. Ruled accounts, dates, and other administrative figures throughout the packet yielded no extra cipher. Deleted the source PDF and nine review sheets after comparing them.
+
+[Archivo Nacional de Asunción manuscript images](https://riobranco.archivonacional.gov.py/uploads/r/archivo-nacional-de-asuncion/8/3/5/8353484cf68d7a80d9ddbfe3c3bee098b13c26efaa58f1bacbc368e0c6755294/ANA-AHRP-PY_-_558-1-31.compressed.pdf#page=42)
+
+## Publication checkpoint and next batch
+
+Two batches of 100 reached main through PRs #1517 and #1518. The first completes the previous separate 100-entry request. The second covers the first 100 of this sweep. Held the Hedwig Zipfel postcard (#5478) because a published partial applies somewhere in its correspondence and the exact witness is unclear. Included the Mariska Jessze postcard (#5503) in its place.
+
+The next batch contains 11 verified drafts at this checkpoint (#5504–5514). All 111 additional open cases passed the solve-page render checks. The latest entries include seven Mexican telegrams, two postcards from Central Europe, and one probable 1944 French Resistance cipher sheet. The next batch will be committed and pushed at 100.
+
+[Mexican telegram dossiers](../sweep_2026-12-08_scans1000_unm01/README.md) · [Two further Mexican dispatches](../sweep_2026-12-08_scans1000_unm02/README.md) · [Postcards and Resistance sheet](../sweep_2026-12-08_scans1000_europe11_12/README.md)
+
+The Guatemalan police telegram 14/C.OC (AHPN 25934, 16 March 1984) has a matching contemporary decipherment (AHPN 25935) on the next page. Excluded after comparing both documents and removed all three temporary copies.
+
+[Guatemalan cipher and contemporary decipherment](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB347/Del_silencio_a_la_memoria_1.pdf#page=107)
+
+The next batch has 13 verified drafts after adding Gaxiola’s cipher telegram no. 1 (#5515) and the Marburg French cipher note (#5516). All 113 additional cases passed the same render check.
+
+[Original Gaxiola telegram and companion reply](../sweep_2026-12-08_scans1000_unm03/README.md) · [Original Marburg manuscript](../sweep_2026-12-08_scans1000_europe13/README.md)
+
+## Early American and English exclusions
+
+The illustrated Phi Beta Kappa letter to Yale of 23 March 1782 has Enos Bronson's running decipherment and the substitution key printed beside it in the Vanderbilt chapter catalogue. The exact Goodricke family cipher behind catalogue #823 is Mary Butler to Mary Goodricke, Folger V.b.333 (29), c. 1668. The Folger published original images, Daniel Gaskell's vowel substitution method and a running reading of the coded postscript. The Goodricke entry needs a prior-reading correction and contributes no new case here.
+
+[Vanderbilt catalogue and facsimile](https://upload.wikimedia.org/wikipedia/commons/7/7e/Catalogue_of_the_Vanderbilt_chapter%2C_Phi_beta_kappa_.._%28IA_catalogueofvande00phib%29.pdf#page=39) · [Folger facsimiles and reading](https://www.folger.edu/blogs/collation/decoding-early-modern-gossip/)
+
+Two scan-backed dispatches from Göran Sperling to Charles XI (#5517–5518) bring the next batch to 15 entries. Exact second witnesses with contemporary glosses kept the 8 and 10 July letters out of this addition. All 115 additional cases passed the solve-page render check.
+
+[The two original dispatches](../sweep_2026-12-08_scans1000_sperling01/README.md)
+The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger sweep to 116. All 116 solve pages passed verification.
+
+- #5520–5528 add nine original Mexican telegrams from the UNM FAPECFT facsimiles. These include a García Vigil telegram marked indescifrable, a López telegram whose companion records a failed key, and five distinct 1916 internal telegrams checked against the published diplomatic correspondence. The 1916 memorandum with an exact published reading was excluded. The third publication batch now contains 25 validated entries.
+
+- #5529–5537 are nine visually verified 1888 Figaro notices in the MIG/BMA and AVRIL series. Three additional items were held because their visible text could be ordinary abbreviations or initials. All 134 goal entries passed render checks, and the third publication batch now contains 34.
+
+- #5538–5603 complete the third publication batch with 66 more exact Figaro facsimiles from 1880 and 1888. The catalogue validator passed, and all 200 entries in the larger sweep rendered.
