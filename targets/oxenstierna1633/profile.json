@@ -144,7 +144,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Rikskansleren Axel Oxenstiernas skrifter och brevväxling II:14, Brev från Johan Adler Salvius, eds. Per-Gunnar Ottosson and Helmut Backhaus (Stockholm, 2012), p. 174 ff. (page as reported in issue #1469); digital text Reg.nr 4671, https://sok.riksarkivet.se/dokument/oxenstierna/04671/4671t.xml. The volume was identified on 25 Nov 2026 but not consulted; the letter text was found online by Craig Vander Galien (issue #1469) and read here on 8 Dec 2026, after the gloss key and the 62-group decode.",
+   "where": "Rikskansleren Axel Oxenstiernas skrifter och brevväxling II:14, Brev från Johan Adler Salvius, eds. Per-Gunnar Ottosson and Helmut Backhaus (Stockholm, 2012), p. 174 ff. (page as reported in issue #1469); digital text Reg.nr 4671, https://sok.riksarkivet.se/dokument/oxenstierna/04671/4671t.xml. The volume was identified on 25 Nov 2026 but not consulted; the letter text was found online by Craig Vander Galien (issue #1469) and read here on 8 Dec 2026, after the gloss key and the 62-group decode. R4338 is printed deciphered too, as Reg.nr 4667 (Salvius, Hamburg, 8 June 1633; https://sok.riksarkivet.se/dokument/oxenstierna/04667/4667t.xml), identified by Craig Vander Galien (issue #1469, 8 Dec 2026) after R4338 had been decoded here from its own glosses; R4340 is Reg.nr 4673.",
    "found": "after reading",
    "used": true
   },
@@ -316,11 +316,17 @@
    "kind": "transcription",
    "what": "Fourth maintainer pass (followup, one AI reader, Claude): the previous pass reviewed against the DECODE scans. R4340 completed: the rest of f. 32r (address, greeting, Bülow's introduction and four errands, 35 lines), the seven clear lines after the cipher on f. 32v and f. 33r (end of the body, dateline, subscription) transcribed; reading_r4340.md and translation_r4340_en.md now cover the whole letter (87 lines, 14 doubtful clear words, none a cipher word). Riksarkivet Reg.nr 4673 re-read with WebFetch: the reader tool gave a summary and no verbatim text; the summary agrees with our clear text point by point. R4338 P1_L23: the group read 1648 in the 25 Nov table is 1640 on the scan (closed 0, touched by the gloss's descender), which also restores the German alphabetical order (Gnade 1640 before 1643 Gnaden); key.tsv and glosses_r4338_r4340_additions.tsv corrected, value unchanged (nadh). The 3719 of the second pass confirmed as 3710 on the scan (the 0 has a tail). Counts unchanged: 38 of 38, 60 of 60.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Fifth maintainer pass, from the comment of Craig Vander Galien on issue #1469 (8 Dec 2026): R4338 is AOSB II:14 Reg.nr 4667 (Salvius, Hamburg, 8 June 1633). Its digital text read with WebFetch (curl 403): the 16 textual notes print the 38 cipher groups and all match transcription_r4338.txt, 1640 included; the italic renderings agree with every gloss value. Four differences checked on DECODE I26000-I26001 at 400 dpi: the sign before 'ein' (P2_L29) is ll., not u. (glossed ähr, the edition prints ll), filed in glosses_r4338_r4340_additions.tsv; clear words fördenschuld (was [?förnämbligast]), Hamelen (was Hamburg) and fordra (was förordna), as the edition reads. The sign before 1328 and 3143, transcribed d., is the edition's Θ. decode_r4338.txt regenerated: 38 of 38, unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "read from existing decipherment",
-  "method_basis": "R4339 is printed in full with every cipher passage deciphered by Per-Gunnar Ottosson in AOSB II:14 (2012; Riksarkivet Oxenstierna database Reg.nr 4671), from the key book DECODE R4126; with the edition's values for the 37 codes the project's gloss key (from R4338/R4340, made before the edition was consulted) had left open, all 106 groups of R4339 are valued, and the 62 groups both read agree. R4338 and R4340 carry a contemporary interlinear gloss over every cipher group and are deciphered from those glosses (38 of 38, 60 of 60); R4340 is also printed deciphered (Reg.nr 4673) and agrees at all 18 textual notes.",
+  "method_basis": "R4339 is printed in full with every cipher passage deciphered by Per-Gunnar Ottosson in AOSB II:14 (2012; Riksarkivet Oxenstierna database Reg.nr 4671), from the key book DECODE R4126; with the edition's values for the 37 codes the project's gloss key (from R4338/R4340, made before the edition was consulted) had left open, all 106 groups of R4339 are valued, and the 62 groups both read agree. R4338 and R4340 carry a contemporary interlinear gloss over every cipher group and are deciphered from those glosses (38 of 38, 60 of 60); R4340 is also printed deciphered (Reg.nr 4673) and agrees at all 18 textual notes, and R4338 is printed deciphered as Reg.nr 4667, whose 16 textual notes match its groups and whose renderings agree with every gloss.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -382,7 +388,7 @@
     "who": "vandergalien",
     "role": "identification",
     "date": "2026-12-08",
-    "note": "Issue #1469 (with AI agents): found R4339 printed and deciphered in AOSB II:14 (Reg.nr 4671) and identified the key book as DECODE R4126; decoded R4339 from R4126 before seeing the edition",
+    "note": "Issue #1469 (with AI agents): found R4339 printed and deciphered in AOSB II:14 (Reg.nr 4671) and identified the key book as DECODE R4126; decoded R4339 from R4126 before seeing the edition; R4338 = Reg.nr 4667 (issue #1469 comment, 8 Dec 2026)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1469"
    }
   ],
@@ -425,7 +431,7 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Salvius reports from Hamburg that the garrisons live on the princes' grace from day to day, that an enemy victory in Silesia would change all minds and put the whole coast in peril, so victuals must come from Sweden; that the colonels call Duke Georg a child, that the Archbishop of Bremen told him Knyphausen never had courage and disgusts the officers with his rough command; and he suggests cashiering the Duke, making the Field Marshal assessor in the council once formed, and putting the army under the Landgrave.",
-    "note": "Transcribed 8 Dec 2026 from DECODE I26000-I26001 at 400 dpi: the two passages that hold cipher, with their sentences; the images show no cipher elsewhere (f. 21r none). All 38 groups carry a contemporary gloss (glosses_r4338_r4340.tsv; 1648 of that table is 1640 on the scan, glosses_r4338_r4340_additions.tsv); decode by scripts/decode_r4338_r4340.py. The clear text of the rest of the letter, which holds no cipher, is not transcribed. Not in print as far as found: AOSB II:14 Reg.nr 4668 (same date) has no cipher notes and none of these matters.",
+    "note": "Transcribed 8 Dec 2026 from DECODE I26000-I26001 at 400 dpi: the two passages that hold cipher, with their sentences; the images show no cipher elsewhere (f. 21r none). All 38 groups carry a contemporary gloss (glosses_r4338_r4340.tsv; 1648 of that table is 1640 on the scan, glosses_r4338_r4340_additions.tsv); decode by scripts/decode_r4338_r4340.py. The clear text of the rest of the letter, which holds no cipher, is not transcribed. Not in print as far as found: AOSB II:14 Reg.nr 4668 (same date) has no cipher notes and none of these matters. 8 Dec 2026 (fifth pass): collated with AOSB II:14, Reg.nr 4667 (issue #1469, Craig Vander Galien): all 16 textual notes match the transcription; the sign before 'ein' at P2_L29 is ll. (glossed ähr), not u.; clear words corrected on the scan: fördenschuld, Hamelen, fordra.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent), maintainer review",
