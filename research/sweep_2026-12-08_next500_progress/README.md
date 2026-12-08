@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 223 distinct open targets, with 277 remaining. Thirteen have visible online ciphertext and 210 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 234 distinct open targets, with 266 remaining. Thirteen have visible online ciphertext and 221 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -86,3 +86,10 @@ Added four exact Mexican Foreign Ministry archive units (#5015-5018). The scan-b
 Added late June 1947 radiogram no. 48 (#5020), scoped to the seven cipher groups following the readable text. The no. 49 follow-up has its own surviving worksheets and was excluded. The first-half audit records 55 detailed cipher-to-clear comparisons or candidate checks. Both review passes deleted all of their temporary images.
 
 [Mexico-Chile evidence and page audit](../sweep_2026-12-08_next500_aemchi/README.md)
+
+
+## Checkpoint 234
+
+Promoted eleven Danish and Swedish archive targets (#5021-5031). They include the Greenland delegation in New York, a Finnish relay pair, diplomatic and military attaché traffic, a New York-to-Riksbank group and photocopies of cipher letters seized by Swedish censors. The Greenland series contains associated decryption guidance whose applicability is untested. All eleven require scans. The audit verified the 234-entry count and all 234 rendered solve pages.
+
+[Nordic official archive references](../sweep_2026-12-08_next500_nordic_official/README.md)
