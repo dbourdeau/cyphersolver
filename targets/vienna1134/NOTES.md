@@ -10,8 +10,9 @@ letters, 14th c.?). Scan: ÖNB viewer DTL_8053086, IIIF v3 manifest `api.onb.ac.
 
 ## Contents
 
-- ff. 1r-85r (canvases 7-179): Gospel lectionary for Sundays and feasts, from Easter ("In die sancto pasche
-  secundum Marcum", Mark 16:1-7) to the Assumption (Luke 10:38-42), rubrics in red, all in the invented alphabet.
+- ff. 1r-85r (canvases 7-179): Gospel lectionary in the invented alphabet, rubrics in red: it opens at Easter ("In die
+  sancto pasche secundum Marcum", Mark 16:1-7), reaches Advent by fol. 42v (Luke 3:1-6, Ember Saturday; "Dominica iiii",
+  John 1:19), and ends with saints' feasts (fol. 83v, St Peter's Chains, Matthew 16:13-19) and the Assumption (Luke 10:38-42).
 - ff. 85r-89v (canvas 179 lower half to 188): another hand, smaller letters, browner ink, same alphabet: medical
   charms and recipes, partly Old French, partly Latin ("Totes fevres garir ..."), and (Denis) excerpts from an
   antiphoner on the last leaves ("Ramus florens et onustus ...").
@@ -84,34 +85,66 @@ not enciphered (macron, ÷ est, ꝑ per, ꝰ us, ꝝ rum).
    the looped sign on a crossed stem is o; Z after o is r ("mort" twice on 85r, not "mont"). Re-read with the classifier
    as one vote (`readings/read3_c179_c180.txt`): 85r about 65% of words, 85v about 45%.
 
+10. Lectionary spot check (`readings/lectionary_check.txt`): canvases 90 (fol. 42v) and 176 (fol. 83v), ten lines each,
+   aligned with the Vulgate: 653 of 658 letter signs match; the five others are the scribe's spellings (abyline, caypha,
+   ysaie, penitencie, "verbum domini"), not key failures; no value in alphabet.md changed. New: y, capitals A, B, R and a
+   bell-shaped V (also once before "Alii": open), h after c drawn like b, the raised et-shape = er, p-marks for pri/pra/
+   prae/per/pro, "ihc" for Iesus. With fol. 1r, about 1,000 letters checked on three pages spread through the book.
+
+## Measured read shares (8 Dec 2026)
+
+`tools/measure.py` counts the tokens of each page's latest reading column: read = letters only (abbreviations
+expanded count), part = a letter supplied, a guess or [?], LM = placed by a language model and checked on the image,
+unread = [..] or no letter. Denominator = the larger of the reading-column tokens and the transliteration's word groups
+(85v, 89r, 89v: the reading passes' own word counts, which are larger). Letters-only read share, then read+part+LM:
+
+| page | file | words | read | read+part+LM |
+|---|---|---|---|---|
+| 85r lower block (c179) | read4_french.txt | 151 | 69% | 77% |
+| 85v (c180) | read4_french.txt | 225 | 52% | 57% |
+| 86r (c181) | read4_latin.txt | 302 | 16% | 25% |
+| 86v (c182) | read4_latin.txt | 429 | 17% | 23% |
+| 87r (c183) | read4_latin.txt | 370 | 6% | 12% |
+| 87v (c184) | other session, J/G | (letters 16-17%) | | |
+| 88r (c185) | read4_french.txt | 687 | 43% | 53% |
+| 88v (c186) l.9-32 | other session, C | (letters about 93%, crib) | | |
+| 89r (c187) | read_c187_c188.txt | 330 | 22% | 33% (Isidore block about 85%) |
+| 89v (c188) | read_c187_c188.txt + read4_latin.txt | 320 | 12% | 17% |
+
+The figures per text entry in `texts/INDEX.md` are measured with research/reading_audit/v2_score.py and are the ones
+the write-up uses.
+
 ## Remaining gaps
 
-The charm/recipe section (ff. 85r-89v, about 3,000 words) is read in part: 85r about 65%, 85v about 45%, 86r-88r
-under 10-26% of letters, 88v l.9-32 and the Isidore block on 89r by crib, 89r about 51%, 89v about 12%. Each gap and
-its blocker:
-
-- **86r-87r, 87v, 88r recipes (most of the unread text).** Not blocked from outside: the ink is legible at 3x on the
-  masters. The blocker is the sign table: in hand 2 and the cursive hand-1 recipe pages, l/t/s/f and e/d/o are told
-  apart only by small differences in stem height and flag, so most letters stay 3-4-way ambiguous, and recipe Latin
-  has no crib. Workable: see Escalation.
-- **85v L29-L33, 85r L02 (worn), the trimmed outer edge of 85r and 87r** (line ends cut away): outside blockers
-  (physical loss; the ÖNB master is the only image).
-- **The black-ink additions on 85v** (later hand): not examined.
-- **The rest of the lectionary** (ff. 1v-85r): not transcribed; it is Vulgate text with a printed key (Denis), so it is
-  read in principle but not checked page by page.
+- Latin recipes 86r-87r, 87v and 89v l.27-41 (most of the unread text) - blocker: illegible; in the recipe hands e, d
+  and o are not separable at the resolution of the only images (ÖNB masters 2067-2785 px): measured on 397 signs,
+  e/d 62-68% (the base rate is 62%), o/e 73%, and l/t/s 77-87%; recipe Latin has no crib (Antidotarium Nicolai and
+  nine other antidotaria and receptaria searched, nearest Potio sancti Pauli is not the recipe); two language models
+  (recipe Latin, Old French) ranked candidates and moved the share by under ten points: the letters, not the language,
+  are what is missing. A sharper image (new photography of ff. 85-89) is the remedy.
+- French charms and recipes 85r, 85v, 88r, the unread words - blocker: illegible; same e/d/o and l/t/s limit in
+  hand 2 (census above), no printed text of these charms (the usual fever charms, Petrus super petram, Christus natus
+  est and the Seven Sleepers, do not match), fro-1200 model tried.
+- 89r l.2-4 and l.22-40 (Marian and charm prose) and 89v l.2-20 (the Gaude series) - blocker: illegible; hand 2 at its
+  smallest and faintest, running into the gutter on 89v; no printed source found for either text (Isidore VII.5-6,
+  Marian antiphons, Analecta Hymnica via Cantus Index, the Seven and Five Joys, DIAMM searched).
+- 85v L29-L33, 85r L02 (worn), the trimmed outer edge of 85r and 87r (line ends cut away) - blocker: illegible; physical
+  loss, the ÖNB master is the only image.
+- The black-ink additions on 85v (later hand) - blocker: illegible; a few words in a later hand over the charm text,
+  too faint on the master to transliterate.
 
 ## Escalation
 
-- Siblings: none known; Kollar's Adversaria (his transcriptions) not located; Ludolf's key and the cut fragment lost (Denis).
-- Clear pages / print: Denis 1795 (incipit only); Tentzel 1691 and Baudelot not checked; Bischoff 1954 (MIÖG 62) not
-  reached; manuscripta.at lists no other literature.
-- Known key: Denis's plate applied and corrected for both hands (readings/alphabet.md, g2_table.md).
-- Crib: Vulgate (lectionary, done); "Salve mater salvatoris" (88v, done by the other session); Antidotarium Nicolai and
-  three other antidotaries searched for the 86r electuary: no match.
-- Retry: three methods on the recipe pages (direct reading; shape classes + Latin LM; a second independent session):
-  all under 10%.
-- Shape census: done (step 9); it lifts l/t/s to 1-2-way but leaves e/d near chance, so the reading must come from
-  language. Liturgical cribs for 89r-89v: Isidore found; Ramus florens, Marian antiphons, Gaude series searched.
-- Next: (2) an Old French model in lang/
-  (no Old French corpus yet) and a recipe-Latin corpus (Antidotarium Nicolai text in readings/, receptaria) for the
-  decoder; (3) rerun the 86r ingredient search on the firm drugs only; (4) Tentzel 1691 and Bischoff 1954.
+- [x] siblings: no other book in this script known (ÖNB SRU and Primo sweep, 8 Dec 2026); Ludolf's key and the two
+  leaves cut out after f. 84 are lost and Kollar's transcriptions unpublished (Denis 1795).
+- [x] clear-pages: none; the codex has no gloss or clear copy; the mirror-written Latin margin notes are not a key.
+- [x] known-keys: Denis's engraved plate (1795) applied to both hands and corrected (readings/alphabet.md, g2_table.md);
+  checked letter by letter against the Vulgate on fol. 1r and two more lectionary pages (readings/lectionary_check.txt).
+- [x] print: Vulgate (lectionary); Adam of St Victor, Salve mater salvatoris (88v); Isidore, Etym. VII (89r); Antidotarium
+  Nicolai, Sigerist 1923, Rose 1894, Mesue 1513 and the la-recipes corpus (86r); Salmon 1891 and Meyer 1908 Old French
+  recipes; Analecta Hymnica, Cantus Index, DIAMM for the 89r-89v Marian pieces. Tentzel 1691 and Bischoff 1954 (MIÖG 62)
+  not reached; they describe the alphabet, not the charms, as far as Denis reports.
+- [x] key-rebuild: hand-2 table rebuilt from secure words, then a measured census of 397 signs with leave-one-out
+  rules (readings/g2_census.md); Y-fork = final s, Z after o = r, looped crossed stem = o.
+- [x] retry: every page re-read with the corrected tables; shape classes decoded with two new models (lang/ fro-1200,
+  la-recipes) and every proposal checked on the image; two independent sessions' passes merged (texts/).

@@ -275,6 +275,12 @@
       ],
       "what": "Old French model fro-1200 added to lang/ (2.65 M chars of pre-1900 public-domain editions: Li sermon saint Bernart, Li Dialoge Gregoire, Poeme moral, Aucassin, Oxford Roland, Oxford Psalter, Pannier's lapidaries, and Salmon 1891 + Meyer 1908 recipe collections at triple weight; 'totes fevres garir et de nostre dame et des sains' scores -1.36/char, gibberish -6.5). Every mid/low word of 85r, 85v and 88r expanded to its census confusions and ranked with fro-1200 and a 1,447-word charm/recipe lexicon (tools/frodecode.py); each proposal checked on the crop and flagged {LM}. One word accepted (85r L11 'vie'); seven LM proposals rejected by the image (dame, males, etre, male, bled, dont, son); the model confirmed 14 existing readings. Read share (words, high+mid): 85r 66% (from 65%), 85v 45% (unchanged), 88r 49% (first word count). The bottleneck stays sign reading: the model has no purchase where several letters per word are open.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Lectionary key spot-checked on canvases 90 (fol. 42v, Luke 3:1-6 and John 1:19, Advent) and 176 (fol. 83v, Matthew 16:13-19, St Peter's Chains): 653 of 658 letter signs match the Vulgate, the 5 others are scribal spellings; no key value changed; new signs y, capitals A/B/R/V, raised et-shape = er.",
+      "result": "worked"
     }
   ],
   "outcome": {
