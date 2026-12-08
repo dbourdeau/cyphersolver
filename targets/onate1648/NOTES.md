@@ -6,7 +6,7 @@ same day. Edition: https://github.com/CraigVG/onate-1648-4136-cipher (Zenodo 10.
 
 Also in this key, one folder: **catalogue 4137** (Oñate to Philip IV, 29 Sept 1648), read from the decipherment of the
 time, its clear folio on frames 220-221 (366 of 369 words; Charles Bartenbach V, issue #1504 and PR #1535, reviewed
-9 Dec 2026); and **catalogue 4135** (Oñate to Coloma, 7 July 1648), whose contributed reading is held at the
+8 Dec 2026); and **catalogue 4135** (Oñate to Coloma, 7 July 1648), whose contributed reading is held at the
 contributor's request until a corrected key is sent (see the 4135 section). A held-out test of the contributor's key
 on a glossed letter (frames 41-42), frozen on issue #1023, passed.
 
@@ -34,7 +34,7 @@ offers to raze the place, "tierra del Rey no de la Iglesia".
 | `contributor_bartenbach/` | Charles Bartenbach V's files as sent in PR #1535 (cherry-picked with his authorship): 4135 transcription, key, decryption, reading, translation, notes; 4137 cipher transcription, decryption, provisional collation of the clear folio, notes; `heldout_f041-042/`, the held-out test frozen on #1023 (manifest, key v7, two blind transcriptions, result, three decoder files); CC BY 4.0 / MIT |
 | `ciphertext_4137.txt` | 4137 cipher lines without headers (derived here from `4137_cipher_transcription.txt`; used for the measured length) |
 | `clear_4137_f220-221.txt` | 4137's clear folio collated on the PARES image in the review (seven corrections to the provisional collation, listed in the file) |
-| `translation_4137_en.txt` | English translation of the 4137 passage (review, 9 Dec 2026) |
+| `translation_4137_en.txt` | English translation of the 4137 passage (review, 8 Dec 2026) |
 
 The PARES images are not in the folder (they may not be republished); the page crop is cut from frame 152.
 
@@ -124,7 +124,7 @@ Juan solicitavan desatenciones, hazia la autor.d de mi govierno". Frame 218 is h
 written under it, the clerk's cue to the clear text. Frame 36 (4135) has "190 ot 11 17 15 ad 65 ... 28" (señor don
 Juan que ... con) in its second line, the same system.
 
-### Catalogue 4137: read from the decipherment of the time (review of 9 Dec 2026)
+### Catalogue 4137: read from the decipherment of the time (review of 8 Dec 2026)
 
 AHNOB OSUNA,CT.8,D.5, old item 64: cover frame 213 ("Copia de Carta que el Conde de Oñate y Villamediana ... 29 de
 Sept.e 1648 ... Para embiar al s.r Car.l Albornoz", by the contributor's reading), cipher on frames 218 (19 lines),
