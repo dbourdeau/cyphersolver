@@ -83,8 +83,8 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "partial",
-      "where": "Contemporary interlinear glosses on the earlier 14 March 1632 despatch in the same volume (R0000783 images 195R-197L); the 26 March 1632 despatch (197R-199L) itself is unglossed.",
+      "exists": "in archive",
+      "where": "Contemporary interlinear decipherment on De la Gardie's despatch of 14 March 1632 in the same volume (R0000783 images 195R-197L), which repeats the text and cipher of this letter of 26 March word for word; R4's word is written there in clear (Dynkirkarne).",
       "found": "during attempt",
       "used": true
     },
@@ -143,16 +143,24 @@
       "kind": "reading",
       "what": "Verified deterministic decoding via decode.py and produced the Swedish reading (with *italics* cipher markup) and English translation: 30 of 32 cipher words sure (0.9375, 2 holes, short-text floor met).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Maintainer review (round 23): Riksarkivet IIIF images 195-199 looked at; fol. 196r (198R) repeats fol. 194r (196R) clear text and cipher group for group, and fol. 195r (197R) repeats the troop figures of fol. 193r (195R), so the 26 March letter is a duplicate of the glossed 14 March despatch. Method changed to read from existing decipherment; reading's 'Naboor' (from the gloss) replaced by the key's 'Naboen'; holes recounted 2 of 32 (floor).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "partial",
-    "method": "key recovered based on adjacent plaintext",
-    "first_break": true,
-    "method_basis": "Letter alphabet matched from shared 1632-1633 Swedish chancery keys (oxenstierna1633, grubbe1632) and 14 nomenclator codes recovered from contemporary interlinear glosses on the neighbouring 14 March 1632 despatch (R0000783 images 195R-197L) in the same volume.",
+    "method": "read from existing decipherment",
+    "first_break": false,
+    "method_basis": "The letter of 26 March 1632 repeats De la Gardie's despatch of 14 March 1632 (same volume, R0000783 images 195R-197L) word for word, and the 14 March copy carries a contemporary interlinear decipherment of every cipher run; the values used come from that gloss and from the chancery letter alphabet already known (oxenstierna1633, grubbe1632).",
     "contribution": [
-      "key recovered",
       "transcription",
       "catalogue correction"
     ],
@@ -182,7 +190,7 @@
         "translation": "translation_1632-03-26.md",
         "language": "sv",
         "state": "read",
-        "summary": "Field Marshal Jakob De la Gardie reports Stockholm home-defence muster strengths (1,028 1/2 horse, 1,626 foot) to Gustav II Adolf, warns that Christian IV of Denmark has taken Stade under his protection and cannot be relied upon, and reports the provisioning of Älvsborg and Gothenburg.",
+        "summary": "Field Marshal Jakob De la Gardie reports the home-defence strength in Sweden (1,028 1/2 horse and 1,626 foot) to Gustav II Adolf, passes on news from Germany that Christian IV of Denmark has taken Stade under his protection and cannot be relied on, and reports Älvsborg and Gothenburg supplied with men and ammunition. The letter repeats his despatch of 14 March 1632, whose cipher is glossed.",
         "read_share": 0.9375,
         "floor_used": true,
         "cipher_words": 32,
@@ -200,7 +208,7 @@
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Catalogue #2567 (Riksarkivet SE/RA/1133/1133.07/8, R0000783 images 197R-199L). All four pages accounted for; Run 1 on 197R added and 199L confirmed cipher-free.",
+    "notes": "Catalogue #2567 (Riksarkivet SE/RA/1133/1133.07/8, R0000783 images 197R-199L). All four pages accounted for; Run 1 on 197R added and 199L confirmed cipher-free. Maintainer review 8 Dec 2026: the letter is a duplicate of the glossed 14 March 1632 despatch (images 195R-197L); method changed to read from existing decipherment.",
     "fraction_read": 0.9375,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
