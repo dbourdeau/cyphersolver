@@ -6215,6 +6215,14 @@
    "year": null,
    "found": 2026,
    "note": "Alphabet table with five homophones per letter on p. 14 (right) and an alphabetical nomenclator numbered 115-1995 on pp. 2-10 and 13-14. Held as a key by the catalogue vetting of 6 Dec 2026 (60.42.63 = cum, 1954 = litterae plenipotentiales) and applied by two readers to the letter of 22 Feb 1644; 170 entries in targets/rakoczi1644/key.tsv. The PDF could not be fetched during the review, so key.tsv was not compared with it."
+  },
+  {
+   "id": "k-paets1673-feb",
+   "label": "Paets's numeric letter tables (indicators 6, 3, 5, 9) and 20 nomenclator codes, Madrid, February 1673",
+   "kind": "rebuilt here",
+   "by": "minimumnz, with AI sessions",
+   "year": 1673,
+   "note": "Four monoalphabetic numeric tables (10-32 forward, 10-32 shifted by one, 33-55 forward, 77-56 reversed) rebuilt from the clear Dutch around the cipher on scans 0027R-0031R of NL-HaNA 3.01.18 inv. 385; the 20 three-digit code values come from the contemporary interlinear glosses on the original of the same despatch (scans 0021R-0027L). key.tsv marks 11 letter values not used in the letter as unverified. Statistical test on a modern Dutch model: pass."
   }
  ],
  "links": [
@@ -10171,6 +10179,12 @@
    "target": "rakoczi1644",
    "how": "read unchanged",
    "note": "the facsimile's table and 50 nomenclator entries applied to the letter by two readers; key.tsv not compared with the facsimile here"
+  },
+  {
+   "key": "k-paets1673-feb",
+   "target": "paets1673-feb",
+   "how": "rebuilt from",
+   "note": "letter tables rebuilt from the clear Dutch on 0029R-0031R, code values from the contemporary glosses on the original (0021R-0027L)"
   }
  ],
  "sources": [
@@ -11927,6 +11941,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-hopken1740-code3"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-paets1673-feb"
   }
  ],
  "unlinked": {
