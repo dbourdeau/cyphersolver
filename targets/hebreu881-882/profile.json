@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "hebreu881-882",
- "title": "French and Latin in a Hebrew-derived letter alphabet: BnF Hébreu 882 (alchemical treatise) and Hébreu 881 p. 33 ff. (Arcanum sacrorum cabalae), c. 1600",
+ "title": "French and Latin in a Hebrew-derived letter alphabet: BnF Hébreu 882 (alchemical treatise), Hébreu 881 p. 33 ff. (Arcanum sacrorum cabalae) and Hébreu 1294 (list of Postel's works), c. 1600",
  "documents": [
   {
    "id": "hebr882",
@@ -57,6 +57,34 @@
     "source": "https://gallica.bnf.fr/ark:/12148/btv1b10550794r/f38.item (lines 1-5 of page 33 only)",
     "image_quality": "good",
     "notes": "Only lines 1-5 of page 33 (Gallica view f38) transcribed sign by sign; the sign text continues, with Hebrew passages in clear, to the end of the volume (second pagination 1-24 on views f51-f79). Not checked by a person."
+   }
+  },
+  {
+   "id": "hebr1294",
+   "shelfmark": "BnF, Hébreu 1294, 1st piece (Zotenberg 1866 no. 1294; formerly Supplément 153, Saint-Martin-des-Champs no. 105 bis)",
+   "date": "c. 1600 (same hand as Hébreu 881 according to Zotenberg)",
+   "year": 1600,
+   "country": "France",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known. Zotenberg (1866) describes the piece as 'Guilelmi Postelli opera, ex Bibliotheca Gesneri', a list of Postel's works in Latin 'en caractères cryptographiques'; quoted from OCR. From p. 30 the volume is in clear Latin."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": 24,
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b105468151/f14.item (page 9) and /f12.item (page 7)",
+    "image_quality": "fair",
+    "notes": "Pages 7 and 9 only (Gallica views f12 and f14), transcribed blind under neutral sign codes and frozen before decoding; p. 7 from a 776 px image, p. 9 from a 1500 px image. The sign text runs from p. 3 to about p. 29. Not checked by a person."
    }
   }
  ],
@@ -162,6 +190,12 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1463: decryption files re-derived from transcription and key.tsv (identical apart from the unvalued signs); word marks recounted (882 p. 1 62 of 74 unmarked = 84 %, 881 p. 33 20 of 26 = 77 %, both under the 95 % bar); noted that the key is fitted on 882 p. 1 and not validated on held-out text, and that two readings use Zotenberg's incipit. Status set to in progress: the open pieces are untranscribed pages, not blocked from outside.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Hébreu 1294 (third manuscript in the same hand): the unchanged table applied to two blind transcriptions. Two pre-registered tests, timestamped (RFC 3161, DigiCert): p. 7 failed by a badly designed bar, p. 9 indeterminate, one word short of the bar (0.3333 against 0.35; 95th percentile of the controls 0.1212). The unedited decoding of p. 9 is continuous Latin (titles of Postel's works). Files in h1294_validation/.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -252,6 +286,48 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Preliminary, by the model that made the reading: reading_881_p033.md read as sentences against translation_881_p033.md. Coherent Latin over lines 1-5; raw decryption normalised (word split 'occi d entem', 'si s'), hence B. Short passage. Not independent."
+    }
+   },
+   {
+    "doc": "hebr1294",
+    "label": "Hébreu 1294, p. 9 (Gallica f14)",
+    "transcription": "transcription_1294_p009.txt",
+    "decryption": "decryption_1294_p009.txt",
+    "reading": "reading_1294_p009.md",
+    "translation": "translation_1294_p009.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.57,
+    "summary": "End of one title and two more titles from a list of Guillaume Postel's works: a history of the 'enclosed Jews' or ten tribes of Israel under the Turks, and a demonstration that most Aristotelian tenets are against sense and reason.",
+    "note": "53 words as divided by the transcriber: about 30 unmarked, the rest supplied, probable or unread (word division, M/K confusion, abbreviations). Pre-registered test PREREG-1294b on this page: 0.3333 of the words of four signs or more end in a Latin ending, bar 0.35, 95th percentile of 1000 permuted tables 0.1212: INDETERMINATE by the bar, one word short. The table of key.tsv was not changed. AI transcription and reading (Fable 5.2), not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Preliminary, by the model that made the reading: reading_1294_p009.md read as sentences against translation_1294_p009.md. Two titles build Latin sentences with marked restorations; the first fragment and l. 15 do not, hence B. Not independent."
+    }
+   },
+   {
+    "doc": "hebr1294",
+    "label": "Hébreu 1294, p. 7 (Gallica f12)",
+    "transcription": "transcription_1294_p007.txt",
+    "decryption": "decryption_1294_p007.txt",
+    "reading": "reading_1294_p007.md",
+    "translation": "translation_1294_p007.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.4,
+    "summary": "Title of Guillaume Postel's De originibus (history of the East, of the Tartars, Persians and Turks, of the descendants of Abraham and Noah, unknown to the Latin world).",
+    "note": "Pre-registered test PREREG-1294 on this page FAILED by its bar (0.1458 of the words in a closed list of Latin function words, equal to the best of 200 permuted tables; mean of the controls 0.01); the bar was badly designed (short words) and was not moved. The reading was made afterwards with one sign read r instead of l, on a 776 px image; read_share is an estimate. AI transcription and reading (Fable 5.2), not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Preliminary, by the model that made the reading: reading_1294_p007.md is a title with many marked restorations and several unread stretches; it depends on one substitution chosen after the failed test, hence B at most. Not independent."
     }
    }
   ],
