@@ -23,7 +23,7 @@
   - Indicator `3` → Alphabet B (`32=a, 10=b..31=z` shifted by 1)
   - Indicator `5` → Alphabet C (`33=a..55=z` forward)
   - Letter entries in `key.tsv` not attested in `transcription_1675-03-27.txt` are marked `unverified`.
-- **Sibling contemporary glosses:** Five of the 7 three-digit nomenclator codes occurring in this despatch are attested by contemporary interlinear glosses on sibling Paets letters in `inv. 385`: `255` (*Haer Ho: Mo:*, `0017L`/`0027L`), `308` (*den Coningh van Engelandt*, `0025L`/`0055L`/`0056L`), `366` (*Messina*, newly attested on `0158R`), `396` (*Oorlogh*, `0019R`/`0025R`/`0056L`), and `397` (*Vreede*, `0054L`/`0172R`).
+- **Sibling contemporary glosses:** Five of the 7 three-digit nomenclator codes occurring in this despatch are attested by contemporary interlinear glosses on sibling Paets letters in `inv. 385` (all 176 scans `0001–0176` inspected): `255` (*Haer Ho: Mo:*, `0017L`/`0027L`), `308` (*den Coningh van Engelandt*, `0025L`/`0055L`/`0056L`), `366` (*Messina*, attested on `0158R`, `0160R`, `0162L`, `0164L`, `0166L`), `396` (*Oorlogh*, `0019R`/`0025R`/`0056L`), and `397` (*Vreede*, `0054L`/`0172R`). Neither `270` nor `407` appears glossed anywhere in `inv. 385`.
 - **Cipher markup (`cipher_markup`):** In `reading_1675-03-27.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 248`, `holes = 3`, and `read_share = 0.9879` are measured strictly over cipher words.
 
 ## Historical Significance
@@ -41,15 +41,15 @@ This six-page despatch is one of Paets's sharpest critiques of the Spanish court
 
 ## Remaining gaps
 
-- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`270` at `56L-11`, `407` at `57L-12`) - blocker: open-codes; neither code appeared glossed in the inspected sibling letters of `inv. 385`; probable values stay holes.
+- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`270` at `56L-11`, `407` at `57L-12`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` inspected and neither code appears glossed anywhere in the inventory; probable values stay holes.
 
 ## Escalation
 
-- [x] siblings: inspected glossed sibling letters in `NL-HaNA 3.01.18 inv. 385` (`0001–0060`, `0158R`, `0172R`), attesting 5 of the 7 three-digit codes (`255`, `308`, `366`, `396`, `397`).
+- [x] siblings: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, attesting 5 of the 7 three-digit codes (`255`, `308`, `366` on `0158R`/`0160R`/`0162L`/`0164L`/`0166L`, `396`, `397`).
 - [x] clear-pages: accounted for every scan (`0154L` docket of 12 Feb, `0154R–0157L` 100% transcribed, `0157R` blank, `0158L` docket of 27 Mar).
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) unchanged.
 - [x] print: no published edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
-- [ ] key-rebuild: check remaining glossed 1674–1675 Paets letters in `inv. 385` (scans `0061–0151`, `0158–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `270` and `407`.
+- [x] key-rebuild: inspected all glossed Paets letters across all 176 scans (`0001–0176`) of `inv. 385`; confirmed `366 = Messina` on `0158R`, `0160R`, `0162L`, `0164L`, `0166L`, and confirmed `270` and `407` do not appear glossed anywhere in `inv. 385` (only an offline Fagel cipher-table inventory such as `1.10.29` / `3.01.18` could resolve them).
 - [ ] human-check: have a human paleographer spot-check the 1,503 transcribed tokens on `0154R–0157L`.
 
 ## Contributor
