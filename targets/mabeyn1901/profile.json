@@ -75,7 +75,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "sibling_key": "Four new 5-digit System A siblings in Koc HPBK (550 E2+18, 595 E1+0, 772 E1+0, 663 E2+18) decoded deterministically from pre-frozen key.tsv (56/140 sure); pre-registered HPBK 663 holdout RESULT_v2.json: 10/15 in-vocab, score 0.1786, z=8.78, 0/9,999 (NOT VALIDATED vs 0.205 bar); pre-registered OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
+  "sibling_key": "Four further 5-digit System A sheets in Koc HPBK (550 E2+18, 595 E1+0, 772 E1+0, 663 E2+18; 550 and 595 are already in catalogue 2577 and 772 in 2575, only 663 is new) decoded deterministically from pre-frozen key.tsv (56/140 sure); pre-registered HPBK 663 holdout RESULT_v2.json: 10/15 in-vocab, score 0.1786, z=8.78, 0/9,999 (NOT VALIDATED vs 0.205 bar); post-hoc (not in the frozen protocol) OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
   "notes": "Pure cyclic Base-9 (mod 81) planetary shifts tied to 3 non-base headers (Ed.1 Zuhre-sabah 656 -18; Ed.2 Musteri-sabah 542/568 +12; Ed.2 Utarid-sabah 579/551/581 +18; base Sems-sabah 0 confirmed on 569). Pre-registered v1 Holdout: NOT VALIDATED (0.1317 < 0.1922 bar, z=7.68, 0/9,999). Post-hoc Base-9: max-over-81-shifts Holdout z=19.86 (0/9,999, Bonferroni 0.0081); constrained n>=2 key key_constrained.tsv (34 codes, 121/591 = 20.5%, bare 18/217 = 8.3%); Ed.2 n=1 interval test 57/82 (z=14.99, 0/9,999)."
  },
  "conditions": {
@@ -184,6 +184,15 @@
    ],
    "what": "Stage 11 independent blind inter-rater check on 4 new siblings (631/680 = 92.79% digits, 471/471 on non-2/3/4, 0 zeros; 595 vs 600 147/150 digits) and official pre-registered tools/holdout/measure.py on unseen HPBK 663: RESULT_v2.json 10/15 in-vocab, score 0.1786, z=8.78, 0/9,999 (NOT VALIDATED vs 0.205 bar); RESULT_v2_constrained.json 5/5 in-vocab, z=2.89 (NOT VALIDATED); pre-registered OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999); check.py valid (3 results).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Maintainer review of PR #1491 (round 23): tools/holdout/check.py valid (3 results; order shown by RFC 3161 tokens, TSA chain not verified). key_full_v2_ascii.tsv and key_constrained_v2_ascii.tsv checked as faithful projections of the keys frozen at 07:34Z (269 of 275 codes; the 6 dropped are the open '?' codes). Both v2 results NOT VALIDATED (0.1786 < 0.205; constrained 0.0893 < 0.1693, p 0.041). Corrected: the Ed.2 rank test on HPBK 663 is not in the frozen protocol (metric 'group') and is post-hoc; 550 and 595 (cat. 2577) and 772 (cat. 2575) were already catalogued as System A, with clear same-day cribs (727 for 772, 766 for 550) not yet used; only 663 is new. That the 663 scan was unseen before the freeze, and the reference transliteration of its gloss (made after the freeze by the key's author), rest on the contributor's record. Bingol 2022 claims not checked here. Status stays in progress.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -250,7 +259,7 @@
     }
    }
   ],
-  "notes": "Post-hoc human-verified Base-9 Class-A edition (269 anchored codes, 410/591 = 69.4%, bare 54/217 = 24.9%); constrained n>=2 key_constrained.tsv (34 codes, 121/591 = 20.5%). Pre-registered holdouts (all check.py valid): RESULT_v1.json NOT VALIDATED (0.1317 < 0.1922, z=7.68, 0/9,999); RESULT_v2.json on unseen HPBK 663 NOT VALIDATED (0.1786 < 0.205, 10/15 in-vocab, z=8.78, 0/9,999); RESULT_v2_constrained.json NOT VALIDATED (5/5 in-vocab, z=2.89); pre-registered HPBK 663 OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
+  "notes": "Post-hoc human-verified Base-9 Class-A edition (269 anchored codes, 410/591 = 69.4%, bare 54/217 = 24.9%); constrained n>=2 key_constrained.tsv (34 codes, 121/591 = 20.5%). Pre-registered holdouts (all check.py valid): RESULT_v1.json NOT VALIDATED (0.1317 < 0.1922, z=7.68, 0/9,999); RESULT_v2.json on unseen HPBK 663 NOT VALIDATED (0.1786 < 0.205, 10/15 in-vocab, z=8.78, 0/9,999); RESULT_v2_constrained.json NOT VALIDATED (5/5 in-vocab, z=2.89, 410/9,999, p=0.041); post-hoc HPBK 663 OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
   "human_check": {
    "date": "2026-12-07",
    "by": "impossiblebearclaw",
