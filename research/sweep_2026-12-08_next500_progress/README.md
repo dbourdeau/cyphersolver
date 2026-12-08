@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 94 distinct open targets, with 406 remaining. Five have visible online ciphertext and 89 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 131 distinct open targets, with 369 remaining. Five have visible online ciphertext and 126 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -23,3 +23,10 @@ Added 32 individually identified Mexican telegrams (#4835-4866), each independen
 Promoted 18 individually identified Mexican cipher telegrams (#4871-4888) and three visually verified Polish cipher slips (#4889-4891). The Mexican files require scans. The Polish slips survive in separate folios in one online Home Army Inspectorate file at Czestochowa. The full set of 44 images was screened and 2,301,539 bytes of reviewed image derivatives were removed. The audit confirmed 94 separate open catalogue entries beyond the published baseline, with no overlapping active lead IDs or duplicate normalized shelfmarks. The 94 solve pages rendered with corresponding titles and canonical links.
 
 [Mexican archive evidence](../sweep_2026-12-08_next500_agn_dgips3/README.md) and [Czestochowa scans](../sweep_2026-12-08_next500_czestochowa/README.md)
+
+
+## Checkpoint 131
+
+Promoted 11 Brazilian targets in the Floriano Peixoto papers (#4892-4902), three Portuguese military archive groups from 1911 (#4903-4905), and 23 small Mexican political investigation files containing cipher telegrams (#4906-4928). Each group counts once. All 37 require scans. Overlapping Floriano copybook entries and the broader Portuguese public-order file await comparisons before further promotion. The audit confirmed 131 distinct open targets relative to the published baseline and verified all 131 rendered solve pages.
+
+[Floriano evidence](../sweep_2026-12-08_next500_floriano/README.md), [Portuguese evidence](../sweep_2026-12-08_next500_ahm1911/README.md) and [Mexican evidence](../sweep_2026-12-08_next500_agn_dgips4/README.md)
