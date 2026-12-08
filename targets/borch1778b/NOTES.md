@@ -1,6 +1,6 @@
 # Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (7 August [1778]) - Catalogue #4555
 
-Status: in progress (round-24 review of 8 Dec 2026: read in part, 91.5% of the cipher words read as sense, 23 holes in 249 words; sibling key matched; every gap has a blocker (16 open codes, 5 encipherer's slips reported checked on the images by the contributor); the write-up is owed and waits on the scans, which could not be fetched in the review session, for the maintainer's own check and the page's cipher crop).
+Status: read in part (round 25 of 8 Dec 2026, after the check on the facsimile: 250 of 272 cipher words read, 0.919; 588=ep from the gloss on the 1777 letter gives *excepté*; the 15 open codes and 5 encipherer's slips have no key material left to try. Written up: docs/borch1778b.html, linked with borch1778, same key.)
 
 ## Provenance Disclosure
 Pages `633-634` (`rkps 90, fols. 345r-v`) were previously rendered and transcribed as the H2 sibling test in `borch1778` (Catalogue `#4554`). Because the pages were already viewed there, no retroactive holdout freeze was created for `borch1778b`. No published decipherment of `fols. 345r-v` appears in Kurkowski (2021, *Analecta* XXX/2), AGAD *Miscellanea* t. 24, Noyes (2021, *BJAH* 22), DECODE, or Cryptiana.
@@ -49,6 +49,12 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - **Unvalued codes.** Several have an obvious sense from context (*arrivé à [?458]* a place, twice; *[?642]ons dépensé* av; *Orl[?598]ski* ow; *ét[?596]* at; *de [?110]* a meal); a value fitted from one context would still count as a hole, so they stay open.
 - **One key, two folders.** This letter and borch1778 share one key; the write-up should present them together or link them as the same key.
 
+## Maintainer review, round 25 (8 Dec 2026): the facsimile
+- **Images.** pp. 633-634 extracted from the Ossolineum PDF (see borch1778 NOTES, round 25) and compared line by line with `transcription_v1.txt`: no digit changed. The five marked places are written as transcribed (`250` after 801.851.2.73.745.518 on p633_L03; `184.591.83.14` on L13; `242` on L17; `59.2.69.88.826` on p634_L02; `38` on L13, plain). The blotted groups of the doubts list are as read; two more noted below (p634_L07 `603`, p634_L13 tok 7). The open codes are written as transcribed (139 rather than 129 on p633_L20; 87, 458, 558, 946, 642, 498, 392, 598, 120, 109, 190, 110, 596, 169 plain).
+- **1777 crib.** The interlinear glosses of the 22 July 1777 letter (rkps 90 pp. 518-519) read for the open codes: 588 is glossed *ep* (p. 519, `668.14.588.10.823.14` glossed *bo e ep o qu e*), which gives *Monsieur Ennin exc-ep-té*, *excepté*; added to the shared `key.tsv` and applied (`decode_v2.txt`, `reading.md`, `validation.tsv`). None of the other open codes occurs on pp. 518-519.
+- **Count.** 272 cipher words, 22 holes (17 unvalued groups of 15 codes, 5 supplied words or letters), 250 read, 0.919 (`v10_relabel.measure_detail`; the round-24 "249 cipher words" counted the words read). Replay: reproduces, every difference marked. `docs/_validate.py`: 678 read tokens, -1.894, random keys z 13.7, shuffled refit z 28.2, pass.
+- **Outcome.** Read in part. The open codes have no key material left (no key sheet; the crib exhausted; the 9xx and 6xx codes among them are not in the alphabetical run), and the five slips have no clear copy: every gap is blocked from outside. Several codes have an obvious sense (*arrivé à [?458]* a place, twice; *[?642]ons dépensé*; *Orl[?598]ski*; *ét[?596]*), which would still count as holes.
+
 ## Transcription doubts
 - `[1]22` (`p633_L04` tok 9) - read: `122` (`m` in *manquer*); checked: image, decode, transcription; 15x crop shows opaque vertical ink blot hiding initial digit `1` before crisp `22.` (zero-context passes read `822`; settled by `22.` + French context).
 - `[8]3` (`p633_L09` tok 4) - read: `83` (`s` in *souvent*); checked: image, decode, transcription; 15x crop shows opaque triangular ink blot hiding initial digit `8` before visible `3.` (settled by `3.` + French context).
@@ -64,9 +70,12 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - `38` (`p634_L13` tok 3) - read: `38` (`ju` written for *in* in *besoin*); checked: image, decode, transcription; 15x crop confirms crisp, unblotted `38.` in the ink.
 - `[del 682]` (`p634_L20` between `881` and `683`) - read: deleted `682` (omitted); checked: image, decode, transcription; 15x crop shows author's horizontal strike-through before `683`.
 
+- `26` (`p634_L13` tok 7) - read: `26` (`a` in *qu'il y a*); checked: image, decode, transcription; the second digit is crossed by the descender of 591 in the line above, so a 0 is not excluded on the image; 26=a gives the sense, and 20 (open in borch1778, *sans qu[20]*, probably *quoi*) does not.
+- `603` (`p634_L07` tok 7) - read: `603` (`av` in *avons*); checked: image, decode, transcription; an ink blot covers the foot of the 3, the 60 is plain; 603=av gives *nous avons été*.
+
 ## Remaining gaps
-- 16 unvalued codes (18 groups: 458 and 190 twice, 87, 558, 946, 139, 588, 642, 498, 392, 598, 120, 109, 110, 596, 169) - blocker: open-codes; no key sheet survives.
-- 5 supplied words or letters: *patern[elle]* (key *paternles*), *[dents]* (key *dense*), *[ou]* (key *on*), *p[a]raîtra*, *[besoin]* (38=ju written for *in*) - blocker: no-key-material; encipherer's slips, no clear copy known; the contributor's image check of 8 Dec 2026 (not repeated by the maintainer) reports all 5 are crisp, unblotted authorial orthography/enciphering slips on pp. 633-634 with no surviving clear copy.
+- 15 unvalued codes (17 groups: 458 and 190 twice, 87, 558, 946, 139, 642, 498, 392, 598, 120, 109, 110, 596, 169) - blocker: no-key-material; no key sheet survives; the 1777 interlinear glosses (pp. 518-519), read on the facsimile in round 25, gloss 588 (now applied) and none of these; the 9xx and 6xx codes among them are outside the alphabetical run.
+- 5 supplied words or letters: *patern[elle]* (key *paternles*), *[dents]* (key *dense*), *[ou]* (key *on*), *p[a]raîtra*, *[besoin]* (38=ju written for *in*) - blocker: no-key-material; encipherer's slips, seen as written on the facsimile in round 25; no clear copy of the letter is known.
 
 ## Escalation
 - [x] siblings - applied `borch1778` (`#4554`) key and checked adjacent `pp. 629-632` (5 Aug 1778 Rome) and `pp. 635-636` (30 Aug 1778 Siena).
@@ -76,3 +85,4 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - [x] key-rebuild - identified 7-prefix null family, corrected sibling codes (shared key v3), and extended 10 multi-attested (`n >= 2`) codes.
 - [x] retry - re-evaluated all 695 tokens and left all 18 unconfirmed open tokens visibly marked `[?code]`.
 - [x] review 8 Dec 2026: image check of the 5 marked places and of all 12 blotted/smudged groups listed under Transcription doubts completed at 15x zoom (outside-bundle proof sheet `reports/FIVE_MARKED_AND_BLOTS_15X.png`).
+- [x] review 8 Dec 2026, round 25: pp. 633-634 and the 1777 crib glosses checked on the facsimile; 588=ep from the crib.
