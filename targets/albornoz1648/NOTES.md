@@ -1,6 +1,6 @@
 # Albornoz embassy cipher K2, 1648: Philip IV to Cardinal Albornoz, Madrid, 24 July 1648 (catalogue 747), and the Count of Oñate to Albornoz, Naples, 20 October 1648 (catalogue 4139)
 
-Status: read in part (8 Dec 2026: two letters in K2, 174 of 190 cipher words sure, 91.6%; the 20 October 1648 Oñate letter, catalogue 4139, added from issue #1478 by Craig Vander Galien, 51 of 56. Before: 18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule).
+Status: read in part (8 Dec 2026: two letters in K2, 177 of 189 cipher words sure, 93.7%, after 74 = como and 124 = ello were found glossed in the Oñate dispatches of OSUNA,CT.8,D.5; the 20 October 1648 Oñate letter, catalogue 4139, added from issue #1478 by Craig Vander Galien, 51 of 56. Before: 18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#albornoz-1648
@@ -82,7 +82,11 @@ Prior work, checked on 28 October 2026. Daniel Bourdeau’s catalogue lists thes
 ## Remaining gaps
 
 24 July 1648 letter:
-- code signs 74 (probably "que"), underlined A ("los [A]s", perhaps "inconvenientes"), 124 (twice), ✗11, and the group read "el" before "respondió" - blocker: open-codes; each found only in this letter; another letter in the same cipher would settle them (the 20 October 1648 letter has none of them)
+- underlined A ("los [A]s", perhaps "inconvenientes") - blocker: open-codes; in the Oñate dispatches an underlined A is glossed "Italia" (frame 204 "en toda Italia"; 228 "como Italiano", A + 43 no), which gives no sense here; the sign in this letter may differ: workable (re-read copies A and B with this in mind)
+- ✗11 - blocker: open-codes; not found in 35 of the 37 frames 199-300 of OSUNA,CT.8,D.5 read on 8 Dec 2026; workable (frames 208 and 299 unread; a closer second reading of the others)
+- the group read "el" before "respondió" (copy B el, copy A ol; the sense wants él) - blocker: no-key-material; a writer's variant between the two copies
+- three probable letters (so{b}re, Ve{o}, {Be}atitud) and one restored word ([de]) - blocker: no-key-material; the signs as written give another letter (the b of sobre with the sign for a, the Be of Beatitud with vo, the o of Veo), and [de] is restored from the sense, not written; the key cannot change them
+Closed 8 Dec 2026: 74 = como (frame 280, "como lo espero", "tanto como"), 124 = ello (frames 228 "para ello", "con ellas" with a stroke; 229 "a ello haze merito"; 231 "todos ellos"); "Veo como pasastis" no longer needs the restored [que]
 
 20 October 1648 letter:
 - 70 et (line 2) - blocker: no-key-material; literally *bien el*; the clear parallel on 287 has *clamores que vienen
@@ -133,7 +137,7 @@ obliga a ser necesaria su mudança.*
 **Count.** 56 cipher words. The contributor counts 52 (92.9%): holes [?vienen], [ar], [?bandidos], [169]. By the 19 Nov
 2026 rule (only sure words; a value inferred from alphabetical position is grade I and a hole) *quejas* is a hole too:
 **51 of 56 = 91.1%**, read in part (the contributor gives this figure as his own lower bound). Target over both
-letters: 174 of 190 = 0.916.
+letters: 174 of 190 = 0.916 (before the search below; after it 177 of 189 = 0.937).
 
 **Integration review (8 Dec 2026).** `key.json` applied mechanically to the eight lines reproduces `decryption.txt`
 (129 tokens; 169, 2? and ni? unassigned; own script). The transcription was compared with PARES frame 283 (1014 x
@@ -142,6 +146,31 @@ letters: 174 of 190 = 0.916.
 Cryptiana, Lasry, literature: nothing) and the contributor's search of catalogue, issues and PRs; a clear copy
 elsewhere or a printed text is not excluded. Outcome method of the target unchanged (K2 rebuilt from the 1649 plain
 copy); for this letter K2 was applied and extended from glosses of the time in its own file.
+
+## Search of the Oñate dispatches for the four code signs (8 Dec 2026)
+
+Asked by the claims review of the page: the glossed September-October 1648 dispatches of Oñate to Albornoz in
+OSUNA,CT.8,D.5 (PARES 3939460) seemed to use K2 and had not been searched for 74, underlined A, 124 and ✗11. Frames 199,
+200, 204-206, 208, 210-212, 215, 217, 227-232, 238-240, 258, 259, 261-264, 268, 269, 280, 281, 286, 287, 296-300 were
+fetched from PARES (about 1040 x 1340 px) and 35 of them read by eye against their marginal glosses (208 and 299 not
+read). Most are in K2; 199-200, 287 and 296 are in Oñate's other key (`targets/onate1648`).
+
+- 124 = ello: frame 228 "no tenian orden 146/ 177 124 ni la tuvieron" beside "no tenian orden ning[un]a pa ello, ni la
+  tuvieron", and "mo 2 124/ 8 3 ri la m 52 17 48 2" beside "con ellas y asi partieron"; frame 229 "re 3 124 xa me be 47
+  53" beside "a ello haze merito"; frame 231 "124 4" beside "todos ellos". Fits the royal letter twice ("que en ello
+  considera", "se fuere ofreciendo en ello").
+- 74 = como: frame 280 "sal (74 38 el le 4?) ni x 46 el so le m ti ri or" beside "y si S. Sd (como lo espero) diere
+  esta permision", and "tas 79 74" beside "conviniendo tanto como". Fits the royal letter: "Veo como pasastis los
+  oficios", so the restored [que] is dropped. (Shapes like 74 on 228, 229 and 268 decode as 34 = gu from their glosses.)
+- underlined A: glossed "Italia" on 204 ("er tin A" beside "en toda Italia") and 228 ("A 43" beside "como Italiano");
+  "los Italias" gives no sense in the royal letter, so it is not adopted there.
+- ✗11: not found.
+
+Key additions appended to `key_K2b_additions.tsv`; `reading.md`, `decryption.txt` and `translation.md` updated.
+Recount of the royal letter (script over `reading.md`, italic clear text left out): 133 cipher words, 126 sure, holes
+so{b}re, Ve{o}, ‹el›, ‹A›s, [de], {Be}atitud, ‹✗11›: **126 of 133 = 94.7%**, still under the bar. Both letters:
+177 of 189 = 0.937. One reviewer, at the published resolution; a sign may have been missed. The gaps for the underlined
+A and ✗11 remain workable from material at hand.
 
 ## Escalation
 
@@ -153,6 +182,7 @@ Both letters (the 24 July 1648 letter: K2 rebuilt from the 1649 plain copy, K1 t
 - [x] print: catalogue vetting and contributor's search, nothing
 - [x] key-rebuild: K2 extended from the glosses
 - [x] retry: every hole re-run with the extended key by the contributor; none closes
+- also for the royal letter's code signs (8 Dec 2026): 74 and 124 found glossed and read; underlined A conflicts; ✗11 not found in 35 of 37 frames
 
 ## Transcription doubts
 
