@@ -39,6 +39,7 @@
 
 ## Transcription doubts
 
+- 0027R-0029L (no slip): the 104 runs (821 tokens) on these pages were transcribed with the glossed original at hand and show no encipherer slip, against 8 in the 711 tokens of `0029R-0031R`; read: the decode as transcribed; checked: decode, transcription, gloss; the transcription may have been drawn toward the gloss, so these pages need a blind second pass on the image (human-check below); not counted as holes.
 - 136 (30L-23, `de troupen van ...`) - read: `136` (`{Coninck van Spaignen}`); checked: image, decode, transcription; 3x zoom on the glossed original `0025L` settles the earlier `136` vs `156` doubt: the ink is `136`, glossed *Coninck van Spaignen*.
 - 45 or 41 (29R-04, fourth sign of `39,37,46,45,48,50`) - read: `45`, `gep[o]rt`; checked: image, decode, transcription; blotted digit on `0029R`; counted as a hole.
 - 45 for 54 (29R-06, `43,45,44,51,37,48,50,48,37,35`) - read: `monuertrec` for *m[y]n vertrec*; checked: image, decode, transcription; encipherer slip; counted as a hole.
@@ -59,7 +60,17 @@
 - [x] clear-pages: accounted for every scan (`0027L` end of glossed original, `0027R–0031R` 100% transcribed, `0032` blank, `0033L` docket).
 - [x] known-keys: verified all four monoalphabetic tables (`6`, `3`, `5`, `9`) directly against `0027R–0031R`.
 - [x] print: no edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
+- [x] key-rebuild: n/a, every letter table and all 20 code values are attested.
+- [x] retry: n/a, no gap is open for a retry.
 - [ ] human-check: have a human paleographer spot-check the 1,532 transcribed tokens on `0027R–0031R`.
+
+## Maintainer review (8 Dec 2026)
+
+- Counts: recounted from the reading and the decryption: 295 cipher words, 8 holes (the 8 slips), 287 sure, 0.9729. Every run of the decryption appears in the reading except the slips; one spelling (`genoechsaem` for the decrypted `genoegsaem`) was corrected in the reading. `decode.py` reproduces the decryption byte for byte.
+- Pages: runs per page match the notes (22, 16, 36, 30, 12, 39, 18, 34, 9 = 216 runs, 1,532 tokens). The archive images were not reachable from the review, so coverage was checked from these counts and the continuity of the reading, not against the pages.
+- Key: Alphabets A-D are regular sequences (forward, shifted, forward, reversed) and are not fitted to the sense. 90 of the 295 cipher words are nomenclator codes whose values come from the glossed original of the same letter, so they are read from a contemporary decipherment, not by the key; the 205 letter words are read by the tables.
+- Method: key recovered based on adjacent plaintext (a deciphered copy in the same file); the glossed original is a complete earlier reading of this despatch (`prior_solution`: in archive, used).
+- Doubt kept open: no slip on `0027R-0029L` (see Transcription doubts); a blind image pass is the one open item and is not a gap in the read share.
 
 ## Contributor
 

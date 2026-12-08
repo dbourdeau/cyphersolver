@@ -128,6 +128,12 @@
       "kind": "verification",
       "what": "Located the complete contemporarily glossed original of this despatch on scans 0021R-0027L of inv. 385, attesting all 20 three-digit nomenclator codes (settling 136 vs 156 at 30L-23) and confirming all four letter tables (VERIFY.md).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review of PR #1468: recounted 287 of 295 cipher words (0.9729) from reading and decryption (every run of the decryption appears in the reading except the 8 slips and one spelling, genoechsaem corrected to genoegsaem); decode.py reproduces decryption byte for byte; Alphabets A-D are regular sequences and the 20 code values come from the glossed original, so the key is not fitted to the sense. Flagged: pass 2 on 0027R-0029L was made with the gloss at hand and shows no slip in 821 tokens against 8 in 711 on 0029R-0031R.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -177,7 +183,14 @@
         "read_share": 0.9729,
         "cipher_words": 295,
         "holes": 8,
-        "note": "Counted strictly over *italicized* cipher words in reading_1673-02-01.md (each *{code}* counts as 1 cipher word): 287 sure cipher words of 295 (0.9729). Eight holes: the 8 encipherer slips on 0029R-0031R (gep[o]rt, m[y]n, g[a]randeurs, com[p]agnon, ve[r]cla[r]in[ge], int[e]rpretatie, as[s]is[t]eren, bannier[en]). Zero unglossed codes and zero untranscribed pages."
+        "note": "Counted strictly over *italicized* cipher words in reading_1673-02-01.md (each *{code}* counts as 1 cipher word): 287 sure cipher words of 295 (0.9729). Eight holes: the 8 encipherer slips on 0029R-0031R (gep[o]rt, m[y]n, g[a]randeurs, com[p]agnon, ve[r]cla[r]in[ge], int[e]rpretatie, as[s]is[t]eren, bannier[en]). Zero unglossed codes and zero untranscribed pages.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model): the decryption runs on without word spaces and the nomenclator codes are glossed, but it is continuous Dutch with Latin and French tags across all nine pages; grade B because of the unspaced runs and the eight encipherer slips."
+        }
       }
     ],
     "key_file": "key.tsv",
