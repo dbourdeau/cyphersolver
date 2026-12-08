@@ -123,7 +123,7 @@ if __name__ == '__main__':
         out, _ = reply(True)
         toks = [{'g': g.upper(), 'p': ch, 'cls': ('unc' if i == 35 else '')} for i, (g, c, ch) in enumerate(out)]
         doc = {'slug': 'huangxing', 'anchor': 'reply', 'title': 'Huang Xing’s reply, 25 May 1916',
-               'caption': 'The 46 kana triples of frame 0246 as transcribed here on 15 September 2026, run through Tomokiyo’s formula and the standard telegraph code. The one marked doubtful is CHI-KE-HI, where the telegram as filed has O-HI-KE (Tomokiyo’s correction).',
+               'caption': 'The 46 kana triples of frame 0246 as transcribed here on 15 September 2026, run through Tomokiyo’s formula and the standard telegraph code. The one marked is CHI-KE-HI, which this transcription first misread as O-HI-KE; the typed form reads KONUCHIKE (Tomokiyo’s correction, checked on the image 8 Dec 2026).',
                'unit': 'kana triple', 'key_note': 'Tomokiyo’s three-kana formula over the standard Chinese telegraph code',
                'tokens': toks}
         p = os.path.join(HERE, '..', '..', 'docs', 'reveal', 'huangxing.json')
