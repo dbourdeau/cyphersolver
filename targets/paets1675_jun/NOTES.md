@@ -35,8 +35,13 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 
 - 14 for 13 (L07, `27,13,24,11,13,13,24,12,14`) - read: `uerceerdf` for *verceerd[e]*; checked: image, decode, transcription; encipherer wrote `14` (`f`) for `13` (`e`); counted as a hole.
 - 20 for 26 (L08, `32,26,20,13,20,26,17,13`) - read: `atnentie` for *at[t]entie*; checked: image, decode, transcription; encipherer wrote `20` (`n`) for `26` (`t`); counted as a hole.
-- 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, transcription; closely run strokes, unglossed code either way; counted as a hole.
-- 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, transcription; unglossed code either way; counted as a hole.
+- 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, decode, transcription; the decode gives no value for either 388 or 380; closely run strokes, unglossed code either way; counted as a hole.
+- 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, decode, transcription; the decode gives no value for either 158 or 150; unglossed code either way; counted as a hole.
+
+## Reading notes
+
+Observations on the reading that are not doubtful signs (moved from "Transcription doubts" by the maintainer review, round 23, 8 Dec 2026; each line says what it was checked against):
+
 - doubled article (R06, `371`) - read: `aen den {den Ambassadeur} van [388]`; checked: decode, transcription; the gloss carries its own article, so `den` is redundant; counted as read, value unaffected.
 
 ## Remaining gaps
