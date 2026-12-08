@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi cart. 1598 and 1591 (catalogue 1311; DECODE R5297-R5298, R5476-R5587)
 
-Status: in progress. Triage done and catalogue 1311 split into sign families, ids 2628-2645 (14 Nov 2026); nothing read yet. Sibling of catalogue 1310 (`targets/sforza1597`).
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Triage done and catalogue 1311 split into sign families, ids 2628-2645 (14 Nov 2026); nothing read yet. Sibling of catalogue 1310 (`targets/sforza1597`).
 
 ## Fetched (14 Nov 2026, DECODE cookie, `fetch_all.py`)
 203 records in `list1598.json`: 110 letters (record_type 1) and 93 key sheets (record_type 2). PDFs in `pdf/`, renders in

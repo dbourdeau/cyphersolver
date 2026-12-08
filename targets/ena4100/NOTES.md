@@ -1,6 +1,6 @@
 # ENA 4100.7b: secret passage in a letter from Qus (catalogue 2883)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Jewish Theological Seminary Library, ENA 4100.7b, recto (Princeton Geniza Project 11951). Letter of a son in Qus to
 his mother, Judaeo-Arabic in Hebrew script, undated. PGP: lines 7-12 are "a cipher ... probably this is also in
