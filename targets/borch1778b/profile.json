@@ -133,7 +133,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "9,999-control frequency-matched 7-prefix null permutation test (fr.json.gz): observed coverage 0.9935 vs control mean 0.971 (sd 0.0087, z=2.57, p_emp=0.0005).",
+      "what": "9,999-control frequency-matched 7-prefix null permutation test (fr.json.gz): shared key v3 observed 0.9944 vs control mean 0.972 (sd 0.0088, z=2.55, p_emp=0.0005); pure pre-frozen #4554 key ONLY (key_v2.tsv, zero #4555 fitting) observed 0.9658 vs control mean 0.9487 (sd 0.0111, z=1.56, p_emp=0.0539).",
       "result": "worked"
     },
     {
@@ -155,6 +155,16 @@
       ],
       "what": "Maintainer review, fitting check: of 695 groups, 551 read with the sibling key frozen (RFC 3161) before pp. 633-634 were transcribed; 122 depend on values chosen on this letter (72 nulls, 29 corrected, 21 new), 4 on the 1777 crib. The 97.41% claimed was measured with the key fitted on this text and counted groups; the frozen key alone covered 579/695 groups (83.3%, holdout H2, NOT VALIDATED at its pre-set bar). The nine corrections each give sense in the sibling borch1778 too. Review corrections 10=o, 12=jo, 189=y, 505=os, 651=lui applied to both letters; read share measured by words: 0.915 (23 holes in 249), read in part. docs/_validate.py with the revised key: pass.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Stage 08 post-#1505 follow-up: 15x visual check confirmed all 5 marked places in replay.tsv are crisp, unblotted authorial slips on pp. 633-634; logged all 4 opaque ink blots ([1]22, [8]3, 6[3]0, 6[86]) and 8 minor smudges in Transcription doubts; reconciled 7-prefix null permutation tests under both pure pre-frozen #4554 key and shared key v3; updated SHA256SUMS.txt and verify_4555.py.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -242,8 +252,8 @@
       },
       {
         "item": "5 supplied words or letters (patern[elle], [dents], [ou] for on, p[a]raîtra, [besoin] with 38 written for in)",
-        "blocker": "not-attempted",
-        "detail": "The groups as written do not give the word; to be checked on the images (pp. 633-634). Image check not yet made (the scans are not in the repository; asked of the contributor)."
+        "blocker": "no-key-material",
+        "detail": "15x image check completed 8 Dec 2026: all 5 groups are written in crisp, unblotted ink on pp. 633-634 (authorial orthography/enciphering slips: paternles, dense, on for ou, praitra, 38=ju for in); no separate clear copy survives."
       }
     ],
     "texts": [

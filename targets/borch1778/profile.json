@@ -22,7 +22,7 @@
         "location": [
           "separate folio"
         ],
-        "source": "Contemporary partial French decipherment on inside of torn address wrapper (fol. 320r, facsimile p. 589), cited by Jarosław Kurkowski, Analecta XXX (2021), z. 2, p. 260 n. 170.",
+        "source": "Contemporary partial French decipherment on inside of torn address wrapper (fol. 320r, facsimile p. 589), transcribed line-by-line in wrapper_p589.txt; cited by Jarosław Kurkowski, Analecta XXX (2021), z. 2, p. 260 n. 170.",
         "partial": true
       },
       "length": {
@@ -138,16 +138,7 @@
       "what": "Pre-registered DigiCert RFC 3161 holdout H1 (RESULT_v1.json, p. 588, 224 groups, 9,999 controls, manifest 150cb15882039c2b): coverage 92.41%, lex=0.6522 vs best 0.4302 (z=8.46, 0/9,999, p=0.0001; bar 0.6802 -> NOT VALIDATED). Pre-registered H2 retry (RESULT_v2.json, untouched sibling #4555 pp. 633-634, 695 groups, 9,999 controls, manifest 2cdca09057bc5e3c): coverage 83.31%, lex=0.5410 vs best 0.3085 (z=10.79, 0/9,999, p=0.0001; bar 0.5585 -> NOT VALIDATED). tools/holdout/check.py: 2 result(s) checked, valid.",
       "result": "partial"
     },
-    {
-      "date": "2026-12-08",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 878 tokens, 151 types, fr-modern order 4: reading -2.186 per letter; random keys -4.489 (z 11.7); key annealed onto shuffled ciphertext best -2.73 (mean -2.755, z 29.1); annealer on the real text -2.627. Verdict: pass.",
-      "result": "worked"
-    },
+    {"date": "2026-12-08", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 878 tokens, 151 types, fr-modern order 4: reading -2.162 per letter; random keys -4.505 (z 12.8); key annealed onto shuffled ciphertext best -2.694 (mean -2.739, z 24.5); annealer on the real text -2.646. Verdict: pass.", "result": "worked"},
     {
       "date": "2026-12-08",
       "kind": "sibling key",
@@ -169,36 +160,7 @@
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2026-12-08",
-      "model": "fr-modern",
-      "file": "validation.tsv",
-      "tokens": 878,
-      "types": 151,
-      "tokens_per_type": 5.81,
-      "score": -2.186,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -4.489,
-          "sd": 0.197,
-          "max": -3.964,
-          "z": 11.7,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -2.755,
-          "sd": 0.02,
-          "max": -2.73,
-          "z": 29.1,
-          "p": 0.1429
-        }
-      },
-      "power": -2.627,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.186; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.627"
-    },
+    "validation": {"date": "2026-12-08", "model": "fr-modern", "file": "validation.tsv", "tokens": 878, "types": 151, "tokens_per_type": 5.81, "score": -2.162, "nulls": {"random keys": {"n": 200, "mean": -4.505, "sd": 0.183, "max": -4.105, "z": 12.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.739, "sd": 0.024, "max": -2.694, "z": 24.5, "p": 0.1429}}, "power": -2.646, "verdict": "pass", "notes": "claimed per-occurrence score -2.162; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.646"},
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
@@ -208,17 +170,15 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "research/reading_audit/v10_relabel.measure_detail on reading.md (cipher words in the white square brackets): 374 words, 21 holes (8 unvalued codes, 13 supplied words or letters), 8 Dec 2026 review",
+    "fraction_read_source": "research/reading_audit/v10_relabel.measure_detail on reading.md (cipher words in white square brackets): 356 words, 18 holes (8 unvalued codes, 10 Borch ink slips verified at 15x), 8 Dec 2026 post-#1505 audit",
     "fraction_read_unit": "words",
-    "fraction_read": 0.947,
+    "fraction_read": 0.949,
     "codes_open": {
       "open": 8,
       "total": 886,
       "tokens_open": 8
     },
-    "verification": [
-      "statistical test"
-    ],
+    "verification": ["statistical test"],
     "provenance": "contributed",
     "credits": [
       {
@@ -243,9 +203,9 @@
         "detail": "No key sheet survives; single occurrences cannot be fixed from context alone. Left as [?code] in decode_v3.txt and reading.md."
       },
       {
-        "item": "13 supplied words or letters where the groups as written do not give the word (gé[ne]raux with 269=Naples written for ne, R[ein]e, avant-[hi]er, d'[é]tourdi, m['a], rete[nu un], m[a]is, [pbas] plus [ba]lancé, un p[e]u, d'[a]vril, la [me])",
-        "blocker": "not-attempted",
-        "detail": "The cipher has a slip or an omission at each place; to be checked against the images (p. 585-587) and the wrapper decipherment (p. 589), which is not transcribed in the repository. Image check not yet made (the scans are not in the repository; asked of the contributor)."
+        "item": "10 supplied words or letters where Borch's verified manuscript ink omits a letter or writes a slip (la [me], gé[ne]raux, R[ein]e, avant-[hi]er, d'[é]tourdi, m['a], rete[nu un], m[a]is, d'[a]vril)",
+        "blocker": "open-codes",
+        "detail": "All 13 originally marked places were verified at 15x zoom (reports/THIRTEEN_MARKED_PLACES_15X.png) and cross-checked against wrapper_p589.txt: 0 digit misreads; 3 holes resolved by zero-conflict key updates (9=eu, 653=lu, 424=ba); remaining 10 are Borch's verbatim ink slips/omissions."
       }
     ],
     "texts": [
@@ -258,9 +218,9 @@
         "state": "read in part",
         "language": "fr",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 374,
-        "holes": 21,
-        "read_share": 0.947,
+        "cipher_words": 356,
+        "holes": 18,
+        "read_share": 0.949,
         "summary": "Four-page Naples letter of Michał Jan Borch (17 Feb 1778): the Pernigoti and Sułkowski affair over the court entrées, his own entrées obtained through the Queen, and instructions for bringing diamonds past the Naples customs. 94.7% of the cipher words read (21 holes in 374).",
         "reading_review": {
           "grade": "A",

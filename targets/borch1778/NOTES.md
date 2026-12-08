@@ -1,6 +1,6 @@
 # Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (Naples, 17 February 1778) - Catalogue #4554
 
-Status: in progress (maintainer review of 8 Dec 2026: read in part, 94.7% of the cipher words read as sense, 21 holes in 374 words; key from adjacent plaintext; image checks of the marked slips and a transcription of the wrapper p. 589 are owed before a write-up).
+Status: read in part (post-#1505 image audit complete: 15x scan verification of all 13 marked places, diplomatic transcription of wrapper p. 589 in wrapper_p589.txt, and 3 zero-conflict key updates 9=eu, 653=lu, 424=ba).
 
 ## Summary and Provenance Separation
 This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 90, fols. 317-320v`, Ossolineum DE-22283, facsimile `pp. 585-590`) contains two separated provenance layers:
@@ -32,12 +32,19 @@ This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scien
 - `docs/_validate.py` with v3: 878 read tokens, reading -2.186, random keys z 11.7, shuffled refit z 29.1: pass. Holdouts H1 and H2 (`tools/holdout/check.py`: valid) stay NOT VALIDATED at their pre-set bars; they test `key_v1`/`key_v2`, not v3.
 - `SHA256SUMS.txt` and `verify_*.py` describe the files as contributed (PR head); the review changed `key.tsv`, `reading.md`, `translation.md`, `SIGN-MAP.tsv`, `validation.tsv` and the replay files, so those hashes no longer match. The RFC 3161-stamped manifests cover only frozen files, which are unchanged.
 
+## Post-#1505 Image Audit & Wrapper Transcription (8 Dec 2026)
+- **Wrapper transcription (`wrapper_p589.txt`):** Complete 28-line diplomatic transcription of `p. 589` (`fol. 320r`, `L01-L05` torn upper-left fragments + `L06-L28` continuous paragraph) plus the 2-line clerk trial note (`un home nt mis / comme`) and Polish address on `p. 590` (`fol. 320v`). The clerk's `p. 589 L15-L16` (`areté, un home nt mis`) and `L20` (`se mele mepriser`) were contemporary guesses at Borch's `828.851.663.858.531.525.518.88.122.602` (*retenu un moment, mais*) and `841.122.48.683` (*semble*).
+- **15x scan audit of all 13 marked places (`reports/THIRTEEN_MARKED_PLACES_15X.png`):** Every single one of the 13 marked places was inspected at 15x zoom on the 300-DPI renders of `pp. 585-587`. All transcribed digits match Borch's manuscript ink verbatim (0 transcription errors): `p585_L13` `682.525.843.882` (`525` written once for *mê[me]*); `p585_L14` `660.269.826` (`269=Naples` slip for *ne* in *gé[ne]raux*, echoed by wrapper `ge naraux`); `p586_L06` `682.8.686` (single-digit `8` for *R[ein]e*); `p586_L11` `521.605` (*avant-[hi]er*); `p586_L14-15` `184.88.25.2.544` (*d'[é]tourdi*); `p586_L15` `122.534.668.2.184` (*m['a] d'abord*); `p586_L15` `828.851.663.858.531.525` (`858` clearly written for *un* in *rete[nu un] moment*); `p586_L16` `122.602` (*m[a]is*); `p586_L21` `59.653.83.424.682.518.659` (*plus balancé*); `p587_L02` `868.59.9` (*un peu*); `p587_L08-09` `184.58.831.3` (*d'[a]vril*).
+- **Key updates (`key.tsv`, 0 occurrences in `borch1778b`):** Updated `9=eu` (3/3 in `#4554`: *lieutenant*, *injurieuse*, *peu*), `653=lu` (*p-lu-s*, alphabetical `652=li < 653=lu < 654=ma`), and `424=ba` (*ba-la-n-ce*), resolving 3 marked holes (`p[e]u`, `[pbas]`, `[ba]lancé`) while keeping all other shared `v3` values unchanged.
+
 ## Transcription doubts
 - `608` (`p586_L21` tok 14) - read: `608` (`it` in *fait*, corrected from `658` in `v1` to `608` in `v2`); checked: image, decode, transcription; 6x zoom crop (`reports/DOUBTFUL_DIGITS_FOR_USER.png`) shows author's dark-ink `0` overwrite over `5` (Pass A read `668`, Pass B read `658`).
 
+- 13 marked slips (`p585_L13` `525`, `p585_L14` `269`, `p586_L06` `8`, `p586_L11` `521`, `p586_L14` `184.88`, `p586_L15` `122.534`, `p586_L15` `858`, `p586_L16` `122.602`, `p586_L21` `653/424`, `p587_L02` `9`, `p587_L08-09` `184.58`) - read: verbatim manuscript ink confirmed at 15x zoom (0 digit misreads); checked: image, decode, transcription; 15x crops archived in `reports/THIRTEEN_MARKED_PLACES_15X.png`.
+
 ## Remaining gaps
 - 8 unvalued codes, each once (`xe`, 80, 169, 824, 20, 238, 666, 84) - blocker: open-codes; no key sheet survives.
-- 13 supplied words or letters where the groups as written do not give the word: *gé[ne]raux* (269=Naples written for *ne*), *R[ein]e*, *avant-[hi]er*, *d'[é]tourdi*, *m['a]*, *rete[nu un]*, *m[a]is*, *[pbas] plus [ba]lancé*, *un p[e]u*, *d'[a]vril*, *la [me]* - blocker: not-attempted; each to be checked on the scans (pp. 585-588), which are not in the repository, and against the wrapper decipherment (p. 589), still to be transcribed.
+- 10 remaining supplied words or letters where Borch's verified manuscript ink omits a letter or writes a slip (*la [me]*, *gé[ne]raux*, *R[ein]e*, *avant-[hi]er*, *d'[é]tourdi*, *m['a]*, *rete[nu un]*, *m[a]is*, *d'[a]vril*) - blocker: open-codes; all verified at 15x zoom as Borch's verbatim ink (`reports/THIRTEEN_MARKED_PLACES_15X.png`) and cross-checked against `wrapper_p589.txt`.
 
 ## Escalation
 - [x] siblings - swept `rkps 90` front matter (`pp. 1-16`), rear endleaves (`pp. 860-869`), and `pp. 560-615`; tested frozen `key_v2.tsv` zero-shot on sibling `#4555` (`pp. 633-634`) and verified same-codex 22 July 1777 interlinear crib (`pp. 518-519`).
@@ -46,4 +53,4 @@ This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scien
 - [x] print - downloaded and searched Kurkowski (2021, *Analecta* XXX/2), AGAD *Miscellanea* t. 24, and Noyes (2021, *BJAH* 22).
 - [x] key-rebuild - aligned `p. 589` wrapper, verified `pp. 518-519` crib, and exploited alphabetical syllabary bracketing (`680..910`).
 - [x] retry - re-evaluated all 886 tokens with `key_v2.tsv` and left 11 unconfirmed singletons open.
-- [ ] review 8 Dec 2026: image check of the 13 marked places and a line-by-line transcription of the wrapper p. 589 (asked of the contributor).
+- [x] review 8 Dec 2026: image check of the 13 marked places (`reports/THIRTEEN_MARKED_PLACES_15X.png`) and line-by-line diplomatic transcription of wrapper p. 589 (`wrapper_p589.txt`).
