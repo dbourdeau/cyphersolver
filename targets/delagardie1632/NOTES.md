@@ -1,6 +1,6 @@
 # delagardie1632: Jakob De la Gardie to Gustav II Adolf, Stockholm, 26 March 1632 (catalogue #2567)
 
-Status: read (short-text floor: 30 of 32 cipher words sure, `read_share = 0.9375`, 2 holes in < 40 cipher words; 100% of all four pages of the despatch inspected and accounted for).
+Status: read (from the contemporary decipherment of its duplicate, the 14 March 1632 copy; short-text floor: 30 of 32 cipher words sure, `read_share = 0.9375`, 2 holes in < 40 cipher words; 100% of all four pages of the despatch inspected and accounted for).
 
 ## Document & Provenance
 
@@ -44,5 +44,36 @@ Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign),
 
 ## Escalation
 
-- Search Riksarkivet *Chifferklaver* (1631–1633) for the German-alphabetical 4-digit nomenclator table (`164–3959`) to confirm `2090` directly and expand the shared 1632–1633 Swedish chancery codebook (`oxenstierna1633`, `grubbe1632`, `delagardie1632`).
-- Human palaeographic spot-check of `43.93.33.2090` (`198R` l. 11), `Ll` vs. `ll` (`198R` l. 9), and `16` (`198R` l. 8) directly against the Riksarkivet IIIF scans.
+- [x] siblings: the despatch of 14 March 1632 in the same volume (R0000783 images 195R-197L) opened; it carries the same text with the cipher glossed (see Review).
+- [x] clear-pages: 198L and 199L checked: clear Swedish, no cipher and no decipherment.
+- [x] known-keys: the 1632-1633 Swedish chancery letter alphabet (oxenstierna1633, grubbe1632) fits all 20 letter codes and 8 nulls.
+- [n/a] print: the catalogue's vetting searched HSH Kronologiskt register (no De la Gardie letter of March 1632); AOSB and Styffe not opened; the text is known from the glossed copy, so print would add nothing to the reading.
+- [x] key-rebuild: the German alphabetical order of the nomenclator brackets 2090 between 1420 (Freundschaft) and 2106 (König): a word from F to Kö, so not *Dünkirchen*; no value is supplied.
+- [n/a] retry: both holes are fixed by the text itself (3388 the clerk's lookup slip, glossed as written; 2090 unglossed, the copy writing the word in clear), so nothing is left to retry.
+
+## Review (maintainer round 23, 8 Dec 2026)
+
+- From PR #1489 by minimumnz (contributor model: Gemini). The Riksarkivet IIIF scans were fetched and looked at in
+  review (images 195-199). **The letter of 26 March repeats the despatch of 14 March word for word**: fol. 196r
+  (image 198R) has the same clear sentences and the same cipher groups as fol. 194r (image 196R), from
+  `0.2106.3185.229 ...` to `99.89.92` and `för 43.93.33.2090. må wara försekrat` (where the 14 March copy writes
+  *för Dynkirkarne* in clear), and fol. 195r (197R) repeats the troop figures of fol. 193r (195R),
+  `3388.3328.D.C.XXVI.3927` and `1103.3328.164.rr.3959.3930 1/2`, in the other order. The 14 March copy carries a
+  contemporary interlinear decipherment of every cipher run (seen: *tractera 1626 till foot*, *ett tusend otta och
+  tiugu till häst* on 195R; *att Konungen i Danmark sigh antager*, *Stades protection*, *intet mycket hafwer sigh hans
+  wänskap till at förlåta* on 196R).
+- So the text of this letter was deciphered in 1632, on its duplicate. The outcome method is changed from "key
+  recovered based on adjacent plaintext" to **read from existing decipherment**: every value used comes from the
+  gloss on the copy or from the chancery alphabet already in the repository; `first_break` is false and
+  `prior_solution` records the glossed copy. What the work adds: the transcription of the 26 March copy, the finding
+  that it is a duplicate, Run 1 on 197R (not in the catalogue note), the German alphabetical order of the
+  nomenclator (14 values from *acht* 164 to *zwanzig* 3959, monotone in German and not in Swedish: *åtta* is 164).
+- Holes recounted: 2 in 32 cipher words, within the short-text floor (2 holes allowed under 40 words): read. The
+  reading wrote *wåre Naboor* from the gloss where the key gives *Nabo e n*; changed to *Naboen*, with the
+  convention stated in the reading's header.
+- Image check: the doubts `16` (198R l. 8), `Ll` (198R l. 9) and the line break in `24.` / `73.` were looked at on
+  the reduced scan of 198R and agree with the transcription; `3388` on 195R and 197R is clear.
+
+## Transcription doubts (review)
+
+- 2090 (198R l. 11) - read: 2090; checked: image, decode, transcription (the 14 March copy, 196R, writes the sentence with *Dynkirkarne* in clear); the digits are clear, the code is not in the gloss.
