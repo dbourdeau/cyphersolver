@@ -1,6 +1,6 @@
 # Ludendorff → German military attaché Stockholm, and Berlin → Legation and Consulate-General Stockholm, July 1918 (catalogue 656)
 
-Status: attempted, open. Not deciphered. Six telegrams of five-figure groups whose figures are flat in every column, with
+Status: in progress. w791 has an outside identification and reading (see "w791: SBi, from #1446"); the other five telegrams are not deciphered. Six telegrams of five-figure groups whose figures are flat in every column, with
 no key anywhere we could reach. The sibling numeric-code telegrams (catalogue 654) have their own folder:
 `targets/stockholm1918/`, which also holds the shared test scripts in `work/`.
 
@@ -58,8 +58,23 @@ The system stays undetermined. The measured evidence allows a superenciphered co
 separate them. Whether the Army's own attaché cipher and the Foreign Office's are one system is also open, and "one key, one
 entry" may yet split this folder: w791 is kept with the legation telegrams only because nothing distinguishes them statistically.
 
+## w791: SBi, from #1446
+
+8 Dec 2026, review of PR #1459. Craig Vander Galien (issue #1446) identified w791 as SBi (repaginated Satzbuch, indicator urachi; Lasry and Lang-Valchs, ww1ciphers.com/code/sbi) under a 22-column daily transposition, order 3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6. George Lasry's German and English reading is on ww1ciphers.com (7 Dec 2026; 165 of 171 groups assigned): the operation was to inflict bloody losses and to reach a second aim; the first succeeded, the second did not, and the troops disengage the coming night. No reading existed before 7 Dec 2026 that we found, so this is a reading taken from an existing decipherment, not our own. Craig's key was fitted on parts 1 and 4 and tested on parts 2, 3 and 5.
+
+Replay (`w791_replay.tsv`, `w791_part3_alignment.tsv`, as supplied by Craig):
+
+- On Lasry's repaired wire groups the transposition gives the transmitted digit positions of all 171 groups, and the SBi values the table gives are the digits at those positions: 171 of 171.
+- On our own 170 groups, 8 wire groups differ from Lasry's (3.16 5776, 3.30 2108, 3.31 80338, 4.19 51482, 5.19 2632, 5.28 6730, 5.32 76612, and the absent 38th group of part 3, restored by Lasry as 44103). 35 values touch one of them; 6 are unassigned (1.27, 1.30, 1.37, 1.38, 3.9, 5.15). 131 of 171 (76.6%) rest on groups we hold unchanged and an assigned value.
+- 165 of 171 are assigned in the table (96.5%), but only 66 carry a German gloss, and the German text is not aligned to groups. Eight words are marked [?] and six gaps [...] in the reading, so the read share is at most about 157 of 171 (91.8%), under the 95% bar. Not read.
+- Not checked: the SBi code values are Lasry's and are not in this repository; ww1ciphers.com was not reached. The glosses marked "prior reference match" come from published SBi entries, those marked "Lasry" from his reading.
+- Open for w791: the six unassigned groups and the [?] words (the code book entries are not in print for them), and our reading of the eight differing frame groups against the frame and the Christiania copy (roll 108).
+
+Credit: Craig Vander Galien for the identification and the transposition; George Lasry for the reading.
+
 ## Remaining gaps
 
+- w791: six unassigned SBi groups and the [?] words of the outside reading - blocker: no-key-material; the missing code book entries are not in print
 - All six telegrams, 328 groups - blocker: no-key-material; no key for this traffic in print or online, and no depth to attack
 - Any MI-8 or Room 40 decode - blocker: needs-physical-access; RG 165 MID files and RG 457 at NARA, TNA HW 7 for 1918 are not online
 
@@ -69,8 +84,13 @@ entry" may yet split this folder: w791 is kept with the legation telegrams only 
 - [x] clear-pages: despatches 1426 and 1475 and the Christiania cables viewed; no decode or paraphrase; the cables were routed "To MID"
 - [x] known-keys: everything in Mendelsohn 1937 tested; none fits
 - [x] print: Mendelsohn 1937, Friedman's field-code studies, Zeman 1958, web searches; no text of the telegram found
-- [n/a] key-rebuild: nothing reads and no depth exists to start from
+- [x] key-rebuild: w791 only; Craig's SBi key and 22-column transposition replayed on 171 groups, values reproduced from the PR table
+- [n/a] key-rebuild (other five): nothing reads and no depth exists to start from
 - [n/a] retry: no key to retry with
+
+## Transcription doubts
+
+w791 groups 3.16, 3.30, 3.31, 4.19, 5.19, 5.28, 5.32 differ from Lasry's repaired groups (short, misspaced, overtyped or relay-supplied) and the 38th group of part 3 is absent on our frame; not re-read against the images in this review.
 
 ## What would finish it
 

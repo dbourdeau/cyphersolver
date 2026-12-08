@@ -328,6 +328,24 @@
    "kind": "sibling key",
    "what": "Quoted 18470 groups converted through the double-numbered page lists Mendelsohn prints for 37000, 29000 and 2500, against shuffled page pairs: every family inside the control range. Only those listed pages can be converted, so this tests a fraction of each code.",
    "result": "ruled out"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Issue #1446 (Craig Vander Galien): w791 identified as SBi (repaginated Satzbuch, indicator urachi) with a 22-column daily transposition, order 3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6. Key fitted on parts 1 and 4, tested on parts 2, 3 and 5. German and English reading by George Lasry on ww1ciphers.com, published 7 Dec 2026, so a reading existed before our work; 165 of 171 groups assigned there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Replayed the 22-column transposition on the PR's Lasry-repaired wire groups (w791_replay.tsv): all 171 groups take their transmitted digit positions and all 171 SBi values are reproduced. The SBi code values come from Lasry and Lang-Valchs and are not in this repository; not checked against the code book (ww1ciphers.com not reached).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Replayed on our own groups (170): 8 of 171 wire groups differ from Lasry's (short or misspaced 5776, 2108, 80338, 2632, 6730; overtyped 51482; relay-supplied 76612; absent 38th group of part 3). 35 SBi values touch one of them, 6 are unassigned: 131 of 171 values (76.6%) rest on groups we hold unchanged. Only 66 groups carry a German gloss in the table; the German text is not aligned to groups, so no per-token read share can be measured.",
+   "result": "partial"
   }
  ],
  "outcome": {
