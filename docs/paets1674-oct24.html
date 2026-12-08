@@ -40,17 +40,17 @@
 
 <h2 id="reading"><span class="num">03</span> The reading</h2>
 <figure class="creveal" data-src="reveal/paets1674-oct24.json"></figure>
-<p>The table F passage on 0125R, with the cipher words in italics in the repository file:</p>
+<p>The passage on 0125R in which table F begins (from <i>vriendschap</i>), with the cipher words in italics in the repository file:</p>
 <blockquote lang="nl" translate="no">Ick antwoorde daer op dat den Coningh van Engelandt daer omtrent veel soude hebben konnen doen, indien men de vriendschap van den selven coning wat meer hadde gemenageert, en dat misschien het in&rsquo;t Parlement gewilligheyd soude hebben getoont om den coning daer toe te bewegen, indien het selve wat meer confidence hadde bespeurt, en wat grooter genegentheyd tot de Vreede</blockquote>
 <p>In English: Paets answered that the King of England could have done much if his friendship had been cultivated a little more, and that Parliament might have shown willingness to move the King to it if it had seen a little more confidence and a greater inclination to peace; a prompt show of trust would still win the King and the nation.</p>
-<p>The despatch goes on to the English ship <i>de Nathan</i>, laden by Amsterdam merchants for Bayonne and confiscated at San Sebasti&aacute;n, from which Paets concludes that in Madrid the administration of justice (<i>administratie van iustitie</i>) is counted as a favour (<i>voor gunst</i>), and that &ldquo;simple raisonnementen&rdquo; do not help where only arguments &ldquo;ab utili&rdquo; pass. He defends the departure of the States&rsquo; fleet from Catalonia, blaming the twelve days&rsquo; delay of his letters and the lack of provisions, and reports that the lifting of the siege of Oudenaarde is laid on the commander of the German troops, while the conduct of the Prince of Orange is praised. The addendum sends the Queen Regent&rsquo;s complaints about the fleet&rsquo;s departure.</p>
+<p>The despatch goes on to the English ship <i>de Nathan</i>, laden by Amsterdam merchants for Bayonne and confiscated at San Sebasti&aacute;n, from which Paets concludes that in Madrid the administration of justice (<i>administratie van iustitie</i>) is counted as a favour (<i>voor gunst</i>), and that &ldquo;simple raisonnementen&rdquo; do not help where only arguments &ldquo;ab utili&rdquo; pass. He defends the departure of the States&rsquo; fleet from Catalonia, blaming the twelve days&rsquo; delay of his letters and the lack of provisions, and reports that the lifting of the siege of Oudenaarde is laid on the commander of the German troops, while the conduct of the Prince of Orange is praised. In the addendum Paets forwards in translation a third Spanish answer on the English mediation, and reports a paper of complaints from the Queen Regent about the fleet&rsquo;s departure, which he leaves to his letter to the Griffier.</p>
 
 <h2 id="how-it-was-checked"><span class="num">04</span> How it was checked</h2>
 <ul>
 <li><b>The decoder.</b> <code translate="no">decode.py</code> applies <code translate="no">key.tsv</code> to the transcription and reproduces the decryption byte for byte (89 runs, 1,818 groups).</li>
 <li><b>Recount.</b> 351 cipher words, each code counted as one word; two holes: 349 of 351, 0.9943. The reading-audit counter, which counts a code by the words it stands for, gives 0.995.</li>
 <li><b>Table F is not fitted to the sense.</b> Its values run in alphabetical order (c to n on 100&ndash;109, o to y on 90&ndash;99), and the passage decodes to the sentence that the clear words around it begin. It rests on one passage of 32 cipher words, about 9% of the letter&rsquo;s cipher words, and was not tested on held-out text; its value 70 = a stands outside both runs.</li>
-<li><b>The glosses.</b> The contributor reports having checked all 176 scans of inv. 385 and found no gloss of 336. The review could not open the archive&rsquo;s images, so that search rests on the contributor&rsquo;s record; the code values used in the seven Paets letters on this site agree wherever a code recurs.</li>
+<li><b>The glosses.</b> The contributor reports having checked all 176 scans of inv. 385 and found no gloss of 336. The review could not open the archive&rsquo;s images, so the gloss locations and the search for 336 rest on the contributor&rsquo;s record; the code values used in the seven Paets letters on this site agree wherever a code recurs.</li>
 <li><b>Second pass.</b> The doubtful groups were checked again on enlarged images by an AI pass with the key known (<code translate="no">VERIFY.md</code>); it is not an outside check.</li>
 </ul>
 
@@ -58,7 +58,7 @@
 <ul>
 <li><b>Code 336</b> (25L-13, &ldquo;unmixed with that of &hellip;&rdquo;), a hole; the sentence and the letter of 10 October suggest the Pope. It is not glossed in the volume.</li>
 <li><b>One slip</b>, a hole: <i>[h]et</i> (28L-01, 13 written for 17).</li>
-<li><b>Doubled articles.</b> At 25L-03 and 25R-07 the clear word before a code repeats what the gloss carries (<i>den</i> before <i>den Coningh van Engelandt</i>, <i>het</i> before <i>in&rsquo;t Parlement</i>); the values are unaffected.</li>
+<li><b>Doubled articles.</b> At 25L-03 and 25R-07 the clear word before a code is redundant with the gloss&rsquo;s own article or preposition (<i>den</i> before <i>den Coningh van Engelandt</i>, <i>het</i> before <i>in&rsquo;t Parlement</i>); the values are unaffected.</li>
 <li><b>No person has checked</b> any of the 1,818 groups against the scans.</li>
 </ul>
 

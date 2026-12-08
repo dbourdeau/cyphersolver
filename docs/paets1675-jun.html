@@ -8,7 +8,7 @@
 <section class="hero">
 <p class="kicker">Madrid &rarr; The Hague &middot; three numeric letter tables and a nomenclator &middot; 20 June 1675 &middot; known key applied, 89 of 93 cipher words read</p>
 <h1>Adriaan Paets to Gaspar Fagel, Madrid, 20 June 1675</h1>
-<p class="sub">The last cipher pages of a despatch from the Dutch ambassador in Madrid, days before he left, deciphered with the key of his earlier letters: suspicion of the peace plan, slow Danish subsidies and the Pope&rsquo;s mediation.</p>
+<p class="sub">The last cipher pages of a despatch from the Dutch ambassador in Madrid, written as he prepared to leave, deciphered with the key of his earlier letters: suspicion of the peace plan, slow Danish subsidies and the Pope&rsquo;s mediation.</p>
 <p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
@@ -42,20 +42,20 @@
 <p>From 0173R, with the cipher words in italics in the repository file:</p>
 <blockquote lang="nl" translate="no">Omnia tuta timent isti homines, en sy syn uytmaetende ombrageus. Den [158] aen dit Hoff voerde met my over het werck van de vrede eenige dagen geleden een geheel andere tael, en syne conclusie was dat men dese luyden moeste treccen in haer welvaren</blockquote>
 <p>In English: these men fear even what is safe, and they are exceedingly suspicious. [158] at this court spoke to Paets a few days earlier in quite another tone about the peace, and concluded that one must drag these people into their own welfare.</p>
-<p>The pages open with the Queen Regent&rsquo;s answer that she will embrace a peace that can be squared with the interest of the Crown and of the allies, but must first consult the Emperor and know the &ldquo;plan of proiect&rdquo; made at The Hague. On 0174L the Council of State is slow on the subsidies for the Danish fleet, as it was dragged into most subsidies <i>obtorto collo</i>; on 0174R Paets fears that the Pope will send no minister to a non-Catholic Nijmegen, so that a Catholic place in Spanish Gelderland would be needed for the Pope&rsquo;s ministers, &ldquo;wiens Mediatie men alhier om geen reden ter weerelt sal laten varen&rdquo;.</p>
+<p>The pages open with the Queen Regent&rsquo;s answer that she will embrace a peace that can be squared with the interest of the Crown and of the allies, but must first consult the Emperor and know the &ldquo;plan of proiect&rdquo; made at The Hague. On 0174L the Council of State is slow on the subsidies for the Danish fleet, as it was dragged into most subsidies <i>ob torto collo</i>; on 0174L&ndash;0174R Paets fears that the Pope will send no minister to a non-Catholic Nijmegen, so that a Catholic place in Spanish Gelderland would be needed for the Pope&rsquo;s ministers, &ldquo;wiens Mediatie men alhier om geen reden ter weerelt sal laten varen&rdquo;.</p>
 
 <h2 id="how-it-was-checked"><span class="num">04</span> How it was checked</h2>
 <ul>
 <li><b>The decoder.</b> <code translate="no">decode.py</code> applies <code translate="no">key.tsv</code> to the transcription and reproduces the decryption (24 runs, 459 groups).</li>
-<li><b>Recount.</b> 93 cipher words (one word, <i>genegentheyd</i>, is split over the page turn), each code counted as one word; four holes (two codes, two slips): 89 of 93, 0.9570. The reading-audit counter, which counts a code by the words it stands for, gives 0.960.</li>
+<li><b>Recount.</b> 93 cipher words (one word, <i>genegentheyd</i>, is split over the page turn), each code counted as one word; four holes (two codes, two slips): 89 of 93, 0.9570. The reading-audit counter, which counts a code by the words it stands for, gives 96 words read and 4 holes, 0.960.</li>
 <li><b>The key is not fitted to the sense.</b> Tables A&ndash;C are applied unchanged; 397 and indicator 6 come from the contemporary decipherment on 0172R, and 142 and 371 from glosses on other letters.</li>
-<li><b>The glosses.</b> The contributor reports having checked all 176 scans of inv. 385 and found no gloss of 158 or 388. The review could not open the archive&rsquo;s images, so that search rests on the contributor&rsquo;s record; the code values used in the seven Paets letters on this site agree wherever a code recurs.</li>
+<li><b>The glosses.</b> The contributor reports having checked all 176 scans of inv. 385 and found no gloss of 158 or 388. The review could not open the archive&rsquo;s images, so the gloss locations and the search for 158 and 388 rest on the contributor&rsquo;s record; the code values used in the seven Paets letters on this site agree wherever a code recurs.</li>
 <li><b>Second pass.</b> A second AI transcription pass with the key known; it checks the transcription, not the key.</li>
 </ul>
 
 <h2 id="what-remains-uncertain"><span class="num">05</span> What remains uncertain</h2>
 <ul>
-<li><b>Codes 388 and 158</b>, one occurrence each, holes. 388 follows <i>den Ambassadeur van</i> and sits beside 390 <i>Tractaet</i>; 158 is in the run of codes for people (a man at the court). Neither is glossed in the volume.</li>
+<li><b>Codes 388 and 158</b>, one occurrence each, holes. 388 follows <i>den Ambassadeur van</i> and sits beside 390 <i>Tractaet</i>; 158 is in the run of codes for people (a man at the court). The digits are doubtful: 388 may be 380, and 158 may be 150 (150 is also an open code in the letter of 12 February 1675); neither reading has a known value, and the contributor found none of them glossed in the volume.</li>
 <li><b>Two slips</b>, holes: <i>verceerd[e]</i> (L07, an f where e is wanted) and <i>at[t]entie</i> (L08, an n where t is wanted).</li>
 <li><b>Doubled article</b> at R06: <i>aen den</i> before the code <i>den Ambassadeur</i>; the value is unaffected.</li>
 <li><b>The glossed first page</b> (0172R) is not re-read here; its contemporary decipherment is the source of 397.</li>
