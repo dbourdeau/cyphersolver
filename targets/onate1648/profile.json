@@ -57,7 +57,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "The clear folio numbered 4 (frames 220-221) is the plaintext of the cipher on frames 218-219 and 222, sentence for sentence (identified by Charles Bartenbach V, issue #1504; checked on the PARES images 8-8 Dec 2026). Frame 218 is headed 'Copia' with the cue word 'Haviendo', the first word of the folio."
+    "source": "The clear folio numbered 4 (frames 220-221) is the plaintext of the cipher on frames 218-219 and 222, sentence for sentence (identified by Charles Bartenbach V (GitHub: @cmerchant98), issue #1504; checked on the PARES images 8-8 Dec 2026). Frame 218 is headed 'Copia' with the cue word 'Haviendo', the first word of the folio."
    },
    "length": {
     "tokens": 797,
@@ -68,7 +68,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Charles Bartenbach V with Claude (PR #1535): two blind readings of the PARES images (reader M's kept; 94-98% token agreement with reader N); frame 218 compared with the PARES download image (1075 x 1365 px) in the review of 8 Dec 2026, no disagreement seen; frames 219 and 222 looked over, not compared group by group.",
+    "source": "Charles Bartenbach V (GitHub: @cmerchant98) with Claude (PR #1535): two blind readings of the PARES images (reader M's kept; 94-98% token agreement with reader N); frame 218 compared with the PARES download image (1075 x 1365 px) in the review of 8 Dec 2026, no disagreement seen; frames 219 and 222 looked over, not compared group by group.",
     "image_quality": "good",
     "notes": "Frames 218 (19 lines), 219 (20 lines), 222 (5 lines); the same mixed system as item 44. The measured length (797 symbols) differs from the contributor's 790 by the treatment of drawn signs."
    }
@@ -204,6 +204,15 @@
    "kind": "verification",
    "result": "partial",
    "what": "Catalogue 4135 (PR #1535 files from issue #1506): transcription, key, decryption and reading filed in contributor_bartenbach/; the contributor's count is 545 of 595 words (91.6%). Not counted here: the contributor reported on 8 Dec 2026 (PR #1535) that five values of that key are contradicted by margins of the unit (lun, 162, 166, mal, F/f) and asked that the reading not be filed as it stands; a corrected key (v8) and reading are to follow. The earlier held-out test of #1506 (frames 67-70) has no public proof and is replaced by the frames 41-42 test."
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "result": "worked",
+   "technique": [
+    "other"
+   ],
+   "what": "Claims review of the page: frame 220 re-checked where the cipher (frame 219 l. 5, y es c ri ui d) and the collation (y esto servid) disagreed: the folio reads y escrevid a v.ro tio, so the collation and translation were corrected (eighth correction). The count becomes 368 words, 3 with letters lost at the edge: 365 of 368 (99.2%). Key v7's sources restated in full (glossed margins, syllable grid, Craig Vander Galien's key, 4137 clear-folio values, context)."
   }
  ],
  "outcome": {
@@ -274,14 +283,14 @@
     "who": "bartenbach",
     "role": "solution",
     "covers": "the 29 Sept 1648 letter (catalogue 4137)",
-    "note": "identified the clear folio of frames 220-221 as the plaintext of the cipher, transcribed the cipher (two blind readings) and decoded it with a key built from the glosses of the unit (issue #1504, PR #1535)",
+    "note": "Charles Bartenbach V (GitHub: @cmerchant98): identified the clear folio of frames 220-221 as the plaintext of the cipher, transcribed the cipher (two blind readings) and decoded it with a key built from the glosses of the unit (issue #1504, PR #1535)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1535",
     "date": "2026-12-08"
    },
    {
     "who": "bartenbach",
-    "role": "key corrected",
-    "note": "a key for the system built from five glossed letters of the unit (key v7), tested on the glossed letter of 10 July 1648 (frames 41-42) under a freeze posted on issue #1023: 0.666 and 0.667 letter accuracy against best controls 0.300 and 0.292 (PR #1535)",
+    "role": "verification",
+    "note": "Charles Bartenbach V (GitHub: @cmerchant98): a key for the system (key v7, from the margins of glossed letters of the unit, the syllable grid, Craig Vander Galien's key, values from the 4137 clear folio and context) tested on the glossed letter of 10 July 1648 (frames 40-42; tested on 41-42) under a freeze posted on issue #1023: 0.666 and 0.667 letter accuracy against best controls 0.300 and 0.292 (PR #1535)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7531625032",
     "date": "2026-12-08"
    }
@@ -340,16 +349,16 @@
     "translation": "translation_4137_en.txt",
     "language": "es",
     "state": "read",
-    "summary": "Oñate tells the King that Don Juan's people worked to slight the viceroy's authority: Cardinal Filomarino showed him a plenipotentiary power from Don Juan and an order to share nothing with Don Melchor de Borja, and the cardinal's nephew was told to tell Oñate nothing; when he objected that Oñate was viceroy, Don Juan answered 'mine is the higher tribunal'. Oñate asks the King to decide what orders to give Don Juan.",
+    "summary": "Oñate tells the King that Don Juan's people worked to slight the viceroy's authority: Cardinal Filomarino showed him a plenipotentiary power from Don Juan and an order to share nothing with Don Melchor de Borja, and the cardinal's nephew, Don Cesare Galluccio, was told to tell Oñate nothing; when he objected that Oñate was viceroy, Don Juan answered 'mine is the higher tribunal'. Oñate asks the King to decide what orders to give Don Juan.",
     "read_share": 0.992,
-    "cipher_words": 369,
+    "cipher_words": 368,
     "holes": 3,
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (maintainer review)",
      "date": "2026-12-08",
      "reader_kind": "model",
-     "note": "The reading is the clear folio of the time, collated on the PARES image and corrected in seven places against the contributor's provisional collation (listed in the file); the key's output on the cipher (4137_decryption_lines.txt) follows it sentence for sentence. Three words have letters lost at the edge (mostra[do], oblig.[on], encomen[do]), counted as holes."
+     "note": "The reading is the clear folio of the time, collated on the PARES image and corrected in eight places against the contributor's provisional collation (listed in the file; the eighth, y escrevid for y esto servid, found in the claims review); the key's output on the cipher (4137_decryption_lines.txt) follows it sentence for sentence. Three words have letters lost at the edge (mostra[do], oblig.[on], encomen[do]), counted as holes: 365 of 368."
     }
    }
   ],
@@ -370,7 +379,7 @@
     "records": "item 64",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "the clear folio numbered 4 (frames 220-221) is the plaintext of the cipher (Charles Bartenbach V, issue #1504); the key, built without it, reproduces 82.1% of its letters by the contributor's measure; 366 of 369 words, three with letters lost at the edge supplied from the cipher"
+    "basis": "the clear folio numbered 4 (frames 220-221) is the plaintext of the cipher (Charles Bartenbach V (GitHub: @cmerchant98), issue #1504); the key, built without it, reproduces 82.1% of its letters by the contributor's measure; 365 of 368 words, three with letters lost at the edge supplied from the cipher"
    }
   ]
  }

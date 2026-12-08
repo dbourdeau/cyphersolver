@@ -5,10 +5,10 @@ from the contemporary marginal decipherments of other dispatches in the same arc
 same day. Edition: https://github.com/CraigVG/onate-1648-4136-cipher (Zenodo 10.5281/zenodo.24965253, CC BY 4.0).
 
 Also in this key, one folder: **catalogue 4137** (Oñate to Philip IV, 29 Sept 1648), read from the decipherment of the
-time, its clear folio on frames 220-221 (366 of 369 words; Charles Bartenbach V, issue #1504 and PR #1535, reviewed
+time, its clear folio on frames 220-221 (365 of 368 words; Charles Bartenbach V, issue #1504 and PR #1535, reviewed
 8 Dec 2026); and **catalogue 4135** (Oñate to Coloma, 7 July 1648), whose contributed reading is held at the
 contributor's request until a corrected key is sent (see the 4135 section). A held-out test of the contributor's key
-on a glossed letter (frames 41-42), frozen on issue #1023, passed.
+on a glossed letter (frames 40-42; tested on 41-42), frozen on issue #1023, passed.
 
 ## Document
 
@@ -31,9 +31,9 @@ offers to raze the place, "tierra del Rey no de la Iglesia".
 | `key.tsv` | flat copy of `contributor_vandergalien/key.json` (sign, value) for the checkers |
 | `replay.py`, `replay.tsv`, `replay.json` | key replay (`docs/_replay.py`) |
 | `mk_validation.py`, `validation.tsv` | pairs for the statistical test (`docs/_validate.py`) |
-| `contributor_bartenbach/` | Charles Bartenbach V's files as sent in PR #1535 (cherry-picked with his authorship): 4135 transcription, key, decryption, reading, translation, notes; 4137 cipher transcription, decryption, provisional collation of the clear folio, notes; `heldout_f041-042/`, the held-out test frozen on #1023 (manifest, key v7, two blind transcriptions, result, three decoder files); CC BY 4.0 / MIT |
+| `contributor_bartenbach/` | Charles Bartenbach V's files as sent in PR #1535 (cherry-picked with the contributor's authorship): 4135 transcription, key, decryption, reading, translation, notes; 4137 cipher transcription, decryption, provisional collation of the clear folio, notes; `heldout_f041-042/`, the held-out test frozen on #1023 (manifest, key v7, two blind transcriptions, result, three decoder files); CC BY 4.0; code MIT |
 | `ciphertext_4137.txt` | 4137 cipher lines without headers (derived here from `4137_cipher_transcription.txt`; used for the measured length) |
-| `clear_4137_f220-221.txt` | 4137's clear folio collated on the PARES image in the review (seven corrections to the provisional collation, listed in the file) |
+| `clear_4137_f220-221.txt` | 4137's clear folio collated on the PARES image in the review (eight corrections to the provisional collation, listed in the file) |
 | `translation_4137_en.txt` | English translation of the 4137 passage (review, 8 Dec 2026) |
 
 The PARES images are not in the folder (they may not be republished); the page crop is cut from frame 152.
@@ -110,9 +110,9 @@ are marked as doubtful there and do not enter the count.
 
 ## Catalogue 4137 and 4135 in the same key (issues #1504, #1506; PR #1535 by Charles Bartenbach V)
 
-Charles Bartenbach V (GitHub cmerchant98, with Claude) sent on 8 Dec 2026 two results in this cipher (issues #1504
-and #1506) and, as the attachments answered 403 here, the files in PR #1535 (cherry-picked with `-x`, his authorship
-kept, into `contributor_bartenbach/`). One key, one folder.
+Charles Bartenbach V (GitHub: @cmerchant98), with Claude, sent on 8 Dec 2026 two results in this cipher (issues #1504
+and #1506) and, as the attachments answered 403 here, the files in PR #1535 (cherry-picked with `-x`, the contributor's
+authorship kept, into `contributor_bartenbach/`). One key, one folder.
 
 ### Check of the first lines (8 Dec 2026, before the files came)
 
@@ -140,15 +140,16 @@ numbered 4 on frames 220-221, which the catalogue described as a separate paragr
   qual se me han seguido hartos embarazos", "una plenipotencia que le envió el señor don Juan", "el mío es tribunal
   superior", "Doy gracias a Dios que no aya hecho daño", "pues yo no dudo" (the key gives *digo*: 162, one of the
   values the contributor has since corrected to *pues*). The contributor's letter measure (82.1% of the folio's
-  letters reproduced, best of 300 shuffled keys 22.3%, `4137_CHECK_CLEAR_FOLIO.md`) uses his toolkit and a scribe
+  letters reproduced, best of 300 shuffled keys 22.3%, `4137_CHECK_CLEAR_FOLIO.md`) uses the contributor's toolkit and a scribe
   map that are not in the folder, and was not repeated here.
 - **Collation.** The contributor's collation of the folio is marked provisional. It was collated again on the image
-  (`clear_4137_f220-221.txt`) and corrected in seven places, each agreeing with the cipher: *en el qual* (not *y el
-  q.e*), *desta voz, aunque naciesen* (not *desto, aunque no avie[n]*), *he lo desestimado*, *y le dixo*, *segura
-  noticia* (not *seguridad*), *avia dado*, *de todos esos*. The folio is legible throughout; "porque con esta se-"
+  (`clear_4137_f220-221.txt`) and corrected in eight places, each agreeing with the cipher: *en el qual* (not *y el
+  q.e*); *desta voz, aunque naciesen* (not *desto, aunque no avie[n]*); *he lo desestimado*; *y le dixo*; *y
+  escrevid* (not *y esto servid*; the cipher has *y es c ri ui d*); *segura noticia* (not *seguridad*); *avia dado*;
+  *de todos esos*. The folio is legible throughout; "porque con esta se-"
   is under a stain but readable.
-- **Count.** 369 words in the clear version of the passage. Three have letters lost at the right edge and supplied
-  from the cipher (mostra[do], oblig.[on], encomen[do]): holes. **366 of 369 = 99.2%**; the cipher itself has no
+- **Count.** 368 words in the clear version of the passage. Three have letters lost at the right edge and supplied
+  from the cipher (mostra[do], oblig.[on], encomen[do]): holes. **365 of 368 = 99.2%**; the cipher itself has no
   unread stretch the folio does not cover. Doubts: *naciesen* (the letter after *na-* could be *u*; the cipher has
   *ci*) and *he lo* (looped first letter; the cipher has 31 = he).
 - **Outcome.** Read from existing decipherment (the clear version of the time in the same unit), extent complete;
@@ -156,13 +157,13 @@ numbered 4 on frames 220-221, which the catalogue described as a separate paragr
   identified decipherment"; it is removed from the catalogue (CATALOGUE.md, "Read or resolved here, and removed").
 - **Content.** Oñate tells the King that Don Juan's people worked to slight the viceroy's authority: Cardinal
   Filomarino showed him a plenipotentiary power from Don Juan and an order to share nothing with Don Melchor de
-  Borja; Don Cesare Galluccio, the cardinal's nephew, was told to communicate nothing to Oñate unless Don Juan
+  Borja; Don Cesare Galluccio (Galucho in the folio), the cardinal's nephew, was told to communicate nothing to Oñate unless Don Juan
   ordered it, and when he objected that Oñate was viceroy, Don Juan answered "el mio es tribunal superior". Oñate
   asks the King to decide what orders to give Don Juan (`translation_4137_en.txt`).
 
-### Held-out test of the contributor's key (frames 41-42, frozen on #1023)
+### Held-out test of the contributor's key (frames 40-42, tested on 41-42; frozen on #1023)
 
-Key v7 (the 4135 key of #1506 plus eleven values from the margins of other glossed letters) tested on the letter of
+Key v7 (the 4135 key of #1506, built from the margins of glossed letters of the file, the syllable grid, Craig Vander Galien's key, values from the 4137 clear folio and context, plus eleven values from the margins of other glossed letters) tested on the letter of
 10 July 1648 (frames 40-42, Oñate to Albornoz, glossed at the time, not a catalogue item), with two blind
 transcription passes (O and P, Claude Fable, cipher and margin each), scored separately against the margin.
 
@@ -205,7 +206,7 @@ them.
 - The clear prose's doubtful words ([?Vilconde], [?vinamos], the valediction) are outside the cipher count.
 - 4137: mostra[do], oblig.[on], encomen[do] - blocker: illegible; letters lost at the edge of the clear folio
   (frame 220), supplied from the cipher
-- 4137: 151 (obligación), 154, 202~, 73, nal and the other signs the contributor's key leaves unvalued - blocker:
+- 4137: 151 (obligación), 154, 202 with a tilde (202~), 73, nal and the other signs the contributor's key leaves unvalued - blocker:
   no-key-material; the folio gives their sense, so they are not holes in the reading
 - 4135: the whole letter is held for the contributor's corrected key (v8); not a gap of the 4136 or 4137 readings
 
