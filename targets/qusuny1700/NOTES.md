@@ -1,5 +1,9 @@
 # Notes: Wellcome MS Arabic 449, f. 1a (`qusuny1700`, Catalogue No. 2892)
 
+Status: in progress (maintainer review, 8 Dec 2026: 20 of 25 cipher words read; three decoded words are not yet identified and are not blocked from outside, so no write-up yet)
+
+Contributed by impossiblebearclaw (PR #1495, 8 Dec 2026): transcription, decode, translation and validation.
+
 ## Manuscript & Provenance
 - **Repository:** London, Wellcome Collection, `MS Arabic 449` (`WMS Arabic 449`), f. 1a (IIIF manifest `b20297191`, image `0002`, left-hand page).
 - **Treatise:** Badr al-Din al-Qusuni (fl. 16th c.), *Kitab al-Durrah al-muntakhabah fi ma sahha min al-adwiyah al-mujarrabah* (17th-century manuscript; Haddad/Biesterfeldt no. 84).
@@ -20,7 +24,7 @@ Both the upper 10-line alchemical block (`U_L01` to `U_L10`, `97/98` tokens) and
 
 ## Remaining gaps
 - `U_L03` pos 10 (`1` smudged ink blot `?`) and `L_ING1` glyphs `g1, g4, g6` (`3` low-contrast looped top strokes in `?مر?ي?ه`) (`blocker: illegible`): `4` of `111` full-page tokens cannot be read reliably from the native `6640 x 4586 px` scan.
-- `U_L01` (`نت`), `U_L02` (`رزيقم`), and `U_L03` to `U_L04` (`كوزوت`) (`blocker: no-key-material`): mechanically decoded by the zero-parameter Eastern *Abjad* rule, but lack attested lexical parallels in the checked classical Arabic corpora.
+- `U_L01` (`نت`), `U_L02` (`رزيقم`), and `U_L03` to `U_L04` (`كوزوت`) - blocker: open-codes; lexical, not a key problem: every letter's abjad value is certain but the words are not identified (cover name, dialect spelling or a sign misread are all open; `نت` may be the number 450 rather than letters). Still workable: alchemical lexica and Decknamen lists, a second look at the signs, a specialist reader. Reclassed from no-key-material in the maintainer review.
 
 ## Escalation
 - [x] siblings: swept all `63` canvases of Wellcome IIIF `b20297191` (`13` native full-res scans + `50` contact-sheet openings); zero sibling cipher folios and zero *miftah* found.
@@ -37,3 +41,10 @@ Both the upper 10-line alchemical block (`U_L01` to `U_L10`, `97/98` tokens) and
 - `U_L04` pos 4 to 9 (`4 002 04`): solid baseline dot `0` before `4`; read: `درم` (vernacular `درهم`); checked: image, decode, transcription (`U_L04_dirham_10x.jpg`).
 - `U_L07` pos 6 (`8`): single N-shaped `8` matching `L_ING2` pos 1; read: `ح` (`وحد`); checked: image, decode, transcription (`U_L07_vs_L_ING2_ha_20x.jpg`).
 - `L_ING1` glyphs `g1, g4, g6` (`?`): low-contrast/faint top strokes above bottom loops; read: `?` (unread); checked: image, decode, transcription (`L_ING1_7glyphs_20x.jpg`).
+
+## Maintainer review (8 Dec 2026, round 23)
+- Checked f. 1a on the Wellcome IIIF image: the upper block is a column of Eastern Arabic-Indic numerals in which tens and hundreds carry one or two zeros (Arabic zero is a dot), so the dots are the zeros of the abjad value; the decode reads as an Arabic recipe (درهم repeated, وتلقم العبد بالقمر وتسحقهم جميعا). The second lower run حصلبان is the attested ḥaṣā lubān (rosemary).
+- Method: the standard abjad table is a public key not tied to this page and was applied unchanged, so the method is *read after matching with key from external sources*, not key recovered from ciphertext-only; the `key recovered` contribution was dropped. The 33-parameter `_validate.py` run is moot for a fixed table (no parameter was fitted).
+- Extent: the read bar counts words, 20 of 25 cipher words (0.80, read in part); the token figure (107 of 111, 0.964) is a sign count and does not decide the class.
+- Not finished: the blot and the three faint signs in the first lower run are blocked (illegible), but نت, رزيقم and كوزوت are decoded letters whose words are unidentified; that is workable, so the target stays in progress. If a specialist or lexicon search finds no identification, they can be closed as unidentified words and the target written up as read in part.
+- Prior art: Serikoff's printed catalogue (Brill 2005) is still not opened; the Fihrist/WAMCP record says only "recipes and a cryptogram".
