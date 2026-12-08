@@ -65,6 +65,76 @@
     "notes": "Blind transcription frozen and RFC 3161 stamped before any decoding (verification/MANIFEST_v2.sha256); not corrected afterwards. Doubtful sign pairs are listed in NOTES.md, Remaining gaps."
    },
    "read": "read in part"
+  },
+  {
+   "id": "A-1675-03-09",
+   "shelfmark": "AHN, Diversos-Colecciones, 155, N.13, PARES 3688100, frames 33-43 (cipher on 34-43)",
+   "date": "9 March 1675",
+   "year": 1675,
+   "country": "Spain",
+   "route": "Brussels -> Vienna (Ronquillo to Balbases)",
+   "language": "Spanish",
+   "pages": 11,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the letter (catalogue vetting, 6 Dec 2026, and the contributor's search)."
+   },
+   "length": {
+    "tokens": 4581,
+    "distinct": 197,
+    "unit": "mixed",
+    "measured": true,
+    "file": "contributor_vandergalien_4027/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Craig Vander Galien's edition: Gemini transcription and glyph atlas from the PARES images, contested signs settled by an atlas-calibrated blind Gemini glyph pass; no person checked every sign.",
+    "image_quality": "fair",
+    "notes": "238 cipher lines; 15 '?' holes and 64 tentative ('likely') glyph calls listed in TRANSCRIPTION_DOUBTS.md."
+   },
+   "read": "read in part",
+   "places": {
+    "from": "Brussels",
+    "to": "Vienna"
+   }
+  },
+  {
+   "id": "A-1675-06-21",
+   "shelfmark": "AHN, Diversos-Colecciones, 50, N.2, PARES 3528993, frames 140-144 (cipher on 141-144)",
+   "date": "21 June 1675",
+   "year": 1675,
+   "country": "Spain",
+   "route": "London -> Vienna (Ronquillo to Balbases)",
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the letter (catalogue vetting, 6 Dec 2026, and the contributor's search)."
+   },
+   "length": {
+    "tokens": 1310,
+    "distinct": 153,
+    "unit": "mixed",
+    "measured": true,
+    "file": "contributor_vandergalien_4028/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Craig Vander Galien's edition: Gemini transcription and glyph atlas from the PARES images, contested signs settled by an atlas-calibrated blind Gemini glyph pass; no person checked every sign.",
+    "image_quality": "fair",
+    "notes": "About 74 cipher lines in several blocks; doubtful signs in TRANSCRIPTION_DOUBTS.md."
+   },
+   "read": "read in part",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   }
   }
  ],
  "system": {
@@ -202,6 +272,31 @@
    "kind": "literature search",
    "what": "Integration review: the sweep of 6 Dec 2026 (research/sweep_2026-12-06_pares_ronquillo) reports a clear extract of the 6 April letter at 3688100 images 92-97. Not opened; the reading was not checked against it. Strict recount: 27 words supplied from key_additions.tsv moved from sure to holes (0.782 to 0.738).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Craig Vander Galien (issues #1479, #1480): System A key rebuilt from five deciphered siblings, the Hamburg glosses of 1 Jan 1675 (3528993 f.10-13) and the clear copies or extracts of 16 Feb (3528993 f.49-50 against 56-57), 25 March (3688100 f.63 against 70-71), 6 April (3688100 f.88-91 against 92-97) and 13 April (3528993 f.84-85 against 98). Layer A frozen (SHA-256 847e30d7...), Layer B = 15 values attested in the siblings, plus three rules (TT repeats the sign before it; 23 o for final a after go/em; 20 a for final o after 122). Target-inferred Layer C values not applied.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "9 March 1675 (catalogue 4027): first Gemini count 95.19% rejected on Codex review; a Claude adjudication proposed 95.49% after 347 sign corrections, a Codex blind check confirmed only part; an atlas-calibrated blind Gemini glyph pass on 270 contested sites (151 agreed, 104 disagreed, 15 unread) settled 1,832 of 2,018 cipher words (90.78%), 1,807 (89.54%) with tentative glyph calls as holes. 21 June 1675 (catalogue 4028): 92.47% proposed, settled at 524 of 584 (89.73%), 521 (89.21%) sure only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Integration review: layers A+B of each key.json applied to the transcription lines of decryption.txt (own script): 4027 4,532 of 4,581 tokens agree, 4028 1,298 of 1,310; every difference is a declared rule (TT, final 23, contextual go/em endings) or the null/phantom marks. Counted by the 19 Nov 2026 rule (tentative glyph identifications are probable words, so holes): 4027 1,807 of 2,018 (0.895), 4028 521 of 584 (0.892). Images not re-opened. Both read in part, under the bar, with 211 and 63 holes that are mostly sign doubts and word mismatches, not blocked from outside: target stays in progress.",
+   "result": "partial",
+   "technique": [
+    "other"
+   ]
   }
  ],
  "outcome": {
@@ -213,10 +308,10 @@
   ],
   "class": "read in part",
   "key": "partial",
-  "fraction_read": 0.738,
+  "fraction_read": 0.865,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "NOTES.md, Review recount: 451 sure words of 611 cipher words; the contributor's count in reading_1675-04-06_img88-89.md is 478 (0.782) and counted 27 words whose values come from key_additions.tsv (sense of this letter) as sure; 0.936 if the 94 doubtful words were granted",
+  "fraction_read_source": "Three letters, cipher words only, sure words only (8 Dec 2026): 6 April 1675 451 of 611 (review recount of 7 Dec 2026); 9 March 1675 1,807 of 2,018 (contributor_vandergalien_4027/count.json, sure_only); 21 June 1675 521 of 584 (contributor_vandergalien_4028/count.json, sure_only). 2,779 of 3,213 = 0.865. Before: 0.738 (6 April alone).",
   "codes_open": {
    "open": 33,
    "total": 143,
@@ -264,10 +359,20 @@
     "role": "new cipher with solution",
     "date": "2026-12-07",
     "note": "letters found on PARES (lead 4019, issue #1215); system A key from the glosses; partial reading of 6 April 1675 with two pre-registered held-out tests, both reported as failed"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "letters of 9 March 1675 (catalogue 4027, issue #1479) and 21 June 1675 (catalogue 4028, issue #1480): System A key rebuilt from five deciphered siblings, transcriptions, partial readings and English translations (editions github.com/CraigVG/ronquillo-1675-4027-cipher and -4028-cipher)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1479",
+    "date": "2026-12-08"
    }
   ],
   "provenance": "contributed",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "contributor_vandergalien_4027/key.json"
+  ],
   "texts": [
    {
     "doc": "A-1675-04-06",
@@ -289,6 +394,50 @@
      "independent": false,
      "date": "2026-12-07",
      "note": "Read as sentences against the English translation: four paragraphs of coherent Spanish on the rumoured repudiation of the Queen of England and the 1675 campaign plan, with every hole marked in place. Graded B, not A: 478 of 611 cipher words are sure (0.782), 94 are doubtful and 39 unread; the key is not validated (two pre-registered held-out tests missed their bars: verification/RESULT_v1.json char 0.757 < 0.85, RESULT_v2.json lex 0.440 < 0.45 and < 0.467); the transcription was not checked against the images by a person. The share read (0.782) counts the sure words only. Discussion of the two missed tests: https://github.com/dbourdeau/cyphersolver/issues/1215#issuecomment-7486658960 and https://github.com/dbourdeau/cyphersolver/issues/1215#issuecomment-7487008692. Grade given by the session that wrote the reading, not by an independent reader. No person has read it; the reviewer should record their own grade."
+    }
+   },
+   {
+    "doc": "A-1675-03-09",
+    "label": "Brussels, 9 March 1675 (catalogue 4027)",
+    "transcription": "contributor_vandergalien_4027/transcription.txt",
+    "decryption": "contributor_vandergalien_4027/decryption.txt",
+    "reading": "contributor_vandergalien_4027/reading_es.md",
+    "translation": "contributor_vandergalien_4027/translation_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.895,
+    "cipher_words": 2018,
+    "holes": 211,
+    "summary": "Ronquillo proposes to Balbases three allied armies for the 1675 campaign, in the Palatinate, between the Meuse and Moselle, and in Flanders (45,000 men), discusses the strongholds, the need for a defensible frontier in these provinces for a future peace, the Emperor's finances, Denmark, letters from Regensburg and the strain of the Messina crisis; the clear closing reports an enemy convoy to Charleroi.",
+    "note": "Contributor's edition (Craig Vander Galien). read_share by the 19 Nov 2026 rule: the contributor's sure-only count (count.json), tentative glyph calls as holes; his primary figure counts them as read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (integration review, 8 Dec 2026)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "Sampled paragraphs of reading_es.md read against decryption.txt and translation_en.md: coherent diplomatic Spanish between frequent marked holes ([... Hnnnn: signs], one word each); B because holes fall in most sentences."
+    }
+   },
+   {
+    "doc": "A-1675-06-21",
+    "label": "London, 21 June 1675 (catalogue 4028)",
+    "transcription": "contributor_vandergalien_4028/transcription.txt",
+    "decryption": "contributor_vandergalien_4028/decryption.txt",
+    "reading": "contributor_vandergalien_4028/reading_es.md",
+    "translation": "contributor_vandergalien_4028/translation_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.892,
+    "cipher_words": 584,
+    "holes": 63,
+    "summary": "From London Ronquillo writes of the siege of Limburg, the death of the English ambassador Lockhart after a convoy was refused at Compiègne, English parliamentary politics and the prospect of a peace mediation.",
+    "note": "Contributor's edition (Craig Vander Galien). read_share by the 19 Nov 2026 rule: the contributor's sure-only count (count.json), tentative glyph calls as holes; his primary figure counts them as read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (integration review, 8 Dec 2026)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "Sampled paragraphs of reading_es.md read against decryption.txt and translation_en.md: coherent diplomatic Spanish between frequent marked holes ([... Hnnnn: signs], one word each); B because holes fall in most sentences."
     }
    }
   ]

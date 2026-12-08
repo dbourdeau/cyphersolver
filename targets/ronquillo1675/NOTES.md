@@ -9,7 +9,7 @@ December 1675) is not touched.
 **Status in one line: a probable key that reads one letter in part; two pre-registered held-out tests missed their
 bars; nothing here is claimed as solved.**
 
-Status: in progress (integration review, 7 Dec 2026: read in part, 451 of 611 words sure = 0.738 by the strict count
+Status: in progress (8 Dec 2026: two more system A letters added from issues #1479 and #1480 by Craig Vander Galien, 9 March 1675 at 1,807 of 2,018 and 21 June 1675 at 521 of 584 cipher words sure, both under the bar; three letters together 2,779 of 3,213 = 0.865. Integration review, 7 Dec 2026: read in part, 451 of 611 words sure = 0.738 by the strict count
 below, under the 95% read bar; no write-up yet. Three escalation steps are open and one of them can close most of the
 holes: the sweep of 6 Dec 2026 reports a clear contemporary copy of this letter on PARES 3688100 images 92-97. Lead 4019
 points to this folder.)
@@ -77,6 +77,49 @@ he then sets out a second plan for the 1675 campaign sent to The Hague: troops o
 Westphalian circle joined to the Duke of [?Lorraine] for a diversion through Champagne, and a second body of 10 to 11
 thousand men of the allies for the Duke of Villahermosa.
 
+## Letters of 9 March and 21 June 1675 (catalogue 4027, 4028; issues #1479, #1480)
+
+From issues #1479 and #1480 by Craig Vander Galien (CraigVG), 8 Dec 2026; filed and reviewed here the same day. His
+two editions are in `contributor_vandergalien_4027/` and `contributor_vandergalien_4028/` as sent (CC BY 4.0;
+github.com/CraigVG/ronquillo-1675-4027-cipher and -4028-cipher, Zenodo 10.5281/zenodo.24965257 and the 4028 record):
+transcription, literal decryption, key, word ledger (one row per cipher word), Spanish partial reading, English
+translation, sign doubts, sources. `ciphertext.txt` in each is the cipher tokens without line labels (derived here).
+
+| letter | shelfmark | cipher words | contributor (A+B) | sure only (this folder) |
+|---|---|---|---|---|
+| Brussels, 9 March 1675 (4027) | AHN Diversos-Colecciones 155, N.13, PARES 3688100 f.33-43 | 2,018 | 1,832 (90.78%) | 1,807 (89.54%) |
+| London, 21 June 1675 (4028) | AHN Diversos-Colecciones 50, N.2, PARES 3528993 f.140-144 | 584 | 524 (89.73%) | 521 (89.21%) |
+
+**Key.** A system A key rebuilt from five deciphered siblings, not only the Hamburg gloss: Hamburg 1 Jan 1675
+(3528993 f.10-13, marginal gloss), Brussels 16 Feb (3528993 f.49-50 against the clear copy 56-57), 25 March (3688100
+f.63 against 70-71), 6 April (3688100 f.88-91 against the clear extract 92-97) and 13 April (3528993 f.84-85 against
+98). Layer A is frozen (SHA-256 847e30d7...), Layer B holds 15 values attested in those siblings, and three rules
+are declared (TT repeats the preceding sign; 23 gives o for a final a after go or em; 20 gives a for a final o after
+122). Values inferred from the target letters (Layer C) are neither applied nor counted. Several of the values this
+folder's `key_additions.tsv` proposed from sense (19_ duque, 20_ forma) are in Layer A, now from the siblings. So
+the clear counterparts this folder's escalation lists (6 April 92-97, 25 March 70-71, 16 Feb 56-57, 13 April 98) were
+opened by the contributor as key sources; the 6 April reading of this folder has not been re-done with them.
+
+**Count.** The word ledgers count a word read only when the aligned A+B output agrees with it, with no unassigned
+letter and no unknown code; conjectures, repairs, mismatches, unvalued codes and doubtful signs are holes. The
+contributor's primary figure counts tentative ("likely") glyph calls as read; by the 19 Nov 2026 rule they are
+probable and counted as holes, so this folder uses his sure-only figures. Both letters are read in part. The history
+of the 4027 figure (95.19% Gemini, rejected; 95.49% after 347 Claude sign corrections, only partly confirmed by a
+blind Codex check; 90.78% after a blind atlas-calibrated Gemini glyph pass over 270 contested sites) is in the issue
+and the edition README. No registered held-out test covers this key; the contributor claims none.
+
+**Integration review (8 Dec 2026).** Layers A+B of each `key.json` applied to the transcription lines of
+`decryption.txt` (own script, rules not applied): 4027 4,532 of 4,581 tokens agree, 4028 1,298 of 1,310; every
+difference is one of the declared rules (TT, final 23, the contextual endings of go and em) or a null or phantom
+mark. The word ledgers were not recounted word by word; the sure-only totals are the contributor's. Images not
+re-opened. Prior art: the contributor's searches (catalogue, issues and PRs, Cryptiana, DECODE metadata, indexed
+editions; CODOIN not volume by volume) found no earlier reading of either letter; the catalogue vetting says the same.
+
+**Why still in progress.** 211 and 63 holes, mostly doubtful signs on the 1,100-pixel PARES images and words whose
+A+B output does not match (151 and 27 "MISMATCH" words in the sure-only count), plus 18 and 11 unvalued codes. They are workable with
+better images, a check of the mismatches against the key, and the code values the clear copies of the other letters
+can give; they are not blocked from outside. So no write-up yet.
+
 ## A clear copy of this letter is reported (found after the reading)
 
 The profile first said "no decipherment with the letter". The PARES sweep of 6 Dec 2026
@@ -104,14 +147,18 @@ None of this was transcribed here.
 - **69**: lu in the key, nu wanted by *numero*, *nuestra*, *insinua*.
 - **Prior editions.** No printed edition of these letters was found (Rodríguez Villa 1874 covers the Polish mission
   of 1674); CODOIN was not searched volume by volume.
-- Images 90-91 (end of the letter) and the other system A letters (9 March, catalogue 4027; 21 June, 4028) are not
-  transcribed.
+- Images 90-91 (end of the 6 April letter) are not transcribed.
+- 9 March 1675 (4027): 211 holes of 2,018 cipher words (151 mismatched words, 25 of them from tentative glyph calls; 18
+  unvalued codes; 29 doubtful signs; 13 probable or emended); 21 June 1675 (4028): 63 of 584. Workable: better images, a check of
+  each mismatch against the key, code values from the clear copies (contributor_vandergalien_*/TRANSCRIPTION_DOUBTS.md,
+  words.tsv).
 
 ## Escalation
 
-- [ ] siblings: clear counterparts reported by the sweep and not opened: 3688100 images 92-97 (6 April), 70-79 (25
-  March), 31-32 (23 February); 3528993 images 56-62 (16 February), 98-103 (13 April), 108-109 (4 May). Not
-  transcribed: the letters of 9 March (catalogue 4027) and 21 June (4028), and images 90-91 of this letter
+- [ ] siblings: the clear counterparts of 16 Feb, 25 March, 6 April and 13 April were used by Craig Vander Galien as key
+  sources for the 9 March and 21 June letters (transcribed, 8 Dec 2026, both read in part); still not used to re-read
+  the 6 April letter of this folder; 23 February (3688100 f.31-32) and 4 May (3528993 f.108-109) not opened; images
+  90-91 of the 6 April letter not transcribed
 - [ ] clear-pages: images 92-97 are reported as the clear extract of this letter; not transcribed, so the 133 holes were
   not checked against it
 - [x] known-keys: Balbases 1677 key with the ronquillo1676 additions scores 0.06-0.14 on the Hamburg gloss, below its
