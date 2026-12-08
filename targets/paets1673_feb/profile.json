@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target": "paets1673_feb",
+  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 1-2 February 1673: unglossed numeric cipher passages (Nationaal Archief 3.01.18 inv. 385, catalogue 4332)",
+  "documents": [
+    {
+      "id": "1673-02-01",
+      "read": "read in part",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0029 right, 0030 left, 0030 right, 0031 left, 0031 right; catalogue 4332",
+      "date": "1673-02-01",
+      "year": 1673,
+      "country": "Netherlands",
+      "route": "Adriaan Paets (Dutch ambassador, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+      "places": {
+        "from": "Madrid",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 5,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Scans 0029R-0031R carry no contemporary decipherment. A duplicate of the final closing paragraph on scan 0027L carries contemporary interlinear glosses confirming Alphabet 3 and three 3-digit codes (137, 194, 255).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 711,
+        "distinct": 57,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1673-02-01.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0029, 0030, 0031 (2000 px high-resolution crops)",
+        "image_quality": "good",
+        "notes": "112 numeric runs in transcription_1673-02-01.txt (711 code groups, counted by the maintainer from the file; the contributor's VERIFY.md counts 114 runs, including a catchword at the foot of 0030R that the transcription does not carry). Blind second pass by a separate AI session on 7 fresh crops (VERIFY.md). One 3-digit disagreement (136 vs 156 at 30L-23) and 8 encipherer slips are in NOTES.md. No human has checked the scans."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Three monoalphabetic numeric letter alphabets, used in turn by section (Alphabet 1: 10-32, shifted; Alphabet 2: 33-55, forward; Alphabet 3: 56-77, reversed; Alphabet 1 not tested in this folder), plus 3-digit nomenclator codes (136-404). No homophones within a section.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "commas"
+    },
+    "distinct_symbols": 57,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names",
+        "titles",
+        "places",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "The same 3-alphabet numeric system reads Adriaan Paets's other 1673 despatches in NL-HaNA 3.01.18 inv. 385 (e.g., 1 March 1673, catalogue 4333)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "No contemporary decipherment on scans 0029R-0031R; duplicate of final paragraph on scan 0027L glosses 137, 194, 255 and four Alphabet 3 words. No printed edition found.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "crib",
+    "human_role": "minimumnz (contributor) directed the AI sessions that recovered the 3-alphabet key from ciphertext, transcribed scans 0029R-0031R, ran the blind verification pass, and produced the Dutch reading and English translation.",
+    "tools": [
+      "decode.py (deterministic key application)",
+      "Nationaal Archief IIIF crops"
+    ],
+    "models": [
+      "OpenAI Codex (independent blind second transcription and verification pass)"
+    ],
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-08"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Downloaded Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0027 through 0031 at 2000 px.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "crib",
+      "what": "Recovered all three monoalphabetic letter ranges (10-32 shifted, 33-55 forward, 56-77 reversed) from ciphertext structure and confirmed Alphabet 3 plus codes 137, 194, 255 against the glossed duplicate paragraph on scan 0027L.",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Transcribed the numeric cipher runs on scans 0029R-0031R (112 runs, 711 code groups per the file) and ran decode.py.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Blind second transcription and verification by a separate AI session (OpenAI Codex, same contributor) on 7 fresh crops (VERIFY.md): it reports all runs reproduced (114 by its count; the transcription file has 112) with agreement on the Dutch/Latin words, and contextual proposals for the nomenclator codes.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "reading",
+      "what": "Maintainer recount of the read share from the reading, word by word: 143 cipher words (unspaced runs split into the words the reading shows), 38 holes (30 unglossed 3-digit code occurrences and 8 words with an encipherer slip or an emended letter) = 0.734. The contributor's figure was 87 of 125 (0.696); the hole count is the same, the word count differs by segmentation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Alphabets 2 and 3 rebuilt from the ciphertext with the clear Dutch around it; Alphabet 3 and codes 137, 194, 255 confirmed by the contemporary glosses on the duplicate paragraph on scan 0027L (a glossed copy in the same file). Alphabet 1 (10-32) is claimed but untested here: no run in the transcription uses it.",
+    "first_break": true,
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "key recovery, transcription of scans 0029R-0031R, Dutch reading, English translation, and a second AI verification pass",
+        "date": "2026-12-08",
+        "source": "https://github.com/minimumnz",
+        "published": false
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1673-02-01",
+        "label": "1-2 February 1673, scans 0029R-0031R (112 cipher runs)",
+        "transcription": "transcription_1673-02-01.txt",
+        "decryption": "decryption_1673-02-01.txt",
+        "reading": "reading_1673-02-01.md",
+        "translation": "translation_1673-02-01.md",
+        "language": "nl",
+        "state": "read in part",
+        "summary": "Paets refutes the English ambassador's claim that Charles II must enforce the Treaty of Aachen for Louis XIV, then quotes Queen Regent Mariana's 2 Feb 1673 reply refusing an open unilateral rupture while revealing Spain has offered to follow the Emperor's banners and finalized entry terms at Vienna.",
+        "read_share": 0.734,
+        "cipher_words": 143,
+        "holes": 38,
+        "note": "143 cipher words, counted by hand from the reading (unspaced runs split into the words they show; a nomenclator code is one word). Holes: 30 occurrences of 12 unglossed 3-digit codes and 8 words with an encipherer slip or an emended letter (geport, m[y]n, g[a]randeurs, com[p]agnon, ve[r]cla[r]in[ge], interpretatie, as[s]is[t]eren, bannier[en]). The reading does not mark cipher words apart from the clear Dutch around them; the figure counts cipher words only.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 7 Dec 2026)",
+          "date": "2026-12-07",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model). The Queen Regent's reply and the postscript read as full Dutch sentences; the 0030L passage on the English ambassador reads as sentences but with half its content words (names and treaty terms) as code holes, which stay unread."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue 4332 (NL-HaNA 3.01.18 inv. 385). Held as in progress: opening pages 0027R-0029L (Alphabet 1) are not transcribed.",
+    "fraction_read": 0.734,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_1673-02-01.md: 105 of 143 cipher words read as sense (38 holes: 30 unglossed code occurrences, 8 slip or emended words); maintainer recount 7 Dec 2026",
+    "gaps": [
+      {
+        "item": "12 unglossed 3-digit nomenclator codes (30 occurrences): 136/156, 209, 254, 307, 308, 322, 323, 371, 390, 394, 396, 404",
+        "blocker": "open-codes",
+        "detail": "strongly constrained by context (VERIFY.md), no codebook or gloss; probable values stay holes"
+      },
+      {
+        "item": "scans 0027R, 0028L, 0028R and 0029L (opening pages of the despatch, Alphabet 1)",
+        "blocker": "not-attempted",
+        "detail": "not transcribed; the contributor reserves them for a follow-up"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+ "schema_version": 1,
+ "target": "mabeyn1901",
+ "title": "Mabeyn-i Humayun to Yemen / 7th Army, System A: 12 telegrams in five-digit Base-9 code groups (Dec 1898 - Oct 1902, Koc University HPBK; catalogue 2647)",
+ "documents": [
+  {
+   "id": "hpbk-system-a",
+   "read": "read in part",
+   "shelfmark": "Koc University HPBK 542, 551, 560, 563, 565, 568, 569, 579, 581, 600, 656, 660 (12 sheets)",
+   "date": "Dec 1898 - Oct 1902 (565 and 581 undated)",
+   "year": 1901,
+   "country": "Ottoman Empire",
+   "route": "Istanbul (Yildiz) -> Sanaa (Yemen vilayet / 7th Army)",
+   "places": {
+    "from": "Istanbul",
+    "to": "Sanaa"
+   },
+   "language": "Ottoman Turkish",
+   "pages": 12,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary receiving clerk's interlinear Ottoman Turkish glosses on 9 of 12 sheets (660, 563, 569 bare); no printed edition or key book found.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 591,
+    "distinct": 382,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_human.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Native IIIF scans (2014x3384 to 2098x3492 px; frames.tsv)",
+    "corrections": 300,
+    "image_quality": "good",
+    "notes": "Blind v1 transcription (591 tokens) frozen via RFC 3161 before Holdout slicing; Stage-08 Base-9 v2 updated 216/591 tokens after impossiblebearclaw spotted the Ottoman rik'a 2/3/4 shift; Stage-09 full 12-sheet (591/591 groups) sign-by-sign human paleographic review by impossiblebearclaw applied 84 further digit corrections (transcription_human.txt, 0 occurrences of digit 0)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "Five-digit zero-free Base-9 (digits 1..9) 81-page x 729-entry (59,049-slot) Mabeyn codebook in two editions (Ed.1 forward alphabetical 1898-1901; Ed.2 reverse alphabetical 1901-1902) superencrypted by cyclic Base-9 planetary page shifts.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 382,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 269,
+   "kinds": [
+    "common words",
+    "word parts",
+    "phrases"
+   ],
+   "unread_groups": 181
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "none known",
+  "notes": "Pure cyclic Base-9 (mod 81) planetary shifts: Ed.1 HPBK 656 (-18), Ed.2 542/568 (+12), Ed.2 579/551/581 (+18). Human Base-9 edition: Ed.1 forward rho=+0.9255, Ed.2 OOS unseen Holdout rho=-0.8185 (p=0.0001), Training-only Base-9 Holdout 33/43 (76.7%), z=10.64. Untouched pre-registered v1: 27/34 (79.4%), z=7.68, 0/9,999. Complete human Class-A edition: 269 anchored codes, 410/591 (69.4%)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Checked Cyphersolver targets/, SOLVED_CATALOGUE.md, GitHub Issues/PRs (0 hits), and Ottoman cryptography literature; no prior key or reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Operator impossiblebearclaw orchestrated the workflow, identified the Ottoman rik'a 2/3/4 numeral shift and true Base-9 (81x729) architecture, and completed a full 12-sheet (591/591 groups) sign-by-sign human paleographic review against all native scans (84 corrections -> transcription_human.txt); Google Gemini performed initial blind v1 transcription, v2 Base-9 re-transcription, RFC 3161 pre-registration, and statistical validation.",
+  "tools": [
+   "Official tools/holdout freeze.py, measure.py (9,999 shuffled controls, RFC 3161), and check.py",
+   "17,902-word external Ottoman Turkish lexicon (Wikisource + Wiktionary)",
+   "Standalone verify_2647.py"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "Acquired all 12 native IIIF scans (>=2014x3384 px) and locked Training (8 sheets) vs Quarantined Holdout (4 sheets) split.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Two-pass high-zoom transcription of 8 Training sheets (383 groups, 96.87% digit agreement), confirming strict 8-digit octal alphabet {1,2,4,5,6,7,8,9}.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis",
+    "statistical test"
+   ],
+   "what": "Ruled out ITU re-chunked System B; proved two 64-page x 512-entry octal codebook editions (Ed.1 forward rho=+0.8030, Ed.2 reverse rho=-0.6764) with planetary page superencipherment (Ed.1 first-digit bijection; Ed.2 cyclic Delta_p2 mod 64).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "what": "RFC 3161 pre-registered blind Holdout (4 sheets, 208 tokens): blind ciphertext-only shift recovery succeeded on all 4 sheets; tools/holdout/measure.py (9,999 controls) gave 27/34 (79.4%) in-vocabulary precision and 0.1317 overall (z=7.68, p=0.0001, 0/9,999 controls at or above); tools/holdout/check.py result: valid.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "key-structure hypothesis"
+   ],
+   "what": "Stage 07 out-of-sample Edition 2 reverse-alphabetical rank test on n=92 unseen Holdout OOV codes: Spearman rho=-0.8145, Kendall tau=-0.7176, 9,999-permutation p=0.0001 (0/9,999); combined Ed.2 n=119, rho=-0.7898. Expanded Class-A codebook to 277 anchored codes (402/591 = 68.0%) while preserving frozen v1 trail.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Stage 08 human-spotted Ottoman rik'a 2/3/4 correction by impossiblebearclaw -> strict zero-insertion transcription_v2.txt (216/591 raw tokens updated, 0 zeros, all 9 digits 1..9 present) and pure Base-9 (81x729) unification (-18 on 656, +12 on 542/568, +18 on 579/551/581): Ed.1 rho=+0.9078, Ed.2 OOS Holdout rho=-0.8166 (p=0.0001), Base-9 Holdout precision 34/38 (89.5%), z=10.3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Stage 09 full 12-sheet (591/591 groups) sign-by-sign human paleographic review by impossiblebearclaw (84 digit fixes -> transcription_human.txt, 0 zeros): Ed.1 forward rho=+0.9255, Ed.2 OOS unseen Holdout rho=-0.8185 (p=0.0001), Base-9 Holdout precision 33/43 (76.7%), z=10.64, Class-A decode 410/591 (69.4%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review of PR 1450: checked holdout RESULT_v1.json (verdict NOT VALIDATED, score 0.1317 < bar 0.1922), key.tsv provenance (147 codes from holdout sheets, 252 single-occurrence anchors), coverage composition; set status in progress and recorded gaps, escalation and doubts.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Recovered canonical zero-free Base-9 codebook entries and cyclic planetary page-shift laws from 8 Training sheets, validated blind on 4 Quarantined Holdout sheets, and verified sign-by-sign across all 12 sheets by impossiblebearclaw. Maintainer review: only the frozen v1 test is held-out (verdict NOT VALIDATED against its own bar, z=7.68 vs shuffled controls); the Base-9 key and its figures are post-hoc, 252 of 410 decoded tokens rest on single-occurrence codes and 151 are 1-2 letter particles.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "word_audit.tsv (human-verified Base-9 Class-A key.tsv applied deterministically to transcription_human.txt; AI v2 398/591 in word_audit_v2.tsv; frozen v1 238/591 in word_audit_v1.tsv)",
+  "fraction_read_unit": "tokens",
+  "fraction_read": 0.6937,
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-07",
+   "verdict": "not applicable",
+   "notes": "No Ottoman Turkish character n-gram model in lang/models.json; validated via official tools/holdout/measure.py (9,999 shuffled controls, z=7.68, p=0.0001, RFC 3161)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "date": "2026-12-07",
+    "note": "Identified Ottoman rik'a 2/3/4 shift and completed full 12-sheet (591/591 groups, 84 corrections) sign-by-sign human paleographic review (transcription_human.txt)."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "SIGN-MAP.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "hpbk-system-a",
+    "transcription": "transcription_human.txt",
+    "decryption": "decode_human.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ota",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 591,
+    "holes": 181,
+    "read_share": 0.6937,
+    "summary": "Twelve Ottoman imperial palace-to-Yemen telegrams (1898-1902) in a five-digit zero-free Base-9 codebook with cyclic planetary page superencipherment.",
+    "reading_review": {
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "grade": "A",
+     "by": "impossiblebearclaw (with Google Gemini)",
+     "date": "2026-12-07",
+     "note": "Full 12-sheet (591/591 groups) sign-by-sign human paleographic verification against all native HPBK scans (transcription_human.txt)."
+    }
+   }
+  ],
+  "notes": "Human-verified Base-9 Class-A edition (269 anchored codes, 410/591 = 69.4%) applied deterministically to transcription_human.txt; AI v2 (398/591) and frozen pre-holdout v1 (238/591, blind Holdout 27/34 = 79.4%, z=7.68, 0/9,999) preserved intact.",
+  "human_check": {
+   "date": "2026-12-07",
+   "by": "impossiblebearclaw",
+   "passage": "All 12 telegram scans (HPBK 542, 551, 560, 563, 565, 568, 569, 579, 581, 600, 656, 660; all 591 five-digit groups)",
+   "result": "corrected",
+   "note": "Full 12-sheet sign-by-sign human paleographic review applying 84 digit corrections over Base-9 v2 (transcription_human.txt, v2_to_human_diff.tsv), resolving 4 gloss separations (69292=فر, E2_15562=نه, E2_36964=سبب, E2_58531=دفع) and documenting 3 clerk self-overwrites."
+  },
+  "gaps": [
+   {
+    "item": "181 of 591 code groups unread (word_audit.tsv status hole)",
+    "blocker": "open-codes",
+    "detail": "no gloss beside them"
+   },
+   {
+    "item": "6 codes open in key.tsv",
+    "blocker": "open-codes",
+    "detail": "conflicting glosses"
+   },
+   {
+    "item": "HPBK 660, 563, 569 bare Edition 1 sheets",
+    "blocker": "open-codes",
+    "detail": "no interlinear gloss; key from other sheets only"
+   }
+  ],
+  "codes_open": {
+   "open": 187,
+   "total": 591,
+   "tokens_open": 181
+  }
+ }
+}
