@@ -1,0 +1,80 @@
+[
+  {
+    "year": 1688,
+    "date": "1/11 October 1688",
+    "title": "Eberhard Danckelmann to William Bentinck, Cologne, 1/11 October 1688 (nine residual groups)",
+    "correspondents": "Eberhard Christoph Balthasar von Danckelmann to William Bentinck, later first Earl of Portland",
+    "place": "Cologne to William Bentinck",
+    "language": "French",
+    "region": "Low Countries",
+    "period": "1651-1700",
+    "shelfmark": "University of Nottingham, Portland (Welbeck) Collection, Pw A 351/1-2",
+    "folio_note": "Two folios in the original. Japikse, first series vol. II (RGP KS 24), no. 133, pp. 141–142. Residue on p. 141 n. 2.",
+    "cls": "A",
+    "status": "Japikse prints nine exact figures omitted by the contemporary decipherment. The main text has a reading. The meaning and function of the nine groups remain open.",
+    "why": "The surviving groups fall within Denmark's response to the Prince of Orange, directly before the sentence on the duke of Holstein-Gottorp.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "score_note": "The exact nine distinct groups and clear surrounding text are online. A same-system key or surviving adjacent aligned figures would be needed to settle their meaning or function.",
+    "verify": "Collate the original and deciphered copy, then align other Danckelmann/Ham cipher letters with Japikse's parallel readings. Confirm whether the period decipherer omitted cipher plaintext or excluded an incidental cipher string.",
+    "source": "N. Japikse, Correspondentie van Willem III en van Hans Willem Bentinck, first series, vol. II, no. 133 (RGP Kleine Serie 24, 1928), pp. 141–142. Public Huygens Institute print facsimile.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "The edition gives the exact nine figures in a footnote. The original cipher sheet and separate deciphered copy were not visually collated.",
+    "links": [
+      {
+        "label": "Japikse p. 141 with the exact nine figures in note 2",
+        "href": "https://resources.huygens.knaw.nl/retroapp/service_willemiii/willemiii_1_2/images/willemIII_deel1_2egedeelte_ks24_0141.jpg?size=1200x"
+      },
+      {
+        "label": "Japikse p. 142 with continuation and next separate letter",
+        "href": "https://resources.huygens.knaw.nl/retroapp/service_willemiii/willemiii_1_2/images/willemIII_deel1_2egedeelte_ks24_0142.jpg?size=1200x"
+      },
+      {
+        "label": "University of Nottingham manuscript item Pw A 351",
+        "href": "https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F351&src=CalmView.Catalog"
+      },
+      {
+        "label": "University of Nottingham separate preceding cipher letter Pw A 350",
+        "href": "https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F350&src=CalmView.Catalog"
+      },
+      {
+        "label": "Huygens edition scope and identification",
+        "href": "https://www.huygens.knaw.nl/resources/correspondentie-van-willem-iii-en-van-hans-willem-bentinck-1656-1702/"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://resources.huygens.knaw.nl/retroapp/service_willemiii/willemiii_1_2/images/willemIII_deel1_2egedeelte_ks24_0141.jpg?size=1200x",
+        "extent": "Visually confirmed the exact footnote and complete printed letter, pp. 141–142. The record covers only the nine-group residue recorded in note 2.",
+        "cipher": "After the words 'elle souhaittoit en échange et espéroit mesme que', Japikse p. 141 n. 2 records 640 809 167 290 851 199 781 209 838. The printed continuation starts 'dans l'affaire de Duc de Holst. Gottorff'. Japikse says the figures were left aside in the decipherment and could be dispensed with. The normalized string SHA-256 is 42d0bfcf3c519bab34a6d4c95ef66c6da8299f93a66bdcb9255a82c27d6a2fa8."
+      },
+      "prior_art": {
+        "decode": "The local known-term check found no exact Pw A 351, Danckelmann or 640 809 167 match. Targeted public DECODE index search did not identify this manuscript.",
+        "tomokiyo": "Exact dated sender, addressee and three-digit group searches did not return an applicable key or reading.",
+        "lasry": "No exact treatment surfaced in public searches for the shelfmark or the nine-number sequence.",
+        "edition": "Japikse no. 133 follows a deciphered copy but prints the nine omitted figures separately. Nottingham's item summary is based on Japikse. The nearby distinct no. 132, Pw A 350, follows another deciphered copy for a different date and text. A full alternative reading including the omitted figures was not found.",
+        "literature": "The author and date are exact in the edition and Nottingham archive. Historical accounts of the negotiations and exact register searches supplied no confirmed reading of the omission. The editor considered it dispensable, so its substantive importance remains uncertain."
+      },
+      "key_check": "Danckelmann explicitly discusses receiving a cipher from Ham on KS24 p. 126. Japikse's published printed plaintext and partial glosses across the nearby Danckelmann/Ham group do not provide an alignment for the nine groups. Exact-group search in the Huygens edition yielded p. 141 alone. The collection's separately catalogued Johnston cipher keys are for a different correspondence. The applicable original table or aligned cipher originals were not accessible to test.",
+      "duplicates": "The previous Danckelmann dispatch, Pw A 350, has a different date and its own reading. The deciphered copy used by Japikse is a companion of this target, counted with it. The scoped candidate is the numerical passage absent from that decipherment.",
+      "searches": [
+        {
+          "query": "Huygens KS24 640 809 167 and ter zijde zijn gelaten",
+          "result": "The exact numerical run appears on p. 141 alone. The second result for the wording is editorial selection unrelated to cipher on p. 86."
+        },
+        {
+          "query": "Danckelmann Bentinck cipher key 11 October 1688 Pw A 351",
+          "result": "Exact archive inventory and scholarly edition describe the same letter and its main decipherment. No identified reading for the nine groups."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

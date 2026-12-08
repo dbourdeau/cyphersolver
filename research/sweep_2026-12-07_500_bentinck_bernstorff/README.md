@@ -1,0 +1,9 @@
+# Bernstorff to Bentinck, August and September 1688
+
+The Nottingham description for [Pw A 136](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F136&src=CalmView.Catalog) identifies coded locations of infantry, dragoons and cavalry in the letter of 14/24 August. The exact cipher groups and any manuscript glosses still need inspection.
+
+The different dispatch of the same date gives a possible rendezvous near Hoya and refers to an earlier letter. The report of 28 August gives a revised rendezvous date and recommends transit via Munster. These references may help align the encoded dispositions once scans are available. [Pw A 137](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F137&src=CalmView.Catalog) [Pw A 138](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F138&src=CalmView.Catalog)
+
+The 13 August letter announces a cipher. The 17 August letter says a cipher went by the previous post and is described as decoded. The key's applicability to Pw A 136 remains untested. The September letters are held pending manuscript inspection. Their descriptions each identify one isolated unresolved code value, 294 in Pw A 139 and 166 in Pw A 140. [Pw A 132](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F132&src=CalmView.Catalog) [Pw A 134](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F134&src=CalmView.Catalog) [Pw A 139](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F139&src=CalmView.Catalog) [Pw A 140](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F140&src=CalmView.Catalog)
+
+The full-edition OCR search for Bernstorff in Japikse produced four results, two in KS 23 and two in KS 28. None identified the dated original or a reading of the cipher. [Huygens edition](https://resources.huygens.knaw.nl/retroboeken/willemiii/)
