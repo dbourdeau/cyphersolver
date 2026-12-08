@@ -1,6 +1,6 @@
 # Zante committee notes of 1825-26 in an invented sign alphabet (Benaki Museum, acc. no. 1/26 to 1/31)
 
-Status: read in part; key partial and **not validated**. Two pre-registered tests on the lower part of 1/26 gave
+Status: in progress. Read in part; key partial and **not validated**. Two pre-registered tests on the lower part of 1/26 gave
 0.5929 and then 0.7015 against a bar of 0.80; a third pre-registered test found that 1/30 is written with another
 repertoire of signs, so the key does not apply to it and 1/30 is not read. Next step: a better transcription of the
 doubtful signs against the images, and a test on a piece by the same hand that has never been decoded (none is left
@@ -208,20 +208,17 @@ or by a person.
 - 1/27 l. 3 positions 1-2 (`S06? S20?`) - read: ις (εἰς); checked: image, decode. Pale. Unresolved.
 - 1/28 l. 2 positions 19-21 (S07, S02.hb, S40 of atypical shape) - read: none; checked: image, decode. Unresolved.
 - 1/28 l. 2 position 33 and l. 3 position 1 (S18) - read: none; checked: image, decode. No value.
-- 1/28 l. 2 position 35 (`??`) - read: none; cut by the edge.
+- 1/28 l. 2 position 35 (`??`) - read: none; checked: image, decode; cut by the edge.
 - 1/28 l. 4 positions 4-5 (`S40? S02?`) - read: [?Ἰανουαρίου]; checked: image, decode. Pale; order perhaps misread.
 - 1/28 l. 4 position 12 (S03, pale) - read: [?ὁ]; checked: image, decode.
-- 1/29 l. 2 position 19 (S09 followed by a dot, then S14) - read: [?Καλύβα]; the expected syllable is not on the image.
+- 1/29 l. 2 position 19 (S09 followed by a dot, then S14) - read: [?Καλύβα]; checked: image, decode; the expected syllable is not on the image.
 - 1/31 l. 1 position 4 (`S05?`) - read: [?Φεβρουαρίου]; checked: image, decode. A restart of the pen.
 - 1/31 l. 5 position 3 (S32 against bare S11) - read: ρ ([?Ἀπριλίου]); checked: image, decode. One occurrence.
-- 1/26 l. 1 position 27; l. 4 positions 26, 27, 32; l. 5 positions 25, 32; l. 7 position 33; l. 8 positions 20, 32;
-  l. 9 position 4; l. 10 position 27; l. 11 position 30 - stains or the truncated right edge; marked in the reading.
-- 1/26 l. 15-26 and verso: 24 tokens carry `?` and 2 are `??` in the blind transcription of test 2; not checked
-  further. The tokens S11.1a+1b, S11.ta+1b and S20.ta occur only there; they are not in `key.tsv` and take the value
+- stained or truncated signs (1/26 l. 1 position 27; l. 4 positions 26, 27, 32; l. 5 positions 25, 32; l. 7 position 33; l. 8 positions 20, 32; l. 9 position 4; l. 10 position 27; l. 11 position 30) - read: marked in the reading; checked: image, decode; stains or the truncated right edge.
+- `?` and `??` tokens (1/26 l. 15-26 and verso, blind transcription of test 2: 24 and 2) - read: by the decode where it gives a word, else unread; checked: image, decode; not checked further by a second pass or a person. The tokens S11.1a+1b, S11.ta+1b and S20.ta occur only there; they are not in `key.tsv` and take the value
   of their base shape.
-- Marks placed high above a sign when the line above carries a mark below: their attribution could not be decided by
-  program and was settled by eye, sign by sign.
-- About 25 of 967 training signs (2 to 3 %) are badly cut by the segmentation.
+- marks above or below (all pieces, where the line above carries a mark below) - read: attributed by eye, sign by sign; checked: image, decode; the program could not decide them.
+- badly cut signs (training pieces, about 25 of 967) - read: by the transcriber's shape call; checked: image, decode; the segmentation cut them, not the hand.
 
 ## Limits
 
@@ -242,15 +239,37 @@ or by a person.
 
 ## Remaining gaps
 
-- 1/30, recto and verso (about 1 570 to 1 590 signs, another hand, about nineteen recurrent shapes of its own mixed
-  with signs shared with the other pieces) - blocker: no-key-material; a frequency attack of its own has not been
-  tried.
+- 1/30, recto and verso (about 1 570 to 1 590 signs, another hand, about nineteen recurrent shapes of its own mixed with signs shared with the other pieces) - blocker: no-key-material; a frequency attack of its own has not been tried.
 - 1/26 l. 12-14 - blocker: not-attempted; never transcribed under the v3 inventory.
-- 1/26 l. 19, 21, 23, 24, the closing line 25 and the verso; 1/28 l. 2-3 - blocker: illegible; doubtful signs on
-  images of limited definition, and the sign S18 without a value.
-- Validation of the key - blocker: no-key-material; a fresh piece by the same hand is needed, or better images of
-  1/26.
+- 1/26 l. 19, 21, 23, 24, the closing line 25 and the verso; 1/28 l. 2-3 - blocker: illegible; doubtful signs on images of limited definition, and the sign S18 without a value.
+- Validation of the key - blocker: no-key-material; a fresh piece by the same hand is needed, or better images of 1/26.
 - The literature listed under "Not consulted", and a question to the museum - blocker: not-attempted.
+
+## Escalation
+
+- [x] siblings: the other pieces of the collection seen (Benaki 1/16, 1/17, 1/22, 1/25): none gives the Zante alphabet against a clear text; 1/22 is the society's letter-and-numeral alphabet, not this key.
+- [x] clear-pages: no clear copy of any piece is known; the museum's notices summarise contents only.
+- [x] known-keys: Rangos 1902 p. 266 and Benaki 1/22 tried; different systems.
+- [ ] print: Philimon (1834), Mexas (1937), Kandiloros, Protopsaltis, Zois, the Romas archive edition, Konomos (Ο Ερανιστής), Kargakos (2019), HistoCrypt 2025-2026 not consulted; the museum not asked.
+- [x] key-rebuild: key v1, v2, v3 rebuilt from the training pieces; v3 tested (0.7015, under the bar).
+- [ ] retry: settle the doubtful signs of 1/26 l. 15-26 against the enlarged image (a person), transcribe 1/26 l. 12-14, attack 1/30 on its own frequencies.
+
+## Maintainer review of PR #1482 (round 23, 8 Dec 2026)
+
+- Cherry-picked with its author kept. The twelve RFC 3161 tokens were re-read with `openssl ts -reply`: each imprint
+  matches the file it stamps, and the times are those given above (17:33:14 to 23:23:08 GMT, 7 Dec 2026); the
+  certificate chain was not verified. These are the contributor's own kit, not `tools/holdout`, and no freeze was
+  posted to the registry issue: timestamped notices, not registered held-out tests.
+- **Failures recorded as failures.** Test 1 (0.5929) and test 2 (0.7015) are under the bar of 0.80 fixed in advance:
+  the key is not validated. Test 4 found 1/30 in another repertoire (0.4902 of its signs outside the inventory): no
+  score, 1/30 unread. The bars were not moved and are not moved here.
+- The readings of 1/27, 1/28, 1/29, 1/31 and 1/26 l. 1-11 are of the pieces the key was fitted on: they measure the
+  fit. 1/28 (16 of 28 items unmarked, the middle clause unread) is re-classed "decoded, not read", as the author
+  suggested; the four others stay "read in part" (0.73 to 0.91, under the 95 % bar).
+- Status set to in progress: the literature (escalation "print"), 1/26 l. 12-14 and the frequency attack on 1/30 are
+  open and not blocked from outside.
+- Credit: the author's "new cipher with solution" is recorded as "new cipher" (with the transcription credit) while no
+  document is read and the key is not validated; the solution credit is for the write-up to decide.
 
 ## Files
 
