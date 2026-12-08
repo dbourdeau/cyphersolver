@@ -60,7 +60,7 @@
   <p class="kicker">Grosses Hauptquartier and Berlin &rarr; Stockholm &middot; five-figure groups &middot; 22&ndash;26 July 1918</p>
   <h1>Ludendorff to the attach&eacute; in Stockholm, July 1918</h1>
 <div class="parties"><figure class="party sender"><img src="portrait_erich-ludendorff.jpg" width="192" height="192" decoding="async" alt="Erich Ludendorff" title="Erich Ludendorff: Portrait. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Erich Ludendorff</figcaption></figure></div><!-- /parties -->
-  <p class="sub">Eight days after the Allied counter-attack on the Marne, Ludendorff sent Stockholm a very urgent five-part telegram. American diplomats copied it, and no decipherment of it has been found.</p>
+  <p class="sub">Eight days after the Allied counter-attack on the Marne, Ludendorff sent Stockholm a very urgent five-part telegram. American diplomats copied it. A contributor identified its cipher on 7 December 2026, and George Lasry published a partial reading; we have not read it ourselves.</p>
   <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-02">2 November 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#notsolved" title="not solved">not solved</a> &middot; Extent: text not obtained &middot; <a href="atlas.html#slug=ludendorff1918">On the map</a></p><!-- /outcome -->
 <div class="seal stuck" aria-hidden="true"><span>not solved</span></div>
@@ -72,9 +72,9 @@
 <dl>
   <dt>The telegrams</dt><dd>One &ldquo;Sehr dringend&rdquo; telegram in five parts from the Supreme Command to the military attach&eacute; in Stockholm, signed Ludendorff, 26 July 1918. With it, five Berlin telegrams to the legation and consulate-general of 22 and 26 July.</dd>
   <dt>Where</dt><dd>National Archives (US), RG 59, Decimal File 763.72, microfilm M367 rolls 141, 122 and 108. Catalogue item 656.</dd>
-  <dt>The cipher</dt><dd>Five-figure groups, flat in every column, with almost no repeats. The system is undetermined.</dd>
+  <dt>The cipher</dt><dd>Five-figure groups, flat in every column, with almost no repeats. For the Ludendorff telegram (w791) Craig Vander Galien identified a 22-column transposition over the SBi code book; the other five telegrams are undetermined.</dd>
   <dt>How it was tried</dt><dd>Tests for a reused additive at every offset, and every German code printed in Mendelsohn&rsquo;s 1937 study of MI-8&rsquo;s work. Nothing rises above chance.</dd>
-  <dt>Still open</dt><dd>All 328 groups. It needs the key, an MI-8 or Room 40 decode, or a clear copy.</dd>
+  <dt>Still open</dt><dd>The five Berlin telegrams (158 groups): they need a key, an MI-8 or Room 40 decode, or a clear copy. In w791 six groups are unassigned and eight words of Lasry&rsquo;s reading are marked uncertain; our replay holds 131 of 171 values on our own groups, under the 95% bar.</dd>
 </dl>
 </div>
 
@@ -103,6 +103,9 @@
 
 <h2 id="what-was-tried"><span class="num">03</span> What was tried</h2>
 <p>All six telegrams were tested against everything Mendelsohn prints from MI-8&rsquo;s work: 13040, 5950, 26040, the 18470 family and the Verkehrsbuch. They were tested plain, with a constant additive from &minus;999 to +999, and with slider no. 1 at all 1,000 settings. No setting rises above chance or gives sense. The study does not mention this traffic.</p>
+
+<h2 id="w791-sbi">w791: SBi, from outside</h2>
+<p>Craig Vander Galien (issue #1446) fitted a daily 22-column transposition (order 3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6) on parts 1 and 4 of w791, tested it on parts 2, 3 and 5, and identified the code as SBi. George Lasry&rsquo;s German reading is on WWI Ciphers: the operation was to inflict bloody losses and to reach a second aim; the first succeeded, the second did not, and the troops disengage the coming night. The replay on his repaired groups gives all 171 values. On our own 170 groups, 8 wire groups differ from his and 6 values are unassigned, so 131 of 171 values (76.6%) stand on groups we hold unchanged. The SBi values are Lasry&rsquo;s and were not checked against the code book here.</p>
 
 <h2 id="what-would-finish-it"><span class="num">04</span> What would finish it</h2>
 <p>The key, or the clear text. The telegram ends &ldquo;nr 34298 p roem 4&rdquo;, which looks like a registry reference [?], a place to start in the Supreme Command&rsquo;s files in the Bundesarchiv-Milit&auml;rarchiv at Freiburg, though much of the Prussian army archive burned in 1945. The Politisches Archiv in Berlin may hold a copy, and MI-8&rsquo;s files in RG 165 and RG 457 or Room 40&rsquo;s in TNA HW 7 may hold a decode. None of these is online.</p>
