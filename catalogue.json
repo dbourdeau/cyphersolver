@@ -84559,17 +84559,17 @@
    "needs_archive_scan": "yes",
    "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
    "year": 1570,
-   "date": "6 Oct 1570",
+   "date": "Sep/Oct 1570 (record note: sent 6 Sep 1570; record date field: 6 Oct 1570)",
    "language": "Italian",
    "region": "Italy",
    "period": "1560-1589",
-   "title": "Marcantonio Bragadin, letter from Famagusta with the text in Geheimschrift, 6 Oct 1570 (the year before the siege fell)",
+   "title": "Marcantonio Bragadin, letter from Famagusta with the text in Geheimschrift, Sep/Oct 1570 (the year before the siege fell)",
    "correspondents": "Marcantonio Bragadin (Venetian governor of Famagusta) -> unknown",
    "place": "Famagusta",
    "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Autogr. 4/6-1",
    "folio_note": "1 Brief mit Unterschrift (Brieftext in Geheimschrift), 1 Blatt, 2 Seiten; provenance Lombardisches Gubernium, Archiv der Republik Venedig, 1830",
    "cls": "B",
-   "status": "Not online (OeNB Primo, 15 Nov 2026; no Digitalisat). One page, body wholly in cipher, Bragadin, Famagusta, 6 Oct 1570; no solution noted. Short; Italian, Venetian cipher. Needs OeNB reproduction.",
+   "status": "Not online (OeNB Primo, 15 Nov 2026; no Digitalisat). One page, body wholly in cipher, Bragadin, Famagusta, 6 Sep 1570; no solution noted. Short; Italian, Venetian cipher. Needs OeNB reproduction. Date checked 8 Dec 2026 against the OeNB record (Alma SRU, AC14040063): 'Das Schreiben wurde in Famagusta am 6.9.1570 weggeschickt, kam in Candia an und von dort am 30.9.1570 wurde weitergeleitet. Der Brief ist nicht entziffert worden.' The same record's date field reads 06.10.1570, so the letter was written 6 Sep (per the note) or 6 Oct 1570; the earlier title gave only 6 Oct.",
    "why": "A one-page ciphertext by a famous Venetian commander, 1570, from a Venetian archive. Solvable only by ciphertext-only methods unless a copy is found in the Venetian series (Dispacci da Cipro).",
    "importance": 4,
    "solvability": 2,
@@ -84593,7 +84593,7 @@
      "kind": "not online",
      "where": "OeNB Primo, Autogr. 4/6-1 (Marcantonio Bragadin, Famagusta, 6 Oct 1570), listed by the Geheimschrift search in the correspondence facet, 15 Nov 2026. OeNB Primo record read in Chrome 15 Nov 2026 (search.onb.ac.at, citation link data.onb.ac.at/rec/AC...): a 'Manuskript' held in the Sammlung von Handschriften und alten Drucken, 'in Sammlung benuetzbar', with no Digitalisat link on the record; so no facsimile to view. Archive item: a reproduction order or a visit to the Josefsplatz reading room.",
      "extent": "one leaf, two pages (1 Blatt, 2 Seiten); the body text is in cipher.",
-     "cipher": "Archive text: 'Brief mit Unterschrift (Brieftext in Geheimschrift)', provenance 'Lombardisches Gubernium, Archiv der Republik Venedig, 1830'. No translation, solution or plaintext is noted on or with it."
+     "cipher": "Archive text: 'Brief mit Unterschrift (Brieftext in Geheimschrift)', provenance 'Lombardisches Gubernium, Archiv der Republik Venedig, 1830'. No translation, solution or plaintext is noted on or with it. The record (AC14040063, read 8 Dec 2026) adds: 'Der Brief ist nicht entziffert worden' (the letter has not been deciphered); sent from Famagusta 6 Sep 1570, forwarded from Candia 30 Sep 1570."
     },
     "prior_art": {
      "decode": "known.py plus the DECODE dumps (research/catalogue_harvest/decode views.jsonl, views_b, views_c: about 2,450 records) and the Cryptoole snapshot, 15 Nov 2026: no record for this shelfmark, writer or correspondent pair (the dumps are partial, so 'not on DECODE' is as far as they go).",
@@ -84896,10 +84896,10 @@
    "title": "Franz Colonna zu Fels to Count Leopold Schlik, partly ciphered letters, 1705-07 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 13)",
    "correspondents": "Franz Colonna zu Fels -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
    "place": "Vienna / Grosswardein",
-   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 31r-32v and 54r-55v [Colonna zu Fels letters]",
-   "folio_note": "2+ letters of this writer found by the search 'chiffriert' (49 correspondence hits, 28 to Schlik); letters from Grosswardein of 5 and 11 Dec 1705 (Cod. Ser. n. 1696, fol. 31r-32v and 54r-55v), 'Schreiben teilweise chiffriert'. The volume note says 'Viele Originale, darunter mehrere chiffriert'",
+   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 54r-55v [Colonna zu Fels letter, Beilage 652]",
+   "folio_note": "Fol. 54r-55v, Beilage 652, 1705 (Colonna zu Fels, Grosswardein, Dec 1705). Fol. 33r (Beilage 640) is the contemporary translation of the ciphered letter fol. 31r-32v by the same writer: a likely key source if Colonna kept one cipher.",
    "cls": "B",
-   "status": "Catalogue: 'Schreiben teilweise chiffriert' (record text); no key or plaintext noted; no study found. Each writer is a separate key. Shelfmark made distinct for merge.py (one entry per writer); original: OeNB, Cod. Ser. n. 1696-1698 (documents of 1707; Beilagen Nr. 863-945 in Cod. Ser. n. 1698).",
+   "status": "Narrowed 8 Dec 2026 from the OeNB part records (Alma SRU): of Colonna's two partly ciphered letters to Schlik in Cod. Ser. n. 1696 (Bd. 11, 1705), fol. 31r-32v (Beilage 639) has 'Translatum des chiffrierten Briefes fol. 31r - 32v' filed on fol. 33r (Beilage 640, AC13931653), so only fol. 54r-55v (Beilage 652, AC13931662, 'Schreiben teilweise chiffriert') stays open; the next leaves (fol. 50-53, 56-59, Beilagen 651, 653, 654) are drafts of other letters, not a decipherment. No key or plaintext is noted for it; no study found.",
    "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
    "importance": 3,
    "solvability": 3,
@@ -84938,7 +84938,8 @@
     },
     "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested.",
     "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
-    "verdict": "open"
+    "verdict": "open",
+    "key_in_volume": "Fol. 33r (Beilage 640) translates Colonna's ciphered letter on fol. 31r-32v; if both letters use one cipher it yields the key for fol. 54r-55v. Not tested (not online)."
    },
    "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
    "repository": "oesta"
@@ -85006,62 +85007,61 @@
    "repository": "oesta"
   },
   {
-   "id": 2823,
+   "id": 2824,
    "counted": true,
    "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
    "seen": "catalogue",
    "needs_archive_scan": "yes",
    "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
-   "year": 1706,
-   "date": "1705-1707",
-   "language": "German",
-   "region": "Central Europe",
+   "year": 1712,
+   "date": "20 Apr 1712 - 23 Aug 1713",
+   "language": "Italian",
+   "region": "Italy",
    "period": "1701-1800",
-   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered letters, 1705-07 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 13)",
-   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
-   "place": "Vienna / Grosswardein",
-   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts]",
-   "folio_note": "2+ letters of this writer found by the search 'chiffriert' (49 correspondence hits, 28 to Schlik); two imperial letters in Cod. Ser. n. 1696. The volume note says 'Viele Originale, darunter mehrere chiffriert'",
-   "cls": "B",
-   "status": "Catalogue: 'Schreiben teilweise chiffriert' (record text); no key or plaintext noted; no study found. Each writer is a separate key. Shelfmark made distinct for merge.py (one entry per writer); original: OeNB, Cod. Ser. n. 1696-1698 (documents of 1707; Beilagen Nr. 863-945 in Cod. Ser. n. 1698).",
-   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
-   "importance": 3,
-   "solvability": 3,
+   "title": "Vettor Zane at Vienna, 73 despatches to Carlo Rizzini, 1712-13, partly ciphered ('teilw. chiffriert')",
+   "correspondents": "Vettor Zane (Venetian, at Vienna) -> Carlo Rizzini",
+   "place": "Vienna",
+   "shelfmark": "OeNB, Cod. Ser. n. 25702 (I+295 leaves)",
+   "folio_note": "Volume of 73 despatches, paper, parchment binding; catalogue note H 67/82",
+   "cls": "C",
+   "status": "Catalogue title says 'teilw. chiffriert'; no key or plaintext noted; no study found.",
+   "why": "A bound run of 73 Venetian despatches with cipher passages from the imperial court during the Utrecht negotiations; a clear copy may be in the Venetian archive.",
+   "importance": 2,
+   "solvability": 2,
    "difficulty": 3,
-   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
+   "verify": "Page through; check the Venetian state archive for the same despatches (Senato Dispacci Germania).",
    "links": [
     {
-     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
-     "label": "OeNB Primo search chiffriert"
+     "href": "http://data.onb.ac.at/rec/AC13847637",
+     "label": "OeNB record"
     }
    ],
    "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
    "ark": "",
    "access": "archive",
    "scored": "vetted",
-   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
+   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 25702 (Zane, 73 despatches, 'teilw. chiffriert'): Venetian despatches with ciphered passages; whether the ciphered parts are deciphered inline is not stated. Not vetted further.",
    "vetting": {
-    "date": "2026-11-16",
-    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
+    "date": "2026-12-08",
+    "by": "claude session 8 Dec 2026 (Claude Sonnet 5.5), OeNB SRU + Primo sweep (research/sweep_2026-12-08_oenb_sru)",
     "seen": {
      "kind": "not online",
-     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
-     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
-     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
+     "where": "OeNB catalogue record AC13847637 (Alma SRU, Primo HAN scope chiffr*, 8 Dec 2026): Cod. Ser. n. 25702, Sammlung von Handschriften und alten Drucken, no Digitalisat.",
+     "extent": "73 despatches on I+295 leaves, 20 Apr 1712 - 23 Aug 1713; the ciphered share is not stated.",
+     "cipher": "Archive text: '73 Depeschen an Carlo Rizzini vom 20.4.1712 bis 23.8.1713, teilw. chiffriert'; paper, 245 x 190 mm, parchment binding with four ties, pasted armorial ex libris. No key, decipherment or interlinear solution is noted."
     },
     "prior_art": {
-     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
-     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
-     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
-     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
-     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
+     "decode": "known.py on the shelfmark and names (catalogue.json, leads.json, decode_updates, DECODE dumps views/views_b/views_c and the Cryptoole snapshot), 8 Dec 2026: no record. The dumps are partial, so 'not on DECODE' is as far as they go.",
+     "tomokiyo": "Tomokiyo's Cryptiana index (code/crypto.htm, fetched 8 Dec 2026): no OeNB/Vienna-library item and nothing on this one.",
+     "lasry": "Lasry's GL.htm list (fetched 8 Dec 2026, 129,000 characters): no OeNB holding, nothing on this item; no Lasry paper on it found.",
+     "edition": "No edition found. Zane was the Venetian ambassador at the imperial court; the addressee is most likely Carlo Ruzzini (Venetian plenipotentiary at Utrecht 1711-13; the catalogue spells 'Rizzini'). The Venetian state series (ASVe, Senato, Dispacci Germania) are not searched here.",
+     "literature": "Web search 8 Dec 2026 (Vettor/Vittore Zane Rizzini Vienna 1712 dispacci cifra): Venetian diplomatic history only (Zane's 1715 extraordinary embassy; Ruzzini's career); nothing on these despatches or their cipher. FINA wiki 'Vettore Zane' (read in a browser 8 Dec 2026) lists him only as a coin collector."
     },
-    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
-    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
+    "key_check": "No key held. Venetian ambassadorial ciphers of 1712 are not in the repo; the Venetian chancery's own decipherments, if any, would be at Ruzzini's end (this volume) or in ASVe.",
+    "duplicates": "known.py 'Zane', 'Rizzini', 'Ruzzini', 'Ser. n. 25702' (8 Dec 2026): only this lead.",
     "verdict": "open"
    },
-   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
-   "repository": "oesta"
+   "repository": "unidentified"
   },
   {
    "id": 2825,
@@ -262560,6 +262560,183 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf"
+  },
+  {
+   "id": 6116,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the scan (OeNB viewer, DTL 8053086, 192 images) and the Tabulae codicum I p. 197 entry, 8 Dec 2026",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing; Denis, Codices theologici I/844 (cols 3060-3063) prints the letter forms (not reached: ksbm.oeaw.ac.at 403); Bischoff 1954 (MIOeG 62) not reached",
+   "region": "Low Countries",
+   "year": 1150,
+   "date": "12th c. (French notes at the end probably later)",
+   "language": "Latin; French (final quire)",
+   "period": "unknown",
+   "title": "Lectionary written wholly in an invented alphabet, with 'superstitious medical rules' in French at the end, Villers-la-Ville, 12th c. (OeNB Cod. 1134)",
+   "correspondents": "anonymous scribe, Cistercian abbey of Villers-la-Ville (Brabant)",
+   "place": "Villers-la-Ville",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. 1134 (olim Theol. 804; Tengnagel 508)",
+   "folio_note": "Parchment, 89 leaves, 164 x 125 mm; every page in a constructed script of stroke letters with dot groups (1-5 dots, as in the medieval vowel-dot ciphers), red rubrics in the same script; marginal notes in the script; mirror-written Latin notes in the lower margins (e.g. fol. 17v). Tabulae codicum I p. 197: 'Lectionarius litteris, quas librarius sibi finxit, conscriptus. In fine leguntur quaedam regulae medicinae superstitiosae idiomate gallico scriptae. Formam litterarum codicis exhibet Denisius.' Spine: 'EVANG. DOMINIC.'",
+   "cls": "A",
+   "status": "Digitised (OeNB viewer DTL 8053086, 192 images, full codex). The whole book is in the invented script; the catalogue identifies the content (Sunday Gospel lectionary; French superstitious medical rules at the end) and Denis printed the letter forms, but no transcription of the French charms is known.",
+   "why": "A whole 12th-c. Cistercian book in a scribe's private alphabet, with an unread French text of charms/recipes at the end. The lectionary gives an exact Latin crib (Vulgate Gospel pericopes), so the alphabet can be rebuilt and the French part read.",
+   "importance": 4,
+   "solvability": 5,
+   "difficulty": 2,
+   "verify": "Rebuild the alphabet from a pericope (crib from the Vulgate), check against Denis I/844; transcribe and read the final French leaves (images ~180-188).",
+   "links": [
+    {
+     "href": "https://viewer.onb.ac.at/DTL_8053086",
+     "label": "OeNB viewer (DTL 8053086)"
+    },
+    {
+     "href": "https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_8053086",
+     "label": "IIIF v3 manifest"
+    },
+    {
+     "href": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0751a_b0197_jpg.htm",
+     "label": "Tabulae codicum I p. 197"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 8 Dec 2026 (Claude Sonnet 5.5), OeNB SRU + Primo sweep (research/sweep_2026-12-08_oenb_sru)",
+    "seen": {
+     "kind": "scan",
+     "where": "OeNB viewer DTL 8053086 (IIIF v3 manifest api.onb.ac.at/iiif/presentation/v3/manifest/DTL_8053086, 192 images, 3196 px wide), images 1-8, 10, 40, 184-192 viewed 8 Dec 2026",
+     "extent": "the whole codex: 89 parchment leaves, about 25 lines a page, in the invented script; the French charms are in the last leaves (images about 180-188, dense small hand)",
+     "cipher": "An invented alphabet of stroke letters with groups of 1-5 dots (the vowel-dot habit of medieval ciphers), word division kept, rubrics in red in the same script; mirror-written Latin notes in some lower margins. No transcription, gloss or key is written in the volume on the pages seen. Tabulae codicum I p. 197: 'Lectionarius litteris, quas librarius sibi finxit, conscriptus. In fine leguntur quaedam regulae medicinae superstitiosae idiomate gallico scriptae. Formam litterarum codicis exhibet Denisius.'"
+    },
+    "prior_art": {
+     "decode": "known.py on the shelfmark and names (catalogue.json, leads.json, decode_updates, DECODE dumps views/views_b/views_c and the Cryptoole snapshot), 8 Dec 2026: no record. The dumps are partial, so 'not on DECODE' is as far as they go.",
+     "tomokiyo": "Tomokiyo's Cryptiana index (code/crypto.htm, fetched 8 Dec 2026): no OeNB/Vienna-library item and nothing on this one.",
+     "lasry": "Lasry's GL.htm list (fetched 8 Dec 2026, 129,000 characters): no OeNB holding, nothing on this item; no Lasry paper on it found.",
+     "edition": "No edition or transcription known. Denis, Codices theologici I/844 (1793-1802, cols 3060-3063) is cited for the letter forms: a printed alphabet, not a reading (not reached: the ksbm.oeaw.ac.at PDF route answers 403). The catalogue knows the content (lectionary; French superstitious medical rules) but prints no text.",
+     "literature": "Web searches 8 Dec 2026 (Cod. 1134 Geheimschrift Lectionar Villers; Vindob 1134 secret script lectionary; lectionnaire Villers écriture secrète recettes): nothing on this book. Bischoff, 'Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters' (MIÖG 62, 1954; Mittelalterliche Studien III, 1981) not reached: whether it lists Cod. 1134 is not checked."
+    },
+    "key_check": "No key held here. Denis printed the letter forms (key_held): not seen and not tested. The Vulgate Sunday pericopes are an exact crib for the lectionary part.",
+    "duplicates": "known.py 'Cod. 1134', 'Villers', 'Velaine', 'regulae medicinae' (8 Dec 2026): no hit. No other OeNB record for a book in this script found by the SRU or Primo passes.",
+    "verdict": "open",
+    "key_held": "Denis, Codices theologici I/844 (cols 3060-3063) 'exhibet formam litterarum': the alphabet in print, not seen here and not tested; it would make the lectionary a key lookup, while the French charms at the end have no known transcription."
+   },
+   "access": "online",
+   "repository": "unidentified"
+  },
+  {
+   "id": 6117,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the OeNB catalogue record (Alma SRU AC13849462; Primo), 8 Dec 2026; not digitised",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Central Europe",
+   "year": 1776,
+   "date": "1776-1778",
+   "language": "German (presumed)",
+   "period": "1701-1800",
+   "title": "Anonymous diary kept at Graz, 1776-1778, partly written in a secret script (OeNB Cod. Ser. n. 38724)",
+   "correspondents": "anonymous diarist, Graz",
+   "place": "Graz",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. Ser. n. 38724",
+   "folio_note": "Paper, 142 leaves, 227 x 168 mm, parchment binding with two leather ties; record note 'teilw. in Geheimschrift verfasst'; 'Altbestand'.",
+   "cls": "B",
+   "status": "Not online (no Digitalisat on the record). Catalogue: diary partly in Geheimschrift; no decipherment or key noted.",
+   "why": "A personal diary with ciphered passages: usually a simple substitution, readable from a few pages of scan, and the clear text gives context.",
+   "importance": 2,
+   "solvability": 4,
+   "difficulty": 2,
+   "verify": "Order a few page reproductions; identify the script; check for a key on the flyleaves.",
+   "links": [
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschr*&tab=onb_hanna&search_scope=ONB_hanna&vid=ONB&lang=de_DE",
+     "label": "OeNB Primo, Geheimschr* (HAN scope)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 8 Dec 2026 (Claude Sonnet 5.5), OeNB SRU + Primo sweep (research/sweep_2026-12-08_oenb_sru)",
+    "seen": {
+     "kind": "not online",
+     "where": "OeNB catalogue record AC13849462 (Alma SRU and Primo HAN scope, 8 Dec 2026): 'Tagebuch', Graz 1776-1778, Cod. Ser. n. 38724, held in the Sammlung von Handschriften und alten Drucken, no Digitalisat link.",
+     "extent": "142 paper leaves, 227 x 168 mm; the record says the diary is partly in secret script; how much is not stated.",
+     "cipher": "Archive text: 'teilw. in Geheimschrift verfasst' (partly written in secret script). No key, decipherment or transcription is noted on the record."
+    },
+    "prior_art": {
+     "decode": "known.py on the shelfmark and names (catalogue.json, leads.json, decode_updates, DECODE dumps views/views_b/views_c and the Cryptoole snapshot), 8 Dec 2026: no record. The dumps are partial, so 'not on DECODE' is as far as they go.",
+     "tomokiyo": "Tomokiyo's Cryptiana index (code/crypto.htm, fetched 8 Dec 2026): no OeNB/Vienna-library item and nothing on this one.",
+     "lasry": "Lasry's GL.htm list (fetched 8 Dec 2026, 129,000 characters): no OeNB holding, nothing on this item; no Lasry paper on it found.",
+     "edition": "No edition found: the diarist is anonymous and the record cites no literature.",
+     "literature": "Web search 8 Dec 2026 (Graz Tagebuch 1776 1778 Geheimschrift; Cod. Ser. n. 38724): Styrian archive publications only, nothing on this diary."
+    },
+    "key_check": "No key held; a personal diary cipher, probably a simple substitution, not tested (not online).",
+    "duplicates": "known.py 'Ser. n. 38724', 'Tagebuch' with Graz 1776 (8 Dec 2026): no hit.",
+    "verdict": "open"
+   },
+   "repository": "unidentified"
+  },
+  {
+   "id": 6118,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the OeNB catalogue record (Alma SRU AC13861791; Primo), 8 Dec 2026; not digitised",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing; Torberg's published letters not searched",
+   "region": "Central Europe",
+   "year": 1948,
+   "date": "Dec 1948 (date inferred by the cataloguer)",
+   "language": "German (presumed)",
+   "period": "1901-1950",
+   "title": "Letter to Friedrich Torberg written in a secret script, signed with a pseudonym ('Pampique de la Dingue du Bois'), Dec 1948 (OeNB Autogr. 1198/15-1)",
+   "correspondents": "'Pampique de la Dingue du Bois' (pseudonym) -> Friedrich Torberg",
+   "place": "unknown",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Autogr. 1198/15-1",
+   "folio_note": "'1 e. Br. m. U., 1 Bl., 1 S.' with '1 Dg. d. Antw. v. Friedrich Torberg' (carbon of Torberg's reply); note 'In Geheimschr. geschr., Datum erm.' A second record under the same shelfmark is Torberg's typed carbon to 'Pampique de la Dingue du Bois'.",
+   "cls": "C",
+   "status": "Not online. Catalogue: one-page letter in Geheimschrift with the carbon of Torberg's reply; no decipherment noted.",
+   "why": "A short modern cipher letter to a well-known Austrian writer; Torberg's reply (filed with it) may quote or answer it, a possible crib.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 2,
+   "verify": "Order the letter and the carbon reply; compare.",
+   "links": [
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschr*&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE",
+     "label": "OeNB Primo, Geheimschr* (Korrespondenz)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 8 Dec 2026 (Claude Sonnet 5.5), OeNB SRU + Primo sweep (research/sweep_2026-12-08_oenb_sru)",
+    "seen": {
+     "kind": "not online",
+     "where": "OeNB catalogue records AC13861791 and its sibling (Alma SRU, Primo Korrespondenz facet, 8 Dec 2026), Autogr. 1198/15-1, Sammlung von Handschriften und alten Drucken; no Digitalisat.",
+     "extent": "one letter, 1 leaf, 1 page.",
+     "cipher": "Archive text: '1 e. Br. m. U., 1 Bl., 1 S.', with '1 Dg. d. Antw. v. Friedrich Torberg'; note 'In Geheimschr. geschr., Datum erm.' The filed item beside it is a carbon of Torberg's reply, not a decipherment; none is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on the shelfmark and names (catalogue.json, leads.json, decode_updates, DECODE dumps views/views_b/views_c and the Cryptoole snapshot), 8 Dec 2026: no record. The dumps are partial, so 'not on DECODE' is as far as they go.",
+     "tomokiyo": "Tomokiyo's Cryptiana index (code/crypto.htm, fetched 8 Dec 2026): no OeNB/Vienna-library item and nothing on this one.",
+     "lasry": "Lasry's GL.htm list (fetched 8 Dec 2026, 129,000 characters): no OeNB holding, nothing on this item; no Lasry paper on it found.",
+     "edition": "Torberg's published letter editions not checked for a letter of Dec 1948 to this pseudonym; no edition of this letter found on the web.",
+     "literature": "Web search 8 Dec 2026 (Torberg Pampique / 'Dingue du Bois' Brief Geheimschrift 1948): nothing."
+    },
+    "key_check": "No key held. Torberg's reply carbon may answer the letter and so serve as a crib; not seen.",
+    "duplicates": "known.py 'Torberg', 'Pampique', 'Autogr. 1198' (8 Dec 2026): no hit.",
+    "verdict": "open"
+   },
+   "repository": "unidentified"
   }
  ]
 }

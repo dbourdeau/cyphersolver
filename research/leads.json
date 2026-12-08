@@ -55443,40 +55443,64 @@
    }
   },
   {
-   "id": 2824,
+   "id": 2823,
    "counted": true,
    "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
    "seen": "catalogue",
    "needs_archive_scan": "yes",
    "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
-   "year": 1712,
-   "date": "20 Apr 1712 - 23 Aug 1713",
-   "language": "Italian",
-   "region": "Italy",
+   "year": 1705,
+   "date": "1705",
+   "language": "German",
+   "region": "Central Europe",
    "period": "1701-1800",
-   "title": "Vettor Zane at Vienna, 73 despatches to Carlo Rizzini, 1712-13, partly ciphered ('teilw. chiffriert')",
-   "correspondents": "Vettor Zane (Venetian, at Vienna) -> Carlo Rizzini",
-   "place": "Vienna",
-   "shelfmark": "OeNB, Cod. Ser. n. 25702 (I+295 leaves)",
-   "folio_note": "Volume of 73 despatches, paper, parchment binding; catalogue note H 67/82",
-   "cls": "C",
-   "status": "Catalogue title says 'teilw. chiffriert'; no key or plaintext noted; no study found.",
-   "why": "A bound run of 73 Venetian despatches with cipher passages from the imperial court during the Utrecht negotiations; a clear copy may be in the Venetian archive.",
-   "importance": 2,
-   "solvability": 2,
+   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered rescript, 1705 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 11)",
+   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
+   "place": "Vienna / Grosswardein",
+   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts, with decipherments fol. 36 and 94]",
+   "folio_note": "Fol. 91r-93v, 'Reskript an Graf Leopold Schlik ... Siegel in Resten vorhanden. Teilweise chiffriert. Beilage Nr. 673' (1705). Fol. 34r-35v (Beilage 641) has its decipherment on fol. 36 (Beilage 642) and can serve as the key source for fol. 91-93 if the same imperial cipher was used.",
+   "cls": "B",
+   "status": "Closed 8 Dec 2026, decipherment filed: both partly ciphered rescripts of Joseph I to Schlik in Cod. Ser. n. 1696 (1705) have their contemporary decipherments in the volume: fol. 34r-35v (Beilage 641) -> fol. 36r-36v 'Uebertragung der Chiffrenschrift von fol. 34r - 35v' (Beilage 642, AC13931654); fol. 91r-93v (Beilage 673) -> fol. 94r-94v 'Transsumptio', 'Uebertragung des chiffrierten Textes von fol. 91r - 93v' (Beilage 674, AC13931818). Nothing open to solve.",
+   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
+   "importance": 3,
+   "solvability": 3,
    "difficulty": 3,
-   "verify": "Page through; check the Venetian state archive for the same despatches (Senato Dispacci Germania).",
+   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
    "links": [
     {
-     "href": "http://data.onb.ac.at/rec/AC13847637",
-     "label": "OeNB record"
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
+     "label": "OeNB Primo search chiffriert"
     }
    ],
    "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
    "ark": "",
    "access": "archive",
-   "scored": "sweep",
-   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 25702 (Zane, 73 despatches, 'teilw. chiffriert'): Venetian despatches with ciphered passages; whether the ciphered parts are deciphered inline is not stated. Not vetted further."
+   "scored": "vetted",
+   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
+     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
+     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
+     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
+     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
+     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
+     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
+    },
+    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
+    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
+    "verdict": "read",
+    "key_in_volume": "Fol. 36r-36v of the same volume (Beilage 642) is the 'Uebertragung der Chiffrenschrift' of the rescript on fol. 34r-35v: if both rescripts of 1705 use one cipher, it gives the key for fol. 91r-93v. Not tested (not online).",
+    "closed": "decipherment_filed: OeNB part records AC13931654 (fol. 36, Uebertragung of fol. 34r-35v) and AC13931818 (fol. 94, Transsumptio of fol. 91r-93v), read through the Alma SRU 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)."
+   },
+   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
+   "repository": "oesta"
   },
   {
    "id": 2826,
@@ -55826,7 +55850,7 @@
    "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Autogr. 15/1-3",
    "folio_note": "1 Brief mit Unterschrift und Anschrift, 2 Blatt, 2 Seiten. 'Begleitmaterial: Brief an Ferdinand II. v. e. unbek. Schr.; 3 Briefe in Geheimschrift; 3 latein. Schriftbl.' Source: Alter Autographenkatalog",
    "cls": "B",
-   "status": "Catalogue: three letters in a secret script filed with the letter. Whether the 3 Latin sheets are decipherments is not stated in the record; nothing published found.",
+   "status": "Catalogue: three letters in a secret script filed with the letter. Whether the 3 Latin sheets are decipherments is not stated in the record; nothing published found. 8 Dec 2026 (Alma SRU AC14109257): the record's accompanying-material line reads 'Brief an Ferdinand II. v. e. unbek. Schr.; 3 Briefe in Geheimschrift; 3 latein. Schriftbl.' Three cipher letters with three Latin sheets look like ciphertext with filed decipherments; not promoted until the sheets are seen.",
    "why": "Three cipher letters from the Inner Austrian court; the 3 Latin sheets may be plaintext renderings, which would give a crib or a filed decipherment (to be checked).",
    "importance": 3,
    "solvability": 3,
@@ -55842,7 +55866,8 @@
    "ark": "",
    "access": "archive",
    "scored": "sweep",
-   "vetting_note": "Retry 15 Nov 2026 (wave 6): all ONB image routes failed: onb.digital and data.onb.ac.at/dtl redirect to onb.digital (504 from curl, browser error page), viewer.onb.ac.at loads but api.onb.ac.at/iiif/presentation/v3/manifest/DTL_<id> returns 504 (curl) / the viewer shows 'Fehler 500', for every DTL id tried; iiif.onb.ac.at does not connect. Nothing viewed."
+   "vetting_note": "Retry 15 Nov 2026 (wave 6): all ONB image routes failed: onb.digital and data.onb.ac.at/dtl redirect to onb.digital (504 from curl, browser error page), viewer.onb.ac.at loads but api.onb.ac.at/iiif/presentation/v3/manifest/DTL_<id> returns 504 (curl) / the viewer shows 'Fehler 500', for every DTL id tried; iiif.onb.ac.at does not connect. Nothing viewed.",
+   "vetting": {}
   },
   {
    "id": 2834,
@@ -70460,6 +70485,110 @@
    },
    "ark": "",
    "repository": "unidentified"
+  },
+  {
+   "id": 6119,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the scan (OeNB viewer 131F8C5C, 63 images; 7 viewed), 8 Dec 2026",
+   "seen": "scan",
+   "needs_archive_scan": "no",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Italy",
+   "year": 1600,
+   "date": "16th/17th c.",
+   "language": "Italian; Latin",
+   "period": "unknown",
+   "title": "Booklet of lettered 7- and 9-column grids with key rows, numbered reading orders and Latin/Italian mottoes: cipher exercises or a divination game (OeNB Fragm. 1087)",
+   "correspondents": "unknown",
+   "place": "unknown (Italy)",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Fragm. 1087",
+   "folio_note": "Paper, 2 quires, 150 x 110 mm, paginated to at least 106. Each page has two grids: a capitalised key row (e.g. NIDARVEOE, EDLTVBN, NADLTVGRI), 7-9 rows of single letters and signs (oh, ax, 6, ꝺ), column numbers 1-9 above and a different order below, a margin motto (e.g. 'Fessum habe, adimo', 'Parce nobis uale homo') and an Italian/Latin sentence under the grid. Record: 'Tabellen mit Buchstaben und Zahlen (Geheimschriften?). - Kurze italienische Eintragungen'.",
+   "cls": "C",
+   "status": "Digitised. Not established as cipher: the grids may be a sortes/word game whose answers are the mottoes. Not promoted.",
+   "why": "If the grids are transposition exercises, the mottoes are their plaintexts and the booklet documents a transposition method; if not, it is a game.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "verify": "Test whether each grid, read in the numbered column order, gives its motto or the sentence beneath.",
+   "links": [
+    {
+     "href": "https://viewer.onb.ac.at/131F8C5C",
+     "label": "OeNB viewer (131F8C5C)"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 6120,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the OeNB catalogue record (Tabulae codicum entry), 8 Dec 2026; not digitised",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Italy",
+   "year": 1650,
+   "date": "17th c.",
+   "language": "Italian",
+   "period": "unknown",
+   "title": "'Ars cryptographica novissima', an Italian cipher method tract ('Primo modo per imparar questa nuova inventione ... con la zifra giunta') (OeNB Cod. 10172)",
+   "correspondents": "anonymous",
+   "place": "unknown",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. 10172 (olim Rec. 669)",
+   "folio_note": "Paper, 19 leaves, quarto; Tabulae codicum 'Philologia: Graphica'. A treatise; whether it carries a worked ciphertext without its solution is not known.",
+   "cls": "C",
+   "status": "Not online. A cryptography treatise, not a letter: a lead only for a worked example or a key.",
+   "why": "An unpublished 17th-c. Italian cipher manual; may hold a key system used in Italian correspondence.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 2,
+   "verify": "Order a reproduction; record the system; check for worked examples.",
+   "links": [
+    {
+     "href": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0751f_b0151_jpg.htm",
+     "label": "Tabulae codicum VI p. 151"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep"
+  },
+  {
+   "id": 6121,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the OeNB catalogue record (Alma SRU), 8 Dec 2026; not digitised",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Central Europe",
+   "year": 1930,
+   "date": "before 1935",
+   "language": "German (presumed)",
+   "period": "1901-1950",
+   "title": "Manon Gropius, notebook 'Fremdsprachen' with notes on languages and secret scripts (OeNB Cod. Ser. n. 56322)",
+   "correspondents": "Manon Gropius (1916-1935)",
+   "place": "Vienna (presumed)",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. Ser. n. 56322",
+   "folio_note": "Notebook with autograph entries and loose sheets, 30 leaves; 'Notizen zu verschiedenen Sprachen; Geheimschriften; einige Notizen auch zu einem Theaterstueck.' (Rietenauer collection).",
+   "cls": "C",
+   "status": "Not online. Probably a young person's secret alphabets; whether any text is written in them is not known.",
+   "why": "Weak: could hold short ciphered notes by Alma Mahler's daughter.",
+   "importance": 1,
+   "solvability": 4,
+   "difficulty": 1,
+   "verify": "Order a reproduction of the secret-script pages.",
+   "links": [
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschr*&tab=onb_hanna&search_scope=ONB_hanna&vid=ONB&lang=de_DE",
+     "label": "OeNB Primo, Geheimschr* (HAN scope)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep"
   }
  ]
 }
