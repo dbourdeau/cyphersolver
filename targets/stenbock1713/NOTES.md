@@ -1,6 +1,6 @@
 # Magnus Stenbock (prisoner in Copenhagen) and Peter Malmberg, cipher correspondence 1713-1717 (catalogue 455)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
+Status: in progress (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
 
 Attempted 26 Oct 2026. No ciphertext could be reached online, so nothing has been transcribed or read. This session
 located the letters, which the catalogue entry had not done. It also found that the cipher was broken at the time by
