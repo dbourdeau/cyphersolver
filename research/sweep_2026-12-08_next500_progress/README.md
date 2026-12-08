@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 213 distinct open targets, with 287 remaining. Eleven have visible online ciphertext and 202 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 217 distinct open targets, with 283 remaining. Eleven have visible online ciphertext and 206 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -65,3 +65,10 @@ Promoted two scan-backed Wessel papers (#4980-4981), three Portuguese archival t
 Promoted 23 Mexican archive targets (#4988-5010), limited to cipher telegrams explicitly described within separately identified files. The Moebius, Pemex and one overlapping Nuevo Laredo file await checks against published or parallel correspondence. The five Giuliani letters dated July to October 1744 already appear in #1586. The 5 November 1633 Smolensk cipher is already deciphered, and the neighboring May manuscript preserves a separate clear copy. They added no targets. The audit verified all 213 new entries and their rendered solve pages.
 
 [Mexican evidence](../sweep_2026-12-08_next500_agn_dgips7/README.md), [existing Giuliani entry](https://cyphersolver.com/solve/1586.html) and [Smolensk decipherment and related witness](https://cyphersolver.com/smolensk1633.html)
+
+
+## Checkpoint 217
+
+Promoted the partly ciphered Sokolnicka correspondence and two exact Western Warsaw Home Army files (#5011-5013), plus a 12 November 1939 London to Paris military cipher telegram group in the Daladier papers (#5014). The earlier Lublin volume contains published reading evidence. The later volume remains pending collation. All four new cases require archival scans. The audit verified the counts and all 217 rendered solve pages.
+
+[Polish evidence](../sweep_2026-12-08_next500_poland_archive/README.md) and [Daladier evidence](../sweep_2026-12-08_next500_daladier/README.md)
