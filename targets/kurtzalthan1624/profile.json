@@ -41,7 +41,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution in digits and drawn signs: 25 sign types on 1,035 signs (index of coincidence 0.072), one sign per letter, plus a large word sign (inferred: ihr May.) and an abbreviation mark; written without word division inside a German letter otherwise in clear.",
+  "summary": "Simple substitution in digits and drawn signs: 25 sign types on 1,035 signs (index of coincidence 0.072): 23 letter signs, one per letter, a large word sign (inferred: ihr May.) and an abbreviation mark; the 1,035 signs carry 1,031 letters; written without word division inside a German letter otherwise in clear.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 25,
   "diacritics": {
@@ -148,7 +148,12 @@
    ]
   }
  ],
- "outcome": {"validation": {"date": "2026-12-08", "verdict": "not applicable", "notes": "The lang/ German corpora (de-dta-1630-1670) are not cached in the review environment and their hosts were refused on 8 Dec 2026, so the test could not run. The key is a one-to-one substitution of 25 signs that turns 1,035 signs into fluent German; the contributor's matched controls (three re-enciphered letters recovered completely; the same key with the parallel letter removed from his model) stand in for it."}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "verdict": "not applicable",
+   "notes": "The lang/ German corpora (de-dta-1630-1670) are not cached in the review environment and their hosts were refused on 8 Dec 2026, so the test could not run. The key is a one-to-one substitution of 25 signs that turns 1,035 signs into fluent German; the contributor's matched controls (three re-enciphered letters recovered completely; the same key with the parallel letter removed from his model) stand in for it."
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -195,7 +200,7 @@
     "doc": "16241008a",
     "language": "de",
     "state": "read",
-    "summary": "Kurtz, detained at Buda during the Habsburg-Ottoman negotiation of 1624, tells Count Michael Adolf von Althan, one of the imperial commissioners, that the Turks hold him 'as a pledge and hostage' to gain more in the talks; the commissioners' resolve not to negotiate before his release has 'made the vizier rather perplexed'; and, in the highest secrecy, that he has means [from the Emperor?] to pay part of the damage claims but advises against starting, since claimants would never end.",
+    "summary": "Kurtz, detained at Buda during the Habsburg-Ottoman negotiation of 1624, tells Count Michael Adolf von Althan, one of the imperial commissioners, that the Turks hold him 'as a pledge and hostage' to gain more in the talks; the commissioners' resolve [not] to negotiate before his release (the negation is wanted by the sense, not written in the cipher) has 'made the vizier rather perplexed'; and, in the highest secrecy, that he has means [from the Emperor?] to pay part of the damage claims but advises against starting, since claimants would never end.",
     "read_share": 0.9735,
     "cipher_words": 189,
     "holes": 5,
