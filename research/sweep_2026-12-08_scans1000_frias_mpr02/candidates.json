@@ -1,0 +1,138 @@
+[
+  {
+    "year": 1645,
+    "date": "1645-11-15",
+    "title": "Antonio Ronquillo’s cipher letter to Diego de Saavedra Fajardo, 15 November 1645",
+    "correspondents": "Antonio Ronquillo Briceño y Cuevas de Velasco → Diego de Saavedra Fajardo",
+    "place": "Rome, Papal States",
+    "language": "Spanish with alphanumeric cipher",
+    "region": "Spain",
+    "period": "1611-1650",
+    "shelfmark": "AHNOB, FRIAS,C.28,D.1, PARES 3964726, frames 201–202",
+    "folio_note": "Frame 201 right and frame 202 left, document sides numbered 192–193. The final lines are dated Rome, 15 November 1645. The bottom of the signed page identifies Diego de Saavedra.",
+    "cls": "B",
+    "status": "Long alphanumeric passages remain. A few surrounding words and isolated readings are visible. The adjacent clear text in frames 199–200 matches the different same-day Ronquillo letter addressed to the Count of Peñaranda on frames 195–198.",
+    "why": "A message from Spain’s chargé d’affaires in Rome to a plenipotentiary at Münster. Its clear portions mention Count Trauttmansdorff and the Pope.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "score_note": "Legible mixed numbers and letters, with signs and supralinear markings. Nearby dated pairs may serve as key witnesses.",
+    "verify": "Frame 201 right and frame 202 left, document sides numbered 192–193. The final lines are dated Rome, 15 November 1645. The bottom of the signed page identifies Diego de Saavedra.",
+    "source": "Archivo Histórico de la Nobleza, Archivo de los Duques de Frías, FRIAS,C.28,D.1. PARES, Spanish Ministry of Culture.",
+    "links": [
+      {
+        "label": "Original facsimile, frame 201",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/VisorController.do?accion=4&nid=3964726&txt_id_imagen=201&txt_rotar=0&txt_contraste=0&appOrigen=&dbCode=36974699"
+      },
+      {
+        "label": "Original facsimile, frame 202",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/VisorController.do?accion=4&nid=3964726&txt_id_imagen=202&txt_rotar=0&txt_contraste=0&appOrigen=&dbCode=36974700"
+      },
+      {
+        "label": "Archive description",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3964726"
+      },
+      {
+        "label": "Embassy in Rome, Spanish Foreign Ministry, p. 303",
+        "href": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf#page=303"
+      },
+      {
+        "label": "Existing volume-level catalogue entry",
+        "href": "https://cyphersolver.com/solve/843.html"
+      }
+    ],
+    "seen": "scan",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://pares.cultura.gob.es/ParesBusquedas20/VisorController.do?accion=4&nid=3964726&txt_id_imagen=201&txt_rotar=0&txt_contraste=0&appOrigen=&dbCode=36974699",
+        "extent": "Frame 201 right and frame 202 left, document sides numbered 192–193. The final lines are dated Rome, 15 November 1645. The bottom of the signed page identifies Diego de Saavedra.",
+        "cipher": "Frame 201 has multiple number and letter runs. The cipher resumes below the clear reference to the Count of Trauttmansdorff with `43 [glyph] [square] 28 ep …`."
+      },
+      "prior_art": {
+        "decode": "No exact indexed match.",
+        "tomokiyo": "No exact reading located.",
+        "lasry": "No exact reading located.",
+        "edition": "The clear text on frames 199–200 shares exact wording with the other letter on frames 195–198, including the clause about exchanging news. That document is signed to the Count of Peñaranda. The 201–202 original is addressed to Diego de Saavedra and has a different opening and cipher. The available Saavedra epistolary search did not surface this exact incoming letter.",
+        "literature": "The Spanish Foreign Ministry diplomatic history verifies Ronquillo's position in Rome but does not decipher this letter."
+      },
+      "key_check": "Same-month original/clear pairs may be useful as a key witness. No demonstrated reading found for this exact letter.",
+      "duplicates": "Count two sides as one signed original. The existing umbrella #843 gives the entire 408-frame volume without assigning a letter. La Fuente’s 29 December postscript is a different author, date, cipher, and place. Existing case no. 843 describes the entire volume without isolating this exact message.",
+      "searches": [
+        {
+          "query": "\"Ronquillo\" \"15 de noviembre de 1645\" \"Saavedra\"; \"FRIAS,C.28,D.1\" 3964726",
+          "result": "Historical context and other dated letters. No exact full reading found."
+        }
+      ]
+    }
+  },
+  {
+    "year": 1918,
+    "date": "Undated, probably 1918",
+    "title": "Urgent cipher telegram from Estremoz, Sidónio Pais archive",
+    "correspondents": "Unidentified sender in Estremoz → unidentified recipient",
+    "place": "Estremoz, Portugal",
+    "language": "Portuguese with five-digit numeric code",
+    "region": "Portugal",
+    "period": "1901-1950",
+    "shelfmark": "Museu da Presidência da República, PT/MPR/ASP/CX028/0032, record 132464, file 207104",
+    "folio_note": "File 207104, the sole image of record 132464. Handwritten copy on letterhead of the Secretaria da Presidência da República.",
+    "cls": "B",
+    "status": "The copy has a substantial urgent cryptogram and no visible reading. The archive supplies no date, sender, or recipient. The suggested year is inferred from the presidential stationery and the Sidónio Pais fonds and may date the copy rather than the original message.",
+    "why": "A Portuguese presidential archive preserves an urgent, partially enciphered message from Estremoz with Portuguese clear text between numeric groups.",
+    "importance": 2,
+    "solvability": 3,
+    "difficulty": 3,
+    "score_note": "Dozens of legible five-digit groups with surviving Portuguese connective words.",
+    "verify": "Transcribe from the sole archival image and preserve original digits, ordinary words, line breaks and punctuation. The place and priority read De Extremoz and Urgentissimo.",
+    "source": "Museu da Presidência da República, Arquivo Sidónio Pais, PT/MPR/ASP/CX028/0032.",
+    "links": [
+      {
+        "label": "Facsimile of the archived telegram copy",
+        "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=132464&FileID=207104&recordType=Description"
+      },
+      {
+        "label": "Museum archive record",
+        "href": "https://www.arquivo.museu.presidencia.pt/details?id=132464"
+      },
+      {
+        "label": "Museum biography of Sidónio Pais",
+        "href": "https://www.museu.presidencia.pt/pt/conhecer/presidentes-da-republica-biografias/presidentes-da-i-republica/sidonio-pais/"
+      }
+    ],
+    "seen": "scan",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=132464&FileID=207104&recordType=Description",
+        "extent": "File 207104, the sole image of record 132464. Handwritten copy on letterhead of the Secretaria da Presidência da República.",
+        "cipher": "`52294` then clear `que`, then `72386 71936 83730 54573 43346`. The copy contains plain connectors including `mas`, `que`, `ou` and `caso`."
+      },
+      "prior_art": {
+        "decode": "No exact indexed cota or cipher incipit found.",
+        "tomokiyo": "No exact reading found.",
+        "lasry": "No exact reading found.",
+        "edition": "The archive lists the single undated copy. There is no accompanying decipherment. Exact cotas and group sequence searches did not return a complete reading.",
+        "literature": "The museum biography dates Sidónio Pais’s presidency but does not identify this dispatch."
+      },
+      "key_check": "Other annotated early twentieth-century five-digit telegrams in the archive may be relevant. No match was demonstrated.",
+      "duplicates": "One archival image. Exact provenance and incipit searches returned no other copy or project entry.",
+      "searches": [
+        {
+          "query": "\"PT/MPR/ASP/CX028/0032\" OR \"ASP/CX028/032\"; \"52294\" \"72386\" \"71936\" telegrama; \"De Extremoz\" \"urgentissimo\" telegrama Sidónio Pais",
+          "result": "No matching clear reading or independent duplicate found."
+        }
+      ]
+    }
+  }
+]
