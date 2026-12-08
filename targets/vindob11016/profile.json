@@ -152,6 +152,22 @@
    ],
    "what": "Word-pattern annealing and exhaustive constrained enumeration (1.1M combinations) against Quran plus 50k frequency-list vocabulary, with Karabacek's values fixed; direction and key-family comparison (fold right-to-left −270, left-to-right −354, direct −405/−409). Isolated words only (واعلم, لكل); no continuous reading.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "A.P. 5584 verso (Karabacek no. 850) seen: dinar numerals, not this script. Search of the Arabic cryptology literature: no description of the tier fold.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Names from the verso iqrār (شنوده, اهناس) and letter formulas tested by pattern against every word-aligned window. حالك (line 9) and والله (line 4) fit if the short-upright sign is a second lām and the tailed sign is ه, but the rest of the text stays non-words; judged overfit.",
+   "result": "failed"
   }
  ],
  "outcome": {
