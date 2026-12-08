@@ -6410,6 +6410,14 @@
    "by": "John Entick (dictionary), rev. William Crakelt; identified for Jones by Andrew Beling with AI agents, 15 Nov 2026",
    "year": 1798,
    "note": "A printed dictionary used as a book code (printed page, printed line, column a lines 1-39, b from 40). targets/jones1802 NOTES; that target is not written up and its reading is unreviewed. Only add this node if the lead wants it now; otherwise drop this tried edge."
+  },
+  {
+   "id": "k-abjad-eastern",
+   "label": "Standard Eastern abjad (hisab al-jummal) letter values",
+   "kind": "contemporary key",
+   "by": "traditional Arabic letter-number order",
+   "year": null,
+   "note": "alif 1 to ta' 9, ya' 10 to sad 90, qaf 100 to ghayn 1000, the public letter-number table of Arabic; applied unchanged to Wellcome MS Arabic 449 f. 1a, the zeros of tens and hundreds written as dots or loops (targets/qusuny1700/key.tsv)."
   }
  ],
  "links": [
@@ -10486,6 +10494,12 @@
    "target": "reede1789",
    "how": "rebuilt from",
    "note": "386 numbers voted from the interlinear decipherments of the 1789-92 letters (table.tsv); held-out 62% vs 10%"
+  },
+  {
+   "key": "k-abjad-eastern",
+   "target": "qusuny1700",
+   "how": "read unchanged",
+   "note": "the numeral column and the two ingredient runs of f. 1a read with the table unchanged; 20 of 25 cipher words read"
   }
  ],
  "sources": [
