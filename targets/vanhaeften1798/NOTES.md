@@ -4,6 +4,13 @@ Status: in progress (key partial: 467 sure values of about 5 000 possible cells;
 
 **No claim of priority is made, and nothing is read.** The dispatches N° 23, 26 and 29 to 34 have their chancery clear copy in the same volume: that is where the table comes from. What this folder adds is a partial table rebuilt by alignment, its record of four pre-registered tests (one passed), and the partial decoding of eleven further pages. Everything here was made by AI agents on 8 December 2026 (Claude Fable 5.2 and sub-agents, then Claude Sonnet 5.5) and **nothing was checked by a person**.
 
+## Maintainer review (8 Dec 2026, round 24)
+
+- The 19 RFC 3161 tokens were re-read (status granted, times as stated; chain not verified); test 4 was replayed with the frozen script and files and gives the stamped figures (coverage 0.4128, runs 22/24, control q99 0.3462); the counts of `key.tsv` and the eleven-page share (626 of 1 213 groups) were re-measured with `decode_key.py`. inv. 241 is not in the local DECODE list (`research/nationaal_archief/decode_dutch.json`).
+- Accepted as filed: `outcome.class` « not read », method « key recovered based on adjacent plaintext » (as for `bourdeaux1799` and `bourdeaux1808`), `first_break` false, credit `new cipher` (no solution claimed), no `outcome.validation` (own kit, fourth test, bars changed in between).
+- Changed: `fraction_read` re-based on the eleven pages without a clear copy (0.516, groups with a sure value), as in the review of `bonnac1753`; the contributor's 0.617 counted the dispatches the table was fitted on.
+- Status stays « in progress »: Van der Meer, De Leeuw 2000, DECODE R2132-R2134, the rest of inv. 241 and the clear copy on v0498 are untried, not blocked from outside.
+
 ## Documents
 
 Dispatches of R. van Haeften, minister of the Batavian Republic at Vienna (« Weenen »), to the secretary of foreign affairs, Maarten van der Goes (« Burger Secretaris! »). Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken, 1796-1810), inv. 241. The view numbers (« v0223 ») are those of the scans. In each case the chancery clear copy of the dispatch (Dutch) is on a neighbouring page of the cipher; the clear copy is not a reading made here.
@@ -155,6 +162,15 @@ In terms of the schema these pages are `decoded, not read`: holes in most senten
 - Sender, recipient and series of the eleven pages - blocker: not-attempted; the numbers N° 179, 190, 229, 282 are not those of N° 23-34.
 - Van der Meer (code of Van Haeften 1775-76), De Leeuw 2000, DECODE R2132-R2134 - blocker: not-attempted; a table or a description of the code may be there.
 - The rest of inv. 241 and the other envoys (Berlin, Paris use another code) - blocker: not-attempted.
+
+## Escalation
+
+- [ ] siblings: only the views listed were opened; the rest of inv. 241 (where the clear copies of the eleven pages may be, v0498 facing v0497 first) and the other volumes of 2.01.08 are not.
+- [x] clear-pages: the chancery clear copies of N° 23, 26 and 29-34 in the volume were transcribed and used to build and test the table.
+- [x] known-keys: the Berlin 1796-1800 table of `bourdeaux1799` applied to N° 34 (5 of 374 groups as they stand, 24 ignoring the marks): another code. The code of 1776 (DECODE R2132-R2134) not compared.
+- [ ] print: Van der Meer on Van Haeften's code of 1775-76 and De Leeuw (2000) not consulted.
+- [x] key-rebuild: table v1 from N° 29-33, v2 with N° 34, v3 with N° 26 and its continuation; one pre-registered test passed on N° 23.
+- [ ] retry: re-decode the eleven pages once their clear copies or more dispatches with a clear copy extend the table; test v3 again through `tools/holdout` with a posted freeze.
 
 ## Possible next steps
 

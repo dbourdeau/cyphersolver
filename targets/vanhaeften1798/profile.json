@@ -732,6 +732,12 @@
    "kind": "literature search",
    "what": "Repository searched on 8 December 2026 (origin/main 4c8f018a): no target, issue or pull request on Van Haeften, Vienna 1798 or 2.01.08 inv. 241; Van Haeften is named only in the catalogue (Van der Meer, 1775-76), in targets/dedem1788 (DECODE R2132-R2134) and in targets/roell1809/turk_inv.txt (inventory entry 1778-1784). Not consulted: Van der Meer, De Leeuw 2000, DECODE R2132-R2134.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1510 (round 24): the 19 RFC 3161 tokens re-read with openssl (status granted, times 10:57:55 to 14:30:03 GMT as stated; chain not verified); test 4 replayed from validation/src/validation/ with the frozen script and files (coverage 0.4128, runs 22/24 = 0.9167, control q99 0.3462: TABLE VALIDEE, as stamped); key.tsv counts checked (467 sure, 416 probable, 41 null, 40 unknown); decode_key.py reproduces decryption_n23.txt and the eleven-page share (626 of 1213 groups). inv. 241 is not in the local DECODE list (research/nationaal_archief/decode_dutch.json: the 2.01.08 records are inv. 257, 318, 325). The tests are the contributor's own kit, not tools/holdout, and the passed test is the fourth after bars changed: outcome.validation left empty. fraction_read re-based on the eleven pages without a clear copy (0.516). Status stays in progress: the literature (Van der Meer, De Leeuw, DECODE R2132-R2134), the rest of inv. 241 and the clear copy on v0498 are untried, not blocked from outside.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -744,10 +750,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.617,
+  "fraction_read": 0.516,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode_key.py over the twenty transcription files of this folder: 2023 of 3277 groups (nulls not counted) carry a sure value of key.tsv. Most of it is fit, not reading: the eight dispatches with a clear copy that the table was built on or tested on (1397 of 2064, 0.677). On the eleven pages without a clear copy: 626 of 1213 groups (0.516); 0.443 to 0.593 per page; the reader's own estimate of what can be read with confidence is 20 to 50 % per page.",
+  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 (round 24, as for bonnac1753) on the eleven pages without a clear copy only: decode_key.py over transcription_v0021 ... v0497 gives 626 of 1213 groups with a sure value of key.tsv (0.516; 0.443 to 0.593 per page). This is a share of groups given a value, not of text read as sense: no page is read, and the reader's own (unmeasured) estimate of what reads with confidence is 20 to 50 % per page. The nine dispatches with a chancery clear copy are not counted: the table was fitted on, or tested against, them. Contributor's figure, kept for reference: decode_key.py over the twenty transcription files of this folder: 2023 of 3277 groups (nulls not counted) carry a sure value of key.tsv. Most of it is fit, not reading: the eight dispatches with a clear copy that the table was built on or tested on (1397 of 2064, 0.677). On the eleven pages without a clear copy: 626 of 1213 groups (0.516); 0.443 to 0.593 per page; the reader's own estimate of what can be read with confidence is 20 to 50 % per page.",
   "codes_open": {
    "tokens_open": 1254
   },
