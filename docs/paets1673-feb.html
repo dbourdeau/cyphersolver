@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Paets to Fagel (1673), 1-2 February</title>
-<meta name="description" content="A nine-page numeric cipher duplicate in a despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 1-2 February 1673, read with four letter tables recovered from the clear Dutch and the code values glossed on the original of the same letter: 287 of 295 cipher words read, the other 8 are encipherer slips.">
+<meta name="description" content="A nine-page numeric cipher duplicate in a despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 1-2 February 1673, read with four letter tables and the code values glossed on the original of the same letter: 287 of 295 cipher words read, the other 8 are encipherer slips or doubtful signs.">
 <link rel="stylesheet" href="style.css">
 </head><body>
 <!-- site:nav -->
 <section class="hero">
 <p class="kicker">Madrid &rarr; The Hague &middot; four numeric letter tables and a nomenclator &middot; 1&ndash;2 February 1673 &middot; key recovered from adjacent plaintext, 287 of 295 cipher words read</p>
 <h1>Adriaan Paets to Gaspar Fagel, Madrid, 1&ndash;2 February 1673</h1>
-<p class="sub">A nine-page numeric cipher duplicate of a despatch from the Dutch ambassador in Madrid reads in full with four letter tables, and its twenty code values are glossed on the contemporary original filed just before it; eight encipherer slips are the only holes.</p>
+<p class="sub">A nine-page numeric cipher duplicate of a despatch from the Dutch ambassador in Madrid reads in full with four letter tables, and its twenty code values are glossed on the contemporary original filed just before it; eight slips or doubtful signs are the only holes.</p>
 <p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
@@ -18,10 +18,10 @@
 <dt>The letter</dt><dd>Adriaan Paets, the Dutch extraordinary ambassador in Madrid, to the Grand Pensionary Gaspar Fagel, dated 1 February 1673, with a postscript of 2 February quoting the Queen Regent&rsquo;s formal reply. It reports on Spain&rsquo;s answers about the Charleroi raid and on how far Spain will follow the Emperor against France.</dd>
 <dt>Where</dt><dd>Nationaal Archief, The Hague, <i>Raadpensionaris Fagel</i>, NL-HaNA 3.01.18 inv. 385, scans 0027R&ndash;0031R: an unglossed duplicate (<i>duplicaet</i>). The glossed original is on scans 0021R&ndash;0027L of the same inventory. Catalogue item 4332.</dd>
 <dt>The cipher</dt><dd>Four monoalphabetic numeric letter tables, switched by a one-digit indicator at the start of a section (6, 3, 5, 9), and 20 three-digit nomenclator codes for names, titles and common words. Groups are separated by commas, with clear Dutch, French and Latin between the runs.</dd>
-<dt>How it was deciphered</dt><dd>The letter tables were first rebuilt from the clear Dutch around the cipher on 0029R&ndash;0031R. The contemporary interlinear glosses on the original of the same letter then gave all 20 code values and confirmed the four tables. The reading is a transcription of 1,532 code groups decoded by <code>decode.py</code> with <code>key.tsv</code>.</dd>
-<dt>What it says</dt><dd>Paets protests the Queen Regent&rsquo;s cool answer on the Charleroi raid, reports Spanish promises to follow the Emperor, and, in the postscript, that Spain will not break with France alone but has offered that its banners will follow the Emperor&rsquo;s.</dd>
-<dt>Still open</dt><dd>Eight words with an encipherer slip (counted as holes). No person has yet checked the transcription against the scans, and the first four pages were transcribed with the glossed original at hand.</dd>
-<dt>Credit</dt><dd>Transcription, key recovery, reading and translation: minimumnz, with AI sessions. The glosses on scans 0021R&ndash;0027L are a contemporary decipherment by an unnamed hand.</dd>
+<dt>How it was deciphered</dt><dd>Alphabets C and D were first recovered on 0029R&ndash;0031R, with the end of the glossed original on 0027L as a partial anchor. Alphabets A and B were verified on 0027R&ndash;0029L, and all four tables were confirmed against the glosses on 0021R&ndash;0027L. The contemporary interlinear glosses on the original of the same letter gave all 20 code values. The reading is a transcription of 1,532 code groups decoded by <code>decode.py</code> with <code>key.tsv</code>.</dd>
+<dt>What it says</dt><dd>Paets protests the Queen Regent&rsquo;s cool answer on the Charleroi raid and reports Spanish promises to follow the Emperor. The postscript quotes her reply, which declines for now a common war, would not break solemn treaties, and says Spain&rsquo;s banners will follow the Emperor&rsquo;s; Paets adds his own conclusion that she will not break with France without the Emperor.</dd>
+<dt>Still open</dt><dd>Eight slips or doubtful signs (counted as holes). No person has yet checked the transcription against the scans, and the first four pages were transcribed with the glossed original at hand.</dd>
+<dt>Credit</dt><dd>minimumnz, who directed the AI (LLM) sessions that did the transcription, table recovery, reading and translation. The glosses on scans 0021R&ndash;0027L are a contemporary decipherment by an unnamed hand.</dd>
 </dl>
 </div>
 
@@ -36,28 +36,28 @@
 <li>Indicator <code>9</code>: Alphabet D, <code>77=a</code> down to <code>56=y</code>, 22 letters, reversed.</li>
 <li>Twenty three-digit codes, such as <code>255</code> = <i>Haer Ho: Mo:</i> (Their High Mightinesses), <code>137</code> = <i>de Coninginne Regente</i>, <code>194</code> = <i>den Keyser</i>, <code>390</code> = <i>Tractaet</i>, <code>404</code> = <i>gemelte</i>.</li>
 </ul>
-<p>The ranges 33&ndash;55 and 56&ndash;77 do not overlap the 10&ndash;32 range, so the decoder can follow a change of table without an indicator. Eleven letter values are not used by this letter and are marked unverified in <code>key.tsv</code>.</p>
+<p>Tables C and D (33&ndash;77) do not overlap 10&ndash;32, so the decoder follows them without an indicator; A and B share 10&ndash;32 and depend on the 6 and 3 indicators. Eleven letter values are not used by this letter and are marked unverified in <code>key.tsv</code>.</p>
 
 <h2 id="reading"><span class="num">03</span> The reading</h2>
 <p>The opening of the Dutch reading, with the cipher words in italics in the repository file:</p>
 <blockquote lang="nl">Tsedert het afgaen van mynen laesten aen U.Ed. &hellip; heb ick van de Coninginne Regente antwoort bekomen op myne memorie, waer in ick aen hare Majesteyt hadde gedaen de presentatie in Haer Ho: Mo: resolutie van den 12 Dec: 1672 begrepen.</blockquote>
 <p>In English: since the last letter of 18 January, Paets has had the Queen Regent&rsquo;s answer to his memorial on Their High Mightinesses&rsquo; offer of 12 December 1672, and notes with astonishment that she says the offer cannot move her to change her earlier resolution.</p>
-<p>The postscript of 2 February quotes the Queen Regent&rsquo;s formal reply: Spain will not rupture with France alone, criticises Dutch subsidies to the Emperor and to Brandenburg, and offers that its banners (<i>bannieren</i>) will follow the Emperor&rsquo;s, with the terms of entry already settled at Vienna.</p>
+<p>The postscript of 2 February quotes the Queen Regent&rsquo;s formal reply: she declines for now a common war, would not break solemn treaties, criticises Dutch subsidies to the Emperor and to Brandenburg, and says Spain&rsquo;s banners (<i>bannieren</i>) will follow the Emperor&rsquo;s, with the terms of entry already settled at Vienna. Paets adds his own conclusion that the Queen will not rupture with France without the Emperor (<i>sonder den Keyser</i> is his comment, not hers).</p>
 
 <h2><span class="num">04</span> How it was checked</h2>
 <ul>
 <li><b>The decoder.</b> <code>decode.py</code> applies <code>key.tsv</code> to the transcription and reproduces the decryption byte for byte. Every run of the decryption appears in the Dutch reading, except the eight slips and one spelling normalised in the reading.</li>
-<li><b>Recount.</b> The reading marks 295 cipher words, 90 of them nomenclator codes, each counted once. Eight carry an encipherer slip and are holes: 287 of 295 read, 0.9729.</li>
-<li><b>The key is not fitted to the sense.</b> The four letter tables are regular sequences (forward, shifted, forward, reversed) that were first rebuilt from the clear Dutch around the cipher on 0029R&ndash;0031R. The 20 code values were taken from the glosses of the original, not chosen to suit the sentence.</li>
-<li><b>Statistical test.</b> The reading and its key score against a modern Dutch letter model (the 1600 corpus has no local copy): -3.08 per letter against -5.19 for random keys of the same structure and -3.61 for keys fitted to shuffled text, a pass; the verdict is accepted. The model is modern Dutch, so the absolute score is low.</li>
+<li><b>Recount.</b> Of the 295 cipher words, 90 (30.5%) are nomenclator codes whose values are taken from the contemporary glosses on the original; the other 205 are read with the letter tables. Eight carry an encipherer slip or a doubtful sign and are holes: 287 of 295 read, 0.9729.</li>
+<li><b>The key is not fitted to the sense.</b> The four letter tables are regular sequences (forward, shifted, forward, reversed) and are not fitted. Alphabets C and D were first recovered on 0029R&ndash;0031R, with the end of the glossed original on 0027L as a partial anchor. Alphabets A and B were verified on 0027R&ndash;0029L, and all four tables were confirmed against the glosses on 0021R&ndash;0027L. The 20 code values were taken from the glosses of the original, not chosen to suit the sentence.</li>
+<li><b>Statistical test.</b> The reading and its key score against a modern Dutch letter model (the 1600 corpus has no local copy): -3.08 per letter against -5.19 for random keys of the same structure and -3.61 for keys fitted to shuffled text, a pass; the verdict is accepted. The model is modern Dutch, so the absolute score is low (not from the sources).</li>
 <li><b>Second pass.</b> A second AI transcription pass covered 0029R&ndash;0031R (112 runs). It is a second reading, not an outside check.</li>
 </ul>
 
 <h2><span class="num">05</span> What remains uncertain</h2>
 <ul>
-<li><b>The eight slips</b>, all on 0029R&ndash;0031R: <i>gep[o]rt</i>, <i>m[y]n</i>, <i>g[a]randeurs</i>, <i>com[p]agnon</i>, <i>ve[r]cla[r]in[ge]</i>, <i>int[e]rpretatie</i>, <i>as[s]is[t]eren</i>, <i>bannier[en]</i>. Each is one sign off or a truncated word; the bracketed letters are not in the cipher and the words are counted as holes.</li>
-<li><b>Pages 0027R&ndash;0029L</b> (821 groups) were transcribed with the glossed original open beside them and show no slip, against eight in the 711 groups of the other pages. The transcription may have been drawn toward the gloss. A blind pass on the images has not been made; no person has checked any of the 1,532 groups.</li>
-<li><b>The glossed original.</b> Because a complete contemporary decipherment of this despatch survives in the same file, the code values here are taken from it. The letter tables are the part recovered by the project; the page does not claim the despatch was unread.</li>
+<li><b>The eight slips</b>, all on 0029R&ndash;0031R: <i>gep[o]rt</i>, <i>m[y]n</i>, <i>g[a]randeurs</i>, <i>com[p]agnon</i>, <i>ve[r]cla[r]in[ge]</i>, <i>int[e]rpretatie</i>, <i>as[s]is[t]eren</i>, <i>bannier[en]</i>. Most are a single wrong sign (for example 45 for 54 in <i>m[y]n</i>); <i>as[s]is[t]eren</i> has two wrong signs, <i>ve[r]cla[r]in[ge]</i> has two and a truncated ending, and <i>gep[o]rt</i> is a blotted digit read as 45 (it could be 41), counted as a hole with the others. The bracketed letters are not in the cipher.</li>
+<li><b>Pages 0027R&ndash;0029L</b> (821 groups) were transcribed with the glossed original at hand and show no slip, against eight in the 711 groups of the other pages. The transcription may have been drawn toward the gloss. The 104 runs on 0027R&ndash;0029L were cross-checked word for word against 0021R&ndash;0023R (100% lexical agreement), but that check was made against the answer, so it is not independent. A blind pass on the images has not been made; no person has checked any of the 1,532 groups.</li>
+<li><b>The glossed original.</b> Because a complete contemporary decipherment of this despatch survives in the same file, the code values here are taken from it. The letter tables were recovered as described in section 02; the page does not claim the despatch was unread.</li>
 </ul>
 
 <h2><span class="num">06</span> Sources</h2>
