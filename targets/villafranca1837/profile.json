@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "target": "villafranca1837",
+  "title": "The marqués de Villafranca's cipher sheet, St Petersburg, Aug 1837 (AHN Diversos-Colecciones 161 N.5, catalogue 2422): key in hand, views 17-18 decoded, not read",
+  "documents": [
+    {
+      "id": "view17",
+      "read": "not read",
+      "shelfmark": "Madrid, Archivo Histórico Nacional, DIVERSOS-COLECCIONES,161,N.5 (PARES 3738591), view 17 of the cipher sheet ('2o pliego')",
+      "date": "Aug 1837 (the covering letters are of 12-21 Aug 1837)",
+      "year": 1837,
+      "country": "Russia",
+      "route": "Pedro Álvarez de Toledo, marqués de Villafranca (St Petersburg) -> the Primera Secretaría de Estado of the pretender Carlos V",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 366,
+        "distinct": 27,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription_v17.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES views, 1036-1049 px (AHN; reproduction terms not confirmed, not reproduced)",
+        "image_quality": "fair",
+        "notes": "Issue #1472 by jeanfrrr: segmented by hand line by line and transcribed by eye on the PARES views, with a glyph classifier as an aid; signs changed after decryption are listed in sign_changes.tsv (24 over both leaves). Not checked by a second reader."
+      }
+    },
+    {
+      "id": "view18",
+      "read": "not read",
+      "shelfmark": "Madrid, Archivo Histórico Nacional, DIVERSOS-COLECCIONES,161,N.5 (PARES 3738591), view 18 of the cipher sheet ('2o pliego')",
+      "date": "Aug 1837 (the covering letters are of 12-21 Aug 1837)",
+      "year": 1837,
+      "country": "Russia",
+      "route": "Pedro Álvarez de Toledo, marqués de Villafranca (St Petersburg) -> the Primera Secretaría de Estado of the pretender Carlos V",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 381,
+        "distinct": 27,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription_v18.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES views, 1036-1049 px (AHN; reproduction terms not confirmed, not reproduced)",
+        "image_quality": "fair",
+        "notes": "Issue #1472 by jeanfrrr: segmented by hand line by line and transcribed by eye on the PARES views, with a glyph classifier as an aid; signs changed after decryption are listed in sign_changes.tsv (24 over both leaves). Not checked by a second reader."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Additive Vigenère over the writer's 27-unit Spanish alphabet (a b c d e f g h i j k l ll m n ñ o p q r s t u v x y z), plaintext = (cipher - key) mod 27, keyword VILLAVICENCIO (12 units) running on across lines and leaves; single dotted letters, each struck through by a diagonal stroke.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 27,
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "notes": "Per issue #1472 the writer writes the alphabet out in a clear letter of the file (view 7); whether he names the keyword there was not checked.",
+    "diacritics": {
+      "used": false,
+      "note": "ñ and ll are units of the writer's alphabet, not marks"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "Brice Dudout read the sheet by sense with the period key on 9 Nov 2026 (issue #363 item 1; his files not in this repository); no edition or study found in the catalogue vetting of 9 Nov 2026.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "jeanfrrr directed the work (issue #1472) and states the transcription was made by eye on the images; AI tools built a glyph classifier and a decoder. The maintainer review re-ran the decryption.",
+    "first_date": "2026-11-09",
+    "last_date": "2026-12-08",
+    "models": [
+      "unknown (issue #1472 names a glyph classifier and a language-model decoder, not the AI model)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-11-09",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Brice Dudout (issue #363): read by sense with the period key described by the writer in a clear letter of the file; readable stretches (la imposibilidad de que, Nesselro[de], sería fácil convencer a la Francia).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Brice Dudout: three pre-registered held-out tests on views 10-16 failed (best margin 0.232 against 0.30), blamed on lost or added units in the transcription; views 10-16 spent.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "jeanfrrr (issue #1472): views 17 and 18 segmented by hand and transcribed (366 and 381 units); 24 signs changed after decryption by re-reading the enlarged views (sign_changes.tsv).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "statistical test"
+      ],
+      "what": "jeanfrrr: the key runs on across line breaks, not restarting per line; the joined ll at view 17 line 11 unit 4 read as two units brings the rest of the leaf into step (IoC of the decryption 0.0548 -> 0.0740); phases view 17 = 10, view 18 = 4.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "jeanfrrr: keyword taken from view 17, 12-phase search on view 18: score -1084.2 against -2021.8 +/- 33.7 for shuffled keys (z = +27.86); not frozen or registered.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Maintainer review (round 23): decode.py reproduces both decryptions line for line; view 17's 366 units from phase 10 end at phase 4, the phase found separately for view 18, so the leaves are consecutive and the key runs on; IoC of view 17's decryption 0.054 (ll joined, best phase) vs 0.077 (split). Both leaves still carry wordless stretches in most lines: decoded, not read.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "The period key (the writer's 27-unit alphabet, written out in a clear letter of the same file, and the keyword VILLAVICENCIO) was used by Brice Dudout (#363) and by jeanfrrr (#1472); the keyword's source in the file was not checked in review.",
+    "first_break": "unpublished prior",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "key or decipherment used",
+        "note": "first reading of the sheet with the period key, held-out tests (issue #363)",
+        "date": "2026-11-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/363",
+        "published": false
+      },
+      {
+        "who": "jeanfrrr",
+        "role": "solution",
+        "note": "continuous running of the key, the joined-ll defect, phases, views 17-18 transcribed and decrypted, cross-leaf control (issue #1472, claim PR #1473)",
+        "date": "2026-12-08",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1472",
+        "published": false
+      }
+    ],
+    "texts": [
+      {
+        "doc": "view17",
+        "label": "View 17 of the cipher sheet (15 lines, 366 units)",
+        "transcription": "transcription_v17.txt",
+        "decryption": "decryption_v17.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "summary": "Part of the sheet: the northern powers are not decided to oppose England and France at all costs; recognition at this moment would be harmful, and would revive the spirits of many good Spaniards (contributor's reading, many holes)."
+      },
+      {
+        "doc": "view18",
+        "label": "View 18 of the cipher sheet (15 lines, 381 units)",
+        "transcription": "transcription_v18.txt",
+        "decryption": "decryption_v18.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "summary": "Part of the sheet: the northern powers could not resist; the writer does not believe this government will change its system until a decisive triumph is won (contributor's reading, many holes)."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue 2422. In progress: views 11-16 and 19-20 not transcribed; 24 changed signs of views 17-18 to be settled by a second reader at the images.",
+    "gaps": [
+      {
+        "item": "Views 11-16 and 19-20 of the cipher sheet",
+        "blocker": "not-attempted",
+        "detail": "Not transcribed."
+      },
+      {
+        "item": "24 re-read signs of views 17-18 (sign_changes.tsv) and one unreadable unit of view 18 line 10",
+        "blocker": "illegible",
+        "detail": "1036-1049 px PARES views with blots and show-through; a second reader or better scans needed."
+      },
+      {
+        "item": "View 7, the clear letter with the alphabet: does it give the keyword?",
+        "blocker": "not-attempted",
+        "detail": "PARES unreachable from the review session."
+      }
+    ]
+  }
+}
