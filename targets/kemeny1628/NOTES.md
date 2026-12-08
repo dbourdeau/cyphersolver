@@ -1,6 +1,6 @@
 # Kemény collection cipher letters, DECODE R4933-R4935 (Kemény_XIX_1628)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Split on 14 Oct 2026 from `targets/transylvania1645/` under the one-key rule (George Lasry, 14 Oct 2026). That target
 grouped ten DECODE records by their number range (R4933-R4942) across two collections and three decades. These three

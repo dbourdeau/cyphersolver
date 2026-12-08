@@ -1,6 +1,6 @@
 # Faenza 1425: Averardo de' Medici and Piero Guicciardini to the Dieci di Balìa, 27 October 1425
 
-Status: in progress (blocked: the ciphertext is not online; ASF photographs needed)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (blocked: the ciphertext is not online; ASF photographs needed)
 
 Session of 24 September 2026. Catalogue entry 337. Goal set by Daniel: decipher the letter that Rinaldo degli
 Albizzi's embassy in Rome could not read.

@@ -2,7 +2,7 @@
 
 **Outcome (4 Nov 2026): not solved; transcribed, one control failed. The cipher system is not established.**
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 ## Source
 

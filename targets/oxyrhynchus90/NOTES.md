@@ -1,6 +1,6 @@
 # P.Oxy. I 90 (BL Pap. 761): the two non-Greek lines
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 A Greek receipt for wheat paid into the public granary at Oxyrhynchus (Clarus, ex-agoranomus, 8 artabae 4 choenices,
 179-180 AD; sitologos Diogenes signs). Below the signature are two lines in Greek letters that Grenfell and Hunt

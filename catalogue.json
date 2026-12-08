@@ -17402,23 +17402,23 @@
    "id": 656,
    "counted": true,
    "year": 1918,
-   "date": "22-26 Jul 1918",
-   "title": "German Supreme Command (GrHQu, signed Ludendorff) → German military attaché Stockholm, and Berlin → Legation / Consulate-General Stockholm, five-digit-group telegrams",
-   "correspondents": "Großes Hauptquartier (Ludendorff) → Deutscher Militärattaché Stockholm; Berlin → Légation Allemande Stockholm; Berlin → Deutsches Generalkonsulat Stockholm",
-   "place": "Großes Hauptquartier / Berlin",
-   "language": "German",
+   "date": "22 and 26 Jul 1918",
+   "title": "Berlin → German Legation and Consulate-General Stockholm, five-digit-group telegrams (narrowed 7 Dec 2026: the Ludendorff telegram w791 was deciphered and removed)",
+   "correspondents": "Berlin → Légation Allemande Stockholm; Berlin → Deutsches Generalkonsulat Stockholm",
+   "place": "Berlin",
+   "language": "unknown",
    "region": "Germany",
    "period": "1901-1950",
    "shelfmark": "NARA RG 59, enclosures of Stockholm despatches 1426 and 1475; Christiania tels. 1233-1236 (763.72/11668); M367 rolls 141, 122, 108",
-   "folio_note": "Roll 141 frame 1264 (w791 'Sehr dringend', 'DEUTSCHER MIL ATT STOCKHOLM', '5 Teile, 1. Teil 29 Gruppen', 08762 42680 ...), frame 1257 (w769 'legation allemande sthm', 55356 06165 ...), frame 1260 approx. (w592 Generalkonsulat, 2507 18 57454 54936 ...); roll 122 frames 0156-0157 (W628 Légation Allemande 57316 87882 ...; w611 'hansa 23 juli' with code words vera/lilly/hanna/lolo between 5-digit groups); cabled copies roll 108 frames 0691-0709, 0722-0728. Five parts of ~29-40 groups for the attaché telegram alone.",
+   "folio_note": "Roll 141 frame 1257 (w769 'legation allemande sthlm', 55356 06165 ...), frame 1258 (w716), frame 1260 (w592 Generalkonsulat, 2507 18 57454 54936 ...); roll 122 frames 0156-0157 (W628 Légation Allemande 57316 87882 ...; w611 'hansa 22 juli' with words vera/lilly/hanna/lolo between 5-digit groups); cabled copies roll 108 frames 0698-0700, 0722-0723. Frame 1264 (w791, the Ludendorff telegram) is no longer part of this entry.",
    "cls": "C",
-   "status": "2 Nov 2026 (targets/ludendorff1918/): transcribed, 328 five-figure groups, not deciphered. Figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. Stockholm 2952: 'number nine to German Military Attache ... signed Ludendorff'. Needs the key or a clear copy.",
-   "why": "A very urgent Ludendorff/OHL message to the Stockholm military attaché in late July 1918, after the failure of the Marne offensive.",
+   "status": "7 Dec 2026 (targets/legation1918/): five telegrams, 158 groups, not deciphered. Figures flat in every column, one repeat, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out, and the SBi transposition key of 26 July 1918 that deciphers the Ludendorff telegram (targets/ludendorff1918, Craig Vander Galien and George Lasry) gives chance. Needs the key or a clear copy.",
+   "why": "Berlin traffic to the German missions in Stockholm in the week of the Ludendorff telegram, late July 1918; a sibling of that telegram, now read in SBi, in an undetermined system.",
    "importance": 4,
    "solvability": 2,
    "difficulty": 5,
    "score_note": "Scored from the NARA OCR of the scans during the Oct 2026 NARA bulk-scan triage (research/nara_triage_b/); image not viewed",
-   "verify": "View roll 141 frames 1257-1264; check whether the 5-digit groups are additive-enciphered code (German army/attaché systems 1918) and whether MI-8 or Room 40 read them.",
+   "verify": "Try the other SBi transposition widths (16, 20, 21 columns) and splits into parts; look for the Berlin side in PA AA RZ 201 and for an MI-8 or Room 40 decode.",
    "links": [
     {
      "label": "M367 roll 141, naId 27158076",
@@ -17445,8 +17445,8 @@
      "href": "https://cyphersolver.com/solve/3412.html"
     },
     {
-     "label": "Catalogue 3413 (WWI import, same telegram)",
-     "href": "https://cyphersolver.com/solve/3413.html"
+     "label": "Ludendorff telegram w791, deciphered (write-up)",
+     "href": "https://cyphersolver.com/ludendorff1918.html"
     }
    ],
    "seen": "catalogue",
@@ -17457,9 +17457,9 @@
    "access": "online",
    "access_note": "NARA catalogue file digitised (naId 27158076: 1324 images; naId 27140577: 839 images; naId 27128808: 798 images) (checked 28 Oct 2026)",
    "outcome": "attempted, open",
-   "known": "targets/ludendorff1918/ (2 Nov 2026; page ludendorff1918.html), class not read, method not solved: six telegrams, 328 five-figure groups transcribed; figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/), also not deciphered. 2 Dec 2026: four of its telegrams (w769, w716, w592, w791; roll 141 ff. 1257, 1258, 1260, 1264) are also imported from Lasry's WWI Cipher Repository as catalogue 3410-3413 ('unidentified'); those are now counted under 656 only.",
-   "open": "All six telegrams, 328 groups: blocker no key material (needs the key or a clear copy). Any MI-8 or Room 40 decode: blocker needs physical access.",
-   "as_of": "2026-11-27",
+   "known": "targets/legation1918/ (split 7 Dec 2026 from targets/ludendorff1918/, first worked 2 Nov 2026; page legation1918.html), class not read, method not solved: five telegrams, 158 five-figure groups; figures flat, one repeat, no additive reused; Mendelsohn 1937 codes and the SBi key of 26 July 1918 ruled out. The sixth telegram of the old entry, Ludendorff's w791 (frame 1264, also catalogue 3413), was deciphered in SBi on 7 Dec 2026 by Craig Vander Galien (transposition key) and George Lasry (code book and reading) and removed (targets/ludendorff1918). The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/). w769, w716, w592 are also catalogue 3410-3412 ('unidentified' on Lasry's WWI Cipher Repository), counted under 656 only.",
+   "open": "All five telegrams, 158 groups: blocker no key material (needs the key or a clear copy). Any MI-8 or Room 40 decode: blocker needs physical access.",
+   "as_of": "2026-12-07",
    "frame_check": {
     "result": "confirmed",
     "href": "https://catalog.archives.gov/medialive/76/1580/27158076/content/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1264.jpg",
@@ -17474,18 +17474,18 @@
     "by": "claude vetting batch L04",
     "seen": {
      "kind": "scan",
-     "where": "https://catalog.archives.gov/medialive/76/1580/27158076/content/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1264.jpg (M367 roll 141 frame 1264), opened 2 Nov 2026",
-     "extent": "six telegrams, 328 five-figure groups transcribed in targets/ludendorff1918; the Ludendorff telegram is five parts of 39/30/37-38/31/33 groups",
-     "cipher": "Typed w791 'SSD GRHQU ... Sehr dringend ... Deutscher Mil Att Stockholm', five parts of five-digit groups, signed Ludendorff; no decipherment on the leaf."
+     "where": "https://catalog.archives.gov/medialz/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1257.jpg (M367 roll 141 frame 1257), opened 7 Dec 2026; frame 1264 opened 2 Nov 2026",
+     "extent": "five telegrams, 158 five-figure groups transcribed in targets/legation1918 (narrowed 7 Dec 2026; the Ludendorff telegram w791, then part of this entry, is deciphered)",
+     "cipher": "Typed w769 'legation allemande sthlm', opening 'funfacht vanadopote', then five-digit groups; no decipherment on the leaf."
     },
     "prior_art": {
      "decode": "Not a DECODE series: NARA diplomatic and military records; known.py on the correspondents finds only this repo's own catalogue rows and target notes.",
      "tomokiyo": "Not in Tomokiyo's cryptiana pages (a search on the shelfmark, correspondents and system on 2 Nov 2026 found nothing).",
-     "lasry": "No Lasry reading or listing found (web search 2 Nov 2026 on the correspondents and system).",
+     "lasry": "Lasry's WWI Cipher Repository lists w769, w716 and w592 as 'unidentified' (frames 1257, 1258, 1260) and none of the five under SBi (checked 7 Dec 2026); the Ludendorff telegram is there in SBi, deciphered.",
      "edition": "No edition; Zeman 1958 and Mendelsohn 1937 do not print it.",
      "literature": "Searches on Ludendorff to the Stockholm military attache, July 1918, found nothing."
     },
-    "key_check": "targets/ludendorff1918: figures are flat in every column, no additive reused at any offset, and every German code printed in Mendelsohn 1937 is ruled out; no key held.",
+    "key_check": "targets/legation1918: figures flat in every column, no additive reused at any offset, every German code printed in Mendelsohn 1937 ruled out, and the SBi key of 26 July 1918 (Craig Vander Galien) gives chance; no key held.",
     "duplicates": "known.py 'Ludendorff', 'Stockholm' (2 Nov): this entry, 654 and targets/ludendorff1918.",
     "verdict": "open"
    },
@@ -105314,45 +105314,6 @@
    "note": "Same telegram as catalogue 656 (w592, roll 141 frame 1260; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
-   "id": 3413,
-   "counted": false,
-   "year": 1918,
-   "date": "July 26, 1918",
-   "title": "NARA, RG 59, M367, roll 141, frame 1264, July 26, 1918",
-   "correspondents": "",
-   "place": "",
-   "language": "unknown",
-   "region": "Other",
-   "shelfmark": "NARA, RG 59, M367, roll 141, frame 1264, July 26, 1918",
-   "cls": "",
-   "seen": "catalogue",
-   "source": "WWI Cipher Repository",
-   "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
-   "why": "Berlin–Stockholm 1918, five-figure groups",
-   "repository": "nara",
-   "links": [
-    {
-     "label": "WWI Cipher Repository",
-     "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1264-unidentified"
-    },
-    {
-     "label": "Catalogue 656 (same telegram)",
-     "href": "https://cyphersolver.com/solve/656.html"
-    }
-   ],
-   "ww1": {
-    "listing": "unidentified",
-    "checked": "2026-11-22"
-   },
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 5,
-   "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
-   "note": "Same telegram as catalogue 656 (w791, roll 141 frame 1264; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
-  },
-  {
    "id": 3414,
    "counted": true,
    "year": 1918,
@@ -125105,76 +125066,6 @@
    "repository": "tna"
   },
   {
-   "id": 4023,
-   "counted": true,
-   "year": 1659,
-   "date": "30 Dec 1659",
-   "title": "George II Rákóczi to Charles X Gustav from the camp at Sibiu, unglossed numeric cipher",
-   "correspondents": "George II Rákóczi → Charles X Gustav",
-   "place": "Camp at Cibinium (Sibiu)",
-   "language": "Latin",
-   "region": "Central Europe",
-   "period": "1651-1700",
-   "shelfmark": "Riksarkivet SE/RA/2119/2119.5/4, item 36, R0003533 frames 61–62",
-   "folio_note": "Frame 62 has about 25 lines containing dotted numbers, mostly two digits, with a few higher codes and Latin interruptions. The signature and date follow on 62 right.",
-   "cls": "B",
-   "status": "Open. No visible gloss in the scan. Szilágyi prints the cipher groups as figures on pp. 597–598. No item-level reading located.",
-   "why": "The letter asks the Swedish crown for assistance and discusses dealings with the Ottoman Porte during the last months of Rákóczi's rule.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from the 2400-pixel scan and the available printed numeric transcription.",
-   "verify": "Seek a contemporary plaintext copy or a matching key in the Schaum and Oliva records. Izsépy's two indexed cipher items concern different correspondence. The publicly digitized key facsimile has no demonstrated fit.",
-   "links": [
-    {
-     "label": "Opening, frame 61",
-     "href": "https://sok.riksarkivet.se/bildvisning/R0003533_00061"
-    },
-    {
-     "label": "Cipher and signature, frame 62",
-     "href": "https://sok.riksarkivet.se/bildvisning/R0003533_00062"
-    },
-    {
-     "label": "Szilágyi, vol. II, printed transcription",
-     "href": "https://archive.org/details/erdlysazsz02sziluoft"
-    },
-    {
-     "label": "Czamańska on Izsépy, p. 161",
-     "href": "https://paperity.org/p/97844600/the-passion-of-saint-ursula-regnante-domino-transl-by-pamela-sheingorn-and-marcelle"
-    }
-   ],
-   "seen": "image",
-   "source": "Riksarkivet Diplomatica Transsylvanica sweep, 6 Dec 2026",
-   "prior_art": "Szilágyi reproduces the ciphertext. Láng's aggregate repertory entry gives no individual solution. The two cipher items Láng identifies in Izsépy are other letters, as confirmed by Czamańska's review. See vetting for source checks.",
-   "access": "online",
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "Riksarkivet Diplomatica Transsylvanica SE/RA/2119/2119.5/4, item 36, R0003533 frames 61 right to 62 right. Checked at 2400 px on frame 62 and compared with the printed ciphertext.",
-     "extent": "About 25 lines containing cipher. The camp at Cibinium, 30 December 1659 and the signature follow on the right.",
-     "cipher": "Dotted numeric groups with clear Latin interruptions, mostly two-digit numbers, including higher groups such as 504 and 508. No interlinear decoding visible. Opening 91.71.35.27.111.62 in the edition."
-    },
-    "prior_art": {
-     "decode": "Searches using R0003533, Cibinium, Schaum and Rákóczi/Rakoczy returned no matching ciphertext. Rákóczi surname results inspected concerned other correspondence and keys.",
-     "tomokiyo": "Searched Cryptiana by surname variants, year, place and Swedish recipient. No matching item-level reading.",
-     "lasry": "Searched for Lasry and Rákóczi variants with 1659, Sibiu, cipher, and Charles Gustav. No matching decipherment found.",
-     "edition": "Szilágyi, Erdély és az északkeleti háború, vol. II, pp. 595–598 prints the letter and reproduces its numbers. The 1874 diplomatic collection yields no matching letter. In his reply to reviewers Láng identifies Izsépy's 1992 cipher items as nos. 40 and 64. Czamańska's 1997 review, p. 161, identifies them as Harsányi's 20 July 1654 report and Mednyánszky's 6 November 1659 letter to Rákóczi respectively. I did not inspect the full 1992 volume.",
-     "literature": "Exact-date, cipher-prefix, incipit and multilingual searches found no separate reading. Andea's 2016 article covers other cipher correspondence. Láng's 2018 repertory classes the Szilágyi corpus as solved without identifying a reading for this item. The OCR across the two volumes found this letter as the only body-text cluster of long dotted numbers, consistent with the original and the printed pages."
-    },
-    "key_held": "No matching key verified. Public Riksarkivet Racozy-Chiffer-Transsylvanica facsimile and catalogue leads to other keys in the royal correspondence and Oliva material.",
-    "key_check": "The alphabet on facsimile p. 14 does not cover groups 91 and 98. The alphabet on p. 11 gives DHQEAO for the opening groups and its vocabulary numbering differs. No plaintext produced with these keys.",
-    "duplicates": "Repository search by date, Cibinium and R0003533 found a research mention in lead 2243, a separate set of deciphered passages. No existing catalogue row describes the Sibiu letter. No exact open GitHub issue or pull request surfaced by archive identifier or Cibinium.",
-    "verdict": "open"
-   },
-   "needs_archive_scan": "no",
-   "access_note": "Public Riksarkivet scans and a public-domain printed transcription.",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "riksarkivet"
-  },
-  {
    "id": 4024,
    "counted": true,
    "year": 1560,
@@ -141254,93 +141145,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "asge"
-  },
-  {
-   "id": 4332,
-   "counted": true,
-   "year": 1673,
-   "date": "1 February 1673",
-   "title": "Adriaan Paets to Gaspar Fagel, 1 February 1673, numeric cipher passages",
-   "correspondents": "Adriaan Paets, Dutch ambassador to Spain, to Grand Pensionary Gaspar Fagel",
-   "place": "Madrid",
-   "language": "Dutch",
-   "region": "Low Countries",
-   "period": "1651-1700",
-   "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0027–0031",
-   "folio_note": "The following docket on scan 0033 records Paets and 1 February 1673.",
-   "cls": "B",
-   "status": "Numeric cipher passages visible in the official scan. No matching decipherment found for the specified runs.",
-   "why": "The dated dispatch has substantial, directly viewable diplomatic ciphertext.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Adjacent Paets letters with numeric runs and plaintext glosses may provide partial cribs.",
-   "verify": "Transcribe the unglossed numeric strings, compare the glossed sibling letters and check for a parallel text in the States-General or Fagel papers.",
-   "access": "online",
-   "seen": "image",
-   "source": "Nationaal Archief, NL-HaNA 3.01.18 inv. 385, scan 0029; see the inventory, pp. 27 and 95.",
-   "known": "The following docket on scan 0033 records Paets and 1 February 1673.",
-   "open": "Read the selected unglossed numerical cipher passages.",
-   "links": [
-    {
-     "label": "Letter in the archive viewer",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0027"
-    },
-    {
-     "label": "Exact scan in the archive viewer",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0029"
-    },
-    {
-     "label": "Exact cipher image (archive IIIF)",
-     "href": "https://service.archief.nl/iip/iipsrv?IIIF=21/9f/7c/e4/27/d8/40/ad/b8/3d/ba/07/d1/0c/35/24/92255c4d-eee9-4513-944a-5e46d6f0fb13.jp2/full/1400,/0/default.jpg"
-    },
-    {
-     "label": "Finding aid, inv. 385",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/download/pdf#page=95"
-    },
-    {
-     "label": "Finding aid introduction, Paets cipher",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/beschrijving/content_and_structure"
-    },
-    {
-     "label": "Study of the Dutch diplomatic network in Spain",
-     "href": "https://www.academia.edu/38185152/_La_red_diplom%C3%A1tica_de_las_Provincias_Unidas_en_la_corte_espa%C3%B1ola_durante_la_segunda_mitad_del_siglo_XVII_en_Paola_Volpini_ed_Ambasciatori_minori_nella_Spagna_di_et%C3%A0_moderna_Uno_sguardo_europeo_Dimensioni_e_problemi_della_ricerca_storica_1_2014_Rome_2015_pp_131_163"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau, Codex archival research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0029",
-     "extent": "The following docket on scan 0033 records Paets and 1 February 1673. The cipher evidence checked is on scan 0029.",
-     "cipher": "Across the lower half of scan 0029, right: six short chains of small comma-separated numbers interrupt connected Dutch prose. No readings are written over these chains. The archive's introductory description identifies Paets's cipher as undeciphered. The same folder also contains other missives with manuscript glosses. The recorded candidate refers to the visible unglossed spans only."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Paets name variants and relevant Fagel shelfmark yielded no witness for this letter.",
-     "tomokiyo": "Searched the Cryptiana and Satoru indexes for Paets and Fagel. No exact reading was identified.",
-     "lasry": "Searches for Paets in Lasry and HistoCrypt cipher literature did not identify a reading.",
-     "edition": "The national guide 1.02.00 (p. 130) lists Paets diplomatic letters of 1672 and 1674 outside this folder, but it does not give readings. The 14 February 1674 letter in the Staten-Generaal register is addressed to the clerk rather than Gaspar Fagel. The modern study of the Dutch diplomatic network discusses the embassy and does not print a matching cipher reading.",
-     "literature": "The National Archives names Paets's cipher as unread in its introduction. The diplomatic network study and Dutch biographical entry provide mission context without printing readings for these passages."
-    },
-    "key_check": "The folder includes better-glossed cipher passages in other dated Paets letters. Those may help reconstruct the nomenclator. No complete matching key or demonstrated reading of the selected span was found. The separate 1684–1685 key cited for Fagel's archive postdates this letter or belongs to an unverified exchange.",
-    "duplicates": "Local catalogue and leads searched for Paets/Adriaen and for NL-HaNA 3.01.18 inv. 385. The only prior note mentioned the folder as a possible follow-up, without registering a corresponding target. Scans from the same dated letter have been grouped.",
-    "searches": [
-     {
-      "query": "Adriaan Paets Fagel 1 February 1673 3.01.18 385 cipher correspondence",
-      "result": "Official archive references and general diplomatic literature. No matching published decipherment surfaced."
-     },
-     {
-      "query": "Adriaan Paets Fagel cijfer site:cryptiana.web.fc2.com OR site:satoru.net OR site:de-crypt.org OR site:ecp.ep.liu.se",
-      "result": "No matching public record or decipherment located."
-     }
-    ]
-   },
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "nanl"
   },
   {
    "id": 4333,
@@ -167694,6 +167498,574 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
+  },
+  {
+   "id": 4722,
+   "counted": true,
+   "year": 1673,
+   "date": "13 October [1673?]",
+   "title": "Gilbert Burnet to Anne, Duchess of Hamilton, 13 October [1673?]",
+   "correspondents": "[Gilbert Burnet] to Anne, Duchess of Hamilton",
+   "place": "King Street",
+   "language": "English (correspondence context)",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "National Records of Scotland, Hamilton Archives at Lennoxlove, GD406/1/8910",
+   "folio_note": "Lennoxlove calendar no. 8910, printed p. 430, PDF p. 454. Enclosed dedication is separately numbered 8911. The calendar gives the year with a question mark and supplies the sender's name in brackets.",
+   "cls": "B",
+   "status": "Open under the archival evidence exception. The calendar explicitly identifies part of this exact letter as cipher. No reading for the cipher portion was identified in the sources checked. The original has not been inspected.",
+   "why": "A contemporary account to Burnet's patron of his audience with Charles II about the Hamilton Memoirs. The letter and the enclosed dedication are separately numbered.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The date and named correspondent narrow the archival request. Numeric system, cipher extent, contemporary annotations and companion keys need checking against the original.",
+   "verify": "Request the complete GD406/1/8910, including reverse, endorsements, cipher and any attached reading. Compare the visible cipher to contemporary Hamilton material only if the symbol and group inventory supports the comparison. Check the later Historical Manuscripts Commission supplement and Marshall book when accessible.",
+   "source": "Hamilton Archives at Lennoxlove calendar, printed p. 430, PDF p. 454, no. 8910. The entry for the letter describing the royal audience ends with '[Partly in cipher]'.",
+   "links": [
+    {
+     "label": "Lennoxlove calendar, exact item 8910",
+     "href": "https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=454"
+    },
+    {
+     "label": "Clarke and Foxcroft, Life of Gilbert Burnet, pp. 115–116",
+     "href": "https://upload.wikimedia.org/wikipedia/commons/a/a6/A_life_of_Gilbert_Burnet%2C_bishop_of_Salisbury_%28IA_lifeofgilbertbur00clariala%29.pdf#page=167"
+    },
+    {
+     "label": "Foxcroft's edition of letters to Halifax, scope note",
+     "href": "https://upload.wikimedia.org/wikipedia/commons/9/93/Some_unpublished_letters_of_Gilbert_Burnet%2C_the_historian._Edited_from_an_eighteenth-century_transcript_in_the_possession_of_Earl_Spencer_%28IA_someunpublishedl00burnrich%29.pdf#page=15"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=454 (page image read directly; margin reference 8910)",
+     "extent": "The calendar marks one letter partly in cipher. Its cipher length, position in the letter and exact characters are unknown until the original is inspected.",
+     "cipher": "The exact item description ends '[Partly in cipher]'. It does not say whether the original is annotated. The preceding documents and the 30 October follow-up have discrete entries."
+    },
+    "prior_art": {
+     "decode": "Indexed public DECODE results searched by exact shelfmark and correspondent pair. No matching witness or same-pair key record located.",
+     "tomokiyo": "Tomokiyo and indexed historical-cipher work searched by names and exact shelfmark. No exact reading identified.",
+     "lasry": "Indexed Lasry, Cryptologia and HistoCrypt results searched by names and exact shelfmark. No exact reading identified.",
+     "edition": "Clarke and Foxcroft, Life of Gilbert Burnet (1907), pp. 114–117, narrates this London visit from Burnet's retrospective recollections and quotes them. It does not print the 13 October letter to the Duchess. The book's bibliography dates the printed dedication 21 October 1673, a separate document from the covering letter. Foxcroft's Some Unpublished Letters (1907), preface, defines its witnesses as addressed to Halifax between January and September 1680. Airy's Lauderdale Papers draws from Lauderdale's archive. HMC 1887 Hamilton full OCR searched with no exact witness located. The 1932 HMC supplement and Marshall's revised book remain unchecked in full.",
+     "literature": "Rosalind K. Marshall's full searchable thesis on the third Duchess of Hamilton was checked for spaced and unspaced 8910 and 8911, King Street, and Burnet's Memoirs. The returned narrative and distinct citations do not reproduce or cite this letter. The contemporary event and the existence of the dedication are known independently. Neither amounts to a reading of the cipher."
+    },
+    "key_check": "No exact Burnet to Duchess of Hamilton key located. The five surviving Hamilton keys referenced under GD406/1/2197 warrant later comparison if date and symbols overlap; their applicability to GD406/1/8910 is unknown. Lady Margaret Burnet to Lauderdale is a separate correspondence. No direct test was possible without a sample of this cipher.",
+    "duplicates": "Searched catalogue, leads, solved catalogue, research, tracked target paths and indexed project results for GD406/1/8910 and exact correspondent names. Only the Hamilton search's raw calendar excerpt reproduces the entry. GD406/1/8911 is the enclosed dedication, GD406/1/8909 is a letter to Lauderdale dated the same day in the calendar, and GD406/1/8880 is the 30 October follow-up to the Duchess."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "nrs"
+  },
+  {
+   "id": 4723,
+   "counted": true,
+   "year": 1669,
+   "date": "Undated [June or July 1669]",
+   "title": "Lady Margaret Kennedy to the Earl of Lauderdale about rooms at Holyrood, [1669]",
+   "correspondents": "Lady Margaret Kennedy to John Maitland, Earl of Lauderdale",
+   "place": "Scotland",
+   "language": "English or Scots (correspondence context)",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "Tollemache Family Archive, Buckminster, fol. 3630",
+   "folio_note": "Reference as cited by Alan James McSeveney, p. 166 nn. 75-77. The letter is undated. McSeveney infers June or July 1669 from related correspondence.",
+   "cls": "B",
+   "status": "An item-level study of the original describes most of the letter as cipher. It supplies a subject summary and explains one alias. No complete reading was located. The original needs inspection for glosses.",
+   "why": "Records the negotiation over rooms at Holyrood Palace for the 1669 Parliament and Kennedy's intervention on behalf of the Duchess of Hamilton.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "One original is identified by folio. The scholarly description says the cipher occupies most of the letter. Group count and presence of contemporary glosses are unknown. The 1828 edition gives some aligned readings for other letters in this correspondence.",
+   "verify": "Request the complete folio 3630 and any contemporary reading from the Tollemache Family Archive. Compare it with the original and transcribed Kennedy letters at NLS and the published 1828 interlinear readings before attempting a new decipherment.",
+   "source": "Alan James McSeveney, doctoral dissertation, p. 166 nn. 75-77, item-specific study of Tollemache Family Archive fol. 3630.",
+   "links": [
+    {
+     "label": "McSeveney, exact citation and cipher description",
+     "href": "https://stax.strath.ac.uk/downloads/6h440s80w?locale=en#page=175"
+    },
+    {
+     "label": "McSeveney, repositories consulted",
+     "href": "https://stax.strath.ac.uk/downloads/6h440s80w?locale=en#page=21"
+    },
+    {
+     "label": "Tollemache inventory and location",
+     "href": "https://archaeologyreportsonline.com/PDF/ARO29_Newcraighall.pdf#page=69"
+    },
+    {
+     "label": "NLS catalogue, related original correspondence",
+     "href": "https://manuscripts.nls.uk/repositories/2/archival_objects/36335"
+    },
+    {
+     "label": "1828 Bannatyne edition of related letters",
+     "href": "https://deriv.nls.uk/dcn23/8025/80256246.23.pdf"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://stax.strath.ac.uk/downloads/6h440s80w?locale=en#page=175 (exact page visually verified)",
+     "extent": "The historian describes most of this one letter as cipher. Manuscript images were unavailable and its length in groups is unverified.",
+     "cipher": "The description is attached to the letter cited in footnotes 75-77. Neither a cipher transcription nor an interlinear reading is reproduced at that reference."
+    },
+    "prior_art": {
+     "decode": "Exact reference and sender-recipient searches of indexed sources and project records found no matching DECODE witness or decipherment.",
+     "tomokiyo": "Exact-reference and correspondent searches with cipher terms found no matching Cryptiana result.",
+     "lasry": "Exact-reference and historical cryptology searches found no matching published Lasry treatment.",
+     "edition": "The searchable layer of the entire 148-page 1828 edition was checked for Holyrood, room, lodging and June/July terms. The returned printed passages do not reproduce the item. The July Lauderdale-to-Tweeddale correspondence printed by Paton is a separate exchange. NLS catalogue group descriptions point to further original and transcribed Kennedy letters with no item-level claim to a copy of fol. 3630.",
+     "literature": "McSeveney discusses the actual folio, gives two points from the letter and interprets the alias G. His discussion supplies no complete text or connected cipher reading. His p. 183 n. 30 separately describes a letter to Tweeddale, NLS MS 7003 ff. 102-103, on overlapping subjects. The 1979 HMC inventory is independently cited, but its item text remains inaccessible."
+    },
+    "key_check": "McSeveney p. 9 reports no known extant key and cites Kennedy's reference to one at NLS MS 3136 f. 147. The 1828 editor's interlinear readings for other Kennedy-to-Lauderdale letters can seed a partial lookup. The values and system in fol. 3630 are unavailable for a direct test.",
+    "duplicates": "Exact shelfmark, names and subject checked against catalogue and leads. The identified July Lauderdale replies and Kennedy's NLS MS 7003 ff. 102-103 letter have other correspondents. Any alternate manuscript copy remains to be established by direct collation."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "nls"
+  },
+  {
+   "id": 4724,
+   "counted": true,
+   "year": 1657,
+   "date": "20 February 1657 (New Style)",
+   "title": "Thomas Maynard to John Thurloe, Lisbon, 20 February 1657 (coded destination and intelligence agent)",
+   "correspondents": "Thomas Maynard, English consul in Lisbon, to John Thurloe",
+   "place": "Lisbon to London",
+   "language": "English",
+   "region": "Portugal",
+   "period": "1651-1700",
+   "shelfmark": "Bodleian Library, MS. Rawl. A. 47, p. 140 (Birch manuscript citation)",
+   "folio_note": "Birch volume VI, pp. 48–50, with the cipher on p. 49. Birch cites manuscript volume XLVII, p. 140. No claim is made about modern foliation.",
+   "cls": "C",
+   "status": "Birch prints an unglossed destination and a 14-group personal name, then repeats the final five groups. No exact reading or matching key was found.",
+   "why": "The concealed values identify the destination of a ship Maynard used to gather intelligence and the English merchant he enlisted privately.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The printed groups and clear context are accessible. The short name and single place code make a key or another witness particularly valuable.",
+   "verify": "Collate the original manuscript and surviving contemporary merchant correspondence, and test any further Lisbon or independently aligned Maynard nomenclature.",
+   "source": "Thomas Birch, ed., A Collection of the State Papers of John Thurloe (1742), vol. VI, pp. 48–50, public print scan.",
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "access_note": "The edition prints the cipher groups on p. 49. The original manuscript has not been collated.",
+   "repository": "bodleian",
+   "links": [
+    {
+     "label": "Birch p. 48: item heading and manuscript citation",
+     "href": "https://archive.org/download/collectionofstat06thur/page/n55/mode/1up"
+    },
+    {
+     "label": "Birch p. 49: ciphertext",
+     "href": "https://archive.org/download/collectionofstat06thur/page/n56/mode/1up"
+    },
+    {
+     "label": "Birch p. 50: continuation and postscript",
+     "href": "https://archive.org/download/collectionofstat06thur/page/n57/mode/1up"
+    },
+    {
+     "label": "Tomokiyo, reconstructed ciphers of Thurloe's agents",
+     "href": "https://cryptiana.web.fc2.com/code/thurloe.htm"
+    },
+    {
+     "label": "Historical Association study of Maynard's consulship",
+     "href": "https://www.bhsportugal.org/uploads/fotos_artigos/files/ConsulThomasMaynard1656-1689.pdf"
+    }
+   ],
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://archive.org/download/collectionofstat06thur/page/n56/mode/1up",
+     "extent": "Visually checked print pp. 48–50. Page 49 prints 20 group occurrences, 15 positions after removing the repeated surname, and 12 distinct numerical values.",
+     "cipher": "Ship's destination: 158. Merchant name: 96 20 66 31 20 96 39 30 2 22 50 21 30 75. Repeated surname: 22 50 21 30 75. No printed plaintext gloss accompanies those groups."
+    },
+    "prior_art": {
+     "decode": "The checked project inventories and local DECODE dumps have no match for Thomas Maynard, Tho. Maynard, Rawl. A. 47, or the opening groups 96 20 66 31 20 96.",
+     "tomokiyo": "The full Thurloe agent survey did not name Maynard. Tested all five relevant surviving table reconstructions as documented in the accompanying note.",
+     "lasry": "Exact correspondent, date and shelfmark queries returned no matching reading or published cryptanalytic treatment.",
+     "edition": "Birch pp. 48–50 print the exact numbers unglossed. The separate letter of the same date on p. 48 lacks the covert agent passage. No alternative edition giving the targeted values in plaintext was located.",
+     "literature": "The Historical Association study establishes the consul and his intelligence setting. Exact-date and agent-specific searches found no published identification of the cipher values. Other merchants named in the clear remain unverified hypotheses."
+    },
+    "key_check": "Direct lookups against Tomokiyo's published Meadowe, Jephson, Bampfield I, Bampfield II and Marshall alphabet reconstructions produced ?ec??, tuxnh, eofe?, a?cae and emegs respectively for the repeated surname, with ? an absent value in the public reconstruction. Full-name trials also fail to give a credible reading. The independent Marshall p. 374 same-key control gives 'goeth tomorrow'. No local value for 158 was established.",
+    "duplicates": "Birch prints a separate same-day dispatch cited as manuscript p. 139. It contains overlapping maritime reporting, but no covert agent passage or replacement of the two target values. The p. 140 dispatch refers separately to sending a duplicate of its previous dispatch from sixteen days earlier. No match was found in active leads, solved material or the indexed local DECODE corpus.",
+    "searches": [
+     {
+      "query": "Thomas Maynard Thurloe 20 February 1657 English merchant cipher Rawlinson 47",
+      "result": "No alternate reading identified. Birch's two adjacent dispatches were visually compared."
+     },
+     {
+      "query": "Thomas Maynard Tho. Maynard Rawl. A. 47 96 20 66 31 20 96 in known.py",
+      "result": "No matches for these individually queried strings in the local known corpora."
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4725,
+   "counted": true,
+   "year": 1659,
+   "date": "15 April 1659",
+   "title": "Unknown correspondent (possibly Silius Titus) to John Mordaunt, 15 April 1659 (coded meeting place and participant)",
+   "correspondents": "Unknown writer, possibly Silius Titus, to John Mordaunt",
+   "place": "England likely",
+   "language": "English",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "John Rylands Research Institute and Library, English MS 55 (Spencer 19140), Coate edition no. 13",
+   "folio_note": "Coate pp. 6–7, no. 13. The Historic Manuscripts Commission transcribes the same item under Lord Braye's manuscripts, p. 192. Manuscript page or folio number was not independently confirmed.",
+   "cls": "C",
+   "status": "Two scholarly editions preserve the same unglossed code groups for a royalist courier, a meeting place and a participant. Coate gives contextual hypotheses for two values.",
+   "why": "The remaining groups identify where Mordaunt met another participant in Restoration negotiations and who attended.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The residual consists of two small spans and a repeated bearer code. Complete reading depends on a matching key or correspondence.",
+   "verify": "Collate the manuscript, examine potential Titus and Massey cipher material, and compare the documented 1659 negotiations with an independently aligned reading.",
+   "source": "Historic Manuscripts Commission, Tenth Report, Appendix VI (1887), p. 192, and Mary Coate, The Letter-Book of John Viscount Mordaunt, 1658–1660 (1945), no. 13.",
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "access_note": "Exact group sequences are printed in both public editions. The original Rylands letter-book was not visually collated.",
+   "links": [
+    {
+     "label": "HMC p. 192, full letter with figures",
+     "href": "https://archive.org/download/manuscriptsofmar00grea_0/page/n201/mode/1up"
+    },
+    {
+     "label": "Coate p. 6, no. 13 title and date",
+     "href": "https://archive.org/download/in.ernet.dli.2015.227199/page/n27/mode/1up"
+    },
+    {
+     "label": "Coate p. 7, figures and editorial note",
+     "href": "https://archive.org/download/in.ernet.dli.2015.227199/page/n28/mode/1up"
+    },
+    {
+     "label": "Tomokiyo's Charles II and royalist cipher survey",
+     "href": "https://cryptiana.web.fc2.com/code/charlesii.htm"
+    },
+    {
+     "label": "Hyde–Barwick key transcription",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/hyde/barwick_key.py"
+    },
+    {
+     "label": "Brown's later study of the Rylands manuscript",
+     "href": "https://doi.org/10.7227/BJRL.94.2.2"
+    }
+   ],
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://archive.org/download/manuscriptsofmar00grea_0/page/n201/mode/1up",
+     "extent": "Full HMC letter and Coate abstract visually checked. Six group occurrences and five distinct values. The principal remaining span consists of two values for a place or related phrase and two for a person or title.",
+     "cipher": "The bearer is identified twice as 120. The writer regrets missing a meeting at 582.147 where Mordaunt and 95.365 were present. SHA-256 of the six groups joined by single spaces, with no trailing newline, is 9be1e61f2a5ee67eba08fd8c9e10ec09954590e88a7325bca64d8561b8f6b2d4."
+    },
+    "prior_art": {
+     "decode": "Exact date, sender hypothesis, Rylands shelfmark and cipher values checked against project ledgers and indexed DECODE searches. No matching exact record or reading surfaced.",
+     "tomokiyo": "The Charles II and Wallis surveys give other Mordaunt interception history and Massey's later numerical key structure. Neither gives an exact reading of this April 1659 letter.",
+     "lasry": "No exact dated cryptanalytic reading was found in targeted correspondent, shelfmark and cipher group searches.",
+     "edition": "HMC prints the entire text with the five numerical values unglossed. Coate repeats the groups, says the key was not found, and reports a search for the referenced March 16 dispatch in the Clarendon, Nicholas and Mordaunt papers. She suggests that Titus may be the writer, that 365 may refer to Waller, and points to Massey using 120 for himself in a March 1660 letter to Hyde.",
+     "literature": "The HMC text and the later edition have the same cipher values in the same roles. Brown's bibliographical study concerns the preparation and incompleteness of the letter-book. The contemporary related documents cited by Coate establish context and possible identities."
+    },
+    "key_check": "The published Hyde–Barwick direct lookups for 120 / 582 147 / 95 365 yield se / Fleet er / ja resist and do not fit the HMC syntax. Tomokiyo's published reconstruction image of the 1660 Massey–Hyde alphabet covers only figures 1–43. The few printed vocabulary examples alongside it also lack the exact target groups. A conservative OCR match against the aligned Hillier Titus material of 1648 establishes no independent mapping for the five values and cannot exclude the 1648 cipher conclusively.",
+    "duplicates": "The 1887 HMC text and 1945 Coate abstract are two publications of one item, counted together. Existing catalogue 472 and closed leads 909 and 975 concern different correspondents, dates and manuscript holdings.",
+    "searches": [
+     {
+      "query": "Mordaunt Titus Massey 15 April 1659 582 147 95 365 English MS 55",
+      "result": "Two complementary editions and Coate's contextual hypotheses. No confirmed place or participant lookup found."
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4726,
+   "counted": true,
+   "year": 1577,
+   "date": "18 October 1577",
+   "title": "Diego Guzmán de Silva to Don Juan of Austria, 18 October 1577",
+   "correspondents": "Diego Guzmán de Silva to Don Juan of Austria",
+   "place": "Venice",
+   "language": "Spanish (correspondence context)",
+   "region": "Italy",
+   "period": "1560-1589",
+   "shelfmark": "Archivo de la Fundación Casa de Alba, Palacio de Liria, Caja 121, no. 44, f. 129",
+   "folio_note": "Calderón Ortega (2022), printed p. 213 n. 47, assigns this exact reference. Dates in brackets are qualified.",
+   "cls": "B",
+   "status": "The historian identifies unread cipher in the specific original. The cited cipher span still needs inspection in the archive.",
+   "why": "Calderón Ortega explicitly says several unread lines prevent him from giving the contents of the cipher passage, in the discussion of the royal letter and the appointment of Alessandro Farnese.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The original is identified to box, item and folio. Existing deciphers of near-date dispatches may help identify the applicable numerical table. Original group count and annotations are unverified.",
+   "verify": "Request the complete item and any contemporary decipherment from the archive. Collate matching copies and try the related tables after the cipher groups are available.",
+   "source": "José Manuel Calderón Ortega, Tiempos Modernos 12(44), 2022, printed p. 213 n. 47.",
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "links": [
+    {
+     "label": "Original scholarly discussion and exact archival reference",
+     "href": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=6"
+    },
+    {
+     "label": "Universidad de Alcalá research record and source references",
+     "href": "https://portalcientifico.uah.es/documentos/63194e5b08e10104413bb678?lang=es"
+    },
+    {
+     "label": "Casa de Alba archive and researcher access",
+     "href": "https://www.fundacioncasadealba.com/en/archivo"
+    },
+    {
+     "label": "Simancas key exhibit for Guzmán de Silva",
+     "href": "https://www.cultura.gob.es/dam/jcr%3Af6d7d0cf-2fb0-46d6-a44a-9b1d2f21c605/Relaci#page=7"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=6 (printed page and footnote visually verified)",
+     "extent": "Calderón Ortega explicitly says several unread lines prevent him from giving the contents of the cipher passage, in the discussion of the royal letter and the appointment of Alessandro Farnese. Exact lengths cannot be measured without the original.",
+     "cipher": "The author directly associates the unread cipher with Caja 121, no. 44, f. 129. The article does not reproduce its groups."
+    },
+    "prior_art": {
+     "decode": "Checked exact archive references, the sender/context and dates against catalogue and leads and indexed DECODE searches. No exact record or reading was found.",
+     "tomokiyo": "Targeted Tomokiyo and historical cipher searches returned related Habsburg cipher systems without a reading of this specific item.",
+     "lasry": "Sender, date and archival reference searches found no exact published cryptanalytic treatment.",
+     "edition": "The full 2022 article identifies the exact cipher as unread and publishes a summary of other content. The digitized 1891 Casa de Alba selection was searched by sender and dates. The returned Guzmán items and 1578 Italian diplomatic papers concern other correspondents or dates.",
+     "literature": "The 2022 study gives separate shelfmarks for the Simancas copies and for several Casa de Alba decipherments. The 1879 Vázquez work supplies historical context for Farnese’s arrival. A separate 1578 Pérez letter to the same governor has its own recent decipherment."
+    },
+    "key_check": "Possible comparisons include the 1574 general key sent to Guzmán (AGS EST,LEG,1,1,1,71), the changed general cipher announced to ministers in Italy on 4 February 1577 (AGS Estado 1410 no. 196), and the partly reconstructed Genoa numerical syllabary of 1577. The 25 October Liria item 45 and its matching decipherment in item 52 are a direct same-correspondent comparison. The unpublished target groups were unavailable for testing.",
+    "duplicates": "Item 45 f. 131 is the 25 October dispatch. Item 52 ff. 145-146 carries that dispatch’s decipherment. The reverse-direction 25 October letter in Simancas, Estado 1520 ff. 99-100, discusses related events and is a separate witness. The checked local ledger has no item with this exact reference."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ags"
+  },
+  {
+   "id": 4727,
+   "counted": true,
+   "year": 1577,
+   "date": "29 November 1577",
+   "title": "Diego Guzmán de Silva to Don Juan of Austria, 29 November 1577",
+   "correspondents": "Diego Guzmán de Silva to Don Juan of Austria",
+   "place": "Venice",
+   "language": "Spanish (correspondence context)",
+   "region": "Italy",
+   "period": "1560-1589",
+   "shelfmark": "Archivo de la Fundación Casa de Alba, Palacio de Liria, Caja 121, no. 50, f. 141",
+   "folio_note": "Calderón Ortega (2022), printed p. 215 n. 55, assigns this exact reference. Dates in brackets are qualified.",
+   "cls": "B",
+   "status": "The historian identifies unread cipher in the specific original. The cited cipher span still needs inspection in the archive.",
+   "why": "Footnote 55 says the document is partly in cipher and identifies the cipher as unread. The narrative summarizes the ambassador’s uncertainty over whether Farnese had departed.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The original is identified to box, item and folio. Existing deciphers of near-date dispatches may help identify the applicable numerical table. Original group count and annotations are unverified.",
+   "verify": "Request the complete item and any contemporary decipherment from the archive. Collate matching copies and try the related tables after the cipher groups are available.",
+   "source": "José Manuel Calderón Ortega, Tiempos Modernos 12(44), 2022, printed p. 215 n. 55.",
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "links": [
+    {
+     "label": "Original scholarly discussion and exact archival reference",
+     "href": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8"
+    },
+    {
+     "label": "Universidad de Alcalá research record and source references",
+     "href": "https://portalcientifico.uah.es/documentos/63194e5b08e10104413bb678?lang=es"
+    },
+    {
+     "label": "Casa de Alba archive and researcher access",
+     "href": "https://www.fundacioncasadealba.com/en/archivo"
+    },
+    {
+     "label": "Simancas key exhibit for Guzmán de Silva",
+     "href": "https://www.cultura.gob.es/dam/jcr%3Af6d7d0cf-2fb0-46d6-a44a-9b1d2f21c605/Relaci#page=7"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8 (printed page and footnote visually verified)",
+     "extent": "Footnote 55 says the document is partly in cipher and identifies the cipher as unread. The narrative summarizes the ambassador’s uncertainty over whether Farnese had departed. Exact lengths cannot be measured without the original.",
+     "cipher": "The author directly associates the unread cipher with Caja 121, no. 50, f. 141. The article does not reproduce its groups."
+    },
+    "prior_art": {
+     "decode": "Checked exact archive references, the sender/context and dates against catalogue and leads and indexed DECODE searches. No exact record or reading was found.",
+     "tomokiyo": "Targeted Tomokiyo and historical cipher searches returned related Habsburg cipher systems without a reading of this specific item.",
+     "lasry": "Sender, date and archival reference searches found no exact published cryptanalytic treatment.",
+     "edition": "The full 2022 article identifies the exact cipher as unread and publishes a summary of other content. The digitized 1891 Casa de Alba selection was searched by sender and dates. The returned Guzmán items and 1578 Italian diplomatic papers concern other correspondents or dates.",
+     "literature": "The 2022 study gives separate shelfmarks for the Simancas copies and for several Casa de Alba decipherments. The 1879 Vázquez work supplies historical context for Farnese’s arrival. A separate 1578 Pérez letter to the same governor has its own recent decipherment."
+    },
+    "key_check": "Possible comparisons include the 1574 general key sent to Guzmán (AGS EST,LEG,1,1,1,71), the changed general cipher announced to ministers in Italy on 4 February 1577 (AGS Estado 1410 no. 196), and the partly reconstructed Genoa numerical syllabary of 1577. The 25 October Liria item 45 and its matching decipherment in item 52 are a direct same-correspondent comparison. The unpublished target groups were unavailable for testing.",
+    "duplicates": "Item 49 is a 22 November Guzmán dispatch with its own decipherment. Item 51 is associated with a fresh update in early December. The surviving date and separate folio distinguish item 50 from both. The checked local ledger has no item with this exact reference."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ags"
+  },
+  {
+   "id": 4728,
+   "counted": true,
+   "year": 1577,
+   "date": "[Around 6 December 1577]",
+   "title": "Liria box 121 item 51, cipher witness on Farnese’s instructions, [December 1577]",
+   "correspondents": "Guzmán de Silva and Alessandro Farnese correspondence context; exact sender and recipient unconfirmed",
+   "place": "Venice–Parma correspondence context",
+   "language": "Spanish (correspondence context)",
+   "region": "Italy",
+   "period": "1560-1589",
+   "shelfmark": "Archivo de la Fundación Casa de Alba, Palacio de Liria, Caja 121, no. 51, ff. 142-143",
+   "folio_note": "Calderón Ortega (2022), printed p. 215 n. 56, assigns this exact reference. Dates in brackets are qualified.",
+   "cls": "B",
+   "status": "The historian identifies unread cipher in the specific original. The cited cipher span still needs inspection in the archive.",
+   "why": "Footnote 56 explicitly identifies the unread cipher in this exact item. The text cites it for the ambassador learning that Farnese had received his instructions. The attribution and precise document date still need collation.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The original is identified to box, item and folio. Existing deciphers of near-date dispatches may help identify the applicable numerical table. Original group count and annotations are unverified.",
+   "verify": "Request the complete item and any contemporary decipherment from the archive. Collate matching copies and try the related tables after the cipher groups are available.",
+   "source": "José Manuel Calderón Ortega, Tiempos Modernos 12(44), 2022, printed p. 215 n. 56.",
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "links": [
+    {
+     "label": "Original scholarly discussion and exact archival reference",
+     "href": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8"
+    },
+    {
+     "label": "Universidad de Alcalá research record and source references",
+     "href": "https://portalcientifico.uah.es/documentos/63194e5b08e10104413bb678?lang=es"
+    },
+    {
+     "label": "Casa de Alba archive and researcher access",
+     "href": "https://www.fundacioncasadealba.com/en/archivo"
+    },
+    {
+     "label": "Simancas key exhibit for Guzmán de Silva",
+     "href": "https://www.cultura.gob.es/dam/jcr%3Af6d7d0cf-2fb0-46d6-a44a-9b1d2f21c605/Relaci#page=7"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8 (printed page and footnote visually verified)",
+     "extent": "Footnote 56 explicitly identifies the unread cipher in this exact item. The text cites it for the ambassador learning that Farnese had received his instructions. The attribution and precise document date still need collation. Exact lengths cannot be measured without the original.",
+     "cipher": "The author directly associates the unread cipher with Caja 121, no. 51, ff. 142-143. The article does not reproduce its groups."
+    },
+    "prior_art": {
+     "decode": "Checked exact archive references, the sender/context and dates against catalogue and leads and indexed DECODE searches. No exact record or reading was found.",
+     "tomokiyo": "Targeted Tomokiyo and historical cipher searches returned related Habsburg cipher systems without a reading of this specific item.",
+     "lasry": "Sender, date and archival reference searches found no exact published cryptanalytic treatment.",
+     "edition": "The full 2022 article identifies the exact cipher as unread and publishes a summary of other content. The digitized 1891 Casa de Alba selection was searched by sender and dates. The returned Guzmán items and 1578 Italian diplomatic papers concern other correspondents or dates.",
+     "literature": "The 2022 study gives separate shelfmarks for the Simancas copies and for several Casa de Alba decipherments. The 1879 Vázquez work supplies historical context for Farnese’s arrival. A separate 1578 Pérez letter to the same governor has its own recent decipherment."
+    },
+    "key_check": "Possible comparisons include the 1574 general key sent to Guzmán (AGS EST,LEG,1,1,1,71), the changed general cipher announced to ministers in Italy on 4 February 1577 (AGS Estado 1410 no. 196), and the partly reconstructed Genoa numerical syllabary of 1577. The 25 October Liria item 45 and its matching decipherment in item 52 are a direct same-correspondent comparison. The unpublished target groups were unavailable for testing.",
+    "duplicates": "Item 50 f. 141 has the earlier report that Farnese’s departure was unknown. Item 52 ff. 145-146 is the plaintext for item 45, not identified as a reading of item 51. Vázquez p. 71 is cited separately for Farnese’s arrival, at note 57. The checked local ledger has no item with this exact reference."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ags"
+  },
+  {
+   "id": 4729,
+   "counted": true,
+   "year": 1578,
+   "date": "[10 January 1578, revised dispatch]",
+   "title": "Diego Guzmán de Silva to Don Juan of Austria, revised dispatch, [10 January 1578]",
+   "correspondents": "Diego Guzmán de Silva to Don Juan of Austria",
+   "place": "Venice",
+   "language": "Spanish (correspondence context)",
+   "region": "Italy",
+   "period": "1560-1589",
+   "shelfmark": "Archivo de la Fundación Casa de Alba, Palacio de Liria, Caja 121, no. 57, f. 153",
+   "folio_note": "Calderón Ortega (2022), printed p. 215 n. 65, assigns this exact reference. Dates in brackets are qualified.",
+   "cls": "B",
+   "status": "The historian identifies unread cipher in the specific original. The cited cipher span still needs inspection in the archive.",
+   "why": "Calderón Ortega says the part of the revised letter responding to the governor’s news is in cipher. Footnote 65 states that this exact item is in cipher and partly unread. The target is the unread part.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The original is identified to box, item and folio. Existing deciphers of near-date dispatches may help identify the applicable numerical table. Original group count and annotations are unverified.",
+   "verify": "Request the complete item and any contemporary decipherment from the archive. Collate matching copies and try the related tables after the cipher groups are available.",
+   "source": "José Manuel Calderón Ortega, Tiempos Modernos 12(44), 2022, printed p. 215 n. 65.",
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "links": [
+    {
+     "label": "Original scholarly discussion and exact archival reference",
+     "href": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8"
+    },
+    {
+     "label": "Universidad de Alcalá research record and source references",
+     "href": "https://portalcientifico.uah.es/documentos/63194e5b08e10104413bb678?lang=es"
+    },
+    {
+     "label": "Casa de Alba archive and researcher access",
+     "href": "https://www.fundacioncasadealba.com/en/archivo"
+    },
+    {
+     "label": "Simancas key exhibit for Guzmán de Silva",
+     "href": "https://www.cultura.gob.es/dam/jcr%3Af6d7d0cf-2fb0-46d6-a44a-9b1d2f21c605/Relaci#page=7"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8 (printed page and footnote visually verified)",
+     "extent": "Calderón Ortega says the part of the revised letter responding to the governor’s news is in cipher. Footnote 65 states that this exact item is in cipher and partly unread. The target is the unread part. Exact lengths cannot be measured without the original.",
+     "cipher": "The author directly associates the unread cipher with Caja 121, no. 57, f. 153. The article does not reproduce its groups."
+    },
+    "prior_art": {
+     "decode": "Checked exact archive references, the sender/context and dates against catalogue and leads and indexed DECODE searches. No exact record or reading was found.",
+     "tomokiyo": "Targeted Tomokiyo and historical cipher searches returned related Habsburg cipher systems without a reading of this specific item.",
+     "lasry": "Sender, date and archival reference searches found no exact published cryptanalytic treatment.",
+     "edition": "The full 2022 article identifies the exact cipher as unread and publishes a summary of other content. The digitized 1891 Casa de Alba selection was searched by sender and dates. The returned Guzmán items and 1578 Italian diplomatic papers concern other correspondents or dates.",
+     "literature": "The 2022 study gives separate shelfmarks for the Simancas copies and for several Casa de Alba decipherments. The 1879 Vázquez work supplies historical context for Farnese’s arrival. A separate 1578 Pérez letter to the same governor has its own recent decipherment."
+    },
+    "key_check": "Possible comparisons include the 1574 general key sent to Guzmán (AGS EST,LEG,1,1,1,71), the changed general cipher announced to ministers in Italy on 4 February 1577 (AGS Estado 1410 no. 196), and the partly reconstructed Genoa numerical syllabary of 1577. The 25 October Liria item 45 and its matching decipherment in item 52 are a direct same-correspondent comparison. The unpublished target groups were unavailable for testing.",
+    "duplicates": "The governor’s 17 December letter is an incoming message and the historian did not find it. The following 24 January dispatch, item 58, has its own deciphers at Liria and Simancas, Estado 1517 f. 22r. The checked local ledger has no item with this exact reference."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ags"
   }
  ]
 }

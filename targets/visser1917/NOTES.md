@@ -1,6 +1,6 @@
 # Kolbeck and Olga de Visser's symbol message for San Antonio, seized at Laredo, February 1917 (BI case OG 2889)
 
-Status: in progress. Contributed by WAINUT (27 Oct 2026). Located, not deciphered; open work is listed under
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Contributed by WAINUT (27 Oct 2026). Located, not deciphered; open work is listed under
 Remaining gaps and Escalation. The ciphertext and a key strip survive as
 photostats in the Bureau of Investigation file. No transcription and no decryption were made. The site page and the
 ledger rows are left to the maintainer.

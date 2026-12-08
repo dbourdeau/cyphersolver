@@ -1770,6 +1770,8 @@ body:has(.ms-bg) ul.findings li[data-mirror] .fth .sc{mix-blend-mode:multiply;fi
 .nav .navlab{font:600 var(--fs-xs) var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-left:1rem;margin-right:-.4rem;border-left:1px solid var(--rule);white-space:nowrap}
 .nav .links > a.navcat + a:not(.navcat){padding-left:1rem;border-left:1px solid var(--rule)}
 @media (min-width:901px){.nav .links{gap:.9rem}.nav .searchbtn > span{display:none}.nav .navlab{padding-left:.9rem}.nav .links > a.navcat + a:not(.navcat){padding-left:.9rem}}
+/* "Unsolved catalogue" on two lines in the desktop bar: the header is capped at 980px and one line overflows it */
+@media (min-width:901px){.nav .links > a.navcat:has(> .ncpre){line-height:1.1;text-align:center}.nav .links > a.navcat > .ncpre{display:block}}
 @media (max-width:900px){.nav .navlab{display:block;border:0;padding:.9rem .2rem .1rem;margin:0}.nav .links > a.navcat + a:not(.navcat){border-left:0;padding-left:.2rem}}
 .hb-t b,body:has(.ms-bg) .hb-t b{font-size:var(--fs-2xl);line-height:1.15;letter-spacing:0}
 .hb-t .hb-n{display:block;margin-top:.2rem;font-family:var(--ui);font-size:var(--fs-ui);color:var(--ink2)}

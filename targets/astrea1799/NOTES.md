@@ -1,6 +1,6 @@
 # Rozier to Talleyrand, an VII (Oct-Nov 1798): the cipher letters of the Gibraltar packet, sent to Adams in March 1799
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Blocked on images: the text is only on MHS microfilm reel 393, which makes it workable once the reel is
 seen. Contributed by WAINUT (27 Oct 2026). A pointer, not a reading. The ciphertext has not been seen: it is not

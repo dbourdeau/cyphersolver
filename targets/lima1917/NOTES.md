@@ -1,6 +1,6 @@
 # German Minister at Lima (Perl) cipher telegrams, May 1917 - Jan 1918 (Unsolved Catalogue no. 658)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 No longer blocked (27 Oct 2026): the file is scanned on M336 roll 64 (see below). Not yet transcribed; nothing below
 rests on a sight of a telegram, only on the catalogue OCR.
