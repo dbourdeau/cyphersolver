@@ -349,6 +349,15 @@
    ],
    "result": "partial",
    "what": "Claims review follow-up: the glossed September-October 1648 Oñate dispatches of OSUNA,CT.8,D.5 (PARES 3939460) searched for the royal letter's four open code signs; 35 of 37 frames between 199 and 300 read against their marginal glosses (208, 299 not read). 124 = ello glossed four times (228 'para ello', 'con ellas' with a stroke; 229 'a ello haze merito'; 231 'todos ellos'); 74 = como twice on 280 ('como lo espero', 'tanto como'); both fit the royal letter ('Veo como pasastis', 'que en ello considera', 'ofreciendo en ello') and were added to key_K2b_additions.tsv. Underlined A glossed 'Italia' (204, 228), no sense in the royal letter, not adopted; ✗11 not found. Royal letter 126 of 133 cipher words sure (94.7%, was 123 of 134); both letters 177 of 189 (0.937). One reviewer, PARES resolution."
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "failed",
+   "what": "Second pass for the underlined A and the cross with 11: frames 208 and 299 and the 8 and 11 September glossed dispatches (frames 175-184, 186-188) of OSUNA,CT.8,D.5 read, completing every glossed K2 frame of the unit; copies A and B of the royal letter re-read on PARES 3939398 images 2 and 5. Both copies have the same underlined A and write the cross with 11 as one group (copy A separates groups with dots); 11 alone is c in the glosses (175 escritorio, 227 credito, 229 discreto), giving no sense after que; 74 confirmed in copy A; 124 recurs (176-178, 187). Neither sign settled; both gaps now blocked as no-key-material. Counts unchanged (126 of 133; 177 of 189)."
   }
  ],
  "outcome": {
@@ -429,13 +438,13 @@
   "gaps": [
    {
     "item": "24 Jul 1648: underlined A ('los [A]s')",
-    "blocker": "open-codes",
-    "detail": "glossed 'Italia' in the Oñate dispatches of OSUNA,CT.8,D.5 (frames 204, 228), which gives no sense here; the sign may differ; re-read copies A and B (workable)"
+    "blocker": "no-key-material",
+    "detail": "the only reachable glossed occurrences (OSUNA,CT.8,D.5 frames 204, 228) read 'Italia', which gives no sense here; both copies re-read on 8 Dec 2026 carry the same sign; every glossed K2 frame of the unit read"
    },
    {
     "item": "24 Jul 1648: cross with 11 (✗11)",
-    "blocker": "open-codes",
-    "detail": "not found in 35 of 37 frames 199-300 of OSUNA,CT.8,D.5 searched on 8 Dec 2026; frames 208 and 299 unread (workable)"
+    "blocker": "no-key-material",
+    "detail": "one group in both copies; 11 alone is c in the glosses (frames 175, 227, 229), no sense after que; not found in any of the 50 glossed K2 frames of OSUNA,CT.8,D.5 (175-188, 199-300)"
    },
    {
     "item": "24 Jul 1648: the group before 'respondió' (copy B el, copy A ol)",
@@ -464,8 +473,8 @@
    },
    {
     "item": "20 Oct 1648, line 7: code 169",
-    "blocker": "open-codes",
-    "detail": "occurs once, no glossed occurrence found; 'provincia' is a guess from context"
+    "blocker": "no-key-material",
+    "detail": "occurs once; not seen in the 50 glossed K2 frames of OSUNA,CT.8,D.5 read on 8 Dec 2026 (read for other signs, so it could have been passed over); 'provincia' is a guess from context"
    },
    {
     "item": "20 Oct 1648, line 2: 57 in 'quejas'",
