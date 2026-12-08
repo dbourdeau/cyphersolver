@@ -284,6 +284,12 @@
    "kind": "verification",
    "what": "DECODE R4126 (Chifferklaver låda II:24, public 17-page PDF I28822) fetched; the alphabet grid on its last page compared with key.tsv: 48 of the 49 letter codes agree, 19 of the 20 block-inferred among them; 12 = z is in the uncropped Z column. 18 = m, so the trailing 20.18 of P3_L12 is m m. Nomenclator pages not read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Second maintainer pass: the three clear readings of R4339 where the edition differs re-read on DECODE I26004 and I26005 at 300 dpi: ss. (not 55), Sij (not Ty), meent (not emot), all as the edition reads; reading_r4339_aosb.md updated. R4338 (I26000-I26002) and R4340 (I26011-I26013) opened: their cipher stands only in the glossed passages already in the gloss tables (3719 on f. 32v missing); outcome.texts entries added for both as partial, decoded, not read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -357,14 +363,9 @@
   "grades": "unknown",
   "gaps": [
    {
-    "item": "R4338 and R4340, full transcription and reading",
+    "item": "R4338 and R4340, transcription in context and reading",
     "blocker": "not-attempted",
-    "detail": "Only the glossed rows are transcribed. R4340 is in AOSB II:14 as Reg.nr 4673 (Hamburg, 15 Aug 1633); for R4338 the database has a Hamburg letter of 8/18 June 1633 (Reg.nr 4668) with no cipher notes and none of the glossed names: another letter or a summary, not settled."
-   },
-   {
-    "item": "R4339, three clear-text readings that differ from the edition (55 / ss., Ty / Sij, emot / meent)",
-    "blocker": "not-attempted",
-    "detail": "A re-read of the DECODE images (I26004, I26005) settles them; the cipher count is not affected."
+    "detail": "Their cipher stands only in the glossed passages (images opened 8 Dec 2026), and those groups are in glosses_r4338_r4340.tsv and glosses_r4340_f32r_additions.tsv with the contemporary glosses (one group on f. 32v, 3719, missing). Not done: the clear text around them, a reading and a translation. R4340 is in AOSB II:14 as Reg.nr 4673 (Hamburg, 15 Aug 1633); for R4338 the database has a Hamburg letter of 8/18 June 1633 (Reg.nr 4668) with no cipher notes and none of the glossed names: another letter or a summary, not settled."
    }
   ],
   "texts": [
@@ -387,8 +388,32 @@
      "by": "Claude (AI agent), maintainer review",
      "date": "2026-12-08",
      "reader_kind": "model",
-     "note": "Built from our transcription and decode_r4339_aosb.txt (all 106 groups valued, 50 from AOSB II:14 or the R4126 grid); every cipher word construes with the clear Swedish and Latin around it, as the edition reads it. Grade B: two clear words taken from the edition ([?Sij], [?meent]) and the translation of 17th-century Swedish is a working one by one reader."
+     "note": "Built from our transcription and decode_r4339_aosb.txt (all 106 groups valued, 50 from AOSB II:14 or the R4126 grid); every cipher word construes with the clear Swedish and Latin around it, as the edition reads it. Grade B: two clear words of our transcription corrected on the images to the edition's (Sij, meent; 8 Dec 2026), and the translation of 17th-century Swedish is a working one by one reader."
     }
+   },
+   {
+    "doc": "R4338",
+    "label": "R4338, Hamburg, 8/18 June 1633 (glossed passages only: f. 20r ll. 23-26, f. 20v ll. 29-34)",
+    "transcription": "glosses_r4338_r4340.tsv",
+    "decryption": "glosses_r4338_r4340.tsv",
+    "state": "decoded, not read",
+    "language": "sv",
+    "note": "Partial: the cipher groups of the glossed passages with the contemporary interlinear glosses, row by row; the clear text around them is not transcribed and no reading is built. The images (8 Dec 2026) show no cipher outside these passages."
+   },
+   {
+    "doc": "R4340",
+    "label": "R4340, Hamburg, 15 August 1633 (glossed passages only: f. 32r ll. 10-11, f. 32v)",
+    "transcription": [
+     "glosses_r4338_r4340.tsv",
+     "glosses_r4340_f32r_additions.tsv"
+    ],
+    "decryption": [
+     "glosses_r4338_r4340.tsv",
+     "glosses_r4340_f32r_additions.tsv"
+    ],
+    "state": "decoded, not read",
+    "language": "sv",
+    "note": "Partial: the cipher groups of the glossed passages with the contemporary interlinear glosses; one group on f. 32v (3719) is not in the tables, and the clear text is not transcribed. Printed in AOSB II:14 as Reg.nr 4673 (not compared here)."
    }
   ],
   "notes": "Split on 14 Oct 2026 from riksarkivet1628. Updated 25 Nov 2026 (Issue #922): 1633 homophonic alphabet, null block, and 55 nomenclator/function codes (116 rows total in key.tsv) recovered from R4338/R4340 glosses; R4339 transcribed across all scanned pages and mechanically decoded (62/106 cipher groups complete, 44 holes -> decoded, not read); R4341 proven to use a separate 1635 nomenclator. 3 Dec 2026: R4341 (1/11 Feb 1635, separate 1635 nomenclator) split into targets/salvius1635/; R4339's missing pieces (salutation line 1, f. 29r) read on the DECODE images: no cipher group, count unchanged (62/106). 8 Dec 2026 (issue #1469, Craig Vander Galien; maintainer check): R4339 found printed in full, deciphered by Per-Gunnar Ottosson, in AOSB II:14 (2012; Reg.nr 4671 online); the edition's values for the 37 open codes filed in key_additions_aosb.tsv and R4339 decoded with them (decode_r4339_aosb.txt, 106/106); key book DECODE R4126, whose letter grid agrees with 48 of the 49 letter codes of key.tsv (the 49th, z, not in the crop); tt. reads oss (not war) in the edition; the text after 'motte' is complete. Method set to read from existing decipherment.",
