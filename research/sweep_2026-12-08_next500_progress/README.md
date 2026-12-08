@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 142 distinct open targets, with 358 remaining. Nine have visible online ciphertext and 133 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 157 distinct open targets, with 343 remaining. Nine have visible online ciphertext and 148 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -37,3 +37,10 @@ Promoted 11 Brazilian targets in the Floriano Peixoto papers (#4892-4902), three
 Promoted four Latvian diplomatic files or bounded groups (#4929-4932), three individually identified Romanian records (#4933-4935), an unsigned Latin cipher from the Danish diplomatic archive (#4936), and three separate dated letters from Antoni Piasecki to Teodor Wessel (#4937-4939). The Danish and Polish texts are visible online. The comparison run contains interlinear readings for adjacent German dispatches and supplies no matched reading of the Latin enclosure. The Polish sweep removed its reviewed image downloads. The audit confirmed 142 new open entries and verified all 142 rendered solve pages.
 
 [Latvian evidence](../sweep_2026-12-08_next500_latvia_diplomatic/README.md), [Romanian evidence](../sweep_2026-12-08_next500_romania_letters/README.md), [Danish scans](../sweep_2026-12-08_next500_jessen_enclosure/README.md) and [Polish scans](../sweep_2026-12-08_next500_piasecki/README.md)
+
+
+## Checkpoint 157
+
+Promoted 13 more Mexican cipher telegram groups (#4940-4952) and two Lithuanian diplomatic cipher files (#4953-4954). The published Cananea study cites the same file and provides case context without a telegram reading. The Berlin-Moscow archive lists cipher tables alongside its telegrams. Their applicability requires the original leaves. All 15 targets require scans. The audit confirmed 157 new open entries distinct from the published baseline and verified their solve-page titles and canonical links.
+
+[Mexican evidence](../sweep_2026-12-08_next500_agn_dgips5/README.md) and [Lithuanian evidence](../sweep_2026-12-08_next500_lithuania/README.md)
