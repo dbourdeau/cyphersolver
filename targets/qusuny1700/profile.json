@@ -62,7 +62,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Checked Fihrist TEI (WMS_Arabic_449.xml), Wellcome Catalogue API (bdd7p9r7), Wikimedia L0033664, DECODE, Cryptiana, and scholarly catalogues; no published decipherment found.",
+   "where": "Checked Fihrist TEI (WMS_Arabic_449.xml, WMS_Arabic_450.xml), Wellcome Catalogue API (bdd7p9r7), Wikimedia L0033664, DECODE, Cryptiana, and Serikoff (Brill 2005, Appendix 3 no. 50, dating WMS Arabic 449 to 17th c.; printed text not open-access on Internet Archive); no published decipherment found.",
    "found": "not found",
    "used": false
   },
@@ -205,7 +205,7 @@
    {
     "item": "3 mechanically decoded upper strings lacking lexical parallels: U_L01 (نت), U_L02 (رزيقم), U_L03-U_L04 (كوزوت)",
     "blocker": "open-codes",
-    "detail": "Lexical, not a key problem: the abjad values of every letter are certain, but the words are not identified (an alchemical cover name, a dialect spelling or a transcription slip are all open; the header نت may be the number 450). Workable: alchemical lexica (Decknamen lists), a second check of the signs on the image, a specialist reader. Reclassed from no-key-material in the maintainer review, 8 Dec 2026."
+    "detail": "Lexical, not a key problem: the abjad values of every letter are certain, but the words are not identified (an alchemical cover name, a dialect spelling or a transcription slip are all open; a 25x check ruled out plain LTR 450 and confirmed 5. 4.. = نت, plausible scribal siglum such as nuqilat نقلت, and OpenITI Mamluk/classical + Arabic/Persian/Ottoman Decknamen and [*]كوزوت sweeps returned 0 confirmed matches, keeping all three words open at 20/25 = 0.80). Workable: alchemical lexica (Decknamen lists), a second check of the signs on the image, a specialist reader. Reclassed from no-key-material in the maintainer review, 8 Dec 2026."
    }
   ],
   "key_file": "key.tsv",
