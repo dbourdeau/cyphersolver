@@ -1,0 +1,50 @@
+# Key v3 for the Zante notes of 1825-26 (Benaki Museum, Collection of documents of the Philiki Etaireia, acc. no. 1/26-1/29 and 1/31). PARTIAL, NOT VALIDATED.
+# Two pre-registered tests on the lower part of 1/26 gave 0.5929 (key v2) and 0.7015 (this key) against a bar of 0.80: by the bar fixed in advance the key is not validated (NOTES.md).
+# token = label used in the transcriptions: Snn = base shape, .1a/.1b = a dot above/below, .ta = short stroke or rising antenna above, .ha/.hb = small hook (reversed c) above/below,
+# .oa = small ring above, .Ba/.Bb = long bar above / long underline below; marks combine with +. Only for S08 does the mark change the letter (S08, S08.1b against S08.ta).
+# value = Greek letter in the phonetic spelling of the notes (iota also for eta, upsilon, ei, oi; epsilon also for ai; omicron also for omega; ou = omicron + S40).
+# status: sure = gives the expected word at every training occurrence checked, in several words; probable = few occurrences or a non-distinctive mark; open = no value.
+# shape = as described from the images by the AI agent that made the inventory (frozen French original: validation/v3/INVENTAIRE-V3.md); evidence = training words (1.27 L02 = piece 1/27, line 2).
+# This file is a translation, token for token and value for value, of the frozen validation/v3/CLE-V3.tsv; the decoder validation/v3/dec_v3.py reads either file.
+token	value	status	shape	evidence
+S01	τ	sure	dome: wide arch open downwards, small closed loop at lower left, hook down at right	τὸν, τὴν, τὰς, τάλαρα, ταξιδίου, Μεταξάς (5 pieces, 53 occ.); unchanged from v2
+S02	ο	probable	small closed ring, isolated, no hook	bare ring: τὸ ὁποῖον (1.28 L02, second ο), ιυοναριου (1.28 L04); v2 read it υ, those cases being the left lobe of S40
+S02.hb	ο	sure	small closed ring with a detached hook below, a little to the left	ἀπὸ, τὸν, ἔφορον, ὑποφαίνομαι, μου, ὅθεν (5 pieces, 114 occ.)
+S02.1a+hb	ο	probable	ring with hook below and a dot above	ἀπὸ (1.27 L01); dot above not distinctive
+S02.ta+hb	ο	probable	ring with hook below and a detached oblique stroke above	εἴκοσι written ικοσι (1.27 L02), Κορφούς written κορφος (1.27 L03); stroke above not distinctive
+S03	ο	probable	taller oval, pinched or barred (slanting 8), no hook	ὁ ἀ. (1.28 L04), 1 pale occurrence
+S03.hb	ο	probable	pinched or barred oval with a hook below	ὑποθέσεις (1.26 L06), ὅτι (1.29 L02), ἑκατόν (1.29 L04), ὁ σύντροφος (1.31 L05); 8-shaped variant of S02.hb
+S04	δ	probable	plain 9 (one closed loop at upper right, tail down to the left) with no underline visible	a 9 whose underline is missing or faded (δέκα 1.31 L04); not to be confused with S40
+S04.Bb	δ	sure	9 whose tail runs on as a long underline back to the left, under the preceding sign	διὰ (all pieces), ἀδελφικὴν, ταξιδίου, Σπιρίδον, δίδεται, δέκα, ἰδίας (37 occ.)
+S05	β	sure	low, very wide sign: closed loop at lower left on the line, then a cup open upwards ending in a hook	ἔλαβα (1.27, 1.28, 1.29, 1.31), βεβαιωτικὸν, Φεβρουαρίου, εὑρισκόμενος written ιβρισκομενος (1.26 L05)
+S06	ι	sure	small hooked lead-in, then a v-shaped head (open, or closed into a loop) and a short pointed descender to the left	διὰ, τὴν, καὶ (ι), Ζακίθου, ταξιδίου, Σπιρίδον (116 occ.); absorbs S12 of v2 (closed-head form: τὴν 1.27 L02, ἀνάγκην, ῥηγίνας)
+S07	ι	probable	small u or v cup on the line, no lead-in, no descender	Καλύβα (1.29 L02), χρείας and -ικ- (1.28 L02); 3 occ.; perhaps a variant of S06
+S08	ρ	sure	wide flat x made of two arcs back to back, no dot	ἔφορον (1.28 L01, 1.31 L09), Σπιρίδον, Ἰανουαρίου, τάλαρα (1.28), εὑρισκόμενος, ὅρκον (1.26 L08); 18 occ.
+S08.1b	ρ	sure	the same flat x with a clear dot just below, in the middle	πρὸς, μέρη, τάλαρα, ἔφορον, Σπιρίδον, Κορφούς, χρημάτων (31 occ.)
+S08.ta	ε	sure	different body: narrow and taller, small cross or angular h whose right branch rises into an oblique antenna ending in a thick dot or hook; no dot below	ἔλαβα, ἔφορον, καὶ written κε, ὑποφαίνομαι written -με, Μεταξάς, δέκα, μέρη (89 occ.); body differs from S08
+S09	κ	sure	small x at the base whose right rising branch runs on as a long oblique stem, very high to the right	καὶ, δέκα, εἴκοσι, Ζακίθου, ἑκατόν, ὅρκον, οἰκονόμησιν (29 occ.)
+S09.1a	κ	sure	the same with a dot above, left of the stem	καὶ, Ζακίθου, ἀνάγκην, βεβαιωτικὸν, ἀδελφικὴν (12 occ.); dot not distinctive
+S10	φ	sure	loop of a 9 at left joined to the cross of a t at right; large slanting sign	ἔφορον, ὑποφαίνομαι, ἀδελφικὴν, Κορφούς, Φεβρουαρίου, ἐγγράφως (25 occ.)
+S11	θ	sure	one wavy horizontal bar with a short tongue descending obliquely from its middle or right; no mark	ὑποθέσεις (1.26 L04, L06), ὅθεν (1.26 L05), Ζακίθου (1.31 L09); v2 coded these S08 (ρ)
+S11.ha	θ	sure	bar with tongue, hook above	Ζακίθου (1.27 L01), Ζακύνθου (1.29 L02), ἀληθείας (1.29 L05)
+S11.1a	θ	probable	bar with tongue, dot above	ὑποθέσεις (1.26 L06, second occurrence)
+S11.ha+1b	θ	sure	bar with tongue, hook above and a dot or dash below	Ζάκιθο (1.27 L04, 1.29 L07), Ζακίνθου (1.31 L02, L03), Ζάκιθο (1.31 L07)
+S13	ν	sure	7 with a small angular flag at left; straight stiff stem down to the left, no loop	τὸν, τὴν, ἔφορον, ἀνάγκην, Σπιρίδον, ἕνδεκα (71 occ.)
+S14	λ	sure	Z with a flat horizontal head, a diagonal and a long flat base on the line	ἔλαβα, τάλαρα, ἀδελφικὴν, λίρες, Ἀπριλίου, ἀληθείας (18 occ.)
+S15	α	sure	small narrow 2 with no base: hook at the top, short curved foot; the narrowest sign	ἀπὸ, διὰ, τάλαρα, ἔλαβα, Μεταξάς (119 occ.); absorbs S33 of v2 (thick-headed form)
+S16	π	sure	angular 4 or 5 at left from which a long horizontal bar runs to the right, often in two steps	ἀπὸ, ὑποφαίνομαι, Σπιρίδον, πρὸς, παρ' (33 occ.)
+S16.1a	π	probable	the same with a detached dot above at right	1 occ. (1.28 L02, word not read); dot not distinctive
+S18	—	open	oblique stroke rising to the right, continued by a bar to the right, with a small closed ring hanging under the bar	2 occ. (1.28 L02 position 33, L03 position 1), words not read
+S19	μ	probable	long oblique stroke bent at the top into a wavy bar to the right, no dot	Μεταξάς (1.28 L04), dot omitted
+S19.1b	μ	sure	the same with a detached dot under the bar	μου, ὑποφαίνομαι, Μεταξάς, μῆνας, μέρη, Μαΐου (25 occ.)
+S20	σ	probable	fraction-like sign: horizontal bar with a small ring or open loop below, nothing legible above	no legible mark above (1.27 L03, doubtful)
+S20.ha	σ	sure	bar with a ring below and a hook above, all three detached	Μεταξάς, τὰς, πρὸς, ὑποθέσεις, εἰς, λίρες, Γεώργιος (50 occ.)
+S20.oa	σ	sure	bar with a ring below and a small ring above	Σπιρίδον (signature, 1.29 L08, 1.31 L07 and L10), μῆνας (1.26 L03), ὑποθέσεις (1.26 L04)
+S20.1a	σ	probable	bar with a ring below and a dot above	τὰς (1.28 L02); dot in place of the hook
+S21	ξ	sure	Z with a small v-shaped head; diagonal down to the left ending in a flat foot drawn to the right	Μεταξάς, ταξιδίου, ἕξι, ἔξοδα (14 occ.)
+S22	γ	sure	tall oblique stem (twice the height of the other signs) looped at the top, crossed by a stroke going right; foot to the left	Γεώργιος (1.31 L05, 2 occ.), γενικὰς (1.26 L04), ἐγγράφως (1.26 L09)
+S31	ζ	sure	narrow tall sign: v-shaped head, then a body that goes below the line and closes in a loop or rising hook	Ζακίθου / Ζάκιθο (all pieces), ἐζήτησα (1.26 L10; coded S18 in v2)
+S32	ρ	probable	short horizontal bar thickened at right, with a stroke descending at its left end	Ἀπριλίου (1.31 L05), 1 occ.; shape close to S11, value drawn from this one word
+S40	υ	sure	two lobes in one stroke: a tall narrow loop at left, a dip, then the closed loop of a 9 at upper right; never underlined	second element of ου: μου, τοῦ, ταξιδίου, Ζακίθου, Μαΐου, Ἀπριλίου, ἔθνους (22 occ.); replaces the v2 pairs S02 + S04 and bare S04 / S04.ha
+S40.Ba	υ	sure	the same with a detached bar or large hook above	τοῦ (1.29 L01, L03), αὐτοῦ, Φεβρουαρίου (1.29 L06); bar or hook above not distinctive
+S41	χ	probable	two spread legs under a wavy horizontal bar overhanging to the right, often with a second small stroke above; no stem	ἔρχομαι (1.26 L03), πτωχείαν (1.26 L10), χρημάτων (1.26 L11), χρείας (1.28 L02); coded S09 or S16 in v2
