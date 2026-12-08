@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "target": "silva1759",
+ "title": "Manuel da Silva SJ to Pedro Barredo SJ, coded letter of orders, certified copy, Tellicherry 1759 (BNP PBA. 614, ff. 33r-34v)",
+ "documents": [
+  {
+   "id": "PBA614_f33r-34v",
+   "shelfmark": "Biblioteca Nacional de Portugal, PBA. 614 (Pombalina, Cartas diversas), ff. [33r-34v], BND scans pba-614_0067 to 0070",
+   "date": "1759",
+   "year": 1759,
+   "country": "Portugal",
+   "route": "Manuel da Silva SJ -> Pedro Barredo SJ (copy certified at Tellicherry, 2 Dec 1759)",
+   "language": "Portuguese and Latin",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "mixed",
+    "image_quality": "good",
+    "notes": "No transcription filed. The contributor (issue #1493) transcribed the framing text and four of seven sections (Maim, Maim Reverso, Goa, Lx.a) for testing; not submitted. Image quality as described in the catalogue vetting (scan seen 5 Nov 2026)."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Per line: a margin letter, a run of numerals (including zero runs), short syllables or split Latin words with digit infixes, then a Latin catchword, under section headings (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra), with arithmetic 'Prova' blocks. System open: a code or nomenclator is the untested hypothesis; substitution on the digit stream gave nothing.",
+  "symbol_kind": "digits and letters",
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "distinct_symbols": "unknown",
+  "diacritics": "unknown",
+  "nulls": "unknown",
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: DECODE (known.py), Cryptiana, Lasry and web search (catalogue vetting, 5 Nov 2026); contributor's Monita Secreta and Jesuit-catalogue searches (issue #1493)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "BND (Biblioteca Nacional Digital)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-08",
+  "last_date": "2026-12-08",
+  "human_role": "impossiblebearclaw ran the tests and reported them in issue #1493; the project filed and reviewed the report without re-running it.",
+  "models": [
+   "unknown"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "Contributor transcribed the clear framing text and four sections (Maim, Maim Reverso, Goa, Lx.a) as a training slice, holding back Franca, Hispanha and Inglaterra (issue #1493); the transcription is not filed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Substitution / homophonic / polyalphabetic annealing on the 84 non-zero digits of 20 training lines with order-4 Portuguese and Latin letter models: Portuguese -2.571 vs shuffled best -2.511 (z +0.78), Latin -1.132 vs -1.037 (z +0.60). Shuffled-ciphertext controls only, no matched synthetic control.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Acrostics and marginal capitals (EDHIXFGAC, IPMONB, NMSBPOI, S8R8E, NVRAFDVR) in both directions and under 26 Caesar shifts; digit infixes in Latin cover words tested for offset, syllable and word-length rules: nothing.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "'Prova' blocks tested by casting out nines and subset sums of line totals (Maim 133 vs Maim Reverso 126; Goa 132 vs Prova 83; no subset of Goa line sums gives 734 or 724): no match.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Monita Secreta (Project Gutenberg #59382) searched as a possible book key: Latin phrases and 14 of 19 catchwords absent. Contributor also raised authenticity questions (Goa arrests of Sept 1759 before the Dec 1759 certificate; 'Provincia da India'; names not in Jesuit catalogues searched; Pombaline clear words).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of issue #1493: filed as attempted, open. Not closed: no matched control (shuffled ciphertext only, 84 digits), three sections untested, no transcription filed, code hypothesis and the catalogue's key candidates (BNP COD. 10566//3, de Angelis key at the RAH) untried. Authenticity points not verified and not decisive (a letter found inside another could predate the arrests). BND scans not re-opened (host blocked from this session).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No key, crib or decipherment: substitution on the digit stream, acrostics, Prova arithmetic and a Monita Secreta book test gave nothing, on four of seven sections and without a matched control.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0,
+  "gaps": [
+   {
+    "item": "Whole text, ff. 33r-34v: no transcription filed",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Franca, Hispanha, Inglaterra sections",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Code hypothesis and key candidates BNP COD. 10566//3 and the de Angelis key (RAH)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Attempt, not solved: negative tests on four of seven sections, layout notes and authenticity questions on catalogue 2261 (issue #1493)",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1493"
+   }
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ]
+ }
+}
