@@ -51,7 +51,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4341 · class B · priority 5.9 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4341 · class B · priority 5.9 · in progress</p>
   <h1>Adriaan Paets to Gaspar Fagel, 20 July 1675, numeric cipher passages</h1>
   <p class="sub">The dated dispatch has substantial, directly viewable diplomatic ciphertext.</p>
   <dl class="facts">
@@ -65,6 +65,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1675_jun/NOTES.md" rel="noopener">targets/paets1675_jun</a> is working on this cipher (status: in progress. Read in part, **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/4341.html</p>
@@ -73,6 +74,10 @@
 This page: https://cyphersolver.com/solve/4341.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1675_jun/NOTES.md  (status: in progress. Read in part, **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.)
 
 THE CIPHER
   Title:          Adriaan Paets to Gaspar Fagel, 20 July 1675, numeric cipher passages
@@ -93,18 +98,19 @@ WHAT IS KNOWN
   Known so far (checked 21 Oct 2026): The signed date on scan 0174 gives Madrid, 20 July 1675. A folded docket follows on scan 0176.
   Still open: Read the selected unglossed numerical cipher passages.
   History and prior art: Numeric cipher passages visible in the official scan. No matching decipherment found for the specified runs.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: In progress here, in targets/paets1675_jun/.
   Check first: Transcribe the unglossed numeric strings, compare the glossed sibling letters and check for a parallel text in the States-General or Fagel papers.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1675_jun/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/paets1675_jun/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/paets1675_jun/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/paets1675_jun/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+4341&amp;target=catalogue+4341
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -163,9 +169,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> The signed date on scan 0174 gives Madrid, 20 July 1675. A folded docket follows on scan 0176.</p><p class="ko"><i class="o">open</i> Read the selected unglossed numerical cipher passages.</p>
 
 <p><b>History and prior art.</b> Numeric cipher passages visible in the official scan. No matching decipherment found for the specified runs.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/paets1675_jun/.</p>
 <p><b>Check first.</b> Transcribe the unglossed numeric strings, compare the glossed sibling letters and check for a parallel text in the States-General or Fagel papers.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1675_jun/NOTES.md" rel="noopener">targets/paets1675_jun/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/paets1675_jun" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8f6f6600"></script>
+<script src="catalogue-data.js?v=db48c94d"></script>
 <script src="site.js?v=15ad66bb"></script>
 </body>
 </html>
