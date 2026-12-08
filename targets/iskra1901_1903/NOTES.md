@@ -1,0 +1,96 @@
+# iskra1901_1903: cipher passages in letters to the Iskra editors, 1901-1903 (leads 4571-4574)
+
+Source for all ciphertext: *Perepiska V. I. Lenina i redaktsii gazety „Iskra“ s sotsial-demokraticheskimi organizatsiiami v Rossii, 1900-1903*, 3 vols (Moscow, 1969-1970). PDFs: leninism.su/images/PDF/perepiska11.pdf, perepiska2.pdf, perepiska3.pdf. The ciphertexts are transcribed from the printed pages. No manuscript was seen and no page images are reproduced.
+
+| lead | doc. | letter | tokens | state |
+|---|---|---|---|---|
+| 4572 | 449 | Lepeshinskii, Pskov → editors, before 6 June 1902, final block | 42 | **read** (short): Lenin's London address |
+| 4571 | 266 | Basovskii, Kyiv → editors, ≤ 9 Dec 1901 (police intercept) | 152 | not read |
+| 4573 | 517 | Bogdanov, Vologda → editors, 18 July 1902 | 17 | not read |
+| 4574 | 1319 | Elizarova, Samara gub. → Lenin, 9 July 1903 | 5 + 13 | not read |
+
+## 4572: Lepeshinskii, doc. 449, final block: read
+
+**System.** Row.letter coordinates on a poem: row = line of the poem, letter = position in the line. Pre-1918 spelling; hard signs count as letters. Clear letters and figures sit inside the run ("Ф", "30"). Krupskaya's reading "Уфу" = 18.6 15.11 Ф 16.6 7.4 9.22, in the same letter, shows the same habit.
+
+**Key.** Martov's "Гимн новейшего русского социалиста" (Zarya no. 1, 1901). Rows are counted from the poem's 2nd line. This key and its starting line come from A. V. Sinelnikov, *Shifry i revoliutsionery Rossii*, Appendix 2 no. 14 (leninism.su/images/PDF/sinelnikov.pdf).
+
+**Departure from Sinelnikov.** Sinelnikov says Lepeshinskii counted the refrain "Тише вперед, рабочий народ" as one line, so he worked from a manuscript copy. He reports that the key fails on the final block (Appendix 4 no. 6). Both statements hold, but for different parts of the letter:
+- the seven words in the body that Krupskaya read at the time decrypt only with the one-line refrain;
+- the final block decrypts only with the refrain on two lines, as printed in Zarya.
+
+`python3 scripts/decode.py` prints both tables side by side (verification/decode_output.txt).
+
+**Check against a decipherment made at the time.** The printed-lineation table, counted from the 1st line, decrypts doc. 277 (Dimka, i.e. I. G. Leman-Smidovich, Kyiv, 16 Dec 1901). Krupskaya read that letter at the time as "Киев, Большая Житомирская …, Софье Николаевне Афанасьевой". 46 of its 47 letters agree with her reading (12/2 gives к for б). The Gimn was Dimka's key in 1901 (Sinelnikov, Appendix 2 no. 14).
+
+**Reading.** See reading_449.md and 449_en.md: "‹Ia› Jakob Richter, Holford Square 30, Pentonville, London W.C.". This was Lenin's address in London, 1902-1903. The edition corroborates it: doc. 450, note "probably J. Richter's", and doc. 528, "JaKOB etc.".
+
+**Hypothesis, unproven.** The block may have been written by Krupskaya on Lepeshinskii's letter, as the address to send in reply. That would explain why it uses the printed text of the poem rather than Lepeshinskii's own lineation. The manuscript (TsPA IML f. 2, op. 1, d. 769, l. 18v) would settle the hand.
+
+## Not read: what we found, for other contributors
+
+We tested about 25 keys under these variants:
+- start at row 1 or 2;
+- hard signs added or dropped;
+- letters counted from either end;
+- rows reversed;
+- the two numbers swapped.
+
+The keys: the Gimn (both lineations); Nadson "Друг мой, брат мой" (checked on Sinelnikov's "Сев[ерным] союзом"); Tanya's key, Nadson "Песни Мефистофеля" from "Как он вошел"; and from memory Lermontov "Дума", "Сон", "Ангел", "Выхожу один я на дорогу", "Парус", Pushkin "Пророк", "Брожу ли я", "У лукоморья", "Песнь о вещем Олеге", "Узник", "Зимний вечер", "Я помню чудное мгновенье", "Есть на Волге утес", Gorky "Буревестник", the Warszawianka, the Russian Marseillaise, Yazykov "Нелюдимо наше море", Nekrasov "Сеятелям", "Железная дорога", "Калистрат", "Отпусти меня, родная". "Дума" is the 1901 key of the Kyiv Iskra group; we checked it on doc. 18. We scored each output with a trigram model trained on vol. 2 of the edition. None rose above noise.
+
+**4571 Basovskii (doc. 266).**
+- Row.letter on a text of at least 9 lines. Highest letter number used per row:
+  - row 1: 18
+  - row 2: 11
+  - row 3: 23
+  - row 4: 19
+  - row 5: 22
+  - row 6: 19
+  - row 7: 16
+  - row 8: 17
+  - row 9: 7
+
+  So row 3 has at least 23 letters, row 5 at least 22, and so on.
+- 152 tokens, 100 distinct. Most frequent: 3.8, 7.10 and 9.2 (4 each).
+- With so few repeats it cannot be solved from the ciphertext alone. The key text is needed.
+- Candidate keys still untested here:
+  - Krylov "Пловец и море" (Vecheslov's 1901 key; Basovskii belonged to Vecheslov's Berlin "neutral group");
+  - Leman's no. 1 key, Nekrasov "Внимая ужасам войны", which fails the row-3 bound in its usual lineation.
+- Possible crib: the editors' offer in doc. 192, "взять на себя заведование всей транспортной частью". Span 1 ("Вы предлагали мне …", 20 letters) may refer to it.
+
+**4573 Bogdanov (doc. 517).**
+- 17 fractions; rows 1-9, letters up to 20.
+- The letter says the key is "the one I agreed with Tanya (?)". Tanya's key as known from 1903, Nadson "Песни Мефистофеля", fails here.
+- Krupskaya's reply (doc. 527) shows the editors could not read it either ("we do not understand which address you ask for"). Context: the request is "an address for a meeting and, more important, [cipher]".
+
+**4574 Elizarova (doc. 1319).**
+- Two-figure tokens are row digit + letter digit. A dot is written when a figure reaches 10 (3.10, 3.20, 10.4).
+- The editors read "Порт-Артур" from 11 24 34 ?.7 15 21 93 12 33 46. That is 10 tokens for портартуръ. Read as row+letter, it fixes these key letters:
+  - row1 = п у ? ? а
+  - row2 = р ? ? о
+  - row3 = ? ? р р
+  - row4[6] = ъ
+  - row9[3] = т
+- Read as letter+row instead:
+  - row1 = п р
+  - row2 = у
+  - row3[3] = р, row3[9] = т
+  - row4 = ? о р
+  - row5 = а
+  - row6[4] = ъ
+- The letter+row reading gives the more natural key-text start ("Пр…").
+- Neither the Tomsk key (Lenin, *Razvitie kapitalizma*, 1899, p. 274), nor "Брожу ли я" (the Ulyanov family key), nor any poem above fits more than 3 of the 9 constraints.
+- Plekhanov's *Obosnovanie narodnichestva…* (1896), pp. 150 and 200, the keys of the Samara Iskra bureau, could not be checked here.
+
+## Prior art
+
+- Sinelnikov, Appendix 4 nos 5, 6, 7 and 11: all four listed as unread.
+- Searched 9 Dec 2026, with nothing found: the repository's targets and catalogue, our own files, and web search.
+- Sinelnikov's 2026 revision on libmonster.ru (*Obojudoostroe oruzhie*) could not be consulted. curl gets an anti-bot JavaScript challenge, and an ordinary browser gets 403 Forbidden. Web search finds no other copy. Whether that revision reads these passages is unknown.
+
+## Credits
+
+- Key: A. V. Sinelnikov (identification of the Gimn key and its starting line).
+- Control: N. K. Krupskaya's decipherments made at the time, as printed by the 1969 editors.
+- Lead: Daniel Bourdeau (4571-4574).
+- Work: Claude agents run by Brice Dudout.
