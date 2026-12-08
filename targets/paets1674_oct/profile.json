@@ -122,6 +122,12 @@
       "kind": "verification",
       "what": "Second-pass 2x-3x zoomed image re-checks on all doubtful or slipped groups across 0120R-0123R (VERIFY.md).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 227 cipher words, 7 holes (3 codes, 4 slips), 220 sure, 0.9692, recounted from the reading; the reading-audit counter gives 235 of 242, 0.972. decode.py reproduces the decryption (55 runs, 1,190 groups, 81 distinct). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (Alphabets A-D unchanged, 11 code values from sibling glosses). first_break removed and 'contemporary decipherment' taken off the verification list (no glossed copy of this letter). The retry line was missing from Escalation and is added.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -129,13 +135,11 @@
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Paets's Alphabets A, B, C, and D (indicators 6, 3, 5, 9) plus 11 contemporarily glossed sibling codes from inv. 385 decode 220 of 227 cipher words across all seven pages (0.9692); 3 unglossed 3-digit codes (145, 334, 336) and 4 single-letter encipherer slips remain holes. All 176 scans of inv. 385 have been checked.",
-    "first_break": false,
     "contribution": [
       "key extended or corrected",
       "transcription"
     ],
     "verification": [
-      "contemporary decipherment",
       "key confirms",
       "historical consistency"
     ],
@@ -172,7 +176,14 @@
         "read_share": 0.9692,
         "cipher_words": 227,
         "holes": 7,
-        "note": "Counted strictly over *italicized* cipher words in reading_1674-10-10.md (each *{code}* counts as 1 cipher word): 220 sure cipher words of 227 (0.9692). Seven holes: 3 unglossed 3-digit codes ([145], [334], [336]) + 4 single-letter encipherer slips (Catal[o]gne, [d]empen, d[a]t, ongev[a]llen). Zero untranscribed pages."
+        "note": "Counted strictly over *italicized* cipher words in reading_1674-10-10.md (each *{code}* counts as 1 cipher word): 220 sure cipher words of 227 (0.9692). Seven holes: 3 unglossed 3-digit codes ([145], [334], [336]) + 4 single-letter encipherer slips (Catal[o]gne, [d]empen, d[a]t, ongev[a]llen). Zero untranscribed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model): continuous Dutch diplomatic prose across 0120R-0123R, translated in full; the seven holes are scattered (three codes, four one-letter slips)."
+        }
       }
     ],
     "key_file": "key.tsv",

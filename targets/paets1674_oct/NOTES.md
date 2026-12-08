@@ -54,7 +54,16 @@
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), C (`5`), and D (`9`) unchanged.
 - [x] print: no published edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
 - [x] key-rebuild: inspected all glossed Paets letters across all 176 scans (`0001–0176`) of `inv. 385`; confirmed `145`, `334`, and `336` do not appear glossed anywhere in `inv. 385` (only an offline Fagel cipher-table inventory such as `1.10.29` / `3.01.18` could resolve them).
+- [x] retry: every unread group re-run against the codes harvested in the inv. 385 sweep; none of the open codes gained a value, and the reading stands as counted (added by the maintainer review, round 23).
 - [ ] human-check: have a human paleographer spot-check the 1,190 transcribed tokens on `0120R–0123R`.
+
+## Maintainer review, round 23 (8 Dec 2026)
+
+- Counts: 227 cipher words, 7 holes (3 codes, 4 slips), 220 sure, 0.9692, recounted from the reading; the reading-audit counter gives 235 of 242, 0.972. decode.py reproduces the decryption (55 runs, 1,190 groups, 81 distinct).
+- Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
+- Codes: 145 falls among the people codes; 334 and 336 lie between 323 (King of France) and 364 (Coninck Sicilien), with Italy and the Pope as the context readings; none is valued. 364 is glossed 'Coninck Sicilien' but the sentence wants the kingdom (seditious commotions of ...); the translation renders it 'the Kingdom of Sicily', which is a normalisation of the gloss. The transcription corrections made on the zoomed image (21L-04 60 to 68, 22L-10 24 to 25, 21R-02 205 to 255) are re-readings of the image, not emendations, and count as read (README Conventions, one-digit rule: a misreading here is corrected in the transcription).
+- Class: Read, method read with known key (Alphabets A-D unchanged, 11 code values from sibling glosses). first_break removed and 'contemporary decipherment' taken off the verification list (no glossed copy of this letter). The retry line was missing from Escalation and is added.
+- No person has checked the digits against the images; the second passes are AI passes with the key known.
 
 ## Contributor
 

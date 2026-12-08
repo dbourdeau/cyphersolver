@@ -132,6 +132,12 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 137 cipher words, 6 holes (4 code occurrences, 2 slips), 131 sure, 0.9562, recounted from the reading; the reading-audit counter gives 141 of 147, 0.961. decode.py reproduces the decryption (34 runs, 741 groups); the file carries one appended count line the decoder does not write. The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key. The hold of round 22 is lifted; the values 292 and 366 are recorded as the contributor's glosses, not checked on the images (a doubt carried to the page).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -139,7 +145,6 @@
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Paets's Alphabets A and B (switched by 8/6 and 3) plus 8 contemporarily glossed sibling codes from inv. 385 (137, 194, 209, 255, 292, 366, 396, 401) decode 131 of 137 cipher words across all three pages (0.9562); 3 unglossed 3-digit codes (4 occurrences) and 2 single-letter encipherer slips remain holes. All 176 scans of inv. 385 have been checked.",
-    "first_break": false,
     "contribution": [
       "key extended or corrected",
       "transcription"

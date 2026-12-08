@@ -132,6 +132,12 @@
       "kind": "verification",
       "what": "Second-pass 2x-3x zoomed image re-checks on all 13 initial anomalies across 0124R-0128R (VERIFY.md).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 351 cipher words, 2 holes (1 code, 1 slip), 349 sure, 0.9943, recounted from the reading; the reading-audit counter gives 391 of 393, 0.995. decode.py reproduces the decryption (89 runs, 1,818 groups, 80 distinct). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (A, B, C unchanged and 13 code values from sibling glosses; F, about 9% of the cipher words, recovered here from the ciphertext). first_break removed and 'contemporary decipherment' taken off the verification list. The retry line was missing and is added.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -139,13 +145,11 @@
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Paets's Alphabets A, B, and C (indicators 6, 3, 5) and 13 contemporarily glossed sibling codes from inv. 385, extended with newly recovered Alphabet F (indicator 1, 19 attested letters on 0125R), decode 349 of 351 cipher words across all nine pages (0.9943); 1 unglossed 3-digit code (336) and 1 single-letter slip ([h]et) remain holes. All 176 scans of inv. 385 have been checked.",
-    "first_break": false,
     "contribution": [
       "key extended or corrected",
       "transcription"
     ],
     "verification": [
-      "contemporary decipherment",
       "key confirms",
       "historical consistency"
     ],
@@ -182,7 +186,14 @@
         "read_share": 0.9943,
         "cipher_words": 351,
         "holes": 2,
-        "note": "Counted strictly over *italicized* cipher words in reading_1674-10-24.md (each *{code}* counts as 1 cipher word): 349 sure cipher words of 351 (0.9943). Two holes: 1 unglossed 3-digit code ([336]) + 1 single-letter encipherer slip ([h]et). Zero untranscribed pages."
+        "note": "Counted strictly over *italicized* cipher words in reading_1674-10-24.md (each *{code}* counts as 1 cipher word): 349 sure cipher words of 351 (0.9943). Two holes: 1 unglossed 3-digit code ([336]) + 1 single-letter encipherer slip ([h]et). Zero untranscribed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model): continuous Dutch across 0124R-0128R, the Alphabet F passage included; only one code and one slip are holes."
+        }
       }
     ],
     "key_file": "key.tsv",

@@ -63,6 +63,14 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - Verification: a second transcription by a separate AI session run by the contributor, with the key supplied; it checks the transcription, not the key.
 - Held: not written up (status in progress).
 
+## Maintainer review, round 23 (8 Dec 2026)
+
+- Counts: 93 cipher words, 4 holes (2 codes, 2 slips), 89 sure, 0.9570, recounted from the reading; the reading-audit counter gives 92 of 96, 0.960. decode.py reproduces the decryption (24 runs, 459 groups).
+- Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
+- Codes: 158 falls among the people codes and 388 beside 390 Tractaet; that narrows the kind, not the value, and both stay holes.
+- Class: Read, method read with known key. The hold of round 22 is lifted: the key-rebuild step is recorded as done and the two open codes are open-codes. first_break removed (no earlier reading of the cipher is known); 'contemporary decipherment' kept, since page 0172R of this letter is glossed.
+- No person has checked the digits against the images; the second passes are AI passes with the key known.
+
 ## Contributor
 
 Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>).
