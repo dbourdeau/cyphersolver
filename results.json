@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**George II Rákóczi (camp before Sibiu) → Charles X Gustav of Sweden**, Riksarkivet, Diplomatica Transsylvanica SE/RA/2119/2119.5/4 item 36, R0003533_00061–00062 (catalogue 4023, a single letter; contributed by Craig Vander Galien, PR #1466, issue #1465)",
+     "date": "30 Dec 1659",
+     "landed": "7 Dec 2026",
+     "extent": "partial (62 of 73 cipher words, 84.9%)",
+     "result": "**Key recovered from ciphertext-only by Craig Vander Galien** (with AI agents; no person has checked the images): 75 valued signs, two-digit homophones 10–98 and four double-letter groups (504 ff, 508 ll, 520 tt, 572 ss), found by annealing against Latin five-grams after the 1644 table of the sibling letter (rakoczi1644) covered 332 of 418 groups and gave no Latin; a second recovery by another model with the clear passages left out converged on the same key in 15 of 256 restarts (65 of 75 shared signs). The key was fitted afterwards to the whole paragraph, and the one held-out test (−2.644 per letter on six stretches, none of 1,999 draws in each of four controls reached it) was not registered before it was measured; the project's statistical check passes (−2.086 against at most −2.748 for shuffled refits); the maintainer's replay of the key on the transcription is exact on 413 of 415 signs, every difference marked. The Cossacks have deposed Vyhovsky, taken Khmelnytsky's son as leader, allied with Muscovy and beaten Potocki's Polish army; Rákóczi will send his man to them and asks for help by the old route or through Silesia. Under the 95% bar: three code words (111, 109, 106) and three single-use names open, five clerk's slips counted as holes (91.8% with them read). Szilágyi printed the groups as numbers in 1891; Izsépy 1992 and Wibling not checked.",
+     "where": "[`targets/rakoczi1659/`](targets/rakoczi1659/) · [write-up](https://cyphersolver.com/rakoczi1659.html)"
+    },
+    {
      "target": "**Ludendorff → German military attaché Stockholm**, five-part \"Sehr dringend\" telegram, NARA RG 59 M367 roll 141 f. 1264, cable copy roll 108 (catalogue 656 and 3413; contributed by Craig Vander Galien and George Lasry, email of 7 Dec 2026)",
      "date": "26 Jul 1918",
      "landed": "7 Dec 2026",
