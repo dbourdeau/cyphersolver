@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paets to Fagel (1675), 20 June</title>
+<meta name="description" content="The cipher passages on the four unglossed pages of a despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, signed 20 June 1675 and docketed 20 July, deciphered with three of his letter tables and three glossed code values: 89 of 93 cipher words read; two code groups have no known value and two words carry slips.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- site:nav -->
+<section class="hero">
+<p class="kicker">Madrid &rarr; The Hague &middot; three numeric letter tables and a nomenclator &middot; 20 June 1675 &middot; known key applied, 89 of 93 cipher words read</p>
+<h1>Adriaan Paets to Gaspar Fagel, Madrid, 20 June 1675</h1>
+<p class="sub">The last cipher pages of a despatch from the Dutch ambassador in Madrid, days before he left, deciphered with the key of his earlier letters: suspicion of the peace plan, slow Danish subsidies and the Pope&rsquo;s mediation.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read &middot; 89 of 93 cipher words</span></p>
+<dl>
+<dt>The letter</dt><dd>Adriaan Paets, the Dutch extraordinary ambassador in Madrid, to the Grand Pensionary Gaspar Fagel, signed Madrid 20 June 1675 and docketed 20 July 1675. Its first page carries a contemporary decipherment between the lines; the four pages after it are unglossed, and their cipher passages are what was deciphered here.</dd>
+<dt>Where</dt><dd>Nationaal Archief, The Hague, <i>Raadpensionaris Fagel</i>, NL-HaNA 3.01.18 inv. 385, scans 0172&ndash;0174 (docket on 0172L, glossed page 0172R, unglossed pages 0173L&ndash;0174R). Catalogue item 4341, catalogued under 20 July.</dd>
+<dt>The cipher</dt><dd>Three monoalphabetic numeric letter tables switched by a one-digit indicator (6, 3, 5), and three-digit nomenclator codes.</dd>
+<dt>How it was deciphered</dt><dd>Tables A, B and C of Paets&rsquo;s other letters applied unchanged; 397 = <i>vrede</i> is glossed on 0172R of this letter, and 142 and 371 are glossed on letters of 1673 in the same volume.</dd>
+<dt>What it says</dt><dd>Paets is met with &ldquo;verceerd[e] propoosten&rdquo; about the peace plan drawn up at The Hague and calls Madrid&rsquo;s ministers &ldquo;uytmaetende ombrageus&rdquo;. The Danish subsidies are slow, and the Pope&rsquo;s mediation, which Madrid will not let go, will delay a congress at Nijmegen unless a Catholic place is found nearby.</dd>
+<dt>Still open</dt><dd>Codes 388 and 158 have no known value; two words carry slips. No person has checked the digits against the scans.</dd>
+<dt>Credit</dt><dd>minimumnz, who directed the AI (LLM) sessions that did the transcription, reading and translation (pull requests #1460 and #1485). The code values and the gloss on 0172R are by an unnamed contemporary hand.</dd>
+</dl>
+</div>
+
+<h2 id="the-despatch"><span class="num">01</span> The despatch</h2>
+<p>Scan 0172L is the docket (<i>20 Julij 1675</i>) and 0172R the first page, deciphered between the lines at the time. The four pages 0173L&ndash;0174R carry 24 cipher runs: 459 code groups, 47 distinct, with no gloss. Paets signs on 0174R, <i>Madrid den 20 Junij 1675</i>, after writing that within a few days he will be able to leave. The letter of 27 March 1675 has <a href="paets1675-mar.html">its own page</a>.</p>
+
+<h2 id="the-cipher-and-its-key"><span class="num">02</span> The cipher and its key</h2>
+<ul>
+<li>Indicator <code translate="no">6</code>: Alphabet A, <code translate="no">10=a</code> to <code translate="no">32=z</code>, 23 letters without j, k, v (the gloss on 0172R attests it for this letter).</li>
+<li>Indicator <code translate="no">3</code>: Alphabet B, the same range shifted by one (<code translate="no">32=a</code>, <code translate="no">10=b</code>).</li>
+<li>Indicator <code translate="no">5</code>: Alphabet C, <code translate="no">33=a</code> to <code translate="no">55=z</code>.</li>
+<li>Codes: <code translate="no">397</code> = <i>vrede</i>, <code translate="no">142</code> = <i>den Connestable van Castilien</i>, <code translate="no">371</code> = <i>den Ambassadeur</i>.</li>
+</ul>
+<p>The tables are those of <a href="paets1673-feb.html">Paets&rsquo;s letter of 1&ndash;2 February 1673</a>; letter values not used in this letter are marked unverified in <code translate="no">key.tsv</code>.</p>
+
+<h2 id="reading"><span class="num">03</span> The reading</h2>
+<figure class="creveal" data-src="reveal/paets1675-jun.json"></figure>
+<p>From 0173R, with the cipher words in italics in the repository file:</p>
+<blockquote lang="nl" translate="no">Omnia tuta timent isti homines, en sy syn uytmaetende ombrageus. Den [158] aen dit Hoff voerde met my over het werck van de vrede eenige dagen geleden een geheel andere tael, en syne conclusie was dat men dese luyden moeste treccen in haer welvaren</blockquote>
+<p>In English: these men fear even what is safe, and they are exceedingly suspicious. [158] at this court spoke to Paets a few days earlier in quite another tone about the peace, and concluded that one must drag these people into their own welfare.</p>
+<p>The pages open with the Queen Regent&rsquo;s answer that she will embrace a peace that can be squared with the interest of the Crown and of the allies, but must first consult the Emperor and know the &ldquo;plan of proiect&rdquo; made at The Hague. On 0174L the Council of State is slow on the subsidies for the Danish fleet, as it was dragged into most subsidies <i>obtorto collo</i>; on 0174R Paets fears that the Pope will send no minister to a non-Catholic Nijmegen, so that a Catholic place in Spanish Gelderland would be needed for the Pope&rsquo;s ministers, &ldquo;wiens Mediatie men alhier om geen reden ter weerelt sal laten varen&rdquo;.</p>
+
+<h2 id="how-it-was-checked"><span class="num">04</span> How it was checked</h2>
+<ul>
+<li><b>The decoder.</b> <code translate="no">decode.py</code> applies <code translate="no">key.tsv</code> to the transcription and reproduces the decryption (24 runs, 459 groups).</li>
+<li><b>Recount.</b> 93 cipher words (one word, <i>genegentheyd</i>, is split over the page turn), each code counted as one word; four holes (two codes, two slips): 89 of 93, 0.9570. The reading-audit counter, which counts a code by the words it stands for, gives 0.960.</li>
+<li><b>The key is not fitted to the sense.</b> Tables A&ndash;C are applied unchanged; 397 and indicator 6 come from the contemporary decipherment on 0172R, and 142 and 371 from glosses on other letters.</li>
+<li><b>The glosses.</b> The contributor reports having checked all 176 scans of inv. 385 and found no gloss of 158 or 388. The review could not open the archive&rsquo;s images, so that search rests on the contributor&rsquo;s record; the code values used in the seven Paets letters on this site agree wherever a code recurs.</li>
+<li><b>Second pass.</b> A second AI transcription pass with the key known; it checks the transcription, not the key.</li>
+</ul>
+
+<h2 id="what-remains-uncertain"><span class="num">05</span> What remains uncertain</h2>
+<ul>
+<li><b>Codes 388 and 158</b>, one occurrence each, holes. 388 follows <i>den Ambassadeur van</i> and sits beside 390 <i>Tractaet</i>; 158 is in the run of codes for people (a man at the court). Neither is glossed in the volume.</li>
+<li><b>Two slips</b>, holes: <i>verceerd[e]</i> (L07, an f where e is wanted) and <i>at[t]entie</i> (L08, an n where t is wanted).</li>
+<li><b>Doubled article</b> at R06: <i>aen den</i> before the code <i>den Ambassadeur</i>; the value is unaffected.</li>
+<li><b>The glossed first page</b> (0172R) is not re-read here; its contemporary decipherment is the source of 397.</li>
+<li><b>No person has checked</b> any of the 459 groups against the scans.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, <i>Raadpensionaris Fagel</i>, NL-HaNA 3.01.18 inv. 385, scans <a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0172">0172</a> to <a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0174">0174</a>. The scans are released as CC0 1.0.</li>
+<li>The key: <a href="paets1673-feb.html">Paets to Fagel, 1&ndash;2 February 1673</a>, the gloss on 0172R and the contemporary glosses on other letters of inv. 385.</li>
+<li>Prior print: no edition or decipherment was found by the contributor.</li>
+<li>Contribution: <a href="https://github.com/minimumnz">minimumnz</a>, by pull requests #1460 and #1485.</li>
+</ul>
+<p class="muted">Working files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/paets1675_jun"><code translate="no">targets/paets1675_jun/</code></a> (notes, key, transcription, decryption, reading, translation, profile).</p>
+</main>
+<!-- site:footer -->
+</body></html>
