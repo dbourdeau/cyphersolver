@@ -964,7 +964,7 @@
     "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
     "folio_note": "Two full lines of letter groups and isolated signs follow the printed 930 heading.",
     "cls": "C",
-    "status": "The live Müller index returned this exact notice under Non décryptées for 1888. No matching continuous reading or usable key was found for 930.",
+    "status": "Publisher reads substantial portions of the message, with gaps and possible abbreviations.",
     "why": "Distinct dated notice in the 930 sequence.",
     "importance": 2,
     "solvability": 3,
@@ -987,12 +987,16 @@
       {
         "label": "HistoCrypt discussion",
         "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "kind": "scan",
         "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880803-930.jpg",
@@ -1003,7 +1007,7 @@
         "decode": "No existing catalogue match on date, heading or image filename.",
         "tomokiyo": "No exact reading in the date and series searches.",
         "lasry": "No exact reading in the date and series searches.",
-        "edition": "The live Müller index returned this exact notice under Non décryptées for 1888. No matching continuous reading or usable key was found for 930.",
+        "edition": "Publisher reads substantial portions of the message, with gaps and possible abbreviations. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
       },
       "key_check": "No published series key located.",
@@ -1012,8 +1016,13 @@
         {
           "query": "Le Figaro 1888-08-03 930 cipher Didier Müller",
           "result": "The live Müller index returned this exact notice under Non décryptées for 1888. No matching continuous reading or usable key was found for 930."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1888/18880803-930.jpg",
+          "result": "Publisher reads substantial portions of the message, with gaps and possible abbreviations."
         }
-      ]
+      ],
+      "closed": "Publisher reads substantial portions of the message, with gaps and possible abbreviations."
     },
     "access": "image",
     "seen": "scan",

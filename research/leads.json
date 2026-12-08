@@ -55443,66 +55443,6 @@
    }
   },
   {
-   "id": 2823,
-   "counted": true,
-   "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
-   "year": 1705,
-   "date": "1705",
-   "language": "German",
-   "region": "Central Europe",
-   "period": "1701-1800",
-   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered rescript, 1705 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 11)",
-   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
-   "place": "Vienna / Grosswardein",
-   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts, with decipherments fol. 36 and 94]",
-   "folio_note": "Fol. 91r-93v, 'Reskript an Graf Leopold Schlik ... Siegel in Resten vorhanden. Teilweise chiffriert. Beilage Nr. 673' (1705). Fol. 34r-35v (Beilage 641) has its decipherment on fol. 36 (Beilage 642) and can serve as the key source for fol. 91-93 if the same imperial cipher was used.",
-   "cls": "B",
-   "status": "Closed 8 Dec 2026, decipherment filed: both partly ciphered rescripts of Joseph I to Schlik in Cod. Ser. n. 1696 (1705) have their contemporary decipherments in the volume: fol. 34r-35v (Beilage 641) -> fol. 36r-36v 'Uebertragung der Chiffrenschrift von fol. 34r - 35v' (Beilage 642, AC13931654); fol. 91r-93v (Beilage 673) -> fol. 94r-94v 'Transsumptio', 'Uebertragung des chiffrierten Textes von fol. 91r - 93v' (Beilage 674, AC13931818). Nothing open to solve.",
-   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
-   "links": [
-    {
-     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
-     "label": "OeNB Primo search chiffriert"
-    }
-   ],
-   "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
-   "ark": "",
-   "access": "archive",
-   "scored": "vetted",
-   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
-    "seen": {
-     "kind": "not online",
-     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
-     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
-     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
-    },
-    "prior_art": {
-     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
-     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
-     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
-     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
-     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
-    },
-    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
-    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
-    "verdict": "read",
-    "key_in_volume": "Fol. 36r-36v of the same volume (Beilage 642) is the 'Uebertragung der Chiffrenschrift' of the rescript on fol. 34r-35v: if both rescripts of 1705 use one cipher, it gives the key for fol. 91r-93v. Not tested (not online).",
-    "closed": "decipherment_filed: OeNB part records AC13931654 (fol. 36, Uebertragung of fol. 34r-35v) and AC13931818 (fol. 94, Transsumptio of fol. 91r-93v), read through the Alma SRU 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)."
-   },
-   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
-   "repository": "oesta"
-  },
-  {
    "id": 2826,
    "counted": true,
    "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image. Biblissima shows the BnF Archives et manuscrits item list under \"Titres attestes\"",
@@ -70485,6 +70425,868 @@
    },
    "ark": "",
    "repository": "unidentified"
+  },
+  {
+   "id": 5567,
+   "counted": false,
+   "year": 1880,
+   "date": "1880-08-07",
+   "title": "7 cipher notice in Le Figaro, 1880-08-07",
+   "correspondents": "Anonymous advertiser under 7, intended correspondent unidentified",
+   "place": "Paris, France (publication)",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Figaro, Paris, 1880-08-07, classified notices, 7; Müller crop 18800807-7.jpg",
+   "folio_note": "Two lines of dotted two-digit groups divided by dashes, beginning '32.16.23.12.24 — 30.16.19.23'.",
+   "cls": "C",
+   "status": "Publisher reads a sequence of words and abbreviated forms in the exact notice.",
+   "why": "Two lines of dotted two-digit groups divided by dashes, beginning '32.16.23.12.24 — 30.16.19.23'.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Original printed ciphertext from the newspaper; one independently published message. The Gallica issue link uses the BnF’s documented date format. The exact crop has been checked directly.",
+   "verify": "Compare other notices carrying the same rubric and published cipher readings. Preserve punctuation, numerals and letter case as printed.",
+   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller’s historical newspaper collection.",
+   "links": [
+    {
+     "label": "Visually verified newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800807-7.jpg"
+    },
+    {
+     "label": "Corresponding Gallica issue by publication date",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18800807"
+    },
+    {
+     "label": "Müller’s current cipher-advertisement index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800807-7.jpg",
+     "extent": "Two lines of dotted two-digit groups divided by dashes, beginning '32.16.23.12.24 — 30.16.19.23'.",
+     "cipher": "Two lines of dotted two-digit groups divided by dashes, beginning '32.16.23.12.24 — 30.16.19.23'."
+    },
+    "prior_art": {
+     "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
+     "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
+     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "edition": "Publisher reads a sequence of words and abbreviated forms in the exact notice. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+    },
+    "key_check": "Compare other notices carrying the same rubric and published cipher readings. Preserve punctuation, numerals and letter case as printed.",
+    "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. A separately published 25 November notice also has rubric 7 but uses alphabetic ciphertext and distinct words in clear.",
+    "searches": [
+     {
+      "query": "Le Figaro 1880-08-07 7 18800807-7.jpg",
+      "result": "Listed electronically as unresolved; compared against solved list and neighboring images where relevant."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1880/18800807-7.jpg",
+      "result": "Publisher reads a sequence of words and abbreviated forms in the exact notice."
+     }
+    ],
+    "closed": "Publisher reads a sequence of words and abbreviated forms in the exact notice."
+   },
+   "language": "Plaintext language unconfirmed; printed in a French newspaper",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5595,
+   "counted": false,
+   "year": 1888,
+   "date": "1888-08-03",
+   "title": "Le Figaro personal advertisement (930), 1888-08-03",
+   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1888-08-03, unique 930 notice, facsimile 18880803-930",
+   "correspondents": "Unidentified correspondent using 930",
+   "place": "Paris, France",
+   "language": "French framing and coded groups",
+   "region": "France",
+   "period": "1801-1900",
+   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
+   "folio_note": "Two full lines of letter groups and isolated signs follow the printed 930 heading.",
+   "cls": "C",
+   "status": "Publisher reads substantial portions of the message, with gaps and possible abbreviations.",
+   "why": "Distinct dated notice in the 930 sequence.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "Compare repeated headings and digit groups across different issues.",
+   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
+   "links": [
+    {
+     "label": "Exact original newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880803-930.jpg"
+    },
+    {
+     "label": "Müller’s searchable notice index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "BnF Gallica newspaper run",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
+    },
+    {
+     "label": "HistoCrypt discussion",
+     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880803-930.jpg",
+     "extent": "The complete individual notice is visible between its printed rules.",
+     "cipher": "Two full lines of letter groups and isolated signs follow the printed 930 heading."
+    },
+    "prior_art": {
+     "decode": "No existing catalogue match on date, heading or image filename.",
+     "tomokiyo": "No exact reading in the date and series searches.",
+     "lasry": "No exact reading in the date and series searches.",
+     "edition": "Publisher reads substantial portions of the message, with gaps and possible abbreviations. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
+    },
+    "key_check": "No published series key located.",
+    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
+    "searches": [
+     {
+      "query": "Le Figaro 1888-08-03 930 cipher Didier Müller",
+      "result": "The live Müller index returned this exact notice under Non décryptées for 1888. No matching continuous reading or usable key was found for 930."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1888/18880803-930.jpg",
+      "result": "Publisher reads substantial portions of the message, with gaps and possible abbreviations."
+     }
+    ],
+    "closed": "Publisher reads substantial portions of the message, with gaps and possible abbreviations."
+   },
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5610,
+   "counted": false,
+   "year": 1875,
+   "date": "1875-09-23",
+   "title": "5 cipher notice in Le Figaro, 1875-09-23",
+   "correspondents": "Anonymous advertiser under 5, intended correspondent unidentified",
+   "place": "Paris, France (publication)",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Figaro, Paris, 1875-09-23, classified notices, 5; Müller crop 18750923-5.jpg",
+   "folio_note": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
+   "cls": "C",
+   "status": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain.",
+   "why": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
+   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
+   "links": [
+    {
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1875/18750923-5.jpg",
+     "label": "Visually verified newspaper facsimile crop"
+    },
+    {
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18750923",
+     "label": "Corresponding Gallica issue by publication date"
+    },
+    {
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+     "label": "Müller's current cipher-advertisement index"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "cipher": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
+     "extent": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1875/18750923-5.jpg",
+     "kind": "scan"
+    },
+    "prior_art": {
+     "edition": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
+     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
+     "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
+     "lasry": "No exact corresponding reading identified in the published notices and literature checked for this date."
+    },
+    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses. The 26 August Souci notice shares 24.3.9.1 and 5.3.7, yet has a different full message. Compare them for cribs.",
+    "searches": [
+     {
+      "query": "Le Figaro 1875-09-23 5 18750923-5.jpg",
+      "result": "Unresolved in the current source; original ciphertext visually confirmed."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1875/18750923-5.jpg",
+      "result": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain."
+     }
+    ],
+    "closed": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain."
+   },
+   "language": "Plaintext language unconfirmed; printed in a French newspaper",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5641,
+   "counted": false,
+   "year": 1877,
+   "date": "1877-11-08",
+   "title": "R. 4 cipher notice in Le Figaro, 1877-11-08",
+   "correspondents": "Anonymous advertiser under R. 4, intended correspondent unidentified",
+   "place": "Paris, France (publication)",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Figaro, Paris, 1877-11-08, classified notices, R. 4; Müller crop 18771108-R.jpg",
+   "folio_note": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
+   "cls": "C",
+   "status": "Publisher identifies a readable message concealed primarily by redistributed word breaks.",
+   "why": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
+   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
+   "links": [
+    {
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771108-R.jpg",
+     "label": "Visually verified newspaper facsimile crop"
+    },
+    {
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18771108",
+     "label": "Corresponding Gallica issue by publication date"
+    },
+    {
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+     "label": "Müller's current cipher-advertisement index"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "cipher": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
+     "extent": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771108-R.jpg",
+     "kind": "scan"
+    },
+    "prior_art": {
+     "edition": "Publisher identifies a readable message concealed primarily by redistributed word breaks. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
+     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
+     "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
+     "lasry": "No exact corresponding reading identified in the published notices and literature checked for this date."
+    },
+    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses.",
+    "searches": [
+     {
+      "query": "Le Figaro 1877-11-08 R. 4 18771108-R.jpg",
+      "result": "Unresolved in the current source; original ciphertext visually confirmed."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1877/18771108-R.jpg",
+      "result": "Publisher identifies a readable message concealed primarily by redistributed word breaks."
+     }
+    ],
+    "closed": "Publisher identifies a readable message concealed primarily by redistributed word breaks."
+   },
+   "language": "Plaintext language unconfirmed; printed in a French newspaper",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5708,
+   "counted": false,
+   "year": 1878,
+   "date": "1878-06-08",
+   "title": "G. P. M. cipher notice in Le Figaro, 1878-06-08",
+   "correspondents": "Anonymous advertiser under G. P. M., intended correspondent unidentified",
+   "place": "Paris, France (publication)",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Figaro, Paris, 1878-06-08, classified notices, G. P. M.; Müller crop 18780608-GPM.jpg",
+   "folio_note": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
+   "cls": "C",
+   "status": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review.",
+   "why": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
+   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
+   "links": [
+    {
+     "label": "Visually verified newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18780608-GPM.jpg"
+    },
+    {
+     "label": "Corresponding Gallica issue by publication date",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18780608"
+    },
+    {
+     "label": "Müller's current cipher-advertisement index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "cipher": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
+     "extent": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18780608-GPM.jpg"
+    },
+    "prior_art": {
+     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
+     "edition": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
+     "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
+     "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
+    },
+    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses.",
+    "searches": [
+     {
+      "query": "Le Figaro 1878-06-08 G. P. M. 18780608-GPM.jpg",
+      "result": "Unresolved in the current source; original ciphertext visually confirmed."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1878/18780608-GPM.jpg",
+      "result": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review."
+     }
+    ],
+    "closed": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review."
+   },
+   "language": "Plaintext language unconfirmed; printed in a French newspaper",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5750,
+   "counted": false,
+   "year": 1882,
+   "date": "1882-11-11",
+   "title": "C. H. cipher notice in Le Figaro, 1882-11-11",
+   "correspondents": "Anonymous advertiser under C. H., intended correspondent unidentified",
+   "place": "Paris, France (publication)",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Figaro, Paris, 1882-11-11, classified notices, C. H.; Müller crop 18821111-CH.jpg",
+   "folio_note": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
+   "cls": "C",
+   "status": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification.",
+   "why": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
+   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
+   "links": [
+    {
+     "label": "Visually verified newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18821111-CH.jpg"
+    },
+    {
+     "label": "Corresponding Gallica issue by publication date",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18821111"
+    },
+    {
+     "label": "Müller's current cipher-advertisement index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "cipher": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
+     "extent": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18821111-CH.jpg"
+    },
+    "prior_art": {
+     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
+     "edition": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
+     "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
+     "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
+    },
+    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses.",
+    "searches": [
+     {
+      "query": "Le Figaro 1882-11-11 C. H. 18821111-CH.jpg",
+      "result": "Unresolved in the current source; original ciphertext visually confirmed."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1882/18821111-CH.jpg",
+      "result": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification."
+     }
+    ],
+    "closed": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification."
+   },
+   "language": "Plaintext language unconfirmed; printed in a French newspaper",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5947,
+   "counted": false,
+   "year": 1886,
+   "date": "1886-11-01",
+   "title": "90 cipher notice in Le Figaro, 1886-11-01",
+   "correspondents": "Anonymous advertiser under 90, intended correspondent unidentified",
+   "place": "Paris, France (publication)",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Figaro, Paris, 1886-11-01, classified notices, 90; Müller crop 18861101-90.jpg",
+   "folio_note": "Two substantial numerical code groups at the end of a longer abbreviated French message",
+   "cls": "C",
+   "status": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening.",
+   "why": "Two substantial numerical code groups at the end of a longer abbreviated French message",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
+   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
+   "links": [
+    {
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1886/18861101-90.jpg",
+     "label": "Visually verified newspaper facsimile crop"
+    },
+    {
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18861101",
+     "label": "Corresponding Gallica issue by publication date"
+    },
+    {
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+     "label": "Müller's current cipher-advertisement index"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "not_cipher",
+    "seen": {
+     "cipher": "Two substantial numerical code groups at the end of a longer abbreviated French message",
+     "extent": "Two substantial numerical code groups at the end of a longer abbreviated French message",
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1886/18861101-90.jpg"
+    },
+    "prior_art": {
+     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
+     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
+     "edition": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening. See the exact notice in Didier Müller’s combined decipherment display.",
+     "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
+     "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
+    },
+    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
+    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses. The groups 43301 and 5522 appear at the end in a distinct notice. The latter code also appears in 13 July's text.",
+    "searches": [
+     {
+      "result": "Unresolved in the current source; original ciphertext visually confirmed.",
+      "query": "Le Figaro 1886-11-01 90 18861101-90.jpg"
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1886/18861101-90.jpg",
+      "result": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening."
+     }
+    ],
+    "closed": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening."
+   },
+   "language": "Plaintext language unconfirmed; printed in a French newspaper",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5957,
+   "counted": false,
+   "year": 1890,
+   "date": "1890-01-30",
+   "title": "Le Figaro personal advertisement headed F21, 1890-01-30",
+   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1890-01-30, unique F21 notice, facsimile 18900130-F21",
+   "correspondents": "Unidentified correspondent using F21",
+   "place": "Paris, France",
+   "language": "French framing and coded groups",
+   "region": "France",
+   "period": "1801-1900",
+   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
+   "folio_note": "A continuous alphabetic group and the number 42 sit inside clear French text.",
+   "cls": "C",
+   "status": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word.",
+   "why": "Distinct dated notice in the F21 sequence.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "Compare repeated headings and digit groups across different issues.",
+   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
+   "links": [
+    {
+     "label": "Exact original newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900130-F21.jpg"
+    },
+    {
+     "label": "Müller’s searchable notice index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "BnF Gallica newspaper run",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
+    },
+    {
+     "label": "HistoCrypt discussion",
+     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900130-F21.jpg",
+     "extent": "The complete individual notice is visible between its printed rules.",
+     "cipher": "A continuous alphabetic group and the number 42 sit inside clear French text."
+    },
+    "prior_art": {
+     "decode": "No existing catalogue match on date, heading or image filename.",
+     "tomokiyo": "No exact reading in the date and series searches.",
+     "lasry": "No exact reading in the date and series searches.",
+     "edition": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
+    },
+    "key_check": "No published series key located.",
+    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
+    "searches": [
+     {
+      "query": "Le Figaro 1890-01-30 F21 cipher Didier Müller",
+      "result": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for F21."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1890/18900130-F21.jpg",
+      "result": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word."
+     }
+    ],
+    "closed": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word."
+   },
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 5959,
+   "counted": false,
+   "year": 1890,
+   "date": "1890-07-09",
+   "title": "Le Figaro personal advertisement headed Po, 1890-07-09",
+   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1890-07-09, unique Po notice, facsimile 18900709-Po",
+   "correspondents": "Unidentified correspondent using Po",
+   "place": "Paris, France",
+   "language": "French framing and coded groups",
+   "region": "France",
+   "period": "1801-1900",
+   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
+   "folio_note": "A nearly fully coded line with 647, a849, A84n48474, d238 and A5830.",
+   "cls": "C",
+   "status": "Publisher reads the travel and meeting message, with a few doubtful terms.",
+   "why": "Distinct dated notice in the Po sequence.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "Compare repeated headings and digit groups across different issues.",
+   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
+   "links": [
+    {
+     "label": "Exact original newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900709-Po.jpg"
+    },
+    {
+     "label": "Müller’s searchable notice index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "BnF Gallica newspaper run",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
+    },
+    {
+     "label": "HistoCrypt discussion",
+     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900709-Po.jpg",
+     "extent": "The complete individual notice is visible between its printed rules.",
+     "cipher": "A nearly fully coded line with 647, a849, A84n48474, d238 and A5830."
+    },
+    "prior_art": {
+     "decode": "No existing catalogue match on date, heading or image filename.",
+     "tomokiyo": "No exact reading in the date and series searches.",
+     "lasry": "No exact reading in the date and series searches.",
+     "edition": "Publisher reads the travel and meeting message, with a few doubtful terms. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
+    },
+    "key_check": "No published series key located.",
+    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
+    "searches": [
+     {
+      "query": "Le Figaro 1890-07-09 Po cipher Didier Müller",
+      "result": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for Po."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1890/18900709-Po.jpg",
+      "result": "Publisher reads the travel and meeting message, with a few doubtful terms."
+     }
+    ],
+    "closed": "Publisher reads the travel and meeting message, with a few doubtful terms."
+   },
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 6092,
+   "counted": false,
+   "year": 1893,
+   "date": "1893-11-16",
+   "title": "Le Figaro personal advertisement (number-pair cipher), 1893-11-16",
+   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1893-11-16, unique number-pair cipher notice, facsimile 18931116",
+   "correspondents": "Unidentified correspondent using number-pair cipher",
+   "place": "Paris, France",
+   "language": "French framing and coded groups",
+   "region": "France",
+   "period": "1801-1900",
+   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
+   "folio_note": "Three lines of numeric pairs and clear French, including ‘hors’ and ‘Ma vie’.",
+   "cls": "C",
+   "status": "Publisher offers a tentative reconstruction of part of the passage and retains numerical gaps. Hold pending separation of the proposed reading and exact unresolved groups.",
+   "why": "Distinct dated notice in the number-pair cipher sequence.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "Compare repeated headings and digit groups across different issues.",
+   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
+   "links": [
+    {
+     "label": "Exact original newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18931116.jpg"
+    },
+    {
+     "label": "Müller’s searchable notice index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "BnF Gallica newspaper run",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
+    },
+    {
+     "label": "HistoCrypt discussion",
+     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18931116.jpg",
+     "extent": "The complete individual notice is visible between its printed rules.",
+     "cipher": "Three lines of numeric pairs and clear French, including ‘hors’ and ‘Ma vie’."
+    },
+    "prior_art": {
+     "decode": "No existing catalogue match on date, heading or image filename.",
+     "tomokiyo": "No exact reading in the date and series searches.",
+     "lasry": "No exact reading in the date and series searches.",
+     "edition": "Publisher offers a tentative reconstruction of part of the passage and retains numerical gaps. Hold pending separation of the proposed reading and exact unresolved groups. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
+    },
+    "key_check": "No published series key located.",
+    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
+    "searches": [
+     {
+      "query": "Le Figaro 1893-11-16  cipher Didier Müller",
+      "result": "The live Müller index returned this exact notice under Non décryptées for 1893. No matching continuous reading or usable key was found for number-pair cipher."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1893/18931116.jpg",
+      "result": "Publisher offers a tentative reconstruction of part of the passage and retains numerical gaps. Hold pending separation of the proposed reading and exact unresolved groups."
+     }
+    ],
+    "closed": "Publisher offers a tentative reconstruction of part of the passage and retains numerical gaps. Hold pending separation of the proposed reading and exact unresolved groups."
+   },
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 2823,
+   "counted": true,
+   "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
+   "year": 1705,
+   "date": "1705",
+   "language": "German",
+   "region": "Central Europe",
+   "period": "1701-1800",
+   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered rescript, 1705 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 11)",
+   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
+   "place": "Vienna / Grosswardein",
+   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts, with decipherments fol. 36 and 94]",
+   "folio_note": "Fol. 91r-93v, 'Reskript an Graf Leopold Schlik ... Siegel in Resten vorhanden. Teilweise chiffriert. Beilage Nr. 673' (1705). Fol. 34r-35v (Beilage 641) has its decipherment on fol. 36 (Beilage 642) and can serve as the key source for fol. 91-93 if the same imperial cipher was used.",
+   "cls": "B",
+   "status": "Closed 8 Dec 2026, decipherment filed: both partly ciphered rescripts of Joseph I to Schlik in Cod. Ser. n. 1696 (1705) have their contemporary decipherments in the volume: fol. 34r-35v (Beilage 641) -> fol. 36r-36v 'Uebertragung der Chiffrenschrift von fol. 34r - 35v' (Beilage 642, AC13931654); fol. 91r-93v (Beilage 673) -> fol. 94r-94v 'Transsumptio', 'Uebertragung des chiffrierten Textes von fol. 91r - 93v' (Beilage 674, AC13931818). Nothing open to solve.",
+   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
+   "links": [
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
+     "label": "OeNB Primo search chiffriert"
+    }
+   ],
+   "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
+     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
+     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
+     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
+     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
+     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
+     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
+    },
+    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
+    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
+    "verdict": "read",
+    "key_in_volume": "Fol. 36r-36v of the same volume (Beilage 642) is the 'Uebertragung der Chiffrenschrift' of the rescript on fol. 34r-35v: if both rescripts of 1705 use one cipher, it gives the key for fol. 91r-93v. Not tested (not online).",
+    "closed": "decipherment_filed: OeNB part records AC13931654 (fol. 36, Uebertragung of fol. 34r-35v) and AC13931818 (fol. 94, Transsumptio of fol. 91r-93v), read through the Alma SRU 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)."
+   },
+   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
+   "repository": "oesta"
   },
   {
    "id": 6119,
